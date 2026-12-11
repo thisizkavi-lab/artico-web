@@ -1,0 +1,2415 @@
+/* ==========================================================================
+   The Other Half of English - Editorial Forest-Green & Pure-White Layout
+   Matches the 31-page Artico Website Design Guide:
+   - Quiet warm-stone fixed sidebar (#f7f6f2) + spacious pure-white canvas
+   - Deep pine primary actions (#24533f), soft sage-mint accents (#e3eee7),
+     warm sand (#f4ece0), soft blush (#f3ddd7), terracotta dot (#d65e41)
+   - Inline expandable details, searchable embedded dictionaries, audio replay
+   ========================================================================== */
+
+.ohb-workspace {
+  --ohb-font: 'Hanken Grotesk', 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ohb-rail-bg: #f7f6f2;
+  --ohb-rail-line: #e9e8e3;
+  --ohb-canvas-bg: #ffffff;
+  --ohb-ink: #1a2228;
+  --ohb-body: #3c464d;
+  --ohb-muted: #68737a;
+  --ohb-line: #eaedea;
+  --ohb-line-strong: #dde2de;
+  --ohb-pine: #24533f;
+  --ohb-pine-hover: #1b4131;
+  --ohb-mint: #e3eee7;
+  --ohb-mint-soft: #eef5f0;
+  --ohb-stone: #f2f3f0;
+  --ohb-stone-soft: #f6f7f4;
+  --ohb-sand: #f4ece0;
+  --ohb-peach: #f9ede2;
+  --ohb-peach-ink: #9c5223;
+  --ohb-blush: #f3ddd7;
+  --ohb-blush-ink: #a24332;
+  --ohb-dot: #d65e41;
+  --ohb-bar: #7ca28d;
+
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  min-height: calc(100vh - 60px);
+  background: var(--ohb-canvas-bg);
+  color: var(--ohb-ink);
+  font-family: var(--ohb-font);
+  font-size: 14.5px;
+  line-height: 1.62;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+}
+
+.ohb-workspace *,
+.ohb-workspace *::before,
+.ohb-workspace *::after {
+  box-sizing: border-box;
+}
+
+.ohb-workspace :is(a, button, input):focus-visible {
+  outline: 2px solid var(--ohb-pine);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Quiet Left Sidebar Rail
+   ========================================================================== */
+.ohb-rail {
+  flex: 0 0 242px;
+  width: 242px;
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+  min-height: calc(100vh - 60px);
+  max-height: calc(100vh - 60px);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 10px 24px;
+  background: var(--ohb-rail-bg);
+  border-right: 1px solid var(--ohb-rail-line);
+  scrollbar-width: thin;
+  scrollbar-color: #dcdbd5 transparent;
+}
+
+.ohb-rail-title {
+  display: block;
+  padding: 0 10px 14px;
+  color: var(--ohb-ink);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  text-decoration: none;
+}
+
+.ohb-rail-title:hover {
+  color: var(--ohb-pine);
+}
+
+.ohb-rail-nav {
+  flex: 1 1 auto;
+}
+
+.ohb-rail-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ohb-rail-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6.5px 9px;
+  border-radius: 8px;
+  color: #465057;
+  font-size: 12.8px;
+  font-weight: 480;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.ohb-rail-link:hover {
+  background: #edece6;
+  color: var(--ohb-ink);
+}
+
+.ohb-rail-link.is-active {
+  background: var(--ohb-mint);
+  color: #1c4734;
+  font-weight: 680;
+}
+
+.ohb-rail-marker {
+  flex: 0 0 18px;
+  width: 18px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 560;
+  color: #778188;
+}
+
+.ohb-rail-link.is-active .ohb-rail-marker {
+  color: #1c4734;
+  font-weight: 700;
+}
+
+.ohb-rail-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ohb-rail-dot {
+  flex: 0 0 5px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #8fb39e;
+}
+
+.ohb-rail-foot {
+  margin-top: 18px;
+  padding: 14px 10px 0;
+  border-top: 1px solid #e5e4de;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 11.5px;
+  color: #7b848a;
+}
+
+.ohb-rail-archive {
+  color: #5b6962;
+  text-decoration: none;
+  font-weight: 560;
+}
+
+.ohb-rail-archive:hover,
+.ohb-rail-archive.is-active {
+  color: var(--ohb-pine);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ==========================================================================
+   Main Learning Canvas & Mobile Bar
+   ========================================================================== */
+.ohb-canvas {
+  flex: 1 1 auto;
+  min-width: 0;
+  background: var(--ohb-canvas-bg);
+}
+
+.ohb-canvas-inner {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: clamp(26px, 3.6vw, 44px) clamp(22px, 4.4vw, 56px) 76px;
+}
+
+.ohb-mobile-bar {
+  display: none;
+  background: var(--ohb-rail-bg);
+  border-bottom: 1px solid var(--ohb-rail-line);
+}
+
+.ohb-mobile-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  background: transparent;
+  border: 0;
+  color: var(--ohb-ink);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ohb-mobile-toggle-title {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ohb-mobile-toggle-title strong {
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.ohb-mobile-toggle-title span {
+  font-size: 12px;
+  color: var(--ohb-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ohb-mobile-toggle-action {
+  flex: 0 0 auto;
+  font-size: 12.5px;
+  font-weight: 660;
+  color: var(--ohb-pine);
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--ohb-mint);
+}
+
+.ohb-mobile-drawer {
+  padding: 8px 14px 16px;
+  border-top: 1px solid var(--ohb-rail-line);
+}
+
+.ohb-mobile-drawer-foot {
+  margin-top: 12px;
+  padding: 10px 10px 0;
+  border-top: 1px solid #e5e4de;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--ohb-muted);
+}
+
+.ohb-mobile-drawer-foot a {
+  color: var(--ohb-pine);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   Shared Primitives & Typography
+   ========================================================================== */
+.ohb-kicker {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 720;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+  color: var(--ohb-pine);
+  margin-bottom: 10px;
+}
+
+.ohb-dot {
+  color: var(--ohb-dot);
+}
+
+.ohb-rule {
+  border: 0;
+  border-top: 1px solid var(--ohb-line);
+  margin: 26px 0;
+}
+
+.ohb-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 8px;
+  background: var(--ohb-pine);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 640;
+  text-decoration: none;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.ohb-primary-btn:hover {
+  background: var(--ohb-pine-hover);
+  color: #ffffff;
+}
+
+.ohb-quiet-link,
+.ohb-quiet-link-btn {
+  color: var(--ohb-muted);
+  font-size: 13px;
+  font-weight: 540;
+  text-decoration: none;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.ohb-quiet-link:hover,
+.ohb-quiet-link-btn:hover {
+  color: var(--ohb-pine);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ohb-muted-sm {
+  font-size: 13px;
+  color: var(--ohb-muted);
+  margin: 4px 0 0;
+}
+
+.ohb-audio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: #6f7c78;
+  cursor: pointer;
+  flex: 0 0 26px;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.ohb-audio-btn:hover,
+.ohb-audio-btn.is-active {
+  background: rgba(36, 83, 63, 0.12);
+  color: var(--ohb-pine);
+}
+
+/* ==========================================================================
+   Page 01: Start Here Hero & Topic Index
+   ========================================================================== */
+.ohb-start-hero {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(300px, 1.02fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: center;
+  padding-top: 8px;
+}
+
+.ohb-start-hero-copy h1 {
+  margin: 0 0 16px;
+  font-size: clamp(36px, 4.7vw, 52px);
+  font-weight: 780;
+  line-height: 1.03;
+  letter-spacing: -0.035em;
+  color: var(--ohb-ink);
+}
+
+.ohb-start-sub {
+  margin: 0 0 24px;
+  font-size: 17px;
+  line-height: 1.48;
+  color: var(--ohb-muted);
+}
+
+.ohb-start-hero-art {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ohb-scene-frame {
+  border-radius: 14px;
+  overflow: hidden;
+  background: #f4f6f4;
+  line-height: 0;
+}
+
+.ohb-scene-frame .ohb-scene-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ohb-hero-bubbles {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ohb-hero-bubble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 15px;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--ohb-ink);
+  text-align: left;
+  cursor: pointer;
+  max-width: 88%;
+  transition: border-color 0.14s ease, filter 0.14s ease;
+}
+
+.ohb-hero-bubble svg {
+  color: #6d7a74;
+  flex: 0 0 auto;
+}
+
+.ohb-hero-bubble.is-left {
+  align-self: flex-start;
+  background: var(--ohb-stone);
+}
+
+.ohb-hero-bubble.is-right {
+  align-self: flex-end;
+  background: var(--ohb-mint);
+}
+
+.ohb-hero-bubble:hover,
+.ohb-hero-bubble.is-speaking {
+  border-color: #9ebba9;
+}
+
+.ohb-choose-sec h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+  font-weight: 740;
+  letter-spacing: -0.02em;
+  color: var(--ohb-ink);
+}
+
+.ohb-topic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 32px;
+  row-gap: 0;
+}
+
+.ohb-topic-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 6px;
+  border-bottom: 1px solid var(--ohb-line);
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 0.14s ease;
+}
+
+.ohb-topic-row:hover {
+  background: #f8fbf9;
+}
+
+.ohb-topic-num {
+  flex: 0 0 24px;
+  width: 24px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 720;
+  color: var(--ohb-pine);
+}
+
+.ohb-topic-copy {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ohb-topic-copy strong {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ohb-ink);
+  line-height: 1.3;
+}
+
+.ohb-topic-copy span {
+  font-size: 12.5px;
+  color: var(--ohb-muted);
+  line-height: 1.38;
+}
+
+.ohb-topic-chev {
+  flex: 0 0 auto;
+  font-size: 17px;
+  color: #9ba5ac;
+  transition: transform 0.14s ease, color 0.14s ease;
+}
+
+.ohb-topic-row:hover .ohb-topic-chev {
+  color: var(--ohb-pine);
+  transform: translateX(2px);
+}
+
+.ohb-start-footnote {
+  margin: 18px 0 10px;
+  font-size: 12.5px;
+  color: var(--ohb-muted);
+}
+
+.ohb-start-meta-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  color: #b7c0c5;
+  font-size: 12.5px;
+}
+
+.ohb-about-panel {
+  margin-top: 16px;
+  padding: 18px 22px;
+  border-radius: 12px;
+  background: var(--ohb-stone-soft);
+  border-left: 3px solid var(--ohb-bar);
+}
+
+.ohb-about-panel h3 {
+  margin: 0 0 8px;
+  font-size: 15.5px;
+  font-weight: 720;
+  color: var(--ohb-ink);
+}
+
+.ohb-about-panel p {
+  margin: 0 0 10px;
+  font-size: 13.8px;
+  color: var(--ohb-body);
+}
+
+.ohb-about-list {
+  margin: 8px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 5px;
+  font-size: 13.5px;
+  color: var(--ohb-body);
+}
+
+/* ==========================================================================
+   Lesson / Foundation Shared Header
+   ========================================================================== */
+.ohb-lesson-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.ohb-badge-sq {
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--ohb-mint);
+  color: var(--ohb-pine);
+  font-size: 20px;
+  font-weight: 760;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.ohb-lesson-head h1 {
+  margin: 0 0 4px;
+  font-size: clamp(27px, 3.3vw, 35px);
+  font-weight: 780;
+  line-height: 1.12;
+  letter-spacing: -0.028em;
+  color: var(--ohb-ink);
+}
+
+.ohb-lesson-sub {
+  margin: 0;
+  font-size: 15.5px;
+  color: var(--ohb-muted);
+  line-height: 1.45;
+}
+
+.ohb-adult-banner {
+  margin: 14px 0 6px;
+  padding: 10px 15px;
+  border-radius: 9px;
+  background: var(--ohb-peach);
+  color: var(--ohb-peach-ink);
+  font-size: 13px;
+  font-weight: 560;
+}
+
+/* ==========================================================================
+   Page 02: What They Say. What They Mean. (2x2 Grid)
+   ========================================================================== */
+.ohb-moments-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 26px;
+  margin-top: 24px;
+}
+
+.ohb-moment-card {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--ohb-line);
+}
+
+.ohb-moment-banner {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f5f5f2;
+  padding: 0 14%;
+  margin-bottom: 14px;
+  line-height: 0;
+}
+
+.ohb-moment-banner .ohb-scene-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ohb-moment-card h2 {
+  margin: 0 0 11px;
+  font-size: 15.5px;
+  font-weight: 730;
+  line-height: 1.32;
+  color: var(--ohb-ink);
+}
+
+.ohb-compare-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.ohb-compare-box {
+  padding: 11px 13px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.48;
+  color: var(--ohb-ink);
+}
+
+.ohb-compare-box.is-literal {
+  background: var(--ohb-stone);
+}
+
+.ohb-compare-box.is-natural {
+  background: var(--ohb-mint);
+}
+
+.ohb-compare-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.ohb-compare-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ohb-muted);
+  margin-bottom: 4px;
+}
+
+.ohb-compare-head .ohb-compare-label {
+  margin-bottom: 0;
+  color: var(--ohb-pine);
+}
+
+.ohb-compare-box p {
+  margin: 0;
+}
+
+.ohb-moment-why {
+  margin: 0 0 8px;
+  font-size: 13.4px;
+  line-height: 1.52;
+  color: var(--ohb-body);
+}
+
+.ohb-moment-how {
+  margin: 0;
+  font-size: 12.6px;
+  line-height: 1.5;
+  color: var(--ohb-muted);
+}
+
+/* ==========================================================================
+   Pages 03-04: How Conversations Move (2-Column 8-Move Grid)
+   ========================================================================== */
+.ohb-moves-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 34px;
+  margin-top: 24px;
+}
+
+.oh-habit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--ohb-line);
+}
+
+.ohb-move-heading {
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  font-size: 17px;
+  font-weight: 740;
+  letter-spacing: -0.015em;
+  color: var(--ohb-ink);
+}
+
+.ohb-move-num {
+  color: var(--ohb-pine);
+  font-weight: 780;
+}
+
+.ohb-leftbar-note {
+  padding: 2px 0 2px 13px;
+  border-left: 2.5px solid var(--ohb-bar);
+  font-size: 13.4px;
+  line-height: 1.52;
+  color: var(--ohb-body);
+}
+
+.ohb-leftbar-note strong {
+  color: var(--ohb-ink);
+}
+
+.ohb-connected-note {
+  margin-top: 8px;
+}
+
+.ohb-move-body {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.56;
+  color: var(--ohb-body);
+}
+
+.ohb-reallife {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  line-height: 1.48;
+  color: var(--ohb-body);
+}
+
+.ohb-reallife-title {
+  font-weight: 700;
+  color: var(--ohb-ink);
+}
+
+.ohb-reallife-line {
+  margin: 0;
+}
+
+.ohb-reallife-note {
+  margin: 1px 0 4px;
+  font-size: 12.4px;
+  color: var(--ohb-muted);
+}
+
+/* ==========================================================================
+   Lesson Band 2: Scene + Dialogue (2-Column Split)
+   ========================================================================== */
+.ohb-scene-dialogue {
+  display: grid;
+  grid-template-columns: minmax(250px, 41%) minmax(0, 1fr);
+  gap: 30px;
+  align-items: center;
+  margin: 22px 0 26px;
+}
+
+.ohb-scene-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ohb-scene-caption {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ohb-muted);
+}
+
+.ohb-listen-all-btn {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--ohb-line-strong);
+  background: #ffffff;
+  color: var(--ohb-body);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 560;
+  cursor: pointer;
+  transition: border-color 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+}
+
+.ohb-listen-all-btn:hover,
+.ohb-listen-all-btn.is-active {
+  border-color: #9ebba9;
+  background: var(--ohb-mint-soft);
+  color: var(--ohb-pine);
+}
+
+.ohb-chat-box {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.ohb-chat-box.is-compact {
+  gap: 8px;
+}
+
+.ohb-chat-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.ohb-chat-row.is-right {
+  flex-direction: row-reverse;
+}
+
+.ohb-avatar {
+  flex: 0 0 auto;
+  border-radius: 50%;
+  overflow: hidden;
+  line-height: 0;
+  margin-top: 2px;
+}
+
+.ohb-bubble {
+  max-width: min(86%, 440px);
+  padding: 10px 14px 11px;
+  border-radius: 13px;
+  background: var(--ohb-stone);
+  color: var(--ohb-ink);
+  border: 1px solid transparent;
+  transition: border-color 0.15s ease;
+}
+
+.ohb-chat-row.is-right .ohb-bubble {
+  background: var(--ohb-mint);
+}
+
+.ohb-chat-row.is-speaking .ohb-bubble {
+  border-color: var(--ohb-pine);
+}
+
+.ohb-bubble-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 2px;
+}
+
+.ohb-bubble-speaker {
+  font-size: 11px;
+  font-weight: 660;
+  color: var(--ohb-muted);
+}
+
+.ohb-chat-row.is-right .ohb-bubble-speaker {
+  color: #365c4a;
+}
+
+.ohb-bubble p {
+  margin: 0;
+  font-size: 13.8px;
+  line-height: 1.48;
+}
+
+.ohb-chat-box.is-compact .ohb-bubble {
+  padding: 8px 12px 9px;
+}
+
+.ohb-chat-box.is-compact .ohb-bubble p {
+  font-size: 13px;
+}
+
+/* ==========================================================================
+   Lesson Band 3: Collapsible "Words in this conversation"
+   ========================================================================== */
+.ohb-words-box {
+  border: 1px solid var(--ohb-line-strong);
+  border-radius: 13px;
+  background: #ffffff;
+  overflow: hidden;
+  margin: 0 0 6px;
+}
+
+.ohb-words-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 18px;
+  border: 0;
+  background: #ffffff;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.14s ease;
+}
+
+.ohb-words-head:hover {
+  background: #fafbf9;
+}
+
+.ohb-words-head strong {
+  font-size: 14px;
+  font-weight: 720;
+  color: var(--ohb-ink);
+}
+
+.ohb-words-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+  color: var(--ohb-muted);
+}
+
+.ohb-words-pm {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ohb-ink);
+  line-height: 1;
+}
+
+.ohb-words-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--ohb-line);
+  padding: 15px 18px 16px;
+}
+
+.ohb-word-cell {
+  padding: 0 16px;
+}
+
+.ohb-word-cell:first-child {
+  padding-left: 0;
+}
+
+.ohb-word-cell:last-child {
+  padding-right: 0;
+}
+
+.ohb-word-cell + .ohb-word-cell {
+  border-left: 1px solid var(--ohb-line);
+}
+
+.ohb-word-term-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 3px;
+}
+
+.ohb-word-term-row strong {
+  font-size: 14.5px;
+  font-weight: 740;
+  color: var(--ohb-pine);
+}
+
+.ohb-word-cell p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ohb-muted);
+}
+
+/* ==========================================================================
+   Lesson Band 4: Concept + Topic Visual Pattern
+   ========================================================================== */
+.ohb-pattern-band {
+  display: grid;
+  grid-template-columns: minmax(210px, 34%) minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.ohb-pattern-copy h2 {
+  margin: 0 0 8px;
+  font-size: 21px;
+  font-weight: 760;
+  letter-spacing: -0.022em;
+  color: var(--ohb-ink);
+}
+
+.ohb-pattern-copy p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.54;
+  color: var(--ohb-muted);
+}
+
+.ohb-pattern-box {
+  width: 100%;
+}
+
+.ohb-pattern-center {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--ohb-ink);
+}
+
+.ohb-pattern-subnote {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--ohb-ink);
+}
+
+.ohb-flow-arrow {
+  color: var(--ohb-pine);
+  font-weight: 700;
+  font-size: 15px;
+  flex: 0 0 auto;
+}
+
+/* Ch 01: 4-Step Flow */
+.ohb-flow-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  align-items: center;
+}
+
+.ohb-flow-step-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.ohb-flow-pill {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 11px 12px 13px;
+  border-radius: 9px;
+  background: var(--ohb-mint);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ohb-flow-pill span {
+  font-size: 11px;
+  font-weight: 720;
+  color: var(--ohb-pine);
+}
+
+.ohb-flow-pill strong {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ohb-ink);
+  text-align: center;
+}
+
+/* Ch 02: 3 Staggered Tier Bars */
+.ohb-tier-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ohb-tier-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  border-radius: 9px;
+  font-size: 12.8px;
+}
+
+.ohb-tier-row strong {
+  color: var(--ohb-ink);
+  font-weight: 720;
+}
+
+.ohb-tier-row span {
+  color: #36453f;
+  font-weight: 500;
+}
+
+.ohb-tier-row.is-mint {
+  background: var(--ohb-mint);
+}
+
+.ohb-tier-row.is-sand {
+  background: var(--ohb-sand);
+}
+
+.ohb-tier-row.is-blush {
+  background: var(--ohb-blush);
+}
+
+.ohb-tier-indent-1 {
+  margin: 0 9%;
+}
+
+.ohb-tier-indent-2 {
+  margin: 0 18%;
+}
+
+/* Ch 03 & Ch 07: Speech Bubble Comparisons */
+.ohb-action-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ohb-contrast-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ohb-action-col,
+.ohb-contrast-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.ohb-action-bubble {
+  position: relative;
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ohb-ink);
+  margin-bottom: 14px;
+}
+
+.ohb-action-bubble::after {
+  content: '';
+  position: absolute;
+  left: 22px;
+  bottom: -7px;
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 8px solid currentColor;
+}
+
+.ohb-action-bubble.is-mint {
+  background: var(--ohb-mint);
+}
+
+.ohb-action-bubble.is-mint::after {
+  border-top-color: var(--ohb-mint);
+}
+
+.ohb-action-bubble.is-sand {
+  background: var(--ohb-sand);
+}
+
+.ohb-action-bubble.is-sand::after {
+  border-top-color: var(--ohb-sand);
+}
+
+.ohb-action-bubble.is-blush {
+  background: var(--ohb-blush);
+}
+
+.ohb-action-bubble.is-blush::after {
+  border-top-color: var(--ohb-blush);
+}
+
+.ohb-action-col strong,
+.ohb-contrast-col strong {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  font-weight: 760;
+}
+
+.is-mint-ink {
+  color: var(--ohb-pine);
+}
+
+.is-blush-ink {
+  color: var(--ohb-blush-ink);
+}
+
+.ohb-action-col span {
+  font-size: 12px;
+  color: var(--ohb-muted);
+  margin-top: 2px;
+}
+
+.ohb-contrast-ctx {
+  font-size: 13px;
+  font-weight: 660;
+  color: var(--ohb-ink);
+  margin-bottom: 4px;
+}
+
+/* Ch 04: Three Dials + Scale Strip */
+.ohb-dials-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 14px;
+}
+
+.ohb-dial-label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 760;
+  letter-spacing: 0.04em;
+  color: var(--ohb-pine);
+  margin-bottom: 12px;
+}
+
+.ohb-dial-track {
+  position: relative;
+  height: 3.5px;
+  border-radius: 999px;
+  background: #a9bfb2;
+  margin-bottom: 9px;
+}
+
+.ohb-dial-dot {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--ohb-dot);
+  transform: translate(-50%, -50%);
+}
+
+.ohb-dial-ends {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--ohb-muted);
+}
+
+.ohb-scale-strip {
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: var(--ohb-sand);
+  text-align: center;
+  font-size: 12.2px;
+  font-weight: 640;
+  color: var(--ohb-ink);
+}
+
+/* Ch 05: Context Inference */
+.ohb-infer-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+
+.ohb-infer-pill {
+  position: relative;
+  padding: 13px 16px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ohb-ink);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ohb-infer-pill.is-mint {
+  background: var(--ohb-mint);
+}
+
+.ohb-infer-pill.is-sand {
+  background: var(--ohb-sand);
+}
+
+.ohb-infer-pill small {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--ohb-body);
+}
+
+.ohb-infer-speech::after {
+  content: '';
+  position: absolute;
+  left: 18px;
+  bottom: -7px;
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 7px solid transparent;
+  border-top: 8px solid var(--ohb-mint);
+}
+
+.ohb-infer-down {
+  text-align: center;
+  color: var(--ohb-pine);
+  font-size: 17px;
+  font-weight: 700;
+  margin: 7px 0;
+}
+
+.ohb-infer-result {
+  max-width: 72%;
+  margin: 0 auto;
+  padding: 10px 16px;
+  border-radius: 9px;
+  background: var(--ohb-mint);
+  text-align: center;
+  font-size: 13.2px;
+  font-weight: 700;
+  color: var(--ohb-ink);
+}
+
+/* Ch 06: 5 Spoken Tokens */
+.ohb-tokens-5 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.ohb-token-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.ohb-token-chip {
+  padding: 11px 15px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 660;
+  color: var(--ohb-ink);
+  white-space: nowrap;
+}
+
+.ohb-token-chip.is-mint {
+  background: var(--ohb-mint);
+}
+
+.ohb-token-chip.is-sand {
+  background: var(--ohb-sand);
+}
+
+.ohb-token-col small {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ohb-pine);
+}
+
+/* Ch 08: 4-Step Risk Escalation */
+.ohb-risk-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ohb-risk-cell {
+  padding: 12px 10px;
+  border-radius: 9px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ohb-risk-cell strong {
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--ohb-ink);
+}
+
+.ohb-risk-cell span {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ohb-ink);
+}
+
+.ohb-risk-cell.is-mint {
+  background: var(--ohb-mint);
+}
+
+.ohb-risk-cell.is-sand {
+  background: var(--ohb-sand);
+}
+
+.ohb-risk-cell.is-peach {
+  background: #f5dfca;
+}
+
+.ohb-risk-cell.is-blush {
+  background: var(--ohb-blush);
+}
+
+.ohb-risk-arrow {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.ohb-risk-line {
+  display: block;
+  height: 2px;
+  background: var(--ohb-dot);
+  position: relative;
+  margin-bottom: 6px;
+}
+
+.ohb-risk-line::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: -4px;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 7px solid var(--ohb-dot);
+}
+
+.ohb-risk-arrow small {
+  font-size: 11.5px;
+  font-weight: 660;
+  color: var(--ohb-dot);
+}
+
+/* Ch 09: 3-Step Story Bridge */
+.ohb-story-3 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 8px;
+  align-items: center;
+}
+
+.ohb-story-pill {
+  padding: 12px 12px;
+  border-radius: 9px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ohb-story-pill.is-mint {
+  background: var(--ohb-mint);
+}
+
+.ohb-story-pill.is-sand {
+  background: var(--ohb-sand);
+}
+
+.ohb-story-pill strong {
+  font-size: 13px;
+  font-weight: 740;
+  color: var(--ohb-ink);
+}
+
+.ohb-story-pill:first-child strong {
+  color: var(--ohb-pine);
+}
+
+.ohb-story-pill small {
+  font-size: 11.2px;
+  color: var(--ohb-body);
+}
+
+/* Ch 10: Schematic US Regions */
+.ohb-us-schematic {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ohb-region-pill {
+  padding: 9px 10px;
+  border-radius: 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ohb-region-pill strong {
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  color: var(--ohb-pine);
+}
+
+.ohb-region-pill span {
+  font-size: 12px;
+  font-weight: 640;
+  color: var(--ohb-ink);
+}
+
+.ohb-region-pill.is-west {
+  grid-column: 1 / 2;
+  background: var(--ohb-mint);
+}
+
+.ohb-region-pill.is-midwest {
+  grid-column: 2 / 3;
+  background: var(--ohb-mint);
+}
+
+.ohb-region-pill.is-northeast {
+  grid-column: 4 / 5;
+  background: var(--ohb-mint);
+}
+
+.ohb-region-pill.is-south {
+  grid-column: 2 / 3;
+  background: var(--ohb-sand);
+}
+
+.ohb-region-pill.is-midatlantic {
+  grid-column: 3 / 5;
+  background: var(--ohb-sand);
+}
+
+/* Ch 11: 5 Domain Mini-Tiles */
+.ohb-domains-5 {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ohb-domain-mini {
+  padding: 12px 8px;
+  border-radius: 9px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ohb-domain-mini.is-mint {
+  background: var(--ohb-mint);
+}
+
+.ohb-domain-mini.is-sand {
+  background: var(--ohb-sand);
+}
+
+.ohb-domain-mini span {
+  font-size: 10.2px;
+  font-weight: 760;
+  letter-spacing: 0.04em;
+  color: var(--ohb-pine);
+}
+
+.ohb-domain-mini strong {
+  font-size: 13.5px;
+  font-weight: 740;
+  color: var(--ohb-ink);
+}
+
+.ohb-domain-mini small {
+  font-size: 11px;
+  color: var(--ohb-muted);
+}
+
+/* Ch 12: 3 Semantic Shift Rows */
+.ohb-shifts-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ohb-shift-row {
+  display: grid;
+  grid-template-columns: 70px minmax(0, 1fr) auto minmax(0, 1.15fr);
+  gap: 10px;
+  align-items: center;
+}
+
+.ohb-shift-row strong {
+  font-size: 14px;
+  font-weight: 740;
+  color: var(--ohb-pine);
+}
+
+.ohb-shift-old,
+.ohb-shift-new {
+  padding: 7px 12px;
+  border-radius: 7px;
+  text-align: center;
+  font-size: 12.6px;
+}
+
+.ohb-shift-old {
+  background: var(--ohb-sand);
+  color: var(--ohb-body);
+}
+
+.ohb-shift-new {
+  background: var(--ohb-mint);
+  color: var(--ohb-ink);
+  font-weight: 700;
+}
+
+/* Ch 13: 2x2 Pitch Contours */
+.ohb-pitch-2x2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ohb-pitch-tile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  font-family: inherit;
+  text-align: left;
+}
+
+.ohb-pitch-tile.is-playable {
+  cursor: pointer;
+  transition: border-color 0.14s ease, transform 0.14s ease;
+}
+
+.ohb-pitch-tile.is-playable:hover {
+  border-color: #9cbba8;
+}
+
+.ohb-pitch-tile.is-mint {
+  background: var(--ohb-mint);
+}
+
+.ohb-pitch-tile.is-sand {
+  background: var(--ohb-sand);
+}
+
+.ohb-pitch-tile strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 740;
+  color: var(--ohb-ink);
+}
+
+.ohb-pitch-tile span {
+  display: block;
+  font-size: 11.5px;
+  color: var(--ohb-body);
+}
+
+/* ==========================================================================
+   Lesson Band 5: Try It / Reveal Answer Split & Bottom Bar
+   ========================================================================== */
+.ohb-try-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+  padding: 4px 0 8px;
+}
+
+.ohb-try-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 740;
+  color: var(--ohb-ink);
+  margin-bottom: 5px;
+}
+
+.ohb-try-left p {
+  margin: 0;
+  font-size: 13.8px;
+  line-height: 1.54;
+  color: var(--ohb-body);
+}
+
+.ohb-try-right {
+  border-left: 2px solid var(--ohb-bar);
+  padding-left: 20px;
+  min-height: 54px;
+}
+
+.ohb-reveal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ohb-pine);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 720;
+  cursor: pointer;
+}
+
+.ohb-reveal-btn:hover {
+  color: var(--ohb-pine-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ohb-try-answer {
+  margin: 7px 0 0;
+  font-size: 13.8px;
+  line-height: 1.54;
+  color: var(--ohb-body);
+}
+
+.ohb-bottom-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--ohb-line);
+}
+
+.ohb-bottom-note {
+  font-size: 13px;
+  color: var(--ohb-muted);
+}
+
+.ohb-detail-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  color: var(--ohb-pine);
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ohb-detail-trigger:hover {
+  color: var(--ohb-pine-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ohb-detail-pm {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.ohb-next-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ohb-pine);
+  font-size: 14.5px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ohb-next-link:hover {
+  color: var(--ohb-pine-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ==========================================================================
+   Inline Expanded Detail Panel (Pages 6, 8, 10, ..., 30)
+   ========================================================================== */
+.ohb-inline-detail {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--ohb-line-strong);
+}
+
+.ohb-detail-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--ohb-line);
+  margin-bottom: 24px;
+}
+
+.ohb-detail-head h2 {
+  margin: 0 0 4px;
+  font-size: clamp(22px, 2.7vw, 28px);
+  font-weight: 780;
+  letter-spacing: -0.025em;
+  color: var(--ohb-ink);
+}
+
+.ohb-detail-sub {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ohb-muted);
+}
+
+.ohb-collapse-pill {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 13px;
+  border-radius: 7px;
+  border: 1px solid var(--ohb-line-strong);
+  background: #ffffff;
+  color: var(--ohb-muted);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 560;
+  cursor: pointer;
+}
+
+.ohb-collapse-pill:hover {
+  border-color: #9cbba8;
+  color: var(--ohb-pine);
+}
+
+.ohb-detail-sec {
+  margin-bottom: 26px;
+}
+
+.ohb-detail-sec h3 {
+  margin: 0 0 12px;
+  font-size: 17px;
+  font-weight: 740;
+  letter-spacing: -0.015em;
+  color: #214034;
+}
+
+.ohb-detail-sec > p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.62;
+  color: var(--ohb-body);
+}
+
+.ohb-line-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.ohb-line-row {
+  margin: 0;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--ohb-line);
+  font-size: 13.8px;
+  line-height: 1.56;
+  color: var(--ohb-body);
+}
+
+.ohb-line-row strong {
+  color: var(--ohb-ink);
+}
+
+.ohb-line-row-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ohb-decade-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.ohb-decade-row {
+  padding: 6px 0 6px 14px;
+  border-left: 2.5px solid var(--ohb-bar);
+  border-bottom: 1px solid var(--ohb-line);
+  font-size: 13.8px;
+  color: var(--ohb-body);
+}
+
+.ohb-decade-row strong {
+  color: var(--ohb-ink);
+}
+
+.ohb-soft-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ohb-soft-card {
+  padding: 16px 18px;
+  border-radius: 10px;
+  background: var(--ohb-stone-soft);
+  font-size: 13.4px;
+  line-height: 1.54;
+  color: var(--ohb-body);
+}
+
+.ohb-soft-card h4 {
+  margin: 0 0 8px;
+  font-size: 14.2px;
+  font-weight: 740;
+  line-height: 1.35;
+  color: #1f4434;
+}
+
+.ohb-soft-card p {
+  margin: 0 0 6px;
+}
+
+.ohb-soft-card p:last-child {
+  margin-bottom: 0;
+}
+
+.ohb-soft-card strong {
+  color: #214034;
+}
+
+.ohb-ref-card-head {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 8px;
+}
+
+.ohb-ref-card-head h4 {
+  margin: 0;
+}
+
+.ohb-icon-tile {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #e3e7e4;
+}
+
+.ohb-icon-tile-lg {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+}
+
+.ohb-takeaway-bar {
+  margin: 22px 0 26px;
+  padding: 10px 0 10px 16px;
+  border-left: 3px solid var(--ohb-bar);
+  font-size: 13.8px;
+  line-height: 1.56;
+  color: var(--ohb-body);
+}
+
+.ohb-takeaway-bar strong {
+  color: var(--ohb-ink);
+}
+
+/* Ch 04: 3-Column Five-Level Register Table */
+.ohb-scenario-block {
+  margin-bottom: 22px;
+}
+
+.ohb-scenario-block h4 {
+  margin: 0 0 10px;
+  font-size: 14.5px;
+  font-weight: 740;
+  color: var(--ohb-ink);
+}
+
+.ohb-level-table {
+  border-left: 2px solid var(--ohb-line-strong);
+  padding-left: 14px;
+}
+
+.ohb-level-row {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.9fr) minmax(190px, 1.15fr) minmax(170px, 1fr);
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--ohb-line);
+  font-size: 12.8px;
+  line-height: 1.48;
+  align-items: start;
+}
+
+.ohb-level-who {
+  color: var(--ohb-muted);
+}
+
+.ohb-level-quote {
+  font-weight: 660;
+  color: var(--ohb-ink);
+}
+
+.ohb-level-shifts {
+  color: var(--ohb-body);
+}
+
+/* Ch 06 Spoken Turns */
+.ohb-spoken-turn {
+  margin-bottom: 10px;
+}
+
+.ohb-spoken-turn:last-child {
+  margin-bottom: 0;
+}
+
+.ohb-spoken-seg {
+  font-size: 12.8px;
+  color: var(--ohb-muted);
+  margin: 2px 0 2px 10px;
+}
+
+.ohb-cues-lead {
+  margin: 14px 0 8px;
+  font-size: 13.5px;
+  color: var(--ohb-body);
+}
+
+.ohb-numbered-list {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 5px;
+  font-size: 13.5px;
+  color: var(--ohb-body);
+}
+
+.ohb-domain-terms-head {
+  margin-top: 12px !important;
+}
+
+/* Ch 13 Sentence Stress Rows */
+.ohb-stress-row {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--ohb-line);
+}
+
+.ohb-stress-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.ohb-stress-line {
+  font-size: 14px;
+  color: var(--ohb-ink);
+}
+
+.ohb-stress-word {
+  font-weight: 800;
+  color: var(--ohb-pine);
+}
+
+.ohb-stress-meaning {
+  margin-top: 2px;
+  font-size: 13.2px;
+  color: var(--ohb-body);
+}
+
+/* More Expressions 2-Column List */
+.ohb-expr-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 26px;
+}
+
+.ohb-expr-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 8px;
+  border-radius: 7px;
+  border: 0;
+  background: transparent;
+  color: var(--ohb-body);
+  font-family: inherit;
+  font-size: 13.4px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.13s ease, color 0.13s ease;
+}
+
+.ohb-expr-item svg {
+  opacity: 0.45;
+  flex: 0 0 auto;
+}
+
+.ohb-expr-item:hover,
+.ohb-expr-item.is-speaking {
+  background: var(--ohb-mint-soft);
+  color: var(--ohb-pine);
+}
+
+.ohb-expr-item:hover svg,
+.ohb-expr-item.is-speaking svg {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   Embedded & Standalone Searchable Dictionaries (182 Slang / 107 Adult)
+   ========================================================================== */
+.ohb-embedded-dict {
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid var(--ohb-line);
+}
+
+.ohb-embedded-dict-head h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 740;
+  color: #214034;
+}
+
+.ohb-search-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0 20px;
+}
+
+.ohb-search-input {
+  width: 100%;
+  max-width: 440px;
+  padding: 9px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--ohb-line-strong);
+  background: #ffffff;
+  color: var(--ohb-ink);
+  font-family: inherit;
+  font-size: 13.5px;
+}
+
+.ohb-search-input:focus {
+  outline: none;
+  border-color: var(--ohb-pine);
+  box-shadow: 0 0 0 3px rgba(36, 83, 63, 0.11);
+}
+
+.ohb-search-clear {
+  padding: 7px 12px;
+  border-radius: 7px;
+  border: 1px solid var(--ohb-line-strong);
+  background: #ffffff;
+  color: var(--ohb-muted);
+  font-family: inherit;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+
+.ohb-dict-section {
+  margin-bottom: 24px;
+}
+
+.ohb-dict-section h4 {
+  margin: 0 0 10px;
+  font-size: 15.5px;
+  font-weight: 740;
+  color: var(--ohb-ink);
+}
+
+.ohb-dict-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 30px;
+}
+
+.ohb-dict-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--ohb-line);
+}
+
+.ohb-dict-entry strong {
+  font-size: 13.5px;
+  font-weight: 720;
+  color: var(--ohb-ink);
+}
+
+.ohb-dict-entry span {
+  font-size: 12.6px;
+  line-height: 1.46;
+  color: var(--ohb-muted);
+}
+
+.ohb-detail-foot {
+  margin-top: 26px;
+  padding-top: 16px;
+  border-top: 1px solid var(--ohb-line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+  color: #b7c0c5;
+}
+
+/* ==========================================================================
+   Original Reference Reader
+   ========================================================================== */
+.ohb-ref-doc {
+  font-size: 14.2px;
+  line-height: 1.66;
+  color: var(--ohb-body);
+}
+
+.ohb-ref-h1 {
+  margin: 24px 0 10px;
+  font-size: 20px;
+  font-weight: 760;
+  color: var(--ohb-ink);
+}
+
+.ohb-ref-h2 {
+  margin: 22px 0 8px;
+  font-size: 16.5px;
+  font-weight: 740;
+  color: #214034;
+}
+
+.ohb-ref-h3 {
+  margin: 16px 0 6px;
+  font-size: 14.5px;
+  font-weight: 720;
+  color: var(--ohb-ink);
+}
+
+.ohb-ref-kv {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--ohb-line);
+  font-size: 13.6px;
+}
+
+.ohb-ref-kv strong {
+  color: var(--ohb-ink);
+}
+
+.ohb-ref-list {
+  margin: 8px 0 14px;
+  padding-left: 20px;
+  display: grid;
+  gap: 6px;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints (Tablet & Mobile)
+   ========================================================================== */
+@media (max-width: 960px) {
+  .ohb-workspace {
+    flex-direction: column;
+  }
+
+  .ohb-rail {
+    display: none;
+  }
+
+  .ohb-mobile-bar {
+    display: block;
+  }
+
+  .ohb-start-hero,
+  .ohb-scene-dialogue,
+  .ohb-pattern-band {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 760px) {
+  .ohb-topic-grid,
+  .ohb-moments-grid,
+  .ohb-moves-grid,
+  .ohb-compare-pair,
+  .ohb-try-grid,
+  .ohb-soft-card-grid,
+  .ohb-dict-grid,
+  .ohb-expr-grid,
+  .ohb-level-row,
+  .ohb-pitch-2x2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ohb-words-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .ohb-word-cell {
+    padding: 0;
+  }
+
+  .ohb-word-cell + .ohb-word-cell {
+    border-left: 0;
+    border-top: 1px solid var(--ohb-line);
+    padding-top: 14px;
+  }
+
+  .ohb-try-right {
+    border-left: 0;
+    border-top: 2px solid var(--ohb-bar);
+    padding-left: 0;
+    padding-top: 14px;
+    min-height: 0;
+  }
+
+  .ohb-flow-4,
+  .ohb-action-3,
+  .ohb-contrast-2,
+  .ohb-dials-3,
+  .ohb-risk-4,
+  .ohb-domains-5 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ohb-flow-step-wrap .ohb-flow-arrow {
+    display: none;
+  }
+
+  .ohb-infer-top,
+  .ohb-story-3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ohb-infer-top .ohb-flow-arrow,
+  .ohb-story-3 .ohb-flow-arrow {
+    text-align: center;
+    transform: rotate(90deg);
+  }
+
+  .ohb-tier-indent-1,
+  .ohb-tier-indent-2 {
+    margin: 0;
+  }
+
+  .ohb-us-schematic {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ohb-region-pill.is-west,
+  .ohb-region-pill.is-midwest,
+  .ohb-region-pill.is-northeast,
+  .ohb-region-pill.is-south,
+  .ohb-region-pill.is-midatlantic {
+    grid-column: auto;
+  }
+
+  .ohb-shift-row {
+    grid-template-columns: 58px minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 6px;
+  }
+}

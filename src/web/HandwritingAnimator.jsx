@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useLanguage } from './Language'
+import { foundationCopy, useFoundationLanguage } from './useFoundationLanguage'
 import Glyph from './Glyph'
 import {
   GUIDES, LETTERS, getLetterStrokes, getStartPosition,
@@ -34,8 +34,8 @@ const strings = {
 }
 
 export default function HandwritingAnimator() {
-  const { language } = useLanguage()
-  const l = strings[language] ?? strings.en
+  const { language, t } = useFoundationLanguage()
+  const l = foundationCopy(strings, language, t)
   const [letter, setLetter] = useState('A')
   const [form, setForm] = useState('capital')
   const [playRun, setPlayRun] = useState(0)

@@ -1,284 +1,286 @@
-import { CourseIndex, CourseDirectory, CourseTree, scrollCourseTop } from './CourseNavigation'
-import { useEffect, useState } from 'react'
+import { ApplicationCourseHeader, CourseLinks, CourseOutline } from './ApplicationCourseHeader'
+import { useEffect, useId } from 'react'
+import { scrollCourseTop } from './CourseNavigation'
 import { useLanguage } from './Language'
-import { academicStages, academicLessons, academicGuidedActivities, riverbend, getAcademicLesson } from './academicCourseData'
-import { academicJapanese } from './academicCourseJa'
-import { readAcademicDraft, saveAcademicDraft, downloadAcademicDraft } from './academicDrafts'
-import './jobs-course.css'
-import './academic-course.css'
+import {
+  ACADEMIC_LESSONS,
+  ACADEMIC_PARTS,
+  getAcademicLesson,
+  getPartLessons,
+  resolveLegacyLessonId,
+} from './academic/curriculum/index.js'
+import {
+  ACADEMIC_PUBLISHING_STANDARDS,
+  ACADEMIC_SCHOLARLY_BIBLIOGRAPHY,
+  ACADEMIC_VERIFIED_PAPERS,
+} from './academic/sourceRegistry.js'
+import AcademicLessonStudio, { isLessonCompleted } from './academic/AcademicLessonStudio.jsx'
+import AcademicLanguageStudio from './academic/AcademicLanguageStudio.jsx'
+import AcademicWorkshopStudio from './academic/AcademicWorkshopStudio.jsx'
+import AcademicSourceRegistry from './academic/AcademicSourceRegistry.jsx'
+import './academic/academic.css'
 
-const repoKey = (kind, id) => 'application-academic-' + kind + (id ? '-' + id : '')
-const text = {
-  en: {
-    back:'Back to Application', title:'Academic & Research Writing',
-    intro:'Read research with care. Learn how scholarly arguments work. Write and revise your own academic English.',
-    begin:'Start from the beginning', resume:'Resume your lesson', overview:'Course overview',
-    stages:'Course stages', study:'Study', practice:'Practice',
-    idea:'Understand the idea', worked:'Worked example', phrases:'Useful academic English',
-    caution:'A common mistake', dossier:'Fictional research case', dataset:'The data',
-    task:'Your writing task', output:'Write in your own words', checklist:'Review your work',
-    review:'Compare with a model response', hide:'Hide model response', model:'One possible response',
-    completed:'Practice marked complete', mark:'Mark practice complete', refine:'Keep revising',
-    prev:'Previous lesson', next:'Next lesson', home:'Back to stages',
-    attempt:'Write your response before comparing it with an example.',
-    checkItems:'Before marking complete, review all three criteria.',
-    empty:'Write a response to complete this practice.',
-    words:'words', saved:'Draft saved on this device', unsaved:'Local storage is unavailable. Copy or export your draft before leaving.',
-    export:'Export draft', done:'practised', count:'lessons practised',
-    guide:'Guided check', guidedWhy:'Why this matters', tryCheck:'Check order',
-    moveUp:'Move up', moveDown:'Move down', correct:'Correct', retry:'Not quite. Try another order.',
-    nextStep:'Go to practice', note:'Course progress records practice, not an externally assessed writing score.',
-    never:'The case is invented and is not a real research publication.',
-    auto:'Your writing stays on this browser unless you export it. Do not enter confidential research data.',
-    outline:'Stage outcome', reviewed:'I reviewed this criterion', nextLesson:'Continue to next lesson',
-    first:'Start this stage', nothing:'No lesson selected', out:'See course overview',
-    noMatch:'No matching lesson. Return to the course overview.',
-    progress:'Progress', canUse:'You can read lessons and practice in any order.',
-    write:'Write here. Use evidence, not memorized formulas.',
-    before:'You can revise your answer even after marking practice complete.'
-  },
-  ja: {
-    back:'Applicationに戻る',title:'Academic & Research Writing',
-    intro:'研究を正確に読み、根拠のある議論を理解し、自分の学術文章を書いて推敲する。',
-    begin:'最初から始める',resume:'続きから学ぶ',overview:'コース一覧',
-    stages:'学習ステージ',study:'学ぶ',practice:'練習',
-    idea:'基本的な考え方',worked:'具体例',phrases:'使える学術英語',
-    caution:'注意する点',dossier:'架空の研究ケース',dataset:'データ',
-    task:'ライティング課題',output:'自分の言葉で書く',checklist:'自分の文章を確認',
-    review:'回答例と比較する',hide:'回答例を閉じる',model:'回答例の一つ',
-    completed:'練習済み',mark:'練習済みにする',refine:'編集を続ける',
-    prev:'前のレッスン',next:'次のレッスン',home:'ステージに戻る',
-    attempt:'まず自分で書いてから回答例を確認しましょう。',
-    checkItems:'完了前に３つの観点を確認してください。',
-    empty:'回答を入力してから完了してください。',
-    words:'語',saved:'下書きはこの端末に保存されます',unsaved:'保存できません。移動する前に文章をコピーまたは書き出してください。',
-    export:'下書きを書き出す',done:'練習済み',count:'レッスン練習済み',
-    guide:'理解度チェック',guidedWhy:'解説',tryCheck:'順序を確認',
-    moveUp:'上へ',moveDown:'下へ',correct:'正解',retry:'まだ違います。順序を変えてみましょう。',
-    nextStep:'練習してみる',note:'進捗は練習の記録であり、文章能力の採点ではありません。',
-    never:'この研究は学習用の架空の例で、実在する論文ではありません。',
-    auto:'文章は書き出さない限り、このブラウザに保存されます。機密研究データを入力しないでください。',
-    outline:'ステージの成果物',reviewed:'この項目を確認した',nextLesson:'次のレッスンへ',
-    first:'このステージを始める',nothing:'レッスンが選択されていません',out:'コース一覧を見る',
-    noMatch:'レッスンが見つかりません。コース一覧に戻ってください。',
-    progress:'進捗',canUse:'どのレッスンからでも学習できます。',
-    write:'自分の言葉で書きましょう。定型文の暗記ではなく、根拠を大切にします。',
-    before:'練習済みにしても、文章は何度でも編集できます。'
+export { ACADEMIC_PARTS, ACADEMIC_LESSONS }
+
+function collectSourceLinks() {
+  const urls = new Set()
+  for (const paper of ACADEMIC_VERIFIED_PAPERS) {
+    if (paper?.url) urls.add(paper.url)
   }
+  if (ACADEMIC_PUBLISHING_STANDARDS.equatorHubUrl) {
+    urls.add(ACADEMIC_PUBLISHING_STANDARDS.equatorHubUrl)
+  }
+  for (const guideline of ACADEMIC_PUBLISHING_STANDARDS.reportingGuidelines || []) {
+    if (guideline?.url) urls.add(guideline.url)
+  }
+  const ethics = ACADEMIC_PUBLISHING_STANDARDS.ethics || {}
+  if (ethics.icmjeAuthorship?.url) urls.add(ethics.icmjeAuthorship.url)
+  if (ethics.creditRoles?.url) urls.add(ethics.creditRoles.url)
+  if (ethics.creditRoles?.standardUrl) urls.add(ethics.creditRoles.standardUrl)
+  if (ethics.copeCorePractices?.url) urls.add(ethics.copeCorePractices.url)
+  if (ethics.declarationOfHelsinki2024?.url) urls.add(ethics.declarationOfHelsinki2024.url)
+  if (ethics.oriMisconduct?.url) urls.add(ethics.oriMisconduct.url)
+  for (const policy of ACADEMIC_PUBLISHING_STANDARDS.aiPolicies || []) {
+    if (policy?.url) urls.add(policy.url)
+  }
+  for (const entry of ACADEMIC_SCHOLARLY_BIBLIOGRAPHY) {
+    if (entry?.url) urls.add(entry.url)
+  }
+  return Array.from(urls)
 }
-const countWords = value => value.trim() ? value.trim().split(/\s+/u).length : 0
 
-function GuidedCheck({ item, locale }) {
-  const [answer, setAnswer] = useState(null)
-  const [items, setItems] = useState(item.kind === 'order' ? item.items.map((label,index)=>({label,index})) : [])
-  const [checked, setChecked] = useState(false)
-  const ja = locale === 'ja'
-  const t = text[locale]
-  const move = (from, direction) => {
-    const to = from + direction
-    if (to < 0 || to >= items.length) return
-    setItems(previous => {
-      const next = [...previous]
-      const tmp = next[from]; next[from] = next[to]; next[to] = tmp
-      return next
-    })
-    setChecked(false)
-  }
-  const correct = item.kind === 'order' && items.every((part,i) => part.index === item.correct[i])
-  return <section className="ac-guided" aria-label={t.guide}>
-    <p className="jc-kicker">{t.guide}</p>
-    <h3>{item.question}</h3>
-    {item.kind === 'choice' ?
-      <div className="ac-guided-options">{item.options.map((option,i)=>
-        <button key={i} type="button" onClick={()=>setAnswer(i)}
-          aria-pressed={answer === i} className={'ac-option' + (answer === i ? ' is-picked' : '')}>
-          <span className="ac-option-number">{String.fromCharCode(65+i)}</span>{option}
-        </button>)}</div> :
-      <div className="ac-sort" role="list" aria-label={item.question}>{items.map((part,i)=>
-        <div role="listitem" className="ac-sort-row" key={part.index}>
-          <span className="ac-sort-index">{i+1}.</span><span className="ac-sort-label">{part.label}</span>
-          <div className="ac-sort-actions">
-            <button type="button" aria-label={t.moveUp+': '+part.label} disabled={i===0} onClick={()=>move(i,-1)}>↑</button>
-            <button type="button" aria-label={t.moveDown+': '+part.label} disabled={i===items.length-1} onClick={()=>move(i,1)}>↓</button>
-          </div>
-        </div>)}
-        <button type="button" className="jc-secondary ac-check-order" onClick={()=>setChecked(true)}>{t.tryCheck}</button>
-      </div>
+export const sourceLinks = collectSourceLinks()
+
+function parseStageProp(rawStage) {
+  if (Number.isInteger(rawStage) && rawStage >= 1) return rawStage
+  if (typeof rawStage !== 'string') return null
+  const cleaned = rawStage.trim().replace(/^s/i, '')
+  const parsed = Number.parseInt(cleaned, 10)
+  return Number.isInteger(parsed) && parsed >= 1 ? parsed : null
+}
+
+function resolveDocumentTitle(route, resolvedLesson, isJa) {
+  const section = route?.section || 'home'
+  if (section === 'lesson' && resolvedLesson) {
+    if (isJa) {
+      const modeLabel = route?.mode === 'practice' ? '実践' : '学ぶ'
+      const lessonTitle = resolvedLesson.jaTitle || resolvedLesson.title
+      return `レッスン ${resolvedLesson.id}: ${lessonTitle} (${modeLabel}) | Artico 学術・研究ライティング`
     }
-    {(answer !== null || checked) && <div role="status" className="ac-check-feedback">
-      <strong>{(item.kind==='choice' ? answer === item.correct : correct) ? '✓ '+t.correct : t.retry}</strong>
-      <p>{t.guidedWhy}: {item.why}</p>
-    </div>}
-    {ja && <p className="ac-guide-note" lang="ja">選択や順序を確認したら、下の文章作成にも挑戦しましょう。</p>}
-  </section>
+    const modeLabel = route?.mode === 'practice' ? 'Practice' : 'Study'
+    return `Lesson ${resolvedLesson.id}: ${resolvedLesson.title} (${modeLabel}) | Artico Academic Writing`
+  }
+  if (section === 'language') {
+    return isJa
+      ? 'アカデミック英語スタジオ | Artico 学術・研究ライティング'
+      : 'Academic Language Studio | Artico Academic & Research Writing'
+  }
+  if (section === 'workshops') {
+    return isJa
+      ? '長編ライティング・ワークショップ | Artico 学術・研究ライティング'
+      : 'Longitudinal Writing Workshops | Artico Academic & Research Writing'
+  }
+  if (section === 'sources') {
+    return isJa
+      ? '検証済み論文・動画・出版基準レジストリ | Artico 学術・研究ライティング'
+      : 'Verified Source, Papers & Video Registry | Artico Academic & Research Writing'
+  }
+  return isJa
+    ? '学術・研究ライティング | Artico'
+    : 'Academic & Research Writing | Artico'
 }
 
-function FictionalCase({ t }) {
-  const [open,setOpen] = useState(false)
-  return <section className="ac-case">
-    <button type="button" className="ac-case-toggle" aria-expanded={open} onClick={()=>setOpen(!open)}>
-      <span><span className="ac-case-kicker">{t.dossier}</span><strong>{riverbend.name}</strong></span>
-      <span aria-hidden="true">{open ? '−' : '+'}</span>
-    </button>
-    {open && <div className="ac-case-body">
-      <p>{riverbend.background}</p>
-      <div className="ac-dataset" aria-label={t.dataset}>
-        <div><strong>Checklist class</strong><span>29 / 40</span><strong>72.5%</strong></div>
-        <div><strong>Comparison class</strong><span>24 / 40</span><strong>60%</strong></div>
-      </div>
-      <p><strong>Interpretation:</strong> {riverbend.result}</p>
-      <p><strong>Limitation:</strong> {riverbend.limitation}</p>
-      <small>{riverbend.disclaimer}</small>
-    </div>}
-  </section>
-}
-
-export default function AcademicCourse({ learning, update }) {
+function CourseOverviewHub({ learning, update, invalidLessonRequested }) {
   const { language } = useLanguage()
-  const locale = language === 'ja' ? 'ja' : 'en'
-  const ja = locale === 'ja'
-  const t = text[locale]
-  const responses = learning.responses || {}
-  const storedLocation = responses[repoKey('location')]
-  const [active,setActive] = useState(null)
-  const [mode,setMode] = useState('study')
-  const [draft,setDraft] = useState(() => active ? readAcademicDraft(window.localStorage,active) : '')
-  const [stored,setStored] = useState(true)
-  const [showModel,setShowModel] = useState(false)
-  const [review,setReview] = useState([false,false,false])
-  const [warning,setWarning] = useState('')
-  const current = active ? getAcademicLesson(active) : null
-  const stage = current ? academicStages.find(s=>s.id===current.stage) : null
-  const guided = current && academicGuidedActivities[current.id]
-  const setResponse = (key,value) => update(prev=>({...prev,responses:{...prev.responses,[key]:value}}))
-  const select = (id,tab='study') => {
-    if(!getAcademicLesson(id)) return
-    setActive(id);setMode(tab)
-    setDraft(readAcademicDraft(window.localStorage,id))
-    setStored(true);setShowModel(false);setReview([false,false,false]);setWarning('')
-    setResponse(repoKey('location'),id);scrollCourseTop()
-  }
-  const home = () => {
-    setActive(null);setWarning('');setResponse(repoKey('location'),'');scrollCourseTop()
-  }
-  const edit = value => {
-    const limited=value.slice(0,16000)
-    setDraft(limited)
-    setStored(saveAcademicDraft(window.localStorage,active,limited))
-    if(warning) setWarning('')
-  }
-  const finish = () => {
-    if (!draft.trim()) {setWarning(t.empty);return}
-    if (review.some(value=>!value)) {setWarning(t.checkItems);return}
-    setWarning('')
-    setResponse(repoKey('done',active),'1')
-  }
-  const navigateTab = tab => {setMode(tab);setWarning('');scrollCourseTop()}
-  const index=academicLessons.findIndex(l=>l.id===active)
-  const currentJa=academicJapanese[active] || null
+  const isJa = language === 'ja'
 
-  useEffect(()=>{document.title=current ? current.title+' · Artico' : 'Academic & Research Writing · Artico'},[current])
-  if(!current)return <CourseIndex title={t.title}>
-    {getAcademicLesson(storedLocation) && <CourseDirectory label={t.resume} items={[{
-      id:'resume', title:t.resume, summary:getAcademicLesson(storedLocation).title, icon:'book', wide:true, onClick:() => select(storedLocation),
-    }]}/>}
+  const goalInputId = useId()
 
-    <CourseTree label={t.stages} groups={academicStages.map((stage, index) => ({
-      id:stage.id, title:ja ? stage.ja : stage.title, icon:'school', open:index === 0,
-      items:academicLessons.filter(lesson => lesson.stage === stage.id).map(lesson => ({ id:lesson.id, number:lesson.id, title:ja ? lesson.ja : lesson.title, onClick:() => select(lesson.id) })),
-    }))}/>
-  </CourseIndex>
+  const responses = learning?.responses || {}
+  const storedGoal = responses['application-academic-goal'] || ''
+  const storedLocation = responses['application-academic-location'] || ''
 
-  return <div className="aw-page jc-page ac-page">
-    <nav className="jc-crumb" aria-label={ja?'現在の学習位置':'Course position'}>
-      <button type="button" onClick={home}>← {t.overview}</button><span>/</span>
-      <span>{ja?stage.ja:stage.title}</span><span>/</span><span>{current.id}</span>
-    </nav>
-    <div className="jc-layout">
-      <aside className="jc-sidebar" aria-label={t.stages}>
-        <p className="jc-side-label">{t.stages}</p>
-        {academicStages.map(s=><div key={s.id}>
-          <button type="button" onClick={()=>select(academicLessons.find(l=>l.stage===s.id).id)}
-            className={'jc-side-unit '+(s.id===stage.id?'is-active':'')}>
-            {s.id}. {ja?s.ja:s.title}</button>
-          {stage.id===s.id && <div className="jc-side-lessons">
-            {academicLessons.filter(l=>l.stage===s.id).map(l=><button type="button"
-              key={l.id} onClick={()=>select(l.id)} aria-current={l.id===active?'page':undefined}
-              className={'jc-side-lesson '+(active===l.id?'is-current':'')}>
-              {responses[repoKey('done',l.id)]==='1'?'✓ ':''}{l.id} {ja?l.ja:l.title}
-            </button>)}
-          </div>}
-        </div>)}
-      </aside>
-      <div className="jc-main ac-main">
-        <p className="ap-eyebrow">{ja?'ステージ':'STAGE'} {stage.id} / 06 · {current.id}</p>
-        <h1>{current.title}</h1>
-        {ja && <p lang="ja" className="ac-lesson-ja">{current.ja}</p>}
-        <p className="jc-question">{current.question}</p>
-        <div className="jc-switch" role="group" aria-label={ja?'学習モード':'Learning mode'}>
-          <button type="button" aria-pressed={mode==='study'} className={mode==='study'?'is-active':''} onClick={()=>navigateTab('study')}>{t.study}</button>
-          <button type="button" aria-pressed={mode==='practice'} className={mode==='practice'?'is-active':''} onClick={()=>navigateTab('practice')}>
-            {t.practice} {responses[repoKey('done',active)]==='1'?'✓':''}
-          </button>
+  const resumeLessonId = resolveLegacyLessonId(storedLocation)
+  const resumeLesson = resumeLessonId ? getAcademicLesson(resumeLessonId) : null
+
+  const completedCount = ACADEMIC_LESSONS.filter((lesson) => isLessonCompleted(lesson, responses)).length
+  const overviewLesson = resumeLesson || ACADEMIC_LESSONS[0]
+
+  const handleGoalChange = (value) => {
+    if (typeof update !== 'function') return
+    update((prev) => ({
+      ...prev,
+      responses: {
+        ...(prev?.responses || {}),
+        'application-academic-goal': value,
+      },
+    }))
+  }
+
+  return (
+    <div className="aw2-page aw2-stack ac-home">
+      <ApplicationCourseHeader
+        trackId="academic"
+        primary={resumeLesson
+          ? { href: `#/application/academic/lesson/${resumeLesson.id}/study`,
+              label: isJa ? `レッスン${Number(resumeLesson.id)}の続きへ` : `Resume lesson ${Number(resumeLesson.id)}` }
+          : { href: '#/application/academic/lesson/01/study', label: isJa ? 'レッスン1を始める' : 'Start lesson 1' }}
+        detail={isJa ? overviewLesson.jaTitle || overviewLesson.title : overviewLesson.title}
+      />
+
+      {invalidLessonRequested && (
+        <div className="aw2-callout aw2-callout-amber" role="status">
+          <strong className="aw2-callout-title">
+            {isJa ? '指定されたレッスンが見つかりません' : 'Requested Lesson Not Found'}
+          </strong>
+          <p style={{ margin: 0, fontSize: '0.9rem' }}>
+            {isJa
+              ? '下の10パート・32レッスンのカリキュラム一覧から学習したいレッスンを選んでください。'
+              : 'Select any lesson from the 10-Part / 32-Lesson Curriculum Map below to begin or continue.'}
+          </p>
         </div>
-        {mode==='study'?<div className="jc-reading">
-          <section className="jc-section">
-            <h2>{t.idea}</h2>
-            {ja && currentJa && <p lang="ja" className="jc-ja-summary">{currentJa.summary}</p>}
-            <p>{current.idea}</p>
-          </section>
-          <section className="jc-example"><p className="jc-kicker">{t.worked}</p><p className="jc-preline">{current.example}</p></section>
-          <section className="jc-phrase"><div><p className="jc-kicker">{t.phrases}</p><strong lang="en">{current.language}</strong></div></section>
-          <section className="jc-caution"><strong>{t.caution}</strong><p>{current.caution}</p></section>
-          <FictionalCase t={t}/>
-          <button type="button" className="jc-primary jc-wide" onClick={()=>navigateTab('practice')}>{t.nextStep} →</button>
-        </div>:<div className="jc-reading">
-          <FictionalCase t={t}/>
-          {guided && <GuidedCheck key={current.id} item={guided} locale={locale}/>}
-          <section className="jc-section">
-            <h2>{t.task}</h2>
-            {ja && currentJa?.task && <p lang="ja" className="jc-ja-summary">{currentJa.task}</p>}
-            <p>{current.task}</p>
-            <p className="jc-small">{t.never}</p>
-          </section>
-          <label className="jc-answer-label" htmlFor="ac-draft">{t.output}</label>
-          <textarea id="ac-draft" className="jc-answer ac-answer" rows={11} value={draft}
-            onChange={e=>edit(e.target.value)} placeholder={t.write} maxLength={16000}/>
-          <div className="ac-draft-tools">
-            <span role="status" className={stored?'':'ac-storage-error'}>{stored?t.saved:t.unsaved}</span>
-            <span>{countWords(draft)} {t.words}</span>
-            <button type="button" className="jc-plain" onClick={()=>downloadAcademicDraft(current,draft)} disabled={!draft.trim()}>{t.export}</button>
-          </div>
-          <section className="ac-criteria"><h3>{t.checklist}</h3>
-            {current.criteria.map((criterion,i)=><label key={i} className="ac-criterion">
-              <input type="checkbox" checked={review[i]} onChange={e=>setReview(previous=>previous.map((v,j)=>i===j?e.target.checked:v))}/>
-              <span>{criterion}</span>
-            </label>)}
-          </section>
-          <section className="jc-feedback">
-            <button type="button" className="jc-plain" onClick={()=>setShowModel(!showModel)} disabled={!draft.trim()}>
-              {showModel?t.hide:t.review} {showModel?'−':'+'}
-            </button>
-            {!draft.trim() && <p className="jc-small">{t.attempt}</p>}
-            {showModel && <div><p className="jc-kicker">{t.model}</p><p className="jc-preline">{current.model}</p>
-              <p className="jc-small">{t.before}</p></div>}
-          </section>
-          {warning && <p className="jc-warning" role="alert">{warning}</p>}
-          <button type="button" className="jc-primary jc-wide" onClick={finish}>
-            {responses[repoKey('done',active)]==='1'?'✓ '+t.completed:t.mark}
-          </button>
-          <p className="jc-small">{t.note} {t.auto}</p>
-        </div>}
-        <details className="jc-workbook"><summary>{t.outline}</summary><strong>{stage.artifact}</strong><p>{stage.promise}</p></details>
-        <div className="jc-footer">
-          <button type="button" className="jc-secondary" onClick={()=>index>0?select(academicLessons[index-1].id):home()}>
-            ← {index>0?t.prev:t.home}
-          </button>
-          {index<academicLessons.length-1?
-            <button type="button" className="jc-secondary" onClick={()=>select(academicLessons[index+1].id)}>{t.next} →</button>:
-            <button type="button" className="jc-secondary" onClick={home}>{t.home} →</button>}
-        </div>
+      )}
+
+      <div className="ac-course-plan">
+        <CourseOutline
+          jump={{ id: "academic-tools", label: isJa ? '研究執筆のツール' : 'Writing and research tools' }}
+          title={isJa ? 'カリキュラム' : 'Course outline'}
+          detail={isJa
+            ? `全${ACADEMIC_PARTS.length}部・${ACADEMIC_LESSONS.length}レッスン`
+            : `${ACADEMIC_PARTS.length} parts · ${ACADEMIC_LESSONS.length} lessons`}
+          groups={ACADEMIC_PARTS.map((part) => {
+            const lessons = getPartLessons(part.id)
+            const practiced = lessons.filter((lesson) => isLessonCompleted(lesson, responses)).length
+            return {
+              id: part.id,
+              title: isJa ? part.jaTitle : part.title,
+              open: lessons.some((lesson) => lesson.id === overviewLesson.id),
+              description: <>{isJa ? part.jaSummary : part.summary}<br />{isJa ? part.jaOutcome : part.outcome}</>,
+              detail: practiced > 0
+                ? (isJa ? `${practiced}/${lessons.length}件練習済み` : `${practiced}/${lessons.length} practiced`)
+                : (isJa ? `${lessons.length}課` : `${lessons.length} lessons`),
+              items: lessons.map((lesson) => ({
+                number: lesson.id,
+                title: isJa ? lesson.jaTitle || lesson.title : lesson.title,
+                description: isJa ? lesson.jaSubtitle || lesson.subtitle : lesson.subtitle,
+                detail: [
+                  lesson.estMinutes && (isJa ? `${lesson.estMinutes}分` : `${lesson.estMinutes} min`),
+                  isLessonCompleted(lesson, responses) && (isJa ? '練習済み' : 'Practiced'),
+                ].filter(Boolean).join(' · '),
+                href: `#/application/academic/lesson/${lesson.id}/study`,
+                secondary: { href: `#/application/academic/lesson/${lesson.id}/practice`, label: isJa ? '実践' : 'Practice' },
+              })),
+            }
+          })}
+        />
+        <CourseLinks id="academic-tools" title={isJa ? '研究執筆のツール' : 'Writing and research tools'} items={[
+          { href: '#/application/academic/language', title: isJa ? '学術英語の表現' : 'Academic Language Studio',
+            description: isJa ? '主張を支える動詞や、根拠に合った言い回しを選びます。' : 'Find the right reporting verb or phrase for the claim you want to make.' },
+          { href: '#/application/academic/workshops', title: isJa ? '論文執筆ワークショップ' : 'Manuscript workshops',
+            description: isJa ? '研究データから論文の各セクションを組み立てます。' : 'Draft a paper section by section using a simulated research dataset.' },
+          { href: '#/application/academic/sources', title: isJa ? '論文と参考資料' : 'Papers and references',
+            description: isJa ? '公開論文や大学講義、執筆・出版ガイドラインを参照します。' : 'Browse open papers, university lectures, and publishing guidelines.' },
+        ]} />
       </div>
+      <details className="ac-options">
+        <summary>{isJa ? '執筆目標と進捗' : 'My writing goal and progress'}</summary>
+        <div className="ac-goal">
+          <label htmlFor={goalInputId}>{isJa ? '今取り組んでいる執筆目標' : 'What are you working on?'}</label>
+          <input id={goalInputId} className="aw2-input" type="text" maxLength={300}
+            value={storedGoal} onChange={(event) => handleGoalChange(event.target.value)}
+            placeholder={isJa ? '例：最初の論文のMethodsを書く' : 'e.g., Draft the methods section of my first paper'} />
+          <label>
+            {isJa ? `${ACADEMIC_LESSONS.length}レッスン中${completedCount}件練習済み` : `${completedCount} of ${ACADEMIC_LESSONS.length} lessons practiced`}
+            <progress value={completedCount} max={ACADEMIC_LESSONS.length} />
+          </label>
+        </div>
+      </details>
+
+      <footer className="aw2-colophon">
+        {isJa
+          ? '下書きはこのブラウザ内に保存されます。実例論文は検証済み CC BY 4.0 オープンアクセス本文、ワークショップのデータセットは練習用の模擬事例です。'
+          : 'Drafts save locally in this browser. Published exemplars draw from verified CC BY 4.0 full texts; workshop datasets are simulated for practice.'}
+      </footer>
     </div>
-  </div>
+  )
+}
+
+export default function AcademicCourse({ route, learning, update }) {
+  const { language } = useLanguage()
+  const isJa = language === 'ja'
+  const safeLearning = learning || { responses: {} }
+  const safeUpdate = typeof update === 'function' ? update : () => {}
+  const section = route?.section || 'home'
+
+  const resolvedLesson = section === 'lesson' ? getAcademicLesson(route?.lesson) : null
+  const invalidLessonRequested =
+    Boolean(route?.invalidLesson) || (section === 'lesson' && !resolvedLesson)
+
+  useEffect(() => {
+    if (typeof document !== 'undefined') {
+      document.title = resolveDocumentTitle(route, resolvedLesson, isJa)
+    }
+  }, [route?.path, section, route?.lesson, route?.mode, route?.fn, route?.tab, route?.case, route?.stage, resolvedLesson, language])
+
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      scrollCourseTop()
+    }
+  }, [section, route?.lesson, route?.mode, route?.fn, route?.tab])
+
+  if (section === 'lesson' && resolvedLesson) {
+    return (
+      <AcademicLessonStudio
+        lesson={resolvedLesson}
+        mode={route?.mode === 'practice' ? 'practice' : 'study'}
+        learning={safeLearning}
+        update={safeUpdate}
+      />
+    )
+  }
+
+  if (section === 'language') {
+    return (
+      <AcademicLanguageStudio
+        initialFunctionId={route?.fn}
+        initialTab={route?.tab}
+      />
+    )
+  }
+
+  if (section === 'workshops') {
+    return (
+      <AcademicWorkshopStudio
+        initialCase={route?.case || ''}
+        initialStage={parseStageProp(route?.stage)}
+        learning={safeLearning}
+        update={safeUpdate}
+        onSelectWorkshop={(slug, step) => {
+          if (typeof window !== 'undefined') {
+            window.location.hash =
+              '#/application/academic/workshops?case=' +
+              encodeURIComponent(slug) +
+              '&stage=' +
+              encodeURIComponent(String(step))
+          }
+        }}
+      />
+    )
+  }
+
+  if (section === 'sources') {
+    return (
+      <AcademicSourceRegistry
+        initialTab={route?.tab}
+      />
+    )
+  }
+
+  return (
+    <CourseOverviewHub
+      learning={safeLearning}
+      update={safeUpdate}
+      invalidLessonRequested={invalidLessonRequested}
+    />
+  )
 }

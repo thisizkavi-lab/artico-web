@@ -6,6 +6,7 @@
 import { DIAGRAM_IDS } from './diagramManifest.js'
 import { MEDIA_SLOTS } from './mediaManifest.js'
 import { WORD_BANKS } from './wordBanks.js'
+import { LAB_IDS } from '../ielts-labs/labData.js'
 
 export const STUDY_AREAS = ['overview', 'listening', 'reading', 'writing', 'speaking']
 export const STUDY_TRACKS = ['academic', 'shared', 'gt']
@@ -28,6 +29,7 @@ export const BLOCK_TYPES = [
   'diagnosticCheck',
   'selfCheck',
   'workbookPrompt',
+  'interactiveLab',
 ]
 
 export const CALLOUT_VARIANTS = ['requirement', 'method', 'option', 'trap']
@@ -273,6 +275,15 @@ export function validateBlock(block, index, unitId = 'unknown') {
       }
       if (!block.label || typeof block.label !== 'string') {
         throw new Error(`Unit ${unitId} workbookPrompt requires a label string.`)
+      }
+      break
+
+    case 'interactiveLab':
+      if (!block.labId || typeof block.labId !== 'string') {
+        throw new Error(`Unit ${unitId} interactiveLab requires a labId string.`)
+      }
+      if (!LAB_IDS.includes(block.labId)) {
+        throw new Error(`Unit ${unitId} interactiveLab "${block.labId}" is not registered in LAB_IDS.`)
       }
       break
 

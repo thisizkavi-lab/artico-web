@@ -1,20 +1,21 @@
 import { lazy, Suspense, useEffect, useLayoutEffect, useState } from 'react'
 import { useLanguage } from './Language'
 import { shouldShowLanding } from './learning'
+import { isArticoIOS } from './iosCourseHost'
 import Landing from './Landing'
 import './english-shell.css'
 
 const LearningApp = lazy(() => import('./ArticoWeb'))
 
 function readEntry() {
-  return { landing: shouldShowLanding(window.location.hash) }
+  return { landing: !isArticoIOS && shouldShowLanding(window.location.hash) }
 }
 
 // A bookmarked Home URL should still introduce the public landing page on a
 // fresh visit. In-app navigation to #/home remains unchanged.
 function readInitialEntry() {
   const initialPath = window.location.hash.slice(1).split('?')[0].replace(/\/$/, '')
-  if (initialPath === '/home') {
+  if (!isArticoIOS && initialPath === '/home') {
     window.history.replaceState(
       window.history.state,
       '',

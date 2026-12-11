@@ -17,6 +17,7 @@ import {
 import { GLOSSARY } from './ielts-study/glossary.js'
 import { DIAGRAM_IDS } from './ielts-study/diagramManifest.js'
 import { MEDIA_SLOTS } from './ielts-study/mediaManifest.js'
+import { IELTS_LABS, LAB_IDS } from './ielts-labs/labData.js'
 import { ieltsStudyPath } from './ieltsNavigation.js'
 import { parseRoute } from './learning.js'
 import { validateBlock } from './ielts-study/schema.js'
@@ -295,14 +296,14 @@ test('VIS01 & VIS02: All 23 diagrams defined with >= 8 vector primitives, Artico
   }
 })
 
-test('VIS03: Exactly 10 media slots are defined with transcripts and audio files exist', () => {
+test('VIS03: All 10 media slots are active with synchronized transcripts and local audio files', () => {
   const slots = Object.values(MEDIA_SLOTS)
   assert.equal(slots.length, 10, 'Must define exactly 10 media slots')
   const readySlots = slots.filter((s) => s.status === 'ready')
   const reservedSlots = slots.filter((s) => s.status === 'reserved')
 
-  assert.equal(readySlots.length, 2, 'Exactly 2 ready media slots')
-  assert.equal(reservedSlots.length, 8, 'Exactly 8 reserved media slots')
+  assert.equal(readySlots.length, 10, 'All 10 media slots must now be active and ready')
+  assert.equal(reservedSlots.length, 0, 'No reserved placeholder media slots should remain')
 
   const referencedSlots = new Set()
   for (const u of ALL_STUDY_UNITS) {
@@ -383,4 +384,44 @@ test('ROUTING & GT SEPARATION: Study path generation and General Training isolat
   assert.ok(gtIds.includes('w-gt-purpose-reader-register'))
   assert.ok(gtIds.includes('w-gt-structure-openings-details'))
   assert.ok(gtIds.includes('w-gt-conventions-informal-check'))
+})
+
+test('LAB01: All 14 skill-native interactive Study labs are embedded and backed by local audio', () => {
+  assert.equal(LAB_IDS.length, 14, 'Must define 14 flagship interactive Study labs')
+  const referenced = new Set()
+  for (const unit of ALL_STUDY_UNITS) {
+    for (const block of unit.blocks) {
+      if (block.type === 'interactiveLab') referenced.add(block.labId)
+    }
+  }
+  for (const id of LAB_IDS) {
+    assert.ok(referenced.has(id), `Interactive lab "${id}" is never embedded in a Study unit`)
+    const lab = IELTS_LABS[id]
+    if (lab.src) {
+      assert.ok(fs.existsSync(path.join(ROOT, 'public', lab.src)), `Missing audio for lab ${id}: ${lab.src}`)
+    }
+    for (const clip of lab.clips || []) {
+      assert.ok(fs.existsSync(path.join(ROOT, 'public', clip.src)), `Missing clip audio for lab ${id}: ${clip.src}`)
+    }
+    for (const clip of lab.audioClips || []) {
+      assert.ok(fs.existsSync(path.join(ROOT, 'public', clip.src)), `Missing speaking audio for lab ${id}: ${clip.src}`)
+    }
+    const qSets = lab.clips ? lab.clips.flatMap((c) => c.questions || []) : (lab.questions || [])
+    for (const q of qSets) {
+      assert.ok(q.answer && typeof q.answer === 'string', `Lab ${id} question ${q.id} missing answer`)
+      if (q.options) {
+        assert.ok(q.options.includes(q.answer), `Lab ${id} question ${q.id} answer "${q.answer}" not in options`)
+      }
+      if (q.paragraphId && lab.paragraphs) {
+        const para = lab.paragraphs.find((p) => p.id === q.paragraphId)
+        assert.ok(para, `Lab ${id} question ${q.id} references missing paragraph ${q.paragraphId}`)
+        if (q.evidenceQuote) {
+          assert.ok(
+            para.text.toLowerCase().includes(q.evidenceQuote.toLowerCase()),
+            `Lab ${id} question ${q.id} evidenceQuote must match paragraph text verbatim`
+          )
+        }
+      }
+    }
+  }
 })

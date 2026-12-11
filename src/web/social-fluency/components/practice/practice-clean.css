@@ -1,0 +1,858 @@
+/* --------------------------------------------------------------------------
+   Clean, Uncongested Practice Section
+   Visual Picture + Phrase Cards · Zero Redundant Study Explanations
+   -------------------------------------------------------------------------- */
+
+.prac-clean-root {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ==========================================================================
+   1. UNIFIED PHRASE PICKER CARD
+   ========================================================================== */
+
+.prac-picker-card {
+  background: #ffffff;
+  border: 1px solid var(--ar-study-line, #dce5f0);
+  border-radius: 20px;
+  padding: 22px 24px 24px;
+  box-shadow: 0 6px 22px rgba(20, 34, 56, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.prac-picker-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.prac-picker-title-wrap h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 680;
+  letter-spacing: -0.015em;
+  color: #1b2a3d;
+}
+
+.prac-start-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 18px !important;
+  border-radius: 999px !important;
+  font-size: 14px;
+  font-weight: 620;
+}
+
+/* Single-Row Compact Filter & Search Toolbar */
+.prac-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  padding-bottom: 4px;
+}
+
+.prac-scope-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.prac-pill,
+.ip-page .prac-pill {
+  appearance: none;
+  border: 1px solid #dde6f1;
+  background: #f6f9fc;
+  color: #4b5e73;
+  font-size: 12.5px;
+  font-weight: 600;
+  min-height: 34px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.prac-pill span {
+  font-size: 11.5px;
+  opacity: 0.72;
+  font-variant-numeric: tabular-nums;
+}
+
+.prac-pill:hover,
+.ip-page .prac-pill:hover {
+  background: #edf3fb;
+  border-color: #c5d6ec;
+}
+
+.prac-pill.is-active,
+.ip-page .prac-pill.is-active {
+  background: #e9f1ff;
+  border-color: #84a8e8;
+  color: #1d499e;
+}
+
+.prac-toolbar-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.prac-search {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid #dbe4ef;
+  background: #fbfcfe;
+  color: #7b8b9c;
+  min-width: 180px;
+}
+
+.prac-search:focus-within {
+  border-color: #5b87d6;
+  background: #ffffff;
+  box-shadow: 0 0 0 2px rgba(49, 95, 202, 0.12);
+}
+
+.prac-search input {
+  border: 0;
+  background: transparent;
+  outline: none !important;
+  font-size: 13px;
+  color: #1e2d3d;
+  width: 100%;
+  min-width: 0;
+}
+
+.prac-quick-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.prac-quick-links button,
+.ip-page .prac-quick-links button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 4px 2px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #3d63b8;
+  cursor: pointer;
+}
+
+.prac-quick-links button:hover:not(:disabled) {
+  text-decoration: underline;
+}
+
+.prac-quick-links button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* ==========================================================================
+   2. VISUAL PHRASE TILES (Picture + Phrase Only)
+   ========================================================================== */
+
+.prac-visual-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 14px;
+}
+
+.prac-phrase-tile {
+  background: #ffffff;
+  border: 1.5px solid #e2eaf3;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition:
+    border-color 0.16s ease,
+    box-shadow 0.16s ease,
+    transform 0.14s ease;
+}
+
+.prac-phrase-tile:hover {
+  border-color: #b4c8e6;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(20, 38, 68, 0.06);
+}
+
+.prac-phrase-tile.is-selected {
+  border-color: #4f7dd1;
+  background: #fbfdff;
+  box-shadow: 0 4px 14px rgba(45, 92, 184, 0.08);
+}
+
+.prac-tile-media {
+  position: relative;
+  height: 122px;
+  background: #faf8f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid #eef2f7;
+}
+
+.prac-phrase-tile.is-selected .prac-tile-media {
+  background: #f5f8fe;
+}
+
+.prac-art-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.prac-art-wrap svg {
+  width: auto;
+  max-width: 100%;
+  height: 100%;
+  max-height: 106px;
+  display: block;
+}
+
+/* Subtle Rating Status Dot (Top-Left of Card) */
+.prac-tile-status-dot {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #ffffff;
+}
+
+.prac-tile-status-dot.is-needs-work {
+  background: #d9822b;
+}
+
+.prac-tile-status-dot.is-practicing {
+  background: #3b6fd4;
+}
+
+.prac-tile-status-dot.is-comfortable {
+  background: #2f855a;
+}
+
+/* Circular Selection Check (Top-Right of Card) */
+.prac-tile-check-wrap {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.prac-tile-check-wrap input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.prac-tile-check {
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  border: 1.5px solid #c3d0df;
+  background: rgba(255, 255, 255, 0.92);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.prac-phrase-tile.is-selected .prac-tile-check {
+  background: #2f65cb;
+  border-color: #2f65cb;
+}
+
+/* Clean Phrase + Audio Row */
+.prac-tile-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 13px 13px;
+  flex: 1;
+}
+
+.prac-tile-phrase {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.38;
+  color: #1b2a3d;
+  min-width: 0;
+}
+
+.prac-tile-audio,
+.ip-page .prac-tile-audio {
+  appearance: none;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #e0e8f2;
+  background: #f5f8fc;
+  color: #3a5885;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.prac-tile-audio:hover,
+.ip-page .prac-tile-audio:hover {
+  background: #e7effc;
+  border-color: #b7cdf0;
+  color: #1f4da3;
+}
+
+/* ==========================================================================
+   3. CLEAN SINGLE-CARD FOCUS SESSION (Picture + Phrase + Core Controls)
+   ========================================================================== */
+
+.prac-focus-wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.prac-focus-counter {
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #556678;
+}
+
+.prac-focus-card,
+.ip-page .prac-focus-card {
+  border-radius: 20px !important;
+  border: 1px solid var(--ar-study-line, #dce5f0) !important;
+  box-shadow: 0 8px 26px rgba(20, 34, 56, 0.05) !important;
+  padding: 18px 28px 26px !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.prac-focus-top-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.prac-hide-pill,
+.ip-page .prac-hide-pill {
+  appearance: none;
+  border: 1px solid #dde6f1;
+  background: #f7f9fc;
+  color: #4b5e73;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 12px;
+  min-height: 32px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.prac-hide-pill:hover,
+.ip-page .prac-hide-pill:hover {
+  background: #edf3fb;
+}
+
+.prac-focus-artwork {
+  width: min(100%, 236px);
+  height: 148px;
+  margin: 2px auto 0;
+}
+
+.prac-focus-artwork svg {
+  max-height: 148px;
+  width: auto;
+  max-width: 100%;
+}
+
+.prac-focus-phrase,
+.ip-page .prac-focus-phrase {
+  font-size: clamp(24px, 3.6vw, 31px) !important;
+  line-height: 1.36 !important;
+  min-height: 64px !important;
+  margin: 2px auto 4px !important;
+}
+
+.prac-audio-row {
+  margin-top: 2px;
+}
+
+/* Integrated Compact Self-Rating Pills */
+.prac-rating-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-top: 12px;
+  margin-top: 4px;
+  width: 100%;
+  border-top: 1px solid #eef2f7;
+}
+
+.prac-rate-pill,
+.ip-page .prac-rate-pill {
+  appearance: none;
+  border: 1px solid #dde5ee;
+  background: #ffffff;
+  color: #46586c;
+  font-size: 12.5px;
+  font-weight: 600;
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.prac-rate-pill:hover {
+  background: #f7f9fc;
+}
+
+.prac-rate-pill.is-needs-work .ip-rating-dot {
+  background: #d9822b;
+}
+
+.prac-rate-pill.is-practicing .ip-rating-dot {
+  background: #3b6fd4;
+}
+
+.prac-rate-pill.is-comfortable .ip-rating-dot {
+  background: #2f855a;
+}
+
+.prac-rate-pill.is-needs-work[aria-pressed='true'] {
+  background: #fff6ec;
+  border-color: #e6b27a;
+  color: #8f4f12;
+}
+
+.prac-rate-pill.is-practicing[aria-pressed='true'] {
+  background: #eef4ff;
+  border-color: #8cb0ec;
+  color: #1e4b9e;
+}
+
+.prac-rate-pill.is-comfortable[aria-pressed='true'] {
+  background: #edf8f2;
+  border-color: #8ac9a8;
+  color: #1e633f;
+}
+
+.prac-session-nav {
+  margin-top: 16px;
+}
+
+/* ==========================================================================
+   4. CLEAN VISUAL SCENARIO CHECK CARD (#ip-situations)
+   ========================================================================== */
+
+.prac-quiz-card {
+  background: #ffffff;
+  border: 1px solid var(--ar-study-line, #dce5f0);
+  border-radius: 20px;
+  padding: 22px 24px 24px;
+  box-shadow: 0 6px 22px rgba(20, 34, 56, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.prac-quiz-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.prac-quiz-head h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 680;
+  letter-spacing: -0.015em;
+  color: #1b2a3d;
+}
+
+.prac-quiz-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.prac-quiz-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.prac-quiz-dot,
+.ip-page .prac-quiz-dot {
+  appearance: none;
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: #dce5f0;
+  cursor: pointer;
+  transition: width 0.18s ease, background-color 0.16s ease;
+}
+
+.prac-quiz-dot:disabled {
+  cursor: default;
+}
+
+.prac-quiz-dot.is-current,
+.ip-page .prac-quiz-dot.is-current {
+  width: 22px;
+  background: #2f65cb;
+}
+
+.prac-quiz-dot.is-right,
+.ip-page .prac-quiz-dot.is-right {
+  background: #2f855a;
+}
+
+.prac-quiz-dot.is-wrong,
+.ip-page .prac-quiz-dot.is-wrong {
+  background: #d97757;
+}
+
+.prac-quiz-count {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #5b6d80;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Visual Situation Prompt Banner */
+.prac-scenario-banner {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 20px;
+  border-radius: 16px;
+  background: #faf8f4;
+  border: 1px solid #ede6d8;
+}
+
+.prac-scenario-art {
+  flex: 0 0 118px;
+  width: 118px;
+  height: 86px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prac-scenario-art svg {
+  width: 100%;
+  height: 100%;
+  max-height: 86px;
+  display: block;
+}
+
+.prac-scenario-prompt {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+  font-size: 16px;
+  font-weight: 560;
+  line-height: 1.52;
+  color: #1e2b3c;
+}
+
+/* Spacious Vertical Choice Stack */
+.prac-quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.prac-quiz-option,
+.ip-page .prac-quiz-option {
+  appearance: none;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1.5px solid #e1e9f3;
+  background: #ffffff;
+  color: #1b2a3d;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    transform 0.12s ease,
+    box-shadow 0.15s ease,
+    opacity 0.15s ease;
+}
+
+.prac-quiz-option:hover:not(:disabled),
+.ip-page .prac-quiz-option:hover:not(:disabled) {
+  border-color: #6c95df;
+  background: #f7faff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(30, 64, 128, 0.06);
+}
+
+.prac-quiz-option:disabled,
+.ip-page .prac-quiz-option:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.prac-quiz-option.is-dimmed,
+.ip-page .prac-quiz-option.is-dimmed {
+  opacity: 0.52;
+  background: #fbfcfe;
+}
+
+.prac-quiz-option.is-correct,
+.ip-page .prac-quiz-option.is-correct {
+  border-color: #48a376;
+  background: #effaf4;
+  box-shadow: 0 4px 14px rgba(47, 133, 90, 0.08);
+}
+
+.prac-quiz-option.is-incorrect,
+.ip-page .prac-quiz-option.is-incorrect {
+  border-color: #df8b7b;
+  background: #fff5f3;
+}
+
+.prac-quiz-badge {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #f1f5fb;
+  border: 1px solid #dce5f1;
+  color: #4b5f78;
+  font-size: 12.5px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.prac-quiz-option:hover:not(:disabled) .prac-quiz-badge {
+  background: #e4eefc;
+  border-color: #b8cef0;
+  color: #1f4da3;
+}
+
+.prac-quiz-option.is-correct .prac-quiz-badge {
+  background: #2f855a;
+  border-color: #2f855a;
+  color: #ffffff;
+}
+
+.prac-quiz-option.is-incorrect .prac-quiz-badge {
+  background: #d4624e;
+  border-color: #d4624e;
+  color: #ffffff;
+}
+
+.prac-quiz-option-text {
+  flex: 1;
+  min-width: 0;
+  font-size: 15.5px;
+  font-weight: 530;
+  line-height: 1.46;
+  color: #1b2a3d;
+}
+
+.prac-quiz-option.is-correct .prac-quiz-option-text {
+  font-weight: 600;
+  color: #154930;
+}
+
+.prac-quiz-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 2px;
+}
+
+.prac-quiz-listen-btn,
+.ip-page .prac-quiz-listen-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid #d5e0ee;
+  background: #f7f9fc;
+  color: #2d4b7a;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.prac-quiz-listen-btn:hover,
+.ip-page .prac-quiz-listen-btn:hover {
+  background: #eaf1fc;
+  border-color: #b4caec;
+}
+
+.prac-quiz-next-btn {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 20px !important;
+  border-radius: 999px !important;
+  font-size: 14px;
+  font-weight: 620;
+}
+
+.prac-quiz-finished {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 28px 16px 20px;
+  text-align: center;
+}
+
+.prac-quiz-finish-badge {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #ebf8f1;
+  color: #2f855a;
+  display: grid;
+  place-items: center;
+}
+
+.prac-quiz-score {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1b2a3d;
+  font-variant-numeric: tabular-nums;
+}
+
+.prac-quiz-finished .prac-quiz-next-btn {
+  margin-left: 0;
+  margin-top: 4px;
+}
+
+@media (max-width: 640px) {
+  .prac-picker-card,
+  .prac-quiz-card {
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  .prac-visual-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .prac-tile-media {
+    height: 100px;
+  }
+
+  .prac-tile-body {
+    padding: 10px;
+    gap: 6px;
+  }
+
+  .prac-tile-phrase {
+    font-size: 13.5px;
+  }
+
+  .prac-toolbar-right {
+    width: 100%;
+    justify-content: space-between;
+    margin-left: 0;
+  }
+
+  .prac-search {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .prac-focus-card,
+  .ip-page .prac-focus-card {
+    padding: 16px 16px 20px !important;
+  }
+
+  .prac-scenario-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 15px;
+  }
+
+  .prac-scenario-art {
+    flex: none;
+    width: 104px;
+    height: 74px;
+  }
+
+  .prac-scenario-prompt {
+    font-size: 15px;
+  }
+
+  .prac-quiz-option,
+  .ip-page .prac-quiz-option {
+    padding: 12px 13px;
+    gap: 11px;
+  }
+
+  .prac-quiz-option-text {
+    font-size: 14.5px;
+  }
+}

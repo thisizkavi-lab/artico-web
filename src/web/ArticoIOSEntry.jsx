@@ -1,0 +1,21 @@
+import ArticoWeb from './ArticoWeb'
+import Home from './Home'
+import Progress from './Progress'
+import { Courses, PracticeLibrary, Saved } from './Library'
+import { loadRecordingGroup, socialRecordingGroup } from './recordedCourseAudio'
+import { loadLessonData } from './social-fluency/lib/data'
+
+const screens = { Home, Courses, Progress, PracticeLibrary, Saved }
+
+function prepareRoute(route) {
+  if (route.page !== 'lesson') return
+  const lesson = Number(route.id)
+  void loadLessonData(lesson).catch(() => {
+    // The lesson screen owns error handling and retry.
+  })
+  void loadRecordingGroup(socialRecordingGroup(lesson))
+}
+
+export default function ArticoIOSEntry() {
+  return <ArticoWeb screens={screens} prepareRoute={prepareRoute} />
+}

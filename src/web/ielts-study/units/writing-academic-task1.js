@@ -288,6 +288,10 @@ export const writingAcademicTask1Units = [
         body: 'Omitting numerical figures from the overview is a helpful pedagogical technique that prevents you from writing a premature detail list. However, including an occasional prominent benchmark figure is permitted if it supports broad synthesis.',
       },
       {
+        type: 'interactiveLab',
+        labId: 'lab-w-a1-overview',
+      },
+      {
         type: 'selfCheck',
         title: 'Overview Mastery Checklist',
         items: [
@@ -322,8 +326,8 @@ export const writingAcademicTask1Units = [
         type: 'svgDiagram',
         diagramId: 'diag-task1-line-phases',
         title: 'Chunking Time-Series Data at Real Turning Points',
-        caption: 'Line graph partitioned into distinct phases: Phase 1 (2010–2014 initial expansion), Phase 2 (2014–2018 plateau and peak), and Phase 3 (2018–2022 sharp contraction).',
-        alt: 'Line graph divided into three distinct chronological phases showing rise, plateau, and decline with marked turning points.',
+        caption: 'Line graph from 2010 to 2025 divided into three phases: steep rise (2010 to 2015), plateau (2015 to 2020), and decline (2020 to 2025). Steady growth in Product B overtakes Product A in 2023.',
+        alt: 'Line graph from 2010 to 2025 divided into three chronological phases showing rise, plateau, decline, and an overtaking point in 2023.',
       },
       {
         type: 'comparisonTable',
@@ -620,16 +624,16 @@ export const writingAcademicTask1Units = [
       {
         type: 'svgDiagram',
         diagramId: 'diag-task1-pie-pair',
-        title: 'Comparative Pie Chart Pair (2015 versus 2025)',
-        caption: 'Two pie charts showing shifts in energy generation market share: Renewable share expands from 22% to 41%, while Coal contracts from 48% to 26%.',
-        alt: 'Pair of pie charts comparing energy source market shares in 2015 and 2025 with highlighted shifts.',
+        title: 'Comparative Pie Chart Pair (2014 versus 2024)',
+        caption: 'Two pie charts comparing national energy mix in 2014 and 2024. Coal falls from 48% to 22% and Renewables rise from 12% to 37%, while Gas and Other stay nearly stable.',
+        alt: 'Pair of pie charts comparing national energy mix in 2014 and 2024, showing Coal falling from 48% to 22% and Renewables rising from 12% to 37%.',
       },
       {
         type: 'svgDiagram',
         diagramId: 'diag-task1-dual-visual',
-        title: 'Dual-Visual Task: Visitor Numbers Bar Chart and Spending Table',
-        caption: 'Integrated dual visual: Top bar chart presents annual visitor counts across three national parks; bottom table displays average tourist expenditure per category.',
-        alt: 'Dual visual layout showing an annual visitor bar chart above an expenditure categories data table.',
+        title: 'Dual-Visual Task: Museum Visitors and Average Cafe Spend',
+        caption: 'Side-by-side dual visual pairing annual museum visitors in 2018 and 2024 (120k to 190k) with average cafe spend per visitor (£4.20 to £6.10). Report both upward trends without claiming causation.',
+        alt: 'Side-by-side dual visual showing a bar chart of annual museum visitors in 2018 and 2024 paired with a table of average cafe spend.',
       },
       {
         type: 'steps',
@@ -695,9 +699,9 @@ export const writingAcademicTask1Units = [
       {
         type: 'svgDiagram',
         diagramId: 'diag-task1-map-before-after',
-        title: 'Bellford Park: 2005 Layout versus Proposed Redevelopment',
-        caption: 'Comparative site map with compass rose: 2005 pastoral layout (woodland, lake, gravel path) contrasted with proposed redevelopment (sports complex, car park, paved road).',
-        alt: 'Before and after site redevelopment map showing historical 2005 park layout alongside future modernization plan.',
+        title: 'Bellford Park and Square: 2005 Layout versus Proposed Redevelopment',
+        caption: 'Comparative site map with a north indicator showing 2005 and proposed redevelopment. Car Park and Old Warehouse become Pedestrian Plaza and Community Library, Small Park expands eastwards, and Bus Stop remains unchanged.',
+        alt: 'Before and after site redevelopment map showing Car Park converted to Pedestrian Plaza, Old Warehouse replaced by Community Library, an expanded park, and an unchanged bus stop.',
       },
       {
         type: 'comparisonTable',
@@ -765,9 +769,9 @@ export const writingAcademicTask1Units = [
       {
         type: 'svgDiagram',
         diagramId: 'diag-task1-process-cycle',
-        title: 'Industrial Container Recycling Cycle',
-        caption: 'Eight-stage closed manufacturing loop: Collection → Sorting → Crushing → Melting → Pelletizing → Moulding → Distribution → Consumer return.',
-        alt: 'Cyclical process diagram illustrating the eight sequential stages of container recycling with return arrow.',
+        title: 'Glass Bottle Recycling Cycle',
+        caption: 'Seven-stage closed glass bottle recycling loop moving from used bottles, collection, and sorting through crushing, furnace melting, moulding, and retail filling before returning to Stage 1.',
+        alt: 'Cyclical process diagram illustrating the seven sequential stages of glass bottle recycling with a closed-loop return arrow.',
       },
       {
         type: 'comparisonTable',

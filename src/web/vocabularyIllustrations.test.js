@@ -288,22 +288,22 @@ test('Lesson 14 animates all actions using distinct motion rigs and accessible p
 test('Chapter 98 has independent, bottom-right sound controls in every card layout', () => {
   const countries = load('VocabularyCountriesLesson.jsx')
   const numbers = load('VocabularyNumbersLesson.jsx')
-  const speech = load('KokoroSpeakButton.jsx')
-  const css = load('kokoro-speech.css')
+  const speech = load('RecordedVocabularyButton.jsx')
+  const css = load('recorded-speech.css')
 
   // A single renderer covers all 76 general vocabulary topics.
   assert.match(view, /return practice && canPractice/)
   assert.match(view, /className="vlt-recall-container"/)
-  assert.match(view, /<KokoroSpeakButton text=\{term\} japanese=\{japanese\} upcoming=\{upcoming\}/)
+  assert.match(view, /<RecordedVocabularyButton text=\{term\} japanese=\{japanese\}/)
   assert.match(view, /<article className=\{'vlt-card'/)
   assert.match(css, /\.vlt-lesson \.vlt-recall-container > \.artico-speak/)
   assert.match(css, /bottom: 7px;\s*right: 7px;/)
   // The same speaker is available on both sides of Study/Practice.
-  assert.match(numbers, /<KokoroSpeakButton text=\{item\.term\}/)
+  assert.match(numbers, /<RecordedVocabularyButton text=\{item\.term\}/)
   assert.match(countries, /className="vl01-country-audio"/)
-  assert.match(countries, /<KokoroSpeakButton text=\{word\.en\}/)
-  assert.match(countries, /<KokoroSpeakButton text=\{phrase\.en\}/)
-  assert.match(speech, /speakKokoroSpeech\(spoken,/)
+  assert.match(countries, /<RecordedVocabularyButton text=\{word\.en\}/)
+  assert.match(countries, /<RecordedVocabularyButton text=\{phrase\.en\}/)
+  assert.match(speech, /audioUrl: clip.url/)
 })
 
 

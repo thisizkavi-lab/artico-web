@@ -5,6 +5,8 @@ import { allTwisters, alphabet } from '../data'
 import { orientationSections } from '../orientationContent'
 import { howItWorksSections } from '../howItWorksContent'
 import { Heading } from './components'
+import { isArticoIOS, nativeNavigation } from './iosCourseHost'
+import { useFoundationLanguage } from './useFoundationLanguage'
 
 function speakWithBrowser(text, options = {}) {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return false
@@ -347,7 +349,7 @@ export function YouTubeLessonPlayer({
   loopSegment = false,
   autoplay = true,
 }) {
-  const { t, language } = useLanguage()
+  const { t, language } = useFoundationLanguage()
   const containerRef = useRef(null)
   const iframeRef = useRef(null)
   const hasStartedRef = useRef(false)
@@ -432,6 +434,40 @@ export function YouTubeLessonPlayer({
     }
   }, [autoplay, endAt, loopSegment, startAt])
 
+  if (isArticoIOS) {
+    const bridge = nativeNavigation()
+    const watch = new URL('https://www.youtube.com/watch')
+    watch.searchParams.set('v', videoId)
+    if (startAt > 0) watch.searchParams.set('t', String(startAt))
+    const watchLabel = t('Watch on YouTube')
+
+    return (
+      <div className="youtube-lesson-player">
+        {bridge && <button type="button" className="youtube-player-launch"
+          onClick={() => bridge.postMessage({
+            kind: 'youtube', videoId, title, startAt, endAt, language, watchLabel,
+            closeLabel: t('Close video'), loadingLabel: t('Loading video'), errorMessage: t('The video couldn’t load.'),
+          })}>
+          <span className="youtube-player-launch-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+              <path d="M5 2.5v11L14 8z" />
+            </svg>
+          </span>
+          <span>
+            <strong>{t('Play video')}</strong>
+            <span className="youtube-player-launch-title" lang="en">{title}</span>
+          </span>
+        </button>}
+        <div className="youtube-player-caption">
+          <span>{credit}</span>
+          <a href={watch.href} target="_blank" rel="noopener">
+            {watchLabel} <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    )
+  }
+
   const origin =
     typeof window === 'undefined' ? '' : `&origin=${encodeURIComponent(window.location.origin)}`
   const start = startAt > 0 ? `&start=${startAt}` : ''
@@ -441,7 +477,7 @@ export function YouTubeLessonPlayer({
     endAt > startAt
       ? `${formatVideoTime(startAt)}–${formatVideoTime(endAt)} loop · Pauses off screen`
       : autoplay
-        ? `${startAt > 0 ? `${startAt} seconds · ` : ''}Pauses off screen`
+        ? `${startAt > 0 ? `${formatVideoTime(startAt)} · ` : ''}${t('Pauses off screen')}`
         : t("Press play · Pauses off screen")
 
   return (
@@ -962,7 +998,7 @@ export function SoundsLesson({ onPrevious, previousLabel, onNext }) {
 }
 
 export function TheoryAudioSample({ phrase, target, src, compact = false, readerControls = false, navigation = null, playRequest = 0, selectionKey = null, preload = 'metadata' }) {
-  const { t, language } = useLanguage()
+  const { t, language } = useFoundationLanguage()
   const audioRef = useRef(null)
   const playbackToken = useRef({ stop: () => {} })
   const playbackSequence = useRef(0)
@@ -1103,32 +1139,32 @@ export function TheoryAudioSample({ phrase, target, src, compact = false, reader
     <div className={`theory-audio-sample ${src ? '' : 'is-pending'}${compact ? ' tt-audio-compact' : ''}${readerControls ? ' tt-study-reader-player' : ''}${navigation ? ' tt-transport-player tt-modern-player' : ''}`}>
       {src && <audio ref={audioRef} src={src} preload={preload} />}
       {readerControls ? (
-        <div className="tt-reader-audio-actions" role="group" aria-label={language === 'ja' ? '早口言葉の音声操作' : 'Tongue twister audio controls'}>
+        <div className="tt-reader-audio-actions" role="group" aria-label={language === 'ja' ? '早口言葉の音声操作' : t('Tongue twister audio controls')}>
           <button type="button" className="tt-reader-control tt-reader-listen" onClick={toggle} disabled={!src}
             aria-label={src ? t(playing ? 'Pause: {phrase}' : 'Listen to: {phrase}', { phrase }) : t('Audio not yet available: {phrase}', { phrase })}>
             <PlayIcon pause={playing} />
-            <span>{language === 'ja' ? (playing ? '一時停止' : '聞く') : (playing ? 'Pause' : 'Listen')}</span>
+            <span>{language === 'ja' ? (playing ? '一時停止' : '聞く') : t(playing ? 'Pause' : 'Listen')}</span>
           </button>
           <button type="button" className="tt-reader-control" onClick={() => startPlayback(true)} disabled={!src}
-            aria-label={language === 'ja' ? '最初からもう一度聞く' : 'Repeat from the beginning'}>
+            aria-label={language === 'ja' ? '最初からもう一度聞く' : t('Repeat from the beginning')}>
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
               <path d="M3.5 10a9 9 0 1 1 2.4 8" /><path d="M3.5 4.8V10h5.4" />
             </svg>
-            <span>{language === 'ja' ? 'もう一度' : 'Repeat'}</span>
+            <span>{language === 'ja' ? 'もう一度' : t('Repeat')}</span>
           </button>
           <button type="button" className={`tt-reader-control tt-reader-loop${looping ? ' is-active' : ''}`}
             onClick={toggleLoop} disabled={!src} aria-pressed={looping}
-            aria-label={language === 'ja' ? (looping ? 'ループをオフにする' : 'ループをオンにする') : (looping ? 'Turn loop off' : 'Turn loop on')}>
+            aria-label={t(looping ? 'Turn loop off' : 'Turn loop on')}>
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
               <path d="m17 3.5 3 3-3 3" /><path d="M20 6.5H8a5 5 0 0 0-5 5" />
               <path d="m7 20.5-3-3 3-3" /><path d="M4 17.5h12a5 5 0 0 0 5-5" />
             </svg>
-            <span>{language === 'ja' ? 'ループ' : 'Loop'}</span>
+            <span>{language === 'ja' ? 'ループ' : t('Loop')}</span>
           </button>
         </div>
       ) : navigation ? (
         <>
-          <div className="tt-transport-main" role="group" aria-label={language === 'ja' ? '音声と練習の操作' : 'Audio and practice controls'}>
+          <div className="tt-transport-main" role="group" aria-label={language === 'ja' ? '音声と練習の操作' : t('Audio and practice controls')}>
             <button type="button" className="tt-transport-replay" onClick={rewind} disabled={!src}
               aria-label={t('Replay')} title={t('Replay')}>
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
@@ -1139,7 +1175,7 @@ export function TheoryAudioSample({ phrase, target, src, compact = false, reader
             <button type="button" className={`tt-transport-loop${looping ? ' active' : ''}`} onClick={toggleLoop}
               disabled={!src} aria-pressed={looping}
               aria-label={looping ? t('Turn loop off') : t('Turn loop on')}
-              title={language === 'ja' ? 'くり返す' : 'Loop'}>
+              title={language === 'ja' ? 'くり返す' : t('Loop')}>
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M17 3.5 20 6.5l-3 3" />
                 <path d="M20 6.5H8a5 5 0 0 0-5 5" />
@@ -1150,8 +1186,8 @@ export function TheoryAudioSample({ phrase, target, src, compact = false, reader
             <button type="button" className="tt-transport-previous"
               disabled={navigation.previousDisabled}
               onClick={navigation.onPrevious}
-              aria-label={navigation.labelType === 'chunk' ? (language === 'ja' ? '前の部分' : 'Previous chunk') : (language === 'ja' ? '前の早口言葉' : 'Previous tongue twister')}
-              title={navigation.labelType === 'chunk' ? (language === 'ja' ? '前の部分' : 'Previous chunk') : (language === 'ja' ? '前の早口言葉' : 'Previous tongue twister')}>
+              aria-label={navigation.labelType === 'chunk' ? (language === 'ja' ? '前の部分' : t('Previous chunk')) : (language === 'ja' ? '前の早口言葉' : t('Previous tongue twister'))}
+              title={navigation.labelType === 'chunk' ? (language === 'ja' ? '前の部分' : t('Previous chunk')) : (language === 'ja' ? '前の早口言葉' : t('Previous tongue twister'))}>
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
                 <rect x="4" y="5" width="2.1" height="14" rx="1" />
                 <path d="M18.7 5.8 7.2 12l11.5 6.2Z" />
@@ -1171,20 +1207,20 @@ export function TheoryAudioSample({ phrase, target, src, compact = false, reader
               </svg>
             </button>
             <button type="button" className="tt-transport-next" onClick={navigation.onNext} disabled={navigation.nextDisabled}
-              aria-label={navigation.labelType === 'chunk' ? (language === 'ja' ? '次の部分' : 'Next chunk') : (language === 'ja' ? '次の早口言葉' : 'Next tongue twister')}
-              title={navigation.labelType === 'chunk' ? (language === 'ja' ? '次の部分' : 'Next chunk') : (language === 'ja' ? '次の早口言葉' : 'Next tongue twister')}>
+              aria-label={navigation.nextLabel ?? (language === 'ja' ? '次の早口言葉' : t('Next tongue twister'))}
+              title={navigation.nextLabel ?? (language === 'ja' ? '次の早口言葉' : t('Next tongue twister'))}>
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
                 <path d="M5.3 5.8 16.8 12 5.3 18.2Z" />
                 <rect x="17.9" y="5" width="2.1" height="14" rx="1" />
               </svg>
             </button>
             <label className="tt-transport-speed-picker">
-              <span className="tt-visually-hidden">{language === 'ja' ? '再生速度' : 'Playback speed'}</span>
+              <span className="tt-visually-hidden">{language === 'ja' ? '再生速度' : t('Playback speed')}</span>
               <select
                 value={playbackRate}
                 disabled={!src}
                 onChange={(event) => setPlaybackRate(Number(event.target.value))}
-                aria-label={language === 'ja' ? '再生速度' : 'Playback speed'}
+                aria-label={language === 'ja' ? '再生速度' : t('Playback speed')}
               >
                 {playbackSpeeds.map((speed) => (
                   <option value={speed} key={speed}>{speed.toFixed(2).replace(/0$/, '')}x</option>
@@ -1198,7 +1234,7 @@ export function TheoryAudioSample({ phrase, target, src, compact = false, reader
           <input type="range" className="tt-audio-progress tt-transport-progress" min="0" max="100" step="0.1"
             value={progress} disabled={!src} onChange={(event) => seek(Number(event.target.value))}
             style={{ '--tt-audio-progress': `${progress}%` }}
-            aria-label={language === 'ja' ? '再生位置' : 'Playback progress'} />
+            aria-label={language === 'ja' ? '再生位置' : t('Playback progress')} />
         </>
       ) : (
         <>
@@ -1211,7 +1247,7 @@ export function TheoryAudioSample({ phrase, target, src, compact = false, reader
               <input className="tt-audio-progress" type="range" min="0" max="100" step="0.1"
                 value={progress} disabled={!src} onChange={(event) => seek(Number(event.target.value))}
                 style={{ '--tt-audio-progress': `${progress}%` }}
-                aria-label={language === 'ja' ? '再生位置' : 'Playback progress'} />
+                aria-label={language === 'ja' ? '再生位置' : t('Playback progress')} />
             ) : (
               <>
                 <div className="theory-audio-waveform" aria-hidden="true">
@@ -1247,7 +1283,7 @@ export function TheoryAudioSample({ phrase, target, src, compact = false, reader
         </>
       )}
       {mediaError && <p className="theory-audio-error" role="status">
-        {language === 'ja' ? '音声を再生できませんでした。接続を確認して、再生ボタンを押してください。' : 'Audio could not play. Check your connection and press Play to try again.'}
+        {language === 'ja' ? '音声を再生できませんでした。接続を確認して、再生ボタンを押してください。' : t('Audio could not play. Check your connection and press Play to try again.')}
       </p>}
     </div>
   )

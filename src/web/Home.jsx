@@ -1,6 +1,7 @@
 import { useLanguage } from './Language'
 import CurriculumIcon from './CurriculumIcon'
 import Glyph from './Glyph'
+import { isArticoIOS } from './iosCourseHost'
 import './home.css'
 
 const startingPoints = [
@@ -43,12 +44,12 @@ const startingPoints = [
 ]
 
 export default function Home() {
-  const { language } = useLanguage()
+  const { activeLanguage, language, t } = useLanguage()
   const ja = language === 'ja'
   return (
     <div className="aw-page aw-library-page ah-page">
       <header className="ah-heading">
-        <h1>{ja ? 'どこから始める？' : 'Pick your starting point.'}</h1>
+        <h1>{ja ? 'どこから始める？' : t('Pick your starting point.')}</h1>
       </header>
       <div className="ah-options">
         {startingPoints.map(point => (
@@ -57,8 +58,10 @@ export default function Home() {
               <CurriculumIcon name={point.icon} size={44} />
             </span>
             <div className="ah-copy">
-              <h2 lang="en">{point.label}</h2>
-              <p>{ja ? point.descriptionJa : point.description}</p>
+              <h2 lang={ja ? 'en' : activeLanguage}>{ja ? point.label : t(point.label)}</h2>
+              <p>{isArticoIOS && point.id === 'application'
+                ? (ja ? '準備中' : t('Coming later'))
+                : (ja ? point.descriptionJa : t(point.description))}</p>
             </div>
             <span className="ah-card-arrow" aria-hidden="true"><Glyph name="chevronRight" size={20} /></span>
           </a>

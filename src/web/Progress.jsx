@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { useLanguage } from './Language'
 import { Button, Heading } from './components'
-import { chapterById, foundationSteps } from './content'
+import { savedApplicationCourse } from './breadcrumbPaths'
+import { foundationSteps } from './content'
+import { findSocialLessonMeta, resolveLocalized } from './social-fluency/catalog'
 import { ORIENTATION_RESPONSE_KEY, choices, buildOrientationResult, parseOrientationAnswers } from './orientationProfile'
 import { PLAN_RESPONSE_KEY, buildStudyPlan, readStudyPlan } from './studyPlan'
 import { personaArtwork } from './personaArtwork'
@@ -79,11 +81,9 @@ const challenges = {
   },
 }
 
-const applicationTitles = {
-  ideas: { en: 'Ideas & Expression', ja: '考えと表現' },
+const legacyApplicationTitles = {
   storytelling: { en: 'Storytelling', ja: 'ストーリーテリング' },
   smalltalk: { en: 'Small Talk', ja: '雑談' },
-  reading: { en: 'Reading', ja: '読解' },
 }
 
 const todayKey = () => {
@@ -97,15 +97,21 @@ const displayDate = (day, language) =>
   })
 
 export default function Progress({ learning, update }) {
-  const { language } = useLanguage()
+  const { language, activeLanguage, t } = useLanguage()
   const l = copy[language] ?? copy.en
   const [calendarOpen, setCalendarOpen] = useState(false)
-  const chapter = chapterById[learning.last?.match(/\/lesson\/(\d+)/)?.[1]]
+  const chapter = findSocialLessonMeta(learning.last?.match(/^\/lesson\/(\d+)/)?.[1])
   const foundation = foundationSteps.find(step => learning.last?.startsWith('/foundation/' + step.id + '/'))
   const app = learning.last?.match(/^\/application\/([^/]+)/)?.[1]
-  const appTitle = applicationTitles[app]?.[language] ?? (app ? l.application : null)
+  const savedCourse = savedApplicationCourse(learning.last, { language, t })
+  const appTitle = savedCourse?.title ?? legacyApplicationTitles[app]?.[language] ?? (app ? l.application : null)
+  const chapterTitle = chapter
+    ? (activeLanguage && activeLanguage !== 'en'
+      ? (resolveLocalized(chapter.localizedTitle, activeLanguage) || chapter.title)
+      : chapter.title)
+    : null
   const resumedTitle =
-    (language === 'ja' ? chapter?.ja : chapter?.title) ??
+    chapterTitle ??
     (language === 'ja' ? foundation?.ja : foundation?.en) ??
     appTitle ?? l.start
   const resumedSection = chapter ? l.chapter + ' ' + chapter.id
@@ -157,7 +163,7 @@ export default function Progress({ learning, update }) {
         <div className="aw-progress-resume-copy">
           <span className="aw-progress-kicker">{l.resume}</span>
           <h2>{resumedTitle}</h2>
-          <p>{resumedSection} · {resumedMode}</p>
+          <p>{savedCourse ? savedCourse.detail || t('Application') : resumedSection + ' · ' + resumedMode}</p>
         </div>
         <Button href={learning.last ?? '/foundation/orientation/study'}>{l.continue}</Button>
       </section>

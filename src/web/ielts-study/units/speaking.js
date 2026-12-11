@@ -20,7 +20,7 @@ export const speakingUnits = [
     title: 'How the Speaking interview works and what is assessed',
     minutes: 8,
     sourceSections: ['9.1', '9.2'],
-    needs: ['w-process-timing-length-review'],
+    needs: ['ov-format-and-timing'],
     blocks: [
       {
         type: 'lead',
@@ -280,6 +280,10 @@ export const speakingUnits = [
         body: 'Do not force past, present, and future tenses onto every card. If the topic asks about a memorable meal, focus on that past meal. Only transition to the present or future if there is an authentic reason, such as whether you still cook that dish today.',
       },
       {
+        type: 'interactiveLab',
+        labId: 'lab-s-part2-turn',
+      },
+      {
         type: 'selfCheck',
         title: 'Part 2 Long Turn Delivery Checklist',
         items: [
@@ -355,6 +359,10 @@ export const speakingUnits = [
         variant: 'trap',
         title: 'Do Not Fall Back into Personal Anecdotes',
         body: 'In Part 3, avoid responding with "Well, in my family, my cousin always does this...". While a brief personal illustration is acceptable, immediately link it back to the general societal principle. Part 3 measures your ability to discuss abstract ideas.',
+      },
+      {
+        type: 'interactiveLab',
+        labId: 'lab-s-part3-chain',
       },
       {
         type: 'selfCheck',
@@ -591,6 +599,10 @@ export const speakingUnits = [
         body: 'You do not need an authentic BBC or Hollywood accent. An international accent is completely acceptable provided that sounds are clear, stress is accurate, and listeners can follow your words effortlessly. Focus on clarity, not accent mimicry.',
       },
       {
+        type: 'interactiveLab',
+        labId: 'lab-s-prosody-chunks',
+      },
+      {
         type: 'selfCheck',
         title: 'Pronunciation and Pace Checklist',
         items: [
@@ -753,7 +765,7 @@ export const speakingUnits = [
           {
             claim: 'You can memorize entire model answers before test day.',
             verdict: 'Myth',
-            reality: 'Examiners are trained to detect rehearsed speeches instantly. When memorized text is identified, examiners change the topic immediately or penalize Task Response.',
+            reality: 'Examiners detect rehearsed speeches quickly and change the topic. Speaking assesses Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, and Pronunciation, not Task Response. Memorized scripts disrupt natural interaction and lower Fluency and Coherence and Lexical Resource.',
           },
         ],
       },

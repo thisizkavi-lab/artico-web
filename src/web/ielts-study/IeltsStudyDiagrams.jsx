@@ -115,13 +115,13 @@ function DiagRawToBand() {
       {/* Track 3: GT Reading */}
       <text x="30" y="185" fontSize="12" fontWeight="600" fill="#4a3f6b">[GT] Reading</text>
       <line x1="145" y1="180" x2="675" y2="180" stroke="#e2e6e5" strokeWidth="6" strokeLinecap="round" />
-      <circle cx="358" cy="180" r="5" fill="#5c6f7e" /><text x="358" y="171" textAnchor="middle" fontSize="11" fill="#5c6f7e">B5 (18)</text>
-      <circle cx="478" cy="180" r="5" fill="#5c6f7e" /><text x="478" y="171" textAnchor="middle" fontSize="11" fill="#5c6f7e">B6 (27)</text>
-      <circle cx="590" cy="180" r="7" fill="#b84a14" /><text x="582" y="170" textAnchor="middle" fontSize="12" fontWeight="700" fill="#b84a14">B7 (35)</text>
-      <circle cx="648" cy="180" r="5" fill="#275d3c" /><text x="652" y="171" textAnchor="middle" fontSize="11" fill="#275d3c">B8 (38)</text>
+      <circle cx="425" cy="180" r="5" fill="#5c6f7e" /><text x="425" y="171" textAnchor="middle" fontSize="11" fill="#5c6f7e">B5 (23)</text>
+      <circle cx="520" cy="180" r="5" fill="#5c6f7e" /><text x="520" y="171" textAnchor="middle" fontSize="11" fill="#5c6f7e">B6 (30)</text>
+      <circle cx="590" cy="180" r="7" fill="#b84a14" /><text x="590" y="170" textAnchor="middle" fontSize="12" fontWeight="700" fill="#b84a14">B7 (35)</text>
+      <circle cx="648" cy="180" r="5" fill="#275d3c" /><text x="654" y="171" textAnchor="middle" fontSize="11" fill="#275d3c">B8 (38)</text>
 
       {/* Summary note */}
-      <text x="360" y="222" textAnchor="middle" fontSize="12" fill="#657273">General Training Reading requires roughly 5 more raw marks (35/40 vs 30/40) for Band 7 due to everyday texts.</text>
+      <text x="360" y="222" textAnchor="middle" fontSize="12" fill="#657273">General Training Reading averages roughly 5 more raw marks (34–35/40 versus 30/40) for Band 7 due to everyday texts.</text>
     </svg>
   )
 }
@@ -567,14 +567,14 @@ function DiagTask1LinePhases() {
       <text x="430" y="248" textAnchor="middle" fontSize="11" fill="#263b3b">2020</text>
       <text x="620" y="248" textAnchor="middle" fontSize="11" fill="#263b3b">2025</text>
 
-      {/* Series A (Blue): 22 -> 68 -> 70 -> 50 */}
+      {/* Series A (Blue): 22 → 68 → 70 → 50 */}
       <path d="M90,198 L260,126 L430,122 L620,158" fill="none" stroke="#285bcc" strokeWidth="2.8" />
       <circle cx="90" cy="198" r="4" fill="#285bcc" />
       <circle cx="260" cy="126" r="4" fill="#285bcc" />
       <circle cx="430" cy="122" r="4" fill="#285bcc" />
       <circle cx="620" cy="158" r="4" fill="#285bcc" />
 
-      {/* Series B (Slate): 30 -> 40 -> 50 -> 58 */}
+      {/* Series B (Slate): 30 → 40 → 50 → 58 */}
       <path d="M90,185 L260,168 L430,150 L620,136" fill="none" stroke="#5c6f7e" strokeWidth="2.2" strokeDasharray="5 3" />
       <circle cx="90" cy="185" r="3.5" fill="#5c6f7e" />
       <circle cx="260" cy="168" r="3.5" fill="#5c6f7e" />
@@ -717,13 +717,13 @@ function DiagTask1PiePair() {
 
       {/* 2014 Pie (Coal 48%, Gas 30%, Renewables 12%, Other 10%; r=64) */}
       <g transform="translate(135, 128)">
-        {/* Coal 48% (0 -> 172.8 deg) */}
+        {/* Coal 48% (0 to 172.8 deg) */}
         <path d="M0,0 L0,-64 A64,64 0 0,1 8.02,63.50 Z" fill="#263b3b" stroke="#ffffff" strokeWidth="1.5" />
-        {/* Gas 30% (172.8 -> 280.8 deg) */}
+        {/* Gas 30% (172.8 to 280.8 deg) */}
         <path d="M0,0 L8.02,63.50 A64,64 0 0,1 -62.87,-11.99 Z" fill="#5c6f7e" stroke="#ffffff" strokeWidth="1.5" />
-        {/* Renewables 12% (280.8 -> 324 deg) */}
+        {/* Renewables 12% (280.8 to 324 deg) */}
         <path d="M0,0 L-62.87,-11.99 A64,64 0 0,1 -37.62,-51.78 Z" fill="#275d3c" stroke="#ffffff" strokeWidth="1.5" />
-        {/* Other 10% (324 -> 360 deg) */}
+        {/* Other 10% (324 to 360 deg) */}
         <path d="M0,0 L-37.62,-51.78 A64,64 0 0,1 0,-64 Z" fill="#c8d0cf" stroke="#ffffff" strokeWidth="1.5" />
         <circle cx="0" cy="0" r="16" fill="#ffffff" />
         <text x="38" y="4" textAnchor="middle" fontSize="11" fontWeight="700" fill="#ffffff">48%</text>
@@ -735,13 +735,13 @@ function DiagTask1PiePair() {
 
       {/* 2024 Pie (Coal 22%, Gas 31%, Renewables 37%, Other 10%; r=64) */}
       <g transform="translate(335, 128)">
-        {/* Coal 22% (0 -> 79.2 deg) */}
+        {/* Coal 22% (0 to 79.2 deg) */}
         <path d="M0,0 L0,-64 A64,64 0 0,1 62.87,-11.99 Z" fill="#263b3b" stroke="#ffffff" strokeWidth="1.5" />
-        {/* Gas 31% (79.2 -> 190.8 deg) */}
+        {/* Gas 31% (79.2 to 190.8 deg) */}
         <path d="M0,0 L62.87,-11.99 A64,64 0 0,1 -11.99,62.87 Z" fill="#5c6f7e" stroke="#ffffff" strokeWidth="1.5" />
-        {/* Renewables 37% (190.8 -> 324 deg) */}
+        {/* Renewables 37% (190.8 to 324 deg) */}
         <path d="M0,0 L-11.99,62.87 A64,64 0 0,1 -37.62,-51.78 Z" fill="#275d3c" stroke="#ffffff" strokeWidth="1.5" />
-        {/* Other 10% (324 -> 360 deg) */}
+        {/* Other 10% (324 to 360 deg) */}
         <path d="M0,0 L-37.62,-51.78 A64,64 0 0,1 0,-64 Z" fill="#c8d0cf" stroke="#ffffff" strokeWidth="1.5" />
         <circle cx="0" cy="0" r="16" fill="#ffffff" />
         <text x="28" y="-25" textAnchor="middle" fontSize="11" fontWeight="700" fill="#ffffff">22%</text>

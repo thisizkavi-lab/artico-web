@@ -1,9 +1,10 @@
 /**
  * Artico IELTS Study Block Renderers (`artico-ielts-study-v1`)
- * Accessible, ungamified React renderers for all 16 block types.
+ * Accessible, ungamified React renderers for all 18 block types.
+ * Zero shouting warning pills, zero nested boxes-inside-boxes.
  */
 
-import React, { useState } from 'react'
+import React, { useState, useEffect, useRef } from 'react'
 import CurriculumIcon from '../CurriculumIcon'
 import { getGlossaryTerm } from './glossary'
 import { getMediaSlot } from './mediaManifest'
@@ -11,17 +12,36 @@ import { WORD_BANKS } from './wordBanks'
 import { IeltsStudyDiagram } from './IeltsStudyDiagrams'
 import { STUDY_UNIT_BY_ID } from './units'
 import { ieltsStudyPath } from '../ieltsNavigation'
+import IeltsInteractiveLab from '../ielts-labs/IeltsInteractiveLab'
 
 // --- StudyRichText & Glossary ---
 
 export function GlossaryTerm({ id, children }) {
   const [open, setOpen] = useState(false)
+  const triggerRef = useRef(null)
+  const wrapRef = useRef(null)
   const item = getGlossaryTerm(id)
+
+  useEffect(() => {
+    if (!open) return undefined
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setOpen(false)
+        if (wrapRef.current?.contains(document.activeElement)) {
+          triggerRef.current?.focus()
+        }
+      }
+    }
+    document.addEventListener('keydown', handleKeyDown)
+    return () => document.removeEventListener('keydown', handleKeyDown)
+  }, [open])
+
   if (!item) return <strong>{children}</strong>
 
   return (
-    <span className="ies-glossary-wrap">
+    <span className="ies-glossary-wrap" ref={wrapRef}>
       <button
+        ref={triggerRef}
         type="button"
         className={`ies-glossary-trigger ${open ? 'ies-open' : ''}`}
         aria-expanded={open}
@@ -31,7 +51,7 @@ export function GlossaryTerm({ id, children }) {
         {children}
       </button>
       {open && (
-        <span className="ies-glossary-popover" role="tooltip">
+        <span className="ies-glossary-popover" role="dialog" aria-label={item.term}>
           <strong className="ies-popover-term">{item.term}</strong>
           <span className="ies-popover-def">{item.definition}</span>
           <button
@@ -41,6 +61,7 @@ export function GlossaryTerm({ id, children }) {
             onClick={(e) => {
               e.stopPropagation()
               setOpen(false)
+              triggerRef.current?.focus()
             }}
           >
             ×
@@ -54,7 +75,6 @@ export function GlossaryTerm({ id, children }) {
 export function StudyRichText({ text }) {
   if (!text || typeof text !== 'string') return null
 
-  // Tokenize: ==mark==, `code`, [text](url), **term**
   const pattern = /(==[^=]+==|`[^`]+`|\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g
   const parts = text.split(pattern)
 
@@ -63,7 +83,6 @@ export function StudyRichText({ text }) {
       {parts.map((part, index) => {
         if (!part) return null
 
-        // Highlight ==phrase==
         if (part.startsWith('==') && part.endsWith('==') && part.length >= 4) {
           return (
             <mark key={index} className="ies-mark">
@@ -72,7 +91,6 @@ export function StudyRichText({ text }) {
           )
         }
 
-        // Literal code `sample`
         if (part.startsWith('`') && part.endsWith('`') && part.length >= 2) {
           return (
             <code key={index} className="ies-literal">
@@ -81,7 +99,6 @@ export function StudyRichText({ text }) {
           )
         }
 
-        // Link [label](target)
         if (part.startsWith('[') && part.includes('](') && part.endsWith(')')) {
           const split = part.indexOf('](')
           const label = part.slice(1, split)
@@ -106,7 +123,6 @@ export function StudyRichText({ text }) {
           )
         }
 
-        // Strong / Glossary **word**
         if (part.startsWith('**') && part.endsWith('**') && part.length >= 4) {
           const rawContent = part.slice(2, -2).trim()
           const glossaryItem = getGlossaryTerm(rawContent)
@@ -130,7 +146,7 @@ export function StudyRichText({ text }) {
   )
 }
 
-// --- 16 Block Renderers ---
+// --- Block Renderers ---
 
 export function LeadBlock({ block }) {
   return (
@@ -139,18 +155,12 @@ export function LeadBlock({ block }) {
         <StudyRichText text={block.summary} />
       </p>
       <div className="ies-lead-meta">
-        <div className="ies-lead-item">
-          <span className="ies-lead-tag">Why it matters:</span>
-          <span>
-            <StudyRichText text={block.whyItMatters} />
-          </span>
-        </div>
-        <div className="ies-lead-item">
-          <span className="ies-lead-tag">What you will do:</span>
-          <span>
-            <StudyRichText text={block.whatYouWillDo} />
-          </span>
-        </div>
+        <p className="ies-lead-item">
+          <StudyRichText text={block.whyItMatters} />
+        </p>
+        <p className="ies-lead-item">
+          <StudyRichText text={block.whatYouWillDo} />
+        </p>
       </div>
     </div>
   )
@@ -159,9 +169,9 @@ export function LeadBlock({ block }) {
 export function SectionBlock({ block }) {
   return (
     <header className="ies-section-header" id={block.id}>
-      <h3 className="ies-section-title">
+      <h2 className="ies-section-title">
         <StudyRichText text={block.title} />
-      </h3>
+      </h2>
       {block.bridge && (
         <p className="ies-section-bridge">
           <StudyRichText text={block.bridge} />
@@ -183,22 +193,35 @@ export function ProseBlock({ block }) {
   )
 }
 
+const CALLOUT_LABELS = {
+  requirement: 'Official rule',
+  method: 'Method',
+  option: 'Key point',
+  trap: 'Common pitfall',
+}
+
+function cleanCalloutTitle(raw) {
+  if (!raw || typeof raw !== 'string') return ''
+  return raw.replace(/^(?:Trap|Requirement|Method|Option|Watch\s*out|Rule|Tip)\s*:\s*/i, '').trim()
+}
+
 export function CalloutBlock({ block }) {
   const variant = block.variant || 'method'
-  const pillLabels = {
-    requirement: 'IELTS rule',
-    method: 'How to',
-    option: 'Tip',
-    trap: 'Watch out',
-  }
+  const label = CALLOUT_LABELS[variant] || 'Key point'
+  const title = cleanCalloutTitle(block.title)
   const sourceUrl = block.sourceUrl || block.link?.url
   const sourceLabel = block.sourceLabel || block.link?.text || 'Check official source'
 
   return (
     <aside className={`ies-callout ies-callout-${variant}`} role="note">
       <div className="ies-callout-header">
-        <span className={`ies-callout-pill ies-pill-${variant}`}>{pillLabels[variant]}</span>
-        <strong className="ies-callout-title">{block.title}</strong>
+        <span className="ies-callout-label">{label}</span>
+        {title && (
+          <>
+            <span className="ies-callout-sep" aria-hidden="true">·</span>
+            <strong className="ies-callout-title">{title}</strong>
+          </>
+        )}
       </div>
       <p className="ies-callout-body">
         <StudyRichText text={block.body} />
@@ -229,7 +252,7 @@ function cleanStepAction(raw) {
 export function StepsBlock({ block }) {
   return (
     <div className="ies-steps">
-      <h4 className="ies-steps-title">{block.title}</h4>
+      <h3 className="ies-steps-title">{block.title}</h3>
       <ol className="ies-steps-list">
         {block.items.map((item, i) => {
           const cond = cleanStepCondition(item.condition)
@@ -296,7 +319,7 @@ export function TrackCompareBlock({ block }) {
 
   return (
     <div className="ies-track-compare">
-      <h4 className="ies-track-compare-title">{block.title}</h4>
+      <h3 className="ies-track-compare-title">{block.title}</h3>
       <div className="ies-track-grid">
         <div className="ies-track-card ies-track-academic">
           <div className="ies-track-header">
@@ -343,7 +366,9 @@ export function TrackCompareBlock({ block }) {
 }
 
 export function AnnotatedSpecimenBlock({ block }) {
-  const [activeSegmentId, setActiveSegmentId] = useState(null)
+  const [pinnedId, setPinnedId] = useState(null)
+  const [hoveredId, setHoveredId] = useState(null)
+  const activeSegmentId = hoveredId ?? pinnedId
 
   return (
     <div className={`ies-specimen ies-specimen-${block.kind || 'report'}`}>
@@ -352,45 +377,56 @@ export function AnnotatedSpecimenBlock({ block }) {
         {block.provenance && <small className="ies-specimen-provenance">{block.provenance}</small>}
       </div>
       <div className="ies-specimen-layout">
-        {/* Left Column: Highlighted Specimen Text */}
         <div className="ies-specimen-text">
           {block.segments.map((seg, idx) => {
             const segId = seg.id || String(idx + 1)
             const isActive = activeSegmentId === segId
+            const isPinned = pinnedId === segId
             return (
-              <span
-                key={segId}
-                className={`ies-specimen-span ${isActive ? 'ies-active' : ''}`}
-                onMouseEnter={() => setActiveSegmentId(segId)}
-                onClick={() => setActiveSegmentId(isActive ? null : segId)}
-              >
-                <sup className="ies-span-num">[{segId}]</sup>
-                {seg.text}{' '}
-              </span>
+              <React.Fragment key={segId}>
+                <button
+                  type="button"
+                  className={`ies-specimen-span ${isActive ? 'ies-active' : ''}`}
+                  aria-pressed={isPinned}
+                  onMouseEnter={() => setHoveredId(segId)}
+                  onMouseLeave={() => setHoveredId((prev) => (prev === segId ? null : prev))}
+                  onFocus={() => setHoveredId(segId)}
+                  onBlur={() => setHoveredId((prev) => (prev === segId ? null : prev))}
+                  onClick={() => setPinnedId(isPinned ? null : segId)}
+                >
+                  <sup className="ies-span-num">[{segId}]</sup>
+                  {seg.text}
+                </button>{' '}
+              </React.Fragment>
             )
           })}
         </div>
 
-        {/* Right Column: Margin Annotations */}
         <div className="ies-specimen-margin">
           {block.segments.map((seg, idx) => {
             const segId = seg.id || String(idx + 1)
             const isActive = activeSegmentId === segId
+            const isPinned = pinnedId === segId
             const labelText = seg.label ? `[${segId}] ${seg.label}` : `[${segId}]`
             return (
-              <div
+              <button
                 key={segId}
+                type="button"
                 className={`ies-margin-card ${isActive ? 'ies-active' : ''}`}
-                onMouseEnter={() => setActiveSegmentId(segId)}
-                onClick={() => setActiveSegmentId(isActive ? null : segId)}
+                aria-pressed={isPinned}
+                onMouseEnter={() => setHoveredId(segId)}
+                onMouseLeave={() => setHoveredId((prev) => (prev === segId ? null : prev))}
+                onFocus={() => setHoveredId(segId)}
+                onBlur={() => setHoveredId((prev) => (prev === segId ? null : prev))}
+                onClick={() => setPinnedId(isPinned ? null : segId)}
               >
-                <div className="ies-margin-head">
+                <span className="ies-margin-head">
                   <span className="ies-margin-tag">{labelText}</span>
-                </div>
-                <p className="ies-margin-note">
+                </span>
+                <span className="ies-margin-note">
                   <StudyRichText text={seg.note} />
-                </p>
-              </div>
+                </span>
+              </button>
             )
           })}
         </div>
@@ -400,12 +436,12 @@ export function AnnotatedSpecimenBlock({ block }) {
 }
 
 export function ContrastPairBlock({ block }) {
-  const weakTag = block.weak.tag || block.weak.label || 'Weak / Misleading'
-  const controlledTag = block.controlled.tag || block.controlled.label || 'Controlled / Accurate'
+  const weakTag = block.weak.tag || block.weak.label || 'Less effective'
+  const controlledTag = block.controlled.tag || block.controlled.label || 'Controlled'
 
   return (
     <div className="ies-contrast-pair">
-      <h4 className="ies-contrast-title">{block.title}</h4>
+      <h3 className="ies-contrast-title">{block.title}</h3>
       <div className="ies-contrast-grid">
         <div className="ies-contrast-card ies-contrast-weak">
           <div className="ies-contrast-header">
@@ -414,8 +450,8 @@ export function ContrastPairBlock({ block }) {
           <blockquote className="ies-contrast-text">
             <StudyRichText text={block.weak.text} />
           </blockquote>
-          <p className="ies-contrast-analysis ies-analysis-weak">
-            <strong>Why it fails:</strong> <StudyRichText text={block.weak.whyItFails} />
+          <p className="ies-contrast-analysis">
+            <strong>Why it falls short:</strong> <StudyRichText text={block.weak.whyItFails} />
           </p>
         </div>
         <div className="ies-contrast-card ies-contrast-controlled">
@@ -425,7 +461,7 @@ export function ContrastPairBlock({ block }) {
           <blockquote className="ies-contrast-text">
             <StudyRichText text={block.controlled.text} />
           </blockquote>
-          <p className="ies-contrast-analysis ies-analysis-controlled">
+          <p className="ies-contrast-analysis">
             <strong>Why it works:</strong> <StudyRichText text={block.controlled.whyItWorks} />
           </p>
         </div>
@@ -437,20 +473,19 @@ export function ContrastPairBlock({ block }) {
 export function DecisionTreeBlock({ block }) {
   return (
     <div className="ies-decision-tree">
-      <h4 className="ies-decision-title">{block.title}</h4>
-      <div className="ies-decision-question">
-        <span className="ies-decision-qtag">Decision Question:</span>
-        <strong>{block.question}</strong>
+      <div className="ies-decision-head">
+        <h3 className="ies-decision-title">{block.title}</h3>
+        <p className="ies-decision-question">{block.question}</p>
       </div>
       <div className="ies-decision-branches">
         {block.branches.map((b, i) => (
           <div key={i} className="ies-branch-card">
             <div className="ies-branch-condition">
-              <span className="ies-branch-label">Condition:</span>
+              <span className="ies-branch-label">If:</span>
               <StudyRichText text={b.condition} />
             </div>
             <div className="ies-branch-outcome">
-              <span className="ies-branch-label">Action:</span>
+              <span className="ies-branch-label">Then:</span>
               <strong><StudyRichText text={b.outcome} /></strong>
             </div>
             {b.detail && (
@@ -476,71 +511,139 @@ export function SvgDiagramBlock({ block }) {
   )
 }
 
+function formatMediaTimestamp(sec) {
+  if (!Number.isFinite(sec) || sec < 0) return '0:00'
+  const whole = Math.floor(sec)
+  return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, '0')}`
+}
+
 export function MediaSlotBlock({ block }) {
   const slot = getMediaSlot(block.slotId)
+  const audioRef = useRef(null)
+  const [currentTime, setCurrentTime] = useState(0)
+  const [rate, setRate] = useState(1)
+
+  useEffect(() => {
+    const el = audioRef.current
+    return () => el?.pause()
+  }, [])
+
   if (!slot) {
-    return <p className="ies-error">Media slot "{block.slotId}" not registered.</p>
+    return <p className="ies-error">Media slot &quot;{block.slotId}&quot; not registered.</p>
   }
 
   const isReady = slot.status === 'ready'
+  const turns = slot.script?.turns || []
+  const activeTurnIdx = turns.findIndex(
+    (t) =>
+      Number.isFinite(t.start) &&
+      Number.isFinite(t.end) &&
+      currentTime >= Math.max(0, t.start - 0.1) &&
+      currentTime <= t.end + 0.25
+  )
+
+  const handleRate = (nextRate) => {
+    setRate(nextRate)
+    if (audioRef.current) audioRef.current.playbackRate = nextRate
+  }
+
+  const jumpTo = (sec) => {
+    const el = audioRef.current
+    if (!el || !Number.isFinite(sec)) return
+    el.currentTime = sec
+    el.playbackRate = rate
+    el.play().catch(() => {})
+  }
 
   return (
     <aside className="ies-media-slot" data-media-slot={slot.id} data-media-status={slot.status}>
-      <div className="ies-media-header">
-        <div className="ies-media-icon">
-          <CurriculumIcon name={slot.id.startsWith('slot-s') ? 'microphone' : 'ear'} size={24} />
-        </div>
-        <div className="ies-media-info">
-          <strong className="ies-media-title">{slot.title}</strong>
-          <div className="ies-media-pills">
-            <span className={`ies-media-badge ${isReady ? 'ies-badge-ready' : 'ies-badge-reserved'}`}>
-              {isReady ? 'Audio recording available' : 'Audio script · Recording slot reserved'}
+      <div className="ies-media-top">
+        <div className="ies-media-head-left">
+          <div className="ies-media-icon" aria-hidden="true">
+            <CurriculumIcon name={slot.id.startsWith('slot-s') ? 'microphone' : 'ear'} size={20} />
+          </div>
+          <div className="ies-media-info">
+            <strong className="ies-media-title">{slot.title}</strong>
+            <span className="ies-media-submeta">
+              {slot.durationLabel} · {slot.voices}
             </span>
-            <span className="ies-media-pill">{slot.durationLabel}</span>
-            <span className="ies-media-pill">{slot.voices}</span>
           </div>
         </div>
+
+        {isReady && slot.src && (
+          <div className="ies-audio-rate-row" role="group" aria-label="Playback speed">
+            {[0.8, 1].map((r) => (
+              <button
+                key={r}
+                type="button"
+                className={`ies-rate-pill ${rate === r ? 'ies-active' : ''}`}
+                aria-pressed={rate === r}
+                onClick={() => handleRate(r)}
+              >
+                {r === 1 ? '1.0x' : '0.8x Decode'}
+              </button>
+            ))}
+          </div>
+        )}
       </div>
 
       <div className="ies-media-focus">
-        <strong>Teaching focus:</strong> <StudyRichText text={slot.teachingFocus} />
+        <StudyRichText text={slot.teachingFocus} />
       </div>
 
       {isReady && slot.src && (
         <div className="ies-audio-player-wrap">
-          <audio controls preload="none" src={import.meta.env.BASE_URL + slot.src} />
+          <audio
+            ref={audioRef}
+            controls
+            preload="metadata"
+            src={import.meta.env.BASE_URL + slot.src}
+            onTimeUpdate={(e) => setCurrentTime(e.currentTarget.currentTime)}
+            onPlay={(e) => {
+              e.currentTarget.playbackRate = rate
+            }}
+          />
           <small className="ies-audio-caption">
-            Original Artico training recording · synthetic voice, not an official test or band sample.
+            Original Artico training audio · synthetic voices for skill analysis.
           </small>
         </div>
       )}
 
-      {/* Script display: details toggle if ready; open if reserved */}
       {isReady ? (
         <details className="ies-media-details">
-          <summary>View spoken script and linguistic notes</summary>
+          <summary>View synchronized script and notes</summary>
           <div className="ies-media-turns">
-            {slot.script.turns.map((turn, t) => (
-              <div key={t} className="ies-turn">
+            {turns.map((turn, t) => (
+              <div key={t} className={`ies-turn ${activeTurnIdx === t ? 'ies-turn-active' : ''}`}>
+                {Number.isFinite(turn.start) && (
+                  <button
+                    type="button"
+                    className="ies-turn-jump"
+                    onClick={() => jumpTo(turn.start)}
+                    title={`Play from ${formatMediaTimestamp(turn.start)}`}
+                  >
+                    {formatMediaTimestamp(turn.start)}
+                  </button>
+                )}
                 <span className="ies-turn-speaker">{turn.speaker}:</span>
                 <span className="ies-turn-text">
                   <StudyRichText text={turn.text} />
                 </span>
-                {turn.note && <span className="ies-turn-note">[{turn.note}]</span>}
+                {turn.note && <span className="ies-turn-note">{turn.note}</span>}
               </div>
             ))}
           </div>
         </details>
       ) : (
         <div className="ies-media-turns-open">
-          <div className="ies-turns-header">Annotated Spoken Script:</div>
-          {slot.script.turns.map((turn, t) => (
+          <div className="ies-turns-header">Annotated Spoken Script</div>
+          {turns.map((turn, t) => (
             <div key={t} className="ies-turn">
               <span className="ies-turn-speaker">{turn.speaker}:</span>
               <span className="ies-turn-text">
                 <StudyRichText text={turn.text} />
               </span>
-              {turn.note && <span className="ies-turn-note">[{turn.note}]</span>}
+              {turn.note && <span className="ies-turn-note">{turn.note}</span>}
             </div>
           ))}
         </div>
@@ -567,7 +670,7 @@ export function WordBankBlock({ block }) {
   const [activeCat, setActiveCat] = useState('All')
 
   if (!bank) {
-    return <p className="ies-error">Word bank "{block.bankId}" not found.</p>
+    return <p className="ies-error">Word bank &quot;{block.bankId}&quot; not found.</p>
   }
 
   const items = bank.data || []
@@ -590,7 +693,7 @@ export function WordBankBlock({ block }) {
     <div className="ies-word-bank">
       <div className="ies-bank-header">
         <div>
-          <h4 className="ies-bank-title">{block.title || bank.title}</h4>
+          <h3 className="ies-bank-title">{block.title || bank.title}</h3>
           {block.instructions && <p className="ies-bank-instructions">{block.instructions}</p>}
         </div>
         <div className="ies-bank-search">
@@ -626,26 +729,14 @@ export function WordBankBlock({ block }) {
       <div className="ies-bank-entries">
         {filtered.map((item, idx) => (
           <div key={idx} className="ies-bank-card">
-            {item.no && <span className="ies-bank-num">#{item.no}</span>}
+            {item.no && <span className="ies-bank-num">{item.no}.</span>}
             <div className="ies-bank-card-content">
-              {item.concept && (
-                <strong className="ies-bank-headword">{item.concept}</strong>
-              )}
-              {item.item && (
-                <strong className="ies-bank-headword">{item.item}</strong>
-              )}
-              {item.phrase && (
-                <strong className="ies-bank-headword">{item.phrase}</strong>
-              )}
-              {item.expression && (
-                <strong className="ies-bank-headword">{item.expression}</strong>
-              )}
-              {item.problem && (
-                <strong className="ies-bank-headword ies-problem">{item.problem}</strong>
-              )}
-              {item.claim && (
-                <strong className="ies-bank-headword ies-claim">"{item.claim}"</strong>
-              )}
+              {item.concept && <strong className="ies-bank-headword">{item.concept}</strong>}
+              {item.item && <strong className="ies-bank-headword">{item.item}</strong>}
+              {item.phrase && <strong className="ies-bank-headword">{item.phrase}</strong>}
+              {item.expression && <strong className="ies-bank-headword">{item.expression}</strong>}
+              {item.problem && <strong className="ies-bank-headword ies-problem">{item.problem}</strong>}
+              {item.claim && <strong className="ies-bank-headword ies-claim">&ldquo;{item.claim}&rdquo;</strong>}
               {item.title && item.url && (
                 <a className="ies-bank-headword ies-link" href={item.url} target="_blank" rel="noreferrer">
                   {item.title} ↗
@@ -653,12 +744,8 @@ export function WordBankBlock({ block }) {
               )}
 
               {item.notes && <p className="ies-bank-desc"><StudyRichText text={item.notes} /></p>}
-              {item.meaningAndUse && (
-                <p className="ies-bank-desc"><StudyRichText text={item.meaningAndUse} /></p>
-              )}
-              {item.example && (
-                <blockquote className="ies-bank-example"><StudyRichText text={item.example} /></blockquote>
-              )}
+              {item.meaningAndUse && <p className="ies-bank-desc"><StudyRichText text={item.meaningAndUse} /></p>}
+              {item.example && <blockquote className="ies-bank-example"><StudyRichText text={item.example} /></blockquote>}
               {item.check && <p className="ies-bank-desc"><StudyRichText text={item.check} /></p>}
               {item.meaning && <p className="ies-bank-desc"><StudyRichText text={item.meaning} /></p>}
               {item.note && <p className="ies-bank-subnote"><StudyRichText text={item.note} /></p>}
@@ -706,7 +793,7 @@ export function MythBusterBlock({ block }) {
   return (
     <div className="ies-myth-buster">
       <div className="ies-myth-header">
-        <h4 className="ies-myth-title">{block.title}</h4>
+        <h3 className="ies-myth-title">{block.title}</h3>
         {showFilter && (
           <div className="ies-bank-search">
             <input
@@ -737,32 +824,32 @@ export function MythBusterBlock({ block }) {
 
       {showFilter && (
         <div className="ies-bank-count">
-          Showing {filteredItems.length} of {block.items.length} claims
+          Showing {filteredItems.length} of {block.items.length} entries
         </div>
       )}
 
+      <div className="ies-myth-table-head" aria-hidden="true">
+        <span>Common claim</span>
+        <span>Official reality &amp; practical action</span>
+      </div>
+
       <div className="ies-myth-list">
         {filteredItems.map((item, i) => (
-          <div key={i} className="ies-myth-card">
-            <div className="ies-myth-row">
-              <span className="ies-myth-badge">Common Claim</span>
+          <div key={i} className="ies-myth-entry">
+            <div className="ies-myth-claim-cell">
               {item.category && <span className="ies-myth-cat">{item.category}</span>}
-              <strong className="ies-myth-claim">"{item.claim}"</strong>
+              <strong className="ies-myth-claim">&ldquo;{item.claim}&rdquo;</strong>
             </div>
-            <div className="ies-reality-row">
-              <span className="ies-reality-badge">Working Reality</span>
+            <div className="ies-myth-reality-cell">
               <p className="ies-reality-text">
                 <StudyRichText text={item.reality} />
               </p>
-            </div>
-            {item.takeaway && (
-              <div className="ies-takeaway-row">
-                <span className="ies-takeaway-badge">Action</span>
-                <p className="ies-takeaway-text">
-                  <StudyRichText text={item.takeaway} />
+              {item.takeaway && (
+                <p className="ies-takeaway-row">
+                  <strong>In practice:</strong> <StudyRichText text={item.takeaway} />
                 </p>
-              </div>
-            )}
+              )}
+            </div>
           </div>
         ))}
       </div>
@@ -776,7 +863,7 @@ export function DiagnosticCheckBlock({ block }) {
   return (
     <div className="ies-diagnostic-check">
       <div className="ies-diag-header">
-        <span className="ies-diag-pill">Check the distinction</span>
+        <span className="ies-diag-pill">Concept check</span>
         <strong className="ies-diag-title">{block.title}</strong>
       </div>
       <p className="ies-diag-prompt">
@@ -807,8 +894,8 @@ export function DiagnosticCheckBlock({ block }) {
         >
           <strong className="ies-feedback-status">
             {block.options[selectedIndex].correct
-              ? 'Correct — supported by the rule'
-              : 'Not supported — check the distinction'}
+              ? 'Accurate'
+              : 'Review the distinction'}
           </strong>
           <p className="ies-feedback-rationale">
             <StudyRichText text={block.options[selectedIndex].rationale} />
@@ -819,17 +906,41 @@ export function DiagnosticCheckBlock({ block }) {
   )
 }
 
-export function SelfCheckBlock({ block }) {
+export function SelfCheckBlock({ block, unitId = 'unit', blockIdx = 0, checkedItems, onToggleItem }) {
+  const [localChecked, setLocalChecked] = useState({})
+  const stateMap = checkedItems || localChecked
+
+  const handleToggle = (key) => {
+    if (onToggleItem) {
+      onToggleItem(key)
+    } else {
+      setLocalChecked((prev) => ({ ...prev, [key]: !prev[key] }))
+    }
+  }
+
   return (
     <div className="ies-self-check">
-      <h4 className="ies-check-title">{block.title}</h4>
+      <h3 className="ies-check-title">{block.title}</h3>
       <ul className="ies-check-list">
-        {block.items.map((item, i) => (
-          <li key={i} className="ies-check-item">
-            <span className="ies-check-bullet" aria-hidden="true">✓</span>
-            <span><StudyRichText text={item} /></span>
-          </li>
-        ))}
+        {block.items.map((item, i) => {
+          const itemKey = `${unitId}::${blockIdx}::${i}`
+          const isChecked = Boolean(stateMap[itemKey])
+          return (
+            <li key={i} className={`ies-check-item ${isChecked ? 'ies-checked' : ''}`}>
+              <label className="ies-check-label">
+                <input
+                  type="checkbox"
+                  className="ies-check-input"
+                  checked={isChecked}
+                  onChange={() => handleToggle(itemKey)}
+                />
+                <span className="ies-check-text">
+                  <StudyRichText text={item} />
+                </span>
+              </label>
+            </li>
+          )
+        })}
       </ul>
     </div>
   )
@@ -863,7 +974,7 @@ export function WorkbookPromptBlock({ block, store }) {
 }
 
 // Master Block Dispatcher
-export function StudyBlock({ block, store }) {
+export function StudyBlock({ block, store, unitId, blockIdx, checkedItems, onToggleItem }) {
   if (!block || !block.type) return null
 
   switch (block.type) {
@@ -898,9 +1009,19 @@ export function StudyBlock({ block, store }) {
     case 'diagnosticCheck':
       return <DiagnosticCheckBlock block={block} />
     case 'selfCheck':
-      return <SelfCheckBlock block={block} />
+      return (
+        <SelfCheckBlock
+          block={block}
+          unitId={unitId}
+          blockIdx={blockIdx}
+          checkedItems={checkedItems}
+          onToggleItem={onToggleItem}
+        />
+      )
     case 'workbookPrompt':
       return <WorkbookPromptBlock block={block} store={store} />
+    case 'interactiveLab':
+      return <IeltsInteractiveLab labId={block.labId} />
     default:
       return null
   }

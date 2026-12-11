@@ -1,34 +1,43 @@
-import { breadcrumbItems } from './breadcrumbPaths'
+import { breadcrumbItems, savedApplicationCourse } from './breadcrumbPaths'
 import Breadcrumbs from './Breadcrumbs.jsx'
 import { LanguageSelector, useLanguage } from './Language'
 import { Component, lazy, Suspense, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Button, Icon, IconButton, Modal } from './components'
-import { chapterById, foundationSteps } from './content'
+import { foundationSteps } from './content'
+import { findSocialLessonMeta, resolveLocalized } from './social-fluency/catalog'
 import { loadLearning, parseRoute, STORAGE_KEY, toggleSaved, visit } from './learning'
 import './english-shell.css'
 import { getLearningStage, learningStages } from './pathway'
 import { isStaleAssetFailure, shouldRefreshStaleAssets } from './routeRecovery.js'
+import { isArticoIOS, nativeNavigation } from './iosCourseHost'
 
 // Route-level chunks: old devices do not parse Home, Progress and the course
 // directory when opening a vocabulary lesson directly.
-const Home = lazy(() => import('./Home'))
-const Progress = lazy(() => import('./Progress'))
-const Courses = lazy(() => import('./Library').then(mod => ({ default: mod.Courses })))
-const PracticeLibrary = lazy(() => import('./Library').then(mod => ({ default: mod.PracticeLibrary })))
-const Saved = lazy(() => import('./Library').then(mod => ({ default: mod.Saved })))
+const webScreens = import.meta.env.MODE === 'ios' ? null : {
+  Home: lazy(() => import('./Home')),
+  Courses: lazy(() => import('./Library').then(mod => ({ default: mod.Courses }))),
+  Progress: lazy(() => import('./Progress')),
+  PracticeLibrary: lazy(() => import('./Library').then(mod => ({ default: mod.PracticeLibrary }))),
+  Saved: lazy(() => import('./Library').then(mod => ({ default: mod.Saved }))),
+}
 
 const Foundation = lazy(() => import('./Foundation'))
-const Application = lazy(() => import('./Application'))
+const Application = import.meta.env.MODE === 'ios' ? null : lazy(() => import('./Application'))
 const Vocabulary = lazy(() => import('./Vocabulary'))
-const ChapterLesson = lazy(() => import('./ChapterLesson'))
-const HumorLesson = lazy(() => import('./HumorLesson'))
-const GreetingsLesson = lazy(() => import('./GreetingsLesson'))
-const IntroductionsLesson = lazy(() => import('./IntroductionsLesson'))
+const OtherHalfCourse = import.meta.env.MODE === 'ios' ? null : lazy(() => import('./OtherHalfCourse'))
+const loadSocialFluency = () => import('./social-fluency/SocialFluencyLesson')
+const SocialFluencyLesson = lazy(loadSocialFluency)
 const destinations = [
   { id: 'home', label: 'Home', icon: 'home' },
   { id: 'courses', label: 'Learn', icon: 'book' },
   { id: 'progress', label: 'Progress', icon: 'progress' },
 ]
+
+function warmSocialFluency() {
+  void loadSocialFluency().catch(() => {
+    // Opening the lesson handles a failed import through the route boundary.
+  })
+}
 
 function readLearning() {
   try {
@@ -37,14 +46,24 @@ function readLearning() {
     return loadLearning({ getItem: () => null })
   }
 }
+function learnerRoute(hash) {
+  const route = parseRoute(hash)
+  if (!isArticoIOS) return route
+  if (route.page === 'application') return parseRoute('#/courses?application')
+  if (route.page === 'other-half') return parseRoute('#/courses?social')
+  return route
+}
+
 function useRoute(beforeChange) {
-  const [route, setRoute] = useState(() => parseRoute(window.location.hash))
+  const [route, setRoute] = useState(() => learnerRoute(window.location.hash))
   const currentRoute = useRef(route)
   const beforeChangeRef = useRef(beforeChange)
+  const parseRef = useRef(learnerRoute)
   beforeChangeRef.current = beforeChange
+  parseRef.current = learnerRoute
   useEffect(() => {
     const change = () => {
-      const next = parseRoute(window.location.hash)
+      const next = parseRef.current(window.location.hash)
       if (next.path === currentRoute.current.path) return
       beforeChangeRef.current(currentRoute.current)
       currentRoute.current = next
@@ -95,8 +114,9 @@ class LearningBoundary extends Component {
   }
 }
 
-export default function ArticoWeb() {
-  const { t, language } = useLanguage()
+export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
+  const { Home, Courses, Progress, PracticeLibrary, Saved } = screens
+  const { t, language, activeLanguage } = useLanguage()
   const mainRef = useRef(null)
   const pendingScroll = useRef(null)
   const vocabularyPositions = useRef({})
@@ -118,6 +138,7 @@ export default function ArticoWeb() {
   const contentRef = useRef(null)
   const learningRef = useRef(learning)
   const scrollTimer = useRef(null)
+  const prevRoutePathRef = useRef(route.path)
   learningRef.current = learning
   const notify = (message) => setToast(message)
   const save = (item) =>
@@ -139,6 +160,7 @@ export default function ArticoWeb() {
     }
   }, [learning])
   useLayoutEffect(() => {
+    prepareRoute?.(route)
     if (scrollTimer.current) {
       clearTimeout(scrollTimer.current)
       scrollTimer.current = null
@@ -160,6 +182,17 @@ export default function ArticoWeb() {
       ),
     )
     const viewport = mainRef.current
+    const prevBase = prevRoutePathRef.current.split('?')[0]
+    const nextBase = route.path.split('?')[0]
+    prevRoutePathRef.current = route.path
+    if (route.page === 'lesson' && route.line) return undefined
+    if (
+      route.id === 'writing' &&
+      prevBase === nextBase &&
+      ['/application/writing/lab', '/application/writing/workshops', '/application/writing/portfolio'].includes(nextBase)
+    ) {
+      return undefined
+    }
     const target = route.page === 'vocabulary'
       ? vocabularyPositions.current[route.path] ?? 0
       : learningRef.current.positions[route.path] ?? 0
@@ -188,11 +221,16 @@ export default function ArticoWeb() {
       viewport.addEventListener('keydown', stopRestoring)
     } else stopRestoring()
     return stopRestoring
-  }, [route.path])
+  }, [route.path, prepareRoute])
   useEffect(() => {
     if (route.page === 'application') {
+      if (route.id === 'writing') return
       const location = breadcrumbItems(route, { language, t }).slice(2).map(item => item.label).join(' · ')
       document.title = `${location || (language === 'ja' ? '実践' : 'Application')} · Artico`
+      return
+    }
+    if (route.path === '/courses?application') {
+      document.title = `${t('Application')} · artico`
       return
     }
     if (route.page === 'vocabulary') {
@@ -200,11 +238,22 @@ export default function ArticoWeb() {
       document.title = `${lesson}${language === 'ja' ? '語彙' : 'Vocabulary'} · Artico`
       return
     }
-    const chapter = chapterById[route.id]
+    if (route.page === 'other-half') {
+      const base = language === 'ja' ? '英語のもう半分' : 'The Other Half of English'
+      document.title = `${base} · Artico`
+      return
+    }
+    const chapter = findSocialLessonMeta(route.id)
     const foundation = foundationSteps.find((step) => step.id === route.id)
     const pageName = { home: 'Home', courses: 'Courses', practice: 'Practice', progress: 'Your progress', saved: 'Saved phrases' }[route.page]
-    document.title = `${(language === 'ja' ? chapter?.ja : chapter?.title) ?? (language === 'ja' ? foundation?.ja : foundation?.en) ?? t(pageName ?? 'Courses')} · Artico`
-  }, [route.path, language, t])
+    const chapterTitle = chapter
+      ? (activeLanguage && activeLanguage !== 'en'
+        ? (resolveLocalized(chapter.localizedTitle, activeLanguage) || chapter.title)
+        : chapter.title)
+      : null
+    const foundationTitle = foundation && (language === 'ja' ? foundation.ja : t(foundation.en))
+    document.title = `${chapterTitle ?? foundationTitle ?? t(pageName ?? 'Courses')} · Artico`
+  }, [route.path, language, activeLanguage, t])
   useEffect(() => () => clearTimeout(scrollTimer.current), [])
   useEffect(() => {
     if (!toast) return
@@ -226,7 +275,7 @@ export default function ArticoWeb() {
       180,
     )
   }
-  const activeNav = route.page === 'vocabulary' ? 'courses' : route.page === 'application'
+  const activeNav = route.page === 'vocabulary' || route.page === 'other-half' ? 'courses' : route.page === 'application'
     ? 'courses'
     : route.page === 'foundation' && ['orientation', 'how-it-works'].includes(route.id)
     ? 'home'
@@ -235,18 +284,34 @@ export default function ArticoWeb() {
       : ['saved', 'practice'].includes(route.page)
         ? 'progress'
         : route.page
-  const chapterId = learning.last?.match(/\/lesson\/(\d+)/)?.[1]
-  const lastChapter = chapterById[chapterId]
+  const host = nativeNavigation()
+  useEffect(() => {
+    host?.postMessage({
+      selected: activeNav,
+      path: route.path,
+      home: t('Home'),
+      courses: t('Learn'),
+      progress: t('Progress'),
+    })
+  }, [activeNav, host, route.path, t])
+  const chapterId = learning.last?.match(/^\/lesson\/(\d+)/)?.[1]
+  const lastChapter = findSocialLessonMeta(chapterId)
   const lastStage = getLearningStage(learning.last) ?? learningStages[0]
+  const savedCourse = isArticoIOS ? null : savedApplicationCourse(learning.last, { language, t })
   const lastFoundation = foundationSteps.find((step) =>
     learning.last?.startsWith(`/foundation/${step.id}/`),
   )
+  const currentFoundation = foundationSteps.find((step) => step.id === route.id)
+  const foundationTitle = currentFoundation && (language === 'ja' ? currentFoundation.ja : t(currentFoundation.en))
   let screen
   if (route.page === 'home') screen = <Home />
   else if (route.page === 'courses')
-    screen = <Courses learning={learning} route={route} key={route.path} />
+    screen = <Courses learning={learning} route={route} key={route.path}
+      onBrowseSocial={isArticoIOS ? warmSocialFluency : undefined} />
   else if (route.page === 'vocabulary')
     screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}><Vocabulary route={route} /></Suspense>
+  else if (route.page === 'other-half')
+    screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading your lesson…')}</div>}><OtherHalfCourse route={route} /></Suspense>
   else if (route.page === 'application')
     screen = (
       <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}>
@@ -254,33 +319,22 @@ export default function ArticoWeb() {
       </Suspense>
     )
   else if (route.page === 'practice') screen = <PracticeLibrary learning={learning} />
-  else if (route.page === 'progress') screen = <Progress learning={learning} />
+  else if (route.page === 'progress') screen = <Progress learning={learning} update={update} />
   else if (route.page === 'saved')
     screen = <Saved learning={learning} save={save} notify={notify} />
   else if (route.page === 'foundation')
     screen = <Foundation key={route.path} route={route} learning={learning} update={update} />
   else if (route.page === 'lesson') {
-    const Lesson =
-      route.id === '01'
-        ? GreetingsLesson
-        : route.id === '02'
-          ? IntroductionsLesson
-          : route.id === '34'
-            ? HumorLesson
-            : ChapterLesson
     screen = (
       <Suspense
         fallback={
           <div className="aw-page" role="status"> {t("Loading the chapter…")} </div>
         }
       >
-        <Lesson
-          key={route.path}
+        <SocialFluencyLesson
+          key={`${route.id}-${route.view}`}
           route={route}
-          learning={learning}
-          update={update}
           save={save}
-          notify={notify}
         />
       </Suspense>
     )
@@ -288,7 +342,7 @@ export default function ArticoWeb() {
     screen = <Home />
   }
   return (
-    <div className="aw-app is-english-pilot" data-language={language}>
+    <div className={'aw-app is-english-pilot' + (isArticoIOS ? ' is-artico-ios' : '')} data-language={language} data-support-lang={activeLanguage}>
       <a
         className="aw-skip"
         href="#aw-content"
@@ -315,21 +369,56 @@ export default function ArticoWeb() {
           ))}
         </nav>
         <div className="aw-divider" />
-        <p className="aw-my-course">{t("MY COURSE")}</p>
-        <a className="aw-course-name" href={`#${lastStage.id === 'orientation' ? '/home' : lastStage.overview}`}>
-          {t(lastStage.title)}
-        </a>
-        <p className="aw-course-status">
-          {lastChapter
-            ? `${t('Chapter {id}', { id: lastChapter.id })} · ${learning.last.includes('/practice') ? t("Practice") : t("Study")}`
-            : lastFoundation
-              ? `${language === 'ja' ? lastFoundation.ja : lastFoundation.en} · ${/\/(practice|chunks|whole)(\/|$)/.test(learning.last) ? t("Practice") : t("Study")}`
-              : t("Start at your own pace.")}
-        </p>
+        {route.exam === 'ielts' ? (
+          <nav className="aw-ielts-rail" aria-label="IELTS course navigation">
+            <p className="aw-my-course">IELTS COURSE</p>
+            {[
+              { id: 'home', label: 'Course Hub', href: '#/application/tests/ielts/home/study' },
+              { id: 'overview', label: 'Everything about IELTS', href: '#/application/tests/ielts/overview/study' },
+              { id: 'listening', label: 'Listening', href: '#/application/tests/ielts/listening/study' },
+              { id: 'reading', label: 'Reading', href: '#/application/tests/ielts/reading/study' },
+              { id: 'writing', label: 'Writing', href: '#/application/tests/ielts/writing/study' },
+              { id: 'speaking', label: 'Speaking', href: '#/application/tests/ielts/speaking/study' },
+              { id: 'guided', label: 'Guided Tests', href: '#/application/tests/ielts/guided/study' },
+              { id: 'mock', label: 'Mock Tests', href: '#/application/tests/ielts/mock/practice' },
+              { id: 'language', label: 'Language Bank', href: '#/application/tests/ielts/language/study' },
+              { id: 'attempts', label: 'My Attempts', href: '#/application/tests/ielts/attempts/practice' },
+            ].map((item) => {
+              const isCurrent =
+                route.area === item.id ||
+                (item.id === 'mock' && ['simulation', 'mocks'].includes(route.area))
+              return (
+                <a
+                  key={item.id}
+                  href={item.href}
+                  className={`aw-ielts-rail-link${isCurrent ? ' is-current' : ''}`}
+                  aria-current={isCurrent ? 'page' : undefined}
+                >
+                  {item.label}
+                </a>
+              )
+            })}
+          </nav>
+        ) : (
+          <>
+            <p className="aw-my-course">{t("MY COURSE")}</p>
+            <a className="aw-course-name" href={savedCourse?.href ?? `#${lastStage.id === 'orientation' ? '/home' : lastStage.overview}`}>
+              {savedCourse?.title ?? t(lastStage.title)}
+            </a>
+            <p className="aw-course-status">
+              {savedCourse ? savedCourse.detail || t('Application')
+                : lastChapter
+                ? `${t('Chapter {id}', { id: lastChapter.id })} · ${learning.last.includes('/practice') ? t("Practice") : t("Study")}`
+                : lastFoundation
+                  ? `${language === 'ja' ? lastFoundation.ja : t(lastFoundation.en)} · ${/\/(practice|chunks|whole)(\/|$)/.test(learning.last) ? t("Practice") : t("Study")}`
+                  : t("Start at your own pace.")}
+            </p>
+          </>
+        )}
       </aside>
       <div className="aw-main">
         <header className="aw-topbar">
-          <Breadcrumbs route={route} language={language} t={t} stageTitle={getLearningStage(route.path)?.title} foundationTitle={foundationSteps.find(step => step.id === route.id)?.[language === 'ja' ? 'ja' : 'en']} />
+          <Breadcrumbs route={route} language={language} t={t} stageTitle={getLearningStage(route.path)?.title} foundationTitle={foundationTitle} />
           <LanguageSelector />
           <IconButton name="user" label={t("Your guest profile")} onClick={() => setModal(true)} />
         </header>
@@ -344,7 +433,7 @@ export default function ArticoWeb() {
             <LearningBoundary key={route.exam === 'ielts' ? 'ielts' : route.path} t={t}><Suspense fallback={<div className="aw-page" role="status">{t('Loading your lesson…')}</div>}>{screen}</Suspense></LearningBoundary>
           </div>
         </main>
-        <nav className="aw-mobile-nav" aria-label={t("Mobile navigation")}>
+        {!host && <nav className="aw-mobile-nav" aria-label={t("Mobile navigation")}>
           {destinations.map((destination) => (
             <a
               key={destination.id}
@@ -356,7 +445,7 @@ export default function ArticoWeb() {
               <span>{t(destination.label)}</span>
             </a>
           ))}
-        </nav>
+        </nav>}
       </div>
       {toast && (
         <div className="aw-toast" role="status">
@@ -367,25 +456,23 @@ export default function ArticoWeb() {
         </div>
       )}
       {modal && (
-        <Modal title={language === 'ja' ? 'あなたのプロフィール' : 'Your profile'} onClose={() => setModal(false)}>
+        <Modal title={t('Your profile')} onClose={() => setModal(false)}>
           <div className="aw-profile-simple">
             <div className="aw-profile-account">
               <span className="aw-profile-avatar" aria-hidden="true"><Icon name="user" /></span>
               <div>
-                <strong>{language === 'ja' ? 'ゲスト' : 'Guest'}</strong>
+                <strong>{t('Guest')}</strong>
                 <p>{storageAvailable
-                  ? (language === 'ja' ? '学習内容は、この端末に保存されます。' : 'Your learning is saved on this device.')
-                  : (language === 'ja' ? '保存できません。ブラウザを閉じると学習記録が失われる場合があります。' : 'Storage is unavailable. Progress may be lost when you close this tab.')}</p>
+                  ? t('Your learning is saved on this device.')
+                  : t('Storage is unavailable. Progress may be lost when you close this tab.')}</p>
               </div>
             </div>
             <hr className="aw-profile-divider" />
             <LanguageSelector profile />
             <hr className="aw-profile-divider" />
             <section className="aw-profile-connect-section">
-              <h3>{language === 'ja' ? '学習パートナーを探す' : 'Find a learning partner'}</h3>
-              <p>{language === 'ja'
-                ? 'Artico Connectで学習パートナーを探せます。別のログインが必要です。'
-                : 'Meet other learners on Artico Connect. A separate login is required.'}</p>
+              <h3>{t('Find a learning partner')}</h3>
+              <p>{t('Meet other learners on Artico Connect. A separate login is required.')}</p>
               <a className="aw-profile-connect-link"
                 href="https://artico-connect.discourse.group/c/fina-a-learning-partner/5"
                 target="_blank" rel="noopener noreferrer">

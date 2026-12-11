@@ -195,7 +195,7 @@ export const readingUnits = [
         type: 'section',
         id: 'worked-claim-breakdown',
         title: 'Worked Breakdown: Three Unsupported Leaps',
-        bridge: 'Examine this worked example from the source reference.',
+        bridge: 'Compare one passage sentence against three common unsupported claims.',
       },
       {
         type: 'prose',
@@ -290,6 +290,10 @@ export const readingUnits = [
         body: 'Never use outside personal knowledge to answer. Rely strictly on text evidence. Do not assume every question set must contain all three labels. There is no fixed quota of True, False, or Not Given answers.',
       },
       {
+        type: 'interactiveLab',
+        labId: 'lab-r-tfng-scope',
+      },
+      {
         type: 'selfCheck',
         title: 'TFNG Verification Checklist',
         items: [
@@ -359,6 +363,10 @@ export const readingUnits = [
           text: 'Reading through to "However, this argument is unconvincing" to identify the author true position.',
           whyItWorks: 'Tracks how the author evaluates the cited argument and determines the authentic viewpoint.',
         },
+      },
+      {
+        type: 'interactiveLab',
+        labId: 'lab-r-ynng-attribution',
       },
       {
         type: 'selfCheck',
@@ -433,6 +441,10 @@ export const readingUnits = [
           text: 'Selecting "Limitations of static flood defence infrastructure" which encompasses the Thames event, the Rhine data, and the concluding engineering summary.',
           whyItWorks: 'Captures what all paragraph examples jointly demonstrate under one unified heading.',
         },
+      },
+      {
+        type: 'interactiveLab',
+        labId: 'lab-r-headings',
       },
       {
         type: 'selfCheck',
@@ -644,6 +656,10 @@ export const readingUnits = [
           text: 'Candidate writes: "hardship".',
           whyItWorks: 'Copies the exact noun from the passage text within the one-word limit.',
         },
+      },
+      {
+        type: 'interactiveLab',
+        labId: 'lab-r-summary',
       },
       {
         type: 'selfCheck',
@@ -985,7 +1001,7 @@ export const readingUnits = [
       {
         type: 'lead',
         summary: 'General Training Reading tests practical English across workplace and everyday social contexts. While question formats and core reading operations are identical to Academic, text profiles and raw score conversions differ significantly.',
-        whyItMatters: 'Because the texts are shorter, the raw mark requirement for high bands is stricter. Band 7 requires 35/40 in GT versus 30/40 in Academic.',
+        whyItMatters: 'Because the texts are shorter, the raw mark requirement for high bands is stricter. Band 7 averages around 34 to 35 out of 40 in General Training versus roughly 30 out of 40 in Academic.',
         whatYouWillDo: 'Analyze text profiles across Sections 1, 2, and 3, compare raw-to-band conversions, and verify that the 5 operations apply directly to GT.',
       },
       {
@@ -1026,7 +1042,7 @@ export const readingUnits = [
         type: 'callout',
         variant: 'requirement',
         title: 'Stricter Margin for Error in General Training',
-        body: 'In General Training Reading, you can afford only 5 mistakes across all 40 questions to secure Band 7.0 (35/40). In Academic Reading, you can afford 10 mistakes (30/40). Precision on everyday notices and workplace texts in Sections 1 and 2 is non-negotiable.',
+        body: 'Official indicative averages place Band 7.0 in General Training Reading around 34 to 35 out of 40, compared with roughly 30 in Academic Reading. Exact cutoffs vary slightly across equated test forms, so consistent accuracy in Sections 1 and 2 protects your margin.',
         sourceUrl: 'https://ielts.org/take-a-test/test-types/ielts-general-training-test/ielts-general-training-format-reading',
         sourceLabel: 'Official IELTS General Training Reading Format',
       },
@@ -1041,7 +1057,7 @@ export const readingUnits = [
         title: 'General Training Reading Verification',
         items: [
           'I know that Section 1 tests everyday social texts and Section 2 tests workplace documents.',
-          'I recognize that Band 7 requires 35/40 in General Training versus 30/40 in Academic.',
+          'I recognize that Band 7 averages around 34 to 35 out of 40 in General Training versus roughly 30 in Academic.',
           'I apply the same 5-operation cycle and question-type decision procedures to GT texts.',
           'I treat Section 1 and 2 notices with high accuracy to protect my margin for Section 3.',
         ],

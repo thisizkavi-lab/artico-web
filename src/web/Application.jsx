@@ -1,11 +1,7 @@
 import { lazy, Suspense, useState } from 'react'
 import { useLanguage } from './Language'
 import { applicationTrack, applicationResponseKey } from './applicationTracks'
-import WritingStudio from './WritingStudio'
-import JobsCourse from './JobsCourse'
-import AcademicCourse from './AcademicCourse'
-import PresentationCourse from './PresentationCourse'
-import SmallTalkCourse from './SmallTalkCourse'
+import EnglishTestsDirectory from './EnglishTestsDirectory'
 import './application.css'
 
 const OtherHalfCourse = lazy(() => import('./OtherHalfCourse'))
@@ -13,6 +9,10 @@ const IeltsCourse = lazy(() => import('./IeltsCourse'))
 const ToeicCourse = lazy(() => import('./ToeicCourse'))
 const ReadingCourse = lazy(() => import('./ReadingCourse'))
 const IdeasCourse = lazy(() => import('./IdeasCourse'))
+const JobsCourse = lazy(() => import('./JobsCourse'))
+const PresentationCourse = lazy(() => import('./PresentationCourse'))
+const AcademicCourse = lazy(() => import('./AcademicCourse'))
+const WritingStudio = lazy(() => import('./WritingStudio'))
 
 function TrackExercise({ track, language, learning, update }) {
   const ja = language === 'ja'
@@ -81,15 +81,14 @@ export default function Application({ route, learning, update }) {
   const { language } = useLanguage()
   if (route.id === 'other-half') return <Suspense fallback={<div className="aw-page" role="status">Opening The Other Half of English…</div>}><OtherHalfCourse route={route}/></Suspense>
   if (route.id === 'tests' && route.exam === 'toeic') return <Suspense fallback={<div className="aw-page" role="status">Loading TOEIC…</div>}><ToeicCourse route={route}/></Suspense>
+  if (route.id === 'tests' && !route.exam) return <EnglishTestsDirectory />
   if (route.id === 'tests') return <Suspense fallback={<div className="aw-page" role="status">Loading English Tests…</div>}><IeltsCourse route={route}/></Suspense>
   if (route.id === 'ideas') return <Suspense fallback={<div className="aw-page" role="status">Loading Ideas &amp; Expression…</div>}><IdeasCourse route={route}/></Suspense>
   if (route.id === 'reading') return <Suspense fallback={<div className="aw-page ap-page" role="status">Opening reading library…</div>}><ReadingCourse route={route}/></Suspense>
-  if (route.id === 'writing') return <WritingStudio />
-  if (route.id === 'smalltalk') return <SmallTalkCourse route={route} learning={learning} update={update} />
-  if (route.id === 'interviews') return <JobsCourse learning={learning} update={update} />
-  if (route.id === 'storytelling') return <SmallTalkCourse route={{ ...route, id:'smalltalk', lesson:null }} learning={learning} update={update} />;
-  if (route.id === 'academic') return <AcademicCourse learning={learning} update={update} />
-  if (route.id === 'presentations') return <PresentationCourse route={route} learning={learning} update={update} />
+  if (route.id === 'writing') return <Suspense fallback={<div className="aw-page" role="status">Loading Writing Studio...</div>}><WritingStudio route={route} /></Suspense>
+  if (route.id === 'interviews') return <Suspense fallback={<div className="aw-page" role="status">Loading Jobs &amp; Interviews…</div>}><JobsCourse route={route} learning={learning} update={update} /></Suspense>
+  if (route.id === 'academic') return <Suspense fallback={<div className="aw-page" role="status">Loading Academic &amp; Research Writing...</div>}><AcademicCourse route={route} learning={learning} update={update} /></Suspense>
+  if (route.id === 'presentations') return <Suspense fallback={<div className="aw-page" role="status">Loading Presentations…</div>}><PresentationCourse route={route} learning={learning} update={update} /></Suspense>
   const track = applicationTrack(route.id)
   if (!track) return null
   return <TrackExercise key={track.id} track={track} language={language}

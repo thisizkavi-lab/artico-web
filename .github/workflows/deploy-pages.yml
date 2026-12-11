@@ -408,6 +408,11 @@ jobs:
           print('Verified 4 transparent Chapter 08 PNG assets in Pages build')
           PY
 
+      - name: Strip unused legacy everyday audio from Pages artifact
+        run: |
+          rm -rf dist/audio/everyday
+          du -sh dist
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useLanguage } from './Language'
+import { foundationCopy, useFoundationLanguage } from './useFoundationLanguage'
 import Glyph from './Glyph'
 import { LETTERS, WORDS, worksheetName } from './handwritingWorksheets'
 import './handwriting-worksheets.css'
@@ -96,8 +96,8 @@ function PdfActions({ kind, letter, title, detail, l }) {
 }
 
 export default function HandwritingWorksheets() {
-  const { language } = useLanguage()
-  const l = copy[language] ?? copy.en
+  const { language, t } = useFoundationLanguage()
+  const l = foundationCopy(copy, language, t)
   const [letter, setLetter] = useState('A')
 
   return (

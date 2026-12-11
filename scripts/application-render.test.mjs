@@ -22,19 +22,30 @@ test('English Tests, IELTS directory, and individual skill pages render', { time
     for (const [hash, text] of [
       ['#/application/tests','English Tests'],
       ['#/application/tests/ielts/home/study','IELTS Academic'],
-      ['#/application/tests/ielts/home/practice','IELTS Practice'],
-      ['#/application/tests/ielts/mock/practice','Mock tests'],
-      ['#/application/tests/ielts/guided/study','Guided test'],
-      ['#/application/tests/ielts/simulation/practice','Simulated test'],
+      ['#/application/tests/ielts/home/practice','IELTS'],
+      ['#/application/tests/ielts/mock/practice','CD-IELTS Mock Tests'],
+      ['#/application/tests/ielts/guided/study','Annotated Guided Tests'],
+      ['#/application/tests/ielts/guided/study?set=gt-ac-01','Redcliff Pottery Studio'],
+      ['#/application/tests/ielts/simulation/practice','CD-IELTS Mock Tests'],
       ['#/application/tests/ielts/overview/study','Everything about IELTS'],
+      ['#/application/tests/ielts/overview/study?unit=ov-03','Projected Official Overall Band'],
+      ['#/application/tests/ielts/overview/study?unit=ov-05','Interactive CD-IELTS Sandbox'],
       ['#/application/tests/ielts/listening/study','Listening'],
+      ['#/application/tests/ielts/listening/study?unit=l-04','Map / Plan / Diagram Labelling'],
+      ['#/application/tests/ielts/listening/practice','Listening'],
       ['#/application/tests/ielts/reading/study','Reading'],
+      ['#/application/tests/ielts/reading/study?unit=r-05','Umbrella Scope Test'],
+      ['#/application/tests/ielts/reading/study?track=gt&unit=r-09-gt','General Training Precision'],
+      ['#/application/tests/ielts/reading/practice?task=rp-ac-1','Recommended time'],
       ['#/application/tests/ielts/writing/study','Writing'],
+      ['#/application/tests/ielts/writing/study?unit=w-01-ac','Task 1 Academic Architecture'],
+      ['#/application/tests/ielts/writing/study?track=gt&unit=w-01-gt','GT Letter Blueprint'],
+      ['#/application/tests/ielts/writing/practice?task=wp-ac-t1-line','Recommended time'],
       ['#/application/tests/ielts/speaking/study','Speaking'],
-      ['#/application/tests/ielts/overview/study?unit=ov-how-to-read','How this study manual works'],
-      ['#/application/tests/ielts/writing/study?unit=w-a1-line-bar-table','Line graphs, bar charts, and tables'],
-      ['#/application/tests/ielts/reading/study?unit=r-gt-reading-comparison','General Training Reading'],
-      ['#/application/tests/ielts/writing/practice','Writing'],
+      ['#/application/tests/ielts/speaking/study?unit=s-04','Sustaining 2 Full Minutes'],
+      ['#/application/tests/ielts/speaking/practice','Speaking'],
+      ['#/application/tests/ielts/language/study','Language'],
+      ['#/application/tests/ielts/attempts/practice','My Attempts'],
     ]) {
       const route = parseRoute(hash)
       assert.equal(route.page,'application',hash)
@@ -64,51 +75,47 @@ test('English Tests, IELTS directory, and individual skill pages render', { time
 })
 
 
-test('presentation course screens render across the full curriculum', { timeout: 45000 }, async () => {
+test('presentation course screens render across the full 20-lesson curriculum', { timeout: 45000 }, async () => {
   const originalWindow=globalThis.window
   const storage=new Map()
+  storage.set('artico.explanation-language.v1', 'en')
   globalThis.window={localStorage:{getItem:key=>storage.get(key)??null,setItem:(key,val)=>storage.set(key,val)}}
   let vite
   try {
     vite=await createServer({appType:'custom',server:{middlewareMode:true},logLevel:'error'})
     const {default:PresentationCourse}=await vite.ssrLoadModule('/src/web/PresentationCourse.jsx')
+    const {LanguageProvider}=await vite.ssrLoadModule('/src/web/Language.jsx')
     const {emptyLearning}=await vite.ssrLoadModule('/src/web/learning.js')
     for(const [hash,expected] of [
-      ['#/application/presentations','Public speaking'],
+      ['#/application/presentations','Presentations &amp; Public Speaking'],
       ['#/application/presentations/guide','What do you want to get better at?'],
-      ['#/application/presentations/01/study','What makes a talk effective?'],
-      ['#/application/presentations/02/study','Read the room'],
-      ['#/application/presentations/04/practice','Half-Life Your Message'],
-      ['#/application/presentations/10/study','Slides that make a point'],
-      ['#/application/presentations/11/study','Data people can inspect'],
-      ['#/application/presentations/13/study','Story, attention and ethical persuasion'],
-      ['#/application/presentations/15/practice','Give your reviewer the context first.'],
-      ['#/application/presentations/17/study','Q&amp;A as dialogue'],
-      ['#/application/presentations/18/study','Build, present and revise'],
-      ['#/application/presentations/cases','Eight presentation situations'],
+      ['#/application/presentations/registry','Verified'],
+      ['#/application/presentations/01/study','How Audiences Actually Process Live Talks'],
+      ['#/application/presentations/03/practice','Half-Life Your Message'],
+      ['#/application/presentations/07/study','Assertion-Evidence'],
+      ['#/application/presentations/08/study','Okabe-Ito'],
+      ['#/application/presentations/09/study','Progressive'],
+      ['#/application/presentations/10/study','Cleveland'],
+      ['#/application/presentations/12/study','5-Step Visual-First Equation'],
+      ['#/application/presentations/15/study','Interactive Contrastive Nuclear Stress'],
+      ['#/application/presentations/18/study','6-Scenario Pressure'],
+      ['#/application/presentations/20/study','8-Dimension Presentation Evaluation Rubric'],
+      ['#/application/presentations/cases','Case Studies'],
       ['#/application/presentations/blueprint','Your presentation blueprint'],
     ]){
       const route=parseRoute(hash)
-      const html=renderToStaticMarkup(createElement(PresentationCourse,{route,learning:emptyLearning,update:()=>{}}))
+      const html=renderToStaticMarkup(createElement(LanguageProvider,null,createElement(PresentationCourse,{route,learning:emptyLearning,update:()=>{}})))
       assert.ok(html.length>1200,hash+' has little content')
       assert.ok(html.includes(expected),hash+' missing heading '+expected)
       assert.ok(!html.includes('could not be loaded'),hash)
-      if(hash==='#/application/presentations/01/study') {
-        assert.ok(html.includes('Source basis for this lesson'),'lesson source basis missing')
-        assert.ok(html.includes('Open the full research and source library'),'lesson source link missing')
-      }
-      if(hash==='#/application/presentations/blueprint') assert.ok(html.includes('Acknowledgements, funding, collaborators and image/source credits'),'acknowledgements field missing')
-      if(hash==='#/application/presentations/15/practice') {
-        assert.ok(html.includes('Audience and purpose'),'review checklist missing audience criteria')
-        assert.ok(html.includes('Feedback received'),'review notes are not connected to the saved blueprint')
-        assert.ok(html.includes('Revision to make and retest'),'revision notes are not connected to the saved blueprint')
+      if(hash==='#/application/presentations/blueprint') {
+        assert.ok(html.includes('Acknowledgements, funding, collaborators and image/source credits'),'acknowledgements field missing')
+        assert.ok(html.includes('Feedback received'),'review field missing')
+        assert.ok(html.includes('Revision to make and retest'),'revision field missing')
       }
       if(hash==='#/application/presentations/guide') {
         assert.ok(html.includes('My goal for this course'),'course-level learning goal missing')
-        assert.ok(html.includes('What do you want to get better at?'),'course-level reflection prompt missing')
-        assert.ok(html.includes('22 CORE VIDEOS'),'full source video index missing')
-        assert.ok(html.includes('8 RESOURCES'),'original worksheets index missing')
-        assert.ok(html.includes('Good speaking improves through exchange.'),'module discussion prompts missing')
+        assert.ok(html.includes('Verified Video Registry'),'verified video registry missing')
       }
     }
   } finally {
@@ -119,53 +126,94 @@ test('presentation course screens render across the full curriculum', { timeout:
 })
 
 
-test('The Other Half of English overview and source chapters render as a visual reference course', { timeout: 45000 }, async () => {
+test('The Other Half of English 31-page visual guide, Foundations, 13 chapters, and full reference archive render', { timeout: 45000 }, async () => {
+  const originalWindow = globalThis.window
+  const storage = new Map([['artico.explanation-language.v1', 'en']])
+  globalThis.window = { localStorage: { getItem: (key) => storage.get(key) ?? null, setItem: (key, val) => storage.set(key, val) } }
   let vite
   try {
     vite = await createServer({ appType:'custom', server:{ middlewareMode:true }, logLevel:'error' })
     const { default:OtherHalfCourse } = await vite.ssrLoadModule('/src/web/OtherHalfCourse.jsx')
+    const { LanguageProvider } = await vite.ssrLoadModule('/src/web/Language.jsx')
+    const renderOh = (hash) => renderToStaticMarkup(createElement(LanguageProvider, null, createElement(OtherHalfCourse, { route: parseRoute(hash) })))
     for (const [hash, expected] of [
-      ['#/application/other-half', 'The Other Half'],
-      ['#/application/other-half/01', 'The map of slang'],
-      ['#/application/other-half/02', 'Slang in everyday use'],
-      ['#/application/other-half/03', 'Adult &amp; explicit slang'],
-      ['#/application/other-half/04', 'Register &amp; social calibration'],
-      ['#/application/other-half/05', 'Meaning beyond words'],
-      ['#/application/other-half/06', 'The grammar of conversation'],
-      ['#/application/other-half/07', 'Humor, sarcasm &amp; playfulness'],
-      ['#/application/other-half/08', 'Taboo language &amp; swearing'],
-      ['#/application/other-half/09', 'Cultural references &amp; shared knowledge'],
-      ['#/application/other-half/10', 'Source gap'],
-      ['#/application/other-half/11', 'Language of domains &amp; subcultures'],
-      ['#/application/other-half/12', 'How language changes'],
-      ['#/application/other-half/13', 'Voice, gesture &amp; silence'],
+      ['#/other-half', 'Choose what to learn'],
+      ['#/other-half?view=unspoken', 'What they say. What they mean.'],
+      ['#/other-half?view=habits', 'Read the moment first'],
+      ['#/principles', 'Close clearly and kindly'],
+      ['#/other-half?view=worlds', 'Choose what to learn'],
+      ['#/other-half/01', 'Where slang comes from'],
+      ['#/other-half/02', 'Everyday slang'],
+      ['#/other-half/03', 'Adult language'],
+      ['#/other-half/04', 'How formal should I be?'],
+      ['#/other-half/05', 'Hidden meanings'],
+      ['#/other-half/06', 'How speech flows'],
+      ['#/other-half/07', 'Humor &amp; sarcasm'],
+      ['#/other-half/08', 'Swearing'],
+      ['#/other-half/09', 'Cultural references'],
+      ['#/other-half/10', 'Regional English'],
+      ['#/other-half/11', 'Insider language'],
+      ['#/other-half/12', 'How English changes'],
+      ['#/other-half/13', 'Voice &amp; body language'],
+      ['#/other-half?view=slang', 'Everyday slang dictionary'],
+      ['#/other-half?view=adult', 'Adult-language reference'],
+      ['#/other-half?view=reference', 'The full source archive'],
+      ['#/other-half?view=ref-01', 'Complete map of slangs'],
+      ['#/other-half?view=ref-02', 'Exhaustive slang list'],
+      ['#/other-half?view=ref-03', '18+ / explicit slang list'],
+      ['#/other-half?view=ref-04', 'Register and social calibration'],
+      ['#/other-half?view=ref-05', 'Pragmatics: meaning beyond words'],
+      ['#/other-half?view=ref-06', 'Discourse markers, fillers, and spoken grammar'],
+      ['#/other-half?view=ref-07', 'Humor, sarcasm, and playfulness'],
+      ['#/other-half?view=ref-08', 'Taboo language and swearing'],
+      ['#/other-half?view=ref-09', 'Cultural references and shared knowledge'],
+      ['#/other-half?view=ref-11', 'Language of specific domains and subcultures'],
+      ['#/other-half?view=ref-12', 'How language changes in real time'],
+      ['#/other-half?view=ref-13', 'Nonverbal and paralinguistic signals'],
     ]) {
       const route = parseRoute(hash)
-      assert.equal(route.page, 'application', hash)
-      assert.equal(route.id, 'other-half', hash)
-      const markup = renderToStaticMarkup(createElement(OtherHalfCourse, { route }))
-      if (hash === '#/application/other-half/10') {
-        assert.ok(markup.length > 500, hash + ': missing-source state is empty')
-        assert.ok(markup.includes('Source gap'), hash + ': missing-source state must be explicit')
-        assert.ok(markup.includes('chapter text is absent'), hash + ': do not invent the missing source chapter')
-        assert.ok(markup.includes('Continue to Chapter 11'), hash + ': provide a safe navigation path')
-      } else {
-        assert.ok(markup.length > 900, hash + ': empty course screen')
-      }
-      assert.ok(markup.includes(expected), hash + ': missing heading or source-gap marker')
+      assert.equal(route.page, 'other-half', hash)
+      const markup = renderOh(hash)
+      assert.ok(markup.length > 900, hash + ': empty course screen')
+      assert.ok(markup.includes(expected), hash + ': missing heading ' + expected)
       assert.ok(!markup.includes('This page could not be loaded'), hash)
+      assert.ok(!markup.includes('Source gap'), hash + ': chapter 10 gap should be fully replaced')
+      assert.ok(!markup.includes('href="##/'), hash + ': malformed double-hash link')
     }
-    const overview = renderToStaticMarkup(createElement(OtherHalfCourse, { route:parseRoute('#/application/other-half') }))
-    const introduction = renderToStaticMarkup(createElement(OtherHalfCourse, { route:parseRoute('#/application/other-half/introduction') }))
+    const overview = renderOh('#/other-half')
+    const habits = renderOh('#/other-half?view=habits')
+    const introduction = renderOh('#/other-half/introduction')
     assert.ok(introduction.includes('Recognition, not imitation.'), 'course introduction remains accessible')
-    assert.ok(overview.includes('other-half/introduction'), 'directory links to the introduction')
-    assert.ok(overview.includes('Chapter text not supplied'), 'missing Chapter 10 should be visible in the chapter map')
-    const glossary = renderToStaticMarkup(createElement(OtherHalfCourse, { route:parseRoute('#/application/other-half/02') }))
-    assert.ok(glossary.includes('oh-glossary-card'), 'slang reference tables should render as searchable cards')
-    assert.ok(glossary.includes('SEARCH THE REFERENCE'), 'slang reference should expose its search control')
-    assert.ok(!glossary.includes('href="##/application'), 'chapter navigation should not contain malformed double-hash links')
+    assert.ok(overview.includes('other-half/introduction'), 'guide links to deeper reading')
+    assert.equal((habits.match(/class="oh-habit-card"/g) || []).length, 8, 'all eight integrated conversation principles render cleanly')
+    assert.ok(overview.includes('href="#/other-half/01"') && overview.includes('href="#/other-half/13"'), 'all 13 chapters reachable from Course Map')
+    const slangDict = renderOh('#/other-half?view=slang')
+    assert.ok(slangDict.includes('182 listed entries'), 'slang dictionary lists all 182 source entries')
+    assert.ok(slangDict.includes('type="search"'), 'slang dictionary exposes search filter')
+    const adultRef = renderOh('#/other-half?view=adult')
+    assert.ok(adultRef.includes('107 listed entries'), 'adult-language reference lists all 107 source entries')
+    assert.ok(adultRef.includes('type="search"'), 'adult-language reference exposes search filter')
+
+    // Verify inline expanded detail drawers & Words in this conversation when opened via saved prefs
+    storage.set('artico.other-half.prefs.v2', JSON.stringify({
+      visited: [],
+      wordsOpen: true,
+      openDetails: { 2: true, 3: true, 10: true, 13: true },
+    }))
+    const ch02Expanded = renderOh('#/other-half/02')
+    assert.ok(ch02Expanded.includes('All everyday slang') && ch02Expanded.includes('182 listed entries'), 'Chapter 2 opens searchable 182-entry slang lookup inline')
+    const ch03Expanded = renderOh('#/other-half/03')
+    assert.ok(ch03Expanded.includes('Adult-language dictionary') && ch03Expanded.includes('107 listed entries'), 'Chapter 3 opens searchable 107-entry adult lookup inline')
+    const ch10 = renderOh('#/other-half/10')
+    assert.ok(ch10.includes('ohb-us-schematic') && ch10.includes('AAVE has its own grammar'), 'Chapter 10 renders schematic US regions and inline AAVE grammar')
+    const ch12 = renderOh('#/other-half/12')
+    assert.ok(ch12.includes('brain rot') && ch12.includes('rage bait'), 'Chapter 12 includes verified 2024-2025 language change examples')
+    const ch13 = renderOh('#/other-half/13')
+    assert.ok(ch13.includes('ohb-stress-word') && ch13.includes('ohb-pitch-2x2'), 'Chapter 13 renders sentence stress highlights and pitch contours')
   } finally {
     await vite?.close()
+    if (originalWindow === undefined) delete globalThis.window
+    else globalThis.window = originalWindow
   }
 })
 
@@ -183,56 +231,160 @@ test('Application directories preserve course access with minimal navigation', {
     }
     for (const mode of ['study', 'practice']) {
       const html = await render('IeltsCourse', '#/application/tests/ielts/home/' + mode)
-      assert.equal((html.match(/class="cn-card /g) || []).length, 6, 'IELTS has exactly the six requested choices')
+      assert.equal((html.match(/class="ie2-hub-card/g) || []).length, 6, 'IELTS has exactly the six core hub cards')
       for (const area of ['listening','reading','writing','speaking']) assert.ok(html.includes('/' + area + '/' + mode), area + ' retains the requested mode')
       assert.ok(html.includes('/mock/practice'), 'Mock Tests remain accessible from Study and Practice')
-      assert.ok(!html.includes('ie-modebar'), 'home has no redundant toolbar')
-      assert.ok(!html.includes('ies-start'), 'home is navigation only')
+      assert.ok(html.includes('/guided/study'), 'Annotated Guided Tests remain accessible from Hub')
+      assert.ok(html.includes('/language/study'), 'Language Reference Bank remains accessible from Hub')
     }
-    const other = await render('OtherHalfCourse', '#/application/other-half')
-    for (let number = 1; number <= 13; number++) assert.ok(other.includes('href="#/application/other-half/' + String(number).padStart(2,'0') + '"'), 'chapter ' + number + ' remains accessible')
-    assert.equal((other.match(/<summary>/g) || []).length, 5, 'chapters are grouped into five branches')
-    assert.ok(!other.includes('oh-cover'), 'no cover on the directory')
-    const chapter = await render('OtherHalfCourse', '#/application/other-half/01')
-    assert.ok(chapter.includes('In this chapter'), 'reader has local section navigation')
-    assert.ok(!chapter.includes('oh-sidebar'), 'reader has no chapter sidebar')
-    assert.ok(!chapter.includes('oh-mobile-nav'), 'reader has no duplicate mobile chapter list')
+    const other = await render('OtherHalfCourse', '#/other-half')
+    assert.ok(!other.includes('oh-cover'), 'no cover on the unified guide')
+    assert.ok(other.includes('href="#/lesson/146/study"'), 'links back to Lesson 146 Vocabulary')
+    for (let number = 1; number <= 13; number++) assert.ok(other.includes('href="#/other-half/' + String(number).padStart(2,'0') + '"'), 'chapter ' + number + ' remains accessible from course map')
+    const chapter = await render('OtherHalfCourse', '#/other-half/01')
+    assert.ok(chapter.includes('Words travel') && chapter.includes('ohb-pattern-box'), 'chapter renders pattern visual breakdown')
+    assert.ok(chapter.includes('ohb-rail'), 'reader includes quiet editorial sidebar navigation')
+    assert.ok(!chapter.includes('oh-sidebar'), 'reader uses the new quiet rail without legacy sidebar')
+    assert.ok(!chapter.includes('oh-mobile-nav'), 'reader has no duplicate legacy mobile chapter list')
     const presentations = await render('PresentationCourse', '#/application/presentations')
-    for (let number = 1; number <= 18; number++) assert.ok(presentations.includes('/presentations/' + String(number).padStart(2,'0') + '/study'), 'presentation lesson ' + number)
+    for (let number = 1; number <= 20; number++) assert.ok(presentations.includes('/presentations/' + String(number).padStart(2,'0') + '/study'), 'presentation lesson ' + number)
     for (const page of ['guide','cases','blueprint']) assert.ok(presentations.includes('/presentations/' + page), page + ' remains accessible')
-    assert.ok(!presentations.includes('ps-cover'), 'presentation home is navigation only')
-    const smallTalk = await render('SmallTalkCourse', '#/application/smalltalk')
-    for (let number = 1; number <= 12; number++) assert.ok(smallTalk.includes('/smalltalk/' + String(number).padStart(2,'0') + '/practice'), 'Small Talk practice ' + number)
-    assert.ok(smallTalk.includes('smalltalk-field-guide.html'), 'complete field guide is accessible')
-    for (const [file, hash, label, count] of [
-      ['JobsCourse', '#/application/interviews', 'All stages', 61],
-      ['AcademicCourse', '#/application/academic', 'Course stages', 33],
+    assert.ok(!presentations.includes('ps-cover'), 'presentation home uses redesigned layout')
+    const habits = await render('OtherHalfCourse', '#/principles')
+    assert.equal((habits.match(/class="oh-habit-card"/g) || []).length, 8, 'all eight illustrated principles render cleanly inside The Other Half of English')
+    assert.ok(habits.includes('href="#/lesson/146/study"'), 'links to Lesson 146 Vocabulary')
+    const jobsHome = await render('JobsCourse', '#/application/interviews')
+    assert.ok(jobsHome.includes('Jobs &amp; Interviews') && jobsHome.includes('Resume &amp; CV Studio'), 'Jobs home exposes redesigned career workspaces')
+    assert.ok(jobsHome.includes('/application/interviews/curriculum') && jobsHome.includes('/application/interviews/mock'), 'Jobs home links to curriculum and mock simulator')
+    const jobsCurriculum = await render('JobsCourse', '#/application/interviews/curriculum')
+    assert.ok(jobsCurriculum.includes('All 6 Stages (18)') && jobsCurriculum.includes('01-how-hiring-works'), 'Jobs curriculum lists all 6 stages and 18 lessons')
+    const jobsLesson = await render('JobsCourse', '#/application/interviews/curriculum?lesson=05-writing-honest-bullets&mode=study')
+    assert.ok(jobsLesson.includes('6 Verifiable Impact Anchors'), 'Jobs Study Mode interactive lesson renders')
+    const jobsResume = await render('JobsCourse', '#/application/interviews/resume')
+    assert.ok(jobsResume.includes('Plain-Text Parsing') && jobsResume.includes('Export Free PDF') && jobsResume.includes('Download LaTeX (.tex)'), 'Resume & CV Studio renders with parsing preview, LaTeX, and free PDF export')
+    const jobsCover = await render('JobsCourse', '#/application/interviews/cover-letter')
+    assert.ok(jobsCover.includes('Cover Letter') && jobsCover.includes('Export Free PDF'), 'Cover Letter Studio renders cleanly')
+    const jobsStories = await render('JobsCourse', '#/application/interviews/stories')
+    assert.ok(jobsStories.includes('Story Bank') && jobsStories.includes('Career Kit'), 'Story Bank & Career Kit renders cleanly')
+    const jobsMock = await render('JobsCourse', '#/application/interviews/mock')
+    assert.ok(jobsMock.includes('Mock Interview') && jobsMock.includes('Recruiter Screen'), 'Mock Interview Simulator renders cleanly')
+    const academicHome = await render('AcademicCourse', '#/application/academic')
+    assert.ok(academicHome.includes('Academic &amp; Research Writing') && academicHome.includes('Academic Language Studio'), 'Academic home exposes redesigned writing laboratory studios')
+    assert.ok(academicHome.includes('/application/academic/workshops') && academicHome.includes('/application/academic/sources'), 'Academic home links to workshops and source registry')
+    for (let number = 1; number <= 32; number++) {
+      assert.ok(academicHome.includes('/application/academic/lesson/' + String(number).padStart(2, '0') + '/study'), 'Academic lesson ' + number + ' reachable')
+    }
+    assert.ok(!academicHome.includes('jc-hero'), 'no legacy hero on AcademicCourse')
+    for (const [hash, expected] of [
+      ['#/application/academic/lesson/01/study', 'The Scholarly Contract'],
+      ['#/application/academic/lesson/05/study', 'High-Stakes Academic Grammar'],
+      ['#/application/academic/lesson/07/study', 'Topic Position'],
+      ['#/application/academic/lesson/12/study', 'Paraphrasing'],
+      ['#/application/academic/lesson/18/study', 'CARS'],
+      ['#/application/academic/lesson/21/study', 'Full Authentic Research Manuscript'],
+      ['#/application/academic/lesson/22/study', 'Quantitative'],
+      ['#/application/academic/lesson/25/study', 'STEM'],
+      ['#/application/academic/lesson/28/study', 'Peer Review'],
+      ['#/application/academic/lesson/29/study', 'Responsible AI'],
+      ['#/application/academic/lesson/31/practice', 'Revision'],
+      ['#/application/academic/language', 'Reporting Verb'],
+      ['#/application/academic/workshops', 'Simulated'],
+      ['#/application/academic/sources', 'CC BY 4.0'],
     ]) {
-      const html = await render(file, hash)
-      assert.ok(html.includes('aria-label="' + label + '"'))
-      assert.equal((html.match(/<li><button /g) || []).length, count, file + ' retains every lesson')
-      assert.ok(!html.includes('jc-hero'), 'no large cover on ' + file)
+      const html = await render('AcademicCourse', hash)
+      assert.ok(html.length > 1000, hash + ' has little rendered content')
+      assert.ok(html.includes(expected), hash + ' missing expected text: ' + expected)
+      assert.ok(!html.includes('This page could not be loaded'), hash)
     }
     const ideas = await render('IdeasCourse', '#/application/ideas')
-    assert.equal((ideas.match(/class="cn-card /g) || []).length, 8, 'all eight Ideas lessons remain accessible')
+    assert.ok(ideas.includes('Ideas &amp; Expression'), 'Ideas hub heading renders')
+    assert.ok(ideas.includes('/application/ideas/lab') && ideas.includes('/application/ideas/speak') && ideas.includes('/application/ideas/language') && ideas.includes('/application/ideas/thinkers'), 'Ideas hub links all four studio views')
+    for (let number = 1; number <= 30; number++) {
+      assert.ok(ideas.includes('/application/ideas/' + String(number).padStart(2, '0') + '/study'), 'Ideas lesson ' + number + ' reachable')
+    }
+    for (const [hash, expected] of [
+      ['#/application/ideas/01/study', 'Epistemological'],
+      ['#/application/ideas/08/practice?task=08-c', 'Thought Experiments'],
+      ['#/application/ideas/14/study', 'Compression'],
+      ['#/application/ideas/18/study', 'Analogy'],
+      ['#/application/ideas/22/study', 'Rapoport'],
+      ['#/application/ideas/30/study', 'Deliberate Practice'],
+      ['#/application/ideas/lab', 'Ideas Laboratory'],
+      ['#/application/ideas/speak', 'Spontaneous Spoken'],
+      ['#/application/ideas/language', 'Language of Clear Thought'],
+      ['#/application/ideas/thinkers', 'Thinkers'],
+    ]) {
+      const html = await render('IdeasCourse', hash)
+      assert.ok(html.length > 900, hash + ' has little rendered content')
+      assert.ok(html.includes(expected), hash + ' missing expected text: ' + expected)
+      assert.ok(!html.includes('This page could not be loaded'), hash)
+    }
     const reading = await render('ReadingCourse', '#/application/reading')
     assert.ok(reading.includes('/reading/saved/study'), 'saved vocabulary has its own destination')
+    assert.ok(reading.includes('/reading/elementary') && reading.includes('/reading/intermediate') && reading.includes('/reading/advanced'), 'Reading home exposes all three reading stages')
+    const elemBook = await render('ReadingCourse', '#/application/reading/elementary/lion-and-mouse')
+    assert.ok(elemBook.includes('The Lion and the Mouse') && elemBook.includes('rd2-storybook-stage'), 'Elementary picture book renders')
+    const interMeme = await render('ReadingCourse', '#/application/reading/intermediate/meme-formats')
+    assert.ok(interMeme.includes('rd2-meme-stage') && interMeme.includes('two-buttons.png'), 'Intermediate meme gallery renders')
+    const advLit = await render('ReadingCourse', '#/application/reading/advanced/story-of-an-hour')
+    assert.ok(advLit.includes('The Story of an Hour') && advLit.includes('rd2-literary-sheet'), 'Advanced literary reader renders')
+    const advSci = await render('ReadingCourse', '#/application/reading/advanced/scientific-paper-imrad')
+    assert.ok(advSci.includes('ABSTRACT') && advSci.includes('METHODS'), 'Advanced IMRaD scientific paper renders')
     const writing = await render('WritingStudio', '#/application/writing')
-    assert.ok(writing.includes('Writing categories'))
-    assert.ok(writing.includes('My drafts'), 'saved writing has an explicit destination')
-    assert.ok(!writing.includes('<textarea'), 'writing home is a directory rather than an open editor')
+    assert.ok(writing.includes('Writing Lab') && writing.includes('The Art of Expression') && writing.includes('Creative Writing') && writing.includes('My Writing'), 'Writing home exposes all four interconnected spaces')
+    assert.ok(!writing.includes('<textarea'), 'writing home is a calm studio directory rather than an open editor')
+    for (const [hash, expected] of [
+      ['#/application/writing/lab?cat=t03&prompt=c03-001', 'Writing Lab'],
+      ['#/application/writing/expression', 'The Art of Expression'],
+      ['#/application/writing/expression/04/study', 'Emotional Granularity'],
+      ['#/application/writing/expression/14/practice', 'Voice'],
+      ['#/application/writing/creative', 'Creative Writing'],
+      ['#/application/writing/creative/07/study', 'Kish'],
+      ['#/application/writing/creative/08/study', 'Psychic Distance'],
+      ['#/application/writing/creative/20/study', 'Publishing'],
+      ['#/application/writing/workshops?project=short-story&stage=1', 'Short Story'],
+      ['#/application/writing/workshops?project=novel&stage=2', 'Novel'],
+      ['#/application/writing/portfolio', 'My Writing'],
+    ]) {
+      const html = await render('WritingStudio', hash)
+      assert.ok(html.length > 900, hash + ' has little rendered content')
+      assert.ok(html.includes(expected), hash + ' missing expected heading/copy: ' + expected)
+      assert.ok(!html.includes('This page could not be loaded'), hash)
+    }
     const { Courses } = await vite.ssrLoadModule('/src/web/Library.jsx')
+    const { default: ApplicationDirectory } = await vite.ssrLoadModule('/src/web/ApplicationDirectory.jsx')
     const { applicationTracks } = await vite.ssrLoadModule('/src/web/applicationTracks.js')
     const entry = parseRoute('#/application')
     assert.deepEqual(entry, { path:'/courses?application', page:'courses' }, 'the old Application entry opens Learn')
     const learn = renderToStaticMarkup(createElement(LanguageProvider, null,
       createElement(Courses, { route:entry, learning:{ last:null } })))
-    assert.match(learn, /aria-controls="rl-stage-panel-application" aria-expanded="true"/, 'Application is expanded on arrival')
-    const panel = learn.match(/<div id="rl-stage-panel-application"[^>]*>/)?.[0]
-    assert.ok(panel, 'the existing Application branch is present')
-    assert.doesNotMatch(panel, /hidden/, 'the course choices are visible')
-    for (const track of applicationTracks) assert.ok(learn.includes('href="#/application/' + track.id + '"'), track.id + ' is still reachable')
-    assert.ok(!learn.includes('cn-directory'), 'there is no duplicate Application card directory')
+    assert.match(learn, /<h1>Application<\/h1>/)
+    const groups = [...learn.matchAll(/<section\b[^>]*>[\s\S]*?<\/section>/g)].map(match => match[0])
+    assert.equal(groups.length, 2)
+    assert.match(groups[0], /Work &amp; study/)
+    assert.match(groups[1], /Reading &amp; expression/)
+    const locked = renderToStaticMarkup(createElement(LanguageProvider, null,
+      createElement(ApplicationDirectory, { locked:true })))
+    assert.match(locked, /These courses are available on the web\./)
+    assert.doesNotMatch(locked, /<a\b|role="button"/)
+    for (const track of applicationTracks) {
+      const href = 'href="#/application/' + track.id + '"'
+      assert.equal(learn.split(href).length, 2, track.id + ' has a single entry')
+      assert.ok(groups[track.group === 'work' ? 0 : 1].includes(href), track.id + ' is in its group')
+      assert.ok(locked.includes(track.en.replaceAll('&','&amp;')), track.id + ' is visible in the iPhone preview')
+    }
+    const overview = renderToStaticMarkup(createElement(LanguageProvider, null,
+      createElement(Courses, { route:parseRoute('#/courses'), learning:{ last:null } })))
+    assert.equal(overview.split('href="#/courses?application"').length, 2)
+    for (const [lang, title] of [['ja','実践'], ['zh','实际应用'], ['ko','실전 활용'], ['ne','व्यावहारिक प्रयोग']]) {
+      storage.set('artico.explanation-language.v1', lang)
+      const localized = renderToStaticMarkup(createElement(LanguageProvider, null, createElement(ApplicationDirectory)))
+      assert.ok(localized.includes('<h1>' + title + '</h1>'), lang + ' directory heading')
+      for (const track of applicationTracks) {
+        assert.ok(!localized.includes(track.enSummary), lang + ' description for ' + track.id)
+        assert.ok(localized.includes('href="#/application/' + track.id + '"'), lang + ' destination for ' + track.id)
+      }
+    }
   } finally {
     await vite?.close()
     if (originalWindow === undefined) delete globalThis.window
@@ -244,12 +396,25 @@ test('breadcrumbs link to real parents across course and lesson routes', { timeo
   let vite
   try {
     vite = await createServer({ appType:'custom', server:{ middlewareMode:true }, logLevel:'error' })
-    const { breadcrumbItems } = await vite.ssrLoadModule('/src/web/breadcrumbPaths.js')
+    const { breadcrumbItems, savedApplicationCourse } = await vite.ssrLoadModule('/src/web/breadcrumbPaths.js')
+    assert.deepEqual(savedApplicationCourse('/application/academic/lesson/18/practice'), {
+      title:'Academic & Research Writing', detail:'Lesson 18 · Practice', href:'#/application/academic/lesson/18/practice',
+    })
+    assert.equal(savedApplicationCourse('/lesson/18/practice'), null)
     for (const [hash, parents] of [
-      ['#/application/other-half/01', ['#/courses', '#/courses?application', '#/application/other-half']],
+      ['#/courses?application', ['#/courses']],
+      ['#/other-half/01', ['#/courses', '#/courses?social', '#/other-half']],
       ['#/application/tests/ielts/listening/study', ['#/courses', '#/courses?application', '#/application/tests', '#/application/tests/ielts/home/study']],
       ['#/application/presentations/guide', ['#/courses', '#/courses?application', '#/application/presentations']],
+      ['#/application/academic/lesson/18/study', ['#/courses', '#/courses?application', '#/application/academic', '#/application/academic/lesson/18/study']],
+      ['#/application/academic/workshops', ['#/courses', '#/courses?application', '#/application/academic']],
+      ['#/application/writing/expression/04/study', ['#/courses', '#/courses?application', '#/application/writing', '#/application/writing/expression', '#/application/writing/expression/04/study']],
+      ['#/application/writing/workshops', ['#/courses', '#/courses?application', '#/application/writing']],
+      ['#/application/ideas/14/study', ['#/courses', '#/courses?application', '#/application/ideas', '#/application/ideas/14/study']],
+      ['#/application/ideas/lab', ['#/courses', '#/courses?application', '#/application/ideas']],
+      ['#/application/ideas/thinkers', ['#/courses', '#/courses?application', '#/application/ideas']],
       ['#/lesson/06/study', ['#/courses', '#/courses?social']],
+      ['#/principles', ['#/courses', '#/courses?social']],
       ['#/foundation/letters/study', ['#/courses', '#/courses?foundation']],
       ['#/saved', ['#/progress']],
     ]) {
@@ -258,8 +423,8 @@ test('breadcrumbs link to real parents across course and lesson routes', { timeo
       assert.equal(items.at(-1).href, undefined, 'current location is not a redundant link')
       for (const parent of parents) assert.notEqual(parseRoute(parent).page, 'home', 'parent must not fall back to Home')
     }
-    const ja = breadcrumbItems(parseRoute('#/application/other-half/01'), { language:'ja' })
-    assert.equal(ja[1].label, '実践')
-    assert.equal(ja[2].href, '#/application/other-half')
+    const ja = breadcrumbItems(parseRoute('#/other-half/01'), { language:'ja' })
+    assert.equal(ja[1].label, '日常のやりとり')
+    assert.equal(ja[2].href, '#/other-half')
   } finally { await vite?.close() }
 })

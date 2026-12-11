@@ -16,6 +16,15 @@ test('all 24 teaching cards, Japanese explanations, levels and exact build steps
   assert.equal(hash(JSON.stringify(twisterCards)), 'ac74c2c29fa25fc9160149847418234c7aa1c17298c9acaa768f295fc35dfef7')
 })
 
+test('every tongue-twister practice card has its original local illustration', () => {
+  for (const card of twisterCards) {
+    const png = readFileSync(new URL(`assets/illustrations/twisters/${card.id}.png`, publicRoot))
+    assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a', card.id)
+    assert.equal(png.subarray(12, 16).toString(), 'IHDR', card.id)
+    assert.ok(png.readUInt32BE(16) > 0 && png.readUInt32BE(20) > 0, card.id)
+  }
+})
+
 test('all 267 published MP3s match real bytes, hashes, exact texts and honest review status', () => {
   assert.equal(Object.keys(manifest.assets).length, 267)
   assert.equal(manifest.listeningReview, 'pending')

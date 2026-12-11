@@ -206,8 +206,7 @@ export function Turn({ turn, index, compact = false, onSelect, selected, onListe
   )
 }
 
-// Social Fluency is recording-only. Add local audio asset paths by phrase ID.
-// Vocabulary uses Kokoro separately; lesson audio never triggers model inference.
+// Legacy course audio maps phrase IDs to approved recording URLs.
 export const approvedAudio = {}
 export function useAudio(notify) {
   const { t } = useLanguage()

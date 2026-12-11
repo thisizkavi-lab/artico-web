@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { useLanguage } from './Language'
+import { foundationCopy, useFoundationLanguage } from './useFoundationLanguage'
 import { Glyph } from './LessonExperience'
 import { LETTERS_PER_CHECK, makeAlphabetRecognitionCards } from './alphabetRecognition'
 import './alphabet-recognition.css'
@@ -46,8 +46,8 @@ const copy = {
 }
 
 export default function AlphabetRecognition() {
-  const { language } = useLanguage()
-  const l = copy[language] ?? copy.en
+  const { language, t } = useFoundationLanguage()
+  const l = foundationCopy(copy, language, t)
   const [round, setRound] = useState(0)
   const [index, setIndex] = useState(0)
   const [responses, setResponses] = useState({})

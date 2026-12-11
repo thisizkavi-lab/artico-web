@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { countries, placePhrases, placeWords, regions } from './vocabularyLesson01'
-import KokoroSpeakButton from './KokoroSpeakButton'
+import RecordedVocabularyButton from './RecordedVocabularyButton'
 
 const asset = (path) => `${import.meta.env.BASE_URL}assets/vocabulary/${path}`
 
@@ -30,7 +30,7 @@ function CountryCard({ item, revealed, onToggle, japanese }) {
           {!revealed && <span className="vl01-reveal">{japanese ? 'タップして確認' : 'Tap to reveal'} <span aria-hidden="true">↗</span></span>}
         </span>
       </button>
-      <KokoroSpeakButton
+      <RecordedVocabularyButton
         text={revealed ? item.country + '. ' + item.nationality : item.country}
         japanese={japanese}
         className="vl01-country-audio"
@@ -96,7 +96,7 @@ export default function VocabularyCountriesLesson({ japanese }) {
             <p className="vl01-kicker">01 · COUNTRIES &amp; NATIONALITIES</p>
             <div className="vl01-topic-title-row">
               <h2 id="vl01-countries-heading">{japanese ? '国と国籍' : 'Countries & nationalities'}</h2>
-              <KokoroSpeakButton text="Countries and nationalities" japanese={japanese} />
+              <RecordedVocabularyButton text="Countries and nationalities" japanese={japanese} />
             </div>
             <p>{japanese ? 'カードをタップして、国籍の言い方を隠したり、確認したりできます。' : 'Select a card to hide or reveal the nationality.'}</p>
           </div>
@@ -128,16 +128,16 @@ export default function VocabularyCountriesLesson({ japanese }) {
             <p className="vl01-kicker">02 · TALKING ABOUT WHERE YOU ARE FROM</p>
             <div className="vl01-topic-title-row">
               <h2 id="vl01-words-heading">{japanese ? '出身地について話す' : 'Talking about where you are from'}</h2>
-              <KokoroSpeakButton text="Talking about where you are from" japanese={japanese} />
+              <RecordedVocabularyButton text="Talking about where you are from" japanese={japanese} />
             </div>
             <p>{japanese ? '場所や出身を伝えるときに使う言葉です。' : 'Words and phrases for talking about places and where you are from.'}</p>
           </div>
         </div>
         <dl className="vl01-word-grid">
-          {placeWords.map((word) => <div key={word.en}><dt lang="en">{word.en}</dt><dd lang="ja">{word.ja}</dd><KokoroSpeakButton text={word.en} japanese={japanese} /></div>)}
+          {placeWords.map((word) => <div key={word.en}><dt lang="en">{word.en}</dt><dd lang="ja">{word.ja}</dd><RecordedVocabularyButton text={word.en} japanese={japanese} /></div>)}
         </dl>
         <div className="vl01-phrase-grid">
-          {placePhrases.map((phrase) => <div key={phrase.en}><strong lang="en">{phrase.en}</strong><p lang="ja">{phrase.ja}</p><KokoroSpeakButton text={phrase.en} japanese={japanese} /></div>)}
+          {placePhrases.map((phrase) => <div key={phrase.en}><strong lang="en">{phrase.en}</strong><p lang="ja">{phrase.ja}</p><RecordedVocabularyButton text={phrase.en} japanese={japanese} /></div>)}
         </div>
       </section>
     </div>

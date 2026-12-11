@@ -1,35 +1,186 @@
 import { applicationTrack } from './applicationTracks'
 import { ieltsArea, ieltsPath } from './ieltsNavigation'
+import { parseRoute } from './learning'
+import { findSocialLessonMeta } from './social-fluency/catalog'
 
 export function breadcrumbItems(route, { t = value => value, language = 'en', foundationTitle, stageTitle } = {}) {
   const ja = language === 'ja'
   const learn = { label:t('Learn'), href:'#/courses' }
-  const application = { label:ja ? '実践' : 'Application', href:'#/courses?application' }
+  const application = { label:ja ? '実践' : t('Application'), href:'#/courses?application' }
   let items
   if (route.page === 'application') {
     items = [learn, application]
-    if (route.id) items.push({ label:ja ? applicationTrack(route.id)?.ja || route.id : applicationTrack(route.id)?.en || route.id, href:'#/application/' + route.id })
+    if (route.id) items.push({ label:ja ? applicationTrack(route.id)?.ja || route.id : t(applicationTrack(route.id)?.en || route.id), href:'#/application/' + route.id })
     if (route.exam) {
-      items.push({ label:route.exam === 'ielts' ? 'IELTS Academic' : 'TOEIC Listening & Reading', href:route.exam === 'ielts' ? '#' + ieltsPath('home', route.view) : '#/application/tests/toeic/home' })
+      items.push({ label:route.exam === 'ielts' ? 'IELTS' : 'TOEIC', href:route.exam === 'ielts' ? '#' + ieltsPath('home', 'study') : '#/application/tests/toeic/home' })
       if (route.area && route.area !== 'home') items.push({ label:(route.exam === 'ielts' ? ieltsArea(route.area)?.title : { overview:'Everything about TOEIC', listening:'Listening', reading:'Reading', mocks:'Mock Tests' }[route.area]) || route.area, href:`#/application/tests/${route.exam}/${route.area}${route.exam === 'ielts' ? '/' + route.view : ''}` })
-      if (route.task) items.push({ label:t('Practice'), href:'#' + route.path })
+      if (route.exam === 'toeic' && (route.lesson || route.task || route.form)) {
+        const subLabel = route.form
+          ? (ja ? '模試' : 'Mock Exam')
+          : route.task
+            ? (ja ? '実践演習' : 'Practice')
+            : (ja ? '学習レッスン' : 'Study Lesson')
+        items.push({ label: subLabel, href: '#' + route.path })
+      } else if (route.task) {
+        items.push({ label:t('Practice'), href:'#' + route.path })
+      } else if (route.exam === 'ielts' && ['listening', 'reading', 'writing', 'speaking'].includes(route.area) && route.part) {
+        const prefix = route.area === 'writing' ? 'Task' : route.area === 'reading' ? (route.track === 'gt' ? 'Section' : 'Passage') : 'Part'
+        items.push({ label: `${prefix} ${route.part}`, href: `#/application/tests/ielts/${route.area}/${route.view}?part=${route.part}${route.track ? `&track=${route.track}` : ''}` })
+      } else if (route.exam === 'ielts' && (route.unit || route.lesson)) {
+        items.push({ label: t('Lesson'), href: '#' + route.path })
+      } else if (route.exam === 'ielts' && route.set) {
+        items.push({ label: 'Guided Walkthrough', href: '#' + route.path })
+      } else if (route.exam === 'ielts' && route.form) {
+        items.push({ label: 'CD-IELTS Exam', href: '#' + route.path })
+      }
+    } else if (route.id === 'interviews' && route.section && route.section !== 'home') {
+      const sectionLabels = {
+        curriculum: ja ? 'カリキュラム' : 'Curriculum',
+        resume: ja ? 'レジュメ・CVスタジオ' : 'Resume & CV Studio',
+        'cover-letter': ja ? 'カバーレタースタジオ' : 'Cover Letter Studio',
+        stories: ja ? '経験ストーリーバンク' : 'Story Bank',
+        mock: ja ? '模擬面接シミュレーター' : 'Mock Interview',
+      }
+      items.push({ label: sectionLabels[route.section] || route.section, href: `#/application/interviews/${route.section}` })
+      if (route.lesson) items.push({ label: route.mode === 'practice' ? (ja ? '実践演習' : 'Practice') : (ja ? '学習' : 'Study'), href: '#' + route.path })
+    } else if (route.id === 'presentations' && route.lesson) {
+      const presLabels = {
+        guide: ja ? '動画・研究ソース一覧' : 'Video & Research Registry',
+        registry: ja ? '動画・研究ソース一覧' : 'Video & Research Registry',
+        cases: ja ? '実践ケーススタディ' : 'End-to-End Case Studies',
+        blueprint: ja ? '発表設計ワークショップ' : 'Presentation Workshop',
+      }
+      if (presLabels[route.lesson]) {
+        items.push({ label: presLabels[route.lesson], href: '#' + route.path })
+      } else {
+        items.push({
+          label: ja ? `レッスン ${route.lesson}` : `Lesson ${route.lesson}`,
+          href: `#/application/presentations/${route.lesson}/study`,
+        })
+        if (route.mode) {
+          items.push({ label: route.mode === 'practice' ? (ja ? '実践演習' : 'Practice') : (ja ? '学習' : 'Study'), href: '#' + route.path })
+        }
+      }
+    } else if (route.id === 'academic' && route.section && route.section !== 'home') {
+      if (route.section === 'lesson' && route.lesson) {
+        items.push({
+          label: ja ? `レッスン ${route.lesson}` : `Lesson ${route.lesson}`,
+          href: `#/application/academic/lesson/${route.lesson}/study`,
+        })
+        if (route.mode) {
+          items.push({ label: route.mode === 'practice' ? (ja ? '実践演習' : 'Practice') : (ja ? '学習' : 'Study'), href: '#' + route.path })
+        }
+      } else {
+        const acadLabels = {
+          language: ja ? '学術英語表現スタジオ' : 'Academic Language Studio',
+          workshops: ja ? '長期執筆ワークショップ' : 'Writing Workshops',
+          sources: ja ? '検証済み論文・講義一覧' : 'Verified Source Registry',
+        }
+        items.push({ label: acadLabels[route.section] || route.section, href: '#' + route.path })
+      }
+    } else if (route.id === 'writing' && route.section && route.section !== 'home') {
+      const writingLabels = {
+        lab: ja ? 'ライティング・ラボ' : 'Writing Lab',
+        expression: ja ? '表現の技法' : 'The Art of Expression',
+        creative: ja ? '創作・ストーリーテリング' : 'Creative Writing & Storytelling',
+        workshops: ja ? '長期創作ワークショップ' : 'Creative Workshops',
+        portfolio: ja ? '自分の作品集' : 'My Writing',
+      }
+      items.push({
+        label: writingLabels[route.section] || route.section,
+        href: `#/application/writing/${route.section}`,
+      })
+      if ((route.section === 'expression' || route.section === 'creative') && route.lesson) {
+        items.push({
+          label: ja ? `レッスン ${route.lesson}` : `Lesson ${route.lesson}`,
+          href: `#/application/writing/${route.section}/${route.lesson}/study`,
+        })
+        if (route.mode) {
+          items.push({ label: route.mode === 'practice' ? (ja ? '実践演習' : 'Practice') : (ja ? '学習' : 'Study'), href: '#' + route.path })
+        }
+      }
+    } else if (route.id === 'ideas' && (route.section || (route.lesson && route.lesson !== 'home'))) {
+      if (route.section) {
+        const ideasLabels = {
+          lab: ja ? 'アイデア・ラボ' : 'The Ideas Laboratory',
+          speak: ja ? '即興発話スタジオ' : 'Spontaneous Spoken Studio',
+          language: ja ? '明晰な思考の英語表現' : 'Language of Clear Thought',
+          thinkers: ja ? '検証済み思想家・対談アーカイブ' : 'Thinkers & Podcasts Archive',
+        }
+        items.push({ label: ideasLabels[route.section] || route.section, href: `#/application/ideas/${route.section}` })
+      } else if (route.lesson && route.lesson !== 'home') {
+        items.push({
+          label: ja ? `レッスン ${route.lesson}` : `Lesson ${route.lesson}`,
+          href: `#/application/ideas/${route.lesson}/study`,
+        })
+        if (route.mode) {
+          items.push({ label: route.mode === 'practice' ? (ja ? '実践演習' : 'Practice') : (ja ? '学習' : 'Study'), href: '#' + route.path })
+        }
+      }
     } else if (route.chapter || (route.lesson && route.lesson !== 'home')) {
       const chapter = route.chapter || route.lesson
       items.push({ label:{ introduction:'About this guide', guide:'Course guide & resources', blueprint:'Presentation blueprint', cases:'Worked presentations' }[chapter] || chapter, href:'#' + route.path })
+    } else if (route.stage && route.id === 'reading') {
+      const stageLabels = {
+        elementary: ja ? '初級 · 読むことを学ぶ' : 'Elementary',
+        intermediate: ja ? '中級 · 世界を読む' : 'Intermediate',
+        advanced: ja ? '上級 · 考えるために読む' : 'Advanced',
+      }
+      items.push({ label: stageLabels[route.stage] || route.stage, href: `#/application/reading/${route.stage}` })
+      if (route.text) items.push({ label: ja ? '読書' : 'Reader', href: '#' + route.path })
     } else if (route.collection && route.collection !== 'home') {
       items.push({ label:route.collection === 'saved' ? (ja ? '保存した単語と表現' : 'Saved words & expressions') : route.collection[0].toUpperCase() + route.collection.slice(1), href:`#/application/reading/${route.collection}/${route.view}` })
       if (route.text) items.push({ label:ja ? '読む' : 'Reading', href:'#' + route.path })
     }
-  } else if (route.page === 'lesson') items = [learn, { label:t('Social Fluency'), href:'#/courses?social' }, { label:route.id, href:'#' + route.path }]
-  else if (route.page === 'vocabulary') {
-    items = [learn, { label:ja ? '語彙' : 'Vocabulary', href:'#/lesson/98/study' }]
+  } else if (route.page === 'lesson') {
+    const meta = findSocialLessonMeta(route.id)
+    items = meta
+      ? [
+          { label: 'Learn', href: '#/courses' },
+          { label: 'Social Fluency', href: '#/courses?social' },
+          { label: `${meta.unitRoman} · ${meta.subunitLetter} · Lesson ${meta.lessonNumber}`, href: '#' + route.path },
+        ]
+      : [learn, { label: 'Social Fluency', href: '#/courses?social' }, { label: route.id, href: '#' + route.path }]
+  } else if (route.page === 'other-half' || route.page === 'principles') {
+    items = [
+      learn,
+      { label: ja ? '日常のやりとり' : 'Social Fluency', href: '#/courses?social' },
+      { label: ja ? '英語のもう半分' : 'The Other Half of English', href: '#/other-half' },
+    ]
+    if (route.chapter) {
+      const label = route.chapter === 'introduction'
+        ? (ja ? 'このガイドについて' : 'About this guide')
+        : (ja ? `チャプター ${Number(route.chapter)}` : `Chapter ${route.chapter}`)
+      items.push({ label, href: `#/other-half/${route.chapter}` })
+    } else if (route.section === 'slang') {
+      items.push({ label: ja ? '日常スラング辞典' : 'Everyday slang dictionary', href: '#/other-half?view=slang' })
+    } else if (route.section === 'adult') {
+      items.push({ label: ja ? '成人向け表現リファレンス' : 'Adult-language reference', href: '#/other-half?view=adult' })
+    } else if (route.section === 'reference') {
+      items.push({ label: ja ? '原文アーカイブ' : 'Full source archive', href: '#/other-half?view=reference' })
+    } else if (route.section && /^ref-(?:0[1-9]|1[1-3])$/.test(route.section)) {
+      const num = route.section.slice(4)
+      items.push({ label: ja ? '原文アーカイブ' : 'Full source archive', href: '#/other-half?view=reference' })
+      items.push({ label: ja ? `原文 ${num}` : `Reference ${num}`, href: `#/other-half?view=${route.section}` })
+    }
+  } else if (route.page === 'vocabulary') {
+    items = [learn, { label:ja ? '語彙' : 'Vocabulary', href:'#/lesson/146/study' }]
     if (route.topic) items.push({ label:route.topic, href:'#' + route.path })
   } else if (route.page === 'foundation') {
     const orientation = ['orientation', 'how-it-works'].includes(route.id)
     items = [orientation ? { label:t('Home'), href:'#/home' } : learn]
     if (!orientation) items.push({ label:t(stageTitle || 'Level Zero'), href:'#/courses?foundation' })
     items.push({ label:foundationTitle || route.id, href:'#' + route.path })
-  } else if (route.page === 'saved') items = [{ label:t('Progress'), href:'#/progress' }, { label:t('Saved phrases'), href:'#/saved' }]
+  } else if (route.path === '/courses?application') items = [learn, application]
+  else if (route.page === 'saved') items = [{ label:t('Progress'), href:'#/progress' }, { label:t('Saved phrases'), href:'#/saved' }]
   else items = [{ label:t({ home:'Home', courses:'Learn', progress:'Progress', practice:'Practice' }[route.page] || 'Learn'), href:'#' + route.path }]
   return items.map((item, index) => index === items.length - 1 ? { label:item.label } : item)
+}
+
+export function savedApplicationCourse(path, options) {
+  if (!path?.startsWith('/application/')) return null
+  const route = parseRoute('#' + path)
+  if (route.page !== 'application' || !route.id) return null
+  const [course, ...location] = breadcrumbItems(route, options).slice(2)
+  return { title: course.label, href: '#' + route.path, detail: location.map(item => item.label).join(' · ') }
 }

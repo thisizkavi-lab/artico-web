@@ -306,6 +306,10 @@ export const listeningUnits = [
         },
       },
       {
+        type: 'interactiveLab',
+        labId: 'lab-l-distractors',
+      },
+      {
         type: 'selfCheck',
         title: 'Distractor Mastery Checklist',
         items: [
@@ -620,6 +624,10 @@ export const listeningUnits = [
         body: 'When a map instruction requires selecting letters (A–F), write only the single capital letter in your answer. Never write the room name or descriptive phrase. Writing "Room D" or "IT Workshop" when "D" is required forfeits the mark.',
       },
       {
+        type: 'interactiveLab',
+        labId: 'lab-l-map-route',
+      },
+      {
         type: 'selfCheck',
         title: 'Map and Plan Navigation Checklist',
         items: [
@@ -707,6 +715,10 @@ export const listeningUnits = [
           text: 'Recording "thermal properties of building materials" as the category and noting Tokyo as supporting evidence.',
           whyItWorks: 'Separates structural lecture points from illustrative examples and answers the specific prompt accurately.',
         },
+      },
+      {
+        type: 'interactiveLab',
+        labId: 'lab-l-part3-part4',
       },
       {
         type: 'selfCheck',

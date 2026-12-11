@@ -2,15 +2,9 @@
 // English. These are original starter exercises, not official exam questions.
 export const applicationTracks = [
   {
-    id:'other-half', icon:'book', en:'The Other Half of English', ja:'英語のもう半分',
-    enSummary:'Understand meaning beyond textbook English.',
-    jaSummary:'教科書では扱われにくい、実際のアメリカ英語を理解するためのガイド。',
-    tasks:[], // A recognition-first reference course, not a speaking or test track.
-  },
-  {
-    id:'tests', icon:'school', en:'English Tests', ja:'英語試験',
-    enSummary:'Study IELTS or explore the TOEIC outline.',
-    jaSummary:'IELTSを学ぶ。TOEICのコース概要を見る。',
+    id:'tests', group:'work', icon:'school', en:'English Tests', ja:'英語試験',
+    enSummary:'Prepare for IELTS or TOEIC with guided practice and timed tests.',
+    jaSummary:'技能別の練習と時間を計る模試で、IELTS・TOEICに備えます。',
     tasks:[
       { en:'Speak about a familiar place', ja:'身近な場所を説明する',
         kind:'speaking',
@@ -29,62 +23,44 @@ export const applicationTracks = [
     ],
   },
   {
-    id:'smalltalk', icon:'messages', en:'Small Talk', ja:'ちょっとした会話',
-    enSummary:'Begin, build, and finish everyday conversations.',
-    jaSummary:'人と自然につながる会話の仕組みを学び、始め方・返し方・終え方を練習する。',
-    tasks:[], // Routed to the dedicated SmallTalkCourse. Old notes remain readable.
-  },
-  {
-    id:'interviews', icon:'briefcase', en:'Jobs & Interviews', ja:'仕事・面接',
-    enSummary:'Work through job searches, interviews, and offers.',
-    jaSummary:'仕事探しから履歴書・面接・採用結果まで、順を追って学ぶ。',
+    id:'interviews', group:'work', icon:'briefcase', en:'Jobs & Interviews', ja:'仕事・面接',
+    enSummary:'Write a résumé and rehearse answers from your own experience.',
+    jaSummary:'レジュメを書き、自分の経験を面接で伝える練習をします。',
     tasks:[], // Routed to the dedicated eight-stage JobsCourse.
   },
   {
-    id:'presentations', icon:'presentation', en:'Presentations & Public Speaking', ja:'発表・人前で話す',
-    enSummary:'Plan and deliver a talk for your audience.',
-    jaSummary:'研究・ビジネス・教育など、目的に合う発表を組み立てて伝える。',
+    id:'presentations', group:'work', icon:'presentation', en:'Presentations & Public Speaking', ja:'発表・人前で話す',
+    enSummary:'Shape a talk, explain evidence, and answer audience questions.',
+    jaSummary:'発表を組み立て、根拠を示し、聴き手の質問に答えます。',
     tasks:[], // Routed to the dedicated research-informed 18-lesson PresentationCourse.
   },
   {
-    id:'academic', icon:'school', en:'Academic & Research Writing', ja:'学術・研究ライティング',
-    enSummary:'Read evidence, write manuscripts, and revise.',
-    jaSummary:'文献の読解から研究論文の執筆・推敲まで、６ステージで学ぶ。',
-    tasks:[], // Routed to the dedicated 33-lesson AcademicCourse.
+    id:'academic', group:'work', icon:'school', en:'Academic & Research Writing', ja:'学術・研究ライティング',
+    enSummary:'Use sources and findings to draft and revise a research paper.',
+    jaSummary:'文献と研究結果をもとに論文の草稿を書き、推敲します。',
+    tasks:[], // Routed to the dedicated 10-part, 32-lesson AcademicCourse writing laboratory.
   },
   {
-    id:'writing', icon:'pencil', en:'Writing', ja:'ライティング',
-    enSummary:'Write emails, essays, reports and thoughtful messages.',
-    jaSummary:'メール・作文・レポートをわかりやすく書く。',
-    tasks:[
-      { en:'Write a polite request', ja:'丁寧な依頼メールを書く', kind:'writing',
-        promptEn:'Write a short email asking a teacher or colleague for 15 minutes to discuss an idea. Include a clear subject, reason and polite closing.',
-        promptJa:'先生や同僚に、アイデアについて15分相談したいと伝えるメールを書きましょう。件名、理由、結びを入れます。',
-        example:'Subject: Quick question about ... Would you have 15 minutes to ...?',
-        checkpointsEn:['Make the request clear.','Explain why.','Use a respectful closing.'],
-        checkpointsJa:['依頼を明確にする。','理由を述べる。','丁寧に締めくくる。'] },
-      { en:'Turn notes into a clear paragraph', ja:'メモから段落を作る', kind:'writing',
-        promptEn:'Use these three notes to write one paragraph: “new skill / hard at first / daily practice helped”. Connect the ideas naturally.',
-        promptJa:'「新しいスキル」「最初は難しかった」「毎日の練習が役立った」の3つのメモを、自然な1段落にしましょう。',
-        example:'Learning ... was difficult at first. However, ...',
-        checkpointsEn:['Use a topic sentence.','Connect the ideas.','Finish with a clear point.'],
-        checkpointsJa:['最初の文で話題を示す。','文同士をつなぐ。','最後に要点をまとめる。'] },
-    ],
+    id:'writing', group:'expression', icon:'pencil', en:'Writing', ja:'ライティング',
+    enSummary:'Explore a prompt, develop a story, or revise your own draft.',
+    jaSummary:'テーマを選んで書き、物語を練り、自分の文章を推敲します。',
+    tasks:[], // Routed to the redesigned four-pillar WritingStudio.
   },
   {
-    id:'reading', icon:'book', en:'Reading & Understanding', ja:'読解・理解',
-    enSummary:'Explore stories, documents, news, and literature.',
-    jaSummary:'物語・日常文書・ニュース・文学を読む、難易度別のライブラリー。',
+    id:'reading', group:'expression', icon:'book', en:'Reading & Understanding', ja:'読解・理解',
+    enSummary:'Read picture books, everyday documents, and literary classics.',
+    jaSummary:'絵本、暮らしの中の文書、文学作品を読み解きます。',
     tasks:[], // Routed to the dedicated ReadingCourse; old generic drills have been replaced.
   },
   {
-    id:'ideas', icon:'lightbulb', en:'Ideas & Expression', ja:'アイデア・表現',
-    enSummary:'Explore, refine, and express your own thinking.',
-    jaSummary:'考えを深め、論理を整え、自分の言葉で英語で伝える。',
-    tasks:[], // Dedicated eight-lesson IdeasCourse. Legacy saved drafts remain untouched.
+    id:'ideas', group:'expression', icon:'lightbulb', en:'Ideas & Expression', ja:'アイデア・表現',
+    enSummary:'Build an argument and practise explaining your thinking aloud.',
+    jaSummary:'自分の考えを組み立て、声に出して伝える練習をします。',
+    tasks:[], // Routed to the redesigned 10-part IdeasCourse + Part XI Ideas Laboratory. Legacy saved drafts preserved.
 
   },
 ]
 export const applicationIds=applicationTracks.map(track=>track.id)
+export const applicationArtworkPath = id => 'assets/application/' + id + '.webp'
 export function applicationTrack(id){return applicationTracks.find(track=>track.id===id)??null}
 export const applicationResponseKey=(trackId, taskIndex)=>'application-'+trackId+'-'+taskIndex

@@ -14,7 +14,9 @@ export const ieltsAreas = [
 const retainedAreas = [
   { id: 'guided', title: 'Guided Tests', icon: 'lightbulb' },
   { id: 'mocks', title: 'Skill Rehearsals', icon: 'clock' },
-  { id: 'simulation', title: 'Simulated Test', icon: 'route' },
+  { id: 'simulation', title: 'Mock Tests', icon: 'route' },
+  { id: 'language', title: 'Language & Criteria Bank', icon: 'book' },
+  { id: 'attempts', title: 'My Attempts', icon: 'clock' },
 ]
 
 export const ieltsArea = (id) => [...ieltsAreas, ...retainedAreas].find((area) => area.id === id)

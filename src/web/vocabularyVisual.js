@@ -16,6 +16,7 @@ import { vocabularyLibraryIllustration } from './vocabularyLibraryArtwork'
 import { vocabularyBodyIllustration } from './VocabularyBodyArt'
 import { vocabularyBodySprite } from './vocabularyBodySprite'
 import { vocabularyBodyMotion } from './VocabularyBodyMotion'
+import { hasLessonVectorModule } from './vocab-svg/registry'
 
 // Lesson 05 uses simple inline SVG swatches, matching the visual reference.
 const colorSwatches = {
@@ -39,9 +40,12 @@ const colorSwatches = {
 // or reviewed PNG illustrations.
 // Dedicated course illustrations take precedence over all legacy art.
 function artworkFor(term, chapter) {
-  if (vocabularyCourseTextOnly(term, chapter)) return null
   const bodyMotion = vocabularyBodyMotion(term, chapter)
   if (bodyMotion) return bodyMotion
+  if (hasLessonVectorModule(chapter)) {
+    return { type: 'vector-svg', lesson: chapter, term }
+  }
+  if (vocabularyCourseTextOnly(term, chapter)) return null
   const course = vocabularyCourseArt(term, chapter)
   if (course) return course
   const physicalProperties = vocabularyPhysicalPropertiesArt(term, chapter)

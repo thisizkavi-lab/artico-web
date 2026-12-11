@@ -161,6 +161,45 @@
 .rf-page .youtube-player-caption small {
   font-size: 11px;
 }
+.rf-page .youtube-player-launch {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 76px;
+  padding: 15px;
+  border: 0;
+  text-align: left;
+  color: var(--ip-blue);
+  background: #f0f4fa;
+  cursor: pointer;
+}
+.rf-page .youtube-player-launch-icon {
+  flex: 0 0 42px;
+  display: grid;
+  place-items: center;
+  height: 42px;
+  border-radius: 50%;
+  background: #2554ab;
+  color: white;
+}
+.rf-page .youtube-player-launch-title {
+  display: block;
+  margin-top: 3px;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--ip-ink, #263b3b);
+}
+.rf-page .youtube-player-caption a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  margin-block: -12px;
+  color: #2352a3;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .rf-practice {
   padding-top: 24px;
 }
@@ -603,4 +642,22 @@
   .rf-alphabet--showcase h3 { font-size: clamp(18px, 5vw, 23px); }
   .rf-alphabet--showcase button { font-size: clamp(17px, 4.5vw, 22px); min-height: 38px; }
   .rf-alphabet-three-steps li { gap: 14px; }
+}
+.rf-page:lang(zh) { --rf-local-script: 'Noto Sans SC'; }
+.rf-page:lang(ko) { --rf-local-script: 'Noto Sans KR'; }
+.rf-page:lang(ne) { --rf-local-script: 'Mukta'; }
+
+.rf-page:is(:lang(zh), :lang(ko), :lang(ne)) {
+  font-family: 'Hanken Grotesk', var(--rf-local-script), sans-serif;
+}
+
+.rf-page:is(:lang(zh), :lang(ko), :lang(ne)) .ip-lesson-heading h1 {
+  font-family: inherit;
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+
+.rf-page:is(:lang(zh), :lang(ko), :lang(ne)) :is(.ip-prose, .tt-copy, .rf-profile-question) {
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
 }

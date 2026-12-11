@@ -1,5 +1,5 @@
 import { sanitizePracticeSets } from './phrasePractice.js'
-import { migrateLegacyLessonPath, sourceChapterId } from './chapterNumbers.js'
+import { migrateLegacyLessonPath } from './chapterNumbers.js'
 
 export const STORAGE_KEY = 'artico.web.learning.v1'
 const RENUMBER_MARKER = 'artico.web.chapter34-inserted.v1'
@@ -17,8 +17,10 @@ export const emptyLearning = {
   speed: 1,
   soundSpeed: 0.75,
 }
-const validView =
-  /^(?:\/lesson\/(?:0[1-9]|[1-8]\d|9[0-7])\/(?:study|practice|reader|words|phrases)(?:\/(?:first|friend))?(?:\?(?:phrase=phrase-(?:friend|coworker)|line=ch(?:0[1-9]|[1-8]\d|9[0-7])-(?:line|v|b|p)\d+))?|\/foundation\/(?:orientation|how-it-works|letters|hear|write|sounds|tongue-intro|lr)(?:\/(?:study|practice|chunks|whole))?|\/application\/storytelling\/(?:0[1-9]|1\d|2[0-8])\/(?:study|practice)|\/application\/smalltalk\/(?:0[1-9]|1[0-2])\/(?:study|practice)|\/application\/reading\/(?:home|short|stories|everyday|media|ideas|literature|saved)\/(?:study|practice)(?:\?text=[a-z0-9-]{1,70})?|\/application\/ideas\/(?:home|0[1-8])\/(?:study|practice)(?:\?task=0[1-8]-[a-z])?|\/application\/presentations\/(?:0[1-9]|1[0-8])\/(?:study|practice)|\/application\/presentations\/(?:blueprint|cases|guide)|\/application\/other-half(?:\/(?:0[1-9]|1[0-3]|introduction))?)$/
+const SOCIAL_LESSON_ID = '(?:0?[1-9]|[1-9]\\d|1[0-3]\\d|14[0-5])'
+const validView = new RegExp(
+  `^(?:\\/lesson\\/${SOCIAL_LESSON_ID}\\/(?:study|practice|reader|words|phrases)(?:\\/(?:first|friend))?(?:\\?(?:phrase=phrase-(?:friend|coworker)|line=[a-zA-Z0-9_-]{1,80}))?|\\/other-half(?:\\/(?:(?:0[1-9]|1[0-3])(?:\\/(?:study|practice))?|introduction))?(?:\\?view=(?:unspoken|habits|worlds))?|\\/foundation\\/(?:orientation|how-it-works|letters|hear|write|sounds|tongue-intro|lr)(?:\\/(?:study|practice|chunks|whole))?|\\/application\\/storytelling\\/(?:0[1-9]|1\\d|2[0-8])\\/(?:study|practice)|\\/application\\/smalltalk\\/(?:0[1-9]|1[0-2])\\/(?:study|practice)|\\/application\\/reading\\/(?:(?:elementary|intermediate|advanced)(?:\\/[a-z0-9-]{1,70})?|saved|(?:home|short|stories|everyday|media|ideas|literature|saved)\\/(?:study|practice)(?:\\?text=[a-z0-9-]{1,70})?)|\\/application\\/ideas\\/(?:home|0[1-8])\\/(?:study|practice)(?:\\?task=0[1-8]-[a-z])?|\\/application\\/presentations\\/(?:0[1-9]|1\\d|20)\\/(?:study|practice)|\\/application\\/presentations\\/(?:blueprint|cases|guide|registry)|\\/application\\/academic(?:\\/lesson\\/(?:0[1-9]|[12]\\d|3[0-2])\\/(?:study|practice)|\\/(?:language|workshops|sources)(?:\\?[a-z0-9=&_-]{1,120})?)?|\\/application\\/writing(?:\\/(?:lab|workshops|portfolio)(?:\\?[a-zA-Z0-9=&_-]{1,140})?|\\/expression(?:\\/(?:0[1-9]|1[0-5])(?:\\/(?:study|practice))?)?|\\/creative(?:\\/(?:0[1-9]|1\\d|20)(?:\\/(?:study|practice))?)?)?|\\/application\\/other-half(?:\\/(?:(?:0[1-9]|1[0-3])(?:\\/(?:study|practice))?|introduction))?)$`,
+)
 const normalizeLrPath = (path) => typeof path === 'string' && path.startsWith('/foundation/lr/')
   ? (path.endsWith('/study') ? '/foundation/tongue-intro/study' : '/foundation/tongue-intro/practice') : path
 const isPractice = (path) =>
@@ -36,7 +38,7 @@ export function sanitizeLearning(input) {
     Object.entries(input.indices ?? {}).filter(
       ([key, value]) =>
         (['first', 'friend', 'lr'].includes(key) ||
-          /^chapter-(?:0[1-9]|[1-8]\d|9[0-7])$/.test(key)) &&
+          /^chapter-(?:0?[1-9]|[1-9]\d|1[0-3]\d|14[0-5])$/.test(key)) &&
         Number.isInteger(value) &&
         value >= 0 &&
         value < (/^chapter-/.test(key) ? 500 : 3),
@@ -50,27 +52,27 @@ export function sanitizeLearning(input) {
       .filter(
         ([key, item]) =>
           saved.includes(key) &&
-          /^ch\d{2}-(?:line\d+|v\d+|b\d+|p\d+)$/.test(key) &&
+          /^(?:ch\d{2}-(?:line\d+|v\d+|b\d+|p\d+)|[a-zA-Z0-9_-]{1,80})$/.test(key) &&
           item &&
           typeof item.en === 'string' &&
           item.en.length < 5000 &&
           typeof item.ja === 'string' &&
           item.ja.length < 2000 &&
-          /^(?:0[1-9]|[1-8]\d|9[0-7])$/.test(item.chapter),
+          /^(?:0?[1-9]|[1-9]\d|1[0-3]\d|14[0-5])$/.test(String(item.chapter ?? '')),
       )
-      .map(([id, item]) => [id, { id, en: item.en, ja: item.ja, chapter: item.chapter }]),
+      .map(([id, item]) => [id, { id, en: item.en, ja: item.ja, chapter: String(item.chapter) }]),
   )
   const responses = Object.fromEntries(
     Object.entries(input.responses ?? {})
       .filter(
         ([id, value]) =>
-          /^(?:ch(?:0[1-9]|[1-8]\d|9[0-7])-b\d+-\d+|progress-self-check|progress-calendar-schedule|foundation-(?:orientation(?:-profile)?|how-it-works(?:-plan)?|letters|hear|write|sounds|tongue-intro)|application-(?:tests|smalltalk|interviews|presentations|academic|storytelling|humor|writing|reading|ideas)-[0-2]|application-academic-(?:location|done-0[1-6]\.\d{2})|application-storytelling-(?:(?:note|retry|choice|done)-(?:0[1-9]|1\d|2[0-8])|location)|application-smalltalk-(?:note|reflection|done)-(?:0[1-9]|1[0-2])|ch34-note-o[34]|application-jobs-(?:(?:note|done)-[1-8]\.\d{1,2}|location|role)|application-presentations-(?:(?:note|done)-(?:0[1-9]|1[0-8])|half-life-(?:60|30|15|8|brainstorm)|context|course-goal|blueprint-(?:science|lab|defense|business|product|teaching|proposal|toast|custom)-(?:occasion|audience|audienceNeeds|constraints|goal|message|soWhat|evidence|limits|structure|narrative|vignette|opening|body|ending|title|visuals|dataCheck|language|delivery|rehearsal|feedback|questions|fallback|review|revision|acknowledgements)|blueprint-(?:science|business|product|teaching|proposal|toast|custom)-(?:type|purpose|background|explanation|contingency)))$/.test(
+          /^(?:ch(?:0[1-9]|[1-8]\d|9[0-7])-b\d+-\d+|progress-self-check|progress-calendar-schedule|foundation-(?:orientation(?:-profile)?|how-it-works(?:-plan)?|letters|hear|write|sounds|tongue-intro)|application-(?:tests|smalltalk|interviews|presentations|academic|storytelling|humor|writing|reading|ideas)-[0-2]|application-academic-(?:location|goal|done-(?:0[1-6]\.\d{2}|0[1-9]|[12]\d|3[0-2])|workshop-[a-z0-9-]{2,64})|application-storytelling-(?:(?:note|retry|choice|done)-(?:0[1-9]|1\d|2[0-8])|location)|application-smalltalk-(?:note|reflection|done)-(?:0[1-9]|1[0-2])|ch34-note-o[34]|application-jobs-(?:(?:note|done)-[1-8]\.\d{1,2}|location|role)|application-presentations-(?:(?:note|done)-(?:0[1-9]|1\d|20)|rubric-(?:science|lab|defense|business|product|teaching|proposal|toast|custom)-[1-8]|half-life-(?:60|30|15|8|brainstorm)|context|course-goal|blueprint-(?:science|lab|defense|business|product|teaching|proposal|toast|custom)-(?:occasion|audience|audienceNeeds|constraints|goal|message|soWhat|evidence|limits|structure|narrative|vignette|opening|body|ending|title|visuals|dataCheck|language|delivery|rehearsal|feedback|questions|fallback|review|revision|acknowledgements)|blueprint-(?:science|business|product|teaching|proposal|toast|custom)-(?:type|purpose|background|explanation|contingency)))$/.test(
             id,
           ) &&
           typeof value === 'string' &&
           value.length <= 5000,
       )
-      .slice(-384),
+      .slice(-900),
   )
   return {
     version: 1,
@@ -151,69 +153,388 @@ export function parseRoute(hash) {
   // Old Hear the Alphabet bookmarks now open the combined Alphabet lesson.
   if (page === 'foundation' && id === 'hear')
     return parseRoute(`#/foundation/letters/${view === 'practice' ? 'practice' : 'study'}`)
-  if ((page === 'lesson' && id === '98' && view === 'study') || page === 'vocabulary') {
+  if ((page === 'lesson' && id === '146' && (!view || view === 'study')) || page === 'vocabulary') {
     const requestedTopic = page === 'vocabulary' ? id : scene
     const topic = /^(?:0?[1-9]|[1-6]\d|7[0-8])$/.test(requestedTopic ?? '')
       ? String(Number(requestedTopic)).padStart(2, '0')
       : null
     return {
-      path: topic ? `/lesson/98/study/${topic}` : '/lesson/98/study',
+      path: topic ? `/lesson/146/study/${topic}` : '/lesson/146/study',
       page: 'vocabulary',
-      id: '98',
+      id: '146',
       ...(topic ? { topic } : {}),
+    }
+  }
+  if (page === 'principles' || page === 'conversation-principles') {
+    return { path: '/other-half?view=habits', page: 'other-half', section: 'habits' }
+  }
+  if (page === 'other-half') {
+    const chapter = /^(?:0[1-9]|1[0-3]|introduction)$/.test(id ?? '') ? id : null
+    const mode = chapter && chapter !== 'introduction' && (view === 'study' || view === 'practice') ? view : null
+    if (segments.length > (mode ? 3 : chapter ? 2 : 1) || (id && !chapter) || (view && !mode)) {
+      return { path: '/courses?social', page: 'courses' }
+    }
+    const input = new URLSearchParams(path.split('?')[1] ?? '')
+    const rawView = input.get('view') ?? ''
+    const validView =
+      ['unspoken', 'habits', 'worlds', 'slang', 'adult', 'reference'].includes(rawView) ||
+      /^ref-(?:0[1-9]|1[1-3])$/.test(rawView)
+    const section = !chapter && validView ? rawView : null
+    const qs = section ? `?view=${section}` : ''
+    return {
+      path: '/other-half' + (chapter ? '/' + chapter : '') + (mode ? '/' + mode : '') + qs,
+      page: 'other-half',
+      ...(chapter ? { chapter } : {}),
+      ...(mode ? { mode } : {}),
+      ...(section ? { section } : {}),
     }
   }
   if (page === 'application') {
     if (id === 'other-half') {
       const chapter = /^(?:0[1-9]|1[0-3]|introduction)$/.test(view ?? '') ? view : null
-      if (segments.length > (chapter ? 3 : 2) || (view && !chapter)) return { path:'/courses?application', page:'courses' }
-      return { path:'/application/other-half' + (chapter ? '/' + chapter : ''), page:'application', id:'other-half', ...(chapter ? { chapter } : {}) }
+      const mode = chapter && chapter !== 'introduction' && (scene === 'study' || scene === 'practice') ? scene : null
+      if (segments.length > (mode ? 4 : chapter ? 3 : 2) || (view && !chapter) || (scene && !mode)) return { path:'/courses?social', page:'courses' }
+      return {
+        path: '/other-half' + (chapter ? '/' + chapter : '') + (mode ? '/' + mode : ''),
+        page: 'other-half',
+        ...(chapter ? { chapter } : {}),
+        ...(mode ? { mode } : {}),
+      }
     }
-    if (id === 'reading' && /^(?:home|short|stories|everyday|media|ideas|literature|saved)$/.test(view ?? '') && ['study','practice'].includes(scene)) {
-      if (segments.length > 4) return {path:'/application/reading',page:'application',id:'reading'}
-      const query = new URLSearchParams(path.split('?')[1] ?? '')
-      const text = /^[a-z0-9-]{1,70}$/.test(query.get('text') ?? '') ? query.get('text') : null
-      const clean='/application/reading/' + view + '/' + scene + (text ? '?text=' + text : '')
-      return {path:clean,page:'application',id:'reading',collection:view,view:scene,...(text?{text}:{})}
+    if (id === 'reading') {
+      if (/^(?:elementary|intermediate|advanced)$/.test(view ?? '')) {
+        if (segments.length > 4) return { path: '/application/reading', page: 'application', id: 'reading' }
+        const item = scene && /^[a-z0-9-]{1,70}$/.test(scene) ? scene : null
+        if (scene && !item) return { path: `/application/reading/${view}`, page: 'application', id: 'reading', stage: view }
+        const clean = `/application/reading/${view}${item ? `/${item}` : ''}`
+        return { path: clean, page: 'application', id: 'reading', stage: view, ...(item ? { text: item } : {}) }
+      }
+      if (view === 'saved' && !scene) {
+        return { path: '/application/reading/saved/study', page: 'application', id: 'reading', collection: 'saved', view: 'study' }
+      }
+      if (/^(?:home|short|stories|everyday|media|ideas|literature|saved)$/.test(view ?? '') && ['study', 'practice'].includes(scene)) {
+        if (segments.length > 4) return { path: '/application/reading', page: 'application', id: 'reading' }
+        const query = new URLSearchParams(path.split('?')[1] ?? '')
+        const text = /^[a-z0-9-]{1,70}$/.test(query.get('text') ?? '') ? query.get('text') : null
+        const clean = '/application/reading/' + view + '/' + scene + (text ? '?text=' + text : '')
+        return { path: clean, page: 'application', id: 'reading', collection: view, view: scene, ...(text ? { text } : {}) }
+      }
     }
     if (id === 'tests' && view === 'ielts') {
-      const area = /^(?:home|overview|speaking|writing|listening|reading|mock|guided|mocks|simulation)$/.test(scene ?? '') ? scene : 'home'
+      const area = /^(?:home|overview|speaking|writing|listening|reading|mock|guided|mocks|simulation|language|attempts)$/.test(scene ?? '') ? scene : 'home'
       const mode = segments[4] === 'practice' ? 'practice' : 'study'
       if (segments.length > 5 || (scene && area !== scene) || (segments[4] && !['study', 'practice'].includes(segments[4])))
         return { path: '/application/tests', page: 'application', id: 'tests' }
       const input = new URLSearchParams(path.split('?')[1] ?? '')
       const query = new URLSearchParams()
-      for (const key of ['task', 'attempt', 'unit']) {
+      for (const key of ['task', 'attempt', 'unit', 'lesson', 'form', 'set', 'tab']) {
         if (/^[a-zA-Z0-9-]{1,100}$/.test(input.get(key) ?? '')) query.set(key, input.get(key))
       }
+      if (/^[1-4]$/.test(input.get('part') ?? '')) query.set('part', input.get('part'))
+      if (/^(?:academic|gt)$/.test(input.get('track') ?? '')) query.set('track', input.get('track'))
       return { path: `/application/tests/ielts/${area}/${mode}${query.size ? `?${query}` : ''}`, page: 'application', id: 'tests', exam: 'ielts', area, view: mode,
         ...(query.has('task') ? { task: query.get('task') } : {}),
         ...(query.has('attempt') ? { attempt: query.get('attempt') } : {}),
-        ...(query.has('unit') ? { unit: query.get('unit') } : {}) }
+        ...(query.has('unit') ? { unit: query.get('unit') } : {}),
+        ...(query.has('lesson') ? { lesson: query.get('lesson') } : {}),
+        ...(query.has('form') ? { form: query.get('form') } : {}),
+        ...(query.has('set') ? { set: query.get('set') } : {}),
+        ...(query.has('tab') ? { tab: query.get('tab') } : {}),
+        ...(query.has('part') ? { part: Number(query.get('part')) } : {}),
+        ...(query.has('track') ? { track: query.get('track') } : {}) }
     }
     if (id === 'tests' && view === 'toeic') {
       const area = scene ?? 'home'
       if (segments.length > 4 || !/^(?:home|overview|listening|reading|mocks)$/.test(area))
         return { path: '/application/tests', page: 'application', id: 'tests' }
-      return { path: '/application/tests/toeic/' + area, page: 'application', id: 'tests', exam: 'toeic', area }
+      const input = new URLSearchParams(path.split('?')[1] ?? '')
+      const query = new URLSearchParams()
+      const mode = input.get('mode')
+      if ((area === 'listening' || area === 'reading') && (mode === 'study' || mode === 'practice')) {
+        query.set('mode', mode)
+      }
+      const part = input.get('part')
+      if (
+        (area === 'listening' && /^[0-4]$/.test(part ?? '')) ||
+        (area === 'reading' && /^(?:0|[5-7])$/.test(part ?? ''))
+      ) {
+        query.set('part', part)
+      }
+      for (const key of ['lesson', 'task', 'form']) {
+        const value = input.get(key)
+        if (/^[a-z0-9-]{1,64}$/.test(value ?? '')) query.set(key, value)
+      }
+      return {
+        path: `/application/tests/toeic/${area}${query.size ? `?${query}` : ''}`,
+        page: 'application',
+        id: 'tests',
+        exam: 'toeic',
+        area,
+        ...(query.has('mode') ? { mode: query.get('mode') } : {}),
+        ...(query.has('part') ? { part: Number(query.get('part')) } : {}),
+        ...(query.has('lesson') ? { lesson: query.get('lesson') } : {}),
+        ...(query.has('task') ? { task: query.get('task') } : {}),
+        ...(query.has('form') ? { form: query.get('form') } : {}),
+      }
     }
-    if (id === 'ideas' && /^(?:home|0[1-8])$/.test(view ?? '') && ['study','practice'].includes(scene)) {
-      const given = new URLSearchParams(path.split('?')[1] ?? '').get('task')
-      const task = scene === 'practice' && new RegExp('^' + view + '-[a-z]$').test(given ?? '') ? given : null
-      return { path:'/application/ideas/' + view + '/' + scene + (task ? '?task=' + task : ''), page:'application', id:'ideas',
-        lesson:view, mode:scene, ...(task ? { task } : {}) }
+    if (id === 'ideas') {
+      if (!view) {
+        return { path: '/application/ideas', page: 'application', id: 'ideas' }
+      }
+      if (/^(?:home|0[1-9]|[12]\d|30)$/.test(view ?? '') && ['study', 'practice'].includes(scene) && segments.length === 4) {
+        const given = new URLSearchParams(path.split('?')[1] ?? '').get('task')
+        const task = scene === 'practice' && view !== 'home' && new RegExp('^' + view + '-[a-z]$').test(given ?? '') ? given : null
+        return {
+          path: '/application/ideas/' + view + '/' + scene + (task ? '?task=' + task : ''),
+          page: 'application',
+          id: 'ideas',
+          lesson: view,
+          mode: scene,
+          ...(task ? { task } : {}),
+        }
+      }
+      if (['lab', 'speak', 'language', 'thinkers'].includes(view) && segments.length === 3) {
+        const input = new URLSearchParams(path.split('?')[1] ?? '')
+        const query = new URLSearchParams()
+        if (view === 'lab') {
+          const seed = input.get('seed')
+          if (/^seed-0[1-8]$/.test(seed ?? '')) query.set('seed', seed)
+          const stage = input.get('stage')
+          if (/^(?:[1-9]|10|[a-z_]{4,32})$/.test(stage ?? '')) query.set('stage', stage)
+          const idea = input.get('idea')
+          if (/^[a-zA-Z0-9_-]{2,64}$/.test(idea ?? '')) query.set('idea', idea)
+        } else if (view === 'speak') {
+          const seed = input.get('seed')
+          if (/^seed-0[1-8]$/.test(seed ?? '')) query.set('seed', seed)
+          const idea = input.get('idea')
+          if (/^[a-zA-Z0-9_-]{2,64}$/.test(idea ?? '')) query.set('idea', idea)
+        } else if (view === 'language') {
+          const tab = input.get('tab')
+          if (['functions', 'distinctions', 'simulator'].includes(tab ?? '')) query.set('tab', tab)
+          const fn = input.get('fn')
+          if (/^fn-(?:0[1-9]|1[0-2])$/.test(fn ?? '')) query.set('fn', fn)
+          const dist = input.get('dist')
+          if (/^dist-(?:0[1-9]|1[0-6])$/.test(dist ?? '')) query.set('dist', dist)
+          const drill = input.get('drill')
+          if (/^drill-0[1-8]$/.test(drill ?? '')) query.set('drill', drill)
+        } else if (view === 'thinkers') {
+          const video = input.get('video')
+          if (/^iv-(?:0[1-9]|[12]\d|3[0-6])$/.test(video ?? '')) query.set('video', video)
+          const part = input.get('part')
+          if (/^part-(?:[1-9]|10)$/.test(part ?? '')) query.set('part', part)
+          const verify = input.get('verify')
+          if (['all', 'verbatim', 'transcript', 'summary', 'studied'].includes(verify ?? '')) query.set('verify', verify)
+          const show = input.get('show')
+          if (show && show.length <= 80 && !/[<>]/.test(show)) query.set('show', show)
+          const q = input.get('q')
+          if (q && q.length <= 80 && !/[<>]/.test(q)) query.set('q', q)
+        }
+        const qs = query.toString()
+        return {
+          path: `/application/ideas/${view}${qs ? `?${qs}` : ''}`,
+          page: 'application',
+          id: 'ideas',
+          section: view,
+          ...(query.has('seed') ? { seed: query.get('seed') } : {}),
+          ...(query.has('stage') ? { stage: query.get('stage') } : {}),
+          ...(query.has('idea') ? { idea: query.get('idea') } : {}),
+          ...(query.has('tab') ? { tab: query.get('tab') } : {}),
+          ...(query.has('fn') ? { fn: query.get('fn') } : {}),
+          ...(query.has('dist') ? { dist: query.get('dist') } : {}),
+          ...(query.has('drill') ? { drill: query.get('drill') } : {}),
+          ...(query.has('video') ? { video: query.get('video') } : {}),
+          ...(query.has('part') ? { part: query.get('part') } : {}),
+        }
+      }
+      if (/^(?:0[1-9]|[12]\d|30)$/.test(view ?? '') && segments.length === 3) {
+        return { path: '/application/ideas/' + view + '/study', page: 'application', id: 'ideas', lesson: view, mode: 'study' }
+      }
+      return { path: '/application/ideas', page: 'application', id: 'ideas' }
     }
-    if (id === 'presentations' && /^(?:0[1-9]|1[0-8])$/.test(view ?? '') && ['study','practice'].includes(scene) && segments.length === 4)
+    if (id === 'presentations' && /^(?:0[1-9]|1\d|20)$/.test(view ?? '') && ['study','practice'].includes(scene) && segments.length === 4)
       return { path:'/application/presentations/' + view + '/' + scene, page:'application', id:'presentations', lesson:view, mode:scene }
-    if (id === 'presentations' && ['blueprint','cases','guide'].includes(view) && segments.length === 3)
+    if (id === 'presentations' && ['blueprint','cases','guide','registry'].includes(view) && segments.length === 3)
       return { path:'/application/presentations/' + view, page:'application', id:'presentations', lesson:view }
-    if (id === 'humor') return parseRoute('#/lesson/34/study')
-    if (id === 'smalltalk' && /^(?:0[1-9]|1[0-2])$/.test(view ?? '') && ['study','practice'].includes(scene))
-      return { path: '/application/smalltalk/' + view + '/' + scene, page:'application', id:'smalltalk', lesson:view, mode:scene }
+    if (id === 'humor') return parseRoute('#/lesson/133/study')
+    if (id === 'smalltalk') return { path: '/other-half?view=habits', page: 'other-half', section: 'habits' }
     if (id === 'storytelling' && /^(?:0[1-9]|1\d|2[0-8])$/.test(view ?? '') && ['study','practice'].includes(scene))
       return { path: '/application/storytelling/' + view + '/' + scene, page:'application', id:'storytelling', lesson:view, mode:scene }
+    if (id === 'interviews') {
+      const section = view ?? 'home'
+      if (segments.length > 3 || !/^(?:home|curriculum|resume|cover-letter|stories|mock)$/.test(section)) {
+        return { path: '/application/interviews', page: 'application', id: 'interviews', section: 'home' }
+      }
+      const input = new URLSearchParams(path.split('?')[1] ?? '')
+      const query = new URLSearchParams()
+      const mode = input.get('mode')
+      if (section === 'curriculum' && (mode === 'study' || mode === 'practice')) {
+        query.set('mode', mode)
+      }
+      const lesson = input.get('lesson')
+      if (section === 'curriculum' && /^[a-z0-9-]{2,64}$/.test(lesson ?? '')) {
+        query.set('lesson', lesson)
+      }
+      const qs = query.toString()
+      const cleanPath = section === 'home'
+        ? '/application/interviews'
+        : `/application/interviews/${section}${qs ? `?${qs}` : ''}`
+      return {
+        path: cleanPath,
+        page: 'application',
+        id: 'interviews',
+        section,
+        ...(query.has('mode') ? { mode: query.get('mode') } : {}),
+        ...(query.has('lesson') ? { lesson: query.get('lesson') } : {}),
+      }
+    }
+    if (id === 'academic') {
+      if (!view) {
+        return { path: '/application/academic', page: 'application', id: 'academic', section: 'home' }
+      }
+      if (view === 'lesson' && scene && /^[a-zA-Z0-9._-]{1,24}$/.test(scene) && segments.length <= 5) {
+        const mode = segments[4] === 'practice' ? 'practice' : 'study'
+        if (segments[4] && !['study', 'practice'].includes(segments[4])) {
+          return { path: '/application/academic', page: 'application', id: 'academic', section: 'home' }
+        }
+        return {
+          path: `/application/academic/lesson/${scene}/${mode}`,
+          page: 'application',
+          id: 'academic',
+          section: 'lesson',
+          lesson: scene,
+          mode,
+        }
+      }
+      if (['language', 'workshops', 'sources'].includes(view) && segments.length === 3) {
+        const input = new URLSearchParams(path.split('?')[1] ?? '')
+        const query = new URLSearchParams()
+        if (view === 'language') {
+          const fn = input.get('fn')
+          if (/^fn-(?:0[1-9]|1[0-4])$/.test(fn ?? '')) query.set('fn', fn)
+          const tab = input.get('tab')
+          if (['functions', 'verbs', 'collocations'].includes(tab ?? '')) query.set('tab', tab)
+        } else if (view === 'workshops') {
+          const wCase = input.get('case')
+          if (/^[a-z0-9-]{2,48}$/.test(wCase ?? '')) query.set('case', wCase)
+          const stage = input.get('stage')
+          if (/^(?:s[1-8]|[1-8])$/.test(stage ?? '')) query.set('stage', stage)
+        } else if (view === 'sources') {
+          const tab = input.get('tab')
+          if (['papers', 'videos', 'standards'].includes(tab ?? '')) query.set('tab', tab)
+        }
+        const qs = query.toString()
+        return {
+          path: `/application/academic/${view}${qs ? `?${qs}` : ''}`,
+          page: 'application',
+          id: 'academic',
+          section: view,
+          ...(query.has('fn') ? { fn: query.get('fn') } : {}),
+          ...(query.has('tab') ? { tab: query.get('tab') } : {}),
+          ...(query.has('case') ? { case: query.get('case') } : {}),
+          ...(query.has('stage') ? { stage: query.get('stage') } : {}),
+        }
+      }
+      return { path: '/application/academic', page: 'application', id: 'academic', section: 'home' }
+    }
+    if (id === 'writing') {
+      if (!view) {
+        return { path: '/application/writing', page: 'application', id: 'writing', section: 'home' }
+      }
+      if (view === 'lab' && segments.length === 3) {
+        const input = new URLSearchParams(path.split('?')[1] ?? '')
+        const query = new URLSearchParams()
+        const cat = input.get('cat')
+        if (/^(?:all|drafts|t(?:0[1-9]|1[0-3]))$/.test(cat ?? '')) query.set('cat', cat)
+        const prompt = input.get('prompt')
+        if (/^(?:c(?:0[1-9]|1[0-4])|x(?:0[1-9]|1[0-2]))-\d{3}$/.test(prompt ?? '')) query.set('prompt', prompt)
+        const qs = query.toString()
+        return {
+          path: `/application/writing/lab${qs ? `?${qs}` : ''}`,
+          page: 'application',
+          id: 'writing',
+          section: 'lab',
+          ...(query.has('cat') ? { cat: query.get('cat') } : {}),
+          ...(query.has('prompt') ? { prompt: query.get('prompt') } : {}),
+        }
+      }
+      if (view === 'expression' && segments.length <= 5) {
+        if (!scene) {
+          return { path: '/application/writing/expression', page: 'application', id: 'writing', section: 'expression' }
+        }
+        if (/^(?:0[1-9]|1[0-5])$/.test(scene)) {
+          const mode = segments[4] === 'practice' ? 'practice' : 'study'
+          if (segments[4] && !['study', 'practice'].includes(segments[4])) {
+            return { path: '/application/writing/expression', page: 'application', id: 'writing', section: 'expression' }
+          }
+          return {
+            path: `/application/writing/expression/${scene}/${mode}`,
+            page: 'application',
+            id: 'writing',
+            section: 'expression',
+            lesson: scene,
+            mode,
+          }
+        }
+        return { path: '/application/writing/expression', page: 'application', id: 'writing', section: 'expression' }
+      }
+      if (view === 'creative' && segments.length <= 5) {
+        if (!scene) {
+          return { path: '/application/writing/creative', page: 'application', id: 'writing', section: 'creative' }
+        }
+        if (/^(?:0[1-9]|1\d|20)$/.test(scene)) {
+          const mode = segments[4] === 'practice' ? 'practice' : 'study'
+          if (segments[4] && !['study', 'practice'].includes(segments[4])) {
+            return { path: '/application/writing/creative', page: 'application', id: 'writing', section: 'creative' }
+          }
+          return {
+            path: `/application/writing/creative/${scene}/${mode}`,
+            page: 'application',
+            id: 'writing',
+            section: 'creative',
+            lesson: scene,
+            mode,
+          }
+        }
+        return { path: '/application/writing/creative', page: 'application', id: 'writing', section: 'creative' }
+      }
+      if (view === 'workshops' && segments.length === 3) {
+        const input = new URLSearchParams(path.split('?')[1] ?? '')
+        const query = new URLSearchParams()
+        const project = input.get('project')
+        if (['short-story', 'novel', 'memoir-cnf'].includes(project ?? '')) query.set('project', project)
+        const stage = input.get('stage')
+        if (/^(?:s?[1-9])$/i.test(stage ?? '')) query.set('stage', stage.toLowerCase())
+        const qs = query.toString()
+        return {
+          path: `/application/writing/workshops${qs ? `?${qs}` : ''}`,
+          page: 'application',
+          id: 'writing',
+          section: 'workshops',
+          ...(query.has('project') ? { project: query.get('project') } : {}),
+          ...(query.has('stage') ? { stage: query.get('stage') } : {}),
+        }
+      }
+      if (view === 'portfolio' && segments.length === 3) {
+        const input = new URLSearchParams(path.split('?')[1] ?? '')
+        const query = new URLSearchParams()
+        const stream = input.get('stream')
+        if (['all', 'prompt', 'freewrite', 'expression', 'creative', 'workshop'].includes(stream ?? '')) query.set('stream', stream)
+        const draftId = input.get('id')
+        if (/^[a-z0-9-]{2,64}$/.test(draftId ?? '')) query.set('id', draftId)
+        const qs = query.toString()
+        return {
+          path: `/application/writing/portfolio${qs ? `?${qs}` : ''}`,
+          page: 'application',
+          id: 'writing',
+          section: 'portfolio',
+          ...(query.has('stream') ? { stream: query.get('stream') } : {}),
+          ...(query.has('id') ? { draftId: query.get('id') } : {}),
+        }
+      }
+      return { path: '/application/writing', page: 'application', id: 'writing', section: 'home' }
+    }
     if (!id) return { path:'/courses?application', page:'courses' }
-    if (/^(?:tests|smalltalk|interviews|presentations|academic|storytelling|writing|reading|ideas)$/.test(id) && !view)
+    if (/^(?:tests|presentations|storytelling|reading|ideas)$/.test(id) && !view)
       return { path:'/application/' + id, page:'application', id }
     return { path:'/courses?application', page:'courses' }
   }
@@ -221,25 +542,34 @@ export function parseRoute(hash) {
   if (['courses', 'practice', 'progress', 'saved'].includes(page)) return { path, page }
   if (
     page === 'lesson' &&
-    /^(?:0[1-9]|[1-8]\d|9[0-7])$/.test(id) &&
-    ['study', 'practice', 'reader', 'words', 'phrases'].includes(view)
+    /^\d{1,3}$/.test(id ?? '') &&
+    Number(id) >= 1 &&
+    Number(id) <= 145 &&
+    (!view || ['study', 'practice', 'reader', 'words', 'phrases'].includes(view))
   ) {
+    const lessonNumber = Number(id)
+    const canonicalId = lessonNumber < 10 ? String(lessonNumber).padStart(2, '0') : String(lessonNumber)
+    const normalizedView = !view || view === 'reader' ? 'study' : view
     const query = new URLSearchParams(path.split('?')[1] ?? '')
     const phrase = query.get('phrase')
     const line = query.get('line')
+    const linePrefix = line?.match(/^ch(\d+)-/i)
+    const cleanLine =
+      /^[a-zA-Z0-9_-]{1,80}$/.test(line ?? '') &&
+      (!linePrefix || Number(linePrefix[1]) === lessonNumber)
+        ? line
+        : null
     return {
       path,
       page,
-      id,
-      view: view === 'reader' ? 'study' : view,
+      id: canonicalId,
+      lessonNumber,
+      view: normalizedView,
       scene: scene === 'friend' ? 'friend' : 'first',
-      ...(view === 'practice' && ['phrase-friend', 'phrase-coworker'].includes(phrase)
+      ...(normalizedView === 'practice' && ['phrase-friend', 'phrase-coworker'].includes(phrase)
         ? { phrase }
         : {}),
-      ...(['practice', 'study', 'reader'].includes(view) &&
-      new RegExp(`^ch${sourceChapterId(id) ?? id}-(?:line|v|b|p)\\d+$`).test(line)
-        ? { line }
-        : {}),
+      ...(cleanLine ? { line: cleanLine } : {}),
     }
   }
   if (

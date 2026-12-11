@@ -1,261 +1,278 @@
-import { CourseDirectory } from './CourseNavigation'
-import { useCallback, useEffect, useRef, useState } from 'react'
-import CurriculumIcon from './CurriculumIcon'
-import { Icon, Segments } from './components'
-import { ideasLessons, ideasLesson, ideasPath } from './ideasContent'
-import './ielts.css'
-import './ideas.css'
+import { ApplicationCourseHeader, CourseLinks, CourseOutline } from './ApplicationCourseHeader'
+import { useMemo } from 'react'
+import { useLanguage } from './Language'
+import {
+  IDEAS_PARTS,
+  IDEAS_LESSONS,
+  ideasLesson,
+  ideasPath,
+} from './ideas/curriculum/index.js'
+import { INCUBATOR_STAGES } from './ideas/languageData.js'
+import { useIdeasWorkbook } from './ideas/ideasStorage.js'
+import IdeasLessonStudio from './ideas/IdeasLessonStudio.jsx'
+import IdeasLabIncubator from './ideas/IdeasLabIncubator.jsx'
+import IdeasSpokenStudio from './ideas/IdeasSpokenStudio.jsx'
+import IdeasLanguageStudio from './ideas/IdeasLanguageStudio.jsx'
+import IdeasThinkersArchive from './ideas/IdeasThinkersArchive.jsx'
+import './ideas/ideas.css'
 
-const STORE = 'artico.ideas.workbook.v1'
-const allTasks = ideasLessons.flatMap((lesson) => lesson.tasks)
-const empty = () => ({ version:1, mainIdea:'', drafts:{}, revisions:{}, reflections:{}, completed:{}, checks:{} })
-function cleanMap(value, max = 12000) {
-  if (!value || typeof value !== 'object' || Array.isArray(value)) return {}
-  return Object.fromEntries(Object.entries(value).filter(([key, v]) => /^[a-z0-9-]{2,80}$/.test(key) && typeof v === 'string').map(([key, v]) => [key, v.slice(0, max)]))
-}
-function readWorkbook(value) {
-  if (!value || value.version !== 1) return empty()
-  const drafts = cleanMap(value.drafts)
-  const revisions = cleanMap(value.revisions)
-  const reflections = cleanMap(value.reflections, 5000)
-  const completed = Object.fromEntries(Object.entries(value.completed || {}).filter(([key, v]) => allTasks.some((t) => t.id === key) && v === true))
-  const checks = Object.fromEntries(Object.entries(value.checks || {}).filter(([key, v]) => /^[0-9]{2}-[a-z]-[0-9]+$/.test(key) && v === true))
-  return { version:1, mainIdea:typeof value.mainIdea === 'string' ? value.mainIdea.slice(0,3000) : '', drafts, revisions, reflections, completed, checks }
-}
-function loadWorkbook() {
-  try { return readWorkbook(JSON.parse(window.localStorage.getItem(STORE))) }
-  catch { return empty() }
-}
-function useWorkbook() {
-  const [state, setState] = useState(loadWorkbook)
-  const [status, setStatus] = useState('saved')
-  const latest = useRef(state)
-  const change = useCallback((fn) => {
-    const next = fn(latest.current)
-    latest.current = next
-    try { window.localStorage.setItem(STORE, JSON.stringify(next)); setStatus('saved') }
-    catch { setStatus('unavailable') }
-    setState(next)
-  }, [])
-  useEffect(() => {
-    const sync = (event) => {
-      if (event.key !== STORE) return
-      try {
-        const next = readWorkbook(JSON.parse(event.newValue))
-        latest.current = next
-        setState(next)
-      } catch { /* Leave the current workbook alone. */ }
-    }
-    window.addEventListener('storage', sync)
-    return () => window.removeEventListener('storage', sync)
-  }, [])
-  return { state, change, status }
-}
+function CourseTopBar({ activeSection, ja }) {
+  const navItems = [
+    {
+      id: 'curriculum',
+      href: '#/application/ideas',
+      label: ja ? 'カリキュラム (30)' : 'Curriculum (30)',
+    },
+    {
+      id: 'lab',
+      href: '#/application/ideas/lab',
+      label: ja ? 'アイデア・ラボ' : 'Ideas Lab',
+    },
+    {
+      id: 'speak',
+      href: '#/application/ideas/speak',
+      label: ja ? '即興発話スタジオ' : 'Spoken Studio',
+    },
+    {
+      id: 'language',
+      href: '#/application/ideas/language',
+      label: ja ? '思考の英語表現' : 'Clear Language',
+    },
+    {
+      id: 'thinkers',
+      href: '#/application/ideas/thinkers',
+      label: ja ? '思想家と対談 (36)' : 'Thinkers (36)',
+    },
+  ]
 
-const go = (path) => { window.location.hash = path }
-function SaveStatus({ status }) {
-  return <p className={'ie-save' + (status === 'unavailable' ? ' ie-warning' : '')} role="status">
-    {status === 'unavailable' ? 'Device storage is unavailable. Copy your work before you leave.' : 'Text is saved on this device, not in an account. Voice recordings are not saved automatically.'}
-  </p>
-}
-function Directory({ mode }) {
-  const icons = ['lightbulb', 'pencil', 'compass', 'school', 'route', 'messages', 'pencil', 'microphone']
-  return <CourseDirectory label="Ideas & Expression lessons" items={ideasLessons.map((lesson, index) => ({
-    id:lesson.id, title:lesson.title, summary:lesson.summary, icon:icons[index], href:'#' + ideasPath(lesson.id, mode),
-  }))}/>
-}
-function IdeaSeed({ store, collapsed = false }) {
-  const body = <div className="id-seed-body">
-    <label className="ie-field-label" htmlFor="id-seed">What question or thought are you working on?</label>
-    <textarea id="id-seed" rows={3} maxLength={3000} value={store.state.mainIdea}
-      placeholder="A thought that interests you. It can be incomplete, uncertain, or contradictory."
-      onChange={(event) => store.change((prev) => ({ ...prev, mainIdea:event.target.value }))}/>
-    <p className="ie-fineprint">This is your personal thread across lessons. You can replace it whenever your thinking changes.</p>
-  </div>
-  return collapsed
-    ? <details className="id-seed id-seed-fold"><summary>Your idea workspace <span>{store.state.mainIdea ? '· idea saved' : '· optional'}</span></summary>{body}</details>
-    : <section className="id-seed"><h2>Your idea workspace</h2><p>Keep one question alive while you learn. It does not have to be original or impressive.</p>{body}</section>
-}
-function Home({ route }) {
-  return <><h1 className="cn-sr-only">Ideas &amp; Expression</h1><Directory mode={route.mode}/></>
-}
-function Example({ lesson }) {
-  const [open, setOpen] = useState([])
-  const toggle = (i) => setOpen((current) => current.includes(i) ? current.filter((x) => x !== i) : [...current, i])
-  return <section className="ie-decoded">
-    <h2>Watch a thought change</h2>
-    <p className="id-example-question">{lesson.example.question}</p>
-    <div className="id-raw"><small>Unfinished thought</small><p>{lesson.example.raw}</p></div>
-    <div className="ie-example-parts">{lesson.example.steps.map((step, i) => <div key={i}>
-      <button type="button" aria-expanded={open.includes(i)} onClick={() => toggle(i)}>
-        <strong>{String(i+1).padStart(2,'0')} · {step.name}</strong><span>{step.text}</span>
-        <small>{open.includes(i) ? 'Hide the reasoning' : 'Why this change?'}</small>
-      </button>
-      {open.includes(i) && <aside><p>{step.why}</p></aside>}
-    </div>)}</div>
-    <div className="id-final"><small>One possible final expression</small><p>{lesson.example.final}</p></div>
-    <p className="ie-fineprint">This is an illustrative process, not a perfect answer or a script to memorise. Tap each step to examine why it changed.</p>
-  </section>
-}
-function Study({ lesson, store }) {
-  return <>
-    <header className="ie-heading"><p className="id-overline">LESSON {lesson.id} / STUDY</p><h1>{lesson.title}</h1><p>{lesson.goal}</p></header>
-    <section className="ie-prose"><p className="ie-lead">{lesson.intro}</p>
-      {lesson.principles.map((point) => <div key={point.title}><h2>{point.title}</h2><p>{point.body}</p></div>)}
-    </section>
-    <Example key={lesson.id} lesson={lesson}/>
-    <section className="ie-prose"><h2>Language to make your own</h2><p>These are flexible sentence openings, not fixed scripts. Change or omit them to suit your actual meaning.</p>
-      <ul className="id-frames">{lesson.frames.map((frame) => <li key={frame}>{frame}</li>)}</ul>
-    </section>
-    <div className="ie-actions"><a href={'#' + ideasPath(lesson.id, 'practice')} className="ie-button">Put it into practice</a>
-      <a href={'#' + ideasPath('home','study')} className="ie-button ie-button-secondary">All lessons</a></div>
-    <IdeaSeed store={store} collapsed/>
-    <SaveStatus status={store.status}/>
-  </>
-}
-function Timer({ seconds }) {
-  const [remaining, setRemaining] = useState(seconds)
-  const [running, setRunning] = useState(false)
-  const endAt = useRef(null)
-  useEffect(() => {
-    if (!running) return undefined
-    const id = window.setInterval(() => {
-      const next = Math.max(0, Math.ceil((endAt.current - Date.now()) / 1000))
-      setRemaining(next)
-      if (!next) setRunning(false)
-    }, 200)
-    return () => window.clearInterval(id)
-  }, [running])
-  const start = () => { endAt.current = Date.now() + remaining * 1000; setRunning(true) }
-  const pause = () => { setRemaining(Math.max(0, Math.ceil((endAt.current - Date.now()) / 1000))); setRunning(false) }
-  const reset = () => { setRunning(false); setRemaining(seconds) }
-  return <div className="id-timer" aria-label="Optional speaking timer">
-    <span aria-live="off">{String(Math.floor(remaining/60)).padStart(2,'0')}:{String(remaining%60).padStart(2,'0')}</span>
-    <button type="button" onClick={running ? pause : remaining ? start : reset}>{running ? 'Pause' : remaining ? 'Start timer' : 'Restart'}</button>
-    <button type="button" onClick={reset}>Reset</button><small>Optional · {seconds} seconds</small>
-  </div>
-}
-function VoiceRecorder({ taskId }) {
-  const [stage, setStage] = useState('ready')
-  const [error, setError] = useState('')
-  const [url, setUrl] = useState('')
-  const [fileType, setFileType] = useState('webm')
-  const recorder = useRef(null)
-  const stream = useRef(null)
-  const activeUrl = useRef('')
-  useEffect(() => () => {
-    if (recorder.current?.state === 'recording') recorder.current.stop()
-    stream.current?.getTracks().forEach((track) => track.stop())
-    if (activeUrl.current) URL.revokeObjectURL(activeUrl.current)
-  }, [])
-  const start = async () => {
-    setError('')
-    if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { setError('Recording is unavailable in this browser. You can still practise aloud.'); return }
-    try {
-      const mic = await navigator.mediaDevices.getUserMedia({ audio:true })
-      stream.current = mic
-      const chunks = []
-      const recording = new MediaRecorder(mic)
-      recorder.current = recording
-      recording.ondataavailable = (event) => { if (event.data?.size) chunks.push(event.data) }
-      recording.onstop = () => {
-        mic.getTracks().forEach((track) => track.stop())
-        stream.current = null
-        if (chunks.length) {
-          const blob = new Blob(chunks, { type:recording.mimeType || 'audio/webm' })
-          if (activeUrl.current) URL.revokeObjectURL(activeUrl.current)
-          activeUrl.current = URL.createObjectURL(blob)
-          setUrl(activeUrl.current)
-          setFileType(blob.type.includes('mp4') ? 'm4a' : blob.type.includes('ogg') ? 'ogg' : 'webm')
-          setStage('review')
-        } else setStage('ready')
-      }
-      recording.start()
-      setStage('recording')
-    } catch { setError('Microphone access was not granted or recording could not start. You can still practise aloud.'); micCleanup() }
-  }
-  const micCleanup = () => { stream.current?.getTracks().forEach((track) => track.stop()); stream.current = null }
-  const stop = () => { if (recorder.current?.state === 'recording') recorder.current.stop() }
-  return <section className="id-recorder" aria-label="Optional voice recorder">
-    <h3>Speak and listen back</h3><p>Optional microphone recording stays in this tab. It is not uploaded or saved with your notes. Download it before leaving if you want to keep it.</p>
-    <div className="ie-actions">
-      {stage !== 'recording' ? <button type="button" className="ie-button" onClick={start}>Record my answer</button> : <button type="button" className="ie-button" onClick={stop}>Stop recording</button>}
-      {stage === 'recording' && <span role="status">Recording…</span>}
-    </div>
-    {error && <p className="id-error" role="alert">{error}</p>}
-    {url && <div className="id-listen"><audio controls src={url}/><a href={url} download={'artico-ideas-' + taskId + '.' + fileType}>Download this recording</a></div>}
-  </section>
-}
-function Field({ id, label, value, onChange, placeholder, rows = 5 }) {
-  return <div className="id-field"><label htmlFor={id}>{label}</label><textarea id={id} rows={rows} maxLength={12000} value={value || ''} placeholder={placeholder} onChange={(event) => onChange(event.target.value)}/></div>
-}
-function Exercise({ task, lesson, store }) {
-  const get = (group) => store.state[group][task.id] || ''
-  const set = (group, value) => store.change((prev) => ({ ...prev, [group]:{ ...prev[group], [task.id]:value } }))
-  const mark = (next) => store.change((prev) => ({ ...prev, completed:{...prev.completed, [task.id]:next} }))
-  return <section className="id-exercise" aria-labelledby="id-exercise-title">
-    <div className="id-exercise-head"><span>{task.kind === 'speak' ? 'SPEAK · IMPROMPTU' : 'WRITE · THINK'}</span><span>{lesson.title}</span></div>
-    <h2 id="id-exercise-title">{task.title}</h2>
-    <p className="ie-lead">{task.prompt}</p>
-    <details className="id-hint"><summary>Need a starting point?</summary><p>{task.starting}</p><p>Use it only if it helps you begin. You do not need to follow these words.</p></details>
-    {task.kind === 'speak' && <><Timer key={task.id} seconds={task.seconds}/><VoiceRecorder key={task.id} taskId={task.id}/></>}
-    <Field id={'id-draft-' + task.id} label={task.kind === 'speak' ? 'Your speaking outline or notes (optional)' : 'Your first attempt'} value={get('drafts')}
-      placeholder={task.kind === 'speak' ? 'A few key words are enough. Do not write a full script unless you are deliberately comparing scripted and unscripted speech.' : 'Start with your own words. This is not graded.'}
-      onChange={(v) => set('drafts',v)}/>
-    <div className="id-review">
-      <h3>Review before you retry</h3>
-      <p>Check your actual answer or recording. Use these questions to identify one thing to improve.</p>
-      {task.checks.map((check, i) => {
-        const key = task.id + '-' + i
-        return <label className="id-check" key={key}><input type="checkbox" checked={!!store.state.checks[key]} onChange={(e) => store.change((prev) => ({ ...prev, checks:{...prev.checks, [key]:e.target.checked} }))}/><span>{check}</span></label>
-      })}
-      <Field id={'id-revision-' + task.id} label={task.kind === 'speak' ? 'What would you change on the next attempt?' : 'Your revised answer'} value={get('revisions')} onChange={(v) => set('revisions',v)}
-        placeholder={task.kind === 'speak' ? 'Name one precise change. Then try speaking again without a script.' : 'Revise the thought first, then its English.'} rows={4}/>
-      <Field id={'id-reflection-' + task.id} label="What changed in your thinking?" value={get('reflections')} onChange={(v) => set('reflections',v)}
-        placeholder="For example: I noticed that my example did not actually support my claim." rows={3}/>
-      <div className="ie-actions">
-        <button type="button" className={'ie-button' + (store.state.completed[task.id] ? ' ie-button-secondary' : '')}
-          onClick={() => mark(!store.state.completed[task.id])}>{store.state.completed[task.id] ? 'Reviewed ✓ · Mark not reviewed' : 'Mark as reviewed'}</button>
-        <span className="ie-fineprint">Self-assessment only; no automatic score or AI judgment.</span>
-      </div>
-    </div>
-    <SaveStatus status={store.status}/>
-  </section>
-}
-function Practice({ route, lesson, store }) {
-  const selected = lesson.tasks.find((task) => task.id === route.task) || lesson.tasks[0]
-  return <>
-    <header className="ie-heading"><p className="id-overline">LESSON {lesson.id} / PRACTICE</p><h1>{lesson.title}</h1><p>Try it yourself. Review the actual result. Revise one thing and try again.</p></header>
-    <nav className="id-task-nav" aria-label="Choose an exercise">
-      {lesson.tasks.map((task, index) => <a key={task.id} className={task.id === selected.id ? 'is-active' : ''}
-        aria-current={task.id === selected.id ? 'page' : undefined} href={'#' + ideasPath(lesson.id,'practice',task.id)}>
-        <span>{String(index+1).padStart(2,'0')} · {task.title}</span>
-        <small>{store.state.completed[task.id] ? 'Reviewed' : task.kind === 'speak' ? 'Speaking' : 'Writing'}</small>
-      </a>)}
+  return (
+    <nav
+      className="id2-subnav"
+      aria-label={ja ? 'Ideas & Expression のセクション移動' : 'Ideas & Expression workspaces'}
+    >
+      {navItems.map((item) => (
+        <a
+          key={item.id}
+          href={item.href}
+          className={`id2-nav-pill${activeSection === item.id ? ' is-active' : ''}`}
+          aria-current={activeSection === item.id ? 'page' : undefined}
+        >
+          {item.label}
+        </a>
+      ))}
     </nav>
-    <IdeaSeed store={store} collapsed/>
-    <Exercise key={selected.id} task={selected} lesson={lesson} store={store}/>
-    <div className="id-bottom-nav">
-      <a href={'#' + ideasPath(lesson.id,'study')}>Review the lesson</a>
-      <a href={'#' + ideasPath('home','practice')}>All exercises</a>
-    </div>
-  </>
+  )
 }
+
+function IdeasHub({ defaultMode, store, ja }) {
+  const tx = (en, jp) => (ja ? jp : en)
+
+  const completedTaskSet = store.state.completed || {}
+  const needsPractice = (lesson) => (lesson.tasks || []).some((task) => !completedTaskSet[task.id])
+  const visited = store.state.visitedLessons || {}
+  const nextLesson =
+    IDEAS_LESSONS.find((lesson) => visited[lesson.id] && needsPractice(lesson)) ||
+    IDEAS_LESSONS.find(needsPractice)
+  const startLabel = !nextLesson
+    ? tx('Review lessons', 'レッスンを復習する')
+    : visited[nextLesson.id]
+      ? tx(`Resume lesson ${Number(nextLesson.id)}`, `レッスン${Number(nextLesson.id)}の続きへ`)
+      : tx(`Start lesson ${Number(nextLesson.id)}`, `レッスン${Number(nextLesson.id)}を始める`)
+
+  const lessonById = useMemo(
+    () => Object.fromEntries(IDEAS_LESSONS.map((lesson) => [lesson.id, lesson])),
+    [],
+  )
+
+  const activeIdea = useMemo(() => {
+    const list = store.state.ideas || []
+    if (!list.length) return null
+    return list.find((entry) => entry.id === store.state.activeIdeaId) || list[0]
+  }, [store.state.ideas, store.state.activeIdeaId])
+
+  const activeIdeaExploredCount = useMemo(() => {
+    if (!activeIdea) return 0
+    const stagesObj =
+      activeIdea.stages && typeof activeIdea.stages === 'object' ? activeIdea.stages : {}
+    return INCUBATOR_STAGES.filter((stage) => {
+      const stageRecord = stagesObj[stage.id]
+      return (
+        stageRecord &&
+        typeof stageRecord === 'object' &&
+        stageRecord.status !== 'skipped' &&
+        typeof stageRecord.content === 'string' &&
+        stageRecord.content.trim().length > 0
+      )
+    }).length
+  }, [activeIdea])
+
+  return (
+    <>
+      <ApplicationCourseHeader
+        trackId="ideas"
+        primary={{ href: '#' + ideasPath(nextLesson?.id || '01', 'study'), label: startLabel }}
+        detail={ja ? nextLesson?.titleJa || nextLesson?.title : nextLesson?.title}
+      />
+
+      {activeIdea && (
+        <section
+          className="id2-active-thread-bar"
+          aria-label={tx('Active idea in laboratory', '進行中のアイデア')}
+        >
+          <div className="id2-active-thread-copy">
+            <span className="id2-kicker">
+              {tx('In your Ideas Laboratory', 'アイデア・ラボで進行中')}
+            </span>
+            <p className="id2-active-thread-title">
+              <strong>{activeIdea.title || tx('Untitled idea', '無題のアイデア')}</strong>{' '}
+              <span className="id2-muted">
+                ({activeIdeaExploredCount}/{INCUBATOR_STAGES.length}{' '}
+                {tx('stages drafted', 'ステージ記述済み')})
+              </span>
+            </p>
+          </div>
+          <div className="id2-btn-row">
+            <a
+              href={`#/application/ideas/lab?idea=${encodeURIComponent(activeIdea.id)}`}
+              className="id2-btn id2-btn-primary id2-btn-sm"
+            >
+              {tx('Continue developing →', '続きを展開する →')}
+            </a>
+            <a
+              href={`#/application/ideas/speak?idea=${encodeURIComponent(activeIdea.id)}`}
+              className="id2-btn id2-btn-sm"
+            >
+              {tx('Explain aloud', '声に出して試す')}
+            </a>
+          </div>
+        </section>
+      )}
+
+      <div className="ac-course-plan">
+        <CourseOutline
+          jump={{ id: "ideas-tools", label: tx('Studios and references', '思考の練習と参考資料') }}
+          title={tx('Course outline', 'カリキュラム')}
+          detail={tx(
+            `${IDEAS_PARTS.length} parts · ${IDEAS_LESSONS.length} lessons`,
+            `全${IDEAS_PARTS.length}部・${IDEAS_LESSONS.length}レッスン`,
+          )}
+          groups={IDEAS_PARTS.map((part) => ({
+            id: part.id,
+            title: ja ? part.titleJa : part.title,
+            open: part.lessonIds.includes(nextLesson?.id || '01'),
+            description: ja ? part.subtitleJa : part.subtitle,
+            detail: tx(`${part.lessonIds.length} lessons`, `${part.lessonIds.length}課`),
+            items: part.lessonIds
+              .map((id) => lessonById[id])
+              .filter(Boolean)
+              .map((lesson) => ({
+                number: lesson.id,
+                title: ja ? lesson.titleJa || lesson.title : lesson.title,
+                description: ja ? lesson.summaryJa || lesson.summary : lesson.summary,
+                detail: [
+                  tx(`${lesson.estimatedMinutes} min`, `${lesson.estimatedMinutes}分`),
+                  lesson.tasks?.length && !needsPractice(lesson)
+                    ? tx('Reviewed', '演習済み')
+                    : visited[lesson.id] && tx('Opened', '閲覧済み'),
+                ]
+                  .filter(Boolean)
+                  .join(' · '),
+                href: '#' + ideasPath(lesson.id, defaultMode),
+              })),
+          }))}
+        />
+        <CourseLinks
+          id="ideas-tools" title={tx('Studios and references', '思考の練習と参考資料')}
+          items={[
+            {
+              href: '#/application/ideas/lab',
+              title: tx('The Ideas Laboratory', 'アイデア・ラボ'),
+              description: tx(
+                'Develop a question of your own from a first hunch to a considered argument.',
+                '自分の問いを出発点に、直感を筋の通った考えへ育てます。',
+              ),
+            },
+            {
+              href: '#/application/ideas/speak',
+              title: tx('Spontaneous Spoken Studio', '即興発話スタジオ'),
+              description: tx(
+                'Think aloud, listen back, and try a clearer version.',
+                '考えを声に出し、聞き返して言葉を磨きます。',
+              ),
+            },
+            {
+              href: '#/application/ideas/language',
+              title: tx('Language of Clear Thought', '考えを伝える英語表現'),
+              description: tx(
+                'Find words for a distinction, an objection, or a change of mind.',
+                '区別や反論、考えの変化を伝える言い回しを探します。',
+              ),
+            },
+            {
+              href: '#/application/ideas/thinkers',
+              title: tx('Thinkers and interviews', '思想家とインタビュー'),
+              description: tx(
+                'Listen to how speakers question, explain, and revise their ideas.',
+                '実際の対談から、問い方、説明の仕方、考え直し方を学びます。',
+              ),
+            },
+          ]}
+        />
+      </div>
+
+      <p
+        className={`id2-save-status${store.status === 'unavailable' ? ' is-warning' : ''}`}
+        role="status"
+      >
+        {store.status === 'unavailable'
+          ? tx(
+              'Browser storage is unavailable right now. Copy or export your Ideas Lab notes before leaving this page.',
+              'このブラウザでは端末保存が利用できません。ページを離れる前にメモをコピーまたは書き出してください。',
+            )
+          : tx(
+              'Lesson drafts, self-checks, and Ideas Lab threads save locally on this device. Voice recordings remain in this browser tab until downloaded.',
+              'レッスンの下書き・自己点検・アイデア・ラボの記録はこの端末内にのみ保存されます。音声録音はダウンロードするまでタブ内に保持されます。',
+            )}
+      </p>
+    </>
+  )
+}
+
 export default function IdeasCourse({ route }) {
-  const store = useWorkbook()
-  const lesson = ideasLesson(route.lesson)
-  const mode = route.mode === 'practice' ? 'practice' : 'study'
-  return <div className={'aw-page ie-page id-page' + (!lesson ? ' cn-index' : '')} lang="en">
-    {lesson && <nav className="ie-breadcrumb" aria-label="Ideas & Expression breadcrumb">
-      <a href="#/courses?application">Application</a><span aria-hidden="true">/</span>
-      <a href={'#' + ideasPath('home',mode)}>Ideas &amp; Expression</a>
-      {lesson && <><span aria-hidden="true">/</span><span>{lesson.title}</span></>}
-    </nav>}
-    {lesson && <div className="ie-modebar"><Segments items={[{value:'study',label:'Study'},{value:'practice',label:'Practice'}]}
-      label="Ideas & Expression Study or Practice" active={mode} onChange={(next) => go(ideasPath(lesson?.id || 'home', next))}/>
-      <a href={'#' + ideasPath('home',mode)}>All lessons</a></div>}
-    {!lesson ? <Home route={{mode}} store={store}/> : mode === 'study'
-      ? <Study key={lesson.id} lesson={lesson} store={store}/>
-      : <Practice key={lesson.id} route={route} lesson={lesson} store={store}/>}
-  </div>
+  const { language } = useLanguage()
+  const ja = language === 'ja'
+  const store = useIdeasWorkbook()
+
+  const section = route?.section
+  const lesson = route?.lesson && route.lesson !== 'home' ? ideasLesson(route.lesson) : null
+  const mode = route?.mode === 'practice' ? 'practice' : 'study'
+
+  const activeSection = section || 'curriculum'
+  const isHome = !lesson && !['lab', 'speak', 'language', 'thinkers'].includes(section)
+
+  return (
+    <div className={`aw-page id2-page${isHome ? ' ac-home' : ''}`}>
+      {!isHome && <CourseTopBar activeSection={activeSection} ja={ja} />}
+
+      {section === 'lab' ? (
+        <IdeasLabIncubator store={store} />
+      ) : section === 'speak' ? (
+        <IdeasSpokenStudio store={store} />
+      ) : section === 'language' ? (
+        <IdeasLanguageStudio />
+      ) : section === 'thinkers' ? (
+        <IdeasThinkersArchive store={store} />
+      ) : lesson ? (
+        <IdeasLessonStudio
+          key={lesson.id}
+          lesson={lesson}
+          mode={mode}
+          taskId={route?.task}
+          store={store}
+        />
+      ) : (
+        <IdeasHub defaultMode={mode} store={store} ja={ja} />
+      )}
+    </div>
+  )
 }

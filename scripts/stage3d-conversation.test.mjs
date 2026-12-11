@@ -1,0 +1,440 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { existsSync, readFileSync, statSync } from 'node:fs'
+import { createElement } from 'react'
+import { renderToStaticMarkup } from 'react-dom/server'
+import { createServer } from 'vite'
+
+test('all 4 rigged humanoid GLB assets are bundled locally in public/models/avatars', () => {
+  for (const file of ['brunette.glb', 'david.glb', 'avaturn.glb', 'avatarsdk.glb', 'LICENSE.txt']) {
+    const url = new URL(`../public/models/avatars/${file}`, import.meta.url)
+    assert.ok(existsSync(url), `missing ${file}`)
+    assert.ok(statSync(url).size > 100, `${file} must be non-empty`)
+  }
+})
+
+test('3D situation-adaptive blocking director, personalized props, poses, and Other Half editorial visuals work cleanly', async () => {
+  const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
+  try {
+    const THREE = await vite.ssrLoadModule('three')
+    const { CAST_SPECS, CANONICAL_STANDING_HEIGHT_M } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/castRegistry.ts')
+    const { resolveBackdropTheme } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/StageCharacters.tsx')
+    const { getLiveSpeechSync } = await vite.ssrLoadModule('/src/web/social-fluency/lib/speech.ts')
+    const { resolveStageDirectorPlan, populateEnvironment3D } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/environments3d.ts')
+    const { compilePose, POSE_STANDING_RELAXED, POSE_STANDING_CHAT_OPEN, POSE_SEATED_DESK } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/poses.ts')
+    const { buildVisemeTimeline, sampleVisemeWeights, OCULUS_VISEME_KEYS } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/lipsyncEn.ts')
+    const { PhrasesInActionPlayer } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/PhrasesInActionPlayer.tsx')
+    const { OhSceneArt, OhAvatar } = await vite.ssrLoadModule('/src/web/other-half/OhBookVisuals.jsx')
+
+    // 1. All 8 cast keys configured with harmonious heightScale (0.98..1.02 around 1.71m) & clean youthful styling
+    assert.equal(CANONICAL_STANDING_HEIGHT_M, 1.71)
+    const keys = ['alex', 'sam', 'sara', 'ben', 'emma', 'leo', 'maya', 'dan']
+    for (const k of keys) {
+      assert.ok(CAST_SPECS[k], `missing CAST_SPECS.${k}`)
+      assert.ok(
+        CAST_SPECS[k].heightScale >= 0.98 && CAST_SPECS[k].heightScale <= 1.02,
+        `expected balanced heightScale for ${k}, got ${CAST_SPECS[k].heightScale}`
+      )
+    }
+    assert.equal(CAST_SPECS.ben.glasses, true)
+    assert.equal(CAST_SPECS.maya.glasses, true)
+    assert.equal(CAST_SPECS.sara.glasses, false)
+    assert.equal(CAST_SPECS.dan.beard, false)
+    assert.equal(CAST_SPECS.leo.beard, false)
+
+    // 1b. Venue-first backdrop resolution across edge-case Social Fluency scenes
+    assert.equal(
+      resolveBackdropTheme(undefined, "Loud Cafe: Catching Tonight's Street Name", 'Lunchtime at a noisy cafe. Jake tells Sabina where their dinner is tonight over the espresso machine.'),
+      'cafe-interior'
+    )
+    assert.equal(
+      resolveBackdropTheme(undefined, 'Same Cafe Table: Roommates & Family Boundaries', 'A few minutes later at the same cafe table. Rohan asks about his roommates.'),
+      'cafe-interior'
+    )
+    assert.equal(
+      resolveBackdropTheme(undefined, 'Morning Coffee Counter & Sold-Out Pivot', 'Tuesday morning at a neighborhood coffee shop.'),
+      'cafe-interior'
+    )
+    assert.equal(
+      resolveBackdropTheme(undefined, 'Friday Dinner at the Bistro: Ordering Appetizers & Entrees', 'Friday evening at a neighborhood bistro. Raju and his coworker Emma have just sat down for dinner.'),
+      'evening-bistro-street'
+    )
+    assert.equal(
+      resolveBackdropTheme(undefined, 'Late Afternoon: Emma Invites Wei to Happy Hour', "Late that same Wednesday afternoon as folks wrap up at their desks. Emma swings back by Wei's desk to invite him to happy hour on the patio."),
+      'office-meeting'
+    )
+
+    // 1c. Live speech sync snapshot starts idle & viseme timeline respects leading/trailing silence padding
+    const idleSync = getLiveSpeechSync()
+    assert.equal(idleSync.isSpeaking, false)
+    assert.equal(idleSync.progress, null)
+
+    // 2. Complementary conversational poses compile cleanly
+    for (const [tmpl, mir] of [
+      [POSE_STANDING_RELAXED, false],
+      [POSE_STANDING_CHAT_OPEN, true],
+      [POSE_SEATED_DESK, false],
+    ]) {
+      const compiled = compilePose(tmpl, mir)
+      assert.ok(compiled.quaternions.RightForeArm)
+      assert.ok(compiled.quaternions.LeftForeArm)
+    }
+
+    // 3. Situation-adaptive blocking: Elevator -> standing-close + insideElevator props
+    const elevatorPlan = resolveStageDirectorPlan(
+      'elevator-lobby',
+      'Morning in the Apartment Elevator',
+      'Sakura steps into the elevator and trades a quick hello with her neighbor.',
+      1,
+      1
+    )
+    assert.equal(elevatorPlan.blocking, 'standing-close')
+    assert.equal(elevatorPlan.storyProps.insideElevator, true)
+    const standDist = elevatorPlan.rightSlots[0].x - elevatorPlan.leftSlots[0].x
+    assert.ok(standDist > 0.8 && standDist < 1.25, `expected conversational proximity ~1m, got ${standDist}`)
+    assert.notEqual(
+      elevatorPlan.leftSlots[0].poseKind,
+      elevatorPlan.rightSlots[0].poseKind,
+      'standing speakers use complementary poses rather than identical mirrored statues'
+    )
+
+    // 4. Lobby carrying boxes -> standing-close + deliveryBoxes props
+    const lobbyBoxesPlan = resolveStageDirectorPlan(
+      'elevator-lobby',
+      'Helping a Neighbor in the Lobby',
+      'Leo holds the lobby door while Maya comes in carrying boxes.',
+      1,
+      1
+    )
+    assert.equal(lobbyBoxesPlan.blocking, 'standing-close')
+    assert.equal(lobbyBoxesPlan.storyProps.insideElevator, false)
+    assert.equal(lobbyBoxesPlan.storyProps.deliveryBoxes, true)
+
+    // 5. Office kitchen -> promotes to office-meeting + counter-chat (standing at coffee counter!)
+    const officeKitchenPlan = resolveStageDirectorPlan(
+      'home-cozy',
+      'Catching Up by the Coffee Maker',
+      'Late morning in the office kitchen.',
+      1,
+      1
+    )
+    assert.equal(officeKitchenPlan.envTheme, 'office-meeting')
+    assert.equal(officeKitchenPlan.blocking, 'counter-chat')
+    assert.equal(officeKitchenPlan.storyProps.kitchenCounter, true)
+
+    // 6. Home kitchen stove -> counter-chat (standing at stove/cutting board, NOT sitting in living room!)
+    const homeCookingPlan = resolveStageDirectorPlan(
+      'home-cozy',
+      'Prepping Dinner: Jumping In to Chop Veggies',
+      'Evening in the apartment kitchen by the stove.',
+      1,
+      1
+    )
+    assert.equal(homeCookingPlan.blocking, 'counter-chat')
+    assert.equal(homeCookingPlan.storyProps.cookingStove, true)
+
+    // 7. Apartment doorway -> standing-close + apartmentDoorway props (NOT sitting!)
+    const doorwayPlan = resolveStageDirectorPlan(
+      'home-cozy',
+      "Arriving at a Friend's Apartment",
+      "Emma arrives at Minho's apartment door, dropping her coat.",
+      1,
+      1
+    )
+    assert.equal(doorwayPlan.blocking, 'standing-close')
+    assert.equal(doorwayPlan.storyProps.apartmentDoorway, true)
+
+    // 8. Coworker desk drop-by -> seats the actual desk owner (Rohan on right) while visitor (Jake on left) stands!
+    const deskDropByPlan = resolveStageDirectorPlan(
+      'office-meeting',
+      'Quick Desk Check-In',
+      "Jake stops by Rohan's desk with an extra iced latte.",
+      1,
+      1,
+      'Jake',
+      'Rohan'
+    )
+    assert.equal(deskDropByPlan.blocking, 'desk-dropby')
+    assert.equal(deskDropByPlan.deskOwnerSide, 'right')
+    assert.equal(deskDropByPlan.leftSlots[0].poseKind, 'standing-open')
+    assert.equal(deskDropByPlan.rightSlots[0].poseKind, 'seated-desk')
+
+    // 9. Explicit cafe table sit-down on rainy morning -> seated-table + rainyOutside
+    const cafeTablePlan = resolveStageDirectorPlan(
+      'cafe-interior',
+      'Morning Coffee: Trading Stories with Hannah',
+      'Hannah sits down across from Kenji and shares how chaotic her rainy commute was.',
+      1,
+      1
+    )
+    assert.equal(cafeTablePlan.blocking, 'seated-table')
+    assert.equal(cafeTablePlan.storyProps.rainyOutside, true)
+
+    // 10. Cafe waiting in line -> counter-chat + espressoBar (kept standing!)
+    const cafeLinePlan = resolveStageDirectorPlan(
+      'cafe-interior',
+      'Running Into Emma at the Cafe',
+      'While waiting in line for her coffee, Sakura spots her friend Emma.',
+      1,
+      1
+    )
+    assert.equal(cafeLinePlan.blocking, 'counter-chat')
+    assert.equal(cafeLinePlan.storyProps.espressoBar, true)
+
+    // 11. Explicit living-room couch -> seated-lounge
+    const loungePlan = resolveStageDirectorPlan(
+      'home-cozy',
+      "At Jake's Watch Party",
+      'Sabina arrives with snacks and sits on the living room couch.',
+      1,
+      1
+    )
+    assert.equal(loungePlan.blocking, 'seated-lounge')
+
+    // 12. Shared park bench -> seated-bench
+    const benchPlan = resolveStageDirectorPlan(
+      'park-outdoors',
+      'Catching Up on a Park Bench',
+      'They sit on a park bench under the shade trees.',
+      1,
+      1
+    )
+    assert.equal(benchPlan.blocking, 'seated-bench')
+
+    // 13. Park run-club water station -> standing-close + waterStation
+    const triadPlan = resolveStageDirectorPlan(
+      'park-outdoors',
+      'After the Run: Introducing Sam to Maya',
+      'Raju and Maya cool down near the water table when Sam walks up.',
+      2,
+      1
+    )
+    assert.equal(triadPlan.blocking, 'standing-close')
+    assert.equal(triadPlan.storyProps.waterStation, true)
+    assert.equal(triadPlan.leftSlots.length, 2)
+    assert.equal(triadPlan.rightSlots.length, 1)
+
+    // 14. Build 3D Three.js environment groups for all specialized plans cleanly
+    for (const plan of [
+      elevatorPlan,
+      lobbyBoxesPlan,
+      officeKitchenPlan,
+      homeCookingPlan,
+      doorwayPlan,
+      deskDropByPlan,
+      cafeTablePlan,
+      cafeLinePlan,
+      loungePlan,
+      benchPlan,
+      triadPlan,
+    ]) {
+      const scene = new THREE.Scene()
+      const group = populateEnvironment3D(scene, plan)
+      assert.ok(group.children.length >= 6, `expected populated 3D environment for ${plan.blocking}`)
+    }
+
+    // 15. All 18 Other Half editorial scenes & avatars render cleanly without generic desk-bust regressions
+    const ohScenes = [
+      'start', 'moment-1', 'moment-2', 'moment-3', 'moment-4', 'habits',
+      'ch-01', 'ch-02', 'ch-04', 'ch-05', 'ch-06', 'ch-07',
+      'ch-09', 'ch-10', 'ch-11', 'ch-12', 'ch-13',
+    ]
+    for (const sc of ohScenes) {
+      const svg = renderToStaticMarkup(createElement(OhSceneArt, { scene: sc }))
+      assert.ok(svg.includes('<svg') && svg.length > 800, `scene ${sc} rendered rich editorial SVG`)
+    }
+    for (const av of ['maya', 'you', 'jordan', 'sam', 'priya', 'alex', 'devon', 'chris', 'omar']) {
+      const avSvg = renderToStaticMarkup(createElement(OhAvatar, { avatar: av }))
+      assert.ok(avSvg.includes('<svg'), `avatar ${av} rendered cleanly`)
+    }
+
+    // 16. English viseme lip-sync + SSR fallback
+    const tl = buildVisemeTimeline("Hey, how's it going? Pretty good, thanks!")
+    assert.ok(tl.events.length >= 10)
+    const weights = Object.fromEntries(OCULUS_VISEME_KEYS.map((k) => [k, 0]))
+    let maxJaw = 0
+    for (let u = 0.05; u <= 0.95; u += 0.05) {
+      maxJaw = Math.max(maxJaw, sampleVisemeWeights(tl, u, weights))
+    }
+    assert.ok(maxJaw > 0.2, `expected active jaw opening during speech, got ${maxJaw}`)
+
+    const html = renderToStaticMarkup(
+      createElement(PhrasesInActionPlayer, {
+        lang: 'ja',
+        block: {
+          kind: 'conversation',
+          id: 'test-conv-1',
+          title: { en: 'Morning in the Apartment Elevator', ja: '朝のマンションのエレベーターで' },
+          setting: { en: 'Morning in the apartment lobby.', ja: '朝のマンションのロビーにて。' },
+          turns: [
+            { id: 't1', who: 'Neighbor', avatar: 'ben', speakerIndex: 0, side: 'left', en: "Hey, how's it going?", spokenText: "Hey, how's it going?" },
+            { id: 't2', who: 'Sakura', avatar: 'sara', speakerIndex: 1, side: 'right', en: 'Good, thanks! How about you?', spokenText: 'Good, thanks! How about you?' },
+          ],
+        },
+      })
+    )
+    assert.ok(html.includes('朝のマンションのエレベーターで'))
+    assert.ok(html.includes('data-backdrop-theme="elevator-lobby"'), 'Japanese UI mode still resolves canonical English environment theme')
+    assert.ok(html.includes('Neighbor') && html.includes('Sakura'))
+  } finally {
+    await vite.close()
+  }
+})
+
+test('all 92 Social Fluency scenes across Chapters 1-46 have hand-directed blueprints, valid clearances, and 100% pooled GPU resources', async () => {
+  const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
+  try {
+    const THREE = await vite.ssrLoadModule('three')
+    const { resolveBackdropTheme } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/StageCharacters.tsx')
+    const { CHAPTER_SCENES_01_TO_46 } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes01To46.ts')
+    const { resolveStageDirectorPlan, populateEnvironment3D } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/environments3d.ts')
+    const { getPoolStats } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/geoMatPool.ts')
+
+    let totalScenesChecked = 0
+    let totalMeshesBuilt = 0
+    const plansById = new Map()
+
+    for (let ch = 1; ch <= 46; ch++) {
+      const lessonUrl = new URL(`../public/social-fluency/lessons/lesson-${ch}.json`, import.meta.url)
+      assert.ok(existsSync(lessonUrl), `missing lesson-${ch}.json`)
+      const lesson = JSON.parse(readFileSync(lessonUrl, 'utf8'))
+      const convBlocks = []
+      for (const sec of lesson.sections || []) {
+        for (const block of sec.blocks || []) {
+          if (block.kind === 'conversation') convBlocks.push(block)
+        }
+      }
+      assert.ok(convBlocks.length >= 2, `lesson ${ch} should have at least 2 conversation blocks`)
+
+      for (const block of convBlocks) {
+        totalScenesChecked += 1
+        assert.ok(
+          CHAPTER_SCENES_01_TO_46[block.id],
+          `missing explicit director blueprint in CHAPTER_SCENES_01_TO_46 for ${block.id}`
+        )
+
+        // Derive left/right actor counts matching PhrasesInActionPlayer
+        const actorMap = new Map()
+        for (const t of block.turns || []) {
+          const k = `${t.speakerIndex}:${t.who}`
+          if (!actorMap.has(k) && actorMap.size < 3) {
+            actorMap.set(k, { who: t.who, side: t.side })
+          }
+        }
+        const all = Array.from(actorMap.values())
+        const left = all.filter((a) => a.side === 'left')
+        const right = all.filter((a) => a.side === 'right')
+        if (left.length === 0 && right.length >= 2) left.push(right.shift())
+        else if (right.length === 0 && left.length >= 2) right.push(left.pop())
+
+        const titleEn = typeof block.title === 'string' ? block.title : (block.title?.en || '')
+        const settingEn = typeof block.setting === 'string' ? block.setting : (block.setting?.en || '')
+        const backdropTheme = resolveBackdropTheme(block.scene, titleEn, settingEn)
+
+        const plan = resolveStageDirectorPlan(
+          backdropTheme,
+          titleEn,
+          settingEn,
+          left.length,
+          right.length,
+          left[0]?.who || '',
+          right[0]?.who || '',
+          block.id
+        )
+        plansById.set(block.id, plan)
+
+        // Verify pairwise horizontal actor separation >= 0.50m (and >= 0.72m for 2-actor scenes)
+        const allSlots = [...plan.leftSlots, ...plan.rightSlots]
+        const minRequiredDist = allSlots.length >= 3 ? 0.5 : 0.72
+        for (let i = 0; i < allSlots.length; i++) {
+          for (let j = i + 1; j < allSlots.length; j++) {
+            const dx = allSlots[i].x - allSlots[j].x
+            const dz = allSlots[i].z - allSlots[j].z
+            const dist = Math.hypot(dx, dz)
+            assert.ok(
+              dist >= minRequiredDist,
+              `scene ${block.id} (${plan.blocking}) actors ${i}&${j} too close: ${dist.toFixed(2)}m`
+            )
+          }
+        }
+
+        // Populate full 3D environment and verify 100% pooled geometries & materials
+        const scene = new THREE.Scene()
+        const envGroup = populateEnvironment3D(scene, plan)
+        assert.ok(envGroup.children.length >= 5, `scene ${block.id} (${plan.envTheme}) rendered empty environment`)
+
+        let meshCount = 0
+        envGroup.traverse((obj) => {
+          if (!obj.isMesh) return
+          meshCount += 1
+          assert.equal(
+            obj.geometry?.userData?.isPooled,
+            true,
+            `unpooled geometry found in ${block.id} (${plan.envTheme})`
+          )
+          const mats = Array.isArray(obj.material) ? obj.material : [obj.material]
+          for (const m of mats) {
+            assert.equal(
+              m?.userData?.isPooled,
+              true,
+              `unpooled material found in ${block.id} (${plan.envTheme})`
+            )
+          }
+        })
+        assert.ok(meshCount >= 5, `scene ${block.id} should contain >= 5 3D meshes, got ${meshCount}`)
+        totalMeshesBuilt += meshCount
+      }
+    }
+
+    assert.equal(totalScenesChecked, 92, 'expected exactly 92 directed scenes across Chapters 1-46')
+
+    // Verify pool efficiency across ALL 92 environments combined
+    const stats = getPoolStats()
+    assert.ok(
+      stats.materials <= 460,
+      `material pool should stay bounded across all 92 scenes, got ${stats.materials}`
+    )
+    assert.ok(
+      totalMeshesBuilt / stats.materials >= 10,
+      `expected >=10x material reuse across 92 scenes (${totalMeshesBuilt} meshes / ${stats.materials} mats)`
+    )
+    assert.ok(
+      stats.cylinders <= 45,
+      `cylinder geometry pool should stay compact across all 92 scenes, got ${stats.cylinders}`
+    )
+
+    // Spot-check signature scene directions across Chapters 1-46
+    assert.equal(plansById.get('l1-conv-1').blocking, 'standing-tight')
+    assert.equal(plansById.get('l1-conv-1').storyProps.insideElevator, true)
+    assert.equal(plansById.get('l5-conv-1').blocking, 'table-dropby')
+    assert.equal(plansById.get('l5-conv-1').leftSlots[0].poseKind, 'seated-table')
+    assert.equal(plansById.get('l5-conv-1').rightSlots[0].poseKind, 'standing-open')
+    assert.equal(plansById.get('l8-conv-1').blocking, 'desk-dropby')
+    assert.equal(plansById.get('l9-conv-1').envTheme, 'grocery-aisle')
+    assert.equal(plansById.get('l9-conv-1').storyProps.shoppingCart, true)
+    assert.equal(plansById.get('l16-conv-1').envTheme, 'split-call')
+    assert.equal(plansById.get('l16-conv-1').blocking, 'split-call')
+    assert.equal(plansById.get('l27-conv-1').storyProps.rescueDog, true)
+    assert.equal(plansById.get('l27-conv-2').storyProps.petCat, true)
+    assert.equal(plansById.get('l36-conv-1').envTheme, 'gym-weight-room')
+    assert.equal(plansById.get('l36-conv-1').blocking, 'table-dropby')
+    assert.equal(plansById.get('l36-conv-2').envTheme, 'rec-court')
+    assert.equal(plansById.get('l37-conv-1').storyProps.watchPartyTv, true)
+    assert.equal(plansById.get('l37-conv-2').storyProps.cardGameDeck, true)
+    assert.equal(plansById.get('l38-conv-1').envTheme, 'concert-venue')
+    assert.equal(plansById.get('l38-conv-2').envTheme, 'cinema-theater')
+    assert.equal(plansById.get('l42-conv-1').blocking, 'service-counter')
+    assert.equal(plansById.get('l42-conv-2').envTheme, 'drive-thru-lane')
+    assert.equal(plansById.get('l43-conv-1').envTheme, 'fast-casual-counter')
+    assert.equal(plansById.get('l43-conv-1').storyProps.grainBowlLine, true)
+    assert.equal(plansById.get('l43-conv-2').storyProps.pickupShelf, true)
+    assert.equal(plansById.get('l44-conv-1').envTheme, 'restaurant-dining')
+    assert.equal(plansById.get('l44-conv-1').storyProps.hostPodium, true)
+    assert.equal(plansById.get('l45-conv-1').blocking, 'table-service')
+    assert.equal(plansById.get('l45-conv-1').storyProps.dinnerTableSet, true)
+    assert.equal(plansById.get('l46-conv-2').blocking, 'table-service')
+    assert.equal(plansById.get('l46-conv-2').storyProps.toGoBox, true)
+  } finally {
+    await vite.close()
+  }
+})

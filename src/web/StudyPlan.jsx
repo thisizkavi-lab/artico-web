@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useLanguage } from './Language'
+import { foundationCopy, useFoundationLanguage } from './useFoundationLanguage'
 import {
   PLAN_RESPONSE_KEY, DEFAULT_PLAN, MINUTE_OPTIONS, DAY_OPTIONS,
   FOCUSES, LEVELS, readStudyPlan, serializeStudyPlan, buildStudyPlan,
@@ -70,8 +70,8 @@ function Routine({ plan, t }) {
 }
 
 export default function StudyPlan({ learning, update }) {
-  const { language } = useLanguage()
-  const t = copy[language] ?? copy.en
+  const { language, t: text } = useFoundationLanguage()
+  const t = foundationCopy(copy, language, text)
   const stored = readStudyPlan(learning.responses?.[PLAN_RESPONSE_KEY])
   const [settings, setSettings] = useState(() => stored ?? DEFAULT_PLAN)
   const [showOutlook, setShowOutlook] = useState(() => Boolean(stored))
@@ -86,23 +86,23 @@ export default function StudyPlan({ learning, update }) {
     setShowOutlook(true)
   }
 
-  return <section className="rf-plan" aria-label={language === 'ja' ? '12週間の学習計画' : '12-week learning plan'}>
+  return <section className="rf-plan" aria-label={language === 'ja' ? '12週間の学習計画' : text('12-week learning plan')}>
     {showOutlook ? (
       <div className="rf-plan-outlook">
         <p className="rf-plan-eyebrow">{t.saved}</p>
         <h2>{t.outcomeTitle}</h2>
-        <p className="rf-plan-outlook-target">{language === 'ja' ? plan.outlook.ja : plan.outlook.en}</p>
+        <p className="rf-plan-outlook-target">{language === 'ja' ? plan.outlook.ja : text(plan.outlook.en)}</p>
         <div className="rf-plan-example">
           <span>{t.exampleLabel}</span>
-          <p>{language === 'ja' ? plan.outlook.exampleJa : plan.outlook.exampleEn}</p>
+          <p>{language === 'ja' ? plan.outlook.exampleJa : text(plan.outlook.exampleEn)}</p>
         </div>
         <Routine plan={plan} t={t} />
         <div className="rf-plan-milestones">
           <h3>{t.milestones}</h3>
           {plan.milestones.map(m => <div className="rf-plan-milestone" key={m.weeks}>
             <div className="rf-plan-week"><strong>{m.weeks}</strong><span>{t.week}</span></div>
-            <div><strong>{language === 'ja' ? m.challengeJa : m.challengeEn}</strong>
-              <span>{m.totalHours} {t.hourUnit} · {m.sessions} {language === 'ja' ? '回の予定' : 'planned sessions'}</span>
+            <div><strong>{language === 'ja' ? m.challengeJa : text(m.challengeEn)}</strong>
+              <span>{m.totalHours} {t.hourUnit} · {m.sessions} {language === 'ja' ? '回の予定' : text('planned sessions')}</span>
             </div>
           </div>)}
         </div>
@@ -120,19 +120,19 @@ export default function StudyPlan({ learning, update }) {
         <div className="rf-plan-inputs">
           <PlanChoices label={t.minutes}>
             {MINUTE_OPTIONS.map(minutes => <PlanButton key={minutes} pressed={settings.minutes === minutes}
-              onClick={() => patch('minutes',minutes)}>{minutes}{language === 'ja' ? '分' : 'm'}</PlanButton>)}
+              onClick={() => patch('minutes',minutes)}>{language === 'ja' ? minutes + '分' : text('{minutes}m', { minutes })}</PlanButton>)}
           </PlanChoices>
           <PlanChoices label={t.days}>
             {DAY_OPTIONS.map(days => <PlanButton key={days} pressed={settings.days === days}
-              onClick={() => patch('days',days)}>{days}{language === 'ja' ? '日' : 'd'}</PlanButton>)}
+              onClick={() => patch('days',days)}>{language === 'ja' ? days + '日' : text('{days}d', { days })}</PlanButton>)}
           </PlanChoices>
           <PlanChoices label={t.focus}>
             {Object.entries(FOCUSES).map(([id,focus]) => <PlanButton key={id} pressed={settings.focus === id}
-              onClick={() => patch('focus',id)}>{language === 'ja' ? focus.ja : focus.en}</PlanButton>)}
+              onClick={() => patch('focus',id)}>{language === 'ja' ? focus.ja : text(focus.en)}</PlanButton>)}
           </PlanChoices>
           <PlanChoices label={t.level}>
             {Object.entries(LEVELS).map(([id,level]) => <PlanButton key={id} pressed={settings.level === id}
-              onClick={() => patch('level',id)}>{language === 'ja' ? level.ja : level.en}</PlanButton>)}
+              onClick={() => patch('level',id)}>{language === 'ja' ? level.ja : text(level.en)}</PlanButton>)}
           </PlanChoices>
         </div>
         <Routine plan={plan} t={t} />

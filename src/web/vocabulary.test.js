@@ -45,27 +45,27 @@ test('Vocabulary directory metadata matches all 78 existing topic titles without
   assert.ok(topics.every(topic=>Object.keys(topic).sort().join(',')==='ja,sourceLesson,topic'))
 })
 
-test('Lesson 98 supports a directory and direct routes for all 78 lesson pages',()=>{
-  assert.deepEqual(parseRoute('#/lesson/98/study'),{path:'/lesson/98/study',page:'vocabulary',id:'98'})
+test('Chapter 146 Vocabulary supports a directory and direct routes for all 78 lesson pages',()=>{
+  assert.deepEqual(parseRoute('#/lesson/146/study'),{path:'/lesson/146/study',page:'vocabulary',id:'146'})
   assert.equal(parseRoute('#/vocabulary').page,'vocabulary')
   for (let n=1;n<=78;n++) {
     const topic=String(n).padStart(2,'0')
-    assert.deepEqual(parseRoute(`#/lesson/98/study/${topic}`),{
-      path:`/lesson/98/study/${topic}`,page:'vocabulary',id:'98',topic,
+    assert.deepEqual(parseRoute(`#/lesson/146/study/${topic}`),{
+      path:`/lesson/146/study/${topic}`,page:'vocabulary',id:'146',topic,
     })
   }
-  assert.deepEqual(parseRoute('#/lesson/98/study/1'),{
-    path:'/lesson/98/study/01',page:'vocabulary',id:'98',topic:'01',
+  assert.deepEqual(parseRoute('#/lesson/146/study/1'),{
+    path:'/lesson/146/study/01',page:'vocabulary',id:'146',topic:'01',
   })
   assert.deepEqual(parseRoute('#/vocabulary/78'),{
-    path:'/lesson/98/study/78',page:'vocabulary',id:'98',topic:'78',
+    path:'/lesson/146/study/78',page:'vocabulary',id:'146',topic:'78',
   })
   for (const invalid of ['00','79','100','not-a-lesson'])
-    assert.deepEqual(parseRoute(`#/lesson/98/study/${invalid}`),{
-      path:'/lesson/98/study',page:'vocabulary',id:'98',
+    assert.deepEqual(parseRoute(`#/lesson/146/study/${invalid}`),{
+      path:'/lesson/146/study',page:'vocabulary',id:'146',
     })
-  assert.equal(parseRoute('#/lesson/96/study').page,'lesson')
-  assert.equal(getLessonNavigation({page:'lesson',id:'97'}).next,'/lesson/98/study')
+  assert.equal(parseRoute('#/lesson/98/study').page,'lesson')
+  assert.equal(getLessonNavigation({page:'lesson',id:'145'}).next,'/lesson/146/study')
   const shell=readFileSync(new URL('./ArticoWeb.jsx',import.meta.url),'utf8')
   const learn=readFileSync(new URL('./Library.jsx',import.meta.url),'utf8')
   const ui=readFileSync(new URL('./Vocabulary.jsx',import.meta.url),'utf8')
@@ -73,7 +73,7 @@ test('Lesson 98 supports a directory and direct routes for all 78 lesson pages',
   assert.match(shell,/lazy\(\(\) => import\('\.\/Vocabulary'\)\)/)
   assert.match(shell,/route\.page === 'vocabulary'/)
   assert.match(shell,/<Vocabulary route=\{route\}/)
-  assert.match(learn,/href="#\/lesson\/98\/study"/)
+  assert.match(learn,/VOCABULARY_CHAPTER_ID/)
   assert.match(learn,/78 topics/)
   assert.match(ui,/vocabularyTopics\.json/)
   assert.match(ui,/topics\.map/)
@@ -285,7 +285,7 @@ test('vocabulary pronunciation reads alternatives, never visual punctuation or e
   assert.equal(vocabularySpokenText('1/2'), 'one half')
   assert.equal(vocabularySpokenText('Hello!'), 'Hello!')
 })
-test('Social Fluency uses only owned recordings; Kokoro is confined to vocabulary', () => {
+test('The reference player and Vocabulary use owned recordings', () => {
   for (const name of ['components.jsx', 'LessonExperience.jsx', 'ReferencePhraseShelf.jsx', 'GreetingsReferenceStudy.jsx', 'Chapter03Context.jsx']) {
     const source = readFileSync(new URL('./' + name, import.meta.url), 'utf8')
     assert.ok(!source.includes('kokoroSpeech'), name + ' must not import Kokoro')
@@ -293,46 +293,28 @@ test('Social Fluency uses only owned recordings; Kokoro is confined to vocabular
   }
   const socialAudio = readFileSync(new URL('./components.jsx', import.meta.url), 'utf8')
   assert.match(socialAudio, /approvedAudio\[id\]/)
-  const speaker = readFileSync(new URL('./KokoroSpeakButton.jsx', import.meta.url), 'utf8')
-  assert.match(speaker, /vocabularySpokenText\(text\)/)
-  assert.match(speaker, /preferDevice/)
+  const speaker = readFileSync(new URL('./RecordedVocabularyButton.jsx', import.meta.url), 'utf8')
+  assert.match(speaker, /audioUrl: clip.url/)
+  assert.doesNotMatch(speaker, /kokoroSpeech|speechSynthesis|prefetchKokoro/)
 })
 
-test('tea remains a vocabulary word and Kokoro is the default playback', () => {
+test('Vocabulary uses recorded audio and keeps pronunciation labels intact', () => {
   assert.equal(vocabularySpokenText('Tea'), 'Tea')
   assert.equal(vocabularySpokenText('tea'), 'tea')
-  const button = readFileSync(new URL('./KokoroSpeakButton.jsx', import.meta.url), 'utf8')
-  assert.match(button, /preferKokoro: !useDeviceVoice/)
-  assert.doesNotMatch(button, /vocabularyPrefersDeviceVoice/)
-})
-
-test('Kokoro uses GPU first, CPU fallback, and never downloads on lesson entry', () => {
-  const source = readFileSync(new URL('./kokoroSpeech.js', import.meta.url), 'utf8')
-  const topicView = readFileSync(new URL('./VocabularyTopicLesson.jsx', import.meta.url), 'utf8')
-  const app = readFileSync(new URL('./ArticoWeb.jsx', import.meta.url), 'utf8')
-  assert.match(source, /device: 'webgpu', dtype: 'fp32'/)
-  assert.match(source, /device: 'wasm', dtype: 'q8'/)
-  assert.match(source, /preferKokoro = false/)
-  assert.match(source, /if \(!blob && !preferKokoro && hasDeviceVoice\(\)\)/)
-  assert.doesNotMatch(source, /tuneKokoroAfterUserAudio/)
-  assert.doesNotMatch(topicView, /warmKokoroSpeech|prefetchKokoroSpeech/)
-  assert.match(app, /const Home = lazy\(/)
-  assert.match(app, /const Progress = lazy\(/)
-  assert.match(app, /const Courses = lazy\(/)
-})
-
-test('Kokoro is the default; system voice is opt-in for Vocabulary only', () => {
   const view = readFileSync(new URL('./Vocabulary.jsx', import.meta.url), 'utf8')
-  const button = readFileSync(new URL('./KokoroSpeakButton.jsx', import.meta.url), 'utf8')
-  const pref = readFileSync(new URL('./vocabularyVoiceMode.js', import.meta.url), 'utf8')
-  assert.match(view, /<VoiceSettings japanese=\{japanese\}/)
-  assert.match(view, /<option value="kokoro">/)
-  assert.match(view, /<option value="device">/)
-  assert.match(pref, /=== 'device' \? 'device' : 'kokoro'/)
-  assert.match(button, /readVocabularyVoiceMode\(\) === 'device'/)
-  assert.match(button, /preferKokoro: !useDeviceVoice/)
-  assert.doesNotMatch(button, /forceModel: useOfflineVoice/)
-  assert.match(button, /Test speaker/)
+  const button = readFileSync(new URL('./RecordedVocabularyButton.jsx', import.meta.url), 'utf8')
+  assert.match(view, /VocabularyAudioScope/)
+  assert.match(button, /recordedClip\(group, text\)/)
+  assert.match(button, /recordedSpeechPosition\(id\)/)
+  assert.match(button, /This recording is being prepared/)
+  assert.doesNotMatch(view, /VoiceSettings|KokoroSpeakButton|vocabularyVoiceMode/)
+})
+
+test('Route code preserves lazy app navigation', () => {
+  const app = readFileSync(new URL('./ArticoWeb.jsx', import.meta.url), 'utf8')
+  assert.match(app, /Home: lazy\(/)
+  assert.match(app, /Progress: lazy\(/)
+  assert.match(app, /Courses: lazy\(/)
 })
 
 test('Vocabulary topics and group headings have pronunciation controls', () => {
@@ -343,11 +325,11 @@ test('Vocabulary topics and group headings have pronunciation controls', () => {
   const groupJapanese=JSON.parse(readFileSync(new URL('./vocabularyGroupJapanese.json',import.meta.url),'utf8'))
   assert.equal(groupJapanese['5'][0],'色')
   assert.match(topicUi,/term !== 'colors'/)
-  assert.match(topicUi,/KokoroSpeakButton text=\{group\.title\}/)
+  assert.match(topicUi,/RecordedVocabularyButton text=\{group\.title\}/)
   assert.match(topicUi,/lang="ja">色<\/p>/)
-  assert.match(overviewUi,/KokoroSpeakButton text=\{topic\.topic\}/)
-  assert.match(numbersUi,/KokoroSpeakButton text=\{group\.en\}/)
-  assert.match(countriesUi,/KokoroSpeakButton text="Countries and nationalities"/)
+  assert.match(overviewUi,/RecordedVocabularyButton text=\{topic\.topic\}/)
+  assert.match(numbersUi,/RecordedVocabularyButton text=\{group\.en\}/)
+  assert.match(countriesUi,/RecordedVocabularyButton text="Countries and nationalities"/)
 })
 
 

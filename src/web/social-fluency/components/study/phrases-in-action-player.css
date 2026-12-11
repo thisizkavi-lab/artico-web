@@ -1,0 +1,773 @@
+/* --------------------------------------------------------------------------
+   Clean Immersive Conversation Scene ("Phrases in Action")
+   Single unified container: Header (Title + Subtext + Play Ring) + Full-Bleed Scene
+   -------------------------------------------------------------------------- */
+
+.pia-player,
+.ip-page .ar-page .ar-v3-conversation.pia-player {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0 !important;
+  background: #ffffff !important;
+  border: 1px solid var(--ar-study-line, #dce5f0) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 6px 22px rgba(20, 34, 56, 0.05) !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  outline: none;
+}
+
+.pia-player:focus-visible,
+.ip-page .ar-page .ar-v3-conversation.pia-player:focus-visible {
+  box-shadow:
+    0 0 0 2px rgba(49, 95, 202, 0.35),
+    0 6px 22px rgba(20, 34, 56, 0.05) !important;
+}
+
+* + .pia-player,
+.ip-page .ar-page * + .ar-v3-conversation.pia-player {
+  margin-top: 18px !important;
+}
+
+.ip-page .ar-page .ar-v3-conversation.pia-player + .ar-v3-conversation.pia-player {
+  margin-top: 22px !important;
+}
+
+.pia-hidden-anchors {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Top section inside the single container: Title + Subtext + Circular Play Ring */
+.pia-clean-header,
+.ip-page .ar-page .pia-clean-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 !important;
+  padding: 18px 22px 15px !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(30, 45, 64, 0.07) !important;
+  background: #ffffff !important;
+}
+
+.pia-header-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  max-width: 680px;
+}
+
+.pia-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7c8b9e;
+}
+
+.pia-topic-title,
+.ip-page .ar-page .pia-topic-title {
+  margin: 0;
+  font-size: 17.5px;
+  font-weight: 680;
+  line-height: 1.32;
+  letter-spacing: -0.012em;
+  color: #1b2a3d;
+}
+
+.pia-topic-subtext,
+.ip-page .ar-page .pia-topic-subtext {
+  margin: 2px 0 0;
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #5b6b7f;
+}
+
+/* ==========================================================================
+   FULL-BLEED ENVIRONMENT WORLD (Edge-to-Edge Inside Container)
+   ========================================================================== */
+
+.pia-scene-world {
+  position: relative;
+  width: 100%;
+  min-height: 376px;
+  border-radius: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  box-shadow: none;
+}
+
+.pia-scene-world:is(.is-stage-3d, .is-stage-pending) {
+  min-height: 452px;
+  background: linear-gradient(180deg, #efe8de 0%, #ded5c8 100%);
+}
+
+.pia-scene-world.is-stage-3d[data-backdrop-theme="evening-bistro-street"] {
+  background: linear-gradient(180deg, #2b384e 0%, #443e3b 100%);
+}
+
+.pia-scene-world.is-stage-3d[data-backdrop-theme="park-outdoors"],
+.pia-scene-world.is-stage-3d[data-backdrop-theme="bakery-street-day"] {
+  background: linear-gradient(180deg, #d7ebf8 0%, #d4d7c8 100%);
+}
+
+.pia-scene-world.is-stage-3d[data-backdrop-theme="office-meeting"],
+.pia-scene-world.is-stage-3d[data-backdrop-theme="clinic-store"] {
+  background: linear-gradient(180deg, #edf2f7 0%, #dadfe6 100%);
+}
+
+.pia-stage3d-mount {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 0.1s ease-out;
+  pointer-events: none;
+}
+
+.pia-stage3d-mount.is-ready {
+  opacity: 1;
+}
+
+.pia-stage3d-canvas {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+
+.pia-backdrop-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+/* Full-Body Characters & Clickable Hit Targets */
+.pia-actors-side {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  padding-bottom: 8px;
+  pointer-events: none;
+}
+
+.pia-actors-side.is-left-side {
+  padding-left: 16px;
+}
+
+.pia-actors-side.is-right-side {
+  padding-right: 16px;
+}
+
+.pia-standing-actor,
+.ip-page .ar-page .pia-standing-actor {
+  appearance: none;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  transition: transform 0.22s ease;
+}
+
+.pia-standing-actor:hover {
+  transform: translateY(-2px);
+}
+
+.pia-fullbody-svg {
+  width: 132px;
+  height: 296px;
+  display: block;
+  overflow: visible;
+  transition: transform 0.24s ease;
+}
+
+.pia-scene-world.has-two-right .pia-actors-side.is-right-side .pia-fullbody-svg,
+.pia-scene-world.has-two-left .pia-actors-side.is-left-side .pia-fullbody-svg {
+  width: 110px;
+  height: 258px;
+}
+
+.pia-fullbody-svg.is-talking-anim .pia-char-talk-mouth {
+  transform-origin: 82.5px 77.5px;
+  animation: piaLipTalk 0.26s ease-in-out infinite alternate;
+}
+
+@keyframes piaLipTalk {
+  from {
+    transform: scaleY(0.45);
+  }
+  to {
+    transform: scaleY(1.12);
+  }
+}
+
+.pia-standing-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #334155;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border-radius: 999px;
+  padding: 2.5px 10px;
+  margin-top: -3px;
+  max-width: 124px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.1);
+  transition:
+    background-color 0.18s ease,
+    box-shadow 0.18s ease,
+    color 0.18s ease;
+}
+
+.pia-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #2f68c8;
+  flex-shrink: 0;
+  animation: piaLivePulse 0.9s ease-in-out infinite alternate;
+}
+
+@keyframes piaLivePulse {
+  from {
+    opacity: 0.48;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+.pia-standing-actor.is-active-speaker .pia-standing-label {
+  background: rgba(255, 255, 255, 0.97);
+  color: #162436;
+  font-weight: 680;
+}
+
+/* 3D Projected Character Hit-Targets & Name Pills */
+.pia-scene-world.is-stage-3d .pia-actors-side {
+  position: absolute;
+  inset: 0;
+  padding: 0;
+  pointer-events: none;
+}
+
+.pia-scene-world.is-stage-3d .pia-actors-side.is-left-side .pia-standing-actor {
+  position: absolute;
+  bottom: 10px;
+  left: var(--pia-actor-x, 38%);
+  transform: translateX(-50%);
+}
+
+.pia-scene-world.is-stage-3d .pia-actors-side.is-left-side .pia-standing-actor:nth-child(2) {
+  left: var(--pia-actor-x, 26%);
+}
+
+.pia-scene-world.is-stage-3d .pia-actors-side.is-right-side .pia-standing-actor {
+  position: absolute;
+  bottom: 10px;
+  left: var(--pia-actor-x, 62%);
+  transform: translateX(-50%);
+}
+
+.pia-scene-world.is-stage-3d .pia-actors-side.is-right-side .pia-standing-actor:nth-child(2) {
+  left: var(--pia-actor-x, 74%);
+}
+
+.pia-scene-world.is-stage-3d .pia-standing-actor:hover {
+  transform: translateX(-50%) translateY(-2px);
+}
+
+.pia-scene-world.is-stage-3d .pia-standing-actor {
+  width: 112px;
+  height: 268px;
+  justify-content: flex-end;
+}
+
+.pia-scene-world.is-stage-3d .pia-standing-label {
+  margin-top: 0;
+  padding: 3px 11px;
+  font-size: 11.5px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 2px 9px rgba(15, 23, 42, 0.12),
+    inset 0 0 0 1px rgba(30, 41, 59, 0.08);
+}
+
+.pia-scene-world.is-stage-3d .pia-standing-actor.is-active-speaker .pia-standing-label {
+  background: #ffffff;
+  color: #142235;
+  box-shadow:
+    0 3px 12px rgba(15, 23, 42, 0.16),
+    inset 0 0 0 1.5px rgba(45, 98, 185, 0.38);
+}
+
+/* ==========================================================================
+   3D-HEAD-ANCHORED SPEECH BUBBLE WITH SEAMLESS POINTER & LIVE VOICE SYNC
+   ========================================================================== */
+
+.pia-stage-bubble-zone {
+  position: absolute;
+  top: 76px;
+  left: 168px;
+  right: 168px;
+  z-index: 3;
+  display: flex;
+  pointer-events: none;
+}
+
+.pia-scene-world.has-two-right .pia-stage-bubble-zone {
+  right: 242px;
+}
+
+.pia-scene-world.has-two-left .pia-stage-bubble-zone {
+  left: 242px;
+}
+
+.pia-stage-bubble-zone.points-left {
+  justify-content: flex-start;
+}
+
+.pia-stage-bubble-zone.points-right {
+  justify-content: flex-end;
+}
+
+/* 3D Head-Projected Bubble Positioning:
+   Places bubble bottom right above the speaking character's crown and aims the tail
+   to the exact projected horizontal head center across every text length and viewport */
+.pia-scene-world.is-stage-3d .pia-stage-bubble-zone.is-anchored-3d {
+  inset: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: block;
+}
+
+.pia-scene-world.is-stage-3d .pia-stage-bubble-zone.is-anchored-3d .pia-stage-bubble {
+  position: absolute;
+  left: var(--pia-bubble-x, 38.5%);
+  bottom: var(--pia-bubble-bottom, 73%);
+  transform: translateX(var(--pia-bubble-bias, -38.5%));
+  width: max-content;
+  min-width: 148px;
+  max-width: min(440px, calc(100% - 36px));
+  padding: 12px 18px 13px;
+  border-radius: 16px;
+  transition:
+    left 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    bottom 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.pia-scene-world.is-stage-3d .pia-bubble-sentence {
+  font-size: 15.25px;
+  line-height: 1.46;
+}
+
+.pia-bubble-tail.is-tail-down {
+  top: auto;
+  bottom: -12px;
+  left: var(--pia-tail-x, 50%);
+  transform: translateX(-50%);
+  width: 24px;
+  height: 14px;
+  transition: left 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pia-stage-bubble,
+.ip-page .ar-page .pia-stage-bubble {
+  position: relative;
+  pointer-events: auto;
+  appearance: none;
+  text-align: left;
+  width: auto;
+  min-width: 180px;
+  max-width: 460px;
+  background: #ffffff !important;
+  border: 1.25px solid rgba(30, 44, 62, 0.15) !important;
+  border-radius: 18px;
+  padding: 14px 19px 15px;
+  box-shadow:
+    0 12px 28px rgba(15, 25, 42, 0.13),
+    0 2px 6px rgba(15, 25, 42, 0.06) !important;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  overflow: visible;
+  animation: piaBubbleAppear 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes piaBubbleAppear {
+  from {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.pia-stage-bubble:hover,
+.ip-page .ar-page .pia-stage-bubble:hover {
+  border-color: rgba(30, 44, 62, 0.28) !important;
+  box-shadow:
+    0 15px 34px rgba(15, 25, 42, 0.16),
+    0 3px 8px rgba(15, 25, 42, 0.07) !important;
+}
+
+.pia-stage-bubble.is-speaking-now,
+.ip-page .ar-page .pia-stage-bubble.is-speaking-now {
+  border-color: rgba(45, 98, 185, 0.48) !important;
+  box-shadow:
+    0 14px 32px rgba(20, 44, 84, 0.16),
+    0 0 0 3px rgba(45, 98, 185, 0.1) !important;
+}
+
+/* Seamless Directional Speech Tail */
+.pia-bubble-tail {
+  position: absolute;
+  top: 18px;
+  width: 20px;
+  height: 20px;
+  z-index: 2;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.pia-bubble-tail.is-tail-left {
+  left: -18px;
+}
+
+.pia-bubble-tail.is-tail-right {
+  right: -18px;
+}
+
+.pia-tail-fill {
+  fill: #ffffff;
+}
+
+.pia-tail-stroke {
+  fill: none;
+  stroke: rgba(30, 44, 62, 0.16);
+  stroke-width: 1.35;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.pia-stage-bubble.is-speaking-now .pia-tail-stroke {
+  stroke: rgba(45, 98, 185, 0.48);
+}
+
+.pia-bubble-body-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.pia-bubble-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.pia-bubble-sentence {
+  display: block;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #182637;
+  transition: opacity 0.18s ease;
+}
+
+.pia-bubble-sentence.is-sentence-muted {
+  opacity: 0.56;
+}
+
+/* Live 3-bar voice wave indicator inside bubble while audio is actively playing */
+.pia-voice-wave {
+  display: inline-flex;
+  align-items: center;
+  gap: 2.5px;
+  height: 14px;
+  flex-shrink: 0;
+  padding-left: 2px;
+}
+
+.pia-voice-wave i {
+  display: block;
+  width: 2.5px;
+  height: 12px;
+  border-radius: 2px;
+  background: #2f68c8;
+  transform-origin: center;
+  animation: piaWaveBar 0.56s ease-in-out infinite alternate;
+}
+
+.pia-voice-wave i:nth-child(2) {
+  animation-delay: 0.14s;
+  height: 14px;
+}
+
+.pia-voice-wave i:nth-child(3) {
+  animation-delay: 0.28s;
+  height: 10px;
+}
+
+@keyframes piaWaveBar {
+  from {
+    transform: scaleY(0.32);
+    opacity: 0.55;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+/* Hairline real-time progress bar synced to voice clip / TTS word position */
+.pia-bubble-sync-bar {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 2px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #3570d4 0%, #5b93ec 100%);
+  transform-origin: left center;
+  opacity: 0.72;
+  pointer-events: none;
+}
+
+/* Gentle, non-intrusive typographic highlight for target phrases */
+.pia-phrase-mark {
+  background: linear-gradient(
+    180deg,
+    transparent 58%,
+    rgba(245, 198, 105, 0.42) 58%
+  );
+  color: #142030;
+  font-weight: 590;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+.pia-bubble-translation {
+  display: block;
+  margin-top: 3px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(148, 163, 184, 0.22);
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.44;
+  color: #5b6c80;
+}
+
+/* ==========================================================================
+   WHISPER-MINIMAL FLOATING STEPPER INSIDE SCENE FLOOR
+   ========================================================================== */
+
+.pia-floating-stepper {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  transform: translateX(-50%);
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  box-shadow:
+    0 2px 10px rgba(15, 23, 42, 0.11),
+    inset 0 0 0 1px rgba(30, 41, 59, 0.08);
+}
+
+.pia-step-arrow,
+.ip-page .ar-page .pia-step-arrow {
+  appearance: none;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #2c3e54 !important;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    background-color 0.14s ease,
+    opacity 0.14s ease;
+}
+
+.pia-step-arrow:hover:not(:disabled),
+.ip-page .ar-page .pia-step-arrow:hover:not(:disabled) {
+  background: rgba(30, 41, 59, 0.08) !important;
+}
+
+.pia-step-arrow:disabled,
+.ip-page .ar-page .pia-step-arrow:disabled {
+  opacity: 0.32;
+  cursor: default;
+}
+
+.pia-step-count {
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+  font-variant-numeric: tabular-nums;
+  padding: 0 5px;
+  user-select: none;
+}
+
+.pia-clean-note {
+  margin: 0;
+  padding: 12px 22px 15px;
+  border-top: 1px solid rgba(30, 45, 64, 0.07);
+  background: #ffffff;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #5b6b7f;
+}
+
+/* ==========================================================================
+   MOBILE ADAPTATION (<= 680px)
+   ========================================================================== */
+
+@media (max-width: 680px) {
+  .pia-player,
+  .ip-page .ar-page .ar-v3-conversation.pia-player {
+    border-radius: 16px !important;
+  }
+
+  .pia-clean-header,
+  .ip-page .ar-page .pia-clean-header {
+    padding: 15px 16px 13px !important;
+    gap: 12px;
+  }
+
+  .pia-clean-note {
+    padding: 11px 16px 13px;
+  }
+
+  .pia-scene-world {
+    min-height: 344px;
+    padding-top: 126px;
+    border-radius: 0;
+  }
+
+  .pia-scene-world:is(.is-stage-3d, .is-stage-pending) {
+    min-height: 404px;
+    padding-top: 0;
+  }
+
+  .pia-scene-world.is-stage-3d .pia-standing-actor {
+    width: 78px;
+    height: 214px;
+  }
+
+  .pia-scene-world.is-stage-3d .pia-actors-side.is-left-side .pia-standing-actor {
+    left: min(var(--pia-actor-x, 21%), 21%);
+  }
+
+  .pia-scene-world.is-stage-3d .pia-actors-side.is-right-side .pia-standing-actor {
+    left: max(var(--pia-actor-x, 79%), 79%);
+  }
+
+  .pia-scene-world.is-stage-3d .pia-standing-label {
+    font-size: 11px;
+    padding: 2.5px 9px;
+    max-width: 92px;
+  }
+
+  .pia-floating-stepper {
+    padding: 2px 5px;
+    gap: 2px;
+  }
+
+  .pia-scene-world.is-stage-3d .pia-stage-bubble-zone.is-anchored-3d .pia-stage-bubble {
+    max-width: min(326px, calc(100% - 24px));
+    padding: 10px 14px 11px;
+    border-radius: 14px;
+  }
+
+  .pia-scene-world.is-stage-3d .pia-bubble-sentence {
+    font-size: 14.25px;
+    line-height: 1.44;
+  }
+
+  .pia-fullbody-svg,
+  .pia-scene-world.has-two-right .pia-actors-side.is-right-side .pia-fullbody-svg,
+  .pia-scene-world.has-two-left .pia-actors-side.is-left-side .pia-fullbody-svg {
+    width: 86px;
+    height: 194px;
+  }
+
+  .pia-actors-side.is-left-side {
+    padding-left: 6px;
+    padding-bottom: 10px;
+  }
+
+  .pia-actors-side.is-right-side {
+    padding-right: 6px;
+    padding-bottom: 10px;
+  }
+
+  .pia-stage-bubble-zone,
+  .pia-scene-world.has-two-right .pia-stage-bubble-zone,
+  .pia-scene-world.has-two-left .pia-stage-bubble-zone {
+    top: 14px;
+    left: 14px;
+    right: 14px;
+  }
+
+  .pia-stage-bubble:not(.pia-scene-world.is-stage-3d *),
+  .ip-page .ar-page .pia-scene-world:not(.is-stage-3d) .pia-stage-bubble {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 15px;
+    border-radius: 15px;
+  }
+
+  .pia-scene-world:not(.is-stage-3d) .pia-bubble-tail {
+    display: none;
+  }
+}

@@ -1,14 +1,13 @@
 import { useLanguage } from './Language'
-import { lazy, Suspense, useState } from 'react'
+import { lazy, Suspense } from 'react'
 import topics from './vocabularyTopics.json'
-import { readVocabularyVoiceMode, writeVocabularyVoiceMode } from './vocabularyVoiceMode'
 // Chapter 98's directory should not load hundreds of vocabulary scenes,
 // country flags or number illustrations before a topic is selected.
 const VocabularyCountriesLesson = lazy(() => import('./VocabularyCountriesLesson'))
 const VocabularyNumbersLesson = lazy(() => import('./VocabularyNumbersLesson'))
 const VocabularyTopicLesson = lazy(() => import('./VocabularyTopicLesson'))
 import { CurriculumIcon } from './CurriculumIcon'
-import KokoroSpeakButton from './KokoroSpeakButton'
+import RecordedVocabularyButton, { VocabularyAudioScope } from './RecordedVocabularyButton'
 import './vocabulary.css'
 
 
@@ -26,34 +25,8 @@ const vocabularyTopicIcons = [
   'activity', 'storefront', 'bag', 'basket', 'building', 'phone', 'cpu', 'atom'
 ]
 
-const vocabularyIndex = '#/lesson/98/study'
+const vocabularyIndex = '#/lesson/146/study'
 const topicHref = (number) => `${vocabularyIndex}/${String(number).padStart(2, '0')}`
-
-function VoiceSettings({ japanese }) {
-  const [mode, setMode] = useState(readVocabularyVoiceMode)
-  const select = (event) => {
-    const next = event.target.value === 'device' ? 'device' : 'kokoro'
-    setMode(next)
-    writeVocabularyVoiceMode(next)
-  }
-  return (
-    <details className="vl-voice-settings">
-      <summary>{japanese ? '音声設定' : 'Audio settings'}</summary>
-      <div className="vl-voice-settings-panel">
-        <label htmlFor="vl-voice-mode">{japanese ? '単語の発音方法' : 'Vocabulary pronunciation'}</label>
-        <select id="vl-voice-mode" value={mode} onChange={select}>
-          <option value="kokoro">{japanese ? 'Kokoro（標準）' : 'Kokoro (default)'}</option>
-          <option value="device">{japanese ? '端末の音声（高速）' : 'Device voice (faster)'}</option>
-        </select>
-        <p>{mode === 'kokoro'
-          ? (japanese ? '初回の再生時にモデルを読み込みます。古い端末では音声の生成に時間がかかる場合があります。' : 'Loads Kokoro when you first play audio. Older laptops may generate speech slowly.')
-          : (japanese ? '端末の音声を優先します。音声が使えない場合はKokoroに切り替えます。' : 'Uses the built-in system voice. Falls back to Kokoro if it cannot speak.')}
-        </p>
-      </div>
-    </details>
-  )
-}
-
 
 function LessonLink({ topic, japanese }) {
   return (
@@ -67,7 +40,7 @@ function LessonLink({ topic, japanese }) {
         </span>
         <span className="vl-lesson-arrow" aria-hidden="true">→</span>
       </a>
-      <KokoroSpeakButton text={topic.topic} japanese={japanese} className="vl-directory-audio" />
+      <RecordedVocabularyButton text={topic.topic} topic={topic.sourceLesson} japanese={japanese} className="vl-directory-audio" />
     </li>
   )
 }
@@ -79,7 +52,7 @@ function VocabularyIndex({ japanese }) {
         <span aria-hidden="true">←</span> {japanese ? '学習コースへ' : 'Back to Learn'}
       </a>
       <header className="vl-heading">
-        <p className="vl-eyebrow">CHAPTER 98 · VOCABULARY</p>
+        <p className="vl-eyebrow">CHAPTER 146 · VOCABULARY</p>
         <h1>{japanese ? '語彙のレッスン' : 'Vocabulary lessons'}</h1>
         <p>{japanese
           ? '学びたいトピックを選びましょう。78のトピックから、学びたいレッスンを選びましょう。'
@@ -99,7 +72,7 @@ function VocabularyIndex({ japanese }) {
         </ol>
       </section>
       <nav className="vl-bottom-nav" aria-label={japanese ? '学習ナビゲーション' : 'Learning navigation'}>
-        <a href="#/lesson/97/study">← {japanese ? '第97課' : 'Chapter 97'}</a>
+        <a href="#/lesson/145/study">← {japanese ? '第145課' : 'Lesson 145'}</a>
         <a href="#/progress">{japanese ? '進捗を見る' : 'My Progress'} →</a>
       </nav>
     </div>
@@ -120,10 +93,9 @@ function VocabularyLesson({ topic, japanese }) {
         <p className="vl-eyebrow">VOCABULARY · LESSON {number}</p>
         <div className="vl-detail-title-row">
           <h1 lang={japanese ? 'ja' : 'en'}>{japanese ? topic.ja : topic.topic}</h1>
-          <KokoroSpeakButton text={topic.topic} japanese={japanese} className="vl-topic-audio" />
+          <RecordedVocabularyButton text={topic.topic} japanese={japanese} className="vl-topic-audio" />
         </div>
         <p className="vl-subtitle" lang={japanese ? 'en' : 'ja'}>{japanese ? topic.topic : topic.ja}</p>
-        <VoiceSettings japanese={japanese} />
       </header>
 
       <Suspense fallback={<p className="vlt-empty" role="status">{japanese ? 'レッスンを読み込んでいます…' : 'Loading vocabulary…'}</p>}>
@@ -168,7 +140,9 @@ export default function Vocabulary({ route }) {
   const japanese = language === 'ja'
   const selected = topics.find((topic) => topic.sourceLesson === Number(route.topic))
 
-  return selected
-    ? <VocabularyLesson topic={selected} japanese={japanese} />
-    : <VocabularyIndex japanese={japanese} />
+  return (
+    <VocabularyAudioScope topic={selected?.sourceLesson}>
+      {selected ? <VocabularyLesson topic={selected} japanese={japanese} /> : <VocabularyIndex japanese={japanese} />}
+    </VocabularyAudioScope>
+  )
 }

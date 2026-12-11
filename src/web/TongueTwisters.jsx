@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { useLanguage } from './Language'
+import { useFoundationLanguage } from './useFoundationLanguage'
 import { TheoryAudioSample } from './FoundationContent'
 import { twisterCards, twisterLevels, twisterAudioSource, twisterAudioClip, twisterAudioGroups } from './twisterCollection'
 
@@ -13,10 +13,10 @@ function AudioChoice({ text, active, disabled, onClick, listenLabel }) {
 }
 
 // Carefully authored **keyword** emphasis, rendered as React text (never HTML injection).
-function emphasizeReason(copy) {
+function emphasizeReason(copy, mark = false) {
   return copy.split(/(\*\*[^*]+\*\*)/g).filter(Boolean).map((part, index) =>
     part.startsWith('**') && part.endsWith('**')
-      ? <strong key={index}>{part.slice(2, -2)}</strong>
+      ? <strong key={index}>{mark ? <mark className="tt-intro-highlight">{part.slice(2, -2)}</mark> : part.slice(2, -2)}</strong>
       : part,
   )
 }
@@ -49,34 +49,40 @@ function twisterHeading(phrase) {
   return words.replace(/\s+\S*$/, '') + '…'
 }
 
+const introduction = {
+  en: [
+    'Ever find that English words become harder to say when similar sounds come one after another? Think of **right** and **light**, or **three** and **free**. They may be easy alone but tricky together.',
+    'A **tongue twister** is a playful line that puts difficult sounds close together. Think of it as a little warm-up for speaking. Actors, singers and language learners use them to practice speaking clearly.',
+    "**The goal isn't speed. It's clarity.** Start slowly, notice where you get stuck, and try again. Then see if you can use those sounds in everyday speech, too.",
+    "You don't need to memorize every tongue twister. We've chosen **24 classics** with different challenges. Listen to each complete one here; in **Practice**, you'll build it piece by piece.",
+  ],
+  ja: [
+    '英語を話すとき、似た音が続くと急に言いにくくなることはありませんか？ たとえば **right** と **light**、**three** と **free**。一つずつなら言えても、続けると口がもつれることがあります。',
+    '**早口言葉（tongue twister）**は、そんな言いにくい音をわざと並べた、ちょっとおかしな文です。いわば、話すための小さなウォームアップ。俳優や歌手、英語を学ぶ人も、はっきり話す練習に使います。',
+    '**大切なのは速さではなく、はっきり言うこと。** ゆっくり言って、どこでつまずくかを知り、もう一度試す。その繰り返しで、苦手な音のつなぎ方に少しずつ慣れていきます。そして、普段の会話でも試してみましょう。',
+    '全部覚える必要はありません。Articoではいろいろな言いにくさを試せる **24の早口言葉**を選びました。ここでは全文を聞いてみましょう。短く分ける練習は **Practice** で。',
+  ],
+}
+
 export function TongueTwisterStudy() {
-  const { language } = useLanguage()
+  const { language, t } = useFoundationLanguage()
   const ja = language === 'ja'
+  const paragraphs = ja ? introduction.ja : introduction.en.map(text => t(text))
   return (
     <div className="tt-study">
       <section className="tt-intro" id="tt-intro">
-        <img className="tt-hero-art" src={`${import.meta.env.BASE_URL}assets/illustrations/tongue-twister-warmup.svg`} alt={ja ? '早口言葉を練習している人のイラスト' : 'A playful tongue-twister illustration'} />
+        <img className="tt-hero-art" src={`${import.meta.env.BASE_URL}assets/illustrations/tongue-twister-warmup.svg`} alt={ja ? '早口言葉を練習している人のイラスト' : t('A playful tongue-twister illustration')} />
         <div className="tt-copy">
-          {ja ? <>
-            <p>英語を話すとき、似た音が続くと急に言いにくくなることはありませんか？ たとえば <strong>right</strong> と <strong>light</strong>、<strong>three</strong> と <strong>free</strong>。一つずつなら言えても、続けると口がもつれることがあります。</p>
-            <p><strong>早口言葉（tongue twister）</strong>は、そんな言いにくい音をわざと並べた、ちょっとおかしな文です。いわば、話すための小さなウォームアップ。俳優や歌手、英語を学ぶ人も、はっきり話す練習に使います。</p>
-            <p><strong><mark className="tt-intro-highlight">大切なのは速さではなく、はっきり言うこと。</mark></strong> ゆっくり言って、どこでつまずくかを知り、もう一度試す。その繰り返しで、苦手な音のつなぎ方に少しずつ慣れていきます。そして、普段の会話でも試してみましょう。</p>
-            <p>全部覚える必要はありません。Articoではいろいろな言いにくさを試せる <strong>24の早口言葉</strong>を選びました。ここでは全文を聞いてみましょう。短く分ける練習は <strong>Practice</strong> で。</p>
-          </> : <>
-            <p>Ever find that English words become harder to say when similar sounds come one after another? Think of <strong>right</strong> and <strong>light</strong>, or <strong>three</strong> and <strong>free</strong>. They may be easy alone but tricky together.</p>
-            <p>A <strong>tongue twister</strong> is a playful line that puts difficult sounds close together. Think of it as a little warm-up for speaking. Actors, singers and language learners use them to practice speaking clearly.</p>
-            <p><strong><mark className="tt-intro-highlight">The goal isn't speed. It's clarity.</mark></strong> Start slowly, notice where you get stuck, and try again. Then see if you can use those sounds in everyday speech, too.</p>
-            <p>You don't need to memorize every tongue twister. We've chosen <strong>24 classics</strong> with different challenges. Listen to each complete one here; in <strong>Practice</strong>, you'll build it piece by piece.</p>
-          </>}
+          {paragraphs.map((paragraph, index) => <p key={index}>{emphasizeReason(paragraph, index === 2)}</p>)}
         </div>
       </section>
       <section className="tt-library" id="tt-collection">
-        <h2>{ja ? '早口言葉' : 'Tongue Twisters'}</h2>
+        <h2>{ja ? '早口言葉' : t('Tongue Twisters')}</h2>
         {twisterLevels.map(level => (
           <section className="tt-level" key={level.number}>
             <header className="tt-level-heading">
-              <span>LEVEL {level.number}</span>
-              <h3>{ja ? level.ja : level.en}</h3>
+              <span>{['ja', 'en'].includes(language) ? `LEVEL ${level.number}` : t('Level {number}', { number: level.number })}</span>
+              <h3>{ja ? level.ja : t(level.en)}</h3>
             </header>
             <div className="tt-reader-list">
               {twisterCards.filter(item => item.level === level.number).map(item => (
@@ -88,14 +94,14 @@ export function TongueTwisterStudy() {
                   </div>
                   <h4 className="tt-reader-phrase" lang="en">{item.phrase}</h4>
                   <TheoryAudioSample phrase={item.phrase} target={item.title} src={twisterAudioSource(item)} readerControls preload="none" />
-                  <aside className="tt-reader-notice" aria-label={ja ? '発音のヒント' : 'Pronunciation note'}>
+                  <aside className="tt-reader-notice" aria-label={ja ? '発音のヒント' : t('Pronunciation note')}>
                     <div className="tt-reader-notice-label">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                         <path d="M9 18h6M10 21h4M9 14c-1.8-1.2-3-3.1-3-5a6 6 0 0 1 12 0c0 1.9-1.2 3.8-3 5-.7.5-1 1.3-1 2h-4c0-.7-.3-1.5-1-2Z" />
                       </svg>
-                      <span>{ja ? 'ここに注目' : 'Notice'}</span>
+                      <span>{ja ? 'ここに注目' : t('Notice')}</span>
                     </div>
-                    <p>{highlightStudyReason(ja ? item.whyJa : item.whyEn)}</p>
+                    <p>{highlightStudyReason(ja ? item.whyJa : t(item.whyEn))}</p>
                   </aside>
                 </article>
               ))}
@@ -108,7 +114,7 @@ export function TongueTwisterStudy() {
 }
 
 export function TongueTwisterPractice({ initialId }) {
-  const { language, t } = useLanguage()
+  const { language, t } = useFoundationLanguage()
   const ja = language === 'ja'
   const [index, setIndex] = useState(Math.max(0, twisterCards.findIndex(card => card.id === initialId)))
   const [chunkIndex, setChunkIndex] = useState(0)
@@ -149,17 +155,17 @@ export function TongueTwisterPractice({ initialId }) {
 
   return (
     <section className="rf-practice tt-practice tt-practice-gallery">
-      <nav className="tt-practice-topline" aria-label={ja ? '早口言葉の切り替え' : 'Browse tongue twisters'}>
+      <nav className="tt-practice-topline" aria-label={ja ? '早口言葉の切り替え' : t('Browse tongue twisters')}>
         <button type="button" className="tt-top-previous" disabled={index === 0}
           onClick={() => changeTwister(-1)}>
-          <span aria-hidden="true">←</span> <span>{ja ? '前へ' : 'Previous'}</span>
+          <span aria-hidden="true">←</span> <span>{ja ? '前へ' : t('Previous')}</span>
         </button>
-        <span className="tt-collection-count" aria-label={ja ? `${twisterCards.length}個中${index + 1}個目` : `${index + 1} of ${twisterCards.length}`}>
+        <span className="tt-collection-count" aria-label={ja ? `${twisterCards.length}個中${index + 1}個目` : t('{current} of {total}', { current: index + 1, total: twisterCards.length })}>
           {index + 1} <span aria-hidden="true">/</span> {twisterCards.length}
         </span>
         <button type="button" className="tt-top-next" disabled={index === twisterCards.length - 1}
           onClick={() => changeTwister(1)}>
-          <span>{ja ? '次へ' : 'Next'}</span> <span aria-hidden="true">→</span>
+          <span>{ja ? '次へ' : t('Next')}</span> <span aria-hidden="true">→</span>
         </button>
       </nav>
 
@@ -170,37 +176,37 @@ export function TongueTwisterPractice({ initialId }) {
         <img
           className="tt-practice-illustration"
           src={`${import.meta.env.BASE_URL}assets/illustrations/twisters/${item.id}.png`}
-          alt={ja ? item.meaningJa : `Illustration of ${item.title}`}
+          alt={ja ? item.meaningJa : t('Illustration of {title}', { title: item.title })}
           loading="eager"
         />
-        <div className="tt-chunk-steps" role="group" aria-label={ja ? '練習の進み具合' : 'Practice steps'}>
+        <div className="tt-chunk-steps" role="group" aria-label={ja ? '練習の進み具合' : t('Practice steps')}>
           {item.buildSteps.map((_, step) => (
             <button
               type="button"
               key={step}
               className={step <= chunkIndex ? 'is-complete' : ''}
               aria-current={step === chunkIndex ? 'step' : undefined}
-              aria-label={ja ? `部分${step + 1} / ${item.buildSteps.length}` : `Part ${step + 1} of ${item.buildSteps.length}`}
-              title={ja ? `部分${step + 1}` : `Part ${step + 1}`}
+              aria-label={ja ? `部分${step + 1} / ${item.buildSteps.length}` : t('Part {number} of {total}', { number: step + 1, total: item.buildSteps.length })}
+              title={ja ? `部分${step + 1}` : t('Part {number}', { number: step + 1 })}
               onClick={() => selectStep(step)}
             />
           ))}
         </div>
         <div className="tt-chunk-current" aria-live="polite">
           {extraSelection && <span className="tt-current-kind">{extraSelection.kind === 'focus'
-            ? (ja ? '単語・短いフレーズ' : 'Focus word or phrase')
-            : (ja ? '日常のフレーズ' : 'Everyday example')}</span>}
+            ? (ja ? '単語・短いフレーズ' : t('Focus word or phrase'))
+            : (ja ? '日常のフレーズ' : t('Everyday example'))}</span>}
           <p className={currentText.length > 160 ? 'tt-chunk-long' : undefined} lang="en">{currentText}</p>
         </div>
         {extraSelection ? <button type="button" className="tt-return-step" onClick={() => {
           setExtraSelection(null)
           setPlayRequest(0)
-        }}>{ja ? '部分の練習に戻る' : 'Back to practice step'}</button> : finalStep && (
-          <div className="tt-delivery-choices" role="group" aria-label={ja ? '全文の読み方' : 'Full recording delivery'}>
+        }}>{ja ? '部分の練習に戻る' : t('Back to practice step')}</button> : finalStep && (
+          <div className="tt-delivery-choices" role="group" aria-label={ja ? '全文の読み方' : t('Full recording delivery')}>
             {['careful', 'natural'].map(value => <button type="button" key={value} aria-pressed={delivery === value} onClick={() => {
               setDelivery(value)
               setPlayRequest(0)
-            }}>{value === 'careful' ? (ja ? 'ゆっくり' : 'Careful') : (ja ? '自然な速さ' : 'Natural')}</button>)}
+            }}>{value === 'careful' ? (ja ? 'ゆっくり' : t('Careful')) : (ja ? '自然な速さ' : t('Natural'))}</button>)}
           </div>
         )}
         <TheoryAudioSample
@@ -215,23 +221,23 @@ export function TongueTwisterPractice({ initialId }) {
             previousDisabled: chunkIndex === 0,
             onPrevious: () => selectStep(Math.max(0, chunkIndex - 1)),
             onNext: () => selectStep((chunkIndex + 1) % item.buildSteps.length),
-            nextLabel: chunkIndex === item.buildSteps.length - 1 ? (ja ? '最初から' : 'Start again') : (ja ? '次の部分' : 'Next chunk'),
+            nextLabel: chunkIndex === item.buildSteps.length - 1 ? (ja ? '最初から' : t('Start again')) : (ja ? '次の部分' : t('Next chunk')),
             labelType: 'chunk'
           }}
         />
       </div>
 
-      <aside className="tt-practice-idea" aria-label={ja ? '発音のヒント' : 'Pronunciation tip'}>
+      <aside className="tt-practice-idea" aria-label={ja ? '発音のヒント' : t('Pronunciation tip')}>
         <span className="tt-idea-icon" aria-hidden="true">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
             <path d="M9 18h6M10 21h4M9 14c-1.8-1.2-3-3.1-3-5a6 6 0 0 1 12 0c0 1.9-1.2 3.8-3 5-.7.5-1 1.3-1 2h-4c0-.7-.3-1.5-1-2Z" />
           </svg>
         </span>
-        <p>{emphasizeReason(ja ? item.whyJa : item.whyEn)}</p>
+        <p>{emphasizeReason(ja ? item.whyJa : t(item.whyEn))}</p>
       </aside>
       <div className="tt-extra-audio">
         <section aria-labelledby="tt-focus-title">
-          <h3 id="tt-focus-title">{ja ? '単語・短いフレーズから練習' : 'Practice the words and short phrases'}</h3>
+          <h3 id="tt-focus-title">{ja ? '単語・短いフレーズから練習' : t('Practice the words and short phrases')}</h3>
           <div className="tt-audio-choices">
             {groups.focusUnits.map((unit, extraIndex) => <AudioChoice
               key={unit.assetId} text={unit.text}
@@ -243,7 +249,7 @@ export function TongueTwisterPractice({ initialId }) {
           </div>
         </section>
         <section aria-labelledby="tt-transfer-title">
-          <h3 id="tt-transfer-title">{ja ? '日常のフレーズで試そう' : 'Try the sounds in everyday phrases'}</h3>
+          <h3 id="tt-transfer-title">{ja ? '日常のフレーズで試そう' : t('Try the sounds in everyday phrases')}</h3>
           <div className="tt-audio-choices tt-transfer-choices">
             {groups.transfer.map((unit, extraIndex) => <AudioChoice
               key={unit.assetId} text={unit.text}

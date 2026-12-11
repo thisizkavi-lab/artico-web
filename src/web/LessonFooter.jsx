@@ -2,11 +2,12 @@ import { useLanguage } from './Language'
 import { chapterById, foundationSteps } from './content'
 import { parseRoute } from './learning'
 import { getLessonNavigation } from './pathway'
+import { findSocialLessonMeta } from './social-fluency/catalog'
 import Glyph from './Glyph'
 import './lesson-navigation.css'
 
 export default function LessonFooter({ route, practice, practicePath }) {
-  const { t, language } = useLanguage()
+  const { t, language, activeLanguage } = useLanguage()
   const navigation = getLessonNavigation(route)
   if (!navigation) return null
 
@@ -14,11 +15,12 @@ export default function LessonFooter({ route, practice, practicePath }) {
     const destination = parseRoute(`#${path}`)
     if (destination.page === 'lesson') {
       const chapter = chapterById[destination.id]
-      return `${t('Chapter {id}', { id: chapter.id })} · ${language === 'ja' ? chapter.ja : chapter.title}`
+      const title = language === 'ja' ? chapter.ja : findSocialLessonMeta(destination.id)?.localizedTitle?.[activeLanguage] || chapter.title
+      return `${t('Chapter {id}', { id: chapter.id })} · ${title}`
     }
     if (destination.page === 'foundation') {
       const lesson = foundationSteps.find((step) => step.id === destination.id)
-      return language === 'ja' ? lesson.ja : lesson.en
+      return language === 'ja' ? lesson.ja : t(lesson.en)
     }
     return t(destination.page === 'progress' ? 'Your progress' : 'Orientation')
   }

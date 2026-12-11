@@ -38,10 +38,10 @@ export function hasSeenTask(state, task) {
 export function exposeTask(state, task) {
   return { ...state, exposed: { ...state.exposed, ...Object.fromEntries(exposureKeys(task).map((id) => [id, true])) } }
 }
-export function makeAttempt(task, { id, mode = 'drill', timed = true, seenBefore = false, version = '' }, now = Date.now()) {
+export function makeAttempt(task, { id, mode = 'drill', timed = true, seenBefore = false, version = '', guidedTier = null }, now = Date.now()) {
   const duration = timed || mode === 'mock' ? task.minutes * 60 : 0
   return {
-    id, taskId: task.id, mode, status: 'active', contentVersion: version, startedAt: now,
+    id, taskId: task.id, mode, guidedTier, status: 'active', contentVersion: version, startedAt: now,
     duration, deadline: duration ? now + duration * 1000 : null, pausedAt: null, pausedTotal: 0,
     answers: {}, flags: [], notes: '', reflection: '', seenBefore, assisted: mode === 'guided', interrupted: false,
     audioStarted: false, audioCompleted: false, audioError: false,
@@ -71,10 +71,46 @@ export function applyAttemptChange(attempt, updater, now = Date.now()) {
     return completeAttempt(attempt, 'timeout', now)
   return updater(attempt)
 }
-export function normaliseAnswer(value) { return String(value ?? '').trim().toUpperCase().replace(/\s+/g, ' ') }
+export function normaliseAnswer(value) {
+  return String(value ?? '')
+    .trim()
+    .toUpperCase()
+    .replace(/[.,!?;:]+$/g, '')
+    .replace(/\s+/g, ' ')
+}
+
+function normaliseMulti(value) {
+  return String(value ?? '')
+    .split(',')
+    .map((part) => normaliseAnswer(part))
+    .filter(Boolean)
+    .sort()
+    .join(',')
+}
+
+export function isQuestionCorrect(question, rawEntered) {
+  if (question.kind === 'multi') {
+    const entered = normaliseMulti(rawEntered)
+    const expected = normaliseMulti(question.answer)
+    return Boolean(entered) && entered === expected
+  }
+  const entered = normaliseAnswer(rawEntered)
+  if (!entered) return false
+  if (question.maxWords) {
+    const words = entered.split(/\s+/).filter(Boolean).length
+    if (words > question.maxWords) return false
+  }
+  const accepted = Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length
+    ? question.acceptedAnswers
+    : [question.answer]
+  return accepted.some((candidate) => normaliseAnswer(candidate) === entered)
+}
+
 export function markQuestions(task, answers) {
   return (task.questions ?? []).map((question) => ({
-    ...question, entered: answers[question.id] ?? '', correct: normaliseAnswer(answers[question.id]) === normaliseAnswer(question.answer),
+    ...question,
+    entered: answers[question.id] ?? '',
+    correct: isQuestionCorrect(question, answers[question.id]),
   }))
 }
 export const wordCount = (value) => String(value ?? '').trim().split(/\s+/).filter(Boolean).length

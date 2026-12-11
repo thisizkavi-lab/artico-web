@@ -4,8 +4,9 @@ import { vocabularyGroupJapanese, vocabularyJapanese } from './vocabularySupport
 import { vocabularyVisual } from './vocabularyVisual'
 import VocabularyBodyArt from './VocabularyBodyArt'
 import VocabularyColorSwatch from './VocabularyColorSwatch'
-import KokoroSpeakButton from './KokoroSpeakButton'
+import RecordedVocabularyButton from './RecordedVocabularyButton'
 import VocabularyBodyMotion from './VocabularyBodyMotion'
+import VocabVectorArt from './vocab-svg/VocabVectorArt'
 import { organizeVocabularyGroup } from './vocabularyDedup'
 import './vocabulary-topic.css'
 
@@ -54,7 +55,7 @@ function WeekDaysChart({ japanese }) {
                     {japanese && <small lang="ja">{vocabularyJapanese(day.name, 3)}</small>}
                   </span>
                   <abbr className="vlt-week-day-short" title={day.name} lang="en">{day.short}</abbr>
-                  <KokoroSpeakButton text={day.name} japanese={japanese} />
+                  <RecordedVocabularyButton text={day.name} japanese={japanese} />
                 </li>
               ))}
             </ol>
@@ -115,7 +116,7 @@ function MonthsOfYearChart({ japanese }) {
               <td className="vlt-month-number">{index + 1}</td>
               <th scope="row" className="vlt-month-name">
                 <strong lang="en">{month.name}</strong>
-                <KokoroSpeakButton text={month.name} japanese={japanese} />
+                <RecordedVocabularyButton text={month.name} japanese={japanese} />
                 {japanese && <small lang="ja">{month.ja}</small>}
               </th>
               <td className="vlt-month-abbreviation">
@@ -170,7 +171,7 @@ function TimeSpansTable({ items, japanese }) {
             <tr key={term}>
               <th scope="row" className="vlt-span-name">
                 <strong lang="en">{term}</strong>
-                <KokoroSpeakButton text={term} japanese={japanese} />
+                <RecordedVocabularyButton text={term} japanese={japanese} />
                 {japanese && <small lang="ja">{vocabularyJapanese(term, 3)}</small>}
               </th>
               <td className="vlt-span-equivalent" lang="en">{timeSpanEquivalents[term]}</td>
@@ -188,6 +189,7 @@ function TimeSpansTable({ items, japanese }) {
 function Visual({visual, practice, japanese}) {
   if (visual?.type === 'color-swatch') return <VocabularyColorSwatch color={visual.color} variant={visual.variant} />
   if (visual?.type === 'body-motion') return <VocabularyBodyMotion term={visual.term} practice={practice} japanese={japanese} />
+  if (visual?.type === 'vector-svg') return <VocabVectorArt lesson={visual.lesson} term={visual.term} />
   if (visual?.type === 'body-sprite') {
     const col = visual.index % 8
     const row = Math.floor(visual.index / 8)
@@ -233,7 +235,7 @@ function FrequencyScale({items,japanese}) {
                 '--vlt-frequency-foreground':level.ink,
               }}>
                 <span lang="en">{level.label}</span>
-                <KokoroSpeakButton text={level.label} japanese={japanese} />
+                <RecordedVocabularyButton text={level.label} japanese={japanese} />
                 {japanese&&<small lang="ja">{vocabularyJapanese(level.term,3)}</small>}
               </div>
             </li>
@@ -260,7 +262,7 @@ function FrequencyScale({items,japanese}) {
   )
 }
 
-function VocabCard({ entry, lesson, practice, revealed, onReveal, japanese, upcoming = [] }) {
+function VocabCard({ entry, lesson, practice, revealed, onReveal, japanese }) {
   const [term, note] = entry
   const ja = vocabularyJapanese(term, lesson)
   const visual = vocabularyVisual(term, lesson)
@@ -293,11 +295,11 @@ function VocabCard({ entry, lesson, practice, revealed, onReveal, japanese, upco
           aria-expanded={Boolean(revealed)}>
           {body}
         </button>
-        <KokoroSpeakButton text={term} japanese={japanese} upcoming={upcoming} />
+        <RecordedVocabularyButton text={term} japanese={japanese} />
       </div>
     : <article className={'vlt-card' + cardType}>
         {body}
-        <KokoroSpeakButton text={term} japanese={japanese} upcoming={upcoming} />
+        <RecordedVocabularyButton text={term} japanese={japanese} />
       </article>
 }
 
@@ -412,7 +414,7 @@ export default function VocabularyTopicLesson({ topic, japanese }) {
                     <h3 id={'vlt-group-' + topic.sourceLesson + '-' + group.index}>
                       {japanese && groupJapanese ? groupJapanese : group.title}
                     </h3>
-                    <KokoroSpeakButton text={group.title} japanese={japanese} className="vlt-group-audio" />
+                    <RecordedVocabularyButton text={group.title} japanese={japanese} className="vlt-group-audio" />
                   </div>
                   {japanese && groupJapanese
                     ? <p lang="en">{group.title}</p>
@@ -436,8 +438,7 @@ export default function VocabularyTopicLesson({ topic, japanese }) {
                       const key = group.index + '-' + index
                       return <VocabCard key={key} entry={entry} lesson={topic.sourceLesson}
                         practice={mode === 'practice'} revealed={revealed.has(key)}
-                        onReveal={() => toggleReveal(key)} japanese={japanese}
-                         upcoming={cards.slice(index + 1, index + 3).map(item => item[0])} />
+                        onReveal={() => toggleReveal(key)} japanese={japanese} />
                     })}
                   </div>)
                 : <p className="vlt-empty">{japanese
@@ -447,7 +448,7 @@ export default function VocabularyTopicLesson({ topic, japanese }) {
                 <summary>{japanese ? '以前に学んだ言葉' : 'Previously learned'} <span>({revisited.length})</span></summary>
                 <div className="vlt-review-list">
                   {revisited.map(({term,firstChapter},index) =>
-                    <a key={index} href={'#/lesson/98/study/'+String(firstChapter).padStart(2,'0')}>
+                    <a key={index} href={'#/lesson/146/study/'+String(firstChapter).padStart(2,'0')}>
                       <span lang="en">{term}</span>
                       <small>{japanese ? 'レッスン' : 'Lesson'} {String(firstChapter).padStart(2,'0')}</small>
                     </a>)}

@@ -343,8 +343,8 @@ export const overviewPlanUnits = [
       {
         type: 'callout',
         variant: 'method',
-        title: 'Editorial Scope and Research Provenance (Appendix A)',
-        body: 'This study manual consolidates 39 detailed source research syntheses covering 421 video archive entries and official Cambridge, IDP, and British Council guidelines. Examples throughout this manual are independently phrased to teach methods and will not appear verbatim on your examination.',
+        title: 'Editorial Scope and Official Alignment',
+        body: 'This study manual aligns with published guidelines from Cambridge English, IDP, and the British Council alongside structured task instruction across all four skills. Worked examples throughout this manual are authored independently to teach methods and will not appear on your examination.',
       },
       {
         type: 'selfCheck',

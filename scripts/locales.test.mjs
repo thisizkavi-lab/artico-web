@@ -15,10 +15,13 @@ const read = async (path) => JSON.parse(await readFile(new URL(path, import.meta
 const catalog = await read('../src/course/catalog.json')
 const japanese = /[\u3040-\u30ff\u3400-\u9fff]/
 
-test('Japanese is the default; explicit English survives reload and invalid storage falls back safely', () => {
+test('Japanese is the default and saved explanation languages survive reload', () => {
   assert.equal(readLanguage({ getItem: () => null }), 'ja')
   assert.equal(readLanguage({ getItem: (key) => key === LANGUAGE_KEY ? 'en' : null }), 'en')
-  assert.equal(readLanguage({ getItem: () => 'ko' }), 'ja')
+  for (const language of ['zh', 'ko', 'ne']) {
+    assert.equal(readLanguage({ getItem: key => key === LANGUAGE_KEY ? language : null }), language)
+  }
+  assert.equal(readLanguage({ getItem: () => 'unsupported' }), 'ja')
   assert.equal(readLanguage({ getItem: () => { throw new Error('storage blocked') } }), 'ja')
   assert.equal(translate(ja, 'Phrase {current} of {total}', { current: 2, total: 8 }), '8個中2個目')
 })

@@ -1,10 +1,13 @@
-import { useLanguage } from './Language'
+import { useFoundationLanguage } from './useFoundationLanguage'
+import { isArticoIOS } from './iosCourseHost'
 
 // Freely reusable CC0 PNG artwork by Pablo Stanley, Open Doodles.
 // Source and license: https://www.opendoodles.com/about
 // Assets are referenced from the creator's public PNG download URLs.
 // Do not mix these editorial pictures with Artico's interface icon system.
-const base = 'https://opendoodles.s3-us-west-1.amazonaws.com/'
+const base = isArticoIOS
+  ? import.meta.env.BASE_URL + 'assets/orientation/'
+  : 'https://opendoodles.s3-us-west-1.amazonaws.com/'
 export const orientationFigures = {
   'orientation-language': {
     image: 'reading.png', side: 'right', afterJa: 0, afterEn: 0,
@@ -29,12 +32,12 @@ export const orientationFigures = {
 }
 
 export default function OrientationFigure({ config }) {
-  const { language } = useLanguage()
+  const { language, t } = useFoundationLanguage()
   return (
     <figure className={`rf-open-figure rf-open-figure--${config.side}`}>
       <img
         src={base + config.image}
-        alt={language === 'ja' ? config.altJa : config.altEn}
+        alt={language === 'ja' ? config.altJa : t(config.altEn)}
         width="300"
         height="300"
         loading="lazy"

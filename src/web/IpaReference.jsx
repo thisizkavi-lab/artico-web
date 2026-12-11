@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { useLanguage } from './Language'
+import { foundationCopy, useFoundationLanguage } from './useFoundationLanguage'
 import { Glyph } from './LessonExperience'
 import { ipaGroups, allIpaSounds } from './ipaSounds'
 import ipaExamples from './ipaExamples.json'
@@ -72,7 +72,7 @@ function useIpaPlayback() {
   useEffect(() => () => {
     if (audioRef.current) audioRef.current.pause()
   }, [])
-  const play = (sound, l, word = null) => {
+  const play = (sound, word = null) => {
     stop()
     setMessage('')
     // IPA icon: isolated sound. Example word: the independent Artico word WAV.
@@ -81,7 +81,7 @@ function useIpaPlayback() {
       ? `${import.meta.env.BASE_URL}audio/ipa-one-voice/${filename}`
       : ipaIsolatedAudio[sound.ipa]
     if (!src) {
-      setMessage(l.unavailable)
+      setMessage('unavailable')
       return
     }
     const audio = new Audio(src)
@@ -89,10 +89,10 @@ function useIpaPlayback() {
     const failed = () => {
       if (audioRef.current !== audio) return
       audioRef.current = null
-      setMessage(l.unavailable)
+      setMessage('unavailable')
     }
     audio.onplaying = () => {
-      if (audioRef.current === audio) setMessage(l.playingRecording)
+      if (audioRef.current === audio) setMessage('playingRecording')
     }
     audio.onended = () => {
       if (audioRef.current !== audio) return
@@ -107,7 +107,7 @@ function useIpaPlayback() {
 
 function SoundButton({ sound, l, play, className = '' }) {
   return <button type="button" className={`ipa-play ${className}`}
-    onClick={event => { event.stopPropagation(); play(sound, l) }}
+    onClick={event => { event.stopPropagation(); play(sound) }}
     title={`${l.listen}: ${displaySymbol(sound.ipa)}`}
     aria-label={`${l.listen} /${displaySymbol(sound.ipa)}/, ${(ipaExamples[sound.ipa] || [sound.word])[0].replace(/[\[\]]/g, '')}`}>
     <Glyph name="speaker" size={20}/>
@@ -118,7 +118,7 @@ function HighlightedExample({ example, sound, l, play }) {
   const word = example.replace(/[\[\]]/g, '')
   const segments = example.split(/(\[[^\]]+\])/g).filter(Boolean)
   return <button type="button" className="ipa-example" lang="en"
-    onClick={event => { event.stopPropagation(); play(sound, l, word) }}
+    onClick={event => { event.stopPropagation(); play(sound, word) }}
     title={`${l.listen}: ${word}`}
     aria-label={`${l.soundIn} ${word} (/${displaySymbol(sound.ipa)}/)`}>
     {segments.map((segment, index) => segment.startsWith('[')
@@ -140,16 +140,16 @@ function SoundExamples({ sound, l, play }) {
   </div>
 }
 
-function SoundTable({ group, l, play }) {
+function SoundTable({ group, title, l, play }) {
   return (
     <section className="ipa-table-section" id={`ipa-${group.id}`}>
-      <h3 className="ipa-table-heading">{group.title}</h3>
+      <h3 className="ipa-table-heading">{title}</h3>
       <div className="ipa-table-scroll">
         <table className="ipa-table">
           <thead><tr><th scope="col">{l.symbol}</th><th scope="col">{l.word}</th></tr></thead>
           <tbody>
             {group.sounds.map(item => (
-              <tr className="ipa-sound-row" key={item.ipa} onClick={() => play(item, l)}>
+              <tr className="ipa-sound-row" key={item.ipa} onClick={() => play(item)}>
                 <th scope="row" className="ipa-symbol-cell">
                   <SoundButton sound={item} l={l} play={play}/>
                   <span lang="en">{displaySymbol(item.ipa)}</span>
@@ -165,18 +165,19 @@ function SoundTable({ group, l, play }) {
 }
 
 export default function IpaReference({ mode = 'study' }) {
-  const { language } = useLanguage()
-  const l = copy[language] ?? copy.en
+  const { language, t } = useFoundationLanguage()
+  const l = foundationCopy(copy, language, t)
   const [selected, setSelected] = useState('i')
   const { play, message } = useIpaPlayback()
   const sound = displayGroups.flatMap(group => group.sounds).find(item => item.ipa === selected) || vowels.sounds[0]
+  const groupTitle = (group) => language === 'ja' ? group.ja : t(group.title)
 
   if (mode === 'practice') return (
     <section className="rf-practice ipa-reference ipa-practice">
-      <p className="ip-kicker">{language === 'ja' ? 'レベルゼロ · 発音' : 'LEVEL ZERO · PRONUNCIATION'}</p>
+      <p className="ip-kicker">{language === 'ja' ? 'レベルゼロ · 発音' : t('LEVEL ZERO · PRONUNCIATION')}</p>
       <h2>{l.practiceTitle}</h2>
       <p className="ip-context">{l.practiceIntro}</p>
-      <div className="ipa-focus ipa-focus--playable" onClick={() => play(sound, l)}>
+      <div className="ipa-focus ipa-focus--playable" onClick={() => play(sound)}>
         <div className="ipa-focus-top">
           <span className="ipa-focus-symbol" lang="en">{displaySymbol(sound.ipa)}</span>
           <div>
@@ -184,20 +185,20 @@ export default function IpaReference({ mode = 'study' }) {
             <SoundExamples sound={sound} l={l} play={play}/>
           </div>
         </div>
-        <p>{language === 'ja' ? sound.ja : sound.clue}</p>
+        <p>{language === 'ja' ? sound.ja : t(sound.clue)}</p>
         <SoundButton sound={sound} l={l} play={play} className="ipa-main-play"/>
         <p className="ipa-instruction">{l.practiceStep}</p>
       </div>
-      <p className="ipa-status" role="status" aria-live="polite">{message}</p>
+      <p className="ipa-status" role="status" aria-live="polite">{l[message]}</p>
       <div className="ipa-pick">
         <h3>{l.choose}</h3>
         {displayGroups.map(group => (
           <section key={group.id}>
-            <h4>{language === 'ja' ? group.ja : group.title}</h4>
+            <h4>{groupTitle(group)}</h4>
             <div className="ipa-symbol-selector">
               {group.sounds.map(item => <button type="button" key={item.ipa}
                 aria-pressed={sound.ipa === item.ipa}
-                onClick={() => { setSelected(item.ipa); play(item, l) }}>
+                onClick={() => { setSelected(item.ipa); play(item) }}>
                 {displaySymbol(item.ipa)}
               </button>)}
             </div>
@@ -210,16 +211,16 @@ export default function IpaReference({ mode = 'study' }) {
   return (
     <div className="ipa-reference ipa-study">
       <div className="ipa-chart-grid">
-        <SoundTable group={consonants} l={l} play={play}/>
+        <SoundTable group={consonants} title={groupTitle(consonants)} l={l} play={play}/>
         <div className="ipa-chart-right">
-          <SoundTable group={vowels} l={l} play={play}/>
-          <SoundTable group={lessCommon} l={l} play={play}/>
+          <SoundTable group={vowels} title={groupTitle(vowels)} l={l} play={play}/>
+          <SoundTable group={lessCommon} title={groupTitle(lessCommon)} l={l} play={play}/>
         </div>
       </div>
       <p className="ipa-study-hint">{l.studyNote}</p>
       <p className="ipa-study-hint">{l.sourceNote}</p>
       <p className="ipa-study-hint ipa-study-caveat">{l.specialNote}</p>
-      <p className="ipa-status" role="status" aria-live="polite">{message}</p>
+      <p className="ipa-status" role="status" aria-live="polite">{l[message]}</p>
     </div>
   )
 }

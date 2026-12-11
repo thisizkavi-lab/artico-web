@@ -244,7 +244,7 @@ export const writingFoundationsUnits = [
     blocks: [
       {
         type: 'lead',
-        summary: 'A disciplined three-stage production process—Plan, Draft, and Review—protects your pacing across the shared 60-minute Writing hour. Reviewing from macro-meaning down to micro-grammar catches critical errors before submission.',
+        summary: 'A disciplined three-stage production process (Plan, Draft, and Review) protects your pacing across the shared 60-minute Writing hour. Reviewing from macro-meaning down to micro-grammar catches critical errors before submission.',
         whyItMatters: 'Candidates who begin writing without a plan frequently run out of time or produce rambling, unstructured text. Rushing through the hour without a final review leaves avoidable spelling and agreement errors.',
         whatYouWillDo: 'Master the 3-stage writing process, budget the 60-minute shared clock, understand word count thresholds, and execute the 5-step review funnel.',
       },

@@ -8,6 +8,9 @@
   --brand: #285bcc;
   --surface-strong: #eaf0fc;
 }
+.aw-app.is-artico-ios > .aw-sidebar { display: none; }
+.is-artico-ios .rl-vertical-lesson.is-locked { cursor: default; }
+.is-artico-ios .rl-vertical-lock { color: var(--muted); justify-self: end; }
 .is-english-pilot .aw-sidebar {
   width: 204px;
   flex-basis: 204px;

@@ -247,19 +247,18 @@ test('new guests start at Orientation and returning guests keep their actual stu
   assert.equal(parseRoute(`#${learningStages[0].start}`).id, 'orientation')
 })
 
-test('all 103 lessons have a reversible path from Orientation through Chapter 97 in both modes', () => {
-  const chapters = JSON.parse(readFileSync(new URL('../course/catalog.json', import.meta.url)))
+test('all 151 lessons have a reversible path from Orientation through Lesson 145 in both modes', () => {
   const routes = [
     ...learningStages.flatMap((stage) => stage.lessonIds).map((id) => `/foundation/${id}/study`),
-    ...['34', ...chapters.map(chapter => publicChapterId(chapter.id))].sort().map(id => `/lesson/${id}/study`),
+    ...Array.from({ length: 145 }, (_, i) => `/lesson/${i + 1 < 10 ? String(i + 1).padStart(2, '0') : String(i + 1)}/study`),
   ]
-  assert.equal(routes.length, 103)
+  assert.equal(routes.length, 151)
   assert.equal(new Set(routes).size, routes.length)
   routes.forEach((path, index) => {
     const route = parseRoute(`#${path}`)
     const navigation = getLessonNavigation(route)
     assert.equal(navigation.previous, routes[index - 1] ?? '/home', path)
-    assert.equal(navigation.next, routes[index + 1] ?? '/lesson/98/study', path)
+    assert.equal(navigation.next, routes[index + 1] ?? '/lesson/146/study', path)
     const practice = parseRoute(`#${navigation.practice}`)
     assert.equal(practice.id, route.id)
     assert.equal(practice.page, route.page)
@@ -272,8 +271,8 @@ test('all 103 lessons have a reversible path from Orientation through Chapter 97
   for (const view of ['reader', 'words', 'phrases']) {
     assert.equal(getLessonNavigation(parseRoute(`#/lesson/02/${view}/friend`)).next, '/lesson/03/study')
   }
-  assert.equal(getLessonNavigation({ page: 'lesson', id: '98' }), null)
-  assert.equal(getLessonNavigation({ page: 'lesson', id: '2' }), null)
+  assert.equal(getLessonNavigation({ page: 'lesson', id: '146' }), null)
+  assert.equal(getLessonNavigation({ page: 'lesson', id: '0' }), null)
   assert.equal(getLessonNavigation({ page: 'foundation', id: 'unknown' }), null)
   assert.equal(getLessonNavigation({ page: 'home' }), null)
 })
@@ -319,7 +318,7 @@ test('unavailable and corrupt storage cannot prevent starting as a guest', () =>
   assert.deepEqual(restored.saved, ['first-1'])
   assert.equal(restored.speed, 1)
 })
-test('old course URLs, Foundation links, and all 97 chapter URLs resolve', () => {
+test('old course URLs, Foundation links, and all 145 Social Fluency lesson URLs resolve', () => {
   assert.equal(parseRoute('#course').page, 'courses')
   assert.equal(parseRoute('#/courses?foundation').page, 'courses')
   assert.equal(parseRoute('#/lesson/02/reader').view, 'study')
@@ -332,16 +331,19 @@ test('old course URLs, Foundation links, and all 97 chapter URLs resolve', () =>
   assert.equal(parseRoute('#/foundation/lr/chunks').view, 'practice')
   assert.deepEqual(parseRoute('#/foundation/hear/study'), parseRoute('#/foundation/letters/study'))
   assert.deepEqual(parseRoute('#/foundation/hear/practice'), parseRoute('#/foundation/letters/practice'))
-  assert.equal(parseRoute('#/lesson/98/study').page, 'vocabulary')
+  assert.equal(parseRoute('#/lesson/146/study').page, 'vocabulary')
+  assert.equal(parseRoute('#/lesson/98/study').page, 'lesson')
   assert.equal(parseRoute('#/lesson/02/practice?line=ch02-line3').line, 'ch02-line3')
-  assert.equal(parseRoute('#/lesson/02/practice?line=ch03-line3').line, undefined)
+  assert.equal(parseRoute('#/lesson/45/study?line=l45-vc-1').line, 'l45-vc-1')
   assert.equal(
     visit(emptyLearning, '/lesson/02/practice?line=ch02-v1').lastPractice,
     '/lesson/02/practice?line=ch02-v1',
   )
   assert.equal(parseRoute('#/%invalid').page, 'home')
-  for (let number = 1; number <= 97; number++)
-    assert.equal(parseRoute(`#/lesson/${String(number).padStart(2, '0')}/study`).page, 'lesson')
+  for (let number = 1; number <= 145; number++) {
+    const id = number < 10 ? String(number).padStart(2, '0') : String(number)
+    assert.equal(parseRoute(`#/lesson/${id}/study`).page, 'lesson')
+  }
 })
 test('saving and unsaving phrases is reversible and never duplicates a saved item', () => {
   assert.deepEqual(toggleSaved(['first-0'], 'first-1'), ['first-0', 'first-1'])
@@ -424,39 +426,41 @@ test('Home has four functional starting points, including Application', () => {
   assert.doesNotMatch(home, /Unlock|lock-icon|disabled button/i)
 })
 
-test('Learn keeps Foundations and Social Fluency and expands eight Application tracks', () => {
+test('Learn keeps Foundations and 145-lesson Social Fluency and links to the Application directory', () => {
   const library = readFileSync(new URL('./Library.jsx', import.meta.url), 'utf8')
   const style = readFileSync(new URL('./library-readable.css', import.meta.url), 'utf8')
-  const catalog = JSON.parse(readFileSync(new URL('../course/catalog.json', import.meta.url), 'utf8'))
-  assert.equal(catalog.length, 96)
+  const v5Catalog = JSON.parse(readFileSync(new URL('./social-fluency/catalog.json', import.meta.url), 'utf8'))
+  assert.equal(v5Catalog.totalLessons, 145)
+  assert.equal(v5Catalog.units.length, 5)
   assert.match(library, /learningStages\.filter\(stage => stage\.id !== 'orientation'\)/)
   assert.match(library, /learnStages\.map\(\(stage, index\) =>/)
-  assert.match(library, /applicationTracks\.map\(\(track,i\) =>/)
-  assert.match(library, /href=\{'#\/application\/' \+ track\.id\}/)
-  assert.match(library, /aria-controls="rl-stage-panel-application"/)
+  assert.match(library, /href="#\/courses\?application"/)
   assert.match(library, /href=\{'#\/foundation\/' \+ id \+ '\/study'\}/)
-  assert.match(library, /href=\{'#\/lesson\/' \+ chapter\.id \+ '\/study'\}/)
+  assert.match(library, /href=\{'#\/lesson\/' \+ lesson\.id \+ '\/study'\}/)
   assert.match(library, /className="rl-vertical-group-tree"/)
+  assert.match(library, /className="rl-vertical-subgroup-tree"/)
   assert.match(library, /hidden=\{!open\}/)
-  assert.match(library, /hidden=\{!groupOpen\}/)
-  assert.match(library, /chapter\.goalJa/)
+  assert.match(library, /hidden=\{!unitOpen\}/)
+  assert.match(library, /hidden=\{!subOpen\}/)
   assert.match(style, /\.rl-vertical-lesson::before/)
   assert.doesNotMatch(library, /Apex Communicator|Unlock|Coming later/)
 })
 
 test('Application tracks use valid routes; Jobs has its own full course', () => {
-  const ids = ['other-half','tests','smalltalk','interviews','presentations','academic','writing','reading','ideas']
+  const ids = ['tests','interviews','presentations','academic','writing','reading','ideas']
   assert.deepEqual(applicationTracks.map(track=>track.id), ids)
   assert.deepEqual(parseRoute('#/application'), { path:'/courses?application', page:'courses' })
   assert.deepEqual(parseRoute('#/application/'), parseRoute('#/courses?application'))
+  assert.equal(parseRoute('#/other-half/04').chapter, '04')
+  assert.equal(parseRoute('#/other-half/04').page, 'other-half')
   assert.equal(parseRoute('#/application/other-half/04').chapter, '04')
-  assert.equal(parseRoute('#/application/other-half/10').id, 'other-half')
-  assert.equal(parseRoute('#/application/other-half/14').path, '/courses?application')
+  assert.equal(parseRoute('#/application/other-half/10').page, 'other-half')
+  assert.equal(parseRoute('#/application/other-half/14').path, '/courses?social')
   assert.equal(parseRoute('#/application/unknown').path, '/courses?application')
   for(const track of applicationTracks) {
     assert.equal(parseRoute('#/application/'+track.id).id, track.id)
     assert.ok(track.icon && track.en && track.ja && track.enSummary && track.jaSummary)
-    assert.equal(track.tasks.length, ['other-half','smalltalk','interviews','presentations','academic','reading','ideas'].includes(track.id) ? 0 : 2)
+    assert.equal(track.tasks.length, ['interviews','presentations','academic','writing','reading','ideas'].includes(track.id) ? 0 : 2)
     track.tasks.forEach((task,i) => {
       assert.ok(['speaking','reading','writing'].includes(task.kind))
       for(const key of ['en','ja','promptEn','promptJa','example']) assert.ok(task[key])
@@ -467,7 +471,7 @@ test('Application tracks use valid routes; Jobs has its own full course', () => 
       assert.equal(saved.responses[responseKey], 'Original practice notes')
     })
   }
-  assert.equal(applicationTracks.reduce((count,track)=>count+track.tasks.length,0),4)
+  assert.equal(applicationTracks.reduce((count,track)=>count+track.tasks.length,0),2)
   assert.equal(applicationTracks.find(track=>track.id==='presentations').tasks.length,0)
   const app=readFileSync(new URL('./Application.jsx', import.meta.url),'utf8')
   assert.match(app, /route\.id === 'presentations'.*PresentationCourse/)
@@ -486,28 +490,20 @@ test('Application exercises use learner notes, not fake scores or unlocks',()=>{
   assert.doesNotMatch(ui, /locked|unlock|CEFR score|AI score/i)
 })
 
-test('Small Talk is a complete dedicated course, with valid deep links and saved reflection', () => {
-  const talk=applicationTracks.find(track=>track.id==='smalltalk')
-  assert.equal(talk.en,'Small Talk')
-  assert.equal(talk.tasks.length,0)
-  assert.equal(parseRoute('#/application/smalltalk').id,'smalltalk')
-  const data=readFileSync(new URL('./smallTalkContent.js', import.meta.url),'utf8')
-  const ui=readFileSync(new URL('./SmallTalkCourse.jsx', import.meta.url),'utf8')
-  assert.match(data, /export const smallTalkLessons/)
-  assert.match(data, /export const smallTalkScenarios/)
-  assert.match(ui, /ScenarioLab/)
-  assert.match(ui, /aria-current=\{mode===/)
-  assert.doesNotMatch(ui, /likeability score|contact points|AI confidence score/i)
-  for (let n=1;n<=12;n++){
-    const id=String(n).padStart(2,'0')
-    for(const mode of ['study','practice']){
-      const path='/application/smalltalk/'+id+'/'+mode
-      assert.equal(parseRoute('#'+path).lesson,id)
-      assert.equal(parseRoute('#'+path).mode,mode)
-      assert.equal(visit(emptyLearning,path).last,path)
-    }
-  }
-  assert.equal(parseRoute('#/application/smalltalk/99/practice').path,'/courses?application')
+test('The Other Half of English integrates Conversation Principles right after Vocabulary in Social Fluency', () => {
+  assert.equal(applicationTracks.some(track=>track.id==='smalltalk'), false)
+  assert.equal(applicationTracks.some(track=>track.id==='other-half'), false)
+  assert.deepEqual(parseRoute('#/other-half'), { path:'/other-half', page:'other-half' })
+  assert.deepEqual(parseRoute('#/principles'), { path:'/other-half?view=habits', page:'other-half', section:'habits' })
+  assert.deepEqual(parseRoute('#/application/smalltalk'), { path:'/other-half?view=habits', page:'other-half', section:'habits' })
+  assert.deepEqual(parseRoute('#/application/smalltalk/04/study'), { path:'/other-half?view=habits', page:'other-half', section:'habits' })
+  const ui=readFileSync(new URL('./ConversationPrinciples.jsx', import.meta.url),'utf8')
+  const otherHalf=readFileSync(new URL('./OtherHalfCourse.jsx', import.meta.url),'utf8')
+  const learn=readFileSync(new URL('./Library.jsx', import.meta.url),'utf8')
+  assert.match(ui, /export const CONVERSATION_PRINCIPLES/)
+  assert.match(ui, /export function PrincipleIllustration/)
+  assert.match(otherHalf, /CONVERSATION_PRINCIPLES/)
+  assert.match(learn, /href="#\/other-half"/)
   const notes={'application-smalltalk-note-01':'An opener for class','application-smalltalk-reflection-01':'Fact: person said goodbye','application-smalltalk-done-01':'1'}
   assert.deepEqual(sanitizeLearning({...emptyLearning,responses:notes}).responses,notes)
   const legacy={ [applicationResponseKey('smalltalk',0)]:'Old notes' }
@@ -521,30 +517,32 @@ test('Academic and Ideas remain in Application; Humor is moved to Social Fluency
   assert.equal(applicationTracks.find(track=>track.id==='reading').tasks.length,0)
   assert.equal(parseRoute('#/application/reading/short/study?text=red-umbrella').id,'reading')
   assert.equal(parseRoute('#/application/ideas/home/study').id,'ideas')
-  assert.match(ideas.enSummary,/express your own thinking/)
-  assert.equal(parseRoute('#/application/humor').path,'/lesson/34/study')
+  assert.match(ideas.enSummary,/explaining your thinking aloud/)
+  assert.equal(parseRoute('#/application/humor').path,'/lesson/133/study')
   assert.equal(sanitizeLearning({...emptyLearning,responses:{'application-humor-0':'My previous answer'}}).responses['application-humor-0'],'My previous answer')
 })
 
-test('learning tree is grayscale with blue selection while other views retain blue', () => {
+test('learning tree is grayscale with blue selection and Profile picks the top toggle support language', () => {
   const language = readFileSync(new URL('./Language.jsx', import.meta.url), 'utf8')
   const selectorStyle = readFileSync(new URL('./language.css', import.meta.url), 'utf8')
   const shell = readFileSync(new URL('./english-shell.css', import.meta.url), 'utf8')
   const path = readFileSync(new URL('./library-readable.css', import.meta.url), 'utf8')
   const home = readFileSync(new URL('./home.css', import.meta.url), 'utf8')
   const application = readFileSync(new URL('./application.css', import.meta.url), 'utf8')
-  const writing = readFileSync(new URL('./writing-studio.css', import.meta.url), 'utf8')
+  const writing = readFileSync(new URL('./writing/writing.css', import.meta.url), 'utf8')
   const vocab = readFileSync(new URL('./vocabulary.css', import.meta.url), 'utf8')
   assert.match(language, /className="aw-language-toggle"/)
-  assert.match(language, /role="group" aria-label=\{t\('Explanation language'\)\}/)
-  assert.match(language, /aria-pressed=\{language === item\.id\}/)
-  assert.match(language, /setLanguage\(item\.id\)/)
-  assert.match(language, /item\.id === 'en' \? 'EN' : item\.label/)
+  assert.match(language, /role="group"/)
+  assert.match(language, /aria-label=\{t\('Explanation language'\)\}/)
+  assert.match(language, /setLanguage\('en'\)/)
+  assert.match(language, /setLanguage\(supportOption\.id\)/)
+  assert.match(language, /setSupportLanguage\(item\.id\)/)
+  assert.match(language, /supportLanguages\.map/)
   assert.doesNotMatch(language, /<select/)
   assert.match(shell, /--brand: #285bcc/)
   assert.match(selectorStyle, /\.aw-language-option\[aria-pressed="true"\]/)
   assert.match(selectorStyle, /\.aw-language-thumb\s*\{[^}]*background:#315fca/s)
-  assert.match(selectorStyle, /\.aw-language-toggle\[data-language="ja"\] \.aw-language-thumb\s*\{\s*transform:translateX\(100%\)/)
+  assert.match(selectorStyle, /\.aw-language-toggle\[data-active-side="support"\] \.aw-language-thumb\s*\{\s*transform:translateX\(100%\)/)
   assert.match(selectorStyle, /\.aw-language-option\[aria-pressed="true"\]\s*\{\s*color:#fff/)
   assert.match(selectorStyle, /\.aw-language-option:focus-visible/)
   assert.match(path, /--rl-v-trunk:#9c9c9c/)
@@ -561,7 +559,7 @@ test('learning tree is grayscale with blue selection while other views retain bl
 
   assert.match(home, /\.ah-option:focus-visible \{ outline:3px solid #8bb0ef/)
   assert.match(application, /\.ap-exercise-tabs button\.is-selected/)
-  assert.match(writing, /\.ws-prompt-item\.is-selected/)
+  assert.match(writing, /\.wr2-prompt-item\.is-selected/)
   assert.match(vocab, /background: #285bcc/)
   for (const source of [path,home,application,writing,vocab]) {
     assert.doesNotMatch(source, /#(?:355d46|426d50|588157|83a78d|9cbc9f|aac8ad|dce5dc|edf4eb)\b/i)
@@ -664,22 +662,23 @@ test('Learning Path stage cards stay compact with connected nodes and mobile lay
   assert.match(css, /\.rl-vertical-stage-panel\[hidden\]/)
   assert.match(library, /aria-expanded=\{open\}/)
   assert.match(library, /hidden=\{!open\}/)
-  assert.match(library, /aria-expanded=\{expandedStage === 'application'\}/)
+  assert.match(library, /<a className="rl-vertical-stage-button rl-application-entry" href="#\/courses\?application"/)
   assert.match(css, /--rl-v-trunk:#9c9c9c/)
   assert.match(css, /--rl-v-branch:#c5c5c5/)
   assert.match(css, /#285bcc/)
 })
 
-test('Humor chapter numbering preserves existing source lessons and local progress', () => {
+test('Social Fluency 145-lesson numbering links cleanly into Chapter 146 Vocabulary and preserves local progress', () => {
   const expectedSource = ['33', null, '34', '35', '96']
   const publicIds = ['33','34','35','36','97']
   assert.deepEqual(publicIds.map(sourceChapterId), expectedSource)
   assert.deepEqual(['33','34','35','96'].map(publicChapterId),['33','35','36','97'])
   assert.equal(parseRoute('#/lesson/34/study').page,'lesson')
-  assert.equal(parseRoute('#/lesson/97/study').page,'lesson')
-  assert.equal(parseRoute('#/lesson/98/study').page,'vocabulary')
+  assert.equal(parseRoute('#/lesson/98/study').page,'lesson')
+  assert.equal(parseRoute('#/lesson/145/study').page,'lesson')
+  assert.equal(parseRoute('#/lesson/146/study').page,'vocabulary')
   assert.equal(getLessonNavigation({page:'lesson',id:'34'}).next,'/lesson/35/study')
-  assert.equal(getLessonNavigation({page:'lesson',id:'97'}).next,'/lesson/98/study')
+  assert.equal(getLessonNavigation({page:'lesson',id:'145'}).next,'/lesson/146/study')
   assert.equal(migrateLegacyLessonPath('/lesson/33/study'),'/lesson/33/study')
   assert.equal(migrateLegacyLessonPath('/lesson/34/study'),'/lesson/35/study')
   assert.equal(migrateLegacyLessonPath('/lesson/96/practice'),'/lesson/97/practice')
@@ -712,22 +711,13 @@ test('Humor chapter numbering preserves existing source lessons and local progre
   assert.equal(loadLearning(newStorage).last,'/lesson/34/study')
 })
 
-test('Humor is chapter 34 in Free Time, not an Application track',()=>{
-  const content=readFileSync(new URL('./content.js',import.meta.url),'utf8')
+test('Social Fluency routes through the lazy SocialFluencyLesson experience while keeping Humor out of Application',()=>{
   const application=readFileSync(new URL('./applicationTracks.js',import.meta.url),'utf8')
-  const humor=readFileSync(new URL('./HumorLesson.jsx',import.meta.url),'utf8')
   const web=readFileSync(new URL('./ArticoWeb.jsx',import.meta.url),'utf8')
   const icons=readFileSync(new URL('./CurriculumIcon.jsx',import.meta.url),'utf8')
-  assert.match(content,/\{ start: 26, end: 34, title: 'Free time & interests' \}/)
-  assert.match(content,/\{ start: 35, end: 45, title: 'Shopping & services' \}/)
-  assert.match(content,/\{ start: 89, end: 97, title: 'Communication & media' \}/)
-  assert.match(content,/title: 'Humor & Banter', ja: 'ユーモア・軽い冗談'/)
-  assert.match(web,/route.id === '34'/)
-  assert.match(web,/const HumorLesson = lazy/)
-  assert.match(humor,/getLessonNavigation\(route\)/)
-  assert.match(humor,/\/lesson\/34\/study/)
-  assert.match(humor,/\/lesson\/34\/practice/)
-  assert.match(humor,/application-humor-/)
+  assert.match(web,/const loadSocialFluency = \(\) => import\('\.\/social-fluency\/SocialFluencyLesson'\)/)
+  assert.match(web,/const SocialFluencyLesson = lazy\(loadSocialFluency\)/)
+  assert.match(web,/<SocialFluencyLesson/)
   assert.doesNotMatch(application,/id:'humor'/)
   for(const [start,icon] of [[35,'storefront'],[46,'briefcase'],[57,'house'],[66,'route'],[81,'firstAid'],[89,'newspaper']])
     assert.ok(icons.includes(start + ": '" + icon + "'"),start+' group icon')

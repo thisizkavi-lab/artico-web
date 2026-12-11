@@ -143,7 +143,7 @@ export const overviewLanguageUnits = [
         type: 'callout',
         variant: 'trap',
         title: 'Time and Word Form Traps: "Data" and "Datum"',
-        body: 'In contemporary English, "data" functions as either an uncountable mass noun ("the data is clear") or a plural noun ("the data are clear"). Be consistent throughout your response. The technical singular form is "datum." Never write the caption error "datam."',
+        body: 'In contemporary English, "data" functions as either an uncountable mass noun ("the data is clear") or a plural noun ("the data are clear"). Be consistent throughout your response. The technical singular form is "datum", not the misspelling "datam".',
       },
       {
         type: 'selfCheck',
@@ -193,7 +193,7 @@ export const overviewLanguageUnits = [
         type: 'callout',
         variant: 'method',
         title: 'Consolidated Academic Repertoire',
-        body: 'This reference consolidates the vocabulary lessons from the reference material. It includes word families such as the adjective "affluent" and the noun "affluence" under entry number 17. Learning related nouns and adjectives expands your grammatical flexibility.',
+        body: 'This reference brings together high-utility academic words with their required grammatical patterns. Studying related word families, such as the adjective "affluent" and the noun "affluence", expands your grammatical flexibility across tasks.',
       },
       {
         type: 'wordBank',
@@ -277,7 +277,7 @@ export const overviewLanguageUnits = [
         type: 'callout',
         variant: 'trap',
         title: 'Explain Claims with Exact Precision',
-        body: 'A precise adjective is useful only when you explain why it applies. Do not describe an activity as "therapeutic" or "addictive" without supporting your claim. Note also: use "act on impulse" or "act rashly", never the caption error "acted on a rash."',
+        body: 'A precise adjective is useful only when you explain why it applies. Do not describe an activity as "therapeutic" or "addictive" without supporting your claim. For impulsive behavior, use "act on impulse" or "act rashly" rather than the incorrect phrasing "acted on a rash".',
       },
       {
         type: 'wordBank',

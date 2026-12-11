@@ -36,7 +36,7 @@ export const learningStages = [
     support: '場面を学び、声にして、自分の言葉で試す。',
     topics: ['Everyday conversations', 'Study · shadowing · scenarios'],
     lessonIds: [],
-    count: '97 chapters',
+    count: '145 chapters',
     overview: '/courses?social',
     start: '/lesson/01/study',
     action: 'Explore conversations',
@@ -75,15 +75,16 @@ export function getLessonNavigation({ page, id }) {
       practice: `/foundation/${id}/practice`,
     }
   }
-  if (page !== 'lesson' || !/^(?:0[1-9]|[1-8]\d|9[0-7])$/.test(id)) return null
+  if (page !== 'lesson' || !/^\d{1,3}$/.test(String(id ?? ''))) return null
   const chapter = Number(id)
-  const chapterPath = (number) => `/lesson/${String(number).padStart(2, '0')}/study`
+  if (!Number.isInteger(chapter) || chapter < 1 || chapter > 145) return null
+  const chapterPath = (number) => `/lesson/${number < 10 ? String(number).padStart(2, '0') : String(number)}/study`
   const foundationIds = learningStages.flatMap((stage) => stage.lessonIds)
   return {
     previous: chapter === 1
       ? `/foundation/${foundationIds.at(-1)}/study`
       : chapterPath(chapter - 1),
-    next: chapter === 97 ? '/lesson/98/study' : chapterPath(chapter + 1),
-    practice: `/lesson/${id}/practice`,
+    next: chapter === 145 ? '/lesson/146/study' : chapterPath(chapter + 1),
+    practice: `/lesson/${chapter < 10 ? String(chapter).padStart(2, '0') : String(chapter)}/practice`,
   }
 }

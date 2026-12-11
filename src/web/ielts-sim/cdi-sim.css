@@ -1,0 +1,962 @@
+/* ==========================================================================
+   Computer-Delivered IELTS (CD-IELTS) Examination Simulator Stylesheet
+   Clinical sans-serif matching real Computer-Delivered IELTS:
+   - Slate exam topbar with live timer warnings (<10m, <5m)
+   - High-Contrast accessibility mode (with fixed button contrast) + 3 text sizes
+   - Persistent bottom 1-40 Question Navigator strip
+   - Split-pane Reading (with Highlight & Scratchpad Notes) and Writing
+   ========================================================================== */
+
+.cdi-shell,
+.cdi-briefing {
+  --cdi-font: 'Hanken Grotesk', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --cdi-ink: #182230;
+  --cdi-heading: #1b2d45;
+  --cdi-body: #334155;
+  --cdi-muted: #5b6777;
+  --cdi-line: #e2e8f0;
+  --cdi-hairline: #e8eef5;
+  --cdi-surface: #ffffff;
+  --cdi-subtle: #f8fafc;
+  --cdi-accent: #285bcc;
+  --cdi-tint: #eef4ff;
+  --cdi-tint-border: #c7d7fe;
+  font-family: var(--cdi-font);
+  color: var(--cdi-ink);
+}
+
+.cdi-shell {
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--cdi-surface);
+  margin: 8px 0 28px;
+}
+
+.cdi-shell *,
+.cdi-briefing * {
+  box-sizing: border-box;
+}
+
+.cdi-shell :is(button, input, select, textarea, a):focus-visible,
+.cdi-briefing :is(button, input, select, textarea, a):focus-visible {
+  outline: 2px solid var(--cdi-accent);
+  outline-offset: 2px;
+}
+
+/* Text Size Scales */
+.cdi-size-normal {
+  --cdi-body-size: 15px;
+  --cdi-passage-size: 15.5px;
+}
+
+.cdi-size-large {
+  --cdi-body-size: 17px;
+  --cdi-passage-size: 17.5px;
+}
+
+.cdi-size-xl {
+  --cdi-body-size: 19px;
+  --cdi-passage-size: 19.5px;
+}
+
+/* High-Contrast Accessibility Theme (authentic CD-IELTS Yellow-on-Black option) */
+.cdi-contrast-high {
+  background: #0b0d10;
+  color: #fff275;
+  border-color: #fff275;
+}
+
+.cdi-contrast-high :is(h1, h2, h3, h4, strong, label) {
+  color: #fff275;
+}
+
+.cdi-contrast-high .cdi-topbar {
+  background: #000000;
+  border-bottom: 2px solid #fff275;
+  color: #fff275;
+}
+
+.cdi-contrast-high .cdi-pane-left,
+.cdi-contrast-high .cdi-pane-right,
+.cdi-contrast-high .cdi-bottom-nav,
+.cdi-contrast-high .cdi-q-card,
+.cdi-contrast-high .cdi-briefing-card,
+.cdi-contrast-high .cdi-audio-lock-bar,
+.cdi-contrast-high .cdi-report-hero,
+.cdi-contrast-high .cdi-score-tile,
+.cdi-contrast-high .cdi-repair-box,
+.cdi-contrast-high .cdi-repair-list li,
+.cdi-contrast-high .cdi-review-part {
+  background: #111418;
+  color: #fff275;
+  border-color: #6b672f;
+}
+
+.cdi-contrast-high :is(input, select, textarea) {
+  background: #000000;
+  color: #fff275;
+  border-color: #fff275;
+}
+
+.cdi-contrast-high .ie-opt-card {
+  background: #14181d;
+  color: #fff275;
+  border-color: #6b672f;
+}
+
+.cdi-contrast-high .ie-opt-card.ie-opt-checked {
+  background: #2b2910;
+  border-color: #fff275;
+}
+
+.cdi-contrast-high .ie-button-secondary,
+.cdi-contrast-high .cdi-part-tab,
+.cdi-contrast-high .ie-hl-toggle {
+  background: #181c22;
+  color: #fff275 !important;
+  border-color: #fff275;
+}
+
+.cdi-contrast-high .ie-button-secondary:hover:not(:disabled),
+.cdi-contrast-high .cdi-part-tab:hover:not(:disabled) {
+  background: #282e38;
+}
+
+.cdi-contrast-high .cdi-part-tab.cdi-active,
+.cdi-contrast-high .ie-hl-toggle.ie-active {
+  background: #fff275;
+  color: #000000 !important;
+  border-color: #fff275;
+}
+
+.cdi-contrast-high .cdi-nav-chip {
+  background: #1a1e24;
+  color: #fff275;
+  border-color: #7c7732;
+}
+
+.cdi-contrast-high .cdi-nav-chip.cdi-answered {
+  background: #fff275;
+  color: #000000;
+  border-color: #fff275;
+}
+
+.cdi-contrast-high .cdi-para-hl,
+.cdi-contrast-high .cdi-review-para.cdi-review-ev {
+  background: #423c08;
+}
+
+.cdi-contrast-high .cdi-review-transcript {
+  background: #14181d;
+  border-color: #6b672f;
+  color: #fff275;
+}
+
+.cdi-contrast-high :is(.cdi-muted-copy, .cdi-prompt-meta, .cdi-rec-note, .cdi-tile-meta, .cdi-review-why, .cdi-repair-meta) {
+  color: #e6dc7a;
+}
+
+/* Top Authentic CD-IELTS Exam Chrome Bar */
+.cdi-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  background: #182230;
+  color: #f1f5f9;
+  border-bottom: 1px solid #2b3a4f;
+}
+
+.cdi-top-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.cdi-candidate-tag {
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  color: #cbd5e1;
+}
+
+.cdi-section-pill {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #285bcc;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cdi-timer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 14px;
+  border-radius: 8px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  font-size: 16.5px;
+  font-weight: 720;
+  font-variant-numeric: tabular-nums;
+  color: #ffffff;
+}
+
+.cdi-timer-badge.cdi-warn-10 {
+  background: #451a03;
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+
+.cdi-timer-badge.cdi-warn-5 {
+  background: #450a0a;
+  border-color: #f87171;
+  color: #fecaca;
+}
+
+.cdi-top-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.cdi-ctrl-btn {
+  min-height: 32px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid #475569;
+  background: #243247;
+  color: #e2e8f0;
+  font-size: 11.5px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.cdi-ctrl-btn:hover {
+  background: #334155;
+}
+
+.cdi-ctrl-btn.cdi-active {
+  background: #ffffff;
+  color: #182230;
+  border-color: #ffffff;
+}
+
+/* Sub-bar: Part/Passage Switcher + Tools */
+.cdi-subbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 18px;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--cdi-line);
+}
+
+.cdi-contrast-high .cdi-subbar {
+  background: #171b20;
+  border-color: #6b672f;
+}
+
+.cdi-part-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cdi-part-tab {
+  min-height: 34px;
+  padding: 5px 12px;
+  border-radius: 7px;
+  border: 1px solid #cbd5e1;
+  background: var(--cdi-surface);
+  color: var(--cdi-heading);
+  font-size: 12.5px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.cdi-part-tab.cdi-active {
+  background: var(--cdi-accent);
+  border-color: var(--cdi-accent);
+  color: #ffffff;
+}
+
+/* Listening Single-Play Exam Console */
+.cdi-audio-lock-bar {
+  padding: 14px 18px;
+  background: var(--cdi-tint);
+  border-bottom: 1px solid var(--cdi-tint-border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cdi-audio-status {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 13px;
+}
+
+.cdi-audio-live-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.cdi-audio-progress-track {
+  width: 220px;
+  height: 8px;
+  border-radius: 999px;
+  background: #cbd5e1;
+  overflow: hidden;
+}
+
+.cdi-audio-progress-fill {
+  height: 100%;
+  background: var(--cdi-accent);
+  transition: width 0.25s linear;
+}
+
+.cdi-audio-pct {
+  font-size: 12px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Active Split & Single-Column Workspaces */
+.cdi-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  min-height: 520px;
+  max-height: 72vh;
+}
+
+.cdi-single-col {
+  padding: 20px 24px;
+  max-height: 70vh;
+  overflow-y: auto;
+  font-size: var(--cdi-body-size, 15px);
+}
+
+.cdi-part-heading {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: 720;
+  color: var(--cdi-heading);
+}
+
+.cdi-pane-left {
+  padding: 22px 24px;
+  border-right: 1px solid var(--cdi-line);
+  overflow-y: auto;
+  background: var(--cdi-subtle);
+}
+
+.cdi-pane-right {
+  padding: 20px 24px;
+  overflow-y: auto;
+  background: var(--cdi-surface);
+  font-size: var(--cdi-body-size, 15px);
+}
+
+.cdi-passage-title {
+  margin: 0 0 14px;
+  font-family: var(--cdi-font);
+  font-size: 20px;
+  font-weight: 720;
+  line-height: 1.3;
+  color: var(--cdi-heading);
+}
+
+.cdi-passage-para {
+  margin: 0 0 15px;
+  font-family: var(--cdi-font);
+  font-size: var(--cdi-passage-size, 15.5px);
+  line-height: 1.78;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.cdi-passage-para.cdi-hl-enabled {
+  cursor: pointer;
+}
+
+.cdi-passage-para.cdi-para-hl {
+  background: #dbeafe;
+  box-shadow: inset 3px 0 0 var(--cdi-accent);
+}
+
+.cdi-passage-para.cdi-para-ev {
+  background: var(--cdi-tint);
+  box-shadow: inset 3px 0 0 var(--cdi-accent);
+}
+
+.cdi-para-badge {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #e2e8f0;
+  color: var(--cdi-heading);
+  font-family: var(--cdi-font);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.cdi-select {
+  min-height: 42px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: var(--cdi-surface);
+  color: var(--cdi-ink);
+  width: 100%;
+  max-width: 380px;
+}
+
+.cdi-q-card {
+  padding: 14px 16px;
+  border: 1px solid var(--cdi-line);
+  border-radius: 10px;
+  background: var(--cdi-subtle);
+  margin-bottom: 12px;
+}
+
+.cdi-q-card.cdi-q-current {
+  border-color: var(--cdi-accent);
+  background: var(--cdi-surface);
+  box-shadow: 0 0 0 1px var(--cdi-accent);
+}
+
+.cdi-q-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.cdi-q-num {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--cdi-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cdi-flag-btn {
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: transparent;
+  color: inherit;
+  font-size: 11px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.cdi-flag-btn.cdi-flagged {
+  background: var(--cdi-tint);
+  border-color: var(--cdi-accent);
+  color: var(--cdi-accent);
+}
+
+.cdi-q-text {
+  margin: 0 0 10px;
+  font-weight: 650;
+  line-height: 1.55;
+}
+
+.cdi-prompt-body {
+  font-size: var(--cdi-body-size, 15px);
+  line-height: 1.72;
+}
+
+.cdi-prompt-meta {
+  font-size: 12.5px;
+  color: var(--cdi-muted);
+}
+
+.cdi-editor-label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-size: 13.5px;
+}
+
+.cdi-writing-editor {
+  width: 100%;
+  min-height: 360px;
+  padding: 14px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: var(--cdi-font);
+  font-size: var(--cdi-body-size, 15px);
+  line-height: 1.72;
+  resize: vertical;
+}
+
+.cdi-notes-drawer {
+  padding: 12px 18px;
+  background: var(--cdi-subtle);
+  border-bottom: 1px solid var(--cdi-line);
+}
+
+.cdi-scratch-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.cdi-notes-drawer textarea {
+  width: 100%;
+  min-height: 76px;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 13.5px;
+}
+
+/* Speaking Stage Helpers */
+.cdi-speaking-banner {
+  margin: 0 0 16px;
+  padding: 11px 15px;
+  border-left: 3px solid var(--cdi-accent);
+  border-radius: 0 8px 8px 0;
+  background: var(--cdi-subtle);
+  font-size: 13px;
+  line-height: 1.58;
+}
+
+.cdi-speaking-list {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.75;
+}
+
+.cdi-part2-prompt {
+  font-size: 16px;
+  font-weight: 680;
+  margin: 0;
+}
+
+.cdi-part2-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.cdi-part2-status {
+  font-weight: 700;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.cdi-prep-label {
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.cdi-prep-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+.cdi-rec-box {
+  margin-top: 14px;
+  display: grid;
+  gap: 8px;
+}
+
+.cdi-rec-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.cdi-rec-note {
+  color: var(--cdi-muted);
+  font-size: 12.5px;
+}
+
+/* Persistent Bottom 1-40 Question Navigator Bar */
+.cdi-bottom-nav {
+  padding: 12px 18px;
+  background: #f1f5f9;
+  border-top: 1px solid var(--cdi-line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cdi-nav-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  flex: 1;
+}
+
+.cdi-nav-chip {
+  position: relative;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 5px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  background: var(--cdi-surface);
+  color: var(--cdi-heading);
+  font-size: 12px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.cdi-nav-chip.cdi-answered {
+  background: var(--cdi-accent);
+  border-color: var(--cdi-accent);
+  color: #ffffff;
+}
+
+.cdi-nav-chip.cdi-current {
+  box-shadow: 0 0 0 2px #182230;
+}
+
+.cdi-nav-chip.cdi-flagged::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #f59e0b;
+}
+
+/* Pre-Exam Briefing & Post-Exam Diagnostic Report */
+.cdi-briefing {
+  display: grid;
+  gap: 18px;
+}
+
+.cdi-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.cdi-briefing-card {
+  padding: 20px 22px;
+  border: 1px solid var(--cdi-line);
+  border-radius: 14px;
+  background: var(--cdi-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cdi-briefing-card > .ie-button {
+  margin-top: auto;
+}
+
+.cdi-briefing-card.cdi-selected {
+  border-color: var(--cdi-accent);
+  background: #f8faff;
+}
+
+.cdi-briefing-card h3 {
+  margin: 0;
+  font-family: var(--cdi-font);
+  font-size: 20px;
+  font-weight: 720;
+  color: var(--cdi-heading);
+}
+
+.cdi-sitting-title {
+  font-size: 19px;
+}
+
+.cdi-muted-copy {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.58;
+  color: var(--cdi-muted);
+}
+
+.cdi-briefing-list {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--cdi-body);
+}
+
+.cdi-caveat {
+  font-size: 12px;
+  color: var(--cdi-muted);
+}
+
+.cdi-mode-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+}
+
+.cdi-mode-btn {
+  padding: 13px 15px;
+  border-radius: 10px;
+  border: 1px solid var(--cdi-line);
+  background: var(--cdi-surface);
+  color: var(--cdi-heading);
+  text-align: left;
+  cursor: pointer;
+  display: grid;
+  gap: 4px;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.cdi-mode-btn:hover,
+.cdi-mode-btn.cdi-mode-active {
+  border-color: var(--cdi-accent);
+  background: var(--cdi-tint);
+}
+
+.cdi-mode-btn strong {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cdi-mode-btn span {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--cdi-muted);
+}
+
+/* Post-Exam Report */
+.cdi-report-hero {
+  padding: 22px 24px;
+  background: #f8fafc;
+  border-bottom: 1px solid var(--cdi-line);
+  display: grid;
+  gap: 14px;
+}
+
+.cdi-report-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 16px;
+}
+
+.cdi-report-title {
+  margin: 6px 0 2px;
+  font-family: var(--cdi-font);
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -0.022em;
+  color: var(--cdi-heading);
+}
+
+.cdi-score-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.cdi-score-tile {
+  padding: 15px 18px;
+  border: 1px solid var(--cdi-line);
+  border-radius: 12px;
+  background: var(--cdi-surface);
+  display: grid;
+  gap: 3px;
+}
+
+.cdi-score-tile strong {
+  display: block;
+  font-size: 25px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  color: var(--cdi-heading);
+}
+
+.cdi-band-range {
+  font-size: 13px;
+  font-weight: 680;
+  color: var(--cdi-accent);
+}
+
+.cdi-tile-meta {
+  font-size: 12.5px;
+  color: var(--cdi-muted);
+}
+
+.cdi-report-body {
+  padding: 20px 24px;
+}
+
+.cdi-report-tabs {
+  margin-bottom: 18px;
+}
+
+.cdi-repair-box {
+  margin: 8px 0 16px;
+  padding: 18px 20px;
+  border: 1px solid var(--cdi-tint-border);
+  border-radius: 12px;
+  background: var(--cdi-tint);
+}
+
+.cdi-repair-intro {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  color: var(--cdi-body);
+}
+
+.cdi-repair-list {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cdi-repair-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 9px;
+  background: var(--cdi-surface);
+  border: 1px solid var(--cdi-line);
+  font-size: 13.5px;
+}
+
+.cdi-repair-meta {
+  font-size: 12px;
+  color: var(--cdi-muted);
+}
+
+.cdi-review-stack {
+  display: grid;
+  gap: 14px;
+}
+
+.cdi-review-part {
+  border: 1px solid var(--cdi-line);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.cdi-review-summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cdi-review-audio {
+  margin: 12px 0;
+  width: 100%;
+}
+
+.cdi-review-transcript {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 14px;
+  padding: 12px 14px;
+  background: var(--cdi-subtle);
+  border: 1px solid var(--cdi-hairline);
+  border-radius: 8px;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.cdi-review-para {
+  margin: 0;
+  padding: 4px 6px;
+  border-radius: 4px;
+}
+
+.cdi-review-para.cdi-review-ev {
+  background: #dbeafe;
+}
+
+.cdi-review-ans {
+  margin: 6px 0;
+  font-size: 13.5px;
+}
+
+.cdi-review-why {
+  margin: 4px 0;
+  font-size: 13px;
+  color: var(--cdi-muted);
+}
+
+.cdi-writing-stack {
+  display: grid;
+  gap: 18px;
+}
+
+.cdi-writing-pre {
+  white-space: pre-wrap;
+  font-family: var(--cdi-font);
+  margin: 0;
+}
+
+.cdi-speaking-rec-wrap {
+  margin: 8px 0;
+}
+
+.cdi-speaking-rec-label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.cdi-speaking-rec-audio {
+  width: 100%;
+}
+
+.cdi-help-modal {
+  padding: 14px 18px;
+  background: var(--cdi-tint);
+  border-bottom: 1px solid var(--cdi-tint-border);
+  font-size: 13px;
+  line-height: 1.58;
+}
+
+@media (max-width: 860px) {
+  .cdi-split,
+  .cdi-form-grid {
+    grid-template-columns: 1fr;
+    max-height: none;
+  }
+  .cdi-pane-left {
+    border-right: 0;
+    border-bottom: 1px solid var(--cdi-line);
+    max-height: 45vh;
+  }
+  .cdi-pane-right {
+    max-height: none;
+  }
+}

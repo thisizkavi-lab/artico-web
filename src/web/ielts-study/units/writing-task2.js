@@ -57,8 +57,8 @@ export const writingTask2Units = [
         type: 'svgDiagram',
         diagramId: 'diag-task2-essay-structures',
         title: 'Four Standard Essay Structural Blueprints',
-        caption: 'Structural layout of the four primary essay formats: 1 Opinion (Single side), 2 Discussion (Both views + personal view), 3 Problem/Solution, and 4 Two-part direct questions.',
-        alt: 'Comparison diagram of four essay structural models showing paragraph functions from introduction to conclusion.',
+        caption: 'Structural layout of four primary essay formats: Opinion (Agree or Disagree), Discuss Both Views, Outweigh, and Problem and Solution.',
+        alt: 'Comparison diagram of four essay structural models (Opinion, Discuss Both Views, Outweigh, and Problem and Solution) showing paragraph functions from introduction to conclusion.',
       },
       {
         type: 'comparisonTable',
@@ -79,6 +79,10 @@ export const writingTask2Units = [
         variant: 'trap',
         title: 'Beware of Subconscious Keyword Anchoring',
         body: 'Do not seize on a single familiar keyword like "technology" and write a pre-memorized essay about smartphones. Always verify that your draft addresses the exact policy, demographic group, and condition specified in the prompt.',
+      },
+      {
+        type: 'interactiveLab',
+        labId: 'lab-w-t2-prompt',
       },
       {
         type: 'selfCheck',
@@ -522,6 +526,10 @@ export const writingTask2Units = [
         variant: 'trap',
         title: 'Avoid Circular Explanations',
         body: 'Circular reasoning repeats the premise using different words: "Public transport is effective because it works well." This adds zero analytical content. Always answer the question: "By what specific mechanism does this outcome occur?"',
+      },
+      {
+        type: 'interactiveLab',
+        labId: 'lab-w-t2-cohesion',
       },
       {
         type: 'selfCheck',

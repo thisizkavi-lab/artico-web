@@ -1,6 +1,8 @@
 import japaneseFoundation from '../course/locales/ja/foundations.json'
 import { RichText, SourceContent } from './ContentBlocks'
 import { useLanguage } from './Language'
+import { useFoundationLanguage } from './useFoundationLanguage'
+import studyMessages from '../course/locales/foundationStudy'
 import { Fragment, useEffect, useRef, useState } from 'react'
 import { foundationReading, twisterGuidance } from '../course/foundations-en'
 import { alphabet, tongueGroups, allTwisters } from '../data'
@@ -26,7 +28,7 @@ const scrollTo = (id) =>
     behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
   })
 export function FoundationShell({ route, title, subtitle, sections = [], children, practicePath }) {
-  const { t, language } = useLanguage()
+  const { t, language } = useFoundationLanguage()
   const navigation = getFoundationNavigation(route.id)
   const practice = route.view !== 'study'
   const contents = useRef(null)
@@ -34,8 +36,8 @@ export function FoundationShell({ route, title, subtitle, sections = [], childre
     <div className={`ip-page rf-page${['orientation', 'how-it-works'].includes(route.id) ? ' rf-orientation-lesson' : route.id === 'letters' ? ' rf-alphabet-lesson' : route.id === 'tongue-intro' ? ' rf-tongue-lesson' : ''}`} lang={language}>
       <header className="ip-lesson-heading">
         <p className="ip-kicker">
-          {t(navigation.stage.title)} <span>/</span> {language === 'ja' ? 'レッスン' : 'LESSON'}{' '}
-          {String(navigation.index + 1).padStart(2, '0')}
+          {t(navigation.stage.title)} <span>/</span>{' '}
+          {t('LESSON {id}', { id: String(navigation.index + 1).padStart(2, '0') })}
         </p>
         <div className="ip-heading-title"><CurriculumIcon name={foundationIcon(route.id)} size={30} /><h1>{title}</h1></div>
         <p>{subtitle}</p>
@@ -81,16 +83,14 @@ export function FoundationShell({ route, title, subtitle, sections = [], childre
 }
 
 function AlphabetBoard({ showcase = false }) {
-  const { t, language } = useLanguage()
+  const { t, language } = useFoundationLanguage()
   const [selected, setSelected] = useState('')
   const [message, setMessage] = useState('')
   useEffect(() => () => window.speechSynthesis?.cancel(), [])
   const speak = (letter) => {
     setSelected(letter)
     if (!('speechSynthesis' in window)) {
-      setMessage(
-        t("Your browser does not support letter playback. Use the alphabet video below."),
-      )
+      setMessage('Your browser does not support letter playback. Use the alphabet video below.')
       return
     }
     window.speechSynthesis.cancel()
@@ -98,19 +98,17 @@ function AlphabetBoard({ showcase = false }) {
     voice.lang = 'en-US'
     voice.onerror = (event) => {
       if (!['canceled', 'interrupted'].includes(event.error))
-        setMessage(
-          t("Letter playback is unavailable on this device. You can use the alphabet video instead."),
-        )
+        setMessage('Letter playback is unavailable on this device. You can use the alphabet video instead.')
     }
     window.speechSynthesis.speak(voice)
-    setMessage(`Letter ${letter}. Device voice.`)
+    setMessage('Letter {letter}. Device voice.')
   }
   return (
     <div className={`rf-alphabet${showcase ? " rf-alphabet--showcase" : ""}`}>
-      {[t("Uppercase"), t("Lowercase")].map((label, i) => (
-        <section key={label}>
+      {['Uppercase', 'Lowercase'].map((form, i) => (
+        <section key={form}>
           <h3>
-            {showcase ? (language === "ja" ? (i ? "小文字（small letters）" : "大文字（capital letters）") : (i ? "lowercase (small) letters" : "uppercase (capital) letters")) : <>{label} <span>{i ? t("small letters") : t("capital letters")}</span></>}
+            {showcase ? (language === "ja" ? (i ? "小文字（small letters）" : "大文字（capital letters）") : t(i ? "lowercase (small) letters" : "uppercase (capital) letters")) : <>{t(form)} <span>{i ? t("small letters") : t("capital letters")}</span></>}
           </h3>
           <div>
             {alphabet.map((letter) => {
@@ -119,7 +117,7 @@ function AlphabetBoard({ showcase = false }) {
                 <button
                   type="button"
                   key={value}
-                  aria-label={`Hear ${label.toLowerCase()} ${value}`}
+                  aria-label={language === 'ja' ? `${t(form)} ${value} を聞く` : t('Hear {form} {letter}', { form: t(form).toLowerCase(), letter: value })}
                   aria-pressed={selected === value}
                   onClick={() => speak(value)}
                 >
@@ -131,7 +129,7 @@ function AlphabetBoard({ showcase = false }) {
         </section>
       ))}
       <p className="ip-context" role="status">
-        {message || (showcase ? (language === "ja" ? "文字を押して名前を聞いてみよう。" : "Choose a letter to hear its name.") : t("Select a letter to hear its name. Uses your device’s speech voice."))}
+        {message ? t(message, { letter: selected }) : (showcase ? (language === "ja" ? "文字を押して名前を聞いてみよう。" : t("Choose a letter to hear its name.")) : t("Select a letter to hear its name. Uses your device’s speech voice."))}
       </p>
     </div>
   )
@@ -196,7 +194,7 @@ const highlightReadingKeywords = (value) =>
   )
 
 export function Reading({ model }) {
-  const { language } = useLanguage()
+  const { language } = useFoundationLanguage()
   const orientationFigure = (section, index) => {
     const config = orientationFigures[section.id]
     if (!config || index !== (language === 'ja' ? config.afterJa : config.afterEn)) return null
@@ -240,7 +238,7 @@ export function Reading({ model }) {
               {section.examples.map(([en, context]) => (
                 <article className="ip-phrase" key={en}>
                   <div className="ip-phrase-copy">
-                    <p className="ip-phrase-text">{en}</p>
+                    <p className="ip-phrase-text" lang="en">{en}</p>
                     <p className="ip-context">{context}</p>
                   </div>
                 </article>
@@ -272,7 +270,7 @@ export function Reading({ model }) {
 }
 
 function AlphabetLessonStudy({ model }) {
-  const { language } = useLanguage()
+  const { language, t } = useFoundationLanguage()
   const [welcome, , tryIt] = model.sections
   const japaneseSteps = tryIt.blocks?.find((block) => block.type === 'list')?.items
   const intro = tryIt.blocks?.find((block) => block.type !== 'list')
@@ -289,12 +287,12 @@ function AlphabetLessonStudy({ model }) {
           ))}
           {welcome.blocks?.map((block) => <SourceContent key={block.id} block={block} examples={false} />)}
         </section>
-        <section className="rf-alphabet-panel" id="letters-board" aria-label={language === 'ja' ? 'アルファベット26文字' : 'All 26 letters'}>
+        <section className="rf-alphabet-panel" id="letters-board" aria-label={language === 'ja' ? 'アルファベット26文字' : t('All 26 letters')}>
           <AlphabetBoard showcase />
         </section>
       </div>
       <section className="rf-alphabet-watch" id="letters-try">
-        <p className="ip-kicker">{language === 'ja' ? '見る・言う・書く' : 'WATCH · SAY · WRITE'}</p>
+        <p className="ip-kicker">{language === 'ja' ? '見る・言う・書く' : t('WATCH · SAY · WRITE')}</p>
         <h2>{tryIt.title}</h2>
         {tryIt.paragraphs?.slice(0, 1).map((paragraph, index) => <p className="ip-prose" key={index}>{highlightReadingKeywords(paragraph)}</p>)}
         {intro && <SourceContent block={intro} examples={false} />}
@@ -310,7 +308,7 @@ function AlphabetLessonStudy({ model }) {
             ? japaneseSteps.map((item, index) => <li key={index}><span className="rf-alphabet-step-number">0{index + 1}</span><span><RichText runs={item.runs} /></span></li>)
             : tryIt.items?.map((item, index) => {
               const [verb, rest] = item.split(' — ')
-              return <li key={index}><span className="rf-alphabet-step-number">0{index + 1}</span><span><strong>{verb}.</strong> {rest}</span></li>
+              return <li key={index}><span className="rf-alphabet-step-number">0{index + 1}</span><span><strong>{verb}{language === 'en' ? '.' : ''}</strong> {rest}</span></li>
             })}
         </ol>
         {tryIt.paragraphs?.slice(1).map((paragraph, index) => <p className="ip-context rf-alphabet-note" key={index}>{highlightReadingKeywords(paragraph)}</p>)}
@@ -364,10 +362,37 @@ function FoundationPractice({ id, learning, update, initialTwister }) {
   )
 }
 
+function foundationModel(id, language, t) {
+  if (id === 'tongue-intro') return {
+    title: language === 'ja' ? 'Tongue Twisters' : t('Tongue Twisters'),
+    subtitle: language === 'ja' ? 'ちょっと言いにくい言葉で、英語の音に慣れよう。' : t('A playful way to practice speaking clearly.'),
+    sections: [
+      { id: 'tt-intro', title: language === 'ja' ? '早口言葉って何？' : t('Why tongue twisters?') },
+      { id: 'tt-collection', title: language === 'ja' ? '24の早口言葉' : t('24 classics') },
+    ],
+  }
+  if (language === 'ja') return japaneseFoundation[id]
+  const source = foundationReading[id]
+  const messages = studyMessages[language]
+  if (!messages) return source
+  const text = (key) => messages[key] ?? t(key)
+  return {
+    ...source,
+    title: text(source.title),
+    subtitle: text(source.subtitle),
+    sections: source.sections.map(section => ({
+      ...section,
+      title: text(section.title),
+      paragraphs: section.paragraphs.map(text),
+      items: section.items?.map(text),
+      examples: section.examples?.map(([phrase, explanation]) => [phrase, text(explanation)]),
+    })),
+  }
+}
+
 export default function Foundation({ route, learning, update }) {
-  const { t, language } = useLanguage()
-  const sourceModel = language === 'ja' ? japaneseFoundation[route.id] : foundationReading[route.id]
-  const model = route.id === 'tongue-intro' ? { title: 'Tongue Twisters', subtitle: language === 'ja' ? 'ちょっと言いにくい言葉で、英語の音に慣れよう。' : 'A playful way to practice speaking clearly.', sections: [{ id: 'tt-intro', title: language === 'ja' ? '早口言葉って何？' : 'Why tongue twisters?' }, { id: 'tt-collection', title: language === 'ja' ? '24の早口言葉' : '24 classics' }] } : sourceModel
+  const { t, language } = useFoundationLanguage()
+  const model = foundationModel(route.id, language, t)
   return (
     <FoundationShell
       route={route}

@@ -678,7 +678,7 @@ export const topicPhrases16 = [
   },
   {
     "phrase": "Act rashly / act on impulse",
-    "check": "Act without sufficient consideration; do not use the caption-dependent form “acted on a rash”"
+    "check": "Act without sufficient consideration; avoid the incorrect form “acted on a rash”"
   }
 ]
 

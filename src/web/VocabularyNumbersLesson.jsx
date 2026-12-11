@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { numberGroups, numberLessonNotes } from './vocabularyLesson02'
 import VocabularyNumberVisual from './VocabularyNumberVisual'
-import KokoroSpeakButton from './KokoroSpeakButton'
+import RecordedVocabularyButton from './RecordedVocabularyButton'
 import './vocabulary-numbers-table.css'
 
 function NumberTable({ group, japanese, practice, revealed, onReveal }) {
@@ -38,7 +38,7 @@ function NumberTable({ group, japanese, practice, revealed, onReveal }) {
                         {visible ? item.term : (japanese ? '答えを見る' : 'Reveal English')}
                       </button>
                     : <strong className="vl02-en-value" lang="en">{item.term}</strong>}
-                  <KokoroSpeakButton text={item.term} japanese={japanese} className="vl02-table-audio" />
+                  <RecordedVocabularyButton text={item.term} japanese={japanese} className="vl02-table-audio" />
                   <span className="vl02-mobile-ja" lang="ja">{item.ja}</span>
                 </td>
                 <td className="vl02-ja-cell" lang="ja">{item.ja}</td>
@@ -183,7 +183,7 @@ export default function VocabularyNumbersLesson({ japanese }) {
                 <div>
                   <div className="vl02-group-title-row">
                     <h3 id={`vl02-group-${group.id}`}>{japanese ? group.ja : group.en}</h3>
-                    <KokoroSpeakButton text={group.en} japanese={japanese} className="vl02-group-audio" />
+                    <RecordedVocabularyButton text={group.en} japanese={japanese} className="vl02-group-audio" />
                   </div>
                   <p>{japanese ? group.intro.ja : group.intro.en}</p>
                 </div>

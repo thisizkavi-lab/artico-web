@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { useLanguage } from './Language'
+import { foundationCopy, useFoundationLanguage } from './useFoundationLanguage'
 import CurriculumIcon from './CurriculumIcon'
 import {
   ORIENTATION_RESPONSE_KEY, choices, roles, parseOrientationAnswers,
@@ -48,11 +48,12 @@ const iconName = {
   explorer:'compass', collaborator:'users',
 }
 
-function PersonaImage({ roleId, language, small = false }) {
+function PersonaImage({ roleId, small = false }) {
+  const { language, t } = useFoundationLanguage()
   const [error, setError] = useState(false)
   useEffect(() => setError(false), [roleId])
   const artwork = personaArtwork[roleId]
-  const alt = language === 'ja' ? roles[roleId].ja + 'のイラスト' : 'Illustration for ' + roles[roleId].en
+  const alt = language === 'ja' ? roles[roleId].ja + 'のイラスト' : t('Illustration for {name}', { name: t(roles[roleId].en) })
   if (error) return <CurriculumIcon name={iconName[roleId]} size={small ? 30 : 64} />
   // The small picker needs a single portrait with the same visual size
   // as the other options. The larger result may show a two-person scene.
@@ -92,9 +93,20 @@ function PersonaConfetti({ roleId }) {
   )
 }
 
+function reasonToLearn(result, answers, language, t) {
+  if (language === 'en') return result.tentativeWhyEn
+  if (language === 'ja') return result.tentativeWhyJa
+  const contexts = answers.context.map(id => t(choices.context.find(option => option.id === id).sceneEn))
+  const goal = choices.goal.find(option => option.id === answers.goal)
+  return t('To {goal} {contexts}.', {
+    goal: t(goal.wantEn),
+    contexts: new Intl.ListFormat(language, { type: 'disjunction' }).format(contexts),
+  })
+}
+
 export default function OrientationPractice({ learning, update }) {
-  const { language } = useLanguage()
-  const l = copy[language] ?? copy.en
+  const { language, t } = useFoundationLanguage()
+  const l = foundationCopy(copy, language, t)
   const answers = parseOrientationAnswers(learning.responses?.[ORIENTATION_RESPONSE_KEY])
   const [step, setStep] = useState(() => orientationComplete(answers) ? 4 : 0)
   const [celebration, setCelebration] = useState(null)
@@ -107,6 +119,7 @@ export default function OrientationPractice({ learning, update }) {
   }, [celebration])
   const result = orientationComplete(answers) ? buildOrientationResult(answers) : null
   const current = questions[step]
+  const question = current && (language === 'ja' ? current.ja : t(current.en))
   const isContext = current?.id === 'context'
   const selectedCount = answers.context.length
   const valid = canAdvanceOrientation(answers, step)
@@ -150,9 +163,9 @@ export default function OrientationPractice({ learning, update }) {
             {questions.map((q,i) => <span key={q.id} className={i <= step ? 'is-current' : ''}/>)}
           </div>
           <p className="rf-profile-count">{l.counter} {step+1} / 4</p>
-          <h2 ref={titleRef} tabIndex={-1} className="rf-profile-question">{language==='ja' ? current.ja : current.en}</h2>
-          <p className="rf-profile-instruction">{language==='ja' ? current.jaTip : current.enTip}</p>
-          <div className="rf-profile-options" role="group" aria-label={language==='ja' ? current.ja : current.en}>
+          <h2 ref={titleRef} tabIndex={-1} className="rf-profile-question">{question}</h2>
+          <p className="rf-profile-instruction">{language === 'ja' ? current.jaTip : t(current.enTip)}</p>
+          <div className="rf-profile-options" role="group" aria-label={question}>
             {choices[current.id].map((option) => {
               const checked = isContext ? answers.context.includes(option.id) : answers[current.id] === option.id
               const blocked = isContext && selectedCount === 2 && !checked
@@ -164,7 +177,7 @@ export default function OrientationPractice({ learning, update }) {
                 className={'rf-profile-option' + (checked ? ' is-selected' : '')}
                 onClick={() => choose(current.id,option.id)}
               >
-                <span>{language==='ja' ? option.ja : option.en}</span>
+                <span>{language === 'ja' ? option.ja : t(option.en)}</span>
                 <span className="rf-profile-radio" aria-hidden="true">{checked ? '✓' : ''}</span>
               </button>
             })}
@@ -186,14 +199,14 @@ export default function OrientationPractice({ learning, update }) {
           <h2 ref={titleRef} tabIndex={-1}>{l.resultTitle}</h2>
           <div className="rf-persona-hero">
             <div className="rf-persona-illustration">
-              <PersonaImage roleId={result.roleId} language={language}/>
+              <PersonaImage roleId={result.roleId} />
             </div>
             <div className="rf-persona-intro">
               <span className="rf-persona-hint">{l.start}</span>
               <h3 lang="en">{result.titleEn}</h3>
-              {language === 'ja' && <p className="rf-persona-name">{result.role.ja}</p>}
-              <p className="rf-persona-style">{language==='ja' ? '話し方：' + result.styleJa : 'Your style: ' + result.styleEn}</p>
-              <p className="rf-persona-situation">{language==='ja' ? result.role.situationJa : result.role.situationEn}</p>
+              {language !== 'en' && <p className="rf-persona-name">{language === 'ja' ? result.role.ja : t(result.titleEn)}</p>}
+              <p className="rf-persona-style">{language === 'ja' ? '話し方：' + result.styleJa : t('Your style: {style}', { style: t(result.styleEn) })}</p>
+              <p className="rf-persona-situation">{language === 'ja' ? result.role.situationJa : t(result.role.situationEn)}</p>
               <div className="rf-persona-phrase">
                 <small>{l.you}</small>
                 <strong lang="en">“{result.role.line}”</strong>
@@ -202,7 +215,7 @@ export default function OrientationPractice({ learning, update }) {
           </div>
           <div className="rf-persona-why">
             <span>{l.why}</span>
-            <p>{language==='ja' ? result.tentativeWhyJa : result.tentativeWhyEn}</p>
+            <p>{reasonToLearn(result, answers, language, t)}</p>
           </div>
           <button type="button" className="rf-persona-edit" onClick={() => setStep(0)}>{l.edit} →</button>
           <div className="rf-persona-collection">
@@ -220,10 +233,10 @@ export default function OrientationPractice({ learning, update }) {
                     celebrate(id)
                   }}
                 >
-                  <span className="rf-persona-mini"><PersonaImage roleId={id} language={language} small /></span>
+                  <span className="rf-persona-mini"><PersonaImage roleId={id} small /></span>
                   <span className="rf-persona-label">
                     <strong lang="en">{role.en}</strong>
-                    {language === 'ja' && <small lang="ja">{role.ja}</small>}
+                    {language !== 'en' && <small lang={language}>{language === 'ja' ? role.ja : t(role.en)}</small>}
                   </span>
                 </button>
               )}

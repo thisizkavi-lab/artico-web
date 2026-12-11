@@ -75,8 +75,12 @@ export const writingGtTask1Units = [
       {
         type: 'callout',
         variant: 'trap',
-        title: 'Watch Out for Compound Bullets',
+        title: 'Check for Compound Bullets',
         body: 'Carefully inspect bullet instructions with the word "and". For instance, "describe the problem and explain how it affected you" contains two separate jobs. If you only describe the problem, you leave half the bullet unfulfilled.',
+      },
+      {
+        type: 'interactiveLab',
+        labId: 'lab-w-gt-letter',
       },
       {
         type: 'selfCheck',
@@ -234,7 +238,7 @@ export const writingGtTask1Units = [
           { action: 'Check that plural demands ("give reasons") contain multiple details.', condition: 'Check 4: Plurals', why: 'Avoids capping marks on prompt technicalities.' },
           { action: 'Verify that register remains consistent from start to finish.', condition: 'Check 5: Tone', why: 'Prevents awkward shifts between colloquial and formal styles.' },
           { action: 'Ensure salutation matches the closing sign-off exactly.', condition: 'Check 6: Sign-off', why: 'Validates adherence to standard written English conventions.' },
-          { action: 'Confirm that the total response contains at least 150 words.', condition: 'Check 7: Length', why: 'Prevents automatic under-length word count penalties.' },
+          { action: 'Confirm that the total response contains at least 150 words.', condition: 'Check 7: Length', why: 'Falling short of 150 words organically limits Task Achievement, Lexical Resource, and Grammatical Range evidence. Only responses of 20 words or fewer receive an automatic Band 1 cap.' },
           { action: 'Check sentence boundaries and eliminate comma splices.', condition: 'Check 8: Punctuation', why: 'Ensures independent clauses are joined with appropriate conjunctions.' },
           { action: 'Verify verb tenses, subject-verb agreement, and articles.', condition: 'Check 9: Grammar', why: 'Eliminates slips and protects your Grammatical Range score.' },
           { action: 'Confirm that handwriting or typed paragraph breaks are distinct.', condition: 'Check 10: Layout', why: 'Presents a clean, readable visual structure to the examiner.' },

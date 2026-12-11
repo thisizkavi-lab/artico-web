@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eaf0f6"/>
+      <stop offset="100%" stop-color="#dfe6ee"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+    <rect x="0" y="0" width="800" height="345" fill="#f1f4f8"/>
+    <rect x="0" y="345" width="800" height="255" fill="#cfd6de"/>
+    <!-- Glass sliding doors in background -->
+    <rect x="380" y="40" width="320" height="295" fill="#d9eaf7" stroke="#8093a8" stroke-width="5"/>
+    <line x1="540" y1="40" x2="540" y2="335" stroke="#8093a8" stroke-width="5"/>
+    <rect x="526" y="175" width="6" height="44" rx="2" fill="#4f6075"/>
+    <!-- Large potted plant beside glass doors -->
+    <polygon points="718,335 768,335 760,278 726,278" fill="#a8643e"/>
+    <ellipse cx="743" cy="242" rx="34" ry="44" fill="#2d6e52"/>
+    <ellipse cx="722" cy="252" rx="22" ry="30" fill="#3b8766"/>
+    <ellipse cx="764" cy="250" rx="20" ry="28" fill="#255d45"/>
+    <!-- Wooden coat rack on left wall with two hanging dark coats -->
+    <line x1="88" y1="115" x2="88" y2="340" stroke="#6f4e37" stroke-width="7"/>
+    <line x1="60" y1="340" x2="116" y2="340" stroke="#6f4e37" stroke-width="6"/>
+    <path d="M88,136 C68,144 58,215 62,272 L90,272 Z" fill="#27364c"/>
+    <path d="M88,136 C108,146 118,210 114,264 L88,264 Z" fill="#3a4c66"/>
+    <!-- Three seated colleagues around conference table -->
+    <!-- Left colleague -->
+    <circle cx="235" cy="222" r="24" fill="#d9a684"/>
+    <path d="M210,218 C212,192 258,192 258,218 Z" fill="#242c37"/>
+    <path d="M192,340 C192,265 278,265 278,340 Z" fill="#1e3c66"/>
+    <!-- Center colleague -->
+    <circle cx="400" cy="212" r="24" fill="#e5b899"/>
+    <path d="M374,210 C376,184 426,184 426,214 Z" fill="#4d3423"/>
+    <path d="M352,338 C352,258 448,258 448,338 Z" fill="#1b6b63"/>
+    <!-- Right colleague -->
+    <circle cx="565" cy="222" r="24" fill="#c99370"/>
+    <path d="M540,216 C542,190 588,190 588,216 Z" fill="#1f252d"/>
+    <path d="M522,340 C522,265 608,265 608,340 Z" fill="#46576e"/>
+    <!-- Conference table with open architectural blueprints -->
+    <polygon points="150,342 650,342 715,520 85,520" fill="#c49a6c" stroke="#9e764d" stroke-width="4"/>
+    <polygon points="275,365 535,365 560,468 250,468" fill="#eef6ff" stroke="#1b3a6b" stroke-width="2.5"/>
+    <rect x="295" y="384" width="120" height="62" fill="none" stroke="#2c5ca0" stroke-width="2"/>
+    <line x1="295" y1="415" x2="415" y2="415" stroke="#2c5ca0" stroke-width="1.5"/>
+    <circle cx="478" cy="415" r="28" fill="none" stroke="#2c5ca0" stroke-width="2"/>
+  
+</svg>

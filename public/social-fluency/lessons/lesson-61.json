@@ -1,0 +1,2816 @@
+{
+  "lessonNumber": 61,
+  "slug": "buses-subways-and-transit-delays",
+  "title": "Buses, Subways & Transit Delays",
+  "localizedTitle": {
+    "en": "Buses, Subways & Transit Delays",
+    "ja": "バス・地下鉄の利用と遅延への対応",
+    "ne": "बस, सबवे र यातायात ढिलाइ हुँदाको कुराकानी",
+    "zh": "公交、地铁与延误应对",
+    "ko": "버스·지하철 이용과 지연 대처"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "E",
+  "subunitTitle": "Getting Around: Directions, Transit, Rideshares & Cars",
+  "localizedSubunitTitle": {
+    "en": "Getting Around: Directions, Transit, Rideshares & Cars",
+    "ja": "道案内・電車とバス・配車アプリ・車のトラブル",
+    "ne": "बाटो सोध्ने, बस-रेल, राइडसेयर र गाडी मर्मत",
+    "zh": "问路指路、公交地铁、网约车与日常用车",
+    "ko": "길 찾기 · 대중교통 · 우버 · 주유와 차량 관리"
+  },
+  "goal": {
+    "en": "Check train and bus directions fast, tap through fare gates, squeeze off crowded cars politely, and verify transit delays with nearby riders.",
+    "ja": "電車やバスの行き先を素早く確認し、タッチ決済での乗車、混雑した車内での降車、周囲の乗客との遅延確認がスムーズにできるようになる。",
+    "ne": "ट्रेन र बसको दिशा छिटो पक्का गर्न, कार्ड वा फोन ट्याप गरेर चढ्न, भीडभाडबाट विनम्रतापूर्वक ओर्लन र सँगैका यात्रुसँग ढिलाइबारे बुझ्न।",
+    "zh": "快速确认地铁和公交方向、刷卡进站、礼貌挤下拥挤车厢，并与周围乘客核实延误情况。",
+    "ko": "지하철·버스 방향을 빠르게 확인하고, 카드 태그 승차, 붐비는 객차에서 내리기, 주변 승객과 지연 상황 확인하기를 자연스럽게 해낼 수 있다."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Subway speakers crackle, rush-hour doors close fast, and one wrong platform sends you ten stops in the opposite direction. Practicing quick rider check-ins and clear exit calls keeps your commute calm even when lines stall.",
+        "ja": "地下鉄のスピーカーは音が割れやすく、ラッシュ時のドアはすぐに閉まり、ホームを一つ間違えると逆方向へ何駅も進んでしまいます。周囲の乗客へのちょっとした確認や、降りるときの声かけを身につけておけば、路線が止まっても落ち着いて動けます。",
+        "ne": "सबवेको स्पिकरको आवाज प्रष्ट सुनिँदैन, भीडको बेला ढोका छिटो बन्द हुन्छ, र गलत प्लेटफर्ममा चढियो भने उल्टो दिशामा दस स्टेशन पुगिन्छ। सँगैका यात्रुसँग छोटो सोधपुछ गर्ने र ओर्लने बेला स्पष्ट आवाज दिने बानी भए ट्रेन ढिलो हुँदा पनि आत्तिनु पर्दैन।",
+        "zh": "地铁广播常常听不清，高峰期车门关得很快，站错站台就可能往反方向坐出好几站。掌握和周围乘客快速确认、提前喊一声下车的地道说法，就算线路延误也能从容应对。",
+        "ko": "지하철 안내 방송은 지지직거리고 출퇴근길 문은 금방 닫히는 데다, 승강장을 한 번 잘못 타면 반대쪽으로 열 정거장이나 가 버리기 십상이에요. 주변 승객에게 짧게 확인하고 내릴 때 미리 말 건네는 표현만 익혀 두면 열차가 지연돼도 침착하게 움직일 수 있어요."
+      }
+    ],
+    "scene": "transit-train",
+    "sceneFraming": "spot",
+    "seed": 61
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Transit Fares, Stations & Routes",
+        "ja": "改札・運賃・方面＆運行ワード",
+        "ne": "यातायात भाडा, स्टेशन र रुटका शब्द",
+        "zh": "进站车费与乘车路线词汇",
+        "ko": "대중교통 요금 · 역 · 노선 단어"
+      },
+      "shortTitle": {
+        "en": "Transit Words",
+        "ja": "交通・駅ワード",
+        "ne": "यातायात शब्द",
+        "zh": "乘车核心词",
+        "ko": "대중교통 단어"
+      },
+      "lead": {
+        "en": "Scan fare-gate, pass, transfer, direction, and delay words before checking your platform or riding the bus.",
+        "ja": "ホームで方面を尋ねたりバスに乗ったりする前に、改札・ICカード・乗り換え・急行/各停・遅延の定番語をさっと確認しましょう。",
+        "ne": "प्लेटफर्ममा दिशा सोध्नु वा बस चढ्नुअघि टर्नस्टाइल, कार्ड, ट्रान्सफर, एक्सप्रेस र ढिलाइका शब्दहरू पहिले हेरौँ।",
+        "zh": "在站台问路或上公交前，先快速过一遍闸机、交通卡、换乘、快慢车和延误等核心词汇。",
+        "ko": "승강장에서 방향을 확인하거나 버스를 타기 전에 개찰구, 교통카드, 환승, 급행·완행, 지연 표현을 먼저 익혀 보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "transit-train",
+      "phraseSceneCaption": {
+        "en": "Key station, fare, direction, and delay words you hear on platforms and city buses.",
+        "ja": "駅やバス停でよく目や耳にする、改札・運賃・方面・遅延の基本ワードです。",
+        "ne": "प्लेटफर्म र सिटी बसमा सधैं सुनिने स्टेशन, भाडा, दिशा र ढिलाइका मुख्य शब्दहरू।",
+        "zh": "在地铁站台和城市公交上最常听到与看到的进站、车费、方向和延误词汇。",
+        "ko": "지하철 승강장과 시내버스에서 자주 보고 듣는 개찰구, 요금, 방향, 지연 핵심 단어예요."
+      },
+      "phraseSeed": 611,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l61-vocab-prep",
+          "title": {
+            "en": "Transit Fares, Stations & Routes",
+            "ja": "改札・運賃・方面＆運行ワード",
+            "ne": "यातायात भाडा, स्टेशन र रुटका शब्द",
+            "zh": "进站车费与乘车路线词汇",
+            "ko": "대중교통 요금 · 역 · 노선 단어"
+          },
+          "topicSlug": "transit-travel",
+          "groups": [
+            {
+              "id": "l61-vp-g1",
+              "title": {
+                "en": "Stations & Fares",
+                "ja": "改札・運賃・乗り換え",
+                "ne": "स्टेशन र भाडा",
+                "zh": "进站与车费",
+                "ko": "역 · 요금 · 환승"
+              },
+              "items": [
+                {
+                  "id": "l61-vp-1",
+                  "en": "turnstile",
+                  "spokenText": "turnstile",
+                  "shortGloss": {
+                    "ja": "自動改札機",
+                    "ne": "प्रवेश गेट",
+                    "zh": "检票闸机",
+                    "ko": "개찰구"
+                  },
+                  "meaning": {
+                    "en": "the station gate where you tap your card or phone to enter",
+                    "ja": "カードやスマホをタッチして通る駅の自動改札機",
+                    "ne": "स्टेशन पस्दा कार्ड वा फोन ट्याप गरेर छिर्ने गेट",
+                    "zh": "进站时刷卡或刷手机通过的检票闸机",
+                    "ko": "카드나 휴대폰을 찍고 통과하는 지하철 개찰구"
+                  },
+                  "example": "Just tap your phone right at the turnstile.",
+                  "exampleSpokenText": "Just tap your phone right at the turnstile.",
+                  "exampleUnderline": "turnstile"
+                },
+                {
+                  "id": "l61-vp-2",
+                  "en": "transit card",
+                  "spokenText": "transit card",
+                  "shortGloss": {
+                    "ja": "交通系ICカード",
+                    "ne": "यातायात कार्ड",
+                    "zh": "公交地铁卡",
+                    "ko": "교통카드"
+                  },
+                  "meaning": {
+                    "en": "a reloadable card used to pay fares on buses and subways",
+                    "ja": "チャージして電車やバスに乗れる交通系ICカード",
+                    "ne": "बस र सबवेको भाडा तिर्न पैसा लोड गरेर चलाइने कार्ड",
+                    "zh": "可充值的公交地铁通用交通卡",
+                    "ko": "금액을 충전해 지하철과 버스를 타는 교통카드"
+                  },
+                  "example": "You can buy or reload a transit card at that machine.",
+                  "exampleSpokenText": "You can buy or reload a transit card at that machine.",
+                  "exampleUnderline": "transit card"
+                },
+                {
+                  "id": "l61-vp-3",
+                  "en": "tap on",
+                  "spokenText": "tap on",
+                  "shortGloss": {
+                    "ja": "タッチ乗車",
+                    "ne": "ट्याप गर्नु",
+                    "zh": "刷卡上车",
+                    "ko": "태그 승차"
+                  },
+                  "meaning": {
+                    "en": "hold your transit card, credit card, or phone over the reader as you board",
+                    "ja": "改札やバス乗車時にカードやスマホをリーダーにタッチすること",
+                    "ne": "बसमा चढ्दा वा गेटमा रिडरमाथि कार्ड वा फोन ट्याप गर्नु",
+                    "zh": "进站或上车时把卡或手机贴近感应区刷一下",
+                    "ko": "탑승하거나 통과할 때 단말기에 카드나 휴대폰을 대고 찍기"
+                  },
+                  "example": "Make sure you tap on at the front card reader.",
+                  "exampleSpokenText": "Make sure you tap on at the front card reader.",
+                  "exampleUnderline": "tap on"
+                },
+                {
+                  "id": "l61-vp-4",
+                  "en": "exact fare",
+                  "spokenText": "exact fare",
+                  "shortGloss": {
+                    "ja": "お釣りなし運賃",
+                    "ne": "ठिकै भाडा",
+                    "zh": "自备零钱",
+                    "ko": "정확한 현금 요금"
+                  },
+                  "meaning": {
+                    "en": "the precise coin or bill amount for buses that do not give change",
+                    "ja": "お釣りが出ないバスで用意しておく、ぴったり額の現金運賃",
+                    "ne": "फिर्ता नपाइने बसमा चढाउनुपर्ने ठ्याक्कै मिल्ने रकम",
+                    "zh": "公交车不找零时需要自备的足额零钱",
+                    "ko": "거스름돈을 주지 않는 버스에서 딱 맞춰 내는 현금 요금"
+                  },
+                  "example": "The bus doesn't make change, so bring exact fare.",
+                  "exampleSpokenText": "The bus doesn't make change, so bring exact fare.",
+                  "exampleUnderline": "exact fare"
+                },
+                {
+                  "id": "l61-vp-5",
+                  "en": "transfer",
+                  "spokenText": "transfer",
+                  "shortGloss": {
+                    "ja": "乗り換え",
+                    "ne": "ट्रान्सफर",
+                    "zh": "换乘",
+                    "ko": "환승"
+                  },
+                  "meaning": {
+                    "en": "switching from one train or bus line to another, often free within a window",
+                    "ja": "別の電車やバス路線へ乗り継ぐこと（時間内は無料の場合も多い）",
+                    "ne": "एउटा ट्रेन वा बसबाट अर्को लाइनमा सर्ने काम",
+                    "zh": "从一条地铁或公交线换乘另一条线路（限时内常免费）",
+                    "ko": "다른 열차나 버스 노선으로 갈아타는 것 (일정 시간 내 무료인 경우가 많음)"
+                  },
+                  "example": "You get a free transfer within two hours.",
+                  "exampleSpokenText": "You get a free transfer within two hours.",
+                  "exampleUnderline": "transfer"
+                },
+                {
+                  "id": "l61-vp-6",
+                  "en": "pass",
+                  "spokenText": "pass",
+                  "shortGloss": {
+                    "ja": "乗り放題パス",
+                    "ne": "पास/टिकट",
+                    "zh": "乘车通票",
+                    "ko": "정기권·패스"
+                  },
+                  "meaning": {
+                    "en": "a day, weekend, or monthly ticket for unlimited transit rides",
+                    "ja": "1日券や定期券など、期間中乗り放題になるパス",
+                    "ne": "दिनभर, हप्ता वा महिनाभर असीमित यात्रा गर्न मिल्ने पास",
+                    "zh": "按天、按周或按月无限次乘车的通票",
+                    "ko": "하루·주간·월간 단위로 무제한 탑승할 수 있는 패스권"
+                  },
+                  "example": "Grab a day pass if you're riding all afternoon.",
+                  "exampleSpokenText": "Grab a day pass if you're riding all afternoon.",
+                  "exampleUnderline": "pass"
+                }
+              ]
+            },
+            {
+              "id": "l61-vp-g2",
+              "title": {
+                "en": "Direction & Service",
+                "ja": "方面・運行種別・遅延",
+                "ne": "दिशा र सेवा",
+                "zh": "方向与运行状况",
+                "ko": "방면 · 운행 · 지연"
+              },
+              "items": [
+                {
+                  "id": "l61-vp-7",
+                  "en": "inbound",
+                  "spokenText": "inbound",
+                  "shortGloss": {
+                    "ja": "都心行き",
+                    "ne": "सहरतिर जाने",
+                    "zh": "进城方向",
+                    "ko": "도심행"
+                  },
+                  "meaning": {
+                    "en": "heading toward downtown or the city center",
+                    "ja": "ダウンタウンや都心方面へ向かうこと",
+                    "ne": "सहरको मुख्य केन्द्र वा डाउनटाउनतिर जाने",
+                    "zh": "开往市中心或闹市区方向的",
+                    "ko": "시내 중심이나 다운타운 방향으로 가는"
+                  },
+                  "usageNote": {
+                    "en": "The opposite direction heading away from downtown toward outer neighborhoods is \"outbound\".",
+                    "ja": "反対に、都心から郊外方面へ離れていく方向は \"outbound\" と言います。",
+                    "ne": "यसको उल्टो, सहरको केन्द्रबाट बाहिरी इलाकातिर जाने दिशालाई \"outbound\" भनिन्छ।",
+                    "zh": "反方向开出市中心、驶向周边街区的则是 \"outbound\"。",
+                    "ko": "반대로 시내 중심에서 외곽 방향으로 나가는 노선은 \"outbound\"라고 해요."
+                  },
+                  "example": "Make sure we're on the inbound side.",
+                  "exampleSpokenText": "Make sure we're on the inbound side.",
+                  "exampleUnderline": "inbound"
+                },
+                {
+                  "id": "l61-vp-8",
+                  "en": "express",
+                  "spokenText": "express",
+                  "shortGloss": {
+                    "ja": "急行",
+                    "ne": "एक्सप्रेस",
+                    "zh": "快车",
+                    "ko": "급행"
+                  },
+                  "meaning": {
+                    "en": "a faster train or bus route that skips minor stations and stops only at major hubs",
+                    "ja": "小さな駅を通過し、主要駅だけに止まる速い電車やバス",
+                    "ne": "साना स्टेशन छोडेर मुख्य स्टेशनमा मात्र रोकिने छिटो ट्रेन वा बस",
+                    "zh": "跳过小站、只停靠主要枢纽站的快速列车或公交",
+                    "ko": "작은 역은 건너뛰고 주요 역에만 정차하는 빠른 열차나 버스"
+                  },
+                  "usageNote": {
+                    "en": "A train or bus that stops at every station along the line is called \"local\".",
+                    "ja": "途中のすべての駅に止まる各駅停車は \"local\" と言います。",
+                    "ne": "रुटको हरेक सानो-ठूलो स्टेशनमा रोकिने ट्रेन वा बसलाई चाहिँ \"local\" भनिन्छ।",
+                    "zh": "沿途每站都停靠的慢车则叫做 \"local\"。",
+                    "ko": "노선의 모든 역에 다 서는 완행 열차나 버스는 \"local\"이라고 해요."
+                  },
+                  "example": "Careful, that train runs express.",
+                  "exampleSpokenText": "Careful, that train runs express.",
+                  "exampleUnderline": "express"
+                },
+                {
+                  "id": "l61-vp-9",
+                  "en": "last stop",
+                  "spokenText": "last stop",
+                  "shortGloss": {
+                    "ja": "終点",
+                    "ne": "अन्तिम स्टप",
+                    "zh": "终点站",
+                    "ko": "종착역·종점"
+                  },
+                  "meaning": {
+                    "en": "the final station or stop on a route where everyone must get off",
+                    "ja": "全員が降りる路線の終点・最終駅",
+                    "ne": "सबै यात्रु ओर्लनुपर्ने रुटको अन्तिम स्टेशन वा स्टप",
+                    "zh": "整条线路的终点站，所有乘客都必须下车",
+                    "ko": "모든 승객이 내려야 하는 노선의 마지막 종착역·종점"
+                  },
+                  "example": "Heads up, this is the last stop for this train.",
+                  "exampleSpokenText": "Heads up, this is the last stop for this train.",
+                  "exampleUnderline": "last stop"
+                },
+                {
+                  "id": "l61-vp-10",
+                  "en": "delay",
+                  "spokenText": "delay",
+                  "shortGloss": {
+                    "ja": "遅延",
+                    "ne": "ढिलाइ",
+                    "zh": "延误",
+                    "ko": "지연"
+                  },
+                  "meaning": {
+                    "en": "a hold-up caused by signal trouble, traffic, or weather that slows service",
+                    "ja": "信号トラブルや混雑などで運行が予定より遅れること",
+                    "ne": "सिग्नल समस्या वा ट्राफिकले गर्दा गाडी समयभन्दा ढिलो हुनु",
+                    "zh": "因信号、交通或天气原因导致的运行延误",
+                    "ko": "신호 장애나 혼잡 등으로 열차·버스가 예정보다 늦어지는 것"
+                  },
+                  "example": "They announced a ten-minute signal delay ahead.",
+                  "exampleSpokenText": "They announced a ten-minute signal delay ahead.",
+                  "exampleUnderline": "delay"
+                },
+                {
+                  "id": "l61-vp-11",
+                  "en": "shuttle bus",
+                  "spokenText": "shuttle bus",
+                  "shortGloss": {
+                    "ja": "代行バス",
+                    "ne": "सटल बस",
+                    "zh": "接驳巴士",
+                    "ko": "대체 셔틀버스"
+                  },
+                  "meaning": {
+                    "en": "a temporary replacement bus running when train tracks are closed",
+                    "ja": "線路工事や運休区間の代わりに走る臨時の代行バス",
+                    "ne": "रेलको लिक बन्द हुँदा चलाइने अस्थायी वैकल्पिक बस",
+                    "zh": "轨道维修或停运时用来替代地铁的临时接驳巴士",
+                    "ko": "선로 공사나 운행 중단 구간에 대신 투입되는 임시 셔틀버스"
+                  },
+                  "example": "They're running shuttle buses all weekend.",
+                  "exampleSpokenText": "They're running shuttle buses all weekend.",
+                  "exampleUnderline": "shuttle buses"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Confirming Train Direction, Fares & Bus Transfers",
+        "ja": "電車やバスの方面・運賃・無料乗り換えを確認する",
+        "ne": "ट्रेन वा बसको दिशा, भाडा र नि:शुल्क ट्रान्सफर बुझ्ने",
+        "zh": "确认地铁公交方向、车费与免费换乘",
+        "ko": "지하철·버스 방향, 요금 및 무료 환승 확인하기"
+      },
+      "shortTitle": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "lead": {
+        "en": "Check inbound vs. outbound trains, ask about express stops and bus routes, and handle turnstile taps, exact fare, or transfers cleanly.",
+        "ja": "ホームで都心行きか郊外行きか、急行か各停かを確かめ、バスの停留所やタッチ決済・お釣りなし運賃・乗り換えをスムーズに聞きましょう。",
+        "ne": "प्लेटफर्ममा ट्रेनको दिशा र एक्सप्रेस हो कि लोकल सोध्न, बस स्टप पक्का गर्न र ट्याप वा ट्रान्सफरबारे स्पष्ट बुझ्न अभ्यास गरौँ।",
+        "zh": "学会在站台确认进出城方向和快慢车、向公交司机核实停靠站，以及从容应对刷卡、自备零钱和换乘问题。",
+        "ko": "승강장에서 도심행·급행 여부를 확인하고, 버스 정류장 질문과 카드 태그, 현금 요금, 무료 환승 확인까지 자연스럽게 연습해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "transit-train",
+      "phraseSceneCaption": {
+        "en": "Double-checking on the subway platform that the train is heading inbound downtown before boarding.",
+        "ja": "地下鉄のホームで乗車前に、この電車が都心方面（ダウンタウン）行きか周りの人に確かめる場面です。",
+        "ne": "सबवे चढ्नुअघि प्लेटफर्ममा यो ट्रेन डाउनटाउनतिरै जाने हो कि भनी पक्का गर्दै।",
+        "zh": "上地铁前在站台跟旁边乘客快速确认这趟车是否开往市中心方向。",
+        "ko": "지하철을 타기 전 승강장에서 이 열차가 시내(다운타운) 방향으로 가는지 확인하는 장면이에요."
+      },
+      "phraseSeed": 612,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l61-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l61-cl-1",
+              "situation": {
+                "en": "Confirming train direction & express vs. local before doors close",
+                "ja": "乗車前にホームで行き先と急行・各駅停車を確かめる",
+                "ne": "ढोका बन्द हुनुअघि ट्रेनको दिशा र एक्सप्रेस हो कि लोकल पक्का गर्दा",
+                "zh": "在关门前核实列车方向与快慢车停靠",
+                "ko": "문이 닫히기 전에 열차 방향과 급행·완행 여부 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "승객에게 묻기"
+              },
+              "replyRole": {
+                "en": "Local rider replies",
+                "ja": "乗客の返事",
+                "ne": "यात्रुको जवाफ",
+                "zh": "旁边乘客回应",
+                "ko": "주변 승객 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l61-p-1",
+                  "en": "Hey, does this train go downtown?",
+                  "spokenText": "Hey, does this train go downtown?",
+                  "tag": {
+                    "en": "Check destination",
+                    "ja": "行き先確認",
+                    "ne": "गन्तव्य सोध्दा",
+                    "zh": "确认终点",
+                    "ko": "행선지 확인"
+                  },
+                  "meaning": {
+                    "en": "Confirming train direction & express vs. local before doors close",
+                    "ja": "すみません、この電車はダウンタウンに行きますか？",
+                    "ne": "सुन्नुस् न, यो ट्रेन डाउनटाउन जान्छ?",
+                    "zh": "请问这趟车去市中心吗？",
+                    "ko": "저기요, 이 열차 시내(다운타운) 쪽으로 가나요?"
+                  }
+                },
+                {
+                  "id": "l61-p-2",
+                  "en": "Is this the inbound platform, and does it run express or stop everywhere?",
+                  "spokenText": "Is this the inbound platform, and does it run express or stop everywhere?",
+                  "tag": {
+                    "en": "Inbound / express",
+                    "ja": "方面と急行",
+                    "ne": "दिशा र एक्सप्रेस",
+                    "zh": "方向与快慢车",
+                    "ko": "방면·급행"
+                  },
+                  "meaning": {
+                    "en": "Confirming train direction & express vs. local before doors close",
+                    "ja": "ここは都心方面（inbound）のホームですか？あと、急行ですか、各駅に止まりますか？",
+                    "ne": "यो इनबाउन्ड प्लेटफर्म हो, अनि यो ट्रेन एक्सप्रेस हो कि सबै स्टेशनमा रोकिन्छ?",
+                    "zh": "这里是进城方向站台吗？这趟是快车还是每站都停？",
+                    "ko": "여기가 도심행(inbound) 승강장 맞나요? 급행인가요, 모든 역에 다 서나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l61-r-1",
+                  "en": "Yep, inbound local - stops at every station downtown!",
+                  "spokenText": "Yep, inbound local, stops at every station downtown!",
+                  "tag": {
+                    "en": "Right train",
+                    "ja": "このまま乗る",
+                    "ne": "सही ट्रेन",
+                    "zh": "搭对了",
+                    "ko": "맞는 열차"
+                  },
+                  "meaning": {
+                    "en": "Confirming train direction & express vs. local before doors close",
+                    "ja": "ええ、都心行きの各駅停車なのでダウンタウンの各駅に止まりますよ！",
+                    "ne": "जान्छ, यो इनबाउन्ड लोकल हो - डाउनटाउनका सबै स्टेशनमा रोकिन्छ!",
+                    "zh": "去的，这是进城慢车 - 市中心每站都停！",
+                    "ko": "네, 도심행 완행이라 시내 모든 역에 다 서요!"
+                  }
+                },
+                {
+                  "id": "l61-r-2",
+                  "en": "Careful, this runs express - wait for the local if you need minor stops.",
+                  "spokenText": "Careful, this runs express, wait for the local if you need minor stops.",
+                  "tag": {
+                    "en": "Express warning",
+                    "ja": "急行に注意",
+                    "ne": "एक्सप्रेस चेतावनी",
+                    "zh": "快车提醒",
+                    "ko": "급행 주의"
+                  },
+                  "meaning": {
+                    "en": "Confirming train direction & express vs. local before doors close",
+                    "ja": "気をつけて、これは急行なので小さい駅には止まりません。各駅停車を待ってね。",
+                    "ne": "होसियार है, यो एक्सप्रेस हो - साना स्टेशनमा झर्नुपरे लोकल पर्खनुस्।",
+                    "zh": "注意这趟是快车 - 要去小站的话等下一趟慢车。",
+                    "ko": "조심하세요, 이건 급행이라 작은 역에 안 서니 완행을 기다리세요."
+                  }
+                },
+                {
+                  "id": "l61-r-3",
+                  "en": "Doors are closing - let's just catch the next one.",
+                  "spokenText": "Doors are closing, let's just catch the next one.",
+                  "tag": {
+                    "en": "Skip closing door",
+                    "ja": "見送る",
+                    "ne": "अर्को पर्खने",
+                    "zh": "等下一趟",
+                    "ko": "다음 차 타기"
+                  },
+                  "meaning": {
+                    "en": "Confirming train direction & express vs. local before doors close",
+                    "ja": "ドアが閉まりそうだから、無理せず次のに乗ろう。",
+                    "ne": "ढोका बन्द हुन लाग्यो - अर्को ट्रेनमा जाऔँ न।",
+                    "zh": "门要关了 - 咱们等下一趟吧。",
+                    "ko": "문 닫힌다, 무리하지 말고 그냥 다음 차 타자."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Express and local subways often share the exact same track, so a quick 3-second check before doors shut saves ten stops of backtracking.",
+                "ja": "同じ線路に急行と各駅停車が交互に来ることが多いため、ドアが閉まる前に3秒で確認すれば乗り過ごしを防げます。",
+                "ne": "एउटै लिकमा एक्सप्रेस र लोकल दुवै आउन सक्ने भएकाले ढोका लाग्नुअघि ३ सेकेन्ड सोध्दा बाटो भुल्नबाट जोगिन्छ।",
+                "zh": "同一条轨道经常交替停靠快车和慢车，关门前花三秒问一句就能避免坐过十几站。",
+                "ko": "같은 선로에 급행과 완행이 함께 들어오는 경우가 많아 문 닫히기 전 3초만 확인하면 크게 돌아갈 일을 막을 수 있어요."
+              }
+            },
+            {
+              "id": "l61-cl-2",
+              "situation": {
+                "en": "Checking stops & last-stop rules with a bus driver",
+                "ja": "バスの運転手に停車場所・残り駅数・終点を確認する",
+                "ne": "बस ड्राइभरसँग स्टप र अन्तिम बिन्दुबारे बुझ्दा",
+                "zh": "向公交司机确认停靠站、站数和终点站",
+                "ko": "버스 기사님께 정류장, 남은 정거장 수, 종점 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask driver",
+                "ja": "運転手への質問",
+                "ne": "ड्राइभरलाई सोध्दा",
+                "zh": "询问司机",
+                "ko": "기사님께 묻기"
+              },
+              "replyRole": {
+                "en": "Driver replies",
+                "ja": "運転手の答え",
+                "ne": "ड्राइभरको जवाफ",
+                "zh": "司机回答",
+                "ko": "기사님 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l61-p-3",
+                  "en": "Excuse me, does this bus stop near Union Station?",
+                  "spokenText": "Excuse me, does this bus stop near Union Station?",
+                  "meaning": {
+                    "en": "Checking stops & last-stop rules with a bus driver",
+                    "ja": "すみません、このバスはUnion Stationの近くに止まりますか？",
+                    "ne": "माफ गर्नुस्, यो बस Union Station नजिकै रोकिन्छ?",
+                    "zh": "打扰一下，这趟公交在Union Station附近停吗？",
+                    "ko": "실례지만, 이 버스 Union Station 근처에 서나요?"
+                  }
+                },
+                {
+                  "id": "l61-p-4",
+                  "en": "How many stops until Central?",
+                  "spokenText": "How many stops until Central?",
+                  "meaning": {
+                    "en": "Checking stops & last-stop rules with a bus driver",
+                    "ja": "Centralまであと何停留所ですか？",
+                    "ne": "Central पुग्न अब कति स्टप बाँकी छ?",
+                    "zh": "到Central还有几站？",
+                    "ko": "Central까지 몇 정거장 남았나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l61-r-4",
+                  "en": "Yep, drops you right out front in four stops.",
+                  "spokenText": "Yep, drops you right out front in four stops.",
+                  "meaning": {
+                    "en": "Checking stops & last-stop rules with a bus driver",
+                    "ja": "はい、4つ先でちょうど目の前に止まりますよ。",
+                    "ne": "रोकिन्छ, अब ४ स्टपमै ठ्याक्कै अगाडि पुग्छ।",
+                    "zh": "停的，再坐四站就在正门口下。",
+                    "ko": "네, 네 정거장만 가면 바로 앞에 서요."
+                  }
+                },
+                {
+                  "id": "l61-r-5",
+                  "en": "Actually, this is our last stop - catch the 42 across the street.",
+                  "spokenText": "Actually, this is our last stop, catch the forty-two across the street.",
+                  "meaning": {
+                    "en": "Checking stops & last-stop rules with a bus driver",
+                    "ja": "実はここが終点なんです。向かい側から42番に乗ってください。",
+                    "ne": "खासमा यो नै अन्तिम स्टप हो - पारिपट्टिबाट ४२ नम्बर बस लिनुस्।",
+                    "zh": "其实这站就是终点站了 - 到街对面去坐42路车。",
+                    "ko": "사실 여기가 종점이에요. 길 건너편에서 42번 버스를 타세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Drivers give a fast yes or no if you ask right as you step on before the bus pulls out.",
+                "ja": "バスに乗り込んだ瞬間に短く聞けば、発車前に運転手がすぐ一言で教えてくれます。",
+                "ne": "बसमा चढ्नेबित्तिकै छोटकरीमा सोध्दा गाडी गुड्नुअघि नै ड्राइभरले तुरुन्तै जवाफ दिन्छन्।",
+                "zh": "刚上车就简短发问，司机在发车前立刻就能给你准确答复。",
+                "ko": "버스에 올라타자마자 짧게 물으면 출발 전에 기사님이 바로 알려 주셔요."
+              }
+            },
+            {
+              "id": "l61-cl-3",
+              "situation": {
+                "en": "Tapping on, checking exact fare, passes & free transfers",
+                "ja": "タッチ決済のやり直し、お釣りなし運賃、パスや無料乗り換えを確認する",
+                "ne": "ट्याप दोहोर्‍याउन, ठिकै भाडा, पास र नि:शुल्क ट्रान्सफरबारे सोध्न",
+                "zh": "重刷进站、核实零钱车费、通票及免费换乘",
+                "ko": "태그 재시도, 현금 요금·패스 및 무료 환승 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You say / ask",
+                "ja": "あなたのひとこと",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你询问",
+                "ko": "이렇게 말해요"
+              },
+              "replyRole": {
+                "en": "Driver / rider replies",
+                "ja": "係員・乗客の返事",
+                "ne": "चालक/यात्रुको जवाफ",
+                "zh": "司机或乘客回应",
+                "ko": "기사님·승객 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l61-p-5",
+                  "en": "It didn't read my tap - let me try again.",
+                  "spokenText": "It didn't read my tap, let me try again.",
+                  "tag": {
+                    "en": "Retry tap",
+                    "ja": "タッチやり直し",
+                    "ne": "फेरि ट्याप",
+                    "zh": "重试刷卡",
+                    "ko": "다시 찍기"
+                  },
+                  "meaning": {
+                    "en": "Tapping on, checking exact fare, passes & free transfers",
+                    "ja": "タッチが反応しなかったので、もう一回やってみますね。",
+                    "ne": "मेरो ट्याप टिपेनछ - म फेरि एकपटक ट्राई गर्छु है।",
+                    "zh": "刚才没刷上，我再试一下。",
+                    "ko": "태그가 안 찍혔네요, 다시 한번 찍어 볼게요."
+                  }
+                },
+                {
+                  "id": "l61-p-6",
+                  "en": "Do I get a free transfer to the bus?",
+                  "spokenText": "Do I get a free transfer to the bus?",
+                  "tag": {
+                    "en": "Free transfer",
+                    "ja": "無料乗り換え",
+                    "ne": "नि:शुल्क ट्रान्सफर",
+                    "zh": "免费换乘",
+                    "ko": "무료 환승"
+                  },
+                  "meaning": {
+                    "en": "Tapping on, checking exact fare, passes & free transfers",
+                    "ja": "バスへの乗り換えは無料になりますか？",
+                    "ne": "बसमा सर्दा नि:शुल्क ट्रान्सफर पाइन्छ?",
+                    "zh": "换乘公交是免费的吗？",
+                    "ko": "버스로 갈아탈 때 무료 환승이 되나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l61-r-6",
+                  "en": "Yeah! Tap on with the same transit card within two hours for a free transfer.",
+                  "spokenText": "Yeah! Tap on with the same transit card within two hours for a free transfer.",
+                  "meaning": {
+                    "en": "Tapping on, checking exact fare, passes & free transfers",
+                    "ja": "はい！2時間以内に同じ交通系ICカードでタッチすれば無料乗り換えになりますよ。",
+                    "ne": "पाइन्छ! दुई घण्टाभित्र उही यातायात कार्ड ट्याप अन गर्दा नि:शुल्क ट्रान्सफर हुन्छ।",
+                    "zh": "对！两小时内用同一张交通卡刷卡上车就免费换乘。",
+                    "ko": "네! 두 시간 안에 같은 교통카드로 태그하면 무료 환승이 적용돼요."
+                  }
+                },
+                {
+                  "id": "l61-r-7",
+                  "en": "Buses take exact fare in cash, or you can load a pass at the station kiosk.",
+                  "spokenText": "Buses take exact fare in cash, or you can load a pass at the station kiosk.",
+                  "meaning": {
+                    "en": "Tapping on, checking exact fare, passes & free transfers",
+                    "ja": "現金ならお釣りなしのちょうど額、または駅の券売機でパスを買えますよ。",
+                    "ne": "बसमा ठिकै नगद भाडा चाहिन्छ, वा स्टेशनको मेसिनबाट पास लिन सक्नुहुन्छ।",
+                    "zh": "公交车付现金需要自备足额零钱，也可以在车站自助机买通票。",
+                    "ko": "현금은 거스름돈 없이 딱 맞춰 내셔야 하고, 역 키오스크에서 패스를 충전할 수도 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying \"let me try again\" keeps the turnstile line relaxed while you adjust your card or phone.",
+                "ja": "改札で反応しないときも \"let me try again\" と声をかければ、後ろの人を待たせても気まずくなりません。",
+                "ne": "गेटमा कार्ड नटिप्दा \"let me try again\" भनिदिँदा पछाडिको लाइनमा अड्किएको जस्तो लाग्दैन।",
+                "zh": "刷卡没反应时顺口说一句“let me try again”，排在后面的人就不会着急。",
+                "ko": "개찰구에서 태그가 안 될 때 \"let me try again\"이라고 말하면 뒷사람 눈치 보지 않고 다시 찍을 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l61-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Checking Train Direction & Free Bus Transfer",
+            "ja": "電車の方面とバスへの無料乗り換えを聞く",
+            "ne": "ट्रेनको दिशा र बसको नि:शुल्क ट्रान्सफर सोध्दा",
+            "zh": "确认地铁方向与免费换乘公交",
+            "ko": "열차 방향과 버스 무료 환승 확인하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Friday afternoon at the subway station. Minho is heading downtown to meet Sam and checks with a commuter on the platform before boarding.",
+            "ja": "金曜日の午後、地下鉄の駅にて。サムと待ち合わせているダウンタウンへ向かうミンホが、電車に乗る前にホームの乗客へ方面を確認します。",
+            "ne": "शुक्रबार दिउँसो सबवे स्टेशनमा। सामलाई भेट्न डाउनटाउन जान लागेका मिन्होले ट्रेन चढ्नुअघि प्लेटफर्ममा एक यात्रुसँग सोधपुछ गर्छन्।",
+            "zh": "周五下午在地铁站。民浩正准备去市中心找山姆，上车前在站台上向一位通勤乘客确认方向和换乘。",
+            "ko": "금요일 오후 지하철역. 샘을 만나러 시내로 가던 민호가 열차를 타기 전 승강장에 있던 승객에게 방향과 환승을 확인합니다."
+          },
+          "turns": [
+            {
+              "id": "l61-c1-t1",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey, does this train go downtown?",
+              "spokenText": "Hey, does this train go downtown?",
+              "highlights": [
+                "Hey, does this train go downtown?"
+              ],
+              "meaning": {
+                "en": "Hey, does this train go downtown?",
+                "ja": "すみません、この電車はダウンタウンに行きますか？",
+                "ne": "सुन्नुस् न, यो ट्रेन डाउनटाउन जान्छ?",
+                "zh": "请问这趟车去市中心吗？",
+                "ko": "저기요, 이 열차 시내 쪽으로 가나요?"
+              }
+            },
+            {
+              "id": "l61-c1-t2",
+              "who": "Commuter",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yep, inbound local - stops at every station downtown!",
+              "spokenText": "Yep, inbound local, stops at every station downtown!",
+              "highlights": [
+                "inbound",
+                "local"
+              ],
+              "meaning": {
+                "en": "Yep, inbound local - stops at every station downtown!",
+                "ja": "ええ、都心行きの各駅停車なのでダウンタウンの各駅に止まりますよ！",
+                "ne": "जान्छ, यो इनबाउन्ड लोकल हो - डाउनटाउनका सबै स्टेशनमा रोकिन्छ!",
+                "zh": "去的，这是进城慢车 - 市中心每站都停！",
+                "ko": "네, 도심행 완행이라 시내 모든 역에 다 서요!"
+              }
+            },
+            {
+              "id": "l61-c1-t3",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Oh sweet! Do I get a free transfer to the bus?",
+              "spokenText": "Oh sweet! Do I get a free transfer to the bus?",
+              "highlights": [
+                "Do I get a free transfer to the bus?"
+              ],
+              "meaning": {
+                "en": "Oh sweet! Do I get a free transfer to the bus?",
+                "ja": "よかった！バスへの乗り換えは無料になりますか？",
+                "ne": "ल गज्जब! बसमा सर्दा नि:शुल्क ट्रान्सफर पाइन्छ त?",
+                "zh": "太好了！换乘公交是免费的吗？",
+                "ko": "다행이네요! 버스로 갈아탈 때 무료 환승이 되나요?"
+              }
+            },
+            {
+              "id": "l61-c1-t4",
+              "who": "Commuter",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yeah, within two hours of tapping at the turnstile!",
+              "spokenText": "Yeah, within two hours of tapping at the turnstile!",
+              "highlights": [
+                "turnstile"
+              ],
+              "meaning": {
+                "en": "Yeah, within two hours of tapping at the turnstile!",
+                "ja": "はい、改札でタッチしてから2時間以内なら無料ですよ！",
+                "ne": "पाइन्छ, टर्नस्टाइलमा ट्याप गरेको दुई घण्टाभित्र नि:शुल्क हुन्छ!",
+                "zh": "对，在检票闸机刷卡后两小时内都免费！",
+                "ko": "네, 개찰구에서 찍은 뒤 두 시간 안에는 무료예요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Getting Off Crowded Cars & Pivoting During Delays",
+        "ja": "満員の車内から降りる声かけと、遅延時のルート変更",
+        "ne": "भीडबाट ओर्लने बोली र ढिलाइ हुँदा अर्को विकल्प रोज्ने",
+        "zh": "挤下拥挤车厢与遇到延误时改乘打车",
+        "ko": "만원 열차·버스 하차 콜과 지연 시 우버로 갈아타기"
+      },
+      "shortTitle": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "lead": {
+        "en": "Call out politely to squeeze off packed trains or open the rear bus door, and pivot smoothly when a line has delays.",
+        "ja": "満員電車で降りるときの声かけやバスの後ろドアの開扉リクエスト、遅延でUberや代行バスに切り替える会話を身につけましょう。",
+        "ne": "भीडमा ओर्लँदा बाटो माग्न, बसको पछाडिको ढोका खोल्न भन्न र ट्रेन ढिलो हुँदा Uber वा सटल बस रोज्न सिकौँ।",
+        "zh": "学会在拥挤车厢礼貌喊话下车、提醒公交司机开后门，以及遇到线路延误时自然改乘接驳车或网约车。",
+        "ko": "붐비는 차 안에서 내릴 때 양해를 구하거나 버스 뒷문을 요청하고, 지연될 때 셔틀버스나 우버로 바꾸는 표현을 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "morning-street",
+      "phraseSceneCaption": {
+        "en": "Checking with another rider during a transit delay before heading upstairs to grab an Uber.",
+        "ja": "電車の遅延中に近くの乗客と状況を確かめ合い、地上に出てUberを呼ぶことにする場面です。",
+        "ne": "ट्रेन ढिला हुँदा अर्को यात्रुसँग कुरा बुझेर माथि गई Uber बोलाउने निर्णय गर्दै।",
+        "zh": "地铁延误时跟旁边乘客核实等车时间，决定出站直接打Uber离开。",
+        "ko": "지하철 지연 중 옆 승객과 대기 시간을 확인한 뒤 지상으로 나가 우버를 잡기로 하는 장면이에요."
+      },
+      "phraseSeed": 613,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l61-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l61-cl-4",
+              "situation": {
+                "en": "Squeezing off a packed train or making room at the doors",
+                "ja": "満員電車でドア付近の人に声をかけて降りる、または道を譲る",
+                "ne": "भीड भएको ट्रेनबाट ओर्लँदा वा ढोका छेउ बाटो छोड्दा",
+                "zh": "挤下拥挤地铁或给下车乘客侧身让道",
+                "ko": "만원 열차 문 앞에서 내려 달라고 하거나 비켜 주기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Rider asks",
+                "ja": "後ろの乗客",
+                "ne": "पछाडिको यात्रु",
+                "zh": "身后乘客问",
+                "ko": "뒤쪽 승객 질문"
+              },
+              "replyRole": {
+                "en": "Doorway callouts",
+                "ja": "状況に合わせた一言",
+                "ne": "भन्ने वाक्य",
+                "zh": "自然回应与喊话",
+                "ko": "상황별 말하기"
+              },
+              "prompts": [
+                {
+                  "id": "l61-p-7",
+                  "en": "Hey, are you getting off at this stop?",
+                  "spokenText": "Hey, are you getting off at this stop?",
+                  "meaning": {
+                    "en": "Squeezing off a packed train or making room at the doors",
+                    "ja": "すみません、次の駅で降りますか？",
+                    "ne": "सुन्नुस् न, के तपाईं यही स्टपमा ओर्लनुहुन्छ?",
+                    "zh": "请问你这一站下车吗？",
+                    "ko": "저기요, 혹시 이번 역에서 내리시나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l61-r-8",
+                  "en": "No, go right ahead - let me step aside.",
+                  "spokenText": "No, go right ahead, let me step aside.",
+                  "tag": {
+                    "en": "Make room",
+                    "ja": "道を譲る",
+                    "ne": "बाटो छोड्दा",
+                    "zh": "侧身让路",
+                    "ko": "비켜 주기"
+                  },
+                  "meaning": {
+                    "en": "Squeezing off a packed train or making room at the doors",
+                    "ja": "いいえ、どうぞ通ってください。今よけますね。",
+                    "ne": "होइन, जानुस् न - म अलिकति साइड लाग्छु।",
+                    "zh": "不下，你先请 - 我往旁边让一下。",
+                    "ko": "아니요, 먼저 나가세요. 제가 옆으로 비켜 드릴게요."
+                  }
+                },
+                {
+                  "id": "l61-r-9",
+                  "en": "Getting off here, excuse me!",
+                  "spokenText": "Getting off here, excuse me!",
+                  "tag": {
+                    "en": "Call out early",
+                    "ja": "降車の合図",
+                    "ne": "ओर्लने संकेत",
+                    "zh": "提前喊下车",
+                    "ko": "하차 알림"
+                  },
+                  "meaning": {
+                    "en": "Squeezing off a packed train or making room at the doors",
+                    "ja": "ここで降ります、すみません！",
+                    "ne": "म यहाँ ओर्लन्छु है, माफ गर्नुस्!",
+                    "zh": "这站下车，借过一下！",
+                    "ko": "이번 역에서 내려요, 실례합니다!"
+                  }
+                },
+                {
+                  "id": "l61-r-10",
+                  "en": "Coming through, sorry!",
+                  "spokenText": "Coming through, sorry!",
+                  "tag": {
+                    "en": "Moving past",
+                    "ja": "通り抜けるとき",
+                    "ne": "निस्कँदा",
+                    "zh": "挤过去时",
+                    "ko": "지나갈 때"
+                  },
+                  "meaning": {
+                    "en": "Squeezing off a packed train or making room at the doors",
+                    "ja": "通ります、すみません！",
+                    "ne": "म निस्कँदै छु है, माफ गर्नुस्!",
+                    "zh": "麻烦让一让，不好意思！",
+                    "ko": "지나갈게요, 죄송합니다!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking 'Are you getting off?' is polite shorthand for 'May I squeeze past you?' when doors are packed.",
+                "ja": "混雑した車内で \"Are you getting off?\" と聞くのは、ぶつからずに前へ通してもらうための丁寧な合図です。",
+                "ne": "भीडमा \"Are you getting off?\" सोध्नुको अर्थ म अगाडि बढ्न खोज्दै छु भन्ने नम्र संकेत हो।",
+                "zh": "在挤满人的车厢里问“你这站下吗？”，其实就是礼貌示意对方侧身让你出去。",
+                "ko": "만원 열차에서 \"이번 역에 내리세요?\"라고 묻는 건 부딪히지 않고 지나가겠다는 정중한 신호예요."
+              }
+            },
+            {
+              "id": "l61-cl-5",
+              "situation": {
+                "en": "Alerting the bus driver to open rear doors",
+                "ja": "バスの後ろドアが開かないときに運転手へ声をかける",
+                "ne": "बसको पछाडिको ढोका नखुल्दा ड्राइभरलाई आवाज दिँदा",
+                "zh": "提醒公交司机开后门下车",
+                "ko": "버스 뒷문 열어 달라고 기사님께 외치기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You call out",
+                "ja": "あなたの声かけ",
+                "ne": "तपाईंको आवाज",
+                "zh": "你提醒司机",
+                "ko": "기사님께 말하기"
+              },
+              "replyRole": {
+                "en": "Driver replies",
+                "ja": "運転手の返事",
+                "ne": "ड्राइभरको जवाफ",
+                "zh": "司机回应",
+                "ko": "기사님 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l61-p-8",
+                  "en": "Back door, please!",
+                  "spokenText": "Back door, please!",
+                  "tag": {
+                    "en": "Standard callout",
+                    "ja": "定番コール",
+                    "ne": "सामान्य बोली",
+                    "zh": "标准喊话",
+                    "ko": "기본 표현"
+                  },
+                  "meaning": {
+                    "en": "Alerting the bus driver to open rear doors",
+                    "ja": "後ろのドア、お願いします！",
+                    "ne": "पछाडिको ढोका खोलिदिनुस् न!",
+                    "zh": "麻烦开一下后门！",
+                    "ko": "뒷문 좀 열어 주세요!"
+                  }
+                },
+                {
+                  "id": "l61-p-9",
+                  "en": "Sorry, that was my stop - could I hop off?",
+                  "spokenText": "Sorry, that was my stop, could I hop off?",
+                  "tag": {
+                    "en": "Missed stop cue",
+                    "ja": "降り遅れ",
+                    "ne": "स्टप छुट्न लाग्दा",
+                    "zh": "差点坐过站",
+                    "ko": "정류장 놓쳤을 때"
+                  },
+                  "meaning": {
+                    "en": "Alerting the bus driver to open rear doors",
+                    "ja": "すみません、今のが降りる停留所だったのですが、降りてもいいですか？",
+                    "ne": "माफ गर्नुस्, मेरो स्टप यही थियो - म झर्न मिल्छ?",
+                    "zh": "不好意思，刚才那站我就该下了，能让我下个车吗？",
+                    "ko": "죄송한데 방금이 제가 내릴 정류장이었어요. 지금 내려도 될까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l61-r-11",
+                  "en": "Opening it now - watch your step!",
+                  "spokenText": "Opening it now, watch your step!",
+                  "meaning": {
+                    "en": "Alerting the bus driver to open rear doors",
+                    "ja": "今開けますね、足元お気をつけください！",
+                    "ne": "ल खोलिदिएँ - पाइला ध्यान दिनुहोला है!",
+                    "zh": "这就给您开，下车小心台阶！",
+                    "ko": "지금 열어 드릴게요, 발밑 조심하세요!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l61-cl-6",
+              "situation": {
+                "en": "Checking muffled announcements, delays & shuttle buses",
+                "ja": "聞き取りづらい放送や遅延・代行シャトルバスの状況を聞く",
+                "ne": "अस्पष्ट घोषणा, ढिलाइ र सटल बसबारे छेउका यात्रुसँग बुझ्दा",
+                "zh": "核对听不清的延误广播与替代接驳巴士",
+                "ko": "안 들린 안내방송, 지연 상황 및 대체 셔틀버스 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "옆 승객에게 묻기"
+              },
+              "replyRole": {
+                "en": "Rider replies",
+                "ja": "乗客の返事",
+                "ne": "यात्रुको जवाफ",
+                "zh": "乘客回应",
+                "ko": "승객 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l61-p-10",
+                  "en": "Did the speaker say signal delays? Have you been waiting long?",
+                  "spokenText": "Did the speaker say signal delays? Have you been waiting long?",
+                  "meaning": {
+                    "en": "Checking muffled announcements, delays & shuttle buses",
+                    "ja": "今の放送、信号トラブルって言っていました？もう結構待っていますか？",
+                    "ne": "स्पिकरले सिग्नल ढिलाइ भन्यो हो? तपाईंले पर्खिनुभएको धेरै भयो?",
+                    "zh": "广播刚才是说信号延误吗？你等很久了吗？",
+                    "ko": "방금 방송에서 신호 지연이라고 했나요? 기다리신 지 꽤 되셨어요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l61-r-12",
+                  "en": "I think they said signal delays ahead - almost twenty minutes now.",
+                  "spokenText": "I think they said signal delays ahead, almost twenty minutes now.",
+                  "meaning": {
+                    "en": "Checking muffled announcements, delays & shuttle buses",
+                    "ja": "確か、この先で信号トラブルによる遅れって言っていました。もう20分近く待っています。",
+                    "ne": "अगाडि सिग्नल ढिलाइ छ भनेको जस्तो लाग्यो - झन्डै बीस मिनेट भइसक्यो।",
+                    "zh": "我听着好像说前面信号延误，已经快等二十分钟了。",
+                    "ko": "앞쪽에 신호 지연이라고 한 것 같아요. 벌써 거의 20분째예요."
+                  }
+                },
+                {
+                  "id": "l61-r-13",
+                  "en": "Yeah, tracks are backed up - they ran a shuttle bus yesterday too.",
+                  "spokenText": "Yeah, tracks are backed up, they ran a shuttle bus yesterday too.",
+                  "meaning": {
+                    "en": "Checking muffled announcements, delays & shuttle buses",
+                    "ja": "ええ、路線が詰まっているみたいで。昨日も代行シャトルバスが出ていましたよ。",
+                    "ne": "हो नि, लिक जाम छ - हिजो पनि सटल बस चलाएका थिए।",
+                    "zh": "对，线路堵住了 - 昨天他们也开了接驳巴士。",
+                    "ko": "네, 열차가 밀렸네요. 어제도 대체 셔틀버스가 다녔거든요."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l61-cl-7",
+              "situation": {
+                "en": "Pivoting to an Uber & finding the rideshare pickup corner",
+                "ja": "遅延時にUberへ切り替え、配車アプリの乗り場を確認する",
+                "ne": "ढिलाइ हुँदा Uber रोज्ने र राइडसेयर चढ्ने कुना पत्ता लगाउने",
+                "zh": "线路拥堵时改叫网约车并确认上车街角",
+                "ko": "연착 시 우버로 갈아타고 픽업 구역 찾기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You say / ask",
+                "ja": "あなたの発言・連絡",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你决定或询问",
+                "ko": "이렇게 말해요"
+              },
+              "replyRole": {
+                "en": "Rider / driver replies",
+                "ja": "相手からの案内",
+                "ne": "अर्को व्यक्तिको जवाफ",
+                "zh": "对方回应",
+                "ko": "상대방 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l61-p-11",
+                  "en": "Ugh, looks like this line is backed up - I might just grab an Uber.",
+                  "spokenText": "Ugh, looks like this line is backed up, I might just grab an Uber.",
+                  "meaning": {
+                    "en": "Pivoting to an Uber & finding the rideshare pickup corner",
+                    "ja": "うわあ、この路線は詰まっているみたいなので、もうUberを呼ぼうかな。",
+                    "ne": "ओहो, यो लाइन जाम भएजस्तो छ - म त अब Uber नै बोलाउँछु होला।",
+                    "zh": "唉，看来这条线堵住了 - 我干脆打个Uber算了。",
+                    "ko": "아, 이 노선이 꽉 밀려 있나 보네요. 그냥 우버 잡아야겠어요."
+                  }
+                },
+                {
+                  "id": "l61-p-12",
+                  "en": "I can't find the rideshare pickup area - which corner?",
+                  "spokenText": "I can't find the rideshare pickup area, which corner?",
+                  "meaning": {
+                    "en": "Pivoting to an Uber & finding the rideshare pickup corner",
+                    "ja": "ライドシェアの乗り場が見つからないのですが、どの角にいますか？",
+                    "ne": "मैले राइडसेयर चढ्ने ठाउँ भेटिनँ - तपाईं कुन कुनामा हुनुहुन्छ?",
+                    "zh": "我找不到网约车上车点 - 请问你在哪个街角？",
+                    "ko": "승차 공유 픽업 구역을 못 찾겠어요. 어느 쪽 모퉁이에 계시나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l61-r-14",
+                  "en": "Smart move! Follow the signs upstairs for the rideshare zone.",
+                  "spokenText": "Smart move! Follow the signs upstairs for the rideshare zone.",
+                  "meaning": {
+                    "en": "Pivoting to an Uber & finding the rideshare pickup corner",
+                    "ja": "それが賢いですね！上の階への案内表示に沿って行くとライドシェア乗り場がありますよ。",
+                    "ne": "सही विचार! माथि जाने संकेत पछ्याउनुस्, त्यहीँ राइडसेयर जोन छ।",
+                    "zh": "明智之举！顺着指示牌上楼就是网约车乘车区。",
+                    "ko": "그게 현명하네요! 표지판 따라 위로 올라가시면 승차 공유 픽업 구역이 나와요."
+                  }
+                }
+              ]
+            }
+          ],
+          "note": {
+            "en": "Calling out \"Getting off here, excuse me!\" as the train pulls into your station is polite and expected: people standing by the doors rely on that cue to make room. On buses, calling \"Back door, please!\" lets the driver know to unlock the rear exit.",
+            "ja": "駅に到着するタイミングで **Getting off here, excuse me!** と声をかけるのはマナーとしても歓迎されます。ドア付近の人もその一言を合図に場所を空けてくれます。バスで後ろの出口が開かないときは **Back door, please!** と伝えれば運転手がロックを解除してくれます。",
+            "ne": "ट्रेन स्टेशनमा पुग्नै लाग्दा **Getting off here, excuse me!** भन्नु विनम्र र अपेक्षित मानिन्छ: ढोका छेउ उभिएका मानिसहरूले त्यही सुनेर ठाउँ छोडिदिन्छन्। बसमा पछाडिको ढोका नखुल्दा **Back door, please!** भन्दा ड्राइभरले ढोका खोलिदिन्छन्।",
+            "zh": "列车进站时提前喊一声 **Getting off here, excuse me!** 既礼貌又符合习惯，站在门口的乘客都靠这句提示来让路。坐公交如果后门没开，喊一句 **Back door, please!** 司机就会解锁后门。",
+            "ko": "역에 들어설 때 **Getting off here, excuse me!**라고 미리 말하는 것은 예의 바르고 당연한 신호예요. 문 앞에 서 있는 사람들도 그 말을 듣고 자리를 비켜 줍니다. 버스에서 뒷문이 안 열릴 때는 **Back door, please!**라고 외치면 기사님이 문을 열어 주세요."
+          }
+        },
+        {
+          "kind": "conversation",
+          "id": "l61-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Checking a Subway Delay & Grabbing an Uber",
+            "ja": "遅延状況を乗客と確認してUberに切り替える",
+            "ne": "सबवे ढिलाइ बुझेर Uber बोलाउँदा",
+            "zh": "核实地铁延误并改叫Uber",
+            "ko": "지하철 지연 확인하고 우버 잡기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Twenty minutes later at his transfer stop on the way to Sam, Minho hears a muffled announcement and checks with a fellow rider before grabbing an Uber.",
+            "ja": "20分後、サムの元へ向かう乗り換え駅にて。聞き取りづらい構内放送を聞いたミンホは、隣の乗客に状況を確かめてからUberを呼ぶことにします。",
+            "ne": "बीस मिनेटपछि सामकहाँ जाने ट्रान्सफर स्टेशनमा। अस्पष्ट घोषणा सुनेपछि मिन्होले अर्को यात्रुसँग सोधेर Uber बोलाउने निर्णय गर्छन्।",
+            "zh": "二十分钟后，民浩在去见山姆途中的换乘站听到含糊广播，向身旁乘客核实延误情况后决定改打Uber。",
+            "ko": "20분 뒤 샘에게 가던 환승역. 안 들리는 안내방송을 들은 민호는 옆 승객에게 지연 상황을 물은 뒤 우버를 부르기로 합니다."
+          },
+          "turns": [
+            {
+              "id": "l61-c2-t1",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Did the speaker say signal delays? Have you been waiting long?",
+              "spokenText": "Did the speaker say signal delays? Have you been waiting long?",
+              "highlights": [
+                "Have you been waiting long?"
+              ],
+              "meaning": {
+                "en": "Did the speaker say signal delays? Have you been waiting long?",
+                "ja": "今の放送、信号トラブルって言っていました？もう結構待っていますか？",
+                "ne": "स्पिकरले सिग्नल ढिलाइ भन्यो हो? तपाईंले पर्खिनुभएको धेरै भयो?",
+                "zh": "广播刚才是说信号延误吗？你等很久了吗？",
+                "ko": "방금 방송에서 신호 지연이라고 했나요? 기다리신 지 꽤 되셨어요?"
+              }
+            },
+            {
+              "id": "l61-c2-t2",
+              "who": "Rider",
+              "avatar": "ben",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Almost twenty minutes, and they ran a shuttle bus yesterday too.",
+              "spokenText": "Almost twenty minutes, and they ran a shuttle bus yesterday too.",
+              "highlights": [
+                "shuttle bus"
+              ],
+              "meaning": {
+                "en": "Almost twenty minutes, and they ran a shuttle bus yesterday too.",
+                "ja": "もう20分近くですね。昨日も代行シャトルバスが出ていましたよ。",
+                "ne": "झन्डै बीस मिनेट भयो, हिजो पनि सटल बस चलाएका थिए।",
+                "zh": "快二十分钟了，昨天他们也开了接驳巴士。",
+                "ko": "거의 20분째예요. 어제도 대체 셔틀버스가 다녔거든요."
+              }
+            },
+            {
+              "id": "l61-c2-t3",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Ugh, looks like this line is backed up - I might just grab an Uber.",
+              "spokenText": "Ugh, looks like this line is backed up, I might just grab an Uber.",
+              "highlights": [
+                "looks like this line is backed up - I might just grab an Uber."
+              ],
+              "meaning": {
+                "en": "Ugh, looks like this line is backed up - I might just grab an Uber.",
+                "ja": "うわあ、この路線は詰まっているみたいなので、もうUberを呼ぼうかな。",
+                "ne": "ओहो, यो लाइन जाम भएजस्तो छ - म त अब Uber नै बोलाउँछु होला।",
+                "zh": "唉，看来这条线堵住了 - 我干脆打个Uber算了。",
+                "ko": "아, 이 노선이 꽉 밀려 있나 보네요. 그냥 우버 잡아야겠어요."
+              }
+            },
+            {
+              "id": "l61-c2-t4",
+              "who": "Rider",
+              "avatar": "ben",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Smart move! Follow the signs upstairs for the rideshare zone.",
+              "spokenText": "Smart move! Follow the signs upstairs for the rideshare zone.",
+              "highlights": [
+                "rideshare"
+              ],
+              "meaning": {
+                "en": "Smart move! Follow the signs upstairs for the rideshare zone.",
+                "ja": "それが賢いですね！上の階への案内表示に沿って行くとライドシェア乗り場がありますよ。",
+                "ne": "सही विचार! माथि जाने संकेत पछ्याउनुस्, त्यहीँ राइडसेयर जोन छ।",
+                "zh": "明智之举！顺着指示牌上楼就是网约车乘车区。",
+                "ko": "그게 현명하네요! 표지판 따라 위로 올라가시면 승차 공유 픽업 구역이 나와요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l61-vp-1",
+      "en": "Just tap your phone right at the turnstile.",
+      "spokenText": "Just tap your phone right at the turnstile.",
+      "practiceKind": "vocab",
+      "vocabWord": "turnstile",
+      "vocabWordSpoken": "turnstile",
+      "vocabShortGloss": {
+        "ja": "自動改札機",
+        "ne": "प्रवेश गेट",
+        "zh": "检票闸机",
+        "ko": "개찰구"
+      },
+      "vocabMeaningEn": "the station gate where you tap your card or phone to enter",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "turnstile",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Transit Words",
+        "ja": "交通・駅ワード",
+        "ne": "यातायात शब्द",
+        "zh": "乘车核心词",
+        "ko": "대중교통 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: turnstile",
+        "ja": "重要単語：turnstile",
+        "ne": "मुख्य शब्द: turnstile",
+        "zh": "核心词汇：turnstile",
+        "ko": "핵심 단어: turnstile"
+      },
+      "meaning": {
+        "en": "the station gate where you tap your card or phone to enter",
+        "ja": "カードやスマホをタッチして通る駅の自動改札機",
+        "ne": "स्टेशन पस्दा कार्ड वा फोन ट्याप गरेर छिर्ने गेट",
+        "zh": "进站时刷卡或刷手机通过的检票闸机",
+        "ko": "카드나 휴대폰을 찍고 통과하는 지하철 개찰구"
+      },
+      "scene": "transit-train",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-vp-2",
+      "en": "You can buy or reload a transit card at that machine.",
+      "spokenText": "You can buy or reload a transit card at that machine.",
+      "practiceKind": "vocab",
+      "vocabWord": "transit card",
+      "vocabWordSpoken": "transit card",
+      "vocabShortGloss": {
+        "ja": "交通系ICカード",
+        "ne": "यातायात कार्ड",
+        "zh": "公交地铁卡",
+        "ko": "교통카드"
+      },
+      "vocabMeaningEn": "a reloadable card used to pay fares on buses and subways",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "transit card",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Transit Words",
+        "ja": "交通・駅ワード",
+        "ne": "यातायात शब्द",
+        "zh": "乘车核心词",
+        "ko": "대중교통 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: transit card",
+        "ja": "重要単語：transit card",
+        "ne": "मुख्य शब्द: transit card",
+        "zh": "核心词汇：transit card",
+        "ko": "핵심 단어: transit card"
+      },
+      "meaning": {
+        "en": "a reloadable card used to pay fares on buses and subways",
+        "ja": "チャージして電車やバスに乗れる交通系ICカード",
+        "ne": "बस र सबवेको भाडा तिर्न पैसा लोड गरेर चलाइने कार्ड",
+        "zh": "可充值的公交地铁通用交通卡",
+        "ko": "금액을 충전해 지하철과 버스를 타는 교통카드"
+      },
+      "scene": "transit-train",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-vp-3",
+      "en": "Make sure you tap on at the front card reader.",
+      "spokenText": "Make sure you tap on at the front card reader.",
+      "practiceKind": "vocab",
+      "vocabWord": "tap on",
+      "vocabWordSpoken": "tap on",
+      "vocabShortGloss": {
+        "ja": "タッチ乗車",
+        "ne": "ट्याप गर्नु",
+        "zh": "刷卡上车",
+        "ko": "태그 승차"
+      },
+      "vocabMeaningEn": "hold your transit card, credit card, or phone over the reader as you board",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "tap on",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Transit Words",
+        "ja": "交通・駅ワード",
+        "ne": "यातायात शब्द",
+        "zh": "乘车核心词",
+        "ko": "대중교통 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: tap on",
+        "ja": "重要単語：tap on",
+        "ne": "मुख्य शब्द: tap on",
+        "zh": "核心词汇：tap on",
+        "ko": "핵심 단어: tap on"
+      },
+      "meaning": {
+        "en": "hold your transit card, credit card, or phone over the reader as you board",
+        "ja": "改札やバス乗車時にカードやスマホをリーダーにタッチすること",
+        "ne": "बसमा चढ्दा वा गेटमा रिडरमाथि कार्ड वा फोन ट्याप गर्नु",
+        "zh": "进站或上车时把卡或手机贴近感应区刷一下",
+        "ko": "탑승하거나 통과할 때 단말기에 카드나 휴대폰을 대고 찍기"
+      },
+      "scene": "transit-train",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-vp-4",
+      "en": "The bus doesn't make change, so bring exact fare.",
+      "spokenText": "The bus doesn't make change, so bring exact fare.",
+      "practiceKind": "vocab",
+      "vocabWord": "exact fare",
+      "vocabWordSpoken": "exact fare",
+      "vocabShortGloss": {
+        "ja": "お釣りなし運賃",
+        "ne": "ठिकै भाडा",
+        "zh": "自备零钱",
+        "ko": "정확한 현금 요금"
+      },
+      "vocabMeaningEn": "the precise coin or bill amount for buses that do not give change",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "exact fare",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Transit Words",
+        "ja": "交通・駅ワード",
+        "ne": "यातायात शब्द",
+        "zh": "乘车核心词",
+        "ko": "대중교통 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: exact fare",
+        "ja": "重要単語：exact fare",
+        "ne": "मुख्य शब्द: exact fare",
+        "zh": "核心词汇：exact fare",
+        "ko": "핵심 단어: exact fare"
+      },
+      "meaning": {
+        "en": "the precise coin or bill amount for buses that do not give change",
+        "ja": "お釣りが出ないバスで用意しておく、ぴったり額の現金運賃",
+        "ne": "फिर्ता नपाइने बसमा चढाउनुपर्ने ठ्याक्कै मिल्ने रकम",
+        "zh": "公交车不找零时需要自备的足额零钱",
+        "ko": "거스름돈을 주지 않는 버스에서 딱 맞춰 내는 현금 요금"
+      },
+      "scene": "transit-train",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-vp-5",
+      "en": "You get a free transfer within two hours.",
+      "spokenText": "You get a free transfer within two hours.",
+      "practiceKind": "vocab",
+      "vocabWord": "transfer",
+      "vocabWordSpoken": "transfer",
+      "vocabShortGloss": {
+        "ja": "乗り換え",
+        "ne": "ट्रान्सफर",
+        "zh": "换乘",
+        "ko": "환승"
+      },
+      "vocabMeaningEn": "switching from one train or bus line to another, often free within a window",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "transfer",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Transit Words",
+        "ja": "交通・駅ワード",
+        "ne": "यातायात शब्द",
+        "zh": "乘车核心词",
+        "ko": "대중교통 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: transfer",
+        "ja": "重要単語：transfer",
+        "ne": "मुख्य शब्द: transfer",
+        "zh": "核心词汇：transfer",
+        "ko": "핵심 단어: transfer"
+      },
+      "meaning": {
+        "en": "switching from one train or bus line to another, often free within a window",
+        "ja": "別の電車やバス路線へ乗り継ぐこと（時間内は無料の場合も多い）",
+        "ne": "एउटा ट्रेन वा बसबाट अर्को लाइनमा सर्ने काम",
+        "zh": "从一条地铁或公交线换乘另一条线路（限时内常免费）",
+        "ko": "다른 열차나 버스 노선으로 갈아타는 것 (일정 시간 내 무료인 경우가 많음)"
+      },
+      "scene": "transit-train",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-vp-6",
+      "en": "Grab a day pass if you're riding all afternoon.",
+      "spokenText": "Grab a day pass if you're riding all afternoon.",
+      "practiceKind": "vocab",
+      "vocabWord": "pass",
+      "vocabWordSpoken": "pass",
+      "vocabShortGloss": {
+        "ja": "乗り放題パス",
+        "ne": "पास/टिकट",
+        "zh": "乘车通票",
+        "ko": "정기권·패스"
+      },
+      "vocabMeaningEn": "a day, weekend, or monthly ticket for unlimited transit rides",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "pass",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Transit Words",
+        "ja": "交通・駅ワード",
+        "ne": "यातायात शब्द",
+        "zh": "乘车核心词",
+        "ko": "대중교통 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: pass",
+        "ja": "重要単語：pass",
+        "ne": "मुख्य शब्द: pass",
+        "zh": "核心词汇：pass",
+        "ko": "핵심 단어: pass"
+      },
+      "meaning": {
+        "en": "a day, weekend, or monthly ticket for unlimited transit rides",
+        "ja": "1日券や定期券など、期間中乗り放題になるパス",
+        "ne": "दिनभर, हप्ता वा महिनाभर असीमित यात्रा गर्न मिल्ने पास",
+        "zh": "按天、按周或按月无限次乘车的通票",
+        "ko": "하루·주간·월간 단위로 무제한 탑승할 수 있는 패스권"
+      },
+      "scene": "transit-train",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-vp-7",
+      "en": "Make sure we're on the inbound side.",
+      "spokenText": "Make sure we're on the inbound side.",
+      "practiceKind": "vocab",
+      "vocabWord": "inbound",
+      "vocabWordSpoken": "inbound",
+      "vocabShortGloss": {
+        "ja": "都心行き",
+        "ne": "सहरतिर जाने",
+        "zh": "进城方向",
+        "ko": "도심행"
+      },
+      "vocabMeaningEn": "heading toward downtown or the city center",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "inbound",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Transit Words",
+        "ja": "交通・駅ワード",
+        "ne": "यातायात शब्द",
+        "zh": "乘车核心词",
+        "ko": "대중교통 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: inbound",
+        "ja": "重要単語：inbound",
+        "ne": "मुख्य शब्द: inbound",
+        "zh": "核心词汇：inbound",
+        "ko": "핵심 단어: inbound"
+      },
+      "meaning": {
+        "en": "heading toward downtown or the city center",
+        "ja": "ダウンタウンや都心方面へ向かうこと",
+        "ne": "सहरको मुख्य केन्द्र वा डाउनटाउनतिर जाने",
+        "zh": "开往市中心或闹市区方向的",
+        "ko": "시내 중심이나 다운타운 방향으로 가는"
+      },
+      "scene": "transit-train",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-vp-8",
+      "en": "Careful, that train runs express.",
+      "spokenText": "Careful, that train runs express.",
+      "practiceKind": "vocab",
+      "vocabWord": "express",
+      "vocabWordSpoken": "express",
+      "vocabShortGloss": {
+        "ja": "急行",
+        "ne": "एक्सप्रेस",
+        "zh": "快车",
+        "ko": "급행"
+      },
+      "vocabMeaningEn": "a faster train or bus route that skips minor stations and stops only at major hubs",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "express",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Transit Words",
+        "ja": "交通・駅ワード",
+        "ne": "यातायात शब्द",
+        "zh": "乘车核心词",
+        "ko": "대중교통 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: express",
+        "ja": "重要単語：express",
+        "ne": "मुख्य शब्द: express",
+        "zh": "核心词汇：express",
+        "ko": "핵심 단어: express"
+      },
+      "meaning": {
+        "en": "a faster train or bus route that skips minor stations and stops only at major hubs",
+        "ja": "小さな駅を通過し、主要駅だけに止まる速い電車やバス",
+        "ne": "साना स्टेशन छोडेर मुख्य स्टेशनमा मात्र रोकिने छिटो ट्रेन वा बस",
+        "zh": "跳过小站、只停靠主要枢纽站的快速列车或公交",
+        "ko": "작은 역은 건너뛰고 주요 역에만 정차하는 빠른 열차나 버스"
+      },
+      "scene": "transit-train",
+      "seed": 68,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-vp-9",
+      "en": "Heads up, this is the last stop for this train.",
+      "spokenText": "Heads up, this is the last stop for this train.",
+      "practiceKind": "vocab",
+      "vocabWord": "last stop",
+      "vocabWordSpoken": "last stop",
+      "vocabShortGloss": {
+        "ja": "終点",
+        "ne": "अन्तिम स्टप",
+        "zh": "终点站",
+        "ko": "종착역·종점"
+      },
+      "vocabMeaningEn": "the final station or stop on a route where everyone must get off",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "last stop",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Transit Words",
+        "ja": "交通・駅ワード",
+        "ne": "यातायात शब्द",
+        "zh": "乘车核心词",
+        "ko": "대중교통 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: last stop",
+        "ja": "重要単語：last stop",
+        "ne": "मुख्य शब्द: last stop",
+        "zh": "核心词汇：last stop",
+        "ko": "핵심 단어: last stop"
+      },
+      "meaning": {
+        "en": "the final station or stop on a route where everyone must get off",
+        "ja": "全員が降りる路線の終点・最終駅",
+        "ne": "सबै यात्रु ओर्लनुपर्ने रुटको अन्तिम स्टेशन वा स्टप",
+        "zh": "整条线路的终点站，所有乘客都必须下车",
+        "ko": "모든 승객이 내려야 하는 노선의 마지막 종착역·종점"
+      },
+      "scene": "transit-train",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-vp-10",
+      "en": "They announced a ten-minute signal delay ahead.",
+      "spokenText": "They announced a ten-minute signal delay ahead.",
+      "practiceKind": "vocab",
+      "vocabWord": "delay",
+      "vocabWordSpoken": "delay",
+      "vocabShortGloss": {
+        "ja": "遅延",
+        "ne": "ढिलाइ",
+        "zh": "延误",
+        "ko": "지연"
+      },
+      "vocabMeaningEn": "a hold-up caused by signal trouble, traffic, or weather that slows service",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "delay",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Transit Words",
+        "ja": "交通・駅ワード",
+        "ne": "यातायात शब्द",
+        "zh": "乘车核心词",
+        "ko": "대중교통 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: delay",
+        "ja": "重要単語：delay",
+        "ne": "मुख्य शब्द: delay",
+        "zh": "核心词汇：delay",
+        "ko": "핵심 단어: delay"
+      },
+      "meaning": {
+        "en": "a hold-up caused by signal trouble, traffic, or weather that slows service",
+        "ja": "信号トラブルや混雑などで運行が予定より遅れること",
+        "ne": "सिग्नल समस्या वा ट्राफिकले गर्दा गाडी समयभन्दा ढिलो हुनु",
+        "zh": "因信号、交通或天气原因导致的运行延误",
+        "ko": "신호 장애나 혼잡 등으로 열차·버스가 예정보다 늦어지는 것"
+      },
+      "scene": "transit-train",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-vp-11",
+      "en": "They're running shuttle buses all weekend.",
+      "spokenText": "They're running shuttle buses all weekend.",
+      "practiceKind": "vocab",
+      "vocabWord": "shuttle bus",
+      "vocabWordSpoken": "shuttle bus",
+      "vocabShortGloss": {
+        "ja": "代行バス",
+        "ne": "सटल बस",
+        "zh": "接驳巴士",
+        "ko": "대체 셔틀버스"
+      },
+      "vocabMeaningEn": "a temporary replacement bus running when train tracks are closed",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "shuttle buses",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Transit Words",
+        "ja": "交通・駅ワード",
+        "ne": "यातायात शब्द",
+        "zh": "乘车核心词",
+        "ko": "대중교통 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: shuttle bus",
+        "ja": "重要単語：shuttle bus",
+        "ne": "मुख्य शब्द: shuttle bus",
+        "zh": "核心词汇：shuttle bus",
+        "ko": "핵심 단어: shuttle bus"
+      },
+      "meaning": {
+        "en": "a temporary replacement bus running when train tracks are closed",
+        "ja": "線路工事や運休区間の代わりに走る臨時の代行バス",
+        "ne": "रेलको लिक बन्द हुँदा चलाइने अस्थायी वैकल्पिक बस",
+        "zh": "轨道维修或停运时用来替代地铁的临时接驳巴士",
+        "ko": "선로 공사나 운행 중단 구간에 대신 투입되는 임시 셔틀버스"
+      },
+      "scene": "transit-train",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-p-1",
+      "en": "Hey, does this train go downtown?",
+      "spokenText": "Hey, does this train go downtown?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep, inbound local - stops at every station downtown!",
+        "spokenText": "Yep, inbound local, stops at every station downtown!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "Confirming train direction & express vs. local before doors close - Express and local subways often share the exact same track, so a quick 3-second check before doors shut saves ten stops of backtracking.",
+        "ja": "乗車前にホームで行き先と急行・各駅停車を確かめる（同じ線路に急行と各駅停車が交互に来ることが多いため、ドアが閉まる前に3秒で確認すれば乗り過ごしを防げます。）",
+        "ne": "ढोका बन्द हुनुअघि ट्रेनको दिशा र एक्सप्रेस हो कि लोकल पक्का गर्दा (एउटै लिकमा एक्सप्रेस र लोकल दुवै आउन सक्ने भएकाले ढोका लाग्नुअघि ३ सेकेन्ड सोध्दा बाटो भुल्नबाट जोगिन्छ।)",
+        "zh": "在关门前核实列车方向与快慢车停靠（同一条轨道经常交替停靠快车和慢车，关门前花三秒问一句就能避免坐过十几站。）",
+        "ko": "문이 닫히기 전에 열차 방향과 급행·완행 여부 확인하기 (같은 선로에 급행과 완행이 함께 들어오는 경우가 많아 문 닫히기 전 3초만 확인하면 크게 돌아갈 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Confirming train direction & express vs. local before doors close",
+        "ja": "すみません、この電車はダウンタウンに行きますか？",
+        "ne": "सुन्नुस् न, यो ट्रेन डाउनटाउन जान्छ?",
+        "zh": "请问这趟车去市中心吗？",
+        "ko": "저기요, 이 열차 시내(다운타운) 쪽으로 가나요?"
+      },
+      "scene": "transit-train",
+      "seed": 72,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l61-p-2",
+      "en": "Is this the inbound platform, and does it run express or stop everywhere?",
+      "spokenText": "Is this the inbound platform, and does it run express or stop everywhere?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep, inbound local - stops at every station downtown!",
+        "spokenText": "Yep, inbound local, stops at every station downtown!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "Confirming train direction & express vs. local before doors close - Express and local subways often share the exact same track, so a quick 3-second check before doors shut saves ten stops of backtracking.",
+        "ja": "乗車前にホームで行き先と急行・各駅停車を確かめる（同じ線路に急行と各駅停車が交互に来ることが多いため、ドアが閉まる前に3秒で確認すれば乗り過ごしを防げます。）",
+        "ne": "ढोका बन्द हुनुअघि ट्रेनको दिशा र एक्सप्रेस हो कि लोकल पक्का गर्दा (एउटै लिकमा एक्सप्रेस र लोकल दुवै आउन सक्ने भएकाले ढोका लाग्नुअघि ३ सेकेन्ड सोध्दा बाटो भुल्नबाट जोगिन्छ।)",
+        "zh": "在关门前核实列车方向与快慢车停靠（同一条轨道经常交替停靠快车和慢车，关门前花三秒问一句就能避免坐过十几站。）",
+        "ko": "문이 닫히기 전에 열차 방향과 급행·완행 여부 확인하기 (같은 선로에 급행과 완행이 함께 들어오는 경우가 많아 문 닫히기 전 3초만 확인하면 크게 돌아갈 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Confirming train direction & express vs. local before doors close",
+        "ja": "ここは都心方面（inbound）のホームですか？あと、急行ですか、各駅に止まりますか？",
+        "ne": "यो इनबाउन्ड प्लेटफर्म हो, अनि यो ट्रेन एक्सप्रेस हो कि सबै स्टेशनमा रोकिन्छ?",
+        "zh": "这里是进城方向站台吗？这趟是快车还是每站都停？",
+        "ko": "여기가 도심행(inbound) 승강장 맞나요? 급행인가요, 모든 역에 다 서나요?"
+      },
+      "scene": "transit-train",
+      "seed": 73,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l61-r-1",
+      "en": "Yep, inbound local - stops at every station downtown!",
+      "spokenText": "Yep, inbound local, stops at every station downtown!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, does this train go downtown?\" (Express and local subways often share the exact same track, so a quick 3-second check before doors shut saves ten stops of backtracking.)",
+        "ja": "「Hey, does this train go downtown?」と言われたときの返事（同じ線路に急行と各駅停車が交互に来ることが多いため、ドアが閉まる前に3秒で確認すれば乗り過ごしを防げます。）",
+        "ne": "\"Hey, does this train go downtown?\" भन्दा फर्काउने जवाफ (एउटै लिकमा एक्सप्रेस र लोकल दुवै आउन सक्ने भएकाले ढोका लाग्नुअघि ३ सेकेन्ड सोध्दा बाटो भुल्नबाट जोगिन्छ।)",
+        "zh": "当对方说“Hey, does this train go downtown?”时的回应（同一条轨道经常交替停靠快车和慢车，关门前花三秒问一句就能避免坐过十几站。）",
+        "ko": "\"Hey, does this train go downtown?\"라고 말을 걸어왔을 때의 대답 (같은 선로에 급행과 완행이 함께 들어오는 경우가 많아 문 닫히기 전 3초만 확인하면 크게 돌아갈 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Confirming train direction & express vs. local before doors close",
+        "ja": "ええ、都心行きの各駅停車なのでダウンタウンの各駅に止まりますよ！",
+        "ne": "जान्छ, यो इनबाउन्ड लोकल हो - डाउनटाउनका सबै स्टेशनमा रोकिन्छ!",
+        "zh": "去的，这是进城慢车 - 市中心每站都停！",
+        "ko": "네, 도심행 완행이라 시내 모든 역에 다 서요!"
+      },
+      "scene": "transit-train",
+      "seed": 74,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l61-r-2",
+      "en": "Careful, this runs express - wait for the local if you need minor stops.",
+      "spokenText": "Careful, this runs express, wait for the local if you need minor stops.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, does this train go downtown?\" (Express and local subways often share the exact same track, so a quick 3-second check before doors shut saves ten stops of backtracking.)",
+        "ja": "「Hey, does this train go downtown?」と言われたときの返事（同じ線路に急行と各駅停車が交互に来ることが多いため、ドアが閉まる前に3秒で確認すれば乗り過ごしを防げます。）",
+        "ne": "\"Hey, does this train go downtown?\" भन्दा फर्काउने जवाफ (एउटै लिकमा एक्सप्रेस र लोकल दुवै आउन सक्ने भएकाले ढोका लाग्नुअघि ३ सेकेन्ड सोध्दा बाटो भुल्नबाट जोगिन्छ।)",
+        "zh": "当对方说“Hey, does this train go downtown?”时的回应（同一条轨道经常交替停靠快车和慢车，关门前花三秒问一句就能避免坐过十几站。）",
+        "ko": "\"Hey, does this train go downtown?\"라고 말을 걸어왔을 때의 대답 (같은 선로에 급행과 완행이 함께 들어오는 경우가 많아 문 닫히기 전 3초만 확인하면 크게 돌아갈 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Confirming train direction & express vs. local before doors close",
+        "ja": "気をつけて、これは急行なので小さい駅には止まりません。各駅停車を待ってね。",
+        "ne": "होसियार है, यो एक्सप्रेस हो - साना स्टेशनमा झर्नुपरे लोकल पर्खनुस्।",
+        "zh": "注意这趟是快车 - 要去小站的话等下一趟慢车。",
+        "ko": "조심하세요, 이건 급행이라 작은 역에 안 서니 완행을 기다리세요."
+      },
+      "scene": "transit-train",
+      "seed": 75,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l61-r-3",
+      "en": "Doors are closing - let's just catch the next one.",
+      "spokenText": "Doors are closing, let's just catch the next one.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, does this train go downtown?\" (Express and local subways often share the exact same track, so a quick 3-second check before doors shut saves ten stops of backtracking.)",
+        "ja": "「Hey, does this train go downtown?」と言われたときの返事（同じ線路に急行と各駅停車が交互に来ることが多いため、ドアが閉まる前に3秒で確認すれば乗り過ごしを防げます。）",
+        "ne": "\"Hey, does this train go downtown?\" भन्दा फर्काउने जवाफ (एउटै लिकमा एक्सप्रेस र लोकल दुवै आउन सक्ने भएकाले ढोका लाग्नुअघि ३ सेकेन्ड सोध्दा बाटो भुल्नबाट जोगिन्छ।)",
+        "zh": "当对方说“Hey, does this train go downtown?”时的回应（同一条轨道经常交替停靠快车和慢车，关门前花三秒问一句就能避免坐过十几站。）",
+        "ko": "\"Hey, does this train go downtown?\"라고 말을 걸어왔을 때의 대답 (같은 선로에 급행과 완행이 함께 들어오는 경우가 많아 문 닫히기 전 3초만 확인하면 크게 돌아갈 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Confirming train direction & express vs. local before doors close",
+        "ja": "ドアが閉まりそうだから、無理せず次のに乗ろう。",
+        "ne": "ढोका बन्द हुन लाग्यो - अर्को ट्रेनमा जाऔँ न।",
+        "zh": "门要关了 - 咱们等下一趟吧。",
+        "ko": "문 닫힌다, 무리하지 말고 그냥 다음 차 타자."
+      },
+      "scene": "transit-train",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-p-3",
+      "en": "Excuse me, does this bus stop near Union Station?",
+      "spokenText": "Excuse me, does this bus stop near Union Station?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep, drops you right out front in four stops.",
+        "spokenText": "Yep, drops you right out front in four stops."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "Checking stops & last-stop rules with a bus driver - Drivers give a fast yes or no if you ask right as you step on before the bus pulls out.",
+        "ja": "バスの運転手に停車場所・残り駅数・終点を確認する（バスに乗り込んだ瞬間に短く聞けば、発車前に運転手がすぐ一言で教えてくれます。）",
+        "ne": "बस ड्राइभरसँग स्टप र अन्तिम बिन्दुबारे बुझ्दा (बसमा चढ्नेबित्तिकै छोटकरीमा सोध्दा गाडी गुड्नुअघि नै ड्राइभरले तुरुन्तै जवाफ दिन्छन्।)",
+        "zh": "向公交司机确认停靠站、站数和终点站（刚上车就简短发问，司机在发车前立刻就能给你准确答复。）",
+        "ko": "버스 기사님께 정류장, 남은 정거장 수, 종점 확인하기 (버스에 올라타자마자 짧게 물으면 출발 전에 기사님이 바로 알려 주셔요.)"
+      },
+      "meaning": {
+        "en": "Checking stops & last-stop rules with a bus driver",
+        "ja": "すみません、このバスはUnion Stationの近くに止まりますか？",
+        "ne": "माफ गर्नुस्, यो बस Union Station नजिकै रोकिन्छ?",
+        "zh": "打扰一下，这趟公交在Union Station附近停吗？",
+        "ko": "실례지만, 이 버스 Union Station 근처에 서나요?"
+      },
+      "scene": "transit-train",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-p-4",
+      "en": "How many stops until Central?",
+      "spokenText": "How many stops until Central?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep, drops you right out front in four stops.",
+        "spokenText": "Yep, drops you right out front in four stops."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "Checking stops & last-stop rules with a bus driver - Drivers give a fast yes or no if you ask right as you step on before the bus pulls out.",
+        "ja": "バスの運転手に停車場所・残り駅数・終点を確認する（バスに乗り込んだ瞬間に短く聞けば、発車前に運転手がすぐ一言で教えてくれます。）",
+        "ne": "बस ड्राइभरसँग स्टप र अन्तिम बिन्दुबारे बुझ्दा (बसमा चढ्नेबित्तिकै छोटकरीमा सोध्दा गाडी गुड्नुअघि नै ड्राइभरले तुरुन्तै जवाफ दिन्छन्।)",
+        "zh": "向公交司机确认停靠站、站数和终点站（刚上车就简短发问，司机在发车前立刻就能给你准确答复。）",
+        "ko": "버스 기사님께 정류장, 남은 정거장 수, 종점 확인하기 (버스에 올라타자마자 짧게 물으면 출발 전에 기사님이 바로 알려 주셔요.)"
+      },
+      "meaning": {
+        "en": "Checking stops & last-stop rules with a bus driver",
+        "ja": "Centralまであと何停留所ですか？",
+        "ne": "Central पुग्न अब कति स्टप बाँकी छ?",
+        "zh": "到Central还有几站？",
+        "ko": "Central까지 몇 정거장 남았나요?"
+      },
+      "scene": "transit-train",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-r-4",
+      "en": "Yep, drops you right out front in four stops.",
+      "spokenText": "Yep, drops you right out front in four stops.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, does this bus stop near Union Station?\" (Drivers give a fast yes or no if you ask right as you step on before the bus pulls out.)",
+        "ja": "「Excuse me, does this bus stop near Union Station?」と言われたときの返事（バスに乗り込んだ瞬間に短く聞けば、発車前に運転手がすぐ一言で教えてくれます。）",
+        "ne": "\"Excuse me, does this bus stop near Union Station?\" भन्दा फर्काउने जवाफ (बसमा चढ्नेबित्तिकै छोटकरीमा सोध्दा गाडी गुड्नुअघि नै ड्राइभरले तुरुन्तै जवाफ दिन्छन्।)",
+        "zh": "当对方说“Excuse me, does this bus stop near Union Station?”时的回应（刚上车就简短发问，司机在发车前立刻就能给你准确答复。）",
+        "ko": "\"Excuse me, does this bus stop near Union Station?\"라고 말을 걸어왔을 때의 대답 (버스에 올라타자마자 짧게 물으면 출발 전에 기사님이 바로 알려 주셔요.)"
+      },
+      "meaning": {
+        "en": "Checking stops & last-stop rules with a bus driver",
+        "ja": "はい、4つ先でちょうど目の前に止まりますよ。",
+        "ne": "रोकिन्छ, अब ४ स्टपमै ठ्याक्कै अगाडि पुग्छ।",
+        "zh": "停的，再坐四站就在正门口下。",
+        "ko": "네, 네 정거장만 가면 바로 앞에 서요."
+      },
+      "scene": "transit-train",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-r-5",
+      "en": "Actually, this is our last stop - catch the 42 across the street.",
+      "spokenText": "Actually, this is our last stop, catch the forty-two across the street.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, does this bus stop near Union Station?\" (Drivers give a fast yes or no if you ask right as you step on before the bus pulls out.)",
+        "ja": "「Excuse me, does this bus stop near Union Station?」と言われたときの返事（バスに乗り込んだ瞬間に短く聞けば、発車前に運転手がすぐ一言で教えてくれます。）",
+        "ne": "\"Excuse me, does this bus stop near Union Station?\" भन्दा फर्काउने जवाफ (बसमा चढ्नेबित्तिकै छोटकरीमा सोध्दा गाडी गुड्नुअघि नै ड्राइभरले तुरुन्तै जवाफ दिन्छन्।)",
+        "zh": "当对方说“Excuse me, does this bus stop near Union Station?”时的回应（刚上车就简短发问，司机在发车前立刻就能给你准确答复。）",
+        "ko": "\"Excuse me, does this bus stop near Union Station?\"라고 말을 걸어왔을 때의 대답 (버스에 올라타자마자 짧게 물으면 출발 전에 기사님이 바로 알려 주셔요.)"
+      },
+      "meaning": {
+        "en": "Checking stops & last-stop rules with a bus driver",
+        "ja": "実はここが終点なんです。向かい側から42番に乗ってください。",
+        "ne": "खासमा यो नै अन्तिम स्टप हो - पारिपट्टिबाट ४२ नम्बर बस लिनुस्।",
+        "zh": "其实这站就是终点站了 - 到街对面去坐42路车。",
+        "ko": "사실 여기가 종점이에요. 길 건너편에서 42번 버스를 타세요."
+      },
+      "scene": "transit-train",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-p-5",
+      "en": "It didn't read my tap - let me try again.",
+      "spokenText": "It didn't read my tap, let me try again.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah! Tap on with the same transit card within two hours for a free transfer.",
+        "spokenText": "Yeah! Tap on with the same transit card within two hours for a free transfer."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "Tapping on, checking exact fare, passes & free transfers - Saying \"let me try again\" keeps the turnstile line relaxed while you adjust your card or phone.",
+        "ja": "タッチ決済のやり直し、お釣りなし運賃、パスや無料乗り換えを確認する（改札で反応しないときも \"let me try again\" と声をかければ、後ろの人を待たせても気まずくなりません。）",
+        "ne": "ट्याप दोहोर्‍याउन, ठिकै भाडा, पास र नि:शुल्क ट्रान्सफरबारे सोध्न (गेटमा कार्ड नटिप्दा \"let me try again\" भनिदिँदा पछाडिको लाइनमा अड्किएको जस्तो लाग्दैन।)",
+        "zh": "重刷进站、核实零钱车费、通票及免费换乘（刷卡没反应时顺口说一句“let me try again”，排在后面的人就不会着急。）",
+        "ko": "태그 재시도, 현금 요금·패스 및 무료 환승 확인하기 (개찰구에서 태그가 안 될 때 \"let me try again\"이라고 말하면 뒷사람 눈치 보지 않고 다시 찍을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Tapping on, checking exact fare, passes & free transfers",
+        "ja": "タッチが反応しなかったので、もう一回やってみますね。",
+        "ne": "मेरो ट्याप टिपेनछ - म फेरि एकपटक ट्राई गर्छु है।",
+        "zh": "刚才没刷上，我再试一下。",
+        "ko": "태그가 안 찍혔네요, 다시 한번 찍어 볼게요."
+      },
+      "scene": "transit-train",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-p-6",
+      "en": "Do I get a free transfer to the bus?",
+      "spokenText": "Do I get a free transfer to the bus?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah! Tap on with the same transit card within two hours for a free transfer.",
+        "spokenText": "Yeah! Tap on with the same transit card within two hours for a free transfer."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "Tapping on, checking exact fare, passes & free transfers - Saying \"let me try again\" keeps the turnstile line relaxed while you adjust your card or phone.",
+        "ja": "タッチ決済のやり直し、お釣りなし運賃、パスや無料乗り換えを確認する（改札で反応しないときも \"let me try again\" と声をかければ、後ろの人を待たせても気まずくなりません。）",
+        "ne": "ट्याप दोहोर्‍याउन, ठिकै भाडा, पास र नि:शुल्क ट्रान्सफरबारे सोध्न (गेटमा कार्ड नटिप्दा \"let me try again\" भनिदिँदा पछाडिको लाइनमा अड्किएको जस्तो लाग्दैन।)",
+        "zh": "重刷进站、核实零钱车费、通票及免费换乘（刷卡没反应时顺口说一句“let me try again”，排在后面的人就不会着急。）",
+        "ko": "태그 재시도, 현금 요금·패스 및 무료 환승 확인하기 (개찰구에서 태그가 안 될 때 \"let me try again\"이라고 말하면 뒷사람 눈치 보지 않고 다시 찍을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Tapping on, checking exact fare, passes & free transfers",
+        "ja": "バスへの乗り換えは無料になりますか？",
+        "ne": "बसमा सर्दा नि:शुल्क ट्रान्सफर पाइन्छ?",
+        "zh": "换乘公交是免费的吗？",
+        "ko": "버스로 갈아탈 때 무료 환승이 되나요?"
+      },
+      "scene": "transit-train",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-r-6",
+      "en": "Yeah! Tap on with the same transit card within two hours for a free transfer.",
+      "spokenText": "Yeah! Tap on with the same transit card within two hours for a free transfer.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "When someone says \"It didn't read my tap - let me try again.\" (Saying \"let me try again\" keeps the turnstile line relaxed while you adjust your card or phone.)",
+        "ja": "「It didn't read my tap - let me try again.」と言われたときの返事（改札で反応しないときも \"let me try again\" と声をかければ、後ろの人を待たせても気まずくなりません。）",
+        "ne": "\"It didn't read my tap - let me try again.\" भन्दा फर्काउने जवाफ (गेटमा कार्ड नटिप्दा \"let me try again\" भनिदिँदा पछाडिको लाइनमा अड्किएको जस्तो लाग्दैन।)",
+        "zh": "当对方说“It didn't read my tap - let me try again.”时的回应（刷卡没反应时顺口说一句“let me try again”，排在后面的人就不会着急。）",
+        "ko": "\"It didn't read my tap - let me try again.\"라고 말을 걸어왔을 때의 대답 (개찰구에서 태그가 안 될 때 \"let me try again\"이라고 말하면 뒷사람 눈치 보지 않고 다시 찍을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Tapping on, checking exact fare, passes & free transfers",
+        "ja": "はい！2時間以内に同じ交通系ICカードでタッチすれば無料乗り換えになりますよ。",
+        "ne": "पाइन्छ! दुई घण्टाभित्र उही यातायात कार्ड ट्याप अन गर्दा नि:शुल्क ट्रान्सफर हुन्छ।",
+        "zh": "对！两小时内用同一张交通卡刷卡上车就免费换乘。",
+        "ko": "네! 두 시간 안에 같은 교통카드로 태그하면 무료 환승이 적용돼요."
+      },
+      "scene": "transit-train",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-r-7-chunk1",
+      "en": "Buses take exact fare in cash.",
+      "spokenText": "Buses take exact fare in cash.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "When someone says \"It didn't read my tap - let me try again.\" (Saying \"let me try again\" keeps the turnstile line relaxed while you adjust your card or phone.)",
+        "ja": "「It didn't read my tap - let me try again.」と言われたときの返事（改札で反応しないときも \"let me try again\" と声をかければ、後ろの人を待たせても気まずくなりません。）",
+        "ne": "\"It didn't read my tap - let me try again.\" भन्दा फर्काउने जवाफ (गेटमा कार्ड नटिप्दा \"let me try again\" भनिदिँदा पछाडिको लाइनमा अड्किएको जस्तो लाग्दैन।)",
+        "zh": "当对方说“It didn't read my tap - let me try again.”时的回应（刷卡没反应时顺口说一句“let me try again”，排在后面的人就不会着急。）",
+        "ko": "\"It didn't read my tap - let me try again.\"라고 말을 걸어왔을 때의 대답 (개찰구에서 태그가 안 될 때 \"let me try again\"이라고 말하면 뒷사람 눈치 보지 않고 다시 찍을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Tapping on, checking exact fare, passes & free transfers",
+        "ja": "現金ならお釣りなしのちょうど額、または駅の券売機でパスを買えますよ。",
+        "ne": "बसमा ठिकै नगद भाडा चाहिन्छ, वा स्टेशनको मेसिनबाट पास लिन सक्नुहुन्छ।",
+        "zh": "公交车付现金需要自备足额零钱，也可以在车站自助机买通票。",
+        "ko": "현금은 거스름돈 없이 딱 맞춰 내셔야 하고, 역 키오스크에서 패스를 충전할 수도 있어요."
+      },
+      "scene": "transit-train",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-r-7-chunk2",
+      "en": "Or you can load a pass at the station kiosk.",
+      "spokenText": "Or you can load a pass at the station kiosk.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Platforms & Transfers",
+        "ja": "乗り場・運賃・乗り換え",
+        "ne": "प्लेटफर्म र ट्रान्सफर",
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
+      },
+      "contextCue": {
+        "en": "When someone says \"It didn't read my tap - let me try again.\" (Saying \"let me try again\" keeps the turnstile line relaxed while you adjust your card or phone.)",
+        "ja": "「It didn't read my tap - let me try again.」と言われたときの返事（改札で反応しないときも \"let me try again\" と声をかければ、後ろの人を待たせても気まずくなりません。）",
+        "ne": "\"It didn't read my tap - let me try again.\" भन्दा फर्काउने जवाफ (गेटमा कार्ड नटिप्दा \"let me try again\" भनिदिँदा पछाडिको लाइनमा अड्किएको जस्तो लाग्दैन।)",
+        "zh": "当对方说“It didn't read my tap - let me try again.”时的回应（刷卡没反应时顺口说一句“let me try again”，排在后面的人就不会着急。）",
+        "ko": "\"It didn't read my tap - let me try again.\"라고 말을 걸어왔을 때의 대답 (개찰구에서 태그가 안 될 때 \"let me try again\"이라고 말하면 뒷사람 눈치 보지 않고 다시 찍을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Tapping on, checking exact fare, passes & free transfers",
+        "ja": "現金ならお釣りなしのちょうど額、または駅の券売機でパスを買えますよ。",
+        "ne": "बसमा ठिकै नगद भाडा चाहिन्छ, वा स्टेशनको मेसिनबाट पास लिन सक्नुहुन्छ।",
+        "zh": "公交车付现金需要自备足额零钱，也可以在车站自助机买通票。",
+        "ko": "현금은 거스름돈 없이 딱 맞춰 내셔야 하고, 역 키오스크에서 패스를 충전할 수도 있어요."
+      },
+      "scene": "transit-train",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-p-7",
+      "en": "Hey, are you getting off at this stop?",
+      "spokenText": "Hey, are you getting off at this stop?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "No, go right ahead - let me step aside.",
+        "spokenText": "No, go right ahead, let me step aside."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "Squeezing off a packed train or making room at the doors - Asking 'Are you getting off?' is polite shorthand for 'May I squeeze past you?' when doors are packed.",
+        "ja": "満員電車でドア付近の人に声をかけて降りる、または道を譲る（混雑した車内で \"Are you getting off?\" と聞くのは、ぶつからずに前へ通してもらうための丁寧な合図です。）",
+        "ne": "भीड भएको ट्रेनबाट ओर्लँदा वा ढोका छेउ बाटो छोड्दा (भीडमा \"Are you getting off?\" सोध्नुको अर्थ म अगाडि बढ्न खोज्दै छु भन्ने नम्र संकेत हो।)",
+        "zh": "挤下拥挤地铁或给下车乘客侧身让道（在挤满人的车厢里问“你这站下吗？”，其实就是礼貌示意对方侧身让你出去。）",
+        "ko": "만원 열차 문 앞에서 내려 달라고 하거나 비켜 주기 (만원 열차에서 \"이번 역에 내리세요?\"라고 묻는 건 부딪히지 않고 지나가겠다는 정중한 신호예요.)"
+      },
+      "meaning": {
+        "en": "Squeezing off a packed train or making room at the doors",
+        "ja": "すみません、次の駅で降りますか？",
+        "ne": "सुन्नुस् न, के तपाईं यही स्टपमा ओर्लनुहुन्छ?",
+        "zh": "请问你这一站下车吗？",
+        "ko": "저기요, 혹시 이번 역에서 내리시나요?"
+      },
+      "scene": "transit-train",
+      "seed": 86,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l61-r-8",
+      "en": "No, go right ahead - let me step aside.",
+      "spokenText": "No, go right ahead, let me step aside.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, are you getting off at this stop?\" (Asking 'Are you getting off?' is polite shorthand for 'May I squeeze past you?' when doors are packed.)",
+        "ja": "「Hey, are you getting off at this stop?」と言われたときの返事（混雑した車内で \"Are you getting off?\" と聞くのは、ぶつからずに前へ通してもらうための丁寧な合図です。）",
+        "ne": "\"Hey, are you getting off at this stop?\" भन्दा फर्काउने जवाफ (भीडमा \"Are you getting off?\" सोध्नुको अर्थ म अगाडि बढ्न खोज्दै छु भन्ने नम्र संकेत हो।)",
+        "zh": "当对方说“Hey, are you getting off at this stop?”时的回应（在挤满人的车厢里问“你这站下吗？”，其实就是礼貌示意对方侧身让你出去。）",
+        "ko": "\"Hey, are you getting off at this stop?\"라고 말을 걸어왔을 때의 대답 (만원 열차에서 \"이번 역에 내리세요?\"라고 묻는 건 부딪히지 않고 지나가겠다는 정중한 신호예요.)"
+      },
+      "meaning": {
+        "en": "Squeezing off a packed train or making room at the doors",
+        "ja": "いいえ、どうぞ通ってください。今よけますね。",
+        "ne": "होइन, जानुस् न - म अलिकति साइड लाग्छु।",
+        "zh": "不下，你先请 - 我往旁边让一下。",
+        "ko": "아니요, 먼저 나가세요. 제가 옆으로 비켜 드릴게요."
+      },
+      "scene": "transit-train",
+      "seed": 87,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l61-r-9",
+      "en": "Getting off here, excuse me!",
+      "spokenText": "Getting off here, excuse me!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, are you getting off at this stop?\" (Asking 'Are you getting off?' is polite shorthand for 'May I squeeze past you?' when doors are packed.)",
+        "ja": "「Hey, are you getting off at this stop?」と言われたときの返事（混雑した車内で \"Are you getting off?\" と聞くのは、ぶつからずに前へ通してもらうための丁寧な合図です。）",
+        "ne": "\"Hey, are you getting off at this stop?\" भन्दा फर्काउने जवाफ (भीडमा \"Are you getting off?\" सोध्नुको अर्थ म अगाडि बढ्न खोज्दै छु भन्ने नम्र संकेत हो।)",
+        "zh": "当对方说“Hey, are you getting off at this stop?”时的回应（在挤满人的车厢里问“你这站下吗？”，其实就是礼貌示意对方侧身让你出去。）",
+        "ko": "\"Hey, are you getting off at this stop?\"라고 말을 걸어왔을 때의 대답 (만원 열차에서 \"이번 역에 내리세요?\"라고 묻는 건 부딪히지 않고 지나가겠다는 정중한 신호예요.)"
+      },
+      "meaning": {
+        "en": "Squeezing off a packed train or making room at the doors",
+        "ja": "ここで降ります、すみません！",
+        "ne": "म यहाँ ओर्लन्छु है, माफ गर्नुस्!",
+        "zh": "这站下车，借过一下！",
+        "ko": "이번 역에서 내려요, 실례합니다!"
+      },
+      "scene": "transit-train",
+      "seed": 88,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l61-r-10",
+      "en": "Coming through, sorry!",
+      "spokenText": "Coming through, sorry!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, are you getting off at this stop?\" (Asking 'Are you getting off?' is polite shorthand for 'May I squeeze past you?' when doors are packed.)",
+        "ja": "「Hey, are you getting off at this stop?」と言われたときの返事（混雑した車内で \"Are you getting off?\" と聞くのは、ぶつからずに前へ通してもらうための丁寧な合図です。）",
+        "ne": "\"Hey, are you getting off at this stop?\" भन्दा फर्काउने जवाफ (भीडमा \"Are you getting off?\" सोध्नुको अर्थ म अगाडि बढ्न खोज्दै छु भन्ने नम्र संकेत हो।)",
+        "zh": "当对方说“Hey, are you getting off at this stop?”时的回应（在挤满人的车厢里问“你这站下吗？”，其实就是礼貌示意对方侧身让你出去。）",
+        "ko": "\"Hey, are you getting off at this stop?\"라고 말을 걸어왔을 때의 대답 (만원 열차에서 \"이번 역에 내리세요?\"라고 묻는 건 부딪히지 않고 지나가겠다는 정중한 신호예요.)"
+      },
+      "meaning": {
+        "en": "Squeezing off a packed train or making room at the doors",
+        "ja": "通ります、すみません！",
+        "ne": "म निस्कँदै छु है, माफ गर्नुस्!",
+        "zh": "麻烦让一让，不好意思！",
+        "ko": "지나갈게요, 죄송합니다!"
+      },
+      "scene": "transit-train",
+      "seed": 89,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l61-p-8",
+      "en": "Back door, please!",
+      "spokenText": "Back door, please!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Opening it now - watch your step!",
+        "spokenText": "Opening it now, watch your step!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "Alerting the bus driver to open rear doors",
+        "ja": "バスの後ろドアが開かないときに運転手へ声をかける",
+        "ne": "बसको पछाडिको ढोका नखुल्दा ड्राइभरलाई आवाज दिँदा",
+        "zh": "提醒公交司机开后门下车",
+        "ko": "버스 뒷문 열어 달라고 기사님께 외치기"
+      },
+      "meaning": {
+        "en": "Alerting the bus driver to open rear doors",
+        "ja": "後ろのドア、お願いします！",
+        "ne": "पछाडिको ढोका खोलिदिनुस् न!",
+        "zh": "麻烦开一下后门！",
+        "ko": "뒷문 좀 열어 주세요!"
+      },
+      "scene": "transit-train",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-p-9",
+      "en": "Sorry, that was my stop - could I hop off?",
+      "spokenText": "Sorry, that was my stop, could I hop off?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Opening it now - watch your step!",
+        "spokenText": "Opening it now, watch your step!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "Alerting the bus driver to open rear doors",
+        "ja": "バスの後ろドアが開かないときに運転手へ声をかける",
+        "ne": "बसको पछाडिको ढोका नखुल्दा ड्राइभरलाई आवाज दिँदा",
+        "zh": "提醒公交司机开后门下车",
+        "ko": "버스 뒷문 열어 달라고 기사님께 외치기"
+      },
+      "meaning": {
+        "en": "Alerting the bus driver to open rear doors",
+        "ja": "すみません、今のが降りる停留所だったのですが、降りてもいいですか？",
+        "ne": "माफ गर्नुस्, मेरो स्टप यही थियो - म झर्न मिल्छ?",
+        "zh": "不好意思，刚才那站我就该下了，能让我下个车吗？",
+        "ko": "죄송한데 방금이 제가 내릴 정류장이었어요. 지금 내려도 될까요?"
+      },
+      "scene": "transit-train",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-r-11",
+      "en": "Opening it now - watch your step!",
+      "spokenText": "Opening it now, watch your step!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "When someone says \"Back door, please!\" (Alerting the bus driver to open rear doors)",
+        "ja": "「Back door, please!」と言われたときの返事（バスの後ろドアが開かないときに運転手へ声をかける）",
+        "ne": "\"Back door, please!\" भन्दा फर्काउने जवाफ (बसको पछाडिको ढोका नखुल्दा ड्राइभरलाई आवाज दिँदा)",
+        "zh": "当对方说“Back door, please!”时的回应（提醒公交司机开后门下车）",
+        "ko": "\"Back door, please!\"라고 말을 걸어왔을 때의 대답 (버스 뒷문 열어 달라고 기사님께 외치기)"
+      },
+      "meaning": {
+        "en": "Alerting the bus driver to open rear doors",
+        "ja": "今開けますね、足元お気をつけください！",
+        "ne": "ल खोलिदिएँ - पाइला ध्यान दिनुहोला है!",
+        "zh": "这就给您开，下车小心台阶！",
+        "ko": "지금 열어 드릴게요, 발밑 조심하세요!"
+      },
+      "scene": "transit-train",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-p-10",
+      "en": "Did the speaker say signal delays? Have you been waiting long?",
+      "spokenText": "Did the speaker say signal delays? Have you been waiting long?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I think they said signal delays ahead - almost twenty minutes now.",
+        "spokenText": "I think they said signal delays ahead, almost twenty minutes now."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "Checking muffled announcements, delays & shuttle buses",
+        "ja": "聞き取りづらい放送や遅延・代行シャトルバスの状況を聞く",
+        "ne": "अस्पष्ट घोषणा, ढिलाइ र सटल बसबारे छेउका यात्रुसँग बुझ्दा",
+        "zh": "核对听不清的延误广播与替代接驳巴士",
+        "ko": "안 들린 안내방송, 지연 상황 및 대체 셔틀버스 확인하기"
+      },
+      "meaning": {
+        "en": "Checking muffled announcements, delays & shuttle buses",
+        "ja": "今の放送、信号トラブルって言っていました？もう結構待っていますか？",
+        "ne": "स्पिकरले सिग्नल ढिलाइ भन्यो हो? तपाईंले पर्खिनुभएको धेरै भयो?",
+        "zh": "广播刚才是说信号延误吗？你等很久了吗？",
+        "ko": "방금 방송에서 신호 지연이라고 했나요? 기다리신 지 꽤 되셨어요?"
+      },
+      "scene": "transit-train",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-r-12",
+      "en": "I think they said signal delays ahead - almost twenty minutes now.",
+      "spokenText": "I think they said signal delays ahead, almost twenty minutes now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did the speaker say signal delays? Have you been waiting long?\" (Checking muffled announcements, delays & shuttle buses)",
+        "ja": "「Did the speaker say signal delays? Have you been waiting long?」と言われたときの返事（聞き取りづらい放送や遅延・代行シャトルバスの状況を聞く）",
+        "ne": "\"Did the speaker say signal delays? Have you been waiting long?\" भन्दा फर्काउने जवाफ (अस्पष्ट घोषणा, ढिलाइ र सटल बसबारे छेउका यात्रुसँग बुझ्दा)",
+        "zh": "当对方说“Did the speaker say signal delays? Have you been waiting long?”时的回应（核对听不清的延误广播与替代接驳巴士）",
+        "ko": "\"Did the speaker say signal delays? Have you been waiting long?\"라고 말을 걸어왔을 때의 대답 (안 들린 안내방송, 지연 상황 및 대체 셔틀버스 확인하기)"
+      },
+      "meaning": {
+        "en": "Checking muffled announcements, delays & shuttle buses",
+        "ja": "確か、この先で信号トラブルによる遅れって言っていました。もう20分近く待っています。",
+        "ne": "अगाडि सिग्नल ढिलाइ छ भनेको जस्तो लाग्यो - झन्डै बीस मिनेट भइसक्यो।",
+        "zh": "我听着好像说前面信号延误，已经快等二十分钟了。",
+        "ko": "앞쪽에 신호 지연이라고 한 것 같아요. 벌써 거의 20분째예요."
+      },
+      "scene": "transit-train",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-r-13",
+      "en": "Yeah, tracks are backed up - they ran a shuttle bus yesterday too.",
+      "spokenText": "Yeah, tracks are backed up, they ran a shuttle bus yesterday too.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did the speaker say signal delays? Have you been waiting long?\" (Checking muffled announcements, delays & shuttle buses)",
+        "ja": "「Did the speaker say signal delays? Have you been waiting long?」と言われたときの返事（聞き取りづらい放送や遅延・代行シャトルバスの状況を聞く）",
+        "ne": "\"Did the speaker say signal delays? Have you been waiting long?\" भन्दा फर्काउने जवाफ (अस्पष्ट घोषणा, ढिलाइ र सटल बसबारे छेउका यात्रुसँग बुझ्दा)",
+        "zh": "当对方说“Did the speaker say signal delays? Have you been waiting long?”时的回应（核对听不清的延误广播与替代接驳巴士）",
+        "ko": "\"Did the speaker say signal delays? Have you been waiting long?\"라고 말을 걸어왔을 때의 대답 (안 들린 안내방송, 지연 상황 및 대체 셔틀버스 확인하기)"
+      },
+      "meaning": {
+        "en": "Checking muffled announcements, delays & shuttle buses",
+        "ja": "ええ、路線が詰まっているみたいで。昨日も代行シャトルバスが出ていましたよ。",
+        "ne": "हो नि, लिक जाम छ - हिजो पनि सटल बस चलाएका थिए।",
+        "zh": "对，线路堵住了 - 昨天他们也开了接驳巴士。",
+        "ko": "네, 열차가 밀렸네요. 어제도 대체 셔틀버스가 다녔거든요."
+      },
+      "scene": "transit-train",
+      "seed": 95,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-p-11",
+      "en": "Ugh, looks like this line is backed up - I might just grab an Uber.",
+      "spokenText": "Ugh, looks like this line is backed up, I might just grab an Uber.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Smart move! Follow the signs upstairs for the rideshare zone.",
+        "spokenText": "Smart move! Follow the signs upstairs for the rideshare zone."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "Pivoting to an Uber & finding the rideshare pickup corner",
+        "ja": "遅延時にUberへ切り替え、配車アプリの乗り場を確認する",
+        "ne": "ढिलाइ हुँदा Uber रोज्ने र राइडसेयर चढ्ने कुना पत्ता लगाउने",
+        "zh": "线路拥堵时改叫网约车并确认上车街角",
+        "ko": "연착 시 우버로 갈아타고 픽업 구역 찾기"
+      },
+      "meaning": {
+        "en": "Pivoting to an Uber & finding the rideshare pickup corner",
+        "ja": "うわあ、この路線は詰まっているみたいなので、もうUberを呼ぼうかな。",
+        "ne": "ओहो, यो लाइन जाम भएजस्तो छ - म त अब Uber नै बोलाउँछु होला।",
+        "zh": "唉，看来这条线堵住了 - 我干脆打个Uber算了。",
+        "ko": "아, 이 노선이 꽉 밀려 있나 보네요. 그냥 우버 잡아야겠어요."
+      },
+      "scene": "transit-train",
+      "seed": 96,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-p-12",
+      "en": "I can't find the rideshare pickup area - which corner?",
+      "spokenText": "I can't find the rideshare pickup area, which corner?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Smart move! Follow the signs upstairs for the rideshare zone.",
+        "spokenText": "Smart move! Follow the signs upstairs for the rideshare zone."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "Pivoting to an Uber & finding the rideshare pickup corner",
+        "ja": "遅延時にUberへ切り替え、配車アプリの乗り場を確認する",
+        "ne": "ढिलाइ हुँदा Uber रोज्ने र राइडसेयर चढ्ने कुना पत्ता लगाउने",
+        "zh": "线路拥堵时改叫网约车并确认上车街角",
+        "ko": "연착 시 우버로 갈아타고 픽업 구역 찾기"
+      },
+      "meaning": {
+        "en": "Pivoting to an Uber & finding the rideshare pickup corner",
+        "ja": "ライドシェアの乗り場が見つからないのですが、どの角にいますか？",
+        "ne": "मैले राइडसेयर चढ्ने ठाउँ भेटिनँ - तपाईं कुन कुनामा हुनुहुन्छ?",
+        "zh": "我找不到网约车上车点 - 请问你在哪个街角？",
+        "ko": "승차 공유 픽업 구역을 못 찾겠어요. 어느 쪽 모퉁이에 계시나요?"
+      },
+      "scene": "transit-train",
+      "seed": 97,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l61-r-14",
+      "en": "Smart move! Follow the signs upstairs for the rideshare zone.",
+      "spokenText": "Smart move! Follow the signs upstairs for the rideshare zone.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Exits & Delays",
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
+      },
+      "contextCue": {
+        "en": "When someone says \"Ugh, looks like this line is backed up - I might just grab an Uber.\" (Pivoting to an Uber & finding the rideshare pickup corner)",
+        "ja": "「Ugh, looks like this line is backed up - I might just grab an Uber.」と言われたときの返事（遅延時にUberへ切り替え、配車アプリの乗り場を確認する）",
+        "ne": "\"Ugh, looks like this line is backed up - I might just grab an Uber.\" भन्दा फर्काउने जवाफ (ढिलाइ हुँदा Uber रोज्ने र राइडसेयर चढ्ने कुना पत्ता लगाउने)",
+        "zh": "当对方说“Ugh, looks like this line is backed up - I might just grab an Uber.”时的回应（线路拥堵时改叫网约车并确认上车街角）",
+        "ko": "\"Ugh, looks like this line is backed up - I might just grab an Uber.\"라고 말을 걸어왔을 때의 대답 (연착 시 우버로 갈아타고 픽업 구역 찾기)"
+      },
+      "meaning": {
+        "en": "Pivoting to an Uber & finding the rideshare pickup corner",
+        "ja": "それが賢いですね！上の階への案内表示に沿って行くとライドシェア乗り場がありますよ。",
+        "ne": "सही विचार! माथि जाने संकेत पछ्याउनुस्, त्यहीँ राइडसेयर जोन छ।",
+        "zh": "明智之举！顺着指示牌上楼就是网约车乘车区。",
+        "ko": "그게 현명하네요! 표지판 따라 위로 올라가시면 승차 공유 픽업 구역이 나와요."
+      },
+      "scene": "transit-train",
+      "seed": 98,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l61-q1",
+      "prompt": {
+        "en": "You're standing near the subway doors, and a rider behind you asks, \"Hey, are you getting off at this stop?\" You're staying on for three more stops. What do you say?",
+        "ja": "地下鉄のドア付近に立っていると、後ろの乗客に「この駅で降りますか？」と聞かれました。あなたはあと3駅乗ります。なんと返しますか？",
+        "ne": "तपाईं सबवेको ढोका छेउ उभिरहनुभएको छ र पछाडिको यात्रुले \"तपाईं यही स्टपमा ओर्लने हो?\" भनेर सोधे। तपाईं अझै तीन स्टप पछि ओर्लने हो भने के भन्नुहुन्छ?",
+        "zh": "你站在地铁门边，身后的乘客问：“你这站下吗？”你还要再坐三站才下，怎么回答？",
+        "ko": "지하철 문 근처에 서 있는데 뒤쪽 승객이 \"이번 역에서 내리시나요?\"라고 묻습니다. 세 정거장 더 가야 할 때 어떻게 답할까요?"
+      },
+      "options": [
+        "Why are you asking about my destination?",
+        "No, go right ahead - let me step aside.",
+        "I am remaining stationary until three stations later.",
+        "Wait for the next door down the car."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "They're politely checking if they need to pass you, so stepping back with \"No, go right ahead - let me step aside\" clears the doorway smoothly.",
+        "ja": "相手は前に出ていいか確認しているので、「いえ、どうぞ通ってください。よけますね」と脇にずれるのがスムーズです。",
+        "ne": "उनीहरू बाहिर निस्कन बाटो माग्दै छन्, त्यसैले \"होइन, अगाडि जानुस् न - म साइड लाग्छु\" भन्दै बाटो छोडिदिनु एकदम सहज हुन्छ।",
+        "zh": "对方是在礼貌确认要不要从你身边过去，侧身说一句“不下，您先请，我让一下”最顺畅。",
+        "ko": "상대방이 문 쪽으로 지나가도 될지 확인하는 것이므로, 옆으로 비켜 주며 \"아니요, 먼저 나가세요\"라고 답하면 자연스러워요."
+      }
+    },
+    {
+      "id": "l61-q2",
+      "prompt": {
+        "en": "A garbled announcement plays over the train speaker, and a fellow rider asks, \"Did you catch what the conductor just said?\" You heard something about signal delays. How do you reply?",
+        "ja": "車内スピーカーから聞き取りづらい放送が流れ、隣の乗客に「今の車掌さんのアナウンス聞き取れました？」と聞かれました。「信号トラブルの遅れ」と聞こえたとき、なんと答えますか？",
+        "ne": "ट्रेनको स्पिकरमा अस्पष्ट सूचना बज्यो र छेउको यात्रुले \"भर्खर कन्डक्टरले के भने बुझ्नुभयो?\" भनेर सोधे। तपाईंले सिग्नल ढिलाइबारे सुन्नुभएको थियो भने के जवाफ दिनुहुन्छ?",
+        "zh": "车厢广播含糊不清，旁边的乘客问你：“你听清刚才列车员说什么了吗？”你隐约听到是信号延误，怎么回答？",
+        "ko": "열차 스피커에서 지지직거리는 방송이 나온 뒤 옆 승객이 \"방금 기관사가 뭐라고 했는지 들으셨어요?\"라고 묻습니다. 신호 지연 같다고 들었을 때 어떻게 답할까요?"
+      },
+      "options": [
+        "Listen more carefully to the loudspeaker.",
+        "I have official confirmation of mechanical termination.",
+        "No speaking on public transit, please.",
+        "I think they said signal delays ahead."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"I think they said signal delays ahead\" shares what you caught naturally without sounding 100% certain if the speaker crackled.",
+        "ja": "音が割れていても「I think they said...（〜って言ってた気がします）」なら、聞き取れた内容を自然に共有できます。",
+        "ne": "स्पिकर प्रष्ट नसुनिँदा \"I think they said signal delays ahead\" भन्नाले आफूले सुनेको कुरा सहजै बाँड्न सकिन्छ।",
+        "zh": "广播听不太真切时，用“I think they said signal delays ahead”分享你听到的信息，自然又稳妥。",
+        "ko": "스피커 소리가 고르지 않을 때 \"I think they said...\"로 답하면 들은 내용을 부담 없이 자연스럽게 전해 줄 수 있어요."
+      }
+    },
+    {
+      "id": "l61-q3",
+      "prompt": {
+        "en": "You step onto a bus and want a quick yes-or-no check from the driver on whether it stops near Union Station. What do you ask?",
+        "ja": "バスに乗り込む際、運転手にUnion Stationの近くに止まるかどうか手短に確認したいです。なんと聞きますか？",
+        "ne": "बसमा चढ्नेबित्तिकै ड्राइभरलाई यो बस Union Station नजिकै रोकिन्छ कि रोकिँदैन भनेर छोटकरीमा सोध्न के भन्नुहुन्छ?",
+        "zh": "刚踏上公交车，想快速向司机确认这趟车停不停Union Station附近，怎么问？",
+        "ko": "버스에 올라타면서 기사님께 Union Station 근처에 서는지 짧게 확인하고 싶습니다. 어떻게 물어볼까요?"
+      },
+      "options": [
+        "Excuse me, does this bus stop near Union Station?",
+        "Recite every stop on your itinerary for me.",
+        "Command this vehicle toward Union Station.",
+        "Why doesn't the front sign list Union Station?"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Asking \"Excuse me, does this bus stop near Union Station?\" right as you board lets the driver give a fast yes or no.",
+        "ja": "乗車時に「Excuse me, does this bus stop near...?」と聞けば、運転手も一言ですぐ答えられます。",
+        "ne": "चढ्ने बेला \"Excuse me, does this bus stop near Union Station?\" सोध्दा ड्राइभरले तुरुन्तै हो वा होइन भन्न पाउँछन्।",
+        "zh": "上车时问一句“Excuse me, does this bus stop near Union Station?”，司机一秒就能回答是或不是。",
+        "ko": "타면서 \"Excuse me, does this bus stop near Union Station?\"이라고 물으면 기사님이 바로 답해 주실 수 있어요."
+      }
+    },
+    {
+      "id": "l61-q4",
+      "prompt": {
+        "en": "At the subway turnstile, your phone tap fails to read on the first try while commuters are behind you. What do you say as you tap again?",
+        "ja": "地下鉄の改札でスマホのタッチが一度目で反応せず、後ろに人が並んでいます。もう一度タッチしながらなんと言いますか？",
+        "ne": "सबवेको गेटमा फोन ट्याप गर्दा पहिलो पटक टिपेन र पछाडि यात्रुहरूको लाइन छ। फेरि ट्याप गर्दै के भन्नुहुन्छ?",
+        "zh": "在地铁闸机口第一次刷手机没反应，后面还排着人。重刷时顺口说哪句最自然？",
+        "ko": "지하철 개찰구에서 휴대폰 태그가 한 번에 안 찍혔고 뒤에 사람들이 서 있습니다. 다시 찍으면서 자연스럽게 건넬 말은 무엇일까요?"
+      },
+      "options": [
+        "This machine is broken forever, everyone leave.",
+        "Stop standing behind me while I pay.",
+        "It didn't read my tap - let me try again.",
+        "My contactless transaction has encountered an error."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"It didn't read my tap - let me try again\" keeps things light and lets the person behind you know it'll just take a second.",
+        "ja": "「タッチが反応しなかったので、もう一回やってみますね」と軽く言えば、後ろの人にもすぐ通れることが伝わります。",
+        "ne": "\"मेरो ट्याप टिपेनछ - फेरि ट्राई गर्छु है\" भन्दा पछाडिको मान्छेले एकैछिनको कुरा हो भनेर बुझ्छन् र असहज हुँदैन।",
+        "zh": "随口说声“刚才没刷上，我再试一下”，后面的人就知道只要一秒钟，完全不尴尬。",
+        "ko": "\"태그가 안 찍혔네요, 다시 한번 찍어 볼게요\"라고 가볍게 말하면 뒷사람도 금방 지나갈 상황임을 알 수 있어요."
+      }
+    },
+    {
+      "id": "l61-q5",
+      "prompt": {
+        "en": "Your packed subway car is pulling into your station, and several passengers are standing right by the doors. What is the polite, expected way to make your way out?",
+        "ja": "満員の地下鉄が降りる駅に到着しようとしていて、ドアの前に何人か立っています。マナーに沿った自然な声かけはどれですか？",
+        "ne": "तपाईं चढेको खचाखच सबवे तपाईं ओर्लने स्टेशनमा पुग्दै छ र ढोका अगाडि थुप्रै यात्रु उभिएका छन्। बाहिर निस्कन विनम्र र अपेक्षित भनाइ कुन हो?",
+        "zh": "拥挤的地铁即将进站，门口站了好几位乘客。怎样礼貌、得体地提醒大家让路下车？",
+        "ko": "만원 지하철이 내릴 역에 진입하고 있는데 문 앞에 승객 여러 명이 서 있습니다. 예의 바르고 자연스럽게 내리려면 어떻게 말할까요?"
+      },
+      "options": [
+        "Push past silently without saying anything.",
+        "Getting off here, excuse me!",
+        "You are illegally obstructing the exit doorway!",
+        "Back door, please!"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Calling out \"Getting off here, excuse me!\" gives riders by the subway doors a friendly cue to step aside (whereas \"Back door, please!\" is for bus drivers).",
+        "ja": "地下鉄では **Getting off here, excuse me!** と声をかけることでドア付近の人が道を空けてくれます（**Back door, please!** はバスの後部ドア用です）。",
+        "ne": "सबवेको ढोका छेउका यात्रुलाई बाटो छोड्न **Getting off here, excuse me!** भनिन्छ (**Back door, please!** चाहिँ बसको ड्राइभरलाई भनिने वाक्य हो)।",
+        "zh": "在地铁上喊一声“Getting off here, excuse me!”能礼貌提醒门口乘客让道（而“Back door, please!”是请公交司机开后门用的）。",
+        "ko": "지하철에서는 \"Getting off here, excuse me!\"라고 미리 말해야 문 앞 승객들이 비켜 줘요(\"Back door, please!\"는 버스 뒷문용 표현이에요)."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 60,
+    "title": "Asking & Giving Everyday Directions",
+    "localizedTitle": {
+      "en": "Asking & Giving Everyday Directions",
+      "ja": "日常の道案内・道を聞く表現",
+      "ne": "दैनिक बाटो सोध्ने र बताउने तरिका",
+      "zh": "日常问路与指路",
+      "ko": "일상에서 길 묻고 알려주기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 62,
+    "title": "Uber, Lyft & Pickup Coordination",
+    "localizedTitle": {
+      "en": "Uber, Lyft & Pickup Coordination",
+      "ja": "Uber・Lyftの乗車とピックアップ調整",
+      "ne": "Uber, Lyft र पिकअप समन्वय",
+      "zh": "Uber、Lyft打车与上车沟通",
+      "ko": "우버·리프트 탑승과 픽업 조율"
+    }
+  }
+}

@@ -1,0 +1,1910 @@
+{
+  "lessonNumber": 80,
+  "slug": "group-projects-study-groups-and-borrowing-notes",
+  "title": "Group Projects, Study Groups & Borrowing Notes",
+  "localizedTitle": {
+    "en": "Group Projects, Study Groups & Borrowing Notes",
+    "ja": "グループ課題・勉強会・ノートの貸し借り",
+    "ne": "ग्रुप प्रोजेक्ट, स्टडी ग्रुप र नोट माग्ने तरिका",
+    "zh": "小组项目、学习小组与借笔记",
+    "ko": "조별 과제, 스터디 모임과 필기 빌리기"
+  },
+  "unitRoman": "III",
+  "unitTitle": "Learning & Work",
+  "localizedUnitTitle": {
+    "en": "Learning & Work",
+    "ja": "学びの場と職場のコミュニケーション",
+    "ne": "अध्ययन र कार्यस्थलको संवाद",
+    "zh": "校园学习与职场沟通",
+    "ko": "캠퍼스 생활과 직장 커뮤니케이션"
+  },
+  "subunitLetter": "A",
+  "subunitTitle": "College, Courses & Campus Life",
+  "localizedSubunitTitle": {
+    "en": "College, Courses & Campus Life",
+    "ja": "大学の履修・授業発言・グループ課題・研究室訪問",
+    "ne": "कलेज, कक्षामा सहभागिता, समूह परियोजना र अफिस आवर",
+    "zh": "大学选课、课堂发言、小组作业与教授答疑",
+    "ko": "대학 수강신청 · 세미나 발언 · 팀플 · 오피스아워"
+  },
+  "goal": {
+    "en": "Start casual study groups, ask politely for missed lecture notes, split group-project tasks clearly, and nudge quiet teammates smoothly.",
+    "ja": "気軽に勉強会へ誘ったり、欠席した授業のノートを丁寧に頼んだり、グループ課題の分担や進捗確認を角を立てずに進めたりできるようになります。",
+    "ne": "सहजै स्टडी ग्रुप सुरु गर्न, छुटेको कक्षाको नोट नम्र भएर माग्न, ग्रुप प्रोजेक्टको काम स्पष्ट बाँड्न र चुप बसेका साथीलाई सहजै झकझक्याउन सिक्नुहोस्।",
+    "zh": "轻松发起学习小组、礼貌借阅缺课笔记、明确分配小组任务，并自然温和地跟进队友进度。",
+    "ko": "가볍게 스터디를 제안하고, 결석한 수업 필기를 정중히 부탁하며, 조별 과제 역할을 나누고 조용한 팀원의 진행 상황을 매끄럽게 챙겨 봐요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Half of surviving tough courses happens outside lecture - swapping notes when someone is sick, reviewing for midterms together, and keeping group projects from turning into a Sunday-night panic. Direct, friendly check-ins let you divide work fairly and nudge quiet teammates without making things awkward.",
+        "ja": "ハードな授業を乗り切る鍵の半分は、体調不良のときにノートを見せ合ったり、中間試験に向けて一緒に復習したり、グループ課題が日曜夜のパニックになるのを防いだりと、教室の外にあります。率直でフレンドリーな声かけができれば、気まずくならずに役割を公平に分け、連絡が止まったメンバーにもうまく確認できます。",
+        "ne": "कठिन विषयहरू पार लगाउने आधा काम कक्षाबाहिरै हुन्छ - बिरामी हुँदा नोट साटासाट गर्ने, मिडटर्मको सँगै तयारी गर्ने र ग्रुप प्रोजेक्टलाई आइतबार रातिको हतारो हुन नदिने। सिधा र मित्रवत् संवादले माहोल असहज नबनाई काम बराबरी बाँड्न र चुप लागेका साथीलाई सहजै सम्झाउन मद्दत गर्छ।",
+        "zh": "搞定硬核课程有一半功夫在课外 - 生病缺课时互借笔记、考前一起复习，以及避免小组作业拖成周日深夜的手忙脚乱。用直接又友好的方式沟通，就能公平分工、温和催进度而不伤和气。",
+        "ko": "어려운 수업을 무사히 넘기는 비결의 절반은 강의실 밖에 있어요. 아플 때 필기를 공유하고, 중간고사를 함께 대비하고, 조별 과제가 일요일 밤의 대혼란으로 번지지 않게 챙기는 일이죠. 솔직하고 다정한 한마디면 어색해지지 않고도 역할을 공평하게 나누고 연락이 뜸한 팀원도 자연스럽게 독려할 수 있어요."
+      }
+    ],
+    "scene": "classroom-campus",
+    "sceneFraming": "spot",
+    "seed": 80
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Starting Study Groups & Borrowing Class Notes",
+        "ja": "気軽に勉強会へ誘い、欠席した日のノートを見せてもらう",
+        "ne": "सहजै स्टडी ग्रुप सुरु गर्ने र छुटेको कक्षाको नोट माग्ने",
+        "zh": "发起学习小组与缺课后礼貌借笔记",
+        "ko": "가볍게 스터디를 제안하고 결석한 날 필기 빌리기"
+      },
+      "shortTitle": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "lead": {
+        "en": "Start casual midterm group chats right after lecture, welcome classmates into your group, and trade notes smoothly after an absence.",
+        "ja": "授業終わりに中間対策のグループへ誘ったり、仲間を気持ちよく迎え入れたり、休んだ日のノートを共有したりするやり取りを身につけましょう。",
+        "ne": "लेक्चर सकिएपछि मिडटर्म ग्रुप सुरु गर्न, साथीलाई समूहमा समेट्न र छुटेको दिनको नोट आदानप्रदान गर्न जोडी अभ्यास गर्नुहोस्।",
+        "zh": "下课时随口拉群复习期中考、热情欢迎同学入组，并在缺课后礼貌借看和分享课堂重点。",
+        "ko": "수업 직후 가볍게 중간고사 스터디를 제안하고 조원을 반갑게 맞이하며, 결석한 날 필기와 핵심을 나누는 대화를 익혀 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "classroom-campus",
+      "phraseSceneCaption": {
+        "en": "Catching up with a classmate while packing up bags to borrow notes and start a midterm chat.",
+        "ja": "講義終わりに荷物をまとめながら、休んだ日のノートを頼みつつ勉強会チャットに誘う場面です。",
+        "ne": "कक्षापछि झोला मिलाउँदै गर्दा साथीसँग नोट माग्दै र मिडटर्म ग्रुप च्याट सुरु गर्दै।",
+        "zh": "下课收拾书包时找同学借看缺课笔记，并顺势拉个期中复习群。",
+        "ko": "강의가 끝난 뒤 짐을 챙기며 친구에게 필기를 부탁하고 중간고사 단톡방을 만드는 장면이에요."
+      },
+      "phraseSeed": 801,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l80-sit01-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l80-cl-1",
+              "situation": {
+                "en": "Borrowing notes & catching up after missing lecture",
+                "ja": "欠席した授業のノートを見せてもらい、大事な要点を確認する",
+                "ne": "छुटेको लेक्चरको नोट माग्दा र मुख्य कुरा बुझ्दा",
+                "zh": "缺课后礼貌借看笔记并打听重点",
+                "ko": "결석한 강의 필기 부탁하고 핵심 내용 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたが頼む",
+                "ne": "तपाईंले सोध्दा",
+                "zh": "你借笔记",
+                "ko": "부탁하기"
+              },
+              "replyRole": {
+                "en": "Classmate replies",
+                "ja": "友達の返し方",
+                "ne": "साथीको जवाफ",
+                "zh": "同学回应",
+                "ko": "친구 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l80-p-1",
+                  "en": "Hey, I was out sick Tuesday - would you mind sending a photo of your notes?",
+                  "spokenText": "Hey, I was out sick Tuesday, would you mind sending a photo of your notes?",
+                  "meaning": {
+                    "en": "Borrowing notes & catching up after missing lecture",
+                    "ja": "ねえ、火曜は体調崩して休んじゃって。よかったらノートの写真を送ってもらえないかな？",
+                    "ne": "हे, मंगलबार म बिरामी परेर आउन सकिनँ - अप्ठ्यारो नमाने तिम्रो नोटको फोटो पठाइदिन सक्छौ?",
+                    "zh": "嗨，我周二生病没来上课，方便拍张你的笔记发我吗？",
+                    "ko": "저기, 내가 화요일에 아파서 결석했거든. 혹시 괜찮으면 필기 사진 좀 찍어서 보내 줄 수 있어?"
+                  }
+                },
+                {
+                  "id": "l80-p-2",
+                  "en": "Did I miss anything major in lecture on Tuesday?",
+                  "spokenText": "Did I miss anything major in lecture on Tuesday?",
+                  "meaning": {
+                    "en": "Borrowing notes & catching up after missing lecture",
+                    "ja": "火曜の講義、何か大事な話あった？",
+                    "ne": "मंगलबारको लेक्चरमा मैले कुनै मुख्य कुरा छुटाएँ कि?",
+                    "zh": "周二那堂课我漏掉什么重要内容了吗？",
+                    "ko": "화요일 강의에서 내가 놓친 중요한 내용 있었어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l80-r-1",
+                  "en": "Of course! I take notes on my tablet - sending them now.",
+                  "spokenText": "Of course! I take notes on my tablet, sending them now.",
+                  "meaning": {
+                    "en": "Borrowing notes & catching up after missing lecture",
+                    "ja": "もちろん！タブレットでノートを取ってるから、今すぐ送るね。",
+                    "ne": "भइहाल्छ नि! म ट्याब्लेटमा नोट लेख्छु - अहिल्यै पठाइदिन्छु है।",
+                    "zh": "当然没问题！我用平板记的笔记，现在就发给你。",
+                    "ko": "당연하지! 태블릿에 필기해 뒀으니까 지금 바로 보내 줄게."
+                  }
+                },
+                {
+                  "id": "l80-r-2",
+                  "en": "Mostly Chapter 4 - she hinted it'll be big on the exam.",
+                  "spokenText": "Mostly Chapter four, she hinted it'll be big on the exam.",
+                  "tag": {
+                    "en": "Exam hint",
+                    "ja": "試験のヒント",
+                    "ne": "परीक्षा संकेत",
+                    "zh": "考试重点",
+                    "ko": "시험 힌트"
+                  },
+                  "meaning": {
+                    "en": "Borrowing notes & catching up after missing lecture",
+                    "ja": "主に第4章だよ。ここが試験に大きく出るって先生が匂わせてたよ。",
+                    "ne": "मुख्य त च्याप्टर ४ नै हो - म्यामले परीक्षामा यो धेरै आउँछ भन्ने संकेत दिनुभयो।",
+                    "zh": "主要是第四章，老师暗示这一章在考试里占比很大。",
+                    "ko": "주로 4장 내용이었어. 교수님이 시험에 크게 나온다고 힌트 주셨어."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Brief context (\"out sick Tuesday\") plus an easy ask (a photo of your notes) gets fast yeses.",
+                "ja": "短い理由（out sick Tuesday）と負担のないお願い（ノートの写真）を添えると、快く応じてもらいやすいです。",
+                "ne": "छोटो कारण बताउँदै नोटको फोटो मात्र माग्दा साथीले तुरुन्तै मद्दत गर्छन्।",
+                "zh": "简短说明原因，只请对方拍张笔记照片，最容易得到爽快答应。",
+                "ko": "짧은 사유와 함께 필기 사진만 부탁하면 상대방도 부담 없이 흔쾌히 도와줘요."
+              }
+            },
+            {
+              "id": "l80-cl-2",
+              "situation": {
+                "en": "Starting a casual study chat or problem-set meetup",
+                "ja": "試験対策のグループチャットや勉強会に気軽に誘う",
+                "ne": "सहज रूपमा स्टडी ग्रुप च्याट वा अभ्यास भेटको प्रस्ताव राख्दा",
+                "zh": "随口提议拉复习群或约图书馆自习",
+                "ko": "가볍게 스터디 단톡방이나 문제 풀이 모임 제안하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You invite",
+                "ja": "あなたの誘い",
+                "ne": "तपाईंको निम्तो",
+                "zh": "你发起邀请",
+                "ko": "스터디 제안"
+              },
+              "replyRole": {
+                "en": "Classmate replies",
+                "ja": "友達の反応",
+                "ne": "साथीको जवाफ",
+                "zh": "同学回应",
+                "ko": "친구 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l80-p-3",
+                  "en": "Hey, want to start a group chat to prep for the midterm?",
+                  "spokenText": "Hey, want to start a group chat to prep for the midterm?",
+                  "meaning": {
+                    "en": "Starting a casual study chat or problem-set meetup",
+                    "ja": "ねえ、中間試験の対策用にグループチャット作らない？",
+                    "ne": "हे, मिडटर्मको तयारीका लागि ग्रुप च्याट सुरु गर्ने हो?",
+                    "zh": "嗨，要不要拉个群一起准备期中考试？",
+                    "ko": "저기, 중간고사 대비용으로 단톡방 하나 팔래?"
+                  }
+                },
+                {
+                  "id": "l80-p-4",
+                  "en": "Anyone down to go over the problem set together?",
+                  "spokenText": "Anyone down to go over the problem set together?",
+                  "meaning": {
+                    "en": "Starting a casual study chat or problem-set meetup",
+                    "ja": "誰か一緒に問題集の答え合わせしない？",
+                    "ne": "प्रब्लम सेट सँगै बसेर हेर्न कोही तयार छ?",
+                    "zh": "有人想一起对一下这套习题吗？",
+                    "ko": "문제집 같이 풀어 보거나 맞춰 볼 사람 있어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l80-r-3",
+                  "en": "Definitely! Let's review together at the library Sunday at three.",
+                  "spokenText": "Definitely! Let's review together at the library Sunday at three.",
+                  "meaning": {
+                    "en": "Starting a casual study chat or problem-set meetup",
+                    "ja": "いいね！日曜の3時に図書館で一緒に復習しよう。",
+                    "ne": "पक्कै पनि! आइतबार ३ बजे लाइब्रेरीमा बसेर सँगै रिभ्यु गरौँला।",
+                    "zh": "好呀！周日下午三点咱们在图书馆一起复习吧。",
+                    "ko": "완전 좋지! 일요일 3시에 도서관에서 같이 복습하자."
+                  }
+                },
+                {
+                  "id": "l80-r-4",
+                  "en": "Count me in - I'll text you my number right now.",
+                  "spokenText": "Count me in, I'll text you my number right now.",
+                  "meaning": {
+                    "en": "Starting a casual study chat or problem-set meetup",
+                    "ja": "ぜひ入れて！今すぐ連絡先送るね。",
+                    "ne": "म पनि आउँछु नि - अहिले नै नम्बर पठाउँछु है।",
+                    "zh": "算我一个，我现在就把电话发给你。",
+                    "ko": "나도 껴 줘! 지금 바로 내 번호 문자로 보내 줄게."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking casually while packing up bags keeps study invites relaxed and pressure-free.",
+                "ja": "授業終わりに荷物をまとめながら声をかけると、相手にプレッシャーをかけずに誘えます。",
+                "ne": "कक्षा सकिएर झोला मिलाउँदै गर्दा बोलाउँदा साथीलाई कुनै दबाब हुँदैन।",
+                "zh": "下课收拾书包时顺口一邀，氛围轻松没压力。",
+                "ko": "수업 끝나고 가방을 챙길 때 가볍게 건네면 상대방도 부담 없이 응할 수 있어요."
+              }
+            },
+            {
+              "id": "l80-cl-3",
+              "situation": {
+                "en": "Welcoming a classmate into your group or study session",
+                "ja": "クラスメイトをグループや勉強会に温かく迎え入れる",
+                "ne": "सहपाठीलाई आफ्नो ग्रुप वा लाइब्रेरी स्टडीमा स्वागत गर्दा",
+                "zh": "热情欢迎同学加入项目小组或图书馆复习局",
+                "ko": "동기를 조별 모임이나 스터디에 반갑게 맞이하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Classmate asks",
+                "ja": "クラスメイトの質問",
+                "ne": "सहपाठीले सोध्दा",
+                "zh": "同学发问",
+                "ko": "동기 질문"
+              },
+              "replyRole": {
+                "en": "Warm welcome",
+                "ja": "歓迎の返し方",
+                "ne": "न्यानो स्वागत",
+                "zh": "热情欢迎",
+                "ko": "반갑게 답하기"
+              },
+              "prompts": [
+                {
+                  "id": "l80-p-5",
+                  "en": "Do you guys have room for one more in your group?",
+                  "spokenText": "Do you guys have room for one more in your group?",
+                  "meaning": {
+                    "en": "Welcoming a classmate into your group or study session",
+                    "ja": "ねえ、そっちのグループあと1人入れるかな？",
+                    "ne": "तपाईंहरूको ग्रुपमा अर्को एकजना अटाउने ठाउँ छ?",
+                    "zh": "嗨，你们小组还差一个人吗？",
+                    "ko": "저기, 너희 조에 한 명 더 들어갈 자리 있어?"
+                  }
+                },
+                {
+                  "id": "l80-p-6",
+                  "en": "Are a few of you getting together to review for the midterm?",
+                  "spokenText": "Are a few of you getting together to review for the midterm?",
+                  "meaning": {
+                    "en": "Welcoming a classmate into your group or study session",
+                    "ja": "中間試験の復習で、何人かで集まったりする？",
+                    "ne": "मिडटर्मको रिभ्यु गर्न तिमीहरू केही जना भेट्न लागेका छौ?",
+                    "zh": "你们几个人会凑一起复习期中考试吗？",
+                    "ko": "중간고사 복습하러 너희 몇 명 모여서 같이 공부해?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l80-r-5",
+                  "en": "Yeah, jump in! That makes four of us.",
+                  "spokenText": "Yeah, jump in! That makes four of us.",
+                  "meaning": {
+                    "en": "Welcoming a classmate into your group or study session",
+                    "ja": "うん、入って入って！これでちょうど4人だね。",
+                    "ne": "अँ, आऊ न! तिमीसहित अब हामी चार जना भयौँ।",
+                    "zh": "有空位，快进来吧！加上你正好四个人。",
+                    "ko": "응, 같이 하자! 너까지 딱 네 명이네."
+                  }
+                },
+                {
+                  "id": "l80-r-6",
+                  "en": "We're meeting at the library Thursday at four - want in?",
+                  "spokenText": "We're meeting at the library Thursday at four, want in?",
+                  "meaning": {
+                    "en": "Welcoming a classmate into your group or study session",
+                    "ja": "木曜の4時に図書館で集まるんだけど、一緒にどう？",
+                    "ne": "हामी बिहीबार ४ बजे लाइब्रेरीमा भेट्दै छौँ - तिमी पनि आउने हो?",
+                    "zh": "我们约了周四下午四点在图书馆碰头，要一起来吗？",
+                    "ko": "우리 목요일 4시에 도서관에서 모이기로 했는데 같이 할래?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Jump in!\" and \"Want in?\" sound warm, relaxed, and instantly inclusive on campus.",
+                "ja": "\"Jump in!\" や \"Want in?\" は、相手を気負わせずにすぐ仲間へ引き込める自然な表現です。",
+                "ne": "\"Jump in!\" र \"Want in?\" ले साथीलाई तुरुन्तै न्यानो र आत्मीय महसुस गराउँछ।",
+                "zh": "\"Jump in!\" 和 \"Want in?\" 口气轻松热络，瞬间拉近同学之间的距离。",
+                "ko": "\"Jump in!\"이나 \"Want in?\"은 부담 없이 친근하게 합류를 권하는 캠퍼스 단골 표현이에요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l80-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "After Thursday Lecture: Kenji Borrows Notes from Hannah",
+            "ja": "木曜の講義後：ケンジがハンナにノートを見せてもらう",
+            "ne": "बिहीबारको कक्षापछि: केन्जीले हन्नासँग नोट माग्दा",
+            "zh": "周四下课后：健司找汉娜借课堂笔记",
+            "ko": "목요일 수업 후: 켄지가 해나에게 필기 빌리고 스터디 제안하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Thursday afternoon in the lecture hall as students pack up. Back after missing Tuesday's class sick, Kenji catches Hannah by the aisle to ask about missed notes and start a midterm review group.",
+            "ja": "木曜の午後、学生たちが荷物をまとめ始める大講義室にて。火曜の授業を体調不良で休んだケンジは、通路側でハンナを呼び止め、抜けた要点の確認と中間対策の勉強会を持ちかけます。",
+            "ne": "बिहीबार दिउँसो लेक्चर हलमा विद्यार्थीहरू झोला मिलाउँदै गर्दा। मंगलबार बिरामी परेर छुटेपछि, केन्जीले हन्नालाई भेटेर छुटेका कुरा सोध्छन् र मिडटर्म स्टडी ग्रुपको प्रस्ताव राख्छन्।",
+            "zh": "周四下午的大阶梯教室里，大家正收拾书包准备下课。周二生病缺课的健司在过道旁叫住汉娜，打听漏掉的重点并提议拉个期中复习群。",
+            "ko": "목요일 오후 짐을 챙기는 대형 강의실에서. 화요일 수업을 아파서 빠진 켄지는 복도 쪽에서 해나를 불러 놓친 수업 내용을 묻고 중간고사 스터디 모임을 제안합니다."
+          },
+          "turns": [
+            {
+              "id": "l80-c1-t1",
+              "who": "Kenji",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey! I was out sick - did I miss anything major in lecture?",
+              "spokenText": "Hey! I was out sick, did I miss anything major in lecture?",
+              "highlights": [
+                "did I miss anything major in lecture"
+              ],
+              "meaning": {
+                "en": "Hey! I was out sick - did I miss anything major in lecture?",
+                "ja": "ねえ！体調を崩して休んじゃったんだけど、講義で大事な話あった？",
+                "ne": "हे! म बिरामी भएर आउन सकिनँ - लेक्चरमा कुनै मुख्य कुरा छुट्यो कि?",
+                "zh": "嗨！我生病请假了，那堂课有什么重要内容吗？",
+                "ko": "안녕! 아파서 결석했는데 강의에서 중요한 내용 있었어?"
+              }
+            },
+            {
+              "id": "l80-c1-t2",
+              "who": "Hannah",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Mostly Chapter 4 - she hinted it'll be big on the exam.",
+              "spokenText": "Mostly Chapter four, she hinted it'll be big on the exam.",
+              "highlights": [
+                "Mostly Chapter 4 - she hinted it'll be big on the exam"
+              ],
+              "meaning": {
+                "en": "Mostly Chapter 4 - she hinted it'll be big on the exam.",
+                "ja": "主に第4章だよ。試験に大きく出るって先生が匂わせてたよ。",
+                "ne": "मुख्य त च्याप्टर ४ हो - परीक्षामा यो धेरै आउँछ भन्ने संकेत दिनुभयो।",
+                "zh": "主要是第四章，老师暗示这一章在考试里占比很大。",
+                "ko": "주로 4장 내용이었어. 시험에 크게 나온다고 힌트 주셨어."
+              }
+            },
+            {
+              "id": "l80-c1-t3",
+              "who": "Kenji",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Good to know! Want to start a group chat to prep for the midterm?",
+              "spokenText": "Good to know! Want to start a group chat to prep for the midterm?",
+              "highlights": [
+                "Want to start a group chat to prep for the midterm?"
+              ],
+              "meaning": {
+                "en": "Good to know! Want to start a group chat to prep for the midterm?",
+                "ja": "教えてくれて助かる！中間試験の対策用にグループチャット作らない？",
+                "ne": "थाहा पाएर राम्रो भयो! मिडटर्म तयारीका लागि ग्रुप च्याट सुरु गर्ने हो?",
+                "zh": "太好了多亏你提醒！要不要拉个群一起准备期中考试？",
+                "ko": "알려 줘서 고마워! 중간고사 대비용으로 단톡방 하나 팔래?"
+              }
+            },
+            {
+              "id": "l80-c1-t4",
+              "who": "Hannah",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Definitely! Let's review together at the library Sunday at three.",
+              "spokenText": "Definitely! Let's review together at the library Sunday at three.",
+              "highlights": [
+                "review"
+              ],
+              "meaning": {
+                "en": "Definitely! Let's review together at the library Sunday at three.",
+                "ja": "いいね！日曜の3時に図書館で一緒に復習しよう。",
+                "ne": "पक्कै पनि! आइतबार ३ बजे लाइब्रेरीमा बसेर सँगै रिभ्यु गरौँला।",
+                "zh": "好呀！周日下午三点咱们在图书馆一起复习吧。",
+                "ko": "완전 좋지! 일요일 3시에 도서관에서 같이 복습하자."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Dividing Group Roles & Nudging Quiet Teammates",
+        "ja": "グループ課題の役割分担と進捗確認のひと声",
+        "ne": "ग्रुप प्रोजेक्टको जिम्मेवारी बाँडफाँड र साथीलाई झकझक्याउने",
+        "zh": "明确小组项目分工与温和跟进队友进度",
+        "ko": "조별 과제 역할 분담과 팀원 진행 상황 챙기기"
+      },
+      "shortTitle": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "lead": {
+        "en": "Claim clear project sections early, set a soft Friday deadline for your first draft, and nudge or update teammates without friction.",
+        "ja": "早めに自分の担当パートと初稿の仮締切を決め、メンバー同士で角を立てずに進捗を確認・共有しましょう。",
+        "ne": "सुरुमै आफ्नो भाग र फर्स्ट ड्राफ्टको सफ्ट डेडलाइन तोक्न अनि साथीहरूसँग सहजै प्रगति सोध्न र बताउन सिक्नुहोस्।",
+        "zh": "尽早认领明确分工、设定周五初稿内部截止日，并在队友间友善跟进与同步进度。",
+        "ko": "담당 파트를 명확히 나누고 초안 가마감일을 정해 두며, 조원들과 부드럽게 진행 상황을 묻고 답해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "meeting-board",
+      "phraseSceneCaption": {
+        "en": "Sharing your draft in the team doc and setting a Friday soft deadline so nobody scrambles Sunday night.",
+        "ja": "共有ドキュメントに下書きを入れ、日曜夜に慌てないよう金曜の仮締切を決める場面です。",
+        "ne": "सेयर डकमा ड्राफ्ट राखेर आइतबार राति हतारो नहोस् भनी शुक्रबारलाई सफ्ट डेडलाइन तोक्दै।",
+        "zh": "把初稿上传共享文档，并约好周五内部截止以免周日深夜手忙脚乱。",
+        "ko": "공유 문서에 초안을 올리고 일요일 밤에 허둥대지 않도록 금요일 가마감일을 맞추는 장면이에요."
+      },
+      "phraseSeed": 802,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l80-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l80-cl-4",
+              "situation": {
+                "en": "Splitting project roles & setting a buffer deadline",
+                "ja": "課題の役割分担と仮締切（soft deadline）を決める",
+                "ne": "प्रोजेक्टको भूमिका बाँड्दा र सफ्ट डेडलाइन तोक्दा",
+                "zh": "认领清晰分工并设定缓冲截止日",
+                "ko": "역할 나누고 가마감일 정하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Teammate asks",
+                "ja": "メンバーの相談",
+                "ne": "साथीले सोध्दा",
+                "zh": "队友询问",
+                "ko": "팀원 질문"
+              },
+              "replyRole": {
+                "en": "Clear split",
+                "ja": "あなたの提案",
+                "ne": "तपाईंको प्रस्ताव",
+                "zh": "你的分工建议",
+                "ko": "명확히 제안하기"
+              },
+              "prompts": [
+                {
+                  "id": "l80-p-7",
+                  "en": "How do we want to split this up?",
+                  "spokenText": "How do we want to split this up?",
+                  "meaning": {
+                    "en": "Splitting project roles & setting a buffer deadline",
+                    "ja": "これ、どうやって分担しようか？",
+                    "ne": "यो काम हामी कसरी बाँडफाँड गरौँ?",
+                    "zh": "这个作业咱们怎么分工？",
+                    "ko": "이거 우리 어떻게 나눌까?"
+                  }
+                },
+                {
+                  "id": "l80-p-8",
+                  "en": "When should we finish our first draft for the presentation?",
+                  "spokenText": "When should we finish our first draft for the presentation?",
+                  "meaning": {
+                    "en": "Splitting project roles & setting a buffer deadline",
+                    "ja": "発表の初稿、いつまでに仕上げようか？",
+                    "ne": "प्रेजेन्टेसनको फर्स्ट ड्राफ्ट कहिलेसम्म सकाउने त?",
+                    "zh": "咱们展示的初稿定在什么时候完成？",
+                    "ko": "발표 초안은 언제까지 끝내는 게 좋을까?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l80-r-7",
+                  "en": "I can own the research section if someone wants to build the deck.",
+                  "spokenText": "I can own the research section if someone wants to build the deck.",
+                  "tag": {
+                    "en": "Claim role",
+                    "ja": "担当を申し出る",
+                    "ne": "भाग लिँदा",
+                    "zh": "主动认领",
+                    "ko": "역할 맡기"
+                  },
+                  "meaning": {
+                    "en": "Splitting project roles & setting a buffer deadline",
+                    "ja": "誰かがスライドを作ってくれるなら、リサーチのパートは私が担当できるよ。",
+                    "ne": "कसैले स्लाइड बनाउँछ भने रिसर्चको भाग म जिम्मा लिन सक्छु।",
+                    "zh": "如果有人来做演示文稿，我可以负责调研那部分。",
+                    "ko": "누가 발표 자료 제작을 맡아 주면 리서치 파트는 내가 맡을게."
+                  }
+                },
+                {
+                  "id": "l80-r-8",
+                  "en": "Let's set a soft deadline for Friday so we have time to edit.",
+                  "spokenText": "Let's set a soft deadline for Friday so we have time to edit.",
+                  "tag": {
+                    "en": "Buffer date",
+                    "ja": "仮締切",
+                    "ne": "सफ्ट डेडलाइन",
+                    "zh": "内部截止",
+                    "ko": "가마감일"
+                  },
+                  "meaning": {
+                    "en": "Splitting project roles & setting a buffer deadline",
+                    "ja": "見直す時間を取れるように、金曜を仮の締切にしておこうよ。",
+                    "ne": "सम्पादन गर्ने समय रहोस् भनेर शुक्रबारलाई सफ्ट डेडलाइन राखौँ न।",
+                    "zh": "咱们把内部初稿截止定在周五吧，这样还有时间修改。",
+                    "ko": "같이 수정할 시간 벌 수 있게 금요일을 가마감일로 정해 두자."
+                  }
+                },
+                {
+                  "id": "l80-r-9",
+                  "en": "Starting early helps the whole team meet the deadline smoothly.",
+                  "spokenText": "Starting early helps the whole team meet the deadline smoothly.",
+                  "tag": {
+                    "en": "Stay on track",
+                    "ja": "締切を守る",
+                    "ne": "समयमै भ्याउन",
+                    "zh": "按期完成",
+                    "ko": "일정 맞추기"
+                  },
+                  "meaning": {
+                    "en": "Splitting project roles & setting a buffer deadline",
+                    "ja": "早めに動けば、チーム全員が無理なく締切に間に合うからね。",
+                    "ne": "चाँडै सुरु गर्दा पूरै टिमले सजिलै डेडलाइन भ्याउन सक्छ।",
+                    "zh": "早点动手才能保证全组顺顺利利赶上截止时间。",
+                    "ko": "미리 시작해야 팀 전체가 무리 없이 마감 기한을 맞출 수 있으니까."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Proposing a \"soft deadline\" a day or two early protects everyone's grade without sounding bossy.",
+                "ja": "実際の締切の1〜2日前に \"soft deadline\"（仮締切）を提案すると、仕切り屋に見えずに全員の成績を守れます。",
+                "ne": "असली म्यादभन्दा एक-दुई दिनअगाडि \"soft deadline\" प्रस्ताव गर्दा हाबी भएको नदेखिकनै सबैको ग्रेड जोगिन्छ।",
+                "zh": "提议在正式截止前一两天设个 \"soft deadline\"（内部截止），既不显强势又能稳住全组成绩。",
+                "ko": "실제 마감 하루이틀 전에 \"soft deadline\"(가마감일)을 제안하면 강압적으로 보이지 않으면서 팀 점수를 지킬 수 있어요."
+              }
+            },
+            {
+              "id": "l80-cl-5",
+              "situation": {
+                "en": "Nudging a quiet teammate & giving realistic time updates",
+                "ja": "連絡が止まっているメンバーへの確認と、自分の完了予定の返し",
+                "ne": "चुप बसेको साथीलाई सोध्दा र आफ्नो काम सकिने समय बताउँदा",
+                "zh": "温和跟进队友进度以及给出具体上传时间",
+                "ko": "조용한 팀원 진행 상황 묻기와 구체적 완료 시각 답하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Friendly nudge",
+                "ja": "優しい進捗確認",
+                "ne": "मित्रवत् सोधपुछ",
+                "zh": "温和跟进",
+                "ko": "부드럽게 확인"
+              },
+              "replyRole": {
+                "en": "Clear ETA reply",
+                "ja": "具体的な返答",
+                "ne": "स्पष्ट समय जवाफ",
+                "zh": "明确回复时间",
+                "ko": "구체적 시간 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l80-p-9",
+                  "en": "Hey Sam, just checking in on Slides 4 to 6 - how's your section coming along?",
+                  "spokenText": "Hey Sam, just checking in on Slides four to six, how's your section coming along?",
+                  "meaning": {
+                    "en": "Nudging a quiet teammate & giving realistic time updates",
+                    "ja": "やあサム、スライド4〜6の確認なんだけど、そっちのパート進み具合どう？",
+                    "ne": "हे साम, स्लाइड ४ देखि ६ सम्मको अवस्था बुझ्न खोजेको - तिम्रो भाग कस्तो हुँदै छ?",
+                    "zh": "嗨 Sam，跟进一下第 4 到 6 页课件，你那部分进展怎么样啦？",
+                    "ko": "샘, 슬라이드 4번부터 6번 확인차 연락했어. 네 파트 진행은 좀 어때?"
+                  }
+                },
+                {
+                  "id": "l80-p-10",
+                  "en": "Let us know by tonight if you're swamped so we aren't scrambling Sunday night.",
+                  "spokenText": "Let us know by tonight if you're swamped so we aren't scrambling Sunday night.",
+                  "meaning": {
+                    "en": "Nudging a quiet teammate & giving realistic time updates",
+                    "ja": "日曜の夜にバタバタしなくて済むように、もし手一杯だったら今夜中に教えてね。",
+                    "ne": "आइतबार राति हतारो नहोस् भनेर, यदि कामले थिचिएको छौ भने आज रातिसम्म खबर गर है।",
+                    "zh": "要是实在忙不过来今晚前跟大家说一声，免得咱们周日晚上手忙脚乱。",
+                    "ko": "일요일 밤에 다 같이 허둥대지 않게, 혹시 너무 바쁘면 오늘 밤까지 미리 알려 줘."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l80-r-10",
+                  "en": "Almost done! Dropping my slides into the doc by eight tonight.",
+                  "spokenText": "Almost done! Dropping my slides into the doc by eight tonight.",
+                  "tag": {
+                    "en": "On track",
+                    "ja": "今夜完了",
+                    "ne": "आजै राति",
+                    "zh": "今晚上传",
+                    "ko": "오늘 밤 완료"
+                  },
+                  "meaning": {
+                    "en": "Nudging a quiet teammate & giving realistic time updates",
+                    "ja": "あと少しで終わるよ！今夜8時までに共有ドキュメントへスライドを入れておくね。",
+                    "ne": "लगभग सकियो! आज राति ८ बजेभित्र डकमा मेरो स्लाइड हालिदिन्छु।",
+                    "zh": "快弄完了！今晚八点前我把幻灯片放进共享文档。",
+                    "ko": "거의 다 했어! 오늘 밤 8시 전까지 공유 문서에 내 슬라이드 올려 둘게."
+                  }
+                },
+                {
+                  "id": "l80-r-11",
+                  "en": "Sorry, got swamped at work - finishing my part first thing tomorrow!",
+                  "spokenText": "Sorry, got swamped at work, finishing my part first thing tomorrow!",
+                  "tag": {
+                    "en": "Honest ETA",
+                    "ja": "明朝対応",
+                    "ne": "भोलि बिहानै",
+                    "zh": "明早完成",
+                    "ko": "내일 아침 완료"
+                  },
+                  "meaning": {
+                    "en": "Nudging a quiet teammate & giving realistic time updates",
+                    "ja": "ごめん、バイトが立て込んじゃって。明日の朝イチで自分のパート仕上げるね！",
+                    "ne": "माफ गर है, काममा निकै व्यस्त भएँ - भोलि बिहानै मेरो भाग सकाइहाल्छु!",
+                    "zh": "不好意思打工太忙了，明天一早我先把我那部分搞定！",
+                    "ko": "미안, 알바가 너무 바빴어. 내일 아침 일찍 내 파트 바로 끝내 놓을게!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Specific, friendly check-ins (\"how's your section coming along?\") and concrete ETAs keep teams calm.",
+                "ja": "具体的な箇所を明るく聞く確認と、「今夜8時までに」といった明確な時刻の返答でチーム全体が安心できます。",
+                "ne": "निश्चित भाग तोकेर मित्रवत् सोधपुछ र स्पष्ट समय तोक्ने जवाफले पूरै टिमलाई ढुक्क बनाउँछ।",
+                "zh": "点出具体负责的部分友好询问，加上具体到几点的回复，最能让全组安心。",
+                "ko": "구체적인 분량을 짚어 다정하게 묻고 정확한 시각으로 답하면 조원 모두 마음이 놓여요."
+              }
+            },
+            {
+              "id": "l80-cl-6",
+              "situation": {
+                "en": "Handing off your draft cleanly in a shared doc",
+                "ja": "自分の担当分を共有ドキュメントにアップして伝える",
+                "ne": "आफ्नो भाग सेयर डकमा राखेर सफासँग जानकारी दिँदा",
+                "zh": "在共享文档交接初稿并欢迎队友提修改意见",
+                "ko": "공유 문서에 초안 올리고 편하게 피드백 부탁하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Sharing your part",
+                "ja": "共有のひと言",
+                "ne": "तपाईंको सन्देश",
+                "zh": "你同步成果",
+                "ko": "완료 공유"
+              },
+              "replyRole": {
+                "en": "Teammate replies",
+                "ja": "メンバーの反応",
+                "ne": "साथीको जवाफ",
+                "zh": "队友回应",
+                "ko": "팀원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l80-p-11",
+                  "en": "I dropped my draft in the shared doc - feel free to leave comments!",
+                  "spokenText": "I dropped my draft in the shared doc, feel free to leave comments!",
+                  "meaning": {
+                    "en": "Handing off your draft cleanly in a shared doc",
+                    "ja": "共有ドキュメントに下書きを入れておいたよ。遠慮なくコメント残してね！",
+                    "ne": "मैले सेयर गरिएको डकमा मेरो ड्राफ्ट राखिदिएको छु - निर्धक्क कमेन्ट लेख्दा हुन्छ है!",
+                    "zh": "我把初稿放进共享文档里了，大家随便提意见！",
+                    "ko": "공유 문서에 내 초안 올려 뒀어. 편하게 코멘트 남겨 줘!"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l80-r-12",
+                  "en": "Looks super clean! Dropping my presentation charts in by eight tonight.",
+                  "spokenText": "Looks super clean! Dropping my presentation charts in by eight tonight.",
+                  "meaning": {
+                    "en": "Handing off your draft cleanly in a shared doc",
+                    "ja": "すごくきれい！今夜8時までに発表用のグラフを入れておくね。",
+                    "ne": "एकदम सफा देखियो! आज राति ८ बजेभित्र प्रेजेन्टेसनको चार्टहरू थपिहाल्छु।",
+                    "zh": "写得太清爽了！今晚八点前我把展示图表补进去。",
+                    "ko": "엄청 깔끔하네! 오늘 밤 8시 전까지 발표용 차트 바로 넣어 둘게."
+                  }
+                },
+                {
+                  "id": "l80-r-13",
+                  "en": "Awesome, I'll read through it tonight and leave a few notes.",
+                  "spokenText": "Awesome, I'll read through it tonight and leave a few notes.",
+                  "meaning": {
+                    "en": "Handing off your draft cleanly in a shared doc",
+                    "ja": "ありがとう、今夜ざっと目を通していくつかメモを残すね。",
+                    "ne": "बढिया, म आज राति पढेर केही सुझाव लेखिदिन्छु है।",
+                    "zh": "太棒了，我今晚通读一遍给你留几条批注。",
+                    "ko": "좋아, 오늘 밤에 읽어 보고 몇 가지 코멘트 남겨 둘게."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Adding \"feel free to leave comments!\" shows your part is done and welcomes smooth team edits.",
+                "ja": "\"feel free to leave comments!\" を添えると、担当分が終わったことを伝えつつ気軽に修正を出し合えます。",
+                "ne": "\"Feel free to leave comments!\" थप्दा आफ्नो काम सकिएको जनाउँदै टिमलाई सुझाव दिन सहज बनाउँछ।",
+                "zh": "加上 \"feel free to leave comments!\" 既表明已完稿，又鼓励大家大方提出修改意见。",
+                "ko": "\"feel free to leave comments!\"를 붙이면 내 몫을 끝냈음을 알리면서 편한 피드백을 이끌어 낼 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l80-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Next Week: Kenji and Hannah Sync on Presentation Slides",
+            "ja": "翌週：ケンジとハンナが発表スライドの進捗を合わせる",
+            "ne": "अर्को हप्ता: केन्जी र हन्ना प्रेजेन्टेसन स्लाइड मिलाउँदा",
+            "zh": "一周后：健司和汉娜同步小组展示幻灯片",
+            "ko": "일주일 뒤: 켄지와 해나가 발표 슬라이드 일정 맞추기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "The following week after Kenji and Hannah pair up for the class presentation. Meeting at a library table after their Sunday review, Kenji shares his research draft and sets a Friday soft deadline.",
+            "ja": "その翌週、日曜の復習会をきっかけに同じ発表グループになった2人。図書館のテーブルで顔を合わせたケンジは、リサーチの初稿を共有して金曜の仮締切を提案します。",
+            "ne": "अर्को हप्ता, आइतबारको रिभ्युपछि केन्जी र हन्ना एउटै प्रेजेन्टेसन ग्रुपमा पर्छन्। लाइब्रेरीको टेबलमा केन्जीले आफ्नो ड्राफ्ट सेयर गर्दै शुक्रबारको सफ्ट डेडलाइन राख्छन्।",
+            "zh": "次周，周日一起复习后健司和汉娜刚好分到同一个展示小组。在图书馆桌旁碰头时，健司把调研初稿放进共享文档，并提议设一个周五内部截止日。",
+            "ko": "일요일 복습 모임 뒤 같은 발표 조가 된 다음 주. 도서관 테이블에서 만난 켄지는 조사 파트 초안을 공유 문서에 올리고 금요일 가마감일을 제안합니다."
+          },
+          "turns": [
+            {
+              "id": "l80-c2-t1",
+              "who": "Kenji",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "I dropped my draft in the shared doc - feel free to leave comments!",
+              "spokenText": "I dropped my draft in the shared doc, feel free to leave comments!",
+              "highlights": [
+                "I dropped my draft in the shared doc - feel free to leave comments!"
+              ],
+              "meaning": {
+                "en": "I dropped my draft in the shared doc - feel free to leave comments!",
+                "ja": "共有ドキュメントに下書きを入れておいたよ。遠慮なくコメント残してね！",
+                "ne": "मैले सेयर डकमा मेरो ड्राफ्ट राखिदिएँ - निर्धक्क कमेन्ट लेख्दा हुन्छ है!",
+                "zh": "我把初稿放进共享文档了，大家随便提修改意见！",
+                "ko": "공유 문서에 내 초안 올려 뒀어. 편하게 코멘트 남겨 줘!"
+              }
+            },
+            {
+              "id": "l80-c2-t2",
+              "who": "Hannah",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Looks super clean! When should we finish our first draft?",
+              "spokenText": "Looks super clean! When should we finish our first draft?",
+              "highlights": [
+                "first draft"
+              ],
+              "meaning": {
+                "en": "Looks super clean! When should we finish our first draft?",
+                "ja": "すごくきれい！全体の初稿はいつまでに仕上げようか？",
+                "ne": "एकदम सफा देखियो! हामीले फर्स्ट ड्राफ्ट कहिलेसम्म सकाउने त?",
+                "zh": "写得超清楚！咱们的整体初稿定在什么时候完成？",
+                "ko": "엄청 깔끔하네! 전체 초안은 언제까지 다 끝낼까?"
+              }
+            },
+            {
+              "id": "l80-c2-t3",
+              "who": "Kenji",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Let's set a soft deadline for Friday so we have time to edit.",
+              "spokenText": "Let's set a soft deadline for Friday so we have time to edit.",
+              "highlights": [
+                "Let's set a soft deadline for Friday so we have time to edit"
+              ],
+              "meaning": {
+                "en": "Let's set a soft deadline for Friday so we have time to edit.",
+                "ja": "見直す時間を取れるように、金曜を仮の締切にしておこうよ。",
+                "ne": "सम्पादन गर्ने समय रहोस् भनेर शुक्रबारलाई सफ्ट डेडलाइन राखौँ न।",
+                "zh": "咱们把内部初稿截止定在周五吧，好留出时间一起修改。",
+                "ko": "같이 다듬을 시간을 벌 수 있게 금요일을 가마감일로 정해 두자."
+              }
+            },
+            {
+              "id": "l80-c2-t4",
+              "who": "Hannah",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Works for me! Dropping my presentation charts in by eight tonight.",
+              "spokenText": "Works for me! Dropping my presentation charts in by eight tonight.",
+              "highlights": [
+                "presentation"
+              ],
+              "meaning": {
+                "en": "Works for me! Dropping my presentation charts in by eight tonight.",
+                "ja": "了解！今夜8時までに発表用のグラフを入れておくね。",
+                "ne": "मलाई मिल्छ! आज राति ८ बजेभित्र प्रेजेन्टेसनको चार्टहरू थपिहाल्छु।",
+                "zh": "没问题！今晚八点前我把展示用的图表补进去。",
+                "ko": "좋아! 오늘 밤 8시 전까지 발표용 차트 바로 넣어 둘게."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l80-p-1-chunk1",
+      "en": "Hey, I was out sick Tuesday.",
+      "spokenText": "Hey, I was out sick Tuesday.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course! I take notes on my tablet - sending them now.",
+        "spokenText": "Of course! I take notes on my tablet, sending them now."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "Borrowing notes & catching up after missing lecture - Brief context (\"out sick Tuesday\") plus an easy ask (a photo of your notes) gets fast yeses.",
+        "ja": "欠席した授業のノートを見せてもらい、大事な要点を確認する（短い理由（out sick Tuesday）と負担のないお願い（ノートの写真）を添えると、快く応じてもらいやすいです。）",
+        "ne": "छुटेको लेक्चरको नोट माग्दा र मुख्य कुरा बुझ्दा (छोटो कारण बताउँदै नोटको फोटो मात्र माग्दा साथीले तुरुन्तै मद्दत गर्छन्।)",
+        "zh": "缺课后礼貌借看笔记并打听重点（简短说明原因，只请对方拍张笔记照片，最容易得到爽快答应。）",
+        "ko": "결석한 강의 필기 부탁하고 핵심 내용 확인하기 (짧은 사유와 함께 필기 사진만 부탁하면 상대방도 부담 없이 흔쾌히 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Borrowing notes & catching up after missing lecture",
+        "ja": "ねえ、火曜は体調崩して休んじゃって。よかったらノートの写真を送ってもらえないかな？",
+        "ne": "हे, मंगलबार म बिरामी परेर आउन सकिनँ - अप्ठ्यारो नमाने तिम्रो नोटको फोटो पठाइदिन सक्छौ?",
+        "zh": "嗨，我周二生病没来上课，方便拍张你的笔记发我吗？",
+        "ko": "저기, 내가 화요일에 아파서 결석했거든. 혹시 괜찮으면 필기 사진 좀 찍어서 보내 줄 수 있어?"
+      },
+      "scene": "classroom-campus",
+      "seed": 80,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l80-p-1-chunk2",
+      "en": "Would you mind sending a photo of your notes?",
+      "spokenText": "Would you mind sending a photo of your notes?",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "Borrowing notes & catching up after missing lecture - Brief context (\"out sick Tuesday\") plus an easy ask (a photo of your notes) gets fast yeses.",
+        "ja": "欠席した授業のノートを見せてもらい、大事な要点を確認する（短い理由（out sick Tuesday）と負担のないお願い（ノートの写真）を添えると、快く応じてもらいやすいです。）",
+        "ne": "छुटेको लेक्चरको नोट माग्दा र मुख्य कुरा बुझ्दा (छोटो कारण बताउँदै नोटको फोटो मात्र माग्दा साथीले तुरुन्तै मद्दत गर्छन्।)",
+        "zh": "缺课后礼貌借看笔记并打听重点（简短说明原因，只请对方拍张笔记照片，最容易得到爽快答应。）",
+        "ko": "결석한 강의 필기 부탁하고 핵심 내용 확인하기 (짧은 사유와 함께 필기 사진만 부탁하면 상대방도 부담 없이 흔쾌히 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Borrowing notes & catching up after missing lecture",
+        "ja": "ねえ、火曜は体調崩して休んじゃって。よかったらノートの写真を送ってもらえないかな？",
+        "ne": "हे, मंगलबार म बिरामी परेर आउन सकिनँ - अप्ठ्यारो नमाने तिम्रो नोटको फोटो पठाइदिन सक्छौ?",
+        "zh": "嗨，我周二生病没来上课，方便拍张你的笔记发我吗？",
+        "ko": "저기, 내가 화요일에 아파서 결석했거든. 혹시 괜찮으면 필기 사진 좀 찍어서 보내 줄 수 있어?"
+      },
+      "scene": "classroom-campus",
+      "seed": 81,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l80-p-2",
+      "en": "Did I miss anything major in lecture on Tuesday?",
+      "spokenText": "Did I miss anything major in lecture on Tuesday?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course! I take notes on my tablet - sending them now.",
+        "spokenText": "Of course! I take notes on my tablet, sending them now."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "Borrowing notes & catching up after missing lecture - Brief context (\"out sick Tuesday\") plus an easy ask (a photo of your notes) gets fast yeses.",
+        "ja": "欠席した授業のノートを見せてもらい、大事な要点を確認する（短い理由（out sick Tuesday）と負担のないお願い（ノートの写真）を添えると、快く応じてもらいやすいです。）",
+        "ne": "छुटेको लेक्चरको नोट माग्दा र मुख्य कुरा बुझ्दा (छोटो कारण बताउँदै नोटको फोटो मात्र माग्दा साथीले तुरुन्तै मद्दत गर्छन्।)",
+        "zh": "缺课后礼貌借看笔记并打听重点（简短说明原因，只请对方拍张笔记照片，最容易得到爽快答应。）",
+        "ko": "결석한 강의 필기 부탁하고 핵심 내용 확인하기 (짧은 사유와 함께 필기 사진만 부탁하면 상대방도 부담 없이 흔쾌히 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Borrowing notes & catching up after missing lecture",
+        "ja": "火曜の講義、何か大事な話あった？",
+        "ne": "मंगलबारको लेक्चरमा मैले कुनै मुख्य कुरा छुटाएँ कि?",
+        "zh": "周二那堂课我漏掉什么重要内容了吗？",
+        "ko": "화요일 강의에서 내가 놓친 중요한 내용 있었어?"
+      },
+      "scene": "classroom-campus",
+      "seed": 82,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l80-r-1",
+      "en": "Of course! I take notes on my tablet - sending them now.",
+      "spokenText": "Of course! I take notes on my tablet, sending them now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, I was out sick Tuesday - would you mind sending a photo of your notes?\" (Brief context (\"out sick Tuesday\") plus an easy ask (a photo of your notes) gets fast yeses.)",
+        "ja": "「Hey, I was out sick Tuesday - would you mind sending a photo of your notes?」と言われたときの返事（短い理由（out sick Tuesday）と負担のないお願い（ノートの写真）を添えると、快く応じてもらいやすいです。）",
+        "ne": "\"Hey, I was out sick Tuesday - would you mind sending a photo of your notes?\" भन्दा फर्काउने जवाफ (छोटो कारण बताउँदै नोटको फोटो मात्र माग्दा साथीले तुरुन्तै मद्दत गर्छन्।)",
+        "zh": "当对方说“Hey, I was out sick Tuesday - would you mind sending a photo of your notes?”时的回应（简短说明原因，只请对方拍张笔记照片，最容易得到爽快答应。）",
+        "ko": "\"Hey, I was out sick Tuesday - would you mind sending a photo of your notes?\"라고 말을 걸어왔을 때의 대답 (짧은 사유와 함께 필기 사진만 부탁하면 상대방도 부담 없이 흔쾌히 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Borrowing notes & catching up after missing lecture",
+        "ja": "もちろん！タブレットでノートを取ってるから、今すぐ送るね。",
+        "ne": "भइहाल्छ नि! म ट्याब्लेटमा नोट लेख्छु - अहिल्यै पठाइदिन्छु है।",
+        "zh": "当然没问题！我用平板记的笔记，现在就发给你。",
+        "ko": "당연하지! 태블릿에 필기해 뒀으니까 지금 바로 보내 줄게."
+      },
+      "scene": "classroom-campus",
+      "seed": 83,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l80-r-2",
+      "en": "Mostly Chapter 4 - she hinted it'll be big on the exam.",
+      "spokenText": "Mostly Chapter four, she hinted it'll be big on the exam.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, I was out sick Tuesday - would you mind sending a photo of your notes?\" (Brief context (\"out sick Tuesday\") plus an easy ask (a photo of your notes) gets fast yeses.)",
+        "ja": "「Hey, I was out sick Tuesday - would you mind sending a photo of your notes?」と言われたときの返事（短い理由（out sick Tuesday）と負担のないお願い（ノートの写真）を添えると、快く応じてもらいやすいです。）",
+        "ne": "\"Hey, I was out sick Tuesday - would you mind sending a photo of your notes?\" भन्दा फर्काउने जवाफ (छोटो कारण बताउँदै नोटको फोटो मात्र माग्दा साथीले तुरुन्तै मद्दत गर्छन्।)",
+        "zh": "当对方说“Hey, I was out sick Tuesday - would you mind sending a photo of your notes?”时的回应（简短说明原因，只请对方拍张笔记照片，最容易得到爽快答应。）",
+        "ko": "\"Hey, I was out sick Tuesday - would you mind sending a photo of your notes?\"라고 말을 걸어왔을 때의 대답 (짧은 사유와 함께 필기 사진만 부탁하면 상대방도 부담 없이 흔쾌히 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Borrowing notes & catching up after missing lecture",
+        "ja": "主に第4章だよ。ここが試験に大きく出るって先生が匂わせてたよ。",
+        "ne": "मुख्य त च्याप्टर ४ नै हो - म्यामले परीक्षामा यो धेरै आउँछ भन्ने संकेत दिनुभयो।",
+        "zh": "主要是第四章，老师暗示这一章在考试里占比很大。",
+        "ko": "주로 4장 내용이었어. 교수님이 시험에 크게 나온다고 힌트 주셨어."
+      },
+      "scene": "classroom-campus",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-p-3",
+      "en": "Hey, want to start a group chat to prep for the midterm?",
+      "spokenText": "Hey, want to start a group chat to prep for the midterm?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Definitely! Let's review together at the library Sunday at three.",
+        "spokenText": "Definitely! Let's review together at the library Sunday at three."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "Starting a casual study chat or problem-set meetup - Asking casually while packing up bags keeps study invites relaxed and pressure-free.",
+        "ja": "試験対策のグループチャットや勉強会に気軽に誘う（授業終わりに荷物をまとめながら声をかけると、相手にプレッシャーをかけずに誘えます。）",
+        "ne": "सहज रूपमा स्टडी ग्रुप च्याट वा अभ्यास भेटको प्रस्ताव राख्दा (कक्षा सकिएर झोला मिलाउँदै गर्दा बोलाउँदा साथीलाई कुनै दबाब हुँदैन।)",
+        "zh": "随口提议拉复习群或约图书馆自习（下课收拾书包时顺口一邀，氛围轻松没压力。）",
+        "ko": "가볍게 스터디 단톡방이나 문제 풀이 모임 제안하기 (수업 끝나고 가방을 챙길 때 가볍게 건네면 상대방도 부담 없이 응할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Starting a casual study chat or problem-set meetup",
+        "ja": "ねえ、中間試験の対策用にグループチャット作らない？",
+        "ne": "हे, मिडटर्मको तयारीका लागि ग्रुप च्याट सुरु गर्ने हो?",
+        "zh": "嗨，要不要拉个群一起准备期中考试？",
+        "ko": "저기, 중간고사 대비용으로 단톡방 하나 팔래?"
+      },
+      "scene": "classroom-campus",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-p-4",
+      "en": "Anyone down to go over the problem set together?",
+      "spokenText": "Anyone down to go over the problem set together?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Definitely! Let's review together at the library Sunday at three.",
+        "spokenText": "Definitely! Let's review together at the library Sunday at three."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "Starting a casual study chat or problem-set meetup - Asking casually while packing up bags keeps study invites relaxed and pressure-free.",
+        "ja": "試験対策のグループチャットや勉強会に気軽に誘う（授業終わりに荷物をまとめながら声をかけると、相手にプレッシャーをかけずに誘えます。）",
+        "ne": "सहज रूपमा स्टडी ग्रुप च्याट वा अभ्यास भेटको प्रस्ताव राख्दा (कक्षा सकिएर झोला मिलाउँदै गर्दा बोलाउँदा साथीलाई कुनै दबाब हुँदैन।)",
+        "zh": "随口提议拉复习群或约图书馆自习（下课收拾书包时顺口一邀，氛围轻松没压力。）",
+        "ko": "가볍게 스터디 단톡방이나 문제 풀이 모임 제안하기 (수업 끝나고 가방을 챙길 때 가볍게 건네면 상대방도 부담 없이 응할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Starting a casual study chat or problem-set meetup",
+        "ja": "誰か一緒に問題集の答え合わせしない？",
+        "ne": "प्रब्लम सेट सँगै बसेर हेर्न कोही तयार छ?",
+        "zh": "有人想一起对一下这套习题吗？",
+        "ko": "문제집 같이 풀어 보거나 맞춰 볼 사람 있어?"
+      },
+      "scene": "classroom-campus",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-r-3",
+      "en": "Definitely! Let's review together at the library Sunday at three.",
+      "spokenText": "Definitely! Let's review together at the library Sunday at three.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, want to start a group chat to prep for the midterm?\" (Asking casually while packing up bags keeps study invites relaxed and pressure-free.)",
+        "ja": "「Hey, want to start a group chat to prep for the midterm?」と言われたときの返事（授業終わりに荷物をまとめながら声をかけると、相手にプレッシャーをかけずに誘えます。）",
+        "ne": "\"Hey, want to start a group chat to prep for the midterm?\" भन्दा फर्काउने जवाफ (कक्षा सकिएर झोला मिलाउँदै गर्दा बोलाउँदा साथीलाई कुनै दबाब हुँदैन।)",
+        "zh": "当对方说“Hey, want to start a group chat to prep for the midterm?”时的回应（下课收拾书包时顺口一邀，氛围轻松没压力。）",
+        "ko": "\"Hey, want to start a group chat to prep for the midterm?\"라고 말을 걸어왔을 때의 대답 (수업 끝나고 가방을 챙길 때 가볍게 건네면 상대방도 부담 없이 응할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Starting a casual study chat or problem-set meetup",
+        "ja": "いいね！日曜の3時に図書館で一緒に復習しよう。",
+        "ne": "पक्कै पनि! आइतबार ३ बजे लाइब्रेरीमा बसेर सँगै रिभ्यु गरौँला।",
+        "zh": "好呀！周日下午三点咱们在图书馆一起复习吧。",
+        "ko": "완전 좋지! 일요일 3시에 도서관에서 같이 복습하자."
+      },
+      "scene": "classroom-campus",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-r-4",
+      "en": "Count me in - I'll text you my number right now.",
+      "spokenText": "Count me in, I'll text you my number right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, want to start a group chat to prep for the midterm?\" (Asking casually while packing up bags keeps study invites relaxed and pressure-free.)",
+        "ja": "「Hey, want to start a group chat to prep for the midterm?」と言われたときの返事（授業終わりに荷物をまとめながら声をかけると、相手にプレッシャーをかけずに誘えます。）",
+        "ne": "\"Hey, want to start a group chat to prep for the midterm?\" भन्दा फर्काउने जवाफ (कक्षा सकिएर झोला मिलाउँदै गर्दा बोलाउँदा साथीलाई कुनै दबाब हुँदैन।)",
+        "zh": "当对方说“Hey, want to start a group chat to prep for the midterm?”时的回应（下课收拾书包时顺口一邀，氛围轻松没压力。）",
+        "ko": "\"Hey, want to start a group chat to prep for the midterm?\"라고 말을 걸어왔을 때의 대답 (수업 끝나고 가방을 챙길 때 가볍게 건네면 상대방도 부담 없이 응할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Starting a casual study chat or problem-set meetup",
+        "ja": "ぜひ入れて！今すぐ連絡先送るね。",
+        "ne": "म पनि आउँछु नि - अहिले नै नम्बर पठाउँछु है।",
+        "zh": "算我一个，我现在就把电话发给你。",
+        "ko": "나도 껴 줘! 지금 바로 내 번호 문자로 보내 줄게."
+      },
+      "scene": "classroom-campus",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-p-5",
+      "en": "Do you guys have room for one more in your group?",
+      "spokenText": "Do you guys have room for one more in your group?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, jump in! That makes four of us.",
+        "spokenText": "Yeah, jump in! That makes four of us."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "Welcoming a classmate into your group or study session - \"Jump in!\" and \"Want in?\" sound warm, relaxed, and instantly inclusive on campus.",
+        "ja": "クラスメイトをグループや勉強会に温かく迎え入れる（\"Jump in!\" や \"Want in?\" は、相手を気負わせずにすぐ仲間へ引き込める自然な表現です。）",
+        "ne": "सहपाठीलाई आफ्नो ग्रुप वा लाइब्रेरी स्टडीमा स्वागत गर्दा (\"Jump in!\" र \"Want in?\" ले साथीलाई तुरुन्तै न्यानो र आत्मीय महसुस गराउँछ।)",
+        "zh": "热情欢迎同学加入项目小组或图书馆复习局（\"Jump in!\" 和 \"Want in?\" 口气轻松热络，瞬间拉近同学之间的距离。）",
+        "ko": "동기를 조별 모임이나 스터디에 반갑게 맞이하기 (\"Jump in!\"이나 \"Want in?\"은 부담 없이 친근하게 합류를 권하는 캠퍼스 단골 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Welcoming a classmate into your group or study session",
+        "ja": "ねえ、そっちのグループあと1人入れるかな？",
+        "ne": "तपाईंहरूको ग्रुपमा अर्को एकजना अटाउने ठाउँ छ?",
+        "zh": "嗨，你们小组还差一个人吗？",
+        "ko": "저기, 너희 조에 한 명 더 들어갈 자리 있어?"
+      },
+      "scene": "classroom-campus",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-p-6",
+      "en": "Are a few of you getting together to review for the midterm?",
+      "spokenText": "Are a few of you getting together to review for the midterm?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, jump in! That makes four of us.",
+        "spokenText": "Yeah, jump in! That makes four of us."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "Welcoming a classmate into your group or study session - \"Jump in!\" and \"Want in?\" sound warm, relaxed, and instantly inclusive on campus.",
+        "ja": "クラスメイトをグループや勉強会に温かく迎え入れる（\"Jump in!\" や \"Want in?\" は、相手を気負わせずにすぐ仲間へ引き込める自然な表現です。）",
+        "ne": "सहपाठीलाई आफ्नो ग्रुप वा लाइब्रेरी स्टडीमा स्वागत गर्दा (\"Jump in!\" र \"Want in?\" ले साथीलाई तुरुन्तै न्यानो र आत्मीय महसुस गराउँछ।)",
+        "zh": "热情欢迎同学加入项目小组或图书馆复习局（\"Jump in!\" 和 \"Want in?\" 口气轻松热络，瞬间拉近同学之间的距离。）",
+        "ko": "동기를 조별 모임이나 스터디에 반갑게 맞이하기 (\"Jump in!\"이나 \"Want in?\"은 부담 없이 친근하게 합류를 권하는 캠퍼스 단골 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Welcoming a classmate into your group or study session",
+        "ja": "中間試験の復習で、何人かで集まったりする？",
+        "ne": "मिडटर्मको रिभ्यु गर्न तिमीहरू केही जना भेट्न लागेका छौ?",
+        "zh": "你们几个人会凑一起复习期中考试吗？",
+        "ko": "중간고사 복습하러 너희 몇 명 모여서 같이 공부해?"
+      },
+      "scene": "classroom-campus",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-r-5",
+      "en": "Yeah, jump in! That makes four of us.",
+      "spokenText": "Yeah, jump in! That makes four of us.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you guys have room for one more in your group?\" (\"Jump in!\" and \"Want in?\" sound warm, relaxed, and instantly inclusive on campus.)",
+        "ja": "「Do you guys have room for one more in your group?」と言われたときの返事（\"Jump in!\" や \"Want in?\" は、相手を気負わせずにすぐ仲間へ引き込める自然な表現です。）",
+        "ne": "\"Do you guys have room for one more in your group?\" भन्दा फर्काउने जवाफ (\"Jump in!\" र \"Want in?\" ले साथीलाई तुरुन्तै न्यानो र आत्मीय महसुस गराउँछ।)",
+        "zh": "当对方说“Do you guys have room for one more in your group?”时的回应（\"Jump in!\" 和 \"Want in?\" 口气轻松热络，瞬间拉近同学之间的距离。）",
+        "ko": "\"Do you guys have room for one more in your group?\"라고 말을 걸어왔을 때의 대답 (\"Jump in!\"이나 \"Want in?\"은 부담 없이 친근하게 합류를 권하는 캠퍼스 단골 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Welcoming a classmate into your group or study session",
+        "ja": "うん、入って入って！これでちょうど4人だね。",
+        "ne": "अँ, आऊ न! तिमीसहित अब हामी चार जना भयौँ।",
+        "zh": "有空位，快进来吧！加上你正好四个人。",
+        "ko": "응, 같이 하자! 너까지 딱 네 명이네."
+      },
+      "scene": "classroom-campus",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-r-6",
+      "en": "We're meeting at the library Thursday at four - want in?",
+      "spokenText": "We're meeting at the library Thursday at four, want in?",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Study Groups & Notes",
+        "ja": "勉強会とノート共有",
+        "ne": "स्टडी ग्रुप र नोट",
+        "zh": "学习小组与借笔记",
+        "ko": "스터디와 필기 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you guys have room for one more in your group?\" (\"Jump in!\" and \"Want in?\" sound warm, relaxed, and instantly inclusive on campus.)",
+        "ja": "「Do you guys have room for one more in your group?」と言われたときの返事（\"Jump in!\" や \"Want in?\" は、相手を気負わせずにすぐ仲間へ引き込める自然な表現です。）",
+        "ne": "\"Do you guys have room for one more in your group?\" भन्दा फर्काउने जवाफ (\"Jump in!\" र \"Want in?\" ले साथीलाई तुरुन्तै न्यानो र आत्मीय महसुस गराउँछ।)",
+        "zh": "当对方说“Do you guys have room for one more in your group?”时的回应（\"Jump in!\" 和 \"Want in?\" 口气轻松热络，瞬间拉近同学之间的距离。）",
+        "ko": "\"Do you guys have room for one more in your group?\"라고 말을 걸어왔을 때의 대답 (\"Jump in!\"이나 \"Want in?\"은 부담 없이 친근하게 합류를 권하는 캠퍼스 단골 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Welcoming a classmate into your group or study session",
+        "ja": "木曜の4時に図書館で集まるんだけど、一緒にどう？",
+        "ne": "हामी बिहीबार ४ बजे लाइब्रेरीमा भेट्दै छौँ - तिमी पनि आउने हो?",
+        "zh": "我们约了周四下午四点在图书馆碰头，要一起来吗？",
+        "ko": "우리 목요일 4시에 도서관에서 모이기로 했는데 같이 할래?"
+      },
+      "scene": "classroom-campus",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-p-7",
+      "en": "How do we want to split this up?",
+      "spokenText": "How do we want to split this up?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I can own the research section if someone wants to build the deck.",
+        "spokenText": "I can own the research section if someone wants to build the deck."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "Splitting project roles & setting a buffer deadline - Proposing a \"soft deadline\" a day or two early protects everyone's grade without sounding bossy.",
+        "ja": "課題の役割分担と仮締切（soft deadline）を決める（実際の締切の1〜2日前に \"soft deadline\"（仮締切）を提案すると、仕切り屋に見えずに全員の成績を守れます。）",
+        "ne": "प्रोजेक्टको भूमिका बाँड्दा र सफ्ट डेडलाइन तोक्दा (असली म्यादभन्दा एक-दुई दिनअगाडि \"soft deadline\" प्रस्ताव गर्दा हाबी भएको नदेखिकनै सबैको ग्रेड जोगिन्छ।)",
+        "zh": "认领清晰分工并设定缓冲截止日（提议在正式截止前一两天设个 \"soft deadline\"（内部截止），既不显强势又能稳住全组成绩。）",
+        "ko": "역할 나누고 가마감일 정하기 (실제 마감 하루이틀 전에 \"soft deadline\"(가마감일)을 제안하면 강압적으로 보이지 않으면서 팀 점수를 지킬 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Splitting project roles & setting a buffer deadline",
+        "ja": "これ、どうやって分担しようか？",
+        "ne": "यो काम हामी कसरी बाँडफाँड गरौँ?",
+        "zh": "这个作业咱们怎么分工？",
+        "ko": "이거 우리 어떻게 나눌까?"
+      },
+      "scene": "classroom-campus",
+      "seed": 93,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l80-p-8",
+      "en": "When should we finish our first draft for the presentation?",
+      "spokenText": "When should we finish our first draft for the presentation?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I can own the research section if someone wants to build the deck.",
+        "spokenText": "I can own the research section if someone wants to build the deck."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "Splitting project roles & setting a buffer deadline - Proposing a \"soft deadline\" a day or two early protects everyone's grade without sounding bossy.",
+        "ja": "課題の役割分担と仮締切（soft deadline）を決める（実際の締切の1〜2日前に \"soft deadline\"（仮締切）を提案すると、仕切り屋に見えずに全員の成績を守れます。）",
+        "ne": "प्रोजेक्टको भूमिका बाँड्दा र सफ्ट डेडलाइन तोक्दा (असली म्यादभन्दा एक-दुई दिनअगाडि \"soft deadline\" प्रस्ताव गर्दा हाबी भएको नदेखिकनै सबैको ग्रेड जोगिन्छ।)",
+        "zh": "认领清晰分工并设定缓冲截止日（提议在正式截止前一两天设个 \"soft deadline\"（内部截止），既不显强势又能稳住全组成绩。）",
+        "ko": "역할 나누고 가마감일 정하기 (실제 마감 하루이틀 전에 \"soft deadline\"(가마감일)을 제안하면 강압적으로 보이지 않으면서 팀 점수를 지킬 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Splitting project roles & setting a buffer deadline",
+        "ja": "発表の初稿、いつまでに仕上げようか？",
+        "ne": "प्रेजेन्टेसनको फर्स्ट ड्राफ्ट कहिलेसम्म सकाउने त?",
+        "zh": "咱们展示的初稿定在什么时候完成？",
+        "ko": "발표 초안은 언제까지 끝내는 게 좋을까?"
+      },
+      "scene": "classroom-campus",
+      "seed": 94,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l80-r-7",
+      "en": "I can own the research section if someone wants to build the deck.",
+      "spokenText": "I can own the research section if someone wants to build the deck.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "When someone says \"How do we want to split this up?\" (Proposing a \"soft deadline\" a day or two early protects everyone's grade without sounding bossy.)",
+        "ja": "「How do we want to split this up?」と言われたときの返事（実際の締切の1〜2日前に \"soft deadline\"（仮締切）を提案すると、仕切り屋に見えずに全員の成績を守れます。）",
+        "ne": "\"How do we want to split this up?\" भन्दा फर्काउने जवाफ (असली म्यादभन्दा एक-दुई दिनअगाडि \"soft deadline\" प्रस्ताव गर्दा हाबी भएको नदेखिकनै सबैको ग्रेड जोगिन्छ।)",
+        "zh": "当对方说“How do we want to split this up?”时的回应（提议在正式截止前一两天设个 \"soft deadline\"（内部截止），既不显强势又能稳住全组成绩。）",
+        "ko": "\"How do we want to split this up?\"라고 말을 걸어왔을 때의 대답 (실제 마감 하루이틀 전에 \"soft deadline\"(가마감일)을 제안하면 강압적으로 보이지 않으면서 팀 점수를 지킬 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Splitting project roles & setting a buffer deadline",
+        "ja": "誰かがスライドを作ってくれるなら、リサーチのパートは私が担当できるよ。",
+        "ne": "कसैले स्लाइड बनाउँछ भने रिसर्चको भाग म जिम्मा लिन सक्छु।",
+        "zh": "如果有人来做演示文稿，我可以负责调研那部分。",
+        "ko": "누가 발표 자료 제작을 맡아 주면 리서치 파트는 내가 맡을게."
+      },
+      "scene": "classroom-campus",
+      "seed": 95,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l80-r-8",
+      "en": "Let's set a soft deadline for Friday so we have time to edit.",
+      "spokenText": "Let's set a soft deadline for Friday so we have time to edit.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "When someone says \"How do we want to split this up?\" (Proposing a \"soft deadline\" a day or two early protects everyone's grade without sounding bossy.)",
+        "ja": "「How do we want to split this up?」と言われたときの返事（実際の締切の1〜2日前に \"soft deadline\"（仮締切）を提案すると、仕切り屋に見えずに全員の成績を守れます。）",
+        "ne": "\"How do we want to split this up?\" भन्दा फर्काउने जवाफ (असली म्यादभन्दा एक-दुई दिनअगाडि \"soft deadline\" प्रस्ताव गर्दा हाबी भएको नदेखिकनै सबैको ग्रेड जोगिन्छ।)",
+        "zh": "当对方说“How do we want to split this up?”时的回应（提议在正式截止前一两天设个 \"soft deadline\"（内部截止），既不显强势又能稳住全组成绩。）",
+        "ko": "\"How do we want to split this up?\"라고 말을 걸어왔을 때의 대답 (실제 마감 하루이틀 전에 \"soft deadline\"(가마감일)을 제안하면 강압적으로 보이지 않으면서 팀 점수를 지킬 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Splitting project roles & setting a buffer deadline",
+        "ja": "見直す時間を取れるように、金曜を仮の締切にしておこうよ。",
+        "ne": "सम्पादन गर्ने समय रहोस् भनेर शुक्रबारलाई सफ्ट डेडलाइन राखौँ न।",
+        "zh": "咱们把内部初稿截止定在周五吧，这样还有时间修改。",
+        "ko": "같이 수정할 시간 벌 수 있게 금요일을 가마감일로 정해 두자."
+      },
+      "scene": "classroom-campus",
+      "seed": 96,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l80-r-9",
+      "en": "Starting early helps the whole team meet the deadline smoothly.",
+      "spokenText": "Starting early helps the whole team meet the deadline smoothly.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "When someone says \"How do we want to split this up?\" (Proposing a \"soft deadline\" a day or two early protects everyone's grade without sounding bossy.)",
+        "ja": "「How do we want to split this up?」と言われたときの返事（実際の締切の1〜2日前に \"soft deadline\"（仮締切）を提案すると、仕切り屋に見えずに全員の成績を守れます。）",
+        "ne": "\"How do we want to split this up?\" भन्दा फर्काउने जवाफ (असली म्यादभन्दा एक-दुई दिनअगाडि \"soft deadline\" प्रस्ताव गर्दा हाबी भएको नदेखिकनै सबैको ग्रेड जोगिन्छ।)",
+        "zh": "当对方说“How do we want to split this up?”时的回应（提议在正式截止前一两天设个 \"soft deadline\"（内部截止），既不显强势又能稳住全组成绩。）",
+        "ko": "\"How do we want to split this up?\"라고 말을 걸어왔을 때의 대답 (실제 마감 하루이틀 전에 \"soft deadline\"(가마감일)을 제안하면 강압적으로 보이지 않으면서 팀 점수를 지킬 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Splitting project roles & setting a buffer deadline",
+        "ja": "早めに動けば、チーム全員が無理なく締切に間に合うからね。",
+        "ne": "चाँडै सुरु गर्दा पूरै टिमले सजिलै डेडलाइन भ्याउन सक्छ।",
+        "zh": "早点动手才能保证全组顺顺利利赶上截止时间。",
+        "ko": "미리 시작해야 팀 전체가 무리 없이 마감 기한을 맞출 수 있으니까."
+      },
+      "scene": "classroom-campus",
+      "seed": 97,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-p-9-chunk1",
+      "en": "Hey Sam, just checking in on Slides 4 to 6.",
+      "spokenText": "Hey Sam, just checking in on Slides 4 to 6.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Almost done! Dropping my slides into the doc by eight tonight.",
+        "spokenText": "Almost done! Dropping my slides into the doc by eight tonight."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "Nudging a quiet teammate & giving realistic time updates - Specific, friendly check-ins (\"how's your section coming along?\") and concrete ETAs keep teams calm.",
+        "ja": "連絡が止まっているメンバーへの確認と、自分の完了予定の返し（具体的な箇所を明るく聞く確認と、「今夜8時までに」といった明確な時刻の返答でチーム全体が安心できます。）",
+        "ne": "चुप बसेको साथीलाई सोध्दा र आफ्नो काम सकिने समय बताउँदा (निश्चित भाग तोकेर मित्रवत् सोधपुछ र स्पष्ट समय तोक्ने जवाफले पूरै टिमलाई ढुक्क बनाउँछ।)",
+        "zh": "温和跟进队友进度以及给出具体上传时间（点出具体负责的部分友好询问，加上具体到几点的回复，最能让全组安心。）",
+        "ko": "조용한 팀원 진행 상황 묻기와 구체적 완료 시각 답하기 (구체적인 분량을 짚어 다정하게 묻고 정확한 시각으로 답하면 조원 모두 마음이 놓여요.)"
+      },
+      "meaning": {
+        "en": "Nudging a quiet teammate & giving realistic time updates",
+        "ja": "やあサム、スライド4〜6の確認なんだけど、そっちのパート進み具合どう？",
+        "ne": "हे साम, स्लाइड ४ देखि ६ सम्मको अवस्था बुझ्न खोजेको - तिम्रो भाग कस्तो हुँदै छ?",
+        "zh": "嗨 Sam，跟进一下第 4 到 6 页课件，你那部分进展怎么样啦？",
+        "ko": "샘, 슬라이드 4번부터 6번 확인차 연락했어. 네 파트 진행은 좀 어때?"
+      },
+      "scene": "classroom-campus",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-p-9-chunk2",
+      "en": "How's your section coming along?",
+      "spokenText": "How's your section coming along?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "Nudging a quiet teammate & giving realistic time updates - Specific, friendly check-ins (\"how's your section coming along?\") and concrete ETAs keep teams calm.",
+        "ja": "連絡が止まっているメンバーへの確認と、自分の完了予定の返し（具体的な箇所を明るく聞く確認と、「今夜8時までに」といった明確な時刻の返答でチーム全体が安心できます。）",
+        "ne": "चुप बसेको साथीलाई सोध्दा र आफ्नो काम सकिने समय बताउँदा (निश्चित भाग तोकेर मित्रवत् सोधपुछ र स्पष्ट समय तोक्ने जवाफले पूरै टिमलाई ढुक्क बनाउँछ।)",
+        "zh": "温和跟进队友进度以及给出具体上传时间（点出具体负责的部分友好询问，加上具体到几点的回复，最能让全组安心。）",
+        "ko": "조용한 팀원 진행 상황 묻기와 구체적 완료 시각 답하기 (구체적인 분량을 짚어 다정하게 묻고 정확한 시각으로 답하면 조원 모두 마음이 놓여요.)"
+      },
+      "meaning": {
+        "en": "Nudging a quiet teammate & giving realistic time updates",
+        "ja": "やあサム、スライド4〜6の確認なんだけど、そっちのパート進み具合どう？",
+        "ne": "हे साम, स्लाइड ४ देखि ६ सम्मको अवस्था बुझ्न खोजेको - तिम्रो भाग कस्तो हुँदै छ?",
+        "zh": "嗨 Sam，跟进一下第 4 到 6 页课件，你那部分进展怎么样啦？",
+        "ko": "샘, 슬라이드 4번부터 6번 확인차 연락했어. 네 파트 진행은 좀 어때?"
+      },
+      "scene": "classroom-campus",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-p-10",
+      "en": "Let us know by tonight if you're swamped so we aren't scrambling Sunday night.",
+      "spokenText": "Let us know by tonight if you're swamped so we aren't scrambling Sunday night.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Almost done! Dropping my slides into the doc by eight tonight.",
+        "spokenText": "Almost done! Dropping my slides into the doc by eight tonight."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "Nudging a quiet teammate & giving realistic time updates - Specific, friendly check-ins (\"how's your section coming along?\") and concrete ETAs keep teams calm.",
+        "ja": "連絡が止まっているメンバーへの確認と、自分の完了予定の返し（具体的な箇所を明るく聞く確認と、「今夜8時までに」といった明確な時刻の返答でチーム全体が安心できます。）",
+        "ne": "चुप बसेको साथीलाई सोध्दा र आफ्नो काम सकिने समय बताउँदा (निश्चित भाग तोकेर मित्रवत् सोधपुछ र स्पष्ट समय तोक्ने जवाफले पूरै टिमलाई ढुक्क बनाउँछ।)",
+        "zh": "温和跟进队友进度以及给出具体上传时间（点出具体负责的部分友好询问，加上具体到几点的回复，最能让全组安心。）",
+        "ko": "조용한 팀원 진행 상황 묻기와 구체적 완료 시각 답하기 (구체적인 분량을 짚어 다정하게 묻고 정확한 시각으로 답하면 조원 모두 마음이 놓여요.)"
+      },
+      "meaning": {
+        "en": "Nudging a quiet teammate & giving realistic time updates",
+        "ja": "日曜の夜にバタバタしなくて済むように、もし手一杯だったら今夜中に教えてね。",
+        "ne": "आइतबार राति हतारो नहोस् भनेर, यदि कामले थिचिएको छौ भने आज रातिसम्म खबर गर है।",
+        "zh": "要是实在忙不过来今晚前跟大家说一声，免得咱们周日晚上手忙脚乱。",
+        "ko": "일요일 밤에 다 같이 허둥대지 않게, 혹시 너무 바쁘면 오늘 밤까지 미리 알려 줘."
+      },
+      "scene": "classroom-campus",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-r-10",
+      "en": "Almost done! Dropping my slides into the doc by eight tonight.",
+      "spokenText": "Almost done! Dropping my slides into the doc by eight tonight.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey Sam, just checking in on Slides 4 to 6 - how's your section coming along?\" (Specific, friendly check-ins (\"how's your section coming along?\") and concrete ETAs keep teams calm.)",
+        "ja": "「Hey Sam, just checking in on Slides 4 to 6 - how's your section coming along?」と言われたときの返事（具体的な箇所を明るく聞く確認と、「今夜8時までに」といった明確な時刻の返答でチーム全体が安心できます。）",
+        "ne": "\"Hey Sam, just checking in on Slides 4 to 6 - how's your section coming along?\" भन्दा फर्काउने जवाफ (निश्चित भाग तोकेर मित्रवत् सोधपुछ र स्पष्ट समय तोक्ने जवाफले पूरै टिमलाई ढुक्क बनाउँछ।)",
+        "zh": "当对方说“Hey Sam, just checking in on Slides 4 to 6 - how's your section coming along?”时的回应（点出具体负责的部分友好询问，加上具体到几点的回复，最能让全组安心。）",
+        "ko": "\"Hey Sam, just checking in on Slides 4 to 6 - how's your section coming along?\"라고 말을 걸어왔을 때의 대답 (구체적인 분량을 짚어 다정하게 묻고 정확한 시각으로 답하면 조원 모두 마음이 놓여요.)"
+      },
+      "meaning": {
+        "en": "Nudging a quiet teammate & giving realistic time updates",
+        "ja": "あと少しで終わるよ！今夜8時までに共有ドキュメントへスライドを入れておくね。",
+        "ne": "लगभग सकियो! आज राति ८ बजेभित्र डकमा मेरो स्लाइड हालिदिन्छु।",
+        "zh": "快弄完了！今晚八点前我把幻灯片放进共享文档。",
+        "ko": "거의 다 했어! 오늘 밤 8시 전까지 공유 문서에 내 슬라이드 올려 둘게."
+      },
+      "scene": "classroom-campus",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-r-11",
+      "en": "Sorry, got swamped at work - finishing my part first thing tomorrow!",
+      "spokenText": "Sorry, got swamped at work, finishing my part first thing tomorrow!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey Sam, just checking in on Slides 4 to 6 - how's your section coming along?\" (Specific, friendly check-ins (\"how's your section coming along?\") and concrete ETAs keep teams calm.)",
+        "ja": "「Hey Sam, just checking in on Slides 4 to 6 - how's your section coming along?」と言われたときの返事（具体的な箇所を明るく聞く確認と、「今夜8時までに」といった明確な時刻の返答でチーム全体が安心できます。）",
+        "ne": "\"Hey Sam, just checking in on Slides 4 to 6 - how's your section coming along?\" भन्दा फर्काउने जवाफ (निश्चित भाग तोकेर मित्रवत् सोधपुछ र स्पष्ट समय तोक्ने जवाफले पूरै टिमलाई ढुक्क बनाउँछ।)",
+        "zh": "当对方说“Hey Sam, just checking in on Slides 4 to 6 - how's your section coming along?”时的回应（点出具体负责的部分友好询问，加上具体到几点的回复，最能让全组安心。）",
+        "ko": "\"Hey Sam, just checking in on Slides 4 to 6 - how's your section coming along?\"라고 말을 걸어왔을 때의 대답 (구체적인 분량을 짚어 다정하게 묻고 정확한 시각으로 답하면 조원 모두 마음이 놓여요.)"
+      },
+      "meaning": {
+        "en": "Nudging a quiet teammate & giving realistic time updates",
+        "ja": "ごめん、バイトが立て込んじゃって。明日の朝イチで自分のパート仕上げるね！",
+        "ne": "माफ गर है, काममा निकै व्यस्त भएँ - भोलि बिहानै मेरो भाग सकाइहाल्छु!",
+        "zh": "不好意思打工太忙了，明天一早我先把我那部分搞定！",
+        "ko": "미안, 알바가 너무 바빴어. 내일 아침 일찍 내 파트 바로 끝내 놓을게!"
+      },
+      "scene": "classroom-campus",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-p-11",
+      "en": "I dropped my draft in the shared doc - feel free to leave comments!",
+      "spokenText": "I dropped my draft in the shared doc, feel free to leave comments!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Looks super clean! Dropping my presentation charts in by eight tonight.",
+        "spokenText": "Looks super clean! Dropping my presentation charts in by eight tonight."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "Handing off your draft cleanly in a shared doc - Adding \"feel free to leave comments!\" shows your part is done and welcomes smooth team edits.",
+        "ja": "自分の担当分を共有ドキュメントにアップして伝える（\"feel free to leave comments!\" を添えると、担当分が終わったことを伝えつつ気軽に修正を出し合えます。）",
+        "ne": "आफ्नो भाग सेयर डकमा राखेर सफासँग जानकारी दिँदा (\"Feel free to leave comments!\" थप्दा आफ्नो काम सकिएको जनाउँदै टिमलाई सुझाव दिन सहज बनाउँछ।)",
+        "zh": "在共享文档交接初稿并欢迎队友提修改意见（加上 \"feel free to leave comments!\" 既表明已完稿，又鼓励大家大方提出修改意见。）",
+        "ko": "공유 문서에 초안 올리고 편하게 피드백 부탁하기 (\"feel free to leave comments!\"를 붙이면 내 몫을 끝냈음을 알리면서 편한 피드백을 이끌어 낼 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Handing off your draft cleanly in a shared doc",
+        "ja": "共有ドキュメントに下書きを入れておいたよ。遠慮なくコメント残してね！",
+        "ne": "मैले सेयर गरिएको डकमा मेरो ड्राफ्ट राखिदिएको छु - निर्धक्क कमेन्ट लेख्दा हुन्छ है!",
+        "zh": "我把初稿放进共享文档里了，大家随便提意见！",
+        "ko": "공유 문서에 내 초안 올려 뒀어. 편하게 코멘트 남겨 줘!"
+      },
+      "scene": "classroom-campus",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-r-12",
+      "en": "Looks super clean! Dropping my presentation charts in by eight tonight.",
+      "spokenText": "Looks super clean! Dropping my presentation charts in by eight tonight.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "When someone says \"I dropped my draft in the shared doc - feel free to leave comments!\" (Adding \"feel free to leave comments!\" shows your part is done and welcomes smooth team edits.)",
+        "ja": "「I dropped my draft in the shared doc - feel free to leave comments!」と言われたときの返事（\"feel free to leave comments!\" を添えると、担当分が終わったことを伝えつつ気軽に修正を出し合えます。）",
+        "ne": "\"I dropped my draft in the shared doc - feel free to leave comments!\" भन्दा फर्काउने जवाफ (\"Feel free to leave comments!\" थप्दा आफ्नो काम सकिएको जनाउँदै टिमलाई सुझाव दिन सहज बनाउँछ।)",
+        "zh": "当对方说“I dropped my draft in the shared doc - feel free to leave comments!”时的回应（加上 \"feel free to leave comments!\" 既表明已完稿，又鼓励大家大方提出修改意见。）",
+        "ko": "\"I dropped my draft in the shared doc - feel free to leave comments!\"라고 말을 걸어왔을 때의 대답 (\"feel free to leave comments!\"를 붙이면 내 몫을 끝냈음을 알리면서 편한 피드백을 이끌어 낼 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Handing off your draft cleanly in a shared doc",
+        "ja": "すごくきれい！今夜8時までに発表用のグラフを入れておくね。",
+        "ne": "एकदम सफा देखियो! आज राति ८ बजेभित्र प्रेजेन्टेसनको चार्टहरू थपिहाल्छु।",
+        "zh": "写得太清爽了！今晚八点前我把展示图表补进去。",
+        "ko": "엄청 깔끔하네! 오늘 밤 8시 전까지 발표용 차트 바로 넣어 둘게."
+      },
+      "scene": "classroom-campus",
+      "seed": 104,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l80-r-13",
+      "en": "Awesome, I'll read through it tonight and leave a few notes.",
+      "spokenText": "Awesome, I'll read through it tonight and leave a few notes.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Group Project Teamwork",
+        "ja": "グループ課題の進行",
+        "ne": "ग्रुप प्रोजेक्ट सहकार्य",
+        "zh": "小组分工与跟进",
+        "ko": "조별 과제 협업"
+      },
+      "contextCue": {
+        "en": "When someone says \"I dropped my draft in the shared doc - feel free to leave comments!\" (Adding \"feel free to leave comments!\" shows your part is done and welcomes smooth team edits.)",
+        "ja": "「I dropped my draft in the shared doc - feel free to leave comments!」と言われたときの返事（\"feel free to leave comments!\" を添えると、担当分が終わったことを伝えつつ気軽に修正を出し合えます。）",
+        "ne": "\"I dropped my draft in the shared doc - feel free to leave comments!\" भन्दा फर्काउने जवाफ (\"Feel free to leave comments!\" थप्दा आफ्नो काम सकिएको जनाउँदै टिमलाई सुझाव दिन सहज बनाउँछ।)",
+        "zh": "当对方说“I dropped my draft in the shared doc - feel free to leave comments!”时的回应（加上 \"feel free to leave comments!\" 既表明已完稿，又鼓励大家大方提出修改意见。）",
+        "ko": "\"I dropped my draft in the shared doc - feel free to leave comments!\"라고 말을 걸어왔을 때의 대답 (\"feel free to leave comments!\"를 붙이면 내 몫을 끝냈음을 알리면서 편한 피드백을 이끌어 낼 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Handing off your draft cleanly in a shared doc",
+        "ja": "ありがとう、今夜ざっと目を通していくつかメモを残すね。",
+        "ne": "बढिया, म आज राति पढेर केही सुझाव लेखिदिन्छु है।",
+        "zh": "太棒了，我今晚通读一遍给你留几条批注。",
+        "ko": "좋아, 오늘 밤에 읽어 보고 몇 가지 코멘트 남겨 둘게."
+      },
+      "scene": "classroom-campus",
+      "seed": 105,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l80-q1",
+      "prompt": {
+        "en": "Right after the professor announces a four-person team project, a classmate asks, \"Hey, do you guys have room for one more in your group?\" You have three people so far. What do you say?",
+        "ja": "4人1組のグループ課題が発表された直後、クラスメイトから「Hey, do you guys have room for one more in your group?」と聞かれました。今ちょうど3人です。どう答えますか？",
+        "ne": "प्रोफेसरले चार जनाको ग्रुप प्रोजेक्ट घोषणा गर्नेबित्तिकै एकजना साथीले \"Hey, do you guys have room for one more in your group?\" भनेर सोध्छ। तपाईंहरू तीन जना हुनुहुन्छ भने के भन्नुहुन्छ?",
+        "zh": "教授刚宣布四人小组项目，一位同学走过来问：“Hey, do you guys have room for one more in your group?” 你们目前正好三个人，该怎么回？",
+        "ko": "4인 조별 과제가 공지되자마자 같은 반 친구가 \"Hey, do you guys have room for one more in your group?\"이라고 묻습니다. 지금 세 명이라면 어떻게 답할까요?"
+      },
+      "options": [
+        "Yeah, jump in! That makes four of us.",
+        "Submit your resume for our group evaluation.",
+        "One vacant seat exists in our unit.",
+        "We permit your membership."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Yeah, jump in!\" is warm, welcoming, and completely natural with peers.",
+        "ja": "「Yeah, jump in!」はクラスメイトを温かく歓迎する一番自然な一言です。",
+        "ne": "\"Yeah, jump in!\" साथीलाई न्यानो र सहज रूपमा समूहमा स्वागत गर्ने उत्तम भनाइ हो।",
+        "zh": "“Yeah, jump in!”热情爽快，是同辈之间最自然的欢迎方式。",
+        "ko": "'Yeah, jump in!'은 동기를 반갑고 자연스럽게 팀에 맞이하는 표현이에요."
+      }
+    },
+    {
+      "id": "l80-q2",
+      "prompt": {
+        "en": "Your new project team sits down and someone asks, \"How do we want to split this up?\" How do you claim a clear role?",
+        "ja": "新しい課題チームで集まり、メンバーが「How do we want to split this up?」と切り出しました。自分の担当を明確に申し出るにはどう言いますか？",
+        "ne": "नयाँ प्रोजेक्ट टिम बसेर एकजनाले \"How do we want to split this up?\" भनेर सोध्छ। आफ्नो स्पष्ट जिम्मेवारी कसरी लिनुहुन्छ?",
+        "zh": "项目小组成员坐下来商量，有人问：“How do we want to split this up?” 你怎么主动认领清晰的分工？",
+        "ko": "프로젝트 팀원들이 모여 \"How do we want to split this up?\"이라고 묻습니다. 내 역할을 명확하게 맡으려면 어떻게 말할까요?"
+      },
+      "options": [
+        "Give me any random leftover thing later.",
+        "Everyone do everything together with no plan.",
+        "I can own the research section if someone wants to build the deck.",
+        "I command you to make all slides."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Using \"I can own...\" shows initiative while inviting teammates to choose the remaining pieces smoothly.",
+        "ja": "「I can own...」を使うと、主体性を示しつつ他のメンバーも残りの役割を選びやすくなります。",
+        "ne": "\"I can own...\" ले तपाईंको अग्रसरता देखाउँछ र अरू साथीलाई बाँकी भाग रोज्न सजिलो बनाउँछ।",
+        "zh": "用“I can own...”主动承担一块内容，同时方便队友顺畅认领其余部分。",
+        "ko": "'I can own...'을 쓰면 주도적으로 내 몫을 맡으면서 다른 팀원들도 나머지 역할을 고르기 편해져요."
+      }
+    },
+    {
+      "id": "l80-q3",
+      "prompt": {
+        "en": "You missed Tuesday's lecture with a fever and see a friendly classmate on Thursday. What is the easiest, most polite way to borrow their notes?",
+        "ja": "火曜の講義を熱で欠席してしまい、木曜に親しいクラスメイトに会いました。ノートを見せてもらう一番丁寧で頼みやすい言い方はどれですか？",
+        "ne": "मंगलबार ज्वरो आएर कक्षा छुट्यो र बिहीबार एकजना मिल्ने साथीसँग भेट भयो। नोट माग्ने सबैभन्दा नम्र र सजिलो तरिका कुन हो?",
+        "zh": "你周二发烧缺了课，周四见到一位友好的同学。怎样借笔记最礼貌又好答应？",
+        "ko": "화요일 강의를 열이 나서 빠졌고 목요일에 친절한 동기를 만났습니다. 가장 정중하고 부담 없이 필기를 부탁하는 말은 무엇일까요?"
+      },
+      "options": [
+        "Hand over your notebook until next week.",
+        "Retell me the entire Tuesday lecture right now.",
+        "Why didn't you send me Tuesday's notes?",
+        "Hey, I was out sick Tuesday - would you mind sending a photo of your notes?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Giving brief context (\"out sick Tuesday\") and asking for a quick photo makes saying yes effortless.",
+        "ja": "短い理由（out sick Tuesday）を添えて「写真を送ってもらえる？」と頼むと、相手の負担が少なく快諾してもらいやすいです。",
+        "ne": "छोटो कारण (\"out sick Tuesday\") बताएर फोटो मात्र पठाइदिन आग्रह गर्दा साथीलाई मद्दत गर्न एकदम सजिलो हुन्छ।",
+        "zh": "简短说明生病缺课，只请对方拍张照片发你，对方零负担、最容易答应。",
+        "ko": "짧은 이유('out sick Tuesday')를 밝히고 사진만 찍어 보내 달라고 하면 상대방이 부담 없이 바로 도와줄 수 있어요."
+      }
+    },
+    {
+      "id": "l80-q4",
+      "prompt": {
+        "en": "Your group slide deck is due Sunday, and Sam hasn't added anything to Slides 4 to 6 yet. How do you nudge Sam in the group chat without making things awkward?",
+        "ja": "グループのスライド提出が日曜なのに、サム担当のスライド4〜6がまだ白紙です。気まずくせずにグループチャットで進捗を確認するにはどう送りますか？",
+        "ne": "आइतबार स्लाइड बुझाउनुपर्नेछ, तर सामले स्लाइड ४ देखि ६ मा अझै केही राखेको छैन। माहोल असहज नबनाई ग्रुप च्याटमा कसरी सम्झाउनुहुन्छ?",
+        "zh": "小组课件周日就要交了，但 Sam 负责的第 4 到 6 页还是空白。在群里怎么温和提醒他才不尴尬？",
+        "ko": "조별 발표 자료 마감이 일요일인데 샘이 맡은 슬라이드 4~6번이 아직 비어 있습니다. 어색해지지 않게 단톡방에서 어떻게 챙길까요?"
+      },
+      "options": [
+        "Sam is lazy and ruining our grade.",
+        "Hey Sam, just checking in on Slides 4 to 6 - how's your section coming along?",
+        "I am reporting Sam to the professor tonight.",
+        "Say nothing and rewrite Sam's slides angrily at midnight."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "A specific, friendly check-in (\"how's your section coming along?\") gets fast replies without sounding accusatory.",
+        "ja": "担当箇所を具体的に挙げて「how's your section coming along?」と明るく聞くと、責める響きにならず早く返事がもらえます。",
+        "ne": "निश्चित भाग तोकेर मित्रवत् शैलीमा \"how's your section coming along?\" सोध्दा आरोप लगाएको जस्तो सुनिँदैन र छिटो जवाफ आउँछ।",
+        "zh": "点出具体页码并友好地问一句“how's your section coming along?”，不带指责感，回复也最快。",
+        "ko": "담당 분량을 구체적으로 짚으며 'how's your section coming along?'이라고 다정하게 물으면 추궁하는 느낌 없이 빠른 답을 받을 수 있어요."
+      }
+    },
+    {
+      "id": "l80-q5",
+      "prompt": {
+        "en": "Your team's final paper is due Sunday at 11:59 PM. How do you suggest finishing early for edits without sounding bossy?",
+        "ja": "チームの最終レポートの締切は日曜23時59分です。仕切り屋っぽくならずに、見直しのため早めに仕上げようと提案するにはどう言いますか？",
+        "ne": "टिमको फाइनल पेपर आइतबार राति ११:५९ मा बुझाउनुपर्नेछ। आदेश दिएको जस्तो नदेखाई सम्पादनका लागि अलि अगाडि नै सकाउने प्रस्ताव कसरी राख्नुहुन्छ?",
+        "zh": "小组期末论文周日晚 11:59 截止。怎样提议提前完成初稿以便修改，又不会显得强势？",
+        "ko": "팀 최종 레포트 마감이 일요일 밤 11시 59분입니다. 잘난 척하거나 강압적으로 들리지 않게 미리 초안을 끝내자고 제안하려면 어떻게 말할까요?"
+      },
+      "options": [
+        "Let's set a soft deadline for Friday so we have time to edit.",
+        "As your leader, I order Friday submission.",
+        "Anyone late on Friday gets kicked out.",
+        "Let's start writing at 10 PM on Sunday."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Proposing a \"soft deadline\" frames the early target around helping everyone edit calmly rather than bossing teammates around.",
+        "ja": "「soft deadline（仮締切）」という言葉を使うと、命令ではなく「みんなで落ち着いて見直すため」という前向きな提案になります。",
+        "ne": "\"soft deadline\" को प्रस्ताव राख्दा साथीहरूलाई अह्राएको जस्तो नभई सबैलाई सम्पादन गर्न सहज होस् भन्ने सहयोगी भावना झल्किन्छ।",
+        "zh": "提议设一个“soft deadline”能把提前交稿转化为方便大家从容修改，自然又不强势。",
+        "ko": "'soft deadline(가마감일)'을 제안하면 지시하는 느낌 대신 다 함께 여유 있게 다듬자는 배려로 들려요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 79,
+    "title": "Syllabi, Assignments & Speaking Up in Class",
+    "localizedTitle": {
+      "en": "Syllabi, Assignments & Speaking Up in Class",
+      "ja": "シラバス・課題ルール・授業での積極発言",
+      "ne": "सिलबस, असाइनमेन्ट र कक्षामा बोल्ने कला",
+      "zh": "教学大纲、作业规范与课堂发言",
+      "ko": "강의계획서, 과제 기준과 수업 시간 발언하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 81,
+    "title": "Professor Office Hours & Asking for Extensions",
+    "localizedTitle": {
+      "en": "Professor Office Hours & Asking for Extensions",
+      "ja": "教授のオフィスアワーと締切延長のお願い",
+      "ne": "प्रोफेसरको अफिस आवर्स र म्याद थप्ने अनुरोध",
+      "zh": "教授办公答疑时间与申请延期",
+      "ko": "교수님 오피스 아워 방문과 마감 연장 요청"
+    }
+  }
+}

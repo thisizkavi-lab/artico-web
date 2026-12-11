@@ -1,0 +1,2740 @@
+{
+  "lessonNumber": 57,
+  "slug": "move-in-day-condition-checklists-and-wi-fi-setup",
+  "title": "Move-In Day, Condition Checklists & Wi-Fi Setup",
+  "localizedTitle": {
+    "en": "Move-In Day, Condition Checklists & Wi-Fi Setup",
+    "ja": "入居初日・室内チェックシート・Wi-Fi設定",
+    "ne": "डेरा सर्ने दिन, कोठाको अवस्था जाँच्ने फारम र Wi-Fi जडान",
+    "zh": "搬家入住日、房屋状况检查表与安装Wi-Fi",
+    "ko": "이사 첫날, 입주 상태 점검표 작성 및 Wi-Fi 설치"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "D",
+  "subunitTitle": "Apartment Hunting, Leases & Home Repairs",
+  "localizedSubunitTitle": {
+    "en": "Apartment Hunting, Leases & Home Repairs",
+    "ja": "部屋探し・契約・入居チェック・修理依頼",
+    "ne": "कोठा खोज्ने, सम्झौता र मर्मतसम्भार",
+    "zh": "看房签约、搬家开通网络与维修报急",
+    "ko": "집 구하기 · 임대 계약 · 입주 점검 · 수리 요청"
+  },
+  "goal": {
+    "en": "Pick up keys and coordinate unloading on move-in day, document pre-existing scuffs to protect your deposit, and get home Wi-Fi running.",
+    "ja": "入居当日に鍵を受け取って搬入場所を確認し、元からある傷を記録して敷金を守り、自宅のWi-Fiを開通させられるようになる。",
+    "ne": "डेरा सर्ने दिन साँचो बुझ्न र सामान झार्ने ठाउँ सोध्न, पहिलेदेखिका दाग-धब्बा टिपोट गरी धरौटी जोगाउन र घरमा Wi-Fi जडान गर्न सिक्नुहोस्।",
+    "zh": "在入住当天顺利领钥匙、确认搬家卸货点、拍照记录原有磨损以保护押金，并装好家里Wi-Fi。",
+    "ko": "이사 당일 열쇠를 수령하고 하차 위치를 확인하며, 기존 흠집을 기록해 보증금을 지키고 집 Wi-Fi까지 개통할 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Move-in day juggles keys, elevator rules, utility transfers, and home internet setup all at once. Taking five minutes to document pre-existing wall scuffs and floor scratches in writing on Day 1 protects your security deposit a year later.",
+        "ja": "引っ越し当日は、鍵の受け取り、エレベーターの利用ルール、電気の名義変更、そしてネット開通までやることが一気に押し寄せます。入居初日に5分だけ時間をとって壁の擦れ跡や床の傷を写真とメールで記録しておけば、1年後の退去時に敷金をしっかり守れます。",
+        "ne": "डेरा सर्ने दिन साँचो लिने, लिफ्टको नियम बुझ्ने, बिजुली आफ्नो नाममा सार्ने र इन्टरनेट जोड्ने काम एकैचोटि आइपर्छ। पहिलो दिनै पाँच मिनेट निकालेर भित्ता र भुइँमा पहिले नै भएका कोतरिएका दागहरू लिखित रूपमा रेकर्ड गराउँदा एक वर्षपछि धरौटी रकम सुरक्षित रहन्छ।",
+        "zh": "搬家当天要同时应付领钥匙、货梯规定、水电过户和装宽带。在入住第一天抽出五分钟，把墙面擦痕和地板划痕拍照并书面报备，一年后退租时就能稳稳保住押金。",
+        "ko": "이사 첫날에는 열쇠 수령부터 엘리베이터 이용 규칙, 전기 명의 변경, 인터넷 설치까지 챙길 일이 한꺼번에 몰려요. 입주 첫날 딱 5분만 투자해 벽이나 바닥의 기존 흠집을 문서와 사진으로 남겨 두면 1년 뒤 보증금을 안전하게 지킬 수 있어요."
+      }
+    ],
+    "scene": "offer-carry-box",
+    "sceneFraming": "spot",
+    "seed": 57
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Move-In & Wi-Fi Setup Words",
+        "ja": "入居初日＆Wi-Fi開通ワード",
+        "ne": "सर्ने दिन र Wi-Fi शब्दहरू",
+        "zh": "入住检查与宽带开通词",
+        "ko": "입주 점검 · Wi-Fi 개통 단어"
+      },
+      "shortTitle": {
+        "en": "Move-In Words",
+        "ja": "入居＆Wi-Fi単語",
+        "ne": "सर्ने दिनका शब्द",
+        "zh": "入住与网络词汇",
+        "ko": "입주·Wi-Fi 단어"
+      },
+      "lead": {
+        "en": "Scan key move-in inspection, access, and home internet terms before picking up keys and setting up utilities.",
+        "ja": "鍵を受け取ってネットや電気を開通する前に、チェックシート・傷の表現・通信用語をさっと確認しましょう。",
+        "ne": "साँचो लिनु र नेट जोड्नुअघि जाँच फारम, दाग-धब्बा र Wi-Fi सम्बन्धी शब्दहरू हेरिहालौँ।",
+        "zh": "在领钥匙和开通水电网之前，先快速熟悉入住检查、门禁扣和路由器相关高频词。",
+        "ko": "열쇠를 받고 인터넷과 전기를 연결하기 전에 입주 점검, 출입, 공유기 핵심 용어를 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "offer-carry-box",
+      "phraseSceneCaption": {
+        "en": "Essential move-in checklist, apartment access, and Wi-Fi setup terms for Day 1.",
+        "ja": "入居初日の部屋チェック、鍵・郵便受け、Wi-Fi・電気開通でよく使う基本ワードです。",
+        "ne": "घर सर्ने पहिलो दिन कोठा जाँच, साँचो, मेलबक्स र Wi-Fi जडानका मुख्य शब्दहरू।",
+        "zh": "入住第一天检查房屋、领门禁与开通宽带水电的高频核心词。",
+        "ko": "이사 첫날 집 점검, 출입 키, 인터넷과 전기 개통에 꼭 필요한 핵심 단어예요."
+      },
+      "phraseSeed": 571,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l57-vocab-prep",
+          "title": {
+            "en": "Move-In & Wi-Fi Setup Words",
+            "ja": "入居初日＆Wi-Fi開通ワード",
+            "ne": "सर्ने दिन र Wi-Fi शब्दहरू",
+            "zh": "入住检查与宽带开通词",
+            "ko": "입주 점검 · Wi-Fi 개통 단어"
+          },
+          "topicSlug": "home-chores",
+          "groups": [
+            {
+              "id": "l57-vp-g1",
+              "title": {
+                "en": "Move-In & Walkthrough",
+                "ja": "入居チェックと引き渡し",
+                "ne": "सर्ने र कोठा जाँच",
+                "zh": "入住与验房检查",
+                "ko": "입주 · 상태 점검"
+              },
+              "items": [
+                {
+                  "id": "l57-vc-2",
+                  "en": "inspection sheet",
+                  "spokenText": "inspection sheet",
+                  "shortGloss": {
+                    "ja": "点検シート",
+                    "ne": "जाँच फारम",
+                    "zh": "入住检查表",
+                    "ko": "입주 점검표"
+                  },
+                  "meaning": {
+                    "en": "the move-in form where you list pre-existing marks or broken items",
+                    "ja": "入居時に元からある傷や不具合を記録して提出するチェックシート",
+                    "ne": "सर्ने बेला कोठामा पहिले नै भएका दाग वा टुटफुट टिपोट गर्ने फारम",
+                    "zh": "入住时用来登记屋内原有划痕或损坏的状况检查表",
+                    "ko": "입주 전부터 있던 흠집이나 고장을 적어 내는 상태 점검표"
+                  },
+                  "example": "Turn in your inspection sheet within 48 hours.",
+                  "exampleSpokenText": "Turn in your inspection sheet within 48 hours.",
+                  "exampleUnderline": "inspection sheet"
+                },
+                {
+                  "id": "l57-vc-4",
+                  "en": "scuff",
+                  "spokenText": "scuff",
+                  "shortGloss": {
+                    "ja": "擦れ跡",
+                    "ne": "रगडिएको दाग",
+                    "zh": "擦痕蹭印",
+                    "ko": "스침 자국"
+                  },
+                  "meaning": {
+                    "en": "a dark rub mark or surface scrape on a floor or wall",
+                    "ja": "床や壁についた靴などの黒い擦れ跡や表面のこすり傷",
+                    "ne": "भुइँ वा भित्तामा जुत्ता आदि रगडिएर बसेको कालो दाग",
+                    "zh": "地板或墙面上被鞋底等蹭出来的黑印或浅擦痕",
+                    "ko": "바닥이나 벽에 신발 등이 스쳐 생긴 검은 자국이나 긁힌 흔적"
+                  },
+                  "example": "There were already shoe scuffs along the baseboard.",
+                  "exampleSpokenText": "There were already shoe scuffs along the baseboard.",
+                  "exampleUnderline": "scuffs"
+                },
+                {
+                  "id": "l57-vp-3",
+                  "en": "wear and tear",
+                  "spokenText": "wear and tear",
+                  "shortGloss": {
+                    "ja": "通常損耗",
+                    "ne": "सामान्य घिसाइ",
+                    "zh": "正常损耗",
+                    "ko": "자연 마모"
+                  },
+                  "meaning": {
+                    "en": "light, natural aging from normal daily living rather than damage",
+                    "ja": "故意の破損ではなく、普段の生活で自然にできる軽い傷みや劣化",
+                    "ne": "सामान्य बसोबासको क्रममा स्वाभाविक रूपमा हुने हल्का पुरानोपन",
+                    "zh": "日常正常居住自然产生的轻微磨损，而非人为损坏",
+                    "ko": "고의 파손이 아니라 일상생활을 하며 자연스럽게 생기는 가벼운 마모"
+                  },
+                  "example": "Light marks on the paint are normal wear and tear.",
+                  "exampleSpokenText": "Light marks on the paint are normal wear and tear.",
+                  "exampleUnderline": "wear and tear"
+                },
+                {
+                  "id": "l57-vc-1",
+                  "en": "key fob",
+                  "spokenText": "key fob",
+                  "shortGloss": {
+                    "ja": "電子キー",
+                    "ne": "इलेक्ट्रोनिक की-फब",
+                    "zh": "门禁感应扣",
+                    "ko": "전자 키 팝"
+                  },
+                  "meaning": {
+                    "en": "the electronic tag tapped against a sensor to unlock lobby or gym doors",
+                    "ja": "ロビーやジムのセンサーにかざして開ける電子キー・タグ",
+                    "ne": "लबी वा जिमको ढोका खोल्न सेन्सरमा छुवाइने इलेक्ट्रोनिक ट्याग",
+                    "zh": "贴近门禁刷卡器就能开门的电子感应钥匙扣",
+                    "ko": "로비나 헬스장 센서에 대서 문을 여는 전자 출입 태그"
+                  },
+                  "example": "Tap your key fob by the front buzzer.",
+                  "exampleSpokenText": "Tap your key fob by the front buzzer.",
+                  "exampleUnderline": "key fob"
+                },
+                {
+                  "id": "l57-vp-5",
+                  "en": "mailbox",
+                  "spokenText": "mailbox",
+                  "shortGloss": {
+                    "ja": "郵便受け",
+                    "ne": "मेलबक्स",
+                    "zh": "信箱",
+                    "ko": "우편함"
+                  },
+                  "meaning": {
+                    "en": "your locked box in the lobby or by the street for letters and small mail",
+                    "ja": "ロビーや入り口に並ぶ鍵付きの郵便受け",
+                    "ne": "चिठी र साना पार्सल आउने लबी वा गेटनजिकको ताल्चा लागेको बाकस",
+                    "zh": "公寓大堂或路边带锁的个人信箱",
+                    "ko": "우편물이 들어오는 로비나 입구 쪽 잠금식 우편함"
+                  },
+                  "example": "Which mailbox in the lobby is for Unit 304?",
+                  "exampleSpokenText": "Which mailbox in the lobby is for Unit 304?",
+                  "exampleUnderline": "mailbox"
+                }
+              ]
+            },
+            {
+              "id": "l57-vp-g2",
+              "title": {
+                "en": "Wi-Fi & Utilities Setup",
+                "ja": "Wi-Fi・光熱費の開通",
+                "ne": "Wi-Fi र युटिलिटी जडान",
+                "zh": "宽带与水电开通",
+                "ko": "Wi-Fi · 공과금 개통"
+              },
+              "items": [
+                {
+                  "id": "l57-vc-5",
+                  "en": "router",
+                  "spokenText": "router",
+                  "shortGloss": {
+                    "ja": "ルーター",
+                    "ne": "राउटर",
+                    "zh": "无线路由器",
+                    "ko": "와이파이 공유기"
+                  },
+                  "meaning": {
+                    "en": "the box that broadcasts a wireless Wi-Fi signal inside your home",
+                    "ja": "室内にWi-Fiの電波を飛ばす機器（無線LANルーター）",
+                    "ne": "कोठाभित्र Wi-Fi सिग्नल फैलाउने डिभाइस",
+                    "zh": "在家里发射无线Wi-Fi信号的设备",
+                    "ko": "집 안에 무선 Wi-Fi 신호를 보내 주는 공유기"
+                  },
+                  "example": "Restart the router if the Wi-Fi slows down.",
+                  "exampleSpokenText": "Restart the router if the Wi-Fi slows down.",
+                  "exampleUnderline": "router"
+                },
+                {
+                  "id": "l57-vp-7",
+                  "en": "modem",
+                  "spokenText": "modem",
+                  "shortGloss": {
+                    "ja": "モデム",
+                    "ne": "मोडेम",
+                    "zh": "调制解调器/光猫",
+                    "ko": "모뎀"
+                  },
+                  "meaning": {
+                    "en": "the device that connects your apartment wall line to the internet provider",
+                    "ja": "壁の回線端子とプロバイダのインターネットを繋ぐ機器（モデム）",
+                    "ne": "भित्ताको तारबाट आएको इन्टरनेट लाइन जोड्ने मुख्य बक्स",
+                    "zh": "连接墙面网线接口与宽带运营商信号的设备（光猫/调制解调器）",
+                    "ko": "벽면 단자 회선을 인터넷 서비스와 연결해 주는 장치"
+                  },
+                  "example": "Plug the modem into the wall jack first.",
+                  "exampleSpokenText": "Plug the modem into the wall jack first.",
+                  "exampleUnderline": "modem"
+                },
+                {
+                  "id": "l57-vp-8",
+                  "en": "network name",
+                  "spokenText": "network name",
+                  "shortGloss": {
+                    "ja": "ネットワーク名",
+                    "ne": "नेटवर्क नाम",
+                    "zh": "Wi-Fi名称",
+                    "ko": "네트워크 이름"
+                  },
+                  "meaning": {
+                    "en": "the Wi-Fi name shown on your phone when picking a wireless network",
+                    "ja": "スマホのWi-Fi一覧に表示されるネットワーク名",
+                    "ne": "फोनमा कनेक्ट गर्दा देखिने Wi-Fi को नाम",
+                    "zh": "手机搜索无线网时显示的Wi-Fi名称",
+                    "ko": "휴대폰 Wi-Fi 목록에 뜨는 무선 네트워크 이름"
+                  },
+                  "usageNote": {
+                    "en": "On router stickers and setup screens, this is often labeled \"SSID\" (say each letter: \"S-S-I-D\").",
+                    "ja": "ルーターのシールや設定画面では \"SSID\"（エス・エス・アイ・ディー）と書かれていることもよくあります。",
+                    "ne": "राउटरको स्टिकर र सेटअप स्क्रिनमा यसलाई प्रायः \"SSID\" (प्रत्येक अक्षर छुट्टै: \"S-S-I-D\") लेखिएको हुन्छ।",
+                    "zh": "路由器贴纸和设置界面上常把它标作 \"SSID\"（逐个字母念作 \"S-S-I-D\"）。",
+                    "ko": "공유기 스티커나 설정 화면에서는 흔히 \"SSID\"(에스·에스·아이·디)라고 적혀 있어요."
+                  },
+                  "example": "What's the Wi-Fi network name and password?",
+                  "exampleSpokenText": "What's the Wi-Fi network name and password?",
+                  "exampleUnderline": "network name"
+                },
+                {
+                  "id": "l57-vp-9",
+                  "en": "outage",
+                  "spokenText": "outage",
+                  "shortGloss": {
+                    "ja": "通信障害/停電",
+                    "ne": "सेवा अवरुद्ध",
+                    "zh": "断网/断电故障",
+                    "ko": "서비스 장애·정전"
+                  },
+                  "meaning": {
+                    "en": "a temporary drop in internet, power, or water service across an area",
+                    "ja": "地域や建物全体でネット・電気などが一時的に止まっている状態",
+                    "ne": "कुनै क्षेत्रमा इन्टरनेट वा बिजुली अस्थायी रूपमा बन्द भएको अवस्था",
+                    "zh": "某个片区临时出现断网、停电等服务中断",
+                    "ko": "지역이나 건물 전체에 인터넷이나 전기가 일시적으로 끊긴 상태"
+                  },
+                  "example": "Is there an internet outage in this building?",
+                  "exampleSpokenText": "Is there an internet outage in this building?",
+                  "exampleUnderline": "outage"
+                },
+                {
+                  "id": "l57-vp-10",
+                  "en": "activate service",
+                  "spokenText": "activate service",
+                  "shortGloss": {
+                    "ja": "利用開始手続き",
+                    "ne": "सेवा सुचारु गर्नु",
+                    "zh": "开通激活服务",
+                    "ko": "서비스 개통하기"
+                  },
+                  "meaning": {
+                    "en": "to turn on or start your internet, power, or water account for move-in",
+                    "ja": "入居に合わせてネットや電気などの契約を有効化して使える状態にすること",
+                    "ne": "सरेको दिनदेखि इन्टरनेट वा बिजुली सेवा चालु गराउनु",
+                    "zh": "在入住时开启或激活宽带、电力等生活服务账户",
+                    "ko": "입주일에 맞춰 인터넷이나 전기 계정을 사용 가능하게 개통하는 것"
+                  },
+                  "example": "Call the electric company to activate service before Friday.",
+                  "exampleSpokenText": "Call the electric company to activate service before Friday.",
+                  "exampleUnderline": "activate service"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Picking Up Keys, Unloading & Logging Pre-Existing Scuffs",
+        "ja": "鍵を受け取り、搬入場所と初期の傷・擦れを記録する",
+        "ne": "साँचो लिने, सामान झार्ने ठाउँ सोध्ने र पुराना दाग टिपोट गर्ने",
+        "zh": "领取钥匙、确认卸货点并报备房屋原有擦痕",
+        "ko": "열쇠 수령 후 하차 위치 묻고 기존 흠집 기록하기"
+      },
+      "shortTitle": {
+        "en": "Keys & Move-In Sheet",
+        "ja": "鍵受取と初期傷の記録",
+        "ne": "साँचो र जाँच फारम",
+        "zh": "领钥匙与入住检查",
+        "ko": "열쇠 수령·입주 점검"
+      },
+      "lead": {
+        "en": "Pick up your key fob and mailbox key, confirm your freight elevator slot, and email scuff photos to protect your deposit.",
+        "ja": "キーフォブや郵便受けの鍵の受け取り、搬入用エレベーターの確認、擦れ跡の写真提出を流れに沿って練習しましょう。",
+        "ne": "की-फब र मेलबक्सको साँचो लिन, फ्रेट लिफ्टको समय पक्का गर्न र दागका फोटो इमेल गर्न अभ्यास गरौँ।",
+        "zh": "练习领取门禁扣与信箱钥匙、核对货梯时段，并拍照发邮件报备原有擦痕以保护押金。",
+        "ko": "키 팝과 우편함 열쇠 수령, 화물 엘리베이터 확인, 기존 흠집 사진 제출까지 상황별로 연습해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "offer-carry-box",
+      "phraseSceneCaption": {
+        "en": "Picking up keys and carrying moving boxes in while noting floor scuffs on the inspection sheet.",
+        "ja": "鍵を受け取って段ボールを運び込みながら、床の擦れ跡を入居時チェックシートに記録する場面です。",
+        "ne": "साँचो लिएर सामान भित्र सार्दै भुइँको पुरानो दाग इन्स्पेक्सन फारममा टिपोट गर्दै।",
+        "zh": "领完钥匙搬进纸箱，同时把地板原有的擦痕登记在入住检查表上。",
+        "ko": "열쇠를 받아 이삿짐을 옮기면서 바닥에 있던 흠집을 입주 점검표에 기록하는 장면이에요."
+      },
+      "phraseSeed": 572,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l57-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l57-cl-1",
+              "situation": {
+                "en": "Picking up keys, mailbox info & checking the inspection deadline",
+                "ja": "鍵・郵便受けとチェックシートの提出期限を確認する",
+                "ne": "साँचो, मेलबक्स र जाँच फारम बुझाउने म्याद बुझ्दा",
+                "zh": "领钥匙时确认信箱、卸货点与检查表截止时间",
+                "ko": "열쇠·우편함·점검표 제출 기한과 하차 위치 확인하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Property manager",
+                "ja": "管理担当者の案内",
+                "ne": "म्यानेजरको भनाइ",
+                "zh": "物业管理员",
+                "ko": "관리 담당자"
+              },
+              "replyRole": {
+                "en": "What you ask",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你的确认",
+                "ko": "확인 질문"
+              },
+              "prompts": [
+                {
+                  "id": "l57-p-1",
+                  "en": "Welcome home! Here are your keys, key fob, and inspection sheet.",
+                  "spokenText": "Welcome home! Here are your keys, key fob, and inspection sheet.",
+                  "meaning": {
+                    "en": "Picking up keys, mailbox info & checking the inspection deadline",
+                    "ja": "ようこそ！こちらが鍵とキーフォブ、それに入居時チェックシートです。",
+                    "ne": "नयाँ घरमा स्वागत छ! यहाँ तपाईंको साँचो, की-फब र जाँच फारम छ।",
+                    "zh": "欢迎入住！这是你的钥匙、门禁感应扣和入住检查表。",
+                    "ko": "입주를 환영합니다! 여기 열쇠와 키 팝, 입주 점검표예요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l57-r-1",
+                  "en": "Awesome, thank you! When is this inspection sheet due back?",
+                  "spokenText": "Awesome, thank you! When is this inspection sheet due back?",
+                  "tag": {
+                    "en": "Deadline",
+                    "ja": "提出期限",
+                    "ne": "म्याद",
+                    "zh": "截止时间",
+                    "ko": "제출 기한"
+                  },
+                  "meaning": {
+                    "en": "Picking up keys, mailbox info & checking the inspection deadline",
+                    "ja": "ありがとうございます！このチェックシートはいつまでに提出すればいいですか？",
+                    "ne": "धन्यवाद! यो जाँच फारम कहिलेसम्म फिर्ता बुझाउनुपर्छ?",
+                    "zh": "太好了，谢谢！这张检查表什么时候之前要交回来？",
+                    "ko": "감사합니다! 이 입주 점검표는 언제까지 제출하면 되나요?"
+                  }
+                },
+                {
+                  "id": "l57-r-2",
+                  "en": "Thanks! Which mailbox is ours, and where can a moving van unload?",
+                  "spokenText": "Thanks! Which mailbox is ours, and where can a moving van unload?",
+                  "tag": {
+                    "en": "Mailbox + van",
+                    "ja": "郵便受け＆搬入",
+                    "ne": "मेलबक्स र भ्यान",
+                    "zh": "信箱与卸货",
+                    "ko": "우편함·하차"
+                  },
+                  "meaning": {
+                    "en": "Picking up keys, mailbox info & checking the inspection deadline",
+                    "ja": "ありがとう！郵便受けはどれですか？あと引っ越しバンはどこで荷下ろしできますか？",
+                    "ne": "धन्यवाद! हाम्रो मेलबक्स कुन हो, अनि भ्यानले कहाँ सामान झार्न मिल्छ?",
+                    "zh": "谢谢！我们的信箱是哪一个，搬家货车停哪儿卸货方便？",
+                    "ko": "감사해요! 저희 우편함은 몇 번이고, 이사 차량은 어디서 짐을 내리면 될까요?"
+                  }
+                },
+                {
+                  "id": "l57-r-3",
+                  "en": "Hi! I'm here to pick up the keys for Unit 304.",
+                  "spokenText": "Hi! I'm here to pick up the keys for Unit three-oh-four.",
+                  "tag": {
+                    "en": "Walking in",
+                    "ja": "窓口で名乗る",
+                    "ne": "पहिले बोल्दा",
+                    "zh": "进门报房号",
+                    "ko": "처음 인사할 때"
+                  },
+                  "meaning": {
+                    "en": "Picking up keys, mailbox info & checking the inspection deadline",
+                    "ja": "こんにちは！304号室の鍵を受け取りに来ました。",
+                    "ne": "नमस्ते! म युनिट ३०४ को साँचो लिन आएको हुँ।",
+                    "zh": "你好！我来领304房的钥匙。",
+                    "ko": "안녕하세요! 304호 열쇠 찾으러 왔어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Most buildings give 48 to 72 hours to turn in your inspection sheet, so check the deadline and loading spot right at key pickup.",
+                "ja": "点検シートの期限は2〜3日以内のことが多いので、鍵を受け取る場で搬入位置と一緒に確認しておくと確実です。",
+                "ne": "जाँच फारम बुझाउने समय प्रायः ४८ देखि ७२ घण्टामात्र हुन्छ, साँचो लिँदै म्याद र सामान झार्ने ठाउँ सोधिहाल्नुस्।",
+                "zh": "入住检查表通常要求两三天内交回，领钥匙时顺口确认截止日期和卸货区最省心。",
+                "ko": "입주 점검표는 보통 48~72시간 내 제출해야 하니 열쇠 받을 때 마감일과 하차 구역을 함께 확인하세요."
+              }
+            },
+            {
+              "id": "l57-cl-2",
+              "situation": {
+                "en": "Confirming your freight elevator slot & electric account",
+                "ja": "搬入用エレベーターの予約時間と電気の開通を答える",
+                "ne": "फ्रेट लिफ्टको समय र बिजुलीको खाता सुचारु भएको बताउँदा",
+                "zh": "核对货运电梯预约时段与电力开户情况",
+                "ko": "화물 엘리베이터 예약 시간과 전기 개통 여부 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Property manager",
+                "ja": "管理担当者の確認",
+                "ne": "म्यानेजरको प्रश्न",
+                "zh": "物业确认",
+                "ko": "관리자 질문"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの返事",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l57-p-2",
+                  "en": "Did you book the freight elevator, and did you activate electric service in your name?",
+                  "spokenText": "Did you book the freight elevator, and did you activate electric service in your name?",
+                  "meaning": {
+                    "en": "Confirming your freight elevator slot & electric account",
+                    "ja": "搬入用エレベーターの予約と、電気の名義切り替えはお済みですか？",
+                    "ne": "के तपाईंले फ्रेट लिफ्ट बुक गरेर बिजुली सेवा आफ्नो नाममा सुचारु गर्नुभयो?",
+                    "zh": "您约好货运电梯、把电费服务过户到自己名下了吗？",
+                    "ko": "화물 엘리베이터 예약이랑 본인 명의 전기 개통은 하셨나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l57-r-4",
+                  "en": "Yeah, we booked the freight elevator from 10:00 to noon!",
+                  "spokenText": "Yeah, we booked the freight elevator from ten to noon!",
+                  "tag": {
+                    "en": "Elevator booked",
+                    "ja": "予約済み",
+                    "ne": "लिफ्ट बुक",
+                    "zh": "已约货梯",
+                    "ko": "예약 완료"
+                  },
+                  "meaning": {
+                    "en": "Confirming your freight elevator slot & electric account",
+                    "ja": "はい、搬入用エレベーターは10時から正午まで予約してあります！",
+                    "ne": "हजुर, हामीले फ्रेट लिफ्ट १० देखि १२ बजेसम्म बुक गरेका छौँ!",
+                    "zh": "对，我们约了上午10点到中午12点的货运电梯！",
+                    "ko": "네, 화물 엘리베이터는 10시부터 정오까지 예약해 뒀어요!"
+                  }
+                },
+                {
+                  "id": "l57-r-5",
+                  "en": "Already set up the electric online this morning, thanks!",
+                  "spokenText": "Already set up the electric online this morning, thanks!",
+                  "tag": {
+                    "en": "Power ready",
+                    "ja": "電気手続き済み",
+                    "ne": "बिजुली सुचारु",
+                    "zh": "电已开通",
+                    "ko": "개통 완료"
+                  },
+                  "meaning": {
+                    "en": "Confirming your freight elevator slot & electric account",
+                    "ja": "今朝オンラインで電気の手続きは済ませました、ありがとうございます！",
+                    "ne": "आज बिहानै अनलाइनबाट बिजुलीको खाता मिलाइसकेँ, धन्यवाद!",
+                    "zh": "今天早上已经在网上开通电费账户啦，谢谢！",
+                    "ko": "오늘 아침에 온라인으로 전기 개통 이미 마쳤어요, 감사합니다!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Leasing offices often verify your power account and freight elevator reservation before handing over keys.",
+                "ja": "鍵の引き渡し前に、電気の利用開始と搬入エレベーターの予約状況をよく確認されます。",
+                "ne": "साँचो दिनुअघि अफिसले बिजुलीको खाता र फ्रेट लिफ्टको समय प्रायः सोध्ने गर्छ।",
+                "zh": "物业交钥匙前常核实电费账户和货梯预约，这样回答干脆利落。",
+                "ko": "열쇠를 내어 줄 때 관리실에서 전기 개통과 화물 엘리베이터 예약을 자주 확인해요."
+              }
+            },
+            {
+              "id": "l57-cl-3",
+              "situation": {
+                "en": "Emailing Day-1 scuff photos & flagging minor fixes",
+                "ja": "入居初日の擦れ跡写真と急がない不具合を報告する",
+                "ne": "पहिलो दिनका दागको फोटो पठाउने र साना मर्मत टिपाउने",
+                "zh": "发送入住首日擦痕照片并报备非紧急小修",
+                "ko": "입주 첫날 흠집 사진 보내고 급하지 않은 수리 알리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you send/say",
+                "ja": "あなたの連絡",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你主动报备",
+                "ko": "내가 보내는 말"
+              },
+              "replyRole": {
+                "en": "Manager replies",
+                "ja": "管理側の返事",
+                "ne": "म्यानेजरको जवाफ",
+                "zh": "物业回应",
+                "ko": "관리자 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l57-p-3",
+                  "en": "Can I email photos of a few floor scuffs and a small counter chip for our file?",
+                  "spokenText": "Can I email photos of a few floor scuffs and a small counter chip for our file?",
+                  "tag": {
+                    "en": "Protect deposit",
+                    "ja": "敷金を守る",
+                    "ne": "धरौटी सुरक्षा",
+                    "zh": "留存照片",
+                    "ko": "보증금 보호"
+                  },
+                  "meaning": {
+                    "en": "Emailing Day-1 scuff photos & flagging minor fixes",
+                    "ja": "記録用に、床の擦れ跡とカウンターの小さな欠けの写真をメールしてもいいですか？",
+                    "ne": "रेकर्डको लागि भुइँको दाग र काउन्टरको सानो चोइटोको फोटो इमेल गरिदिऊँ?",
+                    "zh": "我能把几处地板擦痕和台面小磕碰的照片发邮件存档吗？",
+                    "ko": "기록용으로 바닥 스침 자국과 조리대 작은 찍힘 사진을 이메일로 보내 드려도 될까요?"
+                  }
+                },
+                {
+                  "id": "l57-p-4",
+                  "en": "Quick heads-up on the inspection sheet: the bedroom blind doesn't go up, nothing urgent though!",
+                  "spokenText": "Quick heads up on the inspection sheet: the bedroom blind doesn't go up, nothing urgent though!",
+                  "tag": {
+                    "en": "Minor Day-1 fix",
+                    "ja": "急がない修理",
+                    "ne": "साना मर्मत",
+                    "zh": "非紧急报修",
+                    "ko": "소소한 점검"
+                  },
+                  "meaning": {
+                    "en": "Emailing Day-1 scuff photos & flagging minor fixes",
+                    "ja": "点検シートの件で一点だけ共有です。寝室のブラインドが上がらないのですが、急ぎではありません！",
+                    "ne": "जाँच फारममा एउटा सानो जानकारी: सुत्ने कोठाको ब्लाइन्ड माथि सर्दैन, तर हतार छैन है!",
+                    "zh": "检查表上顺便提一句：卧室百叶窗拉不上去，不过完全不着急！",
+                    "ko": "점검표 관련해서 가볍게 말씀드리면, 침실 블라인드가 안 올라가네요. 급한 건 전혀 아니에요!"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l57-r-6",
+                  "en": "Definitely! Email scuff photos anytime in your first two days so they're on file.",
+                  "spokenText": "Definitely! Email scuff photos anytime in your first two days so they're on file.",
+                  "meaning": {
+                    "en": "Emailing Day-1 scuff photos & flagging minor fixes",
+                    "ja": "もちろんです！入居から2日以内ならいつでも擦れ跡の写真をメールしておいてください。",
+                    "ne": "पक्कै मिल्छ! सुरुको दुई दिनभित्र दागका फोटो इमेल गरिराख्नुस्, फाइलमा रहन्छ।",
+                    "zh": "当然可以！入住头两天内随时把擦痕照片发过来存档就行。",
+                    "ko": "물론이죠! 입주 후 이틀 안에 언제든 흠집 사진을 이메일로 보내 두세요."
+                  }
+                },
+                {
+                  "id": "l57-r-7",
+                  "en": "Thanks for flagging that blind - we'll put it in the repair queue.",
+                  "spokenText": "Thanks for flagging that blind, we'll put it in the repair queue.",
+                  "meaning": {
+                    "en": "Emailing Day-1 scuff photos & flagging minor fixes",
+                    "ja": "ブラインドの件も教えてくれてありがとう、修理の順番に入れておきますね。",
+                    "ne": "ब्लाइन्डबारे बताइदिनुभएकोमा धन्यवाद - मर्मतको सूचीमा राखिदिन्छौँ।",
+                    "zh": "谢谢提醒百叶窗的问题，我们这就登记进维修队列。",
+                    "ko": "블라인드 알려 주셔서 감사해요, 수리 순서에 올려 둘게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "A dated Day-1 email proves scuffs and chips existed before you unpacked so they aren't charged as damage later.",
+                "ja": "初日の日付入りメールを残せば、退去時に通常損耗と区別でき不当な差し引きを防げます。",
+                "ne": "पहिलो दिनको मितिसहित इमेल राख्दा पछि घर छोड्दा आफ्नो धरौटी काटिँदैन।",
+                "zh": "入住当天的邮件记录能证明这些擦痕与磕碰本来就有，退租时就不会被算成损坏扣款。",
+                "ko": "입주 첫날 날짜가 남는 이메일을 보내 두면 나중에 퇴거할 때 억울한 보증금 공제를 막을 수 있어요."
+              }
+            }
+          ],
+          "note": {
+            "en": "Before unpacking boxes, take **photos and a quick walkthrough video** of every wall scuff, stain, or chipped counter and email them along with your **inspection sheet**. That five-minute email trail protects your deposit against unfair deductions when you move out!",
+            "ja": "荷解きを始める前に、壁の擦れ跡やシミ、カウンターの欠けなどをすべて **photos and a quick walkthrough video**（写真と短い室内動画）に撮り、**inspection sheet**（入居時チェックシート）と一緒にメールしておきましょう。この5分の記録が退去時の敷金を守る最強の証拠になります！",
+            "ne": "सामान खोल्नुअघि भित्ताको दाग, कोतरिएको ठाउँ वा स्ल्याबको चोइटो सबैको **photos and a quick walkthrough video** खिचेर **inspection sheet** सँगै इमेल गर्नुहोस्। त्यो पाँच मिनेटको रेकर्ड नै पछि घर छोड्दा धरौटी जोगाउने बलियो प्रमाण हो!",
+            "zh": "拆箱整理前，先把墙面擦痕、污渍或台面磕碰全部拍成 **photos and a quick walkthrough video**（照片和简短看房视频），连同 **inspection sheet**（入住检查表）一起发邮件存档。这五分钟留下的记录能有效保住退租押金！",
+            "ko": "짐을 풀기 전에 벽의 긁힌 자국, 얼룩, 찍힌 상판 등을 모두 **photos and a quick walkthrough video**(사진과 짧은 실내 영상)로 찍어 **inspection sheet**(입주 점검표)와 함께 이메일로 보내 두세요. 이 5분 기록이 퇴거할 때 보증금을 지켜 줍니다!"
+          }
+        },
+        {
+          "kind": "conversation",
+          "id": "l57-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Move-In Morning: Key Pickup & Freight Elevator Check",
+            "ja": "入居当日の朝：鍵の受け取りと搬入用エレベーターの確認",
+            "ne": "सर्ने दिनको बिहान: साँचो बुझ्ने र फ्रेट लिफ्ट सोध्दा",
+            "zh": "搬家当天上午：领钥匙并确认货梯与擦痕存档",
+            "ko": "입주 당일 아침: 열쇠 수령과 화물 엘리베이터 확인"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Saturday morning at the apartment leasing desk. Raju arrives with his friend Sam and a van full of boxes to pick up the keys for Unit 304 and ask about the inspection sheet.",
+            "ja": "土曜日の朝、アパートの管理オフィスにて。ラジュは友達のサムと段ボールを積んだバンで到着し、304号室の鍵と入居時チェックシートについて尋ねます。",
+            "ne": "शनिबार बिहान अपार्टमेन्टको लिजिङ डेस्कमा। राजु साथी साम र सामान भरिएको भ्यानसहित युनिट ३०४ को साँचो लिन आउँछन् र जाँच फारमबारे सोध्छन्।",
+            "zh": "周六上午在公寓租赁前台。拉朱和朋友山姆开着装满纸箱的货车到达，来领 304 室的钥匙并询问入住检查表。",
+            "ko": "토요일 아침 아파트 관리 사무실. 라주는 친구 샘과 이삿짐을 실은 밴을 타고 도착해 304호 열쇠를 받고 입주 점검표 기한을 묻습니다."
+          },
+          "turns": [
+            {
+              "id": "l57-c1-t1",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi! I'm here to pick up the keys for Unit 304.",
+              "spokenText": "Hi! I'm here to pick up the keys for Unit three-oh-four.",
+              "highlights": [
+                "I'm here to pick up the keys for Unit 304."
+              ],
+              "meaning": {
+                "en": "Hi! I'm here to pick up the keys for Unit 304.",
+                "ja": "こんにちは！304号室の鍵を受け取りに来ました。",
+                "ne": "नमस्ते! म युनिट ३०४ को साँचो लिन आएको हुँ।",
+                "zh": "你好！我来领304房的钥匙。",
+                "ko": "안녕하세요! 304호 열쇠 찾으러 왔어요."
+              }
+            },
+            {
+              "id": "l57-c1-t2",
+              "who": "Manager",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Welcome! Here's your key fob, mailbox key, and inspection sheet.",
+              "spokenText": "Welcome! Here's your key fob, mailbox key, and inspection sheet.",
+              "highlights": [
+                "key fob",
+                "mailbox",
+                "inspection sheet"
+              ],
+              "meaning": {
+                "en": "Welcome! Here's your key fob, mailbox key, and inspection sheet.",
+                "ja": "ようこそ！こちらがキーフォブと郵便受けの鍵、入居時チェックシートです。",
+                "ne": "स्वागत छ! यो तपाईंको की-फब, मेलबक्सको साँचो र जाँच फारम हो।",
+                "zh": "欢迎！这是你的门禁扣、信箱钥匙和入住检查表。",
+                "ko": "환영해요! 여기 키 팝이랑 우편함 열쇠, 입주 점검표예요."
+              }
+            },
+            {
+              "id": "l57-c1-t3",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "When is this inspection sheet due back? Can I email floor scuff photos?",
+              "spokenText": "When is this inspection sheet due back? Can I email floor scuff photos?",
+              "highlights": [
+                "When is this inspection sheet due back?",
+                "scuff"
+              ],
+              "meaning": {
+                "en": "When is this inspection sheet due back? Can I email floor scuff photos?",
+                "ja": "このシートはいつまでですか？床の擦れ跡の写真をメールで送ってもいいですか？",
+                "ne": "यो जाँच फारम कहिलेसम्म बुझाउनुपर्छ? भुइँको दागको फोटो इमेल गर्न मिल्छ?",
+                "zh": "这张检查表什么时候交回？我能把地板擦痕照片发邮件存档吗？",
+                "ko": "이 점검표는 언제까지 내나요? 바닥 스침 자국 사진 이메일로 보내도 될까요?"
+              }
+            },
+            {
+              "id": "l57-c1-t4",
+              "who": "Manager",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Within 48 hours - pull right by the back freight elevator!",
+              "spokenText": "Within forty-eight hours, pull right by the back freight elevator!",
+              "highlights": [
+                "freight elevator"
+              ],
+              "meaning": {
+                "en": "Within 48 hours - pull right by the back freight elevator!",
+                "ja": "48時間以内にどうぞ。お車は裏の搬入用エレベーター前に停めてくださいね！",
+                "ne": "४८ घण्टाभित्र बुझाउनुस् - अनि गाडी पछाडिको फ्रेट लिफ्टनेरै रोक्नुहोला!",
+                "zh": "48小时内交回就行 - 搬家车直接停到后门货运电梯旁吧！",
+                "ko": "48시간 안에 내시면 되고요, 차는 뒤쪽 화물 엘리베이터 바로 앞에 대세요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Setting Up Apartment Wi-Fi & Guiding the Technician",
+        "ja": "アパートのWi-Fi開通と訪問作業員の案内",
+        "ne": "अपार्टमेन्टमा Wi-Fi जोड्ने र प्राविधिकलाई बाटो देखाउने",
+        "zh": "开通新公寓Wi-Fi并指引安装师傅进屋测试",
+        "ko": "아파트 Wi-Fi 개통하고 방문 설치 기사 안내하기"
+      },
+      "shortTitle": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "lead": {
+        "en": "Ask about new-resident promo rates or self-install kits, activate service, check for outages, and test your Wi-Fi with the tech.",
+        "ja": "新規割引料金やセルフ設置キットの確認から、利用開始手続き・通信障害の確認、作業員との接続テストまで練習しましょう。",
+        "ne": "छुट दर र सेल्फ-इन्स्टल किट सोधौँ, सेवा सुचारु गरौँ अनि प्राविधिकलाई ज्याक देखाएर Wi-Fi जाँचौँ।",
+        "zh": "询问新户优惠价或自助安装盒、激活宽带服务、排查网络故障，并带安装师傅找到网口当场测速。",
+        "ko": "신규 할인 요금과 자가 설치 키트 문의, 서비스 개통, 장애 확인, 기사님과 Wi-Fi 연결 테스트까지 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "home-living",
+      "phraseSceneCaption": {
+        "en": "Pointing out the wall jack behind the couch and testing the new Wi-Fi router on your phone.",
+        "ja": "ソファ裏にある壁の端子を案内し、新しいルーターのWi-Fiにスマホが繋がるか確認する場面です。",
+        "ne": "सोफापछाडिको इन्टरनेट ज्याक देखाएर नयाँ राउटरबाट फोनमा Wi-Fi टिप्यो कि जाँच्दै।",
+        "zh": "指出沙发后面的墙面网口，并用手机测试新路由器的Wi-Fi信号。",
+        "ko": "소파 뒤 벽면 단자를 알려 드리고 새 공유기 Wi-Fi가 휴대폰에 잘 잡히는지 확인하는 장면이에요."
+      },
+      "phraseSeed": 573,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l57-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l57-cl-4",
+              "situation": {
+                "en": "Ordering Wi-Fi, checking equipment fees & activating service",
+                "ja": "新規キャンペーン料金・機器レンタル・セルフ設置を確認する",
+                "ne": "नयाँ Wi-Fi छुट दर, उपकरण शुल्क र सेल्फ-इन्स्टल किट सोध्दा",
+                "zh": "询问新户宽带优惠、路由器费用和自助安装激活",
+                "ko": "신규 할인 요금·장비 포함 여부·자가 설치 키트 문의하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "질문하기"
+              },
+              "replyRole": {
+                "en": "Provider replies",
+                "ja": "通信会社の返事",
+                "ne": "कम्पनीको जवाफ",
+                "zh": "客服回应",
+                "ko": "통신사 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l57-p-5",
+                  "en": "I just moved in - do you have any Wi-Fi promo rates?",
+                  "spokenText": "I just moved in, do you have any Wi-Fi promo rates?",
+                  "tag": {
+                    "en": "Promo rates",
+                    "ja": "新規割引",
+                    "ne": "छुट दर",
+                    "zh": "新户优惠",
+                    "ko": "프로모션 요금"
+                  },
+                  "meaning": {
+                    "en": "Ordering Wi-Fi, checking equipment fees & activating service",
+                    "ja": "引っ越してきたばかりなのですが、Wi-Fiのキャンペーン料金はありますか？",
+                    "ne": "म भर्खरै सरेको हुँ - Wi-Fi मा कुनै प्रोमो रेट छ कि?",
+                    "zh": "我刚搬进来 - 请问办Wi-Fi有新户优惠价吗？",
+                    "ko": "방금 이사 왔는데, Wi-Fi 신규 프로모션 요금이 있나요?"
+                  }
+                },
+                {
+                  "id": "l57-p-6",
+                  "en": "Are the modem and router included in the monthly price, or can I get a self-install kit?",
+                  "spokenText": "Are the modem and router included in the monthly price, or can I get a self-install kit?",
+                  "tag": {
+                    "en": "Equipment + DIY",
+                    "ja": "機器代＆セルフ",
+                    "ne": "उपकरण र किट",
+                    "zh": "设备与自装",
+                    "ko": "장비·자가설치"
+                  },
+                  "meaning": {
+                    "en": "Ordering Wi-Fi, checking equipment fees & activating service",
+                    "ja": "モデムとルーターは月額に含まれますか？セルフ設置キットも選べますか？",
+                    "ne": "मोडेम र राउटर मासिक शुल्कमै पर्छ कि सेल्फ-इन्स्टल किट पाइन्छ?",
+                    "zh": "光猫和路由器包含在月费里吗？还是可以领自助安装盒？",
+                    "ko": "모뎀과 공유기는 월 요금에 포함인가요, 아니면 자가 설치 키트로 받을 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l57-r-8",
+                  "en": "Both the modem and router are included, and you can activate service in our app!",
+                  "spokenText": "Both the modem and router are included, and you can activate service in our app!",
+                  "meaning": {
+                    "en": "Ordering Wi-Fi, checking equipment fees & activating service",
+                    "ja": "モデムもルーターも月額込みで、アプリからすぐ開通手続きができますよ！",
+                    "ne": "मोडेम र राउटर दुवै समावेश छन्, अनि हाम्रो एपबाटै सेवा सुचारु गर्न मिल्छ!",
+                    "zh": "光猫和路由器都免费包含，在我们的 App 里就能直接激活开通服务！",
+                    "ko": "모뎀과 공유기 다 포함이고, 앱에서 바로 서비스 개통하실 수 있어요!"
+                  }
+                },
+                {
+                  "id": "l57-r-9",
+                  "en": "We have a $45 promo rate, and a tech can drop by if it's not wired yet.",
+                  "spokenText": "We have a forty-five dollar promo rate, and a tech can drop by if it's not wired yet.",
+                  "meaning": {
+                    "en": "Ordering Wi-Fi, checking equipment fees & activating service",
+                    "ja": "月額45ドルの割引プランがあります。未配線なら作業員がお伺いしますよ。",
+                    "ne": "हामीसँग ४५ डलरको छुट अफर छ, तार नजोडिएको भए प्राविधिक पठाइदिन्छौँ।",
+                    "zh": "有45美元每月的优惠价，如果屋里还没通线我们可以派师傅上门。",
+                    "ko": "월 45달러 할인 요금이 있고, 배선이 안 돼 있으면 기사님이 방문해 드려요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking about promo rates, included modem/router gear, and self-install kits saves monthly fees and tech charges.",
+                "ja": "キャンペーン料金・機器代の有無・セルフ設置キットを確認すると、月額も初期工事費も節約できます。",
+                "ne": "प्रोमो रेट, राउटर शुल्क र सेल्फ-इन्स्टल किट सोध्दा मासिक बिल र जडान खर्च दुवै बच्छ।",
+                "zh": "提前问清优惠价、是否含设备和能否自助安装，月租和上门费都能省下不少。",
+                "ko": "할인 요금과 장비 포함 여부, 자가 설치 가능 여부를 먼저 물으면 월 요금과 설치비를 아낄 수 있어요."
+              }
+            },
+            {
+              "id": "l57-cl-5",
+              "situation": {
+                "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi",
+                "ja": "作業員の到着連絡に答え、壁の端子を案内して接続確認する",
+                "ne": "प्राविधिकलाई भित्र बोलाएर ज्याक देखाउँदै Wi-Fi जाँच्दा",
+                "zh": "帮安装师傅开门、指引墙面网口并当场测试Wi-Fi",
+                "ko": "설치 기사님 호출 응대, 벽면 단자 안내 및 연결 테스트"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Internet tech",
+                "ja": "作業員のひとこと",
+                "ne": "प्राविधिकको भनाइ",
+                "zh": "安装师傅",
+                "ko": "설치 기사"
+              },
+              "replyRole": {
+                "en": "Your replies",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l57-p-7",
+                  "en": "Hey, this is your internet tech - I'm about 15 minutes away.",
+                  "spokenText": "Hey, this is your internet tech, I'm about fifteen minutes away.",
+                  "meaning": {
+                    "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi",
+                    "ja": "こんにちは、ネット工事の担当です。あと15分ほどで到着します。",
+                    "ne": "नमस्ते, म इन्टरनेट प्राविधिक - म अब करिब १५ मिनेटमा आइपुग्छु।",
+                    "zh": "你好，我是宽带安装师傅 - 大概15分钟后到。",
+                    "ko": "안녕하세요, 인터넷 설치 기사인데요. 15분쯤 뒤에 도착합니다."
+                  }
+                },
+                {
+                  "id": "l57-p-8",
+                  "en": "Brought the router - where's your wall jack? Want to test the Wi-Fi now?",
+                  "spokenText": "Brought the router, where's your wall jack? Want to test the Wi-Fi now?",
+                  "meaning": {
+                    "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi",
+                    "ja": "ルーターをお持ちしました。壁の端子はどこですか？今Wi-Fiテストしますか？",
+                    "ne": "राउटर ल्याएको छु - भित्ताको ज्याक कता छ? अब Wi-Fi जाँच्ने हो?",
+                    "zh": "路由器带来了 - 墙面网口在哪儿？现在连一下Wi-Fi试试吗？",
+                    "ko": "공유기 가져왔어요. 벽면 단자가 어디 있나요? 지금 Wi-Fi 테스트해 보실래요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l57-r-10",
+                  "en": "Perfect, I'm home - just buzz 304 when you get here!",
+                  "spokenText": "Perfect, I'm home, just buzz three-oh-four when you get here!",
+                  "tag": {
+                    "en": "Intercom",
+                    "ja": "到着時",
+                    "ne": "घन्टी बजाउन",
+                    "zh": "按门铃",
+                    "ko": "도착 시 호출"
+                  },
+                  "meaning": {
+                    "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi",
+                    "ja": "助かります、家にいますので着いたら304号室を鳴らしてください！",
+                    "ne": "एकदम ठीक, म घरमै छु - आइपुगेपछि ३०४ बजाउनुहोला है!",
+                    "zh": "太好了，我在家 - 到了楼下直接按304就行！",
+                    "ko": "좋아요, 집에 있으니 도착하시면 304호 호출해 주세요!"
+                  }
+                },
+                {
+                  "id": "l57-r-11",
+                  "en": "The wall jack is right behind the couch over here.",
+                  "spokenText": "The wall jack is right behind the couch over here.",
+                  "tag": {
+                    "en": "Show jack",
+                    "ja": "端子の場所",
+                    "ne": "ज्याक देखाउँदा",
+                    "zh": "指网口",
+                    "ko": "단자 안내"
+                  },
+                  "meaning": {
+                    "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi",
+                    "ja": "壁のジャックはこちらのソファのすぐ裏にあります。",
+                    "ne": "भित्ताको ज्याक यता सोफाको ठीक पछाडि छ।",
+                    "zh": "墙上的接口就在这边沙发正后面。",
+                    "ko": "벽면 단자는 이쪽 소파 바로 뒤에 있어요."
+                  }
+                },
+                {
+                  "id": "l57-r-12",
+                  "en": "Awesome, my phone just connected - thanks so much!",
+                  "spokenText": "Awesome, my phone just connected, thanks so much!",
+                  "tag": {
+                    "en": "All live!",
+                    "ja": "接続完了",
+                    "ne": "कनेक्ट भयो",
+                    "zh": "已连上",
+                    "ko": "연결 완료"
+                  },
+                  "meaning": {
+                    "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi",
+                    "ja": "ばっちりです、スマホが今繋がりました。本当にありがとうございます！",
+                    "ne": "ल गज्जब, मेरो फोनमा भर्खर कनेक्ट भयो - धेरै धन्यवाद!",
+                    "zh": "太棒了，手机刚连上了 - 非常感谢！",
+                    "ko": "좋네요, 휴대폰에 방금 연결됐어요. 정말 감사합니다!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "'Just buzz 304' is the everyday way to tell deliveries or techs to ring your lobby intercom.",
+                "ja": "マンションのインターホンを呼び出してほしいときは 'just buzz 部屋番号' が定番です。",
+                "ne": "अपार्टमेन्टको इन्टरकम बजाउन भन्दा 'just buzz #304' एकदम प्राकृतिक सुनिन्छ।",
+                "zh": "让师傅或快递按门禁对讲呼叫你，直接说 'just buzz 房号' 最地道。",
+                "ko": "인터폰 호출을 부탁할 때 'just buzz 호수'라고 하면 아주 자연스러워요."
+              }
+            },
+            {
+              "id": "l57-cl-6",
+              "situation": {
+                "en": "Finding the network name, checking outages & borrowing a hotspot",
+                "ja": "ネットワーク名（SSID）の確認、障害チェック、テザリングを借りる",
+                "ne": "नेटवर्क नाम (SSID), सेवा अवरुद्ध र हटस्पटबारे सोध्दा",
+                "zh": "询问Wi-Fi名称、排查断网并借用热点",
+                "ko": "Wi-Fi 이름(SSID)·장애 확인하고 핫스팟 잠깐 빌리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "질문하기"
+              },
+              "replyRole": {
+                "en": "Support / roommate",
+                "ja": "サポート・同居人の返し",
+                "ne": "सपोर्ट वा साथीको जवाफ",
+                "zh": "客服或室友回应",
+                "ko": "상대방 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l57-p-9",
+                  "en": "Where do I find the SSID and password - is it on the router?",
+                  "spokenText": "Where do I find the S S I D and password, is it on the router?",
+                  "tag": {
+                    "en": "SSID / password",
+                    "ja": "SSID確認",
+                    "ne": "SSID सोध्दा",
+                    "zh": "查网络名",
+                    "ko": "SSID 확인"
+                  },
+                  "meaning": {
+                    "en": "Finding the network name, checking outages & borrowing a hotspot",
+                    "ja": "SSID（ネットワーク名）とパスワードはどこに載っていますか？ルーター本体ですか？",
+                    "ne": "SSID र पासवर्ड कहाँ भेटिन्छ - राउटरमै लेखिएको हुन्छ?",
+                    "zh": "Wi-Fi名称（SSID）和密码在哪看，在路由器上吗？",
+                    "ko": "SSID랑 비밀번호는 어디에 있나요? 공유기에 적혀 있나요?"
+                  }
+                },
+                {
+                  "id": "l57-p-10",
+                  "en": "Still no signal - is there an outage here, or could I use your hotspot for a minute?",
+                  "spokenText": "Still no signal, is there an outage here, or could I use your hotspot for a minute?",
+                  "tag": {
+                    "en": "Outage / hotspot",
+                    "ja": "障害＆テザリング",
+                    "ne": "समस्या र हटस्पट",
+                    "zh": "查断网/借热点",
+                    "ko": "장애·핫스팟"
+                  },
+                  "meaning": {
+                    "en": "Finding the network name, checking outages & borrowing a hotspot",
+                    "ja": "まだ繋がらなくて……この辺りで通信障害ですか？少しだけホットスポットを借りてもいいですか？",
+                    "ne": "अझै सिग्नल आएन - यता सेवा अवरुद्ध (आउटेज) भएको हो कि एकछिन तपाईंको हटस्पट चलाउन मिल्छ?",
+                    "zh": "还是没信号 - 这边断网了吗，还是能先借用一分钟你的热点？",
+                    "ko": "아직 안 잡히는데 이 근처 통신 장애인가요? 잠깐만 핫스팟 좀 빌려 쓸 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l57-r-13",
+                  "en": "Check the sticker under the modem for the network name, and no outage reported!",
+                  "spokenText": "Check the sticker under the modem for the network name, and no outage reported!",
+                  "meaning": {
+                    "en": "Finding the network name, checking outages & borrowing a hotspot",
+                    "ja": "ネットワーク名はモデム底面のシールを見てね。障害の報告は出ていませんよ！",
+                    "ne": "नेटवर्क नामको लागि मोडेममुनिको स्टिकर हेर्नुस् - आउटेजको कुनै खबर छैन!",
+                    "zh": "看光猫底部的贴纸就能找到Wi-Fi名称，目前没有断网报告！",
+                    "ko": "모뎀 아래쪽 스티커에서 네트워크 이름을 확인해 보세요. 장애 신고는 없어요!"
+                  }
+                },
+                {
+                  "id": "l57-r-14",
+                  "en": "Yeah, hop on my hotspot while your modem finishes activating!",
+                  "spokenText": "Yeah, hop on my hotspot while your modem finishes activating!",
+                  "meaning": {
+                    "en": "Finding the network name, checking outages & borrowing a hotspot",
+                    "ja": "うん、モデムの開通が終わるまで私のホットスポット使っていいよ！",
+                    "ne": "ल, मोडेम चालु हुँदै गर्दा मेरो हटस्पट चलाउनुस् न!",
+                    "zh": "好呀，等你的光猫激活完成之前先连我的热点吧！",
+                    "ko": "네, 모뎀 개통 끝날 때까지 제 핫스팟 연결해서 쓰세요!"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l57-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Later That Afternoon: Getting Home Wi-Fi Live in Unit 304",
+            "ja": "その日の午後：304号室でWi-Fiを開通する",
+            "ne": "त्यही दिन दिउँसो: युनिट ३०४ मा Wi-Fi चालु गर्दा",
+            "zh": "当天下午：在 304 室接好路由器并连上 Wi-Fi",
+            "ko": "그날 오후 304호에서: 공유기 연결하고 Wi-Fi 개통하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "A few hours later up in Unit 304. After Raju and Sam finish unloading boxes from the freight elevator, the internet technician arrives with the modem and router.",
+            "ja": "数時間後、304号室にて。ラジュとサムが搬入用エレベーターで荷物を運び終えたところへ、ネット工事の作業員がモデムとルーターを持ってやって来ます。",
+            "ne": "केही घण्टापछि युनिट ३०४ मा। राजु र सामले फ्रेट लिफ्टबाट सामान सारिसकेपछि इन्टरनेट प्राविधिक मोडेम र राउटर लिएर आइपुग्छन्।",
+            "zh": "几小时后在 304 室。拉朱和山姆刚用货梯把纸箱全部搬进屋，宽带安装师傅就带着光猫和路由器上门了。",
+            "ko": "몇 시간 뒤 304호 안. 라주와 샘이 화물 엘리베이터로 짐을 다 옮기자 인터넷 설치 기사님이 모뎀과 공유기를 들고 도착합니다."
+          },
+          "turns": [
+            {
+              "id": "l57-c2-t1",
+              "who": "Tech",
+              "avatar": "dan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Hey! Brought the modem and router - where's your wall jack?",
+              "spokenText": "Hey! Brought the modem and router, where's your wall jack?",
+              "highlights": [
+                "modem",
+                "router"
+              ],
+              "meaning": {
+                "en": "Hey! Brought the modem and router - where's your wall jack?",
+                "ja": "こんにちは！モデムとルーターを持ってきました。壁の端子はどこですか？",
+                "ne": "नमस्ते! मोडेम र राउटर ल्याएको छु - भित्ताको ज्याक कता छ?",
+                "zh": "嗨！光猫和路由器带来了 - 墙面网口在哪儿？",
+                "ko": "안녕하세요! 모뎀이랑 공유기 가져왔는데, 벽면 단자가 어디 있나요?"
+              }
+            },
+            {
+              "id": "l57-c2-t2",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Come on in! The wall jack is right behind the couch over here.",
+              "spokenText": "Come on in! The wall jack is right behind the couch over here.",
+              "highlights": [
+                "The wall jack is right behind the couch over here."
+              ],
+              "meaning": {
+                "en": "Come on in! The wall jack is right behind the couch over here.",
+                "ja": "どうぞ入って！壁のジャックはこちらのソファのすぐ裏にあります。",
+                "ne": "भित्र आउनुस् न! भित्ताको ज्याक यता सोफाको ठीक पछाडि छ।",
+                "zh": "请进！墙上的接口就在这边沙发正后面。",
+                "ko": "들어오세요! 벽면 단자는 이쪽 소파 바로 뒤에 있어요."
+              }
+            },
+            {
+              "id": "l57-c2-t3",
+              "who": "Tech",
+              "avatar": "dan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "All live! Grab the SSID sticker and test it on your phone.",
+              "spokenText": "All live! Grab the S S I D sticker and test it on your phone.",
+              "highlights": [
+                "SSID"
+              ],
+              "meaning": {
+                "en": "All live! Grab the SSID sticker and test it on your phone.",
+                "ja": "開通しましたよ！シールのSSIDを見て、スマホで繋いでみてください。",
+                "ne": "चालु भयो! स्टिकरको SSID हेरेर फोनमा जाँच्नुहोस् त।",
+                "zh": "通网啦！看下贴纸上的Wi-Fi名称（SSID），拿手机连连看。",
+                "ko": "개통됐어요! 스티커에 적힌 SSID 보고 휴대폰으로 연결해 보세요."
+              }
+            },
+            {
+              "id": "l57-c2-t4",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Awesome, my phone just connected - thanks so much!",
+              "spokenText": "Awesome, my phone just connected, thanks so much!",
+              "highlights": [
+                "Awesome, my phone just connected - thanks so much!"
+              ],
+              "meaning": {
+                "en": "Awesome, my phone just connected - thanks so much!",
+                "ja": "ばっちりです、スマホが今繋がりました。本当にありがとうございます！",
+                "ne": "ल गज्जब, मेरो फोनमा भर्खर कनेक्ट भयो - धेरै धन्यवाद!",
+                "zh": "太棒了，手机刚连上了 - 非常感谢！",
+                "ko": "좋네요, 휴대폰에 방금 연결됐어요. 정말 감사합니다!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l57-vc-2",
+      "en": "Turn in your inspection sheet within 48 hours.",
+      "spokenText": "Turn in your inspection sheet within 48 hours.",
+      "practiceKind": "vocab",
+      "vocabWord": "inspection sheet",
+      "vocabWordSpoken": "inspection sheet",
+      "vocabShortGloss": {
+        "ja": "点検シート",
+        "ne": "जाँच फारम",
+        "zh": "入住检查表",
+        "ko": "입주 점검표"
+      },
+      "vocabMeaningEn": "the move-in form where you list pre-existing marks or broken items",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "inspection sheet",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Move-In Words",
+        "ja": "入居＆Wi-Fi単語",
+        "ne": "सर्ने दिनका शब्द",
+        "zh": "入住与网络词汇",
+        "ko": "입주·Wi-Fi 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: inspection sheet",
+        "ja": "重要単語：inspection sheet",
+        "ne": "मुख्य शब्द: inspection sheet",
+        "zh": "核心词汇：inspection sheet",
+        "ko": "핵심 단어: inspection sheet"
+      },
+      "meaning": {
+        "en": "the move-in form where you list pre-existing marks or broken items",
+        "ja": "入居時に元からある傷や不具合を記録して提出するチェックシート",
+        "ne": "सर्ने बेला कोठामा पहिले नै भएका दाग वा टुटफुट टिपोट गर्ने फारम",
+        "zh": "入住时用来登记屋内原有划痕或损坏的状况检查表",
+        "ko": "입주 전부터 있던 흠집이나 고장을 적어 내는 상태 점검표"
+      },
+      "scene": "offer-carry-box",
+      "seed": 57,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-vc-4",
+      "en": "There were already shoe scuffs along the baseboard.",
+      "spokenText": "There were already shoe scuffs along the baseboard.",
+      "practiceKind": "vocab",
+      "vocabWord": "scuff",
+      "vocabWordSpoken": "scuff",
+      "vocabShortGloss": {
+        "ja": "擦れ跡",
+        "ne": "रगडिएको दाग",
+        "zh": "擦痕蹭印",
+        "ko": "스침 자국"
+      },
+      "vocabMeaningEn": "a dark rub mark or surface scrape on a floor or wall",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "scuffs",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Move-In Words",
+        "ja": "入居＆Wi-Fi単語",
+        "ne": "सर्ने दिनका शब्द",
+        "zh": "入住与网络词汇",
+        "ko": "입주·Wi-Fi 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: scuff",
+        "ja": "重要単語：scuff",
+        "ne": "मुख्य शब्द: scuff",
+        "zh": "核心词汇：scuff",
+        "ko": "핵심 단어: scuff"
+      },
+      "meaning": {
+        "en": "a dark rub mark or surface scrape on a floor or wall",
+        "ja": "床や壁についた靴などの黒い擦れ跡や表面のこすり傷",
+        "ne": "भुइँ वा भित्तामा जुत्ता आदि रगडिएर बसेको कालो दाग",
+        "zh": "地板或墙面上被鞋底等蹭出来的黑印或浅擦痕",
+        "ko": "바닥이나 벽에 신발 등이 스쳐 생긴 검은 자국이나 긁힌 흔적"
+      },
+      "scene": "offer-carry-box",
+      "seed": 58,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-vp-3",
+      "en": "Light marks on the paint are normal wear and tear.",
+      "spokenText": "Light marks on the paint are normal wear and tear.",
+      "practiceKind": "vocab",
+      "vocabWord": "wear and tear",
+      "vocabWordSpoken": "wear and tear",
+      "vocabShortGloss": {
+        "ja": "通常損耗",
+        "ne": "सामान्य घिसाइ",
+        "zh": "正常损耗",
+        "ko": "자연 마모"
+      },
+      "vocabMeaningEn": "light, natural aging from normal daily living rather than damage",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "wear and tear",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Move-In Words",
+        "ja": "入居＆Wi-Fi単語",
+        "ne": "सर्ने दिनका शब्द",
+        "zh": "入住与网络词汇",
+        "ko": "입주·Wi-Fi 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: wear and tear",
+        "ja": "重要単語：wear and tear",
+        "ne": "मुख्य शब्द: wear and tear",
+        "zh": "核心词汇：wear and tear",
+        "ko": "핵심 단어: wear and tear"
+      },
+      "meaning": {
+        "en": "light, natural aging from normal daily living rather than damage",
+        "ja": "故意の破損ではなく、普段の生活で自然にできる軽い傷みや劣化",
+        "ne": "सामान्य बसोबासको क्रममा स्वाभाविक रूपमा हुने हल्का पुरानोपन",
+        "zh": "日常正常居住自然产生的轻微磨损，而非人为损坏",
+        "ko": "고의 파손이 아니라 일상생활을 하며 자연스럽게 생기는 가벼운 마모"
+      },
+      "scene": "offer-carry-box",
+      "seed": 59,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-vc-1",
+      "en": "Tap your key fob by the front buzzer.",
+      "spokenText": "Tap your key fob by the front buzzer.",
+      "practiceKind": "vocab",
+      "vocabWord": "key fob",
+      "vocabWordSpoken": "key fob",
+      "vocabShortGloss": {
+        "ja": "電子キー",
+        "ne": "इलेक्ट्रोनिक की-फब",
+        "zh": "门禁感应扣",
+        "ko": "전자 키 팝"
+      },
+      "vocabMeaningEn": "the electronic tag tapped against a sensor to unlock lobby or gym doors",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "key fob",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Move-In Words",
+        "ja": "入居＆Wi-Fi単語",
+        "ne": "सर्ने दिनका शब्द",
+        "zh": "入住与网络词汇",
+        "ko": "입주·Wi-Fi 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: key fob",
+        "ja": "重要単語：key fob",
+        "ne": "मुख्य शब्द: key fob",
+        "zh": "核心词汇：key fob",
+        "ko": "핵심 단어: key fob"
+      },
+      "meaning": {
+        "en": "the electronic tag tapped against a sensor to unlock lobby or gym doors",
+        "ja": "ロビーやジムのセンサーにかざして開ける電子キー・タグ",
+        "ne": "लबी वा जिमको ढोका खोल्न सेन्सरमा छुवाइने इलेक्ट्रोनिक ट्याग",
+        "zh": "贴近门禁刷卡器就能开门的电子感应钥匙扣",
+        "ko": "로비나 헬스장 센서에 대서 문을 여는 전자 출입 태그"
+      },
+      "scene": "offer-carry-box",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-vp-5",
+      "en": "Which mailbox in the lobby is for Unit 304?",
+      "spokenText": "Which mailbox in the lobby is for Unit 304?",
+      "practiceKind": "vocab",
+      "vocabWord": "mailbox",
+      "vocabWordSpoken": "mailbox",
+      "vocabShortGloss": {
+        "ja": "郵便受け",
+        "ne": "मेलबक्स",
+        "zh": "信箱",
+        "ko": "우편함"
+      },
+      "vocabMeaningEn": "your locked box in the lobby or by the street for letters and small mail",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "mailbox",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Move-In Words",
+        "ja": "入居＆Wi-Fi単語",
+        "ne": "सर्ने दिनका शब्द",
+        "zh": "入住与网络词汇",
+        "ko": "입주·Wi-Fi 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: mailbox",
+        "ja": "重要単語：mailbox",
+        "ne": "मुख्य शब्द: mailbox",
+        "zh": "核心词汇：mailbox",
+        "ko": "핵심 단어: mailbox"
+      },
+      "meaning": {
+        "en": "your locked box in the lobby or by the street for letters and small mail",
+        "ja": "ロビーや入り口に並ぶ鍵付きの郵便受け",
+        "ne": "चिठी र साना पार्सल आउने लबी वा गेटनजिकको ताल्चा लागेको बाकस",
+        "zh": "公寓大堂或路边带锁的个人信箱",
+        "ko": "우편물이 들어오는 로비나 입구 쪽 잠금식 우편함"
+      },
+      "scene": "offer-carry-box",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-vc-5",
+      "en": "Restart the router if the Wi-Fi slows down.",
+      "spokenText": "Restart the router if the Wi-Fi slows down.",
+      "practiceKind": "vocab",
+      "vocabWord": "router",
+      "vocabWordSpoken": "router",
+      "vocabShortGloss": {
+        "ja": "ルーター",
+        "ne": "राउटर",
+        "zh": "无线路由器",
+        "ko": "와이파이 공유기"
+      },
+      "vocabMeaningEn": "the box that broadcasts a wireless Wi-Fi signal inside your home",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "router",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Move-In Words",
+        "ja": "入居＆Wi-Fi単語",
+        "ne": "सर्ने दिनका शब्द",
+        "zh": "入住与网络词汇",
+        "ko": "입주·Wi-Fi 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: router",
+        "ja": "重要単語：router",
+        "ne": "मुख्य शब्द: router",
+        "zh": "核心词汇：router",
+        "ko": "핵심 단어: router"
+      },
+      "meaning": {
+        "en": "the box that broadcasts a wireless Wi-Fi signal inside your home",
+        "ja": "室内にWi-Fiの電波を飛ばす機器（無線LANルーター）",
+        "ne": "कोठाभित्र Wi-Fi सिग्नल फैलाउने डिभाइस",
+        "zh": "在家里发射无线Wi-Fi信号的设备",
+        "ko": "집 안에 무선 Wi-Fi 신호를 보내 주는 공유기"
+      },
+      "scene": "offer-carry-box",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-vp-7",
+      "en": "Plug the modem into the wall jack first.",
+      "spokenText": "Plug the modem into the wall jack first.",
+      "practiceKind": "vocab",
+      "vocabWord": "modem",
+      "vocabWordSpoken": "modem",
+      "vocabShortGloss": {
+        "ja": "モデム",
+        "ne": "मोडेम",
+        "zh": "调制解调器/光猫",
+        "ko": "모뎀"
+      },
+      "vocabMeaningEn": "the device that connects your apartment wall line to the internet provider",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "modem",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Move-In Words",
+        "ja": "入居＆Wi-Fi単語",
+        "ne": "सर्ने दिनका शब्द",
+        "zh": "入住与网络词汇",
+        "ko": "입주·Wi-Fi 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: modem",
+        "ja": "重要単語：modem",
+        "ne": "मुख्य शब्द: modem",
+        "zh": "核心词汇：modem",
+        "ko": "핵심 단어: modem"
+      },
+      "meaning": {
+        "en": "the device that connects your apartment wall line to the internet provider",
+        "ja": "壁の回線端子とプロバイダのインターネットを繋ぐ機器（モデム）",
+        "ne": "भित्ताको तारबाट आएको इन्टरनेट लाइन जोड्ने मुख्य बक्स",
+        "zh": "连接墙面网线接口与宽带运营商信号的设备（光猫/调制解调器）",
+        "ko": "벽면 단자 회선을 인터넷 서비스와 연결해 주는 장치"
+      },
+      "scene": "offer-carry-box",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-vp-8",
+      "en": "What's the Wi-Fi network name and password?",
+      "spokenText": "What's the Wi-Fi network name and password?",
+      "practiceKind": "vocab",
+      "vocabWord": "network name",
+      "vocabWordSpoken": "network name",
+      "vocabShortGloss": {
+        "ja": "ネットワーク名",
+        "ne": "नेटवर्क नाम",
+        "zh": "Wi-Fi名称",
+        "ko": "네트워크 이름"
+      },
+      "vocabMeaningEn": "the Wi-Fi name shown on your phone when picking a wireless network",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "network name",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Move-In Words",
+        "ja": "入居＆Wi-Fi単語",
+        "ne": "सर्ने दिनका शब्द",
+        "zh": "入住与网络词汇",
+        "ko": "입주·Wi-Fi 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: network name",
+        "ja": "重要単語：network name",
+        "ne": "मुख्य शब्द: network name",
+        "zh": "核心词汇：network name",
+        "ko": "핵심 단어: network name"
+      },
+      "meaning": {
+        "en": "the Wi-Fi name shown on your phone when picking a wireless network",
+        "ja": "スマホのWi-Fi一覧に表示されるネットワーク名",
+        "ne": "फोनमा कनेक्ट गर्दा देखिने Wi-Fi को नाम",
+        "zh": "手机搜索无线网时显示的Wi-Fi名称",
+        "ko": "휴대폰 Wi-Fi 목록에 뜨는 무선 네트워크 이름"
+      },
+      "scene": "offer-carry-box",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-vp-9",
+      "en": "Is there an internet outage in this building?",
+      "spokenText": "Is there an internet outage in this building?",
+      "practiceKind": "vocab",
+      "vocabWord": "outage",
+      "vocabWordSpoken": "outage",
+      "vocabShortGloss": {
+        "ja": "通信障害/停電",
+        "ne": "सेवा अवरुद्ध",
+        "zh": "断网/断电故障",
+        "ko": "서비스 장애·정전"
+      },
+      "vocabMeaningEn": "a temporary drop in internet, power, or water service across an area",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "outage",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Move-In Words",
+        "ja": "入居＆Wi-Fi単語",
+        "ne": "सर्ने दिनका शब्द",
+        "zh": "入住与网络词汇",
+        "ko": "입주·Wi-Fi 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: outage",
+        "ja": "重要単語：outage",
+        "ne": "मुख्य शब्द: outage",
+        "zh": "核心词汇：outage",
+        "ko": "핵심 단어: outage"
+      },
+      "meaning": {
+        "en": "a temporary drop in internet, power, or water service across an area",
+        "ja": "地域や建物全体でネット・電気などが一時的に止まっている状態",
+        "ne": "कुनै क्षेत्रमा इन्टरनेट वा बिजुली अस्थायी रूपमा बन्द भएको अवस्था",
+        "zh": "某个片区临时出现断网、停电等服务中断",
+        "ko": "지역이나 건물 전체에 인터넷이나 전기가 일시적으로 끊긴 상태"
+      },
+      "scene": "offer-carry-box",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-vp-10",
+      "en": "Call the electric company to activate service before Friday.",
+      "spokenText": "Call the electric company to activate service before Friday.",
+      "practiceKind": "vocab",
+      "vocabWord": "activate service",
+      "vocabWordSpoken": "activate service",
+      "vocabShortGloss": {
+        "ja": "利用開始手続き",
+        "ne": "सेवा सुचारु गर्नु",
+        "zh": "开通激活服务",
+        "ko": "서비스 개통하기"
+      },
+      "vocabMeaningEn": "to turn on or start your internet, power, or water account for move-in",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "activate service",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Move-In Words",
+        "ja": "入居＆Wi-Fi単語",
+        "ne": "सर्ने दिनका शब्द",
+        "zh": "入住与网络词汇",
+        "ko": "입주·Wi-Fi 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: activate service",
+        "ja": "重要単語：activate service",
+        "ne": "मुख्य शब्द: activate service",
+        "zh": "核心词汇：activate service",
+        "ko": "핵심 단어: activate service"
+      },
+      "meaning": {
+        "en": "to turn on or start your internet, power, or water account for move-in",
+        "ja": "入居に合わせてネットや電気などの契約を有効化して使える状態にすること",
+        "ne": "सरेको दिनदेखि इन्टरनेट वा बिजुली सेवा चालु गराउनु",
+        "zh": "在入住时开启或激活宽带、电力等生活服务账户",
+        "ko": "입주일에 맞춰 인터넷이나 전기 계정을 사용 가능하게 개통하는 것"
+      },
+      "scene": "offer-carry-box",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-p-1",
+      "en": "Welcome home! Here are your keys, key fob, and inspection sheet.",
+      "spokenText": "Welcome home! Here are your keys, key fob, and inspection sheet.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Awesome, thank you! When is this inspection sheet due back?",
+        "spokenText": "Awesome, thank you! When is this inspection sheet due back?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Keys & Move-In Sheet",
+        "ja": "鍵受取と初期傷の記録",
+        "ne": "साँचो र जाँच फारम",
+        "zh": "领钥匙与入住检查",
+        "ko": "열쇠 수령·입주 점검"
+      },
+      "contextCue": {
+        "en": "Picking up keys, mailbox info & checking the inspection deadline - Most buildings give 48 to 72 hours to turn in your inspection sheet, so check the deadline and loading spot right at key pickup.",
+        "ja": "鍵・郵便受けとチェックシートの提出期限を確認する（点検シートの期限は2〜3日以内のことが多いので、鍵を受け取る場で搬入位置と一緒に確認しておくと確実です。）",
+        "ne": "साँचो, मेलबक्स र जाँच फारम बुझाउने म्याद बुझ्दा (जाँच फारम बुझाउने समय प्रायः ४८ देखि ७२ घण्टामात्र हुन्छ, साँचो लिँदै म्याद र सामान झार्ने ठाउँ सोधिहाल्नुस्।)",
+        "zh": "领钥匙时确认信箱、卸货点与检查表截止时间（入住检查表通常要求两三天内交回，领钥匙时顺口确认截止日期和卸货区最省心。）",
+        "ko": "열쇠·우편함·점검표 제출 기한과 하차 위치 확인하기 (입주 점검표는 보통 48~72시간 내 제출해야 하니 열쇠 받을 때 마감일과 하차 구역을 함께 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Picking up keys, mailbox info & checking the inspection deadline",
+        "ja": "ようこそ！こちらが鍵とキーフォブ、それに入居時チェックシートです。",
+        "ne": "नयाँ घरमा स्वागत छ! यहाँ तपाईंको साँचो, की-फब र जाँच फारम छ।",
+        "zh": "欢迎入住！这是你的钥匙、门禁感应扣和入住检查表。",
+        "ko": "입주를 환영합니다! 여기 열쇠와 키 팝, 입주 점검표예요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 67,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l57-r-1",
+      "en": "Awesome, thank you! When is this inspection sheet due back?",
+      "spokenText": "Awesome, thank you! When is this inspection sheet due back?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Keys & Move-In Sheet",
+        "ja": "鍵受取と初期傷の記録",
+        "ne": "साँचो र जाँच फारम",
+        "zh": "领钥匙与入住检查",
+        "ko": "열쇠 수령·입주 점검"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome home! Here are your keys, key fob, and inspection sheet.\" (Most buildings give 48 to 72 hours to turn in your inspection sheet, so check the deadline and loading spot right at key pickup.)",
+        "ja": "「Welcome home! Here are your keys, key fob, and inspection sheet.」と言われたときの返事（点検シートの期限は2〜3日以内のことが多いので、鍵を受け取る場で搬入位置と一緒に確認しておくと確実です。）",
+        "ne": "\"Welcome home! Here are your keys, key fob, and inspection sheet.\" भन्दा फर्काउने जवाफ (जाँच फारम बुझाउने समय प्रायः ४८ देखि ७२ घण्टामात्र हुन्छ, साँचो लिँदै म्याद र सामान झार्ने ठाउँ सोधिहाल्नुस्।)",
+        "zh": "当对方说“Welcome home! Here are your keys, key fob, and inspection sheet.”时的回应（入住检查表通常要求两三天内交回，领钥匙时顺口确认截止日期和卸货区最省心。）",
+        "ko": "\"Welcome home! Here are your keys, key fob, and inspection sheet.\"라고 말을 걸어왔을 때의 대답 (입주 점검표는 보통 48~72시간 내 제출해야 하니 열쇠 받을 때 마감일과 하차 구역을 함께 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Picking up keys, mailbox info & checking the inspection deadline",
+        "ja": "ありがとうございます！このチェックシートはいつまでに提出すればいいですか？",
+        "ne": "धन्यवाद! यो जाँच फारम कहिलेसम्म फिर्ता बुझाउनुपर्छ?",
+        "zh": "太好了，谢谢！这张检查表什么时候之前要交回来？",
+        "ko": "감사합니다! 이 입주 점검표는 언제까지 제출하면 되나요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 68,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l57-r-2",
+      "en": "Thanks! Which mailbox is ours, and where can a moving van unload?",
+      "spokenText": "Thanks! Which mailbox is ours, and where can a moving van unload?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Keys & Move-In Sheet",
+        "ja": "鍵受取と初期傷の記録",
+        "ne": "साँचो र जाँच फारम",
+        "zh": "领钥匙与入住检查",
+        "ko": "열쇠 수령·입주 점검"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome home! Here are your keys, key fob, and inspection sheet.\" (Most buildings give 48 to 72 hours to turn in your inspection sheet, so check the deadline and loading spot right at key pickup.)",
+        "ja": "「Welcome home! Here are your keys, key fob, and inspection sheet.」と言われたときの返事（点検シートの期限は2〜3日以内のことが多いので、鍵を受け取る場で搬入位置と一緒に確認しておくと確実です。）",
+        "ne": "\"Welcome home! Here are your keys, key fob, and inspection sheet.\" भन्दा फर्काउने जवाफ (जाँच फारम बुझाउने समय प्रायः ४८ देखि ७२ घण्टामात्र हुन्छ, साँचो लिँदै म्याद र सामान झार्ने ठाउँ सोधिहाल्नुस्।)",
+        "zh": "当对方说“Welcome home! Here are your keys, key fob, and inspection sheet.”时的回应（入住检查表通常要求两三天内交回，领钥匙时顺口确认截止日期和卸货区最省心。）",
+        "ko": "\"Welcome home! Here are your keys, key fob, and inspection sheet.\"라고 말을 걸어왔을 때의 대답 (입주 점검표는 보통 48~72시간 내 제출해야 하니 열쇠 받을 때 마감일과 하차 구역을 함께 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Picking up keys, mailbox info & checking the inspection deadline",
+        "ja": "ありがとう！郵便受けはどれですか？あと引っ越しバンはどこで荷下ろしできますか？",
+        "ne": "धन्यवाद! हाम्रो मेलबक्स कुन हो, अनि भ्यानले कहाँ सामान झार्न मिल्छ?",
+        "zh": "谢谢！我们的信箱是哪一个，搬家货车停哪儿卸货方便？",
+        "ko": "감사해요! 저희 우편함은 몇 번이고, 이사 차량은 어디서 짐을 내리면 될까요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 69,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l57-r-3",
+      "en": "Hi! I'm here to pick up the keys for Unit 304.",
+      "spokenText": "Hi! I'm here to pick up the keys for Unit three-oh-four.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Keys & Move-In Sheet",
+        "ja": "鍵受取と初期傷の記録",
+        "ne": "साँचो र जाँच फारम",
+        "zh": "领钥匙与入住检查",
+        "ko": "열쇠 수령·입주 점검"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome home! Here are your keys, key fob, and inspection sheet.\" (Most buildings give 48 to 72 hours to turn in your inspection sheet, so check the deadline and loading spot right at key pickup.)",
+        "ja": "「Welcome home! Here are your keys, key fob, and inspection sheet.」と言われたときの返事（点検シートの期限は2〜3日以内のことが多いので、鍵を受け取る場で搬入位置と一緒に確認しておくと確実です。）",
+        "ne": "\"Welcome home! Here are your keys, key fob, and inspection sheet.\" भन्दा फर्काउने जवाफ (जाँच फारम बुझाउने समय प्रायः ४८ देखि ७२ घण्टामात्र हुन्छ, साँचो लिँदै म्याद र सामान झार्ने ठाउँ सोधिहाल्नुस्।)",
+        "zh": "当对方说“Welcome home! Here are your keys, key fob, and inspection sheet.”时的回应（入住检查表通常要求两三天内交回，领钥匙时顺口确认截止日期和卸货区最省心。）",
+        "ko": "\"Welcome home! Here are your keys, key fob, and inspection sheet.\"라고 말을 걸어왔을 때의 대답 (입주 점검표는 보통 48~72시간 내 제출해야 하니 열쇠 받을 때 마감일과 하차 구역을 함께 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Picking up keys, mailbox info & checking the inspection deadline",
+        "ja": "こんにちは！304号室の鍵を受け取りに来ました。",
+        "ne": "नमस्ते! म युनिट ३०४ को साँचो लिन आएको हुँ।",
+        "zh": "你好！我来领304房的钥匙。",
+        "ko": "안녕하세요! 304호 열쇠 찾으러 왔어요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 70,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l57-p-2",
+      "en": "Did you book the freight elevator, and did you activate electric service in your name?",
+      "spokenText": "Did you book the freight elevator, and did you activate electric service in your name?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, we booked the freight elevator from 10:00 to noon!",
+        "spokenText": "Yeah, we booked the freight elevator from ten to noon!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Keys & Move-In Sheet",
+        "ja": "鍵受取と初期傷の記録",
+        "ne": "साँचो र जाँच फारम",
+        "zh": "领钥匙与入住检查",
+        "ko": "열쇠 수령·입주 점검"
+      },
+      "contextCue": {
+        "en": "Confirming your freight elevator slot & electric account - Leasing offices often verify your power account and freight elevator reservation before handing over keys.",
+        "ja": "搬入用エレベーターの予約時間と電気の開通を答える（鍵の引き渡し前に、電気の利用開始と搬入エレベーターの予約状況をよく確認されます。）",
+        "ne": "फ्रेट लिफ्टको समय र बिजुलीको खाता सुचारु भएको बताउँदा (साँचो दिनुअघि अफिसले बिजुलीको खाता र फ्रेट लिफ्टको समय प्रायः सोध्ने गर्छ।)",
+        "zh": "核对货运电梯预约时段与电力开户情况（物业交钥匙前常核实电费账户和货梯预约，这样回答干脆利落。）",
+        "ko": "화물 엘리베이터 예약 시간과 전기 개통 여부 답하기 (열쇠를 내어 줄 때 관리실에서 전기 개통과 화물 엘리베이터 예약을 자주 확인해요.)"
+      },
+      "meaning": {
+        "en": "Confirming your freight elevator slot & electric account",
+        "ja": "搬入用エレベーターの予約と、電気の名義切り替えはお済みですか？",
+        "ne": "के तपाईंले फ्रेट लिफ्ट बुक गरेर बिजुली सेवा आफ्नो नाममा सुचारु गर्नुभयो?",
+        "zh": "您约好货运电梯、把电费服务过户到自己名下了吗？",
+        "ko": "화물 엘리베이터 예약이랑 본인 명의 전기 개통은 하셨나요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-r-4",
+      "en": "Yeah, we booked the freight elevator from 10:00 to noon!",
+      "spokenText": "Yeah, we booked the freight elevator from ten to noon!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Keys & Move-In Sheet",
+        "ja": "鍵受取と初期傷の記録",
+        "ne": "साँचो र जाँच फारम",
+        "zh": "领钥匙与入住检查",
+        "ko": "열쇠 수령·입주 점검"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you book the freight elevator, and did you activate electric service in your name?\" (Leasing offices often verify your power account and freight elevator reservation before handing over keys.)",
+        "ja": "「Did you book the freight elevator, and did you activate electric service in your name?」と言われたときの返事（鍵の引き渡し前に、電気の利用開始と搬入エレベーターの予約状況をよく確認されます。）",
+        "ne": "\"Did you book the freight elevator, and did you activate electric service in your name?\" भन्दा फर्काउने जवाफ (साँचो दिनुअघि अफिसले बिजुलीको खाता र फ्रेट लिफ्टको समय प्रायः सोध्ने गर्छ।)",
+        "zh": "当对方说“Did you book the freight elevator, and did you activate electric service in your name?”时的回应（物业交钥匙前常核实电费账户和货梯预约，这样回答干脆利落。）",
+        "ko": "\"Did you book the freight elevator, and did you activate electric service in your name?\"라고 말을 걸어왔을 때의 대답 (열쇠를 내어 줄 때 관리실에서 전기 개통과 화물 엘리베이터 예약을 자주 확인해요.)"
+      },
+      "meaning": {
+        "en": "Confirming your freight elevator slot & electric account",
+        "ja": "はい、搬入用エレベーターは10時から正午まで予約してあります！",
+        "ne": "हजुर, हामीले फ्रेट लिफ्ट १० देखि १२ बजेसम्म बुक गरेका छौँ!",
+        "zh": "对，我们约了上午10点到中午12点的货运电梯！",
+        "ko": "네, 화물 엘리베이터는 10시부터 정오까지 예약해 뒀어요!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-r-5",
+      "en": "Already set up the electric online this morning, thanks!",
+      "spokenText": "Already set up the electric online this morning, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Keys & Move-In Sheet",
+        "ja": "鍵受取と初期傷の記録",
+        "ne": "साँचो र जाँच फारम",
+        "zh": "领钥匙与入住检查",
+        "ko": "열쇠 수령·입주 점검"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you book the freight elevator, and did you activate electric service in your name?\" (Leasing offices often verify your power account and freight elevator reservation before handing over keys.)",
+        "ja": "「Did you book the freight elevator, and did you activate electric service in your name?」と言われたときの返事（鍵の引き渡し前に、電気の利用開始と搬入エレベーターの予約状況をよく確認されます。）",
+        "ne": "\"Did you book the freight elevator, and did you activate electric service in your name?\" भन्दा फर्काउने जवाफ (साँचो दिनुअघि अफिसले बिजुलीको खाता र फ्रेट लिफ्टको समय प्रायः सोध्ने गर्छ।)",
+        "zh": "当对方说“Did you book the freight elevator, and did you activate electric service in your name?”时的回应（物业交钥匙前常核实电费账户和货梯预约，这样回答干脆利落。）",
+        "ko": "\"Did you book the freight elevator, and did you activate electric service in your name?\"라고 말을 걸어왔을 때의 대답 (열쇠를 내어 줄 때 관리실에서 전기 개통과 화물 엘리베이터 예약을 자주 확인해요.)"
+      },
+      "meaning": {
+        "en": "Confirming your freight elevator slot & electric account",
+        "ja": "今朝オンラインで電気の手続きは済ませました、ありがとうございます！",
+        "ne": "आज बिहानै अनलाइनबाट बिजुलीको खाता मिलाइसकेँ, धन्यवाद!",
+        "zh": "今天早上已经在网上开通电费账户啦，谢谢！",
+        "ko": "오늘 아침에 온라인으로 전기 개통 이미 마쳤어요, 감사합니다!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-p-3",
+      "en": "Can I email photos of a few floor scuffs and a small counter chip for our file?",
+      "spokenText": "Can I email photos of a few floor scuffs and a small counter chip for our file?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Definitely! Email scuff photos anytime in your first two days so they're on file.",
+        "spokenText": "Definitely! Email scuff photos anytime in your first two days so they're on file."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Keys & Move-In Sheet",
+        "ja": "鍵受取と初期傷の記録",
+        "ne": "साँचो र जाँच फारम",
+        "zh": "领钥匙与入住检查",
+        "ko": "열쇠 수령·입주 점검"
+      },
+      "contextCue": {
+        "en": "Emailing Day-1 scuff photos & flagging minor fixes - A dated Day-1 email proves scuffs and chips existed before you unpacked so they aren't charged as damage later.",
+        "ja": "入居初日の擦れ跡写真と急がない不具合を報告する（初日の日付入りメールを残せば、退去時に通常損耗と区別でき不当な差し引きを防げます。）",
+        "ne": "पहिलो दिनका दागको फोटो पठाउने र साना मर्मत टिपाउने (पहिलो दिनको मितिसहित इमेल राख्दा पछि घर छोड्दा आफ्नो धरौटी काटिँदैन।)",
+        "zh": "发送入住首日擦痕照片并报备非紧急小修（入住当天的邮件记录能证明这些擦痕与磕碰本来就有，退租时就不会被算成损坏扣款。）",
+        "ko": "입주 첫날 흠집 사진 보내고 급하지 않은 수리 알리기 (입주 첫날 날짜가 남는 이메일을 보내 두면 나중에 퇴거할 때 억울한 보증금 공제를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Emailing Day-1 scuff photos & flagging minor fixes",
+        "ja": "記録用に、床の擦れ跡とカウンターの小さな欠けの写真をメールしてもいいですか？",
+        "ne": "रेकर्डको लागि भुइँको दाग र काउन्टरको सानो चोइटोको फोटो इमेल गरिदिऊँ?",
+        "zh": "我能把几处地板擦痕和台面小磕碰的照片发邮件存档吗？",
+        "ko": "기록용으로 바닥 스침 자국과 조리대 작은 찍힘 사진을 이메일로 보내 드려도 될까요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-p-4",
+      "en": "Quick heads-up on the inspection sheet: the bedroom blind doesn't go up, nothing urgent though!",
+      "spokenText": "Quick heads up on the inspection sheet: the bedroom blind doesn't go up, nothing urgent though!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Definitely! Email scuff photos anytime in your first two days so they're on file.",
+        "spokenText": "Definitely! Email scuff photos anytime in your first two days so they're on file."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Keys & Move-In Sheet",
+        "ja": "鍵受取と初期傷の記録",
+        "ne": "साँचो र जाँच फारम",
+        "zh": "领钥匙与入住检查",
+        "ko": "열쇠 수령·입주 점검"
+      },
+      "contextCue": {
+        "en": "Emailing Day-1 scuff photos & flagging minor fixes - A dated Day-1 email proves scuffs and chips existed before you unpacked so they aren't charged as damage later.",
+        "ja": "入居初日の擦れ跡写真と急がない不具合を報告する（初日の日付入りメールを残せば、退去時に通常損耗と区別でき不当な差し引きを防げます。）",
+        "ne": "पहिलो दिनका दागको फोटो पठाउने र साना मर्मत टिपाउने (पहिलो दिनको मितिसहित इमेल राख्दा पछि घर छोड्दा आफ्नो धरौटी काटिँदैन।)",
+        "zh": "发送入住首日擦痕照片并报备非紧急小修（入住当天的邮件记录能证明这些擦痕与磕碰本来就有，退租时就不会被算成损坏扣款。）",
+        "ko": "입주 첫날 흠집 사진 보내고 급하지 않은 수리 알리기 (입주 첫날 날짜가 남는 이메일을 보내 두면 나중에 퇴거할 때 억울한 보증금 공제를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Emailing Day-1 scuff photos & flagging minor fixes",
+        "ja": "点検シートの件で一点だけ共有です。寝室のブラインドが上がらないのですが、急ぎではありません！",
+        "ne": "जाँच फारममा एउटा सानो जानकारी: सुत्ने कोठाको ब्लाइन्ड माथि सर्दैन, तर हतार छैन है!",
+        "zh": "检查表上顺便提一句：卧室百叶窗拉不上去，不过完全不着急！",
+        "ko": "점검표 관련해서 가볍게 말씀드리면, 침실 블라인드가 안 올라가네요. 급한 건 전혀 아니에요!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-r-6",
+      "en": "Definitely! Email scuff photos anytime in your first two days so they're on file.",
+      "spokenText": "Definitely! Email scuff photos anytime in your first two days so they're on file.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Keys & Move-In Sheet",
+        "ja": "鍵受取と初期傷の記録",
+        "ne": "साँचो र जाँच फारम",
+        "zh": "领钥匙与入住检查",
+        "ko": "열쇠 수령·입주 점검"
+      },
+      "contextCue": {
+        "en": "When someone says \"Can I email photos of a few floor scuffs and a small counter chip for our file?\" (A dated Day-1 email proves scuffs and chips existed before you unpacked so they aren't charged as damage later.)",
+        "ja": "「Can I email photos of a few floor scuffs and a small counter chip for our file?」と言われたときの返事（初日の日付入りメールを残せば、退去時に通常損耗と区別でき不当な差し引きを防げます。）",
+        "ne": "\"Can I email photos of a few floor scuffs and a small counter chip for our file?\" भन्दा फर्काउने जवाफ (पहिलो दिनको मितिसहित इमेल राख्दा पछि घर छोड्दा आफ्नो धरौटी काटिँदैन।)",
+        "zh": "当对方说“Can I email photos of a few floor scuffs and a small counter chip for our file?”时的回应（入住当天的邮件记录能证明这些擦痕与磕碰本来就有，退租时就不会被算成损坏扣款。）",
+        "ko": "\"Can I email photos of a few floor scuffs and a small counter chip for our file?\"라고 말을 걸어왔을 때의 대답 (입주 첫날 날짜가 남는 이메일을 보내 두면 나중에 퇴거할 때 억울한 보증금 공제를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Emailing Day-1 scuff photos & flagging minor fixes",
+        "ja": "もちろんです！入居から2日以内ならいつでも擦れ跡の写真をメールしておいてください。",
+        "ne": "पक्कै मिल्छ! सुरुको दुई दिनभित्र दागका फोटो इमेल गरिराख्नुस्, फाइलमा रहन्छ।",
+        "zh": "当然可以！入住头两天内随时把擦痕照片发过来存档就行。",
+        "ko": "물론이죠! 입주 후 이틀 안에 언제든 흠집 사진을 이메일로 보내 두세요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-r-7",
+      "en": "Thanks for flagging that blind - we'll put it in the repair queue.",
+      "spokenText": "Thanks for flagging that blind, we'll put it in the repair queue.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Keys & Move-In Sheet",
+        "ja": "鍵受取と初期傷の記録",
+        "ne": "साँचो र जाँच फारम",
+        "zh": "领钥匙与入住检查",
+        "ko": "열쇠 수령·입주 점검"
+      },
+      "contextCue": {
+        "en": "When someone says \"Can I email photos of a few floor scuffs and a small counter chip for our file?\" (A dated Day-1 email proves scuffs and chips existed before you unpacked so they aren't charged as damage later.)",
+        "ja": "「Can I email photos of a few floor scuffs and a small counter chip for our file?」と言われたときの返事（初日の日付入りメールを残せば、退去時に通常損耗と区別でき不当な差し引きを防げます。）",
+        "ne": "\"Can I email photos of a few floor scuffs and a small counter chip for our file?\" भन्दा फर्काउने जवाफ (पहिलो दिनको मितिसहित इमेल राख्दा पछि घर छोड्दा आफ्नो धरौटी काटिँदैन।)",
+        "zh": "当对方说“Can I email photos of a few floor scuffs and a small counter chip for our file?”时的回应（入住当天的邮件记录能证明这些擦痕与磕碰本来就有，退租时就不会被算成损坏扣款。）",
+        "ko": "\"Can I email photos of a few floor scuffs and a small counter chip for our file?\"라고 말을 걸어왔을 때의 대답 (입주 첫날 날짜가 남는 이메일을 보내 두면 나중에 퇴거할 때 억울한 보증금 공제를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Emailing Day-1 scuff photos & flagging minor fixes",
+        "ja": "ブラインドの件も教えてくれてありがとう、修理の順番に入れておきますね。",
+        "ne": "ब्लाइन्डबारे बताइदिनुभएकोमा धन्यवाद - मर्मतको सूचीमा राखिदिन्छौँ।",
+        "zh": "谢谢提醒百叶窗的问题，我们这就登记进维修队列。",
+        "ko": "블라인드 알려 주셔서 감사해요, 수리 순서에 올려 둘게요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-p-5",
+      "en": "I just moved in - do you have any Wi-Fi promo rates?",
+      "spokenText": "I just moved in, do you have any Wi-Fi promo rates?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Both the modem and router are included, and you can activate service in our app!",
+        "spokenText": "Both the modem and router are included, and you can activate service in our app!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "Ordering Wi-Fi, checking equipment fees & activating service - Asking about promo rates, included modem/router gear, and self-install kits saves monthly fees and tech charges.",
+        "ja": "新規キャンペーン料金・機器レンタル・セルフ設置を確認する（キャンペーン料金・機器代の有無・セルフ設置キットを確認すると、月額も初期工事費も節約できます。）",
+        "ne": "नयाँ Wi-Fi छुट दर, उपकरण शुल्क र सेल्फ-इन्स्टल किट सोध्दा (प्रोमो रेट, राउटर शुल्क र सेल्फ-इन्स्टल किट सोध्दा मासिक बिल र जडान खर्च दुवै बच्छ।)",
+        "zh": "询问新户宽带优惠、路由器费用和自助安装激活（提前问清优惠价、是否含设备和能否自助安装，月租和上门费都能省下不少。）",
+        "ko": "신규 할인 요금·장비 포함 여부·자가 설치 키트 문의하기 (할인 요금과 장비 포함 여부, 자가 설치 가능 여부를 먼저 물으면 월 요금과 설치비를 아낄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Ordering Wi-Fi, checking equipment fees & activating service",
+        "ja": "引っ越してきたばかりなのですが、Wi-Fiのキャンペーン料金はありますか？",
+        "ne": "म भर्खरै सरेको हुँ - Wi-Fi मा कुनै प्रोमो रेट छ कि?",
+        "zh": "我刚搬进来 - 请问办Wi-Fi有新户优惠价吗？",
+        "ko": "방금 이사 왔는데, Wi-Fi 신규 프로모션 요금이 있나요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 78,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l57-p-6-chunk1",
+      "en": "Are the modem and router included in the monthly price.",
+      "spokenText": "Are the modem and router included in the monthly price.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Both the modem and router are included, and you can activate service in our app!",
+        "spokenText": "Both the modem and router are included, and you can activate service in our app!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "Ordering Wi-Fi, checking equipment fees & activating service - Asking about promo rates, included modem/router gear, and self-install kits saves monthly fees and tech charges.",
+        "ja": "新規キャンペーン料金・機器レンタル・セルフ設置を確認する（キャンペーン料金・機器代の有無・セルフ設置キットを確認すると、月額も初期工事費も節約できます。）",
+        "ne": "नयाँ Wi-Fi छुट दर, उपकरण शुल्क र सेल्फ-इन्स्टल किट सोध्दा (प्रोमो रेट, राउटर शुल्क र सेल्फ-इन्स्टल किट सोध्दा मासिक बिल र जडान खर्च दुवै बच्छ।)",
+        "zh": "询问新户宽带优惠、路由器费用和自助安装激活（提前问清优惠价、是否含设备和能否自助安装，月租和上门费都能省下不少。）",
+        "ko": "신규 할인 요금·장비 포함 여부·자가 설치 키트 문의하기 (할인 요금과 장비 포함 여부, 자가 설치 가능 여부를 먼저 물으면 월 요금과 설치비를 아낄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Ordering Wi-Fi, checking equipment fees & activating service",
+        "ja": "モデムとルーターは月額に含まれますか？セルフ設置キットも選べますか？",
+        "ne": "मोडेम र राउटर मासिक शुल्कमै पर्छ कि सेल्फ-इन्स्टल किट पाइन्छ?",
+        "zh": "光猫和路由器包含在月费里吗？还是可以领自助安装盒？",
+        "ko": "모뎀과 공유기는 월 요금에 포함인가요, 아니면 자가 설치 키트로 받을 수 있나요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 79,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l57-p-6-chunk2",
+      "en": "Or can I get a self-install kit?",
+      "spokenText": "Or can I get a self-install kit?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "Ordering Wi-Fi, checking equipment fees & activating service - Asking about promo rates, included modem/router gear, and self-install kits saves monthly fees and tech charges.",
+        "ja": "新規キャンペーン料金・機器レンタル・セルフ設置を確認する（キャンペーン料金・機器代の有無・セルフ設置キットを確認すると、月額も初期工事費も節約できます。）",
+        "ne": "नयाँ Wi-Fi छुट दर, उपकरण शुल्क र सेल्फ-इन्स्टल किट सोध्दा (प्रोमो रेट, राउटर शुल्क र सेल्फ-इन्स्टल किट सोध्दा मासिक बिल र जडान खर्च दुवै बच्छ।)",
+        "zh": "询问新户宽带优惠、路由器费用和自助安装激活（提前问清优惠价、是否含设备和能否自助安装，月租和上门费都能省下不少。）",
+        "ko": "신규 할인 요금·장비 포함 여부·자가 설치 키트 문의하기 (할인 요금과 장비 포함 여부, 자가 설치 가능 여부를 먼저 물으면 월 요금과 설치비를 아낄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Ordering Wi-Fi, checking equipment fees & activating service",
+        "ja": "モデムとルーターは月額に含まれますか？セルフ設置キットも選べますか？",
+        "ne": "मोडेम र राउटर मासिक शुल्कमै पर्छ कि सेल्फ-इन्स्टल किट पाइन्छ?",
+        "zh": "光猫和路由器包含在月费里吗？还是可以领自助安装盒？",
+        "ko": "모뎀과 공유기는 월 요금에 포함인가요, 아니면 자가 설치 키트로 받을 수 있나요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 80,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l57-r-8",
+      "en": "Both the modem and router are included, and you can activate service in our app!",
+      "spokenText": "Both the modem and router are included, and you can activate service in our app!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "When someone says \"I just moved in - do you have any Wi-Fi promo rates?\" (Asking about promo rates, included modem/router gear, and self-install kits saves monthly fees and tech charges.)",
+        "ja": "「I just moved in - do you have any Wi-Fi promo rates?」と言われたときの返事（キャンペーン料金・機器代の有無・セルフ設置キットを確認すると、月額も初期工事費も節約できます。）",
+        "ne": "\"I just moved in - do you have any Wi-Fi promo rates?\" भन्दा फर्काउने जवाफ (प्रोमो रेट, राउटर शुल्क र सेल्फ-इन्स्टल किट सोध्दा मासिक बिल र जडान खर्च दुवै बच्छ।)",
+        "zh": "当对方说“I just moved in - do you have any Wi-Fi promo rates?”时的回应（提前问清优惠价、是否含设备和能否自助安装，月租和上门费都能省下不少。）",
+        "ko": "\"I just moved in - do you have any Wi-Fi promo rates?\"라고 말을 걸어왔을 때의 대답 (할인 요금과 장비 포함 여부, 자가 설치 가능 여부를 먼저 물으면 월 요금과 설치비를 아낄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Ordering Wi-Fi, checking equipment fees & activating service",
+        "ja": "モデムもルーターも月額込みで、アプリからすぐ開通手続きができますよ！",
+        "ne": "मोडेम र राउटर दुवै समावेश छन्, अनि हाम्रो एपबाटै सेवा सुचारु गर्न मिल्छ!",
+        "zh": "光猫和路由器都免费包含，在我们的 App 里就能直接激活开通服务！",
+        "ko": "모뎀과 공유기 다 포함이고, 앱에서 바로 서비스 개통하실 수 있어요!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 81,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l57-r-9-chunk1",
+      "en": "We have a $45 promo rate.",
+      "spokenText": "We have a $45 promo rate.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "When someone says \"I just moved in - do you have any Wi-Fi promo rates?\" (Asking about promo rates, included modem/router gear, and self-install kits saves monthly fees and tech charges.)",
+        "ja": "「I just moved in - do you have any Wi-Fi promo rates?」と言われたときの返事（キャンペーン料金・機器代の有無・セルフ設置キットを確認すると、月額も初期工事費も節約できます。）",
+        "ne": "\"I just moved in - do you have any Wi-Fi promo rates?\" भन्दा फर्काउने जवाफ (प्रोमो रेट, राउटर शुल्क र सेल्फ-इन्स्टल किट सोध्दा मासिक बिल र जडान खर्च दुवै बच्छ।)",
+        "zh": "当对方说“I just moved in - do you have any Wi-Fi promo rates?”时的回应（提前问清优惠价、是否含设备和能否自助安装，月租和上门费都能省下不少。）",
+        "ko": "\"I just moved in - do you have any Wi-Fi promo rates?\"라고 말을 걸어왔을 때의 대답 (할인 요금과 장비 포함 여부, 자가 설치 가능 여부를 먼저 물으면 월 요금과 설치비를 아낄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Ordering Wi-Fi, checking equipment fees & activating service",
+        "ja": "月額45ドルの割引プランがあります。未配線なら作業員がお伺いしますよ。",
+        "ne": "हामीसँग ४५ डलरको छुट अफर छ, तार नजोडिएको भए प्राविधिक पठाइदिन्छौँ।",
+        "zh": "有45美元每月的优惠价，如果屋里还没通线我们可以派师傅上门。",
+        "ko": "월 45달러 할인 요금이 있고, 배선이 안 돼 있으면 기사님이 방문해 드려요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-r-9-chunk2",
+      "en": "And a tech can drop by if it's not wired yet.",
+      "spokenText": "And a tech can drop by if it's not wired yet.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "When someone says \"I just moved in - do you have any Wi-Fi promo rates?\" (Asking about promo rates, included modem/router gear, and self-install kits saves monthly fees and tech charges.)",
+        "ja": "「I just moved in - do you have any Wi-Fi promo rates?」と言われたときの返事（キャンペーン料金・機器代の有無・セルフ設置キットを確認すると、月額も初期工事費も節約できます。）",
+        "ne": "\"I just moved in - do you have any Wi-Fi promo rates?\" भन्दा फर्काउने जवाफ (प्रोमो रेट, राउटर शुल्क र सेल्फ-इन्स्टल किट सोध्दा मासिक बिल र जडान खर्च दुवै बच्छ।)",
+        "zh": "当对方说“I just moved in - do you have any Wi-Fi promo rates?”时的回应（提前问清优惠价、是否含设备和能否自助安装，月租和上门费都能省下不少。）",
+        "ko": "\"I just moved in - do you have any Wi-Fi promo rates?\"라고 말을 걸어왔을 때의 대답 (할인 요금과 장비 포함 여부, 자가 설치 가능 여부를 먼저 물으면 월 요금과 설치비를 아낄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Ordering Wi-Fi, checking equipment fees & activating service",
+        "ja": "月額45ドルの割引プランがあります。未配線なら作業員がお伺いしますよ。",
+        "ne": "हामीसँग ४५ डलरको छुट अफर छ, तार नजोडिएको भए प्राविधिक पठाइदिन्छौँ।",
+        "zh": "有45美元每月的优惠价，如果屋里还没通线我们可以派师傅上门。",
+        "ko": "월 45달러 할인 요금이 있고, 배선이 안 돼 있으면 기사님이 방문해 드려요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-p-7",
+      "en": "Hey, this is your internet tech - I'm about 15 minutes away.",
+      "spokenText": "Hey, this is your internet tech, I'm about fifteen minutes away.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Perfect, I'm home - just buzz 304 when you get here!",
+        "spokenText": "Perfect, I'm home, just buzz three-oh-four when you get here!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi - 'Just buzz 304' is the everyday way to tell deliveries or techs to ring your lobby intercom.",
+        "ja": "作業員の到着連絡に答え、壁の端子を案内して接続確認する（マンションのインターホンを呼び出してほしいときは 'just buzz 部屋番号' が定番です。）",
+        "ne": "प्राविधिकलाई भित्र बोलाएर ज्याक देखाउँदै Wi-Fi जाँच्दा (अपार्टमेन्टको इन्टरकम बजाउन भन्दा 'just buzz #304' एकदम प्राकृतिक सुनिन्छ।)",
+        "zh": "帮安装师傅开门、指引墙面网口并当场测试Wi-Fi（让师傅或快递按门禁对讲呼叫你，直接说 'just buzz 房号' 最地道。）",
+        "ko": "설치 기사님 호출 응대, 벽면 단자 안내 및 연결 테스트 (인터폰 호출을 부탁할 때 'just buzz 호수'라고 하면 아주 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi",
+        "ja": "こんにちは、ネット工事の担当です。あと15分ほどで到着します。",
+        "ne": "नमस्ते, म इन्टरनेट प्राविधिक - म अब करिब १५ मिनेटमा आइपुग्छु।",
+        "zh": "你好，我是宽带安装师傅 - 大概15分钟后到。",
+        "ko": "안녕하세요, 인터넷 설치 기사인데요. 15분쯤 뒤에 도착합니다."
+      },
+      "scene": "offer-carry-box",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-p-8",
+      "en": "Brought the router - where's your wall jack? Want to test the Wi-Fi now?",
+      "spokenText": "Brought the router, where's your wall jack? Want to test the Wi-Fi now?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Perfect, I'm home - just buzz 304 when you get here!",
+        "spokenText": "Perfect, I'm home, just buzz three-oh-four when you get here!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi - 'Just buzz 304' is the everyday way to tell deliveries or techs to ring your lobby intercom.",
+        "ja": "作業員の到着連絡に答え、壁の端子を案内して接続確認する（マンションのインターホンを呼び出してほしいときは 'just buzz 部屋番号' が定番です。）",
+        "ne": "प्राविधिकलाई भित्र बोलाएर ज्याक देखाउँदै Wi-Fi जाँच्दा (अपार्टमेन्टको इन्टरकम बजाउन भन्दा 'just buzz #304' एकदम प्राकृतिक सुनिन्छ।)",
+        "zh": "帮安装师傅开门、指引墙面网口并当场测试Wi-Fi（让师傅或快递按门禁对讲呼叫你，直接说 'just buzz 房号' 最地道。）",
+        "ko": "설치 기사님 호출 응대, 벽면 단자 안내 및 연결 테스트 (인터폰 호출을 부탁할 때 'just buzz 호수'라고 하면 아주 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi",
+        "ja": "ルーターをお持ちしました。壁の端子はどこですか？今Wi-Fiテストしますか？",
+        "ne": "राउटर ल्याएको छु - भित्ताको ज्याक कता छ? अब Wi-Fi जाँच्ने हो?",
+        "zh": "路由器带来了 - 墙面网口在哪儿？现在连一下Wi-Fi试试吗？",
+        "ko": "공유기 가져왔어요. 벽면 단자가 어디 있나요? 지금 Wi-Fi 테스트해 보실래요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-r-10",
+      "en": "Perfect, I'm home - just buzz 304 when you get here!",
+      "spokenText": "Perfect, I'm home, just buzz three-oh-four when you get here!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, this is your internet tech - I'm about 15 minutes away.\" ('Just buzz 304' is the everyday way to tell deliveries or techs to ring your lobby intercom.)",
+        "ja": "「Hey, this is your internet tech - I'm about 15 minutes away.」と言われたときの返事（マンションのインターホンを呼び出してほしいときは 'just buzz 部屋番号' が定番です。）",
+        "ne": "\"Hey, this is your internet tech - I'm about 15 minutes away.\" भन्दा फर्काउने जवाफ (अपार्टमेन्टको इन्टरकम बजाउन भन्दा 'just buzz #304' एकदम प्राकृतिक सुनिन्छ।)",
+        "zh": "当对方说“Hey, this is your internet tech - I'm about 15 minutes away.”时的回应（让师傅或快递按门禁对讲呼叫你，直接说 'just buzz 房号' 最地道。）",
+        "ko": "\"Hey, this is your internet tech - I'm about 15 minutes away.\"라고 말을 걸어왔을 때의 대답 (인터폰 호출을 부탁할 때 'just buzz 호수'라고 하면 아주 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi",
+        "ja": "助かります、家にいますので着いたら304号室を鳴らしてください！",
+        "ne": "एकदम ठीक, म घरमै छु - आइपुगेपछि ३०४ बजाउनुहोला है!",
+        "zh": "太好了，我在家 - 到了楼下直接按304就行！",
+        "ko": "좋아요, 집에 있으니 도착하시면 304호 호출해 주세요!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-r-11",
+      "en": "The wall jack is right behind the couch over here.",
+      "spokenText": "The wall jack is right behind the couch over here.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, this is your internet tech - I'm about 15 minutes away.\" ('Just buzz 304' is the everyday way to tell deliveries or techs to ring your lobby intercom.)",
+        "ja": "「Hey, this is your internet tech - I'm about 15 minutes away.」と言われたときの返事（マンションのインターホンを呼び出してほしいときは 'just buzz 部屋番号' が定番です。）",
+        "ne": "\"Hey, this is your internet tech - I'm about 15 minutes away.\" भन्दा फर्काउने जवाफ (अपार्टमेन्टको इन्टरकम बजाउन भन्दा 'just buzz #304' एकदम प्राकृतिक सुनिन्छ।)",
+        "zh": "当对方说“Hey, this is your internet tech - I'm about 15 minutes away.”时的回应（让师傅或快递按门禁对讲呼叫你，直接说 'just buzz 房号' 最地道。）",
+        "ko": "\"Hey, this is your internet tech - I'm about 15 minutes away.\"라고 말을 걸어왔을 때의 대답 (인터폰 호출을 부탁할 때 'just buzz 호수'라고 하면 아주 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi",
+        "ja": "壁のジャックはこちらのソファのすぐ裏にあります。",
+        "ne": "भित्ताको ज्याक यता सोफाको ठीक पछाडि छ।",
+        "zh": "墙上的接口就在这边沙发正后面。",
+        "ko": "벽면 단자는 이쪽 소파 바로 뒤에 있어요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-r-12",
+      "en": "Awesome, my phone just connected - thanks so much!",
+      "spokenText": "Awesome, my phone just connected, thanks so much!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, this is your internet tech - I'm about 15 minutes away.\" ('Just buzz 304' is the everyday way to tell deliveries or techs to ring your lobby intercom.)",
+        "ja": "「Hey, this is your internet tech - I'm about 15 minutes away.」と言われたときの返事（マンションのインターホンを呼び出してほしいときは 'just buzz 部屋番号' が定番です。）",
+        "ne": "\"Hey, this is your internet tech - I'm about 15 minutes away.\" भन्दा फर्काउने जवाफ (अपार्टमेन्टको इन्टरकम बजाउन भन्दा 'just buzz #304' एकदम प्राकृतिक सुनिन्छ।)",
+        "zh": "当对方说“Hey, this is your internet tech - I'm about 15 minutes away.”时的回应（让师傅或快递按门禁对讲呼叫你，直接说 'just buzz 房号' 最地道。）",
+        "ko": "\"Hey, this is your internet tech - I'm about 15 minutes away.\"라고 말을 걸어왔을 때의 대답 (인터폰 호출을 부탁할 때 'just buzz 호수'라고 하면 아주 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Buzzing the tech in, pointing out the wall jack & testing Wi-Fi",
+        "ja": "ばっちりです、スマホが今繋がりました。本当にありがとうございます！",
+        "ne": "ल गज्जब, मेरो फोनमा भर्खर कनेक्ट भयो - धेरै धन्यवाद!",
+        "zh": "太棒了，手机刚连上了 - 非常感谢！",
+        "ko": "좋네요, 휴대폰에 방금 연결됐어요. 정말 감사합니다!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-p-9",
+      "en": "Where do I find the SSID and password - is it on the router?",
+      "spokenText": "Where do I find the S S I D and password, is it on the router?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Check the sticker under the modem for the network name, and no outage reported!",
+        "spokenText": "Check the sticker under the modem for the network name, and no outage reported!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "Finding the network name, checking outages & borrowing a hotspot",
+        "ja": "ネットワーク名（SSID）の確認、障害チェック、テザリングを借りる",
+        "ne": "नेटवर्क नाम (SSID), सेवा अवरुद्ध र हटस्पटबारे सोध्दा",
+        "zh": "询问Wi-Fi名称、排查断网并借用热点",
+        "ko": "Wi-Fi 이름(SSID)·장애 확인하고 핫스팟 잠깐 빌리기"
+      },
+      "meaning": {
+        "en": "Finding the network name, checking outages & borrowing a hotspot",
+        "ja": "SSID（ネットワーク名）とパスワードはどこに載っていますか？ルーター本体ですか？",
+        "ne": "SSID र पासवर्ड कहाँ भेटिन्छ - राउटरमै लेखिएको हुन्छ?",
+        "zh": "Wi-Fi名称（SSID）和密码在哪看，在路由器上吗？",
+        "ko": "SSID랑 비밀번호는 어디에 있나요? 공유기에 적혀 있나요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-p-10-chunk1",
+      "en": "Still no signal.",
+      "spokenText": "Still no signal.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Check the sticker under the modem for the network name, and no outage reported!",
+        "spokenText": "Check the sticker under the modem for the network name, and no outage reported!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "Finding the network name, checking outages & borrowing a hotspot",
+        "ja": "ネットワーク名（SSID）の確認、障害チェック、テザリングを借りる",
+        "ne": "नेटवर्क नाम (SSID), सेवा अवरुद्ध र हटस्पटबारे सोध्दा",
+        "zh": "询问Wi-Fi名称、排查断网并借用热点",
+        "ko": "Wi-Fi 이름(SSID)·장애 확인하고 핫스팟 잠깐 빌리기"
+      },
+      "meaning": {
+        "en": "Finding the network name, checking outages & borrowing a hotspot",
+        "ja": "まだ繋がらなくて……この辺りで通信障害ですか？少しだけホットスポットを借りてもいいですか？",
+        "ne": "अझै सिग्नल आएन - यता सेवा अवरुद्ध (आउटेज) भएको हो कि एकछिन तपाईंको हटस्पट चलाउन मिल्छ?",
+        "zh": "还是没信号 - 这边断网了吗，还是能先借用一分钟你的热点？",
+        "ko": "아직 안 잡히는데 이 근처 통신 장애인가요? 잠깐만 핫스팟 좀 빌려 쓸 수 있을까요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-p-10-chunk2",
+      "en": "Is there an outage here.",
+      "spokenText": "Is there an outage here.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "Finding the network name, checking outages & borrowing a hotspot",
+        "ja": "ネットワーク名（SSID）の確認、障害チェック、テザリングを借りる",
+        "ne": "नेटवर्क नाम (SSID), सेवा अवरुद्ध र हटस्पटबारे सोध्दा",
+        "zh": "询问Wi-Fi名称、排查断网并借用热点",
+        "ko": "Wi-Fi 이름(SSID)·장애 확인하고 핫스팟 잠깐 빌리기"
+      },
+      "meaning": {
+        "en": "Finding the network name, checking outages & borrowing a hotspot",
+        "ja": "まだ繋がらなくて……この辺りで通信障害ですか？少しだけホットスポットを借りてもいいですか？",
+        "ne": "अझै सिग्नल आएन - यता सेवा अवरुद्ध (आउटेज) भएको हो कि एकछिन तपाईंको हटस्पट चलाउन मिल्छ?",
+        "zh": "还是没信号 - 这边断网了吗，还是能先借用一分钟你的热点？",
+        "ko": "아직 안 잡히는데 이 근처 통신 장애인가요? 잠깐만 핫스팟 좀 빌려 쓸 수 있을까요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-p-10-chunk3",
+      "en": "Or could I use your hotspot for a minute?",
+      "spokenText": "Or could I use your hotspot for a minute?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "Finding the network name, checking outages & borrowing a hotspot",
+        "ja": "ネットワーク名（SSID）の確認、障害チェック、テザリングを借りる",
+        "ne": "नेटवर्क नाम (SSID), सेवा अवरुद्ध र हटस्पटबारे सोध्दा",
+        "zh": "询问Wi-Fi名称、排查断网并借用热点",
+        "ko": "Wi-Fi 이름(SSID)·장애 확인하고 핫스팟 잠깐 빌리기"
+      },
+      "meaning": {
+        "en": "Finding the network name, checking outages & borrowing a hotspot",
+        "ja": "まだ繋がらなくて……この辺りで通信障害ですか？少しだけホットスポットを借りてもいいですか？",
+        "ne": "अझै सिग्नल आएन - यता सेवा अवरुद्ध (आउटेज) भएको हो कि एकछिन तपाईंको हटस्पट चलाउन मिल्छ?",
+        "zh": "还是没信号 - 这边断网了吗，还是能先借用一分钟你的热点？",
+        "ko": "아직 안 잡히는데 이 근처 통신 장애인가요? 잠깐만 핫스팟 좀 빌려 쓸 수 있을까요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-r-13",
+      "en": "Check the sticker under the modem for the network name, and no outage reported!",
+      "spokenText": "Check the sticker under the modem for the network name, and no outage reported!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "When someone says \"Where do I find the SSID and password - is it on the router?\" (Finding the network name, checking outages & borrowing a hotspot)",
+        "ja": "「Where do I find the SSID and password - is it on the router?」と言われたときの返事（ネットワーク名（SSID）の確認、障害チェック、テザリングを借りる）",
+        "ne": "\"Where do I find the SSID and password - is it on the router?\" भन्दा फर्काउने जवाफ (नेटवर्क नाम (SSID), सेवा अवरुद्ध र हटस्पटबारे सोध्दा)",
+        "zh": "当对方说“Where do I find the SSID and password - is it on the router?”时的回应（询问Wi-Fi名称、排查断网并借用热点）",
+        "ko": "\"Where do I find the SSID and password - is it on the router?\"라고 말을 걸어왔을 때의 대답 (Wi-Fi 이름(SSID)·장애 확인하고 핫스팟 잠깐 빌리기)"
+      },
+      "meaning": {
+        "en": "Finding the network name, checking outages & borrowing a hotspot",
+        "ja": "ネットワーク名はモデム底面のシールを見てね。障害の報告は出ていませんよ！",
+        "ne": "नेटवर्क नामको लागि मोडेममुनिको स्टिकर हेर्नुस् - आउटेजको कुनै खबर छैन!",
+        "zh": "看光猫底部的贴纸就能找到Wi-Fi名称，目前没有断网报告！",
+        "ko": "모뎀 아래쪽 스티커에서 네트워크 이름을 확인해 보세요. 장애 신고는 없어요!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l57-r-14",
+      "en": "Yeah, hop on my hotspot while your modem finishes activating!",
+      "spokenText": "Yeah, hop on my hotspot while your modem finishes activating!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wi-Fi & Router Setup",
+        "ja": "Wi-Fiとルーター設置",
+        "ne": "Wi-Fi र राउटर जडान",
+        "zh": "安装Wi-Fi路由器",
+        "ko": "Wi-Fi·공유기 설치"
+      },
+      "contextCue": {
+        "en": "When someone says \"Where do I find the SSID and password - is it on the router?\" (Finding the network name, checking outages & borrowing a hotspot)",
+        "ja": "「Where do I find the SSID and password - is it on the router?」と言われたときの返事（ネットワーク名（SSID）の確認、障害チェック、テザリングを借りる）",
+        "ne": "\"Where do I find the SSID and password - is it on the router?\" भन्दा फर्काउने जवाफ (नेटवर्क नाम (SSID), सेवा अवरुद्ध र हटस्पटबारे सोध्दा)",
+        "zh": "当对方说“Where do I find the SSID and password - is it on the router?”时的回应（询问Wi-Fi名称、排查断网并借用热点）",
+        "ko": "\"Where do I find the SSID and password - is it on the router?\"라고 말을 걸어왔을 때의 대답 (Wi-Fi 이름(SSID)·장애 확인하고 핫스팟 잠깐 빌리기)"
+      },
+      "meaning": {
+        "en": "Finding the network name, checking outages & borrowing a hotspot",
+        "ja": "うん、モデムの開通が終わるまで私のホットスポット使っていいよ！",
+        "ne": "ल, मोडेम चालु हुँदै गर्दा मेरो हटस्पट चलाउनुस् न!",
+        "zh": "好呀，等你的光猫激活完成之前先连我的热点吧！",
+        "ko": "네, 모뎀 개통 끝날 때까지 제 핫스팟 연결해서 쓰세요!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 94,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l57-q1",
+      "prompt": {
+        "en": "At the leasing desk, the manager hands you an envelope and says, \"Welcome home! Here are your keys, the key fob, and your move-in inspection sheet.\" What should you check right away?",
+        "ja": "管理オフィスで封筒を渡され、「Welcome home! Here are your keys, the key fob, and your move-in inspection sheet.」と言われました。すぐに確認しておくべき質問はどれですか？",
+        "ne": "अफिसमा म्यानेजरले खाम दिँदै \"Welcome home! Here are your keys, the key fob, and your move-in inspection sheet.\" भने। तुरुन्तै के सोध्नु बुद्धिमानी हुन्छ?",
+        "zh": "在物业前台，管理员递给你信封说：“Welcome home! Here are your keys, the key fob, and your move-in inspection sheet.” 你应该马上确认什么问题？",
+        "ko": "관리사무소에서 직원이 봉투를 건네며 \"Welcome home! Here are your keys, the key fob, and your move-in inspection sheet.\"라고 말해요. 바로 무엇을 확인하면 좋을까요?"
+      },
+      "options": [
+        "The wall jack is right behind the couch.",
+        "Already set up electric online this morning.",
+        "Awesome, thank you! When is this sheet due back?",
+        "Just buzz #304 when you get here!"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Move-in inspection sheets usually have a strict 24- to 72-hour deadline, so checking when it's due back ensures your notes count.",
+        "ja": "入居時チェックシートには通常24〜72時間以内の提出期限があるため、「When is this sheet due back?」と期限を聞いておくのが大切です。",
+        "ne": "इन्स्पेक्सन सिट बुझाउने म्याद प्रायः २४ देखि ७२ घण्टामात्र हुने हुँदा कहिलेसम्म बुझाउने भनी सोधिहाल्नुपर्छ।",
+        "zh": "入住检查表通常有24到72小时的提交期限，当场问清“When is this sheet due back?”最稳妥。",
+        "ko": "입주 점검표는 보통 24~72시간 내 제출 기한이 정해져 있으므로 언제까지 내야 하는지 바로 물어보는 게 중요해요."
+      }
+    },
+    {
+      "id": "l57-q2",
+      "prompt": {
+        "en": "Your friends are pulling up in a rented moving van full of boxes, and you want to avoid blocking traffic or getting a ticket. What do you ask the property manager?",
+        "ja": "友達が荷物を積んだ引っ越し用のバンで到着するところです。通行の邪魔や駐車違反を避けるために、管理担当者へ何と聞きますか？",
+        "ne": "साथीहरूले सामान भरिएको भ्यान ल्याउँदैछन्। बाटो नछेक्न र जरिवानामा नपर्न घर व्यवस्थापकलाई के सोध्नुहुन्छ?",
+        "zh": "朋友正开着装满箱子的搬家货车过来，为了不堵路或吃罚单，你怎么问物业管理员？",
+        "ko": "친구들이 박스를 가득 실은 이사 밴을 몰고 오고 있어요. 통행을 막거나 주차 단속에 걸리지 않으려면 관리 직원에게 뭐라고 물어볼까요?"
+      },
+      "options": [
+        "Where's the best spot for a moving van to unload?",
+        "Do you have any promo rates on vans?",
+        "Did you reserve a self-install kit today?",
+        "The bedroom blind doesn't go up."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Where's the best spot for a moving van to unload?\" directs you right to the building's loading zone or back freight entrance.",
+        "ja": "「Where's the best spot for a moving van to unload?」と聞けば、搬入専用スペースや貨物エレベーター近くの入り口を教えてもらえます。",
+        "ne": "\"Where's the best spot for a moving van to unload?\" सोध्दा बिल्डिङको सही लोडिङ ठाउँ वा पछाडिको बाटो थाहा हुन्छ।",
+        "zh": "问“Where's the best spot for a moving van to unload?”能让物业直接指引你去装卸区或货梯口。",
+        "ko": "\"Where's the best spot for a moving van to unload?\"라고 물으면 건물 하차 구역이나 화물 엘리베이터 입구를 바로 안내받을 수 있어요."
+      }
+    },
+    {
+      "id": "l57-q3",
+      "prompt": {
+        "en": "Before unpacking your boxes on Day 1, you notice dark shoe scuffs on the floor and a small chip on the kitchen counter. What should you do and ask so your security deposit stays safe?",
+        "ja": "入居初日に荷解きをする前、床の黒い擦れ跡とキッチンカウンターの小さな欠けを見つけました。敷金を守るためにどう対応して何と聞きますか？",
+        "ne": "पहिलो दिन सामान खोल्नुअघि भुइँमा जुत्ताको कालो दाग र भान्साको स्ल्याबमा सानो चोइटो देख्नुभयो। धरौटी जोगाउन के भन्नुहुन्छ?",
+        "zh": "入住第一天拆箱前，你发现地板上有深色鞋印擦痕，厨房台面也有个小缺口。为了保住押金，应该怎么处理并询问物业？",
+        "ko": "입주 첫날 짐을 풀기 전에 바닥의 검은 스침 자국과 주방 조리대의 작은 깨짐을 발견했어요. 보증금을 지키려면 어떻게 말해야 할까요?"
+      },
+      "options": [
+        "Ignore it because small marks don't matter.",
+        "I took photos of a few scuffs on the floor and a small chip on the counter - can I email those over for our file?",
+        "Demand a brand-new kitchen counter tonight.",
+        "Make sure you transfer the electric account into my name."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Emailing dated Day-1 photos to management alongside your inspection sheet creates written proof that the wear existed before you moved in.",
+        "ja": "初日に撮った写真をチェックシートと一緒にメールで送っておけば、退去時に自分のせいだと誤解されて敷金を引かれるのを防げます。",
+        "ne": "पहिलो दिनै फोटो खिचेर अफिसको फाइलका लागि इमेल पठाउँदा ती दाग पहिलेदेखिकै हुन् भन्ने पक्का प्रमाण रहन्छ।",
+        "zh": "把首日拍下的照片发邮件给物业存档，就能留下带时间戳的证据，退租时不会被算到你头上。",
+        "ko": "첫날 찍은 사진을 기록용으로 이메일 발송해 두면 입주 전부터 있던 흠집이라는 날짜 증빙이 남아 퇴거 시 보증금을 지킬 수 있어요."
+      }
+    },
+    {
+      "id": "l57-q4",
+      "prompt": {
+        "en": "Your Wi-Fi installer sends a text: \"Hey, this is your internet tech - I'm about 15 minutes away.\" You are waiting in Unit 304. What do you reply?",
+        "ja": "Wi-Fiの工事担当者から「Hey, this is your internet tech - I'm about 15 minutes away.」とSMSが届きました。304号室で待っているあなたはどう返信しますか？",
+        "ne": "Wi-Fi जोड्ने प्राविधिकले \"Hey, this is your internet tech - I'm about 15 minutes away.\" भनेर म्यासेज पठाए। युनिट ३०४ मा पर्खिरहनुभएको तपाईं के लेख्नुहुन्छ?",
+        "zh": "宽带安装师傅发短信说：“Hey, this is your internet tech - I'm about 15 minutes away.” 你正在304房等着，怎么回复？",
+        "ko": "인터넷 설치 기사님에게서 \"Hey, this is your internet tech - I'm about 15 minutes away.\"라고 문자가 왔어요. 304호에서 기다리고 있다면 어떻게 답장할까요?"
+      },
+      "options": [
+        "When is this inspection sheet due back?",
+        "If it's already wired, send a self-install kit.",
+        "Where's the best spot to unload?",
+        "Perfect, I'm home - just buzz #304 when you get here!"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"Just buzz #304 when you get here!\" tells the technician you're home and how to get let in at the lobby intercom.",
+        "ja": "「just buzz #304（304号室のインターホンを鳴らして）」と伝えれば、在宅していることとエントランスでの呼び出し方が一発で伝わります。",
+        "ne": "\"just buzz #304 when you get here!\" भन्दा तपाईं घरमै हुनुहुन्छ र तल घन्टी कसरी बजाउने भन्ने स्पष्ट हुन्छ।",
+        "zh": "“just buzz #304 when you get here!”清楚告知你在家，以及到楼下后按哪个门铃进大堂。",
+        "ko": "\"just buzz #304 when you get here!\"라고 하면 집에 있다는 사실과 로비 인터폰 호출 번호를 한 번에 알려 줄 수 있어요."
+      }
+    },
+    {
+      "id": "l57-q5",
+      "prompt": {
+        "en": "You call an internet company to start service at your new apartment and want to check if they offer discounted pricing for new customers. What do you ask?",
+        "ja": "新居のネット回線を申し込むためにプロバイダーへ電話し、新規契約者向けの割引料金があるか聞きたいとき何と言いますか？",
+        "ne": "नयाँ फ्ल्याटमा इन्टरनेट जोड्न कम्पनीमा फोन गर्दा नयाँ ग्राहकका लागि सस्तो छुट दर छ कि भनेर कसरी सोध्नुहुन्छ?",
+        "zh": "你打电话给宽带公司给新公寓办网，想问问有没有新用户折扣价，该怎么说？",
+        "ko": "새 아파트 인터넷을 개통하려고 통신사에 전화했어요. 신규 고객 할인 요금이 있는지 물어보려면 뭐라고 할까요?"
+      },
+      "options": [
+        "Did you reserve the freight elevator for Wi-Fi?",
+        "Awesome, my phone just connected!",
+        "Hi, I just moved into a new apartment and want to set up Wi-Fi - do you have any promo rates?",
+        "Give me cheap Wi-Fi immediately."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Asking \"do you have any promo rates?\" unlocks first-year promotional internet plans that reps don't always mention first.",
+        "ja": "「do you have any promo rates?（キャンペーン料金はありますか？）」と聞くだけで、初年度の割引プランを案内してもらえることがよくあります。",
+        "ne": "\"do you have any promo rates?\" सोध्दा पहिलो वर्ष सस्तो पर्ने प्रमोसनल प्लान सजिलै पाउन सकिन्छ।",
+        "zh": "主动问一句“do you have any promo rates?”往往能拿到客服不一定主动提的首年优惠套餐。",
+        "ko": "\"do you have any promo rates?\"라고 가볍게 물어보면 첫해 할인 프로모션 요금제를 안내받기 훨씬 쉬워요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 56,
+    "title": "Touring Apartments & Checking Lease Terms",
+    "localizedTitle": {
+      "en": "Touring Apartments & Checking Lease Terms",
+      "ja": "アパートの内見と賃貸契約条件の確認",
+      "ne": "अपार्टमेन्ट हेर्ने र भाडा सम्झौताका सर्त बुझ्ने तरिका",
+      "zh": "看房与核对租房合同条款",
+      "ko": "아파트 투어와 임대차 계약 조건 확인하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 58,
+    "title": "Landlord Maintenance Requests & Repair Techs",
+    "localizedTitle": {
+      "en": "Landlord Maintenance Requests & Repair Techs",
+      "ja": "管理会社への修理依頼とメンテナンス対応",
+      "ne": "घर मर्मतको निवेदन र प्राविधिकसँगको कुराकानी",
+      "zh": "提交公寓报修单与接待维修师傅",
+      "ko": "아파트 수리 요청과 방문 기사 응대하기"
+    }
+  }
+}

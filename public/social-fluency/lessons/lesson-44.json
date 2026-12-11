@@ -1,0 +1,2981 @@
+{
+  "lessonNumber": 44,
+  "slug": "host-stands-waitlists-and-getting-seated",
+  "title": "Host Stands, Waitlists & Getting Seated",
+  "localizedTitle": {
+    "en": "Host Stands, Waitlists & Getting Seated",
+    "ja": "受付カウンター・順番待ちリスト・席への案内",
+    "ne": "होस्ट स्ट्यान्ड, वेटलिस्ट र टेबलमा बस्ने तरिका",
+    "zh": "餐厅迎宾台、等位名单与入座",
+    "ko": "호스트 스탠드, 웨이팅 등록 & 자리 안내받기"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "A",
+  "subunitTitle": "Cafes, Restaurants, Delivery & Bars",
+  "localizedSubunitTitle": {
+    "en": "Cafes, Restaurants, Delivery & Bars",
+    "ja": "カフェ・レストラン・テイクアウト・バー",
+    "ne": "क्याफे, रेस्टुरेन्ट, डेलिभरी र बार",
+    "zh": "咖啡馆、餐厅堂食、外卖与酒吧",
+    "ko": "카페 · 레스토랑 · 포장 배달 · 바"
+  },
+  "goal": {
+    "en": "Check in at a restaurant host stand, join a text waitlist, request indoor or booth seating, and meet friends already inside.",
+    "ja": "レストラン入口での人数・予約確認、SMS順番待ちへの登録、ブース席やテラス席の希望、先に入店している友人との合流を自然にこなせるようになります。",
+    "ne": "रेस्टुरेन्टको प्रवेशद्वारमा समूहको संख्या र रिजर्भेसन बताउन, मेसेज आउने वेटलिस्टमा नाम टिपाउन, मनपर्ने सिट माग्न र भित्र बसिसकेका साथीहरूलाई भेट्न सिक्नुहोस्।",
+    "zh": "在餐厅迎宾台自然报人数或预约信息、登记短信等位、礼貌提出卡座或露台座位偏好，以及进店寻找已入座的朋友。",
+    "ko": "레스토랑 입구에서 인원수와 예약 여부를 말하고, 문자 웨이팅을 걸거나 부스석·야외석을 요청하고, 먼저 와 있는 일행과 자연스럽게 합류해 봐요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "At sit-down restaurants, you pause at the front stand and wait for the host to seat you rather than picking an empty table yourself. Knowing how hosts ask about group size, reservations, and patio vs. indoor tables makes walking into any busy spot feel smooth.",
+        "ja": "テーブルサービスのレストランでは、空いている席に自分で座るのではなく、入口の受付台（ホストスタンド）で案内を待つのが基本です。人数や予約の有無、店内席・テラス席の聞かれ方を知っておけば、人気店でも入り口からスマートに振る舞えます。",
+        "ne": "सिट-डाउन रेस्टुरेन्टमा खाली टेबल देखेर आफैं जानुको सट्टा अगाडिको होस्ट स्ट्यान्डमा उभिएर स्टाफले बसाउने प्रतीक्षा गरिन्छ। कति जना हो, रिजर्भेसन छ कि छैन र भित्र बस्ने कि बाहिर भन्ने प्रश्नहरू बुझेपछि जुनसुकै व्यस्त रेस्टुरेन्टमा पनि आत्मविश्वासका साथ पस्न सकिन्छ।",
+        "zh": "在堂食正餐厅，进门后要先在迎宾台稍等领位员带位，而不是自己直接找空桌坐下。熟悉领位员询问人数、预约以及室内或露台座位的常见说法，走进任何热闹餐厅都会从容自然。",
+        "ko": "테이블 서비스 레스토랑에서는 빈자리에 바로 가서 앉지 않고 입구 호스트 스탠드에서 직원의 안내를 기다려요. 인원수와 예약 여부, 실내석·야외석 선호를 묻는 표현만 알아두면 붐비는 식당에 들어갈 때도 한결 여유로워져요."
+      }
+    ],
+    "scene": "restaurant-table",
+    "sceneFraming": "spot",
+    "seed": 44
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Restaurant Seating & Host Stand Words",
+        "ja": "レストランの席・受付・順番待ちワード",
+        "ne": "रेस्टुरेन्टको सिट र होस्ट स्ट्यान्ड शब्दहरू",
+        "zh": "餐厅座位与迎宾台词汇",
+        "ko": "레스토랑 좌석 · 웨이팅 필수 단어"
+      },
+      "shortTitle": {
+        "en": "Seating & Bookings",
+        "ja": "席と予約の単語",
+        "ne": "सिट र बुकिङ",
+        "zh": "座位与订位词",
+        "ko": "좌석·예약 단어"
+      },
+      "lead": {
+        "en": "Scan restaurant seating types and host stand booking terms before checking in at the front door.",
+        "ja": "入口で名前を伝える前に、席の種類と受付・順番待ちの言葉をまとめて確認しましょう。",
+        "ne": "ढोकामा चेक-इन गर्नुअघि सिटका प्रकार र वेटलिस्ट-बुकिङका शब्दहरू ससरती हेर्नुहोस्।",
+        "zh": "在迎宾台登记前，先快速熟悉常见座位区域以及预约、等位用语。",
+        "ko": "호스트 스탠드에서 이름과 인원을 말하기 전에 좌석 종류와 예약 · 웨이팅 용어를 먼저 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "restaurant-table",
+      "phraseSceneCaption": {
+        "en": "Key seating and host stand words you hear as soon as you walk into a sit-down restaurant.",
+        "ja": "レストランの入口や受付カウンターで、入店してすぐ耳にする席・予約の定番ワードです。",
+        "ne": "रेस्टुरेन्ट पस्नेबित्तिकै होस्ट स्ट्यान्डमा सुनिने सिट र बुकिङका मुख्य शब्दहरू।",
+        "zh": "走进堂食餐厅时，在迎宾台最常听到的座位类型和订位等位高频词。",
+        "ko": "레스토랑 문을 열고 들어가 호스트 스탠드에서 바로 듣게 되는 좌석 · 예약 핵심 단어예요."
+      },
+      "phraseSeed": 441,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l44-vocab-prep",
+          "title": {
+            "en": "Restaurant Seating & Host Stand Words",
+            "ja": "レストランの席・受付・順番待ちワード",
+            "ne": "रेस्टुरेन्टको सिट र होस्ट स्ट्यान्ड शब्दहरू",
+            "zh": "餐厅座位与迎宾台词汇",
+            "ko": "레스토랑 좌석 · 웨이팅 필수 단어"
+          },
+          "topicSlug": "cafe-dining",
+          "groups": [
+            {
+              "id": "l44-vp-g1",
+              "title": {
+                "en": "Seating & Areas",
+                "ja": "席の種類とエリア",
+                "ne": "सिट र बस्ने ठाउँ",
+                "zh": "座位类型与区域",
+                "ko": "좌석 · 구역"
+              },
+              "items": [
+                {
+                  "id": "l44-vc-4",
+                  "en": "booth",
+                  "spokenText": "booth",
+                  "shortGloss": {
+                    "ja": "ボックス席",
+                    "ne": "बुथ सिट",
+                    "zh": "卡座",
+                    "ko": "부스석"
+                  },
+                  "meaning": {
+                    "en": "a cushioned bench table tucked along the wall",
+                    "ja": "壁際のクッション付きベンチ席（ボックス席）",
+                    "ne": "भित्ताछेउको गद्दा भएको आरामदायी बेन्च टेबल",
+                    "zh": "靠墙带软垫长椅的卡座",
+                    "ko": "벽 쪽에 쿠션 벤치가 마주 보고 있는 부스 좌석"
+                  },
+                  "example": "A booth just opened up in the corner.",
+                  "exampleSpokenText": "A booth just opened up in the corner.",
+                  "exampleUnderline": "booth"
+                },
+                {
+                  "id": "l44-vp-2",
+                  "en": "table for two",
+                  "spokenText": "table for two",
+                  "shortGloss": {
+                    "ja": "2名用テーブル",
+                    "ne": "दुई जनाको टेबल",
+                    "zh": "两人桌",
+                    "ko": "2인 테이블"
+                  },
+                  "meaning": {
+                    "en": "a dining table sized for two people",
+                    "ja": "2人掛けの標準テーブル（2名分の席）",
+                    "ne": "दुई जनाका लागि मिल्ने सानो डाइनिङ टेबल",
+                    "zh": "适合两位客人用餐的两人桌",
+                    "ko": "두 사람이 앉을 수 있는 2인용 테이블"
+                  },
+                  "example": "Hey! Could we get a table for two, please?",
+                  "exampleSpokenText": "Hey! Could we get a table for two, please?",
+                  "exampleUnderline": "table for two"
+                },
+                {
+                  "id": "l44-vc-5",
+                  "en": "patio",
+                  "spokenText": "patio",
+                  "shortGloss": {
+                    "ja": "テラス席",
+                    "ne": "प्याटिओ सिट",
+                    "zh": "户外露台",
+                    "ko": "야외 테라스"
+                  },
+                  "meaning": {
+                    "en": "the outdoor seating section",
+                    "ja": "屋外のテラス席エリア",
+                    "ne": "रेस्टुरेन्टको बाहिरी खुला बस्ने ठाउँ",
+                    "zh": "餐厅的户外露台用餐区",
+                    "ko": "식당의 야외 테라스 좌석 구역"
+                  },
+                  "example": "The patio has space heaters turned on tonight.",
+                  "exampleSpokenText": "The patio has space heaters turned on tonight.",
+                  "exampleUnderline": "patio"
+                },
+                {
+                  "id": "l44-vp-4",
+                  "en": "bar seating",
+                  "spokenText": "bar seating",
+                  "shortGloss": {
+                    "ja": "カウンター席",
+                    "ne": "बार सिट",
+                    "zh": "吧台座位",
+                    "ko": "바 좌석"
+                  },
+                  "meaning": {
+                    "en": "stools along the bar counter, often open to walk-ins with little or no wait",
+                    "ja": "バーカウンター沿いの席（予約なしでもすぐ座れることが多い）",
+                    "ne": "बार काउन्टरछेउको सिट (प्रायः नकुरी बस्न पाइने)",
+                    "zh": "吧台高脚凳座位（很多时候无需预约直接入座）",
+                    "ko": "바 카운터 앞 스툴 좌석 (워크인으로 대기 없이 바로 앉기 좋은 자리)"
+                  },
+                  "example": "We have bar seating open right now if you want.",
+                  "exampleSpokenText": "We have bar seating open right now if you want.",
+                  "exampleUnderline": "bar seating"
+                },
+                {
+                  "id": "l44-vp-5",
+                  "en": "high-top",
+                  "spokenText": "high top",
+                  "shortGloss": {
+                    "ja": "ハイテーブル",
+                    "ne": "अग्लो टेबल",
+                    "zh": "高脚桌",
+                    "ko": "하이 테이블"
+                  },
+                  "meaning": {
+                    "en": "a tall table paired with barstools instead of regular low chairs",
+                    "ja": "高めのスツールに座る背の高いテーブル席",
+                    "ne": "सामान्य कुर्सीको सट्टा अग्लो स्टुलमा बसिने अग्लो टेबल",
+                    "zh": "配高脚凳的酒吧式高脚餐桌",
+                    "ko": "일반 낮은 의자 대신 높은 스툴에 앉는 키 큰 테이블"
+                  },
+                  "example": "Would a high-top near the window work for you?",
+                  "exampleSpokenText": "Would a high top near the window work for you?",
+                  "exampleUnderline": "high-top"
+                }
+              ]
+            },
+            {
+              "id": "l44-vp-g2",
+              "title": {
+                "en": "Waitlists & Booking",
+                "ja": "順番待ちと予約",
+                "ne": "वेटलिस्ट र बुकिङ",
+                "zh": "等位与预订",
+                "ko": "웨이팅 · 예약"
+              },
+              "items": [
+                {
+                  "id": "l44-vp-6",
+                  "en": "reservation",
+                  "spokenText": "reservation",
+                  "shortGloss": {
+                    "ja": "事前予約",
+                    "ne": "रिजर्भेसन",
+                    "zh": "提前预订",
+                    "ko": "사전 예약"
+                  },
+                  "meaning": {
+                    "en": "a table booked ahead of time under your name for a set hour",
+                    "ja": "日時と名前を指定して事前に押さえておく席の予約",
+                    "ne": "तोकिएको समय र नाममा अगाडि नै बुक गरिएको टेबल",
+                    "zh": "提前按时间与姓名预订好的餐位",
+                    "ko": "이름과 시간을 정해 미리 잡아 둔 테이블 예약"
+                  },
+                  "example": "We have a 7:00 reservation under Sam.",
+                  "exampleSpokenText": "We have a seven o'clock reservation under Sam.",
+                  "exampleUnderline": "reservation"
+                },
+                {
+                  "id": "l44-vp-7",
+                  "en": "host stand",
+                  "spokenText": "host stand",
+                  "shortGloss": {
+                    "ja": "受付台",
+                    "ne": "होस्ट स्ट्यान्ड",
+                    "zh": "迎宾台",
+                    "ko": "호스트 스탠드"
+                  },
+                  "meaning": {
+                    "en": "the front podium just inside the door where staff greet guests and manage tables",
+                    "ja": "入口すぐにある案内カウンター（ここで人数や予約を伝える）",
+                    "ne": "ढोकाभित्रैको रिसेप्सन टेबल जहाँ होस्टले स्वागत गरी सिट मिलाउँछन्",
+                    "zh": "餐厅门口的迎宾登记台（进门后在此报人数或等位）",
+                    "ko": "식당 입구 바로 안쪽에서 직원이 손님을 맞이하고 자리를 배정하는 안내대"
+                  },
+                  "example": "Check in at the host stand when you get here.",
+                  "exampleSpokenText": "Check in at the host stand when you get here.",
+                  "exampleUnderline": "host stand"
+                },
+                {
+                  "id": "l44-vc-3",
+                  "en": "waitlist",
+                  "spokenText": "waitlist",
+                  "shortGloss": {
+                    "ja": "順番待ち",
+                    "ne": "वेटलिस्ट",
+                    "zh": "等位名单",
+                    "ko": "웨이팅 명단"
+                  },
+                  "meaning": {
+                    "en": "the digital queue for the next open table",
+                    "ja": "空席待ちの順番リスト（多くはSMS通知付きのデジタル管理）",
+                    "ne": "टेबल खाली नहुन्जेल नाम टिपाइने पालो सूची",
+                    "zh": "等候空桌的排队名单（多为电子排号）",
+                    "ko": "빈자리가 날 때까지 순서대로 기다리는 대기자 명단"
+                  },
+                  "example": "You're second on the waitlist right now.",
+                  "exampleSpokenText": "You're second on the waitlist right now.",
+                  "exampleUnderline": "waitlist"
+                },
+                {
+                  "id": "l44-vc-2",
+                  "en": "walk-in",
+                  "spokenText": "walk in",
+                  "shortGloss": {
+                    "ja": "予約なし来店",
+                    "ne": "वक-इन",
+                    "zh": "直接进店",
+                    "ko": "워크인"
+                  },
+                  "meaning": {
+                    "en": "arriving to eat without an advance booking",
+                    "ja": "予約なしの来店（ウォークイン）",
+                    "ne": "अग्रिम बुकिङ नगरी सिधै रेस्टुरेन्ट आउने ग्राहक",
+                    "zh": "未提前预约直接进店用餐",
+                    "ko": "사전 예약 없이 바로 방문하는 손님 (워크인)"
+                  },
+                  "example": "We save the bar seats for walk-ins.",
+                  "exampleSpokenText": "We save the bar seats for walk ins.",
+                  "exampleUnderline": "walk-ins"
+                },
+                {
+                  "id": "l44-vc-1",
+                  "en": "party of",
+                  "spokenText": "party of",
+                  "shortGloss": {
+                    "ja": "〜名様",
+                    "ne": "यति जनाको समूह",
+                    "zh": "一行…位",
+                    "ko": "~명 일행"
+                  },
+                  "meaning": {
+                    "en": "a dining group of that size (for example, party of three)",
+                    "ja": "〜名様（レストランでの食事グループの人数を表す言い方）",
+                    "ne": "यति जनाको समूह (रेस्टुरेन्टमा खाना खान आएको टोली)",
+                    "zh": "一行……位（餐厅里用来指代用餐人数）",
+                    "ko": "~명 일행 (식당에서 손님 그룹 인원을 부르는 말)"
+                  },
+                  "example": "Party of three under Chloe, right this way!",
+                  "exampleSpokenText": "Party of three under Chloe, right this way!",
+                  "exampleUnderline": "Party of"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Walking In Without a Booking & Joining the Waitlist",
+        "ja": "予約なしで入店し、順番待ちリストに登録する",
+        "ne": "रिजर्भेसनबिना रेस्टुरेन्ट जाँदा र वेटलिस्टमा नाम टिपाउँदा",
+        "zh": "未预约直接进店并登记短信等位",
+        "ko": "예약 없이 방문해 문자 웨이팅 등록하기"
+      },
+      "shortTitle": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "lead": {
+        "en": "Check the wait time at the host stand, pick patio, bar seating, or a high-top, and join a text waitlist.",
+        "ja": "受付カウンターで待ち時間を確認し、テラス席やバー席・ハイテーブルの希望を伝えてSMS順番待ちに入りましょう。",
+        "ne": "होस्ट स्ट्यान्डमा कुर्ने समय सोध्न, प्याटिओ वा बार सिट रोज्न र मेसेज आउने वेटलिस्टमा नाम टिपाउन अभ्यास गर्नुहोस्।",
+        "zh": "在迎宾台问清等位时间、挑选露台或吧台高脚桌，并登记短信叫号。",
+        "ko": "호스트 스탠드에서 대기 시간을 확인하고 야외 테라스나 바 좌석, 하이 테이블을 고른 뒤 문자 웨이팅을 걸어 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "evening-night",
+      "phraseSceneCaption": {
+        "en": "Stopping by the host stand on a busy night to check the walk-in wait and request the patio.",
+        "ja": "にぎわう夜の受付カウンターで予約なしの待ち時間を聞き、テラス席で順番待ちを入れる場面です。",
+        "ne": "व्यस्त साँझ होस्ट स्ट्यान्डमा कुर्ने समय बुझेर प्याटिओ सिटका लागि नाम टिपाउँदै।",
+        "zh": "在热闹的晚餐时段向迎宾台询问现场等位时间，并登记户外露台座位。",
+        "ko": "붐비는 저녁 시간 호스트 스탠드에서 워크인 대기 시간을 묻고 야외 테라스석을 신청하는 장면이에요."
+      },
+      "phraseSeed": 442,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l44-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l44-cl-1",
+              "situation": {
+                "en": "Greeting the host & checking walk-in availability",
+                "ja": "入口で人数を答え、予約なしの待ち時間を確認する",
+                "ne": "प्रवेशद्वारमा संख्या बताउँदै वक-इन कुर्ने समय सोध्दा",
+                "zh": "进门确认人数并询问无预约等位情况",
+                "ko": "입구에서 인원수 답하고 워크인 대기 시간 확인하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Host asks",
+                "ja": "受付スタッフの質問",
+                "ne": "होस्टको प्रश्न",
+                "zh": "迎宾员问",
+                "ko": "호스트 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l44-p-1",
+                  "en": "Hey! Welcome in - just two today?",
+                  "spokenText": "Hey! Welcome in, just two today?",
+                  "meaning": {
+                    "en": "Greeting the host & checking walk-in availability",
+                    "ja": "いらっしゃいませ！本日はお二人ですか？",
+                    "ne": "नमस्ते, स्वागत छ! आज दुई जना मात्र हो?",
+                    "zh": "嗨，欢迎光临！今天是两位吗？",
+                    "ko": "안녕하세요, 어서 오세요! 오늘 두 분이신가요?"
+                  }
+                },
+                {
+                  "id": "l44-p-2",
+                  "en": "Did you guys have a reservation, or walking in?",
+                  "spokenText": "Did you guys have a reservation, or walking in?",
+                  "meaning": {
+                    "en": "Greeting the host & checking walk-in availability",
+                    "ja": "ご予約はありますか？それとも予約なしですか？",
+                    "ne": "तपाईंहरूको रिजर्भेसन छ कि यत्तिकै आउनुभएको हो?",
+                    "zh": "请问有预约吗，还是直接过来的？",
+                    "ko": "예약하고 오셨나요, 아니면 워크인이신가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l44-r-1",
+                  "en": "Hey! Yeah, table for two, please.",
+                  "spokenText": "Hey! Yeah, table for two, please.",
+                  "tag": {
+                    "en": "Two people",
+                    "ja": "2名",
+                    "ne": "दुई जना",
+                    "zh": "两位",
+                    "ko": "2명"
+                  },
+                  "meaning": {
+                    "en": "Greeting the host & checking walk-in availability",
+                    "ja": "こんにちは！はい、2名でお願いします。",
+                    "ne": "हाय! हजुर, दुई जनाको टेबल दिनुस् न।",
+                    "zh": "嗨！对，麻烦给我们两位的位置。",
+                    "ko": "안녕하세요! 네, 두 명 자리 부탁드려요."
+                  }
+                },
+                {
+                  "id": "l44-r-2",
+                  "en": "Could we get a table for three? Just walking in.",
+                  "spokenText": "Could we get a table for three? Just walking in.",
+                  "tag": {
+                    "en": "Group of 3",
+                    "ja": "3名・予約なし",
+                    "ne": "३ जना वक-इन",
+                    "zh": "三位无预约",
+                    "ko": "3명 워크인"
+                  },
+                  "meaning": {
+                    "en": "Greeting the host & checking walk-in availability",
+                    "ja": "3名なんですが、お席ありますか？予約なしで来ました。",
+                    "ne": "तीन जनाको लागि टेबल पाउन सकिन्छ? हामी यत्तिकै आएका हौँ।",
+                    "zh": "请问有三位的位置吗？我们没预约。",
+                    "ko": "세 명 자리 있을까요? 예약 없이 왔어요."
+                  }
+                },
+                {
+                  "id": "l44-r-3",
+                  "en": "Just walking in tonight - how long is the wait right now?",
+                  "spokenText": "Just walking in tonight, how long is the wait right now?",
+                  "tag": {
+                    "en": "Check wait",
+                    "ja": "待ち時間確認",
+                    "ne": "कुर्ने समय",
+                    "zh": "问等位时长",
+                    "ko": "대기 시간"
+                  },
+                  "meaning": {
+                    "en": "Greeting the host & checking walk-in availability",
+                    "ja": "今夜は予約なしなんですが、今どのくらい待ちますか？",
+                    "ne": "आज यत्तिकै आएका हौँ - अहिले कति बेर कुर्नुपर्ला?",
+                    "zh": "今晚没预约，现在大概需要等多久？",
+                    "ko": "오늘 예약 없이 왔는데 지금 대기 시간이 얼마나 되나요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Say your group size and \"just walking in\" upfront so the host can check availability right away.",
+                "ja": "人数と「予約なし（just walking in）」を最初に伝えると、待ち時間や空席をすぐ案内してもらえます。",
+                "ne": "कति जना हो र \"just walking in\" सुरुमै भनिदिँदा होस्टले तुरुन्तै खाली ठाउँ हेरिदिन्छन्।",
+                "zh": "一开口把人数和“just walking in”说清楚，迎宾员就能马上帮你查等位时间。",
+                "ko": "인원수와 \"just walking in\"을 먼저 말하면 호스트가 바로 자리 상황을 확인해 줘요."
+              }
+            },
+            {
+              "id": "l44-cl-2",
+              "situation": {
+                "en": "Joining a text waitlist & picking your seating area",
+                "ja": "席のエリア（テラス・バー席・ハイテーブル）を選び、SMS待ちに入る",
+                "ne": "बस्ने ठाउँ छान्दै मेसेज वेटलिस्टमा नाम टिपाउँदा",
+                "zh": "选择座位区域并登记短信等位",
+                "ko": "좌석 구역 고르고 문자 웨이팅 걸기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Host offers",
+                "ja": "受付の案内",
+                "ne": "होस्टको विकल्प",
+                "zh": "迎宾员问",
+                "ko": "호스트 안내"
+              },
+              "replyRole": {
+                "en": "Your choice",
+                "ja": "あなたの選び方",
+                "ne": "तपाईंको छनोट",
+                "zh": "你的选择",
+                "ko": "내 선택"
+              },
+              "prompts": [
+                {
+                  "id": "l44-p-3",
+                  "en": "It's a 15-minute waitlist - inside or out on the patio?",
+                  "spokenText": "It's a fifteen minute waitlist, inside or out on the patio?",
+                  "meaning": {
+                    "en": "Joining a text waitlist & picking your seating area",
+                    "ja": "ただいま15分ほどお待ちいただきます。店内とテラス席どちらがよろしいですか？",
+                    "ne": "अहिले १५ मिनेट जति वेटलिस्ट छ - भित्र बस्ने कि बाहिर प्याटिओमा?",
+                    "zh": "现在等位大概十五分钟，想坐室内还是外面露台？",
+                    "ko": "지금 대기 15분 정도 있는데, 실내가 좋으세요 아니면 야외 테라스가 좋으세요?"
+                  }
+                },
+                {
+                  "id": "l44-p-4",
+                  "en": "We have bar seating or a high-top open right now, if you want.",
+                  "spokenText": "We have bar seating or a high top open right now, if you want.",
+                  "meaning": {
+                    "en": "Joining a text waitlist & picking your seating area",
+                    "ja": "よろしければ、今すぐご案内できるカウンター席かハイテーブルが空いていますよ。",
+                    "ne": "चाहनुहुन्छ भने अहिले बार सिट वा अग्लो हाई-टप टेबल खाली छ नि।",
+                    "zh": "如果您愿意的话，现在吧台座位或者高脚桌有空位可以直接坐。",
+                    "ko": "원하시면 지금 바 좌석이나 하이 테이블은 바로 앉으실 수 있어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l44-r-4",
+                  "en": "Out on the patio would be great! Do you text when it's ready?",
+                  "spokenText": "Out on the patio would be great! Do you text when it's ready?",
+                  "tag": {
+                    "en": "Patio + SMS",
+                    "ja": "テラス＆SMS",
+                    "ne": "प्याटिओ र मेसेज",
+                    "zh": "露台+短信",
+                    "ko": "테라스 + 문자"
+                  },
+                  "meaning": {
+                    "en": "Joining a text waitlist & picking your seating area",
+                    "ja": "外のテラス席がいいです！席が空いたらショートメッセージをもらえますか？",
+                    "ne": "बाहिर प्याटिओमा राम्रो हुन्छ! टेबल तयार भएपछि म्यासेज पठाउनुहुन्छ?",
+                    "zh": "坐外面露台太好了！到号了会发短信通知吗？",
+                    "ko": "야외 테라스 자리면 좋겠어요! 자리 준비되면 문자 주시나요?"
+                  }
+                },
+                {
+                  "id": "l44-r-5",
+                  "en": "Yeah, let's put our name down - either works, whichever opens up first!",
+                  "spokenText": "Yeah, let's put our name down, either works, whichever opens up first!",
+                  "tag": {
+                    "en": "Flexible",
+                    "ja": "どちらでもOK",
+                    "ne": "जता भए नि हुने",
+                    "zh": "哪边都行",
+                    "ko": "어디든 괜찮음"
+                  },
+                  "meaning": {
+                    "en": "Joining a text waitlist & picking your seating area",
+                    "ja": "はい、名前をお願いします。店内でもテラスでも、早く空いた方で大丈夫です！",
+                    "ne": "हुन्छ, नाम टिपिदिनुस् न - जता पहिले खाली हुन्छ त्यही दिनुस्!",
+                    "zh": "好的，帮我们登记吧，室内外哪边先有空位就坐哪边！",
+                    "ko": "네, 이름 올려 주세요. 어디든 먼저 비는 자리로 주세요!"
+                  }
+                },
+                {
+                  "id": "l44-r-6",
+                  "en": "Oh, bar seating or a high-top is totally fine with us!",
+                  "spokenText": "Oh, bar seating or a high top is totally fine with us!",
+                  "tag": {
+                    "en": "Seat now",
+                    "ja": "すぐ座る",
+                    "ne": "अहिल्यै बस्ने",
+                    "zh": "直接入座",
+                    "ko": "바로 착석"
+                  },
+                  "meaning": {
+                    "en": "Joining a text waitlist & picking your seating area",
+                    "ja": "あ、カウンター席でもハイテーブルでも全然大丈夫です！",
+                    "ne": "ए, बार सिट वा हाई-टप जे भए नि हामीलाई ठिकै छ!",
+                    "zh": "哦，吧台或者高脚桌我们完全没问题！",
+                    "ko": "아, 바 좌석이나 하이 테이블도 저희는 완전 괜찮아요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Indoor and patio wait times often differ, and bar seating or high-tops frequently seat walk-ins with zero wait.",
+                "ja": "店内とテラスで待ち時間が変わることが多く、バー席やハイテーブルなら並ばずすぐ座れることもよくあります。",
+                "ne": "भित्र र प्याटिओको पालो फरक पर्न सक्छ, अनि बार सिट वा हाई-टपमा प्रायः नकुरी बस्न पाइन्छ।",
+                "zh": "室内和露台等位速度常不一样，而吧台或高脚桌往往不用等就能直接坐下。",
+                "ko": "실내와 테라스는 대기 시간이 다를 때가 많고, 바 좌석이나 하이 테이블은 대기 없이 바로 앉을 수 있는 경우가 많아요."
+              }
+            },
+            {
+              "id": "l44-cl-3",
+              "situation": {
+                "en": "Updating your group size or passing on a long wait",
+                "ja": "人数を増やす・待ち時間が長すぎるときに感じよく見送る",
+                "ne": "संख्या सच्याउँदा वा धेरै कुर्नुपर्दा विनम्र भई निस्कँदा",
+                "zh": "更改人数或等位太久时礼貌改去别家",
+                "ko": "인원수 정정하기 · 대기가 너무 길 때 정중히 거절하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Host says",
+                "ja": "スタッフのひとこと",
+                "ne": "होस्टले भन्दा",
+                "zh": "迎宾员说",
+                "ko": "호스트 말"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l44-p-5",
+                  "en": "Right now it's about an hour wait for a regular table.",
+                  "spokenText": "Right now it's about an hour wait for a regular table.",
+                  "meaning": {
+                    "en": "Updating your group size or passing on a long wait",
+                    "ja": "申し訳ありません、今テーブル席は1時間ほどお待ちいただいています。",
+                    "ne": "अहिले सामान्य टेबलको लागि करिब एक घण्टा कुर्नुपर्ने छ।",
+                    "zh": "现在普通餐桌大概要等一个小时。",
+                    "ko": "지금 일반 테이블은 한 시간 정도 대기하셔야 해요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l44-r-7",
+                  "en": "Ah, we'll try somewhere else tonight - thank you!",
+                  "spokenText": "Ah, we'll try somewhere else tonight, thank you!",
+                  "tag": {
+                    "en": "Pass politely",
+                    "ja": "感じよく断る",
+                    "ne": "नम्र बिदाइ",
+                    "zh": "礼貌婉拒",
+                    "ko": "정중한 거절"
+                  },
+                  "meaning": {
+                    "en": "Updating your group size or passing on a long wait",
+                    "ja": "あ、今夜は別のところに行ってみます。ありがとうございます！",
+                    "ne": "ए, आजलाई हामी अन्तै हेर्छौँ होला - धन्यवाद है!",
+                    "zh": "啊，那我们今晚先去别家看看，谢谢您！",
+                    "ko": "아, 오늘은 다른 곳에 가 볼게요. 감사합니다!"
+                  }
+                },
+                {
+                  "id": "l44-r-8",
+                  "en": "Actually, there'll be four of us total - does that change the wait?",
+                  "spokenText": "Actually, there'll be four of us total, does that change the wait?",
+                  "tag": {
+                    "en": "Update count",
+                    "ja": "人数変更",
+                    "ne": "संख्या फेरिँदा",
+                    "zh": "确认人数",
+                    "ko": "인원 변경"
+                  },
+                  "meaning": {
+                    "en": "Updating your group size or passing on a long wait",
+                    "ja": "実は全部で4名になるのですが、待ち時間は変わりますか？",
+                    "ne": "खासमा हामी जम्मा चार जना हुनेछौँ - यसले कुर्ने समय फरक पार्छ?",
+                    "zh": "其实我们一共会有四个人，这会影响等位时间吗？",
+                    "ko": "사실 저희 총 네 명인데 그러면 대기 시간이 달라질까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "A warm \"we'll try somewhere else tonight\" lets you step out smoothly with zero awkwardness.",
+                "ja": "1時間待ちなどと言われたときも、明るくお礼を添えれば気まずくならずにさっと店を出られます。",
+                "ne": "लामो समय कुर्नुपर्ने सुन्दा मुस्कानका साथ यसो भन्दा असहज नमानी बाहिर निस्कन सजिलो हुन्छ।",
+                "zh": "听到要等一小时也不尴尬，笑着道谢说改去别家就能自然转身离开。",
+                "ko": "대기가 너무 길 때 밝게 인사하고 나오면 서로 민망함 없이 매끄럽게 마무리할 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l44-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Friday Night Walk-In & Text Waitlist",
+            "ja": "金曜の夜に予約なしで入店し、SMS待ちリストに入る",
+            "ne": "शुक्रबार साँझ रिजर्भेसनबिना जाँदा र मेसेज वेटलिस्टमा नाम टिपाउँदा",
+            "zh": "周五晚上直接进店并登记短信等位",
+            "ko": "금요일 저녁 워크인으로 방문해 문자 웨이팅 걸기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Friday evening at a busy neighborhood bistro. Asha and her friend Hannah arrive without a booking, so Asha steps up to the host stand to ask about a table for two.",
+            "ja": "金曜日の夜、にぎわう近所のビストロにて。予約なしで来たアーシャと友人のハナ。アーシャが受付カウンターで2名用の席を尋ねます。",
+            "ne": "शुक्रबार साँझ व्यस्त नजिकैको बिस्ट्रोमा। बुकिङ नगरी आएकी आशा र उनकी साथी हन्ना। आशा होस्ट स्ट्यान्डमा गएर दुई जनाको टेबलबारे सोध्छिन्।",
+            "zh": "周五晚上在一家热闹的街区小馆。阿莎和朋友汉娜没预约就直接过来了，阿莎走到迎宾台询问有没有两人桌。",
+            "ko": "금요일 저녁 붐비는 동네 비스트로. 예약 없이 온 아샤와 친구 한나를 대신해 아샤가 호스트 스탠드에서 2인석을 문의합니다."
+          },
+          "turns": [
+            {
+              "id": "l44-c1-t1",
+              "who": "Asha",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey! Could we get a table for two? Just walking in.",
+              "spokenText": "Hey! Could we get a table for two? Just walking in.",
+              "highlights": [
+                "table for two",
+                "Just walking in"
+              ],
+              "meaning": {
+                "en": "Hey! Could we get a table for two? Just walking in.",
+                "ja": "こんにちは！2名で席をお願いできますか？予約なしです。",
+                "ne": "हाय! दुई जनाको लागि टेबल पाउन सकिन्छ? यत्तिकै आएका हौँ।",
+                "zh": "嗨！请问有两位的桌子吗？我们没预约。",
+                "ko": "안녕하세요! 두 명 자리 있을까요? 예약 없이 왔어요."
+              }
+            },
+            {
+              "id": "l44-c1-t2",
+              "who": "Host",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "It's a 15-minute waitlist, inside or on the patio? Bar seating is open now.",
+              "spokenText": "It's a fifteen minute waitlist, inside or on the patio? Bar seating is open now.",
+              "highlights": [
+                "waitlist",
+                "patio",
+                "Bar seating"
+              ],
+              "meaning": {
+                "en": "It's a 15-minute waitlist, inside or on the patio? Bar seating is open now.",
+                "ja": "15分ほどお待ちいただきますが、店内とテラスどちらがいいですか？カウンター席なら今すぐ空いています。",
+                "ne": "१५ मिनेटको वेटलिस्ट छ, भित्र बस्ने कि प्याटिओमा? बार सिट चाहिँ अहिले नै खाली छ।",
+                "zh": "等位大概十五分钟，坐室内还是露台？吧台座位现在就能直接坐。",
+                "ko": "웨이팅 15분 정도 있는데 실내가 좋으세요, 테라스가 좋으세요? 바 좌석은 지금 바로 가능해요."
+              }
+            },
+            {
+              "id": "l44-c1-t3",
+              "who": "Asha",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Out on the patio would be great! Do you text when it's ready?",
+              "spokenText": "Out on the patio would be great! Do you text when it's ready?",
+              "highlights": [
+                "Out on the patio would be great!",
+                "Do you text when it's ready?"
+              ],
+              "meaning": {
+                "en": "Out on the patio would be great! Do you text when it's ready?",
+                "ja": "外のテラス席がいいです！席が空いたらショートメッセージをもらえますか？",
+                "ne": "बाहिर प्याटिओमा राम्रो हुन्छ! टेबल तयार भएपछि म्यासेज पठाउनुहुन्छ?",
+                "zh": "坐外面露台太好了！到号了会发短信通知吗？",
+                "ko": "야외 테라스 자리면 좋겠어요! 자리 준비되면 문자 주시나요?"
+              }
+            },
+            {
+              "id": "l44-c1-t4",
+              "who": "Host",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yep, we'll text your phone as soon as it opens up!",
+              "spokenText": "Yep, we'll text your phone as soon as it opens up!",
+              "highlights": [],
+              "meaning": {
+                "en": "Yep, we'll text your phone as soon as it opens up!",
+                "ja": "はい、お席が空き次第すぐお電話にメッセージを送りますね！",
+                "ne": "हजुर, टेबल खाली हुनासाथ तपाईंको फोनमा म्यासेज पठाइहाल्छौँ!",
+                "zh": "会的，一腾出空位就马上给您手机发短信！",
+                "ko": "네, 자리 나는 대로 바로 문자 보내 드릴게요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Checking In for Reservations, Late Friends & Booths",
+        "ja": "予約の受付・遅れる友人の連絡・ボックス席のリクエスト",
+        "ne": "रिजर्भेसन चेक-इन, ढिला आउने साथी र बुथ सिट अनुरोध",
+        "zh": "预约签到、朋友晚到说明与请求卡座",
+        "ko": "예약 체크인, 늦는 일행 안내 & 부스석 요청하기"
+      },
+      "shortTitle": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "lead": {
+        "en": "Check in at the host stand under your name, mention a late friend upfront, ask warmly for a booth, or meet friends already seated.",
+        "ja": "受付カウンターで予約名と人数を伝え、遅れて来る友人の共有やボックス席のリクエスト、先に入った友人との合流をスマートにこなしましょう。",
+        "ne": "होस्ट स्ट्यान्डमा नाम र संख्या बताउन, ढिला आउने साथीबारे जानकारी दिन, बुथ सिट माग्न र भित्र बसिसकेका साथी भेट्न अभ्यास गर्नुहोस्।",
+        "zh": "在迎宾台报出预约名字与人数、提前说明朋友在路上、温和请求坐卡座，或进去寻找已入座的朋友。",
+        "ko": "호스트 스탠드에서 예약자 이름과 인원을 말하고, 늦는 일행을 미리 알리거나 부스석 요청, 먼저 온 친구와 합류하기를 연습해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "restaurant-table",
+      "phraseSceneCaption": {
+        "en": "Checking in under your name, letting the host know one friend is five minutes out, and snagging a booth.",
+        "ja": "予約名を伝え、もう1人がすぐ着くことを共有しつつボックス席をお願いする場面です。",
+        "ne": "आफ्नो नाममा चेक-इन गर्दै एक जना साथी आउँदै गरेको बताएर बुथ सिट माग्दै।",
+        "zh": "报名字办理预约入座，提前说明还有一位朋友马上到并询问能否坐卡座。",
+        "ko": "예약자 이름을 말하고 한 명이 곧 도착한다고 알린 뒤 부스석을 요청하는 장면이에요."
+      },
+      "phraseSeed": 443,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l44-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l44-cl-4",
+              "situation": {
+                "en": "Checking in at the door with a reservation",
+                "ja": "入口の受付で予約名を伝えてチェックインする",
+                "ne": "ढोकामा रिजर्भेसनको नाम बताएर चेक-इन गर्दा",
+                "zh": "到店在迎宾台报出预约名字签到",
+                "ko": "입구에서 예약자 이름 말하고 체크인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you say",
+                "ja": "あなたの切り出し",
+                "ne": "तपाईंले भन्ने कुरा",
+                "zh": "你的开口",
+                "ko": "내가 먼저 말하기"
+              },
+              "replyRole": {
+                "en": "Host replies",
+                "ja": "スタッフの返し",
+                "ne": "होस्टको जवाफ",
+                "zh": "迎宾员回应",
+                "ko": "호스트 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l44-p-6",
+                  "en": "Hi! We have a 7:00 reservation under Sam, party of three.",
+                  "spokenText": "Hi! We have a seven o'clock reservation under Sam, party of three.",
+                  "meaning": {
+                    "en": "Checking in at the door with a reservation",
+                    "ja": "こんにちは！7時にサムで予約している3名です。",
+                    "ne": "हाय! हाम्रो ७ बजे सामको नाममा तीन जनाको रिजर्भेसन छ।",
+                    "zh": "您好！我们订了七点的位子，名字是 Sam，一共三位。",
+                    "ko": "안녕하세요! 7시에 샘 이름으로 세 명 예약했어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l44-r-9",
+                  "en": "Got it! Is everyone in your group here tonight?",
+                  "spokenText": "Got it! Is everyone in your group here tonight?",
+                  "meaning": {
+                    "en": "Checking in at the door with a reservation",
+                    "ja": "確認できました！皆さまお揃いですか？",
+                    "ne": "ल भेटियो! तपाईंको समूहका सबै जना आइपुग्नुभयो?",
+                    "zh": "查到啦！请问各位都到齐了吗？",
+                    "ko": "확인됐어요! 일행분들 다 오셨나요?"
+                  }
+                },
+                {
+                  "id": "l44-r-9b",
+                  "en": "Perfect, your table is ready - right this way!",
+                  "spokenText": "Perfect, your table is ready, right this way!",
+                  "meaning": {
+                    "en": "Checking in at the door with a reservation",
+                    "ja": "かしこまりました、お席のご用意ができています。こちらへどうぞ！",
+                    "ne": "एकदम ठिक छ, तपाईंको टेबल तयार छ - यताबाट आउनुस्!",
+                    "zh": "好的，您的座位已经准备好了，这边请！",
+                    "ko": "네, 자리 준비되어 있습니다. 이쪽으로 오세요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Give time, name, and party size in one breath so the host can pull up your reservation fast.",
+                "ja": "時間・名前・人数（party of...）をひと続きで伝えると、受付ですぐに予約を見つけてもらえます。",
+                "ne": "समय, नाम र कति जना भन्ने कुरा एकै वाक्यमा बताउँदा होस्टले तुरुन्तै बुकिङ भेट्टाउँछन्।",
+                "zh": "把时间、名字和人数一口气报清楚，迎宾员马上就能查到您的预订。",
+                "ko": "시간, 이름, 인원수를 한 번에 말하면 호스트가 바로 예약을 확인할 수 있어요."
+              }
+            },
+            {
+              "id": "l44-cl-4b",
+              "situation": {
+                "en": "Booking a table ahead or for a big group",
+                "ja": "事前に予約を入れる、または大人数の席を相談する",
+                "ne": "अगाडि नै टेबल बुक गर्दा वा ठूलो समूहको लागि सोध्दा",
+                "zh": "提前预订餐位或询问多人聚餐安排",
+                "ko": "미리 테이블 예약하기 · 단체석 가능 여부 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you ask",
+                "ja": "あなたの問い合わせ",
+                "ne": "तपाईंको सोधपुछ",
+                "zh": "你的询问",
+                "ko": "예약 문의하기"
+              },
+              "replyRole": {
+                "en": "Host replies",
+                "ja": "スタッフの返し",
+                "ne": "होस्टको जवाफ",
+                "zh": "迎宾员回应",
+                "ko": "호스트 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l44-p-7",
+                  "en": "I'd like to make a reservation for four this Friday at seven.",
+                  "spokenText": "I'd like to make a reservation for four this Friday at seven.",
+                  "tag": {
+                    "en": "Book ahead",
+                    "ja": "事前予約",
+                    "ne": "अगाडि बुक",
+                    "zh": "提前订位",
+                    "ko": "사전 예약"
+                  },
+                  "meaning": {
+                    "en": "Booking a table ahead or for a big group",
+                    "ja": "今週金曜の7時に4名で予約をお願いしたいのですが。",
+                    "ne": "यो शुक्रबार साँझ ७ बजे चार जनाको लागि रिजर्भेसन गर्न चाहन्थेँ।",
+                    "zh": "我想预订本周五晚上七点四位的位置。",
+                    "ko": "이번 주 금요일 7시에 네 명 예약하고 싶어요."
+                  }
+                },
+                {
+                  "id": "l44-p-8",
+                  "en": "Can you accommodate a party of eight tonight?",
+                  "spokenText": "Can you accommodate a party of eight tonight?",
+                  "tag": {
+                    "en": "Big group",
+                    "ja": "大人数",
+                    "ne": "ठूलो समूह",
+                    "zh": "多人聚餐",
+                    "ko": "단체 인원"
+                  },
+                  "meaning": {
+                    "en": "Booking a table ahead or for a big group",
+                    "ja": "今夜8名のグループでも席を用意してもらえますか？",
+                    "ne": "आज साँझ आठ जनाको समूहलाई ठाउँ मिलाउन सकिन्छ?",
+                    "zh": "请问今晚能安排得下八个人的聚餐吗？",
+                    "ko": "오늘 저녁 여덟 명 일행도 자리 안내가 가능할까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l44-r-10",
+                  "en": "Yes, we can set that up for you right away!",
+                  "spokenText": "Yes, we can set that up for you right away!",
+                  "meaning": {
+                    "en": "Booking a table ahead or for a big group",
+                    "ja": "はい、すぐにお席をお取りできますよ！",
+                    "ne": "हजुर, हामी अहिल्यै त्यो व्यवस्था मिलाइदिन सक्छौँ!",
+                    "zh": "没问题，我们马上就能为您安排好！",
+                    "ko": "네, 바로 자리 잡아 드릴 수 있어요!"
+                  }
+                },
+                {
+                  "id": "l44-r-10b",
+                  "en": "Let me check our table availability for that time.",
+                  "spokenText": "Let me check our table availability for that time.",
+                  "meaning": {
+                    "en": "Booking a table ahead or for a big group",
+                    "ja": "そのお時間で空いているお席を確認いたしますね。",
+                    "ne": "त्यो समयमा खाली टेबल छ कि हेरिदिन्छु है।",
+                    "zh": "我帮您查一下那个时间段有没有合适的桌位。",
+                    "ko": "그 시간대에 가능한 자리가 있는지 확인해 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Include date, time, and group size upfront; for 6+ guests, \"Can you accommodate a party of...\" sounds natural on the phone.",
+                "ja": "日時と人数を最初に伝え、6人以上のときは \"Can you accommodate a party of...\" と聞くと電話でも自然です。",
+                "ne": "मिति, समय र संख्या सुरुमै भन्नुहोस्; ६ जनाभन्दा बढी हुँदा \"Can you accommodate a party of...\" भन्नु स्वाभाविक सुनिन्छ।",
+                "zh": "先报日期、时间和人数；超过6人的大桌在电话里问“Can you accommodate a party of...”非常地道。",
+                "ko": "날짜, 시간, 인원을 먼저 말하고 6명 이상일 때는 \"Can you accommodate a party of...\"라고 물으면 자연스러워요."
+              }
+            },
+            {
+              "id": "l44-cl-5",
+              "situation": {
+                "en": "Mentioning a late friend & requesting a booth warmly",
+                "ja": "遅れる友人の共有・希望の席をやんわり頼む",
+                "ne": "ढिला आउने साथीबारे बताउँदै बुथ सिट वा भित्री सिट माग्दा",
+                "zh": "说明同伴马上到并温和请求坐卡座或室内",
+                "ko": "늦는 일행 알리기 & 부드럽게 부스석 · 실내석 요청하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Host asks",
+                "ja": "スタッフの確認",
+                "ne": "होस्टले सोध्दा",
+                "zh": "迎宾员问",
+                "ko": "호스트 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l44-p-9",
+                  "en": "Welcome in! Is everyone in your group here tonight?",
+                  "spokenText": "Welcome in! Is everyone in your group here tonight?",
+                  "meaning": {
+                    "en": "Mentioning a late friend & requesting a booth warmly",
+                    "ja": "いらっしゃいませ！今夜はお揃いですか？",
+                    "ne": "स्वागत छ! तपाईंको समूहका सबै जना आइसक्नुभयो?",
+                    "zh": "欢迎光临！今晚几位都到齐了吗？",
+                    "ko": "어서 오세요! 일행분들 다 도착하셨나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l44-r-11",
+                  "en": "One more is on the way, she'll be here in five minutes.",
+                  "spokenText": "One more is on the way, she'll be here in five minutes.",
+                  "tag": {
+                    "en": "Friend late",
+                    "ja": "1人遅れ",
+                    "ne": "साथी बाटोमा",
+                    "zh": "有人在路上",
+                    "ko": "한 명 곧 도착"
+                  },
+                  "meaning": {
+                    "en": "Mentioning a late friend & requesting a booth warmly",
+                    "ja": "あと1人向かっているところで、5分くらいで着きます。",
+                    "ne": "अर्को एक जना बाटोमा छिन्, पाँच मिनेटमा आइपुग्छिन्।",
+                    "zh": "还有一位在路上，她五分钟就到。",
+                    "ko": "한 명 더 오고 있는데 5분이면 도착해요."
+                  }
+                },
+                {
+                  "id": "l44-r-12",
+                  "en": "Is there any chance we could grab a booth?",
+                  "spokenText": "Is there any chance we could grab a booth?",
+                  "tag": {
+                    "en": "Ask for booth",
+                    "ja": "ボックス席希望",
+                    "ne": "बुथ सिट अनुरोध",
+                    "zh": "想坐卡座",
+                    "ko": "부스석 요청"
+                  },
+                  "meaning": {
+                    "en": "Mentioning a late friend & requesting a booth warmly",
+                    "ja": "もし空いていたら、ボックス席にしていただくことはできますか？",
+                    "ne": "कुनै खाली छ भने हामीले बुथ सिट पाउन सक्छौँ कि?",
+                    "zh": "请问有没有可能给我们安排个卡座？",
+                    "ko": "혹시 가능하면 부스석으로 앉을 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l44-r-13",
+                  "en": "Could we sit inside if anything's open?",
+                  "spokenText": "Could we sit inside if anything's open?",
+                  "tag": {
+                    "en": "Prefer inside",
+                    "ja": "店内希望",
+                    "ne": "भित्र बस्ने",
+                    "zh": "想坐室内",
+                    "ko": "실내 희망"
+                  },
+                  "meaning": {
+                    "en": "Mentioning a late friend & requesting a booth warmly",
+                    "ja": "もし空いていれば、店内の席にできますか？",
+                    "ne": "खाली छ भने भित्रपट्टि बस्न मिल्छ कि?",
+                    "zh": "如果里面有空位的话，我们能坐室内吗？",
+                    "ko": "자리 비어 있는 곳 있으면 실내에 앉아도 될까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Is there any chance...\" asks warmly without sounding demanding, and sharing a late friend's ETA upfront helps the host seat you smoothly.",
+                "ja": "\"Is there any chance...\" なら押しつけがましくなく希望を伝えられ、遅れる友人の到着目安も先に言うと案内がスムーズです。",
+                "ne": "\"Is there any chance...\" ले नम्रतापूर्वक अनुरोध गर्न मद्दत गर्छ र साथी आइपुग्ने समय सुरुमै भनिदिँदा बसाउन सजिलो हुन्छ।",
+                "zh": "用“Is there any chance...”语气礼貌不生硬；提前告知朋友几分钟后到，领位员更好安排。",
+                "ko": "\"Is there any chance...\"로 말하면 부담 없이 정중하게 들리고, 늦는 일행 도착 예정 시간을 먼저 말하면 안내받기 편해요."
+              }
+            },
+            {
+              "id": "l44-cl-6",
+              "situation": {
+                "en": "Meeting friends who are already seated",
+                "ja": "すでに席に着いている友人と合流する",
+                "ne": "भित्र बसिसकेका साथीहरूलाई भेट्न जाँदा",
+                "zh": "进店寻找已经入座的朋友",
+                "ko": "이미 자리에 앉아 있는 일행과 합류하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You tell the host",
+                "ja": "あなたの一言",
+                "ne": "तपाईंले भन्ने कुरा",
+                "zh": "你向迎宾说明",
+                "ko": "호스트에게 말하기"
+              },
+              "replyRole": {
+                "en": "Host replies",
+                "ja": "スタッフの返し",
+                "ne": "होस्टको जवाफ",
+                "zh": "迎宾员回应",
+                "ko": "호스트 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l44-p-10",
+                  "en": "Hey! I'm actually meeting friends who are already here.",
+                  "spokenText": "Hey! I'm actually meeting friends who are already here.",
+                  "meaning": {
+                    "en": "Meeting friends who are already seated",
+                    "ja": "こんにちは！先に来ている友人と待ち合わせなんです。",
+                    "ne": "हाय! म पहिले नै यहाँ आइसकेका साथीहरूलाई भेट्न आएको हुँ।",
+                    "zh": "嗨！我是来找朋友的，他们已经到了。",
+                    "ko": "안녕하세요! 먼저 와 있는 친구들이랑 만나기로 해서요."
+                  }
+                },
+                {
+                  "id": "l44-p-11",
+                  "en": "Do you mind if I take a quick look around for them?",
+                  "spokenText": "Do you mind if I take a quick look around for them?",
+                  "meaning": {
+                    "en": "Meeting friends who are already seated",
+                    "ja": "中を少し見て探してもいいですか？",
+                    "ne": "म भित्र एकछिन हेरेर उनीहरूलाई खोज्दा हुन्छ?",
+                    "zh": "我可以进去找一下他们吗？",
+                    "ko": "안쪽에서 잠깐 둘러보고 찾아봐도 될까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l44-r-14",
+                  "en": "Of course, go right on in!",
+                  "spokenText": "Of course, go right on in!",
+                  "meaning": {
+                    "en": "Meeting friends who are already seated",
+                    "ja": "もちろんです、そのままどうぞお入りください！",
+                    "ne": "अवश्य, भित्र जानुभए हुन्छ!",
+                    "zh": "当然可以，请直接进去吧！",
+                    "ko": "물론이죠, 편하게 들어가세요!"
+                  }
+                },
+                {
+                  "id": "l44-r-15",
+                  "en": "No problem, what name are they under?",
+                  "spokenText": "No problem, what name are they under?",
+                  "meaning": {
+                    "en": "Meeting friends who are already seated",
+                    "ja": "大丈夫ですよ、お友達はどなたのお名前ですか？",
+                    "ne": "केही समस्या छैन, कसको नाममा बस्नुभएको छ?",
+                    "zh": "没问题，请问他们用谁的名字订的位？",
+                    "ko": "네, 일행분 성함이 어떻게 되실까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying this at the host stand instead of walking straight past explains why you're heading into the dining room.",
+                "ja": "受付を素通りせず一言かけることで、気持ちよく客席へ入れます。",
+                "ne": "होस्ट स्ट्यान्ड पार गर्नुअघि यसो भन्दा किन भित्र जाँदै हुनुहुन्छ भन्ने स्पष्ट हुन्छ।",
+                "zh": "走过迎宾台前先打声招呼说明是找朋友，礼貌又自然。",
+                "ko": "호스트 스탠드를 그냥 지나치지 않고 먼저 말해 주면 자연스럽게 홀 안으로 들어갈 수 있어요."
+              }
+            },
+            {
+              "id": "l44-cl-7",
+              "situation": {
+                "en": "Getting seated & thanking the host",
+                "ja": "席に案内してもらったときに気持ちよくお礼を言う",
+                "ne": "टेबलमा पुर्‍याइदिँदा धन्यवाद भन्दा",
+                "zh": "迎宾员领位入座时微笑道谢",
+                "ko": "자리 안내받으며 인사하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Host leads you",
+                "ja": "スタッフの案内",
+                "ne": "होस्टको मार्गदर्शन",
+                "zh": "迎宾员带位",
+                "ko": "호스트 안내"
+              },
+              "replyRole": {
+                "en": "Warm reply",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l44-p-12",
+                  "en": "This corner booth just opened - right this way!",
+                  "spokenText": "This corner booth just opened, right this way!",
+                  "meaning": {
+                    "en": "Getting seated & thanking the host",
+                    "ja": "ちょうど角のボックス席が空きました。こちらへどうぞ！",
+                    "ne": "यो कुनाको बुथ भर्खरै खाली भयो - यताबाट आउनुस्!",
+                    "zh": "角落这个卡座刚腾出来，这边请！",
+                    "ko": "마침 코너 부스석이 방금 비었네요. 이쪽으로 오세요!"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l44-r-16",
+                  "en": "Awesome, thank you so much!",
+                  "spokenText": "Awesome, thank you so much!",
+                  "meaning": {
+                    "en": "Getting seated & thanking the host",
+                    "ja": "最高です、ありがとうございます！",
+                    "ne": "बढिया, धेरै-धेरै धन्यवाद!",
+                    "zh": "太棒了，非常感谢！",
+                    "ko": "좋네요, 정말 감사합니다!"
+                  }
+                },
+                {
+                  "id": "l44-r-17",
+                  "en": "Perfect, thanks!",
+                  "spokenText": "Perfect, thanks!",
+                  "meaning": {
+                    "en": "Getting seated & thanking the host",
+                    "ja": "ぴったりです、ありがとう！",
+                    "ne": "एकदम ठिक छ, धन्यवाद!",
+                    "zh": "太好了，谢谢！",
+                    "ko": "딱 좋아요, 감사합니다!"
+                  }
+                }
+              ]
+            }
+          ],
+          "note": {
+            "en": "Busy restaurants often wait until everyone in your group arrives before seating you, so mentioning \"One more is on the way\" upfront avoids awkward surprises. Also, when a host says \"party of four,\" **party** simply means your dining group, not a celebration.",
+            "ja": "混雑しているレストランでは全員が揃ってから席へ案内されることも多いため、最初に **One more is on the way** と伝えておくと安心です。また、受付で聞く **party of four** の **party** はパーティー（お祝い）ではなく「4名様（グループ）」という意味です。",
+            "ne": "व्यस्त रेस्टुरेन्टहरूमा प्रायः समूहका सबै जना आइपुगेपछि मात्र टेबलमा बसाइन्छ, त्यसैले सुरुमै **One more is on the way** भन्दा सहज हुन्छ। साथै, होस्टले **party of four** भन्दा **party** को अर्थ उत्सव नभई चार जनाको समूह मात्र हो।",
+            "zh": "繁忙的餐厅通常会等全员到齐才带位，所以进门先说一句 **One more is on the way** 能避免尴尬。另外，领位员说的 **party of four** 里的 **party** 只是指“一行四人”，不是庆祝派对的意思。",
+            "ko": "붐비는 레스토랑은 일행이 모두 모여야 자리를 안내해 주는 경우가 많으니 처음에 **One more is on the way**라고 미리 말하면 매끄러워요. 또 호스트가 말하는 **party of four**에서 **party**는 축하 파티가 아니라 단순히 '4인 일행'이라는 뜻이에요."
+          }
+        },
+        {
+          "kind": "conversation",
+          "id": "l44-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Next Weekend: Reservation Check-In & Snagging a Booth",
+            "ja": "翌週末：予約の受付と角のボックス席のリクエスト",
+            "ne": "अर्को साताको अन्त्य: रिजर्भेसन चेक-इन र कुनाको बुथ सिट",
+            "zh": "下个周末：预约签到并顺利换到卡座",
+            "ko": "다음 주 주말: 예약 체크인 후 코너 부스석 얻기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "The following Saturday night, back at the same bistro with a reservation this time. Asha and Hannah arrive on time while their third friend is running five minutes late, so Asha checks in at the host stand.",
+            "ja": "翌週の土曜夜、今度は予約をして同じビストロへ。アーシャとハナは時間通りに到着し、もう1人の友人が5分ほど遅れるため、アーシャが受付台でチェックインします。",
+            "ne": "अर्को शनिबार साँझ, यसपालि बुकिङसहित त्यही बिस्ट्रोमा। आशा र हन्ना समयमै आइपुग्छन् र तेस्री साथी पाँच मिनेट ढिला हुने भएकाले आशा होस्ट स्ट्यान्डमा चेक-इन गर्छिन्।",
+            "zh": "下周六晚上，这次提前订好了位子再次来到同一家小馆。阿莎和汉娜准时到达，第三位朋友晚五分钟到，阿莎便先在迎宾台办理签到。",
+            "ko": "다음 주 토요일 밤, 이번엔 예약을 하고 다시 찾은 같은 비스트로. 아샤와 한나는 제시간에 도착했고 나머지 일행 한 명이 5분 늦어 아샤가 호스트 스탠드에서 먼저 체크인합니다."
+          },
+          "turns": [
+            {
+              "id": "l44-c2-t1",
+              "who": "Asha",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi! We have a 7:00 reservation under Asha, party of three.",
+              "spokenText": "Hi! We have a seven o'clock reservation under Asha, party of three.",
+              "highlights": [
+                "We have a 7:00 reservation",
+                "party of"
+              ],
+              "meaning": {
+                "en": "Hi! We have a 7:00 reservation under Asha, party of three.",
+                "ja": "こんにちは！7時にアーシャで予約している3名です。",
+                "ne": "हाय! हाम्रो ७ बजे आशाको नाममा तीन जनाको रिजर्भेसन छ।",
+                "zh": "您好！我们订了七点的位子，名字是阿莎，一共三位。",
+                "ko": "안녕하세요! 7시에 아샤 이름으로 세 명 예약했어요."
+              }
+            },
+            {
+              "id": "l44-c2-t2",
+              "who": "Host",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Welcome in! Is everyone in your group here tonight?",
+              "spokenText": "Welcome in! Is everyone in your group here tonight?",
+              "highlights": [],
+              "meaning": {
+                "en": "Welcome in! Is everyone in your group here tonight?",
+                "ja": "いらっしゃいませ！皆さまお揃いですか？",
+                "ne": "स्वागत छ! तपाईंको समूहका सबै जना आइपुग्नुभयो?",
+                "zh": "欢迎光临！请问几位都到齐了吗？",
+                "ko": "어서 오세요! 일행분들 다 도착하셨나요?"
+              }
+            },
+            {
+              "id": "l44-c2-t3",
+              "who": "Asha",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "One more is on the way. Is there any chance we could grab a booth?",
+              "spokenText": "One more is on the way. Is there any chance we could grab a booth?",
+              "highlights": [
+                "One more is on the way",
+                "Is there any chance we could grab a booth?"
+              ],
+              "meaning": {
+                "en": "One more is on the way. Is there any chance we could grab a booth?",
+                "ja": "あと1人向かっています。もし空いていたらボックス席にできますか？",
+                "ne": "अर्को एक जना बाटोमा आउँदै छिन्। खाली छ भने बुथ सिट पाउन सकिन्छ कि?",
+                "zh": "还有一位在路上。请问有没有可能给我们安排个卡座？",
+                "ko": "한 명 더 오고 있어요. 혹시 가능하면 부스석으로 앉을 수 있을까요?"
+              }
+            },
+            {
+              "id": "l44-c2-t4",
+              "who": "Host",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Of course! This corner booth just opened - right this way.",
+              "spokenText": "Of course! This corner booth just opened, right this way.",
+              "highlights": [
+                "booth"
+              ],
+              "meaning": {
+                "en": "Of course! This corner booth just opened - right this way.",
+                "ja": "もちろんです！ちょうど角のボックス席が空きました。こちらへどうぞ。",
+                "ne": "भइहाल्छ नि! यो कुनाको बुथ भर्खरै खाली भयो - यताबाट आउनुस्।",
+                "zh": "当然可以！角落这个卡座刚腾出来，这边请。",
+                "ko": "그럼요! 마침 코너 부스석이 방금 비었네요. 이쪽으로 오세요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l44-vc-4",
+      "en": "A booth just opened up in the corner.",
+      "spokenText": "A booth just opened up in the corner.",
+      "practiceKind": "vocab",
+      "vocabWord": "booth",
+      "vocabWordSpoken": "booth",
+      "vocabShortGloss": {
+        "ja": "ボックス席",
+        "ne": "बुथ सिट",
+        "zh": "卡座",
+        "ko": "부스석"
+      },
+      "vocabMeaningEn": "a cushioned bench table tucked along the wall",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "booth",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Seating & Bookings",
+        "ja": "席と予約の単語",
+        "ne": "सिट र बुकिङ",
+        "zh": "座位与订位词",
+        "ko": "좌석·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: booth",
+        "ja": "重要単語：booth",
+        "ne": "मुख्य शब्द: booth",
+        "zh": "核心词汇：booth",
+        "ko": "핵심 단어: booth"
+      },
+      "meaning": {
+        "en": "a cushioned bench table tucked along the wall",
+        "ja": "壁際のクッション付きベンチ席（ボックス席）",
+        "ne": "भित्ताछेउको गद्दा भएको आरामदायी बेन्च टेबल",
+        "zh": "靠墙带软垫长椅的卡座",
+        "ko": "벽 쪽에 쿠션 벤치가 마주 보고 있는 부스 좌석"
+      },
+      "scene": "restaurant-table",
+      "seed": 44,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-vp-2",
+      "en": "Hey! Could we get a table for two, please?",
+      "spokenText": "Hey! Could we get a table for two, please?",
+      "practiceKind": "vocab",
+      "vocabWord": "table for two",
+      "vocabWordSpoken": "table for two",
+      "vocabShortGloss": {
+        "ja": "2名用テーブル",
+        "ne": "दुई जनाको टेबल",
+        "zh": "两人桌",
+        "ko": "2인 테이블"
+      },
+      "vocabMeaningEn": "a dining table sized for two people",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "table for two",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Seating & Bookings",
+        "ja": "席と予約の単語",
+        "ne": "सिट र बुकिङ",
+        "zh": "座位与订位词",
+        "ko": "좌석·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: table for two",
+        "ja": "重要単語：table for two",
+        "ne": "मुख्य शब्द: table for two",
+        "zh": "核心词汇：table for two",
+        "ko": "핵심 단어: table for two"
+      },
+      "meaning": {
+        "en": "a dining table sized for two people",
+        "ja": "2人掛けの標準テーブル（2名分の席）",
+        "ne": "दुई जनाका लागि मिल्ने सानो डाइनिङ टेबल",
+        "zh": "适合两位客人用餐的两人桌",
+        "ko": "두 사람이 앉을 수 있는 2인용 테이블"
+      },
+      "scene": "restaurant-table",
+      "seed": 45,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-vc-5",
+      "en": "The patio has space heaters turned on tonight.",
+      "spokenText": "The patio has space heaters turned on tonight.",
+      "practiceKind": "vocab",
+      "vocabWord": "patio",
+      "vocabWordSpoken": "patio",
+      "vocabShortGloss": {
+        "ja": "テラス席",
+        "ne": "प्याटिओ सिट",
+        "zh": "户外露台",
+        "ko": "야외 테라스"
+      },
+      "vocabMeaningEn": "the outdoor seating section",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "patio",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Seating & Bookings",
+        "ja": "席と予約の単語",
+        "ne": "सिट र बुकिङ",
+        "zh": "座位与订位词",
+        "ko": "좌석·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: patio",
+        "ja": "重要単語：patio",
+        "ne": "मुख्य शब्द: patio",
+        "zh": "核心词汇：patio",
+        "ko": "핵심 단어: patio"
+      },
+      "meaning": {
+        "en": "the outdoor seating section",
+        "ja": "屋外のテラス席エリア",
+        "ne": "रेस्टुरेन्टको बाहिरी खुला बस्ने ठाउँ",
+        "zh": "餐厅的户外露台用餐区",
+        "ko": "식당의 야외 테라스 좌석 구역"
+      },
+      "scene": "restaurant-table",
+      "seed": 46,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-vp-4",
+      "en": "We have bar seating open right now if you want.",
+      "spokenText": "We have bar seating open right now if you want.",
+      "practiceKind": "vocab",
+      "vocabWord": "bar seating",
+      "vocabWordSpoken": "bar seating",
+      "vocabShortGloss": {
+        "ja": "カウンター席",
+        "ne": "बार सिट",
+        "zh": "吧台座位",
+        "ko": "바 좌석"
+      },
+      "vocabMeaningEn": "stools along the bar counter, often open to walk-ins with little or no wait",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "bar seating",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Seating & Bookings",
+        "ja": "席と予約の単語",
+        "ne": "सिट र बुकिङ",
+        "zh": "座位与订位词",
+        "ko": "좌석·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: bar seating",
+        "ja": "重要単語：bar seating",
+        "ne": "मुख्य शब्द: bar seating",
+        "zh": "核心词汇：bar seating",
+        "ko": "핵심 단어: bar seating"
+      },
+      "meaning": {
+        "en": "stools along the bar counter, often open to walk-ins with little or no wait",
+        "ja": "バーカウンター沿いの席（予約なしでもすぐ座れることが多い）",
+        "ne": "बार काउन्टरछेउको सिट (प्रायः नकुरी बस्न पाइने)",
+        "zh": "吧台高脚凳座位（很多时候无需预约直接入座）",
+        "ko": "바 카운터 앞 스툴 좌석 (워크인으로 대기 없이 바로 앉기 좋은 자리)"
+      },
+      "scene": "restaurant-table",
+      "seed": 47,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-vp-5",
+      "en": "Would a high-top near the window work for you?",
+      "spokenText": "Would a high top near the window work for you?",
+      "practiceKind": "vocab",
+      "vocabWord": "high-top",
+      "vocabWordSpoken": "high top",
+      "vocabShortGloss": {
+        "ja": "ハイテーブル",
+        "ne": "अग्लो टेबल",
+        "zh": "高脚桌",
+        "ko": "하이 테이블"
+      },
+      "vocabMeaningEn": "a tall table paired with barstools instead of regular low chairs",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "high-top",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Seating & Bookings",
+        "ja": "席と予約の単語",
+        "ne": "सिट र बुकिङ",
+        "zh": "座位与订位词",
+        "ko": "좌석·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: high-top",
+        "ja": "重要単語：high-top",
+        "ne": "मुख्य शब्द: high-top",
+        "zh": "核心词汇：high-top",
+        "ko": "핵심 단어: high-top"
+      },
+      "meaning": {
+        "en": "a tall table paired with barstools instead of regular low chairs",
+        "ja": "高めのスツールに座る背の高いテーブル席",
+        "ne": "सामान्य कुर्सीको सट्टा अग्लो स्टुलमा बसिने अग्लो टेबल",
+        "zh": "配高脚凳的酒吧式高脚餐桌",
+        "ko": "일반 낮은 의자 대신 높은 스툴에 앉는 키 큰 테이블"
+      },
+      "scene": "restaurant-table",
+      "seed": 48,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-vp-6",
+      "en": "We have a 7:00 reservation under Sam.",
+      "spokenText": "We have a seven o'clock reservation under Sam.",
+      "practiceKind": "vocab",
+      "vocabWord": "reservation",
+      "vocabWordSpoken": "reservation",
+      "vocabShortGloss": {
+        "ja": "事前予約",
+        "ne": "रिजर्भेसन",
+        "zh": "提前预订",
+        "ko": "사전 예약"
+      },
+      "vocabMeaningEn": "a table booked ahead of time under your name for a set hour",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "reservation",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Seating & Bookings",
+        "ja": "席と予約の単語",
+        "ne": "सिट र बुकिङ",
+        "zh": "座位与订位词",
+        "ko": "좌석·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: reservation",
+        "ja": "重要単語：reservation",
+        "ne": "मुख्य शब्द: reservation",
+        "zh": "核心词汇：reservation",
+        "ko": "핵심 단어: reservation"
+      },
+      "meaning": {
+        "en": "a table booked ahead of time under your name for a set hour",
+        "ja": "日時と名前を指定して事前に押さえておく席の予約",
+        "ne": "तोकिएको समय र नाममा अगाडि नै बुक गरिएको टेबल",
+        "zh": "提前按时间与姓名预订好的餐位",
+        "ko": "이름과 시간을 정해 미리 잡아 둔 테이블 예약"
+      },
+      "scene": "restaurant-table",
+      "seed": 49,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-vp-7",
+      "en": "Check in at the host stand when you get here.",
+      "spokenText": "Check in at the host stand when you get here.",
+      "practiceKind": "vocab",
+      "vocabWord": "host stand",
+      "vocabWordSpoken": "host stand",
+      "vocabShortGloss": {
+        "ja": "受付台",
+        "ne": "होस्ट स्ट्यान्ड",
+        "zh": "迎宾台",
+        "ko": "호스트 스탠드"
+      },
+      "vocabMeaningEn": "the front podium just inside the door where staff greet guests and manage tables",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "host stand",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Seating & Bookings",
+        "ja": "席と予約の単語",
+        "ne": "सिट र बुकिङ",
+        "zh": "座位与订位词",
+        "ko": "좌석·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: host stand",
+        "ja": "重要単語：host stand",
+        "ne": "मुख्य शब्द: host stand",
+        "zh": "核心词汇：host stand",
+        "ko": "핵심 단어: host stand"
+      },
+      "meaning": {
+        "en": "the front podium just inside the door where staff greet guests and manage tables",
+        "ja": "入口すぐにある案内カウンター（ここで人数や予約を伝える）",
+        "ne": "ढोकाभित्रैको रिसेप्सन टेबल जहाँ होस्टले स्वागत गरी सिट मिलाउँछन्",
+        "zh": "餐厅门口的迎宾登记台（进门后在此报人数或等位）",
+        "ko": "식당 입구 바로 안쪽에서 직원이 손님을 맞이하고 자리를 배정하는 안내대"
+      },
+      "scene": "restaurant-table",
+      "seed": 50,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-vc-3",
+      "en": "You're second on the waitlist right now.",
+      "spokenText": "You're second on the waitlist right now.",
+      "practiceKind": "vocab",
+      "vocabWord": "waitlist",
+      "vocabWordSpoken": "waitlist",
+      "vocabShortGloss": {
+        "ja": "順番待ち",
+        "ne": "वेटलिस्ट",
+        "zh": "等位名单",
+        "ko": "웨이팅 명단"
+      },
+      "vocabMeaningEn": "the digital queue for the next open table",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "waitlist",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Seating & Bookings",
+        "ja": "席と予約の単語",
+        "ne": "सिट र बुकिङ",
+        "zh": "座位与订位词",
+        "ko": "좌석·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: waitlist",
+        "ja": "重要単語：waitlist",
+        "ne": "मुख्य शब्द: waitlist",
+        "zh": "核心词汇：waitlist",
+        "ko": "핵심 단어: waitlist"
+      },
+      "meaning": {
+        "en": "the digital queue for the next open table",
+        "ja": "空席待ちの順番リスト（多くはSMS通知付きのデジタル管理）",
+        "ne": "टेबल खाली नहुन्जेल नाम टिपाइने पालो सूची",
+        "zh": "等候空桌的排队名单（多为电子排号）",
+        "ko": "빈자리가 날 때까지 순서대로 기다리는 대기자 명단"
+      },
+      "scene": "restaurant-table",
+      "seed": 51,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-vc-2",
+      "en": "We save the bar seats for walk-ins.",
+      "spokenText": "We save the bar seats for walk ins.",
+      "practiceKind": "vocab",
+      "vocabWord": "walk-in",
+      "vocabWordSpoken": "walk in",
+      "vocabShortGloss": {
+        "ja": "予約なし来店",
+        "ne": "वक-इन",
+        "zh": "直接进店",
+        "ko": "워크인"
+      },
+      "vocabMeaningEn": "arriving to eat without an advance booking",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "walk-ins",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Seating & Bookings",
+        "ja": "席と予約の単語",
+        "ne": "सिट र बुकिङ",
+        "zh": "座位与订位词",
+        "ko": "좌석·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: walk-in",
+        "ja": "重要単語：walk-in",
+        "ne": "मुख्य शब्द: walk-in",
+        "zh": "核心词汇：walk-in",
+        "ko": "핵심 단어: walk-in"
+      },
+      "meaning": {
+        "en": "arriving to eat without an advance booking",
+        "ja": "予約なしの来店（ウォークイン）",
+        "ne": "अग्रिम बुकिङ नगरी सिधै रेस्टुरेन्ट आउने ग्राहक",
+        "zh": "未提前预约直接进店用餐",
+        "ko": "사전 예약 없이 바로 방문하는 손님 (워크인)"
+      },
+      "scene": "restaurant-table",
+      "seed": 52,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-vc-1",
+      "en": "Party of three under Chloe, right this way!",
+      "spokenText": "Party of three under Chloe, right this way!",
+      "practiceKind": "vocab",
+      "vocabWord": "party of",
+      "vocabWordSpoken": "party of",
+      "vocabShortGloss": {
+        "ja": "〜名様",
+        "ne": "यति जनाको समूह",
+        "zh": "一行…位",
+        "ko": "~명 일행"
+      },
+      "vocabMeaningEn": "a dining group of that size (for example, party of three)",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "Party of",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Seating & Bookings",
+        "ja": "席と予約の単語",
+        "ne": "सिट र बुकिङ",
+        "zh": "座位与订位词",
+        "ko": "좌석·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: party of",
+        "ja": "重要単語：party of",
+        "ne": "मुख्य शब्द: party of",
+        "zh": "核心词汇：party of",
+        "ko": "핵심 단어: party of"
+      },
+      "meaning": {
+        "en": "a dining group of that size (for example, party of three)",
+        "ja": "〜名様（レストランでの食事グループの人数を表す言い方）",
+        "ne": "यति जनाको समूह (रेस्टुरेन्टमा खाना खान आएको टोली)",
+        "zh": "一行……位（餐厅里用来指代用餐人数）",
+        "ko": "~명 일행 (식당에서 손님 그룹 인원을 부르는 말)"
+      },
+      "scene": "restaurant-table",
+      "seed": 53,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-p-1",
+      "en": "Hey! Welcome in - just two today?",
+      "spokenText": "Hey! Welcome in, just two today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Hey! Yeah, table for two, please.",
+        "spokenText": "Hey! Yeah, table for two, please."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "Greeting the host & checking walk-in availability - Say your group size and \"just walking in\" upfront so the host can check availability right away.",
+        "ja": "入口で人数を答え、予約なしの待ち時間を確認する（人数と「予約なし（just walking in）」を最初に伝えると、待ち時間や空席をすぐ案内してもらえます。）",
+        "ne": "प्रवेशद्वारमा संख्या बताउँदै वक-इन कुर्ने समय सोध्दा (कति जना हो र \"just walking in\" सुरुमै भनिदिँदा होस्टले तुरुन्तै खाली ठाउँ हेरिदिन्छन्।)",
+        "zh": "进门确认人数并询问无预约等位情况（一开口把人数和“just walking in”说清楚，迎宾员就能马上帮你查等位时间。）",
+        "ko": "입구에서 인원수 답하고 워크인 대기 시간 확인하기 (인원수와 \"just walking in\"을 먼저 말하면 호스트가 바로 자리 상황을 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Greeting the host & checking walk-in availability",
+        "ja": "いらっしゃいませ！本日はお二人ですか？",
+        "ne": "नमस्ते, स्वागत छ! आज दुई जना मात्र हो?",
+        "zh": "嗨，欢迎光临！今天是两位吗？",
+        "ko": "안녕하세요, 어서 오세요! 오늘 두 분이신가요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 54,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l44-p-2",
+      "en": "Did you guys have a reservation, or walking in?",
+      "spokenText": "Did you guys have a reservation, or walking in?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Hey! Yeah, table for two, please.",
+        "spokenText": "Hey! Yeah, table for two, please."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "Greeting the host & checking walk-in availability - Say your group size and \"just walking in\" upfront so the host can check availability right away.",
+        "ja": "入口で人数を答え、予約なしの待ち時間を確認する（人数と「予約なし（just walking in）」を最初に伝えると、待ち時間や空席をすぐ案内してもらえます。）",
+        "ne": "प्रवेशद्वारमा संख्या बताउँदै वक-इन कुर्ने समय सोध्दा (कति जना हो र \"just walking in\" सुरुमै भनिदिँदा होस्टले तुरुन्तै खाली ठाउँ हेरिदिन्छन्।)",
+        "zh": "进门确认人数并询问无预约等位情况（一开口把人数和“just walking in”说清楚，迎宾员就能马上帮你查等位时间。）",
+        "ko": "입구에서 인원수 답하고 워크인 대기 시간 확인하기 (인원수와 \"just walking in\"을 먼저 말하면 호스트가 바로 자리 상황을 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Greeting the host & checking walk-in availability",
+        "ja": "ご予約はありますか？それとも予約なしですか？",
+        "ne": "तपाईंहरूको रिजर्भेसन छ कि यत्तिकै आउनुभएको हो?",
+        "zh": "请问有预约吗，还是直接过来的？",
+        "ko": "예약하고 오셨나요, 아니면 워크인이신가요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 55,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l44-r-1",
+      "en": "Hey! Yeah, table for two, please.",
+      "spokenText": "Hey! Yeah, table for two, please.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! Welcome in - just two today?\" (Say your group size and \"just walking in\" upfront so the host can check availability right away.)",
+        "ja": "「Hey! Welcome in - just two today?」と言われたときの返事（人数と「予約なし（just walking in）」を最初に伝えると、待ち時間や空席をすぐ案内してもらえます。）",
+        "ne": "\"Hey! Welcome in - just two today?\" भन्दा फर्काउने जवाफ (कति जना हो र \"just walking in\" सुरुमै भनिदिँदा होस्टले तुरुन्तै खाली ठाउँ हेरिदिन्छन्।)",
+        "zh": "当对方说“Hey! Welcome in - just two today?”时的回应（一开口把人数和“just walking in”说清楚，迎宾员就能马上帮你查等位时间。）",
+        "ko": "\"Hey! Welcome in - just two today?\"라고 말을 걸어왔을 때의 대답 (인원수와 \"just walking in\"을 먼저 말하면 호스트가 바로 자리 상황을 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Greeting the host & checking walk-in availability",
+        "ja": "こんにちは！はい、2名でお願いします。",
+        "ne": "हाय! हजुर, दुई जनाको टेबल दिनुस् न।",
+        "zh": "嗨！对，麻烦给我们两位的位置。",
+        "ko": "안녕하세요! 네, 두 명 자리 부탁드려요."
+      },
+      "scene": "restaurant-table",
+      "seed": 56,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l44-r-2",
+      "en": "Could we get a table for three? Just walking in.",
+      "spokenText": "Could we get a table for three? Just walking in.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! Welcome in - just two today?\" (Say your group size and \"just walking in\" upfront so the host can check availability right away.)",
+        "ja": "「Hey! Welcome in - just two today?」と言われたときの返事（人数と「予約なし（just walking in）」を最初に伝えると、待ち時間や空席をすぐ案内してもらえます。）",
+        "ne": "\"Hey! Welcome in - just two today?\" भन्दा फर्काउने जवाफ (कति जना हो र \"just walking in\" सुरुमै भनिदिँदा होस्टले तुरुन्तै खाली ठाउँ हेरिदिन्छन्।)",
+        "zh": "当对方说“Hey! Welcome in - just two today?”时的回应（一开口把人数和“just walking in”说清楚，迎宾员就能马上帮你查等位时间。）",
+        "ko": "\"Hey! Welcome in - just two today?\"라고 말을 걸어왔을 때의 대답 (인원수와 \"just walking in\"을 먼저 말하면 호스트가 바로 자리 상황을 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Greeting the host & checking walk-in availability",
+        "ja": "3名なんですが、お席ありますか？予約なしで来ました。",
+        "ne": "तीन जनाको लागि टेबल पाउन सकिन्छ? हामी यत्तिकै आएका हौँ।",
+        "zh": "请问有三位的位置吗？我们没预约。",
+        "ko": "세 명 자리 있을까요? 예약 없이 왔어요."
+      },
+      "scene": "restaurant-table",
+      "seed": 57,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l44-r-3",
+      "en": "Just walking in tonight - how long is the wait right now?",
+      "spokenText": "Just walking in tonight, how long is the wait right now?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! Welcome in - just two today?\" (Say your group size and \"just walking in\" upfront so the host can check availability right away.)",
+        "ja": "「Hey! Welcome in - just two today?」と言われたときの返事（人数と「予約なし（just walking in）」を最初に伝えると、待ち時間や空席をすぐ案内してもらえます。）",
+        "ne": "\"Hey! Welcome in - just two today?\" भन्दा फर्काउने जवाफ (कति जना हो र \"just walking in\" सुरुमै भनिदिँदा होस्टले तुरुन्तै खाली ठाउँ हेरिदिन्छन्।)",
+        "zh": "当对方说“Hey! Welcome in - just two today?”时的回应（一开口把人数和“just walking in”说清楚，迎宾员就能马上帮你查等位时间。）",
+        "ko": "\"Hey! Welcome in - just two today?\"라고 말을 걸어왔을 때의 대답 (인원수와 \"just walking in\"을 먼저 말하면 호스트가 바로 자리 상황을 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Greeting the host & checking walk-in availability",
+        "ja": "今夜は予約なしなんですが、今どのくらい待ちますか？",
+        "ne": "आज यत्तिकै आएका हौँ - अहिले कति बेर कुर्नुपर्ला?",
+        "zh": "今晚没预约，现在大概需要等多久？",
+        "ko": "오늘 예약 없이 왔는데 지금 대기 시간이 얼마나 되나요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 58,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-p-3",
+      "en": "It's a 15-minute waitlist - inside or out on the patio?",
+      "spokenText": "It's a fifteen minute waitlist, inside or out on the patio?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Out on the patio would be great! Do you text when it's ready?",
+        "spokenText": "Out on the patio would be great! Do you text when it's ready?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "Joining a text waitlist & picking your seating area - Indoor and patio wait times often differ, and bar seating or high-tops frequently seat walk-ins with zero wait.",
+        "ja": "席のエリア（テラス・バー席・ハイテーブル）を選び、SMS待ちに入る（店内とテラスで待ち時間が変わることが多く、バー席やハイテーブルなら並ばずすぐ座れることもよくあります。）",
+        "ne": "बस्ने ठाउँ छान्दै मेसेज वेटलिस्टमा नाम टिपाउँदा (भित्र र प्याटिओको पालो फरक पर्न सक्छ, अनि बार सिट वा हाई-टपमा प्रायः नकुरी बस्न पाइन्छ।)",
+        "zh": "选择座位区域并登记短信等位（室内和露台等位速度常不一样，而吧台或高脚桌往往不用等就能直接坐下。）",
+        "ko": "좌석 구역 고르고 문자 웨이팅 걸기 (실내와 테라스는 대기 시간이 다를 때가 많고, 바 좌석이나 하이 테이블은 대기 없이 바로 앉을 수 있는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Joining a text waitlist & picking your seating area",
+        "ja": "ただいま15分ほどお待ちいただきます。店内とテラス席どちらがよろしいですか？",
+        "ne": "अहिले १५ मिनेट जति वेटलिस्ट छ - भित्र बस्ने कि बाहिर प्याटिओमा?",
+        "zh": "现在等位大概十五分钟，想坐室内还是外面露台？",
+        "ko": "지금 대기 15분 정도 있는데, 실내가 좋으세요 아니면 야외 테라스가 좋으세요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 59,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-p-4",
+      "en": "We have bar seating or a high-top open right now, if you want.",
+      "spokenText": "We have bar seating or a high top open right now, if you want.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Out on the patio would be great! Do you text when it's ready?",
+        "spokenText": "Out on the patio would be great! Do you text when it's ready?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "Joining a text waitlist & picking your seating area - Indoor and patio wait times often differ, and bar seating or high-tops frequently seat walk-ins with zero wait.",
+        "ja": "席のエリア（テラス・バー席・ハイテーブル）を選び、SMS待ちに入る（店内とテラスで待ち時間が変わることが多く、バー席やハイテーブルなら並ばずすぐ座れることもよくあります。）",
+        "ne": "बस्ने ठाउँ छान्दै मेसेज वेटलिस्टमा नाम टिपाउँदा (भित्र र प्याटिओको पालो फरक पर्न सक्छ, अनि बार सिट वा हाई-टपमा प्रायः नकुरी बस्न पाइन्छ।)",
+        "zh": "选择座位区域并登记短信等位（室内和露台等位速度常不一样，而吧台或高脚桌往往不用等就能直接坐下。）",
+        "ko": "좌석 구역 고르고 문자 웨이팅 걸기 (실내와 테라스는 대기 시간이 다를 때가 많고, 바 좌석이나 하이 테이블은 대기 없이 바로 앉을 수 있는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Joining a text waitlist & picking your seating area",
+        "ja": "よろしければ、今すぐご案内できるカウンター席かハイテーブルが空いていますよ。",
+        "ne": "चाहनुहुन्छ भने अहिले बार सिट वा अग्लो हाई-टप टेबल खाली छ नि।",
+        "zh": "如果您愿意的话，现在吧台座位或者高脚桌有空位可以直接坐。",
+        "ko": "원하시면 지금 바 좌석이나 하이 테이블은 바로 앉으실 수 있어요."
+      },
+      "scene": "restaurant-table",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-4",
+      "en": "Out on the patio would be great! Do you text when it's ready?",
+      "spokenText": "Out on the patio would be great! Do you text when it's ready?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "When someone says \"It's a 15-minute waitlist - inside or out on the patio?\" (Indoor and patio wait times often differ, and bar seating or high-tops frequently seat walk-ins with zero wait.)",
+        "ja": "「It's a 15-minute waitlist - inside or out on the patio?」と言われたときの返事（店内とテラスで待ち時間が変わることが多く、バー席やハイテーブルなら並ばずすぐ座れることもよくあります。）",
+        "ne": "\"It's a 15-minute waitlist - inside or out on the patio?\" भन्दा फर्काउने जवाफ (भित्र र प्याटिओको पालो फरक पर्न सक्छ, अनि बार सिट वा हाई-टपमा प्रायः नकुरी बस्न पाइन्छ।)",
+        "zh": "当对方说“It's a 15-minute waitlist - inside or out on the patio?”时的回应（室内和露台等位速度常不一样，而吧台或高脚桌往往不用等就能直接坐下。）",
+        "ko": "\"It's a 15-minute waitlist - inside or out on the patio?\"라고 말을 걸어왔을 때의 대답 (실내와 테라스는 대기 시간이 다를 때가 많고, 바 좌석이나 하이 테이블은 대기 없이 바로 앉을 수 있는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Joining a text waitlist & picking your seating area",
+        "ja": "外のテラス席がいいです！席が空いたらショートメッセージをもらえますか？",
+        "ne": "बाहिर प्याटिओमा राम्रो हुन्छ! टेबल तयार भएपछि म्यासेज पठाउनुहुन्छ?",
+        "zh": "坐外面露台太好了！到号了会发短信通知吗？",
+        "ko": "야외 테라스 자리면 좋겠어요! 자리 준비되면 문자 주시나요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-5",
+      "en": "Yeah, let's put our name down - either works, whichever opens up first!",
+      "spokenText": "Yeah, let's put our name down, either works, whichever opens up first!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "When someone says \"It's a 15-minute waitlist - inside or out on the patio?\" (Indoor and patio wait times often differ, and bar seating or high-tops frequently seat walk-ins with zero wait.)",
+        "ja": "「It's a 15-minute waitlist - inside or out on the patio?」と言われたときの返事（店内とテラスで待ち時間が変わることが多く、バー席やハイテーブルなら並ばずすぐ座れることもよくあります。）",
+        "ne": "\"It's a 15-minute waitlist - inside or out on the patio?\" भन्दा फर्काउने जवाफ (भित्र र प्याटिओको पालो फरक पर्न सक्छ, अनि बार सिट वा हाई-टपमा प्रायः नकुरी बस्न पाइन्छ।)",
+        "zh": "当对方说“It's a 15-minute waitlist - inside or out on the patio?”时的回应（室内和露台等位速度常不一样，而吧台或高脚桌往往不用等就能直接坐下。）",
+        "ko": "\"It's a 15-minute waitlist - inside or out on the patio?\"라고 말을 걸어왔을 때의 대답 (실내와 테라스는 대기 시간이 다를 때가 많고, 바 좌석이나 하이 테이블은 대기 없이 바로 앉을 수 있는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Joining a text waitlist & picking your seating area",
+        "ja": "はい、名前をお願いします。店内でもテラスでも、早く空いた方で大丈夫です！",
+        "ne": "हुन्छ, नाम टिपिदिनुस् न - जता पहिले खाली हुन्छ त्यही दिनुस्!",
+        "zh": "好的，帮我们登记吧，室内外哪边先有空位就坐哪边！",
+        "ko": "네, 이름 올려 주세요. 어디든 먼저 비는 자리로 주세요!"
+      },
+      "scene": "restaurant-table",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-6",
+      "en": "Oh, bar seating or a high-top is totally fine with us!",
+      "spokenText": "Oh, bar seating or a high top is totally fine with us!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "When someone says \"It's a 15-minute waitlist - inside or out on the patio?\" (Indoor and patio wait times often differ, and bar seating or high-tops frequently seat walk-ins with zero wait.)",
+        "ja": "「It's a 15-minute waitlist - inside or out on the patio?」と言われたときの返事（店内とテラスで待ち時間が変わることが多く、バー席やハイテーブルなら並ばずすぐ座れることもよくあります。）",
+        "ne": "\"It's a 15-minute waitlist - inside or out on the patio?\" भन्दा फर्काउने जवाफ (भित्र र प्याटिओको पालो फरक पर्न सक्छ, अनि बार सिट वा हाई-टपमा प्रायः नकुरी बस्न पाइन्छ।)",
+        "zh": "当对方说“It's a 15-minute waitlist - inside or out on the patio?”时的回应（室内和露台等位速度常不一样，而吧台或高脚桌往往不用等就能直接坐下。）",
+        "ko": "\"It's a 15-minute waitlist - inside or out on the patio?\"라고 말을 걸어왔을 때의 대답 (실내와 테라스는 대기 시간이 다를 때가 많고, 바 좌석이나 하이 테이블은 대기 없이 바로 앉을 수 있는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Joining a text waitlist & picking your seating area",
+        "ja": "あ、カウンター席でもハイテーブルでも全然大丈夫です！",
+        "ne": "ए, बार सिट वा हाई-टप जे भए नि हामीलाई ठिकै छ!",
+        "zh": "哦，吧台或者高脚桌我们完全没问题！",
+        "ko": "아, 바 좌석이나 하이 테이블도 저희는 완전 괜찮아요!"
+      },
+      "scene": "restaurant-table",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-p-5",
+      "en": "Right now it's about an hour wait for a regular table.",
+      "spokenText": "Right now it's about an hour wait for a regular table.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Ah, we'll try somewhere else tonight - thank you!",
+        "spokenText": "Ah, we'll try somewhere else tonight, thank you!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "Updating your group size or passing on a long wait - A warm \"we'll try somewhere else tonight\" lets you step out smoothly with zero awkwardness.",
+        "ja": "人数を増やす・待ち時間が長すぎるときに感じよく見送る（1時間待ちなどと言われたときも、明るくお礼を添えれば気まずくならずにさっと店を出られます。）",
+        "ne": "संख्या सच्याउँदा वा धेरै कुर्नुपर्दा विनम्र भई निस्कँदा (लामो समय कुर्नुपर्ने सुन्दा मुस्कानका साथ यसो भन्दा असहज नमानी बाहिर निस्कन सजिलो हुन्छ।)",
+        "zh": "更改人数或等位太久时礼貌改去别家（听到要等一小时也不尴尬，笑着道谢说改去别家就能自然转身离开。）",
+        "ko": "인원수 정정하기 · 대기가 너무 길 때 정중히 거절하기 (대기가 너무 길 때 밝게 인사하고 나오면 서로 민망함 없이 매끄럽게 마무리할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Updating your group size or passing on a long wait",
+        "ja": "申し訳ありません、今テーブル席は1時間ほどお待ちいただいています。",
+        "ne": "अहिले सामान्य टेबलको लागि करिब एक घण्टा कुर्नुपर्ने छ।",
+        "zh": "现在普通餐桌大概要等一个小时。",
+        "ko": "지금 일반 테이블은 한 시간 정도 대기하셔야 해요."
+      },
+      "scene": "restaurant-table",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-7",
+      "en": "Ah, we'll try somewhere else tonight - thank you!",
+      "spokenText": "Ah, we'll try somewhere else tonight, thank you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "When someone says \"Right now it's about an hour wait for a regular table.\" (A warm \"we'll try somewhere else tonight\" lets you step out smoothly with zero awkwardness.)",
+        "ja": "「Right now it's about an hour wait for a regular table.」と言われたときの返事（1時間待ちなどと言われたときも、明るくお礼を添えれば気まずくならずにさっと店を出られます。）",
+        "ne": "\"Right now it's about an hour wait for a regular table.\" भन्दा फर्काउने जवाफ (लामो समय कुर्नुपर्ने सुन्दा मुस्कानका साथ यसो भन्दा असहज नमानी बाहिर निस्कन सजिलो हुन्छ।)",
+        "zh": "当对方说“Right now it's about an hour wait for a regular table.”时的回应（听到要等一小时也不尴尬，笑着道谢说改去别家就能自然转身离开。）",
+        "ko": "\"Right now it's about an hour wait for a regular table.\"라고 말을 걸어왔을 때의 대답 (대기가 너무 길 때 밝게 인사하고 나오면 서로 민망함 없이 매끄럽게 마무리할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Updating your group size or passing on a long wait",
+        "ja": "あ、今夜は別のところに行ってみます。ありがとうございます！",
+        "ne": "ए, आजलाई हामी अन्तै हेर्छौँ होला - धन्यवाद है!",
+        "zh": "啊，那我们今晚先去别家看看，谢谢您！",
+        "ko": "아, 오늘은 다른 곳에 가 볼게요. 감사합니다!"
+      },
+      "scene": "restaurant-table",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-8",
+      "en": "Actually, there'll be four of us total - does that change the wait?",
+      "spokenText": "Actually, there'll be four of us total, does that change the wait?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Walk-Ins & Waitlists",
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
+      },
+      "contextCue": {
+        "en": "When someone says \"Right now it's about an hour wait for a regular table.\" (A warm \"we'll try somewhere else tonight\" lets you step out smoothly with zero awkwardness.)",
+        "ja": "「Right now it's about an hour wait for a regular table.」と言われたときの返事（1時間待ちなどと言われたときも、明るくお礼を添えれば気まずくならずにさっと店を出られます。）",
+        "ne": "\"Right now it's about an hour wait for a regular table.\" भन्दा फर्काउने जवाफ (लामो समय कुर्नुपर्ने सुन्दा मुस्कानका साथ यसो भन्दा असहज नमानी बाहिर निस्कन सजिलो हुन्छ।)",
+        "zh": "当对方说“Right now it's about an hour wait for a regular table.”时的回应（听到要等一小时也不尴尬，笑着道谢说改去别家就能自然转身离开。）",
+        "ko": "\"Right now it's about an hour wait for a regular table.\"라고 말을 걸어왔을 때의 대답 (대기가 너무 길 때 밝게 인사하고 나오면 서로 민망함 없이 매끄럽게 마무리할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Updating your group size or passing on a long wait",
+        "ja": "実は全部で4名になるのですが、待ち時間は変わりますか？",
+        "ne": "खासमा हामी जम्मा चार जना हुनेछौँ - यसले कुर्ने समय फरक पार्छ?",
+        "zh": "其实我们一共会有四个人，这会影响等位时间吗？",
+        "ko": "사실 저희 총 네 명인데 그러면 대기 시간이 달라질까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-p-6",
+      "en": "Hi! We have a 7:00 reservation under Sam, party of three.",
+      "spokenText": "Hi! We have a seven o'clock reservation under Sam, party of three.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it! Is everyone in your group here tonight?",
+        "spokenText": "Got it! Is everyone in your group here tonight?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "Checking in at the door with a reservation - Give time, name, and party size in one breath so the host can pull up your reservation fast.",
+        "ja": "入口の受付で予約名を伝えてチェックインする（時間・名前・人数（party of...）をひと続きで伝えると、受付ですぐに予約を見つけてもらえます。）",
+        "ne": "ढोकामा रिजर्भेसनको नाम बताएर चेक-इन गर्दा (समय, नाम र कति जना भन्ने कुरा एकै वाक्यमा बताउँदा होस्टले तुरुन्तै बुकिङ भेट्टाउँछन्।)",
+        "zh": "到店在迎宾台报出预约名字签到（把时间、名字和人数一口气报清楚，迎宾员马上就能查到您的预订。）",
+        "ko": "입구에서 예약자 이름 말하고 체크인하기 (시간, 이름, 인원수를 한 번에 말하면 호스트가 바로 예약을 확인할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking in at the door with a reservation",
+        "ja": "こんにちは！7時にサムで予約している3名です。",
+        "ne": "हाय! हाम्रो ७ बजे सामको नाममा तीन जनाको रिजर्भेसन छ।",
+        "zh": "您好！我们订了七点的位子，名字是 Sam，一共三位。",
+        "ko": "안녕하세요! 7시에 샘 이름으로 세 명 예약했어요."
+      },
+      "scene": "restaurant-table",
+      "seed": 67,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l44-r-9",
+      "en": "Got it! Is everyone in your group here tonight?",
+      "spokenText": "Got it! Is everyone in your group here tonight?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! We have a 7:00 reservation under Sam, party of three.\" (Give time, name, and party size in one breath so the host can pull up your reservation fast.)",
+        "ja": "「Hi! We have a 7:00 reservation under Sam, party of three.」と言われたときの返事（時間・名前・人数（party of...）をひと続きで伝えると、受付ですぐに予約を見つけてもらえます。）",
+        "ne": "\"Hi! We have a 7:00 reservation under Sam, party of three.\" भन्दा फर्काउने जवाफ (समय, नाम र कति जना भन्ने कुरा एकै वाक्यमा बताउँदा होस्टले तुरुन्तै बुकिङ भेट्टाउँछन्।)",
+        "zh": "当对方说“Hi! We have a 7:00 reservation under Sam, party of three.”时的回应（把时间、名字和人数一口气报清楚，迎宾员马上就能查到您的预订。）",
+        "ko": "\"Hi! We have a 7:00 reservation under Sam, party of three.\"라고 말을 걸어왔을 때의 대답 (시간, 이름, 인원수를 한 번에 말하면 호스트가 바로 예약을 확인할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking in at the door with a reservation",
+        "ja": "確認できました！皆さまお揃いですか？",
+        "ne": "ल भेटियो! तपाईंको समूहका सबै जना आइपुग्नुभयो?",
+        "zh": "查到啦！请问各位都到齐了吗？",
+        "ko": "확인됐어요! 일행분들 다 오셨나요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 68,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l44-r-9b",
+      "en": "Perfect, your table is ready - right this way!",
+      "spokenText": "Perfect, your table is ready, right this way!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! We have a 7:00 reservation under Sam, party of three.\" (Give time, name, and party size in one breath so the host can pull up your reservation fast.)",
+        "ja": "「Hi! We have a 7:00 reservation under Sam, party of three.」と言われたときの返事（時間・名前・人数（party of...）をひと続きで伝えると、受付ですぐに予約を見つけてもらえます。）",
+        "ne": "\"Hi! We have a 7:00 reservation under Sam, party of three.\" भन्दा फर्काउने जवाफ (समय, नाम र कति जना भन्ने कुरा एकै वाक्यमा बताउँदा होस्टले तुरुन्तै बुकिङ भेट्टाउँछन्।)",
+        "zh": "当对方说“Hi! We have a 7:00 reservation under Sam, party of three.”时的回应（把时间、名字和人数一口气报清楚，迎宾员马上就能查到您的预订。）",
+        "ko": "\"Hi! We have a 7:00 reservation under Sam, party of three.\"라고 말을 걸어왔을 때의 대답 (시간, 이름, 인원수를 한 번에 말하면 호스트가 바로 예약을 확인할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking in at the door with a reservation",
+        "ja": "かしこまりました、お席のご用意ができています。こちらへどうぞ！",
+        "ne": "एकदम ठिक छ, तपाईंको टेबल तयार छ - यताबाट आउनुस्!",
+        "zh": "好的，您的座位已经准备好了，这边请！",
+        "ko": "네, 자리 준비되어 있습니다. 이쪽으로 오세요!"
+      },
+      "scene": "restaurant-table",
+      "seed": 69,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l44-p-7",
+      "en": "I'd like to make a reservation for four this Friday at seven.",
+      "spokenText": "I'd like to make a reservation for four this Friday at seven.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes, we can set that up for you right away!",
+        "spokenText": "Yes, we can set that up for you right away!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "Booking a table ahead or for a big group - Include date, time, and group size upfront; for 6+ guests, \"Can you accommodate a party of...\" sounds natural on the phone.",
+        "ja": "事前に予約を入れる、または大人数の席を相談する（日時と人数を最初に伝え、6人以上のときは \"Can you accommodate a party of...\" と聞くと電話でも自然です。）",
+        "ne": "अगाडि नै टेबल बुक गर्दा वा ठूलो समूहको लागि सोध्दा (मिति, समय र संख्या सुरुमै भन्नुहोस्; ६ जनाभन्दा बढी हुँदा \"Can you accommodate a party of...\" भन्नु स्वाभाविक सुनिन्छ।)",
+        "zh": "提前预订餐位或询问多人聚餐安排（先报日期、时间和人数；超过6人的大桌在电话里问“Can you accommodate a party of...”非常地道。）",
+        "ko": "미리 테이블 예약하기 · 단체석 가능 여부 묻기 (날짜, 시간, 인원을 먼저 말하고 6명 이상일 때는 \"Can you accommodate a party of...\"라고 물으면 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Booking a table ahead or for a big group",
+        "ja": "今週金曜の7時に4名で予約をお願いしたいのですが。",
+        "ne": "यो शुक्रबार साँझ ७ बजे चार जनाको लागि रिजर्भेसन गर्न चाहन्थेँ।",
+        "zh": "我想预订本周五晚上七点四位的位置。",
+        "ko": "이번 주 금요일 7시에 네 명 예약하고 싶어요."
+      },
+      "scene": "restaurant-table",
+      "seed": 70,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l44-p-8",
+      "en": "Can you accommodate a party of eight tonight?",
+      "spokenText": "Can you accommodate a party of eight tonight?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes, we can set that up for you right away!",
+        "spokenText": "Yes, we can set that up for you right away!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "Booking a table ahead or for a big group - Include date, time, and group size upfront; for 6+ guests, \"Can you accommodate a party of...\" sounds natural on the phone.",
+        "ja": "事前に予約を入れる、または大人数の席を相談する（日時と人数を最初に伝え、6人以上のときは \"Can you accommodate a party of...\" と聞くと電話でも自然です。）",
+        "ne": "अगाडि नै टेबल बुक गर्दा वा ठूलो समूहको लागि सोध्दा (मिति, समय र संख्या सुरुमै भन्नुहोस्; ६ जनाभन्दा बढी हुँदा \"Can you accommodate a party of...\" भन्नु स्वाभाविक सुनिन्छ।)",
+        "zh": "提前预订餐位或询问多人聚餐安排（先报日期、时间和人数；超过6人的大桌在电话里问“Can you accommodate a party of...”非常地道。）",
+        "ko": "미리 테이블 예약하기 · 단체석 가능 여부 묻기 (날짜, 시간, 인원을 먼저 말하고 6명 이상일 때는 \"Can you accommodate a party of...\"라고 물으면 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Booking a table ahead or for a big group",
+        "ja": "今夜8名のグループでも席を用意してもらえますか？",
+        "ne": "आज साँझ आठ जनाको समूहलाई ठाउँ मिलाउन सकिन्छ?",
+        "zh": "请问今晚能安排得下八个人的聚餐吗？",
+        "ko": "오늘 저녁 여덟 명 일행도 자리 안내가 가능할까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-10",
+      "en": "Yes, we can set that up for you right away!",
+      "spokenText": "Yes, we can set that up for you right away!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'd like to make a reservation for four this Friday at seven.\" (Include date, time, and group size upfront; for 6+ guests, \"Can you accommodate a party of...\" sounds natural on the phone.)",
+        "ja": "「I'd like to make a reservation for four this Friday at seven.」と言われたときの返事（日時と人数を最初に伝え、6人以上のときは \"Can you accommodate a party of...\" と聞くと電話でも自然です。）",
+        "ne": "\"I'd like to make a reservation for four this Friday at seven.\" भन्दा फर्काउने जवाफ (मिति, समय र संख्या सुरुमै भन्नुहोस्; ६ जनाभन्दा बढी हुँदा \"Can you accommodate a party of...\" भन्नु स्वाभाविक सुनिन्छ।)",
+        "zh": "当对方说“I'd like to make a reservation for four this Friday at seven.”时的回应（先报日期、时间和人数；超过6人的大桌在电话里问“Can you accommodate a party of...”非常地道。）",
+        "ko": "\"I'd like to make a reservation for four this Friday at seven.\"라고 말을 걸어왔을 때의 대답 (날짜, 시간, 인원을 먼저 말하고 6명 이상일 때는 \"Can you accommodate a party of...\"라고 물으면 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Booking a table ahead or for a big group",
+        "ja": "はい、すぐにお席をお取りできますよ！",
+        "ne": "हजुर, हामी अहिल्यै त्यो व्यवस्था मिलाइदिन सक्छौँ!",
+        "zh": "没问题，我们马上就能为您安排好！",
+        "ko": "네, 바로 자리 잡아 드릴 수 있어요!"
+      },
+      "scene": "restaurant-table",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-10b",
+      "en": "Let me check our table availability for that time.",
+      "spokenText": "Let me check our table availability for that time.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'd like to make a reservation for four this Friday at seven.\" (Include date, time, and group size upfront; for 6+ guests, \"Can you accommodate a party of...\" sounds natural on the phone.)",
+        "ja": "「I'd like to make a reservation for four this Friday at seven.」と言われたときの返事（日時と人数を最初に伝え、6人以上のときは \"Can you accommodate a party of...\" と聞くと電話でも自然です。）",
+        "ne": "\"I'd like to make a reservation for four this Friday at seven.\" भन्दा फर्काउने जवाफ (मिति, समय र संख्या सुरुमै भन्नुहोस्; ६ जनाभन्दा बढी हुँदा \"Can you accommodate a party of...\" भन्नु स्वाभाविक सुनिन्छ।)",
+        "zh": "当对方说“I'd like to make a reservation for four this Friday at seven.”时的回应（先报日期、时间和人数；超过6人的大桌在电话里问“Can you accommodate a party of...”非常地道。）",
+        "ko": "\"I'd like to make a reservation for four this Friday at seven.\"라고 말을 걸어왔을 때의 대답 (날짜, 시간, 인원을 먼저 말하고 6명 이상일 때는 \"Can you accommodate a party of...\"라고 물으면 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Booking a table ahead or for a big group",
+        "ja": "そのお時間で空いているお席を確認いたしますね。",
+        "ne": "त्यो समयमा खाली टेबल छ कि हेरिदिन्छु है।",
+        "zh": "我帮您查一下那个时间段有没有合适的桌位。",
+        "ko": "그 시간대에 가능한 자리가 있는지 확인해 드릴게요."
+      },
+      "scene": "restaurant-table",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-p-9",
+      "en": "Welcome in! Is everyone in your group here tonight?",
+      "spokenText": "Welcome in! Is everyone in your group here tonight?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "One more is on the way, she'll be here in five minutes.",
+        "spokenText": "One more is on the way, she'll be here in five minutes."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "Mentioning a late friend & requesting a booth warmly - \"Is there any chance...\" asks warmly without sounding demanding, and sharing a late friend's ETA upfront helps the host seat you smoothly.",
+        "ja": "遅れる友人の共有・希望の席をやんわり頼む（\"Is there any chance...\" なら押しつけがましくなく希望を伝えられ、遅れる友人の到着目安も先に言うと案内がスムーズです。）",
+        "ne": "ढिला आउने साथीबारे बताउँदै बुथ सिट वा भित्री सिट माग्दा (\"Is there any chance...\" ले नम्रतापूर्वक अनुरोध गर्न मद्दत गर्छ र साथी आइपुग्ने समय सुरुमै भनिदिँदा बसाउन सजिलो हुन्छ।)",
+        "zh": "说明同伴马上到并温和请求坐卡座或室内（用“Is there any chance...”语气礼貌不生硬；提前告知朋友几分钟后到，领位员更好安排。）",
+        "ko": "늦는 일행 알리기 & 부드럽게 부스석 · 실내석 요청하기 (\"Is there any chance...\"로 말하면 부담 없이 정중하게 들리고, 늦는 일행 도착 예정 시간을 먼저 말하면 안내받기 편해요.)"
+      },
+      "meaning": {
+        "en": "Mentioning a late friend & requesting a booth warmly",
+        "ja": "いらっしゃいませ！今夜はお揃いですか？",
+        "ne": "स्वागत छ! तपाईंको समूहका सबै जना आइसक्नुभयो?",
+        "zh": "欢迎光临！今晚几位都到齐了吗？",
+        "ko": "어서 오세요! 일행분들 다 도착하셨나요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-11",
+      "en": "One more is on the way, she'll be here in five minutes.",
+      "spokenText": "One more is on the way, she'll be here in five minutes.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome in! Is everyone in your group here tonight?\" (\"Is there any chance...\" asks warmly without sounding demanding, and sharing a late friend's ETA upfront helps the host seat you smoothly.)",
+        "ja": "「Welcome in! Is everyone in your group here tonight?」と言われたときの返事（\"Is there any chance...\" なら押しつけがましくなく希望を伝えられ、遅れる友人の到着目安も先に言うと案内がスムーズです。）",
+        "ne": "\"Welcome in! Is everyone in your group here tonight?\" भन्दा फर्काउने जवाफ (\"Is there any chance...\" ले नम्रतापूर्वक अनुरोध गर्न मद्दत गर्छ र साथी आइपुग्ने समय सुरुमै भनिदिँदा बसाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“Welcome in! Is everyone in your group here tonight?”时的回应（用“Is there any chance...”语气礼貌不生硬；提前告知朋友几分钟后到，领位员更好安排。）",
+        "ko": "\"Welcome in! Is everyone in your group here tonight?\"라고 말을 걸어왔을 때의 대답 (\"Is there any chance...\"로 말하면 부담 없이 정중하게 들리고, 늦는 일행 도착 예정 시간을 먼저 말하면 안내받기 편해요.)"
+      },
+      "meaning": {
+        "en": "Mentioning a late friend & requesting a booth warmly",
+        "ja": "あと1人向かっているところで、5分くらいで着きます。",
+        "ne": "अर्को एक जना बाटोमा छिन्, पाँच मिनेटमा आइपुग्छिन्।",
+        "zh": "还有一位在路上，她五分钟就到。",
+        "ko": "한 명 더 오고 있는데 5분이면 도착해요."
+      },
+      "scene": "restaurant-table",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-12",
+      "en": "Is there any chance we could grab a booth?",
+      "spokenText": "Is there any chance we could grab a booth?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome in! Is everyone in your group here tonight?\" (\"Is there any chance...\" asks warmly without sounding demanding, and sharing a late friend's ETA upfront helps the host seat you smoothly.)",
+        "ja": "「Welcome in! Is everyone in your group here tonight?」と言われたときの返事（\"Is there any chance...\" なら押しつけがましくなく希望を伝えられ、遅れる友人の到着目安も先に言うと案内がスムーズです。）",
+        "ne": "\"Welcome in! Is everyone in your group here tonight?\" भन्दा फर्काउने जवाफ (\"Is there any chance...\" ले नम्रतापूर्वक अनुरोध गर्न मद्दत गर्छ र साथी आइपुग्ने समय सुरुमै भनिदिँदा बसाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“Welcome in! Is everyone in your group here tonight?”时的回应（用“Is there any chance...”语气礼貌不生硬；提前告知朋友几分钟后到，领位员更好安排。）",
+        "ko": "\"Welcome in! Is everyone in your group here tonight?\"라고 말을 걸어왔을 때의 대답 (\"Is there any chance...\"로 말하면 부담 없이 정중하게 들리고, 늦는 일행 도착 예정 시간을 먼저 말하면 안내받기 편해요.)"
+      },
+      "meaning": {
+        "en": "Mentioning a late friend & requesting a booth warmly",
+        "ja": "もし空いていたら、ボックス席にしていただくことはできますか？",
+        "ne": "कुनै खाली छ भने हामीले बुथ सिट पाउन सक्छौँ कि?",
+        "zh": "请问有没有可能给我们安排个卡座？",
+        "ko": "혹시 가능하면 부스석으로 앉을 수 있을까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-13",
+      "en": "Could we sit inside if anything's open?",
+      "spokenText": "Could we sit inside if anything's open?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome in! Is everyone in your group here tonight?\" (\"Is there any chance...\" asks warmly without sounding demanding, and sharing a late friend's ETA upfront helps the host seat you smoothly.)",
+        "ja": "「Welcome in! Is everyone in your group here tonight?」と言われたときの返事（\"Is there any chance...\" なら押しつけがましくなく希望を伝えられ、遅れる友人の到着目安も先に言うと案内がスムーズです。）",
+        "ne": "\"Welcome in! Is everyone in your group here tonight?\" भन्दा फर्काउने जवाफ (\"Is there any chance...\" ले नम्रतापूर्वक अनुरोध गर्न मद्दत गर्छ र साथी आइपुग्ने समय सुरुमै भनिदिँदा बसाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“Welcome in! Is everyone in your group here tonight?”时的回应（用“Is there any chance...”语气礼貌不生硬；提前告知朋友几分钟后到，领位员更好安排。）",
+        "ko": "\"Welcome in! Is everyone in your group here tonight?\"라고 말을 걸어왔을 때의 대답 (\"Is there any chance...\"로 말하면 부담 없이 정중하게 들리고, 늦는 일행 도착 예정 시간을 먼저 말하면 안내받기 편해요.)"
+      },
+      "meaning": {
+        "en": "Mentioning a late friend & requesting a booth warmly",
+        "ja": "もし空いていれば、店内の席にできますか？",
+        "ne": "खाली छ भने भित्रपट्टि बस्न मिल्छ कि?",
+        "zh": "如果里面有空位的话，我们能坐室内吗？",
+        "ko": "자리 비어 있는 곳 있으면 실내에 앉아도 될까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-p-10",
+      "en": "Hey! I'm actually meeting friends who are already here.",
+      "spokenText": "Hey! I'm actually meeting friends who are already here.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course, go right on in!",
+        "spokenText": "Of course, go right on in!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "Meeting friends who are already seated - Saying this at the host stand instead of walking straight past explains why you're heading into the dining room.",
+        "ja": "すでに席に着いている友人と合流する（受付を素通りせず一言かけることで、気持ちよく客席へ入れます。）",
+        "ne": "भित्र बसिसकेका साथीहरूलाई भेट्न जाँदा (होस्ट स्ट्यान्ड पार गर्नुअघि यसो भन्दा किन भित्र जाँदै हुनुहुन्छ भन्ने स्पष्ट हुन्छ।)",
+        "zh": "进店寻找已经入座的朋友（走过迎宾台前先打声招呼说明是找朋友，礼貌又自然。）",
+        "ko": "이미 자리에 앉아 있는 일행과 합류하기 (호스트 스탠드를 그냥 지나치지 않고 먼저 말해 주면 자연스럽게 홀 안으로 들어갈 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Meeting friends who are already seated",
+        "ja": "こんにちは！先に来ている友人と待ち合わせなんです。",
+        "ne": "हाय! म पहिले नै यहाँ आइसकेका साथीहरूलाई भेट्न आएको हुँ।",
+        "zh": "嗨！我是来找朋友的，他们已经到了。",
+        "ko": "안녕하세요! 먼저 와 있는 친구들이랑 만나기로 해서요."
+      },
+      "scene": "restaurant-table",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-p-11",
+      "en": "Do you mind if I take a quick look around for them?",
+      "spokenText": "Do you mind if I take a quick look around for them?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course, go right on in!",
+        "spokenText": "Of course, go right on in!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "Meeting friends who are already seated - Saying this at the host stand instead of walking straight past explains why you're heading into the dining room.",
+        "ja": "すでに席に着いている友人と合流する（受付を素通りせず一言かけることで、気持ちよく客席へ入れます。）",
+        "ne": "भित्र बसिसकेका साथीहरूलाई भेट्न जाँदा (होस्ट स्ट्यान्ड पार गर्नुअघि यसो भन्दा किन भित्र जाँदै हुनुहुन्छ भन्ने स्पष्ट हुन्छ।)",
+        "zh": "进店寻找已经入座的朋友（走过迎宾台前先打声招呼说明是找朋友，礼貌又自然。）",
+        "ko": "이미 자리에 앉아 있는 일행과 합류하기 (호스트 스탠드를 그냥 지나치지 않고 먼저 말해 주면 자연스럽게 홀 안으로 들어갈 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Meeting friends who are already seated",
+        "ja": "中を少し見て探してもいいですか？",
+        "ne": "म भित्र एकछिन हेरेर उनीहरूलाई खोज्दा हुन्छ?",
+        "zh": "我可以进去找一下他们吗？",
+        "ko": "안쪽에서 잠깐 둘러보고 찾아봐도 될까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-14",
+      "en": "Of course, go right on in!",
+      "spokenText": "Of course, go right on in!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! I'm actually meeting friends who are already here.\" (Saying this at the host stand instead of walking straight past explains why you're heading into the dining room.)",
+        "ja": "「Hey! I'm actually meeting friends who are already here.」と言われたときの返事（受付を素通りせず一言かけることで、気持ちよく客席へ入れます。）",
+        "ne": "\"Hey! I'm actually meeting friends who are already here.\" भन्दा फर्काउने जवाफ (होस्ट स्ट्यान्ड पार गर्नुअघि यसो भन्दा किन भित्र जाँदै हुनुहुन्छ भन्ने स्पष्ट हुन्छ।)",
+        "zh": "当对方说“Hey! I'm actually meeting friends who are already here.”时的回应（走过迎宾台前先打声招呼说明是找朋友，礼貌又自然。）",
+        "ko": "\"Hey! I'm actually meeting friends who are already here.\"라고 말을 걸어왔을 때의 대답 (호스트 스탠드를 그냥 지나치지 않고 먼저 말해 주면 자연스럽게 홀 안으로 들어갈 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Meeting friends who are already seated",
+        "ja": "もちろんです、そのままどうぞお入りください！",
+        "ne": "अवश्य, भित्र जानुभए हुन्छ!",
+        "zh": "当然可以，请直接进去吧！",
+        "ko": "물론이죠, 편하게 들어가세요!"
+      },
+      "scene": "restaurant-table",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-15",
+      "en": "No problem, what name are they under?",
+      "spokenText": "No problem, what name are they under?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! I'm actually meeting friends who are already here.\" (Saying this at the host stand instead of walking straight past explains why you're heading into the dining room.)",
+        "ja": "「Hey! I'm actually meeting friends who are already here.」と言われたときの返事（受付を素通りせず一言かけることで、気持ちよく客席へ入れます。）",
+        "ne": "\"Hey! I'm actually meeting friends who are already here.\" भन्दा फर्काउने जवाफ (होस्ट स्ट्यान्ड पार गर्नुअघि यसो भन्दा किन भित्र जाँदै हुनुहुन्छ भन्ने स्पष्ट हुन्छ।)",
+        "zh": "当对方说“Hey! I'm actually meeting friends who are already here.”时的回应（走过迎宾台前先打声招呼说明是找朋友，礼貌又自然。）",
+        "ko": "\"Hey! I'm actually meeting friends who are already here.\"라고 말을 걸어왔을 때의 대답 (호스트 스탠드를 그냥 지나치지 않고 먼저 말해 주면 자연스럽게 홀 안으로 들어갈 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Meeting friends who are already seated",
+        "ja": "大丈夫ですよ、お友達はどなたのお名前ですか？",
+        "ne": "केही समस्या छैन, कसको नाममा बस्नुभएको छ?",
+        "zh": "没问题，请问他们用谁的名字订的位？",
+        "ko": "네, 일행분 성함이 어떻게 되실까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-p-12",
+      "en": "This corner booth just opened - right this way!",
+      "spokenText": "This corner booth just opened, right this way!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Awesome, thank you so much!",
+        "spokenText": "Awesome, thank you so much!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "Getting seated & thanking the host",
+        "ja": "席に案内してもらったときに気持ちよくお礼を言う",
+        "ne": "टेबलमा पुर्‍याइदिँदा धन्यवाद भन्दा",
+        "zh": "迎宾员领位入座时微笑道谢",
+        "ko": "자리 안내받으며 인사하기"
+      },
+      "meaning": {
+        "en": "Getting seated & thanking the host",
+        "ja": "ちょうど角のボックス席が空きました。こちらへどうぞ！",
+        "ne": "यो कुनाको बुथ भर्खरै खाली भयो - यताबाट आउनुस्!",
+        "zh": "角落这个卡座刚腾出来，这边请！",
+        "ko": "마침 코너 부스석이 방금 비었네요. 이쪽으로 오세요!"
+      },
+      "scene": "restaurant-table",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-16",
+      "en": "Awesome, thank you so much!",
+      "spokenText": "Awesome, thank you so much!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "When someone says \"This corner booth just opened - right this way!\" (Getting seated & thanking the host)",
+        "ja": "「This corner booth just opened - right this way!」と言われたときの返事（席に案内してもらったときに気持ちよくお礼を言う）",
+        "ne": "\"This corner booth just opened - right this way!\" भन्दा फर्काउने जवाफ (टेबलमा पुर्‍याइदिँदा धन्यवाद भन्दा)",
+        "zh": "当对方说“This corner booth just opened - right this way!”时的回应（迎宾员领位入座时微笑道谢）",
+        "ko": "\"This corner booth just opened - right this way!\"라고 말을 걸어왔을 때의 대답 (자리 안내받으며 인사하기)"
+      },
+      "meaning": {
+        "en": "Getting seated & thanking the host",
+        "ja": "最高です、ありがとうございます！",
+        "ne": "बढिया, धेरै-धेरै धन्यवाद!",
+        "zh": "太棒了，非常感谢！",
+        "ko": "좋네요, 정말 감사합니다!"
+      },
+      "scene": "restaurant-table",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l44-r-17",
+      "en": "Perfect, thanks!",
+      "spokenText": "Perfect, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Bookings & Booths",
+        "ja": "予約受付＆席の希望",
+        "ne": "रिजर्भेसन र बुथ सिट",
+        "zh": "预约入座与换座",
+        "ko": "예약 확인·좌석 요청"
+      },
+      "contextCue": {
+        "en": "When someone says \"This corner booth just opened - right this way!\" (Getting seated & thanking the host)",
+        "ja": "「This corner booth just opened - right this way!」と言われたときの返事（席に案内してもらったときに気持ちよくお礼を言う）",
+        "ne": "\"This corner booth just opened - right this way!\" भन्दा फर्काउने जवाफ (टेबलमा पुर्‍याइदिँदा धन्यवाद भन्दा)",
+        "zh": "当对方说“This corner booth just opened - right this way!”时的回应（迎宾员领位入座时微笑道谢）",
+        "ko": "\"This corner booth just opened - right this way!\"라고 말을 걸어왔을 때의 대답 (자리 안내받으며 인사하기)"
+      },
+      "meaning": {
+        "en": "Getting seated & thanking the host",
+        "ja": "ぴったりです、ありがとう！",
+        "ne": "एकदम ठिक छ, धन्यवाद!",
+        "zh": "太好了，谢谢！",
+        "ko": "딱 좋아요, 감사합니다!"
+      },
+      "scene": "restaurant-table",
+      "seed": 84,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l44-q1",
+      "prompt": {
+        "en": "You walk into a popular dinner spot without booking ahead, and the host asks, \"Did you guys have a reservation, or walking in?\" How do you reply?",
+        "ja": "人気のディナー店に予約なしで入ると、受付で「Did you guys have a reservation, or walking in?」と聞かれました。どう答えますか？",
+        "ne": "अग्रिम बुकिङ नगरी रेस्टुरेन्ट पस्दा होस्टले \"Did you guys have a reservation, or walking in?\" सोध्छन्। के भन्नुहुन्छ?",
+        "zh": "你没提前订位走进一家热门餐厅，迎宾员问：“Did you guys have a reservation, or walking in?”你怎么回答？",
+        "ko": "예약 없이 인기 저녁 식당에 들어갔더니 호스트가 \"Did you guys have a reservation, or walking in?\"이라고 묻습니다. 어떻게 답할까요?"
+      },
+      "options": [
+        "Just walking in tonight - how long is the wait right now?",
+        "We are walking inside the restaurant right now.",
+        "No reservation, we pick any empty table ourselves.",
+        "Yes, put us in the booth immediately."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Just walking in\" is the natural idiom for arriving without a reservation, and asking \"how long is the wait right now?\" smoothly checks availability.",
+        "ja": "「Just walking in」は予約なしで来店したことを伝える定番フレーズで、続けて待ち時間を聞くとスムーズです。",
+        "ne": "\"Just walking in\" ले बुकिङबिना आएको जनाउँछ र कति बेर कुर्नुपर्छ भनी सोध्दा सहज संवाद हुन्छ।",
+        "zh": "“Just walking in”是表示未预约直接进店的地道说法，顺带问一句等位时长非常自然。",
+        "ko": "\"Just walking in\"은 예약 없이 방문했다는 자연스러운 표현이고, 대기 시간까지 함께 물으면 매끄러워요."
+      }
+    },
+    {
+      "id": "l44-q2",
+      "prompt": {
+        "en": "The host says, \"It's about a 20-minute wait - want me to put your name down?\" You want to join the waitlist and walk down the block until your table is ready. What do you say?",
+        "ja": "受付で「It's about a 20-minute wait - want me to put your name down?」と言われました。リストに名前を入れて、席が空くまで近くを歩きたいとき何と言いますか？",
+        "ne": "होस्टले \"It's about a 20-minute wait - want me to put your name down?\" भन्छन्। नाम टिपाएर टेबल तयार नहुन्जेल वरिपरि हिँडडुल गर्न के भन्नुहुन्छ?",
+        "zh": "迎宾员说：“It's about a 20-minute wait - want me to put your name down?”你想登记等位并在附近走走等通知，该怎么说？",
+        "ko": "호스트가 \"It's about a 20-minute wait - want me to put your name down?\"라고 합니다. 명단에 이름을 올리고 근처를 걷다 오고 싶을 때 뭐라고 할까요?"
+      },
+      "options": [
+        "Write my name below the paper and call me loud.",
+        "No, twenty minutes is prohibited.",
+        "Yeah, let's put our name down - do you text when it's ready?",
+        "Right this way - grab whichever side you want!"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Agreeing with \"let's put our name down\" and checking \"do you text when it's ready?\" confirms they use an SMS waitlist.",
+        "ja": "「let's put our name down」で登録をお願いし、「do you text when it's ready?」でSMS通知があるか確認できます。",
+        "ne": "\"let's put our name down\" भनेर नाम टिपाउने र \"do you text when it's ready?\" सोधेर म्यासेज आउने पक्का गर्न सकिन्छ।",
+        "zh": "用“let's put our name down”同意排号，再问“do you text when it's ready?”确认是否有短信通知。",
+        "ko": "\"let's put our name down\"으로 등록한 뒤 \"do you text when it's ready?\"라고 물어 문자 알림 여부를 확인할 수 있어요."
+      }
+    },
+    {
+      "id": "l44-q3",
+      "prompt": {
+        "en": "You arrive with one friend for a quiet casual dinner, and a third friend is parking five minutes away. When the host asks, \"Party of three tonight? Is everyone here?\" how should you respond?",
+        "ja": "友人1人と落ち着いた夕食に来ており、もう1人は駐車中で5分後に着きます。受付で「Party of three tonight? Is everyone here?」と聞かれたらどう答えますか？",
+        "ne": "तपाईं एक जना साथीसँग सामान्य डिनरका लागि पुग्नुभयो र तेस्रो साथी गाडी पार्क गरेर ५ मिनेटमा आउँदै छिन्। होस्टले \"Party of three tonight? Is everyone here?\" सोध्दा के भन्नुहुन्छ?",
+        "zh": "你和一位朋友来吃普通晚餐，第三位朋友正在停车，五分钟就到。迎宾员问：“Party of three tonight? Is everyone here?”你怎么回答？",
+        "ko": "친구 한 명과 조용히 저녁을 먹으러 왔고, 다른 한 명은 주차 중이라 5분 뒤에 도착합니다. 호스트가 \"Party of three tonight? Is everyone here?\"라고 물으면 어떻게 답할까요?"
+      },
+      "options": [
+        "No, we are not having a birthday party, just quiet dinner.",
+        "Yeah, party of three - one more is on the way, she'll be here in five minutes.",
+        "Yes, everyone is here except the third person.",
+        "We don't celebrate a party tonight, table for three."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "At a host stand, \"party\" simply means your dining group (not a celebration), and mentioning \"one more is on the way\" upfront helps the host seat you smoothly.",
+        "ja": "レストランでの「party」はお祝いではなく「グループの人数」の意味です。「one more is on the way」と最初に添えると案内がスムーズになります。",
+        "ne": "रेस्टुरेन्टमा \"party\" को अर्थ उत्सव नभई खाना खाने समूह हो, र \"one more is on the way\" सुरुमै भनिदिँदा सिट पाउन सहज हुन्छ।",
+        "zh": "在迎宾台，“party”仅指用餐人数而非庆祝聚会；提前说明“one more is on the way”方便领位员安排。",
+        "ko": "식당 입구에서 \"party\"는 파티가 아니라 '일행 인원'을 뜻해요. \"one more is on the way\"라고 미리 알려주면 훨씬 매끄럽게 안내받을 수 있어요."
+      }
+    },
+    {
+      "id": "l44-q4",
+      "prompt": {
+        "en": "As the host picks up menus to seat you, you spot an open cushioned bench table by the wall. How do you ask for it warmly without sounding demanding?",
+        "ja": "スタッフがメニューを取って案内しようとしたとき、壁際のクッション付きボックス席が空いているのが見えました。押しつけがましくならずにお願いするには何と言いますか？",
+        "ne": "होस्टले मेनु टिपेर बसाउन लाग्दा भित्ताछेउको बुथ सिट खाली देख्नुभयो। जिद्दी नगरी नम्र भाषामा त्यो सिट कसरी माग्नुहुन्छ?",
+        "zh": "领位员拿起菜单准备带位时，你看到靠墙有个空着的软垫卡座。怎么温和不生硬地提出想坐那里？",
+        "ko": "호스트가 메뉴판을 챙겨 안내하려는데 벽 쪽에 빈 부스석이 보입니다. 부담스럽지 않게 그 자리를 요청하려면 뭐라고 할까요?"
+      },
+      "options": [
+        "Change our seat to that wall bench.",
+        "We refuse normal chairs, give us a booth.",
+        "Out on the patio would be great!",
+        "Is there any chance we could grab a booth?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"Is there any chance we could grab a booth?\" sounds polite and flexible in case that section is reserved.",
+        "ja": "「Is there any chance we could grab a booth?」なら、予約席だった場合でも気まずくならない丁寧で柔軟な聞き方になります。",
+        "ne": "\"Is there any chance we could grab a booth?\" भन्दा त्यो ठाउँ बुक भइसकेको रहेछ भने पनि असहज नहुने गरी नम्र सुनिन्छ।",
+        "zh": "“Is there any chance we could grab a booth?”语气礼貌灵活，万一那个区域已被预订也不会尴尬。",
+        "ko": "\"Is there any chance we could grab a booth?\"라고 물으면 혹시 예약석이라 어렵더라도 민망하지 않게 정중한 인상을 줘요."
+      }
+    },
+    {
+      "id": "l44-q5",
+      "prompt": {
+        "en": "Your friends got seated ten minutes ago and you just arrived at the restaurant. What should you say to the host before walking into the dining room?",
+        "ja": "友人たちは10分前にすでに席に着いており、あなたが後から到着しました。客席へ入る前に受付スタッフへ何と言いますか？",
+        "ne": "साथीहरू १० मिनेटअगाडि नै भित्र बसिसकेका छन् र तपाईं भर्खर आइपुग्नुभयो। डाइनिङ हलतिर पस्नुअघि होस्टलाई के भन्नुहुन्छ?",
+        "zh": "你的朋友们十分钟前已经入座，你刚到餐厅门口。走进用餐区之前怎么跟迎宾员打招呼？",
+        "ko": "친구들이 10분 전에 먼저 자리를 잡았고 방금 식당에 도착했습니다. 홀 안으로 들어가기 전에 호스트에게 뭐라고 말할까요?"
+      },
+      "options": [
+        "Move aside, my friends are eating inside.",
+        "We have a 7:00 reservation under Sam.",
+        "Hey! I'm actually meeting friends who are already here - do you mind if I take a quick look around for them?",
+        "Could we get a table for one?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Letting the host know you are meeting seated friends and asking \"do you mind if I take a quick look around for them?\" is polite and clear.",
+        "ja": "先に来ている友人と合流することを伝え、「ちょっと中を見て探してもいいですか？」と一言断るのがスマートです。",
+        "ne": "पहिले आइसकेका साथी भेट्न लागेको बताउँदै \"भित्र एकछिन हेरेर खोज्दा हुन्छ?\" भन्नु एकदम सभ्य र स्पष्ट तरिका हो।",
+        "zh": "先说明朋友已经入座，再礼貌问一句能否进去找一下，既清楚又得体。",
+        "ko": "먼저 와 있는 일행과 합류한다고 알리고 잠깐 둘러보며 찾아봐도 될지 묻는 것이 가장 예의 바르고 자연스러워요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 43,
+    "title": "Fast-Casual Counters, Takeout & Delivery Apps",
+    "localizedTitle": {
+      "en": "Fast-Casual Counters, Takeout & Delivery Apps",
+      "ja": "ファストカジュアル・テイクアウト・デリバリーアプリ",
+      "ne": "फास्ट-क्याजुअल काउन्टर, टेकआउट र डेलिभरी एप",
+      "zh": "快休闲餐厅、外带自提与外卖App",
+      "ko": "패스트캐주얼 카운터, 포장 픽업 & 배달 앱"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 45,
+    "title": "Ordering at a Sit-Down Restaurant",
+    "localizedTitle": {
+      "en": "Ordering at a Sit-Down Restaurant",
+      "ja": "テーブルサービスのレストランで注文する",
+      "ne": "सिट-डाउन रेस्टुरेन्टमा खाना अर्डर गर्ने तरिका",
+      "zh": "在堂食正餐厅点餐",
+      "ko": "테이블 서비스 레스토랑에서 주문하기"
+    }
+  }
+}

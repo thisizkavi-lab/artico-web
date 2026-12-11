@@ -1,0 +1,2971 @@
+{
+  "lessonNumber": 70,
+  "slug": "nurse-intake-describing-symptoms-and-doctor-questions",
+  "title": "Nurse Intake, Describing Symptoms & Doctor Questions",
+  "localizedTitle": {
+    "en": "Nurse Intake, Describing Symptoms & Doctor Questions",
+    "ja": "看護師の問診・症状の伝え方・医師への質問",
+    "ne": "नर्सको प्रारम्भिक जाँच, लक्षण बताउने तरिका र डक्टरसँगका प्रश्नहरू",
+    "zh": "护士问诊、描述症状与咨询医生",
+    "ko": "간호사 예진, 증상 설명과 의사에게 질문하기"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "G",
+  "subunitTitle": "Pharmacies, Doctors, Insurance & Urgent Care",
+  "localizedSubunitTitle": {
+    "en": "Pharmacies, Doctors, Insurance & Urgent Care",
+    "ja": "薬局・医療保険・病院の受診・Urgent Care",
+    "ne": "औषधि पसल, स्वास्थ्य बीमा, डाक्टर र अर्जेन्ट केयर",
+    "zh": "药房买药、医疗保险、看病问诊与急诊选择",
+    "ko": "약국 · 건강보험 · 병원 진료 · 어전트 케어"
+  },
+  "goal": {
+    "en": "Navigate nurse vitals and the 1-10 pain scale, describe symptom quality and timelines clearly, and confirm pharmacy cross streets at wrap-up.",
+    "ja": "看護師によるバイタル測定や10段階の痛み確認に答え、痛みの質や経過を的確に伝え、最後に処方箋を送る薬局の場所を正確に指定できるようになる。",
+    "ne": "नर्सले लिने भाइटल्स र १ देखि १० सम्मको दुखाइ स्केलको जवाफ दिन, लक्षणको प्रकृति र समय प्रस्ट बताउन, अनि औषधि पठाउने फार्मेसीको सही ठाउँ टिपाउन सिक्ने।",
+    "zh": "顺畅配合护士测量生命体征和 1-10 级疼痛评分，清晰描述症状感受与持续时间，并在结束时准确报出取药药房的交叉路口。",
+    "ko": "간호사의 바이탈 체크와 1~10 통증 척도에 자연스럽게 답하고, 증상의 느낌과 경과를 또렷이 설명한 뒤 처방전을 보낼 약국 위치를 정확히 지정할 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Inside the exam room, a nurse runs through quick vitals and pain-scale questions before the doctor has ten focused minutes with you. Describing what the pain feels like, when it started, and where to send your prescription ensures nothing gets missed.",
+        "ja": "診察室に入ると、医師との10分ほどの診察の前に、まず看護師がバイタル測定や痛みの度合いを手早く確認します。どんな痛みか、いつ始まったか、そして処方箋をどの薬局に送るかを具体的に伝えられれば、大事な見落としを防げます。",
+        "ne": "जाँच कोठाभित्र डक्टरले दस मिनेट हेर्नुअघि नर्सले छिटो भाइटल्स र दुखाइको स्तर सोध्छिन्। दुखाइ कस्तो छ, कहिले सुरु भयो, र प्रेस्क्रिप्सन कुन फार्मेसीमा पठाउने भनी प्रस्ट बताउँदा कुनै कुरा छुट्दैन।",
+        "zh": "进入诊室后，护士会先快速测完生命体征并询问疼痛等级，随后医生通常只有十分钟集中看诊。清楚说出疼痛的感觉、开始时间以及接收处方的药房位置，能确保关键信息不遗漏。",
+        "ko": "진료실에 들어가면 의사와 10분 남짓 집중 진료를 보기 전에 간호사가 먼저 바이탈과 통증 강도를 빠르게 확인해요. 통증이 어떤 느낌인지, 언제 시작됐는지, 처방전을 어느 약국으로 보낼지 정확히 말하면 놓치는 부분 없이 진료받을 수 있습니다."
+      }
+    ],
+    "scene": "doctor-clinic",
+    "sceneFraming": "spot",
+    "seed": 70
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Vitals & Symptom Words",
+        "ja": "バイタル＆症状表現ワード",
+        "ne": "भाइटल्स र लक्षणका शब्द",
+        "zh": "体征与症状描述词",
+        "ko": "바이탈 · 증상 표현 단어"
+      },
+      "shortTitle": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "lead": {
+        "en": "Review nurse intake terms and everyday symptom adjectives before stepping into the exam room.",
+        "ja": "診察室に入る前に、バイタルチェックと痛み・不調の詳しい言い方をさっと確認しましょう。",
+        "ne": "जाँच कोठामा पस्नुअघि भाइटल्स, मेडिकल हिस्ट्री र लक्षण बताउने शब्दहरू छिट्टै हेर्नुहोस्।",
+        "zh": "进诊室前，先快速熟悉基础体征词汇和精准描述痛感与不适的高频词。",
+        "ko": "진료실에 들어가기 전에 바이탈 체크 단어와 통증·증상 표현을 먼저 정리해 보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "doctor-clinic",
+      "phraseSceneCaption": {
+        "en": "Key vitals, medical intake, and symptom adjectives nurses and doctors ask about every visit.",
+        "ja": "看護師のバイタル測定や診察室で毎回聞かれる、体調・痛み・症状を表す基本ワードです。",
+        "ne": "नर्सको जाँच र डक्टरसँगको कुराकानीमा सधैँ सोधिने भाइटल्स र लक्षणका मुख्य शब्दहरू।",
+        "zh": "每次去诊所护士测体征和医生问诊时最常使用的症状描述核心词。",
+        "ko": "진료실에 갈 때마다 간호사 예진과 의사 문진에서 늘 쓰는 활력 징후 및 증상 핵심 단어예요."
+      },
+      "phraseSeed": 701,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l70-vocab-prep",
+          "title": {
+            "en": "Vitals & Symptom Words",
+            "ja": "バイタル＆症状表現ワード",
+            "ne": "भाइटल्स र लक्षणका शब्द",
+            "zh": "体征与症状描述词",
+            "ko": "바이탈 · 증상 표현 단어"
+          },
+          "topicSlug": "body-health",
+          "groups": [
+            {
+              "id": "l70-vp-g1",
+              "title": {
+                "en": "Intake & Vitals",
+                "ja": "問診・バイタル測定",
+                "ne": "प्रारम्भिक जाँच र भाइटल्स",
+                "zh": "预检与生命体征",
+                "ko": "예진 · 활력 징후"
+              },
+              "items": [
+                {
+                  "id": "l70-vc-1",
+                  "en": "vitals",
+                  "spokenText": "vitals",
+                  "shortGloss": {
+                    "ja": "バイタル",
+                    "ne": "भाइटल्स (आधारभूत जाँच)",
+                    "zh": "生命体征",
+                    "ko": "바이탈(활력 징후)"
+                  },
+                  "meaning": {
+                    "en": "routine check-in measurements: blood pressure, heart rate, temperature, and weight",
+                    "ja": "診察前に測る基本数値（血圧・心拍数・体温・体重）",
+                    "ne": "जाँचअघिको आधारभूत मापन: रक्तचाप, मुटुको धड्कन, तापक्रम र तौल",
+                    "zh": "看诊前测量的基础生命体征（血压、心率、体温和体重）",
+                    "ko": "진료 전 기본 활력 징후 측정 (혈압, 맥박, 체온, 체중)"
+                  },
+                  "example": "The nurse will check your vitals first.",
+                  "exampleSpokenText": "The nurse will check your vitals first.",
+                  "exampleUnderline": "vitals"
+                },
+                {
+                  "id": "l70-vp-2",
+                  "en": "blood pressure",
+                  "spokenText": "blood pressure",
+                  "shortGloss": {
+                    "ja": "血圧",
+                    "ne": "रक्तचाप (बीपी)",
+                    "zh": "血压",
+                    "ko": "혈압"
+                  },
+                  "meaning": {
+                    "en": "the cuff check around your upper arm measuring heart pressure",
+                    "ja": "二の腕にカフを巻いて測る血圧",
+                    "ne": "पाखुरामा पट्टा बाँधेर नापिने रक्तचाप",
+                    "zh": "绑在上臂袖带处测量的血压值",
+                    "ko": "위팔에 압박대를 감고 재는 혈압"
+                  },
+                  "example": "Should I take my jacket off for blood pressure?",
+                  "exampleSpokenText": "Should I take my jacket off for blood pressure?",
+                  "exampleUnderline": "blood pressure"
+                },
+                {
+                  "id": "l70-vp-3",
+                  "en": "fever",
+                  "spokenText": "fever",
+                  "shortGloss": {
+                    "ja": "発熱・熱",
+                    "ne": "ज्वरो",
+                    "zh": "发烧",
+                    "ko": "열(발열)"
+                  },
+                  "meaning": {
+                    "en": "a higher-than-normal body temperature (typically 100.4°F / 38°C or above)",
+                    "ja": "平熱より高い体温（通常華氏100.4度／摂氏38度以上）",
+                    "ne": "सामान्यभन्दा बढी शरीरको तापक्रम (ज्वरो)",
+                    "zh": "高于正常的体温（发烧）",
+                    "ko": "정상 체온보다 높은 열이 나는 상태"
+                  },
+                  "example": "I've had a low-grade fever since yesterday.",
+                  "exampleSpokenText": "I've had a low-grade fever since yesterday.",
+                  "exampleUnderline": "fever"
+                },
+                {
+                  "id": "l70-vp-4",
+                  "en": "height",
+                  "spokenText": "height",
+                  "shortGloss": {
+                    "ja": "身長",
+                    "ne": "उचाइ",
+                    "zh": "身高",
+                    "ko": "키"
+                  },
+                  "meaning": {
+                    "en": "how tall you are, measured at intake alongside your weight",
+                    "ja": "問診の最初に体重とあわせて測る身長",
+                    "ne": "सुरुमै तौलसँगै नापिने तपाईंको उचाइ",
+                    "zh": "预检时和体重一起测量的身高",
+                    "ko": "예진 시 몸무게와 함께 재는 키"
+                  },
+                  "usageNote": {
+                    "en": "Nurses almost always pair this with weight as \"height and weight\" right at check-in.",
+                    "ja": "看護師の問診では体重とセットで \"height and weight\" と聞くのが定番です。",
+                    "ne": "नर्सले सुरुमै प्रायः \"height and weight\" (उचाइ र तौल) सँगै नाप्छन्।",
+                    "zh": "护士预检时几乎总是把身高和体重连在一起说 \"height and weight\"。",
+                    "ko": "예진 때는 간호사가 거의 항상 \"height and weight\"(키와 몸무게)를 묶어서 재요."
+                  },
+                  "example": "Let's check your height and weight on the scale.",
+                  "exampleSpokenText": "Let's check your height and weight on the scale.",
+                  "exampleUnderline": "height"
+                },
+                {
+                  "id": "l70-vp-5",
+                  "en": "medical history",
+                  "spokenText": "medical history",
+                  "shortGloss": {
+                    "ja": "既往歴・病歴",
+                    "ne": "विगतको स्वास्थ्य विवरण",
+                    "zh": "既往病史",
+                    "ko": "병력(과거 질환)"
+                  },
+                  "meaning": {
+                    "en": "past illnesses, surgeries, or conditions in your personal or family health record",
+                    "ja": "これまでの病気・手術歴や家族の持病に関する記録",
+                    "ne": "पहिले भएका रोग, अपरेसन वा परिवारको स्वास्थ्यसम्बन्धी विवरण",
+                    "zh": "个人或家族过往患病、手术及慢性病记录",
+                    "ko": "본인이나 가족의 과거 질환, 수술, 지병 기록"
+                  },
+                  "example": "Fill out your medical history on the intake form.",
+                  "exampleSpokenText": "Fill out your medical history on the intake form.",
+                  "exampleUnderline": "medical history"
+                },
+                {
+                  "id": "l70-vp-6",
+                  "en": "allergies",
+                  "spokenText": "allergies",
+                  "shortGloss": {
+                    "ja": "アレルギー",
+                    "ne": "एलर्जी",
+                    "zh": "过敏史",
+                    "ko": "알레르기"
+                  },
+                  "meaning": {
+                    "en": "bad reactions to specific medications (like penicillin), foods, or pollen",
+                    "ja": "特定の薬（ペニシリンなど）や食べ物・花粉に対するアレルギー反応",
+                    "ne": "कुनै औषधि, खाना वा धुलो-परागप्रति शरीरको प्रतिक्रिया",
+                    "zh": "对特定药物（如青霉素）、食物或花粉的过敏反应",
+                    "ko": "특정 약물(페니실린 등), 음식, 꽃가루 등에 대한 알레르기 반응"
+                  },
+                  "example": "Do you have any drug allergies?",
+                  "exampleSpokenText": "Do you have any drug allergies?",
+                  "exampleUnderline": "allergies"
+                }
+              ]
+            },
+            {
+              "id": "l70-vp-g2",
+              "title": {
+                "en": "Describing Symptoms",
+                "ja": "症状と経過の伝え方",
+                "ne": "लक्षण र फलोअप वर्णन",
+                "zh": "描述症状与复诊",
+                "ko": "증상 표현 · 추적 진료"
+              },
+              "items": [
+                {
+                  "id": "l70-vc-2",
+                  "en": "sharp vs. dull pain",
+                  "spokenText": "sharp versus dull pain",
+                  "shortGloss": {
+                    "ja": "鋭い・鈍い痛み",
+                    "ne": "तिखो / मधुरो दुखाइ",
+                    "zh": "刺痛 vs 钝痛",
+                    "ko": "찌르는 · 묵직한 통증"
+                  },
+                  "meaning": {
+                    "en": "sudden piercing pain vs. a steady, heavy background ache",
+                    "ja": "刺すように鋭い痛み ／ 重だるくじわじわ続く鈍い痛み",
+                    "ne": "तिखो सुईले घोचेजस्तो दुखाइ / लगातार भइरहने मधुरो दुखाइ",
+                    "zh": "突然尖锐的刺痛 / 持续隐隐作痛的钝痛",
+                    "ko": "날카롭게 찌르는 듯한 통증 / 묵직하고 은근하게 계속되는 통증"
+                  },
+                  "example": "Is it a sharp pain or more of a dull ache?",
+                  "exampleSpokenText": "Is it a sharp pain or more of a dull ache?",
+                  "exampleUnderline": "sharp pain"
+                },
+                {
+                  "id": "l70-vp-8",
+                  "en": "dizzy",
+                  "spokenText": "dizzy",
+                  "shortGloss": {
+                    "ja": "めまいがする",
+                    "ne": "रिंगटा लाग्ने",
+                    "zh": "头晕",
+                    "ko": "어지러운"
+                  },
+                  "meaning": {
+                    "en": "feeling lightheaded, unsteady, or like the room is spinning",
+                    "ja": "ふらついたり、視界が回ったりしてめまいがする状態",
+                    "ne": "टाउको घुमेजस्तो वा लडखडाएजस्तो महसुस हुनु",
+                    "zh": "觉得头重脚轻、站不稳或天旋地转",
+                    "ko": "머리가 핑 돌거나 어질어질하고 휘청거리는 느낌"
+                  },
+                  "example": "I felt dizzy when I stood up too fast.",
+                  "exampleSpokenText": "I felt dizzy when I stood up too fast.",
+                  "exampleUnderline": "dizzy"
+                },
+                {
+                  "id": "l70-vc-3",
+                  "en": "swollen",
+                  "spokenText": "swollen",
+                  "shortGloss": {
+                    "ja": "腫れている",
+                    "ne": "सुन्निएको",
+                    "zh": "肿胀的",
+                    "ko": "부어오른"
+                  },
+                  "meaning": {
+                    "en": "puffed up larger than usual after a sprain, bite, or infection",
+                    "ja": "捻挫や炎症などで普段よりぷっくり腫れている状態",
+                    "ne": "मर्किँदा वा सुन्निँदा सामान्यभन्दा फुलेको अवस्था",
+                    "zh": "因扭伤、叮咬或发炎而肿起来的",
+                    "ko": "삐거나 염증이 생겨 평소보다 퉁퉁 부어오른 상태"
+                  },
+                  "example": "My right ankle looks swollen and sore.",
+                  "exampleSpokenText": "My right ankle looks swollen and sore.",
+                  "exampleUnderline": "swollen"
+                },
+                {
+                  "id": "l70-vp-10",
+                  "en": "itchy",
+                  "spokenText": "itchy",
+                  "shortGloss": {
+                    "ja": "かゆい",
+                    "ne": "चिलाउने",
+                    "zh": "发痒的",
+                    "ko": "가려운"
+                  },
+                  "meaning": {
+                    "en": "irritated skin, eyes, or throat that makes you want to scratch",
+                    "ja": "皮膚や目・喉がかゆくてかきたくなる状態",
+                    "ne": "कन्याउन मन लाग्ने गरी चिलाइरहेको अवस्था",
+                    "zh": "皮肤、眼睛或喉咙发痒想抓的感觉",
+                    "ko": "피부나 눈, 목 등이 근질거려 긁고 싶은 상태"
+                  },
+                  "example": "This rash on my arm is red and itchy.",
+                  "exampleSpokenText": "This rash on my arm is red and itchy.",
+                  "exampleUnderline": "itchy"
+                },
+                {
+                  "id": "l70-vp-11",
+                  "en": "persistent",
+                  "spokenText": "persistent",
+                  "shortGloss": {
+                    "ja": "しつこく続く",
+                    "ne": "लगातार भइरहने",
+                    "zh": "持续不退的",
+                    "ko": "계속 이어지는"
+                  },
+                  "meaning": {
+                    "en": "a symptom that keeps lingering for days or weeks instead of going away",
+                    "ja": "治まらずに何日も・何週間もしつこく続いている状態",
+                    "ne": "निको नभई कैयौँ दिन वा हप्तासम्म लगातार रहिरहने",
+                    "zh": "症状持续好几天甚至几周一直不消退",
+                    "ko": "사라지지 않고 며칠 또는 몇 주씩 꾸준히 계속되는"
+                  },
+                  "example": "I've had a persistent cough for two weeks.",
+                  "exampleSpokenText": "I've had a persistent cough for two weeks.",
+                  "exampleUnderline": "persistent"
+                },
+                {
+                  "id": "l70-vc-4",
+                  "en": "nauseous",
+                  "spokenText": "nauseous",
+                  "shortGloss": {
+                    "ja": "吐き気がする",
+                    "ne": "वाकवाकी लाग्ने",
+                    "zh": "恶心反胃",
+                    "ko": "메스꺼운"
+                  },
+                  "meaning": {
+                    "en": "feeling sick to your stomach like you might throw up",
+                    "ja": "胃がムカムカして吐き気がする状態",
+                    "ne": "पेट गडबड भई बान्ता होला जस्तो महसुस हुनु",
+                    "zh": "反胃、恶心想吐的感觉",
+                    "ko": "속이 울렁거리고 토할 것 같은 느낌"
+                  },
+                  "example": "I've felt slightly nauseous since last night.",
+                  "exampleSpokenText": "I've felt slightly nauseous since last night.",
+                  "exampleUnderline": "nauseous"
+                },
+                {
+                  "id": "l70-vp-13",
+                  "en": "follow-up",
+                  "spokenText": "follow up",
+                  "shortGloss": {
+                    "ja": "再診・経過観察",
+                    "ne": "फलोअप जाँच",
+                    "zh": "复诊随访",
+                    "ko": "재진(추적 진료)"
+                  },
+                  "meaning": {
+                    "en": "a second check-in visit later to make sure you're healing or review test results",
+                    "ja": "回復具合の確認や検査結果の説明のために後日受ける再診",
+                    "ne": "निको भइरहेको छ कि भनी हेर्न वा रिपोर्ट बुझ्न पछि गरिने जाँच",
+                    "zh": "之后复查恢复情况或查看检验结果的复诊",
+                    "ko": "회복 경과나 검사 결과를 확인하기 위해 다시 방문하는 재진"
+                  },
+                  "example": "Let's book a follow-up visit in two weeks.",
+                  "exampleSpokenText": "Let's book a follow-up visit in two weeks.",
+                  "exampleUnderline": "follow-up"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Nurse Intake, the 1-10 Pain Scale & Exact Symptoms",
+        "ja": "看護師の問診・10段階の痛み・具体的な症状の伝え方",
+        "ne": "नर्सको प्रारम्भिक जाँच, १-१० दुखाइ स्केल र लक्षण वर्णन",
+        "zh": "护士问诊、1-10疼痛评分与精准描述症状",
+        "ko": "간호사 예진, 1~10 통증 척도와 정확한 증상 설명"
+      },
+      "shortTitle": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "lead": {
+        "en": "Handle vitals, allergies, and medical history smoothly, rate your pain from 1 to 10, and describe symptoms and timelines clearly.",
+        "ja": "バイタル測定やアレルギー・既往歴の確認に答え、痛みを10段階で伝え、痛み方や発症時期を具体的に説明しましょう。",
+        "ne": "भाइटल्स, एलर्जी र स्वास्थ्य विवरण दिनुहोस्, १ देखि १० को स्केलमा दुखाइ बताउनुहोस् अनि लक्षण र समय प्रस्ट पार्नुहोस्।",
+        "zh": "配合测生命体征、核对过敏与病史，按 1 到 10 评估疼痛，并说清症状感受与持续时间。",
+        "ko": "바이탈 측정과 알레르기·병력 확인에 답하고, 통증을 1~10으로 말한 뒤 증상과 시작 시점을 정확히 설명해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "doctor-clinic",
+      "phraseSceneCaption": {
+        "en": "Getting your vitals checked by the nurse and rating ankle pain on a scale of 1 to 10.",
+        "ja": "看護師にバイタルを測ってもらいながら、足首の腫れと痛みを10段階で伝える場面です。",
+        "ne": "नर्सबाट भाइटल्स जाँच गराउँदै गोलीगाँठो सुन्निएको र १-१० मा कति दुख्छ भनी बताउँदै।",
+        "zh": "护士测量基础生命体征时，向她说明脚踝肿胀并按 1 到 10 给疼痛打分。",
+        "ko": "간호사에게 바이탈을 측정받으며 부어오른 발목 통증을 1~10 척도로 설명하는 장면이에요."
+      },
+      "phraseSeed": 702,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l70-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l70-cl-1",
+              "situation": {
+                "en": "Handling vitals, allergies & medical history checks",
+                "ja": "身長・体重・血圧の測定と、薬アレルギー・既往歴の確認に答える",
+                "ne": "भाइटल्स, एलर्जी र मेडिकल हिस्ट्रीको प्रश्नमा जवाफ दिँदा",
+                "zh": "配合测身高体重血压，并回答过敏史与既往病史",
+                "ko": "바이탈 측정, 약물 알레르기 · 병력 질문에 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Nurse asks",
+                "ja": "看護師の案内",
+                "ne": "नर्सले सोध्दा",
+                "zh": "护士问",
+                "ko": "간호사 안내"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l70-p-1",
+                  "en": "Let's grab your height, weight, and blood pressure first.",
+                  "spokenText": "Let's grab your height, weight, and blood pressure first.",
+                  "meaning": {
+                    "en": "Handling vitals, allergies & medical history checks",
+                    "ja": "まず身長・体重と血圧を測りますね。",
+                    "ne": "पहिले तपाईंको उचाइ, तौल र रक्तचाप नापौँ है।",
+                    "zh": "我们先测一下身高、体重和血压。",
+                    "ko": "먼저 키, 몸무게랑 혈압부터 잴게요."
+                  }
+                },
+                {
+                  "id": "l70-p-2",
+                  "en": "Any changes to your medical history, daily meds, or drug allergies?",
+                  "spokenText": "Any changes to your medical history, daily meds, or drug allergies?",
+                  "meaning": {
+                    "en": "Handling vitals, allergies & medical history checks",
+                    "ja": "既往歴、普段飲んでいる薬、薬のアレルギーに変更はありますか？",
+                    "ne": "तपाईंको मेडिकल हिस्ट्री, दिनहुँ खाने औषधि वा एलर्जीमा केही परिवर्तन छ?",
+                    "zh": "您的既往病史、日常用药或药物过敏有没有变化？",
+                    "ko": "병력이나 평소 복용 약, 약물 알레르기에 바뀐 게 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l70-r-1",
+                  "en": "Sure - should I slip my jacket off for blood pressure?",
+                  "spokenText": "Sure, should I slip my jacket off for blood pressure?",
+                  "meaning": {
+                    "en": "Handling vitals, allergies & medical history checks",
+                    "ja": "はい、血圧を測るのに上着は脱いだほうがいいですか？",
+                    "ne": "हुन्छ - रक्तचाप नाप्न म मेरो ज्याकेट फुकालूँ?",
+                    "zh": "好的 - 测血压需要我把外套脱掉吗？",
+                    "ko": "네 - 혈압 재려면 외투를 벗는 게 좋을까요?"
+                  }
+                },
+                {
+                  "id": "l70-r-2",
+                  "en": "No drug allergies, and I've just been taking Advil.",
+                  "spokenText": "No drug allergies, and I've just been taking Advil.",
+                  "meaning": {
+                    "en": "Handling vitals, allergies & medical history checks",
+                    "ja": "薬のアレルギーはなく、アドビルだけ飲んでいます。",
+                    "ne": "कुनै औषधिको एलर्जी छैन, मैले खाली एडभिल मात्र खाइरहेको छु।",
+                    "zh": "没有药物过敏，我这两天只吃了 Advil 止痛药。",
+                    "ko": "약물 알레르기는 없고, 애드빌만 먹고 있었어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Nurses check drug allergies, medical history, and recent painkillers at every single visit.",
+                "ja": "薬のアレルギー、既往歴、今日飲んだ市販薬は、どの診察でも最初に確認されます。",
+                "ne": "औषधिको एलर्जी, मेडिकल हिस्ट्री र आज खाएको दुखाइ कम गर्ने औषधि हरेक जाँचमा सोधिन्छ।",
+                "zh": "每次看诊护士都会例行核对药物过敏、病史以及近期吃过的止痛药。",
+                "ko": "약물 알레르기, 병력, 최근 먹은 진통제는 모든 진료 예진에서 꼭 확인해요."
+              }
+            },
+            {
+              "id": "l70-cl-2",
+              "situation": {
+                "en": "Explaining why you came & answering the 1-10 pain scale",
+                "ja": "来院理由と1〜10段階の痛みスコアを具体的に答える",
+                "ne": "आउनुको कारण र १-१० को दुखाइ स्केल बताउँदा",
+                "zh": "说明就诊原因并按 1 到 10 分准确报出痛感",
+                "ko": "내원 이유와 1~10 통증 척도 정확히 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Nurse asks",
+                "ja": "看護師の質問",
+                "ne": "नर्सले सोध्दा",
+                "zh": "护士问",
+                "ko": "간호사 질문"
+              },
+              "replyRole": {
+                "en": "How you answer",
+                "ja": "あなたの答え方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "이렇게 말해요"
+              },
+              "prompts": [
+                {
+                  "id": "l70-p-3",
+                  "en": "What brings you in today? On a scale of 1 to 10, how bad is it?",
+                  "spokenText": "What brings you in today? On a scale of one to ten, how bad is it?",
+                  "meaning": {
+                    "en": "Explaining why you came & answering the 1-10 pain scale",
+                    "ja": "今日はどうされましたか？1から10で表すと痛みはどのくらいですか？",
+                    "ne": "आज के समस्याले आउनुभयो? १ देखि १० मा दुखाइ कति छ?",
+                    "zh": "今天哪里不舒服？按 1 到 10 打分有多疼？",
+                    "ko": "오늘 어디가 불편해서 오셨나요? 1에서 10 사이로 치면 얼마나 아픈가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l70-r-3",
+                  "en": "My right ankle's swollen and tender after twisting it Tuesday.",
+                  "spokenText": "My right ankle's swollen and tender after twisting it Tuesday.",
+                  "meaning": {
+                    "en": "Explaining why you came & answering the 1-10 pain scale",
+                    "ja": "火曜日にひねってから、右足首が腫れて押すと痛いんです。",
+                    "ne": "मंगलबार मर्किएदेखि दाहिने गोलीगाँठो सुन्निएको छ र छुँदा दुख्छ।",
+                    "zh": "周二崴了一下之后，右脚踝一直肿着，一按就疼。",
+                    "ko": "화요일에 삔 뒤로 오른쪽 발목이 부어오르고 누르면 아파요."
+                  }
+                },
+                {
+                  "id": "l70-r-4",
+                  "en": "About a 4 sitting still, and a 7 walking.",
+                  "spokenText": "About a four sitting still, and a seven walking.",
+                  "tag": {
+                    "en": "Rest vs. moving",
+                    "ja": "安静時＆動作時",
+                    "ne": "बस्दा र हिँड्दा",
+                    "zh": "静息 vs 活动",
+                    "ko": "안정 시 · 보행 시"
+                  },
+                  "meaning": {
+                    "en": "Explaining why you came & answering the 1-10 pain scale",
+                    "ja": "座ってじっとしていれば4くらいで、歩くと7くらいです。",
+                    "ne": "चुप लागेर बस्दा ४ जति छ, अनि हिँड्दा ७ पुग्छ।",
+                    "zh": "坐着不动大概是 4 分，走路用力时有 7 分。",
+                    "ko": "가만히 앉아 있으면 4 정도고, 걸으면 7 정도예요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Giving one number at rest and one when moving helps doctors pinpoint severity fast.",
+                "ja": "安静時と動かしたときの2つの数字を伝えると、重症度が一目で伝わります。",
+                "ne": "बसिराख्दा र हिँड्दाको छुट्टाछुट्टै अंक बताउँदा डक्टरलाई जाँच्न निकै सजिलो हुन्छ।",
+                "zh": "分别报出静止时和用力时的两个分数，医生一眼就能判断严重程度。",
+                "ko": "가만히 있을 때와 움직일 때 두 가지 숫자를 말해주면 상태를 훨씬 정확히 파악해요."
+              }
+            },
+            {
+              "id": "l70-cl-3",
+              "situation": {
+                "en": "Describing whether pain feels sharp or dull",
+                "ja": "痛みが鋭いか鈍いかを具体的に伝える",
+                "ne": "दुखाइ तिखो छ कि मधुरो छ भनी बताउँदा",
+                "zh": "形容疼痛是刺痛还是闷痛",
+                "ko": "통증이 찌르는 느낌인지 묵직한지 설명하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You describe",
+                "ja": "あなたの説明",
+                "ne": "तपाईंको वर्णन",
+                "zh": "你描述",
+                "ko": "증상 설명하기"
+              },
+              "replyRole": {
+                "en": "Doctor checks",
+                "ja": "医師の確認",
+                "ne": "डक्टरको प्रतिक्रिया",
+                "zh": "医生跟进",
+                "ko": "의사 확인"
+              },
+              "prompts": [
+                {
+                  "id": "l70-p-4",
+                  "en": "It's a sharp, stabbing pain when I swallow.",
+                  "spokenText": "It's a sharp, stabbing pain when I swallow.",
+                  "tag": {
+                    "en": "Sharp pain",
+                    "ja": "鋭い痛み",
+                    "ne": "तिखो दुखाइ",
+                    "zh": "刺痛",
+                    "ko": "찌르는 통증"
+                  },
+                  "meaning": {
+                    "en": "Describing whether pain feels sharp or dull",
+                    "ja": "飲み込むときに、刺すような鋭い痛みがあります。",
+                    "ne": "निल्दा तिखो सुईले घोचेजस्तो दुख्छ।",
+                    "zh": "咽东西的时候有一种尖锐的刺痛感。",
+                    "ko": "삼킬 때 날카롭게 찌르는 듯이 아파요."
+                  }
+                },
+                {
+                  "id": "l70-p-5",
+                  "en": "More of a dull, constant ache in my lower back.",
+                  "spokenText": "More of a dull, constant ache in my lower back.",
+                  "tag": {
+                    "en": "Dull ache",
+                    "ja": "鈍い痛み",
+                    "ne": "मधुरो दुखाइ",
+                    "zh": "钝痛",
+                    "ko": "묵직한 통증"
+                  },
+                  "meaning": {
+                    "en": "Describing whether pain feels sharp or dull",
+                    "ja": "腰のあたりが、ずっと鈍く重だるく痛む感じです。",
+                    "ne": "कम्मरको तल्लो भागमा लगातार मधुरो र भारी दुखाइ छ।",
+                    "zh": "更像是下背部持续不断的隐隐钝痛。",
+                    "ko": "허리 아래쪽이 계속 묵직하고 은근하게 아픈 느낌이에요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l70-r-5",
+                  "en": "Got it. Have you felt nauseous or had any chills too?",
+                  "spokenText": "Got it. Have you felt nauseous or had any chills too?",
+                  "meaning": {
+                    "en": "Describing whether pain feels sharp or dull",
+                    "ja": "わかりました。吐き気や寒気などもありますか？",
+                    "ne": "बुझेँ। वाकवाकी लाग्ने वा जाडो भएर काम्ने पनि भएको छ?",
+                    "zh": "明白了。另外有觉得恶心反胃或者发冷打颤吗？",
+                    "ko": "알겠어요. 혹시 속이 메스껍거나 오한도 있으셨나요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Telling the doctor whether pain is sharp and stabbing or a dull, constant ache helps narrow down the cause fast.",
+                "ja": "刺すように鋭い（sharp）か、重だるく鈍い（dull ache）かを伝えるだけで、医師が原因を絞りやすくなります。",
+                "ne": "दुखाइ तिखो (sharp) छ कि लगातार मधुरो (dull ache) छ भनी स्पष्ट भन्दा डक्टरलाई कारण पत्ता लगाउन सजिलो हुन्छ।",
+                "zh": "说清是尖锐刺痛（sharp）还是持续闷痛（dull ache），能帮医生更快判断病因。",
+                "ko": "찌르듯 날카로운 통증(sharp)인지, 묵직하게 이어지는 통증(dull ache)인지 구분해 말하면 원인을 훨씬 빨리 좁힐 수 있어요."
+              }
+            },
+            {
+              "id": "l70-cl-3b",
+              "situation": {
+                "en": "Mentioning a fever, dizziness, or an itchy rash",
+                "ja": "微熱・めまい・かゆみのある発疹など他の症状を伝える",
+                "ne": "ज्वरो, रिंगटा वा चिलाउने दागजस्ता अरू लक्षण बताउँदा",
+                "zh": "补充说明发烧、头晕或发痒红疹等伴随症状",
+                "ko": "미열·어지럼증·가려운 발진 등 동반 증상 알리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You mention",
+                "ja": "あなたの報告",
+                "ne": "तपाईंले बताउँदा",
+                "zh": "你补充说",
+                "ko": "증상 알리기"
+              },
+              "replyRole": {
+                "en": "Doctor checks",
+                "ja": "医師の確認",
+                "ne": "डक्टरको प्रतिक्रिया",
+                "zh": "医生跟进",
+                "ko": "의사 확인"
+              },
+              "prompts": [
+                {
+                  "id": "l70-p-6",
+                  "en": "I've also had a low-grade fever, dizzy spells, and an itchy rash.",
+                  "spokenText": "I've also had a low-grade fever, dizzy spells, and an itchy rash.",
+                  "tag": {
+                    "en": "Other symptoms",
+                    "ja": "その他の症状",
+                    "ne": "अरू लक्षण",
+                    "zh": "伴随症状",
+                    "ko": "동반 증상"
+                  },
+                  "meaning": {
+                    "en": "Mentioning a fever, dizziness, or an itchy rash",
+                    "ja": "微熱とめまいもあって、かゆい発疹も出ています。",
+                    "ne": "हल्का ज्वरो, रिंगटा र चिलाउने दागहरू पनि आएको छ।",
+                    "zh": "我还伴有低烧、阵发头晕，以及发痒的红疹。",
+                    "ko": "미열이랑 어지럼증도 있고 가려운 발진도 생겼어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l70-r-6",
+                  "en": "Okay, let's get a closer look at that rash and check your throat.",
+                  "spokenText": "Okay, let's get a closer look at that rash and check your throat.",
+                  "meaning": {
+                    "en": "Mentioning a fever, dizziness, or an itchy rash",
+                    "ja": "わかりました、その発疹と喉の状態を詳しく診てみましょう。",
+                    "ne": "ल ठीक छ, त्यो दाग नजिकबाट हेरौँ अनि घाँटी पनि जाँचौँ।",
+                    "zh": "好的，我来仔细看看那个疹子，再检查一下您的喉咙。",
+                    "ko": "좋아요, 발진을 자세히 살펴보고 목도 확인해 볼게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Mentioning extra clues like dizzy spells, fever, or an itchy rash right away gives your doctor the full picture.",
+                "ja": "めまい・微熱・かゆい発疹などの随伴症状も最初にまとめて伝えると、診察がずっとスムーズになります。",
+                "ne": "रिंगटा, हल्का ज्वरो वा चिलाउने दागजस्ता अरू लक्षण पनि सुरुमै बताउँदा डक्टरले पूरै अवस्था बुझ्छन्।",
+                "zh": "把头晕、低烧或发痒红疹这些伴随症状一起说出来，医生就能掌握完整病情。",
+                "ko": "어지럼증, 미열, 가려운 발진 같은 동반 증상도 처음에 함께 말하면 진료가 훨씬 정확해져요."
+              }
+            },
+            {
+              "id": "l70-cl-4",
+              "situation": {
+                "en": "Explaining timelines & triggers",
+                "ja": "いつから続いていて、どんなときに悪化するかを伝える",
+                "ne": "कहिलेदेखि सुरु भयो र के गर्दा बढ्छ भनी बताउँदा",
+                "zh": "说明持续时间与诱发因素",
+                "ko": "시작 시점과 심해지는 조건 말하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You explain",
+                "ja": "あなたの説明",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你说明",
+                "ko": "경과 설명"
+              },
+              "replyRole": {
+                "en": "Nurse notes",
+                "ja": "看護師の反応",
+                "ne": "नर्सको जवाफ",
+                "zh": "护士回应",
+                "ko": "간호사 반응"
+              },
+              "prompts": [
+                {
+                  "id": "l70-p-7",
+                  "en": "It's been persistent for three days and gets worse at night.",
+                  "spokenText": "It's been persistent for three days and gets worse at night.",
+                  "meaning": {
+                    "en": "Explaining timelines & triggers",
+                    "ja": "3日前からずっと続いていて、夜になると悪化します。",
+                    "ne": "तीन दिनदेखि लगातार भइरहेको छ र राति झन् बढ्छ।",
+                    "zh": "已经持续三天不退了，而且一到晚上就更严重。",
+                    "ko": "사흘째 계속 이어지고 있는데 밤이 되면 더 심해져요."
+                  }
+                },
+                {
+                  "id": "l70-p-8",
+                  "en": "It comes and goes, mostly after I eat.",
+                  "spokenText": "It comes and goes, mostly after I eat.",
+                  "meaning": {
+                    "en": "Explaining timelines & triggers",
+                    "ja": "痛んだり治まったりするのですが、主に食後に出ます。",
+                    "ne": "यो आउने-जाने भइरहन्छ, विशेष गरी खाना खाएपछि।",
+                    "zh": "时好时坏，大多是在吃完东西之后发作。",
+                    "ko": "아팠다 괜찮았다 하는데, 주로 밥 먹고 난 뒤에 그래요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l70-r-7",
+                  "en": "That timeline helps a lot - the doctor will be right in.",
+                  "spokenText": "That timeline helps a lot, the doctor will be right in.",
+                  "meaning": {
+                    "en": "Explaining timelines & triggers",
+                    "ja": "経過がよくわかりました。まもなく先生が来ますね。",
+                    "ne": "कहिले सुरु भयो भन्ने थाहा पाउँदा धेरै सजिलो भयो - डक्टर अहिल्यै आउनुहुन्छ।",
+                    "zh": "时间线非常清楚，医生马上就进来。",
+                    "ko": "경과 설명이 아주 도움이 됐어요. 의사 선생님이 곧 들어오실 거예요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Sharing when it started and what triggers it answers the doctor's next two questions in one breath.",
+                "ja": "発症時期と悪化するタイミングを最初に話すと、医師が次に聞く2つの質問を一度に答えられます。",
+                "ne": "कहिले सुरु भयो र के गर्दा बल्झिन्छ सँगै बताउँदा डक्टरले सोध्ने पछिल्ला दुई प्रश्नको उत्तर एकैपटक पुग्छ।",
+                "zh": "把发病时间和诱因合并成一句话，正好回答了医生接下来要追问的两个问题。",
+                "ko": "시작 시점과 악화 요인을 한 번에 말하면 의사가 이어서 물어볼 두 가지 질문을 미리 답해 줄 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l70-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Clinic Intake: Sabina Rates Her Ankle Pain",
+            "ja": "看護師の問診：サビナが足首の痛みを伝える",
+            "ne": "प्रारम्भिक जाँच: सबिनाले गोलीगाँठोको दुखाइ बताउँदा",
+            "zh": "诊前问诊：萨比娜描述脚踝肿痛程度",
+            "ko": "예진 체크: 사비나가 발목 통증을 설명하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Thursday morning at a neighborhood clinic. Jake gives Sabina a ride after she twisted her ankle earlier in the week, and inside the exam room the nurse starts with her vitals.",
+            "ja": "木曜の朝、近所のクリニックにて。今週初めに足首をひねったサビナをジェイクが車で送り届け、診察室に入ったサビナはまず看護師にバイタルを測ってもらいます。",
+            "ne": "बिहीबार बिहान नजिकैको क्लिनिकमा। हप्ताको सुरुतिर गोलीगाँठो मर्किएकी सबिनालाई जेकले गाडीमा पुर्‍याइदिन्छन्, र जाँच कोठाभित्र नर्सले सुरुमा भाइटल्स नाप्छिन्।",
+            "zh": "周四上午在社区诊所。萨比娜这周早些时候崴伤了脚踝，杰克开车送她来看诊；走进诊室后，护士先帮她测量生命体征。",
+            "ko": "목요일 아침 동네 클리닉. 주 초반에 발목을 삔 사비나를 제이크가 차로 데려다주었고, 진료실에 들어간 사비나는 간호사에게 바이탈부터 측정받습니다."
+          },
+          "turns": [
+            {
+              "id": "l70-c1-t1",
+              "who": "Nurse",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Let's grab your vitals first! What brings you in today?",
+              "spokenText": "Let's grab your vitals first! What brings you in today?",
+              "highlights": [
+                "vitals"
+              ],
+              "meaning": {
+                "en": "Let's grab your vitals first! What brings you in today?",
+                "ja": "まずバイタルを測りますね！今日はどうされましたか？",
+                "ne": "पहिले तपाईंको भाइटल्स लिऔँ है! आज के समस्याले आउनुभयो?",
+                "zh": "我们先测一下生命体征！今天哪里不舒服？",
+                "ko": "먼저 바이탈부터 잴게요! 오늘 어디가 불편해서 오셨나요?"
+              }
+            },
+            {
+              "id": "l70-c1-t2",
+              "who": "Sabina",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "My right ankle's swollen and tender after twisting it Tuesday.",
+              "spokenText": "My right ankle's swollen and tender after twisting it Tuesday.",
+              "highlights": [
+                "swollen",
+                "tender"
+              ],
+              "meaning": {
+                "en": "My right ankle's swollen and tender after twisting it Tuesday.",
+                "ja": "火曜日にひねってから、右足首が腫れて押すと痛いんです。",
+                "ne": "मंगलबार मर्किएदेखि दाहिने गोलीगाँठो सुन्निएको छ र छुँदा दुख्छ।",
+                "zh": "周二崴了一下之后，右脚踝一直肿着，一按就疼。",
+                "ko": "화요일에 삔 뒤로 오른쪽 발목이 부어오르고 누르면 아파요."
+              }
+            },
+            {
+              "id": "l70-c1-t3",
+              "who": "Nurse",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Got it. On a scale of 1 to 10, how bad?",
+              "spokenText": "Got it. On a scale of one to ten, how bad?",
+              "highlights": [],
+              "meaning": {
+                "en": "Got it. On a scale of 1 to 10, how bad?",
+                "ja": "わかりました。痛みを1から10で表すとどのくらいですか？",
+                "ne": "बुझेँ। १ देखि १० सम्ममा भन्नुपर्दा दुखाइ कति छ?",
+                "zh": "明白了。从 1 到 10 打分的话有多疼？",
+                "ko": "알겠습니다. 1에서 10 사이로 치면 얼마나 아픈가요?"
+              }
+            },
+            {
+              "id": "l70-c1-t4",
+              "who": "Sabina",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "About a 4 sitting still, and a 7 walking.",
+              "spokenText": "About a four sitting still, and a seven walking.",
+              "highlights": [
+                "About a 4 sitting still, and a 7 walking."
+              ],
+              "meaning": {
+                "en": "About a 4 sitting still, and a 7 walking.",
+                "ja": "じっと座っていれば4くらいで、歩くと7くらいです。",
+                "ne": "बसिराख्दा ४ जति, अनि हिँड्दा चाहिँ ७ पुग्छ।",
+                "zh": "坐着不动大概 4 分，走路时有 7 分。",
+                "ko": "가만히 앉아 있을 땐 4 정도고, 걸으면 7 정도예요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Doctor Questions, E-Prescriptions & Follow-Up",
+        "ja": "医師への質問・処方箋の薬局指定・再診と診断書",
+        "ne": "डक्टरसँगका प्रश्न, फार्मेसी छनोट र फलोअप",
+        "zh": "咨询医生、指定药房与复诊病假条",
+        "ko": "의사 질문, 전자처방 약국 지정과 추적 진료"
+      },
+      "shortTitle": {
+        "en": "Wrap-Up & Follow-Up",
+        "ja": "診察後の確認と再診",
+        "ne": "जाँच समापन र फलोअप",
+        "zh": "看诊收尾与复诊",
+        "ko": "진료 마무리 · 재진"
+      },
+      "lead": {
+        "en": "Ask about recovery timelines, warning signs, and follow-up visits, name your pharmacy cross streets, and request a work note or portal results.",
+        "ja": "回復の目安や危険なサイン・再診予定を確認し、処方箋を送る薬局の交差点名を伝え、診断書やアプリでの検査結果を確認しましょう。",
+        "ne": "कति दिनमा निको हुन्छ, खतराका लक्षण र फलोअपबारे सोध्नुहोस्, फार्मेसीको चोक बताउनुहोस् र अफिसको नोट वा पोर्टल रिपोर्ट बुझ्नुहोस्।",
+        "zh": "询问恢复时间、危险信号与复诊安排，报准接收电子处方的药房十字路口，并顺手开病假条、确认在线查结果。",
+        "ko": "회복 기간과 위험 신호·재진 일정을 묻고, 처방전을 보낼 약국 교차로, 직장용 확인서와 환자 포털 결과를 챙겨 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "pharmacy-wellness",
+      "phraseSceneCaption": {
+        "en": "Naming the exact cross streets for your pharmacy e-prescription and getting a work note before leaving.",
+        "ja": "電子処方箋を送ってもらう薬局の通りの名前を伝え、職場用の診断書を受け取る場面です。",
+        "ne": "ई-प्रेस्क्रिप्सन पठाउने फार्मेसीको ठीक चोक बताउँदै अफिसमा बुझाउने डक्टरको नोट माग्दै।",
+        "zh": "报出药房所在的准确十字路口以便发送电子处方，并在离开前请医生开具病假条。",
+        "ko": "전자처방전을 보낼 약국의 정확한 교차로를 말하고 회사 제출용 진료 확인서를 챙기는 장면이에요."
+      },
+      "phraseSeed": 703,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l70-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l70-cl-5",
+              "situation": {
+                "en": "Asking whether you need antibiotics",
+                "ja": "抗生物質が必要かどうかを医師に聞く",
+                "ne": "एन्टिबायोटिक चाहिन्छ कि भनी डक्टरसँग सोध्दा",
+                "zh": "询问是否需要服用抗生素",
+                "ko": "항생제가 필요한지 의사에게 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "의사에게 질문"
+              },
+              "replyRole": {
+                "en": "Doctor answers",
+                "ja": "医師の説明",
+                "ne": "डक्टरको जवाफ",
+                "zh": "医生回答",
+                "ko": "의사 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l70-p-9",
+                  "en": "Do I need antibiotics, or will this clear up on its own?",
+                  "spokenText": "Do I need antibiotics, or will this clear up on its own?",
+                  "meaning": {
+                    "en": "Asking whether you need antibiotics",
+                    "ja": "抗生物質は必要ですか、それとも自然に治りますか？",
+                    "ne": "मलाई एन्टिबायोटिक चाहिन्छ कि यो आफैँ निको हुन्छ?",
+                    "zh": "请问这需要吃抗生素吗，还是会自己好转？",
+                    "ko": "항생제를 먹어야 할까요, 아니면 자연히 나을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l70-r-8",
+                  "en": "Antibiotics should help within two days. Come back if you spike a high fever.",
+                  "spokenText": "Antibiotics should help within two days. Come back if you spike a high fever.",
+                  "meaning": {
+                    "en": "Asking whether you need antibiotics",
+                    "ja": "抗生物質で2日以内には楽になりますよ。高熱が出たらすぐまた来てください。",
+                    "ne": "एन्टिबायोटिकले दुई दिनभित्रै सन्चो बनाउँछ। उच्च ज्वरो आएमा तुरुन्तै फर्किनुहोला।",
+                    "zh": "吃上抗生素两天内就会好转。如果发高烧请立刻回来复查。",
+                    "ko": "항생제 드시면 이틀 안에 나아질 거예요. 고열이 나면 바로 다시 오세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking directly whether medication is needed or if rest alone works helps you understand the treatment plan.",
+                "ja": "薬が必要か自然に治るかを率直に聞くと、治療方針がはっきりわかります。",
+                "ne": "औषधि चाहिन्छ कि आरामले नै निको हुन्छ भनी सोध्दा उपचार योजना प्रस्ट बुझिन्छ।",
+                "zh": "直接问清需要用药还是靠自身恢复，能让你更明白接下来的治疗方案。",
+                "ko": "약을 먹어야 하는지 자연 치유를 기다리면 되는지 물으면 치료 방향을 정확히 알 수 있어요."
+              }
+            },
+            {
+              "id": "l70-cl-5b",
+              "situation": {
+                "en": "Checking warning signs & when to book a follow-up",
+                "ja": "危険なサインと再診（フォローアップ）の時期を聞く",
+                "ne": "खतराका लक्षण र फलोअप समयबारे सोध्दा",
+                "zh": "确认危险信号与复诊时机",
+                "ko": "위험 신호와 재진 시기 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "의사에게 질문"
+              },
+              "replyRole": {
+                "en": "Doctor answers",
+                "ja": "医師の説明",
+                "ne": "डक्टरको जवाफ",
+                "zh": "医生回答",
+                "ko": "의사 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l70-p-10",
+                  "en": "How soon should it start feeling better, and when should I book a follow-up?",
+                  "spokenText": "How soon should it start feeling better, and when should I book a follow up?",
+                  "meaning": {
+                    "en": "Checking warning signs & when to book a follow-up",
+                    "ja": "どのくらいで良くなり始めますか？再診はいつ予約したらいいでしょうか？",
+                    "ne": "कति समयमा अलि सन्चो होला, र फलोअप कहिले बुक गरूँ?",
+                    "zh": "大概多久会开始好转，我什么时候约复诊合适？",
+                    "ko": "얼마나 지나면 좀 나아질까요? 재진은 언제 잡는 게 좋을까요?"
+                  }
+                },
+                {
+                  "id": "l70-p-11",
+                  "en": "Are there any warning signs where I should come back in right away?",
+                  "spokenText": "Are there any warning signs where I should come back in right away?",
+                  "meaning": {
+                    "en": "Checking warning signs & when to book a follow-up",
+                    "ja": "すぐに受診し直したほうがいい危険な症状はありますか？",
+                    "ne": "तुरुन्तै क्लिनिक फर्कनुपर्ने कुनै खतराका लक्षणहरू छन् कि?",
+                    "zh": "有没有哪些危险信号是一出现就得马上回来看的？",
+                    "ko": "혹시 바로 다시 병원에 와야 하는 위험 신호가 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l70-r-9",
+                  "en": "Rest it for a week, and book a follow-up if it stays swollen.",
+                  "spokenText": "Rest it for a week, and book a follow up if it stays swollen.",
+                  "meaning": {
+                    "en": "Checking warning signs & when to book a follow-up",
+                    "ja": "1週間ほど安静にして、腫れが引かなければ再診を予約してください。",
+                    "ne": "एक हप्ता आराम गर्नुस्, र सुन्निएको कम नभए फलोअप बुक गर्नुहोला।",
+                    "zh": "先休息一周，如果还一直肿着就预约复诊。",
+                    "ko": "일주일 정도 쉬시고, 붓기가 계속 안 빠지면 재진 예약하세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking about warning signs and follow-up timing gives you peace of mind once you get home.",
+                "ja": "再診の目安と危険なサインを聞いておくと、自宅に戻ってからも落ち着いて経過を見られます。",
+                "ne": "फलोअप समय र खतराका लक्षणबारे बुझ्दा घर फर्किएपछि ढुक्क भएर बस्न मिल्छ।",
+                "zh": "问清危险信号和复诊时间，回家休养时心里更有底。",
+                "ko": "위험 신호와 재진 시기를 미리 확인해 두면 집에 돌아가서도 안심할 수 있어요."
+              }
+            },
+            {
+              "id": "l70-cl-6",
+              "situation": {
+                "en": "Giving your pharmacy's cross streets & renewing daily meds",
+                "ja": "処方箋を送る薬局の交差点名を伝え、常備薬の再処方を頼む",
+                "ne": "फार्मेसीको ठीक चोक बताउँदा र नियमित औषधि थप्न माग्दा",
+                "zh": "报准药房十字路口地址并续开常用药",
+                "ko": "처방전 보낼 약국 교차로 위치 말하기 · 상비약 재처방 요청"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Doctor asks",
+                "ja": "医師の確認",
+                "ne": "डक्टरको प्रश्न",
+                "zh": "医生问",
+                "ko": "의사 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l70-p-12",
+                  "en": "Which pharmacy would you like me to send this prescription to?",
+                  "spokenText": "Which pharmacy would you like me to send this prescription to?",
+                  "meaning": {
+                    "en": "Giving your pharmacy's cross streets & renewing daily meds",
+                    "ja": "この処方箋はどちらの薬局にお送りしましょうか？",
+                    "ne": "यो प्रेस्क्रिप्सन कुन फार्मेसीमा पठाइदिऊँ?",
+                    "zh": "这张处方您想让我发到哪家药房？",
+                    "ko": "이 처방전은 어느 약국으로 보내 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l70-r-10",
+                  "en": "Please send it to the Walgreens on 5th and Pine.",
+                  "spokenText": "Please send it to the Walgreens on Fifth and Pine.",
+                  "meaning": {
+                    "en": "Giving your pharmacy's cross streets & renewing daily meds",
+                    "ja": "5番街とパイン通りの角にあるウォルグリーンに送ってください。",
+                    "ne": "कृपया फिफ्थ र पाइन स्ट्रिटको वालग्रिन्समा पठाइदिनुस् न।",
+                    "zh": "请帮我发到第5街和 Pine 街路口的 Walgreens 药房。",
+                    "ko": "5번가랑 파인 스트리트 교차로에 있는 월그린으로 보내 주세요."
+                  }
+                },
+                {
+                  "id": "l70-r-11",
+                  "en": "I'm running low on my regular medicine - could we renew that too?",
+                  "spokenText": "I'm running low on my regular medicine, could we renew that too?",
+                  "meaning": {
+                    "en": "Giving your pharmacy's cross streets & renewing daily meds",
+                    "ja": "普段飲んでいる薬も残り少ないのですが、ついでに処方を更新してもらえますか？",
+                    "ne": "मेरो नियमित खाने औषधि सकिन लागेको छ - त्यो पनि नवीकरण गरिदिन मिल्छ?",
+                    "zh": "我平时吃的常用药快没了 - 今天能顺便帮我续开一下吗？",
+                    "ko": "평소 먹는 약이 거의 다 떨어져 가는데, 오늘 같이 재처방받을 수 있을까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Give your pharmacy's exact cross streets (like '5th and Pine') so your prescription doesn't go to another branch across town.",
+                "ja": "同じチェーン店が近くに何店舗もあるため、交差する通りの名前まで伝えると確実です。",
+                "ne": "एउटै नामका धेरै फार्मेसी हुने हुँदा चोकको नाम तोक्दा अर्को शाखामा जाँदैन।",
+                "zh": "同城常有好几家同名连锁药房，报出两条街名能避免处方发错门店。",
+                "ko": "같은 체인 약국이 근처에 여러 곳이라 교차로 이름까지 말해야 다른 지점으로 안 가요."
+              }
+            },
+            {
+              "id": "l70-cl-7",
+              "situation": {
+                "en": "Requesting a work note & checking patient portal results",
+                "ja": "職場提出用の診断書と患者ポータルでの結果確認を頼む",
+                "ne": "अफिसको नोट र पेसेन्ट पोर्टलमा नतिजा आउनेबारे सोध्दा",
+                "zh": "开具病假条并确认在线门户查化验结果",
+                "ko": "직장용 진료 확인서 및 환자 포털 결과 확인 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの依頼",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你请求",
+                "ko": "요청하기"
+              },
+              "replyRole": {
+                "en": "Doctor confirms",
+                "ja": "医師の返事",
+                "ne": "डक्टरको जवाफ",
+                "zh": "医生确认",
+                "ko": "의사 확인"
+              },
+              "prompts": [
+                {
+                  "id": "l70-p-13",
+                  "en": "Could I get a quick doctor's note for work today?",
+                  "spokenText": "Could I get a quick doctor's note for work today?",
+                  "meaning": {
+                    "en": "Requesting a work note & checking patient portal results",
+                    "ja": "今日、職場に出す簡単な受診証明書をいただけますか？",
+                    "ne": "आज अफिसमा बुझाउन एउटा छोटो डक्टरको नोट पाउन सकिन्छ?",
+                    "zh": "今天能帮我开一张给公司看的看诊证明吗？",
+                    "ko": "오늘 회사에 낼 간단한 진료 확인서도 받을 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l70-p-14",
+                  "en": "Will my lab results show up in the patient portal?",
+                  "spokenText": "Will my lab results show up in the patient portal?",
+                  "meaning": {
+                    "en": "Requesting a work note & checking patient portal results",
+                    "ja": "検査結果は患者ポータル（アプリ）に届きますか？",
+                    "ne": "मेरो ल्याबको नतिजा पेसेन्ट पोर्टलमा आउँछ?",
+                    "zh": "我的化验结果会显示在患者门户应用里吗？",
+                    "ko": "검사 결과는 환자 포털 앱에 올라오나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l70-r-12",
+                  "en": "Of course, and your test results will post in the patient portal!",
+                  "spokenText": "Of course, and your test results will post in the patient portal!",
+                  "meaning": {
+                    "en": "Requesting a work note & checking patient portal results",
+                    "ja": "もちろんです。検査結果も患者ポータルにアップされますよ！",
+                    "ne": "भइहाल्छ नि, अनि तपाईंको रिपोर्ट पेसेन्ट पोर्टलमा आउँछ!",
+                    "zh": "当然可以，您的检验结果也会发布在患者门户里！",
+                    "ko": "물론이죠, 검사 결과도 환자 포털 앱에 올라올 거예요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Ask for a work note and portal details right before the doctor steps out so you don't have to call back later.",
+                "ja": "医師が診察室を出る前に受診証明書とポータル確認を済ませておくと、あとから電話する手間が省けます。",
+                "ne": "डक्टर बाहिर निस्कनुअघि नै नोट र पोर्टलको जानकारी माग्दा पछि फेरि फोन गरिरहनुपर्दैन।",
+                "zh": "趁医生离开诊室前把假条和查结果的方式一起问清，省得之后再打电话。",
+                "ko": "의사가 나가기 전에 진료 확인서와 포털 확인 방법을 챙기면 나중에 다시 전화할 필요가 없어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l70-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Exam Wrap-Up: Sabina Sends Her Rx & Gets a Work Note",
+            "ja": "診察のまとめ：サビナが薬局を指定して診断書をもらう",
+            "ne": "जाँच समापन: सबिनाले फार्मेसी तोक्दै अफिसको नोट माग्दा",
+            "zh": "问诊收尾：萨比娜指定药房并开具病假条",
+            "ko": "진료 마무리: 사비나가 약국을 지정하고 확인서 받기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Twenty minutes later in the same exam room while Jake waits out front. After checking Sabina's ankle X-ray, the doctor sends her prescription to a nearby pharmacy and prepares her work note.",
+            "ja": "20分後、ジェイクが外で待つなか同じ診察室にて。足首のレントゲンを確認した医師が近くの薬局へ電子処方箋を送り、職場用の診断書も用意してくれます。",
+            "ne": "बीस मिनेटपछि बाहिर जेक कुरिरहेको बेला त्यही जाँच कोठामा। गोलीगाँठोको एक्स-रे हेरेपछि डक्टरले नजिकको फार्मेसीमा पुर्जा पठाउँछन् र अफिसको नोट तयार पार्छन्।",
+            "zh": "二十分钟后，杰克在门外等候，萨比娜仍在同一间诊室里。看过脚踝 X 光片后，医生把处方发去附近的药房，并为她开好工作证明。",
+            "ko": "20분 뒤 제이크가 밖에서 기다리는 사이 같은 진료실 안. 발목 엑스레이를 확인한 의사가 근처 약국으로 처방전을 보내고 직장 제출용 확인서를 챙겨 줍니다."
+          },
+          "turns": [
+            {
+              "id": "l70-c2-t1",
+              "who": "Sabina",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Please send it to the Walgreens on 5th and Pine.",
+              "spokenText": "Please send it to the Walgreens on Fifth and Pine.",
+              "highlights": [
+                "Please send it to the Walgreens on 5th and Pine."
+              ],
+              "meaning": {
+                "en": "Please send it to the Walgreens on 5th and Pine.",
+                "ja": "処方箋は5番街とパイン通りのウォルグリーンにお願いします。",
+                "ne": "कृपया फिफ्थ र पाइन स्ट्रिटको वालग्रिन्समा पठाइदिनुस् न।",
+                "zh": "请发到第5街和 Pine 街路口的 Walgreens。",
+                "ko": "5번가랑 파인 교차로에 있는 월그린으로 보내 주세요."
+              }
+            },
+            {
+              "id": "l70-c2-t2",
+              "who": "Doctor",
+              "avatar": "ben",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Sent! Rest it for a week, and book a follow-up if it stays swollen.",
+              "spokenText": "Sent! Rest it for a week, and book a follow up if it stays swollen.",
+              "highlights": [
+                "Rest it for a week, and book a follow-up if it stays swollen."
+              ],
+              "meaning": {
+                "en": "Sent! Rest it for a week, and book a follow-up if it stays swollen.",
+                "ja": "送信しました！1週間ほど安静にして、腫れが引かなければ再診を予約してください。",
+                "ne": "पठाएँ! एक हप्ता आराम गर्नुस्, र सुन्निएको कम नभए फलोअप बुक गर्नुहोला।",
+                "zh": "发过去啦！先休息一周，如果还一直肿着就预约复诊。",
+                "ko": "보냈습니다! 일주일 정도 쉬시고, 붓기가 계속 안 빠지면 재진 예약하세요."
+              }
+            },
+            {
+              "id": "l70-c2-t3",
+              "who": "Sabina",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Will do! Could I get a quick doctor's note for work today?",
+              "spokenText": "Will do! Could I get a quick doctor's note for work today?",
+              "highlights": [
+                "Could I get a quick doctor's note for work today?"
+              ],
+              "meaning": {
+                "en": "Will do! Could I get a quick doctor's note for work today?",
+                "ja": "そうします！今日、職場に出す簡単な受診証明書をいただけますか？",
+                "ne": "हुन्छ! आज अफिसमा बुझाउन छोटो डक्टरको नोट पाउन सकिन्छ?",
+                "zh": "好的！今天能帮我开一张给公司看的看诊证明吗？",
+                "ko": "그럴게요! 오늘 회사에 낼 간단한 진료 확인서도 받을 수 있을까요?"
+              }
+            },
+            {
+              "id": "l70-c2-t4",
+              "who": "Doctor",
+              "avatar": "ben",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Of course, and your X-ray results are in the patient portal!",
+              "spokenText": "Of course, and your X ray results are in the patient portal!",
+              "highlights": [
+                "patient portal"
+              ],
+              "meaning": {
+                "en": "Of course, and your X-ray results are in the patient portal!",
+                "ja": "もちろんです。レントゲン結果も患者ポータルにアップしてありますよ！",
+                "ne": "भइहाल्छ नि, अनि तपाईंको एक्स-रे रिपोर्ट पेसेन्ट पोर्टलमा आइसकेको छ!",
+                "zh": "当然可以，您的 X 光片结果也已经发到患者门户应用里了！",
+                "ko": "물론이죠, 엑스레이 결과도 환자 포털 앱에 올려 두었어요!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l70-vc-1",
+      "en": "The nurse will check your vitals first.",
+      "spokenText": "The nurse will check your vitals first.",
+      "practiceKind": "vocab",
+      "vocabWord": "vitals",
+      "vocabWordSpoken": "vitals",
+      "vocabShortGloss": {
+        "ja": "バイタル",
+        "ne": "भाइटल्स (आधारभूत जाँच)",
+        "zh": "生命体征",
+        "ko": "바이탈(활력 징후)"
+      },
+      "vocabMeaningEn": "routine check-in measurements: blood pressure, heart rate, temperature, and weight",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "vitals",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: vitals",
+        "ja": "重要単語：vitals",
+        "ne": "मुख्य शब्द: vitals",
+        "zh": "核心词汇：vitals",
+        "ko": "핵심 단어: vitals"
+      },
+      "meaning": {
+        "en": "routine check-in measurements: blood pressure, heart rate, temperature, and weight",
+        "ja": "診察前に測る基本数値（血圧・心拍数・体温・体重）",
+        "ne": "जाँचअघिको आधारभूत मापन: रक्तचाप, मुटुको धड्कन, तापक्रम र तौल",
+        "zh": "看诊前测量的基础生命体征（血压、心率、体温和体重）",
+        "ko": "진료 전 기본 활력 징후 측정 (혈압, 맥박, 체온, 체중)"
+      },
+      "scene": "doctor-clinic",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-vp-2",
+      "en": "Should I take my jacket off for blood pressure?",
+      "spokenText": "Should I take my jacket off for blood pressure?",
+      "practiceKind": "vocab",
+      "vocabWord": "blood pressure",
+      "vocabWordSpoken": "blood pressure",
+      "vocabShortGloss": {
+        "ja": "血圧",
+        "ne": "रक्तचाप (बीपी)",
+        "zh": "血压",
+        "ko": "혈압"
+      },
+      "vocabMeaningEn": "the cuff check around your upper arm measuring heart pressure",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "blood pressure",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: blood pressure",
+        "ja": "重要単語：blood pressure",
+        "ne": "मुख्य शब्द: blood pressure",
+        "zh": "核心词汇：blood pressure",
+        "ko": "핵심 단어: blood pressure"
+      },
+      "meaning": {
+        "en": "the cuff check around your upper arm measuring heart pressure",
+        "ja": "二の腕にカフを巻いて測る血圧",
+        "ne": "पाखुरामा पट्टा बाँधेर नापिने रक्तचाप",
+        "zh": "绑在上臂袖带处测量的血压值",
+        "ko": "위팔에 압박대를 감고 재는 혈압"
+      },
+      "scene": "doctor-clinic",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-vp-3",
+      "en": "I've had a low-grade fever since yesterday.",
+      "spokenText": "I've had a low-grade fever since yesterday.",
+      "practiceKind": "vocab",
+      "vocabWord": "fever",
+      "vocabWordSpoken": "fever",
+      "vocabShortGloss": {
+        "ja": "発熱・熱",
+        "ne": "ज्वरो",
+        "zh": "发烧",
+        "ko": "열(발열)"
+      },
+      "vocabMeaningEn": "a higher-than-normal body temperature (typically 100.4°F / 38°C or above)",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "fever",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: fever",
+        "ja": "重要単語：fever",
+        "ne": "मुख्य शब्द: fever",
+        "zh": "核心词汇：fever",
+        "ko": "핵심 단어: fever"
+      },
+      "meaning": {
+        "en": "a higher-than-normal body temperature (typically 100.4°F / 38°C or above)",
+        "ja": "平熱より高い体温（通常華氏100.4度／摂氏38度以上）",
+        "ne": "सामान्यभन्दा बढी शरीरको तापक्रम (ज्वरो)",
+        "zh": "高于正常的体温（发烧）",
+        "ko": "정상 체온보다 높은 열이 나는 상태"
+      },
+      "scene": "doctor-clinic",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-vp-4",
+      "en": "Let's check your height and weight on the scale.",
+      "spokenText": "Let's check your height and weight on the scale.",
+      "practiceKind": "vocab",
+      "vocabWord": "height",
+      "vocabWordSpoken": "height",
+      "vocabShortGloss": {
+        "ja": "身長",
+        "ne": "उचाइ",
+        "zh": "身高",
+        "ko": "키"
+      },
+      "vocabMeaningEn": "how tall you are, measured at intake alongside your weight",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "height",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: height",
+        "ja": "重要単語：height",
+        "ne": "मुख्य शब्द: height",
+        "zh": "核心词汇：height",
+        "ko": "핵심 단어: height"
+      },
+      "meaning": {
+        "en": "how tall you are, measured at intake alongside your weight",
+        "ja": "問診の最初に体重とあわせて測る身長",
+        "ne": "सुरुमै तौलसँगै नापिने तपाईंको उचाइ",
+        "zh": "预检时和体重一起测量的身高",
+        "ko": "예진 시 몸무게와 함께 재는 키"
+      },
+      "scene": "doctor-clinic",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-vp-5",
+      "en": "Fill out your medical history on the intake form.",
+      "spokenText": "Fill out your medical history on the intake form.",
+      "practiceKind": "vocab",
+      "vocabWord": "medical history",
+      "vocabWordSpoken": "medical history",
+      "vocabShortGloss": {
+        "ja": "既往歴・病歴",
+        "ne": "विगतको स्वास्थ्य विवरण",
+        "zh": "既往病史",
+        "ko": "병력(과거 질환)"
+      },
+      "vocabMeaningEn": "past illnesses, surgeries, or conditions in your personal or family health record",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "medical history",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: medical history",
+        "ja": "重要単語：medical history",
+        "ne": "मुख्य शब्द: medical history",
+        "zh": "核心词汇：medical history",
+        "ko": "핵심 단어: medical history"
+      },
+      "meaning": {
+        "en": "past illnesses, surgeries, or conditions in your personal or family health record",
+        "ja": "これまでの病気・手術歴や家族の持病に関する記録",
+        "ne": "पहिले भएका रोग, अपरेसन वा परिवारको स्वास्थ्यसम्बन्धी विवरण",
+        "zh": "个人或家族过往患病、手术及慢性病记录",
+        "ko": "본인이나 가족의 과거 질환, 수술, 지병 기록"
+      },
+      "scene": "doctor-clinic",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-vp-6",
+      "en": "Do you have any drug allergies?",
+      "spokenText": "Do you have any drug allergies?",
+      "practiceKind": "vocab",
+      "vocabWord": "allergies",
+      "vocabWordSpoken": "allergies",
+      "vocabShortGloss": {
+        "ja": "アレルギー",
+        "ne": "एलर्जी",
+        "zh": "过敏史",
+        "ko": "알레르기"
+      },
+      "vocabMeaningEn": "bad reactions to specific medications (like penicillin), foods, or pollen",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "allergies",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: allergies",
+        "ja": "重要単語：allergies",
+        "ne": "मुख्य शब्द: allergies",
+        "zh": "核心词汇：allergies",
+        "ko": "핵심 단어: allergies"
+      },
+      "meaning": {
+        "en": "bad reactions to specific medications (like penicillin), foods, or pollen",
+        "ja": "特定の薬（ペニシリンなど）や食べ物・花粉に対するアレルギー反応",
+        "ne": "कुनै औषधि, खाना वा धुलो-परागप्रति शरीरको प्रतिक्रिया",
+        "zh": "对特定药物（如青霉素）、食物或花粉的过敏反应",
+        "ko": "특정 약물(페니실린 등), 음식, 꽃가루 등에 대한 알레르기 반응"
+      },
+      "scene": "doctor-clinic",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-vc-2",
+      "en": "Is it a sharp pain or more of a dull ache?",
+      "spokenText": "Is it a sharp pain or more of a dull ache?",
+      "practiceKind": "vocab",
+      "vocabWord": "sharp vs. dull pain",
+      "vocabWordSpoken": "sharp versus dull pain",
+      "vocabShortGloss": {
+        "ja": "鋭い・鈍い痛み",
+        "ne": "तिखो / मधुरो दुखाइ",
+        "zh": "刺痛 vs 钝痛",
+        "ko": "찌르는 · 묵직한 통증"
+      },
+      "vocabMeaningEn": "sudden piercing pain vs. a steady, heavy background ache",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "sharp pain",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sharp vs. dull pain",
+        "ja": "重要単語：sharp vs. dull pain",
+        "ne": "मुख्य शब्द: sharp vs. dull pain",
+        "zh": "核心词汇：sharp vs. dull pain",
+        "ko": "핵심 단어: sharp vs. dull pain"
+      },
+      "meaning": {
+        "en": "sudden piercing pain vs. a steady, heavy background ache",
+        "ja": "刺すように鋭い痛み ／ 重だるくじわじわ続く鈍い痛み",
+        "ne": "तिखो सुईले घोचेजस्तो दुखाइ / लगातार भइरहने मधुरो दुखाइ",
+        "zh": "突然尖锐的刺痛 / 持续隐隐作痛的钝痛",
+        "ko": "날카롭게 찌르는 듯한 통증 / 묵직하고 은근하게 계속되는 통증"
+      },
+      "scene": "doctor-clinic",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-vp-8",
+      "en": "I felt dizzy when I stood up too fast.",
+      "spokenText": "I felt dizzy when I stood up too fast.",
+      "practiceKind": "vocab",
+      "vocabWord": "dizzy",
+      "vocabWordSpoken": "dizzy",
+      "vocabShortGloss": {
+        "ja": "めまいがする",
+        "ne": "रिंगटा लाग्ने",
+        "zh": "头晕",
+        "ko": "어지러운"
+      },
+      "vocabMeaningEn": "feeling lightheaded, unsteady, or like the room is spinning",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "dizzy",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: dizzy",
+        "ja": "重要単語：dizzy",
+        "ne": "मुख्य शब्द: dizzy",
+        "zh": "核心词汇：dizzy",
+        "ko": "핵심 단어: dizzy"
+      },
+      "meaning": {
+        "en": "feeling lightheaded, unsteady, or like the room is spinning",
+        "ja": "ふらついたり、視界が回ったりしてめまいがする状態",
+        "ne": "टाउको घुमेजस्तो वा लडखडाएजस्तो महसुस हुनु",
+        "zh": "觉得头重脚轻、站不稳或天旋地转",
+        "ko": "머리가 핑 돌거나 어질어질하고 휘청거리는 느낌"
+      },
+      "scene": "doctor-clinic",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-vc-3",
+      "en": "My right ankle looks swollen and sore.",
+      "spokenText": "My right ankle looks swollen and sore.",
+      "practiceKind": "vocab",
+      "vocabWord": "swollen",
+      "vocabWordSpoken": "swollen",
+      "vocabShortGloss": {
+        "ja": "腫れている",
+        "ne": "सुन्निएको",
+        "zh": "肿胀的",
+        "ko": "부어오른"
+      },
+      "vocabMeaningEn": "puffed up larger than usual after a sprain, bite, or infection",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "swollen",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: swollen",
+        "ja": "重要単語：swollen",
+        "ne": "मुख्य शब्द: swollen",
+        "zh": "核心词汇：swollen",
+        "ko": "핵심 단어: swollen"
+      },
+      "meaning": {
+        "en": "puffed up larger than usual after a sprain, bite, or infection",
+        "ja": "捻挫や炎症などで普段よりぷっくり腫れている状態",
+        "ne": "मर्किँदा वा सुन्निँदा सामान्यभन्दा फुलेको अवस्था",
+        "zh": "因扭伤、叮咬或发炎而肿起来的",
+        "ko": "삐거나 염증이 생겨 평소보다 퉁퉁 부어오른 상태"
+      },
+      "scene": "doctor-clinic",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-vp-10",
+      "en": "This rash on my arm is red and itchy.",
+      "spokenText": "This rash on my arm is red and itchy.",
+      "practiceKind": "vocab",
+      "vocabWord": "itchy",
+      "vocabWordSpoken": "itchy",
+      "vocabShortGloss": {
+        "ja": "かゆい",
+        "ne": "चिलाउने",
+        "zh": "发痒的",
+        "ko": "가려운"
+      },
+      "vocabMeaningEn": "irritated skin, eyes, or throat that makes you want to scratch",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "itchy",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: itchy",
+        "ja": "重要単語：itchy",
+        "ne": "मुख्य शब्द: itchy",
+        "zh": "核心词汇：itchy",
+        "ko": "핵심 단어: itchy"
+      },
+      "meaning": {
+        "en": "irritated skin, eyes, or throat that makes you want to scratch",
+        "ja": "皮膚や目・喉がかゆくてかきたくなる状態",
+        "ne": "कन्याउन मन लाग्ने गरी चिलाइरहेको अवस्था",
+        "zh": "皮肤、眼睛或喉咙发痒想抓的感觉",
+        "ko": "피부나 눈, 목 등이 근질거려 긁고 싶은 상태"
+      },
+      "scene": "doctor-clinic",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-vp-11",
+      "en": "I've had a persistent cough for two weeks.",
+      "spokenText": "I've had a persistent cough for two weeks.",
+      "practiceKind": "vocab",
+      "vocabWord": "persistent",
+      "vocabWordSpoken": "persistent",
+      "vocabShortGloss": {
+        "ja": "しつこく続く",
+        "ne": "लगातार भइरहने",
+        "zh": "持续不退的",
+        "ko": "계속 이어지는"
+      },
+      "vocabMeaningEn": "a symptom that keeps lingering for days or weeks instead of going away",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "persistent",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: persistent",
+        "ja": "重要単語：persistent",
+        "ne": "मुख्य शब्द: persistent",
+        "zh": "核心词汇：persistent",
+        "ko": "핵심 단어: persistent"
+      },
+      "meaning": {
+        "en": "a symptom that keeps lingering for days or weeks instead of going away",
+        "ja": "治まらずに何日も・何週間もしつこく続いている状態",
+        "ne": "निको नभई कैयौँ दिन वा हप्तासम्म लगातार रहिरहने",
+        "zh": "症状持续好几天甚至几周一直不消退",
+        "ko": "사라지지 않고 며칠 또는 몇 주씩 꾸준히 계속되는"
+      },
+      "scene": "doctor-clinic",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-vc-4",
+      "en": "I've felt slightly nauseous since last night.",
+      "spokenText": "I've felt slightly nauseous since last night.",
+      "practiceKind": "vocab",
+      "vocabWord": "nauseous",
+      "vocabWordSpoken": "nauseous",
+      "vocabShortGloss": {
+        "ja": "吐き気がする",
+        "ne": "वाकवाकी लाग्ने",
+        "zh": "恶心反胃",
+        "ko": "메스꺼운"
+      },
+      "vocabMeaningEn": "feeling sick to your stomach like you might throw up",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "nauseous",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: nauseous",
+        "ja": "重要単語：nauseous",
+        "ne": "मुख्य शब्द: nauseous",
+        "zh": "核心词汇：nauseous",
+        "ko": "핵심 단어: nauseous"
+      },
+      "meaning": {
+        "en": "feeling sick to your stomach like you might throw up",
+        "ja": "胃がムカムカして吐き気がする状態",
+        "ne": "पेट गडबड भई बान्ता होला जस्तो महसुस हुनु",
+        "zh": "反胃、恶心想吐的感觉",
+        "ko": "속이 울렁거리고 토할 것 같은 느낌"
+      },
+      "scene": "doctor-clinic",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-vp-13",
+      "en": "Let's book a follow-up visit in two weeks.",
+      "spokenText": "Let's book a follow-up visit in two weeks.",
+      "practiceKind": "vocab",
+      "vocabWord": "follow-up",
+      "vocabWordSpoken": "follow up",
+      "vocabShortGloss": {
+        "ja": "再診・経過観察",
+        "ne": "फलोअप जाँच",
+        "zh": "复诊随访",
+        "ko": "재진(추적 진료)"
+      },
+      "vocabMeaningEn": "a second check-in visit later to make sure you're healing or review test results",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "follow-up",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Vitals & Symptoms",
+        "ja": "バイタル・症状単語",
+        "ne": "भाइटल्स र लक्षण",
+        "zh": "体征与症状词",
+        "ko": "바이탈·증상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: follow-up",
+        "ja": "重要単語：follow-up",
+        "ne": "मुख्य शब्द: follow-up",
+        "zh": "核心词汇：follow-up",
+        "ko": "핵심 단어: follow-up"
+      },
+      "meaning": {
+        "en": "a second check-in visit later to make sure you're healing or review test results",
+        "ja": "回復具合の確認や検査結果の説明のために後日受ける再診",
+        "ne": "निको भइरहेको छ कि भनी हेर्न वा रिपोर्ट बुझ्न पछि गरिने जाँच",
+        "zh": "之后复查恢复情况或查看检验结果的复诊",
+        "ko": "회복 경과나 검사 결과를 확인하기 위해 다시 방문하는 재진"
+      },
+      "scene": "doctor-clinic",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-p-1",
+      "en": "Let's grab your height, weight, and blood pressure first.",
+      "spokenText": "Let's grab your height, weight, and blood pressure first.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure - should I slip my jacket off for blood pressure?",
+        "spokenText": "Sure, should I slip my jacket off for blood pressure?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "Handling vitals, allergies & medical history checks - Nurses check drug allergies, medical history, and recent painkillers at every single visit.",
+        "ja": "身長・体重・血圧の測定と、薬アレルギー・既往歴の確認に答える（薬のアレルギー、既往歴、今日飲んだ市販薬は、どの診察でも最初に確認されます。）",
+        "ne": "भाइटल्स, एलर्जी र मेडिकल हिस्ट्रीको प्रश्नमा जवाफ दिँदा (औषधिको एलर्जी, मेडिकल हिस्ट्री र आज खाएको दुखाइ कम गर्ने औषधि हरेक जाँचमा सोधिन्छ।)",
+        "zh": "配合测身高体重血压，并回答过敏史与既往病史（每次看诊护士都会例行核对药物过敏、病史以及近期吃过的止痛药。）",
+        "ko": "바이탈 측정, 약물 알레르기 · 병력 질문에 답하기 (약물 알레르기, 병력, 최근 먹은 진통제는 모든 진료 예진에서 꼭 확인해요.)"
+      },
+      "meaning": {
+        "en": "Handling vitals, allergies & medical history checks",
+        "ja": "まず身長・体重と血圧を測りますね。",
+        "ne": "पहिले तपाईंको उचाइ, तौल र रक्तचाप नापौँ है।",
+        "zh": "我们先测一下身高、体重和血压。",
+        "ko": "먼저 키, 몸무게랑 혈압부터 잴게요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 83,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l70-p-2",
+      "en": "Any changes to your medical history, daily meds, or drug allergies?",
+      "spokenText": "Any changes to your medical history, daily meds, or drug allergies?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure - should I slip my jacket off for blood pressure?",
+        "spokenText": "Sure, should I slip my jacket off for blood pressure?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "Handling vitals, allergies & medical history checks - Nurses check drug allergies, medical history, and recent painkillers at every single visit.",
+        "ja": "身長・体重・血圧の測定と、薬アレルギー・既往歴の確認に答える（薬のアレルギー、既往歴、今日飲んだ市販薬は、どの診察でも最初に確認されます。）",
+        "ne": "भाइटल्स, एलर्जी र मेडिकल हिस्ट्रीको प्रश्नमा जवाफ दिँदा (औषधिको एलर्जी, मेडिकल हिस्ट्री र आज खाएको दुखाइ कम गर्ने औषधि हरेक जाँचमा सोधिन्छ।)",
+        "zh": "配合测身高体重血压，并回答过敏史与既往病史（每次看诊护士都会例行核对药物过敏、病史以及近期吃过的止痛药。）",
+        "ko": "바이탈 측정, 약물 알레르기 · 병력 질문에 답하기 (약물 알레르기, 병력, 최근 먹은 진통제는 모든 진료 예진에서 꼭 확인해요.)"
+      },
+      "meaning": {
+        "en": "Handling vitals, allergies & medical history checks",
+        "ja": "既往歴、普段飲んでいる薬、薬のアレルギーに変更はありますか？",
+        "ne": "तपाईंको मेडिकल हिस्ट्री, दिनहुँ खाने औषधि वा एलर्जीमा केही परिवर्तन छ?",
+        "zh": "您的既往病史、日常用药或药物过敏有没有变化？",
+        "ko": "병력이나 평소 복용 약, 약물 알레르기에 바뀐 게 있나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 84,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l70-r-1",
+      "en": "Sure - should I slip my jacket off for blood pressure?",
+      "spokenText": "Sure, should I slip my jacket off for blood pressure?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "When someone says \"Let's grab your height, weight, and blood pressure first.\" (Nurses check drug allergies, medical history, and recent painkillers at every single visit.)",
+        "ja": "「Let's grab your height, weight, and blood pressure first.」と言われたときの返事（薬のアレルギー、既往歴、今日飲んだ市販薬は、どの診察でも最初に確認されます。）",
+        "ne": "\"Let's grab your height, weight, and blood pressure first.\" भन्दा फर्काउने जवाफ (औषधिको एलर्जी, मेडिकल हिस्ट्री र आज खाएको दुखाइ कम गर्ने औषधि हरेक जाँचमा सोधिन्छ।)",
+        "zh": "当对方说“Let's grab your height, weight, and blood pressure first.”时的回应（每次看诊护士都会例行核对药物过敏、病史以及近期吃过的止痛药。）",
+        "ko": "\"Let's grab your height, weight, and blood pressure first.\"라고 말을 걸어왔을 때의 대답 (약물 알레르기, 병력, 최근 먹은 진통제는 모든 진료 예진에서 꼭 확인해요.)"
+      },
+      "meaning": {
+        "en": "Handling vitals, allergies & medical history checks",
+        "ja": "はい、血圧を測るのに上着は脱いだほうがいいですか？",
+        "ne": "हुन्छ - रक्तचाप नाप्न म मेरो ज्याकेट फुकालूँ?",
+        "zh": "好的 - 测血压需要我把外套脱掉吗？",
+        "ko": "네 - 혈압 재려면 외투를 벗는 게 좋을까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 85,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l70-r-2",
+      "en": "No drug allergies, and I've just been taking Advil.",
+      "spokenText": "No drug allergies, and I've just been taking Advil.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "When someone says \"Let's grab your height, weight, and blood pressure first.\" (Nurses check drug allergies, medical history, and recent painkillers at every single visit.)",
+        "ja": "「Let's grab your height, weight, and blood pressure first.」と言われたときの返事（薬のアレルギー、既往歴、今日飲んだ市販薬は、どの診察でも最初に確認されます。）",
+        "ne": "\"Let's grab your height, weight, and blood pressure first.\" भन्दा फर्काउने जवाफ (औषधिको एलर्जी, मेडिकल हिस्ट्री र आज खाएको दुखाइ कम गर्ने औषधि हरेक जाँचमा सोधिन्छ।)",
+        "zh": "当对方说“Let's grab your height, weight, and blood pressure first.”时的回应（每次看诊护士都会例行核对药物过敏、病史以及近期吃过的止痛药。）",
+        "ko": "\"Let's grab your height, weight, and blood pressure first.\"라고 말을 걸어왔을 때의 대답 (약물 알레르기, 병력, 최근 먹은 진통제는 모든 진료 예진에서 꼭 확인해요.)"
+      },
+      "meaning": {
+        "en": "Handling vitals, allergies & medical history checks",
+        "ja": "薬のアレルギーはなく、アドビルだけ飲んでいます。",
+        "ne": "कुनै औषधिको एलर्जी छैन, मैले खाली एडभिल मात्र खाइरहेको छु।",
+        "zh": "没有药物过敏，我这两天只吃了 Advil 止痛药。",
+        "ko": "약물 알레르기는 없고, 애드빌만 먹고 있었어요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 86,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l70-p-3-chunk1",
+      "en": "What brings you in today?",
+      "spokenText": "What brings you in today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "My right ankle's swollen and tender after twisting it Tuesday.",
+        "spokenText": "My right ankle's swollen and tender after twisting it Tuesday."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "Explaining why you came & answering the 1-10 pain scale - Giving one number at rest and one when moving helps doctors pinpoint severity fast.",
+        "ja": "来院理由と1〜10段階の痛みスコアを具体的に答える（安静時と動かしたときの2つの数字を伝えると、重症度が一目で伝わります。）",
+        "ne": "आउनुको कारण र १-१० को दुखाइ स्केल बताउँदा (बसिराख्दा र हिँड्दाको छुट्टाछुट्टै अंक बताउँदा डक्टरलाई जाँच्न निकै सजिलो हुन्छ।)",
+        "zh": "说明就诊原因并按 1 到 10 分准确报出痛感（分别报出静止时和用力时的两个分数，医生一眼就能判断严重程度。）",
+        "ko": "내원 이유와 1~10 통증 척도 정확히 답하기 (가만히 있을 때와 움직일 때 두 가지 숫자를 말해주면 상태를 훨씬 정확히 파악해요.)"
+      },
+      "meaning": {
+        "en": "Explaining why you came & answering the 1-10 pain scale",
+        "ja": "今日はどうされましたか？1から10で表すと痛みはどのくらいですか？",
+        "ne": "आज के समस्याले आउनुभयो? १ देखि १० मा दुखाइ कति छ?",
+        "zh": "今天哪里不舒服？按 1 到 10 打分有多疼？",
+        "ko": "오늘 어디가 불편해서 오셨나요? 1에서 10 사이로 치면 얼마나 아픈가요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-p-3-chunk2",
+      "en": "On a scale of 1 to 10, how bad is it?",
+      "spokenText": "On a scale of 1 to 10, how bad is it?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "Explaining why you came & answering the 1-10 pain scale - Giving one number at rest and one when moving helps doctors pinpoint severity fast.",
+        "ja": "来院理由と1〜10段階の痛みスコアを具体的に答える（安静時と動かしたときの2つの数字を伝えると、重症度が一目で伝わります。）",
+        "ne": "आउनुको कारण र १-१० को दुखाइ स्केल बताउँदा (बसिराख्दा र हिँड्दाको छुट्टाछुट्टै अंक बताउँदा डक्टरलाई जाँच्न निकै सजिलो हुन्छ।)",
+        "zh": "说明就诊原因并按 1 到 10 分准确报出痛感（分别报出静止时和用力时的两个分数，医生一眼就能判断严重程度。）",
+        "ko": "내원 이유와 1~10 통증 척도 정확히 답하기 (가만히 있을 때와 움직일 때 두 가지 숫자를 말해주면 상태를 훨씬 정확히 파악해요.)"
+      },
+      "meaning": {
+        "en": "Explaining why you came & answering the 1-10 pain scale",
+        "ja": "今日はどうされましたか？1から10で表すと痛みはどのくらいですか？",
+        "ne": "आज के समस्याले आउनुभयो? १ देखि १० मा दुखाइ कति छ?",
+        "zh": "今天哪里不舒服？按 1 到 10 打分有多疼？",
+        "ko": "오늘 어디가 불편해서 오셨나요? 1에서 10 사이로 치면 얼마나 아픈가요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-r-3",
+      "en": "My right ankle's swollen and tender after twisting it Tuesday.",
+      "spokenText": "My right ankle's swollen and tender after twisting it Tuesday.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "When someone says \"What brings you in today? On a scale of 1 to 10, how bad is it?\" (Giving one number at rest and one when moving helps doctors pinpoint severity fast.)",
+        "ja": "「What brings you in today? On a scale of 1 to 10, how bad is it?」と言われたときの返事（安静時と動かしたときの2つの数字を伝えると、重症度が一目で伝わります。）",
+        "ne": "\"What brings you in today? On a scale of 1 to 10, how bad is it?\" भन्दा फर्काउने जवाफ (बसिराख्दा र हिँड्दाको छुट्टाछुट्टै अंक बताउँदा डक्टरलाई जाँच्न निकै सजिलो हुन्छ।)",
+        "zh": "当对方说“What brings you in today? On a scale of 1 to 10, how bad is it?”时的回应（分别报出静止时和用力时的两个分数，医生一眼就能判断严重程度。）",
+        "ko": "\"What brings you in today? On a scale of 1 to 10, how bad is it?\"라고 말을 걸어왔을 때의 대답 (가만히 있을 때와 움직일 때 두 가지 숫자를 말해주면 상태를 훨씬 정확히 파악해요.)"
+      },
+      "meaning": {
+        "en": "Explaining why you came & answering the 1-10 pain scale",
+        "ja": "火曜日にひねってから、右足首が腫れて押すと痛いんです。",
+        "ne": "मंगलबार मर्किएदेखि दाहिने गोलीगाँठो सुन्निएको छ र छुँदा दुख्छ।",
+        "zh": "周二崴了一下之后，右脚踝一直肿着，一按就疼。",
+        "ko": "화요일에 삔 뒤로 오른쪽 발목이 부어오르고 누르면 아파요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-r-4",
+      "en": "About a 4 sitting still, and a 7 walking.",
+      "spokenText": "About a four sitting still, and a seven walking.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "When someone says \"What brings you in today? On a scale of 1 to 10, how bad is it?\" (Giving one number at rest and one when moving helps doctors pinpoint severity fast.)",
+        "ja": "「What brings you in today? On a scale of 1 to 10, how bad is it?」と言われたときの返事（安静時と動かしたときの2つの数字を伝えると、重症度が一目で伝わります。）",
+        "ne": "\"What brings you in today? On a scale of 1 to 10, how bad is it?\" भन्दा फर्काउने जवाफ (बसिराख्दा र हिँड्दाको छुट्टाछुट्टै अंक बताउँदा डक्टरलाई जाँच्न निकै सजिलो हुन्छ।)",
+        "zh": "当对方说“What brings you in today? On a scale of 1 to 10, how bad is it?”时的回应（分别报出静止时和用力时的两个分数，医生一眼就能判断严重程度。）",
+        "ko": "\"What brings you in today? On a scale of 1 to 10, how bad is it?\"라고 말을 걸어왔을 때의 대답 (가만히 있을 때와 움직일 때 두 가지 숫자를 말해주면 상태를 훨씬 정확히 파악해요.)"
+      },
+      "meaning": {
+        "en": "Explaining why you came & answering the 1-10 pain scale",
+        "ja": "座ってじっとしていれば4くらいで、歩くと7くらいです。",
+        "ne": "चुप लागेर बस्दा ४ जति छ, अनि हिँड्दा ७ पुग्छ।",
+        "zh": "坐着不动大概是 4 分，走路用力时有 7 分。",
+        "ko": "가만히 앉아 있으면 4 정도고, 걸으면 7 정도예요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-p-4",
+      "en": "It's a sharp, stabbing pain when I swallow.",
+      "spokenText": "It's a sharp, stabbing pain when I swallow.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it. Have you felt nauseous or had any chills too?",
+        "spokenText": "Got it. Have you felt nauseous or had any chills too?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "Describing whether pain feels sharp or dull - Telling the doctor whether pain is sharp and stabbing or a dull, constant ache helps narrow down the cause fast.",
+        "ja": "痛みが鋭いか鈍いかを具体的に伝える（刺すように鋭い（sharp）か、重だるく鈍い（dull ache）かを伝えるだけで、医師が原因を絞りやすくなります。）",
+        "ne": "दुखाइ तिखो छ कि मधुरो छ भनी बताउँदा (दुखाइ तिखो (sharp) छ कि लगातार मधुरो (dull ache) छ भनी स्पष्ट भन्दा डक्टरलाई कारण पत्ता लगाउन सजिलो हुन्छ।)",
+        "zh": "形容疼痛是刺痛还是闷痛（说清是尖锐刺痛（sharp）还是持续闷痛（dull ache），能帮医生更快判断病因。）",
+        "ko": "통증이 찌르는 느낌인지 묵직한지 설명하기 (찌르듯 날카로운 통증(sharp)인지, 묵직하게 이어지는 통증(dull ache)인지 구분해 말하면 원인을 훨씬 빨리 좁힐 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Describing whether pain feels sharp or dull",
+        "ja": "飲み込むときに、刺すような鋭い痛みがあります。",
+        "ne": "निल्दा तिखो सुईले घोचेजस्तो दुख्छ।",
+        "zh": "咽东西的时候有一种尖锐的刺痛感。",
+        "ko": "삼킬 때 날카롭게 찌르는 듯이 아파요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-p-5",
+      "en": "More of a dull, constant ache in my lower back.",
+      "spokenText": "More of a dull, constant ache in my lower back.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it. Have you felt nauseous or had any chills too?",
+        "spokenText": "Got it. Have you felt nauseous or had any chills too?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "Describing whether pain feels sharp or dull - Telling the doctor whether pain is sharp and stabbing or a dull, constant ache helps narrow down the cause fast.",
+        "ja": "痛みが鋭いか鈍いかを具体的に伝える（刺すように鋭い（sharp）か、重だるく鈍い（dull ache）かを伝えるだけで、医師が原因を絞りやすくなります。）",
+        "ne": "दुखाइ तिखो छ कि मधुरो छ भनी बताउँदा (दुखाइ तिखो (sharp) छ कि लगातार मधुरो (dull ache) छ भनी स्पष्ट भन्दा डक्टरलाई कारण पत्ता लगाउन सजिलो हुन्छ।)",
+        "zh": "形容疼痛是刺痛还是闷痛（说清是尖锐刺痛（sharp）还是持续闷痛（dull ache），能帮医生更快判断病因。）",
+        "ko": "통증이 찌르는 느낌인지 묵직한지 설명하기 (찌르듯 날카로운 통증(sharp)인지, 묵직하게 이어지는 통증(dull ache)인지 구분해 말하면 원인을 훨씬 빨리 좁힐 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Describing whether pain feels sharp or dull",
+        "ja": "腰のあたりが、ずっと鈍く重だるく痛む感じです。",
+        "ne": "कम्मरको तल्लो भागमा लगातार मधुरो र भारी दुखाइ छ।",
+        "zh": "更像是下背部持续不断的隐隐钝痛。",
+        "ko": "허리 아래쪽이 계속 묵직하고 은근하게 아픈 느낌이에요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-r-5",
+      "en": "Got it. Have you felt nauseous or had any chills too?",
+      "spokenText": "Got it. Have you felt nauseous or had any chills too?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "When someone says \"It's a sharp, stabbing pain when I swallow.\" (Telling the doctor whether pain is sharp and stabbing or a dull, constant ache helps narrow down the cause fast.)",
+        "ja": "「It's a sharp, stabbing pain when I swallow.」と言われたときの返事（刺すように鋭い（sharp）か、重だるく鈍い（dull ache）かを伝えるだけで、医師が原因を絞りやすくなります。）",
+        "ne": "\"It's a sharp, stabbing pain when I swallow.\" भन्दा फर्काउने जवाफ (दुखाइ तिखो (sharp) छ कि लगातार मधुरो (dull ache) छ भनी स्पष्ट भन्दा डक्टरलाई कारण पत्ता लगाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“It's a sharp, stabbing pain when I swallow.”时的回应（说清是尖锐刺痛（sharp）还是持续闷痛（dull ache），能帮医生更快判断病因。）",
+        "ko": "\"It's a sharp, stabbing pain when I swallow.\"라고 말을 걸어왔을 때의 대답 (찌르듯 날카로운 통증(sharp)인지, 묵직하게 이어지는 통증(dull ache)인지 구분해 말하면 원인을 훨씬 빨리 좁힐 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Describing whether pain feels sharp or dull",
+        "ja": "わかりました。吐き気や寒気などもありますか？",
+        "ne": "बुझेँ। वाकवाकी लाग्ने वा जाडो भएर काम्ने पनि भएको छ?",
+        "zh": "明白了。另外有觉得恶心反胃或者发冷打颤吗？",
+        "ko": "알겠어요. 혹시 속이 메스껍거나 오한도 있으셨나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-p-6",
+      "en": "I've also had a low-grade fever, dizzy spells, and an itchy rash.",
+      "spokenText": "I've also had a low-grade fever, dizzy spells, and an itchy rash.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Okay, let's get a closer look at that rash and check your throat.",
+        "spokenText": "Okay, let's get a closer look at that rash and check your throat."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "Mentioning a fever, dizziness, or an itchy rash - Mentioning extra clues like dizzy spells, fever, or an itchy rash right away gives your doctor the full picture.",
+        "ja": "微熱・めまい・かゆみのある発疹など他の症状を伝える（めまい・微熱・かゆい発疹などの随伴症状も最初にまとめて伝えると、診察がずっとスムーズになります。）",
+        "ne": "ज्वरो, रिंगटा वा चिलाउने दागजस्ता अरू लक्षण बताउँदा (रिंगटा, हल्का ज्वरो वा चिलाउने दागजस्ता अरू लक्षण पनि सुरुमै बताउँदा डक्टरले पूरै अवस्था बुझ्छन्।)",
+        "zh": "补充说明发烧、头晕或发痒红疹等伴随症状（把头晕、低烧或发痒红疹这些伴随症状一起说出来，医生就能掌握完整病情。）",
+        "ko": "미열·어지럼증·가려운 발진 등 동반 증상 알리기 (어지럼증, 미열, 가려운 발진 같은 동반 증상도 처음에 함께 말하면 진료가 훨씬 정확해져요.)"
+      },
+      "meaning": {
+        "en": "Mentioning a fever, dizziness, or an itchy rash",
+        "ja": "微熱とめまいもあって、かゆい発疹も出ています。",
+        "ne": "हल्का ज्वरो, रिंगटा र चिलाउने दागहरू पनि आएको छ।",
+        "zh": "我还伴有低烧、阵发头晕，以及发痒的红疹。",
+        "ko": "미열이랑 어지럼증도 있고 가려운 발진도 생겼어요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-r-6",
+      "en": "Okay, let's get a closer look at that rash and check your throat.",
+      "spokenText": "Okay, let's get a closer look at that rash and check your throat.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "When someone says \"I've also had a low-grade fever, dizzy spells, and an itchy rash.\" (Mentioning extra clues like dizzy spells, fever, or an itchy rash right away gives your doctor the full picture.)",
+        "ja": "「I've also had a low-grade fever, dizzy spells, and an itchy rash.」と言われたときの返事（めまい・微熱・かゆい発疹などの随伴症状も最初にまとめて伝えると、診察がずっとスムーズになります。）",
+        "ne": "\"I've also had a low-grade fever, dizzy spells, and an itchy rash.\" भन्दा फर्काउने जवाफ (रिंगटा, हल्का ज्वरो वा चिलाउने दागजस्ता अरू लक्षण पनि सुरुमै बताउँदा डक्टरले पूरै अवस्था बुझ्छन्।)",
+        "zh": "当对方说“I've also had a low-grade fever, dizzy spells, and an itchy rash.”时的回应（把头晕、低烧或发痒红疹这些伴随症状一起说出来，医生就能掌握完整病情。）",
+        "ko": "\"I've also had a low-grade fever, dizzy spells, and an itchy rash.\"라고 말을 걸어왔을 때의 대답 (어지럼증, 미열, 가려운 발진 같은 동반 증상도 처음에 함께 말하면 진료가 훨씬 정확해져요.)"
+      },
+      "meaning": {
+        "en": "Mentioning a fever, dizziness, or an itchy rash",
+        "ja": "わかりました、その発疹と喉の状態を詳しく診てみましょう。",
+        "ne": "ल ठीक छ, त्यो दाग नजिकबाट हेरौँ अनि घाँटी पनि जाँचौँ।",
+        "zh": "好的，我来仔细看看那个疹子，再检查一下您的喉咙。",
+        "ko": "좋아요, 발진을 자세히 살펴보고 목도 확인해 볼게요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 95,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-p-7",
+      "en": "It's been persistent for three days and gets worse at night.",
+      "spokenText": "It's been persistent for three days and gets worse at night.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "That timeline helps a lot - the doctor will be right in.",
+        "spokenText": "That timeline helps a lot, the doctor will be right in."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "Explaining timelines & triggers - Sharing when it started and what triggers it answers the doctor's next two questions in one breath.",
+        "ja": "いつから続いていて、どんなときに悪化するかを伝える（発症時期と悪化するタイミングを最初に話すと、医師が次に聞く2つの質問を一度に答えられます。）",
+        "ne": "कहिलेदेखि सुरु भयो र के गर्दा बढ्छ भनी बताउँदा (कहिले सुरु भयो र के गर्दा बल्झिन्छ सँगै बताउँदा डक्टरले सोध्ने पछिल्ला दुई प्रश्नको उत्तर एकैपटक पुग्छ।)",
+        "zh": "说明持续时间与诱发因素（把发病时间和诱因合并成一句话，正好回答了医生接下来要追问的两个问题。）",
+        "ko": "시작 시점과 심해지는 조건 말하기 (시작 시점과 악화 요인을 한 번에 말하면 의사가 이어서 물어볼 두 가지 질문을 미리 답해 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Explaining timelines & triggers",
+        "ja": "3日前からずっと続いていて、夜になると悪化します。",
+        "ne": "तीन दिनदेखि लगातार भइरहेको छ र राति झन् बढ्छ।",
+        "zh": "已经持续三天不退了，而且一到晚上就更严重。",
+        "ko": "사흘째 계속 이어지고 있는데 밤이 되면 더 심해져요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 96,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-p-8",
+      "en": "It comes and goes, mostly after I eat.",
+      "spokenText": "It comes and goes, mostly after I eat.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "That timeline helps a lot - the doctor will be right in.",
+        "spokenText": "That timeline helps a lot, the doctor will be right in."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "Explaining timelines & triggers - Sharing when it started and what triggers it answers the doctor's next two questions in one breath.",
+        "ja": "いつから続いていて、どんなときに悪化するかを伝える（発症時期と悪化するタイミングを最初に話すと、医師が次に聞く2つの質問を一度に答えられます。）",
+        "ne": "कहिलेदेखि सुरु भयो र के गर्दा बढ्छ भनी बताउँदा (कहिले सुरु भयो र के गर्दा बल्झिन्छ सँगै बताउँदा डक्टरले सोध्ने पछिल्ला दुई प्रश्नको उत्तर एकैपटक पुग्छ।)",
+        "zh": "说明持续时间与诱发因素（把发病时间和诱因合并成一句话，正好回答了医生接下来要追问的两个问题。）",
+        "ko": "시작 시점과 심해지는 조건 말하기 (시작 시점과 악화 요인을 한 번에 말하면 의사가 이어서 물어볼 두 가지 질문을 미리 답해 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Explaining timelines & triggers",
+        "ja": "痛んだり治まったりするのですが、主に食後に出ます。",
+        "ne": "यो आउने-जाने भइरहन्छ, विशेष गरी खाना खाएपछि।",
+        "zh": "时好时坏，大多是在吃完东西之后发作。",
+        "ko": "아팠다 괜찮았다 하는데, 주로 밥 먹고 난 뒤에 그래요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 97,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-r-7",
+      "en": "That timeline helps a lot - the doctor will be right in.",
+      "spokenText": "That timeline helps a lot, the doctor will be right in.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Intake & Symptoms",
+        "ja": "問診と症状の伝え方",
+        "ne": "नर्स जाँच र लक्षण",
+        "zh": "护士问诊与症状",
+        "ko": "예진과 증상 설명"
+      },
+      "contextCue": {
+        "en": "When someone says \"It's been persistent for three days and gets worse at night.\" (Sharing when it started and what triggers it answers the doctor's next two questions in one breath.)",
+        "ja": "「It's been persistent for three days and gets worse at night.」と言われたときの返事（発症時期と悪化するタイミングを最初に話すと、医師が次に聞く2つの質問を一度に答えられます。）",
+        "ne": "\"It's been persistent for three days and gets worse at night.\" भन्दा फर्काउने जवाफ (कहिले सुरु भयो र के गर्दा बल्झिन्छ सँगै बताउँदा डक्टरले सोध्ने पछिल्ला दुई प्रश्नको उत्तर एकैपटक पुग्छ।)",
+        "zh": "当对方说“It's been persistent for three days and gets worse at night.”时的回应（把发病时间和诱因合并成一句话，正好回答了医生接下来要追问的两个问题。）",
+        "ko": "\"It's been persistent for three days and gets worse at night.\"라고 말을 걸어왔을 때의 대답 (시작 시점과 악화 요인을 한 번에 말하면 의사가 이어서 물어볼 두 가지 질문을 미리 답해 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Explaining timelines & triggers",
+        "ja": "経過がよくわかりました。まもなく先生が来ますね。",
+        "ne": "कहिले सुरु भयो भन्ने थाहा पाउँदा धेरै सजिलो भयो - डक्टर अहिल्यै आउनुहुन्छ।",
+        "zh": "时间线非常清楚，医生马上就进来。",
+        "ko": "경과 설명이 아주 도움이 됐어요. 의사 선생님이 곧 들어오실 거예요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-p-9",
+      "en": "Do I need antibiotics, or will this clear up on its own?",
+      "spokenText": "Do I need antibiotics, or will this clear up on its own?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Antibiotics should help within two days. Come back if you spike a high fever.",
+        "spokenText": "Antibiotics should help within two days. Come back if you spike a high fever."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wrap-Up & Follow-Up",
+        "ja": "診察後の確認と再診",
+        "ne": "जाँच समापन र फलोअप",
+        "zh": "看诊收尾与复诊",
+        "ko": "진료 마무리 · 재진"
+      },
+      "contextCue": {
+        "en": "Asking whether you need antibiotics - Asking directly whether medication is needed or if rest alone works helps you understand the treatment plan.",
+        "ja": "抗生物質が必要かどうかを医師に聞く（薬が必要か自然に治るかを率直に聞くと、治療方針がはっきりわかります。）",
+        "ne": "एन्टिबायोटिक चाहिन्छ कि भनी डक्टरसँग सोध्दा (औषधि चाहिन्छ कि आरामले नै निको हुन्छ भनी सोध्दा उपचार योजना प्रस्ट बुझिन्छ।)",
+        "zh": "询问是否需要服用抗生素（直接问清需要用药还是靠自身恢复，能让你更明白接下来的治疗方案。）",
+        "ko": "항생제가 필요한지 의사에게 묻기 (약을 먹어야 하는지 자연 치유를 기다리면 되는지 물으면 치료 방향을 정확히 알 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking whether you need antibiotics",
+        "ja": "抗生物質は必要ですか、それとも自然に治りますか？",
+        "ne": "मलाई एन्टिबायोटिक चाहिन्छ कि यो आफैँ निको हुन्छ?",
+        "zh": "请问这需要吃抗生素吗，还是会自己好转？",
+        "ko": "항생제를 먹어야 할까요, 아니면 자연히 나을까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 99,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l70-r-8",
+      "en": "Antibiotics should help within two days. Come back if you spike a high fever.",
+      "spokenText": "Antibiotics should help within two days. Come back if you spike a high fever.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wrap-Up & Follow-Up",
+        "ja": "診察後の確認と再診",
+        "ne": "जाँच समापन र फलोअप",
+        "zh": "看诊收尾与复诊",
+        "ko": "진료 마무리 · 재진"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do I need antibiotics, or will this clear up on its own?\" (Asking directly whether medication is needed or if rest alone works helps you understand the treatment plan.)",
+        "ja": "「Do I need antibiotics, or will this clear up on its own?」と言われたときの返事（薬が必要か自然に治るかを率直に聞くと、治療方針がはっきりわかります。）",
+        "ne": "\"Do I need antibiotics, or will this clear up on its own?\" भन्दा फर्काउने जवाफ (औषधि चाहिन्छ कि आरामले नै निको हुन्छ भनी सोध्दा उपचार योजना प्रस्ट बुझिन्छ।)",
+        "zh": "当对方说“Do I need antibiotics, or will this clear up on its own?”时的回应（直接问清需要用药还是靠自身恢复，能让你更明白接下来的治疗方案。）",
+        "ko": "\"Do I need antibiotics, or will this clear up on its own?\"라고 말을 걸어왔을 때의 대답 (약을 먹어야 하는지 자연 치유를 기다리면 되는지 물으면 치료 방향을 정확히 알 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking whether you need antibiotics",
+        "ja": "抗生物質で2日以内には楽になりますよ。高熱が出たらすぐまた来てください。",
+        "ne": "एन्टिबायोटिकले दुई दिनभित्रै सन्चो बनाउँछ। उच्च ज्वरो आएमा तुरुन्तै फर्किनुहोला।",
+        "zh": "吃上抗生素两天内就会好转。如果发高烧请立刻回来复查。",
+        "ko": "항생제 드시면 이틀 안에 나아질 거예요. 고열이 나면 바로 다시 오세요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 100,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l70-p-10",
+      "en": "How soon should it start feeling better, and when should I book a follow-up?",
+      "spokenText": "How soon should it start feeling better, and when should I book a follow up?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Rest it for a week, and book a follow-up if it stays swollen.",
+        "spokenText": "Rest it for a week, and book a follow up if it stays swollen."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wrap-Up & Follow-Up",
+        "ja": "診察後の確認と再診",
+        "ne": "जाँच समापन र फलोअप",
+        "zh": "看诊收尾与复诊",
+        "ko": "진료 마무리 · 재진"
+      },
+      "contextCue": {
+        "en": "Checking warning signs & when to book a follow-up - Asking about warning signs and follow-up timing gives you peace of mind once you get home.",
+        "ja": "危険なサインと再診（フォローアップ）の時期を聞く（再診の目安と危険なサインを聞いておくと、自宅に戻ってからも落ち着いて経過を見られます。）",
+        "ne": "खतराका लक्षण र फलोअप समयबारे सोध्दा (फलोअप समय र खतराका लक्षणबारे बुझ्दा घर फर्किएपछि ढुक्क भएर बस्न मिल्छ।)",
+        "zh": "确认危险信号与复诊时机（问清危险信号和复诊时间，回家休养时心里更有底。）",
+        "ko": "위험 신호와 재진 시기 확인하기 (위험 신호와 재진 시기를 미리 확인해 두면 집에 돌아가서도 안심할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking warning signs & when to book a follow-up",
+        "ja": "どのくらいで良くなり始めますか？再診はいつ予約したらいいでしょうか？",
+        "ne": "कति समयमा अलि सन्चो होला, र फलोअप कहिले बुक गरूँ?",
+        "zh": "大概多久会开始好转，我什么时候约复诊合适？",
+        "ko": "얼마나 지나면 좀 나아질까요? 재진은 언제 잡는 게 좋을까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 101,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l70-p-11",
+      "en": "Are there any warning signs where I should come back in right away?",
+      "spokenText": "Are there any warning signs where I should come back in right away?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Rest it for a week, and book a follow-up if it stays swollen.",
+        "spokenText": "Rest it for a week, and book a follow up if it stays swollen."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wrap-Up & Follow-Up",
+        "ja": "診察後の確認と再診",
+        "ne": "जाँच समापन र फलोअप",
+        "zh": "看诊收尾与复诊",
+        "ko": "진료 마무리 · 재진"
+      },
+      "contextCue": {
+        "en": "Checking warning signs & when to book a follow-up - Asking about warning signs and follow-up timing gives you peace of mind once you get home.",
+        "ja": "危険なサインと再診（フォローアップ）の時期を聞く（再診の目安と危険なサインを聞いておくと、自宅に戻ってからも落ち着いて経過を見られます。）",
+        "ne": "खतराका लक्षण र फलोअप समयबारे सोध्दा (फलोअप समय र खतराका लक्षणबारे बुझ्दा घर फर्किएपछि ढुक्क भएर बस्न मिल्छ।)",
+        "zh": "确认危险信号与复诊时机（问清危险信号和复诊时间，回家休养时心里更有底。）",
+        "ko": "위험 신호와 재진 시기 확인하기 (위험 신호와 재진 시기를 미리 확인해 두면 집에 돌아가서도 안심할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking warning signs & when to book a follow-up",
+        "ja": "すぐに受診し直したほうがいい危険な症状はありますか？",
+        "ne": "तुरुन्तै क्लिनिक फर्कनुपर्ने कुनै खतराका लक्षणहरू छन् कि?",
+        "zh": "有没有哪些危险信号是一出现就得马上回来看的？",
+        "ko": "혹시 바로 다시 병원에 와야 하는 위험 신호가 있을까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 102,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l70-r-9",
+      "en": "Rest it for a week, and book a follow-up if it stays swollen.",
+      "spokenText": "Rest it for a week, and book a follow up if it stays swollen.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wrap-Up & Follow-Up",
+        "ja": "診察後の確認と再診",
+        "ne": "जाँच समापन र फलोअप",
+        "zh": "看诊收尾与复诊",
+        "ko": "진료 마무리 · 재진"
+      },
+      "contextCue": {
+        "en": "When someone says \"How soon should it start feeling better, and when should I book a follow-up?\" (Asking about warning signs and follow-up timing gives you peace of mind once you get home.)",
+        "ja": "「How soon should it start feeling better, and when should I book a follow-up?」と言われたときの返事（再診の目安と危険なサインを聞いておくと、自宅に戻ってからも落ち着いて経過を見られます。）",
+        "ne": "\"How soon should it start feeling better, and when should I book a follow-up?\" भन्दा फर्काउने जवाफ (फलोअप समय र खतराका लक्षणबारे बुझ्दा घर फर्किएपछि ढुक्क भएर बस्न मिल्छ।)",
+        "zh": "当对方说“How soon should it start feeling better, and when should I book a follow-up?”时的回应（问清危险信号和复诊时间，回家休养时心里更有底。）",
+        "ko": "\"How soon should it start feeling better, and when should I book a follow-up?\"라고 말을 걸어왔을 때의 대답 (위험 신호와 재진 시기를 미리 확인해 두면 집에 돌아가서도 안심할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking warning signs & when to book a follow-up",
+        "ja": "1週間ほど安静にして、腫れが引かなければ再診を予約してください。",
+        "ne": "एक हप्ता आराम गर्नुस्, र सुन्निएको कम नभए फलोअप बुक गर्नुहोला।",
+        "zh": "先休息一周，如果还一直肿着就预约复诊。",
+        "ko": "일주일 정도 쉬시고, 붓기가 계속 안 빠지면 재진 예약하세요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-p-12",
+      "en": "Which pharmacy would you like me to send this prescription to?",
+      "spokenText": "Which pharmacy would you like me to send this prescription to?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Please send it to the Walgreens on 5th and Pine.",
+        "spokenText": "Please send it to the Walgreens on Fifth and Pine."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wrap-Up & Follow-Up",
+        "ja": "診察後の確認と再診",
+        "ne": "जाँच समापन र फलोअप",
+        "zh": "看诊收尾与复诊",
+        "ko": "진료 마무리 · 재진"
+      },
+      "contextCue": {
+        "en": "Giving your pharmacy's cross streets & renewing daily meds - Give your pharmacy's exact cross streets (like '5th and Pine') so your prescription doesn't go to another branch across town.",
+        "ja": "処方箋を送る薬局の交差点名を伝え、常備薬の再処方を頼む（同じチェーン店が近くに何店舗もあるため、交差する通りの名前まで伝えると確実です。）",
+        "ne": "फार्मेसीको ठीक चोक बताउँदा र नियमित औषधि थप्न माग्दा (एउटै नामका धेरै फार्मेसी हुने हुँदा चोकको नाम तोक्दा अर्को शाखामा जाँदैन।)",
+        "zh": "报准药房十字路口地址并续开常用药（同城常有好几家同名连锁药房，报出两条街名能避免处方发错门店。）",
+        "ko": "처방전 보낼 약국 교차로 위치 말하기 · 상비약 재처방 요청 (같은 체인 약국이 근처에 여러 곳이라 교차로 이름까지 말해야 다른 지점으로 안 가요.)"
+      },
+      "meaning": {
+        "en": "Giving your pharmacy's cross streets & renewing daily meds",
+        "ja": "この処方箋はどちらの薬局にお送りしましょうか？",
+        "ne": "यो प्रेस्क्रिप्सन कुन फार्मेसीमा पठाइदिऊँ?",
+        "zh": "这张处方您想让我发到哪家药房？",
+        "ko": "이 처방전은 어느 약국으로 보내 드릴까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 104,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-r-10",
+      "en": "Please send it to the Walgreens on 5th and Pine.",
+      "spokenText": "Please send it to the Walgreens on Fifth and Pine.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wrap-Up & Follow-Up",
+        "ja": "診察後の確認と再診",
+        "ne": "जाँच समापन र फलोअप",
+        "zh": "看诊收尾与复诊",
+        "ko": "진료 마무리 · 재진"
+      },
+      "contextCue": {
+        "en": "When someone says \"Which pharmacy would you like me to send this prescription to?\" (Give your pharmacy's exact cross streets (like '5th and Pine') so your prescription doesn't go to another branch across town.)",
+        "ja": "「Which pharmacy would you like me to send this prescription to?」と言われたときの返事（同じチェーン店が近くに何店舗もあるため、交差する通りの名前まで伝えると確実です。）",
+        "ne": "\"Which pharmacy would you like me to send this prescription to?\" भन्दा फर्काउने जवाफ (एउटै नामका धेरै फार्मेसी हुने हुँदा चोकको नाम तोक्दा अर्को शाखामा जाँदैन।)",
+        "zh": "当对方说“Which pharmacy would you like me to send this prescription to?”时的回应（同城常有好几家同名连锁药房，报出两条街名能避免处方发错门店。）",
+        "ko": "\"Which pharmacy would you like me to send this prescription to?\"라고 말을 걸어왔을 때의 대답 (같은 체인 약국이 근처에 여러 곳이라 교차로 이름까지 말해야 다른 지점으로 안 가요.)"
+      },
+      "meaning": {
+        "en": "Giving your pharmacy's cross streets & renewing daily meds",
+        "ja": "5番街とパイン通りの角にあるウォルグリーンに送ってください。",
+        "ne": "कृपया फिफ्थ र पाइन स्ट्रिटको वालग्रिन्समा पठाइदिनुस् न।",
+        "zh": "请帮我发到第5街和 Pine 街路口的 Walgreens 药房。",
+        "ko": "5번가랑 파인 스트리트 교차로에 있는 월그린으로 보내 주세요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 105,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-r-11",
+      "en": "I'm running low on my regular medicine - could we renew that too?",
+      "spokenText": "I'm running low on my regular medicine, could we renew that too?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wrap-Up & Follow-Up",
+        "ja": "診察後の確認と再診",
+        "ne": "जाँच समापन र फलोअप",
+        "zh": "看诊收尾与复诊",
+        "ko": "진료 마무리 · 재진"
+      },
+      "contextCue": {
+        "en": "When someone says \"Which pharmacy would you like me to send this prescription to?\" (Give your pharmacy's exact cross streets (like '5th and Pine') so your prescription doesn't go to another branch across town.)",
+        "ja": "「Which pharmacy would you like me to send this prescription to?」と言われたときの返事（同じチェーン店が近くに何店舗もあるため、交差する通りの名前まで伝えると確実です。）",
+        "ne": "\"Which pharmacy would you like me to send this prescription to?\" भन्दा फर्काउने जवाफ (एउटै नामका धेरै फार्मेसी हुने हुँदा चोकको नाम तोक्दा अर्को शाखामा जाँदैन।)",
+        "zh": "当对方说“Which pharmacy would you like me to send this prescription to?”时的回应（同城常有好几家同名连锁药房，报出两条街名能避免处方发错门店。）",
+        "ko": "\"Which pharmacy would you like me to send this prescription to?\"라고 말을 걸어왔을 때의 대답 (같은 체인 약국이 근처에 여러 곳이라 교차로 이름까지 말해야 다른 지점으로 안 가요.)"
+      },
+      "meaning": {
+        "en": "Giving your pharmacy's cross streets & renewing daily meds",
+        "ja": "普段飲んでいる薬も残り少ないのですが、ついでに処方を更新してもらえますか？",
+        "ne": "मेरो नियमित खाने औषधि सकिन लागेको छ - त्यो पनि नवीकरण गरिदिन मिल्छ?",
+        "zh": "我平时吃的常用药快没了 - 今天能顺便帮我续开一下吗？",
+        "ko": "평소 먹는 약이 거의 다 떨어져 가는데, 오늘 같이 재처방받을 수 있을까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 106,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-p-13",
+      "en": "Could I get a quick doctor's note for work today?",
+      "spokenText": "Could I get a quick doctor's note for work today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course, and your test results will post in the patient portal!",
+        "spokenText": "Of course, and your test results will post in the patient portal!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wrap-Up & Follow-Up",
+        "ja": "診察後の確認と再診",
+        "ne": "जाँच समापन र फलोअप",
+        "zh": "看诊收尾与复诊",
+        "ko": "진료 마무리 · 재진"
+      },
+      "contextCue": {
+        "en": "Requesting a work note & checking patient portal results - Ask for a work note and portal details right before the doctor steps out so you don't have to call back later.",
+        "ja": "職場提出用の診断書と患者ポータルでの結果確認を頼む（医師が診察室を出る前に受診証明書とポータル確認を済ませておくと、あとから電話する手間が省けます。）",
+        "ne": "अफिसको नोट र पेसेन्ट पोर्टलमा नतिजा आउनेबारे सोध्दा (डक्टर बाहिर निस्कनुअघि नै नोट र पोर्टलको जानकारी माग्दा पछि फेरि फोन गरिरहनुपर्दैन।)",
+        "zh": "开具病假条并确认在线门户查化验结果（趁医生离开诊室前把假条和查结果的方式一起问清，省得之后再打电话。）",
+        "ko": "직장용 진료 확인서 및 환자 포털 결과 확인 요청하기 (의사가 나가기 전에 진료 확인서와 포털 확인 방법을 챙기면 나중에 다시 전화할 필요가 없어요.)"
+      },
+      "meaning": {
+        "en": "Requesting a work note & checking patient portal results",
+        "ja": "今日、職場に出す簡単な受診証明書をいただけますか？",
+        "ne": "आज अफिसमा बुझाउन एउटा छोटो डक्टरको नोट पाउन सकिन्छ?",
+        "zh": "今天能帮我开一张给公司看的看诊证明吗？",
+        "ko": "오늘 회사에 낼 간단한 진료 확인서도 받을 수 있을까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 107,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-p-14",
+      "en": "Will my lab results show up in the patient portal?",
+      "spokenText": "Will my lab results show up in the patient portal?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course, and your test results will post in the patient portal!",
+        "spokenText": "Of course, and your test results will post in the patient portal!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wrap-Up & Follow-Up",
+        "ja": "診察後の確認と再診",
+        "ne": "जाँच समापन र फलोअप",
+        "zh": "看诊收尾与复诊",
+        "ko": "진료 마무리 · 재진"
+      },
+      "contextCue": {
+        "en": "Requesting a work note & checking patient portal results - Ask for a work note and portal details right before the doctor steps out so you don't have to call back later.",
+        "ja": "職場提出用の診断書と患者ポータルでの結果確認を頼む（医師が診察室を出る前に受診証明書とポータル確認を済ませておくと、あとから電話する手間が省けます。）",
+        "ne": "अफिसको नोट र पेसेन्ट पोर्टलमा नतिजा आउनेबारे सोध्दा (डक्टर बाहिर निस्कनुअघि नै नोट र पोर्टलको जानकारी माग्दा पछि फेरि फोन गरिरहनुपर्दैन।)",
+        "zh": "开具病假条并确认在线门户查化验结果（趁医生离开诊室前把假条和查结果的方式一起问清，省得之后再打电话。）",
+        "ko": "직장용 진료 확인서 및 환자 포털 결과 확인 요청하기 (의사가 나가기 전에 진료 확인서와 포털 확인 방법을 챙기면 나중에 다시 전화할 필요가 없어요.)"
+      },
+      "meaning": {
+        "en": "Requesting a work note & checking patient portal results",
+        "ja": "検査結果は患者ポータル（アプリ）に届きますか？",
+        "ne": "मेरो ल्याबको नतिजा पेसेन्ट पोर्टलमा आउँछ?",
+        "zh": "我的化验结果会显示在患者门户应用里吗？",
+        "ko": "검사 결과는 환자 포털 앱에 올라오나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 108,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l70-r-12",
+      "en": "Of course, and your test results will post in the patient portal!",
+      "spokenText": "Of course, and your test results will post in the patient portal!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Wrap-Up & Follow-Up",
+        "ja": "診察後の確認と再診",
+        "ne": "जाँच समापन र फलोअप",
+        "zh": "看诊收尾与复诊",
+        "ko": "진료 마무리 · 재진"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could I get a quick doctor's note for work today?\" (Ask for a work note and portal details right before the doctor steps out so you don't have to call back later.)",
+        "ja": "「Could I get a quick doctor's note for work today?」と言われたときの返事（医師が診察室を出る前に受診証明書とポータル確認を済ませておくと、あとから電話する手間が省けます。）",
+        "ne": "\"Could I get a quick doctor's note for work today?\" भन्दा फर्काउने जवाफ (डक्टर बाहिर निस्कनुअघि नै नोट र पोर्टलको जानकारी माग्दा पछि फेरि फोन गरिरहनुपर्दैन।)",
+        "zh": "当对方说“Could I get a quick doctor's note for work today?”时的回应（趁医生离开诊室前把假条和查结果的方式一起问清，省得之后再打电话。）",
+        "ko": "\"Could I get a quick doctor's note for work today?\"라고 말을 걸어왔을 때의 대답 (의사가 나가기 전에 진료 확인서와 포털 확인 방법을 챙기면 나중에 다시 전화할 필요가 없어요.)"
+      },
+      "meaning": {
+        "en": "Requesting a work note & checking patient portal results",
+        "ja": "もちろんです。検査結果も患者ポータルにアップされますよ！",
+        "ne": "भइहाल्छ नि, अनि तपाईंको रिपोर्ट पेसेन्ट पोर्टलमा आउँछ!",
+        "zh": "当然可以，您的检验结果也会发布在患者门户里！",
+        "ko": "물론이죠, 검사 결과도 환자 포털 앱에 올라올 거예요!"
+      },
+      "scene": "doctor-clinic",
+      "seed": 109,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l70-q1",
+      "prompt": {
+        "en": "During intake for your sprained ankle, the nurse asks: 'On a scale of 1 to 10, how bad is the pain right now?' It aches mildly sitting down, but hurts much more when walking. What do you say?",
+        "ja": "足首の捻挫の問診で、看護師に「1から10だと今の痛みはどのくらいですか？」と聞かれました。座っていれば軽いが、歩くと強く痛む場合、どう答えますか？",
+        "ne": "गोलीगाँठो मर्किएको जाँचमा नर्सले सोध्छिन्: '१ देखि १० को स्केलमा अहिले दुखाइ कति छ?' बस्दा हल्का दुख्छ तर हिँड्दा धेरै दुख्छ भने के भन्नुहुन्छ?",
+        "zh": "脚踝扭伤问诊时，护士问：“按 1 到 10 分算，现在有多疼？”坐着只是微痛，但走路受力时疼得多，你该怎么回答？",
+        "ko": "발목 염좌 예진 중 간호사가 '1에서 10까지로 치면 지금 통증이 어느 정도인가요?'라고 묻습니다. 앉아 있을 땐 약하지만 걸을 때 훨씬 아프다면 어떻게 답할까요?"
+      },
+      "options": [
+        "My ankle is very bad pain right now.",
+        "Probably a 4 sitting still, and a 7 when I put weight on it.",
+        "Yes, I would like number 10 medicine please.",
+        "I don't use numbers for ankle pain."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Giving both your resting number and weight-bearing number gives the nurse and doctor an instant, accurate clinical picture.",
+        "ja": "安静時の数字と体重をかけたときの数字を分けて伝えると、看護師にも医師にも状態が正確に伝わります。",
+        "ne": "बस्दा र भार दिँदाको अंक छुट्याएर बताउँदा नर्स र डक्टरले तुरुन्तै सही अवस्था बुझ्छन्।",
+        "zh": "分别报出静止时和踩地受力时的分数，能让医护人员一眼掌握真实伤情。",
+        "ko": "가만히 있을 때와 체중을 실을 때의 점수를 나누어 말하면 의료진이 상태를 훨씬 정확히 파악할 수 있어요."
+      }
+    },
+    {
+      "id": "l70-q2",
+      "prompt": {
+        "en": "Your throat feels like needles every time you swallow. How do you describe this clearly to the doctor?",
+        "ja": "飲み込むたびに喉に針が刺さるような痛みがあります。医師にわかりやすく伝える一言は？",
+        "ne": "थुक वा खाना निल्दा घाँटीमा सुईले घोचेजस्तो दुख्छ। डक्टरलाई यो कुरा प्रस्ट कसरी बताउनुहुन्छ?",
+        "zh": "每次吞咽时喉咙都像针扎一样疼。你怎么向医生清楚描述这种感觉？",
+        "ko": "침을 삼킬 때마다 목이 바늘로 찌르듯 아픕니다. 의사에게 이 느낌을 어떻게 명확히 설명할까요?"
+      },
+      "options": [
+        "My neck has a big problem when eating.",
+        "More of a dull, constant ache in my lower back.",
+        "I am having throat hurtness since Tuesday.",
+        "It's a sharp, stabbing pain when I swallow."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "'Sharp, stabbing pain when I swallow' pinpoints both pain quality and trigger in natural everyday English.",
+        "ja": "sharp, stabbing pain（刺すような鋭い痛み）と when I swallow を組み合わせることで、痛みの質とタイミングが明確に伝わります。",
+        "ne": "'sharp, stabbing pain when I swallow' ले दुखाइको किसिम र कतिखेर दुख्छ भन्ने कुरा स्पष्ट पार्छ।",
+        "zh": "用 sharp, stabbing pain when I swallow 能同时精准点明疼痛性质与触发动作。",
+        "ko": "'sharp, stabbing pain when I swallow'라고 하면 통증의 양상과 유발 순간을 한 번에 정확히 전달할 수 있어요."
+      }
+    },
+    {
+      "id": "l70-q3",
+      "prompt": {
+        "en": "The doctor asks: 'Which pharmacy would you like me to send this prescription to?' There are four Walgreens stores downtown. How should you answer?",
+        "ja": "医師に「処方箋はどちらの薬局に送りましょうか？」と聞かれました。周辺にWalgreensが4店舗ある場合、どう答えるのがベストですか？",
+        "ne": "डक्टरले सोध्छन्: 'यो प्रेस्क्रिप्सन कुन फार्मेसीमा पठाइदिऊँ?' बजारमा चारवटा Walgreens शाखा छन् भने कसरी जवाफ दिनुहुन्छ?",
+        "zh": "医生问：“这张处方您想发到哪家药房？”市中心有四家 Walgreens 门店，你该怎么回答？",
+        "ko": "의사가 '처방전을 어느 약국으로 보내 드릴까요?'라고 묻습니다. 시내에 월그린스 매장이 네 곳이나 있을 때 어떻게 답하는 게 좋을까요?"
+      },
+      "options": [
+        "The Walgreens on 5th and Pine, please.",
+        "Just send it to Walgreens.",
+        "Any drugstore in the city is fine.",
+        "I will bring paper to the pharmacy myself."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Naming the exact cross streets ensures your e-prescription lands at the right branch instead of another store miles away.",
+        "ja": "交差する通り名（5th and Pine）まで伝えることで、別の支店に電子処方箋が誤送信されるのを防げます。",
+        "ne": "चोकको नाम (5th and Pine) समेत बताउँदा ई-प्रेस्क्रिप्सन अर्को टाढाको शाखामा जान पाउँदैन।",
+        "zh": "报出具体的交叉街名（5th and Pine），能避免电子处方发错到几英里外的其他分店。",
+        "ko": "교차로 이름(5th and Pine)까지 정확히 말해야 전자 처방전이 엉뚱한 지점으로 가는 일을 막을 수 있어요."
+      }
+    },
+    {
+      "id": "l70-q4",
+      "prompt": {
+        "en": "Before leaving the exam room, you want to know what symptoms at home would mean you need immediate medical attention again. What do you ask?",
+        "ja": "診察室を出る前に、帰宅後どんな症状が出たらすぐ受診し直すべきか聞いておきたいです。何と言いますか？",
+        "ne": "जाँच कोठाबाट निस्कनुअघि घरमा कस्तो लक्षण देखिए तुरुन्तै फर्कनुपर्छ भनेर सोध्न चाहनुहुन्छ। के भन्नुहुन्छ?",
+        "zh": "离开诊室前，你想问清楚回家后如果出现什么症状需要立刻回医院。你该怎么问？",
+        "ko": "진료실을 나서기 전, 집에 가서 어떤 증상이 나타나면 바로 다시 병원에 와야 하는지 물어보고 싶어요. 뭐라고 할까요?"
+      },
+      "options": [
+        "Will I get sick again tomorrow night?",
+        "Do you think my illness is very scary?",
+        "Are there any warning signs where I should come back in right away?",
+        "Can I call your personal phone at midnight?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Asking about 'warning signs where I should come back in right away' gets clear, practical safety guidance from your doctor.",
+        "ja": "warning signs where I should come back in right away と聞けば、注意すべき具体的な症状をわかりやすく教えてもらえます。",
+        "ne": "'warning signs where I should come back in right away' भनी सोध्दा डक्टरले ध्यान दिनुपर्ने लक्षणहरू स्पष्ट बताइदिन्छन्।",
+        "zh": "询问 warning signs where I should come back in right away，医生就会给出清晰实用的居家观察指引。",
+        "ko": "'warning signs where I should come back in right away'라고 물으면 주의해야 할 위험 증상을 명확히 안내받을 수 있어요."
+      }
+    },
+    {
+      "id": "l70-q5",
+      "prompt": {
+        "en": "Your manager needs proof of today's clinic visit for your sick leave. How do you ask the doctor before they step out?",
+        "ja": "有給・病欠手続きのため、職場に提出する今日の受診証明が必要です。医師が退室する前にどう頼みますか？",
+        "ne": "बिरामी बिदाको लागि अफिसमा बुझाउन आज जँचाएको प्रमाण चाहिन्छ। डक्टर बाहिर निस्कनुअघि कसरी माग्नुहुन्छ?",
+        "zh": "请病假需要向主管提交今天的看诊证明。趁医生离开诊室前，你怎么开口请他开具？",
+        "ko": "병가 처리를 위해 직장에 제출할 오늘 자 진료 확인서가 필요합니다. 의사가 나가기 전에 어떻게 요청할까요?"
+      },
+      "options": [
+        "Write an email to my boss right now, please.",
+        "Could I get a quick doctor's note for work today?",
+        "Give me my medical history paper for my office.",
+        "I need a hospital certificate of sickness."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "'A doctor's note for work' is the natural everyday term for a brief medical excuse slip that hides private health details.",
+        "ja": "職場提出用の受診証明は doctor's note for work と呼ぶのが自然で、詳しい病名を伏せた書面をすぐ発行してもらえます。",
+        "ne": "अफिसमा बुझाउने छोटो बिरामी बिदाको कागजलाई सहज बोलीचालीमा 'doctor's note for work' भनिन्छ।",
+        "zh": "日常表达中把提交给公司的简短病假看诊证明称为 a doctor's note for work，既自然又保护隐私。",
+        "ko": "직장에 내는 간단한 진료 확인서는 일상적으로 'doctor's note for work'라고 부르며, 세부 병명 없이 깔끔하게 발급해 줘요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 69,
+    "title": "Booking Appointments & Decoding Health Insurance",
+    "localizedTitle": {
+      "en": "Booking Appointments & Decoding Health Insurance",
+      "ja": "診察予約と医療保険の確認",
+      "ne": "डक्टरको अपोइन्टमेन्ट र स्वास्थ्य बिमा बुझ्ने तरिका",
+      "zh": "预约看诊与理清医疗保险",
+      "ko": "병원 예약과 건강보험 확인하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 71,
+    "title": "Urgent Care vs. ER, Dental Visits & Therapy Intake",
+    "localizedTitle": {
+      "en": "Urgent Care vs. ER, Dental Visits & Therapy Intake",
+      "ja": "Urgent Careと救急外来の使い分け・歯科受診・セラピー初回相談",
+      "ne": "अर्जेन्ट केयर र इमर्जेन्सी (ER), दाँतको जाँच र थेरापी परामर्श",
+      "zh": "急诊诊所（Urgent Care）与医院急诊（ER）、看牙与心理咨询初访",
+      "ko": "어전트 케어(Urgent Care) vs. 응급실(ER), 치과 진료와 심리상담 첫 통화"
+    }
+  }
+}

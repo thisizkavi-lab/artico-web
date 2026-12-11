@@ -1,0 +1,2696 @@
+{
+  "lessonNumber": 98,
+  "slug": "calling-out-sick-swapping-shifts-and-requesting-pto",
+  "title": "Calling Out Sick, Swapping Shifts & Requesting PTO",
+  "localizedTitle": {
+    "en": "Calling Out Sick, Swapping Shifts & Requesting PTO",
+    "ja": "病欠の連絡・シフト交換・有給の申請",
+    "ne": "बिरामी बिदाको खबर, सिफ्ट साटफेर र बिदा (PTO) माग्ने तरिका",
+    "zh": "请病假、换班与申请带薪休假",
+    "ko": "병가 연락, 근무 교대 요청과 유급휴가 신청"
+  },
+  "unitRoman": "III",
+  "unitTitle": "Learning & Work",
+  "localizedUnitTitle": {
+    "en": "Learning & Work",
+    "ja": "学びの場と職場のコミュニケーション",
+    "ne": "अध्ययन र कार्यस्थलको संवाद",
+    "zh": "校园学习与职场沟通",
+    "ko": "캠퍼스 생활과 직장 커뮤니케이션"
+  },
+  "subunitLetter": "E",
+  "subunitTitle": "Time Off, 1-on-1s, Pay & Raises",
+  "localizedSubunitTitle": {
+    "en": "Time Off, 1-on-1s, Pay & Raises",
+    "ja": "病欠と有給・1on1面談・給与確認と昇給交渉",
+    "ne": "बिदा अनुरोध, १-अन-१ छलफल र तलब वृद्धिको कुरा",
+    "zh": "请病假与年假、一对一沟通及谈加薪",
+    "ko": "병가와 연차 · 1대1 면담 · 급여 확인과 연봉 인상"
+  },
+  "goal": {
+    "en": "Call out sick without oversharing, trade shifts fairly with coworkers, and request vacation days smoothly.",
+    "ja": "症状を細かく話しすぎずに病欠を伝え、同僚とスマートにシフトを交換し、スムーズに有給を申請できるようになります。",
+    "ne": "अनावश्यक विवरण नदिई बिरामी बिदाको खबर गर्न, सहकर्मीसँग सहजै सिफ्ट साट्न र अग्रिम बिदा (PTO) माग्न सिक्नुहोस्।",
+    "zh": "学会简洁得体地请病假、与同事公平换班，并提前顺畅地申请休假。",
+    "ko": "구체적인 증상을 과하게 말하지 않고 병가를 알리고, 동료와 깔끔하게 근무를 바꾸며, 자연스럽게 휴가를 신청할 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Everyone wakes up sick sometimes, needs to swap a weekend shift, or wants to book a real vacation without feeling guilty. Giving concise notice paired with a quick coverage plan earns instant trust from managers and coworkers alike.",
+        "ja": "朝起きたら体調が悪かったり、週末のシフトを代わってほしかったり、気兼ねなく休暇を取りたいときは誰にでもあります。簡潔な連絡と業務カバーの段取りをセットで伝えれば、上司や同僚からもすぐに信頼されます。",
+        "ne": "कहिलेकाहीँ बिहान उठ्दा सन्चो नहुनु, सप्ताहान्तको सिफ्ट साट्नुपर्ने हुनु वा मन ढुक्क पारेर बिदा लिन चाहनु स्वाभाविक हो। छोटो सूचनासँगै काम कसले हेर्छ भन्ने योजना बताएमा म्यानेजर र सहकर्मी दुवैको विश्वास जित्न सकिन्छ।",
+        "zh": "每个人都会遇到早上起来身体不适、周末需要换班，或者想安心休个假的时候。简明扼要地提前告知，并附上工作交接安排，能立刻赢得主管和同事的信任。",
+        "ko": "아침에 일어났는데 몸이 안 좋거나, 주말 근무를 바꿔야 하거나, 눈치 보지 않고 휴가를 내고 싶을 때는 누구에게나 있어요. 간결한 연락에 업무 백업 계획까지 짧게 덧붙이면 매니저와 동료 모두에게 바로 신뢰를 얻을 수 있어요."
+      }
+    ],
+    "scene": "texting-email",
+    "sceneFraming": "spot",
+    "seed": 98
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Time Off, Shifts & Coverage Words",
+        "ja": "休暇の種類・シフト・引き継ぎワード",
+        "ne": "बिदा, सिफ्ट र कभरेज शब्दहरू",
+        "zh": "休假类型与替班交接词",
+        "ko": "휴가 종류 · 근무 교대 단어"
+      },
+      "shortTitle": {
+        "en": "Time Off & Coverage",
+        "ja": "休暇・シフト単語",
+        "ne": "बिदा र कभरेज",
+        "zh": "休假与替班词",
+        "ko": "휴가 · 교대 단어"
+      },
+      "lead": {
+        "en": "Review standard leave types and shift-coverage words right before messaging your manager or trading shifts.",
+        "ja": "病欠連絡やシフト交換、有給申請の前に、休暇の種類と引き継ぎ周りの単語をさっと整理しましょう。",
+        "ne": "बिरामी बिदा खबर गर्नु, सिफ्ट साट्नु वा PTO माग्नुअघि बिदा र कभरेजका शब्दहरू एकपटक हेर्नुहोस्।",
+        "zh": "请病假、换班或申请年假前，先快速过一遍常见假期类型与交接词汇。",
+        "ko": "병가 연락이나 근무 교대, 휴가 신청 전에 휴가 종류와 백업 관련 단어를 먼저 살펴보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "texting-email",
+      "phraseSceneCaption": {
+        "en": "Key time-off types, shift-trade phrases, and hand-off words you use before taking leave.",
+        "ja": "お休みの種類やシフト交換、休む前の引き継ぎでよく使う定番ワードをまとめました。",
+        "ne": "बिदाका प्रकार, सिफ्ट साटफेर र बिदा बस्नुअघि काम मिलाउँदा सधैं प्रयोग हुने मुख्य शब्दहरू।",
+        "zh": "请假类型、换班沟通与休假交接前最常听到的核心职场词汇。",
+        "ko": "휴가 종류, 근무 교대, 휴가 전 인수인계에서 자주 쓰이는 핵심 단어를 먼저 모아 봤어요."
+      },
+      "phraseSeed": 981,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l98-vocab-prep",
+          "title": {
+            "en": "Time Off, Shifts & Coverage Words",
+            "ja": "休暇の種類・シフト・引き継ぎワード",
+            "ne": "बिदा, सिफ्ट र कभरेज शब्दहरू",
+            "zh": "休假类型与替班交接词",
+            "ko": "휴가 종류 · 근무 교대 단어"
+          },
+          "topicSlug": "campus-work",
+          "groups": [
+            {
+              "id": "l98-vp-g1",
+              "title": {
+                "en": "Time Off Types",
+                "ja": "お休みの種類",
+                "ne": "बिदाका प्रकारहरू",
+                "zh": "常见假期类型",
+                "ko": "휴가 종류"
+              },
+              "items": [
+                {
+                  "id": "l98-vc-2",
+                  "en": "PTO",
+                  "spokenText": "P T O",
+                  "shortGloss": {
+                    "ja": "有給休暇",
+                    "ne": "सबेतानी बिदा",
+                    "zh": "带薪休假",
+                    "ko": "유급휴가"
+                  },
+                  "meaning": {
+                    "en": "paid vacation or personal days off earned from work",
+                    "ja": "休暇や私用のために使える有給の休み",
+                    "ne": "घुम्न वा व्यक्तिगत कामका लागि पाइने तलबसहितको बिदा",
+                    "zh": "可用于度假或处理私事的带薪休假",
+                    "ko": "휴가나 개인 용무로 사용할 수 있는 유급 휴무일"
+                  },
+                  "usageNote": {
+                    "en": "Short for \"paid time off\" (people always say the letters \"P-T-O\" aloud, and use it for vacation, errands, or rest days).",
+                    "ja": "\"paid time off\" の略で、話すときは必ずアルファベットを1文字ずつ \"P-T-O\" と読みます。旅行や私用・休養など幅広く使えます。",
+                    "ne": "\"paid time off\" को छोटो रूप हो - बोल्दा सधैं अक्षरैपिच्छे \"P-T-O\" भनिन्छ र घुमघाम, व्यक्तिगत काम वा आरामको बिदाका लागि प्रयोग हुन्छ।",
+                    "zh": "是 \"paid time off\" 的缩写，口语中总是逐字母读作 \"P-T-O\"，可用于度假、办私事或休息日。",
+                    "ko": "'paid time off'의 줄임말로, 말할 때는 항상 철자 그대로 'P-T-O'라고 읽으며 휴가·개인 볼일·휴식에 두루 써요."
+                  },
+                  "example": "I'm putting in PTO for the first week of August.",
+                  "exampleSpokenText": "I'm putting in P T O for the first week of August.",
+                  "exampleUnderline": "PTO"
+                },
+                {
+                  "id": "l98-vp-2",
+                  "en": "sick day",
+                  "spokenText": "sick day",
+                  "shortGloss": {
+                    "ja": "病欠日",
+                    "ne": "बिरामी बिदा",
+                    "zh": "病假",
+                    "ko": "병가"
+                  },
+                  "meaning": {
+                    "en": "a day off taken to rest when you wake up feeling ill",
+                    "ja": "体調が悪いときに休養するために取る病欠",
+                    "ne": "सन्चो नहुँदा आराम गर्न लिइने एक दिनको बिदा",
+                    "zh": "身体不适时请假休息的病假",
+                    "ko": "몸이 아파서 쉬기 위해 쓰는 병가 휴무"
+                  },
+                  "example": "I woke up sick and need to take a sick day.",
+                  "exampleSpokenText": "I woke up sick and need to take a sick day.",
+                  "exampleUnderline": "sick day"
+                },
+                {
+                  "id": "l98-vc-4",
+                  "en": "personal day",
+                  "spokenText": "personal day",
+                  "shortGloss": {
+                    "ja": "私用休",
+                    "ne": "व्यक्तिगत बिदा",
+                    "zh": "个人事假",
+                    "ko": "개인 휴무"
+                  },
+                  "meaning": {
+                    "en": "a day off for rest, family needs, or life errands without sharing details",
+                    "ja": "理由の詳細を言わずに休養や家の用事で取る私用休暇",
+                    "ne": "विवरण नखुलाई आराम, घरायसी काम वा जरुरी कामका लागि लिइने बिदा",
+                    "zh": "无需说明具体细节、用于休息或处理私事的个人假期",
+                    "ko": "구체적인 사유를 밝히지 않고 휴식이나 개인 용무로 내는 휴가"
+                  },
+                  "example": "I'm taking a personal day next Monday.",
+                  "exampleSpokenText": "I'm taking a personal day next Monday.",
+                  "exampleUnderline": "personal day"
+                },
+                {
+                  "id": "l98-vp-4",
+                  "en": "floating holiday",
+                  "spokenText": "floating holiday",
+                  "shortGloss": {
+                    "ja": "自由指定休日",
+                    "ne": "ऐच्छिक बिदा",
+                    "zh": "弹性假日",
+                    "ko": "선택 공휴일"
+                  },
+                  "meaning": {
+                    "en": "an extra paid holiday you can schedule on any date you choose, like a cultural day or birthday",
+                    "ja": "記念日や誕生日など自分の好きな日に使える追加の有給休日",
+                    "ne": "आफूले चाहेको विशेष दिन वा चाडपर्वमा लिन पाइने अतिरिक्त सबेतानी बिदा",
+                    "zh": "可自由选在生日、节日或个人纪念日使用的额外带薪假日",
+                    "ko": "기념일이나 명절 등 원하는 날짜를 골라 쓸 수 있는 추가 유급 휴일"
+                  },
+                  "example": "I'm saving my floating holiday for next month.",
+                  "exampleSpokenText": "I'm saving my floating holiday for next month.",
+                  "exampleUnderline": "floating holiday"
+                },
+                {
+                  "id": "l98-vp-5",
+                  "en": "bereavement",
+                  "spokenText": "bereavement",
+                  "shortGloss": {
+                    "ja": "忌引き休暇",
+                    "ne": "शोक बिदा",
+                    "zh": "丧假",
+                    "ko": "조의 휴가"
+                  },
+                  "meaning": {
+                    "en": "paid leave offered when a close family member or loved one passes away",
+                    "ja": "身近な家族や大切な人が亡くなった際に取れる忌引き休暇",
+                    "ne": "परिवारको सदस्य वा प्रियजनको निधन हुँदा दिइने शोक बिदा",
+                    "zh": "亲属或挚爱去世时公司提供的带薪丧假",
+                    "ko": "가까운 가족이나 소중한 분이 돌아가셨을 때 받는 경조사·조의 휴가"
+                  },
+                  "example": "The company offers five days of bereavement leave.",
+                  "exampleSpokenText": "The company offers five days of bereavement leave.",
+                  "exampleUnderline": "bereavement"
+                }
+              ]
+            },
+            {
+              "id": "l98-vp-g2",
+              "title": {
+                "en": "Shift & Coverage",
+                "ja": "シフトと引き継ぎ",
+                "ne": "सिफ्ट र कभरेज",
+                "zh": "换班与交接安排",
+                "ko": "근무 교대 · 백업"
+              },
+              "items": [
+                {
+                  "id": "l98-vc-3",
+                  "en": "cover a shift",
+                  "spokenText": "cover a shift",
+                  "shortGloss": {
+                    "ja": "シフト代行",
+                    "ne": "सिफ्ट सम्हाल्ने",
+                    "zh": "帮忙替班",
+                    "ko": "대타 근무"
+                  },
+                  "meaning": {
+                    "en": "work a scheduled shift in place of a teammate",
+                    "ja": "同僚の代わりに予定されているシフトに入ること",
+                    "ne": "सहकर्मीको सट्टामा तोकिएको सिफ्टमा काम गरिदिनु",
+                    "zh": "代替同事上已排好的班次",
+                    "ko": "동료의 정해진 근무 시간에 대신 들어가 일해 주는 것"
+                  },
+                  "example": "Thanks again for covering my shift last night!",
+                  "exampleSpokenText": "Thanks again for covering my shift last night!",
+                  "exampleUnderline": "covering my shift"
+                },
+                {
+                  "id": "l98-vp-7",
+                  "en": "swap shifts",
+                  "spokenText": "swap shifts",
+                  "shortGloss": {
+                    "ja": "シフト交換",
+                    "ne": "सिफ्ट साट्ने",
+                    "zh": "互相换班",
+                    "ko": "근무 맞교대"
+                  },
+                  "meaning": {
+                    "en": "trading two scheduled workdays evenly with a coworker",
+                    "ja": "同僚と互いの勤務日を公平に入れ替えること",
+                    "ne": "सहकर्मीसँग दुई दिनको काम बराबर साटफेर गर्नु",
+                    "zh": "与同事对等互换各自排好的班次",
+                    "ko": "동료와 서로의 근무 일정을 공평하게 맞바꾸는 것"
+                  },
+                  "example": "Any chance we could swap shifts this week?",
+                  "exampleSpokenText": "Any chance we could swap shifts this week?",
+                  "exampleUnderline": "swap shifts"
+                },
+                {
+                  "id": "l98-vp-8",
+                  "en": "point person",
+                  "spokenText": "point person",
+                  "shortGloss": {
+                    "ja": "代理の窓口役",
+                    "ne": "मुख्य सम्पर्क व्यक्ति",
+                    "zh": "主要对接人",
+                    "ko": "백업 담당자"
+                  },
+                  "meaning": {
+                    "en": "the teammate your team should message first while you are away",
+                    "ja": "自分が休んでいる間に質問や急ぎの連絡を引き受けてくれる窓口担当者",
+                    "ne": "तपाईं बिदामा हुँदा काम वा प्रश्नको मुख्य जिम्मेवारी सम्हाल्ने सहकर्मी",
+                    "zh": "你休假期间代为接手紧急事务与对接沟通的同事",
+                    "ko": "내가 자리를 비운 동안 급한 문의나 업무를 대신 맡아 주는 담당 동료"
+                  },
+                  "example": "Maya is my point person while I'm out.",
+                  "exampleSpokenText": "Maya is my point person while I'm out.",
+                  "exampleUnderline": "point person"
+                },
+                {
+                  "id": "l98-vp-9",
+                  "en": "coverage plan",
+                  "spokenText": "coverage plan",
+                  "shortGloss": {
+                    "ja": "不在時の対応計画",
+                    "ne": "कभरेज योजना",
+                    "zh": "交接替补方案",
+                    "ko": "부재중 백업 계획"
+                  },
+                  "meaning": {
+                    "en": "a short note showing who is handling your meetings and urgent tasks while you're out",
+                    "ja": "不在中の会議や急ぎの業務を誰が対応するかをまとめた簡単な計画",
+                    "ne": "बिदामा बस्दा कसले कुन काम हेर्ने भन्ने छोटो व्यवस्थापन योजना",
+                    "zh": "写明自己休假期间会议与急事由谁跟进的简短安排",
+                    "ko": "휴가 기간 동안 내 미팅과 급한 업무를 누가 챙기는지 정리한 간단한 계획"
+                  },
+                  "example": "Here's my coverage plan before Friday's trip.",
+                  "exampleSpokenText": "Here's my coverage plan before Friday's trip.",
+                  "exampleUnderline": "coverage plan"
+                },
+                {
+                  "id": "l98-vp-10",
+                  "en": "auto-responder",
+                  "spokenText": "auto responder",
+                  "shortGloss": {
+                    "ja": "不在自動返信",
+                    "ne": "स्वचालित उत्तर",
+                    "zh": "自动回复",
+                    "ko": "부재중 자동응답"
+                  },
+                  "meaning": {
+                    "en": "the out-of-office email message that automatically tells people when you'll be back",
+                    "ja": "休みの間にメールを送ってきた相手へ復帰日と連絡先を自動で返す設定",
+                    "ne": "तपाईं बिदामा हुँदा इमेल पठाउनेलाई कहिले फर्कने भनी स्वतः जाने सन्देश",
+                    "zh": "休假期间自动回复来信人你何时返岗及联系谁的邮件设置",
+                    "ko": "휴가 중 메일을 보낸 사람에게 복귀일과 대리 담당자를 자동으로 알리는 설정"
+                  },
+                  "example": "I'll set my email auto-responder before I log off.",
+                  "exampleSpokenText": "I'll set my email auto-responder before I log off.",
+                  "exampleUnderline": "auto-responder"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Calling Out Sick & Stepping Out for Appointments",
+        "ja": "朝の病欠連絡・私用休・日中の通院の伝え方",
+        "ne": "बिरामी बिदाको खबर, व्यक्तिगत बिदा र दिउँसो कामबाट निस्किने जानकारी",
+        "zh": "早上请病假、事假与中途外出看诊",
+        "ko": "아침 병가 연락, 개인 휴무와 근무 중 병원 외출 알리기"
+      },
+      "shortTitle": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "lead": {
+        "en": "Call out sick clearly without oversharing symptoms, share a quick coverage plan, or flag a mid-day appointment.",
+        "ja": "症状を細かく語りすぎずに朝の病欠を伝え、急ぎの業務カバーで上司を安心させたり、日中の通院予定を簡潔に共有したりしましょう。",
+        "ne": "लक्षणको लामो बेलिबिस्तार नलगाई बिरामी बिदा माग्न, कामको कभरेज योजना बताउन र दिउँसो डाक्टरकहाँ जाने जानकारी गराउन सिक्नुहोस्।",
+        "zh": "学会简洁得体地请病假而不必细说症状，附上简单的交接安排让主管放心，或提前打招呼中途外出看诊。",
+        "ko": "구체적인 증상을 구구절절 설명하지 않고 깔끔하게 병가를 알리고, 간단한 백업 계획이나 근무 중 병원 예약을 공유해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "texting-email",
+      "phraseSceneCaption": {
+        "en": "Sending a short morning message to call out sick and letting your manager know urgent tickets are covered.",
+        "ja": "始業前に短いメッセージで病欠を伝え、急ぎの対応も同僚に頼んであると報告する場面です。",
+        "ne": "बिहान छोटो म्यासेज पठाएर बिरामी बिदा लिँदै जरुरी काम सहकर्मीले हेर्ने जानकारी दिँदै।",
+        "zh": "早上发简短消息请病假，同时告知主管紧急工单已有同事帮忙盯着。",
+        "ko": "출근 전 짧은 메시지로 병가를 알리고 급한 티켓은 동료가 봐주기로 했다고 전하는 장면이에요."
+      },
+      "phraseSeed": 982,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l98-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l98-cl-1",
+              "situation": {
+                "en": "Calling out sick or taking a personal day",
+                "ja": "朝、病欠や私用休の連絡を簡潔に入れる",
+                "ne": "बिहान बिरामी बिदा वा व्यक्तिगत बिदाको जानकारी गराउँदा",
+                "zh": "早上简洁发消息请病假或个人事假",
+                "ko": "아침에 병가나 개인 휴무를 간결하게 알리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Your message",
+                "ja": "あなたの連絡",
+                "ne": "तपाईंको सन्देश",
+                "zh": "你的消息",
+                "ko": "내 메시지"
+              },
+              "replyRole": {
+                "en": "Manager replies",
+                "ja": "上司の返し",
+                "ne": "म्यानेजरको जवाफ",
+                "zh": "主管回应",
+                "ko": "매니저 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l98-p-1",
+                  "en": "I'm feeling under the weather today and need to take a sick day.",
+                  "spokenText": "I'm feeling under the weather today and need to take a sick day.",
+                  "tag": {
+                    "en": "Sick day",
+                    "ja": "病欠",
+                    "ne": "बिरामी बिदा",
+                    "zh": "请病假",
+                    "ko": "병가"
+                  },
+                  "meaning": {
+                    "en": "Calling out sick or taking a personal day",
+                    "ja": "今日は体調がすぐれないため、病欠をいただきたいです。",
+                    "ne": "आज अलि सन्चो नभएकोले एक दिन बिरामी बिदा लिनुपर्ने भयो।",
+                    "zh": "我今天身体不太舒服，需要请一天病假。",
+                    "ko": "오늘 컨디션이 좋지 않아서 병가를 내야 할 것 같아요."
+                  }
+                },
+                {
+                  "id": "l98-p-2",
+                  "en": "I need to take a personal day tomorrow - Maya's covering my calls.",
+                  "spokenText": "I need to take a personal day tomorrow, Maya's covering my calls.",
+                  "tag": {
+                    "en": "Personal day",
+                    "ja": "私用休",
+                    "ne": "व्यक्तिगत बिदा",
+                    "zh": "个人事假",
+                    "ko": "개인 휴무"
+                  },
+                  "meaning": {
+                    "en": "Calling out sick or taking a personal day",
+                    "ja": "明日は私用休をいただきます。通話対応はマヤが引き継いでくれます。",
+                    "ne": "भोलि मलाई व्यक्तिगत बिदा चाहिने भयो - मेरो कलहरू मायाले हेर्नुहुनेछ।",
+                    "zh": "我明天需要请一天个人事假 - 电话会议由 Maya 代我参加。",
+                    "ko": "내일 개인 휴무를 써야 할 것 같아요. 미팅은 마야 님이 대신 들어가기로 했습니다."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l98-r-1",
+                  "en": "Sorry you're not feeling well! Take the day to rest up.",
+                  "spokenText": "Sorry you're not feeling well! Take the day to rest up.",
+                  "tag": {
+                    "en": "Warm reply",
+                    "ja": "温かい承認",
+                    "ne": "न्यानो जवाफ",
+                    "zh": "贴心批假",
+                    "ko": "따뜻한 승인"
+                  },
+                  "meaning": {
+                    "en": "Calling out sick or taking a personal day",
+                    "ja": "体調が悪いなんて大変だね。今日は1日ゆっくり休んでね。",
+                    "ne": "सन्चो नभएको सुन्दा दुःख लाग्यो! आज दिनभरि मजाले आराम गर्नुस् है।",
+                    "zh": "身体不舒服太难受了！今天好好休息一天养足精神。",
+                    "ko": "몸이 안 좋다니 어쩌죠! 오늘은 푹 쉬면서 컨디션 회복하세요."
+                  }
+                },
+                {
+                  "id": "l98-r-2",
+                  "en": "Don't worry about Slack today - feel better soon!",
+                  "spokenText": "Don't worry about Slack today, feel better soon!",
+                  "tag": {
+                    "en": "Stay offline",
+                    "ja": "連絡オフOK",
+                    "ne": "अफलाइन आराम",
+                    "zh": "放心离线",
+                    "ko": "슬랙 끄고 휴식"
+                  },
+                  "meaning": {
+                    "en": "Calling out sick or taking a personal day",
+                    "ja": "今日はSlackのことは気にしないでね。お大事に！",
+                    "ne": "आज Slack को चिन्ता नगर्नुस् - छिट्टै निको हुनुस् है!",
+                    "zh": "今天完全不用管 Slack - 祝早点好起来！",
+                    "ko": "오늘은 슬랙 신경 쓰지 말고 얼른 나으세요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Stick to \"feeling under the weather\" or \"not feeling well\" - describing stomach or fever symptoms is TMI at work and never needed.",
+                "ja": "病欠の連絡は \"feeling under the weather\" や \"not feeling well\" にとどめましょう。具体的な症状を詳しく書く必要はありません。",
+                "ne": "बिरामी बिदा माग्दा \"feeling under the weather\" वा \"not feeling well\" मात्र भन्नुहोस् - शारीरिक लक्षणको विस्तृत विवरण सुनाउनुपर्दैन।",
+                "zh": "请病假时只说 \"feeling under the weather\" 或 \"not feeling well\" 就够了，完全不必细说肠胃或发烧等具体症状。",
+                "ko": "병가 연락을 할 때는 \"feeling under the weather\"나 \"not feeling well\" 정도로만 말하세요. 구체적인 증상을 설명할 필요는 전혀 없어요."
+              }
+            },
+            {
+              "id": "l98-cl-2",
+              "situation": {
+                "en": "Reassuring your manager on coverage",
+                "ja": "急ぎの業務が止まらないよう手配済みだと伝える",
+                "ne": "जरुरी कामको कभरेज योजना मिलाइसकेको बताउँदा",
+                "zh": "交代好紧急工作的替补安排，让主管放心",
+                "ko": "급한 업무 백업 계획을 알려 매니저 안심시키기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You follow up",
+                "ja": "あなたの共有",
+                "ne": "तपाईंको जानकारी",
+                "zh": "你交代安排",
+                "ko": "백업 공유"
+              },
+              "replyRole": {
+                "en": "Manager replies",
+                "ja": "上司の返し",
+                "ne": "म्यानेजरको जवाफ",
+                "zh": "主管回应",
+                "ko": "매니저 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l98-p-3",
+                  "en": "I moved my 10 AM call, and Maya's watching urgent tickets.",
+                  "spokenText": "I moved my 10 AM call, and Maya's watching urgent tickets.",
+                  "tag": {
+                    "en": "Coverage plan",
+                    "ja": "カバー体制",
+                    "ne": "कभरेज योजना",
+                    "zh": "替补方案",
+                    "ko": "백업 완료"
+                  },
+                  "meaning": {
+                    "en": "Reassuring your manager on coverage",
+                    "ja": "10時の通話はリスケ済みで、急ぎのチケットはマヤが見てくれています。",
+                    "ne": "मैले १० बजेको कल सारिसकेँ, र जरुरी टिकटहरू मायाले हेर्दै हुनुहुन्छ।",
+                    "zh": "我把十点的会改期了，紧急工单也有 Maya 帮忙盯着。",
+                    "ko": "10시 미팅은 옮겨 두었고, 급한 티켓은 마야가 봐주고 있어요."
+                  }
+                },
+                {
+                  "id": "l98-p-4",
+                  "en": "Thanks so much - I'll keep you posted on tomorrow.",
+                  "spokenText": "Thanks so much, I'll keep you posted on tomorrow.",
+                  "tag": {
+                    "en": "Next-day update",
+                    "ja": "翌日の連絡",
+                    "ne": "भोलिको खबर",
+                    "zh": "同步明天情况",
+                    "ko": "내일 상황 공유"
+                  },
+                  "meaning": {
+                    "en": "Reassuring your manager on coverage",
+                    "ja": "ありがとうございます。明日の体調についてはまたご連絡します。",
+                    "ne": "धेरै धन्यवाद - भोलिको अवस्थाबारे म फेरि खबर गर्नेछु।",
+                    "zh": "非常感谢 - 明天情况怎么样我再跟您同步。",
+                    "ko": "정말 감사합니다. 내일 컨디션은 다시 말씀드릴게요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l98-r-3",
+                  "en": "Appreciate the coverage plan - stay off Slack and rest!",
+                  "spokenText": "Appreciate the coverage plan, stay off Slack and rest!",
+                  "meaning": {
+                    "en": "Reassuring your manager on coverage",
+                    "ja": "引き継ぎの手配ありがとう。今日はSlackを見ずにゆっくり休んでね！",
+                    "ne": "कभरेज योजनाको लागि धन्यवाद - आज Slack नहेरी आराम गर्नुस् है!",
+                    "zh": "多亏你留好了替补方案 - 今天别看 Slack 啦，好好休息！",
+                    "ko": "백업 정리해 줘서 고마워요. 오늘은 슬랙 보지 말고 푹 쉬세요!"
+                  }
+                },
+                {
+                  "id": "l98-r-4",
+                  "en": "Awesome, Maya's a great point person. Feel better!",
+                  "spokenText": "Awesome, Maya's a great point person. Feel better!",
+                  "meaning": {
+                    "en": "Reassuring your manager on coverage",
+                    "ja": "助かるよ、マヤが窓口なら安心だね。お大事に！",
+                    "ne": "बढिया, माया मुख्य सम्पर्क व्यक्ति भएपछि ढुक्क भयो। छिट्टै निको हुनुस्!",
+                    "zh": "太好了，有 Maya 当对接人我就放心了。早点好起来！",
+                    "ko": "좋아요, 마야가 담당 창구면 든든하죠. 얼른 나으세요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Naming a point person for urgent tasks lets you fully unplug without worrying about Slack.",
+                "ja": "誰が見てくれるか一言添えておけば、連絡を気にせず安心して休養できます。",
+                "ne": "जरुरी कामको जिम्मा कसले लिन्छ भनी खुलाउँदा ढुक्कसँग आराम गर्न पाइन्छ।",
+                "zh": "顺带说明谁作为对接人帮忙盯着，自己就能彻底安心离线休息。",
+                "ko": "누가 대신 챙겨 주는지 한마디 덧붙이면 마음 편히 쉬실 수 있어요."
+              }
+            },
+            {
+              "id": "l98-cl-3",
+              "situation": {
+                "en": "Supporting a teammate taking sick or bereavement leave",
+                "ja": "病欠や忌引きの連絡をくれた同僚に温かく応じる",
+                "ne": "बिरामी वा शोक बिदा लिने सहकर्मीलाई सद्भाव देखाउँदा",
+                "zh": "暖心回应请病假或丧假的同事",
+                "ko": "병가나 조의 휴가를 알린 동료에게 따뜻하게 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Teammate writes",
+                "ja": "同僚の連絡",
+                "ne": "सहकर्मीको सन्देश",
+                "zh": "同事告知",
+                "ko": "동료 메시지"
+              },
+              "replyRole": {
+                "en": "Warm reply",
+                "ja": "あなたの声かけ",
+                "ne": "तपाईंको न्यानो जवाफ",
+                "zh": "你的暖心回复",
+                "ko": "따뜻한 답장"
+              },
+              "prompts": [
+                {
+                  "id": "l98-p-5",
+                  "en": "I had to call out sick today - really sorry for the short notice.",
+                  "spokenText": "I had to call out sick today, really sorry for the short notice.",
+                  "tag": {
+                    "en": "Sick call-out",
+                    "ja": "急な病欠",
+                    "ne": "आकस्मिक बिदा",
+                    "zh": "临时病假",
+                    "ko": "당일 병가"
+                  },
+                  "meaning": {
+                    "en": "Supporting a teammate taking sick or bereavement leave",
+                    "ja": "今日急きょ病欠することになってしまって。直前の連絡でごめんね。",
+                    "ne": "आज मैले बिरामी बिदा लिनुपर्यो - यति छिटो खबर गर्नुपरेकोमा माफ गर्नुस् है।",
+                    "zh": "我今天得临时请一天病假 - 实在抱歉通知得这么急。",
+                    "ko": "오늘 갑자기 병가를 내게 됐어요. 급하게 연락드려서 죄송해요."
+                  }
+                },
+                {
+                  "id": "l98-p-6",
+                  "en": "I had a family loss and need to take bereavement leave this week.",
+                  "spokenText": "I had a family loss and need to take bereavement leave this week.",
+                  "tag": {
+                    "en": "Bereavement",
+                    "ja": "忌引き",
+                    "ne": "शोक बिदा",
+                    "zh": "丧假",
+                    "ko": "조의 휴가"
+                  },
+                  "meaning": {
+                    "en": "Supporting a teammate taking sick or bereavement leave",
+                    "ja": "身内に不幸があり、今週は忌引き休暇を取らせていただきます。",
+                    "ne": "परिवारमा दुःखद घटना परेकोले यो हप्ता शोक बिदा लिनुपर्ने भयो।",
+                    "zh": "家里出了变故，这周我需要请几天丧假。",
+                    "ko": "가족상을 당해서 이번 주에 조의 휴가를 써야 할 것 같아요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l98-r-5",
+                  "en": "No apology needed at all - we've got your shift covered.",
+                  "spokenText": "No apology needed at all, we've got your shift covered.",
+                  "meaning": {
+                    "en": "Supporting a teammate taking sick or bereavement leave",
+                    "ja": "全然謝らなくていいよ！こっちでカバーするから安心して休んで。",
+                    "ne": "माफी माग्नुपर्दैन - हामी तपाईंको काम सम्हालिहाल्छौँ।",
+                    "zh": "完全不用道歉 - 你的班我们都顶上了，安心休息。",
+                    "ko": "전혀 미안해하지 마세요. 저희가 근무 챙겨 둘게요."
+                  }
+                },
+                {
+                  "id": "l98-r-6",
+                  "en": "I'm so sorry for your loss. Take all the time you need - stay offline.",
+                  "spokenText": "I'm so sorry for your loss. Take all the time you need, stay offline.",
+                  "meaning": {
+                    "en": "Supporting a teammate taking sick or bereavement leave",
+                    "ja": "心よりお悔やみ申し上げます。仕事のことは気にせず、必要なだけゆっくり休んでね。",
+                    "ne": "तपाईंको क्षतिप्रति गहिरो दुःख लागेको छ। जति समय चाहिन्छ आरामले लिनुस् - कामको चिन्ता नलिनुस्।",
+                    "zh": "听到这个消息很难过，请节哀。你需要休多久就休多久，完全别看工作消息。",
+                    "ko": "정말 안타깝네요, 삼가 조의를 표합니다. 필요한 만큼 충분히 쉬시고 업무 연락은 신경 쓰지 마세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Explicitly telling teammates to stay off Slack helps them rest without guilt.",
+                "ja": "「Slackは気にせず休んでね」と添えるだけで、相手も罪悪感なく休養や家族との時間に専念できます。",
+                "ne": "'अफलाइन बस्नुस्' भनी स्पष्ट भन्दा सहकर्मीले निश्चिन्त भएर आराम गर्न पाउँछन्।",
+                "zh": "明确告诉同事别看工作消息，能让他们毫无内疚感地安心休息或陪伴家人。",
+                "ko": "'연락 신경 쓰지 말고 쉬세요'라고 분명히 말해 주면 동료가 미안함 없이 쉴 수 있어요."
+              }
+            },
+            {
+              "id": "l98-cl-4",
+              "situation": {
+                "en": "Stepping out mid-day for an appointment",
+                "ja": "日中の通院などで一時的に抜ける時間を共有する",
+                "ne": "दिउँसो डाक्टरकहाँ जान एकछिन कामबाट निस्किँदा",
+                "zh": "工作日中途外出看诊时提前打招呼",
+                "ko": "근무 중 병원 예약으로 잠시 자리 비운다고 알리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Quick heads-up",
+                "ja": "事前共有",
+                "ne": "छोटो सूचना",
+                "zh": "提前打招呼",
+                "ko": "사전 공유"
+              },
+              "replyRole": {
+                "en": "Team reply",
+                "ja": "返答",
+                "ne": "जवाफ",
+                "zh": "回应",
+                "ko": "대답"
+              },
+              "prompts": [
+                {
+                  "id": "l98-p-7",
+                  "en": "Quick heads-up: I have a 2 PM dentist appointment, back right after.",
+                  "spokenText": "Quick heads-up: I have a 2 PM dentist appointment, back right after.",
+                  "meaning": {
+                    "en": "Stepping out mid-day for an appointment",
+                    "ja": "共有です。今日2時から歯医者の予約で少し抜けますが、終わり次第すぐ戻ります。",
+                    "ne": "छोटो जानकारी: दिउँसो २ बजे मेरो दाँतको डाक्टरकहाँ समय छ, सकिनेबित्तिकै फर्कन्छु।",
+                    "zh": "提前说一声：我下午两点去看个牙医，结束后马上回来上线。",
+                    "ko": "짧게 공유드려요. 오늘 2시에 치과 예약이 있어서 다녀온 뒤 바로 복귀할게요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l98-r-7",
+                  "en": "Thanks for the heads-up! See you when you're back.",
+                  "spokenText": "Thanks for the heads-up! See you when you're back.",
+                  "meaning": {
+                    "en": "Stepping out mid-day for an appointment",
+                    "ja": "連絡ありがとう！戻ったらまたよろしくね。",
+                    "ne": "जानकारीको लागि धन्यवाद! फर्किएपछि भेटौँला।",
+                    "zh": "谢谢提前打招呼！回来见。",
+                    "ko": "공유 고마워요! 다녀와서 봬요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Give your exact away window and when you'll be back online.",
+                "ja": "抜ける時刻と戻る目安をセットで伝えると周囲が動きやすくなります。",
+                "ne": "बाहिर रहने समय र फर्कने बेला स्पष्ट तोक्दा टिमलाई सजिलो हुन्छ।",
+                "zh": "说清离开的时间点和何时恢复在线，团队配合最顺畅。",
+                "ko": "자리를 비우는 시각과 복귀 예정만 짧게 적어 주면 팀원들이 일정을 맞추기 편해요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l98-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Tuesday Morning: Mei Calls Out Sick",
+            "ja": "火曜の朝：メイが上司に病欠を連絡する",
+            "ne": "मंगलबार बिहान: मेइले बिरामी बिदा लिँदा",
+            "zh": "周二早晨：梅向主管发消息请病假",
+            "ko": "화요일 아침: 메이가 매니저에게 병가 알리기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Tuesday morning before 9 AM. Mei wakes up with a bad cold and messages her manager before her shift to call out sick and confirm her coworker Sam is covering urgent tasks.",
+            "ja": "火曜の朝9時前。ひどい風邪で目を覚ましたメイは、始業前にマネージャーへ病欠を伝え、急ぎの対応は同僚のサムが引き継いでくれると連絡します。",
+            "ne": "मंगलबार बिहान ९ बजेअघि। मेइ रुघाखोकीले बिरामी परेर उठ्छिन् र काम सुरु हुनुअघि म्यानेजरलाई बिदाको खबर गर्दै जरुरी काम सहकर्मी सामले सम्हाल्ने जानकारी दिन्छिन्।",
+            "zh": "周二上午九点前。梅一觉醒来重感冒，赶在上班前给主管发消息请病假，并说明同事山姆会帮忙盯紧紧急事务。",
+            "ko": "화요일 오전 9시 전. 심한 감기 기운으로 잠에서 깬 메이가 출근 전 매니저에게 병가를 알리고, 급한 업무는 동료 샘이 맡아 주기로 했다고 전합니다."
+          },
+          "turns": [
+            {
+              "id": "l98-c1-t1",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Morning! I'm feeling under the weather today and need to take a sick day.",
+              "spokenText": "Morning! I'm feeling under the weather today and need to take a sick day.",
+              "highlights": [
+                "I'm feeling under the weather today and need to take a sick day."
+              ],
+              "meaning": {
+                "en": "Morning! I'm feeling under the weather today and need to take a sick day.",
+                "ja": "おはようございます！今日は体調がすぐれず、病欠をいただきたいです。",
+                "ne": "शुभ प्रभात! आज अलि सन्चो नभएकोले एक दिन बिरामी बिदा लिनुपर्ने भयो।",
+                "zh": "早安！我今天身体不太舒服，需要请一天病假。",
+                "ko": "좋은 아침이에요! 오늘 컨디션이 안 좋아서 병가를 내야 할 것 같아요."
+              }
+            },
+            {
+              "id": "l98-c1-t2",
+              "who": "Manager",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Oh no, sorry to hear that! Take the day to rest up.",
+              "spokenText": "Oh no, sorry to hear that! Take the day to rest up.",
+              "highlights": [
+                "Take the day to rest up."
+              ],
+              "meaning": {
+                "en": "Oh no, sorry to hear that! Take the day to rest up.",
+                "ja": "あらら、お大事にね！今日は1日ゆっくり休んでください。",
+                "ne": "ओहो, सुनेर दुःख लाग्यो! आज दिनभरि मजाले आराम गर्नुस् है।",
+                "zh": "哎呀，抱抱！今天好好休息养足精神。",
+                "ko": "어쩌나요, 몸 잘 챙기세요! 오늘은 푹 쉬시길 바라요."
+              }
+            },
+            {
+              "id": "l98-c1-t3",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "I moved my 10 AM call, and Sam's watching urgent tickets.",
+              "spokenText": "I moved my 10 AM call, and Sam's watching urgent tickets.",
+              "highlights": [
+                "I moved my 10 AM call",
+                "urgent tickets"
+              ],
+              "meaning": {
+                "en": "I moved my 10 AM call, and Sam's watching urgent tickets.",
+                "ja": "10時の通話はリスケ済みで、急ぎのチケットもサムが見てくれています。",
+                "ne": "मैले १० बजेको कल सारिसकेँ, अनि जरुरी टिकटहरू सामले हेर्दै हुनुहुन्छ।",
+                "zh": "我把十点的电话改期了，紧急工单也有山姆帮忙盯着。",
+                "ko": "10시 미팅은 옮겼고, 급한 티켓은 샘이 봐주고 있어요."
+              }
+            },
+            {
+              "id": "l98-c1-t4",
+              "who": "Manager",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Appreciate that - stay off Slack today and feel better!",
+              "spokenText": "Appreciate that, stay off Slack today and feel better!",
+              "highlights": [],
+              "meaning": {
+                "en": "Appreciate that - stay off Slack today and feel better!",
+                "ja": "手配ありがとう！今日はSlackを見ずにゆっくり休んでね、お大事に！",
+                "ne": "धन्यवाद - आज Slack नहेरी आराम गर्नुस् र छिट्टै निको हुनुस् है!",
+                "zh": "太省心了 - 今天别看 Slack 啦，好好养病早点好起来！",
+                "ko": "고마워요. 오늘은 슬랙 끄고 푹 쉬면서 얼른 쾌차하세요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Swapping Shifts & Requesting PTO in Advance",
+        "ja": "シフト交換のお願いと事前の有給（PTO）申請",
+        "ne": "सिफ्ट साटफेर र अग्रिम बिदा (PTO) अनुरोध",
+        "zh": "与同事换班及提前申请带薪休假",
+        "ko": "동료와 근무 교대하기 및 사전 유급휴가(PTO) 신청"
+      },
+      "shortTitle": {
+        "en": "Shift Swaps & PTO",
+        "ja": "シフト交換と有給申請",
+        "ne": "सिफ्ट साटफेर र PTO",
+        "zh": "换班与带薪假",
+        "ko": "근무 교대와 유급휴가"
+      },
+      "lead": {
+        "en": "Offer fair two-way shift trades with teammates, decline covers warmly when away, and request PTO dates cleanly ahead of time.",
+        "ja": "同僚と対等にシフト交換を持ちかけたり、都合がつかない日に温かく断ったり、余裕をもって有給（PTO）を申請したりする表現を身につけましょう。",
+        "ne": "सहकर्मीसँग दुवैलाई मिल्ने गरी सिफ्ट साट्न, नमिल्दा न्यानो शैलीमा नाइँ भन्न र समयमै PTO माग्न सिक्नुहोस्।",
+        "zh": "学会向同事提出公平的双向换班、不在城里时温和婉拒顶班，以及提前确认带薪休假日期。",
+        "ko": "동료에게 공평한 근무 맞교대를 제안하거나 부드럽게 거절하고, 미리 유급휴가(PTO) 일정을 조율하는 표현을 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Checking May PTO dates with your manager after lining up a teammate to cover your shift.",
+        "ja": "同僚にシフト代行を頼んでおいたうえで、5月の有給（PTO）日程を上司に相談する場面です。",
+        "ne": "सहकर्मीलाई सिफ्ट जिम्मा लगाएपछि म्यानेजरसँग मे महिनाको PTO मिति पक्का गर्दै।",
+        "zh": "提前找好同事替班后，跟主管确认五月份的带薪休假日期。",
+        "ko": "동료에게 대타 근무를 미리 구해 둔 뒤 매니저와 5월 유급휴가 일정을 맞추는 장면이에요."
+      },
+      "phraseSeed": 983,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l98-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l98-cl-5",
+              "situation": {
+                "en": "Asking to cover or swap shifts fairly",
+                "ja": "シフト代行を頼む・対等なシフト交換を提案する・温かく断る",
+                "ne": "सिफ्ट कभर माग्दा, साट्न प्रस्ताव गर्दा वा विनम्रतापूर्वक अस्वीकार गर्दा",
+                "zh": "请求替班、提出双向换班或温和婉拒",
+                "ko": "대타 부탁하기, 공평한 맞교대 제안 및 따뜻한 거절"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたのお願い",
+                "ne": "तपाईंको आग्रह",
+                "zh": "你提出换班",
+                "ko": "부탁하는 말"
+              },
+              "replyRole": {
+                "en": "Coworker replies",
+                "ja": "同僚の返し",
+                "ne": "सहकर्मीको जवाफ",
+                "zh": "同事回应",
+                "ko": "동료 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l98-p-8",
+                  "en": "Any chance you could cover my Saturday shift?",
+                  "spokenText": "Any chance you could cover my Saturday shift?",
+                  "tag": {
+                    "en": "Simple ask",
+                    "ja": "代行依頼",
+                    "ne": "सिफ्ट कभर",
+                    "zh": "请求替班",
+                    "ko": "대타 부탁"
+                  },
+                  "meaning": {
+                    "en": "Asking to cover or swap shifts fairly",
+                    "ja": "もしかして土曜の私のシフト、代わってもらえたりする？",
+                    "ne": "मेरो शनिबारको सिफ्ट तिमीले सम्हालिदिन मिल्ने सम्भावना छ?",
+                    "zh": "你周六有可能帮我顶一下班吗？",
+                    "ko": "혹시 내 토요일 근무 대신 들어가 줄 수 있어?"
+                  }
+                },
+                {
+                  "id": "l98-p-9",
+                  "en": "Hey! Any chance we could swap shifts this week? I can take your Sunday if you take my Friday.",
+                  "spokenText": "Hey! Any chance we could swap shifts this week? I can take your Sunday if you take my Friday.",
+                  "tag": {
+                    "en": "Fair trade",
+                    "ja": "対等な交換",
+                    "ne": "बराबर साटफेर",
+                    "zh": "对等换班",
+                    "ko": "공평한 맞교대"
+                  },
+                  "meaning": {
+                    "en": "Asking to cover or swap shifts fairly",
+                    "ja": "ねえ、今週シフト交換できたりする？金曜の私の分に入ってくれたら、日曜の分を代われるよ。",
+                    "ne": "हे! यो हप्ता सिफ्ट साट्न मिल्छ कि? तिमीले मेरो शुक्रबार लिइदियौ भने म तिम्रो आइतबारको सिफ्ट गरिदिन्छु।",
+                    "zh": "嘿！这周咱们能换个班吗？你帮我上周五，我可以替你上周日。",
+                    "ko": "혹시 이번 주에 근무 바꿀 수 있어? 네가 내 금요일 근무 맡아 주면 내가 네 일요일 근무 들어갈게."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l98-r-8",
+                  "en": "I can if you're down to swap for my Tuesday!",
+                  "spokenText": "I can if you're down to swap for my Tuesday!",
+                  "tag": {
+                    "en": "Counter swap",
+                    "ja": "別日と交換",
+                    "ne": "सट्टामा साट्ने",
+                    "zh": "提议互换",
+                    "ko": "맞교대 역제안"
+                  },
+                  "meaning": {
+                    "en": "Asking to cover or swap shifts fairly",
+                    "ja": "火曜の私の分と交換してくれるなら入れるよ！",
+                    "ne": "मेरो मंगलबारसँग साट्न तयार छौ भने त म गरिदिन्छु नि!",
+                    "zh": "要是你愿意换我周二那班，我就可以！",
+                    "ko": "내 화요일 근무랑 맞바꾸는 거면 가능해!"
+                  }
+                },
+                {
+                  "id": "l98-r-9",
+                  "en": "Ah, I'm out of town Saturday or I totally would - hope you find someone!",
+                  "spokenText": "Ah, I'm out of town Saturday or I totally would, hope you find someone!",
+                  "tag": {
+                    "en": "Warm decline",
+                    "ja": "温かいお断り",
+                    "ne": "नम्र अस्वीकार",
+                    "zh": "温和婉拒",
+                    "ko": "따뜻한 거절"
+                  },
+                  "meaning": {
+                    "en": "Asking to cover or swap shifts fairly",
+                    "ja": "あー、土曜は遠出してて！いなかったら絶対代わったのに。誰か見つかるといいね！",
+                    "ne": "ओहो, शनिबार म सहरबाहिर छु, नत्र त पक्कै गरिदिन्थेँ - आशा छ कोही भेटिन्छ होला!",
+                    "zh": "啊，我周六不在城里，不然肯定帮了 - 希望你能顺利找到人！",
+                    "ko": "아, 토요일엔 타지에 가 있어서 못 도와주겠다, 아니었으면 무조건 해 줬을 텐데! 대신할 사람 꼭 구하길 바랄게!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Offering an even two-way trade gets a \"yes\" much faster than a one-way favor, and declining warmly preserves goodwill.",
+                "ja": "交換条件を出すほうがOKをもらいやすく、断るときも \"or I totally would\" を添えると同僚との良好な関係を保てます。",
+                "ne": "बराबर साटफेरको प्रस्ताव राख्दा छिटो सहमति पाइन्छ, र नम्र भई अस्वीकार गर्दा सम्बन्ध सुमधुर रहन्छ।",
+                "zh": "提出对等互换比单方面求顶班更容易答应，婉拒时补一句可惜有事能保住好交情。",
+                "ko": "맞교대를 제안하면 수락 확률이 훨씬 높아지고, 거절할 때도 아쉬움을 전하면 좋은 동료 관계가 유지돼요."
+              }
+            },
+            {
+              "id": "l98-cl-6",
+              "situation": {
+                "en": "Confirming coverage & official schedule sign-off",
+                "ja": "代行担当と上司の承認が揃ったか正式に確認する",
+                "ne": "सिफ्ट कभर र म्यानेजरको औपचारिक स्वीकृति पक्का गर्दा",
+                "zh": "确认替班人选及主管是否正式批准改班",
+                "ko": "대타 확정 여부와 매니저의 공식 근무표 승인 확인하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Lead checks",
+                "ja": "確認の質問",
+                "ne": "सोधपुछ",
+                "zh": "主管确认",
+                "ko": "확인 질문"
+              },
+              "replyRole": {
+                "en": "How you confirm",
+                "ja": "あなたの返事",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的确认",
+                "ko": "확정 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l98-p-10",
+                  "en": "Did you get someone to cover, and did Jordan approve it?",
+                  "spokenText": "Did you get someone to cover, and did Jordan approve it?",
+                  "meaning": {
+                    "en": "Confirming coverage & official schedule sign-off",
+                    "ja": "代わりにシフトに入る人は見つかった？あとジョーダンの承認はもらった？",
+                    "ne": "सिफ्ट सम्हाल्ने कोही भेटियो त, अनि जोर्डनले स्वीकृति दिए?",
+                    "zh": "找到人替班了吗？Jordan 批了吗？",
+                    "ko": "대신 근무할 사람은 구했어? 그리고 조던 승인도 받았어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l98-r-10",
+                  "en": "Yep, Sam's covering and I just tagged Jordan.",
+                  "spokenText": "Yep, Sam's covering and I just tagged Jordan.",
+                  "meaning": {
+                    "en": "Confirming coverage & official schedule sign-off",
+                    "ja": "うん、サムが代わってくれることになって、今ジョーダンにもメンションしたよ。",
+                    "ne": "अँ, सामले हेरिदिने भएको छ र मैले भर्खरै जोर्डनलाई पनि ट्याग गरेँ।",
+                    "zh": "搞定了，Sam 帮我顶班，我刚艾特了 Jordan 报备。",
+                    "ko": "응, 샘이 대신 들어가기로 했고 방금 조던도 태그했어."
+                  }
+                },
+                {
+                  "id": "l98-r-11",
+                  "en": "So I'm still scheduled for morning until you confirm?",
+                  "spokenText": "So I'm still scheduled for morning until you confirm?",
+                  "meaning": {
+                    "en": "Confirming coverage & official schedule sign-off",
+                    "ja": "承認のご連絡をいただくまでは、予定通り午前のシフトのままでよろしいですか？",
+                    "ne": "तपाईंले पक्का नगरेसम्म मेरो बिहानकै सिफ्ट कायम रहन्छ, होइन त?",
+                    "zh": "在您正式确认变更之前，我还是按原定早班排班对吗？",
+                    "ko": "변경 확정해 주시기 전까지는 원래대로 오전 근무로 알고 있으면 될까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Always loop in your manager so the official schedule reflects the trade.",
+                "ja": "口約束だけで終わらせず、上司をメンションして公式シフト表に反映してもらいましょう。",
+                "ne": "आन्तरिक सहमति मात्र नगरी म्यानेजरलाई ट्याग गरेर तालिका अपडेट गराउनु सुरक्षित हुन्छ।",
+                "zh": "私下换好班后记得艾特主管确认，避免排班表没改过来产生误会。",
+                "ko": "동료끼리만 구두로 끝내지 말고 매니저를 태그해 공식 근무표까지 확정해 두세요."
+              }
+            },
+            {
+              "id": "l98-cl-7",
+              "situation": {
+                "en": "Requesting PTO or a floating holiday ahead of time",
+                "ja": "事前に有給（PTO）や自由指定休日を申請して引き継ぎを伝える",
+                "ne": "अग्रिम PTO वा ऐच्छिक बिदा माग्दै ह्यान्ड-अफ योजना बताउँदा",
+                "zh": "提前申请带薪假或弹性假日并交代交接与自动回复",
+                "ko": "미리 유급휴가(PTO)나 선택 공휴일 신청하고 인수인계 알리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You request",
+                "ja": "あなたの申請",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你提前申请",
+                "ko": "사전 신청"
+              },
+              "replyRole": {
+                "en": "Manager replies",
+                "ja": "上司の返し",
+                "ne": "म्यानेजरको जवाफ",
+                "zh": "主管批准",
+                "ko": "매니저 응답"
+              },
+              "prompts": [
+                {
+                  "id": "l98-p-11",
+                  "en": "I'm hoping to take PTO May 12th to 16th - does that work?",
+                  "spokenText": "I'm hoping to take P T O May twelfth to sixteenth, does that work?",
+                  "tag": {
+                    "en": "PTO dates",
+                    "ja": "有給申請",
+                    "ne": "PTO मिति",
+                    "zh": "申请年假",
+                    "ko": "PTO 신청"
+                  },
+                  "meaning": {
+                    "en": "Requesting PTO or a floating holiday ahead of time",
+                    "ja": "5月12日から16日まで有給を取りたいのですが、ご都合いかがでしょうか？",
+                    "ne": "म मे १२ देखि १६ सम्म PTO लिने सोचमा छु - त्यो समय मिल्छ होला?",
+                    "zh": "我想在5月12号到16号休带薪假 - 那几天安排得开吗？",
+                    "ko": "5월 12일부터 16일까지 유급휴가를 쓰고 싶은데 괜찮을까요?"
+                  }
+                },
+                {
+                  "id": "l98-p-12",
+                  "en": "Could I use a floating holiday next Friday? I'll put together a hand-off doc.",
+                  "spokenText": "Could I use a floating holiday next Friday? I'll put together a hand-off doc.",
+                  "tag": {
+                    "en": "Floating + plan",
+                    "ja": "休日＋引き継ぎ",
+                    "ne": "ऐच्छिक बिदा",
+                    "zh": "弹性假+交接",
+                    "ko": "선택 공휴일"
+                  },
+                  "meaning": {
+                    "en": "Requesting PTO or a floating holiday ahead of time",
+                    "ja": "来週の金曜に自由指定休日を使えますか？休み前に引き継ぎ資料をまとめます。",
+                    "ne": "के म अर्को शुक्रबार ऐच्छिक बिदा लिन सक्छु? म काम बुझाउने डकुमेन्ट तयार पार्नेछु।",
+                    "zh": "下周五能用一天弹性假日吗？我会提前整理好交接文档。",
+                    "ko": "다음 주 금요일에 선택 공휴일을 써도 될까요? 인수인계 문서는 미리 정리해 둘게요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l98-r-12",
+                  "en": "Those PTO dates look fine - just set your auto-responder before you're out.",
+                  "spokenText": "Those P T O dates look fine, just set your auto responder before you're out.",
+                  "meaning": {
+                    "en": "Requesting PTO or a floating holiday ahead of time",
+                    "ja": "その有給の日程で問題ないよ。休みに入る前に不在自動返信だけ設定しておいてね。",
+                    "ne": "ती PTO मितिहरू ठीक छन् - बिदाअघि इमेलको स्वचालित उत्तर मात्र सेट गरिदिनुहोला।",
+                    "zh": "那几天带薪假没问题 - 休假前记得设好邮件自动回复就行。",
+                    "ko": "그 휴가 일정 괜찮아요. 나가기 전에 부재중 자동응답만 설정해 두세요."
+                  }
+                },
+                {
+                  "id": "l98-r-13",
+                  "en": "Approved! Throw those dates on the team calendar and share your coverage plan.",
+                  "spokenText": "Approved! Throw those dates on the team calendar and share your coverage plan.",
+                  "meaning": {
+                    "en": "Requesting PTO or a floating holiday ahead of time",
+                    "ja": "承認するよ！チームカレンダーに予定を入れて、対応計画だけ共有しておいてね。",
+                    "ne": "स्वीकृत भयो! टिम क्यालेन्डरमा मिति राख्नुस् र कभरेज योजना सेयर गरिदिनुस् है।",
+                    "zh": "批啦！把日期填到团队日历里，再把替补安排同步一下。",
+                    "ko": "승인했어요! 팀 캘린더에 일정 올리고 부재중 백업 계획만 공유해 주세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Promising a clean hand-off doc and coverage plan makes approving your PTO effortless.",
+                "ja": "引き継ぎ資料や不在対応を先に伝えておくだけで、上司も気持ちよく有給を承認できます。",
+                "ne": "बिदाअघि काम बुझाउने डकुमेन्ट तयार पार्छु भन्दा म्यानेजरलाई बिदा स्वीकृत गर्न सजिलो हुन्छ।",
+                "zh": "主动说明休假前会留好交接文档和自动回复，主管批假会更爽快。",
+                "ko": "휴가 전에 인수인계 문서를 정리해 두겠다고 덧붙이면 매니저도 흔쾌히 승인해 줄 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l98-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Friday Afternoon: Mei Requests May PTO",
+            "ja": "金曜の午後：元気になったメイが5月の有給を申請する",
+            "ne": "शुक्रबार दिउँसो: मेइले मे महिनाको PTO माग्दा",
+            "zh": "周五下午：康复返岗的梅申请五月带薪假",
+            "ko": "금요일 오후: 회복한 메이가 5월 유급휴가 신청하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Friday afternoon back at the office after recovering from her cold. Mei stops by her manager's desk to request May PTO, confirming Sam already agreed to cover her Friday shift.",
+            "ja": "風邪が治って出社した金曜の午後。メイはマネージャーのデスクに寄り、金曜のシフトを同僚のサムが代わってくれる話をつけたうえで、5月の有給（PTO）を相談します。",
+            "ne": "रुघाखोकी निको भएर काममा फर्किएकी शुक्रबार दिउँसो। मेइ म्यानेजरको डेस्कमा गएर शुक्रबारको सिफ्ट सामले सम्हालिदिने पक्का भइसकेको बताउँदै मे महिनाको PTO माग्छिन्।",
+            "zh": "周五下午，梅感冒痊愈回到办公室。她来到主管工位旁申请五月带薪假，并说明山姆已经答应替她顶周五的班。",
+            "ko": "감기가 나아 출근한 금요일 오후. 메이는 매니저 자리로 가서 동료 샘이 금요일 근무를 대신 맡아 주기로 했다고 알리며 5월 유급휴가 일정을 조율합니다."
+          },
+          "turns": [
+            {
+              "id": "l98-c2-t1",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "I'm hoping to take PTO May 12th to 16th - does that work?",
+              "spokenText": "I'm hoping to take P T O May twelfth to sixteenth, does that work?",
+              "highlights": [
+                "I'm hoping to take PTO May 12th to 16th - does that work?"
+              ],
+              "meaning": {
+                "en": "I'm hoping to take PTO May 12th to 16th - does that work?",
+                "ja": "5月12日から16日まで有給を取りたいのですが、ご都合いかがでしょうか？",
+                "ne": "म मे १२ देखि १६ सम्म PTO लिने सोचमा छु - मिल्छ होला?",
+                "zh": "我想在5月12号到16号休带薪假 - 安排得开吗？",
+                "ko": "5월 12일부터 16일까지 유급휴가를 쓰고 싶은데 괜찮을까요?"
+              }
+            },
+            {
+              "id": "l98-c2-t2",
+              "who": "Manager",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Let me check the calendar. Did someone cover your Friday shift?",
+              "spokenText": "Let me check the calendar. Did someone cover your Friday shift?",
+              "highlights": [],
+              "meaning": {
+                "en": "Let me check the calendar. Did someone cover your Friday shift?",
+                "ja": "カレンダー見るね。金曜のシフトは誰か代わってくれる人いそう？",
+                "ne": "म क्यालेन्डर हेर्छु है। शुक्रबारको तिम्रो सिफ्ट कसैले सम्हालिदिने भयो त?",
+                "zh": "我看一下排班日历。周五那班有人帮你顶了吗？",
+                "ko": "일정표 확인해 볼게요. 금요일 근무는 대신 들어갈 사람 구했나요?"
+              }
+            },
+            {
+              "id": "l98-c2-t3",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yep, Sam offered to cover a shift for me that day!",
+              "spokenText": "Yep, Sam offered to cover a shift for me that day!",
+              "highlights": [
+                "cover a shift"
+              ],
+              "meaning": {
+                "en": "Yep, Sam offered to cover a shift for me that day!",
+                "ja": "はい、その日はサムが代わりにシフトに入ってくれることになりました！",
+                "ne": "हजुर, त्यो दिन सामले मेरो सट्टामा सिफ्ट गरिदिने भन्नुभएको छ!",
+                "zh": "有啦，山姆主动提出那天帮我顶一班！",
+                "ko": "네, 그날은 샘이 대신 근무에 들어가 주기로 했어요!"
+              }
+            },
+            {
+              "id": "l98-c2-t4",
+              "who": "Manager",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Awesome, approved! Just throw those PTO dates on the team calendar.",
+              "spokenText": "Awesome, approved! Just throw those P T O dates on the team calendar.",
+              "highlights": [
+                "PTO"
+              ],
+              "meaning": {
+                "en": "Awesome, approved! Just throw those PTO dates on the team calendar.",
+                "ja": "バッチリ、承認するよ！チームカレンダーに有給の日程だけ入れておいてね。",
+                "ne": "गज्जब, स्वीकृत भयो! टिम क्यालेन्डरमा ती PTO मितिहरू राखिदिनुस् है।",
+                "zh": "太棒了，批啦！把那几天带薪假填到团队日历上就行。",
+                "ko": "좋네요, 승인할게요! 팀 캘린더에 유급휴가 일정만 올려 두세요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l98-vc-2",
+      "en": "I'm putting in PTO for the first week of August.",
+      "spokenText": "I'm putting in P T O for the first week of August.",
+      "practiceKind": "vocab",
+      "vocabWord": "PTO",
+      "vocabWordSpoken": "P T O",
+      "vocabShortGloss": {
+        "ja": "有給休暇",
+        "ne": "सबेतानी बिदा",
+        "zh": "带薪休假",
+        "ko": "유급휴가"
+      },
+      "vocabMeaningEn": "paid vacation or personal days off earned from work",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "PTO",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Time Off & Coverage",
+        "ja": "休暇・シフト単語",
+        "ne": "बिदा र कभरेज",
+        "zh": "休假与替班词",
+        "ko": "휴가 · 교대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: PTO",
+        "ja": "重要単語：PTO",
+        "ne": "मुख्य शब्द: PTO",
+        "zh": "核心词汇：PTO",
+        "ko": "핵심 단어: PTO"
+      },
+      "meaning": {
+        "en": "paid vacation or personal days off earned from work",
+        "ja": "休暇や私用のために使える有給の休み",
+        "ne": "घुम्न वा व्यक्तिगत कामका लागि पाइने तलबसहितको बिदा",
+        "zh": "可用于度假或处理私事的带薪休假",
+        "ko": "휴가나 개인 용무로 사용할 수 있는 유급 휴무일"
+      },
+      "scene": "texting-email",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-vp-2",
+      "en": "I woke up sick and need to take a sick day.",
+      "spokenText": "I woke up sick and need to take a sick day.",
+      "practiceKind": "vocab",
+      "vocabWord": "sick day",
+      "vocabWordSpoken": "sick day",
+      "vocabShortGloss": {
+        "ja": "病欠日",
+        "ne": "बिरामी बिदा",
+        "zh": "病假",
+        "ko": "병가"
+      },
+      "vocabMeaningEn": "a day off taken to rest when you wake up feeling ill",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "sick day",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Time Off & Coverage",
+        "ja": "休暇・シフト単語",
+        "ne": "बिदा र कभरेज",
+        "zh": "休假与替班词",
+        "ko": "휴가 · 교대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sick day",
+        "ja": "重要単語：sick day",
+        "ne": "मुख्य शब्द: sick day",
+        "zh": "核心词汇：sick day",
+        "ko": "핵심 단어: sick day"
+      },
+      "meaning": {
+        "en": "a day off taken to rest when you wake up feeling ill",
+        "ja": "体調が悪いときに休養するために取る病欠",
+        "ne": "सन्चो नहुँदा आराम गर्न लिइने एक दिनको बिदा",
+        "zh": "身体不适时请假休息的病假",
+        "ko": "몸이 아파서 쉬기 위해 쓰는 병가 휴무"
+      },
+      "scene": "texting-email",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-vc-4",
+      "en": "I'm taking a personal day next Monday.",
+      "spokenText": "I'm taking a personal day next Monday.",
+      "practiceKind": "vocab",
+      "vocabWord": "personal day",
+      "vocabWordSpoken": "personal day",
+      "vocabShortGloss": {
+        "ja": "私用休",
+        "ne": "व्यक्तिगत बिदा",
+        "zh": "个人事假",
+        "ko": "개인 휴무"
+      },
+      "vocabMeaningEn": "a day off for rest, family needs, or life errands without sharing details",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "personal day",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Time Off & Coverage",
+        "ja": "休暇・シフト単語",
+        "ne": "बिदा र कभरेज",
+        "zh": "休假与替班词",
+        "ko": "휴가 · 교대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: personal day",
+        "ja": "重要単語：personal day",
+        "ne": "मुख्य शब्द: personal day",
+        "zh": "核心词汇：personal day",
+        "ko": "핵심 단어: personal day"
+      },
+      "meaning": {
+        "en": "a day off for rest, family needs, or life errands without sharing details",
+        "ja": "理由の詳細を言わずに休養や家の用事で取る私用休暇",
+        "ne": "विवरण नखुलाई आराम, घरायसी काम वा जरुरी कामका लागि लिइने बिदा",
+        "zh": "无需说明具体细节、用于休息或处理私事的个人假期",
+        "ko": "구체적인 사유를 밝히지 않고 휴식이나 개인 용무로 내는 휴가"
+      },
+      "scene": "texting-email",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-vp-4",
+      "en": "I'm saving my floating holiday for next month.",
+      "spokenText": "I'm saving my floating holiday for next month.",
+      "practiceKind": "vocab",
+      "vocabWord": "floating holiday",
+      "vocabWordSpoken": "floating holiday",
+      "vocabShortGloss": {
+        "ja": "自由指定休日",
+        "ne": "ऐच्छिक बिदा",
+        "zh": "弹性假日",
+        "ko": "선택 공휴일"
+      },
+      "vocabMeaningEn": "an extra paid holiday you can schedule on any date you choose, like a cultural day or birthday",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "floating holiday",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Time Off & Coverage",
+        "ja": "休暇・シフト単語",
+        "ne": "बिदा र कभरेज",
+        "zh": "休假与替班词",
+        "ko": "휴가 · 교대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: floating holiday",
+        "ja": "重要単語：floating holiday",
+        "ne": "मुख्य शब्द: floating holiday",
+        "zh": "核心词汇：floating holiday",
+        "ko": "핵심 단어: floating holiday"
+      },
+      "meaning": {
+        "en": "an extra paid holiday you can schedule on any date you choose, like a cultural day or birthday",
+        "ja": "記念日や誕生日など自分の好きな日に使える追加の有給休日",
+        "ne": "आफूले चाहेको विशेष दिन वा चाडपर्वमा लिन पाइने अतिरिक्त सबेतानी बिदा",
+        "zh": "可自由选在生日、节日或个人纪念日使用的额外带薪假日",
+        "ko": "기념일이나 명절 등 원하는 날짜를 골라 쓸 수 있는 추가 유급 휴일"
+      },
+      "scene": "texting-email",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-vp-5",
+      "en": "The company offers five days of bereavement leave.",
+      "spokenText": "The company offers five days of bereavement leave.",
+      "practiceKind": "vocab",
+      "vocabWord": "bereavement",
+      "vocabWordSpoken": "bereavement",
+      "vocabShortGloss": {
+        "ja": "忌引き休暇",
+        "ne": "शोक बिदा",
+        "zh": "丧假",
+        "ko": "조의 휴가"
+      },
+      "vocabMeaningEn": "paid leave offered when a close family member or loved one passes away",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "bereavement",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Time Off & Coverage",
+        "ja": "休暇・シフト単語",
+        "ne": "बिदा र कभरेज",
+        "zh": "休假与替班词",
+        "ko": "휴가 · 교대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: bereavement",
+        "ja": "重要単語：bereavement",
+        "ne": "मुख्य शब्द: bereavement",
+        "zh": "核心词汇：bereavement",
+        "ko": "핵심 단어: bereavement"
+      },
+      "meaning": {
+        "en": "paid leave offered when a close family member or loved one passes away",
+        "ja": "身近な家族や大切な人が亡くなった際に取れる忌引き休暇",
+        "ne": "परिवारको सदस्य वा प्रियजनको निधन हुँदा दिइने शोक बिदा",
+        "zh": "亲属或挚爱去世时公司提供的带薪丧假",
+        "ko": "가까운 가족이나 소중한 분이 돌아가셨을 때 받는 경조사·조의 휴가"
+      },
+      "scene": "texting-email",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-vc-3",
+      "en": "Thanks again for covering my shift last night!",
+      "spokenText": "Thanks again for covering my shift last night!",
+      "practiceKind": "vocab",
+      "vocabWord": "cover a shift",
+      "vocabWordSpoken": "cover a shift",
+      "vocabShortGloss": {
+        "ja": "シフト代行",
+        "ne": "सिफ्ट सम्हाल्ने",
+        "zh": "帮忙替班",
+        "ko": "대타 근무"
+      },
+      "vocabMeaningEn": "work a scheduled shift in place of a teammate",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "covering my shift",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Time Off & Coverage",
+        "ja": "休暇・シフト単語",
+        "ne": "बिदा र कभरेज",
+        "zh": "休假与替班词",
+        "ko": "휴가 · 교대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: cover a shift",
+        "ja": "重要単語：cover a shift",
+        "ne": "मुख्य शब्द: cover a shift",
+        "zh": "核心词汇：cover a shift",
+        "ko": "핵심 단어: cover a shift"
+      },
+      "meaning": {
+        "en": "work a scheduled shift in place of a teammate",
+        "ja": "同僚の代わりに予定されているシフトに入ること",
+        "ne": "सहकर्मीको सट्टामा तोकिएको सिफ्टमा काम गरिदिनु",
+        "zh": "代替同事上已排好的班次",
+        "ko": "동료의 정해진 근무 시간에 대신 들어가 일해 주는 것"
+      },
+      "scene": "texting-email",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-vp-7",
+      "en": "Any chance we could swap shifts this week?",
+      "spokenText": "Any chance we could swap shifts this week?",
+      "practiceKind": "vocab",
+      "vocabWord": "swap shifts",
+      "vocabWordSpoken": "swap shifts",
+      "vocabShortGloss": {
+        "ja": "シフト交換",
+        "ne": "सिफ्ट साट्ने",
+        "zh": "互相换班",
+        "ko": "근무 맞교대"
+      },
+      "vocabMeaningEn": "trading two scheduled workdays evenly with a coworker",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "swap shifts",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Time Off & Coverage",
+        "ja": "休暇・シフト単語",
+        "ne": "बिदा र कभरेज",
+        "zh": "休假与替班词",
+        "ko": "휴가 · 교대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: swap shifts",
+        "ja": "重要単語：swap shifts",
+        "ne": "मुख्य शब्द: swap shifts",
+        "zh": "核心词汇：swap shifts",
+        "ko": "핵심 단어: swap shifts"
+      },
+      "meaning": {
+        "en": "trading two scheduled workdays evenly with a coworker",
+        "ja": "同僚と互いの勤務日を公平に入れ替えること",
+        "ne": "सहकर्मीसँग दुई दिनको काम बराबर साटफेर गर्नु",
+        "zh": "与同事对等互换各自排好的班次",
+        "ko": "동료와 서로의 근무 일정을 공평하게 맞바꾸는 것"
+      },
+      "scene": "texting-email",
+      "seed": 104,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-vp-8",
+      "en": "Maya is my point person while I'm out.",
+      "spokenText": "Maya is my point person while I'm out.",
+      "practiceKind": "vocab",
+      "vocabWord": "point person",
+      "vocabWordSpoken": "point person",
+      "vocabShortGloss": {
+        "ja": "代理の窓口役",
+        "ne": "मुख्य सम्पर्क व्यक्ति",
+        "zh": "主要对接人",
+        "ko": "백업 담당자"
+      },
+      "vocabMeaningEn": "the teammate your team should message first while you are away",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "point person",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Time Off & Coverage",
+        "ja": "休暇・シフト単語",
+        "ne": "बिदा र कभरेज",
+        "zh": "休假与替班词",
+        "ko": "휴가 · 교대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: point person",
+        "ja": "重要単語：point person",
+        "ne": "मुख्य शब्द: point person",
+        "zh": "核心词汇：point person",
+        "ko": "핵심 단어: point person"
+      },
+      "meaning": {
+        "en": "the teammate your team should message first while you are away",
+        "ja": "自分が休んでいる間に質問や急ぎの連絡を引き受けてくれる窓口担当者",
+        "ne": "तपाईं बिदामा हुँदा काम वा प्रश्नको मुख्य जिम्मेवारी सम्हाल्ने सहकर्मी",
+        "zh": "你休假期间代为接手紧急事务与对接沟通的同事",
+        "ko": "내가 자리를 비운 동안 급한 문의나 업무를 대신 맡아 주는 담당 동료"
+      },
+      "scene": "texting-email",
+      "seed": 105,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-vp-9",
+      "en": "Here's my coverage plan before Friday's trip.",
+      "spokenText": "Here's my coverage plan before Friday's trip.",
+      "practiceKind": "vocab",
+      "vocabWord": "coverage plan",
+      "vocabWordSpoken": "coverage plan",
+      "vocabShortGloss": {
+        "ja": "不在時の対応計画",
+        "ne": "कभरेज योजना",
+        "zh": "交接替补方案",
+        "ko": "부재중 백업 계획"
+      },
+      "vocabMeaningEn": "a short note showing who is handling your meetings and urgent tasks while you're out",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "coverage plan",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Time Off & Coverage",
+        "ja": "休暇・シフト単語",
+        "ne": "बिदा र कभरेज",
+        "zh": "休假与替班词",
+        "ko": "휴가 · 교대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: coverage plan",
+        "ja": "重要単語：coverage plan",
+        "ne": "मुख्य शब्द: coverage plan",
+        "zh": "核心词汇：coverage plan",
+        "ko": "핵심 단어: coverage plan"
+      },
+      "meaning": {
+        "en": "a short note showing who is handling your meetings and urgent tasks while you're out",
+        "ja": "不在中の会議や急ぎの業務を誰が対応するかをまとめた簡単な計画",
+        "ne": "बिदामा बस्दा कसले कुन काम हेर्ने भन्ने छोटो व्यवस्थापन योजना",
+        "zh": "写明自己休假期间会议与急事由谁跟进的简短安排",
+        "ko": "휴가 기간 동안 내 미팅과 급한 업무를 누가 챙기는지 정리한 간단한 계획"
+      },
+      "scene": "texting-email",
+      "seed": 106,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-vp-10",
+      "en": "I'll set my email auto-responder before I log off.",
+      "spokenText": "I'll set my email auto-responder before I log off.",
+      "practiceKind": "vocab",
+      "vocabWord": "auto-responder",
+      "vocabWordSpoken": "auto responder",
+      "vocabShortGloss": {
+        "ja": "不在自動返信",
+        "ne": "स्वचालित उत्तर",
+        "zh": "自动回复",
+        "ko": "부재중 자동응답"
+      },
+      "vocabMeaningEn": "the out-of-office email message that automatically tells people when you'll be back",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "auto-responder",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Time Off & Coverage",
+        "ja": "休暇・シフト単語",
+        "ne": "बिदा र कभरेज",
+        "zh": "休假与替班词",
+        "ko": "휴가 · 교대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: auto-responder",
+        "ja": "重要単語：auto-responder",
+        "ne": "मुख्य शब्द: auto-responder",
+        "zh": "核心词汇：auto-responder",
+        "ko": "핵심 단어: auto-responder"
+      },
+      "meaning": {
+        "en": "the out-of-office email message that automatically tells people when you'll be back",
+        "ja": "休みの間にメールを送ってきた相手へ復帰日と連絡先を自動で返す設定",
+        "ne": "तपाईं बिदामा हुँदा इमेल पठाउनेलाई कहिले फर्कने भनी स्वतः जाने सन्देश",
+        "zh": "休假期间自动回复来信人你何时返岗及联系谁的邮件设置",
+        "ko": "휴가 중 메일을 보낸 사람에게 복귀일과 대리 담당자를 자동으로 알리는 설정"
+      },
+      "scene": "texting-email",
+      "seed": 107,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-p-1",
+      "en": "I'm feeling under the weather today and need to take a sick day.",
+      "spokenText": "I'm feeling under the weather today and need to take a sick day.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sorry you're not feeling well! Take the day to rest up.",
+        "spokenText": "Sorry you're not feeling well! Take the day to rest up."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "Calling out sick or taking a personal day - Stick to \"feeling under the weather\" or \"not feeling well\" - describing stomach or fever symptoms is TMI at work and never needed.",
+        "ja": "朝、病欠や私用休の連絡を簡潔に入れる（病欠の連絡は \"feeling under the weather\" や \"not feeling well\" にとどめましょう。具体的な症状を詳しく書く必要はありません。）",
+        "ne": "बिहान बिरामी बिदा वा व्यक्तिगत बिदाको जानकारी गराउँदा (बिरामी बिदा माग्दा \"feeling under the weather\" वा \"not feeling well\" मात्र भन्नुहोस् - शारीरिक लक्षणको विस्तृत विवरण सुनाउनुपर्दैन।)",
+        "zh": "早上简洁发消息请病假或个人事假（请病假时只说 \"feeling under the weather\" 或 \"not feeling well\" 就够了，完全不必细说肠胃或发烧等具体症状。）",
+        "ko": "아침에 병가나 개인 휴무를 간결하게 알리기 (병가 연락을 할 때는 \"feeling under the weather\"나 \"not feeling well\" 정도로만 말하세요. 구체적인 증상을 설명할 필요는 전혀 없어요.)"
+      },
+      "meaning": {
+        "en": "Calling out sick or taking a personal day",
+        "ja": "今日は体調がすぐれないため、病欠をいただきたいです。",
+        "ne": "आज अलि सन्चो नभएकोले एक दिन बिरामी बिदा लिनुपर्ने भयो।",
+        "zh": "我今天身体不太舒服，需要请一天病假。",
+        "ko": "오늘 컨디션이 좋지 않아서 병가를 내야 할 것 같아요."
+      },
+      "scene": "texting-email",
+      "seed": 108,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l98-p-2",
+      "en": "I need to take a personal day tomorrow - Maya's covering my calls.",
+      "spokenText": "I need to take a personal day tomorrow, Maya's covering my calls.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sorry you're not feeling well! Take the day to rest up.",
+        "spokenText": "Sorry you're not feeling well! Take the day to rest up."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "Calling out sick or taking a personal day - Stick to \"feeling under the weather\" or \"not feeling well\" - describing stomach or fever symptoms is TMI at work and never needed.",
+        "ja": "朝、病欠や私用休の連絡を簡潔に入れる（病欠の連絡は \"feeling under the weather\" や \"not feeling well\" にとどめましょう。具体的な症状を詳しく書く必要はありません。）",
+        "ne": "बिहान बिरामी बिदा वा व्यक्तिगत बिदाको जानकारी गराउँदा (बिरामी बिदा माग्दा \"feeling under the weather\" वा \"not feeling well\" मात्र भन्नुहोस् - शारीरिक लक्षणको विस्तृत विवरण सुनाउनुपर्दैन।)",
+        "zh": "早上简洁发消息请病假或个人事假（请病假时只说 \"feeling under the weather\" 或 \"not feeling well\" 就够了，完全不必细说肠胃或发烧等具体症状。）",
+        "ko": "아침에 병가나 개인 휴무를 간결하게 알리기 (병가 연락을 할 때는 \"feeling under the weather\"나 \"not feeling well\" 정도로만 말하세요. 구체적인 증상을 설명할 필요는 전혀 없어요.)"
+      },
+      "meaning": {
+        "en": "Calling out sick or taking a personal day",
+        "ja": "明日は私用休をいただきます。通話対応はマヤが引き継いでくれます。",
+        "ne": "भोलि मलाई व्यक्तिगत बिदा चाहिने भयो - मेरो कलहरू मायाले हेर्नुहुनेछ।",
+        "zh": "我明天需要请一天个人事假 - 电话会议由 Maya 代我参加。",
+        "ko": "내일 개인 휴무를 써야 할 것 같아요. 미팅은 마야 님이 대신 들어가기로 했습니다."
+      },
+      "scene": "texting-email",
+      "seed": 109,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l98-r-1",
+      "en": "Sorry you're not feeling well! Take the day to rest up.",
+      "spokenText": "Sorry you're not feeling well! Take the day to rest up.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'm feeling under the weather today and need to take a sick day.\" (Stick to \"feeling under the weather\" or \"not feeling well\" - describing stomach or fever symptoms is TMI at work and never needed.)",
+        "ja": "「I'm feeling under the weather today and need to take a sick day.」と言われたときの返事（病欠の連絡は \"feeling under the weather\" や \"not feeling well\" にとどめましょう。具体的な症状を詳しく書く必要はありません。）",
+        "ne": "\"I'm feeling under the weather today and need to take a sick day.\" भन्दा फर्काउने जवाफ (बिरामी बिदा माग्दा \"feeling under the weather\" वा \"not feeling well\" मात्र भन्नुहोस् - शारीरिक लक्षणको विस्तृत विवरण सुनाउनुपर्दैन।)",
+        "zh": "当对方说“I'm feeling under the weather today and need to take a sick day.”时的回应（请病假时只说 \"feeling under the weather\" 或 \"not feeling well\" 就够了，完全不必细说肠胃或发烧等具体症状。）",
+        "ko": "\"I'm feeling under the weather today and need to take a sick day.\"라고 말을 걸어왔을 때의 대답 (병가 연락을 할 때는 \"feeling under the weather\"나 \"not feeling well\" 정도로만 말하세요. 구체적인 증상을 설명할 필요는 전혀 없어요.)"
+      },
+      "meaning": {
+        "en": "Calling out sick or taking a personal day",
+        "ja": "体調が悪いなんて大変だね。今日は1日ゆっくり休んでね。",
+        "ne": "सन्चो नभएको सुन्दा दुःख लाग्यो! आज दिनभरि मजाले आराम गर्नुस् है।",
+        "zh": "身体不舒服太难受了！今天好好休息一天养足精神。",
+        "ko": "몸이 안 좋다니 어쩌죠! 오늘은 푹 쉬면서 컨디션 회복하세요."
+      },
+      "scene": "texting-email",
+      "seed": 110,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l98-r-2",
+      "en": "Don't worry about Slack today - feel better soon!",
+      "spokenText": "Don't worry about Slack today, feel better soon!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'm feeling under the weather today and need to take a sick day.\" (Stick to \"feeling under the weather\" or \"not feeling well\" - describing stomach or fever symptoms is TMI at work and never needed.)",
+        "ja": "「I'm feeling under the weather today and need to take a sick day.」と言われたときの返事（病欠の連絡は \"feeling under the weather\" や \"not feeling well\" にとどめましょう。具体的な症状を詳しく書く必要はありません。）",
+        "ne": "\"I'm feeling under the weather today and need to take a sick day.\" भन्दा फर्काउने जवाफ (बिरामी बिदा माग्दा \"feeling under the weather\" वा \"not feeling well\" मात्र भन्नुहोस् - शारीरिक लक्षणको विस्तृत विवरण सुनाउनुपर्दैन।)",
+        "zh": "当对方说“I'm feeling under the weather today and need to take a sick day.”时的回应（请病假时只说 \"feeling under the weather\" 或 \"not feeling well\" 就够了，完全不必细说肠胃或发烧等具体症状。）",
+        "ko": "\"I'm feeling under the weather today and need to take a sick day.\"라고 말을 걸어왔을 때의 대답 (병가 연락을 할 때는 \"feeling under the weather\"나 \"not feeling well\" 정도로만 말하세요. 구체적인 증상을 설명할 필요는 전혀 없어요.)"
+      },
+      "meaning": {
+        "en": "Calling out sick or taking a personal day",
+        "ja": "今日はSlackのことは気にしないでね。お大事に！",
+        "ne": "आज Slack को चिन्ता नगर्नुस् - छिट्टै निको हुनुस् है!",
+        "zh": "今天完全不用管 Slack - 祝早点好起来！",
+        "ko": "오늘은 슬랙 신경 쓰지 말고 얼른 나으세요!"
+      },
+      "scene": "texting-email",
+      "seed": 111,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l98-p-3",
+      "en": "I moved my 10 AM call, and Maya's watching urgent tickets.",
+      "spokenText": "I moved my 10 AM call, and Maya's watching urgent tickets.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Appreciate the coverage plan - stay off Slack and rest!",
+        "spokenText": "Appreciate the coverage plan, stay off Slack and rest!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "Reassuring your manager on coverage - Naming a point person for urgent tasks lets you fully unplug without worrying about Slack.",
+        "ja": "急ぎの業務が止まらないよう手配済みだと伝える（誰が見てくれるか一言添えておけば、連絡を気にせず安心して休養できます。）",
+        "ne": "जरुरी कामको कभरेज योजना मिलाइसकेको बताउँदा (जरुरी कामको जिम्मा कसले लिन्छ भनी खुलाउँदा ढुक्कसँग आराम गर्न पाइन्छ।)",
+        "zh": "交代好紧急工作的替补安排，让主管放心（顺带说明谁作为对接人帮忙盯着，自己就能彻底安心离线休息。）",
+        "ko": "급한 업무 백업 계획을 알려 매니저 안심시키기 (누가 대신 챙겨 주는지 한마디 덧붙이면 마음 편히 쉬실 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Reassuring your manager on coverage",
+        "ja": "10時の通話はリスケ済みで、急ぎのチケットはマヤが見てくれています。",
+        "ne": "मैले १० बजेको कल सारिसकेँ, र जरुरी टिकटहरू मायाले हेर्दै हुनुहुन्छ।",
+        "zh": "我把十点的会改期了，紧急工单也有 Maya 帮忙盯着。",
+        "ko": "10시 미팅은 옮겨 두었고, 급한 티켓은 마야가 봐주고 있어요."
+      },
+      "scene": "texting-email",
+      "seed": 112,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-p-4",
+      "en": "Thanks so much - I'll keep you posted on tomorrow.",
+      "spokenText": "Thanks so much, I'll keep you posted on tomorrow.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Appreciate the coverage plan - stay off Slack and rest!",
+        "spokenText": "Appreciate the coverage plan, stay off Slack and rest!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "Reassuring your manager on coverage - Naming a point person for urgent tasks lets you fully unplug without worrying about Slack.",
+        "ja": "急ぎの業務が止まらないよう手配済みだと伝える（誰が見てくれるか一言添えておけば、連絡を気にせず安心して休養できます。）",
+        "ne": "जरुरी कामको कभरेज योजना मिलाइसकेको बताउँदा (जरुरी कामको जिम्मा कसले लिन्छ भनी खुलाउँदा ढुक्कसँग आराम गर्न पाइन्छ।)",
+        "zh": "交代好紧急工作的替补安排，让主管放心（顺带说明谁作为对接人帮忙盯着，自己就能彻底安心离线休息。）",
+        "ko": "급한 업무 백업 계획을 알려 매니저 안심시키기 (누가 대신 챙겨 주는지 한마디 덧붙이면 마음 편히 쉬실 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Reassuring your manager on coverage",
+        "ja": "ありがとうございます。明日の体調についてはまたご連絡します。",
+        "ne": "धेरै धन्यवाद - भोलिको अवस्थाबारे म फेरि खबर गर्नेछु।",
+        "zh": "非常感谢 - 明天情况怎么样我再跟您同步。",
+        "ko": "정말 감사합니다. 내일 컨디션은 다시 말씀드릴게요."
+      },
+      "scene": "texting-email",
+      "seed": 113,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-r-3",
+      "en": "Appreciate the coverage plan - stay off Slack and rest!",
+      "spokenText": "Appreciate the coverage plan, stay off Slack and rest!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "When someone says \"I moved my 10 AM call, and Maya's watching urgent tickets.\" (Naming a point person for urgent tasks lets you fully unplug without worrying about Slack.)",
+        "ja": "「I moved my 10 AM call, and Maya's watching urgent tickets.」と言われたときの返事（誰が見てくれるか一言添えておけば、連絡を気にせず安心して休養できます。）",
+        "ne": "\"I moved my 10 AM call, and Maya's watching urgent tickets.\" भन्दा फर्काउने जवाफ (जरुरी कामको जिम्मा कसले लिन्छ भनी खुलाउँदा ढुक्कसँग आराम गर्न पाइन्छ।)",
+        "zh": "当对方说“I moved my 10 AM call, and Maya's watching urgent tickets.”时的回应（顺带说明谁作为对接人帮忙盯着，自己就能彻底安心离线休息。）",
+        "ko": "\"I moved my 10 AM call, and Maya's watching urgent tickets.\"라고 말을 걸어왔을 때의 대답 (누가 대신 챙겨 주는지 한마디 덧붙이면 마음 편히 쉬실 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Reassuring your manager on coverage",
+        "ja": "引き継ぎの手配ありがとう。今日はSlackを見ずにゆっくり休んでね！",
+        "ne": "कभरेज योजनाको लागि धन्यवाद - आज Slack नहेरी आराम गर्नुस् है!",
+        "zh": "多亏你留好了替补方案 - 今天别看 Slack 啦，好好休息！",
+        "ko": "백업 정리해 줘서 고마워요. 오늘은 슬랙 보지 말고 푹 쉬세요!"
+      },
+      "scene": "texting-email",
+      "seed": 114,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-r-4",
+      "en": "Awesome, Maya's a great point person. Feel better!",
+      "spokenText": "Awesome, Maya's a great point person. Feel better!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "When someone says \"I moved my 10 AM call, and Maya's watching urgent tickets.\" (Naming a point person for urgent tasks lets you fully unplug without worrying about Slack.)",
+        "ja": "「I moved my 10 AM call, and Maya's watching urgent tickets.」と言われたときの返事（誰が見てくれるか一言添えておけば、連絡を気にせず安心して休養できます。）",
+        "ne": "\"I moved my 10 AM call, and Maya's watching urgent tickets.\" भन्दा फर्काउने जवाफ (जरुरी कामको जिम्मा कसले लिन्छ भनी खुलाउँदा ढुक्कसँग आराम गर्न पाइन्छ।)",
+        "zh": "当对方说“I moved my 10 AM call, and Maya's watching urgent tickets.”时的回应（顺带说明谁作为对接人帮忙盯着，自己就能彻底安心离线休息。）",
+        "ko": "\"I moved my 10 AM call, and Maya's watching urgent tickets.\"라고 말을 걸어왔을 때의 대답 (누가 대신 챙겨 주는지 한마디 덧붙이면 마음 편히 쉬실 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Reassuring your manager on coverage",
+        "ja": "助かるよ、マヤが窓口なら安心だね。お大事に！",
+        "ne": "बढिया, माया मुख्य सम्पर्क व्यक्ति भएपछि ढुक्क भयो। छिट्टै निको हुनुस्!",
+        "zh": "太好了，有 Maya 当对接人我就放心了。早点好起来！",
+        "ko": "좋아요, 마야가 담당 창구면 든든하죠. 얼른 나으세요!"
+      },
+      "scene": "texting-email",
+      "seed": 115,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-p-5",
+      "en": "I had to call out sick today - really sorry for the short notice.",
+      "spokenText": "I had to call out sick today, really sorry for the short notice.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "No apology needed at all - we've got your shift covered.",
+        "spokenText": "No apology needed at all, we've got your shift covered."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "Supporting a teammate taking sick or bereavement leave - Explicitly telling teammates to stay off Slack helps them rest without guilt.",
+        "ja": "病欠や忌引きの連絡をくれた同僚に温かく応じる（「Slackは気にせず休んでね」と添えるだけで、相手も罪悪感なく休養や家族との時間に専念できます。）",
+        "ne": "बिरामी वा शोक बिदा लिने सहकर्मीलाई सद्भाव देखाउँदा ('अफलाइन बस्नुस्' भनी स्पष्ट भन्दा सहकर्मीले निश्चिन्त भएर आराम गर्न पाउँछन्।)",
+        "zh": "暖心回应请病假或丧假的同事（明确告诉同事别看工作消息，能让他们毫无内疚感地安心休息或陪伴家人。）",
+        "ko": "병가나 조의 휴가를 알린 동료에게 따뜻하게 답하기 ('연락 신경 쓰지 말고 쉬세요'라고 분명히 말해 주면 동료가 미안함 없이 쉴 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Supporting a teammate taking sick or bereavement leave",
+        "ja": "今日急きょ病欠することになってしまって。直前の連絡でごめんね。",
+        "ne": "आज मैले बिरामी बिदा लिनुपर्यो - यति छिटो खबर गर्नुपरेकोमा माफ गर्नुस् है।",
+        "zh": "我今天得临时请一天病假 - 实在抱歉通知得这么急。",
+        "ko": "오늘 갑자기 병가를 내게 됐어요. 급하게 연락드려서 죄송해요."
+      },
+      "scene": "texting-email",
+      "seed": 116,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-p-6",
+      "en": "I had a family loss and need to take bereavement leave this week.",
+      "spokenText": "I had a family loss and need to take bereavement leave this week.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "No apology needed at all - we've got your shift covered.",
+        "spokenText": "No apology needed at all, we've got your shift covered."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "Supporting a teammate taking sick or bereavement leave - Explicitly telling teammates to stay off Slack helps them rest without guilt.",
+        "ja": "病欠や忌引きの連絡をくれた同僚に温かく応じる（「Slackは気にせず休んでね」と添えるだけで、相手も罪悪感なく休養や家族との時間に専念できます。）",
+        "ne": "बिरामी वा शोक बिदा लिने सहकर्मीलाई सद्भाव देखाउँदा ('अफलाइन बस्नुस्' भनी स्पष्ट भन्दा सहकर्मीले निश्चिन्त भएर आराम गर्न पाउँछन्।)",
+        "zh": "暖心回应请病假或丧假的同事（明确告诉同事别看工作消息，能让他们毫无内疚感地安心休息或陪伴家人。）",
+        "ko": "병가나 조의 휴가를 알린 동료에게 따뜻하게 답하기 ('연락 신경 쓰지 말고 쉬세요'라고 분명히 말해 주면 동료가 미안함 없이 쉴 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Supporting a teammate taking sick or bereavement leave",
+        "ja": "身内に不幸があり、今週は忌引き休暇を取らせていただきます。",
+        "ne": "परिवारमा दुःखद घटना परेकोले यो हप्ता शोक बिदा लिनुपर्ने भयो।",
+        "zh": "家里出了变故，这周我需要请几天丧假。",
+        "ko": "가족상을 당해서 이번 주에 조의 휴가를 써야 할 것 같아요."
+      },
+      "scene": "texting-email",
+      "seed": 117,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-r-5",
+      "en": "No apology needed at all - we've got your shift covered.",
+      "spokenText": "No apology needed at all, we've got your shift covered.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "When someone says \"I had to call out sick today - really sorry for the short notice.\" (Explicitly telling teammates to stay off Slack helps them rest without guilt.)",
+        "ja": "「I had to call out sick today - really sorry for the short notice.」と言われたときの返事（「Slackは気にせず休んでね」と添えるだけで、相手も罪悪感なく休養や家族との時間に専念できます。）",
+        "ne": "\"I had to call out sick today - really sorry for the short notice.\" भन्दा फर्काउने जवाफ ('अफलाइन बस्नुस्' भनी स्पष्ट भन्दा सहकर्मीले निश्चिन्त भएर आराम गर्न पाउँछन्।)",
+        "zh": "当对方说“I had to call out sick today - really sorry for the short notice.”时的回应（明确告诉同事别看工作消息，能让他们毫无内疚感地安心休息或陪伴家人。）",
+        "ko": "\"I had to call out sick today - really sorry for the short notice.\"라고 말을 걸어왔을 때의 대답 ('연락 신경 쓰지 말고 쉬세요'라고 분명히 말해 주면 동료가 미안함 없이 쉴 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Supporting a teammate taking sick or bereavement leave",
+        "ja": "全然謝らなくていいよ！こっちでカバーするから安心して休んで。",
+        "ne": "माफी माग्नुपर्दैन - हामी तपाईंको काम सम्हालिहाल्छौँ।",
+        "zh": "完全不用道歉 - 你的班我们都顶上了，安心休息。",
+        "ko": "전혀 미안해하지 마세요. 저희가 근무 챙겨 둘게요."
+      },
+      "scene": "texting-email",
+      "seed": 118,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-r-6",
+      "en": "I'm so sorry for your loss. Take all the time you need - stay offline.",
+      "spokenText": "I'm so sorry for your loss. Take all the time you need, stay offline.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "When someone says \"I had to call out sick today - really sorry for the short notice.\" (Explicitly telling teammates to stay off Slack helps them rest without guilt.)",
+        "ja": "「I had to call out sick today - really sorry for the short notice.」と言われたときの返事（「Slackは気にせず休んでね」と添えるだけで、相手も罪悪感なく休養や家族との時間に専念できます。）",
+        "ne": "\"I had to call out sick today - really sorry for the short notice.\" भन्दा फर्काउने जवाफ ('अफलाइन बस्नुस्' भनी स्पष्ट भन्दा सहकर्मीले निश्चिन्त भएर आराम गर्न पाउँछन्।)",
+        "zh": "当对方说“I had to call out sick today - really sorry for the short notice.”时的回应（明确告诉同事别看工作消息，能让他们毫无内疚感地安心休息或陪伴家人。）",
+        "ko": "\"I had to call out sick today - really sorry for the short notice.\"라고 말을 걸어왔을 때의 대답 ('연락 신경 쓰지 말고 쉬세요'라고 분명히 말해 주면 동료가 미안함 없이 쉴 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Supporting a teammate taking sick or bereavement leave",
+        "ja": "心よりお悔やみ申し上げます。仕事のことは気にせず、必要なだけゆっくり休んでね。",
+        "ne": "तपाईंको क्षतिप्रति गहिरो दुःख लागेको छ। जति समय चाहिन्छ आरामले लिनुस् - कामको चिन्ता नलिनुस्।",
+        "zh": "听到这个消息很难过，请节哀。你需要休多久就休多久，完全别看工作消息。",
+        "ko": "정말 안타깝네요, 삼가 조의를 표합니다. 필요한 만큼 충분히 쉬시고 업무 연락은 신경 쓰지 마세요."
+      },
+      "scene": "texting-email",
+      "seed": 119,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-p-7",
+      "en": "Quick heads-up: I have a 2 PM dentist appointment, back right after.",
+      "spokenText": "Quick heads-up: I have a 2 PM dentist appointment, back right after.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Thanks for the heads-up! See you when you're back.",
+        "spokenText": "Thanks for the heads-up! See you when you're back."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "Stepping out mid-day for an appointment - Give your exact away window and when you'll be back online.",
+        "ja": "日中の通院などで一時的に抜ける時間を共有する（抜ける時刻と戻る目安をセットで伝えると周囲が動きやすくなります。）",
+        "ne": "दिउँसो डाक्टरकहाँ जान एकछिन कामबाट निस्किँदा (बाहिर रहने समय र फर्कने बेला स्पष्ट तोक्दा टिमलाई सजिलो हुन्छ।)",
+        "zh": "工作日中途外出看诊时提前打招呼（说清离开的时间点和何时恢复在线，团队配合最顺畅。）",
+        "ko": "근무 중 병원 예약으로 잠시 자리 비운다고 알리기 (자리를 비우는 시각과 복귀 예정만 짧게 적어 주면 팀원들이 일정을 맞추기 편해요.)"
+      },
+      "meaning": {
+        "en": "Stepping out mid-day for an appointment",
+        "ja": "共有です。今日2時から歯医者の予約で少し抜けますが、終わり次第すぐ戻ります。",
+        "ne": "छोटो जानकारी: दिउँसो २ बजे मेरो दाँतको डाक्टरकहाँ समय छ, सकिनेबित्तिकै फर्कन्छु।",
+        "zh": "提前说一声：我下午两点去看个牙医，结束后马上回来上线。",
+        "ko": "짧게 공유드려요. 오늘 2시에 치과 예약이 있어서 다녀온 뒤 바로 복귀할게요."
+      },
+      "scene": "texting-email",
+      "seed": 120,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-r-7",
+      "en": "Thanks for the heads-up! See you when you're back.",
+      "spokenText": "Thanks for the heads-up! See you when you're back.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sick Days & Appointments",
+        "ja": "病欠と通院の連絡",
+        "ne": "बिरामी बिदा र भेटघाट",
+        "zh": "请病假与外出看诊",
+        "ko": "병가 연락과 병원 외출"
+      },
+      "contextCue": {
+        "en": "When someone says \"Quick heads-up: I have a 2 PM dentist appointment, back right after.\" (Give your exact away window and when you'll be back online.)",
+        "ja": "「Quick heads-up: I have a 2 PM dentist appointment, back right after.」と言われたときの返事（抜ける時刻と戻る目安をセットで伝えると周囲が動きやすくなります。）",
+        "ne": "\"Quick heads-up: I have a 2 PM dentist appointment, back right after.\" भन्दा फर्काउने जवाफ (बाहिर रहने समय र फर्कने बेला स्पष्ट तोक्दा टिमलाई सजिलो हुन्छ।)",
+        "zh": "当对方说“Quick heads-up: I have a 2 PM dentist appointment, back right after.”时的回应（说清离开的时间点和何时恢复在线，团队配合最顺畅。）",
+        "ko": "\"Quick heads-up: I have a 2 PM dentist appointment, back right after.\"라고 말을 걸어왔을 때의 대답 (자리를 비우는 시각과 복귀 예정만 짧게 적어 주면 팀원들이 일정을 맞추기 편해요.)"
+      },
+      "meaning": {
+        "en": "Stepping out mid-day for an appointment",
+        "ja": "連絡ありがとう！戻ったらまたよろしくね。",
+        "ne": "जानकारीको लागि धन्यवाद! फर्किएपछि भेटौँला।",
+        "zh": "谢谢提前打招呼！回来见。",
+        "ko": "공유 고마워요! 다녀와서 봬요."
+      },
+      "scene": "texting-email",
+      "seed": 121,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-p-8",
+      "en": "Any chance you could cover my Saturday shift?",
+      "spokenText": "Any chance you could cover my Saturday shift?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I can if you're down to swap for my Tuesday!",
+        "spokenText": "I can if you're down to swap for my Tuesday!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Shift Swaps & PTO",
+        "ja": "シフト交換と有給申請",
+        "ne": "सिफ्ट साटफेर र PTO",
+        "zh": "换班与带薪假",
+        "ko": "근무 교대와 유급휴가"
+      },
+      "contextCue": {
+        "en": "Asking to cover or swap shifts fairly - Offering an even two-way trade gets a \"yes\" much faster than a one-way favor, and declining warmly preserves goodwill.",
+        "ja": "シフト代行を頼む・対等なシフト交換を提案する・温かく断る（交換条件を出すほうがOKをもらいやすく、断るときも \"or I totally would\" を添えると同僚との良好な関係を保てます。）",
+        "ne": "सिफ्ट कभर माग्दा, साट्न प्रस्ताव गर्दा वा विनम्रतापूर्वक अस्वीकार गर्दा (बराबर साटफेरको प्रस्ताव राख्दा छिटो सहमति पाइन्छ, र नम्र भई अस्वीकार गर्दा सम्बन्ध सुमधुर रहन्छ।)",
+        "zh": "请求替班、提出双向换班或温和婉拒（提出对等互换比单方面求顶班更容易答应，婉拒时补一句可惜有事能保住好交情。）",
+        "ko": "대타 부탁하기, 공평한 맞교대 제안 및 따뜻한 거절 (맞교대를 제안하면 수락 확률이 훨씬 높아지고, 거절할 때도 아쉬움을 전하면 좋은 동료 관계가 유지돼요.)"
+      },
+      "meaning": {
+        "en": "Asking to cover or swap shifts fairly",
+        "ja": "もしかして土曜の私のシフト、代わってもらえたりする？",
+        "ne": "मेरो शनिबारको सिफ्ट तिमीले सम्हालिदिन मिल्ने सम्भावना छ?",
+        "zh": "你周六有可能帮我顶一下班吗？",
+        "ko": "혹시 내 토요일 근무 대신 들어가 줄 수 있어?"
+      },
+      "scene": "texting-email",
+      "seed": 122,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l98-p-9",
+      "en": "Hey! Any chance we could swap shifts this week? I can take your Sunday if you take my Friday.",
+      "spokenText": "Hey! Any chance we could swap shifts this week? I can take your Sunday if you take my Friday.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I can if you're down to swap for my Tuesday!",
+        "spokenText": "I can if you're down to swap for my Tuesday!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Shift Swaps & PTO",
+        "ja": "シフト交換と有給申請",
+        "ne": "सिफ्ट साटफेर र PTO",
+        "zh": "换班与带薪假",
+        "ko": "근무 교대와 유급휴가"
+      },
+      "contextCue": {
+        "en": "Asking to cover or swap shifts fairly - Offering an even two-way trade gets a \"yes\" much faster than a one-way favor, and declining warmly preserves goodwill.",
+        "ja": "シフト代行を頼む・対等なシフト交換を提案する・温かく断る（交換条件を出すほうがOKをもらいやすく、断るときも \"or I totally would\" を添えると同僚との良好な関係を保てます。）",
+        "ne": "सिफ्ट कभर माग्दा, साट्न प्रस्ताव गर्दा वा विनम्रतापूर्वक अस्वीकार गर्दा (बराबर साटफेरको प्रस्ताव राख्दा छिटो सहमति पाइन्छ, र नम्र भई अस्वीकार गर्दा सम्बन्ध सुमधुर रहन्छ।)",
+        "zh": "请求替班、提出双向换班或温和婉拒（提出对等互换比单方面求顶班更容易答应，婉拒时补一句可惜有事能保住好交情。）",
+        "ko": "대타 부탁하기, 공평한 맞교대 제안 및 따뜻한 거절 (맞교대를 제안하면 수락 확률이 훨씬 높아지고, 거절할 때도 아쉬움을 전하면 좋은 동료 관계가 유지돼요.)"
+      },
+      "meaning": {
+        "en": "Asking to cover or swap shifts fairly",
+        "ja": "ねえ、今週シフト交換できたりする？金曜の私の分に入ってくれたら、日曜の分を代われるよ。",
+        "ne": "हे! यो हप्ता सिफ्ट साट्न मिल्छ कि? तिमीले मेरो शुक्रबार लिइदियौ भने म तिम्रो आइतबारको सिफ्ट गरिदिन्छु।",
+        "zh": "嘿！这周咱们能换个班吗？你帮我上周五，我可以替你上周日。",
+        "ko": "혹시 이번 주에 근무 바꿀 수 있어? 네가 내 금요일 근무 맡아 주면 내가 네 일요일 근무 들어갈게."
+      },
+      "scene": "texting-email",
+      "seed": 123,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l98-r-8",
+      "en": "I can if you're down to swap for my Tuesday!",
+      "spokenText": "I can if you're down to swap for my Tuesday!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Shift Swaps & PTO",
+        "ja": "シフト交換と有給申請",
+        "ne": "सिफ्ट साटफेर र PTO",
+        "zh": "换班与带薪假",
+        "ko": "근무 교대와 유급휴가"
+      },
+      "contextCue": {
+        "en": "When someone says \"Any chance you could cover my Saturday shift?\" (Offering an even two-way trade gets a \"yes\" much faster than a one-way favor, and declining warmly preserves goodwill.)",
+        "ja": "「Any chance you could cover my Saturday shift?」と言われたときの返事（交換条件を出すほうがOKをもらいやすく、断るときも \"or I totally would\" を添えると同僚との良好な関係を保てます。）",
+        "ne": "\"Any chance you could cover my Saturday shift?\" भन्दा फर्काउने जवाफ (बराबर साटफेरको प्रस्ताव राख्दा छिटो सहमति पाइन्छ, र नम्र भई अस्वीकार गर्दा सम्बन्ध सुमधुर रहन्छ।)",
+        "zh": "当对方说“Any chance you could cover my Saturday shift?”时的回应（提出对等互换比单方面求顶班更容易答应，婉拒时补一句可惜有事能保住好交情。）",
+        "ko": "\"Any chance you could cover my Saturday shift?\"라고 말을 걸어왔을 때의 대답 (맞교대를 제안하면 수락 확률이 훨씬 높아지고, 거절할 때도 아쉬움을 전하면 좋은 동료 관계가 유지돼요.)"
+      },
+      "meaning": {
+        "en": "Asking to cover or swap shifts fairly",
+        "ja": "火曜の私の分と交換してくれるなら入れるよ！",
+        "ne": "मेरो मंगलबारसँग साट्न तयार छौ भने त म गरिदिन्छु नि!",
+        "zh": "要是你愿意换我周二那班，我就可以！",
+        "ko": "내 화요일 근무랑 맞바꾸는 거면 가능해!"
+      },
+      "scene": "texting-email",
+      "seed": 124,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l98-r-9",
+      "en": "Ah, I'm out of town Saturday or I totally would - hope you find someone!",
+      "spokenText": "Ah, I'm out of town Saturday or I totally would, hope you find someone!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Shift Swaps & PTO",
+        "ja": "シフト交換と有給申請",
+        "ne": "सिफ्ट साटफेर र PTO",
+        "zh": "换班与带薪假",
+        "ko": "근무 교대와 유급휴가"
+      },
+      "contextCue": {
+        "en": "When someone says \"Any chance you could cover my Saturday shift?\" (Offering an even two-way trade gets a \"yes\" much faster than a one-way favor, and declining warmly preserves goodwill.)",
+        "ja": "「Any chance you could cover my Saturday shift?」と言われたときの返事（交換条件を出すほうがOKをもらいやすく、断るときも \"or I totally would\" を添えると同僚との良好な関係を保てます。）",
+        "ne": "\"Any chance you could cover my Saturday shift?\" भन्दा फर्काउने जवाफ (बराबर साटफेरको प्रस्ताव राख्दा छिटो सहमति पाइन्छ, र नम्र भई अस्वीकार गर्दा सम्बन्ध सुमधुर रहन्छ।)",
+        "zh": "当对方说“Any chance you could cover my Saturday shift?”时的回应（提出对等互换比单方面求顶班更容易答应，婉拒时补一句可惜有事能保住好交情。）",
+        "ko": "\"Any chance you could cover my Saturday shift?\"라고 말을 걸어왔을 때의 대답 (맞교대를 제안하면 수락 확률이 훨씬 높아지고, 거절할 때도 아쉬움을 전하면 좋은 동료 관계가 유지돼요.)"
+      },
+      "meaning": {
+        "en": "Asking to cover or swap shifts fairly",
+        "ja": "あー、土曜は遠出してて！いなかったら絶対代わったのに。誰か見つかるといいね！",
+        "ne": "ओहो, शनिबार म सहरबाहिर छु, नत्र त पक्कै गरिदिन्थेँ - आशा छ कोही भेटिन्छ होला!",
+        "zh": "啊，我周六不在城里，不然肯定帮了 - 希望你能顺利找到人！",
+        "ko": "아, 토요일엔 타지에 가 있어서 못 도와주겠다, 아니었으면 무조건 해 줬을 텐데! 대신할 사람 꼭 구하길 바랄게!"
+      },
+      "scene": "texting-email",
+      "seed": 125,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l98-p-10",
+      "en": "Did you get someone to cover, and did Jordan approve it?",
+      "spokenText": "Did you get someone to cover, and did Jordan approve it?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep, Sam's covering and I just tagged Jordan.",
+        "spokenText": "Yep, Sam's covering and I just tagged Jordan."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Shift Swaps & PTO",
+        "ja": "シフト交換と有給申請",
+        "ne": "सिफ्ट साटफेर र PTO",
+        "zh": "换班与带薪假",
+        "ko": "근무 교대와 유급휴가"
+      },
+      "contextCue": {
+        "en": "Confirming coverage & official schedule sign-off - Always loop in your manager so the official schedule reflects the trade.",
+        "ja": "代行担当と上司の承認が揃ったか正式に確認する（口約束だけで終わらせず、上司をメンションして公式シフト表に反映してもらいましょう。）",
+        "ne": "सिफ्ट कभर र म्यानेजरको औपचारिक स्वीकृति पक्का गर्दा (आन्तरिक सहमति मात्र नगरी म्यानेजरलाई ट्याग गरेर तालिका अपडेट गराउनु सुरक्षित हुन्छ।)",
+        "zh": "确认替班人选及主管是否正式批准改班（私下换好班后记得艾特主管确认，避免排班表没改过来产生误会。）",
+        "ko": "대타 확정 여부와 매니저의 공식 근무표 승인 확인하기 (동료끼리만 구두로 끝내지 말고 매니저를 태그해 공식 근무표까지 확정해 두세요.)"
+      },
+      "meaning": {
+        "en": "Confirming coverage & official schedule sign-off",
+        "ja": "代わりにシフトに入る人は見つかった？あとジョーダンの承認はもらった？",
+        "ne": "सिफ्ट सम्हाल्ने कोही भेटियो त, अनि जोर्डनले स्वीकृति दिए?",
+        "zh": "找到人替班了吗？Jordan 批了吗？",
+        "ko": "대신 근무할 사람은 구했어? 그리고 조던 승인도 받았어?"
+      },
+      "scene": "texting-email",
+      "seed": 126,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-r-10",
+      "en": "Yep, Sam's covering and I just tagged Jordan.",
+      "spokenText": "Yep, Sam's covering and I just tagged Jordan.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Shift Swaps & PTO",
+        "ja": "シフト交換と有給申請",
+        "ne": "सिफ्ट साटफेर र PTO",
+        "zh": "换班与带薪假",
+        "ko": "근무 교대와 유급휴가"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you get someone to cover, and did Jordan approve it?\" (Always loop in your manager so the official schedule reflects the trade.)",
+        "ja": "「Did you get someone to cover, and did Jordan approve it?」と言われたときの返事（口約束だけで終わらせず、上司をメンションして公式シフト表に反映してもらいましょう。）",
+        "ne": "\"Did you get someone to cover, and did Jordan approve it?\" भन्दा फर्काउने जवाफ (आन्तरिक सहमति मात्र नगरी म्यानेजरलाई ट्याग गरेर तालिका अपडेट गराउनु सुरक्षित हुन्छ।)",
+        "zh": "当对方说“Did you get someone to cover, and did Jordan approve it?”时的回应（私下换好班后记得艾特主管确认，避免排班表没改过来产生误会。）",
+        "ko": "\"Did you get someone to cover, and did Jordan approve it?\"라고 말을 걸어왔을 때의 대답 (동료끼리만 구두로 끝내지 말고 매니저를 태그해 공식 근무표까지 확정해 두세요.)"
+      },
+      "meaning": {
+        "en": "Confirming coverage & official schedule sign-off",
+        "ja": "うん、サムが代わってくれることになって、今ジョーダンにもメンションしたよ。",
+        "ne": "अँ, सामले हेरिदिने भएको छ र मैले भर्खरै जोर्डनलाई पनि ट्याग गरेँ।",
+        "zh": "搞定了，Sam 帮我顶班，我刚艾特了 Jordan 报备。",
+        "ko": "응, 샘이 대신 들어가기로 했고 방금 조던도 태그했어."
+      },
+      "scene": "texting-email",
+      "seed": 127,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-r-11",
+      "en": "So I'm still scheduled for morning until you confirm?",
+      "spokenText": "So I'm still scheduled for morning until you confirm?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Shift Swaps & PTO",
+        "ja": "シフト交換と有給申請",
+        "ne": "सिफ्ट साटफेर र PTO",
+        "zh": "换班与带薪假",
+        "ko": "근무 교대와 유급휴가"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you get someone to cover, and did Jordan approve it?\" (Always loop in your manager so the official schedule reflects the trade.)",
+        "ja": "「Did you get someone to cover, and did Jordan approve it?」と言われたときの返事（口約束だけで終わらせず、上司をメンションして公式シフト表に反映してもらいましょう。）",
+        "ne": "\"Did you get someone to cover, and did Jordan approve it?\" भन्दा फर्काउने जवाफ (आन्तरिक सहमति मात्र नगरी म्यानेजरलाई ट्याग गरेर तालिका अपडेट गराउनु सुरक्षित हुन्छ।)",
+        "zh": "当对方说“Did you get someone to cover, and did Jordan approve it?”时的回应（私下换好班后记得艾特主管确认，避免排班表没改过来产生误会。）",
+        "ko": "\"Did you get someone to cover, and did Jordan approve it?\"라고 말을 걸어왔을 때의 대답 (동료끼리만 구두로 끝내지 말고 매니저를 태그해 공식 근무표까지 확정해 두세요.)"
+      },
+      "meaning": {
+        "en": "Confirming coverage & official schedule sign-off",
+        "ja": "承認のご連絡をいただくまでは、予定通り午前のシフトのままでよろしいですか？",
+        "ne": "तपाईंले पक्का नगरेसम्म मेरो बिहानकै सिफ्ट कायम रहन्छ, होइन त?",
+        "zh": "在您正式确认变更之前，我还是按原定早班排班对吗？",
+        "ko": "변경 확정해 주시기 전까지는 원래대로 오전 근무로 알고 있으면 될까요?"
+      },
+      "scene": "texting-email",
+      "seed": 128,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-p-11",
+      "en": "I'm hoping to take PTO May 12th to 16th - does that work?",
+      "spokenText": "I'm hoping to take P T O May twelfth to sixteenth, does that work?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Those PTO dates look fine - just set your auto-responder before you're out.",
+        "spokenText": "Those P T O dates look fine, just set your auto responder before you're out."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Shift Swaps & PTO",
+        "ja": "シフト交換と有給申請",
+        "ne": "सिफ्ट साटफेर र PTO",
+        "zh": "换班与带薪假",
+        "ko": "근무 교대와 유급휴가"
+      },
+      "contextCue": {
+        "en": "Requesting PTO or a floating holiday ahead of time - Promising a clean hand-off doc and coverage plan makes approving your PTO effortless.",
+        "ja": "事前に有給（PTO）や自由指定休日を申請して引き継ぎを伝える（引き継ぎ資料や不在対応を先に伝えておくだけで、上司も気持ちよく有給を承認できます。）",
+        "ne": "अग्रिम PTO वा ऐच्छिक बिदा माग्दै ह्यान्ड-अफ योजना बताउँदा (बिदाअघि काम बुझाउने डकुमेन्ट तयार पार्छु भन्दा म्यानेजरलाई बिदा स्वीकृत गर्न सजिलो हुन्छ।)",
+        "zh": "提前申请带薪假或弹性假日并交代交接与自动回复（主动说明休假前会留好交接文档和自动回复，主管批假会更爽快。）",
+        "ko": "미리 유급휴가(PTO)나 선택 공휴일 신청하고 인수인계 알리기 (휴가 전에 인수인계 문서를 정리해 두겠다고 덧붙이면 매니저도 흔쾌히 승인해 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting PTO or a floating holiday ahead of time",
+        "ja": "5月12日から16日まで有給を取りたいのですが、ご都合いかがでしょうか？",
+        "ne": "म मे १२ देखि १६ सम्म PTO लिने सोचमा छु - त्यो समय मिल्छ होला?",
+        "zh": "我想在5月12号到16号休带薪假 - 那几天安排得开吗？",
+        "ko": "5월 12일부터 16일까지 유급휴가를 쓰고 싶은데 괜찮을까요?"
+      },
+      "scene": "texting-email",
+      "seed": 129,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-p-12",
+      "en": "Could I use a floating holiday next Friday? I'll put together a hand-off doc.",
+      "spokenText": "Could I use a floating holiday next Friday? I'll put together a hand-off doc.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Those PTO dates look fine - just set your auto-responder before you're out.",
+        "spokenText": "Those P T O dates look fine, just set your auto responder before you're out."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Shift Swaps & PTO",
+        "ja": "シフト交換と有給申請",
+        "ne": "सिफ्ट साटफेर र PTO",
+        "zh": "换班与带薪假",
+        "ko": "근무 교대와 유급휴가"
+      },
+      "contextCue": {
+        "en": "Requesting PTO or a floating holiday ahead of time - Promising a clean hand-off doc and coverage plan makes approving your PTO effortless.",
+        "ja": "事前に有給（PTO）や自由指定休日を申請して引き継ぎを伝える（引き継ぎ資料や不在対応を先に伝えておくだけで、上司も気持ちよく有給を承認できます。）",
+        "ne": "अग्रिम PTO वा ऐच्छिक बिदा माग्दै ह्यान्ड-अफ योजना बताउँदा (बिदाअघि काम बुझाउने डकुमेन्ट तयार पार्छु भन्दा म्यानेजरलाई बिदा स्वीकृत गर्न सजिलो हुन्छ।)",
+        "zh": "提前申请带薪假或弹性假日并交代交接与自动回复（主动说明休假前会留好交接文档和自动回复，主管批假会更爽快。）",
+        "ko": "미리 유급휴가(PTO)나 선택 공휴일 신청하고 인수인계 알리기 (휴가 전에 인수인계 문서를 정리해 두겠다고 덧붙이면 매니저도 흔쾌히 승인해 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting PTO or a floating holiday ahead of time",
+        "ja": "来週の金曜に自由指定休日を使えますか？休み前に引き継ぎ資料をまとめます。",
+        "ne": "के म अर्को शुक्रबार ऐच्छिक बिदा लिन सक्छु? म काम बुझाउने डकुमेन्ट तयार पार्नेछु।",
+        "zh": "下周五能用一天弹性假日吗？我会提前整理好交接文档。",
+        "ko": "다음 주 금요일에 선택 공휴일을 써도 될까요? 인수인계 문서는 미리 정리해 둘게요."
+      },
+      "scene": "texting-email",
+      "seed": 130,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-r-12",
+      "en": "Those PTO dates look fine - just set your auto-responder before you're out.",
+      "spokenText": "Those P T O dates look fine, just set your auto responder before you're out.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Shift Swaps & PTO",
+        "ja": "シフト交換と有給申請",
+        "ne": "सिफ्ट साटफेर र PTO",
+        "zh": "换班与带薪假",
+        "ko": "근무 교대와 유급휴가"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'm hoping to take PTO May 12th to 16th - does that work?\" (Promising a clean hand-off doc and coverage plan makes approving your PTO effortless.)",
+        "ja": "「I'm hoping to take PTO May 12th to 16th - does that work?」と言われたときの返事（引き継ぎ資料や不在対応を先に伝えておくだけで、上司も気持ちよく有給を承認できます。）",
+        "ne": "\"I'm hoping to take PTO May 12th to 16th - does that work?\" भन्दा फर्काउने जवाफ (बिदाअघि काम बुझाउने डकुमेन्ट तयार पार्छु भन्दा म्यानेजरलाई बिदा स्वीकृत गर्न सजिलो हुन्छ।)",
+        "zh": "当对方说“I'm hoping to take PTO May 12th to 16th - does that work?”时的回应（主动说明休假前会留好交接文档和自动回复，主管批假会更爽快。）",
+        "ko": "\"I'm hoping to take PTO May 12th to 16th - does that work?\"라고 말을 걸어왔을 때의 대답 (휴가 전에 인수인계 문서를 정리해 두겠다고 덧붙이면 매니저도 흔쾌히 승인해 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting PTO or a floating holiday ahead of time",
+        "ja": "その有給の日程で問題ないよ。休みに入る前に不在自動返信だけ設定しておいてね。",
+        "ne": "ती PTO मितिहरू ठीक छन् - बिदाअघि इमेलको स्वचालित उत्तर मात्र सेट गरिदिनुहोला।",
+        "zh": "那几天带薪假没问题 - 休假前记得设好邮件自动回复就行。",
+        "ko": "그 휴가 일정 괜찮아요. 나가기 전에 부재중 자동응답만 설정해 두세요."
+      },
+      "scene": "texting-email",
+      "seed": 131,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l98-r-13",
+      "en": "Approved! Throw those dates on the team calendar and share your coverage plan.",
+      "spokenText": "Approved! Throw those dates on the team calendar and share your coverage plan.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Shift Swaps & PTO",
+        "ja": "シフト交換と有給申請",
+        "ne": "सिफ्ट साटफेर र PTO",
+        "zh": "换班与带薪假",
+        "ko": "근무 교대와 유급휴가"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'm hoping to take PTO May 12th to 16th - does that work?\" (Promising a clean hand-off doc and coverage plan makes approving your PTO effortless.)",
+        "ja": "「I'm hoping to take PTO May 12th to 16th - does that work?」と言われたときの返事（引き継ぎ資料や不在対応を先に伝えておくだけで、上司も気持ちよく有給を承認できます。）",
+        "ne": "\"I'm hoping to take PTO May 12th to 16th - does that work?\" भन्दा फर्काउने जवाफ (बिदाअघि काम बुझाउने डकुमेन्ट तयार पार्छु भन्दा म्यानेजरलाई बिदा स्वीकृत गर्न सजिलो हुन्छ।)",
+        "zh": "当对方说“I'm hoping to take PTO May 12th to 16th - does that work?”时的回应（主动说明休假前会留好交接文档和自动回复，主管批假会更爽快。）",
+        "ko": "\"I'm hoping to take PTO May 12th to 16th - does that work?\"라고 말을 걸어왔을 때의 대답 (휴가 전에 인수인계 문서를 정리해 두겠다고 덧붙이면 매니저도 흔쾌히 승인해 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting PTO or a floating holiday ahead of time",
+        "ja": "承認するよ！チームカレンダーに予定を入れて、対応計画だけ共有しておいてね。",
+        "ne": "स्वीकृत भयो! टिम क्यालेन्डरमा मिति राख्नुस् र कभरेज योजना सेयर गरिदिनुस् है।",
+        "zh": "批啦！把日期填到团队日历里，再把替补安排同步一下。",
+        "ko": "승인했어요! 팀 캘린더에 일정 올리고 부재중 백업 계획만 공유해 주세요."
+      },
+      "scene": "texting-email",
+      "seed": 132,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l98-q1",
+      "prompt": {
+        "en": "You wake up with an upset stomach and fever, and need to message your manager Jordan before your workday starts. What is the best message to send?",
+        "ja": "朝起きたら胃の不調と熱があり、始業前に上司のジョーダンへ連絡する必要があります。どのメッセージが一番自然ですか？",
+        "ne": "बिहान उठ्दा पेट गडबड र ज्वरो आएको छ, र काम सुरु हुनुअघि म्यानेजर जोर्डनलाई सन्देश पठाउनुपर्नेछ। कुन सन्देश सबैभन्दा उपयुक्त हुन्छ?",
+        "zh": "你早上醒来肠胃不适还发烧，需要在上班前给主管 Jordan 发消息。发哪句最得体？",
+        "ko": "아침에 일어났더니 배탈과 열이 나서 출근 전 매니저 조던에게 메시지를 보내야 해요. 어떤 메시지가 가장 자연스러울까요?"
+      },
+      "options": [
+        "Hi Jordan, I have bad stomach cramps and threw up twice, so I cannot work today.",
+        "I am absent today due to my physical condition. Please forgive me.",
+        "Hi Jordan, I woke up feeling under the weather today and need to take a sick day.",
+        "I won't be online today, talk to you whenever I recover."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Saying \"feeling under the weather\" gives clear, professional notice without oversharing graphic symptoms.",
+        "ja": "\"feeling under the weather\" を使えば、生々しい症状を伝えすぎずにプロとして簡潔に病欠を連絡できます。",
+        "ne": "\"feeling under the weather\" भन्दा अनावश्यक शारीरिक लक्षण नसुनाई स्पष्ट र व्यावसायिक रूपमा बिरामी बिदाको खबर पुग्छ।",
+        "zh": "用 \"feeling under the weather\" 既能清晰专业地请病假，又不会透露过多令人尴尬的具体症状。",
+        "ko": "\"feeling under the weather\"라고 말하면 구체적인 증상을 과하게 밝히지 않고도 깔끔하고 프로페셔널하게 병가를 알릴 수 있어요."
+      }
+    },
+    {
+      "id": "l98-q2",
+      "prompt": {
+        "en": "Your manager replies to your sick-day note: \"Oh no, sorry you're not feeling well! Take the day to rest up.\" How do you respond?",
+        "ja": "病欠連絡に対して上司が「あらら、体調が悪いんだね。今日は一日ゆっくり休んでね」と返してくれました。どう返しますか？",
+        "ne": "तपाईंको बिरामी बिदाको सन्देशमा म्यानेजरले भन्छन्: \"Oh no, sorry you're not feeling well! Take the day to rest up.\" तपाईं कसरी जवाफ दिनुहुन्छ?",
+        "zh": "主管回复你的病假消息说：“Oh no, sorry you're not feeling well! Take the day to rest up.” 你怎么回最自然？",
+        "ko": "병가 메시지에 매니저가 \"Oh no, sorry you're not feeling well! Take the day to rest up.\"이라고 답했어요. 어떻게 답할까요?"
+      },
+      "options": [
+        "Thanks so much - I'll keep you posted on tomorrow.",
+        "I deeply apologize for causing trouble to the entire department.",
+        "Okay, I will stay logged into Slack all day anyway.",
+        "Thank you for granting official permission for my illness."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Warm thanks plus a quick promise to update them tomorrow is appreciative without sounding overly apologetic.",
+        "ja": "素直なお礼に「明日のことはまた連絡します」と一言添えると、謝りすぎず誠実な印象になります。",
+        "ne": "न्यानो धन्यवादसँगै भोलिको अवस्थाबारे खबर गर्छु भन्नु नै अत्यधिक माफी नमागी विनम्र देखिने सही तरिका हो।",
+        "zh": "真诚道谢并表示明天会同步情况，既得体又不会显得过度卑微道歉。",
+        "ko": "따뜻한 감사 인사에 내일 상황을 다시 알리겠다는 말을 덧붙이면 과하게 사과하지 않으면서도 믿음직스럽게 들려요."
+      }
+    },
+    {
+      "id": "l98-q3",
+      "prompt": {
+        "en": "A coworker texts you: \"Hey, any chance you could cover my Saturday shift?\" You can help if they take your Tuesday shift. What do you say?",
+        "ja": "同僚から「土曜のシフト代わってもらえたりする？」と連絡が来ました。火曜の自分のシフトと交換なら可能です。何と言いますか？",
+        "ne": "सहकर्मीले म्यासेज गर्छन्: \"Hey, any chance you could cover my Saturday shift?\" उनले तपाईंको मङ्गलबारको सिफ्ट लिइदिए तपाईं तयार हुनुहुन्छ। के भन्नुहुन्छ?",
+        "zh": "同事发消息问：“Hey, any chance you could cover my Saturday shift?” 如果对方能替你周二的班你就可以。你怎么说？",
+        "ko": "동료가 \"Hey, any chance you could cover my Saturday shift?\"라고 보냈어요. 동료가 내 화요일 근무를 맡아 주면 가능할 때 뭐라고 답할까요?"
+      },
+      "options": [
+        "No, unless you take my Tuesday shift first.",
+        "Covering your shift is only acceptable as a mutual exchange.",
+        "Why do you need Saturday off?",
+        "I can if you're down to swap for my Tuesday!"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"I can if you're down to swap for my Tuesday!\" sounds upbeat, cooperative, and clear about making an even trade.",
+        "ja": "\"I can if you're down to swap for my Tuesday!\" なら、協力的で明るいトーンのまま対等なシフト交換を提案できます。",
+        "ne": "\"I can if you're down to swap for my Tuesday!\" ले सकारात्मक र सहयोगी शैलीमा बराबर सिफ्ट साट्ने प्रस्ताव राख्छ।",
+        "zh": "\"I can if you're down to swap for my Tuesday!\" 语气轻松友好，又清楚提出了对等换班。",
+        "ko": "\"I can if you're down to swap for my Tuesday!\"라고 하면 밝고 협조적인 톤으로 공평한 맞교대를 제안할 수 있어요."
+      }
+    },
+    {
+      "id": "l98-q4",
+      "prompt": {
+        "en": "A shift-mate asks you to take their Saturday shift, and you are already traveling out of town that weekend. How do you decline warmly?",
+        "ja": "同僚から土曜のシフトを代わってほしいと頼まれましたが、すでに週末の旅行の予定があります。どう温かく断りますか？",
+        "ne": "एक जना सहकर्मीले शनिबारको सिफ्ट हेरिदिन आग्रह गर्छन्, तर त्यो सप्ताहान्त तपाईं सहरबाहिर घुम्न जाँदै हुनुहुन्छ। न्यानोपनका साथ कसरी मनाही गर्नुहुन्छ?",
+        "zh": "排班同事拜托你顶周六的班，但你那个周末已经安排了出城旅行。怎样温和地婉拒？",
+        "ko": "동료가 토요일 근무를 대신 맡아 달라고 부탁했는데, 이미 그 주말에 타지로 여행 일정이 있어요. 어떻게 따뜻하게 거절할까요?"
+      },
+      "options": [
+        "I cannot do that. Ask someone else.",
+        "Ah, I'm out of town Saturday or I totally would - hope you find someone!",
+        "Saturday is my scheduled rest day so that is impossible.",
+        "Maybe I can cancel my trip if nobody else replies."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"...or I totally would - hope you find someone!\" sets a clear boundary while keeping goodwill warm with your coworker.",
+        "ja": "\"...or I totally would - hope you find someone!\" を添えることで、はっきり断りつつ同僚への好意もしっかり伝わります。",
+        "ne": "\"...or I totally would - hope you find someone!\" भन्दा सहकर्मीसँगको सुमधुर सम्बन्ध कायमै राखी स्पष्ट सीमा तोक्न सकिन्छ।",
+        "zh": "加上 \"...or I totally would - hope you find someone!\" 既明确表达无法顶班，又充分保留了同事间的好感。",
+        "ko": "\"...or I totally would - hope you find someone!\"을 덧붙이면 분명하게 거절하면서도 동료와의 좋은 분위기를 지킬 수 있어요."
+      }
+    },
+    {
+      "id": "l98-q5",
+      "prompt": {
+        "en": "You want to request vacation days from May 12th to May 16th a month in advance. How do you bring it up to your manager?",
+        "ja": "1か月前に、5月12日から16日までの有給を申請したいです。上司にどう切り出しますか？",
+        "ne": "तपाईं एक महिनाअगाडि नै मे १२ देखि १६ सम्मको बिदा माग्न चाहनुहुन्छ। म्यानेजरसँग यो कुरा कसरी राख्नुहुन्छ?",
+        "zh": "你想提前一个月申请5月12号到16号的休假，怎么跟主管开口最自然？",
+        "ko": "한 달 전에 미리 5월 12일부터 16일까지 휴가를 신청하려고 해요. 매니저에게 어떻게 말을 꺼낼까요?"
+      },
+      "options": [
+        "I already booked flights for May 12th to 16th, so I won't be working.",
+        "Please grant me five days of vacation leave in May.",
+        "I'm hoping to take PTO from May 12th to 16th - does that week work on your end?",
+        "Is it ever permitted to request days off in May?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Sharing exact dates early and asking \"does that week work on your end?\" makes it easy for your manager to say yes.",
+        "ja": "早めに具体的な日程を出し、\"does that week work on your end?\" と相手の都合を確認すると承認しやすくなります。",
+        "ne": "समयमै स्पष्ट मिति तोकेर \"does that week work on your end?\" भनी सोध्दा म्यानेजरलाई स्वीकृति दिन सहज हुन्छ।",
+        "zh": "提前给出具体日期并礼貌询问 \"does that week work on your end?\"，能让主管很轻松地批准。",
+        "ko": "정확한 날짜를 미리 제시하며 \"does that week work on your end?\"라고 물어보면 매니저가 훨씬 수월하게 승인할 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 97,
+    "title": "Giving & Receiving Work Feedback Smoothly",
+    "localizedTitle": {
+      "en": "Giving & Receiving Work Feedback Smoothly",
+      "ja": "仕事のフィードバックを上手に伝える・受け取る",
+      "ne": "कामको फिडब्याक सहजै दिने र स्वीकार्ने कला",
+      "zh": "顺畅给出与接收工作反馈",
+      "ko": "업무 피드백 부드럽게 주고받기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 99,
+    "title": "1-on-1 Check-Ins & Performance Reviews",
+    "localizedTitle": {
+      "en": "1-on-1 Check-Ins & Performance Reviews",
+      "ja": "1on1ミーティングと人事評価面談",
+      "ne": "म्यानेजरसँगको १-अन-१ (1-on-1) भेट र कार्यसम्पादन समीक्षा",
+      "zh": "一对一沟通与绩效评估",
+      "ko": "1대1 미팅과 성과 리뷰"
+    }
+  }
+}

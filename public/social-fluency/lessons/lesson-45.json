@@ -1,0 +1,2826 @@
+{
+  "lessonNumber": 45,
+  "slug": "ordering-at-a-sit-down-restaurant",
+  "title": "Ordering at a Sit-Down Restaurant",
+  "localizedTitle": {
+    "en": "Ordering at a Sit-Down Restaurant",
+    "ja": "テーブルサービスのレストランで注文する",
+    "ne": "सिट-डाउन रेस्टुरेन्टमा खाना अर्डर गर्ने तरिका",
+    "zh": "在堂食正餐厅点餐",
+    "ko": "테이블 서비스 레스토랑에서 주문하기"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "A",
+  "subunitTitle": "Cafes, Restaurants, Delivery & Bars",
+  "localizedSubunitTitle": {
+    "en": "Cafes, Restaurants, Delivery & Bars",
+    "ja": "カフェ・レストラン・テイクアウト・バー",
+    "ne": "क्याफे, रेस्टुरेन्ट, डेलिभरी र बार",
+    "zh": "咖啡馆、餐厅堂食、外卖与酒吧",
+    "ko": "카페 · 레스토랑 · 포장 배달 · 바"
+  },
+  "goal": {
+    "en": "Order drinks for the table, buy an extra minute with the menu, ask for recommendations, swap sides, and check allergies clearly.",
+    "ja": "最初のドリンク注文やメニューを見る時間の確保、おすすめの聞き方、付け合わせの変更、アレルギー確認を自然にこなせるようになります。",
+    "ne": "टेबलका लागि ड्रिंक मगाउन, मेनु हेर्न थप समय माग्न, कुन परिकार मिठो छ सोध्न, साइड फेर्न र एलर्जीबारे स्पष्ट भन्न सिक्नुहोस्।",
+    "zh": "自然点整桌饮品、争取多看一会儿菜单、请服务员推荐菜品、更换配菜，并清楚确认过敏原。",
+    "ko": "테이블 음료 주문부터 메뉴 볼 시간 청하기, 메뉴 추천받기, 사이드 변경, 알레르기 확인까지 자연스럽게 해봐요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Within a minute of sitting down, your server will ask about drinks and check if you are ready to order. Knowing how to buy an extra minute, ask what is actually good, and navigate side choices lets you enjoy the meal without feeling rushed.",
+        "ja": "席に着いて1分もすると、サーバーが飲み物の注文や食事が決まったかを聞きに来ます。少し考える時間をもらう一言や、本当におすすめの料理を引き出す聞き方、付け合わせの選び方を知っておけば、焦らずゆったり食事を楽しめます。",
+        "ne": "बसेको एक मिनेटभित्रै वेटरले पिउने कुरा के लिने र अर्डरको लागि तयार हो कि भनी सोध्छन्। मेनु हेर्न एक मिनेट माग्ने, कुन परिकार साँच्चै राम्रो छ बुझ्ने र साइड छान्ने तरिका थाहा पाउँदा हतार नगरी आनन्दले खानाको मज्जा लिन सकिन्छ।",
+        "zh": "落座不到一分钟，服务员就会来问喝点什么以及是否准备好点菜。学会怎样礼貌多要一分钟看菜单、问出真正好吃的招牌菜以及更换配菜，就能从容享受整顿饭。",
+        "ko": "자리에 앉은 지 1분도 안 되어 서버가 음료를 묻고 주문할 준비가 됐는지 확인하러 와요. 시간을 조금 더 달라고 말하거나 진짜 맛있는 메뉴를 추천받고, 사이드를 바꾸는 표현을 익혀 두면 서두르지 않고 여유롭게 식사를 즐길 수 있어요."
+      }
+    ],
+    "scene": "restaurant-table",
+    "sceneFraming": "spot",
+    "seed": 45
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Restaurant Menu & Ordering Words",
+        "ja": "レストランのメニュー＆注文ワード",
+        "ne": "रेस्टुरेन्ट मेनु र अर्डर शब्दहरू",
+        "zh": "餐厅菜单与点菜词汇",
+        "ko": "레스토랑 메뉴 · 주문 필수 단어"
+      },
+      "shortTitle": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "lead": {
+        "en": "Scan starter and main course terms, cooking styles, side swaps, and water options right before your server comes over.",
+        "ja": "店員が注文を取りに来る前に、前菜やメイン、焼き加減・付け合わせの変更、お水やおかわり表現をさっと確認しましょう。",
+        "ne": "सर्भर आउनुअघि स्टार्टर र मेन खाना, पकाउने तरिका, साइड साटफेर अनि पानी र रिफिलका शब्दहरू हेर्नुहोस्।",
+        "zh": "趁服务员还没过来点菜，快速熟悉前菜主菜、火候做法、配菜替换以及点水和续杯用语。",
+        "ko": "서버가 주문을 받으러 오기 전에 전채와 메인 요리, 굽기·사이드 변경, 물과 리필 단어를 가볍게 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "restaurant-table",
+      "phraseSceneCaption": {
+        "en": "Key dining words you hear and see on sit-down menus before placing your order.",
+        "ja": "テーブルサービスのレストランで注文する前に押さえておきたいメニューやカスタマイズの基本ワードです。",
+        "ne": "सिट-डाउन रेस्टुरेन्टमा अर्डर गर्नुअघि मेनुमा देखिने र सुनिने मुख्य शब्दहरू।",
+        "zh": "在堂食餐厅点菜前，先过一遍菜单上的菜品分类、做法定制和饮品续杯高频词。",
+        "ko": "테이블 서비스 레스토랑에서 주문하기 전에 꼭 알아 두어야 할 메뉴와 맞춤 주문 핵심 단어예요."
+      },
+      "phraseSeed": 451,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l45-vocab-prep",
+          "title": {
+            "en": "Restaurant Menu & Ordering Words",
+            "ja": "レストランのメニュー＆注文ワード",
+            "ne": "रेस्टुरेन्ट मेनु र अर्डर शब्दहरू",
+            "zh": "餐厅菜单与点菜词汇",
+            "ko": "레스토랑 메뉴 · 주문 필수 단어"
+          },
+          "topicSlug": "cafe-dining",
+          "groups": [
+            {
+              "id": "l45-vp-g1",
+              "title": {
+                "en": "Menu & Specials",
+                "ja": "メニュー構成・日替わり・アレルギー",
+                "ne": "मेनु, विशेष परिकार र एलर्जी",
+                "zh": "菜单分类、今日特推与过敏原",
+                "ko": "메뉴 구성 · 스페셜 · 알레르기"
+              },
+              "items": [
+                {
+                  "id": "l45-vc-1",
+                  "en": "appetizer",
+                  "spokenText": "appetizer",
+                  "shortGloss": {
+                    "ja": "前菜",
+                    "ne": "स्टार्टर",
+                    "zh": "开胃前菜",
+                    "ko": "전채 요리"
+                  },
+                  "meaning": {
+                    "en": "a starter dish eaten before the main meal",
+                    "ja": "メイン料理の前に食べる小皿の前菜",
+                    "ne": "मुख्य खानाअघि खाइने सुरुवाती परिकार",
+                    "zh": "主菜前吃的开胃小菜",
+                    "ko": "메인 요리 전에 먹는 전채 요리"
+                  },
+                  "usageNote": {
+                    "en": "People often shorten this to \"app\" in casual talk (e.g., \"Great app choice!\").",
+                    "ja": "カジュアルな会話では \"app\" と短く言うこともよくあります（例：\"Great app choice!\"）。",
+                    "ne": "बोलचालमा मानिसहरूले यसलाई छोटकरीमा \"app\" पनि भन्छन् (जस्तै: \"Great app choice!\")।",
+                    "zh": "日常口语里常简称为 \"app\"（比如 \"Great app choice!\"）。",
+                    "ko": "일상 회화에서는 줄여서 \"app\"이라고도 자주 말해요 (예: \"Great app choice!\")."
+                  },
+                  "example": "Want to split an appetizer while we look at the menu?",
+                  "exampleSpokenText": "Want to split an appetizer while we look at the menu?",
+                  "exampleUnderline": "appetizer"
+                },
+                {
+                  "id": "l45-vc-2",
+                  "en": "entree",
+                  "spokenText": "entree",
+                  "shortGloss": {
+                    "ja": "メイン料理",
+                    "ne": "मुख्य खाना",
+                    "zh": "主菜",
+                    "ko": "메인 요리"
+                  },
+                  "meaning": {
+                    "en": "the full-sized main dish of a sit-down meal, served after starters",
+                    "ja": "前菜の後に運ばれるしっかり1人前のメインディッシュ（主菜）",
+                    "ne": "स्टार्टरपछि आउने सिट-डाउन खानाको मुख्य परिकार",
+                    "zh": "前菜之后端上来的正餐主菜",
+                    "ko": "전채 요리 다음에 나오는 든든한 1인분 메인 요리"
+                  },
+                  "example": "All entrees come with roasted veggies.",
+                  "exampleSpokenText": "All entrees come with roasted veggies.",
+                  "exampleUnderline": "entrees"
+                },
+                {
+                  "id": "l45-vp-3",
+                  "en": "special",
+                  "spokenText": "special",
+                  "shortGloss": {
+                    "ja": "本日のおすすめ",
+                    "ne": "विशेष परिकार",
+                    "zh": "今日特推",
+                    "ko": "오늘의 스페셜"
+                  },
+                  "meaning": {
+                    "en": "a dish offered only for that day or season, often listed on a chalkboard or shared by the server",
+                    "ja": "その日・その季節限定で出される特別メニュー",
+                    "ne": "त्यो दिन वा सिजनका लागि मात्र बनाइने विशेष परिकार",
+                    "zh": "当天或当季限定的特别菜品（常由服务员口头介绍或写在黑板上）",
+                    "ko": "그날이나 그 계절에만 한정으로 제공하는 특별 메뉴"
+                  },
+                  "example": "Could you tell us about tonight's specials?",
+                  "exampleSpokenText": "Could you tell us about tonight's specials?",
+                  "exampleUnderline": "specials"
+                },
+                {
+                  "id": "l45-vc-ex-1",
+                  "en": "side",
+                  "spokenText": "side",
+                  "shortGloss": {
+                    "ja": "付け合わせ",
+                    "ne": "साइड परिकार",
+                    "zh": "配菜",
+                    "ko": "사이드 메뉴"
+                  },
+                  "meaning": {
+                    "en": "a smaller dish like fries, rice, or salad served alongside your entree",
+                    "ja": "メイン料理に添えるポテト・サラダ・ご飯などの付け合わせ（サイドディッシュ）",
+                    "ne": "मुख्य खानासँगै आउने फ्राइज, भात वा सलादजस्तो सानो परिकार",
+                    "zh": "随主菜一起上桌的薯条、米饭、沙拉等小份配菜",
+                    "ko": "메인 요리에 곁들이는 감자튀김, 밥, 샐러드 등의 사이드 요리"
+                  },
+                  "example": "Each entree comes with your choice of one side.",
+                  "exampleSpokenText": "Each entree comes with your choice of one side.",
+                  "exampleUnderline": "side"
+                },
+                {
+                  "id": "l45-vp-5",
+                  "en": "allergen",
+                  "spokenText": "allergen",
+                  "shortGloss": {
+                    "ja": "アレルゲン",
+                    "ne": "एलर्जी तत्व",
+                    "zh": "过敏原",
+                    "ko": "알레르기 유발 성분"
+                  },
+                  "meaning": {
+                    "en": "an ingredient such as peanuts, dairy, shellfish, or gluten that can trigger an allergy",
+                    "ja": "ピーナッツ・乳製品・甲殻類・小麦などアレルギー反応を引き起こす食材",
+                    "ne": "बदाम, दूध, सिफुड वा गहुँजस्तो एलर्जी गराउन सक्ने सामग्री",
+                    "zh": "花生、乳制品、贝类或麸质等容易引起过敏的食材",
+                    "ko": "땅콩, 유제품, 갑각류, 글루텐처럼 알레르기를 일으킬 수 있는 재료"
+                  },
+                  "example": "Let your server know about any food allergens upfront.",
+                  "exampleSpokenText": "Let your server know about any food allergens upfront.",
+                  "exampleUnderline": "allergens"
+                }
+              ]
+            },
+            {
+              "id": "l45-vp-g2",
+              "title": {
+                "en": "Cooking & Customizing",
+                "ja": "焼き加減・カスタマイズ",
+                "ne": "पकाउने तरिका र फेरबदल",
+                "zh": "火候做法与菜品定制",
+                "ko": "조리 스타일 · 맞춤 변경"
+              },
+              "items": [
+                {
+                  "id": "l45-vp-6",
+                  "en": "medium rare",
+                  "spokenText": "medium rare",
+                  "shortGloss": {
+                    "ja": "ミディアムレア",
+                    "ne": "हल्का काँचो-पाकेको",
+                    "zh": "三分熟",
+                    "ko": "미디엄 레어"
+                  },
+                  "meaning": {
+                    "en": "steak or burger cooked warm in the center with a juicy pink-red middle",
+                    "ja": "表面はしっかり焼きつつ中心はジューシーな赤みが残る焼き加減",
+                    "ne": "बाहिर राम्ररी पाकेको तर भित्र हल्का रातो र रसिलो रहने पकाइ",
+                    "zh": "外焦里嫩、中心呈温热粉红色的牛排或汉堡火候（约三分熟）",
+                    "ko": "겉은 잘 익고 속은 촉촉한 붉은빛이 도는 굽기 정도"
+                  },
+                  "example": "Could I get the steak medium rare, please?",
+                  "exampleSpokenText": "Could I get the steak medium rare, please?",
+                  "exampleUnderline": "medium rare"
+                },
+                {
+                  "id": "l45-vp-7",
+                  "en": "crispy",
+                  "spokenText": "crispy",
+                  "shortGloss": {
+                    "ja": "カリカリに",
+                    "ne": "कुरमुरे",
+                    "zh": "脆一点",
+                    "ko": "바삭하게"
+                  },
+                  "meaning": {
+                    "en": "cooked slightly longer so the outside stays crunchy and golden",
+                    "ja": "外側がカリッと香ばしく仕上がるようにしっかり揚げたり焼いたりした状態",
+                    "ne": "बाहिरी भाग खैरो र कुरमुरे हुने गरी पकाइएको",
+                    "zh": "炸或煎得外皮金黄酥脆的口感",
+                    "ko": "겉면이 바삭바삭하고 노릇하게 익은 상태"
+                  },
+                  "example": "Could you make the fries extra crispy?",
+                  "exampleSpokenText": "Could you make the fries extra crispy?",
+                  "exampleUnderline": "crispy"
+                },
+                {
+                  "id": "l45-vp-8",
+                  "en": "dressing on the side",
+                  "spokenText": "dressing on the side",
+                  "shortGloss": {
+                    "ja": "ドレッシング別添え",
+                    "ne": "ड्रेसिङ छुट्टै",
+                    "zh": "酱汁单装",
+                    "ko": "드레싱 따로"
+                  },
+                  "meaning": {
+                    "en": "salad dressing served in a separate little cup so you can pour as much as you want",
+                    "ja": "サラダに直接かけず、小さな別容器に入れて出してもらう頼み方",
+                    "ne": "सलादमा नमिलाई सानो छुट्टै कपमा दिइने ड्रेसिङ",
+                    "zh": "把沙拉酱单独装在小杯里，方便自己控制用量也不怕泡软菜叶",
+                    "ko": "샐러드에 뿌리지 않고 작은 컵에 따로 담아 달라는 요청"
+                  },
+                  "example": "Could I have the dressing on the side?",
+                  "exampleSpokenText": "Could I have the dressing on the side?",
+                  "exampleUnderline": "dressing on the side"
+                },
+                {
+                  "id": "l45-vc-4",
+                  "en": "substitute",
+                  "spokenText": "substitute",
+                  "shortGloss": {
+                    "ja": "差し替える",
+                    "ne": "साट्नु",
+                    "zh": "替换配菜",
+                    "ko": "교체하다"
+                  },
+                  "meaning": {
+                    "en": "replace one ingredient or standard side with another choice",
+                    "ja": "セットの付け合わせや食材を別の選択肢に差し替えること",
+                    "ne": "मानक साइड वा सामग्रीको सट्टा अर्को विकल्प राख्नु",
+                    "zh": "把默认配菜或某种食材换成另一项",
+                    "ko": "기본 사이드나 재료를 다른 옵션으로 바꾸다"
+                  },
+                  "usageNote": {
+                    "en": "In casual conversation, people also commonly say \"swap\" (e.g., \"Could I swap the fries?\").",
+                    "ja": "カジュアルな会話では \"swap\" もよく使われます（例：\"Could I swap the fries?\"）。",
+                    "ne": "बोलचालमा मानिसहरूले यसको सट्टा \"swap\" पनि धेरै प्रयोग गर्छन् (जस्तै: \"Could I swap the fries?\")।",
+                    "zh": "日常口语里也常直接说 \"swap\"（比如 \"Could I swap the fries?\"）。",
+                    "ko": "편한 회화에서는 \"swap\"도 아주 자주 써요 (예: \"Could I swap the fries?\")."
+                  },
+                  "example": "Can I substitute a side salad for the fries?",
+                  "exampleSpokenText": "Can I substitute a side salad for the fries?",
+                  "exampleUnderline": "substitute"
+                }
+              ]
+            },
+            {
+              "id": "l45-vp-g3",
+              "title": {
+                "en": "Drinks & Refills",
+                "ja": "お水とドリンクのおかわり",
+                "ne": "पानी र ड्रिंक रिफिल",
+                "zh": "饮水与续杯",
+                "ko": "물 · 음료 리필"
+              },
+              "items": [
+                {
+                  "id": "l45-vp-10",
+                  "en": "sparkling vs. still",
+                  "spokenText": "sparkling versus still",
+                  "shortGloss": {
+                    "ja": "炭酸あり／なし",
+                    "ne": "ग्यास भएको वा सादा",
+                    "zh": "气泡水/纯水",
+                    "ko": "탄산수 / 일반 물"
+                  },
+                  "meaning": {
+                    "en": "carbonated bottled water with bubbles (sparkling) compared to plain flat water (still)",
+                    "ja": "炭酸入りの水（sparkling）と、炭酸なしの普通のお水（still）の選択肢",
+                    "ne": "फिज भएको पानी (sparkling) वा बिनाफिजको सादा पानी (still)",
+                    "zh": "带气泡的瓶装气泡水（sparkling）与不带气的普通矿泉水（still）",
+                    "ko": "탄산이 들어간 스파클링 워터(sparkling)와 탄산 없는 일반 물(still)"
+                  },
+                  "example": "Would you like sparkling or still water for the table?",
+                  "exampleSpokenText": "Would you like sparkling or still water for the table?",
+                  "exampleUnderline": "sparkling or still"
+                },
+                {
+                  "id": "l45-vp-11",
+                  "en": "tap water",
+                  "spokenText": "tap water",
+                  "shortGloss": {
+                    "ja": "無料の普通のお水",
+                    "ne": "सादा धाराको पानी",
+                    "zh": "免费白水",
+                    "ko": "무료 기본 물"
+                  },
+                  "meaning": {
+                    "en": "free filtered or regular dining-room water brought in glasses or a pitcher",
+                    "ja": "ボトルではなくグラスやピッチャーで無料提供される普通のお水",
+                    "ne": "बोतलको सट्टा गिलास वा जगमा निःशुल्क दिइने सामान्य खानेपानी",
+                    "zh": "餐厅免费提供、用玻璃杯或水壶装的常规饮用水（非付费瓶装水）",
+                    "ko": "병 생수가 아니라 유리잔이나 물병에 무료로 나오는 기본 식수"
+                  },
+                  "example": "Just regular tap water for the table is great, thanks!",
+                  "exampleSpokenText": "Just regular tap water for the table is great, thanks!",
+                  "exampleUnderline": "tap water"
+                },
+                {
+                  "id": "l45-vp-12",
+                  "en": "refill",
+                  "spokenText": "refill",
+                  "shortGloss": {
+                    "ja": "おかわり",
+                    "ne": "थप भर्नु",
+                    "zh": "续杯",
+                    "ko": "리필"
+                  },
+                  "meaning": {
+                    "en": "topping up your glass, usually free for tap water, iced tea, soda, and drip coffee",
+                    "ja": "飲み物のおかわりを注ぎ足してもらうこと（お水や炭酸飲料、アイスティーなどは無料が多い）",
+                    "ne": "गिलास फेरि भरिदिनु (सादा पानी, आइस टी र सोडामा प्रायः निःशुल्क हुन्छ)",
+                    "zh": "续杯添满（白水、冰茶、汽水和美式滴滤咖啡通常免费续杯）",
+                    "ko": "음료를 다시 채워 주는 것 (물, 아이스티, 탄산음료, 드립 커피는 보통 무료)"
+                  },
+                  "example": "Could I get a refill on my iced tea, please?",
+                  "exampleSpokenText": "Could I get a refill on my iced tea, please?",
+                  "exampleUnderline": "refill"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Buying Menu Time, Shared Starters & Ordering Entrees",
+        "ja": "お水・メニューを見る時間の確保・おすすめ確認・注文",
+        "ne": "पानी मगाउने, मेनु हेर्न समय लिने, स्टार्टर र मेन अर्डर गर्ने",
+        "zh": "先点水、争取看菜单时间、求推荐并点前菜主菜",
+        "ko": "물 주문, 메뉴 볼 시간 청하기, 추천 질문 & 전채·메인 주문하기"
+      },
+      "shortTitle": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "lead": {
+        "en": "Ask for tap water while you scan the menu, buy an extra minute, check specials, and order shared appetizers and entrees smoothly.",
+        "ja": "着席後のお水の頼み方から、少し時間をもらう一言、本日のおすすめの確認、シェア前菜とメインの注文まで自然な流れで練習しましょう。",
+        "ne": "टेबलमा सादा पानी मगाउन, मेनु हेर्न एकैछिन समय लिन, विशेष परिकार बुझ्न अनि स्टार्टर र मेन खाना सहजै अर्डर गर्न अभ्यास गर्नुहोस्।",
+        "zh": "练习落座后点白水、礼貌多留一分钟看菜单、打听今日特推菜，并顺畅点好分享前菜和主菜。",
+        "ko": "자리에 앉아 물을 주문하고, 메뉴 볼 시간을 조금 더 청하고, 스페셜과 추천 메뉴를 물어본 뒤 전채와 메인 요리까지 자연스럽게 주문해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "restaurant-table",
+      "phraseSceneCaption": {
+        "en": "Ordering a shared starter for the table before locking in your main entree with the server.",
+        "ja": "テーブル全員でシェアする前菜を先に頼み、続けて自分のメイン料理を注文する場面です。",
+        "ne": "सबैले बाँडेर खाने स्टार्टर मगाइसकेपछि आफ्नो मुख्य खाना अर्डर गर्दै।",
+        "zh": "先点一份供全桌分享的开胃小菜，再向服务员点好自己的主菜。",
+        "ko": "다 같이 나눠 먹을 전채 요리를 먼저 시키고 이어서 메인 요리를 주문하는 장면이에요."
+      },
+      "phraseSeed": 452,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l45-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l45-cl-1",
+              "situation": {
+                "en": "Asking for water",
+                "ja": "最初にテーブルのお水を頼む",
+                "ne": "सुरुमा टेबलका लागि पानी माग्दा",
+                "zh": "落座后先点水",
+                "ko": "먼저 물 부탁하기"
+              },
+              "promptSpeaker": "them",
+              "prompts": [
+                {
+                  "id": "l45-p-1",
+                  "en": "Can I start you off with sparkling or still water?",
+                  "spokenText": "Can I start you off with sparkling or still water?",
+                  "meaning": {
+                    "en": "Asking for water",
+                    "ja": "お水は炭酸入りとなし、どちらになさいますか？",
+                    "ne": "सुरुमा स्पार्कलिंग पानी ल्याऊँ कि सादा पानी?",
+                    "zh": "先给各位倒气泡水还是普通矿泉水？",
+                    "ko": "먼저 스파클링 워터로 드릴까요, 일반 물로 드릴까요?"
+                  }
+                },
+                {
+                  "id": "l45-p-1b",
+                  "en": "Would you like sparkling or still water?",
+                  "spokenText": "Would you like sparkling or still water?",
+                  "meaning": {
+                    "en": "Asking for water",
+                    "ja": "炭酸水と普通のお水、どちらにしますか？",
+                    "ne": "स्पार्कलिंग लिने कि सादा पानी?",
+                    "zh": "请问想喝气泡水还是普通矿泉水？",
+                    "ko": "탄산수와 일반 물 중 어느 쪽으로 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l45-r-1",
+                  "en": "Just regular tap water for the table would be great, thanks!",
+                  "spokenText": "Just regular tap water for the table would be great, thanks!",
+                  "meaning": {
+                    "en": "Asking for water",
+                    "ja": "全員分、無料の普通のお水（タップウォーター）でお願いします、ありがとう！",
+                    "ne": "टेबलका सबैलाई सादा धाराको पानी ल्याइदिँदा राम्रो हुन्थ्यो, धन्यवाद!",
+                    "zh": "先给我们全桌来普通白水就太好了，谢谢！",
+                    "ko": "테이블 인원대로 일반 물 주시면 좋겠어요, 감사합니다!"
+                  }
+                },
+                {
+                  "id": "l45-r-1b",
+                  "en": "Tap water for the table, please.",
+                  "spokenText": "Tap water for the table, please.",
+                  "meaning": {
+                    "en": "Asking for water",
+                    "ja": "みんな分、普通のお水をお願いします。",
+                    "ne": "सबैको लागि सादा पानी दिनुस् न।",
+                    "zh": "请给我们全桌来免费白水，谢谢。",
+                    "ko": "테이블 모두 일반 물로 주세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying tap water gets free glasses for the table instead of paid bottled water.",
+                "ja": "有料のボトル水ではなく普通のお水が欲しいときは tap water と言えばOKです。",
+                "ne": "शुल्क लाग्ने बोतलको पानीको सट्टा निःशुल्क खानेपानी चाहिँदा tap water भन्नुहोस्।",
+                "zh": "想要免费餐桌水直接说 tap water，就能避免点成收费的瓶装矿泉水。",
+                "ko": "유료 생수 대신 무료 식수가 필요할 땐 tap water라고 말하면 돼요."
+              }
+            },
+            {
+              "id": "l45-cl-2",
+              "situation": {
+                "en": "Asking for more time",
+                "ja": "メニューを見る時間をもう少しもらう",
+                "ne": "मेनु हेर्न थप एकैछिन समय माग्दा",
+                "zh": "请服务员再留一点看菜单的时间",
+                "ko": "메뉴 볼 시간 조금 더 청하기"
+              },
+              "promptSpeaker": "them",
+              "prompts": [
+                {
+                  "id": "l45-p-2",
+                  "en": "Are we ready to order, or need another minute?",
+                  "spokenText": "Are we ready to order, or need another minute?",
+                  "meaning": {
+                    "en": "Asking for more time",
+                    "ja": "ご注文はお決まりですか？それとももう少しお時間いりますか？",
+                    "ne": "अर्डर गर्न तयार हुनुहुन्छ कि अझै एकैछिन चाहिन्छ?",
+                    "zh": "咱们准备好点菜了吗，还是再看一会儿？",
+                    "ko": "주문하시겠어요, 아니면 시간 조금 더 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l45-r-2",
+                  "en": "Could we get just another minute? Everything looks so good.",
+                  "spokenText": "Could we get just another minute? Everything looks so good.",
+                  "meaning": {
+                    "en": "Asking for more time",
+                    "ja": "あと少しだけ時間をもらえますか？どれもすごく美味しそうで。",
+                    "ne": "अझै एकैछिन पाउन सकिन्छ? सबै परिकार एकदम मिठो देखिन्छ।",
+                    "zh": "能再给我们一分钟吗？每道菜看着都太诱人了。",
+                    "ko": "잠깐만 시간 더 주시겠어요? 다 너무 맛있어 보여서요."
+                  }
+                },
+                {
+                  "id": "l45-r-2b",
+                  "en": "We just need two more minutes, thanks!",
+                  "spokenText": "We just need two more minutes, thanks!",
+                  "meaning": {
+                    "en": "Asking for more time",
+                    "ja": "あと2分ほど見てもいいですか、ありがとうございます！",
+                    "ne": "हामीलाई अझै दुई मिनेट जति चाहिन्छ, धन्यवाद!",
+                    "zh": "再给我们两分钟就好，谢谢！",
+                    "ko": "2분 정도만 더 볼게요, 감사합니다!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l45-cl-3",
+              "situation": {
+                "en": "Asking about specials",
+                "ja": "本日のおすすめを聞く",
+                "ne": "आजको विशेष परिकारबारे सोध्दा",
+                "zh": "询问今日特别推荐菜",
+                "ko": "오늘의 스페셜 메뉴 묻기"
+              },
+              "promptSpeaker": "you",
+              "prompts": [
+                {
+                  "id": "l45-p-3",
+                  "en": "Do you have any specials tonight?",
+                  "spokenText": "Do you have any specials tonight?",
+                  "meaning": {
+                    "en": "Asking about specials",
+                    "ja": "今夜のスペシャルメニューは何かありますか？",
+                    "ne": "आज साँझको विशेष परिकार केही छ?",
+                    "zh": "请问今晚有什么特别推荐菜吗？",
+                    "ko": "오늘 저녁 스페셜 메뉴가 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l45-r-3",
+                  "en": "Tonight's special is blackened sea bass!",
+                  "spokenText": "Tonight's special is blackened sea bass!",
+                  "meaning": {
+                    "en": "Asking about specials",
+                    "ja": "今夜のスペシャルはブラックンド・シーバスですよ！",
+                    "ne": "आजको विशेष परिकार ब्ल्याकेन्ड सी बास हो!",
+                    "zh": "今晚的特推是香煎海鲈鱼！",
+                    "ko": "오늘 스페셜은 블랙큰드 농어 요리예요!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l45-cl-4",
+              "situation": {
+                "en": "Deciding between two dishes",
+                "ja": "2つの料理で迷ったときにおすすめを聞く",
+                "ne": "दुई परिकारमध्ये कुन छान्ने भनी सल्लाह माग्दा",
+                "zh": "两道菜拿不定主意时请服务员推荐",
+                "ko": "두 가지 메뉴 중 추천받기"
+              },
+              "promptSpeaker": "you",
+              "prompts": [
+                {
+                  "id": "l45-p-4",
+                  "en": "I'm torn between the pasta and the salmon - which one do you recommend?",
+                  "spokenText": "I'm torn between the pasta and the salmon, which one do you recommend?",
+                  "meaning": {
+                    "en": "Deciding between two dishes",
+                    "ja": "パスタとサーモンで迷っているんですが、どちらがおすすめですか？",
+                    "ne": "म पास्ता र साल्मनबीच दोधारमा परेँ - तपाईं कुन सिफारिस गर्नुहुन्छ?",
+                    "zh": "我在意面和三文鱼之间纠结，你更推荐哪一个？",
+                    "ko": "파스타랑 연어 중에 고민되는데 어떤 걸 추천하시나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l45-r-4",
+                  "en": "Honestly, the salmon is my favorite.",
+                  "spokenText": "Honestly, the salmon is my favorite.",
+                  "meaning": {
+                    "en": "Deciding between two dishes",
+                    "ja": "個人的にはサーモンが一番好きですね。",
+                    "ne": "साँच्चै भन्नुपर्दा, मलाई चाहिँ साल्मन नै सबैभन्दा मन पर्छ।",
+                    "zh": "说实话，三文鱼是我个人最喜欢的。",
+                    "ko": "솔직히 연어가 제일 맛있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Giving two specific choices gets an honest pick instead of \"Everything's good!\"",
+                "ja": "候補を2つに絞って聞くと、「全部美味しいですよ！」ではなく本音のおすすめが返ってきます。",
+                "ne": "दुईवटा नाम तोकेर सोध्दा \"सबै मिठो छ\" भन्नुको साटो साँच्चिकै राम्रो सल्लाह पाइन्छ।",
+                "zh": "给出两个具体选项，服务员就会给出真实建议，而不是客套说\"都好吃\"。",
+                "ko": "두 가지 메뉴를 콕 집어 물어보면 \"다 맛있어요!\" 대신 진짜 솔직한 추천을 들을 수 있어요."
+              }
+            },
+            {
+              "id": "l45-cl-5",
+              "situation": {
+                "en": "Ordering a shared starter",
+                "ja": "みんなでシェアする前菜を注文する",
+                "ne": "टेबलमा बाँडेर खाने स्टार्टर मगाउँदा",
+                "zh": "点一份全桌分享的前菜",
+                "ko": "같이 나눠 먹을 전채 요리 주문하기"
+              },
+              "promptSpeaker": "them",
+              "prompts": [
+                {
+                  "id": "l45-p-5",
+                  "en": "Any appetizers for the table?",
+                  "spokenText": "Any appetizers for the table?",
+                  "meaning": {
+                    "en": "Ordering a shared starter",
+                    "ja": "テーブルでシェアする前菜はいかがですか？",
+                    "ne": "टेबलको लागि कुनै स्टार्टर मगाउने हो?",
+                    "zh": "需要给全桌点份前菜吗？",
+                    "ko": "테이블에서 같이 드실 전채 요리도 시키시나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l45-r-5",
+                  "en": "Could we start with the calamari for the table?",
+                  "spokenText": "Could we start with the calamari for the table?",
+                  "meaning": {
+                    "en": "Ordering a shared starter",
+                    "ja": "まずみんなでシェアする用にカラマリをもらえますか？",
+                    "ne": "सुरुमा टेबलका सबैलाई हुने गरी क्यालामरी मगाउन मिल्छ?",
+                    "zh": "我们先点一份炸鱿鱼大家一起吃可以吗？",
+                    "ko": "우선 다 같이 나눠 먹게 칼라마리부터 주시겠어요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Adding \"for the table\" tells the kitchen to bring shared starters first with small plates.",
+                "ja": "\"for the table\" を添えると、取り皿付きでメインより先に出してもらえます。",
+                "ne": "\"for the table\" थप्दा किचेनले सेयर प्लेटसहित स्टार्टर पहिले ल्याइदिन्छ।",
+                "zh": "加上 \"for the table\" 厨师就会先把分享前菜和分餐小盘端上来。",
+                "ko": "\"for the table\"을 붙이면 앞접시와 함께 메인보다 먼저 내줘요."
+              }
+            },
+            {
+              "id": "l45-cl-6",
+              "situation": {
+                "en": "Ordering your entree",
+                "ja": "メイン料理と焼き加減を注文する",
+                "ne": "मुख्य खाना र पकाउने स्तर अर्डर गर्दा",
+                "zh": "点自己的主菜与指定火候",
+                "ko": "메인 요리와 굽기 주문하기"
+              },
+              "promptSpeaker": "them",
+              "prompts": [
+                {
+                  "id": "l45-p-6",
+                  "en": "And what can I get for your entree?",
+                  "spokenText": "And what can I get for your entree?",
+                  "meaning": {
+                    "en": "Ordering your entree",
+                    "ja": "メインのお料理はいかがなさいますか？",
+                    "ne": "अनि तपाईंको मुख्य खानामा के ल्याऊँ?",
+                    "zh": "那您的主菜想点什么？",
+                    "ko": "메인 요리는 어떤 걸로 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l45-r-6",
+                  "en": "For my entree, I'll do the grilled salmon.",
+                  "spokenText": "For my entree, I'll do the grilled salmon.",
+                  "meaning": {
+                    "en": "Ordering your entree",
+                    "ja": "メインはグリルドサーモンにします。",
+                    "ne": "मेन खानामा म ग्रिल्ड साल्मन लिन्छु।",
+                    "zh": "主菜我要烤三文鱼。",
+                    "ko": "메인 요리는 그릴드 연어로 할게요."
+                  }
+                },
+                {
+                  "id": "l45-r-6b",
+                  "en": "Could I get the burger medium rare, please?",
+                  "spokenText": "Could I get the burger medium rare, please?",
+                  "meaning": {
+                    "en": "Ordering your entree",
+                    "ja": "バーガーをミディアムレアでお願いできますか？",
+                    "ne": "मलाई बर्गर मिडियम रेयर पाकेको दिन मिल्छ?",
+                    "zh": "能给我来一份汉堡，三分熟吗？",
+                    "ko": "버거 미디엄 레어로 주시겠어요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "On restaurant menus, entree means the main dish rather than an appetizer.",
+                "ja": "レストランのメニューでは entree が「メイン料理」を指します。",
+                "ne": "सिट-डाउन रेस्टुरेन्टको मेनुमा entree को अर्थ मुख्य खाना हो, स्टार्टर होइन।",
+                "zh": "在正餐菜单上 entree 指的是主菜而不是开胃小菜。",
+                "ko": "식당 메뉴판에서 entree는 전채가 아니라 '메인 요리'를 뜻해요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l45-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Friday Dinner at the Bistro: Ordering Appetizers & Entrees",
+            "ja": "ビストロでの金曜ディナー：前菜とメインの注文",
+            "ne": "बिस्ट्रोमा शुक्रबारको डिनर: स्टार्टर र मेन अर्डर",
+            "zh": "小馆周五晚餐：点开胃菜与主菜",
+            "ko": "비스트로 금요일 저녁: 전채와 메인 주문하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Friday evening at a neighborhood bistro. Raju and his coworker Emma have just sat down for dinner after a busy week. Their server comes over to take their order.",
+            "ja": "金曜の夕方、近所のビストロにて。ラジュと同僚のエマが忙しい一週間を終えて席に着いたところへ、店員が注文を取りに来ました。",
+            "ne": "शुक्रबार साँझ नजिकैको बिस्ट्रोमा। व्यस्त हप्तापछि राजु र उनकी सहकर्मी एमा सँगै डिनरका लागि बसेका छन्। अर्डर लिन वेटर टेबलनेर आउँछन्।",
+            "zh": "周五傍晚在一家街角小馆。拉朱和同事艾玛忙碌了一周刚坐下来吃晚饭，服务员走过来为他们点餐。",
+            "ko": "금요일 저녁 동네 비스트로. 바쁜 한 주를 보낸 라주와 직장 동료 엠마가 자리에 앉자마자 서버가 주문을 받으러 왔습니다."
+          },
+          "turns": [
+            {
+              "id": "l45-c1-t1",
+              "who": "Server",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Are we ready to order, or need another minute?",
+              "spokenText": "Are we ready to order, or need another minute?",
+              "highlights": [],
+              "meaning": {
+                "en": "Are we ready to order, or need another minute?",
+                "ja": "ご注文はお決まりですか？それとももう少しお時間いりますか？",
+                "ne": "अर्डर गर्न तयार हुनुहुन्छ कि अझै एकैछिन चाहिन्छ?",
+                "zh": "咱们准备好点菜了吗，还是再看一会儿？",
+                "ko": "주문하시겠어요, 아니면 시간 조금 더 드릴까요?"
+              }
+            },
+            {
+              "id": "l45-c1-t2",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Ready! Could we start with the calamari for the table?",
+              "spokenText": "Ready! Could we start with the calamari for the table?",
+              "highlights": [
+                "Could we start with the calamari for the table?"
+              ],
+              "meaning": {
+                "en": "Ready! Could we start with the calamari for the table?",
+                "ja": "決まりました！まずみんなでシェアする用にカラマリをもらえますか？",
+                "ne": "तयार छौँ! सुरुमा टेबलका सबैलाई हुने गरी क्यालामरी मगाउन मिल्छ?",
+                "zh": "准备好了！我们先来一份炸鱿鱼大家一起分着吃可以吗？",
+                "ko": "네! 우선 다 같이 나눠 먹게 칼라마리부터 주시겠어요?"
+              }
+            },
+            {
+              "id": "l45-c1-t3",
+              "who": "Server",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Great app choice! And what can I get for your entree?",
+              "spokenText": "Great app choice! And what can I get for your entree?",
+              "highlights": [
+                "app",
+                "entree"
+              ],
+              "meaning": {
+                "en": "Great app choice! And what can I get for your entree?",
+                "ja": "その前菜すごく人気ですよ！メインはいかがなさいますか？",
+                "ne": "मिठो स्टार्टर छान्नुभयो! अनि मुख्य खानामा के टक्र्याऊँ?",
+                "zh": "这道前菜选得太棒了！那您的主菜要什么呢？",
+                "ko": "전채 잘 고르셨어요! 메인 요리는 뭘로 드릴까요?"
+              }
+            },
+            {
+              "id": "l45-c1-t4",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "For my entree, I'll do the grilled salmon, please!",
+              "spokenText": "For my entree, I'll do the grilled salmon, please!",
+              "highlights": [
+                "For my entree, I'll do the grilled salmon"
+              ],
+              "meaning": {
+                "en": "For my entree, I'll do the grilled salmon, please!",
+                "ja": "メインはグリルドサーモンでお願いします！",
+                "ne": "मेन खानामा मलाई ग्रिल्ड साल्मन दिनुस् न!",
+                "zh": "主菜我要烤三文鱼，谢谢！",
+                "ko": "메인 요리는 그릴드 연어로 부탁드릴게요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Swapping Sides, Customizing & Checking Food Allergies",
+        "ja": "付け合わせの変更・食感指定・アレルギー確認・おかわり",
+        "ne": "साइड साट्ने, खाना कस्टमाइज गर्ने र एलर्जी जाँच गर्ने",
+        "zh": "更换配菜、调整做法、核实过敏原与续杯",
+        "ko": "사이드 교체, 맞춤 조리, 알레르기 확인 & 리필 요청하기"
+      },
+      "shortTitle": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "lead": {
+        "en": "Pick or substitute your side, ask for crispy textures or dressing on the side, check hidden allergens, and ask for a refill.",
+        "ja": "セットの付け合わせ選びや変更、カリッと仕上げやドレッシング別添えのお願い、ソースのアレルギー確認やおかわりまで落ち着いて伝えましょう。",
+        "ne": "साइड छान्न र साट्न, कुरमुरे वा छुट्टै ड्रेसिङ माग्न, ससको एलर्जी पक्का गर्न अनि ड्रिंक रिफिल गर्न अभ्यास गर्नुहोस्।",
+        "zh": "练习挑选或替换配菜、要求做脆一点或酱汁单装、确认隐性过敏原，并自然请服务员续杯。",
+        "ko": "사이드 선택과 교체, 바삭한 조리와 드레싱 따로 요청하기, 숨은 알레르기 성분 확인과 음료 리필까지 자연스럽게 연습해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "opinion-table-chat",
+      "phraseSceneCaption": {
+        "en": "Checking whether a house sauce contains nuts or dairy and swapping regular fries for sweet potato fries.",
+        "ja": "ソースにナッツや乳製品が入っていないか確認し、セットのポテトをスイートポテトフライに変える場面です。",
+        "ne": "ससमा बदाम वा डेरी छ कि सोध्दै साधारण फ्राइजको सट्टा स्विट पोट्याटो फ्राइज रोज्दै।",
+        "zh": "向服务员确认秘制酱汁是否含坚果或乳制品，并把普通薯条换成红薯条。",
+        "ko": "소스에 견과류나 유제품이 들었는지 확인하고 감자튀김을 고구마튀김으로 바꾸는 장면이에요."
+      },
+      "phraseSeed": 453,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l45-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l45-cl-7",
+              "situation": {
+                "en": "Choosing or swapping a side",
+                "ja": "付け合わせを選ぶ・差し替える・ドレッシング別添え",
+                "ne": "साइड छान्दा वा साट्दा र ड्रेसिङ छुट्टै माग्दा",
+                "zh": "选择或替换附送配菜并定制酱汁",
+                "ko": "사이드 선택 · 교체 및 드레싱 따로 요청하기"
+              },
+              "promptSpeaker": "them",
+              "prompts": [
+                {
+                  "id": "l45-p-7",
+                  "en": "That comes with one side - fries or a side salad?",
+                  "spokenText": "That comes with one side, fries or a side salad?",
+                  "meaning": {
+                    "en": "Choosing or swapping a side",
+                    "ja": "こちらサイドが1品つきますが、ポテトとサラダどちらにしますか？",
+                    "ne": "यसमा एउटा साइड आउँछ - फ्राइज लिने कि साइड सलाद?",
+                    "zh": "这道菜配一份配菜，要薯条还是配餐沙拉？",
+                    "ko": "사이드 하나가 포함되는데 감자튀김으로 할까요, 샐러드로 할까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l45-r-7",
+                  "en": "I'll do the side salad, with the dressing on the side, please.",
+                  "spokenText": "I'll do the side salad, with the dressing on the side, please.",
+                  "meaning": {
+                    "en": "Choosing or swapping a side",
+                    "ja": "サイドサラダで、ドレッシングは別添えにしてもらえますか。",
+                    "ne": "म साइड सलाद लिन्छु, अनि ड्रेसिङ चाहिँ छुट्टै कपमा दिनुस् है।",
+                    "zh": "我要配餐沙拉，麻烦把沙拉酱单独装。",
+                    "ko": "사이드 샐러드로 하고, 드레싱은 따로 담아 주세요."
+                  }
+                },
+                {
+                  "id": "l45-r-8",
+                  "en": "Could I swap the fries for sweet potato fries?",
+                  "spokenText": "Could I swap the fries for sweet potato fries?",
+                  "meaning": {
+                    "en": "Choosing or swapping a side",
+                    "ja": "普通のポテトをスイートポテトフライに変更できますか？",
+                    "ne": "फ्राइजको सट्टा स्विट पोट्याटो फ्राइज राख्न मिल्छ?",
+                    "zh": "可以把普通薯条换成红薯条吗？",
+                    "ko": "감자튀김을 고구마튀김으로 바꿀 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l45-r-9",
+                  "en": "Could I get the fries extra crispy, or substitute roasted veggies?",
+                  "spokenText": "Could I get the fries extra crispy, or substitute roasted veggies?",
+                  "meaning": {
+                    "en": "Choosing or swapping a side",
+                    "ja": "ポテトはカリカリめに揚げてもらえますか？それか温野菜に替えられますか？",
+                    "ne": "फ्राइज अलि बढी कुरमुरे बनाइदिन वा यसको सट्टा रोस्टेड तरकारी राख्न मिल्छ?",
+                    "zh": "薯条能炸得格外酥脆吗，或者可以换成烤蔬菜吗？",
+                    "ko": "감자튀김을 아주 바삭하게 해주시거나 구운 채소로 바꿀 수 있을까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Dressing on the side\" keeps greens from getting soggy; swapping sides may cost $1-$2 extra.",
+                "ja": "ドレッシング別添えなら葉物がしんなりしません。変更に1〜2ドル追加される場合は事前に教えてくれます。",
+                "ne": "ड्रेसिङ छुट्टै माग्दा सलाद गिलो हुँदैन; साइड साट्दा १-२ डलर थप लाग्ने भए पहिले नै बताइदिन्छन्।",
+                "zh": "沙拉酱单独装能防止蔬菜泡软；如果换配菜需加 1 到 2 美元，服务员会提前说明。",
+                "ko": "드레싱을 따로 받으면 샐러드가 눅눅해지지 않아요. 사이드 변경에 1~2달러 추가될 수 있어요."
+              }
+            },
+            {
+              "id": "l45-cl-8",
+              "situation": {
+                "en": "Answering an allergy check",
+                "ja": "アレルギー確認に「あり／なし」で答える",
+                "ne": "एलर्जी जाँच प्रश्नमा जवाफ दिँदा",
+                "zh": "回应过敏原例行询问",
+                "ko": "알레르기 유무 질문에 답하기"
+              },
+              "promptSpeaker": "them",
+              "prompts": [
+                {
+                  "id": "l45-p-8",
+                  "en": "Any food allergies or allergens I should let the kitchen know about?",
+                  "spokenText": "Any food allergies or allergens I should let the kitchen know about?",
+                  "meaning": {
+                    "en": "Answering an allergy check",
+                    "ja": "キッチンに伝えておくべきアレルギーやアレルゲンはありますか？",
+                    "ne": "किचेनलाई जानकारी गराउनुपर्ने कुनै खानाको एलर्जी छ कि?",
+                    "zh": "请问有什么食物过敏原需要我提前告知后厨吗？",
+                    "ko": "주방에 미리 알려야 할 음식 알레르기나 유발 성분이 있으실까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l45-r-10",
+                  "en": "I have a peanut allergy, just to be safe.",
+                  "spokenText": "I have a peanut allergy, just to be safe.",
+                  "meaning": {
+                    "en": "Answering an allergy check",
+                    "ja": "念のためお伝えすると、ピーナッツアレルギーがあります。",
+                    "ne": "सुरक्षाको लागि भनिहालूँ, मलाई बदामको एलर्जी छ।",
+                    "zh": "安全起见跟您说一下，我对花生过敏。",
+                    "ko": "혹시 몰라 미리 말씀드리는데, 땅콩 알레르기가 있어요."
+                  }
+                },
+                {
+                  "id": "l45-r-11",
+                  "en": "Nope, all good here - no allergies!",
+                  "spokenText": "Nope, all good here, no allergies!",
+                  "meaning": {
+                    "en": "Answering an allergy check",
+                    "ja": "いいえ、みんな大丈夫です。アレルギーはありません！",
+                    "ne": "अहँ, हामी सबै ठीक छौँ - कुनै एलर्जी छैन!",
+                    "zh": "没有，我们都没问题，没有过敏忌口！",
+                    "ko": "아니요, 저희 다 괜찮아요. 알레르기 없어요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Servers ask upfront so the kitchen can flag or clear your ticket right away.",
+                "ja": "注文前に聞いてくれるのは、キッチンが伝票に注意書きを入れられるようにするためです。",
+                "ne": "सुरुमै सोध्दा किचेनले तपाईंको टिकटमा एलर्जी नोट लेख्न पाउँछ।",
+                "zh": "服务员提前确认是为了让后厨第一时间在菜单上做好过敏标记。",
+                "ko": "주문 전에 미리 물어봐야 주방에서 주문서에 알레르기 주의 표시를 남길 수 있어요."
+              }
+            },
+            {
+              "id": "l45-cl-9",
+              "situation": {
+                "en": "Checking a sauce for hidden allergens",
+                "ja": "ソースのアレルゲンや乳製品抜き対応を確認する",
+                "ne": "ससमा एलर्जी तत्व र डेरी-रहित विकल्प बुझ्दा",
+                "zh": "核实酱汁成分与无乳制品做法",
+                "ko": "소스 속 알레르기 성분 · 유제품 제외 확인하기"
+              },
+              "promptSpeaker": "you",
+              "prompts": [
+                {
+                  "id": "l45-p-9",
+                  "en": "Quick check - does that sauce have any peanuts or sesame in it?",
+                  "spokenText": "Quick check, does that sauce have any peanuts or sesame in it?",
+                  "meaning": {
+                    "en": "Checking a sauce for hidden allergens",
+                    "ja": "ちょっと確認なんですが、そのソースにピーナッツやゴマは入っていますか？",
+                    "ne": "सानो कुरा सोधूँ है - त्यो ससमा बदाम वा तिल मिसाइएको छ कि?",
+                    "zh": "想确认一下，那个酱汁里有花生或芝麻吗？",
+                    "ko": "잠깐 확인 좀 할게요. 그 소스에 땅콩이나 참깨가 들어가나요?"
+                  }
+                },
+                {
+                  "id": "l45-p-10",
+                  "en": "Is it possible to make that dairy-free?",
+                  "spokenText": "Is it possible to make that dairy-free?",
+                  "meaning": {
+                    "en": "Checking a sauce for hidden allergens",
+                    "ja": "それを乳製品抜きで作ってもらうことはできますか？",
+                    "ne": "त्यसलाई डेरी-रहित बनाउन सम्भव छ?",
+                    "zh": "那道菜可以做成不含乳制品的吗？",
+                    "ko": "그 메뉴 유제품 빼고 조리해 주실 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l45-r-12",
+                  "en": "Zero peanuts or sesame, and I'll double-check with the chef on making it dairy-free.",
+                  "spokenText": "Zero peanuts or sesame, and I'll double check with the chef on making it dairy-free.",
+                  "meaning": {
+                    "en": "Checking a sauce for hidden allergens",
+                    "ja": "ピーナッツもゴマも一切入っていませんよ。乳製品抜きにできるかもシェフに確認しますね。",
+                    "ne": "बदाम र तिल पटक्कै छैन, र डेरी-रहित बनाउन मिल्छ कि म सेफसँग पक्का गरिहाल्छु।",
+                    "zh": "完全没有花生和芝麻，是否能去掉乳制品我去和主厨再确认一下。",
+                    "ko": "땅콩이랑 참깨는 전혀 없고요, 유제품 빼고 조리되는지도 셰프한테 확인해 볼게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking calmly about specific ingredients prompts the server to double-check directly with the chef.",
+                "ja": "具体的な食材名を挙げて聞くと、サーバーもシェフに直接確認してくれます。",
+                "ne": "स्पष्ट र शान्त प्रश्न गर्दा सर्भरले सिधै सेफसँग बुझेर पक्का गरिदिन्छन्।",
+                "zh": "具体温和地追问食材，服务员会直接去向主厨核实。",
+                "ko": "구체적으로 차분하게 물어보면 서버가 주방 셰프에게 직접 확인해 줘요."
+              }
+            },
+            {
+              "id": "l45-cl-10",
+              "situation": {
+                "en": "Asking for a drink refill",
+                "ja": "食事中にドリンクのおかわりを頼む",
+                "ne": "खानाको बीचमा ड्रिंक रिफिल माग्दा",
+                "zh": "用餐中途要求续杯",
+                "ko": "식사 중 음료 리필 부탁하기"
+              },
+              "promptSpeaker": "you",
+              "prompts": [
+                {
+                  "id": "l45-p-11",
+                  "en": "Whenever you get a second, could I get a refill on my iced tea?",
+                  "spokenText": "Whenever you get a second, could I get a refill on my iced tea?",
+                  "meaning": {
+                    "en": "Asking for a drink refill",
+                    "ja": "お手すきのときでいいので、アイスティーのおかわりをもらえますか？",
+                    "ne": "तपाईंलाई फुर्सद हुँदा मेरो आइस टी रिफिल गरिदिन मिल्छ?",
+                    "zh": "等您顺手的时候，能帮我把冰茶续一下杯吗？",
+                    "ko": "잠깐 시간 되실 때 아이스티 리필 좀 해 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l45-r-13",
+                  "en": "You got it! I'll bring out a fresh refill right now.",
+                  "spokenText": "You got it! I'll bring out a fresh refill right now.",
+                  "meaning": {
+                    "en": "Asking for a drink refill",
+                    "ja": "もちろんです！今すぐ新しいおかわりをお持ちしますね。",
+                    "ne": "भइहाल्छ! म अहिल्यै अर्को भरिएको गिलास ल्याइहाल्छु।",
+                    "zh": "没问题！我马上给您续一杯新的过来。",
+                    "ko": "그럼요! 금방 새 걸로 리필해 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Drip coffee, soda, and iced tea usually include free refills at casual sit-down restaurants.",
+                "ja": "カジュアルなレストランでは、ドリップコーヒー・炭酸飲料・アイスティーはおかわり無料なことがほとんどです。",
+                "ne": "प्रायः सिट-डाउन रेस्टुरेन्टहरूमा साधारण कफी, सोडा र आइस टीमा निःशुल्क रिफिल पाइन्छ।",
+                "zh": "在休闲堂食餐厅，美式滴滤咖啡、汽水和冰茶通常都可以免费续杯。",
+                "ko": "대부분의 캐주얼 레스토랑에서는 드립 커피, 탄산음료, 아이스티 리필이 무료예요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l45-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Same Table: Checking Allergens & Upgrading Fries",
+            "ja": "同じテーブルの続き：アレルギー確認とポテトの変更",
+            "ne": "त्यही टेबलमा अगाडि: एलर्जी जाँच र फ्राइज साट्दा",
+            "zh": "同一桌继续：确认过敏原并更换薯条",
+            "ko": "같은 테이블 이어지는 이야기: 알레르기 확인과 감자튀김 변경"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "A moment later at the same table. Before sending their order to the kitchen, the server checks on sides and food allergies. Raju asks about a sauce and upgrades his fries.",
+            "ja": "少し経って、同じテーブルにて。キッチンへ注文を通す前、店員が付け合わせとアレルギーを確認します。ラジュはソースの材料を確かめ、ポテトをスイートポテトに変更します。",
+            "ne": "एकछिनपछि त्यही टेबलमा। अर्डर किचेनमा पठाउनुअघि वेटरले साइड र एलर्जीबारे सोध्छन्। राजु ससमा के छ भनी बुझ्दै फ्राइज साट्छन्।",
+            "zh": "过了一会儿，还是同一张餐桌。下单送往后厨前，服务员再次确认配菜和食物过敏。拉朱顺便问清酱汁成分，并把薯条换成了红薯条。",
+            "ko": "잠시 후 같은 테이블. 주방에 주문을 넣기 전 서버가 사이드와 음식 알레르기를 확인합니다. 라주는 소스를 체크하고 감자튀김을 바꿉니다."
+          },
+          "turns": [
+            {
+              "id": "l45-c2-t1",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Quick check - does that sauce have any peanuts or sesame in it?",
+              "spokenText": "Quick check, does that sauce have any peanuts or sesame in it?",
+              "highlights": [
+                "Quick check - does that sauce have any peanuts or sesame in it?"
+              ],
+              "meaning": {
+                "en": "Quick check - does that sauce have any peanuts or sesame in it?",
+                "ja": "ちょっと確認なんですが、そのソースにピーナッツやゴマは入っていますか？",
+                "ne": "सानो कुरा सोधूँ है - त्यो ससमा बदाम वा तिल मिसाइएको छ कि?",
+                "zh": "想确认一下，那个酱汁里有花生或芝麻吗？",
+                "ko": "잠깐 확인 좀 할게요. 그 소스에 땅콩이나 참깨가 들어가나요?"
+              }
+            },
+            {
+              "id": "l45-c2-t2",
+              "who": "Server",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Zero peanuts or sesame! And it's completely dairy-free too.",
+              "spokenText": "Zero peanuts or sesame! And it's completely dairy-free too.",
+              "highlights": [
+                "dairy-free"
+              ],
+              "meaning": {
+                "en": "Zero peanuts or sesame! And it's completely dairy-free too.",
+                "ja": "ピーナッツもゴマも一切入っていませんよ！乳製品も完全不使用です。",
+                "ne": "बदाम र तिल पटक्कै छैन! अनि यो पूरै डेरी-रहित पनि छ।",
+                "zh": "完全没有花生和芝麻！而且也是彻底不含乳制品的。",
+                "ko": "땅콩이랑 참깨 전혀 안 들어가요! 유제품도 아예 안 들어갔고요."
+              }
+            },
+            {
+              "id": "l45-c2-t3",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Awesome, I'll do that! Could I swap the fries for sweet potato fries?",
+              "spokenText": "Awesome, I'll do that! Could I swap the fries for sweet potato fries?",
+              "highlights": [
+                "Could I swap the fries for sweet potato fries?"
+              ],
+              "meaning": {
+                "en": "Awesome, I'll do that! Could I swap the fries for sweet potato fries?",
+                "ja": "よかった、それにします！ポテトをスイートポテトフライに変更できますか？",
+                "ne": "बढिया, त्यही लिन्छु! फ्राइजको सट्टा स्विट पोट्याटो फ्राइज राख्न मिल्छ?",
+                "zh": "太好了，我就要那个！可以把普通薯条换成红薯条吗？",
+                "ko": "좋네요, 그걸로 할게요! 감자튀김을 고구마튀김으로 바꿀 수 있을까요?"
+              }
+            },
+            {
+              "id": "l45-c2-t4",
+              "who": "Server",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Sure thing! I'll mark the allergy on your ticket right now.",
+              "spokenText": "Sure thing! I'll mark the allergy on your ticket right now.",
+              "highlights": [],
+              "meaning": {
+                "en": "Sure thing! I'll mark the allergy on your ticket right now.",
+                "ja": "もちろんです！今すぐ伝票にアレルギーの記載も入れておきますね。",
+                "ne": "भइहाल्छ! म अहिल्यै तपाईंको टिकटमा एलर्जी नोट पनि लेखिदिन्छु।",
+                "zh": "没问题！我现在就在您的菜单上备注好过敏提醒。",
+                "ko": "그럼요! 주문서에 알레르기 메모도 바로 남겨 둘게요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l45-vc-1",
+      "en": "Want to split an appetizer while we look at the menu?",
+      "spokenText": "Want to split an appetizer while we look at the menu?",
+      "practiceKind": "vocab",
+      "vocabWord": "appetizer",
+      "vocabWordSpoken": "appetizer",
+      "vocabShortGloss": {
+        "ja": "前菜",
+        "ne": "स्टार्टर",
+        "zh": "开胃前菜",
+        "ko": "전채 요리"
+      },
+      "vocabMeaningEn": "a starter dish eaten before the main meal",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "appetizer",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: appetizer",
+        "ja": "重要単語：appetizer",
+        "ne": "मुख्य शब्द: appetizer",
+        "zh": "核心词汇：appetizer",
+        "ko": "핵심 단어: appetizer"
+      },
+      "meaning": {
+        "en": "a starter dish eaten before the main meal",
+        "ja": "メイン料理の前に食べる小皿の前菜",
+        "ne": "मुख्य खानाअघि खाइने सुरुवाती परिकार",
+        "zh": "主菜前吃的开胃小菜",
+        "ko": "메인 요리 전에 먹는 전채 요리"
+      },
+      "scene": "restaurant-table",
+      "seed": 45,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-vc-2",
+      "en": "All entrees come with roasted veggies.",
+      "spokenText": "All entrees come with roasted veggies.",
+      "practiceKind": "vocab",
+      "vocabWord": "entree",
+      "vocabWordSpoken": "entree",
+      "vocabShortGloss": {
+        "ja": "メイン料理",
+        "ne": "मुख्य खाना",
+        "zh": "主菜",
+        "ko": "메인 요리"
+      },
+      "vocabMeaningEn": "the full-sized main dish of a sit-down meal, served after starters",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "entrees",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: entree",
+        "ja": "重要単語：entree",
+        "ne": "मुख्य शब्द: entree",
+        "zh": "核心词汇：entree",
+        "ko": "핵심 단어: entree"
+      },
+      "meaning": {
+        "en": "the full-sized main dish of a sit-down meal, served after starters",
+        "ja": "前菜の後に運ばれるしっかり1人前のメインディッシュ（主菜）",
+        "ne": "स्टार्टरपछि आउने सिट-डाउन खानाको मुख्य परिकार",
+        "zh": "前菜之后端上来的正餐主菜",
+        "ko": "전채 요리 다음에 나오는 든든한 1인분 메인 요리"
+      },
+      "scene": "restaurant-table",
+      "seed": 46,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-vp-3",
+      "en": "Could you tell us about tonight's specials?",
+      "spokenText": "Could you tell us about tonight's specials?",
+      "practiceKind": "vocab",
+      "vocabWord": "special",
+      "vocabWordSpoken": "special",
+      "vocabShortGloss": {
+        "ja": "本日のおすすめ",
+        "ne": "विशेष परिकार",
+        "zh": "今日特推",
+        "ko": "오늘의 스페셜"
+      },
+      "vocabMeaningEn": "a dish offered only for that day or season, often listed on a chalkboard or shared by the server",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "specials",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: special",
+        "ja": "重要単語：special",
+        "ne": "मुख्य शब्द: special",
+        "zh": "核心词汇：special",
+        "ko": "핵심 단어: special"
+      },
+      "meaning": {
+        "en": "a dish offered only for that day or season, often listed on a chalkboard or shared by the server",
+        "ja": "その日・その季節限定で出される特別メニュー",
+        "ne": "त्यो दिन वा सिजनका लागि मात्र बनाइने विशेष परिकार",
+        "zh": "当天或当季限定的特别菜品（常由服务员口头介绍或写在黑板上）",
+        "ko": "그날이나 그 계절에만 한정으로 제공하는 특별 메뉴"
+      },
+      "scene": "restaurant-table",
+      "seed": 47,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-vc-ex-1",
+      "en": "Each entree comes with your choice of one side.",
+      "spokenText": "Each entree comes with your choice of one side.",
+      "practiceKind": "vocab",
+      "vocabWord": "side",
+      "vocabWordSpoken": "side",
+      "vocabShortGloss": {
+        "ja": "付け合わせ",
+        "ne": "साइड परिकार",
+        "zh": "配菜",
+        "ko": "사이드 메뉴"
+      },
+      "vocabMeaningEn": "a smaller dish like fries, rice, or salad served alongside your entree",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "side",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: side",
+        "ja": "重要単語：side",
+        "ne": "मुख्य शब्द: side",
+        "zh": "核心词汇：side",
+        "ko": "핵심 단어: side"
+      },
+      "meaning": {
+        "en": "a smaller dish like fries, rice, or salad served alongside your entree",
+        "ja": "メイン料理に添えるポテト・サラダ・ご飯などの付け合わせ（サイドディッシュ）",
+        "ne": "मुख्य खानासँगै आउने फ्राइज, भात वा सलादजस्तो सानो परिकार",
+        "zh": "随主菜一起上桌的薯条、米饭、沙拉等小份配菜",
+        "ko": "메인 요리에 곁들이는 감자튀김, 밥, 샐러드 등의 사이드 요리"
+      },
+      "scene": "restaurant-table",
+      "seed": 48,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-vp-5",
+      "en": "Let your server know about any food allergens upfront.",
+      "spokenText": "Let your server know about any food allergens upfront.",
+      "practiceKind": "vocab",
+      "vocabWord": "allergen",
+      "vocabWordSpoken": "allergen",
+      "vocabShortGloss": {
+        "ja": "アレルゲン",
+        "ne": "एलर्जी तत्व",
+        "zh": "过敏原",
+        "ko": "알레르기 유발 성분"
+      },
+      "vocabMeaningEn": "an ingredient such as peanuts, dairy, shellfish, or gluten that can trigger an allergy",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "allergens",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: allergen",
+        "ja": "重要単語：allergen",
+        "ne": "मुख्य शब्द: allergen",
+        "zh": "核心词汇：allergen",
+        "ko": "핵심 단어: allergen"
+      },
+      "meaning": {
+        "en": "an ingredient such as peanuts, dairy, shellfish, or gluten that can trigger an allergy",
+        "ja": "ピーナッツ・乳製品・甲殻類・小麦などアレルギー反応を引き起こす食材",
+        "ne": "बदाम, दूध, सिफुड वा गहुँजस्तो एलर्जी गराउन सक्ने सामग्री",
+        "zh": "花生、乳制品、贝类或麸质等容易引起过敏的食材",
+        "ko": "땅콩, 유제품, 갑각류, 글루텐처럼 알레르기를 일으킬 수 있는 재료"
+      },
+      "scene": "restaurant-table",
+      "seed": 49,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-vp-6",
+      "en": "Could I get the steak medium rare, please?",
+      "spokenText": "Could I get the steak medium rare, please?",
+      "practiceKind": "vocab",
+      "vocabWord": "medium rare",
+      "vocabWordSpoken": "medium rare",
+      "vocabShortGloss": {
+        "ja": "ミディアムレア",
+        "ne": "हल्का काँचो-पाकेको",
+        "zh": "三分熟",
+        "ko": "미디엄 레어"
+      },
+      "vocabMeaningEn": "steak or burger cooked warm in the center with a juicy pink-red middle",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "medium rare",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: medium rare",
+        "ja": "重要単語：medium rare",
+        "ne": "मुख्य शब्द: medium rare",
+        "zh": "核心词汇：medium rare",
+        "ko": "핵심 단어: medium rare"
+      },
+      "meaning": {
+        "en": "steak or burger cooked warm in the center with a juicy pink-red middle",
+        "ja": "表面はしっかり焼きつつ中心はジューシーな赤みが残る焼き加減",
+        "ne": "बाहिर राम्ररी पाकेको तर भित्र हल्का रातो र रसिलो रहने पकाइ",
+        "zh": "外焦里嫩、中心呈温热粉红色的牛排或汉堡火候（约三分熟）",
+        "ko": "겉은 잘 익고 속은 촉촉한 붉은빛이 도는 굽기 정도"
+      },
+      "scene": "restaurant-table",
+      "seed": 50,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-vp-7",
+      "en": "Could you make the fries extra crispy?",
+      "spokenText": "Could you make the fries extra crispy?",
+      "practiceKind": "vocab",
+      "vocabWord": "crispy",
+      "vocabWordSpoken": "crispy",
+      "vocabShortGloss": {
+        "ja": "カリカリに",
+        "ne": "कुरमुरे",
+        "zh": "脆一点",
+        "ko": "바삭하게"
+      },
+      "vocabMeaningEn": "cooked slightly longer so the outside stays crunchy and golden",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "crispy",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: crispy",
+        "ja": "重要単語：crispy",
+        "ne": "मुख्य शब्द: crispy",
+        "zh": "核心词汇：crispy",
+        "ko": "핵심 단어: crispy"
+      },
+      "meaning": {
+        "en": "cooked slightly longer so the outside stays crunchy and golden",
+        "ja": "外側がカリッと香ばしく仕上がるようにしっかり揚げたり焼いたりした状態",
+        "ne": "बाहिरी भाग खैरो र कुरमुरे हुने गरी पकाइएको",
+        "zh": "炸或煎得外皮金黄酥脆的口感",
+        "ko": "겉면이 바삭바삭하고 노릇하게 익은 상태"
+      },
+      "scene": "restaurant-table",
+      "seed": 51,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-vp-8",
+      "en": "Could I have the dressing on the side?",
+      "spokenText": "Could I have the dressing on the side?",
+      "practiceKind": "vocab",
+      "vocabWord": "dressing on the side",
+      "vocabWordSpoken": "dressing on the side",
+      "vocabShortGloss": {
+        "ja": "ドレッシング別添え",
+        "ne": "ड्रेसिङ छुट्टै",
+        "zh": "酱汁单装",
+        "ko": "드레싱 따로"
+      },
+      "vocabMeaningEn": "salad dressing served in a separate little cup so you can pour as much as you want",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "dressing on the side",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: dressing on the side",
+        "ja": "重要単語：dressing on the side",
+        "ne": "मुख्य शब्द: dressing on the side",
+        "zh": "核心词汇：dressing on the side",
+        "ko": "핵심 단어: dressing on the side"
+      },
+      "meaning": {
+        "en": "salad dressing served in a separate little cup so you can pour as much as you want",
+        "ja": "サラダに直接かけず、小さな別容器に入れて出してもらう頼み方",
+        "ne": "सलादमा नमिलाई सानो छुट्टै कपमा दिइने ड्रेसिङ",
+        "zh": "把沙拉酱单独装在小杯里，方便自己控制用量也不怕泡软菜叶",
+        "ko": "샐러드에 뿌리지 않고 작은 컵에 따로 담아 달라는 요청"
+      },
+      "scene": "restaurant-table",
+      "seed": 52,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-vc-4",
+      "en": "Can I substitute a side salad for the fries?",
+      "spokenText": "Can I substitute a side salad for the fries?",
+      "practiceKind": "vocab",
+      "vocabWord": "substitute",
+      "vocabWordSpoken": "substitute",
+      "vocabShortGloss": {
+        "ja": "差し替える",
+        "ne": "साट्नु",
+        "zh": "替换配菜",
+        "ko": "교체하다"
+      },
+      "vocabMeaningEn": "replace one ingredient or standard side with another choice",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "substitute",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: substitute",
+        "ja": "重要単語：substitute",
+        "ne": "मुख्य शब्द: substitute",
+        "zh": "核心词汇：substitute",
+        "ko": "핵심 단어: substitute"
+      },
+      "meaning": {
+        "en": "replace one ingredient or standard side with another choice",
+        "ja": "セットの付け合わせや食材を別の選択肢に差し替えること",
+        "ne": "मानक साइड वा सामग्रीको सट्टा अर्को विकल्प राख्नु",
+        "zh": "把默认配菜或某种食材换成另一项",
+        "ko": "기본 사이드나 재료를 다른 옵션으로 바꾸다"
+      },
+      "scene": "restaurant-table",
+      "seed": 53,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-vp-10",
+      "en": "Would you like sparkling or still water for the table?",
+      "spokenText": "Would you like sparkling or still water for the table?",
+      "practiceKind": "vocab",
+      "vocabWord": "sparkling vs. still",
+      "vocabWordSpoken": "sparkling versus still",
+      "vocabShortGloss": {
+        "ja": "炭酸あり／なし",
+        "ne": "ग्यास भएको वा सादा",
+        "zh": "气泡水/纯水",
+        "ko": "탄산수 / 일반 물"
+      },
+      "vocabMeaningEn": "carbonated bottled water with bubbles (sparkling) compared to plain flat water (still)",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "sparkling or still",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sparkling vs. still",
+        "ja": "重要単語：sparkling vs. still",
+        "ne": "मुख्य शब्द: sparkling vs. still",
+        "zh": "核心词汇：sparkling vs. still",
+        "ko": "핵심 단어: sparkling vs. still"
+      },
+      "meaning": {
+        "en": "carbonated bottled water with bubbles (sparkling) compared to plain flat water (still)",
+        "ja": "炭酸入りの水（sparkling）と、炭酸なしの普通のお水（still）の選択肢",
+        "ne": "फिज भएको पानी (sparkling) वा बिनाफिजको सादा पानी (still)",
+        "zh": "带气泡的瓶装气泡水（sparkling）与不带气的普通矿泉水（still）",
+        "ko": "탄산이 들어간 스파클링 워터(sparkling)와 탄산 없는 일반 물(still)"
+      },
+      "scene": "restaurant-table",
+      "seed": 54,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-vp-11",
+      "en": "Just regular tap water for the table is great, thanks!",
+      "spokenText": "Just regular tap water for the table is great, thanks!",
+      "practiceKind": "vocab",
+      "vocabWord": "tap water",
+      "vocabWordSpoken": "tap water",
+      "vocabShortGloss": {
+        "ja": "無料の普通のお水",
+        "ne": "सादा धाराको पानी",
+        "zh": "免费白水",
+        "ko": "무료 기본 물"
+      },
+      "vocabMeaningEn": "free filtered or regular dining-room water brought in glasses or a pitcher",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "tap water",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: tap water",
+        "ja": "重要単語：tap water",
+        "ne": "मुख्य शब्द: tap water",
+        "zh": "核心词汇：tap water",
+        "ko": "핵심 단어: tap water"
+      },
+      "meaning": {
+        "en": "free filtered or regular dining-room water brought in glasses or a pitcher",
+        "ja": "ボトルではなくグラスやピッチャーで無料提供される普通のお水",
+        "ne": "बोतलको सट्टा गिलास वा जगमा निःशुल्क दिइने सामान्य खानेपानी",
+        "zh": "餐厅免费提供、用玻璃杯或水壶装的常规饮用水（非付费瓶装水）",
+        "ko": "병 생수가 아니라 유리잔이나 물병에 무료로 나오는 기본 식수"
+      },
+      "scene": "restaurant-table",
+      "seed": 55,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-vp-12",
+      "en": "Could I get a refill on my iced tea, please?",
+      "spokenText": "Could I get a refill on my iced tea, please?",
+      "practiceKind": "vocab",
+      "vocabWord": "refill",
+      "vocabWordSpoken": "refill",
+      "vocabShortGloss": {
+        "ja": "おかわり",
+        "ne": "थप भर्नु",
+        "zh": "续杯",
+        "ko": "리필"
+      },
+      "vocabMeaningEn": "topping up your glass, usually free for tap water, iced tea, soda, and drip coffee",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "refill",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Custom Words",
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: refill",
+        "ja": "重要単語：refill",
+        "ne": "मुख्य शब्द: refill",
+        "zh": "核心词汇：refill",
+        "ko": "핵심 단어: refill"
+      },
+      "meaning": {
+        "en": "topping up your glass, usually free for tap water, iced tea, soda, and drip coffee",
+        "ja": "飲み物のおかわりを注ぎ足してもらうこと（お水や炭酸飲料、アイスティーなどは無料が多い）",
+        "ne": "गिलास फेरि भरिदिनु (सादा पानी, आइस टी र सोडामा प्रायः निःशुल्क हुन्छ)",
+        "zh": "续杯添满（白水、冰茶、汽水和美式滴滤咖啡通常免费续杯）",
+        "ko": "음료를 다시 채워 주는 것 (물, 아이스티, 탄산음료, 드립 커피는 보통 무료)"
+      },
+      "scene": "restaurant-table",
+      "seed": 56,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-p-1",
+      "en": "Can I start you off with sparkling or still water?",
+      "spokenText": "Can I start you off with sparkling or still water?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Just regular tap water for the table would be great, thanks!",
+        "spokenText": "Just regular tap water for the table would be great, thanks!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "Asking for water - Saying tap water gets free glasses for the table instead of paid bottled water.",
+        "ja": "最初にテーブルのお水を頼む（有料のボトル水ではなく普通のお水が欲しいときは tap water と言えばOKです。）",
+        "ne": "सुरुमा टेबलका लागि पानी माग्दा (शुल्क लाग्ने बोतलको पानीको सट्टा निःशुल्क खानेपानी चाहिँदा tap water भन्नुहोस्।)",
+        "zh": "落座后先点水（想要免费餐桌水直接说 tap water，就能避免点成收费的瓶装矿泉水。）",
+        "ko": "먼저 물 부탁하기 (유료 생수 대신 무료 식수가 필요할 땐 tap water라고 말하면 돼요.)"
+      },
+      "meaning": {
+        "en": "Asking for water",
+        "ja": "お水は炭酸入りとなし、どちらになさいますか？",
+        "ne": "सुरुमा स्पार्कलिंग पानी ल्याऊँ कि सादा पानी?",
+        "zh": "先给各位倒气泡水还是普通矿泉水？",
+        "ko": "먼저 스파클링 워터로 드릴까요, 일반 물로 드릴까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 57,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l45-p-1b",
+      "en": "Would you like sparkling or still water?",
+      "spokenText": "Would you like sparkling or still water?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Just regular tap water for the table would be great, thanks!",
+        "spokenText": "Just regular tap water for the table would be great, thanks!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "Asking for water - Saying tap water gets free glasses for the table instead of paid bottled water.",
+        "ja": "最初にテーブルのお水を頼む（有料のボトル水ではなく普通のお水が欲しいときは tap water と言えばOKです。）",
+        "ne": "सुरुमा टेबलका लागि पानी माग्दा (शुल्क लाग्ने बोतलको पानीको सट्टा निःशुल्क खानेपानी चाहिँदा tap water भन्नुहोस्।)",
+        "zh": "落座后先点水（想要免费餐桌水直接说 tap water，就能避免点成收费的瓶装矿泉水。）",
+        "ko": "먼저 물 부탁하기 (유료 생수 대신 무료 식수가 필요할 땐 tap water라고 말하면 돼요.)"
+      },
+      "meaning": {
+        "en": "Asking for water",
+        "ja": "炭酸水と普通のお水、どちらにしますか？",
+        "ne": "स्पार्कलिंग लिने कि सादा पानी?",
+        "zh": "请问想喝气泡水还是普通矿泉水？",
+        "ko": "탄산수와 일반 물 중 어느 쪽으로 드릴까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 58,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l45-r-1",
+      "en": "Just regular tap water for the table would be great, thanks!",
+      "spokenText": "Just regular tap water for the table would be great, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "When someone says \"Can I start you off with sparkling or still water?\" (Saying tap water gets free glasses for the table instead of paid bottled water.)",
+        "ja": "「Can I start you off with sparkling or still water?」と言われたときの返事（有料のボトル水ではなく普通のお水が欲しいときは tap water と言えばOKです。）",
+        "ne": "\"Can I start you off with sparkling or still water?\" भन्दा फर्काउने जवाफ (शुल्क लाग्ने बोतलको पानीको सट्टा निःशुल्क खानेपानी चाहिँदा tap water भन्नुहोस्।)",
+        "zh": "当对方说“Can I start you off with sparkling or still water?”时的回应（想要免费餐桌水直接说 tap water，就能避免点成收费的瓶装矿泉水。）",
+        "ko": "\"Can I start you off with sparkling or still water?\"라고 말을 걸어왔을 때의 대답 (유료 생수 대신 무료 식수가 필요할 땐 tap water라고 말하면 돼요.)"
+      },
+      "meaning": {
+        "en": "Asking for water",
+        "ja": "全員分、無料の普通のお水（タップウォーター）でお願いします、ありがとう！",
+        "ne": "टेबलका सबैलाई सादा धाराको पानी ल्याइदिँदा राम्रो हुन्थ्यो, धन्यवाद!",
+        "zh": "先给我们全桌来普通白水就太好了，谢谢！",
+        "ko": "테이블 인원대로 일반 물 주시면 좋겠어요, 감사합니다!"
+      },
+      "scene": "restaurant-table",
+      "seed": 59,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l45-r-1b",
+      "en": "Tap water for the table, please.",
+      "spokenText": "Tap water for the table, please.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "When someone says \"Can I start you off with sparkling or still water?\" (Saying tap water gets free glasses for the table instead of paid bottled water.)",
+        "ja": "「Can I start you off with sparkling or still water?」と言われたときの返事（有料のボトル水ではなく普通のお水が欲しいときは tap water と言えばOKです。）",
+        "ne": "\"Can I start you off with sparkling or still water?\" भन्दा फर्काउने जवाफ (शुल्क लाग्ने बोतलको पानीको सट्टा निःशुल्क खानेपानी चाहिँदा tap water भन्नुहोस्।)",
+        "zh": "当对方说“Can I start you off with sparkling or still water?”时的回应（想要免费餐桌水直接说 tap water，就能避免点成收费的瓶装矿泉水。）",
+        "ko": "\"Can I start you off with sparkling or still water?\"라고 말을 걸어왔을 때의 대답 (유료 생수 대신 무료 식수가 필요할 땐 tap water라고 말하면 돼요.)"
+      },
+      "meaning": {
+        "en": "Asking for water",
+        "ja": "みんな分、普通のお水をお願いします。",
+        "ne": "सबैको लागि सादा पानी दिनुस् न।",
+        "zh": "请给我们全桌来免费白水，谢谢。",
+        "ko": "테이블 모두 일반 물로 주세요."
+      },
+      "scene": "restaurant-table",
+      "seed": 60,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l45-p-2",
+      "en": "Are we ready to order, or need another minute?",
+      "spokenText": "Are we ready to order, or need another minute?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Could we get just another minute? Everything looks so good.",
+        "spokenText": "Could we get just another minute? Everything looks so good."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "Asking for more time",
+        "ja": "メニューを見る時間をもう少しもらう",
+        "ne": "मेनु हेर्न थप एकैछिन समय माग्दा",
+        "zh": "请服务员再留一点看菜单的时间",
+        "ko": "메뉴 볼 시간 조금 더 청하기"
+      },
+      "meaning": {
+        "en": "Asking for more time",
+        "ja": "ご注文はお決まりですか？それとももう少しお時間いりますか？",
+        "ne": "अर्डर गर्न तयार हुनुहुन्छ कि अझै एकैछिन चाहिन्छ?",
+        "zh": "咱们准备好点菜了吗，还是再看一会儿？",
+        "ko": "주문하시겠어요, 아니면 시간 조금 더 드릴까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-r-2",
+      "en": "Could we get just another minute? Everything looks so good.",
+      "spokenText": "Could we get just another minute? Everything looks so good.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are we ready to order, or need another minute?\" (Asking for more time)",
+        "ja": "「Are we ready to order, or need another minute?」と言われたときの返事（メニューを見る時間をもう少しもらう）",
+        "ne": "\"Are we ready to order, or need another minute?\" भन्दा फर्काउने जवाफ (मेनु हेर्न थप एकैछिन समय माग्दा)",
+        "zh": "当对方说“Are we ready to order, or need another minute?”时的回应（请服务员再留一点看菜单的时间）",
+        "ko": "\"Are we ready to order, or need another minute?\"라고 말을 걸어왔을 때의 대답 (메뉴 볼 시간 조금 더 청하기)"
+      },
+      "meaning": {
+        "en": "Asking for more time",
+        "ja": "あと少しだけ時間をもらえますか？どれもすごく美味しそうで。",
+        "ne": "अझै एकैछिन पाउन सकिन्छ? सबै परिकार एकदम मिठो देखिन्छ।",
+        "zh": "能再给我们一分钟吗？每道菜看着都太诱人了。",
+        "ko": "잠깐만 시간 더 주시겠어요? 다 너무 맛있어 보여서요."
+      },
+      "scene": "restaurant-table",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-r-2b",
+      "en": "We just need two more minutes, thanks!",
+      "spokenText": "We just need two more minutes, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are we ready to order, or need another minute?\" (Asking for more time)",
+        "ja": "「Are we ready to order, or need another minute?」と言われたときの返事（メニューを見る時間をもう少しもらう）",
+        "ne": "\"Are we ready to order, or need another minute?\" भन्दा फर्काउने जवाफ (मेनु हेर्न थप एकैछिन समय माग्दा)",
+        "zh": "当对方说“Are we ready to order, or need another minute?”时的回应（请服务员再留一点看菜单的时间）",
+        "ko": "\"Are we ready to order, or need another minute?\"라고 말을 걸어왔을 때의 대답 (메뉴 볼 시간 조금 더 청하기)"
+      },
+      "meaning": {
+        "en": "Asking for more time",
+        "ja": "あと2分ほど見てもいいですか、ありがとうございます！",
+        "ne": "हामीलाई अझै दुई मिनेट जति चाहिन्छ, धन्यवाद!",
+        "zh": "再给我们两分钟就好，谢谢！",
+        "ko": "2분 정도만 더 볼게요, 감사합니다!"
+      },
+      "scene": "restaurant-table",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-p-3",
+      "en": "Do you have any specials tonight?",
+      "spokenText": "Do you have any specials tonight?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Tonight's special is blackened sea bass!",
+        "spokenText": "Tonight's special is blackened sea bass!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "Asking about specials",
+        "ja": "本日のおすすめを聞く",
+        "ne": "आजको विशेष परिकारबारे सोध्दा",
+        "zh": "询问今日特别推荐菜",
+        "ko": "오늘의 스페셜 메뉴 묻기"
+      },
+      "meaning": {
+        "en": "Asking about specials",
+        "ja": "今夜のスペシャルメニューは何かありますか？",
+        "ne": "आज साँझको विशेष परिकार केही छ?",
+        "zh": "请问今晚有什么特别推荐菜吗？",
+        "ko": "오늘 저녁 스페셜 메뉴가 있나요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-r-3",
+      "en": "Tonight's special is blackened sea bass!",
+      "spokenText": "Tonight's special is blackened sea bass!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you have any specials tonight?\" (Asking about specials)",
+        "ja": "「Do you have any specials tonight?」と言われたときの返事（本日のおすすめを聞く）",
+        "ne": "\"Do you have any specials tonight?\" भन्दा फर्काउने जवाफ (आजको विशेष परिकारबारे सोध्दा)",
+        "zh": "当对方说“Do you have any specials tonight?”时的回应（询问今日特别推荐菜）",
+        "ko": "\"Do you have any specials tonight?\"라고 말을 걸어왔을 때의 대답 (오늘의 스페셜 메뉴 묻기)"
+      },
+      "meaning": {
+        "en": "Asking about specials",
+        "ja": "今夜のスペシャルはブラックンド・シーバスですよ！",
+        "ne": "आजको विशेष परिकार ब्ल्याकेन्ड सी बास हो!",
+        "zh": "今晚的特推是香煎海鲈鱼！",
+        "ko": "오늘 스페셜은 블랙큰드 농어 요리예요!"
+      },
+      "scene": "restaurant-table",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-p-4",
+      "en": "I'm torn between the pasta and the salmon - which one do you recommend?",
+      "spokenText": "I'm torn between the pasta and the salmon, which one do you recommend?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Honestly, the salmon is my favorite.",
+        "spokenText": "Honestly, the salmon is my favorite."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "Deciding between two dishes - Giving two specific choices gets an honest pick instead of \"Everything's good!\"",
+        "ja": "2つの料理で迷ったときにおすすめを聞く（候補を2つに絞って聞くと、「全部美味しいですよ！」ではなく本音のおすすめが返ってきます。）",
+        "ne": "दुई परिकारमध्ये कुन छान्ने भनी सल्लाह माग्दा (दुईवटा नाम तोकेर सोध्दा \"सबै मिठो छ\" भन्नुको साटो साँच्चिकै राम्रो सल्लाह पाइन्छ।)",
+        "zh": "两道菜拿不定主意时请服务员推荐（给出两个具体选项，服务员就会给出真实建议，而不是客套说\"都好吃\"。）",
+        "ko": "두 가지 메뉴 중 추천받기 (두 가지 메뉴를 콕 집어 물어보면 \"다 맛있어요!\" 대신 진짜 솔직한 추천을 들을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Deciding between two dishes",
+        "ja": "パスタとサーモンで迷っているんですが、どちらがおすすめですか？",
+        "ne": "म पास्ता र साल्मनबीच दोधारमा परेँ - तपाईं कुन सिफारिस गर्नुहुन्छ?",
+        "zh": "我在意面和三文鱼之间纠结，你更推荐哪一个？",
+        "ko": "파스타랑 연어 중에 고민되는데 어떤 걸 추천하시나요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-r-4",
+      "en": "Honestly, the salmon is my favorite.",
+      "spokenText": "Honestly, the salmon is my favorite.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'm torn between the pasta and the salmon - which one do you recommend?\" (Giving two specific choices gets an honest pick instead of \"Everything's good!\")",
+        "ja": "「I'm torn between the pasta and the salmon - which one do you recommend?」と言われたときの返事（候補を2つに絞って聞くと、「全部美味しいですよ！」ではなく本音のおすすめが返ってきます。）",
+        "ne": "\"I'm torn between the pasta and the salmon - which one do you recommend?\" भन्दा फर्काउने जवाफ (दुईवटा नाम तोकेर सोध्दा \"सबै मिठो छ\" भन्नुको साटो साँच्चिकै राम्रो सल्लाह पाइन्छ।)",
+        "zh": "当对方说“I'm torn between the pasta and the salmon - which one do you recommend?”时的回应（给出两个具体选项，服务员就会给出真实建议，而不是客套说\"都好吃\"。）",
+        "ko": "\"I'm torn between the pasta and the salmon - which one do you recommend?\"라고 말을 걸어왔을 때의 대답 (두 가지 메뉴를 콕 집어 물어보면 \"다 맛있어요!\" 대신 진짜 솔직한 추천을 들을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Deciding between two dishes",
+        "ja": "個人的にはサーモンが一番好きですね。",
+        "ne": "साँच्चै भन्नुपर्दा, मलाई चाहिँ साल्मन नै सबैभन्दा मन पर्छ।",
+        "zh": "说实话，三文鱼是我个人最喜欢的。",
+        "ko": "솔직히 연어가 제일 맛있어요."
+      },
+      "scene": "restaurant-table",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-p-5",
+      "en": "Any appetizers for the table?",
+      "spokenText": "Any appetizers for the table?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Could we start with the calamari for the table?",
+        "spokenText": "Could we start with the calamari for the table?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "Ordering a shared starter - Adding \"for the table\" tells the kitchen to bring shared starters first with small plates.",
+        "ja": "みんなでシェアする前菜を注文する（\"for the table\" を添えると、取り皿付きでメインより先に出してもらえます。）",
+        "ne": "टेबलमा बाँडेर खाने स्टार्टर मगाउँदा (\"for the table\" थप्दा किचेनले सेयर प्लेटसहित स्टार्टर पहिले ल्याइदिन्छ।)",
+        "zh": "点一份全桌分享的前菜（加上 \"for the table\" 厨师就会先把分享前菜和分餐小盘端上来。）",
+        "ko": "같이 나눠 먹을 전채 요리 주문하기 (\"for the table\"을 붙이면 앞접시와 함께 메인보다 먼저 내줘요.)"
+      },
+      "meaning": {
+        "en": "Ordering a shared starter",
+        "ja": "テーブルでシェアする前菜はいかがですか？",
+        "ne": "टेबलको लागि कुनै स्टार्टर मगाउने हो?",
+        "zh": "需要给全桌点份前菜吗？",
+        "ko": "테이블에서 같이 드실 전채 요리도 시키시나요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 68,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-r-5",
+      "en": "Could we start with the calamari for the table?",
+      "spokenText": "Could we start with the calamari for the table?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "When someone says \"Any appetizers for the table?\" (Adding \"for the table\" tells the kitchen to bring shared starters first with small plates.)",
+        "ja": "「Any appetizers for the table?」と言われたときの返事（\"for the table\" を添えると、取り皿付きでメインより先に出してもらえます。）",
+        "ne": "\"Any appetizers for the table?\" भन्दा फर्काउने जवाफ (\"for the table\" थप्दा किचेनले सेयर प्लेटसहित स्टार्टर पहिले ल्याइदिन्छ।)",
+        "zh": "当对方说“Any appetizers for the table?”时的回应（加上 \"for the table\" 厨师就会先把分享前菜和分餐小盘端上来。）",
+        "ko": "\"Any appetizers for the table?\"라고 말을 걸어왔을 때의 대답 (\"for the table\"을 붙이면 앞접시와 함께 메인보다 먼저 내줘요.)"
+      },
+      "meaning": {
+        "en": "Ordering a shared starter",
+        "ja": "まずみんなでシェアする用にカラマリをもらえますか？",
+        "ne": "सुरुमा टेबलका सबैलाई हुने गरी क्यालामरी मगाउन मिल्छ?",
+        "zh": "我们先点一份炸鱿鱼大家一起吃可以吗？",
+        "ko": "우선 다 같이 나눠 먹게 칼라마리부터 주시겠어요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-p-6",
+      "en": "And what can I get for your entree?",
+      "spokenText": "And what can I get for your entree?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "For my entree, I'll do the grilled salmon.",
+        "spokenText": "For my entree, I'll do the grilled salmon."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "Ordering your entree - On restaurant menus, entree means the main dish rather than an appetizer.",
+        "ja": "メイン料理と焼き加減を注文する（レストランのメニューでは entree が「メイン料理」を指します。）",
+        "ne": "मुख्य खाना र पकाउने स्तर अर्डर गर्दा (सिट-डाउन रेस्टुरेन्टको मेनुमा entree को अर्थ मुख्य खाना हो, स्टार्टर होइन।)",
+        "zh": "点自己的主菜与指定火候（在正餐菜单上 entree 指的是主菜而不是开胃小菜。）",
+        "ko": "메인 요리와 굽기 주문하기 (식당 메뉴판에서 entree는 전채가 아니라 '메인 요리'를 뜻해요.)"
+      },
+      "meaning": {
+        "en": "Ordering your entree",
+        "ja": "メインのお料理はいかがなさいますか？",
+        "ne": "अनि तपाईंको मुख्य खानामा के ल्याऊँ?",
+        "zh": "那您的主菜想点什么？",
+        "ko": "메인 요리는 어떤 걸로 드릴까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-r-6",
+      "en": "For my entree, I'll do the grilled salmon.",
+      "spokenText": "For my entree, I'll do the grilled salmon.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "When someone says \"And what can I get for your entree?\" (On restaurant menus, entree means the main dish rather than an appetizer.)",
+        "ja": "「And what can I get for your entree?」と言われたときの返事（レストランのメニューでは entree が「メイン料理」を指します。）",
+        "ne": "\"And what can I get for your entree?\" भन्दा फर्काउने जवाफ (सिट-डाउन रेस्टुरेन्टको मेनुमा entree को अर्थ मुख्य खाना हो, स्टार्टर होइन।)",
+        "zh": "当对方说“And what can I get for your entree?”时的回应（在正餐菜单上 entree 指的是主菜而不是开胃小菜。）",
+        "ko": "\"And what can I get for your entree?\"라고 말을 걸어왔을 때의 대답 (식당 메뉴판에서 entree는 전채가 아니라 '메인 요리'를 뜻해요.)"
+      },
+      "meaning": {
+        "en": "Ordering your entree",
+        "ja": "メインはグリルドサーモンにします。",
+        "ne": "मेन खानामा म ग्रिल्ड साल्मन लिन्छु।",
+        "zh": "主菜我要烤三文鱼。",
+        "ko": "메인 요리는 그릴드 연어로 할게요."
+      },
+      "scene": "restaurant-table",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-r-6b",
+      "en": "Could I get the burger medium rare, please?",
+      "spokenText": "Could I get the burger medium rare, please?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Apps & Entrees",
+        "ja": "前菜とメインの注文",
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
+      },
+      "contextCue": {
+        "en": "When someone says \"And what can I get for your entree?\" (On restaurant menus, entree means the main dish rather than an appetizer.)",
+        "ja": "「And what can I get for your entree?」と言われたときの返事（レストランのメニューでは entree が「メイン料理」を指します。）",
+        "ne": "\"And what can I get for your entree?\" भन्दा फर्काउने जवाफ (सिट-डाउन रेस्टुरेन्टको मेनुमा entree को अर्थ मुख्य खाना हो, स्टार्टर होइन।)",
+        "zh": "当对方说“And what can I get for your entree?”时的回应（在正餐菜单上 entree 指的是主菜而不是开胃小菜。）",
+        "ko": "\"And what can I get for your entree?\"라고 말을 걸어왔을 때의 대답 (식당 메뉴판에서 entree는 전채가 아니라 '메인 요리'를 뜻해요.)"
+      },
+      "meaning": {
+        "en": "Ordering your entree",
+        "ja": "バーガーをミディアムレアでお願いできますか？",
+        "ne": "मलाई बर्गर मिडियम रेयर पाकेको दिन मिल्छ?",
+        "zh": "能给我来一份汉堡，三分熟吗？",
+        "ko": "버거 미디엄 레어로 주시겠어요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-p-7",
+      "en": "That comes with one side - fries or a side salad?",
+      "spokenText": "That comes with one side, fries or a side salad?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I'll do the side salad, with the dressing on the side, please.",
+        "spokenText": "I'll do the side salad, with the dressing on the side, please."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "contextCue": {
+        "en": "Choosing or swapping a side - \"Dressing on the side\" keeps greens from getting soggy; swapping sides may cost $1-$2 extra.",
+        "ja": "付け合わせを選ぶ・差し替える・ドレッシング別添え（ドレッシング別添えなら葉物がしんなりしません。変更に1〜2ドル追加される場合は事前に教えてくれます。）",
+        "ne": "साइड छान्दा वा साट्दा र ड्रेसिङ छुट्टै माग्दा (ड्रेसिङ छुट्टै माग्दा सलाद गिलो हुँदैन; साइड साट्दा १-२ डलर थप लाग्ने भए पहिले नै बताइदिन्छन्।)",
+        "zh": "选择或替换附送配菜并定制酱汁（沙拉酱单独装能防止蔬菜泡软；如果换配菜需加 1 到 2 美元，服务员会提前说明。）",
+        "ko": "사이드 선택 · 교체 및 드레싱 따로 요청하기 (드레싱을 따로 받으면 샐러드가 눅눅해지지 않아요. 사이드 변경에 1~2달러 추가될 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Choosing or swapping a side",
+        "ja": "こちらサイドが1品つきますが、ポテトとサラダどちらにしますか？",
+        "ne": "यसमा एउटा साइड आउँछ - फ्राइज लिने कि साइड सलाद?",
+        "zh": "这道菜配一份配菜，要薯条还是配餐沙拉？",
+        "ko": "사이드 하나가 포함되는데 감자튀김으로 할까요, 샐러드로 할까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 73,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l45-r-7",
+      "en": "I'll do the side salad, with the dressing on the side, please.",
+      "spokenText": "I'll do the side salad, with the dressing on the side, please.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "contextCue": {
+        "en": "When someone says \"That comes with one side - fries or a side salad?\" (\"Dressing on the side\" keeps greens from getting soggy; swapping sides may cost $1-$2 extra.)",
+        "ja": "「That comes with one side - fries or a side salad?」と言われたときの返事（ドレッシング別添えなら葉物がしんなりしません。変更に1〜2ドル追加される場合は事前に教えてくれます。）",
+        "ne": "\"That comes with one side - fries or a side salad?\" भन्दा फर्काउने जवाफ (ड्रेसिङ छुट्टै माग्दा सलाद गिलो हुँदैन; साइड साट्दा १-२ डलर थप लाग्ने भए पहिले नै बताइदिन्छन्।)",
+        "zh": "当对方说“That comes with one side - fries or a side salad?”时的回应（沙拉酱单独装能防止蔬菜泡软；如果换配菜需加 1 到 2 美元，服务员会提前说明。）",
+        "ko": "\"That comes with one side - fries or a side salad?\"라고 말을 걸어왔을 때의 대답 (드레싱을 따로 받으면 샐러드가 눅눅해지지 않아요. 사이드 변경에 1~2달러 추가될 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Choosing or swapping a side",
+        "ja": "サイドサラダで、ドレッシングは別添えにしてもらえますか。",
+        "ne": "म साइड सलाद लिन्छु, अनि ड्रेसिङ चाहिँ छुट्टै कपमा दिनुस् है।",
+        "zh": "我要配餐沙拉，麻烦把沙拉酱单独装。",
+        "ko": "사이드 샐러드로 하고, 드레싱은 따로 담아 주세요."
+      },
+      "scene": "restaurant-table",
+      "seed": 74,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l45-r-8",
+      "en": "Could I swap the fries for sweet potato fries?",
+      "spokenText": "Could I swap the fries for sweet potato fries?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "contextCue": {
+        "en": "When someone says \"That comes with one side - fries or a side salad?\" (\"Dressing on the side\" keeps greens from getting soggy; swapping sides may cost $1-$2 extra.)",
+        "ja": "「That comes with one side - fries or a side salad?」と言われたときの返事（ドレッシング別添えなら葉物がしんなりしません。変更に1〜2ドル追加される場合は事前に教えてくれます。）",
+        "ne": "\"That comes with one side - fries or a side salad?\" भन्दा फर्काउने जवाफ (ड्रेसिङ छुट्टै माग्दा सलाद गिलो हुँदैन; साइड साट्दा १-२ डलर थप लाग्ने भए पहिले नै बताइदिन्छन्।)",
+        "zh": "当对方说“That comes with one side - fries or a side salad?”时的回应（沙拉酱单独装能防止蔬菜泡软；如果换配菜需加 1 到 2 美元，服务员会提前说明。）",
+        "ko": "\"That comes with one side - fries or a side salad?\"라고 말을 걸어왔을 때의 대답 (드레싱을 따로 받으면 샐러드가 눅눅해지지 않아요. 사이드 변경에 1~2달러 추가될 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Choosing or swapping a side",
+        "ja": "普通のポテトをスイートポテトフライに変更できますか？",
+        "ne": "फ्राइजको सट्टा स्विट पोट्याटो फ्राइज राख्न मिल्छ?",
+        "zh": "可以把普通薯条换成红薯条吗？",
+        "ko": "감자튀김을 고구마튀김으로 바꿀 수 있을까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 75,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l45-r-9",
+      "en": "Could I get the fries extra crispy, or substitute roasted veggies?",
+      "spokenText": "Could I get the fries extra crispy, or substitute roasted veggies?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "contextCue": {
+        "en": "When someone says \"That comes with one side - fries or a side salad?\" (\"Dressing on the side\" keeps greens from getting soggy; swapping sides may cost $1-$2 extra.)",
+        "ja": "「That comes with one side - fries or a side salad?」と言われたときの返事（ドレッシング別添えなら葉物がしんなりしません。変更に1〜2ドル追加される場合は事前に教えてくれます。）",
+        "ne": "\"That comes with one side - fries or a side salad?\" भन्दा फर्काउने जवाफ (ड्रेसिङ छुट्टै माग्दा सलाद गिलो हुँदैन; साइड साट्दा १-२ डलर थप लाग्ने भए पहिले नै बताइदिन्छन्।)",
+        "zh": "当对方说“That comes with one side - fries or a side salad?”时的回应（沙拉酱单独装能防止蔬菜泡软；如果换配菜需加 1 到 2 美元，服务员会提前说明。）",
+        "ko": "\"That comes with one side - fries or a side salad?\"라고 말을 걸어왔을 때의 대답 (드레싱을 따로 받으면 샐러드가 눅눅해지지 않아요. 사이드 변경에 1~2달러 추가될 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Choosing or swapping a side",
+        "ja": "ポテトはカリカリめに揚げてもらえますか？それか温野菜に替えられますか？",
+        "ne": "फ्राइज अलि बढी कुरमुरे बनाइदिन वा यसको सट्टा रोस्टेड तरकारी राख्न मिल्छ?",
+        "zh": "薯条能炸得格外酥脆吗，或者可以换成烤蔬菜吗？",
+        "ko": "감자튀김을 아주 바삭하게 해주시거나 구운 채소로 바꿀 수 있을까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 76,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l45-p-8",
+      "en": "Any food allergies or allergens I should let the kitchen know about?",
+      "spokenText": "Any food allergies or allergens I should let the kitchen know about?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I have a peanut allergy, just to be safe.",
+        "spokenText": "I have a peanut allergy, just to be safe."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "contextCue": {
+        "en": "Answering an allergy check - Servers ask upfront so the kitchen can flag or clear your ticket right away.",
+        "ja": "アレルギー確認に「あり／なし」で答える（注文前に聞いてくれるのは、キッチンが伝票に注意書きを入れられるようにするためです。）",
+        "ne": "एलर्जी जाँच प्रश्नमा जवाफ दिँदा (सुरुमै सोध्दा किचेनले तपाईंको टिकटमा एलर्जी नोट लेख्न पाउँछ।)",
+        "zh": "回应过敏原例行询问（服务员提前确认是为了让后厨第一时间在菜单上做好过敏标记。）",
+        "ko": "알레르기 유무 질문에 답하기 (주문 전에 미리 물어봐야 주방에서 주문서에 알레르기 주의 표시를 남길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Answering an allergy check",
+        "ja": "キッチンに伝えておくべきアレルギーやアレルゲンはありますか？",
+        "ne": "किचेनलाई जानकारी गराउनुपर्ने कुनै खानाको एलर्जी छ कि?",
+        "zh": "请问有什么食物过敏原需要我提前告知后厨吗？",
+        "ko": "주방에 미리 알려야 할 음식 알레르기나 유발 성분이 있으실까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-r-10",
+      "en": "I have a peanut allergy, just to be safe.",
+      "spokenText": "I have a peanut allergy, just to be safe.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Any food allergies or allergens I should let the kitchen know about?\" (Servers ask upfront so the kitchen can flag or clear your ticket right away.)",
+        "ja": "「Any food allergies or allergens I should let the kitchen know about?」と言われたときの返事（注文前に聞いてくれるのは、キッチンが伝票に注意書きを入れられるようにするためです。）",
+        "ne": "\"Any food allergies or allergens I should let the kitchen know about?\" भन्दा फर्काउने जवाफ (सुरुमै सोध्दा किचेनले तपाईंको टिकटमा एलर्जी नोट लेख्न पाउँछ।)",
+        "zh": "当对方说“Any food allergies or allergens I should let the kitchen know about?”时的回应（服务员提前确认是为了让后厨第一时间在菜单上做好过敏标记。）",
+        "ko": "\"Any food allergies or allergens I should let the kitchen know about?\"라고 말을 걸어왔을 때의 대답 (주문 전에 미리 물어봐야 주방에서 주문서에 알레르기 주의 표시를 남길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Answering an allergy check",
+        "ja": "念のためお伝えすると、ピーナッツアレルギーがあります。",
+        "ne": "सुरक्षाको लागि भनिहालूँ, मलाई बदामको एलर्जी छ।",
+        "zh": "安全起见跟您说一下，我对花生过敏。",
+        "ko": "혹시 몰라 미리 말씀드리는데, 땅콩 알레르기가 있어요."
+      },
+      "scene": "restaurant-table",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-r-11",
+      "en": "Nope, all good here - no allergies!",
+      "spokenText": "Nope, all good here, no allergies!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Any food allergies or allergens I should let the kitchen know about?\" (Servers ask upfront so the kitchen can flag or clear your ticket right away.)",
+        "ja": "「Any food allergies or allergens I should let the kitchen know about?」と言われたときの返事（注文前に聞いてくれるのは、キッチンが伝票に注意書きを入れられるようにするためです。）",
+        "ne": "\"Any food allergies or allergens I should let the kitchen know about?\" भन्दा फर्काउने जवाफ (सुरुमै सोध्दा किचेनले तपाईंको टिकटमा एलर्जी नोट लेख्न पाउँछ।)",
+        "zh": "当对方说“Any food allergies or allergens I should let the kitchen know about?”时的回应（服务员提前确认是为了让后厨第一时间在菜单上做好过敏标记。）",
+        "ko": "\"Any food allergies or allergens I should let the kitchen know about?\"라고 말을 걸어왔을 때의 대답 (주문 전에 미리 물어봐야 주방에서 주문서에 알레르기 주의 표시를 남길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Answering an allergy check",
+        "ja": "いいえ、みんな大丈夫です。アレルギーはありません！",
+        "ne": "अहँ, हामी सबै ठीक छौँ - कुनै एलर्जी छैन!",
+        "zh": "没有，我们都没问题，没有过敏忌口！",
+        "ko": "아니요, 저희 다 괜찮아요. 알레르기 없어요!"
+      },
+      "scene": "restaurant-table",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-p-9",
+      "en": "Quick check - does that sauce have any peanuts or sesame in it?",
+      "spokenText": "Quick check, does that sauce have any peanuts or sesame in it?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Zero peanuts or sesame, and I'll double-check with the chef on making it dairy-free.",
+        "spokenText": "Zero peanuts or sesame, and I'll double check with the chef on making it dairy-free."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "contextCue": {
+        "en": "Checking a sauce for hidden allergens - Asking calmly about specific ingredients prompts the server to double-check directly with the chef.",
+        "ja": "ソースのアレルゲンや乳製品抜き対応を確認する（具体的な食材名を挙げて聞くと、サーバーもシェフに直接確認してくれます。）",
+        "ne": "ससमा एलर्जी तत्व र डेरी-रहित विकल्प बुझ्दा (स्पष्ट र शान्त प्रश्न गर्दा सर्भरले सिधै सेफसँग बुझेर पक्का गरिदिन्छन्।)",
+        "zh": "核实酱汁成分与无乳制品做法（具体温和地追问食材，服务员会直接去向主厨核实。）",
+        "ko": "소스 속 알레르기 성분 · 유제품 제외 확인하기 (구체적으로 차분하게 물어보면 서버가 주방 셰프에게 직접 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Checking a sauce for hidden allergens",
+        "ja": "ちょっと確認なんですが、そのソースにピーナッツやゴマは入っていますか？",
+        "ne": "सानो कुरा सोधूँ है - त्यो ससमा बदाम वा तिल मिसाइएको छ कि?",
+        "zh": "想确认一下，那个酱汁里有花生或芝麻吗？",
+        "ko": "잠깐 확인 좀 할게요. 그 소스에 땅콩이나 참깨가 들어가나요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-p-10",
+      "en": "Is it possible to make that dairy-free?",
+      "spokenText": "Is it possible to make that dairy-free?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Zero peanuts or sesame, and I'll double-check with the chef on making it dairy-free.",
+        "spokenText": "Zero peanuts or sesame, and I'll double check with the chef on making it dairy-free."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "contextCue": {
+        "en": "Checking a sauce for hidden allergens - Asking calmly about specific ingredients prompts the server to double-check directly with the chef.",
+        "ja": "ソースのアレルゲンや乳製品抜き対応を確認する（具体的な食材名を挙げて聞くと、サーバーもシェフに直接確認してくれます。）",
+        "ne": "ससमा एलर्जी तत्व र डेरी-रहित विकल्प बुझ्दा (स्पष्ट र शान्त प्रश्न गर्दा सर्भरले सिधै सेफसँग बुझेर पक्का गरिदिन्छन्।)",
+        "zh": "核实酱汁成分与无乳制品做法（具体温和地追问食材，服务员会直接去向主厨核实。）",
+        "ko": "소스 속 알레르기 성분 · 유제품 제외 확인하기 (구체적으로 차분하게 물어보면 서버가 주방 셰프에게 직접 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Checking a sauce for hidden allergens",
+        "ja": "それを乳製品抜きで作ってもらうことはできますか？",
+        "ne": "त्यसलाई डेरी-रहित बनाउन सम्भव छ?",
+        "zh": "那道菜可以做成不含乳制品的吗？",
+        "ko": "그 메뉴 유제품 빼고 조리해 주실 수 있나요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-r-12",
+      "en": "Zero peanuts or sesame, and I'll double-check with the chef on making it dairy-free.",
+      "spokenText": "Zero peanuts or sesame, and I'll double check with the chef on making it dairy-free.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Quick check - does that sauce have any peanuts or sesame in it?\" (Asking calmly about specific ingredients prompts the server to double-check directly with the chef.)",
+        "ja": "「Quick check - does that sauce have any peanuts or sesame in it?」と言われたときの返事（具体的な食材名を挙げて聞くと、サーバーもシェフに直接確認してくれます。）",
+        "ne": "\"Quick check - does that sauce have any peanuts or sesame in it?\" भन्दा फर्काउने जवाफ (स्पष्ट र शान्त प्रश्न गर्दा सर्भरले सिधै सेफसँग बुझेर पक्का गरिदिन्छन्।)",
+        "zh": "当对方说“Quick check - does that sauce have any peanuts or sesame in it?”时的回应（具体温和地追问食材，服务员会直接去向主厨核实。）",
+        "ko": "\"Quick check - does that sauce have any peanuts or sesame in it?\"라고 말을 걸어왔을 때의 대답 (구체적으로 차분하게 물어보면 서버가 주방 셰프에게 직접 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Checking a sauce for hidden allergens",
+        "ja": "ピーナッツもゴマも一切入っていませんよ。乳製品抜きにできるかもシェフに確認しますね。",
+        "ne": "बदाम र तिल पटक्कै छैन, र डेरी-रहित बनाउन मिल्छ कि म सेफसँग पक्का गरिहाल्छु।",
+        "zh": "完全没有花生和芝麻，是否能去掉乳制品我去和主厨再确认一下。",
+        "ko": "땅콩이랑 참깨는 전혀 없고요, 유제품 빼고 조리되는지도 셰프한테 확인해 볼게요."
+      },
+      "scene": "restaurant-table",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-p-11",
+      "en": "Whenever you get a second, could I get a refill on my iced tea?",
+      "spokenText": "Whenever you get a second, could I get a refill on my iced tea?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "You got it! I'll bring out a fresh refill right now.",
+        "spokenText": "You got it! I'll bring out a fresh refill right now."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "contextCue": {
+        "en": "Asking for a drink refill - Drip coffee, soda, and iced tea usually include free refills at casual sit-down restaurants.",
+        "ja": "食事中にドリンクのおかわりを頼む（カジュアルなレストランでは、ドリップコーヒー・炭酸飲料・アイスティーはおかわり無料なことがほとんどです。）",
+        "ne": "खानाको बीचमा ड्रिंक रिफिल माग्दा (प्रायः सिट-डाउन रेस्टुरेन्टहरूमा साधारण कफी, सोडा र आइस टीमा निःशुल्क रिफिल पाइन्छ।)",
+        "zh": "用餐中途要求续杯（在休闲堂食餐厅，美式滴滤咖啡、汽水和冰茶通常都可以免费续杯。）",
+        "ko": "식사 중 음료 리필 부탁하기 (대부분의 캐주얼 레스토랑에서는 드립 커피, 탄산음료, 아이스티 리필이 무료예요.)"
+      },
+      "meaning": {
+        "en": "Asking for a drink refill",
+        "ja": "お手すきのときでいいので、アイスティーのおかわりをもらえますか？",
+        "ne": "तपाईंलाई फुर्सद हुँदा मेरो आइस टी रिफिल गरिदिन मिल्छ?",
+        "zh": "等您顺手的时候，能帮我把冰茶续一下杯吗？",
+        "ko": "잠깐 시간 되실 때 아이스티 리필 좀 해 주실 수 있을까요?"
+      },
+      "scene": "restaurant-table",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l45-r-13",
+      "en": "You got it! I'll bring out a fresh refill right now.",
+      "spokenText": "You got it! I'll bring out a fresh refill right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Side Swaps & Allergies",
+        "ja": "付け合わせ＆アレルギー",
+        "ne": "साइड साट्ने र एलर्जी",
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Whenever you get a second, could I get a refill on my iced tea?\" (Drip coffee, soda, and iced tea usually include free refills at casual sit-down restaurants.)",
+        "ja": "「Whenever you get a second, could I get a refill on my iced tea?」と言われたときの返事（カジュアルなレストランでは、ドリップコーヒー・炭酸飲料・アイスティーはおかわり無料なことがほとんどです。）",
+        "ne": "\"Whenever you get a second, could I get a refill on my iced tea?\" भन्दा फर्काउने जवाफ (प्रायः सिट-डाउन रेस्टुरेन्टहरूमा साधारण कफी, सोडा र आइस टीमा निःशुल्क रिफिल पाइन्छ।)",
+        "zh": "当对方说“Whenever you get a second, could I get a refill on my iced tea?”时的回应（在休闲堂食餐厅，美式滴滤咖啡、汽水和冰茶通常都可以免费续杯。）",
+        "ko": "\"Whenever you get a second, could I get a refill on my iced tea?\"라고 말을 걸어왔을 때의 대답 (대부분의 캐주얼 레스토랑에서는 드립 커피, 탄산음료, 아이스티 리필이 무료예요.)"
+      },
+      "meaning": {
+        "en": "Asking for a drink refill",
+        "ja": "もちろんです！今すぐ新しいおかわりをお持ちしますね。",
+        "ne": "भइहाल्छ! म अहिल्यै अर्को भरिएको गिलास ल्याइहाल्छु।",
+        "zh": "没问题！我马上给您续一杯新的过来。",
+        "ko": "그럼요! 금방 새 걸로 리필해 드릴게요."
+      },
+      "scene": "restaurant-table",
+      "seed": 84,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l45-q1",
+      "prompt": {
+        "en": "Right after you and your friends sit down, the server smiles and asks, \"Hey guys! Can I start you off with waters or anything to drink?\" You want water for everyone right now. What do you say?",
+        "ja": "友人たちと席に着いてすぐ、サーバーが「Hey guys! Can I start you off with waters or anything to drink?」と聞きました。まずは全員分の水をもらいたいとき、何と言いますか？",
+        "ne": "साथीहरूसँग बस्नेबित्तिकै वेटरले \"Hey guys! Can I start you off with waters or anything to drink?\" भन्छन्। अहिले सबैलाई पानी मात्र मगाउन के भन्नुहुन्छ?",
+        "zh": "你和朋友们刚坐下，服务员笑着问：“Hey guys! Can I start you off with waters or anything to drink?”你想先给全桌上水，该怎么说？",
+        "ko": "친구들과 자리에 앉자마자 서버가 \"Hey guys! Can I start you off with waters or anything to drink?\"라고 묻습니다. 우선 테이블 인원 모두에게 물을 달라고 할 때 뭐라고 할까요?"
+      },
+      "options": [
+        "Bring water cups for every person sitting.",
+        "Waters for the table would be great, thanks!",
+        "Start us off with menus only.",
+        "We drink water for the entree."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Waters for the table would be great, thanks!\" is the warm, idiomatic way to ask for water glasses for everyone in your group.",
+        "ja": "「Waters for the table would be great, thanks!」は、グループ全員分のお水をお願いするときの自然で感じのよい定番表現です。",
+        "ne": "समूहका सबैका लागि पानी माग्न \"Waters for the table would be great, thanks!\" भन्नु सबैभन्दा न्यानो र स्वाभाविक हुन्छ।",
+        "zh": "“Waters for the table would be great, thanks!”是请服务员给全桌每人都上一杯水最自然礼貌的说法。",
+        "ko": "\"Waters for the table would be great, thanks!\"는 일행 전원에게 물을 달라고 할 때 가장 따뜻하고 자연스러운 표현이에요."
+      }
+    },
+    {
+      "id": "l45-q2",
+      "prompt": {
+        "en": "Your server comes back and asks, \"Are we ready to order, or do we need another minute?\" You haven't chosen your food yet. How do you reply?",
+        "ja": "サーバーが戻ってきて「Are we ready to order, or do we need another minute?」と聞きましたが、まだ料理が決まっていません。どう答えますか？",
+        "ne": "वेटर फर्केर \"Are we ready to order, or do we need another minute?\" सोध्छन्, तर तपाईंले अझै खाना छानिसक्नुभएको छैन। के भन्नुहुन्छ?",
+        "zh": "服务员走过来问：“Are we ready to order, or do we need another minute?”你还没选好菜，该怎么回答？",
+        "ko": "서버가 다시 와서 \"Are we ready to order, or do we need another minute?\"라고 묻는데 아직 메뉴를 못 골랐습니다. 어떻게 답할까요?"
+      },
+      "options": [
+        "Go away first, we are reading.",
+        "Nope, all good here!",
+        "Medium, please.",
+        "Could we get just another minute? Everything looks so good."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"Could we get just another minute? Everything looks so good\" politely buys time without making the server feel brushed off.",
+        "ja": "「Could we get just another minute? Everything looks so good.」と返せば、感じよくもう少し考える時間をもらえます。",
+        "ne": "\"Could we get just another minute? Everything looks so good\" भन्दा वेटरलाई नराम्रो नलाग्ने गरी नम्रतापूर्वक थप समय पाइन्छ।",
+        "zh": "用“Could we get just another minute? Everything looks so good”既能礼貌争取时间，气氛又很友好。",
+        "ko": "\"Could we get just another minute? Everything looks so good\"라고 하면 서버도 기분 좋게 잠시 뒤에 다시 와줘요."
+      }
+    },
+    {
+      "id": "l45-q3",
+      "prompt": {
+        "en": "You aren't very hungry and only want a small starter dish, and you spot \"Roasted Chicken - $28\" under the menu heading **Entrees**. What should you keep in mind?",
+        "ja": "あまりお腹が空いておらず軽い前菜だけ頼みたいとき、メニューの **Entrees** の欄に「Roasted Chicken - $28」とありました。何に気をつけるべきですか？",
+        "ne": "तपाईंलाई खासै भोक छैन र सानो सुरुवाती परिकार मात्र खान मन छ। मेनुको **Entrees** मुनि \"Roasted Chicken - $28\" देख्नुभयो भने के कुरा बुझ्नुपर्छ?",
+        "zh": "你不太饿，只想点一小份前菜垫垫肚子，看到菜单 **Entrees** 栏下写着“Roasted Chicken - $28”。你应该注意什么？",
+        "ko": "배가 별로 고프지 않아 가벼운 전채 요리만 시키려는데 메뉴판 **Entrees** 아래에 \"Roasted Chicken - $28\"가 있습니다. 어떤 점을 알아야 할까요?"
+      },
+      "options": [
+        "Entrees are full-sized main courses, so look under Starters or Appetizers instead.",
+        "Entrees are tiny bite-sized starters served before soup.",
+        "Entrees can only be ordered at the entrance stand.",
+        "Entrees always include dessert and drinks for the table."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "On menus here, \"entree\" means the main course, whereas lighter starters sit under Appetizers, Starters, or Small Plates.",
+        "ja": "レストランのメニューで「entree」はメイン料理のことです。軽めの前菜を探すなら Appetizers や Starters の欄を見ましょう。",
+        "ne": "रेस्टुरेन्ट मेनुमा \"entree\" भन्नाले मुख्य खाना हो; साना सुरुवाती परिकारका लागि Appetizers वा Starters हेर्नुपर्छ।",
+        "zh": "餐厅菜单上的“entree”指的是正餐主菜，想吃小份前菜要看 Appetizers、Starters 或 Small Plates 栏。",
+        "ko": "메뉴판에서 \"entree\"는 메인 요리를 뜻해요. 가벼운 전채 요리를 원한다면 Appetizers나 Starters 항목을 확인해야 해요."
+      }
+    },
+    {
+      "id": "l45-q4",
+      "prompt": {
+        "en": "You can't decide between the pasta and the salmon, and you want an honest pick from your server. How should you ask?",
+        "ja": "パスタとサーモンのどちらにするか迷っていて、サーバーから本音のおすすめを聞きたいです。どう聞きますか？",
+        "ne": "तपाईं पास्ता र साल्मनमध्ये कुन लिने भनी दोधारमा हुनुहुन्छ र वेटरको साँच्चिकै सिफारिस चाहनुहुन्छ। कसरी सोध्नुहुन्छ?",
+        "zh": "你在意面和三文鱼之间拿不定主意，想听服务员的真实推荐，怎么问最有效？",
+        "ko": "파스타와 연어 중 결정하기 어려워 서버의 솔직한 추천을 듣고 싶습니다. 어떻게 물어볼까요?"
+      },
+      "options": [
+        "Is the food delicious in your restaurant?",
+        "Tell me every dish on the menu.",
+        "I'm torn between the pasta and the salmon - which one do you recommend?",
+        "Could we start with the pasta and salmon for the table?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"I'm torn between [X] and [Y] - which one do you recommend?\" narrows it to two dishes so the server gives you a genuine favorite.",
+        "ja": "「I'm torn between X and Y - which one do you recommend?」と2択で聞くと、サーバーも具体的なおすすめを答えやすくなります。",
+        "ne": "\"I'm torn between X and Y - which one do you recommend?\" भनी दुईवटा नाम दिँदा वेटरले साँच्चै मिठो परिकार छानिदिन्छन्।",
+        "zh": "用“I'm torn between X and Y - which one do you recommend?”把范围缩小到两道菜，服务员就会给出真心推荐。",
+        "ko": "\"I'm torn between X and Y - which one do you recommend?\"처럼 두 가지로 좁혀 물으면 서버가 진짜 인기 메뉴를 콕 집어 추천해 줘요."
+      }
+    },
+    {
+      "id": "l45-q5",
+      "prompt": {
+        "en": "Your sandwich comes with regular fries, and you want to ask if you can get sweet potato fries instead. What is the cleanest way to ask?",
+        "ja": "サンドイッチには普通のポテトが付いてきますが、スイートポテトフライに変えられるか聞きたいです。最も自然な言い方はどれですか？",
+        "ne": "तपाईंको स्यान्डविचसँग सामान्य फ्राइज आउँछ, तर त्यसको सट्टा स्विट पोट्याटो फ्राइज पाइन्छ कि भनी सोध्न कुन वाक्य उपयुक्त हुन्छ?",
+        "zh": "你的三明治默认配普通薯条，你想问能不能换成红薯条，最自然的说法是哪句？",
+        "ko": "샌드위치에 기본 감자튀김이 나오는데 고구마튀김으로 바꿀 수 있는지 물어보고 싶습니다. 가장 자연스러운 표현은 무엇인가요?"
+      },
+      "options": [
+        "Reject the fries and bring sweet potatoes.",
+        "Could I swap the fries for sweet potato fries?",
+        "How would you like the sweet potato fries cooked?",
+        "Is it possible to make the fries peanut-free?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Could I swap [default side] for [new side]?\" is the everyday restaurant phrase for substituting a side dish.",
+        "ja": "「Could I swap A for B?」は、セットの付け合わせAを別のBに変更したいときの定番フレーズです。",
+        "ne": "\"Could I swap A for B?\" भन्नाले खानासँगै आउने साइड परिकार अर्कोसँग साट्न माग्ने चलनचल्तीको तरिका हो।",
+        "zh": "“Could I swap A for B?”是餐厅里把默认配菜 A 换成配菜 B 最地道的说法。",
+        "ko": "\"Could I swap A for B?\"는 기본 사이드 A를 B로 변경하고 싶을 때 가장 널리 쓰는 표현이에요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 44,
+    "title": "Host Stands, Waitlists & Getting Seated",
+    "localizedTitle": {
+      "en": "Host Stands, Waitlists & Getting Seated",
+      "ja": "受付カウンター・順番待ちリスト・席への案内",
+      "ne": "होस्ट स्ट्यान्ड, वेटलिस्ट र टेबलमा बस्ने तरिका",
+      "zh": "餐厅迎宾台、等位名单与入座",
+      "ko": "호스트 스탠드, 웨이팅 등록 & 자리 안내받기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 46,
+    "title": "Mid-Meal Check-Ins, Order Fixes, Splitting & Tipping",
+    "localizedTitle": {
+      "en": "Mid-Meal Check-Ins, Order Fixes, Splitting & Tipping",
+      "ja": "食事中の声かけ・注文ミスの修正・割り勘とチップ",
+      "ne": "खानाको बीचमा सोधपुछ, गल्ती सच्याउने, बिल बाँड्ने र टिप",
+      "zh": "席间巡台问候、礼貌换菜、AA分账与小费",
+      "ko": "식사 중 체크인, 주문 오류 정정, 더치페이 & 팁"
+    }
+  }
+}

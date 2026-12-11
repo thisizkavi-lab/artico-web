@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbe3f7"/>
+      <stop offset="100%" stop-color="#dce8f2"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+    <!-- Sky and calm harbor water -->
+    <rect x="0" y="0" width="800" height="190" fill="#cde4f7"/>
+    <rect x="0" y="190" width="800" height="150" fill="#5e96c2"/>
+    <rect x="0" y="210" width="800" height="6" fill="#7cb1d9" opacity="0.5"/>
+    <rect x="0" y="260" width="800" height="6" fill="#7cb1d9" opacity="0.45"/>
+    <!-- Distant pier & moored white sailboats -->
+    <rect x="40" y="232" width="440" height="14" fill="#826348"/>
+    
+      <g transform="translate(110,165)">
+        <line x1="26" y1="0" x2="26" y2="62" stroke="#ffffff" stroke-width="3"/>
+        <polygon points="26,5 54,50 26,50" fill="#ffffff" opacity="0.92"/>
+        <path d="M0,58 L58,58 L48,72 L10,72 Z" fill="#f7f9fc" stroke="#2d496b" stroke-width="2"/>
+      </g>
+    
+      <g transform="translate(235,165)">
+        <line x1="26" y1="0" x2="26" y2="62" stroke="#ffffff" stroke-width="3"/>
+        <polygon points="26,5 54,50 26,50" fill="#ffffff" opacity="0.92"/>
+        <path d="M0,58 L58,58 L48,72 L10,72 Z" fill="#f7f9fc" stroke="#2d496b" stroke-width="2"/>
+      </g>
+    
+      <g transform="translate(365,165)">
+        <line x1="26" y1="0" x2="26" y2="62" stroke="#ffffff" stroke-width="3"/>
+        <polygon points="26,5 54,50 26,50" fill="#ffffff" opacity="0.92"/>
+        <path d="M0,58 L58,58 L48,72 L10,72 Z" fill="#f7f9fc" stroke="#2d496b" stroke-width="2"/>
+      </g>
+    
+    <!-- Cafe patio terrace & railing -->
+    <rect x="0" y="340" width="800" height="260" fill="#d9cbb7"/>
+    <rect x="0" y="328" width="800" height="12" fill="#594635"/>
+    <rect x="60" y="335" width="8" height="32" fill="#594635"/><rect x="180" y="335" width="8" height="32" fill="#594635"/><rect x="300" y="335" width="8" height="32" fill="#594635"/><rect x="420" y="335" width="8" height="32" fill="#594635"/><rect x="540" y="335" width="8" height="32" fill="#594635"/><rect x="660" y="335" width="8" height="32" fill="#594635"/><rect x="760" y="335" width="8" height="32" fill="#594635"/>
+    <!-- Three round wooden tables with open canvas patio umbrellas (0 people) -->
+    
+      <g>
+        <line x1="175" y1="255" x2="175" y2="495" stroke="#5c422c" stroke-width="8"/>
+        <path d="M80,315 Q175,220 270,315 Z" fill="#f6f1e6" stroke="#b9a98f" stroke-width="3"/>
+        <ellipse cx="175" cy="445" rx="68" ry="22" fill="#9a6e47" stroke="#755031" stroke-width="3"/>
+        <!-- Two empty chairs tucked around table -->
+        <rect x="85" y="438" width="32" height="58" rx="4" fill="#46586e"/>
+        <rect x="233" y="438" width="32" height="58" rx="4" fill="#46586e"/>
+      </g>
+    
+      <g>
+        <line x1="420" y1="255" x2="420" y2="495" stroke="#5c422c" stroke-width="8"/>
+        <path d="M325,315 Q420,220 515,315 Z" fill="#f6f1e6" stroke="#b9a98f" stroke-width="3"/>
+        <ellipse cx="420" cy="445" rx="68" ry="22" fill="#9a6e47" stroke="#755031" stroke-width="3"/>
+        <!-- Two empty chairs tucked around table -->
+        <rect x="330" y="438" width="32" height="58" rx="4" fill="#46586e"/>
+        <rect x="478" y="438" width="32" height="58" rx="4" fill="#46586e"/>
+      </g>
+    
+      <g>
+        <line x1="650" y1="255" x2="650" y2="495" stroke="#5c422c" stroke-width="8"/>
+        <path d="M555,315 Q650,220 745,315 Z" fill="#f6f1e6" stroke="#b9a98f" stroke-width="3"/>
+        <ellipse cx="650" cy="445" rx="68" ry="22" fill="#9a6e47" stroke="#755031" stroke-width="3"/>
+        <!-- Two empty chairs tucked around table -->
+        <rect x="560" y="438" width="32" height="58" rx="4" fill="#46586e"/>
+        <rect x="708" y="438" width="32" height="58" rx="4" fill="#46586e"/>
+      </g>
+    
+  
+</svg>

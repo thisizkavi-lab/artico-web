@@ -1,0 +1,2999 @@
+{
+  "lessonNumber": 26,
+  "slug": "chores-shared-laundry-and-home-comfort",
+  "title": "Chores, Shared Laundry & Home Comfort",
+  "localizedTitle": {
+    "en": "Chores, Shared Laundry & Home Comfort",
+    "ja": "家事の分担・共用ランドリー・室温と戸締まり",
+    "ne": "घरायसी काम, साझा लुगा धुने मेसिन र घरको आराम",
+    "zh": "家务分工、共用洗衣机与居家舒适度",
+    "ko": "집안일 분담, 공용 세탁기, 실내 온도 및 문단속"
+  },
+  "unitRoman": "I",
+  "unitTitle": "People & Everyday Life",
+  "localizedUnitTitle": {
+    "en": "People & Everyday Life",
+    "ja": "人とのつながりと毎日の暮らし",
+    "ne": "मानिसहरू र दैनिक जीवन",
+    "zh": "人际交往与日常生活",
+    "ko": "사람들과 일상생활"
+  },
+  "subunitLetter": "D",
+  "subunitTitle": "Home Life, Chores, Pets & Hosting",
+  "localizedSubunitTitle": {
+    "en": "Home Life, Chores, Pets & Hosting",
+    "ja": "家での暮らし・家事・ペット・おもてなし",
+    "ne": "घरको दिनचर्या, घरायसी काम, घरपालुवा र पाहुना सत्कार",
+    "zh": "居家作息、家务协作、宠物与待客",
+    "ko": "집안 일상 · 집안일 · 반려동물 · 손님맞이"
+  },
+  "goal": {
+    "en": "Coordinate kitchen chores, shared laundry hand-offs, misplaced items, thermostat comfort, and lock checks smoothly with housemates.",
+    "ja": "キッチンの片付け分担や洗濯機の引き継ぎ、探し物、エアコン温度の調整、寝る前の戸締まり確認を同居人とスムーズにやり取りできるようにします。",
+    "ne": "भान्साको सरसफाइ बाँडफाँड गर्न, साझा वाशिङ मेसिन पालो मिलाउन, हराएका सामान खोज्न र कोठाको तापक्रम तथा ढोकाको चुकुल जाँच्न सिक्नुहोस्।",
+    "zh": "学会与室友或伴侣顺畅沟通厨房家务分工、共用洗衣机交接、找东西、调节空调温度以及睡前锁门检查。",
+    "ko": "주방 뒷정리 분담, 공용 세탁기 사용 조율, 물건 찾기, 실내 온도 조절, 자기 전 문단속 확인을 룸메이트와 매끄럽게 주고받는 법을 익혀요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Shared apartments run smoothly when you know the exact verbs for everyday chores, laundry hand-offs, and thermostat checks. Knowing how to nudge a roommate kindly or check if clothes can move to the dryer saves awkwardness every single week.",
+        "ja": "ルームシェアや二人暮らしが気持ちよく回るかどうかは、日々の家事や洗濯物の引き継ぎ、室温確認の「ちょうどいい言い方」を知っているかで決まります。ルームメイトに角を立てず家事をお願いしたり、洗濯機から乾燥機へ移していいか確認したりできれば、毎週のプチ気まずさがなくなります。",
+        "ne": "दैनिक घरायसी काम, लुगा धुने पालो र कोठाको तापक्रम मिलाउने सही शब्दहरू थाहा हुँदा साझा अपार्टमेन्टको बसाइ एकदम सहज हुन्छ। रूममेटलाई नम्र पारामा काम सम्झाउन वा वाशरका लुगा ड्रायरमा सार्दा हुन्छ कि हुँदैन भनी सोध्न जान्दा हरेक हप्ता हुने अप्ठ्यारोपन हट्छ।",
+        "zh": "知道日常家务、洗衣机交接和调节室温的地道搭配，合租生活就会顺畅得多。学会温和提醒室友做家务，或者礼貌询问能不能把对方的衣服挪进烘干机，每周都能省去不少小尴尬。",
+        "ko": "집안일, 세탁기 바통 터치, 실내 온도 확인에 딱 맞는 일상 표현을 알면 공동생활이 훨씬 매끄럽게 굴러가요. 룸메이트에게 기분 상하지 않게 집안일을 부탁하거나 세탁물을 건조기로 옮겨도 될지 물어보는 법을 알면 매주 생길 법한 작은 어색함을 덜 수 있답니다."
+      }
+    ],
+    "scene": "home-living",
+    "sceneFraming": "spot",
+    "seed": 26
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Kitchen, Laundry & Home Comfort Words",
+        "ja": "キッチン・洗濯＆室温ワード",
+        "ne": "भान्सा, लुगा धुने र घर आरामका शब्दहरू",
+        "zh": "厨房、洗衣与居家舒适词汇",
+        "ko": "주방 · 세탁 · 실내 쾌적함 필수 단어"
+      },
+      "shortTitle": {
+        "en": "Chores & Home Words",
+        "ja": "家事・暮らし単語",
+        "ne": "घरायसी शब्दहरू",
+        "zh": "家务与居家词",
+        "ko": "집안일 단어"
+      },
+      "lead": {
+        "en": "Scan kitchen cleanup, trash, laundry, and thermostat words before teaming up on everyday chores.",
+        "ja": "キッチンの片付けやゴミ出し、洗濯、室温調整の言葉を先に確認してから、同居人との声かけを練習しましょう。",
+        "ne": "दैनिक घरायसी काम बाँड्नुअघि भान्सा, फोहोर, लुगा धुने र थर्मोस्ट्याटका शब्दहरू सरसर्ती हेर्नुहोस्।",
+        "zh": "开始家务分工对话前，先快速过一遍厨房清洁、垃圾分类、洗衣烘干和恒温器的高频词。",
+        "ko": "집안일 분담 표현을 연습하기 전에 주방, 분리수거, 세탁, 온도조절기 단어를 먼저 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "kitchen-cooking",
+      "phraseSceneCaption": {
+        "en": "Everyday kitchen, trash, laundry, and home-comfort words for splitting chores smoothly with housemates.",
+        "ja": "同居人や家族とキッチンの片付け・ゴミ出し・洗濯・室温調整をスムーズに連携するための基本ワードです。",
+        "ne": "भान्सा सरसफाइ, फोहोर, लुगा धुने काम र घरको तापक्रम मिलाउन सँगै बस्नेहरूसँग प्रयोग हुने मुख्य शब्दहरू।",
+        "zh": "和室友或家人分工打扫厨房、倒垃圾、洗衣服和调室温时最常用的居家高频词。",
+        "ko": "집에서 주방 정리, 분리수거, 세탁, 실내 온도 조절을 룸메이트나 가족과 손발 맞춰 할 때 쓰는 핵심 단어예요."
+      },
+      "phraseSeed": 261,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l26-vocab-prep",
+          "title": {
+            "en": "Kitchen, Laundry & Home Comfort Words",
+            "ja": "キッチン・洗濯＆室温ワード",
+            "ne": "भान्सा, लुगा धुने र घर आरामका शब्दहरू",
+            "zh": "厨房、洗衣与居家舒适词汇",
+            "ko": "주방 · 세탁 · 실내 쾌적함 필수 단어"
+          },
+          "topicSlug": "home-chores",
+          "groups": [
+            {
+              "id": "l26-vp-g1",
+              "title": {
+                "en": "Kitchen & Trash",
+                "ja": "キッチン・ゴミ出し",
+                "ne": "भान्सा र फोहोर",
+                "zh": "厨房清洁与垃圾",
+                "ko": "주방 · 분리수거"
+              },
+              "items": [
+                {
+                  "id": "l26-vc-1",
+                  "en": "counter",
+                  "spokenText": "counter",
+                  "shortGloss": {
+                    "ja": "作業台",
+                    "ne": "काउन्टर",
+                    "zh": "料理台面",
+                    "ko": "조리대"
+                  },
+                  "meaning": {
+                    "en": "flat kitchen or bathroom work surface",
+                    "ja": "キッチンや洗面所の作業台・カウンター",
+                    "ne": "भान्सा वा बाथरुममा काम गर्ने सम्म परेको स्ल्याब वा काउन्टर",
+                    "zh": "厨房料理台面或洗手池台面",
+                    "ko": "주방 조리대 또는 세면대 선반"
+                  },
+                  "example": "I wiped down the kitchen counters after cooking.",
+                  "exampleSpokenText": "I wiped down the kitchen counters after cooking.",
+                  "exampleUnderline": "counters"
+                },
+                {
+                  "id": "l26-vc-2",
+                  "en": "dishwasher",
+                  "spokenText": "dishwasher",
+                  "shortGloss": {
+                    "ja": "食洗機",
+                    "ne": "डिशवाशर",
+                    "zh": "洗碗机",
+                    "ko": "식기세척기"
+                  },
+                  "meaning": {
+                    "en": "a kitchen machine that washes and rinses plates, bowls, and utensils",
+                    "ja": "お皿やコップ・カトラリーを自動で洗ってくれる食洗機",
+                    "ne": "थाल, कचौरा र चम्चा धुने भान्साको मेसिन",
+                    "zh": "自动清洗碗盘餐具的洗碗机",
+                    "ko": "접시와 그릇, 수저를 자동으로 씻어 주는 식기세척기"
+                  },
+                  "usageNote": {
+                    "en": "Use \"load the dishwasher\" when putting dirty dishes in, and \"unload the dishwasher\" when putting clean dishes away.",
+                    "ja": "汚れた食器を入れるのは \"load the dishwasher\"、洗い終わったきれいな食器を出すのは \"unload the dishwasher\" と言います。",
+                    "ne": "फोहोर भाँडा भित्र हाल्दा \"load the dishwasher\" र सफा भाँडा बाहिर निकाल्दा \"unload the dishwasher\" भनिन्छ।",
+                    "zh": "往里放脏碗叫 \"load the dishwasher\"，把洗好的干净碗盘拿出来收好叫 \"unload the dishwasher\"。",
+                    "ko": "더러운 그릇을 넣을 때는 \"load the dishwasher\", 다 씻긴 그릇을 꺼내 정리할 때는 \"unload the dishwasher\"라고 해요."
+                  },
+                  "example": "Are the dishes in the dishwasher clean or dirty?",
+                  "exampleSpokenText": "Are the dishes in the dishwasher clean or dirty?",
+                  "exampleUnderline": "dishwasher"
+                },
+                {
+                  "id": "l26-vp-3",
+                  "en": "sink",
+                  "spokenText": "sink",
+                  "shortGloss": {
+                    "ja": "シンク・流し台",
+                    "ne": "सिङ्क",
+                    "zh": "水槽",
+                    "ko": "싱크대"
+                  },
+                  "meaning": {
+                    "en": "the kitchen or bathroom basin with a faucet where you rinse and wash",
+                    "ja": "食器をすすいだり手を洗ったりする蛇口付きの流し台・シンク",
+                    "ne": "भाँडा पखाल्ने वा हात धुने धारासहितको बेसिन",
+                    "zh": "带水龙头用来洗碗、漱洗的水槽或洗手池",
+                    "ko": "설거지하거나 손을 씻는 수도꼭지가 달린 싱크대"
+                  },
+                  "example": "Can you rinse your mug and put it in the sink?",
+                  "exampleSpokenText": "Can you rinse your mug and put it in the sink?",
+                  "exampleUnderline": "sink"
+                },
+                {
+                  "id": "l26-vp-4",
+                  "en": "sponge",
+                  "spokenText": "sponge",
+                  "shortGloss": {
+                    "ja": "スポンジ",
+                    "ne": "स्पन्ज",
+                    "zh": "洗碗海绵",
+                    "ko": "수세미·스펀지"
+                  },
+                  "meaning": {
+                    "en": "soft scrubbing pad used with dish soap to wash pans and wipe counters",
+                    "ja": "食器や鍋を洗ったりカウンターを拭いたりする食器用スポンジ",
+                    "ne": "भाँडा र काउन्टर सफा गर्न प्रयोग गरिने नरम जाली वा स्पन्ज",
+                    "zh": "搭配洗洁精刷锅洗碗、擦台面的软海绵块",
+                    "ko": "주방 세제를 묻혀 그릇을 닦거나 조리대를 씻는 스펀지 수세미"
+                  },
+                  "example": "Time to swap out the kitchen sponge - it's getting worn.",
+                  "exampleSpokenText": "Time to swap out the kitchen sponge, it's getting worn.",
+                  "exampleUnderline": "sponge"
+                },
+                {
+                  "id": "l26-vp-5",
+                  "en": "trash bag",
+                  "spokenText": "trash bag",
+                  "shortGloss": {
+                    "ja": "ゴミ袋",
+                    "ne": "फोहोरको झोला",
+                    "zh": "垃圾袋",
+                    "ko": "쓰레기봉투"
+                  },
+                  "meaning": {
+                    "en": "plastic liner placed inside the garbage bin that you tie up and take out",
+                    "ja": "ゴミ箱にセットして、いっぱいになったら縛って捨てるゴミ袋",
+                    "ne": "फोहोर राख्ने भाँडोभित्र हालिने प्लास्टिकको झोला",
+                    "zh": "套在垃圾桶里、装满后系口拎出去扔掉的垃圾袋",
+                    "ko": "쓰레기통 안에 씌워 두고 꽉 차면 묶어서 버리는 봉투"
+                  },
+                  "example": "Grab a fresh trash bag from under the sink.",
+                  "exampleSpokenText": "Grab a fresh trash bag from under the sink.",
+                  "exampleUnderline": "trash bag"
+                },
+                {
+                  "id": "l26-vc-5",
+                  "en": "recycling bin",
+                  "spokenText": "recycling bin",
+                  "shortGloss": {
+                    "ja": "資源ゴミ箱",
+                    "ne": "रिसाइक्लिङ बिन",
+                    "zh": "回收桶",
+                    "ko": "재활용 통"
+                  },
+                  "meaning": {
+                    "en": "separate container for cardboard, cans, bottles, and paper",
+                    "ja": "段ボールや缶・ビン・紙類を分けて捨てるリサイクル回収ボックス",
+                    "ne": "कागजको बाकस, क्यान र सिसा छुट्टै राख्ने रिसाइक्लिङ डस्टबिन",
+                    "zh": "专门分类投放纸箱、易拉罐、玻璃瓶等可回收物的回收桶",
+                    "ko": "박스, 캔, 병, 종이 등을 따로 모으는 재활용 분리수거함"
+                  },
+                  "example": "Break down the cardboard boxes before putting them in the recycling bin.",
+                  "exampleSpokenText": "Break down the cardboard boxes before putting them in the recycling bin.",
+                  "exampleUnderline": "recycling bin"
+                }
+              ]
+            },
+            {
+              "id": "l26-vp-g2",
+              "title": {
+                "en": "Laundry & Home Comfort",
+                "ja": "洗濯・室温管理",
+                "ne": "लुगा धुने र घरको आराम",
+                "zh": "洗衣与居家舒适度",
+                "ko": "세탁 · 실내 온도"
+              },
+              "items": [
+                {
+                  "id": "l26-vc-3",
+                  "en": "detergent",
+                  "spokenText": "detergent",
+                  "shortGloss": {
+                    "ja": "洗剤",
+                    "ne": "डिटरजेन्ट",
+                    "zh": "洗衣液/洗剂",
+                    "ko": "세제"
+                  },
+                  "meaning": {
+                    "en": "soap liquid or pods for laundry or dishes",
+                    "ja": "洗濯用や食洗機用の洗剤・ジェルボール",
+                    "ne": "लुगा धुने वा भाँडा माझ्ने झोल साबुन वा डिटरजेन्ट",
+                    "zh": "洗衣液、洗衣凝珠或洗碗机清洁剂",
+                    "ko": "세탁용 또는 식기세척기용 세제"
+                  },
+                  "example": "We're almost out of laundry detergent.",
+                  "exampleSpokenText": "We're almost out of laundry detergent.",
+                  "exampleUnderline": "detergent"
+                },
+                {
+                  "id": "l26-vp-8",
+                  "en": "dryer sheet",
+                  "spokenText": "dryer sheet",
+                  "shortGloss": {
+                    "ja": "乾燥機シート",
+                    "ne": "ड्रायर सिट",
+                    "zh": "烘干柔顺纸",
+                    "ko": "건조기 시트"
+                  },
+                  "meaning": {
+                    "en": "softening sheet tossed into the clothes dryer to cut static and add scent",
+                    "ja": "乾燥機に1枚入れて静電気を防ぎ、服をふんわりいい香りにするシート",
+                    "ne": "लुगा नरम राख्न र स्थिर बिजुली हटाउन ड्रायरभित्र हालिने बास्नादार सिट",
+                    "zh": "放进烘干机里消除静电、让衣物蓬松留香的柔顺纸",
+                    "ko": "건조기에 함께 넣어 정전기를 줄이고 향기와 부드러움을 더하는 섬유유연 시트"
+                  },
+                  "example": "Toss a dryer sheet in so the towels stay soft.",
+                  "exampleSpokenText": "Toss a dryer sheet in so the towels stay soft.",
+                  "exampleUnderline": "dryer sheet"
+                },
+                {
+                  "id": "l26-vp-9",
+                  "en": "fold",
+                  "spokenText": "fold",
+                  "shortGloss": {
+                    "ja": "畳む",
+                    "ne": "पट्याउनु",
+                    "zh": "叠衣服",
+                    "ko": "옷을 개다"
+                  },
+                  "meaning": {
+                    "en": "neatly crease and stack clean clothes after they finish drying",
+                    "ja": "乾いた洗濯物をきれいに畳んで片付ける",
+                    "ne": "सुकेको सफा लुगा मिलाएर पट्याउनु",
+                    "zh": "把烘干的干净衣服叠整齐放好",
+                    "ko": "다 마른 깨끗한 빨래를 가지런히 개다"
+                  },
+                  "example": "I hate having to fold laundry right after work.",
+                  "exampleSpokenText": "I hate having to fold laundry right after work.",
+                  "exampleUnderline": "fold"
+                },
+                {
+                  "id": "l26-vc-4",
+                  "en": "thermostat",
+                  "spokenText": "thermostat",
+                  "shortGloss": {
+                    "ja": "室温パネル",
+                    "ne": "थर्मोस्ट्याट",
+                    "zh": "恒温器",
+                    "ko": "온도조절기"
+                  },
+                  "meaning": {
+                    "en": "wall dial or screen that controls home heating and cooling",
+                    "ja": "壁に付いている室温調節パネル",
+                    "ne": "घरको न्यानो वा चिसो तापक्रम नियन्त्रण गर्ने भित्ताको स्विच वा स्क्रिन",
+                    "zh": "墙上用来调节室内冷暖气温的恒温器面板",
+                    "ko": "벽에 달린 실내 냉난방 온도조절기"
+                  },
+                  "example": "I bumped the thermostat up to 70.",
+                  "exampleSpokenText": "I bumped the thermostat up to seventy.",
+                  "exampleUnderline": "thermostat"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Splitting Kitchen Cleanup, Trash & Shared Laundry",
+        "ja": "キッチン片付けの分担・ゴミ出し・共用ランドリー",
+        "ne": "भान्सा सरसफाइ, फोहोर र साझा लुगा धुने काम बाँड्ने",
+        "zh": "厨房收拾分工、倒垃圾与协调洗衣机",
+        "ko": "주방 뒷정리 분담, 분리수거와 공용 세탁 조율"
+      },
+      "shortTitle": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "lead": {
+        "en": "Split dishwashing, sink cleanup, recycling, and shared washer-dryer loads without sounding bossy.",
+        "ja": "食洗機やシンク・カウンターの片付け、ゴミ出し、洗濯乾燥機の順番を気持ちよく連携しましょう。",
+        "ne": "डिशवाशर, सिङ्क सरसफाइ, रिसाइक्लिङ र वाशिङ मेसिनको पालो मित्रवत् पारामा मिलाउन सिक्नुहोस्।",
+        "zh": "自然分工装卸洗碗机、刷锅擦台面、倒垃圾回收物，以及礼貌轮换洗衣机和烘干机。",
+        "ko": "식기세척기와 싱크대 정리, 분리수거, 공용 세탁·건조기 사용을 기분 좋게 나눠 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "kitchen-cooking",
+      "phraseSceneCaption": {
+        "en": "Teaming up after dinner to load the dishwasher, wipe the counters, and swap laundry loads.",
+        "ja": "夕食後に食洗機とカウンター拭きを手分けし、洗濯機の入れ替えも声をかけ合う場面です。",
+        "ne": "डिनरपछि डिशवाशर र काउन्टर सफा गर्ने काम बाँड्दै लुगा ड्रायरमा सार्ने सल्लाह गर्दै।",
+        "zh": "晚饭后默契分工装洗碗机和擦台面，顺便协调把洗好的衣服转进烘干机。",
+        "ko": "저녁 식사 후 식기세척기와 조리대 정리를 나누고 세탁물을 건조기로 옮기는 것을 상의하는 장면이에요."
+      },
+      "phraseSeed": 262,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l26-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l26-cl-1",
+              "situation": {
+                "en": "Splitting after-dinner kitchen cleanup fairly",
+                "ja": "食後のキッチン片付け（食洗機・シンク・カウンター）を分担する",
+                "ne": "डिनरपछिको भान्सा सरसफाइ बराबरी बाँडफाँड गर्दा",
+                "zh": "晚饭后公平分工收拾厨房与水槽",
+                "ko": "저녁 식사 후 주방 뒷정리 공평하게 나누기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You offer a split",
+                "ja": "分担の提案",
+                "ne": "तपाईंको प्रस्ताव",
+                "zh": "你提议分工",
+                "ko": "분담 제안"
+              },
+              "replyRole": {
+                "en": "Housemate replies",
+                "ja": "同居人の返し",
+                "ne": "रूममेटको जवाफ",
+                "zh": "室友回应",
+                "ko": "동거인 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l26-p-1",
+                  "en": "I'll load the dishwasher if you want to wipe down the counters.",
+                  "spokenText": "I'll load the dishwasher if you want to wipe down the counters.",
+                  "meaning": {
+                    "en": "Splitting after-dinner kitchen cleanup fairly",
+                    "ja": "私が食洗機に食器を入れるから、カウンター拭くのをお願いしてもいい？",
+                    "ne": "म भाँडाहरू डिशवाशरमा हाल्छु, तिमी काउन्टर पुछिदिन्छौ त?",
+                    "zh": "我来把碗装进洗碗机，你顺手擦一下台面好吗？",
+                    "ko": "내가 식기세척기에 그릇 넣을 테니까 네가 조리대 좀 닦아 줄래?"
+                  }
+                },
+                {
+                  "id": "l26-p-2",
+                  "en": "I can wash the pans in the sink with a sponge while you dry.",
+                  "spokenText": "I can wash the pans in the sink with a sponge while you dry.",
+                  "meaning": {
+                    "en": "Splitting after-dinner kitchen cleanup fairly",
+                    "ja": "私がシンクでスポンジを使って鍋を洗うから、拭く方をお願いできる？",
+                    "ne": "म सिङ्कमा स्पन्जले भाँडा माझ्छु, तिमी पुछ्ने काम गर्छौ त?",
+                    "zh": "我在水槽用海绵把锅刷了，你帮忙擦干行吗？",
+                    "ko": "내가 싱크대에서 수세미로 냄비 닦을 테니까 네가 물기 좀 닦아 줄래?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l26-r-1",
+                  "en": "Deal! I'll wipe down the counters right now.",
+                  "spokenText": "Deal! I'll wipe down the counters right now.",
+                  "meaning": {
+                    "en": "Splitting after-dinner kitchen cleanup fairly",
+                    "ja": "了解！今すぐカウンター拭くね。",
+                    "ne": "ल हुन्छ! म अहिल्यै काउन्टर पुछिदिन्छु।",
+                    "zh": "成交！我这就擦台面。",
+                    "ko": "좋아! 내가 지금 바로 조리대 닦을게."
+                  }
+                },
+                {
+                  "id": "l26-r-2",
+                  "en": "Sounds fair - let's knock it out fast.",
+                  "spokenText": "Sounds fair, let's knock it out fast.",
+                  "meaning": {
+                    "en": "Splitting after-dinner kitchen cleanup fairly",
+                    "ja": "いいね、さっと片付けちゃおう。",
+                    "ne": "ठीकै छ नि - छिट्टै सिध्याऔँ है।",
+                    "zh": "挺公平的 - 咱们赶紧弄完吧。",
+                    "ko": "공평하네 - 후딱 끝내 버리자."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Volunteering your half first makes splitting kitchen cleanup feel completely fair.",
+                "ja": "自分がやることを先に言うと、片付けの分担がとてもフェアに聞こえます。",
+                "ne": "आफ्नो भागको काम पहिले भनिदिँदा भान्सा सफा गर्ने बाँडफाँड एकदम न्यायोचित लाग्छ।",
+                "zh": "先主动揽下自己那份活儿，提议分工就会显得非常公平自然。",
+                "ko": "내가 할 몫을 먼저 말하면 뒷정리 분담이 훨씬 공평하고 기분 좋게 들려요."
+              }
+            },
+            {
+              "id": "l26-cl-2",
+              "situation": {
+                "en": "Asking a housemate kindly to unload the dishwasher",
+                "ja": "ルームメイトに優しく食洗機の片付けをお願いする",
+                "ne": "रूममेटलाई नरम पारामा डिशवाशर खाली गर्न अनुरोध गर्दा",
+                "zh": "温和提醒室友有空时收拾洗碗机",
+                "ko": "동거인에게 식기세척기 정리를 부드럽게 부탁하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Friendly nudge",
+                "ja": "優しい声かけ",
+                "ne": "मित्रवत् अनुरोध",
+                "zh": "温和提醒",
+                "ko": "부드러운 부탁"
+              },
+              "replyRole": {
+                "en": "Housemate replies",
+                "ja": "相手の返し",
+                "ne": "रूममेटको जवाफ",
+                "zh": "室友回应",
+                "ko": "동거인 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l26-p-3",
+                  "en": "Hey, whenever you get a sec, could you unload the dishwasher?",
+                  "spokenText": "Hey, whenever you get a sec, could you unload the dishwasher?",
+                  "meaning": {
+                    "en": "Asking a housemate kindly to unload the dishwasher",
+                    "ja": "ねえ、手が空いたときでいいんだけど、食洗機の食器を片付けてもらえる？",
+                    "ne": "ए, तिमीलाई एकछिन फुर्सद मिलेको बेला डिशवाशरबाट सफा भाँडा निकालिदिन सक्छौ कि?",
+                    "zh": "嘿，等你哪会儿有空了，能帮忙把洗碗机里的碗拿出来收好吗？",
+                    "ko": "있잖아, 시간 잠깐 날 때 식기세척기 다 된 그릇 좀 꺼내 줄 수 있어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l26-r-3",
+                  "en": "Sure thing! I'll grab it right after this call.",
+                  "spokenText": "Sure thing! I'll grab it right after this call.",
+                  "meaning": {
+                    "en": "Asking a housemate kindly to unload the dishwasher",
+                    "ja": "了解！この電話が終わったらすぐやるね。",
+                    "ne": "भइहाल्छ! यो फोन सकिनेबित्तिकै गरिहाल्छु।",
+                    "zh": "没问题！我打完这通电话就去。",
+                    "ko": "물론이지! 이 통화 끝나자마자 바로 할게."
+                  }
+                },
+                {
+                  "id": "l26-r-3b",
+                  "en": "On it! Give me just a few minutes.",
+                  "spokenText": "On it! Give me just a few minutes.",
+                  "meaning": {
+                    "en": "Asking a housemate kindly to unload the dishwasher",
+                    "ja": "わかった、やるね！数分だけ待って。",
+                    "ne": "अहिले गरिहाल्छु! मलाई केही मिनेट देऊ है।",
+                    "zh": "马上弄！给我几分钟就好。",
+                    "ko": "알겠어, 지금 할게! 몇 분만 기다려 줘."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Whenever you get a sec\" keeps a chore reminder friendly, never bossy.",
+                "ja": "「whenever you get a sec」を添えると、命令っぽくならずフレンドリーに頼めます。",
+                "ne": "\"Whenever you get a sec\" जोड्दा काम अह्राएको जस्तो नभई मित्रवत् अनुरोध सुनिन्छ।",
+                "zh": "加上“whenever you get a sec（你有空的时候）”，提醒家务就不会显得强势说教。",
+                "ko": "\"whenever you get a sec(시간 날 때)\"을 붙이면 재촉하거나 시키는 느낌 없이 친근하게 부탁할 수 있어요."
+              }
+            },
+            {
+              "id": "l26-cl-2b",
+              "situation": {
+                "en": "Splitting trash and recycling night",
+                "ja": "ゴミ出しと資源ゴミの持ち出しを分担する",
+                "ne": "फोहोर र रिसाइक्लिङ बिन बाहिर निकाल्ने काम बाँड्दा",
+                "zh": "配合分担倒垃圾和拿回收箱",
+                "ko": "쓰레기·재활용 분리수거 나누기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You offer a split",
+                "ja": "分担の声かけ",
+                "ne": "तपाईंको प्रस्ताव",
+                "zh": "你提议分工",
+                "ko": "분담 제안"
+              },
+              "replyRole": {
+                "en": "Housemate replies",
+                "ja": "相手の返し",
+                "ne": "रूममेटको जवाफ",
+                "zh": "室友回应",
+                "ko": "동거인 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l26-p-4",
+                  "en": "Trash goes out tonight - I've got the trash bag if you grab the recycling bin.",
+                  "spokenText": "Trash goes out tonight, I've got the trash bag if you grab the recycling bin.",
+                  "meaning": {
+                    "en": "Splitting trash and recycling night",
+                    "ja": "今夜ゴミ出しだね - ゴミ袋は私が持つから、リサイクルの箱お願いできる？",
+                    "ne": "आज राति फोहोर बाहिर निकाल्ने दिन हो - म फोहोरको झोला बोक्छु, तिमी रिसाइक्लिङ बिन समात्छौ कि?",
+                    "zh": "今晚得倒垃圾 - 我拿垃圾袋，你帮忙把回收箱拿下去行吗？",
+                    "ko": "오늘 밤 쓰레기 내놓는 날이네 - 쓰레기봉투는 내가 들 테니까 재활용 통 좀 맡아 줄래?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l26-r-4",
+                  "en": "Easy, I'll take the recycling bin down right now.",
+                  "spokenText": "Easy, I'll take the recycling bin down right now.",
+                  "meaning": {
+                    "en": "Splitting trash and recycling night",
+                    "ja": "お安い御用、今すぐリサイクルの箱持って降りるよ。",
+                    "ne": "सजिलो छ नि, म अहिल्यै रिसाइक्लिङ बिन तल लगिहाल्छु।",
+                    "zh": "小意思，我这就把回收箱拎下去。",
+                    "ko": "문제없지, 지금 바로 재활용 통 가지고 내려갈게."
+                  }
+                },
+                {
+                  "id": "l26-r-4b",
+                  "en": "Sounds good - let me break down that box first.",
+                  "spokenText": "Sounds good, let me break down that box first.",
+                  "meaning": {
+                    "en": "Splitting trash and recycling night",
+                    "ja": "了解 - まずその段ボールを畳んでから持っていくね。",
+                    "ne": "हुन्छ नि - पहिले म त्यो कार्टुन बाकस पटाएर हाल्छु है।",
+                    "zh": "行啊 - 我先把那个纸箱拆平。",
+                    "ko": "좋아 - 먼저 저 박스부터 접고 들고 갈게."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying \"I've got X if you grab Y\" splits trash night into two quick one-minute trips.",
+                "ja": "「私がこっちを持つから、そっちをお願い」と言うと、ゴミ出しが一瞬で気持ちよく終わります。",
+                "ne": "\"म यो समात्छु, तिमी त्यो गर\" भन्दा फोहोर फाल्ने काम छिटो र सहज रूपमा बाँडिन्छ।",
+                "zh": "说“我拿这袋，你拿那箱”，一分钟就能爽快分担完倒垃圾的活儿。",
+                "ko": "\"내가 이거 들 테니 네가 저거 맡아 줄래?\"라고 하면 분리수거를 가볍고 공평하게 나눌 수 있어요."
+              }
+            },
+            {
+              "id": "l26-cl-3",
+              "situation": {
+                "en": "Checking if a roommate needs the washer next",
+                "ja": "自分が洗濯をまわす前に、次に洗濯機を使うか聞く",
+                "ne": "आफूले लुगा धुन हाल्दा रूममेटलाई वाशर चाहिन्छ कि भनी सोध्दा",
+                "zh": "洗衣服前先确认室友等会儿是否要用洗衣机",
+                "ko": "빨래 돌리기 전에 다음으로 세탁기 쓸지 물어보기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check first",
+                "ja": "ひと声かける",
+                "ne": "पहिले सोध्दा",
+                "zh": "你先确认",
+                "ko": "먼저 물어보기"
+              },
+              "replyRole": {
+                "en": "Roommate replies",
+                "ja": "相手の返し",
+                "ne": "रूममेटको जवाफ",
+                "zh": "室友回应",
+                "ko": "룸메이트 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l26-p-5",
+                  "en": "I'm throwing a load of laundry in now - do you need the washer after me?",
+                  "spokenText": "I'm throwing a load of laundry in now, do you need the washer after me?",
+                  "meaning": {
+                    "en": "Checking if a roommate needs the washer next",
+                    "ja": "今から洗濯を1回まわすんだけど、私のあとに洗濯機使う？",
+                    "ne": "म अहिले एक लट लुगा धुन हाल्दै छु - मेरो पछि तिमीलाई वाशर चाहिन्छ कि?",
+                    "zh": "我现在准备洗一桶衣服 - 我洗完之后你需要用洗衣机吗？",
+                    "ko": "나 지금 빨래 한 번 돌리려는데, 내 다음에 세탁기 써야 해?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l26-r-7",
+                  "en": "I'm good for tonight - I still need to fold my last load!",
+                  "spokenText": "I'm good for tonight, I still need to fold my last load!",
+                  "tag": {
+                    "en": "No need",
+                    "ja": "今日は不要",
+                    "ne": "अहिले पर्दैन",
+                    "zh": "暂不用洗",
+                    "ko": "오늘은 괜찮음"
+                  },
+                  "meaning": {
+                    "en": "Checking if a roommate needs the washer next",
+                    "ja": "今夜は大丈夫！前回の洗濯物をまだ畳まなきゃいけなくてさ。",
+                    "ne": "आज रातिलाई पर्दैन - अघिल्लो पटकको लुगा नै पट्याउन बाँकी छ!",
+                    "zh": "我今晚不用啦 - 上一桶衣服我还没叠呢！",
+                    "ko": "난 오늘 밤 괜찮아 - 지난번 빨래도 아직 다 못 갰거든!"
+                  }
+                },
+                {
+                  "id": "l26-r-7b",
+                  "en": "Yes please! Give me a shout when yours finishes.",
+                  "spokenText": "Yes please! Give me a shout when yours finishes.",
+                  "tag": {
+                    "en": "Next in line",
+                    "ja": "次に使う",
+                    "ne": "पछिको पालो",
+                    "zh": "接着用",
+                    "ko": "다음 차례"
+                  },
+                  "meaning": {
+                    "en": "Checking if a roommate needs the washer next",
+                    "ja": "うん、お願い！そっちが終わったら声かけてね。",
+                    "ne": "अँ चाहिन्छ नि! तिम्रो सकिएपछि मलाई भन है।",
+                    "zh": "要的麻烦啦！你洗完喊我一声。",
+                    "ko": "응 써야 해! 네 거 끝나면 나한테 말 좀 해 줘."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Throwing a load of laundry in\" sounds super natural, and checking who's next prevents a wet-clothes bottleneck.",
+                "ja": "「throwing a load of laundry in」は日常でよく使う言い方で、事前に「次使う？」と聞くだけで洗濯待ちのストレスがなくなります。",
+                "ne": "\"Throwing a load of laundry in\" सहज दैनिक बोली हो, र पालो सोधिराख्दा वाशर कुर्नुपर्ने झन्झट हुँदैन।",
+                "zh": "说“throwing a load of laundry in（丢一桶衣服去洗）”非常地道，提前问一句谁要用能省去很多等洗衣机的麻烦。",
+                "ko": "\"throwing a load of laundry in\"은 일상에서 아주 흔한 표현이고, 다음 사람 순서를 미리 물어보면 세탁기 겹칠 일이 없어요."
+              }
+            },
+            {
+              "id": "l26-cl-3b",
+              "situation": {
+                "en": "Asking before moving clothes to the dryer",
+                "ja": "洗濯機の中の服を乾燥機に移していいか確認する",
+                "ne": "वाशरको लुगा ड्रायरमा सार्नुअघि अनुमति माग्दा",
+                "zh": "把室友洗好的衣服挪进烘干机前先询问",
+                "ko": "세탁기에 있는 옷을 건조기로 옮기기 전에 물어보기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check first",
+                "ja": "ひと声かける",
+                "ne": "पहिले सोध्दा",
+                "zh": "你先询问",
+                "ko": "먼저 물어보기"
+              },
+              "replyRole": {
+                "en": "Roommate replies",
+                "ja": "相手の返し",
+                "ne": "रूममेटको जवाफ",
+                "zh": "室友回应",
+                "ko": "룸메이트 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l26-p-6",
+                  "en": "Mind if I switch your clothes to the dryer?",
+                  "spokenText": "Mind if I switch your clothes to the dryer?",
+                  "meaning": {
+                    "en": "Asking before moving clothes to the dryer",
+                    "ja": "洗濯機の中の服、乾燥機に移しちゃっても大丈夫？",
+                    "ne": "वाशरमा भएको तिम्रो लुगा ड्रायरमा सारिदिँदा हुन्छ?",
+                    "zh": "介意我把你洗衣机里的衣服转进烘干机吗？",
+                    "ko": "세탁기에 있는 네 옷 건조기로 옮겨도 괜찮을까?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l26-r-5",
+                  "en": "Oh please do - thank you! Low heat if you don't mind.",
+                  "spokenText": "Oh please do, thank you! Low heat if you don't mind.",
+                  "tag": {
+                    "en": "Low heat",
+                    "ja": "低温でお願い",
+                    "ne": "कम तापमा",
+                    "zh": "低温烘干",
+                    "ko": "저온 설정"
+                  },
+                  "meaning": {
+                    "en": "Asking before moving clothes to the dryer",
+                    "ja": "わあ、ぜひお願い、ありがとう！差し支えなければ低温設定にしてもらえる？",
+                    "ne": "ओहो सारिदेऊ न, धन्यवाद! झन्झट हुँदैन भने कम तापमा राखिदेऊ है।",
+                    "zh": "太好了麻烦你，谢谢！如果不介意的话请帮我选低温档。",
+                    "ko": "아 꼭 좀 부탁해, 고마워! 괜찮으면 저온으로 돌려줄래?"
+                  }
+                },
+                {
+                  "id": "l26-r-6",
+                  "en": "Thanks! Toss in a dryer sheet too, and feel free to use my detergent.",
+                  "spokenText": "Thanks! Toss in a dryer sheet too, and feel free to use my detergent.",
+                  "tag": {
+                    "en": "Share supplies",
+                    "ja": "シート・洗剤",
+                    "ne": "सिट र डिटरजेन्ट",
+                    "zh": "加柔顺纸",
+                    "ko": "세제·시트 공유"
+                  },
+                  "meaning": {
+                    "en": "Asking before moving clothes to the dryer",
+                    "ja": "ありがとう！乾燥機シートも1枚入れて、洗剤も私の使ってね。",
+                    "ne": "धन्यवाद! एउटा ड्रायर सिट पनि हालिदेऊ है, अनि मेरो डिटरजेन्ट प्रयोग गर्दा हुन्छ।",
+                    "zh": "谢啦！顺便放张烘干柔顺纸，洗衣液也尽管用我的。",
+                    "ko": "고마워! 건조기 시트도 하나 넣어 주고 내 세제도 편하게 써."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Always ask before drying someone's clothes in case they need low heat or a dryer sheet.",
+                "ja": "縮みやすい服もあるので、移す前に一言聞いて「低温でお願い」とやりとりできると安心です。",
+                "ne": "कुनै लुगा उच्च तापमा खुम्चिन सक्ने हुनाले ड्रायरमा सार्नुअघि सोध्दा दुवैलाई ढुक्क हुन्छ।",
+                "zh": "有些衣物怕高温缩水，移进烘干机前先问一句最贴心实用。",
+                "ko": "줄어드는 옷이 있을 수 있으니 먼저 물어보고 '저온으로 부탁해'라고 답하면 완벽해요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l26-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Post-Dinner Kitchen Split & Shared Laundry",
+            "ja": "食後のキッチン片付けと洗濯の連携",
+            "ne": "डिनरपछिको भान्सा सरसफाइ र लुगा धुने सल्लाह",
+            "zh": "晚饭后收拾厨房与协调烘干机",
+            "ko": "저녁 식사 후 주방 정리와 세탁물 교대"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "After dinner in their shared apartment. Sabina suggests splitting kitchen cleanup with her housemate Jake, who offers to move her laundry to the dryer and take down the recycling.",
+            "ja": "夕食後のシェアアパートにて。サビーナがルームメイトのジェイクにキッチンの片付けを分担しようと提案すると、ジェイクは洗濯物の入れ替えと資源ゴミ出しも引き受けてくれます。",
+            "ne": "साझा अपार्टमेन्टमा डिनरपछि। सबिनाले रूममेट जेकसँग भान्सा सफा गर्ने काम बाँड्ने सल्लाह गर्दा जेकले वाशरको लुगा ड्रायरमा सार्ने र रिसाइक्लिङ बिन तल लैजाने जिम्मा पनि लिन्छन्।",
+            "zh": "合租公寓晚饭后。萨比娜提议和室友杰克分工收拾厨房，杰克顺手帮她把洗好的衣服放进烘干机，还主动下楼顺便拿走回收箱。",
+            "ko": "함께 사는 아파트에서 저녁 식사를 마친 뒤. 사비나가 룸메이트 제이크에게 주방 뒷정리 분담을 제안하자, 제이크는 빨래를 건조기로 옮기고 재활용 통도 내놓겠다고 합니다."
+          },
+          "turns": [
+            {
+              "id": "l26-c1-t1",
+              "who": "Sabina",
+              "avatar": "maya",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "I'll load the dishwasher if you want to wipe down the counters.",
+              "spokenText": "I'll load the dishwasher if you want to wipe down the counters.",
+              "highlights": [
+                "load the dishwasher",
+                "wipe down the counters"
+              ],
+              "meaning": {
+                "en": "I'll load the dishwasher if you want to wipe down the counters.",
+                "ja": "私が食洗機に食器を入れるから、カウンター拭くのをお願いしてもいい？",
+                "ne": "म डिशवाशरमा भाँडा हाल्छु, तिमी काउन्टर पुछिदिन्छौ त?",
+                "zh": "我来把碗装进洗碗机，你顺手擦一下台面好吗？",
+                "ko": "내가 식기세척기에 그릇 넣을 테니까 네가 조리대 좀 닦아 줄래?"
+              }
+            },
+            {
+              "id": "l26-c1-t2",
+              "who": "Jake",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Deal! Also, mind if I switch your clothes to the dryer?",
+              "spokenText": "Deal! Also, mind if I switch your clothes to the dryer?",
+              "highlights": [
+                "mind if I switch your clothes to the dryer?"
+              ],
+              "meaning": {
+                "en": "Deal! Also, mind if I switch your clothes to the dryer?",
+                "ja": "了解！あと、洗濯機の服を乾燥機に移しちゃってもいい？",
+                "ne": "हुन्छ नि! अनि तिम्रो लुगा ड्रायरमा सारिदिँदा ठीकै हुन्छ?",
+                "zh": "成交！对了，介意我把你的衣服转到烘干机里吗？",
+                "ko": "좋지! 그리고 네 빨래 건조기로 옮겨 놔도 괜찮아?"
+              }
+            },
+            {
+              "id": "l26-c1-t3",
+              "who": "Sabina",
+              "avatar": "maya",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Oh please do - low heat if you don't mind! Use my detergent too.",
+              "spokenText": "Oh please do, low heat if you don't mind! Use my detergent too.",
+              "highlights": [
+                "Low heat if you don't mind",
+                "detergent"
+              ],
+              "meaning": {
+                "en": "Oh please do - low heat if you don't mind! Use my detergent too.",
+                "ja": "ぜひお願い、低温設定にしてもらえると助かる！洗剤も私の使ってね。",
+                "ne": "सारिदेऊ न - कम तापमा राखिदेऊ है! डिटरजेन्ट पनि मेरै प्रयोग गर।",
+                "zh": "麻烦你啦，帮我开低温档就行！洗衣液也尽管用我的。",
+                "ko": "꼭 좀 부탁해, 저온으로 돌려줘! 세제도 내 거 편하게 써."
+              }
+            },
+            {
+              "id": "l26-c1-t4",
+              "who": "Jake",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Lifesaver! And I'll grab the recycling bin on my way down.",
+              "spokenText": "Lifesaver! And I'll grab the recycling bin on my way down.",
+              "highlights": [
+                "grab the recycling bin"
+              ],
+              "meaning": {
+                "en": "Lifesaver! And I'll grab the recycling bin on my way down.",
+                "ja": "助かる！じゃあ下に降りるついでにリサイクルの箱も持って行くね。",
+                "ne": "बचायौ! अनि तल जाँदै गर्दा म रिसाइक्लिङ बिन पनि लैजान्छु है।",
+                "zh": "太棒了！那我下楼顺手把回收箱也拎下去。",
+                "ko": "살았다! 내려가는 길에 재활용 통도 내가 들고 갈게."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Adjusting Room Comfort, Tidying Up & Locking Up",
+        "ja": "室温の調整・10分片付け・夜の戸締まり確認",
+        "ne": "कोठाको तापक्रम मिलाउने, छिटो सफा गर्ने र ढोका जाँच्ने",
+        "zh": "调节室温、快速收拾客厅与睡前锁门",
+        "ko": "실내 온도 조절, 10분 거실 정리, 밤 문단속 확인"
+      },
+      "shortTitle": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "lead": {
+        "en": "Check comfort before changing the AC or thermostat, spot misplaced keys, rally a quick tidy, and confirm the front door is locked.",
+        "ja": "冷暖房やサーモスタットの温度変更を相談し、探し物の案内や10分片付け、寝る前の戸締まり確認を自然に行いましょう。",
+        "ne": "एसी वा थर्मोस्ट्याट चलाउनुअघि सल्लाह गर्न, हराएको साँचो भेट्टाउन, छिटो बैठक कोठा मिलाउन र ढोकाको चुकुल पक्का गर्न सिक्नुहोस्।",
+        "zh": "调整空调或恒温器前礼貌询问感受，帮室友找钥匙、发起十分钟收拾客厅，并在睡前确认大门反锁。",
+        "ko": "에어컨이나 온도조절기를 바꿀 때 먼저 물어보고, 물건 위치 알려 주기, 10분 정돈, 현관 문단속 확인을 자연스럽게 해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "home-living",
+      "phraseSceneCaption": {
+        "en": "Checking the living room thermostat together and making sure the front door is locked for the night.",
+        "ja": "リビングのサーモスタットで室温を調整し、寝る前に玄関の鍵を確認する場面です。",
+        "ne": "बैठक कोठाको थर्मोस्ट्याटमा तापक्रम मिलाउँदै राति सुत्नुअघि मूल ढोकाको चुकुल पक्का गर्दै।",
+        "zh": "在客厅调节墙上的恒温器，并在睡前确认前门已经锁好、厨房关灯。",
+        "ko": "거실 온도조절기로 실내 온도를 맞추고 잠들기 전 현관문 잠금을 확인하는 장면이에요."
+      },
+      "phraseSeed": 263,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l26-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l26-cl-4",
+              "situation": {
+                "en": "Checking comfort & agreeing on the thermostat",
+                "ja": "部屋の暑さ・寒さを気遣いながらエアコンやサーモスタットを調整する",
+                "ne": "कोठाको चिसो-तातो बुझेर एसी र थर्मोस्ट्याट मिलाउँदा",
+                "zh": "先顾及大家体感再调节空调和恒温器度数",
+                "ko": "실내 온도 배려하며 에어컨·온도조절기 맞추기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check comfort",
+                "ja": "体感の確認",
+                "ne": "तपाईंको सोधाइ",
+                "zh": "你先询问",
+                "ko": "먼저 묻기"
+              },
+              "replyRole": {
+                "en": "Housemate replies",
+                "ja": "相手の返し",
+                "ne": "रूममेटको जवाफ",
+                "zh": "室友回应",
+                "ko": "동거인 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l26-p-7",
+                  "en": "It's a little stuffy in here - mind if I crack a window or turn up the AC?",
+                  "spokenText": "It's a little stuffy in here, mind if I crack a window or turn up the AC?",
+                  "meaning": {
+                    "en": "Checking comfort & agreeing on the thermostat",
+                    "ja": "ここちょっと空気がこもってるね - 窓を少し開けるか、冷房を強めてもいい？",
+                    "ne": "यहाँ अलि गुम्सिएजस्तो भएछ - झ्याल अलि खोलौँ कि एसी बढाऊँ?",
+                    "zh": "屋里有点闷 - 介意我把窗户开条缝或者把空调开大点吗？",
+                    "ko": "여기 공기가 좀 답답하네 - 창문을 살짝 열거나 에어컨 좀 세게 틀어도 될까?"
+                  }
+                },
+                {
+                  "id": "l26-p-8",
+                  "en": "Is it chilly in here to you, or just me?",
+                  "spokenText": "Is it chilly in here to you, or just me?",
+                  "meaning": {
+                    "en": "Checking comfort & agreeing on the thermostat",
+                    "ja": "この部屋ちょっと肌寒くない？私だけかな？",
+                    "ne": "यहाँ भित्र अलि चिसो भएको हो कि मलाई मात्र त्यस्तो लागेको?",
+                    "zh": "你觉得屋里有点凉吗，还是只有我这么觉得？",
+                    "ko": "여기 좀 쌀쌀하지 않아, 나만 추운가?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l26-r-8",
+                  "en": "Yeah, a little chilly - feel free to turn down the AC.",
+                  "spokenText": "Yeah, a little chilly, feel free to turn down the AC.",
+                  "meaning": {
+                    "en": "Checking comfort & agreeing on the thermostat",
+                    "ja": "うん、ちょっと肌寒いね。遠慮なく冷房を弱めていいよ。",
+                    "ne": "अँ, अलिकति चिसो छ - धक नमानी एसी कम गर्दा हुन्छ।",
+                    "zh": "是有点凉 - 你尽管把空调调小一点吧。",
+                    "ko": "응, 좀 쌀쌀하네 - 편하게 에어컨 약하게 줄여도 돼."
+                  }
+                },
+                {
+                  "id": "l26-r-9",
+                  "en": "Go for it! Let's set the thermostat to 72.",
+                  "spokenText": "Go for it! Let's set the thermostat to seventy-two.",
+                  "meaning": {
+                    "en": "Checking comfort & agreeing on the thermostat",
+                    "ja": "いいよ！サーモスタットを72度に設定しよう。",
+                    "ne": "हुन्छ नि! थर्मोस्ट्याटलाई ७२ डिग्रीमा मिलाएर राखौँ न।",
+                    "zh": "好呀！咱们把恒温器设到72度吧。",
+                    "ko": "그러자! 온도조절기를 72도로 맞춰 두자."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Naming a specific thermostat number avoids any \"turn up / turn down\" confusion.",
+                "ja": "具体的な数字（72度など）で伝えると、冷房を強める・弱めるの勘違いが起きません。",
+                "ne": "थर्मोस्ट्याटको अंक नै तोकेर भन्दा बढाउने वा घटाउने दोधार हुँदैन।",
+                "zh": "直接说出恒温器度数（如72华氏度），比说调高调低更清晰零误会。",
+                "ko": "온도조절기 숫자를 콕 집어 말하면 에어컨을 올릴지 내릴지 헷갈리지 않아요."
+              }
+            },
+            {
+              "id": "l26-cl-5",
+              "situation": {
+                "en": "Helping a housemate spot misplaced keys or items",
+                "ja": "鍵やスマホを探している同居人に場所を教える",
+                "ne": "साँचो वा सामान खोजिरहेको साथीलाई राखेको ठाउँ देखाइदिँदा",
+                "zh": "帮找钥匙或手机的室友指出放在哪儿了",
+                "ko": "열쇠나 물건을 찾는 동거인에게 위치 알려 주기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Housemate asks",
+                "ja": "相手の質問",
+                "ne": "रूममेटको प्रश्न",
+                "zh": "室友问",
+                "ko": "동거인 질문"
+              },
+              "replyRole": {
+                "en": "You point it out",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你指出来",
+                "ko": "위치 알려 주기"
+              },
+              "prompts": [
+                {
+                  "id": "l26-p-9",
+                  "en": "Hey, have you seen my keys anywhere?",
+                  "spokenText": "Hey, have you seen my keys anywhere?",
+                  "meaning": {
+                    "en": "Helping a housemate spot misplaced keys or items",
+                    "ja": "ねえ、私の鍵どこかで見た？",
+                    "ne": "ए, कतै मेरो साँचो देख्यौ कि?",
+                    "zh": "嘿，你在哪儿看到我的钥匙了吗？",
+                    "ko": "있잖아, 혹시 내 열쇠 어디서 못 봤어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l26-r-10",
+                  "en": "Check the kitchen counter by the fruit bowl!",
+                  "spokenText": "Check the kitchen counter by the fruit bowl!",
+                  "meaning": {
+                    "en": "Helping a housemate spot misplaced keys or items",
+                    "ja": "フルーツボウルの横のキッチンカウンターを見てみて！",
+                    "ne": "फलफूलको कचौरा छेउको भान्सा काउन्टरमा हेर त!",
+                    "zh": "去看看果盘旁边的厨房台面吧！",
+                    "ko": "과일 그릇 옆 주방 조리대 한번 확인해 봐!"
+                  }
+                },
+                {
+                  "id": "l26-r-11",
+                  "en": "Pretty sure I saw them right by the sink earlier.",
+                  "spokenText": "Pretty sure I saw them right by the sink earlier.",
+                  "meaning": {
+                    "en": "Helping a housemate spot misplaced keys or items",
+                    "ja": "さっきシンクのすぐ横に置いてあった気がするよ。",
+                    "ne": "अघि सिङ्कको ठीक छेउमा देखेजस्तो लाग्छ।",
+                    "zh": "我刚才好像在水槽旁边看到过。",
+                    "ko": "아까 싱크대 바로 옆에 놓여 있던 것 같은데."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Anchoring to a landmark (\"by the fruit bowl\" or \"by the sink\") helps them spot it fast.",
+                "ja": "「フルーツボウルの横」や「シンクの横」のように目印を添えると一発で見つかります。",
+                "ne": "'फलफूलको कचौरा छेउ' वा 'सिङ्कछेउ' जस्तो चिनो बताउँदा तुरुन्तै भेटिन्छ।",
+                "zh": "加上“果盘旁边”或“水槽旁边”这样的小地标，对方一眼就能找到。",
+                "ko": "'과일 바구니 옆'이나 '싱크대 옆'처럼 눈에 띄는 기준점을 짚어 주면 바로 찾아요."
+              }
+            },
+            {
+              "id": "l26-cl-6",
+              "situation": {
+                "en": "Rallying a quick living room tidy up",
+                "ja": "リビングをさっと10分で片付けようと声をかける",
+                "ne": "बैठक कोठा छिटोछिटो दस मिनेटमा सफा गर्न आग्रह गर्दा",
+                "zh": "号召大家花十分钟快速收拾客厅",
+                "ko": "거실을 10분만 후딱 같이 정리하자고 말하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You suggest",
+                "ja": "あなたの提案",
+                "ne": "तपाईंको प्रस्ताव",
+                "zh": "你提议",
+                "ko": "정리 제안"
+              },
+              "replyRole": {
+                "en": "Housemate replies",
+                "ja": "相手の返し",
+                "ne": "रूममेटको जवाफ",
+                "zh": "室友回应",
+                "ko": "동거인 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l26-p-10",
+                  "en": "Let's do a quick ten-minute tidy up in the living room.",
+                  "spokenText": "Let's do a quick ten-minute tidy up in the living room.",
+                  "meaning": {
+                    "en": "Rallying a quick living room tidy up",
+                    "ja": "リビングを10分だけパパッと片付けちゃおう。",
+                    "ne": "बैठक कोठामा दस मिनेट लगाएर छिटोछिटो सामान मिलाऔँ न।",
+                    "zh": "咱们花十分钟把客厅快速收拾一下吧。",
+                    "ko": "거실 딱 10분만 후딱 치우자."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l26-r-12",
+                  "en": "Down! Let's knock it out before bed.",
+                  "spokenText": "Down! Let's knock it out before bed.",
+                  "tag": {
+                    "en": "Quick tidy",
+                    "ja": "さっと片付け",
+                    "ne": "छिटो सफाइ",
+                    "zh": "一起收拾",
+                    "ko": "거실 정리"
+                  },
+                  "meaning": {
+                    "en": "Rallying a quick living room tidy up",
+                    "ja": "賛成！寝る前にササッと片付けよう。",
+                    "ne": "हुन्छ! सुत्नुअघि फटाफट मिलाऔँ।",
+                    "zh": "好呀！睡前赶紧收拾完。",
+                    "ko": "좋지! 자기 전에 후딱 치우자."
+                  }
+                },
+                {
+                  "id": "l26-r-12b",
+                  "en": "Sounds good - I'll grab the mugs and fold the throws.",
+                  "spokenText": "Sounds good, I'll grab the mugs and fold the throws.",
+                  "tag": {
+                    "en": "Pitch in",
+                    "ja": "手分けする",
+                    "ne": "हातेमालो",
+                    "zh": "分头行动",
+                    "ko": "손발 맞추기"
+                  },
+                  "meaning": {
+                    "en": "Rallying a quick living room tidy up",
+                    "ja": "いいね - マグカップを片付けてブランケット畳むね。",
+                    "ne": "राम्रो छ - म मगहरू उठाउँछु र ब्ल्याङ्केट पट्याउँछु।",
+                    "zh": "行呀 - 我把马克杯收走再叠好毯子。",
+                    "ko": "좋아 - 내가 컵 치우고 담요 개어 둘게."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Tidy up\" means putting clutter away fast, not deep-scrubbing, and a ten-minute cap keeps it painless.",
+                "ja": "「tidy up」は散らかった物をさっと戻すことで、「10分だけ」と区切るだけで誰も気楽に動けます。",
+                "ne": "\"Tidy up\" भनेको छरिएका सामान छिटो मिलाउनु हो, अनि दस मिनेट मात्र तोक्दा कसैलाई झन्झट लाग्दैन।",
+                "zh": "“Tidy up”指把杂物顺手归位而不是大扫除，限定十分钟大家都会爽快答应。",
+                "ko": "\"tidy up\"은 대청소가 아니라 어질러진 것만 정돈하는 걸 뜻해서 10분만 하자고 하면 부담이 없어요."
+              }
+            },
+            {
+              "id": "l26-cl-6b",
+              "situation": {
+                "en": "Checking the front door lock before bed",
+                "ja": "寝る前に玄関の戸締まりと消灯を確認する",
+                "ne": "सुत्नुअघि मूल ढोकाको ताल्चा र बत्ती जाँच्दा",
+                "zh": "睡前确认前门已经反锁并关灯",
+                "ko": "잠들기 전 현관 문단속 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check in",
+                "ja": "あなたの声かけ",
+                "ne": "तपाईंको सोधाइ",
+                "zh": "你提醒确认",
+                "ko": "먼저 확인하기"
+              },
+              "replyRole": {
+                "en": "Housemate replies",
+                "ja": "相手の返し",
+                "ne": "रूममेटको जवाफ",
+                "zh": "室友回应",
+                "ko": "동거인 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l26-p-11",
+                  "en": "Did you lock the front door?",
+                  "spokenText": "Did you lock the front door?",
+                  "meaning": {
+                    "en": "Checking the front door lock before bed",
+                    "ja": "玄関の鍵って閉めた？",
+                    "ne": "तिमीले मूल ढोकामा चुकुल लगायौ?",
+                    "zh": "你锁前门了吗？",
+                    "ko": "현관문 잠갔어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l26-r-13",
+                  "en": "Yep, deadbolt's on and kitchen lights are off.",
+                  "spokenText": "Yep, deadbolt's on and kitchen lights are off.",
+                  "tag": {
+                    "en": "Locked up",
+                    "ja": "戸締まり完了",
+                    "ne": "ताल्चा पक्का",
+                    "zh": "锁好关灯",
+                    "ko": "문단속 완료"
+                  },
+                  "meaning": {
+                    "en": "Checking the front door lock before bed",
+                    "ja": "うん、補助錠もかけたしキッチンの電気も消してあるよ。",
+                    "ne": "अँ, डेडबोल्ट लागिसक्यो र भान्साको बत्ती पनि निभिसक्यो।",
+                    "zh": "锁好啦，防盗锁拧上了，厨房灯也关了。",
+                    "ko": "응, 보조잠금장치까지 채웠고 부엌 불도 다 껐어."
+                  }
+                },
+                {
+                  "id": "l26-r-13b",
+                  "en": "Wait, let me double-check the deadbolt real quick.",
+                  "spokenText": "Wait, let me double check the deadbolt real quick.",
+                  "tag": {
+                    "en": "Double-check",
+                    "ja": "念のため確認",
+                    "ne": "पक्का जाँच",
+                    "zh": "再确认一下",
+                    "ko": "다시 확인"
+                  },
+                  "meaning": {
+                    "en": "Checking the front door lock before bed",
+                    "ja": "あ、待って、念のため補助錠が閉まってるか今見てくるね。",
+                    "ne": "पख, म एकचोटि छिट्टै डेडबोल्ट पक्का हेरिहाल्छु है।",
+                    "zh": "等等，我这就再去确认一下防盗锁锁没锁。",
+                    "ko": "잠깐만, 보조잠금장치 잠겼는지 얼른 한 번 더 보고 올게."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "A quick nightly lock check gives everyone peace of mind before heading to sleep.",
+                "ja": "寝る前の短い戸締まり確認だけで、家中の全員が安心して眠れます。",
+                "ne": "सुत्नुअघिको सानो ताल्चा जाँचले घरका सबैलाई ढुक्क भएर निदाउन मद्दत गर्छ।",
+                "zh": "睡前顺口确认门锁和灯，能让同住的人睡得更踏实安心。",
+                "ko": "밤에 문단속 확인 한마디면 집에 있는 모두가 안심하고 잘 수 있어요."
+              }
+            }
+          ],
+          "note": {
+            "en": "\"Turn up the AC\" usually means making the room cooler (stronger air conditioning), while \"turn down the AC\" makes it less cold. If you want zero confusion, refer to the number on the thermostat (\"Let's set it to 72\").",
+            "ja": "**Turn up the AC** は通常「冷房の出力を上げて部屋をもっと涼しくする」意味で、**turn down the AC** は「冷房を弱めて寒さを和らげる」意味になります。誤解をゼロにしたいときは、**thermostat** の設定温度の数字で言う（例：**Let's set it to 72**）のが確実です。",
+            "ne": "**Turn up the AC** को अर्थ प्रायः एसीको पावर बढाएर कोठा अझ चिसो बनाउनु हुन्छ भने **turn down the AC** ले चिसो कम गर्छ। कुनै अलमल नहोस् भन्नका लागि भित्ताको **thermostat** को अंक तोकेर भन्नुहोस् (जस्तै **Let's set it to 72**)।",
+            "zh": "**Turn up the AC** 通常指“把空调冷气开大（让屋里更凉）”，而 **turn down the AC** 则是“把冷气调弱（没那么冷）”。如果想彻底避免歧义，直接说 **thermostat** 上的具体温度数字（如 **Let's set it to 72**）最稳妥。",
+            "ko": "**Turn up the AC**는 보통 '에어컨 바람을 세게 틀어 더 시원하게 하다'라는 뜻이고, **turn down the AC**는 '에어컨을 줄여 덜 춥게 하다'라는 뜻이에요. 헷갈릴 일 없이 말하려면 **thermostat**(온도조절기) 숫자를 직접 말하는 것(예: **Let's set it to 72**)이 가장 확실해요."
+          }
+        },
+        {
+          "kind": "conversation",
+          "id": "l26-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Quick Tidy, Thermostat Check & Locking Up",
+            "ja": "リビングの片付け・温度調整・夜の戸締まり",
+            "ne": "छिटो सरसफाइ, तापक्रम र ढोका बन्द गर्दा",
+            "zh": "快速收拾客厅、调恒温器与锁门",
+            "ko": "거실 간단히 치우고 온도 맞춘 뒤 문단속하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Later that night before heading to bed. After Jake comes back upstairs from taking out the recycling, he and Sabina do a quick tidy in the living room, set the thermostat, and check the lock.",
+            "ja": "その日の夜、寝る前のひととき。ゴミ出しから部屋に戻ってきたジェイクとサビーナは、リビングを10分で片付けてサーモスタットを調整し、玄関の戸締まりを確認します。",
+            "ne": "त्यही राति सुत्नुअघि। तल रिसाइक्लिङ बिन राखेर फर्किएका जेक र सबिनाले बैठक कोठा छिटोछिटो मिलाउँछन्, थर्मोस्ट्याट सेट गर्छन् र ढोकाको ताल्चा पक्का गर्छन्।",
+            "zh": "当晚睡前。杰克倒完回收垃圾回到楼上后，和萨比娜一起花了十分钟快速整理客厅，调好恒温器温度，并确认前门已经反锁。",
+            "ko": "그날 밤 잠자리에 들기 전. 재활용 쓰레기를 버리고 올라온 제이크와 사비나는 거실을 10분 만에 정리한 뒤 실내 온도를 맞추고 현관문 잠금을 확인합니다."
+          },
+          "turns": [
+            {
+              "id": "l26-c2-t1",
+              "who": "Jake",
+              "avatar": "dan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Let's do a quick ten-minute tidy up in the living room.",
+              "spokenText": "Let's do a quick ten-minute tidy up in the living room.",
+              "highlights": [
+                "a quick ten-minute tidy up"
+              ],
+              "meaning": {
+                "en": "Let's do a quick ten-minute tidy up in the living room.",
+                "ja": "寝る前にリビングを10分だけパパッと片付けちゃおう。",
+                "ne": "सुत्नुअघि बैठक कोठामा दस मिनेट छिटोछिटो सामान मिलाऔँ न।",
+                "zh": "咱们花十分钟把客厅快速收拾一下吧。",
+                "ko": "자기 전에 거실 딱 10분만 후딱 치우자."
+              }
+            },
+            {
+              "id": "l26-c2-t2",
+              "who": "Sabina",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Down! Also it's stuffy - mind if I turn up the AC?",
+              "spokenText": "Down! Also it's stuffy, mind if I turn up the AC?",
+              "highlights": [
+                "turn up the AC"
+              ],
+              "meaning": {
+                "en": "Down! Also it's stuffy - mind if I turn up the AC?",
+                "ja": "賛成！あとちょっと蒸し暑いから、冷房を強めてもいい？",
+                "ne": "हुन्छ! अनि अलि गुम्सिएको छ - एसी बढाउँदा ठीकै हुन्छ?",
+                "zh": "没问题！另外屋里有点闷热 - 介意我把空调开大点吗？",
+                "ko": "좋아! 근데 좀 답답하고 더운데 에어컨 세게 틀어도 될까?"
+              }
+            },
+            {
+              "id": "l26-c2-t3",
+              "who": "Jake",
+              "avatar": "dan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Go for it! Let's set the thermostat to 72. Front door locked?",
+              "spokenText": "Go for it! Let's set the thermostat to seventy-two. Front door locked?",
+              "highlights": [
+                "Let's set the thermostat to 72"
+              ],
+              "meaning": {
+                "en": "Go for it! Let's set the thermostat to 72. Front door locked?",
+                "ja": "いいよ！サーモスタットを72度にしておこう。玄関の鍵は閉まってる？",
+                "ne": "बढाऊ न! थर्मोस्ट्याट ७२ मा राखौँ। अनि मूल ढोका त लगायौ नि?",
+                "zh": "开吧！咱们把恒温器设到72度。前门锁好了吗？",
+                "ko": "그러자! 온도조절기 72도로 맞춰 두자. 현관문은 잠갔지?"
+              }
+            },
+            {
+              "id": "l26-c2-t4",
+              "who": "Sabina",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Yep, deadbolt's on and kitchen lights are off.",
+              "spokenText": "Yep, deadbolt's on and kitchen lights are off.",
+              "highlights": [
+                "deadbolt's on and kitchen lights are off"
+              ],
+              "meaning": {
+                "en": "Yep, deadbolt's on and kitchen lights are off.",
+                "ja": "うん、補助錠もかけたしキッチンの電気も消してあるよ。",
+                "ne": "अँ, डेडबोल्ट लागिसक्यो र भान्साको बत्ती पनि निभिसक्यो।",
+                "zh": "锁好啦，防盗锁拧上了，厨房灯也关了。",
+                "ko": "응, 보조잠금장치까지 채웠고 부엌 불도 다 껐어."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l26-vc-1",
+      "en": "I wiped down the kitchen counters after cooking.",
+      "spokenText": "I wiped down the kitchen counters after cooking.",
+      "practiceKind": "vocab",
+      "vocabWord": "counter",
+      "vocabWordSpoken": "counter",
+      "vocabShortGloss": {
+        "ja": "作業台",
+        "ne": "काउन्टर",
+        "zh": "料理台面",
+        "ko": "조리대"
+      },
+      "vocabMeaningEn": "flat kitchen or bathroom work surface",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "counters",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chores & Home Words",
+        "ja": "家事・暮らし単語",
+        "ne": "घरायसी शब्दहरू",
+        "zh": "家务与居家词",
+        "ko": "집안일 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: counter",
+        "ja": "重要単語：counter",
+        "ne": "मुख्य शब्द: counter",
+        "zh": "核心词汇：counter",
+        "ko": "핵심 단어: counter"
+      },
+      "meaning": {
+        "en": "flat kitchen or bathroom work surface",
+        "ja": "キッチンや洗面所の作業台・カウンター",
+        "ne": "भान्सा वा बाथरुममा काम गर्ने सम्म परेको स्ल्याब वा काउन्टर",
+        "zh": "厨房料理台面或洗手池台面",
+        "ko": "주방 조리대 또는 세면대 선반"
+      },
+      "scene": "home-living",
+      "seed": 26,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-vc-2",
+      "en": "Are the dishes in the dishwasher clean or dirty?",
+      "spokenText": "Are the dishes in the dishwasher clean or dirty?",
+      "practiceKind": "vocab",
+      "vocabWord": "dishwasher",
+      "vocabWordSpoken": "dishwasher",
+      "vocabShortGloss": {
+        "ja": "食洗機",
+        "ne": "डिशवाशर",
+        "zh": "洗碗机",
+        "ko": "식기세척기"
+      },
+      "vocabMeaningEn": "a kitchen machine that washes and rinses plates, bowls, and utensils",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "dishwasher",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chores & Home Words",
+        "ja": "家事・暮らし単語",
+        "ne": "घरायसी शब्दहरू",
+        "zh": "家务与居家词",
+        "ko": "집안일 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: dishwasher",
+        "ja": "重要単語：dishwasher",
+        "ne": "मुख्य शब्द: dishwasher",
+        "zh": "核心词汇：dishwasher",
+        "ko": "핵심 단어: dishwasher"
+      },
+      "meaning": {
+        "en": "a kitchen machine that washes and rinses plates, bowls, and utensils",
+        "ja": "お皿やコップ・カトラリーを自動で洗ってくれる食洗機",
+        "ne": "थाल, कचौरा र चम्चा धुने भान्साको मेसिन",
+        "zh": "自动清洗碗盘餐具的洗碗机",
+        "ko": "접시와 그릇, 수저를 자동으로 씻어 주는 식기세척기"
+      },
+      "scene": "home-living",
+      "seed": 27,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-vp-3",
+      "en": "Can you rinse your mug and put it in the sink?",
+      "spokenText": "Can you rinse your mug and put it in the sink?",
+      "practiceKind": "vocab",
+      "vocabWord": "sink",
+      "vocabWordSpoken": "sink",
+      "vocabShortGloss": {
+        "ja": "シンク・流し台",
+        "ne": "सिङ्क",
+        "zh": "水槽",
+        "ko": "싱크대"
+      },
+      "vocabMeaningEn": "the kitchen or bathroom basin with a faucet where you rinse and wash",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "sink",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chores & Home Words",
+        "ja": "家事・暮らし単語",
+        "ne": "घरायसी शब्दहरू",
+        "zh": "家务与居家词",
+        "ko": "집안일 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sink",
+        "ja": "重要単語：sink",
+        "ne": "मुख्य शब्द: sink",
+        "zh": "核心词汇：sink",
+        "ko": "핵심 단어: sink"
+      },
+      "meaning": {
+        "en": "the kitchen or bathroom basin with a faucet where you rinse and wash",
+        "ja": "食器をすすいだり手を洗ったりする蛇口付きの流し台・シンク",
+        "ne": "भाँडा पखाल्ने वा हात धुने धारासहितको बेसिन",
+        "zh": "带水龙头用来洗碗、漱洗的水槽或洗手池",
+        "ko": "설거지하거나 손을 씻는 수도꼭지가 달린 싱크대"
+      },
+      "scene": "home-living",
+      "seed": 28,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-vp-4",
+      "en": "Time to swap out the kitchen sponge - it's getting worn.",
+      "spokenText": "Time to swap out the kitchen sponge, it's getting worn.",
+      "practiceKind": "vocab",
+      "vocabWord": "sponge",
+      "vocabWordSpoken": "sponge",
+      "vocabShortGloss": {
+        "ja": "スポンジ",
+        "ne": "स्पन्ज",
+        "zh": "洗碗海绵",
+        "ko": "수세미·스펀지"
+      },
+      "vocabMeaningEn": "soft scrubbing pad used with dish soap to wash pans and wipe counters",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "sponge",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chores & Home Words",
+        "ja": "家事・暮らし単語",
+        "ne": "घरायसी शब्दहरू",
+        "zh": "家务与居家词",
+        "ko": "집안일 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sponge",
+        "ja": "重要単語：sponge",
+        "ne": "मुख्य शब्द: sponge",
+        "zh": "核心词汇：sponge",
+        "ko": "핵심 단어: sponge"
+      },
+      "meaning": {
+        "en": "soft scrubbing pad used with dish soap to wash pans and wipe counters",
+        "ja": "食器や鍋を洗ったりカウンターを拭いたりする食器用スポンジ",
+        "ne": "भाँडा र काउन्टर सफा गर्न प्रयोग गरिने नरम जाली वा स्पन्ज",
+        "zh": "搭配洗洁精刷锅洗碗、擦台面的软海绵块",
+        "ko": "주방 세제를 묻혀 그릇을 닦거나 조리대를 씻는 스펀지 수세미"
+      },
+      "scene": "home-living",
+      "seed": 29,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-vp-5",
+      "en": "Grab a fresh trash bag from under the sink.",
+      "spokenText": "Grab a fresh trash bag from under the sink.",
+      "practiceKind": "vocab",
+      "vocabWord": "trash bag",
+      "vocabWordSpoken": "trash bag",
+      "vocabShortGloss": {
+        "ja": "ゴミ袋",
+        "ne": "फोहोरको झोला",
+        "zh": "垃圾袋",
+        "ko": "쓰레기봉투"
+      },
+      "vocabMeaningEn": "plastic liner placed inside the garbage bin that you tie up and take out",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "trash bag",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chores & Home Words",
+        "ja": "家事・暮らし単語",
+        "ne": "घरायसी शब्दहरू",
+        "zh": "家务与居家词",
+        "ko": "집안일 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: trash bag",
+        "ja": "重要単語：trash bag",
+        "ne": "मुख्य शब्द: trash bag",
+        "zh": "核心词汇：trash bag",
+        "ko": "핵심 단어: trash bag"
+      },
+      "meaning": {
+        "en": "plastic liner placed inside the garbage bin that you tie up and take out",
+        "ja": "ゴミ箱にセットして、いっぱいになったら縛って捨てるゴミ袋",
+        "ne": "फोहोर राख्ने भाँडोभित्र हालिने प्लास्टिकको झोला",
+        "zh": "套在垃圾桶里、装满后系口拎出去扔掉的垃圾袋",
+        "ko": "쓰레기통 안에 씌워 두고 꽉 차면 묶어서 버리는 봉투"
+      },
+      "scene": "home-living",
+      "seed": 30,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-vc-5",
+      "en": "Break down the cardboard boxes before putting them in the recycling bin.",
+      "spokenText": "Break down the cardboard boxes before putting them in the recycling bin.",
+      "practiceKind": "vocab",
+      "vocabWord": "recycling bin",
+      "vocabWordSpoken": "recycling bin",
+      "vocabShortGloss": {
+        "ja": "資源ゴミ箱",
+        "ne": "रिसाइक्लिङ बिन",
+        "zh": "回收桶",
+        "ko": "재활용 통"
+      },
+      "vocabMeaningEn": "separate container for cardboard, cans, bottles, and paper",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "recycling bin",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chores & Home Words",
+        "ja": "家事・暮らし単語",
+        "ne": "घरायसी शब्दहरू",
+        "zh": "家务与居家词",
+        "ko": "집안일 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: recycling bin",
+        "ja": "重要単語：recycling bin",
+        "ne": "मुख्य शब्द: recycling bin",
+        "zh": "核心词汇：recycling bin",
+        "ko": "핵심 단어: recycling bin"
+      },
+      "meaning": {
+        "en": "separate container for cardboard, cans, bottles, and paper",
+        "ja": "段ボールや缶・ビン・紙類を分けて捨てるリサイクル回収ボックス",
+        "ne": "कागजको बाकस, क्यान र सिसा छुट्टै राख्ने रिसाइक्लिङ डस्टबिन",
+        "zh": "专门分类投放纸箱、易拉罐、玻璃瓶等可回收物的回收桶",
+        "ko": "박스, 캔, 병, 종이 등을 따로 모으는 재활용 분리수거함"
+      },
+      "scene": "home-living",
+      "seed": 31,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-vc-3",
+      "en": "We're almost out of laundry detergent.",
+      "spokenText": "We're almost out of laundry detergent.",
+      "practiceKind": "vocab",
+      "vocabWord": "detergent",
+      "vocabWordSpoken": "detergent",
+      "vocabShortGloss": {
+        "ja": "洗剤",
+        "ne": "डिटरजेन्ट",
+        "zh": "洗衣液/洗剂",
+        "ko": "세제"
+      },
+      "vocabMeaningEn": "soap liquid or pods for laundry or dishes",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "detergent",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chores & Home Words",
+        "ja": "家事・暮らし単語",
+        "ne": "घरायसी शब्दहरू",
+        "zh": "家务与居家词",
+        "ko": "집안일 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: detergent",
+        "ja": "重要単語：detergent",
+        "ne": "मुख्य शब्द: detergent",
+        "zh": "核心词汇：detergent",
+        "ko": "핵심 단어: detergent"
+      },
+      "meaning": {
+        "en": "soap liquid or pods for laundry or dishes",
+        "ja": "洗濯用や食洗機用の洗剤・ジェルボール",
+        "ne": "लुगा धुने वा भाँडा माझ्ने झोल साबुन वा डिटरजेन्ट",
+        "zh": "洗衣液、洗衣凝珠或洗碗机清洁剂",
+        "ko": "세탁용 또는 식기세척기용 세제"
+      },
+      "scene": "home-living",
+      "seed": 32,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-vp-8",
+      "en": "Toss a dryer sheet in so the towels stay soft.",
+      "spokenText": "Toss a dryer sheet in so the towels stay soft.",
+      "practiceKind": "vocab",
+      "vocabWord": "dryer sheet",
+      "vocabWordSpoken": "dryer sheet",
+      "vocabShortGloss": {
+        "ja": "乾燥機シート",
+        "ne": "ड्रायर सिट",
+        "zh": "烘干柔顺纸",
+        "ko": "건조기 시트"
+      },
+      "vocabMeaningEn": "softening sheet tossed into the clothes dryer to cut static and add scent",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "dryer sheet",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chores & Home Words",
+        "ja": "家事・暮らし単語",
+        "ne": "घरायसी शब्दहरू",
+        "zh": "家务与居家词",
+        "ko": "집안일 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: dryer sheet",
+        "ja": "重要単語：dryer sheet",
+        "ne": "मुख्य शब्द: dryer sheet",
+        "zh": "核心词汇：dryer sheet",
+        "ko": "핵심 단어: dryer sheet"
+      },
+      "meaning": {
+        "en": "softening sheet tossed into the clothes dryer to cut static and add scent",
+        "ja": "乾燥機に1枚入れて静電気を防ぎ、服をふんわりいい香りにするシート",
+        "ne": "लुगा नरम राख्न र स्थिर बिजुली हटाउन ड्रायरभित्र हालिने बास्नादार सिट",
+        "zh": "放进烘干机里消除静电、让衣物蓬松留香的柔顺纸",
+        "ko": "건조기에 함께 넣어 정전기를 줄이고 향기와 부드러움을 더하는 섬유유연 시트"
+      },
+      "scene": "home-living",
+      "seed": 33,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-vp-9",
+      "en": "I hate having to fold laundry right after work.",
+      "spokenText": "I hate having to fold laundry right after work.",
+      "practiceKind": "vocab",
+      "vocabWord": "fold",
+      "vocabWordSpoken": "fold",
+      "vocabShortGloss": {
+        "ja": "畳む",
+        "ne": "पट्याउनु",
+        "zh": "叠衣服",
+        "ko": "옷을 개다"
+      },
+      "vocabMeaningEn": "neatly crease and stack clean clothes after they finish drying",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "fold",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chores & Home Words",
+        "ja": "家事・暮らし単語",
+        "ne": "घरायसी शब्दहरू",
+        "zh": "家务与居家词",
+        "ko": "집안일 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: fold",
+        "ja": "重要単語：fold",
+        "ne": "मुख्य शब्द: fold",
+        "zh": "核心词汇：fold",
+        "ko": "핵심 단어: fold"
+      },
+      "meaning": {
+        "en": "neatly crease and stack clean clothes after they finish drying",
+        "ja": "乾いた洗濯物をきれいに畳んで片付ける",
+        "ne": "सुकेको सफा लुगा मिलाएर पट्याउनु",
+        "zh": "把烘干的干净衣服叠整齐放好",
+        "ko": "다 마른 깨끗한 빨래를 가지런히 개다"
+      },
+      "scene": "home-living",
+      "seed": 34,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-vc-4",
+      "en": "I bumped the thermostat up to 70.",
+      "spokenText": "I bumped the thermostat up to seventy.",
+      "practiceKind": "vocab",
+      "vocabWord": "thermostat",
+      "vocabWordSpoken": "thermostat",
+      "vocabShortGloss": {
+        "ja": "室温パネル",
+        "ne": "थर्मोस्ट्याट",
+        "zh": "恒温器",
+        "ko": "온도조절기"
+      },
+      "vocabMeaningEn": "wall dial or screen that controls home heating and cooling",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "thermostat",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chores & Home Words",
+        "ja": "家事・暮らし単語",
+        "ne": "घरायसी शब्दहरू",
+        "zh": "家务与居家词",
+        "ko": "집안일 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: thermostat",
+        "ja": "重要単語：thermostat",
+        "ne": "मुख्य शब्द: thermostat",
+        "zh": "核心词汇：thermostat",
+        "ko": "핵심 단어: thermostat"
+      },
+      "meaning": {
+        "en": "wall dial or screen that controls home heating and cooling",
+        "ja": "壁に付いている室温調節パネル",
+        "ne": "घरको न्यानो वा चिसो तापक्रम नियन्त्रण गर्ने भित्ताको स्विच वा स्क्रिन",
+        "zh": "墙上用来调节室内冷暖气温的恒温器面板",
+        "ko": "벽에 달린 실내 냉난방 온도조절기"
+      },
+      "scene": "home-living",
+      "seed": 35,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-p-1",
+      "en": "I'll load the dishwasher if you want to wipe down the counters.",
+      "spokenText": "I'll load the dishwasher if you want to wipe down the counters.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Deal! I'll wipe down the counters right now.",
+        "spokenText": "Deal! I'll wipe down the counters right now."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "Splitting after-dinner kitchen cleanup fairly - Volunteering your half first makes splitting kitchen cleanup feel completely fair.",
+        "ja": "食後のキッチン片付け（食洗機・シンク・カウンター）を分担する（自分がやることを先に言うと、片付けの分担がとてもフェアに聞こえます。）",
+        "ne": "डिनरपछिको भान्सा सरसफाइ बराबरी बाँडफाँड गर्दा (आफ्नो भागको काम पहिले भनिदिँदा भान्सा सफा गर्ने बाँडफाँड एकदम न्यायोचित लाग्छ।)",
+        "zh": "晚饭后公平分工收拾厨房与水槽（先主动揽下自己那份活儿，提议分工就会显得非常公平自然。）",
+        "ko": "저녁 식사 후 주방 뒷정리 공평하게 나누기 (내가 할 몫을 먼저 말하면 뒷정리 분담이 훨씬 공평하고 기분 좋게 들려요.)"
+      },
+      "meaning": {
+        "en": "Splitting after-dinner kitchen cleanup fairly",
+        "ja": "私が食洗機に食器を入れるから、カウンター拭くのをお願いしてもいい？",
+        "ne": "म भाँडाहरू डिशवाशरमा हाल्छु, तिमी काउन्टर पुछिदिन्छौ त?",
+        "zh": "我来把碗装进洗碗机，你顺手擦一下台面好吗？",
+        "ko": "내가 식기세척기에 그릇 넣을 테니까 네가 조리대 좀 닦아 줄래?"
+      },
+      "scene": "home-living",
+      "seed": 36,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l26-p-2",
+      "en": "I can wash the pans in the sink with a sponge while you dry.",
+      "spokenText": "I can wash the pans in the sink with a sponge while you dry.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Deal! I'll wipe down the counters right now.",
+        "spokenText": "Deal! I'll wipe down the counters right now."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "Splitting after-dinner kitchen cleanup fairly - Volunteering your half first makes splitting kitchen cleanup feel completely fair.",
+        "ja": "食後のキッチン片付け（食洗機・シンク・カウンター）を分担する（自分がやることを先に言うと、片付けの分担がとてもフェアに聞こえます。）",
+        "ne": "डिनरपछिको भान्सा सरसफाइ बराबरी बाँडफाँड गर्दा (आफ्नो भागको काम पहिले भनिदिँदा भान्सा सफा गर्ने बाँडफाँड एकदम न्यायोचित लाग्छ।)",
+        "zh": "晚饭后公平分工收拾厨房与水槽（先主动揽下自己那份活儿，提议分工就会显得非常公平自然。）",
+        "ko": "저녁 식사 후 주방 뒷정리 공평하게 나누기 (내가 할 몫을 먼저 말하면 뒷정리 분담이 훨씬 공평하고 기분 좋게 들려요.)"
+      },
+      "meaning": {
+        "en": "Splitting after-dinner kitchen cleanup fairly",
+        "ja": "私がシンクでスポンジを使って鍋を洗うから、拭く方をお願いできる？",
+        "ne": "म सिङ्कमा स्पन्जले भाँडा माझ्छु, तिमी पुछ्ने काम गर्छौ त?",
+        "zh": "我在水槽用海绵把锅刷了，你帮忙擦干行吗？",
+        "ko": "내가 싱크대에서 수세미로 냄비 닦을 테니까 네가 물기 좀 닦아 줄래?"
+      },
+      "scene": "home-living",
+      "seed": 37,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l26-r-1",
+      "en": "Deal! I'll wipe down the counters right now.",
+      "spokenText": "Deal! I'll wipe down the counters right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'll load the dishwasher if you want to wipe down the counters.\" (Volunteering your half first makes splitting kitchen cleanup feel completely fair.)",
+        "ja": "「I'll load the dishwasher if you want to wipe down the counters.」と言われたときの返事（自分がやることを先に言うと、片付けの分担がとてもフェアに聞こえます。）",
+        "ne": "\"I'll load the dishwasher if you want to wipe down the counters.\" भन्दा फर्काउने जवाफ (आफ्नो भागको काम पहिले भनिदिँदा भान्सा सफा गर्ने बाँडफाँड एकदम न्यायोचित लाग्छ।)",
+        "zh": "当对方说“I'll load the dishwasher if you want to wipe down the counters.”时的回应（先主动揽下自己那份活儿，提议分工就会显得非常公平自然。）",
+        "ko": "\"I'll load the dishwasher if you want to wipe down the counters.\"라고 말을 걸어왔을 때의 대답 (내가 할 몫을 먼저 말하면 뒷정리 분담이 훨씬 공평하고 기분 좋게 들려요.)"
+      },
+      "meaning": {
+        "en": "Splitting after-dinner kitchen cleanup fairly",
+        "ja": "了解！今すぐカウンター拭くね。",
+        "ne": "ल हुन्छ! म अहिल्यै काउन्टर पुछिदिन्छु।",
+        "zh": "成交！我这就擦台面。",
+        "ko": "좋아! 내가 지금 바로 조리대 닦을게."
+      },
+      "scene": "home-living",
+      "seed": 38,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l26-r-2",
+      "en": "Sounds fair - let's knock it out fast.",
+      "spokenText": "Sounds fair, let's knock it out fast.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'll load the dishwasher if you want to wipe down the counters.\" (Volunteering your half first makes splitting kitchen cleanup feel completely fair.)",
+        "ja": "「I'll load the dishwasher if you want to wipe down the counters.」と言われたときの返事（自分がやることを先に言うと、片付けの分担がとてもフェアに聞こえます。）",
+        "ne": "\"I'll load the dishwasher if you want to wipe down the counters.\" भन्दा फर्काउने जवाफ (आफ्नो भागको काम पहिले भनिदिँदा भान्सा सफा गर्ने बाँडफाँड एकदम न्यायोचित लाग्छ।)",
+        "zh": "当对方说“I'll load the dishwasher if you want to wipe down the counters.”时的回应（先主动揽下自己那份活儿，提议分工就会显得非常公平自然。）",
+        "ko": "\"I'll load the dishwasher if you want to wipe down the counters.\"라고 말을 걸어왔을 때의 대답 (내가 할 몫을 먼저 말하면 뒷정리 분담이 훨씬 공평하고 기분 좋게 들려요.)"
+      },
+      "meaning": {
+        "en": "Splitting after-dinner kitchen cleanup fairly",
+        "ja": "いいね、さっと片付けちゃおう。",
+        "ne": "ठीकै छ नि - छिट्टै सिध्याऔँ है।",
+        "zh": "挺公平的 - 咱们赶紧弄完吧。",
+        "ko": "공평하네 - 후딱 끝내 버리자."
+      },
+      "scene": "home-living",
+      "seed": 39,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l26-p-3",
+      "en": "Hey, whenever you get a sec, could you unload the dishwasher?",
+      "spokenText": "Hey, whenever you get a sec, could you unload the dishwasher?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure thing! I'll grab it right after this call.",
+        "spokenText": "Sure thing! I'll grab it right after this call."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "Asking a housemate kindly to unload the dishwasher - \"Whenever you get a sec\" keeps a chore reminder friendly, never bossy.",
+        "ja": "ルームメイトに優しく食洗機の片付けをお願いする（「whenever you get a sec」を添えると、命令っぽくならずフレンドリーに頼めます。）",
+        "ne": "रूममेटलाई नरम पारामा डिशवाशर खाली गर्न अनुरोध गर्दा (\"Whenever you get a sec\" जोड्दा काम अह्राएको जस्तो नभई मित्रवत् अनुरोध सुनिन्छ।)",
+        "zh": "温和提醒室友有空时收拾洗碗机（加上“whenever you get a sec（你有空的时候）”，提醒家务就不会显得强势说教。）",
+        "ko": "동거인에게 식기세척기 정리를 부드럽게 부탁하기 (\"whenever you get a sec(시간 날 때)\"을 붙이면 재촉하거나 시키는 느낌 없이 친근하게 부탁할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking a housemate kindly to unload the dishwasher",
+        "ja": "ねえ、手が空いたときでいいんだけど、食洗機の食器を片付けてもらえる？",
+        "ne": "ए, तिमीलाई एकछिन फुर्सद मिलेको बेला डिशवाशरबाट सफा भाँडा निकालिदिन सक्छौ कि?",
+        "zh": "嘿，等你哪会儿有空了，能帮忙把洗碗机里的碗拿出来收好吗？",
+        "ko": "있잖아, 시간 잠깐 날 때 식기세척기 다 된 그릇 좀 꺼내 줄 수 있어?"
+      },
+      "scene": "home-living",
+      "seed": 40,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-3",
+      "en": "Sure thing! I'll grab it right after this call.",
+      "spokenText": "Sure thing! I'll grab it right after this call.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, whenever you get a sec, could you unload the dishwasher?\" (\"Whenever you get a sec\" keeps a chore reminder friendly, never bossy.)",
+        "ja": "「Hey, whenever you get a sec, could you unload the dishwasher?」と言われたときの返事（「whenever you get a sec」を添えると、命令っぽくならずフレンドリーに頼めます。）",
+        "ne": "\"Hey, whenever you get a sec, could you unload the dishwasher?\" भन्दा फर्काउने जवाफ (\"Whenever you get a sec\" जोड्दा काम अह्राएको जस्तो नभई मित्रवत् अनुरोध सुनिन्छ।)",
+        "zh": "当对方说“Hey, whenever you get a sec, could you unload the dishwasher?”时的回应（加上“whenever you get a sec（你有空的时候）”，提醒家务就不会显得强势说教。）",
+        "ko": "\"Hey, whenever you get a sec, could you unload the dishwasher?\"라고 말을 걸어왔을 때의 대답 (\"whenever you get a sec(시간 날 때)\"을 붙이면 재촉하거나 시키는 느낌 없이 친근하게 부탁할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking a housemate kindly to unload the dishwasher",
+        "ja": "了解！この電話が終わったらすぐやるね。",
+        "ne": "भइहाल्छ! यो फोन सकिनेबित्तिकै गरिहाल्छु।",
+        "zh": "没问题！我打完这通电话就去。",
+        "ko": "물론이지! 이 통화 끝나자마자 바로 할게."
+      },
+      "scene": "home-living",
+      "seed": 41,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-3b",
+      "en": "On it! Give me just a few minutes.",
+      "spokenText": "On it! Give me just a few minutes.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, whenever you get a sec, could you unload the dishwasher?\" (\"Whenever you get a sec\" keeps a chore reminder friendly, never bossy.)",
+        "ja": "「Hey, whenever you get a sec, could you unload the dishwasher?」と言われたときの返事（「whenever you get a sec」を添えると、命令っぽくならずフレンドリーに頼めます。）",
+        "ne": "\"Hey, whenever you get a sec, could you unload the dishwasher?\" भन्दा फर्काउने जवाफ (\"Whenever you get a sec\" जोड्दा काम अह्राएको जस्तो नभई मित्रवत् अनुरोध सुनिन्छ।)",
+        "zh": "当对方说“Hey, whenever you get a sec, could you unload the dishwasher?”时的回应（加上“whenever you get a sec（你有空的时候）”，提醒家务就不会显得强势说教。）",
+        "ko": "\"Hey, whenever you get a sec, could you unload the dishwasher?\"라고 말을 걸어왔을 때의 대답 (\"whenever you get a sec(시간 날 때)\"을 붙이면 재촉하거나 시키는 느낌 없이 친근하게 부탁할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking a housemate kindly to unload the dishwasher",
+        "ja": "わかった、やるね！数分だけ待って。",
+        "ne": "अहिले गरिहाल्छु! मलाई केही मिनेट देऊ है।",
+        "zh": "马上弄！给我几分钟就好。",
+        "ko": "알겠어, 지금 할게! 몇 분만 기다려 줘."
+      },
+      "scene": "home-living",
+      "seed": 42,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-p-4-chunk1",
+      "en": "Trash goes out tonight.",
+      "spokenText": "Trash goes out tonight.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Easy, I'll take the recycling bin down right now.",
+        "spokenText": "Easy, I'll take the recycling bin down right now."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "Splitting trash and recycling night - Saying \"I've got X if you grab Y\" splits trash night into two quick one-minute trips.",
+        "ja": "ゴミ出しと資源ゴミの持ち出しを分担する（「私がこっちを持つから、そっちをお願い」と言うと、ゴミ出しが一瞬で気持ちよく終わります。）",
+        "ne": "फोहोर र रिसाइक्लिङ बिन बाहिर निकाल्ने काम बाँड्दा (\"म यो समात्छु, तिमी त्यो गर\" भन्दा फोहोर फाल्ने काम छिटो र सहज रूपमा बाँडिन्छ।)",
+        "zh": "配合分担倒垃圾和拿回收箱（说“我拿这袋，你拿那箱”，一分钟就能爽快分担完倒垃圾的活儿。）",
+        "ko": "쓰레기·재활용 분리수거 나누기 (\"내가 이거 들 테니 네가 저거 맡아 줄래?\"라고 하면 분리수거를 가볍고 공평하게 나눌 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Splitting trash and recycling night",
+        "ja": "今夜ゴミ出しだね - ゴミ袋は私が持つから、リサイクルの箱お願いできる？",
+        "ne": "आज राति फोहोर बाहिर निकाल्ने दिन हो - म फोहोरको झोला बोक्छु, तिमी रिसाइक्लिङ बिन समात्छौ कि?",
+        "zh": "今晚得倒垃圾 - 我拿垃圾袋，你帮忙把回收箱拿下去行吗？",
+        "ko": "오늘 밤 쓰레기 내놓는 날이네 - 쓰레기봉투는 내가 들 테니까 재활용 통 좀 맡아 줄래?"
+      },
+      "scene": "home-living",
+      "seed": 43,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-p-4-chunk2",
+      "en": "I've got the trash bag if you grab the recycling bin.",
+      "spokenText": "I've got the trash bag if you grab the recycling bin.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "Splitting trash and recycling night - Saying \"I've got X if you grab Y\" splits trash night into two quick one-minute trips.",
+        "ja": "ゴミ出しと資源ゴミの持ち出しを分担する（「私がこっちを持つから、そっちをお願い」と言うと、ゴミ出しが一瞬で気持ちよく終わります。）",
+        "ne": "फोहोर र रिसाइक्लिङ बिन बाहिर निकाल्ने काम बाँड्दा (\"म यो समात्छु, तिमी त्यो गर\" भन्दा फोहोर फाल्ने काम छिटो र सहज रूपमा बाँडिन्छ।)",
+        "zh": "配合分担倒垃圾和拿回收箱（说“我拿这袋，你拿那箱”，一分钟就能爽快分担完倒垃圾的活儿。）",
+        "ko": "쓰레기·재활용 분리수거 나누기 (\"내가 이거 들 테니 네가 저거 맡아 줄래?\"라고 하면 분리수거를 가볍고 공평하게 나눌 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Splitting trash and recycling night",
+        "ja": "今夜ゴミ出しだね - ゴミ袋は私が持つから、リサイクルの箱お願いできる？",
+        "ne": "आज राति फोहोर बाहिर निकाल्ने दिन हो - म फोहोरको झोला बोक्छु, तिमी रिसाइक्लिङ बिन समात्छौ कि?",
+        "zh": "今晚得倒垃圾 - 我拿垃圾袋，你帮忙把回收箱拿下去行吗？",
+        "ko": "오늘 밤 쓰레기 내놓는 날이네 - 쓰레기봉투는 내가 들 테니까 재활용 통 좀 맡아 줄래?"
+      },
+      "scene": "home-living",
+      "seed": 44,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-4",
+      "en": "Easy, I'll take the recycling bin down right now.",
+      "spokenText": "Easy, I'll take the recycling bin down right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "When someone says \"Trash goes out tonight - I've got the trash bag if you grab the recycling bin.\" (Saying \"I've got X if you grab Y\" splits trash night into two quick one-minute trips.)",
+        "ja": "「Trash goes out tonight - I've got the trash bag if you grab the recycling bin.」と言われたときの返事（「私がこっちを持つから、そっちをお願い」と言うと、ゴミ出しが一瞬で気持ちよく終わります。）",
+        "ne": "\"Trash goes out tonight - I've got the trash bag if you grab the recycling bin.\" भन्दा फर्काउने जवाफ (\"म यो समात्छु, तिमी त्यो गर\" भन्दा फोहोर फाल्ने काम छिटो र सहज रूपमा बाँडिन्छ।)",
+        "zh": "当对方说“Trash goes out tonight - I've got the trash bag if you grab the recycling bin.”时的回应（说“我拿这袋，你拿那箱”，一分钟就能爽快分担完倒垃圾的活儿。）",
+        "ko": "\"Trash goes out tonight - I've got the trash bag if you grab the recycling bin.\"라고 말을 걸어왔을 때의 대답 (\"내가 이거 들 테니 네가 저거 맡아 줄래?\"라고 하면 분리수거를 가볍고 공평하게 나눌 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Splitting trash and recycling night",
+        "ja": "お安い御用、今すぐリサイクルの箱持って降りるよ。",
+        "ne": "सजिलो छ नि, म अहिल्यै रिसाइक्लिङ बिन तल लगिहाल्छु।",
+        "zh": "小意思，我这就把回收箱拎下去。",
+        "ko": "문제없지, 지금 바로 재활용 통 가지고 내려갈게."
+      },
+      "scene": "home-living",
+      "seed": 45,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-4b",
+      "en": "Sounds good - let me break down that box first.",
+      "spokenText": "Sounds good, let me break down that box first.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "When someone says \"Trash goes out tonight - I've got the trash bag if you grab the recycling bin.\" (Saying \"I've got X if you grab Y\" splits trash night into two quick one-minute trips.)",
+        "ja": "「Trash goes out tonight - I've got the trash bag if you grab the recycling bin.」と言われたときの返事（「私がこっちを持つから、そっちをお願い」と言うと、ゴミ出しが一瞬で気持ちよく終わります。）",
+        "ne": "\"Trash goes out tonight - I've got the trash bag if you grab the recycling bin.\" भन्दा फर्काउने जवाफ (\"म यो समात्छु, तिमी त्यो गर\" भन्दा फोहोर फाल्ने काम छिटो र सहज रूपमा बाँडिन्छ।)",
+        "zh": "当对方说“Trash goes out tonight - I've got the trash bag if you grab the recycling bin.”时的回应（说“我拿这袋，你拿那箱”，一分钟就能爽快分担完倒垃圾的活儿。）",
+        "ko": "\"Trash goes out tonight - I've got the trash bag if you grab the recycling bin.\"라고 말을 걸어왔을 때의 대답 (\"내가 이거 들 테니 네가 저거 맡아 줄래?\"라고 하면 분리수거를 가볍고 공평하게 나눌 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Splitting trash and recycling night",
+        "ja": "了解 - まずその段ボールを畳んでから持っていくね。",
+        "ne": "हुन्छ नि - पहिले म त्यो कार्टुन बाकस पटाएर हाल्छु है।",
+        "zh": "行啊 - 我先把那个纸箱拆平。",
+        "ko": "좋아 - 먼저 저 박스부터 접고 들고 갈게."
+      },
+      "scene": "home-living",
+      "seed": 46,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-p-5-chunk1",
+      "en": "I'm throwing a load of laundry in now.",
+      "spokenText": "I'm throwing a load of laundry in now.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I'm good for tonight - I still need to fold my last load!",
+        "spokenText": "I'm good for tonight, I still need to fold my last load!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "Checking if a roommate needs the washer next - \"Throwing a load of laundry in\" sounds super natural, and checking who's next prevents a wet-clothes bottleneck.",
+        "ja": "自分が洗濯をまわす前に、次に洗濯機を使うか聞く（「throwing a load of laundry in」は日常でよく使う言い方で、事前に「次使う？」と聞くだけで洗濯待ちのストレスがなくなります。）",
+        "ne": "आफूले लुगा धुन हाल्दा रूममेटलाई वाशर चाहिन्छ कि भनी सोध्दा (\"Throwing a load of laundry in\" सहज दैनिक बोली हो, र पालो सोधिराख्दा वाशर कुर्नुपर्ने झन्झट हुँदैन।)",
+        "zh": "洗衣服前先确认室友等会儿是否要用洗衣机（说“throwing a load of laundry in（丢一桶衣服去洗）”非常地道，提前问一句谁要用能省去很多等洗衣机的麻烦。）",
+        "ko": "빨래 돌리기 전에 다음으로 세탁기 쓸지 물어보기 (\"throwing a load of laundry in\"은 일상에서 아주 흔한 표현이고, 다음 사람 순서를 미리 물어보면 세탁기 겹칠 일이 없어요.)"
+      },
+      "meaning": {
+        "en": "Checking if a roommate needs the washer next",
+        "ja": "今から洗濯を1回まわすんだけど、私のあとに洗濯機使う？",
+        "ne": "म अहिले एक लट लुगा धुन हाल्दै छु - मेरो पछि तिमीलाई वाशर चाहिन्छ कि?",
+        "zh": "我现在准备洗一桶衣服 - 我洗完之后你需要用洗衣机吗？",
+        "ko": "나 지금 빨래 한 번 돌리려는데, 내 다음에 세탁기 써야 해?"
+      },
+      "scene": "home-living",
+      "seed": 47,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-p-5-chunk2",
+      "en": "Do you need the washer after me?",
+      "spokenText": "Do you need the washer after me?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "Checking if a roommate needs the washer next - \"Throwing a load of laundry in\" sounds super natural, and checking who's next prevents a wet-clothes bottleneck.",
+        "ja": "自分が洗濯をまわす前に、次に洗濯機を使うか聞く（「throwing a load of laundry in」は日常でよく使う言い方で、事前に「次使う？」と聞くだけで洗濯待ちのストレスがなくなります。）",
+        "ne": "आफूले लुगा धुन हाल्दा रूममेटलाई वाशर चाहिन्छ कि भनी सोध्दा (\"Throwing a load of laundry in\" सहज दैनिक बोली हो, र पालो सोधिराख्दा वाशर कुर्नुपर्ने झन्झट हुँदैन।)",
+        "zh": "洗衣服前先确认室友等会儿是否要用洗衣机（说“throwing a load of laundry in（丢一桶衣服去洗）”非常地道，提前问一句谁要用能省去很多等洗衣机的麻烦。）",
+        "ko": "빨래 돌리기 전에 다음으로 세탁기 쓸지 물어보기 (\"throwing a load of laundry in\"은 일상에서 아주 흔한 표현이고, 다음 사람 순서를 미리 물어보면 세탁기 겹칠 일이 없어요.)"
+      },
+      "meaning": {
+        "en": "Checking if a roommate needs the washer next",
+        "ja": "今から洗濯を1回まわすんだけど、私のあとに洗濯機使う？",
+        "ne": "म अहिले एक लट लुगा धुन हाल्दै छु - मेरो पछि तिमीलाई वाशर चाहिन्छ कि?",
+        "zh": "我现在准备洗一桶衣服 - 我洗完之后你需要用洗衣机吗？",
+        "ko": "나 지금 빨래 한 번 돌리려는데, 내 다음에 세탁기 써야 해?"
+      },
+      "scene": "home-living",
+      "seed": 48,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-7",
+      "en": "I'm good for tonight - I still need to fold my last load!",
+      "spokenText": "I'm good for tonight, I still need to fold my last load!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'm throwing a load of laundry in now - do you need the washer after me?\" (\"Throwing a load of laundry in\" sounds super natural, and checking who's next prevents a wet-clothes bottleneck.)",
+        "ja": "「I'm throwing a load of laundry in now - do you need the washer after me?」と言われたときの返事（「throwing a load of laundry in」は日常でよく使う言い方で、事前に「次使う？」と聞くだけで洗濯待ちのストレスがなくなります。）",
+        "ne": "\"I'm throwing a load of laundry in now - do you need the washer after me?\" भन्दा फर्काउने जवाफ (\"Throwing a load of laundry in\" सहज दैनिक बोली हो, र पालो सोधिराख्दा वाशर कुर्नुपर्ने झन्झट हुँदैन।)",
+        "zh": "当对方说“I'm throwing a load of laundry in now - do you need the washer after me?”时的回应（说“throwing a load of laundry in（丢一桶衣服去洗）”非常地道，提前问一句谁要用能省去很多等洗衣机的麻烦。）",
+        "ko": "\"I'm throwing a load of laundry in now - do you need the washer after me?\"라고 말을 걸어왔을 때의 대답 (\"throwing a load of laundry in\"은 일상에서 아주 흔한 표현이고, 다음 사람 순서를 미리 물어보면 세탁기 겹칠 일이 없어요.)"
+      },
+      "meaning": {
+        "en": "Checking if a roommate needs the washer next",
+        "ja": "今夜は大丈夫！前回の洗濯物をまだ畳まなきゃいけなくてさ。",
+        "ne": "आज रातिलाई पर्दैन - अघिल्लो पटकको लुगा नै पट्याउन बाँकी छ!",
+        "zh": "我今晚不用啦 - 上一桶衣服我还没叠呢！",
+        "ko": "난 오늘 밤 괜찮아 - 지난번 빨래도 아직 다 못 갰거든!"
+      },
+      "scene": "home-living",
+      "seed": 49,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-7b",
+      "en": "Yes please! Give me a shout when yours finishes.",
+      "spokenText": "Yes please! Give me a shout when yours finishes.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'm throwing a load of laundry in now - do you need the washer after me?\" (\"Throwing a load of laundry in\" sounds super natural, and checking who's next prevents a wet-clothes bottleneck.)",
+        "ja": "「I'm throwing a load of laundry in now - do you need the washer after me?」と言われたときの返事（「throwing a load of laundry in」は日常でよく使う言い方で、事前に「次使う？」と聞くだけで洗濯待ちのストレスがなくなります。）",
+        "ne": "\"I'm throwing a load of laundry in now - do you need the washer after me?\" भन्दा फर्काउने जवाफ (\"Throwing a load of laundry in\" सहज दैनिक बोली हो, र पालो सोधिराख्दा वाशर कुर्नुपर्ने झन्झट हुँदैन।)",
+        "zh": "当对方说“I'm throwing a load of laundry in now - do you need the washer after me?”时的回应（说“throwing a load of laundry in（丢一桶衣服去洗）”非常地道，提前问一句谁要用能省去很多等洗衣机的麻烦。）",
+        "ko": "\"I'm throwing a load of laundry in now - do you need the washer after me?\"라고 말을 걸어왔을 때의 대답 (\"throwing a load of laundry in\"은 일상에서 아주 흔한 표현이고, 다음 사람 순서를 미리 물어보면 세탁기 겹칠 일이 없어요.)"
+      },
+      "meaning": {
+        "en": "Checking if a roommate needs the washer next",
+        "ja": "うん、お願い！そっちが終わったら声かけてね。",
+        "ne": "अँ चाहिन्छ नि! तिम्रो सकिएपछि मलाई भन है।",
+        "zh": "要的麻烦啦！你洗完喊我一声。",
+        "ko": "응 써야 해! 네 거 끝나면 나한테 말 좀 해 줘."
+      },
+      "scene": "home-living",
+      "seed": 50,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-p-6",
+      "en": "Mind if I switch your clothes to the dryer?",
+      "spokenText": "Mind if I switch your clothes to the dryer?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Oh please do - thank you! Low heat if you don't mind.",
+        "spokenText": "Oh please do, thank you! Low heat if you don't mind."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "Asking before moving clothes to the dryer - Always ask before drying someone's clothes in case they need low heat or a dryer sheet.",
+        "ja": "洗濯機の中の服を乾燥機に移していいか確認する（縮みやすい服もあるので、移す前に一言聞いて「低温でお願い」とやりとりできると安心です。）",
+        "ne": "वाशरको लुगा ड्रायरमा सार्नुअघि अनुमति माग्दा (कुनै लुगा उच्च तापमा खुम्चिन सक्ने हुनाले ड्रायरमा सार्नुअघि सोध्दा दुवैलाई ढुक्क हुन्छ।)",
+        "zh": "把室友洗好的衣服挪进烘干机前先询问（有些衣物怕高温缩水，移进烘干机前先问一句最贴心实用。）",
+        "ko": "세탁기에 있는 옷을 건조기로 옮기기 전에 물어보기 (줄어드는 옷이 있을 수 있으니 먼저 물어보고 '저온으로 부탁해'라고 답하면 완벽해요.)"
+      },
+      "meaning": {
+        "en": "Asking before moving clothes to the dryer",
+        "ja": "洗濯機の中の服、乾燥機に移しちゃっても大丈夫？",
+        "ne": "वाशरमा भएको तिम्रो लुगा ड्रायरमा सारिदिँदा हुन्छ?",
+        "zh": "介意我把你洗衣机里的衣服转进烘干机吗？",
+        "ko": "세탁기에 있는 네 옷 건조기로 옮겨도 괜찮을까?"
+      },
+      "scene": "home-living",
+      "seed": 51,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-5",
+      "en": "Oh please do - thank you! Low heat if you don't mind.",
+      "spokenText": "Oh please do, thank you! Low heat if you don't mind.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "When someone says \"Mind if I switch your clothes to the dryer?\" (Always ask before drying someone's clothes in case they need low heat or a dryer sheet.)",
+        "ja": "「Mind if I switch your clothes to the dryer?」と言われたときの返事（縮みやすい服もあるので、移す前に一言聞いて「低温でお願い」とやりとりできると安心です。）",
+        "ne": "\"Mind if I switch your clothes to the dryer?\" भन्दा फर्काउने जवाफ (कुनै लुगा उच्च तापमा खुम्चिन सक्ने हुनाले ड्रायरमा सार्नुअघि सोध्दा दुवैलाई ढुक्क हुन्छ।)",
+        "zh": "当对方说“Mind if I switch your clothes to the dryer?”时的回应（有些衣物怕高温缩水，移进烘干机前先问一句最贴心实用。）",
+        "ko": "\"Mind if I switch your clothes to the dryer?\"라고 말을 걸어왔을 때의 대답 (줄어드는 옷이 있을 수 있으니 먼저 물어보고 '저온으로 부탁해'라고 답하면 완벽해요.)"
+      },
+      "meaning": {
+        "en": "Asking before moving clothes to the dryer",
+        "ja": "わあ、ぜひお願い、ありがとう！差し支えなければ低温設定にしてもらえる？",
+        "ne": "ओहो सारिदेऊ न, धन्यवाद! झन्झट हुँदैन भने कम तापमा राखिदेऊ है।",
+        "zh": "太好了麻烦你，谢谢！如果不介意的话请帮我选低温档。",
+        "ko": "아 꼭 좀 부탁해, 고마워! 괜찮으면 저온으로 돌려줄래?"
+      },
+      "scene": "home-living",
+      "seed": 52,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-6",
+      "en": "Thanks! Toss in a dryer sheet too, and feel free to use my detergent.",
+      "spokenText": "Thanks! Toss in a dryer sheet too, and feel free to use my detergent.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Kitchen & Laundry Split",
+        "ja": "キッチンと洗濯の連携",
+        "ne": "भान्सा र लुगा धुने काम",
+        "zh": "厨房与洗衣分工",
+        "ko": "주방 정리와 세탁 조율"
+      },
+      "contextCue": {
+        "en": "When someone says \"Mind if I switch your clothes to the dryer?\" (Always ask before drying someone's clothes in case they need low heat or a dryer sheet.)",
+        "ja": "「Mind if I switch your clothes to the dryer?」と言われたときの返事（縮みやすい服もあるので、移す前に一言聞いて「低温でお願い」とやりとりできると安心です。）",
+        "ne": "\"Mind if I switch your clothes to the dryer?\" भन्दा फर्काउने जवाफ (कुनै लुगा उच्च तापमा खुम्चिन सक्ने हुनाले ड्रायरमा सार्नुअघि सोध्दा दुवैलाई ढुक्क हुन्छ।)",
+        "zh": "当对方说“Mind if I switch your clothes to the dryer?”时的回应（有些衣物怕高温缩水，移进烘干机前先问一句最贴心实用。）",
+        "ko": "\"Mind if I switch your clothes to the dryer?\"라고 말을 걸어왔을 때의 대답 (줄어드는 옷이 있을 수 있으니 먼저 물어보고 '저온으로 부탁해'라고 답하면 완벽해요.)"
+      },
+      "meaning": {
+        "en": "Asking before moving clothes to the dryer",
+        "ja": "ありがとう！乾燥機シートも1枚入れて、洗剤も私の使ってね。",
+        "ne": "धन्यवाद! एउटा ड्रायर सिट पनि हालिदेऊ है, अनि मेरो डिटरजेन्ट प्रयोग गर्दा हुन्छ।",
+        "zh": "谢啦！顺便放张烘干柔顺纸，洗衣液也尽管用我的。",
+        "ko": "고마워! 건조기 시트도 하나 넣어 주고 내 세제도 편하게 써."
+      },
+      "scene": "home-living",
+      "seed": 53,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-p-7-chunk1",
+      "en": "It's a little stuffy in here.",
+      "spokenText": "It's a little stuffy in here.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, a little chilly - feel free to turn down the AC.",
+        "spokenText": "Yeah, a little chilly, feel free to turn down the AC."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "Checking comfort & agreeing on the thermostat - Naming a specific thermostat number avoids any \"turn up / turn down\" confusion.",
+        "ja": "部屋の暑さ・寒さを気遣いながらエアコンやサーモスタットを調整する（具体的な数字（72度など）で伝えると、冷房を強める・弱めるの勘違いが起きません。）",
+        "ne": "कोठाको चिसो-तातो बुझेर एसी र थर्मोस्ट्याट मिलाउँदा (थर्मोस्ट्याटको अंक नै तोकेर भन्दा बढाउने वा घटाउने दोधार हुँदैन।)",
+        "zh": "先顾及大家体感再调节空调和恒温器度数（直接说出恒温器度数（如72华氏度），比说调高调低更清晰零误会。）",
+        "ko": "실내 온도 배려하며 에어컨·온도조절기 맞추기 (온도조절기 숫자를 콕 집어 말하면 에어컨을 올릴지 내릴지 헷갈리지 않아요.)"
+      },
+      "meaning": {
+        "en": "Checking comfort & agreeing on the thermostat",
+        "ja": "ここちょっと空気がこもってるね - 窓を少し開けるか、冷房を強めてもいい？",
+        "ne": "यहाँ अलि गुम्सिएजस्तो भएछ - झ्याल अलि खोलौँ कि एसी बढाऊँ?",
+        "zh": "屋里有点闷 - 介意我把窗户开条缝或者把空调开大点吗？",
+        "ko": "여기 공기가 좀 답답하네 - 창문을 살짝 열거나 에어컨 좀 세게 틀어도 될까?"
+      },
+      "scene": "home-living",
+      "seed": 54,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l26-p-7-chunk2",
+      "en": "Mind if I crack a window or turn up the AC?",
+      "spokenText": "Mind if I crack a window or turn up the AC?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "Checking comfort & agreeing on the thermostat - Naming a specific thermostat number avoids any \"turn up / turn down\" confusion.",
+        "ja": "部屋の暑さ・寒さを気遣いながらエアコンやサーモスタットを調整する（具体的な数字（72度など）で伝えると、冷房を強める・弱めるの勘違いが起きません。）",
+        "ne": "कोठाको चिसो-तातो बुझेर एसी र थर्मोस्ट्याट मिलाउँदा (थर्मोस्ट्याटको अंक नै तोकेर भन्दा बढाउने वा घटाउने दोधार हुँदैन।)",
+        "zh": "先顾及大家体感再调节空调和恒温器度数（直接说出恒温器度数（如72华氏度），比说调高调低更清晰零误会。）",
+        "ko": "실내 온도 배려하며 에어컨·온도조절기 맞추기 (온도조절기 숫자를 콕 집어 말하면 에어컨을 올릴지 내릴지 헷갈리지 않아요.)"
+      },
+      "meaning": {
+        "en": "Checking comfort & agreeing on the thermostat",
+        "ja": "ここちょっと空気がこもってるね - 窓を少し開けるか、冷房を強めてもいい？",
+        "ne": "यहाँ अलि गुम्सिएजस्तो भएछ - झ्याल अलि खोलौँ कि एसी बढाऊँ?",
+        "zh": "屋里有点闷 - 介意我把窗户开条缝或者把空调开大点吗？",
+        "ko": "여기 공기가 좀 답답하네 - 창문을 살짝 열거나 에어컨 좀 세게 틀어도 될까?"
+      },
+      "scene": "home-living",
+      "seed": 55,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l26-p-8",
+      "en": "Is it chilly in here to you, or just me?",
+      "spokenText": "Is it chilly in here to you, or just me?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, a little chilly - feel free to turn down the AC.",
+        "spokenText": "Yeah, a little chilly, feel free to turn down the AC."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "Checking comfort & agreeing on the thermostat - Naming a specific thermostat number avoids any \"turn up / turn down\" confusion.",
+        "ja": "部屋の暑さ・寒さを気遣いながらエアコンやサーモスタットを調整する（具体的な数字（72度など）で伝えると、冷房を強める・弱めるの勘違いが起きません。）",
+        "ne": "कोठाको चिसो-तातो बुझेर एसी र थर्मोस्ट्याट मिलाउँदा (थर्मोस्ट्याटको अंक नै तोकेर भन्दा बढाउने वा घटाउने दोधार हुँदैन।)",
+        "zh": "先顾及大家体感再调节空调和恒温器度数（直接说出恒温器度数（如72华氏度），比说调高调低更清晰零误会。）",
+        "ko": "실내 온도 배려하며 에어컨·온도조절기 맞추기 (온도조절기 숫자를 콕 집어 말하면 에어컨을 올릴지 내릴지 헷갈리지 않아요.)"
+      },
+      "meaning": {
+        "en": "Checking comfort & agreeing on the thermostat",
+        "ja": "この部屋ちょっと肌寒くない？私だけかな？",
+        "ne": "यहाँ भित्र अलि चिसो भएको हो कि मलाई मात्र त्यस्तो लागेको?",
+        "zh": "你觉得屋里有点凉吗，还是只有我这么觉得？",
+        "ko": "여기 좀 쌀쌀하지 않아, 나만 추운가?"
+      },
+      "scene": "home-living",
+      "seed": 56,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l26-r-8",
+      "en": "Yeah, a little chilly - feel free to turn down the AC.",
+      "spokenText": "Yeah, a little chilly, feel free to turn down the AC.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "When someone says \"It's a little stuffy in here - mind if I crack a window or turn up the AC?\" (Naming a specific thermostat number avoids any \"turn up / turn down\" confusion.)",
+        "ja": "「It's a little stuffy in here - mind if I crack a window or turn up the AC?」と言われたときの返事（具体的な数字（72度など）で伝えると、冷房を強める・弱めるの勘違いが起きません。）",
+        "ne": "\"It's a little stuffy in here - mind if I crack a window or turn up the AC?\" भन्दा फर्काउने जवाफ (थर्मोस्ट्याटको अंक नै तोकेर भन्दा बढाउने वा घटाउने दोधार हुँदैन।)",
+        "zh": "当对方说“It's a little stuffy in here - mind if I crack a window or turn up the AC?”时的回应（直接说出恒温器度数（如72华氏度），比说调高调低更清晰零误会。）",
+        "ko": "\"It's a little stuffy in here - mind if I crack a window or turn up the AC?\"라고 말을 걸어왔을 때의 대답 (온도조절기 숫자를 콕 집어 말하면 에어컨을 올릴지 내릴지 헷갈리지 않아요.)"
+      },
+      "meaning": {
+        "en": "Checking comfort & agreeing on the thermostat",
+        "ja": "うん、ちょっと肌寒いね。遠慮なく冷房を弱めていいよ。",
+        "ne": "अँ, अलिकति चिसो छ - धक नमानी एसी कम गर्दा हुन्छ।",
+        "zh": "是有点凉 - 你尽管把空调调小一点吧。",
+        "ko": "응, 좀 쌀쌀하네 - 편하게 에어컨 약하게 줄여도 돼."
+      },
+      "scene": "home-living",
+      "seed": 57,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l26-r-9",
+      "en": "Go for it! Let's set the thermostat to 72.",
+      "spokenText": "Go for it! Let's set the thermostat to seventy-two.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "When someone says \"It's a little stuffy in here - mind if I crack a window or turn up the AC?\" (Naming a specific thermostat number avoids any \"turn up / turn down\" confusion.)",
+        "ja": "「It's a little stuffy in here - mind if I crack a window or turn up the AC?」と言われたときの返事（具体的な数字（72度など）で伝えると、冷房を強める・弱めるの勘違いが起きません。）",
+        "ne": "\"It's a little stuffy in here - mind if I crack a window or turn up the AC?\" भन्दा फर्काउने जवाफ (थर्मोस्ट्याटको अंक नै तोकेर भन्दा बढाउने वा घटाउने दोधार हुँदैन।)",
+        "zh": "当对方说“It's a little stuffy in here - mind if I crack a window or turn up the AC?”时的回应（直接说出恒温器度数（如72华氏度），比说调高调低更清晰零误会。）",
+        "ko": "\"It's a little stuffy in here - mind if I crack a window or turn up the AC?\"라고 말을 걸어왔을 때의 대답 (온도조절기 숫자를 콕 집어 말하면 에어컨을 올릴지 내릴지 헷갈리지 않아요.)"
+      },
+      "meaning": {
+        "en": "Checking comfort & agreeing on the thermostat",
+        "ja": "いいよ！サーモスタットを72度に設定しよう。",
+        "ne": "हुन्छ नि! थर्मोस्ट्याटलाई ७२ डिग्रीमा मिलाएर राखौँ न।",
+        "zh": "好呀！咱们把恒温器设到72度吧。",
+        "ko": "그러자! 온도조절기를 72도로 맞춰 두자."
+      },
+      "scene": "home-living",
+      "seed": 58,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-p-9",
+      "en": "Hey, have you seen my keys anywhere?",
+      "spokenText": "Hey, have you seen my keys anywhere?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Check the kitchen counter by the fruit bowl!",
+        "spokenText": "Check the kitchen counter by the fruit bowl!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "Helping a housemate spot misplaced keys or items - Anchoring to a landmark (\"by the fruit bowl\" or \"by the sink\") helps them spot it fast.",
+        "ja": "鍵やスマホを探している同居人に場所を教える（「フルーツボウルの横」や「シンクの横」のように目印を添えると一発で見つかります。）",
+        "ne": "साँचो वा सामान खोजिरहेको साथीलाई राखेको ठाउँ देखाइदिँदा ('फलफूलको कचौरा छेउ' वा 'सिङ्कछेउ' जस्तो चिनो बताउँदा तुरुन्तै भेटिन्छ।)",
+        "zh": "帮找钥匙或手机的室友指出放在哪儿了（加上“果盘旁边”或“水槽旁边”这样的小地标，对方一眼就能找到。）",
+        "ko": "열쇠나 물건을 찾는 동거인에게 위치 알려 주기 ('과일 바구니 옆'이나 '싱크대 옆'처럼 눈에 띄는 기준점을 짚어 주면 바로 찾아요.)"
+      },
+      "meaning": {
+        "en": "Helping a housemate spot misplaced keys or items",
+        "ja": "ねえ、私の鍵どこかで見た？",
+        "ne": "ए, कतै मेरो साँचो देख्यौ कि?",
+        "zh": "嘿，你在哪儿看到我的钥匙了吗？",
+        "ko": "있잖아, 혹시 내 열쇠 어디서 못 봤어?"
+      },
+      "scene": "home-living",
+      "seed": 59,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-10",
+      "en": "Check the kitchen counter by the fruit bowl!",
+      "spokenText": "Check the kitchen counter by the fruit bowl!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, have you seen my keys anywhere?\" (Anchoring to a landmark (\"by the fruit bowl\" or \"by the sink\") helps them spot it fast.)",
+        "ja": "「Hey, have you seen my keys anywhere?」と言われたときの返事（「フルーツボウルの横」や「シンクの横」のように目印を添えると一発で見つかります。）",
+        "ne": "\"Hey, have you seen my keys anywhere?\" भन्दा फर्काउने जवाफ ('फलफूलको कचौरा छेउ' वा 'सिङ्कछेउ' जस्तो चिनो बताउँदा तुरुन्तै भेटिन्छ।)",
+        "zh": "当对方说“Hey, have you seen my keys anywhere?”时的回应（加上“果盘旁边”或“水槽旁边”这样的小地标，对方一眼就能找到。）",
+        "ko": "\"Hey, have you seen my keys anywhere?\"라고 말을 걸어왔을 때의 대답 ('과일 바구니 옆'이나 '싱크대 옆'처럼 눈에 띄는 기준점을 짚어 주면 바로 찾아요.)"
+      },
+      "meaning": {
+        "en": "Helping a housemate spot misplaced keys or items",
+        "ja": "フルーツボウルの横のキッチンカウンターを見てみて！",
+        "ne": "फलफूलको कचौरा छेउको भान्सा काउन्टरमा हेर त!",
+        "zh": "去看看果盘旁边的厨房台面吧！",
+        "ko": "과일 그릇 옆 주방 조리대 한번 확인해 봐!"
+      },
+      "scene": "home-living",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-11",
+      "en": "Pretty sure I saw them right by the sink earlier.",
+      "spokenText": "Pretty sure I saw them right by the sink earlier.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, have you seen my keys anywhere?\" (Anchoring to a landmark (\"by the fruit bowl\" or \"by the sink\") helps them spot it fast.)",
+        "ja": "「Hey, have you seen my keys anywhere?」と言われたときの返事（「フルーツボウルの横」や「シンクの横」のように目印を添えると一発で見つかります。）",
+        "ne": "\"Hey, have you seen my keys anywhere?\" भन्दा फर्काउने जवाफ ('फलफूलको कचौरा छेउ' वा 'सिङ्कछेउ' जस्तो चिनो बताउँदा तुरुन्तै भेटिन्छ।)",
+        "zh": "当对方说“Hey, have you seen my keys anywhere?”时的回应（加上“果盘旁边”或“水槽旁边”这样的小地标，对方一眼就能找到。）",
+        "ko": "\"Hey, have you seen my keys anywhere?\"라고 말을 걸어왔을 때의 대답 ('과일 바구니 옆'이나 '싱크대 옆'처럼 눈에 띄는 기준점을 짚어 주면 바로 찾아요.)"
+      },
+      "meaning": {
+        "en": "Helping a housemate spot misplaced keys or items",
+        "ja": "さっきシンクのすぐ横に置いてあった気がするよ。",
+        "ne": "अघि सिङ्कको ठीक छेउमा देखेजस्तो लाग्छ।",
+        "zh": "我刚才好像在水槽旁边看到过。",
+        "ko": "아까 싱크대 바로 옆에 놓여 있던 것 같은데."
+      },
+      "scene": "home-living",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-p-10",
+      "en": "Let's do a quick ten-minute tidy up in the living room.",
+      "spokenText": "Let's do a quick ten-minute tidy up in the living room.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Down! Let's knock it out before bed.",
+        "spokenText": "Down! Let's knock it out before bed."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "Rallying a quick living room tidy up - \"Tidy up\" means putting clutter away fast, not deep-scrubbing, and a ten-minute cap keeps it painless.",
+        "ja": "リビングをさっと10分で片付けようと声をかける（「tidy up」は散らかった物をさっと戻すことで、「10分だけ」と区切るだけで誰も気楽に動けます。）",
+        "ne": "बैठक कोठा छिटोछिटो दस मिनेटमा सफा गर्न आग्रह गर्दा (\"Tidy up\" भनेको छरिएका सामान छिटो मिलाउनु हो, अनि दस मिनेट मात्र तोक्दा कसैलाई झन्झट लाग्दैन।)",
+        "zh": "号召大家花十分钟快速收拾客厅（“Tidy up”指把杂物顺手归位而不是大扫除，限定十分钟大家都会爽快答应。）",
+        "ko": "거실을 10분만 후딱 같이 정리하자고 말하기 (\"tidy up\"은 대청소가 아니라 어질러진 것만 정돈하는 걸 뜻해서 10분만 하자고 하면 부담이 없어요.)"
+      },
+      "meaning": {
+        "en": "Rallying a quick living room tidy up",
+        "ja": "リビングを10分だけパパッと片付けちゃおう。",
+        "ne": "बैठक कोठामा दस मिनेट लगाएर छिटोछिटो सामान मिलाऔँ न।",
+        "zh": "咱们花十分钟把客厅快速收拾一下吧。",
+        "ko": "거실 딱 10분만 후딱 치우자."
+      },
+      "scene": "home-living",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-12",
+      "en": "Down! Let's knock it out before bed.",
+      "spokenText": "Down! Let's knock it out before bed.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Let's do a quick ten-minute tidy up in the living room.\" (\"Tidy up\" means putting clutter away fast, not deep-scrubbing, and a ten-minute cap keeps it painless.)",
+        "ja": "「Let's do a quick ten-minute tidy up in the living room.」と言われたときの返事（「tidy up」は散らかった物をさっと戻すことで、「10分だけ」と区切るだけで誰も気楽に動けます。）",
+        "ne": "\"Let's do a quick ten-minute tidy up in the living room.\" भन्दा फर्काउने जवाफ (\"Tidy up\" भनेको छरिएका सामान छिटो मिलाउनु हो, अनि दस मिनेट मात्र तोक्दा कसैलाई झन्झट लाग्दैन।)",
+        "zh": "当对方说“Let's do a quick ten-minute tidy up in the living room.”时的回应（“Tidy up”指把杂物顺手归位而不是大扫除，限定十分钟大家都会爽快答应。）",
+        "ko": "\"Let's do a quick ten-minute tidy up in the living room.\"라고 말을 걸어왔을 때의 대답 (\"tidy up\"은 대청소가 아니라 어질러진 것만 정돈하는 걸 뜻해서 10분만 하자고 하면 부담이 없어요.)"
+      },
+      "meaning": {
+        "en": "Rallying a quick living room tidy up",
+        "ja": "賛成！寝る前にササッと片付けよう。",
+        "ne": "हुन्छ! सुत्नुअघि फटाफट मिलाऔँ।",
+        "zh": "好呀！睡前赶紧收拾完。",
+        "ko": "좋지! 자기 전에 후딱 치우자."
+      },
+      "scene": "home-living",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-12b",
+      "en": "Sounds good - I'll grab the mugs and fold the throws.",
+      "spokenText": "Sounds good, I'll grab the mugs and fold the throws.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Let's do a quick ten-minute tidy up in the living room.\" (\"Tidy up\" means putting clutter away fast, not deep-scrubbing, and a ten-minute cap keeps it painless.)",
+        "ja": "「Let's do a quick ten-minute tidy up in the living room.」と言われたときの返事（「tidy up」は散らかった物をさっと戻すことで、「10分だけ」と区切るだけで誰も気楽に動けます。）",
+        "ne": "\"Let's do a quick ten-minute tidy up in the living room.\" भन्दा फर्काउने जवाफ (\"Tidy up\" भनेको छरिएका सामान छिटो मिलाउनु हो, अनि दस मिनेट मात्र तोक्दा कसैलाई झन्झट लाग्दैन।)",
+        "zh": "当对方说“Let's do a quick ten-minute tidy up in the living room.”时的回应（“Tidy up”指把杂物顺手归位而不是大扫除，限定十分钟大家都会爽快答应。）",
+        "ko": "\"Let's do a quick ten-minute tidy up in the living room.\"라고 말을 걸어왔을 때의 대답 (\"tidy up\"은 대청소가 아니라 어질러진 것만 정돈하는 걸 뜻해서 10분만 하자고 하면 부담이 없어요.)"
+      },
+      "meaning": {
+        "en": "Rallying a quick living room tidy up",
+        "ja": "いいね - マグカップを片付けてブランケット畳むね。",
+        "ne": "राम्रो छ - म मगहरू उठाउँछु र ब्ल्याङ्केट पट्याउँछु।",
+        "zh": "行呀 - 我把马克杯收走再叠好毯子。",
+        "ko": "좋아 - 내가 컵 치우고 담요 개어 둘게."
+      },
+      "scene": "home-living",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-p-11",
+      "en": "Did you lock the front door?",
+      "spokenText": "Did you lock the front door?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep, deadbolt's on and kitchen lights are off.",
+        "spokenText": "Yep, deadbolt's on and kitchen lights are off."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "Checking the front door lock before bed - A quick nightly lock check gives everyone peace of mind before heading to sleep.",
+        "ja": "寝る前に玄関の戸締まりと消灯を確認する（寝る前の短い戸締まり確認だけで、家中の全員が安心して眠れます。）",
+        "ne": "सुत्नुअघि मूल ढोकाको ताल्चा र बत्ती जाँच्दा (सुत्नुअघिको सानो ताल्चा जाँचले घरका सबैलाई ढुक्क भएर निदाउन मद्दत गर्छ।)",
+        "zh": "睡前确认前门已经反锁并关灯（睡前顺口确认门锁和灯，能让同住的人睡得更踏实安心。）",
+        "ko": "잠들기 전 현관 문단속 확인하기 (밤에 문단속 확인 한마디면 집에 있는 모두가 안심하고 잘 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking the front door lock before bed",
+        "ja": "玄関の鍵って閉めた？",
+        "ne": "तिमीले मूल ढोकामा चुकुल लगायौ?",
+        "zh": "你锁前门了吗？",
+        "ko": "현관문 잠갔어?"
+      },
+      "scene": "home-living",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-13",
+      "en": "Yep, deadbolt's on and kitchen lights are off.",
+      "spokenText": "Yep, deadbolt's on and kitchen lights are off.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you lock the front door?\" (A quick nightly lock check gives everyone peace of mind before heading to sleep.)",
+        "ja": "「Did you lock the front door?」と言われたときの返事（寝る前の短い戸締まり確認だけで、家中の全員が安心して眠れます。）",
+        "ne": "\"Did you lock the front door?\" भन्दा फर्काउने जवाफ (सुत्नुअघिको सानो ताल्चा जाँचले घरका सबैलाई ढुक्क भएर निदाउन मद्दत गर्छ।)",
+        "zh": "当对方说“Did you lock the front door?”时的回应（睡前顺口确认门锁和灯，能让同住的人睡得更踏实安心。）",
+        "ko": "\"Did you lock the front door?\"라고 말을 걸어왔을 때의 대답 (밤에 문단속 확인 한마디면 집에 있는 모두가 안심하고 잘 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking the front door lock before bed",
+        "ja": "うん、補助錠もかけたしキッチンの電気も消してあるよ。",
+        "ne": "अँ, डेडबोल्ट लागिसक्यो र भान्साको बत्ती पनि निभिसक्यो।",
+        "zh": "锁好啦，防盗锁拧上了，厨房灯也关了。",
+        "ko": "응, 보조잠금장치까지 채웠고 부엌 불도 다 껐어."
+      },
+      "scene": "home-living",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l26-r-13b",
+      "en": "Wait, let me double-check the deadbolt real quick.",
+      "spokenText": "Wait, let me double check the deadbolt real quick.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Thermostat & Locking Up",
+        "ja": "室温調整と戸締まり",
+        "ne": "तापक्रम र ढोका जाँच",
+        "zh": "调室温与锁门检查",
+        "ko": "온도 조절과 문단속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you lock the front door?\" (A quick nightly lock check gives everyone peace of mind before heading to sleep.)",
+        "ja": "「Did you lock the front door?」と言われたときの返事（寝る前の短い戸締まり確認だけで、家中の全員が安心して眠れます。）",
+        "ne": "\"Did you lock the front door?\" भन्दा फर्काउने जवाफ (सुत्नुअघिको सानो ताल्चा जाँचले घरका सबैलाई ढुक्क भएर निदाउन मद्दत गर्छ।)",
+        "zh": "当对方说“Did you lock the front door?”时的回应（睡前顺口确认门锁和灯，能让同住的人睡得更踏实安心。）",
+        "ko": "\"Did you lock the front door?\"라고 말을 걸어왔을 때의 대답 (밤에 문단속 확인 한마디면 집에 있는 모두가 안심하고 잘 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking the front door lock before bed",
+        "ja": "あ、待って、念のため補助錠が閉まってるか今見てくるね。",
+        "ne": "पख, म एकचोटि छिट्टै डेडबोल्ट पक्का हेरिहाल्छु है।",
+        "zh": "等等，我这就再去确认一下防盗锁锁没锁。",
+        "ko": "잠깐만, 보조잠금장치 잠겼는지 얼른 한 번 더 보고 올게."
+      },
+      "scene": "home-living",
+      "seed": 67,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l26-q1",
+      "prompt": {
+        "en": "Your roommate knocks on your door and asks, \"Are your clothes in the washer? Mind if I switch them to the dryer?\" You appreciate it and just want gentle heat. What do you say?",
+        "ja": "ルームメイトがノックして「Are your clothes in the washer? Mind if I switch them to the dryer?」と聞いてくれました。ありがたくお願いしつつ低温設定にしてほしいとき、何と言いますか？",
+        "ne": "रूममेटले ढोका ढकढक्याएर सोध्यो, \"Are your clothes in the washer? Mind if I switch them to the dryer?\" तपाईं खुसी हुँदै कम तापक्रममा सुकाउन भन्न चाहनुहुन्छ। के भन्नुहुन्छ?",
+        "zh": "室友敲门问你：“Are your clothes in the washer? Mind if I switch them to the dryer?” 你很感激，只希望用低温烘干。你怎么说？",
+        "ko": "룸메이트가 노크하고 \"Are your clothes in the washer? Mind if I switch them to the dryer?\"라고 물어요. 고맙게 부탁하면서 저온 건조만 요청하려면 뭐라고 답할까요?"
+      },
+      "options": [
+        "Oh please do - thank you! Low heat if you don't mind.",
+        "Never touch my wet garments under any circumstances.",
+        "Yes, I mind very much, please put them in the dryer!",
+        "Operate the machine at minimum thermal capacity."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Remember that \"Mind if I...?\" means \"Is it okay if I...?\", so \"Oh please do - thank you! Low heat if you don't mind\" gives a warm green light plus a clear care note.",
+        "ja": "「Oh please do - thank you!」で快くお願いし、「Low heat if you don't mind」と添えることで傷みやすい服も安心して任せられます。",
+        "ne": "\"Oh please do - thank you! Low heat if you don't mind\" ले न्यानो धन्यवादसहित लुगाको सुरक्षाका लागि कम तापको अनुरोध स्पष्ट पार्छ।",
+        "zh": "“Oh please do - thank you!”爽快同意并致谢，加上“Low heat if you don't mind”能礼貌叮嘱低温烘干。",
+        "ko": "\"Oh please do - thank you!\"로 반갑게 승낙하고 \"Low heat if you don't mind\"로 저온 설정까지 정중히 덧붙일 수 있어요."
+      }
+    },
+    {
+      "id": "l26-q2",
+      "prompt": {
+        "en": "Clean dishes have been sitting in the dishwasher all afternoon, and you want to ask your roommate to put them away without sounding bossy. What do you say?",
+        "ja": "洗い終わった食器が午後ずっと食洗機に入ったままです。命令っぽく聞こえずにルームメイトに片付けをお願いするなら何と言いますか？",
+        "ne": "डिशवाशरमा सफा भाँडा दिउँसोभरि त्यत्तिकै छन्। रूममेटलाई हुकुम चलाएजस्तो नसुनिएर निकाल्न अनुरोध गर्न के भन्नुहुन्छ?",
+        "zh": "洗干净的碗在洗碗机里放了一下午，你想请室友收出来但不想显得像在指使人。你怎么说？",
+        "ko": "다 씻긴 그릇이 오후 내내 식기세척기 안에 그대로 있어요. 시키는 느낌 없이 룸메이트에게 꺼내 달라고 부탁하려면 뭐라고 할까요?"
+      },
+      "options": [
+        "Empty the dishwasher immediately right now.",
+        "Why do you always leave clean plates inside?",
+        "Hey, whenever you get a sec, could you unload the dishwasher?",
+        "You are required to load the clean dishes out."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Whenever you get a sec\" + \"unload the dishwasher\" keeps a chore reminder friendly and natural.",
+        "ja": "「whenever you get a sec（手が空いたときでいいんだけど）」と「unload the dishwasher（食洗機の食器を出す）」を組み合わせると角が立ちません。",
+        "ne": "\"Whenever you get a sec\" र \"unload the dishwasher\" सँगै प्रयोग गर्दा घरायसी कामको अनुरोध मित्रवत् र सहज सुनिन्छ।",
+        "zh": "用“whenever you get a sec”搭配“unload the dishwasher”，提醒家务既地道又完全不伤和气。",
+        "ko": "\"whenever you get a sec\"과 \"unload the dishwasher\"를 함께 쓰면 부담 없이 친근하게 집안일을 부탁할 수 있어요."
+      }
+    },
+    {
+      "id": "l26-q3",
+      "prompt": {
+        "en": "The living room feels cold because the air conditioner is blowing strong cool air. Your roommate asks, \"Is it chilly in here to you, or just me?\" How do you reply to make the room less cold?",
+        "ja": "エアコンの冷風が強く、リビングが冷えています。ルームメイトに「Is it chilly in here to you, or just me?」と聞かれたとき、寒さを和らげる自然な返事はどれですか？",
+        "ne": "एसीको चिसो हावाले बैठक कोठा निकै चिसो भएको छ। रूममेटले \"Is it chilly in here to you, or just me?\" भनी सोध्दा कोठाको चिसो कम गर्न के जवाफ दिनुहुन्छ?",
+        "zh": "客厅因为空调冷风开得太足有点冷。室友问：“Is it chilly in here to you, or just me?” 想让屋里没那么冷，你怎么回答？",
+        "ko": "에어컨 찬 바람이 세서 거실이 서늘해요. 룸메이트가 \"Is it chilly in here to you, or just me?\"라고 물었을 때 덜 춥게 만들려면 어떻게 답할까요?"
+      },
+      "options": [
+        "Yeah, turn up the AC to full blast so we warm up!",
+        "Please increase the cooling power immediately.",
+        "Temperature is an illusion, ignore it.",
+        "Yeah, a little - feel free to turn down the AC, or set the thermostat to 72."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"Turn up the AC\" makes a room colder, whereas \"turn down the AC\" (or naming a thermostat number like 72) makes it less chilly.",
+        "ja": "「turn up the AC」は冷房を強めてさらに涼しくする意味になるため、寒さを弱めるときは「turn down the AC」またはサーモスタットの温度を指定します。",
+        "ne": "\"Turn up the AC\" ले कोठा झन् चिसो बनाउँछ, त्यसैले चिसो घटाउन \"turn down the AC\" भन्नु वा थर्मोस्ट्याटको अंक तोक्नु सही हुन्छ।",
+        "zh": "“Turn up the AC”是把冷气开得更足（更冷），想调得没那么冷要用“turn down the AC”或直接说恒温器度数。",
+        "ko": "\"turn up the AC\"는 냉방을 더 세게 틀어 추워지므로, 덜 춥게 하려면 \"turn down the AC\"라고 하거나 온도조절기 숫자를 말해야 해요."
+      }
+    },
+    {
+      "id": "l26-q4",
+      "prompt": {
+        "en": "You and your housemate just finished eating dinner, and there are dirty plates and messy counters. How do you offer a fair cleanup split?",
+        "ja": "同居人と夕食を食べ終え、汚れたお皿と散らかったカウンターが残っています。公平な片付け分担を提案するなら何と言いますか？",
+        "ne": "तपाईं र रूममेटले भर्खरै खाना खाइसक्नुभयो र जुठा भाँडा अनि फोहोर काउन्टर बाँकी छन्। बराबरी काम बाँड्न कसरी प्रस्ताव राख्नुहुन्छ?",
+        "zh": "你和室友刚吃完晚饭，桌上有脏盘子，台面也乱糟糟的。你怎么提议公平分担收拾工作？",
+        "ko": "룸메이트와 저녁을 다 먹고 나니 설거지거리와 지저분한 조리대가 남았어요. 공평하게 뒷정리를 나누자고 제안하려면 뭐라고 할까요?"
+      },
+      "options": [
+        "You must clean the entire kitchen tonight.",
+        "I'll load the dishwasher if you want to wipe down the counters.",
+        "I will observe while you wash every plate.",
+        "Put the counters inside the washing machine."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Volunteering your half first (\"I'll load the dishwasher if you want to...\") makes splitting chores feel effortless.",
+        "ja": "自分が担当する方を先に言う（「I'll load the dishwasher if you want to...」）と、気持ちよく協力し合えます。",
+        "ne": "आफूले गर्ने भाग पहिले अघि सार्दा (\"I'll load the dishwasher if you want to...\") काम बाँडफाँड एकदम सहज लाग्छ।",
+        "zh": "先主动包揽一半（“I'll load the dishwasher if you want to...”），分工提议听起来就特别顺耳。",
+        "ko": "내가 맡을 일을 먼저 말하면(\"I'll load the dishwasher if you want to...\") 뒷정리 분담이 훨씬 자연스럽고 기분 좋아져요."
+      }
+    },
+    {
+      "id": "l26-q5",
+      "prompt": {
+        "en": "Right before heading to bed, your partner calls out from the hallway, \"Did you lock the front door?\" How do you confirm clearly?",
+        "ja": "寝る直前、廊下からパートナーに「Did you lock the front door?」と聞かれました。はっきり安心させる返事はどれですか？",
+        "ne": "सुत्न जानुअघि पार्टनरले करिडोरबाट सोध्यो, \"Did you lock the front door?\" ढुक्क पार्ने गरी कसरी पक्का जवाफ दिनुहुन्छ?",
+        "zh": "临睡前，伴侣在走廊问了一句：“Did you lock the front door?” 你怎么清楚回应让TA放心？",
+        "ko": "잠자리에 들기 직전 연인이 복도에서 \"Did you lock the front door?\"라고 물어요. 확실하게 안심시켜 주려면 뭐라고 답할까요?"
+      },
+      "options": [
+        "Yep, deadbolt's on and kitchen lights are off.",
+        "Doors are a philosophical concept.",
+        "Go inspect the entrance yourself.",
+        "Maybe, I do not believe in locks."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Yep, deadbolt's on and kitchen lights are off\" gives quick, reassuring peace of mind before sleep.",
+        "ja": "補助錠（deadbolt）とキッチンの電気まで一言で伝えることで、お互いに安心して眠れます。",
+        "ne": "चुकुल (deadbolt) र भान्साको बत्ती दुवै बन्द छ भनी जानकारी दिँदा राति ढुक्कसँग निदाउन सकिन्छ।",
+        "zh": "顺带确认防盗门栓（deadbolt）扣好、厨房灯已关，睡前安全感满满。",
+        "ko": "보조 잠금장치(deadbolt)와 부엌 불까지 확인해 주면 서로 마음 놓고 편히 잘 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 25,
+    "title": "Daily Routines, Sleep-Ins & Winding Down",
+    "localizedTitle": {
+      "en": "Daily Routines, Sleep-Ins & Winding Down",
+      "ja": "毎日のルーティン・週末の朝寝坊・夜のリラックス",
+      "ne": "दैनिक रुटिन, बिहान ढिलोसम्म सुत्ने र साँझको आराम",
+      "zh": "日常作息、周末睡懒觉与睡前放松",
+      "ko": "하루 루틴, 주말 늦잠, 밤에 여유롭게 마무리하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 27,
+    "title": "Pets & Sidewalk Dog Small Talk",
+    "localizedTitle": {
+      "en": "Pets & Sidewalk Dog Small Talk",
+      "ja": "ペットとの暮らし・散歩中の犬トーク",
+      "ne": "घरपालुवा जनावर र बाटोमा कुकुरसम्बन्धी मीठो गफगाफ",
+      "zh": "养宠日常与路边遛狗闲聊",
+      "ko": "반려동물 돌보기 & 산책길 강아지 스몰토크"
+    }
+  }
+}

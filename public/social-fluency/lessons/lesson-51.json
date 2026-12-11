@@ -1,0 +1,2446 @@
+{
+  "lessonNumber": 51,
+  "slug": "returns-exchanges-and-qr-package-drop-offs",
+  "title": "Returns, Exchanges & QR Package Drop-Offs",
+  "localizedTitle": {
+    "en": "Returns, Exchanges & QR Package Drop-Offs",
+    "ja": "返品・交換とQRコードでの荷物発送",
+    "ne": "सामान फिर्ता, साटफेर र QR कोडबाट पार्सल बुझाउने तरिका",
+    "zh": "退换货与扫码寄回包裹",
+    "ko": "반품, 교환 및 QR 코드 택배 접수"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "B",
+  "subunitTitle": "Shopping, Returns, Salons & Errands",
+  "localizedSubunitTitle": {
+    "en": "Shopping, Returns, Salons & Errands",
+    "ja": "買い物・スーパー・試着・返品・美容室",
+    "ne": "किनमेल, सुपरमार्केट, फिर्ता र सैलुन",
+    "zh": "逛街购物、超市结账、退换货与理发",
+    "ko": "쇼핑 · 마트 계산 · 피팅룸 · 반품 · 미용실"
+  },
+  "goal": {
+    "en": "Return or exchange items smoothly at a register, flag damaged goods, and drop off online returns with a QR code.",
+    "ja": "レジでスムーズに返品や交換をし、不良品を伝え、QRコードでネット通販の返品荷物を預けられるようになる。",
+    "ne": "काउन्टरमा सहजै सामान फिर्ता वा साटफेर गर्न, बिग्रेको सामानबारे बताउन र QR कोड देखाएर अनलाइन फिर्ता पठाउन सिक्नुहोस्।",
+    "zh": "在收银台顺畅办理退换货、说明商品瑕疵，并用二维码轻松寄回网购退货。",
+    "ko": "계산대에서 자연스럽게 반품이나 교환을 하고, 불량 상태를 알리며, QR 코드로 온라인 반품 택배를 접수할 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Returning items at a store counter or scanning an online return QR code takes less than two minutes once you know the routine questions. Understanding why clerks ask whether anything was wrong with the item keeps you calm and confident at the counter.",
+        "ja": "お店のカウンターでの返品や、ネット通販の返品用QRコードの読み取りは、定番のやり取りさえ知っていれば2分もかかりません。店員が「商品に何か問題がありましたか？」と聞く理由がわかっていれば、レジでも落ち着いて対応できます。",
+        "ne": "पसलको काउन्टरमा सामान फिर्ता गर्दा वा अनलाइन फिर्ताको QR कोड स्क्यान गर्दा सोधिने सामान्य प्रश्नहरू थाहा पाए दुई मिनेट पनि लाग्दैन। कर्मचारीले सामानमा केही खराबी थियो कि भनेर किन सोध्छन् भन्ने बुझेपछि ढुक्क भएर कुरा गर्न सकिन्छ।",
+        "zh": "只要熟悉几句常规问答，在门店柜台退货或扫二维码寄回网购商品不到两分钟就能搞定。明白店员为什么会问“商品有什么问题吗”，你在柜台前就能从容应对。",
+        "ko": "매장 카운터에서 반품하거나 온라인 반품 QR 코드를 찍는 일은 자주 쓰는 질문만 알면 2분도 안 걸려요. 직원이 상품에 문제가 있었는지 묻는 이유를 알면 당황하지 않고 편하게 답할 수 있어요."
+      }
+    ],
+    "scene": "bank-post-desk",
+    "sceneFraming": "spot",
+    "seed": 51
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Returns, Exchanges & Drop-Off Words",
+        "ja": "返品・交換・発送カウンターの単語",
+        "ne": "सामान फिर्ता, साटफेर र पार्सल शब्दहरू",
+        "zh": "退换货与寄件投递词汇",
+        "ko": "반품 · 교환 · 택배 접수 필수 단어"
+      },
+      "shortTitle": {
+        "en": "Returns & Drop-Offs",
+        "ja": "返品・発送ワード",
+        "ne": "फिर्ता र पार्सल शब्द",
+        "zh": "退换与投递词",
+        "ko": "반품·접수 단어"
+      },
+      "lead": {
+        "en": "Scan store return terms, refund options, and package drop-off words before walking up to the counter.",
+        "ja": "カウンターに並ぶ前に、返品期限や同額交換、QRコード発送や控えレシートなどの重要ワードを確認しましょう。",
+        "ne": "काउन्टर जानुअघि फिर्ता म्याद, रिफन्ड, स्टोर क्रेडिट र QR पार्सलका शब्दहरू एकपटक हेर्नुहोस्।",
+        "zh": "走去柜台前，先快速熟悉退货期限、退款方式以及快递点扫码寄件的高频词。",
+        "ko": "카운터에 서기 전에 반품 기한, 환불·교환 표현, QR 코드 및 송장 용어를 먼저 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "bank-post-desk",
+      "phraseSceneCaption": {
+        "en": "Key return-counter and package drop-off terms you hear when returning items in store or at UPS.",
+        "ja": "お店の返品カウンターや配送窓口でよく使う、返金・交換・荷物の発送ワードをまとめました。",
+        "ne": "पसलको काउन्टर र पार्सल पठाउने ठाउँमा सामान फिर्ता गर्दा सुनिने मुख्य शब्दहरू।",
+        "zh": "在门店退货柜台或快递投递点办理退换货时最常听到和用到的核心词汇。",
+        "ko": "매장 반품 카운터와 택배 접수처에서 바로 쓰는 환불·교환·발송 필수 단어예요."
+      },
+      "phraseSeed": 511,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l51-vocab-prep",
+          "title": {
+            "en": "Returns, Exchanges & Drop-Off Words",
+            "ja": "返品・交換・発送カウンターの単語",
+            "ne": "सामान फिर्ता, साटफेर र पार्सल शब्दहरू",
+            "zh": "退换货与寄件投递词汇",
+            "ko": "반품 · 교환 · 택배 접수 필수 단어"
+          },
+          "topicSlug": "shopping-errands",
+          "groups": [
+            {
+              "id": "l51-vp-g1",
+              "title": {
+                "en": "Returns & Exchanges",
+                "ja": "店頭での返品・交換",
+                "ne": "फिर्ता र साटफेर",
+                "zh": "门店退换货",
+                "ko": "반품 · 교환"
+              },
+              "items": [
+                {
+                  "id": "l51-vc-1",
+                  "en": "return window",
+                  "spokenText": "return window",
+                  "shortGloss": {
+                    "ja": "返品可能期間",
+                    "ne": "फिर्ता म्याद",
+                    "zh": "退货期限",
+                    "ko": "반품 기한"
+                  },
+                  "meaning": {
+                    "en": "the allowed time limit, usually 30 days, to bring an item back",
+                    "ja": "返品や交換ができる通常30日以内の期限",
+                    "ne": "सामान फिर्ता गर्न मिल्ने प्रायः ३० दिनको समयसीमा",
+                    "zh": "允许退换商品的时间范围，通常为 30 天内",
+                    "ko": "보통 30일 이내로 정해져 있는 반품이나 교환 허용 기간"
+                  },
+                  "example": "You're well inside our 30-day return window.",
+                  "exampleSpokenText": "You're well inside our 30-day return window.",
+                  "exampleUnderline": "return window"
+                },
+                {
+                  "id": "l51-vc-ex-1",
+                  "en": "refund",
+                  "spokenText": "refund",
+                  "shortGloss": {
+                    "ja": "返金",
+                    "ne": "पैसा फिर्ता",
+                    "zh": "退款",
+                    "ko": "환불"
+                  },
+                  "meaning": {
+                    "en": "money paid back to your original card or account after returning an item",
+                    "ja": "返品した商品の代金が支払ったカードや口座に戻ってくること",
+                    "ne": "सामान फर्काएपछि कार्ड वा खातामा रकम फिर्ता आउनु",
+                    "zh": "退回商品后将钱款原路退回到付款卡或账户",
+                    "ko": "반품 후 결제했던 카드나 계좌로 돈을 돌려받는 것"
+                  },
+                  "example": "My refund showed up right after UPS scanned the code.",
+                  "exampleSpokenText": "My refund showed up right after UPS scanned the code.",
+                  "exampleUnderline": "refund"
+                },
+                {
+                  "id": "l51-vc-3",
+                  "en": "store credit",
+                  "spokenText": "store credit",
+                  "shortGloss": {
+                    "ja": "店内用ギフト残高",
+                    "ne": "स्टोर क्रेडिट",
+                    "zh": "店内抵用金",
+                    "ko": "스토어 크레딧"
+                  },
+                  "meaning": {
+                    "en": "a store gift card issued when returning gifts or items without a receipt",
+                    "ja": "レシートなしの返品などで現金の代わりに発行される店内専用の残高カード",
+                    "ne": "बिल नभएको वा उपहारको सामान फिर्ता गर्दा दिइने पसलमै चल्ने क्रेडिट",
+                    "zh": "退礼品或无小票退货时发放的门店专用储值抵用卡",
+                    "ko": "영수증 없이 반품할 때 현금 대신 그 매장에서 쓸 수 있게 주는 적립 카드"
+                  },
+                  "example": "We can put the balance onto store credit.",
+                  "exampleSpokenText": "We can put the balance onto store credit.",
+                  "exampleUnderline": "store credit"
+                },
+                {
+                  "id": "l51-vc-2",
+                  "en": "even exchange",
+                  "spokenText": "even exchange",
+                  "shortGloss": {
+                    "ja": "同額・サイズ交換",
+                    "ne": "सिधै साटफेर",
+                    "zh": "同价平换",
+                    "ko": "맞교환"
+                  },
+                  "meaning": {
+                    "en": "swapping an item directly for the exact same item in a different size or color",
+                    "ja": "同じ商品の別サイズや色違いと追加料金なしでそのまま交換すること",
+                    "ne": "थपघट पैसा नतिरी उही सामानको अर्को साइज वा रङसँग साटफेर",
+                    "zh": "同价直接更换同款商品的其他尺码或颜色，不用退钱再重买",
+                    "ko": "같은 상품의 다른 사이즈나 색상으로 추가 결제 없이 바로 바꾸는 것"
+                  },
+                  "example": "Let's do a quick even exchange at the register.",
+                  "exampleSpokenText": "Let's do a quick even exchange at the register.",
+                  "exampleUnderline": "even exchange"
+                },
+                {
+                  "id": "l51-vp-5",
+                  "en": "receipt",
+                  "spokenText": "receipt",
+                  "shortGloss": {
+                    "ja": "レシート",
+                    "ne": "रसिद / बिल",
+                    "zh": "小票/收据",
+                    "ko": "영수증"
+                  },
+                  "meaning": {
+                    "en": "the paper or emailed proof of purchase you show at the return counter",
+                    "ja": "購入証明になる紙またはメールのレシート",
+                    "ne": "खरिद गरेको प्रमाण दिने कागज वा इमेलको बिल",
+                    "zh": "用于办理退换货的纸质或电子版购物小票凭证",
+                    "ko": "구매 내역을 증명하는 종이 또는 이메일 영수증"
+                  },
+                  "example": "I have the emailed receipt right here.",
+                  "exampleSpokenText": "I have the emailed receipt right here.",
+                  "exampleUnderline": "receipt"
+                },
+                {
+                  "id": "l51-vc-4",
+                  "en": "defective",
+                  "spokenText": "defective",
+                  "shortGloss": {
+                    "ja": "不良品・欠陥",
+                    "ne": "बिग्रेको/खराबी",
+                    "zh": "有瑕疵/残次",
+                    "ko": "불량·결함"
+                  },
+                  "meaning": {
+                    "en": "damaged, broken, or flawed before you even used it",
+                    "ja": "購入時点で壊れていたり初期不良があったりすること",
+                    "ne": "प्रयोग गर्नुअघि नै बिग्रेको, फुटेको वा खराबी भएको",
+                    "zh": "商品本身存在质量问题、破损或故障",
+                    "ko": "사용하기 전부터 고장 났거나 하자가 있는 상태"
+                  },
+                  "example": "I'll tag this blender as defective.",
+                  "exampleSpokenText": "I'll tag this blender as defective.",
+                  "exampleUnderline": "defective"
+                }
+              ]
+            },
+            {
+              "id": "l51-vp-g2",
+              "title": {
+                "en": "Drop-Offs & Shipping",
+                "ja": "荷物の預け入れ・発送",
+                "ne": "पार्सल बुझाउने र सिपिङ",
+                "zh": "包裹投递与寄回",
+                "ko": "택배 접수 · 발송"
+              },
+              "items": [
+                {
+                  "id": "l51-vp-7",
+                  "en": "QR code",
+                  "spokenText": "Q R code",
+                  "shortGloss": {
+                    "ja": "QRコード",
+                    "ne": "QR कोड",
+                    "zh": "二维码",
+                    "ko": "QR 코드"
+                  },
+                  "meaning": {
+                    "en": "a phone barcode the shipping clerk scans for box-free online returns",
+                    "ja": "ネット通販の箱なし返品で、受付カウンターに読み取ってもらうスマホ上のQRコード",
+                    "ne": "बाकस बिना नै अनलाइन फिर्ता बुझाउन काउन्टरमा स्क्यान गरिने फोनको QR कोड",
+                    "zh": "网购免装箱退货时给快递柜台扫码使用的手机二维码",
+                    "ko": "박스 없는 온라인 반품을 위해 접수처에서 스캔하는 모바일 QR 코드"
+                  },
+                  "example": "Just show your QR code at the counter.",
+                  "exampleSpokenText": "Just show your QR code at the counter.",
+                  "exampleUnderline": "QR code"
+                },
+                {
+                  "id": "l51-vp-8",
+                  "en": "shipping label",
+                  "spokenText": "shipping label",
+                  "shortGloss": {
+                    "ja": "配送伝票・ラベル",
+                    "ne": "सिपिङ लेबल",
+                    "zh": "快递面单",
+                    "ko": "배송 라벨·송장"
+                  },
+                  "meaning": {
+                    "en": "the printed barcode sticker taped to the outside of a return box",
+                    "ja": "返品用の箱の外側に貼るバーコード付きの配送ラベル",
+                    "ne": "फिर्ता पठाउने बाकसको बाहिर टाँसिने बारकोड भएको लेबल",
+                    "zh": "贴在退货纸箱外面的条形码快递面单",
+                    "ko": "반품 상자 겉면에 붙이는 바코드 배송 송장 라벨"
+                  },
+                  "example": "Can I email you the shipping label to print here?",
+                  "exampleSpokenText": "Can I email you the shipping label to print here?",
+                  "exampleUnderline": "shipping label"
+                },
+                {
+                  "id": "l51-vc-5",
+                  "en": "drop-off receipt",
+                  "spokenText": "drop off receipt",
+                  "shortGloss": {
+                    "ja": "受領レシート",
+                    "ne": "बुझाएको रसिद",
+                    "zh": "投递回执",
+                    "ko": "접수 영수증"
+                  },
+                  "meaning": {
+                    "en": "the printed tracking slip proving the carrier scanned your return package",
+                    "ja": "配送業者が返品荷物を受け取った証明になる追跡番号付きの控え",
+                    "ne": "कुरियरले पार्सल स्क्यान गरेर बुझेको प्रमाण दिने रसिद",
+                    "zh": "快递点扫码揽收退货包裹后打印给你的追踪凭证小票",
+                    "ko": "택배사가 반품 물건을 스캔해 인수했다는 증빙 영수증"
+                  },
+                  "example": "Keep your drop-off receipt until the refund clears.",
+                  "exampleSpokenText": "Keep your drop-off receipt until the refund clears.",
+                  "exampleUnderline": "drop-off receipt"
+                },
+                {
+                  "id": "l51-vp-10",
+                  "en": "original packaging",
+                  "spokenText": "original packaging",
+                  "shortGloss": {
+                    "ja": "元の箱・包装",
+                    "ne": "मूल प्याकेजिङ",
+                    "zh": "原包装",
+                    "ko": "원래 포장"
+                  },
+                  "meaning": {
+                    "en": "the product box, bag, or inserts the item first arrived in",
+                    "ja": "商品が最初に入っていたメーカーの箱や袋などの元パッケージ",
+                    "ne": "सामान सुरुमा आउँदा रहेको बाकस वा प्याकेट",
+                    "zh": "商品买来时自带的原装盒子或包装袋",
+                    "ko": "물건을 처음 살 때 들어 있던 원래 상자나 포장재"
+                  },
+                  "example": "Do I need the original packaging to return these headphones?",
+                  "exampleSpokenText": "Do I need the original packaging to return these headphones?",
+                  "exampleUnderline": "original packaging"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "In-Store Returns, Even Exchanges & Store Credit",
+        "ja": "店頭での返品・サイズ交換・ストアクレジット対応",
+        "ne": "पसलमै सामान फिर्ता, साइज साटफेर र स्टोर क्रेडिट",
+        "zh": "门店柜台退货、同价平换尺码与店内抵用金",
+        "ko": "매장 반품, 사이즈 맞교환 & 스토어 크레딧 받기"
+      },
+      "shortTitle": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "lead": {
+        "en": "Bring back unworn or broken items, swap sizes cleanly with an even exchange, and handle store credit or card refunds.",
+        "ja": "未使用品や初期不良の商品をスムーズに返品し、その場での同額交換やギフト返品・返金確認まで落ち着いてこなしましょう。",
+        "ne": "नलागेको वा बिग्रेको सामान फिर्ता गर्न, सीधै साइज साट्न र स्टोर क्रेडिट वा कार्ड रिफन्डबारे सोध्न अभ्यास गर्नुहोस्।",
+        "zh": "从容退回未穿衣物或破损商品、直接在柜台平换尺码，并办好电子小票核验、礼品退抵用金及原卡退款确认。",
+        "ko": "택 달린 새 상품이나 불량 제품 반품부터 사이즈 맞교환, 스토어 크레딧 및 카드 환불 확인까지 깔끔하게 처리해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "grocery-checkout",
+      "phraseSceneCaption": {
+        "en": "Bringing an unworn sweater with tags still attached to the counter for a quick even exchange.",
+        "ja": "タグ付きの未使用セーターをカウンターへ持ち込み、別サイズとの同額交換をお願いする場面です。",
+        "ne": "ट्याग नहटाइएको स्वेटर काउन्टरमा लगेर अर्को साइजसँग सीधै साटफेर गर्दै।",
+        "zh": "拿着吊牌完好的新毛衣到收银台，请店员直接平换另一个尺码。",
+        "ko": "택이 그대로 달린 스웨터를 카운터에 가져가 다른 사이즈로 맞교환하는 장면이에요."
+      },
+      "phraseSeed": 512,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l51-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l51-cl-1",
+              "situation": {
+                "en": "Starting a return, exchange, or return-window check",
+                "ja": "返品・同額交換・返品期限の確認を切り出す",
+                "ne": "सामान फिर्ता, साटफेर वा फिर्ता म्याद सोध्दा",
+                "zh": "在柜台说明退货、平换或确认退货期限",
+                "ko": "반품, 맞교환 또는 반품 기한 문의하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Cashier asks",
+                "ja": "店員の質問",
+                "ne": "क्यासियरको प्रश्न",
+                "zh": "收银员问",
+                "ko": "직원 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l51-p-1",
+                  "en": "Hi! Returning or exchanging today?",
+                  "spokenText": "Hi! Returning or exchanging today?",
+                  "meaning": {
+                    "en": "Starting a return, exchange, or return-window check",
+                    "ja": "こんにちは！本日は返品ですか、それとも交換ですか？",
+                    "ne": "नमस्ते! आज सामान फिर्ता गर्ने हो कि साट्ने हो?",
+                    "zh": "你好！今天是要退货还是换货？",
+                    "ko": "안녕하세요! 오늘 반품하시나요, 아니면 교환하시나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l51-r-1",
+                  "en": "Hi! I'd like to return this sweater - tags are still on.",
+                  "spokenText": "Hi! I'd like to return this sweater, tags are still on.",
+                  "tag": {
+                    "en": "Return",
+                    "ja": "返品",
+                    "ne": "सामान फिर्ता",
+                    "zh": "直接退货",
+                    "ko": "반품"
+                  },
+                  "meaning": {
+                    "en": "Starting a return, exchange, or return-window check",
+                    "ja": "こんにちは！このセーターを返品したいんですが、タグもついたままです。",
+                    "ne": "नमस्ते! म यो स्वेटर फिर्ता गर्न चाहन्छु - ट्याग अझै लागेकै छ।",
+                    "zh": "你好！我想退这件毛衣，吊牌还在上面。",
+                    "ko": "안녕하세요! 이 스웨터 반품하고 싶은데요, 택은 그대로 붙어 있어요."
+                  }
+                },
+                {
+                  "id": "l51-r-2",
+                  "en": "Can I do an even exchange for a medium?",
+                  "spokenText": "Can I do an even exchange for a medium?",
+                  "tag": {
+                    "en": "Even exchange",
+                    "ja": "サイズ交換",
+                    "ne": "साइज साटफेर",
+                    "zh": "同价平换",
+                    "ko": "맞교환"
+                  },
+                  "meaning": {
+                    "en": "Starting a return, exchange, or return-window check",
+                    "ja": "同じ商品のMサイズにそのまま交換できますか？",
+                    "ne": "के म यसलाई सीधै मिडियम साइजसँग साट्न सक्छु?",
+                    "zh": "我可以平换一件中号的吗？",
+                    "ko": "미디엄 사이즈로 바로 맞교환할 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l51-r-3",
+                  "en": "Am I still within the return window?",
+                  "spokenText": "Am I still within the return window?",
+                  "tag": {
+                    "en": "Check deadline",
+                    "ja": "期限確認",
+                    "ne": "म्याद जाँच",
+                    "zh": "问期限",
+                    "ko": "기한 확인"
+                  },
+                  "meaning": {
+                    "en": "Starting a return, exchange, or return-window check",
+                    "ja": "まだ返品可能な期間内でしょうか？",
+                    "ne": "के अझै सामान फिर्ता गर्ने म्याद बाँकी छ?",
+                    "zh": "我这还在退货期限内吗？",
+                    "ko": "아직 반품 가능 기간 안에 들어가나요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Even exchange swaps sizes at the exact same price right away instead of waiting days for a card refund.",
+                "ja": "\"Even exchange\" ならカード返金を何日も待たず、その場で同価格のサイズ交換ができます。",
+                "ne": "\"Even exchange\" गर्दा कार्डमा पैसा फिर्ता आउन कुर्नु पर्दैन, सीधै साइज साट्न मिल्छ।",
+                "zh": "用“even exchange”可以直接同价换码，不用等好几天走银行卡退款。",
+                "ko": "\"Even exchange\"를 쓰면 카드 환불을 며칠 기다리지 않고 바로 사이즈만 바꿀 수 있어요."
+              }
+            },
+            {
+              "id": "l51-cl-2",
+              "situation": {
+                "en": "Answering why you're returning an item",
+                "ja": "「何か問題がありましたか？」への自然な答え方",
+                "ne": "सामान किन फिर्ता गर्ने भनी सोध्दा सहज जवाफ",
+                "zh": "说明只是不合身还是商品本身破损有瑕疵",
+                "ko": "반품 사유(단순 변심·불량) 설명하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Cashier asks",
+                "ja": "店員の質問",
+                "ne": "क्यासियरको प्रश्न",
+                "zh": "收银员问",
+                "ko": "직원 질문"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l51-p-2",
+                  "en": "Was anything wrong with it, or just didn't work out?",
+                  "spokenText": "Was anything wrong with it, or just didn't work out?",
+                  "meaning": {
+                    "en": "Answering why you're returning an item",
+                    "ja": "何か不良がありましたか？それとも合わなかった感じですか？",
+                    "ne": "यसमा केही खराबी थियो कि साइज नमिलेर हो?",
+                    "zh": "是商品有问题，还是单纯不太合适？",
+                    "ko": "어디 불량이 있었나요, 아니면 그냥 안 맞으셨나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l51-r-4",
+                  "en": "Nothing wrong with it, it just didn't fit right.",
+                  "spokenText": "Nothing wrong with it, it just didn't fit right.",
+                  "tag": {
+                    "en": "Fit issue",
+                    "ja": "サイズ不適合",
+                    "ne": "साइज नमिलेको",
+                    "zh": "只是不合身",
+                    "ko": "핏 불일치"
+                  },
+                  "meaning": {
+                    "en": "Answering why you're returning an item",
+                    "ja": "不良品ではないんですが、サイズがちょっと合わなくて。",
+                    "ne": "यसमा केही खराबी त छैन, साइज मात्र ठ्याक्कै मिलेन।",
+                    "zh": "衣服本身没问题，就是穿着不太合身。",
+                    "ko": "옷에 문제는 전혀 없고, 그냥 저한테 잘 안 맞아서요."
+                  }
+                },
+                {
+                  "id": "l51-r-5",
+                  "en": "Actually, I opened the box and the lid was cracked.",
+                  "spokenText": "Actually, I opened the box and the lid was cracked.",
+                  "tag": {
+                    "en": "Damaged",
+                    "ja": "破損・割れ",
+                    "ne": "फुटेको",
+                    "zh": "有破损",
+                    "ko": "파손"
+                  },
+                  "meaning": {
+                    "en": "Answering why you're returning an item",
+                    "ja": "実は、箱を開けたらフタにヒビが入っていたんです。",
+                    "ne": "खासमा मैले बाकस खोल्दा बिर्को त चर्किएको रहेछ।",
+                    "zh": "其实我打开盒子的时候，盖子已经裂了。",
+                    "ko": "실은 상자를 열어 보니까 뚜껑에 금이 가 있더라고요."
+                  }
+                },
+                {
+                  "id": "l51-r-6",
+                  "en": "The zipper came broken out of the bag.",
+                  "spokenText": "The zipper came broken out of the bag.",
+                  "tag": {
+                    "en": "Defective",
+                    "ja": "初期不良",
+                    "ne": "बिग्रेको",
+                    "zh": "出厂瑕疵",
+                    "ko": "초기 불량"
+                  },
+                  "meaning": {
+                    "en": "Answering why you're returning an item",
+                    "ja": "袋から出した時点でジッパーが壊れていました。",
+                    "ne": "प्याकेटबाट निकाल्दै चेन बिग्रेको निस्कियो।",
+                    "zh": "从袋子里拿出来时拉链就是坏的。",
+                    "ko": "봉투에서 꺼냈을 때부터 지퍼가 고장 나 있었어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Cashiers only ask this to decide whether to put the item back on the rack or tag it as defective.",
+                "ja": "店員がこの質問をするのは、商品を棚に戻せるか不良品（defective）に分けるかを確認するためです。",
+                "ne": "सामान फेरि र्याकमा राख्न मिल्छ कि बिग्रेको (defective) हो भनी छुट्याउन मात्र यसो सोधिएको हो।",
+                "zh": "店员问这句只是为了决定是重新挂回货架还是标记为瑕疵品（defective）。",
+                "ko": "직원이 묻는 건 매대에 다시 진열할지 불량(defective) 처리할지 구분하려는 것뿐이에요."
+              }
+            },
+            {
+              "id": "l51-cl-3",
+              "situation": {
+                "en": "Showing receipts, store credit & checking card refund timing",
+                "ja": "レシート提示・ギフト返品のストアクレジット・返金先を確認する",
+                "ne": "रसिद देखाउने, स्टोर क्रेडिट लिने वा कार्डमा पैसा फिर्ता पक्का गर्ने",
+                "zh": "出示电子小票、退成店内抵用金及确认原卡退款",
+                "ko": "영수증 제시, 스토어 크레딧 요청 & 카드 환불 확인"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Cashier asks / explains",
+                "ja": "店員の案内",
+                "ne": "क्यासियरको भनाइ",
+                "zh": "收银员说",
+                "ko": "직원 안내"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l51-p-3",
+                  "en": "Do you have the receipt or the card you paid with?",
+                  "spokenText": "Do you have the receipt or the card you paid with?",
+                  "meaning": {
+                    "en": "Showing receipts, store credit & checking card refund timing",
+                    "ja": "レシートか、お支払いに使ったカードはお持ちですか？",
+                    "ne": "तपाईंसँग रसिद वा पैसा तिर्दा प्रयोग गरेको कार्ड छ?",
+                    "zh": "您带小票或付款时刷的卡了吗？",
+                    "ko": "영수증이나 결제하셨던 카드 가지고 계신가요?"
+                  }
+                },
+                {
+                  "id": "l51-p-4",
+                  "en": "That'll go right back on the original card in three to five business days.",
+                  "spokenText": "That'll go right back on the original card in three to five business days.",
+                  "meaning": {
+                    "en": "Showing receipts, store credit & checking card refund timing",
+                    "ja": "3〜5営業日でお支払い時のカードにそのまま返金されます。",
+                    "ne": "तीनदेखि पाँच कार्यदिनभित्र पहिले तिरेकै कार्डमा पैसा फिर्ता आउँछ।",
+                    "zh": "退款会在三到五个工作日内原路退回到您付款的卡上。",
+                    "ko": "영업일 기준 3~5일 안에 원래 결제하신 카드로 환불됩니다."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l51-r-7",
+                  "en": "I have the emailed receipt right here.",
+                  "spokenText": "I have the emailed receipt right here.",
+                  "meaning": {
+                    "en": "Showing receipts, store credit & checking card refund timing",
+                    "ja": "メールで届いたレシートがここにあります。",
+                    "ne": "मेरो इमेलमा आएको रसिद यहीँ छ।",
+                    "zh": "我手机里就有电子小票，给您看。",
+                    "ko": "이메일로 받은 영수증 바로 여기 있어요."
+                  }
+                },
+                {
+                  "id": "l51-r-8",
+                  "en": "It was a gift without a receipt - can I do store credit?",
+                  "spokenText": "It was a gift without a receipt, can I do store credit?",
+                  "tag": {
+                    "en": "No receipt",
+                    "ja": "レシートなし",
+                    "ne": "बिल नहुँदा",
+                    "zh": "无小票",
+                    "ko": "영수증 없음"
+                  },
+                  "meaning": {
+                    "en": "Showing receipts, store credit & checking card refund timing",
+                    "ja": "レシートなしのプレゼントだったんですが、ストアクレジットにできますか？",
+                    "ne": "यो बिल नभएको उपहार थियो - के म स्टोर क्रेडिट लिन सक्छु?",
+                    "zh": "这是别人送的礼物，没有小票，可以退成店内抵用金吗？",
+                    "ko": "영수증 없는 선물인데 스토어 크레딧으로 받을 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l51-r-9",
+                  "en": "Does that go right back on the original card? Sounds good, thank you!",
+                  "spokenText": "Does that go right back on the original card? Sounds good, thank you!",
+                  "tag": {
+                    "en": "Confirm refund",
+                    "ja": "返金先確認",
+                    "ne": "रिफन्ड पक्का",
+                    "zh": "确认退款",
+                    "ko": "환불 확인"
+                  },
+                  "meaning": {
+                    "en": "Showing receipts, store credit & checking card refund timing",
+                    "ja": "返金は元のカードにそのまま戻りますか？わかりました、ありがとうございます！",
+                    "ne": "पैसा पुरानै कार्डमा फिर्ता जान्छ नि? हुन्छ, धेरै धन्यवाद!",
+                    "zh": "退款直接原路退回我原来的卡上对吗？好的谢谢您！",
+                    "ko": "원래 카드로 바로 환불되는 거죠? 네 알겠습니다, 감사합니다!"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l51-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Swapping a Sweater at the Register",
+            "ja": "レジでセーターを別サイズに同額交換する",
+            "ne": "काउन्टरमा स्वेटर अर्को साइजसँग साट्दा",
+            "zh": "在柜台把毛衣平换成合适尺码",
+            "ko": "카운터에서 스웨터 다른 사이즈로 맞교환하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Saturday morning on an errand run with her friend Hannah. Momo steps up to a clothing store register to exchange a sweater that didn't fit right.",
+            "ja": "土曜日の朝、友達のハンナと用事を済ませに出かけたモモ。サイズが合わなかったセーターを交換するため、お店のレジへ向かいます。",
+            "ne": "शनिबार बिहान साथी हान्नासँग काममा निस्केकी मोमो नमिलेको स्वेटर साट्न पसलको काउन्टरमा जान्छिन्।",
+            "zh": "周六上午和朋友汉娜一起出门办事。莫莫走到一家服装店的收银台前，想把一件不太合身的毛衣换个尺码。",
+            "ko": "토요일 오전 친구 해나와 볼일을 보러 나온 모모. 핏이 안 맞았던 스웨터를 교환하려고 옷가게 계산대로 걸어갑니다."
+          },
+          "turns": [
+            {
+              "id": "l51-c1-t1",
+              "who": "Momo",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi! I'd like to return this sweater - tags are still on.",
+              "spokenText": "Hi! I'd like to return this sweater, tags are still on.",
+              "highlights": [
+                "I'd like to return this sweater - tags are still on."
+              ],
+              "meaning": {
+                "en": "Hi! I'd like to return this sweater - tags are still on.",
+                "ja": "こんにちは！このセーターを返品したいんですが、タグもついたままです。",
+                "ne": "नमस्ते! म यो स्वेटर फिर्ता गर्न चाहन्छु - ट्याग अझै लागेकै छ।",
+                "zh": "你好！我想退这件毛衣，吊牌还在上面。",
+                "ko": "안녕하세요! 이 스웨터 반품하고 싶은데요, 택은 그대로 붙어 있어요."
+              }
+            },
+            {
+              "id": "l51-c1-t2",
+              "who": "Cashier",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "No problem! Was it defective, or just didn't work out?",
+              "spokenText": "No problem! Was it defective, or just didn't work out?",
+              "highlights": [
+                "defective"
+              ],
+              "meaning": {
+                "en": "No problem! Was it defective, or just didn't work out?",
+                "ja": "かしこまりました！何か不良がありましたか、それとも合わなかった感じですか？",
+                "ne": "भइहाल्छ! यसमा केही खराबी थियो कि साइज नमिलेर हो?",
+                "zh": "没问题！请问是有瑕疵，还是单纯不太合适？",
+                "ko": "네, 알겠습니다! 혹시 불량이었나요, 아니면 그냥 안 맞으셨나요?"
+              }
+            },
+            {
+              "id": "l51-c1-t3",
+              "who": "Momo",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Nothing wrong with it, it just didn't fit right. Can I do an even exchange?",
+              "spokenText": "Nothing wrong with it, it just didn't fit right. Can I do an even exchange?",
+              "highlights": [
+                "Nothing wrong with it, it just didn't fit right.",
+                "even exchange"
+              ],
+              "meaning": {
+                "en": "Nothing wrong with it, it just didn't fit right. Can I do an even exchange?",
+                "ja": "不良ではなくて、サイズが合わなかっただけです。同額交換にできますか？",
+                "ne": "केही खराबी छैन, साइज मात्र मिलेन। यसलाई अर्को साइजसँग सीधै साट्न मिल्छ?",
+                "zh": "没坏，就是不太合身。我可以平换别的尺码吗？",
+                "ko": "하자는 없고 그냥 핏이 안 맞았어요. 다른 사이즈로 맞교환할 수 있을까요?"
+              }
+            },
+            {
+              "id": "l51-c1-t4",
+              "who": "Cashier",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Definitely! You're well within the return window - grab any size.",
+              "spokenText": "Definitely! You're well within the return window, grab any size.",
+              "highlights": [
+                "return window"
+              ],
+              "meaning": {
+                "en": "Definitely! You're well within the return window - grab any size.",
+                "ja": "もちろんです！まだ十分返品期間内ですので、お好きなサイズをお持ちください。",
+                "ne": "पक्कै मिल्छ! अझै फिर्ता गर्ने म्याद बाँकी नै छ - जुनसुकै साइज ल्याउनुस् न।",
+                "zh": "当然可以！您完全还在退换期限内，随便去挑合适的尺码吧。",
+                "ko": "그럼요! 아직 반품 가능 기간 안이라서 원하시는 사이즈 가져오시면 돼요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "QR Code & Pre-Labeled Drop-Offs at UPS or USPS",
+        "ja": "UPSや郵便局でQRコード・ラベル済み返品荷物を預ける",
+        "ne": "UPS वा हुलाकमा QR कोड र लेबल लगाएको पार्सल बुझाउँदा",
+        "zh": "在快递点扫码或投递贴好面单的网购退货",
+        "ko": "택배 접수처에서 QR 코드 및 송장 부착 반품 맡기기"
+      },
+      "shortTitle": {
+        "en": "QR Package Drop-Offs",
+        "ja": "QR返品＆受領レシート",
+        "ne": "QR पार्सल फिर्ता र रसिद",
+        "zh": "扫码寄退货与回执",
+        "ko": "QR 반품·접수 영수증"
+      },
+      "lead": {
+        "en": "Hand over no-box QR returns in seconds, sort multiple packages cleanly, ask for tape or label printing, and grab a drop-off receipt.",
+        "ja": "箱不要のQRコード返品から複数パッケージの仕分け、テープ止め・ラベル印刷のお願い、受領レシートの受け取りまで30秒で完了させましょう。",
+        "ne": "बिनाबाकसको QR फिर्ता बुझाउन, दुईवटा पार्सल छुट्याउन, टेप वा लेबल प्रिन्ट माग्न र रसिद लिन सिक्नुहोस्।",
+        "zh": "几十秒搞定免装箱二维码退货、分清多件包裹、请店员帮忙封胶带或打印面单，并在离开前拿好投递回执。",
+        "ko": "무포장 QR 반품 접수부터 여러 건 구분하기, 상자 테이핑과 송장 출력 요청, 접수 영수증 챙기기까지 빠르게 끝내 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "bank-post-desk",
+      "phraseSceneCaption": {
+        "en": "Showing a phone QR code at the shipping counter and asking for a printed drop-off receipt.",
+        "ja": "発送カウンターでスマホのQRコードを見せ、追跡番号入りの受領レシートをもらう場面です。",
+        "ne": "पार्सल काउन्टरमा फोनको QR कोड देखाउँदै बुझाएको छापिएको रसिद माग्दै।",
+        "zh": "在寄件柜台出示手机上的退货二维码，并请店员打印一张投递回执。",
+        "ko": "택배 카운터에서 휴대폰 QR 코드를 보여 주고 출력된 접수 영수증을 챙기는 장면이에요."
+      },
+      "phraseSeed": 513,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l51-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l51-cl-4",
+              "situation": {
+                "en": "Dropping off a QR code or pre-labeled return",
+                "ja": "QRコード返品・ラベル貼付済み荷物を預けて受領レシートをもらう",
+                "ne": "QR कोड वा लेबल लगाएको फिर्ता बुझाई रसिद माग्दा",
+                "zh": "办理扫码退货或递交贴好面单的包裹并索取回执",
+                "ko": "QR 코드·송장 부착 반품 접수하고 접수 영수증 받기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Shipping clerk asks",
+                "ja": "店員の質問",
+                "ne": "कर्मचारीको प्रश्न",
+                "zh": "店员问",
+                "ko": "직원 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l51-p-5",
+                  "en": "Do you have a QR code, or is it already labeled?",
+                  "spokenText": "Do you have a QR code, or is it already labeled?",
+                  "meaning": {
+                    "en": "Dropping off a QR code or pre-labeled return",
+                    "ja": "QRコードをお持ちですか？それともすでにラベルは貼ってありますか？",
+                    "ne": "तपाईंसँग QR कोड छ कि पहिले नै लेबल टाँसिएको छ?",
+                    "zh": "您有二维码，还是已经贴好快递面单了？",
+                    "ko": "QR 코드 있으신가요, 아니면 송장 라벨이 이미 붙어 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l51-r-10",
+                  "en": "Hey! Just dropping off an Amazon return - here's my QR code.",
+                  "spokenText": "Hey! Just dropping off an Amazon return, here's my Q R code.",
+                  "tag": {
+                    "en": "QR return",
+                    "ja": "QR返品",
+                    "ne": "QR फिर्ता",
+                    "zh": "扫码退货",
+                    "ko": "QR 반품"
+                  },
+                  "meaning": {
+                    "en": "Dropping off a QR code or pre-labeled return",
+                    "ja": "こんにちは！Amazonの返品を預けに来ました。これがQRコードです。",
+                    "ne": "नमस्ते! Amazon को सामान फिर्ता बुझाउन आएको - मेरो QR कोड यहाँ छ।",
+                    "zh": "你好！我来寄亚马逊退货，这是我的二维码。",
+                    "ko": "안녕하세요! 아마존 반품 맡기러 왔어요. 여기 QR 코드요."
+                  }
+                },
+                {
+                  "id": "l51-r-11",
+                  "en": "I've got the QR code - no box or original packaging needed, right?",
+                  "spokenText": "I've got the Q R code, no box or original packaging needed, right?",
+                  "tag": {
+                    "en": "Check packaging",
+                    "ja": "箱・包装確認",
+                    "ne": "बाकस नचाहिने",
+                    "zh": "确认免包装",
+                    "ko": "포장 확인"
+                  },
+                  "meaning": {
+                    "en": "Dropping off a QR code or pre-labeled return",
+                    "ja": "QRコードがあるんですが、箱や元のパッケージは不要ですよね？",
+                    "ne": "मसँग QR कोड छ - बाकस वा मूल प्याकेजिङ त चाहिँदैन नि, होइन?",
+                    "zh": "我有二维码，不需要纸箱或原包装对吧？",
+                    "ko": "QR 코드가 있는데, 박스나 원래 포장은 따로 필요 없죠?"
+                  }
+                },
+                {
+                  "id": "l51-r-12",
+                  "en": "This one's already taped and labeled, could I grab a drop-off receipt?",
+                  "spokenText": "This one's already taped and labeled, could I grab a drop off receipt?",
+                  "tag": {
+                    "en": "Pre-labeled",
+                    "ja": "控えをもらう",
+                    "ne": "रसिद माग्ने",
+                    "zh": "要回执",
+                    "ko": "접수 영수증"
+                  },
+                  "meaning": {
+                    "en": "Dropping off a QR code or pre-labeled return",
+                    "ja": "こちらはもうテープ止めしてラベルも貼ってあります。受領レシートをもらえますか？",
+                    "ne": "यसमा टेप र लेबल लगाइसकेको छु, बुझाएको रसिद पाउन सक्छु?",
+                    "zh": "这件已经封好箱贴好面单了，能给我一张投递回执吗？",
+                    "ko": "이건 테이프랑 송장 다 붙여 왔는데, 접수 영수증 한 장 주실 수 있나요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Always ask for a printed drop-off receipt so your refund is protected if a parcel gets delayed.",
+                "ja": "配送トラブルに備えて、紙の drop-off receipt（受領レシート）を必ず受け取ってから帰るのが安心です。",
+                "ne": "पार्सल हराए वा ढिला भए पनि रिफन्ड सुरक्षित राख्न सधैं छापिएको drop-off receipt लिनुहोस्।",
+                "zh": "一定要拿好打印出来的投递回执（drop-off receipt），包裹哪怕丢件也能保障退款。",
+                "ko": "배송 지연이나 분실에 대비해 인쇄된 접수 영수증(drop-off receipt)을 꼭 받아 두세요."
+              }
+            },
+            {
+              "id": "l51-cl-5",
+              "situation": {
+                "en": "Pairing multiple QR codes, taping boxes & printing labels",
+                "ja": "2つ以上の返品を分ける / テープ止めやラベル印刷をお願いする",
+                "ne": "दुइटा QR कोड छुट्याउँदा, टेप माग्दा वा लेबल प्रिन्ट गर्दा",
+                "zh": "区分多个退货二维码、请店员封箱或现场打印快递面单",
+                "ko": "여러 QR 코드 구분, 테이핑 및 배송 라벨 출력 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you say",
+                "ja": "あなたのお願い",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你向店员提出",
+                "ko": "내가 요청하기"
+              },
+              "replyRole": {
+                "en": "Clerk replies",
+                "ja": "店員の返事",
+                "ne": "कर्मचारीको जवाफ",
+                "zh": "店员回应",
+                "ko": "직원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l51-p-6",
+                  "en": "I have two separate QR codes - this item goes with this first code.",
+                  "spokenText": "I have two separate Q R codes, this item goes with this first code.",
+                  "tag": {
+                    "en": "2 returns",
+                    "ja": "2点区別",
+                    "ne": "२ सामान",
+                    "zh": "多件区分",
+                    "ko": "여러 건 구분"
+                  },
+                  "meaning": {
+                    "en": "Pairing multiple QR codes, taping boxes & printing labels",
+                    "ja": "QRコードが2つ別々にあって、こちらの商品が1つ目のコードです。",
+                    "ne": "मसँग दुइटा छुट्टाछुट्टै QR कोड छन् - यो सामान पहिलो कोडको हो।",
+                    "zh": "我有两个独立的退货码，这件商品对应现在这个码。",
+                    "ko": "QR 코드가 따로 두 개인데요, 이 상품이 첫 번째 코드예요."
+                  }
+                },
+                {
+                  "id": "l51-p-7",
+                  "en": "Do you mind taping this box shut? Also, can I email you the shipping label to print here?",
+                  "spokenText": "Do you mind taping this box shut? Also, can I email you the shipping label to print here?",
+                  "tag": {
+                    "en": "Tape / print",
+                    "ja": "テープ・印刷",
+                    "ne": "टेप र प्रिन्ट",
+                    "zh": "封箱/打单",
+                    "ko": "테이핑·출력"
+                  },
+                  "meaning": {
+                    "en": "Pairing multiple QR codes, taping boxes & printing labels",
+                    "ja": "この箱をテープで閉じてもらえますか？あと返品用ラベルをメールで送ってこちらで印刷できますか？",
+                    "ne": "यो बाकसमा टेप लगाएर बन्द गरिदिन मिल्छ? अनि सिपिङ लेबल इमेल गरेर यहीँ प्रिन्ट गर्न सकिन्छ?",
+                    "zh": "能帮我用胶带封一下这个纸箱吗？另外我能把快递面单发邮件给你们在这儿打印吗？",
+                    "ko": "이 상자 테이프로 좀 밀봉해 주실 수 있나요? 그리고 배송 라벨을 이메일로 보내 여기서 출력할 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l51-r-13",
+                  "en": "Got it - send the label to our counter email and I'll print it right out!",
+                  "spokenText": "Got it, send the label to our counter email and I'll print it right out!",
+                  "meaning": {
+                    "en": "Pairing multiple QR codes, taping boxes & printing labels",
+                    "ja": "かしこまりました！カウンター宛てのメールにラベルを送っていただければすぐ印刷しますね。",
+                    "ne": "हुन्छ - काउन्टरको इमेलमा लेबल पठाउनुस्, म अहिल्यै प्रिन्ट गरिदिन्छु!",
+                    "zh": "没问题，把面单发到我们柜台邮箱，我马上帮您打印！",
+                    "ko": "네, 매장 카운터 이메일로 라벨 보내 주시면 바로 출력해 드릴게요!"
+                  }
+                },
+                {
+                  "id": "l51-r-14",
+                  "en": "Scanned both! Here's your drop-off receipt - your refund should post soon.",
+                  "spokenText": "Scanned both! Here's your drop off receipt, your refund should post soon.",
+                  "meaning": {
+                    "en": "Pairing multiple QR codes, taping boxes & printing labels",
+                    "ja": "両方スキャンしました！こちらが受領レシートです。まもなく返金されますよ。",
+                    "ne": "दुवै स्क्यान भयो! लिनुस् तपाईंको रसिद - रिफन्ड छिट्टै आउनेछ।",
+                    "zh": "两件都扫好了！给您投递回执，退款很快就会到账。",
+                    "ko": "두 개 다 스캔됐습니다! 여기 접수 영수증이요, 환불도 곧 처리될 거예요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "If you don't own a printer, shipping counters can print emailed PDF labels for a small fee.",
+                "ja": "自宅にプリンターがなくても、配送カウンターにPDFラベルをメール送信すればその場で印刷してもらえます。",
+                "ne": "घरमा प्रिन्टर नहुँदा सिपिङ काउन्टरमा PDF लेबल इमेल गरेर थोरै शुल्कमा प्रिन्ट गर्न मिल्छ।",
+                "zh": "家里没有打印机时，可以把电子面单邮件发到快递门店现场打印。",
+                "ko": "집에 프린터가 없을 때 택배 접수처 이메일로 PDF 송장을 보내면 현장에서 출력할 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l51-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Two-Minute Online Return Drop-Off at UPS",
+            "ja": "UPSでネット通販の返品をサクッと預ける",
+            "ne": "UPS मा छिटो अनलाइन फिर्ता बुझाउँदा",
+            "zh": "在快递柜台快速寄出网购退货",
+            "ko": "UPS에서 온라인 반품 빠르게 접수하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Twenty minutes later at the UPS counter down the block. After swapping her sweater, Momo steps up with two online return packages while Hannah waits by the door.",
+            "ja": "20分後、同じ通りのUPS受付カウンターにて。セーターを交換したあと、ドアのそばで待つハンナに見守られながらモモがネット通販の返品荷物2つを預けます。",
+            "ne": "बिस मिनेटपछि त्यही बाटोको UPS काउन्टरमा। स्वेटर साटिसकेपछि हान्ना ढोकानेर पर्खिरहँदा मोमो दुइटा अनलाइन फिर्ता पार्सल लिएर अघि बढ्छिन्।",
+            "zh": "二十分钟后，走去同一条街上的 UPS 快递柜台。换好毛衣后，莫莫拿着两件网购退货走上前，汉娜则在门口等她。",
+            "ko": "20분 뒤 같은 블록의 UPS 접수처. 스웨터 교환을 마친 모모가 문 옆에서 기다리는 해나를 두고 온라인 반품 상자 두 개를 들고 카운터 앞에 섭니다."
+          },
+          "turns": [
+            {
+              "id": "l51-c2-t1",
+              "who": "Momo",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey! Just dropping off an Amazon return - here's my QR code.",
+              "spokenText": "Hey! Just dropping off an Amazon return, here's my Q R code.",
+              "highlights": [
+                "Hey! Just dropping off an Amazon return - here's my QR code."
+              ],
+              "meaning": {
+                "en": "Hey! Just dropping off an Amazon return - here's my QR code.",
+                "ja": "こんにちは！Amazonの返品を預けに来ました。これがQRコードです。",
+                "ne": "नमस्ते! Amazon को सामान फिर्ता बुझाउन आएको - मेरो QR कोड यहाँ छ।",
+                "zh": "你好！我来寄亚马逊退货，这是我的二维码。",
+                "ko": "안녕하세요! 아마존 반품 맡기러 왔어요. 여기 QR 코드요."
+              }
+            },
+            {
+              "id": "l51-c2-t2",
+              "who": "Clerk",
+              "avatar": "dan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Scanned it - no box needed! What about that second package?",
+              "spokenText": "Scanned it, no box needed! What about that second package?",
+              "highlights": [
+                "no box"
+              ],
+              "meaning": {
+                "en": "Scanned it - no box needed! What about that second package?",
+                "ja": "読み取りました、箱なしで大丈夫ですよ！もう1つの荷物はどうなっていますか？",
+                "ne": "स्क्यान भयो - बाकस पर्दैन! अनि त्यो अर्को पार्सल चाहिँ के हो नि?",
+                "zh": "扫好啦，不用装箱！那您手里第二个包裹呢？",
+                "ko": "스캔됐어요, 박스는 필요 없고요! 두 번째 상자는 어떤 건가요?"
+              }
+            },
+            {
+              "id": "l51-c2-t3",
+              "who": "Momo",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "This one's already taped and labeled, could I grab a drop-off receipt?",
+              "spokenText": "This one's already taped and labeled, could I grab a drop off receipt?",
+              "highlights": [
+                "This one's already taped and labeled, could I grab a drop-off receipt?"
+              ],
+              "meaning": {
+                "en": "This one's already taped and labeled, could I grab a drop-off receipt?",
+                "ja": "こちらはもうテープ止めしてラベルも貼ってあります。受領レシートをもらえますか？",
+                "ne": "यसमा टेप र लेबल लगाइसकेको छु, म बुझाएको रसिद पाउन सक्छु?",
+                "zh": "这件已经封好箱贴好面单了，能给我一张投递回执吗？",
+                "ko": "이건 테이프랑 송장 다 붙여 왔는데, 접수 영수증 한 장 주실 수 있나요?"
+              }
+            },
+            {
+              "id": "l51-c2-t4",
+              "who": "Clerk",
+              "avatar": "dan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Scanned both! Here's your drop-off receipt - have a good one.",
+              "spokenText": "Scanned both! Here's your drop off receipt, have a good one.",
+              "highlights": [
+                "drop-off receipt"
+              ],
+              "meaning": {
+                "en": "Scanned both! Here's your drop-off receipt - have a good one.",
+                "ja": "両方スキャンしました！こちらが受領レシートです。良い1日を！",
+                "ne": "दुवै स्क्यान भयो! लिनुस् तपाईंको रसिद - दिन शुभ रहोस्।",
+                "zh": "两件都扫好了！给您投递回执，祝您今天愉快。",
+                "ko": "두 개 다 스캔했습니다! 여기 접수 영수증이고요, 좋은 하루 보내세요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l51-vc-1",
+      "en": "You're well inside our 30-day return window.",
+      "spokenText": "You're well inside our 30-day return window.",
+      "practiceKind": "vocab",
+      "vocabWord": "return window",
+      "vocabWordSpoken": "return window",
+      "vocabShortGloss": {
+        "ja": "返品可能期間",
+        "ne": "फिर्ता म्याद",
+        "zh": "退货期限",
+        "ko": "반품 기한"
+      },
+      "vocabMeaningEn": "the allowed time limit, usually 30 days, to bring an item back",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "return window",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Returns & Drop-Offs",
+        "ja": "返品・発送ワード",
+        "ne": "फिर्ता र पार्सल शब्द",
+        "zh": "退换与投递词",
+        "ko": "반품·접수 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: return window",
+        "ja": "重要単語：return window",
+        "ne": "मुख्य शब्द: return window",
+        "zh": "核心词汇：return window",
+        "ko": "핵심 단어: return window"
+      },
+      "meaning": {
+        "en": "the allowed time limit, usually 30 days, to bring an item back",
+        "ja": "返品や交換ができる通常30日以内の期限",
+        "ne": "सामान फिर्ता गर्न मिल्ने प्रायः ३० दिनको समयसीमा",
+        "zh": "允许退换商品的时间范围，通常为 30 天内",
+        "ko": "보통 30일 이내로 정해져 있는 반품이나 교환 허용 기간"
+      },
+      "scene": "bank-post-desk",
+      "seed": 51,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-vc-ex-1",
+      "en": "My refund showed up right after UPS scanned the code.",
+      "spokenText": "My refund showed up right after UPS scanned the code.",
+      "practiceKind": "vocab",
+      "vocabWord": "refund",
+      "vocabWordSpoken": "refund",
+      "vocabShortGloss": {
+        "ja": "返金",
+        "ne": "पैसा फिर्ता",
+        "zh": "退款",
+        "ko": "환불"
+      },
+      "vocabMeaningEn": "money paid back to your original card or account after returning an item",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "refund",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Returns & Drop-Offs",
+        "ja": "返品・発送ワード",
+        "ne": "फिर्ता र पार्सल शब्द",
+        "zh": "退换与投递词",
+        "ko": "반품·접수 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: refund",
+        "ja": "重要単語：refund",
+        "ne": "मुख्य शब्द: refund",
+        "zh": "核心词汇：refund",
+        "ko": "핵심 단어: refund"
+      },
+      "meaning": {
+        "en": "money paid back to your original card or account after returning an item",
+        "ja": "返品した商品の代金が支払ったカードや口座に戻ってくること",
+        "ne": "सामान फर्काएपछि कार्ड वा खातामा रकम फिर्ता आउनु",
+        "zh": "退回商品后将钱款原路退回到付款卡或账户",
+        "ko": "반품 후 결제했던 카드나 계좌로 돈을 돌려받는 것"
+      },
+      "scene": "bank-post-desk",
+      "seed": 52,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-vc-3",
+      "en": "We can put the balance onto store credit.",
+      "spokenText": "We can put the balance onto store credit.",
+      "practiceKind": "vocab",
+      "vocabWord": "store credit",
+      "vocabWordSpoken": "store credit",
+      "vocabShortGloss": {
+        "ja": "店内用ギフト残高",
+        "ne": "स्टोर क्रेडिट",
+        "zh": "店内抵用金",
+        "ko": "스토어 크레딧"
+      },
+      "vocabMeaningEn": "a store gift card issued when returning gifts or items without a receipt",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "store credit",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Returns & Drop-Offs",
+        "ja": "返品・発送ワード",
+        "ne": "फिर्ता र पार्सल शब्द",
+        "zh": "退换与投递词",
+        "ko": "반품·접수 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: store credit",
+        "ja": "重要単語：store credit",
+        "ne": "मुख्य शब्द: store credit",
+        "zh": "核心词汇：store credit",
+        "ko": "핵심 단어: store credit"
+      },
+      "meaning": {
+        "en": "a store gift card issued when returning gifts or items without a receipt",
+        "ja": "レシートなしの返品などで現金の代わりに発行される店内専用の残高カード",
+        "ne": "बिल नभएको वा उपहारको सामान फिर्ता गर्दा दिइने पसलमै चल्ने क्रेडिट",
+        "zh": "退礼品或无小票退货时发放的门店专用储值抵用卡",
+        "ko": "영수증 없이 반품할 때 현금 대신 그 매장에서 쓸 수 있게 주는 적립 카드"
+      },
+      "scene": "bank-post-desk",
+      "seed": 53,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-vc-2",
+      "en": "Let's do a quick even exchange at the register.",
+      "spokenText": "Let's do a quick even exchange at the register.",
+      "practiceKind": "vocab",
+      "vocabWord": "even exchange",
+      "vocabWordSpoken": "even exchange",
+      "vocabShortGloss": {
+        "ja": "同額・サイズ交換",
+        "ne": "सिधै साटफेर",
+        "zh": "同价平换",
+        "ko": "맞교환"
+      },
+      "vocabMeaningEn": "swapping an item directly for the exact same item in a different size or color",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "even exchange",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Returns & Drop-Offs",
+        "ja": "返品・発送ワード",
+        "ne": "फिर्ता र पार्सल शब्द",
+        "zh": "退换与投递词",
+        "ko": "반품·접수 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: even exchange",
+        "ja": "重要単語：even exchange",
+        "ne": "मुख्य शब्द: even exchange",
+        "zh": "核心词汇：even exchange",
+        "ko": "핵심 단어: even exchange"
+      },
+      "meaning": {
+        "en": "swapping an item directly for the exact same item in a different size or color",
+        "ja": "同じ商品の別サイズや色違いと追加料金なしでそのまま交換すること",
+        "ne": "थपघट पैसा नतिरी उही सामानको अर्को साइज वा रङसँग साटफेर",
+        "zh": "同价直接更换同款商品的其他尺码或颜色，不用退钱再重买",
+        "ko": "같은 상품의 다른 사이즈나 색상으로 추가 결제 없이 바로 바꾸는 것"
+      },
+      "scene": "bank-post-desk",
+      "seed": 54,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-vp-5",
+      "en": "I have the emailed receipt right here.",
+      "spokenText": "I have the emailed receipt right here.",
+      "practiceKind": "vocab",
+      "vocabWord": "receipt",
+      "vocabWordSpoken": "receipt",
+      "vocabShortGloss": {
+        "ja": "レシート",
+        "ne": "रसिद / बिल",
+        "zh": "小票/收据",
+        "ko": "영수증"
+      },
+      "vocabMeaningEn": "the paper or emailed proof of purchase you show at the return counter",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "receipt",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Returns & Drop-Offs",
+        "ja": "返品・発送ワード",
+        "ne": "फिर्ता र पार्सल शब्द",
+        "zh": "退换与投递词",
+        "ko": "반품·접수 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: receipt",
+        "ja": "重要単語：receipt",
+        "ne": "मुख्य शब्द: receipt",
+        "zh": "核心词汇：receipt",
+        "ko": "핵심 단어: receipt"
+      },
+      "meaning": {
+        "en": "the paper or emailed proof of purchase you show at the return counter",
+        "ja": "購入証明になる紙またはメールのレシート",
+        "ne": "खरिद गरेको प्रमाण दिने कागज वा इमेलको बिल",
+        "zh": "用于办理退换货的纸质或电子版购物小票凭证",
+        "ko": "구매 내역을 증명하는 종이 또는 이메일 영수증"
+      },
+      "scene": "bank-post-desk",
+      "seed": 55,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-vc-4",
+      "en": "I'll tag this blender as defective.",
+      "spokenText": "I'll tag this blender as defective.",
+      "practiceKind": "vocab",
+      "vocabWord": "defective",
+      "vocabWordSpoken": "defective",
+      "vocabShortGloss": {
+        "ja": "不良品・欠陥",
+        "ne": "बिग्रेको/खराबी",
+        "zh": "有瑕疵/残次",
+        "ko": "불량·결함"
+      },
+      "vocabMeaningEn": "damaged, broken, or flawed before you even used it",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "defective",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Returns & Drop-Offs",
+        "ja": "返品・発送ワード",
+        "ne": "फिर्ता र पार्सल शब्द",
+        "zh": "退换与投递词",
+        "ko": "반품·접수 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: defective",
+        "ja": "重要単語：defective",
+        "ne": "मुख्य शब्द: defective",
+        "zh": "核心词汇：defective",
+        "ko": "핵심 단어: defective"
+      },
+      "meaning": {
+        "en": "damaged, broken, or flawed before you even used it",
+        "ja": "購入時点で壊れていたり初期不良があったりすること",
+        "ne": "प्रयोग गर्नुअघि नै बिग्रेको, फुटेको वा खराबी भएको",
+        "zh": "商品本身存在质量问题、破损或故障",
+        "ko": "사용하기 전부터 고장 났거나 하자가 있는 상태"
+      },
+      "scene": "bank-post-desk",
+      "seed": 56,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-vp-7",
+      "en": "Just show your QR code at the counter.",
+      "spokenText": "Just show your QR code at the counter.",
+      "practiceKind": "vocab",
+      "vocabWord": "QR code",
+      "vocabWordSpoken": "Q R code",
+      "vocabShortGloss": {
+        "ja": "QRコード",
+        "ne": "QR कोड",
+        "zh": "二维码",
+        "ko": "QR 코드"
+      },
+      "vocabMeaningEn": "a phone barcode the shipping clerk scans for box-free online returns",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "QR code",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Returns & Drop-Offs",
+        "ja": "返品・発送ワード",
+        "ne": "फिर्ता र पार्सल शब्द",
+        "zh": "退换与投递词",
+        "ko": "반품·접수 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: QR code",
+        "ja": "重要単語：QR code",
+        "ne": "मुख्य शब्द: QR code",
+        "zh": "核心词汇：QR code",
+        "ko": "핵심 단어: QR code"
+      },
+      "meaning": {
+        "en": "a phone barcode the shipping clerk scans for box-free online returns",
+        "ja": "ネット通販の箱なし返品で、受付カウンターに読み取ってもらうスマホ上のQRコード",
+        "ne": "बाकस बिना नै अनलाइन फिर्ता बुझाउन काउन्टरमा स्क्यान गरिने फोनको QR कोड",
+        "zh": "网购免装箱退货时给快递柜台扫码使用的手机二维码",
+        "ko": "박스 없는 온라인 반품을 위해 접수처에서 스캔하는 모바일 QR 코드"
+      },
+      "scene": "bank-post-desk",
+      "seed": 57,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-vp-8",
+      "en": "Can I email you the shipping label to print here?",
+      "spokenText": "Can I email you the shipping label to print here?",
+      "practiceKind": "vocab",
+      "vocabWord": "shipping label",
+      "vocabWordSpoken": "shipping label",
+      "vocabShortGloss": {
+        "ja": "配送伝票・ラベル",
+        "ne": "सिपिङ लेबल",
+        "zh": "快递面单",
+        "ko": "배송 라벨·송장"
+      },
+      "vocabMeaningEn": "the printed barcode sticker taped to the outside of a return box",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "shipping label",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Returns & Drop-Offs",
+        "ja": "返品・発送ワード",
+        "ne": "फिर्ता र पार्सल शब्द",
+        "zh": "退换与投递词",
+        "ko": "반품·접수 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: shipping label",
+        "ja": "重要単語：shipping label",
+        "ne": "मुख्य शब्द: shipping label",
+        "zh": "核心词汇：shipping label",
+        "ko": "핵심 단어: shipping label"
+      },
+      "meaning": {
+        "en": "the printed barcode sticker taped to the outside of a return box",
+        "ja": "返品用の箱の外側に貼るバーコード付きの配送ラベル",
+        "ne": "फिर्ता पठाउने बाकसको बाहिर टाँसिने बारकोड भएको लेबल",
+        "zh": "贴在退货纸箱外面的条形码快递面单",
+        "ko": "반품 상자 겉면에 붙이는 바코드 배송 송장 라벨"
+      },
+      "scene": "bank-post-desk",
+      "seed": 58,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-vc-5",
+      "en": "Keep your drop-off receipt until the refund clears.",
+      "spokenText": "Keep your drop-off receipt until the refund clears.",
+      "practiceKind": "vocab",
+      "vocabWord": "drop-off receipt",
+      "vocabWordSpoken": "drop off receipt",
+      "vocabShortGloss": {
+        "ja": "受領レシート",
+        "ne": "बुझाएको रसिद",
+        "zh": "投递回执",
+        "ko": "접수 영수증"
+      },
+      "vocabMeaningEn": "the printed tracking slip proving the carrier scanned your return package",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "drop-off receipt",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Returns & Drop-Offs",
+        "ja": "返品・発送ワード",
+        "ne": "फिर्ता र पार्सल शब्द",
+        "zh": "退换与投递词",
+        "ko": "반품·접수 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: drop-off receipt",
+        "ja": "重要単語：drop-off receipt",
+        "ne": "मुख्य शब्द: drop-off receipt",
+        "zh": "核心词汇：drop-off receipt",
+        "ko": "핵심 단어: drop-off receipt"
+      },
+      "meaning": {
+        "en": "the printed tracking slip proving the carrier scanned your return package",
+        "ja": "配送業者が返品荷物を受け取った証明になる追跡番号付きの控え",
+        "ne": "कुरियरले पार्सल स्क्यान गरेर बुझेको प्रमाण दिने रसिद",
+        "zh": "快递点扫码揽收退货包裹后打印给你的追踪凭证小票",
+        "ko": "택배사가 반품 물건을 스캔해 인수했다는 증빙 영수증"
+      },
+      "scene": "bank-post-desk",
+      "seed": 59,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-vp-10",
+      "en": "Do I need the original packaging to return these headphones?",
+      "spokenText": "Do I need the original packaging to return these headphones?",
+      "practiceKind": "vocab",
+      "vocabWord": "original packaging",
+      "vocabWordSpoken": "original packaging",
+      "vocabShortGloss": {
+        "ja": "元の箱・包装",
+        "ne": "मूल प्याकेजिङ",
+        "zh": "原包装",
+        "ko": "원래 포장"
+      },
+      "vocabMeaningEn": "the product box, bag, or inserts the item first arrived in",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "original packaging",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Returns & Drop-Offs",
+        "ja": "返品・発送ワード",
+        "ne": "फिर्ता र पार्सल शब्द",
+        "zh": "退换与投递词",
+        "ko": "반품·접수 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: original packaging",
+        "ja": "重要単語：original packaging",
+        "ne": "मुख्य शब्द: original packaging",
+        "zh": "核心词汇：original packaging",
+        "ko": "핵심 단어: original packaging"
+      },
+      "meaning": {
+        "en": "the product box, bag, or inserts the item first arrived in",
+        "ja": "商品が最初に入っていたメーカーの箱や袋などの元パッケージ",
+        "ne": "सामान सुरुमा आउँदा रहेको बाकस वा प्याकेट",
+        "zh": "商品买来时自带的原装盒子或包装袋",
+        "ko": "물건을 처음 살 때 들어 있던 원래 상자나 포장재"
+      },
+      "scene": "bank-post-desk",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-p-1",
+      "en": "Hi! Returning or exchanging today?",
+      "spokenText": "Hi! Returning or exchanging today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Hi! I'd like to return this sweater - tags are still on.",
+        "spokenText": "Hi! I'd like to return this sweater, tags are still on."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "Starting a return, exchange, or return-window check - Even exchange swaps sizes at the exact same price right away instead of waiting days for a card refund.",
+        "ja": "返品・同額交換・返品期限の確認を切り出す（\"Even exchange\" ならカード返金を何日も待たず、その場で同価格のサイズ交換ができます。）",
+        "ne": "सामान फिर्ता, साटफेर वा फिर्ता म्याद सोध्दा (\"Even exchange\" गर्दा कार्डमा पैसा फिर्ता आउन कुर्नु पर्दैन, सीधै साइज साट्न मिल्छ।)",
+        "zh": "在柜台说明退货、平换或确认退货期限（用“even exchange”可以直接同价换码，不用等好几天走银行卡退款。）",
+        "ko": "반품, 맞교환 또는 반품 기한 문의하기 (\"Even exchange\"를 쓰면 카드 환불을 며칠 기다리지 않고 바로 사이즈만 바꿀 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Starting a return, exchange, or return-window check",
+        "ja": "こんにちは！本日は返品ですか、それとも交換ですか？",
+        "ne": "नमस्ते! आज सामान फिर्ता गर्ने हो कि साट्ने हो?",
+        "zh": "你好！今天是要退货还是换货？",
+        "ko": "안녕하세요! 오늘 반품하시나요, 아니면 교환하시나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 61,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l51-r-1",
+      "en": "Hi! I'd like to return this sweater - tags are still on.",
+      "spokenText": "Hi! I'd like to return this sweater, tags are still on.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Returning or exchanging today?\" (Even exchange swaps sizes at the exact same price right away instead of waiting days for a card refund.)",
+        "ja": "「Hi! Returning or exchanging today?」と言われたときの返事（\"Even exchange\" ならカード返金を何日も待たず、その場で同価格のサイズ交換ができます。）",
+        "ne": "\"Hi! Returning or exchanging today?\" भन्दा फर्काउने जवाफ (\"Even exchange\" गर्दा कार्डमा पैसा फिर्ता आउन कुर्नु पर्दैन, सीधै साइज साट्न मिल्छ।)",
+        "zh": "当对方说“Hi! Returning or exchanging today?”时的回应（用“even exchange”可以直接同价换码，不用等好几天走银行卡退款。）",
+        "ko": "\"Hi! Returning or exchanging today?\"라고 말을 걸어왔을 때의 대답 (\"Even exchange\"를 쓰면 카드 환불을 며칠 기다리지 않고 바로 사이즈만 바꿀 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Starting a return, exchange, or return-window check",
+        "ja": "こんにちは！このセーターを返品したいんですが、タグもついたままです。",
+        "ne": "नमस्ते! म यो स्वेटर फिर्ता गर्न चाहन्छु - ट्याग अझै लागेकै छ।",
+        "zh": "你好！我想退这件毛衣，吊牌还在上面。",
+        "ko": "안녕하세요! 이 스웨터 반품하고 싶은데요, 택은 그대로 붙어 있어요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 62,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l51-r-2",
+      "en": "Can I do an even exchange for a medium?",
+      "spokenText": "Can I do an even exchange for a medium?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Returning or exchanging today?\" (Even exchange swaps sizes at the exact same price right away instead of waiting days for a card refund.)",
+        "ja": "「Hi! Returning or exchanging today?」と言われたときの返事（\"Even exchange\" ならカード返金を何日も待たず、その場で同価格のサイズ交換ができます。）",
+        "ne": "\"Hi! Returning or exchanging today?\" भन्दा फर्काउने जवाफ (\"Even exchange\" गर्दा कार्डमा पैसा फिर्ता आउन कुर्नु पर्दैन, सीधै साइज साट्न मिल्छ।)",
+        "zh": "当对方说“Hi! Returning or exchanging today?”时的回应（用“even exchange”可以直接同价换码，不用等好几天走银行卡退款。）",
+        "ko": "\"Hi! Returning or exchanging today?\"라고 말을 걸어왔을 때의 대답 (\"Even exchange\"를 쓰면 카드 환불을 며칠 기다리지 않고 바로 사이즈만 바꿀 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Starting a return, exchange, or return-window check",
+        "ja": "同じ商品のMサイズにそのまま交換できますか？",
+        "ne": "के म यसलाई सीधै मिडियम साइजसँग साट्न सक्छु?",
+        "zh": "我可以平换一件中号的吗？",
+        "ko": "미디엄 사이즈로 바로 맞교환할 수 있을까요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 63,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l51-r-3",
+      "en": "Am I still within the return window?",
+      "spokenText": "Am I still within the return window?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Returning or exchanging today?\" (Even exchange swaps sizes at the exact same price right away instead of waiting days for a card refund.)",
+        "ja": "「Hi! Returning or exchanging today?」と言われたときの返事（\"Even exchange\" ならカード返金を何日も待たず、その場で同価格のサイズ交換ができます。）",
+        "ne": "\"Hi! Returning or exchanging today?\" भन्दा फर्काउने जवाफ (\"Even exchange\" गर्दा कार्डमा पैसा फिर्ता आउन कुर्नु पर्दैन, सीधै साइज साट्न मिल्छ।)",
+        "zh": "当对方说“Hi! Returning or exchanging today?”时的回应（用“even exchange”可以直接同价换码，不用等好几天走银行卡退款。）",
+        "ko": "\"Hi! Returning or exchanging today?\"라고 말을 걸어왔을 때의 대답 (\"Even exchange\"를 쓰면 카드 환불을 며칠 기다리지 않고 바로 사이즈만 바꿀 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Starting a return, exchange, or return-window check",
+        "ja": "まだ返品可能な期間内でしょうか？",
+        "ne": "के अझै सामान फिर्ता गर्ने म्याद बाँकी छ?",
+        "zh": "我这还在退货期限内吗？",
+        "ko": "아직 반품 가능 기간 안에 들어가나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 64,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l51-p-2",
+      "en": "Was anything wrong with it, or just didn't work out?",
+      "spokenText": "Was anything wrong with it, or just didn't work out?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Nothing wrong with it, it just didn't fit right.",
+        "spokenText": "Nothing wrong with it, it just didn't fit right."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "Answering why you're returning an item - Cashiers only ask this to decide whether to put the item back on the rack or tag it as defective.",
+        "ja": "「何か問題がありましたか？」への自然な答え方（店員がこの質問をするのは、商品を棚に戻せるか不良品（defective）に分けるかを確認するためです。）",
+        "ne": "सामान किन फिर्ता गर्ने भनी सोध्दा सहज जवाफ (सामान फेरि र्याकमा राख्न मिल्छ कि बिग्रेको (defective) हो भनी छुट्याउन मात्र यसो सोधिएको हो।)",
+        "zh": "说明只是不合身还是商品本身破损有瑕疵（店员问这句只是为了决定是重新挂回货架还是标记为瑕疵品（defective）。）",
+        "ko": "반품 사유(단순 변심·불량) 설명하기 (직원이 묻는 건 매대에 다시 진열할지 불량(defective) 처리할지 구분하려는 것뿐이에요.)"
+      },
+      "meaning": {
+        "en": "Answering why you're returning an item",
+        "ja": "何か不良がありましたか？それとも合わなかった感じですか？",
+        "ne": "यसमा केही खराबी थियो कि साइज नमिलेर हो?",
+        "zh": "是商品有问题，还是单纯不太合适？",
+        "ko": "어디 불량이 있었나요, 아니면 그냥 안 맞으셨나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-r-4",
+      "en": "Nothing wrong with it, it just didn't fit right.",
+      "spokenText": "Nothing wrong with it, it just didn't fit right.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Was anything wrong with it, or just didn't work out?\" (Cashiers only ask this to decide whether to put the item back on the rack or tag it as defective.)",
+        "ja": "「Was anything wrong with it, or just didn't work out?」と言われたときの返事（店員がこの質問をするのは、商品を棚に戻せるか不良品（defective）に分けるかを確認するためです。）",
+        "ne": "\"Was anything wrong with it, or just didn't work out?\" भन्दा फर्काउने जवाफ (सामान फेरि र्याकमा राख्न मिल्छ कि बिग्रेको (defective) हो भनी छुट्याउन मात्र यसो सोधिएको हो।)",
+        "zh": "当对方说“Was anything wrong with it, or just didn't work out?”时的回应（店员问这句只是为了决定是重新挂回货架还是标记为瑕疵品（defective）。）",
+        "ko": "\"Was anything wrong with it, or just didn't work out?\"라고 말을 걸어왔을 때의 대답 (직원이 묻는 건 매대에 다시 진열할지 불량(defective) 처리할지 구분하려는 것뿐이에요.)"
+      },
+      "meaning": {
+        "en": "Answering why you're returning an item",
+        "ja": "不良品ではないんですが、サイズがちょっと合わなくて。",
+        "ne": "यसमा केही खराबी त छैन, साइज मात्र ठ्याक्कै मिलेन।",
+        "zh": "衣服本身没问题，就是穿着不太合身。",
+        "ko": "옷에 문제는 전혀 없고, 그냥 저한테 잘 안 맞아서요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-r-5",
+      "en": "Actually, I opened the box and the lid was cracked.",
+      "spokenText": "Actually, I opened the box and the lid was cracked.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Was anything wrong with it, or just didn't work out?\" (Cashiers only ask this to decide whether to put the item back on the rack or tag it as defective.)",
+        "ja": "「Was anything wrong with it, or just didn't work out?」と言われたときの返事（店員がこの質問をするのは、商品を棚に戻せるか不良品（defective）に分けるかを確認するためです。）",
+        "ne": "\"Was anything wrong with it, or just didn't work out?\" भन्दा फर्काउने जवाफ (सामान फेरि र्याकमा राख्न मिल्छ कि बिग्रेको (defective) हो भनी छुट्याउन मात्र यसो सोधिएको हो।)",
+        "zh": "当对方说“Was anything wrong with it, or just didn't work out?”时的回应（店员问这句只是为了决定是重新挂回货架还是标记为瑕疵品（defective）。）",
+        "ko": "\"Was anything wrong with it, or just didn't work out?\"라고 말을 걸어왔을 때의 대답 (직원이 묻는 건 매대에 다시 진열할지 불량(defective) 처리할지 구분하려는 것뿐이에요.)"
+      },
+      "meaning": {
+        "en": "Answering why you're returning an item",
+        "ja": "実は、箱を開けたらフタにヒビが入っていたんです。",
+        "ne": "खासमा मैले बाकस खोल्दा बिर्को त चर्किएको रहेछ।",
+        "zh": "其实我打开盒子的时候，盖子已经裂了。",
+        "ko": "실은 상자를 열어 보니까 뚜껑에 금이 가 있더라고요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-r-6",
+      "en": "The zipper came broken out of the bag.",
+      "spokenText": "The zipper came broken out of the bag.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Was anything wrong with it, or just didn't work out?\" (Cashiers only ask this to decide whether to put the item back on the rack or tag it as defective.)",
+        "ja": "「Was anything wrong with it, or just didn't work out?」と言われたときの返事（店員がこの質問をするのは、商品を棚に戻せるか不良品（defective）に分けるかを確認するためです。）",
+        "ne": "\"Was anything wrong with it, or just didn't work out?\" भन्दा फर्काउने जवाफ (सामान फेरि र्याकमा राख्न मिल्छ कि बिग्रेको (defective) हो भनी छुट्याउन मात्र यसो सोधिएको हो।)",
+        "zh": "当对方说“Was anything wrong with it, or just didn't work out?”时的回应（店员问这句只是为了决定是重新挂回货架还是标记为瑕疵品（defective）。）",
+        "ko": "\"Was anything wrong with it, or just didn't work out?\"라고 말을 걸어왔을 때의 대답 (직원이 묻는 건 매대에 다시 진열할지 불량(defective) 처리할지 구분하려는 것뿐이에요.)"
+      },
+      "meaning": {
+        "en": "Answering why you're returning an item",
+        "ja": "袋から出した時点でジッパーが壊れていました。",
+        "ne": "प्याकेटबाट निकाल्दै चेन बिग्रेको निस्कियो।",
+        "zh": "从袋子里拿出来时拉链就是坏的。",
+        "ko": "봉투에서 꺼냈을 때부터 지퍼가 고장 나 있었어요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 68,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-p-3",
+      "en": "Do you have the receipt or the card you paid with?",
+      "spokenText": "Do you have the receipt or the card you paid with?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I have the emailed receipt right here.",
+        "spokenText": "I have the emailed receipt right here."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "Showing receipts, store credit & checking card refund timing",
+        "ja": "レシート提示・ギフト返品のストアクレジット・返金先を確認する",
+        "ne": "रसिद देखाउने, स्टोर क्रेडिट लिने वा कार्डमा पैसा फिर्ता पक्का गर्ने",
+        "zh": "出示电子小票、退成店内抵用金及确认原卡退款",
+        "ko": "영수증 제시, 스토어 크레딧 요청 & 카드 환불 확인"
+      },
+      "meaning": {
+        "en": "Showing receipts, store credit & checking card refund timing",
+        "ja": "レシートか、お支払いに使ったカードはお持ちですか？",
+        "ne": "तपाईंसँग रसिद वा पैसा तिर्दा प्रयोग गरेको कार्ड छ?",
+        "zh": "您带小票或付款时刷的卡了吗？",
+        "ko": "영수증이나 결제하셨던 카드 가지고 계신가요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-p-4",
+      "en": "That'll go right back on the original card in three to five business days.",
+      "spokenText": "That'll go right back on the original card in three to five business days.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I have the emailed receipt right here.",
+        "spokenText": "I have the emailed receipt right here."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "Showing receipts, store credit & checking card refund timing",
+        "ja": "レシート提示・ギフト返品のストアクレジット・返金先を確認する",
+        "ne": "रसिद देखाउने, स्टोर क्रेडिट लिने वा कार्डमा पैसा फिर्ता पक्का गर्ने",
+        "zh": "出示电子小票、退成店内抵用金及确认原卡退款",
+        "ko": "영수증 제시, 스토어 크레딧 요청 & 카드 환불 확인"
+      },
+      "meaning": {
+        "en": "Showing receipts, store credit & checking card refund timing",
+        "ja": "3〜5営業日でお支払い時のカードにそのまま返金されます。",
+        "ne": "तीनदेखि पाँच कार्यदिनभित्र पहिले तिरेकै कार्डमा पैसा फिर्ता आउँछ।",
+        "zh": "退款会在三到五个工作日内原路退回到您付款的卡上。",
+        "ko": "영업일 기준 3~5일 안에 원래 결제하신 카드로 환불됩니다."
+      },
+      "scene": "bank-post-desk",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-r-7",
+      "en": "I have the emailed receipt right here.",
+      "spokenText": "I have the emailed receipt right here.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you have the receipt or the card you paid with?\" (Showing receipts, store credit & checking card refund timing)",
+        "ja": "「Do you have the receipt or the card you paid with?」と言われたときの返事（レシート提示・ギフト返品のストアクレジット・返金先を確認する）",
+        "ne": "\"Do you have the receipt or the card you paid with?\" भन्दा फर्काउने जवाफ (रसिद देखाउने, स्टोर क्रेडिट लिने वा कार्डमा पैसा फिर्ता पक्का गर्ने)",
+        "zh": "当对方说“Do you have the receipt or the card you paid with?”时的回应（出示电子小票、退成店内抵用金及确认原卡退款）",
+        "ko": "\"Do you have the receipt or the card you paid with?\"라고 말을 걸어왔을 때의 대답 (영수증 제시, 스토어 크레딧 요청 & 카드 환불 확인)"
+      },
+      "meaning": {
+        "en": "Showing receipts, store credit & checking card refund timing",
+        "ja": "メールで届いたレシートがここにあります。",
+        "ne": "मेरो इमेलमा आएको रसिद यहीँ छ।",
+        "zh": "我手机里就有电子小票，给您看。",
+        "ko": "이메일로 받은 영수증 바로 여기 있어요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-r-8",
+      "en": "It was a gift without a receipt - can I do store credit?",
+      "spokenText": "It was a gift without a receipt, can I do store credit?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you have the receipt or the card you paid with?\" (Showing receipts, store credit & checking card refund timing)",
+        "ja": "「Do you have the receipt or the card you paid with?」と言われたときの返事（レシート提示・ギフト返品のストアクレジット・返金先を確認する）",
+        "ne": "\"Do you have the receipt or the card you paid with?\" भन्दा फर्काउने जवाफ (रसिद देखाउने, स्टोर क्रेडिट लिने वा कार्डमा पैसा फिर्ता पक्का गर्ने)",
+        "zh": "当对方说“Do you have the receipt or the card you paid with?”时的回应（出示电子小票、退成店内抵用金及确认原卡退款）",
+        "ko": "\"Do you have the receipt or the card you paid with?\"라고 말을 걸어왔을 때의 대답 (영수증 제시, 스토어 크레딧 요청 & 카드 환불 확인)"
+      },
+      "meaning": {
+        "en": "Showing receipts, store credit & checking card refund timing",
+        "ja": "レシートなしのプレゼントだったんですが、ストアクレジットにできますか？",
+        "ne": "यो बिल नभएको उपहार थियो - के म स्टोर क्रेडिट लिन सक्छु?",
+        "zh": "这是别人送的礼物，没有小票，可以退成店内抵用金吗？",
+        "ko": "영수증 없는 선물인데 스토어 크레딧으로 받을 수 있을까요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-r-9",
+      "en": "Does that go right back on the original card? Sounds good, thank you!",
+      "spokenText": "Does that go right back on the original card? Sounds good, thank you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Returns & Exchanges",
+        "ja": "店頭での返品・交換",
+        "ne": "सामान फिर्ता र साटफेर",
+        "zh": "门店退货与平换",
+        "ko": "매장 반품·맞교환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you have the receipt or the card you paid with?\" (Showing receipts, store credit & checking card refund timing)",
+        "ja": "「Do you have the receipt or the card you paid with?」と言われたときの返事（レシート提示・ギフト返品のストアクレジット・返金先を確認する）",
+        "ne": "\"Do you have the receipt or the card you paid with?\" भन्दा फर्काउने जवाफ (रसिद देखाउने, स्टोर क्रेडिट लिने वा कार्डमा पैसा फिर्ता पक्का गर्ने)",
+        "zh": "当对方说“Do you have the receipt or the card you paid with?”时的回应（出示电子小票、退成店内抵用金及确认原卡退款）",
+        "ko": "\"Do you have the receipt or the card you paid with?\"라고 말을 걸어왔을 때의 대답 (영수증 제시, 스토어 크레딧 요청 & 카드 환불 확인)"
+      },
+      "meaning": {
+        "en": "Showing receipts, store credit & checking card refund timing",
+        "ja": "返金は元のカードにそのまま戻りますか？わかりました、ありがとうございます！",
+        "ne": "पैसा पुरानै कार्डमा फिर्ता जान्छ नि? हुन्छ, धेरै धन्यवाद!",
+        "zh": "退款直接原路退回我原来的卡上对吗？好的谢谢您！",
+        "ko": "원래 카드로 바로 환불되는 거죠? 네 알겠습니다, 감사합니다!"
+      },
+      "scene": "bank-post-desk",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-p-5",
+      "en": "Do you have a QR code, or is it already labeled?",
+      "spokenText": "Do you have a QR code, or is it already labeled?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Hey! Just dropping off an Amazon return - here's my QR code.",
+        "spokenText": "Hey! Just dropping off an Amazon return, here's my Q R code."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "QR Package Drop-Offs",
+        "ja": "QR返品＆受領レシート",
+        "ne": "QR पार्सल फिर्ता र रसिद",
+        "zh": "扫码寄退货与回执",
+        "ko": "QR 반품·접수 영수증"
+      },
+      "contextCue": {
+        "en": "Dropping off a QR code or pre-labeled return - Always ask for a printed drop-off receipt so your refund is protected if a parcel gets delayed.",
+        "ja": "QRコード返品・ラベル貼付済み荷物を預けて受領レシートをもらう（配送トラブルに備えて、紙の drop-off receipt（受領レシート）を必ず受け取ってから帰るのが安心です。）",
+        "ne": "QR कोड वा लेबल लगाएको फिर्ता बुझाई रसिद माग्दा (पार्सल हराए वा ढिला भए पनि रिफन्ड सुरक्षित राख्न सधैं छापिएको drop-off receipt लिनुहोस्।)",
+        "zh": "办理扫码退货或递交贴好面单的包裹并索取回执（一定要拿好打印出来的投递回执（drop-off receipt），包裹哪怕丢件也能保障退款。）",
+        "ko": "QR 코드·송장 부착 반품 접수하고 접수 영수증 받기 (배송 지연이나 분실에 대비해 인쇄된 접수 영수증(drop-off receipt)을 꼭 받아 두세요.)"
+      },
+      "meaning": {
+        "en": "Dropping off a QR code or pre-labeled return",
+        "ja": "QRコードをお持ちですか？それともすでにラベルは貼ってありますか？",
+        "ne": "तपाईंसँग QR कोड छ कि पहिले नै लेबल टाँसिएको छ?",
+        "zh": "您有二维码，还是已经贴好快递面单了？",
+        "ko": "QR 코드 있으신가요, 아니면 송장 라벨이 이미 붙어 있나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 74,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l51-r-10",
+      "en": "Hey! Just dropping off an Amazon return - here's my QR code.",
+      "spokenText": "Hey! Just dropping off an Amazon return, here's my Q R code.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "QR Package Drop-Offs",
+        "ja": "QR返品＆受領レシート",
+        "ne": "QR पार्सल फिर्ता र रसिद",
+        "zh": "扫码寄退货与回执",
+        "ko": "QR 반품·접수 영수증"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you have a QR code, or is it already labeled?\" (Always ask for a printed drop-off receipt so your refund is protected if a parcel gets delayed.)",
+        "ja": "「Do you have a QR code, or is it already labeled?」と言われたときの返事（配送トラブルに備えて、紙の drop-off receipt（受領レシート）を必ず受け取ってから帰るのが安心です。）",
+        "ne": "\"Do you have a QR code, or is it already labeled?\" भन्दा फर्काउने जवाफ (पार्सल हराए वा ढिला भए पनि रिफन्ड सुरक्षित राख्न सधैं छापिएको drop-off receipt लिनुहोस्।)",
+        "zh": "当对方说“Do you have a QR code, or is it already labeled?”时的回应（一定要拿好打印出来的投递回执（drop-off receipt），包裹哪怕丢件也能保障退款。）",
+        "ko": "\"Do you have a QR code, or is it already labeled?\"라고 말을 걸어왔을 때의 대답 (배송 지연이나 분실에 대비해 인쇄된 접수 영수증(drop-off receipt)을 꼭 받아 두세요.)"
+      },
+      "meaning": {
+        "en": "Dropping off a QR code or pre-labeled return",
+        "ja": "こんにちは！Amazonの返品を預けに来ました。これがQRコードです。",
+        "ne": "नमस्ते! Amazon को सामान फिर्ता बुझाउन आएको - मेरो QR कोड यहाँ छ।",
+        "zh": "你好！我来寄亚马逊退货，这是我的二维码。",
+        "ko": "안녕하세요! 아마존 반품 맡기러 왔어요. 여기 QR 코드요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 75,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l51-r-11",
+      "en": "I've got the QR code - no box or original packaging needed, right?",
+      "spokenText": "I've got the Q R code, no box or original packaging needed, right?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "QR Package Drop-Offs",
+        "ja": "QR返品＆受領レシート",
+        "ne": "QR पार्सल फिर्ता र रसिद",
+        "zh": "扫码寄退货与回执",
+        "ko": "QR 반품·접수 영수증"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you have a QR code, or is it already labeled?\" (Always ask for a printed drop-off receipt so your refund is protected if a parcel gets delayed.)",
+        "ja": "「Do you have a QR code, or is it already labeled?」と言われたときの返事（配送トラブルに備えて、紙の drop-off receipt（受領レシート）を必ず受け取ってから帰るのが安心です。）",
+        "ne": "\"Do you have a QR code, or is it already labeled?\" भन्दा फर्काउने जवाफ (पार्सल हराए वा ढिला भए पनि रिफन्ड सुरक्षित राख्न सधैं छापिएको drop-off receipt लिनुहोस्।)",
+        "zh": "当对方说“Do you have a QR code, or is it already labeled?”时的回应（一定要拿好打印出来的投递回执（drop-off receipt），包裹哪怕丢件也能保障退款。）",
+        "ko": "\"Do you have a QR code, or is it already labeled?\"라고 말을 걸어왔을 때의 대답 (배송 지연이나 분실에 대비해 인쇄된 접수 영수증(drop-off receipt)을 꼭 받아 두세요.)"
+      },
+      "meaning": {
+        "en": "Dropping off a QR code or pre-labeled return",
+        "ja": "QRコードがあるんですが、箱や元のパッケージは不要ですよね？",
+        "ne": "मसँग QR कोड छ - बाकस वा मूल प्याकेजिङ त चाहिँदैन नि, होइन?",
+        "zh": "我有二维码，不需要纸箱或原包装对吧？",
+        "ko": "QR 코드가 있는데, 박스나 원래 포장은 따로 필요 없죠?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 76,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l51-r-12",
+      "en": "This one's already taped and labeled, could I grab a drop-off receipt?",
+      "spokenText": "This one's already taped and labeled, could I grab a drop off receipt?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "QR Package Drop-Offs",
+        "ja": "QR返品＆受領レシート",
+        "ne": "QR पार्सल फिर्ता र रसिद",
+        "zh": "扫码寄退货与回执",
+        "ko": "QR 반품·접수 영수증"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you have a QR code, or is it already labeled?\" (Always ask for a printed drop-off receipt so your refund is protected if a parcel gets delayed.)",
+        "ja": "「Do you have a QR code, or is it already labeled?」と言われたときの返事（配送トラブルに備えて、紙の drop-off receipt（受領レシート）を必ず受け取ってから帰るのが安心です。）",
+        "ne": "\"Do you have a QR code, or is it already labeled?\" भन्दा फर्काउने जवाफ (पार्सल हराए वा ढिला भए पनि रिफन्ड सुरक्षित राख्न सधैं छापिएको drop-off receipt लिनुहोस्।)",
+        "zh": "当对方说“Do you have a QR code, or is it already labeled?”时的回应（一定要拿好打印出来的投递回执（drop-off receipt），包裹哪怕丢件也能保障退款。）",
+        "ko": "\"Do you have a QR code, or is it already labeled?\"라고 말을 걸어왔을 때의 대답 (배송 지연이나 분실에 대비해 인쇄된 접수 영수증(drop-off receipt)을 꼭 받아 두세요.)"
+      },
+      "meaning": {
+        "en": "Dropping off a QR code or pre-labeled return",
+        "ja": "こちらはもうテープ止めしてラベルも貼ってあります。受領レシートをもらえますか？",
+        "ne": "यसमा टेप र लेबल लगाइसकेको छु, बुझाएको रसिद पाउन सक्छु?",
+        "zh": "这件已经封好箱贴好面单了，能给我一张投递回执吗？",
+        "ko": "이건 테이프랑 송장 다 붙여 왔는데, 접수 영수증 한 장 주실 수 있나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 77,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l51-p-6",
+      "en": "I have two separate QR codes - this item goes with this first code.",
+      "spokenText": "I have two separate Q R codes, this item goes with this first code.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it - send the label to our counter email and I'll print it right out!",
+        "spokenText": "Got it, send the label to our counter email and I'll print it right out!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "QR Package Drop-Offs",
+        "ja": "QR返品＆受領レシート",
+        "ne": "QR पार्सल फिर्ता र रसिद",
+        "zh": "扫码寄退货与回执",
+        "ko": "QR 반품·접수 영수증"
+      },
+      "contextCue": {
+        "en": "Pairing multiple QR codes, taping boxes & printing labels - If you don't own a printer, shipping counters can print emailed PDF labels for a small fee.",
+        "ja": "2つ以上の返品を分ける / テープ止めやラベル印刷をお願いする（自宅にプリンターがなくても、配送カウンターにPDFラベルをメール送信すればその場で印刷してもらえます。）",
+        "ne": "दुइटा QR कोड छुट्याउँदा, टेप माग्दा वा लेबल प्रिन्ट गर्दा (घरमा प्रिन्टर नहुँदा सिपिङ काउन्टरमा PDF लेबल इमेल गरेर थोरै शुल्कमा प्रिन्ट गर्न मिल्छ।)",
+        "zh": "区分多个退货二维码、请店员封箱或现场打印快递面单（家里没有打印机时，可以把电子面单邮件发到快递门店现场打印。）",
+        "ko": "여러 QR 코드 구분, 테이핑 및 배송 라벨 출력 요청하기 (집에 프린터가 없을 때 택배 접수처 이메일로 PDF 송장을 보내면 현장에서 출력할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Pairing multiple QR codes, taping boxes & printing labels",
+        "ja": "QRコードが2つ別々にあって、こちらの商品が1つ目のコードです。",
+        "ne": "मसँग दुइटा छुट्टाछुट्टै QR कोड छन् - यो सामान पहिलो कोडको हो।",
+        "zh": "我有两个独立的退货码，这件商品对应现在这个码。",
+        "ko": "QR 코드가 따로 두 개인데요, 이 상품이 첫 번째 코드예요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-p-7-chunk1",
+      "en": "Do you mind taping this box shut?",
+      "spokenText": "Do you mind taping this box shut?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it - send the label to our counter email and I'll print it right out!",
+        "spokenText": "Got it, send the label to our counter email and I'll print it right out!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "QR Package Drop-Offs",
+        "ja": "QR返品＆受領レシート",
+        "ne": "QR पार्सल फिर्ता र रसिद",
+        "zh": "扫码寄退货与回执",
+        "ko": "QR 반품·접수 영수증"
+      },
+      "contextCue": {
+        "en": "Pairing multiple QR codes, taping boxes & printing labels - If you don't own a printer, shipping counters can print emailed PDF labels for a small fee.",
+        "ja": "2つ以上の返品を分ける / テープ止めやラベル印刷をお願いする（自宅にプリンターがなくても、配送カウンターにPDFラベルをメール送信すればその場で印刷してもらえます。）",
+        "ne": "दुइटा QR कोड छुट्याउँदा, टेप माग्दा वा लेबल प्रिन्ट गर्दा (घरमा प्रिन्टर नहुँदा सिपिङ काउन्टरमा PDF लेबल इमेल गरेर थोरै शुल्कमा प्रिन्ट गर्न मिल्छ।)",
+        "zh": "区分多个退货二维码、请店员封箱或现场打印快递面单（家里没有打印机时，可以把电子面单邮件发到快递门店现场打印。）",
+        "ko": "여러 QR 코드 구분, 테이핑 및 배송 라벨 출력 요청하기 (집에 프린터가 없을 때 택배 접수처 이메일로 PDF 송장을 보내면 현장에서 출력할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Pairing multiple QR codes, taping boxes & printing labels",
+        "ja": "この箱をテープで閉じてもらえますか？あと返品用ラベルをメールで送ってこちらで印刷できますか？",
+        "ne": "यो बाकसमा टेप लगाएर बन्द गरिदिन मिल्छ? अनि सिपिङ लेबल इमेल गरेर यहीँ प्रिन्ट गर्न सकिन्छ?",
+        "zh": "能帮我用胶带封一下这个纸箱吗？另外我能把快递面单发邮件给你们在这儿打印吗？",
+        "ko": "이 상자 테이프로 좀 밀봉해 주실 수 있나요? 그리고 배송 라벨을 이메일로 보내 여기서 출력할 수 있을까요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-p-7-chunk2",
+      "en": "Also, can I email you the shipping label to print here?",
+      "spokenText": "Also, can I email you the shipping label to print here?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "QR Package Drop-Offs",
+        "ja": "QR返品＆受領レシート",
+        "ne": "QR पार्सल फिर्ता र रसिद",
+        "zh": "扫码寄退货与回执",
+        "ko": "QR 반품·접수 영수증"
+      },
+      "contextCue": {
+        "en": "Pairing multiple QR codes, taping boxes & printing labels - If you don't own a printer, shipping counters can print emailed PDF labels for a small fee.",
+        "ja": "2つ以上の返品を分ける / テープ止めやラベル印刷をお願いする（自宅にプリンターがなくても、配送カウンターにPDFラベルをメール送信すればその場で印刷してもらえます。）",
+        "ne": "दुइटा QR कोड छुट्याउँदा, टेप माग्दा वा लेबल प्रिन्ट गर्दा (घरमा प्रिन्टर नहुँदा सिपिङ काउन्टरमा PDF लेबल इमेल गरेर थोरै शुल्कमा प्रिन्ट गर्न मिल्छ।)",
+        "zh": "区分多个退货二维码、请店员封箱或现场打印快递面单（家里没有打印机时，可以把电子面单邮件发到快递门店现场打印。）",
+        "ko": "여러 QR 코드 구분, 테이핑 및 배송 라벨 출력 요청하기 (집에 프린터가 없을 때 택배 접수처 이메일로 PDF 송장을 보내면 현장에서 출력할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Pairing multiple QR codes, taping boxes & printing labels",
+        "ja": "この箱をテープで閉じてもらえますか？あと返品用ラベルをメールで送ってこちらで印刷できますか？",
+        "ne": "यो बाकसमा टेप लगाएर बन्द गरिदिन मिल्छ? अनि सिपिङ लेबल इमेल गरेर यहीँ प्रिन्ट गर्न सकिन्छ?",
+        "zh": "能帮我用胶带封一下这个纸箱吗？另外我能把快递面单发邮件给你们在这儿打印吗？",
+        "ko": "이 상자 테이프로 좀 밀봉해 주실 수 있나요? 그리고 배송 라벨을 이메일로 보내 여기서 출력할 수 있을까요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-r-13",
+      "en": "Got it - send the label to our counter email and I'll print it right out!",
+      "spokenText": "Got it, send the label to our counter email and I'll print it right out!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "QR Package Drop-Offs",
+        "ja": "QR返品＆受領レシート",
+        "ne": "QR पार्सल फिर्ता र रसिद",
+        "zh": "扫码寄退货与回执",
+        "ko": "QR 반품·접수 영수증"
+      },
+      "contextCue": {
+        "en": "When someone says \"I have two separate QR codes - this item goes with this first code.\" (If you don't own a printer, shipping counters can print emailed PDF labels for a small fee.)",
+        "ja": "「I have two separate QR codes - this item goes with this first code.」と言われたときの返事（自宅にプリンターがなくても、配送カウンターにPDFラベルをメール送信すればその場で印刷してもらえます。）",
+        "ne": "\"I have two separate QR codes - this item goes with this first code.\" भन्दा फर्काउने जवाफ (घरमा प्रिन्टर नहुँदा सिपिङ काउन्टरमा PDF लेबल इमेल गरेर थोरै शुल्कमा प्रिन्ट गर्न मिल्छ।)",
+        "zh": "当对方说“I have two separate QR codes - this item goes with this first code.”时的回应（家里没有打印机时，可以把电子面单邮件发到快递门店现场打印。）",
+        "ko": "\"I have two separate QR codes - this item goes with this first code.\"라고 말을 걸어왔을 때의 대답 (집에 프린터가 없을 때 택배 접수처 이메일로 PDF 송장을 보내면 현장에서 출력할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Pairing multiple QR codes, taping boxes & printing labels",
+        "ja": "かしこまりました！カウンター宛てのメールにラベルを送っていただければすぐ印刷しますね。",
+        "ne": "हुन्छ - काउन्टरको इमेलमा लेबल पठाउनुस्, म अहिल्यै प्रिन्ट गरिदिन्छु!",
+        "zh": "没问题，把面单发到我们柜台邮箱，我马上帮您打印！",
+        "ko": "네, 매장 카운터 이메일로 라벨 보내 주시면 바로 출력해 드릴게요!"
+      },
+      "scene": "bank-post-desk",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l51-r-14",
+      "en": "Scanned both! Here's your drop-off receipt - your refund should post soon.",
+      "spokenText": "Scanned both! Here's your drop off receipt, your refund should post soon.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "QR Package Drop-Offs",
+        "ja": "QR返品＆受領レシート",
+        "ne": "QR पार्सल फिर्ता र रसिद",
+        "zh": "扫码寄退货与回执",
+        "ko": "QR 반품·접수 영수증"
+      },
+      "contextCue": {
+        "en": "When someone says \"I have two separate QR codes - this item goes with this first code.\" (If you don't own a printer, shipping counters can print emailed PDF labels for a small fee.)",
+        "ja": "「I have two separate QR codes - this item goes with this first code.」と言われたときの返事（自宅にプリンターがなくても、配送カウンターにPDFラベルをメール送信すればその場で印刷してもらえます。）",
+        "ne": "\"I have two separate QR codes - this item goes with this first code.\" भन्दा फर्काउने जवाफ (घरमा प्रिन्टर नहुँदा सिपिङ काउन्टरमा PDF लेबल इमेल गरेर थोरै शुल्कमा प्रिन्ट गर्न मिल्छ।)",
+        "zh": "当对方说“I have two separate QR codes - this item goes with this first code.”时的回应（家里没有打印机时，可以把电子面单邮件发到快递门店现场打印。）",
+        "ko": "\"I have two separate QR codes - this item goes with this first code.\"라고 말을 걸어왔을 때의 대답 (집에 프린터가 없을 때 택배 접수처 이메일로 PDF 송장을 보내면 현장에서 출력할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Pairing multiple QR codes, taping boxes & printing labels",
+        "ja": "両方スキャンしました！こちらが受領レシートです。まもなく返金されますよ。",
+        "ne": "दुवै स्क्यान भयो! लिनुस् तपाईंको रसिद - रिफन्ड छिट्टै आउनेछ।",
+        "zh": "两件都扫好了！给您投递回执，退款很快就会到账。",
+        "ko": "두 개 다 스캔됐습니다! 여기 접수 영수증이요, 환불도 곧 처리될 거예요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 82,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l51-q1",
+      "prompt": {
+        "en": "You bring an unworn sweater up to the register for a refund. The cashier smiles and asks, \"Hi! Returning or exchanging today?\" What do you say?",
+        "ja": "未使用のセーターを返金してもらいにレジへ行きました。店員が「Hi! Returning or exchanging today?」と聞いてきたら、どう答えますか？",
+        "ne": "तपाईं नलगाएको स्वेटरको पैसा फिर्ता लिन काउन्टरमा जानुभयो। क्यासियरले \"Hi! Returning or exchanging today?\" भनेर सोध्दा के भन्नुहुन्छ?",
+        "zh": "你拿着没穿过的毛衣去收银台办退款，店员笑着问：“Hi! Returning or exchanging today?” 你怎么回答？",
+        "ko": "안 입은 스웨터를 환불받으러 계산대에 갔더니 직원이 \"Hi! Returning or exchanging today?\"라고 물어요. 어떻게 답할까요?"
+      },
+      "options": [
+        "Give me back my card money now.",
+        "I am executing a refund transaction.",
+        "Just doing a return today, thanks.",
+        "Nothing wrong with it, no box needed."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Just doing a return today, thanks\" is the calm, everyday way to ask for a refund rather than a swap.",
+        "ja": "交換ではなく返金を希望するときは、「Just doing a return today, thanks.」と軽く伝えるのが一番自然です。",
+        "ne": "साटफेर नगरी पैसा फिर्ता मात्र लिन खोज्दा \"Just doing a return today, thanks.\" भन्नु एकदमै सहज र शिष्ट सुनिन्छ।",
+        "zh": "只想退款不换货时，用“Just doing a return today, thanks.”最自然得体。",
+        "ko": "교환이 아니라 환불만 원할 때는 \"Just doing a return today, thanks.\"라고 가볍게 답하는 게 가장 자연스러워요."
+      }
+    },
+    {
+      "id": "l51-q2",
+      "prompt": {
+        "en": "You are returning a jacket only because the shoulders felt tight. When the clerk asks, \"Was anything wrong with it, or just didn't work out?\", how do you reply?",
+        "ja": "肩まわりがきつかっただけのジャケットを返品しています。店員に「Was anything wrong with it, or just didn't work out?」と聞かれたらどう返しますか？",
+        "ne": "कुममा अलि कस्सिएको कारण मात्र तपाईं ज्याकेट फिर्ता गर्दै हुनुहुन्छ। कर्मचारीले \"Was anything wrong with it, or just didn't work out?\" सोध्दा के भन्नुहुन्छ?",
+        "zh": "你退一件外套只是因为肩膀有点紧。店员问：“Was anything wrong with it, or just didn't work out?” 你该怎么回答？",
+        "ko": "어깨가 좀 끼어서 재킷을 반품하려고 해요. 직원이 \"Was anything wrong with it, or just didn't work out?\"라고 물으면 어떻게 답할까요?"
+      },
+      "options": [
+        "Nothing wrong with it, it just didn't fit right.",
+        "Sorry, please don't blame me for returning it!",
+        "Yes, mark it defective because my shoulders are wide.",
+        "Am I still within the return window?"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Staff only ask this to see whether the item is defective or ready to go back on the rack. Letting them know it wasn't damaged helps them restock it.",
+        "ja": "この質問は棚に戻せるか不良品かを確認しているだけです。傷や破損がないことを伝えればスムーズに処理してもらえます。",
+        "ne": "यो प्रश्न सामान बिग्रेको छ कि फेरि बेच्न मिल्छ भनेर छुट्याउन मात्र सोधिएको हो। सामानमा खराबी छैन भनिदिँदा उनीहरूलाई सजिलो हुन्छ।",
+        "zh": "店员只是想确认商品有没有坏、能不能重新上架，直接说明没质量问题、只是不合身即可。",
+        "ko": "직원은 불량품인지 다시 진열해도 되는지 확인하려는 것뿐이에요. 하자 없이 사이즈만 안 맞았다고 편하게 알려 주면 돼요."
+      }
+    },
+    {
+      "id": "l51-q3",
+      "prompt": {
+        "en": "You bought a shirt in size large, and you brought the exact same shirt in medium up to the register to swap directly. What do you ask?",
+        "ja": "Lサイズで買ったシャツとまったく同じ商品のMサイズをレジに持っていき、そのまま交換してもらいたいとき何と言いますか？",
+        "ne": "तपाईंले लार्ज साइजमा किनेको सर्टको सट्टा उही सर्टको मिडियम साइज काउन्टरमा लगेर सीधै साट्न खोज्दा के सोध्नुहुन्छ?",
+        "zh": "你买了大号衬衫，现在拿了同款中号到收银台想直接换码，怎么说最地道？",
+        "ko": "라지 사이즈로 산 셔츠를 똑같은 제품의 미디엄 사이즈로 계산대에서 바로 맞교환하고 싶을 때 뭐라고 말할까요?"
+      },
+      "options": [
+        "Can I grab a drop-off receipt for this shirt?",
+        "Put this on store credit for three business days.",
+        "Please swap size without banking delay.",
+        "Can I do an even exchange for a medium?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Asking for an \"even exchange\" tells the cashier you're swapping the exact same item for another size at the same price.",
+        "ja": "「even exchange」を使うと、同じ商品のサイズ違いに同額でそのまま交換したいことが一言で伝わります。",
+        "ne": "\"even exchange\" भन्नाले थपघट पैसा नपर्ने गरी उही सामानको अर्को साइजसँग सीधै साट्न खोजेको कुरा स्पष्ट हुन्छ।",
+        "zh": "“even exchange”表示同款同价直接换尺码，收银员一听就懂。",
+        "ko": "\"even exchange\"라고 하면 같은 가격의 동일 상품을 사이즈만 맞교환하고 싶다는 뜻이 정확히 전달돼요."
+      }
+    },
+    {
+      "id": "l51-q4",
+      "prompt": {
+        "en": "You walk up to the UPS counter with an unpacked online return and your phone screen ready. The clerk asks, \"Do you have a QR code, or is it already labeled?\" What do you say?",
+        "ja": "梱包していないネット通販の返品商品とスマホを持ってUPSのカウンターに行き、「Do you have a QR code, or is it already labeled?」と聞かれました。どう答えますか？",
+        "ne": "नप्याक गरेको अनलाइन फिर्ता सामान र फोन लिएर तपाईं UPS काउन्टरमा पुग्दा स्टाफले \"Do you have a QR code, or is it already labeled?\" भनी सोधे। के भन्नुहुन्छ?",
+        "zh": "你拿着没装箱的网购退货和手机走到UPS柜台，店员问：“Do you have a QR code, or is it already labeled?” 你怎么回答？",
+        "ko": "포장하지 않은 반품 상품과 휴대폰을 들고 UPS 카운터에 갔더니 직원이 \"Do you have a QR code, or is it already labeled?\"라고 물어요. 어떻게 답할까요?"
+      },
+      "options": [
+        "The zipper came broken out of the bag.",
+        "I've got the QR code on my phone - no box needed, right?",
+        "That'll go right back on my original card.",
+        "It was a gift without a receipt."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Showing your QR code and double-checking \"no box needed, right?\" is the standard script for box-free QR returns.",
+        "ja": "スマホのQRコードを見せつつ「no box needed, right?（箱はいらないですよね？）」と確認するのが定番のやり取りです。",
+        "ne": "फोनको QR कोड देखाउँदै \"no box needed, right?\" भनेर सोध्नु बिनाबाकस सामान बुझाउने सबैभन्दा सहज तरिका हो।",
+        "zh": "出示手机二维码并顺口确认一句“no box needed, right?”，是免装箱扫码退货最自然的说法。",
+        "ko": "휴대폰의 QR 코드를 보여 주면서 \"no box needed, right?\"라고 가볍게 확인하는 게 무포장 반품의 정석 표현이에요."
+      }
+    },
+    {
+      "id": "l51-q5",
+      "prompt": {
+        "en": "You hand a pre-taped, labeled return package to the shipping clerk. What should you ask before leaving so you have proof you dropped it off?",
+        "ja": "すでにテープ止めしてラベルも貼った返品の箱を発送カウンターで渡しました。預けた証拠を残すために、立ち去る前に何と言いますか？",
+        "ne": "तपाईंले टेप र लेबल लगाइसकेको फिर्ता पार्सल काउन्टरमा दिनुभयो। सामान बुझाएको प्रमाण राख्न हिँड्नुअघि के माग्नुहुन्छ?",
+        "zh": "你把封好箱、贴好面单的退货包裹交给快递点店员。为了留存寄出凭证，离开前应该怎么说？",
+        "ko": "테이프와 송장을 다 붙인 반품 상자를 접수처 직원에게 건넸어요. 발송 증빙을 남기려면 자리를 뜨기 전에 뭐라고 말해야 할까요?"
+      },
+      "options": [
+        "Am I still within the return window?",
+        "Can I do store credit for this box?",
+        "This one's already taped and labeled, could I grab a drop-off receipt?",
+        "Give me paper proof of box scanning."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Asking \"could I grab a drop-off receipt?\" gives you a printed tracking slip in case the package gets delayed or lost in transit.",
+        "ja": "「could I grab a drop-off receipt?」と伝えて受領レシートをもらっておけば、配送トラブルがあっても返金を守れます。",
+        "ne": "\"could I grab a drop-off receipt?\" भनेर रसिद लिइराख्दा बाटोमा पार्सल हराए वा ढिला भए पनि तपाईंको रिफन्ड सुरक्षित हुन्छ।",
+        "zh": "礼貌要一张“drop-off receipt”（投递回执），就算包裹在路上延误或丢失也有据可查。",
+        "ko": "\"could I grab a drop-off receipt?\"라고 해서 접수 영수증을 챙겨 두면 배송 중 분실되더라도 안전하게 환불받을 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 50,
+    "title": "Clothes, Shoes & Fitting Rooms",
+    "localizedTitle": {
+      "en": "Clothes, Shoes & Fitting Rooms",
+      "ja": "洋服・靴・試着室でのやり取り",
+      "ne": "लुगा, जुत्ता र ट्रायल रुमका कुराकानी",
+      "zh": "买衣服、试鞋与试衣间交流",
+      "ko": "옷, 신발 쇼핑 & 피팅룸 표현"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 52,
+    "title": "Haircuts & Salon Appointments",
+    "localizedTitle": {
+      "en": "Haircuts & Salon Appointments",
+      "ja": "美容院・バーバーでの予約とオーダー",
+      "ne": "कपाल काट्ने र सैलुनको अपोइन्टमेन्ट",
+      "zh": "理发与美发沙龙预约",
+      "ko": "미용실·바버샵 예약과 스타일 주문"
+    }
+  }
+}

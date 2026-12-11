@@ -1,0 +1,2781 @@
+{
+  "lessonNumber": 56,
+  "slug": "touring-apartments-and-checking-lease-terms",
+  "title": "Touring Apartments & Checking Lease Terms",
+  "localizedTitle": {
+    "en": "Touring Apartments & Checking Lease Terms",
+    "ja": "アパートの内見と賃貸契約条件の確認",
+    "ne": "अपार्टमेन्ट हेर्ने र भाडा सम्झौताका सर्त बुझ्ने तरिका",
+    "zh": "看房与核对租房合同条款",
+    "ko": "아파트 투어와 임대차 계약 조건 확인하기"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "D",
+  "subunitTitle": "Apartment Hunting, Leases & Home Repairs",
+  "localizedSubunitTitle": {
+    "en": "Apartment Hunting, Leases & Home Repairs",
+    "ja": "部屋探し・契約・入居チェック・修理依頼",
+    "ne": "कोठा खोज्ने, सम्झौता र मर्मतसम्भार",
+    "zh": "看房签约、搬家开通网络与维修报急",
+    "ko": "집 구하기 · 임대 계약 · 입주 점검 · 수리 요청"
+  },
+  "goal": {
+    "en": "Tour apartments confidently, ask about included utilities, laundry, and upfront deposits, and apply smoothly even when new to local credit.",
+    "ja": "自信を持ってアパートを内見し、家賃に含まれる光熱費・洗濯設備・初期費用を確認し、現地のクレジット履歴が浅くてもスムーズに申し込めるようになる。",
+    "ne": "ढुक्क भएर अपार्टमेन्ट हेर्न, भाडामा पर्ने सुविधा, लुगा धुने मेसिन र धरौटीबारे सोध्न तथा नयाँ क्रेडिट हुँदा पनि सहजै आवेदन दिन सिक्नुहोस्।",
+    "zh": "自信看房、问清房租包含的水电网与洗衣停车条件、核对押金，并在刚来尚无本地信用记录时顺利提交租房申请。",
+    "ko": "자신 있게 집을 둘러보며 관리비·세탁기·보증금 조건을 꼼꼼히 묻고, 현지 신용 기록이 없어도 원활하게 입주 신청을 할 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Apartment tours last only ten or fifteen minutes, and advertised rent rarely tells the whole monthly cost story. Asking the right questions about utilities, laundry, deposits, and application rules on the spot prevents expensive surprises after you sign.",
+        "ja": "アパートの内見はわずか10〜15分ほどで終わり、募集広告の家賃だけでは毎月の本当の支払額はわかりません。光熱費や洗濯機、敷金、そして審査書類についてその場で的確に質問できれば、契約後の思わぬ出費を防げます。",
+        "ne": "अपार्टमेन्ट हेर्ने समय १०-१५ मिनेट मात्र हुन्छ र विज्ञापनमा लेखिएको भाडाले मात्र महिनाभरिको वास्तविक खर्च देखाउँदैन। बिजुली-पानी, लुगा धुने ठाउँ, धरौटी र चाहिने कागजातबारे त्यहीँ स्पष्ट सोध्दा पछि महँगो झन्झटमा परिँदैन।",
+        "zh": "看房往往只有十到十五分钟，而广告上的标价很少能反映每月的真实总开销。当场问清水电网、洗衣机、押金和申请材料要求，才能避免签完合同后出现昂贵的意外支出。",
+        "ko": "집을 둘러보는 시간은 보통 10~15분 남짓이고, 광고에 적힌 월세만으로는 매달 나가는 실제 생활비를 다 알기 어려워요. 공과금과 세탁 시설, 보증금, 심사 서류를 현장에서 바로 확인하면 계약 후 예상치 못한 지출을 막을 수 있어요."
+      }
+    ],
+    "scene": "home-living",
+    "sceneFraming": "spot",
+    "seed": 56
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Apartment Features & Lease Words",
+        "ja": "お部屋の設備・契約ワード",
+        "ne": "अपार्टमेन्ट सुविधा र लिज शब्दहरू",
+        "zh": "房屋配置与租约词汇",
+        "ko": "집 시설 · 임대 계약 단어"
+      },
+      "shortTitle": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "lead": {
+        "en": "Scan in-unit features, parking, included utilities, and upfront lease costs before touring a place or applying.",
+        "ja": "内見や申し込みの前に、室内設備や駐車場、込みの光熱費、敷金・保証人などの契約ワードを整理しましょう。",
+        "ne": "कोठा हेर्न वा आवेदन दिनुअघि भित्री सुविधा, पार्किङ, युटिलिटी र लिज खर्चका शब्दहरू चिनौँ।",
+        "zh": "看房或申请前，先过一遍室内设施、停车、包水电情况及签约押金等常见租房词汇。",
+        "ko": "집을 둘러보거나 신청하기 전에 내부 시설, 주차, 포함 공과금, 계약 비용 용어를 먼저 익혀 보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "home-living",
+      "phraseSceneCaption": {
+        "en": "Key apartment amenities and lease terms you hear on every walkthrough and application.",
+        "ja": "アパートの内見や入居申し込みの場で必ず登場する設備・光熱費・契約ワードです。",
+        "ne": "अपार्टमेन्ट हेर्दा र लिज आवेदन दिँदा सधैं सुनिने सुविधा र सम्झौताका मुख्य शब्दहरू।",
+        "zh": "看房和提交租房申请时一定会听到的房屋配置与合同费用词汇。",
+        "ko": "아파트 투어와 임대 계약 과정에서 늘 듣게 되는 시설 · 계약 필수 단어예요."
+      },
+      "phraseSeed": 561,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l56-vocab-prep",
+          "title": {
+            "en": "Apartment Features & Lease Words",
+            "ja": "お部屋の設備・契約ワード",
+            "ne": "अपार्टमेन्ट सुविधा र लिज शब्दहरू",
+            "zh": "房屋配置与租约词汇",
+            "ko": "집 시설 · 임대 계약 단어"
+          },
+          "topicSlug": "money-leases",
+          "groups": [
+            {
+              "id": "l56-vp-g1",
+              "title": {
+                "en": "Apartment Features",
+                "ja": "お部屋の設備と環境",
+                "ne": "अपार्टमेन्टका सुविधाहरू",
+                "zh": "房屋配置与设施",
+                "ko": "집 내부 시설 · 환경"
+              },
+              "items": [
+                {
+                  "id": "l56-vc-3",
+                  "en": "in-unit laundry",
+                  "spokenText": "in unit laundry",
+                  "shortGloss": {
+                    "ja": "室内洗濯機",
+                    "ne": "भित्रै लन्ड्री",
+                    "zh": "室内独立洗烘",
+                    "ko": "세대 내 세탁기"
+                  },
+                  "meaning": {
+                    "en": "a private washer and dryer inside your own apartment rather than shared in the building",
+                    "ja": "建物共用ではなく、自分の部屋の中に備え付けられた専用洗濯機・乾燥機",
+                    "ne": "बिल्डिङमा साझा होइन, आफ्नै फ्ल्याटभित्र जडान गरिएको निजी लुगा धुने र सुकाउने मेसिन",
+                    "zh": "配在自己套内、无需和整栋楼共用的独立洗衣机与烘干机",
+                    "ko": "건물 공용이 아니라 집 안에 설치되어 단독으로 쓰는 세탁기·건조기"
+                  },
+                  "example": "In-unit laundry saves trips to the laundromat.",
+                  "exampleSpokenText": "In unit laundry saves trips to the laundromat.",
+                  "exampleUnderline": "In-unit laundry"
+                },
+                {
+                  "id": "l56-vp-2",
+                  "en": "dishwasher",
+                  "spokenText": "dishwasher",
+                  "shortGloss": {
+                    "ja": "食洗機",
+                    "ne": "भाँडा धुने मेसिन",
+                    "zh": "洗碗机",
+                    "ko": "식기세척기"
+                  },
+                  "meaning": {
+                    "en": "a built-in kitchen appliance that washes and dries dishes automatically",
+                    "ja": "キッチンに組み込まれている食器洗い乾燥機",
+                    "ne": "भान्सामा जडान गरिएको स्वचालित भाँडा धुने मेसिन",
+                    "zh": "厨房里自动清洗碗碟的嵌入式洗碗机",
+                    "ko": "주방에 빌트인으로 설치되어 있는 자동 식기세척기"
+                  },
+                  "example": "Does the kitchen come with a dishwasher?",
+                  "exampleSpokenText": "Does the kitchen come with a dishwasher?",
+                  "exampleUnderline": "dishwasher"
+                },
+                {
+                  "id": "l56-vp-3",
+                  "en": "central AC",
+                  "spokenText": "central A C",
+                  "shortGloss": {
+                    "ja": "全館空調",
+                    "ne": "सेन्ट्रल एसी",
+                    "zh": "中央空调",
+                    "ko": "중앙 냉방"
+                  },
+                  "meaning": {
+                    "en": "built-in air conditioning that cools all rooms quietly through vents instead of a window box",
+                    "ja": "窓付けタイプではなく、ダクトを通して部屋全体を静かに冷やすビルトイン空調",
+                    "ne": "झ्यालको बक्स होइन, भेन्टबाट पूरा कोठा चिसो पार्ने सेन्ट्रल एसी",
+                    "zh": "通过风道给整套公寓均匀静音制冷的中央空调（非窗式空调）",
+                    "ko": "창문형 에어컨이 아니라 집 전체를 조용하고 고르게 식혀 주는 중앙 냉방"
+                  },
+                  "example": "It's so nice having central AC in July.",
+                  "exampleSpokenText": "It's so nice having central A C in July.",
+                  "exampleUnderline": "central AC"
+                },
+                {
+                  "id": "l56-vp-4",
+                  "en": "balcony",
+                  "spokenText": "balcony",
+                  "shortGloss": {
+                    "ja": "バルコニー",
+                    "ne": "बाल्कोनी",
+                    "zh": "阳台",
+                    "ko": "발코니"
+                  },
+                  "meaning": {
+                    "en": "a small private outdoor platform attached to an upper-floor unit",
+                    "ja": "部屋の外に出られる自分専用のベランダ・バルコニー",
+                    "ne": "माथिल्लो तलाको फ्ल्याटबाहिर जोडिएको निजी खुला ठाउँ",
+                    "zh": "公寓套内附带的小型私人户外阳台",
+                    "ko": "집에 딸려 있는 전용 야외 베란다·발코니"
+                  },
+                  "example": "You get a sunny balcony overlooking the courtyard.",
+                  "exampleSpokenText": "You get a sunny balcony overlooking the courtyard.",
+                  "exampleUnderline": "balcony"
+                },
+                {
+                  "id": "l56-vp-5",
+                  "en": "street parking",
+                  "spokenText": "street parking",
+                  "shortGloss": {
+                    "ja": "路上駐車",
+                    "ne": "सडक पार्किङ",
+                    "zh": "路边停车",
+                    "ko": "거리 주차"
+                  },
+                  "meaning": {
+                    "en": "parking along the public street outside instead of an assigned garage spot",
+                    "ja": "専用駐車場やガレージではなく、建物前の公道に停めるスタイル",
+                    "ne": "ग्यारेज वा तोकिएको ठाउँ नभई घरबाहिर सडक छेउमा पार्क गर्ने सुविधा",
+                    "zh": "没有专属车库位，而是把车停在门外公共路边",
+                    "ko": "지정 차고가 아니라 건물 앞 공용 도로변에 차를 대는 방식"
+                  },
+                  "example": "There's no garage, just permit street parking.",
+                  "exampleSpokenText": "There's no garage, just permit street parking.",
+                  "exampleUnderline": "street parking"
+                },
+                {
+                  "id": "l56-vc-2",
+                  "en": "utilities included",
+                  "spokenText": "utilities included",
+                  "shortGloss": {
+                    "ja": "光熱費込み",
+                    "ne": "युटिलिटी समावेश",
+                    "zh": "包水电杂费",
+                    "ko": "공과금 포함"
+                  },
+                  "meaning": {
+                    "en": "monthly bills like water, trash, heat, or electricity covered inside your rent price",
+                    "ja": "水道・ゴミ・暖房・電気などの公共料金が家賃に含まれていること",
+                    "ne": "पानी, फोहोर, तातो वा बिजुली जस्ता मासिक बिल भाडामै समावेश हुनु",
+                    "zh": "房租里已经包含了水费、垃圾费、暖气或电费等公用事业费",
+                    "ko": "수도, 쓰레기, 난방, 전기 같은 공과금이 월세에 이미 포함된 조건"
+                  },
+                  "example": "Are heat and water utilities included in the rent?",
+                  "exampleSpokenText": "Are heat and water utilities included in the rent?",
+                  "exampleUnderline": "utilities included"
+                }
+              ]
+            },
+            {
+              "id": "l56-vp-g2",
+              "title": {
+                "en": "Lease & Move Costs",
+                "ja": "契約・初期費用の言葉",
+                "ne": "लिज र सर्ने खर्च",
+                "zh": "租约与前期费用",
+                "ko": "계약 · 초기 비용"
+              },
+              "items": [
+                {
+                  "id": "l56-vc-1",
+                  "en": "lease",
+                  "spokenText": "lease",
+                  "shortGloss": {
+                    "ja": "賃貸契約",
+                    "ne": "लिज सम्झौता",
+                    "zh": "租房合同",
+                    "ko": "임대 계약서"
+                  },
+                  "meaning": {
+                    "en": "a binding written rental agreement, most commonly for 12 months",
+                    "ja": "最も一般的な12か月単位の正式な賃貸契約や契約書",
+                    "ne": "घर वा फ्ल्याट भाडामा लिँदा गरिने प्रायः १२ महिनाको लिखित सम्झौता",
+                    "zh": "具有法律约束力的正式租房协议，最常见租期为12个月",
+                    "ko": "보통 12개월 단위로 맺는 공식 주택 임대차 계약"
+                  },
+                  "example": "Our twelve-month lease starts on June 1st.",
+                  "exampleSpokenText": "Our twelve month lease starts on June first.",
+                  "exampleUnderline": "lease"
+                },
+                {
+                  "id": "l56-vc-4",
+                  "en": "security deposit",
+                  "spokenText": "security deposit",
+                  "shortGloss": {
+                    "ja": "敷金・保証金",
+                    "ne": "धरौटी रकम",
+                    "zh": "租房押金",
+                    "ko": "보증금"
+                  },
+                  "meaning": {
+                    "en": "refundable money held against apartment damage, usually one month's rent",
+                    "ja": "部屋の破損に備えて預け、問題なければ退去後に戻る通常家賃1か月分の敷金",
+                    "ne": "क्षतिपूर्तिको सुरक्षाका लागि राखिने र कोठा छोड्दा फिर्ता पाइने धरौटी",
+                    "zh": "通常为一个月房租、房屋无损坏时退租后可退还的押金",
+                    "ko": "집 파손 대비용으로 맡겨 두고 문제없이 퇴거하면 돌려받는 보증금"
+                  },
+                  "example": "You get your security deposit back after move-out.",
+                  "exampleSpokenText": "You get your security deposit back after move-out.",
+                  "exampleUnderline": "security deposit"
+                },
+                {
+                  "id": "l56-vp-9",
+                  "en": "application fee",
+                  "spokenText": "application fee",
+                  "shortGloss": {
+                    "ja": "申込手数料",
+                    "ne": "आवेदन शुल्क",
+                    "zh": "申请费",
+                    "ko": "신청 수수료"
+                  },
+                  "meaning": {
+                    "en": "a small non-refundable charge to process your background and credit check",
+                    "ja": "入居審査や信用調査のために申し込む際に払う返金不可の手数料",
+                    "ne": "कागजात र क्रेडिट जाँच प्रक्रियाका लागि लाग्ने फिर्ता नहुने शुल्क",
+                    "zh": "提交租房申请时用于背景与信用核查的一次性不退还费用",
+                    "ko": "입주 심사 및 신용 조회 진행을 위해 내는 환불 불가 수수료"
+                  },
+                  "example": "There's a $35 application fee per adult.",
+                  "exampleSpokenText": "There's a thirty-five dollar application fee per adult.",
+                  "exampleUnderline": "application fee"
+                },
+                {
+                  "id": "l56-vp-10",
+                  "en": "co-signer",
+                  "spokenText": "co signer",
+                  "shortGloss": {
+                    "ja": "連帯保証人",
+                    "ne": "सह-हस्ताक्षरकर्ता",
+                    "zh": "共同签署担保人",
+                    "ko": "공동 보증인"
+                  },
+                  "meaning": {
+                    "en": "someone with strong income or credit who backs up your lease",
+                    "ja": "信用履歴や収入が新しい入居者に代わって家賃支払いを保証する人",
+                    "ne": "क्रेडिट नयाँ हुँदा भाडाको जमानी बसिदिने व्यक्ति",
+                    "zh": "在租客信用或收入尚浅时为其担保房租的共同签署人",
+                    "ko": "신용 기록이 부족할 때 임대료를 함께 보증해 주는 사람"
+                  },
+                  "usageNote": {
+                    "en": "Landlords and leasing agents also commonly call a co-signer a \"guarantor\".",
+                    "ja": "大家さんや不動産会社によっては、同じ役割の人を \"guarantor\" と呼ぶこともよくあります。",
+                    "ne": "घरधनी वा लिजिङ एजेन्टले को-साइनरलाई प्रायः \"guarantor\" पनि भन्ने गर्छन्।",
+                    "zh": "房东和租赁中介也常把共同担保人叫做 \"guarantor\"。",
+                    "ko": "집주인이나 임대 에이전트는 공동 보증인을 \"guarantor\"라고 부르기도 해요."
+                  },
+                  "example": "Can I apply with a co-signer if my credit is new?",
+                  "exampleSpokenText": "Can I apply with a co signer if my credit is new?",
+                  "exampleUnderline": "co-signer"
+                },
+                {
+                  "id": "l56-vp-11",
+                  "en": "sublet",
+                  "spokenText": "sublet",
+                  "shortGloss": {
+                    "ja": "転貸・サブレット",
+                    "ne": "सबलेट/अरूलाई भाडा",
+                    "zh": "转租",
+                    "ko": "전대(서브렛)"
+                  },
+                  "meaning": {
+                    "en": "renting your apartment out to someone else temporarily before your lease ends",
+                    "ja": "契約期間の途中で引っ越す場合などに、別の人に一時的に部屋を貸すこと",
+                    "ne": "लिज नसकिँदै अस्थायी रूपमा अर्को व्यक्तिलाई कोठा भाडामा दिनु",
+                    "zh": "租约到期前经同意把房子暂时转租给他人居住",
+                    "ko": "계약 기간이 끝나기 전에 다른 사람에게 집을 임시로 다시 세주는 것"
+                  },
+                  "example": "Does the lease let us sublet over the summer?",
+                  "exampleSpokenText": "Does the lease let us sublet over the summer?",
+                  "exampleUnderline": "sublet"
+                },
+                {
+                  "id": "l56-vc-5",
+                  "en": "pay stubs",
+                  "spokenText": "pay stubs",
+                  "shortGloss": {
+                    "ja": "給与明細",
+                    "ne": "तलब स्लिप",
+                    "zh": "工资单",
+                    "ko": "급여 명세서"
+                  },
+                  "meaning": {
+                    "en": "recent paycheck statements proving steady income for an apartment application",
+                    "ja": "入居審査で安定した収入を証明するために提出する直近の給与明細",
+                    "ne": "आम्दानी प्रमाणित गर्न पेश गरिने हालैको तलब बुझेको विवरण",
+                    "zh": "申请租房时用于证明稳定收入的近期发薪明细单",
+                    "ko": "입주 신청 시 소득 증빙으로 제출하는 최근 월급 내역서"
+                  },
+                  "example": "Attach your two most recent pay stubs.",
+                  "exampleSpokenText": "Attach your two most recent pay stubs.",
+                  "exampleUnderline": "pay stubs"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Asking Smart Daily-Life Questions on an Apartment Tour",
+        "ja": "アパートの内見で光熱費・洗濯機・生活条件を確認する",
+        "ne": "अपार्टमेन्ट हेर्दा युटिलिटी, लुगा धुने मेसिन र सुविधा सोध्ने",
+        "zh": "看房时核对水电网费、洗衣设施与居住细节",
+        "ko": "아파트 투어에서 공과금·세탁기·생활 조건 확인하기"
+      },
+      "shortTitle": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "lead": {
+        "en": "Check included utilities, central AC, dishwasher, balcony, in-unit laundry, parking, and practical details while walking through a unit.",
+        "ja": "部屋を回りながら、含まれる光熱費、全館空調・食洗機・バルコニー、室内洗濯機や駐車場、水圧やペット規定まで確認しましょう。",
+        "ne": "कोठा घुम्दै भाडामा पर्ने युटिलिटी, एसी, डिसवासर, बाल्कोनी, लन्ड्री, पार्किङ र पानीको प्रेसर सोध्न सिक्नुहोस्।",
+        "zh": "边看房边核对包含的水电网费、中央空调、洗碗机、阳台、独立洗烘、停车位和实用居住细节。",
+        "ko": "집을 둘러보며 포함 공과금, 중앙 냉방·식기세척기·발코니, 세대 내 세탁기, 주차, 수압과 반려동물 규정까지 확인해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "home-living",
+      "phraseSceneCaption": {
+        "en": "Walking through a bright apartment and checking utilities, in-unit laundry, and water pressure.",
+        "ja": "日当たりの良い部屋を内見しながら、光熱費の範囲や室内ランドリー、水圧をチェックする場面です。",
+        "ne": "उज्यालो फ्ल्याट घुम्दै युटिलिटी, भित्रैको लुगा धुने मेसिन र पानीको प्रेसर जाँच्दै।",
+        "zh": "参观采光良好的公寓，向中介核对包含的水电费、室内洗衣机及水压情况。",
+        "ko": "채광 좋은 아파트를 둘러보며 포함 공과금과 세대 내 세탁기, 수압을 확인하는 장면이에요."
+      },
+      "phraseSeed": 562,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l56-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l56-cl-1",
+              "situation": {
+                "en": "Checking included utilities, AC, dishwasher & balcony",
+                "ja": "家賃に含まれる光熱費と、空調・食洗機・バルコニーを確認する",
+                "ne": "भाडामा पर्ने युटिलिटी, एसी, डिसवासर र बाल्कोनी सोध्दा",
+                "zh": "询问房租包含的水电网费及空调、洗碗机、阳台",
+                "ko": "월세 포함 공과금과 냉방·식기세척기·발코니 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "질문하기"
+              },
+              "replyRole": {
+                "en": "Agent replies",
+                "ja": "担当者の返事",
+                "ne": "एजेन्टको जवाफ",
+                "zh": "中介回应",
+                "ko": "에이전트 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l56-p-1",
+                  "en": "Which utilities are included in the rent?",
+                  "spokenText": "Which utilities are included in the rent?",
+                  "meaning": {
+                    "en": "Checking included utilities, AC, dishwasher & balcony",
+                    "ja": "家賃にはどの光熱費が含まれていますか？",
+                    "ne": "भाडामा कुन-कुन युटिलिटी समावेश छन्?",
+                    "zh": "房租里包含哪些水电网煤费用？",
+                    "ko": "월세에 어떤 공과금이 포함되어 있나요?"
+                  }
+                },
+                {
+                  "id": "l56-p-2",
+                  "en": "Does it have central AC, a dishwasher, or a balcony?",
+                  "spokenText": "Does it have central A C, a dishwasher, or a balcony?",
+                  "meaning": {
+                    "en": "Checking included utilities, AC, dishwasher & balcony",
+                    "ja": "全館空調（セントラルAC）や食洗機、バルコニーはついていますか？",
+                    "ne": "यहाँ सेन्ट्रल एसी, डिसवासर वा बाल्कोनी छ?",
+                    "zh": "这套房子有中央空调、洗碗机或阳台吗？",
+                    "ko": "중앙 냉방, 식기세척기, 발코니가 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l56-r-1",
+                  "en": "Water and trash are included, and tenants cover electric and Wi-Fi.",
+                  "spokenText": "Water and trash are included, and tenants cover electric and Wi-Fi.",
+                  "meaning": {
+                    "en": "Checking included utilities, AC, dishwasher & balcony",
+                    "ja": "水道とゴミ回収は込みで、電気とWi-Fiは入居者負担になります。",
+                    "ne": "पानी र फोहोर भाडामै पर्छ, बिजुली र Wi-Fi चाहिँ भाडावालले तिर्नुपर्छ।",
+                    "zh": "包水和垃圾费，电费与Wi-Fi由租客自己付。",
+                    "ko": "수도랑 쓰레기 비용은 포함이고, 전기랑 Wi-Fi는 세입자 부담이에요."
+                  }
+                },
+                {
+                  "id": "l56-r-2",
+                  "en": "Yes! Central AC, a dishwasher, and a private balcony out back.",
+                  "spokenText": "Yes! Central A C, a dishwasher, and a private balcony out back.",
+                  "meaning": {
+                    "en": "Checking included utilities, AC, dishwasher & balcony",
+                    "ja": "はい！全館空調と食洗機があって、裏手に専用バルコニーもありますよ。",
+                    "ne": "छ नि! सेन्ट्रल एसी, डिसवासर अनि पछाडि निजी बाल्कोनी छ।",
+                    "zh": "有的！中央空调、洗碗机和背面的私人阳台都有。",
+                    "ko": "네! 중앙 냉방, 식기세척기, 뒤쪽 전용 발코니까지 다 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Base rent rarely covers electricity, gas, and Wi-Fi ($100-$200+ extra per month), so always ask which utilities are included.",
+                "ja": "表示の家賃には電気・ガス・Wi-Fi（月100〜200ドル以上）が含まれないことが多いので、最初に必ず確認しましょう。",
+                "ne": "तोकिएको भाडामा प्रायः बिजुली, ग्यास र Wi-Fi (महिनाको $१००-$२००+ अतिरिक्त) नपर्ने हुनाले सधैं सुरुमै सोध्नुहोस्।",
+                "zh": "基础房租通常不含电费、燃气和宽带（每月会多出100到200多美元），看房必问包哪些杂费。",
+                "ko": "기본 월세에는 전기·가스·Wi-Fi가 빠지는 경우가 많아 어떤 공과금이 포함인지 꼭 확인해야 해요."
+              }
+            },
+            {
+              "id": "l56-cl-2",
+              "situation": {
+                "en": "Checking laundry & street parking",
+                "ja": "洗濯機（室内か共用か）と駐車場の条件を確認する",
+                "ne": "लुगा धुने मेसिन र पार्किङको अवस्था बुझ्दा",
+                "zh": "确认洗衣机位置和停车方式",
+                "ko": "세탁기 유무와 거리 주차 조건 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "질문하기"
+              },
+              "replyRole": {
+                "en": "Agent replies",
+                "ja": "担当者の返事",
+                "ne": "एजेन्टको जवाफ",
+                "zh": "中介回应",
+                "ko": "에이전트 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l56-p-3",
+                  "en": "Is laundry in-unit or shared in the building?",
+                  "spokenText": "Is laundry in-unit or shared in the building?",
+                  "meaning": {
+                    "en": "Checking laundry & street parking",
+                    "ja": "洗濯機・乾燥機は室内ですか、それとも建物内の共用ですか？",
+                    "ne": "लुगा धुने मेसिन फ्ल्याटभित्रै छ कि बिल्डिङमा साझा हो?",
+                    "zh": "洗烘机是在屋里独立配的，还是楼里共用？",
+                    "ko": "세탁기는 집 안에 따로 있나요, 건물 공용인가요?"
+                  }
+                },
+                {
+                  "id": "l56-p-4",
+                  "en": "Does it come with a parking spot, or is it street parking?",
+                  "spokenText": "Does it come with a parking spot, or is it street parking?",
+                  "meaning": {
+                    "en": "Checking laundry & street parking",
+                    "ja": "駐車場はついていますか？それとも路上駐車になりますか？",
+                    "ne": "यसमा पार्किङको ठाउँ पनि आउँछ कि सडकमा पार्क गर्नुपर्छ?",
+                    "zh": "房子自带车位，还是得停路边？",
+                    "ko": "지정 주차 자리가 포함되어 있나요, 아니면 거리 주차를 해야 하나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l56-r-3",
+                  "en": "In-unit laundry is right behind this hall door! Take a look.",
+                  "spokenText": "In unit laundry is right behind this hall door! Take a look.",
+                  "meaning": {
+                    "en": "Checking laundry & street parking",
+                    "ja": "室内ランドリーはこの廊下のドアのすぐ裏にありますよ！見てみてください。",
+                    "ne": "इन-युनिट लन्ड्री यो भित्री ढोकाको ठीक पछाडि छ! हेर्नुस् त।",
+                    "zh": "室内独立洗烘就在走廊这扇门后面！你可以打开看看。",
+                    "ko": "세대 내 전용 세탁기가 바로 이 복도 문 뒤에 있어요! 한번 보세요."
+                  }
+                },
+                {
+                  "id": "l56-r-4",
+                  "en": "It's street parking out front, or a garage spot for $150 a month.",
+                  "spokenText": "It's street parking out front, or a garage spot for one hundred fifty a month.",
+                  "meaning": {
+                    "en": "Checking laundry & street parking",
+                    "ja": "基本は前の通りの路上駐車で、ガレージ枠を借りるなら月150ドルです。",
+                    "ne": "बाहिर सडक पार्किङ छ, अथवा महिनाको $१५० मा ग्यारेज सिट लिन मिल्छ।",
+                    "zh": "平时停门口路边，如果要室内车位每月加150美元。",
+                    "ko": "집 앞 거리 주차이고, 실내 차고 자리는 월 150달러에 빌릴 수 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Two biggest daily-life dealbreakers to confirm early on any tour.",
+                "ja": "暮らし始めてから後悔しやすい2大ポイントなので、内見の最初に確認しておきましょう。",
+                "ne": "दैनिक जीवनमा सबैभन्दा धेरै फरक पार्ने यी दुई कुरा सुरुमै पक्का गर्नु बुद्धिमानी हुन्छ।",
+                "zh": "洗衣和停车是日常居住最关键的两项，看房时尽早确认。",
+                "ko": "입주 후 생활 만족도를 좌우하는 가장 중요한 두 조건이니 미리 확인해 두세요."
+              }
+            },
+            {
+              "id": "l56-cl-3",
+              "situation": {
+                "en": "Testing water pressure, noise & pet rules",
+                "ja": "水圧・収納・夜の騒音・ペット規定（ペット家賃）を確かめる",
+                "ne": "पानीको प्रेसर, हल्ला र घरपालुवा जनावरको नियम सोध्दा",
+                "zh": "测试水压、查看衣柜并询问隔音与宠物规定",
+                "ko": "수압·옷장·야간 소음 및 반려동물 규정 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको जाँच",
+                "zh": "你检查并问",
+                "ko": "직접 확인하기"
+              },
+              "replyRole": {
+                "en": "Agent replies",
+                "ja": "担当者の返事",
+                "ne": "एजेन्टको जवाफ",
+                "zh": "中介回应",
+                "ko": "에이전트 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l56-p-5",
+                  "en": "Mind if I check the water pressure and open the closets?",
+                  "spokenText": "Mind if I check the water pressure and open the closets?",
+                  "meaning": {
+                    "en": "Testing water pressure, noise & pet rules",
+                    "ja": "水圧のチェックと、クローゼットの中を見てもいいですか？",
+                    "ne": "म पानीको प्रेसर हेर्न र दराजहरू खोलेर हेर्न सक्छु?",
+                    "zh": "我能试一下水压、打开衣柜看看吗？",
+                    "ko": "수압이랑 옷장 안쪽 좀 확인해 봐도 될까요?"
+                  }
+                },
+                {
+                  "id": "l56-p-6",
+                  "en": "How's street noise here at night, and is the building pet-friendly?",
+                  "spokenText": "How's street noise here at night, and is the building pet-friendly?",
+                  "meaning": {
+                    "en": "Testing water pressure, noise & pet rules",
+                    "ja": "夜間の外の音はどうですか？あとこの建物はペット可ですか？",
+                    "ne": "राति सडकको हल्ला कत्तिको आउँछ, अनि घरपालुवा जनावर राख्न पाइन्छ?",
+                    "zh": "晚上临街噪音大吗？这栋楼能养宠物吗？",
+                    "ko": "밤에 거리 소음은 어떤가요? 그리고 반려동물 가능한 건물인가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l56-r-5",
+                  "en": "Go right ahead! It's quiet after 9, and pets are welcome for $35 monthly pet rent.",
+                  "spokenText": "Go right ahead! It's quiet after nine, and pets are welcome for thirty-five dollars monthly pet rent.",
+                  "meaning": {
+                    "en": "Testing water pressure, noise & pet rules",
+                    "ja": "どうぞどうぞ！夜9時以降は静かですし、ペットは月35ドルのペット家賃でOKですよ。",
+                    "ne": "अवश्य हेर्नुस्! राति ९ पछि शान्त हुन्छ र महिनाको $३५ पेट-रेन्टमा जनावर राख्न मिल्छ।",
+                    "zh": "请便！晚上九点后很安静，养宠物每月另收35美元宠物租金。",
+                    "ko": "얼마든지 보세요! 밤 9시 이후론 조용하고, 반려동물은 월 35달러 펫 렌트비만 내면 돼요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Normal, smart tenant checks! Many pet-friendly buildings add $25-$50/month in pet rent.",
+                "ja": "内見ではごく自然なチェック項目です。ペット可でも月25〜50ドルのペット家賃が別にかかる物件が多いです。",
+                "ne": "यो एकदमै सामान्य जाँच हो। धेरैजसो बिल्डिङमा जनावर राख्दा महिनाको $२५-$५० पेट-रेन्ट थपिन्छ।",
+                "zh": "这些都是很自然的看房核查。注意很多允许养宠的公寓每月会加收25到50美元宠物费。",
+                "ko": "에이전트도 당연하게 여기는 필수 점검이에요. 반려동물 가능 건물도 월 25~50달러의 펫 렌트비가 붙는 경우가 많아요."
+              }
+            },
+            {
+              "id": "l56-cl-4",
+              "situation": {
+                "en": "Sharing move-in timing & estimating electric bills",
+                "ja": "入居希望日を伝え、毎月の電気代の目安を聞く",
+                "ne": "सर्ने मिति बताउँदा र बिजुली खर्च सोध्दा",
+                "zh": "说明期望入住日期并问清每月大概电费",
+                "ko": "희망 입주일 말하고 월평균 전기요금 묻기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Agent asks",
+                "ja": "担当者の質問",
+                "ne": "एजेन्टको प्रश्न",
+                "zh": "中介问",
+                "ko": "에이전트 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l56-p-7",
+                  "en": "What move-in date are you aiming for? Any other questions?",
+                  "spokenText": "What move in date are you aiming for? Any other questions?",
+                  "meaning": {
+                    "en": "Sharing move-in timing & estimating electric bills",
+                    "ja": "入居希望日はいつ頃をお考えですか？ほかにご質問はありますか？",
+                    "ne": "कुन मितितिर सर्ने सोच बनाउनुभएको छ? अरू केही प्रश्न छ कि?",
+                    "zh": "你们打算什么时候入住？还有其他问题吗？",
+                    "ko": "언제쯤 입주를 생각하고 계신가요? 다른 궁금한 점 있으세요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l56-r-6",
+                  "en": "Ideally June 1st, though we're a little flexible.",
+                  "spokenText": "Ideally June first, though we're a little flexible.",
+                  "tag": {
+                    "en": "Move-in date",
+                    "ja": "入居希望日",
+                    "ne": "सर्ने मिति",
+                    "zh": "入住日期",
+                    "ko": "희망 입주일"
+                  },
+                  "meaning": {
+                    "en": "Sharing move-in timing & estimating electric bills",
+                    "ja": "理想は6月1日ですが、多少の前後は調整できます。",
+                    "ne": "सकेसम्म जुन १ तारिख सोच्दै छौँ, तर मिति अलिकति तलमाथि हुन सक्छ।",
+                    "zh": "最理想是6月1号入住，不过前后几天也比较灵活。",
+                    "ko": "6월 1일이 가장 좋지만 날짜는 조금 조율 가능해요."
+                  }
+                },
+                {
+                  "id": "l56-r-7",
+                  "en": "Got it, roughly how much does electric run each month?",
+                  "spokenText": "Got it, roughly how much does electric run each month?",
+                  "tag": {
+                    "en": "Monthly estimate",
+                    "ja": "電気代の目安",
+                    "ne": "बिजुली खर्च",
+                    "zh": "估摸电费",
+                    "ko": "전기료 문의"
+                  },
+                  "meaning": {
+                    "en": "Sharing move-in timing & estimating electric bills",
+                    "ja": "なるほど、電気代は毎月だいたいいくらぐらいかかりますか？",
+                    "ne": "बुझें, बिजुलीको बिल चाहिँ महिनामा अन्दाजी कति जति उठ्छ?",
+                    "zh": "明白，那电费一个月大概多少钱？",
+                    "ko": "알겠어요, 전기요금은 한 달에 대략 얼마나 나오나요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking \"how much does electric run?\" uncovers summer AC or winter heating costs right away.",
+                "ja": "\"how much does electric run?\" と聞くと、夏の冷房や冬の暖房を含めた実際の光熱費感がつかめます。",
+                "ne": "\"how much does electric run?\" सोध्दा गर्मीको एसी वा जाडोको हिटरले उठाउने वास्तविक खर्च थाहा हुन्छ।",
+                "zh": "顺口问“电费大概多少”，能立刻摸清夏天开空调或冬天取暖的真实花费。",
+                "ko": "\"how much does electric run?\"이라고 물으면 냉난방비까지 포함한 실제 생활비를 가늠할 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l56-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Apartment Tour: Checking Utilities & In-Unit Laundry",
+            "ja": "お部屋の内見：光熱費と室内洗濯機を確認する",
+            "ne": "फ्ल्याट टुर: युटिलिटी र भित्रैको लन्ड्री सोध्दा",
+            "zh": "公寓看房：确认水电杂费与室内洗烘",
+            "ko": "아파트 투어: 포함 공과금과 세대 내 세탁기 확인하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Saturday morning at a sunny one-bedroom apartment. Sakura tours the place with her friend Emma and asks the leasing agent about utilities and laundry.",
+            "ja": "土曜日の朝、日当たりの良い1ベッドルームにて。さくらは友達のエマと一緒に部屋を内見し、担当者に光熱費と洗濯機について質問します。",
+            "ne": "शनिबार बिहान घाम लाग्ने वान-बेडरुम फ्ल्याटमा। सकुरा साथी एमासँग कोठा हेर्न आउँछिन् र एजेन्टसँग युटिलिटी तथा लन्ड्रीबारे सोध्छिन्।",
+            "zh": "周六上午在一套采光很好的单卧公寓里。樱和朋友艾玛一起看房，向租赁顾问询问房租包含的水电费和洗衣设备。",
+            "ko": "토요일 아침 채광 좋은 원베드룸 아파트. 사쿠라는 친구 엠마와 함께 집을 둘러보며 담당자에게 공과금과 세탁 시설을 묻습니다."
+          },
+          "turns": [
+            {
+              "id": "l56-c1-t1",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Great light in here! Which utilities are included in the rent?",
+              "spokenText": "Great light in here! Which utilities are included in the rent?",
+              "highlights": [
+                "Which utilities are included in the rent?"
+              ],
+              "meaning": {
+                "en": "Great light in here! Which utilities are included in the rent?",
+                "ja": "日当たり最高ですね！家賃にはどの光熱費が含まれていますか？",
+                "ne": "यहाँ उज्यालो त कस्तो राम्रो रहेछ! भाडामा कुन-कुन युटिलिटी समावेश छन्?",
+                "zh": "这屋采光真好！房租里包含哪些水电网煤费用？",
+                "ko": "채광이 정말 좋네요! 월세에 어떤 공과금이 포함되어 있나요?"
+              }
+            },
+            {
+              "id": "l56-c1-t2",
+              "who": "Agent",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Water and trash are included, and tenants cover electric and Wi-Fi.",
+              "spokenText": "Water and trash are included, and tenants cover electric and Wi-Fi.",
+              "highlights": [],
+              "meaning": {
+                "en": "Water and trash are included, and tenants cover electric and Wi-Fi.",
+                "ja": "水道とゴミ回収は込みで、電気とWi-Fiは入居者負担になります。",
+                "ne": "पानी र फोहोर भाडामै पर्छ, बिजुली र Wi-Fi चाहिँ भाडावालले तिर्नुपर्छ।",
+                "zh": "包水和垃圾费，电费与Wi-Fi由租客自己付。",
+                "ko": "수도랑 쓰레기 비용은 포함이고, 전기랑 Wi-Fi는 세입자 부담이에요."
+              }
+            },
+            {
+              "id": "l56-c1-t3",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Got it! Is laundry in-unit or shared in the building?",
+              "spokenText": "Got it! Is laundry in-unit or shared in the building?",
+              "highlights": [
+                "Is laundry in-unit or shared in the building?"
+              ],
+              "meaning": {
+                "en": "Got it! Is laundry in-unit or shared in the building?",
+                "ja": "なるほど！洗濯機は室内ですか、それとも建物内の共用ですか？",
+                "ne": "बुझें! लुगा धुने मेसिन फ्ल्याटभित्रै छ कि बिल्डिङमा साझा हो?",
+                "zh": "明白！洗烘机是在屋里独立配的，还是楼里共用？",
+                "ko": "알겠어요! 세탁기는 집 안에 따로 있나요, 건물 공용인가요?"
+              }
+            },
+            {
+              "id": "l56-c1-t4",
+              "who": "Agent",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "In-unit laundry is right behind this hall door! Take a look.",
+              "spokenText": "In unit laundry is right behind this hall door! Take a look.",
+              "highlights": [
+                "In-unit laundry"
+              ],
+              "meaning": {
+                "en": "In-unit laundry is right behind this hall door! Take a look.",
+                "ja": "室内ランドリーはこの廊下のドアのすぐ裏にありますよ！見てみてください。",
+                "ne": "इन-युनिट लन्ड्री यो भित्री ढोकाको ठीक पछाडि छ! हेर्नुस् त।",
+                "zh": "室内独立洗烘就在走廊这扇门后面！你可以打开看看。",
+                "ko": "세대 내 전용 세탁기가 바로 이 복도 문 뒤에 있어요! 한번 보세요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Checking Lease Costs & Applying Without Local Credit",
+        "ja": "契約の初期費用を確認し、現地クレジット履歴なしで申し込む",
+        "ne": "सम्झौताको सुरुवाती खर्च बुझ्ने र क्रेडिटबिना आवेदन दिने",
+        "zh": "核对签约前期费用并在无本地信用分时提交申请",
+        "ko": "초기 계약 비용 확인하고 현지 신용점수 없이 신청하기"
+      },
+      "shortTitle": {
+        "en": "Lease & Application",
+        "ja": "初期費用と入居審査",
+        "ne": "सम्झौता र आवेदन",
+        "zh": "租约费用与申请",
+        "ko": "계약 조건과 심사"
+      },
+      "lead": {
+        "en": "Confirm upfront lease costs, security deposits, application fees, and sublet rules, then offer pay stubs, an offer letter, or a co-signer.",
+        "ja": "契約時の初期費用・敷金・申込手数料・サブレット規定を確認し、給与明細や採用通知書、連帯保証人で審査を通す方法を相談しましょう。",
+        "ne": "सुरुमा बुझाउने भाडा, धरौटी, आवेदन शुल्क र सबलेट नियम पक्का गरौँ, अनि पे-स्टब, अफर लेटर वा को-साइनर देखाएर आवेदन दिऔँ।",
+        "zh": "核清签约首付、押金、申请费与转租政策，并主动提出用工资单、录用通知书或共同担保人完成审核。",
+        "ko": "계약 시 초기 비용, 보증금, 신청 수수료, 전대 규정을 확인하고 급여 명세서나 오퍼 레터, 공동 보증인으로 신청하는 법을 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Reviewing lease terms and confirming whether a job offer letter or co-signer works for the application.",
+        "ja": "管理オフィスで契約条件を確認し、採用通知書や連帯保証人で申し込めるか相談する場面です。",
+        "ne": "लिसिङ अफिसमा भाडाका सर्त बुझ्दै अफर लेटर वा को-साइनरबाट आवेदन दिन मिल्छ कि सोध्दै।",
+        "zh": "在租赁办公室核对合同条款，确认能否用录用通知书或共同担保人提交申请。",
+        "ko": "관리 사무실에서 임대 조건을 살피며 채용 오퍼 레터나 공동 보증인으로 신청 가능한지 확인하는 장면이에요."
+      },
+      "phraseSeed": 563,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l56-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l56-cl-5",
+              "situation": {
+                "en": "Checking upfront signing costs & sublet policy",
+                "ja": "契約時に必要な初期費用・申込手数料・サブレット規定を確認する",
+                "ne": "सम्झौता गर्दा लाग्ने सुरुवाती खर्च, शुल्क र सबलेट नियम बुझ्दा",
+                "zh": "确认签约首付费用、申请费以及转租政策",
+                "ko": "계약 초기 비용, 신청 수수료, 서브렛 규정 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "질문하기"
+              },
+              "replyRole": {
+                "en": "Agent explains",
+                "ja": "担当者の説明",
+                "ne": "एजेन्टको जवाफ",
+                "zh": "中介解答",
+                "ko": "에이전트 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l56-p-8",
+                  "en": "What's due at lease signing besides the security deposit?",
+                  "spokenText": "What's due at lease signing besides the security deposit?",
+                  "meaning": {
+                    "en": "Checking upfront signing costs & sublet policy",
+                    "ja": "契約時には、敷金のほかに何の支払いが必要ですか？",
+                    "ne": "धरौटीबाहेक लिज साइन गर्दा अरू के-के बुझाउनुपर्छ?",
+                    "zh": "签租约的时候，除了押金还需要交哪些费用？",
+                    "ko": "리스 계약할 때 보증금 외에 어떤 비용을 내야 하나요?"
+                  }
+                },
+                {
+                  "id": "l56-p-9",
+                  "en": "Makes sense - is there an application fee, and what's the policy on subletting?",
+                  "spokenText": "Makes sense, is there an application fee, and what's the policy on subletting?",
+                  "meaning": {
+                    "en": "Checking upfront signing costs & sublet policy",
+                    "ja": "なるほど、申込手数料はかかりますか？あとサブレット（転貸）の規定はどうなっていますか？",
+                    "ne": "बुझें - आवेदन शुल्क लाग्छ कि, अनि अरूलाई सबलेट गर्ने नियम के छ?",
+                    "zh": "明白了，有申请费吗？另外你们对转租有什么规定？",
+                    "ko": "알겠어요, 신청 수수료가 있나요? 그리고 서브렛 규정은 어떻게 되나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l56-r-8",
+                  "en": "Just first month's rent and a $35 application fee.",
+                  "spokenText": "Just first month's rent and a thirty-five dollar application fee.",
+                  "meaning": {
+                    "en": "Checking upfront signing costs & sublet policy",
+                    "ja": "初月の家賃と、35ドルの申込手数料だけです。",
+                    "ne": "पहिलो महिनाको भाडा र $३५ आवेदन शुल्क मात्र लाग्छ।",
+                    "zh": "只需要首月房租外加35美元申请费。",
+                    "ko": "첫 달 월세랑 신청 수수료 35달러만 내시면 돼요."
+                  }
+                },
+                {
+                  "id": "l56-r-9",
+                  "en": "You can sublet anytime with written landlord approval.",
+                  "spokenText": "You can sublet anytime with written landlord approval.",
+                  "tag": {
+                    "en": "Sublet policy",
+                    "ja": "転貸ルール",
+                    "ne": "सबलेट नियम",
+                    "zh": "转租条件",
+                    "ko": "서브렛 규정"
+                  },
+                  "meaning": {
+                    "en": "Checking upfront signing costs & sublet policy",
+                    "ja": "オーナーの書面による許可があれば、いつでもサブレット可能ですよ。",
+                    "ne": "घरधनीको लिखित अनुमति लिएर जुनसुकै बेला सबलेट गर्न मिल्छ।",
+                    "zh": "只要房东书面同意，随时都可以转租。",
+                    "ko": "집주인의 서면 승인만 받으면 언제든 서브렛할 수 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Clarifies whether lease signing takes first month's rent plus a one-month security deposit and checks sublet flexibility before paying any application fee.",
+                "ja": "返金不可の申込手数料を払う前に、契約時の一時金（通常は初月家賃＋敷金1か月分）と転貸の可否を確認できます。",
+                "ne": "फिर्ता नहुने आवेदन शुल्क तिर्नुअघि नै सुरुवाती खर्च (प्रायः पहिलो महिनाको भाडा र धरौटी) अनि सबलेट नियम प्रस्ट हुन्छ।",
+                "zh": "在交不可退还的申请费前，先问清签约首付、押金以及万一搬走能否转租。",
+                "ko": "환불 안 되는 신청 수수료를 내기 전에 계약 초기 비용과 서브렛 가능 여부를 먼저 확인하는 게 좋아요."
+              }
+            },
+            {
+              "id": "l56-cl-6",
+              "situation": {
+                "en": "Clarifying income docs & applying without local credit",
+                "ja": "収入証明書類の確認と、現地クレジット履歴がない場合の代替策を提案する",
+                "ne": "कागजात बुझ्दा र स्थानीय क्रेडिट नहुँदा अफर लेटर वा को-साइनर सोध्दा",
+                "zh": "核实收入证明材料并在无本地信用分时提出替代方案",
+                "ko": "소득 증빙 서류 묻고 현지 신용점수 없을 때 대안 제시하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You explain",
+                "ja": "あなたの相談",
+                "ne": "तपाईंको कुरा",
+                "zh": "你询问",
+                "ko": "상황 설명하기"
+              },
+              "replyRole": {
+                "en": "Agent replies",
+                "ja": "担当者の返事",
+                "ne": "एजेन्टको जवाफ",
+                "zh": "中介回应",
+                "ko": "에이전트 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l56-p-10",
+                  "en": "What documents do you need with the application - pay stubs or an offer letter?",
+                  "spokenText": "What documents do you need with the application, pay stubs or an offer letter?",
+                  "meaning": {
+                    "en": "Clarifying income docs & applying without local credit",
+                    "ja": "申し込みにはどの書類が必要ですか？給与明細か、採用通知書でしょうか？",
+                    "ne": "आवेदनसँग के-के कागजात चाहिन्छ - पे-स्टब कि जब अफर लेटर?",
+                    "zh": "提交申请需要附什么材料，工资单还是录用通知书？",
+                    "ko": "신청할 때 어떤 서류가 필요한가요? 급여 명세서나 오퍼 레터면 되나요?"
+                  }
+                },
+                {
+                  "id": "l56-p-11",
+                  "en": "I just moved here without a credit score - do you accept a job offer letter or a co-signer instead of credit?",
+                  "spokenText": "I just moved here without a credit score, do you accept a job offer letter or a co signer instead of credit?",
+                  "meaning": {
+                    "en": "Clarifying income docs & applying without local credit",
+                    "ja": "引っ越したばかりでクレジットスコアがないのですが、代わりに採用通知書や連帯保証人でも申し込めますか？",
+                    "ne": "म भर्खरै सरेकोले क्रेडिट स्कोर छैन - क्रेडिटको सट्टा जब अफर लेटर वा को-साइनर चल्छ?",
+                    "zh": "我刚搬来还没有信用分，没有信用记录的话接受工作录用通知书或共同担保人吗？",
+                    "ko": "막 이사 와서 아직 신용점수가 없는데, 신용 대신 채용 오퍼 레터나 공동 보증인도 가능할까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l56-r-10",
+                  "en": "Yes! Your offer letter plus recent pay stubs works great.",
+                  "spokenText": "Yes! Your offer letter plus recent pay stubs works great.",
+                  "tag": {
+                    "en": "Offer + Stubs",
+                    "ja": "通知書＋明細",
+                    "ne": "अफर र स्लिप",
+                    "zh": "录用信+工资单",
+                    "ko": "오퍼+명세서"
+                  },
+                  "meaning": {
+                    "en": "Clarifying income docs & applying without local credit",
+                    "ja": "はい！採用通知書と直近の給与明細でばっちりですよ。",
+                    "ne": "मिल्छ नि! तपाईंको अफर लेटर र हालैको पे-स्टब भए पुग्छ।",
+                    "zh": "可以！录用通知书加上近期工资单完全没问题。",
+                    "ko": "네! 채용 오퍼 레터랑 최근 급여 명세서면 충분해요."
+                  }
+                },
+                {
+                  "id": "l56-r-11",
+                  "en": "A co-signer or guarantor with local credit works, or two months of bank statements.",
+                  "spokenText": "A co signer or guarantor with local credit works, or two months of bank statements.",
+                  "tag": {
+                    "en": "Co-signer option",
+                    "ja": "保証人・明細",
+                    "ne": "को-साइनर विकल्प",
+                    "zh": "担保人方案",
+                    "ko": "보증인·잔고증명"
+                  },
+                  "meaning": {
+                    "en": "Clarifying income docs & applying without local credit",
+                    "ja": "現地クレジットのある連帯保証人（コーサイナー／ギャランター）、または2か月分の銀行明細でも大丈夫です。",
+                    "ne": "क्रेडिट भएको को-साइनर वा ग्यारेन्टर, अथवा दुई महिनाको बैंक स्टेटमेन्ट भए पनि हुन्छ।",
+                    "zh": "有本地信用的共同担保人，或者提供两个月的银行流水也可以。",
+                    "ko": "현지 신용이 있는 공동 보증인(개런터)이나 두 달 치 은행 거래 내역서도 괜찮아요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "When you don't have local credit yet, offering a job offer letter, bank statements, or a co-signer (guarantor) is the standard way to get approved.",
+                "ja": "現地のクレジット履歴がまだなくても、採用通知書（offer letter）、銀行明細、または連帯保証人（co-signer / guarantor）を出すのが定番の審査通過ルートです。",
+                "ne": "स्थानीय क्रेडिट हिस्ट्री नहुँदा जब अफर लेटर, बैंक स्टेटमेन्ट वा को-साइनर (guarantor) देखाउनु स्वीकृत हुने सामान्य तरिका हो।",
+                "zh": "还没有本地信用记录时，出示工作录用通知书、银行流水或提供共同担保人是通过租房审核的标准做法。",
+                "ko": "아직 현지 신용 기록이 없다면 채용 오퍼 레터, 은행 명세서, 공동 보증인(개런터)을 제시해 승인받는 게 일반적이에요."
+              }
+            },
+            {
+              "id": "l56-cl-7",
+              "situation": {
+                "en": "Moving fast on a competitive apartment",
+                "ja": "気に入った部屋にその場で申込リンクを送ってもらう",
+                "ne": "मन परेको फ्ल्याट नउम्कियोस् भनी तुरुन्त आवेदन लिंक माग्दा",
+                "zh": "看中抢手房源后请中介马上发申请链接",
+                "ko": "마음에 드는 매물 신청 링크 바로 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You wrap up",
+                "ja": "あなたのひとこと",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你收尾请求",
+                "ko": "마무리 요청"
+              },
+              "replyRole": {
+                "en": "Agent replies",
+                "ja": "担当者の返し",
+                "ne": "एजेन्टको जवाफ",
+                "zh": "中介回应",
+                "ko": "에이전트 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l56-p-12",
+                  "en": "Good to know! Could you email me the application link?",
+                  "spokenText": "Good to know! Could you email me the application link?",
+                  "meaning": {
+                    "en": "Moving fast on a competitive apartment",
+                    "ja": "教えていただきありがとうございます！申込リンクをメールで送っていただけますか？",
+                    "ne": "थाहा पाउँदा राम्रो भयो! के मलाई आवेदन दिने लिंक इमेल गरिदिनुहुन्छ?",
+                    "zh": "多谢告知！你能把申请链接发到我邮箱吗？",
+                    "ko": "알려 주셔서 감사해요! 입주 신청 링크를 이메일로 보내 주실 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l56-r-12",
+                  "en": "Definitely! I'll email the portal link over right now.",
+                  "spokenText": "Definitely! I'll email the portal link over right now.",
+                  "meaning": {
+                    "en": "Moving fast on a competitive apartment",
+                    "ja": "もちろんです！申込ページのリンクを今すぐメールしますね。",
+                    "ne": "अवश्य! म अहिल्यै आवेदन पोर्टलको लिंक इमेल गरिदिन्छु।",
+                    "zh": "没问题！我马上把网申链接发你邮箱。",
+                    "ko": "물론이죠! 지금 바로 신청 포털 링크 이메일로 보내 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking for the portal link on the spot lets you upload documents the same evening before another applicant grabs the unit.",
+                "ja": "内見の場でオンライン申込リンクをもらっておけば、他の人に取られる前にその日の夜のうちに書類を提出できます。",
+                "ne": "त्यहीँ इमेलमा लिंक मगाउँदा अरूले लिनुअघि नै बेलुकै कागजात अपलोड गर्न पाइन्छ।",
+                "zh": "当场要到网申链接，当天晚上就能上传材料锁定心仪房源。",
+                "ko": "현장에서 바로 신청 링크를 받아 두면 다른 사람이 채가기 전에 그날 저녁 바로 서류를 올릴 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l56-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Back at the Leasing Office: Terms & Applying Without Credit",
+            "ja": "内見のあと管理オフィスで：初期費用と審査書類を確認する",
+            "ne": "फ्ल्याट हेरेपछि अफिसमा: सुरुको खर्च र कागजातबारे सोध्दा",
+            "zh": "看房后回租赁办公室：核对签约费用与申请材料",
+            "ko": "투어 후 관리 사무실: 초기 비용과 입주 신청 서류 확인하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Ten minutes later at the building's leasing desk. Sakura and Emma decide they want the unit, so Sakura asks about upfront lease costs and applying without local credit.",
+            "ja": "10分後、建物の管理オフィスにて。部屋を気に入ったさくらとエマは、契約時の初期費用と現地の信用スコアなしで申し込む方法を担当者に確認します。",
+            "ne": "दस मिनेटपछि बिल्डिङको लिजिङ डेस्कमा। सकुरा र एमालाई फ्ल्याट मन परेपछि सकुराले सुरुवाती खर्च र स्थानीय क्रेडिटबिना आवेदन दिने तरिका सोध्छिन्।",
+            "zh": "十分钟后回到大楼租赁前台。樱和艾玛决定租下这套房子，于是樱询问签约前期费用以及没有本地信用分时如何申请。",
+            "ko": "10분 뒤 건물 임대 사무실. 사쿠라와 엠마는 집이 마음에 들어 계약 초기 비용과 현지 신용 기록 없이 신청할 수 있는지 물어봅니다."
+          },
+          "turns": [
+            {
+              "id": "l56-c2-t1",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "We love it! What's due at lease signing besides the security deposit?",
+              "spokenText": "We love it! What's due at lease signing besides the security deposit?",
+              "highlights": [
+                "What's due at lease signing besides the security deposit?"
+              ],
+              "meaning": {
+                "en": "We love it! What's due at lease signing besides the security deposit?",
+                "ja": "すごく気に入りました！契約時には敷金のほかに何が必要ですか？",
+                "ne": "हामीलाई एकदम मन पर्यो! धरौटीबाहेक साइन गर्दा अरू के बुझाउनुपर्छ?",
+                "zh": "我们很喜欢这套！签租约时除了押金还要交什么？",
+                "ko": "정말 마음에 들어요! 계약할 때 보증금 외에 뭘 내야 하나요?"
+              }
+            },
+            {
+              "id": "l56-c2-t2",
+              "who": "Agent",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Just first month's rent and a $35 application fee.",
+              "spokenText": "Just first month's rent and a thirty-five dollar application fee.",
+              "highlights": [
+                "application fee"
+              ],
+              "meaning": {
+                "en": "Just first month's rent and a $35 application fee.",
+                "ja": "初月の家賃と、35ドルの申込手数料だけです。",
+                "ne": "पहिलो महिनाको भाडा र $३५ आवेदन शुल्क मात्र लाग्छ।",
+                "zh": "只需要首月房租外加35美元申请费。",
+                "ko": "첫 달 월세랑 신청 수수료 35달러만 내시면 돼요."
+              }
+            },
+            {
+              "id": "l56-c2-t3",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Do you accept a job offer letter or a co-signer instead of credit?",
+              "spokenText": "Do you accept a job offer letter or a co signer instead of credit?",
+              "highlights": [
+                "job offer letter",
+                "co-signer"
+              ],
+              "meaning": {
+                "en": "Do you accept a job offer letter or a co-signer instead of credit?",
+                "ja": "クレジットの代わりに、採用通知書か連帯保証人でも大丈夫ですか？",
+                "ne": "क्रेडिटको सट्टा जब अफर लेटर वा को-साइनर चल्छ कि?",
+                "zh": "没有本地信用分的话，接受工作录用通知书或共同担保人吗？",
+                "ko": "신용 기록 대신 채용 오퍼 레터나 공동 보증인도 괜찮을까요?"
+              }
+            },
+            {
+              "id": "l56-c2-t4",
+              "who": "Agent",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yes! Your offer letter plus recent pay stubs works great. I'll email the link.",
+              "spokenText": "Yes! Your offer letter plus recent pay stubs works great. I'll email the link.",
+              "highlights": [
+                "offer letter",
+                "pay stubs"
+              ],
+              "meaning": {
+                "en": "Yes! Your offer letter plus recent pay stubs works great. I'll email the link.",
+                "ja": "はい！採用通知書と直近の給与明細でばっちりです。申込リンクをメールしますね。",
+                "ne": "मिल्छ नि! अफर लेटर र हालैको पे-स्टब भए पुग्छ। म लिंक इमेल गरिदिन्छु।",
+                "zh": "可以！录用通知书加上近期工资单完全没问题。我把申请链接发你邮箱。",
+                "ko": "네! 오퍼 레터랑 최근 급여 명세서면 충분해요. 신청 링크 이메일로 보내 드릴게요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l56-vc-3",
+      "en": "In-unit laundry saves trips to the laundromat.",
+      "spokenText": "In unit laundry saves trips to the laundromat.",
+      "practiceKind": "vocab",
+      "vocabWord": "in-unit laundry",
+      "vocabWordSpoken": "in unit laundry",
+      "vocabShortGloss": {
+        "ja": "室内洗濯機",
+        "ne": "भित्रै लन्ड्री",
+        "zh": "室内独立洗烘",
+        "ko": "세대 내 세탁기"
+      },
+      "vocabMeaningEn": "a private washer and dryer inside your own apartment rather than shared in the building",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "In-unit laundry",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: in-unit laundry",
+        "ja": "重要単語：in-unit laundry",
+        "ne": "मुख्य शब्द: in-unit laundry",
+        "zh": "核心词汇：in-unit laundry",
+        "ko": "핵심 단어: in-unit laundry"
+      },
+      "meaning": {
+        "en": "a private washer and dryer inside your own apartment rather than shared in the building",
+        "ja": "建物共用ではなく、自分の部屋の中に備え付けられた専用洗濯機・乾燥機",
+        "ne": "बिल्डिङमा साझा होइन, आफ्नै फ्ल्याटभित्र जडान गरिएको निजी लुगा धुने र सुकाउने मेसिन",
+        "zh": "配在自己套内、无需和整栋楼共用的独立洗衣机与烘干机",
+        "ko": "건물 공용이 아니라 집 안에 설치되어 단독으로 쓰는 세탁기·건조기"
+      },
+      "scene": "home-living",
+      "seed": 56,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-vp-2",
+      "en": "Does the kitchen come with a dishwasher?",
+      "spokenText": "Does the kitchen come with a dishwasher?",
+      "practiceKind": "vocab",
+      "vocabWord": "dishwasher",
+      "vocabWordSpoken": "dishwasher",
+      "vocabShortGloss": {
+        "ja": "食洗機",
+        "ne": "भाँडा धुने मेसिन",
+        "zh": "洗碗机",
+        "ko": "식기세척기"
+      },
+      "vocabMeaningEn": "a built-in kitchen appliance that washes and dries dishes automatically",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "dishwasher",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: dishwasher",
+        "ja": "重要単語：dishwasher",
+        "ne": "मुख्य शब्द: dishwasher",
+        "zh": "核心词汇：dishwasher",
+        "ko": "핵심 단어: dishwasher"
+      },
+      "meaning": {
+        "en": "a built-in kitchen appliance that washes and dries dishes automatically",
+        "ja": "キッチンに組み込まれている食器洗い乾燥機",
+        "ne": "भान्सामा जडान गरिएको स्वचालित भाँडा धुने मेसिन",
+        "zh": "厨房里自动清洗碗碟的嵌入式洗碗机",
+        "ko": "주방에 빌트인으로 설치되어 있는 자동 식기세척기"
+      },
+      "scene": "home-living",
+      "seed": 57,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-vp-3",
+      "en": "It's so nice having central AC in July.",
+      "spokenText": "It's so nice having central A C in July.",
+      "practiceKind": "vocab",
+      "vocabWord": "central AC",
+      "vocabWordSpoken": "central A C",
+      "vocabShortGloss": {
+        "ja": "全館空調",
+        "ne": "सेन्ट्रल एसी",
+        "zh": "中央空调",
+        "ko": "중앙 냉방"
+      },
+      "vocabMeaningEn": "built-in air conditioning that cools all rooms quietly through vents instead of a window box",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "central AC",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: central AC",
+        "ja": "重要単語：central AC",
+        "ne": "मुख्य शब्द: central AC",
+        "zh": "核心词汇：central AC",
+        "ko": "핵심 단어: central AC"
+      },
+      "meaning": {
+        "en": "built-in air conditioning that cools all rooms quietly through vents instead of a window box",
+        "ja": "窓付けタイプではなく、ダクトを通して部屋全体を静かに冷やすビルトイン空調",
+        "ne": "झ्यालको बक्स होइन, भेन्टबाट पूरा कोठा चिसो पार्ने सेन्ट्रल एसी",
+        "zh": "通过风道给整套公寓均匀静音制冷的中央空调（非窗式空调）",
+        "ko": "창문형 에어컨이 아니라 집 전체를 조용하고 고르게 식혀 주는 중앙 냉방"
+      },
+      "scene": "home-living",
+      "seed": 58,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-vp-4",
+      "en": "You get a sunny balcony overlooking the courtyard.",
+      "spokenText": "You get a sunny balcony overlooking the courtyard.",
+      "practiceKind": "vocab",
+      "vocabWord": "balcony",
+      "vocabWordSpoken": "balcony",
+      "vocabShortGloss": {
+        "ja": "バルコニー",
+        "ne": "बाल्कोनी",
+        "zh": "阳台",
+        "ko": "발코니"
+      },
+      "vocabMeaningEn": "a small private outdoor platform attached to an upper-floor unit",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "balcony",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: balcony",
+        "ja": "重要単語：balcony",
+        "ne": "मुख्य शब्द: balcony",
+        "zh": "核心词汇：balcony",
+        "ko": "핵심 단어: balcony"
+      },
+      "meaning": {
+        "en": "a small private outdoor platform attached to an upper-floor unit",
+        "ja": "部屋の外に出られる自分専用のベランダ・バルコニー",
+        "ne": "माथिल्लो तलाको फ्ल्याटबाहिर जोडिएको निजी खुला ठाउँ",
+        "zh": "公寓套内附带的小型私人户外阳台",
+        "ko": "집에 딸려 있는 전용 야외 베란다·발코니"
+      },
+      "scene": "home-living",
+      "seed": 59,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-vp-5",
+      "en": "There's no garage, just permit street parking.",
+      "spokenText": "There's no garage, just permit street parking.",
+      "practiceKind": "vocab",
+      "vocabWord": "street parking",
+      "vocabWordSpoken": "street parking",
+      "vocabShortGloss": {
+        "ja": "路上駐車",
+        "ne": "सडक पार्किङ",
+        "zh": "路边停车",
+        "ko": "거리 주차"
+      },
+      "vocabMeaningEn": "parking along the public street outside instead of an assigned garage spot",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "street parking",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: street parking",
+        "ja": "重要単語：street parking",
+        "ne": "मुख्य शब्द: street parking",
+        "zh": "核心词汇：street parking",
+        "ko": "핵심 단어: street parking"
+      },
+      "meaning": {
+        "en": "parking along the public street outside instead of an assigned garage spot",
+        "ja": "専用駐車場やガレージではなく、建物前の公道に停めるスタイル",
+        "ne": "ग्यारेज वा तोकिएको ठाउँ नभई घरबाहिर सडक छेउमा पार्क गर्ने सुविधा",
+        "zh": "没有专属车库位，而是把车停在门外公共路边",
+        "ko": "지정 차고가 아니라 건물 앞 공용 도로변에 차를 대는 방식"
+      },
+      "scene": "home-living",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-vc-2",
+      "en": "Are heat and water utilities included in the rent?",
+      "spokenText": "Are heat and water utilities included in the rent?",
+      "practiceKind": "vocab",
+      "vocabWord": "utilities included",
+      "vocabWordSpoken": "utilities included",
+      "vocabShortGloss": {
+        "ja": "光熱費込み",
+        "ne": "युटिलिटी समावेश",
+        "zh": "包水电杂费",
+        "ko": "공과금 포함"
+      },
+      "vocabMeaningEn": "monthly bills like water, trash, heat, or electricity covered inside your rent price",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "utilities included",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: utilities included",
+        "ja": "重要単語：utilities included",
+        "ne": "मुख्य शब्द: utilities included",
+        "zh": "核心词汇：utilities included",
+        "ko": "핵심 단어: utilities included"
+      },
+      "meaning": {
+        "en": "monthly bills like water, trash, heat, or electricity covered inside your rent price",
+        "ja": "水道・ゴミ・暖房・電気などの公共料金が家賃に含まれていること",
+        "ne": "पानी, फोहोर, तातो वा बिजुली जस्ता मासिक बिल भाडामै समावेश हुनु",
+        "zh": "房租里已经包含了水费、垃圾费、暖气或电费等公用事业费",
+        "ko": "수도, 쓰레기, 난방, 전기 같은 공과금이 월세에 이미 포함된 조건"
+      },
+      "scene": "home-living",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-vc-1",
+      "en": "Our twelve-month lease starts on June 1st.",
+      "spokenText": "Our twelve month lease starts on June first.",
+      "practiceKind": "vocab",
+      "vocabWord": "lease",
+      "vocabWordSpoken": "lease",
+      "vocabShortGloss": {
+        "ja": "賃貸契約",
+        "ne": "लिज सम्झौता",
+        "zh": "租房合同",
+        "ko": "임대 계약서"
+      },
+      "vocabMeaningEn": "a binding written rental agreement, most commonly for 12 months",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "lease",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: lease",
+        "ja": "重要単語：lease",
+        "ne": "मुख्य शब्द: lease",
+        "zh": "核心词汇：lease",
+        "ko": "핵심 단어: lease"
+      },
+      "meaning": {
+        "en": "a binding written rental agreement, most commonly for 12 months",
+        "ja": "最も一般的な12か月単位の正式な賃貸契約や契約書",
+        "ne": "घर वा फ्ल्याट भाडामा लिँदा गरिने प्रायः १२ महिनाको लिखित सम्झौता",
+        "zh": "具有法律约束力的正式租房协议，最常见租期为12个月",
+        "ko": "보통 12개월 단위로 맺는 공식 주택 임대차 계약"
+      },
+      "scene": "home-living",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-vc-4",
+      "en": "You get your security deposit back after move-out.",
+      "spokenText": "You get your security deposit back after move-out.",
+      "practiceKind": "vocab",
+      "vocabWord": "security deposit",
+      "vocabWordSpoken": "security deposit",
+      "vocabShortGloss": {
+        "ja": "敷金・保証金",
+        "ne": "धरौटी रकम",
+        "zh": "租房押金",
+        "ko": "보증금"
+      },
+      "vocabMeaningEn": "refundable money held against apartment damage, usually one month's rent",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "security deposit",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: security deposit",
+        "ja": "重要単語：security deposit",
+        "ne": "मुख्य शब्द: security deposit",
+        "zh": "核心词汇：security deposit",
+        "ko": "핵심 단어: security deposit"
+      },
+      "meaning": {
+        "en": "refundable money held against apartment damage, usually one month's rent",
+        "ja": "部屋の破損に備えて預け、問題なければ退去後に戻る通常家賃1か月分の敷金",
+        "ne": "क्षतिपूर्तिको सुरक्षाका लागि राखिने र कोठा छोड्दा फिर्ता पाइने धरौटी",
+        "zh": "通常为一个月房租、房屋无损坏时退租后可退还的押金",
+        "ko": "집 파손 대비용으로 맡겨 두고 문제없이 퇴거하면 돌려받는 보증금"
+      },
+      "scene": "home-living",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-vp-9",
+      "en": "There's a $35 application fee per adult.",
+      "spokenText": "There's a thirty-five dollar application fee per adult.",
+      "practiceKind": "vocab",
+      "vocabWord": "application fee",
+      "vocabWordSpoken": "application fee",
+      "vocabShortGloss": {
+        "ja": "申込手数料",
+        "ne": "आवेदन शुल्क",
+        "zh": "申请费",
+        "ko": "신청 수수료"
+      },
+      "vocabMeaningEn": "a small non-refundable charge to process your background and credit check",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "application fee",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: application fee",
+        "ja": "重要単語：application fee",
+        "ne": "मुख्य शब्द: application fee",
+        "zh": "核心词汇：application fee",
+        "ko": "핵심 단어: application fee"
+      },
+      "meaning": {
+        "en": "a small non-refundable charge to process your background and credit check",
+        "ja": "入居審査や信用調査のために申し込む際に払う返金不可の手数料",
+        "ne": "कागजात र क्रेडिट जाँच प्रक्रियाका लागि लाग्ने फिर्ता नहुने शुल्क",
+        "zh": "提交租房申请时用于背景与信用核查的一次性不退还费用",
+        "ko": "입주 심사 및 신용 조회 진행을 위해 내는 환불 불가 수수료"
+      },
+      "scene": "home-living",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-vp-10",
+      "en": "Can I apply with a co-signer if my credit is new?",
+      "spokenText": "Can I apply with a co signer if my credit is new?",
+      "practiceKind": "vocab",
+      "vocabWord": "co-signer",
+      "vocabWordSpoken": "co signer",
+      "vocabShortGloss": {
+        "ja": "連帯保証人",
+        "ne": "सह-हस्ताक्षरकर्ता",
+        "zh": "共同签署担保人",
+        "ko": "공동 보증인"
+      },
+      "vocabMeaningEn": "someone with strong income or credit who backs up your lease",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "co-signer",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: co-signer",
+        "ja": "重要単語：co-signer",
+        "ne": "मुख्य शब्द: co-signer",
+        "zh": "核心词汇：co-signer",
+        "ko": "핵심 단어: co-signer"
+      },
+      "meaning": {
+        "en": "someone with strong income or credit who backs up your lease",
+        "ja": "信用履歴や収入が新しい入居者に代わって家賃支払いを保証する人",
+        "ne": "क्रेडिट नयाँ हुँदा भाडाको जमानी बसिदिने व्यक्ति",
+        "zh": "在租客信用或收入尚浅时为其担保房租的共同签署人",
+        "ko": "신용 기록이 부족할 때 임대료를 함께 보증해 주는 사람"
+      },
+      "scene": "home-living",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-vp-11",
+      "en": "Does the lease let us sublet over the summer?",
+      "spokenText": "Does the lease let us sublet over the summer?",
+      "practiceKind": "vocab",
+      "vocabWord": "sublet",
+      "vocabWordSpoken": "sublet",
+      "vocabShortGloss": {
+        "ja": "転貸・サブレット",
+        "ne": "सबलेट/अरूलाई भाडा",
+        "zh": "转租",
+        "ko": "전대(서브렛)"
+      },
+      "vocabMeaningEn": "renting your apartment out to someone else temporarily before your lease ends",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "sublet",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sublet",
+        "ja": "重要単語：sublet",
+        "ne": "मुख्य शब्द: sublet",
+        "zh": "核心词汇：sublet",
+        "ko": "핵심 단어: sublet"
+      },
+      "meaning": {
+        "en": "renting your apartment out to someone else temporarily before your lease ends",
+        "ja": "契約期間の途中で引っ越す場合などに、別の人に一時的に部屋を貸すこと",
+        "ne": "लिज नसकिँदै अस्थायी रूपमा अर्को व्यक्तिलाई कोठा भाडामा दिनु",
+        "zh": "租约到期前经同意把房子暂时转租给他人居住",
+        "ko": "계약 기간이 끝나기 전에 다른 사람에게 집을 임시로 다시 세주는 것"
+      },
+      "scene": "home-living",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-vc-5",
+      "en": "Attach your two most recent pay stubs.",
+      "spokenText": "Attach your two most recent pay stubs.",
+      "practiceKind": "vocab",
+      "vocabWord": "pay stubs",
+      "vocabWordSpoken": "pay stubs",
+      "vocabShortGloss": {
+        "ja": "給与明細",
+        "ne": "तलब स्लिप",
+        "zh": "工资单",
+        "ko": "급여 명세서"
+      },
+      "vocabMeaningEn": "recent paycheck statements proving steady income for an apartment application",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "pay stubs",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Apartment & Lease",
+        "ja": "内見・契約の単語",
+        "ne": "फ्ल्याट र लिज शब्द",
+        "zh": "看房与租约词",
+        "ko": "집·계약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: pay stubs",
+        "ja": "重要単語：pay stubs",
+        "ne": "मुख्य शब्द: pay stubs",
+        "zh": "核心词汇：pay stubs",
+        "ko": "핵심 단어: pay stubs"
+      },
+      "meaning": {
+        "en": "recent paycheck statements proving steady income for an apartment application",
+        "ja": "入居審査で安定した収入を証明するために提出する直近の給与明細",
+        "ne": "आम्दानी प्रमाणित गर्न पेश गरिने हालैको तलब बुझेको विवरण",
+        "zh": "申请租房时用于证明稳定收入的近期发薪明细单",
+        "ko": "입주 신청 시 소득 증빙으로 제출하는 최근 월급 내역서"
+      },
+      "scene": "home-living",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-p-1",
+      "en": "Which utilities are included in the rent?",
+      "spokenText": "Which utilities are included in the rent?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Water and trash are included, and tenants cover electric and Wi-Fi.",
+        "spokenText": "Water and trash are included, and tenants cover electric and Wi-Fi."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "Checking included utilities, AC, dishwasher & balcony - Base rent rarely covers electricity, gas, and Wi-Fi ($100-$200+ extra per month), so always ask which utilities are included.",
+        "ja": "家賃に含まれる光熱費と、空調・食洗機・バルコニーを確認する（表示の家賃には電気・ガス・Wi-Fi（月100〜200ドル以上）が含まれないことが多いので、最初に必ず確認しましょう。）",
+        "ne": "भाडामा पर्ने युटिलिटी, एसी, डिसवासर र बाल्कोनी सोध्दा (तोकिएको भाडामा प्रायः बिजुली, ग्यास र Wi-Fi (महिनाको $१००-$२००+ अतिरिक्त) नपर्ने हुनाले सधैं सुरुमै सोध्नुहोस्।)",
+        "zh": "询问房租包含的水电网费及空调、洗碗机、阳台（基础房租通常不含电费、燃气和宽带（每月会多出100到200多美元），看房必问包哪些杂费。）",
+        "ko": "월세 포함 공과금과 냉방·식기세척기·발코니 확인하기 (기본 월세에는 전기·가스·Wi-Fi가 빠지는 경우가 많아 어떤 공과금이 포함인지 꼭 확인해야 해요.)"
+      },
+      "meaning": {
+        "en": "Checking included utilities, AC, dishwasher & balcony",
+        "ja": "家賃にはどの光熱費が含まれていますか？",
+        "ne": "भाडामा कुन-कुन युटिलिटी समावेश छन्?",
+        "zh": "房租里包含哪些水电网煤费用？",
+        "ko": "월세에 어떤 공과금이 포함되어 있나요?"
+      },
+      "scene": "home-living",
+      "seed": 68,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l56-p-2",
+      "en": "Does it have central AC, a dishwasher, or a balcony?",
+      "spokenText": "Does it have central A C, a dishwasher, or a balcony?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Water and trash are included, and tenants cover electric and Wi-Fi.",
+        "spokenText": "Water and trash are included, and tenants cover electric and Wi-Fi."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "Checking included utilities, AC, dishwasher & balcony - Base rent rarely covers electricity, gas, and Wi-Fi ($100-$200+ extra per month), so always ask which utilities are included.",
+        "ja": "家賃に含まれる光熱費と、空調・食洗機・バルコニーを確認する（表示の家賃には電気・ガス・Wi-Fi（月100〜200ドル以上）が含まれないことが多いので、最初に必ず確認しましょう。）",
+        "ne": "भाडामा पर्ने युटिलिटी, एसी, डिसवासर र बाल्कोनी सोध्दा (तोकिएको भाडामा प्रायः बिजुली, ग्यास र Wi-Fi (महिनाको $१००-$२००+ अतिरिक्त) नपर्ने हुनाले सधैं सुरुमै सोध्नुहोस्।)",
+        "zh": "询问房租包含的水电网费及空调、洗碗机、阳台（基础房租通常不含电费、燃气和宽带（每月会多出100到200多美元），看房必问包哪些杂费。）",
+        "ko": "월세 포함 공과금과 냉방·식기세척기·발코니 확인하기 (기본 월세에는 전기·가스·Wi-Fi가 빠지는 경우가 많아 어떤 공과금이 포함인지 꼭 확인해야 해요.)"
+      },
+      "meaning": {
+        "en": "Checking included utilities, AC, dishwasher & balcony",
+        "ja": "全館空調（セントラルAC）や食洗機、バルコニーはついていますか？",
+        "ne": "यहाँ सेन्ट्रल एसी, डिसवासर वा बाल्कोनी छ?",
+        "zh": "这套房子有中央空调、洗碗机或阳台吗？",
+        "ko": "중앙 냉방, 식기세척기, 발코니가 있나요?"
+      },
+      "scene": "home-living",
+      "seed": 69,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l56-r-1",
+      "en": "Water and trash are included, and tenants cover electric and Wi-Fi.",
+      "spokenText": "Water and trash are included, and tenants cover electric and Wi-Fi.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Which utilities are included in the rent?\" (Base rent rarely covers electricity, gas, and Wi-Fi ($100-$200+ extra per month), so always ask which utilities are included.)",
+        "ja": "「Which utilities are included in the rent?」と言われたときの返事（表示の家賃には電気・ガス・Wi-Fi（月100〜200ドル以上）が含まれないことが多いので、最初に必ず確認しましょう。）",
+        "ne": "\"Which utilities are included in the rent?\" भन्दा फर्काउने जवाफ (तोकिएको भाडामा प्रायः बिजुली, ग्यास र Wi-Fi (महिनाको $१००-$२००+ अतिरिक्त) नपर्ने हुनाले सधैं सुरुमै सोध्नुहोस्।)",
+        "zh": "当对方说“Which utilities are included in the rent?”时的回应（基础房租通常不含电费、燃气和宽带（每月会多出100到200多美元），看房必问包哪些杂费。）",
+        "ko": "\"Which utilities are included in the rent?\"라고 말을 걸어왔을 때의 대답 (기본 월세에는 전기·가스·Wi-Fi가 빠지는 경우가 많아 어떤 공과금이 포함인지 꼭 확인해야 해요.)"
+      },
+      "meaning": {
+        "en": "Checking included utilities, AC, dishwasher & balcony",
+        "ja": "水道とゴミ回収は込みで、電気とWi-Fiは入居者負担になります。",
+        "ne": "पानी र फोहोर भाडामै पर्छ, बिजुली र Wi-Fi चाहिँ भाडावालले तिर्नुपर्छ।",
+        "zh": "包水和垃圾费，电费与Wi-Fi由租客自己付。",
+        "ko": "수도랑 쓰레기 비용은 포함이고, 전기랑 Wi-Fi는 세입자 부담이에요."
+      },
+      "scene": "home-living",
+      "seed": 70,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l56-r-2",
+      "en": "Yes! Central AC, a dishwasher, and a private balcony out back.",
+      "spokenText": "Yes! Central A C, a dishwasher, and a private balcony out back.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Which utilities are included in the rent?\" (Base rent rarely covers electricity, gas, and Wi-Fi ($100-$200+ extra per month), so always ask which utilities are included.)",
+        "ja": "「Which utilities are included in the rent?」と言われたときの返事（表示の家賃には電気・ガス・Wi-Fi（月100〜200ドル以上）が含まれないことが多いので、最初に必ず確認しましょう。）",
+        "ne": "\"Which utilities are included in the rent?\" भन्दा फर्काउने जवाफ (तोकिएको भाडामा प्रायः बिजुली, ग्यास र Wi-Fi (महिनाको $१००-$२००+ अतिरिक्त) नपर्ने हुनाले सधैं सुरुमै सोध्नुहोस्।)",
+        "zh": "当对方说“Which utilities are included in the rent?”时的回应（基础房租通常不含电费、燃气和宽带（每月会多出100到200多美元），看房必问包哪些杂费。）",
+        "ko": "\"Which utilities are included in the rent?\"라고 말을 걸어왔을 때의 대답 (기본 월세에는 전기·가스·Wi-Fi가 빠지는 경우가 많아 어떤 공과금이 포함인지 꼭 확인해야 해요.)"
+      },
+      "meaning": {
+        "en": "Checking included utilities, AC, dishwasher & balcony",
+        "ja": "はい！全館空調と食洗機があって、裏手に専用バルコニーもありますよ。",
+        "ne": "छ नि! सेन्ट्रल एसी, डिसवासर अनि पछाडि निजी बाल्कोनी छ।",
+        "zh": "有的！中央空调、洗碗机和背面的私人阳台都有。",
+        "ko": "네! 중앙 냉방, 식기세척기, 뒤쪽 전용 발코니까지 다 있어요."
+      },
+      "scene": "home-living",
+      "seed": 71,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l56-p-3",
+      "en": "Is laundry in-unit or shared in the building?",
+      "spokenText": "Is laundry in-unit or shared in the building?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "In-unit laundry is right behind this hall door! Take a look.",
+        "spokenText": "In unit laundry is right behind this hall door! Take a look."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "Checking laundry & street parking - Two biggest daily-life dealbreakers to confirm early on any tour.",
+        "ja": "洗濯機（室内か共用か）と駐車場の条件を確認する（暮らし始めてから後悔しやすい2大ポイントなので、内見の最初に確認しておきましょう。）",
+        "ne": "लुगा धुने मेसिन र पार्किङको अवस्था बुझ्दा (दैनिक जीवनमा सबैभन्दा धेरै फरक पार्ने यी दुई कुरा सुरुमै पक्का गर्नु बुद्धिमानी हुन्छ।)",
+        "zh": "确认洗衣机位置和停车方式（洗衣和停车是日常居住最关键的两项，看房时尽早确认。）",
+        "ko": "세탁기 유무와 거리 주차 조건 확인하기 (입주 후 생활 만족도를 좌우하는 가장 중요한 두 조건이니 미리 확인해 두세요.)"
+      },
+      "meaning": {
+        "en": "Checking laundry & street parking",
+        "ja": "洗濯機・乾燥機は室内ですか、それとも建物内の共用ですか？",
+        "ne": "लुगा धुने मेसिन फ्ल्याटभित्रै छ कि बिल्डिङमा साझा हो?",
+        "zh": "洗烘机是在屋里独立配的，还是楼里共用？",
+        "ko": "세탁기는 집 안에 따로 있나요, 건물 공용인가요?"
+      },
+      "scene": "home-living",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-p-4",
+      "en": "Does it come with a parking spot, or is it street parking?",
+      "spokenText": "Does it come with a parking spot, or is it street parking?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "In-unit laundry is right behind this hall door! Take a look.",
+        "spokenText": "In unit laundry is right behind this hall door! Take a look."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "Checking laundry & street parking - Two biggest daily-life dealbreakers to confirm early on any tour.",
+        "ja": "洗濯機（室内か共用か）と駐車場の条件を確認する（暮らし始めてから後悔しやすい2大ポイントなので、内見の最初に確認しておきましょう。）",
+        "ne": "लुगा धुने मेसिन र पार्किङको अवस्था बुझ्दा (दैनिक जीवनमा सबैभन्दा धेरै फरक पार्ने यी दुई कुरा सुरुमै पक्का गर्नु बुद्धिमानी हुन्छ।)",
+        "zh": "确认洗衣机位置和停车方式（洗衣和停车是日常居住最关键的两项，看房时尽早确认。）",
+        "ko": "세탁기 유무와 거리 주차 조건 확인하기 (입주 후 생활 만족도를 좌우하는 가장 중요한 두 조건이니 미리 확인해 두세요.)"
+      },
+      "meaning": {
+        "en": "Checking laundry & street parking",
+        "ja": "駐車場はついていますか？それとも路上駐車になりますか？",
+        "ne": "यसमा पार्किङको ठाउँ पनि आउँछ कि सडकमा पार्क गर्नुपर्छ?",
+        "zh": "房子自带车位，还是得停路边？",
+        "ko": "지정 주차 자리가 포함되어 있나요, 아니면 거리 주차를 해야 하나요?"
+      },
+      "scene": "home-living",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-r-3",
+      "en": "In-unit laundry is right behind this hall door! Take a look.",
+      "spokenText": "In unit laundry is right behind this hall door! Take a look.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Is laundry in-unit or shared in the building?\" (Two biggest daily-life dealbreakers to confirm early on any tour.)",
+        "ja": "「Is laundry in-unit or shared in the building?」と言われたときの返事（暮らし始めてから後悔しやすい2大ポイントなので、内見の最初に確認しておきましょう。）",
+        "ne": "\"Is laundry in-unit or shared in the building?\" भन्दा फर्काउने जवाफ (दैनिक जीवनमा सबैभन्दा धेरै फरक पार्ने यी दुई कुरा सुरुमै पक्का गर्नु बुद्धिमानी हुन्छ।)",
+        "zh": "当对方说“Is laundry in-unit or shared in the building?”时的回应（洗衣和停车是日常居住最关键的两项，看房时尽早确认。）",
+        "ko": "\"Is laundry in-unit or shared in the building?\"라고 말을 걸어왔을 때의 대답 (입주 후 생활 만족도를 좌우하는 가장 중요한 두 조건이니 미리 확인해 두세요.)"
+      },
+      "meaning": {
+        "en": "Checking laundry & street parking",
+        "ja": "室内ランドリーはこの廊下のドアのすぐ裏にありますよ！見てみてください。",
+        "ne": "इन-युनिट लन्ड्री यो भित्री ढोकाको ठीक पछाडि छ! हेर्नुस् त।",
+        "zh": "室内独立洗烘就在走廊这扇门后面！你可以打开看看。",
+        "ko": "세대 내 전용 세탁기가 바로 이 복도 문 뒤에 있어요! 한번 보세요."
+      },
+      "scene": "home-living",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-r-4",
+      "en": "It's street parking out front, or a garage spot for $150 a month.",
+      "spokenText": "It's street parking out front, or a garage spot for one hundred fifty a month.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Is laundry in-unit or shared in the building?\" (Two biggest daily-life dealbreakers to confirm early on any tour.)",
+        "ja": "「Is laundry in-unit or shared in the building?」と言われたときの返事（暮らし始めてから後悔しやすい2大ポイントなので、内見の最初に確認しておきましょう。）",
+        "ne": "\"Is laundry in-unit or shared in the building?\" भन्दा फर्काउने जवाफ (दैनिक जीवनमा सबैभन्दा धेरै फरक पार्ने यी दुई कुरा सुरुमै पक्का गर्नु बुद्धिमानी हुन्छ।)",
+        "zh": "当对方说“Is laundry in-unit or shared in the building?”时的回应（洗衣和停车是日常居住最关键的两项，看房时尽早确认。）",
+        "ko": "\"Is laundry in-unit or shared in the building?\"라고 말을 걸어왔을 때의 대답 (입주 후 생활 만족도를 좌우하는 가장 중요한 두 조건이니 미리 확인해 두세요.)"
+      },
+      "meaning": {
+        "en": "Checking laundry & street parking",
+        "ja": "基本は前の通りの路上駐車で、ガレージ枠を借りるなら月150ドルです。",
+        "ne": "बाहिर सडक पार्किङ छ, अथवा महिनाको $१५० मा ग्यारेज सिट लिन मिल्छ।",
+        "zh": "平时停门口路边，如果要室内车位每月加150美元。",
+        "ko": "집 앞 거리 주차이고, 실내 차고 자리는 월 150달러에 빌릴 수 있어요."
+      },
+      "scene": "home-living",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-p-5",
+      "en": "Mind if I check the water pressure and open the closets?",
+      "spokenText": "Mind if I check the water pressure and open the closets?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Go right ahead! It's quiet after 9, and pets are welcome for $35 monthly pet rent.",
+        "spokenText": "Go right ahead! It's quiet after nine, and pets are welcome for thirty-five dollars monthly pet rent."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "Testing water pressure, noise & pet rules - Normal, smart tenant checks! Many pet-friendly buildings add $25-$50/month in pet rent.",
+        "ja": "水圧・収納・夜の騒音・ペット規定（ペット家賃）を確かめる（内見ではごく自然なチェック項目です。ペット可でも月25〜50ドルのペット家賃が別にかかる物件が多いです。）",
+        "ne": "पानीको प्रेसर, हल्ला र घरपालुवा जनावरको नियम सोध्दा (यो एकदमै सामान्य जाँच हो। धेरैजसो बिल्डिङमा जनावर राख्दा महिनाको $२५-$५० पेट-रेन्ट थपिन्छ।)",
+        "zh": "测试水压、查看衣柜并询问隔音与宠物规定（这些都是很自然的看房核查。注意很多允许养宠的公寓每月会加收25到50美元宠物费。）",
+        "ko": "수압·옷장·야간 소음 및 반려동물 규정 확인하기 (에이전트도 당연하게 여기는 필수 점검이에요. 반려동물 가능 건물도 월 25~50달러의 펫 렌트비가 붙는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Testing water pressure, noise & pet rules",
+        "ja": "水圧のチェックと、クローゼットの中を見てもいいですか？",
+        "ne": "म पानीको प्रेसर हेर्न र दराजहरू खोलेर हेर्न सक्छु?",
+        "zh": "我能试一下水压、打开衣柜看看吗？",
+        "ko": "수압이랑 옷장 안쪽 좀 확인해 봐도 될까요?"
+      },
+      "scene": "home-living",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-p-6",
+      "en": "How's street noise here at night, and is the building pet-friendly?",
+      "spokenText": "How's street noise here at night, and is the building pet-friendly?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Go right ahead! It's quiet after 9, and pets are welcome for $35 monthly pet rent.",
+        "spokenText": "Go right ahead! It's quiet after nine, and pets are welcome for thirty-five dollars monthly pet rent."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "Testing water pressure, noise & pet rules - Normal, smart tenant checks! Many pet-friendly buildings add $25-$50/month in pet rent.",
+        "ja": "水圧・収納・夜の騒音・ペット規定（ペット家賃）を確かめる（内見ではごく自然なチェック項目です。ペット可でも月25〜50ドルのペット家賃が別にかかる物件が多いです。）",
+        "ne": "पानीको प्रेसर, हल्ला र घरपालुवा जनावरको नियम सोध्दा (यो एकदमै सामान्य जाँच हो। धेरैजसो बिल्डिङमा जनावर राख्दा महिनाको $२५-$५० पेट-रेन्ट थपिन्छ।)",
+        "zh": "测试水压、查看衣柜并询问隔音与宠物规定（这些都是很自然的看房核查。注意很多允许养宠的公寓每月会加收25到50美元宠物费。）",
+        "ko": "수압·옷장·야간 소음 및 반려동물 규정 확인하기 (에이전트도 당연하게 여기는 필수 점검이에요. 반려동물 가능 건물도 월 25~50달러의 펫 렌트비가 붙는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Testing water pressure, noise & pet rules",
+        "ja": "夜間の外の音はどうですか？あとこの建物はペット可ですか？",
+        "ne": "राति सडकको हल्ला कत्तिको आउँछ, अनि घरपालुवा जनावर राख्न पाइन्छ?",
+        "zh": "晚上临街噪音大吗？这栋楼能养宠物吗？",
+        "ko": "밤에 거리 소음은 어떤가요? 그리고 반려동물 가능한 건물인가요?"
+      },
+      "scene": "home-living",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-r-5-chunk1",
+      "en": "Go right ahead!",
+      "spokenText": "Go right ahead!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Mind if I check the water pressure and open the closets?\" (Normal, smart tenant checks! Many pet-friendly buildings add $25-$50/month in pet rent.)",
+        "ja": "「Mind if I check the water pressure and open the closets?」と言われたときの返事（内見ではごく自然なチェック項目です。ペット可でも月25〜50ドルのペット家賃が別にかかる物件が多いです。）",
+        "ne": "\"Mind if I check the water pressure and open the closets?\" भन्दा फर्काउने जवाफ (यो एकदमै सामान्य जाँच हो। धेरैजसो बिल्डिङमा जनावर राख्दा महिनाको $२५-$५० पेट-रेन्ट थपिन्छ।)",
+        "zh": "当对方说“Mind if I check the water pressure and open the closets?”时的回应（这些都是很自然的看房核查。注意很多允许养宠的公寓每月会加收25到50美元宠物费。）",
+        "ko": "\"Mind if I check the water pressure and open the closets?\"라고 말을 걸어왔을 때의 대답 (에이전트도 당연하게 여기는 필수 점검이에요. 반려동물 가능 건물도 월 25~50달러의 펫 렌트비가 붙는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Testing water pressure, noise & pet rules",
+        "ja": "どうぞどうぞ！夜9時以降は静かですし、ペットは月35ドルのペット家賃でOKですよ。",
+        "ne": "अवश्य हेर्नुस्! राति ९ पछि शान्त हुन्छ र महिनाको $३५ पेट-रेन्टमा जनावर राख्न मिल्छ।",
+        "zh": "请便！晚上九点后很安静，养宠物每月另收35美元宠物租金。",
+        "ko": "얼마든지 보세요! 밤 9시 이후론 조용하고, 반려동물은 월 35달러 펫 렌트비만 내면 돼요."
+      },
+      "scene": "home-living",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-r-5-chunk2",
+      "en": "It's quiet after 9, and pets are welcome for $35 monthly pet rent.",
+      "spokenText": "It's quiet after 9, and pets are welcome for $35 monthly pet rent.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Mind if I check the water pressure and open the closets?\" (Normal, smart tenant checks! Many pet-friendly buildings add $25-$50/month in pet rent.)",
+        "ja": "「Mind if I check the water pressure and open the closets?」と言われたときの返事（内見ではごく自然なチェック項目です。ペット可でも月25〜50ドルのペット家賃が別にかかる物件が多いです。）",
+        "ne": "\"Mind if I check the water pressure and open the closets?\" भन्दा फर्काउने जवाफ (यो एकदमै सामान्य जाँच हो। धेरैजसो बिल्डिङमा जनावर राख्दा महिनाको $२५-$५० पेट-रेन्ट थपिन्छ।)",
+        "zh": "当对方说“Mind if I check the water pressure and open the closets?”时的回应（这些都是很自然的看房核查。注意很多允许养宠的公寓每月会加收25到50美元宠物费。）",
+        "ko": "\"Mind if I check the water pressure and open the closets?\"라고 말을 걸어왔을 때의 대답 (에이전트도 당연하게 여기는 필수 점검이에요. 반려동물 가능 건물도 월 25~50달러의 펫 렌트비가 붙는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Testing water pressure, noise & pet rules",
+        "ja": "どうぞどうぞ！夜9時以降は静かですし、ペットは月35ドルのペット家賃でOKですよ。",
+        "ne": "अवश्य हेर्नुस्! राति ९ पछि शान्त हुन्छ र महिनाको $३५ पेट-रेन्टमा जनावर राख्न मिल्छ।",
+        "zh": "请便！晚上九点后很安静，养宠物每月另收35美元宠物租金。",
+        "ko": "얼마든지 보세요! 밤 9시 이후론 조용하고, 반려동물은 월 35달러 펫 렌트비만 내면 돼요."
+      },
+      "scene": "home-living",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-p-7",
+      "en": "What move-in date are you aiming for? Any other questions?",
+      "spokenText": "What move in date are you aiming for? Any other questions?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Ideally June 1st, though we're a little flexible.",
+        "spokenText": "Ideally June first, though we're a little flexible."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "Sharing move-in timing & estimating electric bills - Asking \"how much does electric run?\" uncovers summer AC or winter heating costs right away.",
+        "ja": "入居希望日を伝え、毎月の電気代の目安を聞く（\"how much does electric run?\" と聞くと、夏の冷房や冬の暖房を含めた実際の光熱費感がつかめます。）",
+        "ne": "सर्ने मिति बताउँदा र बिजुली खर्च सोध्दा (\"how much does electric run?\" सोध्दा गर्मीको एसी वा जाडोको हिटरले उठाउने वास्तविक खर्च थाहा हुन्छ।)",
+        "zh": "说明期望入住日期并问清每月大概电费（顺口问“电费大概多少”，能立刻摸清夏天开空调或冬天取暖的真实花费。）",
+        "ko": "희망 입주일 말하고 월평균 전기요금 묻기 (\"how much does electric run?\"이라고 물으면 냉난방비까지 포함한 실제 생활비를 가늠할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Sharing move-in timing & estimating electric bills",
+        "ja": "入居希望日はいつ頃をお考えですか？ほかにご質問はありますか？",
+        "ne": "कुन मितितिर सर्ने सोच बनाउनुभएको छ? अरू केही प्रश्न छ कि?",
+        "zh": "你们打算什么时候入住？还有其他问题吗？",
+        "ko": "언제쯤 입주를 생각하고 계신가요? 다른 궁금한 점 있으세요?"
+      },
+      "scene": "home-living",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-r-6",
+      "en": "Ideally June 1st, though we're a little flexible.",
+      "spokenText": "Ideally June first, though we're a little flexible.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"What move-in date are you aiming for? Any other questions?\" (Asking \"how much does electric run?\" uncovers summer AC or winter heating costs right away.)",
+        "ja": "「What move-in date are you aiming for? Any other questions?」と言われたときの返事（\"how much does electric run?\" と聞くと、夏の冷房や冬の暖房を含めた実際の光熱費感がつかめます。）",
+        "ne": "\"What move-in date are you aiming for? Any other questions?\" भन्दा फर्काउने जवाफ (\"how much does electric run?\" सोध्दा गर्मीको एसी वा जाडोको हिटरले उठाउने वास्तविक खर्च थाहा हुन्छ।)",
+        "zh": "当对方说“What move-in date are you aiming for? Any other questions?”时的回应（顺口问“电费大概多少”，能立刻摸清夏天开空调或冬天取暖的真实花费。）",
+        "ko": "\"What move-in date are you aiming for? Any other questions?\"라고 말을 걸어왔을 때의 대답 (\"how much does electric run?\"이라고 물으면 냉난방비까지 포함한 실제 생활비를 가늠할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Sharing move-in timing & estimating electric bills",
+        "ja": "理想は6月1日ですが、多少の前後は調整できます。",
+        "ne": "सकेसम्म जुन १ तारिख सोच्दै छौँ, तर मिति अलिकति तलमाथि हुन सक्छ।",
+        "zh": "最理想是6月1号入住，不过前后几天也比较灵活。",
+        "ko": "6월 1일이 가장 좋지만 날짜는 조금 조율 가능해요."
+      },
+      "scene": "home-living",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-r-7",
+      "en": "Got it, roughly how much does electric run each month?",
+      "spokenText": "Got it, roughly how much does electric run each month?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Touring an Apartment",
+        "ja": "内見での必須確認",
+        "ne": "फ्ल्याट हेर्दाका प्रश्न",
+        "zh": "看房必问细节",
+        "ko": "집 보러 가서 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"What move-in date are you aiming for? Any other questions?\" (Asking \"how much does electric run?\" uncovers summer AC or winter heating costs right away.)",
+        "ja": "「What move-in date are you aiming for? Any other questions?」と言われたときの返事（\"how much does electric run?\" と聞くと、夏の冷房や冬の暖房を含めた実際の光熱費感がつかめます。）",
+        "ne": "\"What move-in date are you aiming for? Any other questions?\" भन्दा फर्काउने जवाफ (\"how much does electric run?\" सोध्दा गर्मीको एसी वा जाडोको हिटरले उठाउने वास्तविक खर्च थाहा हुन्छ।)",
+        "zh": "当对方说“What move-in date are you aiming for? Any other questions?”时的回应（顺口问“电费大概多少”，能立刻摸清夏天开空调或冬天取暖的真实花费。）",
+        "ko": "\"What move-in date are you aiming for? Any other questions?\"라고 말을 걸어왔을 때의 대답 (\"how much does electric run?\"이라고 물으면 냉난방비까지 포함한 실제 생활비를 가늠할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Sharing move-in timing & estimating electric bills",
+        "ja": "なるほど、電気代は毎月だいたいいくらぐらいかかりますか？",
+        "ne": "बुझें, बिजुलीको बिल चाहिँ महिनामा अन्दाजी कति जति उठ्छ?",
+        "zh": "明白，那电费一个月大概多少钱？",
+        "ko": "알겠어요, 전기요금은 한 달에 대략 얼마나 나오나요?"
+      },
+      "scene": "home-living",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-p-8",
+      "en": "What's due at lease signing besides the security deposit?",
+      "spokenText": "What's due at lease signing besides the security deposit?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Just first month's rent and a $35 application fee.",
+        "spokenText": "Just first month's rent and a thirty-five dollar application fee."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Lease & Application",
+        "ja": "初期費用と入居審査",
+        "ne": "सम्झौता र आवेदन",
+        "zh": "租约费用与申请",
+        "ko": "계약 조건과 심사"
+      },
+      "contextCue": {
+        "en": "Checking upfront signing costs & sublet policy - Clarifies whether lease signing takes first month's rent plus a one-month security deposit and checks sublet flexibility before paying any application fee.",
+        "ja": "契約時に必要な初期費用・申込手数料・サブレット規定を確認する（返金不可の申込手数料を払う前に、契約時の一時金（通常は初月家賃＋敷金1か月分）と転貸の可否を確認できます。）",
+        "ne": "सम्झौता गर्दा लाग्ने सुरुवाती खर्च, शुल्क र सबलेट नियम बुझ्दा (फिर्ता नहुने आवेदन शुल्क तिर्नुअघि नै सुरुवाती खर्च (प्रायः पहिलो महिनाको भाडा र धरौटी) अनि सबलेट नियम प्रस्ट हुन्छ।)",
+        "zh": "确认签约首付费用、申请费以及转租政策（在交不可退还的申请费前，先问清签约首付、押金以及万一搬走能否转租。）",
+        "ko": "계약 초기 비용, 신청 수수료, 서브렛 규정 확인하기 (환불 안 되는 신청 수수료를 내기 전에 계약 초기 비용과 서브렛 가능 여부를 먼저 확인하는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Checking upfront signing costs & sublet policy",
+        "ja": "契約時には、敷金のほかに何の支払いが必要ですか？",
+        "ne": "धरौटीबाहेक लिज साइन गर्दा अरू के-के बुझाउनुपर्छ?",
+        "zh": "签租约的时候，除了押金还需要交哪些费用？",
+        "ko": "리스 계약할 때 보증금 외에 어떤 비용을 내야 하나요?"
+      },
+      "scene": "home-living",
+      "seed": 83,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l56-p-9",
+      "en": "Makes sense - is there an application fee, and what's the policy on subletting?",
+      "spokenText": "Makes sense, is there an application fee, and what's the policy on subletting?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Just first month's rent and a $35 application fee.",
+        "spokenText": "Just first month's rent and a thirty-five dollar application fee."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Lease & Application",
+        "ja": "初期費用と入居審査",
+        "ne": "सम्झौता र आवेदन",
+        "zh": "租约费用与申请",
+        "ko": "계약 조건과 심사"
+      },
+      "contextCue": {
+        "en": "Checking upfront signing costs & sublet policy - Clarifies whether lease signing takes first month's rent plus a one-month security deposit and checks sublet flexibility before paying any application fee.",
+        "ja": "契約時に必要な初期費用・申込手数料・サブレット規定を確認する（返金不可の申込手数料を払う前に、契約時の一時金（通常は初月家賃＋敷金1か月分）と転貸の可否を確認できます。）",
+        "ne": "सम्झौता गर्दा लाग्ने सुरुवाती खर्च, शुल्क र सबलेट नियम बुझ्दा (फिर्ता नहुने आवेदन शुल्क तिर्नुअघि नै सुरुवाती खर्च (प्रायः पहिलो महिनाको भाडा र धरौटी) अनि सबलेट नियम प्रस्ट हुन्छ।)",
+        "zh": "确认签约首付费用、申请费以及转租政策（在交不可退还的申请费前，先问清签约首付、押金以及万一搬走能否转租。）",
+        "ko": "계약 초기 비용, 신청 수수료, 서브렛 규정 확인하기 (환불 안 되는 신청 수수료를 내기 전에 계약 초기 비용과 서브렛 가능 여부를 먼저 확인하는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Checking upfront signing costs & sublet policy",
+        "ja": "なるほど、申込手数料はかかりますか？あとサブレット（転貸）の規定はどうなっていますか？",
+        "ne": "बुझें - आवेदन शुल्क लाग्छ कि, अनि अरूलाई सबलेट गर्ने नियम के छ?",
+        "zh": "明白了，有申请费吗？另外你们对转租有什么规定？",
+        "ko": "알겠어요, 신청 수수료가 있나요? 그리고 서브렛 규정은 어떻게 되나요?"
+      },
+      "scene": "home-living",
+      "seed": 84,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l56-r-8",
+      "en": "Just first month's rent and a $35 application fee.",
+      "spokenText": "Just first month's rent and a thirty-five dollar application fee.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Lease & Application",
+        "ja": "初期費用と入居審査",
+        "ne": "सम्झौता र आवेदन",
+        "zh": "租约费用与申请",
+        "ko": "계약 조건과 심사"
+      },
+      "contextCue": {
+        "en": "When someone says \"What's due at lease signing besides the security deposit?\" (Clarifies whether lease signing takes first month's rent plus a one-month security deposit and checks sublet flexibility before paying any application fee.)",
+        "ja": "「What's due at lease signing besides the security deposit?」と言われたときの返事（返金不可の申込手数料を払う前に、契約時の一時金（通常は初月家賃＋敷金1か月分）と転貸の可否を確認できます。）",
+        "ne": "\"What's due at lease signing besides the security deposit?\" भन्दा फर्काउने जवाफ (फिर्ता नहुने आवेदन शुल्क तिर्नुअघि नै सुरुवाती खर्च (प्रायः पहिलो महिनाको भाडा र धरौटी) अनि सबलेट नियम प्रस्ट हुन्छ।)",
+        "zh": "当对方说“What's due at lease signing besides the security deposit?”时的回应（在交不可退还的申请费前，先问清签约首付、押金以及万一搬走能否转租。）",
+        "ko": "\"What's due at lease signing besides the security deposit?\"라고 말을 걸어왔을 때의 대답 (환불 안 되는 신청 수수료를 내기 전에 계약 초기 비용과 서브렛 가능 여부를 먼저 확인하는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Checking upfront signing costs & sublet policy",
+        "ja": "初月の家賃と、35ドルの申込手数料だけです。",
+        "ne": "पहिलो महिनाको भाडा र $३५ आवेदन शुल्क मात्र लाग्छ।",
+        "zh": "只需要首月房租外加35美元申请费。",
+        "ko": "첫 달 월세랑 신청 수수료 35달러만 내시면 돼요."
+      },
+      "scene": "home-living",
+      "seed": 85,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l56-r-9",
+      "en": "You can sublet anytime with written landlord approval.",
+      "spokenText": "You can sublet anytime with written landlord approval.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Lease & Application",
+        "ja": "初期費用と入居審査",
+        "ne": "सम्झौता र आवेदन",
+        "zh": "租约费用与申请",
+        "ko": "계약 조건과 심사"
+      },
+      "contextCue": {
+        "en": "When someone says \"What's due at lease signing besides the security deposit?\" (Clarifies whether lease signing takes first month's rent plus a one-month security deposit and checks sublet flexibility before paying any application fee.)",
+        "ja": "「What's due at lease signing besides the security deposit?」と言われたときの返事（返金不可の申込手数料を払う前に、契約時の一時金（通常は初月家賃＋敷金1か月分）と転貸の可否を確認できます。）",
+        "ne": "\"What's due at lease signing besides the security deposit?\" भन्दा फर्काउने जवाफ (फिर्ता नहुने आवेदन शुल्क तिर्नुअघि नै सुरुवाती खर्च (प्रायः पहिलो महिनाको भाडा र धरौटी) अनि सबलेट नियम प्रस्ट हुन्छ।)",
+        "zh": "当对方说“What's due at lease signing besides the security deposit?”时的回应（在交不可退还的申请费前，先问清签约首付、押金以及万一搬走能否转租。）",
+        "ko": "\"What's due at lease signing besides the security deposit?\"라고 말을 걸어왔을 때의 대답 (환불 안 되는 신청 수수료를 내기 전에 계약 초기 비용과 서브렛 가능 여부를 먼저 확인하는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Checking upfront signing costs & sublet policy",
+        "ja": "オーナーの書面による許可があれば、いつでもサブレット可能ですよ。",
+        "ne": "घरधनीको लिखित अनुमति लिएर जुनसुकै बेला सबलेट गर्न मिल्छ।",
+        "zh": "只要房东书面同意，随时都可以转租。",
+        "ko": "집주인의 서면 승인만 받으면 언제든 서브렛할 수 있어요."
+      },
+      "scene": "home-living",
+      "seed": 86,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l56-p-10",
+      "en": "What documents do you need with the application - pay stubs or an offer letter?",
+      "spokenText": "What documents do you need with the application, pay stubs or an offer letter?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes! Your offer letter plus recent pay stubs works great.",
+        "spokenText": "Yes! Your offer letter plus recent pay stubs works great."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Lease & Application",
+        "ja": "初期費用と入居審査",
+        "ne": "सम्झौता र आवेदन",
+        "zh": "租约费用与申请",
+        "ko": "계약 조건과 심사"
+      },
+      "contextCue": {
+        "en": "Clarifying income docs & applying without local credit - When you don't have local credit yet, offering a job offer letter, bank statements, or a co-signer (guarantor) is the standard way to get approved.",
+        "ja": "収入証明書類の確認と、現地クレジット履歴がない場合の代替策を提案する（現地のクレジット履歴がまだなくても、採用通知書（offer letter）、銀行明細、または連帯保証人（co-signer / guarantor）を出すのが定番の審査通過ルートです。）",
+        "ne": "कागजात बुझ्दा र स्थानीय क्रेडिट नहुँदा अफर लेटर वा को-साइनर सोध्दा (स्थानीय क्रेडिट हिस्ट्री नहुँदा जब अफर लेटर, बैंक स्टेटमेन्ट वा को-साइनर (guarantor) देखाउनु स्वीकृत हुने सामान्य तरिका हो।)",
+        "zh": "核实收入证明材料并在无本地信用分时提出替代方案（还没有本地信用记录时，出示工作录用通知书、银行流水或提供共同担保人是通过租房审核的标准做法。）",
+        "ko": "소득 증빙 서류 묻고 현지 신용점수 없을 때 대안 제시하기 (아직 현지 신용 기록이 없다면 채용 오퍼 레터, 은행 명세서, 공동 보증인(개런터)을 제시해 승인받는 게 일반적이에요.)"
+      },
+      "meaning": {
+        "en": "Clarifying income docs & applying without local credit",
+        "ja": "申し込みにはどの書類が必要ですか？給与明細か、採用通知書でしょうか？",
+        "ne": "आवेदनसँग के-के कागजात चाहिन्छ - पे-स्टब कि जब अफर लेटर?",
+        "zh": "提交申请需要附什么材料，工资单还是录用通知书？",
+        "ko": "신청할 때 어떤 서류가 필요한가요? 급여 명세서나 오퍼 레터면 되나요?"
+      },
+      "scene": "home-living",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-p-11-chunk1",
+      "en": "I just moved here without a credit score.",
+      "spokenText": "I just moved here without a credit score.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes! Your offer letter plus recent pay stubs works great.",
+        "spokenText": "Yes! Your offer letter plus recent pay stubs works great."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Lease & Application",
+        "ja": "初期費用と入居審査",
+        "ne": "सम्झौता र आवेदन",
+        "zh": "租约费用与申请",
+        "ko": "계약 조건과 심사"
+      },
+      "contextCue": {
+        "en": "Clarifying income docs & applying without local credit - When you don't have local credit yet, offering a job offer letter, bank statements, or a co-signer (guarantor) is the standard way to get approved.",
+        "ja": "収入証明書類の確認と、現地クレジット履歴がない場合の代替策を提案する（現地のクレジット履歴がまだなくても、採用通知書（offer letter）、銀行明細、または連帯保証人（co-signer / guarantor）を出すのが定番の審査通過ルートです。）",
+        "ne": "कागजात बुझ्दा र स्थानीय क्रेडिट नहुँदा अफर लेटर वा को-साइनर सोध्दा (स्थानीय क्रेडिट हिस्ट्री नहुँदा जब अफर लेटर, बैंक स्टेटमेन्ट वा को-साइनर (guarantor) देखाउनु स्वीकृत हुने सामान्य तरिका हो।)",
+        "zh": "核实收入证明材料并在无本地信用分时提出替代方案（还没有本地信用记录时，出示工作录用通知书、银行流水或提供共同担保人是通过租房审核的标准做法。）",
+        "ko": "소득 증빙 서류 묻고 현지 신용점수 없을 때 대안 제시하기 (아직 현지 신용 기록이 없다면 채용 오퍼 레터, 은행 명세서, 공동 보증인(개런터)을 제시해 승인받는 게 일반적이에요.)"
+      },
+      "meaning": {
+        "en": "Clarifying income docs & applying without local credit",
+        "ja": "引っ越したばかりでクレジットスコアがないのですが、代わりに採用通知書や連帯保証人でも申し込めますか？",
+        "ne": "म भर्खरै सरेकोले क्रेडिट स्कोर छैन - क्रेडिटको सट्टा जब अफर लेटर वा को-साइनर चल्छ?",
+        "zh": "我刚搬来还没有信用分，没有信用记录的话接受工作录用通知书或共同担保人吗？",
+        "ko": "막 이사 와서 아직 신용점수가 없는데, 신용 대신 채용 오퍼 레터나 공동 보증인도 가능할까요?"
+      },
+      "scene": "home-living",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-p-11-chunk2",
+      "en": "Do you accept a job offer letter or a co-signer instead of credit?",
+      "spokenText": "Do you accept a job offer letter or a co-signer instead of credit?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Lease & Application",
+        "ja": "初期費用と入居審査",
+        "ne": "सम्झौता र आवेदन",
+        "zh": "租约费用与申请",
+        "ko": "계약 조건과 심사"
+      },
+      "contextCue": {
+        "en": "Clarifying income docs & applying without local credit - When you don't have local credit yet, offering a job offer letter, bank statements, or a co-signer (guarantor) is the standard way to get approved.",
+        "ja": "収入証明書類の確認と、現地クレジット履歴がない場合の代替策を提案する（現地のクレジット履歴がまだなくても、採用通知書（offer letter）、銀行明細、または連帯保証人（co-signer / guarantor）を出すのが定番の審査通過ルートです。）",
+        "ne": "कागजात बुझ्दा र स्थानीय क्रेडिट नहुँदा अफर लेटर वा को-साइनर सोध्दा (स्थानीय क्रेडिट हिस्ट्री नहुँदा जब अफर लेटर, बैंक स्टेटमेन्ट वा को-साइनर (guarantor) देखाउनु स्वीकृत हुने सामान्य तरिका हो।)",
+        "zh": "核实收入证明材料并在无本地信用分时提出替代方案（还没有本地信用记录时，出示工作录用通知书、银行流水或提供共同担保人是通过租房审核的标准做法。）",
+        "ko": "소득 증빙 서류 묻고 현지 신용점수 없을 때 대안 제시하기 (아직 현지 신용 기록이 없다면 채용 오퍼 레터, 은행 명세서, 공동 보증인(개런터)을 제시해 승인받는 게 일반적이에요.)"
+      },
+      "meaning": {
+        "en": "Clarifying income docs & applying without local credit",
+        "ja": "引っ越したばかりでクレジットスコアがないのですが、代わりに採用通知書や連帯保証人でも申し込めますか？",
+        "ne": "म भर्खरै सरेकोले क्रेडिट स्कोर छैन - क्रेडिटको सट्टा जब अफर लेटर वा को-साइनर चल्छ?",
+        "zh": "我刚搬来还没有信用分，没有信用记录的话接受工作录用通知书或共同担保人吗？",
+        "ko": "막 이사 와서 아직 신용점수가 없는데, 신용 대신 채용 오퍼 레터나 공동 보증인도 가능할까요?"
+      },
+      "scene": "home-living",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-r-10",
+      "en": "Yes! Your offer letter plus recent pay stubs works great.",
+      "spokenText": "Yes! Your offer letter plus recent pay stubs works great.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Lease & Application",
+        "ja": "初期費用と入居審査",
+        "ne": "सम्झौता र आवेदन",
+        "zh": "租约费用与申请",
+        "ko": "계약 조건과 심사"
+      },
+      "contextCue": {
+        "en": "When someone says \"What documents do you need with the application - pay stubs or an offer letter?\" (When you don't have local credit yet, offering a job offer letter, bank statements, or a co-signer (guarantor) is the standard way to get approved.)",
+        "ja": "「What documents do you need with the application - pay stubs or an offer letter?」と言われたときの返事（現地のクレジット履歴がまだなくても、採用通知書（offer letter）、銀行明細、または連帯保証人（co-signer / guarantor）を出すのが定番の審査通過ルートです。）",
+        "ne": "\"What documents do you need with the application - pay stubs or an offer letter?\" भन्दा फर्काउने जवाफ (स्थानीय क्रेडिट हिस्ट्री नहुँदा जब अफर लेटर, बैंक स्टेटमेन्ट वा को-साइनर (guarantor) देखाउनु स्वीकृत हुने सामान्य तरिका हो।)",
+        "zh": "当对方说“What documents do you need with the application - pay stubs or an offer letter?”时的回应（还没有本地信用记录时，出示工作录用通知书、银行流水或提供共同担保人是通过租房审核的标准做法。）",
+        "ko": "\"What documents do you need with the application - pay stubs or an offer letter?\"라고 말을 걸어왔을 때의 대답 (아직 현지 신용 기록이 없다면 채용 오퍼 레터, 은행 명세서, 공동 보증인(개런터)을 제시해 승인받는 게 일반적이에요.)"
+      },
+      "meaning": {
+        "en": "Clarifying income docs & applying without local credit",
+        "ja": "はい！採用通知書と直近の給与明細でばっちりですよ。",
+        "ne": "मिल्छ नि! तपाईंको अफर लेटर र हालैको पे-स्टब भए पुग्छ।",
+        "zh": "可以！录用通知书加上近期工资单完全没问题。",
+        "ko": "네! 채용 오퍼 레터랑 최근 급여 명세서면 충분해요."
+      },
+      "scene": "home-living",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-r-11",
+      "en": "A co-signer or guarantor with local credit works, or two months of bank statements.",
+      "spokenText": "A co signer or guarantor with local credit works, or two months of bank statements.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Lease & Application",
+        "ja": "初期費用と入居審査",
+        "ne": "सम्झौता र आवेदन",
+        "zh": "租约费用与申请",
+        "ko": "계약 조건과 심사"
+      },
+      "contextCue": {
+        "en": "When someone says \"What documents do you need with the application - pay stubs or an offer letter?\" (When you don't have local credit yet, offering a job offer letter, bank statements, or a co-signer (guarantor) is the standard way to get approved.)",
+        "ja": "「What documents do you need with the application - pay stubs or an offer letter?」と言われたときの返事（現地のクレジット履歴がまだなくても、採用通知書（offer letter）、銀行明細、または連帯保証人（co-signer / guarantor）を出すのが定番の審査通過ルートです。）",
+        "ne": "\"What documents do you need with the application - pay stubs or an offer letter?\" भन्दा फर्काउने जवाफ (स्थानीय क्रेडिट हिस्ट्री नहुँदा जब अफर लेटर, बैंक स्टेटमेन्ट वा को-साइनर (guarantor) देखाउनु स्वीकृत हुने सामान्य तरिका हो।)",
+        "zh": "当对方说“What documents do you need with the application - pay stubs or an offer letter?”时的回应（还没有本地信用记录时，出示工作录用通知书、银行流水或提供共同担保人是通过租房审核的标准做法。）",
+        "ko": "\"What documents do you need with the application - pay stubs or an offer letter?\"라고 말을 걸어왔을 때의 대답 (아직 현지 신용 기록이 없다면 채용 오퍼 레터, 은행 명세서, 공동 보증인(개런터)을 제시해 승인받는 게 일반적이에요.)"
+      },
+      "meaning": {
+        "en": "Clarifying income docs & applying without local credit",
+        "ja": "現地クレジットのある連帯保証人（コーサイナー／ギャランター）、または2か月分の銀行明細でも大丈夫です。",
+        "ne": "क्रेडिट भएको को-साइनर वा ग्यारेन्टर, अथवा दुई महिनाको बैंक स्टेटमेन्ट भए पनि हुन्छ।",
+        "zh": "有本地信用的共同担保人，或者提供两个月的银行流水也可以。",
+        "ko": "현지 신용이 있는 공동 보증인(개런터)이나 두 달 치 은행 거래 내역서도 괜찮아요."
+      },
+      "scene": "home-living",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-p-12",
+      "en": "Good to know! Could you email me the application link?",
+      "spokenText": "Good to know! Could you email me the application link?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Definitely! I'll email the portal link over right now.",
+        "spokenText": "Definitely! I'll email the portal link over right now."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Lease & Application",
+        "ja": "初期費用と入居審査",
+        "ne": "सम्झौता र आवेदन",
+        "zh": "租约费用与申请",
+        "ko": "계약 조건과 심사"
+      },
+      "contextCue": {
+        "en": "Moving fast on a competitive apartment - Asking for the portal link on the spot lets you upload documents the same evening before another applicant grabs the unit.",
+        "ja": "気に入った部屋にその場で申込リンクを送ってもらう（内見の場でオンライン申込リンクをもらっておけば、他の人に取られる前にその日の夜のうちに書類を提出できます。）",
+        "ne": "मन परेको फ्ल्याट नउम्कियोस् भनी तुरुन्त आवेदन लिंक माग्दा (त्यहीँ इमेलमा लिंक मगाउँदा अरूले लिनुअघि नै बेलुकै कागजात अपलोड गर्न पाइन्छ।)",
+        "zh": "看中抢手房源后请中介马上发申请链接（当场要到网申链接，当天晚上就能上传材料锁定心仪房源。）",
+        "ko": "마음에 드는 매물 신청 링크 바로 요청하기 (현장에서 바로 신청 링크를 받아 두면 다른 사람이 채가기 전에 그날 저녁 바로 서류를 올릴 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Moving fast on a competitive apartment",
+        "ja": "教えていただきありがとうございます！申込リンクをメールで送っていただけますか？",
+        "ne": "थाहा पाउँदा राम्रो भयो! के मलाई आवेदन दिने लिंक इमेल गरिदिनुहुन्छ?",
+        "zh": "多谢告知！你能把申请链接发到我邮箱吗？",
+        "ko": "알려 주셔서 감사해요! 입주 신청 링크를 이메일로 보내 주실 수 있나요?"
+      },
+      "scene": "home-living",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l56-r-12",
+      "en": "Definitely! I'll email the portal link over right now.",
+      "spokenText": "Definitely! I'll email the portal link over right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Lease & Application",
+        "ja": "初期費用と入居審査",
+        "ne": "सम्झौता र आवेदन",
+        "zh": "租约费用与申请",
+        "ko": "계약 조건과 심사"
+      },
+      "contextCue": {
+        "en": "When someone says \"Good to know! Could you email me the application link?\" (Asking for the portal link on the spot lets you upload documents the same evening before another applicant grabs the unit.)",
+        "ja": "「Good to know! Could you email me the application link?」と言われたときの返事（内見の場でオンライン申込リンクをもらっておけば、他の人に取られる前にその日の夜のうちに書類を提出できます。）",
+        "ne": "\"Good to know! Could you email me the application link?\" भन्दा फर्काउने जवाफ (त्यहीँ इमेलमा लिंक मगाउँदा अरूले लिनुअघि नै बेलुकै कागजात अपलोड गर्न पाइन्छ।)",
+        "zh": "当对方说“Good to know! Could you email me the application link?”时的回应（当场要到网申链接，当天晚上就能上传材料锁定心仪房源。）",
+        "ko": "\"Good to know! Could you email me the application link?\"라고 말을 걸어왔을 때의 대답 (현장에서 바로 신청 링크를 받아 두면 다른 사람이 채가기 전에 그날 저녁 바로 서류를 올릴 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Moving fast on a competitive apartment",
+        "ja": "もちろんです！申込ページのリンクを今すぐメールしますね。",
+        "ne": "अवश्य! म अहिल्यै आवेदन पोर्टलको लिंक इमेल गरिदिन्छु।",
+        "zh": "没问题！我马上把网申链接发你邮箱。",
+        "ko": "물론이죠! 지금 바로 신청 포털 링크 이메일로 보내 드릴게요."
+      },
+      "scene": "home-living",
+      "seed": 93,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l56-q1",
+      "prompt": {
+        "en": "During an apartment walkthrough, you want to uncover whether water, heat, gas, or trash are covered in the monthly rent. What do you ask?",
+        "ja": "アパートの内見中、水道・暖房・ガス・ゴミ回収などが毎月の家賃に含まれているか確認したいとき何と聞きますか？",
+        "ne": "अपार्टमेन्ट हेर्दा पानी, तातोपानी, ग्यास वा फोहोरको पैसा मासिक भाडामै पर्छ कि पर्दैन भनी थाहा पाउन के सोध्नुहुन्छ?",
+        "zh": "看房时，你想搞清楚水费、暖气、燃气或垃圾费是不是包在月租里，该怎么问？",
+        "ko": "집을 둘러보면서 수도, 난방, 가스, 쓰레기 비용이 월세에 포함되는지 확인하고 싶을 때 뭐라고 물어볼까요?"
+      },
+      "options": [
+        "Which utilities are included in the rent?",
+        "How's street noise here at night?",
+        "What's the policy on subletting?",
+        "Thanks! The natural light in here is great."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Base rent rarely covers every monthly bill, so \"Which utilities are included in the rent?\" reveals extra costs before you sign.",
+        "ja": "家賃にすべての光熱費が含まれることは少ないため、「Which utilities are included in the rent?」と聞いて毎月の実質負担を把握しましょう。",
+        "ne": "आधारभूत भाडामा सबै बिल नपर्ने हुनाले सम्झौता गर्नुअघि \"Which utilities are included in the rent?\" सोध्दा वास्तविक मासिक खर्च थाहा हुन्छ।",
+        "zh": "基础房租很少全包杂费，问一句“Which utilities are included in the rent?”能帮你提前算清真实月开销。",
+        "ko": "기본 월세에 모든 공과금이 포함되지는 않으므로 \"Which utilities are included in the rent?\"라고 물어 추가 고정비를 꼭 확인하세요."
+      }
+    },
+    {
+      "id": "l56-q2",
+      "prompt": {
+        "en": "The leasing agent explains, \"Water and trash are included, and tenants cover electric and Wi-Fi.\" What is a smart follow-up to estimate your monthly budget?",
+        "ja": "仲介担当者から「Water and trash are included, and tenants cover electric and Wi-Fi.」と説明されました。毎月の予算を見積もるために、続けて何と聞きますか？",
+        "ne": "एजेन्टले \"Water and trash are included, and tenants cover electric and Wi-Fi.\" भने। मासिक खर्चको अन्दाज गर्न के प्रश्न थप्नु बुद्धिमानी हुन्छ?",
+        "zh": "中介说：“Water and trash are included, and tenants cover electric and Wi-Fi.” 为了估算每月总预算，接着问哪句最聪明？",
+        "ko": "에이전트가 \"Water and trash are included, and tenants cover electric and Wi-Fi.\"라고 설명해요. 한 달 생활비를 가늠해 보려면 어떻게 되물을까요?"
+      },
+      "options": [
+        "Turn the electric off right now.",
+        "Ideally June 1st, though we're flexible.",
+        "Got it - roughly how much does electric run?",
+        "Mind if I open the closets?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Roughly how much does electric run?\" is the natural idiom for asking how much a bill typically costs per month.",
+        "ja": "「roughly how much does electric run?（電気代は大体いくらかかりますか？）」は、毎月の光熱費の相場を聞くとても自然な表現です。",
+        "ne": "कुनै बिल महिनाको कति जति आउँछ भनी सोध्न \"roughly how much does electric run?\" एकदमै स्वाभाविक अंग्रेजी अभिव्यक्ति हो।",
+        "zh": "“roughly how much does electric run?”是询问某项账单每月大概花多少钱的地道口语。",
+        "ko": "\"roughly how much does electric run?\"은 한 달 전기세가 대략 어느 정도 나오는지 묻는 아주 자연스러운 구어 표현이에요."
+      }
+    },
+    {
+      "id": "l56-q3",
+      "prompt": {
+        "en": "You don't see a washer or dryer in the kitchen or hallway, so you want to check whether the apartment has its own machines or a basement laundry room. What do you ask?",
+        "ja": "キッチンや廊下に洗濯機が見当たらないため、部屋の中に専用の洗濯機があるのか建物共用なのか確認したいです。何と聞きますか？",
+        "ne": "भान्सा वा भित्र कतै मेसिन नदेखिएपछि लुगा धुने मेसिन फ्ल्याटभित्रै छ कि बिल्डिङमा साझा हो भनी कसरी सोध्नुहुन्छ?",
+        "zh": "你在厨房和走廊没看到洗衣机，想确认是屋里自带洗烘还是整栋楼共用洗衣房，该怎么问？",
+        "ko": "주방이나 복도에 세탁기가 안 보여서 세대 내 전용인지 건물 공용 세탁실인지 물어보고 싶어요. 뭐라고 할까요?"
+      },
+      "options": [
+        "Where do tenants wash clothes in this neighborhood?",
+        "Is the building pet-friendly?",
+        "Does it come with a parking spot?",
+        "Is laundry in-unit or shared in the building?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"In-unit\" vs. \"shared in the building\" are the two standard rental terms for apartment laundry.",
+        "ja": "アパート探しでは室内設置を「in-unit」、建物内の共用ランドリーを「shared in the building」と呼び分けます。",
+        "ne": "कोठा खोज्दा फ्ल्याटभित्रकै मेसिनलाई \"in-unit\" र साझा मेसिनलाई \"shared in the building\" भनिन्छ।",
+        "zh": "租房时，“in-unit”指套内独立洗烘，“shared in the building”指楼内共用洗衣房。",
+        "ko": "집을 구할 때 세대 내 전용은 \"in-unit\", 건물 공용 세탁실은 \"shared in the building\"이라고 표현해요."
+      }
+    },
+    {
+      "id": "l56-q4",
+      "prompt": {
+        "en": "You recently moved from abroad for a new job and don't have a local credit score yet. Before paying a non-refundable application fee, what should you ask the leasing agent?",
+        "ja": "新しい仕事のために海外から引っ越してきたばかりで、まだ現地のクレジットスコアがありません。返金不可の申込手数料を払う前に、担当者に何を確認すべきですか？",
+        "ne": "नयाँ जागिरका लागि विदेशबाट भर्खरै आउनुभएकोले तपाईंसँग स्थानीय क्रेडिट स्कोर छैन। फिर्ता नहुने आवेदन शुल्क तिर्नुअघि एजेन्टलाई के सोध्नुपर्छ?",
+        "zh": "你刚从海外搬来入职新工作，还没有本地信用分。在交不退还的申请费之前，应该先问中介什么？",
+        "ko": "새 직장 때문에 해외에서 갓 이주해 아직 현지 신용점수가 없어요. 환불 안 되는 신청 수수료를 내기 전에 에이전트에게 무엇을 물어봐야 할까요?"
+      },
+      "options": [
+        "Can I live here without any paperwork?",
+        "Since I just moved here and don't have a credit score yet, do you accept a job offer letter or a guarantor?",
+        "Mind if I check the water pressure?",
+        "Water and trash are included in my credit score."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Proactively offering a job offer letter, bank statements, or a guarantor is the standard way newcomers get approved without local credit history.",
+        "ja": "現地のクレジット履歴がない場合でも、採用通知書（job offer letter）や銀行残高証明、連帯保証人（guarantor）で審査に通る物件が多いため、事前確認が鉄則です。",
+        "ne": "स्थानीय क्रेडिट नहुँदा जब अफर लेटर, बैंक स्टेटमेन्ट वा ग्यारेन्टर देखाएर पास हुने चलन छ, त्यसैले पहिले नै सोध्दा शुल्क खेर जाँदैन।",
+        "zh": "没有本地信用记录时，主动提出提供录用通知书、银行流水或担保人是最稳妥的标准通关方式。",
+        "ko": "현지 신용 기록이 없을 때는 채용 오퍼 레터나 보증인(guarantor)으로 심사받는 것이 정석이므로 신청비 결제 전에 미리 확인하는 게 좋아요."
+      }
+    },
+    {
+      "id": "l56-q5",
+      "prompt": {
+        "en": "As you finish the tour, the agent says, \"We have a few tours today, so if you're interested I'd apply tonight.\" You love the apartment and want to apply online. What do you say?",
+        "ja": "内見の終わりに担当者から「We have a few tours today, so if you're interested I'd apply tonight.」と言われました。部屋が気に入り、オンラインで申し込みたいとき何と言いますか？",
+        "ne": "फ्ल्याट हेरेर सकिने बेला एजेन्टले \"We have a few tours today, so if you're interested I'd apply tonight.\" भने। तपाईंलाई ठाउँ मन पर्यो र अनलाइन फारम भर्न मन छ भने के भन्नुहुन्छ?",
+        "zh": "看完房准备走时，中介说：“We have a few tours today, so if you're interested I'd apply tonight.” 你很中意这套房，想线上提交申请，怎么说？",
+        "ko": "투어를 마칠 무렵 에이전트가 \"We have a few tours today, so if you're interested I'd apply tonight.\"라고 말해요. 집이 마음에 들어 온라인으로 신청하고 싶다면 뭐라고 할까요?"
+      },
+      "options": [
+        "Good to know! Could you email me the application link?",
+        "It's a 12-month lease with a security deposit.",
+        "How's street noise here at night?",
+        "No thanks, I want to cancel before it auto-renews."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Good to know! Could you email me the application link?\" shows warm interest and gets the portal link in your inbox right away.",
+        "ja": "「Good to know! Could you email me the application link?」と返せば、前向きな意欲が伝わり、帰宅後すぐにオンラインで申し込めます。",
+        "ne": "\"Good to know! Could you email me the application link?\" भन्नाले तपाईं इच्छुक हुनुहुन्छ भन्ने देखिन्छ र तुरुन्तै इमेलमा लिंक आइपुग्छ।",
+        "zh": "说“Good to know! Could you email me the application link?”既表达了意向，又能马上拿到网申入口。",
+        "ko": "\"Good to know! Could you email me the application link?\"라고 답하면 호감도 전하면서 바로 신청 링크를 받아 볼 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 55,
+    "title": "Billing Mistakes, Fraud Alerts & Disputing Charges",
+    "localizedTitle": {
+      "en": "Billing Mistakes, Fraud Alerts & Disputing Charges",
+      "ja": "二重請求・不正利用アラート・チャージバック",
+      "ne": "बिलको गल्ती, फ्रड अलर्ट र गलत शुल्कको उजुरी",
+      "zh": "账单出错、盗刷警报与消费争议申诉",
+      "ko": "중복 결제, 부정 사용 알림 및 결제 이의 신청"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 57,
+    "title": "Move-In Day, Condition Checklists & Wi-Fi Setup",
+    "localizedTitle": {
+      "en": "Move-In Day, Condition Checklists & Wi-Fi Setup",
+      "ja": "入居初日・室内チェックシート・Wi-Fi設定",
+      "ne": "डेरा सर्ने दिन, कोठाको अवस्था जाँच्ने फारम र Wi-Fi जडान",
+      "zh": "搬家入住日、房屋状况检查表与安装Wi-Fi",
+      "ko": "이사 첫날, 입주 상태 점검표 작성 및 Wi-Fi 설치"
+    }
+  }
+}

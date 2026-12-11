@@ -1,0 +1,3037 @@
+{
+  "lessonNumber": 100,
+  "slug": "paycheck-fixes-expenses-and-asking-for-a-raise",
+  "title": "Paycheck Fixes, Expenses & Asking for a Raise",
+  "localizedTitle": {
+    "en": "Paycheck Fixes, Expenses & Asking for a Raise",
+    "ja": "給与明細の確認・経費精算・昇給の相談",
+    "ne": "तलबको हिसाब सच्याउने, खर्च सोधभर्ना र तलब वृद्धिको कुरा",
+    "zh": "核对工资单、报销费用与谈加薪",
+    "ko": "급여 명세서 확인, 경비 처리와 연봉 인상 요청"
+  },
+  "unitRoman": "III",
+  "unitTitle": "Learning & Work",
+  "localizedUnitTitle": {
+    "en": "Learning & Work",
+    "ja": "学びの場と職場のコミュニケーション",
+    "ne": "अध्ययन र कार्यस्थलको संवाद",
+    "zh": "校园学习与职场沟通",
+    "ko": "캠퍼스 생활과 직장 커뮤니케이션"
+  },
+  "subunitLetter": "E",
+  "subunitTitle": "Time Off, 1-on-1s, Pay & Raises",
+  "localizedSubunitTitle": {
+    "en": "Time Off, 1-on-1s, Pay & Raises",
+    "ja": "病欠と有給・1on1面談・給与確認と昇給交渉",
+    "ne": "बिदा अनुरोध, १-अन-१ छलफल र तलब वृद्धिको कुरा",
+    "zh": "请病假与年假、一对一沟通及谈加薪",
+    "ko": "병가와 연차 · 1대1 면담 · 급여 확인과 연봉 인상"
+  },
+  "goal": {
+    "en": "Flag missing paycheck hours neutrally, check work expenses upfront, and pitch a raise backed by scope and impact.",
+    "ja": "給与の抜け漏れを角を立てずに確認し、経費の扱いを事前に確かめ、業務範囲と成果に基づいて昇給を相談できるようになります。",
+    "ne": "तलबमा छुटेको घण्टा सहजै जानकारी गराउन, कामको खर्च सोधभर्ना हुने वा नहुने अग्रिम बुझ्न र कामको प्रभाव देखाएर तलब वृद्धिको प्रस्ताव राख्न सिक्नुहोस्।",
+    "zh": "学会平和地指出工资单漏算工时、提前确认报销事项，并基于职责扩展与业绩自信谈加薪。",
+    "ko": "급여 누락을 차분하게 알리고, 업무 경비 처리를 미리 확인하며, 넓어진 업무 범위와 성과를 바탕으로 연봉 인상을 요청할 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Talking about money at work feels much easier when you treat it as calm business math rather than a personal favor. Whether four Saturday hours are missing from your pay stub or your role has doubled in scope, clear facts and numbers do the heavy lifting for you.",
+        "ja": "職場でお金の話をするときは、個人的なお願いではなく冷静なビジネスの計算として捉えるとぐっと楽になります。給与明細に土曜の4時間分が抜けていたときも、担当範囲が倍に広がったときも、明確な事実と数字があなたの味方になります。",
+        "ne": "काममा पैसाको कुरा गर्दा व्यक्तिगत गुन मागेको जस्तो नठानी सामान्य व्यावसायिक हिसाबको रूपमा लिँदा धेरै सजिलो हुन्छ। तलब विवरणमा शनिबारको चार घण्टा छुटेको होस् वा तपाईंको जिम्मेवारी दोब्बर बढेको होस्, स्पष्ट तथ्य र आँकडाले नै तपाईंको पक्ष बलियो बनाउँछन्।",
+        "zh": "在职场谈钱时，把它当成冷静清晰的业务账目，而不是求别人帮忙，心态就会轻松得多。无论是工资单漏算了周六的四个小时，还是你的职责范围翻了一倍，清楚的事实和数据都会替你说话。",
+        "ko": "직장에서 돈 이야기를 할 때는 개인적인 부탁이 아니라 차분한 비즈니스 계산으로 접근하면 훨씬 수월해져요. 급여 명세서에 토요일 근무 네 시간이 빠졌든 업무 범위가 두 배로 넓어졌든, 명확한 사실과 숫자가 든든한 근거가 되어 줍니다."
+      }
+    ],
+    "scene": "office-desk",
+    "sceneFraming": "spot",
+    "seed": 100
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Paycheck, Expenses & Raise Words",
+        "ja": "給与・経費・昇給の基本ワード",
+        "ne": "तलब, खर्च र तलब वृद्धिका शब्दहरू",
+        "zh": "薪资、报销与加薪词汇",
+        "ko": "급여 · 경비 · 연봉 인상 단어"
+      },
+      "shortTitle": {
+        "en": "Pay & Raise Words",
+        "ja": "給与・昇給単語",
+        "ne": "तलब र वृद्धि शब्द",
+        "zh": "薪资与加薪词",
+        "ko": "급여·인상 단어"
+      },
+      "lead": {
+        "en": "Scan payroll, tax, reimbursement, and raise terms right before checking your pay stub or talking comp.",
+        "ja": "給与明細の確認や経費申請、昇給の相談の前に、税金や手当・昇給の定番ワードを押さえましょう。",
+        "ne": "पे स्टब जाँच्नु वा तलबको कुरा गर्नुअघि तलब, कर, खर्च सोधभर्ना र वृद्धिका शब्दहरू हेर्नुहोस्।",
+        "zh": "核对工资单或跟主管谈薪资前，先过一遍工资条、税费、报销与调薪高频词。",
+        "ko": "급여 명세서를 확인하거나 처우 이야기를 꺼내기 전에 급여, 세금, 경비, 인상 용어를 먼저 익혀 보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Key paycheck, tax withholding, expense reimbursement, and raise words used at work.",
+        "ja": "給与明細や税金、経費精算、昇給の相談でよく出てくる実務ワードをまとめました。",
+        "ne": "तलब विवरण, कर कट्टी, खर्च सोधभर्ना र तलब वृद्धिको कुराकानीमा आउने मुख्य शब्दहरू।",
+        "zh": "核对工资单、税费预扣、报销差旅与沟通加薪时最常用的核心词汇。",
+        "ko": "급여 명세서, 세금 공제, 경비 환급, 연봉 인상 대화에서 자주 쓰이는 핵심 단어예요."
+      },
+      "phraseSeed": 1001,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l100-vocab-prep",
+          "title": {
+            "en": "Paycheck, Expenses & Raise Words",
+            "ja": "給与・経費・昇給の基本ワード",
+            "ne": "तलब, खर्च र तलब वृद्धिका शब्दहरू",
+            "zh": "薪资、报销与加薪词汇",
+            "ko": "급여 · 경비 · 연봉 인상 단어"
+          },
+          "topicSlug": "money-leases",
+          "groups": [
+            {
+              "id": "l100-vp-g1",
+              "title": {
+                "en": "Paycheck & Taxes",
+                "ja": "給与と税金",
+                "ne": "तलब र कर",
+                "zh": "薪资与税费",
+                "ko": "급여 · 세금"
+              },
+              "items": [
+                {
+                  "id": "l100-vc-1",
+                  "en": "pay stub",
+                  "spokenText": "pay stub",
+                  "shortGloss": {
+                    "ja": "給与明細",
+                    "ne": "पे स्टब/विवरण",
+                    "zh": "工资单明细",
+                    "ko": "급여 명세서"
+                  },
+                  "meaning": {
+                    "en": "the itemized breakdown of hours, taxes withheld, and final deposit for a pay period",
+                    "ja": "勤務時間・源泉徴収税・手取り振込額の内訳が載った給与明細書",
+                    "ne": "काम गरेको घण्टा, काटिएको कर र खातामा जम्मा भएको रकमको विस्तृत विवरण",
+                    "zh": "列出工时、预扣税款及最终实发金额的工资明细单",
+                    "ko": "근무 시간, 원천징수 세금, 최종 실수령액이 적힌 급여 명세서"
+                  },
+                  "example": "Check your pay stub in the HR portal.",
+                  "exampleSpokenText": "Check your pay stub in the HR portal.",
+                  "exampleUnderline": "pay stub"
+                },
+                {
+                  "id": "l100-vc-2",
+                  "en": "gross vs. net",
+                  "spokenText": "gross versus net",
+                  "shortGloss": {
+                    "ja": "額面と手取り",
+                    "ne": "कुल र खुद तलब",
+                    "zh": "税前与税后",
+                    "ko": "세전과 세후"
+                  },
+                  "meaning": {
+                    "en": "total pay before taxes and deductions (gross) versus actual take-home pay (net)",
+                    "ja": "税金や控除を引かれる前の総額（額面・gross）と口座に振り込まれる実際の手取り（net）",
+                    "ne": "कर कट्टा अघिको कुल तलब (gross) र हातमा आउने खुद तलब (net)",
+                    "zh": "扣除税费与社保前的总薪资（gross）和实际打进银行卡的到手工资（net）",
+                    "ko": "세금과 공제 전 총액(세전·gross)과 실제로 통장에 들어오는 실수령액(세후·net)"
+                  },
+                  "example": "My gross pay stayed the same, though net pay shifted.",
+                  "exampleSpokenText": "My gross pay stayed the same, though net pay shifted.",
+                  "exampleUnderline": "net pay"
+                },
+                {
+                  "id": "l100-vp-3",
+                  "en": "direct deposit",
+                  "spokenText": "direct deposit",
+                  "shortGloss": {
+                    "ja": "口座振込",
+                    "ne": "सिधा बैंक जम्मा",
+                    "zh": "银行直发",
+                    "ko": "계좌 자동 입금"
+                  },
+                  "meaning": {
+                    "en": "automatic electronic transfer of your paycheck straight into your checking account on payday",
+                    "ja": "給料日に小切手ではなく銀行口座へ直接自動で振り込まれる仕組み",
+                    "ne": "चेकको सट्टा तलब सिधै बैंक खातामा जम्मा हुने स्वचालित प्रणाली",
+                    "zh": "发薪日自动把工资电子转账到你个人银行账户的发放方式",
+                    "ko": "급여일에 수표 대신 내 은행 계좌로 바로 전자 이체되는 급여 지급 방식"
+                  },
+                  "example": "Did you set up direct deposit for payday?",
+                  "exampleSpokenText": "Did you set up direct deposit for payday?",
+                  "exampleUnderline": "direct deposit"
+                },
+                {
+                  "id": "l100-vp-4",
+                  "en": "withholding",
+                  "spokenText": "withholding",
+                  "shortGloss": {
+                    "ja": "源泉徴収",
+                    "ne": "कर कट्टी",
+                    "zh": "代扣税款",
+                    "ko": "원천징수"
+                  },
+                  "meaning": {
+                    "en": "the income tax amount your employer automatically takes out of each paycheck",
+                    "ja": "雇用主が毎回の給与からあらかじめ差し引いて納税する所得税などの天引き分",
+                    "ne": "रोजगारदाताले प्रत्येक तलबबाट करबापत पहिले नै कट्टा गर्ने रकम",
+                    "zh": "雇主每次发薪时预先从工资里代扣代缴的个人所得税额",
+                    "ko": "회사가 매달 급여를 줄 때 세금 명목으로 미리 떼어 놓는 원천징수액"
+                  },
+                  "example": "Check your tax withholding on your first pay stub.",
+                  "exampleSpokenText": "Check your tax withholding on your first pay stub.",
+                  "exampleUnderline": "withholding"
+                },
+                {
+                  "id": "l100-vc-4",
+                  "en": "overtime",
+                  "spokenText": "overtime",
+                  "shortGloss": {
+                    "ja": "残業・時間外",
+                    "ne": "ओभरटाइम",
+                    "zh": "加班工时",
+                    "ko": "초과근무"
+                  },
+                  "meaning": {
+                    "en": "hours worked beyond 40 in a week for hourly roles, typically paid at 1.5x",
+                    "ja": "時給制の職場で週40時間を超えた分の労働（通常は1.5倍の時給で支給）",
+                    "ne": "साताको ४० घण्टाभन्दा बढी काम गरेको समय (प्रायः १.५ गुणा दरले भुक्तानी हुने)",
+                    "zh": "时薪岗位每周超过40小时的加班时间（通常按1.5倍时薪计算）",
+                    "ko": "시급직에서 주 40시간을 넘어 일한 시간 (보통 1.5배 수당 지급)"
+                  },
+                  "example": "Saturday inventory counts as overtime.",
+                  "exampleSpokenText": "Saturday inventory counts as overtime.",
+                  "exampleUnderline": "overtime"
+                }
+              ]
+            },
+            {
+              "id": "l100-vp-g2",
+              "title": {
+                "en": "Expenses & Raises",
+                "ja": "経費と昇給",
+                "ne": "खर्च र तलब वृद्धि",
+                "zh": "报销与调薪",
+                "ko": "경비 · 연봉 인상"
+              },
+              "items": [
+                {
+                  "id": "l100-vc-3",
+                  "en": "reimbursable",
+                  "spokenText": "reimbursable",
+                  "shortGloss": {
+                    "ja": "経費精算可",
+                    "ne": "सोधभर्ना हुने",
+                    "zh": "可报销",
+                    "ko": "경비 환급 가능"
+                  },
+                  "meaning": {
+                    "en": "a work-related expense the company will pay you back for",
+                    "ja": "業務で立て替えたあとに会社から払い戻してもらえる経費対象",
+                    "ne": "कम्पनीले पछि फिर्ता भुक्तानी दिने कामसम्बन्धी खर्च",
+                    "zh": "公司会在你垫付后凭据退还的工作支出",
+                    "ko": "업무상 먼저 지출한 뒤 회사에서 돌려받을 수 있는 경비 대상"
+                  },
+                  "example": "Airport rideshares are reimbursable with a receipt.",
+                  "exampleSpokenText": "Airport rideshares are reimbursable with a receipt.",
+                  "exampleUnderline": "reimbursable"
+                },
+                {
+                  "id": "l100-vp-7",
+                  "en": "per diem",
+                  "spokenText": "per diem",
+                  "shortGloss": {
+                    "ja": "日当手当",
+                    "ne": "दैनिक भत्ता",
+                    "zh": "每日津贴",
+                    "ko": "일비(출장 식대)"
+                  },
+                  "meaning": {
+                    "en": "a fixed daily allowance the company gives you for meals and travel costs on work trips",
+                    "ja": "出張中の食事代や雑費として1日あたり定額で支給される日当",
+                    "ne": "कामको यात्रामा खाना र खर्चका लागि कम्पनीले दिने निश्चित दैनिक भत्ता",
+                    "zh": "出差期间公司按天发放的固定餐费和日常开销津贴",
+                    "ko": "출장 중 식사나 잡비 명목으로 하루당 정액 지급되는 일당"
+                  },
+                  "example": "We get a $60 meal per diem on work trips.",
+                  "exampleSpokenText": "We get a sixty dollar meal per diem on work trips.",
+                  "exampleUnderline": "per diem"
+                },
+                {
+                  "id": "l100-vp-8",
+                  "en": "receipt",
+                  "spokenText": "receipt",
+                  "shortGloss": {
+                    "ja": "領収書",
+                    "ne": "बिल/रसिद",
+                    "zh": "小票/发票",
+                    "ko": "영수증"
+                  },
+                  "meaning": {
+                    "en": "printed or digital itemized proof of what you bought, required for expense approval",
+                    "ja": "経費精算の承認に必要な、購入品目や金額が印字された領収書・レシート",
+                    "ne": "खर्च स्वीकृत गर्न चाहिने खरिद विवरण खुलेको छापिएको वा डिजिटल रसिद",
+                    "zh": "报销审批时必需的纸质或电子消费明细小票",
+                    "ko": "경비 환급 승인을 받기 위해 제출해야 하는 구매 내역 영수증"
+                  },
+                  "example": "Upload the itemized receipt in the portal.",
+                  "exampleSpokenText": "Upload the itemized receipt in the portal.",
+                  "exampleUnderline": "receipt"
+                },
+                {
+                  "id": "l100-vp-9",
+                  "en": "merit raise",
+                  "spokenText": "merit raise",
+                  "shortGloss": {
+                    "ja": "成果昇給",
+                    "ne": "प्रदर्शन वृद्धि",
+                    "zh": "绩效加薪",
+                    "ko": "성과급 인상"
+                  },
+                  "meaning": {
+                    "en": "a pay increase awarded for strong individual job performance during annual reviews",
+                    "ja": "年間の勤務評価や成果に応じて与えられる定例のベースアップ昇給",
+                    "ne": "वार्षिक समीक्षामा राम्रो कार्यसम्पादनको आधारमा दिइने तलब वृद्धि",
+                    "zh": "在年度绩效评估中因个人工作表现突出而获得的常规涨薪",
+                    "ko": "연간 성과 평가에서 우수한 실적을 인정받아 오르는 성과 연동 연봉 인상"
+                  },
+                  "example": "Strong review scores usually earn a yearly merit raise.",
+                  "exampleSpokenText": "Strong review scores usually earn a yearly merit raise.",
+                  "exampleUnderline": "merit raise"
+                },
+                {
+                  "id": "l100-vp-10",
+                  "en": "market adjustment",
+                  "spokenText": "market adjustment",
+                  "shortGloss": {
+                    "ja": "相場水準調整",
+                    "ne": "बजार समायोजन",
+                    "zh": "市场薪资调整",
+                    "ko": "시장 임금 조정"
+                  },
+                  "meaning": {
+                    "en": "a salary bump to bring your pay in line with what similar roles earn in the job market",
+                    "ja": "業界の市場相場や広がった業務内容に合わせて給与水準を引き上げる調整",
+                    "ne": "उस्तै भूमिकाको बजार दरअनुसार तलब मिलाउन गरिने पारिश्रमिक समायोजन",
+                    "zh": "为了让你的薪酬与行业同类岗位的市场行情对齐而做的调薪",
+                    "ko": "동종 업계와 유사 직무의 시장 임금 수준에 맞춰 급여를 올려 주는 조정"
+                  },
+                  "example": "I'm asking for a market adjustment based on my new scope.",
+                  "exampleSpokenText": "I'm asking for a market adjustment based on my new scope.",
+                  "exampleUnderline": "market adjustment"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Fixing Pay Stub Errors, Overtime & Expenses",
+        "ja": "給与明細の確認・残業代・経費精算のやり取り",
+        "ne": "पे स्टब त्रुटि सच्याउने, ओभरटाइम र खर्च सोधभर्ना",
+        "zh": "核对工资单漏算工时、加班许可与费用报销",
+        "ko": "급여 명세서 누락 확인, 초과근무와 경비 환급 문의"
+      },
+      "shortTitle": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "lead": {
+        "en": "Flag missing hours on your pay stub calmly, confirm direct deposit timing, and check whether expenses or overtime are approved before spending.",
+        "ja": "給与明細の勤務時間や控除のズレを角を立てずに伝え、振込時期や経費精算・残業の事前承認をスムーズに確認しましょう。",
+        "ne": "पे स्टबमा छुटेको समय शान्तपूर्वक औँल्याउन, जम्मा हुने मिति बुझ्न र खर्च वा ओभरटाइम स्वीकृति पहिले नै सोध्न सिक्नुहोस्।",
+        "zh": "学会平和指出工资单漏算工时或扣税异常，确认补发到账时间，并在花钱或加班前提前问清报销与许可。",
+        "ko": "급여 명세서에 누락된 시간이나 세금 공제를 차분히 알리고, 입금 시점과 경비·초과근무 사전 승인을 확인해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Checking in calmly with a supervisor about four missing Saturday overtime hours and a client lunch receipt.",
+        "ja": "土曜に入った4時間の残業代の抜けとクライアントランチの経費可否を、落ち着いて上司に確認する場面です。",
+        "ne": "शनिबार छुटेको चार घण्टाको ओभरटाइम र क्लाइन्ट लन्चको बिलबारे सुपरभाइजरसँग बुझ्दै।",
+        "zh": "平静地向主管核对周六漏算的四小时加班费，并确认客户午餐能否报销。",
+        "ko": "토요일 초과근무 4시간 누락 건과 클라이언트 점심 영수증 경비 처리 여부를 매니저에게 차분히 묻는 장면이에요."
+      },
+      "phraseSeed": 1002,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l100-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l100-cl-1",
+              "situation": {
+                "en": "Flagging missing hours or withholding issues on a pay stub",
+                "ja": "給与明細の勤務時間の抜けや税金控除を穏やかに確認する",
+                "ne": "पे स्टबमा छुटेको घण्टा वा कर कट्टीबारे विनम्रतापूर्वक सोध्दा",
+                "zh": "平和指出工资单漏算工时或预扣税异常",
+                "ko": "급여 명세서에 빠진 시간이나 세금 공제 부드럽게 알리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You flag it",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको जिज्ञासा",
+                "zh": "你平和提出",
+                "ko": "차분히 문의"
+              },
+              "replyRole": {
+                "en": "Manager replies",
+                "ja": "上司の返し",
+                "ne": "म्यानेजरको जवाफ",
+                "zh": "主管回应",
+                "ko": "매니저 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l100-p-1",
+                  "en": "Quick check on Friday's pay stub - my Saturday hours didn't show up.",
+                  "spokenText": "Quick check on Friday's pay stub, my Saturday hours didn't show up.",
+                  "tag": {
+                    "en": "Missing hours",
+                    "ja": "時間の抜け",
+                    "ne": "छुटेको घण्टा",
+                    "zh": "漏算工时",
+                    "ko": "시간 누락"
+                  },
+                  "meaning": {
+                    "en": "Flagging missing hours or withholding issues on a pay stub",
+                    "ja": "金曜の給与明細について確認なのですが、土曜に入った勤務時間が反映されていないようです。",
+                    "ne": "शुक्रबारको पे स्टबबारे सानो जिज्ञासा - मेरो शनिबारको कामको घण्टा त्यसमा देखिएन नि।",
+                    "zh": "想快速核对一下周五的工资单 - 我周六的工时好像没显示出来。",
+                    "ko": "금요일 급여 명세서 확인차 말씀드려요. 토요일 근무 시간이 반영되지 않은 것 같아요."
+                  }
+                },
+                {
+                  "id": "l100-p-2",
+                  "en": "My withholding looks higher on this check - could payroll verify it?",
+                  "spokenText": "My withholding looks higher on this check, could payroll verify it?",
+                  "tag": {
+                    "en": "Withholding",
+                    "ja": "源泉徴収確認",
+                    "ne": "कर कट्टी",
+                    "zh": "核对扣税",
+                    "ko": "원천징수 확인"
+                  },
+                  "meaning": {
+                    "en": "Flagging missing hours or withholding issues on a pay stub",
+                    "ja": "今回の給与は源泉徴収額がいつもより多いようなのですが、給与担当に確認してもらえますか？",
+                    "ne": "यो तलबमा कर कट्टी अलि बढी भएजस्तो देखियो - पेरोल शाखाले जाँचिदिन सक्छ?",
+                    "zh": "这次工资条上的预扣税好像高了一些 - 能请薪资组帮忙核对一下吗？",
+                    "ko": "이번 급여에서 원천징수 금액이 좀 높아 보이는데, 급여팀에 확인 요청해 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l100-r-1",
+                  "en": "Good catch! Let me check with payroll and get it on the next run.",
+                  "spokenText": "Good catch! Let me check with payroll and get it on the next run.",
+                  "meaning": {
+                    "en": "Flagging missing hours or withholding issues on a pay stub",
+                    "ja": "よく気づいてくれたね！給与担当に確認して、次の振込処理に載せるよ。",
+                    "ne": "राम्रो ख्याल गर्नुभयो! म पेरोलसँग बुझेर अर्को भुक्तानीमा राखिदिन्छु।",
+                    "zh": "幸亏你发现了！我跟薪资组核对一下，加进下一次发薪。",
+                    "ko": "잘 발견했네요! 급여팀에 확인해서 다음 지급에 바로 반영해 줄게요."
+                  }
+                },
+                {
+                  "id": "l100-r-2",
+                  "en": "Thanks for flagging that - payroll can fix it before Tuesday's direct deposit.",
+                  "spokenText": "Thanks for flagging that, payroll can fix it before Tuesday's direct deposit.",
+                  "meaning": {
+                    "en": "Flagging missing hours or withholding issues on a pay stub",
+                    "ja": "教えてくれてありがとう。火曜の口座振込までに給与担当で修正できるよ。",
+                    "ne": "औँल्याइदिनुभएकोमा धन्यवाद - मंगलबारको बैंक जम्माअघि नै पेरोलले सच्याइदिन्छ।",
+                    "zh": "谢谢提醒 - 薪资组周二银行直发前就能改好。",
+                    "ko": "알려 줘서 고마워요. 화요일 계좌 입금 전에 급여팀이 바로잡아 줄 거예요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Treat payroll mix-ups as simple clerical glitches, never personal blame.",
+                "ja": "誰かを責めるトーンではなく「システムに反映されていないみたい」と事務確認として切り出しましょう。",
+                "ne": "कसैको गल्ती देखाउनुभन्दा सामान्य प्राविधिक छुट जस्तो गरी कुरा राख्नु राम्रो हुन्छ।",
+                "zh": "把漏算当成普通系统遗漏来核对，语气自然不带火药味。",
+                "ko": "누군가의 실수를 따지기보다 단순 전산 누락을 확인하는 톤으로 말하면 훨씬 매끄러워요."
+              }
+            },
+            {
+              "id": "l100-cl-2",
+              "situation": {
+                "en": "Confirming deposit timing & submitting itemized receipts",
+                "ja": "不足分の振込方法の確認と、明細つき領収書の提出",
+                "ne": "रकम जम्मा हुने तरिका बुझ्दा र विवरणसहितको बिल बुझाउँदा",
+                "zh": "确认补发方式并及时上传带明细小票",
+                "ko": "입금 방식 확인과 세부 영수증 제출하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Manager updates",
+                "ja": "上司の案内",
+                "ne": "म्यानेजरको जानकारी",
+                "zh": "主管说明",
+                "ko": "매니저 안내"
+              },
+              "replyRole": {
+                "en": "Your follow-up",
+                "ja": "あなたの確認・返答",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的确认",
+                "ko": "확인 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l100-p-3",
+                  "en": "Payroll is adding those missing hours right away.",
+                  "spokenText": "Payroll is adding those missing hours right away.",
+                  "meaning": {
+                    "en": "Confirming deposit timing & submitting itemized receipts",
+                    "ja": "抜けていた時間分、給与担当がすぐ追加処理してくれるよ。",
+                    "ne": "पेरोलले छुटेको घण्टा तुरुन्तै थपिदिँदै छ।",
+                    "zh": "薪资组现在就把漏算的工时补上。",
+                    "ko": "급여팀에서 누락된 시간을 바로 추가해 주고 있어요."
+                  }
+                },
+                {
+                  "id": "l100-p-4",
+                  "en": "Just upload the itemized receipt in the portal and I'll approve it.",
+                  "spokenText": "Just upload the itemized receipt in the portal and I'll approve it.",
+                  "meaning": {
+                    "en": "Confirming deposit timing & submitting itemized receipts",
+                    "ja": "ポータルに明細つきの領収書をアップしてくれれば承認するよ。",
+                    "ne": "पोर्टलमा विवरणसहितको बिल अपलोड गरिदिनुस्, म स्वीकृत गर्छु।",
+                    "zh": "把带明细的小票上传到报销系统就行，我来批。",
+                    "ko": "포털에 세부 내역이 찍힌 영수증을 올리면 바로 승인할게요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l100-r-3",
+                  "en": "Appreciate it! Will that hit a separate deposit or Friday's check?",
+                  "spokenText": "Appreciate it! Will that hit a separate deposit or Friday's check?",
+                  "tag": {
+                    "en": "Deposit check",
+                    "ja": "振込時期の確認",
+                    "ne": "जम्मा समय",
+                    "zh": "问清到账",
+                    "ko": "입금 시점 확인"
+                  },
+                  "meaning": {
+                    "en": "Confirming deposit timing & submitting itemized receipts",
+                    "ja": "助かります！そちらは別振込になりますか、それとも次回の金曜の給与に入りますか？",
+                    "ne": "धन्यवाद! त्यो छुट्टै जम्मा हुन्छ कि शुक्रबारको तलबमा मिसिएर आउँछ?",
+                    "zh": "太感谢了！那笔钱会单独补发到账，还是跟周五的工资一起发？",
+                    "ko": "감사합니다! 그 금액은 따로 입금되나요, 아니면 다음 금요일 급여에 포함되나요?"
+                  }
+                },
+                {
+                  "id": "l100-r-4",
+                  "en": "I'll upload the itemized receipt in the portal right now.",
+                  "spokenText": "I'll upload the itemized receipt in the portal right now.",
+                  "tag": {
+                    "en": "Upload receipt",
+                    "ja": "領収書アップ",
+                    "ne": "रसिद अपलोड",
+                    "zh": "上传小票",
+                    "ko": "영수증 제출"
+                  },
+                  "meaning": {
+                    "en": "Confirming deposit timing & submitting itemized receipts",
+                    "ja": "今すぐ明細つきの領収書をポータルにアップロードしますね。",
+                    "ne": "म अहिल्यै पोर्टलमा विवरणसहितको बिल अपलोड गर्दिन्छु।",
+                    "zh": "我现在就把带明细的小票上传到报销系统里。",
+                    "ko": "지금 바로 세부 내역이 찍힌 영수증을 포털에 올릴게요."
+                  }
+                },
+                {
+                  "id": "l100-r-5",
+                  "en": "Awesome, submitting that right now.",
+                  "spokenText": "Awesome, submitting that right now.",
+                  "tag": {
+                    "en": "Quick confirm",
+                    "ja": "手早く返事",
+                    "ne": "छोटो पुष्टि",
+                    "zh": "干脆回应",
+                    "ko": "빠른 확인"
+                  },
+                  "meaning": {
+                    "en": "Confirming deposit timing & submitting itemized receipts",
+                    "ja": "ありがとうございます、今すぐ申請を出しますね。",
+                    "ne": "गज्जब, म अहिल्यै त्यो बुझाउँदैछु।",
+                    "zh": "太好了，我现在马上提交。",
+                    "ko": "좋네요, 지금 바로 제출할게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Finance teams almost always need the itemized receipt, not just the card slip, and asking about deposit timing helps you plan bills calmly.",
+                "ja": "カードの控えだけでなく注文内容が印字された明細レシートを提出するのが鉄則で、別振込か次回合算かも聞いておくと安心です。",
+                "ne": "कार्ड स्लिप मात्र नभई खरिद विवरण खुलेको बिल (itemized receipt) चाहिन्छ, र जम्मा समय सोध्दा खर्च मिलाउन सजिलो हुन्छ।",
+                "zh": "报销通常需要带具体消费明细的小票，而不是刷卡单，问清何时补发也能让你安心安排账单。",
+                "ko": "카드 전표만 올리기보다 주문 내역이 찍힌 영수증을 올려야 한 번에 승인되고, 입금 시점까지 물어두면 자금 계획을 세우기 편해요."
+              }
+            },
+            {
+              "id": "l100-cl-3",
+              "situation": {
+                "en": "Checking reimbursable expenses & per diem upfront",
+                "ja": "経費精算や日当のルールを支出前に確認する",
+                "ne": "खर्च र दैनिक भत्ताबारे पैसा खर्च गर्नुअघि बुझ्दा",
+                "zh": "花钱前提前确认客户餐费报销与每日津贴",
+                "ko": "지출 전 경비 환급 및 출장 일비 기준 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check first",
+                "ja": "事前確認",
+                "ne": "अग्रिम सोधपुछ",
+                "zh": "你提前确认",
+                "ko": "사전 질문"
+              },
+              "replyRole": {
+                "en": "Manager answers",
+                "ja": "上司の答え",
+                "ne": "म्यानेजरको जवाफ",
+                "zh": "主管答复",
+                "ko": "매니저 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l100-p-5",
+                  "en": "Before I book this, is the client lunch reimbursable?",
+                  "spokenText": "Before I book this, is the client lunch reimbursable?",
+                  "tag": {
+                    "en": "Expense check",
+                    "ja": "経費の可否",
+                    "ne": "खर्च सोधपुछ",
+                    "zh": "确认报销",
+                    "ko": "경비 확인"
+                  },
+                  "meaning": {
+                    "en": "Checking reimbursable expenses & per diem upfront",
+                    "ja": "予約する前に確認なのですが、クライアントとのランチ代は経費精算できますか？",
+                    "ne": "बुक गर्नुअघि बुझ्न खोजेको, क्लाइन्टसँगको लन्च खर्च सोधभर्ना हुन्छ कि हुँदैन?",
+                    "zh": "预订之前想确认一下，请客户吃午饭这笔费用可以报销吗？",
+                    "ko": "예약하기 전에 확인차 여쭤보는데, 클라이언트 점심 식사 비용은 경비 처리가 되나요?"
+                  }
+                },
+                {
+                  "id": "l100-p-7",
+                  "en": "Does this trip use a daily per diem or itemized receipts?",
+                  "spokenText": "Does this trip use a daily per diem or itemized receipts?",
+                  "tag": {
+                    "en": "Per diem",
+                    "ja": "日当か領収書か",
+                    "ne": "दैनिक भत्ता",
+                    "zh": "津贴或实报",
+                    "ko": "일비·영수증 구분"
+                  },
+                  "meaning": {
+                    "en": "Checking reimbursable expenses & per diem upfront",
+                    "ja": "今回の出張は1日定額の日当制ですか、それとも明細レシートでの精算ですか？",
+                    "ne": "यो यात्रामा दैनिक भत्ता (per diem) मिल्छ कि विवरणसहितको रसिद चाहिन्छ?",
+                    "zh": "这次出差是按每天固定津贴发，还是凭明细小票实报实销？",
+                    "ko": "이번 출장은 하루 정액 일비로 처리되나요, 아니면 세부 영수증을 제출해야 하나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l100-r-6",
+                  "en": "Yep, client lunch is reimbursable - and you get a $60 meal per diem on the trip.",
+                  "spokenText": "Yep, client lunch is reimbursable, and you get a sixty dollar meal per diem on the trip.",
+                  "meaning": {
+                    "en": "Checking reimbursable expenses & per diem upfront",
+                    "ja": "うん、ランチは経費になるよ。出張中の食事は1日60ドルの日当が出るからね。",
+                    "ne": "अँ, क्लाइन्ट लन्च सोधभर्ना हुन्छ - र यात्रामा खानाका लागि दैनिक ६० डलर भत्ता मिल्छ।",
+                    "zh": "对，客户午餐可报销 - 另外出差期间每天有60美元餐费津贴。",
+                    "ko": "네, 클라이언트 점심은 환급되고 출장 중에는 하루 60달러 식비가 일비로 나와요."
+                  }
+                },
+                {
+                  "id": "l100-r-6b",
+                  "en": "Use the $60 daily per diem for meals - no receipts needed under that cap.",
+                  "spokenText": "Use the sixty dollar daily per diem for meals, no receipts needed under that cap.",
+                  "meaning": {
+                    "en": "Checking reimbursable expenses & per diem upfront",
+                    "ja": "食事は1日60ドルの日当を使ってね。その上限内なら領収書は不要だよ。",
+                    "ne": "खानाका लागि दैनिक ६० डलर भत्ता प्रयोग गर्नुस् - त्यो सीमाभित्र बिल चाहिँदैन।",
+                    "zh": "餐费按每天60美元津贴走 - 在这个额度内不用交小票。",
+                    "ko": "식비는 하루 60달러 일비로 쓰시면 돼요. 그 한도 안에서는 영수증이 필요 없어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Checking expense rules before paying out of pocket keeps you from getting stuck with an unapproved bill.",
+                "ja": "立て替える前に「経費になるか・日当か」を確認しておけば、あとで自腹になるトラブルを防げます。",
+                "ne": "आफ्नै खल्तीबाट तिर्नुअघि नै खर्च नियम बुझ्दा पछि बिल अस्वीकृत हुने झन्झट हुँदैन।",
+                "zh": "垫付之前先问清报销还是走津贴，能避免事后报不下来自己贴钱。",
+                "ko": "사비로 먼저 결제하기 전에 환급·일비 기준을 물어보면 나중에 곤란해질 일을 막을 수 있어요."
+              }
+            },
+            {
+              "id": "l100-cl-3b",
+              "situation": {
+                "en": "Confirming overtime approval before staying late",
+                "ja": "残業に入る前に残業代の承認が下りるか確認する",
+                "ne": "अबेरसम्म बस्नुअघि ओभरटाइम स्वीकृति पक्का गर्दा",
+                "zh": "留下来加班前提前确认加班是否已获批",
+                "ko": "늦게까지 일하기 전 초과근무 승인 여부 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check first",
+                "ja": "事前確認",
+                "ne": "अग्रिम सोधपुछ",
+                "zh": "你提前确认",
+                "ko": "사전 질문"
+              },
+              "replyRole": {
+                "en": "Manager answers",
+                "ja": "上司の答え",
+                "ne": "म्यानेजरको जवाफ",
+                "zh": "主管答复",
+                "ko": "매니저 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l100-p-6",
+                  "en": "Is overtime approved if we stay late tonight?",
+                  "spokenText": "Is overtime approved if we stay late tonight?",
+                  "tag": {
+                    "en": "Overtime",
+                    "ja": "残業承認",
+                    "ne": "ओभरटाइम",
+                    "zh": "加班许可",
+                    "ko": "초과근무"
+                  },
+                  "meaning": {
+                    "en": "Confirming overtime approval before staying late",
+                    "ja": "今夜残って作業する場合、残業代は承認されますか？",
+                    "ne": "आज राति अबेरसम्म बसेर काम गर्यौँ भने ओभरटाइम स्वीकृत हुन्छ?",
+                    "zh": "如果今晚留下来加班，加班费是批了的吗？",
+                    "ko": "오늘 밤 늦게까지 남아서 일하면 초과근무로 승인되나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l100-r-7",
+                  "en": "Yes, overtime is approved for tonight - make sure to log those hours.",
+                  "spokenText": "Yes, overtime is approved for tonight, make sure to log those hours.",
+                  "meaning": {
+                    "en": "Confirming overtime approval before staying late",
+                    "ja": "はい、今夜の残業は承認済みだよ。必ず勤務時間を記録しておいてね。",
+                    "ne": "हजुर, आज रातिको ओभरटाइम स्वीकृत छ - ती घण्टाहरू दर्ता गर्न नबिर्सिनुहोला।",
+                    "zh": "是的，今晚加班已批 - 记得把工时录进系统。",
+                    "ko": "네, 오늘 밤 초과근무 승인됐어요. 근무 시간 꼭 기록해 두세요."
+                  }
+                },
+                {
+                  "id": "l100-r-7b",
+                  "en": "Let's wrap at five today and pick this back up tomorrow morning.",
+                  "spokenText": "Let's wrap at five today and pick this back up tomorrow morning.",
+                  "meaning": {
+                    "en": "Confirming overtime approval before staying late",
+                    "ja": "今日は5時で切り上げて、続きは明日の朝に回そう。",
+                    "ne": "आज पाँच बजे नै काम सकेर बाँकी भोलि बिहान गरौँ है।",
+                    "zh": "今天咱们五点收工，剩下的明天一早再接着做。",
+                    "ko": "오늘은 5시에 마무리하고 내일 아침에 이어서 하죠."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Many hourly roles require written manager sign-off before overtime starts, so check early in the afternoon.",
+                "ja": "時給制の職場では事前の残業承認が必須なことも多いため、午後早めのうちに確認しておくと安心です。",
+                "ne": "धेरैजसो काममा ओभरटाइम सुरु हुनुअघि म्यानेजरको स्वीकृति चाहिने भएकाले दिउँसै सोध्नु राम्रो हुन्छ।",
+                "zh": "很多按小时计薪的岗位要求加班前必须先经主管批准，下午早点问清最稳妥。",
+                "ko": "시급직은 초과근무 전 매니저의 사전 승인이 필요한 경우가 많으니 오후 이른 시간에 확인해 두는 게 좋아요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l100-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Monday Check-In: Sakura Fixes Overtime & Lunch Expenses",
+            "ja": "月曜の朝：サクラが残業代とランチ経費を確認する",
+            "ne": "सोमबार बिहान: साकुराले ओभरटाइम र लन्च खर्च मिलाउँदा",
+            "zh": "周一早晨：樱核对漏算加班费与客户午餐报销",
+            "ko": "월요일 아침: 사쿠라가 초과근무와 점심 경비 확인하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Monday morning at her manager's desk after reviewing Friday's pay stub. Sakura calmly flags four missing Saturday overtime hours and checks whether an upcoming client lunch is reimbursable.",
+            "ja": "金曜の給与明細を確認した月曜の朝、マネージャーのデスクにて。サクラは土曜の4時間の残業代が抜けていることを穏やかに伝え、次のクライアントランチが経費精算できるかも確認します。",
+            "ne": "शुक्रबारको पे स्टब हेरेपछि सोमबार बिहान म्यानेजरको डेस्कमा। साकुराले शनिबारको छुटेको चार घण्टाको ओभरटाइम शान्तपूर्वक औँल्याउँदै आगामी क्लाइन्ट लन्चको खर्च सोधभर्ना हुन्छ कि भनी सोध्छिन्।",
+            "zh": "周一上午，樱核对完周五工资单后走到主管桌旁。她平和指出周六有四小时加班漏算了，顺便确认即将请客户吃的那顿午饭能否报销。",
+            "ko": "금요일 급여 명세서를 확인한 월요일 아침 매니저 자리 앞. 사쿠라는 토요일 초과근무 네 시간이 빠진 걸 차분히 알리고, 예정된 클라이언트 점심 식사가 경비 처리되는지도 물어봅니다."
+          },
+          "turns": [
+            {
+              "id": "l100-c1-t1",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Quick check on Friday's pay stub - my Saturday hours didn't show up.",
+              "spokenText": "Quick check on Friday's pay stub, my Saturday hours didn't show up.",
+              "highlights": [
+                "Quick check on Friday's pay stub - my Saturday hours didn't show up."
+              ],
+              "meaning": {
+                "en": "Quick check on Friday's pay stub - my Saturday hours didn't show up.",
+                "ja": "金曜の給与明細で確認なのですが、土曜に入った時間が反映されていないみたいで。",
+                "ne": "शुक्रबारको पे स्टबमा सानो कुरा - मेरो शनिबारको घण्टा त्यसमा नदेखिएको जस्तो छ।",
+                "zh": "想核对下周五的工资单 - 我周六那几个小时好像没显示出来。",
+                "ko": "금요일 급여 명세서 확인차 여쭤봐요. 토요일 근무 시간이 안 찍힌 것 같아요."
+              }
+            },
+            {
+              "id": "l100-c1-t2",
+              "who": "Manager",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Good catch! Those four overtime hours will hit Tuesday's deposit.",
+              "spokenText": "Good catch! Those four overtime hours will hit Tuesday's deposit.",
+              "highlights": [
+                "overtime"
+              ],
+              "meaning": {
+                "en": "Good catch! Those four overtime hours will hit Tuesday's deposit.",
+                "ja": "よく気づいてくれたね！その4時間の残業代は火曜に別振込で入るよ。",
+                "ne": "राम्रो ख्याल गर्नुभयो! त्यो चार घण्टाको ओभरटाइम मंगलबारको खातामा जम्मा हुन्छ।",
+                "zh": "幸亏你发现了！那四个小时的加班费周二会单独补发到账。",
+                "ko": "잘 짚어 줬어요! 그 초과근무 네 시간 분량은 화요일에 따로 입금될 거예요."
+              }
+            },
+            {
+              "id": "l100-c1-t3",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Thanks! Also, before I book this, is the client lunch reimbursable?",
+              "spokenText": "Thanks! Also, before I book this, is the client lunch reimbursable?",
+              "highlights": [
+                "before I book this, is the client lunch reimbursable?"
+              ],
+              "meaning": {
+                "en": "Thanks! Also, before I book this, is the client lunch reimbursable?",
+                "ja": "助かります！あと予約前に確認なんですが、クライアントとのランチ代は経費精算できますか？",
+                "ne": "धन्यवाद! अनि बुक गर्नुअघि सोध्न खोजेको, क्लाइन्ट लन्चको खर्च सोधभर्ना हुन्छ?",
+                "zh": "太感谢了！另外预订前确认下，请客户吃午饭可以报销吗？",
+                "ko": "감사합니다! 그리고 예약 전에 여쭤보는데, 클라이언트 점심 식대는 경비 처리 되나요?"
+              }
+            },
+            {
+              "id": "l100-c1-t4",
+              "who": "Manager",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Yep, totally reimbursable! Just upload the itemized receipt afterward.",
+              "spokenText": "Yep, totally reimbursable! Just upload the itemized receipt afterward.",
+              "highlights": [
+                "reimbursable",
+                "receipt"
+              ],
+              "meaning": {
+                "en": "Yep, totally reimbursable! Just upload the itemized receipt afterward.",
+                "ja": "うん、もちろん経費になるよ！終わったあとに明細つきのレシートだけアップしてね。",
+                "ne": "अँ, मजाले सोधभर्ना हुन्छ! पछि विवरणसहितको बिल मात्र अपलोड गर्दिनुस् है।",
+                "zh": "可以，完全能报销！吃完把带明细的小票传上去就行。",
+                "ko": "네, 당연히 환급되죠! 다녀와서 세부 내역 찍힌 영수증만 올려 주세요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Asking for a Raise Based on Scope & Impact",
+        "ja": "広がった役割と成果にもとづいて昇給を相談する",
+        "ne": "विस्तारित जिम्मेवारी र कामको प्रभावका आधारमा तलब वृद्धि माग्ने",
+        "zh": "基于职责扩展与业绩成果自信谈加薪",
+        "ko": "넓어진 역할과 성과를 바탕으로 연봉 인상 제안하기"
+      },
+      "shortTitle": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "lead": {
+        "en": "Give your boss a polite heads-up, tie your base pay ask directly to measurable wins, and lock in a follow-up date if budgets are tight.",
+        "ja": "昇給の相談を事前予告し、広がった業務と数字の成果に結びつけて希望の基本給（base pay）を伝え、予算凍結時も再確認の時期を押さえましょう。",
+        "ne": "म्यानेजरलाई अग्रिम जानकारी दिएर आफ्नो उपलब्धि र बढेको जिम्मेवारीका आधारमा आधारभूत तलब (base pay) बढाउन प्रस्ताव गर्न सिक्नुहोस्।",
+        "zh": "提前跟主管约好沟通时间，用扩大的职责与量化成果支撑目标底薪，并在预算冻结时敲定下次复议节点。",
+        "ko": "매니저에게 미리 안건을 귀띔한 뒤 넓어진 업무 범위와 수치 성과를 근거로 희망 기본급을 제시하고, 예산 동결 시 재논의 시점을 잡는 법을 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "job-interview",
+      "phraseSceneCaption": {
+        "en": "Pitching a clear base pay adjustment in a scheduled 1-on-1 backed by a 15% jump in client renewals.",
+        "ja": "事前予約した1on1で、契約更新率15％アップの実績をもとに具体的な基本給の引き上げを提案する場面です。",
+        "ne": "तय गरिएको भेटमा १५% नवीकरण वृद्धिको नतिजा देखाउँदै स्पष्ट आधारभूत तलब प्रस्ताव गर्दै।",
+        "zh": "在预约好的一对一沟通中，凭续约率提升15%的实绩自信提出目标基本薪资。",
+        "ko": "미리 잡은 미팅에서 재계약률 15% 상승 성과를 근거로 희망 기본급을 깔끔하게 제시하는 장면이에요."
+      },
+      "phraseSeed": 1003,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l100-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l100-cl-4",
+              "situation": {
+                "en": "Giving your manager a heads-up first",
+                "ja": "次回の1on1で報酬の話をしたいと事前に伝えておく",
+                "ne": "अर्को भेटमा पारिश्रमिकबारे कुरा गर्ने अग्रिम जानकारी दिँदा",
+                "zh": "提前预告下次一对一想聊职责与薪资",
+                "ko": "다음 미팅 때 처우 이야기를 나누고 싶다고 미리 귀띔하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You give a heads-up",
+                "ja": "あなたの事前連絡",
+                "ne": "तपाईंको पूर्वसूचना",
+                "zh": "你提前打招呼",
+                "ko": "사전 귀띔"
+              },
+              "replyRole": {
+                "en": "Manager replies",
+                "ja": "上司の返し",
+                "ne": "म्यानेजरको जवाफ",
+                "zh": "主管回应",
+                "ko": "매니저 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l100-p-8",
+                  "en": "Could we spend ten minutes on my scope and comp next week?",
+                  "spokenText": "Could we spend ten minutes on my scope and comp next week?",
+                  "meaning": {
+                    "en": "Giving your manager a heads-up first",
+                    "ja": "来週10分ほど、私の現在の業務範囲と報酬についてお時間いただけますか？",
+                    "ne": "आउने हप्ता मेरो कामको दायरा र पारिश्रमिकबारे दस मिनेट कुरा गर्न मिल्छ होला?",
+                    "zh": "下周咱们能花十分钟聊聊我目前的职责范围和薪资吗？",
+                    "ko": "다음 주에 10분 정도 제 업무 범위와 처우에 대해 이야기 나눌 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l100-r-8",
+                  "en": "Of course! Let's put ten minutes on Tuesday's 1-on-1.",
+                  "spokenText": "Of course! Let's put ten minutes on Tuesday's one on one.",
+                  "meaning": {
+                    "en": "Giving your manager a heads-up first",
+                    "ja": "もちろん！火曜の1on1で10分ほど時間を取ろう。",
+                    "ne": "अवश्य! मंगलबारको १-अन-१ मा दस मिनेट समय छुट्याऔँ है।",
+                    "zh": "当然可以！周二一对一咱们专门留出十分钟。",
+                    "ko": "물론이죠! 화요일 1대1 미팅 때 10분 정도 배정해 둘게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Lets your boss check budget bands beforehand instead of feeling ambushed mid-meeting.",
+                "ja": "事前に伝えておけば上司も給与レンジを下調べでき、落ち着いて聞いてもらえます。",
+                "ne": "पहिले नै जानकारी दिँदा म्यानेजरले आकस्मिक दबाब महसुस नगरी बजेट हेरेर तयारी गर्न पाउँछन्।",
+                "zh": "提前打招呼能让主管先去摸清预算空间，避免当场措手不及。",
+                "ko": "미리 언질을 주면 매니저가 당황하지 않고 예산 범위를 사전에 확인해 올 수 있어요."
+              }
+            },
+            {
+              "id": "l100-cl-5",
+              "situation": {
+                "en": "Tying your base pay ask to expanded scope & wins",
+                "ja": "広がった役割と数字の成果をもとに希望の基本給を伝える",
+                "ne": "बढेको जिम्मेवारी र नतिजाका आधारमा आधारभूत तलब प्रस्ताव गर्दा",
+                "zh": "结合扩大的职责与量化业绩提出目标底薪",
+                "ko": "확대된 업무 범위와 성과를 근거로 희망 기본급 제안하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Your pitch",
+                "ja": "あなたの提案",
+                "ne": "तपाईंको प्रस्ताव",
+                "zh": "你亮出依据",
+                "ko": "근거 제시"
+              },
+              "replyRole": {
+                "en": "Manager responds",
+                "ja": "上司の反応",
+                "ne": "म्यानेजरको प्रतिक्रिया",
+                "zh": "主管回应",
+                "ko": "매니저 반응"
+              },
+              "prompts": [
+                {
+                  "id": "l100-p-9",
+                  "en": "My scope has grown to leading onboarding, which boosted renewals by 15%.",
+                  "spokenText": "My scope has grown to leading onboarding, which boosted renewals by fifteen percent.",
+                  "tag": {
+                    "en": "Impact first",
+                    "ja": "成果を先に出す",
+                    "ne": "प्रभाव पहिले",
+                    "zh": "先讲业绩",
+                    "ko": "성과 먼저"
+                  },
+                  "meaning": {
+                    "en": "Tying your base pay ask to expanded scope & wins",
+                    "ja": "業務範囲がオンボーディング主導へと広がり、契約更新率を15％伸ばすことができました。",
+                    "ne": "मेरो जिम्मेवारी बढेर अनबोर्डिङ नेतृत्वसम्म पुगेको छ, जसले नवीकरण १५% ले बढायो।",
+                    "zh": "我的职责已经扩展到主导客户导入，带动续约率提升了15%。",
+                    "ko": "제 업무 범위가 온보딩 주도로 넓어졌고, 그 결과 재계약률을 15% 끌어올렸습니다."
+                  }
+                },
+                {
+                  "id": "l100-p-10",
+                  "en": "Based on my expanded scope, I'd love to bring my base pay to $78,000.",
+                  "spokenText": "Based on my expanded scope, I'd love to bring my base pay to seventy-eight thousand dollars.",
+                  "tag": {
+                    "en": "Target base pay",
+                    "ja": "希望基本給",
+                    "ne": "लक्षित तलब",
+                    "zh": "目标底薪",
+                    "ko": "희망 기본급"
+                  },
+                  "meaning": {
+                    "en": "Tying your base pay ask to expanded scope & wins",
+                    "ja": "広がった役割を踏まえて、基本給を78,000ドルまで引き上げていただきたいです。",
+                    "ne": "मेरो विस्तारित जिम्मेवारीको आधारमा म आधारभूत तलब $78,000 पुर्याउन चाहन्छु।",
+                    "zh": "结合我扩大的职责范围，我希望能把基本年薪调整到 78,000 美元。",
+                    "ko": "확대된 업무 범위를 바탕으로 기본급을 78,000달러로 조정해 주셨으면 합니다."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l100-r-9",
+                  "en": "Huge impact! Let me take that base pay request to finance.",
+                  "spokenText": "Huge impact! Let me take that base pay request to finance.",
+                  "meaning": {
+                    "en": "Tying your base pay ask to expanded scope & wins",
+                    "ja": "大きな成果だよ！その基本給の申請をさっそく経理に持っていくね。",
+                    "ne": "ठूलो प्रभाव पार्यौ! म फाइनान्समा यो आधारभूत तलबको प्रस्ताव लैजान्छु।",
+                    "zh": "贡献确实非常大！我这就拿这个基本工资方案去跟财务申请。",
+                    "ko": "정말 큰 성과예요! 그 기본급 조정 요청을 재무팀에 올려 볼게요."
+                  }
+                },
+                {
+                  "id": "l100-r-9b",
+                  "en": "Those results are strong - let's walk through what fits in the band.",
+                  "spokenText": "Those results are strong, let's walk through what fits in the band.",
+                  "meaning": {
+                    "en": "Tying your base pay ask to expanded scope & wins",
+                    "ja": "すごくいい結果だね。給与レンジの中でどこまで合うか一緒に見ていこう。",
+                    "ne": "नतिजा निकै बलियो छ - तलबको दायराभित्र के मिल्छ सँगै हेरौँला।",
+                    "zh": "这成绩非常亮眼 - 咱们一起看看薪资区间里能匹配到多少。",
+                    "ko": "정말 좋은 성과네요. 급여 밴드 안에서 가능한 범위를 같이 살펴봐요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Build a raise request around expanded scope and measurable wins rather than personal living costs - managers need business impact for finance approval.",
+                "ja": "昇給の相談は個人の生活費ではなく、必ず「広がった責任範囲と数字の成果」を軸に組み立てましょう。財務の承認にはビジネス上の根拠が必要です。",
+                "ne": "व्यक्तिगत खर्चभन्दा पनि बढेको जिम्मेवारी र मापनयोग्य नतिजालाई आधार बनाउनुहोस् - फाइनान्स स्वीकृतिका लागि व्यावसायिक कारण चाहिन्छ।",
+                "zh": "谈加薪务必围绕职责扩展和量化业绩，而不是房租等个人开销，主管需要业务依据才能让财务批预算。",
+                "ko": "연봉 인상 요청은 개인 생활비가 아니라 확대된 책임과 수치 성과를 중심으로 구성하세요. 재무팀 승인을 받으려면 비즈니스 근거가 필요해요."
+              }
+            },
+            {
+              "id": "l100-cl-5b",
+              "situation": {
+                "en": "Asking for a market adjustment beyond merit pay",
+                "ja": "通常の定例昇給とは別に市場相場への調整を相談する",
+                "ne": "नियमित वृद्धिबाहेक बजार दरअनुसारको समायोजन माग्दा",
+                "zh": "在常规绩效加薪之外提出市场薪资对齐",
+                "ko": "정기 성과급 인상 외에 시장 임금 수준 조정 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Your pitch",
+                "ja": "あなたの提案",
+                "ne": "तपाईंको प्रस्ताव",
+                "zh": "你亮出依据",
+                "ko": "근거 제시"
+              },
+              "replyRole": {
+                "en": "Manager responds",
+                "ja": "上司の反応",
+                "ne": "म्यानेजरको प्रतिक्रिया",
+                "zh": "主管回应",
+                "ko": "매니저 반응"
+              },
+              "prompts": [
+                {
+                  "id": "l100-p-11",
+                  "en": "Could we look at a market adjustment beyond the standard merit raise?",
+                  "spokenText": "Could we look at a market adjustment beyond the standard merit raise?",
+                  "tag": {
+                    "en": "Market adjustment",
+                    "ja": "市場相場調整",
+                    "ne": "बजार समायोजन",
+                    "zh": "市场调薪",
+                    "ko": "시장 임금 조정"
+                  },
+                  "meaning": {
+                    "en": "Asking for a market adjustment beyond merit pay",
+                    "ja": "通常の定例昇給だけでなく、市場相場に合わせた調整もご検討いただけますか？",
+                    "ne": "नियमित प्रदर्शन वृद्धिबाहेक के हामी बजार दरअनुसारको समायोजन पनि हेर्न सक्छौँ?",
+                    "zh": "除了常规的绩效加薪，咱们能再考虑一下市场薪资调整吗？",
+                    "ko": "기본적인 성과급 인상 외에도 시장 수준에 맞춘 연봉 조정을 검토해 볼 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l100-r-10",
+                  "en": "Fair ask - I'll check the market bands with HR this week.",
+                  "spokenText": "Fair ask, I'll check the market bands with H R this week.",
+                  "meaning": {
+                    "en": "Asking for a market adjustment beyond merit pay",
+                    "ja": "納得のいく相談だね。今週中に人事と市場相場レンジを確認するよ。",
+                    "ne": "जायज माग हो - म यो हप्ता HR सँग बजार दर जाँच्नेछु।",
+                    "zh": "你的诉求很合理 - 我这周就跟人事核实一下市场薪酬区间。",
+                    "ko": "충분히 타당한 요청이에요. 이번 주에 인사팀과 시장 급여 밴드를 확인해 볼게요."
+                  }
+                },
+                {
+                  "id": "l100-r-10b",
+                  "en": "Good point - let me pull current role benchmarks before review.",
+                  "spokenText": "Good point, let me pull current role benchmarks before review.",
+                  "meaning": {
+                    "en": "Asking for a market adjustment beyond merit pay",
+                    "ja": "なるほど、評価面談の前にこの職種の最新相場データを確認してみるよ。",
+                    "ne": "राम्रो कुरा उठायौ - समीक्षाअघि म अहिलेको भूमिकाको बजार दर हेर्छु नि।",
+                    "zh": "有道理 - 绩效评估前我先把目前同类岗位的市场基准拉出来看看。",
+                    "ko": "좋은 지적이네요. 리뷰 전에 현재 직무의 시장 기준 데이터를 확인해 볼게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Separating a \"market adjustment\" from an annual \"merit raise\" signals you did your homework on role benchmarks without sounding combative.",
+                "ja": "定例の「成果昇給（merit raise）」と「相場調整（market adjustment）」を分けて相談すると、感情的にならず業界水準を踏まえた冷静な交渉ができます。",
+                "ne": "नियमित 'merit raise' र 'market adjustment' छुट्याएर कुरा राख्दा विवाद नगरी बजार दरबारे सचेत रहेको सन्देश जान्छ।",
+                "zh": "把“市场薪资调整”和常规“绩效加薪”区分开谈，能显得你做过行业调研，理性又专业。",
+                "ko": "정기 '성과급 인상'과 '시장 임금 조정'을 구분해 말하면 감정적이지 않으면서도 업계 기준을 잘 파악하고 있다는 인상을 줘요."
+              }
+            },
+            {
+              "id": "l100-cl-6",
+              "situation": {
+                "en": "Thanking your boss for advocating & setting a follow-up",
+                "ja": "上層部へ掛け合ってくれる上司に感謝し、再確認の時期を聞く",
+                "ne": "माथिल्लो तहमा कुरा लगिदिने म्यानेजरलाई धन्यवाद दिँदै फलो-अप समय सोध्दा",
+                "zh": "感谢主管帮忙向上争取，并约定跟进进展的时间",
+                "ko": "윗선에 건의해 주는 매니저에게 감사하며 다시 확인할 시점 묻기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Manager supports",
+                "ja": "上司の後押し",
+                "ne": "म्यानेजरको साथ",
+                "zh": "主管支持",
+                "ko": "매니저 지원"
+              },
+              "replyRole": {
+                "en": "You lock in next step",
+                "ja": "あなたの感謝と確認",
+                "ne": "तपाईंको फलो-अप",
+                "zh": "你约跟进时间",
+                "ko": "후속 일정 확인"
+              },
+              "prompts": [
+                {
+                  "id": "l100-p-12",
+                  "en": "You've taken on a lot - let me take this to leadership and see what's doable.",
+                  "spokenText": "You've taken on a lot, let me take this to leadership and see what's doable.",
+                  "meaning": {
+                    "en": "Thanking your boss for advocating & setting a follow-up",
+                    "ja": "本当に多くを担ってくれているよね。上層部に掛け合ってどこまでできるか見てみるよ。",
+                    "ne": "तपाईंले धेरै जिम्मेवारी सम्हाल्नुभएको छ - म नेतृत्वसमक्ष यो राखेर के सम्भव छ हेर्छु।",
+                    "zh": "你确实承担了很多 - 我把这事报给管理层，看看能争取到什么程度。",
+                    "ko": "정말 많은 역할을 맡아 주고 있어요. 경영진에 건의해서 어디까지 가능한지 알아볼게요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l100-r-11",
+                  "en": "Thank you for advocating for me! When should we check back in?",
+                  "spokenText": "Thank you for advocating for me! When should we check back in?",
+                  "meaning": {
+                    "en": "Thanking your boss for advocating & setting a follow-up",
+                    "ja": "掛け合ってくださりありがとうございます！いつごろまた進捗を伺えばよいでしょうか？",
+                    "ne": "मेरो पक्षमा कुरा राखिदिनुभएकोमा धन्यवाद! यसबारे हामी फेरि कहिले बुझौँ त?",
+                    "zh": "谢谢您帮我争取！咱们大概什么时候再跟进一下进展？",
+                    "ko": "제 편에서 힘써 주셔서 감사합니다! 언제쯤 다시 진행 상황을 여쭤보면 될까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Keeps your request from stalling in HR queues without sounding pushy.",
+                "ja": "感謝を伝えつつ次の確認時期を聞いておくことで、話が立ち消えになるのを防げます。",
+                "ne": "कृतज्ञता प्रकट गर्दै अर्को फलो-अप मिति सोध्दा प्रस्ताव बीचमै हराउन पाउँदैन।",
+                "zh": "真诚致谢的同时顺口约好下次跟进节点，推进节奏最稳妥。",
+                "ko": "감사를 전하며 다음 확인 시점을 물어두면 재촉하는 느낌 없이 자연스럽게 챙길 수 있어요."
+              }
+            },
+            {
+              "id": "l100-cl-7",
+              "situation": {
+                "en": "Keeping momentum when budgets are frozen",
+                "ja": "予算凍結中でも一時金や次回の見直し時期を相談する",
+                "ne": "बजेट रोक्का हुँदा एकपटकको बोनस वा आगामी पुनरावलोकनबारे सोध्दा",
+                "zh": "遇到预算冻结时商量一次性奖金或锁定下季复议",
+                "ko": "예산 동결 시 일회성 보너스나 다음 분기 재검토 일정 잡아 두기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Budget constraint",
+                "ja": "予算凍結の返答",
+                "ne": "बजेटको अवस्था",
+                "zh": "预算受限",
+                "ko": "예산 동결 안내"
+              },
+              "replyRole": {
+                "en": "Constructive pivot",
+                "ja": "前向きな代替案",
+                "ne": "सकारात्मक विकल्प",
+                "zh": "建设性对策",
+                "ko": "현실적 대안"
+              },
+              "prompts": [
+                {
+                  "id": "l100-p-13",
+                  "en": "Budgets are frozen right now, so we can't adjust base pay until Q3.",
+                  "spokenText": "Budgets are frozen right now, so we can't adjust base pay until Q3.",
+                  "meaning": {
+                    "en": "Keeping momentum when budgets are frozen",
+                    "ja": "今は予算が凍結されていて、第3四半期までは基本給を調整できないんだ。",
+                    "ne": "अहिले बजेट रोक्का भएकोले तेस्रो त्रैमासिक (Q3) सम्म आधारभूत तलब समायोजन गर्न सकिँदैन।",
+                    "zh": "目前预算冻结，第三季度之前我们没法调整基本工资。",
+                    "ko": "지금은 예산이 동결돼서 3분기 전까지는 기본급 조정이 어려워요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l100-r-12",
+                  "en": "I hear you on the freeze. Could we lock in a Q3 review?",
+                  "spokenText": "I hear you on the freeze. Could we lock in a Q3 review?",
+                  "tag": {
+                    "en": "Lock in date",
+                    "ja": "再検討を約束",
+                    "ne": "मिति पक्का",
+                    "zh": "锁定复议",
+                    "ko": "재검토 약속"
+                  },
+                  "meaning": {
+                    "en": "Keeping momentum when budgets are frozen",
+                    "ja": "予算凍結の事情は承知しました。第3四半期での見直しを今ここで約束していただけますか？",
+                    "ne": "बजेट रोक्काको कुरा मैले बुझेँ। के हामी Q3 मा पुनरावलोकन गर्ने गरी समय पक्का गर्न सक्छौँ?",
+                    "zh": "我理解预算冻结的情况。那咱们能先敲定第三季度做一次复议吗？",
+                    "ko": "예산 동결 상황은 충분히 이해합니다. 그럼 3분기에 재검토 일정을 미리 잡아 둘 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l100-r-13",
+                  "en": "Would a one-time bonus be on the table in the meantime?",
+                  "spokenText": "Would a one-time bonus be on the table in the meantime?",
+                  "tag": {
+                    "en": "Spot bonus",
+                    "ja": "一時金を相談",
+                    "ne": "एकपटकको बोनस",
+                    "zh": "一次性奖金",
+                    "ko": "일회성 보너스"
+                  },
+                  "meaning": {
+                    "en": "Keeping momentum when budgets are frozen",
+                    "ja": "それまでの間、一時金（スポットボーナス）をご検討いただく余地はありますか？",
+                    "ne": "त्यसैबीच एकपटकको बोनस (one-time bonus) को सम्भावना रहन्छ होला?",
+                    "zh": "在此期间，有可能考虑发放一笔一次性奖金吗？",
+                    "ko": "그사이 일회성 보너스를 검토해 주실 여지가 있을까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Turns 'not right now' into a concrete alternative or calendar date.",
+                "ja": "「今は難しい」で終わらせず、一時金や再相談の時期など現実的な着地点を探れます。",
+                "ne": "'अहिले मिल्दैन' भन्ने जवाफलाई बोनस वा निश्चित मितिको प्रतिबद्धतामा बदल्न मद्दत गर्छ।",
+                "zh": "把“现在调不了”转化为一次性奖金或日历上明确的下一次复议。",
+                "ko": "'지금은 어렵다'로 끝내지 않고 일회성 보너스나 다음 재검토 일정을 구체적으로 잡아 둘 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l100-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Next Month: Sakura Pitches a Base Pay Raise",
+            "ja": "翌月：サクラが成果をもとに基本給の引き上げを提案する",
+            "ne": "अर्को महिना: साकुराले आधारभूत तलब वृद्धिको प्रस्ताव राख्दा",
+            "zh": "下个月：樱凭业绩成果提出上调基本薪资",
+            "ko": "다음 달: 사쿠라가 성과를 근거로 기본급 인상 제안하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "A month later during a scheduled comp 1-on-1 with the same manager. After leading new client onboarding smoothly, Sakura ties her expanded scope and renewal jump to a clear base pay ask.",
+            "ja": "1か月後、同じマネージャーとの報酬相談の1on1にて。クライアントのオンボーディングを成功させたサクラは、広がった業務範囲と更新率アップを根拠に希望の基本給を提案します。",
+            "ne": "एक महिनापछि त्यही म्यानेजरसँगको पारिश्रमिकसम्बन्धी १-अन-१ भेटमा। क्लाइन्ट अनबोर्डिङको सफल नेतृत्वपछि साकुराले बढेको जिम्मेवारी र नवीकरण वृद्धिका आधारमा स्पष्ट तलब प्रस्ताव राख्छिन्।",
+            "zh": "一个月后，樱和同一位主管进行提前约好的薪酬一对一沟通。在顺利主导完客户导入后，她结合扩大的职责和续约率提升，自信提出目标底薪。",
+            "ko": "한 달 뒤 같은 매니저와 미리 잡아 둔 보상 관련 1대1 미팅. 고객 온보딩을 성공적으로 이끈 사쿠라는 넓어진 업무 범위와 재계약률 상승을 근거로 희망 기본급을 제시합니다."
+          },
+          "turns": [
+            {
+              "id": "l100-c2-t1",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "My scope has grown to leading onboarding, which boosted renewals by 15%.",
+              "spokenText": "My scope has grown to leading onboarding, which boosted renewals by fifteen percent.",
+              "highlights": [
+                "My scope has grown to leading onboarding, which boosted renewals by 15%."
+              ],
+              "meaning": {
+                "en": "My scope has grown to leading onboarding, which boosted renewals by 15%.",
+                "ja": "業務範囲がオンボーディング主導へと広がり、契約更新率が15％上がりました。",
+                "ne": "मेरो जिम्मेवारी अनबोर्डिङ नेतृत्वसम्म विस्तार भएको छ, जसले नवीकरण १५% ले बढायो।",
+                "zh": "我的职责扩展到了主导客户导入，带动续约率提升了15%。",
+                "ko": "제 업무 범위가 온보딩 주도로 넓어지면서 재계약률을 15% 높였습니다."
+              }
+            },
+            {
+              "id": "l100-c2-t2",
+              "who": "Manager",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Huge impact this half! What salary number were you thinking?",
+              "spokenText": "Huge impact this half! What salary number were you thinking?",
+              "highlights": [],
+              "meaning": {
+                "en": "Huge impact this half! What salary number were you thinking?",
+                "ja": "今期すごく大きな貢献だったよ！希望額はどのくらいを考えている？",
+                "ne": "यो छ महिनामा ठूलो प्रभाव पार्यौ! कति जति तलब सोचिरहेकी छौ?",
+                "zh": "这半年贡献确实非常大！你心里期望的薪资数字是多少？",
+                "ko": "이번 반기에 기여도가 정말 컸어요! 희망하는 연봉 수준이 어느 정도인가요?"
+              }
+            },
+            {
+              "id": "l100-c2-t3",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Based on my expanded scope, I'd love to bring my base pay to $78,000.",
+              "spokenText": "Based on my expanded scope, I'd love to bring my base pay to seventy-eight thousand dollars.",
+              "highlights": [
+                "Based on my expanded scope, I'd love to bring my base pay to $78,000."
+              ],
+              "meaning": {
+                "en": "Based on my expanded scope, I'd love to bring my base pay to $78,000.",
+                "ja": "広がった役割を踏まえて、基本給を78,000ドルにしていただきたいです。",
+                "ne": "बढेको जिम्मेवारीको आधारमा म मेरो आधारभूत तलब $78,000 पुर्याउन चाहन्छु।",
+                "zh": "结合扩大的职责范围，我希望能把基本年薪调到 78,000 美元。",
+                "ko": "넓어진 업무 범위를 고려해 기본급을 78,000달러로 맞추고 싶습니다."
+              }
+            },
+            {
+              "id": "l100-c2-t4",
+              "who": "Manager",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Well earned - let me take that base pay request to finance today!",
+              "spokenText": "Well earned, let me take that base pay request to finance today!",
+              "highlights": [
+                "base pay"
+              ],
+              "meaning": {
+                "en": "Well earned - let me take that base pay request to finance today!",
+                "ja": "十分見合う実績だよ。今日さっそく経理・人事へその基本給の申請を持っていくね！",
+                "ne": "तपाईं यसको हकदार हुनुहुन्छ - म आजै फाइनान्समा यो आधारभूत तलबको कुरा लैजान्छु!",
+                "zh": "完全值得 - 我今天就拿这个基本薪资方案去跟财务争取！",
+                "ko": "충분히 자격 있어요. 오늘 바로 재무팀에 그 기본급 조정안을 올릴게요!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l100-vc-1",
+      "en": "Check your pay stub in the HR portal.",
+      "spokenText": "Check your pay stub in the HR portal.",
+      "practiceKind": "vocab",
+      "vocabWord": "pay stub",
+      "vocabWordSpoken": "pay stub",
+      "vocabShortGloss": {
+        "ja": "給与明細",
+        "ne": "पे स्टब/विवरण",
+        "zh": "工资单明细",
+        "ko": "급여 명세서"
+      },
+      "vocabMeaningEn": "the itemized breakdown of hours, taxes withheld, and final deposit for a pay period",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "pay stub",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Raise Words",
+        "ja": "給与・昇給単語",
+        "ne": "तलब र वृद्धि शब्द",
+        "zh": "薪资与加薪词",
+        "ko": "급여·인상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: pay stub",
+        "ja": "重要単語：pay stub",
+        "ne": "मुख्य शब्द: pay stub",
+        "zh": "核心词汇：pay stub",
+        "ko": "핵심 단어: pay stub"
+      },
+      "meaning": {
+        "en": "the itemized breakdown of hours, taxes withheld, and final deposit for a pay period",
+        "ja": "勤務時間・源泉徴収税・手取り振込額の内訳が載った給与明細書",
+        "ne": "काम गरेको घण्टा, काटिएको कर र खातामा जम्मा भएको रकमको विस्तृत विवरण",
+        "zh": "列出工时、预扣税款及最终实发金额的工资明细单",
+        "ko": "근무 시간, 원천징수 세금, 최종 실수령액이 적힌 급여 명세서"
+      },
+      "scene": "office-desk",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-vc-2",
+      "en": "My gross pay stayed the same, though net pay shifted.",
+      "spokenText": "My gross pay stayed the same, though net pay shifted.",
+      "practiceKind": "vocab",
+      "vocabWord": "gross vs. net",
+      "vocabWordSpoken": "gross versus net",
+      "vocabShortGloss": {
+        "ja": "額面と手取り",
+        "ne": "कुल र खुद तलब",
+        "zh": "税前与税后",
+        "ko": "세전과 세후"
+      },
+      "vocabMeaningEn": "total pay before taxes and deductions (gross) versus actual take-home pay (net)",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "net pay",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Raise Words",
+        "ja": "給与・昇給単語",
+        "ne": "तलब र वृद्धि शब्द",
+        "zh": "薪资与加薪词",
+        "ko": "급여·인상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: gross vs. net",
+        "ja": "重要単語：gross vs. net",
+        "ne": "मुख्य शब्द: gross vs. net",
+        "zh": "核心词汇：gross vs. net",
+        "ko": "핵심 단어: gross vs. net"
+      },
+      "meaning": {
+        "en": "total pay before taxes and deductions (gross) versus actual take-home pay (net)",
+        "ja": "税金や控除を引かれる前の総額（額面・gross）と口座に振り込まれる実際の手取り（net）",
+        "ne": "कर कट्टा अघिको कुल तलब (gross) र हातमा आउने खुद तलब (net)",
+        "zh": "扣除税费与社保前的总薪资（gross）和实际打进银行卡的到手工资（net）",
+        "ko": "세금과 공제 전 총액(세전·gross)과 실제로 통장에 들어오는 실수령액(세후·net)"
+      },
+      "scene": "office-desk",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-vp-3",
+      "en": "Did you set up direct deposit for payday?",
+      "spokenText": "Did you set up direct deposit for payday?",
+      "practiceKind": "vocab",
+      "vocabWord": "direct deposit",
+      "vocabWordSpoken": "direct deposit",
+      "vocabShortGloss": {
+        "ja": "口座振込",
+        "ne": "सिधा बैंक जम्मा",
+        "zh": "银行直发",
+        "ko": "계좌 자동 입금"
+      },
+      "vocabMeaningEn": "automatic electronic transfer of your paycheck straight into your checking account on payday",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "direct deposit",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Raise Words",
+        "ja": "給与・昇給単語",
+        "ne": "तलब र वृद्धि शब्द",
+        "zh": "薪资与加薪词",
+        "ko": "급여·인상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: direct deposit",
+        "ja": "重要単語：direct deposit",
+        "ne": "मुख्य शब्द: direct deposit",
+        "zh": "核心词汇：direct deposit",
+        "ko": "핵심 단어: direct deposit"
+      },
+      "meaning": {
+        "en": "automatic electronic transfer of your paycheck straight into your checking account on payday",
+        "ja": "給料日に小切手ではなく銀行口座へ直接自動で振り込まれる仕組み",
+        "ne": "चेकको सट्टा तलब सिधै बैंक खातामा जम्मा हुने स्वचालित प्रणाली",
+        "zh": "发薪日自动把工资电子转账到你个人银行账户的发放方式",
+        "ko": "급여일에 수표 대신 내 은행 계좌로 바로 전자 이체되는 급여 지급 방식"
+      },
+      "scene": "office-desk",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-vp-4",
+      "en": "Check your tax withholding on your first pay stub.",
+      "spokenText": "Check your tax withholding on your first pay stub.",
+      "practiceKind": "vocab",
+      "vocabWord": "withholding",
+      "vocabWordSpoken": "withholding",
+      "vocabShortGloss": {
+        "ja": "源泉徴収",
+        "ne": "कर कट्टी",
+        "zh": "代扣税款",
+        "ko": "원천징수"
+      },
+      "vocabMeaningEn": "the income tax amount your employer automatically takes out of each paycheck",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "withholding",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Raise Words",
+        "ja": "給与・昇給単語",
+        "ne": "तलब र वृद्धि शब्द",
+        "zh": "薪资与加薪词",
+        "ko": "급여·인상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: withholding",
+        "ja": "重要単語：withholding",
+        "ne": "मुख्य शब्द: withholding",
+        "zh": "核心词汇：withholding",
+        "ko": "핵심 단어: withholding"
+      },
+      "meaning": {
+        "en": "the income tax amount your employer automatically takes out of each paycheck",
+        "ja": "雇用主が毎回の給与からあらかじめ差し引いて納税する所得税などの天引き分",
+        "ne": "रोजगारदाताले प्रत्येक तलबबाट करबापत पहिले नै कट्टा गर्ने रकम",
+        "zh": "雇主每次发薪时预先从工资里代扣代缴的个人所得税额",
+        "ko": "회사가 매달 급여를 줄 때 세금 명목으로 미리 떼어 놓는 원천징수액"
+      },
+      "scene": "office-desk",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-vc-4",
+      "en": "Saturday inventory counts as overtime.",
+      "spokenText": "Saturday inventory counts as overtime.",
+      "practiceKind": "vocab",
+      "vocabWord": "overtime",
+      "vocabWordSpoken": "overtime",
+      "vocabShortGloss": {
+        "ja": "残業・時間外",
+        "ne": "ओभरटाइम",
+        "zh": "加班工时",
+        "ko": "초과근무"
+      },
+      "vocabMeaningEn": "hours worked beyond 40 in a week for hourly roles, typically paid at 1.5x",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "overtime",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Raise Words",
+        "ja": "給与・昇給単語",
+        "ne": "तलब र वृद्धि शब्द",
+        "zh": "薪资与加薪词",
+        "ko": "급여·인상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: overtime",
+        "ja": "重要単語：overtime",
+        "ne": "मुख्य शब्द: overtime",
+        "zh": "核心词汇：overtime",
+        "ko": "핵심 단어: overtime"
+      },
+      "meaning": {
+        "en": "hours worked beyond 40 in a week for hourly roles, typically paid at 1.5x",
+        "ja": "時給制の職場で週40時間を超えた分の労働（通常は1.5倍の時給で支給）",
+        "ne": "साताको ४० घण्टाभन्दा बढी काम गरेको समय (प्रायः १.५ गुणा दरले भुक्तानी हुने)",
+        "zh": "时薪岗位每周超过40小时的加班时间（通常按1.5倍时薪计算）",
+        "ko": "시급직에서 주 40시간을 넘어 일한 시간 (보통 1.5배 수당 지급)"
+      },
+      "scene": "office-desk",
+      "seed": 104,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-vc-3",
+      "en": "Airport rideshares are reimbursable with a receipt.",
+      "spokenText": "Airport rideshares are reimbursable with a receipt.",
+      "practiceKind": "vocab",
+      "vocabWord": "reimbursable",
+      "vocabWordSpoken": "reimbursable",
+      "vocabShortGloss": {
+        "ja": "経費精算可",
+        "ne": "सोधभर्ना हुने",
+        "zh": "可报销",
+        "ko": "경비 환급 가능"
+      },
+      "vocabMeaningEn": "a work-related expense the company will pay you back for",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "reimbursable",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Raise Words",
+        "ja": "給与・昇給単語",
+        "ne": "तलब र वृद्धि शब्द",
+        "zh": "薪资与加薪词",
+        "ko": "급여·인상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: reimbursable",
+        "ja": "重要単語：reimbursable",
+        "ne": "मुख्य शब्द: reimbursable",
+        "zh": "核心词汇：reimbursable",
+        "ko": "핵심 단어: reimbursable"
+      },
+      "meaning": {
+        "en": "a work-related expense the company will pay you back for",
+        "ja": "業務で立て替えたあとに会社から払い戻してもらえる経費対象",
+        "ne": "कम्पनीले पछि फिर्ता भुक्तानी दिने कामसम्बन्धी खर्च",
+        "zh": "公司会在你垫付后凭据退还的工作支出",
+        "ko": "업무상 먼저 지출한 뒤 회사에서 돌려받을 수 있는 경비 대상"
+      },
+      "scene": "office-desk",
+      "seed": 105,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-vp-7",
+      "en": "We get a $60 meal per diem on work trips.",
+      "spokenText": "We get a sixty dollar meal per diem on work trips.",
+      "practiceKind": "vocab",
+      "vocabWord": "per diem",
+      "vocabWordSpoken": "per diem",
+      "vocabShortGloss": {
+        "ja": "日当手当",
+        "ne": "दैनिक भत्ता",
+        "zh": "每日津贴",
+        "ko": "일비(출장 식대)"
+      },
+      "vocabMeaningEn": "a fixed daily allowance the company gives you for meals and travel costs on work trips",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "per diem",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Raise Words",
+        "ja": "給与・昇給単語",
+        "ne": "तलब र वृद्धि शब्द",
+        "zh": "薪资与加薪词",
+        "ko": "급여·인상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: per diem",
+        "ja": "重要単語：per diem",
+        "ne": "मुख्य शब्द: per diem",
+        "zh": "核心词汇：per diem",
+        "ko": "핵심 단어: per diem"
+      },
+      "meaning": {
+        "en": "a fixed daily allowance the company gives you for meals and travel costs on work trips",
+        "ja": "出張中の食事代や雑費として1日あたり定額で支給される日当",
+        "ne": "कामको यात्रामा खाना र खर्चका लागि कम्पनीले दिने निश्चित दैनिक भत्ता",
+        "zh": "出差期间公司按天发放的固定餐费和日常开销津贴",
+        "ko": "출장 중 식사나 잡비 명목으로 하루당 정액 지급되는 일당"
+      },
+      "scene": "office-desk",
+      "seed": 106,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-vp-8",
+      "en": "Upload the itemized receipt in the portal.",
+      "spokenText": "Upload the itemized receipt in the portal.",
+      "practiceKind": "vocab",
+      "vocabWord": "receipt",
+      "vocabWordSpoken": "receipt",
+      "vocabShortGloss": {
+        "ja": "領収書",
+        "ne": "बिल/रसिद",
+        "zh": "小票/发票",
+        "ko": "영수증"
+      },
+      "vocabMeaningEn": "printed or digital itemized proof of what you bought, required for expense approval",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "receipt",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Raise Words",
+        "ja": "給与・昇給単語",
+        "ne": "तलब र वृद्धि शब्द",
+        "zh": "薪资与加薪词",
+        "ko": "급여·인상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: receipt",
+        "ja": "重要単語：receipt",
+        "ne": "मुख्य शब्द: receipt",
+        "zh": "核心词汇：receipt",
+        "ko": "핵심 단어: receipt"
+      },
+      "meaning": {
+        "en": "printed or digital itemized proof of what you bought, required for expense approval",
+        "ja": "経費精算の承認に必要な、購入品目や金額が印字された領収書・レシート",
+        "ne": "खर्च स्वीकृत गर्न चाहिने खरिद विवरण खुलेको छापिएको वा डिजिटल रसिद",
+        "zh": "报销审批时必需的纸质或电子消费明细小票",
+        "ko": "경비 환급 승인을 받기 위해 제출해야 하는 구매 내역 영수증"
+      },
+      "scene": "office-desk",
+      "seed": 107,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-vp-9",
+      "en": "Strong review scores usually earn a yearly merit raise.",
+      "spokenText": "Strong review scores usually earn a yearly merit raise.",
+      "practiceKind": "vocab",
+      "vocabWord": "merit raise",
+      "vocabWordSpoken": "merit raise",
+      "vocabShortGloss": {
+        "ja": "成果昇給",
+        "ne": "प्रदर्शन वृद्धि",
+        "zh": "绩效加薪",
+        "ko": "성과급 인상"
+      },
+      "vocabMeaningEn": "a pay increase awarded for strong individual job performance during annual reviews",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "merit raise",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Raise Words",
+        "ja": "給与・昇給単語",
+        "ne": "तलब र वृद्धि शब्द",
+        "zh": "薪资与加薪词",
+        "ko": "급여·인상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: merit raise",
+        "ja": "重要単語：merit raise",
+        "ne": "मुख्य शब्द: merit raise",
+        "zh": "核心词汇：merit raise",
+        "ko": "핵심 단어: merit raise"
+      },
+      "meaning": {
+        "en": "a pay increase awarded for strong individual job performance during annual reviews",
+        "ja": "年間の勤務評価や成果に応じて与えられる定例のベースアップ昇給",
+        "ne": "वार्षिक समीक्षामा राम्रो कार्यसम्पादनको आधारमा दिइने तलब वृद्धि",
+        "zh": "在年度绩效评估中因个人工作表现突出而获得的常规涨薪",
+        "ko": "연간 성과 평가에서 우수한 실적을 인정받아 오르는 성과 연동 연봉 인상"
+      },
+      "scene": "office-desk",
+      "seed": 108,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-vp-10",
+      "en": "I'm asking for a market adjustment based on my new scope.",
+      "spokenText": "I'm asking for a market adjustment based on my new scope.",
+      "practiceKind": "vocab",
+      "vocabWord": "market adjustment",
+      "vocabWordSpoken": "market adjustment",
+      "vocabShortGloss": {
+        "ja": "相場水準調整",
+        "ne": "बजार समायोजन",
+        "zh": "市场薪资调整",
+        "ko": "시장 임금 조정"
+      },
+      "vocabMeaningEn": "a salary bump to bring your pay in line with what similar roles earn in the job market",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "market adjustment",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Raise Words",
+        "ja": "給与・昇給単語",
+        "ne": "तलब र वृद्धि शब्द",
+        "zh": "薪资与加薪词",
+        "ko": "급여·인상 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: market adjustment",
+        "ja": "重要単語：market adjustment",
+        "ne": "मुख्य शब्द: market adjustment",
+        "zh": "核心词汇：market adjustment",
+        "ko": "핵심 단어: market adjustment"
+      },
+      "meaning": {
+        "en": "a salary bump to bring your pay in line with what similar roles earn in the job market",
+        "ja": "業界の市場相場や広がった業務内容に合わせて給与水準を引き上げる調整",
+        "ne": "उस्तै भूमिकाको बजार दरअनुसार तलब मिलाउन गरिने पारिश्रमिक समायोजन",
+        "zh": "为了让你的薪酬与行业同类岗位的市场行情对齐而做的调薪",
+        "ko": "동종 업계와 유사 직무의 시장 임금 수준에 맞춰 급여를 올려 주는 조정"
+      },
+      "scene": "office-desk",
+      "seed": 109,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-p-1",
+      "en": "Quick check on Friday's pay stub - my Saturday hours didn't show up.",
+      "spokenText": "Quick check on Friday's pay stub, my Saturday hours didn't show up.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good catch! Let me check with payroll and get it on the next run.",
+        "spokenText": "Good catch! Let me check with payroll and get it on the next run."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "Flagging missing hours or withholding issues on a pay stub - Treat payroll mix-ups as simple clerical glitches, never personal blame.",
+        "ja": "給与明細の勤務時間の抜けや税金控除を穏やかに確認する（誰かを責めるトーンではなく「システムに反映されていないみたい」と事務確認として切り出しましょう。）",
+        "ne": "पे स्टबमा छुटेको घण्टा वा कर कट्टीबारे विनम्रतापूर्वक सोध्दा (कसैको गल्ती देखाउनुभन्दा सामान्य प्राविधिक छुट जस्तो गरी कुरा राख्नु राम्रो हुन्छ।)",
+        "zh": "平和指出工资单漏算工时或预扣税异常（把漏算当成普通系统遗漏来核对，语气自然不带火药味。）",
+        "ko": "급여 명세서에 빠진 시간이나 세금 공제 부드럽게 알리기 (누군가의 실수를 따지기보다 단순 전산 누락을 확인하는 톤으로 말하면 훨씬 매끄러워요.)"
+      },
+      "meaning": {
+        "en": "Flagging missing hours or withholding issues on a pay stub",
+        "ja": "金曜の給与明細について確認なのですが、土曜に入った勤務時間が反映されていないようです。",
+        "ne": "शुक्रबारको पे स्टबबारे सानो जिज्ञासा - मेरो शनिबारको कामको घण्टा त्यसमा देखिएन नि।",
+        "zh": "想快速核对一下周五的工资单 - 我周六的工时好像没显示出来。",
+        "ko": "금요일 급여 명세서 확인차 말씀드려요. 토요일 근무 시간이 반영되지 않은 것 같아요."
+      },
+      "scene": "office-desk",
+      "seed": 110,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l100-p-2",
+      "en": "My withholding looks higher on this check - could payroll verify it?",
+      "spokenText": "My withholding looks higher on this check, could payroll verify it?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good catch! Let me check with payroll and get it on the next run.",
+        "spokenText": "Good catch! Let me check with payroll and get it on the next run."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "Flagging missing hours or withholding issues on a pay stub - Treat payroll mix-ups as simple clerical glitches, never personal blame.",
+        "ja": "給与明細の勤務時間の抜けや税金控除を穏やかに確認する（誰かを責めるトーンではなく「システムに反映されていないみたい」と事務確認として切り出しましょう。）",
+        "ne": "पे स्टबमा छुटेको घण्टा वा कर कट्टीबारे विनम्रतापूर्वक सोध्दा (कसैको गल्ती देखाउनुभन्दा सामान्य प्राविधिक छुट जस्तो गरी कुरा राख्नु राम्रो हुन्छ।)",
+        "zh": "平和指出工资单漏算工时或预扣税异常（把漏算当成普通系统遗漏来核对，语气自然不带火药味。）",
+        "ko": "급여 명세서에 빠진 시간이나 세금 공제 부드럽게 알리기 (누군가의 실수를 따지기보다 단순 전산 누락을 확인하는 톤으로 말하면 훨씬 매끄러워요.)"
+      },
+      "meaning": {
+        "en": "Flagging missing hours or withholding issues on a pay stub",
+        "ja": "今回の給与は源泉徴収額がいつもより多いようなのですが、給与担当に確認してもらえますか？",
+        "ne": "यो तलबमा कर कट्टी अलि बढी भएजस्तो देखियो - पेरोल शाखाले जाँचिदिन सक्छ?",
+        "zh": "这次工资条上的预扣税好像高了一些 - 能请薪资组帮忙核对一下吗？",
+        "ko": "이번 급여에서 원천징수 금액이 좀 높아 보이는데, 급여팀에 확인 요청해 주실 수 있을까요?"
+      },
+      "scene": "office-desk",
+      "seed": 111,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l100-r-1",
+      "en": "Good catch! Let me check with payroll and get it on the next run.",
+      "spokenText": "Good catch! Let me check with payroll and get it on the next run.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "When someone says \"Quick check on Friday's pay stub - my Saturday hours didn't show up.\" (Treat payroll mix-ups as simple clerical glitches, never personal blame.)",
+        "ja": "「Quick check on Friday's pay stub - my Saturday hours didn't show up.」と言われたときの返事（誰かを責めるトーンではなく「システムに反映されていないみたい」と事務確認として切り出しましょう。）",
+        "ne": "\"Quick check on Friday's pay stub - my Saturday hours didn't show up.\" भन्दा फर्काउने जवाफ (कसैको गल्ती देखाउनुभन्दा सामान्य प्राविधिक छुट जस्तो गरी कुरा राख्नु राम्रो हुन्छ।)",
+        "zh": "当对方说“Quick check on Friday's pay stub - my Saturday hours didn't show up.”时的回应（把漏算当成普通系统遗漏来核对，语气自然不带火药味。）",
+        "ko": "\"Quick check on Friday's pay stub - my Saturday hours didn't show up.\"라고 말을 걸어왔을 때의 대답 (누군가의 실수를 따지기보다 단순 전산 누락을 확인하는 톤으로 말하면 훨씬 매끄러워요.)"
+      },
+      "meaning": {
+        "en": "Flagging missing hours or withholding issues on a pay stub",
+        "ja": "よく気づいてくれたね！給与担当に確認して、次の振込処理に載せるよ。",
+        "ne": "राम्रो ख्याल गर्नुभयो! म पेरोलसँग बुझेर अर्को भुक्तानीमा राखिदिन्छु।",
+        "zh": "幸亏你发现了！我跟薪资组核对一下，加进下一次发薪。",
+        "ko": "잘 발견했네요! 급여팀에 확인해서 다음 지급에 바로 반영해 줄게요."
+      },
+      "scene": "office-desk",
+      "seed": 112,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l100-r-2",
+      "en": "Thanks for flagging that - payroll can fix it before Tuesday's direct deposit.",
+      "spokenText": "Thanks for flagging that, payroll can fix it before Tuesday's direct deposit.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "When someone says \"Quick check on Friday's pay stub - my Saturday hours didn't show up.\" (Treat payroll mix-ups as simple clerical glitches, never personal blame.)",
+        "ja": "「Quick check on Friday's pay stub - my Saturday hours didn't show up.」と言われたときの返事（誰かを責めるトーンではなく「システムに反映されていないみたい」と事務確認として切り出しましょう。）",
+        "ne": "\"Quick check on Friday's pay stub - my Saturday hours didn't show up.\" भन्दा फर्काउने जवाफ (कसैको गल्ती देखाउनुभन्दा सामान्य प्राविधिक छुट जस्तो गरी कुरा राख्नु राम्रो हुन्छ।)",
+        "zh": "当对方说“Quick check on Friday's pay stub - my Saturday hours didn't show up.”时的回应（把漏算当成普通系统遗漏来核对，语气自然不带火药味。）",
+        "ko": "\"Quick check on Friday's pay stub - my Saturday hours didn't show up.\"라고 말을 걸어왔을 때의 대답 (누군가의 실수를 따지기보다 단순 전산 누락을 확인하는 톤으로 말하면 훨씬 매끄러워요.)"
+      },
+      "meaning": {
+        "en": "Flagging missing hours or withholding issues on a pay stub",
+        "ja": "教えてくれてありがとう。火曜の口座振込までに給与担当で修正できるよ。",
+        "ne": "औँल्याइदिनुभएकोमा धन्यवाद - मंगलबारको बैंक जम्माअघि नै पेरोलले सच्याइदिन्छ।",
+        "zh": "谢谢提醒 - 薪资组周二银行直发前就能改好。",
+        "ko": "알려 줘서 고마워요. 화요일 계좌 입금 전에 급여팀이 바로잡아 줄 거예요."
+      },
+      "scene": "office-desk",
+      "seed": 113,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l100-p-3",
+      "en": "Payroll is adding those missing hours right away.",
+      "spokenText": "Payroll is adding those missing hours right away.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Appreciate it! Will that hit a separate deposit or Friday's check?",
+        "spokenText": "Appreciate it! Will that hit a separate deposit or Friday's check?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "Confirming deposit timing & submitting itemized receipts - Finance teams almost always need the itemized receipt, not just the card slip, and asking about deposit timing helps you plan bills calmly.",
+        "ja": "不足分の振込方法の確認と、明細つき領収書の提出（カードの控えだけでなく注文内容が印字された明細レシートを提出するのが鉄則で、別振込か次回合算かも聞いておくと安心です。）",
+        "ne": "रकम जम्मा हुने तरिका बुझ्दा र विवरणसहितको बिल बुझाउँदा (कार्ड स्लिप मात्र नभई खरिद विवरण खुलेको बिल (itemized receipt) चाहिन्छ, र जम्मा समय सोध्दा खर्च मिलाउन सजिलो हुन्छ।)",
+        "zh": "确认补发方式并及时上传带明细小票（报销通常需要带具体消费明细的小票，而不是刷卡单，问清何时补发也能让你安心安排账单。）",
+        "ko": "입금 방식 확인과 세부 영수증 제출하기 (카드 전표만 올리기보다 주문 내역이 찍힌 영수증을 올려야 한 번에 승인되고, 입금 시점까지 물어두면 자금 계획을 세우기 편해요.)"
+      },
+      "meaning": {
+        "en": "Confirming deposit timing & submitting itemized receipts",
+        "ja": "抜けていた時間分、給与担当がすぐ追加処理してくれるよ。",
+        "ne": "पेरोलले छुटेको घण्टा तुरुन्तै थपिदिँदै छ।",
+        "zh": "薪资组现在就把漏算的工时补上。",
+        "ko": "급여팀에서 누락된 시간을 바로 추가해 주고 있어요."
+      },
+      "scene": "office-desk",
+      "seed": 114,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-p-4",
+      "en": "Just upload the itemized receipt in the portal and I'll approve it.",
+      "spokenText": "Just upload the itemized receipt in the portal and I'll approve it.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Appreciate it! Will that hit a separate deposit or Friday's check?",
+        "spokenText": "Appreciate it! Will that hit a separate deposit or Friday's check?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "Confirming deposit timing & submitting itemized receipts - Finance teams almost always need the itemized receipt, not just the card slip, and asking about deposit timing helps you plan bills calmly.",
+        "ja": "不足分の振込方法の確認と、明細つき領収書の提出（カードの控えだけでなく注文内容が印字された明細レシートを提出するのが鉄則で、別振込か次回合算かも聞いておくと安心です。）",
+        "ne": "रकम जम्मा हुने तरिका बुझ्दा र विवरणसहितको बिल बुझाउँदा (कार्ड स्लिप मात्र नभई खरिद विवरण खुलेको बिल (itemized receipt) चाहिन्छ, र जम्मा समय सोध्दा खर्च मिलाउन सजिलो हुन्छ।)",
+        "zh": "确认补发方式并及时上传带明细小票（报销通常需要带具体消费明细的小票，而不是刷卡单，问清何时补发也能让你安心安排账单。）",
+        "ko": "입금 방식 확인과 세부 영수증 제출하기 (카드 전표만 올리기보다 주문 내역이 찍힌 영수증을 올려야 한 번에 승인되고, 입금 시점까지 물어두면 자금 계획을 세우기 편해요.)"
+      },
+      "meaning": {
+        "en": "Confirming deposit timing & submitting itemized receipts",
+        "ja": "ポータルに明細つきの領収書をアップしてくれれば承認するよ。",
+        "ne": "पोर्टलमा विवरणसहितको बिल अपलोड गरिदिनुस्, म स्वीकृत गर्छु।",
+        "zh": "把带明细的小票上传到报销系统就行，我来批。",
+        "ko": "포털에 세부 내역이 찍힌 영수증을 올리면 바로 승인할게요."
+      },
+      "scene": "office-desk",
+      "seed": 115,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-3",
+      "en": "Appreciate it! Will that hit a separate deposit or Friday's check?",
+      "spokenText": "Appreciate it! Will that hit a separate deposit or Friday's check?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "When someone says \"Payroll is adding those missing hours right away.\" (Finance teams almost always need the itemized receipt, not just the card slip, and asking about deposit timing helps you plan bills calmly.)",
+        "ja": "「Payroll is adding those missing hours right away.」と言われたときの返事（カードの控えだけでなく注文内容が印字された明細レシートを提出するのが鉄則で、別振込か次回合算かも聞いておくと安心です。）",
+        "ne": "\"Payroll is adding those missing hours right away.\" भन्दा फर्काउने जवाफ (कार्ड स्लिप मात्र नभई खरिद विवरण खुलेको बिल (itemized receipt) चाहिन्छ, र जम्मा समय सोध्दा खर्च मिलाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“Payroll is adding those missing hours right away.”时的回应（报销通常需要带具体消费明细的小票，而不是刷卡单，问清何时补发也能让你安心安排账单。）",
+        "ko": "\"Payroll is adding those missing hours right away.\"라고 말을 걸어왔을 때의 대답 (카드 전표만 올리기보다 주문 내역이 찍힌 영수증을 올려야 한 번에 승인되고, 입금 시점까지 물어두면 자금 계획을 세우기 편해요.)"
+      },
+      "meaning": {
+        "en": "Confirming deposit timing & submitting itemized receipts",
+        "ja": "助かります！そちらは別振込になりますか、それとも次回の金曜の給与に入りますか？",
+        "ne": "धन्यवाद! त्यो छुट्टै जम्मा हुन्छ कि शुक्रबारको तलबमा मिसिएर आउँछ?",
+        "zh": "太感谢了！那笔钱会单独补发到账，还是跟周五的工资一起发？",
+        "ko": "감사합니다! 그 금액은 따로 입금되나요, 아니면 다음 금요일 급여에 포함되나요?"
+      },
+      "scene": "office-desk",
+      "seed": 116,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-4",
+      "en": "I'll upload the itemized receipt in the portal right now.",
+      "spokenText": "I'll upload the itemized receipt in the portal right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "When someone says \"Payroll is adding those missing hours right away.\" (Finance teams almost always need the itemized receipt, not just the card slip, and asking about deposit timing helps you plan bills calmly.)",
+        "ja": "「Payroll is adding those missing hours right away.」と言われたときの返事（カードの控えだけでなく注文内容が印字された明細レシートを提出するのが鉄則で、別振込か次回合算かも聞いておくと安心です。）",
+        "ne": "\"Payroll is adding those missing hours right away.\" भन्दा फर्काउने जवाफ (कार्ड स्लिप मात्र नभई खरिद विवरण खुलेको बिल (itemized receipt) चाहिन्छ, र जम्मा समय सोध्दा खर्च मिलाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“Payroll is adding those missing hours right away.”时的回应（报销通常需要带具体消费明细的小票，而不是刷卡单，问清何时补发也能让你安心安排账单。）",
+        "ko": "\"Payroll is adding those missing hours right away.\"라고 말을 걸어왔을 때의 대답 (카드 전표만 올리기보다 주문 내역이 찍힌 영수증을 올려야 한 번에 승인되고, 입금 시점까지 물어두면 자금 계획을 세우기 편해요.)"
+      },
+      "meaning": {
+        "en": "Confirming deposit timing & submitting itemized receipts",
+        "ja": "今すぐ明細つきの領収書をポータルにアップロードしますね。",
+        "ne": "म अहिल्यै पोर्टलमा विवरणसहितको बिल अपलोड गर्दिन्छु।",
+        "zh": "我现在就把带明细的小票上传到报销系统里。",
+        "ko": "지금 바로 세부 내역이 찍힌 영수증을 포털에 올릴게요."
+      },
+      "scene": "office-desk",
+      "seed": 117,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-5",
+      "en": "Awesome, submitting that right now.",
+      "spokenText": "Awesome, submitting that right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "When someone says \"Payroll is adding those missing hours right away.\" (Finance teams almost always need the itemized receipt, not just the card slip, and asking about deposit timing helps you plan bills calmly.)",
+        "ja": "「Payroll is adding those missing hours right away.」と言われたときの返事（カードの控えだけでなく注文内容が印字された明細レシートを提出するのが鉄則で、別振込か次回合算かも聞いておくと安心です。）",
+        "ne": "\"Payroll is adding those missing hours right away.\" भन्दा फर्काउने जवाफ (कार्ड स्लिप मात्र नभई खरिद विवरण खुलेको बिल (itemized receipt) चाहिन्छ, र जम्मा समय सोध्दा खर्च मिलाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“Payroll is adding those missing hours right away.”时的回应（报销通常需要带具体消费明细的小票，而不是刷卡单，问清何时补发也能让你安心安排账单。）",
+        "ko": "\"Payroll is adding those missing hours right away.\"라고 말을 걸어왔을 때의 대답 (카드 전표만 올리기보다 주문 내역이 찍힌 영수증을 올려야 한 번에 승인되고, 입금 시점까지 물어두면 자금 계획을 세우기 편해요.)"
+      },
+      "meaning": {
+        "en": "Confirming deposit timing & submitting itemized receipts",
+        "ja": "ありがとうございます、今すぐ申請を出しますね。",
+        "ne": "गज्जब, म अहिल्यै त्यो बुझाउँदैछु।",
+        "zh": "太好了，我现在马上提交。",
+        "ko": "좋네요, 지금 바로 제출할게요."
+      },
+      "scene": "office-desk",
+      "seed": 118,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-p-5",
+      "en": "Before I book this, is the client lunch reimbursable?",
+      "spokenText": "Before I book this, is the client lunch reimbursable?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep, client lunch is reimbursable - and you get a $60 meal per diem on the trip.",
+        "spokenText": "Yep, client lunch is reimbursable, and you get a sixty dollar meal per diem on the trip."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "Checking reimbursable expenses & per diem upfront - Checking expense rules before paying out of pocket keeps you from getting stuck with an unapproved bill.",
+        "ja": "経費精算や日当のルールを支出前に確認する（立て替える前に「経費になるか・日当か」を確認しておけば、あとで自腹になるトラブルを防げます。）",
+        "ne": "खर्च र दैनिक भत्ताबारे पैसा खर्च गर्नुअघि बुझ्दा (आफ्नै खल्तीबाट तिर्नुअघि नै खर्च नियम बुझ्दा पछि बिल अस्वीकृत हुने झन्झट हुँदैन।)",
+        "zh": "花钱前提前确认客户餐费报销与每日津贴（垫付之前先问清报销还是走津贴，能避免事后报不下来自己贴钱。）",
+        "ko": "지출 전 경비 환급 및 출장 일비 기준 확인하기 (사비로 먼저 결제하기 전에 환급·일비 기준을 물어보면 나중에 곤란해질 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking reimbursable expenses & per diem upfront",
+        "ja": "予約する前に確認なのですが、クライアントとのランチ代は経費精算できますか？",
+        "ne": "बुक गर्नुअघि बुझ्न खोजेको, क्लाइन्टसँगको लन्च खर्च सोधभर्ना हुन्छ कि हुँदैन?",
+        "zh": "预订之前想确认一下，请客户吃午饭这笔费用可以报销吗？",
+        "ko": "예약하기 전에 확인차 여쭤보는데, 클라이언트 점심 식사 비용은 경비 처리가 되나요?"
+      },
+      "scene": "office-desk",
+      "seed": 119,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-p-7",
+      "en": "Does this trip use a daily per diem or itemized receipts?",
+      "spokenText": "Does this trip use a daily per diem or itemized receipts?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep, client lunch is reimbursable - and you get a $60 meal per diem on the trip.",
+        "spokenText": "Yep, client lunch is reimbursable, and you get a sixty dollar meal per diem on the trip."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "Checking reimbursable expenses & per diem upfront - Checking expense rules before paying out of pocket keeps you from getting stuck with an unapproved bill.",
+        "ja": "経費精算や日当のルールを支出前に確認する（立て替える前に「経費になるか・日当か」を確認しておけば、あとで自腹になるトラブルを防げます。）",
+        "ne": "खर्च र दैनिक भत्ताबारे पैसा खर्च गर्नुअघि बुझ्दा (आफ्नै खल्तीबाट तिर्नुअघि नै खर्च नियम बुझ्दा पछि बिल अस्वीकृत हुने झन्झट हुँदैन।)",
+        "zh": "花钱前提前确认客户餐费报销与每日津贴（垫付之前先问清报销还是走津贴，能避免事后报不下来自己贴钱。）",
+        "ko": "지출 전 경비 환급 및 출장 일비 기준 확인하기 (사비로 먼저 결제하기 전에 환급·일비 기준을 물어보면 나중에 곤란해질 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking reimbursable expenses & per diem upfront",
+        "ja": "今回の出張は1日定額の日当制ですか、それとも明細レシートでの精算ですか？",
+        "ne": "यो यात्रामा दैनिक भत्ता (per diem) मिल्छ कि विवरणसहितको रसिद चाहिन्छ?",
+        "zh": "这次出差是按每天固定津贴发，还是凭明细小票实报实销？",
+        "ko": "이번 출장은 하루 정액 일비로 처리되나요, 아니면 세부 영수증을 제출해야 하나요?"
+      },
+      "scene": "office-desk",
+      "seed": 120,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-6-chunk1",
+      "en": "Yep, client lunch is reimbursable.",
+      "spokenText": "Yep, client lunch is reimbursable.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "When someone says \"Before I book this, is the client lunch reimbursable?\" (Checking expense rules before paying out of pocket keeps you from getting stuck with an unapproved bill.)",
+        "ja": "「Before I book this, is the client lunch reimbursable?」と言われたときの返事（立て替える前に「経費になるか・日当か」を確認しておけば、あとで自腹になるトラブルを防げます。）",
+        "ne": "\"Before I book this, is the client lunch reimbursable?\" भन्दा फर्काउने जवाफ (आफ्नै खल्तीबाट तिर्नुअघि नै खर्च नियम बुझ्दा पछि बिल अस्वीकृत हुने झन्झट हुँदैन।)",
+        "zh": "当对方说“Before I book this, is the client lunch reimbursable?”时的回应（垫付之前先问清报销还是走津贴，能避免事后报不下来自己贴钱。）",
+        "ko": "\"Before I book this, is the client lunch reimbursable?\"라고 말을 걸어왔을 때의 대답 (사비로 먼저 결제하기 전에 환급·일비 기준을 물어보면 나중에 곤란해질 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking reimbursable expenses & per diem upfront",
+        "ja": "うん、ランチは経費になるよ。出張中の食事は1日60ドルの日当が出るからね。",
+        "ne": "अँ, क्लाइन्ट लन्च सोधभर्ना हुन्छ - र यात्रामा खानाका लागि दैनिक ६० डलर भत्ता मिल्छ।",
+        "zh": "对，客户午餐可报销 - 另外出差期间每天有60美元餐费津贴。",
+        "ko": "네, 클라이언트 점심은 환급되고 출장 중에는 하루 60달러 식비가 일비로 나와요."
+      },
+      "scene": "office-desk",
+      "seed": 121,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-6-chunk2",
+      "en": "And you get a $60 meal per diem on the trip.",
+      "spokenText": "And you get a $60 meal per diem on the trip.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "When someone says \"Before I book this, is the client lunch reimbursable?\" (Checking expense rules before paying out of pocket keeps you from getting stuck with an unapproved bill.)",
+        "ja": "「Before I book this, is the client lunch reimbursable?」と言われたときの返事（立て替える前に「経費になるか・日当か」を確認しておけば、あとで自腹になるトラブルを防げます。）",
+        "ne": "\"Before I book this, is the client lunch reimbursable?\" भन्दा फर्काउने जवाफ (आफ्नै खल्तीबाट तिर्नुअघि नै खर्च नियम बुझ्दा पछि बिल अस्वीकृत हुने झन्झट हुँदैन।)",
+        "zh": "当对方说“Before I book this, is the client lunch reimbursable?”时的回应（垫付之前先问清报销还是走津贴，能避免事后报不下来自己贴钱。）",
+        "ko": "\"Before I book this, is the client lunch reimbursable?\"라고 말을 걸어왔을 때의 대답 (사비로 먼저 결제하기 전에 환급·일비 기준을 물어보면 나중에 곤란해질 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking reimbursable expenses & per diem upfront",
+        "ja": "うん、ランチは経費になるよ。出張中の食事は1日60ドルの日当が出るからね。",
+        "ne": "अँ, क्लाइन्ट लन्च सोधभर्ना हुन्छ - र यात्रामा खानाका लागि दैनिक ६० डलर भत्ता मिल्छ।",
+        "zh": "对，客户午餐可报销 - 另外出差期间每天有60美元餐费津贴。",
+        "ko": "네, 클라이언트 점심은 환급되고 출장 중에는 하루 60달러 식비가 일비로 나와요."
+      },
+      "scene": "office-desk",
+      "seed": 122,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-6b",
+      "en": "Use the $60 daily per diem for meals - no receipts needed under that cap.",
+      "spokenText": "Use the sixty dollar daily per diem for meals, no receipts needed under that cap.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "When someone says \"Before I book this, is the client lunch reimbursable?\" (Checking expense rules before paying out of pocket keeps you from getting stuck with an unapproved bill.)",
+        "ja": "「Before I book this, is the client lunch reimbursable?」と言われたときの返事（立て替える前に「経費になるか・日当か」を確認しておけば、あとで自腹になるトラブルを防げます。）",
+        "ne": "\"Before I book this, is the client lunch reimbursable?\" भन्दा फर्काउने जवाफ (आफ्नै खल्तीबाट तिर्नुअघि नै खर्च नियम बुझ्दा पछि बिल अस्वीकृत हुने झन्झट हुँदैन।)",
+        "zh": "当对方说“Before I book this, is the client lunch reimbursable?”时的回应（垫付之前先问清报销还是走津贴，能避免事后报不下来自己贴钱。）",
+        "ko": "\"Before I book this, is the client lunch reimbursable?\"라고 말을 걸어왔을 때의 대답 (사비로 먼저 결제하기 전에 환급·일비 기준을 물어보면 나중에 곤란해질 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking reimbursable expenses & per diem upfront",
+        "ja": "食事は1日60ドルの日当を使ってね。その上限内なら領収書は不要だよ。",
+        "ne": "खानाका लागि दैनिक ६० डलर भत्ता प्रयोग गर्नुस् - त्यो सीमाभित्र बिल चाहिँदैन।",
+        "zh": "餐费按每天60美元津贴走 - 在这个额度内不用交小票。",
+        "ko": "식비는 하루 60달러 일비로 쓰시면 돼요. 그 한도 안에서는 영수증이 필요 없어요."
+      },
+      "scene": "office-desk",
+      "seed": 123,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-p-6",
+      "en": "Is overtime approved if we stay late tonight?",
+      "spokenText": "Is overtime approved if we stay late tonight?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes, overtime is approved for tonight - make sure to log those hours.",
+        "spokenText": "Yes, overtime is approved for tonight, make sure to log those hours."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "Confirming overtime approval before staying late - Many hourly roles require written manager sign-off before overtime starts, so check early in the afternoon.",
+        "ja": "残業に入る前に残業代の承認が下りるか確認する（時給制の職場では事前の残業承認が必須なことも多いため、午後早めのうちに確認しておくと安心です。）",
+        "ne": "अबेरसम्म बस्नुअघि ओभरटाइम स्वीकृति पक्का गर्दा (धेरैजसो काममा ओभरटाइम सुरु हुनुअघि म्यानेजरको स्वीकृति चाहिने भएकाले दिउँसै सोध्नु राम्रो हुन्छ।)",
+        "zh": "留下来加班前提前确认加班是否已获批（很多按小时计薪的岗位要求加班前必须先经主管批准，下午早点问清最稳妥。）",
+        "ko": "늦게까지 일하기 전 초과근무 승인 여부 확인하기 (시급직은 초과근무 전 매니저의 사전 승인이 필요한 경우가 많으니 오후 이른 시간에 확인해 두는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Confirming overtime approval before staying late",
+        "ja": "今夜残って作業する場合、残業代は承認されますか？",
+        "ne": "आज राति अबेरसम्म बसेर काम गर्यौँ भने ओभरटाइम स्वीकृत हुन्छ?",
+        "zh": "如果今晚留下来加班，加班费是批了的吗？",
+        "ko": "오늘 밤 늦게까지 남아서 일하면 초과근무로 승인되나요?"
+      },
+      "scene": "office-desk",
+      "seed": 124,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-7",
+      "en": "Yes, overtime is approved for tonight - make sure to log those hours.",
+      "spokenText": "Yes, overtime is approved for tonight, make sure to log those hours.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "When someone says \"Is overtime approved if we stay late tonight?\" (Many hourly roles require written manager sign-off before overtime starts, so check early in the afternoon.)",
+        "ja": "「Is overtime approved if we stay late tonight?」と言われたときの返事（時給制の職場では事前の残業承認が必須なことも多いため、午後早めのうちに確認しておくと安心です。）",
+        "ne": "\"Is overtime approved if we stay late tonight?\" भन्दा फर्काउने जवाफ (धेरैजसो काममा ओभरटाइम सुरु हुनुअघि म्यानेजरको स्वीकृति चाहिने भएकाले दिउँसै सोध्नु राम्रो हुन्छ।)",
+        "zh": "当对方说“Is overtime approved if we stay late tonight?”时的回应（很多按小时计薪的岗位要求加班前必须先经主管批准，下午早点问清最稳妥。）",
+        "ko": "\"Is overtime approved if we stay late tonight?\"라고 말을 걸어왔을 때의 대답 (시급직은 초과근무 전 매니저의 사전 승인이 필요한 경우가 많으니 오후 이른 시간에 확인해 두는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Confirming overtime approval before staying late",
+        "ja": "はい、今夜の残業は承認済みだよ。必ず勤務時間を記録しておいてね。",
+        "ne": "हजुर, आज रातिको ओभरटाइम स्वीकृत छ - ती घण्टाहरू दर्ता गर्न नबिर्सिनुहोला।",
+        "zh": "是的，今晚加班已批 - 记得把工时录进系统。",
+        "ko": "네, 오늘 밤 초과근무 승인됐어요. 근무 시간 꼭 기록해 두세요."
+      },
+      "scene": "office-desk",
+      "seed": 125,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-7b",
+      "en": "Let's wrap at five today and pick this back up tomorrow morning.",
+      "spokenText": "Let's wrap at five today and pick this back up tomorrow morning.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Pay Stubs & Expenses",
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
+      },
+      "contextCue": {
+        "en": "When someone says \"Is overtime approved if we stay late tonight?\" (Many hourly roles require written manager sign-off before overtime starts, so check early in the afternoon.)",
+        "ja": "「Is overtime approved if we stay late tonight?」と言われたときの返事（時給制の職場では事前の残業承認が必須なことも多いため、午後早めのうちに確認しておくと安心です。）",
+        "ne": "\"Is overtime approved if we stay late tonight?\" भन्दा फर्काउने जवाफ (धेरैजसो काममा ओभरटाइम सुरु हुनुअघि म्यानेजरको स्वीकृति चाहिने भएकाले दिउँसै सोध्नु राम्रो हुन्छ।)",
+        "zh": "当对方说“Is overtime approved if we stay late tonight?”时的回应（很多按小时计薪的岗位要求加班前必须先经主管批准，下午早点问清最稳妥。）",
+        "ko": "\"Is overtime approved if we stay late tonight?\"라고 말을 걸어왔을 때의 대답 (시급직은 초과근무 전 매니저의 사전 승인이 필요한 경우가 많으니 오후 이른 시간에 확인해 두는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Confirming overtime approval before staying late",
+        "ja": "今日は5時で切り上げて、続きは明日の朝に回そう。",
+        "ne": "आज पाँच बजे नै काम सकेर बाँकी भोलि बिहान गरौँ है।",
+        "zh": "今天咱们五点收工，剩下的明天一早再接着做。",
+        "ko": "오늘은 5시에 마무리하고 내일 아침에 이어서 하죠."
+      },
+      "scene": "office-desk",
+      "seed": 126,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-p-8",
+      "en": "Could we spend ten minutes on my scope and comp next week?",
+      "spokenText": "Could we spend ten minutes on my scope and comp next week?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course! Let's put ten minutes on Tuesday's 1-on-1.",
+        "spokenText": "Of course! Let's put ten minutes on Tuesday's one on one."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "Giving your manager a heads-up first - Lets your boss check budget bands beforehand instead of feeling ambushed mid-meeting.",
+        "ja": "次回の1on1で報酬の話をしたいと事前に伝えておく（事前に伝えておけば上司も給与レンジを下調べでき、落ち着いて聞いてもらえます。）",
+        "ne": "अर्को भेटमा पारिश्रमिकबारे कुरा गर्ने अग्रिम जानकारी दिँदा (पहिले नै जानकारी दिँदा म्यानेजरले आकस्मिक दबाब महसुस नगरी बजेट हेरेर तयारी गर्न पाउँछन्।)",
+        "zh": "提前预告下次一对一想聊职责与薪资（提前打招呼能让主管先去摸清预算空间，避免当场措手不及。）",
+        "ko": "다음 미팅 때 처우 이야기를 나누고 싶다고 미리 귀띔하기 (미리 언질을 주면 매니저가 당황하지 않고 예산 범위를 사전에 확인해 올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Giving your manager a heads-up first",
+        "ja": "来週10分ほど、私の現在の業務範囲と報酬についてお時間いただけますか？",
+        "ne": "आउने हप्ता मेरो कामको दायरा र पारिश्रमिकबारे दस मिनेट कुरा गर्न मिल्छ होला?",
+        "zh": "下周咱们能花十分钟聊聊我目前的职责范围和薪资吗？",
+        "ko": "다음 주에 10분 정도 제 업무 범위와 처우에 대해 이야기 나눌 수 있을까요?"
+      },
+      "scene": "office-desk",
+      "seed": 127,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l100-r-8",
+      "en": "Of course! Let's put ten minutes on Tuesday's 1-on-1.",
+      "spokenText": "Of course! Let's put ten minutes on Tuesday's one on one.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could we spend ten minutes on my scope and comp next week?\" (Lets your boss check budget bands beforehand instead of feeling ambushed mid-meeting.)",
+        "ja": "「Could we spend ten minutes on my scope and comp next week?」と言われたときの返事（事前に伝えておけば上司も給与レンジを下調べでき、落ち着いて聞いてもらえます。）",
+        "ne": "\"Could we spend ten minutes on my scope and comp next week?\" भन्दा फर्काउने जवाफ (पहिले नै जानकारी दिँदा म्यानेजरले आकस्मिक दबाब महसुस नगरी बजेट हेरेर तयारी गर्न पाउँछन्।)",
+        "zh": "当对方说“Could we spend ten minutes on my scope and comp next week?”时的回应（提前打招呼能让主管先去摸清预算空间，避免当场措手不及。）",
+        "ko": "\"Could we spend ten minutes on my scope and comp next week?\"라고 말을 걸어왔을 때의 대답 (미리 언질을 주면 매니저가 당황하지 않고 예산 범위를 사전에 확인해 올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Giving your manager a heads-up first",
+        "ja": "もちろん！火曜の1on1で10分ほど時間を取ろう。",
+        "ne": "अवश्य! मंगलबारको १-अन-१ मा दस मिनेट समय छुट्याऔँ है।",
+        "zh": "当然可以！周二一对一咱们专门留出十分钟。",
+        "ko": "물론이죠! 화요일 1대1 미팅 때 10분 정도 배정해 둘게요."
+      },
+      "scene": "office-desk",
+      "seed": 128,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l100-p-9",
+      "en": "My scope has grown to leading onboarding, which boosted renewals by 15%.",
+      "spokenText": "My scope has grown to leading onboarding, which boosted renewals by fifteen percent.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Huge impact! Let me take that base pay request to finance.",
+        "spokenText": "Huge impact! Let me take that base pay request to finance."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "Tying your base pay ask to expanded scope & wins - Build a raise request around expanded scope and measurable wins rather than personal living costs - managers need business impact for finance approval.",
+        "ja": "広がった役割と数字の成果をもとに希望の基本給を伝える（昇給の相談は個人の生活費ではなく、必ず「広がった責任範囲と数字の成果」を軸に組み立てましょう。財務の承認にはビジネス上の根拠が必要です。）",
+        "ne": "बढेको जिम्मेवारी र नतिजाका आधारमा आधारभूत तलब प्रस्ताव गर्दा (व्यक्तिगत खर्चभन्दा पनि बढेको जिम्मेवारी र मापनयोग्य नतिजालाई आधार बनाउनुहोस् - फाइनान्स स्वीकृतिका लागि व्यावसायिक कारण चाहिन्छ।)",
+        "zh": "结合扩大的职责与量化业绩提出目标底薪（谈加薪务必围绕职责扩展和量化业绩，而不是房租等个人开销，主管需要业务依据才能让财务批预算。）",
+        "ko": "확대된 업무 범위와 성과를 근거로 희망 기본급 제안하기 (연봉 인상 요청은 개인 생활비가 아니라 확대된 책임과 수치 성과를 중심으로 구성하세요. 재무팀 승인을 받으려면 비즈니스 근거가 필요해요.)"
+      },
+      "meaning": {
+        "en": "Tying your base pay ask to expanded scope & wins",
+        "ja": "業務範囲がオンボーディング主導へと広がり、契約更新率を15％伸ばすことができました。",
+        "ne": "मेरो जिम्मेवारी बढेर अनबोर्डिङ नेतृत्वसम्म पुगेको छ, जसले नवीकरण १५% ले बढायो।",
+        "zh": "我的职责已经扩展到主导客户导入，带动续约率提升了15%。",
+        "ko": "제 업무 범위가 온보딩 주도로 넓어졌고, 그 결과 재계약률을 15% 끌어올렸습니다."
+      },
+      "scene": "office-desk",
+      "seed": 129,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l100-p-10",
+      "en": "Based on my expanded scope, I'd love to bring my base pay to $78,000.",
+      "spokenText": "Based on my expanded scope, I'd love to bring my base pay to seventy-eight thousand dollars.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Huge impact! Let me take that base pay request to finance.",
+        "spokenText": "Huge impact! Let me take that base pay request to finance."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "Tying your base pay ask to expanded scope & wins - Build a raise request around expanded scope and measurable wins rather than personal living costs - managers need business impact for finance approval.",
+        "ja": "広がった役割と数字の成果をもとに希望の基本給を伝える（昇給の相談は個人の生活費ではなく、必ず「広がった責任範囲と数字の成果」を軸に組み立てましょう。財務の承認にはビジネス上の根拠が必要です。）",
+        "ne": "बढेको जिम्मेवारी र नतिजाका आधारमा आधारभूत तलब प्रस्ताव गर्दा (व्यक्तिगत खर्चभन्दा पनि बढेको जिम्मेवारी र मापनयोग्य नतिजालाई आधार बनाउनुहोस् - फाइनान्स स्वीकृतिका लागि व्यावसायिक कारण चाहिन्छ।)",
+        "zh": "结合扩大的职责与量化业绩提出目标底薪（谈加薪务必围绕职责扩展和量化业绩，而不是房租等个人开销，主管需要业务依据才能让财务批预算。）",
+        "ko": "확대된 업무 범위와 성과를 근거로 희망 기본급 제안하기 (연봉 인상 요청은 개인 생활비가 아니라 확대된 책임과 수치 성과를 중심으로 구성하세요. 재무팀 승인을 받으려면 비즈니스 근거가 필요해요.)"
+      },
+      "meaning": {
+        "en": "Tying your base pay ask to expanded scope & wins",
+        "ja": "広がった役割を踏まえて、基本給を78,000ドルまで引き上げていただきたいです。",
+        "ne": "मेरो विस्तारित जिम्मेवारीको आधारमा म आधारभूत तलब $78,000 पुर्याउन चाहन्छु।",
+        "zh": "结合我扩大的职责范围，我希望能把基本年薪调整到 78,000 美元。",
+        "ko": "확대된 업무 범위를 바탕으로 기본급을 78,000달러로 조정해 주셨으면 합니다."
+      },
+      "scene": "office-desk",
+      "seed": 130,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l100-r-9",
+      "en": "Huge impact! Let me take that base pay request to finance.",
+      "spokenText": "Huge impact! Let me take that base pay request to finance.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"My scope has grown to leading onboarding, which boosted renewals by 15%.\" (Build a raise request around expanded scope and measurable wins rather than personal living costs - managers need business impact for finance approval.)",
+        "ja": "「My scope has grown to leading onboarding, which boosted renewals by 15%.」と言われたときの返事（昇給の相談は個人の生活費ではなく、必ず「広がった責任範囲と数字の成果」を軸に組み立てましょう。財務の承認にはビジネス上の根拠が必要です。）",
+        "ne": "\"My scope has grown to leading onboarding, which boosted renewals by 15%.\" भन्दा फर्काउने जवाफ (व्यक्तिगत खर्चभन्दा पनि बढेको जिम्मेवारी र मापनयोग्य नतिजालाई आधार बनाउनुहोस् - फाइनान्स स्वीकृतिका लागि व्यावसायिक कारण चाहिन्छ।)",
+        "zh": "当对方说“My scope has grown to leading onboarding, which boosted renewals by 15%.”时的回应（谈加薪务必围绕职责扩展和量化业绩，而不是房租等个人开销，主管需要业务依据才能让财务批预算。）",
+        "ko": "\"My scope has grown to leading onboarding, which boosted renewals by 15%.\"라고 말을 걸어왔을 때의 대답 (연봉 인상 요청은 개인 생활비가 아니라 확대된 책임과 수치 성과를 중심으로 구성하세요. 재무팀 승인을 받으려면 비즈니스 근거가 필요해요.)"
+      },
+      "meaning": {
+        "en": "Tying your base pay ask to expanded scope & wins",
+        "ja": "大きな成果だよ！その基本給の申請をさっそく経理に持っていくね。",
+        "ne": "ठूलो प्रभाव पार्यौ! म फाइनान्समा यो आधारभूत तलबको प्रस्ताव लैजान्छु।",
+        "zh": "贡献确实非常大！我这就拿这个基本工资方案去跟财务申请。",
+        "ko": "정말 큰 성과예요! 그 기본급 조정 요청을 재무팀에 올려 볼게요."
+      },
+      "scene": "office-desk",
+      "seed": 131,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-9b",
+      "en": "Those results are strong - let's walk through what fits in the band.",
+      "spokenText": "Those results are strong, let's walk through what fits in the band.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"My scope has grown to leading onboarding, which boosted renewals by 15%.\" (Build a raise request around expanded scope and measurable wins rather than personal living costs - managers need business impact for finance approval.)",
+        "ja": "「My scope has grown to leading onboarding, which boosted renewals by 15%.」と言われたときの返事（昇給の相談は個人の生活費ではなく、必ず「広がった責任範囲と数字の成果」を軸に組み立てましょう。財務の承認にはビジネス上の根拠が必要です。）",
+        "ne": "\"My scope has grown to leading onboarding, which boosted renewals by 15%.\" भन्दा फर्काउने जवाफ (व्यक्तिगत खर्चभन्दा पनि बढेको जिम्मेवारी र मापनयोग्य नतिजालाई आधार बनाउनुहोस् - फाइनान्स स्वीकृतिका लागि व्यावसायिक कारण चाहिन्छ।)",
+        "zh": "当对方说“My scope has grown to leading onboarding, which boosted renewals by 15%.”时的回应（谈加薪务必围绕职责扩展和量化业绩，而不是房租等个人开销，主管需要业务依据才能让财务批预算。）",
+        "ko": "\"My scope has grown to leading onboarding, which boosted renewals by 15%.\"라고 말을 걸어왔을 때의 대답 (연봉 인상 요청은 개인 생활비가 아니라 확대된 책임과 수치 성과를 중심으로 구성하세요. 재무팀 승인을 받으려면 비즈니스 근거가 필요해요.)"
+      },
+      "meaning": {
+        "en": "Tying your base pay ask to expanded scope & wins",
+        "ja": "すごくいい結果だね。給与レンジの中でどこまで合うか一緒に見ていこう。",
+        "ne": "नतिजा निकै बलियो छ - तलबको दायराभित्र के मिल्छ सँगै हेरौँला।",
+        "zh": "这成绩非常亮眼 - 咱们一起看看薪资区间里能匹配到多少。",
+        "ko": "정말 좋은 성과네요. 급여 밴드 안에서 가능한 범위를 같이 살펴봐요."
+      },
+      "scene": "office-desk",
+      "seed": 132,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-p-11",
+      "en": "Could we look at a market adjustment beyond the standard merit raise?",
+      "spokenText": "Could we look at a market adjustment beyond the standard merit raise?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Fair ask - I'll check the market bands with HR this week.",
+        "spokenText": "Fair ask, I'll check the market bands with H R this week."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "Asking for a market adjustment beyond merit pay - Separating a \"market adjustment\" from an annual \"merit raise\" signals you did your homework on role benchmarks without sounding combative.",
+        "ja": "通常の定例昇給とは別に市場相場への調整を相談する（定例の「成果昇給（merit raise）」と「相場調整（market adjustment）」を分けて相談すると、感情的にならず業界水準を踏まえた冷静な交渉ができます。）",
+        "ne": "नियमित वृद्धिबाहेक बजार दरअनुसारको समायोजन माग्दा (नियमित 'merit raise' र 'market adjustment' छुट्याएर कुरा राख्दा विवाद नगरी बजार दरबारे सचेत रहेको सन्देश जान्छ।)",
+        "zh": "在常规绩效加薪之外提出市场薪资对齐（把“市场薪资调整”和常规“绩效加薪”区分开谈，能显得你做过行业调研，理性又专业。）",
+        "ko": "정기 성과급 인상 외에 시장 임금 수준 조정 요청하기 (정기 '성과급 인상'과 '시장 임금 조정'을 구분해 말하면 감정적이지 않으면서도 업계 기준을 잘 파악하고 있다는 인상을 줘요.)"
+      },
+      "meaning": {
+        "en": "Asking for a market adjustment beyond merit pay",
+        "ja": "通常の定例昇給だけでなく、市場相場に合わせた調整もご検討いただけますか？",
+        "ne": "नियमित प्रदर्शन वृद्धिबाहेक के हामी बजार दरअनुसारको समायोजन पनि हेर्न सक्छौँ?",
+        "zh": "除了常规的绩效加薪，咱们能再考虑一下市场薪资调整吗？",
+        "ko": "기본적인 성과급 인상 외에도 시장 수준에 맞춘 연봉 조정을 검토해 볼 수 있을까요?"
+      },
+      "scene": "office-desk",
+      "seed": 133,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-10",
+      "en": "Fair ask - I'll check the market bands with HR this week.",
+      "spokenText": "Fair ask, I'll check the market bands with H R this week.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could we look at a market adjustment beyond the standard merit raise?\" (Separating a \"market adjustment\" from an annual \"merit raise\" signals you did your homework on role benchmarks without sounding combative.)",
+        "ja": "「Could we look at a market adjustment beyond the standard merit raise?」と言われたときの返事（定例の「成果昇給（merit raise）」と「相場調整（market adjustment）」を分けて相談すると、感情的にならず業界水準を踏まえた冷静な交渉ができます。）",
+        "ne": "\"Could we look at a market adjustment beyond the standard merit raise?\" भन्दा फर्काउने जवाफ (नियमित 'merit raise' र 'market adjustment' छुट्याएर कुरा राख्दा विवाद नगरी बजार दरबारे सचेत रहेको सन्देश जान्छ।)",
+        "zh": "当对方说“Could we look at a market adjustment beyond the standard merit raise?”时的回应（把“市场薪资调整”和常规“绩效加薪”区分开谈，能显得你做过行业调研，理性又专业。）",
+        "ko": "\"Could we look at a market adjustment beyond the standard merit raise?\"라고 말을 걸어왔을 때의 대답 (정기 '성과급 인상'과 '시장 임금 조정'을 구분해 말하면 감정적이지 않으면서도 업계 기준을 잘 파악하고 있다는 인상을 줘요.)"
+      },
+      "meaning": {
+        "en": "Asking for a market adjustment beyond merit pay",
+        "ja": "納得のいく相談だね。今週中に人事と市場相場レンジを確認するよ。",
+        "ne": "जायज माग हो - म यो हप्ता HR सँग बजार दर जाँच्नेछु।",
+        "zh": "你的诉求很合理 - 我这周就跟人事核实一下市场薪酬区间。",
+        "ko": "충분히 타당한 요청이에요. 이번 주에 인사팀과 시장 급여 밴드를 확인해 볼게요."
+      },
+      "scene": "office-desk",
+      "seed": 134,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-10b",
+      "en": "Good point - let me pull current role benchmarks before review.",
+      "spokenText": "Good point, let me pull current role benchmarks before review.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could we look at a market adjustment beyond the standard merit raise?\" (Separating a \"market adjustment\" from an annual \"merit raise\" signals you did your homework on role benchmarks without sounding combative.)",
+        "ja": "「Could we look at a market adjustment beyond the standard merit raise?」と言われたときの返事（定例の「成果昇給（merit raise）」と「相場調整（market adjustment）」を分けて相談すると、感情的にならず業界水準を踏まえた冷静な交渉ができます。）",
+        "ne": "\"Could we look at a market adjustment beyond the standard merit raise?\" भन्दा फर्काउने जवाफ (नियमित 'merit raise' र 'market adjustment' छुट्याएर कुरा राख्दा विवाद नगरी बजार दरबारे सचेत रहेको सन्देश जान्छ।)",
+        "zh": "当对方说“Could we look at a market adjustment beyond the standard merit raise?”时的回应（把“市场薪资调整”和常规“绩效加薪”区分开谈，能显得你做过行业调研，理性又专业。）",
+        "ko": "\"Could we look at a market adjustment beyond the standard merit raise?\"라고 말을 걸어왔을 때의 대답 (정기 '성과급 인상'과 '시장 임금 조정'을 구분해 말하면 감정적이지 않으면서도 업계 기준을 잘 파악하고 있다는 인상을 줘요.)"
+      },
+      "meaning": {
+        "en": "Asking for a market adjustment beyond merit pay",
+        "ja": "なるほど、評価面談の前にこの職種の最新相場データを確認してみるよ。",
+        "ne": "राम्रो कुरा उठायौ - समीक्षाअघि म अहिलेको भूमिकाको बजार दर हेर्छु नि।",
+        "zh": "有道理 - 绩效评估前我先把目前同类岗位的市场基准拉出来看看。",
+        "ko": "좋은 지적이네요. 리뷰 전에 현재 직무의 시장 기준 데이터를 확인해 볼게요."
+      },
+      "scene": "office-desk",
+      "seed": 135,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-p-12-chunk1",
+      "en": "You've taken on a lot.",
+      "spokenText": "You've taken on a lot.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Thank you for advocating for me! When should we check back in?",
+        "spokenText": "Thank you for advocating for me! When should we check back in?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "Thanking your boss for advocating & setting a follow-up - Keeps your request from stalling in HR queues without sounding pushy.",
+        "ja": "上層部へ掛け合ってくれる上司に感謝し、再確認の時期を聞く（感謝を伝えつつ次の確認時期を聞いておくことで、話が立ち消えになるのを防げます。）",
+        "ne": "माथिल्लो तहमा कुरा लगिदिने म्यानेजरलाई धन्यवाद दिँदै फलो-अप समय सोध्दा (कृतज्ञता प्रकट गर्दै अर्को फलो-अप मिति सोध्दा प्रस्ताव बीचमै हराउन पाउँदैन।)",
+        "zh": "感谢主管帮忙向上争取，并约定跟进进展的时间（真诚致谢的同时顺口约好下次跟进节点，推进节奏最稳妥。）",
+        "ko": "윗선에 건의해 주는 매니저에게 감사하며 다시 확인할 시점 묻기 (감사를 전하며 다음 확인 시점을 물어두면 재촉하는 느낌 없이 자연스럽게 챙길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Thanking your boss for advocating & setting a follow-up",
+        "ja": "本当に多くを担ってくれているよね。上層部に掛け合ってどこまでできるか見てみるよ。",
+        "ne": "तपाईंले धेरै जिम्मेवारी सम्हाल्नुभएको छ - म नेतृत्वसमक्ष यो राखेर के सम्भव छ हेर्छु।",
+        "zh": "你确实承担了很多 - 我把这事报给管理层，看看能争取到什么程度。",
+        "ko": "정말 많은 역할을 맡아 주고 있어요. 경영진에 건의해서 어디까지 가능한지 알아볼게요."
+      },
+      "scene": "office-desk",
+      "seed": 136,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-p-12-chunk2",
+      "en": "Let me take this to leadership and see what's doable.",
+      "spokenText": "Let me take this to leadership and see what's doable.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "Thanking your boss for advocating & setting a follow-up - Keeps your request from stalling in HR queues without sounding pushy.",
+        "ja": "上層部へ掛け合ってくれる上司に感謝し、再確認の時期を聞く（感謝を伝えつつ次の確認時期を聞いておくことで、話が立ち消えになるのを防げます。）",
+        "ne": "माथिल्लो तहमा कुरा लगिदिने म्यानेजरलाई धन्यवाद दिँदै फलो-अप समय सोध्दा (कृतज्ञता प्रकट गर्दै अर्को फलो-अप मिति सोध्दा प्रस्ताव बीचमै हराउन पाउँदैन।)",
+        "zh": "感谢主管帮忙向上争取，并约定跟进进展的时间（真诚致谢的同时顺口约好下次跟进节点，推进节奏最稳妥。）",
+        "ko": "윗선에 건의해 주는 매니저에게 감사하며 다시 확인할 시점 묻기 (감사를 전하며 다음 확인 시점을 물어두면 재촉하는 느낌 없이 자연스럽게 챙길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Thanking your boss for advocating & setting a follow-up",
+        "ja": "本当に多くを担ってくれているよね。上層部に掛け合ってどこまでできるか見てみるよ。",
+        "ne": "तपाईंले धेरै जिम्मेवारी सम्हाल्नुभएको छ - म नेतृत्वसमक्ष यो राखेर के सम्भव छ हेर्छु।",
+        "zh": "你确实承担了很多 - 我把这事报给管理层，看看能争取到什么程度。",
+        "ko": "정말 많은 역할을 맡아 주고 있어요. 경영진에 건의해서 어디까지 가능한지 알아볼게요."
+      },
+      "scene": "office-desk",
+      "seed": 137,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-11",
+      "en": "Thank you for advocating for me! When should we check back in?",
+      "spokenText": "Thank you for advocating for me! When should we check back in?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"You've taken on a lot - let me take this to leadership and see what's doable.\" (Keeps your request from stalling in HR queues without sounding pushy.)",
+        "ja": "「You've taken on a lot - let me take this to leadership and see what's doable.」と言われたときの返事（感謝を伝えつつ次の確認時期を聞いておくことで、話が立ち消えになるのを防げます。）",
+        "ne": "\"You've taken on a lot - let me take this to leadership and see what's doable.\" भन्दा फर्काउने जवाफ (कृतज्ञता प्रकट गर्दै अर्को फलो-अप मिति सोध्दा प्रस्ताव बीचमै हराउन पाउँदैन।)",
+        "zh": "当对方说“You've taken on a lot - let me take this to leadership and see what's doable.”时的回应（真诚致谢的同时顺口约好下次跟进节点，推进节奏最稳妥。）",
+        "ko": "\"You've taken on a lot - let me take this to leadership and see what's doable.\"라고 말을 걸어왔을 때의 대답 (감사를 전하며 다음 확인 시점을 물어두면 재촉하는 느낌 없이 자연스럽게 챙길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Thanking your boss for advocating & setting a follow-up",
+        "ja": "掛け合ってくださりありがとうございます！いつごろまた進捗を伺えばよいでしょうか？",
+        "ne": "मेरो पक्षमा कुरा राखिदिनुभएकोमा धन्यवाद! यसबारे हामी फेरि कहिले बुझौँ त?",
+        "zh": "谢谢您帮我争取！咱们大概什么时候再跟进一下进展？",
+        "ko": "제 편에서 힘써 주셔서 감사합니다! 언제쯤 다시 진행 상황을 여쭤보면 될까요?"
+      },
+      "scene": "office-desk",
+      "seed": 138,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-p-13",
+      "en": "Budgets are frozen right now, so we can't adjust base pay until Q3.",
+      "spokenText": "Budgets are frozen right now, so we can't adjust base pay until Q3.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I hear you on the freeze. Could we lock in a Q3 review?",
+        "spokenText": "I hear you on the freeze. Could we lock in a Q3 review?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "Keeping momentum when budgets are frozen - Turns 'not right now' into a concrete alternative or calendar date.",
+        "ja": "予算凍結中でも一時金や次回の見直し時期を相談する（「今は難しい」で終わらせず、一時金や再相談の時期など現実的な着地点を探れます。）",
+        "ne": "बजेट रोक्का हुँदा एकपटकको बोनस वा आगामी पुनरावलोकनबारे सोध्दा ('अहिले मिल्दैन' भन्ने जवाफलाई बोनस वा निश्चित मितिको प्रतिबद्धतामा बदल्न मद्दत गर्छ।)",
+        "zh": "遇到预算冻结时商量一次性奖金或锁定下季复议（把“现在调不了”转化为一次性奖金或日历上明确的下一次复议。）",
+        "ko": "예산 동결 시 일회성 보너스나 다음 분기 재검토 일정 잡아 두기 ('지금은 어렵다'로 끝내지 않고 일회성 보너스나 다음 재검토 일정을 구체적으로 잡아 둘 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Keeping momentum when budgets are frozen",
+        "ja": "今は予算が凍結されていて、第3四半期までは基本給を調整できないんだ。",
+        "ne": "अहिले बजेट रोक्का भएकोले तेस्रो त्रैमासिक (Q3) सम्म आधारभूत तलब समायोजन गर्न सकिँदैन।",
+        "zh": "目前预算冻结，第三季度之前我们没法调整基本工资。",
+        "ko": "지금은 예산이 동결돼서 3분기 전까지는 기본급 조정이 어려워요."
+      },
+      "scene": "office-desk",
+      "seed": 139,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-12",
+      "en": "I hear you on the freeze. Could we lock in a Q3 review?",
+      "spokenText": "I hear you on the freeze. Could we lock in a Q3 review?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Budgets are frozen right now, so we can't adjust base pay until Q3.\" (Turns 'not right now' into a concrete alternative or calendar date.)",
+        "ja": "「Budgets are frozen right now, so we can't adjust base pay until Q3.」と言われたときの返事（「今は難しい」で終わらせず、一時金や再相談の時期など現実的な着地点を探れます。）",
+        "ne": "\"Budgets are frozen right now, so we can't adjust base pay until Q3.\" भन्दा फर्काउने जवाफ ('अहिले मिल्दैन' भन्ने जवाफलाई बोनस वा निश्चित मितिको प्रतिबद्धतामा बदल्न मद्दत गर्छ।)",
+        "zh": "当对方说“Budgets are frozen right now, so we can't adjust base pay until Q3.”时的回应（把“现在调不了”转化为一次性奖金或日历上明确的下一次复议。）",
+        "ko": "\"Budgets are frozen right now, so we can't adjust base pay until Q3.\"라고 말을 걸어왔을 때의 대답 ('지금은 어렵다'로 끝내지 않고 일회성 보너스나 다음 재검토 일정을 구체적으로 잡아 둘 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Keeping momentum when budgets are frozen",
+        "ja": "予算凍結の事情は承知しました。第3四半期での見直しを今ここで約束していただけますか？",
+        "ne": "बजेट रोक्काको कुरा मैले बुझेँ। के हामी Q3 मा पुनरावलोकन गर्ने गरी समय पक्का गर्न सक्छौँ?",
+        "zh": "我理解预算冻结的情况。那咱们能先敲定第三季度做一次复议吗？",
+        "ko": "예산 동결 상황은 충분히 이해합니다. 그럼 3분기에 재검토 일정을 미리 잡아 둘 수 있을까요?"
+      },
+      "scene": "office-desk",
+      "seed": 140,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l100-r-13",
+      "en": "Would a one-time bonus be on the table in the meantime?",
+      "spokenText": "Would a one-time bonus be on the table in the meantime?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Asking for a Raise",
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Budgets are frozen right now, so we can't adjust base pay until Q3.\" (Turns 'not right now' into a concrete alternative or calendar date.)",
+        "ja": "「Budgets are frozen right now, so we can't adjust base pay until Q3.」と言われたときの返事（「今は難しい」で終わらせず、一時金や再相談の時期など現実的な着地点を探れます。）",
+        "ne": "\"Budgets are frozen right now, so we can't adjust base pay until Q3.\" भन्दा फर्काउने जवाफ ('अहिले मिल्दैन' भन्ने जवाफलाई बोनस वा निश्चित मितिको प्रतिबद्धतामा बदल्न मद्दत गर्छ।)",
+        "zh": "当对方说“Budgets are frozen right now, so we can't adjust base pay until Q3.”时的回应（把“现在调不了”转化为一次性奖金或日历上明确的下一次复议。）",
+        "ko": "\"Budgets are frozen right now, so we can't adjust base pay until Q3.\"라고 말을 걸어왔을 때의 대답 ('지금은 어렵다'로 끝내지 않고 일회성 보너스나 다음 재검토 일정을 구체적으로 잡아 둘 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Keeping momentum when budgets are frozen",
+        "ja": "それまでの間、一時金（スポットボーナス）をご検討いただく余地はありますか？",
+        "ne": "त्यसैबीच एकपटकको बोनस (one-time bonus) को सम्भावना रहन्छ होला?",
+        "zh": "在此期间，有可能考虑发放一笔一次性奖金吗？",
+        "ko": "그사이 일회성 보너스를 검토해 주실 여지가 있을까요?"
+      },
+      "scene": "office-desk",
+      "seed": 141,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l100-q1",
+      "prompt": {
+        "en": "You open Friday's pay stub and notice four hours from your Saturday shift are missing. How do you flag this to your supervisor Taylor?",
+        "ja": "金曜の給与明細を開いたところ、土曜に入った4時間分が抜けていることに気づきました。上司のテイラーにどう伝えますか？",
+        "ne": "शुक्रबारको तलब विवरण हेर्दा शनिबार काम गरेको चार घण्टा छुटेको देख्नुभयो। सुपरभाइजर टेलरलाई यो कुरा कसरी जानकारी गराउनुहुन्छ?",
+        "zh": "你查看周五的工资单时发现周六上班的四个小时漏算了。怎么跟主管 Taylor 反映最合适？",
+        "ko": "금요일 급여 명세서를 확인하다가 토요일에 일한 네 시간이 누락된 걸 발견했어요. 매니저 테일러에게 어떻게 알릴까요?"
+      },
+      "options": [
+        "Hi Taylor, quick question on Friday's pay stub - it looks like my four hours from Saturday didn't show up.",
+        "You cheated me out of four Saturday hours and must fix it right now.",
+        "Sorry to bother you, it's probably fine if my Saturday pay is gone.",
+        "Why did the company decide not to pay me for Saturday?"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Using neutral \"it looks like...\" phrasing treats missing hours as a simple payroll glitch without blaming anyone.",
+        "ja": "\"it looks like...\" と中立的に切り出すことで、誰かを責めることなく事務的な確認としてスムーズに伝えられます。",
+        "ne": "\"it looks like...\" जस्तो तटस्थ भाषाले कसैलाई दोष नलगाई सामान्य प्राविधिक त्रुटिको रूपमा कुरा राख्न मद्दत गर्छ।",
+        "zh": "用中立的 \"it looks like...\" 把问题当作普通系统疏漏提出，既清楚又不带指责意味。",
+        "ko": "\"it looks like...\"라는 중립적인 표현을 쓰면 누구를 탓하지 않고 단순 급여 착오처럼 깔끔하게 짚어 줄 수 있어요."
+      }
+    },
+    {
+      "id": "l100-q2",
+      "prompt": {
+        "en": "You ask how to get paid back for a client lunch, and your manager says: \"Just upload the itemized receipt in the portal and I'll approve it.\" How do you respond?",
+        "ja": "クライアントとのランチ代の精算方法を聞いたところ、上司から「ポータルに明細つきの領収書をアップロードしてくれれば承認するよ」と言われました。どう返しますか？",
+        "ne": "क्लाइन्ट लन्चको खर्च फिर्ता लिने तरिका सोध्दा म्यानेजरले भन्छन्: \"Just upload the itemized receipt in the portal and I'll approve it.\" तपाईं के भन्नुहुन्छ?",
+        "zh": "你询问客户午餐怎么报销，主管说：“Just upload the itemized receipt in the portal and I'll approve it.” 你怎么回应？",
+        "ko": "클라이언트 점심 식사 비용 환급 방법을 묻자 매니저가 \"Just upload the itemized receipt in the portal and I'll approve it.\"이라고 답했어요. 뭐라고 답할까요?"
+      },
+      "options": [
+        "I threw away the receipt, please approve it anyway.",
+        "Uploading receipts into portals is too much work.",
+        "Awesome, submitting that right now.",
+        "Can you just hand me cash today instead?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "A quick, upbeat confirmation shows you are on top of the admin step right away.",
+        "ja": "手短に明るく「今すぐ申請します」と返すことで、実務処理をスムーズに進められます。",
+        "ne": "छोटो र सकारात्मक जवाफले तपाईं प्रक्रिया तुरुन्तै पूरा गर्दै हुनुहुन्छ भन्ने देखाउँछ।",
+        "zh": "简短利落地表示马上提交，显得干脆配合。",
+        "ko": "짧고 경쾌하게 바로 올리겠다고 답하면 행정 절차를 깔끔하게 챙긴다는 인상을 줘요."
+      }
+    },
+    {
+      "id": "l100-q3",
+      "prompt": {
+        "en": "You are pitching a raise in a scheduled 1-on-1. Which statement gives your manager the strongest case to get approved by finance?",
+        "ja": "予定していた1on1で昇給の相談をしています。上司が財務から承認を取りやすい、最も説得力のある理由はどれですか？",
+        "ne": "तय गरिएको १-अन-१ मा तपाईं तलब वृद्धिको कुरा राख्दै हुनुहुन्छ। कुन भनाइले म्यानेजरलाई फाइनान्सबाट स्वीकृति लिन सबैभन्दा बलियो आधार दिन्छ?",
+        "zh": "你在预约好的一对一中谈加薪。哪句话最能让主管有充分理由去向财务申请获批？",
+        "ko": "예정된 1대1 미팅에서 연봉 인상을 제안하고 있어요. 매니저가 재무팀 승인을 받아 내기에 가장 설득력 있는 근거는 무엇일까요?"
+      },
+      "options": [
+        "My apartment rent just went up by $300 a month, so I really need a raise.",
+        "Groceries and gas have gotten way too expensive lately.",
+        "I feel like everyone else here earns more than I do.",
+        "Over the past year, my scope has grown from support tickets to leading enterprise onboarding, which boosted renewals by 15%."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Raise approvals run on expanded responsibilities and measurable business wins rather than personal living costs.",
+        "ja": "昇給の承認には、個人の生活費ではなく「広がった責任範囲」と「数字で示せる成果」が不可欠です。",
+        "ne": "व्यक्तिगत खर्चको सट्टा बढेको जिम्मेवारी र मापनयोग्य व्यावसायिक उपलब्धिले नै तलब वृद्धि स्वीकृत गराउँछ।",
+        "zh": "公司审批加薪看重的是职责扩展和可量化的业务成果，而不是个人生活开销。",
+        "ko": "연봉 인상 승인은 개인 생활비가 아니라 확대된 업무 범위와 수치로 증명되는 비즈니스 성과에서 나와요."
+      }
+    },
+    {
+      "id": "l100-q4",
+      "prompt": {
+        "en": "You want to discuss your salary next week without ambushing your manager mid-meeting. What message do you send ahead of time?",
+        "ja": "来週、会議の途中で突然切り出して上司を驚かせることなく給与の相談をしたいです。事前にどんなメッセージを送りますか？",
+        "ne": "अर्को हप्ता बैठकको बीचमा म्यानेजरलाई एक्कासि अचम्ममा नपारी तलबबारे कुरा गर्न पहिल्यै कस्तो सन्देश पठाउनुहुन्छ?",
+        "zh": "你想下周谈薪资，又不想在开会中途突然开口让主管措手不及。提前发哪句话最合适？",
+        "ko": "다음 주에 매니저를 당황시키지 않고 자연스럽게 연봉 이야기를 꺼내고 싶어요. 미리 어떤 메시지를 보내 두면 좋을까요?"
+      },
+      "options": [
+        "We need to have an urgent talk about money right now.",
+        "In our next 1-on-1, I'd love to spend ten minutes talking about my scope and compensation.",
+        "Be ready to explain why my pay is still at this level.",
+        "I have a serious complaint to bring up next week."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Framing it around \"my scope and compensation\" gives your manager calm advance notice so they come prepared.",
+        "ja": "「業務範囲と報酬について10分ほど話したい」と事前に伝えておけば、上司も落ち着いて準備できます。",
+        "ne": "\"मेरो कामको दायरा र पारिश्रमिकबारे दस मिनेट कुरा गरौँ\" भनी अग्रिम जानकारी दिँदा म्यानेजरलाई तयारीका साथ आउन सहज हुन्छ।",
+        "zh": "提前说明想聊十分钟“职责范围和薪资”，语气平和专业，也能让主管有所准备。",
+        "ko": "\"업무 범위와 처우에 대해 10분 정도 이야기하고 싶다\"고 미리 알려 두면 매니저도 차분히 준비하고 들어올 수 있어요."
+      }
+    },
+    {
+      "id": "l100-q5",
+      "prompt": {
+        "en": "After you state your target salary, your manager says: \"Budgets are frozen right now, so we can't adjust base pay until Q3.\" How do you keep momentum constructively?",
+        "ja": "希望額を伝えたあと、上司から「今は予算が凍結されていて第3四半期まで基本給を動かせないんだ」と言われました。前向きに次につなげるには何と言いますか？",
+        "ne": "आफ्नो लक्षित तलब बताएपछि म्यानेजरले भन्छन्: \"Budgets are frozen right now, so we can't adjust base pay until Q3.\" संवादलाई सकारात्मक रूपमा अघि बढाइराख्न के भन्नुहुन्छ?",
+        "zh": "你说出目标薪资后，主管表示：“Budgets are frozen right now, so we can't adjust base pay until Q3.” 怎样回应既建设性又能保住推进节奏？",
+        "ko": "희망 연봉을 말한 뒤 매니저가 \"Budgets are frozen right now, so we can't adjust base pay until Q3.\"라고 했어요. 흐름을 끊지 않고 건설적으로 이어 가려면 뭐라고 답할까요?"
+      },
+      "options": [
+        "Never mind then, forget I asked.",
+        "In that case, I won't handle enterprise clients anymore.",
+        "I hear you on the freeze - can we lock in a Q3 check-in if I hit our Q2 targets?",
+        "I don't think the budget is actually frozen."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Acknowledging the freeze while locking in a dated Q3 follow-up tied to Q2 goals keeps your raise on the calendar.",
+        "ja": "予算凍結に理解を示しつつ、Q2目標達成を条件にQ3での再面談を押さえることで、話が立ち消えになりません。",
+        "ne": "बजेट रोक्काको अवस्था स्वीकार्दै Q2 को लक्ष्य पूरा भए Q3 मा फेरि बस्ने समय पक्का गर्दा तपाईंको प्रस्ताव क्यालेन्डरमै रहन्छ।",
+        "zh": "先体谅预算冻结，再约定达成第二季度目标后于第三季度复盘，能让加薪计划稳稳留在日程上。",
+        "ko": "예산 동결에 공감하면서도 2분기 목표 달성을 조건으로 3분기 재논의 일정을 확정해 두면 연봉 인상이 흐지부지되지 않아요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 99,
+    "title": "1-on-1 Check-Ins & Performance Reviews",
+    "localizedTitle": {
+      "en": "1-on-1 Check-Ins & Performance Reviews",
+      "ja": "1on1ミーティングと人事評価面談",
+      "ne": "म्यानेजरसँगको १-अन-१ (1-on-1) भेट र कार्यसम्पादन समीक्षा",
+      "zh": "一对一沟通与绩效评估",
+      "ko": "1대1 미팅과 성과 리뷰"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 101,
+    "title": "Freelancing, Quoting Rates & Stopping Scope Creep",
+    "localizedTitle": {
+      "en": "Freelancing, Quoting Rates & Stopping Scope Creep",
+      "ja": "フリーランス・料金の見積もり・追加作業への対応",
+      "ne": "फ्रिल्यान्सिङ, दररेट तोक्ने र थप काम (Scope Creep) रोक्ने तरिका",
+      "zh": "自由职业、报价与防止需求蔓延",
+      "ko": "프리랜싱, 단가 안내와 추가 요구 깔끔하게 선 긋기"
+    }
+  }
+}

@@ -1,0 +1,3173 @@
+{
+  "lessonNumber": 75,
+  "slug": "lost-and-found-stolen-items-and-spotting-scams",
+  "title": "Lost & Found, Stolen Items & Spotting Scams",
+  "localizedTitle": {
+    "en": "Lost & Found, Stolen Items & Spotting Scams",
+    "ja": "忘れ物の問い合わせ・盗難届・詐欺電話の見抜き方",
+    "ne": "हराएका सामान सोधपुछ, चोरीको रिपोर्ट र ठगी (Scam) चिन्ने तरिका",
+    "zh": "失物招领、物品被盗报案与识破诈骗",
+    "ko": "분실물 문의, 도난 신고와 보이스피싱·스캠 대처하기"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "I",
+  "subunitTitle": "Lost Items, Scams, Fender-Benders & Calling 911",
+  "localizedSubunitTitle": {
+    "en": "Lost Items, Scams, Fender-Benders & Calling 911",
+    "ja": "忘れ物・詐欺対策・接触事故・緊急通報（911）",
+    "ne": "हराएका सामान, ठगी, सामान्य दुर्घटना र ९११ कल",
+    "zh": "遗失找回、防诈识骗、小刮蹭与911紧急求助",
+    "ko": "분실물 · 스캠 차단 · 접촉 사고 · 911 긴급 신고"
+  },
+  "goal": {
+    "en": "Check Lost and Found with exact item and seating details, get a police report number for theft claims, and hang up immediately on spoofed scam calls.",
+    "ja": "特徴と座っていた場所を伝えて忘れ物を確認し、保険申請用の盗難届番号を取得し、番号偽装の詐欺電話をきっぱり切れるようになる。",
+    "ne": "सामानको हुलिया र बसेको ठाउँ बताएर लस्ट एन्ड फाउन्डमा सोध्न, बिमा दाबीका लागि प्रहरी रिपोर्ट नम्बर लिन, अनि शंकास्पद ठगी कल तुरुन्त काट्न सिक्ने।",
+    "zh": "准确说出物品特征与座位位置查询失物招领，获取用于保险理赔的报警回执号，并果断挂断伪造来电显示的诈骗电话。",
+    "ko": "물건 특징과 앉았던 자리를 알려 분실물을 확인하고, 보험 청구용 경찰 도난 신고 번호를 발급받으며, 발신번호 조작 사기 전화를 즉시 끊을 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Realizing your wallet is still on a cafe booth or getting a sudden call about a \"frozen bank account\" makes anyone's pulse jump. Knowing how to check Lost and Found clearly, grab a police report number for insurance, and hang up on scammers protects both your belongings and your savings.",
+        "ja": "カフェの席に財布を置き忘れたと気づいた瞬間や、「銀行口座が凍結されます」という突然の電話を受けたときは、誰でもドキッとするものです。忘れ物窓口（Lost and Found）への具体的な聞き方、保険請求に必要な警察の届出番号の取り方、そして詐欺電話を迷わず切る言い方を知っておけば、大切な持ち物も預金も守れます。",
+        "ne": "क्याफेको टेबलमै पर्स छुटेको थाहा पाउँदा वा अचानक \"तपाईंको बैंक खाता रोक्का हुँदैछ\" भन्ने फोन आउँदा जोकोहीको मुटु ढुकढुक हुन्छ। लस्ट एन्ड फाउन्डमा स्पष्ट सोध्ने, बिमाको लागि प्रहरी रिपोर्ट नम्बर लिने, र ठगहरूको फोन तुरुन्त काट्ने तरिका थाहा पाए सामान र बचत दुवै सुरक्षित रहन्छ।",
+        "zh": "突然发现钱包落在咖啡馆卡座上，或者接到声称“银行账户即将冻结”的陌生电话，任谁都会心头一紧。学会清楚询问失物招领处、获取用于保险理赔的警方报案号，以及毫不犹豫挂断骗子电话，能同时守护好你的财物与存款。",
+        "ko": "카페 자리에 지갑을 두고 온 걸 깨달았을 때나 갑자기 '은행 계좌가 정지됩니다'라는 전화를 받으면 누구나 가슴이 철렁하죠. 분실물 보관소에 정확히 문의하는 법, 보험 청구용 경찰 접수 번호를 받는 법, 그리고 사기 전화를 미련 없이 끊는 법을 알아 두면 소지품과 예금을 모두 지킬 수 있습니다."
+      }
+    ],
+    "scene": "phone-call",
+    "sceneFraming": "spot",
+    "seed": 75
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Lost Items, Card Freeze & Scam Safety Words",
+        "ja": "忘れ物・カード停止・詐欺対策ワード",
+        "ne": "हराएका सामान, कार्ड लक र ठगी सुरक्षा शब्द",
+        "zh": "失物招领、锁卡与防诈骗词汇",
+        "ko": "분실물 · 카드 정지 · 스캠 예방 단어"
+      },
+      "shortTitle": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "lead": {
+        "en": "Review Lost and Found words, card-freeze terms, and scam warning signs before making a report.",
+        "ja": "連絡を入れる前に、忘れ物窓口・警察受理番号・カード凍結・フィッシング詐欺の基本語を整理しましょう。",
+        "ne": "फोन वा रिपोर्ट गर्नुअघि लस्ट एन्ड फाउन्ड, प्रहरी रिपोर्ट, कार्ड फ्रिज र फिसिङका शब्दहरू हेर्नुहोस्।",
+        "zh": "致电店家、警局或银行前，先过一遍失物招领、报案号、锁卡及防钓鱼核心词。",
+        "ko": "매장이나 은행·경찰에 연락하기 전에 분실물, 도난 신고, 카드 정지와 스캠 용어를 먼저 확인해요."
+      },
+      "accent": "warm",
+      "phraseScene": "phone-call",
+      "phraseSceneCaption": {
+        "en": "Key lost-item, theft-report, and anti-scam terms you need to act quickly and protect your cards.",
+        "ja": "忘れ物の確認、盗難届、詐欺電話や偽リンクからカードを守るために必須の単語をまとめました。",
+        "ne": "हराएको सामान खोज्न, चोरी रिपोर्ट गर्न र ठगीबाट कार्ड जोगाउन जान्नैपर्ने मुख्य शब्दहरू।",
+        "zh": "寻找失物、盗窃报案以及识破诈骗保护银行卡的高频核心词。",
+        "ko": "분실물 확인, 도난 신고, 스캠 차단과 카드 보호에 꼭 필요한 핵심 단어들을 모았어요."
+      },
+      "phraseSeed": 751,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l75-vocab-prep",
+          "title": {
+            "en": "Lost Items, Card Freeze & Scam Safety Words",
+            "ja": "忘れ物・カード停止・詐欺対策ワード",
+            "ne": "हराएका सामान, कार्ड लक र ठगी सुरक्षा शब्द",
+            "zh": "失物招领、锁卡与防诈骗词汇",
+            "ko": "분실물 · 카드 정지 · 스캠 예방 단어"
+          },
+          "topicSlug": "pharmacy-safety",
+          "groups": [
+            {
+              "id": "l75-vp-g1",
+              "title": {
+                "en": "Lost & Stolen Items",
+                "ja": "忘れ物と盗難対応",
+                "ne": "हराएका र चोरिएका सामान",
+                "zh": "失物与被盗处理",
+                "ko": "분실물 · 도난 신고"
+              },
+              "items": [
+                {
+                  "id": "l75-vc-1",
+                  "en": "lost and found",
+                  "spokenText": "lost and found",
+                  "shortGloss": {
+                    "ja": "忘れ物窓口",
+                    "ne": "लस्ट एन्ड फाउन्ड",
+                    "zh": "失物招领处",
+                    "ko": "분실물 센터"
+                  },
+                  "meaning": {
+                    "en": "the bin or desk where businesses hold left-behind items",
+                    "ja": "お店や施設が忘れ物・落とし物を預かっておく窓口や保管箱",
+                    "ne": "पसल वा कार्यालयमा छुटेका सामान राख्ने ठाउँ वा डेस्क",
+                    "zh": "商家或公共场所专门保管顾客遗落物品的失物招领处",
+                    "ko": "매장이나 시설에서 손님이 두고 간 물건을 보관하는 분실물 센터"
+                  },
+                  "example": "Check with Lost and Found at the host stand.",
+                  "exampleSpokenText": "Check with Lost and Found at the host stand.",
+                  "exampleUnderline": "Lost and Found"
+                },
+                {
+                  "id": "l75-vp-2",
+                  "en": "missing item",
+                  "spokenText": "missing item",
+                  "shortGloss": {
+                    "ja": "紛失物",
+                    "ne": "हराएको सामान",
+                    "zh": "遗失物品",
+                    "ko": "분실 물품"
+                  },
+                  "meaning": {
+                    "en": "something you left behind or cannot find right now",
+                    "ja": "置き忘れたりなくしたりして見つからない持ち物",
+                    "ne": "छुटेको वा कतै हराएर नभेटिएको सामान",
+                    "zh": "落下或找不到去向的遗失物品",
+                    "ko": "어디에 두고 왔거나 사라져서 찾고 있는 물건"
+                  },
+                  "example": "Report a missing item right at the front desk.",
+                  "exampleSpokenText": "Report a missing item right at the front desk.",
+                  "exampleUnderline": "missing item"
+                },
+                {
+                  "id": "l75-vc-2",
+                  "en": "turn in",
+                  "spokenText": "turn in",
+                  "shortGloss": {
+                    "ja": "届ける",
+                    "ne": "बुझाउनु",
+                    "zh": "交还/上交",
+                    "ko": "맡기다"
+                  },
+                  "meaning": {
+                    "en": "hand a found item to staff or a front desk so the owner can get it back",
+                    "ja": "拾った物を店舗のスタッフや受付窓口に届け出ること",
+                    "ne": "भेटिएको सामान मालिकले फिर्ता पाऊन् भनेर स्टाफ वा फ्रन्ट डेस्कमा बुझाउनु",
+                    "zh": "把捡到的物品交给店员或前台，方便失主领回",
+                    "ko": "주운 물건을 주인이 찾아갈 수 있도록 매장 직원이나 안내 데스크에 맡기다"
+                  },
+                  "usageNote": {
+                    "en": "When a lost item unexpectedly shows up again later, people say it \"turned up\" (e.g., \"Let me know if it turns up!\").",
+                    "ja": "なくした物がひょっこり見つかって出てくることは \"turn up\" と言います（例：\"Let me know if it turns up!\"）。",
+                    "ne": "हराएको सामान पछि अचानक फेला पर्नुलाई चाहिँ \"turn up\" भनिन्छ (जस्तै: \"Let me know if it turns up!\")।",
+                    "zh": "如果丢失的东西后来意外找到了，人们会用 \"turn up\"（比如 \"Let me know if it turns up!\"）。",
+                    "ko": "잃어버린 물건이 나중에 불쑥 다시 나타날 때는 \"turn up\"이라고 해요 (예: \"Let me know if it turns up!\")."
+                  },
+                  "example": "Hopefully someone turned it in.",
+                  "exampleSpokenText": "Hopefully someone turned it in.",
+                  "exampleUnderline": "turned it in"
+                },
+                {
+                  "id": "l75-vc-3",
+                  "en": "police report number",
+                  "spokenText": "police report number",
+                  "shortGloss": {
+                    "ja": "警察受理番号",
+                    "ne": "प्रहरी रिपोर्ट नम्बर",
+                    "zh": "警方报案号",
+                    "ko": "경찰 접수 번호"
+                  },
+                  "meaning": {
+                    "en": "official record ID needed for theft insurance claims",
+                    "ja": "盗難保険の請求に必要な警察の公式受理番号",
+                    "ne": "चोरीको बिमा दाबी गर्न चाहिने प्रहरीको आधिकारिक दर्ता नम्बर",
+                    "zh": "向保险公司申请盗窃理赔时必需的警方正式报案编号",
+                    "ko": "도난 보험금 청구 시 필수로 제출해야 하는 경찰 공식 사건 접수 번호"
+                  },
+                  "example": "My insurance asked for the police report number.",
+                  "exampleSpokenText": "My insurance asked for the police report number.",
+                  "exampleUnderline": "police report number"
+                },
+                {
+                  "id": "l75-vc-5",
+                  "en": "freeze",
+                  "spokenText": "freeze",
+                  "shortGloss": {
+                    "ja": "一時停止する",
+                    "ne": "रोक्का (फ्रिज)",
+                    "zh": "暂时锁卡",
+                    "ko": "일시 정지"
+                  },
+                  "meaning": {
+                    "en": "temporarily lock a missing debit or credit card inside your banking app",
+                    "ja": "見当たらないカードを銀行アプリ内で一時的に利用停止にすること",
+                    "ne": "हराएको कार्डलाई बैंकिङ एपभित्र अस्थायी रूपमा बन्द गर्नु",
+                    "zh": "在手机银行 App 里将找不到的卡暂时锁定停用",
+                    "ko": "보이지 않는 카드를 뱅킹 앱에서 일시적으로 결제 잠금 처리하다"
+                  },
+                  "example": "Freeze your card in the app right away.",
+                  "exampleSpokenText": "Freeze your card in the app right away.",
+                  "exampleUnderline": "Freeze"
+                },
+                {
+                  "id": "l75-vp-6",
+                  "en": "cancel card",
+                  "spokenText": "cancel card",
+                  "shortGloss": {
+                    "ja": "カードを解約停止",
+                    "ne": "कार्ड रद्द गर्नु",
+                    "zh": "注销银行卡",
+                    "ko": "카드 해지"
+                  },
+                  "meaning": {
+                    "en": "permanently shut down a stolen or compromised card so no one can charge it",
+                    "ja": "盗まれたり情報が漏れたりしたカードを完全に無効化すること",
+                    "ne": "चोरिएको वा जोखिममा परेको कार्ड स्थायी रूपमा बन्द गर्नु",
+                    "zh": "永久注销被盗或信息泄露的银行卡以防盗刷",
+                    "ko": "도난당하거나 유출된 카드를 완전히 정지·해지하다"
+                  },
+                  "example": "Call your bank to cancel the card immediately.",
+                  "exampleSpokenText": "Call your bank to cancel the card immediately.",
+                  "exampleUnderline": "cancel the card"
+                }
+              ]
+            },
+            {
+              "id": "l75-vp-g2",
+              "title": {
+                "en": "Scams & Security",
+                "ja": "詐欺とセキュリティ対策",
+                "ne": "ठगी र सुरक्षा",
+                "zh": "诈骗识别与安全防护",
+                "ko": "스캠 · 보안 대처"
+              },
+              "items": [
+                {
+                  "id": "l75-vp-7",
+                  "en": "phishing",
+                  "spokenText": "phishing",
+                  "shortGloss": {
+                    "ja": "フィッシング詐欺",
+                    "ne": "फिसिङ ठगी",
+                    "zh": "钓鱼诈骗",
+                    "ko": "피싱 사기"
+                  },
+                  "meaning": {
+                    "en": "fake texts or emails pretending to be a real bank or carrier to steal info",
+                    "ja": "銀行や配送業者を装ってパスワードやカード番号を盗む偽メッセージ詐欺",
+                    "ne": "बैंक वा कुरियर जस्तो बनेर पासवर्ड वा कार्ड विवरण चोर्ने नक्कली म्यासेज",
+                    "zh": "冒充正规银行或快递诱骗输入密码、卡号的钓鱼骗局",
+                    "ko": "은행이나 택배사를 사칭해 비밀번호·카드 정보를 빼내는 피싱 수법"
+                  },
+                  "example": "That fake bank text is a phishing scam.",
+                  "exampleSpokenText": "That fake bank text is a phishing scam.",
+                  "exampleUnderline": "phishing"
+                },
+                {
+                  "id": "l75-vp-8",
+                  "en": "scam call",
+                  "spokenText": "scam call",
+                  "shortGloss": {
+                    "ja": "詐欺電話",
+                    "ne": "ठगी कल",
+                    "zh": "诈骗电话",
+                    "ko": "사기 전화"
+                  },
+                  "meaning": {
+                    "en": "a fake phone call trying to scare or rush you into sharing money or codes",
+                    "ja": "不安を煽ったり急かしたりして金銭や認証コードを奪おうとする詐欺電話",
+                    "ne": "डराएर वा हतार लगाएर पैसा वा कोड फुत्काउन आउने नक्कली कल",
+                    "zh": "制造恐慌或催促你转账、念验证码的诈骗来电",
+                    "ko": "겁을 주거나 다그쳐 돈이나 인증번호를 뺏으려는 보이스피싱 전화"
+                  },
+                  "example": "Hang up immediately on any scam call.",
+                  "exampleSpokenText": "Hang up immediately on any scam call.",
+                  "exampleUnderline": "scam call"
+                },
+                {
+                  "id": "l75-vc-4",
+                  "en": "spoofed number",
+                  "spokenText": "spoofed number",
+                  "shortGloss": {
+                    "ja": "偽装された番号",
+                    "ne": "नक्कली नम्बर",
+                    "zh": "伪造来电号",
+                    "ko": "변작 번호"
+                  },
+                  "meaning": {
+                    "en": "a faked caller ID disguised to look like your real bank or local office",
+                    "ja": "本物の銀行や公的機関そっくりに表示を偽装した発信者番号",
+                    "ne": "बैंक वा सरकारी अफिसको जस्तै देखिने गरी बनाइएको नक्कली कलर आईडी",
+                    "zh": "篡改伪装成银行或本地机构号码的虚假来电显示",
+                    "ko": "진짜 은행이나 기관 번호처럼 보이도록 조작한 발신번호"
+                  },
+                  "example": "Scammers use a spoofed number that looks local.",
+                  "exampleSpokenText": "Scammers use a spoofed number that looks local.",
+                  "exampleUnderline": "spoofed number"
+                },
+                {
+                  "id": "l75-vp-10",
+                  "en": "clickbait",
+                  "spokenText": "clickbait",
+                  "shortGloss": {
+                    "ja": "釣りリンク",
+                    "ne": "क्लिकबेट",
+                    "zh": "标题党/诱点链接",
+                    "ko": "낚시성 링크"
+                  },
+                  "meaning": {
+                    "en": "sensational or alarming text designed purely to trick you into tapping a link",
+                    "ja": "不安や好奇心を煽って思わずタップさせる釣り見出し・誘導リンク",
+                    "ne": "आश्चर्य वा डर देखाएर लिंक थिच्न बाध्य पार्ने लोभ्याउने शीर्षक",
+                    "zh": "用夸张或吓人的标题纯属诱骗点击的网页或链接",
+                    "ko": "자극적인 문구로 무조건 누르게 만드는 낚시성 제목이나 링크"
+                  },
+                  "example": "Don't tap flashy clickbait headlines online.",
+                  "exampleSpokenText": "Don't tap flashy clickbait headlines online.",
+                  "exampleUnderline": "clickbait"
+                },
+                {
+                  "id": "l75-vp-11",
+                  "en": "2FA",
+                  "spokenText": "two F A",
+                  "shortGloss": {
+                    "ja": "2段階認証",
+                    "ne": "२FA सुरक्षा",
+                    "zh": "双重验证",
+                    "ko": "2단계 인증"
+                  },
+                  "meaning": {
+                    "en": "two-factor authentication: a one-time security code texted to verify logins",
+                    "ja": "パスワードに加えてSMSなどで届く使い切りコードによる2段階認証",
+                    "ne": "लगइन पक्का गर्न म्यासेजमा आउने दोस्रो तहको सुरक्षा कोड",
+                    "zh": "双重身份验证：登录时发往手机的一次性安全验证码",
+                    "ko": "비밀번호 외에 문자로 받는 일회용 코드로 확인하는 2단계 인증"
+                  },
+                  "example": "Never read your 2FA code to an incoming caller.",
+                  "exampleSpokenText": "Never read your 2FA code to an incoming caller.",
+                  "exampleUnderline": "2FA"
+                },
+                {
+                  "id": "l75-vp-12",
+                  "en": "unauthorized link",
+                  "spokenText": "unauthorized link",
+                  "shortGloss": {
+                    "ja": "不審なリンク",
+                    "ne": "अनाधिकृत लिंक",
+                    "zh": "可疑非法链接",
+                    "ko": "비공식 링크"
+                  },
+                  "meaning": {
+                    "en": "an untrusted or fake web link not sent from an official company domain",
+                    "ja": "公式ドメインではない怪しいURL・未承認の偽リンク",
+                    "ne": "आधिकारिक वेबसाइटको नभई शंकास्पद र नक्कली वेब लिंक",
+                    "zh": "非官方域名发来、未经授权的可疑网页链接",
+                    "ko": "공식 사이트 주소가 아닌 출처 불명의 수상한 링크"
+                  },
+                  "example": "Delete texts with an unauthorized link right away.",
+                  "exampleSpokenText": "Delete texts with an unauthorized link right away.",
+                  "exampleUnderline": "unauthorized link"
+                },
+                {
+                  "id": "l75-vp-13",
+                  "en": "report",
+                  "spokenText": "report",
+                  "shortGloss": {
+                    "ja": "通報・報告する",
+                    "ne": "रिपोर्ट गर्नु",
+                    "zh": "举报/上报",
+                    "ko": "신고하다"
+                  },
+                  "meaning": {
+                    "en": "flag a scam text, suspicious call, or stolen item to your carrier, bank, or police",
+                    "ja": "詐欺SMS・不審電話・盗難被害を携帯会社や銀行、警察に届け出ること",
+                    "ne": "ठगी म्यासेज, शंकास्पद कल वा चोरीबारे बैंक, नेटवर्क वा प्रहरीलाई जानकारी दिनु",
+                    "zh": "向运营商、银行或警方举报诈骗短信、可疑来电或报失",
+                    "ko": "스캠 문자나 수상한 전화, 도난 피해를 통신사·은행·경찰에 신고하다"
+                  },
+                  "example": "Block the sender and report the spam text.",
+                  "exampleSpokenText": "Block the sender and report the spam text.",
+                  "exampleUnderline": "report"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Calling Lost & Found and Reporting Theft",
+        "ja": "忘れ物の問い合わせと盗難届の申請",
+        "ne": "हराएको सामान सोधपुछ र चोरीको रिपोर्ट दर्ता",
+        "zh": "致电失物招领处与物品被盗报案",
+        "ko": "분실물 센터 문의와 도난 신고 접수하기"
+      },
+      "shortTitle": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "lead": {
+        "en": "Check a cafe's Lost and Found quickly, describe missing items with color and seating details, or request a police report number for theft claims.",
+        "ja": "お店の忘れ物窓口への素早い確認、色や座席を添えた特徴の説明、保険請求に必要な警察受理番号の取得をまとめて練習しましょう。",
+        "ne": "क्याफेको लस्ट एन्ड फाउन्डमा सोध्न, सामानको हुलिया र बसेको ठाउँ बताउन अनि बिमाका लागि प्रहरी रिपोर्ट नम्बर लिन अभ्यास गर्नुहोस्।",
+        "zh": "练习快速联系店家失物招领、清晰描述物品颜色与座位，以及为保险理赔申请警方报案号。",
+        "ko": "매장 분실물 보관함 문의, 색상과 자리 위치를 포함한 물건 설명, 보험 청구용 경찰 접수 번호 발급 표현을 익혀 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "cafe-counter",
+      "phraseSceneCaption": {
+        "en": "Checking back at the cafe counter to see if anyone turned in left-behind AirPods.",
+        "ja": "カフェのレジカウンターで、テラス席に忘れたAirPodsが届いていないか確認する場面です。",
+        "ne": "प्याटियोमा छुटेको AirPods कसैले बुझाएको छ कि भनेर क्याफे काउन्टरमा सोध्दै।",
+        "zh": "回到咖啡馆柜台询问是否有人捡到并交回落在露台的耳机。",
+        "ko": "테라스 자리에 두고 간 에어팟이 들어왔는지 카페 카운터에 확인하는 장면이에요."
+      },
+      "phraseSeed": 752,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l75-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l75-cl-1",
+              "situation": {
+                "en": "Calling a cafe or gym about a missing item",
+                "ja": "カフェやジムに置き忘れた物をすぐ確認する",
+                "ne": "क्याफे वा जिममा छुटेको सामानबारे तुरुन्त सोध्दा",
+                "zh": "致电咖啡馆或健身房寻找遗落物品",
+                "ko": "카페나 헬스장에 두고 온 물건 바로 문의하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you ask",
+                "ja": "あなたの問い合わせ",
+                "ne": "तपाईंले सोध्ने",
+                "zh": "你询问",
+                "ko": "내 문의"
+              },
+              "replyRole": {
+                "en": "Staff replies",
+                "ja": "店員の返事",
+                "ne": "स्टाफको जवाफ",
+                "zh": "店员回应",
+                "ko": "직원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l75-p-1",
+                  "en": "Hi! I think I left my AirPods on the patio earlier.",
+                  "spokenText": "Hi! I think I left my AirPods on the patio earlier.",
+                  "tag": {
+                    "en": "Name item + spot",
+                    "ja": "品物と席を伝える",
+                    "ne": "सामान र ठाउँ",
+                    "zh": "说明物品位置",
+                    "ko": "물건·위치 말하기"
+                  },
+                  "meaning": {
+                    "en": "Calling a cafe or gym about a missing item",
+                    "ja": "さきほどテラス席に AirPods を置き忘れたみたいなのですが。",
+                    "ne": "अघि प्याटियोमा मेरो AirPods छुटेछ जस्तो लाग्यो।",
+                    "zh": "我刚才好像把 AirPods 落在露台座位上了。",
+                    "ko": "아까 테라스 자리에 에어팟을 두고 온 것 같아서요."
+                  }
+                },
+                {
+                  "id": "l75-p-2",
+                  "en": "Has anyone turned them in to Lost and Found?",
+                  "spokenText": "Has anyone turned them in to Lost and Found?",
+                  "tag": {
+                    "en": "Check L&F",
+                    "ja": "忘れ物確認",
+                    "ne": "लस्ट एन्ड फाउन्ड",
+                    "zh": "问招领处",
+                    "ko": "분실물 확인"
+                  },
+                  "meaning": {
+                    "en": "Calling a cafe or gym about a missing item",
+                    "ja": "どなたか忘れ物窓口に届けていませんか？",
+                    "ne": "कसैले लस्ट एन्ड फाउन्डमा बुझाएको छ कि?",
+                    "zh": "请问有人捡到交去失物招领处吗？",
+                    "ko": "혹시 분실물 보관함에 맡겨진 게 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l75-r-1",
+                  "en": "Let me check Lost and Found! What does it look like, and where were you sitting?",
+                  "spokenText": "Let me check Lost and Found! What does it look like, and where were you sitting?",
+                  "meaning": {
+                    "en": "Calling a cafe or gym about a missing item",
+                    "ja": "忘れ物ボックスを見てみますね！どんな見た目で、どのあたりのお席でしたか？",
+                    "ne": "म लस्ट एन्ड फाउन्डमा हेर्छु है! कस्तो देखिन्छ र तपाईं कुनतिर बस्नुभएको थियो?",
+                    "zh": "我查一下失物招领处！它是什么样的，您当时大概坐在哪儿？",
+                    "ko": "분실물함 확인해 볼게요! 어떻게 생겼고 어느 쪽 자리에 앉아 계셨어요?"
+                  }
+                },
+                {
+                  "id": "l75-r-2",
+                  "en": "Good news! Someone just turned them in to Lost and Found.",
+                  "spokenText": "Good news! Someone just turned them in to Lost and Found.",
+                  "meaning": {
+                    "en": "Calling a cafe or gym about a missing item",
+                    "ja": "よかったですよ！ちょうどどなたかが忘れ物窓口に届けてくれました。",
+                    "ne": "खुसीको खबर! भर्खरै कसैले लस्ट एन्ड फाउन्डमा बुझाइदिएको छ।",
+                    "zh": "好消息！刚有人捡到交来失物招领处了。",
+                    "ko": "다행이네요! 방금 누가 분실물 보관함에 맡겨 주셨어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Naming the exact item and spot right up front helps busy staff check the right bin fast.",
+                "ja": "何をどの席に忘れたかを最初に伝えると、忙しいスタッフでもすぐその場所を確認してくれます。",
+                "ne": "के सामान कुन ठाउँमा छुट्यो भनी सुरुमै तोक्दा स्टाफले तुरुन्तै हेरिदिन सक्छन्।",
+                "zh": "一开口就报出物品名称和当时座位，方便忙碌的店员立刻核对招领箱。",
+                "ko": "물건 종류와 앉았던 자리를 바로 말하면 바쁜 직원도 훨씬 빠르게 찾아 줄 수 있어요."
+              }
+            },
+            {
+              "id": "l75-cl-2",
+              "situation": {
+                "en": "Describing the item & leaving callback info",
+                "ja": "持ち物の特徴を伝え、見つかったとき用の連絡先を残す",
+                "ne": "सामानको हुलिया बताउने र भेटिएमा खबर गर्न नम्बर छोड्ने",
+                "zh": "描述遗失物品外观并留下联系电话",
+                "ko": "분실물 생김새를 설명하고 연락처 남겨 두기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Staff asks",
+                "ja": "店員の質問",
+                "ne": "स्टाफले सोध्दा",
+                "zh": "店员问",
+                "ko": "직원 질문"
+              },
+              "replyRole": {
+                "en": "How you answer",
+                "ja": "あなたの答え方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l75-p-3",
+                  "en": "What does the missing item look like, and where were you sitting?",
+                  "spokenText": "What does the missing item look like, and where were you sitting?",
+                  "meaning": {
+                    "en": "Describing the item & leaving callback info",
+                    "ja": "なくされた物はどんな見た目で、だいたいどのあたりのお席でしたか？",
+                    "ne": "हराएको सामान कस्तो देखिन्छ, र तपाईं कुनतिर बस्नुभएको थियो?",
+                    "zh": "遗失的物品长什么样，您大概坐在哪个位置？",
+                    "ko": "분실물 생김새가 어떻고 어느 쪽 자리에 계셨나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l75-r-3",
+                  "en": "It's a black leather cardholder - we were at the corner booth.",
+                  "spokenText": "It's a black leather cardholder, we were at the corner booth.",
+                  "tag": {
+                    "en": "Color + spot",
+                    "ja": "特徴と席",
+                    "ne": "रङ र ठाउँ",
+                    "zh": "特征加座位",
+                    "ko": "특징+자리"
+                  },
+                  "meaning": {
+                    "en": "Describing the item & leaving callback info",
+                    "ja": "黒い革のカードケースで、角のボックス席に座っていました。",
+                    "ne": "कालो छालाको कार्डहोल्डर हो - हामी कुनाको बुथमा बसेका थियौँ।",
+                    "zh": "是个黑色皮质卡包 - 我们刚才坐在角落卡座。",
+                    "ko": "검은색 가죽 카드지갑이고요, 구석 부스 자리에 앉았었어요."
+                  }
+                },
+                {
+                  "id": "l75-r-4",
+                  "en": "Can I leave my name and number in case it turns up?",
+                  "spokenText": "Can I leave my name and number in case it turns up?",
+                  "tag": {
+                    "en": "Leave contact",
+                    "ja": "連絡先を残す",
+                    "ne": "नम्बर छोड्दा",
+                    "zh": "留联系方式",
+                    "ko": "연락처 남기기"
+                  },
+                  "meaning": {
+                    "en": "Describing the item & leaving callback info",
+                    "ja": "もし出てきたときのために、名前と電話番号を残しておいてもいいですか？",
+                    "ne": "कतै भेटिइहाल्यो भने खबर पाउन मेरो नाम र नम्बर छोड्न मिल्छ?",
+                    "zh": "万一之后找到了，我能留一下姓名和电话吗？",
+                    "ko": "혹시 나중에 나오면 연락받을 수 있게 이름이랑 번호 남겨 둬도 될까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Color, material, and where you sat make your item unmistakable if staff find it later.",
+                "ja": "色や素材と座っていた席を添えておくと、後で見つかったときにすぐ連絡をもらえます。",
+                "ne": "रङ, बनावट र बसेको ठाउँ बताउँदा पछि भेटिए पनि स्टाफले सजिलै चिन्न सक्छन्।",
+                "zh": "说清颜色材质和当时坐的位置，哪怕打烊清扫时找到也能立刻对上号。",
+                "ko": "색상·재질과 앉았던 자리를 알려 두면 나중에 나왔을 때도 바로 연락받기 쉬워요."
+              }
+            },
+            {
+              "id": "l75-cl-3",
+              "situation": {
+                "en": "Arranging a quick pickup & thanking staff",
+                "ja": "すぐ取りに戻る時間を伝えてお礼を言う",
+                "ne": "सामान लिन आउने समय बताउँदै धन्यवाद दिँदा",
+                "zh": "约好尽快回去领取并向店员致谢",
+                "ko": "금방 찾으러 가겠다고 알리며 감사 인사하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Staff says",
+                "ja": "店員の返事",
+                "ne": "स्टाफले भन्दा",
+                "zh": "店员说",
+                "ko": "직원 안내"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l75-p-4",
+                  "en": "Our server just brought it up to the register for you!",
+                  "spokenText": "Our server just brought it up to the register for you!",
+                  "meaning": {
+                    "en": "Arranging a quick pickup & thanking staff",
+                    "ja": "スタッフがちょうどレジまで持ってきてくれましたよ！",
+                    "ne": "हाम्रो स्टाफले भर्खरै काउन्टरमा ल्याइपुर्याउनुभयो!",
+                    "zh": "我们的服务员刚帮您拿到收银台这边来啦！",
+                    "ko": "직원이 방금 계산대 쪽으로 가져다 두었어요!"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l75-r-5",
+                  "en": "Oh thank goodness! I can swing by in fifteen minutes.",
+                  "spokenText": "Oh thank goodness! I can swing by in fifteen minutes.",
+                  "meaning": {
+                    "en": "Arranging a quick pickup & thanking staff",
+                    "ja": "ああよかった！15分ほどで取りに戻れます。",
+                    "ne": "ओहो धन्न भेटिएछ! म पन्ध्र मिनेटमा त्यहाँ आइपुग्छु।",
+                    "zh": "太万幸了！我十五分钟后就能顺路过去拿。",
+                    "ko": "아, 정말 다행이네요! 15분 안으로 들러서 찾아갈게요."
+                  }
+                },
+                {
+                  "id": "l75-r-6",
+                  "en": "Thank you so much for holding onto it!",
+                  "spokenText": "Thank you so much for holding onto it!",
+                  "meaning": {
+                    "en": "Arranging a quick pickup & thanking staff",
+                    "ja": "保管しておいてくださり本当にありがとうございます！",
+                    "ne": "सुरक्षित राखिदिनुभएकोमा धेरै-धेरै धन्यवाद!",
+                    "zh": "太感谢你们帮我收好了！",
+                    "ko": "잘 맡아 주셔서 정말 감사합니다!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Giving a quick ETA lets staff hold the item safely behind the register until you get back.",
+                "ja": "何分くらいで行けるか伝えると、レジ奥で安全に保管しておいてもらえます。",
+                "ne": "कति बेरमा आइपुगिन्छ भनी बताउँदा स्टाफले काउन्टरपछाडि सुरक्षित राखिदिन्छन्।",
+                "zh": "告知大概多久到店，方便店员留在收银台后妥善保管。",
+                "ko": "몇 분 안에 들를지 알려 주면 직원이 카운터 안쪽에 안전하게 빼 두어요."
+              }
+            },
+            {
+              "id": "l75-cl-4",
+              "situation": {
+                "en": "Filing a theft report for insurance",
+                "ja": "保険請求のために警察の盗難受理番号を取る",
+                "ne": "बिमा दाबीका लागि प्रहरीमा चोरी रिपोर्ट टिपाउँदा",
+                "zh": "为申请保险理赔去开具警方盗窃报案号",
+                "ko": "보험 청구를 위해 경찰 도난 신고 번호 발급받기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you say",
+                "ja": "あなたの申告",
+                "ne": "तपाईंको निवेदन",
+                "zh": "你报案说",
+                "ko": "내 신고 말투"
+              },
+              "replyRole": {
+                "en": "Clerk replies",
+                "ja": "窓口の案内",
+                "ne": "प्रहरीको जवाफ",
+                "zh": "警员回应",
+                "ko": "담당자 안내"
+              },
+              "prompts": [
+                {
+                  "id": "l75-p-5",
+                  "en": "My bag was stolen - I need a police report number for insurance.",
+                  "spokenText": "My bag was stolen, I need a police report number for insurance.",
+                  "tag": {
+                    "en": "Short ask",
+                    "ja": "簡潔に申請",
+                    "ne": "छोटो अनुरोध",
+                    "zh": "直接说明",
+                    "ko": "핵심 요청"
+                  },
+                  "meaning": {
+                    "en": "Filing a theft report for insurance",
+                    "ja": "バッグを盗まれまして、保険請求のために警察の受理番号が必要です。",
+                    "ne": "मेरो झोला चोरी भयो - बिमाका लागि प्रहरी रिपोर्ट नम्बर चाहियो।",
+                    "zh": "我的包被偷了 - 需要开一个警方报案编号走保险。",
+                    "ko": "가방을 도난당해서 보험 청구용 경찰 접수 번호가 필요합니다."
+                  }
+                },
+                {
+                  "id": "l75-p-6",
+                  "en": "Hi, my backpack was stolen out of a locked car - I'd like to file a police report.",
+                  "spokenText": "Hi, my backpack was stolen out of a locked car, I'd like to file a police report.",
+                  "tag": {
+                    "en": "Full context",
+                    "ja": "状況を添える",
+                    "ne": "पूरा विवरण",
+                    "zh": "说明经过",
+                    "ko": "상황 설명"
+                  },
+                  "meaning": {
+                    "en": "Filing a theft report for insurance",
+                    "ja": "こんにちは、施錠した車内からリュックを盗まれまして、盗難届を出したいのですが。",
+                    "ne": "नमस्ते, लक गरेको गाडीभित्रबाट मेरो झोला चोरी भयो - म प्रहरी रिपोर्ट दर्ता गर्न चाहन्छु।",
+                    "zh": "您好，我锁好的车里有个双肩包被偷了 - 我想提交一份警方报案。",
+                    "ko": "안녕하세요, 잠가 둔 차 안에서 백팩을 도난당해서 도난 신고서를 접수하고 싶어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l75-r-7",
+                  "en": "You can file that right here at the desk or online to get your police report number.",
+                  "spokenText": "You can file that right here at the desk or online to get your police report number.",
+                  "meaning": {
+                    "en": "Filing a theft report for insurance",
+                    "ja": "こちらの窓口かオンラインで提出していただければ、すぐ受理番号が発行されますよ。",
+                    "ne": "यहीँ डेस्कमा वा अनलाइनबाट रिपोर्ट टिपाएर तुरुन्तै प्रहरी रिपोर्ट नम्बर लिन सक्नुहुन्छ।",
+                    "zh": "您可以在这儿前台或网上提交报案，马上就能拿到警方报案编号。",
+                    "ko": "여기 창구나 온라인으로 접수하시면 바로 경찰 사건 번호를 받으실 수 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Renter's and travel insurers require an official police report number before approving theft claims.",
+                "ja": "家財保険や旅行保険、クレジットカードの補償には警察の公式受理番号が必須になります。",
+                "ne": "बिमा कम्पनी वा कार्डबाट क्षतिपूर्ति दाबी गर्न प्रहरीको आधिकारिक रिपोर्ट नम्बर अनिवार्य चाहिन्छ।",
+                "zh": "租客险或旅行险理赔都必须提供正式的警方报案编号。",
+                "ko": "세입자 보험이나 여행자 보험 청구 시 공식 경찰 사건 번호가 꼭 필요해요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l75-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Cafe Lost & Found: Jisoo Calls About Her AirPods",
+            "ja": "カフェの忘れ物：ジスがAirPodsを電話で確認する",
+            "ne": "क्याफे लस्ट एन्ड फाउन्ड: जिसुले छुटेको AirPods बारे फोन गर्दा",
+            "zh": "致电咖啡馆失物招领：智秀寻找落下的耳机",
+            "ko": "카페 분실물 문의: 지수가 두고 온 에어팟 확인하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Saturday afternoon after grabbing coffee with Emma. Jisoo notices her AirPods are missing and calls the cafe host right away to check Lost and Found.",
+            "ja": "土曜日の午後、エマとカフェを出たあと。ジスはAirPodsを置き忘れたことに気づき、すぐカフェの受付に電話して忘れ物窓口を確認します。",
+            "ne": "शनिबार दिउँसो एमासँग कफी पिएर निस्केपछि। जिसुले आफ्नो AirPods छुटेको थाहा पाउँछिन् र लस्ट एन्ड फाउन्डमा सोध्न तुरुन्तै क्याफेमा फोन गर्छिन्।",
+            "zh": "周六下午和艾玛喝完咖啡离开后。智秀发现自己落下 AirPods，立刻打电话给咖啡馆前台询问失物招领处。",
+            "ko": "토요일 오후 엠마와 커피를 마시고 나온 뒤. 지수는 에어팟을 두고 온 걸 깨닫고 곧장 카페에 전화해 분실물 보관함을 확인합니다."
+          },
+          "turns": [
+            {
+              "id": "l75-c1-t1",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi! I think I left my AirPods on the patio earlier.",
+              "spokenText": "Hi! I think I left my AirPods on the patio earlier.",
+              "highlights": [
+                "I think I left my AirPods on the patio earlier"
+              ],
+              "meaning": {
+                "en": "Hi! I think I left my AirPods on the patio earlier.",
+                "ja": "こんにちは！さきほどテラス席に AirPods を忘れたみたいなのですが。",
+                "ne": "नमस्ते! अघि प्याटियोमा मेरो AirPods छुटेछ जस्तो छ।",
+                "zh": "您好！我刚才好像把 AirPods 落在露台上了。",
+                "ko": "안녕하세요! 아까 테라스 자리에 에어팟을 두고 온 것 같아서요."
+              }
+            },
+            {
+              "id": "l75-c1-t2",
+              "who": "Host",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Good news! Someone just turned them in to Lost and Found.",
+              "spokenText": "Good news! Someone just turned them in to Lost and Found.",
+              "highlights": [
+                "turned them in",
+                "Lost and Found"
+              ],
+              "meaning": {
+                "en": "Good news! Someone just turned them in to Lost and Found.",
+                "ja": "よかったですよ！ちょうどどなたかが忘れ物窓口に届けてくれました。",
+                "ne": "खुसीको खबर! भर्खरै कसैले लस्ट एन्ड फाउन्डमा बुझाइदिएको छ।",
+                "zh": "好消息！刚有人捡到交来失物招领处了。",
+                "ko": "다행이네요! 방금 누가 분실물 보관함에 맡겨 주셨어요."
+              }
+            },
+            {
+              "id": "l75-c1-t3",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Oh thank goodness! I can swing by in fifteen minutes.",
+              "spokenText": "Oh thank goodness! I can swing by in fifteen minutes.",
+              "highlights": [
+                "Oh thank goodness! I can swing by in fifteen minutes"
+              ],
+              "meaning": {
+                "en": "Oh thank goodness! I can swing by in fifteen minutes.",
+                "ja": "ああよかった！15分ほどで取りに行けます。",
+                "ne": "ओहो धन्न भेटिएछ! म पन्ध्र मिनेटमा त्यहाँ आइपुग्छु।",
+                "zh": "太万幸了！我十五分钟后就能过去拿。",
+                "ko": "아, 정말 다행이에요! 15분 안으로 들러서 찾아갈게요."
+              }
+            },
+            {
+              "id": "l75-c1-t4",
+              "who": "Host",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Sounds great! We'll hold them right behind the register.",
+              "spokenText": "Sounds great! We'll hold them right behind the register.",
+              "highlights": [],
+              "meaning": {
+                "en": "Sounds great! We'll hold them right behind the register.",
+                "ja": "了解です！レジのすぐ後ろでお預かりしておきますね。",
+                "ne": "हुन्छ नि! हामी रजिस्टरपछाडि सुरक्षित राखिदिन्छौँ।",
+                "zh": "没问题！我们帮您收在收银台后面。",
+                "ko": "네, 좋아요! 계산대 바로 뒤쪽에 잘 보관해 둘게요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Spotting Phishing Texts & Shutting Down Scams",
+        "ja": "フィッシングSMSを見抜き、詐欺電話を撃退する",
+        "ne": "फिसिङ म्यासेज चिन्ने र ठगी कल तुरुन्तै काट्ने",
+        "zh": "识破钓鱼短信并果断挂断诈骗电话",
+        "ko": "피싱 문자를 가려내고 보이스피싱 단호히 끊기"
+      },
+      "shortTitle": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "lead": {
+        "en": "Spot spoofed bank calls and unauthorized links fast, hang up to call your bank directly, and freeze or cancel compromised cards.",
+        "ja": "番号偽装の詐欺電話や不審なリンクを見抜き、自分から銀行へかけ直す対応やカードの一時停止・解約を身につけましょう。",
+        "ne": "नक्कली बैंक कल र अनाधिकृत लिंक चिन्न, फोन काटेर सिधै बैंकमा कल गर्न अनि कार्ड फ्रिज वा रद्द गर्न सिक्नुहोस्।",
+        "zh": "快速识破伪造来电与可疑链接，果断挂断后自行回拨银行，并在丢卡或误点链接时及时锁卡换卡。",
+        "ko": "발신번호 조작 전화와 비공식 링크를 구별하고, 직접 은행에 다시 걸거나 카드를 일시 정지·해지하는 표현을 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "phone-call",
+      "phraseSceneCaption": {
+        "en": "Hanging up on a suspicious fraud-alert caller and locking your card inside your banking app.",
+        "ja": "怪しい不正利用確認の電話をその場で切り、銀行アプリで念のためカードを一時停止する場面です。",
+        "ne": "शंकास्पद कल तुरुन्तै काटेर सुरक्षाका लागि बैंकिङ एपमा कार्ड लक गर्दै।",
+        "zh": "果断挂断可疑的防欺诈来电，顺手在手机银行里暂时锁定银行卡。",
+        "ko": "수상한 보안팀 사칭 전화를 바로 끊고 뱅킹 앱에서 카드를 잠금 처리하는 장면이에요."
+      },
+      "phraseSeed": 753,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l75-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l75-cl-5",
+              "situation": {
+                "en": "Shutting down scam calls & 2FA code requests",
+                "ja": "詐欺電話と認証コード（2FA）の要求をその場で断る",
+                "ne": "ठगी कल र २FA कोड माग्ने प्रयास तुरुन्तै रोक्दा",
+                "zh": "果断挂断诈骗电话并拒绝透露验证码",
+                "ko": "보이스피싱과 2FA 인증번호 요구 단호히 끊어 내기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Suspicious caller",
+                "ja": "怪しい相手",
+                "ne": "शंकास्पद कल",
+                "zh": "可疑来电",
+                "ko": "수상한 발신자"
+              },
+              "replyRole": {
+                "en": "How you shut it down",
+                "ja": "きっぱり断る",
+                "ne": "तपाईंको जवाफ",
+                "zh": "果断拒绝",
+                "ko": "단호한 대처"
+              },
+              "prompts": [
+                {
+                  "id": "l75-p-7",
+                  "en": "This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.",
+                  "spokenText": "This is Fraud Prevention, read me the two F A code we just texted or your account freezes.",
+                  "meaning": {
+                    "en": "Shutting down scam calls & 2FA code requests",
+                    "ja": "不正利用対策室です。今送った2FAコードを読み上げないと口座が凍結されます。",
+                    "ne": "यो फ्रड प्रिभेन्सन हो - भर्खरै पठाएको २FA कोड भन्नुस् नत्र खाता रोक्का हुन्छ।",
+                    "zh": "这里是反欺诈部门 - 快把刚发给你的双重验证码念出来，否则账户立刻冻结。",
+                    "ko": "사기방지팀입니다. 방금 보낸 2단계 인증번호를 불러 주지 않으면 계좌가 정지됩니다."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l75-r-8",
+                  "en": "No thanks, I'm going to hang up and call my bank directly.",
+                  "spokenText": "No thanks, I'm going to hang up and call my bank directly.",
+                  "tag": {
+                    "en": "Best exit",
+                    "ja": "いちばん安全",
+                    "ne": "सबैभन्दा सुरक्षित",
+                    "zh": "最安全做法",
+                    "ko": "가장 안전함"
+                  },
+                  "meaning": {
+                    "en": "Shutting down scam calls & 2FA code requests",
+                    "ja": "結構です、いったん切って自分から銀行に直接かけ直します。",
+                    "ne": "पर्दैन धन्यवाद, म फोन राखेर सिधै मेरो बैंकमा आफैँ कल गर्छु।",
+                    "zh": "不用了谢谢，我现在挂断自己直接给银行打电话。",
+                    "ko": "괜찮습니다, 일단 끊고 제 은행으로 직접 전화해 볼게요."
+                  }
+                },
+                {
+                  "id": "l75-r-9",
+                  "en": "I don't share codes on incoming calls.",
+                  "spokenText": "I don't share codes on incoming calls.",
+                  "tag": {
+                    "en": "Refuse code",
+                    "ja": "コード拒否",
+                    "ne": "कोड नदिने",
+                    "zh": "拒报验证码",
+                    "ko": "인증번호 거절"
+                  },
+                  "meaning": {
+                    "en": "Shutting down scam calls & 2FA code requests",
+                    "ja": "かかってきた電話では認証コードはお伝えしません。",
+                    "ne": "बाहिरबाट आएको कलमा म सुरक्षा कोड बताउँदिनँ।",
+                    "zh": "接听来电时我不会透露验证码。",
+                    "ko": "걸려 온 전화에서는 인증번호를 알려 드리지 않습니다."
+                  }
+                },
+                {
+                  "id": "l75-r-10",
+                  "en": "Take me off your list.",
+                  "spokenText": "Take me off your list.",
+                  "tag": {
+                    "en": "Spam call",
+                    "ja": "勧誘・迷惑電話",
+                    "ne": "लिस्टबाट हटाउने",
+                    "zh": "删号挂断",
+                    "ko": "목록 삭제 요청"
+                  },
+                  "meaning": {
+                    "en": "Shutting down scam calls & 2FA code requests",
+                    "ja": "発信リストから私の番号を外してください。",
+                    "ne": "तपाईंको लिस्टबाट मेरो नम्बर हटाइदिनुस्।",
+                    "zh": "请把我的号码从你们的名单里删掉。",
+                    "ko": "연락 명단에서 제 번호 빼 주세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Real banks never call unexpectedly asking for a texted 2FA code. Hang up and dial the number on the back of your card.",
+                "ja": "本物の銀行が突然電話してきてSMS認証コードを求めることは絶対にありません。切ってカード裏面の番号へかけ直しましょう。",
+                "ne": "सक्कली बैंकले कहिल्यै अचानक फोन गरेर २FA कोड माग्दैन। फोन काटेर कार्डपछाडिको नम्बरमा आफैँ कल गर्नुहोस्।",
+                "zh": "真正的银行绝不会突然来电索要短信验证码。直接挂断并自己拨打银行卡背面的电话最安全。",
+                "ko": "진짜 은행은 절대 먼저 전화해 2FA 인증번호를 묻지 않아요. 끊고 카드 뒷면 공식 번호로 직접 거세요."
+              }
+            },
+            {
+              "id": "l75-cl-6",
+              "situation": {
+                "en": "Calling out phishing texts, clickbait & unauthorized links",
+                "ja": "偽SMSや釣りリンクを見抜いてブロック・通報する",
+                "ne": "फिसिङ, क्लिकबेट र अनाधिकृत लिंक चिनेर रिपोर्ट गर्दा",
+                "zh": "识破钓鱼短信、诱骗标题与可疑链接并举报",
+                "ko": "피싱 문자·낚시 링크 걸러내고 신고하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Spotting a fake",
+                "ja": "危険を見抜く",
+                "ne": "शंकास्पद चिन्दा",
+                "zh": "你提醒",
+                "ko": "이상한 점 짚기"
+              },
+              "replyRole": {
+                "en": "Safe action",
+                "ja": "安全な対処",
+                "ne": "सुरक्षित कदम",
+                "zh": "安全处理",
+                "ko": "안전한 대응"
+              },
+              "prompts": [
+                {
+                  "id": "l75-p-8",
+                  "en": "Look at that weird link - this text is definitely a phishing scam.",
+                  "spokenText": "Look at that weird link, this text is definitely a phishing scam.",
+                  "tag": {
+                    "en": "Phishing text",
+                    "ja": "偽SMS",
+                    "ne": "फिसिङ म्यासेज",
+                    "zh": "钓鱼短信",
+                    "ko": "피싱 문자"
+                  },
+                  "meaning": {
+                    "en": "Calling out phishing texts, clickbait & unauthorized links",
+                    "ja": "この変なリンク見て。このSMSは間違いなくフィッシング詐欺だよ。",
+                    "ne": "यो अनौठो लिंक हेर त - यो म्यासेज पक्कै फिसिङ स्क्याम हो।",
+                    "zh": "看这个古怪的链接 - 这条短信肯定是钓鱼诈骗。",
+                    "ko": "이 이상한 링크 좀 봐. 이 문자는 확실히 피싱 스캠이야."
+                  }
+                },
+                {
+                  "id": "l75-p-9",
+                  "en": "Don't tap that clickbait or unauthorized link - let's report it.",
+                  "spokenText": "Don't tap that clickbait or unauthorized link, let's report it.",
+                  "tag": {
+                    "en": "Warn + report",
+                    "ja": "警告と通報",
+                    "ne": "चेतावनी र रिपोर्ट",
+                    "zh": "提醒举报",
+                    "ko": "경고·신고"
+                  },
+                  "meaning": {
+                    "en": "Calling out phishing texts, clickbait & unauthorized links",
+                    "ja": "その釣りリンクや不審なURLはタップしちゃダメ。迷惑通報しよう。",
+                    "ne": "त्यो क्लिकबेट वा अनाधिकृत लिंक नथिच - रिपोर्ट गरिहालौँ।",
+                    "zh": "别点那个诱骗链接或非法网址 - 我们直接举报吧。",
+                    "ko": "그 낚시성 비공식 링크 절대 누르지 말고 바로 신고하자."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l75-r-11",
+                  "en": "Good catch! Let me delete and report it right now.",
+                  "spokenText": "Good catch! Let me delete and report it right now.",
+                  "meaning": {
+                    "en": "Calling out phishing texts, clickbait & unauthorized links",
+                    "ja": "よく気づいたね！今すぐ削除して通報するよ。",
+                    "ne": "धन्न चिन्यौ! म अहिल्यै डिलिट गरेर रिपोर्ट गर्छु।",
+                    "zh": "好眼力！我现在马上删掉并举报。",
+                    "ko": "잘 알아챘다! 지금 바로 지우고 신고할게."
+                  }
+                },
+                {
+                  "id": "l75-r-12",
+                  "en": "Whoa, yeah - definitely a scam call. Blocking that number now.",
+                  "spokenText": "Whoa, yeah, definitely a scam call. Blocking that number now.",
+                  "meaning": {
+                    "en": "Calling out phishing texts, clickbait & unauthorized links",
+                    "ja": "うわ本当だ、間違いなく詐欺電話だね。今すぐ着信拒否にする。",
+                    "ne": "ओहो हो त नि - पक्कै ठगी कल रहेछ। म त्यो नम्बर अहिल्यै ब्लक गर्छु।",
+                    "zh": "哇确实 - 妥妥的诈骗电话，现在就把号码拉黑。",
+                    "ko": "어휴 맞네, 빼박 사기 전화야. 지금 바로 번호 차단할게."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Fake toll, package, and tax texts create fake urgency so you tap an unauthorized link before checking the URL.",
+                "ja": "偽の配送通知や料金請求SMSは「今すぐ確認」と焦らせて不審なリンクを押させようとします。",
+                "ne": "नक्कली पार्सल, टोल वा कर म्यासेजले हतार देखाएर अनाधिकृत लिंक थिच्न लगाउन खोज्छन्।",
+                "zh": "假冒快递、高速费或税务的短信往往制造紧迫感，诱使你没看清网址就误点。",
+                "ko": "가짜 택배·통행료·세금 문자는 급한 척하며 확인 없이 비공식 링크를 누르게 유도해요."
+              }
+            },
+            {
+              "id": "l75-cl-7",
+              "situation": {
+                "en": "Freezing a missing card & ordering a replacement",
+                "ja": "紛失カードをアプリで一時停止して再発行を頼む",
+                "ne": "हराएको कार्ड एपमा फ्रिज गरेर नयाँ मगाउँदा",
+                "zh": "在 App 里冻结遗失卡片并申请补卡",
+                "ko": "분실 카드를 앱에서 정지하고 재발급 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You tell your bank",
+                "ja": "あなたの連絡",
+                "ne": "तपाईंले बैंकलाई भन्दा",
+                "zh": "你告知银行",
+                "ko": "은행에 말하기"
+              },
+              "replyRole": {
+                "en": "Bank agent replies",
+                "ja": "担当者の返事",
+                "ne": "बैंकको जवाफ",
+                "zh": "银行回复",
+                "ko": "상담원 안내"
+              },
+              "prompts": [
+                {
+                  "id": "l75-p-10",
+                  "en": "I froze my card in the app and need a replacement.",
+                  "spokenText": "I froze my card in the app and need a replacement.",
+                  "tag": {
+                    "en": "Card lost",
+                    "ja": "カード紛失",
+                    "ne": "कार्ड हराउँदा",
+                    "zh": "卡片丢失",
+                    "ko": "카드 분실"
+                  },
+                  "meaning": {
+                    "en": "Freezing a missing card & ordering a replacement",
+                    "ja": "アプリでカードを凍結したので、新しいカードの再発行をお願いします。",
+                    "ne": "मैले एपमा कार्ड फ्रिज गरिसकेँ र अब अर्को नयाँ कार्ड चाहियो।",
+                    "zh": "我已经在 App 里把卡冻结了，需要申请补办新卡。",
+                    "ko": "앱에서 카드를 정지해 두었고요, 새 카드로 재발급받고 싶습니다."
+                  }
+                },
+                {
+                  "id": "l75-p-11",
+                  "en": "I lost my wallet, so I froze my debit card in the app and need a replacement mailed out.",
+                  "spokenText": "I lost my wallet, so I froze my debit card in the app and need a replacement mailed out.",
+                  "tag": {
+                    "en": "Wallet missing",
+                    "ja": "財布ごと紛失",
+                    "ne": "पर्स हराउँदा",
+                    "zh": "钱包丢失",
+                    "ko": "지갑 분실"
+                  },
+                  "meaning": {
+                    "en": "Freezing a missing card & ordering a replacement",
+                    "ja": "財布をなくしてアプリでデビットカードを凍結しました。新しいカードの郵送をお願いします。",
+                    "ne": "मेरो पर्स हरायो, त्यसैले एपमा डेबिट कार्ड फ्रिज गरेको छु र नयाँ कार्ड पठाइदिनुपर्यो।",
+                    "zh": "我丢了钱包，已在 App 里锁了借记卡，需要申请补寄一张新卡。",
+                    "ko": "지갑을 잃어버려서 앱으로 체크카드를 정지했고 새 카드를 우편으로 받고 싶어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l75-r-13",
+                  "en": "Smart move! Let me cancel that old card and ship a new one today.",
+                  "spokenText": "Smart move! Let me cancel that old card and ship a new one today.",
+                  "meaning": {
+                    "en": "Freezing a missing card & ordering a replacement",
+                    "ja": "賢明なご判断ですね！古いカードを無効化して本日中に新しいカードをお送りします。",
+                    "ne": "बढिया काम गर्नुभयो! म पुरानो कार्ड रद्द गरेर आजै नयाँ कार्ड पठाइदिन्छु।",
+                    "zh": "做得很对！我这就帮您注销旧卡，今天就把新卡寄出。",
+                    "ko": "잘 조치하셨어요! 기존 카드는 해지하고 오늘 바로 새 카드 발송해 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Freezing first in your banking app blocks tap-to-pay charges instantly while you retrace your steps.",
+                "ja": "探している間にまずアプリで一時凍結（freeze）しておけば、タッチ決済などの不正利用をすぐ防げます。",
+                "ne": "पहिले एपमा कार्ड फ्रिज गरिहाल्दा अनधिकृत ट्याप-पेमेन्ट तुरुन्तै रोकिन्छ।",
+                "zh": "发现丢卡先在手机银行里一键冻结（freeze），能立刻拦截盗刷消费。",
+                "ko": "뱅킹 앱에서 먼저 카드를 잠가(freeze) 두면 비접촉 부정 결제를 즉시 막을 수 있어요."
+              }
+            },
+            {
+              "id": "l75-cl-8",
+              "situation": {
+                "en": "Alerting your bank if you clicked a fake page",
+                "ja": "偽ページにカード情報を入れてしまったとき銀行に連絡する",
+                "ne": "झुक्किएर नक्कली पेजमा कार्ड विवरण हालिएमा बैंकलाई बताउँदा",
+                "zh": "不慎在假网页输入卡号后第一时间联系发卡行",
+                "ko": "가짜 페이지에 카드 정보를 입력했을 때 즉시 은행에 알리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you say",
+                "ja": "あなたの申告",
+                "ne": "तपाईंले बताउँदा",
+                "zh": "你向银行说明",
+                "ko": "내 신고"
+              },
+              "replyRole": {
+                "en": "Bank agent replies",
+                "ja": "銀行の対応",
+                "ne": "बैंकको सहयोग",
+                "zh": "银行处理",
+                "ko": "은행 대응"
+              },
+              "prompts": [
+                {
+                  "id": "l75-p-12",
+                  "en": "I may have entered my card info on a fake page.",
+                  "spokenText": "I may have entered my card info on a fake page.",
+                  "tag": {
+                    "en": "Flag risk",
+                    "ja": "被害を伝える",
+                    "ne": "जोखिम जानकारी",
+                    "zh": "说明误填",
+                    "ko": "입력 사실 알리기"
+                  },
+                  "meaning": {
+                    "en": "Alerting your bank if you clicked a fake page",
+                    "ja": "偽のサイトにカード情報を入力してしまったかもしれません。",
+                    "ne": "मैले झुक्किएर नक्कली पेजमा कार्ड विवरण हालेँ जस्तो लाग्यो।",
+                    "zh": "我刚才可能不小心在一个假网页上填了卡号信息。",
+                    "ko": "가짜 사이트에 제 카드 정보를 입력한 것 같아서요."
+                  }
+                },
+                {
+                  "id": "l75-p-13",
+                  "en": "Could we cancel that card and review recent charges?",
+                  "spokenText": "Could we cancel that card and review recent charges?",
+                  "tag": {
+                    "en": "Cancel + check",
+                    "ja": "停止と明細確認",
+                    "ne": "रद्द र जाँच",
+                    "zh": "注销核账",
+                    "ko": "해지·내역 확인"
+                  },
+                  "meaning": {
+                    "en": "Alerting your bank if you clicked a fake page",
+                    "ja": "そのカードを止めて、最近の決済履歴を一緒に確認していただけますか？",
+                    "ne": "त्यो कार्ड रद्द गरेर हालसालैका कारोबारहरू हेर्न मिल्छ कि?",
+                    "zh": "能帮我注销那张卡，并核对一下最近的消费记录吗？",
+                    "ko": "그 카드를 해지하고 최근 결제 내역을 함께 확인해 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l75-r-14",
+                  "en": "Good thing you called right away! Let's cancel it now and check your last few charges.",
+                  "spokenText": "Good thing you called right away! Let's cancel it now and check your last few charges.",
+                  "meaning": {
+                    "en": "Alerting your bank if you clicked a fake page",
+                    "ja": "すぐお電話くださってよかったです！今すぐ解約して直近の履歴を確認しましょう。",
+                    "ne": "तुरुन्तै फोन गरेर राम्रो गर्नुभयो! अहिले नै कार्ड रद्द गरेर पछिल्ला कारोबार हेरौँ।",
+                    "zh": "幸亏您立刻打来了！我们马上注销卡片并核对最近的几笔消费。",
+                    "ko": "바로 연락해 주셔서 다행이에요! 지금 즉시 해지하고 최근 결제 내역 확인해 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Calling the official number on the back of your card right away stops fraud before charges clear.",
+                "ja": "気づいた瞬間にカード裏面の公式番号へ電話すれば、不正決済が確定する前に食い止められます。",
+                "ne": "थाहा पाउनासाथ कार्डको पछाडिको नम्बरमा फोन गर्दा पैसा काटिन पाउँदैन।",
+                "zh": "发现不对劲立刻拨打卡片背面的官方客服，能在扣款入账前彻底止损。",
+                "ko": "알아차린 즉시 카드 뒷면 공식 번호로 전화하면 부정 결제가 승인되기 전에 막을 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l75-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Minutes Later: Jisoo & Emma Dodge a Spoofed Call",
+            "ja": "数分後：ジスとエマが銀行を装う詐欺電話をかわす",
+            "ne": "केही मिनेटपछि: जिसु र एमाले नक्कली बैंक कल छल्दा",
+            "zh": "几分钟后：智秀和艾玛躲过银行来电骗局",
+            "ko": "몇 분 뒤: 지수와 엠마가 은행 사칭 전화 피하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Minutes later as they walk back to pick up the AirPods. Emma gets an urgent call claiming to be her bank, and Jisoo helps her shut down the scam fast.",
+            "ja": "数分後、2人でAirPodsを取りにカフェへ戻る途中。エマに銀行を名乗る急ぎの電話がかかり、ジスは詐欺をすぐに見抜いて電話を切らせます。",
+            "ne": "केही मिनेटपछि AirPods लिन क्याफे फर्किंदै गर्दा। एमाको फोनमा बैंकबाट भन्दै हतारको कल आउँछ र जिसुले त्यो ठगी तुरुन्तै रोक्न मद्दत गर्छिन्।",
+            "zh": "几分钟后，两人正走回咖啡馆取耳机。艾玛接到一个自称银行的催促来电，智秀帮她立刻识破并挂断了诈骗电话。",
+            "ko": "몇 분 뒤 에어팟을 찾으러 카페로 돌아가는 길. 엠마에게 은행이라며 다급한 전화가 걸려 오자 지수가 스캠임을 바로 짚어 끊게 돕습니다."
+          },
+          "turns": [
+            {
+              "id": "l75-c2-t1",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Whoa, a bank caller just asked for my texted security code.",
+              "spokenText": "Whoa, a bank caller just asked for my texted security code.",
+              "highlights": [],
+              "meaning": {
+                "en": "Whoa, a bank caller just asked for my texted security code.",
+                "ja": "うわ、銀行を名乗る電話でSMSの認証コードを聞かれたよ。",
+                "ne": "ओहो, बैंकबाट भन्दै फोन गरेर म्यासेजको सुरक्षा कोड पो माग्दै छ।",
+                "zh": "哇，刚有个自称银行的来电管我要短信验证码。",
+                "ko": "헐, 방금 은행이라는 전화에서 문자 인증번호를 불러 달라는데."
+              }
+            },
+            {
+              "id": "l75-c2-t2",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hang up! That's a spoofed number - never read codes back.",
+              "spokenText": "Hang up! That's a spoofed number, never read codes back.",
+              "highlights": [
+                "spoofed number"
+              ],
+              "meaning": {
+                "en": "Hang up! That's a spoofed number - never read codes back.",
+                "ja": "切って！番号偽装の詐欺だよ。コードは絶対に言っちゃダメ。",
+                "ne": "फोन काटिहाल! त्यो नक्कली नम्बर हो - कोड कहिल्यै नभन्नू।",
+                "zh": "快挂掉！那是伪造号码 - 千万别念验证码。",
+                "ko": "바로 끊어! 발신번호 변작 사기야. 절대 코드 불러 주지 마."
+              }
+            },
+            {
+              "id": "l75-c2-t3",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Good catch! I'm going to hang up and call my bank directly.",
+              "spokenText": "Good catch! I'm going to hang up and call my bank directly.",
+              "highlights": [
+                "I'm going to hang up and call my bank directly"
+              ],
+              "meaning": {
+                "en": "Good catch! I'm going to hang up and call my bank directly.",
+                "ja": "助かった！いったん切って、自分で銀行に直接かけ直すよ。",
+                "ne": "ठीक समयमा सम्झायौ! म फोन काटेर सिधै मेरो बैंकमा कल गर्छु।",
+                "zh": "幸亏你提醒！我现在挂断，自己直接给银行打电话。",
+                "ko": "잘 짚어 줬다! 일단 끊고 내 은행으로 직접 전화해 볼게."
+              }
+            },
+            {
+              "id": "l75-c2-t4",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Smart move - and freeze your card in the app just in case.",
+              "spokenText": "Smart move, and freeze your card in the app just in case.",
+              "highlights": [
+                "freeze"
+              ],
+              "meaning": {
+                "en": "Smart move - and freeze your card in the app just in case.",
+                "ja": "それが正解。念のためアプリでカードも止めておきなよ。",
+                "ne": "एकदम सही - भैपरी आउँछ, एपमा कार्ड पनि फ्रिज गरिराख है।",
+                "zh": "明智 - 以防万一顺手在 App 里把卡也锁上吧。",
+                "ko": "잘했어. 혹시 모르니까 앱에서 카드도 잠가 둬."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l75-vc-1",
+      "en": "Check with Lost and Found at the host stand.",
+      "spokenText": "Check with Lost and Found at the host stand.",
+      "practiceKind": "vocab",
+      "vocabWord": "lost and found",
+      "vocabWordSpoken": "lost and found",
+      "vocabShortGloss": {
+        "ja": "忘れ物窓口",
+        "ne": "लस्ट एन्ड फाउन्ड",
+        "zh": "失物招领处",
+        "ko": "분실물 센터"
+      },
+      "vocabMeaningEn": "the bin or desk where businesses hold left-behind items",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "Lost and Found",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: lost and found",
+        "ja": "重要単語：lost and found",
+        "ne": "मुख्य शब्द: lost and found",
+        "zh": "核心词汇：lost and found",
+        "ko": "핵심 단어: lost and found"
+      },
+      "meaning": {
+        "en": "the bin or desk where businesses hold left-behind items",
+        "ja": "お店や施設が忘れ物・落とし物を預かっておく窓口や保管箱",
+        "ne": "पसल वा कार्यालयमा छुटेका सामान राख्ने ठाउँ वा डेस्क",
+        "zh": "商家或公共场所专门保管顾客遗落物品的失物招领处",
+        "ko": "매장이나 시설에서 손님이 두고 간 물건을 보관하는 분실물 센터"
+      },
+      "scene": "phone-call",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-vp-2",
+      "en": "Report a missing item right at the front desk.",
+      "spokenText": "Report a missing item right at the front desk.",
+      "practiceKind": "vocab",
+      "vocabWord": "missing item",
+      "vocabWordSpoken": "missing item",
+      "vocabShortGloss": {
+        "ja": "紛失物",
+        "ne": "हराएको सामान",
+        "zh": "遗失物品",
+        "ko": "분실 물품"
+      },
+      "vocabMeaningEn": "something you left behind or cannot find right now",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "missing item",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: missing item",
+        "ja": "重要単語：missing item",
+        "ne": "मुख्य शब्द: missing item",
+        "zh": "核心词汇：missing item",
+        "ko": "핵심 단어: missing item"
+      },
+      "meaning": {
+        "en": "something you left behind or cannot find right now",
+        "ja": "置き忘れたりなくしたりして見つからない持ち物",
+        "ne": "छुटेको वा कतै हराएर नभेटिएको सामान",
+        "zh": "落下或找不到去向的遗失物品",
+        "ko": "어디에 두고 왔거나 사라져서 찾고 있는 물건"
+      },
+      "scene": "phone-call",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-vc-2",
+      "en": "Hopefully someone turned it in.",
+      "spokenText": "Hopefully someone turned it in.",
+      "practiceKind": "vocab",
+      "vocabWord": "turn in",
+      "vocabWordSpoken": "turn in",
+      "vocabShortGloss": {
+        "ja": "届ける",
+        "ne": "बुझाउनु",
+        "zh": "交还/上交",
+        "ko": "맡기다"
+      },
+      "vocabMeaningEn": "hand a found item to staff or a front desk so the owner can get it back",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "turned it in",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: turn in",
+        "ja": "重要単語：turn in",
+        "ne": "मुख्य शब्द: turn in",
+        "zh": "核心词汇：turn in",
+        "ko": "핵심 단어: turn in"
+      },
+      "meaning": {
+        "en": "hand a found item to staff or a front desk so the owner can get it back",
+        "ja": "拾った物を店舗のスタッフや受付窓口に届け出ること",
+        "ne": "भेटिएको सामान मालिकले फिर्ता पाऊन् भनेर स्टाफ वा फ्रन्ट डेस्कमा बुझाउनु",
+        "zh": "把捡到的物品交给店员或前台，方便失主领回",
+        "ko": "주운 물건을 주인이 찾아갈 수 있도록 매장 직원이나 안내 데스크에 맡기다"
+      },
+      "scene": "phone-call",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-vc-3",
+      "en": "My insurance asked for the police report number.",
+      "spokenText": "My insurance asked for the police report number.",
+      "practiceKind": "vocab",
+      "vocabWord": "police report number",
+      "vocabWordSpoken": "police report number",
+      "vocabShortGloss": {
+        "ja": "警察受理番号",
+        "ne": "प्रहरी रिपोर्ट नम्बर",
+        "zh": "警方报案号",
+        "ko": "경찰 접수 번호"
+      },
+      "vocabMeaningEn": "official record ID needed for theft insurance claims",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "police report number",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: police report number",
+        "ja": "重要単語：police report number",
+        "ne": "मुख्य शब्द: police report number",
+        "zh": "核心词汇：police report number",
+        "ko": "핵심 단어: police report number"
+      },
+      "meaning": {
+        "en": "official record ID needed for theft insurance claims",
+        "ja": "盗難保険の請求に必要な警察の公式受理番号",
+        "ne": "चोरीको बिमा दाबी गर्न चाहिने प्रहरीको आधिकारिक दर्ता नम्बर",
+        "zh": "向保险公司申请盗窃理赔时必需的警方正式报案编号",
+        "ko": "도난 보험금 청구 시 필수로 제출해야 하는 경찰 공식 사건 접수 번호"
+      },
+      "scene": "phone-call",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-vc-5",
+      "en": "Freeze your card in the app right away.",
+      "spokenText": "Freeze your card in the app right away.",
+      "practiceKind": "vocab",
+      "vocabWord": "freeze",
+      "vocabWordSpoken": "freeze",
+      "vocabShortGloss": {
+        "ja": "一時停止する",
+        "ne": "रोक्का (फ्रिज)",
+        "zh": "暂时锁卡",
+        "ko": "일시 정지"
+      },
+      "vocabMeaningEn": "temporarily lock a missing debit or credit card inside your banking app",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "Freeze",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: freeze",
+        "ja": "重要単語：freeze",
+        "ne": "मुख्य शब्द: freeze",
+        "zh": "核心词汇：freeze",
+        "ko": "핵심 단어: freeze"
+      },
+      "meaning": {
+        "en": "temporarily lock a missing debit or credit card inside your banking app",
+        "ja": "見当たらないカードを銀行アプリ内で一時的に利用停止にすること",
+        "ne": "हराएको कार्डलाई बैंकिङ एपभित्र अस्थायी रूपमा बन्द गर्नु",
+        "zh": "在手机银行 App 里将找不到的卡暂时锁定停用",
+        "ko": "보이지 않는 카드를 뱅킹 앱에서 일시적으로 결제 잠금 처리하다"
+      },
+      "scene": "phone-call",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-vp-6",
+      "en": "Call your bank to cancel the card immediately.",
+      "spokenText": "Call your bank to cancel the card immediately.",
+      "practiceKind": "vocab",
+      "vocabWord": "cancel card",
+      "vocabWordSpoken": "cancel card",
+      "vocabShortGloss": {
+        "ja": "カードを解約停止",
+        "ne": "कार्ड रद्द गर्नु",
+        "zh": "注销银行卡",
+        "ko": "카드 해지"
+      },
+      "vocabMeaningEn": "permanently shut down a stolen or compromised card so no one can charge it",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "cancel the card",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: cancel card",
+        "ja": "重要単語：cancel card",
+        "ne": "मुख्य शब्द: cancel card",
+        "zh": "核心词汇：cancel card",
+        "ko": "핵심 단어: cancel card"
+      },
+      "meaning": {
+        "en": "permanently shut down a stolen or compromised card so no one can charge it",
+        "ja": "盗まれたり情報が漏れたりしたカードを完全に無効化すること",
+        "ne": "चोरिएको वा जोखिममा परेको कार्ड स्थायी रूपमा बन्द गर्नु",
+        "zh": "永久注销被盗或信息泄露的银行卡以防盗刷",
+        "ko": "도난당하거나 유출된 카드를 완전히 정지·해지하다"
+      },
+      "scene": "phone-call",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-vp-7",
+      "en": "That fake bank text is a phishing scam.",
+      "spokenText": "That fake bank text is a phishing scam.",
+      "practiceKind": "vocab",
+      "vocabWord": "phishing",
+      "vocabWordSpoken": "phishing",
+      "vocabShortGloss": {
+        "ja": "フィッシング詐欺",
+        "ne": "फिसिङ ठगी",
+        "zh": "钓鱼诈骗",
+        "ko": "피싱 사기"
+      },
+      "vocabMeaningEn": "fake texts or emails pretending to be a real bank or carrier to steal info",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "phishing",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: phishing",
+        "ja": "重要単語：phishing",
+        "ne": "मुख्य शब्द: phishing",
+        "zh": "核心词汇：phishing",
+        "ko": "핵심 단어: phishing"
+      },
+      "meaning": {
+        "en": "fake texts or emails pretending to be a real bank or carrier to steal info",
+        "ja": "銀行や配送業者を装ってパスワードやカード番号を盗む偽メッセージ詐欺",
+        "ne": "बैंक वा कुरियर जस्तो बनेर पासवर्ड वा कार्ड विवरण चोर्ने नक्कली म्यासेज",
+        "zh": "冒充正规银行或快递诱骗输入密码、卡号的钓鱼骗局",
+        "ko": "은행이나 택배사를 사칭해 비밀번호·카드 정보를 빼내는 피싱 수법"
+      },
+      "scene": "phone-call",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-vp-8",
+      "en": "Hang up immediately on any scam call.",
+      "spokenText": "Hang up immediately on any scam call.",
+      "practiceKind": "vocab",
+      "vocabWord": "scam call",
+      "vocabWordSpoken": "scam call",
+      "vocabShortGloss": {
+        "ja": "詐欺電話",
+        "ne": "ठगी कल",
+        "zh": "诈骗电话",
+        "ko": "사기 전화"
+      },
+      "vocabMeaningEn": "a fake phone call trying to scare or rush you into sharing money or codes",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "scam call",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: scam call",
+        "ja": "重要単語：scam call",
+        "ne": "मुख्य शब्द: scam call",
+        "zh": "核心词汇：scam call",
+        "ko": "핵심 단어: scam call"
+      },
+      "meaning": {
+        "en": "a fake phone call trying to scare or rush you into sharing money or codes",
+        "ja": "不安を煽ったり急かしたりして金銭や認証コードを奪おうとする詐欺電話",
+        "ne": "डराएर वा हतार लगाएर पैसा वा कोड फुत्काउन आउने नक्कली कल",
+        "zh": "制造恐慌或催促你转账、念验证码的诈骗来电",
+        "ko": "겁을 주거나 다그쳐 돈이나 인증번호를 뺏으려는 보이스피싱 전화"
+      },
+      "scene": "phone-call",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-vc-4",
+      "en": "Scammers use a spoofed number that looks local.",
+      "spokenText": "Scammers use a spoofed number that looks local.",
+      "practiceKind": "vocab",
+      "vocabWord": "spoofed number",
+      "vocabWordSpoken": "spoofed number",
+      "vocabShortGloss": {
+        "ja": "偽装された番号",
+        "ne": "नक्कली नम्बर",
+        "zh": "伪造来电号",
+        "ko": "변작 번호"
+      },
+      "vocabMeaningEn": "a faked caller ID disguised to look like your real bank or local office",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "spoofed number",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: spoofed number",
+        "ja": "重要単語：spoofed number",
+        "ne": "मुख्य शब्द: spoofed number",
+        "zh": "核心词汇：spoofed number",
+        "ko": "핵심 단어: spoofed number"
+      },
+      "meaning": {
+        "en": "a faked caller ID disguised to look like your real bank or local office",
+        "ja": "本物の銀行や公的機関そっくりに表示を偽装した発信者番号",
+        "ne": "बैंक वा सरकारी अफिसको जस्तै देखिने गरी बनाइएको नक्कली कलर आईडी",
+        "zh": "篡改伪装成银行或本地机构号码的虚假来电显示",
+        "ko": "진짜 은행이나 기관 번호처럼 보이도록 조작한 발신번호"
+      },
+      "scene": "phone-call",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-vp-10",
+      "en": "Don't tap flashy clickbait headlines online.",
+      "spokenText": "Don't tap flashy clickbait headlines online.",
+      "practiceKind": "vocab",
+      "vocabWord": "clickbait",
+      "vocabWordSpoken": "clickbait",
+      "vocabShortGloss": {
+        "ja": "釣りリンク",
+        "ne": "क्लिकबेट",
+        "zh": "标题党/诱点链接",
+        "ko": "낚시성 링크"
+      },
+      "vocabMeaningEn": "sensational or alarming text designed purely to trick you into tapping a link",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "clickbait",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: clickbait",
+        "ja": "重要単語：clickbait",
+        "ne": "मुख्य शब्द: clickbait",
+        "zh": "核心词汇：clickbait",
+        "ko": "핵심 단어: clickbait"
+      },
+      "meaning": {
+        "en": "sensational or alarming text designed purely to trick you into tapping a link",
+        "ja": "不安や好奇心を煽って思わずタップさせる釣り見出し・誘導リンク",
+        "ne": "आश्चर्य वा डर देखाएर लिंक थिच्न बाध्य पार्ने लोभ्याउने शीर्षक",
+        "zh": "用夸张或吓人的标题纯属诱骗点击的网页或链接",
+        "ko": "자극적인 문구로 무조건 누르게 만드는 낚시성 제목이나 링크"
+      },
+      "scene": "phone-call",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-vp-11",
+      "en": "Never read your 2FA code to an incoming caller.",
+      "spokenText": "Never read your 2FA code to an incoming caller.",
+      "practiceKind": "vocab",
+      "vocabWord": "2FA",
+      "vocabWordSpoken": "two F A",
+      "vocabShortGloss": {
+        "ja": "2段階認証",
+        "ne": "२FA सुरक्षा",
+        "zh": "双重验证",
+        "ko": "2단계 인증"
+      },
+      "vocabMeaningEn": "two-factor authentication: a one-time security code texted to verify logins",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "2FA",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: 2FA",
+        "ja": "重要単語：2FA",
+        "ne": "मुख्य शब्द: 2FA",
+        "zh": "核心词汇：2FA",
+        "ko": "핵심 단어: 2FA"
+      },
+      "meaning": {
+        "en": "two-factor authentication: a one-time security code texted to verify logins",
+        "ja": "パスワードに加えてSMSなどで届く使い切りコードによる2段階認証",
+        "ne": "लगइन पक्का गर्न म्यासेजमा आउने दोस्रो तहको सुरक्षा कोड",
+        "zh": "双重身份验证：登录时发往手机的一次性安全验证码",
+        "ko": "비밀번호 외에 문자로 받는 일회용 코드로 확인하는 2단계 인증"
+      },
+      "scene": "phone-call",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-vp-12",
+      "en": "Delete texts with an unauthorized link right away.",
+      "spokenText": "Delete texts with an unauthorized link right away.",
+      "practiceKind": "vocab",
+      "vocabWord": "unauthorized link",
+      "vocabWordSpoken": "unauthorized link",
+      "vocabShortGloss": {
+        "ja": "不審なリンク",
+        "ne": "अनाधिकृत लिंक",
+        "zh": "可疑非法链接",
+        "ko": "비공식 링크"
+      },
+      "vocabMeaningEn": "an untrusted or fake web link not sent from an official company domain",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "unauthorized link",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: unauthorized link",
+        "ja": "重要単語：unauthorized link",
+        "ne": "मुख्य शब्द: unauthorized link",
+        "zh": "核心词汇：unauthorized link",
+        "ko": "핵심 단어: unauthorized link"
+      },
+      "meaning": {
+        "en": "an untrusted or fake web link not sent from an official company domain",
+        "ja": "公式ドメインではない怪しいURL・未承認の偽リンク",
+        "ne": "आधिकारिक वेबसाइटको नभई शंकास्पद र नक्कली वेब लिंक",
+        "zh": "非官方域名发来、未经授权的可疑网页链接",
+        "ko": "공식 사이트 주소가 아닌 출처 불명의 수상한 링크"
+      },
+      "scene": "phone-call",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-vp-13",
+      "en": "Block the sender and report the spam text.",
+      "spokenText": "Block the sender and report the spam text.",
+      "practiceKind": "vocab",
+      "vocabWord": "report",
+      "vocabWordSpoken": "report",
+      "vocabShortGloss": {
+        "ja": "通報・報告する",
+        "ne": "रिपोर्ट गर्नु",
+        "zh": "举报/上报",
+        "ko": "신고하다"
+      },
+      "vocabMeaningEn": "flag a scam text, suspicious call, or stolen item to your carrier, bank, or police",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "report",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Lost Items & Scams",
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: report",
+        "ja": "重要単語：report",
+        "ne": "मुख्य शब्द: report",
+        "zh": "核心词汇：report",
+        "ko": "핵심 단어: report"
+      },
+      "meaning": {
+        "en": "flag a scam text, suspicious call, or stolen item to your carrier, bank, or police",
+        "ja": "詐欺SMS・不審電話・盗難被害を携帯会社や銀行、警察に届け出ること",
+        "ne": "ठगी म्यासेज, शंकास्पद कल वा चोरीबारे बैंक, नेटवर्क वा प्रहरीलाई जानकारी दिनु",
+        "zh": "向运营商、银行或警方举报诈骗短信、可疑来电或报失",
+        "ko": "스캠 문자나 수상한 전화, 도난 피해를 통신사·은행·경찰에 신고하다"
+      },
+      "scene": "phone-call",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-1",
+      "en": "Hi! I think I left my AirPods on the patio earlier.",
+      "spokenText": "Hi! I think I left my AirPods on the patio earlier.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Let me check Lost and Found! What does it look like, and where were you sitting?",
+        "spokenText": "Let me check Lost and Found! What does it look like, and where were you sitting?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "Calling a cafe or gym about a missing item - Naming the exact item and spot right up front helps busy staff check the right bin fast.",
+        "ja": "カフェやジムに置き忘れた物をすぐ確認する（何をどの席に忘れたかを最初に伝えると、忙しいスタッフでもすぐその場所を確認してくれます。）",
+        "ne": "क्याफे वा जिममा छुटेको सामानबारे तुरुन्त सोध्दा (के सामान कुन ठाउँमा छुट्यो भनी सुरुमै तोक्दा स्टाफले तुरुन्तै हेरिदिन सक्छन्।)",
+        "zh": "致电咖啡馆或健身房寻找遗落物品（一开口就报出物品名称和当时座位，方便忙碌的店员立刻核对招领箱。）",
+        "ko": "카페나 헬스장에 두고 온 물건 바로 문의하기 (물건 종류와 앉았던 자리를 바로 말하면 바쁜 직원도 훨씬 빠르게 찾아 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Calling a cafe or gym about a missing item",
+        "ja": "さきほどテラス席に AirPods を置き忘れたみたいなのですが。",
+        "ne": "अघि प्याटियोमा मेरो AirPods छुटेछ जस्तो लाग्यो।",
+        "zh": "我刚才好像把 AirPods 落在露台座位上了。",
+        "ko": "아까 테라스 자리에 에어팟을 두고 온 것 같아서요."
+      },
+      "scene": "phone-call",
+      "seed": 88,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l75-p-2",
+      "en": "Has anyone turned them in to Lost and Found?",
+      "spokenText": "Has anyone turned them in to Lost and Found?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Let me check Lost and Found! What does it look like, and where were you sitting?",
+        "spokenText": "Let me check Lost and Found! What does it look like, and where were you sitting?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "Calling a cafe or gym about a missing item - Naming the exact item and spot right up front helps busy staff check the right bin fast.",
+        "ja": "カフェやジムに置き忘れた物をすぐ確認する（何をどの席に忘れたかを最初に伝えると、忙しいスタッフでもすぐその場所を確認してくれます。）",
+        "ne": "क्याफे वा जिममा छुटेको सामानबारे तुरुन्त सोध्दा (के सामान कुन ठाउँमा छुट्यो भनी सुरुमै तोक्दा स्टाफले तुरुन्तै हेरिदिन सक्छन्।)",
+        "zh": "致电咖啡馆或健身房寻找遗落物品（一开口就报出物品名称和当时座位，方便忙碌的店员立刻核对招领箱。）",
+        "ko": "카페나 헬스장에 두고 온 물건 바로 문의하기 (물건 종류와 앉았던 자리를 바로 말하면 바쁜 직원도 훨씬 빠르게 찾아 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Calling a cafe or gym about a missing item",
+        "ja": "どなたか忘れ物窓口に届けていませんか？",
+        "ne": "कसैले लस्ट एन्ड फाउन्डमा बुझाएको छ कि?",
+        "zh": "请问有人捡到交去失物招领处吗？",
+        "ko": "혹시 분실물 보관함에 맡겨진 게 있나요?"
+      },
+      "scene": "phone-call",
+      "seed": 89,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l75-r-1-chunk1",
+      "en": "Let me check Lost and Found!",
+      "spokenText": "Let me check Lost and Found!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! I think I left my AirPods on the patio earlier.\" (Naming the exact item and spot right up front helps busy staff check the right bin fast.)",
+        "ja": "「Hi! I think I left my AirPods on the patio earlier.」と言われたときの返事（何をどの席に忘れたかを最初に伝えると、忙しいスタッフでもすぐその場所を確認してくれます。）",
+        "ne": "\"Hi! I think I left my AirPods on the patio earlier.\" भन्दा फर्काउने जवाफ (के सामान कुन ठाउँमा छुट्यो भनी सुरुमै तोक्दा स्टाफले तुरुन्तै हेरिदिन सक्छन्।)",
+        "zh": "当对方说“Hi! I think I left my AirPods on the patio earlier.”时的回应（一开口就报出物品名称和当时座位，方便忙碌的店员立刻核对招领箱。）",
+        "ko": "\"Hi! I think I left my AirPods on the patio earlier.\"라고 말을 걸어왔을 때의 대답 (물건 종류와 앉았던 자리를 바로 말하면 바쁜 직원도 훨씬 빠르게 찾아 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Calling a cafe or gym about a missing item",
+        "ja": "忘れ物ボックスを見てみますね！どんな見た目で、どのあたりのお席でしたか？",
+        "ne": "म लस्ट एन्ड फाउन्डमा हेर्छु है! कस्तो देखिन्छ र तपाईं कुनतिर बस्नुभएको थियो?",
+        "zh": "我查一下失物招领处！它是什么样的，您当时大概坐在哪儿？",
+        "ko": "분실물함 확인해 볼게요! 어떻게 생겼고 어느 쪽 자리에 앉아 계셨어요?"
+      },
+      "scene": "phone-call",
+      "seed": 90,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l75-r-1-chunk2",
+      "en": "What does it look like, and where were you sitting?",
+      "spokenText": "What does it look like, and where were you sitting?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! I think I left my AirPods on the patio earlier.\" (Naming the exact item and spot right up front helps busy staff check the right bin fast.)",
+        "ja": "「Hi! I think I left my AirPods on the patio earlier.」と言われたときの返事（何をどの席に忘れたかを最初に伝えると、忙しいスタッフでもすぐその場所を確認してくれます。）",
+        "ne": "\"Hi! I think I left my AirPods on the patio earlier.\" भन्दा फर्काउने जवाफ (के सामान कुन ठाउँमा छुट्यो भनी सुरुमै तोक्दा स्टाफले तुरुन्तै हेरिदिन सक्छन्।)",
+        "zh": "当对方说“Hi! I think I left my AirPods on the patio earlier.”时的回应（一开口就报出物品名称和当时座位，方便忙碌的店员立刻核对招领箱。）",
+        "ko": "\"Hi! I think I left my AirPods on the patio earlier.\"라고 말을 걸어왔을 때의 대답 (물건 종류와 앉았던 자리를 바로 말하면 바쁜 직원도 훨씬 빠르게 찾아 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Calling a cafe or gym about a missing item",
+        "ja": "忘れ物ボックスを見てみますね！どんな見た目で、どのあたりのお席でしたか？",
+        "ne": "म लस्ट एन्ड फाउन्डमा हेर्छु है! कस्तो देखिन्छ र तपाईं कुनतिर बस्नुभएको थियो?",
+        "zh": "我查一下失物招领处！它是什么样的，您当时大概坐在哪儿？",
+        "ko": "분실물함 확인해 볼게요! 어떻게 생겼고 어느 쪽 자리에 앉아 계셨어요?"
+      },
+      "scene": "phone-call",
+      "seed": 91,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l75-r-2",
+      "en": "Good news! Someone just turned them in to Lost and Found.",
+      "spokenText": "Good news! Someone just turned them in to Lost and Found.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! I think I left my AirPods on the patio earlier.\" (Naming the exact item and spot right up front helps busy staff check the right bin fast.)",
+        "ja": "「Hi! I think I left my AirPods on the patio earlier.」と言われたときの返事（何をどの席に忘れたかを最初に伝えると、忙しいスタッフでもすぐその場所を確認してくれます。）",
+        "ne": "\"Hi! I think I left my AirPods on the patio earlier.\" भन्दा फर्काउने जवाफ (के सामान कुन ठाउँमा छुट्यो भनी सुरुमै तोक्दा स्टाफले तुरुन्तै हेरिदिन सक्छन्।)",
+        "zh": "当对方说“Hi! I think I left my AirPods on the patio earlier.”时的回应（一开口就报出物品名称和当时座位，方便忙碌的店员立刻核对招领箱。）",
+        "ko": "\"Hi! I think I left my AirPods on the patio earlier.\"라고 말을 걸어왔을 때의 대답 (물건 종류와 앉았던 자리를 바로 말하면 바쁜 직원도 훨씬 빠르게 찾아 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Calling a cafe or gym about a missing item",
+        "ja": "よかったですよ！ちょうどどなたかが忘れ物窓口に届けてくれました。",
+        "ne": "खुसीको खबर! भर्खरै कसैले लस्ट एन्ड फाउन्डमा बुझाइदिएको छ।",
+        "zh": "好消息！刚有人捡到交来失物招领处了。",
+        "ko": "다행이네요! 방금 누가 분실물 보관함에 맡겨 주셨어요."
+      },
+      "scene": "phone-call",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-3",
+      "en": "What does the missing item look like, and where were you sitting?",
+      "spokenText": "What does the missing item look like, and where were you sitting?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "It's a black leather cardholder - we were at the corner booth.",
+        "spokenText": "It's a black leather cardholder, we were at the corner booth."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "Describing the item & leaving callback info - Color, material, and where you sat make your item unmistakable if staff find it later.",
+        "ja": "持ち物の特徴を伝え、見つかったとき用の連絡先を残す（色や素材と座っていた席を添えておくと、後で見つかったときにすぐ連絡をもらえます。）",
+        "ne": "सामानको हुलिया बताउने र भेटिएमा खबर गर्न नम्बर छोड्ने (रङ, बनावट र बसेको ठाउँ बताउँदा पछि भेटिए पनि स्टाफले सजिलै चिन्न सक्छन्।)",
+        "zh": "描述遗失物品外观并留下联系电话（说清颜色材质和当时坐的位置，哪怕打烊清扫时找到也能立刻对上号。）",
+        "ko": "분실물 생김새를 설명하고 연락처 남겨 두기 (색상·재질과 앉았던 자리를 알려 두면 나중에 나왔을 때도 바로 연락받기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Describing the item & leaving callback info",
+        "ja": "なくされた物はどんな見た目で、だいたいどのあたりのお席でしたか？",
+        "ne": "हराएको सामान कस्तो देखिन्छ, र तपाईं कुनतिर बस्नुभएको थियो?",
+        "zh": "遗失的物品长什么样，您大概坐在哪个位置？",
+        "ko": "분실물 생김새가 어떻고 어느 쪽 자리에 계셨나요?"
+      },
+      "scene": "phone-call",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-r-3",
+      "en": "It's a black leather cardholder - we were at the corner booth.",
+      "spokenText": "It's a black leather cardholder, we were at the corner booth.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "When someone says \"What does the missing item look like, and where were you sitting?\" (Color, material, and where you sat make your item unmistakable if staff find it later.)",
+        "ja": "「What does the missing item look like, and where were you sitting?」と言われたときの返事（色や素材と座っていた席を添えておくと、後で見つかったときにすぐ連絡をもらえます。）",
+        "ne": "\"What does the missing item look like, and where were you sitting?\" भन्दा फर्काउने जवाफ (रङ, बनावट र बसेको ठाउँ बताउँदा पछि भेटिए पनि स्टाफले सजिलै चिन्न सक्छन्।)",
+        "zh": "当对方说“What does the missing item look like, and where were you sitting?”时的回应（说清颜色材质和当时坐的位置，哪怕打烊清扫时找到也能立刻对上号。）",
+        "ko": "\"What does the missing item look like, and where were you sitting?\"라고 말을 걸어왔을 때의 대답 (색상·재질과 앉았던 자리를 알려 두면 나중에 나왔을 때도 바로 연락받기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Describing the item & leaving callback info",
+        "ja": "黒い革のカードケースで、角のボックス席に座っていました。",
+        "ne": "कालो छालाको कार्डहोल्डर हो - हामी कुनाको बुथमा बसेका थियौँ।",
+        "zh": "是个黑色皮质卡包 - 我们刚才坐在角落卡座。",
+        "ko": "검은색 가죽 카드지갑이고요, 구석 부스 자리에 앉았었어요."
+      },
+      "scene": "phone-call",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-r-4",
+      "en": "Can I leave my name and number in case it turns up?",
+      "spokenText": "Can I leave my name and number in case it turns up?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "When someone says \"What does the missing item look like, and where were you sitting?\" (Color, material, and where you sat make your item unmistakable if staff find it later.)",
+        "ja": "「What does the missing item look like, and where were you sitting?」と言われたときの返事（色や素材と座っていた席を添えておくと、後で見つかったときにすぐ連絡をもらえます。）",
+        "ne": "\"What does the missing item look like, and where were you sitting?\" भन्दा फर्काउने जवाफ (रङ, बनावट र बसेको ठाउँ बताउँदा पछि भेटिए पनि स्टाफले सजिलै चिन्न सक्छन्।)",
+        "zh": "当对方说“What does the missing item look like, and where were you sitting?”时的回应（说清颜色材质和当时坐的位置，哪怕打烊清扫时找到也能立刻对上号。）",
+        "ko": "\"What does the missing item look like, and where were you sitting?\"라고 말을 걸어왔을 때의 대답 (색상·재질과 앉았던 자리를 알려 두면 나중에 나왔을 때도 바로 연락받기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Describing the item & leaving callback info",
+        "ja": "もし出てきたときのために、名前と電話番号を残しておいてもいいですか？",
+        "ne": "कतै भेटिइहाल्यो भने खबर पाउन मेरो नाम र नम्बर छोड्न मिल्छ?",
+        "zh": "万一之后找到了，我能留一下姓名和电话吗？",
+        "ko": "혹시 나중에 나오면 연락받을 수 있게 이름이랑 번호 남겨 둬도 될까요?"
+      },
+      "scene": "phone-call",
+      "seed": 95,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-4",
+      "en": "Our server just brought it up to the register for you!",
+      "spokenText": "Our server just brought it up to the register for you!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Oh thank goodness! I can swing by in fifteen minutes.",
+        "spokenText": "Oh thank goodness! I can swing by in fifteen minutes."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "Arranging a quick pickup & thanking staff - Giving a quick ETA lets staff hold the item safely behind the register until you get back.",
+        "ja": "すぐ取りに戻る時間を伝えてお礼を言う（何分くらいで行けるか伝えると、レジ奥で安全に保管しておいてもらえます。）",
+        "ne": "सामान लिन आउने समय बताउँदै धन्यवाद दिँदा (कति बेरमा आइपुगिन्छ भनी बताउँदा स्टाफले काउन्टरपछाडि सुरक्षित राखिदिन्छन्।)",
+        "zh": "约好尽快回去领取并向店员致谢（告知大概多久到店，方便店员留在收银台后妥善保管。）",
+        "ko": "금방 찾으러 가겠다고 알리며 감사 인사하기 (몇 분 안에 들를지 알려 주면 직원이 카운터 안쪽에 안전하게 빼 두어요.)"
+      },
+      "meaning": {
+        "en": "Arranging a quick pickup & thanking staff",
+        "ja": "スタッフがちょうどレジまで持ってきてくれましたよ！",
+        "ne": "हाम्रो स्टाफले भर्खरै काउन्टरमा ल्याइपुर्याउनुभयो!",
+        "zh": "我们的服务员刚帮您拿到收银台这边来啦！",
+        "ko": "직원이 방금 계산대 쪽으로 가져다 두었어요!"
+      },
+      "scene": "phone-call",
+      "seed": 96,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-r-5",
+      "en": "Oh thank goodness! I can swing by in fifteen minutes.",
+      "spokenText": "Oh thank goodness! I can swing by in fifteen minutes.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "When someone says \"Our server just brought it up to the register for you!\" (Giving a quick ETA lets staff hold the item safely behind the register until you get back.)",
+        "ja": "「Our server just brought it up to the register for you!」と言われたときの返事（何分くらいで行けるか伝えると、レジ奥で安全に保管しておいてもらえます。）",
+        "ne": "\"Our server just brought it up to the register for you!\" भन्दा फर्काउने जवाफ (कति बेरमा आइपुगिन्छ भनी बताउँदा स्टाफले काउन्टरपछाडि सुरक्षित राखिदिन्छन्।)",
+        "zh": "当对方说“Our server just brought it up to the register for you!”时的回应（告知大概多久到店，方便店员留在收银台后妥善保管。）",
+        "ko": "\"Our server just brought it up to the register for you!\"라고 말을 걸어왔을 때의 대답 (몇 분 안에 들를지 알려 주면 직원이 카운터 안쪽에 안전하게 빼 두어요.)"
+      },
+      "meaning": {
+        "en": "Arranging a quick pickup & thanking staff",
+        "ja": "ああよかった！15分ほどで取りに戻れます。",
+        "ne": "ओहो धन्न भेटिएछ! म पन्ध्र मिनेटमा त्यहाँ आइपुग्छु।",
+        "zh": "太万幸了！我十五分钟后就能顺路过去拿。",
+        "ko": "아, 정말 다행이네요! 15분 안으로 들러서 찾아갈게요."
+      },
+      "scene": "phone-call",
+      "seed": 97,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-r-6",
+      "en": "Thank you so much for holding onto it!",
+      "spokenText": "Thank you so much for holding onto it!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "When someone says \"Our server just brought it up to the register for you!\" (Giving a quick ETA lets staff hold the item safely behind the register until you get back.)",
+        "ja": "「Our server just brought it up to the register for you!」と言われたときの返事（何分くらいで行けるか伝えると、レジ奥で安全に保管しておいてもらえます。）",
+        "ne": "\"Our server just brought it up to the register for you!\" भन्दा फर्काउने जवाफ (कति बेरमा आइपुगिन्छ भनी बताउँदा स्टाफले काउन्टरपछाडि सुरक्षित राखिदिन्छन्।)",
+        "zh": "当对方说“Our server just brought it up to the register for you!”时的回应（告知大概多久到店，方便店员留在收银台后妥善保管。）",
+        "ko": "\"Our server just brought it up to the register for you!\"라고 말을 걸어왔을 때의 대답 (몇 분 안에 들를지 알려 주면 직원이 카운터 안쪽에 안전하게 빼 두어요.)"
+      },
+      "meaning": {
+        "en": "Arranging a quick pickup & thanking staff",
+        "ja": "保管しておいてくださり本当にありがとうございます！",
+        "ne": "सुरक्षित राखिदिनुभएकोमा धेरै-धेरै धन्यवाद!",
+        "zh": "太感谢你们帮我收好了！",
+        "ko": "잘 맡아 주셔서 정말 감사합니다!"
+      },
+      "scene": "phone-call",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-5",
+      "en": "My bag was stolen - I need a police report number for insurance.",
+      "spokenText": "My bag was stolen, I need a police report number for insurance.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "You can file that right here at the desk or online to get your police report number.",
+        "spokenText": "You can file that right here at the desk or online to get your police report number."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "Filing a theft report for insurance - Renter's and travel insurers require an official police report number before approving theft claims.",
+        "ja": "保険請求のために警察の盗難受理番号を取る（家財保険や旅行保険、クレジットカードの補償には警察の公式受理番号が必須になります。）",
+        "ne": "बिमा दाबीका लागि प्रहरीमा चोरी रिपोर्ट टिपाउँदा (बिमा कम्पनी वा कार्डबाट क्षतिपूर्ति दाबी गर्न प्रहरीको आधिकारिक रिपोर्ट नम्बर अनिवार्य चाहिन्छ।)",
+        "zh": "为申请保险理赔去开具警方盗窃报案号（租客险或旅行险理赔都必须提供正式的警方报案编号。）",
+        "ko": "보험 청구를 위해 경찰 도난 신고 번호 발급받기 (세입자 보험이나 여행자 보험 청구 시 공식 경찰 사건 번호가 꼭 필요해요.)"
+      },
+      "meaning": {
+        "en": "Filing a theft report for insurance",
+        "ja": "バッグを盗まれまして、保険請求のために警察の受理番号が必要です。",
+        "ne": "मेरो झोला चोरी भयो - बिमाका लागि प्रहरी रिपोर्ट नम्बर चाहियो।",
+        "zh": "我的包被偷了 - 需要开一个警方报案编号走保险。",
+        "ko": "가방을 도난당해서 보험 청구용 경찰 접수 번호가 필요합니다."
+      },
+      "scene": "phone-call",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-6-chunk1",
+      "en": "Hi, my backpack was stolen out of a locked car.",
+      "spokenText": "Hi, my backpack was stolen out of a locked car.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "You can file that right here at the desk or online to get your police report number.",
+        "spokenText": "You can file that right here at the desk or online to get your police report number."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "Filing a theft report for insurance - Renter's and travel insurers require an official police report number before approving theft claims.",
+        "ja": "保険請求のために警察の盗難受理番号を取る（家財保険や旅行保険、クレジットカードの補償には警察の公式受理番号が必須になります。）",
+        "ne": "बिमा दाबीका लागि प्रहरीमा चोरी रिपोर्ट टिपाउँदा (बिमा कम्पनी वा कार्डबाट क्षतिपूर्ति दाबी गर्न प्रहरीको आधिकारिक रिपोर्ट नम्बर अनिवार्य चाहिन्छ।)",
+        "zh": "为申请保险理赔去开具警方盗窃报案号（租客险或旅行险理赔都必须提供正式的警方报案编号。）",
+        "ko": "보험 청구를 위해 경찰 도난 신고 번호 발급받기 (세입자 보험이나 여행자 보험 청구 시 공식 경찰 사건 번호가 꼭 필요해요.)"
+      },
+      "meaning": {
+        "en": "Filing a theft report for insurance",
+        "ja": "こんにちは、施錠した車内からリュックを盗まれまして、盗難届を出したいのですが。",
+        "ne": "नमस्ते, लक गरेको गाडीभित्रबाट मेरो झोला चोरी भयो - म प्रहरी रिपोर्ट दर्ता गर्न चाहन्छु।",
+        "zh": "您好，我锁好的车里有个双肩包被偷了 - 我想提交一份警方报案。",
+        "ko": "안녕하세요, 잠가 둔 차 안에서 백팩을 도난당해서 도난 신고서를 접수하고 싶어요."
+      },
+      "scene": "phone-call",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-6-chunk2",
+      "en": "I'd like to file a police report.",
+      "spokenText": "I'd like to file a police report.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "Filing a theft report for insurance - Renter's and travel insurers require an official police report number before approving theft claims.",
+        "ja": "保険請求のために警察の盗難受理番号を取る（家財保険や旅行保険、クレジットカードの補償には警察の公式受理番号が必須になります。）",
+        "ne": "बिमा दाबीका लागि प्रहरीमा चोरी रिपोर्ट टिपाउँदा (बिमा कम्पनी वा कार्डबाट क्षतिपूर्ति दाबी गर्न प्रहरीको आधिकारिक रिपोर्ट नम्बर अनिवार्य चाहिन्छ।)",
+        "zh": "为申请保险理赔去开具警方盗窃报案号（租客险或旅行险理赔都必须提供正式的警方报案编号。）",
+        "ko": "보험 청구를 위해 경찰 도난 신고 번호 발급받기 (세입자 보험이나 여행자 보험 청구 시 공식 경찰 사건 번호가 꼭 필요해요.)"
+      },
+      "meaning": {
+        "en": "Filing a theft report for insurance",
+        "ja": "こんにちは、施錠した車内からリュックを盗まれまして、盗難届を出したいのですが。",
+        "ne": "नमस्ते, लक गरेको गाडीभित्रबाट मेरो झोला चोरी भयो - म प्रहरी रिपोर्ट दर्ता गर्न चाहन्छु।",
+        "zh": "您好，我锁好的车里有个双肩包被偷了 - 我想提交一份警方报案。",
+        "ko": "안녕하세요, 잠가 둔 차 안에서 백팩을 도난당해서 도난 신고서를 접수하고 싶어요."
+      },
+      "scene": "phone-call",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-r-7",
+      "en": "You can file that right here at the desk or online to get your police report number.",
+      "spokenText": "You can file that right here at the desk or online to get your police report number.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Lost & Stolen Items",
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
+      },
+      "contextCue": {
+        "en": "When someone says \"My bag was stolen - I need a police report number for insurance.\" (Renter's and travel insurers require an official police report number before approving theft claims.)",
+        "ja": "「My bag was stolen - I need a police report number for insurance.」と言われたときの返事（家財保険や旅行保険、クレジットカードの補償には警察の公式受理番号が必須になります。）",
+        "ne": "\"My bag was stolen - I need a police report number for insurance.\" भन्दा फर्काउने जवाफ (बिमा कम्पनी वा कार्डबाट क्षतिपूर्ति दाबी गर्न प्रहरीको आधिकारिक रिपोर्ट नम्बर अनिवार्य चाहिन्छ।)",
+        "zh": "当对方说“My bag was stolen - I need a police report number for insurance.”时的回应（租客险或旅行险理赔都必须提供正式的警方报案编号。）",
+        "ko": "\"My bag was stolen - I need a police report number for insurance.\"라고 말을 걸어왔을 때의 대답 (세입자 보험이나 여행자 보험 청구 시 공식 경찰 사건 번호가 꼭 필요해요.)"
+      },
+      "meaning": {
+        "en": "Filing a theft report for insurance",
+        "ja": "こちらの窓口かオンラインで提出していただければ、すぐ受理番号が発行されますよ。",
+        "ne": "यहीँ डेस्कमा वा अनलाइनबाट रिपोर्ट टिपाएर तुरुन्तै प्रहरी रिपोर्ट नम्बर लिन सक्नुहुन्छ।",
+        "zh": "您可以在这儿前台或网上提交报案，马上就能拿到警方报案编号。",
+        "ko": "여기 창구나 온라인으로 접수하시면 바로 경찰 사건 번호를 받으실 수 있어요."
+      },
+      "scene": "phone-call",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-7-chunk1",
+      "en": "This is Fraud Prevention.",
+      "spokenText": "This is Fraud Prevention.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "No thanks, I'm going to hang up and call my bank directly.",
+        "spokenText": "No thanks, I'm going to hang up and call my bank directly."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "Shutting down scam calls & 2FA code requests - Real banks never call unexpectedly asking for a texted 2FA code. Hang up and dial the number on the back of your card.",
+        "ja": "詐欺電話と認証コード（2FA）の要求をその場で断る（本物の銀行が突然電話してきてSMS認証コードを求めることは絶対にありません。切ってカード裏面の番号へかけ直しましょう。）",
+        "ne": "ठगी कल र २FA कोड माग्ने प्रयास तुरुन्तै रोक्दा (सक्कली बैंकले कहिल्यै अचानक फोन गरेर २FA कोड माग्दैन। फोन काटेर कार्डपछाडिको नम्बरमा आफैँ कल गर्नुहोस्।)",
+        "zh": "果断挂断诈骗电话并拒绝透露验证码（真正的银行绝不会突然来电索要短信验证码。直接挂断并自己拨打银行卡背面的电话最安全。）",
+        "ko": "보이스피싱과 2FA 인증번호 요구 단호히 끊어 내기 (진짜 은행은 절대 먼저 전화해 2FA 인증번호를 묻지 않아요. 끊고 카드 뒷면 공식 번호로 직접 거세요.)"
+      },
+      "meaning": {
+        "en": "Shutting down scam calls & 2FA code requests",
+        "ja": "不正利用対策室です。今送った2FAコードを読み上げないと口座が凍結されます。",
+        "ne": "यो फ्रड प्रिभेन्सन हो - भर्खरै पठाएको २FA कोड भन्नुस् नत्र खाता रोक्का हुन्छ।",
+        "zh": "这里是反欺诈部门 - 快把刚发给你的双重验证码念出来，否则账户立刻冻结。",
+        "ko": "사기방지팀입니다. 방금 보낸 2단계 인증번호를 불러 주지 않으면 계좌가 정지됩니다."
+      },
+      "scene": "phone-call",
+      "seed": 103,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l75-p-7-chunk2",
+      "en": "Read me the 2FA code we just texted or your account freezes.",
+      "spokenText": "Read me the 2FA code we just texted or your account freezes.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "Shutting down scam calls & 2FA code requests - Real banks never call unexpectedly asking for a texted 2FA code. Hang up and dial the number on the back of your card.",
+        "ja": "詐欺電話と認証コード（2FA）の要求をその場で断る（本物の銀行が突然電話してきてSMS認証コードを求めることは絶対にありません。切ってカード裏面の番号へかけ直しましょう。）",
+        "ne": "ठगी कल र २FA कोड माग्ने प्रयास तुरुन्तै रोक्दा (सक्कली बैंकले कहिल्यै अचानक फोन गरेर २FA कोड माग्दैन। फोन काटेर कार्डपछाडिको नम्बरमा आफैँ कल गर्नुहोस्।)",
+        "zh": "果断挂断诈骗电话并拒绝透露验证码（真正的银行绝不会突然来电索要短信验证码。直接挂断并自己拨打银行卡背面的电话最安全。）",
+        "ko": "보이스피싱과 2FA 인증번호 요구 단호히 끊어 내기 (진짜 은행은 절대 먼저 전화해 2FA 인증번호를 묻지 않아요. 끊고 카드 뒷면 공식 번호로 직접 거세요.)"
+      },
+      "meaning": {
+        "en": "Shutting down scam calls & 2FA code requests",
+        "ja": "不正利用対策室です。今送った2FAコードを読み上げないと口座が凍結されます。",
+        "ne": "यो फ्रड प्रिभेन्सन हो - भर्खरै पठाएको २FA कोड भन्नुस् नत्र खाता रोक्का हुन्छ।",
+        "zh": "这里是反欺诈部门 - 快把刚发给你的双重验证码念出来，否则账户立刻冻结。",
+        "ko": "사기방지팀입니다. 방금 보낸 2단계 인증번호를 불러 주지 않으면 계좌가 정지됩니다."
+      },
+      "scene": "phone-call",
+      "seed": 104,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l75-r-8",
+      "en": "No thanks, I'm going to hang up and call my bank directly.",
+      "spokenText": "No thanks, I'm going to hang up and call my bank directly.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "When someone says \"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\" (Real banks never call unexpectedly asking for a texted 2FA code. Hang up and dial the number on the back of your card.)",
+        "ja": "「This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.」と言われたときの返事（本物の銀行が突然電話してきてSMS認証コードを求めることは絶対にありません。切ってカード裏面の番号へかけ直しましょう。）",
+        "ne": "\"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\" भन्दा फर्काउने जवाफ (सक्कली बैंकले कहिल्यै अचानक फोन गरेर २FA कोड माग्दैन। फोन काटेर कार्डपछाडिको नम्बरमा आफैँ कल गर्नुहोस्।)",
+        "zh": "当对方说“This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.”时的回应（真正的银行绝不会突然来电索要短信验证码。直接挂断并自己拨打银行卡背面的电话最安全。）",
+        "ko": "\"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\"라고 말을 걸어왔을 때의 대답 (진짜 은행은 절대 먼저 전화해 2FA 인증번호를 묻지 않아요. 끊고 카드 뒷면 공식 번호로 직접 거세요.)"
+      },
+      "meaning": {
+        "en": "Shutting down scam calls & 2FA code requests",
+        "ja": "結構です、いったん切って自分から銀行に直接かけ直します。",
+        "ne": "पर्दैन धन्यवाद, म फोन राखेर सिधै मेरो बैंकमा आफैँ कल गर्छु।",
+        "zh": "不用了谢谢，我现在挂断自己直接给银行打电话。",
+        "ko": "괜찮습니다, 일단 끊고 제 은행으로 직접 전화해 볼게요."
+      },
+      "scene": "phone-call",
+      "seed": 105,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l75-r-9",
+      "en": "I don't share codes on incoming calls.",
+      "spokenText": "I don't share codes on incoming calls.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "When someone says \"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\" (Real banks never call unexpectedly asking for a texted 2FA code. Hang up and dial the number on the back of your card.)",
+        "ja": "「This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.」と言われたときの返事（本物の銀行が突然電話してきてSMS認証コードを求めることは絶対にありません。切ってカード裏面の番号へかけ直しましょう。）",
+        "ne": "\"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\" भन्दा फर्काउने जवाफ (सक्कली बैंकले कहिल्यै अचानक फोन गरेर २FA कोड माग्दैन। फोन काटेर कार्डपछाडिको नम्बरमा आफैँ कल गर्नुहोस्।)",
+        "zh": "当对方说“This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.”时的回应（真正的银行绝不会突然来电索要短信验证码。直接挂断并自己拨打银行卡背面的电话最安全。）",
+        "ko": "\"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\"라고 말을 걸어왔을 때의 대답 (진짜 은행은 절대 먼저 전화해 2FA 인증번호를 묻지 않아요. 끊고 카드 뒷면 공식 번호로 직접 거세요.)"
+      },
+      "meaning": {
+        "en": "Shutting down scam calls & 2FA code requests",
+        "ja": "かかってきた電話では認証コードはお伝えしません。",
+        "ne": "बाहिरबाट आएको कलमा म सुरक्षा कोड बताउँदिनँ।",
+        "zh": "接听来电时我不会透露验证码。",
+        "ko": "걸려 온 전화에서는 인증번호를 알려 드리지 않습니다."
+      },
+      "scene": "phone-call",
+      "seed": 106,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l75-r-10",
+      "en": "Take me off your list.",
+      "spokenText": "Take me off your list.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "When someone says \"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\" (Real banks never call unexpectedly asking for a texted 2FA code. Hang up and dial the number on the back of your card.)",
+        "ja": "「This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.」と言われたときの返事（本物の銀行が突然電話してきてSMS認証コードを求めることは絶対にありません。切ってカード裏面の番号へかけ直しましょう。）",
+        "ne": "\"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\" भन्दा फर्काउने जवाफ (सक्कली बैंकले कहिल्यै अचानक फोन गरेर २FA कोड माग्दैन। फोन काटेर कार्डपछाडिको नम्बरमा आफैँ कल गर्नुहोस्।)",
+        "zh": "当对方说“This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.”时的回应（真正的银行绝不会突然来电索要短信验证码。直接挂断并自己拨打银行卡背面的电话最安全。）",
+        "ko": "\"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\"라고 말을 걸어왔을 때의 대답 (진짜 은행은 절대 먼저 전화해 2FA 인증번호를 묻지 않아요. 끊고 카드 뒷면 공식 번호로 직접 거세요.)"
+      },
+      "meaning": {
+        "en": "Shutting down scam calls & 2FA code requests",
+        "ja": "発信リストから私の番号を外してください。",
+        "ne": "तपाईंको लिस्टबाट मेरो नम्बर हटाइदिनुस्।",
+        "zh": "请把我的号码从你们的名单里删掉。",
+        "ko": "연락 명단에서 제 번호 빼 주세요."
+      },
+      "scene": "phone-call",
+      "seed": 107,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-8",
+      "en": "Look at that weird link - this text is definitely a phishing scam.",
+      "spokenText": "Look at that weird link, this text is definitely a phishing scam.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good catch! Let me delete and report it right now.",
+        "spokenText": "Good catch! Let me delete and report it right now."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "Calling out phishing texts, clickbait & unauthorized links - Fake toll, package, and tax texts create fake urgency so you tap an unauthorized link before checking the URL.",
+        "ja": "偽SMSや釣りリンクを見抜いてブロック・通報する（偽の配送通知や料金請求SMSは「今すぐ確認」と焦らせて不審なリンクを押させようとします。）",
+        "ne": "फिसिङ, क्लिकबेट र अनाधिकृत लिंक चिनेर रिपोर्ट गर्दा (नक्कली पार्सल, टोल वा कर म्यासेजले हतार देखाएर अनाधिकृत लिंक थिच्न लगाउन खोज्छन्।)",
+        "zh": "识破钓鱼短信、诱骗标题与可疑链接并举报（假冒快递、高速费或税务的短信往往制造紧迫感，诱使你没看清网址就误点。）",
+        "ko": "피싱 문자·낚시 링크 걸러내고 신고하기 (가짜 택배·통행료·세금 문자는 급한 척하며 확인 없이 비공식 링크를 누르게 유도해요.)"
+      },
+      "meaning": {
+        "en": "Calling out phishing texts, clickbait & unauthorized links",
+        "ja": "この変なリンク見て。このSMSは間違いなくフィッシング詐欺だよ。",
+        "ne": "यो अनौठो लिंक हेर त - यो म्यासेज पक्कै फिसिङ स्क्याम हो।",
+        "zh": "看这个古怪的链接 - 这条短信肯定是钓鱼诈骗。",
+        "ko": "이 이상한 링크 좀 봐. 이 문자는 확실히 피싱 스캠이야."
+      },
+      "scene": "phone-call",
+      "seed": 108,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-9",
+      "en": "Don't tap that clickbait or unauthorized link - let's report it.",
+      "spokenText": "Don't tap that clickbait or unauthorized link, let's report it.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good catch! Let me delete and report it right now.",
+        "spokenText": "Good catch! Let me delete and report it right now."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "Calling out phishing texts, clickbait & unauthorized links - Fake toll, package, and tax texts create fake urgency so you tap an unauthorized link before checking the URL.",
+        "ja": "偽SMSや釣りリンクを見抜いてブロック・通報する（偽の配送通知や料金請求SMSは「今すぐ確認」と焦らせて不審なリンクを押させようとします。）",
+        "ne": "फिसिङ, क्लिकबेट र अनाधिकृत लिंक चिनेर रिपोर्ट गर्दा (नक्कली पार्सल, टोल वा कर म्यासेजले हतार देखाएर अनाधिकृत लिंक थिच्न लगाउन खोज्छन्।)",
+        "zh": "识破钓鱼短信、诱骗标题与可疑链接并举报（假冒快递、高速费或税务的短信往往制造紧迫感，诱使你没看清网址就误点。）",
+        "ko": "피싱 문자·낚시 링크 걸러내고 신고하기 (가짜 택배·통행료·세금 문자는 급한 척하며 확인 없이 비공식 링크를 누르게 유도해요.)"
+      },
+      "meaning": {
+        "en": "Calling out phishing texts, clickbait & unauthorized links",
+        "ja": "その釣りリンクや不審なURLはタップしちゃダメ。迷惑通報しよう。",
+        "ne": "त्यो क्लिकबेट वा अनाधिकृत लिंक नथिच - रिपोर्ट गरिहालौँ।",
+        "zh": "别点那个诱骗链接或非法网址 - 我们直接举报吧。",
+        "ko": "그 낚시성 비공식 링크 절대 누르지 말고 바로 신고하자."
+      },
+      "scene": "phone-call",
+      "seed": 109,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-r-11",
+      "en": "Good catch! Let me delete and report it right now.",
+      "spokenText": "Good catch! Let me delete and report it right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "When someone says \"Look at that weird link - this text is definitely a phishing scam.\" (Fake toll, package, and tax texts create fake urgency so you tap an unauthorized link before checking the URL.)",
+        "ja": "「Look at that weird link - this text is definitely a phishing scam.」と言われたときの返事（偽の配送通知や料金請求SMSは「今すぐ確認」と焦らせて不審なリンクを押させようとします。）",
+        "ne": "\"Look at that weird link - this text is definitely a phishing scam.\" भन्दा फर्काउने जवाफ (नक्कली पार्सल, टोल वा कर म्यासेजले हतार देखाएर अनाधिकृत लिंक थिच्न लगाउन खोज्छन्।)",
+        "zh": "当对方说“Look at that weird link - this text is definitely a phishing scam.”时的回应（假冒快递、高速费或税务的短信往往制造紧迫感，诱使你没看清网址就误点。）",
+        "ko": "\"Look at that weird link - this text is definitely a phishing scam.\"라고 말을 걸어왔을 때의 대답 (가짜 택배·통행료·세금 문자는 급한 척하며 확인 없이 비공식 링크를 누르게 유도해요.)"
+      },
+      "meaning": {
+        "en": "Calling out phishing texts, clickbait & unauthorized links",
+        "ja": "よく気づいたね！今すぐ削除して通報するよ。",
+        "ne": "धन्न चिन्यौ! म अहिल्यै डिलिट गरेर रिपोर्ट गर्छु।",
+        "zh": "好眼力！我现在马上删掉并举报。",
+        "ko": "잘 알아챘다! 지금 바로 지우고 신고할게."
+      },
+      "scene": "phone-call",
+      "seed": 110,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-r-12",
+      "en": "Whoa, yeah - definitely a scam call. Blocking that number now.",
+      "spokenText": "Whoa, yeah, definitely a scam call. Blocking that number now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "When someone says \"Look at that weird link - this text is definitely a phishing scam.\" (Fake toll, package, and tax texts create fake urgency so you tap an unauthorized link before checking the URL.)",
+        "ja": "「Look at that weird link - this text is definitely a phishing scam.」と言われたときの返事（偽の配送通知や料金請求SMSは「今すぐ確認」と焦らせて不審なリンクを押させようとします。）",
+        "ne": "\"Look at that weird link - this text is definitely a phishing scam.\" भन्दा फर्काउने जवाफ (नक्कली पार्सल, टोल वा कर म्यासेजले हतार देखाएर अनाधिकृत लिंक थिच्न लगाउन खोज्छन्।)",
+        "zh": "当对方说“Look at that weird link - this text is definitely a phishing scam.”时的回应（假冒快递、高速费或税务的短信往往制造紧迫感，诱使你没看清网址就误点。）",
+        "ko": "\"Look at that weird link - this text is definitely a phishing scam.\"라고 말을 걸어왔을 때의 대답 (가짜 택배·통행료·세금 문자는 급한 척하며 확인 없이 비공식 링크를 누르게 유도해요.)"
+      },
+      "meaning": {
+        "en": "Calling out phishing texts, clickbait & unauthorized links",
+        "ja": "うわ本当だ、間違いなく詐欺電話だね。今すぐ着信拒否にする。",
+        "ne": "ओहो हो त नि - पक्कै ठगी कल रहेछ। म त्यो नम्बर अहिल्यै ब्लक गर्छु।",
+        "zh": "哇确实 - 妥妥的诈骗电话，现在就把号码拉黑。",
+        "ko": "어휴 맞네, 빼박 사기 전화야. 지금 바로 번호 차단할게."
+      },
+      "scene": "phone-call",
+      "seed": 111,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-10",
+      "en": "I froze my card in the app and need a replacement.",
+      "spokenText": "I froze my card in the app and need a replacement.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Smart move! Let me cancel that old card and ship a new one today.",
+        "spokenText": "Smart move! Let me cancel that old card and ship a new one today."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "Freezing a missing card & ordering a replacement - Freezing first in your banking app blocks tap-to-pay charges instantly while you retrace your steps.",
+        "ja": "紛失カードをアプリで一時停止して再発行を頼む（探している間にまずアプリで一時凍結（freeze）しておけば、タッチ決済などの不正利用をすぐ防げます。）",
+        "ne": "हराएको कार्ड एपमा फ्रिज गरेर नयाँ मगाउँदा (पहिले एपमा कार्ड फ्रिज गरिहाल्दा अनधिकृत ट्याप-पेमेन्ट तुरुन्तै रोकिन्छ।)",
+        "zh": "在 App 里冻结遗失卡片并申请补卡（发现丢卡先在手机银行里一键冻结（freeze），能立刻拦截盗刷消费。）",
+        "ko": "분실 카드를 앱에서 정지하고 재발급 요청하기 (뱅킹 앱에서 먼저 카드를 잠가(freeze) 두면 비접촉 부정 결제를 즉시 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Freezing a missing card & ordering a replacement",
+        "ja": "アプリでカードを凍結したので、新しいカードの再発行をお願いします。",
+        "ne": "मैले एपमा कार्ड फ्रिज गरिसकेँ र अब अर्को नयाँ कार्ड चाहियो।",
+        "zh": "我已经在 App 里把卡冻结了，需要申请补办新卡。",
+        "ko": "앱에서 카드를 정지해 두었고요, 새 카드로 재발급받고 싶습니다."
+      },
+      "scene": "phone-call",
+      "seed": 112,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-11-chunk1",
+      "en": "I lost my wallet.",
+      "spokenText": "I lost my wallet.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Smart move! Let me cancel that old card and ship a new one today.",
+        "spokenText": "Smart move! Let me cancel that old card and ship a new one today."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "Freezing a missing card & ordering a replacement - Freezing first in your banking app blocks tap-to-pay charges instantly while you retrace your steps.",
+        "ja": "紛失カードをアプリで一時停止して再発行を頼む（探している間にまずアプリで一時凍結（freeze）しておけば、タッチ決済などの不正利用をすぐ防げます。）",
+        "ne": "हराएको कार्ड एपमा फ्रिज गरेर नयाँ मगाउँदा (पहिले एपमा कार्ड फ्रिज गरिहाल्दा अनधिकृत ट्याप-पेमेन्ट तुरुन्तै रोकिन्छ।)",
+        "zh": "在 App 里冻结遗失卡片并申请补卡（发现丢卡先在手机银行里一键冻结（freeze），能立刻拦截盗刷消费。）",
+        "ko": "분실 카드를 앱에서 정지하고 재발급 요청하기 (뱅킹 앱에서 먼저 카드를 잠가(freeze) 두면 비접촉 부정 결제를 즉시 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Freezing a missing card & ordering a replacement",
+        "ja": "財布をなくしてアプリでデビットカードを凍結しました。新しいカードの郵送をお願いします。",
+        "ne": "मेरो पर्स हरायो, त्यसैले एपमा डेबिट कार्ड फ्रिज गरेको छु र नयाँ कार्ड पठाइदिनुपर्यो।",
+        "zh": "我丢了钱包，已在 App 里锁了借记卡，需要申请补寄一张新卡。",
+        "ko": "지갑을 잃어버려서 앱으로 체크카드를 정지했고 새 카드를 우편으로 받고 싶어요."
+      },
+      "scene": "phone-call",
+      "seed": 113,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-11-chunk2",
+      "en": "So I froze my debit card in the app and need a replacement mailed out.",
+      "spokenText": "So I froze my debit card in the app and need a replacement mailed out.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "Freezing a missing card & ordering a replacement - Freezing first in your banking app blocks tap-to-pay charges instantly while you retrace your steps.",
+        "ja": "紛失カードをアプリで一時停止して再発行を頼む（探している間にまずアプリで一時凍結（freeze）しておけば、タッチ決済などの不正利用をすぐ防げます。）",
+        "ne": "हराएको कार्ड एपमा फ्रिज गरेर नयाँ मगाउँदा (पहिले एपमा कार्ड फ्रिज गरिहाल्दा अनधिकृत ट्याप-पेमेन्ट तुरुन्तै रोकिन्छ।)",
+        "zh": "在 App 里冻结遗失卡片并申请补卡（发现丢卡先在手机银行里一键冻结（freeze），能立刻拦截盗刷消费。）",
+        "ko": "분실 카드를 앱에서 정지하고 재발급 요청하기 (뱅킹 앱에서 먼저 카드를 잠가(freeze) 두면 비접촉 부정 결제를 즉시 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Freezing a missing card & ordering a replacement",
+        "ja": "財布をなくしてアプリでデビットカードを凍結しました。新しいカードの郵送をお願いします。",
+        "ne": "मेरो पर्स हरायो, त्यसैले एपमा डेबिट कार्ड फ्रिज गरेको छु र नयाँ कार्ड पठाइदिनुपर्यो।",
+        "zh": "我丢了钱包，已在 App 里锁了借记卡，需要申请补寄一张新卡。",
+        "ko": "지갑을 잃어버려서 앱으로 체크카드를 정지했고 새 카드를 우편으로 받고 싶어요."
+      },
+      "scene": "phone-call",
+      "seed": 114,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-r-13",
+      "en": "Smart move! Let me cancel that old card and ship a new one today.",
+      "spokenText": "Smart move! Let me cancel that old card and ship a new one today.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "When someone says \"I froze my card in the app and need a replacement.\" (Freezing first in your banking app blocks tap-to-pay charges instantly while you retrace your steps.)",
+        "ja": "「I froze my card in the app and need a replacement.」と言われたときの返事（探している間にまずアプリで一時凍結（freeze）しておけば、タッチ決済などの不正利用をすぐ防げます。）",
+        "ne": "\"I froze my card in the app and need a replacement.\" भन्दा फर्काउने जवाफ (पहिले एपमा कार्ड फ्रिज गरिहाल्दा अनधिकृत ट्याप-पेमेन्ट तुरुन्तै रोकिन्छ।)",
+        "zh": "当对方说“I froze my card in the app and need a replacement.”时的回应（发现丢卡先在手机银行里一键冻结（freeze），能立刻拦截盗刷消费。）",
+        "ko": "\"I froze my card in the app and need a replacement.\"라고 말을 걸어왔을 때의 대답 (뱅킹 앱에서 먼저 카드를 잠가(freeze) 두면 비접촉 부정 결제를 즉시 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Freezing a missing card & ordering a replacement",
+        "ja": "賢明なご判断ですね！古いカードを無効化して本日中に新しいカードをお送りします。",
+        "ne": "बढिया काम गर्नुभयो! म पुरानो कार्ड रद्द गरेर आजै नयाँ कार्ड पठाइदिन्छु।",
+        "zh": "做得很对！我这就帮您注销旧卡，今天就把新卡寄出。",
+        "ko": "잘 조치하셨어요! 기존 카드는 해지하고 오늘 바로 새 카드 발송해 드릴게요."
+      },
+      "scene": "phone-call",
+      "seed": 115,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-12",
+      "en": "I may have entered my card info on a fake page.",
+      "spokenText": "I may have entered my card info on a fake page.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good thing you called right away! Let's cancel it now and check your last few charges.",
+        "spokenText": "Good thing you called right away! Let's cancel it now and check your last few charges."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "Alerting your bank if you clicked a fake page - Calling the official number on the back of your card right away stops fraud before charges clear.",
+        "ja": "偽ページにカード情報を入れてしまったとき銀行に連絡する（気づいた瞬間にカード裏面の公式番号へ電話すれば、不正決済が確定する前に食い止められます。）",
+        "ne": "झुक्किएर नक्कली पेजमा कार्ड विवरण हालिएमा बैंकलाई बताउँदा (थाहा पाउनासाथ कार्डको पछाडिको नम्बरमा फोन गर्दा पैसा काटिन पाउँदैन।)",
+        "zh": "不慎在假网页输入卡号后第一时间联系发卡行（发现不对劲立刻拨打卡片背面的官方客服，能在扣款入账前彻底止损。）",
+        "ko": "가짜 페이지에 카드 정보를 입력했을 때 즉시 은행에 알리기 (알아차린 즉시 카드 뒷면 공식 번호로 전화하면 부정 결제가 승인되기 전에 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Alerting your bank if you clicked a fake page",
+        "ja": "偽のサイトにカード情報を入力してしまったかもしれません。",
+        "ne": "मैले झुक्किएर नक्कली पेजमा कार्ड विवरण हालेँ जस्तो लाग्यो।",
+        "zh": "我刚才可能不小心在一个假网页上填了卡号信息。",
+        "ko": "가짜 사이트에 제 카드 정보를 입력한 것 같아서요."
+      },
+      "scene": "phone-call",
+      "seed": 116,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-p-13",
+      "en": "Could we cancel that card and review recent charges?",
+      "spokenText": "Could we cancel that card and review recent charges?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good thing you called right away! Let's cancel it now and check your last few charges.",
+        "spokenText": "Good thing you called right away! Let's cancel it now and check your last few charges."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "Alerting your bank if you clicked a fake page - Calling the official number on the back of your card right away stops fraud before charges clear.",
+        "ja": "偽ページにカード情報を入れてしまったとき銀行に連絡する（気づいた瞬間にカード裏面の公式番号へ電話すれば、不正決済が確定する前に食い止められます。）",
+        "ne": "झुक्किएर नक्कली पेजमा कार्ड विवरण हालिएमा बैंकलाई बताउँदा (थाहा पाउनासाथ कार्डको पछाडिको नम्बरमा फोन गर्दा पैसा काटिन पाउँदैन।)",
+        "zh": "不慎在假网页输入卡号后第一时间联系发卡行（发现不对劲立刻拨打卡片背面的官方客服，能在扣款入账前彻底止损。）",
+        "ko": "가짜 페이지에 카드 정보를 입력했을 때 즉시 은행에 알리기 (알아차린 즉시 카드 뒷면 공식 번호로 전화하면 부정 결제가 승인되기 전에 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Alerting your bank if you clicked a fake page",
+        "ja": "そのカードを止めて、最近の決済履歴を一緒に確認していただけますか？",
+        "ne": "त्यो कार्ड रद्द गरेर हालसालैका कारोबारहरू हेर्न मिल्छ कि?",
+        "zh": "能帮我注销那张卡，并核对一下最近的消费记录吗？",
+        "ko": "그 카드를 해지하고 최근 결제 내역을 함께 확인해 주실 수 있을까요?"
+      },
+      "scene": "phone-call",
+      "seed": 117,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-r-14-chunk1",
+      "en": "Good thing you called right away!",
+      "spokenText": "Good thing you called right away!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "When someone says \"I may have entered my card info on a fake page.\" (Calling the official number on the back of your card right away stops fraud before charges clear.)",
+        "ja": "「I may have entered my card info on a fake page.」と言われたときの返事（気づいた瞬間にカード裏面の公式番号へ電話すれば、不正決済が確定する前に食い止められます。）",
+        "ne": "\"I may have entered my card info on a fake page.\" भन्दा फर्काउने जवाफ (थाहा पाउनासाथ कार्डको पछाडिको नम्बरमा फोन गर्दा पैसा काटिन पाउँदैन।)",
+        "zh": "当对方说“I may have entered my card info on a fake page.”时的回应（发现不对劲立刻拨打卡片背面的官方客服，能在扣款入账前彻底止损。）",
+        "ko": "\"I may have entered my card info on a fake page.\"라고 말을 걸어왔을 때의 대답 (알아차린 즉시 카드 뒷면 공식 번호로 전화하면 부정 결제가 승인되기 전에 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Alerting your bank if you clicked a fake page",
+        "ja": "すぐお電話くださってよかったです！今すぐ解約して直近の履歴を確認しましょう。",
+        "ne": "तुरुन्तै फोन गरेर राम्रो गर्नुभयो! अहिले नै कार्ड रद्द गरेर पछिल्ला कारोबार हेरौँ।",
+        "zh": "幸亏您立刻打来了！我们马上注销卡片并核对最近的几笔消费。",
+        "ko": "바로 연락해 주셔서 다행이에요! 지금 즉시 해지하고 최근 결제 내역 확인해 드릴게요."
+      },
+      "scene": "phone-call",
+      "seed": 118,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l75-r-14-chunk2",
+      "en": "Let's cancel it now and check your last few charges.",
+      "spokenText": "Let's cancel it now and check your last few charges.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Scams & Card Freeze",
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
+      },
+      "contextCue": {
+        "en": "When someone says \"I may have entered my card info on a fake page.\" (Calling the official number on the back of your card right away stops fraud before charges clear.)",
+        "ja": "「I may have entered my card info on a fake page.」と言われたときの返事（気づいた瞬間にカード裏面の公式番号へ電話すれば、不正決済が確定する前に食い止められます。）",
+        "ne": "\"I may have entered my card info on a fake page.\" भन्दा फर्काउने जवाफ (थाहा पाउनासाथ कार्डको पछाडिको नम्बरमा फोन गर्दा पैसा काटिन पाउँदैन।)",
+        "zh": "当对方说“I may have entered my card info on a fake page.”时的回应（发现不对劲立刻拨打卡片背面的官方客服，能在扣款入账前彻底止损。）",
+        "ko": "\"I may have entered my card info on a fake page.\"라고 말을 걸어왔을 때의 대답 (알아차린 즉시 카드 뒷면 공식 번호로 전화하면 부정 결제가 승인되기 전에 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Alerting your bank if you clicked a fake page",
+        "ja": "すぐお電話くださってよかったです！今すぐ解約して直近の履歴を確認しましょう。",
+        "ne": "तुरुन्तै फोन गरेर राम्रो गर्नुभयो! अहिले नै कार्ड रद्द गरेर पछिल्ला कारोबार हेरौँ।",
+        "zh": "幸亏您立刻打来了！我们马上注销卡片并核对最近的几笔消费。",
+        "ko": "바로 연락해 주셔서 다행이에요! 지금 즉시 해지하고 최근 결제 내역 확인해 드릴게요."
+      },
+      "scene": "phone-call",
+      "seed": 119,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l75-q1",
+      "prompt": {
+        "en": "Twenty minutes after leaving a coffee shop, you realize your AirPods are still on the outdoor patio table. How do you open your call to the cafe?",
+        "ja": "カフェを出て20分後、テラス席にAirPodsを置き忘れたことに気づきました。お店に電話してどう切り出しますか？",
+        "ne": "कफी पसलबाट निस्केको बीस मिनेटपछि बाहिर प्याटियोमै AirPods छुटेको याद आयो। फोन गरेर कसरी सोध्नुहुन्छ?",
+        "zh": "离开咖啡馆二十分钟后，你发现 AirPods 忘在了户外露台桌上。打电话给店里该怎么开口？",
+        "ko": "카페를 나온 지 20분 만에 야외 테라스 자리에 에어팟을 두고 온 걸 알았습니다. 매장에 전화해 어떻게 첫마디를 꺼낼까요?"
+      },
+      "options": [
+        "Someone stole my headphones in your store!",
+        "Hi! I was just in about twenty minutes ago and think I left my AirPods on the patio - has anyone turned them in?",
+        "Did you find something white today?",
+        "Give me your Lost and Found box please."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Giving your time window ('twenty minutes ago'), exact item, and seating spot ('on the patio') lets staff check immediately.",
+        "ja": "いた時間帯・品物・場所（テラス席）をセットで伝えて has anyone turned them in? と聞くと、スタッフがすぐ確認してくれます。",
+        "ne": "कतिखेर बसेको, के सामान र कुन ठाउँ भनी स्पष्ट बताएर सोध्दा स्टाफले तुरुन्तै हेरिदिन्छन्।",
+        "zh": "同时说清时间段、物品名称和具体座位区域，并询问是否有人交回（turned them in），店员查找最高效。",
+        "ko": "방문 시간대, 물건 이름, 앉았던 위치를 함께 말하며 'turned them in'으로 물어보면 직원이 즉시 확인해 줄 수 있어요."
+      }
+    },
+    {
+      "id": "l75-q2",
+      "prompt": {
+        "en": "The restaurant host says: 'Let me check Lost and Found! What does it look like, and roughly where were you sitting?' How do you reply?",
+        "ja": "レストランの受付に「忘れ物を確認しますね！どんな見た目で、どのあたりのお席でしたか？」と聞かれました。どう答えますか？",
+        "ne": "रेस्टुरेन्ट होस्टले सोध्छन्: 'म लस्ट एन्ड फाउन्ड हेर्छु! कस्तो देखिन्छ र कुनतिर बस्नुभएको थियो?' के जवाफ दिनुहुन्छ?",
+        "zh": "餐厅前台问：“我查下失物招领！它长什么样，你们当时大概坐哪儿？”你该怎么回答？",
+        "ko": "식당 직원이 '분실물함 확인해 볼게요! 어떻게 생겼고 어느 쪽 자리에 앉으셨나요?'라고 묻습니다. 어떻게 답할까요?"
+      },
+      "options": [
+        "It is expensive and I sat on a chair.",
+        "Please look everywhere in the restaurant.",
+        "I don't want to describe my wallet.",
+        "A black leather cardholder - we were at the corner booth by the window."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Color + material + item type plus a clear landmark ('corner booth by the window') pinpoints both the item and the table.",
+        "ja": "色・素材・種類に加えて「窓際の角のボックス席」と目印を添えると、品物もテーブルも一瞬で特定できます。",
+        "ne": "रङ र बनोटसँगै 'झ्यालनेरको कुनाको बुथ' जस्तो चिनिने ठाउँ बताउँदा सामान र टेबल दुवै तुरुन्त पत्ता लाग्छ।",
+        "zh": "报出颜色材质加醒目参照位置（靠窗拐角卡座），店员一眼就能对上号。",
+        "ko": "색상·소재와 함께 '창가 구석 부스'처럼 명확한 위치를 알려주면 물건과 테이블을 단번에 찾을 수 있어요."
+      }
+    },
+    {
+      "id": "l75-q3",
+      "prompt": {
+        "en": "Your phone rings unexpectedly and the caller says: 'This is Fraud Prevention - read me the code we just texted or your account freezes.' What should you say before hanging up?",
+        "ja": "突然電話がかかってきて「不正利用対策室です。今送ったSMSコードを読まないと口座が凍結されます」と言われました。切る前に何と言いますか？",
+        "ne": "अचानक फोन आएर भन्छ: 'यो फ्रड प्रिभेन्सन हो - भर्खरै पठाएको कोड भन्नुस् नत्र खाता रोक्का हुन्छ।' फोन काट्नुअघि के भन्नुहुन्छ?",
+        "zh": "手机突然响起，对方说：“这里是反欺诈中心，快念出刚发给你的短信验证码，否则冻结账户。”挂断前你该怎么回应？",
+        "ko": "갑자기 걸려 온 전화에서 '사기방지팀입니다. 방금 보낸 문자 코드를 안 불러 주면 계좌가 정지됩니다'라고 합니다. 끊기 전에 뭐라고 말할까요?"
+      },
+      "options": [
+        "I don't share codes on incoming calls - I'll call the number on my card.",
+        "Oh no, here is the code right away, please don't freeze me!",
+        "Can I send you gift cards instead?",
+        "Let me read you my password too."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Real banks never call unexpectedly demanding a texted 2FA code. Hanging up and dialing the official number on the back of your card keeps you 100% safe.",
+        "ja": "本物の銀行が着信電話で認証コードを要求することは絶対にありません。切ってカード裏面の公式番号へかけ直すのが鉄則です。",
+        "ne": "सक्कली बैंकले कहिल्यै फोन गरेर कोड माग्दैन; फोन काटेर कार्डको पछाडिको नम्बरमा आफैँ कल गर्नु नै सुरक्षित उपाय हो।",
+        "zh": "真正的银行绝不会主动来电索要验证码；挂断并拨打实体卡背面的官方电话才能彻底防骗。",
+        "ko": "진짜 은행은 걸려 온 전화로 인증번호를 요구하지 않아요. 즉시 끊고 카드 뒷면 공식 번호로 직접 거는 것이 철칙입니다."
+      }
+    },
+    {
+      "id": "l75-q4",
+      "prompt": {
+        "en": "At the police station front desk after your bike was stolen, the clerk says: 'You can file a theft report online or here at the desk to get a case number.' How do you reply?",
+        "ja": "自転車盗難後に警察署の窓口へ行くと「オンラインかこの窓口で盗難届を出せば受理番号が出ますよ」と言われました。どう返しますか？",
+        "ne": "साइकल चोरी भएपछि प्रहरी डेस्कमा जाँदा कर्मचारीले भन्छन्: 'अनलाइन वा यहीँ डेस्कमा रिपोर्ट टिपाएर केस नम्बर लिन सक्नुहुन्छ।' के जवाफ दिनुहुन्छ?",
+        "zh": "自行车被偷后你去警局前台，文员说：“可以在网上或就在这儿填报案表拿案件号。”你该怎么接话？",
+        "ko": "자전거 도난 후 찾은 경찰서 민원실에서 '온라인이나 여기 창구에서 신고서를 작성해 접수 번호를 받으실 수 있어요'라고 합니다. 어떻게 답할까요?"
+      },
+      "options": [
+        "Send ten police cars with sirens right now.",
+        "I don't want any numbers.",
+        "Awesome, I just need the police report number for my renter's insurance.",
+        "Can the police buy me a new bike today?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Letting the clerk know you need the 'police report number' for renter's insurance clarifies your exact paperwork goal.",
+        "ja": "賃貸保険（renter's insurance）の請求用に police report number が必要だと伝えると、必要な書類手続きがすぐ進みます。",
+        "ne": "रेन्टर्स इन्स्योरेन्सको लागि 'police report number' चाहिएको प्रस्ट पार्दा कागजी प्रक्रिया छिटो टुंगिन्छ।",
+        "zh": "说明自己需要 police report number 来走租客保险理赔，文员就能迅速帮你办妥对应回执。",
+        "ko": "세입자 보험 청구를 위해 'police report number'가 필요하다고 밝히면 필요한 서류 처리가 훨씬 빨라져요."
+      }
+    },
+    {
+      "id": "l75-q5",
+      "prompt": {
+        "en": "You lost your wallet, locked your card in your banking app first, and now dialed the number on the back of your backup card to order a new debit card. What do you say?",
+        "ja": "財布を紛失し、まず銀行アプリでカードをロックしてから銀行窓口に電話しました。再発行をお願いするとき何と言いますか？",
+        "ne": "पर्स हराएपछि पहिले एपबाट कार्ड लक गर्नुभयो र अब अर्को नयाँ डेबिट कार्ड मगाउन बैंकमा फोन गर्दै हुनुहुन्छ। के भन्नुहुन्छ?",
+        "zh": "丢了钱包后你先在手机银行里锁了卡，接着致电银行客服补办新借记卡。你该怎么说？",
+        "ko": "지갑을 잃어버려 먼저 뱅킹 앱에서 카드를 잠근 뒤, 새 체크카드를 발급받으려 은행에 전화했습니다. 뭐라고 말할까요?"
+      },
+      "options": [
+        "My wallet disappeared, give me cash on the phone.",
+        "I lost my wallet, so I froze my debit card in the app and need a replacement mailed out.",
+        "Unfreeze everything and hope nobody uses it.",
+        "I am cancelling my entire bank forever."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Explaining that you already 'froze' the card in the app and need 'a replacement mailed out' gets your old card canceled and a new one shipped cleanly.",
+        "ja": "アプリで凍結（froze）済みであることと、新しいカードの郵送（a replacement mailed out）を伝えれば、番号変更と再発行がスムーズに完了します。",
+        "ne": "एपमा कार्ड 'froze' गरिसकेको र 'replacement mailed out' चाहिएको बताउँदा नयाँ कार्ड मगाउने काम तुरुन्तै हुन्छ।",
+        "zh": "说明已在 App 里冻结（froze）旧卡并需要补寄新卡（a replacement mailed out），客服就能一步到位办好换卡。",
+        "ko": "앱에서 이미 카드를 정지(froze)했고 새 카드 우편 재발급(a replacement mailed out)이 필요하다고 말하면 바로 처리돼요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 74,
+    "title": "Concise Everyday Emails & Inquiry Messages",
+    "localizedTitle": {
+      "en": "Concise Everyday Emails & Inquiry Messages",
+      "ja": "簡潔で伝わる日常メールと問い合わせメッセージ",
+      "ne": "छोटो र स्पष्ट दैनिक इमेल तथा सोधपुछ सन्देशहरू",
+      "zh": "简洁高效的日常邮件与咨询消息",
+      "ko": "간결하고 깔끔한 일상 이메일과 문의 메시지"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 76,
+    "title": "Minor Car Accidents & Public Safety Boundaries",
+    "localizedTitle": {
+      "en": "Minor Car Accidents & Public Safety Boundaries",
+      "ja": "軽い接触事故の対応と街中での護身・境界線の引き方",
+      "ne": "सामान्य गाडी ठोक्किँदाको प्रक्रिया र सार्वजनिक सुरक्षा सीमा",
+      "zh": "轻微擦碰事故处理与公共场合安全边界",
+      "ko": "가벼운 접촉사고 대처와 거리에서의 안전 경계 지키기"
+    }
+  }
+}

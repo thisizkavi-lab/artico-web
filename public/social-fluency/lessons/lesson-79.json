@@ -1,0 +1,2721 @@
+{
+  "lessonNumber": 79,
+  "slug": "syllabi-assignments-and-speaking-up-in-class",
+  "title": "Syllabi, Assignments & Speaking Up in Class",
+  "localizedTitle": {
+    "en": "Syllabi, Assignments & Speaking Up in Class",
+    "ja": "シラバス・課題ルール・授業での積極発言",
+    "ne": "सिलबस, असाइनमेन्ट र कक्षामा बोल्ने कला",
+    "zh": "教学大纲、作业规范与课堂发言",
+    "ko": "강의계획서, 과제 기준과 수업 시간 발언하기"
+  },
+  "unitRoman": "III",
+  "unitTitle": "Learning & Work",
+  "localizedUnitTitle": {
+    "en": "Learning & Work",
+    "ja": "学びの場と職場のコミュニケーション",
+    "ne": "अध्ययन र कार्यस्थलको संवाद",
+    "zh": "校园学习与职场沟通",
+    "ko": "캠퍼스 생활과 직장 커뮤니케이션"
+  },
+  "subunitLetter": "A",
+  "subunitTitle": "College, Courses & Campus Life",
+  "localizedSubunitTitle": {
+    "en": "College, Courses & Campus Life",
+    "ja": "大学の履修・授業発言・グループ課題・研究室訪問",
+    "ne": "कलेज, कक्षामा सहभागिता, समूह परियोजना र अफिस आवर",
+    "zh": "大学选课、课堂发言、小组作业与教授答疑",
+    "ko": "대학 수강신청 · 세미나 발언 · 팀플 · 오피스아워"
+  },
+  "goal": {
+    "en": "Navigate course rules on Canvas and rubrics, ask fast clarifying questions, and jump into seminar discussions naturally.",
+    "ja": "Canvasや採点基準（ルーブリック）で授業ルールを把握し、手短に確認質問をしたり、ゼミの議論へ自然に割って入ったりできるようになります。",
+    "ne": "क्यान्भास र रुब्रिकमा कोर्सका नियम बुझ्न, छोटो स्पष्टताका प्रश्न सोध्न र सेमिनार छलफलमा निस्फिक्री सहभागी हुन सिक्नुहोस्।",
+    "zh": "熟练查看 Canvas 和评分标准中的课程规则，快速提出确认问题，并自然地加入研讨课发言。",
+    "ko": "캔버스와 채점 기준표로 수업 규칙을 파악하고, 짧고 명확하게 질문하며, 세미나 토론에 자연스럽게 참여해 봐요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Seminar discussions move fast, and professors expect students to jump in with questions or half-formed ideas instead of waiting to be called on by name. Knowing the quick phrases that open a floor turn - and how course portals and rubrics work - lets you participate without second-guessing yourself.",
+        "ja": "ゼミの議論はテンポが速く、先生から指名されるのを待つのではなく、疑問や考え途中のアイデアでも自分から発言することが求められます。発言のきっかけを作る短いフレーズや、コースサイト・採点基準の仕組みを押さえておけば、迷わず授業に参加できます。",
+        "ne": "सेमिनारका छलफलहरू छिटो अघि बढ्छन्, र प्रोफेसरहरूले नाम बोलाइने प्रतीक्षा गर्नुभन्दा विद्यार्थीहरू आफैँ प्रश्न वा अपूरा विचार लिएरै भए पनि सहभागी होऊन् भन्ने चाहन्छन्। बोल्ने पालो लिने छोटा वाक्यहरू र कोर्स पोर्टल तथा रुब्रिक कसरी चल्छन् भन्ने बुझेपछि धक नमानी बोल्न सकिन्छ।",
+        "zh": "研讨课节奏很快，教授期待学生主动提问或抛出还不成熟的想法，而不是坐等点名。掌握切入发言的简短开场白，了解课程平台和评分标准的运作方式，就能让你自信参与课堂。",
+        "ko": "세미나 토론은 빠르게 진행되며, 교수님들은 호명될 때까지 기다리기보다 질문이나 아직 다듬어지지 않은 생각이라도 먼저 꺼내 주기를 기대해요. 말문을 여는 짧은 표현과 강의 포털, 채점 기준표의 원리를 알면 망설임 없이 참여할 수 있어요."
+      }
+    ],
+    "scene": "classroom-campus",
+    "sceneFraming": "spot",
+    "seed": 79
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Course Tools, Grading & Class People",
+        "ja": "授業ツール・成績評価・クラスの顔ぶれ",
+        "ne": "कोर्स पोर्टल, मूल्यांकन र कक्षाका पात्रहरू",
+        "zh": "课程工具、评分规范与课堂人物",
+        "ko": "강의 도구 · 평가 · 수업 구성원 단어"
+      },
+      "shortTitle": {
+        "en": "Syllabi & Class Words",
+        "ja": "シラバス・授業単語",
+        "ne": "सिलबस र कक्षा शब्द",
+        "zh": "大纲与课堂词汇",
+        "ko": "강의계획서·수업 단어"
+      },
+      "lead": {
+        "en": "Scan syllabus, Canvas, rubric, and classroom role words right before asking questions or jumping into seminar.",
+        "ja": "先生やTAへの質問、ゼミでの発言を練習する前に、シラバス・Canvas・採点基準・授業スタッフの単語を確認しましょう。",
+        "ne": "कक्षामा प्रश्न सोध्न र सेमिनारमा बोल्नुअघि सिलबस, क्यान्भास, रुब्रिक र कक्षाका मुख्य पात्रका शब्दहरू हेर्नुहोस्।",
+        "zh": "练习课堂提问和研讨课发言前，先快速熟悉教学大纲、Canvas、评分细则和课堂人物词汇。",
+        "ko": "질문하기와 세미나 토론 발언을 연습하기 전에 강의계획서, 캔버스, 채점 기준표, 수업 구성원 단어를 먼저 익혀 보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "classroom-campus",
+      "phraseSceneCaption": {
+        "en": "Essential course tools, grading words, and classroom roles you hear from Week 1 onward.",
+        "ja": "開講1週目から授業サイトや講義室で毎日出てくる課題・評価・スタッフの基本ワードです。",
+        "ne": "पहिलो हप्तादेखि नै कलेजको कोर्स पोर्टल, मूल्यांकन र कक्षाकोठामा निरन्तर आउने मुख्य शब्दहरू।",
+        "zh": "从开学第一周起在课程平台和课堂上每天都会听到的学习工具、评分与人物词汇。",
+        "ko": "개강 첫 주부터 강의 포털과 강의실에서 자주 마주치는 수업 도구·평가·역할 핵심 단어예요."
+      },
+      "phraseSeed": 791,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l79-vocab-prep",
+          "title": {
+            "en": "Course Tools, Grading & Class People",
+            "ja": "授業ツール・成績評価・クラスの顔ぶれ",
+            "ne": "कोर्स पोर्टल, मूल्यांकन र कक्षाका पात्रहरू",
+            "zh": "课程工具、评分规范与课堂人物",
+            "ko": "강의 도구 · 평가 · 수업 구성원 단어"
+          },
+          "topicSlug": "campus-work",
+          "groups": [
+            {
+              "id": "l79-vp-g1",
+              "title": {
+                "en": "Course Tools & Deadlines",
+                "ja": "授業ツール・課題ルール",
+                "ne": "कोर्स साधन र समयसीमा",
+                "zh": "课程工具与评分规则",
+                "ko": "수업 도구 · 과제 기준"
+              },
+              "items": [
+                {
+                  "id": "l79-vc-1",
+                  "en": "syllabus",
+                  "spokenText": "syllabus",
+                  "shortGloss": {
+                    "ja": "シラバス（計画書）",
+                    "ne": "कोर्स विवरण",
+                    "zh": "教学大纲",
+                    "ko": "강의계획서"
+                  },
+                  "meaning": {
+                    "en": "the master course overview listing weekly readings, deadlines, and grading rules",
+                    "ja": "毎週の課題文献や締切、成績評価ルールをまとめた授業計画書（シラバス）",
+                    "ne": "साप्ताहिक अध्ययन सामग्री, म्याद र मूल्यांकन नियम समेटिएको मुख्य कोर्स विवरण",
+                    "zh": "列出每周阅读材料、截止日期与评分规则的课程教学大纲",
+                    "ko": "주차별 리딩, 마감일, 성적 평가 기준을 정리한 강의계획서"
+                  },
+                  "example": "Check the syllabus first for the attendance policy.",
+                  "exampleSpokenText": "Check the syllabus first for the attendance policy.",
+                  "exampleUnderline": "syllabus"
+                },
+                {
+                  "id": "l79-vc-2",
+                  "en": "rubric",
+                  "spokenText": "rubric",
+                  "shortGloss": {
+                    "ja": "採点基準表",
+                    "ne": "मूल्यांकन सूची",
+                    "zh": "评分细则表",
+                    "ko": "채점 기준표"
+                  },
+                  "meaning": {
+                    "en": "the point-by-point grading checklist showing how an assignment is scored",
+                    "ja": "課題がどの項目で何点評価されるかを示した採点基準表",
+                    "ne": "कुनै असाइनमेन्टमा कुन बुँदामा कति नम्बर दिइन्छ भनी देखाउने मूल्यांकन सूची",
+                    "zh": "逐项列出作业得分点与分值的评分细则表",
+                    "ko": "과제의 항목별 배점과 평가 기준을 구체적으로 적은 채점 기준표"
+                  },
+                  "example": "According to the rubric, clear examples are worth 25 points.",
+                  "exampleSpokenText": "According to the rubric, clear examples are worth twenty five points.",
+                  "exampleUnderline": "rubric"
+                },
+                {
+                  "id": "l79-vc-3",
+                  "en": "Canvas",
+                  "spokenText": "Canvas",
+                  "shortGloss": {
+                    "ja": "授業ポータル",
+                    "ne": "कोर्स पोर्टल",
+                    "zh": "课程平台",
+                    "ko": "학습 포털"
+                  },
+                  "meaning": {
+                    "en": "a widely used online course portal for readings, slides, uploads, and grades",
+                    "ja": "資料配布、連絡、課題提出、成績確認に広く使われるオンライン授業ポータル",
+                    "ne": "पढ्ने सामग्री, सूचना, असाइनमेन्ट अपलोड र नतिजा हेर्न व्यापक प्रयोग हुने अनलाइन पोर्टल",
+                    "zh": "广泛用于查看资料、课件、提交作业和查分的在线课程平台",
+                    "ko": "강의 자료, 공지, 과제 제출, 성적 확인에 널리 쓰이는 온라인 학습 포털"
+                  },
+                  "example": "Upload your PDF to Canvas before 11:59 PM.",
+                  "exampleSpokenText": "Upload your P D F to Canvas before eleven fifty nine P M.",
+                  "exampleUnderline": "Canvas"
+                },
+                {
+                  "id": "l79-vp-4",
+                  "en": "discussion board",
+                  "spokenText": "discussion board",
+                  "shortGloss": {
+                    "ja": "オンライン掲示板",
+                    "ne": "छलफल मञ्च",
+                    "zh": "线上讨论区",
+                    "ko": "토론 게시판"
+                  },
+                  "meaning": {
+                    "en": "the online class forum where students post weekly reflections and reply to classmates",
+                    "ja": "毎週の課題コメントを投稿し、同級生の投稿に返信する授業サイトの掲示板",
+                    "ne": "विद्यार्थीहरूले साप्ताहिक विचार पोस्ट गर्ने र साथीको लेखमा टिप्पणी गर्ने अनलाइन मञ्च",
+                    "zh": "课程平台上供学生每周发帖思考并回复同学的线上讨论区",
+                    "ko": "학생들이 매주 짧은 글을 올리고 동기 글에 댓글을 다는 온라인 토론 게시판"
+                  },
+                  "example": "Post two comments on the discussion board by Friday.",
+                  "exampleSpokenText": "Post two comments on the discussion board by Friday.",
+                  "exampleUnderline": "discussion board"
+                },
+                {
+                  "id": "l79-vc-4",
+                  "en": "participation",
+                  "spokenText": "participation",
+                  "shortGloss": {
+                    "ja": "平常点・発言参加",
+                    "ne": "कक्षा सहभागिता",
+                    "zh": "课堂参与分",
+                    "ko": "수업 참여"
+                  },
+                  "meaning": {
+                    "en": "speaking up and engaging in class discussions to earn part of your course grade",
+                    "ja": "授業中の発言や議論への積極的な参加（成績の一部である平常点）",
+                    "ne": "कक्षामा बोलेर र छलफलमा सक्रिय भएर पाइने सहभागिता मूल्यांकन",
+                    "zh": "在课堂上主动发言并参与互动以获取相应平时成绩分",
+                    "ko": "수업 중 발언하고 토론에 적극 참여해 얻는 참여 평가 점수"
+                  },
+                  "example": "Speaking up once a week locks in your participation grade.",
+                  "exampleSpokenText": "Speaking up once a week locks in your participation grade.",
+                  "exampleUnderline": "participation"
+                },
+                {
+                  "id": "l79-vp-6",
+                  "en": "peer review",
+                  "spokenText": "peer review",
+                  "shortGloss": {
+                    "ja": "学生同士の添削",
+                    "ne": "सहपाठी समीक्षा",
+                    "zh": "同伴互评",
+                    "ko": "동료 평가"
+                  },
+                  "meaning": {
+                    "en": "reading a classmate's draft and trading helpful feedback before final submission",
+                    "ja": "提出前にクラスメイト同士で下書きを読み合い、改善のフィードバックを出し合うこと",
+                    "ne": "अन्तिम म्यादअघि सहपाठीहरूको ड्राफ्ट पढेर उपयोगी सुझाव आदानप्रदान गर्ने प्रक्रिया",
+                    "zh": "交稿前同学之间互读初稿并给出修改建议的同伴互评",
+                    "ko": "최종 제출 전에 동기들과 초안을 바꿔 읽고 피드백을 주고받는 활동"
+                  },
+                  "example": "Bring two printed copies for peer review on Thursday.",
+                  "exampleSpokenText": "Bring two printed copies for peer review on Thursday.",
+                  "exampleUnderline": "peer review"
+                }
+              ]
+            },
+            {
+              "id": "l79-vp-g2",
+              "title": {
+                "en": "Class & People",
+                "ja": "教室・人物・出席",
+                "ne": "कक्षा र सहभागीहरू",
+                "zh": "课堂与人物",
+                "ko": "강의실 · 구성원"
+              },
+              "items": [
+                {
+                  "id": "l79-vp-7",
+                  "en": "TA",
+                  "spokenText": "T A",
+                  "shortGloss": {
+                    "ja": "ティーチング助手",
+                    "ne": "शिक्षण सहायक",
+                    "zh": "助教",
+                    "ko": "수업 조교"
+                  },
+                  "meaning": {
+                    "en": "a graduate student who runs small discussion sections, labs, office hours, and grading",
+                    "ja": "ディスカッション授業や実習、質問対応、採点を担当する大学院生の教育補助員",
+                    "ne": "साना डिस्कसन कक्षा, ल्याब, अफिस आवर र कपी जाँच सम्हाल्ने स्नातकोत्तर शिक्षण सहायक",
+                    "zh": "负责带领小班讨论课、实验课、答疑和批改作业的研究生助教",
+                    "ko": "분반 토론, 실험 수업, 질문 상담과 채점을 담당하는 대학원생 조교"
+                  },
+                  "usageNote": {
+                    "en": "Short for \"teaching assistant\" (people always say the letters \"T-A\" in everyday campus talk).",
+                    "ja": "\"teaching assistant\" の略称で、キャンパスでの会話では常にアルファベットで \"T-A\" と一文字ずつ発音します。",
+                    "ne": "\"teaching assistant\" को छोटो रूप हो, जसलाई कलेजको बोलचालमा सधैं अक्षरैपिच्छे \"T-A\" भनेर बोलिन्छ।",
+                    "zh": "\"teaching assistant\" 的缩写，校园日常对话中总是直接读出字母 \"T-A\"。",
+                    "ko": "\"teaching assistant\"의 줄임말로, 캠퍼스 대화에서는 항상 알파벳 그대로 \"T-A\"라고 읽어요."
+                  },
+                  "example": "Email the TA if you have a rubric question.",
+                  "exampleSpokenText": "Email the T A if you have a rubric question.",
+                  "exampleUnderline": "TA"
+                },
+                {
+                  "id": "l79-vp-8",
+                  "en": "lab partner",
+                  "spokenText": "lab partner",
+                  "shortGloss": {
+                    "ja": "実験ペア相手",
+                    "ne": "ल्याब पार्टनर",
+                    "zh": "实验搭档",
+                    "ko": "실험 파트너"
+                  },
+                  "meaning": {
+                    "en": "a classmate paired with you to run experiments and write up shared reports",
+                    "ja": "理科の実習や演習でペアを組み、実験やレポートを一緒に進める相手",
+                    "ne": "ल्याबमा सँगै प्रयोग गर्न र रिपोर्ट तयार पार्न जोडी बनाइएको सहपाठी",
+                    "zh": "在实验课上与你搭档完成实验操作和报告的同学",
+                    "ko": "실험·실습 수업에서 짝을 이루어 함께 과제를 수행하는 파트너"
+                  },
+                  "example": "My lab partner and I split the data charts.",
+                  "exampleSpokenText": "My lab partner and I split the data charts.",
+                  "exampleUnderline": "lab partner"
+                },
+                {
+                  "id": "l79-vp-9",
+                  "en": "lecture hall",
+                  "spokenText": "lecture hall",
+                  "shortGloss": {
+                    "ja": "大講義室",
+                    "ne": "ठूलो लेक्चर हल",
+                    "zh": "大阶梯教室",
+                    "ko": "대형 강의실"
+                  },
+                  "meaning": {
+                    "en": "a large sloped auditorium where big college intro classes meet",
+                    "ja": "大人数向けの基礎講義などが行われる階段状の大講堂・大教室",
+                    "ne": "धेरै विद्यार्थी अटाउने कलेजको ठूलो भिरालो कक्षाकोठा",
+                    "zh": "容纳大批学生上大课的大型阶梯教室",
+                    "ko": "대규모 교양·전공 강의가 열리는 큰 계단식 강의실"
+                  },
+                  "example": "Meet me outside the lecture hall five minutes early.",
+                  "exampleSpokenText": "Meet me outside the lecture hall five minutes early.",
+                  "exampleUnderline": "lecture hall"
+                },
+                {
+                  "id": "l79-vp-10",
+                  "en": "attendance",
+                  "spokenText": "attendance",
+                  "shortGloss": {
+                    "ja": "出席",
+                    "ne": "उपस्थिति",
+                    "zh": "出勤率/考勤",
+                    "ko": "출석"
+                  },
+                  "meaning": {
+                    "en": "showing up to class on time, which often affects your final course grade",
+                    "ja": "授業に出席すること（成績評価や減点規定に関わることが多い）",
+                    "ne": "समयमै कक्षामा उपस्थित हुनु, जसले प्रायः अन्तिम ग्रेडमा असर पार्छ",
+                    "zh": "按时到课出勤，通常会直接影响课程总评成绩",
+                    "ko": "제시간에 수업에 출석하는 것 (최종 성적에 반영되는 경우가 많음)"
+                  },
+                  "example": "They take attendance right at the start of section.",
+                  "exampleSpokenText": "They take attendance right at the start of section.",
+                  "exampleUnderline": "attendance"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Checking the Syllabus, Rubric & Canvas Rules",
+        "ja": "シラバス・採点基準・Canvas のルールを確認する",
+        "ne": "सिलबस, रुब्रिक र क्यान्भासका नियमहरू पक्का गर्ने",
+        "zh": "核对教学大纲、评分细则与 Canvas 要求",
+        "ko": "강의계획서, 채점 기준표와 캔버스 규칙 확인하기"
+      },
+      "shortTitle": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "lead": {
+        "en": "Ask fast clarifying questions mid-lecture and double-check rubric, slide, and Canvas submission rules before turning work in.",
+        "ja": "講義中の手短な質問から、提出前のルーブリック・形式確認、スライドの掲載先確認までスマートにこなしましょう。",
+        "ne": "लेक्चरको बीचमा छोटो प्रश्न सोध्न र असाइनमेन्ट बुझाउनुअघि रुब्रिक, स्लाइड र क्यान्भासका नियम पक्का गर्न अभ्यास गर्नुहोस्।",
+        "zh": "练习在讲课中途快速发问，并在交作业前向教授或助教核实评分细则、课件发布和提交格式。",
+        "ko": "강의 중 짧은 질문부터 제출 전 채점 기준표, 강의 자료 업로드, 캔버스 제출 형식 확인까지 자연스럽게 익혀 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "classroom-campus",
+      "phraseSceneCaption": {
+        "en": "Double-checking page-limit rules and whether lecture slides go up on Canvas after class.",
+        "ja": "レポートのページ数制限や、授業後にスライドが Canvas に上がるかをTAに確認する場面です。",
+        "ne": "पेज सीमाका नियम र कक्षापछि स्लाइडहरू क्यान्भासमा आउँछन् कि भनी पक्का गर्दै।",
+        "zh": "向助教确认论文页数限制，以及课后课件是否会上传到 Canvas。",
+        "ko": "분량 제한 규정과 수업 후 슬라이드가 캔버스에 올라오는지 조교에게 확인하는 장면이에요."
+      },
+      "phraseSeed": 792,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l79-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l79-cl-1",
+              "situation": {
+                "en": "Asking a quick clarifying question mid-lecture",
+                "ja": "講義の途中で手短に確認質問をする",
+                "ne": "लेक्चरकै बीचमा छोटो स्पष्टताको प्रश्न सोध्दा",
+                "zh": "讲课中途快速提出确认问题",
+                "ko": "강의 도중 짧게 핵심 질문하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask in class",
+                "ja": "授業での聞き方",
+                "ne": "तपाईंले सोध्ने",
+                "zh": "你在课上提问",
+                "ko": "수업 중 질문"
+              },
+              "replyRole": {
+                "en": "Professor / TA",
+                "ja": "先生・TAの返し",
+                "ne": "शिक्षकको जवाफ",
+                "zh": "教授/助教回应",
+                "ko": "교수·조교 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l79-p-1",
+                  "en": "Quick question on that - does that apply to both case studies?",
+                  "spokenText": "Quick question on that, does that apply to both case studies?",
+                  "tag": {
+                    "en": "10-sec check",
+                    "ja": "短く確認",
+                    "ne": "छोटो प्रश्न",
+                    "zh": "快速确认",
+                    "ko": "짧은 질문"
+                  },
+                  "meaning": {
+                    "en": "Asking a quick clarifying question mid-lecture",
+                    "ja": "そこについて1点だけ質問です。それは両方のケーススタディに当てはまりますか？",
+                    "ne": "त्यसमा एउटा छोटो प्रश्न - के त्यो दुवै केस स्टडीमा लागू हुन्छ?",
+                    "zh": "就那一点快速问一下，这适用于两个案例分析吗？",
+                    "ko": "그 부분에 짧게 질문 있는데요, 두 사례 연구 모두에 해당하나요?"
+                  }
+                },
+                {
+                  "id": "l79-p-2",
+                  "en": "Sorry, could you clarify what you mean by...?",
+                  "spokenText": "Sorry, could you clarify what you mean by...?",
+                  "tag": {
+                    "en": "Clarify term",
+                    "ja": "意味の確認",
+                    "ne": "अर्थ सोध्दा",
+                    "zh": "请教定义",
+                    "ko": "뜻 확인"
+                  },
+                  "meaning": {
+                    "en": "Asking a quick clarifying question mid-lecture",
+                    "ja": "すみません、〜というのはどういう意味か少し補足していただけますか？",
+                    "ne": "माफ गर्नुहोस्, ... भन्नाले के भन्न खोज्नुभएको हो, अलि स्पष्ट पारिदिनुहुन्छ कि?",
+                    "zh": "不好意思，您说的……具体是指什么，能再解释一下吗？",
+                    "ko": "죄송하지만, ...라고 하신 게 어떤 의미인지 조금 더 설명해 주실 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l79-r-1",
+                  "en": "Good catch - yes, apply that framework to both.",
+                  "spokenText": "Good catch, yes, apply that framework to both.",
+                  "meaning": {
+                    "en": "Asking a quick clarifying question mid-lecture",
+                    "ja": "いいところに気づきましたね。はい、両方にその枠組みを使ってください。",
+                    "ne": "राम्रो प्रश्न - अँ, त्यो तरिका दुवैमा लागू गर्नुहोस्।",
+                    "zh": "问得好，对，两个案例都要用那个分析框架。",
+                    "ko": "좋은 질문이에요, 네 두 가지 모두에 적용하면 됩니다."
+                  }
+                },
+                {
+                  "id": "l79-r-2",
+                  "en": "Sure! Let me give a quick example.",
+                  "spokenText": "Sure! Let me give a quick example.",
+                  "meaning": {
+                    "en": "Asking a quick clarifying question mid-lecture",
+                    "ja": "もちろんです！具体例をひとつ挙げますね。",
+                    "ne": "हुन्छ नि! म एउटा छोटो उदाहरण दिन्छु।",
+                    "zh": "当然！我举个简单的例子说明一下。",
+                    "ko": "물론이죠! 간단한 예시를 하나 들어 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Starting with \"Quick question on that\" signals your question will take 10 seconds, keeping lecture moving.",
+                "ja": "\"Quick question on that\" で始めると「10秒で終わる質問」と伝わるので、講義の流れを止めずに聞けます。",
+                "ne": "\"Quick question on that\" बाट थाल्दा तपाईंको प्रश्न १० सेकेन्डमै सकिन्छ भन्ने संकेत मिल्छ।",
+                "zh": "用 \"Quick question on that\" 开头能表明问题简短，不会打断讲课节奏。",
+                "ko": "\"Quick question on that\"으로 시작하면 짧은 질문임을 알려 수업 흐름을 끊지 않아요."
+              }
+            },
+            {
+              "id": "l79-cl-2",
+              "situation": {
+                "en": "Checking Canvas updates & rubric checklists",
+                "ja": "Canvas への掲載やルーブリック（採点基準）の案内を受け取る",
+                "ne": "क्यान्भासको सामग्री र रुब्रिकबारे सोधपुछ गर्दा",
+                "zh": "确认 Canvas 上传与评分细则表要求",
+                "ko": "캔버스 업로드와 채점 기준표 안내에 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Professor / TA says",
+                "ja": "先生・TAの案内",
+                "ne": "शिक्षकको सूचना",
+                "zh": "老师提醒",
+                "ko": "교수·조교 안내"
+              },
+              "replyRole": {
+                "en": "How you check",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको सोधपुछ",
+                "zh": "你接着核对",
+                "ko": "추가 확인하기"
+              },
+              "prompts": [
+                {
+                  "id": "l79-p-3",
+                  "en": "Everything you need for the term is up on Canvas.",
+                  "spokenText": "Everything you need for the term is up on Canvas.",
+                  "meaning": {
+                    "en": "Checking Canvas updates & rubric checklists",
+                    "ja": "今学期に必要なものはすべて Canvas に上がっています。",
+                    "ne": "यो सेमेस्टरका लागि चाहिने सबै सामग्री क्यान्भासमा राखिएको छ।",
+                    "zh": "这学期需要的所有资料都已经传到 Canvas 上了。",
+                    "ko": "이번 학기에 필요한 모든 자료는 캔버스에 올라와 있습니다."
+                  }
+                },
+                {
+                  "id": "l79-p-4",
+                  "en": "Make sure you check the rubric before you submit.",
+                  "spokenText": "Make sure you check the rubric before you submit.",
+                  "meaning": {
+                    "en": "Checking Canvas updates & rubric checklists",
+                    "ja": "提出する前に、必ず採点基準表（rubric）を確認してくださいね。",
+                    "ne": "बुझाउनुअघि रुब्रिक (मूल्यांकन मापदण्ड) चाहिँ पक्कै हेर्नुहोला।",
+                    "zh": "提交作业前一定要先核对一下评分细则表。",
+                    "ko": "제출하기 전에 꼭 채점 기준표(루브릭)를 확인하세요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l79-r-3",
+                  "en": "Got it - I'll check the page tonight.",
+                  "spokenText": "Got it, I'll check the page tonight.",
+                  "meaning": {
+                    "en": "Checking Canvas updates & rubric checklists",
+                    "ja": "わかりました、今夜ページを確認してみます。",
+                    "ne": "बुझेँ - म आज राति पेज हेर्छु।",
+                    "zh": "明白了，我今晚去看看页面。",
+                    "ko": "네, 오늘 밤에 페이지 확인해 볼게요."
+                  }
+                },
+                {
+                  "id": "l79-r-4",
+                  "en": "Will do - is the rubric posted with the prompt?",
+                  "spokenText": "Will do, is the rubric posted with the prompt?",
+                  "meaning": {
+                    "en": "Checking Canvas updates & rubric checklists",
+                    "ja": "承知しました。採点基準表は課題の案内と一緒に載っていますか？",
+                    "ne": "हुन्छ - के रुब्रिक पनि प्रश्नसँगै पोस्ट गरिएको छ?",
+                    "zh": "好的，请问评分细则表是和题目说明发在一起吗？",
+                    "ko": "네, 알겠습니다. 채점 기준표도 과제 안내문이랑 같이 올라와 있나요?"
+                  }
+                },
+                {
+                  "id": "l79-r-5",
+                  "en": "Do we submit as a PDF on Canvas by midnight?",
+                  "spokenText": "Do we submit as a P D F on Canvas by midnight?",
+                  "tag": {
+                    "en": "File + due time",
+                    "ja": "形式と締切",
+                    "ne": "फाइल र समय",
+                    "zh": "格式与截止",
+                    "ko": "형식 · 마감"
+                  },
+                  "meaning": {
+                    "en": "Checking Canvas updates & rubric checklists",
+                    "ja": "深夜0時までに Canvas 上でPDF形式で提出すればよいですか？",
+                    "ne": "राति १२ बजेभित्र क्यान्भासमा PDF फाइल बुझाउने हो त?",
+                    "zh": "是在午夜十二点前以 PDF 格式提交到 Canvas 吗？",
+                    "ko": "자정 전까지 캔버스에 PDF 파일로 제출하면 되나요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Checking the rubric and file format early prevents silly formatting deductions.",
+                "ja": "採点基準表とPDFなどの指定形式を先に確認しておくと、もったいない減点を防げます。",
+                "ne": "रुब्रिक र फाइल फर्म्याट पहिले नै पक्का गर्दा सामान्य गल्तीले नम्बर काटिँदैन।",
+                "zh": "提前问清评分表位置和文件格式要求，避免白白丢掉格式分。",
+                "ko": "채점 기준표 위치와 파일 형식을 미리 확인해 두면 억울한 감점을 막을 수 있어요."
+              }
+            },
+            {
+              "id": "l79-cl-3",
+              "situation": {
+                "en": "Double-checking page limits, slides & attendance rules",
+                "ja": "ページ制限・スライド共有・出席ルールを念押し確認する",
+                "ne": "पेज सीमा, स्लाइड सेयर र उपस्थितिका नियम पक्का गर्दा",
+                "zh": "核实页数限制、课件分享与考勤规定",
+                "ko": "분량 제한, 슬라이드 공유, 출석 규정 재확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check after class",
+                "ja": "授業後の確認",
+                "ne": "कक्षापछि तपाईंको प्रश्न",
+                "zh": "你课后核对",
+                "ko": "수업 후 확인"
+              },
+              "replyRole": {
+                "en": "TA replies",
+                "ja": "TAの回答",
+                "ne": "टीएको जवाफ",
+                "zh": "助教回应",
+                "ko": "조교 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l79-p-5",
+                  "en": "Just to double-check, are citations included in the page limit?",
+                  "spokenText": "Just to double-check, are citations included in the page limit?",
+                  "meaning": {
+                    "en": "Double-checking page limits, slides & attendance rules",
+                    "ja": "念のための確認ですが、参考文献リストもページ数制限に含まれますか？",
+                    "ne": "पक्का गर्न मात्र सोधेको, के सन्दर्भसूची पनि पेज सीमाभित्रै गनिन्छ?",
+                    "zh": "想再确认一下，参考文献也算在页数限制里吗？",
+                    "ko": "혹시 몰라 확인차 여쭤보는데, 참고문헌도 분량 제한에 포함되나요?"
+                  }
+                },
+                {
+                  "id": "l79-p-6",
+                  "en": "Are the slides posted on Canvas, or should we take detailed notes?",
+                  "spokenText": "Are the slides posted on Canvas, or should we take detailed notes?",
+                  "meaning": {
+                    "en": "Double-checking page limits, slides & attendance rules",
+                    "ja": "スライドは Canvas に上がりますか？それとも詳しくノートを取った方がいいですか？",
+                    "ne": "के स्लाइडहरू क्यान्भासमा आउँछन्, कि हामीले विस्तृत नोट टिप्नुपर्छ?",
+                    "zh": "课件会传到 Canvas 上吗，还是我们需要详细记笔记？",
+                    "ko": "슬라이드가 캔버스에 올라오나요, 아니면 저희가 자세하게 필기해 두어야 할까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l79-r-6",
+                  "en": "Nope, references don't count! Check the syllabus for attendance rules too.",
+                  "spokenText": "Nope, references don't count! Check the syllabus for attendance rules too.",
+                  "meaning": {
+                    "en": "Double-checking page limits, slides & attendance rules",
+                    "ja": "いいえ、参考文献は別枠ですよ！出席ルールもシラバスを見ておいてくださいね。",
+                    "ne": "पर्दैन, सन्दर्भसूची गनिँदैन! उपस्थितिको नियमका लागि सिलबस पनि हेर्नुहोला।",
+                    "zh": "不算的，参考文献单列！考勤规则记得也对照一下教学大纲。",
+                    "ko": "아니요, 참고문헌은 제외예요! 출석 규정도 강의계획서에서 꼭 확인해 보세요."
+                  }
+                },
+                {
+                  "id": "l79-r-7",
+                  "en": "Every slide deck goes right up on Canvas after class.",
+                  "spokenText": "Every slide deck goes right up on Canvas after class.",
+                  "meaning": {
+                    "en": "Double-checking page limits, slides & attendance rules",
+                    "ja": "毎回授業が終わってすぐ Canvas にアップしていますよ。",
+                    "ne": "हरेक कक्षा सकिनासाथ स्लाइड क्यान्भासमा हालिदिन्छु।",
+                    "zh": "每次一下课我就会把课件传到 Canvas 上。",
+                    "ko": "매 수업 직후에 모든 슬라이드를 캔버스에 바로 올려 드려요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Check the syllabus before emailing instructors about due dates or attendance, since routine policies live there.",
+                "ja": "締切や出席・遅刻ルールはまずシラバスに載っているため、メールする前に一度確認するのが鉄則です。",
+                "ne": "बुझाउने मिति र उपस्थितिको नियम सिलबसमै हुने भएकाले इमेल गर्नुअघि पहिले सिलबस हेर्नुहोस्।",
+                "zh": "问截止日期或考勤政策前务必先看教学大纲，常规要求都在里面。",
+                "ko": "마감일이나 출석 규정은 강의계획서에 먼저 나와 있으니 메일을 보내기 전에 꼭 확인하세요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l79-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "After Section: Raju Checks Paper Rules with the TA",
+            "ja": "授業のあと：ラジュがTAに課題ルールを確認する",
+            "ne": "कक्षापछि: राजुले टीएसँग पेपरको नियम पक्का गर्दा",
+            "zh": "讨论课后：拉朱向助教核对论文要求",
+            "ko": "분반 수업 후: 라주가 조교에게 레포트 규정 확인하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Tuesday afternoon right after discussion section wraps up. Before heading to his evening seminar with Sam, Raju stops by the front desk to check paper rules and Canvas slides with his TA.",
+            "ja": "火曜の午後、ディスカッション授業が終わった直後。サムと出る夕方のゼミへ向かう前に、ラジュはTAのところへ立ち寄り、レポートの字数制限や Canvas のスライドを確認します。",
+            "ne": "मंगलबार दिउँसो डिस्कसन कक्षा सकिएलगत्तै। साँझ सामसँगको सेमिनारमा जानुअघि राजु टीएसँग पेपरका नियम र क्यान्भास स्लाइड पक्का गर्छन्।",
+            "zh": "周二下午讨论课刚结束。赶去和山姆一起上晚上的研讨课前，拉朱先在讲台前找助教核对论文页数要求和 Canvas 课件。",
+            "ko": "화요일 오후 분반 수업이 막 끝난 직후. 샘과 함께 듣는 저녁 세미나에 가기 전에, 라주는 조교에게 들러 레포트 분량 제한과 캔버스 슬라이드 업로드를 확인합니다."
+          },
+          "turns": [
+            {
+              "id": "l79-c1-t1",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Just to double-check, are citations included in the page limit?",
+              "spokenText": "Just to double-check, are citations included in the page limit?",
+              "highlights": [
+                "Just to double-check, are citations included in the page limit?"
+              ],
+              "meaning": {
+                "en": "Just to double-check, are citations included in the page limit?",
+                "ja": "念のための確認ですが、参考文献リストもページ数制限に含まれますか？",
+                "ne": "पक्का गर्न मात्र सोधेको, के सन्दर्भसूची पनि पेज सीमाभित्रै पर्छ?",
+                "zh": "想再确认一下，参考文献也算在页数限制里吗？",
+                "ko": "확인차 여쭤보는데, 참고문헌도 분량 제한에 포함되나요?"
+              }
+            },
+            {
+              "id": "l79-c1-t2",
+              "who": "TA",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Nope, references don't count! Check the syllabus and rubric too.",
+              "spokenText": "Nope, references don't count! Check the syllabus and rubric too.",
+              "highlights": [
+                "syllabus",
+                "rubric"
+              ],
+              "meaning": {
+                "en": "Nope, references don't count! Check the syllabus and rubric too.",
+                "ja": "いいえ、参考文献は別枠ですよ！シラバスと採点基準表も見ておいてくださいね。",
+                "ne": "पर्दैन, सन्दर्भसूची गनिँदैन! सिलबस र रुब्रिक पनि एकपटक हेर्नुहोला।",
+                "zh": "不算的，参考文献单列！记得也对照一下教学大纲和评分细则表。",
+                "ko": "아니요, 참고문헌은 제외예요! 강의계획서랑 채점 기준표도 꼭 확인해 보세요."
+              }
+            },
+            {
+              "id": "l79-c1-t3",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Will do! Are the slides posted on Canvas after lecture?",
+              "spokenText": "Will do! Are the slides posted on Canvas after lecture?",
+              "highlights": [
+                "Are the slides posted on Canvas"
+              ],
+              "meaning": {
+                "en": "Will do! Are the slides posted on Canvas after lecture?",
+                "ja": "わかりました！講義のあと、スライドは Canvas に上がりますか？",
+                "ne": "हुन्छ! लेक्चर सकिएपछि स्लाइडहरू क्यान्भासमा आउँछन् त?",
+                "zh": "好的！请问下课后课件会上传到 Canvas 吗？",
+                "ko": "네! 강의 끝난 뒤에 슬라이드가 캔버스에 올라오나요?"
+              }
+            },
+            {
+              "id": "l79-c1-t4",
+              "who": "TA",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yep, every slide deck goes right up on Canvas after class.",
+              "spokenText": "Yep, every slide deck goes right up on Canvas after class.",
+              "highlights": [],
+              "meaning": {
+                "en": "Yep, every slide deck goes right up on Canvas after class.",
+                "ja": "はい、毎回授業が終わってすぐ Canvas にアップしていますよ。",
+                "ne": "आउँछ नि, हरेक कक्षा सकिनासाथ स्लाइड क्यान्भासमा हालिदिन्छु।",
+                "zh": "会的，每次一下课我就会把课件传到 Canvas 上。",
+                "ko": "네, 매 수업 직후에 모든 슬라이드를 캔버스에 바로 올려 드려요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Jumping Into Fast Seminar Discussions",
+        "ja": "テンポの速いゼミ討論に自然に入る",
+        "ne": "तीव्र गतिको सेमिनार छलफलमा सहजै भाग लिने",
+        "zh": "自然切入节奏紧凑的研讨课讨论",
+        "ko": "빠르게 진행되는 세미나 토론에 자연스럽게 끼어들기"
+      },
+      "shortTitle": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "lead": {
+        "en": "Earn participation credit by referencing a reading detail, building on a classmate's point, offering a respectful counterpoint, or setting up peer review.",
+        "ja": "課題文献の気になった点やクラスメイトの発言へのつなぎ、穏やかな別視点や相互添削の声かけで、気負わず平常点につながる発言をしましょう。",
+        "ne": "पढेको सामग्री उल्लेख गरेर, सहपाठीको विचारमा जोडेर, शिष्ट फरक मत राखेर वा पियर रिभ्यु मिलाएर सहभागिता अंक बटुल्नुहोस्।",
+        "zh": "结合阅读细节率先发言、顺着同学思路补充、礼貌提出不同看法或约同伴互评初稿，轻松拿下课堂参与分。",
+        "ko": "리딩 자료의 핵심을 짚고 동기의 의견에 생각을 보태며, 예의 있게 다른 관점을 내거나 동료 평가를 제안해 참여 점수를 챙겨 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "opinion-table-chat",
+      "phraseSceneCaption": {
+        "en": "Piggybacking on a classmate's point and offering a thoughtful counterpoint around the seminar table.",
+        "ja": "ゼミのテーブルでクラスメイトの発言に重ねつつ、穏やかに別の視点も提案する場面です。",
+        "ne": "सेमिनार टेबलमा सहपाठीको कुरामा जोड्दै शिष्ट भएर अर्को दृष्टिकोण राख्दै।",
+        "zh": "在研讨课桌旁顺着同学的发言补充，并礼貌提出自己的不同解读。",
+        "ko": "세미나 테이블에서 동기의 발언을 이어받으며 차분하게 다른 시각도 제안하는 장면이에요."
+      },
+      "phraseSeed": 793,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l79-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l79-cl-4",
+              "situation": {
+                "en": "Jumping in first when the professor opens discussion",
+                "ja": "先生が意見を求めたときに課題文献から切り出す",
+                "ne": "प्रोफेसरले छलफल खुला गर्दा पढेको कुराबाट सुरुवात गर्दा",
+                "zh": "教授开放自由讨论时结合阅读材料率先发言",
+                "ko": "교수님이 토론을 열었을 때 리딩 자료를 바탕으로 먼저 발언하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Professor opens",
+                "ja": "先生の問いかけ",
+                "ne": "प्रोफेसरले सोध्दा",
+                "zh": "教授抛题",
+                "ko": "교수님 질문"
+              },
+              "replyRole": {
+                "en": "Easy openers",
+                "ja": "発言の切り出し方",
+                "ne": "तपाईंको सुरुवात",
+                "zh": "这样开口",
+                "ko": "말문 열기"
+              },
+              "prompts": [
+                {
+                  "id": "l79-p-7",
+                  "en": "Does anyone want to jump in on this?",
+                  "spokenText": "Does anyone want to jump in on this?",
+                  "meaning": {
+                    "en": "Jumping in first when the professor opens discussion",
+                    "ja": "この点について、誰か意見を出してくれる人はいますか？",
+                    "ne": "यसमा कसैलाई आफ्नो विचार थप्न मन छ?",
+                    "zh": "关于这一点，有人想聊聊自己的看法吗？",
+                    "ko": "이 부분에 대해 누가 먼저 이야기해 볼까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l79-r-8",
+                  "en": "Yeah, going off the reading, one thing stood out to me.",
+                  "spokenText": "Yeah, going off the reading, one thing stood out to me.",
+                  "meaning": {
+                    "en": "Jumping in first when the professor opens discussion",
+                    "ja": "はい、課題文献を読んでいて、1つ特に印象に残った点がありました。",
+                    "ne": "अँ, पढाइको सामग्री हेर्दा मलाई एउटा कुरा निकै खड्कियो।",
+                    "zh": "嗯，结合这次的阅读材料，有一点让我印象特别深。",
+                    "ko": "네, 리딩 자료를 보면서 한 가지 눈에 띄는 점이 있었는데요."
+                  }
+                },
+                {
+                  "id": "l79-r-9",
+                  "en": "Could I jump in quickly on that point?",
+                  "spokenText": "Could I jump in quickly on that point?",
+                  "meaning": {
+                    "en": "Jumping in first when the professor opens discussion",
+                    "ja": "今の点について、少しだけ発言してもいいですか？",
+                    "ne": "त्यो बुँदामा म पनि छोटो कुरा राख्न सक्छु कि?",
+                    "zh": "关于刚才那一点，我能简短插一句吗？",
+                    "ko": "방금 나온 내용에 제가 짧게 한마디 보태도 될까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Anchoring your comment to one detail from the reading makes speaking up effortless.",
+                "ja": "課題文献の1箇所に絞って「ここが印象的でした」と切り出すと、一番ラクに発言できます。",
+                "ne": "पढेको सामग्रीको एउटै बुँदा समातेर बोल्दा बिनादबाब सजिलै कुरा राख्न सकिन्छ।",
+                "zh": "抓住阅读材料里的一个具体细节切入，是最轻松无压力的抢先发言方式。",
+                "ko": "읽어 온 자료에서 눈에 띈 한 가지를 짚으며 시작하면 훨씬 부담 없이 말문을 열 수 있어요."
+              }
+            },
+            {
+              "id": "l79-cl-5",
+              "situation": {
+                "en": "Building on a classmate's point in seminar",
+                "ja": "クラスメイトの発言に自分の意見を重ねる",
+                "ne": "सहपाठीको बुँदामा आफ्नो विचार थप्दा",
+                "zh": "顺着同学的观点补充看法",
+                "ko": "동기의 발언에 의견 덧붙이기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You connect",
+                "ja": "つなぎフレーズ",
+                "ne": "तपाईंले जोड्दा",
+                "zh": "你顺势接话",
+                "ko": "이어받기"
+              },
+              "replyRole": {
+                "en": "Natural reaction",
+                "ja": "場の反応",
+                "ne": "प्रतिक्रिया",
+                "zh": "课堂回应",
+                "ko": "수업 반응"
+              },
+              "prompts": [
+                {
+                  "id": "l79-p-8",
+                  "en": "Going off what Maya said, I also noticed...",
+                  "spokenText": "Going off what Maya said, I also noticed.",
+                  "meaning": {
+                    "en": "Building on a classmate's point in seminar",
+                    "ja": "マヤさんの話に関連して、私も〜に気づきました。",
+                    "ne": "मायाले भनेकै कुरामा जोड्दा, मैले पनि के देखेँ भने...",
+                    "zh": "顺着 Maya 刚才说的，我也注意到……",
+                    "ko": "마야가 한 말에 덧붙이자면, 저도 ...라는 점이 눈에 띄었어요."
+                  }
+                },
+                {
+                  "id": "l79-p-9",
+                  "en": "To piggyback on that, they launched right during finals week.",
+                  "spokenText": "To piggyback on that, they launched right during finals week.",
+                  "meaning": {
+                    "en": "Building on a classmate's point in seminar",
+                    "ja": "今の話に乗っかると、ちょうど期末試験の週にリリースしたんですよね。",
+                    "ne": "त्यसैमा अलि थप्दा, उनीहरूले ठीक फाइनल परीक्षाकै हप्तामा लन्च गरे नि।",
+                    "zh": "接着那一点补充，他们还偏偏挑在期末考试周上线。",
+                    "ko": "방금 이야기에 조금 보태자면, 하필 기말고사 주간에 출시했잖아요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l79-r-10",
+                  "en": "Totally - that's a great connection for your participation grade!",
+                  "spokenText": "Totally, that's a great connection for your participation grade!",
+                  "meaning": {
+                    "en": "Building on a classmate's point in seminar",
+                    "ja": "確かに！今の視点はすごくいいし、平常点にもばっちりつながりますね。",
+                    "ne": "ठ्याक्कै हो - सहभागिता अंकका लागि यो एकदमै राम्रो बुँदा भयो!",
+                    "zh": "太对了，这个关联点抓得特别棒，课堂参与分稳了！",
+                    "ko": "맞아요, 아주 좋은 연결이네요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Classic seminar bridges that credit a classmate and win easy participation credit.",
+                "ja": "相手の発言を尊重しつつ発言点も稼げる、ゼミの王道つなぎフレーズです。",
+                "ne": "साथीको कुरालाई कदर गर्दै सहभागिताको नम्बर बटुल्ने सेमिनारको सदाबहार शैली।",
+                "zh": "既肯定了同学的发言，又能轻松拿到课堂参与分的经典衔接句。",
+                "ko": "친구의 말을 존중하면서 자연스럽게 참여 점수도 챙기는 세미나 필수 연결어예요."
+              }
+            },
+            {
+              "id": "l79-cl-6",
+              "situation": {
+                "en": "Sharing a respectful counterpoint or unfinished thought",
+                "ja": "敬意を払いつつ別の視点や考え途中の意見を出す",
+                "ne": "शिष्ट भएर फरक दृष्टिकोण वा सोच्दै गरेको विचार राख्दा",
+                "zh": "礼貌提出不同视角或还在推敲的想法",
+                "ko": "존중하는 태도로 다른 관점이나 정리 중인 생각 말하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Your perspective",
+                "ja": "あなたの切り出し",
+                "ne": "तपाईंको विचार",
+                "zh": "你表达看法",
+                "ko": "의견 내기"
+              },
+              "replyRole": {
+                "en": "Seminar response",
+                "ja": "相手の返し",
+                "ne": "कक्षाको प्रतिक्रिया",
+                "zh": "课堂反馈",
+                "ko": "상대 반응"
+              },
+              "prompts": [
+                {
+                  "id": "l79-p-10",
+                  "en": "I had a slightly different take on the article...",
+                  "spokenText": "I had a slightly different take on the article.",
+                  "tag": {
+                    "en": "Counterpoint",
+                    "ja": "別の視点",
+                    "ne": "फरक मत",
+                    "zh": "不同视角",
+                    "ko": "다른 관점"
+                  },
+                  "meaning": {
+                    "en": "Sharing a respectful counterpoint or unfinished thought",
+                    "ja": "私はその記事について、少し違う見方をしました…",
+                    "ne": "यो लेखबारे मेरो बुझाइ अलि फरक रह्यो...",
+                    "zh": "我对这篇文章有一点不太一样的理解……",
+                    "ko": "저는 그 글에 대해 조금 다른 시각으로 봤는데요..."
+                  }
+                },
+                {
+                  "id": "l79-p-11",
+                  "en": "I'm still thinking this through, but could it be that...?",
+                  "spokenText": "I'm still thinking this through, but could it be that...?",
+                  "tag": {
+                    "en": "Unfinished idea",
+                    "ja": "考え途中",
+                    "ne": "सोच्दै गरेको",
+                    "zh": "试探发问",
+                    "ko": "정리 중인 생각"
+                  },
+                  "meaning": {
+                    "en": "Sharing a respectful counterpoint or unfinished thought",
+                    "ja": "まだ考えを整理している途中なのですが、ひょっとすると〜ということはないでしょうか？",
+                    "ne": "म अझै यसबारे सोच्दै छु, तर कतै ... भएको पो हो कि?",
+                    "zh": "我还在捋这个思路，不过会不会是因为……？",
+                    "ko": "아직 생각을 정리하는 중이긴 한데, 혹시 ...일 수도 있지 않을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l79-r-11",
+                  "en": "Ooh, interesting angle - tell us more!",
+                  "spokenText": "Ooh, interesting angle, tell us more!",
+                  "meaning": {
+                    "en": "Sharing a respectful counterpoint or unfinished thought",
+                    "ja": "おっ、面白い切り口ですね。もう少し詳しく聞かせて！",
+                    "ne": "ओहो, रोचक दृष्टिकोण रहेछ - अझै खुलाउनुस् न!",
+                    "zh": "哦，这个角度很有意思，展开说说！",
+                    "ko": "오, 흥미로운 관점이네요. 조금 더 들려주세요!"
+                  }
+                },
+                {
+                  "id": "l79-r-12",
+                  "en": "Both views fit nicely when we compare and contrast the cases.",
+                  "spokenText": "Both views fit nicely when we compare and contrast the cases.",
+                  "meaning": {
+                    "en": "Sharing a respectful counterpoint or unfinished thought",
+                    "ja": "2つの事例を比較対照してみると、どちらの見方もすごくしっくりきますね。",
+                    "ne": "दुवै घटनाको तुलना र भिन्नता केलाउँदा यी दुवै विचार राम्ररी मिल्छन्।",
+                    "zh": "把两个案例放到一起比较对比，这两种看法都很讲得通。",
+                    "ko": "두 사례를 나란히 비교·대조해 보면 두 견해 모두 설득력이 있네요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"I'm still thinking this through\" takes the pressure off sounding 100% certain in discussion.",
+                "ja": "\"I'm still thinking this through\" を使えば、100%の確信がなくてもプレッシャーなく発言できます。",
+                "ne": "\"I'm still thinking this through\" ले शतप्रतिशत पक्का नभए पनि ढुक्कसँग बोल्न सजिलो बनाउँछ।",
+                "zh": "\"I'm still thinking this through\" 能卸下“必须百分百确定才敢开口”的心理负担。",
+                "ko": "\"I'm still thinking this through\"라고 먼저 말하면 정답을 말해야 한다는 부담 없이 편하게 참여할 수 있어요."
+              }
+            },
+            {
+              "id": "l79-cl-7",
+              "situation": {
+                "en": "Coordinating peer review & discussion board posts",
+                "ja": "クラスメイトと相互添削や掲示板の課題を相談する",
+                "ne": "सहपाठीसँग पियर रिभ्यु र छलफल मञ्चको काम मिलाउँदा",
+                "zh": "与同学约定同伴互评或跟进线上讨论区发帖",
+                "ko": "동기와 동료 평가·토론 게시판 과제 상의하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "With classmates",
+                "ja": "同級生への声がけ",
+                "ne": "सहपाठीलाई भन्दा",
+                "zh": "问同学",
+                "ko": "동기에게 묻기"
+              },
+              "replyRole": {
+                "en": "Helpful reply",
+                "ja": "返事",
+                "ne": "जवाफ",
+                "zh": "回应",
+                "ko": "대답"
+              },
+              "prompts": [
+                {
+                  "id": "l79-p-12",
+                  "en": "Want to swap drafts for peer review before Thursday?",
+                  "spokenText": "Want to swap drafts for peer review before Thursday?",
+                  "meaning": {
+                    "en": "Coordinating peer review & discussion board posts",
+                    "ja": "木曜の前に相互添削（peer review）で下書きを交換しない？",
+                    "ne": "बिहीबारअघि पियर रिभ्युका लागि ड्राफ्ट साटासाट गर्ने हो?",
+                    "zh": "周四前要不要互相交换初稿做一下同伴互评？",
+                    "ko": "목요일 전에 동료 평가용으로 초안 바꿔 볼래?"
+                  }
+                },
+                {
+                  "id": "l79-p-13",
+                  "en": "Did you already post on the discussion board this week?",
+                  "spokenText": "Did you already post on the discussion board this week?",
+                  "meaning": {
+                    "en": "Coordinating peer review & discussion board posts",
+                    "ja": "今週のオンライン掲示板、もう投稿した？",
+                    "ne": "यो हप्ताको छलफल मञ्चमा पोस्ट गरिसक्यौ?",
+                    "zh": "你这周在线上讨论区发帖了吗？",
+                    "ko": "이번 주 토론 게시판에 벌써 글 올렸어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l79-r-13",
+                  "en": "Yes! Let's trade right after class outside the lecture hall.",
+                  "spokenText": "Yes! Let's trade right after class outside the lecture hall.",
+                  "meaning": {
+                    "en": "Coordinating peer review & discussion board posts",
+                    "ja": "うん！授業が終わったら大講義室の外ですぐ交換しよう。",
+                    "ne": "अँ! कक्षा सकिनेबित्तिकै लेक्चर हलबाहिर साटौँला।",
+                    "zh": "好呀！下课后就在大阶梯教室外面交换吧。",
+                    "ko": "응! 수업 끝나자마자 대형 강의실 밖에서 바로 바꾸자."
+                  }
+                },
+                {
+                  "id": "l79-r-14",
+                  "en": "Yeah, just posted mine - my lab partner read it over too.",
+                  "spokenText": "Yeah, just posted mine, my lab partner read it over too.",
+                  "meaning": {
+                    "en": "Coordinating peer review & discussion board posts",
+                    "ja": "うん、ちょうど今投稿したところ。実験パートナーにも見てもらったよ。",
+                    "ne": "अँ, भर्खरै पोस्ट गरेँ - मेरो ल्याब पार्टनरले पनि हेरिदियो।",
+                    "zh": "发了，刚传上去，我实验搭档也帮我看了一遍。",
+                    "ko": "응, 방금 올렸어. 실험 파트너도 같이 봐줬거든."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Swapping drafts with a classmate or lab partner catches unclear sections long before grading.",
+                "ja": "クラスメイトや実験パートナーと下書きを読み合うと、採点前にわかりにくい箇所をすぐ直せます。",
+                "ne": "साथी वा ल्याब पार्टनरसँग ड्राफ्ट साट्दा मूल्यांकनअघि नै अस्पष्ट भागहरू सुधार्न सजिलो हुन्छ।",
+                "zh": "和同学或实验搭档互看初稿，能在老师打分前提前揪出表达不清的地方。",
+                "ko": "동기나 실험 파트너와 초안을 미리 읽어 주면 채점 전에 어색한 부분을 쉽게 고칠 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l79-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Evening Seminar: Raju and Sam Debate the Case Study",
+            "ja": "夕方のゼミ：ラジュとサムがケーススタディを議論する",
+            "ne": "साँझको सेमिनार: राजु र साम केस स्टडीमाथि छलफल गर्दा",
+            "zh": "晚间研讨课：拉朱和山姆讨论商业案例",
+            "ko": "저녁 세미나: 라주와 샘이 사례 연구 토론하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Later that afternoon in the seminar room. Remembering the participation rules from the syllabus, Raju speaks up during the case study debate right after Sam makes a point.",
+            "ja": "その日の夕方、ゼミの教室にて。シラバスに書かれていた平常点のルールを思い出しながら、ラジュはサムの発言に続いてケーススタディの議論に加わります。",
+            "ne": "त्यही साँझ सेमिनार कोठामा। सिलबसमा लेखिएको सहभागिता नियम सम्झँदै, राजुले सामको कुरामा जोडेर केस स्टडी छलफलमा भाग लिन्छन्।",
+            "zh": "当天傍晚在研讨课教室里。想起教学大纲里的课堂参与分要求，拉朱在山姆发言后顺势接话，加入案例讨论。",
+            "ko": "그날 저녁 세미나 강의실에서. 강의계획서에 있던 수업 참여 점수 기준을 떠올리며, 라주는 샘의 발언에 이어 사례 연구 토론에 적극적으로 참여합니다."
+          },
+          "turns": [
+            {
+              "id": "l79-c2-t1",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Honestly, their app pricing felt super confusing for new users.",
+              "spokenText": "Honestly, their app pricing felt super confusing for new users.",
+              "highlights": [],
+              "meaning": {
+                "en": "Honestly, their app pricing felt super confusing for new users.",
+                "ja": "正直、あのアプリの料金体系は新規ユーザーにはすごくわかりにくかったです。",
+                "ne": "साँच्चै भन्नुपर्दा, नयाँ प्रयोगकर्ताका लागि उनीहरूको मूल्य सूची निकै अलमल खालको थियो।",
+                "zh": "说实话，他们 App 的定价对新用户来说太让人摸不着头脑了。",
+                "ko": "솔직히 신규 사용자 입장에서는 앱 요금제가 너무 헷갈렸던 것 같아요."
+              }
+            },
+            {
+              "id": "l79-c2-t2",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "To piggyback on that, they launched right during finals week.",
+              "spokenText": "To piggyback on that, they launched right during finals week.",
+              "highlights": [
+                "To piggyback on that"
+              ],
+              "meaning": {
+                "en": "To piggyback on that, they launched right during finals week.",
+                "ja": "今の話に乗っかると、ちょうど期末試験の週にリリースしたのも痛かったですよね。",
+                "ne": "त्यसैमा अलि थप्दा, उनीहरूले ठीक फाइनल परीक्षाकै हप्तामा लन्च गरे नि।",
+                "zh": "接着那一点补充，他们还偏偏挑在期末考试周上线。",
+                "ko": "방금 이야기에 조금 보태자면, 하필 기말고사 주간에 출시한 것도 컸어요."
+              }
+            },
+            {
+              "id": "l79-c2-t3",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "True! Though their campus ads still got tons of clicks.",
+              "spokenText": "True! Though their campus ads still got tons of clicks.",
+              "highlights": [],
+              "meaning": {
+                "en": "True! Though their campus ads still got tons of clicks.",
+                "ja": "確かに！ただ、学内広告自体はかなりクリックされていましたよね。",
+                "ne": "हो त! हुन त क्याम्पसको विज्ञापनमा क्लिक चाहिँ प्रशस्तै आएको थियो।",
+                "zh": "确实！不过他们的校园广告点击量倒是挺高的。",
+                "ko": "맞아요! 그래도 캠퍼스 광고 자체는 클릭 수가 엄청 나왔잖아요."
+              }
+            },
+            {
+              "id": "l79-c2-t4",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "I had a slightly different take on the article - signup friction sank them.",
+              "spokenText": "I had a slightly different take on the article, signup friction sank them.",
+              "highlights": [
+                "I had a slightly different take on the article"
+              ],
+              "meaning": {
+                "en": "I had a slightly different take on the article - signup friction sank them.",
+                "ja": "私はその記事を少し違う見方で読んでいて、登録の手間が敗因かなと思いました。",
+                "ne": "यो लेखमा मेरो बुझाइ अलि फरक रह्यो - साइन-अपको झन्झटले नै उनीहरूलाई डुबायो।",
+                "zh": "我对这篇文章有一点不同看法，是繁琐的注册流程拖垮了他们。",
+                "ko": "저는 그 글을 조금 다르게 봤는데요, 가입 절차가 복잡했던 게 패인 같아요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l79-vc-1",
+      "en": "Check the syllabus first for the attendance policy.",
+      "spokenText": "Check the syllabus first for the attendance policy.",
+      "practiceKind": "vocab",
+      "vocabWord": "syllabus",
+      "vocabWordSpoken": "syllabus",
+      "vocabShortGloss": {
+        "ja": "シラバス（計画書）",
+        "ne": "कोर्स विवरण",
+        "zh": "教学大纲",
+        "ko": "강의계획서"
+      },
+      "vocabMeaningEn": "the master course overview listing weekly readings, deadlines, and grading rules",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "syllabus",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Syllabi & Class Words",
+        "ja": "シラバス・授業単語",
+        "ne": "सिलबस र कक्षा शब्द",
+        "zh": "大纲与课堂词汇",
+        "ko": "강의계획서·수업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: syllabus",
+        "ja": "重要単語：syllabus",
+        "ne": "मुख्य शब्द: syllabus",
+        "zh": "核心词汇：syllabus",
+        "ko": "핵심 단어: syllabus"
+      },
+      "meaning": {
+        "en": "the master course overview listing weekly readings, deadlines, and grading rules",
+        "ja": "毎週の課題文献や締切、成績評価ルールをまとめた授業計画書（シラバス）",
+        "ne": "साप्ताहिक अध्ययन सामग्री, म्याद र मूल्यांकन नियम समेटिएको मुख्य कोर्स विवरण",
+        "zh": "列出每周阅读材料、截止日期与评分规则的课程教学大纲",
+        "ko": "주차별 리딩, 마감일, 성적 평가 기준을 정리한 강의계획서"
+      },
+      "scene": "classroom-campus",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-vc-2",
+      "en": "According to the rubric, clear examples are worth 25 points.",
+      "spokenText": "According to the rubric, clear examples are worth twenty five points.",
+      "practiceKind": "vocab",
+      "vocabWord": "rubric",
+      "vocabWordSpoken": "rubric",
+      "vocabShortGloss": {
+        "ja": "採点基準表",
+        "ne": "मूल्यांकन सूची",
+        "zh": "评分细则表",
+        "ko": "채점 기준표"
+      },
+      "vocabMeaningEn": "the point-by-point grading checklist showing how an assignment is scored",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "rubric",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Syllabi & Class Words",
+        "ja": "シラバス・授業単語",
+        "ne": "सिलबस र कक्षा शब्द",
+        "zh": "大纲与课堂词汇",
+        "ko": "강의계획서·수업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: rubric",
+        "ja": "重要単語：rubric",
+        "ne": "मुख्य शब्द: rubric",
+        "zh": "核心词汇：rubric",
+        "ko": "핵심 단어: rubric"
+      },
+      "meaning": {
+        "en": "the point-by-point grading checklist showing how an assignment is scored",
+        "ja": "課題がどの項目で何点評価されるかを示した採点基準表",
+        "ne": "कुनै असाइनमेन्टमा कुन बुँदामा कति नम्बर दिइन्छ भनी देखाउने मूल्यांकन सूची",
+        "zh": "逐项列出作业得分点与分值的评分细则表",
+        "ko": "과제의 항목별 배점과 평가 기준을 구체적으로 적은 채점 기준표"
+      },
+      "scene": "classroom-campus",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-vc-3",
+      "en": "Upload your PDF to Canvas before 11:59 PM.",
+      "spokenText": "Upload your P D F to Canvas before eleven fifty nine P M.",
+      "practiceKind": "vocab",
+      "vocabWord": "Canvas",
+      "vocabWordSpoken": "Canvas",
+      "vocabShortGloss": {
+        "ja": "授業ポータル",
+        "ne": "कोर्स पोर्टल",
+        "zh": "课程平台",
+        "ko": "학습 포털"
+      },
+      "vocabMeaningEn": "a widely used online course portal for readings, slides, uploads, and grades",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "Canvas",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Syllabi & Class Words",
+        "ja": "シラバス・授業単語",
+        "ne": "सिलबस र कक्षा शब्द",
+        "zh": "大纲与课堂词汇",
+        "ko": "강의계획서·수업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: Canvas",
+        "ja": "重要単語：Canvas",
+        "ne": "मुख्य शब्द: Canvas",
+        "zh": "核心词汇：Canvas",
+        "ko": "핵심 단어: Canvas"
+      },
+      "meaning": {
+        "en": "a widely used online course portal for readings, slides, uploads, and grades",
+        "ja": "資料配布、連絡、課題提出、成績確認に広く使われるオンライン授業ポータル",
+        "ne": "पढ्ने सामग्री, सूचना, असाइनमेन्ट अपलोड र नतिजा हेर्न व्यापक प्रयोग हुने अनलाइन पोर्टल",
+        "zh": "广泛用于查看资料、课件、提交作业和查分的在线课程平台",
+        "ko": "강의 자료, 공지, 과제 제출, 성적 확인에 널리 쓰이는 온라인 학습 포털"
+      },
+      "scene": "classroom-campus",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-vp-4",
+      "en": "Post two comments on the discussion board by Friday.",
+      "spokenText": "Post two comments on the discussion board by Friday.",
+      "practiceKind": "vocab",
+      "vocabWord": "discussion board",
+      "vocabWordSpoken": "discussion board",
+      "vocabShortGloss": {
+        "ja": "オンライン掲示板",
+        "ne": "छलफल मञ्च",
+        "zh": "线上讨论区",
+        "ko": "토론 게시판"
+      },
+      "vocabMeaningEn": "the online class forum where students post weekly reflections and reply to classmates",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "discussion board",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Syllabi & Class Words",
+        "ja": "シラバス・授業単語",
+        "ne": "सिलबस र कक्षा शब्द",
+        "zh": "大纲与课堂词汇",
+        "ko": "강의계획서·수업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: discussion board",
+        "ja": "重要単語：discussion board",
+        "ne": "मुख्य शब्द: discussion board",
+        "zh": "核心词汇：discussion board",
+        "ko": "핵심 단어: discussion board"
+      },
+      "meaning": {
+        "en": "the online class forum where students post weekly reflections and reply to classmates",
+        "ja": "毎週の課題コメントを投稿し、同級生の投稿に返信する授業サイトの掲示板",
+        "ne": "विद्यार्थीहरूले साप्ताहिक विचार पोस्ट गर्ने र साथीको लेखमा टिप्पणी गर्ने अनलाइन मञ्च",
+        "zh": "课程平台上供学生每周发帖思考并回复同学的线上讨论区",
+        "ko": "학생들이 매주 짧은 글을 올리고 동기 글에 댓글을 다는 온라인 토론 게시판"
+      },
+      "scene": "classroom-campus",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-vc-4",
+      "en": "Speaking up once a week locks in your participation grade.",
+      "spokenText": "Speaking up once a week locks in your participation grade.",
+      "practiceKind": "vocab",
+      "vocabWord": "participation",
+      "vocabWordSpoken": "participation",
+      "vocabShortGloss": {
+        "ja": "平常点・発言参加",
+        "ne": "कक्षा सहभागिता",
+        "zh": "课堂参与分",
+        "ko": "수업 참여"
+      },
+      "vocabMeaningEn": "speaking up and engaging in class discussions to earn part of your course grade",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "participation",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Syllabi & Class Words",
+        "ja": "シラバス・授業単語",
+        "ne": "सिलबस र कक्षा शब्द",
+        "zh": "大纲与课堂词汇",
+        "ko": "강의계획서·수업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: participation",
+        "ja": "重要単語：participation",
+        "ne": "मुख्य शब्द: participation",
+        "zh": "核心词汇：participation",
+        "ko": "핵심 단어: participation"
+      },
+      "meaning": {
+        "en": "speaking up and engaging in class discussions to earn part of your course grade",
+        "ja": "授業中の発言や議論への積極的な参加（成績の一部である平常点）",
+        "ne": "कक्षामा बोलेर र छलफलमा सक्रिय भएर पाइने सहभागिता मूल्यांकन",
+        "zh": "在课堂上主动发言并参与互动以获取相应平时成绩分",
+        "ko": "수업 중 발언하고 토론에 적극 참여해 얻는 참여 평가 점수"
+      },
+      "scene": "classroom-campus",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-vp-6",
+      "en": "Bring two printed copies for peer review on Thursday.",
+      "spokenText": "Bring two printed copies for peer review on Thursday.",
+      "practiceKind": "vocab",
+      "vocabWord": "peer review",
+      "vocabWordSpoken": "peer review",
+      "vocabShortGloss": {
+        "ja": "学生同士の添削",
+        "ne": "सहपाठी समीक्षा",
+        "zh": "同伴互评",
+        "ko": "동료 평가"
+      },
+      "vocabMeaningEn": "reading a classmate's draft and trading helpful feedback before final submission",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "peer review",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Syllabi & Class Words",
+        "ja": "シラバス・授業単語",
+        "ne": "सिलबस र कक्षा शब्द",
+        "zh": "大纲与课堂词汇",
+        "ko": "강의계획서·수업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: peer review",
+        "ja": "重要単語：peer review",
+        "ne": "मुख्य शब्द: peer review",
+        "zh": "核心词汇：peer review",
+        "ko": "핵심 단어: peer review"
+      },
+      "meaning": {
+        "en": "reading a classmate's draft and trading helpful feedback before final submission",
+        "ja": "提出前にクラスメイト同士で下書きを読み合い、改善のフィードバックを出し合うこと",
+        "ne": "अन्तिम म्यादअघि सहपाठीहरूको ड्राफ्ट पढेर उपयोगी सुझाव आदानप्रदान गर्ने प्रक्रिया",
+        "zh": "交稿前同学之间互读初稿并给出修改建议的同伴互评",
+        "ko": "최종 제출 전에 동기들과 초안을 바꿔 읽고 피드백을 주고받는 활동"
+      },
+      "scene": "classroom-campus",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-vp-7",
+      "en": "Email the TA if you have a rubric question.",
+      "spokenText": "Email the T A if you have a rubric question.",
+      "practiceKind": "vocab",
+      "vocabWord": "TA",
+      "vocabWordSpoken": "T A",
+      "vocabShortGloss": {
+        "ja": "ティーチング助手",
+        "ne": "शिक्षण सहायक",
+        "zh": "助教",
+        "ko": "수업 조교"
+      },
+      "vocabMeaningEn": "a graduate student who runs small discussion sections, labs, office hours, and grading",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "TA",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Syllabi & Class Words",
+        "ja": "シラバス・授業単語",
+        "ne": "सिलबस र कक्षा शब्द",
+        "zh": "大纲与课堂词汇",
+        "ko": "강의계획서·수업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: TA",
+        "ja": "重要単語：TA",
+        "ne": "मुख्य शब्द: TA",
+        "zh": "核心词汇：TA",
+        "ko": "핵심 단어: TA"
+      },
+      "meaning": {
+        "en": "a graduate student who runs small discussion sections, labs, office hours, and grading",
+        "ja": "ディスカッション授業や実習、質問対応、採点を担当する大学院生の教育補助員",
+        "ne": "साना डिस्कसन कक्षा, ल्याब, अफिस आवर र कपी जाँच सम्हाल्ने स्नातकोत्तर शिक्षण सहायक",
+        "zh": "负责带领小班讨论课、实验课、答疑和批改作业的研究生助教",
+        "ko": "분반 토론, 실험 수업, 질문 상담과 채점을 담당하는 대학원생 조교"
+      },
+      "scene": "classroom-campus",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-vp-8",
+      "en": "My lab partner and I split the data charts.",
+      "spokenText": "My lab partner and I split the data charts.",
+      "practiceKind": "vocab",
+      "vocabWord": "lab partner",
+      "vocabWordSpoken": "lab partner",
+      "vocabShortGloss": {
+        "ja": "実験ペア相手",
+        "ne": "ल्याब पार्टनर",
+        "zh": "实验搭档",
+        "ko": "실험 파트너"
+      },
+      "vocabMeaningEn": "a classmate paired with you to run experiments and write up shared reports",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "lab partner",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Syllabi & Class Words",
+        "ja": "シラバス・授業単語",
+        "ne": "सिलबस र कक्षा शब्द",
+        "zh": "大纲与课堂词汇",
+        "ko": "강의계획서·수업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: lab partner",
+        "ja": "重要単語：lab partner",
+        "ne": "मुख्य शब्द: lab partner",
+        "zh": "核心词汇：lab partner",
+        "ko": "핵심 단어: lab partner"
+      },
+      "meaning": {
+        "en": "a classmate paired with you to run experiments and write up shared reports",
+        "ja": "理科の実習や演習でペアを組み、実験やレポートを一緒に進める相手",
+        "ne": "ल्याबमा सँगै प्रयोग गर्न र रिपोर्ट तयार पार्न जोडी बनाइएको सहपाठी",
+        "zh": "在实验课上与你搭档完成实验操作和报告的同学",
+        "ko": "실험·실습 수업에서 짝을 이루어 함께 과제를 수행하는 파트너"
+      },
+      "scene": "classroom-campus",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-vp-9",
+      "en": "Meet me outside the lecture hall five minutes early.",
+      "spokenText": "Meet me outside the lecture hall five minutes early.",
+      "practiceKind": "vocab",
+      "vocabWord": "lecture hall",
+      "vocabWordSpoken": "lecture hall",
+      "vocabShortGloss": {
+        "ja": "大講義室",
+        "ne": "ठूलो लेक्चर हल",
+        "zh": "大阶梯教室",
+        "ko": "대형 강의실"
+      },
+      "vocabMeaningEn": "a large sloped auditorium where big college intro classes meet",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "lecture hall",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Syllabi & Class Words",
+        "ja": "シラバス・授業単語",
+        "ne": "सिलबस र कक्षा शब्द",
+        "zh": "大纲与课堂词汇",
+        "ko": "강의계획서·수업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: lecture hall",
+        "ja": "重要単語：lecture hall",
+        "ne": "मुख्य शब्द: lecture hall",
+        "zh": "核心词汇：lecture hall",
+        "ko": "핵심 단어: lecture hall"
+      },
+      "meaning": {
+        "en": "a large sloped auditorium where big college intro classes meet",
+        "ja": "大人数向けの基礎講義などが行われる階段状の大講堂・大教室",
+        "ne": "धेरै विद्यार्थी अटाउने कलेजको ठूलो भिरालो कक्षाकोठा",
+        "zh": "容纳大批学生上大课的大型阶梯教室",
+        "ko": "대규모 교양·전공 강의가 열리는 큰 계단식 강의실"
+      },
+      "scene": "classroom-campus",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-vp-10",
+      "en": "They take attendance right at the start of section.",
+      "spokenText": "They take attendance right at the start of section.",
+      "practiceKind": "vocab",
+      "vocabWord": "attendance",
+      "vocabWordSpoken": "attendance",
+      "vocabShortGloss": {
+        "ja": "出席",
+        "ne": "उपस्थिति",
+        "zh": "出勤率/考勤",
+        "ko": "출석"
+      },
+      "vocabMeaningEn": "showing up to class on time, which often affects your final course grade",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "attendance",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Syllabi & Class Words",
+        "ja": "シラバス・授業単語",
+        "ne": "सिलबस र कक्षा शब्द",
+        "zh": "大纲与课堂词汇",
+        "ko": "강의계획서·수업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: attendance",
+        "ja": "重要単語：attendance",
+        "ne": "मुख्य शब्द: attendance",
+        "zh": "核心词汇：attendance",
+        "ko": "핵심 단어: attendance"
+      },
+      "meaning": {
+        "en": "showing up to class on time, which often affects your final course grade",
+        "ja": "授業に出席すること（成績評価や減点規定に関わることが多い）",
+        "ne": "समयमै कक्षामा उपस्थित हुनु, जसले प्रायः अन्तिम ग्रेडमा असर पार्छ",
+        "zh": "按时到课出勤，通常会直接影响课程总评成绩",
+        "ko": "제시간에 수업에 출석하는 것 (최종 성적에 반영되는 경우가 많음)"
+      },
+      "scene": "classroom-campus",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-p-1",
+      "en": "Quick question on that - does that apply to both case studies?",
+      "spokenText": "Quick question on that, does that apply to both case studies?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good catch - yes, apply that framework to both.",
+        "spokenText": "Good catch, yes, apply that framework to both."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "Asking a quick clarifying question mid-lecture - Starting with \"Quick question on that\" signals your question will take 10 seconds, keeping lecture moving.",
+        "ja": "講義の途中で手短に確認質問をする（\"Quick question on that\" で始めると「10秒で終わる質問」と伝わるので、講義の流れを止めずに聞けます。）",
+        "ne": "लेक्चरकै बीचमा छोटो स्पष्टताको प्रश्न सोध्दा (\"Quick question on that\" बाट थाल्दा तपाईंको प्रश्न १० सेकेन्डमै सकिन्छ भन्ने संकेत मिल्छ।)",
+        "zh": "讲课中途快速提出确认问题（用 \"Quick question on that\" 开头能表明问题简短，不会打断讲课节奏。）",
+        "ko": "강의 도중 짧게 핵심 질문하기 (\"Quick question on that\"으로 시작하면 짧은 질문임을 알려 수업 흐름을 끊지 않아요.)"
+      },
+      "meaning": {
+        "en": "Asking a quick clarifying question mid-lecture",
+        "ja": "そこについて1点だけ質問です。それは両方のケーススタディに当てはまりますか？",
+        "ne": "त्यसमा एउटा छोटो प्रश्न - के त्यो दुवै केस स्टडीमा लागू हुन्छ?",
+        "zh": "就那一点快速问一下，这适用于两个案例分析吗？",
+        "ko": "그 부분에 짧게 질문 있는데요, 두 사례 연구 모두에 해당하나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 89,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l79-p-2",
+      "en": "Sorry, could you clarify what you mean by...?",
+      "spokenText": "Sorry, could you clarify what you mean by...?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good catch - yes, apply that framework to both.",
+        "spokenText": "Good catch, yes, apply that framework to both."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "Asking a quick clarifying question mid-lecture - Starting with \"Quick question on that\" signals your question will take 10 seconds, keeping lecture moving.",
+        "ja": "講義の途中で手短に確認質問をする（\"Quick question on that\" で始めると「10秒で終わる質問」と伝わるので、講義の流れを止めずに聞けます。）",
+        "ne": "लेक्चरकै बीचमा छोटो स्पष्टताको प्रश्न सोध्दा (\"Quick question on that\" बाट थाल्दा तपाईंको प्रश्न १० सेकेन्डमै सकिन्छ भन्ने संकेत मिल्छ।)",
+        "zh": "讲课中途快速提出确认问题（用 \"Quick question on that\" 开头能表明问题简短，不会打断讲课节奏。）",
+        "ko": "강의 도중 짧게 핵심 질문하기 (\"Quick question on that\"으로 시작하면 짧은 질문임을 알려 수업 흐름을 끊지 않아요.)"
+      },
+      "meaning": {
+        "en": "Asking a quick clarifying question mid-lecture",
+        "ja": "すみません、〜というのはどういう意味か少し補足していただけますか？",
+        "ne": "माफ गर्नुहोस्, ... भन्नाले के भन्न खोज्नुभएको हो, अलि स्पष्ट पारिदिनुहुन्छ कि?",
+        "zh": "不好意思，您说的……具体是指什么，能再解释一下吗？",
+        "ko": "죄송하지만, ...라고 하신 게 어떤 의미인지 조금 더 설명해 주실 수 있나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 90,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l79-r-1",
+      "en": "Good catch - yes, apply that framework to both.",
+      "spokenText": "Good catch, yes, apply that framework to both.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "When someone says \"Quick question on that - does that apply to both case studies?\" (Starting with \"Quick question on that\" signals your question will take 10 seconds, keeping lecture moving.)",
+        "ja": "「Quick question on that - does that apply to both case studies?」と言われたときの返事（\"Quick question on that\" で始めると「10秒で終わる質問」と伝わるので、講義の流れを止めずに聞けます。）",
+        "ne": "\"Quick question on that - does that apply to both case studies?\" भन्दा फर्काउने जवाफ (\"Quick question on that\" बाट थाल्दा तपाईंको प्रश्न १० सेकेन्डमै सकिन्छ भन्ने संकेत मिल्छ।)",
+        "zh": "当对方说“Quick question on that - does that apply to both case studies?”时的回应（用 \"Quick question on that\" 开头能表明问题简短，不会打断讲课节奏。）",
+        "ko": "\"Quick question on that - does that apply to both case studies?\"라고 말을 걸어왔을 때의 대답 (\"Quick question on that\"으로 시작하면 짧은 질문임을 알려 수업 흐름을 끊지 않아요.)"
+      },
+      "meaning": {
+        "en": "Asking a quick clarifying question mid-lecture",
+        "ja": "いいところに気づきましたね。はい、両方にその枠組みを使ってください。",
+        "ne": "राम्रो प्रश्न - अँ, त्यो तरिका दुवैमा लागू गर्नुहोस्।",
+        "zh": "问得好，对，两个案例都要用那个分析框架。",
+        "ko": "좋은 질문이에요, 네 두 가지 모두에 적용하면 됩니다."
+      },
+      "scene": "classroom-campus",
+      "seed": 91,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l79-r-2",
+      "en": "Sure! Let me give a quick example.",
+      "spokenText": "Sure! Let me give a quick example.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "When someone says \"Quick question on that - does that apply to both case studies?\" (Starting with \"Quick question on that\" signals your question will take 10 seconds, keeping lecture moving.)",
+        "ja": "「Quick question on that - does that apply to both case studies?」と言われたときの返事（\"Quick question on that\" で始めると「10秒で終わる質問」と伝わるので、講義の流れを止めずに聞けます。）",
+        "ne": "\"Quick question on that - does that apply to both case studies?\" भन्दा फर्काउने जवाफ (\"Quick question on that\" बाट थाल्दा तपाईंको प्रश्न १० सेकेन्डमै सकिन्छ भन्ने संकेत मिल्छ।)",
+        "zh": "当对方说“Quick question on that - does that apply to both case studies?”时的回应（用 \"Quick question on that\" 开头能表明问题简短，不会打断讲课节奏。）",
+        "ko": "\"Quick question on that - does that apply to both case studies?\"라고 말을 걸어왔을 때의 대답 (\"Quick question on that\"으로 시작하면 짧은 질문임을 알려 수업 흐름을 끊지 않아요.)"
+      },
+      "meaning": {
+        "en": "Asking a quick clarifying question mid-lecture",
+        "ja": "もちろんです！具体例をひとつ挙げますね。",
+        "ne": "हुन्छ नि! म एउटा छोटो उदाहरण दिन्छु।",
+        "zh": "当然！我举个简单的例子说明一下。",
+        "ko": "물론이죠! 간단한 예시를 하나 들어 드릴게요."
+      },
+      "scene": "classroom-campus",
+      "seed": 92,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l79-p-3",
+      "en": "Everything you need for the term is up on Canvas.",
+      "spokenText": "Everything you need for the term is up on Canvas.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it - I'll check the page tonight.",
+        "spokenText": "Got it, I'll check the page tonight."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "Checking Canvas updates & rubric checklists - Checking the rubric and file format early prevents silly formatting deductions.",
+        "ja": "Canvas への掲載やルーブリック（採点基準）の案内を受け取る（採点基準表とPDFなどの指定形式を先に確認しておくと、もったいない減点を防げます。）",
+        "ne": "क्यान्भासको सामग्री र रुब्रिकबारे सोधपुछ गर्दा (रुब्रिक र फाइल फर्म्याट पहिले नै पक्का गर्दा सामान्य गल्तीले नम्बर काटिँदैन।)",
+        "zh": "确认 Canvas 上传与评分细则表要求（提前问清评分表位置和文件格式要求，避免白白丢掉格式分。）",
+        "ko": "캔버스 업로드와 채점 기준표 안내에 답하기 (채점 기준표 위치와 파일 형식을 미리 확인해 두면 억울한 감점을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking Canvas updates & rubric checklists",
+        "ja": "今学期に必要なものはすべて Canvas に上がっています。",
+        "ne": "यो सेमेस्टरका लागि चाहिने सबै सामग्री क्यान्भासमा राखिएको छ।",
+        "zh": "这学期需要的所有资料都已经传到 Canvas 上了。",
+        "ko": "이번 학기에 필요한 모든 자료는 캔버스에 올라와 있습니다."
+      },
+      "scene": "classroom-campus",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-p-4",
+      "en": "Make sure you check the rubric before you submit.",
+      "spokenText": "Make sure you check the rubric before you submit.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it - I'll check the page tonight.",
+        "spokenText": "Got it, I'll check the page tonight."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "Checking Canvas updates & rubric checklists - Checking the rubric and file format early prevents silly formatting deductions.",
+        "ja": "Canvas への掲載やルーブリック（採点基準）の案内を受け取る（採点基準表とPDFなどの指定形式を先に確認しておくと、もったいない減点を防げます。）",
+        "ne": "क्यान्भासको सामग्री र रुब्रिकबारे सोधपुछ गर्दा (रुब्रिक र फाइल फर्म्याट पहिले नै पक्का गर्दा सामान्य गल्तीले नम्बर काटिँदैन।)",
+        "zh": "确认 Canvas 上传与评分细则表要求（提前问清评分表位置和文件格式要求，避免白白丢掉格式分。）",
+        "ko": "캔버스 업로드와 채점 기준표 안내에 답하기 (채점 기준표 위치와 파일 형식을 미리 확인해 두면 억울한 감점을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking Canvas updates & rubric checklists",
+        "ja": "提出する前に、必ず採点基準表（rubric）を確認してくださいね。",
+        "ne": "बुझाउनुअघि रुब्रिक (मूल्यांकन मापदण्ड) चाहिँ पक्कै हेर्नुहोला।",
+        "zh": "提交作业前一定要先核对一下评分细则表。",
+        "ko": "제출하기 전에 꼭 채점 기준표(루브릭)를 확인하세요."
+      },
+      "scene": "classroom-campus",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-r-3",
+      "en": "Got it - I'll check the page tonight.",
+      "spokenText": "Got it, I'll check the page tonight.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "When someone says \"Everything you need for the term is up on Canvas.\" (Checking the rubric and file format early prevents silly formatting deductions.)",
+        "ja": "「Everything you need for the term is up on Canvas.」と言われたときの返事（採点基準表とPDFなどの指定形式を先に確認しておくと、もったいない減点を防げます。）",
+        "ne": "\"Everything you need for the term is up on Canvas.\" भन्दा फर्काउने जवाफ (रुब्रिक र फाइल फर्म्याट पहिले नै पक्का गर्दा सामान्य गल्तीले नम्बर काटिँदैन।)",
+        "zh": "当对方说“Everything you need for the term is up on Canvas.”时的回应（提前问清评分表位置和文件格式要求，避免白白丢掉格式分。）",
+        "ko": "\"Everything you need for the term is up on Canvas.\"라고 말을 걸어왔을 때의 대답 (채점 기준표 위치와 파일 형식을 미리 확인해 두면 억울한 감점을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking Canvas updates & rubric checklists",
+        "ja": "わかりました、今夜ページを確認してみます。",
+        "ne": "बुझेँ - म आज राति पेज हेर्छु।",
+        "zh": "明白了，我今晚去看看页面。",
+        "ko": "네, 오늘 밤에 페이지 확인해 볼게요."
+      },
+      "scene": "classroom-campus",
+      "seed": 95,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-r-4",
+      "en": "Will do - is the rubric posted with the prompt?",
+      "spokenText": "Will do, is the rubric posted with the prompt?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "When someone says \"Everything you need for the term is up on Canvas.\" (Checking the rubric and file format early prevents silly formatting deductions.)",
+        "ja": "「Everything you need for the term is up on Canvas.」と言われたときの返事（採点基準表とPDFなどの指定形式を先に確認しておくと、もったいない減点を防げます。）",
+        "ne": "\"Everything you need for the term is up on Canvas.\" भन्दा फर्काउने जवाफ (रुब्रिक र फाइल फर्म्याट पहिले नै पक्का गर्दा सामान्य गल्तीले नम्बर काटिँदैन।)",
+        "zh": "当对方说“Everything you need for the term is up on Canvas.”时的回应（提前问清评分表位置和文件格式要求，避免白白丢掉格式分。）",
+        "ko": "\"Everything you need for the term is up on Canvas.\"라고 말을 걸어왔을 때의 대답 (채점 기준표 위치와 파일 형식을 미리 확인해 두면 억울한 감점을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking Canvas updates & rubric checklists",
+        "ja": "承知しました。採点基準表は課題の案内と一緒に載っていますか？",
+        "ne": "हुन्छ - के रुब्रिक पनि प्रश्नसँगै पोस्ट गरिएको छ?",
+        "zh": "好的，请问评分细则表是和题目说明发在一起吗？",
+        "ko": "네, 알겠습니다. 채점 기준표도 과제 안내문이랑 같이 올라와 있나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 96,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-r-5",
+      "en": "Do we submit as a PDF on Canvas by midnight?",
+      "spokenText": "Do we submit as a P D F on Canvas by midnight?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "When someone says \"Everything you need for the term is up on Canvas.\" (Checking the rubric and file format early prevents silly formatting deductions.)",
+        "ja": "「Everything you need for the term is up on Canvas.」と言われたときの返事（採点基準表とPDFなどの指定形式を先に確認しておくと、もったいない減点を防げます。）",
+        "ne": "\"Everything you need for the term is up on Canvas.\" भन्दा फर्काउने जवाफ (रुब्रिक र फाइल फर्म्याट पहिले नै पक्का गर्दा सामान्य गल्तीले नम्बर काटिँदैन।)",
+        "zh": "当对方说“Everything you need for the term is up on Canvas.”时的回应（提前问清评分表位置和文件格式要求，避免白白丢掉格式分。）",
+        "ko": "\"Everything you need for the term is up on Canvas.\"라고 말을 걸어왔을 때의 대답 (채점 기준표 위치와 파일 형식을 미리 확인해 두면 억울한 감점을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking Canvas updates & rubric checklists",
+        "ja": "深夜0時までに Canvas 上でPDF形式で提出すればよいですか？",
+        "ne": "राति १२ बजेभित्र क्यान्भासमा PDF फाइल बुझाउने हो त?",
+        "zh": "是在午夜十二点前以 PDF 格式提交到 Canvas 吗？",
+        "ko": "자정 전까지 캔버스에 PDF 파일로 제출하면 되나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 97,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-p-5",
+      "en": "Just to double-check, are citations included in the page limit?",
+      "spokenText": "Just to double-check, are citations included in the page limit?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Nope, references don't count! Check the syllabus for attendance rules too.",
+        "spokenText": "Nope, references don't count! Check the syllabus for attendance rules too."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "Double-checking page limits, slides & attendance rules - Check the syllabus before emailing instructors about due dates or attendance, since routine policies live there.",
+        "ja": "ページ制限・スライド共有・出席ルールを念押し確認する（締切や出席・遅刻ルールはまずシラバスに載っているため、メールする前に一度確認するのが鉄則です。）",
+        "ne": "पेज सीमा, स्लाइड सेयर र उपस्थितिका नियम पक्का गर्दा (बुझाउने मिति र उपस्थितिको नियम सिलबसमै हुने भएकाले इमेल गर्नुअघि पहिले सिलबस हेर्नुहोस्।)",
+        "zh": "核实页数限制、课件分享与考勤规定（问截止日期或考勤政策前务必先看教学大纲，常规要求都在里面。）",
+        "ko": "분량 제한, 슬라이드 공유, 출석 규정 재확인하기 (마감일이나 출석 규정은 강의계획서에 먼저 나와 있으니 메일을 보내기 전에 꼭 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Double-checking page limits, slides & attendance rules",
+        "ja": "念のための確認ですが、参考文献リストもページ数制限に含まれますか？",
+        "ne": "पक्का गर्न मात्र सोधेको, के सन्दर्भसूची पनि पेज सीमाभित्रै गनिन्छ?",
+        "zh": "想再确认一下，参考文献也算在页数限制里吗？",
+        "ko": "혹시 몰라 확인차 여쭤보는데, 참고문헌도 분량 제한에 포함되나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-p-6",
+      "en": "Are the slides posted on Canvas, or should we take detailed notes?",
+      "spokenText": "Are the slides posted on Canvas, or should we take detailed notes?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Nope, references don't count! Check the syllabus for attendance rules too.",
+        "spokenText": "Nope, references don't count! Check the syllabus for attendance rules too."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "Double-checking page limits, slides & attendance rules - Check the syllabus before emailing instructors about due dates or attendance, since routine policies live there.",
+        "ja": "ページ制限・スライド共有・出席ルールを念押し確認する（締切や出席・遅刻ルールはまずシラバスに載っているため、メールする前に一度確認するのが鉄則です。）",
+        "ne": "पेज सीमा, स्लाइड सेयर र उपस्थितिका नियम पक्का गर्दा (बुझाउने मिति र उपस्थितिको नियम सिलबसमै हुने भएकाले इमेल गर्नुअघि पहिले सिलबस हेर्नुहोस्।)",
+        "zh": "核实页数限制、课件分享与考勤规定（问截止日期或考勤政策前务必先看教学大纲，常规要求都在里面。）",
+        "ko": "분량 제한, 슬라이드 공유, 출석 규정 재확인하기 (마감일이나 출석 규정은 강의계획서에 먼저 나와 있으니 메일을 보내기 전에 꼭 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Double-checking page limits, slides & attendance rules",
+        "ja": "スライドは Canvas に上がりますか？それとも詳しくノートを取った方がいいですか？",
+        "ne": "के स्लाइडहरू क्यान्भासमा आउँछन्, कि हामीले विस्तृत नोट टिप्नुपर्छ?",
+        "zh": "课件会传到 Canvas 上吗，还是我们需要详细记笔记？",
+        "ko": "슬라이드가 캔버스에 올라오나요, 아니면 저희가 자세하게 필기해 두어야 할까요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-r-6",
+      "en": "Nope, references don't count! Check the syllabus for attendance rules too.",
+      "spokenText": "Nope, references don't count! Check the syllabus for attendance rules too.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "When someone says \"Just to double-check, are citations included in the page limit?\" (Check the syllabus before emailing instructors about due dates or attendance, since routine policies live there.)",
+        "ja": "「Just to double-check, are citations included in the page limit?」と言われたときの返事（締切や出席・遅刻ルールはまずシラバスに載っているため、メールする前に一度確認するのが鉄則です。）",
+        "ne": "\"Just to double-check, are citations included in the page limit?\" भन्दा फर्काउने जवाफ (बुझाउने मिति र उपस्थितिको नियम सिलबसमै हुने भएकाले इमेल गर्नुअघि पहिले सिलबस हेर्नुहोस्।)",
+        "zh": "当对方说“Just to double-check, are citations included in the page limit?”时的回应（问截止日期或考勤政策前务必先看教学大纲，常规要求都在里面。）",
+        "ko": "\"Just to double-check, are citations included in the page limit?\"라고 말을 걸어왔을 때의 대답 (마감일이나 출석 규정은 강의계획서에 먼저 나와 있으니 메일을 보내기 전에 꼭 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Double-checking page limits, slides & attendance rules",
+        "ja": "いいえ、参考文献は別枠ですよ！出席ルールもシラバスを見ておいてくださいね。",
+        "ne": "पर्दैन, सन्दर्भसूची गनिँदैन! उपस्थितिको नियमका लागि सिलबस पनि हेर्नुहोला।",
+        "zh": "不算的，参考文献单列！考勤规则记得也对照一下教学大纲。",
+        "ko": "아니요, 참고문헌은 제외예요! 출석 규정도 강의계획서에서 꼭 확인해 보세요."
+      },
+      "scene": "classroom-campus",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-r-7",
+      "en": "Every slide deck goes right up on Canvas after class.",
+      "spokenText": "Every slide deck goes right up on Canvas after class.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Syllabus & Class Rules",
+        "ja": "シラバスと課題ルール",
+        "ne": "सिलबस र कक्षा नियम",
+        "zh": "大纲与作业规则",
+        "ko": "강의계획서와 과제 기준"
+      },
+      "contextCue": {
+        "en": "When someone says \"Just to double-check, are citations included in the page limit?\" (Check the syllabus before emailing instructors about due dates or attendance, since routine policies live there.)",
+        "ja": "「Just to double-check, are citations included in the page limit?」と言われたときの返事（締切や出席・遅刻ルールはまずシラバスに載っているため、メールする前に一度確認するのが鉄則です。）",
+        "ne": "\"Just to double-check, are citations included in the page limit?\" भन्दा फर्काउने जवाफ (बुझाउने मिति र उपस्थितिको नियम सिलबसमै हुने भएकाले इमेल गर्नुअघि पहिले सिलबस हेर्नुहोस्।)",
+        "zh": "当对方说“Just to double-check, are citations included in the page limit?”时的回应（问截止日期或考勤政策前务必先看教学大纲，常规要求都在里面。）",
+        "ko": "\"Just to double-check, are citations included in the page limit?\"라고 말을 걸어왔을 때의 대답 (마감일이나 출석 규정은 강의계획서에 먼저 나와 있으니 메일을 보내기 전에 꼭 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Double-checking page limits, slides & attendance rules",
+        "ja": "毎回授業が終わってすぐ Canvas にアップしていますよ。",
+        "ne": "हरेक कक्षा सकिनासाथ स्लाइड क्यान्भासमा हालिदिन्छु।",
+        "zh": "每次一下课我就会把课件传到 Canvas 上。",
+        "ko": "매 수업 직후에 모든 슬라이드를 캔버스에 바로 올려 드려요."
+      },
+      "scene": "classroom-campus",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-p-7",
+      "en": "Does anyone want to jump in on this?",
+      "spokenText": "Does anyone want to jump in on this?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, going off the reading, one thing stood out to me.",
+        "spokenText": "Yeah, going off the reading, one thing stood out to me."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "Jumping in first when the professor opens discussion - Anchoring your comment to one detail from the reading makes speaking up effortless.",
+        "ja": "先生が意見を求めたときに課題文献から切り出す（課題文献の1箇所に絞って「ここが印象的でした」と切り出すと、一番ラクに発言できます。）",
+        "ne": "प्रोफेसरले छलफल खुला गर्दा पढेको कुराबाट सुरुवात गर्दा (पढेको सामग्रीको एउटै बुँदा समातेर बोल्दा बिनादबाब सजिलै कुरा राख्न सकिन्छ।)",
+        "zh": "教授开放自由讨论时结合阅读材料率先发言（抓住阅读材料里的一个具体细节切入，是最轻松无压力的抢先发言方式。）",
+        "ko": "교수님이 토론을 열었을 때 리딩 자료를 바탕으로 먼저 발언하기 (읽어 온 자료에서 눈에 띈 한 가지를 짚으며 시작하면 훨씬 부담 없이 말문을 열 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Jumping in first when the professor opens discussion",
+        "ja": "この点について、誰か意見を出してくれる人はいますか？",
+        "ne": "यसमा कसैलाई आफ्नो विचार थप्न मन छ?",
+        "zh": "关于这一点，有人想聊聊自己的看法吗？",
+        "ko": "이 부분에 대해 누가 먼저 이야기해 볼까요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 102,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l79-r-8",
+      "en": "Yeah, going off the reading, one thing stood out to me.",
+      "spokenText": "Yeah, going off the reading, one thing stood out to me.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "When someone says \"Does anyone want to jump in on this?\" (Anchoring your comment to one detail from the reading makes speaking up effortless.)",
+        "ja": "「Does anyone want to jump in on this?」と言われたときの返事（課題文献の1箇所に絞って「ここが印象的でした」と切り出すと、一番ラクに発言できます。）",
+        "ne": "\"Does anyone want to jump in on this?\" भन्दा फर्काउने जवाफ (पढेको सामग्रीको एउटै बुँदा समातेर बोल्दा बिनादबाब सजिलै कुरा राख्न सकिन्छ।)",
+        "zh": "当对方说“Does anyone want to jump in on this?”时的回应（抓住阅读材料里的一个具体细节切入，是最轻松无压力的抢先发言方式。）",
+        "ko": "\"Does anyone want to jump in on this?\"라고 말을 걸어왔을 때의 대답 (읽어 온 자료에서 눈에 띈 한 가지를 짚으며 시작하면 훨씬 부담 없이 말문을 열 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Jumping in first when the professor opens discussion",
+        "ja": "はい、課題文献を読んでいて、1つ特に印象に残った点がありました。",
+        "ne": "अँ, पढाइको सामग्री हेर्दा मलाई एउटा कुरा निकै खड्कियो।",
+        "zh": "嗯，结合这次的阅读材料，有一点让我印象特别深。",
+        "ko": "네, 리딩 자료를 보면서 한 가지 눈에 띄는 점이 있었는데요."
+      },
+      "scene": "classroom-campus",
+      "seed": 103,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l79-r-9",
+      "en": "Could I jump in quickly on that point?",
+      "spokenText": "Could I jump in quickly on that point?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "When someone says \"Does anyone want to jump in on this?\" (Anchoring your comment to one detail from the reading makes speaking up effortless.)",
+        "ja": "「Does anyone want to jump in on this?」と言われたときの返事（課題文献の1箇所に絞って「ここが印象的でした」と切り出すと、一番ラクに発言できます。）",
+        "ne": "\"Does anyone want to jump in on this?\" भन्दा फर्काउने जवाफ (पढेको सामग्रीको एउटै बुँदा समातेर बोल्दा बिनादबाब सजिलै कुरा राख्न सकिन्छ।)",
+        "zh": "当对方说“Does anyone want to jump in on this?”时的回应（抓住阅读材料里的一个具体细节切入，是最轻松无压力的抢先发言方式。）",
+        "ko": "\"Does anyone want to jump in on this?\"라고 말을 걸어왔을 때의 대답 (읽어 온 자료에서 눈에 띈 한 가지를 짚으며 시작하면 훨씬 부담 없이 말문을 열 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Jumping in first when the professor opens discussion",
+        "ja": "今の点について、少しだけ発言してもいいですか？",
+        "ne": "त्यो बुँदामा म पनि छोटो कुरा राख्न सक्छु कि?",
+        "zh": "关于刚才那一点，我能简短插一句吗？",
+        "ko": "방금 나온 내용에 제가 짧게 한마디 보태도 될까요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 104,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l79-p-8",
+      "en": "Going off what Maya said, I also noticed...",
+      "spokenText": "Going off what Maya said, I also noticed.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Totally - that's a great connection for your participation grade!",
+        "spokenText": "Totally, that's a great connection for your participation grade!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "Building on a classmate's point in seminar - Classic seminar bridges that credit a classmate and win easy participation credit.",
+        "ja": "クラスメイトの発言に自分の意見を重ねる（相手の発言を尊重しつつ発言点も稼げる、ゼミの王道つなぎフレーズです。）",
+        "ne": "सहपाठीको बुँदामा आफ्नो विचार थप्दा (साथीको कुरालाई कदर गर्दै सहभागिताको नम्बर बटुल्ने सेमिनारको सदाबहार शैली।)",
+        "zh": "顺着同学的观点补充看法（既肯定了同学的发言，又能轻松拿到课堂参与分的经典衔接句。）",
+        "ko": "동기의 발언에 의견 덧붙이기 (친구의 말을 존중하면서 자연스럽게 참여 점수도 챙기는 세미나 필수 연결어예요.)"
+      },
+      "meaning": {
+        "en": "Building on a classmate's point in seminar",
+        "ja": "マヤさんの話に関連して、私も〜に気づきました。",
+        "ne": "मायाले भनेकै कुरामा जोड्दा, मैले पनि के देखेँ भने...",
+        "zh": "顺着 Maya 刚才说的，我也注意到……",
+        "ko": "마야가 한 말에 덧붙이자면, 저도 ...라는 점이 눈에 띄었어요."
+      },
+      "scene": "classroom-campus",
+      "seed": 105,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l79-p-9",
+      "en": "To piggyback on that, they launched right during finals week.",
+      "spokenText": "To piggyback on that, they launched right during finals week.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Totally - that's a great connection for your participation grade!",
+        "spokenText": "Totally, that's a great connection for your participation grade!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "Building on a classmate's point in seminar - Classic seminar bridges that credit a classmate and win easy participation credit.",
+        "ja": "クラスメイトの発言に自分の意見を重ねる（相手の発言を尊重しつつ発言点も稼げる、ゼミの王道つなぎフレーズです。）",
+        "ne": "सहपाठीको बुँदामा आफ्नो विचार थप्दा (साथीको कुरालाई कदर गर्दै सहभागिताको नम्बर बटुल्ने सेमिनारको सदाबहार शैली।)",
+        "zh": "顺着同学的观点补充看法（既肯定了同学的发言，又能轻松拿到课堂参与分的经典衔接句。）",
+        "ko": "동기의 발언에 의견 덧붙이기 (친구의 말을 존중하면서 자연스럽게 참여 점수도 챙기는 세미나 필수 연결어예요.)"
+      },
+      "meaning": {
+        "en": "Building on a classmate's point in seminar",
+        "ja": "今の話に乗っかると、ちょうど期末試験の週にリリースしたんですよね。",
+        "ne": "त्यसैमा अलि थप्दा, उनीहरूले ठीक फाइनल परीक्षाकै हप्तामा लन्च गरे नि।",
+        "zh": "接着那一点补充，他们还偏偏挑在期末考试周上线。",
+        "ko": "방금 이야기에 조금 보태자면, 하필 기말고사 주간에 출시했잖아요."
+      },
+      "scene": "classroom-campus",
+      "seed": 106,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-r-10",
+      "en": "Totally - that's a great connection for your participation grade!",
+      "spokenText": "Totally, that's a great connection for your participation grade!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "When someone says \"Going off what Maya said, I also noticed...\" (Classic seminar bridges that credit a classmate and win easy participation credit.)",
+        "ja": "「Going off what Maya said, I also noticed...」と言われたときの返事（相手の発言を尊重しつつ発言点も稼げる、ゼミの王道つなぎフレーズです。）",
+        "ne": "\"Going off what Maya said, I also noticed...\" भन्दा फर्काउने जवाफ (साथीको कुरालाई कदर गर्दै सहभागिताको नम्बर बटुल्ने सेमिनारको सदाबहार शैली।)",
+        "zh": "当对方说“Going off what Maya said, I also noticed...”时的回应（既肯定了同学的发言，又能轻松拿到课堂参与分的经典衔接句。）",
+        "ko": "\"Going off what Maya said, I also noticed...\"라고 말을 걸어왔을 때의 대답 (친구의 말을 존중하면서 자연스럽게 참여 점수도 챙기는 세미나 필수 연결어예요.)"
+      },
+      "meaning": {
+        "en": "Building on a classmate's point in seminar",
+        "ja": "確かに！今の視点はすごくいいし、平常点にもばっちりつながりますね。",
+        "ne": "ठ्याक्कै हो - सहभागिता अंकका लागि यो एकदमै राम्रो बुँदा भयो!",
+        "zh": "太对了，这个关联点抓得特别棒，课堂参与分稳了！",
+        "ko": "맞아요, 아주 좋은 연결이네요!"
+      },
+      "scene": "classroom-campus",
+      "seed": 107,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-p-10",
+      "en": "I had a slightly different take on the article...",
+      "spokenText": "I had a slightly different take on the article.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Ooh, interesting angle - tell us more!",
+        "spokenText": "Ooh, interesting angle, tell us more!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "Sharing a respectful counterpoint or unfinished thought - \"I'm still thinking this through\" takes the pressure off sounding 100% certain in discussion.",
+        "ja": "敬意を払いつつ別の視点や考え途中の意見を出す（\"I'm still thinking this through\" を使えば、100%の確信がなくてもプレッシャーなく発言できます。）",
+        "ne": "शिष्ट भएर फरक दृष्टिकोण वा सोच्दै गरेको विचार राख्दा (\"I'm still thinking this through\" ले शतप्रतिशत पक्का नभए पनि ढुक्कसँग बोल्न सजिलो बनाउँछ।)",
+        "zh": "礼貌提出不同视角或还在推敲的想法（\"I'm still thinking this through\" 能卸下“必须百分百确定才敢开口”的心理负担。）",
+        "ko": "존중하는 태도로 다른 관점이나 정리 중인 생각 말하기 (\"I'm still thinking this through\"라고 먼저 말하면 정답을 말해야 한다는 부담 없이 편하게 참여할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Sharing a respectful counterpoint or unfinished thought",
+        "ja": "私はその記事について、少し違う見方をしました…",
+        "ne": "यो लेखबारे मेरो बुझाइ अलि फरक रह्यो...",
+        "zh": "我对这篇文章有一点不太一样的理解……",
+        "ko": "저는 그 글에 대해 조금 다른 시각으로 봤는데요..."
+      },
+      "scene": "classroom-campus",
+      "seed": 108,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-p-11",
+      "en": "I'm still thinking this through, but could it be that...?",
+      "spokenText": "I'm still thinking this through, but could it be that...?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Ooh, interesting angle - tell us more!",
+        "spokenText": "Ooh, interesting angle, tell us more!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "Sharing a respectful counterpoint or unfinished thought - \"I'm still thinking this through\" takes the pressure off sounding 100% certain in discussion.",
+        "ja": "敬意を払いつつ別の視点や考え途中の意見を出す（\"I'm still thinking this through\" を使えば、100%の確信がなくてもプレッシャーなく発言できます。）",
+        "ne": "शिष्ट भएर फरक दृष्टिकोण वा सोच्दै गरेको विचार राख्दा (\"I'm still thinking this through\" ले शतप्रतिशत पक्का नभए पनि ढुक्कसँग बोल्न सजिलो बनाउँछ।)",
+        "zh": "礼貌提出不同视角或还在推敲的想法（\"I'm still thinking this through\" 能卸下“必须百分百确定才敢开口”的心理负担。）",
+        "ko": "존중하는 태도로 다른 관점이나 정리 중인 생각 말하기 (\"I'm still thinking this through\"라고 먼저 말하면 정답을 말해야 한다는 부담 없이 편하게 참여할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Sharing a respectful counterpoint or unfinished thought",
+        "ja": "まだ考えを整理している途中なのですが、ひょっとすると〜ということはないでしょうか？",
+        "ne": "म अझै यसबारे सोच्दै छु, तर कतै ... भएको पो हो कि?",
+        "zh": "我还在捋这个思路，不过会不会是因为……？",
+        "ko": "아직 생각을 정리하는 중이긴 한데, 혹시 ...일 수도 있지 않을까요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 109,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-r-11",
+      "en": "Ooh, interesting angle - tell us more!",
+      "spokenText": "Ooh, interesting angle, tell us more!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "When someone says \"I had a slightly different take on the article...\" (\"I'm still thinking this through\" takes the pressure off sounding 100% certain in discussion.)",
+        "ja": "「I had a slightly different take on the article...」と言われたときの返事（\"I'm still thinking this through\" を使えば、100%の確信がなくてもプレッシャーなく発言できます。）",
+        "ne": "\"I had a slightly different take on the article...\" भन्दा फर्काउने जवाफ (\"I'm still thinking this through\" ले शतप्रतिशत पक्का नभए पनि ढुक्कसँग बोल्न सजिलो बनाउँछ।)",
+        "zh": "当对方说“I had a slightly different take on the article...”时的回应（\"I'm still thinking this through\" 能卸下“必须百分百确定才敢开口”的心理负担。）",
+        "ko": "\"I had a slightly different take on the article...\"라고 말을 걸어왔을 때의 대답 (\"I'm still thinking this through\"라고 먼저 말하면 정답을 말해야 한다는 부담 없이 편하게 참여할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Sharing a respectful counterpoint or unfinished thought",
+        "ja": "おっ、面白い切り口ですね。もう少し詳しく聞かせて！",
+        "ne": "ओहो, रोचक दृष्टिकोण रहेछ - अझै खुलाउनुस् न!",
+        "zh": "哦，这个角度很有意思，展开说说！",
+        "ko": "오, 흥미로운 관점이네요. 조금 더 들려주세요!"
+      },
+      "scene": "classroom-campus",
+      "seed": 110,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-r-12",
+      "en": "Both views fit nicely when we compare and contrast the cases.",
+      "spokenText": "Both views fit nicely when we compare and contrast the cases.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "When someone says \"I had a slightly different take on the article...\" (\"I'm still thinking this through\" takes the pressure off sounding 100% certain in discussion.)",
+        "ja": "「I had a slightly different take on the article...」と言われたときの返事（\"I'm still thinking this through\" を使えば、100%の確信がなくてもプレッシャーなく発言できます。）",
+        "ne": "\"I had a slightly different take on the article...\" भन्दा फर्काउने जवाफ (\"I'm still thinking this through\" ले शतप्रतिशत पक्का नभए पनि ढुक्कसँग बोल्न सजिलो बनाउँछ।)",
+        "zh": "当对方说“I had a slightly different take on the article...”时的回应（\"I'm still thinking this through\" 能卸下“必须百分百确定才敢开口”的心理负担。）",
+        "ko": "\"I had a slightly different take on the article...\"라고 말을 걸어왔을 때의 대답 (\"I'm still thinking this through\"라고 먼저 말하면 정답을 말해야 한다는 부담 없이 편하게 참여할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Sharing a respectful counterpoint or unfinished thought",
+        "ja": "2つの事例を比較対照してみると、どちらの見方もすごくしっくりきますね。",
+        "ne": "दुवै घटनाको तुलना र भिन्नता केलाउँदा यी दुवै विचार राम्ररी मिल्छन्।",
+        "zh": "把两个案例放到一起比较对比，这两种看法都很讲得通。",
+        "ko": "두 사례를 나란히 비교·대조해 보면 두 견해 모두 설득력이 있네요."
+      },
+      "scene": "classroom-campus",
+      "seed": 111,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-p-12",
+      "en": "Want to swap drafts for peer review before Thursday?",
+      "spokenText": "Want to swap drafts for peer review before Thursday?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes! Let's trade right after class outside the lecture hall.",
+        "spokenText": "Yes! Let's trade right after class outside the lecture hall."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "Coordinating peer review & discussion board posts - Swapping drafts with a classmate or lab partner catches unclear sections long before grading.",
+        "ja": "クラスメイトと相互添削や掲示板の課題を相談する（クラスメイトや実験パートナーと下書きを読み合うと、採点前にわかりにくい箇所をすぐ直せます。）",
+        "ne": "सहपाठीसँग पियर रिभ्यु र छलफल मञ्चको काम मिलाउँदा (साथी वा ल्याब पार्टनरसँग ड्राफ्ट साट्दा मूल्यांकनअघि नै अस्पष्ट भागहरू सुधार्न सजिलो हुन्छ।)",
+        "zh": "与同学约定同伴互评或跟进线上讨论区发帖（和同学或实验搭档互看初稿，能在老师打分前提前揪出表达不清的地方。）",
+        "ko": "동기와 동료 평가·토론 게시판 과제 상의하기 (동기나 실험 파트너와 초안을 미리 읽어 주면 채점 전에 어색한 부분을 쉽게 고칠 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Coordinating peer review & discussion board posts",
+        "ja": "木曜の前に相互添削（peer review）で下書きを交換しない？",
+        "ne": "बिहीबारअघि पियर रिभ्युका लागि ड्राफ्ट साटासाट गर्ने हो?",
+        "zh": "周四前要不要互相交换初稿做一下同伴互评？",
+        "ko": "목요일 전에 동료 평가용으로 초안 바꿔 볼래?"
+      },
+      "scene": "classroom-campus",
+      "seed": 112,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-p-13",
+      "en": "Did you already post on the discussion board this week?",
+      "spokenText": "Did you already post on the discussion board this week?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes! Let's trade right after class outside the lecture hall.",
+        "spokenText": "Yes! Let's trade right after class outside the lecture hall."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "Coordinating peer review & discussion board posts - Swapping drafts with a classmate or lab partner catches unclear sections long before grading.",
+        "ja": "クラスメイトと相互添削や掲示板の課題を相談する（クラスメイトや実験パートナーと下書きを読み合うと、採点前にわかりにくい箇所をすぐ直せます。）",
+        "ne": "सहपाठीसँग पियर रिभ्यु र छलफल मञ्चको काम मिलाउँदा (साथी वा ल्याब पार्टनरसँग ड्राफ्ट साट्दा मूल्यांकनअघि नै अस्पष्ट भागहरू सुधार्न सजिलो हुन्छ।)",
+        "zh": "与同学约定同伴互评或跟进线上讨论区发帖（和同学或实验搭档互看初稿，能在老师打分前提前揪出表达不清的地方。）",
+        "ko": "동기와 동료 평가·토론 게시판 과제 상의하기 (동기나 실험 파트너와 초안을 미리 읽어 주면 채점 전에 어색한 부분을 쉽게 고칠 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Coordinating peer review & discussion board posts",
+        "ja": "今週のオンライン掲示板、もう投稿した？",
+        "ne": "यो हप्ताको छलफल मञ्चमा पोस्ट गरिसक्यौ?",
+        "zh": "你这周在线上讨论区发帖了吗？",
+        "ko": "이번 주 토론 게시판에 벌써 글 올렸어?"
+      },
+      "scene": "classroom-campus",
+      "seed": 113,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-r-13",
+      "en": "Yes! Let's trade right after class outside the lecture hall.",
+      "spokenText": "Yes! Let's trade right after class outside the lecture hall.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "When someone says \"Want to swap drafts for peer review before Thursday?\" (Swapping drafts with a classmate or lab partner catches unclear sections long before grading.)",
+        "ja": "「Want to swap drafts for peer review before Thursday?」と言われたときの返事（クラスメイトや実験パートナーと下書きを読み合うと、採点前にわかりにくい箇所をすぐ直せます。）",
+        "ne": "\"Want to swap drafts for peer review before Thursday?\" भन्दा फर्काउने जवाफ (साथी वा ल्याब पार्टनरसँग ड्राफ्ट साट्दा मूल्यांकनअघि नै अस्पष्ट भागहरू सुधार्न सजिलो हुन्छ।)",
+        "zh": "当对方说“Want to swap drafts for peer review before Thursday?”时的回应（和同学或实验搭档互看初稿，能在老师打分前提前揪出表达不清的地方。）",
+        "ko": "\"Want to swap drafts for peer review before Thursday?\"라고 말을 걸어왔을 때의 대답 (동기나 실험 파트너와 초안을 미리 읽어 주면 채점 전에 어색한 부분을 쉽게 고칠 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Coordinating peer review & discussion board posts",
+        "ja": "うん！授業が終わったら大講義室の外ですぐ交換しよう。",
+        "ne": "अँ! कक्षा सकिनेबित्तिकै लेक्चर हलबाहिर साटौँला।",
+        "zh": "好呀！下课后就在大阶梯教室外面交换吧。",
+        "ko": "응! 수업 끝나자마자 대형 강의실 밖에서 바로 바꾸자."
+      },
+      "scene": "classroom-campus",
+      "seed": 114,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l79-r-14",
+      "en": "Yeah, just posted mine - my lab partner read it over too.",
+      "spokenText": "Yeah, just posted mine, my lab partner read it over too.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Speaking Up in Seminar",
+        "ja": "ゼミ・討論での発言",
+        "ne": "सेमिनारमा बोल्ने कला",
+        "zh": "研讨课课堂发言",
+        "ko": "세미나 토론 발언"
+      },
+      "contextCue": {
+        "en": "When someone says \"Want to swap drafts for peer review before Thursday?\" (Swapping drafts with a classmate or lab partner catches unclear sections long before grading.)",
+        "ja": "「Want to swap drafts for peer review before Thursday?」と言われたときの返事（クラスメイトや実験パートナーと下書きを読み合うと、採点前にわかりにくい箇所をすぐ直せます。）",
+        "ne": "\"Want to swap drafts for peer review before Thursday?\" भन्दा फर्काउने जवाफ (साथी वा ल्याब पार्टनरसँग ड्राफ्ट साट्दा मूल्यांकनअघि नै अस्पष्ट भागहरू सुधार्न सजिलो हुन्छ।)",
+        "zh": "当对方说“Want to swap drafts for peer review before Thursday?”时的回应（和同学或实验搭档互看初稿，能在老师打分前提前揪出表达不清的地方。）",
+        "ko": "\"Want to swap drafts for peer review before Thursday?\"라고 말을 걸어왔을 때의 대답 (동기나 실험 파트너와 초안을 미리 읽어 주면 채점 전에 어색한 부분을 쉽게 고칠 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Coordinating peer review & discussion board posts",
+        "ja": "うん、ちょうど今投稿したところ。実験パートナーにも見てもらったよ。",
+        "ne": "अँ, भर्खरै पोस्ट गरेँ - मेरो ल्याब पार्टनरले पनि हेरिदियो।",
+        "zh": "发了，刚传上去，我实验搭档也帮我看了一遍。",
+        "ko": "응, 방금 올렸어. 실험 파트너도 같이 봐줬거든."
+      },
+      "scene": "classroom-campus",
+      "seed": 115,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l79-q1",
+      "prompt": {
+        "en": "In seminar, your classmate Maya shares a great point and the professor asks, \"Does anyone want to jump in on this?\" How do you build on her comment naturally?",
+        "ja": "ゼミでクラスメイトのマヤが良い意見を言ったあと、教授が「Does anyone want to jump in on this?」と問いかけました。マヤの発言にどう自然に話を重ねますか？",
+        "ne": "सेमिनारमा साथी मायाले राम्रो कुरा राखेपछि प्रोफेसरले \"Does anyone want to jump in on this?\" भनी सोध्नुहुन्छ। मायाको कुरामा कसरी स्वाभाविक रूपमा आफ्नो बुँदा थप्नुहुन्छ?",
+        "zh": "研讨课上同学 Maya 提出了一个好观点，教授接着问：“Does anyone want to jump in on this?” 你怎么自然地顺着她的话往下说？",
+        "ko": "세미나에서 마야가 좋은 의견을 말한 뒤 교수님이 \"Does anyone want to jump in on this?\"라고 묻습니다. 마야의 발언에 어떻게 자연스럽게 의견을 덧붙일까요?"
+      },
+      "options": [
+        "Maya already spoke my mind so I say nothing.",
+        "Going off what Maya said, I also noticed their timing hurt the launch.",
+        "I repeat Maya's point again for points.",
+        "Wait until you call my name please."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Going off what Maya said...\" credits your classmate smoothly and connects your observation right into the flow of discussion.",
+        "ja": "「Going off what Maya said...」は、相手の発言を立てつつ自分の視点を議論の流れに乗せられる定番フレーズです。",
+        "ne": "\"Going off what Maya said...\" ले साथीको भनाइलाई सम्मान गर्दै तपाईंको बुँदालाई छलफलको प्रवाहमा सहजै जोड्छ।",
+        "zh": "“Going off what Maya said...”既礼貌肯定了同学，又能把你的观察顺畅接入讨论。",
+        "ko": "'Going off what Maya said...'는 친구의 의견을 존중하면서 내 관찰을 토론 흐름에 매끄럽게 연결해 주는 표현이에요."
+      }
+    },
+    {
+      "id": "l79-q2",
+      "prompt": {
+        "en": "Your professor finishes explaining an essay prompt and asks, \"Any questions before we move on?\" How do you quickly clarify the word-count rule?",
+        "ja": "教授がエッセイ課題の説明を終えて「Any questions before we move on?」と聞きました。語数制限の厳しさを手短に確認するにはどう言いますか？",
+        "ne": "प्रोफेसरले एस्सेको विषय बुझाएपछि \"Any questions before we move on?\" भनेर सोध्नुहुन्छ। शब्द सीमाबारे छिटो र सहजै कसरी सोध्नुहुन्छ?",
+        "zh": "教授讲完论文题目后问：“Any questions before we move on?” 你想快速确认字数要求有多严，该怎么问？",
+        "ko": "교수님이 에세이 주제를 설명한 뒤 \"Any questions before we move on?\"이라고 묻습니다. 단어 수 제한이 얼마나 엄격한지 짧게 물어보려면 어떻게 할까요?"
+      },
+      "options": [
+        "Stop moving on, I have many long questions.",
+        "Word count strictness explanation please.",
+        "Why did you make a word count?",
+        "Quick question on that last point - how strict is the word count?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Opening with \"Quick question on that last point -\" signals your question is brief and focused.",
+        "ja": "「Quick question on that last point -」と切り出すことで、短く的を絞った質問だと伝わり、授業のテンポを崩しません。",
+        "ne": "\"Quick question on that last point -\" बाट सुरु गर्दा तपाईंको प्रश्न छोटो र सटिक छ भन्ने संकेत मिल्छ।",
+        "zh": "用“Quick question on that last point -”开头能表明你的问题简短聚焦，不会拖慢进度。",
+        "ko": "'Quick question on that last point -'로 시작하면 질문이 짧고 핵심적이라는 신호를 주어 수업 흐름을 해치지 않아요."
+      }
+    },
+    {
+      "id": "l79-q3",
+      "prompt": {
+        "en": "You disagree with how most of the class interpreted an article and want to offer a respectful counterpoint. What is the smoothest opener?",
+        "ja": "クラスの大半の記事解釈とは違う視点を持っていて、角を立てずに別意見を出したいです。最も自然な切り出し方はどれですか？",
+        "ne": "कक्षाका धेरैजसोको बुझाइभन्दा लेखबारे तपाईंको अलि फरक विचार छ र शिष्टतापूर्वक त्यो राख्न चाहनुहुन्छ। कुन सुरुवात सबैभन्दा उपयुक्त हुन्छ?",
+        "zh": "你对一篇文章的理解和班里大多数人不同，想礼貌地提出不同看法，怎么开头最得体？",
+        "ko": "수업 자료에 대한 반 친구들의 해석과 조금 다른 관점을 정중하게 제시하고 싶습니다. 가장 매끄러운 첫마디는 무엇일까요?"
+      },
+      "options": [
+        "I had a slightly different take on the article...",
+        "Everyone in this room read the article wrong.",
+        "Your opinion has an error.",
+        "I must oppose the previous speaker."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"I had a slightly different take on the article...\" frames disagreement as thoughtful analysis rather than an argument.",
+        "ja": "「I had a slightly different take on the article...」を使うと、言い争いではなく知的な別視点として爽やかに伝えられます。",
+        "ne": "\"I had a slightly different take on the article...\" ले असहमतिलाई विवादको सट्टा विश्लेषणात्मक विचारका रूपमा प्रस्तुत गर्छ।",
+        "zh": "“I had a slightly different take on the article...”能把不同意见表达得客观理性，避免对抗感。",
+        "ko": "'I had a slightly different take on the article...'이라고 하면 반박이 아니라 분석적인 다른 시각으로 부드럽게 들려요."
+      }
+    },
+    {
+      "id": "l79-q4",
+      "prompt": {
+        "en": "Your TA reminds everyone about a five-page paper due Friday. How do you double-check whether your reference list counts toward those five pages?",
+        "ja": "TAが金曜締切の5ページのレポートについて連絡しています。参考文献リストがその5ページに含まれるか、念のため確認するにはどう聞きますか？",
+        "ne": "टीएले शुक्रबार बुझाउनुपर्ने पाँच पेजको पेपरबारे सम्झाउँदै हुनुहुन्छ। सन्दर्भसूची पनि पाँच पेजमै गनिन्छ कि गनिँदैन भनेर कसरी पक्का गर्नुहुन्छ?",
+        "zh": "助教提醒大家周五要交五页的论文。你想确认参考文献算不算在这五页以内，该怎么问？",
+        "ko": "조교가 금요일 마감인 5페이지 분량 레포트를 공지합니다. 참고문헌 목록이 5페이지 제한에 포함되는지 확인하려면 어떻게 물어볼까요?"
+      },
+      "options": [
+        "Citations are inside pages or outside pages?",
+        "Tell me the bibliography rule immediately.",
+        "Just to double-check, are citations included in the page limit?",
+        "I will not count my citations."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Just to double-check, are citations included in the page limit?\" is polite, concise, and protects you from losing formatting points.",
+        "ja": "「Just to double-check, are citations included in the page limit?」は丁寧かつ簡潔で、書式減点を防ぐのに最適です。",
+        "ne": "\"Just to double-check, are citations included in the page limit?\" नम्र र स्पष्ट छ, जसले फर्म्याटका कारण नम्बर काटिनबाट बचाउँछ।",
+        "zh": "“Just to double-check, are citations included in the page limit?”礼貌又准确，能帮你避免格式扣分。",
+        "ko": "'Just to double-check, are citations included in the page limit?'는 정중하고 명확해서 분량 규정 실수를 깔끔하게 예방해 줘요."
+      }
+    },
+    {
+      "id": "l79-q5",
+      "prompt": {
+        "en": "Your friend says, \"I forgot when the midterm is - I'm going to email the professor right now to ask.\" Based on campus norms, what should you tell them?",
+        "ja": "友人が「中間試験がいつか忘れたから、今すぐ教授にメールして聞くよ」と言っています。大学のマナーを踏まえると、どうアドバイスするのが一番良いですか？",
+        "ne": "तपाईंको साथीले \"मिडटर्म कहिले हो बिर्सेँ - अहिले प्रोफेसरलाई इमेल गरेर सोध्छु\" भन्छ। क्याम्पसको चलनअनुसार तपाईं के सल्लाह दिनुहुन्छ?",
+        "zh": "朋友说：“我忘了期中考试是哪天，现在就给教授发邮件问一下。”按照校园惯例，你该怎么提醒他？",
+        "ko": "친구가 \"중간고사가 언제인지 까먹었어. 지금 바로 교수님께 메일 보내서 물어볼래\"라고 합니다. 캠퍼스 매너에 비추어 어떻게 조언하는 게 좋을까요?"
+      },
+      "options": [
+        "Yeah, email both the professor and department chair right now.",
+        "Check the syllabus on Canvas first - all the exam dates and policies are right in there.",
+        "Wait until after the midterm passes to ask about it.",
+        "Call the professor's office phone tonight."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Instructors expect students to check the syllabus on Canvas first for routine dates and late policies before sending an email.",
+        "ja": "試験日や遅刻提出の規定など基本的なルールはすべてシラバスに載っているため、メールの前にまずCanvasのシラバスを確認するのが鉄則です。",
+        "ne": "परीक्षाको मिति र सामान्य नियमहरू सिलबसमै हुने भएकाले शिक्षकलाई इमेल गर्नुअघि क्यान्भासमा सिलबस हेर्नु नै सही तरिका हो।",
+        "zh": "考试日期和常规要求都写在教学大纲里，发邮件提问前先查 Canvas 上的 syllabus 是基本礼仪。",
+        "ko": "시험 날짜나 기본 규정은 강의계획서에 다 나와 있으므로, 메일을 보내기 전에 캔버스의 syllabus부터 확인하는 것이 기본 매너예요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 78,
+    "title": "Majors, Course Advising & Getting Off Waitlists",
+    "localizedTitle": {
+      "en": "Majors, Course Advising & Getting Off Waitlists",
+      "ja": "専攻・履修相談・キャンセル待ちの突破法",
+      "ne": "मेजर, कोर्स सल्लाह र वेटलिस्टबाट सिट पाउने तरिका",
+      "zh": "专业介绍、选课咨询与候补加课",
+      "ko": "전공 소개, 수강 상담과 대기 명단 뚫기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 80,
+    "title": "Group Projects, Study Groups & Borrowing Notes",
+    "localizedTitle": {
+      "en": "Group Projects, Study Groups & Borrowing Notes",
+      "ja": "グループ課題・勉強会・ノートの貸し借り",
+      "ne": "ग्रुप प्रोजेक्ट, स्टडी ग्रुप र नोट माग्ने तरिका",
+      "zh": "小组项目、学习小组与借笔记",
+      "ko": "조별 과제, 스터디 모임과 필기 빌리기"
+    }
+  }
+}

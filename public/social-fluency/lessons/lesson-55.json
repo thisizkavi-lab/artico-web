@@ -1,0 +1,2576 @@
+{
+  "lessonNumber": 55,
+  "slug": "billing-mistakes-fraud-alerts-and-disputing-charges",
+  "title": "Billing Mistakes, Fraud Alerts & Disputing Charges",
+  "localizedTitle": {
+    "en": "Billing Mistakes, Fraud Alerts & Disputing Charges",
+    "ja": "二重請求・不正利用アラート・チャージバック",
+    "ne": "बिलको गल्ती, फ्रड अलर्ट र गलत शुल्कको उजुरी",
+    "zh": "账单出错、盗刷警报与消费争议申诉",
+    "ko": "중복 결제, 부정 사용 알림 및 결제 이의 신청"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "C",
+  "subunitTitle": "Money, Splitting Costs, Banking & Disputed Charges",
+  "localizedSubunitTitle": {
+    "en": "Money, Splitting Costs, Banking & Disputed Charges",
+    "ja": "キャッシュレス決済・割り勘・銀行・請求トラブル",
+    "ne": "कार्ड भुक्तानी, खर्च बाँडफाँड, बैंक र बिल समस्या",
+    "zh": "刷卡分账、银行信用与账单争议处理",
+    "ko": "카드 결제 · 정산 · 은행 계좌 · 청구 오류 해결"
+  },
+  "goal": {
+    "en": "Fix accidental double charges with merchants, respond to bank fraud alerts safely, and dispute unauthorized charges.",
+    "ja": "お店での二重請求を穏やかに解決し、銀行の不正利用アラートに安全に対応して、身に覚えのない請求の異議申し立てができるようになる。",
+    "ne": "पसलबाट भुलवश दुईपल्ट काटिएको पैसा फिर्ता माग्न, बैंकको फ्रड अलर्टमा सुरक्षित प्रतिक्रिया दिन र आफूले नगरेको खर्चबारे उजुरी गर्न सिक्नुहोस्।",
+    "zh": "平和联系商家退回重复扣款、安全处理银行防盗刷提醒，并对未授权消费发起争议申诉。",
+    "ko": "가맹점의 실수로 생긴 중복 결제를 해결하고, 은행 부정 사용 알림에 안전하게 대처하며, 승인하지 않은 결제를 이의 신청할 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Spotting a double charge on your banking app or getting a sudden fraud alert text can feel stressful if you aren't sure what to say on the phone. Knowing the difference between a pending hold and a posted charge lets you get fast refunds or replacement cards calmly.",
+        "ja": "銀行アプリで二重請求を見つけたり、突然不正利用の確認SMSが届いたりすると、電話で何と言えばいいか焦ってしまうかもしれません。「仮押さえ（pending）」と「確定（posted）」の違いを知っておけば、落ち着いて返金やカード再発行の手続きができます。",
+        "ne": "बैंकिङ एपमा एउटै बिल दुई चोटि काटिएको देख्दा वा अचानक फ्रड अलर्टको म्यासेज आउँदा फोनमा के भन्ने होला भनेर आत्तिन सकिन्छ। अस्थायी होल्ड (pending) र पक्का भएको शुल्क (posted) बीचको फरक बुझेपछि शान्त भएर पैसा फिर्ता वा नयाँ कार्ड माग्न सकिन्छ।",
+        "zh": "在银行App里看到重复扣款，或突然收到盗刷警报短信时，如果不知道电话里怎么表达很容易慌神。分清“待入账预授权（pending）”和“已入账（posted）”的区别，就能从容申请退款或补办新卡。",
+        "ko": "은행 앱에서 중복 결제를 발견하거나 갑자기 부정 사용 알림 문자를 받으면 전화로 뭐라고 해야 할지 당황하기 쉬워요. 승인 보류(pending)와 확정 결제(posted)의 차이만 알아 두면 침착하게 환불이나 재발급을 받을 수 있어요."
+      }
+    ],
+    "scene": "phone-call",
+    "sceneFraming": "spot",
+    "seed": 55
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Billing Issues & Card Protection Words",
+        "ja": "請求トラブル・カード保護ワード",
+        "ne": "बिल समस्या र कार्ड सुरक्षा शब्दहरू",
+        "zh": "账单问题与银行卡保护词汇",
+        "ko": "청구 오류 · 카드 보호 단어"
+      },
+      "shortTitle": {
+        "en": "Dispute & Fraud Words",
+        "ja": "請求ミス・不正対策",
+        "ne": "बिल र कार्ड सुरक्षा",
+        "zh": "争议与防盗刷词",
+        "ko": "청구·보안 단어"
+      },
+      "lead": {
+        "en": "Review common billing error labels and bank protection terms before calling a manager or your card's fraud line.",
+        "ja": "お店やカード会社のサポートに連絡する前に、請求ミスの種類やカード凍結・仮返金などの単語を確認しましょう。",
+        "ne": "पसल वा बैंकको फ्रड विभागमा फोन गर्नुअघि बिलका गल्ती र कार्ड सुरक्षासम्बन्धी शब्दहरू हेर्नुहोस्।",
+        "zh": "联系商家或银行防盗刷专线前，先熟悉各类扣款异常和银行卡保护术语。",
+        "ko": "매장이나 카드사 고객센터에 전화하기 전에 결제 오류 용어와 카드 보호 단어를 먼저 익혀 두세요."
+      },
+      "accent": "warm",
+      "phraseScene": "phone-call",
+      "phraseSceneCaption": {
+        "en": "Key billing, fraud alert, and card-protection words you hear when spotting weird charges or calling your bank.",
+        "ja": "明細の不審な請求を見つけたときや、お店・カード会社への連絡で毎回使う重要ワードです。",
+        "ne": "बैंक स्टेटमेन्टमा गलत खर्च देखिँदा वा कार्ड सुरक्षाका लागि बैंकमा फोन गर्दा सुनिने मुख्य शब्दहरू।",
+        "zh": "发现异常扣款、核对银行账单和致电银行挂失维权时最常用的核心词汇。",
+        "ko": "명세서 오류를 발견하거나 은행에 부정 결제를 신고할 때 꼭 필요한 핵심 단어예요."
+      },
+      "phraseSeed": 551,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l55-vocab-prep",
+          "title": {
+            "en": "Billing Issues & Card Protection Words",
+            "ja": "請求トラブル・カード保護ワード",
+            "ne": "बिल समस्या र कार्ड सुरक्षा शब्दहरू",
+            "zh": "账单问题与银行卡保护词汇",
+            "ko": "청구 오류 · 카드 보호 단어"
+          },
+          "topicSlug": "money-leases",
+          "groups": [
+            {
+              "id": "l55-vp-g1",
+              "title": {
+                "en": "Charge Issues",
+                "ja": "請求・引き落としのトラブル",
+                "ne": "बिल र खर्चका समस्या",
+                "zh": "扣款异常问题",
+                "ko": "결제 · 청구 오류"
+              },
+              "items": [
+                {
+                  "id": "l55-vc-2",
+                  "en": "duplicate charge",
+                  "spokenText": "duplicate charge",
+                  "shortGloss": {
+                    "ja": "二重請求",
+                    "ne": "दोहोरो शुल्क",
+                    "zh": "重复扣款",
+                    "ko": "중복 결제"
+                  },
+                  "meaning": {
+                    "en": "the exact same purchase accidentally billed two times on your card",
+                    "ja": "同じ買い物が誤って2回請求されてしまった二重引き落とし",
+                    "ne": "एउटै खरिदको पैसा कार्डबाट भुलवश दुई चोटि काटिनु",
+                    "zh": "同一笔消费不小心被刷了两次的重复扣款",
+                    "ko": "똑같은 구매 건이 실수로 두 번 청구된 내역"
+                  },
+                  "example": "I spotted a duplicate charge from Saturday's coffee.",
+                  "exampleSpokenText": "I spotted a duplicate charge from Saturday's coffee.",
+                  "exampleUnderline": "duplicate charge"
+                },
+                {
+                  "id": "l55-vc-3",
+                  "en": "unauthorized charge",
+                  "spokenText": "unauthorized charge",
+                  "shortGloss": {
+                    "ja": "不正利用",
+                    "ne": "अनधिकृत खर्च",
+                    "zh": "盗刷消费",
+                    "ko": "무단 결제"
+                  },
+                  "meaning": {
+                    "en": "a fraudulent purchase made on your card without your permission",
+                    "ja": "本人の許可なく行われた身に覚えのない不正決済",
+                    "ne": "आफ्नो अनुमतिबिना अरूले नै गरिदिएको गलत वा चोरीको कारोबार",
+                    "zh": "未经你本人同意发生的盗刷或欺诈消费",
+                    "ko": "본인의 허락 없이 이루어진 도용·사기 결제"
+                  },
+                  "example": "Report any unauthorized charge right away.",
+                  "exampleSpokenText": "Report any unauthorized charge right away.",
+                  "exampleUnderline": "unauthorized charge"
+                },
+                {
+                  "id": "l55-vc-1",
+                  "en": "pending",
+                  "spokenText": "pending",
+                  "shortGloss": {
+                    "ja": "保留中",
+                    "ne": "पेन्डिङ/रोकिएको",
+                    "zh": "待入账",
+                    "ko": "승인 보류"
+                  },
+                  "meaning": {
+                    "en": "a temporary card hold waiting to finalize",
+                    "ja": "まだ決済が確定していない仮承認状態",
+                    "ne": "अन्तिम रूप पाउन बाँकी अस्थायी होल्ड",
+                    "zh": "尚未正式结算的临时预授权",
+                    "ko": "아직 매입이 확정되지 않은 임시 가승인 상태"
+                  },
+                  "usageNote": {
+                    "en": "Unlike a final \"posted\" charge, a \"pending\" hold often drops off automatically in 2-3 business days.",
+                    "ja": "確定済みの \"posted\" と違い、仮押さえの \"pending\" は2〜3営業日で自然に消えることもよくあります。",
+                    "ne": "पक्का भइसकेको \"posted\" शुल्क जस्तो होइन, \"pending\" होल्ड प्रायः २-३ कार्यदिनमा आफैं हट्छ।",
+                    "zh": "与已入账的 \"posted\" 不同，临时预授权 \"pending\" 往往会在 2 到 3 个工作日内自动消除。",
+                    "ko": "확정된 \"posted\" 결제와 달리 \"pending\" 상태는 보통 2~3영업일 뒤 자동으로 사라지기도 해요."
+                  },
+                  "example": "Is that second charge still pending or posted?",
+                  "exampleSpokenText": "Is that second charge still pending or posted?",
+                  "exampleUnderline": "pending"
+                },
+                {
+                  "id": "l55-vp-4",
+                  "en": "overdraft fee",
+                  "spokenText": "overdraft fee",
+                  "shortGloss": {
+                    "ja": "残高不足手数料",
+                    "ne": "ओभरड्राफ्ट शुल्क",
+                    "zh": "透支费",
+                    "ko": "초과 인출 수수료"
+                  },
+                  "meaning": {
+                    "en": "a bank penalty charged when a payment pulls more money than is in your checking account",
+                    "ja": "口座残高を超えて引き落としが起きたときに銀行から課される罰金手数料",
+                    "ne": "खातामा भएको भन्दा बढी रकम काटिँदा बैंकले लगाउने अतिरिक्त शुल्क",
+                    "zh": "支票账户余额不足以支付扣款时银行收取的透支罚款",
+                    "ko": "계좌 잔액보다 많은 금액이 빠져나갈 때 은행에서 물리는 수수료"
+                  },
+                  "example": "Could you waive this overdraft fee just this once?",
+                  "exampleSpokenText": "Could you waive this overdraft fee just this once?",
+                  "exampleUnderline": "overdraft fee"
+                },
+                {
+                  "id": "l55-vp-5",
+                  "en": "billing error",
+                  "spokenText": "billing error",
+                  "shortGloss": {
+                    "ja": "請求ミス",
+                    "ne": "बिलिङ गल्ती",
+                    "zh": "账单错误",
+                    "ko": "청구 오류"
+                  },
+                  "meaning": {
+                    "en": "a mistake on a bill or statement, like the wrong total or charging after you canceled",
+                    "ja": "解約後の引き落としや金額間違いなど、請求明細上の誤り",
+                    "ne": "बन्द गरिसकेपछि काटिएको वा गलत रकम लेखिएको बिलिङ गल्ती",
+                    "zh": "账单上出现的错误，如扣错金额或退订后仍扣费",
+                    "ko": "잘못된 금액 청구나 해지 후 결제 등 명세서상의 오류"
+                  },
+                  "example": "I'm calling about a billing error on my statement.",
+                  "exampleSpokenText": "I'm calling about a billing error on my statement.",
+                  "exampleUnderline": "billing error"
+                },
+                {
+                  "id": "l55-vc-e1",
+                  "en": "bank statement",
+                  "spokenText": "bank statement",
+                  "shortGloss": {
+                    "ja": "利用明細",
+                    "ne": "बैंक स्टेटमेन्ट",
+                    "zh": "银行账单",
+                    "ko": "거래 명세서"
+                  },
+                  "meaning": {
+                    "en": "your monthly or in-app record of every card charge and transfer",
+                    "ja": "アプリや月次で確認できるすべてのカード利用・口座入出金の明細",
+                    "ne": "कार्ड र खाताबाट भएका सबै कारोबार देखिने मासिक वा एप विवरण",
+                    "zh": "在App里或每月收到的全部刷卡与转账流水记录",
+                    "ko": "카드 결제와 계좌 입출금 내역이 모두 기록된 명세서"
+                  },
+                  "example": "Both charges already posted on my bank statement.",
+                  "exampleSpokenText": "Both charges already posted on my bank statement.",
+                  "exampleUnderline": "bank statement"
+                }
+              ]
+            },
+            {
+              "id": "l55-vp-g2",
+              "title": {
+                "en": "Card Protection",
+                "ja": "カード保護と異議申し立て",
+                "ne": "कार्ड सुरक्षा र उजुरी",
+                "zh": "锁卡保护与维权申诉",
+                "ko": "카드 보호 · 이의 신청"
+              },
+              "items": [
+                {
+                  "id": "l55-vc-4",
+                  "en": "dispute",
+                  "spokenText": "dispute",
+                  "shortGloss": {
+                    "ja": "異議申し立て",
+                    "ne": "डिस्प्युट/उजुरी",
+                    "zh": "争议申诉",
+                    "ko": "이의 신청"
+                  },
+                  "meaning": {
+                    "en": "asking your bank to reverse an unfair, wrong, or fraudulent charge",
+                    "ja": "不当・不正な請求の取り消しを銀行に正式に求める手続き",
+                    "ne": "गलत वा अनधिकृत कारोबार उल्ट्याउन बैंकलाई औपचारिक उजुरी गर्नु",
+                    "zh": "要求银行撤销不合理、错误或盗刷扣款的消费争议申诉",
+                    "ko": "부당하거나 잘못된 결제를 취소해 달라고 카드사에 정식 요청하는 것"
+                  },
+                  "usageNote": {
+                    "en": "When your bank reverses a charge like this, people also call it a \"chargeback\".",
+                    "ja": "銀行がこのような取り消し処理を行うことは \"chargeback\"（チャージバック）とも呼ばれます。",
+                    "ne": "बैंकले यसरी पैसा उल्ट्याएर फिर्ता गर्ने प्रक्रियालाई \"chargeback\" पनि भनिन्छ।",
+                    "zh": "银行按这种方式帮你撤回扣款，也常被称为 \"chargeback\"（拒付）。",
+                    "ko": "카드사가 이런 식으로 결제를 취소해 돌려주는 절차를 \"chargeback\"(차지백)이라고도 해요."
+                  },
+                  "example": "I'd like to dispute a charge on my card.",
+                  "exampleSpokenText": "I'd like to dispute a charge on my card.",
+                  "exampleUnderline": "dispute"
+                },
+                {
+                  "id": "l55-vp-8",
+                  "en": "freeze card",
+                  "spokenText": "freeze card",
+                  "shortGloss": {
+                    "ja": "カード一時停止",
+                    "ne": "कार्ड फ्रिज गर्ने",
+                    "zh": "冻结/锁卡",
+                    "ko": "카드 정지/잠금"
+                  },
+                  "meaning": {
+                    "en": "locking your card in your banking app so no new purchases can go through",
+                    "ja": "銀行アプリでカードを一時的にロックして新しい決済を即座に止めること",
+                    "ne": "नयाँ कारोबार रोक्न बैंक एपबाट कार्ड तुरुन्तै अस्थायी रूपमा लक गर्नु",
+                    "zh": "在银行App里一键锁卡，立即阻止新的刷卡消费",
+                    "ko": "새 결제가 승인되지 않도록 은행 앱에서 카드를 바로 잠그는 기능"
+                  },
+                  "example": "I went in the app to freeze my card right away.",
+                  "exampleSpokenText": "I went in the app to freeze my card right away.",
+                  "exampleUnderline": "freeze my card"
+                },
+                {
+                  "id": "l55-vc-5",
+                  "en": "temporary credit",
+                  "spokenText": "temporary credit",
+                  "shortGloss": {
+                    "ja": "仮返金",
+                    "ne": "अस्थायी क्रेडिट",
+                    "zh": "临时退款",
+                    "ko": "임시 크레딧"
+                  },
+                  "meaning": {
+                    "en": "provisional refund money placed in your account while the bank investigates",
+                    "ja": "銀行の調査中、一時的に口座や明細に戻される仮の返金額",
+                    "ne": "बैंकले छानबिन गरुन्जेल खातामा अस्थायी रूपमा हालिदिने फिर्ता रकम",
+                    "zh": "银行调查争议期间先垫付退回给你账户的临时款项",
+                    "ko": "카드사가 조사를 진행하는 동안 우선 복구해 주는 임시 환불금"
+                  },
+                  "example": "You'll see a temporary credit by tomorrow morning.",
+                  "exampleSpokenText": "You'll see a temporary credit by tomorrow morning.",
+                  "exampleUnderline": "temporary credit"
+                },
+                {
+                  "id": "l55-vp-10",
+                  "en": "replacement card",
+                  "spokenText": "replacement card",
+                  "shortGloss": {
+                    "ja": "再発行カード",
+                    "ne": "नयाँ कार्ड",
+                    "zh": "补办新卡",
+                    "ko": "재발급 카드"
+                  },
+                  "meaning": {
+                    "en": "a brand-new card with a fresh number mailed to you after fraud or loss",
+                    "ja": "不正利用や紛失のあとに新しい番号で郵送される再発行カード",
+                    "ne": "फ्रड वा हराएपछि नयाँ नम्बरसहित पठाइने अर्को कार्ड",
+                    "zh": "发生盗刷或丢卡后银行重寄的一张新号码卡片",
+                    "ko": "도용이나 분실 후 새 번호로 발급해 보내 주는 대체 카드"
+                  },
+                  "example": "Your replacement card should arrive in three days.",
+                  "exampleSpokenText": "Your replacement card should arrive in three days.",
+                  "exampleUnderline": "replacement card"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Fixing a Double Charge or Canceled Bill with a Business",
+        "ja": "二重請求や解約後の引き落としをお店に返金してもらう",
+        "ne": "दोहोरो बिल वा रद्द पछिको शुल्क फिर्ता माग्दा",
+        "zh": "联系商家退回重复扣款或退订后扣费",
+        "ko": "매장에 중복 결제나 해지 후 청구 건 환불 요청하기"
+      },
+      "shortTitle": {
+        "en": "Double Charges",
+        "ja": "二重請求の解決",
+        "ne": "दोहोरो बिल सच्याउने",
+        "zh": "处理重复扣款",
+        "ko": "중복 결제 해결"
+      },
+      "lead": {
+        "en": "Check whether a charge is still pending or already posted, flag billing errors calmly, and ask merchants or your bank for a refund or fee waiver.",
+        "ja": "明細が「保留中」か「確定済み」かを見極め、お店への二重請求の返金依頼や銀行への手数料免除交渉を落ち着いて進めましょう。",
+        "ne": "खर्च पेन्डिङ छ कि पोस्ट भइसक्यो छुट्याउनुहोस्, अनि पसललाई दोहोरो बिल फिर्ता गर्न र बैंकलाई शुल्क माफ गर्न नम्र भई भन्नुहोस्।",
+        "zh": "分清账单是待入账还是已入账，平和联系商家退回重复扣款或账单错误，并向银行协商减免透支费。",
+        "ko": "내역이 승인 보류인지 확정 결제인지 구분한 뒤, 매장에 중복 결제 환불을 요청하고 은행에 수수료 면제를 부탁해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "cafe-counter",
+      "phraseSceneCaption": {
+        "en": "Checking a receipt and statement with a cafe manager to refund an accidental duplicate charge.",
+        "ja": "カフェの店長と一緒に明細を確認し、誤って2回通ってしまった決済を返金してもらう場面です。",
+        "ne": "क्याफे म्यानेजरलाई स्टेटमेन्ट देखाएर झुक्किएर दुईपल्ट काटिएको पैसा फिर्ता लिँदै।",
+        "zh": "和咖啡店经理核对账单明细，把不小心重复刷了两次的消费退回卡里。",
+        "ko": "카페 매니저와 명세서를 확인하며 실수로 두 번 결제된 금액을 환불받는 장면이에요."
+      },
+      "phraseSeed": 552,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l55-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l55-cl-1",
+              "situation": {
+                "en": "Flagging a duplicate charge or billing error",
+                "ja": "お店に二重請求や解約後の請求ミスを伝えて返金してもらう",
+                "ne": "पसल वा कम्पनीलाई दोहोरो बिल वा बिलिङ गल्तीबारे बताउँदा",
+                "zh": "向商家礼貌指出重复扣款或账单错误",
+                "ko": "매장에 중복 결제·청구 오류 알리고 환불 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You explain",
+                "ja": "あなたの伝え方",
+                "ne": "तपाईंको कुरा",
+                "zh": "你说明",
+                "ko": "부드럽게 말하기"
+              },
+              "replyRole": {
+                "en": "Staff replies",
+                "ja": "お店・窓口の返し",
+                "ne": "स्टाफको जवाफ",
+                "zh": "商家回应",
+                "ko": "직원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l55-p-1",
+                  "en": "Hi! It looks like I got charged twice for Saturday's order.",
+                  "spokenText": "Hi! It looks like I got charged twice for Saturday's order.",
+                  "meaning": {
+                    "en": "Flagging a duplicate charge or billing error",
+                    "ja": "こんにちは！土曜日の注文分が2回請求されているみたいなんです。",
+                    "ne": "नमस्ते! शनिबारको अर्डरको पैसा दुई चोटि काटिएजस्तो देखियो।",
+                    "zh": "你好！周六那单我好像被扣了两次钱。",
+                    "ko": "안녕하세요! 토요일 주문 건이 두 번 결제된 것 같아서요."
+                  }
+                },
+                {
+                  "id": "l55-p-2",
+                  "en": "I canceled last month, so there's a $19.99 billing error I'd like refunded.",
+                  "spokenText": "I canceled last month, so there's a nineteen ninety-nine billing error I'd like refunded.",
+                  "tag": {
+                    "en": "After canceling",
+                    "ja": "解約後の誤請求",
+                    "ne": "रद्दपछिको बिल",
+                    "zh": "退订后扣费",
+                    "ko": "해지 후 청구"
+                  },
+                  "meaning": {
+                    "en": "Flagging a duplicate charge or billing error",
+                    "ja": "先月解約したのに19ドル99セントの請求ミスがあるので、返金をお願いしたいです。",
+                    "ne": "मैले गएको महिना नै रद्द गरिसकेको थिएँ, त्यसैले यो $१९.९९ को बिलिङ गल्ती फिर्ता पाऊँ।",
+                    "zh": "我上个月就取消了，这笔19.99美元属于账单错误，想申请退还。",
+                    "ko": "지난달에 해지했는데 19.99달러 청구 오류가 있어서 환불받고 싶어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l55-r-1",
+                  "en": "Let me check! Is the second one still pending, or posted?",
+                  "spokenText": "Let me check! Is the second one still pending, or posted?",
+                  "meaning": {
+                    "en": "Flagging a duplicate charge or billing error",
+                    "ja": "確認しますね！2件目はまだ保留中ですか、それとも確定済みですか？",
+                    "ne": "म हेर्छु है! दोस्रो चाहिँ अझै पेन्डिङ छ कि पोस्ट भइसक्यो?",
+                    "zh": "我查一下！第二笔还是待入账，还是已经入账了？",
+                    "ko": "확인해 볼게요! 두 번째 건은 아직 승인 보류인가요, 확정 결제됐나요?"
+                  }
+                },
+                {
+                  "id": "l55-r-2",
+                  "en": "Sorry about that billing error! I'll refund that right back to your card.",
+                  "spokenText": "Sorry about that billing error! I'll refund that right back to your card.",
+                  "meaning": {
+                    "en": "Flagging a duplicate charge or billing error",
+                    "ja": "請求ミスで申し訳ありません！すぐにカードへ返金処理しますね。",
+                    "ne": "बिलिङ गल्तीको लागि माफ गर्नुहोला! म अहिल्यै तपाईंको कार्डमा रिफन्ड गरिदिन्छु।",
+                    "zh": "非常抱歉出现账单失误！我马上给您退回原卡。",
+                    "ko": "청구 오류 정말 죄송해요! 바로 카드로 환불해 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Starting with \"It looks like...\" keeps the tone calm and makes managers eager to help.",
+                "ja": "\"It looks like...\"（〜みたいなんです）と柔らかく切り出すと、店員も気持ちよくすぐ確認してくれます。",
+                "ne": "\"It looks like...\" बाट सुरु गर्दा कुराकानी शान्त रहन्छ र म्यानेजरले तुरुन्त सहयोग गर्छन्।",
+                "zh": "用 \"It looks like...\" 温和开场，经理通常会非常爽快地核对并退款。",
+                "ko": "\"It looks like...\"처럼 부드럽게 말하면 매니저도 부담 없이 바로 확인해 줘요."
+              }
+            },
+            {
+              "id": "l55-cl-2",
+              "situation": {
+                "en": "Checking if the charge is pending or posted",
+                "ja": "保留中（pending）か確定済み（posted）かを答えて対応を決める",
+                "ne": "पेन्डिङ हो कि पोस्ट भइसक्यो भनी स्पष्ट पार्दा",
+                "zh": "说明重复扣款是待入账还是已正式入账",
+                "ko": "승인 보류인지 확정 결제인지 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Manager asks",
+                "ja": "店長の質問",
+                "ne": "म्यानेजरको प्रश्न",
+                "zh": "经理问",
+                "ko": "매니저 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l55-p-3",
+                  "en": "Does your bank statement show both posted, or is one still pending?",
+                  "spokenText": "Does your bank statement show both posted, or is one still pending?",
+                  "meaning": {
+                    "en": "Checking if the charge is pending or posted",
+                    "ja": "明細では2件とも確定済みになっていますか、それとも1件は保留中ですか？",
+                    "ne": "तपाईंको बैंक स्टेटमेन्टमा दुवै पोस्ट भइसकेको छ कि एउटा अझै पेन्डिङ छ?",
+                    "zh": "你银行账单上显示两笔都已入账，还是有一笔仍在待入账？",
+                    "ko": "명세서에 두 건 다 확정됐나요, 아니면 한 건은 아직 승인 보류인가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l55-r-3",
+                  "en": "Both charges already posted on my statement this morning.",
+                  "spokenText": "Both charges already posted on my statement this morning.",
+                  "tag": {
+                    "en": "Needs refund",
+                    "ja": "返金が必要",
+                    "ne": "फिर्ता चाहिन्छ",
+                    "zh": "需办理退款",
+                    "ko": "환불 요청"
+                  },
+                  "meaning": {
+                    "en": "Checking if the charge is pending or posted",
+                    "ja": "今朝の時点で、2件とも明細で確定済みになっています。",
+                    "ne": "आज बिहान मेरो स्टेटमेन्टमा दुवै शुल्क पक्का (posted) भइसकेको छ।",
+                    "zh": "今天早上这两笔扣款都已经正式入账了。",
+                    "ko": "오늘 아침 명세서에 두 건 다 확정 결제로 올라왔어요."
+                  }
+                },
+                {
+                  "id": "l55-r-4",
+                  "en": "One posted, and the duplicate charge is still pending. Should I give it a couple days to drop off?",
+                  "spokenText": "One posted, and the duplicate charge is still pending. Should I give it a couple days to drop off?",
+                  "tag": {
+                    "en": "Wait 2-3 days",
+                    "ja": "様子を見る",
+                    "ne": "२-३ दिन कुर्ने",
+                    "zh": "观察几天",
+                    "ko": "며칠 지켜보기"
+                  },
+                  "meaning": {
+                    "en": "Checking if the charge is pending or posted",
+                    "ja": "1件は確定済みで、重複分はまだ保留中です。自然に消えるか数日待ったほうがいいですか？",
+                    "ne": "एउटा पोस्ट भइसक्यो, दोहोरो चाहिँ पेन्डिङ छ। आफैं हट्छ कि भनेर दुई-तीन दिन पर्खूँ त?",
+                    "zh": "一笔已入账，重复的那笔还在待入账。要等两三天看会不会自动消除吗？",
+                    "ko": "한 건은 확정됐고 중복 건은 승인 보류예요. 며칠 뒤 자동으로 빠지는지 지켜볼까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Hotels, restaurants, and gas pumps often create temporary pending holds that drop off automatically in 2-3 business days.",
+                "ja": "ホテルやレストラン、ガソリンスタンドでの仮押さえ（pending）は、2〜3営業日で自然に消えることがよくあります。",
+                "ne": "होटल, रेस्टुरेन्ट वा पेट्रोल पम्पको अस्थायी पेन्डिङ होल्ड प्रायः २-३ कार्यदिनमा आफैं हट्छ।",
+                "zh": "酒店、餐厅和加油站常会出现临时待入账预授权，一般2到3个工作日会自动消除。",
+                "ko": "호텔·식당·주유소의 승인 보류(pending) 내역은 보통 2~3영업일 내에 자동으로 사라져요."
+              }
+            },
+            {
+              "id": "l55-cl-3",
+              "situation": {
+                "en": "Checking refund timing & asking to waive an overdraft fee",
+                "ja": "返金が反映される日数を確認し、残高不足手数料の免除をお願いする",
+                "ne": "रिफन्ड आउने समय सोध्दा र ओभरड्राफ्ट शुल्क माफ गर्न अनुरोध गर्दा",
+                "zh": "询问退款到账天数，或请银行免除透支手续费",
+                "ko": "환불 반영 기간 묻기 · 초과 인출 수수료 면제 요청하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Agent says",
+                "ja": "担当者の返事",
+                "ne": "प्रतिनिधिको जवाफ",
+                "zh": "客服回应",
+                "ko": "직원 안내"
+              },
+              "replyRole": {
+                "en": "Your follow-up",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你的追问",
+                "ko": "이어서 묻기"
+              },
+              "prompts": [
+                {
+                  "id": "l55-p-4",
+                  "en": "All set! I just refunded that duplicate charge back to your card.",
+                  "spokenText": "All set! I just refunded that duplicate charge back to your card.",
+                  "meaning": {
+                    "en": "Checking refund timing & asking to waive an overdraft fee",
+                    "ja": "処理完了です！二重請求の分、今カードに返金しました。",
+                    "ne": "मिल्यो! त्यो दोहोरो काटिएको पैसा भर्खरै कार्डमा फिर्ता पठाइदिएँ।",
+                    "zh": "办妥了！刚把那笔重复扣款退回你卡里。",
+                    "ko": "처리됐어요! 중복 결제된 건 바로 카드로 환불해 드렸습니다."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l55-r-5",
+                  "en": "Thanks so much! Roughly how many business days until the refund shows up?",
+                  "spokenText": "Thanks so much! Roughly how many business days until the refund shows up?",
+                  "meaning": {
+                    "en": "Checking refund timing & asking to waive an overdraft fee",
+                    "ja": "ありがとうございます！返金が明細に載るまで、だいたい何営業日くらいかかりますか？",
+                    "ne": "धेरै धन्यवाद! रिफन्ड देखिन अन्दाजी कति कार्यदिन लाग्ला?",
+                    "zh": "太谢谢了！退款显示在账单上大概需要几个工作日？",
+                    "ko": "감사합니다! 환불 내역이 뜨기까지 영업일로 며칠쯤 걸릴까요?"
+                  }
+                },
+                {
+                  "id": "l55-r-6",
+                  "en": "That extra charge caused an overdraft fee - could you waive it just this once?",
+                  "spokenText": "That extra charge caused an overdraft fee, could you waive it just this once?",
+                  "tag": {
+                    "en": "Waive overdraft",
+                    "ja": "手数料の免除",
+                    "ne": "शुल्क मिनाहा",
+                    "zh": "申请免透支费",
+                    "ko": "수수료 면제"
+                  },
+                  "meaning": {
+                    "en": "Checking refund timing & asking to waive an overdraft fee",
+                    "ja": "その二重請求のせいで残高不足手数料が発生してしまったのですが、今回だけ免除してもらえませんか？",
+                    "ne": "त्यो अतिरिक्त बिलले ओभरड्राफ्ट शुल्क लाग्यो - के यसपटकलाई माफ गरिदिन मिल्छ?",
+                    "zh": "那笔多扣的钱导致了透支费，这次能不能帮我免掉呀？",
+                    "ko": "그 중복 결제 때문에 초과 인출 수수료가 붙었는데, 이번 한 번만 면제해 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Card refunds take 3-5 business days. If a duplicate charge triggers your first overdraft fee, banks often waive it when you ask politely.",
+                "ja": "カードの返金には3〜5営業日かかります。誤請求で初めて残高不足手数料がついた場合、銀行に頼むと免除してもらえることが多いです。",
+                "ne": "कार्ड रिफन्ड आउन ३-५ कार्यदिन लाग्छ। गल्तीले पहिलो ओभरड्राफ्ट शुल्क लागेमा बैंकलाई विनम्र अनुरोध गर्दा प्रायः माफ गरिदिन्छन्।",
+                "zh": "刷卡退款需3到5个工作日。如果因扣错款导致首次透支费，礼貌向银行申请通常可以减免。",
+                "ko": "카드 환불은 3~5영업일 걸려요. 오류 때문에 처음 초과 인출 수수료가 나왔다면 정중히 요청해 면제받을 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l55-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Cafe Follow-Up: Refunding a Double Charge",
+            "ja": "カフェでの確認：二重請求を返金してもらう",
+            "ne": "क्याफेमा फलो-अप: दोहोरो बिल फिर्ता लिँदा",
+            "zh": "回到咖啡店：找经理退回重复扣款",
+            "ko": "카페 방문: 매니저에게 중복 결제 환불받기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Monday morning at a neighborhood cafe. Asha stops by with her friend Hannah to show the manager a duplicate charge from Saturday's coffee run.",
+            "ja": "月曜日の朝、近所のカフェにて。アシャは友達のハンナと一緒に店を訪れ、土曜日のコーヒー代が二重に引き落とされていたことを店長に伝えます。",
+            "ne": "सोमबार बिहान नजिकैको क्याफेमा। आषा साथी हन्नासँग शनिबारको कफी बिल दुई चोटि काटिएको देखाउन क्याफे म्यानेजरकहाँ पुग्छिन्।",
+            "zh": "周一上午在社区咖啡店。阿莎和朋友汉娜一起来到店里，向店长反映周六买咖啡时被重复扣了两次钱。",
+            "ko": "월요일 아침 동네 카페. 아샤는 친구 해나와 함께 카페에 들러 지난 토요일 커피 주문이 중복 결제된 사실을 매니저에게 보여 줍니다."
+          },
+          "turns": [
+            {
+              "id": "l55-c1-t1",
+              "who": "Asha",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi! It looks like I got charged twice for Saturday's order.",
+              "spokenText": "Hi! It looks like I got charged twice for Saturday's order.",
+              "highlights": [
+                "Hi! It looks like I got charged twice for Saturday's order."
+              ],
+              "meaning": {
+                "en": "Hi! It looks like I got charged twice for Saturday's order.",
+                "ja": "こんにちは！土曜日の注文分が2回請求されているみたいなんです。",
+                "ne": "नमस्ते! शनिबारको अर्डरको पैसा दुई चोटि काटिएजस्तो देखियो।",
+                "zh": "你好！周六那单我好像被扣了两次钱。",
+                "ko": "안녕하세요! 토요일 주문 건이 두 번 결제된 것 같아서요."
+              }
+            },
+            {
+              "id": "l55-c1-t2",
+              "who": "Manager",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Let me check! Is the second one still pending, or posted?",
+              "spokenText": "Let me check! Is the second one still pending, or posted?",
+              "highlights": [
+                "pending",
+                "posted"
+              ],
+              "meaning": {
+                "en": "Let me check! Is the second one still pending, or posted?",
+                "ja": "確認しますね！2件目はまだ保留中ですか、それとも確定済みですか？",
+                "ne": "म हेर्छु है! दोस्रो चाहिँ अझै पेन्डिङ छ कि पोस्ट भइसक्यो?",
+                "zh": "我查一下！第二笔还是待入账，还是已经入账了？",
+                "ko": "확인해 볼게요! 두 번째 건은 아직 승인 보류인가요, 확정 결제됐나요?"
+              }
+            },
+            {
+              "id": "l55-c1-t3",
+              "who": "Asha",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Both charges already posted on my statement for $14.50 each.",
+              "spokenText": "Both charges already posted on my statement for fourteen fifty each.",
+              "highlights": [
+                "Both charges already posted on my statement"
+              ],
+              "meaning": {
+                "en": "Both charges already posted on my statement for $14.50 each.",
+                "ja": "14ドル50セントずつ、2件ともすでに明細で確定しています。",
+                "ne": "१४ डलर ५० सेन्टको दरले दुवै शुल्क स्टेटमेन्टमा पोस्ट भइसक्यो।",
+                "zh": "两笔14.50美元都已经正式入账了。",
+                "ko": "14달러 50센트씩 두 건 다 명세서에 확정 결제됐어요."
+              }
+            },
+            {
+              "id": "l55-c1-t4",
+              "who": "Manager",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "You're right! Just refunded that duplicate charge back to your card.",
+              "spokenText": "You're right! Just refunded that duplicate charge back to your card.",
+              "highlights": [
+                "duplicate charge"
+              ],
+              "meaning": {
+                "en": "You're right! Just refunded that duplicate charge back to your card.",
+                "ja": "本当ですね！二重請求の分、今カードに返金処理しました。",
+                "ne": "हो रहेछ! त्यो दोहोरो काटिएको पैसा भर्खरै कार्डमा फिर्ता पठाइदिएँ।",
+                "zh": "确实刷重了！刚把那笔重复扣款退回你卡里了。",
+                "ko": "맞네요! 중복 결제된 건은 방금 카드로 환불 처리해 드렸어요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Reporting Card Fraud & Disputing Charges with Your Bank",
+        "ja": "不正利用をカード会社に報告し、チャージバックを申請する",
+        "ne": "कार्डको फ्रड जानकारी गराउने र बैंकमा उजुरी गर्ने",
+        "zh": "向银行报告盗刷并发起消费争议申诉",
+        "ko": "카드사에 부정 결제 신고하고 이의 신청하기"
+      },
+      "shortTitle": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "lead": {
+        "en": "Freeze your card in the app, report unauthorized charges or merchant disputes, and ask about temporary credit and a replacement card.",
+        "ja": "アプリでカードを凍結したうえで不正利用や異議申し立てを伝え、調査中の仮返金と再発行カードを依頼しましょう。",
+        "ne": "एपमा कार्ड फ्रिज गरी अनधिकृत खर्च वा डिस्प्युट रिपोर्ट गर्नुहोस्, अनि अस्थायी क्रेडिट र नयाँ कार्डबारे सोध्नुहोस्।",
+        "zh": "先在App里冻结卡片，清楚报告盗刷或消费争议，并询问调查期间的临时退款与补发新卡。",
+        "ko": "앱에서 카드를 일시 정지한 뒤 무단 결제나 이의 신청을 알리고, 임시 크레딧과 재발급 카드를 요청해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "phone-call",
+      "phraseSceneCaption": {
+        "en": "Calling the number on the back of your card after freezing it in the app to dispute an unauthorized charge.",
+        "ja": "アプリでカードを凍結したあと、カード裏面の番号に電話して不正利用の異議申し立てをする場面です。",
+        "ne": "एपमा कार्ड फ्रिज गरेपछि कार्डपछाडिको नम्बरमा फोन गरी अनधिकृत खर्चको उजुरी गर्दै।",
+        "zh": "在App里冻结卡片后拨打卡片背面的客服电话，申诉未授权消费并补办新卡。",
+        "ko": "앱에서 카드를 정지한 뒤 카드 뒷면 번호로 전화해 부정 결제 이의 신청을 하는 장면이에요."
+      },
+      "phraseSeed": 553,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l55-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l55-cl-4",
+              "situation": {
+                "en": "Reporting an unauthorized charge or filing a dispute",
+                "ja": "不正利用（身に覚えのない請求）や返金拒否の異議申し立てを伝える",
+                "ne": "अनधिकृत खर्च वा डिस्प्युटबारे बैंकलाई जानकारी दिँदा",
+                "zh": "向银行报告未授权盗刷或发起商家拒付申诉",
+                "ko": "카드사에 무단 결제 신고하거나 결제 이의 신청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You report",
+                "ja": "あなたの申告",
+                "ne": "तपाईंको रिपोर्ट",
+                "zh": "你报告",
+                "ko": "신고 말하기"
+              },
+              "replyRole": {
+                "en": "Specialist replies",
+                "ja": "担当者の返事",
+                "ne": "विशेषज्ञको जवाफ",
+                "zh": "专员回应",
+                "ko": "상담원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l55-p-5",
+                  "en": "Hi, I see an unauthorized charge for $240 on my card that I didn't make.",
+                  "spokenText": "Hi, I see an unauthorized charge for two hundred forty dollars on my card that I didn't make.",
+                  "meaning": {
+                    "en": "Reporting an unauthorized charge or filing a dispute",
+                    "ja": "こんにちは。カードに身に覚えのない240ドルの不正な請求があるのですが。",
+                    "ne": "नमस्ते, मेरो कार्डमा मैले नगरेको $२४० को अनधिकृत खर्च देखिएको छ।",
+                    "zh": "你好，我看到卡上有一笔240美元的未授权消费，不是我刷的。",
+                    "ko": "안녕하세요, 제 카드에 제가 쓰지 않은 240달러짜리 무단 결제 내역이 있어요."
+                  }
+                },
+                {
+                  "id": "l55-p-6",
+                  "en": "The seller wouldn't refund me, so I'd like to dispute a charge.",
+                  "spokenText": "The seller wouldn't refund me, so I'd like to dispute a charge.",
+                  "tag": {
+                    "en": "Merchant dispute",
+                    "ja": "異議申し立て",
+                    "ne": "डिस्प्युट",
+                    "zh": "商家争议",
+                    "ko": "결제 이의 신청"
+                  },
+                  "meaning": {
+                    "en": "Reporting an unauthorized charge or filing a dispute",
+                    "ja": "販売店が返金してくれないので、この請求の異議申し立てをしたいです。",
+                    "ne": "बिक्रेताले पैसा फिर्ता दिन मानेन, त्यसैले म यो शुल्कमा डिस्प्युट गर्न चाहन्छु।",
+                    "zh": "商家拒绝退款，所以我想对这笔消费发起争议申诉。",
+                    "ko": "판매자가 환불을 안 해 줘서 이 결제 건에 대해 이의 신청을 하고 싶어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l55-r-7",
+                  "en": "I see that transaction now. Let's block that card right away and check recent swipes.",
+                  "spokenText": "I see that transaction now. Let's block that card right away and check recent swipes.",
+                  "meaning": {
+                    "en": "Reporting an unauthorized charge or filing a dispute",
+                    "ja": "該当の取引を確認しました。すぐにそのカードを止めて、直近の利用履歴を確認しましょう。",
+                    "ne": "मैले त्यो कारोबार देखें। यो कार्ड तुरुन्तै बन्द गरेर पछिल्ला कारोबार जाँचौं।",
+                    "zh": "我看到那笔交易了，我们马上停掉这张卡并核对最近的消费。",
+                    "ko": "해당 거래 확인했습니다. 바로 그 카드를 정지하고 최근 결제 내역을 같이 확인할게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Say \"unauthorized charge\" for fraud to trigger zero-liability protection; use \"dispute a charge\" when a seller won't refund a bad order.",
+                "ja": "不正利用には補償制度が動く正確な用語 \"unauthorized charge\" を使い、お店が返金しないときは \"dispute a charge\" と言います。",
+                "ne": "फ्रडका लागि \"unauthorized charge\" र पसलेले पैसा फिर्ता नदिँदा \"dispute a charge\" भन्ने गरिन्छ।",
+                "zh": "盗刷用标准术语 unauthorized charge；商家不肯退款或未发货时用 dispute a charge。",
+                "ko": "도용 피해는 \"unauthorized charge\", 가맹점 환불 거부는 \"dispute a charge\"라고 구분해 말하세요."
+              }
+            },
+            {
+              "id": "l55-cl-5",
+              "situation": {
+                "en": "Sorting real purchases from fraud on a security call",
+                "ja": "セキュリティ確認の電話で自分の買い物と不正利用を仕分ける",
+                "ne": "बैंकको सुरक्षा कलमा आफ्नो र शंकास्पद खर्च छुट्याउँदा",
+                "zh": "在银行防盗刷核查电话中确认哪些消费是本人操作",
+                "ko": "보안 확인 통화에서 내 결제와 부정 결제 구분하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Specialist asks",
+                "ja": "担当者の確認",
+                "ne": "बैंकको प्रश्न",
+                "zh": "专员核对",
+                "ko": "상담원 질문"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの答え",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l55-p-7",
+                  "en": "Let's check your last three charges - do you recognize them?",
+                  "spokenText": "Let's check your last three charges, do you recognize them?",
+                  "meaning": {
+                    "en": "Sorting real purchases from fraud on a security call",
+                    "ja": "直近3件の決済を確認します。どれも心当たりがありますか？",
+                    "ne": "तपाईंका पछिल्ला तीन कारोबार हेरौं - यी सबै चिन्नुहुन्छ?",
+                    "zh": "我们来核对最近三笔消费，这些您都认识吗？",
+                    "ko": "최근 결제 세 건을 확인해 볼게요. 전부 본인이 쓰신 건가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l55-r-8",
+                  "en": "The coffee shop one was me, I don't recognize the other two.",
+                  "spokenText": "The coffee shop one was me, I don't recognize the other two.",
+                  "meaning": {
+                    "en": "Sorting real purchases from fraud on a security call",
+                    "ja": "カフェの分は私ですが、残りの2件は身に覚えがありません。",
+                    "ne": "कफी सपको चाहिँ मैले नै तिरेको हो, अरू दुइटा मैले चिनिनँ।",
+                    "zh": "咖啡店那笔是我刷的，另外两笔我不认识。",
+                    "ko": "커피숍 결제는 제가 한 거고, 나머지 두 건은 모르는 내역이에요."
+                  }
+                },
+                {
+                  "id": "l55-r-9",
+                  "en": "I don't recognize this charge at all.",
+                  "spokenText": "I don't recognize this charge at all.",
+                  "meaning": {
+                    "en": "Sorting real purchases from fraud on a security call",
+                    "ja": "この請求にはまったく心当たりがありません。",
+                    "ne": "यो खर्चबारे मलाई पटक्कै थाहा छैन।",
+                    "zh": "这笔扣款我完全没有印象。",
+                    "ko": "이 결제 내역은 전혀 모르는 건이에요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "If a suspicious fraud text or call reaches you, hang up and dial the number printed on the back of your card.",
+                "ja": "不審な電話やSMSが届いたときは、一度切ってカード裏面の公式番号に自分でかけ直すと安全です。",
+                "ne": "शंकास्पद कल आएमा फोन काटेर कार्डको पछाडि लेखिएको नम्बरमा आफैं कल गर्नु सुरक्षित हुन्छ।",
+                "zh": "接到可疑防盗刷来电时先挂断，自己拨打卡片背面的官方客服电话最安全。",
+                "ko": "의심스러운 사기 알림 전화를 받으면 끊고 카드 뒷면에 적힌 번호로 직접 거는 게 안전해요."
+              }
+            },
+            {
+              "id": "l55-cl-5b",
+              "situation": {
+                "en": "Reporting an ATM that kept your card",
+                "ja": "ATMにカードが吸い込まれたときに停止を頼む",
+                "ne": "ATM मेसिनले कार्ड अड्काउँदा बन्द गर्न अनुरोध गर्दा",
+                "zh": "ATM机吞卡时立即致电注销银行卡",
+                "ko": "ATM이 카드를 삼켰을 때 즉시 정지 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You report",
+                "ja": "あなたの報告",
+                "ne": "तपाईंको रिपोर्ट",
+                "zh": "你报告",
+                "ko": "신고 말하기"
+              },
+              "replyRole": {
+                "en": "Specialist replies",
+                "ja": "担当者の対応",
+                "ne": "बैंकको जवाफ",
+                "zh": "专员回应",
+                "ko": "상담원 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l55-r-10",
+                  "en": "Hi, the ATM outside just kept my card - can you cancel it?",
+                  "spokenText": "Hi, the ATM outside just kept my card, can you cancel it?",
+                  "tag": {
+                    "en": "ATM kept card",
+                    "ja": "ATM吸い込み",
+                    "ne": "ATM मा अड्कियो",
+                    "zh": "ATM吞卡",
+                    "ko": "ATM 카드 삼킴"
+                  },
+                  "meaning": {
+                    "en": "Reporting an ATM that kept your card",
+                    "ja": "すみません、外のATMにカードが吸い込まれてしまったので停止できますか？",
+                    "ne": "नमस्ते, बाहिरको ATM ले मेरो कार्ड अड्कायो - के यो बन्द गरिदिन मिल्छ?",
+                    "zh": "你好，外面的ATM机刚才把我的卡吞了，能帮我注销吗？",
+                    "ko": "저기, 바깥 ATM 기계가 제 카드를 먹어서 정지해 주실 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l55-r-10b",
+                  "en": "I'll cancel that card right away and send out a replacement card.",
+                  "spokenText": "I'll cancel that card right away and send out a replacement card.",
+                  "meaning": {
+                    "en": "Reporting an ATM that kept your card",
+                    "ja": "すぐにそのカードを停止して、再発行カードをお送りしますね。",
+                    "ne": "म अहिल्यै त्यो कार्ड बन्द गरेर नयाँ कार्ड पठाइदिन्छु है।",
+                    "zh": "我马上为您注销这张卡，并补寄一张新卡。",
+                    "ko": "바로 그 카드를 정지하고 재발급 카드를 보내 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "If an ATM keeps your card after hours, call the number on your banking app right away to cancel it instead of waiting for the branch to open.",
+                "ja": "営業時間外にATMにカードが吸い込まれたら、店舗が開くのを待たずすぐ銀行に電話して停止しましょう。",
+                "ne": "बैंक बन्द भएको बेला ATM मा कार्ड अड्किए शाखा खुल्ने समय नकुरी तुरुन्तै फोन गरेर बन्द गराउनुहोस्।",
+                "zh": "非营业时间遇到ATM吞卡时，不要等到网点开门，马上联系银行客服注销最安全。",
+                "ko": "영업시간 외에 ATM이 카드를 삼켰다면 지점 문을 열 때까지 기다리지 말고 바로 전화해 정지하세요."
+              }
+            },
+            {
+              "id": "l55-cl-6",
+              "situation": {
+                "en": "Freezing your card, temporary credit & replacement card",
+                "ja": "カードを凍結済みと伝え、仮返金と再発行カード・Apple Pay即日利用を確認する",
+                "ne": "कार्ड फ्रिज गरेको बताउँदै अस्थायी क्रेडिट र नयाँ कार्ड आजै चलाउन मिल्छ कि सोध्दा",
+                "zh": "说明已冻卡，确认临时退款与新卡能否当天绑Apple Pay",
+                "ko": "카드 잠금 알리고 임시 크레딧 · 재발급 카드 즉시 등록 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "이어서 묻기"
+              },
+              "replyRole": {
+                "en": "Specialist confirms",
+                "ja": "担当者の返事",
+                "ne": "विशेषज्ञको जवाफ",
+                "zh": "专员确认",
+                "ko": "상담원 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l55-p-8",
+                  "en": "I already froze my card in the app. Will I get a temporary credit while you look into it?",
+                  "spokenText": "I already froze my card in the app. Will I get a temporary credit while you look into it?",
+                  "meaning": {
+                    "en": "Freezing your card, temporary credit & replacement card",
+                    "ja": "アプリでカードは凍結済みです。調査中は仮の返金（テンポラリークレジット）が入りますか？",
+                    "ne": "मैले एपमा कार्ड फ्रिज गरिसकें। छानबिन हुँदै गर्दा अस्थायी क्रेडिट आउँछ त?",
+                    "zh": "我已经在App里把卡冻结了。调查期间会先给我一笔临时退款吗？",
+                    "ko": "앱에서 카드는 이미 잠가 뒀어요. 조사하는 동안 임시 크레딧이 들어오나요?"
+                  }
+                },
+                {
+                  "id": "l55-p-9",
+                  "en": "Can I add the replacement card to Apple Pay today?",
+                  "spokenText": "Can I add the replacement card to Apple Pay today?",
+                  "meaning": {
+                    "en": "Freezing your card, temporary credit & replacement card",
+                    "ja": "再発行されたカードは今日からApple Payに追加して使えますか？",
+                    "ne": "के म नयाँ कार्ड आजै Apple Pay मा राख्न सक्छु?",
+                    "zh": "补办的新卡今天就能加进Apple Pay里用吗？",
+                    "ko": "재발급 카드는 오늘 바로 애플페이에 추가할 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l55-r-11",
+                  "en": "Yes! Your temporary credit posts tomorrow, and a replacement card is on the way.",
+                  "spokenText": "Yes! Your temporary credit posts tomorrow, and a replacement card is on the way.",
+                  "meaning": {
+                    "en": "Freezing your card, temporary credit & replacement card",
+                    "ja": "はい！明日には仮返金が反映され、再発行カードも発送されます。",
+                    "ne": "आउँछ! भोलि नै अस्थायी क्रेडिट जम्मा हुन्छ र नयाँ कार्ड पनि आउँदै छ।",
+                    "zh": "会的！临时退款明天到账，补办的新卡也已经寄出了。",
+                    "ko": "네! 내일 임시 크레딧이 반영되고, 재발급 카드도 바로 발송됩니다."
+                  }
+                },
+                {
+                  "id": "l55-r-12",
+                  "en": "Yep, you can activate the digital card in Apple Pay right from the app.",
+                  "spokenText": "Yep, you can activate the digital card in Apple Pay right from the app.",
+                  "meaning": {
+                    "en": "Freezing your card, temporary credit & replacement card",
+                    "ja": "はい、アプリからすぐApple Payにデジタルカードを追加できますよ。",
+                    "ne": "मिल्छ, एपबाटै तुरुन्तै Apple Pay मा डिजिटल कार्ड चलाउन सक्नुहुन्छ।",
+                    "zh": "可以，您现在就能在App里先把新卡加进Apple Pay。",
+                    "ko": "네, 앱에서 바로 디지털 카드를 애플페이에 등록해 쓰실 수 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Most banks issue temporary credit in 1-2 days and let you use your digital replacement card before the plastic arrives.",
+                "ja": "多くの銀行では1〜2日で仮返金が入り、郵送のカードが届く前でもアプリからすぐApple Payで使えます。",
+                "ne": "प्रायः बैंकले १-२ दिनमा अस्थायी क्रेडिट हालिदिन्छन् र कार्ड आइपुग्नुअघि नै एपबाट Apple Pay चल्छ।",
+                "zh": "银行一般一两天内就会打入临时退款，实体卡寄到前也能先用手机绑定新卡支付。",
+                "ko": "대부분의 은행은 1~2일 내로 임시 크레딧을 넣어 주고, 실물 카드 배송 전에도 애플페이로 바로 쓸 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l55-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Right Outside the Cafe: Calling the Bank Fraud Line",
+            "ja": "カフェを出た直後：不正利用窓口に電話して再発行と仮返金を頼む",
+            "ne": "क्याफेबाट निस्किएपछि: बैंकको फ्रड शाखामा फोन गरी उजुरी गर्दा",
+            "zh": "走出咖啡店后：致电银行防盗刷专线申诉并补卡",
+            "ko": "카페를 나오며 이어서: 은행 부정 사용 전담팀에 신고하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Ten minutes later, stepping out of the cafe with Hannah. Asha opens her banking app to verify the coffee refund and spots an unfamiliar $240 charge, so she freezes her card and calls the fraud line.",
+            "ja": "10分後、ハンナとカフェを出たところ。アシャが返金を確認しようと銀行アプリを開くと見知らぬ240ドルの請求が見つかり、カードを凍結して不正利用窓口に電話します。",
+            "ne": "दस मिनेटपछि हन्नासँग क्याफेबाट बाहिर निस्कँदै। आषाले रिफन्ड जाँच्न बैंक एप खोल्दा नचिनेको $२४० को खर्च देख्छिन्, त्यसैले कार्ड फ्रिज गरी फ्रड विभागमा फोन गर्छिन्।",
+            "zh": "十分钟后和汉娜走出咖啡店。阿莎打开银行App查看咖啡退款时，意外发现一笔240美元的陌生消费，她立刻锁卡并拨打银行防盗刷专线。",
+            "ko": "10분 뒤 해나와 카페를 나온 직후. 아샤가 환불을 확인하려고 은행 앱을 열었다가 낯선 240달러 결제 내역을 발견하고, 카드를 잠근 뒤 전담팀에 전화합니다."
+          },
+          "turns": [
+            {
+              "id": "l55-c2-t1",
+              "who": "Asha",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi, I see an unauthorized charge for $240 on my card.",
+              "spokenText": "Hi, I see an unauthorized charge for two hundred forty dollars on my card.",
+              "highlights": [
+                "I see an unauthorized charge for $240 on my card"
+              ],
+              "meaning": {
+                "en": "Hi, I see an unauthorized charge for $240 on my card.",
+                "ja": "こんにちは。カードに身に覚えのない240ドルの不正な請求があります。",
+                "ne": "नमस्ते, मेरो कार्डमा $२४० को अनधिकृत खर्च देखिएको छ।",
+                "zh": "你好，我看到卡上有一笔240美元的未授权消费。",
+                "ko": "안녕하세요, 제 카드에 240달러짜리 무단 결제 내역이 있어요."
+              }
+            },
+            {
+              "id": "l55-c2-t2",
+              "who": "Specialist",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "I see that transaction now. Let's block that card right away.",
+              "spokenText": "I see that transaction now. Let's block that card right away.",
+              "highlights": [],
+              "meaning": {
+                "en": "I see that transaction now. Let's block that card right away.",
+                "ja": "該当の取引を確認しました。すぐにこのカードを止めましょう。",
+                "ne": "मैले त्यो कारोबार देखें। यो कार्ड तुरुन्तै बन्द गरौँ है।",
+                "zh": "我看到那笔交易了，我们马上把这张卡停掉。",
+                "ko": "해당 거래 확인했습니다. 바로 그 카드를 정지할게요."
+              }
+            },
+            {
+              "id": "l55-c2-t3",
+              "who": "Asha",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "I already froze my card in the app. Will I get a temporary credit?",
+              "spokenText": "I already froze my card in the app. Will I get a temporary credit?",
+              "highlights": [
+                "froze my card",
+                "Will I get a temporary credit"
+              ],
+              "meaning": {
+                "en": "I already froze my card in the app. Will I get a temporary credit?",
+                "ja": "アプリで凍結済みです。調査中は仮の返金が入りますか？",
+                "ne": "मैले एपबाट कार्ड फ्रिज गरिसकें। के मलाई अस्थायी क्रेडिट आउँछ?",
+                "zh": "我已经在App里冻结卡片了。调查期间会先给我临时退款吗？",
+                "ko": "앱에서 이미 잠가 뒀어요. 조사 기간에 임시 크레딧이 들어오나요?"
+              }
+            },
+            {
+              "id": "l55-c2-t4",
+              "who": "Specialist",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yes! Your temporary credit posts tomorrow, and a replacement card is on the way.",
+              "spokenText": "Yes! Your temporary credit posts tomorrow, and a replacement card is on the way.",
+              "highlights": [
+                "temporary credit",
+                "replacement card"
+              ],
+              "meaning": {
+                "en": "Yes! Your temporary credit posts tomorrow, and a replacement card is on the way.",
+                "ja": "はい！明日には仮返金が反映され、再発行カードも発送されます。",
+                "ne": "आउँछ! भोलि नै अस्थायी क्रेडिट जम्मा हुन्छ र नयाँ कार्ड पनि आउँदै छ।",
+                "zh": "会的！临时退款明天到账，补办的新卡也已经寄出了。",
+                "ko": "네! 내일 임시 크레딧이 반영되고, 재발급 카드도 바로 발송됩니다."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l55-vc-2",
+      "en": "I spotted a duplicate charge from Saturday's coffee.",
+      "spokenText": "I spotted a duplicate charge from Saturday's coffee.",
+      "practiceKind": "vocab",
+      "vocabWord": "duplicate charge",
+      "vocabWordSpoken": "duplicate charge",
+      "vocabShortGloss": {
+        "ja": "二重請求",
+        "ne": "दोहोरो शुल्क",
+        "zh": "重复扣款",
+        "ko": "중복 결제"
+      },
+      "vocabMeaningEn": "the exact same purchase accidentally billed two times on your card",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "duplicate charge",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Dispute & Fraud Words",
+        "ja": "請求ミス・不正対策",
+        "ne": "बिल र कार्ड सुरक्षा",
+        "zh": "争议与防盗刷词",
+        "ko": "청구·보안 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: duplicate charge",
+        "ja": "重要単語：duplicate charge",
+        "ne": "मुख्य शब्द: duplicate charge",
+        "zh": "核心词汇：duplicate charge",
+        "ko": "핵심 단어: duplicate charge"
+      },
+      "meaning": {
+        "en": "the exact same purchase accidentally billed two times on your card",
+        "ja": "同じ買い物が誤って2回請求されてしまった二重引き落とし",
+        "ne": "एउटै खरिदको पैसा कार्डबाट भुलवश दुई चोटि काटिनु",
+        "zh": "同一笔消费不小心被刷了两次的重复扣款",
+        "ko": "똑같은 구매 건이 실수로 두 번 청구된 내역"
+      },
+      "scene": "phone-call",
+      "seed": 55,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-vc-3",
+      "en": "Report any unauthorized charge right away.",
+      "spokenText": "Report any unauthorized charge right away.",
+      "practiceKind": "vocab",
+      "vocabWord": "unauthorized charge",
+      "vocabWordSpoken": "unauthorized charge",
+      "vocabShortGloss": {
+        "ja": "不正利用",
+        "ne": "अनधिकृत खर्च",
+        "zh": "盗刷消费",
+        "ko": "무단 결제"
+      },
+      "vocabMeaningEn": "a fraudulent purchase made on your card without your permission",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "unauthorized charge",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Dispute & Fraud Words",
+        "ja": "請求ミス・不正対策",
+        "ne": "बिल र कार्ड सुरक्षा",
+        "zh": "争议与防盗刷词",
+        "ko": "청구·보안 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: unauthorized charge",
+        "ja": "重要単語：unauthorized charge",
+        "ne": "मुख्य शब्द: unauthorized charge",
+        "zh": "核心词汇：unauthorized charge",
+        "ko": "핵심 단어: unauthorized charge"
+      },
+      "meaning": {
+        "en": "a fraudulent purchase made on your card without your permission",
+        "ja": "本人の許可なく行われた身に覚えのない不正決済",
+        "ne": "आफ्नो अनुमतिबिना अरूले नै गरिदिएको गलत वा चोरीको कारोबार",
+        "zh": "未经你本人同意发生的盗刷或欺诈消费",
+        "ko": "본인의 허락 없이 이루어진 도용·사기 결제"
+      },
+      "scene": "phone-call",
+      "seed": 56,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-vc-1",
+      "en": "Is that second charge still pending or posted?",
+      "spokenText": "Is that second charge still pending or posted?",
+      "practiceKind": "vocab",
+      "vocabWord": "pending",
+      "vocabWordSpoken": "pending",
+      "vocabShortGloss": {
+        "ja": "保留中",
+        "ne": "पेन्डिङ/रोकिएको",
+        "zh": "待入账",
+        "ko": "승인 보류"
+      },
+      "vocabMeaningEn": "a temporary card hold waiting to finalize",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "pending",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Dispute & Fraud Words",
+        "ja": "請求ミス・不正対策",
+        "ne": "बिल र कार्ड सुरक्षा",
+        "zh": "争议与防盗刷词",
+        "ko": "청구·보안 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: pending",
+        "ja": "重要単語：pending",
+        "ne": "मुख्य शब्द: pending",
+        "zh": "核心词汇：pending",
+        "ko": "핵심 단어: pending"
+      },
+      "meaning": {
+        "en": "a temporary card hold waiting to finalize",
+        "ja": "まだ決済が確定していない仮承認状態",
+        "ne": "अन्तिम रूप पाउन बाँकी अस्थायी होल्ड",
+        "zh": "尚未正式结算的临时预授权",
+        "ko": "아직 매입이 확정되지 않은 임시 가승인 상태"
+      },
+      "scene": "phone-call",
+      "seed": 57,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-vp-4",
+      "en": "Could you waive this overdraft fee just this once?",
+      "spokenText": "Could you waive this overdraft fee just this once?",
+      "practiceKind": "vocab",
+      "vocabWord": "overdraft fee",
+      "vocabWordSpoken": "overdraft fee",
+      "vocabShortGloss": {
+        "ja": "残高不足手数料",
+        "ne": "ओभरड्राफ्ट शुल्क",
+        "zh": "透支费",
+        "ko": "초과 인출 수수료"
+      },
+      "vocabMeaningEn": "a bank penalty charged when a payment pulls more money than is in your checking account",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "overdraft fee",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Dispute & Fraud Words",
+        "ja": "請求ミス・不正対策",
+        "ne": "बिल र कार्ड सुरक्षा",
+        "zh": "争议与防盗刷词",
+        "ko": "청구·보안 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: overdraft fee",
+        "ja": "重要単語：overdraft fee",
+        "ne": "मुख्य शब्द: overdraft fee",
+        "zh": "核心词汇：overdraft fee",
+        "ko": "핵심 단어: overdraft fee"
+      },
+      "meaning": {
+        "en": "a bank penalty charged when a payment pulls more money than is in your checking account",
+        "ja": "口座残高を超えて引き落としが起きたときに銀行から課される罰金手数料",
+        "ne": "खातामा भएको भन्दा बढी रकम काटिँदा बैंकले लगाउने अतिरिक्त शुल्क",
+        "zh": "支票账户余额不足以支付扣款时银行收取的透支罚款",
+        "ko": "계좌 잔액보다 많은 금액이 빠져나갈 때 은행에서 물리는 수수료"
+      },
+      "scene": "phone-call",
+      "seed": 58,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-vp-5",
+      "en": "I'm calling about a billing error on my statement.",
+      "spokenText": "I'm calling about a billing error on my statement.",
+      "practiceKind": "vocab",
+      "vocabWord": "billing error",
+      "vocabWordSpoken": "billing error",
+      "vocabShortGloss": {
+        "ja": "請求ミス",
+        "ne": "बिलिङ गल्ती",
+        "zh": "账单错误",
+        "ko": "청구 오류"
+      },
+      "vocabMeaningEn": "a mistake on a bill or statement, like the wrong total or charging after you canceled",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "billing error",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Dispute & Fraud Words",
+        "ja": "請求ミス・不正対策",
+        "ne": "बिल र कार्ड सुरक्षा",
+        "zh": "争议与防盗刷词",
+        "ko": "청구·보안 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: billing error",
+        "ja": "重要単語：billing error",
+        "ne": "मुख्य शब्द: billing error",
+        "zh": "核心词汇：billing error",
+        "ko": "핵심 단어: billing error"
+      },
+      "meaning": {
+        "en": "a mistake on a bill or statement, like the wrong total or charging after you canceled",
+        "ja": "解約後の引き落としや金額間違いなど、請求明細上の誤り",
+        "ne": "बन्द गरिसकेपछि काटिएको वा गलत रकम लेखिएको बिलिङ गल्ती",
+        "zh": "账单上出现的错误，如扣错金额或退订后仍扣费",
+        "ko": "잘못된 금액 청구나 해지 후 결제 등 명세서상의 오류"
+      },
+      "scene": "phone-call",
+      "seed": 59,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-vc-e1",
+      "en": "Both charges already posted on my bank statement.",
+      "spokenText": "Both charges already posted on my bank statement.",
+      "practiceKind": "vocab",
+      "vocabWord": "bank statement",
+      "vocabWordSpoken": "bank statement",
+      "vocabShortGloss": {
+        "ja": "利用明細",
+        "ne": "बैंक स्टेटमेन्ट",
+        "zh": "银行账单",
+        "ko": "거래 명세서"
+      },
+      "vocabMeaningEn": "your monthly or in-app record of every card charge and transfer",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "bank statement",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Dispute & Fraud Words",
+        "ja": "請求ミス・不正対策",
+        "ne": "बिल र कार्ड सुरक्षा",
+        "zh": "争议与防盗刷词",
+        "ko": "청구·보안 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: bank statement",
+        "ja": "重要単語：bank statement",
+        "ne": "मुख्य शब्द: bank statement",
+        "zh": "核心词汇：bank statement",
+        "ko": "핵심 단어: bank statement"
+      },
+      "meaning": {
+        "en": "your monthly or in-app record of every card charge and transfer",
+        "ja": "アプリや月次で確認できるすべてのカード利用・口座入出金の明細",
+        "ne": "कार्ड र खाताबाट भएका सबै कारोबार देखिने मासिक वा एप विवरण",
+        "zh": "在App里或每月收到的全部刷卡与转账流水记录",
+        "ko": "카드 결제와 계좌 입출금 내역이 모두 기록된 명세서"
+      },
+      "scene": "phone-call",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-vc-4",
+      "en": "I'd like to dispute a charge on my card.",
+      "spokenText": "I'd like to dispute a charge on my card.",
+      "practiceKind": "vocab",
+      "vocabWord": "dispute",
+      "vocabWordSpoken": "dispute",
+      "vocabShortGloss": {
+        "ja": "異議申し立て",
+        "ne": "डिस्प्युट/उजुरी",
+        "zh": "争议申诉",
+        "ko": "이의 신청"
+      },
+      "vocabMeaningEn": "asking your bank to reverse an unfair, wrong, or fraudulent charge",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "dispute",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Dispute & Fraud Words",
+        "ja": "請求ミス・不正対策",
+        "ne": "बिल र कार्ड सुरक्षा",
+        "zh": "争议与防盗刷词",
+        "ko": "청구·보안 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: dispute",
+        "ja": "重要単語：dispute",
+        "ne": "मुख्य शब्द: dispute",
+        "zh": "核心词汇：dispute",
+        "ko": "핵심 단어: dispute"
+      },
+      "meaning": {
+        "en": "asking your bank to reverse an unfair, wrong, or fraudulent charge",
+        "ja": "不当・不正な請求の取り消しを銀行に正式に求める手続き",
+        "ne": "गलत वा अनधिकृत कारोबार उल्ट्याउन बैंकलाई औपचारिक उजुरी गर्नु",
+        "zh": "要求银行撤销不合理、错误或盗刷扣款的消费争议申诉",
+        "ko": "부당하거나 잘못된 결제를 취소해 달라고 카드사에 정식 요청하는 것"
+      },
+      "scene": "phone-call",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-vp-8",
+      "en": "I went in the app to freeze my card right away.",
+      "spokenText": "I went in the app to freeze my card right away.",
+      "practiceKind": "vocab",
+      "vocabWord": "freeze card",
+      "vocabWordSpoken": "freeze card",
+      "vocabShortGloss": {
+        "ja": "カード一時停止",
+        "ne": "कार्ड फ्रिज गर्ने",
+        "zh": "冻结/锁卡",
+        "ko": "카드 정지/잠금"
+      },
+      "vocabMeaningEn": "locking your card in your banking app so no new purchases can go through",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "freeze my card",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Dispute & Fraud Words",
+        "ja": "請求ミス・不正対策",
+        "ne": "बिल र कार्ड सुरक्षा",
+        "zh": "争议与防盗刷词",
+        "ko": "청구·보안 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: freeze card",
+        "ja": "重要単語：freeze card",
+        "ne": "मुख्य शब्द: freeze card",
+        "zh": "核心词汇：freeze card",
+        "ko": "핵심 단어: freeze card"
+      },
+      "meaning": {
+        "en": "locking your card in your banking app so no new purchases can go through",
+        "ja": "銀行アプリでカードを一時的にロックして新しい決済を即座に止めること",
+        "ne": "नयाँ कारोबार रोक्न बैंक एपबाट कार्ड तुरुन्तै अस्थायी रूपमा लक गर्नु",
+        "zh": "在银行App里一键锁卡，立即阻止新的刷卡消费",
+        "ko": "새 결제가 승인되지 않도록 은행 앱에서 카드를 바로 잠그는 기능"
+      },
+      "scene": "phone-call",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-vc-5",
+      "en": "You'll see a temporary credit by tomorrow morning.",
+      "spokenText": "You'll see a temporary credit by tomorrow morning.",
+      "practiceKind": "vocab",
+      "vocabWord": "temporary credit",
+      "vocabWordSpoken": "temporary credit",
+      "vocabShortGloss": {
+        "ja": "仮返金",
+        "ne": "अस्थायी क्रेडिट",
+        "zh": "临时退款",
+        "ko": "임시 크레딧"
+      },
+      "vocabMeaningEn": "provisional refund money placed in your account while the bank investigates",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "temporary credit",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Dispute & Fraud Words",
+        "ja": "請求ミス・不正対策",
+        "ne": "बिल र कार्ड सुरक्षा",
+        "zh": "争议与防盗刷词",
+        "ko": "청구·보안 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: temporary credit",
+        "ja": "重要単語：temporary credit",
+        "ne": "मुख्य शब्द: temporary credit",
+        "zh": "核心词汇：temporary credit",
+        "ko": "핵심 단어: temporary credit"
+      },
+      "meaning": {
+        "en": "provisional refund money placed in your account while the bank investigates",
+        "ja": "銀行の調査中、一時的に口座や明細に戻される仮の返金額",
+        "ne": "बैंकले छानबिन गरुन्जेल खातामा अस्थायी रूपमा हालिदिने फिर्ता रकम",
+        "zh": "银行调查争议期间先垫付退回给你账户的临时款项",
+        "ko": "카드사가 조사를 진행하는 동안 우선 복구해 주는 임시 환불금"
+      },
+      "scene": "phone-call",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-vp-10",
+      "en": "Your replacement card should arrive in three days.",
+      "spokenText": "Your replacement card should arrive in three days.",
+      "practiceKind": "vocab",
+      "vocabWord": "replacement card",
+      "vocabWordSpoken": "replacement card",
+      "vocabShortGloss": {
+        "ja": "再発行カード",
+        "ne": "नयाँ कार्ड",
+        "zh": "补办新卡",
+        "ko": "재발급 카드"
+      },
+      "vocabMeaningEn": "a brand-new card with a fresh number mailed to you after fraud or loss",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "replacement card",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Dispute & Fraud Words",
+        "ja": "請求ミス・不正対策",
+        "ne": "बिल र कार्ड सुरक्षा",
+        "zh": "争议与防盗刷词",
+        "ko": "청구·보안 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: replacement card",
+        "ja": "重要単語：replacement card",
+        "ne": "मुख्य शब्द: replacement card",
+        "zh": "核心词汇：replacement card",
+        "ko": "핵심 단어: replacement card"
+      },
+      "meaning": {
+        "en": "a brand-new card with a fresh number mailed to you after fraud or loss",
+        "ja": "不正利用や紛失のあとに新しい番号で郵送される再発行カード",
+        "ne": "फ्रड वा हराएपछि नयाँ नम्बरसहित पठाइने अर्को कार्ड",
+        "zh": "发生盗刷或丢卡后银行重寄的一张新号码卡片",
+        "ko": "도용이나 분실 후 새 번호로 발급해 보내 주는 대체 카드"
+      },
+      "scene": "phone-call",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-p-1",
+      "en": "Hi! It looks like I got charged twice for Saturday's order.",
+      "spokenText": "Hi! It looks like I got charged twice for Saturday's order.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Let me check! Is the second one still pending, or posted?",
+        "spokenText": "Let me check! Is the second one still pending, or posted?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Double Charges",
+        "ja": "二重請求の解決",
+        "ne": "दोहोरो बिल सच्याउने",
+        "zh": "处理重复扣款",
+        "ko": "중복 결제 해결"
+      },
+      "contextCue": {
+        "en": "Flagging a duplicate charge or billing error - Starting with \"It looks like...\" keeps the tone calm and makes managers eager to help.",
+        "ja": "お店に二重請求や解約後の請求ミスを伝えて返金してもらう（\"It looks like...\"（〜みたいなんです）と柔らかく切り出すと、店員も気持ちよくすぐ確認してくれます。）",
+        "ne": "पसल वा कम्पनीलाई दोहोरो बिल वा बिलिङ गल्तीबारे बताउँदा (\"It looks like...\" बाट सुरु गर्दा कुराकानी शान्त रहन्छ र म्यानेजरले तुरुन्त सहयोग गर्छन्।)",
+        "zh": "向商家礼貌指出重复扣款或账单错误（用 \"It looks like...\" 温和开场，经理通常会非常爽快地核对并退款。）",
+        "ko": "매장에 중복 결제·청구 오류 알리고 환불 요청하기 (\"It looks like...\"처럼 부드럽게 말하면 매니저도 부담 없이 바로 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Flagging a duplicate charge or billing error",
+        "ja": "こんにちは！土曜日の注文分が2回請求されているみたいなんです。",
+        "ne": "नमस्ते! शनिबारको अर्डरको पैसा दुई चोटि काटिएजस्तो देखियो।",
+        "zh": "你好！周六那单我好像被扣了两次钱。",
+        "ko": "안녕하세요! 토요일 주문 건이 두 번 결제된 것 같아서요."
+      },
+      "scene": "phone-call",
+      "seed": 65,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l55-p-2",
+      "en": "I canceled last month, so there's a $19.99 billing error I'd like refunded.",
+      "spokenText": "I canceled last month, so there's a nineteen ninety-nine billing error I'd like refunded.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Let me check! Is the second one still pending, or posted?",
+        "spokenText": "Let me check! Is the second one still pending, or posted?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Double Charges",
+        "ja": "二重請求の解決",
+        "ne": "दोहोरो बिल सच्याउने",
+        "zh": "处理重复扣款",
+        "ko": "중복 결제 해결"
+      },
+      "contextCue": {
+        "en": "Flagging a duplicate charge or billing error - Starting with \"It looks like...\" keeps the tone calm and makes managers eager to help.",
+        "ja": "お店に二重請求や解約後の請求ミスを伝えて返金してもらう（\"It looks like...\"（〜みたいなんです）と柔らかく切り出すと、店員も気持ちよくすぐ確認してくれます。）",
+        "ne": "पसल वा कम्पनीलाई दोहोरो बिल वा बिलिङ गल्तीबारे बताउँदा (\"It looks like...\" बाट सुरु गर्दा कुराकानी शान्त रहन्छ र म्यानेजरले तुरुन्त सहयोग गर्छन्।)",
+        "zh": "向商家礼貌指出重复扣款或账单错误（用 \"It looks like...\" 温和开场，经理通常会非常爽快地核对并退款。）",
+        "ko": "매장에 중복 결제·청구 오류 알리고 환불 요청하기 (\"It looks like...\"처럼 부드럽게 말하면 매니저도 부담 없이 바로 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Flagging a duplicate charge or billing error",
+        "ja": "先月解約したのに19ドル99セントの請求ミスがあるので、返金をお願いしたいです。",
+        "ne": "मैले गएको महिना नै रद्द गरिसकेको थिएँ, त्यसैले यो $१९.९९ को बिलिङ गल्ती फिर्ता पाऊँ।",
+        "zh": "我上个月就取消了，这笔19.99美元属于账单错误，想申请退还。",
+        "ko": "지난달에 해지했는데 19.99달러 청구 오류가 있어서 환불받고 싶어요."
+      },
+      "scene": "phone-call",
+      "seed": 66,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l55-r-1",
+      "en": "Let me check! Is the second one still pending, or posted?",
+      "spokenText": "Let me check! Is the second one still pending, or posted?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Double Charges",
+        "ja": "二重請求の解決",
+        "ne": "दोहोरो बिल सच्याउने",
+        "zh": "处理重复扣款",
+        "ko": "중복 결제 해결"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! It looks like I got charged twice for Saturday's order.\" (Starting with \"It looks like...\" keeps the tone calm and makes managers eager to help.)",
+        "ja": "「Hi! It looks like I got charged twice for Saturday's order.」と言われたときの返事（\"It looks like...\"（〜みたいなんです）と柔らかく切り出すと、店員も気持ちよくすぐ確認してくれます。）",
+        "ne": "\"Hi! It looks like I got charged twice for Saturday's order.\" भन्दा फर्काउने जवाफ (\"It looks like...\" बाट सुरु गर्दा कुराकानी शान्त रहन्छ र म्यानेजरले तुरुन्त सहयोग गर्छन्।)",
+        "zh": "当对方说“Hi! It looks like I got charged twice for Saturday's order.”时的回应（用 \"It looks like...\" 温和开场，经理通常会非常爽快地核对并退款。）",
+        "ko": "\"Hi! It looks like I got charged twice for Saturday's order.\"라고 말을 걸어왔을 때의 대답 (\"It looks like...\"처럼 부드럽게 말하면 매니저도 부담 없이 바로 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Flagging a duplicate charge or billing error",
+        "ja": "確認しますね！2件目はまだ保留中ですか、それとも確定済みですか？",
+        "ne": "म हेर्छु है! दोस्रो चाहिँ अझै पेन्डिङ छ कि पोस्ट भइसक्यो?",
+        "zh": "我查一下！第二笔还是待入账，还是已经入账了？",
+        "ko": "확인해 볼게요! 두 번째 건은 아직 승인 보류인가요, 확정 결제됐나요?"
+      },
+      "scene": "phone-call",
+      "seed": 67,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l55-r-2",
+      "en": "Sorry about that billing error! I'll refund that right back to your card.",
+      "spokenText": "Sorry about that billing error! I'll refund that right back to your card.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Double Charges",
+        "ja": "二重請求の解決",
+        "ne": "दोहोरो बिल सच्याउने",
+        "zh": "处理重复扣款",
+        "ko": "중복 결제 해결"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! It looks like I got charged twice for Saturday's order.\" (Starting with \"It looks like...\" keeps the tone calm and makes managers eager to help.)",
+        "ja": "「Hi! It looks like I got charged twice for Saturday's order.」と言われたときの返事（\"It looks like...\"（〜みたいなんです）と柔らかく切り出すと、店員も気持ちよくすぐ確認してくれます。）",
+        "ne": "\"Hi! It looks like I got charged twice for Saturday's order.\" भन्दा फर्काउने जवाफ (\"It looks like...\" बाट सुरु गर्दा कुराकानी शान्त रहन्छ र म्यानेजरले तुरुन्त सहयोग गर्छन्।)",
+        "zh": "当对方说“Hi! It looks like I got charged twice for Saturday's order.”时的回应（用 \"It looks like...\" 温和开场，经理通常会非常爽快地核对并退款。）",
+        "ko": "\"Hi! It looks like I got charged twice for Saturday's order.\"라고 말을 걸어왔을 때의 대답 (\"It looks like...\"처럼 부드럽게 말하면 매니저도 부담 없이 바로 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Flagging a duplicate charge or billing error",
+        "ja": "請求ミスで申し訳ありません！すぐにカードへ返金処理しますね。",
+        "ne": "बिलिङ गल्तीको लागि माफ गर्नुहोला! म अहिल्यै तपाईंको कार्डमा रिफन्ड गरिदिन्छु।",
+        "zh": "非常抱歉出现账单失误！我马上给您退回原卡。",
+        "ko": "청구 오류 정말 죄송해요! 바로 카드로 환불해 드릴게요."
+      },
+      "scene": "phone-call",
+      "seed": 68,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l55-p-3",
+      "en": "Does your bank statement show both posted, or is one still pending?",
+      "spokenText": "Does your bank statement show both posted, or is one still pending?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Both charges already posted on my statement this morning.",
+        "spokenText": "Both charges already posted on my statement this morning."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Double Charges",
+        "ja": "二重請求の解決",
+        "ne": "दोहोरो बिल सच्याउने",
+        "zh": "处理重复扣款",
+        "ko": "중복 결제 해결"
+      },
+      "contextCue": {
+        "en": "Checking if the charge is pending or posted - Hotels, restaurants, and gas pumps often create temporary pending holds that drop off automatically in 2-3 business days.",
+        "ja": "保留中（pending）か確定済み（posted）かを答えて対応を決める（ホテルやレストラン、ガソリンスタンドでの仮押さえ（pending）は、2〜3営業日で自然に消えることがよくあります。）",
+        "ne": "पेन्डिङ हो कि पोस्ट भइसक्यो भनी स्पष्ट पार्दा (होटल, रेस्टुरेन्ट वा पेट्रोल पम्पको अस्थायी पेन्डिङ होल्ड प्रायः २-३ कार्यदिनमा आफैं हट्छ।)",
+        "zh": "说明重复扣款是待入账还是已正式入账（酒店、餐厅和加油站常会出现临时待入账预授权，一般2到3个工作日会自动消除。）",
+        "ko": "승인 보류인지 확정 결제인지 답하기 (호텔·식당·주유소의 승인 보류(pending) 내역은 보통 2~3영업일 내에 자동으로 사라져요.)"
+      },
+      "meaning": {
+        "en": "Checking if the charge is pending or posted",
+        "ja": "明細では2件とも確定済みになっていますか、それとも1件は保留中ですか？",
+        "ne": "तपाईंको बैंक स्टेटमेन्टमा दुवै पोस्ट भइसकेको छ कि एउटा अझै पेन्डिङ छ?",
+        "zh": "你银行账单上显示两笔都已入账，还是有一笔仍在待入账？",
+        "ko": "명세서에 두 건 다 확정됐나요, 아니면 한 건은 아직 승인 보류인가요?"
+      },
+      "scene": "phone-call",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-r-3",
+      "en": "Both charges already posted on my statement this morning.",
+      "spokenText": "Both charges already posted on my statement this morning.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Double Charges",
+        "ja": "二重請求の解決",
+        "ne": "दोहोरो बिल सच्याउने",
+        "zh": "处理重复扣款",
+        "ko": "중복 결제 해결"
+      },
+      "contextCue": {
+        "en": "When someone says \"Does your bank statement show both posted, or is one still pending?\" (Hotels, restaurants, and gas pumps often create temporary pending holds that drop off automatically in 2-3 business days.)",
+        "ja": "「Does your bank statement show both posted, or is one still pending?」と言われたときの返事（ホテルやレストラン、ガソリンスタンドでの仮押さえ（pending）は、2〜3営業日で自然に消えることがよくあります。）",
+        "ne": "\"Does your bank statement show both posted, or is one still pending?\" भन्दा फर्काउने जवाफ (होटल, रेस्टुरेन्ट वा पेट्रोल पम्पको अस्थायी पेन्डिङ होल्ड प्रायः २-३ कार्यदिनमा आफैं हट्छ।)",
+        "zh": "当对方说“Does your bank statement show both posted, or is one still pending?”时的回应（酒店、餐厅和加油站常会出现临时待入账预授权，一般2到3个工作日会自动消除。）",
+        "ko": "\"Does your bank statement show both posted, or is one still pending?\"라고 말을 걸어왔을 때의 대답 (호텔·식당·주유소의 승인 보류(pending) 내역은 보통 2~3영업일 내에 자동으로 사라져요.)"
+      },
+      "meaning": {
+        "en": "Checking if the charge is pending or posted",
+        "ja": "今朝の時点で、2件とも明細で確定済みになっています。",
+        "ne": "आज बिहान मेरो स्टेटमेन्टमा दुवै शुल्क पक्का (posted) भइसकेको छ।",
+        "zh": "今天早上这两笔扣款都已经正式入账了。",
+        "ko": "오늘 아침 명세서에 두 건 다 확정 결제로 올라왔어요."
+      },
+      "scene": "phone-call",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-r-4-chunk1",
+      "en": "One posted, and the duplicate charge is still pending.",
+      "spokenText": "One posted, and the duplicate charge is still pending.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Double Charges",
+        "ja": "二重請求の解決",
+        "ne": "दोहोरो बिल सच्याउने",
+        "zh": "处理重复扣款",
+        "ko": "중복 결제 해결"
+      },
+      "contextCue": {
+        "en": "When someone says \"Does your bank statement show both posted, or is one still pending?\" (Hotels, restaurants, and gas pumps often create temporary pending holds that drop off automatically in 2-3 business days.)",
+        "ja": "「Does your bank statement show both posted, or is one still pending?」と言われたときの返事（ホテルやレストラン、ガソリンスタンドでの仮押さえ（pending）は、2〜3営業日で自然に消えることがよくあります。）",
+        "ne": "\"Does your bank statement show both posted, or is one still pending?\" भन्दा फर्काउने जवाफ (होटल, रेस्टुरेन्ट वा पेट्रोल पम्पको अस्थायी पेन्डिङ होल्ड प्रायः २-३ कार्यदिनमा आफैं हट्छ।)",
+        "zh": "当对方说“Does your bank statement show both posted, or is one still pending?”时的回应（酒店、餐厅和加油站常会出现临时待入账预授权，一般2到3个工作日会自动消除。）",
+        "ko": "\"Does your bank statement show both posted, or is one still pending?\"라고 말을 걸어왔을 때의 대답 (호텔·식당·주유소의 승인 보류(pending) 내역은 보통 2~3영업일 내에 자동으로 사라져요.)"
+      },
+      "meaning": {
+        "en": "Checking if the charge is pending or posted",
+        "ja": "1件は確定済みで、重複分はまだ保留中です。自然に消えるか数日待ったほうがいいですか？",
+        "ne": "एउटा पोस्ट भइसक्यो, दोहोरो चाहिँ पेन्डिङ छ। आफैं हट्छ कि भनेर दुई-तीन दिन पर्खूँ त?",
+        "zh": "一笔已入账，重复的那笔还在待入账。要等两三天看会不会自动消除吗？",
+        "ko": "한 건은 확정됐고 중복 건은 승인 보류예요. 며칠 뒤 자동으로 빠지는지 지켜볼까요?"
+      },
+      "scene": "phone-call",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-r-4-chunk2",
+      "en": "Should I give it a couple days to drop off?",
+      "spokenText": "Should I give it a couple days to drop off?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Double Charges",
+        "ja": "二重請求の解決",
+        "ne": "दोहोरो बिल सच्याउने",
+        "zh": "处理重复扣款",
+        "ko": "중복 결제 해결"
+      },
+      "contextCue": {
+        "en": "When someone says \"Does your bank statement show both posted, or is one still pending?\" (Hotels, restaurants, and gas pumps often create temporary pending holds that drop off automatically in 2-3 business days.)",
+        "ja": "「Does your bank statement show both posted, or is one still pending?」と言われたときの返事（ホテルやレストラン、ガソリンスタンドでの仮押さえ（pending）は、2〜3営業日で自然に消えることがよくあります。）",
+        "ne": "\"Does your bank statement show both posted, or is one still pending?\" भन्दा फर्काउने जवाफ (होटल, रेस्टुरेन्ट वा पेट्रोल पम्पको अस्थायी पेन्डिङ होल्ड प्रायः २-३ कार्यदिनमा आफैं हट्छ।)",
+        "zh": "当对方说“Does your bank statement show both posted, or is one still pending?”时的回应（酒店、餐厅和加油站常会出现临时待入账预授权，一般2到3个工作日会自动消除。）",
+        "ko": "\"Does your bank statement show both posted, or is one still pending?\"라고 말을 걸어왔을 때의 대답 (호텔·식당·주유소의 승인 보류(pending) 내역은 보통 2~3영업일 내에 자동으로 사라져요.)"
+      },
+      "meaning": {
+        "en": "Checking if the charge is pending or posted",
+        "ja": "1件は確定済みで、重複分はまだ保留中です。自然に消えるか数日待ったほうがいいですか？",
+        "ne": "एउटा पोस्ट भइसक्यो, दोहोरो चाहिँ पेन्डिङ छ। आफैं हट्छ कि भनेर दुई-तीन दिन पर्खूँ त?",
+        "zh": "一笔已入账，重复的那笔还在待入账。要等两三天看会不会自动消除吗？",
+        "ko": "한 건은 확정됐고 중복 건은 승인 보류예요. 며칠 뒤 자동으로 빠지는지 지켜볼까요?"
+      },
+      "scene": "phone-call",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-p-4",
+      "en": "All set! I just refunded that duplicate charge back to your card.",
+      "spokenText": "All set! I just refunded that duplicate charge back to your card.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Thanks so much! Roughly how many business days until the refund shows up?",
+        "spokenText": "Thanks so much! Roughly how many business days until the refund shows up?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Double Charges",
+        "ja": "二重請求の解決",
+        "ne": "दोहोरो बिल सच्याउने",
+        "zh": "处理重复扣款",
+        "ko": "중복 결제 해결"
+      },
+      "contextCue": {
+        "en": "Checking refund timing & asking to waive an overdraft fee - Card refunds take 3-5 business days. If a duplicate charge triggers your first overdraft fee, banks often waive it when you ask politely.",
+        "ja": "返金が反映される日数を確認し、残高不足手数料の免除をお願いする（カードの返金には3〜5営業日かかります。誤請求で初めて残高不足手数料がついた場合、銀行に頼むと免除してもらえることが多いです。）",
+        "ne": "रिफन्ड आउने समय सोध्दा र ओभरड्राफ्ट शुल्क माफ गर्न अनुरोध गर्दा (कार्ड रिफन्ड आउन ३-५ कार्यदिन लाग्छ। गल्तीले पहिलो ओभरड्राफ्ट शुल्क लागेमा बैंकलाई विनम्र अनुरोध गर्दा प्रायः माफ गरिदिन्छन्।)",
+        "zh": "询问退款到账天数，或请银行免除透支手续费（刷卡退款需3到5个工作日。如果因扣错款导致首次透支费，礼貌向银行申请通常可以减免。）",
+        "ko": "환불 반영 기간 묻기 · 초과 인출 수수료 면제 요청하기 (카드 환불은 3~5영업일 걸려요. 오류 때문에 처음 초과 인출 수수료가 나왔다면 정중히 요청해 면제받을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking refund timing & asking to waive an overdraft fee",
+        "ja": "処理完了です！二重請求の分、今カードに返金しました。",
+        "ne": "मिल्यो! त्यो दोहोरो काटिएको पैसा भर्खरै कार्डमा फिर्ता पठाइदिएँ।",
+        "zh": "办妥了！刚把那笔重复扣款退回你卡里。",
+        "ko": "처리됐어요! 중복 결제된 건 바로 카드로 환불해 드렸습니다."
+      },
+      "scene": "phone-call",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-r-5",
+      "en": "Thanks so much! Roughly how many business days until the refund shows up?",
+      "spokenText": "Thanks so much! Roughly how many business days until the refund shows up?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Double Charges",
+        "ja": "二重請求の解決",
+        "ne": "दोहोरो बिल सच्याउने",
+        "zh": "处理重复扣款",
+        "ko": "중복 결제 해결"
+      },
+      "contextCue": {
+        "en": "When someone says \"All set! I just refunded that duplicate charge back to your card.\" (Card refunds take 3-5 business days. If a duplicate charge triggers your first overdraft fee, banks often waive it when you ask politely.)",
+        "ja": "「All set! I just refunded that duplicate charge back to your card.」と言われたときの返事（カードの返金には3〜5営業日かかります。誤請求で初めて残高不足手数料がついた場合、銀行に頼むと免除してもらえることが多いです。）",
+        "ne": "\"All set! I just refunded that duplicate charge back to your card.\" भन्दा फर्काउने जवाफ (कार्ड रिफन्ड आउन ३-५ कार्यदिन लाग्छ। गल्तीले पहिलो ओभरड्राफ्ट शुल्क लागेमा बैंकलाई विनम्र अनुरोध गर्दा प्रायः माफ गरिदिन्छन्।)",
+        "zh": "当对方说“All set! I just refunded that duplicate charge back to your card.”时的回应（刷卡退款需3到5个工作日。如果因扣错款导致首次透支费，礼貌向银行申请通常可以减免。）",
+        "ko": "\"All set! I just refunded that duplicate charge back to your card.\"라고 말을 걸어왔을 때의 대답 (카드 환불은 3~5영업일 걸려요. 오류 때문에 처음 초과 인출 수수료가 나왔다면 정중히 요청해 면제받을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking refund timing & asking to waive an overdraft fee",
+        "ja": "ありがとうございます！返金が明細に載るまで、だいたい何営業日くらいかかりますか？",
+        "ne": "धेरै धन्यवाद! रिफन्ड देखिन अन्दाजी कति कार्यदिन लाग्ला?",
+        "zh": "太谢谢了！退款显示在账单上大概需要几个工作日？",
+        "ko": "감사합니다! 환불 내역이 뜨기까지 영업일로 며칠쯤 걸릴까요?"
+      },
+      "scene": "phone-call",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-r-6",
+      "en": "That extra charge caused an overdraft fee - could you waive it just this once?",
+      "spokenText": "That extra charge caused an overdraft fee, could you waive it just this once?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Double Charges",
+        "ja": "二重請求の解決",
+        "ne": "दोहोरो बिल सच्याउने",
+        "zh": "处理重复扣款",
+        "ko": "중복 결제 해결"
+      },
+      "contextCue": {
+        "en": "When someone says \"All set! I just refunded that duplicate charge back to your card.\" (Card refunds take 3-5 business days. If a duplicate charge triggers your first overdraft fee, banks often waive it when you ask politely.)",
+        "ja": "「All set! I just refunded that duplicate charge back to your card.」と言われたときの返事（カードの返金には3〜5営業日かかります。誤請求で初めて残高不足手数料がついた場合、銀行に頼むと免除してもらえることが多いです。）",
+        "ne": "\"All set! I just refunded that duplicate charge back to your card.\" भन्दा फर्काउने जवाफ (कार्ड रिफन्ड आउन ३-५ कार्यदिन लाग्छ। गल्तीले पहिलो ओभरड्राफ्ट शुल्क लागेमा बैंकलाई विनम्र अनुरोध गर्दा प्रायः माफ गरिदिन्छन्।)",
+        "zh": "当对方说“All set! I just refunded that duplicate charge back to your card.”时的回应（刷卡退款需3到5个工作日。如果因扣错款导致首次透支费，礼貌向银行申请通常可以减免。）",
+        "ko": "\"All set! I just refunded that duplicate charge back to your card.\"라고 말을 걸어왔을 때의 대답 (카드 환불은 3~5영업일 걸려요. 오류 때문에 처음 초과 인출 수수료가 나왔다면 정중히 요청해 면제받을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking refund timing & asking to waive an overdraft fee",
+        "ja": "その二重請求のせいで残高不足手数料が発生してしまったのですが、今回だけ免除してもらえませんか？",
+        "ne": "त्यो अतिरिक्त बिलले ओभरड्राफ्ट शुल्क लाग्यो - के यसपटकलाई माफ गरिदिन मिल्छ?",
+        "zh": "那笔多扣的钱导致了透支费，这次能不能帮我免掉呀？",
+        "ko": "그 중복 결제 때문에 초과 인출 수수료가 붙었는데, 이번 한 번만 면제해 주실 수 있을까요?"
+      },
+      "scene": "phone-call",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-p-5",
+      "en": "Hi, I see an unauthorized charge for $240 on my card that I didn't make.",
+      "spokenText": "Hi, I see an unauthorized charge for two hundred forty dollars on my card that I didn't make.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I see that transaction now. Let's block that card right away and check recent swipes.",
+        "spokenText": "I see that transaction now. Let's block that card right away and check recent swipes."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "Reporting an unauthorized charge or filing a dispute - Say \"unauthorized charge\" for fraud to trigger zero-liability protection; use \"dispute a charge\" when a seller won't refund a bad order.",
+        "ja": "不正利用（身に覚えのない請求）や返金拒否の異議申し立てを伝える（不正利用には補償制度が動く正確な用語 \"unauthorized charge\" を使い、お店が返金しないときは \"dispute a charge\" と言います。）",
+        "ne": "अनधिकृत खर्च वा डिस्प्युटबारे बैंकलाई जानकारी दिँदा (फ्रडका लागि \"unauthorized charge\" र पसलेले पैसा फिर्ता नदिँदा \"dispute a charge\" भन्ने गरिन्छ।)",
+        "zh": "向银行报告未授权盗刷或发起商家拒付申诉（盗刷用标准术语 unauthorized charge；商家不肯退款或未发货时用 dispute a charge。）",
+        "ko": "카드사에 무단 결제 신고하거나 결제 이의 신청하기 (도용 피해는 \"unauthorized charge\", 가맹점 환불 거부는 \"dispute a charge\"라고 구분해 말하세요.)"
+      },
+      "meaning": {
+        "en": "Reporting an unauthorized charge or filing a dispute",
+        "ja": "こんにちは。カードに身に覚えのない240ドルの不正な請求があるのですが。",
+        "ne": "नमस्ते, मेरो कार्डमा मैले नगरेको $२४० को अनधिकृत खर्च देखिएको छ।",
+        "zh": "你好，我看到卡上有一笔240美元的未授权消费，不是我刷的。",
+        "ko": "안녕하세요, 제 카드에 제가 쓰지 않은 240달러짜리 무단 결제 내역이 있어요."
+      },
+      "scene": "phone-call",
+      "seed": 76,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l55-p-6",
+      "en": "The seller wouldn't refund me, so I'd like to dispute a charge.",
+      "spokenText": "The seller wouldn't refund me, so I'd like to dispute a charge.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I see that transaction now. Let's block that card right away and check recent swipes.",
+        "spokenText": "I see that transaction now. Let's block that card right away and check recent swipes."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "Reporting an unauthorized charge or filing a dispute - Say \"unauthorized charge\" for fraud to trigger zero-liability protection; use \"dispute a charge\" when a seller won't refund a bad order.",
+        "ja": "不正利用（身に覚えのない請求）や返金拒否の異議申し立てを伝える（不正利用には補償制度が動く正確な用語 \"unauthorized charge\" を使い、お店が返金しないときは \"dispute a charge\" と言います。）",
+        "ne": "अनधिकृत खर्च वा डिस्प्युटबारे बैंकलाई जानकारी दिँदा (फ्रडका लागि \"unauthorized charge\" र पसलेले पैसा फिर्ता नदिँदा \"dispute a charge\" भन्ने गरिन्छ।)",
+        "zh": "向银行报告未授权盗刷或发起商家拒付申诉（盗刷用标准术语 unauthorized charge；商家不肯退款或未发货时用 dispute a charge。）",
+        "ko": "카드사에 무단 결제 신고하거나 결제 이의 신청하기 (도용 피해는 \"unauthorized charge\", 가맹점 환불 거부는 \"dispute a charge\"라고 구분해 말하세요.)"
+      },
+      "meaning": {
+        "en": "Reporting an unauthorized charge or filing a dispute",
+        "ja": "販売店が返金してくれないので、この請求の異議申し立てをしたいです。",
+        "ne": "बिक्रेताले पैसा फिर्ता दिन मानेन, त्यसैले म यो शुल्कमा डिस्प्युट गर्न चाहन्छु।",
+        "zh": "商家拒绝退款，所以我想对这笔消费发起争议申诉。",
+        "ko": "판매자가 환불을 안 해 줘서 이 결제 건에 대해 이의 신청을 하고 싶어요."
+      },
+      "scene": "phone-call",
+      "seed": 77,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l55-r-7",
+      "en": "I see that transaction now. Let's block that card right away and check recent swipes.",
+      "spokenText": "I see that transaction now. Let's block that card right away and check recent swipes.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi, I see an unauthorized charge for $240 on my card that I didn't make.\" (Say \"unauthorized charge\" for fraud to trigger zero-liability protection; use \"dispute a charge\" when a seller won't refund a bad order.)",
+        "ja": "「Hi, I see an unauthorized charge for $240 on my card that I didn't make.」と言われたときの返事（不正利用には補償制度が動く正確な用語 \"unauthorized charge\" を使い、お店が返金しないときは \"dispute a charge\" と言います。）",
+        "ne": "\"Hi, I see an unauthorized charge for $240 on my card that I didn't make.\" भन्दा फर्काउने जवाफ (फ्रडका लागि \"unauthorized charge\" र पसलेले पैसा फिर्ता नदिँदा \"dispute a charge\" भन्ने गरिन्छ।)",
+        "zh": "当对方说“Hi, I see an unauthorized charge for $240 on my card that I didn't make.”时的回应（盗刷用标准术语 unauthorized charge；商家不肯退款或未发货时用 dispute a charge。）",
+        "ko": "\"Hi, I see an unauthorized charge for $240 on my card that I didn't make.\"라고 말을 걸어왔을 때의 대답 (도용 피해는 \"unauthorized charge\", 가맹점 환불 거부는 \"dispute a charge\"라고 구분해 말하세요.)"
+      },
+      "meaning": {
+        "en": "Reporting an unauthorized charge or filing a dispute",
+        "ja": "該当の取引を確認しました。すぐにそのカードを止めて、直近の利用履歴を確認しましょう。",
+        "ne": "मैले त्यो कारोबार देखें। यो कार्ड तुरुन्तै बन्द गरेर पछिल्ला कारोबार जाँचौं।",
+        "zh": "我看到那笔交易了，我们马上停掉这张卡并核对最近的消费。",
+        "ko": "해당 거래 확인했습니다. 바로 그 카드를 정지하고 최근 결제 내역을 같이 확인할게요."
+      },
+      "scene": "phone-call",
+      "seed": 78,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l55-p-7",
+      "en": "Let's check your last three charges - do you recognize them?",
+      "spokenText": "Let's check your last three charges, do you recognize them?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "The coffee shop one was me, I don't recognize the other two.",
+        "spokenText": "The coffee shop one was me, I don't recognize the other two."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "Sorting real purchases from fraud on a security call - If a suspicious fraud text or call reaches you, hang up and dial the number printed on the back of your card.",
+        "ja": "セキュリティ確認の電話で自分の買い物と不正利用を仕分ける（不審な電話やSMSが届いたときは、一度切ってカード裏面の公式番号に自分でかけ直すと安全です。）",
+        "ne": "बैंकको सुरक्षा कलमा आफ्नो र शंकास्पद खर्च छुट्याउँदा (शंकास्पद कल आएमा फोन काटेर कार्डको पछाडि लेखिएको नम्बरमा आफैं कल गर्नु सुरक्षित हुन्छ।)",
+        "zh": "在银行防盗刷核查电话中确认哪些消费是本人操作（接到可疑防盗刷来电时先挂断，自己拨打卡片背面的官方客服电话最安全。）",
+        "ko": "보안 확인 통화에서 내 결제와 부정 결제 구분하기 (의심스러운 사기 알림 전화를 받으면 끊고 카드 뒷면에 적힌 번호로 직접 거는 게 안전해요.)"
+      },
+      "meaning": {
+        "en": "Sorting real purchases from fraud on a security call",
+        "ja": "直近3件の決済を確認します。どれも心当たりがありますか？",
+        "ne": "तपाईंका पछिल्ला तीन कारोबार हेरौं - यी सबै चिन्नुहुन्छ?",
+        "zh": "我们来核对最近三笔消费，这些您都认识吗？",
+        "ko": "최근 결제 세 건을 확인해 볼게요. 전부 본인이 쓰신 건가요?"
+      },
+      "scene": "phone-call",
+      "seed": 79,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l55-r-8",
+      "en": "The coffee shop one was me, I don't recognize the other two.",
+      "spokenText": "The coffee shop one was me, I don't recognize the other two.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "When someone says \"Let's check your last three charges - do you recognize them?\" (If a suspicious fraud text or call reaches you, hang up and dial the number printed on the back of your card.)",
+        "ja": "「Let's check your last three charges - do you recognize them?」と言われたときの返事（不審な電話やSMSが届いたときは、一度切ってカード裏面の公式番号に自分でかけ直すと安全です。）",
+        "ne": "\"Let's check your last three charges - do you recognize them?\" भन्दा फर्काउने जवाफ (शंकास्पद कल आएमा फोन काटेर कार्डको पछाडि लेखिएको नम्बरमा आफैं कल गर्नु सुरक्षित हुन्छ।)",
+        "zh": "当对方说“Let's check your last three charges - do you recognize them?”时的回应（接到可疑防盗刷来电时先挂断，自己拨打卡片背面的官方客服电话最安全。）",
+        "ko": "\"Let's check your last three charges - do you recognize them?\"라고 말을 걸어왔을 때의 대답 (의심스러운 사기 알림 전화를 받으면 끊고 카드 뒷면에 적힌 번호로 직접 거는 게 안전해요.)"
+      },
+      "meaning": {
+        "en": "Sorting real purchases from fraud on a security call",
+        "ja": "カフェの分は私ですが、残りの2件は身に覚えがありません。",
+        "ne": "कफी सपको चाहिँ मैले नै तिरेको हो, अरू दुइटा मैले चिनिनँ।",
+        "zh": "咖啡店那笔是我刷的，另外两笔我不认识。",
+        "ko": "커피숍 결제는 제가 한 거고, 나머지 두 건은 모르는 내역이에요."
+      },
+      "scene": "phone-call",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-r-9",
+      "en": "I don't recognize this charge at all.",
+      "spokenText": "I don't recognize this charge at all.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "When someone says \"Let's check your last three charges - do you recognize them?\" (If a suspicious fraud text or call reaches you, hang up and dial the number printed on the back of your card.)",
+        "ja": "「Let's check your last three charges - do you recognize them?」と言われたときの返事（不審な電話やSMSが届いたときは、一度切ってカード裏面の公式番号に自分でかけ直すと安全です。）",
+        "ne": "\"Let's check your last three charges - do you recognize them?\" भन्दा फर्काउने जवाफ (शंकास्पद कल आएमा फोन काटेर कार्डको पछाडि लेखिएको नम्बरमा आफैं कल गर्नु सुरक्षित हुन्छ।)",
+        "zh": "当对方说“Let's check your last three charges - do you recognize them?”时的回应（接到可疑防盗刷来电时先挂断，自己拨打卡片背面的官方客服电话最安全。）",
+        "ko": "\"Let's check your last three charges - do you recognize them?\"라고 말을 걸어왔을 때의 대답 (의심스러운 사기 알림 전화를 받으면 끊고 카드 뒷면에 적힌 번호로 직접 거는 게 안전해요.)"
+      },
+      "meaning": {
+        "en": "Sorting real purchases from fraud on a security call",
+        "ja": "この請求にはまったく心当たりがありません。",
+        "ne": "यो खर्चबारे मलाई पटक्कै थाहा छैन।",
+        "zh": "这笔扣款我完全没有印象。",
+        "ko": "이 결제 내역은 전혀 모르는 건이에요."
+      },
+      "scene": "phone-call",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-r-10",
+      "en": "Hi, the ATM outside just kept my card - can you cancel it?",
+      "spokenText": "Hi, the ATM outside just kept my card, can you cancel it?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I'll cancel that card right away and send out a replacement card.",
+        "spokenText": "I'll cancel that card right away and send out a replacement card."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "Reporting an ATM that kept your card - If an ATM keeps your card after hours, call the number on your banking app right away to cancel it instead of waiting for the branch to open.",
+        "ja": "ATMにカードが吸い込まれたときに停止を頼む（営業時間外にATMにカードが吸い込まれたら、店舗が開くのを待たずすぐ銀行に電話して停止しましょう。）",
+        "ne": "ATM मेसिनले कार्ड अड्काउँदा बन्द गर्न अनुरोध गर्दा (बैंक बन्द भएको बेला ATM मा कार्ड अड्किए शाखा खुल्ने समय नकुरी तुरुन्तै फोन गरेर बन्द गराउनुहोस्।)",
+        "zh": "ATM机吞卡时立即致电注销银行卡（非营业时间遇到ATM吞卡时，不要等到网点开门，马上联系银行客服注销最安全。）",
+        "ko": "ATM이 카드를 삼켰을 때 즉시 정지 요청하기 (영업시간 외에 ATM이 카드를 삼켰다면 지점 문을 열 때까지 기다리지 말고 바로 전화해 정지하세요.)"
+      },
+      "meaning": {
+        "en": "Reporting an ATM that kept your card",
+        "ja": "すみません、外のATMにカードが吸い込まれてしまったので停止できますか？",
+        "ne": "नमस्ते, बाहिरको ATM ले मेरो कार्ड अड्कायो - के यो बन्द गरिदिन मिल्छ?",
+        "zh": "你好，外面的ATM机刚才把我的卡吞了，能帮我注销吗？",
+        "ko": "저기, 바깥 ATM 기계가 제 카드를 먹어서 정지해 주실 수 있나요?"
+      },
+      "scene": "phone-call",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-r-10b",
+      "en": "I'll cancel that card right away and send out a replacement card.",
+      "spokenText": "I'll cancel that card right away and send out a replacement card.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi, the ATM outside just kept my card - can you cancel it?\" (If an ATM keeps your card after hours, call the number on your banking app right away to cancel it instead of waiting for the branch to open.)",
+        "ja": "「Hi, the ATM outside just kept my card - can you cancel it?」と言われたときの返事（営業時間外にATMにカードが吸い込まれたら、店舗が開くのを待たずすぐ銀行に電話して停止しましょう。）",
+        "ne": "\"Hi, the ATM outside just kept my card - can you cancel it?\" भन्दा फर्काउने जवाफ (बैंक बन्द भएको बेला ATM मा कार्ड अड्किए शाखा खुल्ने समय नकुरी तुरुन्तै फोन गरेर बन्द गराउनुहोस्।)",
+        "zh": "当对方说“Hi, the ATM outside just kept my card - can you cancel it?”时的回应（非营业时间遇到ATM吞卡时，不要等到网点开门，马上联系银行客服注销最安全。）",
+        "ko": "\"Hi, the ATM outside just kept my card - can you cancel it?\"라고 말을 걸어왔을 때의 대답 (영업시간 외에 ATM이 카드를 삼켰다면 지점 문을 열 때까지 기다리지 말고 바로 전화해 정지하세요.)"
+      },
+      "meaning": {
+        "en": "Reporting an ATM that kept your card",
+        "ja": "すぐにそのカードを停止して、再発行カードをお送りしますね。",
+        "ne": "म अहिल्यै त्यो कार्ड बन्द गरेर नयाँ कार्ड पठाइदिन्छु है।",
+        "zh": "我马上为您注销这张卡，并补寄一张新卡。",
+        "ko": "바로 그 카드를 정지하고 재발급 카드를 보내 드릴게요."
+      },
+      "scene": "phone-call",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-p-8-chunk1",
+      "en": "I already froze my card in the app.",
+      "spokenText": "I already froze my card in the app.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes! Your temporary credit posts tomorrow, and a replacement card is on the way.",
+        "spokenText": "Yes! Your temporary credit posts tomorrow, and a replacement card is on the way."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "Freezing your card, temporary credit & replacement card - Most banks issue temporary credit in 1-2 days and let you use your digital replacement card before the plastic arrives.",
+        "ja": "カードを凍結済みと伝え、仮返金と再発行カード・Apple Pay即日利用を確認する（多くの銀行では1〜2日で仮返金が入り、郵送のカードが届く前でもアプリからすぐApple Payで使えます。）",
+        "ne": "कार्ड फ्रिज गरेको बताउँदै अस्थायी क्रेडिट र नयाँ कार्ड आजै चलाउन मिल्छ कि सोध्दा (प्रायः बैंकले १-२ दिनमा अस्थायी क्रेडिट हालिदिन्छन् र कार्ड आइपुग्नुअघि नै एपबाट Apple Pay चल्छ।)",
+        "zh": "说明已冻卡，确认临时退款与新卡能否当天绑Apple Pay（银行一般一两天内就会打入临时退款，实体卡寄到前也能先用手机绑定新卡支付。）",
+        "ko": "카드 잠금 알리고 임시 크레딧 · 재발급 카드 즉시 등록 묻기 (대부분의 은행은 1~2일 내로 임시 크레딧을 넣어 주고, 실물 카드 배송 전에도 애플페이로 바로 쓸 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Freezing your card, temporary credit & replacement card",
+        "ja": "アプリでカードは凍結済みです。調査中は仮の返金（テンポラリークレジット）が入りますか？",
+        "ne": "मैले एपमा कार्ड फ्रिज गरिसकें। छानबिन हुँदै गर्दा अस्थायी क्रेडिट आउँछ त?",
+        "zh": "我已经在App里把卡冻结了。调查期间会先给我一笔临时退款吗？",
+        "ko": "앱에서 카드는 이미 잠가 뒀어요. 조사하는 동안 임시 크레딧이 들어오나요?"
+      },
+      "scene": "phone-call",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-p-8-chunk2",
+      "en": "Will I get a temporary credit while you look into it?",
+      "spokenText": "Will I get a temporary credit while you look into it?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "Freezing your card, temporary credit & replacement card - Most banks issue temporary credit in 1-2 days and let you use your digital replacement card before the plastic arrives.",
+        "ja": "カードを凍結済みと伝え、仮返金と再発行カード・Apple Pay即日利用を確認する（多くの銀行では1〜2日で仮返金が入り、郵送のカードが届く前でもアプリからすぐApple Payで使えます。）",
+        "ne": "कार्ड फ्रिज गरेको बताउँदै अस्थायी क्रेडिट र नयाँ कार्ड आजै चलाउन मिल्छ कि सोध्दा (प्रायः बैंकले १-२ दिनमा अस्थायी क्रेडिट हालिदिन्छन् र कार्ड आइपुग्नुअघि नै एपबाट Apple Pay चल्छ।)",
+        "zh": "说明已冻卡，确认临时退款与新卡能否当天绑Apple Pay（银行一般一两天内就会打入临时退款，实体卡寄到前也能先用手机绑定新卡支付。）",
+        "ko": "카드 잠금 알리고 임시 크레딧 · 재발급 카드 즉시 등록 묻기 (대부분의 은행은 1~2일 내로 임시 크레딧을 넣어 주고, 실물 카드 배송 전에도 애플페이로 바로 쓸 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Freezing your card, temporary credit & replacement card",
+        "ja": "アプリでカードは凍結済みです。調査中は仮の返金（テンポラリークレジット）が入りますか？",
+        "ne": "मैले एपमा कार्ड फ्रिज गरिसकें। छानबिन हुँदै गर्दा अस्थायी क्रेडिट आउँछ त?",
+        "zh": "我已经在App里把卡冻结了。调查期间会先给我一笔临时退款吗？",
+        "ko": "앱에서 카드는 이미 잠가 뒀어요. 조사하는 동안 임시 크레딧이 들어오나요?"
+      },
+      "scene": "phone-call",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-p-9",
+      "en": "Can I add the replacement card to Apple Pay today?",
+      "spokenText": "Can I add the replacement card to Apple Pay today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes! Your temporary credit posts tomorrow, and a replacement card is on the way.",
+        "spokenText": "Yes! Your temporary credit posts tomorrow, and a replacement card is on the way."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "Freezing your card, temporary credit & replacement card - Most banks issue temporary credit in 1-2 days and let you use your digital replacement card before the plastic arrives.",
+        "ja": "カードを凍結済みと伝え、仮返金と再発行カード・Apple Pay即日利用を確認する（多くの銀行では1〜2日で仮返金が入り、郵送のカードが届く前でもアプリからすぐApple Payで使えます。）",
+        "ne": "कार्ड फ्रिज गरेको बताउँदै अस्थायी क्रेडिट र नयाँ कार्ड आजै चलाउन मिल्छ कि सोध्दा (प्रायः बैंकले १-२ दिनमा अस्थायी क्रेडिट हालिदिन्छन् र कार्ड आइपुग्नुअघि नै एपबाट Apple Pay चल्छ।)",
+        "zh": "说明已冻卡，确认临时退款与新卡能否当天绑Apple Pay（银行一般一两天内就会打入临时退款，实体卡寄到前也能先用手机绑定新卡支付。）",
+        "ko": "카드 잠금 알리고 임시 크레딧 · 재발급 카드 즉시 등록 묻기 (대부분의 은행은 1~2일 내로 임시 크레딧을 넣어 주고, 실물 카드 배송 전에도 애플페이로 바로 쓸 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Freezing your card, temporary credit & replacement card",
+        "ja": "再発行されたカードは今日からApple Payに追加して使えますか？",
+        "ne": "के म नयाँ कार्ड आजै Apple Pay मा राख्न सक्छु?",
+        "zh": "补办的新卡今天就能加进Apple Pay里用吗？",
+        "ko": "재발급 카드는 오늘 바로 애플페이에 추가할 수 있나요?"
+      },
+      "scene": "phone-call",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-r-11",
+      "en": "Yes! Your temporary credit posts tomorrow, and a replacement card is on the way.",
+      "spokenText": "Yes! Your temporary credit posts tomorrow, and a replacement card is on the way.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "When someone says \"I already froze my card in the app. Will I get a temporary credit while you look into it?\" (Most banks issue temporary credit in 1-2 days and let you use your digital replacement card before the plastic arrives.)",
+        "ja": "「I already froze my card in the app. Will I get a temporary credit while you look into it?」と言われたときの返事（多くの銀行では1〜2日で仮返金が入り、郵送のカードが届く前でもアプリからすぐApple Payで使えます。）",
+        "ne": "\"I already froze my card in the app. Will I get a temporary credit while you look into it?\" भन्दा फर्काउने जवाफ (प्रायः बैंकले १-२ दिनमा अस्थायी क्रेडिट हालिदिन्छन् र कार्ड आइपुग्नुअघि नै एपबाट Apple Pay चल्छ।)",
+        "zh": "当对方说“I already froze my card in the app. Will I get a temporary credit while you look into it?”时的回应（银行一般一两天内就会打入临时退款，实体卡寄到前也能先用手机绑定新卡支付。）",
+        "ko": "\"I already froze my card in the app. Will I get a temporary credit while you look into it?\"라고 말을 걸어왔을 때의 대답 (대부분의 은행은 1~2일 내로 임시 크레딧을 넣어 주고, 실물 카드 배송 전에도 애플페이로 바로 쓸 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Freezing your card, temporary credit & replacement card",
+        "ja": "はい！明日には仮返金が反映され、再発行カードも発送されます。",
+        "ne": "आउँछ! भोलि नै अस्थायी क्रेडिट जम्मा हुन्छ र नयाँ कार्ड पनि आउँदै छ।",
+        "zh": "会的！临时退款明天到账，补办的新卡也已经寄出了。",
+        "ko": "네! 내일 임시 크레딧이 반영되고, 재발급 카드도 바로 발송됩니다."
+      },
+      "scene": "phone-call",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l55-r-12",
+      "en": "Yep, you can activate the digital card in Apple Pay right from the app.",
+      "spokenText": "Yep, you can activate the digital card in Apple Pay right from the app.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Fraud & Chargebacks",
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
+      },
+      "contextCue": {
+        "en": "When someone says \"I already froze my card in the app. Will I get a temporary credit while you look into it?\" (Most banks issue temporary credit in 1-2 days and let you use your digital replacement card before the plastic arrives.)",
+        "ja": "「I already froze my card in the app. Will I get a temporary credit while you look into it?」と言われたときの返事（多くの銀行では1〜2日で仮返金が入り、郵送のカードが届く前でもアプリからすぐApple Payで使えます。）",
+        "ne": "\"I already froze my card in the app. Will I get a temporary credit while you look into it?\" भन्दा फर्काउने जवाफ (प्रायः बैंकले १-२ दिनमा अस्थायी क्रेडिट हालिदिन्छन् र कार्ड आइपुग्नुअघि नै एपबाट Apple Pay चल्छ।)",
+        "zh": "当对方说“I already froze my card in the app. Will I get a temporary credit while you look into it?”时的回应（银行一般一两天内就会打入临时退款，实体卡寄到前也能先用手机绑定新卡支付。）",
+        "ko": "\"I already froze my card in the app. Will I get a temporary credit while you look into it?\"라고 말을 걸어왔을 때의 대답 (대부분의 은행은 1~2일 내로 임시 크레딧을 넣어 주고, 실물 카드 배송 전에도 애플페이로 바로 쓸 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Freezing your card, temporary credit & replacement card",
+        "ja": "はい、アプリからすぐApple Payにデジタルカードを追加できますよ。",
+        "ne": "मिल्छ, एपबाटै तुरुन्तै Apple Pay मा डिजिटल कार्ड चलाउन सक्नुहुन्छ।",
+        "zh": "可以，您现在就能在App里先把新卡加进Apple Pay。",
+        "ko": "네, 앱에서 바로 디지털 카드를 애플페이에 등록해 쓰실 수 있어요."
+      },
+      "scene": "phone-call",
+      "seed": 88,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l55-q1",
+      "prompt": {
+        "en": "You check your card statement on Monday and notice your local bakery accidentally charged you twice for Saturday's order. How do you bring this up politely on the phone?",
+        "ja": "月曜日にカードの明細を見ると、近所のベーカリーで土曜日の注文分が2回請求されていました。電話で穏やかに切り出すには何と言いますか？",
+        "ne": "सोमबार कार्डको स्टेटमेन्ट हेर्दा शनिबार बेकरीमा किनेको सामानको पैसा भुलवश दुई चोटि काटिएको देखियो। फोनमा नम्रतापूर्वक कसरी कुरा राख्नुहुन्छ?",
+        "zh": "周一你查看账单，发现家附近的面包店把周六那单不小心扣了两次钱。打电话时怎么礼貌开口？",
+        "ko": "월요일에 명세서를 보니 동네 빵집에서 토요일 주문 건이 실수로 두 번 결제됐어요. 전화로 부드럽게 말을 꺼내려면 어떻게 할까요?"
+      },
+      "options": [
+        "You stole my money twice on Saturday!",
+        "Hi, I was looking at my statement and it looks like I got charged twice for Saturday's order.",
+        "We went ahead and locked that card and ordered a replacement.",
+        "Can I add the new card to Apple Pay today?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Using \"it looks like I got charged twice\" sounds calm and collaborative rather than accusing the staff of doing it on purpose.",
+        "ja": "「it looks like I got charged twice（2回請求されているみたいで）」と切り出すと、ミスを責める感じにならず気持ちよく確認してもらえます。",
+        "ne": "\"it looks like I got charged twice\" भन्दा स्टाफलाई दोष लगाएको जस्तो सुनिँदैन र तुरुन्तै सहयोग पाइन्छ।",
+        "zh": "用“it looks like I got charged twice”语气平和客观，不会显得像在指责店员故意多刷。",
+        "ko": "\"it looks like I got charged twice\"라고 말하면 직원을 몰아세우는 느낌 없이 빠르고 친절하게 환불받을 수 있어요."
+      }
+    },
+    {
+      "id": "l55-q2",
+      "prompt": {
+        "en": "You call your bank's fraud department and the specialist asks, \"Do you recognize any of these last three charges on the account?\" Only the coffee shop swipe was yours. What do you say?",
+        "ja": "銀行の不正利用窓口に電話すると、「Do you recognize any of these last three charges on the account?」と聞かれました。カフェの決済だけが自分の利用だったとき、どう答えますか？",
+        "ne": "बैंकको फ्रड शाखामा फोन गर्दा विशेषज्ञले \"Do you recognize any of these last three charges on the account?\" सोधे। कफी पसलको खर्च मात्र तपाईंको हो भने के भन्नुहुन्छ?",
+        "zh": "你打通银行防盗刷专线，专员问：“Do you recognize any of these last three charges on the account?” 其中只有咖啡店那笔是你刷的，怎么回答？",
+        "ko": "은행 부정 사용 전담팀에 전화했더니 상담원이 \"Do you recognize any of these last three charges on the account?\"라고 물어요. 카페 결제만 내가 한 거라면 뭐라고 답할까요?"
+      },
+      "options": [
+        "All three charges are pending holds.",
+        "Let me check our system - it ran twice.",
+        "Reply YES or NO to Best Buy.",
+        "The coffee shop one was me, I don't recognize the other two."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Clearly separating the legitimate swipe from the ones you \"don't recognize\" lets the specialist dispute only the fraudulent charges.",
+        "ja": "自分が使った分と「I don't recognize（身に覚えがない）」分をはっきり分けることで、不正利用の請求だけを正確に取り消してもらえます。",
+        "ne": "आफूले तिरेको खर्च र \"I don't recognize\" (थाहा नभएको) खर्च स्पष्ट छुट्याइदिँदा बैंकलाई गलत कारोबार मात्र रद्द गर्न सजिलो हुन्छ।",
+        "zh": "清楚区分哪笔是你本人刷的、哪两笔“I don't recognize”（不认识），专员就能精准拦截盗刷交易。",
+        "ko": "내가 쓴 내역과 모르는 내역(\"I don't recognize\")을 명확히 구분해 주면 부정 결제 건만 정확히 취소 처리할 수 있어요."
+      }
+    },
+    {
+      "id": "l55-q3",
+      "prompt": {
+        "en": "Right after checking out of a hotel, you see one settled charge and a second temporary hold on your app. When you ask about it, the bank rep asks, \"Is that charge still showing as pending, or has it posted?\" What do you say?",
+        "ja": "ホテルをチェックアウトした直後、アプリに確定した請求1件と一時的な仮押さえがもう1件見えました。銀行の担当者に「Is that charge still showing as pending, or has it posted?」と聞かれたらどう答えますか？",
+        "ne": "होटलबाट निस्कनेबित्तिकै एपमा एउटा पक्का खर्च र अर्को अस्थायी होल्ड देखियो। बैंकले \"Is that charge still showing as pending, or has it posted?\" सोध्दा के भन्नुहुन्छ?",
+        "zh": "刚退完酒店房间，你在App里看到一笔已结算扣款和另一笔临时预授权。银行客服问：“Is that charge still showing as pending, or has it posted?” 你怎么说？",
+        "ko": "호텔 체크아웃 직후 앱을 보니 확정된 결제 하나와 임시 보류 내역 하나가 같이 떠 있어요. 은행 직원이 \"Is that charge still showing as pending, or has it posted?\"라고 물으면 어떻게 답할까요?"
+      },
+      "options": [
+        "One posted, and the duplicate charge is still pending.",
+        "Dispute both right now before tomorrow.",
+        "I canceled my hotel subscription last month.",
+        "Thanks so much for checking on that!"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Hotels and restaurants routinely place temporary \"pending\" holds that drop off automatically in a few days - banks can only dispute charges that have \"posted.\"",
+        "ja": "ホテルなどの「pending（保留中）」の仮押さえは数日で自然に消えるため、銀行で異議申し立てができるのは「posted（確定）」になった請求だけです。",
+        "ne": "होटलहरूको \"pending\" होल्ड केही दिनमा आफैं हटेर जान्छ; बैंकले \"posted\" भइसकेको खर्चमा मात्र उजुरी लिन मिल्छ।",
+        "zh": "酒店餐厅的“pending”预授权通常几天后会自动消失，只有正式入账（posted）的重复扣款才需要发起申诉。",
+        "ko": "호텔 등의 \"pending\" 가승인은 며칠 내로 자동 해제되므로, 현재 하나는 \"posted\"이고 다른 하나는 \"pending\"이라고 정확히 알려 주면 돼요."
+      }
+    },
+    {
+      "id": "l55-q4",
+      "prompt": {
+        "en": "An online store charged your credit card, never delivered your package, and refused to refund you. What do you say when calling your card issuer?",
+        "ja": "ネットショップでカード決済した商品がまったく届かず、お店側も返金を拒否しています。クレジットカード会社に電話して何と言いますか？",
+        "ne": "अनलाइन पसलले कार्डबाट पैसा काट्यो, सामान कहिल्यै पठाएन र रिफन्ड दिन पनि मानेन। कार्ड कम्पनीमा फोन गरेर के भन्नुहुन्छ?",
+        "zh": "网店扣了你信用卡的钱却一直没发货，联系客服也拒绝退款。给发卡银行打电话时该怎么说？",
+        "ko": "온라인 쇼핑몰에서 카드 결제만 되고 택배가 오지 않았는데 판매자가 환불까지 거부했어요. 카드사에 전화해서 뭐라고 말할까요?"
+      },
+      "options": [
+        "Do you recognize any of these last three charges?",
+        "Is that charge still showing as pending?",
+        "The merchant wouldn't refund me even though the package never arrived, so I'd like to dispute a charge.",
+        "I'd like to do an even exchange for a medium."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Explaining that you already tried resolving it with the merchant first and asking to \"dispute a charge\" starts a formal chargeback.",
+        "ja": "先にお店へ掛け合った経緯を伝えつつ「dispute a charge（異議申し立てをしたい）」と言うと、スムーズにチャージバック手続きに入れます。",
+        "ne": "पहिले बिक्रेतासँग प्रयास गर्दा पनि नमानेको बताउँदै \"dispute a charge\" भन्नाले औपचारिक चार्जव्याक प्रक्रिया सुरु हुन्छ।",
+        "zh": "说明已先联系过商家无果，并提出“dispute a charge”，银行就会正式受理拒付调查。",
+        "ko": "판매자에게 먼저 환불을 요청했지만 거절당했다는 사실과 함께 \"dispute a charge\"를 말하면 공식 차지백 절차가 바로 진행돼요."
+      }
+    },
+    {
+      "id": "l55-q5",
+      "prompt": {
+        "en": "Your bank opens a fraud investigation into a $240 unauthorized charge. How do you ask whether they will put the money back into your account while they investigate?",
+        "ja": "身に覚えのない240ドルの請求について、銀行が不正利用の調査を開始してくれました。調査中にその金額を仮で戻してもらえるか聞くには何と言いますか？",
+        "ne": "बैंकले $२४० को अनधिकृत खर्चमाथि छानबिन सुरु गर्यो। छानबिन चल्दै गर्दा त्यो पैसा अस्थायी रूपमा खातामा हालिदिन्छन् कि भनेर कसरी सोध्नुहुन्छ?",
+        "zh": "银行已对那笔240美元的盗刷立案调查。想问调查期间会不会先把这笔钱垫回账户，该怎么问？",
+        "ko": "은행에서 240달러 무단 결제 건에 대해 조사를 시작했어요. 조사 기간 동안 돈을 먼저 임시로 넣어 주는지 물어보려면 뭐라고 할까요?"
+      },
+      "options": [
+        "Give me free cash today.",
+        "Will I get a temporary credit while you guys look into it?",
+        "I already locked my card in the app.",
+        "Let me check our system - oh, you're right."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Temporary credit\" is the exact banking phrase for provisional refund money issued while a dispute or fraud claim is reviewed.",
+        "ja": "調査期間中に一時的に戻されるお金は「temporary credit」と呼ばれ、こう聞けばいつ反映されるか教えてもらえます。",
+        "ne": "छानबिन हुँदै गर्दा दिइने अस्थायी रिफन्डलाई बैंकिङ भाषामा \"temporary credit\" भनिन्छ।",
+        "zh": "“temporary credit”是银行在调查期间先行退回款项的标准说法，这样问最专业自然。",
+        "ko": "조사 중 우선 복구해 주는 금액을 은행 용어로 \"temporary credit\"이라고 해요. 이렇게 물으면 입금 시점을 바로 안내해 줍니다."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 54,
+    "title": "Bank Accounts, Credit Basics & Subscriptions",
+    "localizedTitle": {
+      "en": "Bank Accounts, Credit Basics & Subscriptions",
+      "ja": "銀行口座・クレジットの基本・サブスク解約",
+      "ne": "बैंक खाता, क्रेडिटको आधारभूत कुरा र सब्स्क्रिप्सन रद्द गर्ने तरिका",
+      "zh": "银行开户、信用入门与取消订阅",
+      "ko": "은행 계좌 개설, 신용점수 기초 및 구독 해지"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 56,
+    "title": "Touring Apartments & Checking Lease Terms",
+    "localizedTitle": {
+      "en": "Touring Apartments & Checking Lease Terms",
+      "ja": "アパートの内見と賃貸契約条件の確認",
+      "ne": "अपार्टमेन्ट हेर्ने र भाडा सम्झौताका सर्त बुझ्ने तरिका",
+      "zh": "看房与核对租房合同条款",
+      "ko": "아파트 투어와 임대차 계약 조건 확인하기"
+    }
+  }
+}

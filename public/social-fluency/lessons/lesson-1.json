@@ -1,0 +1,2353 @@
+{
+  "lessonNumber": 1,
+  "slug": "saying-hello-and-quick-check-ins",
+  "title": "Saying Hello & Quick Check-Ins",
+  "localizedTitle": {
+    "en": "Saying Hello & Quick Check-Ins",
+    "ja": "挨拶と軽い近況チェック",
+    "ne": "अभिवादन र छोटो हालखबर",
+    "zh": "打招呼与日常问候",
+    "ko": "인사와 가벼운 안부 묻기"
+  },
+  "unitRoman": "I",
+  "unitTitle": "People & Everyday Life",
+  "localizedUnitTitle": {
+    "en": "People & Everyday Life",
+    "ja": "人とのつながりと毎日の暮らし",
+    "ne": "मानिसहरू र दैनिक जीवन",
+    "zh": "人际交往与日常生活",
+    "ko": "사람들과 일상생활"
+  },
+  "subunitLetter": "A",
+  "subunitTitle": "Everyday Conversation Basics",
+  "localizedSubunitTitle": {
+    "en": "Everyday Conversation Basics",
+    "ja": "毎日の会話の基本リアクション",
+    "ne": "दैनिक कुराकानीका आधारभूत सीप",
+    "zh": "日常对话核心基本功",
+    "ko": "일상 대화의 기본기"
+  },
+  "goal": {
+    "en": "Catch casual greetings, give a short upbeat reply, and bounce the check-in right back.",
+    "ja": "カジュアルな挨拶を自然に受け止め、短く返して相手にも聞き返せるようになる。",
+    "ne": "सहज अभिवादन बुझेर छोटो र मिठो जवाफ दिन अनि तुरुन्तै अर्को व्यक्तिलाई पनि सोध्न सिक्नुहोस्।",
+    "zh": "自然接住日常问候，简短回应并顺势反问对方。",
+    "ko": "가벼운 인사를 자연스럽게 받아 짧게 답하고 바로 되묻는 감각을 익혀요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Almost every daily interaction starts with someone tossing a fast \"Hey, how's it going?\" your way before you even think. When you know both how to catch their check-in and how to bounce it back, the first five seconds feel effortless.",
+        "ja": "毎日の会話は、考える間もなく相手から「Hey, how's it going?」と軽く声をかけられるところから始まります。その一言をさらっと受け止めて聞き返すコツさえ掴めば、最初の5秒がぐっと気楽になります。",
+        "ne": "दैनिक भेटघाट प्रायः कसैले अचानक सोध्ने \"Hey, how's it going?\" बाट सुरु हुन्छ। यस्तो हल्का हालखबरलाई सहजै समातेर उस्तै गरी फर्काउन जान्दा सुरुको पाँच सेकेन्ड एकदमै सहज बन्छ।",
+        "zh": "日常交流往往从对方随口一句“Hey, how's it going?”开始。只要懂得怎么自然接话并反问回去，开头的五秒钟就会非常轻松。",
+        "ko": "일상의 대화는 생각할 틈도 없이 누군가 건네는 \"Hey, how's it going?\" 한마디로 시작되곤 해요. 가볍게 받아치고 되묻는 법만 익혀 두면 첫 5초가 훨씬 편안해져요."
+      }
+    ],
+    "scene": "hello-wave",
+    "sceneFraming": "spot",
+    "seed": 1
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Quick Everyday Check-Ins",
+        "ja": "すれ違いざま・毎日の軽い挨拶",
+        "ne": "दैनिक भेटघाट र छोटो हालखबर",
+        "zh": "日常擦肩与轻松问候",
+        "ko": "마주쳤을 때 나누는 가벼운 일상 인사"
+      },
+      "shortTitle": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "lead": {
+        "en": "Catch quick greetings in hallways, elevators, or shops, give a short upbeat reply, and bounce the question right back.",
+        "ja": "廊下やエレベーター、お店でかけられる短い挨拶をさらっと受け止め、短く返して相手にも聞き返しましょう。",
+        "ne": "लिफ्ट, बाटो वा पसलमा सुनिने छोटा अभिवादनलाई सहजै समातेर छोटो जवाफ दिनुहोस् र तुरुन्तै उल्टै सोध्नुहोस्।",
+        "zh": "在走廊、电梯或店里接住简短问候，轻松回一句并顺势反问对方。",
+        "ko": "복도나 엘리베이터, 매장에서 건네는 짧은 인사를 가볍게 받아 답하고 바로 되물어 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "morning-street",
+      "phraseSceneCaption": {
+        "en": "Passing a neighbor or coworker in the morning with a quick hello and bounce-back check-in.",
+        "ja": "朝、ご近所さんや同僚とすれ違いざまに明るく挨拶を交わし、さらっと聞き返す場面です。",
+        "ne": "बिहान छिमेकी वा सहकर्मीसँग बाटोमा भेटिँदा फूर्तिलो अभिवादन साटासाट गर्ने क्षण।",
+        "zh": "早上与邻居或同事迎面擦肩时，轻快接住问候并顺口反问对方。",
+        "ko": "아침에 이웃이나 동료와 마주쳤을 때 밝게 인사를 주고받으며 되묻는 순간이에요."
+      },
+      "phraseSeed": 11,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l1-sit01-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l1-cl-1",
+              "situation": {
+                "en": "Quick casual hellos in the hall or elevator",
+                "ja": "廊下やエレベーターでの気楽な第一声と返し",
+                "ne": "करिडोर वा लिफ्टमा सहज अभिवादन र जवाफ",
+                "zh": "走廊或电梯里的随口问候与回应",
+                "ko": "복도나 엘리베이터에서 나누는 가벼운 인사"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Other person",
+                "ja": "相手のひとこと",
+                "ne": "अर्को व्यक्ति",
+                "zh": "对方说",
+                "ko": "상대방"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l1-st-1",
+                  "en": "Hey, how's it going?",
+                  "spokenText": "Hey, how's it going?",
+                  "tag": {
+                    "en": "Most common",
+                    "ja": "いちばん定番",
+                    "ne": "सबैभन्दा चल्ती",
+                    "zh": "最常用",
+                    "ko": "가장 흔한 인사"
+                  },
+                  "meaning": {
+                    "en": "Quick casual hellos in the hall or elevator",
+                    "ja": "やあ、調子どう？",
+                    "ne": "हे, कस्तो हुँदै छ?",
+                    "zh": "嗨，最近怎么样？",
+                    "ko": "안녕, 어떻게 지내?"
+                  }
+                },
+                {
+                  "id": "l1-st-2",
+                  "en": "Hey there!",
+                  "spokenText": "Hey there!",
+                  "tag": {
+                    "en": "Quick hello",
+                    "ja": "さっと挨拶",
+                    "ne": "छोटो नमस्ते",
+                    "zh": "轻快招呼",
+                    "ko": "가벼운 인사"
+                  },
+                  "meaning": {
+                    "en": "Quick casual hellos in the hall or elevator",
+                    "ja": "やっほー！",
+                    "ne": "हे, नमस्ते!",
+                    "zh": "嗨，你好呀！",
+                    "ko": "안녕!"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l1-st-6",
+                  "en": "Good, thanks!",
+                  "spokenText": "Good, thanks!",
+                  "tag": {
+                    "en": "Upbeat",
+                    "ja": "明るく短く",
+                    "ne": "हँसिलो",
+                    "zh": "明快简洁",
+                    "ko": "가볍고 밝게"
+                  },
+                  "meaning": {
+                    "en": "Quick casual hellos in the hall or elevator",
+                    "ja": "元気だよ、ありがとう！",
+                    "ne": "ठीक छ, धन्यवाद!",
+                    "zh": "挺好的，谢谢！",
+                    "ko": "좋아요, 고마워요!"
+                  }
+                },
+                {
+                  "id": "l1-st-7",
+                  "en": "Pretty good, can't complain.",
+                  "spokenText": "Pretty good, can't complain.",
+                  "tag": {
+                    "en": "Relaxed",
+                    "ja": "リラックス",
+                    "ne": "सहज",
+                    "zh": "从容随和",
+                    "ko": "여유롭게"
+                  },
+                  "meaning": {
+                    "en": "Quick casual hellos in the hall or elevator",
+                    "ja": "まずまずいい感じ、文句なしだよ。",
+                    "ne": "राम्रै छ, गुनासो गर्ने ठाउँ छैन।",
+                    "zh": "挺不错的，没什么可抱怨的。",
+                    "ko": "꽤 괜찮아, 불만 없이 잘 지내."
+                  }
+                },
+                {
+                  "id": "l1-st-10",
+                  "en": "How about you?",
+                  "spokenText": "How about you?",
+                  "tag": {
+                    "en": "Bounce back",
+                    "ja": "相手にも返す",
+                    "ne": "फर्काउँदा",
+                    "zh": "顺势反问",
+                    "ko": "되묻기"
+                  },
+                  "meaning": {
+                    "en": "Quick casual hellos in the hall or elevator",
+                    "ja": "そっちはどう？",
+                    "ne": "अनि तिम्रो नि?",
+                    "zh": "你呢？",
+                    "ko": "너는 어때?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "These work like \"Hi!\", not requests for a full life update - one upbeat line plus \"How about you?\" keeps things moving.",
+                "ja": "深い近況を聞く質問ではなく軽い挨拶なので、短く返して \"How about you?\" と返すのが自然です。",
+                "ne": "यी लामो हालखबर सोध्ने प्रश्न नभई हल्का अभिवादन हुन् - छोटो जवाफ दिएर \"How about you?\" फर्काउनु पर्याप्त हुन्छ।",
+                "zh": "这类问候更像一句热情的打招呼，简短回应再顺口反问一句“How about you?”最自然。",
+                "ko": "깊은 근황을 묻기보다 가벼운 인사예요. 짧게 답하고 \"How about you?\"로 되묻는 게 가장 자연스러워요."
+              }
+            },
+            {
+              "id": "l1-cl-2",
+              "situation": {
+                "en": "Warm morning or afternoon greetings",
+                "ja": "朝・昼の丁寧であたたかい挨拶",
+                "ne": "बिहान वा दिउँसोको न्यानो अभिवादन",
+                "zh": "早午时段温和得体的问候",
+                "ko": "아침이나 낮에 건네는 따뜻한 인사"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Other person",
+                "ja": "相手のひとこと",
+                "ne": "अर्को व्यक्ति",
+                "zh": "对方说",
+                "ko": "상대방"
+              },
+              "replyRole": {
+                "en": "Warm replies",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l1-st-4",
+                  "en": "Morning!",
+                  "spokenText": "Morning!",
+                  "tag": {
+                    "en": "Casual",
+                    "ja": "カジュアル",
+                    "ne": "सहज",
+                    "zh": "随和",
+                    "ko": "가볍게"
+                  },
+                  "meaning": {
+                    "en": "Warm morning or afternoon greetings",
+                    "ja": "おはよう！",
+                    "ne": "गुड मर्निङ!",
+                    "zh": "早！",
+                    "ko": "좋은 아침!"
+                  }
+                },
+                {
+                  "id": "l1-st-5",
+                  "en": "Good afternoon!",
+                  "spokenText": "Good afternoon!",
+                  "tag": {
+                    "en": "Midday",
+                    "ja": "午後",
+                    "ne": "दिउँसो",
+                    "zh": "下午",
+                    "ko": "오후 인사"
+                  },
+                  "meaning": {
+                    "en": "Warm morning or afternoon greetings",
+                    "ja": "こんにちは！",
+                    "ne": "शुभ दिउँसो!",
+                    "zh": "下午好！",
+                    "ko": "안녕하세요! (오후 인사)"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l1-st-3",
+                  "en": "Good morning!",
+                  "spokenText": "Good morning!",
+                  "tag": {
+                    "en": "Polite morning",
+                    "ja": "ていねい",
+                    "ne": "शिष्ट बिहान",
+                    "zh": "礼貌早安",
+                    "ko": "정중한 아침 인사"
+                  },
+                  "meaning": {
+                    "en": "Warm morning or afternoon greetings",
+                    "ja": "おはようございます！",
+                    "ne": "शुभ प्रभात!",
+                    "zh": "早上好！",
+                    "ko": "좋은 아침이에요!"
+                  }
+                },
+                {
+                  "id": "l1-st-p9",
+                  "en": "Hey, good afternoon!",
+                  "spokenText": "Hey, good afternoon!",
+                  "tag": {
+                    "en": "Warm midday",
+                    "ja": "午後の返し",
+                    "ne": "दिउँसोको जवाफ",
+                    "zh": "午后回应",
+                    "ko": "오후 답인사"
+                  },
+                  "meaning": {
+                    "en": "Warm morning or afternoon greetings",
+                    "ja": "こんにちは！",
+                    "ne": "हे, शुभ दिउँसो!",
+                    "zh": "嗨，下午好！",
+                    "ko": "안녕하세요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Warm and polite in elevators, lobbies, and shops all day long.",
+                "ja": "エレベーターやロビー、お店で好印象を与える丁寧で温かい挨拶です。",
+                "ne": "लिफ्ट, लबी वा पसलमा दिनभरि बोलिने न्यानो र शिष्ट अभिवादन।",
+                "zh": "在电梯、大厅和商店里全天都能用，温暖又有礼貌。",
+                "ko": "엘리베이터, 로비, 매장에서 하루 종일 따뜻하고 예의 바르게 건네기 좋아요."
+              }
+            },
+            {
+              "id": "l1-cl-3",
+              "situation": {
+                "en": "Polite daytime check-ins and bounce-backs",
+                "ja": "少し丁寧な声かけと心地よい返し",
+                "ne": "न्यानो दैनिक सोधपुछ र सहज जवाफ",
+                "zh": "温和得体的日常问候与反问",
+                "ko": "다정하고 자연스러운 안부 인사와 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Other person",
+                "ja": "相手のひとこと",
+                "ne": "अर्को व्यक्ति",
+                "zh": "对方问",
+                "ko": "상대방"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l1-st-17",
+                  "en": "How are you doing today?",
+                  "spokenText": "How are you doing today?",
+                  "tag": {
+                    "en": "Warm check-in",
+                    "ja": "あたたかい",
+                    "ne": "न्यानो सोधपुछ",
+                    "zh": "热情问候",
+                    "ko": "다정한 안부"
+                  },
+                  "meaning": {
+                    "en": "Polite daytime check-ins and bounce-backs",
+                    "ja": "今日は調子いかがですか？",
+                    "ne": "आज कस्तो हुँदै छ तपाईंको दिन?",
+                    "zh": "你今天过得怎么样？",
+                    "ko": "오늘 하루 어떠세요?"
+                  }
+                },
+                {
+                  "id": "l1-st-p10",
+                  "en": "How's your day going?",
+                  "spokenText": "How's your day going?",
+                  "tag": {
+                    "en": "Friendly",
+                    "ja": "気さく",
+                    "ne": "मित्रवत्",
+                    "zh": "亲切",
+                    "ko": "친근하게"
+                  },
+                  "meaning": {
+                    "en": "Polite daytime check-ins and bounce-backs",
+                    "ja": "今日はどんな感じですか？",
+                    "ne": "आजको दिन कस्तो बित्दै छ?",
+                    "zh": "今天过得如何？",
+                    "ko": "오늘 하루 어때요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l1-st-18",
+                  "en": "Doing pretty well, thanks!",
+                  "spokenText": "Doing pretty well, thanks!",
+                  "tag": {
+                    "en": "Warm",
+                    "ja": "自然で丁寧",
+                    "ne": "न्यानो",
+                    "zh": "自然礼貌",
+                    "ko": "자연스럽게"
+                  },
+                  "meaning": {
+                    "en": "Polite daytime check-ins and bounce-backs",
+                    "ja": "おかげさまでいい感じですよ、ありがとう！",
+                    "ne": "राम्रै चलिरहेछ, धन्यवाद!",
+                    "zh": "过得挺不错的，谢谢！",
+                    "ko": "꽤 잘 지내고 있어요, 고마워요!"
+                  }
+                },
+                {
+                  "id": "l1-st-11",
+                  "en": "Good, how are you?",
+                  "spokenText": "Good, how are you?",
+                  "tag": {
+                    "en": "Bounce back",
+                    "ja": "聞き返す",
+                    "ne": "फर्काउँदा",
+                    "zh": "反问对方",
+                    "ko": "되묻기"
+                  },
+                  "meaning": {
+                    "en": "Polite daytime check-ins and bounce-backs",
+                    "ja": "元気ですよ、そちらは？",
+                    "ne": "ठीक छ, अनि तपाईंलाई कस्तो छ?",
+                    "zh": "挺好的，你怎么样？",
+                    "ko": "좋아요, 그쪽은 어떠세요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Natural with coworkers, neighbors, and cafe staff any time of day.",
+                "ja": "同僚やご近所さん、お店のスタッフにも一日中気持ちよく使える定番ペアです。",
+                "ne": "सहकर्मी, छिमेकी वा क्याफे स्टाफसँग दिनभरि प्रयोग गर्न सकिने आत्मीय जोडी।",
+                "zh": "全天都适合对同事、邻居或店员使用的温暖问候组合。",
+                "ko": "동료나 이웃, 매장 직원에게 하루 종일 기분 좋게 쓸 수 있는 표현이에요."
+              }
+            },
+            {
+              "id": "l1-cl-3b",
+              "situation": {
+                "en": "Replying honestly on a busy or tiring day",
+                "ja": "忙しい日・少し疲れている日の明るい返事",
+                "ne": "व्यस्त वा थाकेको दिनमा सहज जवाफ दिँदा",
+                "zh": "忙碌或疲惫时轻松真实的回应",
+                "ko": "바쁘거나 지치는 날 가볍게 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Other person",
+                "ja": "相手の質問",
+                "ne": "अर्को व्यक्ति",
+                "zh": "对方问",
+                "ko": "상대방"
+              },
+              "replyRole": {
+                "en": "Relatable replies",
+                "ja": "共感を呼ぶ返し方",
+                "ne": "सहज जवाफ",
+                "zh": "接地气的回应",
+                "ko": "공감 가는 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l1-st-p1",
+                  "en": "How's your week going?",
+                  "spokenText": "How's your week going?",
+                  "meaning": {
+                    "en": "Replying honestly on a busy or tiring day",
+                    "ja": "今週の調子はどう？",
+                    "ne": "यो हप्ता कस्तो चलिरहेछ?",
+                    "zh": "这周过得怎么样？",
+                    "ko": "이번 주 어떻게 보내고 있어?"
+                  }
+                },
+                {
+                  "id": "l1-st-p2",
+                  "en": "Busy day so far?",
+                  "spokenText": "Busy day so far?",
+                  "meaning": {
+                    "en": "Replying honestly on a busy or tiring day",
+                    "ja": "今日はここまでバタバタしてる？",
+                    "ne": "आज दिन व्यस्तै बित्दै छ कि?",
+                    "zh": "今天到现在一直很忙吗？",
+                    "ko": "오늘 지금까지 바빴어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l1-st-8",
+                  "en": "Hanging in there!",
+                  "spokenText": "Hanging in there!",
+                  "tag": {
+                    "en": "Tiring day",
+                    "ja": "なんとか踏ん張る",
+                    "ne": "थाकेको दिन",
+                    "zh": "还撑得住",
+                    "ko": "버티는 중"
+                  },
+                  "meaning": {
+                    "en": "Replying honestly on a busy or tiring day",
+                    "ja": "なんとかやってるよ！",
+                    "ne": "जेनतेन चलिरहेछ!",
+                    "zh": "还撑得住！",
+                    "ko": "그럭저럭 버티는 중이야!"
+                  }
+                },
+                {
+                  "id": "l1-st-9",
+                  "en": "Keeping busy!",
+                  "spokenText": "Keeping busy!",
+                  "tag": {
+                    "en": "Full schedule",
+                    "ja": "忙しい日",
+                    "ne": "व्यस्त दिन",
+                    "zh": "忙碌充实",
+                    "ko": "바쁜 일상"
+                  },
+                  "meaning": {
+                    "en": "Replying honestly on a busy or tiring day",
+                    "ja": "バタバタ忙しくしてるよ！",
+                    "ne": "व्यस्तै छु भनौँ न!",
+                    "zh": "一直忙着呢！",
+                    "ko": "바쁘게 지내고 있어!"
+                  }
+                },
+                {
+                  "id": "l1-st-p3",
+                  "en": "Busy, but good! You?",
+                  "spokenText": "Busy, but good! You?",
+                  "tag": {
+                    "en": "Positive",
+                    "ja": "前向き",
+                    "ne": "सकारात्मक",
+                    "zh": "积极反问",
+                    "ko": "긍정적"
+                  },
+                  "meaning": {
+                    "en": "Replying honestly on a busy or tiring day",
+                    "ja": "忙しいけど順調だよ！そっちは？",
+                    "ne": "व्यस्त भए नि राम्रै छ! अनि तिमी नि?",
+                    "zh": "忙但挺顺的！你呢？",
+                    "ko": "바쁘긴 한데 좋아! 너는?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Honest and relatable on hectic days without sounding gloomy or unloading.",
+                "ja": "バタバタしている日でも暗くならず共感を誘える軽やかな表現です。",
+                "ne": "व्यस्त दिनमा पनि नकारात्मक नबनी वास्तविक अवस्था बताउने हल्का तरिका।",
+                "zh": "忙得团团转时真实又有共鸣，也不会让气氛变得沉重。",
+                "ko": "정신없는 날에도 무겁거나 불평처럼 들리지 않고 공감대를 만들 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l1-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Morning in the Apartment Elevator",
+            "ja": "朝のマンションのエレベーターで",
+            "ne": "बिहान अपार्टमेन्टको लिफ्टमा",
+            "zh": "早上的公寓电梯里",
+            "ko": "아침 아파트 엘리베이터에서"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Morning in the apartment lobby. Sakura steps into the elevator on her way out for coffee and trades a quick hello with her neighbor.",
+            "ja": "朝のマンションのロビーにて。コーヒーを買いに出かけるサクラがエレベーターに乗り、ご近所さんと短い朝の挨拶を交わします。",
+            "ne": "बिहान अपार्टमेन्टको लबीमा। कफी लिन निस्किएकी साकुरा लिफ्टमा चढ्दा छिमेकीसँग छोटो अभिवादन साटासाट गर्छिन्।",
+            "zh": "清晨的公寓大堂。樱正出门去买咖啡，刚走进电梯就和邻居随口互道早安。",
+            "ko": "아침 아파트 로비. 커피를 사러 나가던 사쿠라가 엘리베이터에서 이웃과 가볍게 아침 인사를 나눕니다."
+          },
+          "turns": [
+            {
+              "id": "l1-c1-t1",
+              "who": "Neighbor",
+              "avatar": "ben",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Morning! How are you doing today?",
+              "spokenText": "Morning! How are you doing today?",
+              "highlights": [
+                "Morning!",
+                "How are you doing today?"
+              ],
+              "meaning": {
+                "en": "Morning! How are you doing today?",
+                "ja": "おはよう！今日は調子どう？",
+                "ne": "शुभ प्रभात! आज कस्तो हुँदै छ?",
+                "zh": "早啊！今天过得怎么样？",
+                "ko": "좋은 아침! 오늘 컨디션 어때?"
+              }
+            },
+            {
+              "id": "l1-c1-t2",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Doing pretty well, thanks! How about you?",
+              "spokenText": "Doing pretty well, thanks! How about you?",
+              "highlights": [
+                "Doing pretty well, thanks!",
+                "How about you?"
+              ],
+              "meaning": {
+                "en": "Doing pretty well, thanks! How about you?",
+                "ja": "けっこういい感じだよ、ありがとう！そっちは？",
+                "ne": "राम्रै छ, धन्यवाद! तिम्रो नि?",
+                "zh": "挺不错的，谢啦！你呢？",
+                "ko": "꽤 괜찮아, 고마워! 너는 어때?"
+              }
+            },
+            {
+              "id": "l1-c1-t3",
+              "who": "Neighbor",
+              "avatar": "ben",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Keeping busy! Off to an early meeting.",
+              "spokenText": "Keeping busy! Off to an early meeting.",
+              "highlights": [
+                "Keeping busy!"
+              ],
+              "meaning": {
+                "en": "Keeping busy! Off to an early meeting.",
+                "ja": "バタバタしてるよ！朝イチで会議なんだ。",
+                "ne": "व्यस्तै छु! बिहानैको मिटिङमा हिँडेको।",
+                "zh": "忙着呢！赶去开个早会。",
+                "ko": "바쁘게 지내지! 일찍 회의하러 가는 길이야."
+              }
+            },
+            {
+              "id": "l1-c1-t4",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hanging in there! Hope it goes quick.",
+              "spokenText": "Hanging in there! Hope it goes quick.",
+              "highlights": [
+                "Hanging in there!"
+              ],
+              "meaning": {
+                "en": "Hanging in there! Hope it goes quick.",
+                "ja": "こっちもなんとかやってるよ！すぐ終わるといいね。",
+                "ne": "म नि टिकिरहेकै छु! मिटिङ छिट्टै सकियोस् है।",
+                "zh": "我也在撑着呢！祝你早点开完。",
+                "ko": "나도 잘 버티는 중이야! 회의 금방 끝나길 바랄게."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Casual Peer Hellos & Bumping Into Someone",
+        "ja": "友達同士の気楽な挨拶と久しぶりの再会",
+        "ne": "साथीभाइको सहज भेट र लामो समयपछिको जम्काभेट",
+        "zh": "朋友间的随口招呼与偶遇重逢",
+        "ko": "친구 사이의 편한 인사와 반가운 재회"
+      },
+      "shortTitle": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "lead": {
+        "en": "Answer relaxed \"What's up?\" check-ins from friends and react warmly when you run into a familiar face after weeks.",
+        "ja": "友達からの気楽な「What's up?」への返し方と、しばらくぶりに顔なじみとばったり会えたときの温かい一言です。",
+        "ne": "साथीले सोध्ने सहज \"What's up?\" को जवाफ दिन र केही हप्तापछि चिनेको मान्छे भेटिँदा आत्मीयता देखाउन सिक्नुहोस्।",
+        "zh": "自然回应朋友随口一句“What's up?”，并在隔了好几周偶遇熟人时热情寒暄。",
+        "ko": "친구가 편하게 건네는 \"What's up?\"에 자연스럽게 답하고, 오랜만에 반가운 얼굴을 마주쳤을 때 따뜻하게 인사해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "reunion-smile",
+      "phraseSceneCaption": {
+        "en": "Running into a friend over coffee and trading a warm reunion hello.",
+        "ja": "カフェで友達とばったり会い、再会を喜ぶ一言と気楽な近況を交わす場面です。",
+        "ne": "क्याफेमा साथीसँग जम्काभेट हुँदा सहज हालखबर सोध्ने र खुसी व्यक्त गर्ने क्षण।",
+        "zh": "买咖啡时偶遇好友，随口寒暄近况并热情表达重逢的开心。",
+        "ko": "카페에서 친구를 우연히 만나 편하게 안부를 묻고 반갑게 인사하는 장면이에요."
+      },
+      "phraseSeed": 12,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l1-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l1-cl-4",
+              "situation": {
+                "en": "Checking in casually with a friend",
+                "ja": "友達からの気楽な「What's up?」に返す",
+                "ne": "साथीसँग सहज पारामा हालखबर साटासाट गर्दा",
+                "zh": "和朋友随口互道近况",
+                "ko": "친구가 편하게 건네는 안부에 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Your friend",
+                "ja": "友達のひとこと",
+                "ne": "साथीले भन्ने",
+                "zh": "朋友问",
+                "ko": "친구"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l1-st-14",
+                  "en": "What's up?",
+                  "spokenText": "What's up?",
+                  "tag": {
+                    "en": "Most common",
+                    "ja": "いちばん定番",
+                    "ne": "सबैभन्दा चल्ती",
+                    "zh": "最常用",
+                    "ko": "가장 흔함"
+                  },
+                  "meaning": {
+                    "en": "Checking in casually with a friend",
+                    "ja": "よっ、今どんな感じ？",
+                    "ne": "के छ, के हुँदै छ?",
+                    "zh": "嘿，忙啥呢？",
+                    "ko": "야, 뭐 해? 별일 없어?"
+                  }
+                },
+                {
+                  "id": "l1-st-p4",
+                  "en": "Hey, what are you up to?",
+                  "spokenText": "Hey, what are you up to?",
+                  "tag": {
+                    "en": "Friendly",
+                    "ja": "気さく",
+                    "ne": "मित्रवत्",
+                    "zh": "随和",
+                    "ko": "친근하게"
+                  },
+                  "meaning": {
+                    "en": "Checking in casually with a friend",
+                    "ja": "やあ、今何してるの？",
+                    "ne": "हे, अहिले के गर्दै छौ नि?",
+                    "zh": "嘿，在干嘛呢？",
+                    "ko": "야, 지금 뭐 하는 중이야?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l1-st-15",
+                  "en": "Not much, just grabbing coffee.",
+                  "spokenText": "Not much, just grabbing coffee.",
+                  "tag": {
+                    "en": "Most natural",
+                    "ja": "いちばん自然",
+                    "ne": "सबैभन्दा सहज",
+                    "zh": "最地道",
+                    "ko": "가장 자연스러움"
+                  },
+                  "meaning": {
+                    "en": "Checking in casually with a friend",
+                    "ja": "別に普通、コーヒー買いに来ただけだよ。",
+                    "ne": "खासै केही छैन, कफी लिँदै छु।",
+                    "zh": "没啥，就买杯咖啡。",
+                    "ko": "별일 없어, 그냥 커피 사는 중이야."
+                  }
+                },
+                {
+                  "id": "l1-st-p5",
+                  "en": "Not much! You?",
+                  "spokenText": "Not much! You?",
+                  "tag": {
+                    "en": "Quick",
+                    "ja": "手早く",
+                    "ne": "छोटो",
+                    "zh": "简短反问",
+                    "ko": "짧게"
+                  },
+                  "meaning": {
+                    "en": "Checking in casually with a friend",
+                    "ja": "特に何も！そっちは？",
+                    "ne": "खासै केही छैन! तिमी नि?",
+                    "zh": "没啥事！你呢？",
+                    "ko": "별일 없어! 너는?"
+                  }
+                },
+                {
+                  "id": "l1-st-p6",
+                  "en": "Same old, same old!",
+                  "spokenText": "Same old, same old!",
+                  "tag": {
+                    "en": "Peer slang",
+                    "ja": "気心の知れた仲",
+                    "ne": "मिल्ने साथी",
+                    "zh": "熟人常用",
+                    "ko": "편한 표현"
+                  },
+                  "meaning": {
+                    "en": "Checking in casually with a friend",
+                    "ja": "いつも通りだよ！",
+                    "ne": "सधैँ जस्तै त हो नि!",
+                    "zh": "老样子啦！",
+                    "ko": "늘 똑같지 뭐!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"What's up?\" means \"What's going on right now?\", so reply with \"Not much\" or \"Hey!\" instead of \"Good.\"",
+                "ja": "\"What's up?\" は「今何してる？何かあった？」という挨拶なので、\"Good.\" ではなく \"Not much\" や \"Hey!\" で受けるのが自然です。",
+                "ne": "\"What's up?\" ले \"अहिले के हुँदै छ?\" भन्ने अर्थ दिने भएकाले \"Good.\" को सट्टा \"Not much\" वा \"Hey!\" ले जवाफ दिनु स्वाभाविक हुन्छ।",
+                "zh": "“What's up?”相当于“在忙啥呢”，回答时用“Not much”或“Hey!”，别用“Good.”。",
+                "ko": "\"What's up?\"은 \"지금 뭐 해? 무슨 일 있어?\" 같은 인사라서 \"Good.\" 대신 \"Not much\"나 \"Hey!\"로 답해야 자연스러워요."
+              }
+            },
+            {
+              "id": "l1-cl-5",
+              "situation": {
+                "en": "Bumping into someone after weeks or months",
+                "ja": "数週間ぶりにばったり再会したとき",
+                "ne": "केही हप्तापछि अचानक भेट हुँदा",
+                "zh": "隔了好几周偶遇熟人",
+                "ko": "오랜만에 반가운 얼굴을 우연히 마주쳤을 때"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Familiar face",
+                "ja": "顔なじみの一言",
+                "ne": "चिनेको मान्छे",
+                "zh": "熟人招呼",
+                "ko": "반가운 지인"
+              },
+              "replyRole": {
+                "en": "Matching warmth",
+                "ja": "再会を喜ぶ返し",
+                "ne": "न्यानो जवाफ",
+                "zh": "热情回应",
+                "ko": "반갑게 맞장구치기"
+              },
+              "prompts": [
+                {
+                  "id": "l1-st-12",
+                  "en": "Long time no see!",
+                  "spokenText": "Long time no see!",
+                  "tag": {
+                    "en": "Classic",
+                    "ja": "定番",
+                    "ne": "चल्तीको",
+                    "zh": "经典重逢",
+                    "ko": "기본형"
+                  },
+                  "meaning": {
+                    "en": "Bumping into someone after weeks or months",
+                    "ja": "久しぶり！",
+                    "ne": "कति पछि भेट भयो!",
+                    "zh": "好久不见！",
+                    "ko": "오랜만이야!"
+                  }
+                },
+                {
+                  "id": "l1-st-13",
+                  "en": "So good to see you!",
+                  "spokenText": "So good to see you!",
+                  "tag": {
+                    "en": "Warm",
+                    "ja": "あたたかい",
+                    "ne": "न्यानो",
+                    "zh": "温暖热情",
+                    "ko": "따뜻하게"
+                  },
+                  "meaning": {
+                    "en": "Bumping into someone after weeks or months",
+                    "ja": "会えてめっちゃ嬉しい！",
+                    "ne": "तिमीलाई भेटेर सारै खुसी लाग्यो!",
+                    "zh": "见到你太高兴了！",
+                    "ko": "만나서 진짜 반가워!"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l1-st-20",
+                  "en": "I know, right? Too long!",
+                  "spokenText": "I know, right? Too long!",
+                  "tag": {
+                    "en": "Match energy",
+                    "ja": "ノリを合わせる",
+                    "ne": "उत्साह साट्दै",
+                    "zh": "热烈附和",
+                    "ko": "텐션 맞추기"
+                  },
+                  "meaning": {
+                    "en": "Bumping into someone after weeks or months",
+                    "ja": "ほんとだよね！久しぶりすぎるよ！",
+                    "ne": "भन्या त! कति लामो समय बितेछ!",
+                    "zh": "可不是嘛！太久没见了！",
+                    "ko": "그러니까 말이야! 너무 오래간만이다!"
+                  }
+                },
+                {
+                  "id": "l1-st-p7",
+                  "en": "Good to see you too!",
+                  "spokenText": "Good to see you too!",
+                  "tag": {
+                    "en": "Warm reply",
+                    "ja": "返されたら",
+                    "ne": "न्यानो उत्तर",
+                    "zh": "礼貌回应",
+                    "ko": "마주 답하기"
+                  },
+                  "meaning": {
+                    "en": "Bumping into someone after weeks or months",
+                    "ja": "こちらこそ会えてうれしいよ！",
+                    "ne": "मलाई पनि तिमीलाई भेटेर खुसी लाग्यो!",
+                    "zh": "我也很高兴见到你！",
+                    "ko": "나도 만나서 너무 반가워!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Echo their surprise right back so the reunion feels mutual right away.",
+                "ja": "「ほんとだよね！」と相手のテンションに合わせて返すと、一気に距離が縮まります。",
+                "ne": "अर्कोको खुसी र आश्चर्यलाई उस्तै उत्साहले फर्काउँदा तुरुन्तै आत्मीयता बढ्छ।",
+                "zh": "顺着对方的惊喜劲儿附和一句，重逢的亲切感瞬间拉满。",
+                "ko": "상대의 반가움에 똑같이 호응해 주면 어색함 없이 금방 분위기가 살아나요."
+              }
+            },
+            {
+              "id": "l1-cl-6",
+              "situation": {
+                "en": "Asking and answering how life has been lately",
+                "ja": "久しぶりの近況を聞く・一言で返す",
+                "ne": "धेरैपछि भेटिँदा हालखबर सोध्ने र बताउने",
+                "zh": "询问和简短回应近况",
+                "ko": "오랜만에 만난 친구와 근황 묻고 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Other person",
+                "ja": "相手の質問",
+                "ne": "अर्को व्यक्ति",
+                "zh": "对方问",
+                "ko": "상대방"
+              },
+              "replyRole": {
+                "en": "Short update",
+                "ja": "短い近況",
+                "ne": "छोटो हालखबर",
+                "zh": "简短近况",
+                "ko": "짧은 근황"
+              },
+              "prompts": [
+                {
+                  "id": "l1-st-16",
+                  "en": "How've you been?",
+                  "spokenText": "How've you been?",
+                  "tag": {
+                    "en": "Natural flow",
+                    "ja": "自然な短縮",
+                    "ne": "स्वाभाविक",
+                    "zh": "自然连读",
+                    "ko": "자연스러운 축약"
+                  },
+                  "meaning": {
+                    "en": "Asking and answering how life has been lately",
+                    "ja": "最近どうしてた？元気だった？",
+                    "ne": "अचेल कस्तो छ नि हालखबर?",
+                    "zh": "你最近过得怎么样？",
+                    "ko": "그동안 어떻게 지냈어?"
+                  }
+                },
+                {
+                  "id": "l1-st-19",
+                  "en": "It's been a while! How have you been?",
+                  "spokenText": "It's been a while! How have you been?",
+                  "tag": {
+                    "en": "Warm",
+                    "ja": "あたたかい",
+                    "ne": "आत्मीय",
+                    "zh": "热情亲切",
+                    "ko": "다정하게"
+                  },
+                  "meaning": {
+                    "en": "Asking and answering how life has been lately",
+                    "ja": "しばらくぶりだね！最近どうしてた？",
+                    "ne": "भेट नभएको निकै भएछ! कस्तो छ अचेल?",
+                    "zh": "有一阵子没见啦！最近怎么样？",
+                    "ko": "한동안 못 봤네! 그동안 잘 지냈어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l1-st-21",
+                  "en": "I've been good, just super busy!",
+                  "spokenText": "I've been good, just super busy!",
+                  "tag": {
+                    "en": "Most common",
+                    "ja": "いちばん定番",
+                    "ne": "सबैभन्दा चल्ती",
+                    "zh": "最常用",
+                    "ko": "가장 흔함"
+                  },
+                  "meaning": {
+                    "en": "Asking and answering how life has been lately",
+                    "ja": "元気にしてたよ、ちょっとバタバタしてたけど！",
+                    "ne": "राम्रै छु, अलि धेरै व्यस्त मात्र भएँ!",
+                    "zh": "我挺好的，就是最近特别忙！",
+                    "ko": "잘 지냈어, 그냥 엄청 바빴지!"
+                  }
+                },
+                {
+                  "id": "l1-st-p8",
+                  "en": "Pretty good! Same as always.",
+                  "spokenText": "Pretty good! Same as always.",
+                  "tag": {
+                    "en": "Easy update",
+                    "ja": "気楽",
+                    "ne": "सहज",
+                    "zh": "轻松回复",
+                    "ko": "가볍게"
+                  },
+                  "meaning": {
+                    "en": "Asking and answering how life has been lately",
+                    "ja": "なかなかいいよ！相変わらずかな。",
+                    "ne": "राम्रै छ! सधैँ जस्तै त हो नि।",
+                    "zh": "挺好的！跟平时一样。",
+                    "ko": "꽤 괜찮아! 늘 비슷하지 뭐."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Contracted \"How've\" rolls smoothly in speech, and \"I've been good\" matches the past-weeks timeframe.",
+                "ja": "\"How've\" と縮めて言うと滑らかに響き、返す側も \"I've been good\" と揃えると自然です。",
+                "ne": "\"How've\" भनेर छोट्याउँदा स्वाभाविक सुनिन्छ र जवाफमा \"I've been good\" मिल्दो हुन्छ।",
+                "zh": "口语里缩读成“How've”最流畅，回答时用“I've been good”正好接上最近这段时间。",
+                "ko": "\"How've\"로 줄여 말하면 부드럽고, 답할 때도 \"I've been good\"으로 시제를 맞추면 자연스러워요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l1-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Down the Street: Running Into Emma at the Cafe",
+            "ja": "通りを下った先のカフェで：エマとの再会",
+            "ne": "बाहिरको क्याफेमा: एमासँग अचानक भेट",
+            "zh": "街角咖啡馆：偶遇朋友艾玛",
+            "ko": "길 건너 카페에서: 엠마와의 반가운 만남"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Ten minutes later at the corner cafe. While waiting in line for her coffee, Sakura spots her friend Emma walking through the door.",
+            "ja": "その10分後、角のカフェにて。コーヒーの列に並んでいたサクラは、お店に入ってきた友達のエマに気づきます。",
+            "ne": "दस मिनेटपछि कुनाको क्याफेमा। कफीको लाइनमा उभिइरहेकी साकुराले ढोकाबाट भित्र पस्दै गरेकी साथी एमालाई देख्छिन्।",
+            "zh": "十分钟后在街角咖啡店。樱正在排队买咖啡，抬头看见朋友艾玛推门走了进来。",
+            "ko": "10분 뒤 동네 모퉁이 카페. 커피를 사려고 줄 서 있던 사쿠라가 문으로 들어오는 친구 엠마를 발견합니다."
+          },
+          "turns": [
+            {
+              "id": "l1-c2-t1",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Hey! Long time no see!",
+              "spokenText": "Hey! Long time no see!",
+              "highlights": [
+                "Long time no see!"
+              ],
+              "meaning": {
+                "en": "Hey! Long time no see!",
+                "ja": "あれっ！久しぶり！",
+                "ne": "अरे! कति पछि पो भेट भयो!",
+                "zh": "嘿！好久不见！",
+                "ko": "어! 진짜 오랜만이다!"
+              }
+            },
+            {
+              "id": "l1-c2-t2",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "I know, right? Too long! How've you been?",
+              "spokenText": "I know, right? Too long! How've you been?",
+              "highlights": [
+                "I know, right? Too long!",
+                "How've you been?"
+              ],
+              "meaning": {
+                "en": "I know, right? Too long! How've you been?",
+                "ja": "ほんとだよね！久しぶりすぎる！最近どうしてた？",
+                "ne": "भन्या त! कति पछि भेट भयो! कस्तो छ अचेल?",
+                "zh": "可不是嘛！太久没见了！最近过得怎么样？",
+                "ko": "그러니까 말이야! 너무 오랜만이다! 그동안 어떻게 지냈어?"
+              }
+            },
+            {
+              "id": "l1-c2-t3",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "I've been good, just super busy! What's up?",
+              "spokenText": "I've been good, just super busy! What's up?",
+              "highlights": [
+                "I've been good, just super busy!",
+                "What's up?"
+              ],
+              "meaning": {
+                "en": "I've been good, just super busy! What's up?",
+                "ja": "元気にしてたよ、すごくバタバタしてたけど！今何してるの？",
+                "ne": "राम्रै छु, खुब व्यस्त मात्र थिएँ! के हुँदै छ अहिले?",
+                "zh": "我挺好的，就是特别忙！你在忙啥呢？",
+                "ko": "잘 지냈어, 그냥 엄청 바빴지! 뭐 하는 중이야?"
+              }
+            },
+            {
+              "id": "l1-c2-t4",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Not much, just grabbing coffee. So good to see you!",
+              "spokenText": "Not much, just grabbing coffee. So good to see you!",
+              "highlights": [
+                "Not much, just grabbing coffee.",
+                "So good to see you!"
+              ],
+              "meaning": {
+                "en": "Not much, just grabbing coffee. So good to see you!",
+                "ja": "別に普通、コーヒー買いに来ただけ。会えてほんとよかった！",
+                "ne": "खासै केही छैन, कफी लिँदै छु। भेटेर साह्रै खुसी लाग्यो!",
+                "zh": "没啥，就买杯咖啡。见到你太开心了！",
+                "ko": "별일 없어, 그냥 커피 사는 중이야. 만나서 너무 반갑다!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l1-st-1",
+      "en": "Hey, how's it going?",
+      "spokenText": "Hey, how's it going?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good, thanks!",
+        "spokenText": "Good, thanks!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "Quick casual hellos in the hall or elevator - These work like \"Hi!\", not requests for a full life update - one upbeat line plus \"How about you?\" keeps things moving.",
+        "ja": "廊下やエレベーターでの気楽な第一声と返し（深い近況を聞く質問ではなく軽い挨拶なので、短く返して \"How about you?\" と返すのが自然です。）",
+        "ne": "करिडोर वा लिफ्टमा सहज अभिवादन र जवाफ (यी लामो हालखबर सोध्ने प्रश्न नभई हल्का अभिवादन हुन् - छोटो जवाफ दिएर \"How about you?\" फर्काउनु पर्याप्त हुन्छ।)",
+        "zh": "走廊或电梯里的随口问候与回应（这类问候更像一句热情的打招呼，简短回应再顺口反问一句“How about you?”最自然。）",
+        "ko": "복도나 엘리베이터에서 나누는 가벼운 인사 (깊은 근황을 묻기보다 가벼운 인사예요. 짧게 답하고 \"How about you?\"로 되묻는 게 가장 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Quick casual hellos in the hall or elevator",
+        "ja": "やあ、調子どう？",
+        "ne": "हे, कस्तो हुँदै छ?",
+        "zh": "嗨，最近怎么样？",
+        "ko": "안녕, 어떻게 지내?"
+      },
+      "scene": "hello-wave",
+      "seed": 1,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l1-st-2",
+      "en": "Hey there!",
+      "spokenText": "Hey there!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good, thanks!",
+        "spokenText": "Good, thanks!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "Quick casual hellos in the hall or elevator - These work like \"Hi!\", not requests for a full life update - one upbeat line plus \"How about you?\" keeps things moving.",
+        "ja": "廊下やエレベーターでの気楽な第一声と返し（深い近況を聞く質問ではなく軽い挨拶なので、短く返して \"How about you?\" と返すのが自然です。）",
+        "ne": "करिडोर वा लिफ्टमा सहज अभिवादन र जवाफ (यी लामो हालखबर सोध्ने प्रश्न नभई हल्का अभिवादन हुन् - छोटो जवाफ दिएर \"How about you?\" फर्काउनु पर्याप्त हुन्छ।)",
+        "zh": "走廊或电梯里的随口问候与回应（这类问候更像一句热情的打招呼，简短回应再顺口反问一句“How about you?”最自然。）",
+        "ko": "복도나 엘리베이터에서 나누는 가벼운 인사 (깊은 근황을 묻기보다 가벼운 인사예요. 짧게 답하고 \"How about you?\"로 되묻는 게 가장 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Quick casual hellos in the hall or elevator",
+        "ja": "やっほー！",
+        "ne": "हे, नमस्ते!",
+        "zh": "嗨，你好呀！",
+        "ko": "안녕!"
+      },
+      "scene": "hello-wave",
+      "seed": 2,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l1-st-6",
+      "en": "Good, thanks!",
+      "spokenText": "Good, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, how's it going?\" (These work like \"Hi!\", not requests for a full life update - one upbeat line plus \"How about you?\" keeps things moving.)",
+        "ja": "「Hey, how's it going?」と言われたときの返事（深い近況を聞く質問ではなく軽い挨拶なので、短く返して \"How about you?\" と返すのが自然です。）",
+        "ne": "\"Hey, how's it going?\" भन्दा फर्काउने जवाफ (यी लामो हालखबर सोध्ने प्रश्न नभई हल्का अभिवादन हुन् - छोटो जवाफ दिएर \"How about you?\" फर्काउनु पर्याप्त हुन्छ।)",
+        "zh": "当对方说“Hey, how's it going?”时的回应（这类问候更像一句热情的打招呼，简短回应再顺口反问一句“How about you?”最自然。）",
+        "ko": "\"Hey, how's it going?\"라고 말을 걸어왔을 때의 대답 (깊은 근황을 묻기보다 가벼운 인사예요. 짧게 답하고 \"How about you?\"로 되묻는 게 가장 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Quick casual hellos in the hall or elevator",
+        "ja": "元気だよ、ありがとう！",
+        "ne": "ठीक छ, धन्यवाद!",
+        "zh": "挺好的，谢谢！",
+        "ko": "좋아요, 고마워요!"
+      },
+      "scene": "hello-wave",
+      "seed": 3,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l1-st-7",
+      "en": "Pretty good, can't complain.",
+      "spokenText": "Pretty good, can't complain.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, how's it going?\" (These work like \"Hi!\", not requests for a full life update - one upbeat line plus \"How about you?\" keeps things moving.)",
+        "ja": "「Hey, how's it going?」と言われたときの返事（深い近況を聞く質問ではなく軽い挨拶なので、短く返して \"How about you?\" と返すのが自然です。）",
+        "ne": "\"Hey, how's it going?\" भन्दा फर्काउने जवाफ (यी लामो हालखबर सोध्ने प्रश्न नभई हल्का अभिवादन हुन् - छोटो जवाफ दिएर \"How about you?\" फर्काउनु पर्याप्त हुन्छ।)",
+        "zh": "当对方说“Hey, how's it going?”时的回应（这类问候更像一句热情的打招呼，简短回应再顺口反问一句“How about you?”最自然。）",
+        "ko": "\"Hey, how's it going?\"라고 말을 걸어왔을 때의 대답 (깊은 근황을 묻기보다 가벼운 인사예요. 짧게 답하고 \"How about you?\"로 되묻는 게 가장 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Quick casual hellos in the hall or elevator",
+        "ja": "まずまずいい感じ、文句なしだよ。",
+        "ne": "राम्रै छ, गुनासो गर्ने ठाउँ छैन।",
+        "zh": "挺不错的，没什么可抱怨的。",
+        "ko": "꽤 괜찮아, 불만 없이 잘 지내."
+      },
+      "scene": "hello-wave",
+      "seed": 4,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l1-st-10",
+      "en": "How about you?",
+      "spokenText": "How about you?",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, how's it going?\" (These work like \"Hi!\", not requests for a full life update - one upbeat line plus \"How about you?\" keeps things moving.)",
+        "ja": "「Hey, how's it going?」と言われたときの返事（深い近況を聞く質問ではなく軽い挨拶なので、短く返して \"How about you?\" と返すのが自然です。）",
+        "ne": "\"Hey, how's it going?\" भन्दा फर्काउने जवाफ (यी लामो हालखबर सोध्ने प्रश्न नभई हल्का अभिवादन हुन् - छोटो जवाफ दिएर \"How about you?\" फर्काउनु पर्याप्त हुन्छ।)",
+        "zh": "当对方说“Hey, how's it going?”时的回应（这类问候更像一句热情的打招呼，简短回应再顺口反问一句“How about you?”最自然。）",
+        "ko": "\"Hey, how's it going?\"라고 말을 걸어왔을 때의 대답 (깊은 근황을 묻기보다 가벼운 인사예요. 짧게 답하고 \"How about you?\"로 되묻는 게 가장 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Quick casual hellos in the hall or elevator",
+        "ja": "そっちはどう？",
+        "ne": "अनि तिम्रो नि?",
+        "zh": "你呢？",
+        "ko": "너는 어때?"
+      },
+      "scene": "hello-wave",
+      "seed": 5,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-4",
+      "en": "Morning!",
+      "spokenText": "Morning!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good morning!",
+        "spokenText": "Good morning!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "Warm morning or afternoon greetings - Warm and polite in elevators, lobbies, and shops all day long.",
+        "ja": "朝・昼の丁寧であたたかい挨拶（エレベーターやロビー、お店で好印象を与える丁寧で温かい挨拶です。）",
+        "ne": "बिहान वा दिउँसोको न्यानो अभिवादन (लिफ्ट, लबी वा पसलमा दिनभरि बोलिने न्यानो र शिष्ट अभिवादन।)",
+        "zh": "早午时段温和得体的问候（在电梯、大厅和商店里全天都能用，温暖又有礼貌。）",
+        "ko": "아침이나 낮에 건네는 따뜻한 인사 (엘리베이터, 로비, 매장에서 하루 종일 따뜻하고 예의 바르게 건네기 좋아요.)"
+      },
+      "meaning": {
+        "en": "Warm morning or afternoon greetings",
+        "ja": "おはよう！",
+        "ne": "गुड मर्निङ!",
+        "zh": "早！",
+        "ko": "좋은 아침!"
+      },
+      "scene": "hello-wave",
+      "seed": 6,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-5",
+      "en": "Good afternoon!",
+      "spokenText": "Good afternoon!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good morning!",
+        "spokenText": "Good morning!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "Warm morning or afternoon greetings - Warm and polite in elevators, lobbies, and shops all day long.",
+        "ja": "朝・昼の丁寧であたたかい挨拶（エレベーターやロビー、お店で好印象を与える丁寧で温かい挨拶です。）",
+        "ne": "बिहान वा दिउँसोको न्यानो अभिवादन (लिफ्ट, लबी वा पसलमा दिनभरि बोलिने न्यानो र शिष्ट अभिवादन।)",
+        "zh": "早午时段温和得体的问候（在电梯、大厅和商店里全天都能用，温暖又有礼貌。）",
+        "ko": "아침이나 낮에 건네는 따뜻한 인사 (엘리베이터, 로비, 매장에서 하루 종일 따뜻하고 예의 바르게 건네기 좋아요.)"
+      },
+      "meaning": {
+        "en": "Warm morning or afternoon greetings",
+        "ja": "こんにちは！",
+        "ne": "शुभ दिउँसो!",
+        "zh": "下午好！",
+        "ko": "안녕하세요! (오후 인사)"
+      },
+      "scene": "hello-wave",
+      "seed": 7,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-3",
+      "en": "Good morning!",
+      "spokenText": "Good morning!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"Morning!\" (Warm and polite in elevators, lobbies, and shops all day long.)",
+        "ja": "「Morning!」と言われたときの返事（エレベーターやロビー、お店で好印象を与える丁寧で温かい挨拶です。）",
+        "ne": "\"Morning!\" भन्दा फर्काउने जवाफ (लिफ्ट, लबी वा पसलमा दिनभरि बोलिने न्यानो र शिष्ट अभिवादन।)",
+        "zh": "当对方说“Morning!”时的回应（在电梯、大厅和商店里全天都能用，温暖又有礼貌。）",
+        "ko": "\"Morning!\"라고 말을 걸어왔을 때의 대답 (엘리베이터, 로비, 매장에서 하루 종일 따뜻하고 예의 바르게 건네기 좋아요.)"
+      },
+      "meaning": {
+        "en": "Warm morning or afternoon greetings",
+        "ja": "おはようございます！",
+        "ne": "शुभ प्रभात!",
+        "zh": "早上好！",
+        "ko": "좋은 아침이에요!"
+      },
+      "scene": "hello-wave",
+      "seed": 8,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-p9",
+      "en": "Hey, good afternoon!",
+      "spokenText": "Hey, good afternoon!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"Morning!\" (Warm and polite in elevators, lobbies, and shops all day long.)",
+        "ja": "「Morning!」と言われたときの返事（エレベーターやロビー、お店で好印象を与える丁寧で温かい挨拶です。）",
+        "ne": "\"Morning!\" भन्दा फर्काउने जवाफ (लिफ्ट, लबी वा पसलमा दिनभरि बोलिने न्यानो र शिष्ट अभिवादन।)",
+        "zh": "当对方说“Morning!”时的回应（在电梯、大厅和商店里全天都能用，温暖又有礼貌。）",
+        "ko": "\"Morning!\"라고 말을 걸어왔을 때의 대답 (엘리베이터, 로비, 매장에서 하루 종일 따뜻하고 예의 바르게 건네기 좋아요.)"
+      },
+      "meaning": {
+        "en": "Warm morning or afternoon greetings",
+        "ja": "こんにちは！",
+        "ne": "हे, शुभ दिउँसो!",
+        "zh": "嗨，下午好！",
+        "ko": "안녕하세요!"
+      },
+      "scene": "hello-wave",
+      "seed": 9,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-17",
+      "en": "How are you doing today?",
+      "spokenText": "How are you doing today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Doing pretty well, thanks!",
+        "spokenText": "Doing pretty well, thanks!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "Polite daytime check-ins and bounce-backs - Natural with coworkers, neighbors, and cafe staff any time of day.",
+        "ja": "少し丁寧な声かけと心地よい返し（同僚やご近所さん、お店のスタッフにも一日中気持ちよく使える定番ペアです。）",
+        "ne": "न्यानो दैनिक सोधपुछ र सहज जवाफ (सहकर्मी, छिमेकी वा क्याफे स्टाफसँग दिनभरि प्रयोग गर्न सकिने आत्मीय जोडी।)",
+        "zh": "温和得体的日常问候与反问（全天都适合对同事、邻居或店员使用的温暖问候组合。）",
+        "ko": "다정하고 자연스러운 안부 인사와 답하기 (동료나 이웃, 매장 직원에게 하루 종일 기분 좋게 쓸 수 있는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Polite daytime check-ins and bounce-backs",
+        "ja": "今日は調子いかがですか？",
+        "ne": "आज कस्तो हुँदै छ तपाईंको दिन?",
+        "zh": "你今天过得怎么样？",
+        "ko": "오늘 하루 어떠세요?"
+      },
+      "scene": "hello-wave",
+      "seed": 10,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-p10",
+      "en": "How's your day going?",
+      "spokenText": "How's your day going?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Doing pretty well, thanks!",
+        "spokenText": "Doing pretty well, thanks!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "Polite daytime check-ins and bounce-backs - Natural with coworkers, neighbors, and cafe staff any time of day.",
+        "ja": "少し丁寧な声かけと心地よい返し（同僚やご近所さん、お店のスタッフにも一日中気持ちよく使える定番ペアです。）",
+        "ne": "न्यानो दैनिक सोधपुछ र सहज जवाफ (सहकर्मी, छिमेकी वा क्याफे स्टाफसँग दिनभरि प्रयोग गर्न सकिने आत्मीय जोडी।)",
+        "zh": "温和得体的日常问候与反问（全天都适合对同事、邻居或店员使用的温暖问候组合。）",
+        "ko": "다정하고 자연스러운 안부 인사와 답하기 (동료나 이웃, 매장 직원에게 하루 종일 기분 좋게 쓸 수 있는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Polite daytime check-ins and bounce-backs",
+        "ja": "今日はどんな感じですか？",
+        "ne": "आजको दिन कस्तो बित्दै छ?",
+        "zh": "今天过得如何？",
+        "ko": "오늘 하루 어때요?"
+      },
+      "scene": "hello-wave",
+      "seed": 11,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-18",
+      "en": "Doing pretty well, thanks!",
+      "spokenText": "Doing pretty well, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"How are you doing today?\" (Natural with coworkers, neighbors, and cafe staff any time of day.)",
+        "ja": "「How are you doing today?」と言われたときの返事（同僚やご近所さん、お店のスタッフにも一日中気持ちよく使える定番ペアです。）",
+        "ne": "\"How are you doing today?\" भन्दा फर्काउने जवाफ (सहकर्मी, छिमेकी वा क्याफे स्टाफसँग दिनभरि प्रयोग गर्न सकिने आत्मीय जोडी।)",
+        "zh": "当对方说“How are you doing today?”时的回应（全天都适合对同事、邻居或店员使用的温暖问候组合。）",
+        "ko": "\"How are you doing today?\"라고 말을 걸어왔을 때의 대답 (동료나 이웃, 매장 직원에게 하루 종일 기분 좋게 쓸 수 있는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Polite daytime check-ins and bounce-backs",
+        "ja": "おかげさまでいい感じですよ、ありがとう！",
+        "ne": "राम्रै चलिरहेछ, धन्यवाद!",
+        "zh": "过得挺不错的，谢谢！",
+        "ko": "꽤 잘 지내고 있어요, 고마워요!"
+      },
+      "scene": "hello-wave",
+      "seed": 12,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-11",
+      "en": "Good, how are you?",
+      "spokenText": "Good, how are you?",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"How are you doing today?\" (Natural with coworkers, neighbors, and cafe staff any time of day.)",
+        "ja": "「How are you doing today?」と言われたときの返事（同僚やご近所さん、お店のスタッフにも一日中気持ちよく使える定番ペアです。）",
+        "ne": "\"How are you doing today?\" भन्दा फर्काउने जवाफ (सहकर्मी, छिमेकी वा क्याफे स्टाफसँग दिनभरि प्रयोग गर्न सकिने आत्मीय जोडी।)",
+        "zh": "当对方说“How are you doing today?”时的回应（全天都适合对同事、邻居或店员使用的温暖问候组合。）",
+        "ko": "\"How are you doing today?\"라고 말을 걸어왔을 때의 대답 (동료나 이웃, 매장 직원에게 하루 종일 기분 좋게 쓸 수 있는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Polite daytime check-ins and bounce-backs",
+        "ja": "元気ですよ、そちらは？",
+        "ne": "ठीक छ, अनि तपाईंलाई कस्तो छ?",
+        "zh": "挺好的，你怎么样？",
+        "ko": "좋아요, 그쪽은 어떠세요?"
+      },
+      "scene": "hello-wave",
+      "seed": 13,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-p1",
+      "en": "How's your week going?",
+      "spokenText": "How's your week going?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Hanging in there!",
+        "spokenText": "Hanging in there!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "Replying honestly on a busy or tiring day - Honest and relatable on hectic days without sounding gloomy or unloading.",
+        "ja": "忙しい日・少し疲れている日の明るい返事（バタバタしている日でも暗くならず共感を誘える軽やかな表現です。）",
+        "ne": "व्यस्त वा थाकेको दिनमा सहज जवाफ दिँदा (व्यस्त दिनमा पनि नकारात्मक नबनी वास्तविक अवस्था बताउने हल्का तरिका।)",
+        "zh": "忙碌或疲惫时轻松真实的回应（忙得团团转时真实又有共鸣，也不会让气氛变得沉重。）",
+        "ko": "바쁘거나 지치는 날 가볍게 답하기 (정신없는 날에도 무겁거나 불평처럼 들리지 않고 공감대를 만들 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Replying honestly on a busy or tiring day",
+        "ja": "今週の調子はどう？",
+        "ne": "यो हप्ता कस्तो चलिरहेछ?",
+        "zh": "这周过得怎么样？",
+        "ko": "이번 주 어떻게 보내고 있어?"
+      },
+      "scene": "hello-wave",
+      "seed": 14,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-p2",
+      "en": "Busy day so far?",
+      "spokenText": "Busy day so far?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Hanging in there!",
+        "spokenText": "Hanging in there!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "Replying honestly on a busy or tiring day - Honest and relatable on hectic days without sounding gloomy or unloading.",
+        "ja": "忙しい日・少し疲れている日の明るい返事（バタバタしている日でも暗くならず共感を誘える軽やかな表現です。）",
+        "ne": "व्यस्त वा थाकेको दिनमा सहज जवाफ दिँदा (व्यस्त दिनमा पनि नकारात्मक नबनी वास्तविक अवस्था बताउने हल्का तरिका।)",
+        "zh": "忙碌或疲惫时轻松真实的回应（忙得团团转时真实又有共鸣，也不会让气氛变得沉重。）",
+        "ko": "바쁘거나 지치는 날 가볍게 답하기 (정신없는 날에도 무겁거나 불평처럼 들리지 않고 공감대를 만들 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Replying honestly on a busy or tiring day",
+        "ja": "今日はここまでバタバタしてる？",
+        "ne": "आज दिन व्यस्तै बित्दै छ कि?",
+        "zh": "今天到现在一直很忙吗？",
+        "ko": "오늘 지금까지 바빴어?"
+      },
+      "scene": "hello-wave",
+      "seed": 15,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-8",
+      "en": "Hanging in there!",
+      "spokenText": "Hanging in there!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"How's your week going?\" (Honest and relatable on hectic days without sounding gloomy or unloading.)",
+        "ja": "「How's your week going?」と言われたときの返事（バタバタしている日でも暗くならず共感を誘える軽やかな表現です。）",
+        "ne": "\"How's your week going?\" भन्दा फर्काउने जवाफ (व्यस्त दिनमा पनि नकारात्मक नबनी वास्तविक अवस्था बताउने हल्का तरिका।)",
+        "zh": "当对方说“How's your week going?”时的回应（忙得团团转时真实又有共鸣，也不会让气氛变得沉重。）",
+        "ko": "\"How's your week going?\"라고 말을 걸어왔을 때의 대답 (정신없는 날에도 무겁거나 불평처럼 들리지 않고 공감대를 만들 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Replying honestly on a busy or tiring day",
+        "ja": "なんとかやってるよ！",
+        "ne": "जेनतेन चलिरहेछ!",
+        "zh": "还撑得住！",
+        "ko": "그럭저럭 버티는 중이야!"
+      },
+      "scene": "hello-wave",
+      "seed": 16,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-9",
+      "en": "Keeping busy!",
+      "spokenText": "Keeping busy!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"How's your week going?\" (Honest and relatable on hectic days without sounding gloomy or unloading.)",
+        "ja": "「How's your week going?」と言われたときの返事（バタバタしている日でも暗くならず共感を誘える軽やかな表現です。）",
+        "ne": "\"How's your week going?\" भन्दा फर्काउने जवाफ (व्यस्त दिनमा पनि नकारात्मक नबनी वास्तविक अवस्था बताउने हल्का तरिका।)",
+        "zh": "当对方说“How's your week going?”时的回应（忙得团团转时真实又有共鸣，也不会让气氛变得沉重。）",
+        "ko": "\"How's your week going?\"라고 말을 걸어왔을 때의 대답 (정신없는 날에도 무겁거나 불평처럼 들리지 않고 공감대를 만들 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Replying honestly on a busy or tiring day",
+        "ja": "バタバタ忙しくしてるよ！",
+        "ne": "व्यस्तै छु भनौँ न!",
+        "zh": "一直忙着呢！",
+        "ko": "바쁘게 지내고 있어!"
+      },
+      "scene": "hello-wave",
+      "seed": 17,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-p3",
+      "en": "Busy, but good! You?",
+      "spokenText": "Busy, but good! You?",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Everyday Check-Ins",
+        "ja": "毎日の軽い挨拶",
+        "ne": "दैनिक हालखबर",
+        "zh": "日常问候",
+        "ko": "가벼운 일상 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"How's your week going?\" (Honest and relatable on hectic days without sounding gloomy or unloading.)",
+        "ja": "「How's your week going?」と言われたときの返事（バタバタしている日でも暗くならず共感を誘える軽やかな表現です。）",
+        "ne": "\"How's your week going?\" भन्दा फर्काउने जवाफ (व्यस्त दिनमा पनि नकारात्मक नबनी वास्तविक अवस्था बताउने हल्का तरिका।)",
+        "zh": "当对方说“How's your week going?”时的回应（忙得团团转时真实又有共鸣，也不会让气氛变得沉重。）",
+        "ko": "\"How's your week going?\"라고 말을 걸어왔을 때의 대답 (정신없는 날에도 무겁거나 불평처럼 들리지 않고 공감대를 만들 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Replying honestly on a busy or tiring day",
+        "ja": "忙しいけど順調だよ！そっちは？",
+        "ne": "व्यस्त भए नि राम्रै छ! अनि तिमी नि?",
+        "zh": "忙但挺顺的！你呢？",
+        "ko": "바쁘긴 한데 좋아! 너는?"
+      },
+      "scene": "hello-wave",
+      "seed": 18,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-14",
+      "en": "What's up?",
+      "spokenText": "What's up?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Not much, just grabbing coffee.",
+        "spokenText": "Not much, just grabbing coffee."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "Checking in casually with a friend - \"What's up?\" means \"What's going on right now?\", so reply with \"Not much\" or \"Hey!\" instead of \"Good.\"",
+        "ja": "友達からの気楽な「What's up?」に返す（\"What's up?\" は「今何してる？何かあった？」という挨拶なので、\"Good.\" ではなく \"Not much\" や \"Hey!\" で受けるのが自然です。）",
+        "ne": "साथीसँग सहज पारामा हालखबर साटासाट गर्दा (\"What's up?\" ले \"अहिले के हुँदै छ?\" भन्ने अर्थ दिने भएकाले \"Good.\" को सट्टा \"Not much\" वा \"Hey!\" ले जवाफ दिनु स्वाभाविक हुन्छ।)",
+        "zh": "和朋友随口互道近况（“What's up?”相当于“在忙啥呢”，回答时用“Not much”或“Hey!”，别用“Good.”。）",
+        "ko": "친구가 편하게 건네는 안부에 답하기 (\"What's up?\"은 \"지금 뭐 해? 무슨 일 있어?\" 같은 인사라서 \"Good.\" 대신 \"Not much\"나 \"Hey!\"로 답해야 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Checking in casually with a friend",
+        "ja": "よっ、今どんな感じ？",
+        "ne": "के छ, के हुँदै छ?",
+        "zh": "嘿，忙啥呢？",
+        "ko": "야, 뭐 해? 별일 없어?"
+      },
+      "scene": "hello-wave",
+      "seed": 19,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l1-st-p4",
+      "en": "Hey, what are you up to?",
+      "spokenText": "Hey, what are you up to?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Not much, just grabbing coffee.",
+        "spokenText": "Not much, just grabbing coffee."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "Checking in casually with a friend - \"What's up?\" means \"What's going on right now?\", so reply with \"Not much\" or \"Hey!\" instead of \"Good.\"",
+        "ja": "友達からの気楽な「What's up?」に返す（\"What's up?\" は「今何してる？何かあった？」という挨拶なので、\"Good.\" ではなく \"Not much\" や \"Hey!\" で受けるのが自然です。）",
+        "ne": "साथीसँग सहज पारामा हालखबर साटासाट गर्दा (\"What's up?\" ले \"अहिले के हुँदै छ?\" भन्ने अर्थ दिने भएकाले \"Good.\" को सट्टा \"Not much\" वा \"Hey!\" ले जवाफ दिनु स्वाभाविक हुन्छ।)",
+        "zh": "和朋友随口互道近况（“What's up?”相当于“在忙啥呢”，回答时用“Not much”或“Hey!”，别用“Good.”。）",
+        "ko": "친구가 편하게 건네는 안부에 답하기 (\"What's up?\"은 \"지금 뭐 해? 무슨 일 있어?\" 같은 인사라서 \"Good.\" 대신 \"Not much\"나 \"Hey!\"로 답해야 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Checking in casually with a friend",
+        "ja": "やあ、今何してるの？",
+        "ne": "हे, अहिले के गर्दै छौ नि?",
+        "zh": "嘿，在干嘛呢？",
+        "ko": "야, 지금 뭐 하는 중이야?"
+      },
+      "scene": "hello-wave",
+      "seed": 20,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l1-st-15",
+      "en": "Not much, just grabbing coffee.",
+      "spokenText": "Not much, just grabbing coffee.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "When someone says \"What's up?\" (\"What's up?\" means \"What's going on right now?\", so reply with \"Not much\" or \"Hey!\" instead of \"Good.\")",
+        "ja": "「What's up?」と言われたときの返事（\"What's up?\" は「今何してる？何かあった？」という挨拶なので、\"Good.\" ではなく \"Not much\" や \"Hey!\" で受けるのが自然です。）",
+        "ne": "\"What's up?\" भन्दा फर्काउने जवाफ (\"What's up?\" ले \"अहिले के हुँदै छ?\" भन्ने अर्थ दिने भएकाले \"Good.\" को सट्टा \"Not much\" वा \"Hey!\" ले जवाफ दिनु स्वाभाविक हुन्छ।)",
+        "zh": "当对方说“What's up?”时的回应（“What's up?”相当于“在忙啥呢”，回答时用“Not much”或“Hey!”，别用“Good.”。）",
+        "ko": "\"What's up?\"라고 말을 걸어왔을 때의 대답 (\"What's up?\"은 \"지금 뭐 해? 무슨 일 있어?\" 같은 인사라서 \"Good.\" 대신 \"Not much\"나 \"Hey!\"로 답해야 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Checking in casually with a friend",
+        "ja": "別に普通、コーヒー買いに来ただけだよ。",
+        "ne": "खासै केही छैन, कफी लिँदै छु।",
+        "zh": "没啥，就买杯咖啡。",
+        "ko": "별일 없어, 그냥 커피 사는 중이야."
+      },
+      "scene": "hello-wave",
+      "seed": 21,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l1-st-p5",
+      "en": "Not much! You?",
+      "spokenText": "Not much! You?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "When someone says \"What's up?\" (\"What's up?\" means \"What's going on right now?\", so reply with \"Not much\" or \"Hey!\" instead of \"Good.\")",
+        "ja": "「What's up?」と言われたときの返事（\"What's up?\" は「今何してる？何かあった？」という挨拶なので、\"Good.\" ではなく \"Not much\" や \"Hey!\" で受けるのが自然です。）",
+        "ne": "\"What's up?\" भन्दा फर्काउने जवाफ (\"What's up?\" ले \"अहिले के हुँदै छ?\" भन्ने अर्थ दिने भएकाले \"Good.\" को सट्टा \"Not much\" वा \"Hey!\" ले जवाफ दिनु स्वाभाविक हुन्छ।)",
+        "zh": "当对方说“What's up?”时的回应（“What's up?”相当于“在忙啥呢”，回答时用“Not much”或“Hey!”，别用“Good.”。）",
+        "ko": "\"What's up?\"라고 말을 걸어왔을 때의 대답 (\"What's up?\"은 \"지금 뭐 해? 무슨 일 있어?\" 같은 인사라서 \"Good.\" 대신 \"Not much\"나 \"Hey!\"로 답해야 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Checking in casually with a friend",
+        "ja": "特に何も！そっちは？",
+        "ne": "खासै केही छैन! तिमी नि?",
+        "zh": "没啥事！你呢？",
+        "ko": "별일 없어! 너는?"
+      },
+      "scene": "hello-wave",
+      "seed": 22,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l1-st-p6",
+      "en": "Same old, same old!",
+      "spokenText": "Same old, same old!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "When someone says \"What's up?\" (\"What's up?\" means \"What's going on right now?\", so reply with \"Not much\" or \"Hey!\" instead of \"Good.\")",
+        "ja": "「What's up?」と言われたときの返事（\"What's up?\" は「今何してる？何かあった？」という挨拶なので、\"Good.\" ではなく \"Not much\" や \"Hey!\" で受けるのが自然です。）",
+        "ne": "\"What's up?\" भन्दा फर्काउने जवाफ (\"What's up?\" ले \"अहिले के हुँदै छ?\" भन्ने अर्थ दिने भएकाले \"Good.\" को सट्टा \"Not much\" वा \"Hey!\" ले जवाफ दिनु स्वाभाविक हुन्छ।)",
+        "zh": "当对方说“What's up?”时的回应（“What's up?”相当于“在忙啥呢”，回答时用“Not much”或“Hey!”，别用“Good.”。）",
+        "ko": "\"What's up?\"라고 말을 걸어왔을 때의 대답 (\"What's up?\"은 \"지금 뭐 해? 무슨 일 있어?\" 같은 인사라서 \"Good.\" 대신 \"Not much\"나 \"Hey!\"로 답해야 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Checking in casually with a friend",
+        "ja": "いつも通りだよ！",
+        "ne": "सधैँ जस्तै त हो नि!",
+        "zh": "老样子啦！",
+        "ko": "늘 똑같지 뭐!"
+      },
+      "scene": "hello-wave",
+      "seed": 23,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-12",
+      "en": "Long time no see!",
+      "spokenText": "Long time no see!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I know, right? Too long!",
+        "spokenText": "I know, right? Too long!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "Bumping into someone after weeks or months - Echo their surprise right back so the reunion feels mutual right away.",
+        "ja": "数週間ぶりにばったり再会したとき（「ほんとだよね！」と相手のテンションに合わせて返すと、一気に距離が縮まります。）",
+        "ne": "केही हप्तापछि अचानक भेट हुँदा (अर्कोको खुसी र आश्चर्यलाई उस्तै उत्साहले फर्काउँदा तुरुन्तै आत्मीयता बढ्छ।)",
+        "zh": "隔了好几周偶遇熟人（顺着对方的惊喜劲儿附和一句，重逢的亲切感瞬间拉满。）",
+        "ko": "오랜만에 반가운 얼굴을 우연히 마주쳤을 때 (상대의 반가움에 똑같이 호응해 주면 어색함 없이 금방 분위기가 살아나요.)"
+      },
+      "meaning": {
+        "en": "Bumping into someone after weeks or months",
+        "ja": "久しぶり！",
+        "ne": "कति पछि भेट भयो!",
+        "zh": "好久不见！",
+        "ko": "오랜만이야!"
+      },
+      "scene": "hello-wave",
+      "seed": 24,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-13",
+      "en": "So good to see you!",
+      "spokenText": "So good to see you!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I know, right? Too long!",
+        "spokenText": "I know, right? Too long!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "Bumping into someone after weeks or months - Echo their surprise right back so the reunion feels mutual right away.",
+        "ja": "数週間ぶりにばったり再会したとき（「ほんとだよね！」と相手のテンションに合わせて返すと、一気に距離が縮まります。）",
+        "ne": "केही हप्तापछि अचानक भेट हुँदा (अर्कोको खुसी र आश्चर्यलाई उस्तै उत्साहले फर्काउँदा तुरुन्तै आत्मीयता बढ्छ।)",
+        "zh": "隔了好几周偶遇熟人（顺着对方的惊喜劲儿附和一句，重逢的亲切感瞬间拉满。）",
+        "ko": "오랜만에 반가운 얼굴을 우연히 마주쳤을 때 (상대의 반가움에 똑같이 호응해 주면 어색함 없이 금방 분위기가 살아나요.)"
+      },
+      "meaning": {
+        "en": "Bumping into someone after weeks or months",
+        "ja": "会えてめっちゃ嬉しい！",
+        "ne": "तिमीलाई भेटेर सारै खुसी लाग्यो!",
+        "zh": "见到你太高兴了！",
+        "ko": "만나서 진짜 반가워!"
+      },
+      "scene": "hello-wave",
+      "seed": 25,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-20",
+      "en": "I know, right? Too long!",
+      "spokenText": "I know, right? Too long!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "When someone says \"Long time no see!\" (Echo their surprise right back so the reunion feels mutual right away.)",
+        "ja": "「Long time no see!」と言われたときの返事（「ほんとだよね！」と相手のテンションに合わせて返すと、一気に距離が縮まります。）",
+        "ne": "\"Long time no see!\" भन्दा फर्काउने जवाफ (अर्कोको खुसी र आश्चर्यलाई उस्तै उत्साहले फर्काउँदा तुरुन्तै आत्मीयता बढ्छ।)",
+        "zh": "当对方说“Long time no see!”时的回应（顺着对方的惊喜劲儿附和一句，重逢的亲切感瞬间拉满。）",
+        "ko": "\"Long time no see!\"라고 말을 걸어왔을 때의 대답 (상대의 반가움에 똑같이 호응해 주면 어색함 없이 금방 분위기가 살아나요.)"
+      },
+      "meaning": {
+        "en": "Bumping into someone after weeks or months",
+        "ja": "ほんとだよね！久しぶりすぎるよ！",
+        "ne": "भन्या त! कति लामो समय बितेछ!",
+        "zh": "可不是嘛！太久没见了！",
+        "ko": "그러니까 말이야! 너무 오래간만이다!"
+      },
+      "scene": "hello-wave",
+      "seed": 26,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-p7",
+      "en": "Good to see you too!",
+      "spokenText": "Good to see you too!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "When someone says \"Long time no see!\" (Echo their surprise right back so the reunion feels mutual right away.)",
+        "ja": "「Long time no see!」と言われたときの返事（「ほんとだよね！」と相手のテンションに合わせて返すと、一気に距離が縮まります。）",
+        "ne": "\"Long time no see!\" भन्दा फर्काउने जवाफ (अर्कोको खुसी र आश्चर्यलाई उस्तै उत्साहले फर्काउँदा तुरुन्तै आत्मीयता बढ्छ।)",
+        "zh": "当对方说“Long time no see!”时的回应（顺着对方的惊喜劲儿附和一句，重逢的亲切感瞬间拉满。）",
+        "ko": "\"Long time no see!\"라고 말을 걸어왔을 때의 대답 (상대의 반가움에 똑같이 호응해 주면 어색함 없이 금방 분위기가 살아나요.)"
+      },
+      "meaning": {
+        "en": "Bumping into someone after weeks or months",
+        "ja": "こちらこそ会えてうれしいよ！",
+        "ne": "मलाई पनि तिमीलाई भेटेर खुसी लाग्यो!",
+        "zh": "我也很高兴见到你！",
+        "ko": "나도 만나서 너무 반가워!"
+      },
+      "scene": "hello-wave",
+      "seed": 27,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-16",
+      "en": "How've you been?",
+      "spokenText": "How've you been?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I've been good, just super busy!",
+        "spokenText": "I've been good, just super busy!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "Asking and answering how life has been lately - Contracted \"How've\" rolls smoothly in speech, and \"I've been good\" matches the past-weeks timeframe.",
+        "ja": "久しぶりの近況を聞く・一言で返す（\"How've\" と縮めて言うと滑らかに響き、返す側も \"I've been good\" と揃えると自然です。）",
+        "ne": "धेरैपछि भेटिँदा हालखबर सोध्ने र बताउने (\"How've\" भनेर छोट्याउँदा स्वाभाविक सुनिन्छ र जवाफमा \"I've been good\" मिल्दो हुन्छ।)",
+        "zh": "询问和简短回应近况（口语里缩读成“How've”最流畅，回答时用“I've been good”正好接上最近这段时间。）",
+        "ko": "오랜만에 만난 친구와 근황 묻고 답하기 (\"How've\"로 줄여 말하면 부드럽고, 답할 때도 \"I've been good\"으로 시제를 맞추면 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Asking and answering how life has been lately",
+        "ja": "最近どうしてた？元気だった？",
+        "ne": "अचेल कस्तो छ नि हालखबर?",
+        "zh": "你最近过得怎么样？",
+        "ko": "그동안 어떻게 지냈어?"
+      },
+      "scene": "hello-wave",
+      "seed": 28,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-19",
+      "en": "It's been a while! How have you been?",
+      "spokenText": "It's been a while! How have you been?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I've been good, just super busy!",
+        "spokenText": "I've been good, just super busy!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "Asking and answering how life has been lately - Contracted \"How've\" rolls smoothly in speech, and \"I've been good\" matches the past-weeks timeframe.",
+        "ja": "久しぶりの近況を聞く・一言で返す（\"How've\" と縮めて言うと滑らかに響き、返す側も \"I've been good\" と揃えると自然です。）",
+        "ne": "धेरैपछि भेटिँदा हालखबर सोध्ने र बताउने (\"How've\" भनेर छोट्याउँदा स्वाभाविक सुनिन्छ र जवाफमा \"I've been good\" मिल्दो हुन्छ।)",
+        "zh": "询问和简短回应近况（口语里缩读成“How've”最流畅，回答时用“I've been good”正好接上最近这段时间。）",
+        "ko": "오랜만에 만난 친구와 근황 묻고 답하기 (\"How've\"로 줄여 말하면 부드럽고, 답할 때도 \"I've been good\"으로 시제를 맞추면 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Asking and answering how life has been lately",
+        "ja": "しばらくぶりだね！最近どうしてた？",
+        "ne": "भेट नभएको निकै भएछ! कस्तो छ अचेल?",
+        "zh": "有一阵子没见啦！最近怎么样？",
+        "ko": "한동안 못 봤네! 그동안 잘 지냈어?"
+      },
+      "scene": "hello-wave",
+      "seed": 29,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-21",
+      "en": "I've been good, just super busy!",
+      "spokenText": "I've been good, just super busy!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "When someone says \"How've you been?\" (Contracted \"How've\" rolls smoothly in speech, and \"I've been good\" matches the past-weeks timeframe.)",
+        "ja": "「How've you been?」と言われたときの返事（\"How've\" と縮めて言うと滑らかに響き、返す側も \"I've been good\" と揃えると自然です。）",
+        "ne": "\"How've you been?\" भन्दा फर्काउने जवाफ (\"How've\" भनेर छोट्याउँदा स्वाभाविक सुनिन्छ र जवाफमा \"I've been good\" मिल्दो हुन्छ।)",
+        "zh": "当对方说“How've you been?”时的回应（口语里缩读成“How've”最流畅，回答时用“I've been good”正好接上最近这段时间。）",
+        "ko": "\"How've you been?\"라고 말을 걸어왔을 때의 대답 (\"How've\"로 줄여 말하면 부드럽고, 답할 때도 \"I've been good\"으로 시제를 맞추면 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Asking and answering how life has been lately",
+        "ja": "元気にしてたよ、ちょっとバタバタしてたけど！",
+        "ne": "राम्रै छु, अलि धेरै व्यस्त मात्र भएँ!",
+        "zh": "我挺好的，就是最近特别忙！",
+        "ko": "잘 지냈어, 그냥 엄청 바빴지!"
+      },
+      "scene": "hello-wave",
+      "seed": 30,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l1-st-p8",
+      "en": "Pretty good! Same as always.",
+      "spokenText": "Pretty good! Same as always.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Peers & Reunions",
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
+      },
+      "contextCue": {
+        "en": "When someone says \"How've you been?\" (Contracted \"How've\" rolls smoothly in speech, and \"I've been good\" matches the past-weeks timeframe.)",
+        "ja": "「How've you been?」と言われたときの返事（\"How've\" と縮めて言うと滑らかに響き、返す側も \"I've been good\" と揃えると自然です。）",
+        "ne": "\"How've you been?\" भन्दा फर्काउने जवाफ (\"How've\" भनेर छोट्याउँदा स्वाभाविक सुनिन्छ र जवाफमा \"I've been good\" मिल्दो हुन्छ।)",
+        "zh": "当对方说“How've you been?”时的回应（口语里缩读成“How've”最流畅，回答时用“I've been good”正好接上最近这段时间。）",
+        "ko": "\"How've you been?\"라고 말을 걸어왔을 때의 대답 (\"How've\"로 줄여 말하면 부드럽고, 답할 때도 \"I've been good\"으로 시제를 맞추면 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Asking and answering how life has been lately",
+        "ja": "なかなかいいよ！相変わらずかな。",
+        "ne": "राम्रै छ! सधैँ जस्तै त हो नि।",
+        "zh": "挺好的！跟平时一样。",
+        "ko": "꽤 괜찮아! 늘 비슷하지 뭐."
+      },
+      "scene": "hello-wave",
+      "seed": 31,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l1-q1",
+      "prompt": {
+        "en": "The barista smiles and says, \"Morning! How are you doing today?\" What is the most natural reply?",
+        "ja": "バリスタが笑顔で「Morning! How are you doing today?」と声をかけてくれました。一番自然な返事はどれですか？",
+        "ne": "बरिस्टाले मुस्कुराउँदै \"Morning! How are you doing today?\" भन्छन्। सबैभन्दा सहज जवाफ कुन हो?",
+        "zh": "咖啡师微笑着对你说：“Morning! How are you doing today?” 最自然的回答是哪一句？",
+        "ko": "바리스타가 웃으며 \"Morning! How are you doing today?\"라고 인사해요. 가장 자연스러운 대답은 무엇일까요?"
+      },
+      "options": [
+        "Not much, just grabbing coffee.",
+        "I am fine, thank you, and please give me coffee.",
+        "Good, thanks! How are you?",
+        "Long time no see!"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Good, thanks! How are you?\" warmly answers a \"How are you\" check-in and bounces it right back.",
+        "ja": "「How are you」系の挨拶には「Good, thanks! How are you?」と短く返して聞き返すのが一番自然です。",
+        "ne": "\"How are you\" को अभिवादनमा \"Good, thanks! How are you?\" भनेर छोटो जवाफ दिँदै उल्टै सोध्नु सबैभन्दा सहज हुन्छ।",
+        "zh": "面对“How are you”类的问候，用“Good, thanks! How are you?”简短回应并反问最自然。",
+        "ko": "\"How are you\" 계열 인사에는 \"Good, thanks! How are you?\"로 짧게 답하고 되묻는 것이 가장 자연스러워요."
+      }
+    },
+    {
+      "id": "l1-q2",
+      "prompt": {
+        "en": "Your friend walks into the break room and says, \"Hey, what's up?\" Which reply fits best?",
+        "ja": "休憩室に入ってきた友達が「Hey, what's up?」と言いました。ぴったりの返事はどれですか？",
+        "ne": "ब्रेक रुममा पस्दै साथीले \"Hey, what's up?\" भन्छ। कुन जवाफ सबैभन्दा सुहाउँछ?",
+        "zh": "朋友走进休息室对你说：“Hey, what's up?” 哪个回答最合适？",
+        "ko": "휴게실에 들어온 친구가 \"Hey, what's up?\"이라고 해요. 가장 잘 어울리는 대답은 무엇일까요?"
+      },
+      "options": [
+        "Not much, just grabbing coffee. You?",
+        "I am very good today, thank you.",
+        "Yes, everything is up.",
+        "Good afternoon to you too."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"What's up?\" literally asks \"What's happening?\", so \"Not much\" fits naturally while \"I am good\" mismatches the question.",
+        "ja": "「What's up?」は「何かあった？今どんな感じ？」に近い挨拶なので、「Good」ではなく「Not much」で受けるのが自然です。",
+        "ne": "\"What's up?\" को अर्थ \"के हुँदै छ?\" जस्तो हुने भएकाले \"I am good\" भन्दा \"Not much\" भन्नु मिल्दो हुन्छ।",
+        "zh": "“What's up?”意为“在忙什么/有什么事”，回答“Not much”最地道，答“I am good”会答非所问。",
+        "ko": "\"What's up?\"은 \"무슨 일 있어?\"에 가까워서 \"I am good\"보다는 \"Not much\"로 받는 게 자연스러워요."
+      }
+    },
+    {
+      "id": "l1-q3",
+      "prompt": {
+        "en": "You bump into an old classmate at the grocery store after a couple of months. How do you greet them warmly?",
+        "ja": "スーパーで数ヶ月ぶりに昔のクラスメートとばったり会いました。温かく声をかけるならどれですか？",
+        "ne": "सुपरमार्केटमा केही महिनापछि पुरानो सहपाठीसँग अचानक भेट भयो। न्यानो अभिवादन कसरी गर्नुहुन्छ?",
+        "zh": "你在超市偶遇几个月没见的老同学，怎么热情打招呼？",
+        "ko": "마트에서 몇 달 만에 예전 반 친구를 우연히 만났어요. 반갑게 인사하려면 어떻게 말할까요?"
+      },
+      "options": [
+        "Keeping busy!",
+        "Good, can't complain.",
+        "Why have I not seen you?",
+        "Oh hey! Long time no see!"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"Oh hey! Long time no see!\" shows instant warmth and happy surprise when reconnecting.",
+        "ja": "しばらく会っていなかった相手とばったり再会したときは「Oh hey! Long time no see!」が嬉しさをそのまま伝えられます。",
+        "ne": "लामो समयपछि भेट हुँदा \"Oh hey! Long time no see!\" भन्नाले तुरुन्तै खुसी र आत्मीयता झल्काउँछ।",
+        "zh": "隔了好久偶遇熟人时，“Oh hey! Long time no see!”能立刻传达惊喜和亲切感。",
+        "ko": "오랜만에 반가운 얼굴을 마주쳤을 때 \"Oh hey! Long time no see!\"라고 하면 반가움이 바로 전해져요."
+      }
+    },
+    {
+      "id": "l1-q4",
+      "prompt": {
+        "en": "It is a hectic Tuesday and you are tired, so when a coworker asks \"How's it going?\", you want to sound honest without complaining. What do you say?",
+        "ja": "バタバタして少し疲れている火曜日、同僚に「How's it going?」と聞かれました。愚痴っぽくならず正直に返すならどれですか？",
+        "ne": "मंगलबारको व्यस्त दिनमा अलि थाक्नुभएको छ। सहकर्मीले \"How's it going?\" सोध्दा गुनासो नगरी साँचो जवाफ कसरी दिनुहुन्छ?",
+        "zh": "周二忙得够呛、有点累，同事问你“How's it going?”，怎么回答既真实又不显得抱怨？",
+        "ko": "정신없고 피곤한 화요일, 동료가 \"How's it going?\"이라고 물어요. 불평처럼 들리지 않게 솔직히 답하려면 뭐라고 할까요?"
+      },
+      "options": [
+        "My day is terrible and I want to leave.",
+        "Hanging in there! How about you?",
+        "Not much, nice to meet you.",
+        "Good morning!"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Hanging in there!\" lets people know your day is busy in a light, relatable way while keeping the chat friendly.",
+        "ja": "「Hanging in there!」は「なんとか踏ん張ってるよ！」という軽いニュアンスで、忙しい日でも明るく返せます。",
+        "ne": "\"Hanging in there!\" ले दिन व्यस्त भए पनि हल्का र सहज पारामा \"जेनतेन चलिरहेछ\" भन्ने भाव दिन्छ।",
+        "zh": "“Hanging in there!”轻松表达“还撑得住”，既真实又不会让气氛变沉重。",
+        "ko": "\"Hanging in there!\"는 바쁜 하루를 보내고 있다는 걸 가볍고 공감 가게 전하는 표현이에요."
+      }
+    },
+    {
+      "id": "l1-q5",
+      "prompt": {
+        "en": "You walk up to the office coffee machine next to a teammate you see often. How do you casually start the interaction?",
+        "ja": "オフィスのコーヒーメーカーの前で、いつも顔を合わせるチームメートの隣に立ちました。気軽に声をかけるならどれですか？",
+        "ne": "अफिसको कफी मेसिननेर सधैँ भेटिरहने सहकर्मीको छेउमा पुग्नुभयो। सहज रूपमा कुराकानी कसरी सुरु गर्नुहुन्छ?",
+        "zh": "你走到办公室咖啡机旁，身边是常碰面的队友，怎么随和地开口打招呼？",
+        "ko": "사무실 커피 머신 앞에서 자주 보는 팀원 옆에 섰어요. 가볍게 말을 걸려면 어떻게 할까요?"
+      },
+      "options": [
+        "Long time no see!",
+        "How do you do, colleague?",
+        "Hey, how's it going?",
+        "I know, right?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Hey, how's it going?\" is the relaxed everyday opener for coworkers and peers you see regularly.",
+        "ja": "普段から顔を合わせる同僚や友達には「Hey, how's it going?」が一番自然で気楽な第一声になります。",
+        "ne": "नियमित भेट भइरहने सहकर्मी वा साथीसँग कुरा सुरु गर्न \"Hey, how's it going?\" सबैभन्दा सहज हुन्छ।",
+        "zh": "对平时常碰面的同事或同辈，“Hey, how's it going?”是最自然轻松的日常开场。",
+        "ko": "평소 자주 보는 동료나 또래에게는 \"Hey, how's it going?\"이 가장 편안한 첫인사예요."
+      }
+    }
+  ],
+  "prevLesson": null,
+  "nextLesson": {
+    "lessonNumber": 2,
+    "title": "Introducing Yourself & Others",
+    "localizedTitle": {
+      "en": "Introducing Yourself & Others",
+      "ja": "自己紹介と周りの人の紹介",
+      "ne": "आफ्नो र अरूको परिचय गराउने",
+      "zh": "自我介绍与介绍他人",
+      "ko": "자기소개와 주변 사람 소개하기"
+    }
+  }
+}

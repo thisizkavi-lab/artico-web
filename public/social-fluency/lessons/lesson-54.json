@@ -1,0 +1,2807 @@
+{
+  "lessonNumber": 54,
+  "slug": "bank-accounts-credit-basics-and-subscriptions",
+  "title": "Bank Accounts, Credit Basics & Subscriptions",
+  "localizedTitle": {
+    "en": "Bank Accounts, Credit Basics & Subscriptions",
+    "ja": "銀行口座・クレジットの基本・サブスク解約",
+    "ne": "बैंक खाता, क्रेडिटको आधारभूत कुरा र सब्स्क्रिप्सन रद्द गर्ने तरिका",
+    "zh": "银行开户、信用入门与取消订阅",
+    "ko": "은행 계좌 개설, 신용점수 기초 및 구독 해지"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "C",
+  "subunitTitle": "Money, Splitting Costs, Banking & Disputed Charges",
+  "localizedSubunitTitle": {
+    "en": "Money, Splitting Costs, Banking & Disputed Charges",
+    "ja": "キャッシュレス決済・割り勘・銀行・請求トラブル",
+    "ne": "कार्ड भुक्तानी, खर्च बाँडफाँड, बैंक र बिल समस्या",
+    "zh": "刷卡分账、银行信用与账单争议处理",
+    "ko": "카드 결제 · 정산 · 은행 계좌 · 청구 오류 해결"
+  },
+  "goal": {
+    "en": "Open a fee-free bank account, set up direct deposit and credit card autopay safely, and cancel subscriptions firmly.",
+    "ja": "手数料無料の銀行口座を開設し、給与振込やカードの自動引き落としを安全に設定し、サブスクや会員契約をきっぱり解約できるようになる。",
+    "ne": "मासिक शुल्क नलाग्ने बैंक खाता खोल्न, तलब जम्मा हुने व्यवस्था र क्रेडिट कार्डको अटोपे सुरक्षित रूपमा मिलाउन तथा सब्स्क्रिप्सनहरू स्पष्टसँग बन्द गर्न सिक्नुहोस्।",
+    "zh": "开立免月费银行账户、安全设置工资直存与信用卡全额自动还款，并干脆利落地取消各类订阅会员。",
+    "ko": "수수료 없는 은행 계좌를 열고 급여 입금과 신용카드 자동이체를 안전하게 설정하며, 구독이나 멤버십을 단호하고 깔끔하게 해지할 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Setting up a fee-free bank account, building a credit score from scratch, and canceling stubborn memberships all rely on a handful of clear phrases. Knowing what bankers and retention agents ask lets you protect your money without getting talked into extra fees.",
+        "ja": "手数料無料の銀行口座を作ること、ゼロからクレジットスコアを育てること、そして引き止めの強いサブスクを解約することは、どれも数個の明確なフレーズさえ知っていれば簡単です。銀行員や解約窓口の担当者が何を聞いてくるかを知って、無駄な手数料から自分のお金を守りましょう。",
+        "ne": "शुल्क नलाग्ने बैंक खाता खोल्न, सुरुदेखि क्रेडिट स्कोर बनाउन र जिद्दी मेम्बरसिपहरू बन्द गर्न केही स्पष्ट वाक्यहरू जान्दा पुग्छ। बैंकका कर्मचारी र कस्टमर केयरले के सोध्छन् भन्ने बुझेपछि अनावश्यक शुल्कमा फस्नु पर्दैन।",
+        "zh": "开免管理费的银行卡、从零建立信用分、退订难缠的会员服务，其实都只需要掌握几句清楚的话术。了解银行职员和挽留客服常问的问题，就能守住钱包、不被忽悠多交费。",
+        "ko": "수수료 없는 계좌를 개설하고 처음부터 신용점수를 쌓거나 끈질긴 멤버십을 해지하는 일은 핵심 표현 몇 가지만 알면 충분해요. 은행원과 해지 상담원이 주로 건네는 질문을 미리 알아 두면 불필요한 수수료 없이 내 돈을 지킬 수 있어요."
+      }
+    ],
+    "scene": "bank-post-desk",
+    "sceneFraming": "spot",
+    "seed": 54
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Banking, Credit & Subscription Words",
+        "ja": "銀行口座・クレジット・サブスクワード",
+        "ne": "बैंकिङ, क्रेडिट र सब्स्क्रिप्सन शब्दहरू",
+        "zh": "银行账户、信用与订阅词汇",
+        "ko": "은행 · 신용 · 구독 필수 단어"
+      },
+      "shortTitle": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "lead": {
+        "en": "Scan account types, transfer numbers, credit card balance terms, and cancellation words before calling or visiting a branch.",
+        "ja": "銀行や電話サポートに連絡する前に、口座の種類・振込番号・カードの請求用語・解約ワードを整理しましょう。",
+        "ne": "बैंक वा कस्टमर केयरमा कुरा गर्नुअघि खाताका प्रकार, नम्बर, क्रेडिट कार्ड बिल र रद्द गर्ने शब्दहरू हेरौँ।",
+        "zh": "去银行或打客服电话前，先快速过一遍账户类型、转账编号、信用卡账单与退订词汇。",
+        "ko": "은행 방문이나 상담 전화 전에 계좌 종류, 이체 번호, 카드 결제 용어, 구독 해지 단어를 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "bank-post-desk",
+      "phraseSceneCaption": {
+        "en": "Everyday checking, transfer, credit card, and subscription words you hear at the bank or on billing calls.",
+        "ja": "銀行窓口やクレジットカード・サブスク解約の電話でよく使う定番ワードをまとめました。",
+        "ne": "बैंकको डेस्कमा र बिलिङ कलमा सधैं सुनिने खाता, ट्रान्सफर, क्रेडिट र सब्स्क्रिप्सन शब्दहरू।",
+        "zh": "在银行开户、查转账账号、办信用卡和取消订阅时最常用的核心词汇。",
+        "ko": "은행 창구와 카드·구독 해지 통화에서 자주 쓰이는 핵심 단어들이에요."
+      },
+      "phraseSeed": 541,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l54-vocab-prep",
+          "title": {
+            "en": "Banking, Credit & Subscription Words",
+            "ja": "銀行口座・クレジット・サブスクワード",
+            "ne": "बैंकिङ, क्रेडिट र सब्स्क्रिप्सन शब्दहरू",
+            "zh": "银行账户、信用与订阅词汇",
+            "ko": "은행 · 신용 · 구독 필수 단어"
+          },
+          "topicSlug": "money-leases",
+          "groups": [
+            {
+              "id": "l54-vp-g1",
+              "title": {
+                "en": "Accounts & Transfers",
+                "ja": "口座と送金・入金",
+                "ne": "खाता र रकम ट्रान्सफर",
+                "zh": "账户与转账汇款",
+                "ko": "계좌 · 이체 · 송금"
+              },
+              "items": [
+                {
+                  "id": "l54-vc-1",
+                  "en": "checking account",
+                  "spokenText": "checking account",
+                  "shortGloss": {
+                    "ja": "日常用口座",
+                    "ne": "चेकिङ खाता",
+                    "zh": "支票账户",
+                    "ko": "체킹 계좌"
+                  },
+                  "meaning": {
+                    "en": "your everyday bank account for debit cards, bills, rent, and paychecks",
+                    "ja": "デビットカード・家賃・公共料金・給与受取に使う日常用の銀行口座",
+                    "ne": "डेबिट कार्ड चलाउन, घरभाडा र बिल तिर्न तथा तलब बुझ्न प्रयोग गरिने दैनिक खाता",
+                    "zh": "用于日常刷借记卡、交房租、付账单和收工资的活期账户",
+                    "ko": "체크카드 결제, 월세 납부, 급여 입금에 쓰는 일상 입출금 계좌"
+                  },
+                  "example": "Link your checking account to avoid card fees on rent.",
+                  "exampleSpokenText": "Link your checking account to avoid card fees on rent.",
+                  "exampleUnderline": "checking account"
+                },
+                {
+                  "id": "l54-vp-2",
+                  "en": "savings account",
+                  "spokenText": "savings account",
+                  "shortGloss": {
+                    "ja": "普通預金口座",
+                    "ne": "बचत खाता",
+                    "zh": "储蓄账户",
+                    "ko": "저축 계좌"
+                  },
+                  "meaning": {
+                    "en": "a separate bank account for holding extra cash and earning interest",
+                    "ja": "普段使うお金とは分けて、利息をつけながら貯蓄するための口座",
+                    "ne": "अतिरिक्त पैसा जोगाएर ब्याज कमाउन राखिने छुट्टै बचत खाता",
+                    "zh": "把闲钱存起来赚取利息的专门储蓄账户",
+                    "ko": "여유 자금을 따로 모아 두고 이자를 받는 저축용 계좌"
+                  },
+                  "example": "I move extra money into my savings account every payday.",
+                  "exampleSpokenText": "I move extra money into my savings account every payday.",
+                  "exampleUnderline": "savings account"
+                },
+                {
+                  "id": "l54-vc-2",
+                  "en": "routing number",
+                  "spokenText": "routing number",
+                  "shortGloss": {
+                    "ja": "銀行識別番号",
+                    "ne": "राउटिङ नम्बर",
+                    "zh": "银行路由号",
+                    "ko": "라우팅 번호"
+                  },
+                  "meaning": {
+                    "en": "the 9-digit code identifying your specific bank for transfers and payroll",
+                    "ja": "どの銀行かを識別する9桁のコード（給与振込や家賃引き落としに必須）",
+                    "ne": "ट्रान्सफर र तलबका लागि तपाईंको बैंक चिनाउने ९ अंकको कोड",
+                    "zh": "用于发工资和转账、识别开户银行的9位数字代码",
+                    "ko": "급여 입금과 이체 시 특정 은행을 식별하는 9자리 금융기관 코드"
+                  },
+                  "example": "Put your routing number on the direct deposit form.",
+                  "exampleSpokenText": "Put your routing number on the direct deposit form.",
+                  "exampleUnderline": "routing number"
+                },
+                {
+                  "id": "l54-vp-4",
+                  "en": "direct deposit",
+                  "spokenText": "direct deposit",
+                  "shortGloss": {
+                    "ja": "給与自動振込",
+                    "ne": "डाइरेक्ट डिपोजिट",
+                    "zh": "工资直存",
+                    "ko": "급여 자동 입금"
+                  },
+                  "meaning": {
+                    "en": "having your paycheck sent straight into your bank account electronically",
+                    "ja": "勤務先から給与が直接銀行口座へ振り込まれる仕組み（口座維持費が無料になることが多い）",
+                    "ne": "कम्पनीबाट तलब सिधै बैंक खातामा जम्मा हुने विद्युतीय व्यवस्था",
+                    "zh": "由公司直接把工资电子打入你银行账户（常可免除月管理费）",
+                    "ko": "직장 급여가 계좌로 바로 전자 입금되는 방식 (보통 계좌 유지비 면제 조건)"
+                  },
+                  "example": "Setting up direct deposit waives the monthly bank fee.",
+                  "exampleSpokenText": "Setting up direct deposit waives the monthly bank fee.",
+                  "exampleUnderline": "direct deposit"
+                },
+                {
+                  "id": "l54-vp-5",
+                  "en": "wire",
+                  "spokenText": "wire",
+                  "shortGloss": {
+                    "ja": "電信送金",
+                    "ne": "वायर ट्रान्सफर",
+                    "zh": "电汇",
+                    "ko": "전신 송금"
+                  },
+                  "meaning": {
+                    "en": "a fast bank-to-bank transfer used for large payments like deposits or international transfers",
+                    "ja": "敷金や高額決済・海外送金などに使われる即時性の高い銀行間電信送金",
+                    "ne": "ठूलो रकम वा अन्तर्राष्ट्रिय भुक्तानीका लागि बैंकबाट छिटो गरिने वायर ट्रान्सफर",
+                    "zh": "用于大额付款或跨境汇款的快速银行间电汇",
+                    "ko": "큰 금액이나 해외 송금을 빠르게 보낼 때 쓰는 은행 전신 송금"
+                  },
+                  "example": "Can I send a wire transfer for the deposit?",
+                  "exampleSpokenText": "Can I send a wire transfer for the deposit?",
+                  "exampleUnderline": "wire"
+                }
+              ]
+            },
+            {
+              "id": "l54-vp-g2",
+              "title": {
+                "en": "Credit & Bills",
+                "ja": "クレジットと請求・解約",
+                "ne": "क्रेडिट र बिलहरू",
+                "zh": "信用与账单退订",
+                "ko": "신용 · 청구서 · 해지"
+              },
+              "items": [
+                {
+                  "id": "l54-vc-3",
+                  "en": "credit score",
+                  "spokenText": "credit score",
+                  "shortGloss": {
+                    "ja": "信用スコア",
+                    "ne": "क्रेडिट स्कोर",
+                    "zh": "信用分",
+                    "ko": "신용점수"
+                  },
+                  "meaning": {
+                    "en": "a 300-850 rating showing landlords and lenders how reliably you pay bills",
+                    "ja": "支払いの信頼性を300〜850で表す信用スコア（入居審査やローンに影響）",
+                    "ne": "बिल समयमा तिर्ने बानी देखाउने ३०० देखि ८५० सम्मको क्रेडिट मूल्यांकन अंक",
+                    "zh": "300至850分之间、供房东和银行评估你按时付款可靠度的信用评分",
+                    "ko": "청구서를 얼마나 성실히 내는지 보여 주는 300~850점 사이의 신용 점수"
+                  },
+                  "example": "Paying on time every month raises your credit score.",
+                  "exampleSpokenText": "Paying on time every month raises your credit score.",
+                  "exampleUnderline": "credit score"
+                },
+                {
+                  "id": "l54-vp-7",
+                  "en": "minimum payment",
+                  "spokenText": "minimum payment",
+                  "shortGloss": {
+                    "ja": "最低支払額",
+                    "ne": "न्यूनतम भुक्तानी",
+                    "zh": "最低还款额",
+                    "ko": "최소 납부액"
+                  },
+                  "meaning": {
+                    "en": "the smallest monthly credit card payment to avoid late fees, though the rest charges interest",
+                    "ja": "延滞扱いを避けるための最低支払い額（残額には高い利息がかかる）",
+                    "ne": "जरिवानाबाट जोगिन तिर्नैपर्ने सबैभन्दा सानो मासिक रकम (बाँकीमा ब्याज लाग्छ)",
+                    "zh": "避免产生滞纳金的每月最少还款额，但未还清部分会计收高额利息",
+                    "ko": "연체료를 피하기 위해 내야 하는 최소 결제 금액 (나머지 잔액에는 높은 이자가 붙음)"
+                  },
+                  "example": "Try to pay more than just the minimum payment.",
+                  "exampleSpokenText": "Try to pay more than just the minimum payment.",
+                  "exampleUnderline": "minimum payment"
+                },
+                {
+                  "id": "l54-vc-4",
+                  "en": "statement balance",
+                  "spokenText": "statement balance",
+                  "shortGloss": {
+                    "ja": "請求確定額",
+                    "ne": "स्टेटमेन्ट ब्यालेन्स",
+                    "zh": "账单全额",
+                    "ko": "청구 전액"
+                  },
+                  "meaning": {
+                    "en": "the full amount owed from your last monthly billing statement",
+                    "ja": "直近の月次明細で確定した請求総額（これを全額払えば利息ゼロ）",
+                    "ne": "गएको महिनाको बिलअनुसार तिर्नुपर्ने पूरा रकम",
+                    "zh": "上一期账单结算后应还清的全部金额（还清即可免息）",
+                    "ko": "지난달 카드 명세서에 확정된 총 결제 금액 (전액 납부 시 이자 0원)"
+                  },
+                  "example": "Set autopay to the statement balance to avoid interest.",
+                  "exampleSpokenText": "Set autopay to the statement balance to avoid interest.",
+                  "exampleUnderline": "statement balance"
+                },
+                {
+                  "id": "l54-vc-5",
+                  "en": "autopay",
+                  "spokenText": "autopay",
+                  "shortGloss": {
+                    "ja": "自動引き落とし",
+                    "ne": "अटोपे",
+                    "zh": "自动还款",
+                    "ko": "자동이체"
+                  },
+                  "meaning": {
+                    "en": "automatic scheduled monthly bill payment so you never miss a due date",
+                    "ja": "支払期日に自動で引き落とされるようにする定期支払い設定",
+                    "ne": "तोकिएको मिति नछुटोस् भनी बिल आफैं तिरिने स्वचालित व्यवस्था",
+                    "zh": "每月按期自动扣款支付账单，避免忘记逾期",
+                    "ko": "납부 기일을 놓치지 않게 매달 자동으로 출금되는 설정"
+                  },
+                  "example": "Autopay ensures you never miss a due date.",
+                  "exampleSpokenText": "Autopay ensures you never miss a due date.",
+                  "exampleUnderline": "Autopay"
+                },
+                {
+                  "id": "l54-vp-10",
+                  "en": "annual fee",
+                  "spokenText": "annual fee",
+                  "shortGloss": {
+                    "ja": "年会費",
+                    "ne": "वार्षिक शुल्क",
+                    "zh": "年费",
+                    "ko": "연회비"
+                  },
+                  "meaning": {
+                    "en": "a yearly charge some credit cards bill just for keeping the card open",
+                    "ja": "クレジットカードを保有するために毎年1回請求される年会費",
+                    "ne": "क्रेडिट कार्ड राखिरहन वर्षमा एकपटक तिर्नुपर्ने शुल्क",
+                    "zh": "部分信用卡每年收取一次的固定持卡费用",
+                    "ko": "신용카드를 유지하는 대가로 매년 한 번 청구되는 연회비"
+                  },
+                  "example": "Does this card have an annual fee?",
+                  "exampleSpokenText": "Does this card have an annual fee?",
+                  "exampleUnderline": "annual fee"
+                },
+                {
+                  "id": "l54-vp-11",
+                  "en": "cancel subscription",
+                  "spokenText": "cancel subscription",
+                  "shortGloss": {
+                    "ja": "サブスク解約",
+                    "ne": "सब्स्क्रिप्सन रद्द",
+                    "zh": "取消订阅",
+                    "ko": "구독 해지"
+                  },
+                  "meaning": {
+                    "en": "ending a recurring membership, app, or streaming plan so billing stops",
+                    "ja": "定期課金されている会員プランやサブスクリプションを停止・解約すること",
+                    "ne": "नियमित पैसा काटिने मेम्बरसिप वा सेवा बन्द गर्नु",
+                    "zh": "终止每月或每年定期扣款的会员及订阅服务",
+                    "ko": "정기 결제되는 멤버십이나 구독 서비스를 완전히 중단하는 것"
+                  },
+                  "example": "I called to cancel my subscription before Friday.",
+                  "exampleSpokenText": "I called to cancel my subscription before Friday.",
+                  "exampleUnderline": "cancel my subscription"
+                },
+                {
+                  "id": "l54-vc-6",
+                  "en": "auto-renew",
+                  "spokenText": "auto renew",
+                  "shortGloss": {
+                    "ja": "自動更新",
+                    "ne": "अटो-रिन्यु",
+                    "zh": "自动续费",
+                    "ko": "자동 갱신"
+                  },
+                  "meaning": {
+                    "en": "automatically charging your card for the next billing cycle unless you cancel",
+                    "ja": "解約しない限り次の契約期間へ自動で更新・課金される仕組み",
+                    "ne": "बन्द नगरे अर्को अवधिको शुल्क आफैं काटिएर नवीकरण हुने प्रक्रिया",
+                    "zh": "未主动取消时到期后自动扣取下一周期费用",
+                    "ko": "해지하지 않으면 다음 결제 주기에 자동으로 연장·청구되는 것"
+                  },
+                  "example": "Turn off auto-renew right after starting a trial.",
+                  "exampleSpokenText": "Turn off auto renew right after starting a trial.",
+                  "exampleUnderline": "auto-renew"
+                },
+                {
+                  "id": "l54-vc-e1",
+                  "en": "refund",
+                  "spokenText": "refund",
+                  "shortGloss": {
+                    "ja": "返金",
+                    "ne": "रिफन्ड",
+                    "zh": "退款",
+                    "ko": "환불"
+                  },
+                  "meaning": {
+                    "en": "money returned to your card after a canceled renewal or returned purchase",
+                    "ja": "解約や返品のあとにカードや口座へ戻ってくる返金",
+                    "ne": "सेवा रद्द वा सामान फिर्ता गरेपछि कार्डमा फर्कने पैसा",
+                    "zh": "退订扣费或退货后退回银行卡的款项",
+                    "ko": "결제 취소나 반품 후 카드로 돌려받는 금액"
+                  },
+                  "example": "My trial renewed this morning, so I asked for a refund.",
+                  "exampleSpokenText": "My trial renewed this morning, so I asked for a refund.",
+                  "exampleUnderline": "refund"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Opening a Checking Account & Setting Up Credit Autopay",
+        "ja": "チェッキング口座の開設とクレジットカード自動引き落とし設定",
+        "ne": "चेकिङ खाता खोल्ने र क्रेडिट कार्डको अटोपे मिलाउने",
+        "zh": "开立支票账户与设置信用卡全额自动还款",
+        "ko": "체킹 계좌 개설과 신용카드 전액 자동이체 설정"
+      },
+      "shortTitle": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "lead": {
+        "en": "Ask about monthly maintenance fees, routing numbers, wires, and starter cards, then set up full-balance autopay.",
+        "ja": "口座維持手数料や給与振込、ルーティング番号・送金方法、入門カードと全額自動引き落としの確認を練習しましょう。",
+        "ne": "मासिक शुल्क, डाइरेक्ट डिपोजिट, राउटिङ नम्बर र वायर शुल्क सोध्न तथा पूरा बिलको अटोपे सेट गर्न सिक्नुहोस्।",
+        "zh": "学会确认免月费条件、查找路由号和电汇费用，并把信用卡设成全额自动还款。",
+        "ko": "계좌 유지 수수료, 급여 이체, 라우팅 번호와 송금 비용을 묻고 카드 전액 자동이체를 설정해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "bank-post-desk",
+      "phraseSceneCaption": {
+        "en": "Sitting down at a bank desk to open a fee-free checking account and set up credit card autopay.",
+        "ja": "銀行の窓口デスクで、手数料無料のチェッキング口座を開き、カードの全額自動引き落としを設定する場面です。",
+        "ne": "बैंकको डेस्कमा बसेर नि:शुल्क चेकिङ खाता खोल्दै र क्रेडिट कार्डमा अटोपे सेट गर्दै।",
+        "zh": "在银行柜台坐下办理免月费支票账户，并开启信用卡账单全额自动还款。",
+        "ko": "은행 상담 창구에서 수수료 없는 체킹 계좌를 열고 신용카드 전액 자동이체를 설정하는 장면이에요."
+      },
+      "phraseSeed": 542,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l54-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l54-cl-1",
+              "situation": {
+                "en": "Opening a fee-free account & setting up direct deposit",
+                "ja": "開きたい口座（チェッキング／普通預金）を伝え、維持費と給与振込を確認する",
+                "ne": "खोल्ने खाताको प्रकार र तलब आउने व्यवस्था सोध्दा",
+                "zh": "说明开户类型并确认如何免月费、绑定工资直存",
+                "ko": "계좌 종류 선택하고 월 수수료·급여 자동 입금 확인하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Banker asks",
+                "ja": "銀行員の質問",
+                "ne": "बैंक कर्मचारीको प्रश्न",
+                "zh": "银行专员问",
+                "ko": "은행원 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l54-p-1",
+                  "en": "Hi! What kind of bank account are you looking to open today?",
+                  "spokenText": "Hi! What kind of bank account are you looking to open today?",
+                  "meaning": {
+                    "en": "Opening a fee-free account & setting up direct deposit",
+                    "ja": "こんにちは！本日はどのような口座を開設されたいですか？",
+                    "ne": "नमस्ते! आज तपाईं कस्तो खालको बैंक खाता खोल्न चाहनुहुन्छ?",
+                    "zh": "你好！今天想办理哪种银行账户？",
+                    "ko": "안녕하세요! 오늘 어떤 계좌를 개설하려고 오셨나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l54-r-1",
+                  "en": "Mostly a checking account with no monthly maintenance fee or minimum balance.",
+                  "spokenText": "Mostly a checking account with no monthly maintenance fee or minimum balance.",
+                  "tag": {
+                    "en": "Checking + Fees",
+                    "ja": "手数料確認",
+                    "ne": "शुल्क सोधाइ",
+                    "zh": "免月费支票户",
+                    "ko": "수수료 확인"
+                  },
+                  "meaning": {
+                    "en": "Opening a fee-free account & setting up direct deposit",
+                    "ja": "基本的には、月々の維持手数料や最低残高条件のないチェッキング口座を開きたいです。",
+                    "ne": "मुख्य त मासिक शुल्क वा न्यूनतम मौज्दात नचाहिने चेकिङ खाता खोल्न चाहेको हुँ।",
+                    "zh": "主要想开一个没有月管理费也没有最低余额要求的支票账户。",
+                    "ko": "월 유지 수수료나 최소 잔액 조건이 없는 체킹 계좌로 만들고 싶어요."
+                  }
+                },
+                {
+                  "id": "l54-r-2",
+                  "en": "I'd like to open a savings account too, and set up direct deposit for my paycheck.",
+                  "spokenText": "I'd like to open a savings account too, and set up direct deposit for my paycheck.",
+                  "tag": {
+                    "en": "Savings + Payroll",
+                    "ja": "貯蓄＋給与振込",
+                    "ne": "बचत र तलब",
+                    "zh": "储蓄+工资直存",
+                    "ko": "저축+급여 입금"
+                  },
+                  "meaning": {
+                    "en": "Opening a fee-free account & setting up direct deposit",
+                    "ja": "貯蓄口座も一緒に開いて、給与の自動振込を設定したいです。",
+                    "ne": "बचत खाता पनि खोल्ने अनि तलब सिधै जम्मा हुने व्यवस्था मिलाउन चाहन्छु।",
+                    "zh": "我也想顺便开一个储蓄账户，再绑定工资直存。",
+                    "ko": "저축 계좌도 같이 열고 급여 자동 입금도 설정하고 싶어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Many big banks charge around $12/month unless you ask for a fee-free account or set up direct deposit.",
+                "ja": "大手銀行では、無料プランを選ぶか勤務先からの給与振込を設定しないと月額12ドル前後の手数料がかかることがあります。",
+                "ne": "ठूला बैंकमा निःशुल्क विकल्प नमागिए वा तलब सिधै जम्मा हुने व्यवस्था नगरे महिनाको १२ डलर जति शुल्क लाग्न सक्छ।",
+                "zh": "不少大银行如果不主动问免月费账户或绑定工资直存，每月会扣十几美元管理费。",
+                "ko": "대형 은행은 무료 옵션을 요청하거나 급여 입금을 연결하지 않으면 월 유지 수수료가 나올 수 있어요."
+              }
+            },
+            {
+              "id": "l54-cl-2",
+              "situation": {
+                "en": "Finding routing numbers & checking wire fees",
+                "ja": "アプリでのルーティング番号確認と電信送金の手数料",
+                "ne": "एपमा राउटिङ नम्बर खोज्दा र वायर शुल्क सोध्दा",
+                "zh": "查询路由号与确认电汇手续费",
+                "ko": "라우팅 번호 위치와 전신 송금 수수료 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "이렇게 질문해요"
+              },
+              "replyRole": {
+                "en": "Banker replies",
+                "ja": "銀行員の返事",
+                "ne": "बैंक कर्मचारीको जवाफ",
+                "zh": "银行专员答",
+                "ko": "은행원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l54-p-2",
+                  "en": "Where can I find my routing number and account number in the app?",
+                  "spokenText": "Where can I find my routing number and account number in the app?",
+                  "meaning": {
+                    "en": "Finding routing numbers & checking wire fees",
+                    "ja": "アプリの中で、ルーティング番号と口座番号はどこから見られますか？",
+                    "ne": "एपमा मेरो राउटिङ नम्बर र एकाउन्ट नम्बर कहाँनेर हेर्न मिल्छ?",
+                    "zh": "在App里哪里能查到我的银行路由号和账户号码？",
+                    "ko": "앱 어디에서 라우팅 번호랑 계좌 번호를 확인할 수 있나요?"
+                  }
+                },
+                {
+                  "id": "l54-p-3",
+                  "en": "What's the fee for an outgoing wire transfer?",
+                  "spokenText": "What's the fee for an outgoing wire transfer?",
+                  "tag": {
+                    "en": "Wire fee",
+                    "ja": "送金手数料",
+                    "ne": "वायर शुल्क",
+                    "zh": "电汇费",
+                    "ko": "송금 수수료"
+                  },
+                  "meaning": {
+                    "en": "Finding routing numbers & checking wire fees",
+                    "ja": "電信送金（ワイヤー）を送る場合、手数料はいくらかかりますか？",
+                    "ne": "यहाँबाट वायर ट्रान्सफर पठाउँदा कति शुल्क लाग्छ?",
+                    "zh": "从这儿发一笔银行电汇手续费是多少？",
+                    "ko": "외부로 전신 송금(와이어)을 보내면 수수료가 얼마인가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l54-r-3",
+                  "en": "Tap your checking account and hit Details - both numbers are right there.",
+                  "spokenText": "Tap your checking account and hit Details, both numbers are right there.",
+                  "meaning": {
+                    "en": "Finding routing numbers & checking wire fees",
+                    "ja": "チェッキング口座を開いて「Details」を押すと、両方の番号が表示されますよ。",
+                    "ne": "चेकिङ खाता खोलेर Details मा थिच्नुस्, त्यहीँ दुवै नम्बर भेटिन्छ।",
+                    "zh": "点开支票账户再点“详情”，两个号码就在里面。",
+                    "ko": "체킹 계좌를 누르고 상세 정보로 들어가면 두 번호가 바로 보여요."
+                  }
+                },
+                {
+                  "id": "l54-r-4",
+                  "en": "Wires are $25, though regular bank transfers with a routing number are free.",
+                  "spokenText": "Wires are twenty-five dollars, though regular bank transfers with a routing number are free.",
+                  "meaning": {
+                    "en": "Finding routing numbers & checking wire fees",
+                    "ja": "電信送金は25ドルですが、ルーティング番号を使う通常の口座振替なら無料です。",
+                    "ne": "वायर गर्दा २५ डलर लाग्छ, तर राउटिङ नम्बरबाट सामान्य ट्रान्सफर निःशुल्क हुन्छ।",
+                    "zh": "电汇25美元，但用路由号走普通银行转账是免费的。",
+                    "ko": "전신 송금은 25달러지만 라우팅 번호로 하는 일반 계좌 이체는 무료예요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Payroll and apartment portals use routing + account numbers (usually free), whereas outgoing wires often cost around $25.",
+                "ja": "給与振込や家賃サイトにはルーティング番号＋口座番号（通常無料）を使い、電信送金（ワイヤー）は25ドルほど手数料がかかります。",
+                "ne": "तलब र घरभाडा पोर्टलमा राउटिङ र एकाउन्ट नम्बर (प्रायः निःशुल्क) चल्छ, तर वायर ट्रान्सफरमा प्रायः $२५ जति शुल्क लाग्छ।",
+                "zh": "发工资和交房租填路由号加账号（通常免费），而银行电汇一般每笔收25美元左右手续费。",
+                "ko": "급여나 월세 포털엔 무료인 라우팅·계좌번호를 쓰고, 전신 송금(와이어)은 보통 25달러 안팎의 수수료가 붙어요."
+              }
+            },
+            {
+              "id": "l54-cl-2b",
+              "situation": {
+                "en": "Withdrawing cash in smaller bills",
+                "ja": "窓口で細かいお札を指定して現金を引き出す",
+                "ne": "काउन्टरमा साना दरका नोट मागेर नगद झिक्दा",
+                "zh": "在柜台取现并要求换小面额纸币",
+                "ko": "창구에서 작은 단위 지폐로 현금 인출하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの依頼",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你请求",
+                "ko": "이렇게 요청해요"
+              },
+              "replyRole": {
+                "en": "Teller replies",
+                "ja": "窓口係の返事",
+                "ne": "काउन्टर कर्मचारीको जवाफ",
+                "zh": "柜员回应",
+                "ko": "창구 직원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l54-p-4",
+                  "en": "I'd like to withdraw one hundred dollars - could I have smaller bills?",
+                  "spokenText": "I'd like to withdraw one hundred dollars, could I have smaller bills?",
+                  "tag": {
+                    "en": "Cash counter",
+                    "ja": "現金引き出し",
+                    "ne": "साना नोट",
+                    "zh": "换小钞",
+                    "ko": "현금 인출"
+                  },
+                  "meaning": {
+                    "en": "Withdrawing cash in smaller bills",
+                    "ja": "100ドル引き出したいのですが、細かいお札にしていただけますか？",
+                    "ne": "म एक सय डलर झिक्न चाहन्छु - के मलाई साना दरका नोट दिन मिल्छ?",
+                    "zh": "我想取一百美元，能给我换成小面额纸币吗？",
+                    "ko": "100달러 인출하고 싶은데, 작은 단위 지폐로 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l54-r-5",
+                  "en": "Sure thing! Here are five twenties.",
+                  "spokenText": "Sure thing! Here are five twenties.",
+                  "meaning": {
+                    "en": "Withdrawing cash in smaller bills",
+                    "ja": "もちろんです！20ドル札5枚でお渡ししますね。",
+                    "ne": "भइहाल्छ! ल बीस-बीस डलरका पाँचवटा नोट।",
+                    "zh": "没问题！给您五张二十美元的。",
+                    "ko": "그럼요! 20달러짜리 다섯 장 드릴게요."
+                  }
+                },
+                {
+                  "id": "l54-r-5b",
+                  "en": "Of course! Want all twenties, or some tens and fives too?",
+                  "spokenText": "Of course! Want all twenties, or some tens and fives too?",
+                  "meaning": {
+                    "en": "Withdrawing cash in smaller bills",
+                    "ja": "もちろんです！すべて20ドル札になさいますか、それとも10ドル札や5ドル札も混ぜますか？",
+                    "ne": "पक्कै मिल्छ! सबै २० डलरको नोट दिऊँ कि १० र ५ का नोट पनि मिसाइदिऊँ?",
+                    "zh": "当然可以！全给您换20美元的，还是配几张10块和5块的？",
+                    "ko": "물론이죠! 전부 20달러짜리로 드릴까요, 아니면 10달러나 5달러짜리도 섞어 드릴까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Cafes and small shops often turn down $100 bills, so asking for twenties or \"smaller bills\" at the bank counter is super handy.",
+                "ja": "カフェや小さなお店では100ドル札を断られることが多いため、銀行窓口で \"smaller bills\"（細かいお札）や20ドル札を頼んでおくと便利です。",
+                "ne": "साना पसल र क्याफेमा $१०० का नोट नचल्ने भएकाले बैंक काउन्टरमै \"smaller bills\" वा $२० का नोट माग्नु धेरै उपयोगी हुन्छ।",
+                "zh": "咖啡店和小商铺常拒收百元大钞，在银行柜台取钱时顺口要20美元或 \"smaller bills\" 非常实用。",
+                "ko": "카페나 작은 매장에서는 100달러 지폐를 안 받는 곳이 많아 은행 창구에서 20달러권이나 \"smaller bills\"를 요청해 두면 편해요."
+              }
+            },
+            {
+              "id": "l54-cl-3",
+              "situation": {
+                "en": "Checking credit card fees & setting up autopay",
+                "ja": "入門クレジットカードの年会費を確認し、全額自動引き落としを設定する",
+                "ne": "क्रेडिट कार्डको शुल्क सोध्दै अटोपे सेट गर्दा",
+                "zh": "确认信用卡费用并设置账单全额自动还款",
+                "ko": "신용카드 연회비 묻고 청구 전액 자동이체 설정하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Banker asks",
+                "ja": "銀行員の提案",
+                "ne": "बैंक कर्मचारीको प्रस्ताव",
+                "zh": "银行专员问",
+                "ko": "은행원 제안"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l54-p-5",
+                  "en": "Want to add a starter card to build your credit score?",
+                  "spokenText": "Want to add a starter card to build your credit score?",
+                  "meaning": {
+                    "en": "Checking credit card fees & setting up autopay",
+                    "ja": "クレジットスコアを育てるために入門用のクレジットカードも作りますか？",
+                    "ne": "तपाईंको क्रेडिट स्कोर बढाउन सुरुवाती क्रेडिट कार्ड पनि बनाउने हो?",
+                    "zh": "想顺便办张入门信用卡来累积信用分吗？",
+                    "ko": "신용점수를 쌓기 위한 입문용 신용카드도 같이 만드시겠어요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l54-r-6",
+                  "en": "Sure! Does this card have an annual fee or foreign transaction fees?",
+                  "spokenText": "Sure! Does this card have an annual fee or foreign transaction fees?",
+                  "tag": {
+                    "en": "Check fees",
+                    "ja": "手数料確認",
+                    "ne": "शुल्क जाँच",
+                    "zh": "确认费用",
+                    "ko": "수수료 확인"
+                  },
+                  "meaning": {
+                    "en": "Checking credit card fees & setting up autopay",
+                    "ja": "いいですね！このカードに年会費や海外事務手数料はありますか？",
+                    "ne": "हुन्छ नि! यो कार्डमा वार्षिक शुल्क वा विदेशमा चलाउँदा लाग्ने शुल्क छ?",
+                    "zh": "好呀！这张卡有年费或者境外交易手续费吗？",
+                    "ko": "좋아요! 이 카드에 연회비나 해외 결제 수수료가 있나요?"
+                  }
+                },
+                {
+                  "id": "l54-r-7",
+                  "en": "I'll set up autopay for the full statement balance, not just the minimum payment.",
+                  "spokenText": "I'll set up autopay for the full statement balance, not just the minimum payment.",
+                  "tag": {
+                    "en": "Avoid interest",
+                    "ja": "利息ゼロ設定",
+                    "ne": "ब्याज नलाग्ने",
+                    "zh": "全额免息",
+                    "ko": "전액 자동이체"
+                  },
+                  "meaning": {
+                    "en": "Checking credit card fees & setting up autopay",
+                    "ja": "最低支払額だけでなく、毎月請求確定額の全額で自動引き落としを設定しますね。",
+                    "ne": "न्यूनतम रकम मात्र होइन, पूरा स्टेटमेन्ट ब्यालेन्स नै अटोपेमा राख्छु।",
+                    "zh": "我会把自动还款设成每月还清账单全额，不只还最低额。",
+                    "ko": "최소 납부액이 아니라 매달 청구 금액 전액으로 자동이체를 설정할게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Setting autopay to the statement balance instead of the minimum payment builds your credit score with $0 in interest.",
+                "ja": "最低支払額ではなく請求額の全額（statement balance）を自動引き落としにすれば、利息ゼロでクレジットスコアが伸びます。",
+                "ne": "न्यूनतम भुक्तानीको सट्टा पूरा स्टेटमेन्ट ब्यालेन्स अटोपेमा राख्दा बिनाब्याज क्रेडिट स्कोर बढ्छ।",
+                "zh": "把自动还款设成“账单全额”而非“最低还款额”，就能零利息稳步提升信用分。",
+                "ko": "최소 금액 대신 청구 금액 전액(statement balance)으로 자동이체를 걸어 두면 이자 없이 신용점수를 키울 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l54-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Bank Visit: Opening a Fee-Free Account & Starter Card",
+            "ja": "銀行窓口にて：手数料無料の口座と入門カードを作る",
+            "ne": "बैंक भ्रमण: नि:शुल्क खाता र सुरुवाती क्रेडिट कार्ड खोल्दा",
+            "zh": "银行柜台：办理免月费账户与入门信用卡",
+            "ko": "은행 방문: 수수료 없는 계좌와 입문용 카드 만들기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Tuesday morning at a neighborhood bank branch. Mei stops by with her friend Sam to open a fee-free checking account and a starter card, and asks the banker how to avoid fees.",
+            "ja": "火曜日の朝、近所の銀行支店にて。メイは友達のサムと一緒に手数料無料のチェッキング口座と入門カードを作りに来て、銀行員に手数料を避ける方法を確認します。",
+            "ne": "मंगलबार बिहान नजिकैको बैंक शाखामा। मेई साथी सामसँग शुल्क नलाग्ने चेकिङ खाता र सुरुवाती कार्ड खोल्न आउँछिन् र शुल्कबाट जोगिने उपाय सोध्छिन्।",
+            "zh": "周二上午在社区银行网点。美和朋友山姆一起来开立免月费支票账户和入门信用卡，并向银行专员确认如何免除费用。",
+            "ko": "화요일 아침 동네 은행 지점. 메이는 친구 샘과 함께 수수료 없는 체킹 계좌와 입문용 카드를 만들러 와서 은행원에게 수수료를 피하는 방법을 묻습니다."
+          },
+          "turns": [
+            {
+              "id": "l54-c1-t1",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi! For a checking account, is there a monthly maintenance fee?",
+              "spokenText": "Hi! For a checking account, is there a monthly maintenance fee?",
+              "highlights": [
+                "checking account",
+                "monthly maintenance fee"
+              ],
+              "meaning": {
+                "en": "Hi! For a checking account, is there a monthly maintenance fee?",
+                "ja": "こんにちは！チェッキング口座には毎月の維持手数料がかかりますか？",
+                "ne": "नमस्ते! चेकिङ खाता खोल्दा कुनै मासिक मर्मत शुल्क लाग्छ कि?",
+                "zh": "你好！开支票账户的话，有月管理费吗？",
+                "ko": "안녕하세요! 체킹 계좌에 월 유지 수수료가 있나요?"
+              }
+            },
+            {
+              "id": "l54-c1-t2",
+              "who": "Banker",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Zero monthly fee with direct deposit! Want a starter card for your credit score?",
+              "spokenText": "Zero monthly fee with direct deposit! Want a starter card for your credit score?",
+              "highlights": [
+                "direct deposit",
+                "credit score"
+              ],
+              "meaning": {
+                "en": "Zero monthly fee with direct deposit! Want a starter card for your credit score?",
+                "ja": "給与振込があれば月額無料です！クレジットスコア作りに入門カードも作りますか？",
+                "ne": "तलब सीधै आउने बनाए मासिक शुल्क लाग्दैन! क्रेडिट स्कोर बढाउन सुरुवाती कार्ड पनि लिने हो?",
+                "zh": "绑定工资直存就免月费！想顺便办张入门卡累积信用分吗？",
+                "ko": "급여 이체만 연결하면 월 수수료는 0원이에요! 신용점수 쌓기 좋은 입문용 카드도 보실래요?"
+              }
+            },
+            {
+              "id": "l54-c1-t3",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Sure! Does this card have an annual fee?",
+              "spokenText": "Sure! Does this card have an annual fee?",
+              "highlights": [
+                "Does this card have an annual fee"
+              ],
+              "meaning": {
+                "en": "Sure! Does this card have an annual fee?",
+                "ja": "いいですね！このカードに年会費はありますか？",
+                "ne": "हुन्छ नि! यो कार्डमा कुनै वार्षिक शुल्क लाग्छ?",
+                "zh": "好呀！这张卡有年费吗？",
+                "ko": "좋네요! 이 카드에 연회비가 있나요?"
+              }
+            },
+            {
+              "id": "l54-c1-t4",
+              "who": "Banker",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "No annual fee! Just set up autopay for the full statement balance.",
+              "spokenText": "No annual fee! Just set up autopay for the full statement balance.",
+              "highlights": [
+                "set up autopay for the full statement balance"
+              ],
+              "meaning": {
+                "en": "No annual fee! Just set up autopay for the full statement balance.",
+                "ja": "年会費無料です！請求確定額の全額で自動引き落としを設定しておけば安心ですよ。",
+                "ne": "वार्षिक शुल्क छैन! खाली पूरा स्टेटमेन्ट ब्यालेन्स तिरिने गरी अटोपे मिलाउनुहोला।",
+                "zh": "免年费！只要把自动还款设成每月还清账单全额就行。",
+                "ko": "연회비 없어요! 매달 청구 금액 전액으로 자동이체만 걸어 두시면 돼요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Canceling a Membership Before It Auto-Renews",
+        "ja": "自動更新される前にサブスク・会員プランを解約する",
+        "ne": "अटो-रिन्यु हुनुअघि नै मेम्बरसिप वा सब्स्क्रिप्सन रद्द गर्ने",
+        "zh": "在自动续费扣款前干脆取消会员订阅",
+        "ko": "자동 갱신되기 전에 멤버십·구독 단호하게 해지하기"
+      },
+      "shortTitle": {
+        "en": "Stopping Auto-Renew",
+        "ja": "自動更新の解約",
+        "ne": "अटो-रिन्यु रोक्ने",
+        "zh": "取消自动续费",
+        "ko": "자동 갱신 해지"
+      },
+      "lead": {
+        "en": "Cancel free trials cleanly before they auto-renew, decline pause offers politely, request same-day refunds, and get email proof.",
+        "ja": "無料体験が自動更新される前に解約を伝え、休会などの引き止めを丁寧に断って確認メールや当日返金を受けましょう。",
+        "ne": "फ्री ट्रायल अटो-रिन्यु हुनुअघि नै बन्द गरौँ, रोकिराख्ने अफर नकारौँ, सोही दिन रिफन्ड मागौँ र कन्फर्मेसन इमेल लिऔँ।",
+        "zh": "在试用期自动续费前明确提出退订，礼貌回绝暂停挽留，并索取退订确认邮件或当天退款。",
+        "ko": "무료 체험이 자동 갱신되기 전에 해지하고, 일시정지 제안을 정중히 거절한 뒤 확인 이메일이나 당일 환불을 요청해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "phone-call",
+      "phraseSceneCaption": {
+        "en": "Declining a retention discount warmly and asking for written email confirmation of your cancellation.",
+        "ja": "引き止めの割引オファーを丁寧に断り、解約完了の確認メールを送ってもらう場面です。",
+        "ne": "छुटको लोभ्याउने अफर नम्रतापूर्वक अस्वीकार गर्दै रद्द भएको कन्फर्मेसन इमेल माग्दै।",
+        "zh": "温和谢绝客服的挽留折扣，并请对方发送一份取消成功的确认邮件。",
+        "ko": "상담원의 할인 만류 제안을 정중히 거절하고 해지 완료 확인 이메일을 요청하는 장면이에요."
+      },
+      "phraseSeed": 543,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l54-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l54-cl-4",
+              "situation": {
+                "en": "Canceling before auto-renew & checking terms",
+                "ja": "自動更新前に解約を伝え、プランの解約条件を確認する",
+                "ne": "अटो-रिन्यु हुनुअघि रद्द गर्दा र सर्तहरू सोध्दा",
+                "zh": "在自动续费前提出取消并询问退订条件",
+                "ko": "자동 갱신 전 구독 해지 요청하고 해지 조건 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You say",
+                "ja": "あなたの伝え方",
+                "ne": "तपाईंले भन्दा",
+                "zh": "你说明",
+                "ko": "먼저 말하기"
+              },
+              "replyRole": {
+                "en": "Support replies",
+                "ja": "サポートの返事",
+                "ne": "सपोर्टको जवाफ",
+                "zh": "客服回应",
+                "ko": "상담원 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l54-p-6",
+                  "en": "Hi, I'd like to cancel my subscription so it doesn't auto-renew.",
+                  "spokenText": "Hi, I'd like to cancel my subscription so it doesn't auto renew.",
+                  "meaning": {
+                    "en": "Canceling before auto-renew & checking terms",
+                    "ja": "こんにちは。自動更新されないようにサブスクリプションを解約したいのですが。",
+                    "ne": "नमस्ते, अटो-रिन्यु नहोस् भनेर म मेरो सब्स्क्रिप्सन रद्द गर्न चाहन्छु।",
+                    "zh": "你好，我想取消订阅，免得它自动续费。",
+                    "ko": "안녕하세요, 자동 갱신되지 않도록 구독을 해지하고 싶어요."
+                  }
+                },
+                {
+                  "id": "l54-p-7",
+                  "en": "What are the cancellation conditions for this plan?",
+                  "spokenText": "What are the cancellation conditions for this plan?",
+                  "meaning": {
+                    "en": "Canceling before auto-renew & checking terms",
+                    "ja": "このプランの解約条件はどうなっていますか？",
+                    "ne": "यो प्लान रद्द गर्ने सर्तहरू के-के छन्?",
+                    "zh": "请问这个套餐的取消条件是什么？",
+                    "ko": "이 요금제의 해지 조건은 어떻게 되나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l54-r-8",
+                  "en": "I can help with that! Want to pause for a month or take 30% off instead?",
+                  "spokenText": "I can help with that! Want to pause for a month or take thirty percent off instead?",
+                  "meaning": {
+                    "en": "Canceling before auto-renew & checking terms",
+                    "ja": "承知しました！代わりに1か月休会するか、30%オフプランはいかがですか？",
+                    "ne": "म सहयोग गर्छु नि! बरु एक महिना पज गर्ने कि, ३०% छुट लिने हो?",
+                    "zh": "我可以帮您处理！不过要不要先暂停一个月，或者领个七折优惠？",
+                    "ko": "도와드릴게요! 대신 한 달 일시정지하시거나 30% 할인을 받아 보시겠어요?"
+                  }
+                },
+                {
+                  "id": "l54-r-9",
+                  "en": "You can cancel anytime before your billing date with no penalty.",
+                  "spokenText": "You can cancel anytime before your billing date with no penalty.",
+                  "meaning": {
+                    "en": "Canceling before auto-renew & checking terms",
+                    "ja": "請求日前であれば、違約金なしでいつでも解約できますよ。",
+                    "ne": "बिल काटिने मितिअघि जुनसुकै बेला बिनाजरिवाना रद्द गर्न मिल्छ।",
+                    "zh": "只要在扣款日前，您随时可以免费取消，没有违约金。",
+                    "ko": "결제일 전이라면 위약금 없이 언제든 해지하실 수 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Clear, unmistakable wording on phone or live chat so they can't claim you only asked about options.",
+                "ja": "電話でもチャットでも誤解の余地がないはっきりした言い方なので、スムーズに解約手続きに入れます。",
+                "ne": "फोन वा च्याटमा कुनै दोधार नहुने गरी स्पष्टसँग भनिने वाक्य हो।",
+                "zh": "无论电话还是在线客服，这样说都清晰明确，客服不会误以为你只是咨询。",
+                "ko": "전화나 채팅 상담에서 오해의 여지 없이 분명하게 해지 의사를 밝히는 표현이에요."
+              }
+            },
+            {
+              "id": "l54-cl-5",
+              "situation": {
+                "en": "Declining pause or discount offers & getting email proof",
+                "ja": "休会・割引オファーを丁寧に断り、完全解約と確認メールをもらう",
+                "ne": "पज वा छुटको अफर नकार्दै पूर्ण रद्द र इमेल प्रमाण माग्दा",
+                "zh": "礼貌拒绝暂停或打折挽留，坚持彻底退订并要确认邮件",
+                "ko": "일시정지·할인 거절하고 완전 해지 및 확인 이메일 받기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You hold firm",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको अडिग जवाफ",
+                "zh": "你坚持退订",
+                "ko": "단호하게 말하기"
+              },
+              "replyRole": {
+                "en": "Support confirms",
+                "ja": "サポートの確認",
+                "ne": "सपोर्टको पुष्टि",
+                "zh": "客服确认",
+                "ko": "상담원 확인"
+              },
+              "prompts": [
+                {
+                  "id": "l54-p-8",
+                  "en": "I appreciate the offer, I really just need to cancel today.",
+                  "spokenText": "I appreciate the offer, I really just need to cancel today.",
+                  "meaning": {
+                    "en": "Declining pause or discount offers & getting email proof",
+                    "ja": "ご提案ありがとうございます。ただ、今日は本当に解約だけしたいんです。",
+                    "ne": "अफरको लागि धन्यवाद, तर मलाई आज साँच्चै रद्द नै गर्नु छ।",
+                    "zh": "谢谢你的优惠提议，但我今天确实只需要取消。",
+                    "ko": "제안해 주신 건 감사하지만, 오늘은 꼭 해지해야 해서요."
+                  }
+                },
+                {
+                  "id": "l54-p-9",
+                  "en": "Instead of pausing, I'd like to cancel completely - could you send an email confirmation?",
+                  "spokenText": "Instead of pausing, I'd like to cancel completely, could you send an email confirmation?",
+                  "meaning": {
+                    "en": "Declining pause or discount offers & getting email proof",
+                    "ja": "一時停止ではなく完全に解約したいです。完了したら確認メールを送っていただけますか？",
+                    "ne": "पज गर्नुको सट्टा म आज पूरै रद्द गर्न चाहन्छु - के इमेल कन्फर्मेसन पठाउन मिल्छ?",
+                    "zh": "不用暂停了，我想彻底取消，能给我发一封确认邮件吗？",
+                    "ko": "일시정지 말고 완전히 해지하고 싶어요. 확인 이메일 보내 주실 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l54-r-10",
+                  "en": "All canceled! I just sent your email confirmation over.",
+                  "spokenText": "All canceled! I just sent your email confirmation over.",
+                  "meaning": {
+                    "en": "Declining pause or discount offers & getting email proof",
+                    "ja": "解約完了しました！確認メールを今お送りしましたよ。",
+                    "ne": "रद्द भइसक्यो! मैले भर्खरै कन्फर्मेसन इमेल पठाइदिएकी छु।",
+                    "zh": "已经办好取消了！确认邮件刚发到你邮箱。",
+                    "ko": "해지 완료되었습니다! 방금 확인 이메일 보내 드렸어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Pausing often resumes billing next month, so ask to cancel completely and keep your confirmation email.",
+                "ja": "「一時停止」は翌月また課金が再開するため、はっきり cancel completely と伝えてメールで証拠を残しましょう。",
+                "ne": "पज मात्र गर्दा अर्को महिना फेरि पैसा काटिने हुनाले पूरै रद्द गर्न भन्नुस् र इमेल प्रमाण राख्नुस्।",
+                "zh": "暂停会员往往下个月又会自动恢复扣费，务必明确说出彻底取消并保存确认邮件。",
+                "ko": "일시정지는 다음 달에 다시 결제되므로 완전히 해지하겠다고 분명히 말하고 확인 메일을 꼭 받아 두세요."
+              }
+            },
+            {
+              "id": "l54-cl-6",
+              "situation": {
+                "en": "Asking for a same-day refund on an accidental renewal",
+                "ja": "無料体験などがうっかり自動更新された当日に返金をお願いする",
+                "ne": "आजै झुक्किएर रिन्यु भएको बिलको रिफन्ड माग्दा",
+                "zh": "自动续费扣款当天联系申请退款",
+                "ko": "당일 자동 갱신 결제 건 환불 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの依頼",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你请求",
+                "ko": "환불 요청하기"
+              },
+              "replyRole": {
+                "en": "Support replies",
+                "ja": "サポートの返事",
+                "ne": "सपोर्टको जवाफ",
+                "zh": "客服回应",
+                "ko": "상담원 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l54-p-10",
+                  "en": "My trial just renewed today - could I get a refund?",
+                  "spokenText": "My trial just renewed today, could I get a refund?",
+                  "meaning": {
+                    "en": "Asking for a same-day refund on an accidental renewal",
+                    "ja": "無料体験が今日ちょうど更新されてしまったのですが、返金してもらえますか？",
+                    "ne": "मेरो ट्रायल आजै रिन्यु भएछ - के म रिफन्ड पाउन सक्छु?",
+                    "zh": "我的试用期今天刚自动续费了，能帮我退个款吗？",
+                    "ko": "체험판이 오늘 막 자동 결제됐는데, 환불받을 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l54-r-11",
+                  "en": "Since it just charged today, I've canceled it and issued a full refund.",
+                  "spokenText": "Since it just charged today, I've canceled it and issued a full refund.",
+                  "tag": {
+                    "en": "Same-day refund",
+                    "ja": "当日返金OK",
+                    "ne": "सोही दिन रिफन्ड",
+                    "zh": "当天可退",
+                    "ko": "당일 환불 승인"
+                  },
+                  "meaning": {
+                    "en": "Asking for a same-day refund on an accidental renewal",
+                    "ja": "本日課金されたばかりですので、解約して全額返金の手続きをしました。",
+                    "ne": "आजै मात्र काटिएको हुनाले मैले रद्द गरी पूरा रकम रिफन्ड गरिदिएको छु।",
+                    "zh": "因为今天刚扣款，我已帮您取消并办理全额退款。",
+                    "ko": "오늘 막 결제된 건이라 바로 해지하고 전액 환불 처리해 드렸어요."
+                  }
+                },
+                {
+                  "id": "l54-r-12",
+                  "en": "I stopped future renewals, though charges from today aren't refundable.",
+                  "spokenText": "I stopped future renewals, though charges from today aren't refundable.",
+                  "tag": {
+                    "en": "Non-refundable",
+                    "ja": "返金不可の場合",
+                    "ne": "फिर्ता नहुने",
+                    "zh": "不可退费时",
+                    "ko": "환불 불가 안내"
+                  },
+                  "meaning": {
+                    "en": "Asking for a same-day refund on an accidental renewal",
+                    "ja": "次回以降の自動更新は止めましたが、本日分の返金は対象外となります。",
+                    "ne": "भविष्यको अटो-रिन्यु चाहिँ रोकिदिएँ, तर आज काटिएको रकम फिर्ता मिल्दैन।",
+                    "zh": "已为您关闭后续自动续费，不过今天这笔扣费无法退还。",
+                    "ko": "다음 달부터 자동 갱신은 막아 드렸지만, 오늘 결제분은 환불이 어렵습니다."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Most apps refund an accidental renewal if you reach out the same day before using the service.",
+                "ja": "うっかり自動更新されてしまっても、当日のうちにすぐ連絡すれば返金に応じてもらえることがよくあります。",
+                "ne": "फ्री ट्रायल झुक्किएर नवीकरण भए पनि सोही दिन तुरुन्त सम्पर्क गर्दा प्रायः रिफन्ड पाइन्छ।",
+                "zh": "就算不小心刚扣了续费，只要当天立刻联系客服且未使用，通常都能退回。",
+                "ko": "실수로 자동 갱신됐더라도 당일에 바로 연락하면 대부분 환불해 주는 경우가 많아요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l54-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Later That Week: Canceling a Trial Before Auto-Renew",
+            "ja": "数日後：自動更新前にきっぱり解約する",
+            "ne": "केही दिनपछि: अटो-रिन्यु हुनुअघि नै स्पष्टसँग रद्द गर्दा",
+            "zh": "几天之后：在自动续费前干脆退订",
+            "ko": "며칠 뒤 집에서: 자동 갱신 전에 깔끔하게 해지하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "A few days later at home. While Mei is switching her bills to her new checking account with Sam, she spots a streaming trial about to auto-renew and calls support to cancel.",
+            "ja": "数日後の自宅にて。サムと一緒に新しいチェッキング口座へ支払いを切り替えていたメイは、自動更新が近い動画サブスクを見つけてサポートに解約の電話をかけます。",
+            "ne": "केही दिनपछि घरमा। सामसँग नयाँ चेकिङ खातामा बिलहरू सार्दै गर्दा मेईले एउटा स्ट्रिमिङ ट्रायल अटो-रिन्यु हुन लागेको देख्छिन् र रद्द गर्न सपोर्टमा फोन गर्छिन्।",
+            "zh": "几天后的家里。美和山姆一起把账单切换到新开的支票账户时，发现一个流媒体试用期快要自动续费了，于是马上致电客服取消。",
+            "ko": "며칠 뒤 집에서. 메이가 샘과 함께 새 체킹 계좌로 결제 수단을 옮기다가 곧 자동 갱신될 스트리밍 체험판을 발견하고 고객센터에 해지 전화를 겁니다."
+          },
+          "turns": [
+            {
+              "id": "l54-c2-t1",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi, I'd like to cancel my subscription so it doesn't auto-renew.",
+              "spokenText": "Hi, I'd like to cancel my subscription so it doesn't auto renew.",
+              "highlights": [
+                "Hi, I'd like to cancel my subscription so it doesn't auto-renew."
+              ],
+              "meaning": {
+                "en": "Hi, I'd like to cancel my subscription so it doesn't auto-renew.",
+                "ja": "こんにちは。自動更新されないようにサブスクリプションを解約したいです。",
+                "ne": "नमस्ते, अटो-रिन्यु नहोस् भनेर म मेरो सब्स्क्रिप्सन रद्द गर्न चाहन्छु।",
+                "zh": "你好，我想取消订阅，免得它自动续费。",
+                "ko": "안녕하세요, 자동 갱신되지 않도록 구독을 해지하고 싶어요."
+              }
+            },
+            {
+              "id": "l54-c2-t2",
+              "who": "Support",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Want to pause for a month instead, or take 30% off?",
+              "spokenText": "Want to pause for a month instead, or take thirty percent off?",
+              "highlights": [],
+              "meaning": {
+                "en": "Want to pause for a month instead, or take 30% off?",
+                "ja": "代わりに1か月休会するか、30%オフプランに変えませんか？",
+                "ne": "बरु एक महिना पज गर्ने कि, ३०% छुट लिने हो?",
+                "zh": "要不要先暂停一个月，或者领个七折优惠？",
+                "ko": "대신 한 달 일시정지하시거나 30% 할인을 받아 보시겠어요?"
+              }
+            },
+            {
+              "id": "l54-c2-t3",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "I appreciate the offer, I really just need to cancel today.",
+              "spokenText": "I appreciate the offer, I really just need to cancel today.",
+              "highlights": [
+                "I appreciate the offer, I really just need to cancel today."
+              ],
+              "meaning": {
+                "en": "I appreciate the offer, I really just need to cancel today.",
+                "ja": "ご提案ありがとうございます。ただ、今日は本当に解約だけしたいんです。",
+                "ne": "अफरको लागि धन्यवाद, तर मलाई आज साँच्चै रद्द नै गर्नु छ।",
+                "zh": "谢谢你的优惠提议，但我今天确实只需要取消。",
+                "ko": "제안은 감사하지만, 오늘은 꼭 해지해야 해서요."
+              }
+            },
+            {
+              "id": "l54-c2-t4",
+              "who": "Support",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "All canceled! I just sent your email confirmation over.",
+              "spokenText": "All canceled! I just sent your email confirmation over.",
+              "highlights": [
+                "email confirmation"
+              ],
+              "meaning": {
+                "en": "All canceled! I just sent your email confirmation over.",
+                "ja": "解約完了しました！確認メールを今お送りしましたよ。",
+                "ne": "रद्द भइसक्यो! मैले भर्खरै कन्फर्मेसन इमेल पठाइदिएकी छु।",
+                "zh": "已经办好取消了！确认邮件刚发到你邮箱。",
+                "ko": "해지 완료되었습니다! 방금 확인 이메일 보내 드렸어요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l54-vc-1",
+      "en": "Link your checking account to avoid card fees on rent.",
+      "spokenText": "Link your checking account to avoid card fees on rent.",
+      "practiceKind": "vocab",
+      "vocabWord": "checking account",
+      "vocabWordSpoken": "checking account",
+      "vocabShortGloss": {
+        "ja": "日常用口座",
+        "ne": "चेकिङ खाता",
+        "zh": "支票账户",
+        "ko": "체킹 계좌"
+      },
+      "vocabMeaningEn": "your everyday bank account for debit cards, bills, rent, and paychecks",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "checking account",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: checking account",
+        "ja": "重要単語：checking account",
+        "ne": "मुख्य शब्द: checking account",
+        "zh": "核心词汇：checking account",
+        "ko": "핵심 단어: checking account"
+      },
+      "meaning": {
+        "en": "your everyday bank account for debit cards, bills, rent, and paychecks",
+        "ja": "デビットカード・家賃・公共料金・給与受取に使う日常用の銀行口座",
+        "ne": "डेबिट कार्ड चलाउन, घरभाडा र बिल तिर्न तथा तलब बुझ्न प्रयोग गरिने दैनिक खाता",
+        "zh": "用于日常刷借记卡、交房租、付账单和收工资的活期账户",
+        "ko": "체크카드 결제, 월세 납부, 급여 입금에 쓰는 일상 입출금 계좌"
+      },
+      "scene": "bank-post-desk",
+      "seed": 54,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-vp-2",
+      "en": "I move extra money into my savings account every payday.",
+      "spokenText": "I move extra money into my savings account every payday.",
+      "practiceKind": "vocab",
+      "vocabWord": "savings account",
+      "vocabWordSpoken": "savings account",
+      "vocabShortGloss": {
+        "ja": "普通預金口座",
+        "ne": "बचत खाता",
+        "zh": "储蓄账户",
+        "ko": "저축 계좌"
+      },
+      "vocabMeaningEn": "a separate bank account for holding extra cash and earning interest",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "savings account",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: savings account",
+        "ja": "重要単語：savings account",
+        "ne": "मुख्य शब्द: savings account",
+        "zh": "核心词汇：savings account",
+        "ko": "핵심 단어: savings account"
+      },
+      "meaning": {
+        "en": "a separate bank account for holding extra cash and earning interest",
+        "ja": "普段使うお金とは分けて、利息をつけながら貯蓄するための口座",
+        "ne": "अतिरिक्त पैसा जोगाएर ब्याज कमाउन राखिने छुट्टै बचत खाता",
+        "zh": "把闲钱存起来赚取利息的专门储蓄账户",
+        "ko": "여유 자금을 따로 모아 두고 이자를 받는 저축용 계좌"
+      },
+      "scene": "bank-post-desk",
+      "seed": 55,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-vc-2",
+      "en": "Put your routing number on the direct deposit form.",
+      "spokenText": "Put your routing number on the direct deposit form.",
+      "practiceKind": "vocab",
+      "vocabWord": "routing number",
+      "vocabWordSpoken": "routing number",
+      "vocabShortGloss": {
+        "ja": "銀行識別番号",
+        "ne": "राउटिङ नम्बर",
+        "zh": "银行路由号",
+        "ko": "라우팅 번호"
+      },
+      "vocabMeaningEn": "the 9-digit code identifying your specific bank for transfers and payroll",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "routing number",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: routing number",
+        "ja": "重要単語：routing number",
+        "ne": "मुख्य शब्द: routing number",
+        "zh": "核心词汇：routing number",
+        "ko": "핵심 단어: routing number"
+      },
+      "meaning": {
+        "en": "the 9-digit code identifying your specific bank for transfers and payroll",
+        "ja": "どの銀行かを識別する9桁のコード（給与振込や家賃引き落としに必須）",
+        "ne": "ट्रान्सफर र तलबका लागि तपाईंको बैंक चिनाउने ९ अंकको कोड",
+        "zh": "用于发工资和转账、识别开户银行的9位数字代码",
+        "ko": "급여 입금과 이체 시 특정 은행을 식별하는 9자리 금융기관 코드"
+      },
+      "scene": "bank-post-desk",
+      "seed": 56,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-vp-4",
+      "en": "Setting up direct deposit waives the monthly bank fee.",
+      "spokenText": "Setting up direct deposit waives the monthly bank fee.",
+      "practiceKind": "vocab",
+      "vocabWord": "direct deposit",
+      "vocabWordSpoken": "direct deposit",
+      "vocabShortGloss": {
+        "ja": "給与自動振込",
+        "ne": "डाइरेक्ट डिपोजिट",
+        "zh": "工资直存",
+        "ko": "급여 자동 입금"
+      },
+      "vocabMeaningEn": "having your paycheck sent straight into your bank account electronically",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "direct deposit",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: direct deposit",
+        "ja": "重要単語：direct deposit",
+        "ne": "मुख्य शब्द: direct deposit",
+        "zh": "核心词汇：direct deposit",
+        "ko": "핵심 단어: direct deposit"
+      },
+      "meaning": {
+        "en": "having your paycheck sent straight into your bank account electronically",
+        "ja": "勤務先から給与が直接銀行口座へ振り込まれる仕組み（口座維持費が無料になることが多い）",
+        "ne": "कम्पनीबाट तलब सिधै बैंक खातामा जम्मा हुने विद्युतीय व्यवस्था",
+        "zh": "由公司直接把工资电子打入你银行账户（常可免除月管理费）",
+        "ko": "직장 급여가 계좌로 바로 전자 입금되는 방식 (보통 계좌 유지비 면제 조건)"
+      },
+      "scene": "bank-post-desk",
+      "seed": 57,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-vp-5",
+      "en": "Can I send a wire transfer for the deposit?",
+      "spokenText": "Can I send a wire transfer for the deposit?",
+      "practiceKind": "vocab",
+      "vocabWord": "wire",
+      "vocabWordSpoken": "wire",
+      "vocabShortGloss": {
+        "ja": "電信送金",
+        "ne": "वायर ट्रान्सफर",
+        "zh": "电汇",
+        "ko": "전신 송금"
+      },
+      "vocabMeaningEn": "a fast bank-to-bank transfer used for large payments like deposits or international transfers",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "wire",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: wire",
+        "ja": "重要単語：wire",
+        "ne": "मुख्य शब्द: wire",
+        "zh": "核心词汇：wire",
+        "ko": "핵심 단어: wire"
+      },
+      "meaning": {
+        "en": "a fast bank-to-bank transfer used for large payments like deposits or international transfers",
+        "ja": "敷金や高額決済・海外送金などに使われる即時性の高い銀行間電信送金",
+        "ne": "ठूलो रकम वा अन्तर्राष्ट्रिय भुक्तानीका लागि बैंकबाट छिटो गरिने वायर ट्रान्सफर",
+        "zh": "用于大额付款或跨境汇款的快速银行间电汇",
+        "ko": "큰 금액이나 해외 송금을 빠르게 보낼 때 쓰는 은행 전신 송금"
+      },
+      "scene": "bank-post-desk",
+      "seed": 58,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-vc-3",
+      "en": "Paying on time every month raises your credit score.",
+      "spokenText": "Paying on time every month raises your credit score.",
+      "practiceKind": "vocab",
+      "vocabWord": "credit score",
+      "vocabWordSpoken": "credit score",
+      "vocabShortGloss": {
+        "ja": "信用スコア",
+        "ne": "क्रेडिट स्कोर",
+        "zh": "信用分",
+        "ko": "신용점수"
+      },
+      "vocabMeaningEn": "a 300-850 rating showing landlords and lenders how reliably you pay bills",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "credit score",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: credit score",
+        "ja": "重要単語：credit score",
+        "ne": "मुख्य शब्द: credit score",
+        "zh": "核心词汇：credit score",
+        "ko": "핵심 단어: credit score"
+      },
+      "meaning": {
+        "en": "a 300-850 rating showing landlords and lenders how reliably you pay bills",
+        "ja": "支払いの信頼性を300〜850で表す信用スコア（入居審査やローンに影響）",
+        "ne": "बिल समयमा तिर्ने बानी देखाउने ३०० देखि ८५० सम्मको क्रेडिट मूल्यांकन अंक",
+        "zh": "300至850分之间、供房东和银行评估你按时付款可靠度的信用评分",
+        "ko": "청구서를 얼마나 성실히 내는지 보여 주는 300~850점 사이의 신용 점수"
+      },
+      "scene": "bank-post-desk",
+      "seed": 59,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-vp-7",
+      "en": "Try to pay more than just the minimum payment.",
+      "spokenText": "Try to pay more than just the minimum payment.",
+      "practiceKind": "vocab",
+      "vocabWord": "minimum payment",
+      "vocabWordSpoken": "minimum payment",
+      "vocabShortGloss": {
+        "ja": "最低支払額",
+        "ne": "न्यूनतम भुक्तानी",
+        "zh": "最低还款额",
+        "ko": "최소 납부액"
+      },
+      "vocabMeaningEn": "the smallest monthly credit card payment to avoid late fees, though the rest charges interest",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "minimum payment",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: minimum payment",
+        "ja": "重要単語：minimum payment",
+        "ne": "मुख्य शब्द: minimum payment",
+        "zh": "核心词汇：minimum payment",
+        "ko": "핵심 단어: minimum payment"
+      },
+      "meaning": {
+        "en": "the smallest monthly credit card payment to avoid late fees, though the rest charges interest",
+        "ja": "延滞扱いを避けるための最低支払い額（残額には高い利息がかかる）",
+        "ne": "जरिवानाबाट जोगिन तिर्नैपर्ने सबैभन्दा सानो मासिक रकम (बाँकीमा ब्याज लाग्छ)",
+        "zh": "避免产生滞纳金的每月最少还款额，但未还清部分会计收高额利息",
+        "ko": "연체료를 피하기 위해 내야 하는 최소 결제 금액 (나머지 잔액에는 높은 이자가 붙음)"
+      },
+      "scene": "bank-post-desk",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-vc-4",
+      "en": "Set autopay to the statement balance to avoid interest.",
+      "spokenText": "Set autopay to the statement balance to avoid interest.",
+      "practiceKind": "vocab",
+      "vocabWord": "statement balance",
+      "vocabWordSpoken": "statement balance",
+      "vocabShortGloss": {
+        "ja": "請求確定額",
+        "ne": "स्टेटमेन्ट ब्यालेन्स",
+        "zh": "账单全额",
+        "ko": "청구 전액"
+      },
+      "vocabMeaningEn": "the full amount owed from your last monthly billing statement",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "statement balance",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: statement balance",
+        "ja": "重要単語：statement balance",
+        "ne": "मुख्य शब्द: statement balance",
+        "zh": "核心词汇：statement balance",
+        "ko": "핵심 단어: statement balance"
+      },
+      "meaning": {
+        "en": "the full amount owed from your last monthly billing statement",
+        "ja": "直近の月次明細で確定した請求総額（これを全額払えば利息ゼロ）",
+        "ne": "गएको महिनाको बिलअनुसार तिर्नुपर्ने पूरा रकम",
+        "zh": "上一期账单结算后应还清的全部金额（还清即可免息）",
+        "ko": "지난달 카드 명세서에 확정된 총 결제 금액 (전액 납부 시 이자 0원)"
+      },
+      "scene": "bank-post-desk",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-vc-5",
+      "en": "Autopay ensures you never miss a due date.",
+      "spokenText": "Autopay ensures you never miss a due date.",
+      "practiceKind": "vocab",
+      "vocabWord": "autopay",
+      "vocabWordSpoken": "autopay",
+      "vocabShortGloss": {
+        "ja": "自動引き落とし",
+        "ne": "अटोपे",
+        "zh": "自动还款",
+        "ko": "자동이체"
+      },
+      "vocabMeaningEn": "automatic scheduled monthly bill payment so you never miss a due date",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "Autopay",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: autopay",
+        "ja": "重要単語：autopay",
+        "ne": "मुख्य शब्द: autopay",
+        "zh": "核心词汇：autopay",
+        "ko": "핵심 단어: autopay"
+      },
+      "meaning": {
+        "en": "automatic scheduled monthly bill payment so you never miss a due date",
+        "ja": "支払期日に自動で引き落とされるようにする定期支払い設定",
+        "ne": "तोकिएको मिति नछुटोस् भनी बिल आफैं तिरिने स्वचालित व्यवस्था",
+        "zh": "每月按期自动扣款支付账单，避免忘记逾期",
+        "ko": "납부 기일을 놓치지 않게 매달 자동으로 출금되는 설정"
+      },
+      "scene": "bank-post-desk",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-vp-10",
+      "en": "Does this card have an annual fee?",
+      "spokenText": "Does this card have an annual fee?",
+      "practiceKind": "vocab",
+      "vocabWord": "annual fee",
+      "vocabWordSpoken": "annual fee",
+      "vocabShortGloss": {
+        "ja": "年会費",
+        "ne": "वार्षिक शुल्क",
+        "zh": "年费",
+        "ko": "연회비"
+      },
+      "vocabMeaningEn": "a yearly charge some credit cards bill just for keeping the card open",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "annual fee",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: annual fee",
+        "ja": "重要単語：annual fee",
+        "ne": "मुख्य शब्द: annual fee",
+        "zh": "核心词汇：annual fee",
+        "ko": "핵심 단어: annual fee"
+      },
+      "meaning": {
+        "en": "a yearly charge some credit cards bill just for keeping the card open",
+        "ja": "クレジットカードを保有するために毎年1回請求される年会費",
+        "ne": "क्रेडिट कार्ड राखिरहन वर्षमा एकपटक तिर्नुपर्ने शुल्क",
+        "zh": "部分信用卡每年收取一次的固定持卡费用",
+        "ko": "신용카드를 유지하는 대가로 매년 한 번 청구되는 연회비"
+      },
+      "scene": "bank-post-desk",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-vp-11",
+      "en": "I called to cancel my subscription before Friday.",
+      "spokenText": "I called to cancel my subscription before Friday.",
+      "practiceKind": "vocab",
+      "vocabWord": "cancel subscription",
+      "vocabWordSpoken": "cancel subscription",
+      "vocabShortGloss": {
+        "ja": "サブスク解約",
+        "ne": "सब्स्क्रिप्सन रद्द",
+        "zh": "取消订阅",
+        "ko": "구독 해지"
+      },
+      "vocabMeaningEn": "ending a recurring membership, app, or streaming plan so billing stops",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "cancel my subscription",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: cancel subscription",
+        "ja": "重要単語：cancel subscription",
+        "ne": "मुख्य शब्द: cancel subscription",
+        "zh": "核心词汇：cancel subscription",
+        "ko": "핵심 단어: cancel subscription"
+      },
+      "meaning": {
+        "en": "ending a recurring membership, app, or streaming plan so billing stops",
+        "ja": "定期課金されている会員プランやサブスクリプションを停止・解約すること",
+        "ne": "नियमित पैसा काटिने मेम्बरसिप वा सेवा बन्द गर्नु",
+        "zh": "终止每月或每年定期扣款的会员及订阅服务",
+        "ko": "정기 결제되는 멤버십이나 구독 서비스를 완전히 중단하는 것"
+      },
+      "scene": "bank-post-desk",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-vc-6",
+      "en": "Turn off auto-renew right after starting a trial.",
+      "spokenText": "Turn off auto renew right after starting a trial.",
+      "practiceKind": "vocab",
+      "vocabWord": "auto-renew",
+      "vocabWordSpoken": "auto renew",
+      "vocabShortGloss": {
+        "ja": "自動更新",
+        "ne": "अटो-रिन्यु",
+        "zh": "自动续费",
+        "ko": "자동 갱신"
+      },
+      "vocabMeaningEn": "automatically charging your card for the next billing cycle unless you cancel",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "auto-renew",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: auto-renew",
+        "ja": "重要単語：auto-renew",
+        "ne": "मुख्य शब्द: auto-renew",
+        "zh": "核心词汇：auto-renew",
+        "ko": "핵심 단어: auto-renew"
+      },
+      "meaning": {
+        "en": "automatically charging your card for the next billing cycle unless you cancel",
+        "ja": "解約しない限り次の契約期間へ自動で更新・課金される仕組み",
+        "ne": "बन्द नगरे अर्को अवधिको शुल्क आफैं काटिएर नवीकरण हुने प्रक्रिया",
+        "zh": "未主动取消时到期后自动扣取下一周期费用",
+        "ko": "해지하지 않으면 다음 결제 주기에 자동으로 연장·청구되는 것"
+      },
+      "scene": "bank-post-desk",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-vc-e1",
+      "en": "My trial renewed this morning, so I asked for a refund.",
+      "spokenText": "My trial renewed this morning, so I asked for a refund.",
+      "practiceKind": "vocab",
+      "vocabWord": "refund",
+      "vocabWordSpoken": "refund",
+      "vocabShortGloss": {
+        "ja": "返金",
+        "ne": "रिफन्ड",
+        "zh": "退款",
+        "ko": "환불"
+      },
+      "vocabMeaningEn": "money returned to your card after a canceled renewal or returned purchase",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "refund",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Banking & Bills",
+        "ja": "銀行・支払いの単語",
+        "ne": "बैंक र बिल शब्द",
+        "zh": "银行与账单词",
+        "ko": "은행·청구 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: refund",
+        "ja": "重要単語：refund",
+        "ne": "मुख्य शब्द: refund",
+        "zh": "核心词汇：refund",
+        "ko": "핵심 단어: refund"
+      },
+      "meaning": {
+        "en": "money returned to your card after a canceled renewal or returned purchase",
+        "ja": "解約や返品のあとにカードや口座へ戻ってくる返金",
+        "ne": "सेवा रद्द वा सामान फिर्ता गरेपछि कार्डमा फर्कने पैसा",
+        "zh": "退订扣费或退货后退回银行卡的款项",
+        "ko": "결제 취소나 반품 후 카드로 돌려받는 금액"
+      },
+      "scene": "bank-post-desk",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-p-1",
+      "en": "Hi! What kind of bank account are you looking to open today?",
+      "spokenText": "Hi! What kind of bank account are you looking to open today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Mostly a checking account with no monthly maintenance fee or minimum balance.",
+        "spokenText": "Mostly a checking account with no monthly maintenance fee or minimum balance."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "Opening a fee-free account & setting up direct deposit - Many big banks charge around $12/month unless you ask for a fee-free account or set up direct deposit.",
+        "ja": "開きたい口座（チェッキング／普通預金）を伝え、維持費と給与振込を確認する（大手銀行では、無料プランを選ぶか勤務先からの給与振込を設定しないと月額12ドル前後の手数料がかかることがあります。）",
+        "ne": "खोल्ने खाताको प्रकार र तलब आउने व्यवस्था सोध्दा (ठूला बैंकमा निःशुल्क विकल्प नमागिए वा तलब सिधै जम्मा हुने व्यवस्था नगरे महिनाको १२ डलर जति शुल्क लाग्न सक्छ।)",
+        "zh": "说明开户类型并确认如何免月费、绑定工资直存（不少大银行如果不主动问免月费账户或绑定工资直存，每月会扣十几美元管理费。）",
+        "ko": "계좌 종류 선택하고 월 수수료·급여 자동 입금 확인하기 (대형 은행은 무료 옵션을 요청하거나 급여 입금을 연결하지 않으면 월 유지 수수료가 나올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Opening a fee-free account & setting up direct deposit",
+        "ja": "こんにちは！本日はどのような口座を開設されたいですか？",
+        "ne": "नमस्ते! आज तपाईं कस्तो खालको बैंक खाता खोल्न चाहनुहुन्छ?",
+        "zh": "你好！今天想办理哪种银行账户？",
+        "ko": "안녕하세요! 오늘 어떤 계좌를 개설하려고 오셨나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 67,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l54-r-1",
+      "en": "Mostly a checking account with no monthly maintenance fee or minimum balance.",
+      "spokenText": "Mostly a checking account with no monthly maintenance fee or minimum balance.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! What kind of bank account are you looking to open today?\" (Many big banks charge around $12/month unless you ask for a fee-free account or set up direct deposit.)",
+        "ja": "「Hi! What kind of bank account are you looking to open today?」と言われたときの返事（大手銀行では、無料プランを選ぶか勤務先からの給与振込を設定しないと月額12ドル前後の手数料がかかることがあります。）",
+        "ne": "\"Hi! What kind of bank account are you looking to open today?\" भन्दा फर्काउने जवाफ (ठूला बैंकमा निःशुल्क विकल्प नमागिए वा तलब सिधै जम्मा हुने व्यवस्था नगरे महिनाको १२ डलर जति शुल्क लाग्न सक्छ।)",
+        "zh": "当对方说“Hi! What kind of bank account are you looking to open today?”时的回应（不少大银行如果不主动问免月费账户或绑定工资直存，每月会扣十几美元管理费。）",
+        "ko": "\"Hi! What kind of bank account are you looking to open today?\"라고 말을 걸어왔을 때의 대답 (대형 은행은 무료 옵션을 요청하거나 급여 입금을 연결하지 않으면 월 유지 수수료가 나올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Opening a fee-free account & setting up direct deposit",
+        "ja": "基本的には、月々の維持手数料や最低残高条件のないチェッキング口座を開きたいです。",
+        "ne": "मुख्य त मासिक शुल्क वा न्यूनतम मौज्दात नचाहिने चेकिङ खाता खोल्न चाहेको हुँ।",
+        "zh": "主要想开一个没有月管理费也没有最低余额要求的支票账户。",
+        "ko": "월 유지 수수료나 최소 잔액 조건이 없는 체킹 계좌로 만들고 싶어요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 68,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l54-r-2-chunk1",
+      "en": "I'd like to open a savings account too.",
+      "spokenText": "I'd like to open a savings account too.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! What kind of bank account are you looking to open today?\" (Many big banks charge around $12/month unless you ask for a fee-free account or set up direct deposit.)",
+        "ja": "「Hi! What kind of bank account are you looking to open today?」と言われたときの返事（大手銀行では、無料プランを選ぶか勤務先からの給与振込を設定しないと月額12ドル前後の手数料がかかることがあります。）",
+        "ne": "\"Hi! What kind of bank account are you looking to open today?\" भन्दा फर्काउने जवाफ (ठूला बैंकमा निःशुल्क विकल्प नमागिए वा तलब सिधै जम्मा हुने व्यवस्था नगरे महिनाको १२ डलर जति शुल्क लाग्न सक्छ।)",
+        "zh": "当对方说“Hi! What kind of bank account are you looking to open today?”时的回应（不少大银行如果不主动问免月费账户或绑定工资直存，每月会扣十几美元管理费。）",
+        "ko": "\"Hi! What kind of bank account are you looking to open today?\"라고 말을 걸어왔을 때의 대답 (대형 은행은 무료 옵션을 요청하거나 급여 입금을 연결하지 않으면 월 유지 수수료가 나올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Opening a fee-free account & setting up direct deposit",
+        "ja": "貯蓄口座も一緒に開いて、給与の自動振込を設定したいです。",
+        "ne": "बचत खाता पनि खोल्ने अनि तलब सिधै जम्मा हुने व्यवस्था मिलाउन चाहन्छु।",
+        "zh": "我也想顺便开一个储蓄账户，再绑定工资直存。",
+        "ko": "저축 계좌도 같이 열고 급여 자동 입금도 설정하고 싶어요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 69,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l54-r-2-chunk2",
+      "en": "And set up direct deposit for my paycheck.",
+      "spokenText": "And set up direct deposit for my paycheck.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! What kind of bank account are you looking to open today?\" (Many big banks charge around $12/month unless you ask for a fee-free account or set up direct deposit.)",
+        "ja": "「Hi! What kind of bank account are you looking to open today?」と言われたときの返事（大手銀行では、無料プランを選ぶか勤務先からの給与振込を設定しないと月額12ドル前後の手数料がかかることがあります。）",
+        "ne": "\"Hi! What kind of bank account are you looking to open today?\" भन्दा फर्काउने जवाफ (ठूला बैंकमा निःशुल्क विकल्प नमागिए वा तलब सिधै जम्मा हुने व्यवस्था नगरे महिनाको १२ डलर जति शुल्क लाग्न सक्छ।)",
+        "zh": "当对方说“Hi! What kind of bank account are you looking to open today?”时的回应（不少大银行如果不主动问免月费账户或绑定工资直存，每月会扣十几美元管理费。）",
+        "ko": "\"Hi! What kind of bank account are you looking to open today?\"라고 말을 걸어왔을 때의 대답 (대형 은행은 무료 옵션을 요청하거나 급여 입금을 연결하지 않으면 월 유지 수수료가 나올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Opening a fee-free account & setting up direct deposit",
+        "ja": "貯蓄口座も一緒に開いて、給与の自動振込を設定したいです。",
+        "ne": "बचत खाता पनि खोल्ने अनि तलब सिधै जम्मा हुने व्यवस्था मिलाउन चाहन्छु।",
+        "zh": "我也想顺便开一个储蓄账户，再绑定工资直存。",
+        "ko": "저축 계좌도 같이 열고 급여 자동 입금도 설정하고 싶어요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 70,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l54-p-2",
+      "en": "Where can I find my routing number and account number in the app?",
+      "spokenText": "Where can I find my routing number and account number in the app?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Tap your checking account and hit Details - both numbers are right there.",
+        "spokenText": "Tap your checking account and hit Details, both numbers are right there."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "Finding routing numbers & checking wire fees - Payroll and apartment portals use routing + account numbers (usually free), whereas outgoing wires often cost around $25.",
+        "ja": "アプリでのルーティング番号確認と電信送金の手数料（給与振込や家賃サイトにはルーティング番号＋口座番号（通常無料）を使い、電信送金（ワイヤー）は25ドルほど手数料がかかります。）",
+        "ne": "एपमा राउटिङ नम्बर खोज्दा र वायर शुल्क सोध्दा (तलब र घरभाडा पोर्टलमा राउटिङ र एकाउन्ट नम्बर (प्रायः निःशुल्क) चल्छ, तर वायर ट्रान्सफरमा प्रायः $२५ जति शुल्क लाग्छ।)",
+        "zh": "查询路由号与确认电汇手续费（发工资和交房租填路由号加账号（通常免费），而银行电汇一般每笔收25美元左右手续费。）",
+        "ko": "라우팅 번호 위치와 전신 송금 수수료 묻기 (급여나 월세 포털엔 무료인 라우팅·계좌번호를 쓰고, 전신 송금(와이어)은 보통 25달러 안팎의 수수료가 붙어요.)"
+      },
+      "meaning": {
+        "en": "Finding routing numbers & checking wire fees",
+        "ja": "アプリの中で、ルーティング番号と口座番号はどこから見られますか？",
+        "ne": "एपमा मेरो राउटिङ नम्बर र एकाउन्ट नम्बर कहाँनेर हेर्न मिल्छ?",
+        "zh": "在App里哪里能查到我的银行路由号和账户号码？",
+        "ko": "앱 어디에서 라우팅 번호랑 계좌 번호를 확인할 수 있나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-p-3",
+      "en": "What's the fee for an outgoing wire transfer?",
+      "spokenText": "What's the fee for an outgoing wire transfer?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Tap your checking account and hit Details - both numbers are right there.",
+        "spokenText": "Tap your checking account and hit Details, both numbers are right there."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "Finding routing numbers & checking wire fees - Payroll and apartment portals use routing + account numbers (usually free), whereas outgoing wires often cost around $25.",
+        "ja": "アプリでのルーティング番号確認と電信送金の手数料（給与振込や家賃サイトにはルーティング番号＋口座番号（通常無料）を使い、電信送金（ワイヤー）は25ドルほど手数料がかかります。）",
+        "ne": "एपमा राउटिङ नम्बर खोज्दा र वायर शुल्क सोध्दा (तलब र घरभाडा पोर्टलमा राउटिङ र एकाउन्ट नम्बर (प्रायः निःशुल्क) चल्छ, तर वायर ट्रान्सफरमा प्रायः $२५ जति शुल्क लाग्छ।)",
+        "zh": "查询路由号与确认电汇手续费（发工资和交房租填路由号加账号（通常免费），而银行电汇一般每笔收25美元左右手续费。）",
+        "ko": "라우팅 번호 위치와 전신 송금 수수료 묻기 (급여나 월세 포털엔 무료인 라우팅·계좌번호를 쓰고, 전신 송금(와이어)은 보통 25달러 안팎의 수수료가 붙어요.)"
+      },
+      "meaning": {
+        "en": "Finding routing numbers & checking wire fees",
+        "ja": "電信送金（ワイヤー）を送る場合、手数料はいくらかかりますか？",
+        "ne": "यहाँबाट वायर ट्रान्सफर पठाउँदा कति शुल्क लाग्छ?",
+        "zh": "从这儿发一笔银行电汇手续费是多少？",
+        "ko": "외부로 전신 송금(와이어)을 보내면 수수료가 얼마인가요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-r-3",
+      "en": "Tap your checking account and hit Details - both numbers are right there.",
+      "spokenText": "Tap your checking account and hit Details, both numbers are right there.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "When someone says \"Where can I find my routing number and account number in the app?\" (Payroll and apartment portals use routing + account numbers (usually free), whereas outgoing wires often cost around $25.)",
+        "ja": "「Where can I find my routing number and account number in the app?」と言われたときの返事（給与振込や家賃サイトにはルーティング番号＋口座番号（通常無料）を使い、電信送金（ワイヤー）は25ドルほど手数料がかかります。）",
+        "ne": "\"Where can I find my routing number and account number in the app?\" भन्दा फर्काउने जवाफ (तलब र घरभाडा पोर्टलमा राउटिङ र एकाउन्ट नम्बर (प्रायः निःशुल्क) चल्छ, तर वायर ट्रान्सफरमा प्रायः $२५ जति शुल्क लाग्छ।)",
+        "zh": "当对方说“Where can I find my routing number and account number in the app?”时的回应（发工资和交房租填路由号加账号（通常免费），而银行电汇一般每笔收25美元左右手续费。）",
+        "ko": "\"Where can I find my routing number and account number in the app?\"라고 말을 걸어왔을 때의 대답 (급여나 월세 포털엔 무료인 라우팅·계좌번호를 쓰고, 전신 송금(와이어)은 보통 25달러 안팎의 수수료가 붙어요.)"
+      },
+      "meaning": {
+        "en": "Finding routing numbers & checking wire fees",
+        "ja": "チェッキング口座を開いて「Details」を押すと、両方の番号が表示されますよ。",
+        "ne": "चेकिङ खाता खोलेर Details मा थिच्नुस्, त्यहीँ दुवै नम्बर भेटिन्छ।",
+        "zh": "点开支票账户再点“详情”，两个号码就在里面。",
+        "ko": "체킹 계좌를 누르고 상세 정보로 들어가면 두 번호가 바로 보여요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-r-4",
+      "en": "Wires are $25, though regular bank transfers with a routing number are free.",
+      "spokenText": "Wires are twenty-five dollars, though regular bank transfers with a routing number are free.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "When someone says \"Where can I find my routing number and account number in the app?\" (Payroll and apartment portals use routing + account numbers (usually free), whereas outgoing wires often cost around $25.)",
+        "ja": "「Where can I find my routing number and account number in the app?」と言われたときの返事（給与振込や家賃サイトにはルーティング番号＋口座番号（通常無料）を使い、電信送金（ワイヤー）は25ドルほど手数料がかかります。）",
+        "ne": "\"Where can I find my routing number and account number in the app?\" भन्दा फर्काउने जवाफ (तलब र घरभाडा पोर्टलमा राउटिङ र एकाउन्ट नम्बर (प्रायः निःशुल्क) चल्छ, तर वायर ट्रान्सफरमा प्रायः $२५ जति शुल्क लाग्छ।)",
+        "zh": "当对方说“Where can I find my routing number and account number in the app?”时的回应（发工资和交房租填路由号加账号（通常免费），而银行电汇一般每笔收25美元左右手续费。）",
+        "ko": "\"Where can I find my routing number and account number in the app?\"라고 말을 걸어왔을 때의 대답 (급여나 월세 포털엔 무료인 라우팅·계좌번호를 쓰고, 전신 송금(와이어)은 보통 25달러 안팎의 수수료가 붙어요.)"
+      },
+      "meaning": {
+        "en": "Finding routing numbers & checking wire fees",
+        "ja": "電信送金は25ドルですが、ルーティング番号を使う通常の口座振替なら無料です。",
+        "ne": "वायर गर्दा २५ डलर लाग्छ, तर राउटिङ नम्बरबाट सामान्य ट्रान्सफर निःशुल्क हुन्छ।",
+        "zh": "电汇25美元，但用路由号走普通银行转账是免费的。",
+        "ko": "전신 송금은 25달러지만 라우팅 번호로 하는 일반 계좌 이체는 무료예요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-p-4",
+      "en": "I'd like to withdraw one hundred dollars - could I have smaller bills?",
+      "spokenText": "I'd like to withdraw one hundred dollars, could I have smaller bills?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure thing! Here are five twenties.",
+        "spokenText": "Sure thing! Here are five twenties."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "Withdrawing cash in smaller bills - Cafes and small shops often turn down $100 bills, so asking for twenties or \"smaller bills\" at the bank counter is super handy.",
+        "ja": "窓口で細かいお札を指定して現金を引き出す（カフェや小さなお店では100ドル札を断られることが多いため、銀行窓口で \"smaller bills\"（細かいお札）や20ドル札を頼んでおくと便利です。）",
+        "ne": "काउन्टरमा साना दरका नोट मागेर नगद झिक्दा (साना पसल र क्याफेमा $१०० का नोट नचल्ने भएकाले बैंक काउन्टरमै \"smaller bills\" वा $२० का नोट माग्नु धेरै उपयोगी हुन्छ।)",
+        "zh": "在柜台取现并要求换小面额纸币（咖啡店和小商铺常拒收百元大钞，在银行柜台取钱时顺口要20美元或 \"smaller bills\" 非常实用。）",
+        "ko": "창구에서 작은 단위 지폐로 현금 인출하기 (카페나 작은 매장에서는 100달러 지폐를 안 받는 곳이 많아 은행 창구에서 20달러권이나 \"smaller bills\"를 요청해 두면 편해요.)"
+      },
+      "meaning": {
+        "en": "Withdrawing cash in smaller bills",
+        "ja": "100ドル引き出したいのですが、細かいお札にしていただけますか？",
+        "ne": "म एक सय डलर झिक्न चाहन्छु - के मलाई साना दरका नोट दिन मिल्छ?",
+        "zh": "我想取一百美元，能给我换成小面额纸币吗？",
+        "ko": "100달러 인출하고 싶은데, 작은 단위 지폐로 주실 수 있을까요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-r-5",
+      "en": "Sure thing! Here are five twenties.",
+      "spokenText": "Sure thing! Here are five twenties.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'd like to withdraw one hundred dollars - could I have smaller bills?\" (Cafes and small shops often turn down $100 bills, so asking for twenties or \"smaller bills\" at the bank counter is super handy.)",
+        "ja": "「I'd like to withdraw one hundred dollars - could I have smaller bills?」と言われたときの返事（カフェや小さなお店では100ドル札を断られることが多いため、銀行窓口で \"smaller bills\"（細かいお札）や20ドル札を頼んでおくと便利です。）",
+        "ne": "\"I'd like to withdraw one hundred dollars - could I have smaller bills?\" भन्दा फर्काउने जवाफ (साना पसल र क्याफेमा $१०० का नोट नचल्ने भएकाले बैंक काउन्टरमै \"smaller bills\" वा $२० का नोट माग्नु धेरै उपयोगी हुन्छ।)",
+        "zh": "当对方说“I'd like to withdraw one hundred dollars - could I have smaller bills?”时的回应（咖啡店和小商铺常拒收百元大钞，在银行柜台取钱时顺口要20美元或 \"smaller bills\" 非常实用。）",
+        "ko": "\"I'd like to withdraw one hundred dollars - could I have smaller bills?\"라고 말을 걸어왔을 때의 대답 (카페나 작은 매장에서는 100달러 지폐를 안 받는 곳이 많아 은행 창구에서 20달러권이나 \"smaller bills\"를 요청해 두면 편해요.)"
+      },
+      "meaning": {
+        "en": "Withdrawing cash in smaller bills",
+        "ja": "もちろんです！20ドル札5枚でお渡ししますね。",
+        "ne": "भइहाल्छ! ल बीस-बीस डलरका पाँचवटा नोट।",
+        "zh": "没问题！给您五张二十美元的。",
+        "ko": "그럼요! 20달러짜리 다섯 장 드릴게요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-r-5b",
+      "en": "Of course! Want all twenties, or some tens and fives too?",
+      "spokenText": "Of course! Want all twenties, or some tens and fives too?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'd like to withdraw one hundred dollars - could I have smaller bills?\" (Cafes and small shops often turn down $100 bills, so asking for twenties or \"smaller bills\" at the bank counter is super handy.)",
+        "ja": "「I'd like to withdraw one hundred dollars - could I have smaller bills?」と言われたときの返事（カフェや小さなお店では100ドル札を断られることが多いため、銀行窓口で \"smaller bills\"（細かいお札）や20ドル札を頼んでおくと便利です。）",
+        "ne": "\"I'd like to withdraw one hundred dollars - could I have smaller bills?\" भन्दा फर्काउने जवाफ (साना पसल र क्याफेमा $१०० का नोट नचल्ने भएकाले बैंक काउन्टरमै \"smaller bills\" वा $२० का नोट माग्नु धेरै उपयोगी हुन्छ।)",
+        "zh": "当对方说“I'd like to withdraw one hundred dollars - could I have smaller bills?”时的回应（咖啡店和小商铺常拒收百元大钞，在银行柜台取钱时顺口要20美元或 \"smaller bills\" 非常实用。）",
+        "ko": "\"I'd like to withdraw one hundred dollars - could I have smaller bills?\"라고 말을 걸어왔을 때의 대답 (카페나 작은 매장에서는 100달러 지폐를 안 받는 곳이 많아 은행 창구에서 20달러권이나 \"smaller bills\"를 요청해 두면 편해요.)"
+      },
+      "meaning": {
+        "en": "Withdrawing cash in smaller bills",
+        "ja": "もちろんです！すべて20ドル札になさいますか、それとも10ドル札や5ドル札も混ぜますか？",
+        "ne": "पक्कै मिल्छ! सबै २० डलरको नोट दिऊँ कि १० र ५ का नोट पनि मिसाइदिऊँ?",
+        "zh": "当然可以！全给您换20美元的，还是配几张10块和5块的？",
+        "ko": "물론이죠! 전부 20달러짜리로 드릴까요, 아니면 10달러나 5달러짜리도 섞어 드릴까요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-p-5",
+      "en": "Want to add a starter card to build your credit score?",
+      "spokenText": "Want to add a starter card to build your credit score?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure! Does this card have an annual fee or foreign transaction fees?",
+        "spokenText": "Sure! Does this card have an annual fee or foreign transaction fees?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "Checking credit card fees & setting up autopay - Setting autopay to the statement balance instead of the minimum payment builds your credit score with $0 in interest.",
+        "ja": "入門クレジットカードの年会費を確認し、全額自動引き落としを設定する（最低支払額ではなく請求額の全額（statement balance）を自動引き落としにすれば、利息ゼロでクレジットスコアが伸びます。）",
+        "ne": "क्रेडिट कार्डको शुल्क सोध्दै अटोपे सेट गर्दा (न्यूनतम भुक्तानीको सट्टा पूरा स्टेटमेन्ट ब्यालेन्स अटोपेमा राख्दा बिनाब्याज क्रेडिट स्कोर बढ्छ।)",
+        "zh": "确认信用卡费用并设置账单全额自动还款（把自动还款设成“账单全额”而非“最低还款额”，就能零利息稳步提升信用分。）",
+        "ko": "신용카드 연회비 묻고 청구 전액 자동이체 설정하기 (최소 금액 대신 청구 금액 전액(statement balance)으로 자동이체를 걸어 두면 이자 없이 신용점수를 키울 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking credit card fees & setting up autopay",
+        "ja": "クレジットスコアを育てるために入門用のクレジットカードも作りますか？",
+        "ne": "तपाईंको क्रेडिट स्कोर बढाउन सुरुवाती क्रेडिट कार्ड पनि बनाउने हो?",
+        "zh": "想顺便办张入门信用卡来累积信用分吗？",
+        "ko": "신용점수를 쌓기 위한 입문용 신용카드도 같이 만드시겠어요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-r-6",
+      "en": "Sure! Does this card have an annual fee or foreign transaction fees?",
+      "spokenText": "Sure! Does this card have an annual fee or foreign transaction fees?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "When someone says \"Want to add a starter card to build your credit score?\" (Setting autopay to the statement balance instead of the minimum payment builds your credit score with $0 in interest.)",
+        "ja": "「Want to add a starter card to build your credit score?」と言われたときの返事（最低支払額ではなく請求額の全額（statement balance）を自動引き落としにすれば、利息ゼロでクレジットスコアが伸びます。）",
+        "ne": "\"Want to add a starter card to build your credit score?\" भन्दा फर्काउने जवाफ (न्यूनतम भुक्तानीको सट्टा पूरा स्टेटमेन्ट ब्यालेन्स अटोपेमा राख्दा बिनाब्याज क्रेडिट स्कोर बढ्छ।)",
+        "zh": "当对方说“Want to add a starter card to build your credit score?”时的回应（把自动还款设成“账单全额”而非“最低还款额”，就能零利息稳步提升信用分。）",
+        "ko": "\"Want to add a starter card to build your credit score?\"라고 말을 걸어왔을 때의 대답 (최소 금액 대신 청구 금액 전액(statement balance)으로 자동이체를 걸어 두면 이자 없이 신용점수를 키울 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking credit card fees & setting up autopay",
+        "ja": "いいですね！このカードに年会費や海外事務手数料はありますか？",
+        "ne": "हुन्छ नि! यो कार्डमा वार्षिक शुल्क वा विदेशमा चलाउँदा लाग्ने शुल्क छ?",
+        "zh": "好呀！这张卡有年费或者境外交易手续费吗？",
+        "ko": "좋아요! 이 카드에 연회비나 해외 결제 수수료가 있나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-r-7",
+      "en": "I'll set up autopay for the full statement balance, not just the minimum payment.",
+      "spokenText": "I'll set up autopay for the full statement balance, not just the minimum payment.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Banking & Credit Basics",
+        "ja": "口座開設とクレジット",
+        "ne": "बैंक खाता र क्रेडिट",
+        "zh": "银行开户与信用基础",
+        "ko": "계좌 개설과 신용 관리"
+      },
+      "contextCue": {
+        "en": "When someone says \"Want to add a starter card to build your credit score?\" (Setting autopay to the statement balance instead of the minimum payment builds your credit score with $0 in interest.)",
+        "ja": "「Want to add a starter card to build your credit score?」と言われたときの返事（最低支払額ではなく請求額の全額（statement balance）を自動引き落としにすれば、利息ゼロでクレジットスコアが伸びます。）",
+        "ne": "\"Want to add a starter card to build your credit score?\" भन्दा फर्काउने जवाफ (न्यूनतम भुक्तानीको सट्टा पूरा स्टेटमेन्ट ब्यालेन्स अटोपेमा राख्दा बिनाब्याज क्रेडिट स्कोर बढ्छ।)",
+        "zh": "当对方说“Want to add a starter card to build your credit score?”时的回应（把自动还款设成“账单全额”而非“最低还款额”，就能零利息稳步提升信用分。）",
+        "ko": "\"Want to add a starter card to build your credit score?\"라고 말을 걸어왔을 때의 대답 (최소 금액 대신 청구 금액 전액(statement balance)으로 자동이체를 걸어 두면 이자 없이 신용점수를 키울 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking credit card fees & setting up autopay",
+        "ja": "最低支払額だけでなく、毎月請求確定額の全額で自動引き落としを設定しますね。",
+        "ne": "न्यूनतम रकम मात्र होइन, पूरा स्टेटमेन्ट ब्यालेन्स नै अटोपेमा राख्छु।",
+        "zh": "我会把自动还款设成每月还清账单全额，不只还最低额。",
+        "ko": "최소 납부액이 아니라 매달 청구 금액 전액으로 자동이체를 설정할게요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-p-6",
+      "en": "Hi, I'd like to cancel my subscription so it doesn't auto-renew.",
+      "spokenText": "Hi, I'd like to cancel my subscription so it doesn't auto renew.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I can help with that! Want to pause for a month or take 30% off instead?",
+        "spokenText": "I can help with that! Want to pause for a month or take thirty percent off instead?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Stopping Auto-Renew",
+        "ja": "自動更新の解約",
+        "ne": "अटो-रिन्यु रोक्ने",
+        "zh": "取消自动续费",
+        "ko": "자동 갱신 해지"
+      },
+      "contextCue": {
+        "en": "Canceling before auto-renew & checking terms - Clear, unmistakable wording on phone or live chat so they can't claim you only asked about options.",
+        "ja": "自動更新前に解約を伝え、プランの解約条件を確認する（電話でもチャットでも誤解の余地がないはっきりした言い方なので、スムーズに解約手続きに入れます。）",
+        "ne": "अटो-रिन्यु हुनुअघि रद्द गर्दा र सर्तहरू सोध्दा (फोन वा च्याटमा कुनै दोधार नहुने गरी स्पष्टसँग भनिने वाक्य हो।)",
+        "zh": "在自动续费前提出取消并询问退订条件（无论电话还是在线客服，这样说都清晰明确，客服不会误以为你只是咨询。）",
+        "ko": "자동 갱신 전 구독 해지 요청하고 해지 조건 확인하기 (전화나 채팅 상담에서 오해의 여지 없이 분명하게 해지 의사를 밝히는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Canceling before auto-renew & checking terms",
+        "ja": "こんにちは。自動更新されないようにサブスクリプションを解約したいのですが。",
+        "ne": "नमस्ते, अटो-रिन्यु नहोस् भनेर म मेरो सब्स्क्रिप्सन रद्द गर्न चाहन्छु।",
+        "zh": "你好，我想取消订阅，免得它自动续费。",
+        "ko": "안녕하세요, 자동 갱신되지 않도록 구독을 해지하고 싶어요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 81,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l54-p-7",
+      "en": "What are the cancellation conditions for this plan?",
+      "spokenText": "What are the cancellation conditions for this plan?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I can help with that! Want to pause for a month or take 30% off instead?",
+        "spokenText": "I can help with that! Want to pause for a month or take thirty percent off instead?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Stopping Auto-Renew",
+        "ja": "自動更新の解約",
+        "ne": "अटो-रिन्यु रोक्ने",
+        "zh": "取消自动续费",
+        "ko": "자동 갱신 해지"
+      },
+      "contextCue": {
+        "en": "Canceling before auto-renew & checking terms - Clear, unmistakable wording on phone or live chat so they can't claim you only asked about options.",
+        "ja": "自動更新前に解約を伝え、プランの解約条件を確認する（電話でもチャットでも誤解の余地がないはっきりした言い方なので、スムーズに解約手続きに入れます。）",
+        "ne": "अटो-रिन्यु हुनुअघि रद्द गर्दा र सर्तहरू सोध्दा (फोन वा च्याटमा कुनै दोधार नहुने गरी स्पष्टसँग भनिने वाक्य हो।)",
+        "zh": "在自动续费前提出取消并询问退订条件（无论电话还是在线客服，这样说都清晰明确，客服不会误以为你只是咨询。）",
+        "ko": "자동 갱신 전 구독 해지 요청하고 해지 조건 확인하기 (전화나 채팅 상담에서 오해의 여지 없이 분명하게 해지 의사를 밝히는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Canceling before auto-renew & checking terms",
+        "ja": "このプランの解約条件はどうなっていますか？",
+        "ne": "यो प्लान रद्द गर्ने सर्तहरू के-के छन्?",
+        "zh": "请问这个套餐的取消条件是什么？",
+        "ko": "이 요금제의 해지 조건은 어떻게 되나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 82,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l54-r-8-chunk1",
+      "en": "I can help with that!",
+      "spokenText": "I can help with that!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Stopping Auto-Renew",
+        "ja": "自動更新の解約",
+        "ne": "अटो-रिन्यु रोक्ने",
+        "zh": "取消自动续费",
+        "ko": "자동 갱신 해지"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi, I'd like to cancel my subscription so it doesn't auto-renew.\" (Clear, unmistakable wording on phone or live chat so they can't claim you only asked about options.)",
+        "ja": "「Hi, I'd like to cancel my subscription so it doesn't auto-renew.」と言われたときの返事（電話でもチャットでも誤解の余地がないはっきりした言い方なので、スムーズに解約手続きに入れます。）",
+        "ne": "\"Hi, I'd like to cancel my subscription so it doesn't auto-renew.\" भन्दा फर्काउने जवाफ (फोन वा च्याटमा कुनै दोधार नहुने गरी स्पष्टसँग भनिने वाक्य हो।)",
+        "zh": "当对方说“Hi, I'd like to cancel my subscription so it doesn't auto-renew.”时的回应（无论电话还是在线客服，这样说都清晰明确，客服不会误以为你只是咨询。）",
+        "ko": "\"Hi, I'd like to cancel my subscription so it doesn't auto-renew.\"라고 말을 걸어왔을 때의 대답 (전화나 채팅 상담에서 오해의 여지 없이 분명하게 해지 의사를 밝히는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Canceling before auto-renew & checking terms",
+        "ja": "承知しました！代わりに1か月休会するか、30%オフプランはいかがですか？",
+        "ne": "म सहयोग गर्छु नि! बरु एक महिना पज गर्ने कि, ३०% छुट लिने हो?",
+        "zh": "我可以帮您处理！不过要不要先暂停一个月，或者领个七折优惠？",
+        "ko": "도와드릴게요! 대신 한 달 일시정지하시거나 30% 할인을 받아 보시겠어요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 83,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l54-r-8-chunk2",
+      "en": "Want to pause for a month or take 30% off instead?",
+      "spokenText": "Want to pause for a month or take 30% off instead?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Stopping Auto-Renew",
+        "ja": "自動更新の解約",
+        "ne": "अटो-रिन्यु रोक्ने",
+        "zh": "取消自动续费",
+        "ko": "자동 갱신 해지"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi, I'd like to cancel my subscription so it doesn't auto-renew.\" (Clear, unmistakable wording on phone or live chat so they can't claim you only asked about options.)",
+        "ja": "「Hi, I'd like to cancel my subscription so it doesn't auto-renew.」と言われたときの返事（電話でもチャットでも誤解の余地がないはっきりした言い方なので、スムーズに解約手続きに入れます。）",
+        "ne": "\"Hi, I'd like to cancel my subscription so it doesn't auto-renew.\" भन्दा फर्काउने जवाफ (फोन वा च्याटमा कुनै दोधार नहुने गरी स्पष्टसँग भनिने वाक्य हो।)",
+        "zh": "当对方说“Hi, I'd like to cancel my subscription so it doesn't auto-renew.”时的回应（无论电话还是在线客服，这样说都清晰明确，客服不会误以为你只是咨询。）",
+        "ko": "\"Hi, I'd like to cancel my subscription so it doesn't auto-renew.\"라고 말을 걸어왔을 때의 대답 (전화나 채팅 상담에서 오해의 여지 없이 분명하게 해지 의사를 밝히는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Canceling before auto-renew & checking terms",
+        "ja": "承知しました！代わりに1か月休会するか、30%オフプランはいかがですか？",
+        "ne": "म सहयोग गर्छु नि! बरु एक महिना पज गर्ने कि, ३०% छुट लिने हो?",
+        "zh": "我可以帮您处理！不过要不要先暂停一个月，或者领个七折优惠？",
+        "ko": "도와드릴게요! 대신 한 달 일시정지하시거나 30% 할인을 받아 보시겠어요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 84,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l54-r-9",
+      "en": "You can cancel anytime before your billing date with no penalty.",
+      "spokenText": "You can cancel anytime before your billing date with no penalty.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Stopping Auto-Renew",
+        "ja": "自動更新の解約",
+        "ne": "अटो-रिन्यु रोक्ने",
+        "zh": "取消自动续费",
+        "ko": "자동 갱신 해지"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi, I'd like to cancel my subscription so it doesn't auto-renew.\" (Clear, unmistakable wording on phone or live chat so they can't claim you only asked about options.)",
+        "ja": "「Hi, I'd like to cancel my subscription so it doesn't auto-renew.」と言われたときの返事（電話でもチャットでも誤解の余地がないはっきりした言い方なので、スムーズに解約手続きに入れます。）",
+        "ne": "\"Hi, I'd like to cancel my subscription so it doesn't auto-renew.\" भन्दा फर्काउने जवाफ (फोन वा च्याटमा कुनै दोधार नहुने गरी स्पष्टसँग भनिने वाक्य हो।)",
+        "zh": "当对方说“Hi, I'd like to cancel my subscription so it doesn't auto-renew.”时的回应（无论电话还是在线客服，这样说都清晰明确，客服不会误以为你只是咨询。）",
+        "ko": "\"Hi, I'd like to cancel my subscription so it doesn't auto-renew.\"라고 말을 걸어왔을 때의 대답 (전화나 채팅 상담에서 오해의 여지 없이 분명하게 해지 의사를 밝히는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Canceling before auto-renew & checking terms",
+        "ja": "請求日前であれば、違約金なしでいつでも解約できますよ。",
+        "ne": "बिल काटिने मितिअघि जुनसुकै बेला बिनाजरिवाना रद्द गर्न मिल्छ।",
+        "zh": "只要在扣款日前，您随时可以免费取消，没有违约金。",
+        "ko": "결제일 전이라면 위약금 없이 언제든 해지하실 수 있어요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-p-8",
+      "en": "I appreciate the offer, I really just need to cancel today.",
+      "spokenText": "I appreciate the offer, I really just need to cancel today.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "All canceled! I just sent your email confirmation over.",
+        "spokenText": "All canceled! I just sent your email confirmation over."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Stopping Auto-Renew",
+        "ja": "自動更新の解約",
+        "ne": "अटो-रिन्यु रोक्ने",
+        "zh": "取消自动续费",
+        "ko": "자동 갱신 해지"
+      },
+      "contextCue": {
+        "en": "Declining pause or discount offers & getting email proof - Pausing often resumes billing next month, so ask to cancel completely and keep your confirmation email.",
+        "ja": "休会・割引オファーを丁寧に断り、完全解約と確認メールをもらう（「一時停止」は翌月また課金が再開するため、はっきり cancel completely と伝えてメールで証拠を残しましょう。）",
+        "ne": "पज वा छुटको अफर नकार्दै पूर्ण रद्द र इमेल प्रमाण माग्दा (पज मात्र गर्दा अर्को महिना फेरि पैसा काटिने हुनाले पूरै रद्द गर्न भन्नुस् र इमेल प्रमाण राख्नुस्।)",
+        "zh": "礼貌拒绝暂停或打折挽留，坚持彻底退订并要确认邮件（暂停会员往往下个月又会自动恢复扣费，务必明确说出彻底取消并保存确认邮件。）",
+        "ko": "일시정지·할인 거절하고 완전 해지 및 확인 이메일 받기 (일시정지는 다음 달에 다시 결제되므로 완전히 해지하겠다고 분명히 말하고 확인 메일을 꼭 받아 두세요.)"
+      },
+      "meaning": {
+        "en": "Declining pause or discount offers & getting email proof",
+        "ja": "ご提案ありがとうございます。ただ、今日は本当に解約だけしたいんです。",
+        "ne": "अफरको लागि धन्यवाद, तर मलाई आज साँच्चै रद्द नै गर्नु छ।",
+        "zh": "谢谢你的优惠提议，但我今天确实只需要取消。",
+        "ko": "제안해 주신 건 감사하지만, 오늘은 꼭 해지해야 해서요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-p-9",
+      "en": "Instead of pausing, I'd like to cancel completely - could you send an email confirmation?",
+      "spokenText": "Instead of pausing, I'd like to cancel completely, could you send an email confirmation?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "All canceled! I just sent your email confirmation over.",
+        "spokenText": "All canceled! I just sent your email confirmation over."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Stopping Auto-Renew",
+        "ja": "自動更新の解約",
+        "ne": "अटो-रिन्यु रोक्ने",
+        "zh": "取消自动续费",
+        "ko": "자동 갱신 해지"
+      },
+      "contextCue": {
+        "en": "Declining pause or discount offers & getting email proof - Pausing often resumes billing next month, so ask to cancel completely and keep your confirmation email.",
+        "ja": "休会・割引オファーを丁寧に断り、完全解約と確認メールをもらう（「一時停止」は翌月また課金が再開するため、はっきり cancel completely と伝えてメールで証拠を残しましょう。）",
+        "ne": "पज वा छुटको अफर नकार्दै पूर्ण रद्द र इमेल प्रमाण माग्दा (पज मात्र गर्दा अर्को महिना फेरि पैसा काटिने हुनाले पूरै रद्द गर्न भन्नुस् र इमेल प्रमाण राख्नुस्।)",
+        "zh": "礼貌拒绝暂停或打折挽留，坚持彻底退订并要确认邮件（暂停会员往往下个月又会自动恢复扣费，务必明确说出彻底取消并保存确认邮件。）",
+        "ko": "일시정지·할인 거절하고 완전 해지 및 확인 이메일 받기 (일시정지는 다음 달에 다시 결제되므로 완전히 해지하겠다고 분명히 말하고 확인 메일을 꼭 받아 두세요.)"
+      },
+      "meaning": {
+        "en": "Declining pause or discount offers & getting email proof",
+        "ja": "一時停止ではなく完全に解約したいです。完了したら確認メールを送っていただけますか？",
+        "ne": "पज गर्नुको सट्टा म आज पूरै रद्द गर्न चाहन्छु - के इमेल कन्फर्मेसन पठाउन मिल्छ?",
+        "zh": "不用暂停了，我想彻底取消，能给我发一封确认邮件吗？",
+        "ko": "일시정지 말고 완전히 해지하고 싶어요. 확인 이메일 보내 주실 수 있나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-r-10",
+      "en": "All canceled! I just sent your email confirmation over.",
+      "spokenText": "All canceled! I just sent your email confirmation over.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Stopping Auto-Renew",
+        "ja": "自動更新の解約",
+        "ne": "अटो-रिन्यु रोक्ने",
+        "zh": "取消自动续费",
+        "ko": "자동 갱신 해지"
+      },
+      "contextCue": {
+        "en": "When someone says \"I appreciate the offer, I really just need to cancel today.\" (Pausing often resumes billing next month, so ask to cancel completely and keep your confirmation email.)",
+        "ja": "「I appreciate the offer, I really just need to cancel today.」と言われたときの返事（「一時停止」は翌月また課金が再開するため、はっきり cancel completely と伝えてメールで証拠を残しましょう。）",
+        "ne": "\"I appreciate the offer, I really just need to cancel today.\" भन्दा फर्काउने जवाफ (पज मात्र गर्दा अर्को महिना फेरि पैसा काटिने हुनाले पूरै रद्द गर्न भन्नुस् र इमेल प्रमाण राख्नुस्।)",
+        "zh": "当对方说“I appreciate the offer, I really just need to cancel today.”时的回应（暂停会员往往下个月又会自动恢复扣费，务必明确说出彻底取消并保存确认邮件。）",
+        "ko": "\"I appreciate the offer, I really just need to cancel today.\"라고 말을 걸어왔을 때의 대답 (일시정지는 다음 달에 다시 결제되므로 완전히 해지하겠다고 분명히 말하고 확인 메일을 꼭 받아 두세요.)"
+      },
+      "meaning": {
+        "en": "Declining pause or discount offers & getting email proof",
+        "ja": "解約完了しました！確認メールを今お送りしましたよ。",
+        "ne": "रद्द भइसक्यो! मैले भर्खरै कन्फर्मेसन इमेल पठाइदिएकी छु।",
+        "zh": "已经办好取消了！确认邮件刚发到你邮箱。",
+        "ko": "해지 완료되었습니다! 방금 확인 이메일 보내 드렸어요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-p-10",
+      "en": "My trial just renewed today - could I get a refund?",
+      "spokenText": "My trial just renewed today, could I get a refund?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Since it just charged today, I've canceled it and issued a full refund.",
+        "spokenText": "Since it just charged today, I've canceled it and issued a full refund."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Stopping Auto-Renew",
+        "ja": "自動更新の解約",
+        "ne": "अटो-रिन्यु रोक्ने",
+        "zh": "取消自动续费",
+        "ko": "자동 갱신 해지"
+      },
+      "contextCue": {
+        "en": "Asking for a same-day refund on an accidental renewal - Most apps refund an accidental renewal if you reach out the same day before using the service.",
+        "ja": "無料体験などがうっかり自動更新された当日に返金をお願いする（うっかり自動更新されてしまっても、当日のうちにすぐ連絡すれば返金に応じてもらえることがよくあります。）",
+        "ne": "आजै झुक्किएर रिन्यु भएको बिलको रिफन्ड माग्दा (फ्री ट्रायल झुक्किएर नवीकरण भए पनि सोही दिन तुरुन्त सम्पर्क गर्दा प्रायः रिफन्ड पाइन्छ।)",
+        "zh": "自动续费扣款当天联系申请退款（就算不小心刚扣了续费，只要当天立刻联系客服且未使用，通常都能退回。）",
+        "ko": "당일 자동 갱신 결제 건 환불 요청하기 (실수로 자동 갱신됐더라도 당일에 바로 연락하면 대부분 환불해 주는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Asking for a same-day refund on an accidental renewal",
+        "ja": "無料体験が今日ちょうど更新されてしまったのですが、返金してもらえますか？",
+        "ne": "मेरो ट्रायल आजै रिन्यु भएछ - के म रिफन्ड पाउन सक्छु?",
+        "zh": "我的试用期今天刚自动续费了，能帮我退个款吗？",
+        "ko": "체험판이 오늘 막 자동 결제됐는데, 환불받을 수 있을까요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-r-11",
+      "en": "Since it just charged today, I've canceled it and issued a full refund.",
+      "spokenText": "Since it just charged today, I've canceled it and issued a full refund.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Stopping Auto-Renew",
+        "ja": "自動更新の解約",
+        "ne": "अटो-रिन्यु रोक्ने",
+        "zh": "取消自动续费",
+        "ko": "자동 갱신 해지"
+      },
+      "contextCue": {
+        "en": "When someone says \"My trial just renewed today - could I get a refund?\" (Most apps refund an accidental renewal if you reach out the same day before using the service.)",
+        "ja": "「My trial just renewed today - could I get a refund?」と言われたときの返事（うっかり自動更新されてしまっても、当日のうちにすぐ連絡すれば返金に応じてもらえることがよくあります。）",
+        "ne": "\"My trial just renewed today - could I get a refund?\" भन्दा फर्काउने जवाफ (फ्री ट्रायल झुक्किएर नवीकरण भए पनि सोही दिन तुरुन्त सम्पर्क गर्दा प्रायः रिफन्ड पाइन्छ।)",
+        "zh": "当对方说“My trial just renewed today - could I get a refund?”时的回应（就算不小心刚扣了续费，只要当天立刻联系客服且未使用，通常都能退回。）",
+        "ko": "\"My trial just renewed today - could I get a refund?\"라고 말을 걸어왔을 때의 대답 (실수로 자동 갱신됐더라도 당일에 바로 연락하면 대부분 환불해 주는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Asking for a same-day refund on an accidental renewal",
+        "ja": "本日課金されたばかりですので、解約して全額返金の手続きをしました。",
+        "ne": "आजै मात्र काटिएको हुनाले मैले रद्द गरी पूरा रकम रिफन्ड गरिदिएको छु।",
+        "zh": "因为今天刚扣款，我已帮您取消并办理全额退款。",
+        "ko": "오늘 막 결제된 건이라 바로 해지하고 전액 환불 처리해 드렸어요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l54-r-12",
+      "en": "I stopped future renewals, though charges from today aren't refundable.",
+      "spokenText": "I stopped future renewals, though charges from today aren't refundable.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Stopping Auto-Renew",
+        "ja": "自動更新の解約",
+        "ne": "अटो-रिन्यु रोक्ने",
+        "zh": "取消自动续费",
+        "ko": "자동 갱신 해지"
+      },
+      "contextCue": {
+        "en": "When someone says \"My trial just renewed today - could I get a refund?\" (Most apps refund an accidental renewal if you reach out the same day before using the service.)",
+        "ja": "「My trial just renewed today - could I get a refund?」と言われたときの返事（うっかり自動更新されてしまっても、当日のうちにすぐ連絡すれば返金に応じてもらえることがよくあります。）",
+        "ne": "\"My trial just renewed today - could I get a refund?\" भन्दा फर्काउने जवाफ (फ्री ट्रायल झुक्किएर नवीकरण भए पनि सोही दिन तुरुन्त सम्पर्क गर्दा प्रायः रिफन्ड पाइन्छ।)",
+        "zh": "当对方说“My trial just renewed today - could I get a refund?”时的回应（就算不小心刚扣了续费，只要当天立刻联系客服且未使用，通常都能退回。）",
+        "ko": "\"My trial just renewed today - could I get a refund?\"라고 말을 걸어왔을 때의 대답 (실수로 자동 갱신됐더라도 당일에 바로 연락하면 대부분 환불해 주는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Asking for a same-day refund on an accidental renewal",
+        "ja": "次回以降の自動更新は止めましたが、本日分の返金は対象外となります。",
+        "ne": "भविष्यको अटो-रिन्यु चाहिँ रोकिदिएँ, तर आज काटिएको रकम फिर्ता मिल्दैन।",
+        "zh": "已为您关闭后续自动续费，不过今天这笔扣费无法退还。",
+        "ko": "다음 달부터 자동 갱신은 막아 드렸지만, 오늘 결제분은 환불이 어렵습니다."
+      },
+      "scene": "bank-post-desk",
+      "seed": 91,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l54-q1",
+      "prompt": {
+        "en": "You sit down at a bank branch and the banker asks, \"Are you looking to open a checking account, savings, or both today?\" You want an everyday account without paying monthly fees. What do you say?",
+        "ja": "銀行の窓口に座ると、担当者から「Are you looking to open a checking account, savings, or both today?」と聞かれました。毎月の手数料がかからない日常用の口座を作りたいとき何と言いますか？",
+        "ne": "बैंकमा बस्दा कर्मचारीले \"Are you looking to open a checking account, savings, or both today?\" सोधे। मासिक शुल्क नलाग्ने दैनिक खाता खोल्न के भन्नुहुन्छ?",
+        "zh": "你在银行柜台坐下，职员问：“Are you looking to open a checking account, savings, or both today?” 你想开一个不收月费的日常账户，怎么回答？",
+        "ko": "은행 창구에 앉았더니 직원이 \"Are you looking to open a checking account, savings, or both today?\"라고 물어요. 월 수수료 없는 일상 입출금 계좌를 열고 싶다면 뭐라고 할까요?"
+      },
+      "options": [
+        "I want to pause my membership for a month.",
+        "Give me a credit score with zero balance.",
+        "Mostly a checking account with no monthly fee.",
+        "Could you send me an email confirmation once it's canceled?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Specifying \"a checking account with no monthly fee\" upfront steers the banker directly toward fee-free account options.",
+        "ja": "最初に「a checking account with no monthly fee」と伝えることで、維持費のかからないプランをすぐ案内してもらえます。",
+        "ne": "सुरुमै \"a checking account with no monthly fee\" भन्दा कर्मचारीले सीधै शुल्क नलाग्ने खाताको विकल्प देखाउँछन्।",
+        "zh": "一开口就说明想要“a checking account with no monthly fee”，能让银行职员直接为你匹配免管理费的账户。",
+        "ko": "처음부터 \"a checking account with no monthly fee\"라고 말하면 수수료 없는 계좌 상품으로 바로 안내받을 수 있어요."
+      }
+    },
+    {
+      "id": "l54-q2",
+      "prompt": {
+        "en": "Your new employer's payroll form asks for two bank numbers so they can deposit your paycheck electronically, and you can't find them in your banking app. What do you ask?",
+        "ja": "新しい職場の給与振込フォームで2つの番号の入力を求められましたが、銀行アプリのどこにあるかわかりません。何と聞きますか？",
+        "ne": "नयाँ अफिसमा तलब जम्मा गर्न बैंकका दुईवटा नम्बर मागिएको छ तर एपमा भेटाउनुभएन। के सोध्नुहुन्छ?",
+        "zh": "新公司的发薪表格需要填两个银行号码来办工资直存，你在手机银行里没找到，该怎么问？",
+        "ko": "새 직장 급여 신청서에 전자 입금용 은행 번호 두 개를 적어야 하는데 앱에서 찾기 어려워요. 뭐라고 물어볼까요?"
+      },
+      "options": [
+        "Where can I find my routing number and account number in the app?",
+        "Does this card have foreign transaction fees?",
+        "No thanks, I just want to cancel before it auto-renews.",
+        "What are the last four digits of my statement balance?"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Direct deposit and online rent portals always pair your bank's 9-digit \"routing number\" with your personal \"account number.\"",
+        "ja": "給与振込や家賃引き落としには、銀行を識別する9桁の「routing number」と個人の「account number」のセットが必ず使われます。",
+        "ne": "तलब वा घरभाडाको बैंक ट्रान्सफरका लागि सधैं बैंकको ९ अंकको \"routing number\" र तपाईंको \"account number\" चाहिन्छ।",
+        "zh": "工资直存和交房租固定需要用到9位银行路由号（routing number）和个人账号（account number）。",
+        "ko": "급여 입금과 월세 납부에는 항상 은행 식별 코드인 \"routing number\"와 개인 \"account number\" 두 가지가 필요해요."
+      }
+    },
+    {
+      "id": "l54-q3",
+      "prompt": {
+        "en": "You just got your first starter credit card and want to build your credit score while paying $0 in interest. How should you set up autopay?",
+        "ja": "初めてのクレジットカードを作りました。利息を1セントも払わずにクレジットスコアを育てたいとき、自動引き落としはどう設定しますか？",
+        "ne": "भर्खरै पहिलो क्रेडिट कार्ड लिँदा एक रुपैयाँ पनि ब्याज नतिरी क्रेडिट स्कोर बढाउन अटोपे कसरी सेट गर्नुहुन्छ?",
+        "zh": "你刚拿到第一张入门信用卡，想在不付一分钱利息的前提下积累信用分，应该怎么设置自动还款？",
+        "ko": "첫 입문용 신용카드를 발급받았어요. 이자를 한 푼도 내지 않으면서 신용점수를 쌓으려면 자동이체를 어떻게 설정해야 할까요?"
+      },
+      "options": [
+        "Set autopay to the $25 minimum payment only.",
+        "Turn off autopay and wait until next year.",
+        "Switch to an annual plan at 30% off.",
+        "I'll set up autopay for the full statement balance every month."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Paying only the minimum triggers steep interest, whereas paying the full \"statement balance\" on autopay builds your credit score for free.",
+        "ja": "最低支払額（minimum payment）だけにすると高い利息がつきますが、「statement balance（請求確定額の全額）」を自動引き落としにすれば利息ゼロでスコアが上がります。",
+        "ne": "न्यूनतम रकम मात्र तिर्दा चर्को ब्याज लाग्छ, तर पूरा \"statement balance\" लाई अटोपेमा राख्दा बिनाब्याज क्रेडिट स्कोर बढ्छ।",
+        "zh": "只还最低还款额会产生高额利息，设置按“statement balance”（账单全额）自动还款才能零利息涨信用分。",
+        "ko": "최소 금액만 내면 높은 이자가 붙지만, \"statement balance\"(청구 금액 전액)로 자동이체를 걸어 두면 이자 없이 신용점수를 올릴 수 있어요."
+      }
+    },
+    {
+      "id": "l54-q4",
+      "prompt": {
+        "en": "You ask to cancel an app membership, and the support agent replies, \"Do you want to pause your membership for a month instead of canceling?\" How do you politely hold firm?",
+        "ja": "アプリの有料会員を解約しようとしたら、担当者から「Do you want to pause your membership for a month instead of canceling?」と言われました。丁寧かつきっぱり断るには何と言いますか？",
+        "ne": "एपको मेम्बरसिप बन्द गर्न खोज्दा कस्टमर केयरले \"Do you want to pause your membership for a month instead of canceling?\" भन्यो। नम्र तर दृढ भएर कसरी अस्वीकार गर्नुहुन्छ?",
+        "zh": "你想退订某个App会员，客服问：“Do you want to pause your membership for a month instead of canceling?” 怎么礼貌但坚定地拒绝？",
+        "ko": "앱 멤버십 해지를 요청했더니 상담원이 \"Do you want to pause your membership for a month instead of canceling?\"라고 해요. 정중하면서도 단호하게 거절하려면요?"
+      },
+      "options": [
+        "Okay, pause it forever and charge me.",
+        "I appreciate it, I'd like to go ahead and cancel completely.",
+        "Is there a monthly maintenance fee on my checking account?",
+        "Stop talking and delete my profile."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"I appreciate it, I'd like to go ahead and cancel completely\" stays warm and polite while leaving zero room for a temporary freeze.",
+        "ja": "「I appreciate it」と一度受け止めつつ「cancel completely」と伝えることで、感じよく引き止めを断れます。",
+        "ne": "\"I appreciate it\" भन्दै \"cancel completely\" भन्नाले शिष्टता नगुमाई पज गर्ने प्रस्तावलाई स्पष्ट रूपमा बन्द गर्छ।",
+        "zh": "先说一句“I appreciate it”，再明确要求“cancel completely”，既礼貌又不给客服留模糊空间。",
+        "ko": "\"I appreciate it\"으로 예의를 갖추면서도 \"cancel completely\"라고 못 박아 일시 정지 유도를 깔끔하게 거절할 수 있어요."
+      }
+    },
+    {
+      "id": "l54-q5",
+      "prompt": {
+        "en": "A gym receptionist tells you they just canceled your membership in the computer. What smart follow-up protects you in case you still get billed next month?",
+        "ja": "ジムの受付スタッフが「パソコンで解約処理をしておきました」と言いました。来月誤って請求されたときに備えて、何をお願いしておきますか？",
+        "ne": "जिमको रिसेप्सनिस्टले कम्प्युटरबाट मेम्बरसिप रद्द गरिदिएँ भने। अर्को महिना झुक्किएर पैसा काटिएमा जोगिन के माग्नु बुद्धिमानी हुन्छ?",
+        "zh": "健身房前台说已经在电脑上帮你取消会员了。为了防止下个月还是被误扣费，最好追问哪句话？",
+        "ko": "헬스장 직원이 컴퓨터로 해지 처리를 끝냈다고 말해요. 혹시 다음 달에 잘못 결제될 경우를 대비해 어떤 말을 덧붙일까요?"
+      },
+      "options": [
+        "Did you want to set up direct deposit?",
+        "Does this card have an annual fee?",
+        "Could you send me an email confirmation once it's canceled?",
+        "Give me your routing number right now."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Having an email confirmation gives you instant written proof if a subscription accidentally charges you again.",
+        "ja": "確認メール（email confirmation）をもらっておけば、万が一翌月も引き落とされた際にすぐ返金してもらえる証拠になります。",
+        "ne": "इमेल कन्फर्मेसन लिइराख्दा पछि झुक्किएर फेरि शुल्क काटिएमा पैसा फिर्ता माग्ने बलियो लिखित प्रमाण रहन्छ।",
+        "zh": "要一封取消确认邮件（email confirmation），万一下个月被误扣款，立刻就有书面凭证要求退款。",
+        "ko": "해지 확인 이메일을 받아 두면 나중에 실수로 요금이 다시 청구되더라도 바로 환불받을 수 있는 확실한 근거가 돼요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 53,
+    "title": "Tap-to-Pay, Sales Tax & Splitting with Venmo/Zelle",
+    "localizedTitle": {
+      "en": "Tap-to-Pay, Sales Tax & Splitting with Venmo/Zelle",
+      "ja": "タッチ決済・売上税・VenmoやZelleでの割り勘",
+      "ne": "ट्याप-टु-पे, सेल्स ट्याक्स र Venmo/Zelle बाट बिल बाँड्ने तरिका",
+      "zh": "感应支付、消费税与用Venmo/ZelleAA制分账",
+      "ko": "탭 결제, 소비세, 그리고 Venmo·Zelle 정산하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 55,
+    "title": "Billing Mistakes, Fraud Alerts & Disputing Charges",
+    "localizedTitle": {
+      "en": "Billing Mistakes, Fraud Alerts & Disputing Charges",
+      "ja": "二重請求・不正利用アラート・チャージバック",
+      "ne": "बिलको गल्ती, फ्रड अलर्ट र गलत शुल्कको उजुरी",
+      "zh": "账单出错、盗刷警报与消费争议申诉",
+      "ko": "중복 결제, 부정 사용 알림 및 결제 이의 신청"
+    }
+  }
+}

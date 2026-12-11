@@ -1,0 +1,2765 @@
+{
+  "lessonNumber": 89,
+  "slug": "crisp-status-updates-and-flagging-blockers-early",
+  "title": "Crisp Status Updates & Flagging Blockers Early",
+  "localizedTitle": {
+    "en": "Crisp Status Updates & Flagging Blockers Early",
+    "ja": "簡潔な進捗報告とブロッカーの早期共有",
+    "ne": "छरितो प्रगति विवरण र अवरोधको समयमै जानकारी",
+    "zh": "简明同步进度与尽早预警卡点",
+    "ko": "간결한 진행 상황 공유와 병목 요인 미리 알리기"
+  },
+  "unitRoman": "III",
+  "unitTitle": "Learning & Work",
+  "localizedUnitTitle": {
+    "en": "Learning & Work",
+    "ja": "学びの場と職場のコミュニケーション",
+    "ne": "अध्ययन र कार्यस्थलको संवाद",
+    "zh": "校园学习与职场沟通",
+    "ko": "캠퍼스 생활과 직장 커뮤니케이션"
+  },
+  "subunitLetter": "C",
+  "subunitTitle": "Daily Execution: Tasks, Updates & Pushing Back",
+  "localizedSubunitTitle": {
+    "en": "Daily Execution: Tasks, Updates & Pushing Back",
+    "ja": "日々の業務推進・進捗共有・無理のない調整",
+    "ne": "दैनिक कामको स्पष्टता, प्रगति विवरण र कार्यभार व्यवस्थापन",
+    "zh": "日常工作推进：确认需求、同步进度与合理婉拒",
+    "ko": "일일 업무 조율 · 진행 공유 · 우선순위 협의"
+  },
+  "goal": {
+    "en": "Deliver crisp 20-second standup updates, flag blockers early with a calm heads-up, and offer clear timeline options.",
+    "ja": "朝会で20秒の簡潔な進捗報告をし、作業が止まりそうなときは早めに落ち着いた「Heads up」を出して代替案を提案できるようになる。",
+    "ne": "दैनिक स्ट्यान्डअपमा २० सेकेन्डको छरितो अपडेट दिन, काम अड्किएमा समयमै शान्तपूर्वक जानकारी गराउन र स्पष्ट विकल्पहरू दिन सिक्नुहोस्।",
+    "zh": "在每日站会做20秒简明进度同步，遇到阻碍时提前发出冷静预警，并给出清晰的备选方案。",
+    "ko": "일일 스탠드업에서 20초 만에 핵심 진행 상황을 공유하고, 막히는 부분이 생기면 미리 차분하게 알리며 대안 일정을 제시하는 법을 익혀요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Daily team check-ins drag when people ramble, yet staying completely silent when you are stuck on another team's approval turns a small delay into a Friday-afternoon crisis. Delivering crisp 20-second updates and flagging blockers a day or two early makes you the teammate everyone trusts.",
+        "ja": "毎日の定例チェックインは話が長引くとダレてしまいますが、逆に他チームの承認待ちで止まっているのを黙ったままにすると、小さな遅れが金曜夕方の大問題に変わってしまいます。20秒で端的に進捗を伝え、ブロッカーを1〜2日早めに共有できれば、周囲から厚く信頼されるメンバーになれます。",
+        "ne": "दैनिक टिम चेक-इनमा लामो भूमिका बाँध्दा बैठक झ्याउलाग्दो हुन्छ, तर अर्को टिमको स्वीकृति कुर्दा काम अड्किएको कुरा चुपचाप राख्यो भने सानो ढिलाइ शुक्रबार साँझको ठूलो संकट बन्न पुग्छ। २० सेकेन्डको छरितो अपडेट दिने र काम रोकिने अवस्था एक-दुई दिनअगाडि नै बताउने बानीले तपाईंलाई सबैले भर गर्ने सहकर्मी बनाउँछ।",
+        "zh": "每天的团队例会如果有人长篇大论就会很拖沓；可要是卡在跨部门审批上却一声不吭，小延误到了周五下午就会变成大危机。用20秒干净利落地同步进度、提前一两天预警卡点，会让你成为大家最放心的队友。",
+        "ko": "매일 하는 팀 체크인에서 말이 길어지면 회의가 늘어지지만, 반대로 다른 팀 승인을 기다리느라 막혀 있는데도 입을 다물고 있으면 작은 지연이 금요일 오후의 큰 사고로 번져요. 20초 안에 깔끔하게 현황을 공유하고 막힌 부분을 하루이틀 일찍 알리면 모두가 믿고 일하는 동료가 될 수 있어요."
+      }
+    ],
+    "scene": "meeting-board",
+    "sceneFraming": "spot",
+    "seed": 89
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Status, Blockers & Alignment Words",
+        "ja": "進捗状況・ブロッカー＆連携ワード",
+        "ne": "प्रगति, अवरोध र सहकार्य शब्दहरू",
+        "zh": "进度状态、卡点与协同词汇",
+        "ko": "진행 상황 · 병목 · 협업 필수 단어"
+      },
+      "shortTitle": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "lead": {
+        "en": "Scan progress terms and team alignment phrases before giving your morning standup or flagging a risky deadline.",
+        "ja": "朝会で進捗を報告したり納期リスクを共有したりする前に、ステータス表現とチーム連携の基本ワードを確認しましょう。",
+        "ne": "बिहानी स्ट्यान्डअप अपडेट दिनु वा डेडलाइन जोखिम बताउनुअघि प्रगति र सहकार्यका मुख्य शब्दहरू हेर्नुहोस्।",
+        "zh": "做早间站会汇报或提前预警排期风险前，先快速过一遍进度状态与团队对齐高频词。",
+        "ko": "아침 스탠드업 공유나 마감 위험 알림 전에 진행 상황과 팀 조율 용어를 차례대로 살펴보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "meeting-board",
+      "phraseSceneCaption": {
+        "en": "Key status, blocker, and alignment words you hear in every daily standup and project check-in.",
+        "ja": "毎日のスタンドアップや進捗確認で必ず出てくる進捗・ブロッカー・連携ワードをまとめました。",
+        "ne": "दैनिक स्ट्यान्डअप र प्रोजेक्ट चेक-इनमा सधैं सुनिने प्रगति, अवरोध र सहकार्यका मुख्य शब्दहरू।",
+        "zh": "每天站会和项目进度沟通中最常听到的状态、卡点与协同词汇。",
+        "ko": "매일 스탠드업과 업무 공유에서 꼭 나오는 진행 상태, 병목, 협업 핵심 단어를 먼저 익혀 보세요."
+      },
+      "phraseSeed": 891,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l89-vocab-prep",
+          "title": {
+            "en": "Status, Blockers & Alignment Words",
+            "ja": "進捗状況・ブロッカー＆連携ワード",
+            "ne": "प्रगति, अवरोध र सहकार्य शब्दहरू",
+            "zh": "进度状态、卡点与协同词汇",
+            "ko": "진행 상황 · 병목 · 협업 필수 단어"
+          },
+          "topicSlug": "campus-work",
+          "groups": [
+            {
+              "id": "l89-vp-g1",
+              "title": {
+                "en": "Progress & Status",
+                "ja": "進捗とステータス",
+                "ne": "प्रगति र अवस्था",
+                "zh": "进度与状态",
+                "ko": "진행 상황 · 상태"
+              },
+              "items": [
+                {
+                  "id": "l89-vp-1",
+                  "en": "on track",
+                  "spokenText": "on track",
+                  "shortGloss": {
+                    "ja": "順調・予定通り",
+                    "ne": "ठीक गतिमा",
+                    "zh": "在正轨上",
+                    "ko": "순조로운"
+                  },
+                  "meaning": {
+                    "en": "moving smoothly at the right pace to hit the target deadline",
+                    "ja": "目標の締め切りに間に合うペースで順調に進んでいる状態",
+                    "ne": "तोकिएको डेडलाइन भ्याउने गरी सही गतिमा अगाडि बढिरहेको अवस्था",
+                    "zh": "按正确节奏顺利推进、能准时赶上目标截止时间",
+                    "ko": "목표 마감일에 맞출 수 있도록 순조로운 속도로 진행 중인 상태"
+                  },
+                  "example": "We're still on track for Thursday's client demo.",
+                  "exampleSpokenText": "We're still on track for Thursday's client demo.",
+                  "exampleUnderline": "on track"
+                },
+                {
+                  "id": "l89-vp-2",
+                  "en": "bottleneck",
+                  "spokenText": "bottleneck",
+                  "shortGloss": {
+                    "ja": "渋滞・停滞点",
+                    "ne": "अड्किने ठाउँ",
+                    "zh": "瓶颈/卡口",
+                    "ko": "병목 구간"
+                  },
+                  "meaning": {
+                    "en": "one slow step or team queue holding up the rest of the workflow",
+                    "ja": "全体の作業の流れを遅らせている特定の工程や承認待ちの詰まり",
+                    "ne": "अरू सबै कामको गति रोक्ने एउटा ढिलो चरण वा अड्किएको ठाउँ",
+                    "zh": "卡住整体流程推进的某个慢环节或集中审批口",
+                    "ko": "전체 작업 흐름의 속도를 늦추고 막히게 만드는 특정 구간"
+                  },
+                  "example": "Legal review is our biggest bottleneck right now.",
+                  "exampleSpokenText": "Legal review is our biggest bottleneck right now.",
+                  "exampleUnderline": "bottleneck"
+                },
+                {
+                  "id": "l89-vp-3",
+                  "en": "blocker",
+                  "spokenText": "blocker",
+                  "shortGloss": {
+                    "ja": "作業を止める要因",
+                    "ne": "अवरोध",
+                    "zh": "卡点/阻碍",
+                    "ko": "장애 요인"
+                  },
+                  "meaning": {
+                    "en": "anything halting your progress until someone else approves, fixes, or sends something",
+                    "ja": "他者の承認・修正・送付がないと自分の作業が先に進められない要因",
+                    "ne": "अर्को व्यक्तिले स्वीकृति वा सामग्री नपठाएसम्म काम रोकिराख्ने अवरोध",
+                    "zh": "在别人审批、修复或发来资料前让你无法继续推进的卡点",
+                    "ko": "다른 사람의 승인, 수정, 전달이 완료될 때까지 내 작업을 멈추게 하는 요인"
+                  },
+                  "example": "Waiting on API credentials is my only blocker today.",
+                  "exampleSpokenText": "Waiting on API credentials is my only blocker today.",
+                  "exampleUnderline": "blocker"
+                },
+                {
+                  "id": "l89-vp-4",
+                  "en": "ETA",
+                  "spokenText": "E T A",
+                  "shortGloss": {
+                    "ja": "到着・完了予定",
+                    "ne": "अनुमानित समय",
+                    "zh": "预计完成时间",
+                    "ko": "예상 완료 시각"
+                  },
+                  "meaning": {
+                    "en": "estimated time of arrival, used at work for when a task or reply will be ready",
+                    "ja": "作業の完了予定時刻や返答が届く目安の時間",
+                    "ne": "कुनै काम तयार हुने वा जवाफ आउने अनुमानित समय",
+                    "zh": "预计到达或交付完成的时间节点",
+                    "ko": "작업 완료나 회신이 도착할 것으로 예상되는 시간"
+                  },
+                  "example": "Do you have an ETA on the final designs?",
+                  "exampleSpokenText": "Do you have an ETA on the final designs?",
+                  "exampleUnderline": "ETA"
+                },
+                {
+                  "id": "l89-vp-5",
+                  "en": "wrap up",
+                  "spokenText": "wrap up",
+                  "shortGloss": {
+                    "ja": "仕上げる・終える",
+                    "ne": "काम सकाउनु",
+                    "zh": "收尾/完成",
+                    "ko": "마무리하다"
+                  },
+                  "meaning": {
+                    "en": "to finish the final pieces of a task or bring a meeting to a close",
+                    "ja": "仕事の最後の仕上げを終えること、または会議を締めくくること",
+                    "ne": "कामको अन्तिम भाग पूरा गर्नु वा बैठक टुंग्याउनु",
+                    "zh": "完成任务的最后收尾，或结束一场会议",
+                    "ko": "업무의 마지막 단계를 끝내거나 회의를 마무리하다"
+                  },
+                  "example": "I'll wrap up the bug fixes before lunch.",
+                  "exampleSpokenText": "I'll wrap up the bug fixes before lunch.",
+                  "exampleUnderline": "wrap up"
+                },
+                {
+                  "id": "l89-vp-6",
+                  "en": "bandwidth",
+                  "spokenText": "bandwidth",
+                  "shortGloss": {
+                    "ja": "時間・余力",
+                    "ne": "समय र फुर्सद",
+                    "zh": "精力/时间空档",
+                    "ko": "업무 여유"
+                  },
+                  "meaning": {
+                    "en": "your available time and mental energy to take on another task",
+                    "ja": "新しい仕事を引き受けられるだけの時間的・精神的な余裕",
+                    "ne": "नयाँ काम लिन मिल्ने गरी भएको समय र मानसिक फुर्सद",
+                    "zh": "用来承接新任务的时间与精力空档",
+                    "ko": "새 업무를 맡을 수 있는 시간적·정신적 여유"
+                  },
+                  "example": "Do you have bandwidth to review this today?",
+                  "exampleSpokenText": "Do you have bandwidth to review this today?",
+                  "exampleUnderline": "bandwidth"
+                }
+              ]
+            },
+            {
+              "id": "l89-vp-g2",
+              "title": {
+                "en": "Alignment & Action Items",
+                "ja": "認識合わせと次のアクション",
+                "ne": "समन्वय र अबको कदम",
+                "zh": "对齐与行动项",
+                "ko": "조율 · 실행 과제"
+              },
+              "items": [
+                {
+                  "id": "l89-vp-7",
+                  "en": "standup",
+                  "spokenText": "standup",
+                  "shortGloss": {
+                    "ja": "朝会・短い定例",
+                    "ne": "दैनिक छोटो बैठक",
+                    "zh": "每日站会",
+                    "ko": "일일 스탠드업"
+                  },
+                  "meaning": {
+                    "en": "a short 10-to-15-minute daily team sync to share progress and surface roadblocks",
+                    "ja": "進捗共有と課題確認のために毎日10〜15分で行う短いチームミーティング",
+                    "ne": "प्रगति र अवरोधहरू बाँड्न दैनिक १०-१५ मिनेट गरिने छोटो टिम बैठक",
+                    "zh": "每天10到15分钟同步进度并暴露阻碍的简短团队例会",
+                    "ko": "진행 상황을 공유하고 막힌 점을 확인하는 10~15분짜리 짧은 일일 팀 회의"
+                  },
+                  "example": "Keep your standup update short and save deep dives for after.",
+                  "exampleSpokenText": "Keep your standup update short and save deep dives for after.",
+                  "exampleUnderline": "standup"
+                },
+                {
+                  "id": "l89-vp-8",
+                  "en": "sync",
+                  "spokenText": "sync",
+                  "shortGloss": {
+                    "ja": "すり合わせ",
+                    "ne": "कुरा मिलाउने",
+                    "zh": "碰头对齐",
+                    "ko": "짧은 조율 미팅"
+                  },
+                  "meaning": {
+                    "en": "a quick meeting or chat to align on updates and next steps",
+                    "ja": "状況や次の進め方を揃えるための短い打ち合わせ",
+                    "ne": "कामको स्थिति र अबको कदम मिलाउन गरिने छोटो छलफल",
+                    "zh": "为了对齐进度和下一步安排的简短碰头会",
+                    "ko": "진행 상황과 다음 단계를 맞추기 위한 짧은 미팅이나 대화"
+                  },
+                  "example": "Let's do a quick sync right after lunch.",
+                  "exampleSpokenText": "Let's do a quick sync right after lunch.",
+                  "exampleUnderline": "sync"
+                },
+                {
+                  "id": "l89-vp-9",
+                  "en": "action items",
+                  "spokenText": "action items",
+                  "shortGloss": {
+                    "ja": "担当の作業項目",
+                    "ne": "गर्नुपर्ने कामहरू",
+                    "zh": "行动项/待办",
+                    "ko": "실행 과제"
+                  },
+                  "meaning": {
+                    "en": "clear next steps assigned to specific people after a meeting or update",
+                    "ja": "打ち合わせや報告のあとに決まる、担当者ごとの具体的な作業項目",
+                    "ne": "बैठक वा अपडेटपछि कसले के गर्ने भनी तोकिएका स्पष्ट कामहरू",
+                    "zh": "会议或沟通后明确分配给具体负责人的下一步待办事项",
+                    "ko": "회의나 보고 후 담당자별로 정해지는 구체적인 후속 작업"
+                  },
+                  "example": "Let's recap our action items before we log off.",
+                  "exampleSpokenText": "Let's recap our action items before we log off.",
+                  "exampleUnderline": "action items"
+                },
+                {
+                  "id": "l89-vp-10",
+                  "en": "sign-off",
+                  "spokenText": "sign off",
+                  "shortGloss": {
+                    "ja": "最終承認",
+                    "ne": "अन्तिम स्वीकृति",
+                    "zh": "签字批准",
+                    "ko": "최종 승인"
+                  },
+                  "meaning": {
+                    "en": "final approval from a lead, client, or legal reviewer before launching",
+                    "ja": "公開や実行の前に上司・クライアント・法務などから得る最終承認",
+                    "ne": "लन्च गर्नुअघि लिड, क्लाइन्ट वा लिगल टिमबाट लिइने अन्तिम स्वीकृति",
+                    "zh": "上线前来自主管、客户或法务审核人的最终批准",
+                    "ko": "출시나 실행 전에 상사, 고객, 법무 검토자 등에게 받는 최종 승인"
+                  },
+                  "example": "Once we get sign-off from legal, we can publish.",
+                  "exampleSpokenText": "Once we get sign-off from legal, we can publish.",
+                  "exampleUnderline": "sign-off"
+                },
+                {
+                  "id": "l89-vp-11",
+                  "en": "handoff",
+                  "spokenText": "handoff",
+                  "shortGloss": {
+                    "ja": "引き継ぎ",
+                    "ne": "काम हस्तान्तरण",
+                    "zh": "工作交接",
+                    "ko": "인수인계"
+                  },
+                  "meaning": {
+                    "en": "cleanly passing a task, shift, or finished work to the next person",
+                    "ja": "作業やシフト、完成した成果物を次の担当者へスムーズに渡すこと",
+                    "ne": "जिम्मेवारी, शिफ्ट वा तयार काम अर्को सहकर्मीलाई सफासँग सुम्पने काम",
+                    "zh": "把任务、班次或已完成环节清楚顺畅地交给下一位同事",
+                    "ko": "업무나 교대, 완성된 결과물을 다음 담당자에게 매끄럽게 넘기는 것"
+                  },
+                  "example": "Thanks for the super clear handoff before your day off.",
+                  "exampleSpokenText": "Thanks for the super clear handoff before your day off.",
+                  "exampleUnderline": "handoff"
+                },
+                {
+                  "id": "l89-vp-12",
+                  "en": "flag early",
+                  "spokenText": "flag early",
+                  "shortGloss": {
+                    "ja": "早めに知らせる",
+                    "ne": "समयमै सचेत पार्नु",
+                    "zh": "尽早预警",
+                    "ko": "미리 알리다"
+                  },
+                  "meaning": {
+                    "en": "to alert your team about a delay or risk while there is still time to adjust",
+                    "ja": "まだ軌道修正できる段階のうちに、遅れやリスクをチームへ早めに知らせること",
+                    "ne": "समय छँदै काममा आउन सक्ने ढिलाइ वा जोखिम टिमलाई बताउनु",
+                    "zh": "在还来得及调整时尽早向团队提醒延误或风险",
+                    "ko": "일정을 조정할 여유가 있을 때 지연이나 위험 요소를 미리 알리다"
+                  },
+                  "example": "Always flag risks early so the team can adjust.",
+                  "exampleSpokenText": "Always flag risks early so the team can adjust.",
+                  "exampleUnderline": "flag risks early"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Giving a Crisp 15-Second Standup Update",
+        "ja": "15秒ですっきり伝わる朝会（スタンドアップ）報告",
+        "ne": "१५ सेकेन्डमा छरितो स्ट्यान्डअप अपडेट दिने",
+        "zh": "15 秒讲清进度的每日站会汇报",
+        "ko": "15초 만에 핵심만 전하는 일일 스탠드업 공유"
+      },
+      "shortTitle": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "lead": {
+        "en": "Share what's done, what's next, and ask your lead to clear bottlenecks fast without dragging out morning standups.",
+        "ja": "「完了したこと・今日やること・ブロッカー」を15秒で端的に共有し、詰まりを素早く解消してもらいましょう。",
+        "ne": "सकिएको काम, आजको लक्ष्य र अड्किएको ठाउँ १५ सेकेन्डमै बताएर लिडको सहयोग लिन अभ्यास गर्नुहोस्।",
+        "zh": "用 15 秒简明同步已完成事项、今日重点，并请主管及时疏通卡点，不拖慢早会节奏。",
+        "ko": "완료한 일, 오늘 할 일, 막힌 부분을 15초 만에 간결하게 공유하고 병목 해소를 요청해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "meeting-board",
+      "phraseSceneCaption": {
+        "en": "Giving a fast morning standup update by the board and flagging a missing API key so your lead can nudge the team.",
+        "ja": "朝のスタンドアップで進捗を手短に共有し、APIキー待ちのブロッカーを伝えて上司に後押しを頼む場面です。",
+        "ne": "बिहानको स्ट्यान्डअपमा छोटो प्रगति बताउँदै API की अड्किएको जानकारी दिएर लिडको मद्दत माग्दै।",
+        "zh": "在早间站会上利落汇报进度，并点明卡在 API 密钥上请主管帮忙催促。",
+        "ko": "아침 스탠드업에서 진행 상황을 간결히 공유하고 API 키 병목을 알려 팀장에게 도움을 청하는 장면이에요."
+      },
+      "phraseSeed": 892,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l89-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l89-cl-1",
+              "situation": {
+                "en": "Delivering a clean 3-part standup update",
+                "ja": "3構成（完了・今日・ブロッカー）で手短に報告する",
+                "ne": "सकिएको काम, आजको काम र अवरोध एकै सासमा बताउँदा",
+                "zh": "用三段式（已完成、今日重点、无卡点）利落汇报",
+                "ko": "완료·오늘 할 일·막힌 점 3단 구성으로 짧게 공유하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Lead prompts",
+                "ja": "リーダーの声かけ",
+                "ne": "लिडको प्रश्न",
+                "zh": "组长开场",
+                "ko": "팀장 질문"
+              },
+              "replyRole": {
+                "en": "Your 15-sec update",
+                "ja": "あなたの報告",
+                "ne": "तपाईंको अपडेट",
+                "zh": "你的汇报",
+                "ko": "짧은 공유"
+              },
+              "prompts": [
+                {
+                  "id": "l89-p-1",
+                  "en": "Quick round-robin - Sakura, want to kick us off with your update?",
+                  "spokenText": "Quick round-robin, Sakura, want to kick us off with your update?",
+                  "meaning": {
+                    "en": "Delivering a clean 3-part standup update",
+                    "ja": "順番に手短にいこうか。サクラ、最初のアップデートお願いできる？",
+                    "ne": "छोटकरीमा पालैपालो जाऔँ - साकुरा, तपाईंको अपडेटबाट सुरु गर्ने हो?",
+                    "zh": "我们来快速轮一圈，Sakura，你先来同步一下进度好吗？",
+                    "ko": "빠르게 돌아가면서 공유할게요. 사쿠라, 먼저 진행 상황 말씀해 주실래요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l89-r-1",
+                  "en": "Wrapped up QA yesterday; today I'm fixing checkout, with zero blockers.",
+                  "spokenText": "Wrapped up Q A yesterday; today I'm fixing checkout, with zero blockers.",
+                  "tag": {
+                    "en": "Crisp 15-sec",
+                    "ja": "15秒で簡潔",
+                    "ne": "छरितो १५ सेकेन्ड",
+                    "zh": "干脆精炼",
+                    "ko": "15초 핵심"
+                  },
+                  "meaning": {
+                    "en": "Delivering a clean 3-part standup update",
+                    "ja": "昨日はQAを完了しました。今日は決済修正に集中していて、ブロッカーはありません。",
+                    "ne": "हिजो QA सकाएँ; आज चेकआउट मिलाउँदै छु र कुनै अवरोध छैन।",
+                    "zh": "昨天测完了 QA；今天主攻结账修复，目前没有卡点。",
+                    "ko": "어제 QA를 마쳤고 오늘은 결제 오류를 수정할 예정이며, 막힌 부분은 없습니다."
+                  }
+                },
+                {
+                  "id": "l89-r-2",
+                  "en": "Yesterday I wrapped up the survey; today my focus is the slides, no blockers.",
+                  "spokenText": "Yesterday I wrapped up the survey; today my focus is the slides, no blockers.",
+                  "tag": {
+                    "en": "Structured",
+                    "ja": "定番3構成",
+                    "ne": "व्यवस्थित",
+                    "zh": "标准三段式",
+                    "ko": "깔끔한 3단"
+                  },
+                  "meaning": {
+                    "en": "Delivering a clean 3-part standup update",
+                    "ja": "昨日は調査を終えました。今日はスライド作成が中心で、ブロッカーはありません。",
+                    "ne": "हिजो सर्भे सकाएँ; आज मेरो ध्यान स्लाइडमा छ, र कुनै अवरोध छैन।",
+                    "zh": "昨天完成了调研；今天重心在幻灯片上，没有卡点。",
+                    "ko": "어제 설문을 마무리했고 오늘은 슬라이드 작업이 중심이며, 막힌 부분은 없어요."
+                  }
+                },
+                {
+                  "id": "l89-r-3",
+                  "en": "I'll drop the ticket link in the chat right now.",
+                  "spokenText": "I'll drop the ticket link in the chat right now.",
+                  "tag": {
+                    "en": "On video calls",
+                    "ja": "チャット活用",
+                    "ne": "अनलाइन बैठक",
+                    "zh": "顺手贴链接",
+                    "ko": "채팅 링크 공유"
+                  },
+                  "meaning": {
+                    "en": "Delivering a clean 3-part standup update",
+                    "ja": "今すぐチャットにチケットのリンクを貼っておきますね。",
+                    "ne": "म अहिल्यै च्याटमा टिकटको लिंक राखिदिन्छु है।",
+                    "zh": "我现在就把工单链接发到聊天框里。",
+                    "ko": "지금 바로 채팅창에 티켓 링크 올려둘게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Covering Done, Today, and Blockers in one crisp sentence gives clarity fast, and dropping ticket links in chat keeps spoken updates under 15 seconds.",
+                "ja": "「完了・今日・ブロッカー」を1文にまとめ、細かいリンクはチャットに貼ることで、口頭の報告を15秒以内にすっきり収められます。",
+                "ne": "सकिएको, आजको काम र अवरोध एकै वाक्यमा भन्दा छरितो हुन्छ, र लिंक च्याटमा राख्दा समय बचत हुन्छ।",
+                "zh": "一句话讲清已完成、今日重点和卡点，再把具体工单链接丢进聊天框，口头汇报就能稳稳控制在十五秒内。",
+                "ko": "완료·오늘·막힌 점을 한 문장으로 말하고 세부 링크는 채팅에 올리면 구두 보고를 15초 안에 깔끔히 마칠 수 있어요."
+              }
+            },
+            {
+              "id": "l89-cl-2",
+              "situation": {
+                "en": "Asking your lead to clear a bottleneck",
+                "ja": "作業が止まっている箇所を伝え、上司から声をかけてもらう",
+                "ne": "अड्किएको काम खुलाउन लिडलाई अर्को टिम घच्घच्याइदिन भन्दा",
+                "zh": "点明当前卡点并请主管出面帮忙催促",
+                "ko": "막혀 있는 병목을 알리고 팀장에게 타 팀 독촉 부탁하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Lead asks",
+                "ja": "上司の質問",
+                "ne": "लिडले सोध्दा",
+                "zh": "主管询问",
+                "ko": "팀장 질문"
+              },
+              "replyRole": {
+                "en": "Ask for a nudge",
+                "ja": "あなたの相談",
+                "ne": "सहयोग माग्दा",
+                "zh": "说明卡点",
+                "ko": "도움 요청"
+              },
+              "prompts": [
+                {
+                  "id": "l89-p-2",
+                  "en": "Anything blocking you that I can help clear?",
+                  "spokenText": "Anything blocking you that I can help clear?",
+                  "meaning": {
+                    "en": "Asking your lead to clear a bottleneck",
+                    "ja": "何か作業が止まっていて、私の方から解消を手伝えることはある？",
+                    "ne": "काम अड्काइरहेको त्यस्तो केही छ, जुन फुकाउन म मद्दत गर्न सक्छु?",
+                    "zh": "有什么卡住你的地方需要我帮忙疏通吗？",
+                    "ko": "진행에 막히는 부분 중에 제가 풀어줄 만한 게 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l89-r-4",
+                  "en": "I hit a blocker on the API key - could you nudge platform?",
+                  "spokenText": "I hit a blocker on the A P I key - could you nudge platform?",
+                  "tag": {
+                    "en": "Direct nudge",
+                    "ja": "催促をお願い",
+                    "ne": "ताकेता अनुरोध",
+                    "zh": "请主管催促",
+                    "ko": "간단 요청"
+                  },
+                  "meaning": {
+                    "en": "Asking your lead to clear a bottleneck",
+                    "ja": "APIキー待ちで作業が止まっていまして、プラットフォームチームへ声をかけていただけますか？",
+                    "ne": "API की नपाएर काम अड्कियो - प्लेटफर्म टिमलाई एकपटक भनिदिन मिल्छ कि?",
+                    "zh": "我在 API 密钥这儿卡住了 - 您能帮忙催一下平台组吗？",
+                    "ko": "API 키 때문에 작업이 막혔는데, 플랫폼팀에 한번 연락해 주실 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l89-r-5",
+                  "en": "Could you nudge the vendor on the test login, or point me to a backup?",
+                  "spokenText": "Could you nudge the vendor on the test login, or point me to a backup?",
+                  "tag": {
+                    "en": "Ask + backup",
+                    "ja": "催促または代替",
+                    "ne": "ताकेता र विकल्प",
+                    "zh": "催促或备选",
+                    "ko": "요청 + 대안"
+                  },
+                  "meaning": {
+                    "en": "Asking your lead to clear a bottleneck",
+                    "ja": "テスト用ログインについてベンダーへ軽く催促していただくか、別の相談先を教えていただけますか？",
+                    "ne": "टेस्ट लगइनको लागि भेन्डरलाई हल्का ताकेता गरिदिन वा अर्को विकल्प देखाइदिन मिल्छ?",
+                    "zh": "能帮忙催一下供应商发测试账号，或者指个备选对接人吗？",
+                    "ko": "테스트 로그인 관련해서 업체에 연락해 주시거나 대신 문의할 곳을 알려주실 수 있을까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Unblocking cross-team waits is one of a manager's main jobs. Naming the blocker neutrally and asking for a polite \"nudge\" gets help without blaming anyone.",
+                "ja": "他部署待ちの解消はマネージャーの本来の役割です。原因を客観的に伝え、「軽く声をかけて（nudge）」と頼めば角が立ちません。",
+                "ne": "अर्को टिमका कारण रोकिएको काम खुलाउनु म्यानेजरको मुख्य जिम्मेवारी हो। कसैलाई दोष नदिई स्पष्ट अवरोध बताउँदा तुरुन्त समाधान मिल्छ।",
+                "zh": "帮组员疏通跨团队等待本来就是主管的核心职责；中立地说明具体卡点并请主管催一下（nudge），既高效又不伤和气。",
+                "ko": "타 팀 대기 문제를 풀어주는 건 팀장의 핵심 역할이에요. 원인을 중립적으로 말하고 가볍게 연락(nudge)해 달라고 부탁하면 깔끔해요."
+              }
+            },
+            {
+              "id": "l89-cl-3",
+              "situation": {
+                "en": "Jumping in fast to unblock a teammate",
+                "ja": "ブロッカーを聞いてすぐ対応を引き受ける返答",
+                "ne": "साथीको काम खुलाउन तुरुन्तै पहल गर्ने जवाफ दिँदा",
+                "zh": "听到同事卡点后爽快接手帮忙疏通",
+                "ko": "막힌 부분을 듣고 즉시 해결하겠다고 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Teammate flags",
+                "ja": "同僚の相談",
+                "ne": "सहकर्मीको कुरा",
+                "zh": "同事提出卡点",
+                "ko": "동료 공유"
+              },
+              "replyRole": {
+                "en": "Quick unblock",
+                "ja": "あなたの即答",
+                "ne": "तुरुन्तै पहल",
+                "zh": "爽快接手",
+                "ko": "즉시 지원"
+              },
+              "prompts": [
+                {
+                  "id": "l89-p-3",
+                  "en": "Our checkout tests are stuck on the API key bottleneck.",
+                  "spokenText": "Our checkout tests are stuck on the A P I key bottleneck.",
+                  "meaning": {
+                    "en": "Jumping in fast to unblock a teammate",
+                    "ja": "APIキー待ちのボトルネックで決済テストが進まない状態です。",
+                    "ne": "API कीको अवरोधले गर्दा हाम्रो चेकआउट टेस्ट अड्किएको छ।",
+                    "zh": "我们的结账测试卡在 API 密钥这个瓶颈上了。",
+                    "ko": "API 키 병목 때문에 결제 테스트가 멈춰 있어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l89-r-6",
+                  "en": "On it! I'll message their lead right after standup.",
+                  "spokenText": "On it! I'll message their lead right after standup.",
+                  "tag": {
+                    "en": "Fast ownership",
+                    "ja": "即座に着手",
+                    "ne": "तुरुन्त जिम्मा",
+                    "zh": "立即跟进",
+                    "ko": "바로 대응"
+                  },
+                  "meaning": {
+                    "en": "Jumping in fast to unblock a teammate",
+                    "ja": "了解！朝会が終わったらすぐ先方のリーダーに連絡するね。",
+                    "ne": "भइहाल्छ! स्ट्यान्डअप सकिनेबित्तिकै म उनीहरूको लिडलाई म्यासेज गर्छु।",
+                    "zh": "包在我身上！站会一结束我就给他们组长发消息。",
+                    "ko": "알겠어요! 스탠드업 끝나자마자 그쪽 팀장님께 바로 메시지 넣을게요."
+                  }
+                },
+                {
+                  "id": "l89-r-7",
+                  "en": "Let's do a quick sync after this and get you unblocked.",
+                  "spokenText": "Let's do a quick sync after this and get you unblocked.",
+                  "tag": {
+                    "en": "Quick sync",
+                    "ja": "すぐすり合わせ",
+                    "ne": "छोटो सिंक",
+                    "zh": "会后碰头",
+                    "ko": "짧은 싱크"
+                  },
+                  "meaning": {
+                    "en": "Jumping in fast to unblock a teammate",
+                    "ja": "朝会のあとすぐ軽くすり合わせて、止まっているところを解消しよう。",
+                    "ne": "यसपछि एकछिन छोटो सिंक गरेर तपाईंको अवरोध खुलाऔँला नि।",
+                    "zh": "散会后我们快速碰一下，帮你把卡点疏通。",
+                    "ko": "회의 끝나고 잠깐 짧게 맞춰보면서 막힌 걸 풀어보죠."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"On it!\" signals immediate ownership without slowing down the standup.",
+                "ja": "\"On it!\"（すぐ動くよ！）と返すと、朝会のテンポを止めずに頼もしさが伝わります。",
+                "ne": "\"On it!\" भन्नाले मीटिङ लम्ब्याउन नपरी तुरुन्त जिम्मा लिएको बुझाउँछ।",
+                "zh": "一句 \"On it!\" 干脆接下协调动作，既不拖慢站会节奏又让人安心。",
+                "ko": "'On it!'이라고 답하면 스탠드업 흐름을 끊지 않으면서 든든하게 바로 챙겨주는 느낌을 줘요."
+              }
+            },
+            {
+              "id": "l89-cl-4",
+              "situation": {
+                "en": "Closing the loop once action items are finished",
+                "ja": "完了後にきちんと完了報告を入れて締める",
+                "ne": "काम सकिएपछि जानकारी दिएर कुरा टुंग्याउने",
+                "zh": "完成后及时回信闭环",
+                "ko": "작업 완료 후 깔끔하게 마무리 공유하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Your loop-back",
+                "ja": "完了の共有",
+                "ne": "तपाईंको जानकारी",
+                "zh": "你同步闭环",
+                "ko": "완료 공유"
+              },
+              "replyRole": {
+                "en": "Team replies",
+                "ja": "相手の反応",
+                "ne": "टिमको जवाफ",
+                "zh": "团队回应",
+                "ko": "팀원 반응"
+              },
+              "prompts": [
+                {
+                  "id": "l89-p-4",
+                  "en": "Just looping back - the final file is live in the shared folder now!",
+                  "spokenText": "Just looping back, the final file is live in the shared folder now!",
+                  "meaning": {
+                    "en": "Closing the loop once action items are finished",
+                    "ja": "完了のご報告です。最終ファイル、共有フォルダにアップしました！",
+                    "ne": "जानकारीको लागि मात्र - अन्तिम फाइल अब साझा फोल्डरमा अपलोड भइसकेको छ है!",
+                    "zh": "回来同步一下 - 最终文件已经放到共享文件夹里啦！",
+                    "ko": "마무리 공유드려요. 최종 파일 지금 공유 폴더에 올려두었습니다!"
+                  }
+                },
+                {
+                  "id": "l89-p-5",
+                  "en": "Wrapped up my action items from standup - link is in the chat.",
+                  "spokenText": "Wrapped up my action items from standup, link is in the chat.",
+                  "meaning": {
+                    "en": "Closing the loop once action items are finished",
+                    "ja": "朝会で決まった自分の担当タスクをすべて終えました。リンクはチャットにあります。",
+                    "ne": "स्ट्यान्डअपका मेरा कामहरू सकिए - लिंक च्याटमा राखेको छु।",
+                    "zh": "站会分派给我的行动项都搞定了，链接发在群里了。",
+                    "ko": "스탠드업에서 맡은 실행 과제 다 마쳤고, 링크는 채팅에 올렸어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l89-r-8",
+                  "en": "Awesome, thanks for the clean handoff!",
+                  "spokenText": "Awesome, thanks for the clean handoff!",
+                  "meaning": {
+                    "en": "Closing the loop once action items are finished",
+                    "ja": "完璧！きれいな引き継ぎをありがとう！",
+                    "ne": "बढिया, सफा ह्यान्ड-अफको लागि धन्यवाद!",
+                    "zh": "太棒了，谢谢这么清爽的交接！",
+                    "ko": "좋아요, 깔끔한 인수인계 고마워요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "A crisp completion signal lets everyone know the work is done without having to chase you.",
+                "ja": "完了をひと声伝えるだけで、周囲がわざわざ進捗を聞き直す手間がなくなります。",
+                "ne": "काम सकियो भनेर स्पष्ट जानकारी दिँदा अरूले फेरि सोधिरहनुपर्दैन।",
+                "zh": "清晰的收尾信号，让大家不用追问就知道事情已落地。",
+                "ko": "완료 사실을 명확히 알리면 동료들이 따로 진행 상황을 물어보지 않아도 돼요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l89-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Monday Standup: Sakura Flags an API Blocker",
+            "ja": "月曜の朝会：サクラがAPIキーのブロッカーを共有する",
+            "ne": "सोमबारको स्ट्यान्डअप: साकुराले API अवरोध बताउँदा",
+            "zh": "周一站会：樱同步进度并反馈接口卡点",
+            "ko": "월요일 스탠드업: 사쿠라가 API 병목 알리기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Monday at 9:30 AM during morning standup. Sakura gives a crisp 15-second update on QA and checkout testing, then asks her team lead to help clear a missing API key.",
+            "ja": "月曜の朝9時半、チームの朝会にて。サクラはQA完了と決済テストの進捗を15秒で簡潔に共有したあと、APIキー待ちのブロッカー解消をリーダーにお願いします。",
+            "ne": "सोमबार बिहान ९:३० बजे टिम स्ट्यान्डअपको समय। साकुराले १५ सेकेन्डमै QA सकिएको र चेकआउट टेस्टको अपडेट दिएर नपाइएको API की खुलाइदिन लिडसँग अनुरोध गर्छिन्।",
+            "zh": "周一上午九点半的团队每日站会。樱用十五秒干脆同步完昨天 QA 与今日结账测试进度，随后请主管帮忙催一下卡住的 API 密钥。",
+            "ko": "월요일 오전 9시 30분 팀 스탠드업 시간. 사쿠라는 QA 완료와 결제 테스트 일정을 15초 만에 간결히 공유한 뒤, 막혀 있는 API 키 문제를 풀어 달라고 팀장에게 부탁합니다."
+          },
+          "turns": [
+            {
+              "id": "l89-c1-t1",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Quick standup update: wrapped up QA yesterday, testing checkout today!",
+              "spokenText": "Quick standup update: wrapped up Q A yesterday, testing checkout today!",
+              "highlights": [
+                "standup",
+                "Wrapped up QA yesterday"
+              ],
+              "meaning": {
+                "en": "Quick standup update: wrapped up QA yesterday, testing checkout today!",
+                "ja": "朝会の報告です。昨日はQAを終えて、今日は決済テストを進めます！",
+                "ne": "छोटो स्ट्यान्डअप अपडेट: हिजो QA सकाएँ, आज चेकआउट टेस्ट गर्दै छु!",
+                "zh": "简单站会同步：昨天完成了 QA，今天测结账流程！",
+                "ko": "스탠드업 공유할게요. 어제 QA 마쳤고, 오늘은 결제 테스트 진행합니다!"
+              }
+            },
+            {
+              "id": "l89-c1-t2",
+              "who": "Lead",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Awesome progress! Any blockers on your end today?",
+              "spokenText": "Awesome progress! Any blockers on your end today?",
+              "highlights": [
+                "blockers"
+              ],
+              "meaning": {
+                "en": "Awesome progress! Any blockers on your end today?",
+                "ja": "いいペースだね！今日そっちで止まっていること（ブロッカー）はある？",
+                "ne": "राम्रो प्रगति! आज तिम्रो तर्फबाट केही अवरोध छ कि?",
+                "zh": "进度很棒！今天你那边有什么卡点吗？",
+                "ko": "진행 빠르네요! 오늘 작업하면서 막히는 부분은 없어요?"
+              }
+            },
+            {
+              "id": "l89-c1-t3",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "I hit a blocker on the API key - could you nudge platform?",
+              "spokenText": "I hit a blocker on the A P I key - could you nudge platform?",
+              "highlights": [
+                "I hit a blocker on the API key - could you nudge platform?"
+              ],
+              "meaning": {
+                "en": "I hit a blocker on the API key - could you nudge platform?",
+                "ja": "APIキー待ちで止まっていまして、プラットフォーム側へ声をかけていただけますか？",
+                "ne": "API की नपाएर काम अड्किएको छ - प्लेटफर्म टिमलाई एकपटक भनिदिनुहुन्छ कि?",
+                "zh": "我卡在 API 密钥上了 - 能麻烦你催一下平台组吗？",
+                "ko": "API 키 때문에 막혀 있는데, 플랫폼팀에 한번 말씀해 주실 수 있을까요?"
+              }
+            },
+            {
+              "id": "l89-c1-t4",
+              "who": "Lead",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "On it! I'll message their lead right after standup.",
+              "spokenText": "On it! I'll message their lead right after standup.",
+              "highlights": [
+                "On it! I'll message their lead right after standup."
+              ],
+              "meaning": {
+                "en": "On it! I'll message their lead right after standup.",
+                "ja": "了解！朝会が終わったらすぐ向こうのリーダーに連絡するよ。",
+                "ne": "भइहाल्छ! स्ट्यान्डअप सकिनेबित्तिकै म उनीहरूको लिडलाई म्यासेज गर्छु।",
+                "zh": "包在我身上！站会一结束我就给他们组长发消息。",
+                "ko": "알겠어요! 스탠드업 끝나자마자 그쪽 팀장님께 바로 메시지 넣을게요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Flagging a Risky Deadline Early (\"Heads Up...\")",
+        "ja": "締め切りリスクを早めに知らせて代替案を出す",
+        "ne": "डेडलाइन जोखिम समयमै जानकारी गराई विकल्प दिने",
+        "zh": "提早预警截止风险并给出备选方案",
+        "ko": "마감 위험을 미리 귀띔하고 대안 제시하기"
+      },
+      "shortTitle": {
+        "en": "Early Heads-Up",
+        "ja": "早めのリスク共有",
+        "ne": "समयमै पूर्वजानकारी",
+        "zh": "提前风险预警",
+        "ko": "일정 위험 미리 공유"
+      },
+      "lead": {
+        "en": "Reassure your team when work is on track, or flag risky deadlines early with a calm \"Heads up\" and two clear release options.",
+        "ja": "順調なときは一言安心させ、承認待ちなどで遅れそうなときは早めに「Heads up」と2つの選択肢を出しましょう。",
+        "ne": "काम ठीक गतिमा हुँदा आश्वस्त पारौँ, र ढिला हुने देखिएमा समयमै \"Heads up\" भन्दै दुईवटा स्पष्ट विकल्प दिऔँ।",
+        "zh": "进度正常时主动报个平安；遇到审批等待可能延期时，提前通气并附上两个明智方案。",
+        "ko": "순조로울 땐 짧게 안심시키고, 승인 지연 등으로 빠듯할 땐 미리 귀띔하며 두 가지 현실적 대안을 제시해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Giving your manager a calm mid-week heads-up about pending sign-off and offering two smart launch options.",
+        "ja": "週半ばのうちに最終承認待ちを落ち着いて報告し、金曜の一部先行か火曜への延期かを相談する場面です。",
+        "ne": "हप्ताको बीचमै अन्तिम स्वीकृति बाँकी रहेको जानकारी दिँदै लन्चका दुई व्यावहारिक विकल्प सुझाउँदै।",
+        "zh": "周中平静向主管预警法务审批尚未下来，并主动提供分批上线或顺延至周二两个选项。",
+        "ko": "주중에 미리 최종 승인 대기 상황을 알리고 부분 출시와 일정 조정 두 가지 대안을 상의하는 장면이에요."
+      },
+      "phraseSeed": 893,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l89-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l89-cl-5",
+              "situation": {
+                "en": "Reassuring when on track or raising an early \"Heads up\"",
+                "ja": "順調な状況を伝える・締め切りリスクを早めに知らせる",
+                "ne": "काम ट्र्याकमा छ भनी आश्वस्त पार्दा वा जोखिम समयमै बताउँदा",
+                "zh": "同步整体在正轨上或提前预警排期风险",
+                "ko": "순조로운 현황 알리기와 마감 위험 미리 귀띔하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Lead checks in",
+                "ja": "上司の確認",
+                "ne": "लिडको सोधपुछ",
+                "zh": "主管询问",
+                "ko": "팀장 확인"
+              },
+              "replyRole": {
+                "en": "Clear status",
+                "ja": "あなたの報告",
+                "ne": "तपाईंको अपडेट",
+                "zh": "清晰同步",
+                "ko": "명확한 보고"
+              },
+              "prompts": [
+                {
+                  "id": "l89-p-6",
+                  "en": "How are we tracking for Friday's launch?",
+                  "spokenText": "How are we tracking for Friday's launch?",
+                  "meaning": {
+                    "en": "Reassuring when on track or raising an early \"Heads up\"",
+                    "ja": "金曜のローンチに向けて、進捗はどうかな？",
+                    "ne": "शुक्रबारको लन्चको लागि हाम्रो काम कस्तो चल्दैछ?",
+                    "zh": "周五上线目前推进得怎么样？",
+                    "ko": "금요일 출시 일정은 어떻게 진행되고 있어요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l89-r-9",
+                  "en": "We're on track overall, just waiting on legal sign-off.",
+                  "spokenText": "We're on track overall, just waiting on legal sign off.",
+                  "tag": {
+                    "en": "Mostly green",
+                    "ja": "ほぼ順調",
+                    "ne": "प्रायः ठीक छ",
+                    "zh": "整体正常",
+                    "ko": "대체로 순조"
+                  },
+                  "meaning": {
+                    "en": "Reassuring when on track or raising an early \"Heads up\"",
+                    "ja": "全体的には順調で、あとは法務の最終承認を待っているところです。",
+                    "ne": "समग्रमा ठीक ट्र्याकमा छौँ, खालि लिगल साइन-अफ मात्र कुरिरहेका छौँ।",
+                    "zh": "我们整体进度在正轨上，目前只等法务的最终签字批准了。",
+                    "ko": "전반적으로 일정대로 잘 가고 있고, 법무팀 최종 승인만 기다리는 중입니다."
+                  }
+                },
+                {
+                  "id": "l89-r-10",
+                  "en": "Quick update: we're on track for Thursday, just polishing the last two slides.",
+                  "spokenText": "Quick update: we're on track for Thursday, just polishing the last two slides.",
+                  "tag": {
+                    "en": "Smooth finish",
+                    "ja": "仕上げ中",
+                    "ne": "अन्तिम चरण",
+                    "zh": "准备收尾",
+                    "ko": "마무리 단계"
+                  },
+                  "meaning": {
+                    "en": "Reassuring when on track or raising an early \"Heads up\"",
+                    "ja": "簡単な進捗共有です。木曜に向けて順調で、最後の2枚を整えているところです。",
+                    "ne": "छोटो अपडेट: हामी बिहीबारको लागि ठीक ट्र्याकमा छौँ, अन्तिम दुई स्लाइड चिटिक्क पार्दै छु।",
+                    "zh": "简单同步下：周四交付完全在正轨上，正在打磨最后两页。",
+                    "ko": "짧게 공유드리면 목요일 일정대로 순조롭고 마지막 두 장만 다듬고 있어요."
+                  }
+                },
+                {
+                  "id": "l89-r-11",
+                  "en": "Heads up - we're still waiting on final copy, so Friday might be tight.",
+                  "spokenText": "Heads up, we're still waiting on final copy, so Friday might be tight.",
+                  "tag": {
+                    "en": "Early heads-up",
+                    "ja": "早めの警告",
+                    "ne": "समयमै सचेत",
+                    "zh": "提前预警",
+                    "ko": "미리 알림"
+                  },
+                  "meaning": {
+                    "en": "Reassuring when on track or raising an early \"Heads up\"",
+                    "ja": "早めのご連絡ですが、最終原稿をまだ待っているため金曜は少しギリギリかもしれません。",
+                    "ne": "अगाडि नै जानकारी गराएँ - हामी अझै अन्तिम कपी कुरिरहेका छौँ, त्यसैले शुक्रबार अलि गाह्रो पर्न सक्छ।",
+                    "zh": "提前跟您通个气 - 我们还在等最终文案，所以周五可能会有点紧。",
+                    "ko": "미리 말씀드리면, 최종 문구를 아직 기다리는 중이라 금요일 일정이 조금 빠듯할 수 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Starting with good news keeps your manager calm, and a neutral \"Heads up\" 24 to 48 hours early gives time to adjust without blaming coworkers.",
+                "ja": "最初に「順調（on track）」と伝えつつ、遅れそうなときは調整が効くうちに中立な表現で知らせると信頼が高まります。",
+                "ne": "सुरुमै काम ट्र्याकमा छ भन्दा म्यानेजर ढुक्क हुन्छन्, र कसैलाई दोष नदिई समय छँदै \"Heads up\" दिँदा सजिलै योजना मिलाउन सकिन्छ।",
+                "zh": "先报平安让主管放心；有风险时在还来得及调整的窗口中立发出提醒，绝不甩锅。",
+                "ko": "먼저 순조롭다는 소식을 전하고, 지연 위험은 조정할 수 있을 때 중립적인 톤으로 미리 알리면 신뢰가 높아져요."
+              }
+            },
+            {
+              "id": "l89-cl-6",
+              "situation": {
+                "en": "Offering two smart options & an updated ETA when delayed",
+                "ja": "遅れが出そうなときに現実的な選択肢を2つと新しい予定（ETA）を出す",
+                "ne": "ढिलाइ हुँदा दुईवटा व्यावहारिक विकल्प र नयाँ ETA दिँदा",
+                "zh": "延期风险出现时提供两个明智方案与新 ETA",
+                "ko": "지연될 때 현명한 두 가지 대안과 새 예상 완료 시각(ETA) 제시하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Your options",
+                "ja": "あなたの提案",
+                "ne": "तपाईंको प्रस्ताव",
+                "zh": "你给方案",
+                "ko": "대안 제시"
+              },
+              "replyRole": {
+                "en": "Lead decides",
+                "ja": "上司の判断",
+                "ne": "लिडको निर्णय",
+                "zh": "主管拍板",
+                "ko": "팀장 결정"
+              },
+              "prompts": [
+                {
+                  "id": "l89-p-7",
+                  "en": "Would you rather ship part one on Friday, or push the full release to Tuesday?",
+                  "spokenText": "Would you rather ship part one on Friday, or push the full release to Tuesday?",
+                  "tag": {
+                    "en": "Two clear choices",
+                    "ja": "2択を提示",
+                    "ne": "दुई विकल्प",
+                    "zh": "给二选一",
+                    "ko": "두 가지 선택지"
+                  },
+                  "meaning": {
+                    "en": "Offering two smart options & an updated ETA when delayed",
+                    "ja": "金曜に第1弾だけ先に出すのと、全体を火曜にずらすのとでは、どちらがよいでしょうか？",
+                    "ne": "शुक्रबार पहिलो भाग मात्र पठाउने कि पूरै रिलिज मंगलबारलाई सार्ने, कुन ठीक होला?",
+                    "zh": "您看是周五先发第一部分，还是把完整发布推到周二？",
+                    "ko": "금요일에 1차분만 먼저 내보낼까요, 아니면 전체 배포를 화요일로 미루는 게 나을까요?"
+                  }
+                },
+                {
+                  "id": "l89-p-8",
+                  "en": "Legal sign-off is our bottleneck, so the updated ETA is Monday morning.",
+                  "spokenText": "Legal sign off is our bottleneck, so the updated E T A is Monday morning.",
+                  "tag": {
+                    "en": "Share new ETA",
+                    "ja": "新ETA共有",
+                    "ne": "नयाँ ETA",
+                    "zh": "更新 ETA",
+                    "ko": "새 ETA 공유"
+                  },
+                  "meaning": {
+                    "en": "Offering two smart options & an updated ETA when delayed",
+                    "ja": "法務の承認がボトルネックになっていて、最新の完了予定（ETA）は月曜の朝です。",
+                    "ne": "लिगल साइन-अफ मुख्य अवरोध भएकाले नयाँ ETA सोमबार बिहानको छ।",
+                    "zh": "法务审批成了瓶颈，最新预计完成时间（ETA）是周一早上。",
+                    "ko": "법무 승인이 병목이라서 새로 예상되는 완료 시점은 월요일 아침이에요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l89-r-12",
+                  "en": "Thanks for flagging it - let's push the full release to Tuesday.",
+                  "spokenText": "Thanks for flagging it, let's push the full release to Tuesday.",
+                  "tag": {
+                    "en": "Shift date",
+                    "ja": "日程変更",
+                    "ne": "मिति सार्ने",
+                    "zh": "顺延发布",
+                    "ko": "일정 조정"
+                  },
+                  "meaning": {
+                    "en": "Offering two smart options & an updated ETA when delayed",
+                    "ja": "早めに知らせてくれてありがとう。全体のリリースを火曜にずらそう。",
+                    "ne": "समयमै जानकारी गराएकोमा धन्यवाद - पूरै रिलिज मंगलबारलाई नै सारौँ।",
+                    "zh": "谢谢提前提醒 - 咱们把完整发布推到周二吧。",
+                    "ko": "미리 짚어줘서 고마워요. 전체 배포를 화요일로 미루죠."
+                  }
+                },
+                {
+                  "id": "l89-r-13",
+                  "en": "Appreciate the early heads-up! Let's ship part one Friday.",
+                  "spokenText": "Appreciate the early heads-up! Let's ship part one Friday.",
+                  "tag": {
+                    "en": "Split launch",
+                    "ja": "先行公開",
+                    "ne": "पहिलो भाग",
+                    "zh": "分批上线",
+                    "ko": "부분 출시"
+                  },
+                  "meaning": {
+                    "en": "Offering two smart options & an updated ETA when delayed",
+                    "ja": "早めに教えてくれて助かるよ！金曜に第1弾を出そう。",
+                    "ne": "अगाडि नै बताएकोमा धन्यवाद! शुक्रबार पहिलो भाग पठाऔँ।",
+                    "zh": "多亏提前通气！那我们周五先发第一部分。",
+                    "ko": "미리 알려줘서 고마워요! 금요일에 1차분부터 내보내죠."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Bringing solutions instead of just dropping a problem makes it easy for your lead to decide fast.",
+                "ja": "問題だけを投げるのではなく、解決策を2つセットで持っていくと上司が即断しやすくなります。",
+                "ne": "समस्या मात्र सुनाउनुको सट्टा दुईवटा समाधानका विकल्प सँगै ल्याउँदा लिडलाई छिटो निर्णय लिन सजिलो हुन्छ।",
+                "zh": "带着现成方案去沟通而不是只抛问题，能让主管更快拍板。",
+                "ko": "문제만 던지는 대신 해결책 두 가지를 함께 가져가면 팀장이 빠르게 결정할 수 있어요."
+              }
+            },
+            {
+              "id": "l89-cl-7",
+              "situation": {
+                "en": "Locking in an updated delivery plan",
+                "ja": "変更後のスケジュールに合わせて準備完了時刻を約束する",
+                "ne": "सारिएको तालिकाअनुसार काम तयार पार्ने समय पक्का गर्दा",
+                "zh": "在调整排期后干脆锁定新的交付时间",
+                "ko": "조정된 일정에 맞춰 준비 완료 시점을 깔끔히 확정하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Lead wraps up",
+                "ja": "決まった方針",
+                "ne": "लिडको कुरा",
+                "zh": "主管确认",
+                "ko": "팀장 확인"
+              },
+              "replyRole": {
+                "en": "Dependable close",
+                "ja": "あなたの約束",
+                "ne": "भरपर्दो जवाफ",
+                "zh": "稳妥锁定",
+                "ko": "신뢰감 있는 마무리"
+              },
+              "prompts": [
+                {
+                  "id": "l89-p-9",
+                  "en": "Let's review the full build Monday so you have enough bandwidth.",
+                  "spokenText": "Let's review the full build Monday so you have enough bandwidth.",
+                  "meaning": {
+                    "en": "Locking in an updated delivery plan",
+                    "ja": "余裕を持って進められるように、全体のビルドは月曜にレビューしよう。",
+                    "ne": "तपाईंलाई काम गर्ने पर्याप्त फुर्सद मिलोस् भनेर पूरा बिल्ड सोमबार हेरौँला।",
+                    "zh": "为了让你有充足的精力打磨，我们周一再看完整版本吧。",
+                    "ko": "충분히 여유를 갖고 진행할 수 있게 전체 빌드는 월요일에 리뷰하죠."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l89-r-14",
+                  "en": "Sounds like a plan - I'll have everything ready Monday morning.",
+                  "spokenText": "Sounds like a plan, I'll have everything ready Monday morning.",
+                  "meaning": {
+                    "en": "Locking in an updated delivery plan",
+                    "ja": "その方針でいきましょう。月曜の朝にはすべて揃えておきますね。",
+                    "ne": "ल राम्रो योजना - म सोमबार बिहानै सबै तयार पारिराख्छु।",
+                    "zh": "就这么定了 - 我周一早上会把所有内容准备妥当。",
+                    "ko": "좋은 계획이네요. 월요일 아침까지 모든 준비를 마쳐 둘게요."
+                  }
+                },
+                {
+                  "id": "l89-r-15",
+                  "en": "Works for me! I'll send a quick handoff note before EOD Friday.",
+                  "spokenText": "Works for me! I'll send a quick handoff note before E O D Friday.",
+                  "meaning": {
+                    "en": "Locking in an updated delivery plan",
+                    "ja": "承知しました！金曜の終業前までに引き継ぎメモをお送りします。",
+                    "ne": "मलाई ठीक छ! म शुक्रबार काम सकिनुअघि छोटो ह्यान्ड-अफ नोट पठाउँछु।",
+                    "zh": "没问题！我周五下班前发个简短的交接说明。",
+                    "ko": "좋습니다! 금요일 퇴근 전까지 간단한 인수인계 메모 남겨 둘게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Closing a deadline adjustment with a clear morning cutoff sounds crisp and dependable.",
+                "ja": "日程変更が決まったあとに「月曜朝には揃えます」と時刻で締めると信頼感が増します。",
+                "ne": "नयाँ मिति तय भएपछि सोमबार बिहानै तयार हुन्छ भनी पक्का गर्दा भरपर्दो सुनिन्छ।",
+                "zh": "敲定顺延后主动报出周一早上的就绪节点，显得格外靠谱稳重。",
+                "ko": "일정을 조정한 뒤 월요일 아침까지 준비해 두겠다고 마무리하면 더욱 믿음직스러워요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l89-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Two Days Later: Sakura Gives an Early Heads-Up",
+            "ja": "2日後：サクラが金曜前に早めのリスク共有をする",
+            "ne": "दुई दिनपछि: साकुराले शुक्रबारअघि नै जोखिम जानकारी दिँदा",
+            "zh": "两天后：樱在周五前提前预警风险",
+            "ko": "이틀 뒤: 사쿠라가 금요일 마감 전 미리 위험 알리기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Wednesday afternoon after the API key is unblocked. While syncing with her teammate Emma on the Friday launch checklist, Sakura spots that legal sign-off is still pending and warns her lead early.",
+            "ja": "APIキーの問題が解消した水曜の午後。同僚のエマと金曜ローンチの確認リストを見直していたサクラは、法務の最終承認がまだだと気づき、早めにリーダーへ相談します。",
+            "ne": "API की खुलेपछि बुधबार दिउँसो। सहकर्मी एमासँग शुक्रबारको लन्च सूची मिलाउँदै गर्दा साकुराले लिगल स्वीकृति बाँकी नै देखेपछि लिडलाई समयमै जानकारी गराउँछिन्।",
+            "zh": "接口密钥疏通后的周三下午。和同事艾玛核对周五上线清单时，樱发现法务最终签批还没下来，于是赶忙提前向主管通气并给出两个方案。",
+            "ko": "API 키 문제가 해결된 수요일 오후. 동료 에마와 금요일 출시 체크리스트를 맞추던 사쿠라는 법무 최종 승인이 아직 남은 것을 보고 팀장에게 미리 일정을 공유합니다."
+          },
+          "turns": [
+            {
+              "id": "l89-c2-t1",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Heads up - we're still waiting on legal sign-off, so Friday looks tight.",
+              "spokenText": "Heads up, we're still waiting on legal sign off, so Friday looks tight.",
+              "highlights": [
+                "Heads up",
+                "sign-off"
+              ],
+              "meaning": {
+                "en": "Heads up - we're still waiting on legal sign-off, so Friday looks tight.",
+                "ja": "早めのご連絡ですが、法務の最終承認待ちで金曜は少しギリギリになりそうです。",
+                "ne": "अगाडि नै जानकारी गराएँ - लिगल साइन-अफ अझै नआएकाले शुक्रबार अलि गाह्रो देखियो।",
+                "zh": "提前通个气 - 我们还在等法务审批，周五上线可能会有点紧。",
+                "ko": "미리 말씀드리면 법무팀 최종 승인을 아직 기다리는 중이라 금요일이 좀 빠듯해 보여요."
+              }
+            },
+            {
+              "id": "l89-c2-t2",
+              "who": "Lead",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Good to know early! Is everything else on track?",
+              "spokenText": "Good to know early! Is everything else on track?",
+              "highlights": [
+                "on track"
+              ],
+              "meaning": {
+                "en": "Good to know early! Is everything else on track?",
+                "ja": "早めに教えてくれて助かるよ！ほかの部分は順調かな？",
+                "ne": "समयमै थाहा पाएर राम्रो भयो! अरू सबै काम चाहिँ ट्र्याकमै छ नि?",
+                "zh": "幸亏提前说了！其他部分都在正轨上吗？",
+                "ko": "미리 알려줘서 고마워요! 나머지 부분은 다 순조롭게 가고 있죠?"
+              }
+            },
+            {
+              "id": "l89-c2-t3",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Yep! Would you rather ship part one on Friday, or push to Tuesday?",
+              "spokenText": "Yep! Would you rather ship part one on Friday, or push to Tuesday?",
+              "highlights": [
+                "Would you rather ship part one on Friday"
+              ],
+              "meaning": {
+                "en": "Yep! Would you rather ship part one on Friday, or push to Tuesday?",
+                "ja": "はい！金曜に第1弾だけ先に出すか、火曜にずらすか、どちらがよいですか？",
+                "ne": "हजुर! शुक्रबार पहिलो भाग मात्र पठाउने कि मंगलबारलाई सार्ने, कुन ठीक होला?",
+                "zh": "对！你看是周五先发第一部分，还是整体推到周二？",
+                "ko": "네! 금요일에 1차분만 먼저 내보낼까요, 아니면 화요일로 미룰까요?"
+              }
+            },
+            {
+              "id": "l89-c2-t4",
+              "who": "Lead",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Thanks for flagging it - let's push the full release to Tuesday.",
+              "spokenText": "Thanks for flagging it, let's push the full release to Tuesday.",
+              "highlights": [
+                "Thanks for flagging it - let's push the full release to Tuesday."
+              ],
+              "meaning": {
+                "en": "Thanks for flagging it - let's push the full release to Tuesday.",
+                "ja": "早めに共有してくれてありがとう。全体を火曜リリースにずらそう。",
+                "ne": "जानकारी गराउनुभएकोमा धन्यवाद - पूरै रिलिज मंगलबारलाई नै सारौँ।",
+                "zh": "谢谢提前提醒 - 咱们把完整发布推到周二吧。",
+                "ko": "미리 짚어줘서 고마워요. 전체 배포를 화요일로 미루죠."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l89-vp-1",
+      "en": "We're still on track for Thursday's client demo.",
+      "spokenText": "We're still on track for Thursday's client demo.",
+      "practiceKind": "vocab",
+      "vocabWord": "on track",
+      "vocabWordSpoken": "on track",
+      "vocabShortGloss": {
+        "ja": "順調・予定通り",
+        "ne": "ठीक गतिमा",
+        "zh": "在正轨上",
+        "ko": "순조로운"
+      },
+      "vocabMeaningEn": "moving smoothly at the right pace to hit the target deadline",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "on track",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: on track",
+        "ja": "重要単語：on track",
+        "ne": "मुख्य शब्द: on track",
+        "zh": "核心词汇：on track",
+        "ko": "핵심 단어: on track"
+      },
+      "meaning": {
+        "en": "moving smoothly at the right pace to hit the target deadline",
+        "ja": "目標の締め切りに間に合うペースで順調に進んでいる状態",
+        "ne": "तोकिएको डेडलाइन भ्याउने गरी सही गतिमा अगाडि बढिरहेको अवस्था",
+        "zh": "按正确节奏顺利推进、能准时赶上目标截止时间",
+        "ko": "목표 마감일에 맞출 수 있도록 순조로운 속도로 진행 중인 상태"
+      },
+      "scene": "meeting-board",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-vp-2",
+      "en": "Legal review is our biggest bottleneck right now.",
+      "spokenText": "Legal review is our biggest bottleneck right now.",
+      "practiceKind": "vocab",
+      "vocabWord": "bottleneck",
+      "vocabWordSpoken": "bottleneck",
+      "vocabShortGloss": {
+        "ja": "渋滞・停滞点",
+        "ne": "अड्किने ठाउँ",
+        "zh": "瓶颈/卡口",
+        "ko": "병목 구간"
+      },
+      "vocabMeaningEn": "one slow step or team queue holding up the rest of the workflow",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "bottleneck",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: bottleneck",
+        "ja": "重要単語：bottleneck",
+        "ne": "मुख्य शब्द: bottleneck",
+        "zh": "核心词汇：bottleneck",
+        "ko": "핵심 단어: bottleneck"
+      },
+      "meaning": {
+        "en": "one slow step or team queue holding up the rest of the workflow",
+        "ja": "全体の作業の流れを遅らせている特定の工程や承認待ちの詰まり",
+        "ne": "अरू सबै कामको गति रोक्ने एउटा ढिलो चरण वा अड्किएको ठाउँ",
+        "zh": "卡住整体流程推进的某个慢环节或集中审批口",
+        "ko": "전체 작업 흐름의 속도를 늦추고 막히게 만드는 특정 구간"
+      },
+      "scene": "meeting-board",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-vp-3",
+      "en": "Waiting on API credentials is my only blocker today.",
+      "spokenText": "Waiting on API credentials is my only blocker today.",
+      "practiceKind": "vocab",
+      "vocabWord": "blocker",
+      "vocabWordSpoken": "blocker",
+      "vocabShortGloss": {
+        "ja": "作業を止める要因",
+        "ne": "अवरोध",
+        "zh": "卡点/阻碍",
+        "ko": "장애 요인"
+      },
+      "vocabMeaningEn": "anything halting your progress until someone else approves, fixes, or sends something",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "blocker",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: blocker",
+        "ja": "重要単語：blocker",
+        "ne": "मुख्य शब्द: blocker",
+        "zh": "核心词汇：blocker",
+        "ko": "핵심 단어: blocker"
+      },
+      "meaning": {
+        "en": "anything halting your progress until someone else approves, fixes, or sends something",
+        "ja": "他者の承認・修正・送付がないと自分の作業が先に進められない要因",
+        "ne": "अर्को व्यक्तिले स्वीकृति वा सामग्री नपठाएसम्म काम रोकिराख्ने अवरोध",
+        "zh": "在别人审批、修复或发来资料前让你无法继续推进的卡点",
+        "ko": "다른 사람의 승인, 수정, 전달이 완료될 때까지 내 작업을 멈추게 하는 요인"
+      },
+      "scene": "meeting-board",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-vp-4",
+      "en": "Do you have an ETA on the final designs?",
+      "spokenText": "Do you have an ETA on the final designs?",
+      "practiceKind": "vocab",
+      "vocabWord": "ETA",
+      "vocabWordSpoken": "E T A",
+      "vocabShortGloss": {
+        "ja": "到着・完了予定",
+        "ne": "अनुमानित समय",
+        "zh": "预计完成时间",
+        "ko": "예상 완료 시각"
+      },
+      "vocabMeaningEn": "estimated time of arrival, used at work for when a task or reply will be ready",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "ETA",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: ETA",
+        "ja": "重要単語：ETA",
+        "ne": "मुख्य शब्द: ETA",
+        "zh": "核心词汇：ETA",
+        "ko": "핵심 단어: ETA"
+      },
+      "meaning": {
+        "en": "estimated time of arrival, used at work for when a task or reply will be ready",
+        "ja": "作業の完了予定時刻や返答が届く目安の時間",
+        "ne": "कुनै काम तयार हुने वा जवाफ आउने अनुमानित समय",
+        "zh": "预计到达或交付完成的时间节点",
+        "ko": "작업 완료나 회신이 도착할 것으로 예상되는 시간"
+      },
+      "scene": "meeting-board",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-vp-5",
+      "en": "I'll wrap up the bug fixes before lunch.",
+      "spokenText": "I'll wrap up the bug fixes before lunch.",
+      "practiceKind": "vocab",
+      "vocabWord": "wrap up",
+      "vocabWordSpoken": "wrap up",
+      "vocabShortGloss": {
+        "ja": "仕上げる・終える",
+        "ne": "काम सकाउनु",
+        "zh": "收尾/完成",
+        "ko": "마무리하다"
+      },
+      "vocabMeaningEn": "to finish the final pieces of a task or bring a meeting to a close",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "wrap up",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: wrap up",
+        "ja": "重要単語：wrap up",
+        "ne": "मुख्य शब्द: wrap up",
+        "zh": "核心词汇：wrap up",
+        "ko": "핵심 단어: wrap up"
+      },
+      "meaning": {
+        "en": "to finish the final pieces of a task or bring a meeting to a close",
+        "ja": "仕事の最後の仕上げを終えること、または会議を締めくくること",
+        "ne": "कामको अन्तिम भाग पूरा गर्नु वा बैठक टुंग्याउनु",
+        "zh": "完成任务的最后收尾，或结束一场会议",
+        "ko": "업무의 마지막 단계를 끝내거나 회의를 마무리하다"
+      },
+      "scene": "meeting-board",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-vp-6",
+      "en": "Do you have bandwidth to review this today?",
+      "spokenText": "Do you have bandwidth to review this today?",
+      "practiceKind": "vocab",
+      "vocabWord": "bandwidth",
+      "vocabWordSpoken": "bandwidth",
+      "vocabShortGloss": {
+        "ja": "時間・余力",
+        "ne": "समय र फुर्सद",
+        "zh": "精力/时间空档",
+        "ko": "업무 여유"
+      },
+      "vocabMeaningEn": "your available time and mental energy to take on another task",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "bandwidth",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: bandwidth",
+        "ja": "重要単語：bandwidth",
+        "ne": "मुख्य शब्द: bandwidth",
+        "zh": "核心词汇：bandwidth",
+        "ko": "핵심 단어: bandwidth"
+      },
+      "meaning": {
+        "en": "your available time and mental energy to take on another task",
+        "ja": "新しい仕事を引き受けられるだけの時間的・精神的な余裕",
+        "ne": "नयाँ काम लिन मिल्ने गरी भएको समय र मानसिक फुर्सद",
+        "zh": "用来承接新任务的时间与精力空档",
+        "ko": "새 업무를 맡을 수 있는 시간적·정신적 여유"
+      },
+      "scene": "meeting-board",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-vp-7",
+      "en": "Keep your standup update short and save deep dives for after.",
+      "spokenText": "Keep your standup update short and save deep dives for after.",
+      "practiceKind": "vocab",
+      "vocabWord": "standup",
+      "vocabWordSpoken": "standup",
+      "vocabShortGloss": {
+        "ja": "朝会・短い定例",
+        "ne": "दैनिक छोटो बैठक",
+        "zh": "每日站会",
+        "ko": "일일 스탠드업"
+      },
+      "vocabMeaningEn": "a short 10-to-15-minute daily team sync to share progress and surface roadblocks",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "standup",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: standup",
+        "ja": "重要単語：standup",
+        "ne": "मुख्य शब्द: standup",
+        "zh": "核心词汇：standup",
+        "ko": "핵심 단어: standup"
+      },
+      "meaning": {
+        "en": "a short 10-to-15-minute daily team sync to share progress and surface roadblocks",
+        "ja": "進捗共有と課題確認のために毎日10〜15分で行う短いチームミーティング",
+        "ne": "प्रगति र अवरोधहरू बाँड्न दैनिक १०-१५ मिनेट गरिने छोटो टिम बैठक",
+        "zh": "每天10到15分钟同步进度并暴露阻碍的简短团队例会",
+        "ko": "진행 상황을 공유하고 막힌 점을 확인하는 10~15분짜리 짧은 일일 팀 회의"
+      },
+      "scene": "meeting-board",
+      "seed": 95,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-vp-8",
+      "en": "Let's do a quick sync right after lunch.",
+      "spokenText": "Let's do a quick sync right after lunch.",
+      "practiceKind": "vocab",
+      "vocabWord": "sync",
+      "vocabWordSpoken": "sync",
+      "vocabShortGloss": {
+        "ja": "すり合わせ",
+        "ne": "कुरा मिलाउने",
+        "zh": "碰头对齐",
+        "ko": "짧은 조율 미팅"
+      },
+      "vocabMeaningEn": "a quick meeting or chat to align on updates and next steps",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "sync",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sync",
+        "ja": "重要単語：sync",
+        "ne": "मुख्य शब्द: sync",
+        "zh": "核心词汇：sync",
+        "ko": "핵심 단어: sync"
+      },
+      "meaning": {
+        "en": "a quick meeting or chat to align on updates and next steps",
+        "ja": "状況や次の進め方を揃えるための短い打ち合わせ",
+        "ne": "कामको स्थिति र अबको कदम मिलाउन गरिने छोटो छलफल",
+        "zh": "为了对齐进度和下一步安排的简短碰头会",
+        "ko": "진행 상황과 다음 단계를 맞추기 위한 짧은 미팅이나 대화"
+      },
+      "scene": "meeting-board",
+      "seed": 96,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-vp-9",
+      "en": "Let's recap our action items before we log off.",
+      "spokenText": "Let's recap our action items before we log off.",
+      "practiceKind": "vocab",
+      "vocabWord": "action items",
+      "vocabWordSpoken": "action items",
+      "vocabShortGloss": {
+        "ja": "担当の作業項目",
+        "ne": "गर्नुपर्ने कामहरू",
+        "zh": "行动项/待办",
+        "ko": "실행 과제"
+      },
+      "vocabMeaningEn": "clear next steps assigned to specific people after a meeting or update",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "action items",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: action items",
+        "ja": "重要単語：action items",
+        "ne": "मुख्य शब्द: action items",
+        "zh": "核心词汇：action items",
+        "ko": "핵심 단어: action items"
+      },
+      "meaning": {
+        "en": "clear next steps assigned to specific people after a meeting or update",
+        "ja": "打ち合わせや報告のあとに決まる、担当者ごとの具体的な作業項目",
+        "ne": "बैठक वा अपडेटपछि कसले के गर्ने भनी तोकिएका स्पष्ट कामहरू",
+        "zh": "会议或沟通后明确分配给具体负责人的下一步待办事项",
+        "ko": "회의나 보고 후 담당자별로 정해지는 구체적인 후속 작업"
+      },
+      "scene": "meeting-board",
+      "seed": 97,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-vp-10",
+      "en": "Once we get sign-off from legal, we can publish.",
+      "spokenText": "Once we get sign-off from legal, we can publish.",
+      "practiceKind": "vocab",
+      "vocabWord": "sign-off",
+      "vocabWordSpoken": "sign off",
+      "vocabShortGloss": {
+        "ja": "最終承認",
+        "ne": "अन्तिम स्वीकृति",
+        "zh": "签字批准",
+        "ko": "최종 승인"
+      },
+      "vocabMeaningEn": "final approval from a lead, client, or legal reviewer before launching",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "sign-off",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sign-off",
+        "ja": "重要単語：sign-off",
+        "ne": "मुख्य शब्द: sign-off",
+        "zh": "核心词汇：sign-off",
+        "ko": "핵심 단어: sign-off"
+      },
+      "meaning": {
+        "en": "final approval from a lead, client, or legal reviewer before launching",
+        "ja": "公開や実行の前に上司・クライアント・法務などから得る最終承認",
+        "ne": "लन्च गर्नुअघि लिड, क्लाइन्ट वा लिगल टिमबाट लिइने अन्तिम स्वीकृति",
+        "zh": "上线前来自主管、客户或法务审核人的最终批准",
+        "ko": "출시나 실행 전에 상사, 고객, 법무 검토자 등에게 받는 최종 승인"
+      },
+      "scene": "meeting-board",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-vp-11",
+      "en": "Thanks for the super clear handoff before your day off.",
+      "spokenText": "Thanks for the super clear handoff before your day off.",
+      "practiceKind": "vocab",
+      "vocabWord": "handoff",
+      "vocabWordSpoken": "handoff",
+      "vocabShortGloss": {
+        "ja": "引き継ぎ",
+        "ne": "काम हस्तान्तरण",
+        "zh": "工作交接",
+        "ko": "인수인계"
+      },
+      "vocabMeaningEn": "cleanly passing a task, shift, or finished work to the next person",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "handoff",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: handoff",
+        "ja": "重要単語：handoff",
+        "ne": "मुख्य शब्द: handoff",
+        "zh": "核心词汇：handoff",
+        "ko": "핵심 단어: handoff"
+      },
+      "meaning": {
+        "en": "cleanly passing a task, shift, or finished work to the next person",
+        "ja": "作業やシフト、完成した成果物を次の担当者へスムーズに渡すこと",
+        "ne": "जिम्मेवारी, शिफ्ट वा तयार काम अर्को सहकर्मीलाई सफासँग सुम्पने काम",
+        "zh": "把任务、班次或已完成环节清楚顺畅地交给下一位同事",
+        "ko": "업무나 교대, 완성된 결과물을 다음 담당자에게 매끄럽게 넘기는 것"
+      },
+      "scene": "meeting-board",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-vp-12",
+      "en": "Always flag risks early so the team can adjust.",
+      "spokenText": "Always flag risks early so the team can adjust.",
+      "practiceKind": "vocab",
+      "vocabWord": "flag early",
+      "vocabWordSpoken": "flag early",
+      "vocabShortGloss": {
+        "ja": "早めに知らせる",
+        "ne": "समयमै सचेत पार्नु",
+        "zh": "尽早预警",
+        "ko": "미리 알리다"
+      },
+      "vocabMeaningEn": "to alert your team about a delay or risk while there is still time to adjust",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "flag risks early",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Status & Sync Words",
+        "ja": "進捗・連携ワード",
+        "ne": "प्रगति र सिंक शब्द",
+        "zh": "进度与协同词",
+        "ko": "진행·협업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: flag early",
+        "ja": "重要単語：flag early",
+        "ne": "मुख्य शब्द: flag early",
+        "zh": "核心词汇：flag early",
+        "ko": "핵심 단어: flag early"
+      },
+      "meaning": {
+        "en": "to alert your team about a delay or risk while there is still time to adjust",
+        "ja": "まだ軌道修正できる段階のうちに、遅れやリスクをチームへ早めに知らせること",
+        "ne": "समय छँदै काममा आउन सक्ने ढिलाइ वा जोखिम टिमलाई बताउनु",
+        "zh": "在还来得及调整时尽早向团队提醒延误或风险",
+        "ko": "일정을 조정할 여유가 있을 때 지연이나 위험 요소를 미리 알리다"
+      },
+      "scene": "meeting-board",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-p-1",
+      "en": "Quick round-robin - Sakura, want to kick us off with your update?",
+      "spokenText": "Quick round-robin, Sakura, want to kick us off with your update?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Wrapped up QA yesterday; today I'm fixing checkout, with zero blockers.",
+        "spokenText": "Wrapped up Q A yesterday; today I'm fixing checkout, with zero blockers."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "Delivering a clean 3-part standup update - Covering Done, Today, and Blockers in one crisp sentence gives clarity fast, and dropping ticket links in chat keeps spoken updates under 15 seconds.",
+        "ja": "3構成（完了・今日・ブロッカー）で手短に報告する（「完了・今日・ブロッカー」を1文にまとめ、細かいリンクはチャットに貼ることで、口頭の報告を15秒以内にすっきり収められます。）",
+        "ne": "सकिएको काम, आजको काम र अवरोध एकै सासमा बताउँदा (सकिएको, आजको काम र अवरोध एकै वाक्यमा भन्दा छरितो हुन्छ, र लिंक च्याटमा राख्दा समय बचत हुन्छ।)",
+        "zh": "用三段式（已完成、今日重点、无卡点）利落汇报（一句话讲清已完成、今日重点和卡点，再把具体工单链接丢进聊天框，口头汇报就能稳稳控制在十五秒内。）",
+        "ko": "완료·오늘 할 일·막힌 점 3단 구성으로 짧게 공유하기 (완료·오늘·막힌 점을 한 문장으로 말하고 세부 링크는 채팅에 올리면 구두 보고를 15초 안에 깔끔히 마칠 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Delivering a clean 3-part standup update",
+        "ja": "順番に手短にいこうか。サクラ、最初のアップデートお願いできる？",
+        "ne": "छोटकरीमा पालैपालो जाऔँ - साकुरा, तपाईंको अपडेटबाट सुरु गर्ने हो?",
+        "zh": "我们来快速轮一圈，Sakura，你先来同步一下进度好吗？",
+        "ko": "빠르게 돌아가면서 공유할게요. 사쿠라, 먼저 진행 상황 말씀해 주실래요?"
+      },
+      "scene": "meeting-board",
+      "seed": 101,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l89-r-1",
+      "en": "Wrapped up QA yesterday; today I'm fixing checkout, with zero blockers.",
+      "spokenText": "Wrapped up Q A yesterday; today I'm fixing checkout, with zero blockers.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Quick round-robin - Sakura, want to kick us off with your update?\" (Covering Done, Today, and Blockers in one crisp sentence gives clarity fast, and dropping ticket links in chat keeps spoken updates under 15 seconds.)",
+        "ja": "「Quick round-robin - Sakura, want to kick us off with your update?」と言われたときの返事（「完了・今日・ブロッカー」を1文にまとめ、細かいリンクはチャットに貼ることで、口頭の報告を15秒以内にすっきり収められます。）",
+        "ne": "\"Quick round-robin - Sakura, want to kick us off with your update?\" भन्दा फर्काउने जवाफ (सकिएको, आजको काम र अवरोध एकै वाक्यमा भन्दा छरितो हुन्छ, र लिंक च्याटमा राख्दा समय बचत हुन्छ।)",
+        "zh": "当对方说“Quick round-robin - Sakura, want to kick us off with your update?”时的回应（一句话讲清已完成、今日重点和卡点，再把具体工单链接丢进聊天框，口头汇报就能稳稳控制在十五秒内。）",
+        "ko": "\"Quick round-robin - Sakura, want to kick us off with your update?\"라고 말을 걸어왔을 때의 대답 (완료·오늘·막힌 점을 한 문장으로 말하고 세부 링크는 채팅에 올리면 구두 보고를 15초 안에 깔끔히 마칠 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Delivering a clean 3-part standup update",
+        "ja": "昨日はQAを完了しました。今日は決済修正に集中していて、ブロッカーはありません。",
+        "ne": "हिजो QA सकाएँ; आज चेकआउट मिलाउँदै छु र कुनै अवरोध छैन।",
+        "zh": "昨天测完了 QA；今天主攻结账修复，目前没有卡点。",
+        "ko": "어제 QA를 마쳤고 오늘은 결제 오류를 수정할 예정이며, 막힌 부분은 없습니다."
+      },
+      "scene": "meeting-board",
+      "seed": 102,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l89-r-2",
+      "en": "Yesterday I wrapped up the survey; today my focus is the slides, no blockers.",
+      "spokenText": "Yesterday I wrapped up the survey; today my focus is the slides, no blockers.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Quick round-robin - Sakura, want to kick us off with your update?\" (Covering Done, Today, and Blockers in one crisp sentence gives clarity fast, and dropping ticket links in chat keeps spoken updates under 15 seconds.)",
+        "ja": "「Quick round-robin - Sakura, want to kick us off with your update?」と言われたときの返事（「完了・今日・ブロッカー」を1文にまとめ、細かいリンクはチャットに貼ることで、口頭の報告を15秒以内にすっきり収められます。）",
+        "ne": "\"Quick round-robin - Sakura, want to kick us off with your update?\" भन्दा फर्काउने जवाफ (सकिएको, आजको काम र अवरोध एकै वाक्यमा भन्दा छरितो हुन्छ, र लिंक च्याटमा राख्दा समय बचत हुन्छ।)",
+        "zh": "当对方说“Quick round-robin - Sakura, want to kick us off with your update?”时的回应（一句话讲清已完成、今日重点和卡点，再把具体工单链接丢进聊天框，口头汇报就能稳稳控制在十五秒内。）",
+        "ko": "\"Quick round-robin - Sakura, want to kick us off with your update?\"라고 말을 걸어왔을 때의 대답 (완료·오늘·막힌 점을 한 문장으로 말하고 세부 링크는 채팅에 올리면 구두 보고를 15초 안에 깔끔히 마칠 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Delivering a clean 3-part standup update",
+        "ja": "昨日は調査を終えました。今日はスライド作成が中心で、ブロッカーはありません。",
+        "ne": "हिजो सर्भे सकाएँ; आज मेरो ध्यान स्लाइडमा छ, र कुनै अवरोध छैन।",
+        "zh": "昨天完成了调研；今天重心在幻灯片上，没有卡点。",
+        "ko": "어제 설문을 마무리했고 오늘은 슬라이드 작업이 중심이며, 막힌 부분은 없어요."
+      },
+      "scene": "meeting-board",
+      "seed": 103,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l89-r-3",
+      "en": "I'll drop the ticket link in the chat right now.",
+      "spokenText": "I'll drop the ticket link in the chat right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Quick round-robin - Sakura, want to kick us off with your update?\" (Covering Done, Today, and Blockers in one crisp sentence gives clarity fast, and dropping ticket links in chat keeps spoken updates under 15 seconds.)",
+        "ja": "「Quick round-robin - Sakura, want to kick us off with your update?」と言われたときの返事（「完了・今日・ブロッカー」を1文にまとめ、細かいリンクはチャットに貼ることで、口頭の報告を15秒以内にすっきり収められます。）",
+        "ne": "\"Quick round-robin - Sakura, want to kick us off with your update?\" भन्दा फर्काउने जवाफ (सकिएको, आजको काम र अवरोध एकै वाक्यमा भन्दा छरितो हुन्छ, र लिंक च्याटमा राख्दा समय बचत हुन्छ।)",
+        "zh": "当对方说“Quick round-robin - Sakura, want to kick us off with your update?”时的回应（一句话讲清已完成、今日重点和卡点，再把具体工单链接丢进聊天框，口头汇报就能稳稳控制在十五秒内。）",
+        "ko": "\"Quick round-robin - Sakura, want to kick us off with your update?\"라고 말을 걸어왔을 때의 대답 (완료·오늘·막힌 점을 한 문장으로 말하고 세부 링크는 채팅에 올리면 구두 보고를 15초 안에 깔끔히 마칠 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Delivering a clean 3-part standup update",
+        "ja": "今すぐチャットにチケットのリンクを貼っておきますね。",
+        "ne": "म अहिल्यै च्याटमा टिकटको लिंक राखिदिन्छु है।",
+        "zh": "我现在就把工单链接发到聊天框里。",
+        "ko": "지금 바로 채팅창에 티켓 링크 올려둘게요."
+      },
+      "scene": "meeting-board",
+      "seed": 104,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l89-p-2",
+      "en": "Anything blocking you that I can help clear?",
+      "spokenText": "Anything blocking you that I can help clear?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I hit a blocker on the API key - could you nudge platform?",
+        "spokenText": "I hit a blocker on the A P I key - could you nudge platform?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "Asking your lead to clear a bottleneck - Unblocking cross-team waits is one of a manager's main jobs. Naming the blocker neutrally and asking for a polite \"nudge\" gets help without blaming anyone.",
+        "ja": "作業が止まっている箇所を伝え、上司から声をかけてもらう（他部署待ちの解消はマネージャーの本来の役割です。原因を客観的に伝え、「軽く声をかけて（nudge）」と頼めば角が立ちません。）",
+        "ne": "अड्किएको काम खुलाउन लिडलाई अर्को टिम घच्घच्याइदिन भन्दा (अर्को टिमका कारण रोकिएको काम खुलाउनु म्यानेजरको मुख्य जिम्मेवारी हो। कसैलाई दोष नदिई स्पष्ट अवरोध बताउँदा तुरुन्त समाधान मिल्छ।)",
+        "zh": "点明当前卡点并请主管出面帮忙催促（帮组员疏通跨团队等待本来就是主管的核心职责；中立地说明具体卡点并请主管催一下（nudge），既高效又不伤和气。）",
+        "ko": "막혀 있는 병목을 알리고 팀장에게 타 팀 독촉 부탁하기 (타 팀 대기 문제를 풀어주는 건 팀장의 핵심 역할이에요. 원인을 중립적으로 말하고 가볍게 연락(nudge)해 달라고 부탁하면 깔끔해요.)"
+      },
+      "meaning": {
+        "en": "Asking your lead to clear a bottleneck",
+        "ja": "何か作業が止まっていて、私の方から解消を手伝えることはある？",
+        "ne": "काम अड्काइरहेको त्यस्तो केही छ, जुन फुकाउन म मद्दत गर्न सक्छु?",
+        "zh": "有什么卡住你的地方需要我帮忙疏通吗？",
+        "ko": "진행에 막히는 부분 중에 제가 풀어줄 만한 게 있을까요?"
+      },
+      "scene": "meeting-board",
+      "seed": 105,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-r-4",
+      "en": "I hit a blocker on the API key - could you nudge platform?",
+      "spokenText": "I hit a blocker on the A P I key - could you nudge platform?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Anything blocking you that I can help clear?\" (Unblocking cross-team waits is one of a manager's main jobs. Naming the blocker neutrally and asking for a polite \"nudge\" gets help without blaming anyone.)",
+        "ja": "「Anything blocking you that I can help clear?」と言われたときの返事（他部署待ちの解消はマネージャーの本来の役割です。原因を客観的に伝え、「軽く声をかけて（nudge）」と頼めば角が立ちません。）",
+        "ne": "\"Anything blocking you that I can help clear?\" भन्दा फर्काउने जवाफ (अर्को टिमका कारण रोकिएको काम खुलाउनु म्यानेजरको मुख्य जिम्मेवारी हो। कसैलाई दोष नदिई स्पष्ट अवरोध बताउँदा तुरुन्त समाधान मिल्छ।)",
+        "zh": "当对方说“Anything blocking you that I can help clear?”时的回应（帮组员疏通跨团队等待本来就是主管的核心职责；中立地说明具体卡点并请主管催一下（nudge），既高效又不伤和气。）",
+        "ko": "\"Anything blocking you that I can help clear?\"라고 말을 걸어왔을 때의 대답 (타 팀 대기 문제를 풀어주는 건 팀장의 핵심 역할이에요. 원인을 중립적으로 말하고 가볍게 연락(nudge)해 달라고 부탁하면 깔끔해요.)"
+      },
+      "meaning": {
+        "en": "Asking your lead to clear a bottleneck",
+        "ja": "APIキー待ちで作業が止まっていまして、プラットフォームチームへ声をかけていただけますか？",
+        "ne": "API की नपाएर काम अड्कियो - प्लेटफर्म टिमलाई एकपटक भनिदिन मिल्छ कि?",
+        "zh": "我在 API 密钥这儿卡住了 - 您能帮忙催一下平台组吗？",
+        "ko": "API 키 때문에 작업이 막혔는데, 플랫폼팀에 한번 연락해 주실 수 있을까요?"
+      },
+      "scene": "meeting-board",
+      "seed": 106,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-r-5",
+      "en": "Could you nudge the vendor on the test login, or point me to a backup?",
+      "spokenText": "Could you nudge the vendor on the test login, or point me to a backup?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Anything blocking you that I can help clear?\" (Unblocking cross-team waits is one of a manager's main jobs. Naming the blocker neutrally and asking for a polite \"nudge\" gets help without blaming anyone.)",
+        "ja": "「Anything blocking you that I can help clear?」と言われたときの返事（他部署待ちの解消はマネージャーの本来の役割です。原因を客観的に伝え、「軽く声をかけて（nudge）」と頼めば角が立ちません。）",
+        "ne": "\"Anything blocking you that I can help clear?\" भन्दा फर्काउने जवाफ (अर्को टिमका कारण रोकिएको काम खुलाउनु म्यानेजरको मुख्य जिम्मेवारी हो। कसैलाई दोष नदिई स्पष्ट अवरोध बताउँदा तुरुन्त समाधान मिल्छ।)",
+        "zh": "当对方说“Anything blocking you that I can help clear?”时的回应（帮组员疏通跨团队等待本来就是主管的核心职责；中立地说明具体卡点并请主管催一下（nudge），既高效又不伤和气。）",
+        "ko": "\"Anything blocking you that I can help clear?\"라고 말을 걸어왔을 때의 대답 (타 팀 대기 문제를 풀어주는 건 팀장의 핵심 역할이에요. 원인을 중립적으로 말하고 가볍게 연락(nudge)해 달라고 부탁하면 깔끔해요.)"
+      },
+      "meaning": {
+        "en": "Asking your lead to clear a bottleneck",
+        "ja": "テスト用ログインについてベンダーへ軽く催促していただくか、別の相談先を教えていただけますか？",
+        "ne": "टेस्ट लगइनको लागि भेन्डरलाई हल्का ताकेता गरिदिन वा अर्को विकल्प देखाइदिन मिल्छ?",
+        "zh": "能帮忙催一下供应商发测试账号，或者指个备选对接人吗？",
+        "ko": "테스트 로그인 관련해서 업체에 연락해 주시거나 대신 문의할 곳을 알려주실 수 있을까요?"
+      },
+      "scene": "meeting-board",
+      "seed": 107,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-p-3",
+      "en": "Our checkout tests are stuck on the API key bottleneck.",
+      "spokenText": "Our checkout tests are stuck on the A P I key bottleneck.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "On it! I'll message their lead right after standup.",
+        "spokenText": "On it! I'll message their lead right after standup."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "Jumping in fast to unblock a teammate - \"On it!\" signals immediate ownership without slowing down the standup.",
+        "ja": "ブロッカーを聞いてすぐ対応を引き受ける返答（\"On it!\"（すぐ動くよ！）と返すと、朝会のテンポを止めずに頼もしさが伝わります。）",
+        "ne": "साथीको काम खुलाउन तुरुन्तै पहल गर्ने जवाफ दिँदा (\"On it!\" भन्नाले मीटिङ लम्ब्याउन नपरी तुरुन्त जिम्मा लिएको बुझाउँछ।)",
+        "zh": "听到同事卡点后爽快接手帮忙疏通（一句 \"On it!\" 干脆接下协调动作，既不拖慢站会节奏又让人安心。）",
+        "ko": "막힌 부분을 듣고 즉시 해결하겠다고 답하기 ('On it!'이라고 답하면 스탠드업 흐름을 끊지 않으면서 든든하게 바로 챙겨주는 느낌을 줘요.)"
+      },
+      "meaning": {
+        "en": "Jumping in fast to unblock a teammate",
+        "ja": "APIキー待ちのボトルネックで決済テストが進まない状態です。",
+        "ne": "API कीको अवरोधले गर्दा हाम्रो चेकआउट टेस्ट अड्किएको छ।",
+        "zh": "我们的结账测试卡在 API 密钥这个瓶颈上了。",
+        "ko": "API 키 병목 때문에 결제 테스트가 멈춰 있어요."
+      },
+      "scene": "meeting-board",
+      "seed": 108,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-r-6",
+      "en": "On it! I'll message their lead right after standup.",
+      "spokenText": "On it! I'll message their lead right after standup.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Our checkout tests are stuck on the API key bottleneck.\" (\"On it!\" signals immediate ownership without slowing down the standup.)",
+        "ja": "「Our checkout tests are stuck on the API key bottleneck.」と言われたときの返事（\"On it!\"（すぐ動くよ！）と返すと、朝会のテンポを止めずに頼もしさが伝わります。）",
+        "ne": "\"Our checkout tests are stuck on the API key bottleneck.\" भन्दा फर्काउने जवाफ (\"On it!\" भन्नाले मीटिङ लम्ब्याउन नपरी तुरुन्त जिम्मा लिएको बुझाउँछ।)",
+        "zh": "当对方说“Our checkout tests are stuck on the API key bottleneck.”时的回应（一句 \"On it!\" 干脆接下协调动作，既不拖慢站会节奏又让人安心。）",
+        "ko": "\"Our checkout tests are stuck on the API key bottleneck.\"라고 말을 걸어왔을 때의 대답 ('On it!'이라고 답하면 스탠드업 흐름을 끊지 않으면서 든든하게 바로 챙겨주는 느낌을 줘요.)"
+      },
+      "meaning": {
+        "en": "Jumping in fast to unblock a teammate",
+        "ja": "了解！朝会が終わったらすぐ先方のリーダーに連絡するね。",
+        "ne": "भइहाल्छ! स्ट्यान्डअप सकिनेबित्तिकै म उनीहरूको लिडलाई म्यासेज गर्छु।",
+        "zh": "包在我身上！站会一结束我就给他们组长发消息。",
+        "ko": "알겠어요! 스탠드업 끝나자마자 그쪽 팀장님께 바로 메시지 넣을게요."
+      },
+      "scene": "meeting-board",
+      "seed": 109,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-r-7",
+      "en": "Let's do a quick sync after this and get you unblocked.",
+      "spokenText": "Let's do a quick sync after this and get you unblocked.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Our checkout tests are stuck on the API key bottleneck.\" (\"On it!\" signals immediate ownership without slowing down the standup.)",
+        "ja": "「Our checkout tests are stuck on the API key bottleneck.」と言われたときの返事（\"On it!\"（すぐ動くよ！）と返すと、朝会のテンポを止めずに頼もしさが伝わります。）",
+        "ne": "\"Our checkout tests are stuck on the API key bottleneck.\" भन्दा फर्काउने जवाफ (\"On it!\" भन्नाले मीटिङ लम्ब्याउन नपरी तुरुन्त जिम्मा लिएको बुझाउँछ।)",
+        "zh": "当对方说“Our checkout tests are stuck on the API key bottleneck.”时的回应（一句 \"On it!\" 干脆接下协调动作，既不拖慢站会节奏又让人安心。）",
+        "ko": "\"Our checkout tests are stuck on the API key bottleneck.\"라고 말을 걸어왔을 때의 대답 ('On it!'이라고 답하면 스탠드업 흐름을 끊지 않으면서 든든하게 바로 챙겨주는 느낌을 줘요.)"
+      },
+      "meaning": {
+        "en": "Jumping in fast to unblock a teammate",
+        "ja": "朝会のあとすぐ軽くすり合わせて、止まっているところを解消しよう。",
+        "ne": "यसपछि एकछिन छोटो सिंक गरेर तपाईंको अवरोध खुलाऔँला नि।",
+        "zh": "散会后我们快速碰一下，帮你把卡点疏通。",
+        "ko": "회의 끝나고 잠깐 짧게 맞춰보면서 막힌 걸 풀어보죠."
+      },
+      "scene": "meeting-board",
+      "seed": 110,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-p-4",
+      "en": "Just looping back - the final file is live in the shared folder now!",
+      "spokenText": "Just looping back, the final file is live in the shared folder now!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Awesome, thanks for the clean handoff!",
+        "spokenText": "Awesome, thanks for the clean handoff!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "Closing the loop once action items are finished - A crisp completion signal lets everyone know the work is done without having to chase you.",
+        "ja": "完了後にきちんと完了報告を入れて締める（完了をひと声伝えるだけで、周囲がわざわざ進捗を聞き直す手間がなくなります。）",
+        "ne": "काम सकिएपछि जानकारी दिएर कुरा टुंग्याउने (काम सकियो भनेर स्पष्ट जानकारी दिँदा अरूले फेरि सोधिरहनुपर्दैन।)",
+        "zh": "完成后及时回信闭环（清晰的收尾信号，让大家不用追问就知道事情已落地。）",
+        "ko": "작업 완료 후 깔끔하게 마무리 공유하기 (완료 사실을 명확히 알리면 동료들이 따로 진행 상황을 물어보지 않아도 돼요.)"
+      },
+      "meaning": {
+        "en": "Closing the loop once action items are finished",
+        "ja": "完了のご報告です。最終ファイル、共有フォルダにアップしました！",
+        "ne": "जानकारीको लागि मात्र - अन्तिम फाइल अब साझा फोल्डरमा अपलोड भइसकेको छ है!",
+        "zh": "回来同步一下 - 最终文件已经放到共享文件夹里啦！",
+        "ko": "마무리 공유드려요. 최종 파일 지금 공유 폴더에 올려두었습니다!"
+      },
+      "scene": "meeting-board",
+      "seed": 111,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-p-5",
+      "en": "Wrapped up my action items from standup - link is in the chat.",
+      "spokenText": "Wrapped up my action items from standup, link is in the chat.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Awesome, thanks for the clean handoff!",
+        "spokenText": "Awesome, thanks for the clean handoff!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "Closing the loop once action items are finished - A crisp completion signal lets everyone know the work is done without having to chase you.",
+        "ja": "完了後にきちんと完了報告を入れて締める（完了をひと声伝えるだけで、周囲がわざわざ進捗を聞き直す手間がなくなります。）",
+        "ne": "काम सकिएपछि जानकारी दिएर कुरा टुंग्याउने (काम सकियो भनेर स्पष्ट जानकारी दिँदा अरूले फेरि सोधिरहनुपर्दैन।)",
+        "zh": "完成后及时回信闭环（清晰的收尾信号，让大家不用追问就知道事情已落地。）",
+        "ko": "작업 완료 후 깔끔하게 마무리 공유하기 (완료 사실을 명확히 알리면 동료들이 따로 진행 상황을 물어보지 않아도 돼요.)"
+      },
+      "meaning": {
+        "en": "Closing the loop once action items are finished",
+        "ja": "朝会で決まった自分の担当タスクをすべて終えました。リンクはチャットにあります。",
+        "ne": "स्ट्यान्डअपका मेरा कामहरू सकिए - लिंक च्याटमा राखेको छु।",
+        "zh": "站会分派给我的行动项都搞定了，链接发在群里了。",
+        "ko": "스탠드업에서 맡은 실행 과제 다 마쳤고, 링크는 채팅에 올렸어요."
+      },
+      "scene": "meeting-board",
+      "seed": 112,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-r-8",
+      "en": "Awesome, thanks for the clean handoff!",
+      "spokenText": "Awesome, thanks for the clean handoff!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Daily Standup",
+        "ja": "朝会の進捗共有",
+        "ne": "दैनिक स्ट्यान्डअप",
+        "zh": "每日站会汇报",
+        "ko": "일일 스탠드업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Just looping back - the final file is live in the shared folder now!\" (A crisp completion signal lets everyone know the work is done without having to chase you.)",
+        "ja": "「Just looping back - the final file is live in the shared folder now!」と言われたときの返事（完了をひと声伝えるだけで、周囲がわざわざ進捗を聞き直す手間がなくなります。）",
+        "ne": "\"Just looping back - the final file is live in the shared folder now!\" भन्दा फर्काउने जवाफ (काम सकियो भनेर स्पष्ट जानकारी दिँदा अरूले फेरि सोधिरहनुपर्दैन।)",
+        "zh": "当对方说“Just looping back - the final file is live in the shared folder now!”时的回应（清晰的收尾信号，让大家不用追问就知道事情已落地。）",
+        "ko": "\"Just looping back - the final file is live in the shared folder now!\"라고 말을 걸어왔을 때의 대답 (완료 사실을 명확히 알리면 동료들이 따로 진행 상황을 물어보지 않아도 돼요.)"
+      },
+      "meaning": {
+        "en": "Closing the loop once action items are finished",
+        "ja": "完璧！きれいな引き継ぎをありがとう！",
+        "ne": "बढिया, सफा ह्यान्ड-अफको लागि धन्यवाद!",
+        "zh": "太棒了，谢谢这么清爽的交接！",
+        "ko": "좋아요, 깔끔한 인수인계 고마워요!"
+      },
+      "scene": "meeting-board",
+      "seed": 113,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-p-6",
+      "en": "How are we tracking for Friday's launch?",
+      "spokenText": "How are we tracking for Friday's launch?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "We're on track overall, just waiting on legal sign-off.",
+        "spokenText": "We're on track overall, just waiting on legal sign off."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Early Heads-Up",
+        "ja": "早めのリスク共有",
+        "ne": "समयमै पूर्वजानकारी",
+        "zh": "提前风险预警",
+        "ko": "일정 위험 미리 공유"
+      },
+      "contextCue": {
+        "en": "Reassuring when on track or raising an early \"Heads up\" - Starting with good news keeps your manager calm, and a neutral \"Heads up\" 24 to 48 hours early gives time to adjust without blaming coworkers.",
+        "ja": "順調な状況を伝える・締め切りリスクを早めに知らせる（最初に「順調（on track）」と伝えつつ、遅れそうなときは調整が効くうちに中立な表現で知らせると信頼が高まります。）",
+        "ne": "काम ट्र्याकमा छ भनी आश्वस्त पार्दा वा जोखिम समयमै बताउँदा (सुरुमै काम ट्र्याकमा छ भन्दा म्यानेजर ढुक्क हुन्छन्, र कसैलाई दोष नदिई समय छँदै \"Heads up\" दिँदा सजिलै योजना मिलाउन सकिन्छ।)",
+        "zh": "同步整体在正轨上或提前预警排期风险（先报平安让主管放心；有风险时在还来得及调整的窗口中立发出提醒，绝不甩锅。）",
+        "ko": "순조로운 현황 알리기와 마감 위험 미리 귀띔하기 (먼저 순조롭다는 소식을 전하고, 지연 위험은 조정할 수 있을 때 중립적인 톤으로 미리 알리면 신뢰가 높아져요.)"
+      },
+      "meaning": {
+        "en": "Reassuring when on track or raising an early \"Heads up\"",
+        "ja": "金曜のローンチに向けて、進捗はどうかな？",
+        "ne": "शुक्रबारको लन्चको लागि हाम्रो काम कस्तो चल्दैछ?",
+        "zh": "周五上线目前推进得怎么样？",
+        "ko": "금요일 출시 일정은 어떻게 진행되고 있어요?"
+      },
+      "scene": "meeting-board",
+      "seed": 114,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l89-r-9",
+      "en": "We're on track overall, just waiting on legal sign-off.",
+      "spokenText": "We're on track overall, just waiting on legal sign off.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Early Heads-Up",
+        "ja": "早めのリスク共有",
+        "ne": "समयमै पूर्वजानकारी",
+        "zh": "提前风险预警",
+        "ko": "일정 위험 미리 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"How are we tracking for Friday's launch?\" (Starting with good news keeps your manager calm, and a neutral \"Heads up\" 24 to 48 hours early gives time to adjust without blaming coworkers.)",
+        "ja": "「How are we tracking for Friday's launch?」と言われたときの返事（最初に「順調（on track）」と伝えつつ、遅れそうなときは調整が効くうちに中立な表現で知らせると信頼が高まります。）",
+        "ne": "\"How are we tracking for Friday's launch?\" भन्दा फर्काउने जवाफ (सुरुमै काम ट्र्याकमा छ भन्दा म्यानेजर ढुक्क हुन्छन्, र कसैलाई दोष नदिई समय छँदै \"Heads up\" दिँदा सजिलै योजना मिलाउन सकिन्छ।)",
+        "zh": "当对方说“How are we tracking for Friday's launch?”时的回应（先报平安让主管放心；有风险时在还来得及调整的窗口中立发出提醒，绝不甩锅。）",
+        "ko": "\"How are we tracking for Friday's launch?\"라고 말을 걸어왔을 때의 대답 (먼저 순조롭다는 소식을 전하고, 지연 위험은 조정할 수 있을 때 중립적인 톤으로 미리 알리면 신뢰가 높아져요.)"
+      },
+      "meaning": {
+        "en": "Reassuring when on track or raising an early \"Heads up\"",
+        "ja": "全体的には順調で、あとは法務の最終承認を待っているところです。",
+        "ne": "समग्रमा ठीक ट्र्याकमा छौँ, खालि लिगल साइन-अफ मात्र कुरिरहेका छौँ।",
+        "zh": "我们整体进度在正轨上，目前只等法务的最终签字批准了。",
+        "ko": "전반적으로 일정대로 잘 가고 있고, 법무팀 최종 승인만 기다리는 중입니다."
+      },
+      "scene": "meeting-board",
+      "seed": 115,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l89-r-10",
+      "en": "Quick update: we're on track for Thursday, just polishing the last two slides.",
+      "spokenText": "Quick update: we're on track for Thursday, just polishing the last two slides.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Early Heads-Up",
+        "ja": "早めのリスク共有",
+        "ne": "समयमै पूर्वजानकारी",
+        "zh": "提前风险预警",
+        "ko": "일정 위험 미리 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"How are we tracking for Friday's launch?\" (Starting with good news keeps your manager calm, and a neutral \"Heads up\" 24 to 48 hours early gives time to adjust without blaming coworkers.)",
+        "ja": "「How are we tracking for Friday's launch?」と言われたときの返事（最初に「順調（on track）」と伝えつつ、遅れそうなときは調整が効くうちに中立な表現で知らせると信頼が高まります。）",
+        "ne": "\"How are we tracking for Friday's launch?\" भन्दा फर्काउने जवाफ (सुरुमै काम ट्र्याकमा छ भन्दा म्यानेजर ढुक्क हुन्छन्, र कसैलाई दोष नदिई समय छँदै \"Heads up\" दिँदा सजिलै योजना मिलाउन सकिन्छ।)",
+        "zh": "当对方说“How are we tracking for Friday's launch?”时的回应（先报平安让主管放心；有风险时在还来得及调整的窗口中立发出提醒，绝不甩锅。）",
+        "ko": "\"How are we tracking for Friday's launch?\"라고 말을 걸어왔을 때의 대답 (먼저 순조롭다는 소식을 전하고, 지연 위험은 조정할 수 있을 때 중립적인 톤으로 미리 알리면 신뢰가 높아져요.)"
+      },
+      "meaning": {
+        "en": "Reassuring when on track or raising an early \"Heads up\"",
+        "ja": "簡単な進捗共有です。木曜に向けて順調で、最後の2枚を整えているところです。",
+        "ne": "छोटो अपडेट: हामी बिहीबारको लागि ठीक ट्र्याकमा छौँ, अन्तिम दुई स्लाइड चिटिक्क पार्दै छु।",
+        "zh": "简单同步下：周四交付完全在正轨上，正在打磨最后两页。",
+        "ko": "짧게 공유드리면 목요일 일정대로 순조롭고 마지막 두 장만 다듬고 있어요."
+      },
+      "scene": "meeting-board",
+      "seed": 116,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l89-r-11",
+      "en": "Heads up - we're still waiting on final copy, so Friday might be tight.",
+      "spokenText": "Heads up, we're still waiting on final copy, so Friday might be tight.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Early Heads-Up",
+        "ja": "早めのリスク共有",
+        "ne": "समयमै पूर्वजानकारी",
+        "zh": "提前风险预警",
+        "ko": "일정 위험 미리 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"How are we tracking for Friday's launch?\" (Starting with good news keeps your manager calm, and a neutral \"Heads up\" 24 to 48 hours early gives time to adjust without blaming coworkers.)",
+        "ja": "「How are we tracking for Friday's launch?」と言われたときの返事（最初に「順調（on track）」と伝えつつ、遅れそうなときは調整が効くうちに中立な表現で知らせると信頼が高まります。）",
+        "ne": "\"How are we tracking for Friday's launch?\" भन्दा फर्काउने जवाफ (सुरुमै काम ट्र्याकमा छ भन्दा म्यानेजर ढुक्क हुन्छन्, र कसैलाई दोष नदिई समय छँदै \"Heads up\" दिँदा सजिलै योजना मिलाउन सकिन्छ।)",
+        "zh": "当对方说“How are we tracking for Friday's launch?”时的回应（先报平安让主管放心；有风险时在还来得及调整的窗口中立发出提醒，绝不甩锅。）",
+        "ko": "\"How are we tracking for Friday's launch?\"라고 말을 걸어왔을 때의 대답 (먼저 순조롭다는 소식을 전하고, 지연 위험은 조정할 수 있을 때 중립적인 톤으로 미리 알리면 신뢰가 높아져요.)"
+      },
+      "meaning": {
+        "en": "Reassuring when on track or raising an early \"Heads up\"",
+        "ja": "早めのご連絡ですが、最終原稿をまだ待っているため金曜は少しギリギリかもしれません。",
+        "ne": "अगाडि नै जानकारी गराएँ - हामी अझै अन्तिम कपी कुरिरहेका छौँ, त्यसैले शुक्रबार अलि गाह्रो पर्न सक्छ।",
+        "zh": "提前跟您通个气 - 我们还在等最终文案，所以周五可能会有点紧。",
+        "ko": "미리 말씀드리면, 최종 문구를 아직 기다리는 중이라 금요일 일정이 조금 빠듯할 수 있어요."
+      },
+      "scene": "meeting-board",
+      "seed": 117,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l89-p-7",
+      "en": "Would you rather ship part one on Friday, or push the full release to Tuesday?",
+      "spokenText": "Would you rather ship part one on Friday, or push the full release to Tuesday?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Thanks for flagging it - let's push the full release to Tuesday.",
+        "spokenText": "Thanks for flagging it, let's push the full release to Tuesday."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Early Heads-Up",
+        "ja": "早めのリスク共有",
+        "ne": "समयमै पूर्वजानकारी",
+        "zh": "提前风险预警",
+        "ko": "일정 위험 미리 공유"
+      },
+      "contextCue": {
+        "en": "Offering two smart options & an updated ETA when delayed - Bringing solutions instead of just dropping a problem makes it easy for your lead to decide fast.",
+        "ja": "遅れが出そうなときに現実的な選択肢を2つと新しい予定（ETA）を出す（問題だけを投げるのではなく、解決策を2つセットで持っていくと上司が即断しやすくなります。）",
+        "ne": "ढिलाइ हुँदा दुईवटा व्यावहारिक विकल्प र नयाँ ETA दिँदा (समस्या मात्र सुनाउनुको सट्टा दुईवटा समाधानका विकल्प सँगै ल्याउँदा लिडलाई छिटो निर्णय लिन सजिलो हुन्छ।)",
+        "zh": "延期风险出现时提供两个明智方案与新 ETA（带着现成方案去沟通而不是只抛问题，能让主管更快拍板。）",
+        "ko": "지연될 때 현명한 두 가지 대안과 새 예상 완료 시각(ETA) 제시하기 (문제만 던지는 대신 해결책 두 가지를 함께 가져가면 팀장이 빠르게 결정할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Offering two smart options & an updated ETA when delayed",
+        "ja": "金曜に第1弾だけ先に出すのと、全体を火曜にずらすのとでは、どちらがよいでしょうか？",
+        "ne": "शुक्रबार पहिलो भाग मात्र पठाउने कि पूरै रिलिज मंगलबारलाई सार्ने, कुन ठीक होला?",
+        "zh": "您看是周五先发第一部分，还是把完整发布推到周二？",
+        "ko": "금요일에 1차분만 먼저 내보낼까요, 아니면 전체 배포를 화요일로 미루는 게 나을까요?"
+      },
+      "scene": "meeting-board",
+      "seed": 118,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-p-8",
+      "en": "Legal sign-off is our bottleneck, so the updated ETA is Monday morning.",
+      "spokenText": "Legal sign off is our bottleneck, so the updated E T A is Monday morning.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Thanks for flagging it - let's push the full release to Tuesday.",
+        "spokenText": "Thanks for flagging it, let's push the full release to Tuesday."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Early Heads-Up",
+        "ja": "早めのリスク共有",
+        "ne": "समयमै पूर्वजानकारी",
+        "zh": "提前风险预警",
+        "ko": "일정 위험 미리 공유"
+      },
+      "contextCue": {
+        "en": "Offering two smart options & an updated ETA when delayed - Bringing solutions instead of just dropping a problem makes it easy for your lead to decide fast.",
+        "ja": "遅れが出そうなときに現実的な選択肢を2つと新しい予定（ETA）を出す（問題だけを投げるのではなく、解決策を2つセットで持っていくと上司が即断しやすくなります。）",
+        "ne": "ढिलाइ हुँदा दुईवटा व्यावहारिक विकल्प र नयाँ ETA दिँदा (समस्या मात्र सुनाउनुको सट्टा दुईवटा समाधानका विकल्प सँगै ल्याउँदा लिडलाई छिटो निर्णय लिन सजिलो हुन्छ।)",
+        "zh": "延期风险出现时提供两个明智方案与新 ETA（带着现成方案去沟通而不是只抛问题，能让主管更快拍板。）",
+        "ko": "지연될 때 현명한 두 가지 대안과 새 예상 완료 시각(ETA) 제시하기 (문제만 던지는 대신 해결책 두 가지를 함께 가져가면 팀장이 빠르게 결정할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Offering two smart options & an updated ETA when delayed",
+        "ja": "法務の承認がボトルネックになっていて、最新の完了予定（ETA）は月曜の朝です。",
+        "ne": "लिगल साइन-अफ मुख्य अवरोध भएकाले नयाँ ETA सोमबार बिहानको छ।",
+        "zh": "法务审批成了瓶颈，最新预计完成时间（ETA）是周一早上。",
+        "ko": "법무 승인이 병목이라서 새로 예상되는 완료 시점은 월요일 아침이에요."
+      },
+      "scene": "meeting-board",
+      "seed": 119,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-r-12",
+      "en": "Thanks for flagging it - let's push the full release to Tuesday.",
+      "spokenText": "Thanks for flagging it, let's push the full release to Tuesday.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Early Heads-Up",
+        "ja": "早めのリスク共有",
+        "ne": "समयमै पूर्वजानकारी",
+        "zh": "提前风险预警",
+        "ko": "일정 위험 미리 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"Would you rather ship part one on Friday, or push the full release to Tuesday?\" (Bringing solutions instead of just dropping a problem makes it easy for your lead to decide fast.)",
+        "ja": "「Would you rather ship part one on Friday, or push the full release to Tuesday?」と言われたときの返事（問題だけを投げるのではなく、解決策を2つセットで持っていくと上司が即断しやすくなります。）",
+        "ne": "\"Would you rather ship part one on Friday, or push the full release to Tuesday?\" भन्दा फर्काउने जवाफ (समस्या मात्र सुनाउनुको सट्टा दुईवटा समाधानका विकल्प सँगै ल्याउँदा लिडलाई छिटो निर्णय लिन सजिलो हुन्छ।)",
+        "zh": "当对方说“Would you rather ship part one on Friday, or push the full release to Tuesday?”时的回应（带着现成方案去沟通而不是只抛问题，能让主管更快拍板。）",
+        "ko": "\"Would you rather ship part one on Friday, or push the full release to Tuesday?\"라고 말을 걸어왔을 때의 대답 (문제만 던지는 대신 해결책 두 가지를 함께 가져가면 팀장이 빠르게 결정할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Offering two smart options & an updated ETA when delayed",
+        "ja": "早めに知らせてくれてありがとう。全体のリリースを火曜にずらそう。",
+        "ne": "समयमै जानकारी गराएकोमा धन्यवाद - पूरै रिलिज मंगलबारलाई नै सारौँ।",
+        "zh": "谢谢提前提醒 - 咱们把完整发布推到周二吧。",
+        "ko": "미리 짚어줘서 고마워요. 전체 배포를 화요일로 미루죠."
+      },
+      "scene": "meeting-board",
+      "seed": 120,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-r-13",
+      "en": "Appreciate the early heads-up! Let's ship part one Friday.",
+      "spokenText": "Appreciate the early heads-up! Let's ship part one Friday.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Early Heads-Up",
+        "ja": "早めのリスク共有",
+        "ne": "समयमै पूर्वजानकारी",
+        "zh": "提前风险预警",
+        "ko": "일정 위험 미리 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"Would you rather ship part one on Friday, or push the full release to Tuesday?\" (Bringing solutions instead of just dropping a problem makes it easy for your lead to decide fast.)",
+        "ja": "「Would you rather ship part one on Friday, or push the full release to Tuesday?」と言われたときの返事（問題だけを投げるのではなく、解決策を2つセットで持っていくと上司が即断しやすくなります。）",
+        "ne": "\"Would you rather ship part one on Friday, or push the full release to Tuesday?\" भन्दा फर्काउने जवाफ (समस्या मात्र सुनाउनुको सट्टा दुईवटा समाधानका विकल्प सँगै ल्याउँदा लिडलाई छिटो निर्णय लिन सजिलो हुन्छ।)",
+        "zh": "当对方说“Would you rather ship part one on Friday, or push the full release to Tuesday?”时的回应（带着现成方案去沟通而不是只抛问题，能让主管更快拍板。）",
+        "ko": "\"Would you rather ship part one on Friday, or push the full release to Tuesday?\"라고 말을 걸어왔을 때의 대답 (문제만 던지는 대신 해결책 두 가지를 함께 가져가면 팀장이 빠르게 결정할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Offering two smart options & an updated ETA when delayed",
+        "ja": "早めに教えてくれて助かるよ！金曜に第1弾を出そう。",
+        "ne": "अगाडि नै बताएकोमा धन्यवाद! शुक्रबार पहिलो भाग पठाऔँ।",
+        "zh": "多亏提前通气！那我们周五先发第一部分。",
+        "ko": "미리 알려줘서 고마워요! 금요일에 1차분부터 내보내죠."
+      },
+      "scene": "meeting-board",
+      "seed": 121,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-p-9",
+      "en": "Let's review the full build Monday so you have enough bandwidth.",
+      "spokenText": "Let's review the full build Monday so you have enough bandwidth.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sounds like a plan - I'll have everything ready Monday morning.",
+        "spokenText": "Sounds like a plan, I'll have everything ready Monday morning."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Early Heads-Up",
+        "ja": "早めのリスク共有",
+        "ne": "समयमै पूर्वजानकारी",
+        "zh": "提前风险预警",
+        "ko": "일정 위험 미리 공유"
+      },
+      "contextCue": {
+        "en": "Locking in an updated delivery plan - Closing a deadline adjustment with a clear morning cutoff sounds crisp and dependable.",
+        "ja": "変更後のスケジュールに合わせて準備完了時刻を約束する（日程変更が決まったあとに「月曜朝には揃えます」と時刻で締めると信頼感が増します。）",
+        "ne": "सारिएको तालिकाअनुसार काम तयार पार्ने समय पक्का गर्दा (नयाँ मिति तय भएपछि सोमबार बिहानै तयार हुन्छ भनी पक्का गर्दा भरपर्दो सुनिन्छ।)",
+        "zh": "在调整排期后干脆锁定新的交付时间（敲定顺延后主动报出周一早上的就绪节点，显得格外靠谱稳重。）",
+        "ko": "조정된 일정에 맞춰 준비 완료 시점을 깔끔히 확정하기 (일정을 조정한 뒤 월요일 아침까지 준비해 두겠다고 마무리하면 더욱 믿음직스러워요.)"
+      },
+      "meaning": {
+        "en": "Locking in an updated delivery plan",
+        "ja": "余裕を持って進められるように、全体のビルドは月曜にレビューしよう。",
+        "ne": "तपाईंलाई काम गर्ने पर्याप्त फुर्सद मिलोस् भनेर पूरा बिल्ड सोमबार हेरौँला।",
+        "zh": "为了让你有充足的精力打磨，我们周一再看完整版本吧。",
+        "ko": "충분히 여유를 갖고 진행할 수 있게 전체 빌드는 월요일에 리뷰하죠."
+      },
+      "scene": "meeting-board",
+      "seed": 122,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-r-14",
+      "en": "Sounds like a plan - I'll have everything ready Monday morning.",
+      "spokenText": "Sounds like a plan, I'll have everything ready Monday morning.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Early Heads-Up",
+        "ja": "早めのリスク共有",
+        "ne": "समयमै पूर्वजानकारी",
+        "zh": "提前风险预警",
+        "ko": "일정 위험 미리 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"Let's review the full build Monday so you have enough bandwidth.\" (Closing a deadline adjustment with a clear morning cutoff sounds crisp and dependable.)",
+        "ja": "「Let's review the full build Monday so you have enough bandwidth.」と言われたときの返事（日程変更が決まったあとに「月曜朝には揃えます」と時刻で締めると信頼感が増します。）",
+        "ne": "\"Let's review the full build Monday so you have enough bandwidth.\" भन्दा फर्काउने जवाफ (नयाँ मिति तय भएपछि सोमबार बिहानै तयार हुन्छ भनी पक्का गर्दा भरपर्दो सुनिन्छ।)",
+        "zh": "当对方说“Let's review the full build Monday so you have enough bandwidth.”时的回应（敲定顺延后主动报出周一早上的就绪节点，显得格外靠谱稳重。）",
+        "ko": "\"Let's review the full build Monday so you have enough bandwidth.\"라고 말을 걸어왔을 때의 대답 (일정을 조정한 뒤 월요일 아침까지 준비해 두겠다고 마무리하면 더욱 믿음직스러워요.)"
+      },
+      "meaning": {
+        "en": "Locking in an updated delivery plan",
+        "ja": "その方針でいきましょう。月曜の朝にはすべて揃えておきますね。",
+        "ne": "ल राम्रो योजना - म सोमबार बिहानै सबै तयार पारिराख्छु।",
+        "zh": "就这么定了 - 我周一早上会把所有内容准备妥当。",
+        "ko": "좋은 계획이네요. 월요일 아침까지 모든 준비를 마쳐 둘게요."
+      },
+      "scene": "meeting-board",
+      "seed": 123,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l89-r-15",
+      "en": "Works for me! I'll send a quick handoff note before EOD Friday.",
+      "spokenText": "Works for me! I'll send a quick handoff note before E O D Friday.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Early Heads-Up",
+        "ja": "早めのリスク共有",
+        "ne": "समयमै पूर्वजानकारी",
+        "zh": "提前风险预警",
+        "ko": "일정 위험 미리 공유"
+      },
+      "contextCue": {
+        "en": "When someone says \"Let's review the full build Monday so you have enough bandwidth.\" (Closing a deadline adjustment with a clear morning cutoff sounds crisp and dependable.)",
+        "ja": "「Let's review the full build Monday so you have enough bandwidth.」と言われたときの返事（日程変更が決まったあとに「月曜朝には揃えます」と時刻で締めると信頼感が増します。）",
+        "ne": "\"Let's review the full build Monday so you have enough bandwidth.\" भन्दा फर्काउने जवाफ (नयाँ मिति तय भएपछि सोमबार बिहानै तयार हुन्छ भनी पक्का गर्दा भरपर्दो सुनिन्छ।)",
+        "zh": "当对方说“Let's review the full build Monday so you have enough bandwidth.”时的回应（敲定顺延后主动报出周一早上的就绪节点，显得格外靠谱稳重。）",
+        "ko": "\"Let's review the full build Monday so you have enough bandwidth.\"라고 말을 걸어왔을 때의 대답 (일정을 조정한 뒤 월요일 아침까지 준비해 두겠다고 마무리하면 더욱 믿음직스러워요.)"
+      },
+      "meaning": {
+        "en": "Locking in an updated delivery plan",
+        "ja": "承知しました！金曜の終業前までに引き継ぎメモをお送りします。",
+        "ne": "मलाई ठीक छ! म शुक्रबार काम सकिनुअघि छोटो ह्यान्ड-अफ नोट पठाउँछु।",
+        "zh": "没问题！我周五下班前发个简短的交接说明。",
+        "ko": "좋습니다! 금요일 퇴근 전까지 간단한 인수인계 메모 남겨 둘게요."
+      },
+      "scene": "meeting-board",
+      "seed": 124,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l89-q1",
+      "prompt": {
+        "en": "In morning standup, your lead says: \"Quick round-robin - want to kick us off with your update?\" You finished the user survey yesterday, are building slides today, and aren't stuck on anything. What do you say?",
+        "ja": "朝会でリーダーから「順番に手短にいこう、最初のアップデートお願いできる？」と振られました。昨日はユーザー調査を終え、今日はスライド作成で、止まっている作業はありません。どう答えますか？",
+        "ne": "बिहानको स्ट्यान्डअपमा लिडले भन्नुहुन्छ: \"छोटकरीमा पालैपालो जाऔं - तपाईंको अपडेटबाट सुरु गर्ने हो?\" हिजो युजर सर्भे सकियो, आज स्लाइड बनाउँदै हुनुहुन्छ र कुनै अवरोध छैन। के भन्नुहुन्छ?",
+        "zh": "早会上主管说：“我们快速轮一圈，你先来同步下进度好吗？”你昨天完成了用户调研，今天做幻灯片，没有任何卡点。你怎么说？",
+        "ko": "아침 스탠드업에서 팀장이 \"빠르게 돌아가면서 공유할게요. 먼저 시작해 주실래요?\"라고 했어요. 어제 설문을 끝냈고 오늘 슬라이드를 만들며 막힌 건 없을 때 어떻게 말할까요?"
+      },
+      "options": [
+        "Well, let me tell you a ten-minute story about every single survey answer I read yesterday...",
+        "Yesterday I wrapped up the user survey. Today my main focus is the slide deck, and no blockers on my end.",
+        "I am working hard, please don't ask me.",
+        "Nothing special, everything is normal."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The clean three-part structure (Done -> Today -> Blockers) gives your team everything they need in 15 seconds.",
+        "ja": "「完了したこと → 今日やること → ブロッカーの有無」の3点に絞ると、15秒でチームに必要な情報がすっきり伝わります。",
+        "ne": "\"सकिएको काम -> आजको काम -> अवरोध\" को तीन-बुँदे ढाँचाले १५ सेकेन्डमै टिमलाई चाहिने सबै जानकारी दिन्छ।",
+        "zh": "“已完成 -> 今日重点 -> 无卡点”的三段式结构能在15秒内清晰传达团队所需的全部信息。",
+        "ko": "'어제 완료한 일 -> 오늘 집중할 일 -> 막힌 점 유무'의 3단 구성을 쓰면 15초 만에 핵심을 깔끔하게 전달할 수 있어요."
+      }
+    },
+    {
+      "id": "l89-q2",
+      "prompt": {
+        "en": "Your manager asks: \"Anything blocking you that I can help clear?\" You can't test checkout until the platform team sends an API key, and they haven't replied yet. How do you respond?",
+        "ja": "上司から「何か作業が止まっていて、私の方から解消を手伝えることはある？」と聞かれました。プラットフォームチームからAPIキーが届かずテストが進められないとき、どう返しますか？",
+        "ne": "म्यानेजरले सोध्नुहुन्छ: \"काम अड्काइरहेको त्यस्तो केही छ, जुन फुकाउन म मद्दत गर्न सक्छु?\" प्लेटफर्म टिमले API की नपठाएर चेकआउट टेस्ट रोकिएको छ। कसरी जवाफ दिनुहुन्छ?",
+        "zh": "主管问你：“有什么卡住你的地方需要我帮忙疏通吗？”平台组还没发来 API 密钥，导致你没法测试结账。你怎么回答？",
+        "ko": "상사가 \"진행에 막히는 부분 중에 제가 풀어줄 만한 게 있을까요?\"라고 물었어요. 플랫폼팀에서 API 키를 아직 안 보내줘서 테스트가 멈춰 있을 때 어떻게 답할까요?"
+      },
+      "options": [
+        "The platform team is terrible and lazy.",
+        "No, everything is fine, I will just wait silently all week.",
+        "I don't know how API keys work.",
+        "I'm blocked on the API key right now - could you help nudge the platform team, or point me to a backup?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Naming the specific blocker neutrally and asking for a polite \"nudge\" uses your manager's help without blaming coworkers.",
+        "ja": "何で止まっているかを客観的に伝え、「軽く声をかけていただけますか（nudge）」と頼めば、相手を責めずに上司の力を借りられます。",
+        "ne": "रोकिएको कारण निष्पक्ष रूपमा बताएर हल्का ताकेता (nudge) गरिदिन अनुरोध गर्दा कसैलाई दोष नलगाई म्यानेजरको सहयोग लिन सकिन्छ।",
+        "zh": "中立地说明具体卡点，并请主管帮忙温和催促（nudge），既不指责同事又能高效借力。",
+        "ko": "막혀 있는 원인을 중립적으로 짚고 가볍게 연락(nudge)해 달라고 요청하면, 동료를 비난하지 않으면서 상사의 도움을 받을 수 있어요."
+      }
+    },
+    {
+      "id": "l89-q3",
+      "prompt": {
+        "en": "It's Wednesday afternoon, and you realize Friday's launch is at risk because marketing still hasn't sent final copy. What builds the most trust with your manager?",
+        "ja": "水曜の午後の時点で、マーケからの最終原稿がまだ届かず金曜のローンチが危ういことに気づきました。上司からの信頼を一番高める行動はどれですか？",
+        "ne": "बुधबार दिउँसो तपाईंले थाहा पाउनुभयो कि मार्केटिङबाट अन्तिम कपी नआएकोले शुक्रबारको लन्च जोखिममा छ। म्यानेजरको विश्वास जित्न कुन कदम सबैभन्दा सही हुन्छ?",
+        "zh": "周三下午你发现市场部还没给最终文案，周五上线有延期风险。哪种做法最能让主管信任你？",
+        "ko": "수요일 오후인데 마케팅팀 최종 문구가 아직 안 와서 금요일 출시가 아슬아슬해졌어요. 상사의 신뢰를 가장 높이는 행동은 무엇일까요?"
+      },
+      "options": [
+        "Send a calm early warning today: \"Heads up - we're still waiting on final copy from marketing, so Friday might be tight.\"",
+        "Say nothing until Friday at 5 PM in case a miracle happens.",
+        "Send an angry all-caps message blaming marketing in the main channel.",
+        "Launch the page with blank text on Friday without telling anyone."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Deadlines shift everywhere, and what hurts trust is silence. Flagging risk 48 hours early with a calm \"Heads up\" gives your lead time to adjust.",
+        "ja": "信頼を損なうのは期限ギリギリまで黙っていることです。2日前に落ち着いた「Heads up」を出せば、上司も余裕を持って調整できます。",
+        "ne": "म्याद गुज्रिँदासम्म चुप बस्दा मात्र विश्वास गुम्छ। ४८ घण्टाअगाडि शान्तपूर्वक \"Heads up\" दिँदा लिडले समयमै विकल्प मिलाउन पाउनुहुन्छ।",
+        "zh": "真正伤信任的是保持沉默；提前48小时冷静说一句“Heads up”，能让主管有充足时间调整安排。",
+        "ko": "신뢰를 무너뜨리는 건 마감 때까지 침묵하는 거예요. 이틀 전에 차분히 'Heads up'으로 미리 알리면 상사가 여유 있게 대처할 수 있어요."
+      }
+    },
+    {
+      "id": "l89-q4",
+      "prompt": {
+        "en": "Because compliance sign-off is taking longer than expected, you want to offer your lead two practical release options instead of just dropping a problem. What do you say?",
+        "ja": "コンプライアンス承認が長引いているため、問題報告だけでなく現実的なリリースの選択肢を2つ提案したいとき、何と言いますか？",
+        "ne": "कम्प्लायन्सको साइन-अफमा ढिलाइ भएकोले समस्या मात्र सुनाउनुको सट्टा लिडलाई दुईवटा व्यावहारिक विकल्प दिन चाहनुहुन्छ। के भन्नुहुन्छ?",
+        "zh": "由于合规审批比预期慢，你想给主管提供两个切实可行的发布方案，而不只是抛问题。你怎么说？",
+        "ko": "준법감시 승인이 예상보다 길어져서, 문제만 말하기보다 실질적인 배포 대안 두 가지를 제시하고 싶어요. 뭐라고 말할까요?"
+      },
+      "options": [
+        "Everything is ruined and I have no ideas.",
+        "Compliance ruined Friday, ask them what to do.",
+        "Would you rather ship part one on Friday as planned, or push the full release to Tuesday?",
+        "We must cancel the project forever."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Pairing an early heads-up with two concrete options (ship part one vs. push to Tuesday) makes it easy for your manager to decide fast.",
+        "ja": "早めの共有とあわせて具体的な2案（第1弾だけ金曜に出すか、全体を火曜にずらすか）を出すと、上司が即断しやすくなります。",
+        "ne": "समयमै जानकारी गराउँदै दुईवटा स्पष्ट विकल्प (शुक्रबार पहिलो भाग पठाउने कि मंगलबार पूरै रिलिज गर्ने) दिँदा म्यानेजरलाई छिटो निर्णय लिन सजिलो हुन्छ।",
+        "zh": "把提前预警和两个具体选项（周五先发第一部分，或周二发完整版）结合起来，能让主管迅速拍板。",
+        "ko": "빠른 상황 공유와 함께 두 가지 구체적인 선택지(금요일 부분 출시 vs 화요일 전체 배포)를 드리면 상사가 훨씬 빠르게 결정할 수 있어요."
+      }
+    },
+    {
+      "id": "l89-q5",
+      "prompt": {
+        "en": "You just uploaded the finished presentation to the shared folder and want to let your team know the task is officially complete. What's a crisp way to close the loop?",
+        "ja": "完成したプレゼン資料を共有フォルダにアップし終え、チームに完了報告をしたいとき、すっきり伝わる一言はどれですか？",
+        "ne": "तपाईंले तयार भएको फाइल साझा फोल्डरमा अपलोड गरिसक्नुभयो र टिमलाई काम सकिएको जानकारी दिन चाहनुहुन्छ। कुरा टुंग्याउने छरितो वाक्य कुन हो?",
+        "zh": "你刚把做完的演示文稿传到共享文件夹，想通知团队任务已正式完成。哪句闭环表达最干脆自然？",
+        "ko": "완성된 발표 자료를 공유 폴더에 방금 올렸고 팀에 작업이 끝났음을 깔끔하게 알리고 싶어요. 가장 자연스러운 표현은 무엇일까요?"
+      },
+      "options": [
+        "Maybe check the folder sometime if you feel like it.",
+        "Just looping back - the final file is live in the shared folder now!",
+        "I am finally free from this annoying file.",
+        "Why hasn't anyone opened my file yet?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Just looping back - the final file is live in the shared folder now!\" gives everyone a clear, upbeat completion signal.",
+        "ja": "「Just looping back - ...（完了のご報告です）」を使うと、作業が完了してファイルが見られる状態になったことが気持ちよく伝わります。",
+        "ne": "\"Just looping back - the final file is live in the shared folder now!\" ले काम सकिएर फाइल तयार भएको सकारात्मक र स्पष्ट संकेत दिन्छ।",
+        "zh": "“Just looping back - the final file is live in the shared folder now!” 能清晰轻快地给出任务收尾信号。",
+        "ko": "'Just looping back - ...'으로 마무리 공유를 하면 최종 파일이 올라갔다는 완료 신호를 밝고 명확하게 전달할 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 88,
+    "title": "Clarifying Tasks, Priorities & Deadlines",
+    "localizedTitle": {
+      "en": "Clarifying Tasks, Priorities & Deadlines",
+      "ja": "タスクの範囲・優先順位・締め切りを確認する",
+      "ne": "कामको दायरा, प्राथमिकता र समयसीमा स्पष्ट पार्ने",
+      "zh": "确认任务范围、优先级与截止时间",
+      "ko": "업무 범위, 우선순위, 마감 기한 명확히 확인하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 90,
+    "title": "Pushing Back Politely When You're Swamped",
+    "localizedTitle": {
+      "en": "Pushing Back Politely When You're Swamped",
+      "ja": "手一杯なときに角を立てず調整・お断りする",
+      "ne": "कामको चाप हुँदा विनम्रतापूर्वक समय वा प्राथमिकता मिलाउने",
+      "zh": "忙不过来时礼貌婉拒与协调优先级",
+      "ko": "업무가 꽉 찼을 때 정중하게 조율하고 거절하기"
+    }
+  }
+}

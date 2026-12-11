@@ -1,0 +1,2805 @@
+{
+  "lessonNumber": 32,
+  "slug": "hunger-sleep-energy-and-bathroom-breaks",
+  "title": "Hunger, Sleep, Energy & Bathroom Breaks",
+  "localizedTitle": {
+    "en": "Hunger, Sleep, Energy & Bathroom Breaks",
+    "ja": "空腹・睡眠・エネルギー切れ・トイレへの席外し",
+    "ne": "भोक, निद्रा, थकान र शौचालय जाने शिष्ट तरिका",
+    "zh": "饥饿、睡眠、精力下滑与起身去洗手间",
+    "ko": "배고픔, 수면, 에너지 방전과 화장실 다녀오기"
+  },
+  "unitRoman": "I",
+  "unitTitle": "People & Everyday Life",
+  "localizedUnitTitle": {
+    "en": "People & Everyday Life",
+    "ja": "人とのつながりと毎日の暮らし",
+    "ne": "मानिसहरू र दैनिक जीवन",
+    "zh": "人际交往与日常生活",
+    "ko": "사람들과 일상생활"
+  },
+  "subunitLetter": "F",
+  "subunitTitle": "Everyday Body, Energy & Feeling Under the Weather",
+  "localizedSubunitTitle": {
+    "en": "Everyday Body, Energy & Feeling Under the Weather",
+    "ja": "日々の体調・疲れ・ちょっとした不調",
+    "ne": "दैनिक ऊर्जा, थकान र सामान्य बिसञ्चो",
+    "zh": "日常精力、身体酸痛与小感冒休养",
+    "ko": "일상 컨디션 · 근육통 · 가벼운 감기"
+  },
+  "goal": {
+    "en": "Check in casually on hunger and coffee timing, talk about how you slept, explain low energy, and excuse yourself to the restroom naturally.",
+    "ja": "お腹の空き具合やコーヒー休憩のタイミングを気軽に確認し、睡眠の質やエネルギー切れを伝え、自然に席を外してトイレへ行けるようになる。",
+    "ne": "भोक र कफी खाने समयबारे सहजै कुरा गर्न, राति कस्तो निद्रा पर्यो भन्न, थकान बुझाउन र शिष्ट तरिकाले शौचालय जान बिदा माग्न।",
+    "zh": "自然确认吃饭和喝咖啡的时机、聊聊昨晚睡得如何、解释精力不足，并得体地起身去洗手间。",
+    "ko": "배고픔이나 커피 타임 타이밍을 편하게 맞추고, 어젯밤 잠자리와 방전된 컨디션을 설명하며, 자연스럽게 화장실에 다녀올 수 있다."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Half of hanging out all day with friends or coworkers is checking who needs food, coffee, or a quick break. Natural chunks for sleep, low energy, and excusing yourself to the restroom keep you comfortable anywhere without stiff or awkward wording.",
+        "ja": "友人や同僚と一日過ごしていると、会話の半分くらいは「そろそろお腹空いた？」「コーヒー飲む？」「ちょっと休憩する？」といった確認です。寝不足やエネルギー切れ、ちょっとトイレへ立つときの自然な一言を知っておけば、どこにいても気まずくならずに過ごせます。",
+        "ne": "साथी वा सहकर्मीसँग दिनभरि सँगै हुँदा आधाजसो कुराकानी त कसलाई भोक लाग्यो, कफी चाहियो वा सानो ब्रेक चाहियो भन्नेमै बित्छ। निद्रा, कम ऊर्जा र शौचालय जाँदा बिदा माग्ने स्वाभाविक वाक्यांश थाहा भए जताततै अप्ठ्यारो नमानी बोल्न सकिन्छ।",
+        "zh": "跟朋友或同事待上一整天，一半的交流其实都是在确认谁饿了、谁想喝咖啡、谁需要歇一会儿。掌握聊睡眠、犯困以及起身去洗手间的地道表达，能让你在任何场合都自在得体。",
+        "ko": "친구나 동료와 하루 종일 어울리다 보면 누가 배고픈지, 커피가 필요한지, 잠깐 쉬어야 하는지 챙기는 대화가 절반을 차지합니다. 수면 상태나 방전된 체력, 잠깐 화장실에 다녀오겠다는 표현을 자연스럽게 익혀 두면 어디서든 어색함 없이 편안해져요."
+      }
+    ],
+    "scene": "home-living",
+    "sceneFraming": "spot",
+    "seed": 32
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Hunger, Hydration & Energy Words",
+        "ja": "空腹・水分・エネルギーの定番ワード",
+        "ne": "भोक, पानी र ऊर्जासम्बन्धी शब्द",
+        "zh": "饥渴、休息与精力词汇",
+        "ko": "배고픔 · 수분 · 에너지 필수 단어"
+      },
+      "shortTitle": {
+        "en": "Energy & Hunger Words",
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
+      },
+      "lead": {
+        "en": "Review natural words for cravings, thirst, restroom breaks, and energy before jumping into the situations.",
+        "ja": "会話の前に、空腹や小腹、水分やお手洗い、眠気と疲れを表すよく使う単語をさっと確認しましょう。",
+        "ne": "कुराकानी अघि भोक, तिर्खा, रेस्टरूम ब्रेक र थकान जनाउने स्वाभाविक शब्दहरू एकपटक हेरौँ।",
+        "zh": "进入对话前，先快速熟悉聊饿意嘴馋、口渴去洗手间以及犯困回血的常用词。",
+        "ko": "대화 연습 전에 배고픔, 갈증, 화장실 다녀오기, 수면과 피로를 나타내는 핵심 단어를 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "home-living",
+      "phraseSceneCaption": {
+        "en": "Everyday words for hunger, cravings, water breaks, sleep, and afternoon energy.",
+        "ja": "空腹・おやつ気分、水分補給やお手洗い、睡眠と体力の回復を表す日常ワードです。",
+        "ne": "भोक, खाने इच्छा, पानी र ब्रेक, अनि निद्रा तथा ऊर्जासम्बन्धी दैनिक शब्दहरू।",
+        "zh": "日常聊饥饿嘴馋、喝水去洗手间、睡眠和精力恢复时最常用的词汇。",
+        "ko": "배고픔과 간식 생각, 수분 보충과 휴식, 수면과 체력을 표현하는 일상 단어예요."
+      },
+      "phraseSeed": 321,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l32-vocab-prep",
+          "title": {
+            "en": "Hunger, Hydration & Energy Words",
+            "ja": "空腹・水分・エネルギーの定番ワード",
+            "ne": "भोक, पानी र ऊर्जासम्बन्धी शब्द",
+            "zh": "饥渴、休息与精力词汇",
+            "ko": "배고픔 · 수분 · 에너지 필수 단어"
+          },
+          "topicSlug": "body-health",
+          "groups": [
+            {
+              "id": "l32-vp-g1",
+              "title": {
+                "en": "Hunger & Cravings",
+                "ja": "空腹と食べたい気分",
+                "ne": "भोक र खाने तलतल",
+                "zh": "饥饿与嘴馋",
+                "ko": "배고픔 · 식욕"
+              },
+              "items": [
+                {
+                  "id": "l32-vp-1",
+                  "en": "starving",
+                  "spokenText": "starving",
+                  "shortGloss": {
+                    "ja": "お腹ペコペコ",
+                    "ne": "भोकले मरेको",
+                    "zh": "饿扁了",
+                    "ko": "배고파 죽겠는"
+                  },
+                  "meaning": {
+                    "en": "extremely hungry in everyday casual speech (not literal starvation)",
+                    "ja": "日常会話で「お腹ペコペコ！」と少し大げさに伝える言い方",
+                    "ne": "दैनिक बोलीचालीमा 'म त भोकले मरिसकेँ' भनी अत्यधिक भोक बुझाउने शब्द",
+                    "zh": "口语里略带夸张地表示“快饿扁了、超级饿”",
+                    "ko": "일상에서 '배고파 죽겠다'고 말할 때 쓰는 표현"
+                  },
+                  "example": "I skipped breakfast, so I'm starving right now.",
+                  "exampleSpokenText": "I skipped breakfast, so I'm starving right now.",
+                  "exampleUnderline": "starving"
+                },
+                {
+                  "id": "l32-vp-2",
+                  "en": "stuffed",
+                  "spokenText": "stuffed",
+                  "shortGloss": {
+                    "ja": "満腹・パンパン",
+                    "ne": "पेट टन्न भएको",
+                    "zh": "吃撑了",
+                    "ko": "배가 터질 듯한"
+                  },
+                  "meaning": {
+                    "en": "completely full after eating, with no room left for more",
+                    "ja": "これ以上ひと口も入らないほどお腹がいっぱいの状態",
+                    "ne": "अझै एक गाँस पनि नअट्ने गरी पेट पूरै भरिएको अवस्था",
+                    "zh": "吃得饱饱的、一点也吃不下了",
+                    "ko": "더 이상 한 입도 못 먹을 만큼 배가 꽉 찬 상태"
+                  },
+                  "example": "I couldn't eat another bite, I'm completely stuffed.",
+                  "exampleSpokenText": "I couldn't eat another bite, I'm completely stuffed.",
+                  "exampleUnderline": "stuffed"
+                },
+                {
+                  "id": "l32-vp-3",
+                  "en": "snacky",
+                  "spokenText": "snacky",
+                  "shortGloss": {
+                    "ja": "ちょっと小腹が空いた",
+                    "ne": "हल्का खाजा खाने मन",
+                    "zh": "有点想吃零食",
+                    "ko": "출출해 간식 당기는"
+                  },
+                  "meaning": {
+                    "en": "not ready for a full meal, just wanting a small bite to nibble",
+                    "ja": "しっかり1食食べるほどではないけれど、ちょっとしたおやつがつまみたい気分",
+                    "ne": "पूरा खाना खान होइन, हल्का खाजा वा स्न्याक्स मात्र चपाउन मन लागेको",
+                    "zh": "还不算正经饿，只是有点嘴馋想吃点小零食",
+                    "ko": "한 끼 식사까지는 아니지만 가벼운 주전부리가 당기는 느낌"
+                  },
+                  "example": "I'm not super hungry, just feeling a little snacky.",
+                  "exampleSpokenText": "I'm not super hungry, just feeling a little snacky.",
+                  "exampleUnderline": "snacky"
+                },
+                {
+                  "id": "l32-vp-4",
+                  "en": "crave",
+                  "spokenText": "crave",
+                  "shortGloss": {
+                    "ja": "無性に食べたい",
+                    "ne": "खान एकदमै मन लाग्नु",
+                    "zh": "特别想吃",
+                    "ko": "무척 당기다"
+                  },
+                  "meaning": {
+                    "en": "want one specific flavor or food strongly right now",
+                    "ja": "甘いものやしょっぱいものなど、特定の食べ物を無性に食べたくなること",
+                    "ne": "कुनै खास स्वाद वा खानेकुरा खान एकदमै मन लाग्नु",
+                    "zh": "当下非常想吃某一种特定口味或食物",
+                    "ko": "특정 음식이나 맛이 무척 먹고 싶어지다"
+                  },
+                  "example": "I always crave something crunchy in the afternoon.",
+                  "exampleSpokenText": "I always crave something crunchy in the afternoon.",
+                  "exampleUnderline": "crave"
+                }
+              ]
+            },
+            {
+              "id": "l32-vp-g2",
+              "title": {
+                "en": "Hydration & Breaks",
+                "ja": "水分補給とお手洗い",
+                "ne": "पानी र ब्रेक",
+                "zh": "补水与去洗手间",
+                "ko": "수분 · 화장실"
+              },
+              "items": [
+                {
+                  "id": "l32-vp-5",
+                  "en": "thirsty",
+                  "spokenText": "thirsty",
+                  "shortGloss": {
+                    "ja": "喉が渇いた",
+                    "ne": "तिर्खाएको",
+                    "zh": "口渴的",
+                    "ko": "목마른"
+                  },
+                  "meaning": {
+                    "en": "needing water or something cold to drink",
+                    "ja": "水や冷たい飲み物がほしくなっている状態",
+                    "ne": "पानी वा चिसो पेय पिउन मन लागेको अवस्था",
+                    "zh": "口渴、需要喝水或冷饮解渴",
+                    "ko": "물이나 시원한 음료가 필요한 상태"
+                  },
+                  "example": "Walking in the sun made me super thirsty.",
+                  "exampleSpokenText": "Walking in the sun made me super thirsty.",
+                  "exampleUnderline": "thirsty"
+                },
+                {
+                  "id": "l32-vp-6",
+                  "en": "dehydrated",
+                  "spokenText": "dehydrated",
+                  "shortGloss": {
+                    "ja": "水分不足",
+                    "ne": "पानी कम भएको",
+                    "zh": "缺水/脱水",
+                    "ko": "수분이 부족한"
+                  },
+                  "meaning": {
+                    "en": "low on water from heat, exercise, or forgetting to drink all day",
+                    "ja": "暑さや運動、飲み忘れで体内の水分が足りなくなっている状態",
+                    "ne": "गर्मी, व्यायाम वा पानी नपिएर शरीरमा पानी कम भएको अवस्था",
+                    "zh": "因为天热、运动或一天忘喝水导致身体缺水",
+                    "ko": "더위나 운동, 물 마실 틈이 없어 몸에 수분이 부족한 상태"
+                  },
+                  "example": "Grab some water, you might just be dehydrated.",
+                  "exampleSpokenText": "Grab some water, you might just be dehydrated.",
+                  "exampleUnderline": "dehydrated"
+                },
+                {
+                  "id": "l32-vp-7",
+                  "en": "restroom",
+                  "spokenText": "restroom",
+                  "shortGloss": {
+                    "ja": "お手洗い",
+                    "ne": "रेस्टरूम",
+                    "zh": "洗手间",
+                    "ko": "화장실"
+                  },
+                  "meaning": {
+                    "en": "a polite word for a public washroom in cafes, restaurants, offices, and stores",
+                    "ja": "カフェやレストラン、職場などの公共の場にあるお手洗い",
+                    "ne": "क्याफे, रेस्टुरेन्ट, अफिस वा पसलमा प्रयोग हुने सार्वजनिक शौचालय बुझाउने शिष्ट शब्द",
+                    "zh": "在咖啡馆、餐厅、办公室或商场等公共场所里对洗手间的礼貌说法",
+                    "ko": "카페, 식당, 사무실, 매장 같은 공공장소의 화장실을 정중하게 부르는 말"
+                  },
+                  "usageNote": {
+                    "en": "Use \"restroom\" in public places like cafes and offices, and \"bathroom\" at someone's home or with friends.",
+                    "ja": "カフェや職場など公共の場では \"restroom\"、友達の家やカジュアルな会話では \"bathroom\" が自然です。",
+                    "ne": "सार्वजनिक ठाउँमा \"restroom\" भनिन्छ भने कसैको घरमा वा साथीमाझ चाहिँ \"bathroom\" प्रयोग गरिन्छ।",
+                    "zh": "在咖啡馆、办公室等公共场所通常说 \"restroom\"，在别人家里或朋友之间则常说 \"bathroom\"。",
+                    "ko": "카페나 사무실 같은 공공장소에서는 \"restroom\"을, 누군가의 집이나 편한 친구 사이에서는 \"bathroom\"을 주로 써요."
+                  },
+                  "example": "Excuse me, do you know where the restroom is?",
+                  "exampleSpokenText": "Excuse me, do you know where the restroom is?",
+                  "exampleUnderline": "restroom"
+                }
+              ]
+            },
+            {
+              "id": "l32-vp-g3",
+              "title": {
+                "en": "Sleep & Energy",
+                "ja": "睡眠とエネルギー",
+                "ne": "निद्रा र ऊर्जा",
+                "zh": "睡眠与精力",
+                "ko": "수면 · 체력"
+              },
+              "items": [
+                {
+                  "id": "l32-vp-8",
+                  "en": "exhausted",
+                  "spokenText": "exhausted",
+                  "shortGloss": {
+                    "ja": "へとへと・疲れ果てた",
+                    "ne": "साह्रै थाकेको",
+                    "zh": "筋疲力尽",
+                    "ko": "기진맥진한"
+                  },
+                  "meaning": {
+                    "en": "completely drained of energy and needing rest",
+                    "ja": "体力が完全に切れて、ゆっくり休みが必要なほど疲れた状態",
+                    "ne": "ऊर्जा पूरै सकिएर आराम चाहिएको अवस्था",
+                    "zh": "体力或精力彻底耗尽、急需休息的状态",
+                    "ko": "기력이 완전히 바닥나 푹 쉬어야 할 만큼 지친 상태"
+                  },
+                  "example": "I'm completely exhausted after tossing all night.",
+                  "exampleSpokenText": "I'm completely exhausted after tossing all night.",
+                  "exampleUnderline": "exhausted"
+                },
+                {
+                  "id": "l32-vp-9",
+                  "en": "wiped out",
+                  "spokenText": "wiped out",
+                  "shortGloss": {
+                    "ja": "くたくた・バテた",
+                    "ne": "लखतरान भएको",
+                    "zh": "累瘫了",
+                    "ko": "완전 녹초가 된"
+                  },
+                  "meaning": {
+                    "en": "super tired after a busy day, workout, or poor night's sleep",
+                    "ja": "忙しい1日や運動、寝不足のあとにぐったり疲れた口語表現",
+                    "ne": "व्यस्त दिन, कसरत वा अनिद्राले गर्दा पूरै गलेको अवस्था",
+                    "zh": "忙了一整天、运动完或没睡好后整个人累趴下的口语说法",
+                    "ko": "바쁜 하루나 운동, 수면 부족 뒤에 체력이 쭉 빠진 상태"
+                  },
+                  "example": "Long week, I'm totally wiped out tonight.",
+                  "exampleSpokenText": "Long week, I'm totally wiped out tonight.",
+                  "exampleUnderline": "wiped out"
+                },
+                {
+                  "id": "l32-vp-10",
+                  "en": "nap",
+                  "spokenText": "nap",
+                  "shortGloss": {
+                    "ja": "昼寝・仮眠",
+                    "ne": "छोटो निद्रा",
+                    "zh": "小睡",
+                    "ko": "낮잠"
+                  },
+                  "meaning": {
+                    "en": "a short daytime sleep to recharge for 15 to 45 minutes",
+                    "ja": "日中に15〜45分ほど短く寝て体力を回復する仮眠や昼寝",
+                    "ne": "दिउँसो १५-४५ मिनेट जति ऊर्जा बढाउन लिइने छोटो निद्रा",
+                    "zh": "白天小睡 15 到 45 分钟用来快速恢复精力",
+                    "ko": "낮에 기운을 차리기 위해 잠깐 눈을 붙이는 짧은 잠"
+                  },
+                  "example": "I'm gonna lie down for a twenty-minute power nap.",
+                  "exampleSpokenText": "I'm gonna lie down for a twenty-minute power nap.",
+                  "exampleUnderline": "nap"
+                },
+                {
+                  "id": "l32-vp-11",
+                  "en": "second wind",
+                  "spokenText": "second wind",
+                  "shortGloss": {
+                    "ja": "元気の盛り返し",
+                    "ne": "फेरि जागेको ऊर्जा",
+                    "zh": "重新来劲/回血",
+                    "ko": "다시 살아난 기운"
+                  },
+                  "meaning": {
+                    "en": "a sudden burst of fresh energy that hits after you felt totally tired",
+                    "ja": "もう疲れたと思ったあとに、ふっと気力や体力が戻ってくる感覚",
+                    "ne": "थाकिसकेको महसुस भएपछि अचानक फेरि जागेको ताजा ऊर्जा",
+                    "zh": "本来已经累得不行，突然又重新焕发精神的感觉",
+                    "ko": "다 지쳤다고 생각한 뒤에 갑자기 다시 솟아나는 새로운 활력"
+                  },
+                  "example": "That cold brew finally gave me a second wind.",
+                  "exampleSpokenText": "That cold brew finally gave me a second wind.",
+                  "exampleUnderline": "second wind"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Sleep Check-Ins & Afternoon Energy Slumps",
+        "ja": "昨日の睡眠トークと午後のエネルギー切れ",
+        "ne": "निद्राको हालखबर र दिउँसो ऊर्जा घट्दाको कुराकानी",
+        "zh": "聊聊昨晚睡眠与下午犯困没电",
+        "ko": "어젯밤 수면 안부와 오후 체력 방전 토크"
+      },
+      "shortTitle": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "lead": {
+        "en": "Share whether you slept great or tossed all night, explain low energy, and grab a quick afternoon coffee reset.",
+        "ja": "ぐっすり眠れた日も寝不足の日も自然に伝え、午後の眠気や電池切れを気軽に共有しましょう。",
+        "ne": "मस्त निदाएको वा छटपटिएको कुरा सहजै बताउनुहोस् र दिउँसो थकान हुँदा कफी ब्रेकको प्रस्ताव राख्नुहोस्।",
+        "zh": "自然聊聊昨晚睡得香还是翻来覆去，说明自己精力见底并约一杯下午咖啡回血。",
+        "ko": "푹 잤는지 뒤척였는지 자연스럽게 말하고, 오후에 방전됐을 때 가볍게 커피 타임을 청해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "cafe-counter",
+      "phraseSceneCaption": {
+        "en": "Grabbing an afternoon coffee together after hitting a three o'clock energy wall.",
+        "ja": "午後3時にどっと疲れが出て、気分転換にコーヒーを買いに来た場面です。",
+        "ne": "दिउँसो तीन बजेतिर थकान लागेपछि सँगै कफी लिन निस्किएको क्षण।",
+        "zh": "下午三点困意袭来，约同事一起去买杯咖啡提神。",
+        "ko": "오후 세 시쯤 체력이 뚝 떨어져 함께 커피를 사러 온 장면이에요."
+      },
+      "phraseSeed": 322,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l32-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l32-cl-1",
+              "situation": {
+                "en": "Talking about great sleep vs. a restless night",
+                "ja": "「よく眠れた？」への答え（熟睡 vs. 寝不足）",
+                "ne": "राति कस्तो निद्रा पर्यो भनी सोध्दा मस्त निद्रा वा छटपटी बताउँदा",
+                "zh": "聊昨晚睡得香不香（一觉睡死 vs. 翻来覆去）",
+                "ko": "어젯밤 잠 잘 잤는지 묻고 답하기 (꿀잠 vs. 설친 잠)"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Friend asks",
+                "ja": "相手のひとこと",
+                "ne": "साथीले सोध्दा",
+                "zh": "朋友问",
+                "ko": "상대 질문"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの答え",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l32-p-1",
+                  "en": "Morning! How did you sleep last night?",
+                  "spokenText": "Morning! How did you sleep last night?",
+                  "meaning": {
+                    "en": "Talking about great sleep vs. a restless night",
+                    "ja": "おはよう！昨日はよく眠れた？",
+                    "ne": "शुभ प्रभात! हिजो राति कस्तो निद्रा पर्यो?",
+                    "zh": "早呀！昨晚睡得怎么样？",
+                    "ko": "좋은 아침! 어젯밤 잠 잘 잤어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l32-st-4",
+                  "en": "I knocked out at ten and slept like a rock.",
+                  "spokenText": "I knocked out at ten and slept like a rock.",
+                  "tag": {
+                    "en": "Great sleep",
+                    "ja": "ぐっすり",
+                    "ne": "मस्त निद्रा",
+                    "zh": "睡得超香",
+                    "ko": "꿀잠"
+                  },
+                  "meaning": {
+                    "en": "Talking about great sleep vs. a restless night",
+                    "ja": "10時にバタンキューして、朝までぐっすり眠ったよ。",
+                    "ne": "दस बजे नै ढलेँ र बिहानसम्म ढुङ्गा जस्तै मस्त निदाएँ।",
+                    "zh": "我十点倒头就睡，一觉睡得死死的。",
+                    "ko": "열 시에 기절하듯 잠들어서 아침까지 푹 잤어."
+                  }
+                },
+                {
+                  "id": "l32-st-5",
+                  "en": "I tossed and turned all night.",
+                  "spokenText": "I tossed and turned all night.",
+                  "tag": {
+                    "en": "Restless",
+                    "ja": "寝返りばかり",
+                    "ne": "छटपटिएको",
+                    "zh": "翻来覆去",
+                    "ko": "설친 잠"
+                  },
+                  "meaning": {
+                    "en": "Talking about great sleep vs. a restless night",
+                    "ja": "一晩中ゴロゴロ寝返りばっかりで眠れなかったよ。",
+                    "ne": "रातभरि कोल्टे फेर्दै छटपटिएरै बित्यो।",
+                    "zh": "我昨晚翻来覆去折腾了一整夜。",
+                    "ko": "밤새 이리저리 뒤척이느라 잠을 설쳤어."
+                  }
+                },
+                {
+                  "id": "l32-r-3",
+                  "en": "Barely slept, so I'm completely wiped out today.",
+                  "spokenText": "Barely slept, so I'm completely wiped out today.",
+                  "tag": {
+                    "en": "Wiped out",
+                    "ja": "くたくた",
+                    "ne": "साह्रै थाकेको",
+                    "zh": "累瘫没睡好",
+                    "ko": "완전 녹초"
+                  },
+                  "meaning": {
+                    "en": "Talking about great sleep vs. a restless night",
+                    "ja": "ほとんど寝られなくて、今日は完全にくたくただよ。",
+                    "ne": "झण्डै सुत्नै पाइनँ, त्यसैले आज पूरै लखतरान छु।",
+                    "zh": "几乎没怎么睡，今天整个人累瘫了。",
+                    "ko": "거의 못 자서 오늘 완전히 녹초야."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Knocked out\", \"slept like a rock\", and \"tossed and turned\" are vivid sleep idioms everyone uses in morning chat.",
+                "ja": "\"knocked out\"・\"slept like a rock\"・\"tossed and turned\" は朝の雑談でよく使うイメージしやすい表現です。",
+                "ne": "\"Knocked out\", \"slept like a rock\" र \"tossed and turned\" बिहानको कुराकानीमा निकै चल्तीका रमाइला वाक्यांश हुन्।",
+                "zh": "“knocked out”、“slept like a rock” 和 “tossed and turned” 都是早间闲聊超生动的高频表达。",
+                "ko": "\"knocked out\", \"slept like a rock\", \"tossed and turned\"는 아침 안부 인사에서 자주 쓰는 생생한 수면 표현이에요."
+              }
+            },
+            {
+              "id": "l32-cl-2",
+              "situation": {
+                "en": "Explaining why you seem quiet or out of it",
+                "ja": "ガス欠や時差ボケでボーッとしていることを先に伝える",
+                "ne": "कम ऊर्जा वा जेट-ल्यागले सुस्त देखिँदा पहिल्यै जानकारी दिँदा",
+                "zh": "解释自己今天没电或倒时差有点恍惚",
+                "ko": "방전이나 시차 때문에 멍한 이유 미리 설명하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You explain",
+                "ja": "あなたの前置き",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你提前说明",
+                "ko": "미리 말하기"
+              },
+              "replyRole": {
+                "en": "Friendly reply",
+                "ja": "相手の返し",
+                "ne": "सहज जवाफ",
+                "zh": "朋友体谅",
+                "ko": "상대 반응"
+              },
+              "prompts": [
+                {
+                  "id": "l32-st-6",
+                  "en": "Sorry if I'm out of it, I'm running on fumes.",
+                  "spokenText": "Sorry if I'm out of it, I'm running on fumes.",
+                  "tag": {
+                    "en": "Running low",
+                    "ja": "ガス欠",
+                    "ne": "ऊर्जा शून्य",
+                    "zh": "快没电了",
+                    "ko": "방전 상태"
+                  },
+                  "meaning": {
+                    "en": "Explaining why you seem quiet or out of it",
+                    "ja": "ボーッとしてたらごめんね、もうガス欠状態なんだ。",
+                    "ne": "अलि बेसुरमा जस्तो देखिएँ भने माफ गर है, आज ऊर्जै बाँकी छैन।",
+                    "zh": "要是我有点不在状态请见谅，我已经彻底没电了。",
+                    "ko": "내가 좀 멍해 보여도 이해해 줘, 지금 거의 방전 상태거든."
+                  }
+                },
+                {
+                  "id": "l32-st-7",
+                  "en": "Sorry if I'm out of it, I'm super jet-lagged.",
+                  "spokenText": "Sorry if I'm out of it, I'm super jet-lagged.",
+                  "tag": {
+                    "en": "Jet lag",
+                    "ja": "時差ボケ",
+                    "ne": "जेट-ल्याग",
+                    "zh": "倒时差",
+                    "ko": "시차 적응"
+                  },
+                  "meaning": {
+                    "en": "Explaining why you seem quiet or out of it",
+                    "ja": "ボーッとしてたらごめん、時差ボケがすごくひどくて。",
+                    "ne": "अलि हराएको जस्तो देखिएँ भने माफ गर ल, जेट-ल्यागले एकदम सताएको छ।",
+                    "zh": "要是我有点恍惚请包涵，我时差还没倒过来。",
+                    "ko": "내가 좀 정신없어 보여도 이해해 줘, 시차 적응이 아직 너무 안 돼서 그래."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l32-r-4",
+                  "en": "No worries at all! Take it easy today.",
+                  "spokenText": "No worries at all! Take it easy today.",
+                  "meaning": {
+                    "en": "Explaining why you seem quiet or out of it",
+                    "ja": "全然気にしないで！今日は無理しないでね。",
+                    "ne": "कत्ति चिन्ता नलिऊ! आज आरामले काम गर है।",
+                    "zh": "完全没事儿！今天别太累着自己。",
+                    "ko": "전혀 신경 쓰지 마! 오늘 무리하지 말고."
+                  }
+                },
+                {
+                  "id": "l32-r-5",
+                  "en": "Oh man, rough night? You look exhausted.",
+                  "spokenText": "Oh man, rough night? You look exhausted.",
+                  "meaning": {
+                    "en": "Explaining why you seem quiet or out of it",
+                    "ja": "うわあ、よく眠れなかったの？すごく疲れて見えるよ。",
+                    "ne": "ओहो, राति सुत्न पाएनौ? साह्रै थाकेको देखिन्छौ नि।",
+                    "zh": "哎呀，昨晚没睡好吗？你看起来累坏了。",
+                    "ko": "아이고, 어젯밤에 못 잤어? 엄청 피곤해 보인다."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Letting people know why you're quiet keeps anyone from thinking you're upset or aloof.",
+                "ja": "ボーッとしている理由を最初に伝えておけば、不機嫌だと思われる心配がありません。",
+                "ne": "किन चुपचाप छु भनेर सुरुमै भनिदिँदा कसैले रिसाएको हो कि भनेर गलत बुझ्दैन।",
+                "zh": "提前打声招呼，大家就知道你只是困了累了，不会误以为你心情不好。",
+                "ko": "왜 조용하고 멍한지 먼저 말해 두면 상대가 기분 상한 걸로 오해하지 않아요."
+              }
+            },
+            {
+              "id": "l32-cl-3",
+              "situation": {
+                "en": "Hitting the 3 PM energy slump & grabbing coffee",
+                "ja": "午後3時にエネルギーが切れてコーヒー休憩に誘う",
+                "ne": "दिउँसो तीन बजे थकान लाग्दा कफी पिउन जाऔँ भन्दा",
+                "zh": "下午三点犯困撞墙时约人买杯咖啡提神",
+                "ko": "오후 3시 슬럼프가 왔을 때 커피 마시러 가자고 하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You suggest a break",
+                "ja": "あなたが誘う",
+                "ne": "तपाईंको प्रस्ताव",
+                "zh": "你提议买咖啡",
+                "ko": "커피 제안"
+              },
+              "replyRole": {
+                "en": "Coworker or friend",
+                "ja": "相手の返し",
+                "ne": "सहकर्मीको जवाफ",
+                "zh": "同伴回应",
+                "ko": "상대 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l32-st-ex-1",
+                  "en": "I'm fading fast - want to grab coffee?",
+                  "spokenText": "I'm fading fast, want to grab coffee?",
+                  "meaning": {
+                    "en": "Hitting the 3 PM energy slump & grabbing coffee",
+                    "ja": "急に電池切れしてきたよ - コーヒー買いに行かない？",
+                    "ne": "मेरो त ऊर्जै घट्दै गयो - कफी खान जाने हो?",
+                    "zh": "我快困得不行了 - 要去买杯咖啡吗？",
+                    "ko": "나 급격히 방전되는 중이야 - 커피 마시러 갈래?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l32-st-ex-2",
+                  "en": "Yes please, I hit a wall around three.",
+                  "spokenText": "Yes please, I hit a wall around three.",
+                  "meaning": {
+                    "en": "Hitting the 3 PM energy slump & grabbing coffee",
+                    "ja": "ぜひ行こう、3時ごろにどっと疲れが来ちゃって。",
+                    "ne": "हुन्छ जाऔँ न, तीन बजेतिर म पनि पूरै थाकेँ।",
+                    "zh": "太好了走吧，我一到三点左右就困得撞墙。",
+                    "ko": "완전 좋지, 세 시쯤 되니까 체력이 확 꺾이네."
+                  }
+                },
+                {
+                  "id": "l32-r-7",
+                  "en": "Definitely - maybe iced coffee will give us a second wind!",
+                  "spokenText": "Definitely, maybe iced coffee will give us a second wind!",
+                  "meaning": {
+                    "en": "Hitting the 3 PM energy slump & grabbing coffee",
+                    "ja": "ぜひ行こう - アイスコーヒーで元気を取り戻せるかも！",
+                    "ne": "पक्कै जाऔँ - आइस कफीले फेरि ऊर्जा देला नि!",
+                    "zh": "必须走起 - 没准喝杯冰咖啡咱俩就能回血来劲了！",
+                    "ko": "당연하지 - 아이스 커피 한 잔 마시면 기운이 다시 날지도 몰라!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Fading fast\" and \"hit a wall\" are the classic 3 PM coffee-run phrases.",
+                "ja": "午後3時ごろに集中力が切れたときのコーヒー休憩でみんなが使う定番表現です。",
+                "ne": "दिउँसो तीन बजेतिर काम गर्दागर्दै ऊर्जा सकिएको बुझाउने एकदमै प्रचलित शैली हो।",
+                "zh": "“Fading fast” 和 “hit a wall” 是下午三点困了想买咖啡时最地道的口语。",
+                "ko": "\"fading fast\"와 \"hit a wall\"은 오후 세 시쯤 커피 타임이 필요할 때 가장 자주 쓰는 표현이에요."
+              }
+            },
+            {
+              "id": "l32-cl-4",
+              "situation": {
+                "en": "Taking a quick recharge nap or calling an early night",
+                "ja": "短めの仮眠を取る・今夜は早めに寝ると伝える",
+                "ne": "एकछिन पावर न्याप लिन वा आज राति चाँडै सुत्न लाग्दा",
+                "zh": "去眯个短觉充电，或打算今晚早点睡",
+                "ko": "짧게 낮잠 자거나 오늘 밤 일찍 자겠다고 말하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You tell them",
+                "ja": "あなたのひと言",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你告诉对方",
+                "ko": "내 말"
+              },
+              "replyRole": {
+                "en": "Warm reply",
+                "ja": "相手の返し",
+                "ne": "न्यानो जवाफ",
+                "zh": "温暖回应",
+                "ko": "상대 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l32-st-8",
+                  "en": "I'm gonna lie down for a twenty-minute power nap.",
+                  "spokenText": "I'm gonna lie down for a twenty-minute power nap.",
+                  "tag": {
+                    "en": "Quick reset",
+                    "ja": "短い仮眠",
+                    "ne": "छोटो विश्राम",
+                    "zh": "小眯充电",
+                    "ko": "짧은 낮잠"
+                  },
+                  "meaning": {
+                    "en": "Taking a quick recharge nap or calling an early night",
+                    "ja": "20分だけ横になってパワーナップしてくるね。",
+                    "ne": "म बीस मिनेट जति पावर न्याप लिएर पल्टिन्छु है।",
+                    "zh": "我去躺二十分钟眯个充电觉。",
+                    "ko": "나 20분만 누워서 짧게 낮잠 좀 자고 올게."
+                  }
+                },
+                {
+                  "id": "l32-st-ex-4",
+                  "en": "I'm gonna crash early tonight and catch up on sleep.",
+                  "spokenText": "I'm gonna crash early tonight and catch up on sleep.",
+                  "tag": {
+                    "en": "Early night",
+                    "ja": "早めに就寝",
+                    "ne": "चाँडै सुत्ने",
+                    "zh": "早点补觉",
+                    "ko": "일찍 자기"
+                  },
+                  "meaning": {
+                    "en": "Taking a quick recharge nap or calling an early night",
+                    "ja": "今夜は早めにバタンキューして寝不足を取り戻すよ。",
+                    "ne": "आज राति त म चाँडै सुतेर छुटेको निद्रा पुर्याउँछु।",
+                    "zh": "我今晚要早早倒头大睡，把缺的觉补回来。",
+                    "ko": "오늘 밤엔 일찍 곯아떨어져서 밀린 잠 좀 보충하려고."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l32-r-8",
+                  "en": "Good call - get some rest and see you later!",
+                  "spokenText": "Good call, get some rest and see you later!",
+                  "meaning": {
+                    "en": "Taking a quick recharge nap or calling an early night",
+                    "ja": "ナイス判断だね！ゆっくり休んで、またあとでね。",
+                    "ne": "राम्रो विचार - मज्जाले आराम गर, पछि भेटौँला नि!",
+                    "zh": "好主意 - 好好歇会儿，回头见！",
+                    "ko": "잘 생각했어 - 푹 쉬고 이따 보자!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Power nap\" signals a short intentional reset, and \"crash early\" is a relaxed way to wrap up evening plans.",
+                "ja": "\"power nap\" は短時間のリフレッシュ、\"crash early\" は疲れた夜に角を立てず早めに切り上げるときにぴったりです。",
+                "ne": "\"Power nap\" ले छोटो रिफ्रेस निद्रा जनाउँछ भने \"crash early\" थकित बेलुका चाँडै बिदा माग्ने सहज शैली हो।",
+                "zh": "“power nap” 指有节制地小睡充电，“crash early” 则能自然结束晚间聚会早点回家补觉。",
+                "ko": "\"power nap\"은 짧은 재충전을 뜻하고, \"crash early\"는 지친 날 저녁 모임을 편하게 마무리할 때 좋아요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l32-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "3 PM Energy Slump: Afternoon Coffee Rescue",
+            "ja": "午後3時のエネルギー切れ：カフェへの息抜き",
+            "ne": "दिउँसो ३ बजेको थकान: कफी ब्रेक र निद्राको गफ",
+            "zh": "下午三点困意来袭：约一杯咖啡回血",
+            "ko": "오후 3시 슬럼프: 커피 타임과 어젯밤 수면 토크"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Wednesday at 3 PM in the office. Mei hits an afternoon wall and asks her coworker Sam to grab coffee, where she learns he barely slept last night.",
+            "ja": "水曜の午後3時、オフィスにて。午後の眠気に襲われたメイが同僚のサムをコーヒーに誘うと、サムは昨夜ほとんど眠れなかったことを打ち明けます。",
+            "ne": "बुधबार दिउँसो तीन बजे अफिसमा। दिउँसोको थकानले छोपेपछि मेईले सहकर्मी सामलाई कफी लिन जाऔँ भन्छिन् र सामले हिजो राति राम्ररी सुत्न नपाएको कुरा सुनाउँछन्।",
+            "zh": "周三下午三点，在办公室里。梅觉得犯困没精神，于是约同事山姆去买杯咖啡提神，这才知道他昨晚几乎没睡着。",
+            "ko": "수요일 오후 3시 사무실. 오후 슬럼프가 온 메이가 동료 샘에게 커피를 마시러 가자고 제안하자, 샘은 어젯밤 잠을 거의 못 잤다고 털어놓습니다."
+          },
+          "turns": [
+            {
+              "id": "l32-c1-t1",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "I'm fading fast - want to grab coffee?",
+              "spokenText": "I'm fading fast, want to grab coffee?",
+              "highlights": [
+                "I'm fading fast"
+              ],
+              "meaning": {
+                "en": "I'm fading fast - want to grab coffee?",
+                "ja": "急に電池切れしてきた - コーヒー買いに行かない？",
+                "ne": "मेरो त ऊर्जै घट्दै छ - कफी खान जाने हो?",
+                "zh": "我快撑不住犯困了 - 要去买杯咖啡吗？",
+                "ko": "나 급격히 방전되는 중이야 - 커피 사러 갈래?"
+              }
+            },
+            {
+              "id": "l32-c1-t2",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Yes please, I hit a wall around three.",
+              "spokenText": "Yes please, I hit a wall around three.",
+              "highlights": [
+                "I hit a wall around three"
+              ],
+              "meaning": {
+                "en": "Yes please, I hit a wall around three.",
+                "ja": "ぜひお願い、3時ごろにどっと疲れが来ちゃって。",
+                "ne": "हुन्छ जाऔँ न, तीन बजेतिर मलाई नि साह्रै थकान लाग्यो।",
+                "zh": "求之不得，我一到三点整个人就困懵了。",
+                "ko": "완전 좋지, 세 시쯤 되니까 확 피곤해지더라."
+              }
+            },
+            {
+              "id": "l32-c1-t3",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Rough night, or just exhausted from a long week?",
+              "spokenText": "Rough night, or just exhausted from a long week?",
+              "highlights": [
+                "exhausted"
+              ],
+              "meaning": {
+                "en": "Rough night, or just exhausted from a long week?",
+                "ja": "よく眠れなかった？それとも今週長くてへとへと？",
+                "ne": "राति निद्रा परेन कि हप्ताभरको कामले साह्रै थाक्यौ?",
+                "zh": "昨晚没睡好，还是这一周太漫长累瘫了？",
+                "ko": "어젯밤 잠을 설쳤어, 아니면 긴 한 주 때문에 녹초가 된 거야?"
+              }
+            },
+            {
+              "id": "l32-c1-t4",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Tossed and turned all night. I'm running on fumes!",
+              "spokenText": "Tossed and turned all night. I'm running on fumes!",
+              "highlights": [
+                "Tossed and turned all night",
+                "I'm running on fumes"
+              ],
+              "meaning": {
+                "en": "Tossed and turned all night. I'm running on fumes!",
+                "ja": "一晩中寝返りばっかりでさ。もう完全にガス欠だよ！",
+                "ne": "रातभरि छटपटिएरै बित्यो। आज त पूरै ऊर्जै सकिएको छ!",
+                "zh": "昨晚翻来覆去一整夜，我现在全靠一口仙气吊着！",
+                "ko": "밤새 뒤척이느라 못 잤어. 지금 거의 방전 상태야!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Hunger, Thirst & Stepping Away to the Restroom",
+        "ja": "空腹・喉の渇き・お手洗いへの席外し",
+        "ne": "भोक, तिर्खा र रेस्टरूम जाने शिष्ट तरिका",
+        "zh": "表达饥渴与自然起身去洗手间",
+        "ko": "배고픔과 갈증 말하기, 화장실 자연스럽게 다녀오기"
+      },
+      "shortTitle": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "lead": {
+        "en": "Check if friends are ready to eat, grab water when thirsty or dehydrated, and excuse yourself smoothly to the restroom.",
+        "ja": "お腹の空き具合や小腹を聞いたり、喉がカラカラなことを伝えたり、スマートにお手洗いへ席を外す表現を身につけましょう。",
+        "ne": "साथीलाई भोक लागेको छ कि सोध्न, तिर्खा लाग्दा पानी माग्न र शिष्ट भएर एकछिन रेस्टरूम जान सिक्नुहोस्।",
+        "zh": "学会自然询问同伴饿不饿、表达口渴想喝水，以及在餐桌旁礼貌起身去洗手间。",
+        "ko": "일행이 배고픈지 물어보고, 목이 마를 때 물을 챙기며, 자리에서 깔끔하게 화장실에 다녀오는 표현을 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "restaurant-table",
+      "phraseSceneCaption": {
+        "en": "Stopping for lunch and water on a sunny walk, then stepping away to the restroom.",
+        "ja": "散歩の途中にランチとお水で一息つき、さっとお手洗いに席を立つ場面です。",
+        "ne": "हिँड्दाहिँड्दै भोक र तिर्खा लागेपछि लन्च खान पसेर एकछिन रेस्टरूम जाने क्षण।",
+        "zh": "逛街走渴走饿后进店吃午饭喝水，并礼貌起身去趟洗手间。",
+        "ko": "산책하다 배고프고 목말라 식당에 들어온 뒤 잠시 화장실에 다녀오는 장면이에요."
+      },
+      "phraseSeed": 323,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l32-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l32-cl-5",
+              "situation": {
+                "en": "Checking if someone wants food & answering with zero pressure",
+                "ja": "お腹が空いたか聞き合い、気楽に答える（小腹〜ペコペコ）",
+                "ne": "भोक वा खाजा खाने मन छ कि सोध्दा सहज र लचिलो जवाफ दिँदा",
+                "zh": "自然询问对方饿不饿、想吃什么并随和回应",
+                "ko": "배고프거나 간식 당기는지 묻고 부담 없이 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Friend asks",
+                "ja": "相手の確認",
+                "ne": "साथीले सोध्दा",
+                "zh": "朋友问",
+                "ko": "친구가 물으면"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの答え",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l32-st-ex-3",
+                  "en": "Are you getting hungry, or good for a bit?",
+                  "spokenText": "Are you getting hungry, or good for a bit?",
+                  "meaning": {
+                    "en": "Checking if someone wants food & answering with zero pressure",
+                    "ja": "そろそろお腹空いてきた？それともまだ大丈夫？",
+                    "ne": "तिमीलाई भोक लाग्न थाल्यो कि अझै एकछिन ठीकै छ?",
+                    "zh": "你开始饿了吗，还是再等会儿也没事？",
+                    "ko": "슬슬 배고파져, 아니면 조금 더 있다 먹어도 괜찮아?"
+                  }
+                },
+                {
+                  "id": "l32-p-5",
+                  "en": "Craving anything specific, or just feeling snacky?",
+                  "spokenText": "Craving anything specific, or just feeling snacky?",
+                  "meaning": {
+                    "en": "Checking if someone wants food & answering with zero pressure",
+                    "ja": "何か無性に食べたいものある？それとも軽くおやつ気分？",
+                    "ne": "कुनै खास चिज खान मन लागेको छ कि हल्का खाजा मात्र?",
+                    "zh": "有特别想吃的吗，还是就想垫口小零食？",
+                    "ko": "딱히 당기는 거 있어, 아니면 그냥 가볍게 뭐 좀 먹고 싶어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l32-st-ex-5",
+                  "en": "Honestly, I could eat whenever!",
+                  "spokenText": "Honestly, I could eat whenever!",
+                  "tag": {
+                    "en": "Flexible",
+                    "ja": "いつでもOK",
+                    "ne": "जतिबेला नि ठीक",
+                    "zh": "随时都行",
+                    "ko": "언제든 OK"
+                  },
+                  "meaning": {
+                    "en": "Checking if someone wants food & answering with zero pressure",
+                    "ja": "正直、いつでも食べられるよ！",
+                    "ne": "साँच्चै भन्नुपर्दा म त जतिबेला खाए नि तयार छु!",
+                    "zh": "老实说，我随时都能吃！",
+                    "ko": "솔직히 난 언제든 먹어도 좋아!"
+                  }
+                },
+                {
+                  "id": "l32-st-1",
+                  "en": "I could definitely eat.",
+                  "spokenText": "I could definitely eat.",
+                  "tag": {
+                    "en": "Ready",
+                    "ja": "食べたい",
+                    "ne": "खान तयार",
+                    "zh": "可以吃了",
+                    "ko": "먹을 수 있음"
+                  },
+                  "meaning": {
+                    "en": "Checking if someone wants food & answering with zero pressure",
+                    "ja": "うん、全然食べられるよ（そろそろお腹空いたね）。",
+                    "ne": "अँ, म त मज्जाले खान सक्छु (भोक लागेको छ)।",
+                    "zh": "我确实可以吃点东西了。",
+                    "ko": "응, 나 확실히 뭐 좀 먹을 수 있을 것 같아."
+                  }
+                },
+                {
+                  "id": "l32-st-2",
+                  "en": "I'm starving - want to grab lunch?",
+                  "spokenText": "I'm starving, want to grab lunch?",
+                  "tag": {
+                    "en": "Super hungry",
+                    "ja": "ペコペコ",
+                    "ne": "एकदम भोक",
+                    "zh": "快饿扁了",
+                    "ko": "엄청 배고픔"
+                  },
+                  "meaning": {
+                    "en": "Checking if someone wants food & answering with zero pressure",
+                    "ja": "お腹ペコペコだよ - ランチ行かない？",
+                    "ne": "म त भोकले मरिसकेँ - लन्च खान जाने हो?",
+                    "zh": "我快饿扁了 - 要去吃午饭吗？",
+                    "ko": "배고파 죽겠어 - 점심 먹으러 갈래?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"I could eat\" and \"I could eat whenever\" let you say yes to food without sounding pushy.",
+                "ja": "\"I could eat\" や \"I could eat whenever\" なら、相手を急かさずに「うん、食べよう」と自然に伝えられます。",
+                "ne": "\"I could eat\" र \"I could eat whenever\" ले अरूलाई हतार नलगाई सहजै भोक लागेको बताउँछ।",
+                "zh": "“I could eat” 和 “I could eat whenever” 既表达了想吃，又完全不会给同伴催促的压力。",
+                "ko": "\"I could eat\"과 \"I could eat whenever\"는 재촉하지 않고 편하게 먹자는 뜻을 전하는 단골 표현이에요."
+              }
+            },
+            {
+              "id": "l32-cl-6",
+              "situation": {
+                "en": "Stopping for water when thirsty or dehydrated",
+                "ja": "喉がカラカラ・水分不足でお水を買いたいと伝える",
+                "ne": "तिर्खा लाग्दा वा पानी कम महसुस हुँदा पानी पिउन रोकिँदा",
+                "zh": "逛累走渴时提出停下来喝口水",
+                "ko": "목이 마르거나 수분이 부족할 때 물 마시자고 말하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You speak up",
+                "ja": "あなたのひと言",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你主动说",
+                "ko": "내가 말하기"
+              },
+              "replyRole": {
+                "en": "Friend responds",
+                "ja": "友達の返し",
+                "ne": "साथीको जवाफ",
+                "zh": "朋友回应",
+                "ko": "친구 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l32-st-3",
+                  "en": "Hold on, let me grab water - I'm parched.",
+                  "spokenText": "Hold on, let me grab water, I'm parched.",
+                  "meaning": {
+                    "en": "Stopping for water when thirsty or dehydrated",
+                    "ja": "ちょっと待って、お水取ってくる - 喉カラカラだ。",
+                    "ne": "एकैछिन पख ल, म पानी लिइहाल्छु - घाँटी नै सुकिसक्यो।",
+                    "zh": "等一下，我去拿瓶水 - 我渴得嗓子都干了。",
+                    "ko": "잠깐만, 물 좀 가져올게 - 목이 바짝 마르네."
+                  }
+                },
+                {
+                  "id": "l32-p-7",
+                  "en": "I'm so thirsty - I think I'm a little dehydrated from walking.",
+                  "spokenText": "I'm so thirsty, I think I'm a little dehydrated from walking.",
+                  "meaning": {
+                    "en": "Stopping for water when thirsty or dehydrated",
+                    "ja": "すごく喉が渇いた - 歩いてちょっと水分不足になってるかも。",
+                    "ne": "धेरै तिर्खा लाग्यो - हिँडेर अलि पानी कम भए जस्तो छ।",
+                    "zh": "我好渴呀 - 刚才走得有点缺水了。",
+                    "ko": "너무 목말라 - 걸었더니 수분이 좀 부족한가 봐."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l32-r-12",
+                  "en": "Same! Let's stop and get cold waters.",
+                  "spokenText": "Same! Let's stop and get cold waters.",
+                  "meaning": {
+                    "en": "Stopping for water when thirsty or dehydrated",
+                    "ja": "私も！ちょっと寄って冷たいお水買おう。",
+                    "ne": "मलाई नि! एकछिन रोकिएर चिसो पानी लिऔँ है।",
+                    "zh": "我也是！咱们停下来买瓶冰水吧。",
+                    "ko": "나도! 잠깐 멈춰서 시원한 물 사자."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"I'm parched\" is an expressive, everyday upgrade when your throat feels dry from sun or talking.",
+                "ja": "\"I'm parched\" は日差しの中を歩いたり喋ったりして喉がカラカラなときにぴったりの口語表現です。",
+                "ne": "\"I'm parched\" घाममा हिँड्दा वा धेरै बोल्दा घाँटी सुकेको बेला प्रयोग हुने जीवन्त दैनिक शब्द हो।",
+                "zh": "晒着太阳走路或聊久了嗓子发干时，说一句 “I'm parched” 比单纯说 thirsty 更地道生动。",
+                "ko": "햇볕 아래 걷거나 수다를 떨어 목이 바짝 말랐을 때 \"I'm parched\"를 쓰면 훨씬 생생해요."
+              }
+            },
+            {
+              "id": "l32-cl-7",
+              "situation": {
+                "en": "Excusing yourself to the restroom or asking where it is",
+                "ja": "さっとお手洗いに席を外す・場所を尋ねる",
+                "ne": "रेस्टरूम जान बिदा माग्दा वा कता छ भनी सोध्दा",
+                "zh": "礼貌起身去洗手间或询问洗手间位置",
+                "ko": "잠시 화장실 다녀온다고 말하기 · 위치 물어보기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You say",
+                "ja": "あなたのひと言",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你说",
+                "ko": "내 말"
+              },
+              "replyRole": {
+                "en": "Clean reply",
+                "ja": "相手の返し",
+                "ne": "सहज जवाफ",
+                "zh": "对方回应",
+                "ko": "상대 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l32-st-9",
+                  "en": "Excuse me one sec, I'm gonna run to the restroom real quick.",
+                  "spokenText": "Excuse me one sec, I'm gonna run to the restroom real quick.",
+                  "tag": {
+                    "en": "Stepping away",
+                    "ja": "席を外す",
+                    "ne": "छोटो बिदाइ",
+                    "zh": "离席一下",
+                    "ko": "자리 비울 때"
+                  },
+                  "meaning": {
+                    "en": "Excusing yourself to the restroom or asking where it is",
+                    "ja": "ちょっと失礼、さっとお手洗い行ってくるね。",
+                    "ne": "एकैछिन है, म छिट्टै रेस्टरूम पुगेर आउँछु।",
+                    "zh": "失陪一下，我快速去趟洗手间。",
+                    "ko": "잠시만 실례할게, 화장실 좀 얼른 다녀올게."
+                  }
+                },
+                {
+                  "id": "l32-st-ex-6",
+                  "en": "Excuse me, do you know where the restroom is?",
+                  "spokenText": "Excuse me, do you know where the restroom is?",
+                  "tag": {
+                    "en": "Asking staff",
+                    "ja": "場所を聞く",
+                    "ne": "ठाउँ सोध्दा",
+                    "zh": "问位置",
+                    "ko": "위치 물을 때"
+                  },
+                  "meaning": {
+                    "en": "Excusing yourself to the restroom or asking where it is",
+                    "ja": "すみません、お手洗いはどちらにありますか？",
+                    "ne": "माफ गर्नुस् है, रेस्टरूम कता पर्छ थाहा छ कि?",
+                    "zh": "打扰一下，请问洗手间在哪里？",
+                    "ko": "실례지만 화장실이 어디 있는지 아시나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l32-r-13",
+                  "en": "Go ahead! I'll watch our table.",
+                  "spokenText": "Go ahead! I'll watch our table.",
+                  "meaning": {
+                    "en": "Excusing yourself to the restroom or asking where it is",
+                    "ja": "いってらっしゃい！テーブル見ておくね。",
+                    "ne": "हुन्छ जाऊ न! म यता सामान हेरिरहन्छु।",
+                    "zh": "快去吧！我帮看着桌子和东西。",
+                    "ko": "다녀와! 자리 잘 지키고 있을게."
+                  }
+                },
+                {
+                  "id": "l32-r-14",
+                  "en": "Right down the hall and to your left!",
+                  "spokenText": "Right down the hall and to your left!",
+                  "meaning": {
+                    "en": "Excusing yourself to the restroom or asking where it is",
+                    "ja": "この通路をまっすぐ進んで左側ですよ！",
+                    "ne": "सिधै यो गल्ली हुँदै देब्रेपट्टि छ है!",
+                    "zh": "顺着走廊往前走到头左转就是！",
+                    "ko": "복도 끝으로 쭉 가셔서 왼쪽에 있어요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Use \"restroom\" in cafes, restaurants, and offices, and \"bathroom\" at someone's home or among friends. Avoid \"toilet\" in social conversation.",
+                "ja": "カフェや職場などでは \"restroom\"、誰かの家や友人間では \"bathroom\" を使います。会話では \"toilet\" は直接的すぎるので避けましょう。",
+                "ne": "क्याफे र अफिसमा \"restroom\" अनि घर वा साथीमाझ \"bathroom\" भनिन्छ। कुराकानीमा \"toilet\" शब्द नबोल्नु नै राम्रो हुन्छ।",
+                "zh": "咖啡馆、餐厅和办公室说 “restroom”，别人家里或朋友间说 “bathroom”。社交场合避免直接说 “toilet”。",
+                "ko": "카페나 식당, 사무실에서는 \"restroom\"을, 친구 집이나 편한 사이에서는 \"bathroom\"을 쓰고 \"toilet\"은 대화에서 피하는 게 좋아요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l32-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "After Work: Grabbing Food & Stepping to the Restroom",
+            "ja": "仕事終わり：お店に入って食事とお手洗い",
+            "ne": "कामपछि: खाना खान बसेर एकछिन रेस्टरूम जाँदा",
+            "zh": "下班之后：进店吃晚饭与去趟洗手间",
+            "ko": "퇴근 후: 식당에 들어가 자리 잡고 화장실 다녀오기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "A few hours later after wrapping up work. Mei and Sam stop by a neighborhood spot for an early dinner, grab a table, and Sam steps to the restroom while Mei orders waters.",
+            "ja": "数時間後、仕事を終えたあとの帰り道にて。メイとサムは近所のお店で早めの夕食をとることにし、席に着いたサムがまずお手洗いへ席を外します。",
+            "ne": "केही घण्टापछि काम सकेर निस्किँदा। मेई र साम नजिकैको रेस्टुरेन्टमा चाँडै डिनर खान पस्छन्, र मेईले पानी मगाउँदा साम एकछिन रेस्टरूम जान्छन्।",
+            "zh": "几小时后下班时分。梅和山姆走进街角小店准备吃顿早晚饭，找好座位后山姆先去趟洗手间，梅帮忙点水。",
+            "ko": "몇 시간 뒤 일을 마친 퇴근길. 메이와 샘은 동네 식당에 들어가 이른 저녁을 먹기로 하고, 자리를 잡은 샘이 먼저 화장실에 다녀오는 사이 메이가 물을 챙깁니다."
+          },
+          "turns": [
+            {
+              "id": "l32-c2-t1",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Are you getting hungry, or good for a bit?",
+              "spokenText": "Are you getting hungry, or good for a bit?",
+              "highlights": [
+                "Are you getting hungry, or good for a bit?"
+              ],
+              "meaning": {
+                "en": "Are you getting hungry, or good for a bit?",
+                "ja": "そろそろお腹空いてきた？それともまだ平気？",
+                "ne": "भोक लाग्न थाल्यो कि अझै एकछिन ठीकै छौ?",
+                "zh": "你开始觉得饿了吗，还是还能再撑会儿？",
+                "ko": "슬슬 배고파, 아니면 조금 더 있어도 괜찮아?"
+              }
+            },
+            {
+              "id": "l32-c2-t2",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Honestly, I could eat whenever - I'm starving!",
+              "spokenText": "Honestly, I could eat whenever, I'm starving!",
+              "highlights": [
+                "Honestly, I could eat whenever",
+                "I'm starving"
+              ],
+              "meaning": {
+                "en": "Honestly, I could eat whenever - I'm starving!",
+                "ja": "正直いつでも食べられるよ、もうお腹ペコペコ！",
+                "ne": "साँच्चै जतिबेला खाए नि हुन्छ - म त भोकले मरिसकेँ!",
+                "zh": "老实说我随时都能吃 - 快饿扁啦！",
+                "ko": "솔직히 언제든 먹을 수 있어 - 배고파 죽겠거든!"
+              }
+            },
+            {
+              "id": "l32-c2-t3",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Let's sit here! Excuse me one sec, I'm gonna run to the restroom.",
+              "spokenText": "Let's sit here! Excuse me one sec, I'm gonna run to the restroom.",
+              "highlights": [
+                "I'm gonna run to the restroom"
+              ],
+              "meaning": {
+                "en": "Let's sit here! Excuse me one sec, I'm gonna run to the restroom.",
+                "ja": "ここに座ろう！ちょっと失礼、さっとお手洗い行ってくるね。",
+                "ne": "यहीँ बसौँ न! एकैछिन ल, म छिट्टै रेस्टरूम पुगेर आउँछु।",
+                "zh": "就坐这儿吧！失陪一下，我先去趟洗手间。",
+                "ko": "여기 앉자! 잠시만 실례할게, 화장실 좀 얼른 다녀올게."
+              }
+            },
+            {
+              "id": "l32-c2-t4",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Go ahead! I'll grab us waters - I'm parched.",
+              "spokenText": "Go ahead! I'll grab us waters, I'm parched.",
+              "highlights": [
+                "I'm parched"
+              ],
+              "meaning": {
+                "en": "Go ahead! I'll grab us waters - I'm parched.",
+                "ja": "いってらっしゃい！お水もらっておくね、喉カラカラだから。",
+                "ne": "हुन्छ जाऊ न! म पानी मगाइराख्छु - घाँटी नै सुकिसक्यो।",
+                "zh": "快去吧！我先帮咱俩拿水 - 我渴坏了。",
+                "ko": "다녀와! 내가 물 먼저 챙겨 둘게 - 목이 바짝 마르네."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l32-vp-1",
+      "en": "I skipped breakfast, so I'm starving right now.",
+      "spokenText": "I skipped breakfast, so I'm starving right now.",
+      "practiceKind": "vocab",
+      "vocabWord": "starving",
+      "vocabWordSpoken": "starving",
+      "vocabShortGloss": {
+        "ja": "お腹ペコペコ",
+        "ne": "भोकले मरेको",
+        "zh": "饿扁了",
+        "ko": "배고파 죽겠는"
+      },
+      "vocabMeaningEn": "extremely hungry in everyday casual speech (not literal starvation)",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "starving",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Energy & Hunger Words",
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: starving",
+        "ja": "重要単語：starving",
+        "ne": "मुख्य शब्द: starving",
+        "zh": "核心词汇：starving",
+        "ko": "핵심 단어: starving"
+      },
+      "meaning": {
+        "en": "extremely hungry in everyday casual speech (not literal starvation)",
+        "ja": "日常会話で「お腹ペコペコ！」と少し大げさに伝える言い方",
+        "ne": "दैनिक बोलीचालीमा 'म त भोकले मरिसकेँ' भनी अत्यधिक भोक बुझाउने शब्द",
+        "zh": "口语里略带夸张地表示“快饿扁了、超级饿”",
+        "ko": "일상에서 '배고파 죽겠다'고 말할 때 쓰는 표현"
+      },
+      "scene": "home-living",
+      "seed": 32,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-vp-2",
+      "en": "I couldn't eat another bite, I'm completely stuffed.",
+      "spokenText": "I couldn't eat another bite, I'm completely stuffed.",
+      "practiceKind": "vocab",
+      "vocabWord": "stuffed",
+      "vocabWordSpoken": "stuffed",
+      "vocabShortGloss": {
+        "ja": "満腹・パンパン",
+        "ne": "पेट टन्न भएको",
+        "zh": "吃撑了",
+        "ko": "배가 터질 듯한"
+      },
+      "vocabMeaningEn": "completely full after eating, with no room left for more",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "stuffed",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Energy & Hunger Words",
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: stuffed",
+        "ja": "重要単語：stuffed",
+        "ne": "मुख्य शब्द: stuffed",
+        "zh": "核心词汇：stuffed",
+        "ko": "핵심 단어: stuffed"
+      },
+      "meaning": {
+        "en": "completely full after eating, with no room left for more",
+        "ja": "これ以上ひと口も入らないほどお腹がいっぱいの状態",
+        "ne": "अझै एक गाँस पनि नअट्ने गरी पेट पूरै भरिएको अवस्था",
+        "zh": "吃得饱饱的、一点也吃不下了",
+        "ko": "더 이상 한 입도 못 먹을 만큼 배가 꽉 찬 상태"
+      },
+      "scene": "home-living",
+      "seed": 33,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-vp-3",
+      "en": "I'm not super hungry, just feeling a little snacky.",
+      "spokenText": "I'm not super hungry, just feeling a little snacky.",
+      "practiceKind": "vocab",
+      "vocabWord": "snacky",
+      "vocabWordSpoken": "snacky",
+      "vocabShortGloss": {
+        "ja": "ちょっと小腹が空いた",
+        "ne": "हल्का खाजा खाने मन",
+        "zh": "有点想吃零食",
+        "ko": "출출해 간식 당기는"
+      },
+      "vocabMeaningEn": "not ready for a full meal, just wanting a small bite to nibble",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "snacky",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Energy & Hunger Words",
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: snacky",
+        "ja": "重要単語：snacky",
+        "ne": "मुख्य शब्द: snacky",
+        "zh": "核心词汇：snacky",
+        "ko": "핵심 단어: snacky"
+      },
+      "meaning": {
+        "en": "not ready for a full meal, just wanting a small bite to nibble",
+        "ja": "しっかり1食食べるほどではないけれど、ちょっとしたおやつがつまみたい気分",
+        "ne": "पूरा खाना खान होइन, हल्का खाजा वा स्न्याक्स मात्र चपाउन मन लागेको",
+        "zh": "还不算正经饿，只是有点嘴馋想吃点小零食",
+        "ko": "한 끼 식사까지는 아니지만 가벼운 주전부리가 당기는 느낌"
+      },
+      "scene": "home-living",
+      "seed": 34,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-vp-4",
+      "en": "I always crave something crunchy in the afternoon.",
+      "spokenText": "I always crave something crunchy in the afternoon.",
+      "practiceKind": "vocab",
+      "vocabWord": "crave",
+      "vocabWordSpoken": "crave",
+      "vocabShortGloss": {
+        "ja": "無性に食べたい",
+        "ne": "खान एकदमै मन लाग्नु",
+        "zh": "特别想吃",
+        "ko": "무척 당기다"
+      },
+      "vocabMeaningEn": "want one specific flavor or food strongly right now",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "crave",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Energy & Hunger Words",
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: crave",
+        "ja": "重要単語：crave",
+        "ne": "मुख्य शब्द: crave",
+        "zh": "核心词汇：crave",
+        "ko": "핵심 단어: crave"
+      },
+      "meaning": {
+        "en": "want one specific flavor or food strongly right now",
+        "ja": "甘いものやしょっぱいものなど、特定の食べ物を無性に食べたくなること",
+        "ne": "कुनै खास स्वाद वा खानेकुरा खान एकदमै मन लाग्नु",
+        "zh": "当下非常想吃某一种特定口味或食物",
+        "ko": "특정 음식이나 맛이 무척 먹고 싶어지다"
+      },
+      "scene": "home-living",
+      "seed": 35,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-vp-5",
+      "en": "Walking in the sun made me super thirsty.",
+      "spokenText": "Walking in the sun made me super thirsty.",
+      "practiceKind": "vocab",
+      "vocabWord": "thirsty",
+      "vocabWordSpoken": "thirsty",
+      "vocabShortGloss": {
+        "ja": "喉が渇いた",
+        "ne": "तिर्खाएको",
+        "zh": "口渴的",
+        "ko": "목마른"
+      },
+      "vocabMeaningEn": "needing water or something cold to drink",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "thirsty",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Energy & Hunger Words",
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: thirsty",
+        "ja": "重要単語：thirsty",
+        "ne": "मुख्य शब्द: thirsty",
+        "zh": "核心词汇：thirsty",
+        "ko": "핵심 단어: thirsty"
+      },
+      "meaning": {
+        "en": "needing water or something cold to drink",
+        "ja": "水や冷たい飲み物がほしくなっている状態",
+        "ne": "पानी वा चिसो पेय पिउन मन लागेको अवस्था",
+        "zh": "口渴、需要喝水或冷饮解渴",
+        "ko": "물이나 시원한 음료가 필요한 상태"
+      },
+      "scene": "home-living",
+      "seed": 36,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-vp-6",
+      "en": "Grab some water, you might just be dehydrated.",
+      "spokenText": "Grab some water, you might just be dehydrated.",
+      "practiceKind": "vocab",
+      "vocabWord": "dehydrated",
+      "vocabWordSpoken": "dehydrated",
+      "vocabShortGloss": {
+        "ja": "水分不足",
+        "ne": "पानी कम भएको",
+        "zh": "缺水/脱水",
+        "ko": "수분이 부족한"
+      },
+      "vocabMeaningEn": "low on water from heat, exercise, or forgetting to drink all day",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "dehydrated",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Energy & Hunger Words",
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: dehydrated",
+        "ja": "重要単語：dehydrated",
+        "ne": "मुख्य शब्द: dehydrated",
+        "zh": "核心词汇：dehydrated",
+        "ko": "핵심 단어: dehydrated"
+      },
+      "meaning": {
+        "en": "low on water from heat, exercise, or forgetting to drink all day",
+        "ja": "暑さや運動、飲み忘れで体内の水分が足りなくなっている状態",
+        "ne": "गर्मी, व्यायाम वा पानी नपिएर शरीरमा पानी कम भएको अवस्था",
+        "zh": "因为天热、运动或一天忘喝水导致身体缺水",
+        "ko": "더위나 운동, 물 마실 틈이 없어 몸에 수분이 부족한 상태"
+      },
+      "scene": "home-living",
+      "seed": 37,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-vp-7",
+      "en": "Excuse me, do you know where the restroom is?",
+      "spokenText": "Excuse me, do you know where the restroom is?",
+      "practiceKind": "vocab",
+      "vocabWord": "restroom",
+      "vocabWordSpoken": "restroom",
+      "vocabShortGloss": {
+        "ja": "お手洗い",
+        "ne": "रेस्टरूम",
+        "zh": "洗手间",
+        "ko": "화장실"
+      },
+      "vocabMeaningEn": "a polite word for a public washroom in cafes, restaurants, offices, and stores",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "restroom",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Energy & Hunger Words",
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: restroom",
+        "ja": "重要単語：restroom",
+        "ne": "मुख्य शब्द: restroom",
+        "zh": "核心词汇：restroom",
+        "ko": "핵심 단어: restroom"
+      },
+      "meaning": {
+        "en": "a polite word for a public washroom in cafes, restaurants, offices, and stores",
+        "ja": "カフェやレストラン、職場などの公共の場にあるお手洗い",
+        "ne": "क्याफे, रेस्टुरेन्ट, अफिस वा पसलमा प्रयोग हुने सार्वजनिक शौचालय बुझाउने शिष्ट शब्द",
+        "zh": "在咖啡馆、餐厅、办公室或商场等公共场所里对洗手间的礼貌说法",
+        "ko": "카페, 식당, 사무실, 매장 같은 공공장소의 화장실을 정중하게 부르는 말"
+      },
+      "scene": "home-living",
+      "seed": 38,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-vp-8",
+      "en": "I'm completely exhausted after tossing all night.",
+      "spokenText": "I'm completely exhausted after tossing all night.",
+      "practiceKind": "vocab",
+      "vocabWord": "exhausted",
+      "vocabWordSpoken": "exhausted",
+      "vocabShortGloss": {
+        "ja": "へとへと・疲れ果てた",
+        "ne": "साह्रै थाकेको",
+        "zh": "筋疲力尽",
+        "ko": "기진맥진한"
+      },
+      "vocabMeaningEn": "completely drained of energy and needing rest",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "exhausted",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Energy & Hunger Words",
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: exhausted",
+        "ja": "重要単語：exhausted",
+        "ne": "मुख्य शब्द: exhausted",
+        "zh": "核心词汇：exhausted",
+        "ko": "핵심 단어: exhausted"
+      },
+      "meaning": {
+        "en": "completely drained of energy and needing rest",
+        "ja": "体力が完全に切れて、ゆっくり休みが必要なほど疲れた状態",
+        "ne": "ऊर्जा पूरै सकिएर आराम चाहिएको अवस्था",
+        "zh": "体力或精力彻底耗尽、急需休息的状态",
+        "ko": "기력이 완전히 바닥나 푹 쉬어야 할 만큼 지친 상태"
+      },
+      "scene": "home-living",
+      "seed": 39,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-vp-9",
+      "en": "Long week, I'm totally wiped out tonight.",
+      "spokenText": "Long week, I'm totally wiped out tonight.",
+      "practiceKind": "vocab",
+      "vocabWord": "wiped out",
+      "vocabWordSpoken": "wiped out",
+      "vocabShortGloss": {
+        "ja": "くたくた・バテた",
+        "ne": "लखतरान भएको",
+        "zh": "累瘫了",
+        "ko": "완전 녹초가 된"
+      },
+      "vocabMeaningEn": "super tired after a busy day, workout, or poor night's sleep",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "wiped out",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Energy & Hunger Words",
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: wiped out",
+        "ja": "重要単語：wiped out",
+        "ne": "मुख्य शब्द: wiped out",
+        "zh": "核心词汇：wiped out",
+        "ko": "핵심 단어: wiped out"
+      },
+      "meaning": {
+        "en": "super tired after a busy day, workout, or poor night's sleep",
+        "ja": "忙しい1日や運動、寝不足のあとにぐったり疲れた口語表現",
+        "ne": "व्यस्त दिन, कसरत वा अनिद्राले गर्दा पूरै गलेको अवस्था",
+        "zh": "忙了一整天、运动完或没睡好后整个人累趴下的口语说法",
+        "ko": "바쁜 하루나 운동, 수면 부족 뒤에 체력이 쭉 빠진 상태"
+      },
+      "scene": "home-living",
+      "seed": 40,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-vp-10",
+      "en": "I'm gonna lie down for a twenty-minute power nap.",
+      "spokenText": "I'm gonna lie down for a twenty-minute power nap.",
+      "practiceKind": "vocab",
+      "vocabWord": "nap",
+      "vocabWordSpoken": "nap",
+      "vocabShortGloss": {
+        "ja": "昼寝・仮眠",
+        "ne": "छोटो निद्रा",
+        "zh": "小睡",
+        "ko": "낮잠"
+      },
+      "vocabMeaningEn": "a short daytime sleep to recharge for 15 to 45 minutes",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "nap",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Energy & Hunger Words",
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: nap",
+        "ja": "重要単語：nap",
+        "ne": "मुख्य शब्द: nap",
+        "zh": "核心词汇：nap",
+        "ko": "핵심 단어: nap"
+      },
+      "meaning": {
+        "en": "a short daytime sleep to recharge for 15 to 45 minutes",
+        "ja": "日中に15〜45分ほど短く寝て体力を回復する仮眠や昼寝",
+        "ne": "दिउँसो १५-४५ मिनेट जति ऊर्जा बढाउन लिइने छोटो निद्रा",
+        "zh": "白天小睡 15 到 45 分钟用来快速恢复精力",
+        "ko": "낮에 기운을 차리기 위해 잠깐 눈을 붙이는 짧은 잠"
+      },
+      "scene": "home-living",
+      "seed": 41,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-vp-11",
+      "en": "That cold brew finally gave me a second wind.",
+      "spokenText": "That cold brew finally gave me a second wind.",
+      "practiceKind": "vocab",
+      "vocabWord": "second wind",
+      "vocabWordSpoken": "second wind",
+      "vocabShortGloss": {
+        "ja": "元気の盛り返し",
+        "ne": "फेरि जागेको ऊर्जा",
+        "zh": "重新来劲/回血",
+        "ko": "다시 살아난 기운"
+      },
+      "vocabMeaningEn": "a sudden burst of fresh energy that hits after you felt totally tired",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "second wind",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Energy & Hunger Words",
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: second wind",
+        "ja": "重要単語：second wind",
+        "ne": "मुख्य शब्द: second wind",
+        "zh": "核心词汇：second wind",
+        "ko": "핵심 단어: second wind"
+      },
+      "meaning": {
+        "en": "a sudden burst of fresh energy that hits after you felt totally tired",
+        "ja": "もう疲れたと思ったあとに、ふっと気力や体力が戻ってくる感覚",
+        "ne": "थाकिसकेको महसुस भएपछि अचानक फेरि जागेको ताजा ऊर्जा",
+        "zh": "本来已经累得不行，突然又重新焕发精神的感觉",
+        "ko": "다 지쳤다고 생각한 뒤에 갑자기 다시 솟아나는 새로운 활력"
+      },
+      "scene": "home-living",
+      "seed": 42,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-p-1",
+      "en": "Morning! How did you sleep last night?",
+      "spokenText": "Morning! How did you sleep last night?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I knocked out at ten and slept like a rock.",
+        "spokenText": "I knocked out at ten and slept like a rock."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "Talking about great sleep vs. a restless night - \"Knocked out\", \"slept like a rock\", and \"tossed and turned\" are vivid sleep idioms everyone uses in morning chat.",
+        "ja": "「よく眠れた？」への答え（熟睡 vs. 寝不足）（\"knocked out\"・\"slept like a rock\"・\"tossed and turned\" は朝の雑談でよく使うイメージしやすい表現です。）",
+        "ne": "राति कस्तो निद्रा पर्यो भनी सोध्दा मस्त निद्रा वा छटपटी बताउँदा (\"Knocked out\", \"slept like a rock\" र \"tossed and turned\" बिहानको कुराकानीमा निकै चल्तीका रमाइला वाक्यांश हुन्।)",
+        "zh": "聊昨晚睡得香不香（一觉睡死 vs. 翻来覆去）（“knocked out”、“slept like a rock” 和 “tossed and turned” 都是早间闲聊超生动的高频表达。）",
+        "ko": "어젯밤 잠 잘 잤는지 묻고 답하기 (꿀잠 vs. 설친 잠) (\"knocked out\", \"slept like a rock\", \"tossed and turned\"는 아침 안부 인사에서 자주 쓰는 생생한 수면 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Talking about great sleep vs. a restless night",
+        "ja": "おはよう！昨日はよく眠れた？",
+        "ne": "शुभ प्रभात! हिजो राति कस्तो निद्रा पर्यो?",
+        "zh": "早呀！昨晚睡得怎么样？",
+        "ko": "좋은 아침! 어젯밤 잠 잘 잤어?"
+      },
+      "scene": "home-living",
+      "seed": 43,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l32-st-4",
+      "en": "I knocked out at ten and slept like a rock.",
+      "spokenText": "I knocked out at ten and slept like a rock.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "When someone says \"Morning! How did you sleep last night?\" (\"Knocked out\", \"slept like a rock\", and \"tossed and turned\" are vivid sleep idioms everyone uses in morning chat.)",
+        "ja": "「Morning! How did you sleep last night?」と言われたときの返事（\"knocked out\"・\"slept like a rock\"・\"tossed and turned\" は朝の雑談でよく使うイメージしやすい表現です。）",
+        "ne": "\"Morning! How did you sleep last night?\" भन्दा फर्काउने जवाफ (\"Knocked out\", \"slept like a rock\" र \"tossed and turned\" बिहानको कुराकानीमा निकै चल्तीका रमाइला वाक्यांश हुन्।)",
+        "zh": "当对方说“Morning! How did you sleep last night?”时的回应（“knocked out”、“slept like a rock” 和 “tossed and turned” 都是早间闲聊超生动的高频表达。）",
+        "ko": "\"Morning! How did you sleep last night?\"라고 말을 걸어왔을 때의 대답 (\"knocked out\", \"slept like a rock\", \"tossed and turned\"는 아침 안부 인사에서 자주 쓰는 생생한 수면 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Talking about great sleep vs. a restless night",
+        "ja": "10時にバタンキューして、朝までぐっすり眠ったよ。",
+        "ne": "दस बजे नै ढलेँ र बिहानसम्म ढुङ्गा जस्तै मस्त निदाएँ।",
+        "zh": "我十点倒头就睡，一觉睡得死死的。",
+        "ko": "열 시에 기절하듯 잠들어서 아침까지 푹 잤어."
+      },
+      "scene": "home-living",
+      "seed": 44,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l32-st-5",
+      "en": "I tossed and turned all night.",
+      "spokenText": "I tossed and turned all night.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "When someone says \"Morning! How did you sleep last night?\" (\"Knocked out\", \"slept like a rock\", and \"tossed and turned\" are vivid sleep idioms everyone uses in morning chat.)",
+        "ja": "「Morning! How did you sleep last night?」と言われたときの返事（\"knocked out\"・\"slept like a rock\"・\"tossed and turned\" は朝の雑談でよく使うイメージしやすい表現です。）",
+        "ne": "\"Morning! How did you sleep last night?\" भन्दा फर्काउने जवाफ (\"Knocked out\", \"slept like a rock\" र \"tossed and turned\" बिहानको कुराकानीमा निकै चल्तीका रमाइला वाक्यांश हुन्।)",
+        "zh": "当对方说“Morning! How did you sleep last night?”时的回应（“knocked out”、“slept like a rock” 和 “tossed and turned” 都是早间闲聊超生动的高频表达。）",
+        "ko": "\"Morning! How did you sleep last night?\"라고 말을 걸어왔을 때의 대답 (\"knocked out\", \"slept like a rock\", \"tossed and turned\"는 아침 안부 인사에서 자주 쓰는 생생한 수면 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Talking about great sleep vs. a restless night",
+        "ja": "一晩中ゴロゴロ寝返りばっかりで眠れなかったよ。",
+        "ne": "रातभरि कोल्टे फेर्दै छटपटिएरै बित्यो।",
+        "zh": "我昨晚翻来覆去折腾了一整夜。",
+        "ko": "밤새 이리저리 뒤척이느라 잠을 설쳤어."
+      },
+      "scene": "home-living",
+      "seed": 45,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l32-r-3",
+      "en": "Barely slept, so I'm completely wiped out today.",
+      "spokenText": "Barely slept, so I'm completely wiped out today.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "When someone says \"Morning! How did you sleep last night?\" (\"Knocked out\", \"slept like a rock\", and \"tossed and turned\" are vivid sleep idioms everyone uses in morning chat.)",
+        "ja": "「Morning! How did you sleep last night?」と言われたときの返事（\"knocked out\"・\"slept like a rock\"・\"tossed and turned\" は朝の雑談でよく使うイメージしやすい表現です。）",
+        "ne": "\"Morning! How did you sleep last night?\" भन्दा फर्काउने जवाफ (\"Knocked out\", \"slept like a rock\" र \"tossed and turned\" बिहानको कुराकानीमा निकै चल्तीका रमाइला वाक्यांश हुन्।)",
+        "zh": "当对方说“Morning! How did you sleep last night?”时的回应（“knocked out”、“slept like a rock” 和 “tossed and turned” 都是早间闲聊超生动的高频表达。）",
+        "ko": "\"Morning! How did you sleep last night?\"라고 말을 걸어왔을 때의 대답 (\"knocked out\", \"slept like a rock\", \"tossed and turned\"는 아침 안부 인사에서 자주 쓰는 생생한 수면 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Talking about great sleep vs. a restless night",
+        "ja": "ほとんど寝られなくて、今日は完全にくたくただよ。",
+        "ne": "झण्डै सुत्नै पाइनँ, त्यसैले आज पूरै लखतरान छु।",
+        "zh": "几乎没怎么睡，今天整个人累瘫了。",
+        "ko": "거의 못 자서 오늘 완전히 녹초야."
+      },
+      "scene": "home-living",
+      "seed": 46,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l32-st-6",
+      "en": "Sorry if I'm out of it, I'm running on fumes.",
+      "spokenText": "Sorry if I'm out of it, I'm running on fumes.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "No worries at all! Take it easy today.",
+        "spokenText": "No worries at all! Take it easy today."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "Explaining why you seem quiet or out of it - Letting people know why you're quiet keeps anyone from thinking you're upset or aloof.",
+        "ja": "ガス欠や時差ボケでボーッとしていることを先に伝える（ボーッとしている理由を最初に伝えておけば、不機嫌だと思われる心配がありません。）",
+        "ne": "कम ऊर्जा वा जेट-ल्यागले सुस्त देखिँदा पहिल्यै जानकारी दिँदा (किन चुपचाप छु भनेर सुरुमै भनिदिँदा कसैले रिसाएको हो कि भनेर गलत बुझ्दैन।)",
+        "zh": "解释自己今天没电或倒时差有点恍惚（提前打声招呼，大家就知道你只是困了累了，不会误以为你心情不好。）",
+        "ko": "방전이나 시차 때문에 멍한 이유 미리 설명하기 (왜 조용하고 멍한지 먼저 말해 두면 상대가 기분 상한 걸로 오해하지 않아요.)"
+      },
+      "meaning": {
+        "en": "Explaining why you seem quiet or out of it",
+        "ja": "ボーッとしてたらごめんね、もうガス欠状態なんだ。",
+        "ne": "अलि बेसुरमा जस्तो देखिएँ भने माफ गर है, आज ऊर्जै बाँकी छैन।",
+        "zh": "要是我有点不在状态请见谅，我已经彻底没电了。",
+        "ko": "내가 좀 멍해 보여도 이해해 줘, 지금 거의 방전 상태거든."
+      },
+      "scene": "home-living",
+      "seed": 47,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-st-7",
+      "en": "Sorry if I'm out of it, I'm super jet-lagged.",
+      "spokenText": "Sorry if I'm out of it, I'm super jet-lagged.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "No worries at all! Take it easy today.",
+        "spokenText": "No worries at all! Take it easy today."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "Explaining why you seem quiet or out of it - Letting people know why you're quiet keeps anyone from thinking you're upset or aloof.",
+        "ja": "ガス欠や時差ボケでボーッとしていることを先に伝える（ボーッとしている理由を最初に伝えておけば、不機嫌だと思われる心配がありません。）",
+        "ne": "कम ऊर्जा वा जेट-ल्यागले सुस्त देखिँदा पहिल्यै जानकारी दिँदा (किन चुपचाप छु भनेर सुरुमै भनिदिँदा कसैले रिसाएको हो कि भनेर गलत बुझ्दैन।)",
+        "zh": "解释自己今天没电或倒时差有点恍惚（提前打声招呼，大家就知道你只是困了累了，不会误以为你心情不好。）",
+        "ko": "방전이나 시차 때문에 멍한 이유 미리 설명하기 (왜 조용하고 멍한지 먼저 말해 두면 상대가 기분 상한 걸로 오해하지 않아요.)"
+      },
+      "meaning": {
+        "en": "Explaining why you seem quiet or out of it",
+        "ja": "ボーッとしてたらごめん、時差ボケがすごくひどくて。",
+        "ne": "अलि हराएको जस्तो देखिएँ भने माफ गर ल, जेट-ल्यागले एकदम सताएको छ।",
+        "zh": "要是我有点恍惚请包涵，我时差还没倒过来。",
+        "ko": "내가 좀 정신없어 보여도 이해해 줘, 시차 적응이 아직 너무 안 돼서 그래."
+      },
+      "scene": "home-living",
+      "seed": 48,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-r-4",
+      "en": "No worries at all! Take it easy today.",
+      "spokenText": "No worries at all! Take it easy today.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry if I'm out of it, I'm running on fumes.\" (Letting people know why you're quiet keeps anyone from thinking you're upset or aloof.)",
+        "ja": "「Sorry if I'm out of it, I'm running on fumes.」と言われたときの返事（ボーッとしている理由を最初に伝えておけば、不機嫌だと思われる心配がありません。）",
+        "ne": "\"Sorry if I'm out of it, I'm running on fumes.\" भन्दा फर्काउने जवाफ (किन चुपचाप छु भनेर सुरुमै भनिदिँदा कसैले रिसाएको हो कि भनेर गलत बुझ्दैन।)",
+        "zh": "当对方说“Sorry if I'm out of it, I'm running on fumes.”时的回应（提前打声招呼，大家就知道你只是困了累了，不会误以为你心情不好。）",
+        "ko": "\"Sorry if I'm out of it, I'm running on fumes.\"라고 말을 걸어왔을 때의 대답 (왜 조용하고 멍한지 먼저 말해 두면 상대가 기분 상한 걸로 오해하지 않아요.)"
+      },
+      "meaning": {
+        "en": "Explaining why you seem quiet or out of it",
+        "ja": "全然気にしないで！今日は無理しないでね。",
+        "ne": "कत्ति चिन्ता नलिऊ! आज आरामले काम गर है।",
+        "zh": "完全没事儿！今天别太累着自己。",
+        "ko": "전혀 신경 쓰지 마! 오늘 무리하지 말고."
+      },
+      "scene": "home-living",
+      "seed": 49,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-r-5",
+      "en": "Oh man, rough night? You look exhausted.",
+      "spokenText": "Oh man, rough night? You look exhausted.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry if I'm out of it, I'm running on fumes.\" (Letting people know why you're quiet keeps anyone from thinking you're upset or aloof.)",
+        "ja": "「Sorry if I'm out of it, I'm running on fumes.」と言われたときの返事（ボーッとしている理由を最初に伝えておけば、不機嫌だと思われる心配がありません。）",
+        "ne": "\"Sorry if I'm out of it, I'm running on fumes.\" भन्दा फर्काउने जवाफ (किन चुपचाप छु भनेर सुरुमै भनिदिँदा कसैले रिसाएको हो कि भनेर गलत बुझ्दैन।)",
+        "zh": "当对方说“Sorry if I'm out of it, I'm running on fumes.”时的回应（提前打声招呼，大家就知道你只是困了累了，不会误以为你心情不好。）",
+        "ko": "\"Sorry if I'm out of it, I'm running on fumes.\"라고 말을 걸어왔을 때의 대답 (왜 조용하고 멍한지 먼저 말해 두면 상대가 기분 상한 걸로 오해하지 않아요.)"
+      },
+      "meaning": {
+        "en": "Explaining why you seem quiet or out of it",
+        "ja": "うわあ、よく眠れなかったの？すごく疲れて見えるよ。",
+        "ne": "ओहो, राति सुत्न पाएनौ? साह्रै थाकेको देखिन्छौ नि।",
+        "zh": "哎呀，昨晚没睡好吗？你看起来累坏了。",
+        "ko": "아이고, 어젯밤에 못 잤어? 엄청 피곤해 보인다."
+      },
+      "scene": "home-living",
+      "seed": 50,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-st-ex-1",
+      "en": "I'm fading fast - want to grab coffee?",
+      "spokenText": "I'm fading fast, want to grab coffee?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes please, I hit a wall around three.",
+        "spokenText": "Yes please, I hit a wall around three."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "Hitting the 3 PM energy slump & grabbing coffee - \"Fading fast\" and \"hit a wall\" are the classic 3 PM coffee-run phrases.",
+        "ja": "午後3時にエネルギーが切れてコーヒー休憩に誘う（午後3時ごろに集中力が切れたときのコーヒー休憩でみんなが使う定番表現です。）",
+        "ne": "दिउँसो तीन बजे थकान लाग्दा कफी पिउन जाऔँ भन्दा (दिउँसो तीन बजेतिर काम गर्दागर्दै ऊर्जा सकिएको बुझाउने एकदमै प्रचलित शैली हो।)",
+        "zh": "下午三点犯困撞墙时约人买杯咖啡提神（“Fading fast” 和 “hit a wall” 是下午三点困了想买咖啡时最地道的口语。）",
+        "ko": "오후 3시 슬럼프가 왔을 때 커피 마시러 가자고 하기 (\"fading fast\"와 \"hit a wall\"은 오후 세 시쯤 커피 타임이 필요할 때 가장 자주 쓰는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Hitting the 3 PM energy slump & grabbing coffee",
+        "ja": "急に電池切れしてきたよ - コーヒー買いに行かない？",
+        "ne": "मेरो त ऊर्जै घट्दै गयो - कफी खान जाने हो?",
+        "zh": "我快困得不行了 - 要去买杯咖啡吗？",
+        "ko": "나 급격히 방전되는 중이야 - 커피 마시러 갈래?"
+      },
+      "scene": "home-living",
+      "seed": 51,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-st-ex-2",
+      "en": "Yes please, I hit a wall around three.",
+      "spokenText": "Yes please, I hit a wall around three.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'm fading fast - want to grab coffee?\" (\"Fading fast\" and \"hit a wall\" are the classic 3 PM coffee-run phrases.)",
+        "ja": "「I'm fading fast - want to grab coffee?」と言われたときの返事（午後3時ごろに集中力が切れたときのコーヒー休憩でみんなが使う定番表現です。）",
+        "ne": "\"I'm fading fast - want to grab coffee?\" भन्दा फर्काउने जवाफ (दिउँसो तीन बजेतिर काम गर्दागर्दै ऊर्जा सकिएको बुझाउने एकदमै प्रचलित शैली हो।)",
+        "zh": "当对方说“I'm fading fast - want to grab coffee?”时的回应（“Fading fast” 和 “hit a wall” 是下午三点困了想买咖啡时最地道的口语。）",
+        "ko": "\"I'm fading fast - want to grab coffee?\"라고 말을 걸어왔을 때의 대답 (\"fading fast\"와 \"hit a wall\"은 오후 세 시쯤 커피 타임이 필요할 때 가장 자주 쓰는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Hitting the 3 PM energy slump & grabbing coffee",
+        "ja": "ぜひ行こう、3時ごろにどっと疲れが来ちゃって。",
+        "ne": "हुन्छ जाऔँ न, तीन बजेतिर म पनि पूरै थाकेँ।",
+        "zh": "太好了走吧，我一到三点左右就困得撞墙。",
+        "ko": "완전 좋지, 세 시쯤 되니까 체력이 확 꺾이네."
+      },
+      "scene": "home-living",
+      "seed": 52,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-r-7",
+      "en": "Definitely - maybe iced coffee will give us a second wind!",
+      "spokenText": "Definitely, maybe iced coffee will give us a second wind!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'm fading fast - want to grab coffee?\" (\"Fading fast\" and \"hit a wall\" are the classic 3 PM coffee-run phrases.)",
+        "ja": "「I'm fading fast - want to grab coffee?」と言われたときの返事（午後3時ごろに集中力が切れたときのコーヒー休憩でみんなが使う定番表現です。）",
+        "ne": "\"I'm fading fast - want to grab coffee?\" भन्दा फर्काउने जवाफ (दिउँसो तीन बजेतिर काम गर्दागर्दै ऊर्जा सकिएको बुझाउने एकदमै प्रचलित शैली हो।)",
+        "zh": "当对方说“I'm fading fast - want to grab coffee?”时的回应（“Fading fast” 和 “hit a wall” 是下午三点困了想买咖啡时最地道的口语。）",
+        "ko": "\"I'm fading fast - want to grab coffee?\"라고 말을 걸어왔을 때의 대답 (\"fading fast\"와 \"hit a wall\"은 오후 세 시쯤 커피 타임이 필요할 때 가장 자주 쓰는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Hitting the 3 PM energy slump & grabbing coffee",
+        "ja": "ぜひ行こう - アイスコーヒーで元気を取り戻せるかも！",
+        "ne": "पक्कै जाऔँ - आइस कफीले फेरि ऊर्जा देला नि!",
+        "zh": "必须走起 - 没准喝杯冰咖啡咱俩就能回血来劲了！",
+        "ko": "당연하지 - 아이스 커피 한 잔 마시면 기운이 다시 날지도 몰라!"
+      },
+      "scene": "home-living",
+      "seed": 53,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-st-8",
+      "en": "I'm gonna lie down for a twenty-minute power nap.",
+      "spokenText": "I'm gonna lie down for a twenty-minute power nap.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good call - get some rest and see you later!",
+        "spokenText": "Good call, get some rest and see you later!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "Taking a quick recharge nap or calling an early night - \"Power nap\" signals a short intentional reset, and \"crash early\" is a relaxed way to wrap up evening plans.",
+        "ja": "短めの仮眠を取る・今夜は早めに寝ると伝える（\"power nap\" は短時間のリフレッシュ、\"crash early\" は疲れた夜に角を立てず早めに切り上げるときにぴったりです。）",
+        "ne": "एकछिन पावर न्याप लिन वा आज राति चाँडै सुत्न लाग्दा (\"Power nap\" ले छोटो रिफ्रेस निद्रा जनाउँछ भने \"crash early\" थकित बेलुका चाँडै बिदा माग्ने सहज शैली हो।)",
+        "zh": "去眯个短觉充电，或打算今晚早点睡（“power nap” 指有节制地小睡充电，“crash early” 则能自然结束晚间聚会早点回家补觉。）",
+        "ko": "짧게 낮잠 자거나 오늘 밤 일찍 자겠다고 말하기 (\"power nap\"은 짧은 재충전을 뜻하고, \"crash early\"는 지친 날 저녁 모임을 편하게 마무리할 때 좋아요.)"
+      },
+      "meaning": {
+        "en": "Taking a quick recharge nap or calling an early night",
+        "ja": "20分だけ横になってパワーナップしてくるね。",
+        "ne": "म बीस मिनेट जति पावर न्याप लिएर पल्टिन्छु है।",
+        "zh": "我去躺二十分钟眯个充电觉。",
+        "ko": "나 20분만 누워서 짧게 낮잠 좀 자고 올게."
+      },
+      "scene": "home-living",
+      "seed": 54,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-st-ex-4",
+      "en": "I'm gonna crash early tonight and catch up on sleep.",
+      "spokenText": "I'm gonna crash early tonight and catch up on sleep.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good call - get some rest and see you later!",
+        "spokenText": "Good call, get some rest and see you later!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "Taking a quick recharge nap or calling an early night - \"Power nap\" signals a short intentional reset, and \"crash early\" is a relaxed way to wrap up evening plans.",
+        "ja": "短めの仮眠を取る・今夜は早めに寝ると伝える（\"power nap\" は短時間のリフレッシュ、\"crash early\" は疲れた夜に角を立てず早めに切り上げるときにぴったりです。）",
+        "ne": "एकछिन पावर न्याप लिन वा आज राति चाँडै सुत्न लाग्दा (\"Power nap\" ले छोटो रिफ्रेस निद्रा जनाउँछ भने \"crash early\" थकित बेलुका चाँडै बिदा माग्ने सहज शैली हो।)",
+        "zh": "去眯个短觉充电，或打算今晚早点睡（“power nap” 指有节制地小睡充电，“crash early” 则能自然结束晚间聚会早点回家补觉。）",
+        "ko": "짧게 낮잠 자거나 오늘 밤 일찍 자겠다고 말하기 (\"power nap\"은 짧은 재충전을 뜻하고, \"crash early\"는 지친 날 저녁 모임을 편하게 마무리할 때 좋아요.)"
+      },
+      "meaning": {
+        "en": "Taking a quick recharge nap or calling an early night",
+        "ja": "今夜は早めにバタンキューして寝不足を取り戻すよ。",
+        "ne": "आज राति त म चाँडै सुतेर छुटेको निद्रा पुर्याउँछु।",
+        "zh": "我今晚要早早倒头大睡，把缺的觉补回来。",
+        "ko": "오늘 밤엔 일찍 곯아떨어져서 밀린 잠 좀 보충하려고."
+      },
+      "scene": "home-living",
+      "seed": 55,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-r-8",
+      "en": "Good call - get some rest and see you later!",
+      "spokenText": "Good call, get some rest and see you later!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Sleep & Low Energy",
+        "ja": "睡眠とエネルギー切れ",
+        "ne": "निद्रा र कम ऊर्जा",
+        "zh": "睡眠与精力下滑",
+        "ko": "수면과 체력 방전"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'm gonna lie down for a twenty-minute power nap.\" (\"Power nap\" signals a short intentional reset, and \"crash early\" is a relaxed way to wrap up evening plans.)",
+        "ja": "「I'm gonna lie down for a twenty-minute power nap.」と言われたときの返事（\"power nap\" は短時間のリフレッシュ、\"crash early\" は疲れた夜に角を立てず早めに切り上げるときにぴったりです。）",
+        "ne": "\"I'm gonna lie down for a twenty-minute power nap.\" भन्दा फर्काउने जवाफ (\"Power nap\" ले छोटो रिफ्रेस निद्रा जनाउँछ भने \"crash early\" थकित बेलुका चाँडै बिदा माग्ने सहज शैली हो।)",
+        "zh": "当对方说“I'm gonna lie down for a twenty-minute power nap.”时的回应（“power nap” 指有节制地小睡充电，“crash early” 则能自然结束晚间聚会早点回家补觉。）",
+        "ko": "\"I'm gonna lie down for a twenty-minute power nap.\"라고 말을 걸어왔을 때의 대답 (\"power nap\"은 짧은 재충전을 뜻하고, \"crash early\"는 지친 날 저녁 모임을 편하게 마무리할 때 좋아요.)"
+      },
+      "meaning": {
+        "en": "Taking a quick recharge nap or calling an early night",
+        "ja": "ナイス判断だね！ゆっくり休んで、またあとでね。",
+        "ne": "राम्रो विचार - मज्जाले आराम गर, पछि भेटौँला नि!",
+        "zh": "好主意 - 好好歇会儿，回头见！",
+        "ko": "잘 생각했어 - 푹 쉬고 이따 보자!"
+      },
+      "scene": "home-living",
+      "seed": 56,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-st-ex-3",
+      "en": "Are you getting hungry, or good for a bit?",
+      "spokenText": "Are you getting hungry, or good for a bit?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Honestly, I could eat whenever!",
+        "spokenText": "Honestly, I could eat whenever!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "contextCue": {
+        "en": "Checking if someone wants food & answering with zero pressure - \"I could eat\" and \"I could eat whenever\" let you say yes to food without sounding pushy.",
+        "ja": "お腹が空いたか聞き合い、気楽に答える（小腹〜ペコペコ）（\"I could eat\" や \"I could eat whenever\" なら、相手を急かさずに「うん、食べよう」と自然に伝えられます。）",
+        "ne": "भोक वा खाजा खाने मन छ कि सोध्दा सहज र लचिलो जवाफ दिँदा (\"I could eat\" र \"I could eat whenever\" ले अरूलाई हतार नलगाई सहजै भोक लागेको बताउँछ।)",
+        "zh": "自然询问对方饿不饿、想吃什么并随和回应（“I could eat” 和 “I could eat whenever” 既表达了想吃，又完全不会给同伴催促的压力。）",
+        "ko": "배고프거나 간식 당기는지 묻고 부담 없이 답하기 (\"I could eat\"과 \"I could eat whenever\"는 재촉하지 않고 편하게 먹자는 뜻을 전하는 단골 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Checking if someone wants food & answering with zero pressure",
+        "ja": "そろそろお腹空いてきた？それともまだ大丈夫？",
+        "ne": "तिमीलाई भोक लाग्न थाल्यो कि अझै एकछिन ठीकै छ?",
+        "zh": "你开始饿了吗，还是再等会儿也没事？",
+        "ko": "슬슬 배고파져, 아니면 조금 더 있다 먹어도 괜찮아?"
+      },
+      "scene": "home-living",
+      "seed": 57,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l32-p-5",
+      "en": "Craving anything specific, or just feeling snacky?",
+      "spokenText": "Craving anything specific, or just feeling snacky?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Honestly, I could eat whenever!",
+        "spokenText": "Honestly, I could eat whenever!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "contextCue": {
+        "en": "Checking if someone wants food & answering with zero pressure - \"I could eat\" and \"I could eat whenever\" let you say yes to food without sounding pushy.",
+        "ja": "お腹が空いたか聞き合い、気楽に答える（小腹〜ペコペコ）（\"I could eat\" や \"I could eat whenever\" なら、相手を急かさずに「うん、食べよう」と自然に伝えられます。）",
+        "ne": "भोक वा खाजा खाने मन छ कि सोध्दा सहज र लचिलो जवाफ दिँदा (\"I could eat\" र \"I could eat whenever\" ले अरूलाई हतार नलगाई सहजै भोक लागेको बताउँछ।)",
+        "zh": "自然询问对方饿不饿、想吃什么并随和回应（“I could eat” 和 “I could eat whenever” 既表达了想吃，又完全不会给同伴催促的压力。）",
+        "ko": "배고프거나 간식 당기는지 묻고 부담 없이 답하기 (\"I could eat\"과 \"I could eat whenever\"는 재촉하지 않고 편하게 먹자는 뜻을 전하는 단골 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Checking if someone wants food & answering with zero pressure",
+        "ja": "何か無性に食べたいものある？それとも軽くおやつ気分？",
+        "ne": "कुनै खास चिज खान मन लागेको छ कि हल्का खाजा मात्र?",
+        "zh": "有特别想吃的吗，还是就想垫口小零食？",
+        "ko": "딱히 당기는 거 있어, 아니면 그냥 가볍게 뭐 좀 먹고 싶어?"
+      },
+      "scene": "home-living",
+      "seed": 58,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l32-st-ex-5",
+      "en": "Honestly, I could eat whenever!",
+      "spokenText": "Honestly, I could eat whenever!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are you getting hungry, or good for a bit?\" (\"I could eat\" and \"I could eat whenever\" let you say yes to food without sounding pushy.)",
+        "ja": "「Are you getting hungry, or good for a bit?」と言われたときの返事（\"I could eat\" や \"I could eat whenever\" なら、相手を急かさずに「うん、食べよう」と自然に伝えられます。）",
+        "ne": "\"Are you getting hungry, or good for a bit?\" भन्दा फर्काउने जवाफ (\"I could eat\" र \"I could eat whenever\" ले अरूलाई हतार नलगाई सहजै भोक लागेको बताउँछ।)",
+        "zh": "当对方说“Are you getting hungry, or good for a bit?”时的回应（“I could eat” 和 “I could eat whenever” 既表达了想吃，又完全不会给同伴催促的压力。）",
+        "ko": "\"Are you getting hungry, or good for a bit?\"라고 말을 걸어왔을 때의 대답 (\"I could eat\"과 \"I could eat whenever\"는 재촉하지 않고 편하게 먹자는 뜻을 전하는 단골 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Checking if someone wants food & answering with zero pressure",
+        "ja": "正直、いつでも食べられるよ！",
+        "ne": "साँच्चै भन्नुपर्दा म त जतिबेला खाए नि तयार छु!",
+        "zh": "老实说，我随时都能吃！",
+        "ko": "솔직히 난 언제든 먹어도 좋아!"
+      },
+      "scene": "home-living",
+      "seed": 59,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l32-st-1",
+      "en": "I could definitely eat.",
+      "spokenText": "I could definitely eat.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are you getting hungry, or good for a bit?\" (\"I could eat\" and \"I could eat whenever\" let you say yes to food without sounding pushy.)",
+        "ja": "「Are you getting hungry, or good for a bit?」と言われたときの返事（\"I could eat\" や \"I could eat whenever\" なら、相手を急かさずに「うん、食べよう」と自然に伝えられます。）",
+        "ne": "\"Are you getting hungry, or good for a bit?\" भन्दा फर्काउने जवाफ (\"I could eat\" र \"I could eat whenever\" ले अरूलाई हतार नलगाई सहजै भोक लागेको बताउँछ।)",
+        "zh": "当对方说“Are you getting hungry, or good for a bit?”时的回应（“I could eat” 和 “I could eat whenever” 既表达了想吃，又完全不会给同伴催促的压力。）",
+        "ko": "\"Are you getting hungry, or good for a bit?\"라고 말을 걸어왔을 때의 대답 (\"I could eat\"과 \"I could eat whenever\"는 재촉하지 않고 편하게 먹자는 뜻을 전하는 단골 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Checking if someone wants food & answering with zero pressure",
+        "ja": "うん、全然食べられるよ（そろそろお腹空いたね）。",
+        "ne": "अँ, म त मज्जाले खान सक्छु (भोक लागेको छ)।",
+        "zh": "我确实可以吃点东西了。",
+        "ko": "응, 나 확실히 뭐 좀 먹을 수 있을 것 같아."
+      },
+      "scene": "home-living",
+      "seed": 60,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l32-st-2",
+      "en": "I'm starving - want to grab lunch?",
+      "spokenText": "I'm starving, want to grab lunch?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are you getting hungry, or good for a bit?\" (\"I could eat\" and \"I could eat whenever\" let you say yes to food without sounding pushy.)",
+        "ja": "「Are you getting hungry, or good for a bit?」と言われたときの返事（\"I could eat\" や \"I could eat whenever\" なら、相手を急かさずに「うん、食べよう」と自然に伝えられます。）",
+        "ne": "\"Are you getting hungry, or good for a bit?\" भन्दा फर्काउने जवाफ (\"I could eat\" र \"I could eat whenever\" ले अरूलाई हतार नलगाई सहजै भोक लागेको बताउँछ।)",
+        "zh": "当对方说“Are you getting hungry, or good for a bit?”时的回应（“I could eat” 和 “I could eat whenever” 既表达了想吃，又完全不会给同伴催促的压力。）",
+        "ko": "\"Are you getting hungry, or good for a bit?\"라고 말을 걸어왔을 때의 대답 (\"I could eat\"과 \"I could eat whenever\"는 재촉하지 않고 편하게 먹자는 뜻을 전하는 단골 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Checking if someone wants food & answering with zero pressure",
+        "ja": "お腹ペコペコだよ - ランチ行かない？",
+        "ne": "म त भोकले मरिसकेँ - लन्च खान जाने हो?",
+        "zh": "我快饿扁了 - 要去吃午饭吗？",
+        "ko": "배고파 죽겠어 - 점심 먹으러 갈래?"
+      },
+      "scene": "home-living",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-st-3",
+      "en": "Hold on, let me grab water - I'm parched.",
+      "spokenText": "Hold on, let me grab water, I'm parched.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Same! Let's stop and get cold waters.",
+        "spokenText": "Same! Let's stop and get cold waters."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "contextCue": {
+        "en": "Stopping for water when thirsty or dehydrated - \"I'm parched\" is an expressive, everyday upgrade when your throat feels dry from sun or talking.",
+        "ja": "喉がカラカラ・水分不足でお水を買いたいと伝える（\"I'm parched\" は日差しの中を歩いたり喋ったりして喉がカラカラなときにぴったりの口語表現です。）",
+        "ne": "तिर्खा लाग्दा वा पानी कम महसुस हुँदा पानी पिउन रोकिँदा (\"I'm parched\" घाममा हिँड्दा वा धेरै बोल्दा घाँटी सुकेको बेला प्रयोग हुने जीवन्त दैनिक शब्द हो।)",
+        "zh": "逛累走渴时提出停下来喝口水（晒着太阳走路或聊久了嗓子发干时，说一句 “I'm parched” 比单纯说 thirsty 更地道生动。）",
+        "ko": "목이 마르거나 수분이 부족할 때 물 마시자고 말하기 (햇볕 아래 걷거나 수다를 떨어 목이 바짝 말랐을 때 \"I'm parched\"를 쓰면 훨씬 생생해요.)"
+      },
+      "meaning": {
+        "en": "Stopping for water when thirsty or dehydrated",
+        "ja": "ちょっと待って、お水取ってくる - 喉カラカラだ。",
+        "ne": "एकैछिन पख ल, म पानी लिइहाल्छु - घाँटी नै सुकिसक्यो।",
+        "zh": "等一下，我去拿瓶水 - 我渴得嗓子都干了。",
+        "ko": "잠깐만, 물 좀 가져올게 - 목이 바짝 마르네."
+      },
+      "scene": "home-living",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-p-7",
+      "en": "I'm so thirsty - I think I'm a little dehydrated from walking.",
+      "spokenText": "I'm so thirsty, I think I'm a little dehydrated from walking.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Same! Let's stop and get cold waters.",
+        "spokenText": "Same! Let's stop and get cold waters."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "contextCue": {
+        "en": "Stopping for water when thirsty or dehydrated - \"I'm parched\" is an expressive, everyday upgrade when your throat feels dry from sun or talking.",
+        "ja": "喉がカラカラ・水分不足でお水を買いたいと伝える（\"I'm parched\" は日差しの中を歩いたり喋ったりして喉がカラカラなときにぴったりの口語表現です。）",
+        "ne": "तिर्खा लाग्दा वा पानी कम महसुस हुँदा पानी पिउन रोकिँदा (\"I'm parched\" घाममा हिँड्दा वा धेरै बोल्दा घाँटी सुकेको बेला प्रयोग हुने जीवन्त दैनिक शब्द हो।)",
+        "zh": "逛累走渴时提出停下来喝口水（晒着太阳走路或聊久了嗓子发干时，说一句 “I'm parched” 比单纯说 thirsty 更地道生动。）",
+        "ko": "목이 마르거나 수분이 부족할 때 물 마시자고 말하기 (햇볕 아래 걷거나 수다를 떨어 목이 바짝 말랐을 때 \"I'm parched\"를 쓰면 훨씬 생생해요.)"
+      },
+      "meaning": {
+        "en": "Stopping for water when thirsty or dehydrated",
+        "ja": "すごく喉が渇いた - 歩いてちょっと水分不足になってるかも。",
+        "ne": "धेरै तिर्खा लाग्यो - हिँडेर अलि पानी कम भए जस्तो छ।",
+        "zh": "我好渴呀 - 刚才走得有点缺水了。",
+        "ko": "너무 목말라 - 걸었더니 수분이 좀 부족한가 봐."
+      },
+      "scene": "home-living",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-r-12",
+      "en": "Same! Let's stop and get cold waters.",
+      "spokenText": "Same! Let's stop and get cold waters.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hold on, let me grab water - I'm parched.\" (\"I'm parched\" is an expressive, everyday upgrade when your throat feels dry from sun or talking.)",
+        "ja": "「Hold on, let me grab water - I'm parched.」と言われたときの返事（\"I'm parched\" は日差しの中を歩いたり喋ったりして喉がカラカラなときにぴったりの口語表現です。）",
+        "ne": "\"Hold on, let me grab water - I'm parched.\" भन्दा फर्काउने जवाफ (\"I'm parched\" घाममा हिँड्दा वा धेरै बोल्दा घाँटी सुकेको बेला प्रयोग हुने जीवन्त दैनिक शब्द हो।)",
+        "zh": "当对方说“Hold on, let me grab water - I'm parched.”时的回应（晒着太阳走路或聊久了嗓子发干时，说一句 “I'm parched” 比单纯说 thirsty 更地道生动。）",
+        "ko": "\"Hold on, let me grab water - I'm parched.\"라고 말을 걸어왔을 때의 대답 (햇볕 아래 걷거나 수다를 떨어 목이 바짝 말랐을 때 \"I'm parched\"를 쓰면 훨씬 생생해요.)"
+      },
+      "meaning": {
+        "en": "Stopping for water when thirsty or dehydrated",
+        "ja": "私も！ちょっと寄って冷たいお水買おう。",
+        "ne": "मलाई नि! एकछिन रोकिएर चिसो पानी लिऔँ है।",
+        "zh": "我也是！咱们停下来买瓶冰水吧。",
+        "ko": "나도! 잠깐 멈춰서 시원한 물 사자."
+      },
+      "scene": "home-living",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-st-9",
+      "en": "Excuse me one sec, I'm gonna run to the restroom real quick.",
+      "spokenText": "Excuse me one sec, I'm gonna run to the restroom real quick.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Go ahead! I'll watch our table.",
+        "spokenText": "Go ahead! I'll watch our table."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "contextCue": {
+        "en": "Excusing yourself to the restroom or asking where it is - Use \"restroom\" in cafes, restaurants, and offices, and \"bathroom\" at someone's home or among friends. Avoid \"toilet\" in social conversation.",
+        "ja": "さっとお手洗いに席を外す・場所を尋ねる（カフェや職場などでは \"restroom\"、誰かの家や友人間では \"bathroom\" を使います。会話では \"toilet\" は直接的すぎるので避けましょう。）",
+        "ne": "रेस्टरूम जान बिदा माग्दा वा कता छ भनी सोध्दा (क्याफे र अफिसमा \"restroom\" अनि घर वा साथीमाझ \"bathroom\" भनिन्छ। कुराकानीमा \"toilet\" शब्द नबोल्नु नै राम्रो हुन्छ।)",
+        "zh": "礼貌起身去洗手间或询问洗手间位置（咖啡馆、餐厅和办公室说 “restroom”，别人家里或朋友间说 “bathroom”。社交场合避免直接说 “toilet”。）",
+        "ko": "잠시 화장실 다녀온다고 말하기 · 위치 물어보기 (카페나 식당, 사무실에서는 \"restroom\"을, 친구 집이나 편한 사이에서는 \"bathroom\"을 쓰고 \"toilet\"은 대화에서 피하는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Excusing yourself to the restroom or asking where it is",
+        "ja": "ちょっと失礼、さっとお手洗い行ってくるね。",
+        "ne": "एकैछिन है, म छिट्टै रेस्टरूम पुगेर आउँछु।",
+        "zh": "失陪一下，我快速去趟洗手间。",
+        "ko": "잠시만 실례할게, 화장실 좀 얼른 다녀올게."
+      },
+      "scene": "home-living",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-st-ex-6",
+      "en": "Excuse me, do you know where the restroom is?",
+      "spokenText": "Excuse me, do you know where the restroom is?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Go ahead! I'll watch our table.",
+        "spokenText": "Go ahead! I'll watch our table."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "contextCue": {
+        "en": "Excusing yourself to the restroom or asking where it is - Use \"restroom\" in cafes, restaurants, and offices, and \"bathroom\" at someone's home or among friends. Avoid \"toilet\" in social conversation.",
+        "ja": "さっとお手洗いに席を外す・場所を尋ねる（カフェや職場などでは \"restroom\"、誰かの家や友人間では \"bathroom\" を使います。会話では \"toilet\" は直接的すぎるので避けましょう。）",
+        "ne": "रेस्टरूम जान बिदा माग्दा वा कता छ भनी सोध्दा (क्याफे र अफिसमा \"restroom\" अनि घर वा साथीमाझ \"bathroom\" भनिन्छ। कुराकानीमा \"toilet\" शब्द नबोल्नु नै राम्रो हुन्छ।)",
+        "zh": "礼貌起身去洗手间或询问洗手间位置（咖啡馆、餐厅和办公室说 “restroom”，别人家里或朋友间说 “bathroom”。社交场合避免直接说 “toilet”。）",
+        "ko": "잠시 화장실 다녀온다고 말하기 · 위치 물어보기 (카페나 식당, 사무실에서는 \"restroom\"을, 친구 집이나 편한 사이에서는 \"bathroom\"을 쓰고 \"toilet\"은 대화에서 피하는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Excusing yourself to the restroom or asking where it is",
+        "ja": "すみません、お手洗いはどちらにありますか？",
+        "ne": "माफ गर्नुस् है, रेस्टरूम कता पर्छ थाहा छ कि?",
+        "zh": "打扰一下，请问洗手间在哪里？",
+        "ko": "실례지만 화장실이 어디 있는지 아시나요?"
+      },
+      "scene": "home-living",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-r-13",
+      "en": "Go ahead! I'll watch our table.",
+      "spokenText": "Go ahead! I'll watch our table.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me one sec, I'm gonna run to the restroom real quick.\" (Use \"restroom\" in cafes, restaurants, and offices, and \"bathroom\" at someone's home or among friends. Avoid \"toilet\" in social conversation.)",
+        "ja": "「Excuse me one sec, I'm gonna run to the restroom real quick.」と言われたときの返事（カフェや職場などでは \"restroom\"、誰かの家や友人間では \"bathroom\" を使います。会話では \"toilet\" は直接的すぎるので避けましょう。）",
+        "ne": "\"Excuse me one sec, I'm gonna run to the restroom real quick.\" भन्दा फर्काउने जवाफ (क्याफे र अफिसमा \"restroom\" अनि घर वा साथीमाझ \"bathroom\" भनिन्छ। कुराकानीमा \"toilet\" शब्द नबोल्नु नै राम्रो हुन्छ।)",
+        "zh": "当对方说“Excuse me one sec, I'm gonna run to the restroom real quick.”时的回应（咖啡馆、餐厅和办公室说 “restroom”，别人家里或朋友间说 “bathroom”。社交场合避免直接说 “toilet”。）",
+        "ko": "\"Excuse me one sec, I'm gonna run to the restroom real quick.\"라고 말을 걸어왔을 때의 대답 (카페나 식당, 사무실에서는 \"restroom\"을, 친구 집이나 편한 사이에서는 \"bathroom\"을 쓰고 \"toilet\"은 대화에서 피하는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Excusing yourself to the restroom or asking where it is",
+        "ja": "いってらっしゃい！テーブル見ておくね。",
+        "ne": "हुन्छ जाऊ न! म यता सामान हेरिरहन्छु।",
+        "zh": "快去吧！我帮看着桌子和东西。",
+        "ko": "다녀와! 자리 잘 지키고 있을게."
+      },
+      "scene": "home-living",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l32-r-14",
+      "en": "Right down the hall and to your left!",
+      "spokenText": "Right down the hall and to your left!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Hunger & Restroom Breaks",
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me one sec, I'm gonna run to the restroom real quick.\" (Use \"restroom\" in cafes, restaurants, and offices, and \"bathroom\" at someone's home or among friends. Avoid \"toilet\" in social conversation.)",
+        "ja": "「Excuse me one sec, I'm gonna run to the restroom real quick.」と言われたときの返事（カフェや職場などでは \"restroom\"、誰かの家や友人間では \"bathroom\" を使います。会話では \"toilet\" は直接的すぎるので避けましょう。）",
+        "ne": "\"Excuse me one sec, I'm gonna run to the restroom real quick.\" भन्दा फर्काउने जवाफ (क्याफे र अफिसमा \"restroom\" अनि घर वा साथीमाझ \"bathroom\" भनिन्छ। कुराकानीमा \"toilet\" शब्द नबोल्नु नै राम्रो हुन्छ।)",
+        "zh": "当对方说“Excuse me one sec, I'm gonna run to the restroom real quick.”时的回应（咖啡馆、餐厅和办公室说 “restroom”，别人家里或朋友间说 “bathroom”。社交场合避免直接说 “toilet”。）",
+        "ko": "\"Excuse me one sec, I'm gonna run to the restroom real quick.\"라고 말을 걸어왔을 때의 대답 (카페나 식당, 사무실에서는 \"restroom\"을, 친구 집이나 편한 사이에서는 \"bathroom\"을 쓰고 \"toilet\"은 대화에서 피하는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Excusing yourself to the restroom or asking where it is",
+        "ja": "この通路をまっすぐ進んで左側ですよ！",
+        "ne": "सिधै यो गल्ली हुँदै देब्रेपट्टि छ है!",
+        "zh": "顺着走廊往前走到头左转就是！",
+        "ko": "복도 끝으로 쭉 가셔서 왼쪽에 있어요!"
+      },
+      "scene": "home-living",
+      "seed": 68,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l32-q1",
+      "prompt": {
+        "en": "While walking around downtown at noon, your friend asks, \"Are you getting hungry, or good for a bit?\" You are ready for lunch without wanting to sound pushy. What do you say?",
+        "ja": "お昼時に街を歩いていて、友人に「Are you getting hungry, or good for a bit?」と聞かれました。急かす感じを出さずに「お腹空いた、食べたい」と伝えるにはどう言いますか？",
+        "ne": "दिउँसो बजार घुम्दै गर्दा साथीले \"Are you getting hungry, or good for a bit?\" भनेर सोध्छ। हतार नलगाई आफू लन्च खान तयार रहेको कसरी भन्नुहुन्छ?",
+        "zh": "中午在市中心逛街时，朋友问：“Are you getting hungry, or good for a bit?” 你想吃午饭又不想显得催人，怎么回答最自然？",
+        "ko": "정오쯤 시내를 걷다가 친구가 \"Are you getting hungry, or good for a bit?\"라고 묻습니다. 재촉하는 느낌 없이 점심 먹을 준비가 됐다고 말하려면 어떻게 할까요?"
+      },
+      "options": [
+        "My stomach requires food immediately.",
+        "Honestly, I could eat whenever!",
+        "I am currently experiencing hunger.",
+        "Feed me right now, please."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Honestly, I could eat whenever!\" is the classic low-pressure way to say yes to food.",
+        "ja": "「Honestly, I could eat whenever!」は、相手に気を使わせずに「お腹空いたよ」と伝える定番の言い方です。",
+        "ne": "\"Honestly, I could eat whenever!\" भन्नाले साथीलाई दबाब नदिई सहज रूपमा भोक लागेको जनाउँछ।",
+        "zh": "“Honestly, I could eat whenever!” 是最经典的无压力回应，轻松表示自己随时可以去吃。",
+        "ko": "\"Honestly, I could eat whenever!\"는 상대에게 부담을 주지 않으면서 밥 먹으러 가자고 답하는 자연스러운 표현이에요."
+      }
+    },
+    {
+      "id": "l32-q2",
+      "prompt": {
+        "en": "At 4 PM, a coworker notices you yawning and asks, \"You look wiped - long day?\" You barely slept last night. How do you reply?",
+        "ja": "午後4時、あくびをしていたあなたを見て同僚が「You look wiped - long day?」と声をかけてきました。昨夜ほとんど寝ていないとき、どう返しますか？",
+        "ne": "दिउँसो ४ बजे हाइ काढिरहेको देखेर सहकर्मीले \"You look wiped - long day?\" भनेर सोध्छन्। हिजो राति राम्ररी सुत्न नपाएको कुरा कसरी भन्नुहुन्छ?",
+        "zh": "下午四点，同事看到你打哈欠便问：“You look wiped - long day?” 你昨晚几乎没睡，怎么自然回答？",
+        "ko": "오후 4시, 하품하는 모습을 본 동료가 \"You look wiped - long day?\"라고 묻습니다. 어젯밤 잠을 거의 못 잤을 때 어떻게 답할까요?"
+      },
+      "options": [
+        "Yes, my body battery has reached zero percent.",
+        "I have severe insomnia symptoms today.",
+        "Do not look at my tired face.",
+        "Yeah, running on fumes today - barely slept."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"Running on fumes\" is the everyday idiom for pushing through the day on almost zero energy or sleep.",
+        "ja": "「running on fumes」は、睡眠不足や疲れでエネルギーがほぼゼロのまま何とか動いている状態を表す定番イディオムです。",
+        "ne": "\"Running on fumes\" भन्नाले निद्रा वा ऊर्जा लगभग शून्य हुँदा पनि जसोतसो दिन कटाउनु भन्ने बुझाउँछ।",
+        "zh": "“running on fumes” 是日常高频习语，形容几乎没睡、全靠最后一点精力硬撑。",
+        "ko": "\"running on fumes\"는 잠이나 체력이 바닥난 상태에서 간신히 버티며 움직일 때 쓰는 생생한 일상 표현이에요."
+      }
+    },
+    {
+      "id": "l32-q3",
+      "prompt": {
+        "en": "You flew in yesterday and feel quiet and foggy at brunch with friends. How do you let them know so nobody thinks you are in a bad mood?",
+        "ja": "昨日フライトで到着したばかりで、友人とのブランチで少し頭がボーッとして静かになっています。機嫌が悪いと誤解されないよう、何と言いますか？",
+        "ne": "तपाईं हिजो मात्र उडानबाट आइपुग्नुभएको छ र साथीहरूसँग ब्रन्चमा अलि सुस्त हुनुहुन्छ। कसैले मुड खराब छ भनेर नसोचून् भनी कसरी भन्नुहुन्छ?",
+        "zh": "你昨天刚坐飞机抵达，和朋友吃早午餐时有点犯迷糊、话不多。怎么提前说一声免得大家以为你不开心？",
+        "ko": "어제 비행기를 타고 도착해 친구들과의 브런치 자리에서 멍하고 말이 적습니다. 기분이 안 좋은 걸로 오해받지 않으려면 어떻게 말할까요?"
+      },
+      "options": [
+        "Sorry if I'm out of it, I'm super jet-lagged.",
+        "Ignore me today because of time zones.",
+        "My brain is malfunctioning from airplanes.",
+        "I dislike talking when I travel."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Sorry if I'm out of it...\" warmly explains why you seem spacey or quiet without making a big deal of it.",
+        "ja": "「Sorry if I'm out of it...（ボーッとしてたらごめん）」と一言添えると、大げさにせず周囲を安心させられます。",
+        "ne": "\"Sorry if I'm out of it...\" ले आफू किन अलि हराएको वा शान्त छु भन्ने कुरा सहज र न्यानो रूपमा बुझाउँछ।",
+        "zh": "“Sorry if I'm out of it...” 温和自然地解释了自己为什么有点恍惚，避免朋友误会。",
+        "ko": "\"Sorry if I'm out of it...\"이라고 가볍게 설명하면 분위기를 무겁게 만들지 않고도 오해를 막을 수 있어요."
+      }
+    },
+    {
+      "id": "l32-q4",
+      "prompt": {
+        "en": "You are sitting at a cafe on a coffee date and need to step away to use the restroom. What is the cleanest, most natural thing to say?",
+        "ja": "カフェでデート中、席を立ってお手洗いに行きたいです。最もスマートで自然な一言はどれですか？",
+        "ne": "क्याफेमा कफी डेटमा बसिरहँदा एकछिन शौचालय जानुपर्ने भयो। सबैभन्दा सभ्य र स्वाभाविक भनाइ कुन हो?",
+        "zh": "你在咖啡馆约会喝咖啡，需要起身去一趟洗手间。最得体自然的说法是哪一句？",
+        "ko": "카페에서 커피 데이트 도중 잠시 화장실에 다녀와야 합니다. 가장 깔끔하고 자연스러운 말은 무엇일까요?"
+      },
+      "options": [
+        "Wait here, I need to use the toilet now.",
+        "I am going to urinate for one minute.",
+        "Excuse me one sec, I'm gonna run to the restroom real quick.",
+        "Where is the water closet in this cafe?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "In cafes, offices, and public places, \"restroom\" is the natural polite word, whereas \"toilet\" sounds overly literal and blunt.",
+        "ja": "カフェやオフィスなどの公共の場では「restroom」を使うのが自然で上品です。「toilet」は直接的すぎて不自然に響きます。",
+        "ne": "क्याफे र सार्वजनिक ठाउँमा \"restroom\" शब्द शिष्ट र सहज सुनिन्छ, जबकि \"toilet\" अलि ठाडो सुनिन्छ।",
+        "zh": "在咖啡馆等公共场所用“restroom”最自然得体，直接说“toilet”会显得生硬直白。",
+        "ko": "카페나 공공장소에서는 \"restroom\"이 가장 자연스럽고 정중하며, \"toilet\"은 너무 직설적으로 들려 피하는 것이 좋아요."
+      }
+    },
+    {
+      "id": "l32-q5",
+      "prompt": {
+        "en": "You and a friend have been walking in the sun for an hour and your throat is super dry. How do you ask to grab water naturally?",
+        "ja": "友人と日差しの中を1時間歩き、喉がカラカラです。お水を飲みたいと自然に伝える一言はどれですか？",
+        "ne": "साथीसँग घाममा एक घण्टा हिँडेपछि तपाईंको घाँटी एकदम सुकेको छ। पानी पिउन रोकियौँ भनेर सहजै कसरी भन्नुहुन्छ?",
+        "zh": "你和朋友在大太阳下走了一个小时，嗓子干得不行。怎么自然地提议去买水？",
+        "ko": "친구와 햇볕 아래 한 시간을 걸어 목이 바짝 말랐습니다. 물 좀 마시자고 자연스럽게 말하려면 어떻게 할까요?"
+      },
+      "options": [
+        "My throat lacks liquid right now.",
+        "Hold on, let me grab water - I'm parched.",
+        "I demand drinking water immediately.",
+        "I am suffering from extreme dehydration."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"I'm parched\" is a lively, everyday way to say you are really thirsty without sounding medical.",
+        "ja": "「I'm parched」は、大げさな医学用語にならずに「喉がカラカラ！」と伝えられる日常表現です。",
+        "ne": "\"I'm parched\" ले मेडिकल शब्द जस्तो नबनाई दैनिक बोलीचालीमा \"घाँटी नै सुक्यो / साह्रै तिर्खा लाग्यो\" भन्ने बुझाउँछ।",
+        "zh": "“I'm parched” 是地道生动的日常表达，表示“渴得嗓子冒烟了”，比生硬词汇自然得多。",
+        "ko": "\"I'm parched\"는 의학적인 느낌 없이 일상에서 '목이 바짝 마른다'고 표현할 때 딱 맞는 말이에요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 31,
+    "title": "Around the Table, Potlucks & Leftovers",
+    "localizedTitle": {
+      "en": "Around the Table, Potlucks & Leftovers",
+      "ja": "食卓のやりとり・持ち寄りパーティー・お裾分け",
+      "ne": "खानाको टेबलमा कुराकानी, पटलक र बाँकी खाना",
+      "zh": "餐桌交流、百乐餐与打包剩菜",
+      "ko": "식탁 대화, 포트럭 파티와 남은 음식 챙기기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 33,
+    "title": "Everyday Aches, Workout Soreness & Minor Bumps",
+    "localizedTitle": {
+      "en": "Everyday Aches, Workout Soreness & Minor Bumps",
+      "ja": "日常のちょっとした痛み・筋肉痛・うっかりぶつけたとき",
+      "ne": "दैनिक सानातिना दुखाइ, कसरतपछिको जीउ दुखाइ र ठोक्किँदा",
+      "zh": "日常小酸痛、运动后肌肉酸痛与小磕碰",
+      "ko": "일상의 뻐근함, 운동 후 근육통과 가벼운 타박상"
+    }
+  }
+}

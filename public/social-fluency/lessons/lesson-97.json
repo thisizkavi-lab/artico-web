@@ -1,0 +1,2058 @@
+{
+  "lessonNumber": 97,
+  "slug": "giving-and-receiving-work-feedback-smoothly",
+  "title": "Giving & Receiving Work Feedback Smoothly",
+  "localizedTitle": {
+    "en": "Giving & Receiving Work Feedback Smoothly",
+    "ja": "仕事のフィードバックを上手に伝える・受け取る",
+    "ne": "कामको फिडब्याक सहजै दिने र स्वीकार्ने कला",
+    "zh": "顺畅给出与接收工作反馈",
+    "ko": "업무 피드백 부드럽게 주고받기"
+  },
+  "unitRoman": "III",
+  "unitTitle": "Learning & Work",
+  "localizedUnitTitle": {
+    "en": "Learning & Work",
+    "ja": "学びの場と職場のコミュニケーション",
+    "ne": "अध्ययन र कार्यस्थलको संवाद",
+    "zh": "校园学习与职场沟通",
+    "ko": "캠퍼스 생활과 직장 커뮤니케이션"
+  },
+  "subunitLetter": "D",
+  "subunitTitle": "Coworkers, Slack, Meetings & Presentations",
+  "localizedSubunitTitle": {
+    "en": "Coworkers, Slack, Meetings & Presentations",
+    "ja": "同僚との雑談・Slack・会議・プレゼン・フィードバック",
+    "ne": "सहकर्मी गफगाफ, स्ल्याक, बैठक, प्रस्तुति र प्रतिक्रिया",
+    "zh": "同事互动、Slack沟通、会议发言与演示反馈",
+    "ko": "동료 스몰토크 · 슬랙 · 회의 발언 · 발표와 피드백"
+  },
+  "goal": {
+    "en": "Frame edit suggestions collaboratively, receive critique without getting defensive, and clear up cross-team misunderstandings calmly.",
+    "ja": "修正提案を協力的な形で伝え、指摘を身構えずに受け止め、チーム間のちょっとした行き違いを穏やかに解消できるようになる。",
+    "ne": "सुधारका सुझावहरू सहयोगात्मक शैलीमा राख्न, आलोचनालाई प्रतिरक्षात्मक नभई स्वीकार्न र टिमबीचको असमझदारी शान्तपूर्वक हटाउन सिक्नुहोस्।",
+    "zh": "用协作语气提出修改建议，不带防备心地接纳意见，并平静化解跨团队的沟通误会。",
+    "ko": "수정 제안을 협력적인 톤으로 건네고, 피드백을 방어적인 태도 없이 수용하며, 팀 간 오해를 차분하게 푸는 법을 익혀요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Even great teams have moments where a draft needs reworking or a rushed meeting leaves slight tension behind. Knowing how to frame suggestions collaboratively and take edits without getting defensive makes people love working with you.",
+        "ja": "どんなに良いチームでも、下書きの手直しが必要になったり、慌ただしい会議のあとに少しモヤッとした空気が残ったりすることはあります。改善案を「一緒に良くする提案」として伝え、相手からの指摘もムキにならずに受け止められれば、「この人と仕事をするのは本当にやりやすい」と信頼されます。",
+        "ne": "जतिसुकै राम्रो टिममा पनि कहिलेकाहीँ ड्राफ्ट पुनर्लेखन गर्नुपर्ने वा हतारको मिटिङपछि हल्का चिसोपना रहने अवस्था आउँछ। सुझावलाई सहकार्यको भावमा राख्ने र अर्काको टिप्पणीलाई प्रतिरक्षात्मक नभई सहजै लिने कलाले गर्दा सबैजना तपाईंसँग काम गर्न रुचाउँछन्।",
+        "zh": "再默契的团队，也会遇到初稿需要返工、或匆忙开完会后留下一丝紧绷气氛的时候。懂得用共同打磨的口吻提建议、不带抵触情绪地接纳修改意见，会让大家特别喜欢和你搭档。",
+        "ko": "아무리 호흡이 좋은 팀이라도 초안을 다시 손봐야 하거나 바쁜 회의 끝에 미묘한 긴장감이 남을 때가 있어요. 제안을 함께 발전시키는 방향으로 건네고 수정 의견을 방어적인 태도 없이 받아들이면 누구나 함께 일하고 싶어 하는 동료가 될 수 있어요."
+      }
+    ],
+    "scene": "opinion-table-chat",
+    "sceneFraming": "spot",
+    "seed": 97
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Trading Constructive Edits on a Draft",
+        "ja": "下書きへの建設的なフィードバックの伝え方・受け取り方",
+        "ne": "ड्राफ्टमा रचनात्मक सुधार सुझाउने र सहजै स्वीकार्ने",
+        "zh": "围绕初稿给出与接纳建设性修改建议",
+        "ko": "초안에 대해 건설적인 피드백 주고받기"
+      },
+      "shortTitle": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "lead": {
+        "en": "Invite honest feedback on a draft, suggest edits warmly with 'What if we tried...', and absorb critique without sounding defensive.",
+        "ja": "下書きへの率直な意見を求め、「〜してみるのはどう？」と協力的に提案したり、身構えずに素直に指摘を受け止めたりする表現を学びましょう。",
+        "ne": "ड्राफ्टमा खुलस्त सुझाव माग्न, सहयोगात्मक शैलीमा सुधार सुझाउन र प्रतिरक्षात्मक नभई आलोचना स्वीकार्न सिक्नुहोस्।",
+        "zh": "学会主动请同事审阅初稿、用“要是我们试着……”温和提修改建议，并坦然大方地接纳反馈。",
+        "ko": "초안에 대한 솔직한 의견을 구하고, '이렇게 해보면 어떨까요?'처럼 부드럽게 수정을 제안하며 방어적인 태도 없이 피드백을 수용해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Reviewing a launch email draft side by side and suggesting a tighter opening section.",
+        "ja": "ローンチメールの下書きを一緒に見ながら、冒頭をもっとすっきり短くする案を出し合う場面です。",
+        "ne": "लन्च इमेलको ड्राफ्ट सँगै हेर्दै सुरुको भाग अलि छोटो र छरितो बनाउने सल्लाह गर्दै।",
+        "zh": "并肩审阅上线邮件初稿，商量把开头段落改得更精炼吸睛。",
+        "ko": "출시 이메일 초안을 함께 보며 도입부를 더 간결하게 줄여 보자고 제안하는 장면이에요."
+      },
+      "phraseSeed": 971,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l97-sit01-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l97-cl-1",
+              "situation": {
+                "en": "Asking a teammate to review your draft",
+                "ja": "下書きの確認をお願いし、重点ポイントをすり合わせる",
+                "ne": "ड्राफ्ट हेरिदिन सहकर्मीलाई अनुरोध गर्दा",
+                "zh": "请同事帮忙审阅初稿并对齐重点",
+                "ko": "동료에게 초안 검토를 부탁하고 중점 사항 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたのお願い",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你请教",
+                "ko": "이렇게 부탁해요"
+              },
+              "replyRole": {
+                "en": "Teammate replies",
+                "ja": "同僚の返し",
+                "ne": "सहकर्मीको जवाफ",
+                "zh": "同事回应",
+                "ko": "동료 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l97-p-1",
+                  "en": "Could you take a look and tell me if anything feels off?",
+                  "spokenText": "Could you take a look and tell me if anything feels off?",
+                  "tag": {
+                    "en": "Honest eyes",
+                    "ja": "率直な確認",
+                    "ne": "खुलस्त राय",
+                    "zh": "征求真实意见",
+                    "ko": "솔직한 피드백"
+                  },
+                  "meaning": {
+                    "en": "Asking a teammate to review your draft",
+                    "ja": "ちょっと見てみて、違和感があるところがないか教えてもらえる？",
+                    "ne": "यसमा एकपटक नजर लगाएर केही अलि नमिलेको जस्तो लाग्छ कि भनिदिनुहुन्छ?",
+                    "zh": "能帮我看一眼，说说有没有哪里觉得不太对劲吗？",
+                    "ko": "이거 한번 보시고 어색하게 느껴지는 부분이 있는지 알려 주실래요?"
+                  }
+                },
+                {
+                  "id": "l97-p-2",
+                  "en": "Here's my first draft - open to any feedback before I send it.",
+                  "spokenText": "Here's my first draft, open to any feedback before I send it.",
+                  "tag": {
+                    "en": "Early draft",
+                    "ja": "初稿共有",
+                    "ne": "पहिलो ड्राफ्ट",
+                    "zh": "发初稿把关",
+                    "ko": "초안 공유"
+                  },
+                  "meaning": {
+                    "en": "Asking a teammate to review your draft",
+                    "ja": "初稿を作ってみました。送る前に何でもフィードバックをもらえると嬉しいです。",
+                    "ne": "यो मेरो पहिलो ड्राफ्ट हो - पठाउनुअघि कुनै पनि सुझाव खुला मनले स्वागत गर्छु।",
+                    "zh": "这是我的初稿 - 发出去之前欢迎任何修改建议。",
+                    "ko": "제가 쓴 초안이에요. 발송하기 전에 어떤 피드백이든 편하게 주시면 좋겠어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l97-r-1",
+                  "en": "Happy to! Anything specific you want me to focus on?",
+                  "spokenText": "Happy to! Anything specific you want me to focus on?",
+                  "tag": {
+                    "en": "Focus check",
+                    "ja": "重点確認",
+                    "ne": "मुख्य ध्यान",
+                    "zh": "确认重点",
+                    "ko": "중점 확인"
+                  },
+                  "meaning": {
+                    "en": "Asking a teammate to review your draft",
+                    "ja": "喜んで！特にどのあたりを重点的に見たらいいかな？",
+                    "ne": "खुसीसाथ हेर्छु नि! मैले विशेष ध्यान दिनुपर्ने कुनै भाग छ कि?",
+                    "zh": "没问题！有哪块是你特别想让我重点看的吗？",
+                    "ko": "기꺼이요! 특별히 중점적으로 봐 드리면 좋을 부분이 있나요?"
+                  }
+                },
+                {
+                  "id": "l97-r-2",
+                  "en": "Sure, I'll check the flow and attention to detail right now.",
+                  "spokenText": "Sure, I'll check the flow and attention to detail right now.",
+                  "tag": {
+                    "en": "Quick review",
+                    "ja": "すぐ確認",
+                    "ne": "तुरुन्तै समीक्षा",
+                    "zh": "立刻帮忙看",
+                    "ko": "바로 검토"
+                  },
+                  "meaning": {
+                    "en": "Asking a teammate to review your draft",
+                    "ja": "いいよ、全体の流れと細かい部分まで今すぐチェックするね。",
+                    "ne": "हुन्छ, म अहिल्यै यसको प्रवाह र सूक्ष्म कुराहरू हेरिदिन्छु।",
+                    "zh": "好呀，我现在就帮你看看行文流畅度和细节。",
+                    "ko": "네, 지금 바로 전체 흐름이랑 세세한 부분까지 살펴볼게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking 'if anything feels off' invites honest notes much better than 'Is this good?'",
+                "ja": "「これ大丈夫？」より「違和感あるところない？」と聞くほうが、相手も率直な改善点を伝えやすくなります。",
+                "ne": "'यो राम्रो छ?' भन्नुभन्दा 'केही नमिलेको जस्तो लाग्छ कि?' भनी सोध्दा स्पष्ट र उपयोगी सुझाव आउँछ।",
+                "zh": "问“有没有哪里别扭”比问“这个写得好吗”更容易收获真诚有效的修改建议。",
+                "ko": "'이거 괜찮아요?'보다 '어색한 부분이 있는지' 물어보면 상대가 훨씬 솔직하고 실질적인 의견을 주기 쉬워요."
+              }
+            },
+            {
+              "id": "l97-cl-2",
+              "situation": {
+                "en": "Checking in warmly before offering feedback",
+                "ja": "修正案を伝える前の「1点フィードバックいい？」と快い返し",
+                "ne": "सुझाव दिनुअघि अनुमति माग्दा र खुसीसाथ स्वागत गर्दा",
+                "zh": "提意见前先礼貌征询意愿并大方欢迎",
+                "ko": "피드백을 건네기 전 먼저 의사 묻기와 흔쾌히 환영하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Teammate asks",
+                "ja": "相手の前置き",
+                "ne": "सहकर्मीले सोध्दा",
+                "zh": "对方先问",
+                "ko": "동료 질문"
+              },
+              "replyRole": {
+                "en": "How you welcome it",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको स्वागत",
+                "zh": "你的回应",
+                "ko": "열린 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l97-p-3",
+                  "en": "Are you open to a quick piece of feedback on the draft?",
+                  "spokenText": "Are you open to a quick piece of feedback on the draft?",
+                  "meaning": {
+                    "en": "Checking in warmly before offering feedback",
+                    "ja": "下書きについて、1点だけちょっとしたフィードバックをお伝えしてもいい？",
+                    "ne": "यो ड्राफ्टमा एउटा सानो सुझाव दिन मिल्छ होला?",
+                    "zh": "关于这份初稿，方便听我提一个小反馈吗？",
+                    "ko": "초안에 대해 짧은 피드백 하나 드려도 괜찮을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l97-r-3",
+                  "en": "Yeah, definitely - what jumped out at you?",
+                  "spokenText": "Yeah, definitely, what jumped out at you?",
+                  "tag": {
+                    "en": "Warm & open",
+                    "ja": "大歓迎",
+                    "ne": "खुला मन",
+                    "zh": "热情欢迎",
+                    "ko": "열린 태도"
+                  },
+                  "meaning": {
+                    "en": "Checking in warmly before offering feedback",
+                    "ja": "うん、ぜひぜひ！どのあたりが気になった？",
+                    "ne": "अँ, पक्कै भन्नुस् न - तपाईंलाई कुन कुराले ध्यान तान्यो?",
+                    "zh": "当然可以呀 - 你第一眼注意到哪里了？",
+                    "ko": "네, 물론이죠! 어떤 부분이 눈에 띄셨나요?"
+                  }
+                },
+                {
+                  "id": "l97-r-4",
+                  "en": "Always! Please be honest, I'd rather catch it now.",
+                  "spokenText": "Always! Please be honest, I'd rather catch it now.",
+                  "tag": {
+                    "en": "Low ego",
+                    "ja": "率直さ歓迎",
+                    "ne": "सहज स्वीकार",
+                    "zh": "坦诚欢迎",
+                    "ko": "편하게 요청"
+                  },
+                  "meaning": {
+                    "en": "Checking in warmly before offering feedback",
+                    "ja": "いつでも歓迎だよ！遠慮なく正直に教えて、今のうちに直しておきたいから。",
+                    "ne": "सधैँ स्वागत छ! कृपया खुलस्त भन्नुस्, बरु अहिल्यै सुधार्न पाए राम्रो हुन्छ।",
+                    "zh": "随时欢迎！请直说，我宁愿现在就改好。",
+                    "ko": "언제든 환영이에요! 지금 바로 고칠 수 있게 솔직하게 말씀해 주세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Getting a quick 'yes' first makes your teammate eager to hear your note.",
+                "ja": "いきなりダメ出しせず一言断りを入れるだけで、相手がぐっと前向きに耳を傾けてくれます。",
+                "ne": "सिधै गल्ती औँल्याउनुभन्दा पहिले अनुमति माग्दा सहकर्मीले खुसीसाथ सुझाव सुन्छन्।",
+                "zh": "先礼貌问一句再给建议，对方完全不会产生防备心理。",
+                "ko": "바로 지적하기보다 먼저 가볍게 물어보면 상대방이 훨씬 열린 마음으로 의견을 들어요."
+              }
+            },
+            {
+              "id": "l97-cl-3",
+              "situation": {
+                "en": "Suggesting edits warmly & taking critique without defensiveness",
+                "ja": "建設的な修正提案と、身構えない素直な受け止め方",
+                "ne": "सहयोगात्मक सुधार सुझाव र प्रतिरक्षात्मक नभई स्वीकारोक्ति",
+                "zh": "温和提出修改建议与坦然大方地接纳",
+                "ko": "부드러운 수정 제안과 방어적이지 않은 피드백 수용"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Reviewer suggests",
+                "ja": "相手からの提案",
+                "ne": "सुझाव दिनेको भनाइ",
+                "zh": "审阅人建议",
+                "ko": "검토자 제안"
+              },
+              "replyRole": {
+                "en": "How you receive it",
+                "ja": "あなたの受け止め方",
+                "ne": "तपाईंको प्रतिक्रिया",
+                "zh": "你的坦然回应",
+                "ko": "담백한 수용"
+              },
+              "prompts": [
+                {
+                  "id": "l97-p-4",
+                  "en": "This is off to a great start! What if we tried shortening the top section?",
+                  "spokenText": "This is off to a great start! What if we tried shortening the top section?",
+                  "tag": {
+                    "en": "Collaborative",
+                    "ja": "共創トーン",
+                    "ne": "सहयोगात्मक",
+                    "zh": "协作语气",
+                    "ko": "협력적 제안"
+                  },
+                  "meaning": {
+                    "en": "Suggesting edits warmly & taking critique without defensiveness",
+                    "ja": "すごくいい滑り出しですね！冒頭の部分を少し短くしてみるのはどうでしょうか？",
+                    "ne": "सुरुवात एकदमै राम्रो छ! माथिल्लो भागलाई अलि छोटो बनाइहेर्दा कसो होला?",
+                    "zh": "开头底子打得非常棒！要是我们试着把最上面那段缩短一点会怎样？",
+                    "ko": "출발이 정말 좋네요! 맨 위 섹션을 조금 줄여보면 어떨까요?"
+                  }
+                },
+                {
+                  "id": "l97-p-5",
+                  "en": "Love the structure overall - one thing that might make this even clearer is...",
+                  "spokenText": "Love the structure overall, one thing that might make this even clearer is...",
+                  "tag": {
+                    "en": "Praise + edit",
+                    "ja": "褒めて提案",
+                    "ne": "प्रशंसा र सुधार",
+                    "zh": "先扬后抑",
+                    "ko": "칭찬 + 제안"
+                  },
+                  "meaning": {
+                    "en": "Suggesting edits warmly & taking critique without defensiveness",
+                    "ja": "全体の構成すごくいいね！ここをさらに分かりやすくできそうな点として思ったのは…",
+                    "ne": "समग्र ढाँचा एकदम मन पर्यो - यसलाई अझ स्पष्ट बनाउन सक्ने एउटा कुरा के हुन सक्छ भने...",
+                    "zh": "整体框架很棒！我觉得有一点可以让表达更清楚，就是……",
+                    "ko": "전체 구성이 정말 좋네요! 여기를 한층 더 명확하게 만들어 줄 수 있을 것 같은 점이 하나 있는데요..."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l97-r-5",
+                  "en": "Good point, I hadn't looked at it from that angle.",
+                  "spokenText": "Good point, I hadn't looked at it from that angle.",
+                  "tag": {
+                    "en": "Open-minded",
+                    "ja": "柔軟な視点",
+                    "ne": "खुला सोच",
+                    "zh": "虚心接纳",
+                    "ko": "열린 시선"
+                  },
+                  "meaning": {
+                    "en": "Suggesting edits warmly & taking critique without defensiveness",
+                    "ja": "たしかに、その視点からは見られていませんでした。",
+                    "ne": "सही कुरा हो, मैले त्यो कोणबाट त हेरेकै रहेनछु।",
+                    "zh": "说得对，我之前还真没从那个角度想过。",
+                    "ko": "좋은 지적이네요, 그 관점에서는 미처 생각 못 해봤어요."
+                  }
+                },
+                {
+                  "id": "l97-r-6",
+                  "en": "That makes total sense, let me tighten that up.",
+                  "spokenText": "That makes total sense, let me tighten that up.",
+                  "tag": {
+                    "en": "Agree & act",
+                    "ja": "納得＆修正",
+                    "ne": "सहमत र छिटो सुधार",
+                    "zh": "认可即改",
+                    "ko": "공감 후 수정"
+                  },
+                  "meaning": {
+                    "en": "Suggesting edits warmly & taking critique without defensiveness",
+                    "ja": "すごく納得です、そこを引き締めておきますね。",
+                    "ne": "एकदम सही कुरा हो, म त्यसलाई अझ छरितो बनाइहाल्छु।",
+                    "zh": "太有道理了，我把那块再精简收紧一下。",
+                    "ko": "완전 공감해요, 그 부분 더 간결하게 다듬어 볼게요."
+                  }
+                },
+                {
+                  "id": "l97-r-7",
+                  "en": "Thanks for flagging that - I'll rework section two today.",
+                  "spokenText": "Thanks for flagging that, I'll rework section two today.",
+                  "tag": {
+                    "en": "Next step",
+                    "ja": "修正宣言",
+                    "ne": "कार्ययोजना",
+                    "zh": "给出行动",
+                    "ko": "즉시 반영"
+                  },
+                  "meaning": {
+                    "en": "Suggesting edits warmly & taking critique without defensiveness",
+                    "ja": "ご指摘ありがとうございます。今日中にセクション2を手直ししますね。",
+                    "ne": "औंल्याइदिनुभएकोमा धन्यवाद - म आजै सेक्सन दुई परिमार्जन गर्छु।",
+                    "zh": "谢谢指出这一点 - 我今天就把第二部分改好。",
+                    "ko": "짚어주셔서 감사해요. 오늘 안으로 섹션 2 다시 손볼게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Workplace suggestions often arrive as soft questions like \"What if we tried...\" or \"Have you considered...\". Treat them as polite requests unless there is a real trade-off to flag.",
+                "ja": "職場の修正要望は \"What if we tried...\" のような柔らかい質問の形で届くことが多いです。特別な懸念がなければ丁寧な修正依頼として素直に反映すると仕事が気持ちよく進みます。",
+                "ne": "अफिसमा सुधारका सुझाव प्रायः \"What if we tried...\" जस्ता नरम प्रश्नमा आउँछन्। खास समस्या नभए त्यसलाई विनम्र आग्रह मानेर सुधार गर्दा काम सहजै अघि बढ्छ।",
+                "zh": "职场修改意见常包装在 \"What if we tried...\" 这类温和提问里。只要没有实际风险，就当作礼貌修改要求落实，既显大度又推进高效。",
+                "ko": "직장에서 수정 요청은 \"What if we tried...\" 같은 부드러운 질문형으로 자주 와요. 특별한 부작용이 없다면 정중한 수정 요청으로 받아들이고 바로 손보는 게 좋아요."
+              }
+            },
+            {
+              "id": "l97-cl-4",
+              "situation": {
+                "en": "Turning vague notes into clear edits",
+                "ja": "ふわっとした抽象的なダメ出しを具体的な修正に落とし込む",
+                "ne": "अस्पष्ट टिप्पणीलाई स्पष्ट र ठोस सुधारमा बदल्दा",
+                "zh": "把模糊笼统的评价转化成具体修改方向",
+                "ko": "모호한 피드백을 구체적인 수정 방향으로 좁히기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You clarify",
+                "ja": "具体化のお願い",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你追问细节",
+                "ko": "구체화 질문"
+              },
+              "replyRole": {
+                "en": "How they specify",
+                "ja": "相手の具体例",
+                "ne": "अर्कोको स्पष्टीकरण",
+                "zh": "对方举例",
+                "ko": "상대방 설명"
+              },
+              "prompts": [
+                {
+                  "id": "l97-p-6",
+                  "en": "Could you give me an example of what 'punchier' looks like here?",
+                  "spokenText": "Could you give me an example of what 'punchier' looks like here?",
+                  "tag": {
+                    "en": "Ask example",
+                    "ja": "具体例を聞く",
+                    "ne": "उदाहरण माग्नुस्",
+                    "zh": "请举例说明",
+                    "ko": "예시 요청"
+                  },
+                  "meaning": {
+                    "en": "Turning vague notes into clear edits",
+                    "ja": "ここで言う「もっとパンチを効かせる」というのは、例えばどんなイメージでしょうか？",
+                    "ne": "यहाँ 'अझै पन्ची (आकर्षक)' भन्नाले कस्तो खालको भन्न खोज्नुभएको हो, एउटा उदाहरण दिन सक्नुहुन्छ?",
+                    "zh": "您说的让这里“更有冲击力”，能给我举个具体的例子吗？",
+                    "ko": "여기서 '더 임팩트 있게(punchier)'라는 게 어떤 느낌인지 예시를 하나 들어주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l97-r-8",
+                  "en": "Yeah, like leading straight with the key metric instead of background.",
+                  "spokenText": "Yeah, like leading straight with the key metric instead of background.",
+                  "meaning": {
+                    "en": "Turning vague notes into clear edits",
+                    "ja": "そうだね、前置きを省いていきなり一番重要な数字から書き始める感じかな。",
+                    "ne": "अँ, पृष्ठभूमिको साटो सिधै मुख्य आँकडाबाट सुरु गर्ने जस्तो के।",
+                    "zh": "嗯，就像省掉铺垫，直接拿核心数据开头那样。",
+                    "ko": "네, 배경 설명 대신 핵심 수치부터 바로 꺼내는 느낌이에요."
+                  }
+                },
+                {
+                  "id": "l97-r-9",
+                  "en": "Shorter lines - maybe three bullets instead of a long paragraph.",
+                  "spokenText": "Shorter lines, maybe three bullets instead of a long paragraph.",
+                  "meaning": {
+                    "en": "Turning vague notes into clear edits",
+                    "ja": "一文を短くして、長い段落の代わりに3つの箇条書きにするイメージだよ。",
+                    "ne": "छोटा वाक्य - लामो अनुच्छेदको सट्टा तीनवटा बुलेट प्वाइन्ट राखौँ कि।",
+                    "zh": "句子更短一些 - 用三条要点代替一整大段文字。",
+                    "ko": "문장을 더 짧게 해서 긴 문단 대신 글머리 기호 세 개로 줄여 보는 거예요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking for an example translates fuzzy buzzwords into something concrete you can actually build.",
+                "ja": "感覚的な言葉を、実際に手を動かして直せる具体例に翻訳してもらえます。",
+                "ne": "एउटा उदाहरण माग्दा अस्पष्ट शब्द पनि तुरुन्तै बनाउन सकिने स्पष्ट लक्ष्यमा बदलिन्छ।",
+                "zh": "请对方举个例子，能把空泛的形容词变成你真正能动手落地的修改标准。",
+                "ko": "예시를 하나 들어 달라고 하면 추상적인 표현도 실제로 작업할 수 있는 명확한 기준으로 바뀌어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l97-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Tuesday Morning: Jisoo & Emma Trade Edits on a Draft",
+            "ja": "火曜の朝：ジスとエマがメール下書きの修正を出し合う",
+            "ne": "मंगलबार बिहान: जिसू र एमा ड्राफ्टमा सुझाव साटासाट गर्दा",
+            "zh": "周二上午：智秀与艾玛共同打磨邮件初稿",
+            "ko": "화요일 오전: 지수와 엠마의 이메일 초안 피드백"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Tuesday morning at Jisoo's desk before the launch sync. Jisoo pulls up her launch email draft and asks her teammate Emma for honest edits.",
+            "ja": "火曜の朝、ローンチ会議の前のジスのデスクにて。ジスはローンチメールの下書きを開き、同僚のエマに率直な修正意見を求めます。",
+            "ne": "मंगलबार बिहान लन्च मिटिङअघि जिसूको डेस्कमा। जिसूले लन्च इमेलको ड्राफ्ट देखाउँदै सहकर्मी एमासँग खुलस्त सुझाव माग्छिन्।",
+            "zh": "周二上午上线例会前，在智秀的工位旁。智秀打开上线邮件初稿，请队友艾玛帮忙看一眼并给出坦诚修改建议。",
+            "ko": "화요일 오전 출시 회의 전 지수의 자리에서. 지수는 출시 이메일 초안을 띄워 놓고 동료 엠마에게 솔직한 피드백을 부탁합니다."
+          },
+          "turns": [
+            {
+              "id": "l97-c1-t1",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Could you take a look and tell me if anything feels off?",
+              "spokenText": "Could you take a look and tell me if anything feels off?",
+              "highlights": [
+                "Could you take a look and tell me if anything feels off?"
+              ],
+              "meaning": {
+                "en": "Could you take a look and tell me if anything feels off?",
+                "ja": "ちょっとこれ見てみて、違和感あるところがないか教えてくれる？",
+                "ne": "एकपटक यो हेरेर केही अलि नमिलेको छ कि भनिदिन्छौ?",
+                "zh": "能帮我看一眼，说说有没有哪里觉得不太顺吗？",
+                "ko": "이거 한번 보고 어색한 부분이 있는지 말해 줄래요?"
+              }
+            },
+            {
+              "id": "l97-c1-t2",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "This is off to a great start! What if we tried shortening the top section?",
+              "spokenText": "This is off to a great start! What if we tried shortening the top section?",
+              "highlights": [
+                "This is off to a great start! What if we tried shortening the top section?"
+              ],
+              "meaning": {
+                "en": "This is off to a great start! What if we tried shortening the top section?",
+                "ja": "すごくいい滑り出しだね！冒頭の部分をもう少し短くしてみるのはどう？",
+                "ne": "सुरुवात एकदमै राम्रो छ! माथिल्लो भागलाई अलि छोटो बनाइहेर्दा कसो होला?",
+                "zh": "开头底子非常棒！要是我们试着把最上面那段缩短一点会怎样？",
+                "ko": "출발이 정말 좋네요! 맨 위 섹션을 조금 줄여 보면 어떨까요?"
+              }
+            },
+            {
+              "id": "l97-c1-t3",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Good point, I hadn't looked at it from that angle.",
+              "spokenText": "Good point, I hadn't looked at it from that angle.",
+              "highlights": [
+                "Good point, I hadn't looked at it from that angle."
+              ],
+              "meaning": {
+                "en": "Good point, I hadn't looked at it from that angle.",
+                "ja": "たしかに、その視点からは見られてなかったよ。",
+                "ne": "सही कुरा हो, मैले त्यो कोणबाट त सोचेकै रहेनछु।",
+                "zh": "说得对，我之前还真没从那个角度想过。",
+                "ko": "좋은 지적이네요, 그 관점에서는 미처 생각 못 해 봤어요."
+              }
+            },
+            {
+              "id": "l97-c1-t4",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Yeah, moving the signup button higher will hook readers right away!",
+              "spokenText": "Yeah, moving the signup button higher will hook readers right away!",
+              "highlights": [],
+              "meaning": {
+                "en": "Yeah, moving the signup button higher will hook readers right away!",
+                "ja": "うん、登録ボタンをもっと上に置けば読者の目をすぐ引けると思うよ！",
+                "ne": "अँ, साइनअप बटन माथि सार्दा पाठकको ध्यान तुरुन्तै तानिन्छ नि!",
+                "zh": "对呀，把注册按钮往上挪，一下子就能抓住读者眼球！",
+                "ko": "맞아요, 가입 버튼을 위쪽으로 올리면 읽는 사람 시선을 바로 끌 수 있을 거예요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Clearing the Air After a Misunderstanding",
+        "ja": "会議のあとの行き違いや誤解を温かく解く",
+        "ne": "मिटिङपछिको असमझदारी मेटेर मन सफा पार्ने",
+        "zh": "在会议分歧后主动破冰化解误会",
+        "ko": "회의 후 엇갈린 오해를 부드럽게 풀기"
+      },
+      "shortTitle": {
+        "en": "Clearing the Air",
+        "ja": "行き違いの解消",
+        "ne": "असमझदारी हटाउने",
+        "zh": "破冰化解误会",
+        "ko": "오해 부드럽게 풀기"
+      },
+      "lead": {
+        "en": "Reset warmth after a tense moment using blame-free phrasing like 'wires got crossed', check shared goals, and leave aligned.",
+        "ja": "少しピリピリした場面のあとに「話が行き違ったみたい」と誰も責めずに切り出し、目的をすり合わせてスッキリ前向きに終える言い方を身につけましょう。",
+        "ne": "तनावपूर्ण क्षणपछि कसैलाई दोष नदिई कुरा प्रस्ट पार्न, साझा लक्ष्य बुझ्न र समझदारीका साथ संवाद टुंग्याउन सिक्नुहोस्।",
+        "zh": "学会在气氛紧绷后用不指责任何人的表达主动破冰，重新对齐目标并温暖收尾。",
+        "ko": "긴장감이 돌았던 회의 뒤에 누구도 탓하지 않는 표현으로 먼저 말을 꺼내고, 목표를 다시 맞춰 기분 좋게 마무리하는 법을 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "opinion-table-chat",
+      "phraseSceneCaption": {
+        "en": "Checking in one-on-one after a fast meeting to clear the air and align on realistic QA timing.",
+        "ja": "慌ただしい会議のあとに1対1で声をかけ、行き違いを解いて無理のないスケジュールに揃え直す場面です。",
+        "ne": "हतास मिटिङपछि भेटेर मनको अलमल हटाउँदै कामको समयसीमामा एकमत हुँदै।",
+        "zh": "散会后单独找同事破冰沟通，解开误会并敲定合理的测试排期。",
+        "ko": "바쁜 회의 직후 따로 만나 오해를 풀고 현실적인 테스트 일정으로 방향을 맞추는 장면이에요."
+      },
+      "phraseSeed": 972,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l97-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l97-cl-5",
+              "situation": {
+                "en": "Opening a repair chat without blame",
+                "ja": "誰も責めずに空気をほぐして誤解・行き違いを解く",
+                "ne": "कसैलाई दोष नलगाई मन सफा पार्ने कुरा थाल्दा",
+                "zh": "不带指责地主动破冰化解误会",
+                "ko": "누구도 탓하지 않고 오해를 푸는 대화 열기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You reach out",
+                "ja": "あなたの切り出し",
+                "ne": "तपाईंको सुरुवात",
+                "zh": "你主动破冰",
+                "ko": "먼저 말 꺼내기"
+              },
+              "replyRole": {
+                "en": "Warm response",
+                "ja": "相手の返し",
+                "ne": "अर्कोको जवाफ",
+                "zh": "对方回应",
+                "ko": "상대방 반응"
+              },
+              "prompts": [
+                {
+                  "id": "l97-p-7",
+                  "en": "Hey, I wanted to clear the air after this morning's meeting.",
+                  "spokenText": "Hey, I wanted to clear the air after this morning's meeting.",
+                  "tag": {
+                    "en": "Warm opener",
+                    "ja": "穏やかな前置き",
+                    "ne": "न्यानो सुरुवात",
+                    "zh": "善意开场",
+                    "ko": "부드러운 시작"
+                  },
+                  "meaning": {
+                    "en": "Opening a repair chat without blame",
+                    "ja": "お疲れさま、今朝の会議のあと少し気になっていて、わだかまりを解いておきたくて。",
+                    "ne": "हे, आज बिहानको मिटिङपछिको सानो अस्पष्टता मेटेर मन सफा गरौँ कि भनेर।",
+                    "zh": "嗨，上午开完会我想找你把话说开、消除一下误会。",
+                    "ko": "안녕하세요, 오늘 아침 회의 끝나고 혹시 오해가 남았을까 봐 이야기 나누고 싶었어요."
+                  }
+                },
+                {
+                  "id": "l97-p-8",
+                  "en": "I think wires got crossed earlier - my goal wasn't to rush your team.",
+                  "spokenText": "I think wires got crossed earlier, my goal wasn't to rush your team.",
+                  "tag": {
+                    "en": "Blame-free",
+                    "ja": "中立表現",
+                    "ne": "दोषरहित",
+                    "zh": "不指责对方",
+                    "ko": "중립적 표현"
+                  },
+                  "meaning": {
+                    "en": "Opening a repair chat without blame",
+                    "ja": "さっき少し話が行き違ってしまったようなのですが、そちらのチームを急かすつもりは全くなかったんです。",
+                    "ne": "अघि हाम्रो कुरामा अलि अलमल भयो जस्तो छ - तपाईंको टिमलाई हतार लगाउने मेरो उद्देश्य थिएन।",
+                    "zh": "刚才咱们可能沟通有点岔了 - 我完全不是想催你们团队。",
+                    "ko": "아까 소통이 살짝 엇갈린 것 같은데요, 그쪽 팀을 재촉하려는 의도는 전혀 아니었어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l97-r-10",
+                  "en": "I appreciate you saying that - let's talk it through.",
+                  "spokenText": "I appreciate you saying that, let's talk it through.",
+                  "tag": {
+                    "en": "Open reply",
+                    "ja": "感謝して対話",
+                    "ne": "सकारात्मक",
+                    "zh": "顺势聊开",
+                    "ko": "고맙게 받기"
+                  },
+                  "meaning": {
+                    "en": "Opening a repair chat without blame",
+                    "ja": "そう言ってくれてありがとう。ぜひちゃんとすり合わせよう。",
+                    "ne": "तपाईंले यसो भनिदिनुभएकोमा खुसी लाग्यो - आउनुस् मजाले कुरा गरेर प्रस्ट पारौँ।",
+                    "zh": "很感谢你主动这么说 - 咱们好好把这件事聊透吧。",
+                    "ko": "그렇게 먼저 말씀해 주셔서 고마워요. 같이 차근차근 이야기 나눠 봐요."
+                  }
+                },
+                {
+                  "id": "l97-r-11",
+                  "en": "Thanks for saying that - I worried we were cutting QA short.",
+                  "spokenText": "Thanks for saying that, I worried we were cutting Q A short.",
+                  "tag": {
+                    "en": "Honest share",
+                    "ja": "懸念の共有",
+                    "ne": "चिन्ता खुलाउँदा",
+                    "zh": "坦诚担忧",
+                    "ko": "속내 공유"
+                  },
+                  "meaning": {
+                    "en": "Opening a repair chat without blame",
+                    "ja": "言ってくれてありがとう。QAテストの時間が削られるのかと心配になってしまって。",
+                    "ne": "त्यसो भनिदिनुभएकोमा धन्यवाद - QA को समय कम हुन्छ कि भन्ने चिन्ता लागेको थियो।",
+                    "zh": "谢谢你主动说明 - 我刚才正担心测试时间会被压缩呢。",
+                    "ko": "그렇게 말해 줘서 고마워요. QA 테스트 시간이 줄어들까 봐 걱정됐거든요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "'Clear the air' signals goodwill right away, and neutral 'wires got crossed' phrasing removes blame from both sides.",
+                "ja": "\"clear the air\"（わだかまりを解く）と中立な \"wires got crossed\"（話が行き違った）を使うと、誰も悪者にせず空気がリセットできます。",
+                "ne": "'clear the air' ले सद्भाव देखाउँछ र 'wires got crossed' ले कसैलाई दोष नदिई तनाव मेटाउँछ।",
+                "zh": "用 clear the air 传递善意，再用中立的 wires got crossed 表示沟通岔了，不指责任何人就能迅速融冰。",
+                "ko": "'clear the air'로 호의를 전하고 중립적인 'wires got crossed'로 표현하면 누구도 탓하지 않고 긴장을 바로 풀 수 있어요."
+              }
+            },
+            {
+              "id": "l97-cl-6",
+              "situation": {
+                "en": "Checking alignment on shared goals & deadlines",
+                "ja": "目的と締め切りをすり合わせて全員の認識を揃える",
+                "ne": "साझा लक्ष्य र म्यादबारे बुझाइ एउटै बनाउँदा",
+                "zh": "对齐共同目标和合理截止时间",
+                "ko": "공통 목표와 현실적인 마감 기한 맞추기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You align",
+                "ja": "認識合わせ",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你对齐目标",
+                "ko": "목표 조율"
+              },
+              "replyRole": {
+                "en": "Team reply",
+                "ja": "相手の返し",
+                "ne": "अर्कोको जवाफ",
+                "zh": "对方回应",
+                "ko": "상대방 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l97-p-9",
+                  "en": "Help me understand the goal here - are we optimizing for speed or detail?",
+                  "spokenText": "Help me understand the goal here, are we optimizing for speed or detail?",
+                  "tag": {
+                    "en": "Curious check",
+                    "ja": "目的を確認",
+                    "ne": "लक्ष्य बुझ्दा",
+                    "zh": "好奇确认",
+                    "ko": "목표 확인"
+                  },
+                  "meaning": {
+                    "en": "Checking alignment on shared goals & deadlines",
+                    "ja": "ここでの狙いを整理させてください。今回はスピード重視ですか、それとも細部の網羅性重視ですか？",
+                    "ne": "यहाँको मुख्य लक्ष्य बुझ्न मलाई सघाउनुस् न - हामी गतिको लागि अप्टिमाइज गर्दैछौं कि विस्तृत विवरणको लागि?",
+                    "zh": "帮我理清一下这里的目标 - 我们目前是优先求快，还是求细节完整？",
+                    "ko": "여기 목표를 제가 정확히 이해하고 싶어서요. 지금은 속도에 초점을 맞추는 건가요, 아니면 디테일에 맞추는 건가요?"
+                  }
+                },
+                {
+                  "id": "l97-p-10",
+                  "en": "Just want to make sure we're on the same page before Friday's deadline.",
+                  "spokenText": "Just want to make sure we're on the same page before Friday's deadline.",
+                  "tag": {
+                    "en": "Confirm plan",
+                    "ja": "認識の最終確認",
+                    "ne": "पक्का गर्दा",
+                    "zh": "最后对齐",
+                    "ko": "사전 재확인"
+                  },
+                  "meaning": {
+                    "en": "Checking alignment on shared goals & deadlines",
+                    "ja": "金曜の締め切りを迎える前に、お互いの認識が揃っているかだけ確認しておきたいです。",
+                    "ne": "शुक्रबारको म्यादअघि हामी दुवैको बुझाइ एउटै छ भनी पक्का गर्न मात्र खोजेको हुँ।",
+                    "zh": "只是想在周五截止日期前确认一下咱们两边的理解完全一致。",
+                    "ko": "금요일 마감 전에 우리 둘 다 같은 방향으로 이해하고 있는지 확인해 두고 싶어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l97-r-12",
+                  "en": "Detail definitely matters more - let's push the deadline to Monday.",
+                  "spokenText": "Detail definitely matters more, let's push the deadline to Monday.",
+                  "meaning": {
+                    "en": "Checking alignment on shared goals & deadlines",
+                    "ja": "間違いなく品質と細部だね。締め切りを月曜に延ばそう。",
+                    "ne": "विस्तृत विवरण नै पक्कै महत्त्वपूर्ण छ - म्यादलाई सोमबार सारौँ है।",
+                    "zh": "细节肯定更重要 - 咱们把截止日推到周一吧。",
+                    "ko": "확실히 디테일이 더 중요해요. 마감을 월요일로 미루죠."
+                  }
+                },
+                {
+                  "id": "l97-r-13",
+                  "en": "Totally fair - Monday gives QA clean breathing room.",
+                  "spokenText": "Totally fair, Monday gives Q A clean breathing room.",
+                  "meaning": {
+                    "en": "Checking alignment on shared goals & deadlines",
+                    "ja": "もっともだよ。月曜ならQAテストにも余裕ができるね。",
+                    "ne": "एकदम जायज - सोमबार राख्दा QA लाई काम गर्ने राम्रो समय मिल्छ।",
+                    "zh": "完全合理 - 放到周一，测试组就有充裕的时间了。",
+                    "ko": "충분히 그럴 만해요. 월요일이면 QA도 여유 있게 볼 수 있겠네요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking a curious question instead of saying \"That doesn't make sense\" prevents second-round mix-ups before a busy deadline.",
+                "ja": "「それおかしいのでは」と否定する代わりに関心を持って質問すると、締め切り前の再度のすれ違いをスマートに防げます。",
+                "ne": "\"यो मिलेन\" भन्नुको सट्टा जिज्ञासु भएर लक्ष्य सोध्दा म्याद नजिकिँदा फेरि अलमल हुँदैन।",
+                "zh": "用好奇请教代替生硬质疑，能在截止日前一次对齐，避免二次返工。",
+                "ko": "'말이 안 돼요'라고 반박하는 대신 궁금증을 담아 질문하면 마감 직전에 다시 엇갈리는 일을 막을 수 있어요."
+              }
+            },
+            {
+              "id": "l97-cl-7",
+              "situation": {
+                "en": "Wrapping up a feedback or repair chat warmly",
+                "ja": "フィードバックや誤解消の話し合いを前向きに締める",
+                "ne": "असमझदारी मेटाउने कुरालाई न्यानो ढंगले टुंग्याउँदा",
+                "zh": "温暖正向地结束反馈或破冰对话",
+                "ko": "피드백이나 오해 해소 대화를 기분 좋게 마무리하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Teammate closes",
+                "ja": "相手の一言",
+                "ne": "सहकर्मीको भनाइ",
+                "zh": "对方收尾",
+                "ko": "동료 마무리"
+              },
+              "replyRole": {
+                "en": "Your warm close",
+                "ja": "あなたの締め",
+                "ne": "तपाईंको न्यानो बिदाइ",
+                "zh": "你的正向回应",
+                "ko": "따뜻한 마무리"
+              },
+              "prompts": [
+                {
+                  "id": "l97-p-11",
+                  "en": "Sounds like a solid plan - thanks again for looping back with me.",
+                  "spokenText": "Sounds like a solid plan, thanks again for looping back with me.",
+                  "meaning": {
+                    "en": "Wrapping up a feedback or repair chat warmly",
+                    "ja": "すごくいい計画だね。改めて声をかけてくれて本当にありがとう。",
+                    "ne": "एकदम बलियो योजना सुनियो - मसँग फेरि कुरा राख्नुभएकोमा धन्यवाद।",
+                    "zh": "听起来计划很稳妥 - 再次谢谢你专门来跟我沟通。",
+                    "ko": "탄탄한 계획이네요. 다시 이야기 꺼내 주셔서 정말 고마워요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l97-r-14",
+                  "en": "Glad we talked this through - feel way more aligned now.",
+                  "spokenText": "Glad we talked this through, feel way more aligned now.",
+                  "tag": {
+                    "en": "Warm close",
+                    "ja": "前向きな締め",
+                    "ne": "सकारात्मक अन्त्य",
+                    "zh": "默契收尾",
+                    "ko": "기분 좋은 마무리"
+                  },
+                  "meaning": {
+                    "en": "Wrapping up a feedback or repair chat warmly",
+                    "ja": "じっくり話せてよかったです。すごく認識が揃ってすっきりしました。",
+                    "ne": "यो कुरा आपसमा बसेर प्रस्ट पार्न पाएकोमा खुसी लाग्यो - अब हाम्रो बुझाइ निकै मिल्यो।",
+                    "zh": "真高兴咱们把这事聊透了 - 现在感觉方向一致多了。",
+                    "ko": "이렇게 터놓고 이야기 나누니 정말 좋네요. 방향이 훨씬 명확해진 느낌이에요."
+                  }
+                },
+                {
+                  "id": "l97-r-15",
+                  "en": "Anytime! Shoot me a ping if anything else pops up before Monday.",
+                  "spokenText": "Anytime! Shoot me a ping if anything else pops up before Monday.",
+                  "tag": {
+                    "en": "Stay open",
+                    "ja": "いつでも連絡OK",
+                    "ne": "सहयोगी भाव",
+                    "zh": "保持沟通",
+                    "ko": "열린 협업"
+                  },
+                  "meaning": {
+                    "en": "Wrapping up a feedback or repair chat warmly",
+                    "ja": "いつでもどうぞ！月曜までにほかにも何かあれば気軽に連絡してね。",
+                    "ne": "जहिले पनि! सोमबारअघि अरू केही पर्यो भने तुरुन्तै म्यासेज गर्नुस् है।",
+                    "zh": "随时客气！周一前要是有别的状况随时敲我。",
+                    "ko": "언제든지요! 월요일 전에 다른 이슈 생기면 편하게 핑 주세요."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l97-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "After the Sync: Emma & Jisoo Clear the Air",
+            "ja": "会議のあと：エマとジスが行き違いを解く",
+            "ne": "मिटिङपछि: एमा र जिसू मन माझ्दा",
+            "zh": "会后破冰：艾玛与智秀消除误会",
+            "ko": "회의 직후: 엠마와 지수가 오해 풀기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "An hour later right after a tense team meeting about that same launch email schedule. Emma walks over to Jisoo's desk to clear the air and agree on a realistic Monday deadline.",
+            "ja": "1時間後、同じローンチメールの配信日程で少し気まずくなったチーム会議のあと。エマがジスのデスクへ歩み寄り、誤解を解いて無理のない月曜の締め切りに合意します。",
+            "ne": "एक घण्टापछि, त्यही लन्च इमेलको समयसीमाबारे तनावपूर्ण बनेको टिम मिटिङलगत्तै। एमा जिसूको डेस्कमा आएर मन माझ्छिन् र सोमबारको व्यावहारिक म्यादमा सहमति हुन्छ।",
+            "zh": "一小时后，就在那场围绕上线邮件排期气氛紧绷的团队会议刚散会时。艾玛走到智秀工位旁主动破冰化解误会，两人商定把日期调到周一。",
+            "ko": "한 시간 뒤, 같은 출시 이메일 일정을 두고 살짝 긴장감이 돌았던 팀 회의 직후. 엠마가 지수 자리로 와 오해를 풀고 현실적인 월요일 마감에 합의합니다."
+          },
+          "turns": [
+            {
+              "id": "l97-c2-t1",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Wanted to clear the air - I think wires got crossed earlier.",
+              "spokenText": "Wanted to clear the air, I think wires got crossed earlier.",
+              "highlights": [
+                "clear the air",
+                "I think wires got crossed earlier"
+              ],
+              "meaning": {
+                "en": "Wanted to clear the air - I think wires got crossed earlier.",
+                "ja": "ちょっと誤解を解いておきたくて。さっきは少し話が行き違っちゃったみたいなんだ。",
+                "ne": "मन सफा गरौँ कि भनेर - अघि हाम्रो कुरामा अलि अलमल भयो जस्तो छ।",
+                "zh": "想找你把话说开 - 刚才咱们可能沟通有点岔了。",
+                "ko": "혹시 오해가 있었을까 봐요. 아까 소통이 살짝 엇갈린 것 같아요."
+              }
+            },
+            {
+              "id": "l97-c2-t2",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Appreciate that! I worried Friday's deadline would cut QA too short.",
+              "spokenText": "Appreciate that! I worried Friday's deadline would cut Q A too short.",
+              "highlights": [
+                "deadline"
+              ],
+              "meaning": {
+                "en": "Appreciate that! I worried Friday's deadline would cut QA too short.",
+                "ja": "言ってくれてありがとう！金曜締め切りだとQAテストの時間が足りなくなるか心配で。",
+                "ne": "भनिदिनुभएकोमा धन्यवाद! शुक्रबारकै म्याद राख्दा QA परीक्षणको समय अपुग हुन्छ कि भन्ने चिन्ता थियो।",
+                "zh": "谢谢你主动说！我刚才主要是担心周五截止会把测试时间压得太短。",
+                "ko": "그렇게 말씀해 주셔서 고마워요! 금요일 마감이면 QA 테스트 시간이 너무 부족할까 봐 걱정됐거든요."
+              }
+            },
+            {
+              "id": "l97-c2-t3",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Totally fair - let's push the launch email to Monday instead.",
+              "spokenText": "Totally fair, let's push the launch email to Monday instead.",
+              "highlights": [],
+              "meaning": {
+                "en": "Totally fair - let's push the launch email to Monday instead.",
+                "ja": "もっともだよ。代わりにローンチメールの配信を月曜に延ばそう。",
+                "ne": "एकदम जायज कुरा हो - बरु लन्च इमेललाई सोमबार सारौँ न त।",
+                "zh": "完全理解 - 那咱们把上线邮件推到周一发吧。",
+                "ko": "충분히 그럴 만해요. 대신 출시 이메일 발송을 월요일로 미루죠."
+              }
+            },
+            {
+              "id": "l97-c2-t4",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Awesome. Glad we talked this through - feel way more aligned now.",
+              "spokenText": "Awesome. Glad we talked this through, feel way more aligned now.",
+              "highlights": [
+                "Glad we talked this through - feel way more aligned now."
+              ],
+              "meaning": {
+                "en": "Awesome. Glad we talked this through - feel way more aligned now.",
+                "ja": "助かる！ちゃんと話せてよかった、すごく認識が揃ってすっきりしたよ。",
+                "ne": "गज्जब। आपसमा कुरा प्रस्ट पार्न पाएकोमा खुसी लाग्यो - अब बुझाइ निकै मिल्यो।",
+                "zh": "太好了。真高兴咱们把这事聊透了 - 现在感觉方向一致多了。",
+                "ko": "다행이네요. 이렇게 터놓고 이야기 나누니 정말 좋네요, 방향이 훨씬 명확해졌어요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l97-p-1",
+      "en": "Could you take a look and tell me if anything feels off?",
+      "spokenText": "Could you take a look and tell me if anything feels off?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Happy to! Anything specific you want me to focus on?",
+        "spokenText": "Happy to! Anything specific you want me to focus on?"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "Asking a teammate to review your draft - Asking 'if anything feels off' invites honest notes much better than 'Is this good?'",
+        "ja": "下書きの確認をお願いし、重点ポイントをすり合わせる（「これ大丈夫？」より「違和感あるところない？」と聞くほうが、相手も率直な改善点を伝えやすくなります。）",
+        "ne": "ड्राफ्ट हेरिदिन सहकर्मीलाई अनुरोध गर्दा ('यो राम्रो छ?' भन्नुभन्दा 'केही नमिलेको जस्तो लाग्छ कि?' भनी सोध्दा स्पष्ट र उपयोगी सुझाव आउँछ।)",
+        "zh": "请同事帮忙审阅初稿并对齐重点（问“有没有哪里别扭”比问“这个写得好吗”更容易收获真诚有效的修改建议。）",
+        "ko": "동료에게 초안 검토를 부탁하고 중점 사항 확인하기 ('이거 괜찮아요?'보다 '어색한 부분이 있는지' 물어보면 상대가 훨씬 솔직하고 실질적인 의견을 주기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Asking a teammate to review your draft",
+        "ja": "ちょっと見てみて、違和感があるところがないか教えてもらえる？",
+        "ne": "यसमा एकपटक नजर लगाएर केही अलि नमिलेको जस्तो लाग्छ कि भनिदिनुहुन्छ?",
+        "zh": "能帮我看一眼，说说有没有哪里觉得不太对劲吗？",
+        "ko": "이거 한번 보시고 어색하게 느껴지는 부분이 있는지 알려 주실래요?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 97,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l97-p-2",
+      "en": "Here's my first draft - open to any feedback before I send it.",
+      "spokenText": "Here's my first draft, open to any feedback before I send it.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Happy to! Anything specific you want me to focus on?",
+        "spokenText": "Happy to! Anything specific you want me to focus on?"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "Asking a teammate to review your draft - Asking 'if anything feels off' invites honest notes much better than 'Is this good?'",
+        "ja": "下書きの確認をお願いし、重点ポイントをすり合わせる（「これ大丈夫？」より「違和感あるところない？」と聞くほうが、相手も率直な改善点を伝えやすくなります。）",
+        "ne": "ड्राफ्ट हेरिदिन सहकर्मीलाई अनुरोध गर्दा ('यो राम्रो छ?' भन्नुभन्दा 'केही नमिलेको जस्तो लाग्छ कि?' भनी सोध्दा स्पष्ट र उपयोगी सुझाव आउँछ।)",
+        "zh": "请同事帮忙审阅初稿并对齐重点（问“有没有哪里别扭”比问“这个写得好吗”更容易收获真诚有效的修改建议。）",
+        "ko": "동료에게 초안 검토를 부탁하고 중점 사항 확인하기 ('이거 괜찮아요?'보다 '어색한 부분이 있는지' 물어보면 상대가 훨씬 솔직하고 실질적인 의견을 주기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Asking a teammate to review your draft",
+        "ja": "初稿を作ってみました。送る前に何でもフィードバックをもらえると嬉しいです。",
+        "ne": "यो मेरो पहिलो ड्राफ्ट हो - पठाउनुअघि कुनै पनि सुझाव खुला मनले स्वागत गर्छु।",
+        "zh": "这是我的初稿 - 发出去之前欢迎任何修改建议。",
+        "ko": "제가 쓴 초안이에요. 발송하기 전에 어떤 피드백이든 편하게 주시면 좋겠어요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 98,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l97-r-1",
+      "en": "Happy to! Anything specific you want me to focus on?",
+      "spokenText": "Happy to! Anything specific you want me to focus on?",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could you take a look and tell me if anything feels off?\" (Asking 'if anything feels off' invites honest notes much better than 'Is this good?')",
+        "ja": "「Could you take a look and tell me if anything feels off?」と言われたときの返事（「これ大丈夫？」より「違和感あるところない？」と聞くほうが、相手も率直な改善点を伝えやすくなります。）",
+        "ne": "\"Could you take a look and tell me if anything feels off?\" भन्दा फर्काउने जवाफ ('यो राम्रो छ?' भन्नुभन्दा 'केही नमिलेको जस्तो लाग्छ कि?' भनी सोध्दा स्पष्ट र उपयोगी सुझाव आउँछ।)",
+        "zh": "当对方说“Could you take a look and tell me if anything feels off?”时的回应（问“有没有哪里别扭”比问“这个写得好吗”更容易收获真诚有效的修改建议。）",
+        "ko": "\"Could you take a look and tell me if anything feels off?\"라고 말을 걸어왔을 때의 대답 ('이거 괜찮아요?'보다 '어색한 부분이 있는지' 물어보면 상대가 훨씬 솔직하고 실질적인 의견을 주기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Asking a teammate to review your draft",
+        "ja": "喜んで！特にどのあたりを重点的に見たらいいかな？",
+        "ne": "खुसीसाथ हेर्छु नि! मैले विशेष ध्यान दिनुपर्ने कुनै भाग छ कि?",
+        "zh": "没问题！有哪块是你特别想让我重点看的吗？",
+        "ko": "기꺼이요! 특별히 중점적으로 봐 드리면 좋을 부분이 있나요?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 99,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l97-r-2",
+      "en": "Sure, I'll check the flow and attention to detail right now.",
+      "spokenText": "Sure, I'll check the flow and attention to detail right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could you take a look and tell me if anything feels off?\" (Asking 'if anything feels off' invites honest notes much better than 'Is this good?')",
+        "ja": "「Could you take a look and tell me if anything feels off?」と言われたときの返事（「これ大丈夫？」より「違和感あるところない？」と聞くほうが、相手も率直な改善点を伝えやすくなります。）",
+        "ne": "\"Could you take a look and tell me if anything feels off?\" भन्दा फर्काउने जवाफ ('यो राम्रो छ?' भन्नुभन्दा 'केही नमिलेको जस्तो लाग्छ कि?' भनी सोध्दा स्पष्ट र उपयोगी सुझाव आउँछ।)",
+        "zh": "当对方说“Could you take a look and tell me if anything feels off?”时的回应（问“有没有哪里别扭”比问“这个写得好吗”更容易收获真诚有效的修改建议。）",
+        "ko": "\"Could you take a look and tell me if anything feels off?\"라고 말을 걸어왔을 때의 대답 ('이거 괜찮아요?'보다 '어색한 부분이 있는지' 물어보면 상대가 훨씬 솔직하고 실질적인 의견을 주기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Asking a teammate to review your draft",
+        "ja": "いいよ、全体の流れと細かい部分まで今すぐチェックするね。",
+        "ne": "हुन्छ, म अहिल्यै यसको प्रवाह र सूक्ष्म कुराहरू हेरिदिन्छु।",
+        "zh": "好呀，我现在就帮你看看行文流畅度和细节。",
+        "ko": "네, 지금 바로 전체 흐름이랑 세세한 부분까지 살펴볼게요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 100,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l97-p-3",
+      "en": "Are you open to a quick piece of feedback on the draft?",
+      "spokenText": "Are you open to a quick piece of feedback on the draft?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, definitely - what jumped out at you?",
+        "spokenText": "Yeah, definitely, what jumped out at you?"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "Checking in warmly before offering feedback - Getting a quick 'yes' first makes your teammate eager to hear your note.",
+        "ja": "修正案を伝える前の「1点フィードバックいい？」と快い返し（いきなりダメ出しせず一言断りを入れるだけで、相手がぐっと前向きに耳を傾けてくれます。）",
+        "ne": "सुझाव दिनुअघि अनुमति माग्दा र खुसीसाथ स्वागत गर्दा (सिधै गल्ती औँल्याउनुभन्दा पहिले अनुमति माग्दा सहकर्मीले खुसीसाथ सुझाव सुन्छन्।)",
+        "zh": "提意见前先礼貌征询意愿并大方欢迎（先礼貌问一句再给建议，对方完全不会产生防备心理。）",
+        "ko": "피드백을 건네기 전 먼저 의사 묻기와 흔쾌히 환영하기 (바로 지적하기보다 먼저 가볍게 물어보면 상대방이 훨씬 열린 마음으로 의견을 들어요.)"
+      },
+      "meaning": {
+        "en": "Checking in warmly before offering feedback",
+        "ja": "下書きについて、1点だけちょっとしたフィードバックをお伝えしてもいい？",
+        "ne": "यो ड्राफ्टमा एउटा सानो सुझाव दिन मिल्छ होला?",
+        "zh": "关于这份初稿，方便听我提一个小反馈吗？",
+        "ko": "초안에 대해 짧은 피드백 하나 드려도 괜찮을까요?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-r-3",
+      "en": "Yeah, definitely - what jumped out at you?",
+      "spokenText": "Yeah, definitely, what jumped out at you?",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are you open to a quick piece of feedback on the draft?\" (Getting a quick 'yes' first makes your teammate eager to hear your note.)",
+        "ja": "「Are you open to a quick piece of feedback on the draft?」と言われたときの返事（いきなりダメ出しせず一言断りを入れるだけで、相手がぐっと前向きに耳を傾けてくれます。）",
+        "ne": "\"Are you open to a quick piece of feedback on the draft?\" भन्दा फर्काउने जवाफ (सिधै गल्ती औँल्याउनुभन्दा पहिले अनुमति माग्दा सहकर्मीले खुसीसाथ सुझाव सुन्छन्।)",
+        "zh": "当对方说“Are you open to a quick piece of feedback on the draft?”时的回应（先礼貌问一句再给建议，对方完全不会产生防备心理。）",
+        "ko": "\"Are you open to a quick piece of feedback on the draft?\"라고 말을 걸어왔을 때의 대답 (바로 지적하기보다 먼저 가볍게 물어보면 상대방이 훨씬 열린 마음으로 의견을 들어요.)"
+      },
+      "meaning": {
+        "en": "Checking in warmly before offering feedback",
+        "ja": "うん、ぜひぜひ！どのあたりが気になった？",
+        "ne": "अँ, पक्कै भन्नुस् न - तपाईंलाई कुन कुराले ध्यान तान्यो?",
+        "zh": "当然可以呀 - 你第一眼注意到哪里了？",
+        "ko": "네, 물론이죠! 어떤 부분이 눈에 띄셨나요?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-r-4",
+      "en": "Always! Please be honest, I'd rather catch it now.",
+      "spokenText": "Always! Please be honest, I'd rather catch it now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are you open to a quick piece of feedback on the draft?\" (Getting a quick 'yes' first makes your teammate eager to hear your note.)",
+        "ja": "「Are you open to a quick piece of feedback on the draft?」と言われたときの返事（いきなりダメ出しせず一言断りを入れるだけで、相手がぐっと前向きに耳を傾けてくれます。）",
+        "ne": "\"Are you open to a quick piece of feedback on the draft?\" भन्दा फर्काउने जवाफ (सिधै गल्ती औँल्याउनुभन्दा पहिले अनुमति माग्दा सहकर्मीले खुसीसाथ सुझाव सुन्छन्।)",
+        "zh": "当对方说“Are you open to a quick piece of feedback on the draft?”时的回应（先礼貌问一句再给建议，对方完全不会产生防备心理。）",
+        "ko": "\"Are you open to a quick piece of feedback on the draft?\"라고 말을 걸어왔을 때의 대답 (바로 지적하기보다 먼저 가볍게 물어보면 상대방이 훨씬 열린 마음으로 의견을 들어요.)"
+      },
+      "meaning": {
+        "en": "Checking in warmly before offering feedback",
+        "ja": "いつでも歓迎だよ！遠慮なく正直に教えて、今のうちに直しておきたいから。",
+        "ne": "सधैँ स्वागत छ! कृपया खुलस्त भन्नुस्, बरु अहिल्यै सुधार्न पाए राम्रो हुन्छ।",
+        "zh": "随时欢迎！请直说，我宁愿现在就改好。",
+        "ko": "언제든 환영이에요! 지금 바로 고칠 수 있게 솔직하게 말씀해 주세요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-p-4",
+      "en": "This is off to a great start! What if we tried shortening the top section?",
+      "spokenText": "This is off to a great start! What if we tried shortening the top section?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good point, I hadn't looked at it from that angle.",
+        "spokenText": "Good point, I hadn't looked at it from that angle."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "Suggesting edits warmly & taking critique without defensiveness - Workplace suggestions often arrive as soft questions like \"What if we tried...\" or \"Have you considered...\". Treat them as polite requests unless there is a real trade-off to flag.",
+        "ja": "建設的な修正提案と、身構えない素直な受け止め方（職場の修正要望は \"What if we tried...\" のような柔らかい質問の形で届くことが多いです。特別な懸念がなければ丁寧な修正依頼として素直に反映すると仕事が気持ちよく進みます。）",
+        "ne": "सहयोगात्मक सुधार सुझाव र प्रतिरक्षात्मक नभई स्वीकारोक्ति (अफिसमा सुधारका सुझाव प्रायः \"What if we tried...\" जस्ता नरम प्रश्नमा आउँछन्। खास समस्या नभए त्यसलाई विनम्र आग्रह मानेर सुधार गर्दा काम सहजै अघि बढ्छ।)",
+        "zh": "温和提出修改建议与坦然大方地接纳（职场修改意见常包装在 \"What if we tried...\" 这类温和提问里。只要没有实际风险，就当作礼貌修改要求落实，既显大度又推进高效。）",
+        "ko": "부드러운 수정 제안과 방어적이지 않은 피드백 수용 (직장에서 수정 요청은 \"What if we tried...\" 같은 부드러운 질문형으로 자주 와요. 특별한 부작용이 없다면 정중한 수정 요청으로 받아들이고 바로 손보는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Suggesting edits warmly & taking critique without defensiveness",
+        "ja": "すごくいい滑り出しですね！冒頭の部分を少し短くしてみるのはどうでしょうか？",
+        "ne": "सुरुवात एकदमै राम्रो छ! माथिल्लो भागलाई अलि छोटो बनाइहेर्दा कसो होला?",
+        "zh": "开头底子打得非常棒！要是我们试着把最上面那段缩短一点会怎样？",
+        "ko": "출발이 정말 좋네요! 맨 위 섹션을 조금 줄여보면 어떨까요?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 104,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-p-5",
+      "en": "Love the structure overall - one thing that might make this even clearer is...",
+      "spokenText": "Love the structure overall, one thing that might make this even clearer is...",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good point, I hadn't looked at it from that angle.",
+        "spokenText": "Good point, I hadn't looked at it from that angle."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "Suggesting edits warmly & taking critique without defensiveness - Workplace suggestions often arrive as soft questions like \"What if we tried...\" or \"Have you considered...\". Treat them as polite requests unless there is a real trade-off to flag.",
+        "ja": "建設的な修正提案と、身構えない素直な受け止め方（職場の修正要望は \"What if we tried...\" のような柔らかい質問の形で届くことが多いです。特別な懸念がなければ丁寧な修正依頼として素直に反映すると仕事が気持ちよく進みます。）",
+        "ne": "सहयोगात्मक सुधार सुझाव र प्रतिरक्षात्मक नभई स्वीकारोक्ति (अफिसमा सुधारका सुझाव प्रायः \"What if we tried...\" जस्ता नरम प्रश्नमा आउँछन्। खास समस्या नभए त्यसलाई विनम्र आग्रह मानेर सुधार गर्दा काम सहजै अघि बढ्छ।)",
+        "zh": "温和提出修改建议与坦然大方地接纳（职场修改意见常包装在 \"What if we tried...\" 这类温和提问里。只要没有实际风险，就当作礼貌修改要求落实，既显大度又推进高效。）",
+        "ko": "부드러운 수정 제안과 방어적이지 않은 피드백 수용 (직장에서 수정 요청은 \"What if we tried...\" 같은 부드러운 질문형으로 자주 와요. 특별한 부작용이 없다면 정중한 수정 요청으로 받아들이고 바로 손보는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Suggesting edits warmly & taking critique without defensiveness",
+        "ja": "全体の構成すごくいいね！ここをさらに分かりやすくできそうな点として思ったのは…",
+        "ne": "समग्र ढाँचा एकदम मन पर्यो - यसलाई अझ स्पष्ट बनाउन सक्ने एउटा कुरा के हुन सक्छ भने...",
+        "zh": "整体框架很棒！我觉得有一点可以让表达更清楚，就是……",
+        "ko": "전체 구성이 정말 좋네요! 여기를 한층 더 명확하게 만들어 줄 수 있을 것 같은 점이 하나 있는데요..."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 105,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-r-5",
+      "en": "Good point, I hadn't looked at it from that angle.",
+      "spokenText": "Good point, I hadn't looked at it from that angle.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "When someone says \"This is off to a great start! What if we tried shortening the top section?\" (Workplace suggestions often arrive as soft questions like \"What if we tried...\" or \"Have you considered...\". Treat them as polite requests unless there is a real trade-off to flag.)",
+        "ja": "「This is off to a great start! What if we tried shortening the top section?」と言われたときの返事（職場の修正要望は \"What if we tried...\" のような柔らかい質問の形で届くことが多いです。特別な懸念がなければ丁寧な修正依頼として素直に反映すると仕事が気持ちよく進みます。）",
+        "ne": "\"This is off to a great start! What if we tried shortening the top section?\" भन्दा फर्काउने जवाफ (अफिसमा सुधारका सुझाव प्रायः \"What if we tried...\" जस्ता नरम प्रश्नमा आउँछन्। खास समस्या नभए त्यसलाई विनम्र आग्रह मानेर सुधार गर्दा काम सहजै अघि बढ्छ।)",
+        "zh": "当对方说“This is off to a great start! What if we tried shortening the top section?”时的回应（职场修改意见常包装在 \"What if we tried...\" 这类温和提问里。只要没有实际风险，就当作礼貌修改要求落实，既显大度又推进高效。）",
+        "ko": "\"This is off to a great start! What if we tried shortening the top section?\"라고 말을 걸어왔을 때의 대답 (직장에서 수정 요청은 \"What if we tried...\" 같은 부드러운 질문형으로 자주 와요. 특별한 부작용이 없다면 정중한 수정 요청으로 받아들이고 바로 손보는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Suggesting edits warmly & taking critique without defensiveness",
+        "ja": "たしかに、その視点からは見られていませんでした。",
+        "ne": "सही कुरा हो, मैले त्यो कोणबाट त हेरेकै रहेनछु।",
+        "zh": "说得对，我之前还真没从那个角度想过。",
+        "ko": "좋은 지적이네요, 그 관점에서는 미처 생각 못 해봤어요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 106,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-r-6",
+      "en": "That makes total sense, let me tighten that up.",
+      "spokenText": "That makes total sense, let me tighten that up.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "When someone says \"This is off to a great start! What if we tried shortening the top section?\" (Workplace suggestions often arrive as soft questions like \"What if we tried...\" or \"Have you considered...\". Treat them as polite requests unless there is a real trade-off to flag.)",
+        "ja": "「This is off to a great start! What if we tried shortening the top section?」と言われたときの返事（職場の修正要望は \"What if we tried...\" のような柔らかい質問の形で届くことが多いです。特別な懸念がなければ丁寧な修正依頼として素直に反映すると仕事が気持ちよく進みます。）",
+        "ne": "\"This is off to a great start! What if we tried shortening the top section?\" भन्दा फर्काउने जवाफ (अफिसमा सुधारका सुझाव प्रायः \"What if we tried...\" जस्ता नरम प्रश्नमा आउँछन्। खास समस्या नभए त्यसलाई विनम्र आग्रह मानेर सुधार गर्दा काम सहजै अघि बढ्छ।)",
+        "zh": "当对方说“This is off to a great start! What if we tried shortening the top section?”时的回应（职场修改意见常包装在 \"What if we tried...\" 这类温和提问里。只要没有实际风险，就当作礼貌修改要求落实，既显大度又推进高效。）",
+        "ko": "\"This is off to a great start! What if we tried shortening the top section?\"라고 말을 걸어왔을 때의 대답 (직장에서 수정 요청은 \"What if we tried...\" 같은 부드러운 질문형으로 자주 와요. 특별한 부작용이 없다면 정중한 수정 요청으로 받아들이고 바로 손보는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Suggesting edits warmly & taking critique without defensiveness",
+        "ja": "すごく納得です、そこを引き締めておきますね。",
+        "ne": "एकदम सही कुरा हो, म त्यसलाई अझ छरितो बनाइहाल्छु।",
+        "zh": "太有道理了，我把那块再精简收紧一下。",
+        "ko": "완전 공감해요, 그 부분 더 간결하게 다듬어 볼게요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 107,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-r-7",
+      "en": "Thanks for flagging that - I'll rework section two today.",
+      "spokenText": "Thanks for flagging that, I'll rework section two today.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "When someone says \"This is off to a great start! What if we tried shortening the top section?\" (Workplace suggestions often arrive as soft questions like \"What if we tried...\" or \"Have you considered...\". Treat them as polite requests unless there is a real trade-off to flag.)",
+        "ja": "「This is off to a great start! What if we tried shortening the top section?」と言われたときの返事（職場の修正要望は \"What if we tried...\" のような柔らかい質問の形で届くことが多いです。特別な懸念がなければ丁寧な修正依頼として素直に反映すると仕事が気持ちよく進みます。）",
+        "ne": "\"This is off to a great start! What if we tried shortening the top section?\" भन्दा फर्काउने जवाफ (अफिसमा सुधारका सुझाव प्रायः \"What if we tried...\" जस्ता नरम प्रश्नमा आउँछन्। खास समस्या नभए त्यसलाई विनम्र आग्रह मानेर सुधार गर्दा काम सहजै अघि बढ्छ।)",
+        "zh": "当对方说“This is off to a great start! What if we tried shortening the top section?”时的回应（职场修改意见常包装在 \"What if we tried...\" 这类温和提问里。只要没有实际风险，就当作礼貌修改要求落实，既显大度又推进高效。）",
+        "ko": "\"This is off to a great start! What if we tried shortening the top section?\"라고 말을 걸어왔을 때의 대답 (직장에서 수정 요청은 \"What if we tried...\" 같은 부드러운 질문형으로 자주 와요. 특별한 부작용이 없다면 정중한 수정 요청으로 받아들이고 바로 손보는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Suggesting edits warmly & taking critique without defensiveness",
+        "ja": "ご指摘ありがとうございます。今日中にセクション2を手直ししますね。",
+        "ne": "औंल्याइदिनुभएकोमा धन्यवाद - म आजै सेक्सन दुई परिमार्जन गर्छु।",
+        "zh": "谢谢指出这一点 - 我今天就把第二部分改好。",
+        "ko": "짚어주셔서 감사해요. 오늘 안으로 섹션 2 다시 손볼게요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 108,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-p-6",
+      "en": "Could you give me an example of what 'punchier' looks like here?",
+      "spokenText": "Could you give me an example of what 'punchier' looks like here?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, like leading straight with the key metric instead of background.",
+        "spokenText": "Yeah, like leading straight with the key metric instead of background."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "Turning vague notes into clear edits - Asking for an example translates fuzzy buzzwords into something concrete you can actually build.",
+        "ja": "ふわっとした抽象的なダメ出しを具体的な修正に落とし込む（感覚的な言葉を、実際に手を動かして直せる具体例に翻訳してもらえます。）",
+        "ne": "अस्पष्ट टिप्पणीलाई स्पष्ट र ठोस सुधारमा बदल्दा (एउटा उदाहरण माग्दा अस्पष्ट शब्द पनि तुरुन्तै बनाउन सकिने स्पष्ट लक्ष्यमा बदलिन्छ।)",
+        "zh": "把模糊笼统的评价转化成具体修改方向（请对方举个例子，能把空泛的形容词变成你真正能动手落地的修改标准。）",
+        "ko": "모호한 피드백을 구체적인 수정 방향으로 좁히기 (예시를 하나 들어 달라고 하면 추상적인 표현도 실제로 작업할 수 있는 명확한 기준으로 바뀌어요.)"
+      },
+      "meaning": {
+        "en": "Turning vague notes into clear edits",
+        "ja": "ここで言う「もっとパンチを効かせる」というのは、例えばどんなイメージでしょうか？",
+        "ne": "यहाँ 'अझै पन्ची (आकर्षक)' भन्नाले कस्तो खालको भन्न खोज्नुभएको हो, एउटा उदाहरण दिन सक्नुहुन्छ?",
+        "zh": "您说的让这里“更有冲击力”，能给我举个具体的例子吗？",
+        "ko": "여기서 '더 임팩트 있게(punchier)'라는 게 어떤 느낌인지 예시를 하나 들어주실 수 있을까요?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 109,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-r-8",
+      "en": "Yeah, like leading straight with the key metric instead of background.",
+      "spokenText": "Yeah, like leading straight with the key metric instead of background.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could you give me an example of what 'punchier' looks like here?\" (Asking for an example translates fuzzy buzzwords into something concrete you can actually build.)",
+        "ja": "「Could you give me an example of what 'punchier' looks like here?」と言われたときの返事（感覚的な言葉を、実際に手を動かして直せる具体例に翻訳してもらえます。）",
+        "ne": "\"Could you give me an example of what 'punchier' looks like here?\" भन्दा फर्काउने जवाफ (एउटा उदाहरण माग्दा अस्पष्ट शब्द पनि तुरुन्तै बनाउन सकिने स्पष्ट लक्ष्यमा बदलिन्छ।)",
+        "zh": "当对方说“Could you give me an example of what 'punchier' looks like here?”时的回应（请对方举个例子，能把空泛的形容词变成你真正能动手落地的修改标准。）",
+        "ko": "\"Could you give me an example of what 'punchier' looks like here?\"라고 말을 걸어왔을 때의 대답 (예시를 하나 들어 달라고 하면 추상적인 표현도 실제로 작업할 수 있는 명확한 기준으로 바뀌어요.)"
+      },
+      "meaning": {
+        "en": "Turning vague notes into clear edits",
+        "ja": "そうだね、前置きを省いていきなり一番重要な数字から書き始める感じかな。",
+        "ne": "अँ, पृष्ठभूमिको साटो सिधै मुख्य आँकडाबाट सुरु गर्ने जस्तो के।",
+        "zh": "嗯，就像省掉铺垫，直接拿核心数据开头那样。",
+        "ko": "네, 배경 설명 대신 핵심 수치부터 바로 꺼내는 느낌이에요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 110,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-r-9",
+      "en": "Shorter lines - maybe three bullets instead of a long paragraph.",
+      "spokenText": "Shorter lines, maybe three bullets instead of a long paragraph.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Draft Edits & Critique",
+        "ja": "下書きの改善と指摘",
+        "ne": "ड्राफ्ट सुधार र सुझाव",
+        "zh": "打磨初稿与建议",
+        "ko": "초안 수정 제안과 수용"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could you give me an example of what 'punchier' looks like here?\" (Asking for an example translates fuzzy buzzwords into something concrete you can actually build.)",
+        "ja": "「Could you give me an example of what 'punchier' looks like here?」と言われたときの返事（感覚的な言葉を、実際に手を動かして直せる具体例に翻訳してもらえます。）",
+        "ne": "\"Could you give me an example of what 'punchier' looks like here?\" भन्दा फर्काउने जवाफ (एउटा उदाहरण माग्दा अस्पष्ट शब्द पनि तुरुन्तै बनाउन सकिने स्पष्ट लक्ष्यमा बदलिन्छ।)",
+        "zh": "当对方说“Could you give me an example of what 'punchier' looks like here?”时的回应（请对方举个例子，能把空泛的形容词变成你真正能动手落地的修改标准。）",
+        "ko": "\"Could you give me an example of what 'punchier' looks like here?\"라고 말을 걸어왔을 때의 대답 (예시를 하나 들어 달라고 하면 추상적인 표현도 실제로 작업할 수 있는 명확한 기준으로 바뀌어요.)"
+      },
+      "meaning": {
+        "en": "Turning vague notes into clear edits",
+        "ja": "一文を短くして、長い段落の代わりに3つの箇条書きにするイメージだよ。",
+        "ne": "छोटा वाक्य - लामो अनुच्छेदको सट्टा तीनवटा बुलेट प्वाइन्ट राखौँ कि।",
+        "zh": "句子更短一些 - 用三条要点代替一整大段文字。",
+        "ko": "문장을 더 짧게 해서 긴 문단 대신 글머리 기호 세 개로 줄여 보는 거예요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 111,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-p-7",
+      "en": "Hey, I wanted to clear the air after this morning's meeting.",
+      "spokenText": "Hey, I wanted to clear the air after this morning's meeting.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I appreciate you saying that - let's talk it through.",
+        "spokenText": "I appreciate you saying that, let's talk it through."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Clearing the Air",
+        "ja": "行き違いの解消",
+        "ne": "असमझदारी हटाउने",
+        "zh": "破冰化解误会",
+        "ko": "오해 부드럽게 풀기"
+      },
+      "contextCue": {
+        "en": "Opening a repair chat without blame - 'Clear the air' signals goodwill right away, and neutral 'wires got crossed' phrasing removes blame from both sides.",
+        "ja": "誰も責めずに空気をほぐして誤解・行き違いを解く（\"clear the air\"（わだかまりを解く）と中立な \"wires got crossed\"（話が行き違った）を使うと、誰も悪者にせず空気がリセットできます。）",
+        "ne": "कसैलाई दोष नलगाई मन सफा पार्ने कुरा थाल्दा ('clear the air' ले सद्भाव देखाउँछ र 'wires got crossed' ले कसैलाई दोष नदिई तनाव मेटाउँछ।)",
+        "zh": "不带指责地主动破冰化解误会（用 clear the air 传递善意，再用中立的 wires got crossed 表示沟通岔了，不指责任何人就能迅速融冰。）",
+        "ko": "누구도 탓하지 않고 오해를 푸는 대화 열기 ('clear the air'로 호의를 전하고 중립적인 'wires got crossed'로 표현하면 누구도 탓하지 않고 긴장을 바로 풀 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Opening a repair chat without blame",
+        "ja": "お疲れさま、今朝の会議のあと少し気になっていて、わだかまりを解いておきたくて。",
+        "ne": "हे, आज बिहानको मिटिङपछिको सानो अस्पष्टता मेटेर मन सफा गरौँ कि भनेर।",
+        "zh": "嗨，上午开完会我想找你把话说开、消除一下误会。",
+        "ko": "안녕하세요, 오늘 아침 회의 끝나고 혹시 오해가 남았을까 봐 이야기 나누고 싶었어요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 112,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l97-p-8",
+      "en": "I think wires got crossed earlier - my goal wasn't to rush your team.",
+      "spokenText": "I think wires got crossed earlier, my goal wasn't to rush your team.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I appreciate you saying that - let's talk it through.",
+        "spokenText": "I appreciate you saying that, let's talk it through."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Clearing the Air",
+        "ja": "行き違いの解消",
+        "ne": "असमझदारी हटाउने",
+        "zh": "破冰化解误会",
+        "ko": "오해 부드럽게 풀기"
+      },
+      "contextCue": {
+        "en": "Opening a repair chat without blame - 'Clear the air' signals goodwill right away, and neutral 'wires got crossed' phrasing removes blame from both sides.",
+        "ja": "誰も責めずに空気をほぐして誤解・行き違いを解く（\"clear the air\"（わだかまりを解く）と中立な \"wires got crossed\"（話が行き違った）を使うと、誰も悪者にせず空気がリセットできます。）",
+        "ne": "कसैलाई दोष नलगाई मन सफा पार्ने कुरा थाल्दा ('clear the air' ले सद्भाव देखाउँछ र 'wires got crossed' ले कसैलाई दोष नदिई तनाव मेटाउँछ।)",
+        "zh": "不带指责地主动破冰化解误会（用 clear the air 传递善意，再用中立的 wires got crossed 表示沟通岔了，不指责任何人就能迅速融冰。）",
+        "ko": "누구도 탓하지 않고 오해를 푸는 대화 열기 ('clear the air'로 호의를 전하고 중립적인 'wires got crossed'로 표현하면 누구도 탓하지 않고 긴장을 바로 풀 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Opening a repair chat without blame",
+        "ja": "さっき少し話が行き違ってしまったようなのですが、そちらのチームを急かすつもりは全くなかったんです。",
+        "ne": "अघि हाम्रो कुरामा अलि अलमल भयो जस्तो छ - तपाईंको टिमलाई हतार लगाउने मेरो उद्देश्य थिएन।",
+        "zh": "刚才咱们可能沟通有点岔了 - 我完全不是想催你们团队。",
+        "ko": "아까 소통이 살짝 엇갈린 것 같은데요, 그쪽 팀을 재촉하려는 의도는 전혀 아니었어요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 113,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l97-r-10",
+      "en": "I appreciate you saying that - let's talk it through.",
+      "spokenText": "I appreciate you saying that, let's talk it through.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Clearing the Air",
+        "ja": "行き違いの解消",
+        "ne": "असमझदारी हटाउने",
+        "zh": "破冰化解误会",
+        "ko": "오해 부드럽게 풀기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, I wanted to clear the air after this morning's meeting.\" ('Clear the air' signals goodwill right away, and neutral 'wires got crossed' phrasing removes blame from both sides.)",
+        "ja": "「Hey, I wanted to clear the air after this morning's meeting.」と言われたときの返事（\"clear the air\"（わだかまりを解く）と中立な \"wires got crossed\"（話が行き違った）を使うと、誰も悪者にせず空気がリセットできます。）",
+        "ne": "\"Hey, I wanted to clear the air after this morning's meeting.\" भन्दा फर्काउने जवाफ ('clear the air' ले सद्भाव देखाउँछ र 'wires got crossed' ले कसैलाई दोष नदिई तनाव मेटाउँछ।)",
+        "zh": "当对方说“Hey, I wanted to clear the air after this morning's meeting.”时的回应（用 clear the air 传递善意，再用中立的 wires got crossed 表示沟通岔了，不指责任何人就能迅速融冰。）",
+        "ko": "\"Hey, I wanted to clear the air after this morning's meeting.\"라고 말을 걸어왔을 때의 대답 ('clear the air'로 호의를 전하고 중립적인 'wires got crossed'로 표현하면 누구도 탓하지 않고 긴장을 바로 풀 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Opening a repair chat without blame",
+        "ja": "そう言ってくれてありがとう。ぜひちゃんとすり合わせよう。",
+        "ne": "तपाईंले यसो भनिदिनुभएकोमा खुसी लाग्यो - आउनुस् मजाले कुरा गरेर प्रस्ट पारौँ।",
+        "zh": "很感谢你主动这么说 - 咱们好好把这件事聊透吧。",
+        "ko": "그렇게 먼저 말씀해 주셔서 고마워요. 같이 차근차근 이야기 나눠 봐요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 114,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l97-r-11",
+      "en": "Thanks for saying that - I worried we were cutting QA short.",
+      "spokenText": "Thanks for saying that, I worried we were cutting Q A short.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Clearing the Air",
+        "ja": "行き違いの解消",
+        "ne": "असमझदारी हटाउने",
+        "zh": "破冰化解误会",
+        "ko": "오해 부드럽게 풀기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, I wanted to clear the air after this morning's meeting.\" ('Clear the air' signals goodwill right away, and neutral 'wires got crossed' phrasing removes blame from both sides.)",
+        "ja": "「Hey, I wanted to clear the air after this morning's meeting.」と言われたときの返事（\"clear the air\"（わだかまりを解く）と中立な \"wires got crossed\"（話が行き違った）を使うと、誰も悪者にせず空気がリセットできます。）",
+        "ne": "\"Hey, I wanted to clear the air after this morning's meeting.\" भन्दा फर्काउने जवाफ ('clear the air' ले सद्भाव देखाउँछ र 'wires got crossed' ले कसैलाई दोष नदिई तनाव मेटाउँछ।)",
+        "zh": "当对方说“Hey, I wanted to clear the air after this morning's meeting.”时的回应（用 clear the air 传递善意，再用中立的 wires got crossed 表示沟通岔了，不指责任何人就能迅速融冰。）",
+        "ko": "\"Hey, I wanted to clear the air after this morning's meeting.\"라고 말을 걸어왔을 때의 대답 ('clear the air'로 호의를 전하고 중립적인 'wires got crossed'로 표현하면 누구도 탓하지 않고 긴장을 바로 풀 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Opening a repair chat without blame",
+        "ja": "言ってくれてありがとう。QAテストの時間が削られるのかと心配になってしまって。",
+        "ne": "त्यसो भनिदिनुभएकोमा धन्यवाद - QA को समय कम हुन्छ कि भन्ने चिन्ता लागेको थियो।",
+        "zh": "谢谢你主动说明 - 我刚才正担心测试时间会被压缩呢。",
+        "ko": "그렇게 말해 줘서 고마워요. QA 테스트 시간이 줄어들까 봐 걱정됐거든요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 115,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l97-p-9",
+      "en": "Help me understand the goal here - are we optimizing for speed or detail?",
+      "spokenText": "Help me understand the goal here, are we optimizing for speed or detail?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Detail definitely matters more - let's push the deadline to Monday.",
+        "spokenText": "Detail definitely matters more, let's push the deadline to Monday."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Clearing the Air",
+        "ja": "行き違いの解消",
+        "ne": "असमझदारी हटाउने",
+        "zh": "破冰化解误会",
+        "ko": "오해 부드럽게 풀기"
+      },
+      "contextCue": {
+        "en": "Checking alignment on shared goals & deadlines - Asking a curious question instead of saying \"That doesn't make sense\" prevents second-round mix-ups before a busy deadline.",
+        "ja": "目的と締め切りをすり合わせて全員の認識を揃える（「それおかしいのでは」と否定する代わりに関心を持って質問すると、締め切り前の再度のすれ違いをスマートに防げます。）",
+        "ne": "साझा लक्ष्य र म्यादबारे बुझाइ एउटै बनाउँदा (\"यो मिलेन\" भन्नुको सट्टा जिज्ञासु भएर लक्ष्य सोध्दा म्याद नजिकिँदा फेरि अलमल हुँदैन।)",
+        "zh": "对齐共同目标和合理截止时间（用好奇请教代替生硬质疑，能在截止日前一次对齐，避免二次返工。）",
+        "ko": "공통 목표와 현실적인 마감 기한 맞추기 ('말이 안 돼요'라고 반박하는 대신 궁금증을 담아 질문하면 마감 직전에 다시 엇갈리는 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking alignment on shared goals & deadlines",
+        "ja": "ここでの狙いを整理させてください。今回はスピード重視ですか、それとも細部の網羅性重視ですか？",
+        "ne": "यहाँको मुख्य लक्ष्य बुझ्न मलाई सघाउनुस् न - हामी गतिको लागि अप्टिमाइज गर्दैछौं कि विस्तृत विवरणको लागि?",
+        "zh": "帮我理清一下这里的目标 - 我们目前是优先求快，还是求细节完整？",
+        "ko": "여기 목표를 제가 정확히 이해하고 싶어서요. 지금은 속도에 초점을 맞추는 건가요, 아니면 디테일에 맞추는 건가요?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 116,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-p-10",
+      "en": "Just want to make sure we're on the same page before Friday's deadline.",
+      "spokenText": "Just want to make sure we're on the same page before Friday's deadline.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Detail definitely matters more - let's push the deadline to Monday.",
+        "spokenText": "Detail definitely matters more, let's push the deadline to Monday."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Clearing the Air",
+        "ja": "行き違いの解消",
+        "ne": "असमझदारी हटाउने",
+        "zh": "破冰化解误会",
+        "ko": "오해 부드럽게 풀기"
+      },
+      "contextCue": {
+        "en": "Checking alignment on shared goals & deadlines - Asking a curious question instead of saying \"That doesn't make sense\" prevents second-round mix-ups before a busy deadline.",
+        "ja": "目的と締め切りをすり合わせて全員の認識を揃える（「それおかしいのでは」と否定する代わりに関心を持って質問すると、締め切り前の再度のすれ違いをスマートに防げます。）",
+        "ne": "साझा लक्ष्य र म्यादबारे बुझाइ एउटै बनाउँदा (\"यो मिलेन\" भन्नुको सट्टा जिज्ञासु भएर लक्ष्य सोध्दा म्याद नजिकिँदा फेरि अलमल हुँदैन।)",
+        "zh": "对齐共同目标和合理截止时间（用好奇请教代替生硬质疑，能在截止日前一次对齐，避免二次返工。）",
+        "ko": "공통 목표와 현실적인 마감 기한 맞추기 ('말이 안 돼요'라고 반박하는 대신 궁금증을 담아 질문하면 마감 직전에 다시 엇갈리는 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking alignment on shared goals & deadlines",
+        "ja": "金曜の締め切りを迎える前に、お互いの認識が揃っているかだけ確認しておきたいです。",
+        "ne": "शुक्रबारको म्यादअघि हामी दुवैको बुझाइ एउटै छ भनी पक्का गर्न मात्र खोजेको हुँ।",
+        "zh": "只是想在周五截止日期前确认一下咱们两边的理解完全一致。",
+        "ko": "금요일 마감 전에 우리 둘 다 같은 방향으로 이해하고 있는지 확인해 두고 싶어요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 117,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-r-12",
+      "en": "Detail definitely matters more - let's push the deadline to Monday.",
+      "spokenText": "Detail definitely matters more, let's push the deadline to Monday.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Clearing the Air",
+        "ja": "行き違いの解消",
+        "ne": "असमझदारी हटाउने",
+        "zh": "破冰化解误会",
+        "ko": "오해 부드럽게 풀기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Help me understand the goal here - are we optimizing for speed or detail?\" (Asking a curious question instead of saying \"That doesn't make sense\" prevents second-round mix-ups before a busy deadline.)",
+        "ja": "「Help me understand the goal here - are we optimizing for speed or detail?」と言われたときの返事（「それおかしいのでは」と否定する代わりに関心を持って質問すると、締め切り前の再度のすれ違いをスマートに防げます。）",
+        "ne": "\"Help me understand the goal here - are we optimizing for speed or detail?\" भन्दा फर्काउने जवाफ (\"यो मिलेन\" भन्नुको सट्टा जिज्ञासु भएर लक्ष्य सोध्दा म्याद नजिकिँदा फेरि अलमल हुँदैन।)",
+        "zh": "当对方说“Help me understand the goal here - are we optimizing for speed or detail?”时的回应（用好奇请教代替生硬质疑，能在截止日前一次对齐，避免二次返工。）",
+        "ko": "\"Help me understand the goal here - are we optimizing for speed or detail?\"라고 말을 걸어왔을 때의 대답 ('말이 안 돼요'라고 반박하는 대신 궁금증을 담아 질문하면 마감 직전에 다시 엇갈리는 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking alignment on shared goals & deadlines",
+        "ja": "間違いなく品質と細部だね。締め切りを月曜に延ばそう。",
+        "ne": "विस्तृत विवरण नै पक्कै महत्त्वपूर्ण छ - म्यादलाई सोमबार सारौँ है।",
+        "zh": "细节肯定更重要 - 咱们把截止日推到周一吧。",
+        "ko": "확실히 디테일이 더 중요해요. 마감을 월요일로 미루죠."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 118,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-r-13",
+      "en": "Totally fair - Monday gives QA clean breathing room.",
+      "spokenText": "Totally fair, Monday gives Q A clean breathing room.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Clearing the Air",
+        "ja": "行き違いの解消",
+        "ne": "असमझदारी हटाउने",
+        "zh": "破冰化解误会",
+        "ko": "오해 부드럽게 풀기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Help me understand the goal here - are we optimizing for speed or detail?\" (Asking a curious question instead of saying \"That doesn't make sense\" prevents second-round mix-ups before a busy deadline.)",
+        "ja": "「Help me understand the goal here - are we optimizing for speed or detail?」と言われたときの返事（「それおかしいのでは」と否定する代わりに関心を持って質問すると、締め切り前の再度のすれ違いをスマートに防げます。）",
+        "ne": "\"Help me understand the goal here - are we optimizing for speed or detail?\" भन्दा फर्काउने जवाफ (\"यो मिलेन\" भन्नुको सट्टा जिज्ञासु भएर लक्ष्य सोध्दा म्याद नजिकिँदा फेरि अलमल हुँदैन।)",
+        "zh": "当对方说“Help me understand the goal here - are we optimizing for speed or detail?”时的回应（用好奇请教代替生硬质疑，能在截止日前一次对齐，避免二次返工。）",
+        "ko": "\"Help me understand the goal here - are we optimizing for speed or detail?\"라고 말을 걸어왔을 때의 대답 ('말이 안 돼요'라고 반박하는 대신 궁금증을 담아 질문하면 마감 직전에 다시 엇갈리는 일을 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking alignment on shared goals & deadlines",
+        "ja": "もっともだよ。月曜ならQAテストにも余裕ができるね。",
+        "ne": "एकदम जायज - सोमबार राख्दा QA लाई काम गर्ने राम्रो समय मिल्छ।",
+        "zh": "完全合理 - 放到周一，测试组就有充裕的时间了。",
+        "ko": "충분히 그럴 만해요. 월요일이면 QA도 여유 있게 볼 수 있겠네요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 119,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-p-11",
+      "en": "Sounds like a solid plan - thanks again for looping back with me.",
+      "spokenText": "Sounds like a solid plan, thanks again for looping back with me.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Glad we talked this through - feel way more aligned now.",
+        "spokenText": "Glad we talked this through, feel way more aligned now."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Clearing the Air",
+        "ja": "行き違いの解消",
+        "ne": "असमझदारी हटाउने",
+        "zh": "破冰化解误会",
+        "ko": "오해 부드럽게 풀기"
+      },
+      "contextCue": {
+        "en": "Wrapping up a feedback or repair chat warmly",
+        "ja": "フィードバックや誤解消の話し合いを前向きに締める",
+        "ne": "असमझदारी मेटाउने कुरालाई न्यानो ढंगले टुंग्याउँदा",
+        "zh": "温暖正向地结束反馈或破冰对话",
+        "ko": "피드백이나 오해 해소 대화를 기분 좋게 마무리하기"
+      },
+      "meaning": {
+        "en": "Wrapping up a feedback or repair chat warmly",
+        "ja": "すごくいい計画だね。改めて声をかけてくれて本当にありがとう。",
+        "ne": "एकदम बलियो योजना सुनियो - मसँग फेरि कुरा राख्नुभएकोमा धन्यवाद।",
+        "zh": "听起来计划很稳妥 - 再次谢谢你专门来跟我沟通。",
+        "ko": "탄탄한 계획이네요. 다시 이야기 꺼내 주셔서 정말 고마워요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 120,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-r-14",
+      "en": "Glad we talked this through - feel way more aligned now.",
+      "spokenText": "Glad we talked this through, feel way more aligned now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Clearing the Air",
+        "ja": "行き違いの解消",
+        "ne": "असमझदारी हटाउने",
+        "zh": "破冰化解误会",
+        "ko": "오해 부드럽게 풀기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sounds like a solid plan - thanks again for looping back with me.\" (Wrapping up a feedback or repair chat warmly)",
+        "ja": "「Sounds like a solid plan - thanks again for looping back with me.」と言われたときの返事（フィードバックや誤解消の話し合いを前向きに締める）",
+        "ne": "\"Sounds like a solid plan - thanks again for looping back with me.\" भन्दा फर्काउने जवाफ (असमझदारी मेटाउने कुरालाई न्यानो ढंगले टुंग्याउँदा)",
+        "zh": "当对方说“Sounds like a solid plan - thanks again for looping back with me.”时的回应（温暖正向地结束反馈或破冰对话）",
+        "ko": "\"Sounds like a solid plan - thanks again for looping back with me.\"라고 말을 걸어왔을 때의 대답 (피드백이나 오해 해소 대화를 기분 좋게 마무리하기)"
+      },
+      "meaning": {
+        "en": "Wrapping up a feedback or repair chat warmly",
+        "ja": "じっくり話せてよかったです。すごく認識が揃ってすっきりしました。",
+        "ne": "यो कुरा आपसमा बसेर प्रस्ट पार्न पाएकोमा खुसी लाग्यो - अब हाम्रो बुझाइ निकै मिल्यो।",
+        "zh": "真高兴咱们把这事聊透了 - 现在感觉方向一致多了。",
+        "ko": "이렇게 터놓고 이야기 나누니 정말 좋네요. 방향이 훨씬 명확해진 느낌이에요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 121,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l97-r-15",
+      "en": "Anytime! Shoot me a ping if anything else pops up before Monday.",
+      "spokenText": "Anytime! Shoot me a ping if anything else pops up before Monday.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Clearing the Air",
+        "ja": "行き違いの解消",
+        "ne": "असमझदारी हटाउने",
+        "zh": "破冰化解误会",
+        "ko": "오해 부드럽게 풀기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sounds like a solid plan - thanks again for looping back with me.\" (Wrapping up a feedback or repair chat warmly)",
+        "ja": "「Sounds like a solid plan - thanks again for looping back with me.」と言われたときの返事（フィードバックや誤解消の話し合いを前向きに締める）",
+        "ne": "\"Sounds like a solid plan - thanks again for looping back with me.\" भन्दा फर्काउने जवाफ (असमझदारी मेटाउने कुरालाई न्यानो ढंगले टुंग्याउँदा)",
+        "zh": "当对方说“Sounds like a solid plan - thanks again for looping back with me.”时的回应（温暖正向地结束反馈或破冰对话）",
+        "ko": "\"Sounds like a solid plan - thanks again for looping back with me.\"라고 말을 걸어왔을 때의 대답 (피드백이나 오해 해소 대화를 기분 좋게 마무리하기)"
+      },
+      "meaning": {
+        "en": "Wrapping up a feedback or repair chat warmly",
+        "ja": "いつでもどうぞ！月曜までにほかにも何かあれば気軽に連絡してね。",
+        "ne": "जहिले पनि! सोमबारअघि अरू केही पर्यो भने तुरुन्तै म्यासेज गर्नुस् है।",
+        "zh": "随时客气！周一前要是有别的状况随时敲我。",
+        "ko": "언제든지요! 월요일 전에 다른 이슈 생기면 편하게 핑 주세요."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 122,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l97-q1",
+      "prompt": {
+        "en": "A coworker messages you: \"Are you open to a quick piece of feedback on the draft?\" How do you welcome their input warmly?",
+        "ja": "同僚から「下書きについて、1点だけ簡単にフィードバックしてもいい？」と聞かれました。気持ちよく歓迎する返答はどれですか？",
+        "ne": "सहकर्मीले सोध्छन्: \"ड्राफ्टमा एउटा छोटो फिडब्याक दिँदा हुन्छ?\" न्यानो स्वागतका साथ कसरी जवाफ दिनुहुन्छ?",
+        "zh": "同事发消息问：“关于初稿，方便听我提个小建议吗？”怎样热情大方地欢迎对方给意见？",
+        "ko": "동료가 \"초안에 대해 짧게 피드백 하나 드려도 괜찮을까요?\"라고 물어요. 가장 열린 태도로 환영하는 답은 무엇일까요?"
+      },
+      "options": [
+        "No, my first draft is already a masterpiece.",
+        "Yeah, definitely - what jumped out at you?",
+        "Only if you only say nice things.",
+        "Why are you criticizing me?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Yeah, definitely - what jumped out at you?\" invites honest, helpful edits with zero tension.",
+        "ja": "「うん、もちろん！どこが気になった？」と明るく返すと、相手も遠慮なく建設的な意見を伝えやすくなります。",
+        "ne": "\"अँ पक्कै पनि - तपाईंको आँखा केमा पर्यो?\" भन्दा बिना कुनै संकोच उपयोगी सुझाव आदानप्रदान हुन्छ।",
+        "zh": "“当然可以呀，你觉得哪里需要调整？”能毫无压力地打开坦诚探讨。",
+        "ko": "'네, 물론이죠! 어떤 부분이 눈에 띄셨나요?'라고 답하면 긴장감 없이 솔직하고 유익한 의견을 나눌 수 있어요."
+      }
+    },
+    {
+      "id": "l97-q2",
+      "prompt": {
+        "en": "Your manager reviews your email draft and says: \"This is off to a great start! What if we tried shortening the top section?\" Shortening it has no downside. How should you take this?",
+        "ja": "上司がメール下書きを見て「すごくいい滑り出しだね！冒頭部分を少し短くしてみるのはどう？」と言いました。短くするデメリットは特にありません。どう受け止めて返しますか？",
+        "ne": "म्यानेजरले इमेल ड्राफ्ट हेरेर भन्नुहुन्छ: \"सुरुवात राम्रो छ! माथिल्लो भाग अलि छोटो बनाइहेर्दा कसो होला?\" छोटो बनाउँदा कुनै बेफाइदा छैन। यसलाई कसरी लिनुपर्छ?",
+        "zh": "主管看完邮件初稿说：“底子很棒！要是我们试着把最上面缩短一点呢？”缩短没有任何坏处。你该怎么理解并回应？",
+        "ko": "상사가 이메일 초안을 보고 \"출발이 좋네요! 상단 섹션을 조금 줄여보면 어떨까요?\"라고 했어요. 줄여도 문제없을 때 어떻게 받아들이고 답할까요?"
+      },
+      "options": [
+        "Ignore it completely because it had a question mark at the end.",
+        "Argue for ten minutes about why long emails are better.",
+        "Say \"No thanks, I prefer it long.\"",
+        "Treat it as a polite request to edit and reply: \"That makes total sense, let me tighten that up.\""
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Managers often soften edit requests with \"What if we tried...\" - unless there is a real trade-off to flag, treat it as a polite cue to make the update.",
+        "ja": "上司は修正指示を和らげるために「What if we tried...」という疑問形をよく使います。問題がなければ丁寧な修正依頼として反映するのがスマートです。",
+        "ne": "म्यानेजरहरूले प्रायः नम्र सुनिन \"What if we tried...\" प्रयोग गर्छन् - खास समस्या नभए यसलाई विनम्र सुधार अनुरोध मानेर सच्याउनुहोस्।",
+        "zh": "主管常会用“What if we tried...”来柔化修改要求；只要没有实际风险，就应把它当作礼貌的修改指令去落实。",
+        "ko": "상사는 수정 요청을 부드럽게 전하려고 'What if we tried...' 같은 질문형을 자주 써요. 특별한 문제가 없다면 정중한 수정 요청으로 받아들이고 다듬는 게 좋아요."
+      }
+    },
+    {
+      "id": "l97-q3",
+      "prompt": {
+        "en": "A stakeholder leaves a vague comment on your slide: \"Can we make this headline punchier?\" You aren't sure what tone they want. How do you clarify constructively?",
+        "ja": "関係者から「この見出し、もっとパンチを効かせられる？」という曖昧なコメントがつきました。どんなトーンを求めているか具体的に確認したいとき、何と聞きますか？",
+        "ne": "स्लाइडमा कसैले \"यो शीर्षकलाई अझै पन्ची (आकर्षक) बनाउन सकिन्छ?\" भनी अस्पष्ट टिप्पणी छोडे। कस्तो शैली चाहिएको हो प्रस्ट बुझ्न के सोध्नुहुन्छ?",
+        "zh": "相关方在幻灯片上留了句模糊评语：“标题能更有冲击力一点吗？”你不确定他想要什么风格。怎样建设性地问清楚？",
+        "ko": "이해관계자가 슬라이드에 \"제목을 좀 더 임팩트 있게(punchier) 갈 수 있을까요?\"라는 모호한 코멘트를 남겼어요. 구체적으로 확인하려면 어떻게 물어볼까요?"
+      },
+      "options": [
+        "Could you give me an example of what 'punchier' looks like here?",
+        "'Punchier' means nothing, speak clearly.",
+        "Guess five times in the dark and get frustrated.",
+        "Delete the headline completely."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Asking for a quick example translates fuzzy buzzwords into a concrete target you can nail on the first try.",
+        "ja": "「例えばどんなイメージでしょうか？」と具体例を聞けば、感覚的な言葉も一発で形にできる明確なゴールに変わります。",
+        "ne": "एउटा उदाहरण माग्दा अस्पष्ट शब्द पनि पहिलो प्रयासमै मिल्ने स्पष्ट लक्ष्यमा परिणत हुन्छ।",
+        "zh": "请对方举个具体例子，能把空泛的形容词变成一次就能改到位的清晰方向。",
+        "ko": "예시를 하나 들어달라고 요청하면 추상적인 표현도 한 번에 맞출 수 있는 명확한 기준으로 바뀌어요."
+      }
+    },
+    {
+      "id": "l97-q4",
+      "prompt": {
+        "en": "After a fast cross-team meeting, you worry your question about Friday's date sounded like you were rushing the QA lead's team. How do you clear the air calmly?",
+        "ja": "慌ただしい合同会議のあと、金曜の日程についての自分の質問がQAチームを急かしたように聞こえたかもと気になりました。穏やかに誤解を解く切り出し方はどれですか？",
+        "ne": "हतारको मिटिङपछि शुक्रबारको मितिबारे सोध्दा QA टिमलाई हतार लगाएको जस्तो सुनियो कि भनी पीर लाग्यो। शान्तपूर्वक कसरी कुरा सफा गर्नुहुन्छ?",
+        "zh": "匆忙开完跨部门会后，你担心刚才问周五日期听起来像在催测试组。怎样平和地把话说开？",
+        "ko": "바쁜 타 팀 합동 회의 후 금요일 일정을 물었던 말이 QA팀을 재촉하는 것처럼 들렸을까 신경 쓰여요. 차분하게 오해를 푸는 첫마디는 무엇일까요?"
+      },
+      "options": [
+        "You were way too sensitive in this morning's meeting.",
+        "Pretend nothing happened while tension builds all month.",
+        "I think wires got crossed earlier - my goal wasn't to rush your team.",
+        "Send a formal complaint to their director."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Saying \"wires got crossed\" removes blame from both sides and resets warmth right away.",
+        "ja": "「wires got crossed（少し話が行き違った）」を使うと、どちらのせいにもせず穏やかに空気をリセットできます。",
+        "ne": "\"wires got crossed\" (कुरा अलि बाझियो) भन्दा दुवै पक्षलाई दोष नदिई सम्बन्धमा तुरुन्तै न्यानोपन फर्किन्छ।",
+        "zh": "用中立的“wires got crossed”（沟通岔了）不指责任何一方，能立刻恢复友好的合作氛围。",
+        "ko": "'wires got crossed(소통이 살짝 엇갈렸다)'라고 표현하면 누구의 잘못도 따지지 않고 분위기를 금방 따뜻하게 풀 수 있어요."
+      }
+    },
+    {
+      "id": "l97-q5",
+      "prompt": {
+        "en": "A teammate points out an angle you missed in section two of your proposal, and their suggestion genuinely improves the doc. What reply shows confidence without defensiveness?",
+        "ja": "企画書のセクション2で見落としていた視点を同僚が指摘してくれ、確かにその方が良くなりそうです。身構えずに自信と素直さを示す返答はどれですか？",
+        "ne": "प्रस्तावनाको सेक्सन दुईमा छुटेको कोण सहकर्मीले देखाइदिए र त्यसले डकुमेन्ट साँच्चै राम्रो बन्ने देखियो। प्रतिरक्षात्मक नभई आत्मविश्वास देखाउने जवाफ कुन हो?",
+        "zh": "队友指出了你方案第二部分漏掉的一个角度，确实能让文档更好。哪句回应既自信又不带防备心？",
+        "ko": "동료가 기획안 섹션 2에서 내가 놓친 관점을 짚어줬고 실제로 문서가 훨씬 좋아질 것 같아요. 방어적이지 않고 당당하게 수용하는 답은 무엇일까요?"
+      },
+      "options": [
+        "Well I only had ten minutes to write it!",
+        "Good point, I hadn't looked at it from that angle.",
+        "Fine, rewrite the whole proposal yourself then.",
+        "Actually you're wrong."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Good point, I hadn't looked at it from that angle\" credits your teammate warmly and keeps momentum moving forward.",
+        "ja": "「たしかに、その視点からは見られていませんでした」と素直に認めると、相手への敬意が伝わり仕事も気持ちよく前に進みます。",
+        "ne": "\"सही कुरा हो, मैले त्यो कोणबाट हेरेकै रहेनछु\" भन्दा सहकर्मीको कदर हुन्छ र काम उत्साहका साथ अघि बढ्छ।",
+        "zh": "“说得对，我之前没从那个角度想过”既大方肯定了队友，又让协作顺畅往前推进。",
+        "ko": "'좋은 지적이네요, 그 관점에선 미처 못 봤어요'라고 인정하면 동료를 존중하면서도 추진력을 기분 좋게 이어갈 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 96,
+    "title": "Presenting Clearly & Handling Tough Q&A",
+    "localizedTitle": {
+      "en": "Presenting Clearly & Handling Tough Q&A",
+      "ja": "わかりやすいプレゼンと鋭い質疑応答への対応",
+      "ne": "स्पष्ट प्रस्तुति र कठिन प्रश्नोत्तर (Q&A) सम्हाल्ने कला",
+      "zh": "清晰演示汇报与从容应对棘手提问",
+      "ko": "명확한 프레젠테이션 진행과 까다로운 질의응답 대처하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 98,
+    "title": "Calling Out Sick, Swapping Shifts & Requesting PTO",
+    "localizedTitle": {
+      "en": "Calling Out Sick, Swapping Shifts & Requesting PTO",
+      "ja": "病欠の連絡・シフト交換・有給の申請",
+      "ne": "बिरामी बिदाको खबर, सिफ्ट साटफेर र बिदा (PTO) माग्ने तरिका",
+      "zh": "请病假、换班与申请带薪休假",
+      "ko": "병가 연락, 근무 교대 요청과 유급휴가 신청"
+    }
+  }
+}

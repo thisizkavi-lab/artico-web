@@ -1,0 +1,2688 @@
+{
+  "lessonNumber": 94,
+  "slug": "slack-teams-etiquette-and-async-communication",
+  "title": "Slack/Teams Etiquette & Async Communication",
+  "localizedTitle": {
+    "en": "Slack/Teams Etiquette & Async Communication",
+    "ja": "Slack・Teamsのマナーと非同期コミュニケーション",
+    "ne": "Slack/Teams शिष्टाचार र एसिंक (Async) कुराकानी",
+    "zh": "Slack/Teams 沟通礼仪与异步协作",
+    "ko": "슬랙·팀즈 매너와 비동기 커뮤니케이션"
+  },
+  "unitRoman": "III",
+  "unitTitle": "Learning & Work",
+  "localizedUnitTitle": {
+    "en": "Learning & Work",
+    "ja": "学びの場と職場のコミュニケーション",
+    "ne": "अध्ययन र कार्यस्थलको संवाद",
+    "zh": "校园学习与职场沟通",
+    "ko": "캠퍼스 생활과 직장 커뮤니케이션"
+  },
+  "subunitLetter": "D",
+  "subunitTitle": "Coworkers, Slack, Meetings & Presentations",
+  "localizedSubunitTitle": {
+    "en": "Coworkers, Slack, Meetings & Presentations",
+    "ja": "同僚との雑談・Slack・会議・プレゼン・フィードバック",
+    "ne": "सहकर्मी गफगाफ, स्ल्याक, बैठक, प्रस्तुति र प्रतिक्रिया",
+    "zh": "同事互动、Slack沟通、会议发言与演示反馈",
+    "ko": "동료 스몰토크 · 슬랙 · 회의 발언 · 발표와 피드백"
+  },
+  "goal": {
+    "en": "Put greetings and questions in one clean message, soften non-urgent asks, keep threads tidy, and signal availability clearly on Slack or Teams.",
+    "ja": "挨拶と質問を1通にまとめ、急ぎでない依頼を柔らかく伝え、スレッドを整理し、作業中や離席中のステータスを分かりやすく共有できるようになる。",
+    "ne": "अभिवादन र प्रश्न एउटै सफा म्यासेजमा राख्न, हतार नभएका अनुरोध नरम पार्न, थ्रेड सफा राख्न र आफ्नो उपलब्धता स्पष्ट संकेत गर्न सिक्नुहोस्।",
+    "zh": "把问候和问题合在一条清晰消息里，温和表达非紧急请求，保持频道整洁，并在 Slack 或 Teams 上清楚同步在线状态。",
+    "ko": "인사와 질문을 한 메시지에 깔끔하게 담고, 급하지 않은 요청을 부드럽게 전하며, 스레드를 정돈하고 자리 비움이나 집중 상태를 명확히 알리는 법을 익혀요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "On hybrid and remote teams, Slack or Teams is your daily office hallway. Knowing how to reply fast to incoming pings and put your whole question in one clean message saves everyone time and unnecessary stress.",
+        "ja": "ハイブリッド勤務やリモートワークのチームにとって、SlackやTeamsは毎日すれ違うオフィスの廊下のような場所です。届いた連絡に素早く一次返信し、聞きたいことを最初から1通にすっきりまとめるコツを押さえれば、お互いの時間も余計な気疲れもぐっと減らせます。",
+        "ne": "हाइब्रिड र रिमोट टिमहरूमा Slack वा Teams नै दैनिक अफिसको गल्ली जस्तै हो। आएको म्यासेजमा छिटो प्रतिक्रिया दिने र आफ्नो पूरा प्रश्न एउटै सफा म्यासेजमा लेख्ने कला जान्दा सबैको समय र अनावश्यक तनाव बच्छ।",
+        "zh": "在混合办公和远程团队里，Slack 或 Teams 就是大家每天碰面的办公室走廊。学会快速回应发来的消息、把完整问题一次性写清楚，能帮所有人省下时间和不必要的心理负担。",
+        "ko": "하이브리드나 원격 근무 팀에게 슬랙(Slack)이나 팀즈(Teams)는 매일 오가는 사무실 복도와 같아요. 들어온 연락에 빠르게 확인 답장을 남기고 질문 전체를 한 메시지에 깔끔하게 담아 보내면 모두의 시간과 불필요한 긴장을 덜어줄 수 있어요."
+      }
+    ],
+    "scene": "texting-email",
+    "sceneFraming": "spot",
+    "seed": 94
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Slack, Threads & Async Status Words",
+        "ja": "チャット操作・スレッド・ステータス用語",
+        "ne": "च्याट एक्सन, थ्रेड र स्टाटस शब्दहरू",
+        "zh": "职场聊天操作与异步状态词汇",
+        "ko": "슬랙 기능 · 비동기 상태 단어"
+      },
+      "shortTitle": {
+        "en": "Chat & Status Words",
+        "ja": "チャット・状態ワード",
+        "ne": "च्याट र स्टाटस",
+        "zh": "聊天与状态词",
+        "ko": "채팅·상태 단어"
+      },
+      "lead": {
+        "en": "Scan core chat actions and everyday shorthand before sending DMs, tidying threads, or posting OOO updates.",
+        "ja": "DMの送信やスレッド整理、休暇（OOO）共有の前に、職場のチャット操作と略語をさっと確認しましょう。",
+        "ne": "DM पठाउनु, थ्रेड मिलाउनु वा OOO जानकारी दिनुअघि मुख्य च्याट र स्टाटस शब्दहरू हेर्नुहोस्।",
+        "zh": "发私信、整理讨论串或同步休假状态前，先快速熟悉高频聊天动作和缩写。",
+        "ko": "DM을 보내거나 스레드를 정리하고 부재중 상태를 공유하기 전에 핵심 채팅 용어와 약어를 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "texting-email",
+      "phraseSceneCaption": {
+        "en": "Essential Slack and Teams chat actions, shorthand, and status terms you see every workday.",
+        "ja": "SlackやTeamsの毎日のやり取りで欠かせない基本アクションとステータス略語をまとめました。",
+        "ne": "Slack र Teams मा हरेक दिन प्रयोग हुने मुख्य च्याट शब्द र स्टाटस छोटकरी रूपहरू।",
+        "zh": "每天在 Slack 和 Teams 里最常用的操作词与状态缩写。",
+        "ko": "슬랙과 팀즈에서 매일 쓰는 채팅 기능과 상태 약어들을 먼저 익혀 보세요."
+      },
+      "phraseSeed": 941,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l94-vocab-prep",
+          "title": {
+            "en": "Slack, Threads & Async Status Words",
+            "ja": "チャット操作・スレッド・ステータス用語",
+            "ne": "च्याट एक्सन, थ्रेड र स्टाटस शब्दहरू",
+            "zh": "职场聊天操作与异步状态词汇",
+            "ko": "슬랙 기능 · 비동기 상태 단어"
+          },
+          "topicSlug": "campus-work",
+          "groups": [
+            {
+              "id": "l94-vp-g1",
+              "title": {
+                "en": "Chat Actions & Threads",
+                "ja": "チャット操作とスレッド",
+                "ne": "च्याट एक्सन र थ्रेड",
+                "zh": "聊天操作与讨论串",
+                "ko": "채팅 기능 · 스레드"
+              },
+              "items": [
+                {
+                  "id": "l94-vc-2",
+                  "en": "thread",
+                  "spokenText": "thread",
+                  "shortGloss": {
+                    "ja": "スレッド返信",
+                    "ne": "थ्रेड",
+                    "zh": "讨论串",
+                    "ko": "스레드"
+                  },
+                  "meaning": {
+                    "en": "nested replies tucked under one main chat message",
+                    "ja": "1つのメイン投稿の下に折りたたんでまとめる返信欄（スレッド）",
+                    "ne": "मुख्य च्याट म्यासेजमुनि व्यवस्थित रूपमा गरिने रिप्लाईहरूको शृंखला",
+                    "zh": "收纳在主消息下方的嵌套回复串（讨论串）",
+                    "ko": "하나의 메인 메시지 아래에 묶여서 달리는 댓글 대화창(스레드)"
+                  },
+                  "example": "Drop your feedback in the thread below.",
+                  "exampleSpokenText": "Drop your feedback in the thread below.",
+                  "exampleUnderline": "thread"
+                },
+                {
+                  "id": "l94-vp-2",
+                  "en": "ping",
+                  "spokenText": "ping",
+                  "shortGloss": {
+                    "ja": "チャットで連絡",
+                    "ne": "पिङ/म्यासेज",
+                    "zh": "发消息联系",
+                    "ko": "메시지 보내기"
+                  },
+                  "meaning": {
+                    "en": "send someone a quick chat message or notification",
+                    "ja": "チャットで軽くメッセージを送って声をかけること",
+                    "ne": "कसैलाई छिटो च्याट म्यासेज वा सूचना पठाउनु",
+                    "zh": "在聊天工具上给某人快速发个消息招呼一声",
+                    "ko": "메신저로 가볍게 연락하거나 알림을 보내는 것"
+                  },
+                  "example": "Just ping me on Slack when the file is ready.",
+                  "exampleSpokenText": "Just ping me on Slack when the file is ready.",
+                  "exampleUnderline": "ping"
+                },
+                {
+                  "id": "l94-vp-3",
+                  "en": "DM",
+                  "spokenText": "D M",
+                  "shortGloss": {
+                    "ja": "ダイレクトメッセージ",
+                    "ne": "व्यक्तिगत म्यासेज",
+                    "zh": "私信",
+                    "ko": "개인 메시지(DM)"
+                  },
+                  "meaning": {
+                    "en": "a private direct message sent to one person or a small group",
+                    "ja": "個人あて、または少人数に送る非公開メッセージ（ダイレクトメッセージ）",
+                    "ne": "एक व्यक्ति वा सानो समूहलाई पठाइने निजी सन्देश",
+                    "zh": "发给个人或小范围同事的私密消息（Direct Message）",
+                    "ko": "개인이나 소수에게 보내는 비공개 다이렉트 메시지"
+                  },
+                  "example": "Send me a quick DM with the doc link.",
+                  "exampleSpokenText": "Send me a quick DM with the doc link.",
+                  "exampleUnderline": "DM"
+                },
+                {
+                  "id": "l94-vp-4",
+                  "en": "mention",
+                  "spokenText": "mention",
+                  "shortGloss": {
+                    "ja": "メンション",
+                    "ne": "मेन्सन",
+                    "zh": "艾特提醒",
+                    "ko": "멘션"
+                  },
+                  "meaning": {
+                    "en": "tag someone with @name so they get notified in a channel or thread",
+                    "ja": "@名前 をつけて相手に通知が届くように呼ぶこと",
+                    "ne": "च्यानल वा थ्रेडमा कसैलाई नोटिफिकेसन पठाउन @नाम राखेर ट्याग गर्नु",
+                    "zh": "用 @某人 标记同事，好让他们在频道或讨论串里收到提醒",
+                    "ko": "채널이나 스레드에서 알림이 가도록 @이름 으로 태그하는 것"
+                  },
+                  "usageNote": {
+                    "en": "In Slack or Teams, people type \"@\" right before a coworker's name to trigger a mention (pronounced \"at\" when reading it aloud).",
+                    "ja": "SlackやTeamsでは同僚の名前の前に \"@\" を打ってメンションします（声に出して読むときは \"at\" と読みます）。",
+                    "ne": "Slack वा Teams मा सहकर्मीको नामअगाडि \"@\" टाइप गरेर मेन्सन गरिन्छ (पढ्दा चाहिँ \"at\" भनिन्छ)।",
+                    "zh": "在 Slack 或 Teams 里，在同事名字前输入 \"@\" 就能触发提醒，读出来时通常念作 \"at\"。",
+                    "ko": "슬랙이나 팀즈에서는 동료 이름 앞에 '@'를 붙여 멘션하며, 소리 내어 읽을 때는 'at'이라고 발음해요."
+                  },
+                  "example": "Mention @Jordan in the thread for visibility.",
+                  "exampleSpokenText": "Mention @Jordan in the thread for visibility.",
+                  "exampleUnderline": "Mention"
+                },
+                {
+                  "id": "l94-vp-5",
+                  "en": "emoji reaction",
+                  "spokenText": "emoji reaction",
+                  "shortGloss": {
+                    "ja": "絵文字リアクション",
+                    "ne": "इमोजी रियाक्सन",
+                    "zh": "表情回应",
+                    "ko": "이모지 반응"
+                  },
+                  "meaning": {
+                    "en": "a quick emoji click on a message (like a thumbs-up or checkmark) instead of typing a reply",
+                    "ja": "文章を打つ代わりに、いいねやチェックマークなどの絵文字でさっと反応を返すこと",
+                    "ne": "रिप्लाई टाइप नगरी म्यासेजमा तुरुन्तै इमोजी थिचेर प्रतिक्रिया जनाउनु",
+                    "zh": "不用打字回复，直接点个点赞或对勾表情表示已读收到",
+                    "ko": "답장을 길게 치는 대신 엄지나 체크 이모지를 눌러 빠르게 확인 표시를 하는 것"
+                  },
+                  "example": "Leave a thumbs-up emoji reaction once you've read it.",
+                  "exampleSpokenText": "Leave a thumbs-up emoji reaction once you've read it.",
+                  "exampleUnderline": "emoji reaction"
+                },
+                {
+                  "id": "l94-vc-3",
+                  "en": "huddle",
+                  "spokenText": "huddle",
+                  "shortGloss": {
+                    "ja": "ハドル通話",
+                    "ne": "छोटो हडल",
+                    "zh": "快速语音",
+                    "ko": "허들 통화"
+                  },
+                  "meaning": {
+                    "en": "a quick, informal voice or screen-share chat inside Slack",
+                    "ja": "Slack内で気軽に始められる短い音声通話や画面共有チャット（ハドル）",
+                    "ne": "Slack भित्रै तुरुन्तै गरिने छोटो अनौपचारिक अडियो वा स्क्रिन-सेयर कुराकानी",
+                    "zh": "Slack 里随时发起的简短语音或共享屏幕快速沟通",
+                    "ko": "슬랙 안에서 가볍게 바로 켜서 이야기하는 짧은 음성·화면 공유 채팅(허들)"
+                  },
+                  "example": "Want to hop on a quick huddle to sort this out?",
+                  "exampleSpokenText": "Want to hop on a quick huddle to sort this out?",
+                  "exampleUnderline": "huddle"
+                }
+              ]
+            },
+            {
+              "id": "l94-vp-g2",
+              "title": {
+                "en": "Async & Status Shorthand",
+                "ja": "非同期とステータス略語",
+                "ne": "एसिंक र स्टाटस छोटकरी",
+                "zh": "异步协作与状态缩写",
+                "ko": "비동기 · 상태 약어"
+              },
+              "items": [
+                {
+                  "id": "l94-vc-4",
+                  "en": "OOO",
+                  "spokenText": "O O O",
+                  "shortGloss": {
+                    "ja": "不在・休暇中",
+                    "ne": "बिदामा",
+                    "zh": "休假不在",
+                    "ko": "부재중"
+                  },
+                  "meaning": {
+                    "en": "away from work for vacation, a sick day, or an appointment",
+                    "ja": "休暇・体調不良・通院などで業務を離れている状態",
+                    "ne": "बिदा, अस्वस्थता वा कामविशेषले अफिसबाहिर रहेको अवस्था",
+                    "zh": "因休假、病假或外出办事而不在岗的状态",
+                    "ko": "휴가, 병가, 외근 등으로 업무 자리를 비운 상태"
+                  },
+                  "usageNote": {
+                    "en": "Short for \"out of office\" (written as \"OOO\" in chat, and spoken either as \"out of office\" or letter-by-letter as \"O-O-O\").",
+                    "ja": "\"out of office\" の略で、チャットでは \"OOO\" と書き、口頭では \"out of office\" または \"O-O-O\" と読みます。",
+                    "ne": "\"out of office\" को छोटो रूप - च्याटमा \"OOO\" लेखिन्छ र बोल्दा \"out of office\" वा \"O-O-O\" भनिन्छ।",
+                    "zh": "是 \"out of office\" 的缩写 - 聊天里常写作 \"OOO\"，口头常说 \"out of office\" 或逐字母读 \"O-O-O\"。",
+                    "ko": "'out of office'의 줄임말로, 채팅에서는 'OOO'로 쓰고 말할 때는 'out of office' 또는 'O-O-O'라고 읽어요."
+                  },
+                  "example": "Reminder that I'm OOO Friday afternoon.",
+                  "exampleSpokenText": "Reminder that I'm OOO Friday afternoon.",
+                  "exampleUnderline": "OOO"
+                },
+                {
+                  "id": "l94-vp-8",
+                  "en": "EOD",
+                  "spokenText": "E O D",
+                  "shortGloss": {
+                    "ja": "本日終業まで",
+                    "ne": "दिनको अन्त्य",
+                    "zh": "今天下班前",
+                    "ko": "오늘 마감(EOD)"
+                  },
+                  "meaning": {
+                    "en": "end of day: before the close of business today (usually 5 PM in your time zone)",
+                    "ja": "その日の終業時刻（通常は夕方5時頃）までという期限の略語",
+                    "ne": "दिनको काम सकिने समय (प्रायः साँझ ५ बजे) भित्र",
+                    "zh": "当天工作结束前（End of Day，通常指下班前）",
+                    "ko": "오늘 근무 종료 시각(보통 오후 5시)까지를 뜻하는 약어"
+                  },
+                  "example": "Could you send those numbers by EOD today?",
+                  "exampleSpokenText": "Could you send those numbers by end of day today?",
+                  "exampleUnderline": "EOD"
+                },
+                {
+                  "id": "l94-vc-1",
+                  "en": "async",
+                  "spokenText": "async",
+                  "shortGloss": {
+                    "ja": "非同期",
+                    "ne": "एसिंक",
+                    "zh": "异步协作",
+                    "ko": "비동기"
+                  },
+                  "meaning": {
+                    "en": "working and replying on your own schedule instead of live on a call",
+                    "ja": "通話で同時に話すのではなく、各自のペースで作業・返信を進めるやり方（非同期）",
+                    "ne": "लाइभ कलमा नबसी आ-आफ्नो समय तालिका अनुसार काम र रिप्लाई गर्ने तरिका",
+                    "zh": "不必实时连线开会，按各自时间节奏推进工作与回复消息（异步协作）",
+                    "ko": "실시간 통화 대신 각자의 일정에 맞춰 작업하고 답장하며 협업하는 방식(비동기)"
+                  },
+                  "example": "Let's keep this async in the channel instead of booking a meeting.",
+                  "exampleSpokenText": "Let's keep this async in the channel instead of booking a meeting.",
+                  "exampleUnderline": "async"
+                },
+                {
+                  "id": "l94-vp-10",
+                  "en": "heads-up",
+                  "spokenText": "heads up",
+                  "shortGloss": {
+                    "ja": "事前のお知らせ",
+                    "ne": "पूर्वसूचना",
+                    "zh": "提前打个招呼",
+                    "ko": "미리 알림"
+                  },
+                  "meaning": {
+                    "en": "a short, friendly advance warning or FYI before a change or absence happens",
+                    "ja": "予定の変更や離席の前に軽く伝えておく事前のひとこと・共有",
+                    "ne": "कुनै परिवर्तन वा बिदाअघि दिइने छोटो र मित्रवत् पूर्वसूचना",
+                    "zh": "在变动或离开前提前发出的简短善意提醒",
+                    "ko": "일정 변경이나 자리 비움 전에 미리 가볍게 알려 주는 공지"
+                  },
+                  "example": "Quick heads-up, the deck link just moved.",
+                  "exampleSpokenText": "Quick heads-up, the deck link just moved.",
+                  "exampleUnderline": "heads-up"
+                },
+                {
+                  "id": "l94-vp-11",
+                  "en": "bump",
+                  "spokenText": "bump",
+                  "shortGloss": {
+                    "ja": "再通知",
+                    "ne": "माथि ल्याउने",
+                    "zh": "顶帖提醒",
+                    "ko": "다시 올리기"
+                  },
+                  "meaning": {
+                    "en": "gently reply to an older message so a busy teammate sees it again",
+                    "ja": "チャットで流れて埋もれた投稿に軽く返信して、相手の目にとまるよう再度知らせること",
+                    "ne": "व्यस्त च्याटमा छोपिएको पुरानो म्यासेजमा विनम्रतापूर्वक फेरि सम्झाउनु",
+                    "zh": "轻轻回复一条被刷掉的旧消息，好让忙碌的队友再次看到",
+                    "ko": "다른 대화에 묻힌 메시지를 상대가 다시 볼 수 있게 가볍게 끌어올려 알리는 것"
+                  },
+                  "usageNote": {
+                    "en": "You will also hear \"nudge\" for a gentle follow-up reminder, especially when thanking someone (\"Thanks for the nudge!\").",
+                    "ja": "やさしいリマインドを \"nudge\" と言うことも多く、お礼では \"Thanks for the nudge!\" が定番です。",
+                    "ne": "विनम्र सम्झनाका लागि \"nudge\" पनि प्रयोग हुन्छ, विशेष गरी धन्यवाद दिँदा \"Thanks for the nudge!\" भनिन्छ।",
+                    "zh": "礼貌地再提醒一下也常叫 \"nudge\"，回复别人提醒时常说 \"Thanks for the nudge!\"。",
+                    "ko": "가벼운 리마인드를 'nudge'라고도 자주 부르며, 고마움을 전할 때 'Thanks for the nudge!'라고 말해요."
+                  },
+                  "example": "I'll bump that message so it doesn't get buried.",
+                  "exampleSpokenText": "I'll bump that message so it doesn't get buried.",
+                  "exampleUnderline": "bump"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Clean Slack DMs, Fast Replies & Quick Huddles",
+        "ja": "すっきり伝わるSlackのDM・一次返信・ハドル通話",
+        "ne": "स्पष्ट Slack म्यासेज, छिटो रिप्लाई र छोटो हडल",
+        "zh": "清晰 Slack 私信、快速回复与发起简短语音",
+        "ko": "깔끔한 슬랙 DM 질문, 빠른 확인 답장과 허들 연결"
+      },
+      "shortTitle": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "lead": {
+        "en": "Put your greeting and question into one clean DM, soften non-urgent asks, or jump on a five-minute huddle when typing takes too long.",
+        "ja": "挨拶と用件を1通のDMにまとめ、急がない依頼のトーンを和らげたり、文字より早いときは5分だけハドル通話に誘ったりしましょう。",
+        "ne": "अभिवादन र प्रश्न एउटै सफा DM मा राख्न, हतार नभएको अनुरोध नरम बनाउन र छिटो कुरा टुंग्याउन पाँच मिनेटको हडल गर्न सिक्नुहोस्।",
+        "zh": "把问候与具体问题合在一条私信里发出，缓和非紧急请求的语气，或在打字太慢时快速发起五分钟语音。",
+        "ko": "인사와 질문을 한 DM에 깔끔하게 담아 보내고, 급하지 않은 요청을 부드럽게 전하거나 짧은 허들로 빠르게 소통해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "texting-email",
+      "phraseSceneCaption": {
+        "en": "Sending a clear one-message Slack ask and hopping onto a quick five-minute huddle to review a file.",
+        "ja": "用件を1通にまとめたSlackを送り、ファイルを見ながら5分だけハドルで手早くすり合わせる場面です。",
+        "ne": "स्पष्ट Slack म्यासेज पठाएर फाइल हेर्न पाँच मिनेटको छोटो हडलमा जोडिँदै।",
+        "zh": "发出清晰的一条式 Slack 提问，再连线五分钟快速过一遍文件。",
+        "ko": "용건을 한 번에 담은 슬랙 메시지를 보내고 5분 허들로 파일을 빠르게 확인하는 장면이에요."
+      },
+      "phraseSeed": 942,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l94-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l94-cl-1",
+              "situation": {
+                "en": "Putting greeting + ask in one DM & replying fast",
+                "ja": "挨拶と質問を1通のDMにまとめ、相手がすぐ一次返信する",
+                "ne": "अभिवादन र प्रश्न एउटै DM मा पठाउँदा र छिटो जवाफ आउँदा",
+                "zh": "把问候和问题合在一条私信发出并秒回",
+                "ko": "인사와 질문을 한 DM에 담아 보내고 빠르게 확인 답장하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Clean one-line DM",
+                "ja": "あなたの1通目",
+                "ne": "तपाईंको DM",
+                "zh": "你发私信",
+                "ko": "첫 메시지"
+              },
+              "replyRole": {
+                "en": "Fast acknowledgement",
+                "ja": "素早い一次返信",
+                "ne": "छिटो रिप्लाई",
+                "zh": "快速回应",
+                "ko": "빠른 확인 답장"
+              },
+              "prompts": [
+                {
+                  "id": "l94-p-1",
+                  "en": "Hey! Quick question on the launch doc - is section two final?",
+                  "spokenText": "Hey! Quick question on the launch doc, is section two final?",
+                  "tag": {
+                    "en": "One message",
+                    "ja": "1通で完結",
+                    "ne": "एउटै म्यासेज",
+                    "zh": "一条写全",
+                    "ko": "한 번에 질문"
+                  },
+                  "meaning": {
+                    "en": "Putting greeting + ask in one DM & replying fast",
+                    "ja": "お疲れさま！ローンチ資料について1点確認なんだけど、セクション2はもう確定版かな？",
+                    "ne": "हे! लन्च डकबारे छोटो प्रश्न - सेक्सन दुई फाइनल भइसकेको हो?",
+                    "zh": "嗨！快速问一下上线文档的事 - 第二部分定稿了吗？",
+                    "ko": "안녕하세요! 출시 문서 관련해서 짧게 여쭤볼게요. 섹션 2는 최종 확정인가요?"
+                  }
+                },
+                {
+                  "id": "l94-p-2",
+                  "en": "Hope your day's going well! Quick question about...",
+                  "spokenText": "Hope your day's going well! Quick question about.",
+                  "tag": {
+                    "en": "Warm opener",
+                    "ja": "ていねい",
+                    "ne": "न्यानो सुरुवात",
+                    "zh": "温和开场",
+                    "ko": "다정한 시작"
+                  },
+                  "meaning": {
+                    "en": "Putting greeting + ask in one DM & replying fast",
+                    "ja": "今日もお仕事順調でしょうか！〜について1点だけ質問なのですが…",
+                    "ne": "आजको दिन राम्रो बित्दैछ होला! ... बारे एउटा छोटो प्रश्न थियो।",
+                    "zh": "希望你今天一切顺利！想快速请教一个关于……的问题",
+                    "ko": "오늘 하루 잘 보내고 계시길 바라요! 다름이 아니라 ... 관련해서 짧게 여쭤볼 게 있는데요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l94-r-1",
+                  "en": "Saw this! Pulling the numbers now.",
+                  "spokenText": "Saw this! Pulling the numbers now.",
+                  "tag": {
+                    "en": "Fast ack",
+                    "ja": "すぐ反応",
+                    "ne": "देखेको संकेत",
+                    "zh": "秒回确认",
+                    "ko": "빠른 확인"
+                  },
+                  "meaning": {
+                    "en": "Putting greeting + ask in one DM & replying fast",
+                    "ja": "確認しました！今データを出しています。",
+                    "ne": "देखेँ है! अहिल्यै नम्बरहरू निकाल्दैछु।",
+                    "zh": "看到啦！正在拉数据。",
+                    "ko": "메시지 봤어요! 지금 바로 숫자 뽑고 있습니다."
+                  }
+                },
+                {
+                  "id": "l94-r-2",
+                  "en": "On it - I'll send that over by 3 PM!",
+                  "spokenText": "On it, I'll send that over by 3 PM!",
+                  "tag": {
+                    "en": "Set ETA",
+                    "ja": "時刻を共有",
+                    "ne": "समय तोक्ने",
+                    "zh": "给明确时间",
+                    "ko": "예상 시간 공유"
+                  },
+                  "meaning": {
+                    "en": "Putting greeting + ask in one DM & replying fast",
+                    "ja": "了解、取りかかります！3時までにお送りしますね！",
+                    "ne": "हुन्छ, म लागिहालेँ - दिउँसो ३ बजेसम्म पठाइदिन्छु है!",
+                    "zh": "收到，正在弄 - 我下午三点前发给你！",
+                    "ko": "확인했어요, 바로 챙겨서 오후 3시까지 보내드릴게요!"
+                  }
+                },
+                {
+                  "id": "l94-r-3",
+                  "en": "Yep! Dropping the link right here.",
+                  "spokenText": "Yep! Dropping the link right here.",
+                  "tag": {
+                    "en": "Instant link",
+                    "ja": "すぐリンク",
+                    "ne": "तुरुन्तै लिंक",
+                    "zh": "秒发链接",
+                    "ko": "바로 링크 전달"
+                  },
+                  "meaning": {
+                    "en": "Putting greeting + ask in one DM & replying fast",
+                    "ja": "あるよ！すぐここにリンク貼っておくね。",
+                    "ne": "हजुर छ! म यहीँ लिंक राखिदिँदैछु है।",
+                    "zh": "有哒！我直接把链接发在这儿。",
+                    "ko": "네! 바로 여기에 링크 올려 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Never send a bare \"Hey\" and wait before typing your question - put both in one message so nobody worries something broke.",
+                "ja": "挨拶だけの \"Hey\" を単発で送ると相手を身構えさせてしまうので、最初の1通に必ず用件まで一緒に入れましょう。",
+                "ne": "खाली \"Hey\" मात्र पठाएर नकुर्नुहोस् - न्यानो अभिवादन र प्रश्न एउटै म्यासेजमा राख्दा कसैलाई तनाव हुँदैन।",
+                "zh": "千万别单发一句“Hey”干等，把问候和问题一起发过去，收到后也能用“Saw this!”秒回让人安心。",
+                "ko": "단독 'Hey'만 보내고 기다리지 말고, 첫 메시지에 인사와 질문을 함께 담아 상대를 안심시키세요."
+              }
+            },
+            {
+              "id": "l94-cl-2",
+              "situation": {
+                "en": "Softening non-urgent asks & pinging async",
+                "ja": "急ぎでないお願いを柔らかく送り、余裕を持って返す",
+                "ne": "हतार नभएको अनुरोध नरम बनाउँदा र एसिंक जवाफ दिँदा",
+                "zh": "缓和非紧急请求并约定异步或下班前回复",
+                "ko": "급하지 않은 요청 부드럽게 건네고 여유 있게 답하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Low-pressure ping",
+                "ja": "柔らかい依頼",
+                "ne": "नरम अनुरोध",
+                "zh": "温和发送",
+                "ko": "부담 없는 요청"
+              },
+              "replyRole": {
+                "en": "Teammate replies",
+                "ja": "相手の返信",
+                "ne": "सहकर्मीको जवाफ",
+                "zh": "同事回应",
+                "ko": "동료 답장"
+              },
+              "prompts": [
+                {
+                  "id": "l94-p-3",
+                  "en": "Whenever you get a chance, could you take a look at this?",
+                  "spokenText": "Whenever you get a chance, could you take a look at this?",
+                  "meaning": {
+                    "en": "Softening non-urgent asks & pinging async",
+                    "ja": "手が空いたタイミングで構わないので、こちら一度見ていただけますか？",
+                    "ne": "तपाईंलाई फुर्सद मिलेको बेला यसलाई एकपटक हेरिदिन सक्नुहुन्छ कि?",
+                    "zh": "你什么时候方便抽空帮我看一眼这个好吗？",
+                    "ko": "편하실 때 시간 나면 이거 한번 봐주실 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l94-p-4",
+                  "en": "No rush at all - tomorrow morning works too.",
+                  "spokenText": "No rush at all, tomorrow morning works too.",
+                  "meaning": {
+                    "en": "Softening non-urgent asks & pinging async",
+                    "ja": "全然急ぎではないので、明日の朝でも大丈夫です！",
+                    "ne": "कत्ति पनि हतार छैन है - भोलि बिहान हेर्दा पनि एकदम हुन्छ।",
+                    "zh": "完全不急 - 明天早上看也行。",
+                    "ko": "전혀 급하지 않아요. 내일 오전에 봐주셔도 괜찮습니다."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l94-r-4",
+                  "en": "Got it, I'll ping you with feedback by EOD!",
+                  "spokenText": "Got it, I'll ping you with feedback by E O D!",
+                  "meaning": {
+                    "en": "Softening non-urgent asks & pinging async",
+                    "ja": "了解です、今日の終業（EOD）までにフィードバック送りますね！",
+                    "ne": "बुझेँ, आज दिनको अन्त्य (EOD) सम्ममा प्रतिक्रिया पठाउँछु है!",
+                    "zh": "收到，我今天下班前（EOD）把反馈发你！",
+                    "ko": "알겠어요, 오늘 마감(EOD) 전까지 피드백 드릴게요!"
+                  }
+                },
+                {
+                  "id": "l94-r-5",
+                  "en": "Sorry I haven't gotten back to you - looking right now!",
+                  "spokenText": "Sorry I haven't gotten back to you, looking right now!",
+                  "meaning": {
+                    "en": "Softening non-urgent asks & pinging async",
+                    "ja": "お返事遅くなってすみません、今すぐ確認しますね！",
+                    "ne": "जवाफ फर्काउन ढिला भएकोमा माफ गर्नुस् - म अहिल्यै हेर्दैछु!",
+                    "zh": "不好意思一直没回你 - 我现在马上看！",
+                    "ko": "답장이 늦어 죄송해요. 지금 바로 확인해 볼게요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Adding \"Whenever you get a chance\" or \"No rush\" keeps short text pings friendly instead of demanding.",
+                "ja": "文字だけの短い依頼はキツく響きやすいので、\"No rush\" や \"by EOD\" でトーンと期限を柔らかく伝えます。",
+                "ne": "छोटो म्यासेजमा \"No rush\" थप्दा आदेश दिएजस्तो नसुनिई मित्रवत् सुनिन्छ।",
+                "zh": "加上“Whenever you get a chance”或“No rush”，能避免简短文字请求听起来像在催命。",
+                "ko": "텍스트 요청은 딱딱해 보이기 쉬우므로 'No rush' 같은 표현으로 여유를 주면 훨씬 부드러워요."
+              }
+            },
+            {
+              "id": "l94-cl-3",
+              "situation": {
+                "en": "Suggesting or accepting a quick five-minute huddle",
+                "ja": "5分だけのハドル通話に誘う・応じる・非同期を提案する",
+                "ne": "पाँच मिनेटको हडल प्रस्ताव गर्दा, स्वीकार्दा वा एसिंक रोज्दा",
+                "zh": "提议五分钟语音、爽快接起或改用异步沟通",
+                "ko": "5분 허들 제안하기, 수락하기, 비동기 제안하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Teammate pings",
+                "ja": "同僚の提案",
+                "ne": "सहकर्मीको सन्देश",
+                "zh": "同事发来",
+                "ko": "동료의 제안"
+              },
+              "replyRole": {
+                "en": "How you respond",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l94-p-5",
+                  "en": "Got five minutes for a quick huddle?",
+                  "spokenText": "Got five minutes for a quick huddle?",
+                  "meaning": {
+                    "en": "Suggesting or accepting a quick five-minute huddle",
+                    "ja": "5分だけサクッとハドルつないでもいい？",
+                    "ne": "छोटो हडलका लागि पाँच मिनेट समय छ?",
+                    "zh": "有五分钟快速连个语音（huddle）吗？",
+                    "ko": "잠깐 5분만 허들 가능하실까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l94-r-6",
+                  "en": "Sure, give me two minutes to wrap this up!",
+                  "spokenText": "Sure, give me two minutes to wrap this up!",
+                  "tag": {
+                    "en": "Join in 2 mins",
+                    "ja": "2分後に参加",
+                    "ne": "२ मिनेटमा",
+                    "zh": "两分钟后进",
+                    "ko": "2분 뒤 연결"
+                  },
+                  "meaning": {
+                    "en": "Suggesting or accepting a quick five-minute huddle",
+                    "ja": "いいよ、今やってるのを片づけるから2分だけ待ってね！",
+                    "ne": "हुन्छ नि, यो काम टुंग्याउन मलाई दुई मिनेट दिनुस् है!",
+                    "zh": "好呀，等我两分钟把手头这点收个尾！",
+                    "ko": "그럼요, 지금 하던 것만 마무리하게 딱 2분만 주세요!"
+                  }
+                },
+                {
+                  "id": "l94-r-7",
+                  "en": "Huddle is way faster - calling you right now!",
+                  "spokenText": "Huddle is way faster, calling you right now!",
+                  "tag": {
+                    "en": "Call now",
+                    "ja": "今すぐ通話",
+                    "ne": "तुरुन्तै कल",
+                    "zh": "立刻连线",
+                    "ko": "바로 통화"
+                  },
+                  "meaning": {
+                    "en": "Suggesting or accepting a quick five-minute huddle",
+                    "ja": "ハドルのほうがずっと早いから、今すぐかけるね！",
+                    "ne": "हडल नै धेरै छिटो हुन्छ - अहिल्यै कल गर्दैछु है!",
+                    "zh": "连语音快多啦 - 我这就打给你！",
+                    "ko": "허들이 훨씬 빠르죠. 지금 바로 걸게요!"
+                  }
+                },
+                {
+                  "id": "l94-r-8",
+                  "en": "Can we keep this async? I'm on another call right now.",
+                  "spokenText": "Can we keep this async? I'm on another call right now.",
+                  "tag": {
+                    "en": "Prefer async",
+                    "ja": "非同期で",
+                    "ne": "एसिंक रोज्दा",
+                    "zh": "改用异步",
+                    "ko": "비동기 요청"
+                  },
+                  "meaning": {
+                    "en": "Suggesting or accepting a quick five-minute huddle",
+                    "ja": "ごめん、今は別の通話中なので非同期（チャット）のまま進めてもいい？",
+                    "ne": "म अहिले अर्को कलमा छु, त्यसैले यसलाई एसिंक (च्याटमै) राख्न मिल्छ?",
+                    "zh": "我现在正在另一个会上，咱们先异步发消息聊行吗？",
+                    "ko": "지금 다른 통화 중이라서 메시지로 비동기 진행해도 될까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Giving a five-minute cap makes teammates much happier to hop on a quick voice call.",
+                "ja": "「5分だけ」と時間を区切ることで、相手も構えずにハドルに入りやすくなります。",
+                "ne": "'पाँच मिनेट मात्र' भनी समय तोक्दा सहकर्मीलाई तुरुन्तै कलमा जोडिन सहज हुन्छ।",
+                "zh": "加上“五分钟”上限，双方都能毫无压力地随时连线沟通。",
+                "ko": "'5분만'이라고 시간을 정해 두면 동료도 부담 없이 바로 통화에 들어올 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l94-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Thursday Morning: Minho's Quick Slack Ask & Huddle",
+            "ja": "木曜の朝：ミンホのすっきりしたSlack質問と5分ハドル",
+            "ne": "बिहीबार बिहान: मिन्होको स्पष्ट Slack प्रश्न र हडल",
+            "zh": "周四上午：珉豪的清晰 Slack 提问与五分钟语音",
+            "ko": "목요일 오전: 민호의 깔끔한 슬랙 질문과 5분 허들"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Thursday morning at his desk. Minho opens Slack to double-check a final detail on the launch doc with his teammate Sam before the client review.",
+            "ja": "木曜の朝、自分のデスクにて。クライアント確認の前に、ミンホがSlackで同僚のサムにローンチ資料の最終確認を送ります。",
+            "ne": "बिहीबार बिहान आफ्नो डेस्कमा। क्लाइन्ट रिभ्युअघि मिन्होले लन्च डकको अन्तिम विवरण पक्का गर्न सहकर्मी सामलाई Slack मा म्यासेज पठाउँछन्।",
+            "zh": "周四上午在工位上。客户评审前，珉豪打开 Slack 给队友山姆发私信，确认上线文档的最后一处细节。",
+            "ko": "목요일 오전 자신의 자리에서. 고객사 리뷰를 앞두고 민호가 동료 샘에게 슬랙으로 출시 문서의 마지막 세부 사항을 확인합니다."
+          },
+          "turns": [
+            {
+              "id": "l94-c1-t1",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Hey Sam! Quick question on the launch doc - is section two final?",
+              "spokenText": "Hey Sam! Quick question on the launch doc, is section two final?",
+              "highlights": [
+                "Quick question on the launch doc - is section two final?"
+              ],
+              "meaning": {
+                "en": "Hey Sam! Quick question on the launch doc - is section two final?",
+                "ja": "お疲れさま、サム！ローンチ資料について1点確認なんだけど、セクション2はもう確定版かな？",
+                "ne": "हे साम! लन्च डकबारे छोटो प्रश्न - सेक्सन दुई फाइनल भइसकेको हो?",
+                "zh": "嗨，山姆！快速问一下上线文档的事 - 第二部分定稿了吗？",
+                "ko": "샘, 안녕하세요! 출시 문서 관련해서 짧게 여쭤볼게요. 섹션 2는 최종 확정인가요?"
+              }
+            },
+            {
+              "id": "l94-c1-t2",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Saw this! Almost done - got five minutes for a quick huddle?",
+              "spokenText": "Saw this! Almost done, got five minutes for a quick huddle?",
+              "highlights": [
+                "Saw this!",
+                "got five minutes for a quick huddle?"
+              ],
+              "meaning": {
+                "en": "Saw this! Almost done - got five minutes for a quick huddle?",
+                "ja": "見ました！ほぼ終わってるんだけど、5分だけサクッとハドルできる？",
+                "ne": "देखेँ है! लगभग सकियो - छोटो हडलका लागि पाँच मिनेट समय छ?",
+                "zh": "看到啦！差不多弄好了 - 有五分钟快速连个语音吗？",
+                "ko": "메시지 봤어요! 거의 다 됐는데, 잠깐 5분만 허들 가능해요?"
+              }
+            },
+            {
+              "id": "l94-c1-t3",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Sure! Or we can keep it async if you're busy.",
+              "spokenText": "Sure! Or we can keep it async if you're busy.",
+              "highlights": [
+                "async"
+              ],
+              "meaning": {
+                "en": "Sure! Or we can keep it async if you're busy.",
+                "ja": "いいよ！もし忙しければ非同期（チャット）のままでも大丈夫だよ。",
+                "ne": "हुन्छ नि! तर तिमी व्यस्त छौ भने एसिंक (च्याटमै) राख्दा पनि हुन्छ है।",
+                "zh": "可以呀！要是你忙的话咱们异步发消息聊也行。",
+                "ko": "좋아요! 혹시 바쁘시면 비동기로 메시지로만 남겨 두셔도 괜찮고요."
+              }
+            },
+            {
+              "id": "l94-c1-t4",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Huddle is way faster - calling you right now!",
+              "spokenText": "Huddle is way faster, calling you right now!",
+              "highlights": [
+                "Huddle"
+              ],
+              "meaning": {
+                "en": "Huddle is way faster - calling you right now!",
+                "ja": "ハドルのほうがずっと早いから、今すぐかけるね！",
+                "ne": "हडल नै धेरै छिटो हुन्छ - अहिल्यै कल गर्दैछु है!",
+                "zh": "连语音快多啦 - 我这就打给你！",
+                "ko": "허들이 훨씬 빠르죠. 지금 바로 걸게요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Channel Threads, Focus Time & OOO Updates",
+        "ja": "チャンネルのスレッド整理・集中作業・休暇（OOO）の共有",
+        "ne": "च्यानल थ्रेड, एकाग्र कामको समय र बिदा (OOO) जानकारी",
+        "zh": "频道讨论串整理、专注时段与休假交接",
+        "ko": "채널 스레드 정리, 집중 업무 시간과 부재중(OOO) 공유"
+      },
+      "shortTitle": {
+        "en": "Threads & OOO Status",
+        "ja": "スレッドと不在共有",
+        "ne": "थ्रेड र OOO जानकारी",
+        "zh": "讨论串与休假同步",
+        "ko": "스레드와 부재중 안내"
+      },
+      "lead": {
+        "en": "Keep busy channels tidy with threads, nudge buried messages warmly, and let teammates know clearly when you're heads-down or OOO.",
+        "ja": "スレッド返信でチャンネルを綺麗に保ち、埋もれた連絡を優しくリマインドし、集中作業中や休暇（OOO）の引き継ぎを明確に伝えましょう。",
+        "ne": "थ्रेडमा रिप्लाई गरेर च्यानल सफा राख्न, पुरानो म्यासेज विनम्रतापूर्वक सम्झाउन र आफू बिदामा (OOO) हुँदा स्पष्ट जानकारी दिन सिक्नुहोस्।",
+        "zh": "用讨论串保持公共频道整洁，友好顶起被刷掉的消息，并在专注赶工或休假不在岗时清晰同步交接人。",
+        "ko": "스레드 답글로 공개 채널을 깔끔히 유지하고, 묻힌 메시지를 부드럽게 리마인드하며, 집중 업무나 휴가(OOO) 일정을 명확히 알려 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Replying inside a tidy Slack thread and letting the channel know who is covering while you are OOO.",
+        "ja": "スレッド内に返信してチャンネルをすっきり保ちつつ、明日の休暇（OOO）中の代理担当を共有する場面です。",
+        "ne": "सफा थ्रेडभित्र रिप्लाई गर्दै भोलि आफू OOO हुँदा कसले काम हेर्छ भनी जानकारी गराउँदै।",
+        "zh": "在讨论串内回复以免刷屏，同时告知大家明天休假期间由谁代为跟进。",
+        "ko": "스레드로 깔끔하게 답변을 달고 내일 휴가(OOO) 동안 누가 업무를 대신 봐주는지 공유하는 장면이에요."
+      },
+      "phraseSeed": 943,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l94-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l94-cl-4",
+              "situation": {
+                "en": "Keeping public channels tidy with threads & @mentions",
+                "ja": "スレッド返信と@メンションでチャンネルを整理して共有する",
+                "ne": "थ्रेड र @मेन्सन प्रयोग गरी पब्लिक च्यानल सफा राख्दा",
+                "zh": "用讨论串和 @提醒 保持公共频道整洁并同步信息",
+                "ko": "스레드 답글과 @멘션으로 공개 채널 깔끔하게 정리하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you post",
+                "ja": "あなたの投稿",
+                "ne": "तपाईंको पोस्ट",
+                "zh": "你发帖",
+                "ko": "이렇게 올려요"
+              },
+              "replyRole": {
+                "en": "Teammates reply",
+                "ja": "同僚の反応",
+                "ne": "सहकर्मीको जवाफ",
+                "zh": "同事回应",
+                "ko": "동료 반응"
+              },
+              "prompts": [
+                {
+                  "id": "l94-p-6",
+                  "en": "Replying in thread to keep the channel clean!",
+                  "spokenText": "Replying in thread to keep the channel clean!",
+                  "tag": {
+                    "en": "Tidy thread",
+                    "ja": "スレッド整理",
+                    "ne": "सफा थ्रेड",
+                    "zh": "收进讨论串",
+                    "ko": "스레드 정리"
+                  },
+                  "meaning": {
+                    "en": "Keeping public channels tidy with threads & @mentions",
+                    "ja": "チャンネルが流れないようにスレッドで返信しますね！",
+                    "ne": "च्यानल सफा राख्न म थ्रेडमा रिप्लाई गर्दैछु है!",
+                    "zh": "我在讨论串里回复哈，免得刷屏频道！",
+                    "ko": "채널이 복잡해지지 않게 스레드로 답변 남길게요!"
+                  }
+                },
+                {
+                  "id": "l94-p-7",
+                  "en": "Looping in @Jordan here for visibility.",
+                  "spokenText": "Looping in Jordan here for visibility.",
+                  "tag": {
+                    "en": "@Mention",
+                    "ja": "共有のためタグ",
+                    "ne": "@मेन्सन",
+                    "zh": "艾特同步",
+                    "ko": "@태그 공유"
+                  },
+                  "meaning": {
+                    "en": "Keeping public channels tidy with threads & @mentions",
+                    "ja": "情報共有のため、ここでジョーダンさんもスレッドにタグ付けしますね。",
+                    "ne": "जानकारीका लागि यहाँ @Jordan लाई पनि जोड्दैछु है।",
+                    "zh": "我把 @Jordan 也拉进这条讨论里方便同步信息。",
+                    "ko": "내용 공유차 여기에 조던 님도 태그해 둘게요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l94-r-9",
+                  "en": "Thanks! Let me know if you need quick context.",
+                  "spokenText": "Thanks! Let me know if you need quick context.",
+                  "meaning": {
+                    "en": "Keeping public channels tidy with threads & @mentions",
+                    "ja": "ありがとう！もし背景の補足が必要ならいつでも言ってね。",
+                    "ne": "धन्यवाद! यसबारे छोटो पृष्ठभूमि बुझ्नुपरे मलाई भन्नुस् है।",
+                    "zh": "谢谢！如果需要简单了解前因后果随时跟我说。",
+                    "ko": "고마워요! 앞뒤 맥락 설명이 필요하시면 언제든 말씀해 주세요."
+                  }
+                },
+                {
+                  "id": "l94-r-10",
+                  "en": "Dropped a checkmark emoji reaction so you know I saw it!",
+                  "spokenText": "Dropped a checkmark emoji reaction so you know I saw it!",
+                  "meaning": {
+                    "en": "Keeping public channels tidy with threads & @mentions",
+                    "ja": "確認済みの合図にチェックマークの絵文字リアクションを押しておいたよ！",
+                    "ne": "मैले देखेँ भनी थाहा पाउन चेक मार्क इमोजी रियाक्सन थिचिदिएको छु है!",
+                    "zh": "我点了下对勾表情回应，好让你知道我看到了！",
+                    "ko": "확인했다는 표시로 체크 이모지 반응 남겨 두었어요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Adding \"for visibility\" when you @mention a teammate shows it is an FYI rather than dumping an urgent task on them.",
+                "ja": "for visibility を添えてメンションすると「作業依頼ではなく情報共有用です」とすぐ伝わります。",
+                "ne": "\"for visibility\" थप्दा काम थोपरेको नभई जानकारीका लागि मात्र ट्याग गरेको प्रस्ट हुन्छ।",
+                "zh": "加上 for visibility 表示“供你知悉”，不会让被艾特的人误以为突然多了新活。",
+                "ko": "'for visibility'를 붙이면 당장 처리할 업무가 아니라 참고용 공유라는 뜻이 명확해져요."
+              }
+            },
+            {
+              "id": "l94-cl-5",
+              "situation": {
+                "en": "Bumping a buried message & thanking for the nudge",
+                "ja": "流れたメッセージを優しくリマインドし、気持ちよく応じる",
+                "ne": "छोपिएको म्यासेज माथि ल्याउँदा र सम्झाइदिएकोमा धन्यवाद दिँदा",
+                "zh": "温和顶起被刷掉的消息并爽快回应",
+                "ko": "묻힌 메시지 부드럽게 올리기와 리마인드에 감사하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Gentle bump",
+                "ja": "優しいリマインド",
+                "ne": "विनम्र रिमाइन्डर",
+                "zh": "轻轻顶一下",
+                "ko": "가벼운 리마인드"
+              },
+              "replyRole": {
+                "en": "Warm response",
+                "ja": "気持ちいい返し",
+                "ne": "न्यानो जवाफ",
+                "zh": "爽快回应",
+                "ko": "기분 좋은 답장"
+              },
+              "prompts": [
+                {
+                  "id": "l94-p-8",
+                  "en": "Just bumping this in case it got buried!",
+                  "spokenText": "Just bumping this in case it got buried!",
+                  "meaning": {
+                    "en": "Bumping a buried message & thanking for the nudge",
+                    "ja": "埋もれてしまっているかもしれないので、念のためリマインドしますね！",
+                    "ne": "अरू म्यासेजमाझ छोपियो कि भनेर एकपटक फेरि माथि ल्याएको है!",
+                    "zh": "怕这条消息被刷掉了，我轻轻顶一下哈！",
+                    "ko": "메시지가 묻혔을지 몰라서 가볍게 다시 끌어올려요!"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l94-r-11",
+                  "en": "Thanks for the nudge! Looking at it right now.",
+                  "spokenText": "Thanks for the nudge! Looking at it right now.",
+                  "meaning": {
+                    "en": "Bumping a buried message & thanking for the nudge",
+                    "ja": "リマインドありがとうございます！今すぐ確認しますね。",
+                    "ne": "सम्झाइदिनुभएकोमा धन्यवाद! म अहिल्यै हेर्दैछु।",
+                    "zh": "谢谢提醒！我现在马上看。",
+                    "ko": "리마인드해 주셔서 고마워요! 지금 바로 살펴볼게요."
+                  }
+                },
+                {
+                  "id": "l94-r-12",
+                  "en": "Oops, missed that ping - taking a look before EOD!",
+                  "spokenText": "Oops, missed that ping, taking a look before E O D!",
+                  "meaning": {
+                    "en": "Bumping a buried message & thanking for the nudge",
+                    "ja": "あっ、その連絡を見逃していました！今日中（EOD）に確認しますね。",
+                    "ne": "ओहो, त्यो म्यासेज छुटेछ - आज साँझ (EOD) अगाडि नै हेर्छु है!",
+                    "zh": "哎呀漏看那条消息了 - 今天下班前一定看！",
+                    "ko": "앗, 그 메시지를 놓쳤네요. 오늘 퇴근 전까지 꼭 확인할게요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying \"in case it got buried\" blames the fast chat stream rather than your coworker.",
+                "ja": "「埋もれてるかもなので」と流れた画面のせいにすると、角を立てずに催促できます。",
+                "ne": "च्याटको भीडलाई कारण देखाएर सम्झाउँदा सहकर्मीलाई नराम्रो लाग्दैन।",
+                "zh": "把原因归于消息刷得太快，提醒队友时双方都完全不尴尬。",
+                "ko": "메시지가 묻혔을지 모른다고 완곡하게 말하면 서로 부담 없이 다시 챙길 수 있어요."
+              }
+            },
+            {
+              "id": "l94-cl-6",
+              "situation": {
+                "en": "Protecting focus time & posting OOO coverage",
+                "ja": "集中作業や離席、休暇（OOO）の代理担当を伝える",
+                "ne": "एकाग्र समय, खाजा ब्रेक र OOO हुँदा काम हेर्ने व्यक्तिको जानकारी दिँदा",
+                "zh": "说明专注时段、暂离或休假代班人选",
+                "ko": "집중 업무 시간, 자리 비움, 휴가(OOO) 대직자 알리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Status update",
+                "ja": "ステータス共有",
+                "ne": "स्टाटस अपडेट",
+                "zh": "状态同步",
+                "ko": "상태 공유"
+              },
+              "replyRole": {
+                "en": "Channel replies",
+                "ja": "周囲の返し",
+                "ne": "टिमको जवाफ",
+                "zh": "队友回应",
+                "ko": "팀원 반응"
+              },
+              "prompts": [
+                {
+                  "id": "l94-p-9",
+                  "en": "I'm heads-down on client edits until 2, so I might be slow on Slack.",
+                  "spokenText": "I'm heads-down on client edits until 2, so I might be slow on Slack.",
+                  "tag": {
+                    "en": "Focus time",
+                    "ja": "集中作業",
+                    "ne": "एकाग्र समय",
+                    "zh": "专注时段",
+                    "ko": "집중 업무"
+                  },
+                  "meaning": {
+                    "en": "Protecting focus time & posting OOO coverage",
+                    "ja": "2時までクライアント修正に集中しているため、Slackの反応が少し遅くなるかもしれません。",
+                    "ne": "म २ बजेसम्म क्लाइन्ट एडिटमा केन्द्रित छु, त्यसैले Slack मा रिप्लाई अलि ढिलो हुन सक्छ।",
+                    "zh": "两点前我都在埋头改客户稿，Slack 回复可能会慢一点。",
+                    "ko": "2시까지 고객사 수정 작업에 집중하고 있어서 슬랙 확인이 조금 늦을 수 있어요."
+                  }
+                },
+                {
+                  "id": "l94-p-10",
+                  "en": "Quick heads-up, I'll be OOO tomorrow, so Maya is covering.",
+                  "spokenText": "Quick heads-up, I'll be out of office tomorrow, so Maya is covering.",
+                  "tag": {
+                    "en": "OOO + backup",
+                    "ja": "休暇引き継ぎ",
+                    "ne": "OOO जानकारी",
+                    "zh": "休假交接",
+                    "ko": "부재중 안내"
+                  },
+                  "meaning": {
+                    "en": "Protecting focus time & posting OOO coverage",
+                    "ja": "事前にお知らせです。明日はお休み（OOO）をいただくため、マヤが代理で対応します。",
+                    "ne": "पूर्वसूचना है, म भोलि बिदामा (OOO) हुनेछु, त्यसैले मायाले काम हेर्नुहुनेछ।",
+                    "zh": "提前知会大家一声，我明天休假不在（OOO），由 Maya 代为跟进。",
+                    "ko": "미리 공유드려요. 내일은 제가 휴가(OOO)라 마야 님이 대신 업무를 봐주실 거예요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l94-r-13",
+                  "en": "Stepping away for lunch, back around 1:15!",
+                  "spokenText": "Stepping away for lunch, back around 1:15!",
+                  "tag": {
+                    "en": "Lunch BRB",
+                    "ja": "離席連絡",
+                    "ne": "लन्च ब्रेक",
+                    "zh": "暂离同步",
+                    "ko": "점심 자리비움"
+                  },
+                  "meaning": {
+                    "en": "Protecting focus time & posting OOO coverage",
+                    "ja": "お昼で少し席を外します、1時15分頃に戻ります！",
+                    "ne": "लन्चको लागि निस्किँदैछु, १:१५ तिर फर्किन्छु है!",
+                    "zh": "我去吃个午饭，大概一点一刻回来！",
+                    "ko": "점심 먹으러 잠시 자리 비웁니다. 1시 15분쯤 돌아올게요!"
+                  }
+                },
+                {
+                  "id": "l94-r-14",
+                  "en": "Got it, thanks for the heads-up! Enjoy your day off.",
+                  "spokenText": "Got it, thanks for the heads-up! Enjoy your day off.",
+                  "tag": {
+                    "en": "Acknowledge",
+                    "ja": "了解",
+                    "ne": "बुझेँ",
+                    "zh": "收到祝福",
+                    "ko": "확인 답장"
+                  },
+                  "meaning": {
+                    "en": "Protecting focus time & posting OOO coverage",
+                    "ja": "了解です、事前にお知らせありがとう！お休みゆっくり過ごしてね。",
+                    "ne": "बुझेँ, पूर्वसूचनाका लागि धन्यवाद! बिदा रमाइलोसँग बिताउनुस् है।",
+                    "zh": "收到，谢谢提前告知！休假玩得开心呀。",
+                    "ko": "확인했어요, 미리 알려줘서 고마워요! 휴가 잘 보내고 오세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Posting clear focus blocks, lunch windows, and who is covering while you are OOO keeps remote teams relaxed.",
+                "ja": "集中時間・ランチ離席・休暇中の代理担当を先に出しておけば、連絡がつく時間が周囲にすぐ伝わります。",
+                "ne": "फोकस समय, खाजा समय र बिदामा काम हेर्ने साथीको नाम पहिल्यै लेख्दा रिमोट टिममा अलमल हुँदैन।",
+                "zh": "提前说清专注时段、午饭暂离和休假代班人，远程团队沟通预期最清晰。",
+                "ko": "집중 시간, 점심시간, 휴가 대직자를 먼저 공유해 두면 원격 근무 중에도 서로 안심하고 일할 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l94-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Later That Day: Channel Thread & Minho's OOO Coverage",
+            "ja": "その日の午後：スレッド整理とミンホの不在（OOO）共有",
+            "ne": "त्यही दिउँसो: च्यानल थ्रेड र मिन्होको OOO जानकारी",
+            "zh": "当天下午：频道讨论串与珉豪的休假交接",
+            "ko": "그날 오후: 채널 스레드 답변과 민호의 부재중(OOO) 공유"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Later that afternoon in the #launch-team channel. After wrapping up their morning edits, Sam bumps an earlier vendor message while Minho keeps the channel tidy and shares his Friday OOO plan.",
+            "ja": "その日の午後、#launch-team チャンネルにて。午前の修正を終えたあと、サムが流れていた取引先の連絡をリマインドし、ミンホがスレッドで返信しつつ明日の休暇（OOO）を共有します。",
+            "ne": "त्यही दिन दिउँसो #launch-team च्यानलमा। बिहानको एडिट सकिएपछि सामले छोपिएको भेन्डर म्यासेज माथि ल्याउँछन्, र मिन्होले थ्रेडमा जवाफ दिँदै भोलि OOO रहने जानकारी दिन्छन्।",
+            "zh": "当天下午在 #launch-team 频道里。敲定上午的修改后，山姆轻轻顶起一条之前被刷掉的供应商消息，珉豪则在讨论串里回复并同步明天的休假安排。",
+            "ko": "그날 오후 #launch-team 채널. 오전 수정을 마친 뒤 샘이 묻혀 있던 업체 메시지를 다시 끌어올리고, 민호는 스레드로 답하며 내일 휴가(OOO) 일정을 공유합니다."
+          },
+          "turns": [
+            {
+              "id": "l94-c2-t1",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Just bumping this in case it got buried! Is the vendor form signed?",
+              "spokenText": "Just bumping this in case it got buried! Is the vendor form signed?",
+              "highlights": [
+                "Just bumping this in case it got buried!"
+              ],
+              "meaning": {
+                "en": "Just bumping this in case it got buried! Is the vendor form signed?",
+                "ja": "埋もれてるかもなので念のためリマインド！取引先の書類ってもうサイン済んだかな？",
+                "ne": "छोपियो कि भनेर सम्झाएको है! भेन्डर फारममा साइन भइसक्यो त?",
+                "zh": "怕被刷掉顶一下哈！供应商表格签好字了吗？",
+                "ko": "묻혔을지 몰라 다시 올려요! 업체 서류는 서명 완료됐나요?"
+              }
+            },
+            {
+              "id": "l94-c2-t2",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Replying in thread to keep the channel clean! Just signed it.",
+              "spokenText": "Replying in thread to keep the channel clean! Just signed it.",
+              "highlights": [
+                "Replying in thread to keep the channel clean!"
+              ],
+              "meaning": {
+                "en": "Replying in thread to keep the channel clean! Just signed it.",
+                "ja": "チャンネルが流れないようにスレッドで返信するね！今ちょうどサインしたよ。",
+                "ne": "च्यानल सफा राख्न थ्रेडमा रिप्लाई गर्दैछु है! भर्खरै साइन गरेँ।",
+                "zh": "我在讨论串里回复免得刷屏哈！刚刚签好啦。",
+                "ko": "채널 깔끔하게 스레드로 답글 달게요! 방금 서명 마쳤어요."
+              }
+            },
+            {
+              "id": "l94-c2-t3",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Lifesaver, thanks Minho! Should I tag you on tomorrow's invoice too?",
+              "spokenText": "Lifesaver, thanks Minho! Should I tag you on tomorrow's invoice too?",
+              "highlights": [],
+              "meaning": {
+                "en": "Lifesaver, thanks Minho! Should I tag you on tomorrow's invoice too?",
+                "ja": "助かった、ありがとうミンホ！明日の請求書の件もメンションして大丈夫？",
+                "ne": "ठूलो गुन लाग्यो, धन्यवाद मिन्हो! भोलिको बिलमा पनि तिमीलाई ट्याग गरौँ त?",
+                "zh": "救星啊，谢啦珉豪！明天的账单我也艾特你吗？",
+                "ko": "정말 살았네요, 고마워요 민호 님! 내일 청구서 건도 태그해 드릴까요?"
+              }
+            },
+            {
+              "id": "l94-c2-t4",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "I'll be OOO tomorrow, so Maya is covering.",
+              "spokenText": "I'll be out of office tomorrow, so Maya is covering.",
+              "highlights": [
+                "I'll be OOO tomorrow, so Maya is covering."
+              ],
+              "meaning": {
+                "en": "I'll be OOO tomorrow, so Maya is covering.",
+                "ja": "明日は終日お休み（OOO）だから、マヤが代わりに見てくれることになってるよ。",
+                "ne": "म भोलि बिदामा (OOO) हुनेछु, त्यसैले मायाले काम हेर्नुहुनेछ।",
+                "zh": "我明天休假不在（OOO），由 Maya 代为跟进。",
+                "ko": "내일은 제가 휴가(OOO)라 마야 님이 대신 봐주실 거예요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l94-vc-2",
+      "en": "Drop your feedback in the thread below.",
+      "spokenText": "Drop your feedback in the thread below.",
+      "practiceKind": "vocab",
+      "vocabWord": "thread",
+      "vocabWordSpoken": "thread",
+      "vocabShortGloss": {
+        "ja": "スレッド返信",
+        "ne": "थ्रेड",
+        "zh": "讨论串",
+        "ko": "스레드"
+      },
+      "vocabMeaningEn": "nested replies tucked under one main chat message",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "thread",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chat & Status Words",
+        "ja": "チャット・状態ワード",
+        "ne": "च्याट र स्टाटस",
+        "zh": "聊天与状态词",
+        "ko": "채팅·상태 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: thread",
+        "ja": "重要単語：thread",
+        "ne": "मुख्य शब्द: thread",
+        "zh": "核心词汇：thread",
+        "ko": "핵심 단어: thread"
+      },
+      "meaning": {
+        "en": "nested replies tucked under one main chat message",
+        "ja": "1つのメイン投稿の下に折りたたんでまとめる返信欄（スレッド）",
+        "ne": "मुख्य च्याट म्यासेजमुनि व्यवस्थित रूपमा गरिने रिप्लाईहरूको शृंखला",
+        "zh": "收纳在主消息下方的嵌套回复串（讨论串）",
+        "ko": "하나의 메인 메시지 아래에 묶여서 달리는 댓글 대화창(스레드)"
+      },
+      "scene": "texting-email",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-vp-2",
+      "en": "Just ping me on Slack when the file is ready.",
+      "spokenText": "Just ping me on Slack when the file is ready.",
+      "practiceKind": "vocab",
+      "vocabWord": "ping",
+      "vocabWordSpoken": "ping",
+      "vocabShortGloss": {
+        "ja": "チャットで連絡",
+        "ne": "पिङ/म्यासेज",
+        "zh": "发消息联系",
+        "ko": "메시지 보내기"
+      },
+      "vocabMeaningEn": "send someone a quick chat message or notification",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "ping",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chat & Status Words",
+        "ja": "チャット・状態ワード",
+        "ne": "च्याट र स्टाटस",
+        "zh": "聊天与状态词",
+        "ko": "채팅·상태 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: ping",
+        "ja": "重要単語：ping",
+        "ne": "मुख्य शब्द: ping",
+        "zh": "核心词汇：ping",
+        "ko": "핵심 단어: ping"
+      },
+      "meaning": {
+        "en": "send someone a quick chat message or notification",
+        "ja": "チャットで軽くメッセージを送って声をかけること",
+        "ne": "कसैलाई छिटो च्याट म्यासेज वा सूचना पठाउनु",
+        "zh": "在聊天工具上给某人快速发个消息招呼一声",
+        "ko": "메신저로 가볍게 연락하거나 알림을 보내는 것"
+      },
+      "scene": "texting-email",
+      "seed": 95,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-vp-3",
+      "en": "Send me a quick DM with the doc link.",
+      "spokenText": "Send me a quick DM with the doc link.",
+      "practiceKind": "vocab",
+      "vocabWord": "DM",
+      "vocabWordSpoken": "D M",
+      "vocabShortGloss": {
+        "ja": "ダイレクトメッセージ",
+        "ne": "व्यक्तिगत म्यासेज",
+        "zh": "私信",
+        "ko": "개인 메시지(DM)"
+      },
+      "vocabMeaningEn": "a private direct message sent to one person or a small group",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "DM",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chat & Status Words",
+        "ja": "チャット・状態ワード",
+        "ne": "च्याट र स्टाटस",
+        "zh": "聊天与状态词",
+        "ko": "채팅·상태 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: DM",
+        "ja": "重要単語：DM",
+        "ne": "मुख्य शब्द: DM",
+        "zh": "核心词汇：DM",
+        "ko": "핵심 단어: DM"
+      },
+      "meaning": {
+        "en": "a private direct message sent to one person or a small group",
+        "ja": "個人あて、または少人数に送る非公開メッセージ（ダイレクトメッセージ）",
+        "ne": "एक व्यक्ति वा सानो समूहलाई पठाइने निजी सन्देश",
+        "zh": "发给个人或小范围同事的私密消息（Direct Message）",
+        "ko": "개인이나 소수에게 보내는 비공개 다이렉트 메시지"
+      },
+      "scene": "texting-email",
+      "seed": 96,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-vp-4",
+      "en": "Mention @Jordan in the thread for visibility.",
+      "spokenText": "Mention @Jordan in the thread for visibility.",
+      "practiceKind": "vocab",
+      "vocabWord": "mention",
+      "vocabWordSpoken": "mention",
+      "vocabShortGloss": {
+        "ja": "メンション",
+        "ne": "मेन्सन",
+        "zh": "艾特提醒",
+        "ko": "멘션"
+      },
+      "vocabMeaningEn": "tag someone with @name so they get notified in a channel or thread",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "Mention",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chat & Status Words",
+        "ja": "チャット・状態ワード",
+        "ne": "च्याट र स्टाटस",
+        "zh": "聊天与状态词",
+        "ko": "채팅·상태 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: mention",
+        "ja": "重要単語：mention",
+        "ne": "मुख्य शब्द: mention",
+        "zh": "核心词汇：mention",
+        "ko": "핵심 단어: mention"
+      },
+      "meaning": {
+        "en": "tag someone with @name so they get notified in a channel or thread",
+        "ja": "@名前 をつけて相手に通知が届くように呼ぶこと",
+        "ne": "च्यानल वा थ्रेडमा कसैलाई नोटिफिकेसन पठाउन @नाम राखेर ट्याग गर्नु",
+        "zh": "用 @某人 标记同事，好让他们在频道或讨论串里收到提醒",
+        "ko": "채널이나 스레드에서 알림이 가도록 @이름 으로 태그하는 것"
+      },
+      "scene": "texting-email",
+      "seed": 97,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-vp-5",
+      "en": "Leave a thumbs-up emoji reaction once you've read it.",
+      "spokenText": "Leave a thumbs-up emoji reaction once you've read it.",
+      "practiceKind": "vocab",
+      "vocabWord": "emoji reaction",
+      "vocabWordSpoken": "emoji reaction",
+      "vocabShortGloss": {
+        "ja": "絵文字リアクション",
+        "ne": "इमोजी रियाक्सन",
+        "zh": "表情回应",
+        "ko": "이모지 반응"
+      },
+      "vocabMeaningEn": "a quick emoji click on a message (like a thumbs-up or checkmark) instead of typing a reply",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "emoji reaction",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chat & Status Words",
+        "ja": "チャット・状態ワード",
+        "ne": "च्याट र स्टाटस",
+        "zh": "聊天与状态词",
+        "ko": "채팅·상태 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: emoji reaction",
+        "ja": "重要単語：emoji reaction",
+        "ne": "मुख्य शब्द: emoji reaction",
+        "zh": "核心词汇：emoji reaction",
+        "ko": "핵심 단어: emoji reaction"
+      },
+      "meaning": {
+        "en": "a quick emoji click on a message (like a thumbs-up or checkmark) instead of typing a reply",
+        "ja": "文章を打つ代わりに、いいねやチェックマークなどの絵文字でさっと反応を返すこと",
+        "ne": "रिप्लाई टाइप नगरी म्यासेजमा तुरुन्तै इमोजी थिचेर प्रतिक्रिया जनाउनु",
+        "zh": "不用打字回复，直接点个点赞或对勾表情表示已读收到",
+        "ko": "답장을 길게 치는 대신 엄지나 체크 이모지를 눌러 빠르게 확인 표시를 하는 것"
+      },
+      "scene": "texting-email",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-vc-3",
+      "en": "Want to hop on a quick huddle to sort this out?",
+      "spokenText": "Want to hop on a quick huddle to sort this out?",
+      "practiceKind": "vocab",
+      "vocabWord": "huddle",
+      "vocabWordSpoken": "huddle",
+      "vocabShortGloss": {
+        "ja": "ハドル通話",
+        "ne": "छोटो हडल",
+        "zh": "快速语音",
+        "ko": "허들 통화"
+      },
+      "vocabMeaningEn": "a quick, informal voice or screen-share chat inside Slack",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "huddle",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chat & Status Words",
+        "ja": "チャット・状態ワード",
+        "ne": "च्याट र स्टाटस",
+        "zh": "聊天与状态词",
+        "ko": "채팅·상태 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: huddle",
+        "ja": "重要単語：huddle",
+        "ne": "मुख्य शब्द: huddle",
+        "zh": "核心词汇：huddle",
+        "ko": "핵심 단어: huddle"
+      },
+      "meaning": {
+        "en": "a quick, informal voice or screen-share chat inside Slack",
+        "ja": "Slack内で気軽に始められる短い音声通話や画面共有チャット（ハドル）",
+        "ne": "Slack भित्रै तुरुन्तै गरिने छोटो अनौपचारिक अडियो वा स्क्रिन-सेयर कुराकानी",
+        "zh": "Slack 里随时发起的简短语音或共享屏幕快速沟通",
+        "ko": "슬랙 안에서 가볍게 바로 켜서 이야기하는 짧은 음성·화면 공유 채팅(허들)"
+      },
+      "scene": "texting-email",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-vc-4",
+      "en": "Reminder that I'm OOO Friday afternoon.",
+      "spokenText": "Reminder that I'm OOO Friday afternoon.",
+      "practiceKind": "vocab",
+      "vocabWord": "OOO",
+      "vocabWordSpoken": "O O O",
+      "vocabShortGloss": {
+        "ja": "不在・休暇中",
+        "ne": "बिदामा",
+        "zh": "休假不在",
+        "ko": "부재중"
+      },
+      "vocabMeaningEn": "away from work for vacation, a sick day, or an appointment",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "OOO",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chat & Status Words",
+        "ja": "チャット・状態ワード",
+        "ne": "च्याट र स्टाटस",
+        "zh": "聊天与状态词",
+        "ko": "채팅·상태 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: OOO",
+        "ja": "重要単語：OOO",
+        "ne": "मुख्य शब्द: OOO",
+        "zh": "核心词汇：OOO",
+        "ko": "핵심 단어: OOO"
+      },
+      "meaning": {
+        "en": "away from work for vacation, a sick day, or an appointment",
+        "ja": "休暇・体調不良・通院などで業務を離れている状態",
+        "ne": "बिदा, अस्वस्थता वा कामविशेषले अफिसबाहिर रहेको अवस्था",
+        "zh": "因休假、病假或外出办事而不在岗的状态",
+        "ko": "휴가, 병가, 외근 등으로 업무 자리를 비운 상태"
+      },
+      "scene": "texting-email",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-vp-8",
+      "en": "Could you send those numbers by EOD today?",
+      "spokenText": "Could you send those numbers by end of day today?",
+      "practiceKind": "vocab",
+      "vocabWord": "EOD",
+      "vocabWordSpoken": "E O D",
+      "vocabShortGloss": {
+        "ja": "本日終業まで",
+        "ne": "दिनको अन्त्य",
+        "zh": "今天下班前",
+        "ko": "오늘 마감(EOD)"
+      },
+      "vocabMeaningEn": "end of day: before the close of business today (usually 5 PM in your time zone)",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "EOD",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chat & Status Words",
+        "ja": "チャット・状態ワード",
+        "ne": "च्याट र स्टाटस",
+        "zh": "聊天与状态词",
+        "ko": "채팅·상태 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: EOD",
+        "ja": "重要単語：EOD",
+        "ne": "मुख्य शब्द: EOD",
+        "zh": "核心词汇：EOD",
+        "ko": "핵심 단어: EOD"
+      },
+      "meaning": {
+        "en": "end of day: before the close of business today (usually 5 PM in your time zone)",
+        "ja": "その日の終業時刻（通常は夕方5時頃）までという期限の略語",
+        "ne": "दिनको काम सकिने समय (प्रायः साँझ ५ बजे) भित्र",
+        "zh": "当天工作结束前（End of Day，通常指下班前）",
+        "ko": "오늘 근무 종료 시각(보통 오후 5시)까지를 뜻하는 약어"
+      },
+      "scene": "texting-email",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-vc-1",
+      "en": "Let's keep this async in the channel instead of booking a meeting.",
+      "spokenText": "Let's keep this async in the channel instead of booking a meeting.",
+      "practiceKind": "vocab",
+      "vocabWord": "async",
+      "vocabWordSpoken": "async",
+      "vocabShortGloss": {
+        "ja": "非同期",
+        "ne": "एसिंक",
+        "zh": "异步协作",
+        "ko": "비동기"
+      },
+      "vocabMeaningEn": "working and replying on your own schedule instead of live on a call",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "async",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chat & Status Words",
+        "ja": "チャット・状態ワード",
+        "ne": "च्याट र स्टाटस",
+        "zh": "聊天与状态词",
+        "ko": "채팅·상태 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: async",
+        "ja": "重要単語：async",
+        "ne": "मुख्य शब्द: async",
+        "zh": "核心词汇：async",
+        "ko": "핵심 단어: async"
+      },
+      "meaning": {
+        "en": "working and replying on your own schedule instead of live on a call",
+        "ja": "通話で同時に話すのではなく、各自のペースで作業・返信を進めるやり方（非同期）",
+        "ne": "लाइभ कलमा नबसी आ-आफ्नो समय तालिका अनुसार काम र रिप्लाई गर्ने तरिका",
+        "zh": "不必实时连线开会，按各自时间节奏推进工作与回复消息（异步协作）",
+        "ko": "실시간 통화 대신 각자의 일정에 맞춰 작업하고 답장하며 협업하는 방식(비동기)"
+      },
+      "scene": "texting-email",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-vp-10",
+      "en": "Quick heads-up, the deck link just moved.",
+      "spokenText": "Quick heads-up, the deck link just moved.",
+      "practiceKind": "vocab",
+      "vocabWord": "heads-up",
+      "vocabWordSpoken": "heads up",
+      "vocabShortGloss": {
+        "ja": "事前のお知らせ",
+        "ne": "पूर्वसूचना",
+        "zh": "提前打个招呼",
+        "ko": "미리 알림"
+      },
+      "vocabMeaningEn": "a short, friendly advance warning or FYI before a change or absence happens",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "heads-up",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chat & Status Words",
+        "ja": "チャット・状態ワード",
+        "ne": "च्याट र स्टाटस",
+        "zh": "聊天与状态词",
+        "ko": "채팅·상태 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: heads-up",
+        "ja": "重要単語：heads-up",
+        "ne": "मुख्य शब्द: heads-up",
+        "zh": "核心词汇：heads-up",
+        "ko": "핵심 단어: heads-up"
+      },
+      "meaning": {
+        "en": "a short, friendly advance warning or FYI before a change or absence happens",
+        "ja": "予定の変更や離席の前に軽く伝えておく事前のひとこと・共有",
+        "ne": "कुनै परिवर्तन वा बिदाअघि दिइने छोटो र मित्रवत् पूर्वसूचना",
+        "zh": "在变动或离开前提前发出的简短善意提醒",
+        "ko": "일정 변경이나 자리 비움 전에 미리 가볍게 알려 주는 공지"
+      },
+      "scene": "texting-email",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-vp-11",
+      "en": "I'll bump that message so it doesn't get buried.",
+      "spokenText": "I'll bump that message so it doesn't get buried.",
+      "practiceKind": "vocab",
+      "vocabWord": "bump",
+      "vocabWordSpoken": "bump",
+      "vocabShortGloss": {
+        "ja": "再通知",
+        "ne": "माथि ल्याउने",
+        "zh": "顶帖提醒",
+        "ko": "다시 올리기"
+      },
+      "vocabMeaningEn": "gently reply to an older message so a busy teammate sees it again",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "bump",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Chat & Status Words",
+        "ja": "チャット・状態ワード",
+        "ne": "च्याट र स्टाटस",
+        "zh": "聊天与状态词",
+        "ko": "채팅·상태 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: bump",
+        "ja": "重要単語：bump",
+        "ne": "मुख्य शब्द: bump",
+        "zh": "核心词汇：bump",
+        "ko": "핵심 단어: bump"
+      },
+      "meaning": {
+        "en": "gently reply to an older message so a busy teammate sees it again",
+        "ja": "チャットで流れて埋もれた投稿に軽く返信して、相手の目にとまるよう再度知らせること",
+        "ne": "व्यस्त च्याटमा छोपिएको पुरानो म्यासेजमा विनम्रतापूर्वक फेरि सम्झाउनु",
+        "zh": "轻轻回复一条被刷掉的旧消息，好让忙碌的队友再次看到",
+        "ko": "다른 대화에 묻힌 메시지를 상대가 다시 볼 수 있게 가볍게 끌어올려 알리는 것"
+      },
+      "scene": "texting-email",
+      "seed": 104,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-p-1",
+      "en": "Hey! Quick question on the launch doc - is section two final?",
+      "spokenText": "Hey! Quick question on the launch doc, is section two final?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Saw this! Pulling the numbers now.",
+        "spokenText": "Saw this! Pulling the numbers now."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "Putting greeting + ask in one DM & replying fast - Never send a bare \"Hey\" and wait before typing your question - put both in one message so nobody worries something broke.",
+        "ja": "挨拶と質問を1通のDMにまとめ、相手がすぐ一次返信する（挨拶だけの \"Hey\" を単発で送ると相手を身構えさせてしまうので、最初の1通に必ず用件まで一緒に入れましょう。）",
+        "ne": "अभिवादन र प्रश्न एउटै DM मा पठाउँदा र छिटो जवाफ आउँदा (खाली \"Hey\" मात्र पठाएर नकुर्नुहोस् - न्यानो अभिवादन र प्रश्न एउटै म्यासेजमा राख्दा कसैलाई तनाव हुँदैन।)",
+        "zh": "把问候和问题合在一条私信发出并秒回（千万别单发一句“Hey”干等，把问候和问题一起发过去，收到后也能用“Saw this!”秒回让人安心。）",
+        "ko": "인사와 질문을 한 DM에 담아 보내고 빠르게 확인 답장하기 (단독 'Hey'만 보내고 기다리지 말고, 첫 메시지에 인사와 질문을 함께 담아 상대를 안심시키세요.)"
+      },
+      "meaning": {
+        "en": "Putting greeting + ask in one DM & replying fast",
+        "ja": "お疲れさま！ローンチ資料について1点確認なんだけど、セクション2はもう確定版かな？",
+        "ne": "हे! लन्च डकबारे छोटो प्रश्न - सेक्सन दुई फाइनल भइसकेको हो?",
+        "zh": "嗨！快速问一下上线文档的事 - 第二部分定稿了吗？",
+        "ko": "안녕하세요! 출시 문서 관련해서 짧게 여쭤볼게요. 섹션 2는 최종 확정인가요?"
+      },
+      "scene": "texting-email",
+      "seed": 105,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l94-p-2",
+      "en": "Hope your day's going well! Quick question about...",
+      "spokenText": "Hope your day's going well! Quick question about.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Saw this! Pulling the numbers now.",
+        "spokenText": "Saw this! Pulling the numbers now."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "Putting greeting + ask in one DM & replying fast - Never send a bare \"Hey\" and wait before typing your question - put both in one message so nobody worries something broke.",
+        "ja": "挨拶と質問を1通のDMにまとめ、相手がすぐ一次返信する（挨拶だけの \"Hey\" を単発で送ると相手を身構えさせてしまうので、最初の1通に必ず用件まで一緒に入れましょう。）",
+        "ne": "अभिवादन र प्रश्न एउटै DM मा पठाउँदा र छिटो जवाफ आउँदा (खाली \"Hey\" मात्र पठाएर नकुर्नुहोस् - न्यानो अभिवादन र प्रश्न एउटै म्यासेजमा राख्दा कसैलाई तनाव हुँदैन।)",
+        "zh": "把问候和问题合在一条私信发出并秒回（千万别单发一句“Hey”干等，把问候和问题一起发过去，收到后也能用“Saw this!”秒回让人安心。）",
+        "ko": "인사와 질문을 한 DM에 담아 보내고 빠르게 확인 답장하기 (단독 'Hey'만 보내고 기다리지 말고, 첫 메시지에 인사와 질문을 함께 담아 상대를 안심시키세요.)"
+      },
+      "meaning": {
+        "en": "Putting greeting + ask in one DM & replying fast",
+        "ja": "今日もお仕事順調でしょうか！〜について1点だけ質問なのですが…",
+        "ne": "आजको दिन राम्रो बित्दैछ होला! ... बारे एउटा छोटो प्रश्न थियो।",
+        "zh": "希望你今天一切顺利！想快速请教一个关于……的问题",
+        "ko": "오늘 하루 잘 보내고 계시길 바라요! 다름이 아니라 ... 관련해서 짧게 여쭤볼 게 있는데요."
+      },
+      "scene": "texting-email",
+      "seed": 106,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l94-r-1",
+      "en": "Saw this! Pulling the numbers now.",
+      "spokenText": "Saw this! Pulling the numbers now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! Quick question on the launch doc - is section two final?\" (Never send a bare \"Hey\" and wait before typing your question - put both in one message so nobody worries something broke.)",
+        "ja": "「Hey! Quick question on the launch doc - is section two final?」と言われたときの返事（挨拶だけの \"Hey\" を単発で送ると相手を身構えさせてしまうので、最初の1通に必ず用件まで一緒に入れましょう。）",
+        "ne": "\"Hey! Quick question on the launch doc - is section two final?\" भन्दा फर्काउने जवाफ (खाली \"Hey\" मात्र पठाएर नकुर्नुहोस् - न्यानो अभिवादन र प्रश्न एउटै म्यासेजमा राख्दा कसैलाई तनाव हुँदैन।)",
+        "zh": "当对方说“Hey! Quick question on the launch doc - is section two final?”时的回应（千万别单发一句“Hey”干等，把问候和问题一起发过去，收到后也能用“Saw this!”秒回让人安心。）",
+        "ko": "\"Hey! Quick question on the launch doc - is section two final?\"라고 말을 걸어왔을 때의 대답 (단독 'Hey'만 보내고 기다리지 말고, 첫 메시지에 인사와 질문을 함께 담아 상대를 안심시키세요.)"
+      },
+      "meaning": {
+        "en": "Putting greeting + ask in one DM & replying fast",
+        "ja": "確認しました！今データを出しています。",
+        "ne": "देखेँ है! अहिल्यै नम्बरहरू निकाल्दैछु।",
+        "zh": "看到啦！正在拉数据。",
+        "ko": "메시지 봤어요! 지금 바로 숫자 뽑고 있습니다."
+      },
+      "scene": "texting-email",
+      "seed": 107,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l94-r-2",
+      "en": "On it - I'll send that over by 3 PM!",
+      "spokenText": "On it, I'll send that over by 3 PM!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! Quick question on the launch doc - is section two final?\" (Never send a bare \"Hey\" and wait before typing your question - put both in one message so nobody worries something broke.)",
+        "ja": "「Hey! Quick question on the launch doc - is section two final?」と言われたときの返事（挨拶だけの \"Hey\" を単発で送ると相手を身構えさせてしまうので、最初の1通に必ず用件まで一緒に入れましょう。）",
+        "ne": "\"Hey! Quick question on the launch doc - is section two final?\" भन्दा फर्काउने जवाफ (खाली \"Hey\" मात्र पठाएर नकुर्नुहोस् - न्यानो अभिवादन र प्रश्न एउटै म्यासेजमा राख्दा कसैलाई तनाव हुँदैन।)",
+        "zh": "当对方说“Hey! Quick question on the launch doc - is section two final?”时的回应（千万别单发一句“Hey”干等，把问候和问题一起发过去，收到后也能用“Saw this!”秒回让人安心。）",
+        "ko": "\"Hey! Quick question on the launch doc - is section two final?\"라고 말을 걸어왔을 때의 대답 (단독 'Hey'만 보내고 기다리지 말고, 첫 메시지에 인사와 질문을 함께 담아 상대를 안심시키세요.)"
+      },
+      "meaning": {
+        "en": "Putting greeting + ask in one DM & replying fast",
+        "ja": "了解、取りかかります！3時までにお送りしますね！",
+        "ne": "हुन्छ, म लागिहालेँ - दिउँसो ३ बजेसम्म पठाइदिन्छु है!",
+        "zh": "收到，正在弄 - 我下午三点前发给你！",
+        "ko": "확인했어요, 바로 챙겨서 오후 3시까지 보내드릴게요!"
+      },
+      "scene": "texting-email",
+      "seed": 108,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l94-r-3",
+      "en": "Yep! Dropping the link right here.",
+      "spokenText": "Yep! Dropping the link right here.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! Quick question on the launch doc - is section two final?\" (Never send a bare \"Hey\" and wait before typing your question - put both in one message so nobody worries something broke.)",
+        "ja": "「Hey! Quick question on the launch doc - is section two final?」と言われたときの返事（挨拶だけの \"Hey\" を単発で送ると相手を身構えさせてしまうので、最初の1通に必ず用件まで一緒に入れましょう。）",
+        "ne": "\"Hey! Quick question on the launch doc - is section two final?\" भन्दा फर्काउने जवाफ (खाली \"Hey\" मात्र पठाएर नकुर्नुहोस् - न्यानो अभिवादन र प्रश्न एउटै म्यासेजमा राख्दा कसैलाई तनाव हुँदैन।)",
+        "zh": "当对方说“Hey! Quick question on the launch doc - is section two final?”时的回应（千万别单发一句“Hey”干等，把问候和问题一起发过去，收到后也能用“Saw this!”秒回让人安心。）",
+        "ko": "\"Hey! Quick question on the launch doc - is section two final?\"라고 말을 걸어왔을 때의 대답 (단독 'Hey'만 보내고 기다리지 말고, 첫 메시지에 인사와 질문을 함께 담아 상대를 안심시키세요.)"
+      },
+      "meaning": {
+        "en": "Putting greeting + ask in one DM & replying fast",
+        "ja": "あるよ！すぐここにリンク貼っておくね。",
+        "ne": "हजुर छ! म यहीँ लिंक राखिदिँदैछु है।",
+        "zh": "有哒！我直接把链接发在这儿。",
+        "ko": "네! 바로 여기에 링크 올려 드릴게요."
+      },
+      "scene": "texting-email",
+      "seed": 109,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-p-3",
+      "en": "Whenever you get a chance, could you take a look at this?",
+      "spokenText": "Whenever you get a chance, could you take a look at this?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it, I'll ping you with feedback by EOD!",
+        "spokenText": "Got it, I'll ping you with feedback by E O D!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "Softening non-urgent asks & pinging async - Adding \"Whenever you get a chance\" or \"No rush\" keeps short text pings friendly instead of demanding.",
+        "ja": "急ぎでないお願いを柔らかく送り、余裕を持って返す（文字だけの短い依頼はキツく響きやすいので、\"No rush\" や \"by EOD\" でトーンと期限を柔らかく伝えます。）",
+        "ne": "हतार नभएको अनुरोध नरम बनाउँदा र एसिंक जवाफ दिँदा (छोटो म्यासेजमा \"No rush\" थप्दा आदेश दिएजस्तो नसुनिई मित्रवत् सुनिन्छ।)",
+        "zh": "缓和非紧急请求并约定异步或下班前回复（加上“Whenever you get a chance”或“No rush”，能避免简短文字请求听起来像在催命。）",
+        "ko": "급하지 않은 요청 부드럽게 건네고 여유 있게 답하기 (텍스트 요청은 딱딱해 보이기 쉬우므로 'No rush' 같은 표현으로 여유를 주면 훨씬 부드러워요.)"
+      },
+      "meaning": {
+        "en": "Softening non-urgent asks & pinging async",
+        "ja": "手が空いたタイミングで構わないので、こちら一度見ていただけますか？",
+        "ne": "तपाईंलाई फुर्सद मिलेको बेला यसलाई एकपटक हेरिदिन सक्नुहुन्छ कि?",
+        "zh": "你什么时候方便抽空帮我看一眼这个好吗？",
+        "ko": "편하실 때 시간 나면 이거 한번 봐주실 수 있을까요?"
+      },
+      "scene": "texting-email",
+      "seed": 110,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-p-4",
+      "en": "No rush at all - tomorrow morning works too.",
+      "spokenText": "No rush at all, tomorrow morning works too.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it, I'll ping you with feedback by EOD!",
+        "spokenText": "Got it, I'll ping you with feedback by E O D!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "Softening non-urgent asks & pinging async - Adding \"Whenever you get a chance\" or \"No rush\" keeps short text pings friendly instead of demanding.",
+        "ja": "急ぎでないお願いを柔らかく送り、余裕を持って返す（文字だけの短い依頼はキツく響きやすいので、\"No rush\" や \"by EOD\" でトーンと期限を柔らかく伝えます。）",
+        "ne": "हतार नभएको अनुरोध नरम बनाउँदा र एसिंक जवाफ दिँदा (छोटो म्यासेजमा \"No rush\" थप्दा आदेश दिएजस्तो नसुनिई मित्रवत् सुनिन्छ।)",
+        "zh": "缓和非紧急请求并约定异步或下班前回复（加上“Whenever you get a chance”或“No rush”，能避免简短文字请求听起来像在催命。）",
+        "ko": "급하지 않은 요청 부드럽게 건네고 여유 있게 답하기 (텍스트 요청은 딱딱해 보이기 쉬우므로 'No rush' 같은 표현으로 여유를 주면 훨씬 부드러워요.)"
+      },
+      "meaning": {
+        "en": "Softening non-urgent asks & pinging async",
+        "ja": "全然急ぎではないので、明日の朝でも大丈夫です！",
+        "ne": "कत्ति पनि हतार छैन है - भोलि बिहान हेर्दा पनि एकदम हुन्छ।",
+        "zh": "完全不急 - 明天早上看也行。",
+        "ko": "전혀 급하지 않아요. 내일 오전에 봐주셔도 괜찮습니다."
+      },
+      "scene": "texting-email",
+      "seed": 111,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-r-4",
+      "en": "Got it, I'll ping you with feedback by EOD!",
+      "spokenText": "Got it, I'll ping you with feedback by E O D!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "When someone says \"Whenever you get a chance, could you take a look at this?\" (Adding \"Whenever you get a chance\" or \"No rush\" keeps short text pings friendly instead of demanding.)",
+        "ja": "「Whenever you get a chance, could you take a look at this?」と言われたときの返事（文字だけの短い依頼はキツく響きやすいので、\"No rush\" や \"by EOD\" でトーンと期限を柔らかく伝えます。）",
+        "ne": "\"Whenever you get a chance, could you take a look at this?\" भन्दा फर्काउने जवाफ (छोटो म्यासेजमा \"No rush\" थप्दा आदेश दिएजस्तो नसुनिई मित्रवत् सुनिन्छ।)",
+        "zh": "当对方说“Whenever you get a chance, could you take a look at this?”时的回应（加上“Whenever you get a chance”或“No rush”，能避免简短文字请求听起来像在催命。）",
+        "ko": "\"Whenever you get a chance, could you take a look at this?\"라고 말을 걸어왔을 때의 대답 (텍스트 요청은 딱딱해 보이기 쉬우므로 'No rush' 같은 표현으로 여유를 주면 훨씬 부드러워요.)"
+      },
+      "meaning": {
+        "en": "Softening non-urgent asks & pinging async",
+        "ja": "了解です、今日の終業（EOD）までにフィードバック送りますね！",
+        "ne": "बुझेँ, आज दिनको अन्त्य (EOD) सम्ममा प्रतिक्रिया पठाउँछु है!",
+        "zh": "收到，我今天下班前（EOD）把反馈发你！",
+        "ko": "알겠어요, 오늘 마감(EOD) 전까지 피드백 드릴게요!"
+      },
+      "scene": "texting-email",
+      "seed": 112,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-r-5",
+      "en": "Sorry I haven't gotten back to you - looking right now!",
+      "spokenText": "Sorry I haven't gotten back to you, looking right now!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "When someone says \"Whenever you get a chance, could you take a look at this?\" (Adding \"Whenever you get a chance\" or \"No rush\" keeps short text pings friendly instead of demanding.)",
+        "ja": "「Whenever you get a chance, could you take a look at this?」と言われたときの返事（文字だけの短い依頼はキツく響きやすいので、\"No rush\" や \"by EOD\" でトーンと期限を柔らかく伝えます。）",
+        "ne": "\"Whenever you get a chance, could you take a look at this?\" भन्दा फर्काउने जवाफ (छोटो म्यासेजमा \"No rush\" थप्दा आदेश दिएजस्तो नसुनिई मित्रवत् सुनिन्छ।)",
+        "zh": "当对方说“Whenever you get a chance, could you take a look at this?”时的回应（加上“Whenever you get a chance”或“No rush”，能避免简短文字请求听起来像在催命。）",
+        "ko": "\"Whenever you get a chance, could you take a look at this?\"라고 말을 걸어왔을 때의 대답 (텍스트 요청은 딱딱해 보이기 쉬우므로 'No rush' 같은 표현으로 여유를 주면 훨씬 부드러워요.)"
+      },
+      "meaning": {
+        "en": "Softening non-urgent asks & pinging async",
+        "ja": "お返事遅くなってすみません、今すぐ確認しますね！",
+        "ne": "जवाफ फर्काउन ढिला भएकोमा माफ गर्नुस् - म अहिल्यै हेर्दैछु!",
+        "zh": "不好意思一直没回你 - 我现在马上看！",
+        "ko": "답장이 늦어 죄송해요. 지금 바로 확인해 볼게요!"
+      },
+      "scene": "texting-email",
+      "seed": 113,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-p-5",
+      "en": "Got five minutes for a quick huddle?",
+      "spokenText": "Got five minutes for a quick huddle?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure, give me two minutes to wrap this up!",
+        "spokenText": "Sure, give me two minutes to wrap this up!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "Suggesting or accepting a quick five-minute huddle - Giving a five-minute cap makes teammates much happier to hop on a quick voice call.",
+        "ja": "5分だけのハドル通話に誘う・応じる・非同期を提案する（「5分だけ」と時間を区切ることで、相手も構えずにハドルに入りやすくなります。）",
+        "ne": "पाँच मिनेटको हडल प्रस्ताव गर्दा, स्वीकार्दा वा एसिंक रोज्दा ('पाँच मिनेट मात्र' भनी समय तोक्दा सहकर्मीलाई तुरुन्तै कलमा जोडिन सहज हुन्छ।)",
+        "zh": "提议五分钟语音、爽快接起或改用异步沟通（加上“五分钟”上限，双方都能毫无压力地随时连线沟通。）",
+        "ko": "5분 허들 제안하기, 수락하기, 비동기 제안하기 ('5분만'이라고 시간을 정해 두면 동료도 부담 없이 바로 통화에 들어올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Suggesting or accepting a quick five-minute huddle",
+        "ja": "5分だけサクッとハドルつないでもいい？",
+        "ne": "छोटो हडलका लागि पाँच मिनेट समय छ?",
+        "zh": "有五分钟快速连个语音（huddle）吗？",
+        "ko": "잠깐 5분만 허들 가능하실까요?"
+      },
+      "scene": "texting-email",
+      "seed": 114,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-r-6",
+      "en": "Sure, give me two minutes to wrap this up!",
+      "spokenText": "Sure, give me two minutes to wrap this up!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "When someone says \"Got five minutes for a quick huddle?\" (Giving a five-minute cap makes teammates much happier to hop on a quick voice call.)",
+        "ja": "「Got five minutes for a quick huddle?」と言われたときの返事（「5分だけ」と時間を区切ることで、相手も構えずにハドルに入りやすくなります。）",
+        "ne": "\"Got five minutes for a quick huddle?\" भन्दा फर्काउने जवाफ ('पाँच मिनेट मात्र' भनी समय तोक्दा सहकर्मीलाई तुरुन्तै कलमा जोडिन सहज हुन्छ।)",
+        "zh": "当对方说“Got five minutes for a quick huddle?”时的回应（加上“五分钟”上限，双方都能毫无压力地随时连线沟通。）",
+        "ko": "\"Got five minutes for a quick huddle?\"라고 말을 걸어왔을 때의 대답 ('5분만'이라고 시간을 정해 두면 동료도 부담 없이 바로 통화에 들어올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Suggesting or accepting a quick five-minute huddle",
+        "ja": "いいよ、今やってるのを片づけるから2分だけ待ってね！",
+        "ne": "हुन्छ नि, यो काम टुंग्याउन मलाई दुई मिनेट दिनुस् है!",
+        "zh": "好呀，等我两分钟把手头这点收个尾！",
+        "ko": "그럼요, 지금 하던 것만 마무리하게 딱 2분만 주세요!"
+      },
+      "scene": "texting-email",
+      "seed": 115,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-r-7",
+      "en": "Huddle is way faster - calling you right now!",
+      "spokenText": "Huddle is way faster, calling you right now!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "When someone says \"Got five minutes for a quick huddle?\" (Giving a five-minute cap makes teammates much happier to hop on a quick voice call.)",
+        "ja": "「Got five minutes for a quick huddle?」と言われたときの返事（「5分だけ」と時間を区切ることで、相手も構えずにハドルに入りやすくなります。）",
+        "ne": "\"Got five minutes for a quick huddle?\" भन्दा फर्काउने जवाफ ('पाँच मिनेट मात्र' भनी समय तोक्दा सहकर्मीलाई तुरुन्तै कलमा जोडिन सहज हुन्छ।)",
+        "zh": "当对方说“Got five minutes for a quick huddle?”时的回应（加上“五分钟”上限，双方都能毫无压力地随时连线沟通。）",
+        "ko": "\"Got five minutes for a quick huddle?\"라고 말을 걸어왔을 때의 대답 ('5분만'이라고 시간을 정해 두면 동료도 부담 없이 바로 통화에 들어올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Suggesting or accepting a quick five-minute huddle",
+        "ja": "ハドルのほうがずっと早いから、今すぐかけるね！",
+        "ne": "हडल नै धेरै छिटो हुन्छ - अहिल्यै कल गर्दैछु है!",
+        "zh": "连语音快多啦 - 我这就打给你！",
+        "ko": "허들이 훨씬 빠르죠. 지금 바로 걸게요!"
+      },
+      "scene": "texting-email",
+      "seed": 116,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-r-8",
+      "en": "Can we keep this async? I'm on another call right now.",
+      "spokenText": "Can we keep this async? I'm on another call right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Slack DMs & Huddles",
+        "ja": "DMとクイックハドル",
+        "ne": "Slack DM र हडल",
+        "zh": "私信提问与快速连线",
+        "ko": "슬랙 DM과 허들"
+      },
+      "contextCue": {
+        "en": "When someone says \"Got five minutes for a quick huddle?\" (Giving a five-minute cap makes teammates much happier to hop on a quick voice call.)",
+        "ja": "「Got five minutes for a quick huddle?」と言われたときの返事（「5分だけ」と時間を区切ることで、相手も構えずにハドルに入りやすくなります。）",
+        "ne": "\"Got five minutes for a quick huddle?\" भन्दा फर्काउने जवाफ ('पाँच मिनेट मात्र' भनी समय तोक्दा सहकर्मीलाई तुरुन्तै कलमा जोडिन सहज हुन्छ।)",
+        "zh": "当对方说“Got five minutes for a quick huddle?”时的回应（加上“五分钟”上限，双方都能毫无压力地随时连线沟通。）",
+        "ko": "\"Got five minutes for a quick huddle?\"라고 말을 걸어왔을 때의 대답 ('5분만'이라고 시간을 정해 두면 동료도 부담 없이 바로 통화에 들어올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Suggesting or accepting a quick five-minute huddle",
+        "ja": "ごめん、今は別の通話中なので非同期（チャット）のまま進めてもいい？",
+        "ne": "म अहिले अर्को कलमा छु, त्यसैले यसलाई एसिंक (च्याटमै) राख्न मिल्छ?",
+        "zh": "我现在正在另一个会上，咱们先异步发消息聊行吗？",
+        "ko": "지금 다른 통화 중이라서 메시지로 비동기 진행해도 될까요?"
+      },
+      "scene": "texting-email",
+      "seed": 117,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-p-6",
+      "en": "Replying in thread to keep the channel clean!",
+      "spokenText": "Replying in thread to keep the channel clean!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Thanks! Let me know if you need quick context.",
+        "spokenText": "Thanks! Let me know if you need quick context."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Threads & OOO Status",
+        "ja": "スレッドと不在共有",
+        "ne": "थ्रेड र OOO जानकारी",
+        "zh": "讨论串与休假同步",
+        "ko": "스레드와 부재중 안내"
+      },
+      "contextCue": {
+        "en": "Keeping public channels tidy with threads & @mentions - Adding \"for visibility\" when you @mention a teammate shows it is an FYI rather than dumping an urgent task on them.",
+        "ja": "スレッド返信と@メンションでチャンネルを整理して共有する（for visibility を添えてメンションすると「作業依頼ではなく情報共有用です」とすぐ伝わります。）",
+        "ne": "थ्रेड र @मेन्सन प्रयोग गरी पब्लिक च्यानल सफा राख्दा (\"for visibility\" थप्दा काम थोपरेको नभई जानकारीका लागि मात्र ट्याग गरेको प्रस्ट हुन्छ।)",
+        "zh": "用讨论串和 @提醒 保持公共频道整洁并同步信息（加上 for visibility 表示“供你知悉”，不会让被艾特的人误以为突然多了新活。）",
+        "ko": "스레드 답글과 @멘션으로 공개 채널 깔끔하게 정리하기 ('for visibility'를 붙이면 당장 처리할 업무가 아니라 참고용 공유라는 뜻이 명확해져요.)"
+      },
+      "meaning": {
+        "en": "Keeping public channels tidy with threads & @mentions",
+        "ja": "チャンネルが流れないようにスレッドで返信しますね！",
+        "ne": "च्यानल सफा राख्न म थ्रेडमा रिप्लाई गर्दैछु है!",
+        "zh": "我在讨论串里回复哈，免得刷屏频道！",
+        "ko": "채널이 복잡해지지 않게 스레드로 답변 남길게요!"
+      },
+      "scene": "texting-email",
+      "seed": 118,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l94-p-7",
+      "en": "Looping in @Jordan here for visibility.",
+      "spokenText": "Looping in Jordan here for visibility.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Thanks! Let me know if you need quick context.",
+        "spokenText": "Thanks! Let me know if you need quick context."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Threads & OOO Status",
+        "ja": "スレッドと不在共有",
+        "ne": "थ्रेड र OOO जानकारी",
+        "zh": "讨论串与休假同步",
+        "ko": "스레드와 부재중 안내"
+      },
+      "contextCue": {
+        "en": "Keeping public channels tidy with threads & @mentions - Adding \"for visibility\" when you @mention a teammate shows it is an FYI rather than dumping an urgent task on them.",
+        "ja": "スレッド返信と@メンションでチャンネルを整理して共有する（for visibility を添えてメンションすると「作業依頼ではなく情報共有用です」とすぐ伝わります。）",
+        "ne": "थ्रेड र @मेन्सन प्रयोग गरी पब्लिक च्यानल सफा राख्दा (\"for visibility\" थप्दा काम थोपरेको नभई जानकारीका लागि मात्र ट्याग गरेको प्रस्ट हुन्छ।)",
+        "zh": "用讨论串和 @提醒 保持公共频道整洁并同步信息（加上 for visibility 表示“供你知悉”，不会让被艾特的人误以为突然多了新活。）",
+        "ko": "스레드 답글과 @멘션으로 공개 채널 깔끔하게 정리하기 ('for visibility'를 붙이면 당장 처리할 업무가 아니라 참고용 공유라는 뜻이 명확해져요.)"
+      },
+      "meaning": {
+        "en": "Keeping public channels tidy with threads & @mentions",
+        "ja": "情報共有のため、ここでジョーダンさんもスレッドにタグ付けしますね。",
+        "ne": "जानकारीका लागि यहाँ @Jordan लाई पनि जोड्दैछु है।",
+        "zh": "我把 @Jordan 也拉进这条讨论里方便同步信息。",
+        "ko": "내용 공유차 여기에 조던 님도 태그해 둘게요."
+      },
+      "scene": "texting-email",
+      "seed": 119,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l94-r-9",
+      "en": "Thanks! Let me know if you need quick context.",
+      "spokenText": "Thanks! Let me know if you need quick context.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Threads & OOO Status",
+        "ja": "スレッドと不在共有",
+        "ne": "थ्रेड र OOO जानकारी",
+        "zh": "讨论串与休假同步",
+        "ko": "스레드와 부재중 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"Replying in thread to keep the channel clean!\" (Adding \"for visibility\" when you @mention a teammate shows it is an FYI rather than dumping an urgent task on them.)",
+        "ja": "「Replying in thread to keep the channel clean!」と言われたときの返事（for visibility を添えてメンションすると「作業依頼ではなく情報共有用です」とすぐ伝わります。）",
+        "ne": "\"Replying in thread to keep the channel clean!\" भन्दा फर्काउने जवाफ (\"for visibility\" थप्दा काम थोपरेको नभई जानकारीका लागि मात्र ट्याग गरेको प्रस्ट हुन्छ।)",
+        "zh": "当对方说“Replying in thread to keep the channel clean!”时的回应（加上 for visibility 表示“供你知悉”，不会让被艾特的人误以为突然多了新活。）",
+        "ko": "\"Replying in thread to keep the channel clean!\"라고 말을 걸어왔을 때의 대답 ('for visibility'를 붙이면 당장 처리할 업무가 아니라 참고용 공유라는 뜻이 명확해져요.)"
+      },
+      "meaning": {
+        "en": "Keeping public channels tidy with threads & @mentions",
+        "ja": "ありがとう！もし背景の補足が必要ならいつでも言ってね。",
+        "ne": "धन्यवाद! यसबारे छोटो पृष्ठभूमि बुझ्नुपरे मलाई भन्नुस् है।",
+        "zh": "谢谢！如果需要简单了解前因后果随时跟我说。",
+        "ko": "고마워요! 앞뒤 맥락 설명이 필요하시면 언제든 말씀해 주세요."
+      },
+      "scene": "texting-email",
+      "seed": 120,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l94-r-10",
+      "en": "Dropped a checkmark emoji reaction so you know I saw it!",
+      "spokenText": "Dropped a checkmark emoji reaction so you know I saw it!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Threads & OOO Status",
+        "ja": "スレッドと不在共有",
+        "ne": "थ्रेड र OOO जानकारी",
+        "zh": "讨论串与休假同步",
+        "ko": "스레드와 부재중 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"Replying in thread to keep the channel clean!\" (Adding \"for visibility\" when you @mention a teammate shows it is an FYI rather than dumping an urgent task on them.)",
+        "ja": "「Replying in thread to keep the channel clean!」と言われたときの返事（for visibility を添えてメンションすると「作業依頼ではなく情報共有用です」とすぐ伝わります。）",
+        "ne": "\"Replying in thread to keep the channel clean!\" भन्दा फर्काउने जवाफ (\"for visibility\" थप्दा काम थोपरेको नभई जानकारीका लागि मात्र ट्याग गरेको प्रस्ट हुन्छ।)",
+        "zh": "当对方说“Replying in thread to keep the channel clean!”时的回应（加上 for visibility 表示“供你知悉”，不会让被艾特的人误以为突然多了新活。）",
+        "ko": "\"Replying in thread to keep the channel clean!\"라고 말을 걸어왔을 때의 대답 ('for visibility'를 붙이면 당장 처리할 업무가 아니라 참고용 공유라는 뜻이 명확해져요.)"
+      },
+      "meaning": {
+        "en": "Keeping public channels tidy with threads & @mentions",
+        "ja": "確認済みの合図にチェックマークの絵文字リアクションを押しておいたよ！",
+        "ne": "मैले देखेँ भनी थाहा पाउन चेक मार्क इमोजी रियाक्सन थिचिदिएको छु है!",
+        "zh": "我点了下对勾表情回应，好让你知道我看到了！",
+        "ko": "확인했다는 표시로 체크 이모지 반응 남겨 두었어요!"
+      },
+      "scene": "texting-email",
+      "seed": 121,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l94-p-8",
+      "en": "Just bumping this in case it got buried!",
+      "spokenText": "Just bumping this in case it got buried!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Thanks for the nudge! Looking at it right now.",
+        "spokenText": "Thanks for the nudge! Looking at it right now."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Threads & OOO Status",
+        "ja": "スレッドと不在共有",
+        "ne": "थ्रेड र OOO जानकारी",
+        "zh": "讨论串与休假同步",
+        "ko": "스레드와 부재중 안내"
+      },
+      "contextCue": {
+        "en": "Bumping a buried message & thanking for the nudge - Saying \"in case it got buried\" blames the fast chat stream rather than your coworker.",
+        "ja": "流れたメッセージを優しくリマインドし、気持ちよく応じる（「埋もれてるかもなので」と流れた画面のせいにすると、角を立てずに催促できます。）",
+        "ne": "छोपिएको म्यासेज माथि ल्याउँदा र सम्झाइदिएकोमा धन्यवाद दिँदा (च्याटको भीडलाई कारण देखाएर सम्झाउँदा सहकर्मीलाई नराम्रो लाग्दैन।)",
+        "zh": "温和顶起被刷掉的消息并爽快回应（把原因归于消息刷得太快，提醒队友时双方都完全不尴尬。）",
+        "ko": "묻힌 메시지 부드럽게 올리기와 리마인드에 감사하기 (메시지가 묻혔을지 모른다고 완곡하게 말하면 서로 부담 없이 다시 챙길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Bumping a buried message & thanking for the nudge",
+        "ja": "埋もれてしまっているかもしれないので、念のためリマインドしますね！",
+        "ne": "अरू म्यासेजमाझ छोपियो कि भनेर एकपटक फेरि माथि ल्याएको है!",
+        "zh": "怕这条消息被刷掉了，我轻轻顶一下哈！",
+        "ko": "메시지가 묻혔을지 몰라서 가볍게 다시 끌어올려요!"
+      },
+      "scene": "texting-email",
+      "seed": 122,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-r-11",
+      "en": "Thanks for the nudge! Looking at it right now.",
+      "spokenText": "Thanks for the nudge! Looking at it right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Threads & OOO Status",
+        "ja": "スレッドと不在共有",
+        "ne": "थ्रेड र OOO जानकारी",
+        "zh": "讨论串与休假同步",
+        "ko": "스레드와 부재중 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"Just bumping this in case it got buried!\" (Saying \"in case it got buried\" blames the fast chat stream rather than your coworker.)",
+        "ja": "「Just bumping this in case it got buried!」と言われたときの返事（「埋もれてるかもなので」と流れた画面のせいにすると、角を立てずに催促できます。）",
+        "ne": "\"Just bumping this in case it got buried!\" भन्दा फर्काउने जवाफ (च्याटको भीडलाई कारण देखाएर सम्झाउँदा सहकर्मीलाई नराम्रो लाग्दैन।)",
+        "zh": "当对方说“Just bumping this in case it got buried!”时的回应（把原因归于消息刷得太快，提醒队友时双方都完全不尴尬。）",
+        "ko": "\"Just bumping this in case it got buried!\"라고 말을 걸어왔을 때의 대답 (메시지가 묻혔을지 모른다고 완곡하게 말하면 서로 부담 없이 다시 챙길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Bumping a buried message & thanking for the nudge",
+        "ja": "リマインドありがとうございます！今すぐ確認しますね。",
+        "ne": "सम्झाइदिनुभएकोमा धन्यवाद! म अहिल्यै हेर्दैछु।",
+        "zh": "谢谢提醒！我现在马上看。",
+        "ko": "리마인드해 주셔서 고마워요! 지금 바로 살펴볼게요."
+      },
+      "scene": "texting-email",
+      "seed": 123,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-r-12",
+      "en": "Oops, missed that ping - taking a look before EOD!",
+      "spokenText": "Oops, missed that ping, taking a look before E O D!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Threads & OOO Status",
+        "ja": "スレッドと不在共有",
+        "ne": "थ्रेड र OOO जानकारी",
+        "zh": "讨论串与休假同步",
+        "ko": "스레드와 부재중 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"Just bumping this in case it got buried!\" (Saying \"in case it got buried\" blames the fast chat stream rather than your coworker.)",
+        "ja": "「Just bumping this in case it got buried!」と言われたときの返事（「埋もれてるかもなので」と流れた画面のせいにすると、角を立てずに催促できます。）",
+        "ne": "\"Just bumping this in case it got buried!\" भन्दा फर्काउने जवाफ (च्याटको भीडलाई कारण देखाएर सम्झाउँदा सहकर्मीलाई नराम्रो लाग्दैन।)",
+        "zh": "当对方说“Just bumping this in case it got buried!”时的回应（把原因归于消息刷得太快，提醒队友时双方都完全不尴尬。）",
+        "ko": "\"Just bumping this in case it got buried!\"라고 말을 걸어왔을 때의 대답 (메시지가 묻혔을지 모른다고 완곡하게 말하면 서로 부담 없이 다시 챙길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Bumping a buried message & thanking for the nudge",
+        "ja": "あっ、その連絡を見逃していました！今日中（EOD）に確認しますね。",
+        "ne": "ओहो, त्यो म्यासेज छुटेछ - आज साँझ (EOD) अगाडि नै हेर्छु है!",
+        "zh": "哎呀漏看那条消息了 - 今天下班前一定看！",
+        "ko": "앗, 그 메시지를 놓쳤네요. 오늘 퇴근 전까지 꼭 확인할게요!"
+      },
+      "scene": "texting-email",
+      "seed": 124,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-p-9",
+      "en": "I'm heads-down on client edits until 2, so I might be slow on Slack.",
+      "spokenText": "I'm heads-down on client edits until 2, so I might be slow on Slack.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Stepping away for lunch, back around 1:15!",
+        "spokenText": "Stepping away for lunch, back around 1:15!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Threads & OOO Status",
+        "ja": "スレッドと不在共有",
+        "ne": "थ्रेड र OOO जानकारी",
+        "zh": "讨论串与休假同步",
+        "ko": "스레드와 부재중 안내"
+      },
+      "contextCue": {
+        "en": "Protecting focus time & posting OOO coverage - Posting clear focus blocks, lunch windows, and who is covering while you are OOO keeps remote teams relaxed.",
+        "ja": "集中作業や離席、休暇（OOO）の代理担当を伝える（集中時間・ランチ離席・休暇中の代理担当を先に出しておけば、連絡がつく時間が周囲にすぐ伝わります。）",
+        "ne": "एकाग्र समय, खाजा ब्रेक र OOO हुँदा काम हेर्ने व्यक्तिको जानकारी दिँदा (फोकस समय, खाजा समय र बिदामा काम हेर्ने साथीको नाम पहिल्यै लेख्दा रिमोट टिममा अलमल हुँदैन।)",
+        "zh": "说明专注时段、暂离或休假代班人选（提前说清专注时段、午饭暂离和休假代班人，远程团队沟通预期最清晰。）",
+        "ko": "집중 업무 시간, 자리 비움, 휴가(OOO) 대직자 알리기 (집중 시간, 점심시간, 휴가 대직자를 먼저 공유해 두면 원격 근무 중에도 서로 안심하고 일할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Protecting focus time & posting OOO coverage",
+        "ja": "2時までクライアント修正に集中しているため、Slackの反応が少し遅くなるかもしれません。",
+        "ne": "म २ बजेसम्म क्लाइन्ट एडिटमा केन्द्रित छु, त्यसैले Slack मा रिप्लाई अलि ढिलो हुन सक्छ।",
+        "zh": "两点前我都在埋头改客户稿，Slack 回复可能会慢一点。",
+        "ko": "2시까지 고객사 수정 작업에 집중하고 있어서 슬랙 확인이 조금 늦을 수 있어요."
+      },
+      "scene": "texting-email",
+      "seed": 125,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-p-10",
+      "en": "Quick heads-up, I'll be OOO tomorrow, so Maya is covering.",
+      "spokenText": "Quick heads-up, I'll be out of office tomorrow, so Maya is covering.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Stepping away for lunch, back around 1:15!",
+        "spokenText": "Stepping away for lunch, back around 1:15!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Threads & OOO Status",
+        "ja": "スレッドと不在共有",
+        "ne": "थ्रेड र OOO जानकारी",
+        "zh": "讨论串与休假同步",
+        "ko": "스레드와 부재중 안내"
+      },
+      "contextCue": {
+        "en": "Protecting focus time & posting OOO coverage - Posting clear focus blocks, lunch windows, and who is covering while you are OOO keeps remote teams relaxed.",
+        "ja": "集中作業や離席、休暇（OOO）の代理担当を伝える（集中時間・ランチ離席・休暇中の代理担当を先に出しておけば、連絡がつく時間が周囲にすぐ伝わります。）",
+        "ne": "एकाग्र समय, खाजा ब्रेक र OOO हुँदा काम हेर्ने व्यक्तिको जानकारी दिँदा (फोकस समय, खाजा समय र बिदामा काम हेर्ने साथीको नाम पहिल्यै लेख्दा रिमोट टिममा अलमल हुँदैन।)",
+        "zh": "说明专注时段、暂离或休假代班人选（提前说清专注时段、午饭暂离和休假代班人，远程团队沟通预期最清晰。）",
+        "ko": "집중 업무 시간, 자리 비움, 휴가(OOO) 대직자 알리기 (집중 시간, 점심시간, 휴가 대직자를 먼저 공유해 두면 원격 근무 중에도 서로 안심하고 일할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Protecting focus time & posting OOO coverage",
+        "ja": "事前にお知らせです。明日はお休み（OOO）をいただくため、マヤが代理で対応します。",
+        "ne": "पूर्वसूचना है, म भोलि बिदामा (OOO) हुनेछु, त्यसैले मायाले काम हेर्नुहुनेछ।",
+        "zh": "提前知会大家一声，我明天休假不在（OOO），由 Maya 代为跟进。",
+        "ko": "미리 공유드려요. 내일은 제가 휴가(OOO)라 마야 님이 대신 업무를 봐주실 거예요."
+      },
+      "scene": "texting-email",
+      "seed": 126,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-r-13",
+      "en": "Stepping away for lunch, back around 1:15!",
+      "spokenText": "Stepping away for lunch, back around 1:15!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Threads & OOO Status",
+        "ja": "スレッドと不在共有",
+        "ne": "थ्रेड र OOO जानकारी",
+        "zh": "讨论串与休假同步",
+        "ko": "스레드와 부재중 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'm heads-down on client edits until 2, so I might be slow on Slack.\" (Posting clear focus blocks, lunch windows, and who is covering while you are OOO keeps remote teams relaxed.)",
+        "ja": "「I'm heads-down on client edits until 2, so I might be slow on Slack.」と言われたときの返事（集中時間・ランチ離席・休暇中の代理担当を先に出しておけば、連絡がつく時間が周囲にすぐ伝わります。）",
+        "ne": "\"I'm heads-down on client edits until 2, so I might be slow on Slack.\" भन्दा फर्काउने जवाफ (फोकस समय, खाजा समय र बिदामा काम हेर्ने साथीको नाम पहिल्यै लेख्दा रिमोट टिममा अलमल हुँदैन।)",
+        "zh": "当对方说“I'm heads-down on client edits until 2, so I might be slow on Slack.”时的回应（提前说清专注时段、午饭暂离和休假代班人，远程团队沟通预期最清晰。）",
+        "ko": "\"I'm heads-down on client edits until 2, so I might be slow on Slack.\"라고 말을 걸어왔을 때의 대답 (집중 시간, 점심시간, 휴가 대직자를 먼저 공유해 두면 원격 근무 중에도 서로 안심하고 일할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Protecting focus time & posting OOO coverage",
+        "ja": "お昼で少し席を外します、1時15分頃に戻ります！",
+        "ne": "लन्चको लागि निस्किँदैछु, १:१५ तिर फर्किन्छु है!",
+        "zh": "我去吃个午饭，大概一点一刻回来！",
+        "ko": "점심 먹으러 잠시 자리 비웁니다. 1시 15분쯤 돌아올게요!"
+      },
+      "scene": "texting-email",
+      "seed": 127,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l94-r-14",
+      "en": "Got it, thanks for the heads-up! Enjoy your day off.",
+      "spokenText": "Got it, thanks for the heads-up! Enjoy your day off.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Threads & OOO Status",
+        "ja": "スレッドと不在共有",
+        "ne": "थ्रेड र OOO जानकारी",
+        "zh": "讨论串与休假同步",
+        "ko": "스레드와 부재중 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'm heads-down on client edits until 2, so I might be slow on Slack.\" (Posting clear focus blocks, lunch windows, and who is covering while you are OOO keeps remote teams relaxed.)",
+        "ja": "「I'm heads-down on client edits until 2, so I might be slow on Slack.」と言われたときの返事（集中時間・ランチ離席・休暇中の代理担当を先に出しておけば、連絡がつく時間が周囲にすぐ伝わります。）",
+        "ne": "\"I'm heads-down on client edits until 2, so I might be slow on Slack.\" भन्दा फर्काउने जवाफ (फोकस समय, खाजा समय र बिदामा काम हेर्ने साथीको नाम पहिल्यै लेख्दा रिमोट टिममा अलमल हुँदैन।)",
+        "zh": "当对方说“I'm heads-down on client edits until 2, so I might be slow on Slack.”时的回应（提前说清专注时段、午饭暂离和休假代班人，远程团队沟通预期最清晰。）",
+        "ko": "\"I'm heads-down on client edits until 2, so I might be slow on Slack.\"라고 말을 걸어왔을 때의 대답 (집중 시간, 점심시간, 휴가 대직자를 먼저 공유해 두면 원격 근무 중에도 서로 안심하고 일할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Protecting focus time & posting OOO coverage",
+        "ja": "了解です、事前にお知らせありがとう！お休みゆっくり過ごしてね。",
+        "ne": "बुझेँ, पूर्वसूचनाका लागि धन्यवाद! बिदा रमाइलोसँग बिताउनुस् है।",
+        "zh": "收到，谢谢提前告知！休假玩得开心呀。",
+        "ko": "확인했어요, 미리 알려줘서 고마워요! 휴가 잘 보내고 오세요."
+      },
+      "scene": "texting-email",
+      "seed": 128,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l94-q1",
+      "prompt": {
+        "en": "You need to ask your coworker Sam on Slack whether section two of the launch doc is final. How should you send your first message?",
+        "ja": "Slackで同僚のサムに、ローンチ資料のセクション2が確定版かどうか聞きたいとき、最初のメッセージはどう送るのがベストですか？",
+        "ne": "Slack मा सहकर्मी सामलाई लन्च डकको सेक्सन दुई फाइनल भयो कि नाइँ भनी सोध्नुपर्ने छ। पहिलो म्यासेज कसरी पठाउनु ठीक हुन्छ?",
+        "zh": "你想在 Slack 上问同事 Sam 上线文档第二部分定稿了没。第一条消息该怎么发？",
+        "ko": "슬랙에서 동료 샘에게 출시 문서 섹션 2가 최종 확정인지 물어보려고 해요. 첫 메시지를 어떻게 보내는 게 가장 좋을까요?"
+      },
+      "options": [
+        "Hey Sam (and wait silently until Sam types back)",
+        "URGENT ANSWER ME NOW SAM",
+        "Hey Sam! Quick question on the launch doc - is section two final?",
+        "Hello Sam, are you sitting at your computer right now?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Never send a bare \"Hey\" and wait - putting both your warm greeting and your specific question in one message saves stress and gets faster answers.",
+        "ja": "「Hey」だけ送って返事を待つと相手を不安にさせてしまいます。挨拶と具体的な質問を1通にまとめるのがスマートです。",
+        "ne": "खाली \"Hey\" मात्र पठाएर नकुर्नुहोस् - न्यानो अभिवादन र स्पष्ट प्रश्न एउटै म्यासेजमा राख्दा तनाव घट्छ र छिटो उत्तर आउँछ।",
+        "zh": "不要只发一句“Hey”干等；把友好问候和具体问题合在一条消息里，既不让人紧张又能更快拿到回复。",
+        "ko": "'Hey'만 보내고 기다리면 상대방이 긴장하게 돼요. 인사와 구체적인 질문을 한 메시지에 담아 보내는 게 훨씬 빠르고 배려 있는 매너예요."
+      }
+    },
+    {
+      "id": "l94-q2",
+      "prompt": {
+        "en": "A teammate pings you on Slack: \"Got 5 mins for a quick huddle?\" You are finishing one sentence in an email and can join in two minutes. What do you reply?",
+        "ja": "同僚からSlackで「5分だけサクッとハドルできる？」と連絡が来ました。メールを1文書き終えて2分後なら入れるとき、何て返しますか？",
+        "ne": "सहकर्मीले Slack मा सोध्छन्: \"छोटो हडलको लागि ५ मिनेट समय छ?\" तपाईं इमेल टुंग्याएर दुई मिनेटमा जोडिन सक्नुहुन्छ। के लेख्नुहुन्छ?",
+        "zh": "队友在 Slack 上问：“有五分钟快速语音一下吗？”你写完手头这句邮件、两分钟后就能进。怎么回？",
+        "ko": "동료가 슬랙으로 \"5분 정도 짧게 허들 가능해요?\"라고 보냈어요. 메일 한 줄만 마저 쓰고 2분 뒤에 들어갈 수 있을 때 어떻게 답할까요?"
+      },
+      "options": [
+        "Sure, give me two mins to wrap this up!",
+        "Please book a formal one-hour calendar invite next month.",
+        "Ignore the message for four hours.",
+        "What does huddle mean in football?"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "A Slack \"huddle\" is an informal audio chat, and \"give me two mins to wrap this up!\" lets you finish your thought without keeping them guessing.",
+        "ja": "ハドルは気軽な音声通話のことです。「これだけ片付けるから2分待って！」と返せば、相手を待たせる理由も明確でスムーズです。",
+        "ne": "Slack को \"huddle\" अनौपचारिक अडियो च्याट हो, र \"यो टुंग्याउन दुई मिनेट दिनुस्!\" भन्दा अर्को व्यक्ति अलमलमा पर्दैनन्।",
+        "zh": "Slack 里的“huddle”是快速语音沟通，回一句“等我两分钟收个尾！”既不打断思路又让对方心里有数。",
+        "ko": "허들은 가벼운 즉석 음성 채팅이에요. '이것만 마무리하고 2분 뒤에 갈게요!'라고 답하면 상대도 편하게 기다릴 수 있어요."
+      }
+    },
+    {
+      "id": "l94-q3",
+      "prompt": {
+        "en": "Your morning was busy, and a coworker replies to their earlier request with: \"Just bumping this in case it got buried!\" How do you respond warmly?",
+        "ja": "午前中バタバタしていたところ、同僚が前の依頼に「埋もれてたらと思って念のため上げておくね！」と返信してきました。気持ちよく返す一言はどれですか？",
+        "ne": "बिहान व्यस्त हुँदा सहकर्मीले अघिल्लो म्यासेजमा लेख्छन्: \"कतै पुरियो कि भनेर सम्झाएको मात्र!\" न्यानो जवाफ के दिनुहुन्छ?",
+        "zh": "你早上太忙没顾上看，同事在之前的消息下回了一句：“怕被刷掉了我再顶一下！”你怎样友好回应？",
+        "ko": "오전에 바빠서 못 본 메시지에 동료가 \"묻혔을까 봐 다시 올려요!\"라고 남겼어요. 기분 좋게 답하는 말은 무엇일까요?"
+      },
+      "options": [
+        "Stop pestering me!",
+        "It didn't get buried, I just ignored it.",
+        "Why are you bumping my computer?",
+        "Thanks for the nudge! Looking at it right now."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"Thanks for the nudge!\" appreciates their friendly reminder with zero awkwardness and jumps straight into helping.",
+        "ja": "「リマインドありがとう！（Thanks for the nudge!）今すぐ見るね」と返すと、気まずさゼロで感じよく対応に入れます。",
+        "ne": "\"सम्झाइदिनुभएकोमा धन्यवाद! (Thanks for the nudge!)\" भन्दा कुनै अप्ठ्यारो बिना मित्रवत् रूपमा काम अघि बढ्छ।",
+        "zh": "一句“谢谢提醒！我现在就看”既大方领情毫不尴尬，又立刻切入正事。",
+        "ko": "'리마인드 고마워요!(Thanks for the nudge!) 지금 바로 볼게요'라고 하면 어색함 없이 밝게 응대할 수 있어요."
+      }
+    },
+    {
+      "id": "l94-q4",
+      "prompt": {
+        "en": "A coworker asks you for campaign numbers that will take an hour to export, and you want them to know right away that you saw the request. What quick reply works best?",
+        "ja": "出力に1時間ほどかかるデータの依頼が届きました。「メッセージを見て対応中」だとすぐ安心してもらいたいとき、どんな一次返信が最適ですか？",
+        "ne": "निकाल्न एक घण्टा लाग्ने डेटा सहकर्मीले मागेका छन्। तपाईंले म्यासेज देखेर काम थालेको जानकारी तुरुन्तै दिन कुन छोटो रिप्लाई ठीक हुन्छ?",
+        "zh": "同事找你要一份得花一小时导出的活动数据，你想让他立刻知道你已看到并在处理。哪句秒回最合适？",
+        "ko": "뽑는 데 한 시간쯤 걸리는 캠페인 숫자를 요청받았어요. 메시지를 확인했고 챙기는 중임을 바로 알려주려면 뭐라고 답할까요?"
+      },
+      "options": [
+        "Say nothing until the file is ready an hour later.",
+        "On it - I'll send that over by 3 PM!",
+        "Exporting takes forever so wait quietly.",
+        "Idk maybe later."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "A two-second \"On it - I'll send that over by 3 PM!\" reassures your teammate immediately while giving yourself time to pull the numbers.",
+        "ja": "「了解、3時までに送るね！」と2秒で一次返信しておくだけで、相手は安心して待てて自分も落ち着いて作業できます。",
+        "ne": "\"म लागिहालेँ - ३ बजेसम्म पठाउँछु!\" भनी तुरुन्तै लेख्दा सहकर्मी ढुक्क हुन्छन् र तपाईंले पनि आरामले काम गर्न पाउनुहुन्छ।",
+        "zh": "花两秒回一句“收到，下午三点前发你！”，既能让队友立刻踏实，也给自己留出充裕的整理时间。",
+        "ko": "'확인했어요, 3시까지 보내드릴게요!'라고 짧게 먼저 남겨두면 동료도 안심하고 나도 여유 있게 데이터를 뽑을 수 있어요."
+      }
+    },
+    {
+      "id": "l94-q5",
+      "prompt": {
+        "en": "Someone asks a multi-step question in a 60-person public channel. How do you answer helpfully without flooding everyone's main screen?",
+        "ja": "60人いるパブリックチャンネルで細かい質問が出ました。全員のメイン画面を通知で埋めずに親切に答えるには、どう返信しますか？",
+        "ne": "६० जना भएको पब्लिक च्यानलमा लामो प्रश्न आयो। सबैको मुख्य स्क्रिन नभरी कसरी व्यवस्थित उत्तर दिनुहुन्छ?",
+        "zh": "有人在60人的公共频道里提了个细节问题。怎样热心解答又不刷屏打扰全群？",
+        "ko": "60명이 있는 공개 채널에 세부 질문이 올라왔어요. 메인 채널을 도배하지 않고 깔끔하게 답하려면 어떻게 할까요?"
+      },
+      "options": [
+        "Move into the message sub-thread and note: \"Replying in thread to keep the channel clean!\"",
+        "Send twelve separate one-line messages directly into the main channel.",
+        "Use @channel on every reply so all 60 people get alerted.",
+        "Delete their question."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Moving detailed back-and-forth into a thread keeps busy team channels readable and protects everyone's notifications.",
+        "ja": "詳しいやり取りをスレッド（返信欄）にまとめることで、大人数のチャンネルが見やすく保たれ、周囲の通知も邪魔しません。",
+        "ne": "विस्तृत कुराकानीलाई थ्रेडभित्र लैजाँदा व्यस्त च्यानल सफा रहन्छ र अरुलाई अनावश्यक नोटिफिकेसन जाँदैन।",
+        "zh": "把来回讨论收进子线程（thread），能让大群保持清爽易读，不打扰其他同事。",
+        "ko": "세부 대화를 스레드로 옮기면 바쁜 공개 채널이 깔끔하게 유지되고 다른 팀원들의 알림 피로도 줄여줘요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 93,
+    "title": "Coworker Small Talk, Coffee Runs & Happy Hours",
+    "localizedTitle": {
+      "en": "Coworker Small Talk, Coffee Runs & Happy Hours",
+      "ja": "同僚との雑談・コーヒーの買い出し・ハッピーアワー",
+      "ne": "सहकर्मीसँग हल्का गफगाफ, कफी रन र ह्याप्पी आवर",
+      "zh": "同事闲聊、顺手带咖啡与下班小聚",
+      "ko": "동료와의 스몰토크, 커피 심부름, 퇴근 후 해피아워"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 95,
+    "title": "Jumping Into In-Person & Zoom Meetings",
+    "localizedTitle": {
+      "en": "Jumping Into In-Person & Zoom Meetings",
+      "ja": "対面会議・Zoomミーティングで自然に発言する",
+      "ne": "प्रत्यक्ष र Zoom मिटिङमा सहजै कुरा राख्ने कला",
+      "zh": "在线下与 Zoom 会议中自然插话发言",
+      "ko": "대면 및 줌(Zoom) 회의에서 자연스럽게 발언하기"
+    }
+  }
+}

@@ -1,0 +1,2892 @@
+{
+  "lessonNumber": 67,
+  "slug": "flight-delays-missed-connections-and-lost-bags",
+  "title": "Flight Delays, Missed Connections & Lost Bags",
+  "localizedTitle": {
+    "en": "Flight Delays, Missed Connections & Lost Bags",
+    "ja": "フライトの遅延・乗り継ぎ失敗・ロストバゲージ対応",
+    "ne": "उडान ढिलाइ, छुटेको कनेक्सन र हराएको झोला",
+    "zh": "航班延误、误机改签与行李延误",
+    "ko": "항공편 지연·환승 놓침과 수하물 지연 대처"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "F",
+  "subunitTitle": "Flights, Customs, Hotels & Travel Hiccups",
+  "localizedSubunitTitle": {
+    "en": "Flights, Customs, Hotels & Travel Hiccups",
+    "ja": "空港・入国審査・ホテル・欠航や荷物トラブル",
+    "ne": "विमानस्थल, भन्सार, होटल र यात्राका समस्या",
+    "zh": "机场安检、海关租车、酒店住宿与航班变动",
+    "ko": "공항 수속 · 입국심사 · 호텔 · 결항과 수하물 대처"
+  },
+  "goal": {
+    "en": "Rebook delayed or canceled flights calmly with gate agents, request hotel or meal vouchers when eligible, and file delayed-baggage delivery claims with tracking numbers.",
+    "ja": "遅延・欠航時にゲート係員と落ち着いて振替便やキャンセル待ちを調整し、対象となる宿泊・食事バウチャーや遅延証明書の依頼、未着手荷物のホテル配送手続きができるようになる。",
+    "ne": "उडान ढिलो वा रद्द हुँदा गेट एजेन्टसँग शान्त भएर अर्को फ्लाइट मिलाउन, होटल वा खानाको भाउचर माग्न र ढिलो आइपुग्ने सुटकेस होटलमा पुर्‍याउन लगाउन।",
+    "zh": "在航班延误或取消时冷静向登机口地勤申请改签或候补、争取食宿代金券或延误证明，并办理延误行李配送与单号追踪。",
+    "ko": "지연·결항 시 탑승구 직원과 침착하게 대체편 및 대기를 조율하고, 숙박·식사 바우처나 지연 확인서를 요청하며, 지연 수하물 호텔 배송 접수를 해낼 수 있다."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Flights get canceled, tight layovers disappear on the tarmac, and checked bags occasionally take a solo trip to another city. Staying warm and specific with exhausted gate agents gets you confirmed seats, vouchers, and bag delivery faster than frustration ever will.",
+        "ja": "突然の欠航、滑走路での待機による乗り継ぎ失敗、預けたスーツケースだけ別の都市へ行ってしまうトラブルは誰にでも起こり得ます。疲れ切ったゲート係員に対して怒りをぶつけるより、温かく具体的に相談する方が、確約席やバウチャー、荷物の配送手配をずっと早く引き出せます。",
+        "ne": "कहिलेकाहीँ उडान रद्द हुन्छ, छोटो ट्रान्जिट छुट्छ र चेक गरेको झोला अर्कै सहर पुगिदिन्छ। थाकेका गेट एजेन्टसँग रिसाउनुभन्दा न्यानो र स्पष्ट भाषामा कुरा गर्दा अर्को सिट, भाउचर र झोला डेलिभरीको काम निकै छिटो सुल्झिन्छ।",
+        "zh": "航班取消、停机坪等待导致赶不上下一程，甚至托运行李独自飞去了别的城市，这些出行插曲时有发生。面对疲惫不堪的地勤人员，保持温和礼貌并提出具体诉求，永远比发火更能快速拿到改签座位、食宿券和行李派送。",
+        "ko": "항공편이 결항되거나 짧은 환승 시간을 놓치고, 부친 캐리어만 엉뚱한 도시로 가 버리는 일은 여행 중 종종 벌어져요. 지친 탑승구 직원에게 화를 내기보다 따뜻하고 구체적으로 요청하는 편이 확정 좌석, 바우처, 수하물 배송을 훨씬 빠르게 해결하는 비결이에요."
+      }
+    ],
+    "scene": "airport-hotel",
+    "sceneFraming": "spot",
+    "seed": 67
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Rebooking, Vouchers & Baggage Claim Words",
+        "ja": "振替便・バウチャー・手荷物トラブルの基本ワード",
+        "ne": "रिबुकिङ, भाउचर र हराएको झोलाका शब्दहरू",
+        "zh": "改签、食宿券与延误行李词汇",
+        "ko": "재예약 · 바우처 · 지연 수하물 필수 단어"
+      },
+      "shortTitle": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "lead": {
+        "en": "Scan airline rebooking terms, voucher types, and baggage-claim essentials before stepping up to the desk.",
+        "ja": "カウンターへ行く前に、振替便やバウチャー、手荷物引換証と配送の言葉をさっと確認しておきましょう。",
+        "ne": "काउन्टरमा जानुअघि रिबुकिङ, भाउचर र ब्यागेज क्लेमका मुख्य शब्दहरू ससरती हेर्नुहोस्।",
+        "zh": "去柜台前先快速熟悉改签候补、食宿补贴券和托运行李追踪高频词。",
+        "ko": "창구로 가기 전에 재예약, 바우처, 수하물 추적과 배송 관련 단어를 먼저 살펴보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "airport-hotel",
+      "phraseSceneCaption": {
+        "en": "Essential rebooking, voucher, and lost-baggage words for unexpected flight hiccups.",
+        "ja": "欠航や遅延、荷物の未着が起きたときにすぐ役立つ空港の必須ワードをまとめました。",
+        "ne": "उडान रद्द, ढिलाइ वा झोला हराउँदा एयरपोर्टमा तुरुन्तै काम लाग्ने मुख्य शब्दहरू।",
+        "zh": "航班延误改签、领食宿券和申报行李未到时最实用的高频词汇。",
+        "ko": "항공편 지연·결항, 바우처 요청, 수하물 분실 상황에서 바로 쓰는 핵심 단어예요."
+      },
+      "phraseSeed": 671,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l67-vocab-prep",
+          "title": {
+            "en": "Rebooking, Vouchers & Baggage Claim Words",
+            "ja": "振替便・バウチャー・手荷物トラブルの基本ワード",
+            "ne": "रिबुकिङ, भाउचर र हराएको झोलाका शब्दहरू",
+            "zh": "改签、食宿券与延误行李词汇",
+            "ko": "재예약 · 바우처 · 지연 수하물 필수 단어"
+          },
+          "topicSlug": "transit-travel",
+          "groups": [
+            {
+              "id": "l67-vp-g1",
+              "title": {
+                "en": "Rebooking & Vouchers",
+                "ja": "振替便とバウチャー",
+                "ne": "रिबुकिङ र भाउचर",
+                "zh": "改签与食宿补贴",
+                "ko": "재예약 · 바우처"
+              },
+              "items": [
+                {
+                  "id": "l67-vp-1",
+                  "en": "rebook",
+                  "spokenText": "rebook",
+                  "shortGloss": {
+                    "ja": "振り替える",
+                    "ne": "रिबुक गर्नु",
+                    "zh": "改签航班",
+                    "ko": "재예약하다"
+                  },
+                  "meaning": {
+                    "en": "move your ticket onto a different flight after a delay or cancellation",
+                    "ja": "遅延や欠航のあと、別の便へチケットを取り直すこと",
+                    "ne": "उडान ढिला वा रद्द भएपछि अर्को फ्लाइटमा टिकट सार्नु",
+                    "zh": "航班延误或取消后把机票改签至另一班飞机",
+                    "ko": "지연이나 결항 후 다른 항공편으로 예약을 다시 잡다"
+                  },
+                  "example": "Can you rebook me on the 6:15 flight?",
+                  "exampleSpokenText": "Can you rebook me on the six fifteen flight?",
+                  "exampleUnderline": "rebook"
+                },
+                {
+                  "id": "l67-vc-2",
+                  "en": "standby",
+                  "spokenText": "standby",
+                  "shortGloss": {
+                    "ja": "空席待ち",
+                    "ne": "स्ट्यान्डबाई",
+                    "zh": "候补登机",
+                    "ko": "스탠바이 대기"
+                  },
+                  "meaning": {
+                    "en": "waiting at the gate for an unclaimed seat right before boarding closes",
+                    "ja": "搭乗口でドアが閉まる直前まで空き席・キャンセル待ちをすること",
+                    "ne": "ढोका बन्द हुनुअघिसम्म खाली सिट आउँछ कि भनी गेटमा पर्खिने सूची",
+                    "zh": "在登机口等待关门前未有人登机的空余座位",
+                    "ko": "탑승구에서 문이 닫히기 전 빈자리가 나기를 기다리는 대기"
+                  },
+                  "example": "I'm #1 on the standby list.",
+                  "exampleSpokenText": "I'm number one on the standby list.",
+                  "exampleUnderline": "standby"
+                },
+                {
+                  "id": "l67-vc-1",
+                  "en": "tight connection",
+                  "spokenText": "tight connection",
+                  "shortGloss": {
+                    "ja": "短い乗り継ぎ",
+                    "ne": "टाइट कनेक्सन",
+                    "zh": "紧张转机",
+                    "ko": "빠듯한 환승"
+                  },
+                  "meaning": {
+                    "en": "a very short gap between landing on flight one and boarding flight two",
+                    "ja": "1便目の到着から2便目の搭乗までの時間がギリギリな乗り継ぎ",
+                    "ne": "पहिलो जहाज ओर्लेर दोस्रो जहाज चढ्ने बीचको निकै छोटो समय",
+                    "zh": "第一程落地与第二程登机之间时间非常紧张的中转",
+                    "ko": "첫 비행기 착륙 후 다음 비행기 탑승까지 시간이 매우 빠듯한 환승"
+                  },
+                  "example": "Forty minutes is a really tight connection.",
+                  "exampleSpokenText": "Forty minutes is a really tight connection.",
+                  "exampleUnderline": "tight connection"
+                },
+                {
+                  "id": "l67-vc-3",
+                  "en": "meal voucher",
+                  "spokenText": "meal voucher",
+                  "shortGloss": {
+                    "ja": "食事券",
+                    "ne": "खानाको भाउचर",
+                    "zh": "餐券",
+                    "ko": "식사 바우처"
+                  },
+                  "meaning": {
+                    "en": "airline-issued credit to pay for food at the airport during a long delay",
+                    "ja": "長時間の遅延時に航空会社が出す空港内での飲食補助クーポン",
+                    "ne": "लामो ढिलाइ हुँदा एयरलाइनले एयरपोर्टमा खाना खान दिने कुपन",
+                    "zh": "航班长时间延误时航司发放的机场餐饮抵用券",
+                    "ko": "장시간 지연 시 항공사가 제공하는 공항 식사 지원 쿠폰"
+                  },
+                  "example": "They texted everyone a $15 meal voucher.",
+                  "exampleSpokenText": "They texted everyone a fifteen dollar meal voucher.",
+                  "exampleUnderline": "meal voucher"
+                },
+                {
+                  "id": "l67-vp-2",
+                  "en": "hotel voucher",
+                  "spokenText": "hotel voucher",
+                  "shortGloss": {
+                    "ja": "ホテル宿泊券",
+                    "ne": "होटल भाउचर",
+                    "zh": "酒店住宿券",
+                    "ko": "호텔 바우처"
+                  },
+                  "meaning": {
+                    "en": "airline-paid lodging pass issued when a controllable delay strands you overnight",
+                    "ja": "航空会社都合の欠航で足止めされた際に出る宿泊費無料のホテル券",
+                    "ne": "एयरलाइनकै कारण राति अड्किँदा बास बस्न पाइने निःशुल्क होटल कुपन",
+                    "zh": "因航司可控原因被迫过夜滞留时提供的免费住宿券",
+                    "ko": "항공사 귀책 지연으로 밤을 보내야 할 때 제공되는 무료 숙박권"
+                  },
+                  "example": "Do maintenance delays include a hotel voucher tonight?",
+                  "exampleSpokenText": "Do maintenance delays include a hotel voucher tonight?",
+                  "exampleUnderline": "hotel voucher"
+                },
+                {
+                  "id": "l67-vp-3",
+                  "en": "compensation",
+                  "spokenText": "compensation",
+                  "shortGloss": {
+                    "ja": "補償・お詫び金",
+                    "ne": "क्षतिपूर्ति",
+                    "zh": "赔付/补偿",
+                    "ko": "보상금"
+                  },
+                  "meaning": {
+                    "en": "travel credit, miles, or cash payout offered after major cancellations or bumping",
+                    "ja": "大幅な遅延・欠航・搭乗拒否などの際に支払われる補償金やクレジット",
+                    "ne": "ठूलो ढिलाइ, रद्द वा सिट नपाउँदा पाइने क्षतिपूर्ति वा ट्राभल क्रेडिट",
+                    "zh": "严重取消、延误或超售被拒登机后航司提供的现金或代金券补偿",
+                    "ko": "대규모 결항, 지연 또는 탑승 거부 시 제공되는 보상금이나 크레딧"
+                  },
+                  "example": "Are passengers eligible for any compensation on this delay?",
+                  "exampleSpokenText": "Are passengers eligible for any compensation on this delay?",
+                  "exampleUnderline": "compensation"
+                }
+              ]
+            },
+            {
+              "id": "l67-vp-g2",
+              "title": {
+                "en": "Delayed & Lost Bags",
+                "ja": "荷物の遅延・紛失",
+                "ne": "ढिलो र हराएको झोला",
+                "zh": "行李延误与遗失",
+                "ko": "수하물 지연 · 분실"
+              },
+              "items": [
+                {
+                  "id": "l67-vc-4",
+                  "en": "baggage claim tag",
+                  "spokenText": "baggage claim tag",
+                  "shortGloss": {
+                    "ja": "手荷物引換証",
+                    "ne": "ब्यागेज ट्याग",
+                    "zh": "行李提取联",
+                    "ko": "수하물표"
+                  },
+                  "meaning": {
+                    "en": "the barcode sticker from check-in used to scan and locate delayed bags",
+                    "ja": "預け入れ時にもらう、未着荷物の追跡に必須のバーコードシール",
+                    "ne": "चेक-इन गर्दा पाइने बारकोड स्टिकर, जुन हराएको झोला खोज्न चाहिन्छ",
+                    "zh": "值机时贴给旅客、用于扫码定位延误行李的条形码贴纸",
+                    "ko": "체크인 때 받는 바코드 스티커로 지연·분실 수하물 추적에 필수"
+                  },
+                  "example": "My baggage claim tag is stuck to my boarding pass.",
+                  "exampleSpokenText": "My baggage claim tag is stuck to my boarding pass.",
+                  "exampleUnderline": "baggage claim tag"
+                },
+                {
+                  "id": "l67-vp-4",
+                  "en": "gate-check",
+                  "spokenText": "gate check",
+                  "shortGloss": {
+                    "ja": "搭乗口預け",
+                    "ne": "गेट-चेक",
+                    "zh": "登机口托运",
+                    "ko": "게이트 위탁"
+                  },
+                  "meaning": {
+                    "en": "handing over a carry-on bag at the boarding door when overhead bins fill up",
+                    "ja": "機内の棚が満杯のときに搭乗口でキャリーバッグを預けること",
+                    "ne": "जहाजभित्रको र्‍याक भरिँदा बोर्डिङ गेटमै झोला बुझाउने काम",
+                    "zh": "机舱行李架放满时在登机口免费将登机箱转交托运",
+                    "ko": "기내 선반이 가득 찼을 때 탑승구 앞에서 캐리어를 위탁 수하물로 부치는 것"
+                  },
+                  "example": "I had to gate-check my carry-on before boarding.",
+                  "exampleSpokenText": "I had to gate check my carry on before boarding.",
+                  "exampleUnderline": "gate-check"
+                },
+                {
+                  "id": "l67-vp-5",
+                  "en": "file a claim",
+                  "spokenText": "file a claim",
+                  "shortGloss": {
+                    "ja": "申告を提出する",
+                    "ne": "दाबी दर्ता गर्नु",
+                    "zh": "提交申报",
+                    "ko": "분실 신고하다"
+                  },
+                  "meaning": {
+                    "en": "officially log a missing or damaged bag report at the airline baggage office",
+                    "ja": "手荷物サービス窓口で未着や破損の正式な届け出を作成すること",
+                    "ne": "ब्यागेज अफिसमा हराएको वा बिग्रिएको झोलाको आधिकारिक रिपोर्ट दर्ता गर्नु",
+                    "zh": "在航司行李服务台正式登记行李延误或损坏报告",
+                    "ko": "수하물 서비스 센터에 수하물 미도착이나 파손 신고서를 공식 접수하다"
+                  },
+                  "example": "You need to file a claim before leaving the airport.",
+                  "exampleSpokenText": "You need to file a claim before leaving the airport.",
+                  "exampleUnderline": "file a claim"
+                },
+                {
+                  "id": "l67-vp-6",
+                  "en": "courier",
+                  "spokenText": "courier",
+                  "shortGloss": {
+                    "ja": "配送スタッフ",
+                    "ne": "कुरियर",
+                    "zh": "专送快递",
+                    "ko": "배송 기사"
+                  },
+                  "meaning": {
+                    "en": "delivery service the airline uses to drop delayed bags at your hotel or home",
+                    "ja": "航空会社が遅延した荷物を宿泊先や自宅まで届けてくれる専用宅配便",
+                    "ne": "एयरलाइनले ढिलो भएको झोला होटल वा घरमै पुर्‍याउन खटाउने डेलिभरी सेवा",
+                    "zh": "航空公司派来把延误行李直接送到酒店或家里的专送服务",
+                    "ko": "항공사가 지연된 수하물을 호텔이나 집까지 무료로 갖다주는 배송 업체"
+                  },
+                  "example": "Our courier will drop the suitcase at your hotel tonight.",
+                  "exampleSpokenText": "Our courier will drop the suitcase at your hotel tonight.",
+                  "exampleUnderline": "courier"
+                },
+                {
+                  "id": "l67-vp-7",
+                  "en": "tracking number",
+                  "spokenText": "tracking number",
+                  "shortGloss": {
+                    "ja": "追跡番号",
+                    "ne": "ट्र्याकिङ नम्बर",
+                    "zh": "追踪编号",
+                    "ko": "추적 번호"
+                  },
+                  "meaning": {
+                    "en": "reference code used online or by phone to check where your delayed bag is",
+                    "ja": "オンラインや電話で荷物の現在地や配送状況を確認するための受付番号",
+                    "ne": "तपाईंको झोला कहाँ पुग्यो भनेर अनलाइन वा फोनबाट हेर्ने रेफरेन्स नम्बर",
+                    "zh": "用于在线或电话实时查看延误行李进度与派送状态的编号",
+                    "ko": "온라인이나 전화로 지연 수하물 위치와 배송 현황을 조회하는 접수 번호"
+                  },
+                  "example": "Here is your tracking number to follow delivery updates.",
+                  "exampleSpokenText": "Here is your tracking number to follow delivery updates.",
+                  "exampleUnderline": "tracking number"
+                },
+                {
+                  "id": "l67-vc-5",
+                  "en": "hard-shell",
+                  "spokenText": "hard shell",
+                  "shortGloss": {
+                    "ja": "ハードシェル",
+                    "ne": "कडा खोल भएको",
+                    "zh": "硬壳箱",
+                    "ko": "하드케이스"
+                  },
+                  "meaning": {
+                    "en": "a suitcase with a rigid, molded plastic outer shell rather than fabric",
+                    "ja": "布製ではなく硬いプラスチック製の外装を持つスーツケース",
+                    "ne": "कपडाको सट्टा कडा प्लास्टिकको बाहिरी खोल भएको सुटकेस",
+                    "zh": "采用坚硬塑壳而非布面外层的拉杆箱",
+                    "ko": "천 재질이 아닌 단단한 플라스틱 외장으로 된 캐리어"
+                  },
+                  "usageNote": {
+                    "en": "A zippered fabric suitcase is called \"soft-side\" when describing your bag at baggage claim.",
+                    "ja": "ファスナー付きの布製スーツケースは \"soft-side\" と言います。荷物の特徴を伝えるときに使い分けます。",
+                    "ne": "कपडा र चेन भएको नरम झोला बुझाउँदा चाहिँ \"soft-side\" भनिन्छ।",
+                    "zh": "如果是带拉链的布面箱子，在行李处描述外观时则称为 \"soft-side\"。",
+                    "ko": "천과 지퍼로 된 캐리어를 설명할 때는 반대로 \"soft-side\"라고 말해요."
+                  },
+                  "example": "It's a navy hard-shell roller.",
+                  "exampleSpokenText": "It's a navy hard shell roller.",
+                  "exampleUnderline": "hard-shell"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Rebooking Canceled Flights, Tight Layovers & Vouchers",
+        "ja": "欠航便の振替・ギリギリの乗り継ぎ・バウチャーの確認",
+        "ne": "रद्द उडान रिबुकिङ, टाइट कनेक्सन र भाउचर माग्ने तरिका",
+        "zh": "取消航班改签、紧张转机与申请食宿券",
+        "ko": "결항편 재예약, 빠듯한 환승과 바우처 요청하기"
+      },
+      "shortTitle": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "lead": {
+        "en": "Win over busy gate agents warmly, lock in standby plus a confirmed backup flight, and ask about vouchers or written delay proof.",
+        "ja": "混雑する搭乗口で係員に温かく声をかけ、空席待ちや振替便、食事・ホテルバウチャー、遅延証明書を確保しましょう。",
+        "ne": "व्यस्त गेट एजेन्टसँग न्यानो व्यवहार गर्दै स्ट्यान्डबाई, पक्का ब्याकअप फ्लाइट र भाउचर वा लिखित प्रमाण माग्न अभ्यास गर्नुहोस्।",
+        "zh": "用暖心开场赢得忙碌地勤的优先帮助，锁好候补与保底航班，并稳妥申请食宿券或延误证明。",
+        "ko": "바쁜 탑승구 직원에게 다정하게 말을 걸어 스탠바이와 대체편, 바우처 및 지연 확인서를 챙겨 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "airport-hotel",
+      "phraseSceneCaption": {
+        "en": "Approaching a packed gate desk warmly to ask for standby, a backup flight, and a meal voucher.",
+        "ja": "大混雑のゲートカウンターで労いの言葉をかけ、空席待ちや食事券を落ち着いて相談する場面です。",
+        "ne": "भीडभाड भएको गेट डेस्कमा न्यानो अभिवादनसहित स्ट्यान्डबाई सिट र खानाको भाउचर माग्दै।",
+        "zh": "在排长队的登机口先暖心致谢地勤，再冷静申请候补座位、保底航班与餐券。",
+        "ko": "붐비는 탑승구 카운터에서 직원에게 따뜻한 인사를 건네고 스탠바이와 식사 바우처를 요청하는 장면이에요."
+      },
+      "phraseSeed": 672,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l67-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l67-cl-1",
+              "situation": {
+                "en": "Opening warmly & asking to rebook at a busy gate",
+                "ja": "混雑する搭乗口で労いの言葉をかけて具体的な振替便を聞く",
+                "ne": "व्यस्त गेटमा मिठो सुरुवात गर्दै रिबुक गर्न सोध्दा",
+                "zh": "对忙碌地勤暖心开场并询问具体班次改签",
+                "ko": "바쁜 탑승구 직원 배려하며 재예약 문의하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You open warmly",
+                "ja": "あなたの声かけ",
+                "ne": "तपाईंको सुरुवात",
+                "zh": "你暖心开口",
+                "ko": "따뜻한 말문 열기"
+              },
+              "replyRole": {
+                "en": "Gate agent",
+                "ja": "係員の返し",
+                "ne": "गेट एजेन्ट",
+                "zh": "地勤回应",
+                "ko": "직원 응대"
+              },
+              "prompts": [
+                {
+                  "id": "l67-p-1",
+                  "en": "Thanks for helping everyone out today! Is there space on the 6:15?",
+                  "spokenText": "Thanks for helping everyone out today! Is there space on the six fifteen?",
+                  "meaning": {
+                    "en": "Opening warmly & asking to rebook at a busy gate",
+                    "ja": "今日は皆さんの対応ありがとうございます！6時15分の便に空きはありますか？",
+                    "ne": "आज सबैलाई सघाउनुभएकोमा धन्यवाद! ६:१५ को फ्लाइटमा सिट खाली छ कि?",
+                    "zh": "辛苦您今天帮大家处理了！请问6点15分那班还有空位吗？",
+                    "ko": "오늘 다들 도와주시느라 고생 많으세요! 6시 15분 비행기에 자리가 있을까요?"
+                  }
+                },
+                {
+                  "id": "l67-p-2",
+                  "en": "Can you rebook me on a partner airline or check nearby airports?",
+                  "spokenText": "Can you rebook me on a partner airline or check nearby airports?",
+                  "meaning": {
+                    "en": "Opening warmly & asking to rebook at a busy gate",
+                    "ja": "提携航空会社へ振り替えるか、近くの空港発着も調べてもらえますか？",
+                    "ne": "साझेदार एयरलाइन्समा रिबुक गर्न वा नजिकैको अर्को एयरपोर्ट हेर्न मिल्छ?",
+                    "zh": "能帮我改签合作航司，或者查查附近机场的航班吗？",
+                    "ko": "제휴 항공사로 재예약하거나 근처 다른 공항 항공편도 조회해 주실 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l67-r-1",
+                  "en": "Appreciate your kindness! The 6:15 is full, though standby is open.",
+                  "spokenText": "Appreciate your kindness! The six fifteen is full, though standby is open.",
+                  "tag": {
+                    "en": "Standby open",
+                    "ja": "空席待ち可",
+                    "ne": "स्ट्यान्डबाई खुला",
+                    "zh": "可排候补",
+                    "ko": "대기 가능"
+                  },
+                  "meaning": {
+                    "en": "Opening warmly & asking to rebook at a busy gate",
+                    "ja": "温かいお言葉ありがとうございます！6時15分は満席ですが、スタンバイには入れられます。",
+                    "ne": "तपाईंको न्यानो बोलीको कदर गर्छु! ६:१५ को भरिएको छ, तर स्ट्यान्डबाई खुला छ।",
+                    "zh": "谢谢您的体谅！6点15分满了，不过可以排候补。",
+                    "ko": "따뜻하게 말씀해 주셔서 감사해요! 6시 15분은 만석인데 스탠바이는 가능해요."
+                  }
+                },
+                {
+                  "id": "l67-r-2",
+                  "en": "Let me grab you the last confirmed seat on the 8:40!",
+                  "spokenText": "Let me grab you the last confirmed seat on the eight forty!",
+                  "tag": {
+                    "en": "Seat confirmed",
+                    "ja": "座席確保",
+                    "ne": "सिट पक्का",
+                    "zh": "锁定位子",
+                    "ko": "좌석 확정"
+                  },
+                  "meaning": {
+                    "en": "Opening warmly & asking to rebook at a busy gate",
+                    "ja": "8時40分便の最後の確定席を今すぐ押さえますね！",
+                    "ne": "८:४० को फ्लाइटमा बाँकी रहेको अन्तिम पक्का सिट म अहिल्यै बुक गरिदिन्छु!",
+                    "zh": "我马上帮您锁定8点40分那班最后一个确认座位！",
+                    "ko": "8시 40분 비행기의 마지막 확정 좌석 지금 바로 잡아 드릴게요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Kindness plus a specific flight time gets stressed gate agents working in your corner fast.",
+                "ja": "労いの言葉と具体的な希望時刻をセットで伝えると、忙しい係員も親身に早く対応してくれます。",
+                "ne": "न्यानो बोली र चाहेको फ्लाइट समय तोकेर भन्दा थाकेका एजेन्टले छिटो काम गरिदिन्छन्।",
+                "zh": "先表达理解再报出查好的具体航班时间，能让疲惫的地勤最快帮你找到好座位。",
+                "ko": "따뜻한 인사와 구체적인 희망 시간대를 함께 말하면 바쁜 직원이 훨씬 빨리 도와줘요."
+              }
+            },
+            {
+              "id": "l67-cl-2",
+              "situation": {
+                "en": "Locking in standby plus a confirmed backup flight",
+                "ja": "空席待ち（スタンバイ）に入れつつ後続便の確定席も押さえる",
+                "ne": "स्ट्यान्डबाईसँगै पछिल्लो फ्लाइटमा पक्का सिट सुरक्षित गर्दा",
+                "zh": "在排候补的同时锁定一班保底航班",
+                "ko": "스탠바이와 함께 다음 편 확정 좌석까지 확보하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Agent offers",
+                "ja": "係員の提案",
+                "ne": "एजेन्टको प्रस्ताव",
+                "zh": "地勤提议",
+                "ko": "직원 안내"
+              },
+              "replyRole": {
+                "en": "Smart reply",
+                "ja": "賢い返し方",
+                "ne": "बुद्धिमानी जवाफ",
+                "zh": "稳妥回应",
+                "ko": "현명한 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l67-p-3",
+                  "en": "That 6:15 is completely full, though I can put you on standby.",
+                  "spokenText": "That six fifteen is completely full, though I can put you on standby.",
+                  "meaning": {
+                    "en": "Locking in standby plus a confirmed backup flight",
+                    "ja": "6時15分は満席なのですが、空席待ち（スタンバイ）にはお入れできます。",
+                    "ne": "६:१५ को फ्लाइट पूरै भरिएको छ, तर म तपाईंलाई स्ट्यान्डबाईमा राख्न सक्छु।",
+                    "zh": "6点15分全满了，不过我可以先把您排进候补名单。",
+                    "ko": "6시 15분 편은 만석인데, 스탠바이 대기 명단에 올려 드릴 수는 있어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l67-r-3",
+                  "en": "Could we do standby plus a confirmed backup flight?",
+                  "spokenText": "Could we do standby plus a confirmed backup flight?",
+                  "tag": {
+                    "en": "Best strategy",
+                    "ja": "一番安心",
+                    "ne": "सबैभन्दा सुरक्षित",
+                    "zh": "最稳方案",
+                    "ko": "가장 안전한 방법"
+                  },
+                  "meaning": {
+                    "en": "Locking in standby plus a confirmed backup flight",
+                    "ja": "スタンバイを入れつつ、後の便の確定席も押さえてもらえますか？",
+                    "ne": "स्ट्यान्डबाईमा राखेर पछिल्लो फ्लाइटको पक्का सिट पनि बुक गर्न मिल्छ?",
+                    "zh": "能先排这班的候补，同时帮我确认一班晚点的保底航班吗？",
+                    "ko": "스탠바이를 걸어 두고 다음 비행기 확정 좌석도 같이 잡아 주실 수 있나요?"
+                  }
+                },
+                {
+                  "id": "l67-r-4",
+                  "en": "Sounds good - how close am I to the top of the standby list?",
+                  "spokenText": "Sounds good, how close am I to the top of the standby list?",
+                  "tag": {
+                    "en": "Check odds",
+                    "ja": "順番確認",
+                    "ne": "क्रम सोध्ने",
+                    "zh": "问候补顺位",
+                    "ko": "대기 순번 확인"
+                  },
+                  "meaning": {
+                    "en": "Locking in standby plus a confirmed backup flight",
+                    "ja": "お願いします。空席待ちリストの何番目くらいに入れそうですか？",
+                    "ne": "हुन्छ - स्ट्यान्डबाई सूचीमा म कति नम्बरतिर पर्छु होला?",
+                    "zh": "好的 - 请问我在候补名单上大概排第几位？",
+                    "ko": "좋아요 - 스탠바이 대기 명단에서 몇 번째 정도 되나요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Holding a confirmed backup seat ensures you aren't stranded if nobody misses the 6:15.",
+                "ja": "早い便の空席待ちに入れつつ後の便の確定席を押さえておけば、乗れなくても足止めされません。",
+                "ne": "अगाडिको स्ट्यान्डबाई र पछिल्लो पक्का सिट दुवै राख्दा एयरपोर्टमा अलपत्र पर्ने डर हुँदैन।",
+                "zh": "同时保留晚班的保底确认座，哪怕早班候补没空位也不会滞留机场。",
+                "ko": "앞 편 대기 걸고 뒷편 확정 좌석까지 잡아 두면 대기가 안 풀려도 발이 묶이지 않아요."
+              }
+            },
+            {
+              "id": "l67-cl-3",
+              "situation": {
+                "en": "Asking for vouchers, compensation & written delay proof",
+                "ja": "食事・ホテルのバウチャーや補償・遅延証明書を依頼する",
+                "ne": "भाउचर, क्षतिपूर्ति र लिखित ढिलाइ प्रमाण माग्दा",
+                "zh": "询问食宿补贴券、补偿或索取书面延误证明",
+                "ko": "바우처, 보상 및 서면 지연 확인서 요청하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Agent explains",
+                "ja": "係員の説明",
+                "ne": "एजेन्टको भनाइ",
+                "zh": "地勤说明",
+                "ko": "직원 설명"
+              },
+              "replyRole": {
+                "en": "What you ask",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你的诉求",
+                "ko": "요청할 말"
+              },
+              "prompts": [
+                {
+                  "id": "l67-p-4",
+                  "en": "Sorry about the wait - your flight is delayed overnight due to maintenance.",
+                  "spokenText": "Sorry about the wait, your flight is delayed overnight due to maintenance.",
+                  "meaning": {
+                    "en": "Asking for vouchers, compensation & written delay proof",
+                    "ja": "お待たせしてすみません、機材の整備不良により翌朝までの遅延となりました。",
+                    "ne": "पर्खाएकोमा माफ गर्नुस् - मेन्टेनेन्सको कारण उडान भोलि बिहानसम्म सरेको छ।",
+                    "zh": "久等了不好意思 - 由于机械维修，您的航班推迟到明天了。",
+                    "ko": "기다리시게 해 죄송합니다. 기체 정비로 인해 내일로 지연되었습니다."
+                  }
+                },
+                {
+                  "id": "l67-p-5",
+                  "en": "Since it's a weather delay, we can't issue hotel or meal vouchers.",
+                  "spokenText": "Since it's a weather delay, we can't issue hotel or meal vouchers.",
+                  "meaning": {
+                    "en": "Asking for vouchers, compensation & written delay proof",
+                    "ja": "悪天候による遅延のため、ホテルや食事のバウチャーは発行いたしかねます。",
+                    "ne": "मौसमको ढिलाइ भएकाले हामी होटल वा खानाको भाउचर दिन सक्दैनौँ।",
+                    "zh": "由于是天气延误，我们无法发放酒店住宿券或餐券。",
+                    "ko": "기상 지연이라 호텔이나 식사 바우처 발급은 어렵습니다."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l67-r-5",
+                  "en": "Since this is a maintenance cancellation, are meal and hotel vouchers available?",
+                  "spokenText": "Since this is a maintenance cancellation, are meal and hotel vouchers available?",
+                  "tag": {
+                    "en": "Ask vouchers",
+                    "ja": "バウチャー確認",
+                    "ne": "भाउचर सोध्ने",
+                    "zh": "要食宿券",
+                    "ko": "바우처 요청"
+                  },
+                  "meaning": {
+                    "en": "Asking for vouchers, compensation & written delay proof",
+                    "ja": "整備による欠航とのことですが、食事券とホテルのバウチャーは出ますか？",
+                    "ne": "यो मेन्टेनेन्सको समस्या भएकाले खाना र होटलको भाउचर पाइन्छ होला?",
+                    "zh": "既然是机械维修原因，请问提供餐券和酒店住宿券吗？",
+                    "ko": "기체 정비로 인한 결항인데, 식사와 호텔 바우처가 제공되나요?"
+                  }
+                },
+                {
+                  "id": "l67-r-6",
+                  "en": "Are passengers eligible for any flight credit or compensation?",
+                  "spokenText": "Are passengers eligible for any flight credit or compensation?",
+                  "tag": {
+                    "en": "Compensation",
+                    "ja": "補償の確認",
+                    "ne": "क्षतिपूर्ति",
+                    "zh": "问补偿",
+                    "ko": "보상 문의"
+                  },
+                  "meaning": {
+                    "en": "Asking for vouchers, compensation & written delay proof",
+                    "ja": "この遅延でフライトクレジットや補償の対象になりますか？",
+                    "ne": "यो ढिलाइका लागि कुनै ट्राभल क्रेडिट वा क्षतिपूर्ति मिल्छ कि?",
+                    "zh": "请问这次延误有航班代金券或补偿吗？",
+                    "ko": "이번 지연에 대해 항공 크레딧이나 보상 대상이 되나요?"
+                  }
+                },
+                {
+                  "id": "l67-r-7",
+                  "en": "Understood. Could I get a written delay confirmation for my travel insurance?",
+                  "spokenText": "Understood. Could I get a written delay confirmation for my travel insurance?",
+                  "tag": {
+                    "en": "Weather backup",
+                    "ja": "保険用の証明",
+                    "ne": "बीमा प्रमाण",
+                    "zh": "保险凭证",
+                    "ko": "보험용 확인서"
+                  },
+                  "meaning": {
+                    "en": "Asking for vouchers, compensation & written delay proof",
+                    "ja": "承知しました。旅行保険用に、書面の遅延証明書をいただけますか？",
+                    "ne": "बुझेँ। मेरो ट्राभल इन्सुरेन्सका लागि लिखित ढिलाइ प्रमाण पाउन सकिन्छ?",
+                    "zh": "理解。请问能给我开一份书面延误证明用来报旅行险吗？",
+                    "ko": "알겠습니다. 여행자 보험 청구용으로 서면 지연 확인서를 받을 수 있을까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Maintenance and crew delays usually cover vouchers; for weather delays, grab written proof for credit-card insurance.",
+                "ja": "整備・乗務員都合はバウチャー対象、天候不良は対象外が多いため、保険請求用の書面証明をもらいましょう。",
+                "ne": "मेन्टेनेन्समा भाउचर पाइन्छ भने मौसमको कारण ढिलो हुँदा इन्सुरेन्सको लागि लिखित प्रमाण माग्नुहोस्।",
+                "zh": "机械或机组原因可申请食宿券；天气延误通常拿书面证明走旅行险或信用卡报销。",
+                "ko": "정비·승무원 지연은 바우처가 나오고, 날씨 지연은 보험 청구용 서면 확인서를 챙기는 게 좋아요."
+              }
+            },
+            {
+              "id": "l67-cl-4",
+              "situation": {
+                "en": "Checking arrival gates on a tight connection",
+                "ja": "ギリギリの乗り継ぎで到着ゲートを客室乗務員に聞く",
+                "ne": "टाइट कनेक्सन हुँदा अवतरण गेट सोध्दा",
+                "zh": "转机紧张时提前向乘务员询问停靠登机口",
+                "ko": "빠듯한 환승 시 도착 게이트 미리 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask crew",
+                "ja": "乗務員への質問",
+                "ne": "क्रुलाई सोध्दा",
+                "zh": "你问乘务员",
+                "ko": "승무원에게 묻기"
+              },
+              "replyRole": {
+                "en": "Crew replies",
+                "ja": "乗務員の答え",
+                "ne": "क्रुको जवाफ",
+                "zh": "乘务员回答",
+                "ko": "승무원 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l67-p-6",
+                  "en": "I have a tight connection - which gate are we pulling into?",
+                  "spokenText": "I have a tight connection, which gate are we pulling into?",
+                  "meaning": {
+                    "en": "Checking arrival gates on a tight connection",
+                    "ja": "乗り継ぎがギリギリなのですが、何番ゲートに到着しますか？",
+                    "ne": "मेरो कनेक्सन एकदम टाइट छ - हामी कुन गेटमा छिर्दै छौँ?",
+                    "zh": "我的转机时间很紧 - 请问我们会停靠几号登机口？",
+                    "ko": "환승이 빠듯한데 저희 몇 번 게이트로 들어가는지 아시나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l67-r-8",
+                  "en": "We're pulling into Gate B12, and your next flight leaves from B18 right down the hall.",
+                  "spokenText": "We're pulling into Gate B twelve, and your next flight leaves from B eighteen right down the hall.",
+                  "meaning": {
+                    "en": "Checking arrival gates on a tight connection",
+                    "ja": "B12ゲートに到着予定で、次の便はすぐ先のB18ゲートですよ。",
+                    "ne": "हामी गेट B12 मा पुग्दै छौँ, अनि अर्को उडान अलि अगाडिको B18 बाट छुट्छ।",
+                    "zh": "我们停靠 B12 号口，您的下一班就在前面不远的 B18 号口登机。",
+                    "ko": "B12 게이트로 들어가고, 다음 편은 바로 아래 B18 게이트에서 출발해요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Flight attendants can check live arrival and connecting gates on their devices before landing.",
+                "ja": "着陸前に客室乗務員へ聞いておくと、専用端末で最新の到着・出発ゲートを調べてもらえます。",
+                "ne": "जहाज अवतरण हुनुअघि नै क्रुले आफ्नो डिभाइसमा हेरेर गेट नम्बर बताइदिन सक्छन्।",
+                "zh": "降落前向乘务员打听，对方常用手持终端查到实时停靠口和下一程登机口。",
+                "ko": "착륙 전 승무원에게 문의하면 단말기로 실시간 도착·연결 게이트를 확인해 줘요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l67-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Gate Desk: Rebooking a Canceled Flight Calmly",
+            "ja": "搭乗口カウンター：欠航便を落ち着いて振り替える",
+            "ne": "गेट डेस्क: रद्द भएको उडान शान्त भई रिबुक गर्दा",
+            "zh": "登机口柜台：冷静改签被取消的航班",
+            "ko": "탑승구 데스크: 결항된 항공편 침착하게 재예약하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Friday afternoon at a packed departure gate after their original flight is canceled. Sakura steps up to the gate agent for herself and Emma, aiming for standby on an earlier plane plus a confirmed backup seat.",
+            "ja": "金曜の午後、乗る予定だった便が欠航となり大混雑の搭乗口にて。サクラはエマと自分のため係員に声をかけ、早い便の空席待ちと後続便の確定席の両方を押さえようとします。",
+            "ne": "शुक्रबार दिउँसो उडान रद्द भएपछि खचाखच भरिएको बोर्डिङ गेटमा। साकुरा र एमाका लागि साकुरा गेट एजेन्टसँग न्यानो बोलीमा छिटो उडानको स्ट्यान्डबाई र पछिल्लो पक्का सिट माग्दै छिन्।",
+            "zh": "周五下午，原定航班取消后，登机口排起长队。樱代表自己和艾玛走向地勤柜台，礼貌争取早一班的候补名额和晚一班的保底确认座位。",
+            "ko": "금요일 오후, 타려던 비행기가 결항되어 붐비는 탑승구 앞. 사쿠라는 엠마와 함께 갈 수 있게 직원에게 앞 편 스탠바이와 다음 편 확정 좌석을 함께 요청합니다."
+          },
+          "turns": [
+            {
+              "id": "l67-c1-t1",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Thanks for helping everyone out today! Is there space on the 6:15?",
+              "spokenText": "Thanks for helping everyone out today! Is there space on the six fifteen?",
+              "highlights": [
+                "Thanks for helping everyone out today! Is there space on the 6:15?"
+              ],
+              "meaning": {
+                "en": "Thanks for helping everyone out today! Is there space on the 6:15?",
+                "ja": "今日は皆さんの対応ありがとうございます！6時15分の便に空きはありますか？",
+                "ne": "आज सबैलाई सघाउनुभएकोमा धन्यवाद! ६:१५ को फ्लाइटमा सिट खाली छ?",
+                "zh": "辛苦您今天帮大家处理了！6点15分那班还有空位吗？",
+                "ko": "오늘 다들 도와주시느라 감사해요! 6시 15분 편에 자리가 있을까요?"
+              }
+            },
+            {
+              "id": "l67-c1-t2",
+              "who": "Gate Agent",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Appreciate your kindness! The 6:15 is full, though standby is open.",
+              "spokenText": "Appreciate your kindness! The six fifteen is full, though standby is open.",
+              "highlights": [
+                "standby"
+              ],
+              "meaning": {
+                "en": "Appreciate your kindness! The 6:15 is full, though standby is open.",
+                "ja": "温かいお言葉ありがとうございます！6時15分は満席ですが、スタンバイは入れられます。",
+                "ne": "तपाईंको न्यानो बोलीको कदर गर्छु! ६:१५ को भरिएको छ, तर स्ट्यान्डबाई खुला छ।",
+                "zh": "谢谢您的体谅！6点15分满了，不过可以排候补。",
+                "ko": "따뜻하게 말씀해 주셔서 감사해요! 6시 15분은 만석인데 스탠바이는 가능해요."
+              }
+            },
+            {
+              "id": "l67-c1-t3",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Could we do standby plus a confirmed backup flight?",
+              "spokenText": "Could we do standby plus a confirmed backup flight?",
+              "highlights": [
+                "Could we do standby plus a confirmed backup flight?"
+              ],
+              "meaning": {
+                "en": "Could we do standby plus a confirmed backup flight?",
+                "ja": "スタンバイにしつつ、後の便の確定席も押さえていただけますか？",
+                "ne": "स्ट्यान्डबाई राखेर पछिल्लो फ्लाइटको पक्का सिट पनि मिल्छ?",
+                "zh": "能排候补的同时帮我订好下一班保底吗？",
+                "ko": "스탠바이 걸어 두고 다음 편 확정 좌석도 같이 잡아 주실래요?"
+              }
+            },
+            {
+              "id": "l67-c1-t4",
+              "who": "Gate Agent",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "All set on the 8:40! Here's a $15 meal voucher too.",
+              "spokenText": "All set on the eight forty! Here's a fifteen dollar meal voucher too.",
+              "highlights": [
+                "meal voucher"
+              ],
+              "meaning": {
+                "en": "All set on the 8:40! Here's a $15 meal voucher too.",
+                "ja": "8時40分便で確保しました！15ドルの食事券もどうぞ。",
+                "ne": "८:४० को पक्का भयो! यो १५ डलरको खानाको भाउचर पनि लिनुस्।",
+                "zh": "8点40分那班锁好啦！再给您一张15美元餐券。",
+                "ko": "8시 40분 편으로 잡아 드렸어요! 여기 15달러 식사 바우처도 챙기세요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Reporting Delayed Baggage & Arranging Hotel Delivery",
+        "ja": "ロストバゲージの申告とホテル配送の手配",
+        "ne": "ढिलो भएको सुटकेस रिपोर्ट गर्ने र होटलमा मगाउने",
+        "zh": "申报托运行李未到并安排送往酒店",
+        "ko": "지연 수하물 신고와 호텔 배송 접수하기"
+      },
+      "shortTitle": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "lead": {
+        "en": "Hand over your baggage claim tag, describe your hard-shell or soft-side suitcase, arrange courier delivery, and save toiletry receipts.",
+        "ja": "手荷物引換証を出してスーツケースの特徴を伝え、ホテルへの配送手配と追跡番号、日用品レシートの補償を確認しましょう。",
+        "ne": "ब्यागेज क्लेम ट्याग देखाएर सुटकेसको बनोट बताउनुहोस्, कुरियर डेलिभरी मगाउनुहोस् र ट्र्याकिङ नम्बर तथा बिलको नियम बुझ्नुहोस्।",
+        "zh": "出示行李提取联并描述箱体外观，安排专人免费派送到酒店，拿好追踪编号并确认洗漱用品报销。",
+        "ko": "수하물표를 건네고 캐리어 외형을 설명한 뒤, 호텔 배송과 추적 번호, 생필품 영수증 보상을 챙겨 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "bank-post-desk",
+      "phraseSceneCaption": {
+        "en": "Scanning your baggage claim tag at the luggage service desk to set up free courier delivery to your hotel.",
+        "ja": "手荷物サービスカウンターで引換証をスキャンしてもらい、ホテルへの配送を手配する場面です。",
+        "ne": "ब्यागेज डेस्कमा क्लेम ट्याग स्क्यान गराएर सुटकेस होटलमै पठाउने व्यवस्था मिलाउँदै।",
+        "zh": "在行李服务柜台扫描托运行李牌，登记免费将延误行李箱派送到酒店。",
+        "ko": "수하물 서비스 창구에서 수하물표를 스캔하고 숙소로 무료 배송을 신청하는 장면이에요."
+      },
+      "phraseSeed": 673,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l67-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l67-cl-5",
+              "situation": {
+                "en": "Reporting a missing or gate-checked bag at the desk",
+                "ja": "預けた荷物やゲート預けのバッグが出てこないことを申告する",
+                "ne": "नआएको वा गेट-चेक गरेको झोला रिपोर्ट गर्दा",
+                "zh": "向行李查询台申报托运或登机口托运的行李未到",
+                "ko": "수하물 또는 게이트 위탁 가방 미도착 신고하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You report",
+                "ja": "あなたの申告",
+                "ne": "तपाईंको रिपोर्ट",
+                "zh": "你报告情况",
+                "ko": "미도착 신고"
+              },
+              "replyRole": {
+                "en": "Baggage clerk",
+                "ja": "窓口係員",
+                "ne": "ब्यागेज क्लर्क",
+                "zh": "行李处店员",
+                "ko": "수하물 직원"
+              },
+              "prompts": [
+                {
+                  "id": "l67-p-7",
+                  "en": "My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.",
+                  "spokenText": "My suitcase didn't come out on Carousel three, here's my baggage claim tag.",
+                  "meaning": {
+                    "en": "Reporting a missing or gate-checked bag at the desk",
+                    "ja": "3番ターンテーブルからスーツケースが出てきませんでした。手荷物引換証はこちらです。",
+                    "ne": "क्यारोसेल ३ मा मेरो सुटकेस निस्किएन - मेरो ब्यागेज क्लेम ट्याग यहाँ छ।",
+                    "zh": "我的行李箱没在3号转盘出来，这是我的托运行李牌。",
+                    "ko": "3번 벨트에서 제 캐리어가 안 나왔어요. 수하물표 여기 있습니다."
+                  }
+                },
+                {
+                  "id": "l67-p-8",
+                  "en": "I had to gate-check my carry-on, and I need to file a claim.",
+                  "spokenText": "I had to gate check my carry on, and I need to file a claim.",
+                  "meaning": {
+                    "en": "Reporting a missing or gate-checked bag at the desk",
+                    "ja": "搭乗口で手荷物を預けたのですが見つからず、未着の申告をしたいです。",
+                    "ne": "मैले बोर्डिङ गेटमा झोला चेक-इन गरेको थिएँ, अब दाबी दर्ता गर्नुपर्‍यो।",
+                    "zh": "我在登机口托运了登机箱没拿到，需要提交行李申报。",
+                    "ko": "탑승구에서 캐리어를 위탁했는데 안 나와서 분실 신고를 해야 해요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l67-r-9",
+                  "en": "Let me scan your claim tag and see where it was scanned last.",
+                  "spokenText": "Let me scan your claim tag and see where it was scanned last.",
+                  "meaning": {
+                    "en": "Reporting a missing or gate-checked bag at the desk",
+                    "ja": "引換証をスキャンして、最後にどの空港を通ったか確認しますね。",
+                    "ne": "तपाईंको ट्याग स्क्यान गरेर झोला पछिल्लोपटक कहाँ पुग्यो हेर्छु है।",
+                    "zh": "我扫一下您的行李牌，看看最后在哪里扫过记录。",
+                    "ko": "수하물표를 스캔해서 마지막으로 어디서 찍혔는지 확인해 볼게요."
+                  }
+                },
+                {
+                  "id": "l67-r-10",
+                  "en": "Looks like it missed the connection in Denver - it's on the next flight in!",
+                  "spokenText": "Looks like it missed the connection in Denver, it's on the next flight in!",
+                  "meaning": {
+                    "en": "Reporting a missing or gate-checked bag at the desk",
+                    "ja": "デンバーでの乗り継ぎに間に合わなかったようで、次の便で到着しますよ！",
+                    "ne": "डेनभरको कनेक्सनमा छुटेछ - अब आउने अर्को फ्लाइटमा आउँदै छ!",
+                    "zh": "看来是在丹佛没赶上中转 - 正在下一班飞机上飞过来！",
+                    "ko": "덴버에서 환승 연결이 안 된 것 같네요 - 바로 다음 비행기로 오고 있어요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Always keep your baggage claim tag until your suitcase is back in your hands.",
+                "ja": "スーツケースを実際に受け取るまで、手荷物引換証のバーコードシールは絶対に捨てずに保管しましょう。",
+                "ne": "सुटकेस हातमा नआउन्जेल ब्यागेज क्लेम ट्याग सधैँ सुरक्षित राख्नुहोस्।",
+                "zh": "亲手拿到行李箱之前，千万不要丢掉托运行李提取联。",
+                "ko": "캐리어를 직접 손에 쥘 때까지 수하물표는 절대 버리지 말고 꼭 챙기세요."
+              }
+            },
+            {
+              "id": "l67-cl-6",
+              "situation": {
+                "en": "Describing your suitcase & requesting courier delivery",
+                "ja": "スーツケースの外観を伝え、ホテルへの無料配送をお願いする",
+                "ne": "सुटकेसको बनोट बताउँदै होटलमा कुरियर डेलिभरी मगाउँदा",
+                "zh": "描述行李箱外观并申请免费专送至酒店",
+                "ko": "캐리어 생김새 설명하고 호텔 무료 배송 신청하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Clerk asks",
+                "ja": "係員の質問",
+                "ne": "क्लर्कको प्रश्न",
+                "zh": "店员问",
+                "ko": "직원 질문"
+              },
+              "replyRole": {
+                "en": "Your details",
+                "ja": "あなたの回答",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的说明",
+                "ko": "내 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l67-p-9",
+                  "en": "What's your bag look like, and where should we send it?",
+                  "spokenText": "What's your bag look like, and where should we send it?",
+                  "meaning": {
+                    "en": "Describing your suitcase & requesting courier delivery",
+                    "ja": "スーツケースはどんな見た目ですか？どこへお送りしましょうか？",
+                    "ne": "तपाईंको झोला कस्तो देखिन्छ, अनि कहाँ पठाउनुपर्ने हो?",
+                    "zh": "您的箱子长什么样，送到哪里？",
+                    "ko": "가방이 어떻게 생겼고, 어디로 보내 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l67-r-11",
+                  "en": "It's a medium navy hard-shell suitcase.",
+                  "spokenText": "It's a medium navy hard shell suitcase.",
+                  "tag": {
+                    "en": "Bag description",
+                    "ja": "外観の説明",
+                    "ne": "झोलाको विवरण",
+                    "zh": "外观描述",
+                    "ko": "외형 설명"
+                  },
+                  "meaning": {
+                    "en": "Describing your suitcase & requesting courier delivery",
+                    "ja": "ネイビーの中型ハードシェルスーツケースです。",
+                    "ne": "यो मझौला साइजको नेभी ब्लू रङको कडा खोल भएको सुटकेस हो।",
+                    "zh": "是个中等大小的深蓝色硬壳箱。",
+                    "ko": "중간 크기의 네이비색 하드케이스 캐리어예요."
+                  }
+                },
+                {
+                  "id": "l67-r-12",
+                  "en": "Can you have a courier deliver it to my hotel tonight?",
+                  "spokenText": "Can you have a courier deliver it to my hotel tonight?",
+                  "tag": {
+                    "en": "Hotel delivery",
+                    "ja": "ホテル配送",
+                    "ne": "होटल डेलिभरी",
+                    "zh": "酒店派送",
+                    "ko": "호텔 배송"
+                  },
+                  "meaning": {
+                    "en": "Describing your suitcase & requesting courier delivery",
+                    "ja": "今夜、滞在先のホテルまで配送してもらえますか？",
+                    "ne": "आज राति कुरियरमार्फत मेरो होटलमा पठाइदिन मिल्छ?",
+                    "zh": "今晚能安排专送快递送到我住的酒店吗？",
+                    "ko": "오늘 밤 제 호텔로 배송 기사가 갖다주실 수 있나요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Airlines deliver delayed bags straight to your hotel or home by courier so you don't have to wait at the airport.",
+                "ja": "遅れた荷物は空港で待たなくても、航空会社の宅配便が無料でホテルや自宅まで届けてくれます。",
+                "ne": "ढिलो भएको झोला एयरपोर्टमा नकुरी एयरलाइनकै कुरियरले निःशुल्क होटलमा पुर्‍याइदिन्छ।",
+                "zh": "延误行李无需在机场干等，航司会免费派专送快递送到你的酒店或家里。",
+                "ko": "지연 수하물은 공항에서 기다리지 않아도 항공사가 호텔이나 집으로 무료 배송해 줘요."
+              }
+            },
+            {
+              "id": "l67-cl-7",
+              "situation": {
+                "en": "Getting a tracking number & checking toiletry reimbursement",
+                "ja": "追跡番号の控えをもらい、日用品レシートの補償ルールを聞く",
+                "ne": "ट्र्याकिङ नम्बर लिँदै ट्वाइलेट्रिज बिलको नियम बुझ्दा",
+                "zh": "拿好追踪编号并确认应急洗漱用品报销规则",
+                "ko": "추적 번호 받고 세면도구 영수증 보상 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你核对",
+                "ko": "확인 질문"
+              },
+              "replyRole": {
+                "en": "Clerk confirms",
+                "ja": "係員の返答",
+                "ne": "क्लर्कको जवाफ",
+                "zh": "店员确认",
+                "ko": "직원 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l67-p-10",
+                  "en": "Could I get the tracking number to follow updates?",
+                  "spokenText": "Could I get the tracking number to follow updates?",
+                  "meaning": {
+                    "en": "Getting a tracking number & checking toiletry reimbursement",
+                    "ja": "配送状況を確認できるように追跡番号をいただけますか？",
+                    "ne": "अपडेट हेर्नको लागि ट्र्याकिङ नम्बर पाउन सकिन्छ?",
+                    "zh": "能给我一下追踪编号方便查看进度吗？",
+                    "ko": "배송 상황을 볼 수 있게 추적 번호 좀 받을 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l67-p-11",
+                  "en": "If I need toiletries tonight, do I just save my itemized receipts?",
+                  "spokenText": "If I need toiletries tonight, do I just save my itemized receipts?",
+                  "meaning": {
+                    "en": "Getting a tracking number & checking toiletry reimbursement",
+                    "ja": "今夜洗面用具などが必要な場合、明細付きのレシートを取っておけばいいですか？",
+                    "ne": "आज राति अत्यावश्यक सामान किन्नुपरेमा वस्तु खुल्ने बिल राख्दा हुन्छ?",
+                    "zh": "如果我今晚需要买洗漱用品，保留带明细的小票就行吗？",
+                    "ko": "오늘 밤 세면도구가 필요하면 품목이 찍힌 영수증을 모아 두면 되나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l67-r-13",
+                  "en": "Here's your tracking number - and yes, keep itemized receipts for essentials.",
+                  "spokenText": "Here's your tracking number, and yes, keep itemized receipts for essentials.",
+                  "meaning": {
+                    "en": "Getting a tracking number & checking toiletry reimbursement",
+                    "ja": "こちらが追跡番号です。はい、日用品は明細付きのレシートを保管しておいてください。",
+                    "ne": "यो लिनुस् ट्र्याकिङ नम्बर - अनि हजुर, अत्यावश्यक सामानको पूरा विवरण भएको बिल राख्नुहोला।",
+                    "zh": "这是您的追踪编号 - 对，买必需品的明细小票留好就行。",
+                    "ko": "여기 추적 번호예요 - 네, 생필품 사신 건 품목별 영수증을 꼭 보관하세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saving itemized receipts protects reimbursement for basic toiletries and a fresh shirt if your bag arrives late.",
+                "ja": "歯ブラシや着替えを買うときは、合計額だけでなく品目名が載ったレシート（itemized receipt）を必ず保管しましょう。",
+                "ne": "दाँत माझ्ने ब्रस वा लुगा किन्नुपरेमा रकम र वस्तु दुवै खुल्ने बिल राख्दा पछि पैसा फिर्ता पाउन सजिलो हुन्छ।",
+                "zh": "如果需要应急买牙刷和换洗衣物，留好写明具体商品的明细小票才能顺利报销。",
+                "ko": "당장 칫솔이나 갈아입을 옷을 사야 할 땐 품목명이 모두 찍힌 영수증을 챙겨야 보상받기 쉬워요."
+              }
+            },
+            {
+              "id": "l67-cl-8",
+              "situation": {
+                "en": "Reporting an item left on the plane or at security",
+                "ja": "機内や保安検査場に忘れ物をしたときの窓口を聞く",
+                "ne": "जहाजभित्र वा सुरक्षा जाँचमा छुटेको सामान रिपोर्ट गर्दा",
+                "zh": "把随身物品落在机舱或安检处时询问失物招领",
+                "ko": "기내나 보안검색대 분실물 신고 창구 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "분실 문의"
+              },
+              "replyRole": {
+                "en": "Staff directs you",
+                "ja": "スタッフの案内",
+                "ne": "कर्मचारीको निर्देशन",
+                "zh": "店员指引",
+                "ko": "직원 안내"
+              },
+              "prompts": [
+                {
+                  "id": "l67-p-12",
+                  "en": "I left my small bag on the plane - where can I report this?",
+                  "spokenText": "I left my small bag on the plane, where can I report this?",
+                  "meaning": {
+                    "en": "Reporting an item left on the plane or at security",
+                    "ja": "機内に小さなバッグを忘れてしまったのですが、どこに届け出ればいいですか？",
+                    "ne": "जहाजभित्रै मेरो सानो झोला छुट्यो - यो कहाँ रिपोर्ट गर्न सकिन्छ?",
+                    "zh": "我把随身小包落在飞机上了 - 请问去哪里登记寻找？",
+                    "ko": "비행기 안에 작은 가방을 두고 내렸는데, 어디에 신고하면 될까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l67-r-14",
+                  "en": "Anything left on the plane stays with our baggage office; security items go to TSA Lost and Found.",
+                  "spokenText": "Anything left on the plane stays with our baggage office; security items go to T S A Lost and Found.",
+                  "meaning": {
+                    "en": "Reporting an item left on the plane or at security",
+                    "ja": "機内の忘れ物はここ（手荷物窓口）で預かり、保安検査場の忘れ物はTSAの遺失物係が担当します。",
+                    "ne": "जहाजभित्रको सामान हाम्रो ब्यागेज अफिसले हेर्छ; सुरक्षा जाँचको सामान TSA लस्ट एन्ड फाउन्डमा जान्छ।",
+                    "zh": "落在机舱里的归我们行李处管，落在安检处的要去 TSA 失物招领处。",
+                    "ko": "기내 물건은 저희 수하물 사무실에서 챙기고, 검색대 분실물은 TSA 유실물 센터로 갑니다."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l67-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Baggage Claim: Tracking & Delivering a Delayed Bag",
+            "ja": "手荷物窓口：届かないスーツケースを追跡して配送手配する",
+            "ne": "ब्यागेज क्लेम: छुटेको सुटकेस खोजेर होटल मगाउँदा",
+            "zh": "行李提取处：追踪延误行李箱并安排送往酒店",
+            "ko": "수하물 수취대: 지연된 캐리어 추적하고 호텔 배송 신청하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Later that night at the destination airport after their rebooked flight lands. Carousel 3 stops without Sakura's navy hard-shell suitcase, so she brings her claim tag to the baggage desk to set up hotel delivery.",
+            "ja": "その夜、振替便で到着した先の空港にて。3番ターンテーブルにサクラのネイビーのハードシェル・スーツケースが出てこなかったため、引換証を持って手荷物窓口でホテル配送を手配します。",
+            "ne": "त्यही रात रिबुक गरिएको उडान ओर्लेपछि गन्तव्य एयरपोर्टमा। क्यारोसेल ३ मा साकुराको नेभी ब्लू हार्ड-शेल सुटकेस नआएपछि उनी क्लेम ट्याग लिएर ब्यागेज डेस्कमा होटल डेलिभरी मिलाउन जान्छिन्।",
+            "zh": "当晚，改签后的航班顺利落地目的地机场。3 号转盘停转后樱的深蓝色硬壳箱仍没出现，于是她拿着行李提取联来到行李服务台登记派送到酒店。",
+            "ko": "그날 밤, 재예약한 비행기로 목적지 공항에 도착한 뒤. 3번 벨트에서 사쿠라의 네이비 하드케이스 캐리어가 나오지 않자, 수하물표를 들고 창구로 가 호텔 배송을 신청합니다."
+          },
+          "turns": [
+            {
+              "id": "l67-c2-t1",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.",
+              "spokenText": "My suitcase didn't come out on Carousel three, here's my baggage claim tag.",
+              "highlights": [
+                "My suitcase didn't come out on Carousel 3 - here's my baggage claim tag."
+              ],
+              "meaning": {
+                "en": "My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.",
+                "ja": "3番レーンからスーツケースが出てきませんでした。手荷物引換証はこちらです。",
+                "ne": "क्यारोसेल ३ मा मेरो सुटकेस निस्किएन - मेरो ब्यागेज क्लेम ट्याग यहाँ छ।",
+                "zh": "我的行李箱没在3号转盘出来，这是我的托运行李牌。",
+                "ko": "3번 벨트에서 제 캐리어가 안 나왔어요. 수하물표 여기 있습니다."
+              }
+            },
+            {
+              "id": "l67-c2-t2",
+              "who": "Clerk",
+              "avatar": "ben",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "It's on the next flight from Denver! What's your bag look like?",
+              "spokenText": "It's on the next flight from Denver! What's your bag look like?",
+              "highlights": [],
+              "meaning": {
+                "en": "It's on the next flight from Denver! What's your bag look like?",
+                "ja": "デンバーからの次の便に乗っていますよ！どんなスーツケースですか？",
+                "ne": "त्यो डेनभरबाट आउने अर्को फ्लाइटमा छ! तपाईंको झोला कस्तो देखिन्छ?",
+                "zh": "它在丹佛飞来的下一班飞机上！您的箱子长什么样？",
+                "ko": "덴버발 다음 비행기에 실려 오고 있어요! 가방이 어떻게 생겼나요?"
+              }
+            },
+            {
+              "id": "l67-c2-t3",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "It's a medium navy hard-shell suitcase. Can you have it delivered tonight?",
+              "spokenText": "It's a medium navy hard shell suitcase. Can you have it delivered tonight?",
+              "highlights": [
+                "It's a medium navy hard-shell suitcase."
+              ],
+              "meaning": {
+                "en": "It's a medium navy hard-shell suitcase. Can you have it delivered tonight?",
+                "ja": "ネイビーの中型ハードシェルスーツケースです。今夜届けてもらえますか？",
+                "ne": "मझौला नेभी ब्लू कडा खोल भएको सुटकेस हो। आज राति पुर्‍याइदिन मिल्छ?",
+                "zh": "是深蓝色的中号硬壳箱。今晚能帮我送过去吗？",
+                "ko": "중간 크기 네이비색 하드케이스 캐리어예요. 오늘 밤 배송해 주실 수 있나요?"
+              }
+            },
+            {
+              "id": "l67-c2-t4",
+              "who": "Clerk",
+              "avatar": "ben",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Sure can - our courier drops off tonight! Here's your tracking number.",
+              "spokenText": "Sure can, our courier drops off tonight! Here's your tracking number.",
+              "highlights": [
+                "courier",
+                "tracking number"
+              ],
+              "meaning": {
+                "en": "Sure can - our courier drops off tonight! Here's your tracking number.",
+                "ja": "もちろんです、今夜配送スタッフがお届けします！こちらが追跡番号です。",
+                "ne": "भइहाल्छ - हाम्रो कुरियरले आज राति पुर्‍याइदिन्छ! यो ट्र्याकिङ नम्बर राख्नुस्।",
+                "zh": "没问题，配送员今晚就送到！这是您的追踪编号。",
+                "ko": "물론이죠, 오늘 밤 배송 기사가 갖다드릴 거예요! 여기 추적 번호입니다."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l67-vp-1",
+      "en": "Can you rebook me on the 6:15 flight?",
+      "spokenText": "Can you rebook me on the six fifteen flight?",
+      "practiceKind": "vocab",
+      "vocabWord": "rebook",
+      "vocabWordSpoken": "rebook",
+      "vocabShortGloss": {
+        "ja": "振り替える",
+        "ne": "रिबुक गर्नु",
+        "zh": "改签航班",
+        "ko": "재예약하다"
+      },
+      "vocabMeaningEn": "move your ticket onto a different flight after a delay or cancellation",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "rebook",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: rebook",
+        "ja": "重要単語：rebook",
+        "ne": "मुख्य शब्द: rebook",
+        "zh": "核心词汇：rebook",
+        "ko": "핵심 단어: rebook"
+      },
+      "meaning": {
+        "en": "move your ticket onto a different flight after a delay or cancellation",
+        "ja": "遅延や欠航のあと、別の便へチケットを取り直すこと",
+        "ne": "उडान ढिला वा रद्द भएपछि अर्को फ्लाइटमा टिकट सार्नु",
+        "zh": "航班延误或取消后把机票改签至另一班飞机",
+        "ko": "지연이나 결항 후 다른 항공편으로 예약을 다시 잡다"
+      },
+      "scene": "airport-hotel",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-vc-2",
+      "en": "I'm #1 on the standby list.",
+      "spokenText": "I'm number one on the standby list.",
+      "practiceKind": "vocab",
+      "vocabWord": "standby",
+      "vocabWordSpoken": "standby",
+      "vocabShortGloss": {
+        "ja": "空席待ち",
+        "ne": "स्ट्यान्डबाई",
+        "zh": "候补登机",
+        "ko": "스탠바이 대기"
+      },
+      "vocabMeaningEn": "waiting at the gate for an unclaimed seat right before boarding closes",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "standby",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: standby",
+        "ja": "重要単語：standby",
+        "ne": "मुख्य शब्द: standby",
+        "zh": "核心词汇：standby",
+        "ko": "핵심 단어: standby"
+      },
+      "meaning": {
+        "en": "waiting at the gate for an unclaimed seat right before boarding closes",
+        "ja": "搭乗口でドアが閉まる直前まで空き席・キャンセル待ちをすること",
+        "ne": "ढोका बन्द हुनुअघिसम्म खाली सिट आउँछ कि भनी गेटमा पर्खिने सूची",
+        "zh": "在登机口等待关门前未有人登机的空余座位",
+        "ko": "탑승구에서 문이 닫히기 전 빈자리가 나기를 기다리는 대기"
+      },
+      "scene": "airport-hotel",
+      "seed": 68,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-vc-1",
+      "en": "Forty minutes is a really tight connection.",
+      "spokenText": "Forty minutes is a really tight connection.",
+      "practiceKind": "vocab",
+      "vocabWord": "tight connection",
+      "vocabWordSpoken": "tight connection",
+      "vocabShortGloss": {
+        "ja": "短い乗り継ぎ",
+        "ne": "टाइट कनेक्सन",
+        "zh": "紧张转机",
+        "ko": "빠듯한 환승"
+      },
+      "vocabMeaningEn": "a very short gap between landing on flight one and boarding flight two",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "tight connection",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: tight connection",
+        "ja": "重要単語：tight connection",
+        "ne": "मुख्य शब्द: tight connection",
+        "zh": "核心词汇：tight connection",
+        "ko": "핵심 단어: tight connection"
+      },
+      "meaning": {
+        "en": "a very short gap between landing on flight one and boarding flight two",
+        "ja": "1便目の到着から2便目の搭乗までの時間がギリギリな乗り継ぎ",
+        "ne": "पहिलो जहाज ओर्लेर दोस्रो जहाज चढ्ने बीचको निकै छोटो समय",
+        "zh": "第一程落地与第二程登机之间时间非常紧张的中转",
+        "ko": "첫 비행기 착륙 후 다음 비행기 탑승까지 시간이 매우 빠듯한 환승"
+      },
+      "scene": "airport-hotel",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-vc-3",
+      "en": "They texted everyone a $15 meal voucher.",
+      "spokenText": "They texted everyone a fifteen dollar meal voucher.",
+      "practiceKind": "vocab",
+      "vocabWord": "meal voucher",
+      "vocabWordSpoken": "meal voucher",
+      "vocabShortGloss": {
+        "ja": "食事券",
+        "ne": "खानाको भाउचर",
+        "zh": "餐券",
+        "ko": "식사 바우처"
+      },
+      "vocabMeaningEn": "airline-issued credit to pay for food at the airport during a long delay",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "meal voucher",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: meal voucher",
+        "ja": "重要単語：meal voucher",
+        "ne": "मुख्य शब्द: meal voucher",
+        "zh": "核心词汇：meal voucher",
+        "ko": "핵심 단어: meal voucher"
+      },
+      "meaning": {
+        "en": "airline-issued credit to pay for food at the airport during a long delay",
+        "ja": "長時間の遅延時に航空会社が出す空港内での飲食補助クーポン",
+        "ne": "लामो ढिलाइ हुँदा एयरलाइनले एयरपोर्टमा खाना खान दिने कुपन",
+        "zh": "航班长时间延误时航司发放的机场餐饮抵用券",
+        "ko": "장시간 지연 시 항공사가 제공하는 공항 식사 지원 쿠폰"
+      },
+      "scene": "airport-hotel",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-vp-2",
+      "en": "Do maintenance delays include a hotel voucher tonight?",
+      "spokenText": "Do maintenance delays include a hotel voucher tonight?",
+      "practiceKind": "vocab",
+      "vocabWord": "hotel voucher",
+      "vocabWordSpoken": "hotel voucher",
+      "vocabShortGloss": {
+        "ja": "ホテル宿泊券",
+        "ne": "होटल भाउचर",
+        "zh": "酒店住宿券",
+        "ko": "호텔 바우처"
+      },
+      "vocabMeaningEn": "airline-paid lodging pass issued when a controllable delay strands you overnight",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "hotel voucher",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: hotel voucher",
+        "ja": "重要単語：hotel voucher",
+        "ne": "मुख्य शब्द: hotel voucher",
+        "zh": "核心词汇：hotel voucher",
+        "ko": "핵심 단어: hotel voucher"
+      },
+      "meaning": {
+        "en": "airline-paid lodging pass issued when a controllable delay strands you overnight",
+        "ja": "航空会社都合の欠航で足止めされた際に出る宿泊費無料のホテル券",
+        "ne": "एयरलाइनकै कारण राति अड्किँदा बास बस्न पाइने निःशुल्क होटल कुपन",
+        "zh": "因航司可控原因被迫过夜滞留时提供的免费住宿券",
+        "ko": "항공사 귀책 지연으로 밤을 보내야 할 때 제공되는 무료 숙박권"
+      },
+      "scene": "airport-hotel",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-vp-3",
+      "en": "Are passengers eligible for any compensation on this delay?",
+      "spokenText": "Are passengers eligible for any compensation on this delay?",
+      "practiceKind": "vocab",
+      "vocabWord": "compensation",
+      "vocabWordSpoken": "compensation",
+      "vocabShortGloss": {
+        "ja": "補償・お詫び金",
+        "ne": "क्षतिपूर्ति",
+        "zh": "赔付/补偿",
+        "ko": "보상금"
+      },
+      "vocabMeaningEn": "travel credit, miles, or cash payout offered after major cancellations or bumping",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "compensation",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: compensation",
+        "ja": "重要単語：compensation",
+        "ne": "मुख्य शब्द: compensation",
+        "zh": "核心词汇：compensation",
+        "ko": "핵심 단어: compensation"
+      },
+      "meaning": {
+        "en": "travel credit, miles, or cash payout offered after major cancellations or bumping",
+        "ja": "大幅な遅延・欠航・搭乗拒否などの際に支払われる補償金やクレジット",
+        "ne": "ठूलो ढिलाइ, रद्द वा सिट नपाउँदा पाइने क्षतिपूर्ति वा ट्राभल क्रेडिट",
+        "zh": "严重取消、延误或超售被拒登机后航司提供的现金或代金券补偿",
+        "ko": "대규모 결항, 지연 또는 탑승 거부 시 제공되는 보상금이나 크레딧"
+      },
+      "scene": "airport-hotel",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-vc-4",
+      "en": "My baggage claim tag is stuck to my boarding pass.",
+      "spokenText": "My baggage claim tag is stuck to my boarding pass.",
+      "practiceKind": "vocab",
+      "vocabWord": "baggage claim tag",
+      "vocabWordSpoken": "baggage claim tag",
+      "vocabShortGloss": {
+        "ja": "手荷物引換証",
+        "ne": "ब्यागेज ट्याग",
+        "zh": "行李提取联",
+        "ko": "수하물표"
+      },
+      "vocabMeaningEn": "the barcode sticker from check-in used to scan and locate delayed bags",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "baggage claim tag",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: baggage claim tag",
+        "ja": "重要単語：baggage claim tag",
+        "ne": "मुख्य शब्द: baggage claim tag",
+        "zh": "核心词汇：baggage claim tag",
+        "ko": "핵심 단어: baggage claim tag"
+      },
+      "meaning": {
+        "en": "the barcode sticker from check-in used to scan and locate delayed bags",
+        "ja": "預け入れ時にもらう、未着荷物の追跡に必須のバーコードシール",
+        "ne": "चेक-इन गर्दा पाइने बारकोड स्टिकर, जुन हराएको झोला खोज्न चाहिन्छ",
+        "zh": "值机时贴给旅客、用于扫码定位延误行李的条形码贴纸",
+        "ko": "체크인 때 받는 바코드 스티커로 지연·분실 수하물 추적에 필수"
+      },
+      "scene": "airport-hotel",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-vp-4",
+      "en": "I had to gate-check my carry-on before boarding.",
+      "spokenText": "I had to gate check my carry on before boarding.",
+      "practiceKind": "vocab",
+      "vocabWord": "gate-check",
+      "vocabWordSpoken": "gate check",
+      "vocabShortGloss": {
+        "ja": "搭乗口預け",
+        "ne": "गेट-चेक",
+        "zh": "登机口托运",
+        "ko": "게이트 위탁"
+      },
+      "vocabMeaningEn": "handing over a carry-on bag at the boarding door when overhead bins fill up",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "gate-check",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: gate-check",
+        "ja": "重要単語：gate-check",
+        "ne": "मुख्य शब्द: gate-check",
+        "zh": "核心词汇：gate-check",
+        "ko": "핵심 단어: gate-check"
+      },
+      "meaning": {
+        "en": "handing over a carry-on bag at the boarding door when overhead bins fill up",
+        "ja": "機内の棚が満杯のときに搭乗口でキャリーバッグを預けること",
+        "ne": "जहाजभित्रको र्‍याक भरिँदा बोर्डिङ गेटमै झोला बुझाउने काम",
+        "zh": "机舱行李架放满时在登机口免费将登机箱转交托运",
+        "ko": "기내 선반이 가득 찼을 때 탑승구 앞에서 캐리어를 위탁 수하물로 부치는 것"
+      },
+      "scene": "airport-hotel",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-vp-5",
+      "en": "You need to file a claim before leaving the airport.",
+      "spokenText": "You need to file a claim before leaving the airport.",
+      "practiceKind": "vocab",
+      "vocabWord": "file a claim",
+      "vocabWordSpoken": "file a claim",
+      "vocabShortGloss": {
+        "ja": "申告を提出する",
+        "ne": "दाबी दर्ता गर्नु",
+        "zh": "提交申报",
+        "ko": "분실 신고하다"
+      },
+      "vocabMeaningEn": "officially log a missing or damaged bag report at the airline baggage office",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "file a claim",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: file a claim",
+        "ja": "重要単語：file a claim",
+        "ne": "मुख्य शब्द: file a claim",
+        "zh": "核心词汇：file a claim",
+        "ko": "핵심 단어: file a claim"
+      },
+      "meaning": {
+        "en": "officially log a missing or damaged bag report at the airline baggage office",
+        "ja": "手荷物サービス窓口で未着や破損の正式な届け出を作成すること",
+        "ne": "ब्यागेज अफिसमा हराएको वा बिग्रिएको झोलाको आधिकारिक रिपोर्ट दर्ता गर्नु",
+        "zh": "在航司行李服务台正式登记行李延误或损坏报告",
+        "ko": "수하물 서비스 센터에 수하물 미도착이나 파손 신고서를 공식 접수하다"
+      },
+      "scene": "airport-hotel",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-vp-6",
+      "en": "Our courier will drop the suitcase at your hotel tonight.",
+      "spokenText": "Our courier will drop the suitcase at your hotel tonight.",
+      "practiceKind": "vocab",
+      "vocabWord": "courier",
+      "vocabWordSpoken": "courier",
+      "vocabShortGloss": {
+        "ja": "配送スタッフ",
+        "ne": "कुरियर",
+        "zh": "专送快递",
+        "ko": "배송 기사"
+      },
+      "vocabMeaningEn": "delivery service the airline uses to drop delayed bags at your hotel or home",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "courier",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: courier",
+        "ja": "重要単語：courier",
+        "ne": "मुख्य शब्द: courier",
+        "zh": "核心词汇：courier",
+        "ko": "핵심 단어: courier"
+      },
+      "meaning": {
+        "en": "delivery service the airline uses to drop delayed bags at your hotel or home",
+        "ja": "航空会社が遅延した荷物を宿泊先や自宅まで届けてくれる専用宅配便",
+        "ne": "एयरलाइनले ढिलो भएको झोला होटल वा घरमै पुर्‍याउन खटाउने डेलिभरी सेवा",
+        "zh": "航空公司派来把延误行李直接送到酒店或家里的专送服务",
+        "ko": "항공사가 지연된 수하물을 호텔이나 집까지 무료로 갖다주는 배송 업체"
+      },
+      "scene": "airport-hotel",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-vp-7",
+      "en": "Here is your tracking number to follow delivery updates.",
+      "spokenText": "Here is your tracking number to follow delivery updates.",
+      "practiceKind": "vocab",
+      "vocabWord": "tracking number",
+      "vocabWordSpoken": "tracking number",
+      "vocabShortGloss": {
+        "ja": "追跡番号",
+        "ne": "ट्र्याकिङ नम्बर",
+        "zh": "追踪编号",
+        "ko": "추적 번호"
+      },
+      "vocabMeaningEn": "reference code used online or by phone to check where your delayed bag is",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "tracking number",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: tracking number",
+        "ja": "重要単語：tracking number",
+        "ne": "मुख्य शब्द: tracking number",
+        "zh": "核心词汇：tracking number",
+        "ko": "핵심 단어: tracking number"
+      },
+      "meaning": {
+        "en": "reference code used online or by phone to check where your delayed bag is",
+        "ja": "オンラインや電話で荷物の現在地や配送状況を確認するための受付番号",
+        "ne": "तपाईंको झोला कहाँ पुग्यो भनेर अनलाइन वा फोनबाट हेर्ने रेफरेन्स नम्बर",
+        "zh": "用于在线或电话实时查看延误行李进度与派送状态的编号",
+        "ko": "온라인이나 전화로 지연 수하물 위치와 배송 현황을 조회하는 접수 번호"
+      },
+      "scene": "airport-hotel",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-vc-5",
+      "en": "It's a navy hard-shell roller.",
+      "spokenText": "It's a navy hard shell roller.",
+      "practiceKind": "vocab",
+      "vocabWord": "hard-shell",
+      "vocabWordSpoken": "hard shell",
+      "vocabShortGloss": {
+        "ja": "ハードシェル",
+        "ne": "कडा खोल भएको",
+        "zh": "硬壳箱",
+        "ko": "하드케이스"
+      },
+      "vocabMeaningEn": "a suitcase with a rigid, molded plastic outer shell rather than fabric",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "hard-shell",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rebooking & Baggage",
+        "ja": "振替・手荷物単語",
+        "ne": "रिबुकिङ र झोला",
+        "zh": "改签与行李词汇",
+        "ko": "재예약·수하물 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: hard-shell",
+        "ja": "重要単語：hard-shell",
+        "ne": "मुख्य शब्द: hard-shell",
+        "zh": "核心词汇：hard-shell",
+        "ko": "핵심 단어: hard-shell"
+      },
+      "meaning": {
+        "en": "a suitcase with a rigid, molded plastic outer shell rather than fabric",
+        "ja": "布製ではなく硬いプラスチック製の外装を持つスーツケース",
+        "ne": "कपडाको सट्टा कडा प्लास्टिकको बाहिरी खोल भएको सुटकेस",
+        "zh": "采用坚硬塑壳而非布面外层的拉杆箱",
+        "ko": "천 재질이 아닌 단단한 플라스틱 외장으로 된 캐리어"
+      },
+      "scene": "airport-hotel",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-p-1",
+      "en": "Thanks for helping everyone out today! Is there space on the 6:15?",
+      "spokenText": "Thanks for helping everyone out today! Is there space on the six fifteen?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Appreciate your kindness! The 6:15 is full, though standby is open.",
+        "spokenText": "Appreciate your kindness! The six fifteen is full, though standby is open."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "Opening warmly & asking to rebook at a busy gate - Kindness plus a specific flight time gets stressed gate agents working in your corner fast.",
+        "ja": "混雑する搭乗口で労いの言葉をかけて具体的な振替便を聞く（労いの言葉と具体的な希望時刻をセットで伝えると、忙しい係員も親身に早く対応してくれます。）",
+        "ne": "व्यस्त गेटमा मिठो सुरुवात गर्दै रिबुक गर्न सोध्दा (न्यानो बोली र चाहेको फ्लाइट समय तोकेर भन्दा थाकेका एजेन्टले छिटो काम गरिदिन्छन्।)",
+        "zh": "对忙碌地勤暖心开场并询问具体班次改签（先表达理解再报出查好的具体航班时间，能让疲惫的地勤最快帮你找到好座位。）",
+        "ko": "바쁜 탑승구 직원 배려하며 재예약 문의하기 (따뜻한 인사와 구체적인 희망 시간대를 함께 말하면 바쁜 직원이 훨씬 빨리 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Opening warmly & asking to rebook at a busy gate",
+        "ja": "今日は皆さんの対応ありがとうございます！6時15分の便に空きはありますか？",
+        "ne": "आज सबैलाई सघाउनुभएकोमा धन्यवाद! ६:१५ को फ्लाइटमा सिट खाली छ कि?",
+        "zh": "辛苦您今天帮大家处理了！请问6点15分那班还有空位吗？",
+        "ko": "오늘 다들 도와주시느라 고생 많으세요! 6시 15분 비행기에 자리가 있을까요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 79,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l67-p-2",
+      "en": "Can you rebook me on a partner airline or check nearby airports?",
+      "spokenText": "Can you rebook me on a partner airline or check nearby airports?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Appreciate your kindness! The 6:15 is full, though standby is open.",
+        "spokenText": "Appreciate your kindness! The six fifteen is full, though standby is open."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "Opening warmly & asking to rebook at a busy gate - Kindness plus a specific flight time gets stressed gate agents working in your corner fast.",
+        "ja": "混雑する搭乗口で労いの言葉をかけて具体的な振替便を聞く（労いの言葉と具体的な希望時刻をセットで伝えると、忙しい係員も親身に早く対応してくれます。）",
+        "ne": "व्यस्त गेटमा मिठो सुरुवात गर्दै रिबुक गर्न सोध्दा (न्यानो बोली र चाहेको फ्लाइट समय तोकेर भन्दा थाकेका एजेन्टले छिटो काम गरिदिन्छन्।)",
+        "zh": "对忙碌地勤暖心开场并询问具体班次改签（先表达理解再报出查好的具体航班时间，能让疲惫的地勤最快帮你找到好座位。）",
+        "ko": "바쁜 탑승구 직원 배려하며 재예약 문의하기 (따뜻한 인사와 구체적인 희망 시간대를 함께 말하면 바쁜 직원이 훨씬 빨리 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Opening warmly & asking to rebook at a busy gate",
+        "ja": "提携航空会社へ振り替えるか、近くの空港発着も調べてもらえますか？",
+        "ne": "साझेदार एयरलाइन्समा रिबुक गर्न वा नजिकैको अर्को एयरपोर्ट हेर्न मिल्छ?",
+        "zh": "能帮我改签合作航司，或者查查附近机场的航班吗？",
+        "ko": "제휴 항공사로 재예약하거나 근처 다른 공항 항공편도 조회해 주실 수 있나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 80,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l67-r-1",
+      "en": "Appreciate your kindness! The 6:15 is full, though standby is open.",
+      "spokenText": "Appreciate your kindness! The six fifteen is full, though standby is open.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"Thanks for helping everyone out today! Is there space on the 6:15?\" (Kindness plus a specific flight time gets stressed gate agents working in your corner fast.)",
+        "ja": "「Thanks for helping everyone out today! Is there space on the 6:15?」と言われたときの返事（労いの言葉と具体的な希望時刻をセットで伝えると、忙しい係員も親身に早く対応してくれます。）",
+        "ne": "\"Thanks for helping everyone out today! Is there space on the 6:15?\" भन्दा फर्काउने जवाफ (न्यानो बोली र चाहेको फ्लाइट समय तोकेर भन्दा थाकेका एजेन्टले छिटो काम गरिदिन्छन्।)",
+        "zh": "当对方说“Thanks for helping everyone out today! Is there space on the 6:15?”时的回应（先表达理解再报出查好的具体航班时间，能让疲惫的地勤最快帮你找到好座位。）",
+        "ko": "\"Thanks for helping everyone out today! Is there space on the 6:15?\"라고 말을 걸어왔을 때의 대답 (따뜻한 인사와 구체적인 희망 시간대를 함께 말하면 바쁜 직원이 훨씬 빨리 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Opening warmly & asking to rebook at a busy gate",
+        "ja": "温かいお言葉ありがとうございます！6時15分は満席ですが、スタンバイには入れられます。",
+        "ne": "तपाईंको न्यानो बोलीको कदर गर्छु! ६:१५ को भरिएको छ, तर स्ट्यान्डबाई खुला छ।",
+        "zh": "谢谢您的体谅！6点15分满了，不过可以排候补。",
+        "ko": "따뜻하게 말씀해 주셔서 감사해요! 6시 15분은 만석인데 스탠바이는 가능해요."
+      },
+      "scene": "airport-hotel",
+      "seed": 81,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l67-r-2",
+      "en": "Let me grab you the last confirmed seat on the 8:40!",
+      "spokenText": "Let me grab you the last confirmed seat on the eight forty!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"Thanks for helping everyone out today! Is there space on the 6:15?\" (Kindness plus a specific flight time gets stressed gate agents working in your corner fast.)",
+        "ja": "「Thanks for helping everyone out today! Is there space on the 6:15?」と言われたときの返事（労いの言葉と具体的な希望時刻をセットで伝えると、忙しい係員も親身に早く対応してくれます。）",
+        "ne": "\"Thanks for helping everyone out today! Is there space on the 6:15?\" भन्दा फर्काउने जवाफ (न्यानो बोली र चाहेको फ्लाइट समय तोकेर भन्दा थाकेका एजेन्टले छिटो काम गरिदिन्छन्।)",
+        "zh": "当对方说“Thanks for helping everyone out today! Is there space on the 6:15?”时的回应（先表达理解再报出查好的具体航班时间，能让疲惫的地勤最快帮你找到好座位。）",
+        "ko": "\"Thanks for helping everyone out today! Is there space on the 6:15?\"라고 말을 걸어왔을 때의 대답 (따뜻한 인사와 구체적인 희망 시간대를 함께 말하면 바쁜 직원이 훨씬 빨리 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Opening warmly & asking to rebook at a busy gate",
+        "ja": "8時40分便の最後の確定席を今すぐ押さえますね！",
+        "ne": "८:४० को फ्लाइटमा बाँकी रहेको अन्तिम पक्का सिट म अहिल्यै बुक गरिदिन्छु!",
+        "zh": "我马上帮您锁定8点40分那班最后一个确认座位！",
+        "ko": "8시 40분 비행기의 마지막 확정 좌석 지금 바로 잡아 드릴게요!"
+      },
+      "scene": "airport-hotel",
+      "seed": 82,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l67-p-3",
+      "en": "That 6:15 is completely full, though I can put you on standby.",
+      "spokenText": "That six fifteen is completely full, though I can put you on standby.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Could we do standby plus a confirmed backup flight?",
+        "spokenText": "Could we do standby plus a confirmed backup flight?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "Locking in standby plus a confirmed backup flight - Holding a confirmed backup seat ensures you aren't stranded if nobody misses the 6:15.",
+        "ja": "空席待ち（スタンバイ）に入れつつ後続便の確定席も押さえる（早い便の空席待ちに入れつつ後の便の確定席を押さえておけば、乗れなくても足止めされません。）",
+        "ne": "स्ट्यान्डबाईसँगै पछिल्लो फ्लाइटमा पक्का सिट सुरक्षित गर्दा (अगाडिको स्ट्यान्डबाई र पछिल्लो पक्का सिट दुवै राख्दा एयरपोर्टमा अलपत्र पर्ने डर हुँदैन।)",
+        "zh": "在排候补的同时锁定一班保底航班（同时保留晚班的保底确认座，哪怕早班候补没空位也不会滞留机场。）",
+        "ko": "스탠바이와 함께 다음 편 확정 좌석까지 확보하기 (앞 편 대기 걸고 뒷편 확정 좌석까지 잡아 두면 대기가 안 풀려도 발이 묶이지 않아요.)"
+      },
+      "meaning": {
+        "en": "Locking in standby plus a confirmed backup flight",
+        "ja": "6時15分は満席なのですが、空席待ち（スタンバイ）にはお入れできます。",
+        "ne": "६:१५ को फ्लाइट पूरै भरिएको छ, तर म तपाईंलाई स्ट्यान्डबाईमा राख्न सक्छु।",
+        "zh": "6点15分全满了，不过我可以先把您排进候补名单。",
+        "ko": "6시 15분 편은 만석인데, 스탠바이 대기 명단에 올려 드릴 수는 있어요."
+      },
+      "scene": "airport-hotel",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-r-3",
+      "en": "Could we do standby plus a confirmed backup flight?",
+      "spokenText": "Could we do standby plus a confirmed backup flight?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"That 6:15 is completely full, though I can put you on standby.\" (Holding a confirmed backup seat ensures you aren't stranded if nobody misses the 6:15.)",
+        "ja": "「That 6:15 is completely full, though I can put you on standby.」と言われたときの返事（早い便の空席待ちに入れつつ後の便の確定席を押さえておけば、乗れなくても足止めされません。）",
+        "ne": "\"That 6:15 is completely full, though I can put you on standby.\" भन्दा फर्काउने जवाफ (अगाडिको स्ट्यान्डबाई र पछिल्लो पक्का सिट दुवै राख्दा एयरपोर्टमा अलपत्र पर्ने डर हुँदैन।)",
+        "zh": "当对方说“That 6:15 is completely full, though I can put you on standby.”时的回应（同时保留晚班的保底确认座，哪怕早班候补没空位也不会滞留机场。）",
+        "ko": "\"That 6:15 is completely full, though I can put you on standby.\"라고 말을 걸어왔을 때의 대답 (앞 편 대기 걸고 뒷편 확정 좌석까지 잡아 두면 대기가 안 풀려도 발이 묶이지 않아요.)"
+      },
+      "meaning": {
+        "en": "Locking in standby plus a confirmed backup flight",
+        "ja": "スタンバイを入れつつ、後の便の確定席も押さえてもらえますか？",
+        "ne": "स्ट्यान्डबाईमा राखेर पछिल्लो फ्लाइटको पक्का सिट पनि बुक गर्न मिल्छ?",
+        "zh": "能先排这班的候补，同时帮我确认一班晚点的保底航班吗？",
+        "ko": "스탠바이를 걸어 두고 다음 비행기 확정 좌석도 같이 잡아 주실 수 있나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-r-4",
+      "en": "Sounds good - how close am I to the top of the standby list?",
+      "spokenText": "Sounds good, how close am I to the top of the standby list?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"That 6:15 is completely full, though I can put you on standby.\" (Holding a confirmed backup seat ensures you aren't stranded if nobody misses the 6:15.)",
+        "ja": "「That 6:15 is completely full, though I can put you on standby.」と言われたときの返事（早い便の空席待ちに入れつつ後の便の確定席を押さえておけば、乗れなくても足止めされません。）",
+        "ne": "\"That 6:15 is completely full, though I can put you on standby.\" भन्दा फर्काउने जवाफ (अगाडिको स्ट्यान्डबाई र पछिल्लो पक्का सिट दुवै राख्दा एयरपोर्टमा अलपत्र पर्ने डर हुँदैन।)",
+        "zh": "当对方说“That 6:15 is completely full, though I can put you on standby.”时的回应（同时保留晚班的保底确认座，哪怕早班候补没空位也不会滞留机场。）",
+        "ko": "\"That 6:15 is completely full, though I can put you on standby.\"라고 말을 걸어왔을 때의 대답 (앞 편 대기 걸고 뒷편 확정 좌석까지 잡아 두면 대기가 안 풀려도 발이 묶이지 않아요.)"
+      },
+      "meaning": {
+        "en": "Locking in standby plus a confirmed backup flight",
+        "ja": "お願いします。空席待ちリストの何番目くらいに入れそうですか？",
+        "ne": "हुन्छ - स्ट्यान्डबाई सूचीमा म कति नम्बरतिर पर्छु होला?",
+        "zh": "好的 - 请问我在候补名单上大概排第几位？",
+        "ko": "좋아요 - 스탠바이 대기 명단에서 몇 번째 정도 되나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-p-4",
+      "en": "Sorry about the wait - your flight is delayed overnight due to maintenance.",
+      "spokenText": "Sorry about the wait, your flight is delayed overnight due to maintenance.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Since this is a maintenance cancellation, are meal and hotel vouchers available?",
+        "spokenText": "Since this is a maintenance cancellation, are meal and hotel vouchers available?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "Asking for vouchers, compensation & written delay proof - Maintenance and crew delays usually cover vouchers; for weather delays, grab written proof for credit-card insurance.",
+        "ja": "食事・ホテルのバウチャーや補償・遅延証明書を依頼する（整備・乗務員都合はバウチャー対象、天候不良は対象外が多いため、保険請求用の書面証明をもらいましょう。）",
+        "ne": "भाउचर, क्षतिपूर्ति र लिखित ढिलाइ प्रमाण माग्दा (मेन्टेनेन्समा भाउचर पाइन्छ भने मौसमको कारण ढिलो हुँदा इन्सुरेन्सको लागि लिखित प्रमाण माग्नुहोस्।)",
+        "zh": "询问食宿补贴券、补偿或索取书面延误证明（机械或机组原因可申请食宿券；天气延误通常拿书面证明走旅行险或信用卡报销。）",
+        "ko": "바우처, 보상 및 서면 지연 확인서 요청하기 (정비·승무원 지연은 바우처가 나오고, 날씨 지연은 보험 청구용 서면 확인서를 챙기는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Asking for vouchers, compensation & written delay proof",
+        "ja": "お待たせしてすみません、機材の整備不良により翌朝までの遅延となりました。",
+        "ne": "पर्खाएकोमा माफ गर्नुस् - मेन्टेनेन्सको कारण उडान भोलि बिहानसम्म सरेको छ।",
+        "zh": "久等了不好意思 - 由于机械维修，您的航班推迟到明天了。",
+        "ko": "기다리시게 해 죄송합니다. 기체 정비로 인해 내일로 지연되었습니다."
+      },
+      "scene": "airport-hotel",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-p-5",
+      "en": "Since it's a weather delay, we can't issue hotel or meal vouchers.",
+      "spokenText": "Since it's a weather delay, we can't issue hotel or meal vouchers.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Since this is a maintenance cancellation, are meal and hotel vouchers available?",
+        "spokenText": "Since this is a maintenance cancellation, are meal and hotel vouchers available?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "Asking for vouchers, compensation & written delay proof - Maintenance and crew delays usually cover vouchers; for weather delays, grab written proof for credit-card insurance.",
+        "ja": "食事・ホテルのバウチャーや補償・遅延証明書を依頼する（整備・乗務員都合はバウチャー対象、天候不良は対象外が多いため、保険請求用の書面証明をもらいましょう。）",
+        "ne": "भाउचर, क्षतिपूर्ति र लिखित ढिलाइ प्रमाण माग्दा (मेन्टेनेन्समा भाउचर पाइन्छ भने मौसमको कारण ढिलो हुँदा इन्सुरेन्सको लागि लिखित प्रमाण माग्नुहोस्।)",
+        "zh": "询问食宿补贴券、补偿或索取书面延误证明（机械或机组原因可申请食宿券；天气延误通常拿书面证明走旅行险或信用卡报销。）",
+        "ko": "바우처, 보상 및 서면 지연 확인서 요청하기 (정비·승무원 지연은 바우처가 나오고, 날씨 지연은 보험 청구용 서면 확인서를 챙기는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Asking for vouchers, compensation & written delay proof",
+        "ja": "悪天候による遅延のため、ホテルや食事のバウチャーは発行いたしかねます。",
+        "ne": "मौसमको ढिलाइ भएकाले हामी होटल वा खानाको भाउचर दिन सक्दैनौँ।",
+        "zh": "由于是天气延误，我们无法发放酒店住宿券或餐券。",
+        "ko": "기상 지연이라 호텔이나 식사 바우처 발급은 어렵습니다."
+      },
+      "scene": "airport-hotel",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-r-5",
+      "en": "Since this is a maintenance cancellation, are meal and hotel vouchers available?",
+      "spokenText": "Since this is a maintenance cancellation, are meal and hotel vouchers available?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry about the wait - your flight is delayed overnight due to maintenance.\" (Maintenance and crew delays usually cover vouchers; for weather delays, grab written proof for credit-card insurance.)",
+        "ja": "「Sorry about the wait - your flight is delayed overnight due to maintenance.」と言われたときの返事（整備・乗務員都合はバウチャー対象、天候不良は対象外が多いため、保険請求用の書面証明をもらいましょう。）",
+        "ne": "\"Sorry about the wait - your flight is delayed overnight due to maintenance.\" भन्दा फर्काउने जवाफ (मेन्टेनेन्समा भाउचर पाइन्छ भने मौसमको कारण ढिलो हुँदा इन्सुरेन्सको लागि लिखित प्रमाण माग्नुहोस्।)",
+        "zh": "当对方说“Sorry about the wait - your flight is delayed overnight due to maintenance.”时的回应（机械或机组原因可申请食宿券；天气延误通常拿书面证明走旅行险或信用卡报销。）",
+        "ko": "\"Sorry about the wait - your flight is delayed overnight due to maintenance.\"라고 말을 걸어왔을 때의 대답 (정비·승무원 지연은 바우처가 나오고, 날씨 지연은 보험 청구용 서면 확인서를 챙기는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Asking for vouchers, compensation & written delay proof",
+        "ja": "整備による欠航とのことですが、食事券とホテルのバウチャーは出ますか？",
+        "ne": "यो मेन्टेनेन्सको समस्या भएकाले खाना र होटलको भाउचर पाइन्छ होला?",
+        "zh": "既然是机械维修原因，请问提供餐券和酒店住宿券吗？",
+        "ko": "기체 정비로 인한 결항인데, 식사와 호텔 바우처가 제공되나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-r-6",
+      "en": "Are passengers eligible for any flight credit or compensation?",
+      "spokenText": "Are passengers eligible for any flight credit or compensation?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry about the wait - your flight is delayed overnight due to maintenance.\" (Maintenance and crew delays usually cover vouchers; for weather delays, grab written proof for credit-card insurance.)",
+        "ja": "「Sorry about the wait - your flight is delayed overnight due to maintenance.」と言われたときの返事（整備・乗務員都合はバウチャー対象、天候不良は対象外が多いため、保険請求用の書面証明をもらいましょう。）",
+        "ne": "\"Sorry about the wait - your flight is delayed overnight due to maintenance.\" भन्दा फर्काउने जवाफ (मेन्टेनेन्समा भाउचर पाइन्छ भने मौसमको कारण ढिलो हुँदा इन्सुरेन्सको लागि लिखित प्रमाण माग्नुहोस्।)",
+        "zh": "当对方说“Sorry about the wait - your flight is delayed overnight due to maintenance.”时的回应（机械或机组原因可申请食宿券；天气延误通常拿书面证明走旅行险或信用卡报销。）",
+        "ko": "\"Sorry about the wait - your flight is delayed overnight due to maintenance.\"라고 말을 걸어왔을 때의 대답 (정비·승무원 지연은 바우처가 나오고, 날씨 지연은 보험 청구용 서면 확인서를 챙기는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Asking for vouchers, compensation & written delay proof",
+        "ja": "この遅延でフライトクレジットや補償の対象になりますか？",
+        "ne": "यो ढिलाइका लागि कुनै ट्राभल क्रेडिट वा क्षतिपूर्ति मिल्छ कि?",
+        "zh": "请问这次延误有航班代金券或补偿吗？",
+        "ko": "이번 지연에 대해 항공 크레딧이나 보상 대상이 되나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-r-7",
+      "en": "Understood. Could I get a written delay confirmation for my travel insurance?",
+      "spokenText": "Understood. Could I get a written delay confirmation for my travel insurance?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry about the wait - your flight is delayed overnight due to maintenance.\" (Maintenance and crew delays usually cover vouchers; for weather delays, grab written proof for credit-card insurance.)",
+        "ja": "「Sorry about the wait - your flight is delayed overnight due to maintenance.」と言われたときの返事（整備・乗務員都合はバウチャー対象、天候不良は対象外が多いため、保険請求用の書面証明をもらいましょう。）",
+        "ne": "\"Sorry about the wait - your flight is delayed overnight due to maintenance.\" भन्दा फर्काउने जवाफ (मेन्टेनेन्समा भाउचर पाइन्छ भने मौसमको कारण ढिलो हुँदा इन्सुरेन्सको लागि लिखित प्रमाण माग्नुहोस्।)",
+        "zh": "当对方说“Sorry about the wait - your flight is delayed overnight due to maintenance.”时的回应（机械或机组原因可申请食宿券；天气延误通常拿书面证明走旅行险或信用卡报销。）",
+        "ko": "\"Sorry about the wait - your flight is delayed overnight due to maintenance.\"라고 말을 걸어왔을 때의 대답 (정비·승무원 지연은 바우처가 나오고, 날씨 지연은 보험 청구용 서면 확인서를 챙기는 게 좋아요.)"
+      },
+      "meaning": {
+        "en": "Asking for vouchers, compensation & written delay proof",
+        "ja": "承知しました。旅行保険用に、書面の遅延証明書をいただけますか？",
+        "ne": "बुझेँ। मेरो ट्राभल इन्सुरेन्सका लागि लिखित ढिलाइ प्रमाण पाउन सकिन्छ?",
+        "zh": "理解。请问能给我开一份书面延误证明用来报旅行险吗？",
+        "ko": "알겠습니다. 여행자 보험 청구용으로 서면 지연 확인서를 받을 수 있을까요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-p-6",
+      "en": "I have a tight connection - which gate are we pulling into?",
+      "spokenText": "I have a tight connection, which gate are we pulling into?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "We're pulling into Gate B12, and your next flight leaves from B18 right down the hall.",
+        "spokenText": "We're pulling into Gate B twelve, and your next flight leaves from B eighteen right down the hall."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "Checking arrival gates on a tight connection - Flight attendants can check live arrival and connecting gates on their devices before landing.",
+        "ja": "ギリギリの乗り継ぎで到着ゲートを客室乗務員に聞く（着陸前に客室乗務員へ聞いておくと、専用端末で最新の到着・出発ゲートを調べてもらえます。）",
+        "ne": "टाइट कनेक्सन हुँदा अवतरण गेट सोध्दा (जहाज अवतरण हुनुअघि नै क्रुले आफ्नो डिभाइसमा हेरेर गेट नम्बर बताइदिन सक्छन्।)",
+        "zh": "转机紧张时提前向乘务员询问停靠登机口（降落前向乘务员打听，对方常用手持终端查到实时停靠口和下一程登机口。）",
+        "ko": "빠듯한 환승 시 도착 게이트 미리 확인하기 (착륙 전 승무원에게 문의하면 단말기로 실시간 도착·연결 게이트를 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Checking arrival gates on a tight connection",
+        "ja": "乗り継ぎがギリギリなのですが、何番ゲートに到着しますか？",
+        "ne": "मेरो कनेक्सन एकदम टाइट छ - हामी कुन गेटमा छिर्दै छौँ?",
+        "zh": "我的转机时间很紧 - 请问我们会停靠几号登机口？",
+        "ko": "환승이 빠듯한데 저희 몇 번 게이트로 들어가는지 아시나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-r-8-chunk1",
+      "en": "We're pulling into Gate B12.",
+      "spokenText": "We're pulling into Gate B12.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"I have a tight connection - which gate are we pulling into?\" (Flight attendants can check live arrival and connecting gates on their devices before landing.)",
+        "ja": "「I have a tight connection - which gate are we pulling into?」と言われたときの返事（着陸前に客室乗務員へ聞いておくと、専用端末で最新の到着・出発ゲートを調べてもらえます。）",
+        "ne": "\"I have a tight connection - which gate are we pulling into?\" भन्दा फर्काउने जवाफ (जहाज अवतरण हुनुअघि नै क्रुले आफ्नो डिभाइसमा हेरेर गेट नम्बर बताइदिन सक्छन्।)",
+        "zh": "当对方说“I have a tight connection - which gate are we pulling into?”时的回应（降落前向乘务员打听，对方常用手持终端查到实时停靠口和下一程登机口。）",
+        "ko": "\"I have a tight connection - which gate are we pulling into?\"라고 말을 걸어왔을 때의 대답 (착륙 전 승무원에게 문의하면 단말기로 실시간 도착·연결 게이트를 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Checking arrival gates on a tight connection",
+        "ja": "B12ゲートに到着予定で、次の便はすぐ先のB18ゲートですよ。",
+        "ne": "हामी गेट B12 मा पुग्दै छौँ, अनि अर्को उडान अलि अगाडिको B18 बाट छुट्छ।",
+        "zh": "我们停靠 B12 号口，您的下一班就在前面不远的 B18 号口登机。",
+        "ko": "B12 게이트로 들어가고, 다음 편은 바로 아래 B18 게이트에서 출발해요."
+      },
+      "scene": "airport-hotel",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-r-8-chunk2",
+      "en": "And your next flight leaves from B18 right down the hall.",
+      "spokenText": "And your next flight leaves from B18 right down the hall.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Delays & Rebooking",
+        "ja": "遅延・欠航と振替手配",
+        "ne": "उडान ढिलाइ र रिबुकिङ",
+        "zh": "延误改签与补贴券",
+        "ko": "지연·결항과 재예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"I have a tight connection - which gate are we pulling into?\" (Flight attendants can check live arrival and connecting gates on their devices before landing.)",
+        "ja": "「I have a tight connection - which gate are we pulling into?」と言われたときの返事（着陸前に客室乗務員へ聞いておくと、専用端末で最新の到着・出発ゲートを調べてもらえます。）",
+        "ne": "\"I have a tight connection - which gate are we pulling into?\" भन्दा फर्काउने जवाफ (जहाज अवतरण हुनुअघि नै क्रुले आफ्नो डिभाइसमा हेरेर गेट नम्बर बताइदिन सक्छन्।)",
+        "zh": "当对方说“I have a tight connection - which gate are we pulling into?”时的回应（降落前向乘务员打听，对方常用手持终端查到实时停靠口和下一程登机口。）",
+        "ko": "\"I have a tight connection - which gate are we pulling into?\"라고 말을 걸어왔을 때의 대답 (착륙 전 승무원에게 문의하면 단말기로 실시간 도착·연결 게이트를 확인해 줘요.)"
+      },
+      "meaning": {
+        "en": "Checking arrival gates on a tight connection",
+        "ja": "B12ゲートに到着予定で、次の便はすぐ先のB18ゲートですよ。",
+        "ne": "हामी गेट B12 मा पुग्दै छौँ, अनि अर्को उडान अलि अगाडिको B18 बाट छुट्छ।",
+        "zh": "我们停靠 B12 号口，您的下一班就在前面不远的 B18 号口登机。",
+        "ko": "B12 게이트로 들어가고, 다음 편은 바로 아래 B18 게이트에서 출발해요."
+      },
+      "scene": "airport-hotel",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-p-7",
+      "en": "My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.",
+      "spokenText": "My suitcase didn't come out on Carousel three, here's my baggage claim tag.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Let me scan your claim tag and see where it was scanned last.",
+        "spokenText": "Let me scan your claim tag and see where it was scanned last."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "contextCue": {
+        "en": "Reporting a missing or gate-checked bag at the desk - Always keep your baggage claim tag until your suitcase is back in your hands.",
+        "ja": "預けた荷物やゲート預けのバッグが出てこないことを申告する（スーツケースを実際に受け取るまで、手荷物引換証のバーコードシールは絶対に捨てずに保管しましょう。）",
+        "ne": "नआएको वा गेट-चेक गरेको झोला रिपोर्ट गर्दा (सुटकेस हातमा नआउन्जेल ब्यागेज क्लेम ट्याग सधैँ सुरक्षित राख्नुहोस्।)",
+        "zh": "向行李查询台申报托运或登机口托运的行李未到（亲手拿到行李箱之前，千万不要丢掉托运行李提取联。）",
+        "ko": "수하물 또는 게이트 위탁 가방 미도착 신고하기 (캐리어를 직접 손에 쥘 때까지 수하물표는 절대 버리지 말고 꼭 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Reporting a missing or gate-checked bag at the desk",
+        "ja": "3番ターンテーブルからスーツケースが出てきませんでした。手荷物引換証はこちらです。",
+        "ne": "क्यारोसेल ३ मा मेरो सुटकेस निस्किएन - मेरो ब्यागेज क्लेम ट्याग यहाँ छ।",
+        "zh": "我的行李箱没在3号转盘出来，这是我的托运行李牌。",
+        "ko": "3번 벨트에서 제 캐리어가 안 나왔어요. 수하물표 여기 있습니다."
+      },
+      "scene": "airport-hotel",
+      "seed": 94,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l67-p-8",
+      "en": "I had to gate-check my carry-on, and I need to file a claim.",
+      "spokenText": "I had to gate check my carry on, and I need to file a claim.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Let me scan your claim tag and see where it was scanned last.",
+        "spokenText": "Let me scan your claim tag and see where it was scanned last."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "contextCue": {
+        "en": "Reporting a missing or gate-checked bag at the desk - Always keep your baggage claim tag until your suitcase is back in your hands.",
+        "ja": "預けた荷物やゲート預けのバッグが出てこないことを申告する（スーツケースを実際に受け取るまで、手荷物引換証のバーコードシールは絶対に捨てずに保管しましょう。）",
+        "ne": "नआएको वा गेट-चेक गरेको झोला रिपोर्ट गर्दा (सुटकेस हातमा नआउन्जेल ब्यागेज क्लेम ट्याग सधैँ सुरक्षित राख्नुहोस्।)",
+        "zh": "向行李查询台申报托运或登机口托运的行李未到（亲手拿到行李箱之前，千万不要丢掉托运行李提取联。）",
+        "ko": "수하물 또는 게이트 위탁 가방 미도착 신고하기 (캐리어를 직접 손에 쥘 때까지 수하물표는 절대 버리지 말고 꼭 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Reporting a missing or gate-checked bag at the desk",
+        "ja": "搭乗口で手荷物を預けたのですが見つからず、未着の申告をしたいです。",
+        "ne": "मैले बोर्डिङ गेटमा झोला चेक-इन गरेको थिएँ, अब दाबी दर्ता गर्नुपर्‍यो।",
+        "zh": "我在登机口托运了登机箱没拿到，需要提交行李申报。",
+        "ko": "탑승구에서 캐리어를 위탁했는데 안 나와서 분실 신고를 해야 해요."
+      },
+      "scene": "airport-hotel",
+      "seed": 95,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l67-r-9",
+      "en": "Let me scan your claim tag and see where it was scanned last.",
+      "spokenText": "Let me scan your claim tag and see where it was scanned last.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "contextCue": {
+        "en": "When someone says \"My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.\" (Always keep your baggage claim tag until your suitcase is back in your hands.)",
+        "ja": "「My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.」と言われたときの返事（スーツケースを実際に受け取るまで、手荷物引換証のバーコードシールは絶対に捨てずに保管しましょう。）",
+        "ne": "\"My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.\" भन्दा फर्काउने जवाफ (सुटकेस हातमा नआउन्जेल ब्यागेज क्लेम ट्याग सधैँ सुरक्षित राख्नुहोस्।)",
+        "zh": "当对方说“My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.”时的回应（亲手拿到行李箱之前，千万不要丢掉托运行李提取联。）",
+        "ko": "\"My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.\"라고 말을 걸어왔을 때의 대답 (캐리어를 직접 손에 쥘 때까지 수하물표는 절대 버리지 말고 꼭 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Reporting a missing or gate-checked bag at the desk",
+        "ja": "引換証をスキャンして、最後にどの空港を通ったか確認しますね。",
+        "ne": "तपाईंको ट्याग स्क्यान गरेर झोला पछिल्लोपटक कहाँ पुग्यो हेर्छु है।",
+        "zh": "我扫一下您的行李牌，看看最后在哪里扫过记录。",
+        "ko": "수하물표를 스캔해서 마지막으로 어디서 찍혔는지 확인해 볼게요."
+      },
+      "scene": "airport-hotel",
+      "seed": 96,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l67-r-10",
+      "en": "Looks like it missed the connection in Denver - it's on the next flight in!",
+      "spokenText": "Looks like it missed the connection in Denver, it's on the next flight in!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "contextCue": {
+        "en": "When someone says \"My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.\" (Always keep your baggage claim tag until your suitcase is back in your hands.)",
+        "ja": "「My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.」と言われたときの返事（スーツケースを実際に受け取るまで、手荷物引換証のバーコードシールは絶対に捨てずに保管しましょう。）",
+        "ne": "\"My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.\" भन्दा फर्काउने जवाफ (सुटकेस हातमा नआउन्जेल ब्यागेज क्लेम ट्याग सधैँ सुरक्षित राख्नुहोस्।)",
+        "zh": "当对方说“My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.”时的回应（亲手拿到行李箱之前，千万不要丢掉托运行李提取联。）",
+        "ko": "\"My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.\"라고 말을 걸어왔을 때의 대답 (캐리어를 직접 손에 쥘 때까지 수하물표는 절대 버리지 말고 꼭 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Reporting a missing or gate-checked bag at the desk",
+        "ja": "デンバーでの乗り継ぎに間に合わなかったようで、次の便で到着しますよ！",
+        "ne": "डेनभरको कनेक्सनमा छुटेछ - अब आउने अर्को फ्लाइटमा आउँदै छ!",
+        "zh": "看来是在丹佛没赶上中转 - 正在下一班飞机上飞过来！",
+        "ko": "덴버에서 환승 연결이 안 된 것 같네요 - 바로 다음 비행기로 오고 있어요!"
+      },
+      "scene": "airport-hotel",
+      "seed": 97,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l67-p-9",
+      "en": "What's your bag look like, and where should we send it?",
+      "spokenText": "What's your bag look like, and where should we send it?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "It's a medium navy hard-shell suitcase.",
+        "spokenText": "It's a medium navy hard shell suitcase."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "contextCue": {
+        "en": "Describing your suitcase & requesting courier delivery - Airlines deliver delayed bags straight to your hotel or home by courier so you don't have to wait at the airport.",
+        "ja": "スーツケースの外観を伝え、ホテルへの無料配送をお願いする（遅れた荷物は空港で待たなくても、航空会社の宅配便が無料でホテルや自宅まで届けてくれます。）",
+        "ne": "सुटकेसको बनोट बताउँदै होटलमा कुरियर डेलिभरी मगाउँदा (ढिलो भएको झोला एयरपोर्टमा नकुरी एयरलाइनकै कुरियरले निःशुल्क होटलमा पुर्‍याइदिन्छ।)",
+        "zh": "描述行李箱外观并申请免费专送至酒店（延误行李无需在机场干等，航司会免费派专送快递送到你的酒店或家里。）",
+        "ko": "캐리어 생김새 설명하고 호텔 무료 배송 신청하기 (지연 수하물은 공항에서 기다리지 않아도 항공사가 호텔이나 집으로 무료 배송해 줘요.)"
+      },
+      "meaning": {
+        "en": "Describing your suitcase & requesting courier delivery",
+        "ja": "スーツケースはどんな見た目ですか？どこへお送りしましょうか？",
+        "ne": "तपाईंको झोला कस्तो देखिन्छ, अनि कहाँ पठाउनुपर्ने हो?",
+        "zh": "您的箱子长什么样，送到哪里？",
+        "ko": "가방이 어떻게 생겼고, 어디로 보내 드릴까요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-r-11",
+      "en": "It's a medium navy hard-shell suitcase.",
+      "spokenText": "It's a medium navy hard shell suitcase.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "contextCue": {
+        "en": "When someone says \"What's your bag look like, and where should we send it?\" (Airlines deliver delayed bags straight to your hotel or home by courier so you don't have to wait at the airport.)",
+        "ja": "「What's your bag look like, and where should we send it?」と言われたときの返事（遅れた荷物は空港で待たなくても、航空会社の宅配便が無料でホテルや自宅まで届けてくれます。）",
+        "ne": "\"What's your bag look like, and where should we send it?\" भन्दा फर्काउने जवाफ (ढिलो भएको झोला एयरपोर्टमा नकुरी एयरलाइनकै कुरियरले निःशुल्क होटलमा पुर्‍याइदिन्छ।)",
+        "zh": "当对方说“What's your bag look like, and where should we send it?”时的回应（延误行李无需在机场干等，航司会免费派专送快递送到你的酒店或家里。）",
+        "ko": "\"What's your bag look like, and where should we send it?\"라고 말을 걸어왔을 때의 대답 (지연 수하물은 공항에서 기다리지 않아도 항공사가 호텔이나 집으로 무료 배송해 줘요.)"
+      },
+      "meaning": {
+        "en": "Describing your suitcase & requesting courier delivery",
+        "ja": "ネイビーの中型ハードシェルスーツケースです。",
+        "ne": "यो मझौला साइजको नेभी ब्लू रङको कडा खोल भएको सुटकेस हो।",
+        "zh": "是个中等大小的深蓝色硬壳箱。",
+        "ko": "중간 크기의 네이비색 하드케이스 캐리어예요."
+      },
+      "scene": "airport-hotel",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-r-12",
+      "en": "Can you have a courier deliver it to my hotel tonight?",
+      "spokenText": "Can you have a courier deliver it to my hotel tonight?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "contextCue": {
+        "en": "When someone says \"What's your bag look like, and where should we send it?\" (Airlines deliver delayed bags straight to your hotel or home by courier so you don't have to wait at the airport.)",
+        "ja": "「What's your bag look like, and where should we send it?」と言われたときの返事（遅れた荷物は空港で待たなくても、航空会社の宅配便が無料でホテルや自宅まで届けてくれます。）",
+        "ne": "\"What's your bag look like, and where should we send it?\" भन्दा फर्काउने जवाफ (ढिलो भएको झोला एयरपोर्टमा नकुरी एयरलाइनकै कुरियरले निःशुल्क होटलमा पुर्‍याइदिन्छ।)",
+        "zh": "当对方说“What's your bag look like, and where should we send it?”时的回应（延误行李无需在机场干等，航司会免费派专送快递送到你的酒店或家里。）",
+        "ko": "\"What's your bag look like, and where should we send it?\"라고 말을 걸어왔을 때의 대답 (지연 수하물은 공항에서 기다리지 않아도 항공사가 호텔이나 집으로 무료 배송해 줘요.)"
+      },
+      "meaning": {
+        "en": "Describing your suitcase & requesting courier delivery",
+        "ja": "今夜、滞在先のホテルまで配送してもらえますか？",
+        "ne": "आज राति कुरियरमार्फत मेरो होटलमा पठाइदिन मिल्छ?",
+        "zh": "今晚能安排专送快递送到我住的酒店吗？",
+        "ko": "오늘 밤 제 호텔로 배송 기사가 갖다주실 수 있나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-p-10",
+      "en": "Could I get the tracking number to follow updates?",
+      "spokenText": "Could I get the tracking number to follow updates?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Here's your tracking number - and yes, keep itemized receipts for essentials.",
+        "spokenText": "Here's your tracking number, and yes, keep itemized receipts for essentials."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "contextCue": {
+        "en": "Getting a tracking number & checking toiletry reimbursement - Saving itemized receipts protects reimbursement for basic toiletries and a fresh shirt if your bag arrives late.",
+        "ja": "追跡番号の控えをもらい、日用品レシートの補償ルールを聞く（歯ブラシや着替えを買うときは、合計額だけでなく品目名が載ったレシート（itemized receipt）を必ず保管しましょう。）",
+        "ne": "ट्र्याकिङ नम्बर लिँदै ट्वाइलेट्रिज बिलको नियम बुझ्दा (दाँत माझ्ने ब्रस वा लुगा किन्नुपरेमा रकम र वस्तु दुवै खुल्ने बिल राख्दा पछि पैसा फिर्ता पाउन सजिलो हुन्छ।)",
+        "zh": "拿好追踪编号并确认应急洗漱用品报销规则（如果需要应急买牙刷和换洗衣物，留好写明具体商品的明细小票才能顺利报销。）",
+        "ko": "추적 번호 받고 세면도구 영수증 보상 확인하기 (당장 칫솔이나 갈아입을 옷을 사야 할 땐 품목명이 모두 찍힌 영수증을 챙겨야 보상받기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Getting a tracking number & checking toiletry reimbursement",
+        "ja": "配送状況を確認できるように追跡番号をいただけますか？",
+        "ne": "अपडेट हेर्नको लागि ट्र्याकिङ नम्बर पाउन सकिन्छ?",
+        "zh": "能给我一下追踪编号方便查看进度吗？",
+        "ko": "배송 상황을 볼 수 있게 추적 번호 좀 받을 수 있을까요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-p-11",
+      "en": "If I need toiletries tonight, do I just save my itemized receipts?",
+      "spokenText": "If I need toiletries tonight, do I just save my itemized receipts?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Here's your tracking number - and yes, keep itemized receipts for essentials.",
+        "spokenText": "Here's your tracking number, and yes, keep itemized receipts for essentials."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "contextCue": {
+        "en": "Getting a tracking number & checking toiletry reimbursement - Saving itemized receipts protects reimbursement for basic toiletries and a fresh shirt if your bag arrives late.",
+        "ja": "追跡番号の控えをもらい、日用品レシートの補償ルールを聞く（歯ブラシや着替えを買うときは、合計額だけでなく品目名が載ったレシート（itemized receipt）を必ず保管しましょう。）",
+        "ne": "ट्र्याकिङ नम्बर लिँदै ट्वाइलेट्रिज बिलको नियम बुझ्दा (दाँत माझ्ने ब्रस वा लुगा किन्नुपरेमा रकम र वस्तु दुवै खुल्ने बिल राख्दा पछि पैसा फिर्ता पाउन सजिलो हुन्छ।)",
+        "zh": "拿好追踪编号并确认应急洗漱用品报销规则（如果需要应急买牙刷和换洗衣物，留好写明具体商品的明细小票才能顺利报销。）",
+        "ko": "추적 번호 받고 세면도구 영수증 보상 확인하기 (당장 칫솔이나 갈아입을 옷을 사야 할 땐 품목명이 모두 찍힌 영수증을 챙겨야 보상받기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Getting a tracking number & checking toiletry reimbursement",
+        "ja": "今夜洗面用具などが必要な場合、明細付きのレシートを取っておけばいいですか？",
+        "ne": "आज राति अत्यावश्यक सामान किन्नुपरेमा वस्तु खुल्ने बिल राख्दा हुन्छ?",
+        "zh": "如果我今晚需要买洗漱用品，保留带明细的小票就行吗？",
+        "ko": "오늘 밤 세면도구가 필요하면 품목이 찍힌 영수증을 모아 두면 되나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-r-13",
+      "en": "Here's your tracking number - and yes, keep itemized receipts for essentials.",
+      "spokenText": "Here's your tracking number, and yes, keep itemized receipts for essentials.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could I get the tracking number to follow updates?\" (Saving itemized receipts protects reimbursement for basic toiletries and a fresh shirt if your bag arrives late.)",
+        "ja": "「Could I get the tracking number to follow updates?」と言われたときの返事（歯ブラシや着替えを買うときは、合計額だけでなく品目名が載ったレシート（itemized receipt）を必ず保管しましょう。）",
+        "ne": "\"Could I get the tracking number to follow updates?\" भन्दा फर्काउने जवाफ (दाँत माझ्ने ब्रस वा लुगा किन्नुपरेमा रकम र वस्तु दुवै खुल्ने बिल राख्दा पछि पैसा फिर्ता पाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“Could I get the tracking number to follow updates?”时的回应（如果需要应急买牙刷和换洗衣物，留好写明具体商品的明细小票才能顺利报销。）",
+        "ko": "\"Could I get the tracking number to follow updates?\"라고 말을 걸어왔을 때의 대답 (당장 칫솔이나 갈아입을 옷을 사야 할 땐 품목명이 모두 찍힌 영수증을 챙겨야 보상받기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Getting a tracking number & checking toiletry reimbursement",
+        "ja": "こちらが追跡番号です。はい、日用品は明細付きのレシートを保管しておいてください。",
+        "ne": "यो लिनुस् ट्र्याकिङ नम्बर - अनि हजुर, अत्यावश्यक सामानको पूरा विवरण भएको बिल राख्नुहोला।",
+        "zh": "这是您的追踪编号 - 对，买必需品的明细小票留好就行。",
+        "ko": "여기 추적 번호예요 - 네, 생필품 사신 건 품목별 영수증을 꼭 보관하세요."
+      },
+      "scene": "airport-hotel",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-p-12",
+      "en": "I left my small bag on the plane - where can I report this?",
+      "spokenText": "I left my small bag on the plane, where can I report this?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Anything left on the plane stays with our baggage office; security items go to TSA Lost and Found.",
+        "spokenText": "Anything left on the plane stays with our baggage office; security items go to T S A Lost and Found."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "contextCue": {
+        "en": "Reporting an item left on the plane or at security",
+        "ja": "機内や保安検査場に忘れ物をしたときの窓口を聞く",
+        "ne": "जहाजभित्र वा सुरक्षा जाँचमा छुटेको सामान रिपोर्ट गर्दा",
+        "zh": "把随身物品落在机舱或安检处时询问失物招领",
+        "ko": "기내나 보안검색대 분실물 신고 창구 묻기"
+      },
+      "meaning": {
+        "en": "Reporting an item left on the plane or at security",
+        "ja": "機内に小さなバッグを忘れてしまったのですが、どこに届け出ればいいですか？",
+        "ne": "जहाजभित्रै मेरो सानो झोला छुट्यो - यो कहाँ रिपोर्ट गर्न सकिन्छ?",
+        "zh": "我把随身小包落在飞机上了 - 请问去哪里登记寻找？",
+        "ko": "비행기 안에 작은 가방을 두고 내렸는데, 어디에 신고하면 될까요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 104,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l67-r-14",
+      "en": "Anything left on the plane stays with our baggage office; security items go to TSA Lost and Found.",
+      "spokenText": "Anything left on the plane stays with our baggage office; security items go to T S A Lost and Found.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Delayed Baggage Claim",
+        "ja": "未着荷物の追跡と配送",
+        "ne": "छुटेको सुटकेस दाबी",
+        "zh": "延误行李追踪派送",
+        "ko": "지연 수하물 배송 신청"
+      },
+      "contextCue": {
+        "en": "When someone says \"I left my small bag on the plane - where can I report this?\" (Reporting an item left on the plane or at security)",
+        "ja": "「I left my small bag on the plane - where can I report this?」と言われたときの返事（機内や保安検査場に忘れ物をしたときの窓口を聞く）",
+        "ne": "\"I left my small bag on the plane - where can I report this?\" भन्दा फर्काउने जवाफ (जहाजभित्र वा सुरक्षा जाँचमा छुटेको सामान रिपोर्ट गर्दा)",
+        "zh": "当对方说“I left my small bag on the plane - where can I report this?”时的回应（把随身物品落在机舱或安检处时询问失物招领）",
+        "ko": "\"I left my small bag on the plane - where can I report this?\"라고 말을 걸어왔을 때의 대답 (기내나 보안검색대 분실물 신고 창구 묻기)"
+      },
+      "meaning": {
+        "en": "Reporting an item left on the plane or at security",
+        "ja": "機内の忘れ物はここ（手荷物窓口）で預かり、保安検査場の忘れ物はTSAの遺失物係が担当します。",
+        "ne": "जहाजभित्रको सामान हाम्रो ब्यागेज अफिसले हेर्छ; सुरक्षा जाँचको सामान TSA लस्ट एन्ड फाउन्डमा जान्छ।",
+        "zh": "落在机舱里的归我们行李处管，落在安检处的要去 TSA 失物招领处。",
+        "ko": "기내 물건은 저희 수하물 사무실에서 챙기고, 검색대 분실물은 TSA 유실물 센터로 갑니다."
+      },
+      "scene": "airport-hotel",
+      "seed": 105,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l67-q1",
+      "prompt": {
+        "en": "Your flight is canceled, and when you ask about the 6:15 flight, the gate agent says, \"Unfortunately that flight is completely full, so I can put you on standby.\" What is the smartest reply?",
+        "ja": "便が欠航になり、6時15分の便を希望したところ「あいにく満席なのでスタンバイにお入れできます」と言われました。最も賢い返しはどれですか？",
+        "ne": "उडान रद्द भएपछि ६:१५ को फ्लाइट सोध्दा गेट एजेन्टले \"त्यो फ्लाइट भरिएको छ, म तपाईंलाई स्ट्यान्डबाईमा राख्न सक्छु\" भने। सबैभन्दा बुद्धिमानी जवाफ कुन हो?",
+        "zh": "航班取消后你询问6点15分那班，地勤说：“很遗憾那班全满了，我可以先把你放进候补。”怎么回答最稳妥？",
+        "ko": "결항 후 6시 15분 비행기를 문의하자 직원이 \"만석이라 스탠바이 대기로 올려 드릴 수 있어요\"라고 합니다. 가장 현명한 대답은 무엇일까요?"
+      },
+      "options": [
+        "Kick another passenger off the 6:15 flight for me.",
+        "Standby sounds good - could we also confirm a backup seat on a later flight?",
+        "Standby guarantees I am the pilot now.",
+        "Cancel my entire ticket with zero rebooking."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Joining standby for the earlier flight while locking in a confirmed backup seat later ensures you aren't stranded if nobody misses the 6:15.",
+        "ja": "早い便の空席待ちに入れつつ、さらに後の便で確約席を押さえておけば、万が一乗れなくても取り残されずに済みます。",
+        "ne": "अगाडिको फ्लाइटमा स्ट्यान्डबाई राख्दै पछिल्लो फ्लाइटमा पक्का सिट सुरक्षित गर्दा ६:१५ मा सिट नपाए पनि अलपत्र परिँदैन।",
+        "zh": "一边排早班候补，一边锁定晚班确认座，就算6点15分没空出座位也不怕滞留。",
+        "ko": "앞 비행기 대기를 걸면서 뒷비행기 확정 좌석까지 잡아 두면 6시 15분 편을 못 타더라도 발이 묶이지 않아요."
+      }
+    },
+    {
+      "id": "l67-q2",
+      "prompt": {
+        "en": "At the baggage office, the clerk scans your tag and says, \"Looks like your bag didn't make the connection in Denver - it's on the next flight in.\" What do you ask?",
+        "ja": "手荷物カウンターでタグをスキャンしてもらうと、「デンバーでの乗り継ぎに間に合わず、次の便で到着するようです」と言われました。なんと頼みますか？",
+        "ne": "ब्यागेज अफिसमा ट्याग स्क्यान गरेपछि क्लर्कले \"तपाईंको झोला डेनभरमा छुटेछ - अर्को फ्लाइटमा आउँदै छ\" भने। अब के सोध्नुहुन्छ?",
+        "zh": "行李查询处店员扫完条码说：“你的箱子在丹佛没赶上中转，正在下一班飞机上。”怎么回应最省心？",
+        "ko": "수하물 사무실 직원이 태그를 스캔하더니 \"짐이 덴버에서 연결이 안 돼 다음 비행기로 오고 있네요\"라고 합니다. 어떻게 요청할까요?"
+      },
+      "options": [
+        "I will sleep on the baggage carousel for twelve hours.",
+        "Destroy my suitcase when it lands.",
+        "Fly me back to Denver to carry it myself.",
+        "Glad you see it in the system! Can you have it delivered to my hotel?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Airlines routinely courier delayed bags straight to your hotel or home at no charge once you file the claim.",
+        "ja": "遅延手荷物の手続きをすれば、空港で待たなくても航空会社の宅配便が無料でホテルまで届けてくれます。",
+        "ne": "रिपोर्ट टिपाएपछि एयरपोर्टमा नपर्खी एयरलाइनकै कुरियरमार्फत नि:शुल्क होटलमा झोला मगाउन सकिन्छ।",
+        "zh": "登记延误报告后，航空公司通常会免费派快递把行李直接送到你的酒店。",
+        "ko": "지연 수하물 접수를 해 두면 공항에서 기다릴 필요 없이 항공사에서 호텔까지 무료로 배송해 줘요."
+      }
+    },
+    {
+      "id": "l67-q3",
+      "prompt": {
+        "en": "You reach the front of a long rebooking line where travelers ahead of you have been yelling at an exhausted gate agent. How do you open warmly?",
+        "ja": "長い再予約の列でようやく順番が来ました。前の乗客たちが疲れ切った係員に怒鳴っていたあと、最初にどんな温かい一言をかけますか？",
+        "ne": "रिबुकिङको लामो लाइनमा अगाडिका यात्रुहरूले थाकेका गेट एजेन्टलाई गाली गरिरहेका थिए। तपाईंको पालो आउँदा कसरी न्यानो सुरुवात गर्नुहुन्छ?",
+        "zh": "排了很久的改签长队终于轮到你，前面的乘客一直在冲疲惫的地勤嚷嚷。你怎么暖心开场？",
+        "ko": "긴 재예약 줄에서 앞사람들이 지친 탑승구 직원에게 소리를 지른 뒤 드디어 당신 차례가 됐습니다. 어떻게 따뜻하게 말문을 열까요?"
+      },
+      "options": [
+        "Hi! I know you have a brutal line today - thank you for helping everyone out.",
+        "Let me yell louder than everyone in front of me.",
+        "You personally caused the weather delay today.",
+        "Work ten times faster right now."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Acknowledging a tough day immediately disarms a stressed agent and makes them eager to find you the best seat left.",
+        "ja": "大変な状況へのねぎらいを最初に伝えると、張り詰めていた係員の気持ちも和らぎ、親身に良い席を探してくれます。",
+        "ne": "उनीहरूको कठिन दिनको कदर गर्दै धन्यवाद दिँदा तनावमा रहेका स्टाफ खुसी हुन्छन् र अझ राम्रो सिट खोजिदिन्छन्।",
+        "zh": "先体谅对方排长队的辛苦，能瞬间拉近距离，让地勤更愿意尽力帮你找好座位。",
+        "ko": "고생하는 상황을 먼저 알아주고 감사 인사를 건네면 지친 직원도 마음을 열고 최선을 다해 도와줘요."
+      }
+    },
+    {
+      "id": "l67-q4",
+      "prompt": {
+        "en": "Carousel 3 stops spinning and your checked suitcase never came out. What do you say when stepping up to the airline baggage service desk?",
+        "ja": "3番のターンテーブルが止まりましたが、預けたスーツケースが出てきませんでした。手荷物サービスカウンターでなんと切り出しますか？",
+        "ne": "क्यारोसेल ३ घुम्न रोकियो तर तपाईंले चेक गरेको सुटकेस आएन। एयरलाइनको ब्यागेज डेस्कमा गएर के भन्नुहुन्छ?",
+        "zh": "3号行李转盘停了，但你托运的行李箱一直没出来。走到航司行李查询柜台时怎么开口？",
+        "ko": "3번 수하물 벨트가 멈췄는데도 부친 캐리어가 나오지 않았습니다. 수하물 서비스 카운터에 가서 어떻게 말할까요?"
+      },
+      "options": [
+        "Give me someone else's suitcase off Carousel 3.",
+        "I threw away my boarding pass and claim sticker.",
+        "My suitcase didn't come out on Carousel 3 - here's my baggage claim tag.",
+        "Close the entire airport until my bag appears."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Handing over your **baggage claim tag** right away lets the clerk scan the barcode and see which airport scanned your bag last.",
+        "ja": "最初に **baggage claim tag**（手荷物引換証）を渡せば、バーコードから現在どの空港にあるかすぐ調べてもらえます。",
+        "ne": "सुरुमै **baggage claim tag** दिँदा कर्मचारीले बारकोड स्क्यान गरेर झोला कुन एयरपोर्टमा छ तुरुन्तै हेर्न पाउँछन्।",
+        "zh": "直接递上 **baggage claim tag**（行李提取联），工作人员一扫条码就能查到箱子最后在哪座机场被扫过。",
+        "ko": "**baggage claim tag**(수하물표)를 바로 건네면 바코드 스캔 한 번으로 가방의 현재 위치를 즉시 파악할 수 있어요."
+      }
+    },
+    {
+      "id": "l67-q5",
+      "prompt": {
+        "en": "Your evening flight is canceled because of a severe snowstorm, and the agent says, \"Since it's a weather delay, we aren't able to issue hotel vouchers.\" What is the most practical response?",
+        "ja": "激しい吹雪で夜の便が欠航になり、係員から「天候による遅延のため、ホテルのバウチャーはお出しできません」と言われました。最も実務的で適切な返答はどれですか？",
+        "ne": "भीषण हिमपातले बेलुकीको उडान रद्द भयो र एजेन्टले \"मौसमको ढिलाइ भएकाले हामी होटल भाउचर दिन सक्दैनौँ\" भने। सबैभन्दा व्यवहारिक जवाफ कुन हो?",
+        "zh": "因为暴风雪你的晚班机取消了，地勤说：“由于是天气延误，我们无法发放酒店住宿券。”最实用的回应是哪句？",
+        "ko": "폭설로 저녁 비행기가 결항됐고 직원이 \"기상 지연이라 호텔 바우처 발급이 어렵습니다\"라고 안내합니다. 가장 실용적인 대답은 무엇일까요?"
+      },
+      "options": [
+        "Airlines are required to control snowstorms and pay for suites.",
+        "Understood. Could I get a written delay confirmation for my travel insurance?",
+        "Refuse to move from the counter until spring.",
+        "Hand over my baggage claim tag and walk out forever."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Hotel vouchers apply to controllable issues like maintenance or crew, whereas for weather delays a **written delay confirmation** lets you claim lodging through travel insurance or a travel credit card.",
+        "ja": "ホテル補償は整備や乗務員繰りなどの航空会社都合に限られるため、天候不良のときは **written delay confirmation**（遅延証明書）をもらって旅行保険やカード補償に回すのが正解です。",
+        "ne": "होटल भाउचर मेन्टेनेन्स वा क्रूको समस्यामा मात्र पाइने हुँदा मौसमले ढिलो हुँदा **written delay confirmation** लिएर ट्राभल इन्सुरेन्स वा कार्डबाट दाबी गर्नु बुद्धिमानी हुन्छ।",
+        "zh": "食宿券通常只针对机械或机组等可控原因；遇到天气延误，索取 **written delay confirmation**（书面延误证明）去走旅行险或信用卡延误险才最管用。",
+        "ko": "호텔 바우처는 정비·승무원 등 항공사 귀책 사유에만 나오므로, 날씨 지연 시에는 **written delay confirmation**을 받아 여행자 보험이나 카드사 보상을 청구하는 것이 현명해요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 66,
+    "title": "Hotel Front Desks & Airbnb Stays",
+    "localizedTitle": {
+      "en": "Hotel Front Desks & Airbnb Stays",
+      "ja": "ホテルのフロントとAirbnbでの滞在",
+      "ne": "होटलको फ्रन्ट डेस्क र Airbnb बसाइ",
+      "zh": "酒店前台与Airbnb入住沟通",
+      "ko": "호텔 프런트 데스크와 에어비앤비 숙박"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 68,
+    "title": "At the Pharmacy: OTC Advice & Picking Up Prescriptions",
+    "localizedTitle": {
+      "en": "At the Pharmacy: OTC Advice & Picking Up Prescriptions",
+      "ja": "薬局にて：市販薬（OTC）の相談と処方薬の受け取り",
+      "ne": "फार्मेसीमा: ओटीसी (OTC) औषधिको सल्लाह र प्रेस्क्रिप्सन बुझ्ने तरिका",
+      "zh": "在药房：咨询非处方药（OTC）与取处方药",
+      "ko": "약국에서: 일반의약품(OTC) 상담과 처방약 수령"
+    }
+  }
+}

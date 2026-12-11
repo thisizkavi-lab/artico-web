@@ -1,0 +1,2666 @@
+{
+  "lessonNumber": 87,
+  "slug": "day-one-onboarding-and-first-name-workplace-culture",
+  "title": "Day One Onboarding & First-Name Workplace Culture",
+  "localizedTitle": {
+    "en": "Day One Onboarding & First-Name Workplace Culture",
+    "ja": "入社初日のオンボーディングとファーストネームの職場文化",
+    "ne": "पहिलो दिनको अनबोर्डिङ र नामैले बोलाउने कार्यसंस्कृति",
+    "zh": "入职首日引导与直呼其名的职场文化",
+    "ko": "첫 출근 온보딩과 직함 대신 이름 부르는 직장 문화"
+  },
+  "unitRoman": "III",
+  "unitTitle": "Learning & Work",
+  "localizedUnitTitle": {
+    "en": "Learning & Work",
+    "ja": "学びの場と職場のコミュニケーション",
+    "ne": "अध्ययन र कार्यस्थलको संवाद",
+    "zh": "校园学习与职场沟通",
+    "ko": "캠퍼스 생활과 직장 커뮤니케이션"
+  },
+  "subunitLetter": "B",
+  "subunitTitle": "Job Hunting, Interviews & Day One",
+  "localizedSubunitTitle": {
+    "en": "Job Hunting, Interviews & Day One",
+    "ja": "情報収集・採用面接・オファー交渉・入社初日",
+    "ne": "नेटवर्किङ, जागिरको अन्तर्वार्ता, तलब छलफल र पहिलो दिन",
+    "zh": "求职社交、面试故事、谈薪水与入职第一周",
+    "ko": "커피챗 · 채용 면접 · 처우 협상 · 입사 첫날"
+  },
+  "goal": {
+    "en": "Give a relaxed 30-second Day-1 intro, address managers naturally by first name, and ask proactive setup questions to get unblocked.",
+    "ja": "入社初日にリラックスした30秒の自己紹介をし、上司にも自然にファーストネームで声をかけ、アカウントや権限の不明点を自分から確認してスムーズに立ち上がれるようになります。",
+    "ne": "पहिलो दिन ३० सेकेन्डको सहज परिचय दिन, म्यानेजरलाई स्वाभाविक रूपमा पहिलो नामले बोलाउन र काम अड्किएमा सक्रिय भएर सेटअप प्रश्न सोध्न सिक्नुहोस्।",
+    "zh": "在入职第一天自然完成 30 秒自我介绍，习惯直呼主管名字，并主动提问打通账号权限与协作流程。",
+    "ko": "첫 출근 날 편안하게 30초 자기소개를 하고, 매니저도 이름(퍼스트 네임)으로 자연스럽게 부르며, 계정 권한과 팀 소통 방식을 능동적으로 확인해 봐요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Your first week on a new job is full of fast 30-second intros, missing folder permissions, and managers telling you to drop formal titles right away. Sounding warm on first-name terms and asking smart setup questions helps you settle in fast without feeling stiff or lost.",
+        "ja": "新しい職場の最初の1週間は、30秒の手短な自己紹介や共有フォルダの権限不足、そして上司から「敬称はなしで名前で呼んでね」と言われる場面の連続です。ファーストネームで温かくやり取りし、ツール設定やチームの習慣をスマートに確認できれば、堅苦しくなったり迷子になったりせず一気に馴染めます。",
+        "ne": "नयाँ जागिरको पहिलो हप्ता ३० सेकेन्डका छोटा परिचय, नखुलेका फोल्डर पर्मिसन र औपचारिक उपाधि छोडेर नामले बोलाउन आग्रह गर्ने म्यानेजरहरूले भरिएको हुन्छ। पहिलो नामबाट न्यानो संवाद गर्न र स्मार्ट सेटअप प्रश्न सोध्न जान्दा असहज वा अलमल नमानी छिट्टै घुलमिल भइन्छ।",
+        "zh": "新工作的第一周充满了简短的 30 秒自我介绍、还没开通的文件夹权限，以及主管让你立刻放下敬称直呼其名的时刻。自然亲切地以名字相称、主动问清工具设置与团队习惯，能帮你迅速融入而不显拘谨。",
+        "ko": "새 직장의 첫 주에는 짧은 30초 자기소개, 아직 안 열린 폴더 권한, 그리고 직함 대신 편하게 이름을 불러 달라는 매니저의 인사가 이어져요. 퍼스트 네임으로 자연스럽게 소통하고 초기 세팅 질문을 똑똑하게 건네면 경직되거나 헤매지 않고 빠르게 적응할 수 있어요."
+      }
+    ],
+    "scene": "office-desk",
+    "sceneFraming": "spot",
+    "seed": 87
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "First-Week Setup & Team Words",
+        "ja": "入社初週のセットアップ＆チーム用語",
+        "ne": "पहिलो हप्ताको सेटअप र टिम शब्दहरू",
+        "zh": "入职首周准备与团队常用词",
+        "ko": "첫 주 세팅 · 팀 문화 단어"
+      },
+      "shortTitle": {
+        "en": "Day-One & Team Words",
+        "ja": "初週・チーム単語",
+        "ne": "पहिलो हप्ताका शब्द",
+        "zh": "首周与团队词",
+        "ko": "첫 주 · 팀 단어"
+      },
+      "lead": {
+        "en": "Scan setup basics, org resources, and daily meeting terms right before your first team kickoff.",
+        "ja": "初日のチーム顔合わせの前に、初期設定・社内資料・定例ミーティングの定番ワードを確認しましょう。",
+        "ne": "पहिलो टिम भेटअघि सेटअप, अफिसका स्रोतसाधन र दैनिक बैठकका शब्दहरू क्रमबद्ध रूपमा हेर्नुहोस्।",
+        "zh": "参加首次团队迎新会前，先过一遍入职配置、公司文档与日常会议高频词。",
+        "ko": "첫 팀 미팅 전에 초기 세팅, 사내 안내 자료, 일상 회의 용어를 차례대로 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Key onboarding, IT setup, and daily team culture words you hear in your first week.",
+        "ja": "入社1週目に社内ツール設定やチームの普段のやり取りでよく耳にする言葉をまとめました。",
+        "ne": "नयाँ जागिरको पहिलो हप्तामा सेटअप र टिमको दैनिक संवादमा सधैं आउने मुख्य शब्दहरू।",
+        "zh": "入职第一周在工位搭建、账号申请与团队日常交流中最常听到的核心词汇。",
+        "ko": "입사 첫 주에 계정 세팅과 팀 일상 소통에서 자주 들리는 핵심 단어를 먼저 모아 봤어요."
+      },
+      "phraseSeed": 871,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l87-vocab-prep",
+          "title": {
+            "en": "First-Week Setup & Team Words",
+            "ja": "入社初週のセットアップ＆チーム用語",
+            "ne": "पहिलो हप्ताको सेटअप र टिम शब्दहरू",
+            "zh": "入职首周准备与团队常用词",
+            "ko": "첫 주 세팅 · 팀 문화 단어"
+          },
+          "topicSlug": "campus-work",
+          "groups": [
+            {
+              "id": "l87-vp-g1",
+              "title": {
+                "en": "First-Week Setup",
+                "ja": "初週のセットアップ",
+                "ne": "पहिलो हप्ताको सेटअप",
+                "zh": "首周入职准备",
+                "ko": "첫 주 세팅"
+              },
+              "items": [
+                {
+                  "id": "l87-vp-1",
+                  "en": "onboarding",
+                  "spokenText": "onboarding",
+                  "shortGloss": {
+                    "ja": "導入・受入研修",
+                    "ne": "अनबोर्डिङ",
+                    "zh": "入职引导",
+                    "ko": "온보딩"
+                  },
+                  "meaning": {
+                    "en": "your first days or weeks of account setup, training, and meeting teammates",
+                    "ja": "アカウント設定や研修、チームメンバーとの顔合わせを行う入社直後の導入期間",
+                    "ne": "नयाँ जागिरको सुरुवाती दिनमा हुने अकाउन्ट सेटअप, तालिम र चिनजान प्रक्रिया",
+                    "zh": "入职初期进行账号配置、业务培训与认识新同事的新人引导期",
+                    "ko": "입사 직후 계정 설정, 교육, 팀원 인사를 진행하며 적응하는 기간"
+                  },
+                  "example": "My first week is mostly HR sessions and team onboarding.",
+                  "exampleSpokenText": "My first week is mostly HR sessions and team onboarding.",
+                  "exampleUnderline": "onboarding"
+                },
+                {
+                  "id": "l87-vp-2",
+                  "en": "IT ticket",
+                  "spokenText": "I T ticket",
+                  "shortGloss": {
+                    "ja": "IT依頼チケット",
+                    "ne": "आईटी टिकट",
+                    "zh": "IT 工单",
+                    "ko": "IT 티켓"
+                  },
+                  "meaning": {
+                    "en": "a quick help-desk request to unlock software, logins, or laptop equipment",
+                    "ja": "ソフトの権限解除やログイン不具合、PC機器の手配をヘルプデスクへ依頼する申請",
+                    "ne": "सफ्टवेयर एक्सेस, लगइन वा ल्यापटप सहयोग माग्न हेल्प-डेस्कमा पठाइने अनुरोध",
+                    "zh": "向技术支持台提交的软件开通、登录故障或设备申请工单",
+                    "ko": "소프트웨어 권한 해제나 로그인, 장비 지원을 기술지원팀에 요청하는 접수 건"
+                  },
+                  "example": "Put in an IT ticket if your VPN login fails.",
+                  "exampleSpokenText": "Put in an IT ticket if your VPN login fails.",
+                  "exampleUnderline": "Put in an IT ticket"
+                },
+                {
+                  "id": "l87-vp-3",
+                  "en": "badge",
+                  "spokenText": "badge",
+                  "shortGloss": {
+                    "ja": "社員証・入館証",
+                    "ne": "प्रवेश कार्ड",
+                    "zh": "工牌/门禁卡",
+                    "ko": "사원증(출입증)"
+                  },
+                  "meaning": {
+                    "en": "your office ID card used to tap into the building, elevators, or floor doors",
+                    "ja": "会社の入口やエレベーター、フロアのドアにかざして入る社員証・入館カード",
+                    "ne": "अफिसको ढोका वा लिफ्ट खोल्न प्रयोग हुने परिचयपत्र कार्ड",
+                    "zh": "进出办公楼大门、电梯或楼层门禁时刷的员工工牌",
+                    "ko": "사무실 출입문이나 엘리베이터를 태그해 들어가는 사원증 겸 출입증"
+                  },
+                  "example": "Don't forget to pick up your building badge at reception.",
+                  "exampleSpokenText": "Don't forget to pick up your building badge at reception.",
+                  "exampleUnderline": "badge"
+                },
+                {
+                  "id": "l87-vp-4",
+                  "en": "handbook",
+                  "spokenText": "handbook",
+                  "shortGloss": {
+                    "ja": "社員ハンドブック",
+                    "ne": "कर्मचारी पुस्तिका",
+                    "zh": "员工手册",
+                    "ko": "사규 핸드북"
+                  },
+                  "meaning": {
+                    "en": "the company guide covering holidays, PTO, benefits, and workplace rules",
+                    "ja": "祝日や有給休暇、福利厚生、職場のルールがまとめられた社内ハンドブック",
+                    "ne": "बिदा, सुविधा र कार्यस्थल नियमहरू समेटिएको कम्पनीको निर्देशिका",
+                    "zh": "汇总公司假期、带薪休假、福利与办公规范的员工指南",
+                    "ko": "휴무일, 유급 휴가, 복리후생, 사내 규칙이 정리된 직원 안내서"
+                  },
+                  "example": "You can check our holiday schedule in the employee handbook.",
+                  "exampleSpokenText": "You can check our holiday schedule in the employee handbook.",
+                  "exampleUnderline": "handbook"
+                },
+                {
+                  "id": "l87-vp-5",
+                  "en": "org chart",
+                  "spokenText": "org chart",
+                  "shortGloss": {
+                    "ja": "組織図",
+                    "ne": "संगठन चार्ट",
+                    "zh": "组织架构图",
+                    "ko": "조직도"
+                  },
+                  "meaning": {
+                    "en": "a visual map showing teams, managers, and who reports to whom",
+                    "ja": "どのチームに誰がいて、誰が誰にレポートしているかが一目でわかる組織図",
+                    "ne": "कुन टिममा को छ र कसको रिपोर्टिङ कसलाई हुन्छ भनी देखाउने नक्सा",
+                    "zh": "展示各部门团队结构与上下级汇报关系的组织架构图",
+                    "ko": "팀 구성과 매니저, 보고 체계가 한눈에 들어오는 사내 조직도"
+                  },
+                  "example": "Check the org chart to see how each team connects.",
+                  "exampleSpokenText": "Check the org chart to see how each team connects.",
+                  "exampleUnderline": "org chart"
+                },
+                {
+                  "id": "l87-vp-6",
+                  "en": "shadow",
+                  "spokenText": "shadow",
+                  "shortGloss": {
+                    "ja": "同行して見学する",
+                    "ne": "हेरेर सिक्नु",
+                    "zh": "跟岗旁听",
+                    "ko": "옆에서 참관하다"
+                  },
+                  "meaning": {
+                    "en": "to observe a teammate quietly on calls or tasks to learn how things run",
+                    "ja": "先輩の打ち合わせや対応に同席して、仕事の進め方を見て学ぶこと",
+                    "ne": "काम सिक्ने क्रममा अनुभवी सहकर्मीको कल वा काम नजिकै बसेर हेर्नु",
+                    "zh": "入职初期在资深同事旁听会议或跟岗观察，快速熟悉业务流程",
+                    "ko": "선배 동료의 미팅이나 업무를 곁에서 지켜보며 실무 흐름을 익히는 것"
+                  },
+                  "example": "I'll shadow Sam on a couple of client calls today.",
+                  "exampleSpokenText": "I'll shadow Sam on a couple of client calls today.",
+                  "exampleUnderline": "shadow"
+                }
+              ]
+            },
+            {
+              "id": "l87-vp-g2",
+              "title": {
+                "en": "Team & Culture",
+                "ja": "チームと職場文化",
+                "ne": "टिम र कार्यसंस्कृति",
+                "zh": "团队与日常文化",
+                "ko": "팀 · 조직 문화"
+              },
+              "items": [
+                {
+                  "id": "l87-vp-7",
+                  "en": "first-name basis",
+                  "spokenText": "first name basis",
+                  "shortGloss": {
+                    "ja": "名前で呼び合う",
+                    "ne": "नामैले बोलाउने चलन",
+                    "zh": "直呼其名",
+                    "ko": "이름 부르는 사이"
+                  },
+                  "meaning": {
+                    "en": "calling coworkers and managers informally by their first name instead of titles",
+                    "ja": "役職や敬称をつけず、同僚とも上司とも下の名前（ファーストネーム）で呼び合う関係",
+                    "ne": "पदीय उपाधि नजोडी सहकर्मी र म्यानेजरलाई सिधै पहिलो नामले बोलाउने चलन",
+                    "zh": "同事与上下级之间不加敬称头衔、直接互称名字的轻松相处方式",
+                    "ko": "직함이나 호칭을 붙이지 않고 동료와 매니저 모두 이름(퍼스트 네임)으로 부르는 분위기"
+                  },
+                  "example": "Everyone here is on a first-name basis, even the CEO.",
+                  "exampleSpokenText": "Everyone here is on a first-name basis, even the CEO.",
+                  "exampleUnderline": "first-name basis"
+                },
+                {
+                  "id": "l87-vp-8",
+                  "en": "huddle",
+                  "spokenText": "huddle",
+                  "shortGloss": {
+                    "ja": "短い打ち合わせ",
+                    "ne": "छोटो भेला",
+                    "zh": "简短碰头会",
+                    "ko": "짧은 허들 미팅"
+                  },
+                  "meaning": {
+                    "en": "a quick, informal 5-to-15-minute team chat to sync up or solve an urgent snag",
+                    "ja": "予定の確認やちょっとした課題をさっとすり合わせる5〜15分の短い打ち合わせ",
+                    "ne": "कुरा मिलाउन वा समस्या सुल्झाउन गरिने ५-१५ मिनेटको छरितो टिम छलफल",
+                    "zh": "用于快速同步进度或解决卡点的 5 到 15 分钟短平快碰头会",
+                    "ko": "빠르게 상황을 맞추거나 이슈를 해결하기 위해 갖는 5~15분짜리 짧은 즉석 미팅"
+                  },
+                  "example": "Let's hop on a quick five-minute huddle before noon.",
+                  "exampleSpokenText": "Let's hop on a quick five-minute huddle before noon.",
+                  "exampleUnderline": "huddle"
+                },
+                {
+                  "id": "l87-vp-9",
+                  "en": "standup",
+                  "spokenText": "standup",
+                  "shortGloss": {
+                    "ja": "朝の短い定例会",
+                    "ne": "दैनिक छोटो बैठक",
+                    "zh": "每日站会",
+                    "ko": "데일리 스탠드업"
+                  },
+                  "meaning": {
+                    "en": "a short daily team check-in where everyone shares today's focus and blockers",
+                    "ja": "各自の今日の予定や困りごとを1〜2分ずつ共有する毎日の短い朝会",
+                    "ne": "आज के काम गर्ने र के अवरोध छ भनी सबैले पालैपालो बताउने दैनिक छोटो बैठक",
+                    "zh": "每天定时召开、每人用一两分钟同步当日重点和卡点的团队短会",
+                    "ko": "매일 짧게 모여 각자 오늘 할 일과 막힌 부분을 공유하는 일일 체크인 미팅"
+                  },
+                  "example": "We share daily priorities at our 9:30 AM standup.",
+                  "exampleSpokenText": "We share daily priorities at our 9:30 AM standup.",
+                  "exampleUnderline": "standup"
+                },
+                {
+                  "id": "l87-vp-10",
+                  "en": "point person",
+                  "spokenText": "point person",
+                  "shortGloss": {
+                    "ja": "窓口担当者",
+                    "ne": "मुख्य सम्पर्क व्यक्ति",
+                    "zh": "主要对接人",
+                    "ko": "담당 창구(포인트 퍼슨)"
+                  },
+                  "meaning": {
+                    "en": "the main go-to teammate responsible for a specific area or project",
+                    "ja": "特定の業務やプロジェクトについて、真っ先に相談すべき中心担当者（窓口）",
+                    "ne": "कुनै निश्चित क्षेत्र वा प्रोजेक्टको मुख्य जिम्मेवारी सम्हालेको सम्पर्क व्यक्ति",
+                    "zh": "负责某一具体领域或项目、有问题最该找的主要对接人",
+                    "ko": "특정 업무 영역이나 프로젝트를 전담해 가장 먼저 문의하면 되는 핵심 담당자"
+                  },
+                  "example": "Sam is our point person for client renewals.",
+                  "exampleSpokenText": "Sam is our point person for client renewals.",
+                  "exampleUnderline": "point person"
+                },
+                {
+                  "id": "l87-vp-11",
+                  "en": "team lunch",
+                  "spokenText": "team lunch",
+                  "shortGloss": {
+                    "ja": "チームランチ",
+                    "ne": "टिम लन्च",
+                    "zh": "团队聚餐",
+                    "ko": "팀 점심"
+                  },
+                  "meaning": {
+                    "en": "a casual midday meal with coworkers to welcome new hires or chat outside meetings",
+                    "ja": "新メンバーの歓迎や親睦を深めるためにチームのみんなで食べるカジュアルな昼食",
+                    "ne": "नयाँ सहकर्मीको स्वागत गर्न वा गफगाफ गर्न टिमसँगै खाइने दिउँसोको खाना",
+                    "zh": "同事们一起吃午饭、欢迎新人或轻松聊天拉近距离的聚餐",
+                    "ko": "새 팀원을 환영하거나 편하게 친해지기 위해 팀원들과 함께하는 점심 식사"
+                  },
+                  "example": "We're having a welcome team lunch on Friday!",
+                  "exampleSpokenText": "We're having a welcome team lunch on Friday!",
+                  "exampleUnderline": "team lunch"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Giving a Quick Day-One Intro & Using First Names",
+        "ja": "初日の30秒チーム挨拶とファーストネームの呼び方",
+        "ne": "पहिलो दिनको छोटो परिचय र नामैले बोलाउने बानी",
+        "zh": "入职首日简短破冰与直呼其名的习惯",
+        "ko": "첫 출근 팀 인사와 이름으로 편하게 부르기"
+      },
+      "shortTitle": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "lead": {
+        "en": "Introduce your role warmly at your first standup or team lunch, answer how onboarding is going, and use first names naturally.",
+        "ja": "初日の朝会やチームランチで明るく自己紹介し、オンボーディングの進み具合への受け答えや上司へのファーストネーム呼びを身につけましょう。",
+        "ne": "पहिलो स्ट्यान्डअप वा टिम लन्चमा न्यानो परिचय दिन, अनबोर्डिङ कस्तो चल्दै छ भनी बताउन र नामैले बोलाउन अभ्यास गरौँ।",
+        "zh": "在首次站会或团队午餐时大方介绍自己的职责，自然回应入职适应情况，并顺口直呼主管名字。",
+        "ko": "첫 스탠드업이나 팀 점심에서 내 역할을 산뜻하게 소개하고, 온보딩 근황 답변과 이름 호칭을 자연스럽게 익혀 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "group-intro-three",
+      "phraseSceneCaption": {
+        "en": "Sharing a breezy Day-One intro at team kickoff and chatting on a first-name basis with your manager.",
+        "ja": "初日のチームミーティングで軽やかに自己紹介をし、マネージャーともファーストネームで話す場面です。",
+        "ne": "पहिलो दिनको टिम भेलामा रमाइलो परिचय दिँदै म्यानेजरसँग नामैले सहज कुराकानी गर्दै।",
+        "zh": "在入职首日团队晨会上轻松自我介绍，并直接称呼主管名字自然寒暄。",
+        "ko": "첫 팀 미팅에서 가볍게 자기소개를 하고 매니저와도 이름으로 편하게 인사 나누는 장면이에요."
+      },
+      "phraseSeed": 872,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l87-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l87-cl-1",
+              "situation": {
+                "en": "Giving a crisp 30-second intro at your first standup or huddle",
+                "ja": "最初の朝会やハドルで担当業務と軽い趣味を添えて自己紹介する",
+                "ne": "पहिलो स्ट्यान्डअप वा हडलमा काम र रुचि जोडेर छरितो परिचय दिँदा",
+                "zh": "在首次站会或碰头会上用 30 秒做干脆利落的首日破冰",
+                "ko": "첫 스탠드업·허들에서 담당 업무와 취미로 30초 자기소개하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Manager invites",
+                "ja": "上司の振り",
+                "ne": "म्यानेजरको निमन्त्रणा",
+                "zh": "主管开场",
+                "ko": "매니저 권유"
+              },
+              "replyRole": {
+                "en": "Breezy Day-1 intro",
+                "ja": "明るい自己紹介",
+                "ne": "सहज परिचय",
+                "zh": "轻松破冰",
+                "ko": "산뜻한 첫인사"
+              },
+              "prompts": [
+                {
+                  "id": "l87-p-1",
+                  "en": "Welcome aboard, Mei! Want to give a quick intro at standup?",
+                  "spokenText": "Welcome aboard, Mei! Want to give a quick intro at standup?",
+                  "meaning": {
+                    "en": "Giving a crisp 30-second intro at your first standup or huddle",
+                    "ja": "ようこそ、メイ！朝会でみんなに軽く自己紹介してくれるかな？",
+                    "ne": "स्वागत छ, मेई! स्ट्यान्डअपमा छोटो परिचय दिन चाहनुहुन्छ?",
+                    "zh": "欢迎加入，Mei！在站会上来给大家简单自我介绍一下吧？",
+                    "ko": "환영해요, 메이! 스탠드업에서 팀원들에게 짧게 인사해 줄래요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l87-r-1",
+                  "en": "Hey everyone, I'm Mei! I'll be leading checkout research here.",
+                  "spokenText": "Hey everyone, I'm Mei! I'll be leading checkout research here.",
+                  "tag": {
+                    "en": "Name + role",
+                    "ja": "名前＋担当",
+                    "ne": "नाम र भूमिका",
+                    "zh": "姓名加职责",
+                    "ko": "이름 + 역할"
+                  },
+                  "meaning": {
+                    "en": "Giving a crisp 30-second intro at your first standup or huddle",
+                    "ja": "みなさんこんにちは、メイです！ここで決済まわりのリサーチを担当します。",
+                    "ne": "सबैलाई नमस्ते, म मेई! म यहाँ चेकआउट रिसर्चको काम सम्हाल्नेछु।",
+                    "zh": "大家好，我是 Mei！接下来我会负责这里的结账体验调研。",
+                    "ko": "안녕하세요 여러분, 메이입니다! 이곳에서 결제 리서치를 담당하게 됐어요."
+                  }
+                },
+                {
+                  "id": "l87-r-2",
+                  "en": "Outside of work, I'm big into trail running and iced coffee.",
+                  "spokenText": "Outside of work, I'm big into trail running and iced coffee.",
+                  "tag": {
+                    "en": "Hobby hook",
+                    "ja": "雑談のきっかけ",
+                    "ne": "रुचि",
+                    "zh": "兴趣话题",
+                    "ko": "가벼운 취미"
+                  },
+                  "meaning": {
+                    "en": "Giving a crisp 30-second intro at your first standup or huddle",
+                    "ja": "仕事以外では、トレイルランニングとアイスコーヒーが大好きです。",
+                    "ne": "कामबाहिर मलाई ट्रेल रनिङ र आइस्ड कफी असाध्यै मन पर्छ।",
+                    "zh": "工作之余，我特别喜欢越野跑和冰咖啡。",
+                    "ko": "업무 외에는 트레일 러닝과 아이스 커피를 무척 좋아해요."
+                  }
+                },
+                {
+                  "id": "l87-r-3",
+                  "en": "Excited to be here - looking forward to shadowing and learning the ropes!",
+                  "spokenText": "Excited to be here - looking forward to shadowing and learning the ropes!",
+                  "tag": {
+                    "en": "Warm energy",
+                    "ja": "前向きな挨拶",
+                    "ne": "उत्साह",
+                    "zh": "积极表态",
+                    "ko": "활기찬 다짐"
+                  },
+                  "meaning": {
+                    "en": "Giving a crisp 30-second intro at your first standup or huddle",
+                    "ja": "ここに来られて嬉しいです。みなさんの仕事を見学しながら早く覚えるのが楽しみです！",
+                    "ne": "यहाँ आउन पाउँदा खुसी छु - सँगै बसेर काम सिक्न उत्साहित छु!",
+                    "zh": "很高兴加入大家 - 期待跟着大家边看边学、尽快上手！",
+                    "ko": "함께하게 돼서 기뻐요. 옆에서 배우며 빠르게 익혀 가겠습니다!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Role focus plus one light hobby gives teammates an easy hook for small talk at team lunch.",
+                "ja": "担当領域に好きなことを1つ添えると、同僚がチームランチなどで雑談の声をかけやすくなります。",
+                "ne": "भूमिकासँगै एउटा सानो रुचि बताउँदा टिम लन्चमा सहकर्मीहरूलाई गफ सुरु गर्न सजिलो हुन्छ।",
+                "zh": "报出主责方向再加一个小爱好，给同事留出午饭闲聊的轻松话头。",
+                "ko": "맡은 역할에 가벼운 취미를 하나 더하면 팀 점심 자리 등에서 동료들이 말 걸기 훨씬 편해져요."
+              }
+            },
+            {
+              "id": "l87-cl-2",
+              "situation": {
+                "en": "Answering \"How's onboarding going?\" & joining team lunch",
+                "ja": "「初週はどう？」やチームランチの誘いに明るく返す",
+                "ne": "\"अनबोर्डिङ कस्तो चल्दै छ?\" वा टिम लन्चको निम्तोमा जवाफ दिँदा",
+                "zh": "幽默回应入职进度询问并欣然加入团队聚餐",
+                "ko": "온보딩 안부 질문과 팀 점심 초대 반갑게 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Teammate asks",
+                "ja": "同僚の声かけ",
+                "ne": "सहकर्मीको प्रश्न",
+                "zh": "同事寒暄",
+                "ko": "동료 인사"
+              },
+              "replyRole": {
+                "en": "Upbeat replies",
+                "ja": "明るい返し方",
+                "ne": "रमाइलो जवाफ",
+                "zh": "活力回应",
+                "ko": "유쾌한 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l87-p-2",
+                  "en": "How's onboarding treating you so far?",
+                  "spokenText": "How's onboarding treating you so far?",
+                  "meaning": {
+                    "en": "Answering \"How's onboarding going?\" & joining team lunch",
+                    "ja": "ここまでのオンボーディングはどうですか？",
+                    "ne": "अहिलेसम्मको अनबोर्डिङ कस्तो चल्दै छ त?",
+                    "zh": "目前为止入职引导感觉怎么样？",
+                    "ko": "지금까지 온보딩은 어때요?"
+                  }
+                },
+                {
+                  "id": "l87-p-3",
+                  "en": "Want to join our welcome team lunch at noon?",
+                  "spokenText": "Want to join our welcome team lunch at noon?",
+                  "meaning": {
+                    "en": "Answering \"How's onboarding going?\" & joining team lunch",
+                    "ja": "12時から歓迎チームランチがあるんですが、一緒に行きませんか？",
+                    "ne": "दिउँसो १२ बजेको स्वागत टिम लन्चमा सहभागी हुनुहुन्छ?",
+                    "zh": "中午十二点有个欢迎你的团队聚餐，一起来吗？",
+                    "ko": "정오에 환영 팀 점심 먹는데 같이 가실래요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l87-r-4",
+                  "en": "Drinking from a firehose a bit, in a good way!",
+                  "spokenText": "Drinking from a firehose a bit, in a good way!",
+                  "tag": {
+                    "en": "Energized idiom",
+                    "ja": "定番のこなれた一言",
+                    "ne": "प्रचलित मुहावरा",
+                    "zh": "地道惯用语",
+                    "ko": "재치 있는 관용구"
+                  },
+                  "meaning": {
+                    "en": "Answering \"How's onboarding going?\" & joining team lunch",
+                    "ja": "いい意味で、すごい勢いで新しいことを吸収している最中です！",
+                    "ne": "राम्रो अर्थमा भन्नुपर्दा एकैपटक थुप्रै नयाँ कुरा सिक्दै छु!",
+                    "zh": "信息量扑面而来，不过是很充实的那种！",
+                    "ko": "좋은 의미로 새로운 걸 엄청나게 흡수하는 중이에요!"
+                  }
+                },
+                {
+                  "id": "l87-r-5",
+                  "en": "Super smooth so far - I get to shadow Sam this afternoon!",
+                  "spokenText": "Super smooth so far - I get to shadow Sam this afternoon!",
+                  "tag": {
+                    "en": "Shadowing",
+                    "ja": "同行予定",
+                    "ne": "काम सिक्दै",
+                    "zh": "跟岗学习",
+                    "ko": "참관 일정"
+                  },
+                  "meaning": {
+                    "en": "Answering \"How's onboarding going?\" & joining team lunch",
+                    "ja": "今のところすごく順調です！今日の午後はサムの業務を見学させてもらいます。",
+                    "ne": "अहिलेसम्म एकदम सहज छ - आज दिउँसो सामको काम नजिकबाट हेर्ने छु!",
+                    "zh": "目前都很顺利 - 今天下午还能跟着 Sam 旁听学习呢！",
+                    "ko": "지금까지 아주 순조로워요. 오늘 오후에는 샘 옆에서 업무를 참관해 볼 예정이에요!"
+                  }
+                },
+                {
+                  "id": "l87-r-6",
+                  "en": "Yes, I'd love to come to team lunch - thank you!",
+                  "spokenText": "Yes, I'd love to come to team lunch - thank you!",
+                  "tag": {
+                    "en": "Team lunch",
+                    "ja": "ランチ快諾",
+                    "ne": "टिम लन्च",
+                    "zh": "欣然赴约",
+                    "ko": "점심 수락"
+                  },
+                  "meaning": {
+                    "en": "Answering \"How's onboarding going?\" & joining team lunch",
+                    "ja": "はい、ぜひチームランチに参加したいです！ありがとうございます！",
+                    "ne": "हजुर, म टिम लन्चमा अवश्य आउँछु - धन्यवाद!",
+                    "zh": "好呀，我很乐意参加团队聚餐 - 谢谢！",
+                    "ko": "네, 팀 점심에 꼭 갈게요 - 감사합니다!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Adding \"in a good way\" shows you're energized rather than stressed when everything feels new.",
+                "ja": "「いい意味で！（in a good way）」と添えるだけで、情報量の多さに前向きにワクワクしていることが伝わります。",
+                "ne": "\"In a good way\" थप्दा नयाँ जानकारीको चापले आत्तिएको नभई उत्साहित भएको झल्किन्छ।",
+                "zh": "加上一句 “in a good way”，既坦诚信息量大又显得干劲十足。",
+                "ko": "'in a good way'를 덧붙이면 벅차기보다 배우는 재미가 크다는 긍정적인 인상을 줘요."
+              }
+            },
+            {
+              "id": "l87-cl-3",
+              "situation": {
+                "en": "Using first names naturally with managers & directors",
+                "ja": "上司にも最初からファーストネームで気軽に話しかける",
+                "ne": "म्यानेजर र डाइरेक्टरलाई पहिलो नामले सहजै बोलाउँदा",
+                "zh": "与主管及高层直呼其名地自然沟通",
+                "ko": "매니저와도 격식 없이 이름으로 편하게 소통하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Manager says",
+                "ja": "上司のひとこと",
+                "ne": "म्यानेजरले भन्दा",
+                "zh": "主管说",
+                "ko": "매니저 말"
+              },
+              "replyRole": {
+                "en": "First-name tone",
+                "ja": "自然な呼びかけ",
+                "ne": "सहज सम्बोधन",
+                "zh": "自然直呼其名",
+                "ko": "편한 이름 호칭"
+              },
+              "prompts": [
+                {
+                  "id": "l87-p-4",
+                  "en": "Everyone's on a first-name basis here - please just call me Jordan!",
+                  "spokenText": "Everyone's on a first-name basis here - please just call me Jordan!",
+                  "meaning": {
+                    "en": "Using first names naturally with managers & directors",
+                    "ja": "ここはみんなファーストネームで呼び合っているので、遠慮なくジョーダンと呼んでね！",
+                    "ne": "यहाँ सबैजना नामैले बोलाउँछन् - मलाई सिधै जोर्डन भन्नुस् है!",
+                    "zh": "我们这里大家都直呼名字 - 叫我 Jordan 就行！",
+                    "ko": "여기선 다들 이름으로 부르니까 편하게 그냥 조던이라고 불러요!"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l87-r-7",
+                  "en": "Got it - thanks, Jordan!",
+                  "spokenText": "Got it - thanks, Jordan!",
+                  "tag": {
+                    "en": "Switch right away",
+                    "ja": "すぐ名前で呼ぶ",
+                    "ne": "तुरुन्तै नाम लिने",
+                    "zh": "顺口改称呼",
+                    "ko": "바로 이름 부르기"
+                  },
+                  "meaning": {
+                    "en": "Using first names naturally with managers & directors",
+                    "ja": "わかりました、ありがとうございます、ジョーダン！",
+                    "ne": "बुझेँ - धन्यवाद, जोर्डन!",
+                    "zh": "明白了 - 谢谢你，Jordan！",
+                    "ko": "네, 알겠습니다. 고마워요, 조던!"
+                  }
+                },
+                {
+                  "id": "l87-r-8",
+                  "en": "Hey Jordan, do you have two minutes for a quick setup question?",
+                  "spokenText": "Hey Jordan, do you have two minutes for a quick setup question?",
+                  "tag": {
+                    "en": "Time-boxed ask",
+                    "ja": "2分だけ質問",
+                    "ne": "छोटो समय माग्दा",
+                    "zh": "直呼加限时提问",
+                    "ko": "호칭 + 2분 요청"
+                  },
+                  "meaning": {
+                    "en": "Using first names naturally with managers & directors",
+                    "ja": "こんにちはジョーダン、初期設定について1つ確認したいのですが、2分ほどお時間よろしいですか？",
+                    "ne": "हे जोर्डन, सेटअपसम्बन्धी एउटा छोटो प्रश्नका लागि दुई मिनेट समय छ कि?",
+                    "zh": "嗨 Jordan，关于环境配置有个小问题，方便抽两分钟问一下吗？",
+                    "ko": "안녕하세요 조던, 초기 세팅 관련해서 짧게 여쭤볼 게 있는데 2분 정도 시간 괜찮으실까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Managers and executives usually go by first names from Day One - drop \"Sir\" or \"Boss\" and say their first name right away.",
+                "ja": "上司や役員も初日からファーストネームで呼び合うのが一般的です。\"Sir\" や \"Boss\" は避けて、その場で名前を呼びましょう。",
+                "ne": "सामान्य अफिसमा म्यानेजरलाई पनि पहिलो दिनदेखि नै नामैले बोलाइन्छ; \"Sir\" वा \"Boss\" भन्नुको साटो तुरुन्तै नाम लिनुहोस्।",
+                "zh": "一般职场从入职第一天起对主管和高管都直呼名字，别叫 “Sir” 或 “Boss”，顺口直接叫名字最自然。",
+                "ko": "직장에서는 매니저와 임원도 첫날부터 이름으로 부르니 'Sir'나 'Boss' 대신 바로 이름을 불러 보세요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l87-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Monday Morning Kickoff: Mei's First Standup",
+            "ja": "月曜朝の顔合わせ：メイの初スタンドアップ",
+            "ne": "सोमबार बिहानको भेट: मेईको पहिलो स्ट्यान्डअप",
+            "zh": "周一晨会开场：梅的首次团队站会",
+            "ko": "월요일 아침 첫 미팅: 메이의 첫 스탠드업"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Monday at 9:30 AM on Mei's very first day. Her manager Jordan invites her to give a quick intro at standup and tells her everyone goes by first names.",
+            "ja": "メイの入社初日、月曜の朝9時半。マネージャーのジョーダンが朝のスタンドアップでメイに自己紹介を促し、ここは全員ファーストネーム呼びだと伝えます。",
+            "ne": "मेईको नयाँ जागिरको पहिलो दिन, सोमबार बिहान ९:३० बजे। म्यानेजर जोर्डनले उनलाई स्ट्यान्डअपमा छोटो परिचय दिन लगाउँछन् र यहाँ सबैले नामैले बोलाउने बताउँछन्।",
+            "zh": "周一上午九点半，梅入职的第一天。主管乔丹在每日站会上邀请梅简单自我介绍，并告诉她大家平时都直呼其名。",
+            "ko": "메이의 입사 첫날 월요일 오전 9시 30분. 매니저 조던은 스탠드업에서 메이에게 짧은 자기소개를 부탁하며 모두 이름으로 편하게 부른다고 말해 줍니다."
+          },
+          "turns": [
+            {
+              "id": "l87-c1-t1",
+              "who": "Jordan",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Welcome aboard, Mei! Want to give a quick intro?",
+              "spokenText": "Welcome aboard, Mei! Want to give a quick intro?",
+              "highlights": [],
+              "meaning": {
+                "en": "Welcome aboard, Mei! Want to give a quick intro?",
+                "ja": "ようこそ、メイ！みんなに軽く自己紹介してくれるかな？",
+                "ne": "स्वागत छ, मेई! छोटो परिचय दिन चाहनुहुन्छ?",
+                "zh": "欢迎加入，Mei！来给大家简单做个自我介绍吧？",
+                "ko": "환영해요, 메이! 팀원들에게 짧게 인사해 줄래요?"
+              }
+            },
+            {
+              "id": "l87-c1-t2",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey everyone, I'm Mei! I'll be leading checkout research here.",
+              "spokenText": "Hey everyone, I'm Mei! I'll be leading checkout research here.",
+              "highlights": [
+                "Hey everyone, I'm Mei! I'll be leading checkout research here."
+              ],
+              "meaning": {
+                "en": "Hey everyone, I'm Mei! I'll be leading checkout research here.",
+                "ja": "みなさんこんにちは、メイです！決済まわりのリサーチを担当します。",
+                "ne": "सबैलाई नमस्ते, म मेई! म यहाँ चेकआउट रिसर्च हेर्नेछु।",
+                "zh": "大家好，我是 Mei！接下来会负责这里的结账体验调研。",
+                "ko": "안녕하세요 여러분, 메이에요! 이곳에서 결제 리서치를 맡게 됐습니다."
+              }
+            },
+            {
+              "id": "l87-c1-t3",
+              "who": "Jordan",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Awesome! How's onboarding going so far? And call me Jordan!",
+              "spokenText": "Awesome! How's onboarding going so far? And call me Jordan!",
+              "highlights": [
+                "onboarding"
+              ],
+              "meaning": {
+                "en": "Awesome! How's onboarding going so far? And call me Jordan!",
+                "ja": "よろしくね！ここまでのオンボーディングはどう？あと気軽にジョーダンって呼んでね！",
+                "ne": "बढिया! अनबोर्डिङ कस्तो चल्दै छ त? अनि मलाई जोर्डन मात्र भन्नुस् है!",
+                "zh": "太棒了！入职引导目前还顺利吗？直接叫我 Jordan 就行！",
+                "ko": "좋아요! 온보딩은 지금까지 어때요? 그리고 편하게 조던이라고 불러요!"
+              }
+            },
+            {
+              "id": "l87-c1-t4",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Thanks, Jordan! Drinking from a firehose a bit, in a good way!",
+              "spokenText": "Thanks, Jordan! Drinking from a firehose a bit, in a good way!",
+              "highlights": [
+                "Drinking from a firehose a bit, in a good way!"
+              ],
+              "meaning": {
+                "en": "Thanks, Jordan! Drinking from a firehose a bit, in a good way!",
+                "ja": "ありがとうございます、ジョーダン！いい意味で一気に吸収しているところです！",
+                "ne": "धन्यवाद, जोर्डन! राम्रो अर्थमा एकैचोटि थुप्रै नयाँ कुरा सिक्दै छु!",
+                "zh": "谢谢你，Jordan！信息量很大，不过是很充实的那种！",
+                "ko": "고마워요, 조던! 좋은 의미로 정신없이 배우는 중이에요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Getting Access & Finding the Right Point Person",
+        "ja": "ツール権限の申請と業務ごとの窓口担当を確認する",
+        "ne": "टुलको एक्सेस लिने र सही सम्पर्क व्यक्ति चिन्ने",
+        "zh": "开通工具权限与确认各业务对接人",
+        "ko": "계정 권한 요청과 업무별 담당 창구 확인하기"
+      },
+      "shortTitle": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "lead": {
+        "en": "Pick up your badge, get missing tools unlocked fast with an IT ticket, check the handbook or org chart, and book intro chats.",
+        "ja": "入館証の受け取りやITチケットでの権限解除、ハンドブックや組織図の場所、挨拶ミーティングの打診まで自分から動いて確認しましょう。",
+        "ne": "ब्याज लिन, आईटी टिकटबाट टुल खोल्न, ह्यान्डबुक र संगठन चार्ट हेर्न अनि चिनजान मिटिङ राख्न सक्रिय बनौँ।",
+        "zh": "领好门禁工牌，用 IT 工单迅速开通工具权限，问清手册与组织架构图位置，并主动约同事破冰短聊。",
+        "ko": "사원증 수령부터 IT 티켓 권한 신청, 핸드북·조직도 확인, 15분 인사 미팅 요청까지 능동적으로 챙겨 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Checking in with an onboarding buddy to unlock shared folders and learn who owns billing questions.",
+        "ja": "オンボーディング担当の先輩に、共有ドライブの申請方法や請求まわりの担当者を聞く場面です。",
+        "ne": "अनबोर्डिङ साथीसँग सेयर्ड फोल्डर खोल्ने तरिका र बिलिङको मुख्य व्यक्तिबारे बुझ्दै।",
+        "zh": "向入职导师请教如何申请共享网盘权限，并打听账单模块的对接负责人。",
+        "ko": "온보딩 버디에게 공유 폴더 권한 신청법과 결제 파트 담당자를 물어보는 장면이에요."
+      },
+      "phraseSeed": 873,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l87-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l87-cl-4",
+              "situation": {
+                "en": "Sorting out your badge, handbook & IT ticket access",
+                "ja": "入館証・ハンドブックの場所やITチケットでの権限解除を聞く",
+                "ne": "प्रवेश कार्ड, ह्यान्डबुक र आईटी टिकटमार्फत एक्सेस सोध्दा",
+                "zh": "办妥门禁工牌、查找员工手册并提 IT 工单开通权限",
+                "ko": "사원증, 핸드북 위치와 IT 티켓 권한 신청 방법 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你主动问",
+                "ko": "내가 묻기"
+              },
+              "replyRole": {
+                "en": "Buddy replies",
+                "ja": "先輩の答え",
+                "ne": "साथीको जवाफ",
+                "zh": "导师指路",
+                "ko": "버디 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l87-p-5",
+                  "en": "Where do I grab my building badge and find the handbook?",
+                  "spokenText": "Where do I grab my building badge and find the handbook?",
+                  "tag": {
+                    "en": "Day-1 basics",
+                    "ja": "初日の基本",
+                    "ne": "सुरुवाती कुरा",
+                    "zh": "入职基础",
+                    "ko": "첫날 기본"
+                  },
+                  "meaning": {
+                    "en": "Sorting out your badge, handbook & IT ticket access",
+                    "ja": "ビルの入館証はどこでもらえて、社員ハンドブックはどこにありますか？",
+                    "ne": "बिल्डिङ ब्याज कहाँबाट लिने अनि ह्यान्डबुक कहाँ भेटिन्छ नि?",
+                    "zh": "请问大楼工牌去哪里领，员工手册在哪里找？",
+                    "ko": "건물 출입증은 어디서 받고 핸드북은 어디서 볼 수 있나요?"
+                  }
+                },
+                {
+                  "id": "l87-p-6",
+                  "en": "I'm waiting on shared drive access - should I put in an IT ticket?",
+                  "spokenText": "I'm waiting on shared drive access - should I put in an I T ticket?",
+                  "tag": {
+                    "en": "Unlock tools",
+                    "ja": "権限解除",
+                    "ne": "एक्सेस खोल्न",
+                    "zh": "开通权限",
+                    "ko": "권한 요청"
+                  },
+                  "meaning": {
+                    "en": "Sorting out your badge, handbook & IT ticket access",
+                    "ja": "共有ドライブのアクセス権を待っているのですが、ITチケットを出した方がよいですか？",
+                    "ne": "सेयर्ड ड्राइभको एक्सेस बाँकी नै छ - के मैले आईटी टिकट हालूँ?",
+                    "zh": "我还在等共享网盘权限 - 需要我提一个 IT 工单吗？",
+                    "ko": "공유 드라이브 접근 권한을 기다리는 중인데, IT 티켓을 올리면 될까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l87-r-9",
+                  "en": "Front desk has your badge, and the handbook is pinned in Slack!",
+                  "spokenText": "Front desk has your badge, and the handbook is pinned in Slack!",
+                  "meaning": {
+                    "en": "Sorting out your badge, handbook & IT ticket access",
+                    "ja": "入館証は受付に置いてあって、ハンドブックはSlackにピン留めしてあるよ！",
+                    "ne": "रिसेप्सनमा तपाईंको ब्याज छ, अनि ह्यान्डबुक स्ल्याकमा पिन गरिएको छ!",
+                    "zh": "工牌在前台领，员工手册置顶在 Slack 频道里！",
+                    "ko": "출입증은 안내 데스크에 있고, 핸드북은 슬랙에 고정되어 있어요!"
+                  }
+                },
+                {
+                  "id": "l87-r-10",
+                  "en": "Yep, put in an IT ticket - they usually unlock drives in minutes.",
+                  "spokenText": "Yep, put in an I T ticket - they usually unlock drives in minutes.",
+                  "meaning": {
+                    "en": "Sorting out your badge, handbook & IT ticket access",
+                    "ja": "うん、ITチケットを出してみて。数分で開けてくれるよ。",
+                    "ne": "अँ, आईटी टिकट हाल्नुस् - उनीहरूले केही मिनेटमै खोलिदिन्छन्।",
+                    "zh": "对，提个 IT 工单就行 - 他们通常几分钟就帮你开通了。",
+                    "ko": "네, IT 티켓 올리시면 보통 몇 분 안에 바로 열어 줄 거예요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking \"Should I put in an IT ticket, or can someone add me?\" gets missing tools unblocked in minutes.",
+                "ja": "「ITチケットかチームの招待か」と具体的に聞くと、待って時間を無駄にせず即解決できます。",
+                "ne": "\"आईटी टिकट हालौँ कि कसैले थपिदिन मिल्छ?\" भनी सोध्दा खाली हात कुरिरहनुपर्दैन।",
+                "zh": "主动问“提 IT 工单还是组里直接拉我”，几分钟就能打通权限不耽误事。",
+                "ko": "'IT 티켓을 올릴지 팀원이 초대해 줄 수 있는지' 콕 집어 물으면 헛수고 없이 바로 해결돼요."
+              }
+            },
+            {
+              "id": "l87-cl-5",
+              "situation": {
+                "en": "Finding the right point person & checking the org chart",
+                "ja": "各業務の窓口担当（point person）と組織図を確認する",
+                "ne": "सही सम्पर्क व्यक्ति र संगठन चार्टबारे सोधपुछ गर्दा",
+                "zh": "找准各模块对接人与查看组织架构图",
+                "ko": "업무별 담당 창구(포인트 퍼슨)와 조직도 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको सोधपुछ",
+                "zh": "你打听",
+                "ko": "확인 질문"
+              },
+              "replyRole": {
+                "en": "Buddy replies",
+                "ja": "先輩の答え",
+                "ne": "साथीको जवाफ",
+                "zh": "导师回应",
+                "ko": "버디 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l87-p-7",
+                  "en": "Who's the best point person to talk to if I have questions about billing?",
+                  "spokenText": "Who's the best point person to talk to if I have questions about billing?",
+                  "tag": {
+                    "en": "Find owner",
+                    "ja": "担当者確認",
+                    "ne": "मुख्य व्यक्ति",
+                    "zh": "找对接人",
+                    "ko": "담당자 찾기"
+                  },
+                  "meaning": {
+                    "en": "Finding the right point person & checking the org chart",
+                    "ja": "請求まわりで質問があるときは、どなたに伺うのが一番良いでしょうか？",
+                    "ne": "बिलिङसम्बन्धी केही प्रश्न परेमा कुरा गर्न सबैभन्दा उपयुक्त व्यक्ति को हुनुहुन्छ?",
+                    "zh": "如果我有账单结算方面的问题，找哪位对接人请教最合适？",
+                    "ko": "청구·결제 관련해서 궁금한 점이 생기면 어느 담당자분께 여쭤보는 게 가장 좋을까요?"
+                  }
+                },
+                {
+                  "id": "l87-p-8",
+                  "en": "Is there an org chart I can look at to learn who's on each team?",
+                  "spokenText": "Is there an org chart I can look at to learn who's on each team?",
+                  "tag": {
+                    "en": "Team map",
+                    "ja": "組織図を見る",
+                    "ne": "संगठन चार्ट",
+                    "zh": "看组织图",
+                    "ko": "조직도 문의"
+                  },
+                  "meaning": {
+                    "en": "Finding the right point person & checking the org chart",
+                    "ja": "どのチームに誰がいるか把握できる組織図はありますか？",
+                    "ne": "कुन टिममा को छ भनी हेर्न मिल्ने संगठन चार्ट छ होला?",
+                    "zh": "有没有公司组织架构图可以让我了解一下各团队成员？",
+                    "ko": "어느 팀에 누가 있는지 볼 수 있는 조직도가 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l87-r-11",
+                  "en": "Leo is our billing point person - just message him anytime!",
+                  "spokenText": "Leo is our billing point person - just message him anytime!",
+                  "meaning": {
+                    "en": "Finding the right point person & checking the org chart",
+                    "ja": "請求の窓口担当はレオだよ。いつでも気軽にチャットしてみて！",
+                    "ne": "बिलिङको मुख्य व्यक्ति लियो हुन् - उनलाई जतिखेर म्यासेज गर्दा नि हुन्छ!",
+                    "zh": "Leo 是我们账单块的对接人 - 随时给他发消息就行！",
+                    "ko": "결제 쪽 포인트 퍼슨은 레오예요. 언제든 편하게 메시지 보내 보세요!"
+                  }
+                },
+                {
+                  "id": "l87-r-12",
+                  "en": "Sure, I'll link the org chart and cover it in our afternoon huddle.",
+                  "spokenText": "Sure, I'll link the org chart and cover it in our afternoon huddle.",
+                  "meaning": {
+                    "en": "Finding the right point person & checking the org chart",
+                    "ja": "もちろん、組織図のリンクを送っておくね。午後の短いミーティングでも説明するよ。",
+                    "ne": "हुन्छ, म संगठन चार्टको लिंक पठाउँछु र दिउँसोको हडलमा त्यसबारे बताउँछु।",
+                    "zh": "没问题，我把组织架构图链接发你，下午碰头会再顺便给你过一遍。",
+                    "ko": "네, 조직도 링크 보내 드리고 오후 허들 때 같이 짚어 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Identifies the exact go-to teammate and team map without bothering the whole channel.",
+                "ja": "チーム全体に何度も質問する代わりに、組織図と窓口担当を押さえればピンポイントで解決できます。",
+                "ne": "पूरै समूहलाई डिस्टर्ब नगरी संगठन चार्ट र सही सम्पर्क व्यक्ति पत्ता लगाउन सघाउँछ।",
+                "zh": "摸清组织架构图和具体对接人，不用在群里盲目打扰所有人。",
+                "ko": "조직도와 담당 창구를 미리 알아 두면 전체 채널에 일일이 묻지 않고 바로 해결할 수 있어요."
+              }
+            },
+            {
+              "id": "l87-cl-6",
+              "situation": {
+                "en": "Checking communication norms & booking Week-1 intro chats",
+                "ja": "チームの連絡ルールを確認し、15分の顔合わせを打診する",
+                "ne": "टिमको संवाद शैली बुझ्दै १५ मिनेटको चिनजान समय माग्दा",
+                "zh": "了解团队沟通习惯并约同事 15 分钟破冰短聊",
+                "ko": "팀 소통 방식 확인과 첫 주 15분 인사 미팅 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You reach out",
+                "ja": "あなたの声がけ",
+                "ne": "तपाईंको पहल",
+                "zh": "你主动沟通",
+                "ko": "내가 먼저 말하기"
+              },
+              "replyRole": {
+                "en": "Peer replies",
+                "ja": "同僚の返事",
+                "ne": "सहकर्मीको जवाफ",
+                "zh": "同事回应",
+                "ko": "동료 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l87-p-9",
+                  "en": "Do people prefer quick messages or short calls for fast questions?",
+                  "spokenText": "Do people prefer quick messages or short calls for fast questions?",
+                  "tag": {
+                    "en": "Team norms",
+                    "ja": "連絡ルール",
+                    "ne": "सञ्चार चलन",
+                    "zh": "沟通偏好",
+                    "ko": "소통 방식"
+                  },
+                  "meaning": {
+                    "en": "Checking communication norms & booking Week-1 intro chats",
+                    "ja": "ちょっとした質問は、チャットと短い通話のどちらが好まれますか？",
+                    "ne": "छिटो सोधपुछका लागि यहाँ म्यासेज कि छोटो कल बढी रुचाइन्छ?",
+                    "zh": "平时问简短问题，大家更习惯发消息还是打个短电话？",
+                    "ko": "간단한 질문은 메신저랑 짧은 통화 중 어떤 걸 더 선호하시나요?"
+                  }
+                },
+                {
+                  "id": "l87-p-10",
+                  "en": "Would you be down for a quick 15-minute intro chat this week?",
+                  "spokenText": "Would you be down for a quick fifteen-minute intro chat this week?",
+                  "tag": {
+                    "en": "15-min chat",
+                    "ja": "15分顔合わせ",
+                    "ne": "चिनजान समय",
+                    "zh": "约15分钟短聊",
+                    "ko": "15분 인사 미팅"
+                  },
+                  "meaning": {
+                    "en": "Checking communication norms & booking Week-1 intro chats",
+                    "ja": "今週どこかで15分ほど、ご挨拶のお時間をいただけますか？",
+                    "ne": "यो हप्ता १५ मिनेट जति छोटो चिनजान कुराकानी गर्न मिल्छ कि?",
+                    "zh": "不知这周你方便抽 15 分钟简单认识聊聊吗？",
+                    "ko": "이번 주에 15분 정도 가볍게 인사 나누는 시간 괜찮으실까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l87-r-13",
+                  "en": "Quick messages are best for small stuff, or bring it to morning standup.",
+                  "spokenText": "Quick messages are best for small stuff, or bring it to morning standup.",
+                  "meaning": {
+                    "en": "Checking communication norms & booking Week-1 intro chats",
+                    "ja": "細かいことはチャットが一番いいよ。朝のスタンドアップで出してもOK！",
+                    "ne": "साना कुराका लागि छोटो म्यासेज नै ठीक छ, वा बिहानको स्ट्यान्डअपमा राख्नुस्।",
+                    "zh": "小问题直接发消息最方便，或者早上站会顺口提一下也行。",
+                    "ko": "가벼운 건 메신저가 제일 편하고, 아침 스탠드업 때 말씀하셔도 좋아요."
+                  }
+                },
+                {
+                  "id": "l87-r-14",
+                  "en": "For sure! Put time on my calendar, and feel free to shadow my afternoon sync.",
+                  "spokenText": "For sure! Put time on my calendar, and feel free to shadow my afternoon sync.",
+                  "meaning": {
+                    "en": "Checking communication norms & booking Week-1 intro chats",
+                    "ja": "ぜひぜひ！カレンダーに予定を入れて、午後の定例にも自由に見学に入ってね。",
+                    "ne": "अवश्य! मेरो क्यालेन्डरमा समय राख्नुस्, अनि दिउँसोको मिटिङ पनि हेर्न आउनुस् है।",
+                    "zh": "当然没问题！你直接在我日历上约时间，下午的同步会也欢迎来旁听。",
+                    "ko": "그럼요! 제 캘린더에 시간 잡으시고, 오후 미팅도 편하게 참관해 보세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Checking unwritten norms prevents over-formal emails, and 15-minute intro chats build warmth before you ever need a favor.",
+                "ja": "連絡の暗黙ルールを聞くと堅苦しいメールを避けられ、15分の顔合わせで先に信頼関係を作っておけます。",
+                "ne": "सञ्चार चलन बुझ्दा अनावश्यक औपचारिक इमेल जोगिन्छ, र १५ मिनेटको चिनजानले पछि सहकार्य सहज बनाउँछ।",
+                "zh": "先摸清沟通习惯免得发太生分的长邮件，约个 15 分钟短聊更能提前攒好人缘。",
+                "ko": "팀의 소통 방식을 미리 묻고 15분 인사 미팅을 챙기면 협업 요청 전부터 든든한 관계를 쌓을 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l87-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Right After Standup: Mei Checks In with Sam",
+            "ja": "朝会の直後：メイがサポート役のサムに確認する",
+            "ne": "स्ट्यान्डअपलगत्तै: मेईले सामसँग सेटअप बुझ्दा",
+            "zh": "站会刚结束：梅向入职导师山姆核对权限",
+            "ko": "스탠드업 직후: 메이가 샘에게 세팅 물어보기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Right after morning standup, before heading to team lunch. Mei stops by her onboarding buddy Sam's desk to unlock shared drive access and learn who handles billing.",
+            "ja": "朝のスタンドアップ直後、チームランチへ向かう前のひととき。メイはオンボーディング担当のサムのデスクを訪ね、共有ドライブの申請方法と請求まわりの担当者を聞きます。",
+            "ne": "बिहानको स्ट्यान्डअप सकिनेबित्तिकै, टिम लन्चअघि। मेई आफ्नो अनबोर्डिङ साथी सामको डेस्कमा गएर सेयर्ड ड्राइभ खोल्ने तरिका र बिलिङ हेर्ने मुख्य व्यक्तिबारे सोध्छिन्।",
+            "zh": "早间站会刚散会、去吃团队午餐前。梅走到入职导师山姆的工位旁，请教如何申请共享网盘权限以及账单结算找谁对接。",
+            "ko": "아침 스탠드업이 끝난 직후 팀 점심에 가기 전. 메이는 온보딩 버디 샘의 자리로 가서 공유 드라이브 권한 신청법과 결제 담당자를 물어봅니다."
+          },
+          "turns": [
+            {
+              "id": "l87-c2-t1",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey! Should I put in an IT ticket for shared drive access?",
+              "spokenText": "Hey! Should I put in an I T ticket for shared drive access?",
+              "highlights": [
+                "Should I put in an IT ticket"
+              ],
+              "meaning": {
+                "en": "Hey! Should I put in an IT ticket for shared drive access?",
+                "ja": "こんにちは！共有ドライブの権限はITチケットを出せばいいですか？",
+                "ne": "हे! सेयर्ड ड्राइभको एक्सेसका लागि मैले आईटी टिकट हालौँ?",
+                "zh": "嗨！共享网盘权限需要我提个 IT 工单吗？",
+                "ko": "안녕하세요! 공유 드라이브 권한은 IT 티켓으로 신청하면 될까요?"
+              }
+            },
+            {
+              "id": "l87-c2-t2",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yep, an IT ticket is fastest! Need anything else unlocked?",
+              "spokenText": "Yep, an I T ticket is fastest! Need anything else unlocked?",
+              "highlights": [
+                "IT ticket"
+              ],
+              "meaning": {
+                "en": "Yep, an IT ticket is fastest! Need anything else unlocked?",
+                "ja": "うん、ITチケットが一番早いよ！ほかに開けたいツールはある？",
+                "ne": "अँ, आईटी टिकट नै सबैभन्दा छिटो हुन्छ! अरू केही खोल्न बाँकी छ?",
+                "zh": "对，提 IT 工单最快！还有其他要开通的吗？",
+                "ko": "네, IT 티켓이 제일 빨라요! 다른 건 더 풀어야 할 거 없어요?"
+              }
+            },
+            {
+              "id": "l87-c2-t3",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Who's the best point person to talk to about billing?",
+              "spokenText": "Who's the best point person to talk to about billing?",
+              "highlights": [
+                "Who's the best point person to talk to"
+              ],
+              "meaning": {
+                "en": "Who's the best point person to talk to about billing?",
+                "ja": "請求まわりについて聞きたいときは、どなたに伺うのが一番いいですか？",
+                "ne": "बिलिङबारे बुझ्नुपरे कुरा गर्ने मुख्य व्यक्ति को हुनुहुन्छ नि?",
+                "zh": "如果想请教账单结算方面的问题，找哪位对接人最合适？",
+                "ko": "청구·결제 쪽은 어느 담당자분께 여쭤보는 게 제일 좋을까요?"
+              }
+            },
+            {
+              "id": "l87-c2-t4",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Leo is our billing point person - just message him anytime!",
+              "spokenText": "Leo is our billing point person - just message him anytime!",
+              "highlights": [
+                "point person"
+              ],
+              "meaning": {
+                "en": "Leo is our billing point person - just message him anytime!",
+                "ja": "請求の窓口担当はレオだよ。いつでも気軽にチャットしてみて！",
+                "ne": "बिलिङको मुख्य व्यक्ति लियो हुन् - उनलाई जतिखेर म्यासेज गर्दा नि हुन्छ!",
+                "zh": "Leo 是我们账单块的对接人 - 随时给他发消息就行！",
+                "ko": "결제 쪽 포인트 퍼슨은 레오예요. 언제든 편하게 메시지 보내 보세요!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l87-vp-1",
+      "en": "My first week is mostly HR sessions and team onboarding.",
+      "spokenText": "My first week is mostly HR sessions and team onboarding.",
+      "practiceKind": "vocab",
+      "vocabWord": "onboarding",
+      "vocabWordSpoken": "onboarding",
+      "vocabShortGloss": {
+        "ja": "導入・受入研修",
+        "ne": "अनबोर्डिङ",
+        "zh": "入职引导",
+        "ko": "온보딩"
+      },
+      "vocabMeaningEn": "your first days or weeks of account setup, training, and meeting teammates",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "onboarding",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Day-One & Team Words",
+        "ja": "初週・チーム単語",
+        "ne": "पहिलो हप्ताका शब्द",
+        "zh": "首周与团队词",
+        "ko": "첫 주 · 팀 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: onboarding",
+        "ja": "重要単語：onboarding",
+        "ne": "मुख्य शब्द: onboarding",
+        "zh": "核心词汇：onboarding",
+        "ko": "핵심 단어: onboarding"
+      },
+      "meaning": {
+        "en": "your first days or weeks of account setup, training, and meeting teammates",
+        "ja": "アカウント設定や研修、チームメンバーとの顔合わせを行う入社直後の導入期間",
+        "ne": "नयाँ जागिरको सुरुवाती दिनमा हुने अकाउन्ट सेटअप, तालिम र चिनजान प्रक्रिया",
+        "zh": "入职初期进行账号配置、业务培训与认识新同事的新人引导期",
+        "ko": "입사 직후 계정 설정, 교육, 팀원 인사를 진행하며 적응하는 기간"
+      },
+      "scene": "office-desk",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-vp-2",
+      "en": "Put in an IT ticket if your VPN login fails.",
+      "spokenText": "Put in an IT ticket if your VPN login fails.",
+      "practiceKind": "vocab",
+      "vocabWord": "IT ticket",
+      "vocabWordSpoken": "I T ticket",
+      "vocabShortGloss": {
+        "ja": "IT依頼チケット",
+        "ne": "आईटी टिकट",
+        "zh": "IT 工单",
+        "ko": "IT 티켓"
+      },
+      "vocabMeaningEn": "a quick help-desk request to unlock software, logins, or laptop equipment",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "Put in an IT ticket",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Day-One & Team Words",
+        "ja": "初週・チーム単語",
+        "ne": "पहिलो हप्ताका शब्द",
+        "zh": "首周与团队词",
+        "ko": "첫 주 · 팀 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: IT ticket",
+        "ja": "重要単語：IT ticket",
+        "ne": "मुख्य शब्द: IT ticket",
+        "zh": "核心词汇：IT ticket",
+        "ko": "핵심 단어: IT ticket"
+      },
+      "meaning": {
+        "en": "a quick help-desk request to unlock software, logins, or laptop equipment",
+        "ja": "ソフトの権限解除やログイン不具合、PC機器の手配をヘルプデスクへ依頼する申請",
+        "ne": "सफ्टवेयर एक्सेस, लगइन वा ल्यापटप सहयोग माग्न हेल्प-डेस्कमा पठाइने अनुरोध",
+        "zh": "向技术支持台提交的软件开通、登录故障或设备申请工单",
+        "ko": "소프트웨어 권한 해제나 로그인, 장비 지원을 기술지원팀에 요청하는 접수 건"
+      },
+      "scene": "office-desk",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-vp-3",
+      "en": "Don't forget to pick up your building badge at reception.",
+      "spokenText": "Don't forget to pick up your building badge at reception.",
+      "practiceKind": "vocab",
+      "vocabWord": "badge",
+      "vocabWordSpoken": "badge",
+      "vocabShortGloss": {
+        "ja": "社員証・入館証",
+        "ne": "प्रवेश कार्ड",
+        "zh": "工牌/门禁卡",
+        "ko": "사원증(출입증)"
+      },
+      "vocabMeaningEn": "your office ID card used to tap into the building, elevators, or floor doors",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "badge",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Day-One & Team Words",
+        "ja": "初週・チーム単語",
+        "ne": "पहिलो हप्ताका शब्द",
+        "zh": "首周与团队词",
+        "ko": "첫 주 · 팀 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: badge",
+        "ja": "重要単語：badge",
+        "ne": "मुख्य शब्द: badge",
+        "zh": "核心词汇：badge",
+        "ko": "핵심 단어: badge"
+      },
+      "meaning": {
+        "en": "your office ID card used to tap into the building, elevators, or floor doors",
+        "ja": "会社の入口やエレベーター、フロアのドアにかざして入る社員証・入館カード",
+        "ne": "अफिसको ढोका वा लिफ्ट खोल्न प्रयोग हुने परिचयपत्र कार्ड",
+        "zh": "进出办公楼大门、电梯或楼层门禁时刷的员工工牌",
+        "ko": "사무실 출입문이나 엘리베이터를 태그해 들어가는 사원증 겸 출입증"
+      },
+      "scene": "office-desk",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-vp-4",
+      "en": "You can check our holiday schedule in the employee handbook.",
+      "spokenText": "You can check our holiday schedule in the employee handbook.",
+      "practiceKind": "vocab",
+      "vocabWord": "handbook",
+      "vocabWordSpoken": "handbook",
+      "vocabShortGloss": {
+        "ja": "社員ハンドブック",
+        "ne": "कर्मचारी पुस्तिका",
+        "zh": "员工手册",
+        "ko": "사규 핸드북"
+      },
+      "vocabMeaningEn": "the company guide covering holidays, PTO, benefits, and workplace rules",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "handbook",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Day-One & Team Words",
+        "ja": "初週・チーム単語",
+        "ne": "पहिलो हप्ताका शब्द",
+        "zh": "首周与团队词",
+        "ko": "첫 주 · 팀 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: handbook",
+        "ja": "重要単語：handbook",
+        "ne": "मुख्य शब्द: handbook",
+        "zh": "核心词汇：handbook",
+        "ko": "핵심 단어: handbook"
+      },
+      "meaning": {
+        "en": "the company guide covering holidays, PTO, benefits, and workplace rules",
+        "ja": "祝日や有給休暇、福利厚生、職場のルールがまとめられた社内ハンドブック",
+        "ne": "बिदा, सुविधा र कार्यस्थल नियमहरू समेटिएको कम्पनीको निर्देशिका",
+        "zh": "汇总公司假期、带薪休假、福利与办公规范的员工指南",
+        "ko": "휴무일, 유급 휴가, 복리후생, 사내 규칙이 정리된 직원 안내서"
+      },
+      "scene": "office-desk",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-vp-5",
+      "en": "Check the org chart to see how each team connects.",
+      "spokenText": "Check the org chart to see how each team connects.",
+      "practiceKind": "vocab",
+      "vocabWord": "org chart",
+      "vocabWordSpoken": "org chart",
+      "vocabShortGloss": {
+        "ja": "組織図",
+        "ne": "संगठन चार्ट",
+        "zh": "组织架构图",
+        "ko": "조직도"
+      },
+      "vocabMeaningEn": "a visual map showing teams, managers, and who reports to whom",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "org chart",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Day-One & Team Words",
+        "ja": "初週・チーム単語",
+        "ne": "पहिलो हप्ताका शब्द",
+        "zh": "首周与团队词",
+        "ko": "첫 주 · 팀 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: org chart",
+        "ja": "重要単語：org chart",
+        "ne": "मुख्य शब्द: org chart",
+        "zh": "核心词汇：org chart",
+        "ko": "핵심 단어: org chart"
+      },
+      "meaning": {
+        "en": "a visual map showing teams, managers, and who reports to whom",
+        "ja": "どのチームに誰がいて、誰が誰にレポートしているかが一目でわかる組織図",
+        "ne": "कुन टिममा को छ र कसको रिपोर्टिङ कसलाई हुन्छ भनी देखाउने नक्सा",
+        "zh": "展示各部门团队结构与上下级汇报关系的组织架构图",
+        "ko": "팀 구성과 매니저, 보고 체계가 한눈에 들어오는 사내 조직도"
+      },
+      "scene": "office-desk",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-vp-6",
+      "en": "I'll shadow Sam on a couple of client calls today.",
+      "spokenText": "I'll shadow Sam on a couple of client calls today.",
+      "practiceKind": "vocab",
+      "vocabWord": "shadow",
+      "vocabWordSpoken": "shadow",
+      "vocabShortGloss": {
+        "ja": "同行して見学する",
+        "ne": "हेरेर सिक्नु",
+        "zh": "跟岗旁听",
+        "ko": "옆에서 참관하다"
+      },
+      "vocabMeaningEn": "to observe a teammate quietly on calls or tasks to learn how things run",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "shadow",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Day-One & Team Words",
+        "ja": "初週・チーム単語",
+        "ne": "पहिलो हप्ताका शब्द",
+        "zh": "首周与团队词",
+        "ko": "첫 주 · 팀 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: shadow",
+        "ja": "重要単語：shadow",
+        "ne": "मुख्य शब्द: shadow",
+        "zh": "核心词汇：shadow",
+        "ko": "핵심 단어: shadow"
+      },
+      "meaning": {
+        "en": "to observe a teammate quietly on calls or tasks to learn how things run",
+        "ja": "先輩の打ち合わせや対応に同席して、仕事の進め方を見て学ぶこと",
+        "ne": "काम सिक्ने क्रममा अनुभवी सहकर्मीको कल वा काम नजिकै बसेर हेर्नु",
+        "zh": "入职初期在资深同事旁听会议或跟岗观察，快速熟悉业务流程",
+        "ko": "선배 동료의 미팅이나 업무를 곁에서 지켜보며 실무 흐름을 익히는 것"
+      },
+      "scene": "office-desk",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-vp-7",
+      "en": "Everyone here is on a first-name basis, even the CEO.",
+      "spokenText": "Everyone here is on a first-name basis, even the CEO.",
+      "practiceKind": "vocab",
+      "vocabWord": "first-name basis",
+      "vocabWordSpoken": "first name basis",
+      "vocabShortGloss": {
+        "ja": "名前で呼び合う",
+        "ne": "नामैले बोलाउने चलन",
+        "zh": "直呼其名",
+        "ko": "이름 부르는 사이"
+      },
+      "vocabMeaningEn": "calling coworkers and managers informally by their first name instead of titles",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "first-name basis",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Day-One & Team Words",
+        "ja": "初週・チーム単語",
+        "ne": "पहिलो हप्ताका शब्द",
+        "zh": "首周与团队词",
+        "ko": "첫 주 · 팀 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: first-name basis",
+        "ja": "重要単語：first-name basis",
+        "ne": "मुख्य शब्द: first-name basis",
+        "zh": "核心词汇：first-name basis",
+        "ko": "핵심 단어: first-name basis"
+      },
+      "meaning": {
+        "en": "calling coworkers and managers informally by their first name instead of titles",
+        "ja": "役職や敬称をつけず、同僚とも上司とも下の名前（ファーストネーム）で呼び合う関係",
+        "ne": "पदीय उपाधि नजोडी सहकर्मी र म्यानेजरलाई सिधै पहिलो नामले बोलाउने चलन",
+        "zh": "同事与上下级之间不加敬称头衔、直接互称名字的轻松相处方式",
+        "ko": "직함이나 호칭을 붙이지 않고 동료와 매니저 모두 이름(퍼스트 네임)으로 부르는 분위기"
+      },
+      "scene": "office-desk",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-vp-8",
+      "en": "Let's hop on a quick five-minute huddle before noon.",
+      "spokenText": "Let's hop on a quick five-minute huddle before noon.",
+      "practiceKind": "vocab",
+      "vocabWord": "huddle",
+      "vocabWordSpoken": "huddle",
+      "vocabShortGloss": {
+        "ja": "短い打ち合わせ",
+        "ne": "छोटो भेला",
+        "zh": "简短碰头会",
+        "ko": "짧은 허들 미팅"
+      },
+      "vocabMeaningEn": "a quick, informal 5-to-15-minute team chat to sync up or solve an urgent snag",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "huddle",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Day-One & Team Words",
+        "ja": "初週・チーム単語",
+        "ne": "पहिलो हप्ताका शब्द",
+        "zh": "首周与团队词",
+        "ko": "첫 주 · 팀 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: huddle",
+        "ja": "重要単語：huddle",
+        "ne": "मुख्य शब्द: huddle",
+        "zh": "核心词汇：huddle",
+        "ko": "핵심 단어: huddle"
+      },
+      "meaning": {
+        "en": "a quick, informal 5-to-15-minute team chat to sync up or solve an urgent snag",
+        "ja": "予定の確認やちょっとした課題をさっとすり合わせる5〜15分の短い打ち合わせ",
+        "ne": "कुरा मिलाउन वा समस्या सुल्झाउन गरिने ५-१५ मिनेटको छरितो टिम छलफल",
+        "zh": "用于快速同步进度或解决卡点的 5 到 15 分钟短平快碰头会",
+        "ko": "빠르게 상황을 맞추거나 이슈를 해결하기 위해 갖는 5~15분짜리 짧은 즉석 미팅"
+      },
+      "scene": "office-desk",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-vp-9",
+      "en": "We share daily priorities at our 9:30 AM standup.",
+      "spokenText": "We share daily priorities at our 9:30 AM standup.",
+      "practiceKind": "vocab",
+      "vocabWord": "standup",
+      "vocabWordSpoken": "standup",
+      "vocabShortGloss": {
+        "ja": "朝の短い定例会",
+        "ne": "दैनिक छोटो बैठक",
+        "zh": "每日站会",
+        "ko": "데일리 스탠드업"
+      },
+      "vocabMeaningEn": "a short daily team check-in where everyone shares today's focus and blockers",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "standup",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Day-One & Team Words",
+        "ja": "初週・チーム単語",
+        "ne": "पहिलो हप्ताका शब्द",
+        "zh": "首周与团队词",
+        "ko": "첫 주 · 팀 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: standup",
+        "ja": "重要単語：standup",
+        "ne": "मुख्य शब्द: standup",
+        "zh": "核心词汇：standup",
+        "ko": "핵심 단어: standup"
+      },
+      "meaning": {
+        "en": "a short daily team check-in where everyone shares today's focus and blockers",
+        "ja": "各自の今日の予定や困りごとを1〜2分ずつ共有する毎日の短い朝会",
+        "ne": "आज के काम गर्ने र के अवरोध छ भनी सबैले पालैपालो बताउने दैनिक छोटो बैठक",
+        "zh": "每天定时召开、每人用一两分钟同步当日重点和卡点的团队短会",
+        "ko": "매일 짧게 모여 각자 오늘 할 일과 막힌 부분을 공유하는 일일 체크인 미팅"
+      },
+      "scene": "office-desk",
+      "seed": 95,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-vp-10",
+      "en": "Sam is our point person for client renewals.",
+      "spokenText": "Sam is our point person for client renewals.",
+      "practiceKind": "vocab",
+      "vocabWord": "point person",
+      "vocabWordSpoken": "point person",
+      "vocabShortGloss": {
+        "ja": "窓口担当者",
+        "ne": "मुख्य सम्पर्क व्यक्ति",
+        "zh": "主要对接人",
+        "ko": "담당 창구(포인트 퍼슨)"
+      },
+      "vocabMeaningEn": "the main go-to teammate responsible for a specific area or project",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "point person",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Day-One & Team Words",
+        "ja": "初週・チーム単語",
+        "ne": "पहिलो हप्ताका शब्द",
+        "zh": "首周与团队词",
+        "ko": "첫 주 · 팀 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: point person",
+        "ja": "重要単語：point person",
+        "ne": "मुख्य शब्द: point person",
+        "zh": "核心词汇：point person",
+        "ko": "핵심 단어: point person"
+      },
+      "meaning": {
+        "en": "the main go-to teammate responsible for a specific area or project",
+        "ja": "特定の業務やプロジェクトについて、真っ先に相談すべき中心担当者（窓口）",
+        "ne": "कुनै निश्चित क्षेत्र वा प्रोजेक्टको मुख्य जिम्मेवारी सम्हालेको सम्पर्क व्यक्ति",
+        "zh": "负责某一具体领域或项目、有问题最该找的主要对接人",
+        "ko": "특정 업무 영역이나 프로젝트를 전담해 가장 먼저 문의하면 되는 핵심 담당자"
+      },
+      "scene": "office-desk",
+      "seed": 96,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-vp-11",
+      "en": "We're having a welcome team lunch on Friday!",
+      "spokenText": "We're having a welcome team lunch on Friday!",
+      "practiceKind": "vocab",
+      "vocabWord": "team lunch",
+      "vocabWordSpoken": "team lunch",
+      "vocabShortGloss": {
+        "ja": "チームランチ",
+        "ne": "टिम लन्च",
+        "zh": "团队聚餐",
+        "ko": "팀 점심"
+      },
+      "vocabMeaningEn": "a casual midday meal with coworkers to welcome new hires or chat outside meetings",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "team lunch",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Day-One & Team Words",
+        "ja": "初週・チーム単語",
+        "ne": "पहिलो हप्ताका शब्द",
+        "zh": "首周与团队词",
+        "ko": "첫 주 · 팀 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: team lunch",
+        "ja": "重要単語：team lunch",
+        "ne": "मुख्य शब्द: team lunch",
+        "zh": "核心词汇：team lunch",
+        "ko": "핵심 단어: team lunch"
+      },
+      "meaning": {
+        "en": "a casual midday meal with coworkers to welcome new hires or chat outside meetings",
+        "ja": "新メンバーの歓迎や親睦を深めるためにチームのみんなで食べるカジュアルな昼食",
+        "ne": "नयाँ सहकर्मीको स्वागत गर्न वा गफगाफ गर्न टिमसँगै खाइने दिउँसोको खाना",
+        "zh": "同事们一起吃午饭、欢迎新人或轻松聊天拉近距离的聚餐",
+        "ko": "새 팀원을 환영하거나 편하게 친해지기 위해 팀원들과 함께하는 점심 식사"
+      },
+      "scene": "office-desk",
+      "seed": 97,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-p-1",
+      "en": "Welcome aboard, Mei! Want to give a quick intro at standup?",
+      "spokenText": "Welcome aboard, Mei! Want to give a quick intro at standup?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Hey everyone, I'm Mei! I'll be leading checkout research here.",
+        "spokenText": "Hey everyone, I'm Mei! I'll be leading checkout research here."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "contextCue": {
+        "en": "Giving a crisp 30-second intro at your first standup or huddle - Role focus plus one light hobby gives teammates an easy hook for small talk at team lunch.",
+        "ja": "最初の朝会やハドルで担当業務と軽い趣味を添えて自己紹介する（担当領域に好きなことを1つ添えると、同僚がチームランチなどで雑談の声をかけやすくなります。）",
+        "ne": "पहिलो स्ट्यान्डअप वा हडलमा काम र रुचि जोडेर छरितो परिचय दिँदा (भूमिकासँगै एउटा सानो रुचि बताउँदा टिम लन्चमा सहकर्मीहरूलाई गफ सुरु गर्न सजिलो हुन्छ।)",
+        "zh": "在首次站会或碰头会上用 30 秒做干脆利落的首日破冰（报出主责方向再加一个小爱好，给同事留出午饭闲聊的轻松话头。）",
+        "ko": "첫 스탠드업·허들에서 담당 업무와 취미로 30초 자기소개하기 (맡은 역할에 가벼운 취미를 하나 더하면 팀 점심 자리 등에서 동료들이 말 걸기 훨씬 편해져요.)"
+      },
+      "meaning": {
+        "en": "Giving a crisp 30-second intro at your first standup or huddle",
+        "ja": "ようこそ、メイ！朝会でみんなに軽く自己紹介してくれるかな？",
+        "ne": "स्वागत छ, मेई! स्ट्यान्डअपमा छोटो परिचय दिन चाहनुहुन्छ?",
+        "zh": "欢迎加入，Mei！在站会上来给大家简单自我介绍一下吧？",
+        "ko": "환영해요, 메이! 스탠드업에서 팀원들에게 짧게 인사해 줄래요?"
+      },
+      "scene": "office-desk",
+      "seed": 98,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l87-r-1",
+      "en": "Hey everyone, I'm Mei! I'll be leading checkout research here.",
+      "spokenText": "Hey everyone, I'm Mei! I'll be leading checkout research here.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome aboard, Mei! Want to give a quick intro at standup?\" (Role focus plus one light hobby gives teammates an easy hook for small talk at team lunch.)",
+        "ja": "「Welcome aboard, Mei! Want to give a quick intro at standup?」と言われたときの返事（担当領域に好きなことを1つ添えると、同僚がチームランチなどで雑談の声をかけやすくなります。）",
+        "ne": "\"Welcome aboard, Mei! Want to give a quick intro at standup?\" भन्दा फर्काउने जवाफ (भूमिकासँगै एउटा सानो रुचि बताउँदा टिम लन्चमा सहकर्मीहरूलाई गफ सुरु गर्न सजिलो हुन्छ।)",
+        "zh": "当对方说“Welcome aboard, Mei! Want to give a quick intro at standup?”时的回应（报出主责方向再加一个小爱好，给同事留出午饭闲聊的轻松话头。）",
+        "ko": "\"Welcome aboard, Mei! Want to give a quick intro at standup?\"라고 말을 걸어왔을 때의 대답 (맡은 역할에 가벼운 취미를 하나 더하면 팀 점심 자리 등에서 동료들이 말 걸기 훨씬 편해져요.)"
+      },
+      "meaning": {
+        "en": "Giving a crisp 30-second intro at your first standup or huddle",
+        "ja": "みなさんこんにちは、メイです！ここで決済まわりのリサーチを担当します。",
+        "ne": "सबैलाई नमस्ते, म मेई! म यहाँ चेकआउट रिसर्चको काम सम्हाल्नेछु।",
+        "zh": "大家好，我是 Mei！接下来我会负责这里的结账体验调研。",
+        "ko": "안녕하세요 여러분, 메이입니다! 이곳에서 결제 리서치를 담당하게 됐어요."
+      },
+      "scene": "office-desk",
+      "seed": 99,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l87-r-2",
+      "en": "Outside of work, I'm big into trail running and iced coffee.",
+      "spokenText": "Outside of work, I'm big into trail running and iced coffee.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome aboard, Mei! Want to give a quick intro at standup?\" (Role focus plus one light hobby gives teammates an easy hook for small talk at team lunch.)",
+        "ja": "「Welcome aboard, Mei! Want to give a quick intro at standup?」と言われたときの返事（担当領域に好きなことを1つ添えると、同僚がチームランチなどで雑談の声をかけやすくなります。）",
+        "ne": "\"Welcome aboard, Mei! Want to give a quick intro at standup?\" भन्दा फर्काउने जवाफ (भूमिकासँगै एउटा सानो रुचि बताउँदा टिम लन्चमा सहकर्मीहरूलाई गफ सुरु गर्न सजिलो हुन्छ।)",
+        "zh": "当对方说“Welcome aboard, Mei! Want to give a quick intro at standup?”时的回应（报出主责方向再加一个小爱好，给同事留出午饭闲聊的轻松话头。）",
+        "ko": "\"Welcome aboard, Mei! Want to give a quick intro at standup?\"라고 말을 걸어왔을 때의 대답 (맡은 역할에 가벼운 취미를 하나 더하면 팀 점심 자리 등에서 동료들이 말 걸기 훨씬 편해져요.)"
+      },
+      "meaning": {
+        "en": "Giving a crisp 30-second intro at your first standup or huddle",
+        "ja": "仕事以外では、トレイルランニングとアイスコーヒーが大好きです。",
+        "ne": "कामबाहिर मलाई ट्रेल रनिङ र आइस्ड कफी असाध्यै मन पर्छ।",
+        "zh": "工作之余，我特别喜欢越野跑和冰咖啡。",
+        "ko": "업무 외에는 트레일 러닝과 아이스 커피를 무척 좋아해요."
+      },
+      "scene": "office-desk",
+      "seed": 100,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l87-r-3",
+      "en": "Excited to be here - looking forward to shadowing and learning the ropes!",
+      "spokenText": "Excited to be here - looking forward to shadowing and learning the ropes!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome aboard, Mei! Want to give a quick intro at standup?\" (Role focus plus one light hobby gives teammates an easy hook for small talk at team lunch.)",
+        "ja": "「Welcome aboard, Mei! Want to give a quick intro at standup?」と言われたときの返事（担当領域に好きなことを1つ添えると、同僚がチームランチなどで雑談の声をかけやすくなります。）",
+        "ne": "\"Welcome aboard, Mei! Want to give a quick intro at standup?\" भन्दा फर्काउने जवाफ (भूमिकासँगै एउटा सानो रुचि बताउँदा टिम लन्चमा सहकर्मीहरूलाई गफ सुरु गर्न सजिलो हुन्छ।)",
+        "zh": "当对方说“Welcome aboard, Mei! Want to give a quick intro at standup?”时的回应（报出主责方向再加一个小爱好，给同事留出午饭闲聊的轻松话头。）",
+        "ko": "\"Welcome aboard, Mei! Want to give a quick intro at standup?\"라고 말을 걸어왔을 때의 대답 (맡은 역할에 가벼운 취미를 하나 더하면 팀 점심 자리 등에서 동료들이 말 걸기 훨씬 편해져요.)"
+      },
+      "meaning": {
+        "en": "Giving a crisp 30-second intro at your first standup or huddle",
+        "ja": "ここに来られて嬉しいです。みなさんの仕事を見学しながら早く覚えるのが楽しみです！",
+        "ne": "यहाँ आउन पाउँदा खुसी छु - सँगै बसेर काम सिक्न उत्साहित छु!",
+        "zh": "很高兴加入大家 - 期待跟着大家边看边学、尽快上手！",
+        "ko": "함께하게 돼서 기뻐요. 옆에서 배우며 빠르게 익혀 가겠습니다!"
+      },
+      "scene": "office-desk",
+      "seed": 101,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l87-p-2",
+      "en": "How's onboarding treating you so far?",
+      "spokenText": "How's onboarding treating you so far?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Drinking from a firehose a bit, in a good way!",
+        "spokenText": "Drinking from a firehose a bit, in a good way!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "contextCue": {
+        "en": "Answering \"How's onboarding going?\" & joining team lunch - Adding \"in a good way\" shows you're energized rather than stressed when everything feels new.",
+        "ja": "「初週はどう？」やチームランチの誘いに明るく返す（「いい意味で！（in a good way）」と添えるだけで、情報量の多さに前向きにワクワクしていることが伝わります。）",
+        "ne": "\"अनबोर्डिङ कस्तो चल्दै छ?\" वा टिम लन्चको निम्तोमा जवाफ दिँदा (\"In a good way\" थप्दा नयाँ जानकारीको चापले आत्तिएको नभई उत्साहित भएको झल्किन्छ।)",
+        "zh": "幽默回应入职进度询问并欣然加入团队聚餐（加上一句 “in a good way”，既坦诚信息量大又显得干劲十足。）",
+        "ko": "온보딩 안부 질문과 팀 점심 초대 반갑게 답하기 ('in a good way'를 덧붙이면 벅차기보다 배우는 재미가 크다는 긍정적인 인상을 줘요.)"
+      },
+      "meaning": {
+        "en": "Answering \"How's onboarding going?\" & joining team lunch",
+        "ja": "ここまでのオンボーディングはどうですか？",
+        "ne": "अहिलेसम्मको अनबोर्डिङ कस्तो चल्दै छ त?",
+        "zh": "目前为止入职引导感觉怎么样？",
+        "ko": "지금까지 온보딩은 어때요?"
+      },
+      "scene": "office-desk",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-p-3",
+      "en": "Want to join our welcome team lunch at noon?",
+      "spokenText": "Want to join our welcome team lunch at noon?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Drinking from a firehose a bit, in a good way!",
+        "spokenText": "Drinking from a firehose a bit, in a good way!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "contextCue": {
+        "en": "Answering \"How's onboarding going?\" & joining team lunch - Adding \"in a good way\" shows you're energized rather than stressed when everything feels new.",
+        "ja": "「初週はどう？」やチームランチの誘いに明るく返す（「いい意味で！（in a good way）」と添えるだけで、情報量の多さに前向きにワクワクしていることが伝わります。）",
+        "ne": "\"अनबोर्डिङ कस्तो चल्दै छ?\" वा टिम लन्चको निम्तोमा जवाफ दिँदा (\"In a good way\" थप्दा नयाँ जानकारीको चापले आत्तिएको नभई उत्साहित भएको झल्किन्छ।)",
+        "zh": "幽默回应入职进度询问并欣然加入团队聚餐（加上一句 “in a good way”，既坦诚信息量大又显得干劲十足。）",
+        "ko": "온보딩 안부 질문과 팀 점심 초대 반갑게 답하기 ('in a good way'를 덧붙이면 벅차기보다 배우는 재미가 크다는 긍정적인 인상을 줘요.)"
+      },
+      "meaning": {
+        "en": "Answering \"How's onboarding going?\" & joining team lunch",
+        "ja": "12時から歓迎チームランチがあるんですが、一緒に行きませんか？",
+        "ne": "दिउँसो १२ बजेको स्वागत टिम लन्चमा सहभागी हुनुहुन्छ?",
+        "zh": "中午十二点有个欢迎你的团队聚餐，一起来吗？",
+        "ko": "정오에 환영 팀 점심 먹는데 같이 가실래요?"
+      },
+      "scene": "office-desk",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-r-4",
+      "en": "Drinking from a firehose a bit, in a good way!",
+      "spokenText": "Drinking from a firehose a bit, in a good way!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"How's onboarding treating you so far?\" (Adding \"in a good way\" shows you're energized rather than stressed when everything feels new.)",
+        "ja": "「How's onboarding treating you so far?」と言われたときの返事（「いい意味で！（in a good way）」と添えるだけで、情報量の多さに前向きにワクワクしていることが伝わります。）",
+        "ne": "\"How's onboarding treating you so far?\" भन्दा फर्काउने जवाफ (\"In a good way\" थप्दा नयाँ जानकारीको चापले आत्तिएको नभई उत्साहित भएको झल्किन्छ।)",
+        "zh": "当对方说“How's onboarding treating you so far?”时的回应（加上一句 “in a good way”，既坦诚信息量大又显得干劲十足。）",
+        "ko": "\"How's onboarding treating you so far?\"라고 말을 걸어왔을 때의 대답 ('in a good way'를 덧붙이면 벅차기보다 배우는 재미가 크다는 긍정적인 인상을 줘요.)"
+      },
+      "meaning": {
+        "en": "Answering \"How's onboarding going?\" & joining team lunch",
+        "ja": "いい意味で、すごい勢いで新しいことを吸収している最中です！",
+        "ne": "राम्रो अर्थमा भन्नुपर्दा एकैपटक थुप्रै नयाँ कुरा सिक्दै छु!",
+        "zh": "信息量扑面而来，不过是很充实的那种！",
+        "ko": "좋은 의미로 새로운 걸 엄청나게 흡수하는 중이에요!"
+      },
+      "scene": "office-desk",
+      "seed": 104,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-r-5",
+      "en": "Super smooth so far - I get to shadow Sam this afternoon!",
+      "spokenText": "Super smooth so far - I get to shadow Sam this afternoon!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"How's onboarding treating you so far?\" (Adding \"in a good way\" shows you're energized rather than stressed when everything feels new.)",
+        "ja": "「How's onboarding treating you so far?」と言われたときの返事（「いい意味で！（in a good way）」と添えるだけで、情報量の多さに前向きにワクワクしていることが伝わります。）",
+        "ne": "\"How's onboarding treating you so far?\" भन्दा फर्काउने जवाफ (\"In a good way\" थप्दा नयाँ जानकारीको चापले आत्तिएको नभई उत्साहित भएको झल्किन्छ।)",
+        "zh": "当对方说“How's onboarding treating you so far?”时的回应（加上一句 “in a good way”，既坦诚信息量大又显得干劲十足。）",
+        "ko": "\"How's onboarding treating you so far?\"라고 말을 걸어왔을 때의 대답 ('in a good way'를 덧붙이면 벅차기보다 배우는 재미가 크다는 긍정적인 인상을 줘요.)"
+      },
+      "meaning": {
+        "en": "Answering \"How's onboarding going?\" & joining team lunch",
+        "ja": "今のところすごく順調です！今日の午後はサムの業務を見学させてもらいます。",
+        "ne": "अहिलेसम्म एकदम सहज छ - आज दिउँसो सामको काम नजिकबाट हेर्ने छु!",
+        "zh": "目前都很顺利 - 今天下午还能跟着 Sam 旁听学习呢！",
+        "ko": "지금까지 아주 순조로워요. 오늘 오후에는 샘 옆에서 업무를 참관해 볼 예정이에요!"
+      },
+      "scene": "office-desk",
+      "seed": 105,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-r-6",
+      "en": "Yes, I'd love to come to team lunch - thank you!",
+      "spokenText": "Yes, I'd love to come to team lunch - thank you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"How's onboarding treating you so far?\" (Adding \"in a good way\" shows you're energized rather than stressed when everything feels new.)",
+        "ja": "「How's onboarding treating you so far?」と言われたときの返事（「いい意味で！（in a good way）」と添えるだけで、情報量の多さに前向きにワクワクしていることが伝わります。）",
+        "ne": "\"How's onboarding treating you so far?\" भन्दा फर्काउने जवाफ (\"In a good way\" थप्दा नयाँ जानकारीको चापले आत्तिएको नभई उत्साहित भएको झल्किन्छ।)",
+        "zh": "当对方说“How's onboarding treating you so far?”时的回应（加上一句 “in a good way”，既坦诚信息量大又显得干劲十足。）",
+        "ko": "\"How's onboarding treating you so far?\"라고 말을 걸어왔을 때의 대답 ('in a good way'를 덧붙이면 벅차기보다 배우는 재미가 크다는 긍정적인 인상을 줘요.)"
+      },
+      "meaning": {
+        "en": "Answering \"How's onboarding going?\" & joining team lunch",
+        "ja": "はい、ぜひチームランチに参加したいです！ありがとうございます！",
+        "ne": "हजुर, म टिम लन्चमा अवश्य आउँछु - धन्यवाद!",
+        "zh": "好呀，我很乐意参加团队聚餐 - 谢谢！",
+        "ko": "네, 팀 점심에 꼭 갈게요 - 감사합니다!"
+      },
+      "scene": "office-desk",
+      "seed": 106,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-p-4",
+      "en": "Everyone's on a first-name basis here - please just call me Jordan!",
+      "spokenText": "Everyone's on a first-name basis here - please just call me Jordan!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it - thanks, Jordan!",
+        "spokenText": "Got it - thanks, Jordan!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "contextCue": {
+        "en": "Using first names naturally with managers & directors - Managers and executives usually go by first names from Day One - drop \"Sir\" or \"Boss\" and say their first name right away.",
+        "ja": "上司にも最初からファーストネームで気軽に話しかける（上司や役員も初日からファーストネームで呼び合うのが一般的です。\"Sir\" や \"Boss\" は避けて、その場で名前を呼びましょう。）",
+        "ne": "म्यानेजर र डाइरेक्टरलाई पहिलो नामले सहजै बोलाउँदा (सामान्य अफिसमा म्यानेजरलाई पनि पहिलो दिनदेखि नै नामैले बोलाइन्छ; \"Sir\" वा \"Boss\" भन्नुको साटो तुरुन्तै नाम लिनुहोस्।)",
+        "zh": "与主管及高层直呼其名地自然沟通（一般职场从入职第一天起对主管和高管都直呼名字，别叫 “Sir” 或 “Boss”，顺口直接叫名字最自然。）",
+        "ko": "매니저와도 격식 없이 이름으로 편하게 소통하기 (직장에서는 매니저와 임원도 첫날부터 이름으로 부르니 'Sir'나 'Boss' 대신 바로 이름을 불러 보세요.)"
+      },
+      "meaning": {
+        "en": "Using first names naturally with managers & directors",
+        "ja": "ここはみんなファーストネームで呼び合っているので、遠慮なくジョーダンと呼んでね！",
+        "ne": "यहाँ सबैजना नामैले बोलाउँछन् - मलाई सिधै जोर्डन भन्नुस् है!",
+        "zh": "我们这里大家都直呼名字 - 叫我 Jordan 就行！",
+        "ko": "여기선 다들 이름으로 부르니까 편하게 그냥 조던이라고 불러요!"
+      },
+      "scene": "office-desk",
+      "seed": 107,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-r-7",
+      "en": "Got it - thanks, Jordan!",
+      "spokenText": "Got it - thanks, Jordan!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"Everyone's on a first-name basis here - please just call me Jordan!\" (Managers and executives usually go by first names from Day One - drop \"Sir\" or \"Boss\" and say their first name right away.)",
+        "ja": "「Everyone's on a first-name basis here - please just call me Jordan!」と言われたときの返事（上司や役員も初日からファーストネームで呼び合うのが一般的です。\"Sir\" や \"Boss\" は避けて、その場で名前を呼びましょう。）",
+        "ne": "\"Everyone's on a first-name basis here - please just call me Jordan!\" भन्दा फर्काउने जवाफ (सामान्य अफिसमा म्यानेजरलाई पनि पहिलो दिनदेखि नै नामैले बोलाइन्छ; \"Sir\" वा \"Boss\" भन्नुको साटो तुरुन्तै नाम लिनुहोस्।)",
+        "zh": "当对方说“Everyone's on a first-name basis here - please just call me Jordan!”时的回应（一般职场从入职第一天起对主管和高管都直呼名字，别叫 “Sir” 或 “Boss”，顺口直接叫名字最自然。）",
+        "ko": "\"Everyone's on a first-name basis here - please just call me Jordan!\"라고 말을 걸어왔을 때의 대답 (직장에서는 매니저와 임원도 첫날부터 이름으로 부르니 'Sir'나 'Boss' 대신 바로 이름을 불러 보세요.)"
+      },
+      "meaning": {
+        "en": "Using first names naturally with managers & directors",
+        "ja": "わかりました、ありがとうございます、ジョーダン！",
+        "ne": "बुझेँ - धन्यवाद, जोर्डन!",
+        "zh": "明白了 - 谢谢你，Jordan！",
+        "ko": "네, 알겠습니다. 고마워요, 조던!"
+      },
+      "scene": "office-desk",
+      "seed": 108,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-r-8",
+      "en": "Hey Jordan, do you have two minutes for a quick setup question?",
+      "spokenText": "Hey Jordan, do you have two minutes for a quick setup question?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Day-One Team Intro",
+        "ja": "初日のチーム挨拶",
+        "ne": "पहिलो दिनको परिचय",
+        "zh": "入职首日破冰",
+        "ko": "첫날 팀 인사"
+      },
+      "contextCue": {
+        "en": "When someone says \"Everyone's on a first-name basis here - please just call me Jordan!\" (Managers and executives usually go by first names from Day One - drop \"Sir\" or \"Boss\" and say their first name right away.)",
+        "ja": "「Everyone's on a first-name basis here - please just call me Jordan!」と言われたときの返事（上司や役員も初日からファーストネームで呼び合うのが一般的です。\"Sir\" や \"Boss\" は避けて、その場で名前を呼びましょう。）",
+        "ne": "\"Everyone's on a first-name basis here - please just call me Jordan!\" भन्दा फर्काउने जवाफ (सामान्य अफिसमा म्यानेजरलाई पनि पहिलो दिनदेखि नै नामैले बोलाइन्छ; \"Sir\" वा \"Boss\" भन्नुको साटो तुरुन्तै नाम लिनुहोस्।)",
+        "zh": "当对方说“Everyone's on a first-name basis here - please just call me Jordan!”时的回应（一般职场从入职第一天起对主管和高管都直呼名字，别叫 “Sir” 或 “Boss”，顺口直接叫名字最自然。）",
+        "ko": "\"Everyone's on a first-name basis here - please just call me Jordan!\"라고 말을 걸어왔을 때의 대답 (직장에서는 매니저와 임원도 첫날부터 이름으로 부르니 'Sir'나 'Boss' 대신 바로 이름을 불러 보세요.)"
+      },
+      "meaning": {
+        "en": "Using first names naturally with managers & directors",
+        "ja": "こんにちはジョーダン、初期設定について1つ確認したいのですが、2分ほどお時間よろしいですか？",
+        "ne": "हे जोर्डन, सेटअपसम्बन्धी एउटा छोटो प्रश्नका लागि दुई मिनेट समय छ कि?",
+        "zh": "嗨 Jordan，关于环境配置有个小问题，方便抽两分钟问一下吗？",
+        "ko": "안녕하세요 조던, 초기 세팅 관련해서 짧게 여쭤볼 게 있는데 2분 정도 시간 괜찮으실까요?"
+      },
+      "scene": "office-desk",
+      "seed": 109,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-p-5",
+      "en": "Where do I grab my building badge and find the handbook?",
+      "spokenText": "Where do I grab my building badge and find the handbook?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Front desk has your badge, and the handbook is pinned in Slack!",
+        "spokenText": "Front desk has your badge, and the handbook is pinned in Slack!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "contextCue": {
+        "en": "Sorting out your badge, handbook & IT ticket access - Asking \"Should I put in an IT ticket, or can someone add me?\" gets missing tools unblocked in minutes.",
+        "ja": "入館証・ハンドブックの場所やITチケットでの権限解除を聞く（「ITチケットかチームの招待か」と具体的に聞くと、待って時間を無駄にせず即解決できます。）",
+        "ne": "प्रवेश कार्ड, ह्यान्डबुक र आईटी टिकटमार्फत एक्सेस सोध्दा (\"आईटी टिकट हालौँ कि कसैले थपिदिन मिल्छ?\" भनी सोध्दा खाली हात कुरिरहनुपर्दैन।)",
+        "zh": "办妥门禁工牌、查找员工手册并提 IT 工单开通权限（主动问“提 IT 工单还是组里直接拉我”，几分钟就能打通权限不耽误事。）",
+        "ko": "사원증, 핸드북 위치와 IT 티켓 권한 신청 방법 묻기 ('IT 티켓을 올릴지 팀원이 초대해 줄 수 있는지' 콕 집어 물으면 헛수고 없이 바로 해결돼요.)"
+      },
+      "meaning": {
+        "en": "Sorting out your badge, handbook & IT ticket access",
+        "ja": "ビルの入館証はどこでもらえて、社員ハンドブックはどこにありますか？",
+        "ne": "बिल्डिङ ब्याज कहाँबाट लिने अनि ह्यान्डबुक कहाँ भेटिन्छ नि?",
+        "zh": "请问大楼工牌去哪里领，员工手册在哪里找？",
+        "ko": "건물 출입증은 어디서 받고 핸드북은 어디서 볼 수 있나요?"
+      },
+      "scene": "office-desk",
+      "seed": 110,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l87-p-6",
+      "en": "I'm waiting on shared drive access - should I put in an IT ticket?",
+      "spokenText": "I'm waiting on shared drive access - should I put in an I T ticket?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Front desk has your badge, and the handbook is pinned in Slack!",
+        "spokenText": "Front desk has your badge, and the handbook is pinned in Slack!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "contextCue": {
+        "en": "Sorting out your badge, handbook & IT ticket access - Asking \"Should I put in an IT ticket, or can someone add me?\" gets missing tools unblocked in minutes.",
+        "ja": "入館証・ハンドブックの場所やITチケットでの権限解除を聞く（「ITチケットかチームの招待か」と具体的に聞くと、待って時間を無駄にせず即解決できます。）",
+        "ne": "प्रवेश कार्ड, ह्यान्डबुक र आईटी टिकटमार्फत एक्सेस सोध्दा (\"आईटी टिकट हालौँ कि कसैले थपिदिन मिल्छ?\" भनी सोध्दा खाली हात कुरिरहनुपर्दैन।)",
+        "zh": "办妥门禁工牌、查找员工手册并提 IT 工单开通权限（主动问“提 IT 工单还是组里直接拉我”，几分钟就能打通权限不耽误事。）",
+        "ko": "사원증, 핸드북 위치와 IT 티켓 권한 신청 방법 묻기 ('IT 티켓을 올릴지 팀원이 초대해 줄 수 있는지' 콕 집어 물으면 헛수고 없이 바로 해결돼요.)"
+      },
+      "meaning": {
+        "en": "Sorting out your badge, handbook & IT ticket access",
+        "ja": "共有ドライブのアクセス権を待っているのですが、ITチケットを出した方がよいですか？",
+        "ne": "सेयर्ड ड्राइभको एक्सेस बाँकी नै छ - के मैले आईटी टिकट हालूँ?",
+        "zh": "我还在等共享网盘权限 - 需要我提一个 IT 工单吗？",
+        "ko": "공유 드라이브 접근 권한을 기다리는 중인데, IT 티켓을 올리면 될까요?"
+      },
+      "scene": "office-desk",
+      "seed": 111,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l87-r-9",
+      "en": "Front desk has your badge, and the handbook is pinned in Slack!",
+      "spokenText": "Front desk has your badge, and the handbook is pinned in Slack!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"Where do I grab my building badge and find the handbook?\" (Asking \"Should I put in an IT ticket, or can someone add me?\" gets missing tools unblocked in minutes.)",
+        "ja": "「Where do I grab my building badge and find the handbook?」と言われたときの返事（「ITチケットかチームの招待か」と具体的に聞くと、待って時間を無駄にせず即解決できます。）",
+        "ne": "\"Where do I grab my building badge and find the handbook?\" भन्दा फर्काउने जवाफ (\"आईटी टिकट हालौँ कि कसैले थपिदिन मिल्छ?\" भनी सोध्दा खाली हात कुरिरहनुपर्दैन।)",
+        "zh": "当对方说“Where do I grab my building badge and find the handbook?”时的回应（主动问“提 IT 工单还是组里直接拉我”，几分钟就能打通权限不耽误事。）",
+        "ko": "\"Where do I grab my building badge and find the handbook?\"라고 말을 걸어왔을 때의 대답 ('IT 티켓을 올릴지 팀원이 초대해 줄 수 있는지' 콕 집어 물으면 헛수고 없이 바로 해결돼요.)"
+      },
+      "meaning": {
+        "en": "Sorting out your badge, handbook & IT ticket access",
+        "ja": "入館証は受付に置いてあって、ハンドブックはSlackにピン留めしてあるよ！",
+        "ne": "रिसेप्सनमा तपाईंको ब्याज छ, अनि ह्यान्डबुक स्ल्याकमा पिन गरिएको छ!",
+        "zh": "工牌在前台领，员工手册置顶在 Slack 频道里！",
+        "ko": "출입증은 안내 데스크에 있고, 핸드북은 슬랙에 고정되어 있어요!"
+      },
+      "scene": "office-desk",
+      "seed": 112,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l87-r-10",
+      "en": "Yep, put in an IT ticket - they usually unlock drives in minutes.",
+      "spokenText": "Yep, put in an I T ticket - they usually unlock drives in minutes.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"Where do I grab my building badge and find the handbook?\" (Asking \"Should I put in an IT ticket, or can someone add me?\" gets missing tools unblocked in minutes.)",
+        "ja": "「Where do I grab my building badge and find the handbook?」と言われたときの返事（「ITチケットかチームの招待か」と具体的に聞くと、待って時間を無駄にせず即解決できます。）",
+        "ne": "\"Where do I grab my building badge and find the handbook?\" भन्दा फर्काउने जवाफ (\"आईटी टिकट हालौँ कि कसैले थपिदिन मिल्छ?\" भनी सोध्दा खाली हात कुरिरहनुपर्दैन।)",
+        "zh": "当对方说“Where do I grab my building badge and find the handbook?”时的回应（主动问“提 IT 工单还是组里直接拉我”，几分钟就能打通权限不耽误事。）",
+        "ko": "\"Where do I grab my building badge and find the handbook?\"라고 말을 걸어왔을 때의 대답 ('IT 티켓을 올릴지 팀원이 초대해 줄 수 있는지' 콕 집어 물으면 헛수고 없이 바로 해결돼요.)"
+      },
+      "meaning": {
+        "en": "Sorting out your badge, handbook & IT ticket access",
+        "ja": "うん、ITチケットを出してみて。数分で開けてくれるよ。",
+        "ne": "अँ, आईटी टिकट हाल्नुस् - उनीहरूले केही मिनेटमै खोलिदिन्छन्।",
+        "zh": "对，提个 IT 工单就行 - 他们通常几分钟就帮你开通了。",
+        "ko": "네, IT 티켓 올리시면 보통 몇 분 안에 바로 열어 줄 거예요."
+      },
+      "scene": "office-desk",
+      "seed": 113,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l87-p-7",
+      "en": "Who's the best point person to talk to if I have questions about billing?",
+      "spokenText": "Who's the best point person to talk to if I have questions about billing?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Leo is our billing point person - just message him anytime!",
+        "spokenText": "Leo is our billing point person - just message him anytime!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "contextCue": {
+        "en": "Finding the right point person & checking the org chart - Identifies the exact go-to teammate and team map without bothering the whole channel.",
+        "ja": "各業務の窓口担当（point person）と組織図を確認する（チーム全体に何度も質問する代わりに、組織図と窓口担当を押さえればピンポイントで解決できます。）",
+        "ne": "सही सम्पर्क व्यक्ति र संगठन चार्टबारे सोधपुछ गर्दा (पूरै समूहलाई डिस्टर्ब नगरी संगठन चार्ट र सही सम्पर्क व्यक्ति पत्ता लगाउन सघाउँछ।)",
+        "zh": "找准各模块对接人与查看组织架构图（摸清组织架构图和具体对接人，不用在群里盲目打扰所有人。）",
+        "ko": "업무별 담당 창구(포인트 퍼슨)와 조직도 확인하기 (조직도와 담당 창구를 미리 알아 두면 전체 채널에 일일이 묻지 않고 바로 해결할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Finding the right point person & checking the org chart",
+        "ja": "請求まわりで質問があるときは、どなたに伺うのが一番良いでしょうか？",
+        "ne": "बिलिङसम्बन्धी केही प्रश्न परेमा कुरा गर्न सबैभन्दा उपयुक्त व्यक्ति को हुनुहुन्छ?",
+        "zh": "如果我有账单结算方面的问题，找哪位对接人请教最合适？",
+        "ko": "청구·결제 관련해서 궁금한 점이 생기면 어느 담당자분께 여쭤보는 게 가장 좋을까요?"
+      },
+      "scene": "office-desk",
+      "seed": 114,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-p-8",
+      "en": "Is there an org chart I can look at to learn who's on each team?",
+      "spokenText": "Is there an org chart I can look at to learn who's on each team?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Leo is our billing point person - just message him anytime!",
+        "spokenText": "Leo is our billing point person - just message him anytime!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "contextCue": {
+        "en": "Finding the right point person & checking the org chart - Identifies the exact go-to teammate and team map without bothering the whole channel.",
+        "ja": "各業務の窓口担当（point person）と組織図を確認する（チーム全体に何度も質問する代わりに、組織図と窓口担当を押さえればピンポイントで解決できます。）",
+        "ne": "सही सम्पर्क व्यक्ति र संगठन चार्टबारे सोधपुछ गर्दा (पूरै समूहलाई डिस्टर्ब नगरी संगठन चार्ट र सही सम्पर्क व्यक्ति पत्ता लगाउन सघाउँछ।)",
+        "zh": "找准各模块对接人与查看组织架构图（摸清组织架构图和具体对接人，不用在群里盲目打扰所有人。）",
+        "ko": "업무별 담당 창구(포인트 퍼슨)와 조직도 확인하기 (조직도와 담당 창구를 미리 알아 두면 전체 채널에 일일이 묻지 않고 바로 해결할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Finding the right point person & checking the org chart",
+        "ja": "どのチームに誰がいるか把握できる組織図はありますか？",
+        "ne": "कुन टिममा को छ भनी हेर्न मिल्ने संगठन चार्ट छ होला?",
+        "zh": "有没有公司组织架构图可以让我了解一下各团队成员？",
+        "ko": "어느 팀에 누가 있는지 볼 수 있는 조직도가 있을까요?"
+      },
+      "scene": "office-desk",
+      "seed": 115,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-r-11",
+      "en": "Leo is our billing point person - just message him anytime!",
+      "spokenText": "Leo is our billing point person - just message him anytime!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"Who's the best point person to talk to if I have questions about billing?\" (Identifies the exact go-to teammate and team map without bothering the whole channel.)",
+        "ja": "「Who's the best point person to talk to if I have questions about billing?」と言われたときの返事（チーム全体に何度も質問する代わりに、組織図と窓口担当を押さえればピンポイントで解決できます。）",
+        "ne": "\"Who's the best point person to talk to if I have questions about billing?\" भन्दा फर्काउने जवाफ (पूरै समूहलाई डिस्टर्ब नगरी संगठन चार्ट र सही सम्पर्क व्यक्ति पत्ता लगाउन सघाउँछ।)",
+        "zh": "当对方说“Who's the best point person to talk to if I have questions about billing?”时的回应（摸清组织架构图和具体对接人，不用在群里盲目打扰所有人。）",
+        "ko": "\"Who's the best point person to talk to if I have questions about billing?\"라고 말을 걸어왔을 때의 대답 (조직도와 담당 창구를 미리 알아 두면 전체 채널에 일일이 묻지 않고 바로 해결할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Finding the right point person & checking the org chart",
+        "ja": "請求の窓口担当はレオだよ。いつでも気軽にチャットしてみて！",
+        "ne": "बिलिङको मुख्य व्यक्ति लियो हुन् - उनलाई जतिखेर म्यासेज गर्दा नि हुन्छ!",
+        "zh": "Leo 是我们账单块的对接人 - 随时给他发消息就行！",
+        "ko": "결제 쪽 포인트 퍼슨은 레오예요. 언제든 편하게 메시지 보내 보세요!"
+      },
+      "scene": "office-desk",
+      "seed": 116,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-r-12",
+      "en": "Sure, I'll link the org chart and cover it in our afternoon huddle.",
+      "spokenText": "Sure, I'll link the org chart and cover it in our afternoon huddle.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"Who's the best point person to talk to if I have questions about billing?\" (Identifies the exact go-to teammate and team map without bothering the whole channel.)",
+        "ja": "「Who's the best point person to talk to if I have questions about billing?」と言われたときの返事（チーム全体に何度も質問する代わりに、組織図と窓口担当を押さえればピンポイントで解決できます。）",
+        "ne": "\"Who's the best point person to talk to if I have questions about billing?\" भन्दा फर्काउने जवाफ (पूरै समूहलाई डिस्टर्ब नगरी संगठन चार्ट र सही सम्पर्क व्यक्ति पत्ता लगाउन सघाउँछ।)",
+        "zh": "当对方说“Who's the best point person to talk to if I have questions about billing?”时的回应（摸清组织架构图和具体对接人，不用在群里盲目打扰所有人。）",
+        "ko": "\"Who's the best point person to talk to if I have questions about billing?\"라고 말을 걸어왔을 때의 대답 (조직도와 담당 창구를 미리 알아 두면 전체 채널에 일일이 묻지 않고 바로 해결할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Finding the right point person & checking the org chart",
+        "ja": "もちろん、組織図のリンクを送っておくね。午後の短いミーティングでも説明するよ。",
+        "ne": "हुन्छ, म संगठन चार्टको लिंक पठाउँछु र दिउँसोको हडलमा त्यसबारे बताउँछु।",
+        "zh": "没问题，我把组织架构图链接发你，下午碰头会再顺便给你过一遍。",
+        "ko": "네, 조직도 링크 보내 드리고 오후 허들 때 같이 짚어 드릴게요."
+      },
+      "scene": "office-desk",
+      "seed": 117,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-p-9",
+      "en": "Do people prefer quick messages or short calls for fast questions?",
+      "spokenText": "Do people prefer quick messages or short calls for fast questions?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Quick messages are best for small stuff, or bring it to morning standup.",
+        "spokenText": "Quick messages are best for small stuff, or bring it to morning standup."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "contextCue": {
+        "en": "Checking communication norms & booking Week-1 intro chats - Checking unwritten norms prevents over-formal emails, and 15-minute intro chats build warmth before you ever need a favor.",
+        "ja": "チームの連絡ルールを確認し、15分の顔合わせを打診する（連絡の暗黙ルールを聞くと堅苦しいメールを避けられ、15分の顔合わせで先に信頼関係を作っておけます。）",
+        "ne": "टिमको संवाद शैली बुझ्दै १५ मिनेटको चिनजान समय माग्दा (सञ्चार चलन बुझ्दा अनावश्यक औपचारिक इमेल जोगिन्छ, र १५ मिनेटको चिनजानले पछि सहकार्य सहज बनाउँछ।)",
+        "zh": "了解团队沟通习惯并约同事 15 分钟破冰短聊（先摸清沟通习惯免得发太生分的长邮件，约个 15 分钟短聊更能提前攒好人缘。）",
+        "ko": "팀 소통 방식 확인과 첫 주 15분 인사 미팅 요청하기 (팀의 소통 방식을 미리 묻고 15분 인사 미팅을 챙기면 협업 요청 전부터 든든한 관계를 쌓을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking communication norms & booking Week-1 intro chats",
+        "ja": "ちょっとした質問は、チャットと短い通話のどちらが好まれますか？",
+        "ne": "छिटो सोधपुछका लागि यहाँ म्यासेज कि छोटो कल बढी रुचाइन्छ?",
+        "zh": "平时问简短问题，大家更习惯发消息还是打个短电话？",
+        "ko": "간단한 질문은 메신저랑 짧은 통화 중 어떤 걸 더 선호하시나요?"
+      },
+      "scene": "office-desk",
+      "seed": 118,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-p-10",
+      "en": "Would you be down for a quick 15-minute intro chat this week?",
+      "spokenText": "Would you be down for a quick fifteen-minute intro chat this week?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Quick messages are best for small stuff, or bring it to morning standup.",
+        "spokenText": "Quick messages are best for small stuff, or bring it to morning standup."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "contextCue": {
+        "en": "Checking communication norms & booking Week-1 intro chats - Checking unwritten norms prevents over-formal emails, and 15-minute intro chats build warmth before you ever need a favor.",
+        "ja": "チームの連絡ルールを確認し、15分の顔合わせを打診する（連絡の暗黙ルールを聞くと堅苦しいメールを避けられ、15分の顔合わせで先に信頼関係を作っておけます。）",
+        "ne": "टिमको संवाद शैली बुझ्दै १५ मिनेटको चिनजान समय माग्दा (सञ्चार चलन बुझ्दा अनावश्यक औपचारिक इमेल जोगिन्छ, र १५ मिनेटको चिनजानले पछि सहकार्य सहज बनाउँछ।)",
+        "zh": "了解团队沟通习惯并约同事 15 分钟破冰短聊（先摸清沟通习惯免得发太生分的长邮件，约个 15 分钟短聊更能提前攒好人缘。）",
+        "ko": "팀 소통 방식 확인과 첫 주 15분 인사 미팅 요청하기 (팀의 소통 방식을 미리 묻고 15분 인사 미팅을 챙기면 협업 요청 전부터 든든한 관계를 쌓을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking communication norms & booking Week-1 intro chats",
+        "ja": "今週どこかで15分ほど、ご挨拶のお時間をいただけますか？",
+        "ne": "यो हप्ता १५ मिनेट जति छोटो चिनजान कुराकानी गर्न मिल्छ कि?",
+        "zh": "不知这周你方便抽 15 分钟简单认识聊聊吗？",
+        "ko": "이번 주에 15분 정도 가볍게 인사 나누는 시간 괜찮으실까요?"
+      },
+      "scene": "office-desk",
+      "seed": 119,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-r-13",
+      "en": "Quick messages are best for small stuff, or bring it to morning standup.",
+      "spokenText": "Quick messages are best for small stuff, or bring it to morning standup.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do people prefer quick messages or short calls for fast questions?\" (Checking unwritten norms prevents over-formal emails, and 15-minute intro chats build warmth before you ever need a favor.)",
+        "ja": "「Do people prefer quick messages or short calls for fast questions?」と言われたときの返事（連絡の暗黙ルールを聞くと堅苦しいメールを避けられ、15分の顔合わせで先に信頼関係を作っておけます。）",
+        "ne": "\"Do people prefer quick messages or short calls for fast questions?\" भन्दा फर्काउने जवाफ (सञ्चार चलन बुझ्दा अनावश्यक औपचारिक इमेल जोगिन्छ, र १५ मिनेटको चिनजानले पछि सहकार्य सहज बनाउँछ।)",
+        "zh": "当对方说“Do people prefer quick messages or short calls for fast questions?”时的回应（先摸清沟通习惯免得发太生分的长邮件，约个 15 分钟短聊更能提前攒好人缘。）",
+        "ko": "\"Do people prefer quick messages or short calls for fast questions?\"라고 말을 걸어왔을 때의 대답 (팀의 소통 방식을 미리 묻고 15분 인사 미팅을 챙기면 협업 요청 전부터 든든한 관계를 쌓을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking communication norms & booking Week-1 intro chats",
+        "ja": "細かいことはチャットが一番いいよ。朝のスタンドアップで出してもOK！",
+        "ne": "साना कुराका लागि छोटो म्यासेज नै ठीक छ, वा बिहानको स्ट्यान्डअपमा राख्नुस्।",
+        "zh": "小问题直接发消息最方便，或者早上站会顺口提一下也行。",
+        "ko": "가벼운 건 메신저가 제일 편하고, 아침 스탠드업 때 말씀하셔도 좋아요."
+      },
+      "scene": "office-desk",
+      "seed": 120,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l87-r-14",
+      "en": "For sure! Put time on my calendar, and feel free to shadow my afternoon sync.",
+      "spokenText": "For sure! Put time on my calendar, and feel free to shadow my afternoon sync.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Access & Point People",
+        "ja": "権限申請と担当者確認",
+        "ne": "एक्सेस र सम्पर्क व्यक्ति",
+        "zh": "权限与对接人",
+        "ko": "권한과 담당자 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do people prefer quick messages or short calls for fast questions?\" (Checking unwritten norms prevents over-formal emails, and 15-minute intro chats build warmth before you ever need a favor.)",
+        "ja": "「Do people prefer quick messages or short calls for fast questions?」と言われたときの返事（連絡の暗黙ルールを聞くと堅苦しいメールを避けられ、15分の顔合わせで先に信頼関係を作っておけます。）",
+        "ne": "\"Do people prefer quick messages or short calls for fast questions?\" भन्दा फर्काउने जवाफ (सञ्चार चलन बुझ्दा अनावश्यक औपचारिक इमेल जोगिन्छ, र १५ मिनेटको चिनजानले पछि सहकार्य सहज बनाउँछ।)",
+        "zh": "当对方说“Do people prefer quick messages or short calls for fast questions?”时的回应（先摸清沟通习惯免得发太生分的长邮件，约个 15 分钟短聊更能提前攒好人缘。）",
+        "ko": "\"Do people prefer quick messages or short calls for fast questions?\"라고 말을 걸어왔을 때의 대답 (팀의 소통 방식을 미리 묻고 15분 인사 미팅을 챙기면 협업 요청 전부터 든든한 관계를 쌓을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking communication norms & booking Week-1 intro chats",
+        "ja": "ぜひぜひ！カレンダーに予定を入れて、午後の定例にも自由に見学に入ってね。",
+        "ne": "अवश्य! मेरो क्यालेन्डरमा समय राख्नुस्, अनि दिउँसोको मिटिङ पनि हेर्न आउनुस् है।",
+        "zh": "当然没问题！你直接在我日历上约时间，下午的同步会也欢迎来旁听。",
+        "ko": "그럼요! 제 캘린더에 시간 잡으시고, 오후 미팅도 편하게 참관해 보세요."
+      },
+      "scene": "office-desk",
+      "seed": 121,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l87-q1",
+      "prompt": {
+        "en": "On your first afternoon, a new teammate stops by and asks, \"Welcome aboard! How's Day One treating you so far?\" What is a warm, natural reply?",
+        "ja": "初日の午後、新しい同僚が立ち寄って「Welcome aboard! How's Day One treating you so far?」と声をかけてくれました。温かく自然な返し方はどれですか？",
+        "ne": "पहिलो दिनको दिउँसो नयाँ सहकर्मीले \"Welcome aboard! How's Day One treating you so far?\" भनेर सोध्छन्। न्यानो र स्वाभाविक जवाफ कुन हो?",
+        "zh": "入职第一天下午，新同事走过来问：“Welcome aboard! How's Day One treating you so far?” 怎么回答最亲切自然？",
+        "ko": "입사 첫날 오후, 새 동료가 다가와 \"Welcome aboard! How's Day One treating you so far?\"라고 인사를 건넵니다. 가장 자연스럽고 따뜻한 대답은 무엇일까요?"
+      },
+      "options": [
+        "Really good so far! Drinking from a firehose a bit, in a good way.",
+        "I have memorized 100% of company systems already.",
+        "Too many meetings, I am exhausted.",
+        "Thank you for your formal inspection."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Drinking from a firehose a bit, in a good way\" is a classic, upbeat workplace idiom showing you're energized while learning a lot.",
+        "ja": "「Drinking from a firehose a bit, in a good way」は、覚えることがたくさんあって充実している様子を明るく伝える定番表現です。",
+        "ne": "\"Drinking from a firehose a bit, in a good way\" ले धेरै नयाँ कुरा सिक्दा पनि उत्साहित रहेको भावना रमाइलो पारामा देखाउँछ।",
+        "zh": "“Drinking from a firehose a bit, in a good way”是职场地道表达，既坦诚信息量大又传递出满满干劲。",
+        "ko": "'Drinking from a firehose a bit, in a good way'는 배울 게 쏟아지지만 즐겁게 흡수하고 있다는 뜻을 재치 있게 전하는 직장 관용구예요."
+      }
+    },
+    {
+      "id": "l87-q2",
+      "prompt": {
+        "en": "In your first team meeting, the manager asks, \"Want to give a quick 30-second intro to the group?\" Which intro hits the ideal tone?",
+        "ja": "初めてのチームミーティングで、マネージャーから「Want to give a quick 30-second intro to the group?」と振られました。理想的なトーンの自己紹介はどれですか？",
+        "ne": "पहिलो टिम मिटिङमा म्यानेजरले \"Want to give a quick 30-second intro to the group?\" भन्छन्। कुन परिचय सबैभन्दा सन्तुलित र उपयुक्त छ?",
+        "zh": "第一次参加团队例会，主管说：“Want to give a quick 30-second intro to the group?” 哪段自我介绍最得体自然？",
+        "ko": "첫 팀 회의에서 매니저가 \"Want to give a quick 30-second intro to the group?\"이라고 권합니다. 가장 이상적인 톤의 자기소개는 무엇일까요?"
+      },
+      "options": [
+        "Please bow and treat me kindly as a humble beginner.",
+        "My name is Mina and I have nothing else to share.",
+        "Hey everyone, I'm Mina! Excited to be here - I'll be working on mobile growth, and outside of work I'm big into trail running and iced coffee.",
+        "Let me read my five-minute academic biography from 2015."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Sharing your name, role focus, and one light hobby gives teammates an easy hook to chat with you later.",
+        "ja": "名前と担当領域に加え、軽い趣味を1つ添えることで、あとから同僚が雑談のきっかけにしやすくなります。",
+        "ne": "नाम र कामको क्षेत्रसँगै एउटा सानो रुचि बताउँदा पछि सहकर्मीहरूलाई कुरा सुरु गर्न सजिलो आधार मिल्छ।",
+        "zh": "交代名字、负责方向再加一个小爱好，能让新同事之后很容易找到话题跟你破冰。",
+        "ko": "이름과 담당 업무에 가벼운 취미 하나를 곁들이면 동료들이 나중에 편하게 말을 걸 수 있는 연결 고리가 생겨요."
+      }
+    },
+    {
+      "id": "l87-q3",
+      "prompt": {
+        "en": "You need two minutes from your new manager, Jordan Lee, to ask a setup question at a tech company. How should you address him?",
+        "ja": "IT企業で新しい上司のJordan Leeに、初期設定について2分ほど質問したいです。どう声をかけるのが自然ですか？",
+        "ne": "टेक कम्पनीमा नयाँ म्यानेजर Jordan Lee सँग सेटअप प्रश्न सोध्न दुई मिनेट समय चाहिएको छ। उहाँलाई कसरी सम्बोधन गर्नुहुन्छ?",
+        "zh": "在一家科技公司入职后，你想找新主管 Jordan Lee 花两分钟问个设置问题，怎么称呼最自然？",
+        "ko": "테크 기업에 입사해 새 매니저 Jordan Lee에게 초기 세팅 질문을 하려고 합니다. 어떻게 부르며 말을 거는 것이 자연스러울까요?"
+      },
+      "options": [
+        "Excuse me Boss, grant me two minutes please.",
+        "Honorable Mr. Lee Sir, may I ask one question?",
+        "Director Lee, forgive my interruption.",
+        "Hey Jordan, do you have two minutes for a quick setup question?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Managers and executives go by first names from Day One, while \"Boss\", \"Sir\", or \"Mr. Lee\" feels stiff in everyday offices.",
+        "ja": "一般的な職場では上司や役員も初日からファーストネームで呼ぶのが標準で、「Boss」「Sir」「Mr. Lee」は堅苦しく聞こえます。",
+        "ne": "सामान्य अफिसमा म्यानेजर र उच्च पदाधिकारीलाई पहिलो दिनदेखि नै पहिलो नामले बोलाइन्छ; \"Boss\", \"Sir\" वा \"Mr. Lee\" भन्दा अस्वाभाविक सुनिन्छ।",
+        "zh": "日常职场里对主管和高管都从第一天起直呼其名，叫“Boss”“Sir”或“Mr. Lee”反而显得生硬。",
+        "ko": "일반 직장에서는 매니저나 임원도 첫날부터 이름(Jordan)으로 부르며, 'Boss', 'Sir', 'Mr. Lee'는 지나치게 딱딱하게 들려요."
+      }
+    },
+    {
+      "id": "l87-q4",
+      "prompt": {
+        "en": "It is Day 2 and you still cannot open the team's shared drive. Instead of sitting idle, how do you proactively get unblocked?",
+        "ja": "入社2日目、まだチームの共有ドライブが開けません。ただ待っている代わりに、自分から動いて解決するにはどう聞きますか？",
+        "ne": "दोस्रो दिन भइसक्यो तर अझै टिमको सेयर्ड ड्राइभ खुल्दैन। खाली हात बस्नुको सट्टा कसरी सक्रिय भएर समाधान खोज्नुहुन्छ?",
+        "zh": "入职第二天，你还是打不开团队的共享网盘。与其干坐着等，怎么主动提问推进解决？",
+        "ko": "출근 이틀째인데 아직 팀 공유 드라이브가 열리지 않습니다. 가만히 기다리는 대신 어떻게 능동적으로 해결할까요?"
+      },
+      "options": [
+        "Wait silently until next Monday hoping someone notices.",
+        "I'm still waiting on access to the shared drive - should I put in an IT ticket, or can someone on the team add me?",
+        "Your IT department is broken and slow.",
+        "I cannot do any work this week because folders are locked."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Offering two clear action paths (\"put in an IT ticket, or can someone on the team add me?\") gets you unblocked in seconds.",
+        "ja": "「ITチケットを出すべきか、チームの誰かが追加できるか」と具体的な2択で聞くと、相手も即答できてすぐ解決します。",
+        "ne": "\"आईटी टिकट हालौँ कि टिमकै कसैले थपिदिन मिल्छ?\" भनी दुई स्पष्ट विकल्प सोध्दा तुरुन्त समाधान निस्कन्छ।",
+        "zh": "给出两个具体解决路径（“提 IT 工单还是团队直接拉我”），同事一秒就能指路帮你打通权限。",
+        "ko": "'IT 티켓을 올릴지, 팀원이 바로 추가해 줄 수 있는지' 두 가지 구체적인 방법을 물으면 즉시 해결책을 안내받을 수 있어요."
+      }
+    },
+    {
+      "id": "l87-q5",
+      "prompt": {
+        "en": "You want to make sure you follow your new team's preferred communication style for quick everyday questions. What do you ask your onboarding buddy?",
+        "ja": "日常のちょっとした質問をする際、新しいチームで好まれる連絡スタイルに合わせたいです。オンボーディング担当の先輩にどう聞きますか？",
+        "ne": "सानातिना दैनिक प्रश्नका लागि नयाँ टिमले कुन माध्यम रुचाउँछ भनी बुझ्न अनबोर्डिङ बडीलाई के सोध्नुहुन्छ?",
+        "zh": "你想了解新团队平时问小问题更习惯用哪种沟通方式，该怎么问入职导师？",
+        "ko": "간단한 일상 질문을 할 때 새 팀이 선호하는 소통 방식을 맞추고 싶습니다. 온보딩 버디에게 어떻게 물어볼까요?"
+      },
+      "options": [
+        "Am I allowed to speak to coworkers?",
+        "Schedule a 60-minute meeting every time I have one small question.",
+        "Quick question on team norms - do people prefer quick messages, email, or short calls for fast questions?",
+        "Never message anyone during Week 1."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Checking unwritten team norms early saves guesswork and shows thoughtful awareness.",
+        "ja": "チームの暗黙の習慣（team norms）を最初に確認しておくと、連絡手段で迷わず気配りも伝わります。",
+        "ne": "सुरुमै टिमको सञ्चार बानी (team norms) सोध्दा अन्दाज गर्नुपर्दैन र तपाईंको सजगता पनि देखिन्छ।",
+        "zh": "尽早问清团队的沟通默契（team norms），既免去瞎猜，又体现出细致周到的职业意识。",
+        "ko": "팀의 소통 관습(team norms)을 초반에 확인해 두면 눈치 보느라 헤매지 않고 센스 있게 적응할 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 86,
+    "title": "Smart Candidate Questions & Negotiating an Offer",
+    "localizedTitle": {
+      "en": "Smart Candidate Questions & Negotiating an Offer",
+      "ja": "印象に残る逆質問とオファー条件の交渉術",
+      "ne": "स्मार्ट प्रतिप्रश्न र जागिरको अफरमा मोलमोलाइ गर्ने कला",
+      "zh": "高水平反问与录用通知谈薪技巧",
+      "ko": "인상 깊은 역질문과 처우(오퍼) 협상하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 88,
+    "title": "Clarifying Tasks, Priorities & Deadlines",
+    "localizedTitle": {
+      "en": "Clarifying Tasks, Priorities & Deadlines",
+      "ja": "タスクの範囲・優先順位・締め切りを確認する",
+      "ne": "कामको दायरा, प्राथमिकता र समयसीमा स्पष्ट पार्ने",
+      "zh": "确认任务范围、优先级与截止时间",
+      "ko": "업무 범위, 우선순위, 마감 기한 명확히 확인하기"
+    }
+  }
+}

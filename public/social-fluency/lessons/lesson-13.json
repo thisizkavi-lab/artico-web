@@ -1,0 +1,1921 @@
+{
+  "lessonNumber": 13,
+  "slug": "talking-about-what-you-do",
+  "title": "Talking About What You Do",
+  "localizedTitle": {
+    "en": "Talking About What You Do",
+    "ja": "仕事や普段していることの話",
+    "ne": "आफ्नो काम वा दैनिक व्यस्तताबारे कुराकानी",
+    "zh": "聊聊你平时做什么工作或学业",
+    "ko": "하는 일과 일상 활동 이야기하기"
+  },
+  "unitRoman": "I",
+  "unitTitle": "People & Everyday Life",
+  "localizedUnitTitle": {
+    "en": "People & Everyday Life",
+    "ja": "人とのつながりと毎日の暮らし",
+    "ne": "मानिसहरू र दैनिक जीवन",
+    "zh": "人际交往与日常生活",
+    "ko": "사람들과 일상생활"
+  },
+  "subunitLetter": "B",
+  "subunitTitle": "Small Talk, Time & Making Plans",
+  "localizedSubunitTitle": {
+    "en": "Small Talk, Time & Making Plans",
+    "ja": "雑談・時間・予定の立て方",
+    "ne": "छोटो गफगाफ, समय र भेटघाटको योजना",
+    "zh": "轻松闲聊、时间表达与约见面",
+    "ko": "스몰토크 · 시간 · 약속 잡기"
+  },
+  "goal": {
+    "en": "Ask and answer \"So what do you do?\" in one relaxed human sentence whether you work full-time, study, freelance, or are job-hunting.",
+    "ja": "会社員・学生・フリーランス・求職中などどんな状況でも、「So what do you do?」を面接っぽくならず自然な一文で聞き合えるようになります。",
+    "ne": "जागिर, पढाइ, स्वतन्त्र काम वा कामको खोजी जेसुकैमा भए पनि अन्तर्वार्ता जस्तो नबनाई सहज एक वाक्यमा \"So what do you do?\" सोध्न र जवाफ दिन सिक्नुहोस्।",
+    "zh": "无论你是全职上班、读研、自由职业还是正在找工作，都能用轻松自然的一句话问好并答好“So what do you do?”。",
+    "ko": "직장인, 학생, 프리랜서, 구직 중 어떤 상황이든 면접처럼 딱딱하지 않게 자연스러운 한 문장으로 하는 일을 묻고 답할 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Whether you are at a friend's birthday dinner or chatting with a neighbor, \"So what do you do?\" comes up constantly. Answering in one conversational line - whether you work full-time, study, freelance, or are between jobs - keeps things relaxed instead of sounding like an interview.",
+        "ja": "友だちの誕生日ディナーでも近所の人との立ち話でも、「普段どんなことをしてるの？」という話題はしょっちゅう出てきます。会社勤めでも、学生やフリーランス、転職活動中でも、会話らしい一文で返すだけで面接のような堅さがなくなります。",
+        "ne": "साथीको जन्मदिनको डिनर होस् वा छिमेकीसँगको भेट, \"तपाईं के गर्नुहुन्छ नि?\" भन्ने प्रश्न बारम्बार आउँछ। फुल-टाइम काम, पढाइ, फ्रिलान्सिङ वा जागिरको खोजी जे भए पनि बोलीचालीको एक सहज वाक्यमा जवाफ दिँदा अन्तर्वार्ता जस्तो औपचारिक लाग्दैन।",
+        "zh": "无论是在朋友的生日聚餐上还是和邻居闲聊，“So what do you do?”几乎每次都会出现。不管你是全职工作、读书、做自由职业还是在看新机会，用一句自然的口语作答，就能让气氛保持轻松，而不像在面试。",
+        "ko": "친구 생일 모임이든 이웃과의 짧은 수다든 \"무슨 일 하세요?\"라는 질문은 늘 빠지지 않아요. 직장 생활, 학업, 프리랜서, 이직 준비 중 무엇이든 일상적인 한 문장으로 답하면 면접 같은 어색함 없이 편안한 분위기가 유지됩니다."
+      }
+    ],
+    "scene": "office-desk",
+    "sceneFraming": "spot",
+    "seed": 13
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Asking & Sharing What You Do for Work",
+        "ja": "普段の仕事を自然に尋ねる・答える",
+        "ne": "आफ्नो कामबारे सहजै सोध्ने र बताउने",
+        "zh": "自然询问并介绍自己的日常工作",
+        "ko": "하는 일을 자연스럽게 묻고 소개하기"
+      },
+      "shortTitle": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "lead": {
+        "en": "Ask what someone does without sounding stiff, explain your field in one clear line, and follow up warmly to build rapport.",
+        "ja": "堅苦しくならずに相手の仕事を尋ね、自分の分野をシンプルに伝えて、距離が縮まるフォロー質問を返しましょう。",
+        "ne": "औपचारिक नबनी अर्काको काम सोध्नुहोस्, आफ्नो क्षेत्र एक सरल वाक्यमा बताउनुहोस् र अपनापन बढाउने प्रश्न थप्नुहोस्।",
+        "zh": "用轻松的口吻询问对方做什么工作，一句话说清自己的行业，再顺势追问拉近距离。",
+        "ko": "딱딱하지 않게 상대방의 일을 묻고, 내 분야를 한 문장으로 설명한 뒤 친근한 후속 질문을 건네 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Swapping what kind of work you do and asking easy, friendly follow-up questions.",
+        "ja": "どんな分野の仕事をしているかを話し合い、気軽に感想やきっかけを尋ねる場面です。",
+        "ne": "कुन क्षेत्रमा काम गरिन्छ भनी साटासाट गर्दै रमाइलो गरी थप कुरा सोध्दै।",
+        "zh": "轻松交流各自从事的行业，并顺势询问工作感受与日常。",
+        "ko": "서로 어떤 분야에서 일하는지 나누고 가볍게 후속 질문을 주고받는 장면이에요."
+      },
+      "phraseSeed": 131,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l13-sit01-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l13-cl-1",
+              "situation": {
+                "en": "Asking & answering what you do for work",
+                "ja": "仕事を尋ねる・自分の分野をわかりやすく答える",
+                "ne": "कुन काम गरिन्छ भनी सोध्दा र सहज जवाफ दिँदा",
+                "zh": "自然问候做什么工作并报出行业领域",
+                "ko": "하는 일 묻고 내 직무·분야 자연스럽게 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "New acquaintance",
+                "ja": "相手の質問",
+                "ne": "अर्को व्यक्ति",
+                "zh": "对方问",
+                "ko": "상대방 질문"
+              },
+              "replyRole": {
+                "en": "How you answer",
+                "ja": "あなたの答え",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l13-p-1",
+                  "en": "So what do you do?",
+                  "spokenText": "So what do you do?",
+                  "tag": {
+                    "en": "Most common",
+                    "ja": "いちばん定番",
+                    "ne": "सबैभन्दा चल्ती",
+                    "zh": "最常用",
+                    "ko": "가장 흔한 표현"
+                  },
+                  "meaning": {
+                    "en": "Asking & answering what you do for work",
+                    "ja": "普段どんなことをされてるの？",
+                    "ne": "अनि तपाईं के गर्नुहुन्छ नि?",
+                    "zh": "话说你平时是做什么的？",
+                    "ko": "평소에 어떤 일 하세요?"
+                  }
+                },
+                {
+                  "id": "l13-p-2",
+                  "en": "What kind of work do you do?",
+                  "spokenText": "What kind of work do you do?",
+                  "tag": {
+                    "en": "Warm",
+                    "ja": "やわらかい",
+                    "ne": "न्यानो",
+                    "zh": "温和",
+                    "ko": "부드럽게"
+                  },
+                  "meaning": {
+                    "en": "Asking & answering what you do for work",
+                    "ja": "どんなお仕事をされてるの？",
+                    "ne": "तपाईं कुन खालको काम गर्नुहुन्छ?",
+                    "zh": "你是做哪一行工作的？",
+                    "ko": "어떤 분야의 일을 하세요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l13-r-1",
+                  "en": "I work in marketing.",
+                  "spokenText": "I work in marketing.",
+                  "tag": {
+                    "en": "Broad field",
+                    "ja": "業界・分野",
+                    "ne": "क्षेत्र",
+                    "zh": "报领域",
+                    "ko": "분야 소개"
+                  },
+                  "meaning": {
+                    "en": "Asking & answering what you do for work",
+                    "ja": "マーケティングの仕事をしてるよ。",
+                    "ne": "म मार्केटिङ क्षेत्रमा काम गर्छु।",
+                    "zh": "我做市场营销。",
+                    "ko": "마케팅 쪽에서 일해요."
+                  }
+                },
+                {
+                  "id": "l13-r-2",
+                  "en": "I'm a software engineer at a small startup.",
+                  "spokenText": "I'm a software engineer at a small startup.",
+                  "tag": {
+                    "en": "Role + setting",
+                    "ja": "職種＋環境",
+                    "ne": "पद र ठाउँ",
+                    "zh": "职位+公司类型",
+                    "ko": "직무 + 회사"
+                  },
+                  "meaning": {
+                    "en": "Asking & answering what you do for work",
+                    "ja": "小さなスタートアップでソフトウェアエンジニアをしてるよ。",
+                    "ne": "म एउटा सानो स्टार्टअपमा सफ्टवेयर इन्जिनियर छु।",
+                    "zh": "我在一家小型初创公司做软件工程师。",
+                    "ko": "작은 스타트업에서 소프트웨어 엔지니어로 일하고 있어요."
+                  }
+                },
+                {
+                  "id": "l13-r-3",
+                  "en": "I work full-time in healthcare operations.",
+                  "spokenText": "I work full time in healthcare operations.",
+                  "tag": {
+                    "en": "Full-time",
+                    "ja": "フルタイム",
+                    "ne": "फुल-टाइम",
+                    "zh": "全职",
+                    "ko": "풀타임"
+                  },
+                  "meaning": {
+                    "en": "Asking & answering what you do for work",
+                    "ja": "医療関係の運営部門でフルタイム勤務してるんだ。",
+                    "ne": "म स्वास्थ्य सेवाको सञ्चालनतर्फ फुल-टाइम काम गर्छु।",
+                    "zh": "我在医疗运营部门做全职工作。",
+                    "ko": "헬스케어 운영 쪽에서 풀타임으로 일해요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Avoid stiff textbook lines like \"What is your job?\" or \"What is your occupation?\" - \"So what do you do?\" is friendly, and naming your field is clearer than internal titles.",
+                "ja": "\"What is your job?\" のような硬い聞き方は避けましょう。\"So what do you do?\" が定番で、答えるときは肩書きより分野名の方が伝わります。",
+                "ne": "\"What is your job?\" जस्तो किताबी प्रश्न नगर्नुहोस्। \"So what do you do?\" सहज छ, र पदभन्दा कामको क्षेत्र बताउँदा प्रस्ट हुन्छ।",
+                "zh": "避免 “What is your job?” 这种生硬课本问句；用 “So what do you do?” 最自然，回答时说清行业比报内部头衔更好懂。",
+                "ko": "\"What is your job?\"처럼 딱딱한 표현은 피하고 \"So what do you do?\"를 쓰세요. 대답할 때도 직함보다 일하는 분야를 말해 주는 게 쉬워요."
+              }
+            },
+            {
+              "id": "l13-cl-2",
+              "situation": {
+                "en": "Sharing honestly how you like your job",
+                "ja": "仕事のやりがいや働き方を率直に答える",
+                "ne": "आफ्नो काम कस्तो लाग्छ भनी खुलस्त जवाफ दिँदा",
+                "zh": "坦诚又积极地回应自己对工作的感受",
+                "ko": "일이 어떤지 솔직하고 기분 좋게 대답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "They follow up",
+                "ja": "相手の質問",
+                "ne": "थप प्रश्न",
+                "zh": "对方追问",
+                "ko": "상대방 질문"
+              },
+              "replyRole": {
+                "en": "Balanced reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l13-p-3",
+                  "en": "Oh cool, how do you like it?",
+                  "spokenText": "Oh cool, how do you like it?",
+                  "meaning": {
+                    "en": "Sharing honestly how you like your job",
+                    "ja": "へえいいね、やってみてどう？",
+                    "ne": "ए क्या बात, काम कस्तो लाग्छ नि?",
+                    "zh": "哦挺酷的，做起来感觉怎么样？",
+                    "ko": "오 좋네요, 해 보니 어떠세요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l13-r-4",
+                  "en": "Honestly, it's busy, though I really like my team.",
+                  "spokenText": "Honestly, it's busy, though I really like my team.",
+                  "tag": {
+                    "en": "Busy + positive",
+                    "ja": "本音＋良い点",
+                    "ne": "व्यस्त तर रमाइलो",
+                    "zh": "忙但开心",
+                    "ko": "솔직 + 긍정"
+                  },
+                  "meaning": {
+                    "en": "Sharing honestly how you like your job",
+                    "ja": "正直かなり忙しいけど、チームのみんながすごく好きなんだ。",
+                    "ne": "साँचो भन्नुपर्दा काम व्यस्त छ, तर मलाई मेरो टिम असाध्यै मन पर्छ।",
+                    "zh": "老实说挺忙的，不过我特别喜欢我们团队。",
+                    "ko": "솔직히 바쁘긴 한데, 팀원들이 정말 좋아서 만족해요."
+                  }
+                },
+                {
+                  "id": "l13-r-5",
+                  "en": "I really enjoy it - mostly remote work right now.",
+                  "spokenText": "I really enjoy it, mostly remote work right now.",
+                  "tag": {
+                    "en": "Remote",
+                    "ja": "リモート勤務",
+                    "ne": "रिमोट काम",
+                    "zh": "远程办公",
+                    "ko": "재택근무"
+                  },
+                  "meaning": {
+                    "en": "Sharing honestly how you like your job",
+                    "ja": "すごく楽しくやってるよ - 今はほとんどリモートワークなんだ。",
+                    "ne": "मलाई निकै रमाइलो लागिरहेको छ - अहिले प्रायः रिमोट वर्क नै छ।",
+                    "zh": "我做得很开心 - 目前大部分时间都是远程办公。",
+                    "ko": "아주 즐겁게 일하고 있어요 - 지금은 대부분 재택근무예요."
+                  }
+                },
+                {
+                  "id": "l13-r-6",
+                  "en": "I love it! A coworker actually invited me tonight.",
+                  "spokenText": "I love it! A coworker actually invited me tonight.",
+                  "tag": {
+                    "en": "Great team",
+                    "ja": "職場のつながり",
+                    "ne": "सहकर्मीको निम्तो",
+                    "zh": "同事关系好",
+                    "ko": "동료와 친분"
+                  },
+                  "meaning": {
+                    "en": "Sharing honestly how you like your job",
+                    "ja": "最高だよ！今日も実は同僚に誘われて来たんだ。",
+                    "ne": "मलाई एकदम मन पर्छ! आज पनि सहकर्मीकै निम्तोमा आएको हुँ।",
+                    "zh": "超喜欢！今晚还是同事拉我一起来的呢。",
+                    "ko": "정말 좋아요! 오늘도 사실 직장 동료가 초대해서 왔거든요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Pairing one honest detail with one bright spot sounds genuine without turning into a complaint.",
+                "ja": "「忙しいけどチームが好き」のように本音とプラス面を組み合わせると、愚痴っぽくならず好印象です。",
+                "ne": "व्यस्ततासँगै एउटा राम्रो पक्ष जोड्दा गुनासो जस्तो नसुनिई स्वाभाविक लाग्छ।",
+                "zh": "把一点真实忙碌和喜欢的亮点放一起说，听起来真诚又不像是抱怨。",
+                "ko": "솔직한 점 하나에 좋은 점을 함께 말하면 불평처럼 들리지 않고 훨씬 자연스러워요."
+              }
+            },
+            {
+              "id": "l13-cl-3",
+              "situation": {
+                "en": "Following up warmly on someone else's work",
+                "ja": "相手の仕事への興味やきっかけを気軽に尋ねる",
+                "ne": "अर्काको कामबारे चासो देखाउँदै प्रश्न सोध्दा",
+                "zh": "好奇又友好地追问对方怎么入行或日常节奏",
+                "ko": "상대방의 일에 호기심을 보이며 후속 질문하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Your follow-up",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你接着问",
+                "ko": "내 후속 질문"
+              },
+              "replyRole": {
+                "en": "How they reply",
+                "ja": "相手の答え",
+                "ne": "अर्कोको जवाफ",
+                "zh": "对方回答",
+                "ko": "상대방 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l13-p-4",
+                  "en": "How'd you get into that?",
+                  "spokenText": "How'd you get into that?",
+                  "tag": {
+                    "en": "Story opener",
+                    "ja": "きっかけを聞く",
+                    "ne": "सुरुवातको कथा",
+                    "zh": "问入行经历",
+                    "ko": "계기 묻기"
+                  },
+                  "meaning": {
+                    "en": "Following up warmly on someone else's work",
+                    "ja": "どういうきっかけでその仕事を始めたの？",
+                    "ne": "त्यो क्षेत्रमा कसरी लाग्नुभयो नि?",
+                    "zh": "你当初是怎么入这一行的呀？",
+                    "ko": "어떻게 그 일을 시작하게 되셨어요?"
+                  }
+                },
+                {
+                  "id": "l13-p-5",
+                  "en": "That sounds super interesting - what's a typical day like?",
+                  "spokenText": "That sounds super interesting, what's a typical day like?",
+                  "tag": {
+                    "en": "Unfamiliar field",
+                    "ja": "珍しい分野",
+                    "ne": "नौलो क्षेत्र",
+                    "zh": "陌生行业",
+                    "ko": "생소한 분야"
+                  },
+                  "meaning": {
+                    "en": "Following up warmly on someone else's work",
+                    "ja": "すごく面白そうだね - 普段はどんな1日なの？",
+                    "ne": "सुन्दै कस्तो रोचक लाग्यो - सामान्यतया दिनभरि कस्तो काम हुन्छ?",
+                    "zh": "听起来超有意思 - 平时一天大概是怎么过的？",
+                    "ko": "진짜 흥미롭네요 - 보통 하루 일과가 어떻게 돼요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l13-r-7",
+                  "en": "I started as a summer intern and ended up loving it!",
+                  "spokenText": "I started as a summer intern and ended up loving it!",
+                  "meaning": {
+                    "en": "Following up warmly on someone else's work",
+                    "ja": "夏休みのインターンで始めて、そのまま好きになっちゃったんだ！",
+                    "ne": "ग्रीष्मकालीन इन्टर्नका रूपमा सुरु गरेँ र काम मन पर्न थाल्यो!",
+                    "zh": "一开始只是暑期实习，结果做着做着就爱上了！",
+                    "ko": "여름 인턴으로 시작했는데 일하다 보니 푹 빠졌어요!"
+                  }
+                },
+                {
+                  "id": "l13-r-8",
+                  "en": "Every day's a little different, which keeps it fun.",
+                  "spokenText": "Every day's a little different, which keeps it fun.",
+                  "meaning": {
+                    "en": "Following up warmly on someone else's work",
+                    "ja": "毎日少しずつ違うことがあるから、飽きずに楽しいよ。",
+                    "ne": "हरेक दिन अलि फरक हुन्छ, त्यसैले रमाइलो लागिरहन्छ।",
+                    "zh": "每天安排都不太一样，所以还挺有意思的。",
+                    "ko": "매일 조금씩 하는 일이 달라서 지루할 틈이 없어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"How'd you get into that?\" invites a fun personal story instead of technical jargon or money talk.",
+                "ja": "\"How'd you get into that?\" と聞けば、専門知識がなくても相手自身の面白いエピソードを引き出せます。",
+                "ne": "\"How'd you get into that?\" सोध्दा प्राविधिक कुराको साटो रमाइलो व्यक्तिगत कथा सुन्न पाइन्छ।",
+                "zh": "问一句 “How'd you get into that?” 能直接引出有趣的个人入行故事，不用怕听不懂专业术语。",
+                "ko": "\"How'd you get into that?\"이라고 물으면 전문 용어 대신 재미있는 개인 경험담을 들을 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l13-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Chatting About Work at a Housewarming Party",
+            "ja": "引っ越し祝いの集まりで仕事の話をする",
+            "ne": "घरपैँचो जमघटमा कामबारे गफगाफ",
+            "zh": "在乔迁聚会上聊聊各自的工作",
+            "ko": "집들이 모임에서 하는 일 이야기하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Saturday night at a friend's housewarming party. Raju grabs a drink near the snack table and starts chatting with another guest, Asha.",
+            "ja": "土曜の夜、友だちの引っ越し祝いにて。ラジュは軽食テーブルのそばで飲み物を手に取り、ゲストのひとりであるアシャと話し始めます。",
+            "ne": "शनिबार राति साथीको घरपैँचो जमघटमा। राजु खाजाको टेबलनेर पेय लिएर अर्की पाहुना आशासँग गफ गर्न थाल्छन्।",
+            "zh": "周六晚上在朋友的乔迁派对上。拉朱在零食桌旁拿了杯饮料，和另一位客人阿莎聊了起来。",
+            "ko": "토요일 밤 친구의 집들이 자리. 라주는 간식 테이블 옆에서 음료를 집어 들고 다른 손님인 아샤와 이야기를 나눕니다."
+          },
+          "turns": [
+            {
+              "id": "l13-c1-t1",
+              "who": "Asha",
+              "avatar": "maya",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "So what do you do?",
+              "spokenText": "So what do you do?",
+              "highlights": [
+                "So what do you do?"
+              ],
+              "meaning": {
+                "en": "So what do you do?",
+                "ja": "普段どんなお仕事をされてるの？",
+                "ne": "अनि तपाईं के काम गर्नुहुन्छ नि?",
+                "zh": "话说你平时是做什么工作的？",
+                "ko": "평소에 어떤 일 하세요?"
+              }
+            },
+            {
+              "id": "l13-c1-t2",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "I'm a software engineer at a small startup. You?",
+              "spokenText": "I'm a software engineer at a small startup. You?",
+              "highlights": [
+                "I'm a software engineer at a small startup"
+              ],
+              "meaning": {
+                "en": "I'm a software engineer at a small startup. You?",
+                "ja": "小さなスタートアップでソフトウェアエンジニアをしてるよ。そっちは？",
+                "ne": "म एउटा सानो स्टार्टअपमा सफ्टवेयर इन्जिनियर छु। अनि तपाईं नि?",
+                "zh": "我在一家小型初创公司做软件工程师。你呢？",
+                "ko": "작은 스타트업에서 소프트웨어 엔지니어로 일해요. 그쪽은요?"
+              }
+            },
+            {
+              "id": "l13-c1-t3",
+              "who": "Asha",
+              "avatar": "maya",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "I work in marketing! Oh cool, how do you like it?",
+              "spokenText": "I work in marketing! Oh cool, how do you like it?",
+              "highlights": [
+                "I work in marketing",
+                "Oh cool, how do you like it?"
+              ],
+              "meaning": {
+                "en": "I work in marketing! Oh cool, how do you like it?",
+                "ja": "私はマーケティングの仕事をしてるよ！へえいいね、やってみてどう？",
+                "ne": "म मार्केटिङमा काम गर्छु! ए क्या बात, काम कस्तो लाग्छ नि?",
+                "zh": "我做市场营销！哦挺酷的，做起来感觉怎么样？",
+                "ko": "전 마케팅 쪽에서 일해요! 오 좋네요, 해 보니 어떠세요?"
+              }
+            },
+            {
+              "id": "l13-c1-t4",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Honestly, it's busy, though I really like my team!",
+              "spokenText": "Honestly, it's busy, though I really like my team!",
+              "highlights": [
+                "Honestly, it's busy, though I really like my team"
+              ],
+              "meaning": {
+                "en": "Honestly, it's busy, though I really like my team!",
+                "ja": "正直かなり忙しいけど、チームのみんながすごく好きなんだ！",
+                "ne": "साँचो भन्नुपर्दा काम व्यस्त छ, तर मलाई मेरो टिम असाध्यै मन पर्छ!",
+                "zh": "老实说挺忙的，不过我特别喜欢我们团队！",
+                "ko": "솔직히 바쁘긴 한데, 팀원들이 진짜 좋아서 만족해요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "School, Freelancing, Job-Hunting & Life Outside Work",
+        "ja": "学生・フリーランス・転職中や仕事以外の話",
+        "ne": "पढाइ, फ्रिलान्सिङ, कामको खोजी र बाहिरको रुचि",
+        "zh": "读研、自由职业、换工作期与业余生活",
+        "ko": "학업·프리랜서·이직 준비와 퇴근 후 일상 이야기"
+      },
+      "shortTitle": {
+        "en": "School, Freelance & Hobbies",
+        "ja": "学業・フリー・趣味",
+        "ne": "पढाइ र बाहिरी रुचि",
+        "zh": "学业、自由职业与爱好",
+        "ko": "학업·프리랜서·취미"
+      },
+      "lead": {
+        "en": "Answer smoothly when you're in grad school, freelancing, or between roles, and pivot into fun things outside of work.",
+        "ja": "大学院生やフリーランス、転職活動中の状況を明るく伝え、仕事以外の楽しみへと自然に話を広げましょう。",
+        "ne": "पढ्दै गरेको, फ्रिलान्सिङ वा अर्को जागिर खोज्दै गरेको अवस्था सहजै बताउनुहोस् र कामबाहिरका रमाइला कुरा जोड्नुहोस्।",
+        "zh": "自信介绍读研、自由职业或换工作空档期，并顺畅切换到工作之外的兴趣爱好。",
+        "ko": "대학원 재학, 프리랜서, 이직 준비 중인 상황을 당당하게 말하고 일 밖의 취미 이야기로 자연스럽게 넓혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "cafe-counter",
+      "phraseSceneCaption": {
+        "en": "Catching up over coffee about grad school, job-hunting, and fun classes outside of work.",
+        "ja": "カフェでコーヒーを飲みながら、転職活動やフリーの仕事、最近の習い事について話す場面です。",
+        "ne": "कफी पिउँदै कामको खोजी, फ्रिलान्स काम र फुर्सदको सोखबारे गफ गर्दै।",
+        "zh": "在咖啡馆边喝咖啡边聊换工作近况、自由设计接单与业余兴趣课。",
+        "ko": "카페에서 커피를 마시며 이직 준비와 프리랜서 작업, 요즘 배우는 취미를 이야기하는 장면이에요."
+      },
+      "phraseSeed": 132,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l13-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l13-cl-4",
+              "situation": {
+                "en": "Answering as a student, freelancer, or part-timer",
+                "ja": "学生・フリーランス・アルバイトをしながらの答え方",
+                "ne": "विद्यार्थी, फ्रिलान्सर वा पार्ट-टाइम कामदारका रूपमा बताउँदा",
+                "zh": "以学生、自由职业或兼职身份回答",
+                "ko": "학생, 프리랜서, 파트타임으로 일할 때 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "They ask",
+                "ja": "相手の質問",
+                "ne": "अर्कोको प्रश्न",
+                "zh": "对方问",
+                "ko": "상대방 질문"
+              },
+              "replyRole": {
+                "en": "Clear answers",
+                "ja": "あなたの答え",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l13-p-6",
+                  "en": "Are you working, or in school right now?",
+                  "spokenText": "Are you working, or in school right now?",
+                  "meaning": {
+                    "en": "Answering as a student, freelancer, or part-timer",
+                    "ja": "今は働いてる？それとも学校に通ってるの？",
+                    "ne": "तपाईं अहिले काम गर्दै हुनुहुन्छ कि पढ्दै हुनुहुन्छ?",
+                    "zh": "你现在是在上班，还是在读书呀？",
+                    "ko": "지금 일하고 계세요, 아니면 학교 다니세요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l13-r-9",
+                  "en": "I'm in grad school studying data science.",
+                  "spokenText": "I'm in grad school studying data science.",
+                  "tag": {
+                    "en": "Grad school",
+                    "ja": "大学院",
+                    "ne": "स्नातकोत्तर",
+                    "zh": "读研",
+                    "ko": "대학원"
+                  },
+                  "meaning": {
+                    "en": "Answering as a student, freelancer, or part-timer",
+                    "ja": "大学院でデータサイエンスを勉強してるよ。",
+                    "ne": "म स्नातकोत्तर तहमा डेटा साइन्स पढ्दै छु।",
+                    "zh": "我在读研，学数据科学。",
+                    "ko": "대학원에서 데이터 사이언스를 전공하고 있어요."
+                  }
+                },
+                {
+                  "id": "l13-r-10",
+                  "en": "I do freelance graphic design.",
+                  "spokenText": "I do freelance graphic design.",
+                  "tag": {
+                    "en": "Freelance",
+                    "ja": "フリーランス",
+                    "ne": "फ्रिलान्स",
+                    "zh": "自由职业",
+                    "ko": "프리랜서"
+                  },
+                  "meaning": {
+                    "en": "Answering as a student, freelancer, or part-timer",
+                    "ja": "フリーでグラフィックデザインをしてるんだ。",
+                    "ne": "म स्वतन्त्र रूपमा ग्राफिक डिजाइनको काम गर्छु।",
+                    "zh": "我做自由平面设计。",
+                    "ko": "프리랜서로 그래픽 디자인 일을 해요."
+                  }
+                },
+                {
+                  "id": "l13-r-11",
+                  "en": "In school, and I work part-time at a campus bookstore.",
+                  "spokenText": "In school, and I work part time at a campus bookstore.",
+                  "tag": {
+                    "en": "Part-time",
+                    "ja": "バイト両立",
+                    "ne": "पार्ट-टाइम",
+                    "zh": "兼职",
+                    "ko": "파트타임"
+                  },
+                  "meaning": {
+                    "en": "Answering as a student, freelancer, or part-timer",
+                    "ja": "学校に通いながら、学内の書店でパートタイムで働いてるよ。",
+                    "ne": "पढ्दै छु, अनि क्याम्पस नजिकैको पुस्तक पसलमा पार्ट-टाइम काम गर्छु।",
+                    "zh": "还在上学，同时在校园书店兼职。",
+                    "ko": "학교 다니면서 캠퍼스 서점에서 파트타임으로 일해요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Are you working, or in school right now?\" is a warm, inclusive question for students, freelancers, and young professionals alike.",
+                "ja": "\"Are you working, or in school right now?\" は、学生にも社会人にも気兼ねなく聞けるオープンな表現です。",
+                "ne": "\"Are you working, or in school right now?\" विद्यार्थी र काम गर्ने दुवैलाई सहज लाग्ने खुला प्रश्न हो।",
+                "zh": "“Are you working, or in school right now?” 既包容又友好，对在读或工作的同龄人都很适用。",
+                "ko": "\"Are you working, or in school right now?\"는 학생과 직장인 모두에게 부담 없이 건넬 수 있는 열린 질문이에요."
+              }
+            },
+            {
+              "id": "l13-cl-5",
+              "situation": {
+                "en": "Answering confidently when between jobs",
+                "ja": "求職中や転職活動中の状況を明るく答える",
+                "ne": "नयाँ काम खोज्दै गर्दाको अवस्था आत्मविश्वाससाथ बताउँदा",
+                "zh": "处于求职或换工作空档期时自信回应",
+                "ko": "구직·이직 준비 중일 때 당당하게 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "When asked about work",
+                "ja": "仕事について聞かれたら",
+                "ne": "कामबारे सोधिँदा",
+                "zh": "被问工作近况",
+                "ko": "질문받았을 때"
+              },
+              "replyRole": {
+                "en": "Upbeat answers",
+                "ja": "前向きな返し方",
+                "ne": "सकारात्मक जवाफ",
+                "zh": "大方回答",
+                "ko": "당당한 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l13-p-7",
+                  "en": "What kind of work are you in?",
+                  "spokenText": "What kind of work are you in?",
+                  "meaning": {
+                    "en": "Answering confidently when between jobs",
+                    "ja": "どんな分野のお仕事をされてるんですか？",
+                    "ne": "तपाईं कुन खालको काममा हुनुहुन्छ?",
+                    "zh": "你是做哪一行的呀？",
+                    "ko": "어떤 쪽 일을 하고 계세요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l13-r-12",
+                  "en": "I'm actually between roles right now and looking at design jobs.",
+                  "spokenText": "I'm actually between roles right now and looking at design jobs.",
+                  "tag": {
+                    "en": "Job-hunting",
+                    "ja": "転職活動中",
+                    "ne": "नयाँ कामको खोजी",
+                    "zh": "看新机会",
+                    "ko": "이직 준비 중"
+                  },
+                  "meaning": {
+                    "en": "Answering confidently when between jobs",
+                    "ja": "実は今ちょうど次の仕事を探してるところで、デザイン系を見てるんだ。",
+                    "ne": "खासमा म अहिले कामको बीचको खाली समयमा छु र डिजाइनतिरको जागिर हेर्दै छु।",
+                    "zh": "其实我目前正好在换工作，正在看设计类的机会。",
+                    "ko": "사실 지금 이직 준비 중이라 디자인 쪽 자리를 알아보고 있어요."
+                  }
+                },
+                {
+                  "id": "l13-r-13",
+                  "en": "Just wrapping up an internship and seeing what's next.",
+                  "spokenText": "Just wrapping up an internship and seeing what's next.",
+                  "tag": {
+                    "en": "Finishing intern",
+                    "ja": "インターン終了",
+                    "ne": "इन्टर्नसिप सकिँदै",
+                    "zh": "实习收尾",
+                    "ko": "인턴 마무리"
+                  },
+                  "meaning": {
+                    "en": "Answering confidently when between jobs",
+                    "ja": "ちょうどインターンを終えるところで、これから次を考える感じだよ。",
+                    "ne": "इन्टर्नसिप सक्दै छु र अब के गर्ने भनेर हेर्दै छु।",
+                    "zh": "刚好快结束一段实习，正在看下一步做什么。",
+                    "ko": "막 인턴십을 마무리하면서 다음 진로를 살펴보는 중이에요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying \"between roles\" plus the field you're exploring keeps the vibe upbeat with zero awkwardness.",
+                "ja": "\"between roles\" に目指している分野を添えると、気まずさゼロで前向きな印象になります。",
+                "ne": "\"between roles\" सँगै आफूले खोजिरहेको क्षेत्र जोड्दा कुनै संकोच बिना सकारात्मक सुनिन्छ।",
+                "zh": "用 “between roles” 加上正在看的方向，听起来积极从容，完全不冷场。",
+                "ko": "\"between roles\"에 알아보고 있는 분야를 덧붙이면 어색함 없이 밝고 당당하게 들려요."
+              }
+            },
+            {
+              "id": "l13-cl-6",
+              "situation": {
+                "en": "Pivoting into hobbies & life outside of work",
+                "ja": "仕事以外の楽しい話題や趣味へ切り替える",
+                "ne": "कामबाहिरका रमाइला सोख र दैनिकीमा कुरा मोड्दा",
+                "zh": "把聊天自然转向业余爱好与生活",
+                "ko": "일 이야기는 접고 취미와 일상 이야기로 넘어가기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Skipping work talk",
+                "ja": "趣味を聞く質問",
+                "ne": "रुचि सोध्दा",
+                "zh": "转向生活爱好",
+                "ko": "취미 묻기"
+              },
+              "replyRole": {
+                "en": "Sharing life outside work",
+                "ja": "休日の楽しみ方",
+                "ne": "फुर्सदको कुरा",
+                "zh": "分享日常",
+                "ko": "일상 나누기"
+              },
+              "prompts": [
+                {
+                  "id": "l13-p-8",
+                  "en": "What keeps you busy outside of work?",
+                  "spokenText": "What keeps you busy outside of work?",
+                  "meaning": {
+                    "en": "Pivoting into hobbies & life outside of work",
+                    "ja": "仕事以外の時間はどんなことをして過ごしてるの？",
+                    "ne": "कामबाहेक अरू बेला केमा व्यस्त हुनुहुन्छ नि?",
+                    "zh": "工作之外你平时都忙些什么好玩的？",
+                    "ko": "일 외에는 요즘 뭐 하면서 시간 보내세요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l13-r-14",
+                  "en": "Lately I've been taking a beginner pottery class!",
+                  "spokenText": "Lately I've been taking a beginner pottery class!",
+                  "tag": {
+                    "en": "New class",
+                    "ja": "習い事",
+                    "ne": "नयाँ क्लास",
+                    "zh": "新学的课",
+                    "ko": "새로운 취미"
+                  },
+                  "meaning": {
+                    "en": "Pivoting into hobbies & life outside of work",
+                    "ja": "最近は初心者向けの陶芸教室に通ってるんだ！",
+                    "ne": "अचेल म सिकारुहरूका लागि माटोका भाँडा बनाउने क्लास लिँदै छु!",
+                    "zh": "最近我在上一门零基础陶艺课！",
+                    "ko": "요즘 초보자용 도자기 수업을 듣고 있어요!"
+                  }
+                },
+                {
+                  "id": "l13-r-15",
+                  "en": "On my day off, I usually go for long bike rides.",
+                  "spokenText": "On my day off, I usually go for long bike rides.",
+                  "tag": {
+                    "en": "Day off",
+                    "ja": "休日の過ごし方",
+                    "ne": "छुट्टीको दिन",
+                    "zh": "休息日",
+                    "ko": "쉬는 날"
+                  },
+                  "meaning": {
+                    "en": "Pivoting into hobbies & life outside of work",
+                    "ja": "仕事が休みの日は、だいたい自転車で遠出してるよ。",
+                    "ne": "छुट्टीको दिनमा म प्रायः लामो साइकल सवारीमा निस्किन्छु।",
+                    "zh": "休息日我通常会骑好久的自行车。",
+                    "ko": "쉬는 날엔 보통 자전거를 타고 멀리 다녀와요."
+                  }
+                },
+                {
+                  "id": "l13-r-16",
+                  "en": "I'm retired now, so I spend lots of time gardening.",
+                  "spokenText": "I'm retired now, so I spend lots of time gardening.",
+                  "tag": {
+                    "en": "Retired",
+                    "ja": "退職後",
+                    "ne": "रिटायर्ड",
+                    "zh": "退休生活",
+                    "ko": "은퇴 후"
+                  },
+                  "meaning": {
+                    "en": "Pivoting into hobbies & life outside of work",
+                    "ja": "今は退職してるから、庭いじりをして過ごすことが多いよ。",
+                    "ne": "म अहिले रिटायर्ड भइसकेँ, त्यसैले बगैँचामा धेरै समय बिताउँछु।",
+                    "zh": "我现在退休啦，所以花很多时间打理园艺。",
+                    "ko": "지금은 은퇴해서 정원 가꾸며 시간을 많이 보내요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"What keeps you busy outside of work?\" is ideal when you want to skip job talk, and \"Lately I've been...\" makes even a brand-new hobby fun to share.",
+                "ja": "仕事の話を切り上げたいときは \"What keeps you busy outside of work?\" が最適。\"Lately I've been...\" で始めたばかりの趣味も気軽に話せます。",
+                "ne": "कामको कुरा छल्न \"What keeps you busy outside of work?\" गज्जब हुन्छ, र \"Lately I've been...\" ले भर्खरै थालेको सोख सुनाउन सजिलो बनाउँछ।",
+                "zh": "想跳过职场聊生活时，用 “What keeps you busy outside of work?” 最合适；用 “Lately I've been...” 连刚入门的新爱好也能聊得很起劲。",
+                "ko": "일 이야기를 건너뛰고 싶을 땐 \"What keeps you busy outside of work?\"가 딱이고, \"Lately I've been...\"으로 막 시작한 취미도 편하게 말할 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l13-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Over Coffee: Catching Up With Asha's Roommate",
+            "ja": "翌日のカフェで：アシャのルームメイトと近況を話す",
+            "ne": "भोलिपल्ट कफीमा: आशाको रुममेटसँग हालखबर साटासाट",
+            "zh": "第二天在咖啡馆：和阿莎的室友聊近况",
+            "ko": "다음 날 카페에서: 아샤의 룸메이트와 근황 나누기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Sunday afternoon at a corner cafe. After meeting Asha at the party, Raju bumps into her roommate Sam in line and catches up over coffee.",
+            "ja": "日曜の午後、街角のカフェにて。パーティーでアシャと知り合った翌日、ラジュは列に並んでいたルームメイトのサムとばったり会い、コーヒーを飲みながら近況を話します。",
+            "ne": "आइतबार दिउँसो नजिकैको क्याफेमा। जमघटमा आशालाई भेटेको भोलिपल्ट राजु लाइनमा उनका रुममेट स्यामसँग जम्काभेट गर्छन् र कफी पिउँदै गफिन्छन्।",
+            "zh": "周日下午在街角咖啡馆。在派对上认识阿莎后，拉朱在排队时偶遇了她的室友山姆，两人端着咖啡聊起近况。",
+            "ko": "일요일 오후 동네 카페. 파티에서 아샤를 만난 다음 날, 라주는 줄을 서 있던 아샤의 룸메이트 샘과 마주쳐 커피를 마시며 근황을 나눕니다."
+          },
+          "turns": [
+            {
+              "id": "l13-c2-t1",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Are you working, or in school right now?",
+              "spokenText": "Are you working, or in school right now?",
+              "highlights": [
+                "Are you working, or in school right now?"
+              ],
+              "meaning": {
+                "en": "Are you working, or in school right now?",
+                "ja": "今は働いてる？それとも学校に通ってるの？",
+                "ne": "तपाईं अहिले काम गर्दै हुनुहुन्छ कि पढ्दै हुनुहुन्छ?",
+                "zh": "你现在是在工作，还是在读书呀？",
+                "ko": "지금 일하고 계세요, 아니면 학교 다니세요?"
+              }
+            },
+            {
+              "id": "l13-c2-t2",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "I'm actually between roles right now and looking at design jobs.",
+              "spokenText": "I'm actually between roles right now and looking at design jobs.",
+              "highlights": [
+                "I'm actually between roles right now and looking at design jobs"
+              ],
+              "meaning": {
+                "en": "I'm actually between roles right now and looking at design jobs.",
+                "ja": "実は今ちょうど転職活動中で、デザイン系の仕事を探してるんだ。",
+                "ne": "खासमा म अहिले अर्को कामको खोजीमा छु र डिजाइनतिरको जागिर हेर्दै छु।",
+                "zh": "其实我目前正好在换工作，正在看设计类的机会。",
+                "ko": "사실 지금 이직 준비 중이라 디자인 쪽 자리를 알아보고 있어요."
+              }
+            },
+            {
+              "id": "l13-c2-t3",
+              "who": "Raju",
+              "avatar": "leo",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Nice! What keeps you busy outside of work?",
+              "spokenText": "Nice! What keeps you busy outside of work?",
+              "highlights": [
+                "What keeps you busy outside of work?"
+              ],
+              "meaning": {
+                "en": "Nice! What keeps you busy outside of work?",
+                "ja": "いいね！普段の空き時間はどんなことをしてるの？",
+                "ne": "राम्रो नि! कामबाहेक अरू बेला केमा व्यस्त हुनुहुन्छ त?",
+                "zh": "挺棒的！那平时闲下来你都忙些什么呀？",
+                "ko": "멋지네요! 그럼 평소 남는 시간엔 주로 뭐 하세요?"
+              }
+            },
+            {
+              "id": "l13-c2-t4",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Lately I've been taking a beginner pottery class!",
+              "spokenText": "Lately I've been taking a beginner pottery class!",
+              "highlights": [
+                "Lately I've been taking a beginner pottery class!"
+              ],
+              "meaning": {
+                "en": "Lately I've been taking a beginner pottery class!",
+                "ja": "最近は初心者向けの陶芸教室に通ってるよ！",
+                "ne": "अचेल म सिकारुहरूका लागि माटोका भाँडा बनाउने क्लास लिँदै छु!",
+                "zh": "最近我在上一门零基础陶艺课呢！",
+                "ko": "요즘 초보자용 도자기 수업을 듣고 있어요!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l13-p-1",
+      "en": "So what do you do?",
+      "spokenText": "So what do you do?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I work in marketing.",
+        "spokenText": "I work in marketing."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "Asking & answering what you do for work - Avoid stiff textbook lines like \"What is your job?\" or \"What is your occupation?\" - \"So what do you do?\" is friendly, and naming your field is clearer than internal titles.",
+        "ja": "仕事を尋ねる・自分の分野をわかりやすく答える（\"What is your job?\" のような硬い聞き方は避けましょう。\"So what do you do?\" が定番で、答えるときは肩書きより分野名の方が伝わります。）",
+        "ne": "कुन काम गरिन्छ भनी सोध्दा र सहज जवाफ दिँदा (\"What is your job?\" जस्तो किताबी प्रश्न नगर्नुहोस्। \"So what do you do?\" सहज छ, र पदभन्दा कामको क्षेत्र बताउँदा प्रस्ट हुन्छ।)",
+        "zh": "自然问候做什么工作并报出行业领域（避免 “What is your job?” 这种生硬课本问句；用 “So what do you do?” 最自然，回答时说清行业比报内部头衔更好懂。）",
+        "ko": "하는 일 묻고 내 직무·분야 자연스럽게 답하기 (\"What is your job?\"처럼 딱딱한 표현은 피하고 \"So what do you do?\"를 쓰세요. 대답할 때도 직함보다 일하는 분야를 말해 주는 게 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Asking & answering what you do for work",
+        "ja": "普段どんなことをされてるの？",
+        "ne": "अनि तपाईं के गर्नुहुन्छ नि?",
+        "zh": "话说你平时是做什么的？",
+        "ko": "평소에 어떤 일 하세요?"
+      },
+      "scene": "office-desk",
+      "seed": 13,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l13-p-2",
+      "en": "What kind of work do you do?",
+      "spokenText": "What kind of work do you do?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I work in marketing.",
+        "spokenText": "I work in marketing."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "Asking & answering what you do for work - Avoid stiff textbook lines like \"What is your job?\" or \"What is your occupation?\" - \"So what do you do?\" is friendly, and naming your field is clearer than internal titles.",
+        "ja": "仕事を尋ねる・自分の分野をわかりやすく答える（\"What is your job?\" のような硬い聞き方は避けましょう。\"So what do you do?\" が定番で、答えるときは肩書きより分野名の方が伝わります。）",
+        "ne": "कुन काम गरिन्छ भनी सोध्दा र सहज जवाफ दिँदा (\"What is your job?\" जस्तो किताबी प्रश्न नगर्नुहोस्। \"So what do you do?\" सहज छ, र पदभन्दा कामको क्षेत्र बताउँदा प्रस्ट हुन्छ।)",
+        "zh": "自然问候做什么工作并报出行业领域（避免 “What is your job?” 这种生硬课本问句；用 “So what do you do?” 最自然，回答时说清行业比报内部头衔更好懂。）",
+        "ko": "하는 일 묻고 내 직무·분야 자연스럽게 답하기 (\"What is your job?\"처럼 딱딱한 표현은 피하고 \"So what do you do?\"를 쓰세요. 대답할 때도 직함보다 일하는 분야를 말해 주는 게 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Asking & answering what you do for work",
+        "ja": "どんなお仕事をされてるの？",
+        "ne": "तपाईं कुन खालको काम गर्नुहुन्छ?",
+        "zh": "你是做哪一行工作的？",
+        "ko": "어떤 분야의 일을 하세요?"
+      },
+      "scene": "office-desk",
+      "seed": 14,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l13-r-1",
+      "en": "I work in marketing.",
+      "spokenText": "I work in marketing.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "When someone says \"So what do you do?\" (Avoid stiff textbook lines like \"What is your job?\" or \"What is your occupation?\" - \"So what do you do?\" is friendly, and naming your field is clearer than internal titles.)",
+        "ja": "「So what do you do?」と言われたときの返事（\"What is your job?\" のような硬い聞き方は避けましょう。\"So what do you do?\" が定番で、答えるときは肩書きより分野名の方が伝わります。）",
+        "ne": "\"So what do you do?\" भन्दा फर्काउने जवाफ (\"What is your job?\" जस्तो किताबी प्रश्न नगर्नुहोस्। \"So what do you do?\" सहज छ, र पदभन्दा कामको क्षेत्र बताउँदा प्रस्ट हुन्छ।)",
+        "zh": "当对方说“So what do you do?”时的回应（避免 “What is your job?” 这种生硬课本问句；用 “So what do you do?” 最自然，回答时说清行业比报内部头衔更好懂。）",
+        "ko": "\"So what do you do?\"라고 말을 걸어왔을 때의 대답 (\"What is your job?\"처럼 딱딱한 표현은 피하고 \"So what do you do?\"를 쓰세요. 대답할 때도 직함보다 일하는 분야를 말해 주는 게 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Asking & answering what you do for work",
+        "ja": "マーケティングの仕事をしてるよ。",
+        "ne": "म मार्केटिङ क्षेत्रमा काम गर्छु।",
+        "zh": "我做市场营销。",
+        "ko": "마케팅 쪽에서 일해요."
+      },
+      "scene": "office-desk",
+      "seed": 15,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l13-r-2",
+      "en": "I'm a software engineer at a small startup.",
+      "spokenText": "I'm a software engineer at a small startup.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "When someone says \"So what do you do?\" (Avoid stiff textbook lines like \"What is your job?\" or \"What is your occupation?\" - \"So what do you do?\" is friendly, and naming your field is clearer than internal titles.)",
+        "ja": "「So what do you do?」と言われたときの返事（\"What is your job?\" のような硬い聞き方は避けましょう。\"So what do you do?\" が定番で、答えるときは肩書きより分野名の方が伝わります。）",
+        "ne": "\"So what do you do?\" भन्दा फर्काउने जवाफ (\"What is your job?\" जस्तो किताबी प्रश्न नगर्नुहोस्। \"So what do you do?\" सहज छ, र पदभन्दा कामको क्षेत्र बताउँदा प्रस्ट हुन्छ।)",
+        "zh": "当对方说“So what do you do?”时的回应（避免 “What is your job?” 这种生硬课本问句；用 “So what do you do?” 最自然，回答时说清行业比报内部头衔更好懂。）",
+        "ko": "\"So what do you do?\"라고 말을 걸어왔을 때의 대답 (\"What is your job?\"처럼 딱딱한 표현은 피하고 \"So what do you do?\"를 쓰세요. 대답할 때도 직함보다 일하는 분야를 말해 주는 게 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Asking & answering what you do for work",
+        "ja": "小さなスタートアップでソフトウェアエンジニアをしてるよ。",
+        "ne": "म एउटा सानो स्टार्टअपमा सफ्टवेयर इन्जिनियर छु।",
+        "zh": "我在一家小型初创公司做软件工程师。",
+        "ko": "작은 스타트업에서 소프트웨어 엔지니어로 일하고 있어요."
+      },
+      "scene": "office-desk",
+      "seed": 16,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l13-r-3",
+      "en": "I work full-time in healthcare operations.",
+      "spokenText": "I work full time in healthcare operations.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "When someone says \"So what do you do?\" (Avoid stiff textbook lines like \"What is your job?\" or \"What is your occupation?\" - \"So what do you do?\" is friendly, and naming your field is clearer than internal titles.)",
+        "ja": "「So what do you do?」と言われたときの返事（\"What is your job?\" のような硬い聞き方は避けましょう。\"So what do you do?\" が定番で、答えるときは肩書きより分野名の方が伝わります。）",
+        "ne": "\"So what do you do?\" भन्दा फर्काउने जवाफ (\"What is your job?\" जस्तो किताबी प्रश्न नगर्नुहोस्। \"So what do you do?\" सहज छ, र पदभन्दा कामको क्षेत्र बताउँदा प्रस्ट हुन्छ।)",
+        "zh": "当对方说“So what do you do?”时的回应（避免 “What is your job?” 这种生硬课本问句；用 “So what do you do?” 最自然，回答时说清行业比报内部头衔更好懂。）",
+        "ko": "\"So what do you do?\"라고 말을 걸어왔을 때의 대답 (\"What is your job?\"처럼 딱딱한 표현은 피하고 \"So what do you do?\"를 쓰세요. 대답할 때도 직함보다 일하는 분야를 말해 주는 게 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Asking & answering what you do for work",
+        "ja": "医療関係の運営部門でフルタイム勤務してるんだ。",
+        "ne": "म स्वास्थ्य सेवाको सञ्चालनतर्फ फुल-टाइम काम गर्छु।",
+        "zh": "我在医疗运营部门做全职工作。",
+        "ko": "헬스케어 운영 쪽에서 풀타임으로 일해요."
+      },
+      "scene": "office-desk",
+      "seed": 17,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-p-3",
+      "en": "Oh cool, how do you like it?",
+      "spokenText": "Oh cool, how do you like it?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Honestly, it's busy, though I really like my team.",
+        "spokenText": "Honestly, it's busy, though I really like my team."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "Sharing honestly how you like your job - Pairing one honest detail with one bright spot sounds genuine without turning into a complaint.",
+        "ja": "仕事のやりがいや働き方を率直に答える（「忙しいけどチームが好き」のように本音とプラス面を組み合わせると、愚痴っぽくならず好印象です。）",
+        "ne": "आफ्नो काम कस्तो लाग्छ भनी खुलस्त जवाफ दिँदा (व्यस्ततासँगै एउटा राम्रो पक्ष जोड्दा गुनासो जस्तो नसुनिई स्वाभाविक लाग्छ।)",
+        "zh": "坦诚又积极地回应自己对工作的感受（把一点真实忙碌和喜欢的亮点放一起说，听起来真诚又不像是抱怨。）",
+        "ko": "일이 어떤지 솔직하고 기분 좋게 대답하기 (솔직한 점 하나에 좋은 점을 함께 말하면 불평처럼 들리지 않고 훨씬 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Sharing honestly how you like your job",
+        "ja": "へえいいね、やってみてどう？",
+        "ne": "ए क्या बात, काम कस्तो लाग्छ नि?",
+        "zh": "哦挺酷的，做起来感觉怎么样？",
+        "ko": "오 좋네요, 해 보니 어떠세요?"
+      },
+      "scene": "office-desk",
+      "seed": 18,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-r-4",
+      "en": "Honestly, it's busy, though I really like my team.",
+      "spokenText": "Honestly, it's busy, though I really like my team.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Oh cool, how do you like it?\" (Pairing one honest detail with one bright spot sounds genuine without turning into a complaint.)",
+        "ja": "「Oh cool, how do you like it?」と言われたときの返事（「忙しいけどチームが好き」のように本音とプラス面を組み合わせると、愚痴っぽくならず好印象です。）",
+        "ne": "\"Oh cool, how do you like it?\" भन्दा फर्काउने जवाफ (व्यस्ततासँगै एउटा राम्रो पक्ष जोड्दा गुनासो जस्तो नसुनिई स्वाभाविक लाग्छ।)",
+        "zh": "当对方说“Oh cool, how do you like it?”时的回应（把一点真实忙碌和喜欢的亮点放一起说，听起来真诚又不像是抱怨。）",
+        "ko": "\"Oh cool, how do you like it?\"라고 말을 걸어왔을 때의 대답 (솔직한 점 하나에 좋은 점을 함께 말하면 불평처럼 들리지 않고 훨씬 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Sharing honestly how you like your job",
+        "ja": "正直かなり忙しいけど、チームのみんながすごく好きなんだ。",
+        "ne": "साँचो भन्नुपर्दा काम व्यस्त छ, तर मलाई मेरो टिम असाध्यै मन पर्छ।",
+        "zh": "老实说挺忙的，不过我特别喜欢我们团队。",
+        "ko": "솔직히 바쁘긴 한데, 팀원들이 정말 좋아서 만족해요."
+      },
+      "scene": "office-desk",
+      "seed": 19,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-r-5",
+      "en": "I really enjoy it - mostly remote work right now.",
+      "spokenText": "I really enjoy it, mostly remote work right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Oh cool, how do you like it?\" (Pairing one honest detail with one bright spot sounds genuine without turning into a complaint.)",
+        "ja": "「Oh cool, how do you like it?」と言われたときの返事（「忙しいけどチームが好き」のように本音とプラス面を組み合わせると、愚痴っぽくならず好印象です。）",
+        "ne": "\"Oh cool, how do you like it?\" भन्दा फर्काउने जवाफ (व्यस्ततासँगै एउटा राम्रो पक्ष जोड्दा गुनासो जस्तो नसुनिई स्वाभाविक लाग्छ।)",
+        "zh": "当对方说“Oh cool, how do you like it?”时的回应（把一点真实忙碌和喜欢的亮点放一起说，听起来真诚又不像是抱怨。）",
+        "ko": "\"Oh cool, how do you like it?\"라고 말을 걸어왔을 때의 대답 (솔직한 점 하나에 좋은 점을 함께 말하면 불평처럼 들리지 않고 훨씬 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Sharing honestly how you like your job",
+        "ja": "すごく楽しくやってるよ - 今はほとんどリモートワークなんだ。",
+        "ne": "मलाई निकै रमाइलो लागिरहेको छ - अहिले प्रायः रिमोट वर्क नै छ।",
+        "zh": "我做得很开心 - 目前大部分时间都是远程办公。",
+        "ko": "아주 즐겁게 일하고 있어요 - 지금은 대부분 재택근무예요."
+      },
+      "scene": "office-desk",
+      "seed": 20,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-r-6",
+      "en": "I love it! A coworker actually invited me tonight.",
+      "spokenText": "I love it! A coworker actually invited me tonight.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Oh cool, how do you like it?\" (Pairing one honest detail with one bright spot sounds genuine without turning into a complaint.)",
+        "ja": "「Oh cool, how do you like it?」と言われたときの返事（「忙しいけどチームが好き」のように本音とプラス面を組み合わせると、愚痴っぽくならず好印象です。）",
+        "ne": "\"Oh cool, how do you like it?\" भन्दा फर्काउने जवाफ (व्यस्ततासँगै एउटा राम्रो पक्ष जोड्दा गुनासो जस्तो नसुनिई स्वाभाविक लाग्छ।)",
+        "zh": "当对方说“Oh cool, how do you like it?”时的回应（把一点真实忙碌和喜欢的亮点放一起说，听起来真诚又不像是抱怨。）",
+        "ko": "\"Oh cool, how do you like it?\"라고 말을 걸어왔을 때의 대답 (솔직한 점 하나에 좋은 점을 함께 말하면 불평처럼 들리지 않고 훨씬 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Sharing honestly how you like your job",
+        "ja": "最高だよ！今日も実は同僚に誘われて来たんだ。",
+        "ne": "मलाई एकदम मन पर्छ! आज पनि सहकर्मीकै निम्तोमा आएको हुँ।",
+        "zh": "超喜欢！今晚还是同事拉我一起来的呢。",
+        "ko": "정말 좋아요! 오늘도 사실 직장 동료가 초대해서 왔거든요."
+      },
+      "scene": "office-desk",
+      "seed": 21,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-p-4",
+      "en": "How'd you get into that?",
+      "spokenText": "How'd you get into that?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I started as a summer intern and ended up loving it!",
+        "spokenText": "I started as a summer intern and ended up loving it!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "Following up warmly on someone else's work - \"How'd you get into that?\" invites a fun personal story instead of technical jargon or money talk.",
+        "ja": "相手の仕事への興味やきっかけを気軽に尋ねる（\"How'd you get into that?\" と聞けば、専門知識がなくても相手自身の面白いエピソードを引き出せます。）",
+        "ne": "अर्काको कामबारे चासो देखाउँदै प्रश्न सोध्दा (\"How'd you get into that?\" सोध्दा प्राविधिक कुराको साटो रमाइलो व्यक्तिगत कथा सुन्न पाइन्छ।)",
+        "zh": "好奇又友好地追问对方怎么入行或日常节奏（问一句 “How'd you get into that?” 能直接引出有趣的个人入行故事，不用怕听不懂专业术语。）",
+        "ko": "상대방의 일에 호기심을 보이며 후속 질문하기 (\"How'd you get into that?\"이라고 물으면 전문 용어 대신 재미있는 개인 경험담을 들을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Following up warmly on someone else's work",
+        "ja": "どういうきっかけでその仕事を始めたの？",
+        "ne": "त्यो क्षेत्रमा कसरी लाग्नुभयो नि?",
+        "zh": "你当初是怎么入这一行的呀？",
+        "ko": "어떻게 그 일을 시작하게 되셨어요?"
+      },
+      "scene": "office-desk",
+      "seed": 22,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-p-5",
+      "en": "That sounds super interesting - what's a typical day like?",
+      "spokenText": "That sounds super interesting, what's a typical day like?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I started as a summer intern and ended up loving it!",
+        "spokenText": "I started as a summer intern and ended up loving it!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "Following up warmly on someone else's work - \"How'd you get into that?\" invites a fun personal story instead of technical jargon or money talk.",
+        "ja": "相手の仕事への興味やきっかけを気軽に尋ねる（\"How'd you get into that?\" と聞けば、専門知識がなくても相手自身の面白いエピソードを引き出せます。）",
+        "ne": "अर्काको कामबारे चासो देखाउँदै प्रश्न सोध्दा (\"How'd you get into that?\" सोध्दा प्राविधिक कुराको साटो रमाइलो व्यक्तिगत कथा सुन्न पाइन्छ।)",
+        "zh": "好奇又友好地追问对方怎么入行或日常节奏（问一句 “How'd you get into that?” 能直接引出有趣的个人入行故事，不用怕听不懂专业术语。）",
+        "ko": "상대방의 일에 호기심을 보이며 후속 질문하기 (\"How'd you get into that?\"이라고 물으면 전문 용어 대신 재미있는 개인 경험담을 들을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Following up warmly on someone else's work",
+        "ja": "すごく面白そうだね - 普段はどんな1日なの？",
+        "ne": "सुन्दै कस्तो रोचक लाग्यो - सामान्यतया दिनभरि कस्तो काम हुन्छ?",
+        "zh": "听起来超有意思 - 平时一天大概是怎么过的？",
+        "ko": "진짜 흥미롭네요 - 보통 하루 일과가 어떻게 돼요?"
+      },
+      "scene": "office-desk",
+      "seed": 23,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-r-7",
+      "en": "I started as a summer intern and ended up loving it!",
+      "spokenText": "I started as a summer intern and ended up loving it!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "When someone says \"How'd you get into that?\" (\"How'd you get into that?\" invites a fun personal story instead of technical jargon or money talk.)",
+        "ja": "「How'd you get into that?」と言われたときの返事（\"How'd you get into that?\" と聞けば、専門知識がなくても相手自身の面白いエピソードを引き出せます。）",
+        "ne": "\"How'd you get into that?\" भन्दा फर्काउने जवाफ (\"How'd you get into that?\" सोध्दा प्राविधिक कुराको साटो रमाइलो व्यक्तिगत कथा सुन्न पाइन्छ।)",
+        "zh": "当对方说“How'd you get into that?”时的回应（问一句 “How'd you get into that?” 能直接引出有趣的个人入行故事，不用怕听不懂专业术语。）",
+        "ko": "\"How'd you get into that?\"라고 말을 걸어왔을 때의 대답 (\"How'd you get into that?\"이라고 물으면 전문 용어 대신 재미있는 개인 경험담을 들을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Following up warmly on someone else's work",
+        "ja": "夏休みのインターンで始めて、そのまま好きになっちゃったんだ！",
+        "ne": "ग्रीष्मकालीन इन्टर्नका रूपमा सुरु गरेँ र काम मन पर्न थाल्यो!",
+        "zh": "一开始只是暑期实习，结果做着做着就爱上了！",
+        "ko": "여름 인턴으로 시작했는데 일하다 보니 푹 빠졌어요!"
+      },
+      "scene": "office-desk",
+      "seed": 24,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-r-8",
+      "en": "Every day's a little different, which keeps it fun.",
+      "spokenText": "Every day's a little different, which keeps it fun.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Talking About Work",
+        "ja": "仕事の話をする",
+        "ne": "कामको कुराकानी",
+        "zh": "聊聊工作",
+        "ko": "직장·업무 이야기"
+      },
+      "contextCue": {
+        "en": "When someone says \"How'd you get into that?\" (\"How'd you get into that?\" invites a fun personal story instead of technical jargon or money talk.)",
+        "ja": "「How'd you get into that?」と言われたときの返事（\"How'd you get into that?\" と聞けば、専門知識がなくても相手自身の面白いエピソードを引き出せます。）",
+        "ne": "\"How'd you get into that?\" भन्दा फर्काउने जवाफ (\"How'd you get into that?\" सोध्दा प्राविधिक कुराको साटो रमाइलो व्यक्तिगत कथा सुन्न पाइन्छ।)",
+        "zh": "当对方说“How'd you get into that?”时的回应（问一句 “How'd you get into that?” 能直接引出有趣的个人入行故事，不用怕听不懂专业术语。）",
+        "ko": "\"How'd you get into that?\"라고 말을 걸어왔을 때의 대답 (\"How'd you get into that?\"이라고 물으면 전문 용어 대신 재미있는 개인 경험담을 들을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Following up warmly on someone else's work",
+        "ja": "毎日少しずつ違うことがあるから、飽きずに楽しいよ。",
+        "ne": "हरेक दिन अलि फरक हुन्छ, त्यसैले रमाइलो लागिरहन्छ।",
+        "zh": "每天安排都不太一样，所以还挺有意思的。",
+        "ko": "매일 조금씩 하는 일이 달라서 지루할 틈이 없어요."
+      },
+      "scene": "office-desk",
+      "seed": 25,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-p-6",
+      "en": "Are you working, or in school right now?",
+      "spokenText": "Are you working, or in school right now?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I'm in grad school studying data science.",
+        "spokenText": "I'm in grad school studying data science."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "School, Freelance & Hobbies",
+        "ja": "学業・フリー・趣味",
+        "ne": "पढाइ र बाहिरी रुचि",
+        "zh": "学业、自由职业与爱好",
+        "ko": "학업·프리랜서·취미"
+      },
+      "contextCue": {
+        "en": "Answering as a student, freelancer, or part-timer - \"Are you working, or in school right now?\" is a warm, inclusive question for students, freelancers, and young professionals alike.",
+        "ja": "学生・フリーランス・アルバイトをしながらの答え方（\"Are you working, or in school right now?\" は、学生にも社会人にも気兼ねなく聞けるオープンな表現です。）",
+        "ne": "विद्यार्थी, फ्रिलान्सर वा पार्ट-टाइम कामदारका रूपमा बताउँदा (\"Are you working, or in school right now?\" विद्यार्थी र काम गर्ने दुवैलाई सहज लाग्ने खुला प्रश्न हो।)",
+        "zh": "以学生、自由职业或兼职身份回答（“Are you working, or in school right now?” 既包容又友好，对在读或工作的同龄人都很适用。）",
+        "ko": "학생, 프리랜서, 파트타임으로 일할 때 답하기 (\"Are you working, or in school right now?\"는 학생과 직장인 모두에게 부담 없이 건넬 수 있는 열린 질문이에요.)"
+      },
+      "meaning": {
+        "en": "Answering as a student, freelancer, or part-timer",
+        "ja": "今は働いてる？それとも学校に通ってるの？",
+        "ne": "तपाईं अहिले काम गर्दै हुनुहुन्छ कि पढ्दै हुनुहुन्छ?",
+        "zh": "你现在是在上班，还是在读书呀？",
+        "ko": "지금 일하고 계세요, 아니면 학교 다니세요?"
+      },
+      "scene": "office-desk",
+      "seed": 26,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l13-r-9",
+      "en": "I'm in grad school studying data science.",
+      "spokenText": "I'm in grad school studying data science.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "School, Freelance & Hobbies",
+        "ja": "学業・フリー・趣味",
+        "ne": "पढाइ र बाहिरी रुचि",
+        "zh": "学业、自由职业与爱好",
+        "ko": "학업·프리랜서·취미"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are you working, or in school right now?\" (\"Are you working, or in school right now?\" is a warm, inclusive question for students, freelancers, and young professionals alike.)",
+        "ja": "「Are you working, or in school right now?」と言われたときの返事（\"Are you working, or in school right now?\" は、学生にも社会人にも気兼ねなく聞けるオープンな表現です。）",
+        "ne": "\"Are you working, or in school right now?\" भन्दा फर्काउने जवाफ (\"Are you working, or in school right now?\" विद्यार्थी र काम गर्ने दुवैलाई सहज लाग्ने खुला प्रश्न हो।)",
+        "zh": "当对方说“Are you working, or in school right now?”时的回应（“Are you working, or in school right now?” 既包容又友好，对在读或工作的同龄人都很适用。）",
+        "ko": "\"Are you working, or in school right now?\"라고 말을 걸어왔을 때의 대답 (\"Are you working, or in school right now?\"는 학생과 직장인 모두에게 부담 없이 건넬 수 있는 열린 질문이에요.)"
+      },
+      "meaning": {
+        "en": "Answering as a student, freelancer, or part-timer",
+        "ja": "大学院でデータサイエンスを勉強してるよ。",
+        "ne": "म स्नातकोत्तर तहमा डेटा साइन्स पढ्दै छु।",
+        "zh": "我在读研，学数据科学。",
+        "ko": "대학원에서 데이터 사이언스를 전공하고 있어요."
+      },
+      "scene": "office-desk",
+      "seed": 27,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l13-r-10",
+      "en": "I do freelance graphic design.",
+      "spokenText": "I do freelance graphic design.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "School, Freelance & Hobbies",
+        "ja": "学業・フリー・趣味",
+        "ne": "पढाइ र बाहिरी रुचि",
+        "zh": "学业、自由职业与爱好",
+        "ko": "학업·프리랜서·취미"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are you working, or in school right now?\" (\"Are you working, or in school right now?\" is a warm, inclusive question for students, freelancers, and young professionals alike.)",
+        "ja": "「Are you working, or in school right now?」と言われたときの返事（\"Are you working, or in school right now?\" は、学生にも社会人にも気兼ねなく聞けるオープンな表現です。）",
+        "ne": "\"Are you working, or in school right now?\" भन्दा फर्काउने जवाफ (\"Are you working, or in school right now?\" विद्यार्थी र काम गर्ने दुवैलाई सहज लाग्ने खुला प्रश्न हो।)",
+        "zh": "当对方说“Are you working, or in school right now?”时的回应（“Are you working, or in school right now?” 既包容又友好，对在读或工作的同龄人都很适用。）",
+        "ko": "\"Are you working, or in school right now?\"라고 말을 걸어왔을 때의 대답 (\"Are you working, or in school right now?\"는 학생과 직장인 모두에게 부담 없이 건넬 수 있는 열린 질문이에요.)"
+      },
+      "meaning": {
+        "en": "Answering as a student, freelancer, or part-timer",
+        "ja": "フリーでグラフィックデザインをしてるんだ。",
+        "ne": "म स्वतन्त्र रूपमा ग्राफिक डिजाइनको काम गर्छु।",
+        "zh": "我做自由平面设计。",
+        "ko": "프리랜서로 그래픽 디자인 일을 해요."
+      },
+      "scene": "office-desk",
+      "seed": 28,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l13-r-11",
+      "en": "In school, and I work part-time at a campus bookstore.",
+      "spokenText": "In school, and I work part time at a campus bookstore.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "School, Freelance & Hobbies",
+        "ja": "学業・フリー・趣味",
+        "ne": "पढाइ र बाहिरी रुचि",
+        "zh": "学业、自由职业与爱好",
+        "ko": "학업·프리랜서·취미"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are you working, or in school right now?\" (\"Are you working, or in school right now?\" is a warm, inclusive question for students, freelancers, and young professionals alike.)",
+        "ja": "「Are you working, or in school right now?」と言われたときの返事（\"Are you working, or in school right now?\" は、学生にも社会人にも気兼ねなく聞けるオープンな表現です。）",
+        "ne": "\"Are you working, or in school right now?\" भन्दा फर्काउने जवाफ (\"Are you working, or in school right now?\" विद्यार्थी र काम गर्ने दुवैलाई सहज लाग्ने खुला प्रश्न हो।)",
+        "zh": "当对方说“Are you working, or in school right now?”时的回应（“Are you working, or in school right now?” 既包容又友好，对在读或工作的同龄人都很适用。）",
+        "ko": "\"Are you working, or in school right now?\"라고 말을 걸어왔을 때의 대답 (\"Are you working, or in school right now?\"는 학생과 직장인 모두에게 부담 없이 건넬 수 있는 열린 질문이에요.)"
+      },
+      "meaning": {
+        "en": "Answering as a student, freelancer, or part-timer",
+        "ja": "学校に通いながら、学内の書店でパートタイムで働いてるよ。",
+        "ne": "पढ्दै छु, अनि क्याम्पस नजिकैको पुस्तक पसलमा पार्ट-टाइम काम गर्छु।",
+        "zh": "还在上学，同时在校园书店兼职。",
+        "ko": "학교 다니면서 캠퍼스 서점에서 파트타임으로 일해요."
+      },
+      "scene": "office-desk",
+      "seed": 29,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l13-p-7",
+      "en": "What kind of work are you in?",
+      "spokenText": "What kind of work are you in?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I'm actually between roles right now and looking at design jobs.",
+        "spokenText": "I'm actually between roles right now and looking at design jobs."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "School, Freelance & Hobbies",
+        "ja": "学業・フリー・趣味",
+        "ne": "पढाइ र बाहिरी रुचि",
+        "zh": "学业、自由职业与爱好",
+        "ko": "학업·프리랜서·취미"
+      },
+      "contextCue": {
+        "en": "Answering confidently when between jobs - Saying \"between roles\" plus the field you're exploring keeps the vibe upbeat with zero awkwardness.",
+        "ja": "求職中や転職活動中の状況を明るく答える（\"between roles\" に目指している分野を添えると、気まずさゼロで前向きな印象になります。）",
+        "ne": "नयाँ काम खोज्दै गर्दाको अवस्था आत्मविश्वाससाथ बताउँदा (\"between roles\" सँगै आफूले खोजिरहेको क्षेत्र जोड्दा कुनै संकोच बिना सकारात्मक सुनिन्छ।)",
+        "zh": "处于求职或换工作空档期时自信回应（用 “between roles” 加上正在看的方向，听起来积极从容，完全不冷场。）",
+        "ko": "구직·이직 준비 중일 때 당당하게 답하기 (\"between roles\"에 알아보고 있는 분야를 덧붙이면 어색함 없이 밝고 당당하게 들려요.)"
+      },
+      "meaning": {
+        "en": "Answering confidently when between jobs",
+        "ja": "どんな分野のお仕事をされてるんですか？",
+        "ne": "तपाईं कुन खालको काममा हुनुहुन्छ?",
+        "zh": "你是做哪一行的呀？",
+        "ko": "어떤 쪽 일을 하고 계세요?"
+      },
+      "scene": "office-desk",
+      "seed": 30,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-r-12",
+      "en": "I'm actually between roles right now and looking at design jobs.",
+      "spokenText": "I'm actually between roles right now and looking at design jobs.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "School, Freelance & Hobbies",
+        "ja": "学業・フリー・趣味",
+        "ne": "पढाइ र बाहिरी रुचि",
+        "zh": "学业、自由职业与爱好",
+        "ko": "학업·프리랜서·취미"
+      },
+      "contextCue": {
+        "en": "When someone says \"What kind of work are you in?\" (Saying \"between roles\" plus the field you're exploring keeps the vibe upbeat with zero awkwardness.)",
+        "ja": "「What kind of work are you in?」と言われたときの返事（\"between roles\" に目指している分野を添えると、気まずさゼロで前向きな印象になります。）",
+        "ne": "\"What kind of work are you in?\" भन्दा फर्काउने जवाफ (\"between roles\" सँगै आफूले खोजिरहेको क्षेत्र जोड्दा कुनै संकोच बिना सकारात्मक सुनिन्छ।)",
+        "zh": "当对方说“What kind of work are you in?”时的回应（用 “between roles” 加上正在看的方向，听起来积极从容，完全不冷场。）",
+        "ko": "\"What kind of work are you in?\"라고 말을 걸어왔을 때의 대답 (\"between roles\"에 알아보고 있는 분야를 덧붙이면 어색함 없이 밝고 당당하게 들려요.)"
+      },
+      "meaning": {
+        "en": "Answering confidently when between jobs",
+        "ja": "実は今ちょうど次の仕事を探してるところで、デザイン系を見てるんだ。",
+        "ne": "खासमा म अहिले कामको बीचको खाली समयमा छु र डिजाइनतिरको जागिर हेर्दै छु।",
+        "zh": "其实我目前正好在换工作，正在看设计类的机会。",
+        "ko": "사실 지금 이직 준비 중이라 디자인 쪽 자리를 알아보고 있어요."
+      },
+      "scene": "office-desk",
+      "seed": 31,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-r-13",
+      "en": "Just wrapping up an internship and seeing what's next.",
+      "spokenText": "Just wrapping up an internship and seeing what's next.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "School, Freelance & Hobbies",
+        "ja": "学業・フリー・趣味",
+        "ne": "पढाइ र बाहिरी रुचि",
+        "zh": "学业、自由职业与爱好",
+        "ko": "학업·프리랜서·취미"
+      },
+      "contextCue": {
+        "en": "When someone says \"What kind of work are you in?\" (Saying \"between roles\" plus the field you're exploring keeps the vibe upbeat with zero awkwardness.)",
+        "ja": "「What kind of work are you in?」と言われたときの返事（\"between roles\" に目指している分野を添えると、気まずさゼロで前向きな印象になります。）",
+        "ne": "\"What kind of work are you in?\" भन्दा फर्काउने जवाफ (\"between roles\" सँगै आफूले खोजिरहेको क्षेत्र जोड्दा कुनै संकोच बिना सकारात्मक सुनिन्छ।)",
+        "zh": "当对方说“What kind of work are you in?”时的回应（用 “between roles” 加上正在看的方向，听起来积极从容，完全不冷场。）",
+        "ko": "\"What kind of work are you in?\"라고 말을 걸어왔을 때의 대답 (\"between roles\"에 알아보고 있는 분야를 덧붙이면 어색함 없이 밝고 당당하게 들려요.)"
+      },
+      "meaning": {
+        "en": "Answering confidently when between jobs",
+        "ja": "ちょうどインターンを終えるところで、これから次を考える感じだよ。",
+        "ne": "इन्टर्नसिप सक्दै छु र अब के गर्ने भनेर हेर्दै छु।",
+        "zh": "刚好快结束一段实习，正在看下一步做什么。",
+        "ko": "막 인턴십을 마무리하면서 다음 진로를 살펴보는 중이에요."
+      },
+      "scene": "office-desk",
+      "seed": 32,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-p-8",
+      "en": "What keeps you busy outside of work?",
+      "spokenText": "What keeps you busy outside of work?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Lately I've been taking a beginner pottery class!",
+        "spokenText": "Lately I've been taking a beginner pottery class!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "School, Freelance & Hobbies",
+        "ja": "学業・フリー・趣味",
+        "ne": "पढाइ र बाहिरी रुचि",
+        "zh": "学业、自由职业与爱好",
+        "ko": "학업·프리랜서·취미"
+      },
+      "contextCue": {
+        "en": "Pivoting into hobbies & life outside of work - \"What keeps you busy outside of work?\" is ideal when you want to skip job talk, and \"Lately I've been...\" makes even a brand-new hobby fun to share.",
+        "ja": "仕事以外の楽しい話題や趣味へ切り替える（仕事の話を切り上げたいときは \"What keeps you busy outside of work?\" が最適。\"Lately I've been...\" で始めたばかりの趣味も気軽に話せます。）",
+        "ne": "कामबाहिरका रमाइला सोख र दैनिकीमा कुरा मोड्दा (कामको कुरा छल्न \"What keeps you busy outside of work?\" गज्जब हुन्छ, र \"Lately I've been...\" ले भर्खरै थालेको सोख सुनाउन सजिलो बनाउँछ।)",
+        "zh": "把聊天自然转向业余爱好与生活（想跳过职场聊生活时，用 “What keeps you busy outside of work?” 最合适；用 “Lately I've been...” 连刚入门的新爱好也能聊得很起劲。）",
+        "ko": "일 이야기는 접고 취미와 일상 이야기로 넘어가기 (일 이야기를 건너뛰고 싶을 땐 \"What keeps you busy outside of work?\"가 딱이고, \"Lately I've been...\"으로 막 시작한 취미도 편하게 말할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Pivoting into hobbies & life outside of work",
+        "ja": "仕事以外の時間はどんなことをして過ごしてるの？",
+        "ne": "कामबाहेक अरू बेला केमा व्यस्त हुनुहुन्छ नि?",
+        "zh": "工作之外你平时都忙些什么好玩的？",
+        "ko": "일 외에는 요즘 뭐 하면서 시간 보내세요?"
+      },
+      "scene": "office-desk",
+      "seed": 33,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-r-14",
+      "en": "Lately I've been taking a beginner pottery class!",
+      "spokenText": "Lately I've been taking a beginner pottery class!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "School, Freelance & Hobbies",
+        "ja": "学業・フリー・趣味",
+        "ne": "पढाइ र बाहिरी रुचि",
+        "zh": "学业、自由职业与爱好",
+        "ko": "학업·프리랜서·취미"
+      },
+      "contextCue": {
+        "en": "When someone says \"What keeps you busy outside of work?\" (\"What keeps you busy outside of work?\" is ideal when you want to skip job talk, and \"Lately I've been...\" makes even a brand-new hobby fun to share.)",
+        "ja": "「What keeps you busy outside of work?」と言われたときの返事（仕事の話を切り上げたいときは \"What keeps you busy outside of work?\" が最適。\"Lately I've been...\" で始めたばかりの趣味も気軽に話せます。）",
+        "ne": "\"What keeps you busy outside of work?\" भन्दा फर्काउने जवाफ (कामको कुरा छल्न \"What keeps you busy outside of work?\" गज्जब हुन्छ, र \"Lately I've been...\" ले भर्खरै थालेको सोख सुनाउन सजिलो बनाउँछ।)",
+        "zh": "当对方说“What keeps you busy outside of work?”时的回应（想跳过职场聊生活时，用 “What keeps you busy outside of work?” 最合适；用 “Lately I've been...” 连刚入门的新爱好也能聊得很起劲。）",
+        "ko": "\"What keeps you busy outside of work?\"라고 말을 걸어왔을 때의 대답 (일 이야기를 건너뛰고 싶을 땐 \"What keeps you busy outside of work?\"가 딱이고, \"Lately I've been...\"으로 막 시작한 취미도 편하게 말할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Pivoting into hobbies & life outside of work",
+        "ja": "最近は初心者向けの陶芸教室に通ってるんだ！",
+        "ne": "अचेल म सिकारुहरूका लागि माटोका भाँडा बनाउने क्लास लिँदै छु!",
+        "zh": "最近我在上一门零基础陶艺课！",
+        "ko": "요즘 초보자용 도자기 수업을 듣고 있어요!"
+      },
+      "scene": "office-desk",
+      "seed": 34,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-r-15",
+      "en": "On my day off, I usually go for long bike rides.",
+      "spokenText": "On my day off, I usually go for long bike rides.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "School, Freelance & Hobbies",
+        "ja": "学業・フリー・趣味",
+        "ne": "पढाइ र बाहिरी रुचि",
+        "zh": "学业、自由职业与爱好",
+        "ko": "학업·프리랜서·취미"
+      },
+      "contextCue": {
+        "en": "When someone says \"What keeps you busy outside of work?\" (\"What keeps you busy outside of work?\" is ideal when you want to skip job talk, and \"Lately I've been...\" makes even a brand-new hobby fun to share.)",
+        "ja": "「What keeps you busy outside of work?」と言われたときの返事（仕事の話を切り上げたいときは \"What keeps you busy outside of work?\" が最適。\"Lately I've been...\" で始めたばかりの趣味も気軽に話せます。）",
+        "ne": "\"What keeps you busy outside of work?\" भन्दा फर्काउने जवाफ (कामको कुरा छल्न \"What keeps you busy outside of work?\" गज्जब हुन्छ, र \"Lately I've been...\" ले भर्खरै थालेको सोख सुनाउन सजिलो बनाउँछ।)",
+        "zh": "当对方说“What keeps you busy outside of work?”时的回应（想跳过职场聊生活时，用 “What keeps you busy outside of work?” 最合适；用 “Lately I've been...” 连刚入门的新爱好也能聊得很起劲。）",
+        "ko": "\"What keeps you busy outside of work?\"라고 말을 걸어왔을 때의 대답 (일 이야기를 건너뛰고 싶을 땐 \"What keeps you busy outside of work?\"가 딱이고, \"Lately I've been...\"으로 막 시작한 취미도 편하게 말할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Pivoting into hobbies & life outside of work",
+        "ja": "仕事が休みの日は、だいたい自転車で遠出してるよ。",
+        "ne": "छुट्टीको दिनमा म प्रायः लामो साइकल सवारीमा निस्किन्छु।",
+        "zh": "休息日我通常会骑好久的自行车。",
+        "ko": "쉬는 날엔 보통 자전거를 타고 멀리 다녀와요."
+      },
+      "scene": "office-desk",
+      "seed": 35,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l13-r-16",
+      "en": "I'm retired now, so I spend lots of time gardening.",
+      "spokenText": "I'm retired now, so I spend lots of time gardening.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "School, Freelance & Hobbies",
+        "ja": "学業・フリー・趣味",
+        "ne": "पढाइ र बाहिरी रुचि",
+        "zh": "学业、自由职业与爱好",
+        "ko": "학업·프리랜서·취미"
+      },
+      "contextCue": {
+        "en": "When someone says \"What keeps you busy outside of work?\" (\"What keeps you busy outside of work?\" is ideal when you want to skip job talk, and \"Lately I've been...\" makes even a brand-new hobby fun to share.)",
+        "ja": "「What keeps you busy outside of work?」と言われたときの返事（仕事の話を切り上げたいときは \"What keeps you busy outside of work?\" が最適。\"Lately I've been...\" で始めたばかりの趣味も気軽に話せます。）",
+        "ne": "\"What keeps you busy outside of work?\" भन्दा फर्काउने जवाफ (कामको कुरा छल्न \"What keeps you busy outside of work?\" गज्जब हुन्छ, र \"Lately I've been...\" ले भर्खरै थालेको सोख सुनाउन सजिलो बनाउँछ।)",
+        "zh": "当对方说“What keeps you busy outside of work?”时的回应（想跳过职场聊生活时，用 “What keeps you busy outside of work?” 最合适；用 “Lately I've been...” 连刚入门的新爱好也能聊得很起劲。）",
+        "ko": "\"What keeps you busy outside of work?\"라고 말을 걸어왔을 때의 대답 (일 이야기를 건너뛰고 싶을 땐 \"What keeps you busy outside of work?\"가 딱이고, \"Lately I've been...\"으로 막 시작한 취미도 편하게 말할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Pivoting into hobbies & life outside of work",
+        "ja": "今は退職してるから、庭いじりをして過ごすことが多いよ。",
+        "ne": "म अहिले रिटायर्ड भइसकेँ, त्यसैले बगैँचामा धेरै समय बिताउँछु।",
+        "zh": "我现在退休啦，所以花很多时间打理园艺。",
+        "ko": "지금은 은퇴해서 정원 가꾸며 시간을 많이 보내요."
+      },
+      "scene": "office-desk",
+      "seed": 36,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l13-q1",
+      "prompt": {
+        "en": "You are chatting with a friend of a friend at a dinner party and want to ask about their work naturally. Which phrasing sounds friendly instead of stiff?",
+        "ja": "ディナーパーティーで友人の知り合いと話していて、相手の仕事について自然に聞きたい場面です。硬くならず親しみやすい表現はどれですか？",
+        "ne": "डिनर पार्टीमा साथीको साथीसँग गफ गर्दा उनको कामबारे सहज तरिकाले सोध्न चाहनुहुन्छ। कुन प्रश्न ठाडो नलागी आत्मीय सुनिन्छ?",
+        "zh": "在聚餐上和朋友的朋友聊天，你想自然地问问对方做什么工作。哪句问法亲切又不生硬？",
+        "ko": "저녁 모임에서 친구의 지인과 대화하다가 하는 일을 자연스럽게 물어보고 싶습니다. 딱딱하지 않고 다정하게 들리는 말은 무엇일까요?"
+      },
+      "options": [
+        "What is your occupation?",
+        "So what do you do?",
+        "State your current job title.",
+        "Which corporation employs you?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"So what do you do?\" is the relaxed everyday question; \"What is your job/occupation?\" sounds like an immigration form or interview.",
+        "ja": "\"So what do you do?\" が日常会話の定番です。\"What is your occupation?\" は書類や面接のように硬く聞こえます。",
+        "ne": "\"So what do you do?\" दैनिक बोलीचालीको सहज प्रश्न हो; \"What is your occupation?\" चाहिँ सरकारी फारम वा अन्तर्वार्ता जस्तो औपचारिक सुनिन्छ।",
+        "zh": "“So what do you do?”是最松弛的日常问法；“What is your occupation?”听起来像填入境表或正式面试。",
+        "ko": "\"So what do you do?\"가 가장 편안한 일상 질문이에요. \"What is your occupation?\"은 서류 양식이나 면접처럼 딱딱하게 들려요."
+      }
+    },
+    {
+      "id": "l13-q2",
+      "prompt": {
+        "en": "You recently left your last company and are applying for marketing roles. When someone asks \"So what do you do?\", how can you answer confidently with zero awkwardness?",
+        "ja": "前の会社を辞めて現在マーケティング職に応募中です。「So what do you do?」と聞かれたとき、気まずさゼロで前向きに答えるならどれですか？",
+        "ne": "तपाईंले अघिल्लो कम्पनी छोडेर अहिले मार्केटिङको काममा आवेदन दिँदै हुनुहुन्छ। कसैले \"So what do you do?\" सोध्दा बिना संकोच आत्मविश्वासका साथ कसरी जवाफ दिनुहुन्छ?",
+        "zh": "你刚离开上一家公司，正在申请市场营销岗位。别人问“So what do you do?”时，怎么回答最自信大方、毫无尴尬？",
+        "ko": "이전 회사를 그만두고 마케팅 직무에 지원 중인 상태예요. \"So what do you do?\"라는 질문에 어색함 없이 당당하게 답하려면 뭐라고 할까요?"
+      },
+      "options": [
+        "I have no job at all.",
+        "Do not ask me about employment.",
+        "I am an unemployed citizen.",
+        "I'm actually between roles right now and looking at marketing jobs."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"Between roles\" paired with what you are looking at next sounds upbeat, confident, and gives the other person an easy topic to connect on.",
+        "ja": "\"between roles\" に「次に探している分野」を添えると前向きでこなれた響きになり、相手も話を続けやすくなります。",
+        "ne": "\"between roles\" सँगै आफूले खोजिरहेको क्षेत्र जोड्दा सकारात्मक र आत्मविश्वासी सुनिन्छ, अनि अर्को मान्छेलाई पनि कुरा थप्न सजिलो हुन्छ।",
+        "zh": "用“between roles”加上正在看的方向，听起来积极从容，也方便对方顺势接话。",
+        "ko": "\"between roles\"에 찾고 있는 분야를 덧붙이면 밝고 당당하게 들릴 뿐 아니라 상대도 편하게 대화를 이어 갈 수 있어요."
+      }
+    },
+    {
+      "id": "l13-q3",
+      "prompt": {
+        "en": "Someone tells you, \"I do freelance audio editing for podcasts\" - a field you know little about. What is a warm follow-up to keep them talking?",
+        "ja": "相手が「ポッドキャストの音声編集をフリーでやってるんだ」と、あなたがあまり詳しくない分野の話をしてくれました。話を気持ちよく広げてもらう返しはどれですか？",
+        "ne": "अर्को व्यक्तिले \"म पोडकास्टका लागि स्वतन्त्र अडियो एडिटिङ गर्छु\" भने, जुन क्षेत्रबारे तपाईंलाई खासै थाहा छैन। कुराकानी रमाइलो गरी अघि बढाउन के भन्नुहुन्छ?",
+        "zh": "对方说自己做播客自由音频剪辑，而你对这一行不太了解。怎么追问最能热情地把话聊下去？",
+        "ko": "상대가 잘 모르는 분야인 팟캐스트 프리랜서 오디오 편집을 한다고 말합니다. 대화를 기분 좋게 이어 가려면 어떻게 되물을까요?"
+      },
+      "options": [
+        "How'd you get into that?",
+        "How much money does that pay?",
+        "Explain audio engineering software to me.",
+        "I do not listen to podcasts."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"How'd you get into that?\" invites a fun personal story rather than technical details or intrusive money talk.",
+        "ja": "\"How'd you get into that?\"（きっかけは何だったの？）と聞くと、専門知識がなくても相手の面白いエピソードを引き出せます。",
+        "ne": "\"How'd you get into that?\" ले प्राविधिक जटिलता वा तलबको असहज कुरा नगरी रमाइलो व्यक्तिगत कथा सुनाउने वातावरण बनाउँछ।",
+        "zh": "“How'd you get into that?”能自然引出对方的入行故事，既不涉及枯燥技术，也不会冒昧打听收入。",
+        "ko": "\"How'd you get into that?\"은 어려운 전문 지식이나 민감한 수입 얘기 대신 재미있는 계기담을 자연스럽게 이끌어 내요."
+      }
+    },
+    {
+      "id": "l13-q4",
+      "prompt": {
+        "en": "At a Friday evening hangout, your new acquaintance looks tired of talking about office tasks. How can you warmly pivot the chat toward their real life and hobbies?",
+        "ja": "金曜夜の集まりで、初対面の相手が仕事の話に少し疲れている様子です。趣味や普段の暮らしの話へ温かく切り替える質問はどれですか？",
+        "ne": "शुक्रबार साँझको भेटघाटमा नयाँ साथी अफिसको कामबारे बोल्दा थाकेजस्तो देखिन्छन्। गफलाई उनको रुचि र दैनिक जीवनतिर न्यानो गरी कसरी मोड्नुहुन्छ?",
+        "zh": "周五晚上的聚会里，新认识的朋友似乎聊腻了工作琐事。怎么温暖地把话题转向日常生活和爱好？",
+        "ko": "금요일 저녁 모임에서 새로 알게 된 사람이 회사 이야기에 살짝 지친 눈치예요. 일상이나 취미 쪽으로 대화를 부드럽게 돌리려면 뭐라고 물어볼까요?"
+      },
+      "options": [
+        "What are your quarterly targets at work?",
+        "Why do you dislike your employment?",
+        "What keeps you busy outside of work?",
+        "What is your second occupation?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"What keeps you busy outside of work?\" is an open, pressure-free way to ask about hobbies, classes, or everyday life.",
+        "ja": "\"What keeps you busy outside of work?\" は、趣味や習い事、普段の楽しみをプレッシャーなく聞ける便利なフレーズです。",
+        "ne": "\"What keeps you busy outside of work?\" ले बिना दबाब रुचि, कक्षा वा अफिसबाहिरको रमाइलो दैनिकी सोध्ने सहज बाटो खोल्छ।",
+        "zh": "“What keeps you busy outside of work?”开放又无压力，非常适合聊起爱好、课程或业余生活。",
+        "ko": "\"What keeps you busy outside of work?\"는 부담 없이 취미나 여가 생활을 물어볼 수 있는 아주 좋은 질문이에요."
+      }
+    },
+    {
+      "id": "l13-q5",
+      "prompt": {
+        "en": "You tell someone you work in hospital logistics, and they ask, \"Oh cool, how do you like it?\" You enjoy your coworkers even though the schedule is hectic. How do you reply?",
+        "ja": "病院の物流関係で働いていると話すと、「Oh cool, how do you like it?」と聞かれました。忙しいけれど同僚たちに恵まれているとき、どう返しますか？",
+        "ne": "आफ्नो कामबारे बताएपछि अर्को व्यक्तिले \"Oh cool, how do you like it?\" सोधे। कामको चाप बढी भए पनि सहकर्मीहरू मन पर्छन् भने कसरी जवाफ दिनुहुन्छ?",
+        "zh": "你介绍完工作后，对方问：“Oh cool, how do you like it?” 虽然平时很忙但你很喜欢团队同事，怎么回答最自然？",
+        "ko": "하는 일을 소개했더니 상대가 \"Oh cool, how do you like it?\"라고 묻습니다. 바쁘지만 팀원들이 참 좋을 때 어떻게 답하면 자연스러울까요?"
+      },
+      "options": [
+        "Honestly, it's busy, though I really like my team.",
+        "My workload exceeds standard parameters.",
+        "It is acceptable employment.",
+        "I work forty-five hours every week."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Honestly, it's busy, though I really like my team\" sounds genuine, balanced, and human without oversharing complaints.",
+        "ja": "\"Honestly, it's busy, though I really like my team\" は、愚痴っぽくならずに本音と前向きさをバランスよく伝えられます。",
+        "ne": "\"Honestly, it's busy, though I really like my team\" ले गुनासो थुपारेको जस्तो नगरी वास्तविक र सन्तुलित अनुभव व्यक्त गर्छ।",
+        "zh": "“Honestly, it's busy, though I really like my team”既真诚接地气，又保持积极平衡，不会变成抱怨大会。",
+        "ko": "\"Honestly, it's busy, though I really like my team\"은 불평처럼 들리지 않으면서도 솔직하고 균형 잡힌 인상을 줘요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 12,
+    "title": "Where You're From & Your Neighborhood",
+    "localizedTitle": {
+      "en": "Where You're From & Your Neighborhood",
+      "ja": "出身地と今住んでいるエリアの話",
+      "ne": "आफ्नो पुर्ख्यौली थलो र अहिले बस्ने टोलको कुरा",
+      "zh": "聊聊家乡与现在住的街区",
+      "ko": "고향과 지금 사는 동네 이야기하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 14,
+    "title": "Weekend Chats & Keeping Small Talk Flowing",
+    "localizedTitle": {
+      "en": "Weekend Chats & Keeping Small Talk Flowing",
+      "ja": "週末の雑談と会話を心地よく続けるコツ",
+      "ne": "सप्ताहन्तको गफगाफ र कुराकानीलाई सहजै अघि बढाउने कला",
+      "zh": "周末闲聊与让话题自然流动的技巧",
+      "ko": "주말 토크와 스몰토크를 매끄럽게 이어 가는 법"
+    }
+  }
+}

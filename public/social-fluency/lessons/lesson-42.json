@@ -1,0 +1,3557 @@
+{
+  "lessonNumber": 42,
+  "slug": "coffee-shops-bakeries-and-drive-thrus",
+  "title": "Coffee Shops, Bakeries & Drive-Thrus",
+  "localizedTitle": {
+    "en": "Coffee Shops, Bakeries & Drive-Thrus",
+    "ja": "カフェ・ベーカリー・ドライブスルー",
+    "ne": "कफी पसल, बेकरी र ड्राइभ-थ्रु",
+    "zh": "咖啡店、烘焙店与得来速",
+    "ko": "카페, 베이커리 & 드라이브스루"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "A",
+  "subunitTitle": "Cafes, Restaurants, Delivery & Bars",
+  "localizedSubunitTitle": {
+    "en": "Cafes, Restaurants, Delivery & Bars",
+    "ja": "カフェ・レストラン・テイクアウト・バー",
+    "ne": "क्याफे, रेस्टुरेन्ट, डेलिभरी र बार",
+    "zh": "咖啡馆、餐厅堂食、外卖与酒吧",
+    "ko": "카페 · 레스토랑 · 포장 배달 · 바"
+  },
+  "goal": {
+    "en": "Order custom drinks and pastries smoothly, pivot when items are sold out, and handle fast cafe register prompts.",
+    "ja": "ドリンクのカスタムや焼き菓子の追加、売り切れ時の切り替え、レジでの素早いやり取りを自然にこなせるようになります。",
+    "ne": "कफी र बेकरीका परिकार सहजै अर्डर गर्न, सामान सकिएको बेला अर्को छान्न र काउन्टरका छिटा प्रश्नहरूको प्राकृतिक जवाफ दिन सिक्नुहोस्।",
+    "zh": "流畅点定制饮品和烘焙点心，在售罄时自然换单，并从容应对收银台的快速提问。",
+    "ko": "음료 커스텀과 베이커리 추가 주문, 품절 시 메뉴 변경, 빠른 계산대 질문까지 자연스럽게 주고받아요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Coffee lines and drive-thrus move fast, and the barista almost always speaks first. Knowing their quick register questions lets you order, swap sold-out items, and handle the payment screen without freezing.",
+        "ja": "カフェの列やドライブスルーはテンポが速く、ほぼ必ず店員さんから声をかけてきます。レジでの定番の質問を知っておけば、注文や売り切れ時の変更、決済画面の操作まで焦らずスムーズに対応できます。",
+        "ne": "कफी पसलको लाइन र ड्राइभ-थ्रुमा काम निकै छिटो हुन्छ, र प्रायः बरिस्टाले नै पहिले बोल्छन्। काउन्टरमा सोधिने छोटा प्रश्नहरू थाहा पाउँदा अर्डर दिन, सकिएको सामानको सट्टा अर्को रोज्न र पेमेन्ट स्क्रिन सम्हाल्न एकदमै सहज हुन्छ।",
+        "zh": "咖啡店排队和得来速节奏很快，店员几乎都会先开口。熟悉收银台的常见快问，就能顺畅点单、在售罄时换选其他点心，也能自然应对付款屏幕提示。",
+        "ko": "카페 줄이나 드라이브스루는 진행이 빠르고 거의 항상 직원이 먼저 말을 걸어와요. 계산대의 짧은 단골 질문들을 알아두면 당황하지 않고 주문하고, 품절 메뉴를 바꾸고, 결제 화면까지 매끄럽게 넘길 수 있어요."
+      }
+    ],
+    "scene": "cafe-counter",
+    "sceneFraming": "spot",
+    "seed": 42
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Coffee Shop Menu & Words",
+        "ja": "カフェメニュー＆注文ワード",
+        "ne": "कफी पसलको मेनु र मुख्य शब्दहरू",
+        "zh": "咖啡店菜单与点单词汇",
+        "ko": "카페 메뉴 · 주문 필수 단어"
+      },
+      "shortTitle": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "lead": {
+        "en": "Scan sizes, drinks, milk options, sweetness, and bakery counter words right before you step up.",
+        "ja": "サイズ、ドリンク、ミルク、甘さ調整、レジ周りの単語をメニュー順にさっと確認できます。",
+        "ne": "काउन्टर जानुअघि साइज, ड्रिङ्क्स, दूध, गुलियो र बेकरीका शब्दहरू क्रमबद्ध रूपमा हेर्नुहोस्।",
+        "zh": "按真实咖啡菜单顺序快速过一遍杯型、饮品、奶底、甜度和柜台高频词。",
+        "ko": "주문대에 서기 전에 사이즈, 음료, 우유 옵션, 당도, 베이커리 용어를 순서대로 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "choice-coffee-tea",
+      "phraseSceneCaption": {
+        "en": "Key menu words you hear and see at every coffee counter before ordering.",
+        "ja": "注文前にカフェのメニューやカウンターでよく使う定番ワードを整理しました。",
+        "ne": "कफी अर्डर गर्नुअघि मेनु र काउन्टरमा सधैं सुनिने मुख्य शब्दहरू।",
+        "zh": "点单前先按咖啡店菜单分类熟悉尺寸、冷热、奶类与甜度词汇。",
+        "ko": "주문 전에 카페 메뉴판과 카운터에서 자주 쓰는 핵심 단어를 먼저 익혀 보세요."
+      },
+      "phraseSeed": 421,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l42-vocab-prep",
+          "title": {
+            "en": "Coffee Shop Menu & Words",
+            "ja": "カフェメニュー＆注文ワード",
+            "ne": "कफी पसलको मेनु र मुख्य शब्दहरू",
+            "zh": "咖啡店菜单与点单词汇",
+            "ko": "카페 메뉴 · 주문 필수 단어"
+          },
+          "topicSlug": "cafe-dining",
+          "groups": [
+            {
+              "id": "l42-vp-g1",
+              "title": {
+                "en": "Sizes & Temperature",
+                "ja": "サイズと温度",
+                "ne": "साइज र तापक्रम",
+                "zh": "杯型与冷热",
+                "ko": "사이즈 · 온도"
+              },
+              "items": [
+                {
+                  "id": "l42-vp-1",
+                  "en": "small",
+                  "spokenText": "small",
+                  "shortGloss": {
+                    "ja": "Sサイズ",
+                    "ne": "सानो",
+                    "zh": "小杯",
+                    "ko": "스몰"
+                  },
+                  "meaning": {
+                    "en": "the smallest standard cup size (usually 12 oz for iced, 8-12 oz for hot)",
+                    "ja": "いちばん小さい定番サイズ（Sサイズ）",
+                    "ne": "सबैभन्दा सानो मानक कप साइज",
+                    "zh": "最小的标准杯型（小杯）",
+                    "ko": "가장 작은 기본 컵 사이즈"
+                  },
+                  "example": "Can I get a small coffee, please?",
+                  "exampleSpokenText": "Can I get a small coffee, please?",
+                  "exampleUnderline": "small"
+                },
+                {
+                  "id": "l42-vp-2",
+                  "en": "medium",
+                  "spokenText": "medium",
+                  "shortGloss": {
+                    "ja": "Mサイズ",
+                    "ne": "मझौला",
+                    "zh": "中杯",
+                    "ko": "미디엄"
+                  },
+                  "meaning": {
+                    "en": "the regular middle cup size (usually 16 oz)",
+                    "ja": "標準の真ん中サイズ（Mサイズ）",
+                    "ne": "सामान्य बीचको कप साइज",
+                    "zh": "常规中等杯型（中杯）",
+                    "ko": "가장 흔히 고르는 중간 컵 사이즈"
+                  },
+                  "example": "Could I do a medium iced latte?",
+                  "exampleSpokenText": "Could I do a medium iced latte?",
+                  "exampleUnderline": "medium"
+                },
+                {
+                  "id": "l42-vp-3",
+                  "en": "large",
+                  "spokenText": "large",
+                  "shortGloss": {
+                    "ja": "Lサイズ",
+                    "ne": "ठूलो",
+                    "zh": "大杯",
+                    "ko": "라지"
+                  },
+                  "meaning": {
+                    "en": "the biggest regular cup size (usually 20-24 oz)",
+                    "ja": "大きめサイズ（Lサイズ）",
+                    "ne": "ठूलो कप साइज",
+                    "zh": "最大常规杯型（大杯）",
+                    "ko": "큰 컵 사이즈"
+                  },
+                  "example": "Make that a large, please.",
+                  "exampleSpokenText": "Make that a large, please.",
+                  "exampleUnderline": "large"
+                },
+                {
+                  "id": "l42-vp-4",
+                  "en": "hot",
+                  "spokenText": "hot",
+                  "shortGloss": {
+                    "ja": "ホット",
+                    "ne": "तातो",
+                    "zh": "热的",
+                    "ko": "따뜻한"
+                  },
+                  "meaning": {
+                    "en": "served warm in a paper cup or mug",
+                    "ja": "温かいドリンク（ホット）",
+                    "ne": "तातो पेय",
+                    "zh": "热饮",
+                    "ko": "따뜻하게 나오는 음료"
+                  },
+                  "example": "I'll have a hot matcha today.",
+                  "exampleSpokenText": "I'll have a hot matcha today.",
+                  "exampleUnderline": "hot"
+                },
+                {
+                  "id": "l42-vp-5",
+                  "en": "iced",
+                  "spokenText": "iced",
+                  "shortGloss": {
+                    "ja": "アイス",
+                    "ne": "आइस/चिसो",
+                    "zh": "冰的",
+                    "ko": "아이스"
+                  },
+                  "meaning": {
+                    "en": "chilled and poured over ice in a clear cup",
+                    "ja": "氷入りの冷たいドリンク（アイス）",
+                    "ne": "बरफ हालेको चिसो पेय",
+                    "zh": "加冰的冷饮",
+                    "ko": "얼음을 넣어 차갑게 나오는 음료"
+                  },
+                  "example": "Sorry, I ordered this iced, not hot.",
+                  "exampleSpokenText": "Sorry, I ordered this iced, not hot.",
+                  "exampleUnderline": "iced"
+                }
+              ]
+            },
+            {
+              "id": "l42-vp-g2",
+              "title": {
+                "en": "Coffee & Drinks",
+                "ja": "定番ドリンク",
+                "ne": "कफी र पेय",
+                "zh": "常见咖啡与饮品",
+                "ko": "대표 커피 · 음료"
+              },
+              "items": [
+                {
+                  "id": "l42-vp-6",
+                  "en": "drip coffee",
+                  "spokenText": "drip coffee",
+                  "shortGloss": {
+                    "ja": "ドリップ",
+                    "ne": "सादा कफी",
+                    "zh": "美式滴滤",
+                    "ko": "드립 커피"
+                  },
+                  "meaning": {
+                    "en": "regular brewed black coffee ready immediately at the register",
+                    "ja": "すぐに出てくる定番のブラックコーヒー",
+                    "ne": "काउन्टरमा तुरुन्तै पाइने सादा कालो कफी",
+                    "zh": "柜台现成的常规黑咖啡（滴滤咖啡）",
+                    "ko": "미리 내려두어 바로 나오는 기본 블랙 커피"
+                  },
+                  "example": "Just a medium drip coffee for me, please.",
+                  "exampleSpokenText": "Just a medium drip coffee for me, please.",
+                  "exampleUnderline": "drip coffee"
+                },
+                {
+                  "id": "l42-vp-7",
+                  "en": "latte",
+                  "spokenText": "latte",
+                  "shortGloss": {
+                    "ja": "ラテ",
+                    "ne": "लाटे",
+                    "zh": "拿铁",
+                    "ko": "라떼"
+                  },
+                  "meaning": {
+                    "en": "espresso topped with lots of steamed or cold milk",
+                    "ja": "エスプレッソにたっぷりのミルクを合わせた定番ドリンク",
+                    "ne": "एस्प्रेसोमा धेरै दूध मिसाइएको कफी",
+                    "zh": "浓缩咖啡配大量牛奶（拿铁）",
+                    "ko": "에스프레소에 우유를 듬뿍 넣은 커피"
+                  },
+                  "example": "She ordered a vanilla latte to go.",
+                  "exampleSpokenText": "She ordered a vanilla latte to go.",
+                  "exampleUnderline": "latte"
+                },
+                {
+                  "id": "l42-vp-8",
+                  "en": "cold brew",
+                  "spokenText": "cold brew",
+                  "shortGloss": {
+                    "ja": "水出し",
+                    "ne": "कोल्ड ब्रु",
+                    "zh": "冷萃",
+                    "ko": "콜드브루"
+                  },
+                  "meaning": {
+                    "en": "smooth, strong coffee steeped slowly in cold water overnight",
+                    "ja": "水でじっくり抽出した、苦味が少なくすっきりした冷たいコーヒー",
+                    "ne": "चिसो पानीमा लामो समय भिजाएर बनाइएको कडा र मिठो चिसो कफी",
+                    "zh": "用冷水慢萃、口感顺滑且咖啡因较强的冰咖啡（冷萃）",
+                    "ko": "찬물에 천천히 우려내 부드럽고 깔끔한 아이스 커피"
+                  },
+                  "example": "A small cold brew wakes me right up.",
+                  "exampleSpokenText": "A small cold brew wakes me right up.",
+                  "exampleUnderline": "cold brew"
+                },
+                {
+                  "id": "l42-vp-9",
+                  "en": "americano",
+                  "spokenText": "americano",
+                  "shortGloss": {
+                    "ja": "アメリカーノ",
+                    "ne": "अमेरिकानो",
+                    "zh": "美式咖啡",
+                    "ko": "아메리카노"
+                  },
+                  "meaning": {
+                    "en": "espresso diluted with hot or cold water for a bold black coffee",
+                    "ja": "エスプレッソをお湯や水で割ったブラックコーヒー",
+                    "ne": "एस्प्रेसोमा तातो वा चिसो पानी हालेर बनाइएको कफी",
+                    "zh": "浓缩咖啡加水制成的黑咖啡（美式）",
+                    "ko": "에스프레소에 물이나 얼음물을 섞은 진한 블랙 커피"
+                  },
+                  "example": "Can I do an iced americano?",
+                  "exampleSpokenText": "Can I do an iced americano?",
+                  "exampleUnderline": "americano"
+                },
+                {
+                  "id": "l42-vp-10",
+                  "en": "decaf",
+                  "spokenText": "decaf",
+                  "shortGloss": {
+                    "ja": "カフェインレス",
+                    "ne": "डिक्याफ",
+                    "zh": "低因/无因",
+                    "ko": "디카페인"
+                  },
+                  "meaning": {
+                    "en": "coffee with almost all the caffeine removed",
+                    "ja": "カフェインを取り除いたコーヒー",
+                    "ne": "क्याफिन हटाइएको कफी",
+                    "zh": "去掉了绝大部分咖啡因的咖啡",
+                    "ko": "카페인을 거의 제거한 커피"
+                  },
+                  "example": "Can I get that decaf, please?",
+                  "exampleSpokenText": "Can I get that decaf, please?",
+                  "exampleUnderline": "decaf"
+                }
+              ]
+            },
+            {
+              "id": "l42-vp-g3",
+              "title": {
+                "en": "Milk Options",
+                "ja": "ミルクの選択",
+                "ne": "दूधका विकल्पहरू",
+                "zh": "奶底选择",
+                "ko": "우유 · 대체유"
+              },
+              "items": [
+                {
+                  "id": "l42-vp-11",
+                  "en": "whole milk",
+                  "spokenText": "whole milk",
+                  "shortGloss": {
+                    "ja": "普通の牛乳",
+                    "ne": "सादा दूध",
+                    "zh": "全脂牛奶",
+                    "ko": "일반 우유"
+                  },
+                  "meaning": {
+                    "en": "classic full-fat dairy milk, the creamy default at most cafes",
+                    "ja": "コクのある通常の成分無調整牛乳",
+                    "ne": "सामान्य पूरा फ्याट भएको गाईको दूध",
+                    "zh": "香浓的全脂纯牛奶（多数咖啡店默认奶底）",
+                    "ko": "가장 기본이 되는 일반 전지 우유"
+                  },
+                  "example": "Do you have regular whole milk?",
+                  "exampleSpokenText": "Do you have regular whole milk?",
+                  "exampleUnderline": "whole milk"
+                },
+                {
+                  "id": "l42-vp-12",
+                  "en": "oat milk",
+                  "spokenText": "oat milk",
+                  "shortGloss": {
+                    "ja": "オーツミルク",
+                    "ne": "ओट मिल्क",
+                    "zh": "燕麦奶",
+                    "ko": "오트 밀크"
+                  },
+                  "meaning": {
+                    "en": "creamy, dairy-free plant milk made from oats",
+                    "ja": "オーツ麦から作られたコクのある植物性ミルク",
+                    "ne": "ओट्सबाट बनाइएको क्रिमी वनस्पति दूध",
+                    "zh": "口感顺滑浓香的燕麦植物奶",
+                    "ko": "귀리로 만든 고소하고 크리미한 식물성 우유"
+                  },
+                  "example": "Could I swap in oat milk for the latte?",
+                  "exampleSpokenText": "Could I swap in oat milk for the latte?",
+                  "exampleUnderline": "oat milk"
+                },
+                {
+                  "id": "l42-vp-13",
+                  "en": "almond milk",
+                  "spokenText": "almond milk",
+                  "shortGloss": {
+                    "ja": "アーモンド",
+                    "ne": "आल्मन्ड मिल्क",
+                    "zh": "杏仁奶",
+                    "ko": "아몬드 밀크"
+                  },
+                  "meaning": {
+                    "en": "light, nutty dairy-free milk made from almonds",
+                    "ja": "すっきり軽い口当たりのアーモンドミルク",
+                    "ne": "बादामबाट बनाइएको हलुका वनस्पति दूध",
+                    "zh": "清爽带坚果香的杏仁奶",
+                    "ko": "가볍고 고소한 아몬드 식물성 우유"
+                  },
+                  "example": "Can you add almond milk to my cold brew?",
+                  "exampleSpokenText": "Can you add almond milk to my cold brew?",
+                  "exampleUnderline": "almond milk"
+                },
+                {
+                  "id": "l42-vp-14",
+                  "en": "a splash of",
+                  "spokenText": "a splash of",
+                  "shortGloss": {
+                    "ja": "ほんの少し",
+                    "ne": "थोरै मात्र",
+                    "zh": "加一点点",
+                    "ko": "살짝만"
+                  },
+                  "meaning": {
+                    "en": "just a small pour of milk or cream added to black coffee",
+                    "ja": "ブラックコーヒーにほんの少しだけ足す量",
+                    "ne": "कालो कफीमा थोरै मात्र दूध वा क्रिम थप्ने मात्रा",
+                    "zh": "在黑咖啡里只加一点点（奶或奶油）",
+                    "ko": "블랙 커피에 우유나 크림을 조금만 살짝 넣는 양"
+                  },
+                  "example": "Just a splash of milk, please.",
+                  "exampleSpokenText": "Just a splash of milk, please.",
+                  "exampleUnderline": "a splash of"
+                }
+              ]
+            },
+            {
+              "id": "l42-vp-g4",
+              "title": {
+                "en": "Sweetness & Add-Ons",
+                "ja": "甘さ・カスタム追加",
+                "ne": "गुलियो र थपिने कुरा",
+                "zh": "甜度与加料",
+                "ko": "당도 · 추가 옵션"
+              },
+              "items": [
+                {
+                  "id": "l42-vp-15",
+                  "en": "half-sweet",
+                  "spokenText": "half sweet",
+                  "shortGloss": {
+                    "ja": "甘さ半分",
+                    "ne": "आधा गुलियो",
+                    "zh": "半糖",
+                    "ko": "덜 달게"
+                  },
+                  "meaning": {
+                    "en": "made with half the usual pumps of sweet syrup",
+                    "ja": "シロップをいつもの半分にした甘さ控えめ仕上げ",
+                    "ne": "सामान्यभन्दा आधा मात्र सिरप हालेर कम गुलियो बनाइएको",
+                    "zh": "只加一半标准糖浆（半糖）",
+                    "ko": "시럽을 절반만 넣어 덜 달게 조절한 맛"
+                  },
+                  "example": "Could you make that mocha half-sweet, please?",
+                  "exampleSpokenText": "Could you make that mocha half-sweet, please?",
+                  "exampleUnderline": "half-sweet"
+                },
+                {
+                  "id": "l42-vp-16",
+                  "en": "extra shot",
+                  "spokenText": "extra shot",
+                  "shortGloss": {
+                    "ja": "ショット追加",
+                    "ne": "अतिरिक्त शट",
+                    "zh": "加浓一份",
+                    "ko": "샷 추가"
+                  },
+                  "meaning": {
+                    "en": "one additional shot of espresso for stronger coffee and caffeine",
+                    "ja": "コーヒー感やカフェインを強めるためのエスプレッソ1ショット追加",
+                    "ne": "कफी कडा बनाउन थपिने एक थप एस्प्रेसो शट",
+                    "zh": "额外加一份意式浓缩（更提神）",
+                    "ko": "진한 맛과 카페인을 위해 에스프레소 한 샷 더 추가하기"
+                  },
+                  "example": "I definitely need an extra shot today.",
+                  "exampleSpokenText": "I definitely need an extra shot today.",
+                  "exampleUnderline": "extra shot"
+                },
+                {
+                  "id": "l42-vp-17",
+                  "en": "light ice",
+                  "spokenText": "light ice",
+                  "shortGloss": {
+                    "ja": "氷少なめ",
+                    "ne": "कम बरफ",
+                    "zh": "少冰",
+                    "ko": "얼음 적게"
+                  },
+                  "meaning": {
+                    "en": "less ice than usual so the drink stays stronger",
+                    "ja": "氷を少なめにして薄まりにくくする頼み方",
+                    "ne": "सामान्यभन्दा कम बरफ हाल्न अनुरोध गर्दा",
+                    "zh": "少放些冰块（少冰）",
+                    "ko": "얼음을 평소보다 적게 넣어 달라는 요청"
+                  },
+                  "example": "Could I do light ice in that iced tea?",
+                  "exampleSpokenText": "Could I do light ice in that iced tea?",
+                  "exampleUnderline": "light ice"
+                },
+                {
+                  "id": "l42-vp-18",
+                  "en": "whipped cream",
+                  "spokenText": "whipped cream",
+                  "shortGloss": {
+                    "ja": "ホイップ",
+                    "ne": "व्हिप्ड क्रिम",
+                    "zh": "奶油顶",
+                    "ko": "휘핑크림"
+                  },
+                  "meaning": {
+                    "en": "sweet fluffy cream piped on top of mochas or blended drinks",
+                    "ja": "モカやフローズンドリンクの上にのせる甘いホイップクリーム",
+                    "ne": "कफी वा मोकामाथि राखिने मिठो फिजिएको क्रिम",
+                    "zh": "挤在摩卡或冰沙顶部的甜奶油（淡奶油）",
+                    "ko": "모카나 달콤한 음료 위에 올리는 부드러운 크림"
+                  },
+                  "example": "No whipped cream on top, thanks!",
+                  "exampleSpokenText": "No whipped cream on top, thanks!",
+                  "exampleUnderline": "whipped cream"
+                }
+              ]
+            },
+            {
+              "id": "l42-vp-g5",
+              "title": {
+                "en": "Bakery & Counter",
+                "ja": "フード・レジ・ドライブスルー",
+                "ne": "बेकरी र काउन्टर शब्द",
+                "zh": "点心与柜台用语",
+                "ko": "베이커리 · 매장 용어"
+              },
+              "items": [
+                {
+                  "id": "l42-vp-19",
+                  "en": "pastry case",
+                  "spokenText": "pastry case",
+                  "shortGloss": {
+                    "ja": "ショーケース",
+                    "ne": "बेकरी शोकेस",
+                    "zh": "点心展示柜",
+                    "ko": "빵 쇼케이스"
+                  },
+                  "meaning": {
+                    "en": "the glass display counter holding muffins, scones, and croissants",
+                    "ja": "マフィンやクロワッサンが並んでいるレジ横のガラスケース",
+                    "ne": "मफिन र क्रोआसाँ राखिएको सिसाको डिस्प्ले केस",
+                    "zh": "摆放麦芬、可颂等点心的玻璃展示柜",
+                    "ko": "머핀, 크루아상 등이 진열된 유리 쇼케이스"
+                  },
+                  "example": "Could I grab a muffin from the pastry case?",
+                  "exampleSpokenText": "Could I grab a muffin from the pastry case?",
+                  "exampleUnderline": "pastry case"
+                },
+                {
+                  "id": "l42-vp-20",
+                  "en": "warmed up",
+                  "spokenText": "warmed up",
+                  "shortGloss": {
+                    "ja": "温め",
+                    "ne": "तताएको",
+                    "zh": "加热一下",
+                    "ko": "데워서"
+                  },
+                  "meaning": {
+                    "en": "heated quickly in the cafe oven before serving",
+                    "ja": "出す前にオーブンで温めてもらうこと",
+                    "ne": "खानुअघि ओभनमा हल्का तताइदिने",
+                    "zh": "出餐前在烤箱里稍微加热",
+                    "ko": "먹기 좋게 오븐에 따뜻하게 데운 상태"
+                  },
+                  "example": "Could I get this croissant warmed up?",
+                  "exampleSpokenText": "Could I get this croissant warmed up?",
+                  "exampleUnderline": "warmed up"
+                },
+                {
+                  "id": "l42-vp-21",
+                  "en": "sold out of",
+                  "spokenText": "sold out of",
+                  "shortGloss": {
+                    "ja": "売り切れ",
+                    "ne": "सकिएको",
+                    "zh": "卖完了",
+                    "ko": "품절된"
+                  },
+                  "meaning": {
+                    "en": "completely out of a menu item for the day",
+                    "ja": "そのメニューがもう完売して在庫がない状態",
+                    "ne": "त्यो परिकार आजको लागि पूरै सकिएको अवस्था",
+                    "zh": "某样餐品当天已经全部卖光了",
+                    "ko": "그 메뉴가 다 팔려서 남은 게 없는 상태"
+                  },
+                  "example": "We are sold out of almond croissants today.",
+                  "exampleSpokenText": "We are sold out of almond croissants today.",
+                  "exampleUnderline": "sold out of"
+                },
+                {
+                  "id": "l42-vp-22",
+                  "en": "for here",
+                  "spokenText": "for here",
+                  "shortGloss": {
+                    "ja": "店内で",
+                    "ne": "यहीँ खाने",
+                    "zh": "堂食",
+                    "ko": "매장에서"
+                  },
+                  "meaning": {
+                    "en": "staying in the cafe to eat or drink your order",
+                    "ja": "お店の中で食べて飲んでいくスタイル",
+                    "ne": "पसलभित्रै बसेर खाने वा पिउने",
+                    "zh": "在店里坐着享用（堂食）",
+                    "ko": "가게 안에서 먹고 마시고 갈 때 쓰는 말"
+                  },
+                  "example": "For here or to go today?",
+                  "exampleSpokenText": "For here or to go today?",
+                  "exampleUnderline": "For here"
+                },
+                {
+                  "id": "l42-vp-23",
+                  "en": "to go",
+                  "spokenText": "to go",
+                  "shortGloss": {
+                    "ja": "持ち帰り",
+                    "ne": "लैजाने",
+                    "zh": "打包带走",
+                    "ko": "포장/테이크아웃"
+                  },
+                  "meaning": {
+                    "en": "packed in cups or bags to take with you outside",
+                    "ja": "お店の外へ持ち帰るスタイル（テイクアウト）",
+                    "ne": "बाहिर लैजानको लागि प्याक गरिएको अर्डर",
+                    "zh": "打包带走",
+                    "ko": "밖에 가지고 나가기 위해 포장해 가는 것"
+                  },
+                  "example": "Could I get two coffees to go, please?",
+                  "exampleSpokenText": "Could I get two coffees to go, please?",
+                  "exampleUnderline": "to go"
+                },
+                {
+                  "id": "l42-vp-24",
+                  "en": "drive-thru",
+                  "spokenText": "drive through",
+                  "shortGloss": {
+                    "ja": "ドライブスルー",
+                    "ne": "ड्राइभ-थ्रु",
+                    "zh": "得来速车道",
+                    "ko": "드라이브스루"
+                  },
+                  "meaning": {
+                    "en": "a car lane where you order into a speaker and pay at the window",
+                    "ja": "車に乗ったままマイクで注文して窓口で受け取るレーン",
+                    "ne": "गाडीबाटै स्पिकरमा अर्डर गरी झ्यालबाट सामान लिने लेन",
+                    "zh": "不用下车、在车道对讲机点单并在窗口取餐的通道",
+                    "ko": "차에서 내리지 않고 스피커로 주문하고 창구에서 받는 코너"
+                  },
+                  "example": "Let's pull into the drive-thru before work.",
+                  "exampleSpokenText": "Let's pull into the drive-thru before work.",
+                  "exampleUnderline": "drive-thru"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Ordering Custom Coffee & Pastries at the Counter",
+        "ja": "カフェのレジでカスタムコーヒーと焼き菓子を頼む",
+        "ne": "क्याफे काउन्टरमा कफी र बेकरी परिकार अर्डर गर्दा",
+        "zh": "在咖啡店柜台定制咖啡并加点烘焙点心",
+        "ko": "카페 카운터에서 커스텀 커피와 베이커리 주문하기"
+      },
+      "shortTitle": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "lead": {
+        "en": "Order custom coffee and pastries smoothly, answer for here or to go, and pivot when a treat is sold out.",
+        "ja": "カスタムコーヒーや焼き菓子の注文、店内利用か持ち帰りかの受け答え、売り切れ時の切り替えをペアで練習しましょう。",
+        "ne": "कफी र बेकरी अर्डर गर्न, यहीँ खाने कि लैजाने बताउन र सामान सकिँदा सहजै अर्को छान्न जोडी अभ्यास गर्नुहोस्।",
+        "zh": "练习在柜台顺畅点定制咖啡和点心、回答堂食还是带走以及遇到售罄时自然换单。",
+        "ko": "커스텀 커피와 빵 주문, 매장·포장 답변, 품절 시 메뉴 바꾸기를 흐름대로 연습해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "cafe-counter",
+      "phraseSceneCaption": {
+        "en": "Ordering an iced oat latte at the counter and pivoting easily when a pastry is gone.",
+        "ja": "レジでアイスオーツラテを頼み、売り切れのマフィンの代わりに別の焼き菓子を選ぶ場面です。",
+        "ne": "काउन्टरमा आइस ओट लाटे अर्डर गर्दै मफिन सकिँदा अर्को परिकार छान्दै।",
+        "zh": "在柜台点一杯冰燕麦拿铁，遇到麦芬售罄时自然换点其他点心。",
+        "ko": "카운터에서 아이스 오트 라떼를 시키고 품절된 머핀 대신 다른 빵을 고르는 장면이에요."
+      },
+      "phraseSeed": 422,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l42-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l42-cl-1",
+              "situation": {
+                "en": "Ordering a custom coffee cleanly",
+                "ja": "サイズ・アイスかホット・ミルクをまとめて注文する",
+                "ne": "आफूलाई मनपर्ने कफी सहजै अर्डर गर्दा",
+                "zh": "一口气点好尺寸、冷热和定制奶",
+                "ko": "사이즈, 온도, 커스텀 옵션을 한 번에 주문하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Barista asks",
+                "ja": "店員のひとこと",
+                "ne": "बरिस्ताले सोध्दा",
+                "zh": "店员问",
+                "ko": "바리스타 질문"
+              },
+              "replyRole": {
+                "en": "How you order",
+                "ja": "あなたの注文",
+                "ne": "तपाईंको अर्डर",
+                "zh": "你的点单",
+                "ko": "이렇게 주문해요"
+              },
+              "prompts": [
+                {
+                  "id": "l42-p-1",
+                  "en": "Hi! What can I get started for you?",
+                  "spokenText": "Hi! What can I get started for you?",
+                  "meaning": {
+                    "en": "Ordering a custom coffee cleanly",
+                    "ja": "いらっしゃいませ！ご注文はお決まりですか？",
+                    "ne": "नमस्ते! तपाईंको लागि के बनाइदिऊँ?",
+                    "zh": "你好！你想喝点什么？",
+                    "ko": "안녕하세요! 어떤 걸로 도와드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l42-r-1",
+                  "en": "Could I do a medium iced latte with oat milk?",
+                  "spokenText": "Could I do a medium iced latte with oat milk?",
+                  "tag": {
+                    "en": "Natural default",
+                    "ja": "定番カスタム",
+                    "ne": "चल्तीको शैली",
+                    "zh": "地道默认",
+                    "ko": "가장 자연스러움"
+                  },
+                  "meaning": {
+                    "en": "Ordering a custom coffee cleanly",
+                    "ja": "アイスのオーツミルク入りラテ、ミディアムでもらえますか？",
+                    "ne": "ओट मिल्क हालेको मिडियम आइस लाटे दिन मिल्छ?",
+                    "zh": "可以给我一杯中杯冰燕麦拿铁吗？",
+                    "ko": "오트 밀크 넣은 아이스 라떼 미디엄으로 주시겠어요?"
+                  }
+                },
+                {
+                  "id": "l42-r-2",
+                  "en": "Can I get a small cold brew, decaf?",
+                  "spokenText": "Can I get a small cold brew, decaf?",
+                  "tag": {
+                    "en": "Decaf",
+                    "ja": "カフェインレス",
+                    "ne": "डिक्याफ",
+                    "zh": "无因",
+                    "ko": "디카페인"
+                  },
+                  "meaning": {
+                    "en": "Ordering a custom coffee cleanly",
+                    "ja": "スモールのコールドブリューをデカフェでもらえますか？",
+                    "ne": "सानो डिक्याफ कोल्ड ब्रु दिन मिल्छ?",
+                    "zh": "能来一杯小杯无因冷萃吗？",
+                    "ko": "스몰 콜드브루 디카페인으로 주실래요?"
+                  }
+                },
+                {
+                  "id": "l42-r-3",
+                  "en": "Could I get that half-sweet, please?",
+                  "spokenText": "Could I get that half sweet, please?",
+                  "tag": {
+                    "en": "Less sweet",
+                    "ja": "甘さ控えめ",
+                    "ne": "कम गुलियो",
+                    "zh": "半糖",
+                    "ko": "덜 달게"
+                  },
+                  "meaning": {
+                    "en": "Ordering a custom coffee cleanly",
+                    "ja": "それ、甘さ半分にしてもらえますか？",
+                    "ne": "त्यो आधा मात्र गुलियो बनाइदिन मिल्छ?",
+                    "zh": "那杯麻烦帮我做成半糖，谢谢。",
+                    "ko": "그거 반만 달게 해 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Could I do a...\" is relaxed and polite at almost every coffee counter.",
+                "ja": "\"Could I do a...\" は「これをください」といちばん自然に頼める口語表現です。",
+                "ne": "कफी काउन्टरमा अर्डर गर्दा \"Could I do a...\" सबैभन्दा मीठो र सहज सुनिन्छ।",
+                "zh": "用 \"Could I do a...\" 点单既礼貌又口语，几乎每家咖啡店都这样说。",
+                "ko": "\"Could I do a...\"는 카페 어디서나 가장 편하고 예의 있게 들리는 주문 말투예요."
+              }
+            },
+            {
+              "id": "l42-cl-2",
+              "situation": {
+                "en": "Adding a pastry & answering for here or to go",
+                "ja": "焼き菓子を追加して、店内か持ち帰りかを伝える",
+                "ne": "खान वा लैजान बताउँदै बेकरी थप्दा",
+                "zh": "加点烘焙点心并说明堂食或打包",
+                "ko": "빵 추가하고 매장·포장 여부 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Barista asks",
+                "ja": "店員の質問",
+                "ne": "बरिस्ताले सोध्दा",
+                "zh": "店员问",
+                "ko": "바리스타 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l42-p-2",
+                  "en": "Anything else? For here or to go?",
+                  "spokenText": "Anything else? For here or to go?",
+                  "meaning": {
+                    "en": "Adding a pastry & answering for here or to go",
+                    "ja": "ほかにご注文は？店内でお召し上がりですか、お持ち帰りですか？",
+                    "ne": "अरु केही चाहिन्छ? यहीँ खाने कि लैजाने?",
+                    "zh": "还需要别的吗？堂食还是带走？",
+                    "ko": "더 필요한 건 없으세요? 드시고 가세요, 가져가세요?"
+                  }
+                },
+                {
+                  "id": "l42-p-3",
+                  "en": "Want that warmed up?",
+                  "spokenText": "Want that warmed up?",
+                  "meaning": {
+                    "en": "Adding a pastry & answering for here or to go",
+                    "ja": "そちら、温めましょうか？",
+                    "ne": "त्यो तताइदिऊँ?",
+                    "zh": "需要帮您加热一下吗？",
+                    "ko": "따뜻하게 데워 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l42-r-4",
+                  "en": "Could I grab a muffin from the pastry case? Warmed up, please.",
+                  "spokenText": "Could I grab a muffin from the pastry case? Warmed up, please.",
+                  "meaning": {
+                    "en": "Adding a pastry & answering for here or to go",
+                    "ja": "ショーケースのマフィンもひとついいですか？温めてください。",
+                    "ne": "शोकेसबाट एउटा मफिन पनि पाउँछु होला? तताइदिनुस् है।",
+                    "zh": "可以再拿一个展示柜里的麦芬吗？麻烦加热一下。",
+                    "ko": "쇼케이스에 있는 머핀도 하나 주실래요? 데워 주세요."
+                  }
+                },
+                {
+                  "id": "l42-r-5",
+                  "en": "To go, please. That's it for me, thanks!",
+                  "spokenText": "To go, please. That's it for me, thanks!",
+                  "tag": {
+                    "en": "Takeout + done",
+                    "ja": "持ち帰り＆終了",
+                    "ne": "प्याक र सकियो",
+                    "zh": "带走结单",
+                    "ko": "포장 + 주문 끝"
+                  },
+                  "meaning": {
+                    "en": "Adding a pastry & answering for here or to go",
+                    "ja": "持ち帰りでお願いします。注文は以上です、ありがとう！",
+                    "ne": "लैजाने गरी दिनुस् न। मेरो अर्डर यति नै हो, धन्यवाद!",
+                    "zh": "打包带走，我就要这些，谢谢！",
+                    "ko": "포장으로 해 주세요. 이게 다예요, 감사합니다!"
+                  }
+                },
+                {
+                  "id": "l42-r-6",
+                  "en": "For here, actually.",
+                  "spokenText": "For here, actually.",
+                  "tag": {
+                    "en": "Stay inside",
+                    "ja": "店内利用",
+                    "ne": "यहीँ खाने",
+                    "zh": "堂食",
+                    "ko": "매장 취식"
+                  },
+                  "meaning": {
+                    "en": "Adding a pastry & answering for here or to go",
+                    "ja": "あ、やっぱり店内で飲んでいきます。",
+                    "ne": "खासमा म यहीँ बसेर खान्छु।",
+                    "zh": "我还是在店里喝吧。",
+                    "ko": "매장에서 먹고 갈게요."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l42-cl-3",
+              "situation": {
+                "en": "Pivoting smoothly when a snack is sold out",
+                "ja": "目当てのフードが売り切れだったときの切り替え",
+                "ne": "रोजेको खाजा सकिँदा सहजै अर्को छान्नु",
+                "zh": "碰到点心售罄时轻松换单",
+                "ko": "원하던 빵이 품절됐을 때 부드럽게 바꾸기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Barista says",
+                "ja": "店員のひとこと",
+                "ne": "बरिस्ताले भन्दा",
+                "zh": "店员说",
+                "ko": "바리스타 말"
+              },
+              "replyRole": {
+                "en": "Easy pivot",
+                "ja": "あなたの返し方",
+                "ne": "सहज जवाफ",
+                "zh": "自然改单",
+                "ko": "가볍게 답하기"
+              },
+              "prompts": [
+                {
+                  "id": "l42-p-4",
+                  "en": "Sorry, we're actually sold out of muffins.",
+                  "spokenText": "Sorry, we're actually sold out of muffins.",
+                  "meaning": {
+                    "en": "Pivoting smoothly when a snack is sold out",
+                    "ja": "すみません、マフィンがちょうど売り切れてしまって。",
+                    "ne": "माफ गर्नुहोला, आज मफिन त सकिएछ नि।",
+                    "zh": "不好意思，我们麦芬正好卖完了。",
+                    "ko": "죄송해요, 머핀이 방금 다 팔렸어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l42-r-7",
+                  "en": "Ah, no worries - I'll do the banana bread instead.",
+                  "spokenText": "Ah, no worries, I'll do the banana bread instead.",
+                  "meaning": {
+                    "en": "Pivoting smoothly when a snack is sold out",
+                    "ja": "あ、大丈夫ですよ。じゃあ代わりにバナナブレッドにします。",
+                    "ne": "ए, केही छैन - त्यसो भए बनाना ब्रेड नै लिन्छु।",
+                    "zh": "啊没事，那我换成香蕉面包吧。",
+                    "ko": "아, 괜찮아요. 그럼 대신 바나나 브레드로 할게요."
+                  }
+                },
+                {
+                  "id": "l42-r-8",
+                  "en": "All good, just the coffee then!",
+                  "spokenText": "All good, just the coffee then!",
+                  "meaning": {
+                    "en": "Pivoting smoothly when a snack is sold out",
+                    "ja": "全然平気です、じゃあコーヒーだけにしますね！",
+                    "ne": "ठिकै छ नि, त्यसो भए कफी मात्रै दिनुस्!",
+                    "zh": "没关系，那就只要咖啡好啦！",
+                    "ko": "괜찮아요, 그럼 커피만 주시면 돼요!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l42-cl-4",
+              "situation": {
+                "en": "Giving & spelling your name for the cup",
+                "ja": "カップに書く名前とスペルをさっと伝える",
+                "ne": "कपका लागि आफ्नो नाम र स्पेलिङ बताउँदा",
+                "zh": "报出杯贴上的名字并拼写字母",
+                "ko": "컵에 적을 이름과 철자 알려 주기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Barista asks",
+                "ja": "店員の質問",
+                "ne": "बरिस्ताले सोध्दा",
+                "zh": "店员问",
+                "ko": "바리스타 질문"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの答え",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l42-p-5",
+                  "en": "Can I get a name for the order?",
+                  "spokenText": "Can I get a name for the order?",
+                  "meaning": {
+                    "en": "Giving & spelling your name for the cup",
+                    "ja": "カップにお書きするお名前をお伺いできますか？",
+                    "ne": "अर्डरको लागि तपाईंको नाम पाउन सक्छु?",
+                    "zh": "请问怎么称呼，方便取餐时叫您？",
+                    "ko": "주문하신 분 성함이 어떻게 되실까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l42-r-9",
+                  "en": "Yeah, it's Maya - M-A-Y-A.",
+                  "spokenText": "Yeah, it's Maya, M A Y A.",
+                  "meaning": {
+                    "en": "Giving & spelling your name for the cup",
+                    "ja": "はい、マヤです。M-A-Y-Aです。",
+                    "ne": "हजुर, माया हो - M-A-Y-A।",
+                    "zh": "叫 Maya，M-A-Y-A。",
+                    "ko": "네, 마야예요. M-A-Y-A요."
+                  }
+                },
+                {
+                  "id": "l42-r-10",
+                  "en": "It's Leo.",
+                  "spokenText": "It's Leo.",
+                  "meaning": {
+                    "en": "Giving & spelling your name for the cup",
+                    "ja": "レオです。",
+                    "ne": "लियो हो।",
+                    "zh": "我叫利奥。",
+                    "ko": "리오라고 적어 주세요."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l42-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Morning Coffee Counter & Sold-Out Pivot",
+            "ja": "朝のカフェレジと売り切れからの切り替え",
+            "ne": "बिहानको कफी काउन्टर र सकिएको परिकारको सट्टा अर्को छनोट",
+            "zh": "早间咖啡柜台点单与售罄换单",
+            "ko": "아침 카페 카운터 주문과 품절 메뉴 변경"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Tuesday morning at a neighborhood coffee shop. Jisoo stops in with her friend Emma to grab drinks and breakfast to go before work, and orders at the counter first.",
+            "ja": "火曜日の朝、近所のカフェにて。出勤前に友人のエマと立ち寄ったジスが、持ち帰りのドリンクと朝食をカウンターで注文します。",
+            "ne": "मङ्गलबार बिहान नजिकैको कफी पसलमा। काममा जानुअघि साथी एमासँग पसेकी जिसुले लैजानको लागि कफी र खाजा काउन्टरमा अर्डर गर्छिन्।",
+            "zh": "周二早晨在街角咖啡店。智秀和朋友艾玛上班前顺路来买外带咖啡和早餐，智秀先在柜台点单。",
+            "ko": "화요일 아침 동네 카페. 출근 전 친구 엠마와 함께 들른 지수가 포장해 갈 커피와 빵을 카운터에서 먼저 주문합니다."
+          },
+          "turns": [
+            {
+              "id": "l42-c1-t1",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Could I do a medium iced latte with oat milk and a muffin?",
+              "spokenText": "Could I do a medium iced latte with oat milk and a muffin?",
+              "highlights": [
+                "Could I do a medium iced latte with oat milk"
+              ],
+              "meaning": {
+                "en": "Could I do a medium iced latte with oat milk and a muffin?",
+                "ja": "アイスのオーツミルク入りラテ、ミディアムとマフィンひとつもらえますか？",
+                "ne": "ओट मिल्क हालेको मिडियम आइस लाटे र एउटा मफिन दिन मिल्छ?",
+                "zh": "可以给我一杯中杯冰燕麦拿铁和一个麦芬吗？",
+                "ko": "오트 밀크 넣은 아이스 라떼 미디엄이랑 머핀 하나 주시겠어요?"
+              }
+            },
+            {
+              "id": "l42-c1-t2",
+              "who": "Barista",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Sorry, we're sold out of muffins in the pastry case!",
+              "spokenText": "Sorry, we're sold out of muffins in the pastry case!",
+              "highlights": [
+                "sold out of",
+                "pastry case"
+              ],
+              "meaning": {
+                "en": "Sorry, we're sold out of muffins in the pastry case!",
+                "ja": "すみません、ショーケースのマフィンが売り切れてしまって！",
+                "ne": "माफ गर्नुहोला, शोकेसमा मफिन त सकिएछ नि!",
+                "zh": "抱歉，展示柜里的麦芬今天已经卖完了！",
+                "ko": "죄송해요, 쇼케이스에 머핀이 다 팔렸어요!"
+              }
+            },
+            {
+              "id": "l42-c1-t3",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Ah, no worries - I'll do the banana bread instead. Thanks!",
+              "spokenText": "Ah, no worries, I'll do the banana bread instead. Thanks!",
+              "highlights": [
+                "Ah, no worries - I'll do the banana bread instead."
+              ],
+              "meaning": {
+                "en": "Ah, no worries - I'll do the banana bread instead. Thanks!",
+                "ja": "あ、大丈夫です。代わりにバナナブレッドにします。ありがとう！",
+                "ne": "ए, केही छैन - त्यसो भए बनाना ब्रेड नै लिन्छु। धन्यवाद!",
+                "zh": "啊没事，那我换成香蕉面包吧。谢谢！",
+                "ko": "아, 괜찮아요. 대신 바나나 브레드로 할게요. 감사합니다!"
+              }
+            },
+            {
+              "id": "l42-c1-t4",
+              "who": "Barista",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "You got it! Warming that up to go right now.",
+              "spokenText": "You got it! Warming that up to go right now.",
+              "highlights": [
+                "to go"
+              ],
+              "meaning": {
+                "en": "You got it! Warming that up to go right now.",
+                "ja": "かしこまりました！お持ち帰りですぐ温めますね。",
+                "ne": "भइहाल्छ! लैजाने गरी अहिल्यै तताइदिन्छु है।",
+                "zh": "好嘞！马上帮您加热打包。",
+                "ko": "네! 포장하실 수 있게 바로 데워 드릴게요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Drive-Thru Speakers & Pickup Bar",
+        "ja": "ドライブスルーでの注文と受取カウンターの対応",
+        "ne": "ड्राइभ-थ्रु स्पिकरमा अर्डर र पिकअप काउन्टर",
+        "zh": "得来速对讲机点单与取餐台沟通",
+        "ko": "드라이브스루 스피커 주문과 픽업대 응대하기"
+      },
+      "shortTitle": {
+        "en": "Drive-Thru & Pickup",
+        "ja": "ドライブスルー＆受取",
+        "ne": "ड्राइभ-थ्रु र पिकअप",
+        "zh": "得来速与取餐",
+        "ko": "드라이브스루·픽업"
+      },
+      "lead": {
+        "en": "Handle drive-thru speakers, payment screen prompts, and delayed or mixed-up drinks calmly.",
+        "ja": "ドライブスルーでの注文や決済画面への返答、遅れているドリンク・作り間違いの確認をまとめて練習しましょう。",
+        "ne": "ड्राइभ-थ्रु स्पिकर, भुक्तानी स्क्रिन र ढिला भएको वा साटिएको कफीबारे सहजै बोल्न अभ्यास गर्नुहोस्।",
+        "zh": "练习得来速对讲机点单、回应收银平板提示以及礼貌催问或更换做错的饮品。",
+        "ko": "드라이브스루 스피커 주문, 결제 화면 안내 대답, 늦어지거나 바뀐 음료 확인까지 한 번에 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "morning-street",
+      "phraseSceneCaption": {
+        "en": "Ordering at the drive-thru speaker and customizing cold brew in two quick beats.",
+        "ja": "朝のドライブスルーで少しだけ時間をもらい、コールドブリューにカスタムを添える場面です。",
+        "ne": "बिहानको ड्राइभ-थ्रुमा एकैछिन समय मागेर कोल्ड ब्रु अर्डर गर्दै गरेको क्षण।",
+        "zh": "早晨在得来速对讲机前快速看菜单并定制一杯冷萃。",
+        "ko": "아침 드라이브스루 스피커 앞에서 잠깐 메뉴를 보고 콜드브루를 주문하는 장면이에요."
+      },
+      "phraseSeed": 423,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l42-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l42-cl-5",
+              "situation": {
+                "en": "Ordering at the drive-thru speaker",
+                "ja": "ドライブスルーのマイクで時間をもらう・注文する・終える",
+                "ne": "ड्राइभ-थ्रु स्पिकरमा समय माग्दा र अर्डर दिँदा",
+                "zh": "在得来速对讲机前看菜单、点单和收尾",
+                "ko": "드라이브스루 스피커에서 잠깐 기다려 달라 말하고 주문하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Crew member",
+                "ja": "店員のアナウンス",
+                "ne": "कर्मचारीको आवाज",
+                "zh": "店员说",
+                "ko": "직원 안내"
+              },
+              "replyRole": {
+                "en": "Your steps",
+                "ja": "流れに合わせた返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "이렇게 말해요"
+              },
+              "prompts": [
+                {
+                  "id": "l42-p-6",
+                  "en": "Welcome to the drive-thru! Order whenever you're ready.",
+                  "spokenText": "Welcome to the drive through! Order whenever you're ready.",
+                  "meaning": {
+                    "en": "Ordering at the drive-thru speaker",
+                    "ja": "ドライブスルーへようこそ！決まりましたらいつでもどうぞ。",
+                    "ne": "ड्राइभ-थ्रुमा स्वागत छ! तयार भएपछि अर्डर भन्नुहोला।",
+                    "zh": "欢迎来到得来速！选好了随时点单。",
+                    "ko": "드라이브스루에 오신 걸 환영해요! 준비되시면 말씀해 주세요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l42-r-11",
+                  "en": "Hey! Give me just one second to look.",
+                  "spokenText": "Hey! Give me just one second to look.",
+                  "tag": {
+                    "en": "Need a sec",
+                    "ja": "ちょっと待つとき",
+                    "ne": "एकछिन हेर्दा",
+                    "zh": "看眼菜单",
+                    "ko": "잠깐 볼 때"
+                  },
+                  "meaning": {
+                    "en": "Ordering at the drive-thru speaker",
+                    "ja": "こんにちは！ちょっとだけメニュー見る時間もらえますか。",
+                    "ne": "हाय! मलाई मेनु हेर्न एकैछिन दिनुस् है।",
+                    "zh": "嗨！稍等我一下下我看眼菜单。",
+                    "ko": "안녕하세요! 메뉴 좀 잠깐만 볼게요."
+                  }
+                },
+                {
+                  "id": "l42-r-12",
+                  "en": "Small cold brew with a splash of almond milk and an extra shot!",
+                  "spokenText": "Small cold brew with a splash of almond milk and an extra shot!",
+                  "tag": {
+                    "en": "Custom drink",
+                    "ja": "カスタム注文",
+                    "ne": "अर्डर",
+                    "zh": "下单",
+                    "ko": "음료 주문"
+                  },
+                  "meaning": {
+                    "en": "Ordering at the drive-thru speaker",
+                    "ja": "スモールのコールドブリューに、アーモンドミルク少しとショット追加で！",
+                    "ne": "सानो कोल्ड ब्रुमा थोरै आल्मन्ड मिल्क र अतिरिक्त शट हालिदिनुस् है!",
+                    "zh": "小杯冷萃，加一点点杏仁奶，再加一份浓缩！",
+                    "ko": "스몰 콜드브루에 아몬드 밀크 살짝이랑 샷 하나 추가해 주세요!"
+                  }
+                },
+                {
+                  "id": "l42-r-13",
+                  "en": "That'll be everything, thank you!",
+                  "spokenText": "That'll be everything, thank you!",
+                  "tag": {
+                    "en": "All done",
+                    "ja": "注文完了",
+                    "ne": "सकियो",
+                    "zh": "点完收尾",
+                    "ko": "주문 끝"
+                  },
+                  "meaning": {
+                    "en": "Ordering at the drive-thru speaker",
+                    "ja": "注文は以上でお願いします、ありがとう！",
+                    "ne": "यति नै हो, धन्यवाद!",
+                    "zh": "就这些，谢谢！",
+                    "ko": "그게 전부예요, 감사합니다!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l42-cl-6",
+              "situation": {
+                "en": "When they turn the payment tablet to you",
+                "ja": "レジで決済・チップ選択画面を向けられたとき",
+                "ne": "भुक्तानीको ट्याब्लेट स्क्रिन घुमाएर देखाउँदा",
+                "zh": "店员转向收银平板提示屏幕操作时",
+                "ko": "결제 태블릿 화면을 보여 줄 때"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Cashier says",
+                "ja": "店員の定番フレーズ",
+                "ne": "क्यासियरले भन्दा",
+                "zh": "收银员说",
+                "ko": "직원 안내"
+              },
+              "replyRole": {
+                "en": "Quick reply",
+                "ja": "自然な返し",
+                "ne": "छोटो जवाफ",
+                "zh": "顺口回应",
+                "ko": "가볍게 답하기"
+              },
+              "prompts": [
+                {
+                  "id": "l42-p-7",
+                  "en": "It's gonna ask you a quick question on the screen.",
+                  "spokenText": "It's gonna ask you a quick question on the screen.",
+                  "meaning": {
+                    "en": "When they turn the payment tablet to you",
+                    "ja": "画面に案内が出ますので、そちらでお選びください。",
+                    "ne": "स्क्रिनमा एउटा सानो प्रश्न आउँछ है।",
+                    "zh": "屏幕上会弹出一个选择提示，麻烦您点一下。",
+                    "ko": "화면에 안내 질문이 하나 뜰 거예요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l42-r-14",
+                  "en": "Got it, thanks!",
+                  "spokenText": "Got it, thanks!",
+                  "meaning": {
+                    "en": "When they turn the payment tablet to you",
+                    "ja": "わかりました、ありがとう！",
+                    "ne": "हुन्छ, धन्यवाद!",
+                    "zh": "好嘞谢谢！",
+                    "ko": "네, 감사합니다!"
+                  }
+                },
+                {
+                  "id": "l42-r-15",
+                  "en": "All set on the screen.",
+                  "spokenText": "All set on the screen.",
+                  "meaning": {
+                    "en": "When they turn the payment tablet to you",
+                    "ja": "画面の操作終わりましたよ。",
+                    "ne": "स्क्रिनमा थिचिसकेँ।",
+                    "zh": "屏幕上选好啦。",
+                    "ko": "화면에 선택 다 했어요."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l42-cl-7",
+              "situation": {
+                "en": "Checking on a delayed drink or fixing a mix-up",
+                "ja": "遅れているドリンクや作り間違いを優しく伝える",
+                "ne": "ढिला भएको कफी वा तातो-चिसो साटिँदा विनम्र भई सोध्नु",
+                "zh": "礼貌催问久等的饮品或请店员重做做错的杯子",
+                "ko": "늦어지는 음료 확인하거나 핫·아이스 바뀐 것 말하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask kindly",
+                "ja": "あなたが聞く",
+                "ne": "तपाईंले सोध्ने",
+                "zh": "你温和说明",
+                "ko": "정중하게 말하기"
+              },
+              "replyRole": {
+                "en": "Barista replies",
+                "ja": "店員の返し",
+                "ne": "बरिस्ताको जवाफ",
+                "zh": "店员回应",
+                "ko": "바리스타 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l42-p-8",
+                  "en": "Excuse me, I'm waiting on an iced oat latte for Maya - no rush!",
+                  "spokenText": "Excuse me, I'm waiting on an iced oat latte for Maya, no rush!",
+                  "meaning": {
+                    "en": "Checking on a delayed drink or fixing a mix-up",
+                    "ja": "すみません、マヤのアイスオーツラテを待っているんですが。急ぎではないです！",
+                    "ne": "माफ गर्नुहोला, म मायाको आइस ओट लाटे पर्खिरहेको छु - हतार छैन है!",
+                    "zh": "不好意思，我在等 Maya 的冰燕麦拿铁，不着急！",
+                    "ko": "실례지만 마야 이름으로 시킨 아이스 오트 라떼 기다리고 있어서요, 급하진 않아요!"
+                  }
+                },
+                {
+                  "id": "l42-p-9",
+                  "en": "Sorry, I ordered this iced, not hot - could I swap it?",
+                  "spokenText": "Sorry, I ordered this iced, not hot, could I swap it?",
+                  "meaning": {
+                    "en": "Checking on a delayed drink or fixing a mix-up",
+                    "ja": "すみません、ホットではなくアイスで頼んだんですが、作り直してもらえますか？",
+                    "ne": "माफ गर्नुस् है, मैले तातो होइन आइस अर्डर गरेको थिएँ - साट्न मिल्छ?",
+                    "zh": "不好意思，我点的是冰的不是热的，能麻烦帮我换一下吗？",
+                    "ko": "죄송한데 핫이 아니라 아이스로 주문해서요, 바꿔 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l42-r-16",
+                  "en": "Coming right up - sorry for the wait!",
+                  "spokenText": "Coming right up, sorry for the wait!",
+                  "meaning": {
+                    "en": "Checking on a delayed drink or fixing a mix-up",
+                    "ja": "すぐお持ちしますね、お待たせしてすみません！",
+                    "ne": "अहिल्यै आउँदै छ - पर्खाएकोमा माफ गर्नुहोला!",
+                    "zh": "马上好，久等啦不好意思！",
+                    "ko": "지금 바로 나옵니다, 기다리게 해서 죄송해요!"
+                  }
+                },
+                {
+                  "id": "l42-r-17",
+                  "en": "Oh, my bad! I'll remake that iced right now.",
+                  "spokenText": "Oh, my bad! I'll remake that iced right now.",
+                  "meaning": {
+                    "en": "Checking on a delayed drink or fixing a mix-up",
+                    "ja": "あ、すみません！今すぐアイスで作り直しますね。",
+                    "ne": "ए मेरो गल्ती! म अहिल्यै आइसमा फेरि बनाइदिन्छु है।",
+                    "zh": "噢不好意思，我马上帮您重做一杯冰的！",
+                    "ko": "아 죄송해요! 바로 아이스로 다시 만들어 드릴게요."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l42-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Next Morning: Quick Drive-Thru Run",
+            "ja": "翌朝：ドライブスルーでのスムーズな注文",
+            "ne": "भोलिपल्ट बिहान: ड्राइभ-थ्रु स्पिकरमा छिटो अर्डर",
+            "zh": "第二天早上：得来速对讲机快速点单",
+            "ko": "다음 날 아침: 드라이브스루 스피커에서 빠르게 주문하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "The next morning on their commute together. With Emma driving, Jisoo leans toward the drive-thru speaker to grab a cold brew before work.",
+            "ja": "翌朝の通勤途中。運転席のエマの隣から、ジスが出勤前の一杯を頼もうとドライブスルーのマイクに声をかけます。",
+            "ne": "भोलिपल्ट बिहान सँगै अफिस जाँदै गर्दा। एमाले गाडी चलाइरहेकी छिन् र जिसुले कामअघि कोल्ड ब्रु लिन ड्राइभ-थ्रु स्पिकरमा अर्डर गर्छिन्।",
+            "zh": "第二天早上两人一起开车上班途中。艾玛负责开车，智秀凑近得来速对讲机为上班前点一杯冷萃。",
+            "ko": "다음 날 아침 함께 출근하는 길. 엠마가 운전하는 동안 지수가 출근 전 마실 콜드브루를 시키려고 드라이브스루 스피커 쪽으로 다가갑니다."
+          },
+          "turns": [
+            {
+              "id": "l42-c2-t1",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey! Give me just one second to look.",
+              "spokenText": "Hey! Give me just one second to look.",
+              "highlights": [
+                "Hey! Give me just one second to look."
+              ],
+              "meaning": {
+                "en": "Hey! Give me just one second to look.",
+                "ja": "こんにちは！ちょっとだけメニュー見る時間もらえますか。",
+                "ne": "हाय! मलाई मेनु हेर्न एकैछिन दिनुस् है।",
+                "zh": "嗨！稍等我一下下，我看眼菜单。",
+                "ko": "안녕하세요! 메뉴 좀 보게 잠깐만 기다려 주세요."
+              }
+            },
+            {
+              "id": "l42-c2-t2",
+              "who": "Crew Member",
+              "avatar": "dan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Take your time! Order whenever you're ready.",
+              "spokenText": "Take your time! Order whenever you're ready.",
+              "highlights": [
+                "Order whenever you're ready."
+              ],
+              "meaning": {
+                "en": "Take your time! Order whenever you're ready.",
+                "ja": "ゆっくりどうぞ！決まったらいつでもおっしゃってください。",
+                "ne": "आरामले हेर्नुस्! तयार भएपछि अर्डर भन्नुहोला।",
+                "zh": "不急慢慢看！选好了随时告诉我。",
+                "ko": "천천히 보세요! 준비되시면 말씀해 주세요."
+              }
+            },
+            {
+              "id": "l42-c2-t3",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Small cold brew with a splash of almond milk and an extra shot!",
+              "spokenText": "Small cold brew with a splash of almond milk and an extra shot!",
+              "highlights": [
+                "a splash of",
+                "extra shot"
+              ],
+              "meaning": {
+                "en": "Small cold brew with a splash of almond milk and an extra shot!",
+                "ja": "スモールのコールドブリューに、アーモンドミルク少しとショット追加で！",
+                "ne": "सानो कोल्ड ब्रुमा थोरै आल्मन्ड मिल्क र अतिरिक्त शट हालिदिनुस् है!",
+                "zh": "小杯冷萃，加一点点杏仁奶，再加一份浓缩！",
+                "ko": "스몰 콜드브루에 아몬드 밀크 살짝 넣고 샷 추가해 주세요!"
+              }
+            },
+            {
+              "id": "l42-c2-t4",
+              "who": "Crew Member",
+              "avatar": "dan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Awesome, pull right up to the second window!",
+              "spokenText": "Awesome, pull right up to the second window!",
+              "highlights": [],
+              "meaning": {
+                "en": "Awesome, pull right up to the second window!",
+                "ja": "ありがとうございます、そのまま2番目の窓口までお進みください！",
+                "ne": "बढिया, सिधै दोस्रो झ्यालनेर गाडी अगाडि बढाउनुस् है!",
+                "zh": "好嘞，请直接往前开到二号窗口！",
+                "ko": "네, 바로 두 번째 창구로 차 대 주세요!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l42-vp-1",
+      "en": "Can I get a small coffee, please?",
+      "spokenText": "Can I get a small coffee, please?",
+      "practiceKind": "vocab",
+      "vocabWord": "small",
+      "vocabWordSpoken": "small",
+      "vocabShortGloss": {
+        "ja": "Sサイズ",
+        "ne": "सानो",
+        "zh": "小杯",
+        "ko": "스몰"
+      },
+      "vocabMeaningEn": "the smallest standard cup size (usually 12 oz for iced, 8-12 oz for hot)",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "small",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: small",
+        "ja": "重要単語：small",
+        "ne": "मुख्य शब्द: small",
+        "zh": "核心词汇：small",
+        "ko": "핵심 단어: small"
+      },
+      "meaning": {
+        "en": "the smallest standard cup size (usually 12 oz for iced, 8-12 oz for hot)",
+        "ja": "いちばん小さい定番サイズ（Sサイズ）",
+        "ne": "सबैभन्दा सानो मानक कप साइज",
+        "zh": "最小的标准杯型（小杯）",
+        "ko": "가장 작은 기본 컵 사이즈"
+      },
+      "scene": "cafe-counter",
+      "seed": 42,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-2",
+      "en": "Could I do a medium iced latte?",
+      "spokenText": "Could I do a medium iced latte?",
+      "practiceKind": "vocab",
+      "vocabWord": "medium",
+      "vocabWordSpoken": "medium",
+      "vocabShortGloss": {
+        "ja": "Mサイズ",
+        "ne": "मझौला",
+        "zh": "中杯",
+        "ko": "미디엄"
+      },
+      "vocabMeaningEn": "the regular middle cup size (usually 16 oz)",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "medium",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: medium",
+        "ja": "重要単語：medium",
+        "ne": "मुख्य शब्द: medium",
+        "zh": "核心词汇：medium",
+        "ko": "핵심 단어: medium"
+      },
+      "meaning": {
+        "en": "the regular middle cup size (usually 16 oz)",
+        "ja": "標準の真ん中サイズ（Mサイズ）",
+        "ne": "सामान्य बीचको कप साइज",
+        "zh": "常规中等杯型（中杯）",
+        "ko": "가장 흔히 고르는 중간 컵 사이즈"
+      },
+      "scene": "cafe-counter",
+      "seed": 43,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-3",
+      "en": "Make that a large, please.",
+      "spokenText": "Make that a large, please.",
+      "practiceKind": "vocab",
+      "vocabWord": "large",
+      "vocabWordSpoken": "large",
+      "vocabShortGloss": {
+        "ja": "Lサイズ",
+        "ne": "ठूलो",
+        "zh": "大杯",
+        "ko": "라지"
+      },
+      "vocabMeaningEn": "the biggest regular cup size (usually 20-24 oz)",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "large",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: large",
+        "ja": "重要単語：large",
+        "ne": "मुख्य शब्द: large",
+        "zh": "核心词汇：large",
+        "ko": "핵심 단어: large"
+      },
+      "meaning": {
+        "en": "the biggest regular cup size (usually 20-24 oz)",
+        "ja": "大きめサイズ（Lサイズ）",
+        "ne": "ठूलो कप साइज",
+        "zh": "最大常规杯型（大杯）",
+        "ko": "큰 컵 사이즈"
+      },
+      "scene": "cafe-counter",
+      "seed": 44,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-4",
+      "en": "I'll have a hot matcha today.",
+      "spokenText": "I'll have a hot matcha today.",
+      "practiceKind": "vocab",
+      "vocabWord": "hot",
+      "vocabWordSpoken": "hot",
+      "vocabShortGloss": {
+        "ja": "ホット",
+        "ne": "तातो",
+        "zh": "热的",
+        "ko": "따뜻한"
+      },
+      "vocabMeaningEn": "served warm in a paper cup or mug",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "hot",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: hot",
+        "ja": "重要単語：hot",
+        "ne": "मुख्य शब्द: hot",
+        "zh": "核心词汇：hot",
+        "ko": "핵심 단어: hot"
+      },
+      "meaning": {
+        "en": "served warm in a paper cup or mug",
+        "ja": "温かいドリンク（ホット）",
+        "ne": "तातो पेय",
+        "zh": "热饮",
+        "ko": "따뜻하게 나오는 음료"
+      },
+      "scene": "cafe-counter",
+      "seed": 45,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-5",
+      "en": "Sorry, I ordered this iced, not hot.",
+      "spokenText": "Sorry, I ordered this iced, not hot.",
+      "practiceKind": "vocab",
+      "vocabWord": "iced",
+      "vocabWordSpoken": "iced",
+      "vocabShortGloss": {
+        "ja": "アイス",
+        "ne": "आइस/चिसो",
+        "zh": "冰的",
+        "ko": "아이스"
+      },
+      "vocabMeaningEn": "chilled and poured over ice in a clear cup",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "iced",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: iced",
+        "ja": "重要単語：iced",
+        "ne": "मुख्य शब्द: iced",
+        "zh": "核心词汇：iced",
+        "ko": "핵심 단어: iced"
+      },
+      "meaning": {
+        "en": "chilled and poured over ice in a clear cup",
+        "ja": "氷入りの冷たいドリンク（アイス）",
+        "ne": "बरफ हालेको चिसो पेय",
+        "zh": "加冰的冷饮",
+        "ko": "얼음을 넣어 차갑게 나오는 음료"
+      },
+      "scene": "cafe-counter",
+      "seed": 46,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-6",
+      "en": "Just a medium drip coffee for me, please.",
+      "spokenText": "Just a medium drip coffee for me, please.",
+      "practiceKind": "vocab",
+      "vocabWord": "drip coffee",
+      "vocabWordSpoken": "drip coffee",
+      "vocabShortGloss": {
+        "ja": "ドリップ",
+        "ne": "सादा कफी",
+        "zh": "美式滴滤",
+        "ko": "드립 커피"
+      },
+      "vocabMeaningEn": "regular brewed black coffee ready immediately at the register",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "drip coffee",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: drip coffee",
+        "ja": "重要単語：drip coffee",
+        "ne": "मुख्य शब्द: drip coffee",
+        "zh": "核心词汇：drip coffee",
+        "ko": "핵심 단어: drip coffee"
+      },
+      "meaning": {
+        "en": "regular brewed black coffee ready immediately at the register",
+        "ja": "すぐに出てくる定番のブラックコーヒー",
+        "ne": "काउन्टरमा तुरुन्तै पाइने सादा कालो कफी",
+        "zh": "柜台现成的常规黑咖啡（滴滤咖啡）",
+        "ko": "미리 내려두어 바로 나오는 기본 블랙 커피"
+      },
+      "scene": "cafe-counter",
+      "seed": 47,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-7",
+      "en": "She ordered a vanilla latte to go.",
+      "spokenText": "She ordered a vanilla latte to go.",
+      "practiceKind": "vocab",
+      "vocabWord": "latte",
+      "vocabWordSpoken": "latte",
+      "vocabShortGloss": {
+        "ja": "ラテ",
+        "ne": "लाटे",
+        "zh": "拿铁",
+        "ko": "라떼"
+      },
+      "vocabMeaningEn": "espresso topped with lots of steamed or cold milk",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "latte",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: latte",
+        "ja": "重要単語：latte",
+        "ne": "मुख्य शब्द: latte",
+        "zh": "核心词汇：latte",
+        "ko": "핵심 단어: latte"
+      },
+      "meaning": {
+        "en": "espresso topped with lots of steamed or cold milk",
+        "ja": "エスプレッソにたっぷりのミルクを合わせた定番ドリンク",
+        "ne": "एस्प्रेसोमा धेरै दूध मिसाइएको कफी",
+        "zh": "浓缩咖啡配大量牛奶（拿铁）",
+        "ko": "에스프레소에 우유를 듬뿍 넣은 커피"
+      },
+      "scene": "cafe-counter",
+      "seed": 48,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-8",
+      "en": "A small cold brew wakes me right up.",
+      "spokenText": "A small cold brew wakes me right up.",
+      "practiceKind": "vocab",
+      "vocabWord": "cold brew",
+      "vocabWordSpoken": "cold brew",
+      "vocabShortGloss": {
+        "ja": "水出し",
+        "ne": "कोल्ड ब्रु",
+        "zh": "冷萃",
+        "ko": "콜드브루"
+      },
+      "vocabMeaningEn": "smooth, strong coffee steeped slowly in cold water overnight",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "cold brew",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: cold brew",
+        "ja": "重要単語：cold brew",
+        "ne": "मुख्य शब्द: cold brew",
+        "zh": "核心词汇：cold brew",
+        "ko": "핵심 단어: cold brew"
+      },
+      "meaning": {
+        "en": "smooth, strong coffee steeped slowly in cold water overnight",
+        "ja": "水でじっくり抽出した、苦味が少なくすっきりした冷たいコーヒー",
+        "ne": "चिसो पानीमा लामो समय भिजाएर बनाइएको कडा र मिठो चिसो कफी",
+        "zh": "用冷水慢萃、口感顺滑且咖啡因较强的冰咖啡（冷萃）",
+        "ko": "찬물에 천천히 우려내 부드럽고 깔끔한 아이스 커피"
+      },
+      "scene": "cafe-counter",
+      "seed": 49,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-9",
+      "en": "Can I do an iced americano?",
+      "spokenText": "Can I do an iced americano?",
+      "practiceKind": "vocab",
+      "vocabWord": "americano",
+      "vocabWordSpoken": "americano",
+      "vocabShortGloss": {
+        "ja": "アメリカーノ",
+        "ne": "अमेरिकानो",
+        "zh": "美式咖啡",
+        "ko": "아메리카노"
+      },
+      "vocabMeaningEn": "espresso diluted with hot or cold water for a bold black coffee",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "americano",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: americano",
+        "ja": "重要単語：americano",
+        "ne": "मुख्य शब्द: americano",
+        "zh": "核心词汇：americano",
+        "ko": "핵심 단어: americano"
+      },
+      "meaning": {
+        "en": "espresso diluted with hot or cold water for a bold black coffee",
+        "ja": "エスプレッソをお湯や水で割ったブラックコーヒー",
+        "ne": "एस्प्रेसोमा तातो वा चिसो पानी हालेर बनाइएको कफी",
+        "zh": "浓缩咖啡加水制成的黑咖啡（美式）",
+        "ko": "에스프레소에 물이나 얼음물을 섞은 진한 블랙 커피"
+      },
+      "scene": "cafe-counter",
+      "seed": 50,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-10",
+      "en": "Can I get that decaf, please?",
+      "spokenText": "Can I get that decaf, please?",
+      "practiceKind": "vocab",
+      "vocabWord": "decaf",
+      "vocabWordSpoken": "decaf",
+      "vocabShortGloss": {
+        "ja": "カフェインレス",
+        "ne": "डिक्याफ",
+        "zh": "低因/无因",
+        "ko": "디카페인"
+      },
+      "vocabMeaningEn": "coffee with almost all the caffeine removed",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "decaf",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: decaf",
+        "ja": "重要単語：decaf",
+        "ne": "मुख्य शब्द: decaf",
+        "zh": "核心词汇：decaf",
+        "ko": "핵심 단어: decaf"
+      },
+      "meaning": {
+        "en": "coffee with almost all the caffeine removed",
+        "ja": "カフェインを取り除いたコーヒー",
+        "ne": "क्याफिन हटाइएको कफी",
+        "zh": "去掉了绝大部分咖啡因的咖啡",
+        "ko": "카페인을 거의 제거한 커피"
+      },
+      "scene": "cafe-counter",
+      "seed": 51,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-11",
+      "en": "Do you have regular whole milk?",
+      "spokenText": "Do you have regular whole milk?",
+      "practiceKind": "vocab",
+      "vocabWord": "whole milk",
+      "vocabWordSpoken": "whole milk",
+      "vocabShortGloss": {
+        "ja": "普通の牛乳",
+        "ne": "सादा दूध",
+        "zh": "全脂牛奶",
+        "ko": "일반 우유"
+      },
+      "vocabMeaningEn": "classic full-fat dairy milk, the creamy default at most cafes",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "whole milk",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: whole milk",
+        "ja": "重要単語：whole milk",
+        "ne": "मुख्य शब्द: whole milk",
+        "zh": "核心词汇：whole milk",
+        "ko": "핵심 단어: whole milk"
+      },
+      "meaning": {
+        "en": "classic full-fat dairy milk, the creamy default at most cafes",
+        "ja": "コクのある通常の成分無調整牛乳",
+        "ne": "सामान्य पूरा फ्याट भएको गाईको दूध",
+        "zh": "香浓的全脂纯牛奶（多数咖啡店默认奶底）",
+        "ko": "가장 기본이 되는 일반 전지 우유"
+      },
+      "scene": "cafe-counter",
+      "seed": 52,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-12",
+      "en": "Could I swap in oat milk for the latte?",
+      "spokenText": "Could I swap in oat milk for the latte?",
+      "practiceKind": "vocab",
+      "vocabWord": "oat milk",
+      "vocabWordSpoken": "oat milk",
+      "vocabShortGloss": {
+        "ja": "オーツミルク",
+        "ne": "ओट मिल्क",
+        "zh": "燕麦奶",
+        "ko": "오트 밀크"
+      },
+      "vocabMeaningEn": "creamy, dairy-free plant milk made from oats",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "oat milk",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: oat milk",
+        "ja": "重要単語：oat milk",
+        "ne": "मुख्य शब्द: oat milk",
+        "zh": "核心词汇：oat milk",
+        "ko": "핵심 단어: oat milk"
+      },
+      "meaning": {
+        "en": "creamy, dairy-free plant milk made from oats",
+        "ja": "オーツ麦から作られたコクのある植物性ミルク",
+        "ne": "ओट्सबाट बनाइएको क्रिमी वनस्पति दूध",
+        "zh": "口感顺滑浓香的燕麦植物奶",
+        "ko": "귀리로 만든 고소하고 크리미한 식물성 우유"
+      },
+      "scene": "cafe-counter",
+      "seed": 53,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-13",
+      "en": "Can you add almond milk to my cold brew?",
+      "spokenText": "Can you add almond milk to my cold brew?",
+      "practiceKind": "vocab",
+      "vocabWord": "almond milk",
+      "vocabWordSpoken": "almond milk",
+      "vocabShortGloss": {
+        "ja": "アーモンド",
+        "ne": "आल्मन्ड मिल्क",
+        "zh": "杏仁奶",
+        "ko": "아몬드 밀크"
+      },
+      "vocabMeaningEn": "light, nutty dairy-free milk made from almonds",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "almond milk",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: almond milk",
+        "ja": "重要単語：almond milk",
+        "ne": "मुख्य शब्द: almond milk",
+        "zh": "核心词汇：almond milk",
+        "ko": "핵심 단어: almond milk"
+      },
+      "meaning": {
+        "en": "light, nutty dairy-free milk made from almonds",
+        "ja": "すっきり軽い口当たりのアーモンドミルク",
+        "ne": "बादामबाट बनाइएको हलुका वनस्पति दूध",
+        "zh": "清爽带坚果香的杏仁奶",
+        "ko": "가볍고 고소한 아몬드 식물성 우유"
+      },
+      "scene": "cafe-counter",
+      "seed": 54,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-14",
+      "en": "Just a splash of milk, please.",
+      "spokenText": "Just a splash of milk, please.",
+      "practiceKind": "vocab",
+      "vocabWord": "a splash of",
+      "vocabWordSpoken": "a splash of",
+      "vocabShortGloss": {
+        "ja": "ほんの少し",
+        "ne": "थोरै मात्र",
+        "zh": "加一点点",
+        "ko": "살짝만"
+      },
+      "vocabMeaningEn": "just a small pour of milk or cream added to black coffee",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "a splash of",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: a splash of",
+        "ja": "重要単語：a splash of",
+        "ne": "मुख्य शब्द: a splash of",
+        "zh": "核心词汇：a splash of",
+        "ko": "핵심 단어: a splash of"
+      },
+      "meaning": {
+        "en": "just a small pour of milk or cream added to black coffee",
+        "ja": "ブラックコーヒーにほんの少しだけ足す量",
+        "ne": "कालो कफीमा थोरै मात्र दूध वा क्रिम थप्ने मात्रा",
+        "zh": "在黑咖啡里只加一点点（奶或奶油）",
+        "ko": "블랙 커피에 우유나 크림을 조금만 살짝 넣는 양"
+      },
+      "scene": "cafe-counter",
+      "seed": 55,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-15",
+      "en": "Could you make that mocha half-sweet, please?",
+      "spokenText": "Could you make that mocha half-sweet, please?",
+      "practiceKind": "vocab",
+      "vocabWord": "half-sweet",
+      "vocabWordSpoken": "half sweet",
+      "vocabShortGloss": {
+        "ja": "甘さ半分",
+        "ne": "आधा गुलियो",
+        "zh": "半糖",
+        "ko": "덜 달게"
+      },
+      "vocabMeaningEn": "made with half the usual pumps of sweet syrup",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "half-sweet",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: half-sweet",
+        "ja": "重要単語：half-sweet",
+        "ne": "मुख्य शब्द: half-sweet",
+        "zh": "核心词汇：half-sweet",
+        "ko": "핵심 단어: half-sweet"
+      },
+      "meaning": {
+        "en": "made with half the usual pumps of sweet syrup",
+        "ja": "シロップをいつもの半分にした甘さ控えめ仕上げ",
+        "ne": "सामान्यभन्दा आधा मात्र सिरप हालेर कम गुलियो बनाइएको",
+        "zh": "只加一半标准糖浆（半糖）",
+        "ko": "시럽을 절반만 넣어 덜 달게 조절한 맛"
+      },
+      "scene": "cafe-counter",
+      "seed": 56,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-16",
+      "en": "I definitely need an extra shot today.",
+      "spokenText": "I definitely need an extra shot today.",
+      "practiceKind": "vocab",
+      "vocabWord": "extra shot",
+      "vocabWordSpoken": "extra shot",
+      "vocabShortGloss": {
+        "ja": "ショット追加",
+        "ne": "अतिरिक्त शट",
+        "zh": "加浓一份",
+        "ko": "샷 추가"
+      },
+      "vocabMeaningEn": "one additional shot of espresso for stronger coffee and caffeine",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "extra shot",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: extra shot",
+        "ja": "重要単語：extra shot",
+        "ne": "मुख्य शब्द: extra shot",
+        "zh": "核心词汇：extra shot",
+        "ko": "핵심 단어: extra shot"
+      },
+      "meaning": {
+        "en": "one additional shot of espresso for stronger coffee and caffeine",
+        "ja": "コーヒー感やカフェインを強めるためのエスプレッソ1ショット追加",
+        "ne": "कफी कडा बनाउन थपिने एक थप एस्प्रेसो शट",
+        "zh": "额外加一份意式浓缩（更提神）",
+        "ko": "진한 맛과 카페인을 위해 에스프레소 한 샷 더 추가하기"
+      },
+      "scene": "cafe-counter",
+      "seed": 57,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-17",
+      "en": "Could I do light ice in that iced tea?",
+      "spokenText": "Could I do light ice in that iced tea?",
+      "practiceKind": "vocab",
+      "vocabWord": "light ice",
+      "vocabWordSpoken": "light ice",
+      "vocabShortGloss": {
+        "ja": "氷少なめ",
+        "ne": "कम बरफ",
+        "zh": "少冰",
+        "ko": "얼음 적게"
+      },
+      "vocabMeaningEn": "less ice than usual so the drink stays stronger",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "light ice",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: light ice",
+        "ja": "重要単語：light ice",
+        "ne": "मुख्य शब्द: light ice",
+        "zh": "核心词汇：light ice",
+        "ko": "핵심 단어: light ice"
+      },
+      "meaning": {
+        "en": "less ice than usual so the drink stays stronger",
+        "ja": "氷を少なめにして薄まりにくくする頼み方",
+        "ne": "सामान्यभन्दा कम बरफ हाल्न अनुरोध गर्दा",
+        "zh": "少放些冰块（少冰）",
+        "ko": "얼음을 평소보다 적게 넣어 달라는 요청"
+      },
+      "scene": "cafe-counter",
+      "seed": 58,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-18",
+      "en": "No whipped cream on top, thanks!",
+      "spokenText": "No whipped cream on top, thanks!",
+      "practiceKind": "vocab",
+      "vocabWord": "whipped cream",
+      "vocabWordSpoken": "whipped cream",
+      "vocabShortGloss": {
+        "ja": "ホイップ",
+        "ne": "व्हिप्ड क्रिम",
+        "zh": "奶油顶",
+        "ko": "휘핑크림"
+      },
+      "vocabMeaningEn": "sweet fluffy cream piped on top of mochas or blended drinks",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "whipped cream",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: whipped cream",
+        "ja": "重要単語：whipped cream",
+        "ne": "मुख्य शब्द: whipped cream",
+        "zh": "核心词汇：whipped cream",
+        "ko": "핵심 단어: whipped cream"
+      },
+      "meaning": {
+        "en": "sweet fluffy cream piped on top of mochas or blended drinks",
+        "ja": "モカやフローズンドリンクの上にのせる甘いホイップクリーム",
+        "ne": "कफी वा मोकामाथि राखिने मिठो फिजिएको क्रिम",
+        "zh": "挤在摩卡或冰沙顶部的甜奶油（淡奶油）",
+        "ko": "모카나 달콤한 음료 위에 올리는 부드러운 크림"
+      },
+      "scene": "cafe-counter",
+      "seed": 59,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-19",
+      "en": "Could I grab a muffin from the pastry case?",
+      "spokenText": "Could I grab a muffin from the pastry case?",
+      "practiceKind": "vocab",
+      "vocabWord": "pastry case",
+      "vocabWordSpoken": "pastry case",
+      "vocabShortGloss": {
+        "ja": "ショーケース",
+        "ne": "बेकरी शोकेस",
+        "zh": "点心展示柜",
+        "ko": "빵 쇼케이스"
+      },
+      "vocabMeaningEn": "the glass display counter holding muffins, scones, and croissants",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "pastry case",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: pastry case",
+        "ja": "重要単語：pastry case",
+        "ne": "मुख्य शब्द: pastry case",
+        "zh": "核心词汇：pastry case",
+        "ko": "핵심 단어: pastry case"
+      },
+      "meaning": {
+        "en": "the glass display counter holding muffins, scones, and croissants",
+        "ja": "マフィンやクロワッサンが並んでいるレジ横のガラスケース",
+        "ne": "मफिन र क्रोआसाँ राखिएको सिसाको डिस्प्ले केस",
+        "zh": "摆放麦芬、可颂等点心的玻璃展示柜",
+        "ko": "머핀, 크루아상 등이 진열된 유리 쇼케이스"
+      },
+      "scene": "cafe-counter",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-20",
+      "en": "Could I get this croissant warmed up?",
+      "spokenText": "Could I get this croissant warmed up?",
+      "practiceKind": "vocab",
+      "vocabWord": "warmed up",
+      "vocabWordSpoken": "warmed up",
+      "vocabShortGloss": {
+        "ja": "温め",
+        "ne": "तताएको",
+        "zh": "加热一下",
+        "ko": "데워서"
+      },
+      "vocabMeaningEn": "heated quickly in the cafe oven before serving",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "warmed up",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: warmed up",
+        "ja": "重要単語：warmed up",
+        "ne": "मुख्य शब्द: warmed up",
+        "zh": "核心词汇：warmed up",
+        "ko": "핵심 단어: warmed up"
+      },
+      "meaning": {
+        "en": "heated quickly in the cafe oven before serving",
+        "ja": "出す前にオーブンで温めてもらうこと",
+        "ne": "खानुअघि ओभनमा हल्का तताइदिने",
+        "zh": "出餐前在烤箱里稍微加热",
+        "ko": "먹기 좋게 오븐에 따뜻하게 데운 상태"
+      },
+      "scene": "cafe-counter",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-21",
+      "en": "We are sold out of almond croissants today.",
+      "spokenText": "We are sold out of almond croissants today.",
+      "practiceKind": "vocab",
+      "vocabWord": "sold out of",
+      "vocabWordSpoken": "sold out of",
+      "vocabShortGloss": {
+        "ja": "売り切れ",
+        "ne": "सकिएको",
+        "zh": "卖完了",
+        "ko": "품절된"
+      },
+      "vocabMeaningEn": "completely out of a menu item for the day",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "sold out of",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sold out of",
+        "ja": "重要単語：sold out of",
+        "ne": "मुख्य शब्द: sold out of",
+        "zh": "核心词汇：sold out of",
+        "ko": "핵심 단어: sold out of"
+      },
+      "meaning": {
+        "en": "completely out of a menu item for the day",
+        "ja": "そのメニューがもう完売して在庫がない状態",
+        "ne": "त्यो परिकार आजको लागि पूरै सकिएको अवस्था",
+        "zh": "某样餐品当天已经全部卖光了",
+        "ko": "그 메뉴가 다 팔려서 남은 게 없는 상태"
+      },
+      "scene": "cafe-counter",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-22",
+      "en": "For here or to go today?",
+      "spokenText": "For here or to go today?",
+      "practiceKind": "vocab",
+      "vocabWord": "for here",
+      "vocabWordSpoken": "for here",
+      "vocabShortGloss": {
+        "ja": "店内で",
+        "ne": "यहीँ खाने",
+        "zh": "堂食",
+        "ko": "매장에서"
+      },
+      "vocabMeaningEn": "staying in the cafe to eat or drink your order",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "For here",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: for here",
+        "ja": "重要単語：for here",
+        "ne": "मुख्य शब्द: for here",
+        "zh": "核心词汇：for here",
+        "ko": "핵심 단어: for here"
+      },
+      "meaning": {
+        "en": "staying in the cafe to eat or drink your order",
+        "ja": "お店の中で食べて飲んでいくスタイル",
+        "ne": "पसलभित्रै बसेर खाने वा पिउने",
+        "zh": "在店里坐着享用（堂食）",
+        "ko": "가게 안에서 먹고 마시고 갈 때 쓰는 말"
+      },
+      "scene": "cafe-counter",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-23",
+      "en": "Could I get two coffees to go, please?",
+      "spokenText": "Could I get two coffees to go, please?",
+      "practiceKind": "vocab",
+      "vocabWord": "to go",
+      "vocabWordSpoken": "to go",
+      "vocabShortGloss": {
+        "ja": "持ち帰り",
+        "ne": "लैजाने",
+        "zh": "打包带走",
+        "ko": "포장/테이크아웃"
+      },
+      "vocabMeaningEn": "packed in cups or bags to take with you outside",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "to go",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: to go",
+        "ja": "重要単語：to go",
+        "ne": "मुख्य शब्द: to go",
+        "zh": "核心词汇：to go",
+        "ko": "핵심 단어: to go"
+      },
+      "meaning": {
+        "en": "packed in cups or bags to take with you outside",
+        "ja": "お店の外へ持ち帰るスタイル（テイクアウト）",
+        "ne": "बाहिर लैजानको लागि प्याक गरिएको अर्डर",
+        "zh": "打包带走",
+        "ko": "밖에 가지고 나가기 위해 포장해 가는 것"
+      },
+      "scene": "cafe-counter",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-vp-24",
+      "en": "Let's pull into the drive-thru before work.",
+      "spokenText": "Let's pull into the drive-thru before work.",
+      "practiceKind": "vocab",
+      "vocabWord": "drive-thru",
+      "vocabWordSpoken": "drive through",
+      "vocabShortGloss": {
+        "ja": "ドライブスルー",
+        "ne": "ड्राइभ-थ्रु",
+        "zh": "得来速车道",
+        "ko": "드라이브스루"
+      },
+      "vocabMeaningEn": "a car lane where you order into a speaker and pay at the window",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "drive-thru",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu Words",
+        "ja": "メニュー単語",
+        "ne": "मेनु शब्दहरू",
+        "zh": "菜单词汇",
+        "ko": "메뉴 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: drive-thru",
+        "ja": "重要単語：drive-thru",
+        "ne": "मुख्य शब्द: drive-thru",
+        "zh": "核心词汇：drive-thru",
+        "ko": "핵심 단어: drive-thru"
+      },
+      "meaning": {
+        "en": "a car lane where you order into a speaker and pay at the window",
+        "ja": "車に乗ったままマイクで注文して窓口で受け取るレーン",
+        "ne": "गाडीबाटै स्पिकरमा अर्डर गरी झ्यालबाट सामान लिने लेन",
+        "zh": "不用下车、在车道对讲机点单并在窗口取餐的通道",
+        "ko": "차에서 내리지 않고 스피커로 주문하고 창구에서 받는 코너"
+      },
+      "scene": "cafe-counter",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-p-1",
+      "en": "Hi! What can I get started for you?",
+      "spokenText": "Hi! What can I get started for you?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Could I do a medium iced latte with oat milk?",
+        "spokenText": "Could I do a medium iced latte with oat milk?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "Ordering a custom coffee cleanly - \"Could I do a...\" is relaxed and polite at almost every coffee counter.",
+        "ja": "サイズ・アイスかホット・ミルクをまとめて注文する（\"Could I do a...\" は「これをください」といちばん自然に頼める口語表現です。）",
+        "ne": "आफूलाई मनपर्ने कफी सहजै अर्डर गर्दा (कफी काउन्टरमा अर्डर गर्दा \"Could I do a...\" सबैभन्दा मीठो र सहज सुनिन्छ।)",
+        "zh": "一口气点好尺寸、冷热和定制奶（用 \"Could I do a...\" 点单既礼貌又口语，几乎每家咖啡店都这样说。）",
+        "ko": "사이즈, 온도, 커스텀 옵션을 한 번에 주문하기 (\"Could I do a...\"는 카페 어디서나 가장 편하고 예의 있게 들리는 주문 말투예요.)"
+      },
+      "meaning": {
+        "en": "Ordering a custom coffee cleanly",
+        "ja": "いらっしゃいませ！ご注文はお決まりですか？",
+        "ne": "नमस्ते! तपाईंको लागि के बनाइदिऊँ?",
+        "zh": "你好！你想喝点什么？",
+        "ko": "안녕하세요! 어떤 걸로 도와드릴까요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 66,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l42-r-1",
+      "en": "Could I do a medium iced latte with oat milk?",
+      "spokenText": "Could I do a medium iced latte with oat milk?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! What can I get started for you?\" (\"Could I do a...\" is relaxed and polite at almost every coffee counter.)",
+        "ja": "「Hi! What can I get started for you?」と言われたときの返事（\"Could I do a...\" は「これをください」といちばん自然に頼める口語表現です。）",
+        "ne": "\"Hi! What can I get started for you?\" भन्दा फर्काउने जवाफ (कफी काउन्टरमा अर्डर गर्दा \"Could I do a...\" सबैभन्दा मीठो र सहज सुनिन्छ।)",
+        "zh": "当对方说“Hi! What can I get started for you?”时的回应（用 \"Could I do a...\" 点单既礼貌又口语，几乎每家咖啡店都这样说。）",
+        "ko": "\"Hi! What can I get started for you?\"라고 말을 걸어왔을 때의 대답 (\"Could I do a...\"는 카페 어디서나 가장 편하고 예의 있게 들리는 주문 말투예요.)"
+      },
+      "meaning": {
+        "en": "Ordering a custom coffee cleanly",
+        "ja": "アイスのオーツミルク入りラテ、ミディアムでもらえますか？",
+        "ne": "ओट मिल्क हालेको मिडियम आइस लाटे दिन मिल्छ?",
+        "zh": "可以给我一杯中杯冰燕麦拿铁吗？",
+        "ko": "오트 밀크 넣은 아이스 라떼 미디엄으로 주시겠어요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 67,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l42-r-2",
+      "en": "Can I get a small cold brew, decaf?",
+      "spokenText": "Can I get a small cold brew, decaf?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! What can I get started for you?\" (\"Could I do a...\" is relaxed and polite at almost every coffee counter.)",
+        "ja": "「Hi! What can I get started for you?」と言われたときの返事（\"Could I do a...\" は「これをください」といちばん自然に頼める口語表現です。）",
+        "ne": "\"Hi! What can I get started for you?\" भन्दा फर्काउने जवाफ (कफी काउन्टरमा अर्डर गर्दा \"Could I do a...\" सबैभन्दा मीठो र सहज सुनिन्छ।)",
+        "zh": "当对方说“Hi! What can I get started for you?”时的回应（用 \"Could I do a...\" 点单既礼貌又口语，几乎每家咖啡店都这样说。）",
+        "ko": "\"Hi! What can I get started for you?\"라고 말을 걸어왔을 때의 대답 (\"Could I do a...\"는 카페 어디서나 가장 편하고 예의 있게 들리는 주문 말투예요.)"
+      },
+      "meaning": {
+        "en": "Ordering a custom coffee cleanly",
+        "ja": "スモールのコールドブリューをデカフェでもらえますか？",
+        "ne": "सानो डिक्याफ कोल्ड ब्रु दिन मिल्छ?",
+        "zh": "能来一杯小杯无因冷萃吗？",
+        "ko": "스몰 콜드브루 디카페인으로 주실래요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 68,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l42-r-3",
+      "en": "Could I get that half-sweet, please?",
+      "spokenText": "Could I get that half sweet, please?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! What can I get started for you?\" (\"Could I do a...\" is relaxed and polite at almost every coffee counter.)",
+        "ja": "「Hi! What can I get started for you?」と言われたときの返事（\"Could I do a...\" は「これをください」といちばん自然に頼める口語表現です。）",
+        "ne": "\"Hi! What can I get started for you?\" भन्दा फर्काउने जवाफ (कफी काउन्टरमा अर्डर गर्दा \"Could I do a...\" सबैभन्दा मीठो र सहज सुनिन्छ।)",
+        "zh": "当对方说“Hi! What can I get started for you?”时的回应（用 \"Could I do a...\" 点单既礼貌又口语，几乎每家咖啡店都这样说。）",
+        "ko": "\"Hi! What can I get started for you?\"라고 말을 걸어왔을 때의 대답 (\"Could I do a...\"는 카페 어디서나 가장 편하고 예의 있게 들리는 주문 말투예요.)"
+      },
+      "meaning": {
+        "en": "Ordering a custom coffee cleanly",
+        "ja": "それ、甘さ半分にしてもらえますか？",
+        "ne": "त्यो आधा मात्र गुलियो बनाइदिन मिल्छ?",
+        "zh": "那杯麻烦帮我做成半糖，谢谢。",
+        "ko": "그거 반만 달게 해 주실 수 있을까요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 69,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l42-p-2",
+      "en": "Anything else? For here or to go?",
+      "spokenText": "Anything else? For here or to go?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Could I grab a muffin from the pastry case? Warmed up, please.",
+        "spokenText": "Could I grab a muffin from the pastry case? Warmed up, please."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "Adding a pastry & answering for here or to go",
+        "ja": "焼き菓子を追加して、店内か持ち帰りかを伝える",
+        "ne": "खान वा लैजान बताउँदै बेकरी थप्दा",
+        "zh": "加点烘焙点心并说明堂食或打包",
+        "ko": "빵 추가하고 매장·포장 여부 답하기"
+      },
+      "meaning": {
+        "en": "Adding a pastry & answering for here or to go",
+        "ja": "ほかにご注文は？店内でお召し上がりですか、お持ち帰りですか？",
+        "ne": "अरु केही चाहिन्छ? यहीँ खाने कि लैजाने?",
+        "zh": "还需要别的吗？堂食还是带走？",
+        "ko": "더 필요한 건 없으세요? 드시고 가세요, 가져가세요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-p-3",
+      "en": "Want that warmed up?",
+      "spokenText": "Want that warmed up?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Could I grab a muffin from the pastry case? Warmed up, please.",
+        "spokenText": "Could I grab a muffin from the pastry case? Warmed up, please."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "Adding a pastry & answering for here or to go",
+        "ja": "焼き菓子を追加して、店内か持ち帰りかを伝える",
+        "ne": "खान वा लैजान बताउँदै बेकरी थप्दा",
+        "zh": "加点烘焙点心并说明堂食或打包",
+        "ko": "빵 추가하고 매장·포장 여부 답하기"
+      },
+      "meaning": {
+        "en": "Adding a pastry & answering for here or to go",
+        "ja": "そちら、温めましょうか？",
+        "ne": "त्यो तताइदिऊँ?",
+        "zh": "需要帮您加热一下吗？",
+        "ko": "따뜻하게 데워 드릴까요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-r-4",
+      "en": "Could I grab a muffin from the pastry case? Warmed up, please.",
+      "spokenText": "Could I grab a muffin from the pastry case? Warmed up, please.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "When someone says \"Anything else? For here or to go?\" (Adding a pastry & answering for here or to go)",
+        "ja": "「Anything else? For here or to go?」と言われたときの返事（焼き菓子を追加して、店内か持ち帰りかを伝える）",
+        "ne": "\"Anything else? For here or to go?\" भन्दा फर्काउने जवाफ (खान वा लैजान बताउँदै बेकरी थप्दा)",
+        "zh": "当对方说“Anything else? For here or to go?”时的回应（加点烘焙点心并说明堂食或打包）",
+        "ko": "\"Anything else? For here or to go?\"라고 말을 걸어왔을 때의 대답 (빵 추가하고 매장·포장 여부 답하기)"
+      },
+      "meaning": {
+        "en": "Adding a pastry & answering for here or to go",
+        "ja": "ショーケースのマフィンもひとついいですか？温めてください。",
+        "ne": "शोकेसबाट एउटा मफिन पनि पाउँछु होला? तताइदिनुस् है।",
+        "zh": "可以再拿一个展示柜里的麦芬吗？麻烦加热一下。",
+        "ko": "쇼케이스에 있는 머핀도 하나 주실래요? 데워 주세요."
+      },
+      "scene": "cafe-counter",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-r-5",
+      "en": "To go, please. That's it for me, thanks!",
+      "spokenText": "To go, please. That's it for me, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "When someone says \"Anything else? For here or to go?\" (Adding a pastry & answering for here or to go)",
+        "ja": "「Anything else? For here or to go?」と言われたときの返事（焼き菓子を追加して、店内か持ち帰りかを伝える）",
+        "ne": "\"Anything else? For here or to go?\" भन्दा फर्काउने जवाफ (खान वा लैजान बताउँदै बेकरी थप्दा)",
+        "zh": "当对方说“Anything else? For here or to go?”时的回应（加点烘焙点心并说明堂食或打包）",
+        "ko": "\"Anything else? For here or to go?\"라고 말을 걸어왔을 때의 대답 (빵 추가하고 매장·포장 여부 답하기)"
+      },
+      "meaning": {
+        "en": "Adding a pastry & answering for here or to go",
+        "ja": "持ち帰りでお願いします。注文は以上です、ありがとう！",
+        "ne": "लैजाने गरी दिनुस् न। मेरो अर्डर यति नै हो, धन्यवाद!",
+        "zh": "打包带走，我就要这些，谢谢！",
+        "ko": "포장으로 해 주세요. 이게 다예요, 감사합니다!"
+      },
+      "scene": "cafe-counter",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-r-6",
+      "en": "For here, actually.",
+      "spokenText": "For here, actually.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "When someone says \"Anything else? For here or to go?\" (Adding a pastry & answering for here or to go)",
+        "ja": "「Anything else? For here or to go?」と言われたときの返事（焼き菓子を追加して、店内か持ち帰りかを伝える）",
+        "ne": "\"Anything else? For here or to go?\" भन्दा फर्काउने जवाफ (खान वा लैजान बताउँदै बेकरी थप्दा)",
+        "zh": "当对方说“Anything else? For here or to go?”时的回应（加点烘焙点心并说明堂食或打包）",
+        "ko": "\"Anything else? For here or to go?\"라고 말을 걸어왔을 때의 대답 (빵 추가하고 매장·포장 여부 답하기)"
+      },
+      "meaning": {
+        "en": "Adding a pastry & answering for here or to go",
+        "ja": "あ、やっぱり店内で飲んでいきます。",
+        "ne": "खासमा म यहीँ बसेर खान्छु।",
+        "zh": "我还是在店里喝吧。",
+        "ko": "매장에서 먹고 갈게요."
+      },
+      "scene": "cafe-counter",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-p-4",
+      "en": "Sorry, we're actually sold out of muffins.",
+      "spokenText": "Sorry, we're actually sold out of muffins.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Ah, no worries - I'll do the banana bread instead.",
+        "spokenText": "Ah, no worries, I'll do the banana bread instead."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "Pivoting smoothly when a snack is sold out",
+        "ja": "目当てのフードが売り切れだったときの切り替え",
+        "ne": "रोजेको खाजा सकिँदा सहजै अर्को छान्नु",
+        "zh": "碰到点心售罄时轻松换单",
+        "ko": "원하던 빵이 품절됐을 때 부드럽게 바꾸기"
+      },
+      "meaning": {
+        "en": "Pivoting smoothly when a snack is sold out",
+        "ja": "すみません、マフィンがちょうど売り切れてしまって。",
+        "ne": "माफ गर्नुहोला, आज मफिन त सकिएछ नि।",
+        "zh": "不好意思，我们麦芬正好卖完了。",
+        "ko": "죄송해요, 머핀이 방금 다 팔렸어요."
+      },
+      "scene": "cafe-counter",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-r-7",
+      "en": "Ah, no worries - I'll do the banana bread instead.",
+      "spokenText": "Ah, no worries, I'll do the banana bread instead.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry, we're actually sold out of muffins.\" (Pivoting smoothly when a snack is sold out)",
+        "ja": "「Sorry, we're actually sold out of muffins.」と言われたときの返事（目当てのフードが売り切れだったときの切り替え）",
+        "ne": "\"Sorry, we're actually sold out of muffins.\" भन्दा फर्काउने जवाफ (रोजेको खाजा सकिँदा सहजै अर्को छान्नु)",
+        "zh": "当对方说“Sorry, we're actually sold out of muffins.”时的回应（碰到点心售罄时轻松换单）",
+        "ko": "\"Sorry, we're actually sold out of muffins.\"라고 말을 걸어왔을 때의 대답 (원하던 빵이 품절됐을 때 부드럽게 바꾸기)"
+      },
+      "meaning": {
+        "en": "Pivoting smoothly when a snack is sold out",
+        "ja": "あ、大丈夫ですよ。じゃあ代わりにバナナブレッドにします。",
+        "ne": "ए, केही छैन - त्यसो भए बनाना ब्रेड नै लिन्छु।",
+        "zh": "啊没事，那我换成香蕉面包吧。",
+        "ko": "아, 괜찮아요. 그럼 대신 바나나 브레드로 할게요."
+      },
+      "scene": "cafe-counter",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-r-8",
+      "en": "All good, just the coffee then!",
+      "spokenText": "All good, just the coffee then!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry, we're actually sold out of muffins.\" (Pivoting smoothly when a snack is sold out)",
+        "ja": "「Sorry, we're actually sold out of muffins.」と言われたときの返事（目当てのフードが売り切れだったときの切り替え）",
+        "ne": "\"Sorry, we're actually sold out of muffins.\" भन्दा फर्काउने जवाफ (रोजेको खाजा सकिँदा सहजै अर्को छान्नु)",
+        "zh": "当对方说“Sorry, we're actually sold out of muffins.”时的回应（碰到点心售罄时轻松换单）",
+        "ko": "\"Sorry, we're actually sold out of muffins.\"라고 말을 걸어왔을 때의 대답 (원하던 빵이 품절됐을 때 부드럽게 바꾸기)"
+      },
+      "meaning": {
+        "en": "Pivoting smoothly when a snack is sold out",
+        "ja": "全然平気です、じゃあコーヒーだけにしますね！",
+        "ne": "ठिकै छ नि, त्यसो भए कफी मात्रै दिनुस्!",
+        "zh": "没关系，那就只要咖啡好啦！",
+        "ko": "괜찮아요, 그럼 커피만 주시면 돼요!"
+      },
+      "scene": "cafe-counter",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-p-5",
+      "en": "Can I get a name for the order?",
+      "spokenText": "Can I get a name for the order?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, it's Maya - M-A-Y-A.",
+        "spokenText": "Yeah, it's Maya, M A Y A."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "Giving & spelling your name for the cup",
+        "ja": "カップに書く名前とスペルをさっと伝える",
+        "ne": "कपका लागि आफ्नो नाम र स्पेलिङ बताउँदा",
+        "zh": "报出杯贴上的名字并拼写字母",
+        "ko": "컵에 적을 이름과 철자 알려 주기"
+      },
+      "meaning": {
+        "en": "Giving & spelling your name for the cup",
+        "ja": "カップにお書きするお名前をお伺いできますか？",
+        "ne": "अर्डरको लागि तपाईंको नाम पाउन सक्छु?",
+        "zh": "请问怎么称呼，方便取餐时叫您？",
+        "ko": "주문하신 분 성함이 어떻게 되실까요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-r-9",
+      "en": "Yeah, it's Maya - M-A-Y-A.",
+      "spokenText": "Yeah, it's Maya, M A Y A.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "When someone says \"Can I get a name for the order?\" (Giving & spelling your name for the cup)",
+        "ja": "「Can I get a name for the order?」と言われたときの返事（カップに書く名前とスペルをさっと伝える）",
+        "ne": "\"Can I get a name for the order?\" भन्दा फर्काउने जवाफ (कपका लागि आफ्नो नाम र स्पेलिङ बताउँदा)",
+        "zh": "当对方说“Can I get a name for the order?”时的回应（报出杯贴上的名字并拼写字母）",
+        "ko": "\"Can I get a name for the order?\"라고 말을 걸어왔을 때의 대답 (컵에 적을 이름과 철자 알려 주기)"
+      },
+      "meaning": {
+        "en": "Giving & spelling your name for the cup",
+        "ja": "はい、マヤです。M-A-Y-Aです。",
+        "ne": "हजुर, माया हो - M-A-Y-A।",
+        "zh": "叫 Maya，M-A-Y-A。",
+        "ko": "네, 마야예요. M-A-Y-A요."
+      },
+      "scene": "cafe-counter",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-r-10",
+      "en": "It's Leo.",
+      "spokenText": "It's Leo.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Cafe & Bakery Counter",
+        "ja": "カフェ＆ベーカリー注文",
+        "ne": "क्याफे र बेकरी काउन्टर",
+        "zh": "咖啡与烘焙点单",
+        "ko": "카페·베이커리 카운터"
+      },
+      "contextCue": {
+        "en": "When someone says \"Can I get a name for the order?\" (Giving & spelling your name for the cup)",
+        "ja": "「Can I get a name for the order?」と言われたときの返事（カップに書く名前とスペルをさっと伝える）",
+        "ne": "\"Can I get a name for the order?\" भन्दा फर्काउने जवाफ (कपका लागि आफ्नो नाम र स्पेलिङ बताउँदा)",
+        "zh": "当对方说“Can I get a name for the order?”时的回应（报出杯贴上的名字并拼写字母）",
+        "ko": "\"Can I get a name for the order?\"라고 말을 걸어왔을 때의 대답 (컵에 적을 이름과 철자 알려 주기)"
+      },
+      "meaning": {
+        "en": "Giving & spelling your name for the cup",
+        "ja": "レオです。",
+        "ne": "लियो हो।",
+        "zh": "我叫利奥。",
+        "ko": "리오라고 적어 주세요."
+      },
+      "scene": "cafe-counter",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-p-6",
+      "en": "Welcome to the drive-thru! Order whenever you're ready.",
+      "spokenText": "Welcome to the drive through! Order whenever you're ready.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Hey! Give me just one second to look.",
+        "spokenText": "Hey! Give me just one second to look."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Drive-Thru & Pickup",
+        "ja": "ドライブスルー＆受取",
+        "ne": "ड्राइभ-थ्रु र पिकअप",
+        "zh": "得来速与取餐",
+        "ko": "드라이브스루·픽업"
+      },
+      "contextCue": {
+        "en": "Ordering at the drive-thru speaker",
+        "ja": "ドライブスルーのマイクで時間をもらう・注文する・終える",
+        "ne": "ड्राइभ-थ्रु स्पिकरमा समय माग्दा र अर्डर दिँदा",
+        "zh": "在得来速对讲机前看菜单、点单和收尾",
+        "ko": "드라이브스루 스피커에서 잠깐 기다려 달라 말하고 주문하기"
+      },
+      "meaning": {
+        "en": "Ordering at the drive-thru speaker",
+        "ja": "ドライブスルーへようこそ！決まりましたらいつでもどうぞ。",
+        "ne": "ड्राइभ-थ्रुमा स्वागत छ! तयार भएपछि अर्डर भन्नुहोला।",
+        "zh": "欢迎来到得来速！选好了随时点单。",
+        "ko": "드라이브스루에 오신 걸 환영해요! 준비되시면 말씀해 주세요."
+      },
+      "scene": "cafe-counter",
+      "seed": 81,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l42-r-11",
+      "en": "Hey! Give me just one second to look.",
+      "spokenText": "Hey! Give me just one second to look.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Drive-Thru & Pickup",
+        "ja": "ドライブスルー＆受取",
+        "ne": "ड्राइभ-थ्रु र पिकअप",
+        "zh": "得来速与取餐",
+        "ko": "드라이브스루·픽업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome to the drive-thru! Order whenever you're ready.\" (Ordering at the drive-thru speaker)",
+        "ja": "「Welcome to the drive-thru! Order whenever you're ready.」と言われたときの返事（ドライブスルーのマイクで時間をもらう・注文する・終える）",
+        "ne": "\"Welcome to the drive-thru! Order whenever you're ready.\" भन्दा फर्काउने जवाफ (ड्राइभ-थ्रु स्पिकरमा समय माग्दा र अर्डर दिँदा)",
+        "zh": "当对方说“Welcome to the drive-thru! Order whenever you're ready.”时的回应（在得来速对讲机前看菜单、点单和收尾）",
+        "ko": "\"Welcome to the drive-thru! Order whenever you're ready.\"라고 말을 걸어왔을 때의 대답 (드라이브스루 스피커에서 잠깐 기다려 달라 말하고 주문하기)"
+      },
+      "meaning": {
+        "en": "Ordering at the drive-thru speaker",
+        "ja": "こんにちは！ちょっとだけメニュー見る時間もらえますか。",
+        "ne": "हाय! मलाई मेनु हेर्न एकैछिन दिनुस् है।",
+        "zh": "嗨！稍等我一下下我看眼菜单。",
+        "ko": "안녕하세요! 메뉴 좀 잠깐만 볼게요."
+      },
+      "scene": "cafe-counter",
+      "seed": 82,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l42-r-12",
+      "en": "Small cold brew with a splash of almond milk and an extra shot!",
+      "spokenText": "Small cold brew with a splash of almond milk and an extra shot!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Drive-Thru & Pickup",
+        "ja": "ドライブスルー＆受取",
+        "ne": "ड्राइभ-थ्रु र पिकअप",
+        "zh": "得来速与取餐",
+        "ko": "드라이브스루·픽업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome to the drive-thru! Order whenever you're ready.\" (Ordering at the drive-thru speaker)",
+        "ja": "「Welcome to the drive-thru! Order whenever you're ready.」と言われたときの返事（ドライブスルーのマイクで時間をもらう・注文する・終える）",
+        "ne": "\"Welcome to the drive-thru! Order whenever you're ready.\" भन्दा फर्काउने जवाफ (ड्राइभ-थ्रु स्पिकरमा समय माग्दा र अर्डर दिँदा)",
+        "zh": "当对方说“Welcome to the drive-thru! Order whenever you're ready.”时的回应（在得来速对讲机前看菜单、点单和收尾）",
+        "ko": "\"Welcome to the drive-thru! Order whenever you're ready.\"라고 말을 걸어왔을 때의 대답 (드라이브스루 스피커에서 잠깐 기다려 달라 말하고 주문하기)"
+      },
+      "meaning": {
+        "en": "Ordering at the drive-thru speaker",
+        "ja": "スモールのコールドブリューに、アーモンドミルク少しとショット追加で！",
+        "ne": "सानो कोल्ड ब्रुमा थोरै आल्मन्ड मिल्क र अतिरिक्त शट हालिदिनुस् है!",
+        "zh": "小杯冷萃，加一点点杏仁奶，再加一份浓缩！",
+        "ko": "스몰 콜드브루에 아몬드 밀크 살짝이랑 샷 하나 추가해 주세요!"
+      },
+      "scene": "cafe-counter",
+      "seed": 83,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l42-r-13",
+      "en": "That'll be everything, thank you!",
+      "spokenText": "That'll be everything, thank you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Drive-Thru & Pickup",
+        "ja": "ドライブスルー＆受取",
+        "ne": "ड्राइभ-थ्रु र पिकअप",
+        "zh": "得来速与取餐",
+        "ko": "드라이브스루·픽업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome to the drive-thru! Order whenever you're ready.\" (Ordering at the drive-thru speaker)",
+        "ja": "「Welcome to the drive-thru! Order whenever you're ready.」と言われたときの返事（ドライブスルーのマイクで時間をもらう・注文する・終える）",
+        "ne": "\"Welcome to the drive-thru! Order whenever you're ready.\" भन्दा फर्काउने जवाफ (ड्राइभ-थ्रु स्पिकरमा समय माग्दा र अर्डर दिँदा)",
+        "zh": "当对方说“Welcome to the drive-thru! Order whenever you're ready.”时的回应（在得来速对讲机前看菜单、点单和收尾）",
+        "ko": "\"Welcome to the drive-thru! Order whenever you're ready.\"라고 말을 걸어왔을 때의 대답 (드라이브스루 스피커에서 잠깐 기다려 달라 말하고 주문하기)"
+      },
+      "meaning": {
+        "en": "Ordering at the drive-thru speaker",
+        "ja": "注文は以上でお願いします、ありがとう！",
+        "ne": "यति नै हो, धन्यवाद!",
+        "zh": "就这些，谢谢！",
+        "ko": "그게 전부예요, 감사합니다!"
+      },
+      "scene": "cafe-counter",
+      "seed": 84,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l42-p-7",
+      "en": "It's gonna ask you a quick question on the screen.",
+      "spokenText": "It's gonna ask you a quick question on the screen.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it, thanks!",
+        "spokenText": "Got it, thanks!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Drive-Thru & Pickup",
+        "ja": "ドライブスルー＆受取",
+        "ne": "ड्राइभ-थ्रु र पिकअप",
+        "zh": "得来速与取餐",
+        "ko": "드라이브스루·픽업"
+      },
+      "contextCue": {
+        "en": "When they turn the payment tablet to you",
+        "ja": "レジで決済・チップ選択画面を向けられたとき",
+        "ne": "भुक्तानीको ट्याब्लेट स्क्रिन घुमाएर देखाउँदा",
+        "zh": "店员转向收银平板提示屏幕操作时",
+        "ko": "결제 태블릿 화면을 보여 줄 때"
+      },
+      "meaning": {
+        "en": "When they turn the payment tablet to you",
+        "ja": "画面に案内が出ますので、そちらでお選びください。",
+        "ne": "स्क्रिनमा एउटा सानो प्रश्न आउँछ है।",
+        "zh": "屏幕上会弹出一个选择提示，麻烦您点一下。",
+        "ko": "화면에 안내 질문이 하나 뜰 거예요."
+      },
+      "scene": "cafe-counter",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-r-14",
+      "en": "Got it, thanks!",
+      "spokenText": "Got it, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Drive-Thru & Pickup",
+        "ja": "ドライブスルー＆受取",
+        "ne": "ड्राइभ-थ्रु र पिकअप",
+        "zh": "得来速与取餐",
+        "ko": "드라이브스루·픽업"
+      },
+      "contextCue": {
+        "en": "When someone says \"It's gonna ask you a quick question on the screen.\" (When they turn the payment tablet to you)",
+        "ja": "「It's gonna ask you a quick question on the screen.」と言われたときの返事（レジで決済・チップ選択画面を向けられたとき）",
+        "ne": "\"It's gonna ask you a quick question on the screen.\" भन्दा फर्काउने जवाफ (भुक्तानीको ट्याब्लेट स्क्रिन घुमाएर देखाउँदा)",
+        "zh": "当对方说“It's gonna ask you a quick question on the screen.”时的回应（店员转向收银平板提示屏幕操作时）",
+        "ko": "\"It's gonna ask you a quick question on the screen.\"라고 말을 걸어왔을 때의 대답 (결제 태블릿 화면을 보여 줄 때)"
+      },
+      "meaning": {
+        "en": "When they turn the payment tablet to you",
+        "ja": "わかりました、ありがとう！",
+        "ne": "हुन्छ, धन्यवाद!",
+        "zh": "好嘞谢谢！",
+        "ko": "네, 감사합니다!"
+      },
+      "scene": "cafe-counter",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-r-15",
+      "en": "All set on the screen.",
+      "spokenText": "All set on the screen.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Drive-Thru & Pickup",
+        "ja": "ドライブスルー＆受取",
+        "ne": "ड्राइभ-थ्रु र पिकअप",
+        "zh": "得来速与取餐",
+        "ko": "드라이브스루·픽업"
+      },
+      "contextCue": {
+        "en": "When someone says \"It's gonna ask you a quick question on the screen.\" (When they turn the payment tablet to you)",
+        "ja": "「It's gonna ask you a quick question on the screen.」と言われたときの返事（レジで決済・チップ選択画面を向けられたとき）",
+        "ne": "\"It's gonna ask you a quick question on the screen.\" भन्दा फर्काउने जवाफ (भुक्तानीको ट्याब्लेट स्क्रिन घुमाएर देखाउँदा)",
+        "zh": "当对方说“It's gonna ask you a quick question on the screen.”时的回应（店员转向收银平板提示屏幕操作时）",
+        "ko": "\"It's gonna ask you a quick question on the screen.\"라고 말을 걸어왔을 때의 대답 (결제 태블릿 화면을 보여 줄 때)"
+      },
+      "meaning": {
+        "en": "When they turn the payment tablet to you",
+        "ja": "画面の操作終わりましたよ。",
+        "ne": "स्क्रिनमा थिचिसकेँ।",
+        "zh": "屏幕上选好啦。",
+        "ko": "화면에 선택 다 했어요."
+      },
+      "scene": "cafe-counter",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-p-8",
+      "en": "Excuse me, I'm waiting on an iced oat latte for Maya - no rush!",
+      "spokenText": "Excuse me, I'm waiting on an iced oat latte for Maya, no rush!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Coming right up - sorry for the wait!",
+        "spokenText": "Coming right up, sorry for the wait!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Drive-Thru & Pickup",
+        "ja": "ドライブスルー＆受取",
+        "ne": "ड्राइभ-थ्रु र पिकअप",
+        "zh": "得来速与取餐",
+        "ko": "드라이브스루·픽업"
+      },
+      "contextCue": {
+        "en": "Checking on a delayed drink or fixing a mix-up",
+        "ja": "遅れているドリンクや作り間違いを優しく伝える",
+        "ne": "ढिला भएको कफी वा तातो-चिसो साटिँदा विनम्र भई सोध्नु",
+        "zh": "礼貌催问久等的饮品或请店员重做做错的杯子",
+        "ko": "늦어지는 음료 확인하거나 핫·아이스 바뀐 것 말하기"
+      },
+      "meaning": {
+        "en": "Checking on a delayed drink or fixing a mix-up",
+        "ja": "すみません、マヤのアイスオーツラテを待っているんですが。急ぎではないです！",
+        "ne": "माफ गर्नुहोला, म मायाको आइस ओट लाटे पर्खिरहेको छु - हतार छैन है!",
+        "zh": "不好意思，我在等 Maya 的冰燕麦拿铁，不着急！",
+        "ko": "실례지만 마야 이름으로 시킨 아이스 오트 라떼 기다리고 있어서요, 급하진 않아요!"
+      },
+      "scene": "cafe-counter",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-p-9",
+      "en": "Sorry, I ordered this iced, not hot - could I swap it?",
+      "spokenText": "Sorry, I ordered this iced, not hot, could I swap it?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Coming right up - sorry for the wait!",
+        "spokenText": "Coming right up, sorry for the wait!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Drive-Thru & Pickup",
+        "ja": "ドライブスルー＆受取",
+        "ne": "ड्राइभ-थ्रु र पिकअप",
+        "zh": "得来速与取餐",
+        "ko": "드라이브스루·픽업"
+      },
+      "contextCue": {
+        "en": "Checking on a delayed drink or fixing a mix-up",
+        "ja": "遅れているドリンクや作り間違いを優しく伝える",
+        "ne": "ढिला भएको कफी वा तातो-चिसो साटिँदा विनम्र भई सोध्नु",
+        "zh": "礼貌催问久等的饮品或请店员重做做错的杯子",
+        "ko": "늦어지는 음료 확인하거나 핫·아이스 바뀐 것 말하기"
+      },
+      "meaning": {
+        "en": "Checking on a delayed drink or fixing a mix-up",
+        "ja": "すみません、ホットではなくアイスで頼んだんですが、作り直してもらえますか？",
+        "ne": "माफ गर्नुस् है, मैले तातो होइन आइस अर्डर गरेको थिएँ - साट्न मिल्छ?",
+        "zh": "不好意思，我点的是冰的不是热的，能麻烦帮我换一下吗？",
+        "ko": "죄송한데 핫이 아니라 아이스로 주문해서요, 바꿔 주실 수 있을까요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-r-16",
+      "en": "Coming right up - sorry for the wait!",
+      "spokenText": "Coming right up, sorry for the wait!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Drive-Thru & Pickup",
+        "ja": "ドライブスルー＆受取",
+        "ne": "ड्राइभ-थ्रु र पिकअप",
+        "zh": "得来速与取餐",
+        "ko": "드라이브스루·픽업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, I'm waiting on an iced oat latte for Maya - no rush!\" (Checking on a delayed drink or fixing a mix-up)",
+        "ja": "「Excuse me, I'm waiting on an iced oat latte for Maya - no rush!」と言われたときの返事（遅れているドリンクや作り間違いを優しく伝える）",
+        "ne": "\"Excuse me, I'm waiting on an iced oat latte for Maya - no rush!\" भन्दा फर्काउने जवाफ (ढिला भएको कफी वा तातो-चिसो साटिँदा विनम्र भई सोध्नु)",
+        "zh": "当对方说“Excuse me, I'm waiting on an iced oat latte for Maya - no rush!”时的回应（礼貌催问久等的饮品或请店员重做做错的杯子）",
+        "ko": "\"Excuse me, I'm waiting on an iced oat latte for Maya - no rush!\"라고 말을 걸어왔을 때의 대답 (늦어지는 음료 확인하거나 핫·아이스 바뀐 것 말하기)"
+      },
+      "meaning": {
+        "en": "Checking on a delayed drink or fixing a mix-up",
+        "ja": "すぐお持ちしますね、お待たせしてすみません！",
+        "ne": "अहिल्यै आउँदै छ - पर्खाएकोमा माफ गर्नुहोला!",
+        "zh": "马上好，久等啦不好意思！",
+        "ko": "지금 바로 나옵니다, 기다리게 해서 죄송해요!"
+      },
+      "scene": "cafe-counter",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l42-r-17",
+      "en": "Oh, my bad! I'll remake that iced right now.",
+      "spokenText": "Oh, my bad! I'll remake that iced right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Drive-Thru & Pickup",
+        "ja": "ドライブスルー＆受取",
+        "ne": "ड्राइभ-थ्रु र पिकअप",
+        "zh": "得来速与取餐",
+        "ko": "드라이브스루·픽업"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, I'm waiting on an iced oat latte for Maya - no rush!\" (Checking on a delayed drink or fixing a mix-up)",
+        "ja": "「Excuse me, I'm waiting on an iced oat latte for Maya - no rush!」と言われたときの返事（遅れているドリンクや作り間違いを優しく伝える）",
+        "ne": "\"Excuse me, I'm waiting on an iced oat latte for Maya - no rush!\" भन्दा फर्काउने जवाफ (ढिला भएको कफी वा तातो-चिसो साटिँदा विनम्र भई सोध्नु)",
+        "zh": "当对方说“Excuse me, I'm waiting on an iced oat latte for Maya - no rush!”时的回应（礼貌催问久等的饮品或请店员重做做错的杯子）",
+        "ko": "\"Excuse me, I'm waiting on an iced oat latte for Maya - no rush!\"라고 말을 걸어왔을 때의 대답 (늦어지는 음료 확인하거나 핫·아이스 바뀐 것 말하기)"
+      },
+      "meaning": {
+        "en": "Checking on a delayed drink or fixing a mix-up",
+        "ja": "あ、すみません！今すぐアイスで作り直しますね。",
+        "ne": "ए मेरो गल्ती! म अहिल्यै आइसमा फेरि बनाइदिन्छु है।",
+        "zh": "噢不好意思，我马上帮您重做一杯冰的！",
+        "ko": "아 죄송해요! 바로 아이스로 다시 만들어 드릴게요."
+      },
+      "scene": "cafe-counter",
+      "seed": 91,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l42-q1",
+      "prompt": {
+        "en": "You step up to the coffee counter and the barista asks, \"Hey! What can I get started for you?\" You want a medium iced latte with oat milk, half-sweet. What is the most natural way to order?",
+        "ja": "カフェのレジに進むと、店員さんに「Hey! What can I get started for you?」と聞かれました。ミディアムのアイスオーツラテを甘さ半分で頼みたいとき、最も自然な言い方はどれですか？",
+        "ne": "कफी काउन्टरमा पुग्दा बरिस्टाले \"Hey! What can I get started for you?\" भन्छन्। तपाईंलाई मिडियम आइस ओट लाटे आधा गुलियो बनाएर चाहिएको छ। सबैभन्दा स्वाभाविक भनाइ कुन हो?",
+        "zh": "你走到咖啡柜台前，咖啡师问：“Hey! What can I get started for you?”你想点一杯中杯半糖冰燕麦拿铁，最自然的说法是哪一句？",
+        "ko": "카페 계산대 앞에 서자 바리스타가 \"Hey! What can I get started for you?\"라고 묻습니다. 미디엄 아이스 오트 라떼를 당도 절반으로 주문할 때 가장 자연스러운 말은 무엇인가요?"
+      },
+      "options": [
+        "I want one medium latte of ice oat milk and fifty percent sugar.",
+        "Give me medium iced oat latte, half sugar now.",
+        "Hey! Could I do a medium iced oat latte? And could I get that half-sweet?",
+        "Please make for me an iced oat milk latte with middle size."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Could I do...\" paired with \"Could I get that half-sweet?\" gives size, temperature, milk, and sweetness in warm, idiomatic counter chunks.",
+        "ja": "「Could I do...」と「Could I get that half-sweet?」を組み合わせると、サイズ・温度・ミルク・甘さを温かみのある自然な表現で伝えられます。",
+        "ne": "\"Could I do...\" र \"Could I get that half-sweet?\" प्रयोग गर्दा साइज, तापक्रम, दूध र गुलियोपन एकदम नम्र र स्वाभाविक रूपमा बुझिन्छ।",
+        "zh": "用“Could I do...”搭配“Could I get that half-sweet?”能自然又礼貌地一次说清杯型、冰热、奶类和甜度。",
+        "ko": "\"Could I do...\"와 \"Could I get that half-sweet?\"를 이어 말하면 사이즈, 온도, 우유, 당도를 따뜻하고 자연스럽게 전달할 수 있어요."
+      }
+    },
+    {
+      "id": "l42-q2",
+      "prompt": {
+        "en": "You ask to add a blueberry muffin, and the barista says, \"Ah, sorry, we're actually sold out of the muffins right now!\" You decide to get banana bread instead. What do you say?",
+        "ja": "ブルーベリーマフィンを追加しようとしたら、店員さんに「Ah, sorry, we're actually sold out of the muffins right now!」と言われました。代わりにバナナブレッドにするとき、何と言いますか？",
+        "ne": "तपाईंले ब्लुबेरी मफिन माग्दा बरिस्टाले \"Ah, sorry, we're actually sold out of the muffins right now!\" भन्छन्। सट्टामा बनाना ब्रेड लिन के भन्नुहुन्छ?",
+        "zh": "你想加点一个蓝莓麦芬，咖啡师说：“Ah, sorry, we're actually sold out of the muffins right now!”你想改点香蕉面包，该怎么说？",
+        "ko": "블루베리 머핀을 추가하려는데 직원이 \"Ah, sorry, we're actually sold out of the muffins right now!\"라고 말합니다. 대신 바나나 브레드로 바꾸려면 어떻게 말할까요?"
+      },
+      "options": [
+        "Ah, no worries - I'll do the banana bread instead.",
+        "Why did you sell out? Replace it with banana bread.",
+        "Never mind, I am canceling my banana bread.",
+        "Okay, I take a splash of banana bread please."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Ah, no worries - I'll do the [item] instead\" keeps the interaction upbeat and switches your order smoothly.",
+        "ja": "「Ah, no worries - I'll do the ... instead」と言うことで、気まずくならず軽やかに別の商品へ切り替えられます。",
+        "ne": "\"Ah, no worries - I'll do the ... instead\" ले माहोल सहज राख्दै तुरुन्तै अर्को परिकार छान्न मद्दत गर्छ।",
+        "zh": "“Ah, no worries - I'll do the ... instead”既轻松体贴，又能顺畅改点其他点心。",
+        "ko": "\"Ah, no worries - I'll do the ... instead\"라고 하면 어색함 없이 기분 좋게 다른 메뉴로 바꿀 수 있어요."
+      }
+    },
+    {
+      "id": "l42-q3",
+      "prompt": {
+        "en": "Right after you tap your card, the barista turns the tablet toward you and says, \"It's just gonna ask you a quick question on the screen.\" What is the barista referring to, and how should you respond?",
+        "ja": "カードをタッチした直後、店員さんがタブレットをこちらに向けて「It's just gonna ask you a quick question on the screen.」と言いました。これは何の案内で、どう返すのが自然ですか？",
+        "ne": "कार्ड ट्याप गर्नेबित्तिकै बरिस्टाले ट्याब्लेट तपाईंतिर फर्काएर \"It's just gonna ask you a quick question on the screen.\" भन्छन्। यो केको संकेत हो र कसरी जवाफ दिने?",
+        "zh": "你刷完卡后，咖啡师把平板转过来对你说：“It's just gonna ask you a quick question on the screen.”店员指的是什么，你怎么回应最自然？",
+        "ko": "카드를 태그하자마자 직원이 태블릿을 돌려주며 \"It's just gonna ask you a quick question on the screen.\"이라고 합니다. 무슨 뜻이며 어떻게 답하는 게 자연스러울까요?"
+      },
+      "options": [
+        "A security quiz; read your home address out loud.",
+        "A survey error; say \"Sorry, I don't have an account here.\"",
+        "A drink confirmation; repeat your full coffee order slowly.",
+        "The digital tip prompt; say \"Got it, thanks!\" and tap your choice."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"A quick question on the screen\" is the standard phrase for the digital tip prompt, where choosing $1, 15%, or No Tip after saying \"Got it, thanks!\" is completely normal.",
+        "ja": "「a quick question on the screen」はデジタル端末のチップ選択画面を指す決まり文句です。「Got it, thanks!」と返して画面をタップすればOKです。",
+        "ne": "\"a quick question on the screen\" डिजिटल टिप स्क्रिन देखाउने चलनचल्तीको भनाइ हो। \"Got it, thanks!\" भनेर $1, 15%, वा No Tip थिच्दा हुन्छ।",
+        "zh": "“a quick question on the screen”是店员提示电子小费界面的习惯说法，回一句“Got it, thanks!”再按需选择即可。",
+        "ko": "\"a quick question on the screen\"은 디지털 팁 선택 화면을 가리키는 단골 표현이에요. \"Got it, thanks!\"라고 답한 뒤 원하는 옵션을 누르면 돼요."
+      }
+    },
+    {
+      "id": "l42-q4",
+      "prompt": {
+        "en": "You pull up to a drive-thru speaker and hear, \"Hi there! Order whenever you're ready,\" but you still need a moment to check the menu board. What do you say?",
+        "ja": "ドライブスルーのスピーカー前に停まると「Hi there! Order whenever you're ready.」と聞こえましたが、もう少しメニューを見たいです。何と言いますか？",
+        "ne": "ड्राइभ-थ्रु स्पिकरमा पुग्दा \"Hi there! Order whenever you're ready\" सुनिन्छ, तर तपाईंलाई मेनु हेर्न अझै एकछिन चाहिएको छ। के भन्नुहुन्छ?",
+        "zh": "你开车停在得来速对讲机前，听到店员说：“Hi there! Order whenever you're ready”，但你还需要看一眼菜单板。你怎么说？",
+        "ko": "드라이브스루 스피커 앞에 차를 세웠더니 \"Hi there! Order whenever you're ready\"라는 말이 들립니다. 메뉴판을 잠깐 더 보고 싶을 때 뭐라고 할까요?"
+      },
+      "options": [
+        "Wait in silence until I decide.",
+        "Hey! Give me just one second to look.",
+        "For here, actually.",
+        "Pull right up to the second window!"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Hey! Give me just one second to look\" lets the worker on the headset know you heard them and just need a brief moment.",
+        "ja": "黙り込まずに「Hey! Give me just one second to look.」と一言伝えると、ヘッドセット越しの店員さんも安心して待ってくれます。",
+        "ne": "चुप लागेर बस्नुभन्दा \"Hey! Give me just one second to look\" भन्दा हेडसेटमा सुन्ने स्टाफले तपाईं मेनु हेर्दै हुनुहुन्छ भन्ने बुझ्छन्।",
+        "zh": "礼貌说一句“Hey! Give me just one second to look”能让戴耳麦的店员知道你听到了，只是需要几秒看菜单。",
+        "ko": "\"Hey! Give me just one second to look\"이라고 말하면 헤드셋을 낀 직원에게 잠시 메뉴를 보고 있다고 친절히 알릴 수 있어요."
+      }
+    },
+    {
+      "id": "l42-q5",
+      "prompt": {
+        "en": "During a busy morning rush, ten minutes pass and your iced oat latte under Maya still hasn't come out. How do you check on it politely at the pickup counter?",
+        "ja": "朝の混雑時、10分経ってもMayaで頼んだアイスオーツラテが出てきません。受け取りカウンターで丁寧に確認するにはどう言いますか？",
+        "ne": "बिहानको व्यस्त समयमा १० मिनेट बित्दा पनि मायाको नामको आइस ओट लाटे आएन। पिकअप काउन्टरमा नम्र भएर कसरी सोध्नुहुन्छ?",
+        "zh": "早高峰过了十分钟，你用 Maya 点的一杯冰燕麦拿铁还没做出来。在取餐台怎么礼貌询问？",
+        "ko": "바쁜 아침 시간에 10분이 지나도 마야 이름으로 주문한 아이스 오트 라떼가 나오지 않습니다. 픽업대에서 어떻게 정중히 물어볼까요?"
+      },
+      "options": [
+        "Where is my drink? You forgot Maya.",
+        "Can I get a name for the order?",
+        "Excuse me, I'm just waiting on an iced oat latte for Maya - no rush!",
+        "That'll be everything, thank you!"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Giving your drink name, your order name, and a friendly \"no rush!\" gets staff to check your cup right away without tension.",
+        "ja": "ドリンク名と注文名に「no rush!（急がないので）」を添えると、忙しい店員さんも気持ちよくすぐ確認してくれます。",
+        "ne": "ड्रिंकको नाम र आफ्नो नामसँगै \"no rush!\" थप्दा व्यस्त स्टाफले पनि खुसीसाथ तुरुन्तै चेक गरिदिन्छन्।",
+        "zh": "报出饮品和名字并加上一句友好的“no rush!”，店员会很乐意马上帮你查单。",
+        "ko": "메뉴와 주문자 이름 뒤에 \"no rush!\"를 덧붙이면 바쁜 직원도 부담 없이 바로 확인해 줘요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 41,
+    "title": "Sympathy, Loss & Showing Up for Friends",
+    "localizedTitle": {
+      "en": "Sympathy, Loss & Showing Up for Friends",
+      "ja": "お悔やみ・喪失への寄り添い・大切な人を支える言葉",
+      "ne": "सहानुभूति, शोक र दुःखको घडीमा साथीलाई साथ दिँदा",
+      "zh": "表达哀悼、面对失去与温暖陪伴朋友",
+      "ko": "위로와 애도, 슬픔을 겪는 친구 곁을 지켜 주기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 43,
+    "title": "Fast-Casual Counters, Takeout & Delivery Apps",
+    "localizedTitle": {
+      "en": "Fast-Casual Counters, Takeout & Delivery Apps",
+      "ja": "ファストカジュアル・テイクアウト・デリバリーアプリ",
+      "ne": "फास्ट-क्याजुअल काउन्टर, टेकआउट र डेलिभरी एप",
+      "zh": "快休闲餐厅、外带自提与外卖App",
+      "ko": "패스트캐주얼 카운터, 포장 픽업 & 배달 앱"
+    }
+  }
+}

@@ -1,0 +1,2718 @@
+{
+  "lessonNumber": 69,
+  "slug": "booking-appointments-and-decoding-health-insurance",
+  "title": "Booking Appointments & Decoding Health Insurance",
+  "localizedTitle": {
+    "en": "Booking Appointments & Decoding Health Insurance",
+    "ja": "診察予約と医療保険の確認",
+    "ne": "डक्टरको अपोइन्टमेन्ट र स्वास्थ्य बिमा बुझ्ने तरिका",
+    "zh": "预约看诊与理清医疗保险",
+    "ko": "병원 예약과 건강보험 확인하기"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "G",
+  "subunitTitle": "Pharmacies, Doctors, Insurance & Urgent Care",
+  "localizedSubunitTitle": {
+    "en": "Pharmacies, Doctors, Insurance & Urgent Care",
+    "ja": "薬局・医療保険・病院の受診・Urgent Care",
+    "ne": "औषधि पसल, स्वास्थ्य बीमा, डाक्टर र अर्जेन्ट केयर",
+    "zh": "药房买药、医疗保险、看病问诊与急诊选择",
+    "ko": "약국 · 건강보험 · 병원 진료 · 어전트 케어"
+  },
+  "goal": {
+    "en": "Verify in-network coverage, distinguish routine checkups from sick visits, and clarify copays or deductibles before booking.",
+    "ja": "予約前にネットワーク内（in-network）の対象かを確認し、定期健診と体調不良の受診を使い分け、自己負担額を事前に確認できるようになる。",
+    "ne": "अपोइन्टमेन्ट लिनुअघि क्लिनिक इन-नेटवर्कमा पर्छ कि पर्दैन भनी पक्का गर्न, नियमित जाँच र बिरामी हुँदाको भिजिट छुट्याउन, अनि को-पे वा डिडक्टिबल खर्च बुझ्न सिक्ने।",
+    "zh": "在预约前确认医生是否属于网络内（in-network），区分常规体检与生病看诊，并提前问清挂号费或免赔额。",
+    "ko": "예약 전에 인네트워크(in-network) 적용 여부를 확인하고, 정기 검진과 아파서 가는 진료를 구분해 본인 부담금을 미리 물어볼 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Insurance terms like in-network, copay, and deductible can turn a five-minute clinic call into an expensive guessing game. Asking the right coverage question before you book gets you seen faster and prevents surprise bills in the mail.",
+        "ja": "in-network（提携ネットワーク内）、copay（窓口定額負担）、deductible（年間免責額）といった保険用語を知らないと、たった5分の予約電話でも高額請求につながるおそれがあります。予約前に正しい聞き方で確認しておけば、スムーズに受診でき、後から届く思わぬ請求も防げます。",
+        "ne": "इन-नेटवर्क, को-पे, र डिडक्टिबल जस्ता बिमाका शब्दहरू नबुझ्दा पाँच मिनेटको क्लिनिक फोन कल पनि महँगो पर्न सक्छ। अपोइन्टमेन्ट बुक गर्नुअघि सही प्रश्न सोधेमा छिटो पालो पाइन्छ र पछि आउने अप्रत्याशित बिलबाट जोगिन सकिन्छ।",
+        "zh": "如果不熟悉 in-network（网络内）、copay（挂号定额自付）和 deductible（年度免赔额）这些保险术语，五分钟的预约电话也可能变成昂贵的盲猜。预约前问对保险覆盖问题，既能更快看上医生，也能避免事后收到高额账单。",
+        "ko": "인네트워크(in-network), 코페이(copay), 디덕터블(deductible) 같은 보험 용어가 낯설면 5분짜리 예약 전화도 예상치 못한 고액 청구로 이어질 수 있어요. 예약 전에 정확한 보험 적용 질문을 해 두면 진료도 빨리 잡고 뜻밖의 병원비 폭탄도 막을 수 있습니다."
+      }
+    ],
+    "scene": "doctor-clinic",
+    "sceneFraming": "spot",
+    "seed": 69
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Health Insurance & Scheduling Words",
+        "ja": "医療保険＆診察予約ワード",
+        "ne": "स्वास्थ्य बिमा र बुकिङ शब्दहरू",
+        "zh": "医疗保险与预约看诊词",
+        "ko": "건강보험 · 진료 예약 단어"
+      },
+      "shortTitle": {
+        "en": "Insurance & Booking",
+        "ja": "保険・予約単語",
+        "ne": "बिमा र बुकिङ शब्द",
+        "zh": "保险与预约词",
+        "ko": "보험·예약 단어"
+      },
+      "lead": {
+        "en": "Scan core health insurance terms and clinic scheduling words before you call to book.",
+        "ja": "病院へ電話をかける前に、医療保険のしくみと予約枠の呼び方をまとめて確認しましょう。",
+        "ne": "क्लिनिकमा फोन गर्नुअघि बिमा र अपोइन्टमेन्टसम्बन्धी आवश्यक शब्दहरू छिट्टै हेर्नुहोस्।",
+        "zh": "打电话约诊前，先过一遍医疗保险常见概念和诊所预约高频词。",
+        "ko": "병원에 전화하기 전에 건강보험 용어와 진료 예약 관련 단어를 먼저 살펴보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "doctor-clinic",
+      "phraseSceneCaption": {
+        "en": "Key insurance and scheduling terms you hear before booking a doctor's visit.",
+        "ja": "病院を予約する前に押さえておきたい、医療保険と予約手続きの基本ワードです。",
+        "ne": "डक्टरको समय बुक गर्नुअघि सुनिने स्वास्थ्य बिमा र अपोइन्टमेन्टका मुख्य शब्दहरू।",
+        "zh": "预约看诊前先熟悉最常听到的医疗保险和挂号排期核心词汇。",
+        "ko": "병원 예약을 잡기 전에 꼭 알아야 할 건강보험과 예약 핵심 단어예요."
+      },
+      "phraseSeed": 691,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l69-vocab-prep",
+          "title": {
+            "en": "Health Insurance & Scheduling Words",
+            "ja": "医療保険＆診察予約ワード",
+            "ne": "स्वास्थ्य बिमा र बुकिङ शब्दहरू",
+            "zh": "医疗保险与预约看诊词",
+            "ko": "건강보험 · 진료 예약 단어"
+          },
+          "topicSlug": "pharmacy-safety",
+          "groups": [
+            {
+              "id": "l69-vp-g1",
+              "title": {
+                "en": "Health Insurance",
+                "ja": "医療保険の基本",
+                "ne": "स्वास्थ्य बिमा",
+                "zh": "医疗保险词汇",
+                "ko": "건강보험"
+              },
+              "items": [
+                {
+                  "id": "l69-vc-1",
+                  "en": "in-network vs. out-of-network",
+                  "spokenText": "in network versus out of network",
+                  "shortGloss": {
+                    "ja": "提携内・提携外",
+                    "ne": "नेटवर्क भित्र/बाहिर",
+                    "zh": "网络内/网络外",
+                    "ko": "네트워크 내·외"
+                  },
+                  "meaning": {
+                    "en": "contracted with your insurer for lower discounted rates vs. uncontracted and much pricier",
+                    "ja": "保険会社と提携して割引料金になる病院 ／ 非提携で高額になりやすい病院",
+                    "ne": "बिमा कम्पनीसँग सम्झौता भएको सस्तो क्लिनिक / सम्झौता नभएको महँगो क्लिनिक",
+                    "zh": "与保险公司签约享折扣价的网络内机构 / 未签约且费用高昂的网络外机构",
+                    "ko": "보험사와 계약되어 할인 수가가 적용되는 병원 / 비계약이라 비용이 비싼 병원"
+                  },
+                  "example": "Make sure the clinic is in-network before you book.",
+                  "exampleSpokenText": "Make sure the clinic is in-network before you book.",
+                  "exampleUnderline": "in-network"
+                },
+                {
+                  "id": "l69-vc-3",
+                  "en": "deductible",
+                  "spokenText": "deductible",
+                  "shortGloss": {
+                    "ja": "年間免責額",
+                    "ne": "डिडक्टिबल रकम",
+                    "zh": "年度免赔额",
+                    "ko": "디덕터블(공제액)"
+                  },
+                  "meaning": {
+                    "en": "annual amount you pay out of pocket before insurance starts sharing most bills",
+                    "ja": "保険が医療費の大部分を負担する前に、年間で自分が先に支払う基準額",
+                    "ne": "बिमाले खर्च बेहोर्न थाल्नुअघि वर्षमा आफूले तिर्नुपर्ने सुरुवाती रकम",
+                    "zh": "保险开始分担大部分医疗费之前，每年需先由自己付满的免赔额",
+                    "ko": "보험사가 진료비를 본격 분담하기 전에 연간 본인이 먼저 채워야 하는 공제액"
+                  },
+                  "example": "I haven't met my deductible yet this year.",
+                  "exampleSpokenText": "I haven't met my deductible yet this year.",
+                  "exampleUnderline": "deductible"
+                },
+                {
+                  "id": "l69-vc-2",
+                  "en": "copay",
+                  "spokenText": "copay",
+                  "shortGloss": {
+                    "ja": "窓口定額負担",
+                    "ne": "को-पे शुल्क",
+                    "zh": "挂号自付额",
+                    "ko": "코페이(정액 부담)"
+                  },
+                  "meaning": {
+                    "en": "fixed flat fee (like $25 or $40) you pay right at check-in",
+                    "ja": "受付時に支払う定額の自己負担金（25ドルや40ドルなど）",
+                    "ne": "चेक-इन गर्दा तिरिने निश्चित शुल्क (जस्तै २५ वा ४० डलर)",
+                    "zh": "看诊签到时支付的固定自付费用（如25或40美元）",
+                    "ko": "접수할 때 바로 내는 고정 본인 부담금 (25달러, 40달러 등)"
+                  },
+                  "example": "Primary care is a $25 copay on my plan.",
+                  "exampleSpokenText": "Primary care is a $25 copay on my plan.",
+                  "exampleUnderline": "copay"
+                },
+                {
+                  "id": "l69-vc-5",
+                  "en": "referral",
+                  "spokenText": "referral",
+                  "shortGloss": {
+                    "ja": "紹介状",
+                    "ne": "रेफरल (सिफारिस)",
+                    "zh": "转诊信",
+                    "ko": "진료 의뢰서"
+                  },
+                  "meaning": {
+                    "en": "formal approval from your main doctor to visit a specialist",
+                    "ja": "専門医を受診するためにかかりつけ医が出す正式な紹介状",
+                    "ne": "स्पेसलिस्ट डक्टरलाई देखाउन मुख्य डक्टरले दिने औपचारिक सिफारिस",
+                    "zh": "由家庭医生开具、用于预约专科医生的正式转诊许可",
+                    "ko": "전문의를 만나기 위해 주치의에게 받는 공식 진료 의뢰서"
+                  },
+                  "example": "Do I need a referral to see a dermatologist?",
+                  "exampleSpokenText": "Do I need a referral to see a dermatologist?",
+                  "exampleUnderline": "referral"
+                },
+                {
+                  "id": "l69-vp-5",
+                  "en": "insurance card",
+                  "spokenText": "insurance card",
+                  "shortGloss": {
+                    "ja": "保険証",
+                    "ne": "बिमा कार्ड",
+                    "zh": "医疗保险卡",
+                    "ko": "건강보험 카드"
+                  },
+                  "meaning": {
+                    "en": "your plan card showing your member ID and group number for clinic check-in",
+                    "ja": "会員番号やグループ番号が書かれた保険証カード",
+                    "ne": "सदस्य आईडी र ग्रुप नम्बर भएको तपाईंको स्वास्थ्य बिमा कार्ड",
+                    "zh": "印有保险会员号和团体号、看诊签到时核验的医保卡",
+                    "ko": "회원 번호와 그룹 번호가 적혀 있어 병원 접수 시 제출하는 보험 카드"
+                  },
+                  "example": "Keep your insurance card handy when you call.",
+                  "exampleSpokenText": "Keep your insurance card handy when you call.",
+                  "exampleUnderline": "insurance card"
+                },
+                {
+                  "id": "l69-vc-4",
+                  "en": "primary care",
+                  "spokenText": "primary care",
+                  "shortGloss": {
+                    "ja": "かかりつけ医療",
+                    "ne": "प्राइमरी केयर",
+                    "zh": "家庭全科",
+                    "ko": "주치의 진료"
+                  },
+                  "meaning": {
+                    "en": "your main everyday clinic or doctor (PCP) for checkups and general health",
+                    "ja": "定期健診や日常的な体調不良を最初に診てもらうかかりつけ医（PCP）",
+                    "ne": "नियमित जाँच र सामान्य स्वास्थ्य समस्या हेर्ने मुख्य डक्टर वा क्लिनिक",
+                    "zh": "负责日常健康、感冒看诊和年度体检的主治家庭医生（PCP）",
+                    "ko": "정기 검진과 평소 건강 관리를 가장 먼저 맡는 기본 주치의(PCP)"
+                  },
+                  "example": "I'm looking for a new primary care doctor.",
+                  "exampleSpokenText": "I'm looking for a new primary care doctor.",
+                  "exampleUnderline": "primary care"
+                }
+              ]
+            },
+            {
+              "id": "l69-vp-g2",
+              "title": {
+                "en": "Scheduling Care",
+                "ja": "診察の予約・スケジュール",
+                "ne": "समय तालिका र बुकिङ",
+                "zh": "预约与排期",
+                "ko": "진료 예약"
+              },
+              "items": [
+                {
+                  "id": "l69-vp-7",
+                  "en": "new patient",
+                  "spokenText": "new patient",
+                  "shortGloss": {
+                    "ja": "初診患者",
+                    "ne": "नयाँ बिरामी",
+                    "zh": "初诊新患者",
+                    "ko": "초진 환자"
+                  },
+                  "meaning": {
+                    "en": "someone visiting a clinic or doctor for the first time (usually needs a longer slot)",
+                    "ja": "そのクリニックを初めて受診する患者（初回は長めの枠が必要になることが多い）",
+                    "ne": "कुनै क्लिनिक वा डक्टरकहाँ पहिलो पटक जाँदै गरेको बिरामी",
+                    "zh": "首次在该诊所或找该医生就诊的患者（通常需预留更长时间）",
+                    "ko": "해당 병원이나 의사를 처음 방문하는 환자 (보통 긴 진료 시간이 배정됨)"
+                  },
+                  "example": "I'd be a new patient at your clinic.",
+                  "exampleSpokenText": "I'd be a new patient at your clinic.",
+                  "exampleUnderline": "new patient"
+                },
+                {
+                  "id": "l69-vp-8",
+                  "en": "annual checkup",
+                  "spokenText": "annual checkup",
+                  "shortGloss": {
+                    "ja": "年1回の健診",
+                    "ne": "वार्षिक जाँच",
+                    "zh": "年度体检",
+                    "ko": "연례 정기검진"
+                  },
+                  "meaning": {
+                    "en": "a routine yearly preventive physical exam, usually fully covered by insurance",
+                    "ja": "年に一度の予防的な健康診断（多くは保険で全額カバーされる）",
+                    "ne": "वर्षमा एकपटक गरिने नियमित स्वास्थ्य जाँच",
+                    "zh": "每年一次的常规预防性体检（多数保险可全额报销）",
+                    "ko": "매년 한 번 받는 예방 목적의 정기 건강검진"
+                  },
+                  "example": "I'd like to schedule an annual checkup.",
+                  "exampleSpokenText": "I'd like to schedule an annual checkup.",
+                  "exampleUnderline": "annual checkup"
+                },
+                {
+                  "id": "l69-vp-9",
+                  "en": "telehealth",
+                  "spokenText": "telehealth",
+                  "shortGloss": {
+                    "ja": "オンライン診療",
+                    "ne": "भिडियो जाँच",
+                    "zh": "远程视频看诊",
+                    "ko": "비대면 진료"
+                  },
+                  "meaning": {
+                    "en": "a video or phone doctor visit from home for quick consults or refills",
+                    "ja": "自宅からビデオ通話や電話で受けるオンライン診察",
+                    "ne": "घरबाटै भिडियो वा फोनमा डक्टरसँग गरिने जाँच",
+                    "zh": "在家通过视频或电话进行的远程医生看诊",
+                    "ko": "집에서 화상이나 전화로 받는 비대면 진료"
+                  },
+                  "example": "Can we do a quick telehealth visit today?",
+                  "exampleSpokenText": "Can we do a quick telehealth visit today?",
+                  "exampleUnderline": "telehealth"
+                },
+                {
+                  "id": "l69-vp-10",
+                  "en": "waitlist",
+                  "spokenText": "waitlist",
+                  "shortGloss": {
+                    "ja": "キャンセル待ち",
+                    "ne": "वेटलिस्ट (प्रतीक्षा सूची)",
+                    "zh": "候补名单",
+                    "ko": "대기자 명단"
+                  },
+                  "meaning": {
+                    "en": "a clinic list that alerts you if another patient cancels and opens an earlier slot",
+                    "ja": "他の人がキャンセルした際に早い予約枠を案内してもらえる待機リスト",
+                    "ne": "कसैले समय रद्द गर्दा अघिल्लो खाली पालो पाउन नाम टिपाइने सूची",
+                    "zh": "一旦有人取消预约便通知你递补更早号源的候补名单",
+                    "ko": "다른 환자가 예약을 취소하면 더 빠른 시간으로 당겨 안내받는 대기 명단"
+                  },
+                  "example": "Could you put me on the cancellation waitlist?",
+                  "exampleSpokenText": "Could you put me on the cancellation waitlist?",
+                  "exampleUnderline": "waitlist"
+                },
+                {
+                  "id": "l69-vp-11",
+                  "en": "cancel fee",
+                  "spokenText": "cancel fee",
+                  "shortGloss": {
+                    "ja": "キャンセル料",
+                    "ne": "रद्द शुल्क",
+                    "zh": "临时取消费",
+                    "ko": "취소 수수료"
+                  },
+                  "meaning": {
+                    "en": "a penalty charge (often $50-$100) if you cancel less than 24 hours before a visit",
+                    "ja": "予約の24時間以内でのキャンセル・無断欠席にかかるペナルティ料金",
+                    "ne": "२४ घण्टाभित्र अपोइन्टमेन्ट रद्द गर्दा वा नजाँदा लाग्ने जरिवाना शुल्क",
+                    "zh": "在预约前24小时内临时取消或爽约时收取的罚金",
+                    "ko": "진료 24시간 이내에 취소하거나 노쇼할 때 부과되는 위약금"
+                  },
+                  "example": "Reschedule early so you don't pay a cancel fee.",
+                  "exampleSpokenText": "Reschedule early so you don't pay a cancel fee.",
+                  "exampleUnderline": "cancel fee"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Verifying In-Network Coverage & Booking a Visit",
+        "ja": "保険のネットワーク内確認と診察予約を入れる",
+        "ne": "इन-नेटवर्क बिमा पक्का गर्ने र अपोइन्टमेन्ट बुक गर्ने",
+        "zh": "核实保险网络内医院并预约看诊",
+        "ko": "보험 인네트워크 확인하고 진료 예약 잡기"
+      },
+      "shortTitle": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "lead": {
+        "en": "Verify your doctor is in-network, share new-patient plan details, and book annual checkups, telehealth, or same-week sick visits.",
+        "ja": "医師がネットワーク内か確認し、初診と保険情報を伝え、定期健診・オンライン診療・今週の体調不良枠を予約しましょう。",
+        "ne": "डक्टर इन-नेटवर्कमा पर्नुहुन्छ कि भनी पक्का गर्नुहोस्, नयाँ बिरामीको विवरण दिनुहोस् र नियमित जाँच, टेलिहेल्थ वा सिक-भिजिट बुक गर्नुहोस्।",
+        "zh": "确认医生属于保险网络内，报出初诊与医保信息，并预约年度体检、远程视频问诊或当周生病看诊。",
+        "ko": "선생님이 인네트워크 소속인지 확인하고, 초진 보험 정보를 전한 뒤 정기검진·비대면 진료·당일 아픈 진료를 예약해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "phone-call",
+      "phraseSceneCaption": {
+        "en": "Calling the clinic to confirm Dr. Patel is in-network before booking a same-week sick visit.",
+        "ja": "予約前にクリニックへ電話し、先生が保険のネットワーク内か確かめて体調不良枠を取る場面です。",
+        "ne": "क्लिनिकमा फोन गरी डा. पटेल इन-नेटवर्कमा हुनुहुन्छ भनी पक्का गरेर सोही हप्ताको भिजिट बुक गर्दै।",
+        "zh": "打电话给诊所先确认 Patel 医生在保险网络内，再预约当周的生病看诊。",
+        "ko": "병원에 전화해 선생님이 인네트워크 소속인지 먼저 확인하고 이번 주 진료 자리를 잡는 장면이에요."
+      },
+      "phraseSeed": 692,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l69-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l69-cl-1",
+              "situation": {
+                "en": "Verifying in-network status & new-patient openings",
+                "ja": "ネットワーク内かと新規患者の受付を確認する",
+                "ne": "इन-नेटवर्क र नयाँ बिरामीको पालो सोध्दा",
+                "zh": "核实是否在保险网络内及是否接收新患者",
+                "ko": "인네트워크 여부와 초진 접수 가능 여부 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "병원에 질문하기"
+              },
+              "replyRole": {
+                "en": "Scheduler replies",
+                "ja": "受付の返事",
+                "ne": "रिसेप्सनको जवाफ",
+                "zh": "预约员回应",
+                "ko": "담당자 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l69-p-1",
+                  "en": "Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?",
+                  "spokenText": "Hi! Before I book, could I double-check that Doctor Patel is in-network with Aetna?",
+                  "tag": {
+                    "en": "Bill saver",
+                    "ja": "最重要確認",
+                    "ne": "बिल जोगाउने",
+                    "zh": "省钱关键",
+                    "ko": "비용 방어"
+                  },
+                  "meaning": {
+                    "en": "Verifying in-network status & new-patient openings",
+                    "ja": "こんにちは！予約の前に、パテル先生がAetnaのネットワーク内か念のため確認できますか？",
+                    "ne": "नमस्ते! बुक गर्नुअघि डा. पटेल Aetna को इन-नेटवर्कमा हुनुहुन्छ कि भनी पक्का गर्न मिल्छ?",
+                    "zh": "您好！预约之前，我能先确认一下 Patel 医生是在 Aetna 保险网络内吗？",
+                    "ko": "안녕하세요! 예약하기 전에 파텔 선생님이 Aetna 인네트워크 소속인지 한 번 더 확인할 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l69-p-2",
+                  "en": "Are you currently accepting new patients?",
+                  "spokenText": "Are you currently accepting new patients?",
+                  "tag": {
+                    "en": "New patient",
+                    "ja": "初診可否",
+                    "ne": "नयाँ बिरामी",
+                    "zh": "初诊名额",
+                    "ko": "초진 가능 여부"
+                  },
+                  "meaning": {
+                    "en": "Verifying in-network status & new-patient openings",
+                    "ja": "現在、初診の患者も受け付けていますか？",
+                    "ne": "अहिले तपाईंहरूले नयाँ बिरामी लिइरहनुभएको छ?",
+                    "zh": "请问你们目前接收新患者吗？",
+                    "ko": "지금 신규 환자도 받고 계신가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l69-r-1",
+                  "en": "Yes, we're in-network! Have you been seen here before, or would you be a new patient?",
+                  "spokenText": "Yes, we're in-network! Have you been seen here before, or would you be a new patient?",
+                  "meaning": {
+                    "en": "Verifying in-network status & new-patient openings",
+                    "ja": "はい、ネットワーク内ですよ！当院の受診は以前ありますか？それとも初診でしょうか？",
+                    "ne": "हजुर, इन-नेटवर्कमै छौँ! पहिले आउनुभएको छ कि नयाँ बिरामी हुनुहुन्छ?",
+                    "zh": "是的，我们在网络内！您之前来过我们诊所，还是初诊新患者？",
+                    "ko": "네, 인네트워크 맞아요! 전에 오신 적 있나요, 아니면 초진이신가요?"
+                  }
+                },
+                {
+                  "id": "l69-r-2",
+                  "en": "Dr. Patel's panel is full, but Dr. Kim is taking new patients.",
+                  "spokenText": "Doctor Patel's panel is full, but Doctor Kim is taking new patients.",
+                  "meaning": {
+                    "en": "Verifying in-network status & new-patient openings",
+                    "ja": "パテル先生は新規受付がいっぱいですが、キム先生なら初診を受け付けていますよ。",
+                    "ne": "डा. पटेलकोमा ठाउँ भरिएको छ, तर डा. किमले नयाँ बिरामी लिइरहनुभएको छ।",
+                    "zh": "Patel 医生的新患者名额满了，但 Kim 医生目前还接收新患者。",
+                    "ko": "파텔 선생님은 초진 마감이지만, 김 선생님은 신규 환자를 받고 계세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking specifically whether a doctor is in-network is much safer than 'Do you take Aetna?', since out-of-network clinics can still take your card and leave you with a huge bill.",
+                "ja": "「Aetnaは使えますか？」だと提携外でも「使えます」と答えられることがあるため、必ず「in-networkか」を確認しましょう。",
+                "ne": "'Aetna चल्छ?' मात्र सोध्दा आउट-अफ-नेटवर्क क्लिनिकले पनि कार्ड लिन्छ, त्यसैले इन-नेटवर्क नै तोकेर सोध्नु सुरक्षित हुन्छ।",
+                "zh": "比起只问 'Do you take Aetna?'，明确确认是否在 in-network 安全得多，免得网络外诊所照收卡却让你自付高额账单。",
+                "ko": "단순히 'Aetna 받나요?'라고 물으면 비계약 병원도 받는다고 할 수 있으니 반드시 'in-network'인지 확인하세요."
+              }
+            },
+            {
+              "id": "l69-cl-2",
+              "situation": {
+                "en": "Sharing your new-patient status, plan & insurance card ID",
+                "ja": "初診であること・保険プラン・保険証の番号を伝える",
+                "ne": "नयाँ बिरामी, बिमा प्लान र बिमा कार्डको आईडी बताउँदा",
+                "zh": "报出初诊身份、保险计划类型及医保卡会员号",
+                "ko": "초진 여부, 보험 플랜 종류 및 보험 카드 번호 알려주기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Scheduler asks",
+                "ja": "受付の質問",
+                "ne": "रिसेप्सनको प्रश्न",
+                "zh": "预约员问",
+                "ko": "담당자 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l69-p-3",
+                  "en": "What insurance do you have, and is it a PPO or an HMO plan?",
+                  "spokenText": "What insurance do you have, and is it a P P O or an H M O plan?",
+                  "meaning": {
+                    "en": "Sharing your new-patient status, plan & insurance card ID",
+                    "ja": "保険はどちらをお使いですか？PPOプランとHMOプランのどちらでしょうか？",
+                    "ne": "तपाईंसँग कुन बिमा छ, अनि त्यो PPO हो कि HMO प्लान?",
+                    "zh": "您用的是哪家保险？属于 PPO 还是 HMO 计划？",
+                    "ko": "어떤 보험을 쓰시나요? PPO 플랜인가요, HMO 플랜인가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l69-r-3",
+                  "en": "I'd be a new patient - I have Blue Cross PPO.",
+                  "spokenText": "I'd be a new patient, I have Blue Cross P P O.",
+                  "meaning": {
+                    "en": "Sharing your new-patient status, plan & insurance card ID",
+                    "ja": "初診になります。保険はブルークロスのPPOです。",
+                    "ne": "म नयाँ बिरामी हुँ - मसँग ब्लू क्रस PPO बिमा छ।",
+                    "zh": "我是初诊新患者 - 我的保险是 Blue Cross PPO。",
+                    "ko": "초진 환자고요, 보험은 블루크로스 PPO입니다."
+                  }
+                },
+                {
+                  "id": "l69-r-4",
+                  "en": "I have my insurance card right here if you need my member ID.",
+                  "spokenText": "I have my insurance card right here if you need my member I D.",
+                  "meaning": {
+                    "en": "Sharing your new-patient status, plan & insurance card ID",
+                    "ja": "必要でしたら手元に保険証があるので、メンバーIDをお伝えできます。",
+                    "ne": "मेरो सदस्य आईडी चाहिन्छ भने बिमा कार्ड यहीँ हातमा छ।",
+                    "zh": "如果需要核对，我的医保卡就在手边，随时报会员号。",
+                    "ko": "회원 번호가 필요하시면 건강보험 카드를 바로 여기 가지고 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Having your insurance card handy lets the front desk verify your plan and copay in a single call.",
+                "ja": "保険証を手元に用意して会員番号をすぐ伝えられるようにしておくと、1回の電話で確認が終わります。",
+                "ne": "बिमा कार्ड हातैमा राख्दा एउटै फोन कलमा कभरेज र को-पे पक्का हुन्छ।",
+                "zh": "手边备好医保卡，一通电话就能核清保险资格和挂号自付额。",
+                "ko": "보험 카드를 미리 꺼내 두면 통화 한 번으로 보험 적용과 코페이 확인이 끝나요."
+              }
+            },
+            {
+              "id": "l69-cl-3",
+              "situation": {
+                "en": "Booking an annual checkup, sick visit, or telehealth",
+                "ja": "年1回の定期健診・体調不良枠・オンライン診療を予約する",
+                "ne": "वार्षिक जाँच, सिक-भिजिट वा टेलिहेल्थ बुक गर्दा",
+                "zh": "预约年度体检、生病急诊位或远程视频看诊",
+                "ko": "연례 정기검진, 아픈 진료 또는 비대면 진료 예약하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You request",
+                "ja": "あなたの希望",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你提出需求",
+                "ko": "원하는 진료 말하기"
+              },
+              "replyRole": {
+                "en": "Scheduler replies",
+                "ja": "受付の案内",
+                "ne": "रिसेप्सनको जवाफ",
+                "zh": "预约员回应",
+                "ko": "담당자 안내"
+              },
+              "prompts": [
+                {
+                  "id": "l69-p-4",
+                  "en": "I'd like to schedule an annual checkup.",
+                  "spokenText": "I'd like to schedule an annual checkup.",
+                  "tag": {
+                    "en": "Routine",
+                    "ja": "定期健診",
+                    "ne": "नियमित जाँच",
+                    "zh": "常规体检",
+                    "ko": "정기 검진"
+                  },
+                  "meaning": {
+                    "en": "Booking an annual checkup, sick visit, or telehealth",
+                    "ja": "年に一度の定期健診を予約したいのですが。",
+                    "ne": "म वार्षिक नियमित स्वास्थ्य जाँचको समय लिन चाहन्छु।",
+                    "zh": "我想预约一次年度体检。",
+                    "ko": "연례 정기 건강검진을 예약하고 싶은데요."
+                  }
+                },
+                {
+                  "id": "l69-p-5",
+                  "en": "An earache - do you have any sick-visit or telehealth openings today or tomorrow?",
+                  "spokenText": "An earache, do you have any sick-visit or telehealth openings today or tomorrow?",
+                  "tag": {
+                    "en": "Same-week",
+                    "ja": "今週の受診",
+                    "ne": "तुरुन्तै",
+                    "zh": "本周急看",
+                    "ko": "당일·내일"
+                  },
+                  "meaning": {
+                    "en": "Booking an annual checkup, sick visit, or telehealth",
+                    "ja": "耳が痛くて、今日か明日に体調不良枠かオンライン診療の空きはありますか？",
+                    "ne": "कान दुखेर हो - आज वा भोलि सिक-भिजिट वा टेलिहेल्थको खाली समय छ?",
+                    "zh": "耳朵疼 - 请问今天或明天有生病看诊或远程问诊的空位吗？",
+                    "ko": "귀가 아파서요. 오늘이나 내일 아픈 진료나 비대면 진료 자리가 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l69-r-5",
+                  "en": "Tomorrow at 10:30 works! Your copay at check-in is $30.",
+                  "spokenText": "Tomorrow at ten thirty works! Your copay at check-in is thirty dollars.",
+                  "meaning": {
+                    "en": "Booking an annual checkup, sick visit, or telehealth",
+                    "ja": "明日の10時半が空いていますよ！受付時のお支払い（copay）は30ドルです。",
+                    "ne": "भोलि १०:३० मा मिल्छ! चेक-इन गर्दा तपाईंको को-पे ३० डलर लाग्छ।",
+                    "zh": "明天10点半可以！您签到时的挂号自付额是30美元。",
+                    "ko": "내일 10시 30분 자리 있어요! 접수하실 때 코페이는 30달러입니다."
+                  }
+                },
+                {
+                  "id": "l69-r-6",
+                  "en": "Our next physical is next month, unless you want a same-day telehealth slot.",
+                  "spokenText": "Our next physical is next month, unless you want a same-day telehealth slot.",
+                  "meaning": {
+                    "en": "Booking an annual checkup, sick visit, or telehealth",
+                    "ja": "通常の健診は来月になりますが、当日のオンライン診療枠なら空いています。",
+                    "ne": "नियमित जाँच अर्को महिना मात्र खाली छ, तर आजैको टेलिहेल्थ स्लट लिन सक्नुहुन्छ।",
+                    "zh": "常规体检排到下个月了，不过今天有远程视频看诊的空档。",
+                    "ko": "정기 검진은 다음 달부터 가능하지만, 오늘 당일 비대면 진료 자리는 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying 'sick visit' or asking for telehealth unlocks same-day or next-day slots that clinics hold back from routine checkups.",
+                "ja": "体調不良のときは 'sick visit' や 'telehealth' を聞くと、当日・翌日の専用枠を案内してもらえます。",
+                "ne": "बिरामी पर्दा 'सिक-भिजिट' वा टेलिहेल्थ सोध्नुभयो भने आज वा भोलिकै छुट्टै खाली समय पाइन्छ।",
+                "zh": "生病时说明要约 sick visit 或远程问诊，诊所就会调出预留的当天或次日名额。",
+                "ko": "아플 때는 'sick visit'이나 비대면 진료를 물어야 병원이 따로 비워 둔 당일·익일 자리를 잡을 수 있어요."
+              }
+            },
+            {
+              "id": "l69-cl-4",
+              "situation": {
+                "en": "Joining the waitlist for an earlier opening",
+                "ja": "予約が先のときにキャンセル待ちリストに入れてもらう",
+                "ne": "छिटो पालो पाउन वेटलिस्टमा नाम टिपाउँदा",
+                "zh": "预约时间较晚时加入候补名单",
+                "ko": "더 빠른 자리가 나면 연락받도록 대기자 명단에 올리기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Scheduler asks",
+                "ja": "受付の確認",
+                "ne": "रिसेप्सनको प्रश्न",
+                "zh": "预约员问",
+                "ko": "담당자 확인"
+              },
+              "replyRole": {
+                "en": "Your follow-up",
+                "ja": "あなたの一言",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你的补充",
+                "ko": "추가 요청"
+              },
+              "prompts": [
+                {
+                  "id": "l69-p-6",
+                  "en": "The earliest opening is three weeks out - should I book that for you?",
+                  "spokenText": "The earliest opening is three weeks out, should I book that for you?",
+                  "meaning": {
+                    "en": "Joining the waitlist for an earlier opening",
+                    "ja": "最短の空きが3週間後になりますが、そちらでお取りしておきましょうか？",
+                    "ne": "सबैभन्दा छिटो समय तीन हप्तापछि छ - त्यही बुक गरिदिऊँ?",
+                    "zh": "最早的空位在三周后，要帮您先约上吗？",
+                    "ko": "가장 빠른 자리가 3주 뒤인데, 우선 그 날짜로 잡아 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l69-r-7",
+                  "en": "Sounds good! Could you also put me on the waitlist?",
+                  "spokenText": "Sounds good! Could you also put me on the waitlist?",
+                  "meaning": {
+                    "en": "Joining the waitlist for an earlier opening",
+                    "ja": "お願いします！あわせてキャンセル待ちリストにも入れておいてもらえますか？",
+                    "ne": "हुन्छ राम्रो! मलाई वेटलिस्टमा पनि राखिदिन मिल्छ?",
+                    "zh": "好的！能顺便把我也放进候补名单里吗？",
+                    "ko": "좋아요! 혹시 대기자 명단에도 같이 올려 주실 수 있나요?"
+                  }
+                },
+                {
+                  "id": "l69-r-8",
+                  "en": "Yes please, and let me know if an earlier telehealth slot opens up.",
+                  "spokenText": "Yes please, and let me know if an earlier telehealth slot opens up.",
+                  "meaning": {
+                    "en": "Joining the waitlist for an earlier opening",
+                    "ja": "はい、お願いします。それより早いオンライン診療の枠が空いたら教えてください。",
+                    "ne": "हुन्छ, अनि त्योभन्दा छिटो टेलिहेल्थ समय खाली भए खबर गर्नुहोला।",
+                    "zh": "好的麻烦您，如果之前有远程视频号空出来也请通知我。",
+                    "ko": "네 부탁드려요, 그리고 더 이른 비대면 진료 자리가 나면 알려 주세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Patients reschedule constantly, so getting on the waitlist often moves your visit up by weeks.",
+                "ja": "予約変更は毎日出るため、キャンセル待ちに入れておくと数週間早く診てもらえることも珍しくありません。",
+                "ne": "अरूले समय सारिरहने हुनाले वेटलिस्टमा बस्दा निकै छिटो पालो आउन सक्छ।",
+                "zh": "每天都有人改期取消，排进候补名单往往能提前好几周看上医生。",
+                "ko": "예약을 바꾸는 환자가 많아 대기자 명단에 올려 두면 몇 주나 앞당겨 진료받는 경우가 많아요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l69-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "First Call: Checking In-Network Coverage & Booking a Sick Visit",
+            "ja": "最初の電話：保険の提携確認と体調不良枠の予約",
+            "ne": "पहिलो फोन कल: इन-नेटवर्क पक्का गरी सिक-भिजिट बुक गर्दा",
+            "zh": "第一通电话：确认医保网络内并约上次日看诊",
+            "ko": "첫 번째 전화: 인네트워크 확인하고 아픈 진료 예약하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Monday morning at home. Kenji wakes up with an earache and calls a primary care clinic to confirm Dr. Patel is in-network with Blue Cross before grabbing a next-day sick visit.",
+            "ja": "月曜の朝、自宅にて。耳の痛みで起きたケンジは、かかりつけ医クリニックへ電話し、パテル先生がブルークロスのネットワーク内か確認したうえで翌日の体調不良枠を予約します。",
+            "ne": "सोमबार बिहान घरमा। कान दुखेर उठेका केन्जीले भोलिपल्टको सिक-भिजिट समय लिनुअघि डा. पटेल ब्लू क्रसको इन-नेटवर्कमा हुनुहुन्छ कि भनी क्लिनिकमा फोन गर्छन्।",
+            "zh": "周一早上在家里。健司起床时觉得耳朵疼，于是打电话给全科诊所，先确认 Patel 医生在 Blue Cross 保险网络内，再约上明天的看诊号。",
+            "ko": "월요일 아침 집. 귀가 아파 일어난 켄지는 다음 날 아픈 진료 예약을 잡기 전에 파텔 선생님이 블루크로스 인네트워크 소속인지 병원에 전화해 확인합니다."
+          },
+          "turns": [
+            {
+              "id": "l69-c1-t1",
+              "who": "Kenji",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi! Could I double-check that Dr. Patel is in-network with Blue Cross?",
+              "spokenText": "Hi! Could I double-check that Doctor Patel is in-network with Blue Cross?",
+              "highlights": [
+                "Could I double-check that Dr. Patel is in-network"
+              ],
+              "meaning": {
+                "en": "Hi! Could I double-check that Dr. Patel is in-network with Blue Cross?",
+                "ja": "こんにちは！パテル先生がブルークロスのネットワーク内か念のため確認できますか？",
+                "ne": "नमस्ते! डा. पटेल ब्लू क्रसको इन-नेटवर्कमा हुनुहुन्छ कि भनी पक्का गर्न मिल्छ?",
+                "zh": "您好！能先确认一下 Patel 医生是在 Blue Cross 保险网络内吗？",
+                "ko": "안녕하세요! 파텔 선생님이 블루크로스 인네트워크 소속인지 먼저 확인할 수 있을까요?"
+              }
+            },
+            {
+              "id": "l69-c1-t2",
+              "who": "Scheduler",
+              "avatar": "maya",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yes, we're in-network! Calling for an annual checkup or a sick visit?",
+              "spokenText": "Yes, we're in-network! Calling for an annual checkup or a sick visit?",
+              "highlights": [
+                "in-network",
+                "annual checkup"
+              ],
+              "meaning": {
+                "en": "Yes, we're in-network! Calling for an annual checkup or a sick visit?",
+                "ja": "はい、ネットワーク内ですよ！定期健診ですか、それとも体調不良での受診ですか？",
+                "ne": "हजुर, इन-नेटवर्कमै छौँ! वार्षिक जाँचको लागि हो कि बिरामी भएर देखाउन?",
+                "zh": "是的，我们在网络内！请问是约年度体检还是生病看诊？",
+                "ko": "네, 인네트워크 맞아요! 연례 정기검진이신가요, 아니면 아파서 오시는 진료인가요?"
+              }
+            },
+            {
+              "id": "l69-c1-t3",
+              "who": "Kenji",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "An earache - any sick-visit or telehealth openings today or tomorrow?",
+              "spokenText": "An earache, do you have any sick-visit or telehealth openings today or tomorrow?",
+              "highlights": [
+                "telehealth"
+              ],
+              "meaning": {
+                "en": "An earache - any sick-visit or telehealth openings today or tomorrow?",
+                "ja": "耳が痛くて、今日か明日に体調不良枠かオンライン診療の空きはありますか？",
+                "ne": "कान दुखेर हो - आज वा भोलि सिक-भिजिट वा टेलिहेल्थको खाली समय छ?",
+                "zh": "耳朵疼 - 请问今天或明天有生病看诊或远程视频问诊的空位吗？",
+                "ko": "귀가 아파서요. 오늘이나 내일 아픈 진료나 비대면 진료 자리가 있을까요?"
+              }
+            },
+            {
+              "id": "l69-c1-t4",
+              "who": "Scheduler",
+              "avatar": "maya",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Tomorrow at 10:30 works! Your copay at check-in is $30.",
+              "spokenText": "Tomorrow at ten thirty works! Your copay at check-in is thirty dollars.",
+              "highlights": [
+                "copay"
+              ],
+              "meaning": {
+                "en": "Tomorrow at 10:30 works! Your copay at check-in is $30.",
+                "ja": "明日の10時半が空いていますよ！受付時のお支払い（copay）は30ドルです。",
+                "ne": "भोलि १०:३० मा मिल्छ! चेक-इन गर्दा तपाईंको को-पे ३० डलर लाग्छ।",
+                "zh": "明天10点半可以！您签到时的挂号自付额是30美元。",
+                "ko": "내일 10시 30분 자리 있어요! 접수하실 때 본인부담금(copay)은 30달러입니다."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Specialist Referrals, Deductibles & Rescheduling",
+        "ja": "専門医の紹介状・免責額の確認・予約の日程変更",
+        "ne": "स्पेसलिस्ट रेफरल, डिडक्टिबल खर्च र समय सार्ने तरिका",
+        "zh": "专科转诊规定、免赔额费用与提前改期",
+        "ko": "전문의 의뢰서 규정, 디덕터블 비용과 예약 변경"
+      },
+      "shortTitle": {
+        "en": "Referrals & Deductibles",
+        "ja": "紹介状と自己負担額",
+        "ne": "रेफरल र डिडक्टिबल",
+        "zh": "转诊信与免赔额",
+        "ko": "의뢰서와 디덕터블"
+      },
+      "lead": {
+        "en": "Check whether a specialist needs a primary care referral, ask upfront about deductible costs, and reschedule early to skip cancel fees.",
+        "ja": "専門医の予約に紹介状が要るか聞き、免責額に達する前の費用目安を確認し、キャンセル料がかからないうちに日程変更しましょう。",
+        "ne": "स्पेसलिस्ट भेट्न रेफरल चाहिन्छ कि बुझ्नुहोस्, डिडक्टिबल पूरा नहुँदा कति खर्च लाग्छ सोध्नुहोस् र शुल्क नलाग्ने गरी समय सार्नुहोस्।",
+        "zh": "问清看专科是否需要转诊信，提前核实免赔额未满时的自付费用，并早些改期避开取消费。",
+        "ko": "전문의 예약에 의뢰서가 필요한지 확인하고, 디덕터블 충족 전 예상 비용 질문과 취소 수수료 없는 일정 변경을 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "doctor-clinic",
+      "phraseSceneCaption": {
+        "en": "Checking at the dermatology desk whether your PPO plan lets you book without a referral.",
+        "ja": "皮膚科の受付で、紹介状なしで直接予約できるかや自己負担額の目安を確認する場面です。",
+        "ne": "छाला क्लिनिकमा रेफरलबिना सिधै बुक गर्न मिल्छ कि र कति खर्च पर्छ भनी बुझ्दै।",
+        "zh": "在皮肤科前台确认 PPO 计划无需转诊信即可预约，并询问自付费用。",
+        "ko": "피부과 창구에서 PPO 플랜으로 의뢰서 없이 바로 예약되는지와 예상 부담금을 묻는 장면이에요."
+      },
+      "phraseSeed": 693,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l69-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l69-cl-5",
+              "situation": {
+                "en": "Checking whether a specialist needs a referral",
+                "ja": "専門医の予約に紹介状が必要か確認する",
+                "ne": "स्पेसलिस्ट भेट्न रेफरल चाहिन्छ कि बुझ्दा",
+                "zh": "确认看专科医生是否需要转诊信",
+                "ko": "전문의 예약 시 의뢰서 필요 여부 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "이렇게 물어보세요"
+              },
+              "replyRole": {
+                "en": "Specialist desk",
+                "ja": "専門医の受付",
+                "ne": "स्पेसलिस्ट डेस्क",
+                "zh": "专科前台",
+                "ko": "전문의 창구"
+              },
+              "prompts": [
+                {
+                  "id": "l69-p-7",
+                  "en": "Do I need a referral, or can I book directly?",
+                  "spokenText": "Do I need a referral, or can I book directly?",
+                  "tag": {
+                    "en": "Ask rule",
+                    "ja": "要否を確認",
+                    "ne": "नियम सोध्ने",
+                    "zh": "问规定",
+                    "ko": "필요 여부"
+                  },
+                  "meaning": {
+                    "en": "Checking whether a specialist needs a referral",
+                    "ja": "紹介状は必要ですか？それとも直接予約できますか？",
+                    "ne": "रेफरल चाहिन्छ कि म सिधै बुक गर्न सक्छु?",
+                    "zh": "需要转诊信吗，还是我可以直接预约？",
+                    "ko": "진료 의뢰서가 필요한가요, 아니면 바로 예약할 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l69-r-9",
+                  "en": "With Blue Cross PPO, you can book directly with no referral!",
+                  "spokenText": "With Blue Cross P P O, you can book directly with no referral!",
+                  "meaning": {
+                    "en": "Checking whether a specialist needs a referral",
+                    "ja": "ブルークロスのPPOなら、紹介状なしでそのまま予約できますよ！",
+                    "ne": "ब्लू क्रस PPO भए रेफरलबिनै सिधै बुक गर्न मिल्छ!",
+                    "zh": "Blue Cross PPO 不需要转诊信，可以直接约！",
+                    "ko": "블루크로스 PPO시면 의뢰서 없이 바로 예약하실 수 있어요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "PPO plans usually let you book specialists directly, while HMO plans require a primary care referral first.",
+                "ja": "PPOプランなら直接予約できることが多く、HMOプランはかかりつけ医の紹介状が先に必要です。",
+                "ne": "PPO प्लानमा सिधै देखाउन मिल्छ भने HMO मा प्राइमरी केयर डक्टरको रेफरल चाहिन्छ।",
+                "zh": "PPO 计划通常可直接约专科，而 HMO 计划必须先请家庭医生开转诊信。",
+                "ko": "PPO 보험은 보통 바로 예약되지만, HMO 보험은 주치의 의뢰서를 먼저 받아야 해요."
+              }
+            },
+            {
+              "id": "l69-cl-5b",
+              "situation": {
+                "en": "Asking your primary care office to send a referral",
+                "ja": "かかりつけ医の受付に紹介状の送信を頼む",
+                "ne": "प्राइमरी केयर अफिसलाई रेफरल पठाइदिन अनुरोध गर्दा",
+                "zh": "请家庭医生诊所发送转诊信",
+                "ko": "주치의 병원에 진료 의뢰서 전송 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの依頼",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你请求",
+                "ko": "전송 요청하기"
+              },
+              "replyRole": {
+                "en": "Primary care desk",
+                "ja": "かかりつけ医の受付",
+                "ne": "प्राइमरी केयर डेस्क",
+                "zh": "全科前台",
+                "ko": "주치의 창구"
+              },
+              "prompts": [
+                {
+                  "id": "l69-p-8",
+                  "en": "Could my primary care doctor send a referral over to dermatology?",
+                  "spokenText": "Could my primary care doctor send a referral over to dermatology?",
+                  "tag": {
+                    "en": "Send referral",
+                    "ja": "送信依頼",
+                    "ne": "रेफरल पठाउन",
+                    "zh": "请发转诊",
+                    "ko": "전송 요청"
+                  },
+                  "meaning": {
+                    "en": "Asking your primary care office to send a referral",
+                    "ja": "かかりつけの先生から皮膚科へ紹介状を送っていただけますか？",
+                    "ne": "मेरो प्राइमरी केयर डक्टरबाट छाला रोग विभागमा रेफरल पठाइदिन मिल्छ?",
+                    "zh": "能请我的家庭医生发一份转诊信去皮肤科吗？",
+                    "ko": "제 주치의 선생님께 피부과로 진료 의뢰서를 보내 달라고 부탁드릴 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l69-r-10",
+                  "en": "Sure, give us the clinic name and we'll e-send the referral today.",
+                  "spokenText": "Sure, give us the clinic name and we'll e-send the referral today.",
+                  "meaning": {
+                    "en": "Asking your primary care office to send a referral",
+                    "ja": "もちろんです。クリニック名を教えていただければ今日中に電子送信しますね。",
+                    "ne": "हुन्छ, क्लिनिकको नाम भन्नुस् न, हामी आजै अनलाइन रेफरल पठाइदिन्छौँ।",
+                    "zh": "没问题，告诉我们诊所名称，今天就能电子发过去。",
+                    "ko": "네, 병원 이름을 알려 주시면 오늘 안으로 전자 전송해 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Have the specialist clinic's name and fax or e-referral info handy so your primary care desk can send it the same day.",
+                "ja": "紹介先のクリニック名や送信先情報を手元に控えておくと、かかりつけ医の受付が当日中に送ってくれます。",
+                "ne": "स्पेसलिस्ट क्लिनिकको नाम र पठाउने ठेगाना साथमा राख्दा प्राइमरी केयर डेस्कले सोही दिन पठाइदिन सक्छ।",
+                "zh": "手边备好专科诊所名称和接收信息，全科前台当天就能把电子转诊信发过去。",
+                "ko": "전문의 병원 이름과 수신 정보를 미리 준비해 두면 주치의 병원에서 당일에 바로 보내 줄 수 있어요."
+              }
+            },
+            {
+              "id": "l69-cl-6",
+              "situation": {
+                "en": "Asking about deductible & out-of-pocket costs upfront",
+                "ja": "免責額未達成時の自己負担額を事前に聞く",
+                "ne": "डिडक्टिबल पूरा नहुँदा कति खर्च लाग्छ भनी पहिल्यै सोध्दा",
+                "zh": "提前询问免赔额未满时的自付费用",
+                "ko": "디덕터블 충족 전 예상 본인 부담금 미리 물어보기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "비용 물어보기"
+              },
+              "replyRole": {
+                "en": "Desk replies",
+                "ja": "受付の回答",
+                "ne": "डेस्कको जवाफ",
+                "zh": "前台回答",
+                "ko": "안내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l69-p-9",
+                  "en": "Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?",
+                  "spokenText": "Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?",
+                  "meaning": {
+                    "en": "Asking about deductible & out-of-pocket costs upfront",
+                    "ja": "年間免責額（deductible）にまだ達していない場合、自己負担はだいたいどのくらいになりますか？",
+                    "ne": "मेरो डिडक्टिबल अझै पूरा नभएको भए मेरो गोजीबाट अन्दाजी कति खर्च लाग्ला?",
+                    "zh": "如果我的年度免赔额还没刷满，大概需要自付多少？",
+                    "ko": "아직 연간 디덕터블을 다 못 채웠으면 제 부담금이 대략 얼마쯤 나올까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l69-r-11",
+                  "en": "About $135 at the contracted rate.",
+                  "spokenText": "About one hundred thirty-five dollars at the contracted rate.",
+                  "meaning": {
+                    "en": "Asking about deductible & out-of-pocket costs upfront",
+                    "ja": "保険の提携割引レートで約135ドルになります。",
+                    "ne": "सम्झौताको छुट दरमा करिब १३५ डलर पर्छ।",
+                    "zh": "按保险签约折扣价大约135美元。",
+                    "ko": "보험 할인 수가로 약 135달러예요."
+                  }
+                },
+                {
+                  "id": "l69-r-12",
+                  "en": "Just your $40 specialist copay unless you need bloodwork.",
+                  "spokenText": "Just your forty-dollar specialist copay unless you need bloodwork.",
+                  "meaning": {
+                    "en": "Asking about deductible & out-of-pocket costs upfront",
+                    "ja": "血液検査がなければ、専門医の窓口負担40ドルだけです。",
+                    "ne": "रगत जाँच गर्न नपरे खाली स्पेसलिस्ट को-पे ४० डलर मात्र लाग्छ।",
+                    "zh": "如果不做抽血化验，只需付40美元的专科挂号自付额。",
+                    "ko": "혈액 검사가 추가되지 않는 한 전문의 코페이 40달러만 내시면 돼요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Checking your out-of-pocket rate upfront helps you budget before labs or procedures happen.",
+                "ja": "検査や処置を受ける前に費用の目安を聞いておくと、安心して予算を組めます。",
+                "ne": "जाँच वा उपचार अघि नै कति खर्च पर्छ भनेर सोध्दा बजेट मिलाउन सजिलो हुन्छ।",
+                "zh": "做化验或治疗前先问清估算费用，心里更有底。",
+                "ko": "검사나 처치 전에 대략적인 비용을 먼저 물어보면 예산을 세우기 쉬워요."
+              }
+            },
+            {
+              "id": "l69-cl-7",
+              "situation": {
+                "en": "Rescheduling more than 24 hours ahead to skip a cancel fee",
+                "ja": "24時間以上前に予約変更してキャンセル料を回避する",
+                "ne": "रद्द शुल्क नलाग्ने गरी २४ घण्टाअगावै समय सार्दा",
+                "zh": "提前24小时以上改期以避开取消费",
+                "ko": "취소 수수료 없이 24시간 이전에 예약 변경하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You call",
+                "ja": "あなたの連絡",
+                "ne": "तपाईंको फोन",
+                "zh": "你致电",
+                "ko": "예약 변경 연락"
+              },
+              "replyRole": {
+                "en": "Scheduler replies",
+                "ja": "受付の返事",
+                "ne": "रिसेप्सनको जवाफ",
+                "zh": "预约员回应",
+                "ko": "담당자 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l69-p-10",
+                  "en": "I need to reschedule Thursday's appointment - calling over 24 hours ahead.",
+                  "spokenText": "I need to reschedule Thursday's appointment, calling over twenty-four hours ahead.",
+                  "meaning": {
+                    "en": "Rescheduling more than 24 hours ahead to skip a cancel fee",
+                    "ja": "木曜の予約を変更したいのですが、24時間以上前のご連絡です。",
+                    "ne": "बिहीबारको अपोइन्टमेन्ट सार्नु थियो - २४ घण्टाभन्दा अगाडि नै फोन गर्दैछु।",
+                    "zh": "我想改一下周四的预约，现在提前超过24小时跟您联系。",
+                    "ko": "목요일 예약을 변경하려고요. 24시간 이상 여유 두고 미리 연락드립니다."
+                  }
+                },
+                {
+                  "id": "l69-p-11",
+                  "en": "What's your next available opening next week?",
+                  "spokenText": "What's your next available opening next week?",
+                  "meaning": {
+                    "en": "Rescheduling more than 24 hours ahead to skip a cancel fee",
+                    "ja": "来週で一番早く空いている日時はいつですか？",
+                    "ne": "अर्को हप्ता खाली रहेको सबैभन्दा छिटो समय कुन होला?",
+                    "zh": "请问下周最早有空的时间段是什么时候？",
+                    "ko": "다음 주에 예약 가능한 가장 빠른 자리가 언제인가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l69-r-13",
+                  "en": "No cancel fee at all! How does next Tuesday at 2 PM work?",
+                  "spokenText": "No cancel fee at all! How does next Tuesday at two P M work?",
+                  "meaning": {
+                    "en": "Rescheduling more than 24 hours ahead to skip a cancel fee",
+                    "ja": "キャンセル料はかかりませんよ！来週火曜の午後2時はいかがですか？",
+                    "ne": "रद्द शुल्क लाग्दैन! अर्को मंगलबार दिउँसो २ बजे कस्तो हुन्छ?",
+                    "zh": "完全没有取消费！下周二下午两点方便吗？",
+                    "ko": "취소 수수료 전혀 없어요! 다음 주 화요일 오후 2시는 어떠세요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Mentioning you're outside the 24-hour window prevents $50 to $100 late-cancel fees.",
+                "ja": "24時間以上前の連絡であることを一言添えると、直前キャンセル料をしっかり防げます。",
+                "ne": "२४ घण्टाभन्दा अगाडि नै फोन गरेको कुरा खुलाउँदा लेट-क्यान्सिल शुल्क लाग्दैन।",
+                "zh": "顺口提一句提前超过24小时，能稳稳免掉50到100美元的临时取消费。",
+                "ko": "24시간 이상 여유 두고 연락했다고 밝혀 두면 취소 수수료를 깔끔히 피할 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l69-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Follow-Up Call: Booking Dermatology & Checking Deductible Cost",
+            "ja": "次の予約：皮膚科の直接予約と免責額の確認",
+            "ne": "दोस्रो कल: छाला क्लिनिक बुकिङ र डिडक्टिबल खर्च सोध्दा",
+            "zh": "后续预约：直接约皮肤科并核实免赔额自付价",
+            "ko": "후속 전화: 피부과 바로 예약하며 디덕터블 비용 확인하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "One week later after his checkup. Dr. Patel suggested a quick skin check, so Kenji calls a dermatology clinic to ask whether he needs a referral under his PPO plan and check his deductible rate.",
+            "ja": "診察から1週間後。パテル先生に勧められた皮膚のチェックを受けるため、ケンジは皮膚科に電話してPPOプランで紹介状が要るかと免責額未達成時の費用を確認します。",
+            "ne": "जाँचको एक हप्तापछि। डा. पटेलले छालाको जाँच गराउन सल्लाह दिएपछि केन्जीले PPO प्लानमा रेफरल चाहिन्छ कि र डिडक्टिबल पूरा नहुँदा कति खर्च लाग्छ भनी छाला क्लिनिकमा फोन गर्छन्।",
+            "zh": "一周后的复诊之后。Patel 医生建议顺便做个皮肤检查，于是健司致电皮肤科诊所，询问 PPO 计划是否需要转诊信以及免赔额未满时的预估费用。",
+            "ko": "진료 일주일 뒤. 파텔 선생님이 피부 검진을 권해 주셔서, 켄지는 피부과 병원에 전화해 PPO 플랜으로 의뢰서가 필요한지와 디덕터블 충족 전 예상 비용을 물어봅니다."
+          },
+          "turns": [
+            {
+              "id": "l69-c2-t1",
+              "who": "Kenji",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi! Do I need a referral, or can I book directly?",
+              "spokenText": "Hi! Do I need a referral, or can I book directly?",
+              "highlights": [
+                "Do I need a referral, or can I book directly?"
+              ],
+              "meaning": {
+                "en": "Hi! Do I need a referral, or can I book directly?",
+                "ja": "こんにちは！受診には紹介状が必要ですか、それとも直接予約できますか？",
+                "ne": "नमस्ते! देखाउन रेफरल चाहिन्छ कि सिधै बुक गर्न मिल्छ?",
+                "zh": "您好！看诊需要转诊信吗，还是可以直接预约？",
+                "ko": "안녕하세요! 의뢰서가 필요한가요, 아니면 바로 예약할 수 있나요?"
+              }
+            },
+            {
+              "id": "l69-c2-t2",
+              "who": "Clinic Desk",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "With Blue Cross PPO, you can book directly with no referral!",
+              "spokenText": "With Blue Cross P P O, you can book directly with no referral!",
+              "highlights": [
+                "referral"
+              ],
+              "meaning": {
+                "en": "With Blue Cross PPO, you can book directly with no referral!",
+                "ja": "ブルークロスのPPOなら、紹介状なしでそのまま予約できますよ！",
+                "ne": "ब्लू क्रस PPO भए रेफरलबिनै सिधै बुक गर्न मिल्छ!",
+                "zh": "Blue Cross PPO 不需要转诊信，可以直接约！",
+                "ko": "블루크로스 PPO시면 의뢰서 없이 바로 예약하실 수 있어요!"
+              }
+            },
+            {
+              "id": "l69-c2-t3",
+              "who": "Kenji",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Awesome. What's my cost if I haven't met my deductible yet?",
+              "spokenText": "Awesome. What's my cost if I haven't met my deductible yet?",
+              "highlights": [
+                "if I haven't met my deductible yet"
+              ],
+              "meaning": {
+                "en": "Awesome. What's my cost if I haven't met my deductible yet?",
+                "ja": "よかったです。年間免責額にまだ達していない場合、いくらぐらいかかりますか？",
+                "ne": "कति राम्रो। मेरो डिडक्टिबल अझै पूरा नभएको भए कति जति खर्च पर्ला?",
+                "zh": "太好了。如果我的年度免赔额还没刷满，大概需要自付多少？",
+                "ko": "다행이네요. 아직 연간 디덕터블을 못 채웠으면 비용이 얼마쯤 나올까요?"
+              }
+            },
+            {
+              "id": "l69-c2-t4",
+              "who": "Clinic Desk",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "About $135 at the contracted rate. Let's get you on the calendar!",
+              "spokenText": "About one thirty-five at the contracted rate. Let's get you on the calendar!",
+              "highlights": [],
+              "meaning": {
+                "en": "About $135 at the contracted rate. Let's get you on the calendar!",
+                "ja": "保険の提携割引レートで約135ドルです。では日時をお取りしますね！",
+                "ne": "सम्झौताको छुट दरमा करिब १३५ डलर पर्छ। ल तपाईंको समय पक्का गरौँ है!",
+                "zh": "按保险签约折扣价大约135美元。我帮您排个时间吧！",
+                "ko": "보험 할인 수가로 약 135달러예요. 일정 잡아 드릴게요!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l69-vc-1",
+      "en": "Make sure the clinic is in-network before you book.",
+      "spokenText": "Make sure the clinic is in-network before you book.",
+      "practiceKind": "vocab",
+      "vocabWord": "in-network vs. out-of-network",
+      "vocabWordSpoken": "in network versus out of network",
+      "vocabShortGloss": {
+        "ja": "提携内・提携外",
+        "ne": "नेटवर्क भित्र/बाहिर",
+        "zh": "网络内/网络外",
+        "ko": "네트워크 내·외"
+      },
+      "vocabMeaningEn": "contracted with your insurer for lower discounted rates vs. uncontracted and much pricier",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "in-network",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Insurance & Booking",
+        "ja": "保険・予約単語",
+        "ne": "बिमा र बुकिङ शब्द",
+        "zh": "保险与预约词",
+        "ko": "보험·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: in-network vs. out-of-network",
+        "ja": "重要単語：in-network vs. out-of-network",
+        "ne": "मुख्य शब्द: in-network vs. out-of-network",
+        "zh": "核心词汇：in-network vs. out-of-network",
+        "ko": "핵심 단어: in-network vs. out-of-network"
+      },
+      "meaning": {
+        "en": "contracted with your insurer for lower discounted rates vs. uncontracted and much pricier",
+        "ja": "保険会社と提携して割引料金になる病院 ／ 非提携で高額になりやすい病院",
+        "ne": "बिमा कम्पनीसँग सम्झौता भएको सस्तो क्लिनिक / सम्झौता नभएको महँगो क्लिनिक",
+        "zh": "与保险公司签约享折扣价的网络内机构 / 未签约且费用高昂的网络外机构",
+        "ko": "보험사와 계약되어 할인 수가가 적용되는 병원 / 비계약이라 비용이 비싼 병원"
+      },
+      "scene": "doctor-clinic",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-vc-3",
+      "en": "I haven't met my deductible yet this year.",
+      "spokenText": "I haven't met my deductible yet this year.",
+      "practiceKind": "vocab",
+      "vocabWord": "deductible",
+      "vocabWordSpoken": "deductible",
+      "vocabShortGloss": {
+        "ja": "年間免責額",
+        "ne": "डिडक्टिबल रकम",
+        "zh": "年度免赔额",
+        "ko": "디덕터블(공제액)"
+      },
+      "vocabMeaningEn": "annual amount you pay out of pocket before insurance starts sharing most bills",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "deductible",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Insurance & Booking",
+        "ja": "保険・予約単語",
+        "ne": "बिमा र बुकिङ शब्द",
+        "zh": "保险与预约词",
+        "ko": "보험·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: deductible",
+        "ja": "重要単語：deductible",
+        "ne": "मुख्य शब्द: deductible",
+        "zh": "核心词汇：deductible",
+        "ko": "핵심 단어: deductible"
+      },
+      "meaning": {
+        "en": "annual amount you pay out of pocket before insurance starts sharing most bills",
+        "ja": "保険が医療費の大部分を負担する前に、年間で自分が先に支払う基準額",
+        "ne": "बिमाले खर्च बेहोर्न थाल्नुअघि वर्षमा आफूले तिर्नुपर्ने सुरुवाती रकम",
+        "zh": "保险开始分担大部分医疗费之前，每年需先由自己付满的免赔额",
+        "ko": "보험사가 진료비를 본격 분담하기 전에 연간 본인이 먼저 채워야 하는 공제액"
+      },
+      "scene": "doctor-clinic",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-vc-2",
+      "en": "Primary care is a $25 copay on my plan.",
+      "spokenText": "Primary care is a $25 copay on my plan.",
+      "practiceKind": "vocab",
+      "vocabWord": "copay",
+      "vocabWordSpoken": "copay",
+      "vocabShortGloss": {
+        "ja": "窓口定額負担",
+        "ne": "को-पे शुल्क",
+        "zh": "挂号自付额",
+        "ko": "코페이(정액 부담)"
+      },
+      "vocabMeaningEn": "fixed flat fee (like $25 or $40) you pay right at check-in",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "copay",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Insurance & Booking",
+        "ja": "保険・予約単語",
+        "ne": "बिमा र बुकिङ शब्द",
+        "zh": "保险与预约词",
+        "ko": "보험·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: copay",
+        "ja": "重要単語：copay",
+        "ne": "मुख्य शब्द: copay",
+        "zh": "核心词汇：copay",
+        "ko": "핵심 단어: copay"
+      },
+      "meaning": {
+        "en": "fixed flat fee (like $25 or $40) you pay right at check-in",
+        "ja": "受付時に支払う定額の自己負担金（25ドルや40ドルなど）",
+        "ne": "चेक-इन गर्दा तिरिने निश्चित शुल्क (जस्तै २५ वा ४० डलर)",
+        "zh": "看诊签到时支付的固定自付费用（如25或40美元）",
+        "ko": "접수할 때 바로 내는 고정 본인 부담금 (25달러, 40달러 등)"
+      },
+      "scene": "doctor-clinic",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-vc-5",
+      "en": "Do I need a referral to see a dermatologist?",
+      "spokenText": "Do I need a referral to see a dermatologist?",
+      "practiceKind": "vocab",
+      "vocabWord": "referral",
+      "vocabWordSpoken": "referral",
+      "vocabShortGloss": {
+        "ja": "紹介状",
+        "ne": "रेफरल (सिफारिस)",
+        "zh": "转诊信",
+        "ko": "진료 의뢰서"
+      },
+      "vocabMeaningEn": "formal approval from your main doctor to visit a specialist",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "referral",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Insurance & Booking",
+        "ja": "保険・予約単語",
+        "ne": "बिमा र बुकिङ शब्द",
+        "zh": "保险与预约词",
+        "ko": "보험·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: referral",
+        "ja": "重要単語：referral",
+        "ne": "मुख्य शब्द: referral",
+        "zh": "核心词汇：referral",
+        "ko": "핵심 단어: referral"
+      },
+      "meaning": {
+        "en": "formal approval from your main doctor to visit a specialist",
+        "ja": "専門医を受診するためにかかりつけ医が出す正式な紹介状",
+        "ne": "स्पेसलिस्ट डक्टरलाई देखाउन मुख्य डक्टरले दिने औपचारिक सिफारिस",
+        "zh": "由家庭医生开具、用于预约专科医生的正式转诊许可",
+        "ko": "전문의를 만나기 위해 주치의에게 받는 공식 진료 의뢰서"
+      },
+      "scene": "doctor-clinic",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-vp-5",
+      "en": "Keep your insurance card handy when you call.",
+      "spokenText": "Keep your insurance card handy when you call.",
+      "practiceKind": "vocab",
+      "vocabWord": "insurance card",
+      "vocabWordSpoken": "insurance card",
+      "vocabShortGloss": {
+        "ja": "保険証",
+        "ne": "बिमा कार्ड",
+        "zh": "医疗保险卡",
+        "ko": "건강보험 카드"
+      },
+      "vocabMeaningEn": "your plan card showing your member ID and group number for clinic check-in",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "insurance card",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Insurance & Booking",
+        "ja": "保険・予約単語",
+        "ne": "बिमा र बुकिङ शब्द",
+        "zh": "保险与预约词",
+        "ko": "보험·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: insurance card",
+        "ja": "重要単語：insurance card",
+        "ne": "मुख्य शब्द: insurance card",
+        "zh": "核心词汇：insurance card",
+        "ko": "핵심 단어: insurance card"
+      },
+      "meaning": {
+        "en": "your plan card showing your member ID and group number for clinic check-in",
+        "ja": "会員番号やグループ番号が書かれた保険証カード",
+        "ne": "सदस्य आईडी र ग्रुप नम्बर भएको तपाईंको स्वास्थ्य बिमा कार्ड",
+        "zh": "印有保险会员号和团体号、看诊签到时核验的医保卡",
+        "ko": "회원 번호와 그룹 번호가 적혀 있어 병원 접수 시 제출하는 보험 카드"
+      },
+      "scene": "doctor-clinic",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-vc-4",
+      "en": "I'm looking for a new primary care doctor.",
+      "spokenText": "I'm looking for a new primary care doctor.",
+      "practiceKind": "vocab",
+      "vocabWord": "primary care",
+      "vocabWordSpoken": "primary care",
+      "vocabShortGloss": {
+        "ja": "かかりつけ医療",
+        "ne": "प्राइमरी केयर",
+        "zh": "家庭全科",
+        "ko": "주치의 진료"
+      },
+      "vocabMeaningEn": "your main everyday clinic or doctor (PCP) for checkups and general health",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "primary care",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Insurance & Booking",
+        "ja": "保険・予約単語",
+        "ne": "बिमा र बुकिङ शब्द",
+        "zh": "保险与预约词",
+        "ko": "보험·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: primary care",
+        "ja": "重要単語：primary care",
+        "ne": "मुख्य शब्द: primary care",
+        "zh": "核心词汇：primary care",
+        "ko": "핵심 단어: primary care"
+      },
+      "meaning": {
+        "en": "your main everyday clinic or doctor (PCP) for checkups and general health",
+        "ja": "定期健診や日常的な体調不良を最初に診てもらうかかりつけ医（PCP）",
+        "ne": "नियमित जाँच र सामान्य स्वास्थ्य समस्या हेर्ने मुख्य डक्टर वा क्लिनिक",
+        "zh": "负责日常健康、感冒看诊和年度体检的主治家庭医生（PCP）",
+        "ko": "정기 검진과 평소 건강 관리를 가장 먼저 맡는 기본 주치의(PCP)"
+      },
+      "scene": "doctor-clinic",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-vp-7",
+      "en": "I'd be a new patient at your clinic.",
+      "spokenText": "I'd be a new patient at your clinic.",
+      "practiceKind": "vocab",
+      "vocabWord": "new patient",
+      "vocabWordSpoken": "new patient",
+      "vocabShortGloss": {
+        "ja": "初診患者",
+        "ne": "नयाँ बिरामी",
+        "zh": "初诊新患者",
+        "ko": "초진 환자"
+      },
+      "vocabMeaningEn": "someone visiting a clinic or doctor for the first time (usually needs a longer slot)",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "new patient",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Insurance & Booking",
+        "ja": "保険・予約単語",
+        "ne": "बिमा र बुकिङ शब्द",
+        "zh": "保险与预约词",
+        "ko": "보험·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: new patient",
+        "ja": "重要単語：new patient",
+        "ne": "मुख्य शब्द: new patient",
+        "zh": "核心词汇：new patient",
+        "ko": "핵심 단어: new patient"
+      },
+      "meaning": {
+        "en": "someone visiting a clinic or doctor for the first time (usually needs a longer slot)",
+        "ja": "そのクリニックを初めて受診する患者（初回は長めの枠が必要になることが多い）",
+        "ne": "कुनै क्लिनिक वा डक्टरकहाँ पहिलो पटक जाँदै गरेको बिरामी",
+        "zh": "首次在该诊所或找该医生就诊的患者（通常需预留更长时间）",
+        "ko": "해당 병원이나 의사를 처음 방문하는 환자 (보통 긴 진료 시간이 배정됨)"
+      },
+      "scene": "doctor-clinic",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-vp-8",
+      "en": "I'd like to schedule an annual checkup.",
+      "spokenText": "I'd like to schedule an annual checkup.",
+      "practiceKind": "vocab",
+      "vocabWord": "annual checkup",
+      "vocabWordSpoken": "annual checkup",
+      "vocabShortGloss": {
+        "ja": "年1回の健診",
+        "ne": "वार्षिक जाँच",
+        "zh": "年度体检",
+        "ko": "연례 정기검진"
+      },
+      "vocabMeaningEn": "a routine yearly preventive physical exam, usually fully covered by insurance",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "annual checkup",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Insurance & Booking",
+        "ja": "保険・予約単語",
+        "ne": "बिमा र बुकिङ शब्द",
+        "zh": "保险与预约词",
+        "ko": "보험·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: annual checkup",
+        "ja": "重要単語：annual checkup",
+        "ne": "मुख्य शब्द: annual checkup",
+        "zh": "核心词汇：annual checkup",
+        "ko": "핵심 단어: annual checkup"
+      },
+      "meaning": {
+        "en": "a routine yearly preventive physical exam, usually fully covered by insurance",
+        "ja": "年に一度の予防的な健康診断（多くは保険で全額カバーされる）",
+        "ne": "वर्षमा एकपटक गरिने नियमित स्वास्थ्य जाँच",
+        "zh": "每年一次的常规预防性体检（多数保险可全额报销）",
+        "ko": "매년 한 번 받는 예방 목적의 정기 건강검진"
+      },
+      "scene": "doctor-clinic",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-vp-9",
+      "en": "Can we do a quick telehealth visit today?",
+      "spokenText": "Can we do a quick telehealth visit today?",
+      "practiceKind": "vocab",
+      "vocabWord": "telehealth",
+      "vocabWordSpoken": "telehealth",
+      "vocabShortGloss": {
+        "ja": "オンライン診療",
+        "ne": "भिडियो जाँच",
+        "zh": "远程视频看诊",
+        "ko": "비대면 진료"
+      },
+      "vocabMeaningEn": "a video or phone doctor visit from home for quick consults or refills",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "telehealth",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Insurance & Booking",
+        "ja": "保険・予約単語",
+        "ne": "बिमा र बुकिङ शब्द",
+        "zh": "保险与预约词",
+        "ko": "보험·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: telehealth",
+        "ja": "重要単語：telehealth",
+        "ne": "मुख्य शब्द: telehealth",
+        "zh": "核心词汇：telehealth",
+        "ko": "핵심 단어: telehealth"
+      },
+      "meaning": {
+        "en": "a video or phone doctor visit from home for quick consults or refills",
+        "ja": "自宅からビデオ通話や電話で受けるオンライン診察",
+        "ne": "घरबाटै भिडियो वा फोनमा डक्टरसँग गरिने जाँच",
+        "zh": "在家通过视频或电话进行的远程医生看诊",
+        "ko": "집에서 화상이나 전화로 받는 비대면 진료"
+      },
+      "scene": "doctor-clinic",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-vp-10",
+      "en": "Could you put me on the cancellation waitlist?",
+      "spokenText": "Could you put me on the cancellation waitlist?",
+      "practiceKind": "vocab",
+      "vocabWord": "waitlist",
+      "vocabWordSpoken": "waitlist",
+      "vocabShortGloss": {
+        "ja": "キャンセル待ち",
+        "ne": "वेटलिस्ट (प्रतीक्षा सूची)",
+        "zh": "候补名单",
+        "ko": "대기자 명단"
+      },
+      "vocabMeaningEn": "a clinic list that alerts you if another patient cancels and opens an earlier slot",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "waitlist",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Insurance & Booking",
+        "ja": "保険・予約単語",
+        "ne": "बिमा र बुकिङ शब्द",
+        "zh": "保险与预约词",
+        "ko": "보험·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: waitlist",
+        "ja": "重要単語：waitlist",
+        "ne": "मुख्य शब्द: waitlist",
+        "zh": "核心词汇：waitlist",
+        "ko": "핵심 단어: waitlist"
+      },
+      "meaning": {
+        "en": "a clinic list that alerts you if another patient cancels and opens an earlier slot",
+        "ja": "他の人がキャンセルした際に早い予約枠を案内してもらえる待機リスト",
+        "ne": "कसैले समय रद्द गर्दा अघिल्लो खाली पालो पाउन नाम टिपाइने सूची",
+        "zh": "一旦有人取消预约便通知你递补更早号源的候补名单",
+        "ko": "다른 환자가 예약을 취소하면 더 빠른 시간으로 당겨 안내받는 대기 명단"
+      },
+      "scene": "doctor-clinic",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-vp-11",
+      "en": "Reschedule early so you don't pay a cancel fee.",
+      "spokenText": "Reschedule early so you don't pay a cancel fee.",
+      "practiceKind": "vocab",
+      "vocabWord": "cancel fee",
+      "vocabWordSpoken": "cancel fee",
+      "vocabShortGloss": {
+        "ja": "キャンセル料",
+        "ne": "रद्द शुल्क",
+        "zh": "临时取消费",
+        "ko": "취소 수수료"
+      },
+      "vocabMeaningEn": "a penalty charge (often $50-$100) if you cancel less than 24 hours before a visit",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "cancel fee",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Insurance & Booking",
+        "ja": "保険・予約単語",
+        "ne": "बिमा र बुकिङ शब्द",
+        "zh": "保险与预约词",
+        "ko": "보험·예약 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: cancel fee",
+        "ja": "重要単語：cancel fee",
+        "ne": "मुख्य शब्द: cancel fee",
+        "zh": "核心词汇：cancel fee",
+        "ko": "핵심 단어: cancel fee"
+      },
+      "meaning": {
+        "en": "a penalty charge (often $50-$100) if you cancel less than 24 hours before a visit",
+        "ja": "予約の24時間以内でのキャンセル・無断欠席にかかるペナルティ料金",
+        "ne": "२४ घण्टाभित्र अपोइन्टमेन्ट रद्द गर्दा वा नजाँदा लाग्ने जरिवाना शुल्क",
+        "zh": "在预约前24小时内临时取消或爽约时收取的罚金",
+        "ko": "진료 24시간 이내에 취소하거나 노쇼할 때 부과되는 위약금"
+      },
+      "scene": "doctor-clinic",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-p-1",
+      "en": "Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?",
+      "spokenText": "Hi! Before I book, could I double-check that Doctor Patel is in-network with Aetna?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes, we're in-network! Have you been seen here before, or would you be a new patient?",
+        "spokenText": "Yes, we're in-network! Have you been seen here before, or would you be a new patient?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "Verifying in-network status & new-patient openings - Asking specifically whether a doctor is in-network is much safer than 'Do you take Aetna?', since out-of-network clinics can still take your card and leave you with a huge bill.",
+        "ja": "ネットワーク内かと新規患者の受付を確認する（「Aetnaは使えますか？」だと提携外でも「使えます」と答えられることがあるため、必ず「in-networkか」を確認しましょう。）",
+        "ne": "इन-नेटवर्क र नयाँ बिरामीको पालो सोध्दा ('Aetna चल्छ?' मात्र सोध्दा आउट-अफ-नेटवर्क क्लिनिकले पनि कार्ड लिन्छ, त्यसैले इन-नेटवर्क नै तोकेर सोध्नु सुरक्षित हुन्छ।)",
+        "zh": "核实是否在保险网络内及是否接收新患者（比起只问 'Do you take Aetna?'，明确确认是否在 in-network 安全得多，免得网络外诊所照收卡却让你自付高额账单。）",
+        "ko": "인네트워크 여부와 초진 접수 가능 여부 확인하기 (단순히 'Aetna 받나요?'라고 물으면 비계약 병원도 받는다고 할 수 있으니 반드시 'in-network'인지 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Verifying in-network status & new-patient openings",
+        "ja": "こんにちは！予約の前に、パテル先生がAetnaのネットワーク内か念のため確認できますか？",
+        "ne": "नमस्ते! बुक गर्नुअघि डा. पटेल Aetna को इन-नेटवर्कमा हुनुहुन्छ कि भनी पक्का गर्न मिल्छ?",
+        "zh": "您好！预约之前，我能先确认一下 Patel 医生是在 Aetna 保险网络内吗？",
+        "ko": "안녕하세요! 예약하기 전에 파텔 선생님이 Aetna 인네트워크 소속인지 한 번 더 확인할 수 있을까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 80,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l69-p-2",
+      "en": "Are you currently accepting new patients?",
+      "spokenText": "Are you currently accepting new patients?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes, we're in-network! Have you been seen here before, or would you be a new patient?",
+        "spokenText": "Yes, we're in-network! Have you been seen here before, or would you be a new patient?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "Verifying in-network status & new-patient openings - Asking specifically whether a doctor is in-network is much safer than 'Do you take Aetna?', since out-of-network clinics can still take your card and leave you with a huge bill.",
+        "ja": "ネットワーク内かと新規患者の受付を確認する（「Aetnaは使えますか？」だと提携外でも「使えます」と答えられることがあるため、必ず「in-networkか」を確認しましょう。）",
+        "ne": "इन-नेटवर्क र नयाँ बिरामीको पालो सोध्दा ('Aetna चल्छ?' मात्र सोध्दा आउट-अफ-नेटवर्क क्लिनिकले पनि कार्ड लिन्छ, त्यसैले इन-नेटवर्क नै तोकेर सोध्नु सुरक्षित हुन्छ।)",
+        "zh": "核实是否在保险网络内及是否接收新患者（比起只问 'Do you take Aetna?'，明确确认是否在 in-network 安全得多，免得网络外诊所照收卡却让你自付高额账单。）",
+        "ko": "인네트워크 여부와 초진 접수 가능 여부 확인하기 (단순히 'Aetna 받나요?'라고 물으면 비계약 병원도 받는다고 할 수 있으니 반드시 'in-network'인지 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Verifying in-network status & new-patient openings",
+        "ja": "現在、初診の患者も受け付けていますか？",
+        "ne": "अहिले तपाईंहरूले नयाँ बिरामी लिइरहनुभएको छ?",
+        "zh": "请问你们目前接收新患者吗？",
+        "ko": "지금 신규 환자도 받고 계신가요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 81,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l69-r-1-chunk1",
+      "en": "Yes, we're in-network!",
+      "spokenText": "Yes, we're in-network!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?\" (Asking specifically whether a doctor is in-network is much safer than 'Do you take Aetna?', since out-of-network clinics can still take your card and leave you with a huge bill.)",
+        "ja": "「Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?」と言われたときの返事（「Aetnaは使えますか？」だと提携外でも「使えます」と答えられることがあるため、必ず「in-networkか」を確認しましょう。）",
+        "ne": "\"Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?\" भन्दा फर्काउने जवाफ ('Aetna चल्छ?' मात्र सोध्दा आउट-अफ-नेटवर्क क्लिनिकले पनि कार्ड लिन्छ, त्यसैले इन-नेटवर्क नै तोकेर सोध्नु सुरक्षित हुन्छ।)",
+        "zh": "当对方说“Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?”时的回应（比起只问 'Do you take Aetna?'，明确确认是否在 in-network 安全得多，免得网络外诊所照收卡却让你自付高额账单。）",
+        "ko": "\"Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?\"라고 말을 걸어왔을 때의 대답 (단순히 'Aetna 받나요?'라고 물으면 비계약 병원도 받는다고 할 수 있으니 반드시 'in-network'인지 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Verifying in-network status & new-patient openings",
+        "ja": "はい、ネットワーク内ですよ！当院の受診は以前ありますか？それとも初診でしょうか？",
+        "ne": "हजुर, इन-नेटवर्कमै छौँ! पहिले आउनुभएको छ कि नयाँ बिरामी हुनुहुन्छ?",
+        "zh": "是的，我们在网络内！您之前来过我们诊所，还是初诊新患者？",
+        "ko": "네, 인네트워크 맞아요! 전에 오신 적 있나요, 아니면 초진이신가요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 82,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l69-r-1-chunk2",
+      "en": "Have you been seen here before, or would you be a new patient?",
+      "spokenText": "Have you been seen here before, or would you be a new patient?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?\" (Asking specifically whether a doctor is in-network is much safer than 'Do you take Aetna?', since out-of-network clinics can still take your card and leave you with a huge bill.)",
+        "ja": "「Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?」と言われたときの返事（「Aetnaは使えますか？」だと提携外でも「使えます」と答えられることがあるため、必ず「in-networkか」を確認しましょう。）",
+        "ne": "\"Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?\" भन्दा फर्काउने जवाफ ('Aetna चल्छ?' मात्र सोध्दा आउट-अफ-नेटवर्क क्लिनिकले पनि कार्ड लिन्छ, त्यसैले इन-नेटवर्क नै तोकेर सोध्नु सुरक्षित हुन्छ।)",
+        "zh": "当对方说“Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?”时的回应（比起只问 'Do you take Aetna?'，明确确认是否在 in-network 安全得多，免得网络外诊所照收卡却让你自付高额账单。）",
+        "ko": "\"Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?\"라고 말을 걸어왔을 때의 대답 (단순히 'Aetna 받나요?'라고 물으면 비계약 병원도 받는다고 할 수 있으니 반드시 'in-network'인지 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Verifying in-network status & new-patient openings",
+        "ja": "はい、ネットワーク内ですよ！当院の受診は以前ありますか？それとも初診でしょうか？",
+        "ne": "हजुर, इन-नेटवर्कमै छौँ! पहिले आउनुभएको छ कि नयाँ बिरामी हुनुहुन्छ?",
+        "zh": "是的，我们在网络内！您之前来过我们诊所，还是初诊新患者？",
+        "ko": "네, 인네트워크 맞아요! 전에 오신 적 있나요, 아니면 초진이신가요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 83,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l69-r-2",
+      "en": "Dr. Patel's panel is full, but Dr. Kim is taking new patients.",
+      "spokenText": "Doctor Patel's panel is full, but Doctor Kim is taking new patients.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?\" (Asking specifically whether a doctor is in-network is much safer than 'Do you take Aetna?', since out-of-network clinics can still take your card and leave you with a huge bill.)",
+        "ja": "「Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?」と言われたときの返事（「Aetnaは使えますか？」だと提携外でも「使えます」と答えられることがあるため、必ず「in-networkか」を確認しましょう。）",
+        "ne": "\"Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?\" भन्दा फर्काउने जवाफ ('Aetna चल्छ?' मात्र सोध्दा आउट-अफ-नेटवर्क क्लिनिकले पनि कार्ड लिन्छ, त्यसैले इन-नेटवर्क नै तोकेर सोध्नु सुरक्षित हुन्छ।)",
+        "zh": "当对方说“Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?”时的回应（比起只问 'Do you take Aetna?'，明确确认是否在 in-network 安全得多，免得网络外诊所照收卡却让你自付高额账单。）",
+        "ko": "\"Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?\"라고 말을 걸어왔을 때의 대답 (단순히 'Aetna 받나요?'라고 물으면 비계약 병원도 받는다고 할 수 있으니 반드시 'in-network'인지 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Verifying in-network status & new-patient openings",
+        "ja": "パテル先生は新規受付がいっぱいですが、キム先生なら初診を受け付けていますよ。",
+        "ne": "डा. पटेलकोमा ठाउँ भरिएको छ, तर डा. किमले नयाँ बिरामी लिइरहनुभएको छ।",
+        "zh": "Patel 医生的新患者名额满了，但 Kim 医生目前还接收新患者。",
+        "ko": "파텔 선생님은 초진 마감이지만, 김 선생님은 신규 환자를 받고 계세요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-p-3",
+      "en": "What insurance do you have, and is it a PPO or an HMO plan?",
+      "spokenText": "What insurance do you have, and is it a P P O or an H M O plan?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I'd be a new patient - I have Blue Cross PPO.",
+        "spokenText": "I'd be a new patient, I have Blue Cross P P O."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "Sharing your new-patient status, plan & insurance card ID - Having your insurance card handy lets the front desk verify your plan and copay in a single call.",
+        "ja": "初診であること・保険プラン・保険証の番号を伝える（保険証を手元に用意して会員番号をすぐ伝えられるようにしておくと、1回の電話で確認が終わります。）",
+        "ne": "नयाँ बिरामी, बिमा प्लान र बिमा कार्डको आईडी बताउँदा (बिमा कार्ड हातैमा राख्दा एउटै फोन कलमा कभरेज र को-पे पक्का हुन्छ।)",
+        "zh": "报出初诊身份、保险计划类型及医保卡会员号（手边备好医保卡，一通电话就能核清保险资格和挂号自付额。）",
+        "ko": "초진 여부, 보험 플랜 종류 및 보험 카드 번호 알려주기 (보험 카드를 미리 꺼내 두면 통화 한 번으로 보험 적용과 코페이 확인이 끝나요.)"
+      },
+      "meaning": {
+        "en": "Sharing your new-patient status, plan & insurance card ID",
+        "ja": "保険はどちらをお使いですか？PPOプランとHMOプランのどちらでしょうか？",
+        "ne": "तपाईंसँग कुन बिमा छ, अनि त्यो PPO हो कि HMO प्लान?",
+        "zh": "您用的是哪家保险？属于 PPO 还是 HMO 计划？",
+        "ko": "어떤 보험을 쓰시나요? PPO 플랜인가요, HMO 플랜인가요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-r-3",
+      "en": "I'd be a new patient - I have Blue Cross PPO.",
+      "spokenText": "I'd be a new patient, I have Blue Cross P P O.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"What insurance do you have, and is it a PPO or an HMO plan?\" (Having your insurance card handy lets the front desk verify your plan and copay in a single call.)",
+        "ja": "「What insurance do you have, and is it a PPO or an HMO plan?」と言われたときの返事（保険証を手元に用意して会員番号をすぐ伝えられるようにしておくと、1回の電話で確認が終わります。）",
+        "ne": "\"What insurance do you have, and is it a PPO or an HMO plan?\" भन्दा फर्काउने जवाफ (बिमा कार्ड हातैमा राख्दा एउटै फोन कलमा कभरेज र को-पे पक्का हुन्छ।)",
+        "zh": "当对方说“What insurance do you have, and is it a PPO or an HMO plan?”时的回应（手边备好医保卡，一通电话就能核清保险资格和挂号自付额。）",
+        "ko": "\"What insurance do you have, and is it a PPO or an HMO plan?\"라고 말을 걸어왔을 때의 대답 (보험 카드를 미리 꺼내 두면 통화 한 번으로 보험 적용과 코페이 확인이 끝나요.)"
+      },
+      "meaning": {
+        "en": "Sharing your new-patient status, plan & insurance card ID",
+        "ja": "初診になります。保険はブルークロスのPPOです。",
+        "ne": "म नयाँ बिरामी हुँ - मसँग ब्लू क्रस PPO बिमा छ।",
+        "zh": "我是初诊新患者 - 我的保险是 Blue Cross PPO。",
+        "ko": "초진 환자고요, 보험은 블루크로스 PPO입니다."
+      },
+      "scene": "doctor-clinic",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-r-4",
+      "en": "I have my insurance card right here if you need my member ID.",
+      "spokenText": "I have my insurance card right here if you need my member I D.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"What insurance do you have, and is it a PPO or an HMO plan?\" (Having your insurance card handy lets the front desk verify your plan and copay in a single call.)",
+        "ja": "「What insurance do you have, and is it a PPO or an HMO plan?」と言われたときの返事（保険証を手元に用意して会員番号をすぐ伝えられるようにしておくと、1回の電話で確認が終わります。）",
+        "ne": "\"What insurance do you have, and is it a PPO or an HMO plan?\" भन्दा फर्काउने जवाफ (बिमा कार्ड हातैमा राख्दा एउटै फोन कलमा कभरेज र को-पे पक्का हुन्छ।)",
+        "zh": "当对方说“What insurance do you have, and is it a PPO or an HMO plan?”时的回应（手边备好医保卡，一通电话就能核清保险资格和挂号自付额。）",
+        "ko": "\"What insurance do you have, and is it a PPO or an HMO plan?\"라고 말을 걸어왔을 때의 대답 (보험 카드를 미리 꺼내 두면 통화 한 번으로 보험 적용과 코페이 확인이 끝나요.)"
+      },
+      "meaning": {
+        "en": "Sharing your new-patient status, plan & insurance card ID",
+        "ja": "必要でしたら手元に保険証があるので、メンバーIDをお伝えできます。",
+        "ne": "मेरो सदस्य आईडी चाहिन्छ भने बिमा कार्ड यहीँ हातमा छ।",
+        "zh": "如果需要核对，我的医保卡就在手边，随时报会员号。",
+        "ko": "회원 번호가 필요하시면 건강보험 카드를 바로 여기 가지고 있어요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-p-4",
+      "en": "I'd like to schedule an annual checkup.",
+      "spokenText": "I'd like to schedule an annual checkup.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Tomorrow at 10:30 works! Your copay at check-in is $30.",
+        "spokenText": "Tomorrow at ten thirty works! Your copay at check-in is thirty dollars."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "Booking an annual checkup, sick visit, or telehealth - Saying 'sick visit' or asking for telehealth unlocks same-day or next-day slots that clinics hold back from routine checkups.",
+        "ja": "年1回の定期健診・体調不良枠・オンライン診療を予約する（体調不良のときは 'sick visit' や 'telehealth' を聞くと、当日・翌日の専用枠を案内してもらえます。）",
+        "ne": "वार्षिक जाँच, सिक-भिजिट वा टेलिहेल्थ बुक गर्दा (बिरामी पर्दा 'सिक-भिजिट' वा टेलिहेल्थ सोध्नुभयो भने आज वा भोलिकै छुट्टै खाली समय पाइन्छ।)",
+        "zh": "预约年度体检、生病急诊位或远程视频看诊（生病时说明要约 sick visit 或远程问诊，诊所就会调出预留的当天或次日名额。）",
+        "ko": "연례 정기검진, 아픈 진료 또는 비대면 진료 예약하기 (아플 때는 'sick visit'이나 비대면 진료를 물어야 병원이 따로 비워 둔 당일·익일 자리를 잡을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Booking an annual checkup, sick visit, or telehealth",
+        "ja": "年に一度の定期健診を予約したいのですが。",
+        "ne": "म वार्षिक नियमित स्वास्थ्य जाँचको समय लिन चाहन्छु।",
+        "zh": "我想预约一次年度体检。",
+        "ko": "연례 정기 건강검진을 예약하고 싶은데요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-p-5",
+      "en": "An earache - do you have any sick-visit or telehealth openings today or tomorrow?",
+      "spokenText": "An earache, do you have any sick-visit or telehealth openings today or tomorrow?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Tomorrow at 10:30 works! Your copay at check-in is $30.",
+        "spokenText": "Tomorrow at ten thirty works! Your copay at check-in is thirty dollars."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "Booking an annual checkup, sick visit, or telehealth - Saying 'sick visit' or asking for telehealth unlocks same-day or next-day slots that clinics hold back from routine checkups.",
+        "ja": "年1回の定期健診・体調不良枠・オンライン診療を予約する（体調不良のときは 'sick visit' や 'telehealth' を聞くと、当日・翌日の専用枠を案内してもらえます。）",
+        "ne": "वार्षिक जाँच, सिक-भिजिट वा टेलिहेल्थ बुक गर्दा (बिरामी पर्दा 'सिक-भिजिट' वा टेलिहेल्थ सोध्नुभयो भने आज वा भोलिकै छुट्टै खाली समय पाइन्छ।)",
+        "zh": "预约年度体检、生病急诊位或远程视频看诊（生病时说明要约 sick visit 或远程问诊，诊所就会调出预留的当天或次日名额。）",
+        "ko": "연례 정기검진, 아픈 진료 또는 비대면 진료 예약하기 (아플 때는 'sick visit'이나 비대면 진료를 물어야 병원이 따로 비워 둔 당일·익일 자리를 잡을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Booking an annual checkup, sick visit, or telehealth",
+        "ja": "耳が痛くて、今日か明日に体調不良枠かオンライン診療の空きはありますか？",
+        "ne": "कान दुखेर हो - आज वा भोलि सिक-भिजिट वा टेलिहेल्थको खाली समय छ?",
+        "zh": "耳朵疼 - 请问今天或明天有生病看诊或远程问诊的空位吗？",
+        "ko": "귀가 아파서요. 오늘이나 내일 아픈 진료나 비대면 진료 자리가 있을까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-r-5",
+      "en": "Tomorrow at 10:30 works! Your copay at check-in is $30.",
+      "spokenText": "Tomorrow at ten thirty works! Your copay at check-in is thirty dollars.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'd like to schedule an annual checkup.\" (Saying 'sick visit' or asking for telehealth unlocks same-day or next-day slots that clinics hold back from routine checkups.)",
+        "ja": "「I'd like to schedule an annual checkup.」と言われたときの返事（体調不良のときは 'sick visit' や 'telehealth' を聞くと、当日・翌日の専用枠を案内してもらえます。）",
+        "ne": "\"I'd like to schedule an annual checkup.\" भन्दा फर्काउने जवाफ (बिरामी पर्दा 'सिक-भिजिट' वा टेलिहेल्थ सोध्नुभयो भने आज वा भोलिकै छुट्टै खाली समय पाइन्छ।)",
+        "zh": "当对方说“I'd like to schedule an annual checkup.”时的回应（生病时说明要约 sick visit 或远程问诊，诊所就会调出预留的当天或次日名额。）",
+        "ko": "\"I'd like to schedule an annual checkup.\"라고 말을 걸어왔을 때의 대답 (아플 때는 'sick visit'이나 비대면 진료를 물어야 병원이 따로 비워 둔 당일·익일 자리를 잡을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Booking an annual checkup, sick visit, or telehealth",
+        "ja": "明日の10時半が空いていますよ！受付時のお支払い（copay）は30ドルです。",
+        "ne": "भोलि १०:३० मा मिल्छ! चेक-इन गर्दा तपाईंको को-पे ३० डलर लाग्छ।",
+        "zh": "明天10点半可以！您签到时的挂号自付额是30美元。",
+        "ko": "내일 10시 30분 자리 있어요! 접수하실 때 코페이는 30달러입니다."
+      },
+      "scene": "doctor-clinic",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-r-6",
+      "en": "Our next physical is next month, unless you want a same-day telehealth slot.",
+      "spokenText": "Our next physical is next month, unless you want a same-day telehealth slot.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"I'd like to schedule an annual checkup.\" (Saying 'sick visit' or asking for telehealth unlocks same-day or next-day slots that clinics hold back from routine checkups.)",
+        "ja": "「I'd like to schedule an annual checkup.」と言われたときの返事（体調不良のときは 'sick visit' や 'telehealth' を聞くと、当日・翌日の専用枠を案内してもらえます。）",
+        "ne": "\"I'd like to schedule an annual checkup.\" भन्दा फर्काउने जवाफ (बिरामी पर्दा 'सिक-भिजिट' वा टेलिहेल्थ सोध्नुभयो भने आज वा भोलिकै छुट्टै खाली समय पाइन्छ।)",
+        "zh": "当对方说“I'd like to schedule an annual checkup.”时的回应（生病时说明要约 sick visit 或远程问诊，诊所就会调出预留的当天或次日名额。）",
+        "ko": "\"I'd like to schedule an annual checkup.\"라고 말을 걸어왔을 때의 대답 (아플 때는 'sick visit'이나 비대면 진료를 물어야 병원이 따로 비워 둔 당일·익일 자리를 잡을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Booking an annual checkup, sick visit, or telehealth",
+        "ja": "通常の健診は来月になりますが、当日のオンライン診療枠なら空いています。",
+        "ne": "नियमित जाँच अर्को महिना मात्र खाली छ, तर आजैको टेलिहेल्थ स्लट लिन सक्नुहुन्छ।",
+        "zh": "常规体检排到下个月了，不过今天有远程视频看诊的空档。",
+        "ko": "정기 검진은 다음 달부터 가능하지만, 오늘 당일 비대면 진료 자리는 있어요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-p-6",
+      "en": "The earliest opening is three weeks out - should I book that for you?",
+      "spokenText": "The earliest opening is three weeks out, should I book that for you?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sounds good! Could you also put me on the waitlist?",
+        "spokenText": "Sounds good! Could you also put me on the waitlist?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "Joining the waitlist for an earlier opening - Patients reschedule constantly, so getting on the waitlist often moves your visit up by weeks.",
+        "ja": "予約が先のときにキャンセル待ちリストに入れてもらう（予約変更は毎日出るため、キャンセル待ちに入れておくと数週間早く診てもらえることも珍しくありません。）",
+        "ne": "छिटो पालो पाउन वेटलिस्टमा नाम टिपाउँदा (अरूले समय सारिरहने हुनाले वेटलिस्टमा बस्दा निकै छिटो पालो आउन सक्छ।)",
+        "zh": "预约时间较晚时加入候补名单（每天都有人改期取消，排进候补名单往往能提前好几周看上医生。）",
+        "ko": "더 빠른 자리가 나면 연락받도록 대기자 명단에 올리기 (예약을 바꾸는 환자가 많아 대기자 명단에 올려 두면 몇 주나 앞당겨 진료받는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Joining the waitlist for an earlier opening",
+        "ja": "最短の空きが3週間後になりますが、そちらでお取りしておきましょうか？",
+        "ne": "सबैभन्दा छिटो समय तीन हप्तापछि छ - त्यही बुक गरिदिऊँ?",
+        "zh": "最早的空位在三周后，要帮您先约上吗？",
+        "ko": "가장 빠른 자리가 3주 뒤인데, 우선 그 날짜로 잡아 드릴까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-r-7",
+      "en": "Sounds good! Could you also put me on the waitlist?",
+      "spokenText": "Sounds good! Could you also put me on the waitlist?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"The earliest opening is three weeks out - should I book that for you?\" (Patients reschedule constantly, so getting on the waitlist often moves your visit up by weeks.)",
+        "ja": "「The earliest opening is three weeks out - should I book that for you?」と言われたときの返事（予約変更は毎日出るため、キャンセル待ちに入れておくと数週間早く診てもらえることも珍しくありません。）",
+        "ne": "\"The earliest opening is three weeks out - should I book that for you?\" भन्दा फर्काउने जवाफ (अरूले समय सारिरहने हुनाले वेटलिस्टमा बस्दा निकै छिटो पालो आउन सक्छ।)",
+        "zh": "当对方说“The earliest opening is three weeks out - should I book that for you?”时的回应（每天都有人改期取消，排进候补名单往往能提前好几周看上医生。）",
+        "ko": "\"The earliest opening is three weeks out - should I book that for you?\"라고 말을 걸어왔을 때의 대답 (예약을 바꾸는 환자가 많아 대기자 명단에 올려 두면 몇 주나 앞당겨 진료받는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Joining the waitlist for an earlier opening",
+        "ja": "お願いします！あわせてキャンセル待ちリストにも入れておいてもらえますか？",
+        "ne": "हुन्छ राम्रो! मलाई वेटलिस्टमा पनि राखिदिन मिल्छ?",
+        "zh": "好的！能顺便把我也放进候补名单里吗？",
+        "ko": "좋아요! 혹시 대기자 명단에도 같이 올려 주실 수 있나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-r-8",
+      "en": "Yes please, and let me know if an earlier telehealth slot opens up.",
+      "spokenText": "Yes please, and let me know if an earlier telehealth slot opens up.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "In-Network & Booking",
+        "ja": "保険確認と診察予約",
+        "ne": "इन-नेटवर्क र बुकिङ",
+        "zh": "查网络内与约看诊",
+        "ko": "인네트워크 확인과 예약"
+      },
+      "contextCue": {
+        "en": "When someone says \"The earliest opening is three weeks out - should I book that for you?\" (Patients reschedule constantly, so getting on the waitlist often moves your visit up by weeks.)",
+        "ja": "「The earliest opening is three weeks out - should I book that for you?」と言われたときの返事（予約変更は毎日出るため、キャンセル待ちに入れておくと数週間早く診てもらえることも珍しくありません。）",
+        "ne": "\"The earliest opening is three weeks out - should I book that for you?\" भन्दा फर्काउने जवाफ (अरूले समय सारिरहने हुनाले वेटलिस्टमा बस्दा निकै छिटो पालो आउन सक्छ।)",
+        "zh": "当对方说“The earliest opening is three weeks out - should I book that for you?”时的回应（每天都有人改期取消，排进候补名单往往能提前好几周看上医生。）",
+        "ko": "\"The earliest opening is three weeks out - should I book that for you?\"라고 말을 걸어왔을 때의 대답 (예약을 바꾸는 환자가 많아 대기자 명단에 올려 두면 몇 주나 앞당겨 진료받는 경우가 많아요.)"
+      },
+      "meaning": {
+        "en": "Joining the waitlist for an earlier opening",
+        "ja": "はい、お願いします。それより早いオンライン診療の枠が空いたら教えてください。",
+        "ne": "हुन्छ, अनि त्योभन्दा छिटो टेलिहेल्थ समय खाली भए खबर गर्नुहोला।",
+        "zh": "好的麻烦您，如果之前有远程视频号空出来也请通知我。",
+        "ko": "네 부탁드려요, 그리고 더 이른 비대면 진료 자리가 나면 알려 주세요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-p-7",
+      "en": "Do I need a referral, or can I book directly?",
+      "spokenText": "Do I need a referral, or can I book directly?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "With Blue Cross PPO, you can book directly with no referral!",
+        "spokenText": "With Blue Cross P P O, you can book directly with no referral!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Referrals & Deductibles",
+        "ja": "紹介状と自己負担額",
+        "ne": "रेफरल र डिडक्टिबल",
+        "zh": "转诊信与免赔额",
+        "ko": "의뢰서와 디덕터블"
+      },
+      "contextCue": {
+        "en": "Checking whether a specialist needs a referral - PPO plans usually let you book specialists directly, while HMO plans require a primary care referral first.",
+        "ja": "専門医の予約に紹介状が必要か確認する（PPOプランなら直接予約できることが多く、HMOプランはかかりつけ医の紹介状が先に必要です。）",
+        "ne": "स्पेसलिस्ट भेट्न रेफरल चाहिन्छ कि बुझ्दा (PPO प्लानमा सिधै देखाउन मिल्छ भने HMO मा प्राइमरी केयर डक्टरको रेफरल चाहिन्छ।)",
+        "zh": "确认看专科医生是否需要转诊信（PPO 计划通常可直接约专科，而 HMO 计划必须先请家庭医生开转诊信。）",
+        "ko": "전문의 예약 시 의뢰서 필요 여부 확인하기 (PPO 보험은 보통 바로 예약되지만, HMO 보험은 주치의 의뢰서를 먼저 받아야 해요.)"
+      },
+      "meaning": {
+        "en": "Checking whether a specialist needs a referral",
+        "ja": "紹介状は必要ですか？それとも直接予約できますか？",
+        "ne": "रेफरल चाहिन्छ कि म सिधै बुक गर्न सक्छु?",
+        "zh": "需要转诊信吗，还是我可以直接预约？",
+        "ko": "진료 의뢰서가 필요한가요, 아니면 바로 예약할 수 있나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 95,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l69-r-9",
+      "en": "With Blue Cross PPO, you can book directly with no referral!",
+      "spokenText": "With Blue Cross P P O, you can book directly with no referral!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Referrals & Deductibles",
+        "ja": "紹介状と自己負担額",
+        "ne": "रेफरल र डिडक्टिबल",
+        "zh": "转诊信与免赔额",
+        "ko": "의뢰서와 디덕터블"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do I need a referral, or can I book directly?\" (PPO plans usually let you book specialists directly, while HMO plans require a primary care referral first.)",
+        "ja": "「Do I need a referral, or can I book directly?」と言われたときの返事（PPOプランなら直接予約できることが多く、HMOプランはかかりつけ医の紹介状が先に必要です。）",
+        "ne": "\"Do I need a referral, or can I book directly?\" भन्दा फर्काउने जवाफ (PPO प्लानमा सिधै देखाउन मिल्छ भने HMO मा प्राइमरी केयर डक्टरको रेफरल चाहिन्छ।)",
+        "zh": "当对方说“Do I need a referral, or can I book directly?”时的回应（PPO 计划通常可直接约专科，而 HMO 计划必须先请家庭医生开转诊信。）",
+        "ko": "\"Do I need a referral, or can I book directly?\"라고 말을 걸어왔을 때의 대답 (PPO 보험은 보통 바로 예약되지만, HMO 보험은 주치의 의뢰서를 먼저 받아야 해요.)"
+      },
+      "meaning": {
+        "en": "Checking whether a specialist needs a referral",
+        "ja": "ブルークロスのPPOなら、紹介状なしでそのまま予約できますよ！",
+        "ne": "ब्लू क्रस PPO भए रेफरलबिनै सिधै बुक गर्न मिल्छ!",
+        "zh": "Blue Cross PPO 不需要转诊信，可以直接约！",
+        "ko": "블루크로스 PPO시면 의뢰서 없이 바로 예약하실 수 있어요!"
+      },
+      "scene": "doctor-clinic",
+      "seed": 96,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l69-p-8",
+      "en": "Could my primary care doctor send a referral over to dermatology?",
+      "spokenText": "Could my primary care doctor send a referral over to dermatology?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure, give us the clinic name and we'll e-send the referral today.",
+        "spokenText": "Sure, give us the clinic name and we'll e-send the referral today."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Referrals & Deductibles",
+        "ja": "紹介状と自己負担額",
+        "ne": "रेफरल र डिडक्टिबल",
+        "zh": "转诊信与免赔额",
+        "ko": "의뢰서와 디덕터블"
+      },
+      "contextCue": {
+        "en": "Asking your primary care office to send a referral - Have the specialist clinic's name and fax or e-referral info handy so your primary care desk can send it the same day.",
+        "ja": "かかりつけ医の受付に紹介状の送信を頼む（紹介先のクリニック名や送信先情報を手元に控えておくと、かかりつけ医の受付が当日中に送ってくれます。）",
+        "ne": "प्राइमरी केयर अफिसलाई रेफरल पठाइदिन अनुरोध गर्दा (स्पेसलिस्ट क्लिनिकको नाम र पठाउने ठेगाना साथमा राख्दा प्राइमरी केयर डेस्कले सोही दिन पठाइदिन सक्छ।)",
+        "zh": "请家庭医生诊所发送转诊信（手边备好专科诊所名称和接收信息，全科前台当天就能把电子转诊信发过去。）",
+        "ko": "주치의 병원에 진료 의뢰서 전송 요청하기 (전문의 병원 이름과 수신 정보를 미리 준비해 두면 주치의 병원에서 당일에 바로 보내 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking your primary care office to send a referral",
+        "ja": "かかりつけの先生から皮膚科へ紹介状を送っていただけますか？",
+        "ne": "मेरो प्राइमरी केयर डक्टरबाट छाला रोग विभागमा रेफरल पठाइदिन मिल्छ?",
+        "zh": "能请我的家庭医生发一份转诊信去皮肤科吗？",
+        "ko": "제 주치의 선생님께 피부과로 진료 의뢰서를 보내 달라고 부탁드릴 수 있을까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 97,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l69-r-10",
+      "en": "Sure, give us the clinic name and we'll e-send the referral today.",
+      "spokenText": "Sure, give us the clinic name and we'll e-send the referral today.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Referrals & Deductibles",
+        "ja": "紹介状と自己負担額",
+        "ne": "रेफरल र डिडक्टिबल",
+        "zh": "转诊信与免赔额",
+        "ko": "의뢰서와 디덕터블"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could my primary care doctor send a referral over to dermatology?\" (Have the specialist clinic's name and fax or e-referral info handy so your primary care desk can send it the same day.)",
+        "ja": "「Could my primary care doctor send a referral over to dermatology?」と言われたときの返事（紹介先のクリニック名や送信先情報を手元に控えておくと、かかりつけ医の受付が当日中に送ってくれます。）",
+        "ne": "\"Could my primary care doctor send a referral over to dermatology?\" भन्दा फर्काउने जवाफ (स्पेसलिस्ट क्लिनिकको नाम र पठाउने ठेगाना साथमा राख्दा प्राइमरी केयर डेस्कले सोही दिन पठाइदिन सक्छ।)",
+        "zh": "当对方说“Could my primary care doctor send a referral over to dermatology?”时的回应（手边备好专科诊所名称和接收信息，全科前台当天就能把电子转诊信发过去。）",
+        "ko": "\"Could my primary care doctor send a referral over to dermatology?\"라고 말을 걸어왔을 때의 대답 (전문의 병원 이름과 수신 정보를 미리 준비해 두면 주치의 병원에서 당일에 바로 보내 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking your primary care office to send a referral",
+        "ja": "もちろんです。クリニック名を教えていただければ今日中に電子送信しますね。",
+        "ne": "हुन्छ, क्लिनिकको नाम भन्नुस् न, हामी आजै अनलाइन रेफरल पठाइदिन्छौँ।",
+        "zh": "没问题，告诉我们诊所名称，今天就能电子发过去。",
+        "ko": "네, 병원 이름을 알려 주시면 오늘 안으로 전자 전송해 드릴게요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 98,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l69-p-9",
+      "en": "Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?",
+      "spokenText": "Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "About $135 at the contracted rate.",
+        "spokenText": "About one hundred thirty-five dollars at the contracted rate."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Referrals & Deductibles",
+        "ja": "紹介状と自己負担額",
+        "ne": "रेफरल र डिडक्टिबल",
+        "zh": "转诊信与免赔额",
+        "ko": "의뢰서와 디덕터블"
+      },
+      "contextCue": {
+        "en": "Asking about deductible & out-of-pocket costs upfront - Checking your out-of-pocket rate upfront helps you budget before labs or procedures happen.",
+        "ja": "免責額未達成時の自己負担額を事前に聞く（検査や処置を受ける前に費用の目安を聞いておくと、安心して予算を組めます。）",
+        "ne": "डिडक्टिबल पूरा नहुँदा कति खर्च लाग्छ भनी पहिल्यै सोध्दा (जाँच वा उपचार अघि नै कति खर्च पर्छ भनेर सोध्दा बजेट मिलाउन सजिलो हुन्छ।)",
+        "zh": "提前询问免赔额未满时的自付费用（做化验或治疗前先问清估算费用，心里更有底。）",
+        "ko": "디덕터블 충족 전 예상 본인 부담금 미리 물어보기 (검사나 처치 전에 대략적인 비용을 먼저 물어보면 예산을 세우기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Asking about deductible & out-of-pocket costs upfront",
+        "ja": "年間免責額（deductible）にまだ達していない場合、自己負担はだいたいどのくらいになりますか？",
+        "ne": "मेरो डिडक्टिबल अझै पूरा नभएको भए मेरो गोजीबाट अन्दाजी कति खर्च लाग्ला?",
+        "zh": "如果我的年度免赔额还没刷满，大概需要自付多少？",
+        "ko": "아직 연간 디덕터블을 다 못 채웠으면 제 부담금이 대략 얼마쯤 나올까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-r-11",
+      "en": "About $135 at the contracted rate.",
+      "spokenText": "About one hundred thirty-five dollars at the contracted rate.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Referrals & Deductibles",
+        "ja": "紹介状と自己負担額",
+        "ne": "रेफरल र डिडक्टिबल",
+        "zh": "转诊信与免赔额",
+        "ko": "의뢰서와 디덕터블"
+      },
+      "contextCue": {
+        "en": "When someone says \"Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?\" (Checking your out-of-pocket rate upfront helps you budget before labs or procedures happen.)",
+        "ja": "「Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?」と言われたときの返事（検査や処置を受ける前に費用の目安を聞いておくと、安心して予算を組めます。）",
+        "ne": "\"Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?\" भन्दा फर्काउने जवाफ (जाँच वा उपचार अघि नै कति खर्च पर्छ भनेर सोध्दा बजेट मिलाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?”时的回应（做化验或治疗前先问清估算费用，心里更有底。）",
+        "ko": "\"Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?\"라고 말을 걸어왔을 때의 대답 (검사나 처치 전에 대략적인 비용을 먼저 물어보면 예산을 세우기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Asking about deductible & out-of-pocket costs upfront",
+        "ja": "保険の提携割引レートで約135ドルになります。",
+        "ne": "सम्झौताको छुट दरमा करिब १३५ डलर पर्छ।",
+        "zh": "按保险签约折扣价大约135美元。",
+        "ko": "보험 할인 수가로 약 135달러예요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-r-12",
+      "en": "Just your $40 specialist copay unless you need bloodwork.",
+      "spokenText": "Just your forty-dollar specialist copay unless you need bloodwork.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Referrals & Deductibles",
+        "ja": "紹介状と自己負担額",
+        "ne": "रेफरल र डिडक्टिबल",
+        "zh": "转诊信与免赔额",
+        "ko": "의뢰서와 디덕터블"
+      },
+      "contextCue": {
+        "en": "When someone says \"Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?\" (Checking your out-of-pocket rate upfront helps you budget before labs or procedures happen.)",
+        "ja": "「Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?」と言われたときの返事（検査や処置を受ける前に費用の目安を聞いておくと、安心して予算を組めます。）",
+        "ne": "\"Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?\" भन्दा फर्काउने जवाफ (जाँच वा उपचार अघि नै कति खर्च पर्छ भनेर सोध्दा बजेट मिलाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?”时的回应（做化验或治疗前先问清估算费用，心里更有底。）",
+        "ko": "\"Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?\"라고 말을 걸어왔을 때의 대답 (검사나 처치 전에 대략적인 비용을 먼저 물어보면 예산을 세우기 쉬워요.)"
+      },
+      "meaning": {
+        "en": "Asking about deductible & out-of-pocket costs upfront",
+        "ja": "血液検査がなければ、専門医の窓口負担40ドルだけです。",
+        "ne": "रगत जाँच गर्न नपरे खाली स्पेसलिस्ट को-पे ४० डलर मात्र लाग्छ।",
+        "zh": "如果不做抽血化验，只需付40美元的专科挂号自付额。",
+        "ko": "혈액 검사가 추가되지 않는 한 전문의 코페이 40달러만 내시면 돼요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-p-10",
+      "en": "I need to reschedule Thursday's appointment - calling over 24 hours ahead.",
+      "spokenText": "I need to reschedule Thursday's appointment, calling over twenty-four hours ahead.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "No cancel fee at all! How does next Tuesday at 2 PM work?",
+        "spokenText": "No cancel fee at all! How does next Tuesday at two P M work?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Referrals & Deductibles",
+        "ja": "紹介状と自己負担額",
+        "ne": "रेफरल र डिडक्टिबल",
+        "zh": "转诊信与免赔额",
+        "ko": "의뢰서와 디덕터블"
+      },
+      "contextCue": {
+        "en": "Rescheduling more than 24 hours ahead to skip a cancel fee - Mentioning you're outside the 24-hour window prevents $50 to $100 late-cancel fees.",
+        "ja": "24時間以上前に予約変更してキャンセル料を回避する（24時間以上前の連絡であることを一言添えると、直前キャンセル料をしっかり防げます。）",
+        "ne": "रद्द शुल्क नलाग्ने गरी २४ घण्टाअगावै समय सार्दा (२४ घण्टाभन्दा अगाडि नै फोन गरेको कुरा खुलाउँदा लेट-क्यान्सिल शुल्क लाग्दैन।)",
+        "zh": "提前24小时以上改期以避开取消费（顺口提一句提前超过24小时，能稳稳免掉50到100美元的临时取消费。）",
+        "ko": "취소 수수료 없이 24시간 이전에 예약 변경하기 (24시간 이상 여유 두고 연락했다고 밝혀 두면 취소 수수료를 깔끔히 피할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Rescheduling more than 24 hours ahead to skip a cancel fee",
+        "ja": "木曜の予約を変更したいのですが、24時間以上前のご連絡です。",
+        "ne": "बिहीबारको अपोइन्टमेन्ट सार्नु थियो - २४ घण्टाभन्दा अगाडि नै फोन गर्दैछु।",
+        "zh": "我想改一下周四的预约，现在提前超过24小时跟您联系。",
+        "ko": "목요일 예약을 변경하려고요. 24시간 이상 여유 두고 미리 연락드립니다."
+      },
+      "scene": "doctor-clinic",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-p-11",
+      "en": "What's your next available opening next week?",
+      "spokenText": "What's your next available opening next week?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "No cancel fee at all! How does next Tuesday at 2 PM work?",
+        "spokenText": "No cancel fee at all! How does next Tuesday at two P M work?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Referrals & Deductibles",
+        "ja": "紹介状と自己負担額",
+        "ne": "रेफरल र डिडक्टिबल",
+        "zh": "转诊信与免赔额",
+        "ko": "의뢰서와 디덕터블"
+      },
+      "contextCue": {
+        "en": "Rescheduling more than 24 hours ahead to skip a cancel fee - Mentioning you're outside the 24-hour window prevents $50 to $100 late-cancel fees.",
+        "ja": "24時間以上前に予約変更してキャンセル料を回避する（24時間以上前の連絡であることを一言添えると、直前キャンセル料をしっかり防げます。）",
+        "ne": "रद्द शुल्क नलाग्ने गरी २४ घण्टाअगावै समय सार्दा (२४ घण्टाभन्दा अगाडि नै फोन गरेको कुरा खुलाउँदा लेट-क्यान्सिल शुल्क लाग्दैन।)",
+        "zh": "提前24小时以上改期以避开取消费（顺口提一句提前超过24小时，能稳稳免掉50到100美元的临时取消费。）",
+        "ko": "취소 수수료 없이 24시간 이전에 예약 변경하기 (24시간 이상 여유 두고 연락했다고 밝혀 두면 취소 수수료를 깔끔히 피할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Rescheduling more than 24 hours ahead to skip a cancel fee",
+        "ja": "来週で一番早く空いている日時はいつですか？",
+        "ne": "अर्को हप्ता खाली रहेको सबैभन्दा छिटो समय कुन होला?",
+        "zh": "请问下周最早有空的时间段是什么时候？",
+        "ko": "다음 주에 예약 가능한 가장 빠른 자리가 언제인가요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l69-r-13",
+      "en": "No cancel fee at all! How does next Tuesday at 2 PM work?",
+      "spokenText": "No cancel fee at all! How does next Tuesday at two P M work?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Referrals & Deductibles",
+        "ja": "紹介状と自己負担額",
+        "ne": "रेफरल र डिडक्टिबल",
+        "zh": "转诊信与免赔额",
+        "ko": "의뢰서와 디덕터블"
+      },
+      "contextCue": {
+        "en": "When someone says \"I need to reschedule Thursday's appointment - calling over 24 hours ahead.\" (Mentioning you're outside the 24-hour window prevents $50 to $100 late-cancel fees.)",
+        "ja": "「I need to reschedule Thursday's appointment - calling over 24 hours ahead.」と言われたときの返事（24時間以上前の連絡であることを一言添えると、直前キャンセル料をしっかり防げます。）",
+        "ne": "\"I need to reschedule Thursday's appointment - calling over 24 hours ahead.\" भन्दा फर्काउने जवाफ (२४ घण्टाभन्दा अगाडि नै फोन गरेको कुरा खुलाउँदा लेट-क्यान्सिल शुल्क लाग्दैन।)",
+        "zh": "当对方说“I need to reschedule Thursday's appointment - calling over 24 hours ahead.”时的回应（顺口提一句提前超过24小时，能稳稳免掉50到100美元的临时取消费。）",
+        "ko": "\"I need to reschedule Thursday's appointment - calling over 24 hours ahead.\"라고 말을 걸어왔을 때의 대답 (24시간 이상 여유 두고 연락했다고 밝혀 두면 취소 수수료를 깔끔히 피할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Rescheduling more than 24 hours ahead to skip a cancel fee",
+        "ja": "キャンセル料はかかりませんよ！来週火曜の午後2時はいかがですか？",
+        "ne": "रद्द शुल्क लाग्दैन! अर्को मंगलबार दिउँसो २ बजे कस्तो हुन्छ?",
+        "zh": "完全没有取消费！下周二下午两点方便吗？",
+        "ko": "취소 수수료 전혀 없어요! 다음 주 화요일 오후 2시는 어떠세요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 104,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l69-q1",
+      "prompt": {
+        "en": "You're calling a clinic to book with Dr. Patel using your Aetna plan and want to avoid a surprise out-of-network bill. What should you ask?",
+        "ja": "Aetnaの保険を使ってパテル先生の診察を予約しようとしています。ネットワーク外の高額請求を避けるにはどう聞きますか？",
+        "ne": "तपाईं आफ्नो Aetna बिमा प्रयोग गरी डा. पटेलसँग समय लिन फोन गर्दै हुनुहुन्छ र महँगो आउट-अफ-नेटवर्क बिलबाट जोगिन चाहनुहुन्छ। के सोध्नुहुन्छ?",
+        "zh": "你打电话用 Aetna 保险预约 Patel 医生，想避免收到意外的网络外高额账单。你该怎么问？",
+        "ko": "Aetna 보험으로 파텔 선생님 진료를 예약하려는데, 뜻밖의 네트워크 외 고액 청구를 피하고 싶어요. 어떻게 물어볼까요?"
+      },
+      "options": [
+        "Do you accept Aetna cards at the front counter?",
+        "Can I visit Dr. Patel for free with my card?",
+        "Hi! Before I book, could I double-check that Dr. Patel is in-network with Aetna?",
+        "Have you heard of the Aetna insurance company?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Asking specifically whether the doctor is in-network protects you, since an out-of-network office can still say they 'accept' your card.",
+        "ja": "ネットワーク外の医院でも保険証を「受け付ける」と答えることがあるため、in-networkかどうかを直接確認するのが確実です。",
+        "ne": "आउट-अफ-नेटवर्क क्लिनिकले पनि कार्ड त चल्छ भन्न सक्ने हुनाले डक्टर इन-नेटवर्कमा पर्नुहुन्छ कि नाइँ भनेर स्पष्ट सोध्नु सुरक्षित हुन्छ।",
+        "zh": "网络外诊所也可能说“收”你的保险卡，因此明确核实医生是否属于 in-network 最稳妥。",
+        "ko": "네트워크 외 병원도 카드를 받긴 한다고 답할 수 있으므로, 담당 의사가 인네트워크인지 꼭 확인해야 안전해요."
+      }
+    },
+    {
+      "id": "l69-q2",
+      "prompt": {
+        "en": "The scheduler says: 'Our earliest new-patient physical isn't until next month, unless it's a sick visit.' You actually have a painful ear infection today. How do you reply?",
+        "ja": "受付に「初診の定期健診は来月まで空いていませんが、体調不良の受診なら別です」と言われました。実は耳の感染症で痛む場合、どう返しますか？",
+        "ne": "रिसेप्सनले भन्छ: 'नयाँ बिरामीको नियमित जाँच अर्को महिना मात्र खाली छ, तर सिक-भिजिट भए छिटो मिल्छ।' तपाईंलाई वास्तवमा कान दुखेर आजै देखाउनु छ भने के भन्नुहुन्छ?",
+        "zh": "预约员说：“新患者常规体检要排到下个月，除非是生病看诊。”你其实正因耳朵发炎疼痛想尽快看，该怎么回答？",
+        "ko": "담당자가 '신규 정기 검진은 다음 달에나 가능하지만 아파서 오시는 진료라면 달라요'라고 합니다. 지금 귀 염증 때문에 아픈 상황이라면 어떻게 답할까요?"
+      },
+      "options": [
+        "It's actually for an ear infection - do you have any sick-visit openings this week?",
+        "Okay, I will wait until next month with my ear pain.",
+        "Give me a physical checkup today because my ear hurts.",
+        "I am wanting a sick opening right now."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Naming your active symptom and asking for 'sick-visit openings' unlocks the clinic's same-week slots.",
+        "ja": "具体的な症状を伝えて sick-visit の空き枠を聞くことで、今週中の早い予約枠を案内してもらえます。",
+        "ne": "आफ्नो समस्या बताउँदै सिक-भिजिटको खाली समय सोधेमा क्लिनिकले सोही हप्ताको छिटो पालो दिन्छ।",
+        "zh": "说明当下的具体症状并询问 sick-visit 空位，就能约上诊所预留的当周快速号。",
+        "ko": "현재 증상을 말하고 sick-visit 빈자리를 물어보면 병원에서 비워 둔 빠른 진료 시간대를 잡을 수 있어요."
+      }
+    },
+    {
+      "id": "l69-q3",
+      "prompt": {
+        "en": "A dermatology desk asks: 'What insurance do you have, and is it a PPO or an HMO plan?' You have a Blue Cross PPO card in your hand. What do you say?",
+        "ja": "皮膚科の受付に「どの保険をお使いで、PPOとHMOのどちらですか？」と聞かれました。手元にBlue CrossのPPOカードがあるとき、どう答えますか？",
+        "ne": "छाला क्लिनिकको डेस्कले सोध्छ: 'तपाईंसँग कुन बिमा छ र त्यो PPO हो कि HMO?' हातमा Blue Cross PPO कार्ड छ भने के भन्नुहुन्छ?",
+        "zh": "皮肤科前台问：“您用的是哪家保险，是 PPO 还是 HMO 计划？”你手边正拿着 Blue Cross PPO 卡，该怎么说？",
+        "ko": "피부과 접수처에서 '어떤 보험이고 PPO인가요, HMO인가요?'라고 묻습니다. 손에 블루크로스 PPO 카드를 들고 있을 때 어떻게 답할까요?"
+      },
+      "options": [
+        "I have a health card, please guess the plan.",
+        "It is Blue Cross, I don't need any ID numbers.",
+        "Yes, I would like a referral right now.",
+        "Blue Cross PPO - I have my member ID right here."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Giving both the insurer name + plan type and offering your member ID lets the desk verify coverage right away.",
+        "ja": "保険会社名とPPOの種別をセットで伝え、すぐメンバーIDを出せると添えると確認が一瞬で進みます。",
+        "ne": "बिमाको नाम र PPO प्रकार दुवै बताएर सदस्य आईडी तयार छ भन्दा भेरिफिकेसन तुरुन्तै हुन्छ।",
+        "zh": "同时报出保险公司名称与 PPO 类型，并主动表示会员号就在手边，前台就能立刻核实。",
+        "ko": "보험사 이름과 PPO 유형을 함께 말하고 멤버 아이디가 바로 있다고 알려주면 확인이 아주 빨라져요."
+      }
+    },
+    {
+      "id": "l69-q4",
+      "prompt": {
+        "en": "You haven't met your annual deductible yet and want a rough estimate of what the visit will cost you. What do you ask?",
+        "ja": "今年の年間免責額（deductible）にまだ達しておらず、今回の診察で自己負担がいくらくらいになるか目安を知りたいです。どう聞きますか？",
+        "ne": "तपाईंको वार्षिक डिडक्टिबल अझै पूरा भएको छैन र यो भिजिटमा आफ्नो गोजीबाट कति खर्च लाग्ला भनी बुझ्न चाहनुहुन्छ। के सोध्नुहुन्छ?",
+        "zh": "你今年的免赔额还没刷满，想大致了解这次看诊自己要掏多少钱。你该怎么问？",
+        "ko": "아직 연간 디덕터블을 채우지 못해 이번 진료에서 내가 낼 비용이 대략 얼마일지 알고 싶어요. 어떻게 물어볼까요?"
+      },
+      "options": [
+        "Why is your deductible price so expensive?",
+        "Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?",
+        "Can you cancel my deductible before Thursday?",
+        "How much money do I pay if I have no insurance card?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "'Out-of-pocket cost' paired with 'haven't met my deductible yet' is the exact phrasing billing staff use to check your rate.",
+        "ja": "out-of-pocket cost（自己負担額）と haven't met my deductible yet を組み合わせると、会計担当者が正確な目安を調べてくれます。",
+        "ne": "'out-of-pocket cost' र 'haven't met my deductible yet' भन्दा बिलिङ स्टाफले तुरुन्तै तपाईंको अनुमानित खर्च हेरिदिन्छन्।",
+        "zh": "用 out-of-pocket cost 搭配 haven't met my deductible yet，收费处就能准确帮你查出预估自付额。",
+        "ko": "'out-of-pocket cost'와 'haven't met my deductible yet'을 함께 쓰면 수납 담당자가 예상 본인 부담금을 바로 조회해 줘요."
+      }
+    },
+    {
+      "id": "l69-q5",
+      "prompt": {
+        "en": "It's Tuesday morning, and a work trip conflicts with your Thursday 2 PM clinic appointment. How do you call to move it cleanly without a late fee?",
+        "ja": "火曜の朝、出張が入って木曜午後2時の予約に行けなくなりました。キャンセル料がかからないようスムーズに変更を切り出す一言は？",
+        "ne": "मंगलबार बिहान तपाईंको काम परेकोले बिहीबार दिउँसो २ बजेको क्लिनिक समय सार्नुपर्ने भयो। जरिवाना नलाग्ने गरी कसरी फोन गर्नुहुन्छ?",
+        "zh": "周二早上你得知出差与周四下午 2 点的看诊冲突，想打电话顺利改期且避免取消费，该怎么开口？",
+        "ko": "화요일 아침에 출장이 잡혀 목요일 오후 2시 병원 예약을 옮겨야 합니다. 수수료 없이 깔끔하게 변경을 요청하려면 뭐라고 할까요?"
+      },
+      "options": [
+        "I am not coming Thursday, don't charge my card.",
+        "Delete my name from Thursday 2 PM.",
+        "Hi, I need to reschedule Thursday's 2 PM appointment - calling more than 24 hours ahead.",
+        "Can I miss my appointment and pay nothing?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Asking to reschedule with exact day/time and noting you are calling over 24 hours ahead keeps everything polite and fee-free.",
+        "ja": "予約の日時を明確に伝え、24時間以上前の連絡だと一言添えて reschedule をお願いするのが丁寧で確実です。",
+        "ne": "तोकिएको दिन र समय बताएर २४ घण्टाभन्दा अगाडि नै फोन गरेको कुरा उल्लेख गर्दा नम्र सुनिन्छ र शुल्क पनि लाग्दैन।",
+        "zh": "清楚说明原定日期时间，并温和点出已提前超过 24 小时联系改期，既礼貌又能免除临时取消费。",
+        "ko": "예약 요일과 시간을 정확히 밝히고 24시간 전에 미리 연락드린다고 덧붙여 일정 변경을 요청하면 수수료 없이 깔끔하게 처리돼요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 68,
+    "title": "At the Pharmacy: OTC Advice & Picking Up Prescriptions",
+    "localizedTitle": {
+      "en": "At the Pharmacy: OTC Advice & Picking Up Prescriptions",
+      "ja": "薬局にて：市販薬（OTC）の相談と処方薬の受け取り",
+      "ne": "फार्मेसीमा: ओटीसी (OTC) औषधिको सल्लाह र प्रेस्क्रिप्सन बुझ्ने तरिका",
+      "zh": "在药房：咨询非处方药（OTC）与取处方药",
+      "ko": "약국에서: 일반의약품(OTC) 상담과 처방약 수령"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 70,
+    "title": "Nurse Intake, Describing Symptoms & Doctor Questions",
+    "localizedTitle": {
+      "en": "Nurse Intake, Describing Symptoms & Doctor Questions",
+      "ja": "看護師の問診・症状の伝え方・医師への質問",
+      "ne": "नर्सको प्रारम्भिक जाँच, लक्षण बताउने तरिका र डक्टरसँगका प्रश्नहरू",
+      "zh": "护士问诊、描述症状与咨询医生",
+      "ko": "간호사 예진, 증상 설명과 의사에게 질문하기"
+    }
+  }
+}

@@ -1,0 +1,1994 @@
+{
+  "lessonNumber": 23,
+  "slug": "neighbors-roommate-boundaries-and-deepening-friendships",
+  "title": "Neighbors, Roommate Boundaries & Deepening Friendships",
+  "localizedTitle": {
+    "en": "Neighbors, Roommate Boundaries & Deepening Friendships",
+    "ja": "ご近所づきあい・ルームシェアの配慮・友情を深める",
+    "ne": "छिमेकी, रूममेटको सीमा र मित्रता गहिरो बनाउने",
+    "zh": "邻里相处、室友边界与加深友谊",
+    "ko": "이웃 인사, 룸메이트 배려, 우정 깊어지기"
+  },
+  "unitRoman": "I",
+  "unitTitle": "People & Everyday Life",
+  "localizedUnitTitle": {
+    "en": "People & Everyday Life",
+    "ja": "人とのつながりと毎日の暮らし",
+    "ne": "मानिसहरू र दैनिक जीवन",
+    "zh": "人际交往与日常生活",
+    "ko": "사람들과 일상생활"
+  },
+  "subunitLetter": "C",
+  "subunitTitle": "Friends, Roommates, Family & Dating",
+  "localizedSubunitTitle": {
+    "en": "Friends, Roommates, Family & Dating",
+    "ja": "友人・ルームメイト・家族・恋愛",
+    "ne": "साथीभाइ, रुममेट, परिवार र प्रेम सम्बन्ध",
+    "zh": "朋友、室友、家人与约会交往",
+    "ko": "친구 · 룸메이트 · 가족 · 연애"
+  },
+  "goal": {
+    "en": "Build easy rapport with hallway neighbors, handle shared-apartment noise or guest boundaries calmly, and turn quick friend run-ins into real plans.",
+    "ja": "同じフロアの隣人と気持ちよく挨拶・助け合いをし、共同生活の音や来客の相談を穏やかに伝え、忙しい友人とも具体的な予定につなげられるようにします。",
+    "ne": "अपार्टमेन्टका छिमेकीसँग सहज चिनजान गर्न, हल्ला वा पाहुनासम्बन्धी कुरा शान्त पारामा मिलाउन र व्यस्त साथीहरूसँग वास्तविक भेटघाटको योजना बनाउन सिक्नुहोस्।",
+    "zh": "学会与走廊邻居友好互动，平和沟通合租中的噪音或留宿边界，并把朋友偶遇变成真正约出来的计划。",
+    "ko": "복도에서 마주치는 이웃과 편하게 인사하고, 층간소음이나 손님 초대를 차분하게 조율하며, 바쁜 친구와 실제 약속을 잡는 법을 익혀요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Good apartment life comes down to friendly hallway favors, calm noise or overnight-guest boundaries, and keeping friendships warm when schedules get busy. Phrasing requests lightly keeps thin walls and shared kitchens drama-free.",
+        "ja": "快適なアパート暮らしの秘訣は、廊下でのちょっとした助け合い、夜間の音や泊まりの来客についての穏やかな相談、そして忙しくても友人関係を温かく保つことにあります。お願いごとをさらっと軽く伝えられれば、壁が薄い部屋や共有キッチンでもトラブル知らずで過ごせます。",
+        "ne": "राम्रो अपार्टमेन्ट जीवनको आधार भनेकै करिडोरमा हुने साना सहयोग, रातिको हल्ला वा पाहुना राख्ने विषयमा शान्त सल्लाह र व्यस्त समयमा पनि साथीभाइसँग न्यानो सम्बन्ध कायम राख्नु हो। अनुरोधलाई हलुका र नरम तरिकाले राख्दा पातला भित्ता र साझा भान्सामा कुनै झमेला हुँदैन।",
+        "zh": "舒心的公寓生活离不开走廊里的顺手帮忙、平和沟通深夜噪音或朋友留宿的边界，以及在忙碌日子里维系好朋友的感情。用轻松客气的口吻提要求，哪怕隔音一般或共用厨房也能零摩擦相处。",
+        "ko": "쾌적한 아파트 생활은 복도에서 주고받는 작은 배려, 밤늦은 소음이나 자고 가는 손님에 대한 차분한 조율, 그리고 바쁜 일상 속에서도 친구들과 관계를 따뜻하게 이어 가는 데 달려 있어요. 부탁을 가볍고 부드럽게 건네면 벽이 얇은 집이나 공용 주방에서도 얼굴 붉힐 일이 없답니다."
+      }
+    ],
+    "scene": "offer-carry-box",
+    "sceneFraming": "spot",
+    "seed": 23
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Meeting Neighbors & Handling Hallway Requests",
+        "ja": "隣人へのあいさつと廊下・騒音のお願い",
+        "ne": "छिमेकीसँग चिनजान र करिडोरका शिष्ट अनुरोध",
+        "zh": "认识新邻居与处理走廊日常沟通",
+        "ko": "이웃과 인사 나누기 & 복도·소음 정중히 부탁하기"
+      },
+      "shortTitle": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "lead": {
+        "en": "Introduce yourself across the hall, swap package favors, and ask calmly about late-night bass or blocked cars.",
+        "ja": "向かいの部屋へのあいさつや荷物の受け取り協力、夜間の音量や駐車の相談を穏やかに伝えましょう。",
+        "ne": "करिडोरमा छिमेकीसँग परिचय गर्न, पार्सलमा सहयोग साट्न र रातिको आवाज वा गाडीबारे नम्रतापूर्वक कुरा गर्न सिक्नुहोस्।",
+        "zh": "在走廊大方介绍自己、顺手互助代收包裹，并平和礼貌地沟通深夜低音或挪车。",
+        "ko": "맞은편 이웃에게 반갑게 인사하고 택배 도움을 나누며, 밤늦은 소음이나 주차 문제도 차분하게 부탁해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "offer-carry-box",
+      "phraseSceneCaption": {
+        "en": "Introducing yourself across the apartment hallway and offering to grab deliveries for a neighbor.",
+        "ja": "アパートの廊下で引っ越しのあいさつを交わし、荷物の受け取りを気軽に申し出る場面です。",
+        "ne": "अपार्टमेन्टको करिडोरमा नयाँ छिमेकीसँग चिनजान गर्दै पार्सल टिपिदिने सहयोगको प्रस्ताव राख्दै।",
+        "zh": "在公寓走廊向对门邻居做自我介绍，并主动表示可以顺手帮忙代收快递。",
+        "ko": "아파트 복도에서 이웃에게 이사 인사를 건네고 택배 대신 받아 주기를 제안하는 장면이에요."
+      },
+      "phraseSeed": 231,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l23-sit01-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l23-cl-1",
+              "situation": {
+                "en": "Introducing yourself across the hall & offering a favor",
+                "ja": "廊下で引っ越しのあいさつをして荷物の受け取りを申し出る",
+                "ne": "करिडोरमा छिमेकीसँग परिचय र सहयोगको प्रस्ताव राख्दा",
+                "zh": "在走廊向新邻居介绍自己并互留善意",
+                "ko": "복도에서 이사 인사 나누고 작은 도움 제안하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You say",
+                "ja": "あなたの一言",
+                "ne": "तपाईंको परिचय",
+                "zh": "你打招呼",
+                "ko": "내가 먼저 인사"
+              },
+              "replyRole": {
+                "en": "Neighbor replies",
+                "ja": "隣人の返し",
+                "ne": "छिमेकीको जवाफ",
+                "zh": "邻居回应",
+                "ko": "이웃의 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l23-p-1",
+                  "en": "Hey! I'm Sam in 4A - just moved in across the hall.",
+                  "spokenText": "Hey! I'm Sam in 4A, just moved in across the hall.",
+                  "meaning": {
+                    "en": "Introducing yourself across the hall & offering a favor",
+                    "ja": "こんにちは！向かいの4Aに引っ越してきたサムです。",
+                    "ne": "नमस्ते! म ४ए को साम हुँ - भर्खरै पारिपट्टि सरेर आएको।",
+                    "zh": "嗨！我是住4A的Sam - 刚搬到对门。",
+                    "ko": "안녕하세요! 맞은편 4A호로 막 이사 온 샘이에요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l23-r-1",
+                  "en": "Welcome, neighbor! Let me know if you ever need someone to grab a package for you.",
+                  "spokenText": "Welcome, neighbor! Let me know if you ever need someone to grab a package for you.",
+                  "tag": {
+                    "en": "Offer favor",
+                    "ja": "助け合い",
+                    "ne": "सहयोग प्रस्ताव",
+                    "zh": "主动帮忙",
+                    "ko": "도움 제안"
+                  },
+                  "meaning": {
+                    "en": "Introducing yourself across the hall & offering a favor",
+                    "ja": "ようこそ、お隣さん！荷物の受け取りをお願いしたいときはいつでも言ってくださいね。",
+                    "ne": "स्वागत छ छिमेकी! कहिल्यै पार्सल टिपिदिनुपर्ने भयो भने बेधडक भन्नुस् है।",
+                    "zh": "欢迎呀新邻居！以后要是需要人帮忙代收包裹，随时跟我说一声。",
+                    "ko": "반가워요 이웃님! 혹시 택배 대신 받아 줄 사람 필요하면 언제든 말씀하세요."
+                  }
+                },
+                {
+                  "id": "l23-r-2",
+                  "en": "Oh hey! I'm Maya in 4B - nice to finally meet you.",
+                  "spokenText": "Oh hey! I'm Maya in 4B, nice to finally meet you.",
+                  "tag": {
+                    "en": "Friendly intro",
+                    "ja": "挨拶を返す",
+                    "ne": "न्यानो स्वागत",
+                    "zh": "热情招呼",
+                    "ko": "반가운 인사"
+                  },
+                  "meaning": {
+                    "en": "Introducing yourself across the hall & offering a favor",
+                    "ja": "あ、こんにちは！4Bのマヤです。お会いできてうれしいです。",
+                    "ne": "ए नमस्ते! म ४बी की माया हुँ - भेटेर खुसी लाग्यो।",
+                    "zh": "噢嗨！我住4B叫Maya - 很高兴终于见到你。",
+                    "ko": "어 안녕하세요! 저 4B호 마야예요 - 만나서 반갑네요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Giving your unit number builds instant neighbor trust, and offering to grab a package is friendly without overstepping.",
+                "ja": "部屋番号を添えると一気に親近感が生まれ、荷物の受け取り協力は重すぎないちょうどいい親切になります。",
+                "ne": "कोठा नम्बर बताउँदा तुरुन्तै विश्वास बढ्छ, र पार्सल टिपिदिने प्रस्ताव सहज र मित्रवत् सुनिन्छ।",
+                "zh": "报上门牌号能立刻拉近距离，顺手帮忙收快递既实用又不过界。",
+                "ko": "호수를 함께 말하면 금방 친근해지고, 택배를 받아 주겠다는 제안은 부담 없는 좋은 배려예요."
+              }
+            },
+            {
+              "id": "l23-cl-2",
+              "situation": {
+                "en": "When a neighbor drops off your misdelivered package",
+                "ja": "誤配された荷物を隣人が届けてくれたとき",
+                "ne": "गलत ढोकामा पुगेको पार्सल छिमेकीले ल्याइदिँदा",
+                "zh": "邻居把投递错门的包裹送来给你时",
+                "ko": "잘못 배달된 택배를 이웃이 챙겨 건네줄 때"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Neighbor says",
+                "ja": "隣人の一言",
+                "ne": "छिमेकीले भन्दा",
+                "zh": "邻居说",
+                "ko": "이웃의 말"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l23-p-2",
+                  "en": "Hey! Your package got left by my door - here you go.",
+                  "spokenText": "Hey! Your package got left by my door, here you go.",
+                  "meaning": {
+                    "en": "When a neighbor drops off your misdelivered package",
+                    "ja": "こんにちは！お宅の荷物がうちのドアの前に置いてありましたよ、どうぞ。",
+                    "ne": "नमस्ते! तपाईंको पार्सल मेरो ढोकानेर छोडिएको रहेछ - लिनुस् त।",
+                    "zh": "嗨！你的包裹放到我门口了 - 给你。",
+                    "ko": "안녕하세요! 택배가 저희 집 문 앞에 잘못 놓였더라고요 - 여기요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l23-r-3",
+                  "en": "Oh awesome, thank you - I've been waiting on that!",
+                  "spokenText": "Oh awesome, thank you, I've been waiting on that!",
+                  "tag": {
+                    "en": "Warm thanks",
+                    "ja": "明るくお礼",
+                    "ne": "खुसीसाथ धन्यवाद",
+                    "zh": "热情致谢",
+                    "ko": "반가운 감사"
+                  },
+                  "meaning": {
+                    "en": "When a neighbor drops off your misdelivered package",
+                    "ja": "わあ助かります、ありがとうございます！ずっと届くのを待ってたんです。",
+                    "ne": "ओहो कस्तो राम्रो, धेरै धन्यवाद - म यही पार्सल कुरिरहेको थिएँ!",
+                    "zh": "哇太棒了，非常感谢 - 我一直盼着这个快递呢！",
+                    "ko": "아 정말 고마워요 - 딱 기다리고 있던 택배였거든요!"
+                  }
+                },
+                {
+                  "id": "l23-r-4",
+                  "en": "You're a lifesaver! Appreciate you bringing it over.",
+                  "spokenText": "You're a lifesaver! Appreciate you bringing it over.",
+                  "tag": {
+                    "en": "Grateful",
+                    "ja": "感謝を伝える",
+                    "ne": "आभार व्यक्त",
+                    "zh": "非常感谢",
+                    "ko": "고마움 표현"
+                  },
+                  "meaning": {
+                    "en": "When a neighbor drops off your misdelivered package",
+                    "ja": "ほんと助かりました！わざわざ持ってきてくれてありがとうございます。",
+                    "ne": "धेरै गुण लगाउनुभयो! ल्याइदिनुभएकोमा मनदेखि धन्यवाद।",
+                    "zh": "真是帮大忙了！谢谢你特意拿过来。",
+                    "ko": "진짜 살았어요! 직접 가져다주셔서 감사합니다."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Warm enthusiasm builds instant goodwill in a shared apartment building.",
+                "ja": "「待ってたんです、助かりました！」と明るく伝えるとご近所関係がぐっと良くなります。",
+                "ne": "'मैले यही कुरिरहेको थिएँ' भनी खुसीसाथ धन्यवाद दिँदा छिमेकीसँग आत्मीयता बढ्छ।",
+                "zh": "热情说一句“我正等这个呢”，能迅速拉近邻里之间的好感。",
+                "ko": "'딱 기다리던 거였어요'라고 반갑게 인사하면 이웃 사이가 금세 따뜻해져요."
+              }
+            },
+            {
+              "id": "l23-cl-3",
+              "situation": {
+                "en": "Asking a neighbor to lower late-night music",
+                "ja": "深夜の音量を穏やかに下げてもらうよう頼む",
+                "ne": "राति अबेरको म्युजिक नम्र भई कम गर्न अनुरोध गर्दा",
+                "zh": "礼貌请邻居把深夜音乐低音调小",
+                "ko": "밤늦은 음악 소음을 차분하게 줄여 달라고 부탁하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask kindly",
+                "ja": "あなたのお願い",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你温和开口",
+                "ko": "정중한 부탁"
+              },
+              "replyRole": {
+                "en": "Neighbor replies",
+                "ja": "隣人の返し",
+                "ne": "छिमेकीको जवाफ",
+                "zh": "邻居回应",
+                "ko": "이웃의 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l23-p-3",
+                  "en": "Hey, sorry to bug you - would you mind turning the bass down a bit?",
+                  "spokenText": "Hey, sorry to bug you, would you mind turning the bass down a bit?",
+                  "meaning": {
+                    "en": "Asking a neighbor to lower late-night music",
+                    "ja": "すみません、夜分に失礼します - 重低音を少しだけ下げてもらえますか？",
+                    "ne": "माफ गर्नुस् है डिस्टर्ब गरेकोमा - म्युजिकको बास अलि कम गरिदिन सक्नुहुन्छ कि?",
+                    "zh": "嗨，不好意思打扰一下 - 能麻烦把低音稍微调小一点吗？",
+                    "ko": "저기, 방해해서 죄송한데요 - 베이스 소리만 조금 줄여 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l23-r-5",
+                  "en": "Oh my bad! Turning it down right now.",
+                  "spokenText": "Oh my bad! Turning it down right now.",
+                  "meaning": {
+                    "en": "Asking a neighbor to lower late-night music",
+                    "ja": "あ、ごめんなさい！今すぐ音下げますね。",
+                    "ne": "ए मेरो गल्ती! म अहिल्यै सानो पारिहाल्छु है।",
+                    "zh": "噢不好意思！我这就调小点。",
+                    "ko": "아 죄송해요! 지금 바로 소리 줄일게요."
+                  }
+                },
+                {
+                  "id": "l23-r-5b",
+                  "en": "Sure thing, sorry about that - I'll lower it.",
+                  "spokenText": "Sure thing, sorry about that, I'll lower it.",
+                  "meaning": {
+                    "en": "Asking a neighbor to lower late-night music",
+                    "ja": "もちろんです、すみませんでした - 下げますね。",
+                    "ne": "अवश्य, त्यसका लागि माफ गर्नुस् - म कम गरिहाल्छु।",
+                    "zh": "没问题，不好意思啊 - 我这就调小。",
+                    "ko": "물론이죠, 죄송해요 - 소리 줄일게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Starting with \"sorry to bug you\" and \"would you mind... a bit?\" gets the volume lowered calmly without conflict.",
+                "ja": "\"sorry to bug you\" と \"would you mind... a bit?\" で、角を立てず穏やかに音量調整をお願いできます。",
+                "ne": "\"Sorry to bug you\" र \"would you mind... a bit?\" ले झगडा नगरी शान्त ढंगले आवाज कम गर्न लगाउँछ।",
+                "zh": "先说“sorry to bug you”再用“would you mind... a bit?”提要求，既礼貌又不伤邻里和气。",
+                "ko": "\"sorry to bug you\"와 \"would you mind... a bit?\"을 쓰면 얼굴 붉히지 않고 차분하게 부탁할 수 있어요."
+              }
+            },
+            {
+              "id": "l23-cl-3b",
+              "situation": {
+                "en": "Checking if your own music was too loud",
+                "ja": "自分たちの音がうるさくなかったか翌日気遣って聞く",
+                "ne": "आफ्नो घरको म्युजिक अलि चर्को भयो कि भनी भोलिपल्ट सोध्दा",
+                "zh": "次日主动询问邻居昨晚自家音乐是否太吵",
+                "ko": "어젯밤 우리 집 음악 소리가 너무 컸는지 먼저 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check in",
+                "ja": "気遣いの確認",
+                "ne": "तपाईंको सोधाइ",
+                "zh": "你主动关心",
+                "ko": "먼저 물어보기"
+              },
+              "replyRole": {
+                "en": "Neighbor replies",
+                "ja": "隣人の返し",
+                "ne": "छिमेकीको जवाफ",
+                "zh": "邻居回应",
+                "ko": "이웃의 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l23-p-4",
+                  "en": "Sorry, was our music too loud last night?",
+                  "spokenText": "Sorry, was our music too loud last night?",
+                  "meaning": {
+                    "en": "Checking if your own music was too loud",
+                    "ja": "すみません、昨夜うちの音楽うるさすぎませんでしたか？",
+                    "ne": "माफ गर्नुस् है, हिजो राति हाम्रो म्युजिक अलि चर्को भएको थियो कि?",
+                    "zh": "不好意思，昨晚我们放音乐是不是太吵了？",
+                    "ko": "죄송해요, 어젯밤에 저희 음악 소리가 너무 컸나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l23-r-6",
+                  "en": "Honestly a little after midnight - appreciate you asking!",
+                  "spokenText": "Honestly a little after midnight, appreciate you asking!",
+                  "tag": {
+                    "en": "Honest + kind",
+                    "ja": "正直＋感謝",
+                    "ne": "इमानदार जवाफ",
+                    "zh": "坦诚致谢",
+                    "ko": "솔직+감사"
+                  },
+                  "meaning": {
+                    "en": "Checking if your own music was too loud",
+                    "ja": "正直、夜12時過ぎに少しだけ響いてました。気にかけてくれてありがとうございます！",
+                    "ne": "साँच्चै भन्नुपर्दा मध्यरातपछि अलि सुनिएको थियो - सोध्नुभएकोमा धन्यवाद!",
+                    "zh": "老实说半夜十二点后有一点点吵 - 不过很感谢你特意来问！",
+                    "ko": "솔직히 자정 넘어서 조금 들렸어요 - 그래도 먼저 물어봐 주셔서 감사해요!"
+                  }
+                },
+                {
+                  "id": "l23-r-6b",
+                  "en": "Not at all, I barely heard anything!",
+                  "spokenText": "Not at all, I barely heard anything!",
+                  "tag": {
+                    "en": "Reassure",
+                    "ja": "問題なし",
+                    "ne": "ढुक्क पार्ने",
+                    "zh": "安抚没事",
+                    "ko": "괜찮다고 안심"
+                  },
+                  "meaning": {
+                    "en": "Checking if your own music was too loud",
+                    "ja": "いえいえ全然、ほとんど聞こえませんでしたよ！",
+                    "ne": "अहँ पटक्कै होइन, मैले त खासै आवाज नै सुनिनँ!",
+                    "zh": "完全不吵，我几乎没听到什么声音！",
+                    "ko": "전혀요, 소리가 거의 안 들렸어요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Checking in after a gathering builds instant goodwill, and pairing honest feedback with \"appreciate you asking\" keeps zero awkwardness.",
+                "ja": "集まりの翌日に「うるさくなかったですか」と聞くだけで印象がぐっと良くなり、聞かれた側も「気にかけてくれてありがとう」で穏やかに返せます。",
+                "ne": "भेलालगत्तै सोध्दा छिमेकीमा राम्रो प्रभाव पर्छ, र 'सोध्नुभएकोमा धन्यवाद' जोड्दा कुनै तिक्तता रहँदैन।",
+                "zh": "聚会次日主动问一句就能赢得邻居好感；对方如实反馈时加上“很感谢你特意来问”，双方都不会尴尬。",
+                "ko": "모임 다음 날 먼저 물어보는 것만으로도 좋은 인상을 주고, 답할 때도 '물어봐 주셔서 감사해요'를 덧붙이면 어색함이 없어요."
+              }
+            },
+            {
+              "id": "l23-cl-4",
+              "situation": {
+                "en": "Resolving a blocked car in a shared parking spot",
+                "ja": "共用駐車場で出られない車を穏やかに確認する",
+                "ne": "साझा पार्किङमा बाटो छेकिएको गाडीबारे सोध्दा",
+                "zh": "在共用车位礼貌请挡道的车主挪车",
+                "ko": "공용 주차장에서 막힌 차 정중히 빼 달라고 하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask nicely",
+                "ja": "あなたの聞き方",
+                "ne": "तपाईंको सोधाइ",
+                "zh": "你客气询问",
+                "ko": "정중한 확인"
+              },
+              "replyRole": {
+                "en": "Neighbor replies",
+                "ja": "相手の返し",
+                "ne": "छिमेकीको जवाफ",
+                "zh": "邻居回应",
+                "ko": "이웃의 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l23-p-5",
+                  "en": "Hey, any chance that's your silver Civic? Could I squeeze out real quick?",
+                  "spokenText": "Hey, any chance that's your silver Civic? Could I squeeze out real quick?",
+                  "meaning": {
+                    "en": "Resolving a blocked car in a shared parking spot",
+                    "ja": "すみません、あのシルバーのシビックってもしかしてお宅のですか？さっと車を出させてもらってもいいですか？",
+                    "ne": "ए, कतै त्यो सिल्भर सिभिक तपाईंको त होइन? म एकछिन मेरो गाडी बाहिर निकाल्न पाउँछु कि?",
+                    "zh": "嗨，请问那辆银色思域是你的吗？能让我先挪出去一下吗？",
+                    "ko": "혹시 저 은색 시빅 차주분이신가요? 제가 잠깐 차 좀 뺄 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l23-r-7",
+                  "en": "Oh yeah, that's me - let me move it right now!",
+                  "spokenText": "Oh yeah, that's me, let me move it right now!",
+                  "meaning": {
+                    "en": "Resolving a blocked car in a shared parking spot",
+                    "ja": "あ、はい、うちのです！今すぐ動かしますね。",
+                    "ne": "ए अँ, मेरो हो - म अहिल्यै सारिदिन्छु है!",
+                    "zh": "噢对，是我的车 - 我这就去挪一下！",
+                    "ko": "아 네, 제 차예요 - 지금 바로 빼 드릴게요!"
+                  }
+                },
+                {
+                  "id": "l23-r-8",
+                  "en": "Not mine, sorry - might be 2C's guest.",
+                  "spokenText": "Not mine, sorry, might be 2C's guest.",
+                  "meaning": {
+                    "en": "Resolving a blocked car in a shared parking spot",
+                    "ja": "ごめんなさい、うちじゃないです。2Cのお客さんかも。",
+                    "ne": "मेरो त होइन माफ गर्नुस् - २सी को पाहुनाको हुन सक्छ।",
+                    "zh": "不好意思不是我的 - 可能是2C客人的车。",
+                    "ko": "죄송해요, 제 차는 아니에요 - 아마 2C호 손님 차일 거예요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Polite, zero-blame way to resolve blocked driveways or tandem parking.",
+                "ja": "誰かを責める響きゼロで、縦列駐車や出入り口の車移動をお願いできます。",
+                "ne": "कसैलाई दोष नलगाई पार्किङबाट गाडी निकाल्न विनम्र अनुरोध गर्ने तरिका।",
+                "zh": "毫无指责感，客气解决双排停车或车道被挡的问题。",
+                "ko": "탓하는 느낌 전혀 없이 겹주차나 막힌 차로를 정중하게 해결하는 표현이에요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l23-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Move-In Day: Meeting Neighbor Ben Over a Package",
+            "ja": "引っ越し当日：荷物を通じて隣人のベンと初対面",
+            "ne": "बसाइँ सरेको दिन: पार्सलमार्फत छिमेकी बेनसँग चिनजान",
+            "zh": "搬家当天：因错放包裹认识对门邻居本",
+            "ko": "이사 첫날: 잘못 온 택배로 이웃 벤과 인사하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Friday afternoon in the apartment hallway. Sakura just moved into 4A with her roommate Emma and bumps into her across-the-hall neighbor Ben holding a misdelivered box.",
+            "ja": "金曜の午後、アパートの廊下にて。ルームメイトのエマと一緒に4Aへ引っ越してきたばかりのサクラは、誤配された箱を手にした向かいの住人ベンと顔を合わせます。",
+            "ne": "शुक्रबार दिउँसो अपार्टमेन्टको करिडोरमा। रूममेट एमासँग भर्खरै ४ए मा सरेकी सकुराको भेट गलत ढोकामा पुगेको बक्स बोकेका पारिपट्टिका छिमेकी बेनसँग हुन्छ।",
+            "zh": "周五下午在公寓走廊。刚和室友艾玛一起搬进4A的樱，碰巧遇到手里拿着错投包裹的对门邻居本。",
+            "ko": "금요일 오후 아파트 복도. 룸메이트 엠마와 막 4A호로 이사 온 사쿠라가 잘못 배달된 상자를 들고 있는 맞은편 이웃 벤과 마주칩니다."
+          },
+          "turns": [
+            {
+              "id": "l23-c1-t1",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Hey! I'm Sakura in 4A - just moved in across the hall.",
+              "spokenText": "Hey! I'm Sakura in 4A, just moved in across the hall.",
+              "highlights": [
+                "just moved in across the hall"
+              ],
+              "meaning": {
+                "en": "Hey! I'm Sakura in 4A - just moved in across the hall.",
+                "ja": "こんにちは！向かいの4Aに引っ越してきたサクラです。",
+                "ne": "नमस्ते! म ४ए की सकुरा हुँ - भर्खरै पारिपट्टि सरेर आएको।",
+                "zh": "嗨！我是住4A的樱 - 刚搬到对门。",
+                "ko": "안녕하세요! 맞은편 4A호로 막 이사 온 사쿠라예요."
+              }
+            },
+            {
+              "id": "l23-c1-t2",
+              "who": "Ben",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Welcome, neighbor! Your package got left by my door - here!",
+              "spokenText": "Welcome, neighbor! Your package got left by my door, here!",
+              "highlights": [
+                "Welcome, neighbor!",
+                "Your package got left by my door"
+              ],
+              "meaning": {
+                "en": "Welcome, neighbor! Your package got left by my door - here!",
+                "ja": "ようこそ、お隣さん！お宅の荷物がうちのドアの前に届いてましたよ、どうぞ！",
+                "ne": "स्वागत छ छिमेकी! तपाईंको पार्सल मेरो ढोकानेर छोडिएको रहेछ - लिनुस् त!",
+                "zh": "欢迎呀新邻居！你的快递放到我门口了 - 给！",
+                "ko": "반가워요 이웃님! 택배가 저희 집 문 앞에 잘못 놓였더라고요 - 여기요!"
+              }
+            },
+            {
+              "id": "l23-c1-t3",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Oh awesome, thank you - I've been waiting on that!",
+              "spokenText": "Oh awesome, thank you, I've been waiting on that!",
+              "highlights": [
+                "Oh awesome, thank you - I've been waiting on that!"
+              ],
+              "meaning": {
+                "en": "Oh awesome, thank you - I've been waiting on that!",
+                "ja": "わあ助かります、ありがとうございます！ずっと届くのを待ってたんです。",
+                "ne": "ओहो कस्तो राम्रो, धन्यवाद - म यही पार्सल कुरिरहेको थिएँ!",
+                "zh": "哇太棒了，谢谢你 - 我一直等着这个快递呢！",
+                "ko": "아 정말 고마워요 - 딱 기다리고 있던 택배였거든요!"
+              }
+            },
+            {
+              "id": "l23-c1-t4",
+              "who": "Ben",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Anytime! Let me know if you ever need someone to grab a package.",
+              "spokenText": "Anytime! Let me know if you ever need someone to grab a package.",
+              "highlights": [
+                "Let me know if you ever need someone to grab a package"
+              ],
+              "meaning": {
+                "en": "Anytime! Let me know if you ever need someone to grab a package.",
+                "ja": "いつでもどうぞ！荷物を受け取ってほしいときは遠慮なく言ってくださいね。",
+                "ne": "जहिले नि भइहाल्छ! कहिल्यै पार्सल टिपिदिनुपर्ने भयो भने बेधडक भन्नुस् है।",
+                "zh": "客气啥！以后需要人帮忙代收包裹随时跟我说。",
+                "ko": "언제든지요! 택배 대신 받아 줄 사람 필요하면 편하게 말씀하세요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Roommate Heads-Ups & Reconnecting with Friends",
+        "ja": "ルームメイトへの来客連絡と友達との予定合わせ",
+        "ne": "रूममेटलाई पाहुनाको जानकारी र साथीसँग भेट्ने सल्लाह",
+        "zh": "室友留宿打招呼与老友约饭叙旧",
+        "ko": "룸메이트 손님 사전 공유 & 친구와 저녁 약속 잡기"
+      },
+      "shortTitle": {
+        "en": "Roommates & Catch-Ups",
+        "ja": "来客連絡と友達との再会",
+        "ne": "पाहुना जानकारी र भेटघाट",
+        "zh": "室友知会与老友约饭",
+        "ko": "손님 공유와 친구 약속"
+      },
+      "lead": {
+        "en": "Give your roommate a considerate heads-up before guests visit or crash overnight, and lock in real dinner plans with friends.",
+        "ja": "友達が遊びに来るときや泊まるときの事前連絡と、しばらく会えていない友人をごはんに誘う表現を身につけましょう。",
+        "ne": "साथी घरमा आउने वा बास बस्ने कुरा रूममेटलाई पहिल्यै बताउन र पुरानो साथीसँग डिनर पक्का गर्न सिक्नुहोस्।",
+        "zh": "朋友来玩或借宿前提前知会室友，并把“改天聚”变成真正落地的本周晚饭约定。",
+        "ko": "친구가 놀러 오거나 자고 갈 때 룸메이트에게 미리 알리고, 바빠서 못 본 친구와 진짜 저녁 약속을 잡아 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "reunion-smile",
+      "phraseSceneCaption": {
+        "en": "Checking in with a roommate about weekend guests and locking in a catch-up dinner on the calendar.",
+        "ja": "週末に友達が泊まりに来る相談をルームメイトにしつつ、久しぶりに会う予定を決める場面です。",
+        "ne": "साथी बास बस्ने कुराबारे रूममेटसँग सोध्दै यो हप्ताको डिनर योजना पक्का गर्ने क्षण।",
+        "zh": "跟室友提前商量周末朋友借宿的事，并顺便约好这周聚餐叙旧。",
+        "ko": "주말에 친구가 자고 가도 될지 룸메이트에게 묻고, 밀린 수다를 나눌 저녁 약속을 잡는 장면이에요."
+      },
+      "phraseSeed": 232,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l23-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l23-cl-5",
+              "situation": {
+                "en": "Giving a roommate a heads-up before friends visit",
+                "ja": "友達が遊びに来る前にルームメイトへ一言伝える",
+                "ne": "साथी आउनुअघि रूममेटलाई जानकारी दिँदा",
+                "zh": "朋友来玩前提前跟室友打招呼",
+                "ko": "친구가 놀러 오기 전 룸메이트에게 미리 알리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You give a heads-up",
+                "ja": "事前の連絡",
+                "ne": "तपाईंको जानकारी",
+                "zh": "你提前说",
+                "ko": "미리 알리기"
+              },
+              "replyRole": {
+                "en": "Roommate replies",
+                "ja": "ルームメイトの返し",
+                "ne": "रूममेटको जवाफ",
+                "zh": "室友回应",
+                "ko": "룸메이트 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l23-p-6",
+                  "en": "Heads up, Maya's coming over around 7 - we'll mostly be in my room.",
+                  "spokenText": "Heads up, Maya's coming over around 7, we'll mostly be in my room.",
+                  "meaning": {
+                    "en": "Giving a roommate a heads-up before friends visit",
+                    "ja": "一応連絡ね、7時ごろマヤが来るんだけど、だいたい私の部屋にいると思う。",
+                    "ne": "जानकारीको लागि है, माया ७ बजेतिर आउँदै छिन् - हामी प्रायः मेरै कोठामा हुनेछौं।",
+                    "zh": "跟你说一声，Maya七点左右过来 - 我们基本都在我房间待着。",
+                    "ko": "미리 말해 둘게, 7시쯤 마야가 놀러 오는데 거의 내 방에 있을 거야."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l23-r-9",
+                  "en": "Sounds good, thanks for the heads-up!",
+                  "spokenText": "Sounds good, thanks for the heads-up!",
+                  "meaning": {
+                    "en": "Giving a roommate a heads-up before friends visit",
+                    "ja": "了解、事前に教えてくれてありがとう！",
+                    "ne": "हुन्छ, पहिल्यै भनेकोमा धन्यवाद!",
+                    "zh": "没问题，谢谢你提前跟我说！",
+                    "ko": "좋아, 미리 말해 줘서 고마워!"
+                  }
+                },
+                {
+                  "id": "l23-r-10",
+                  "en": "Awesome, tell her I said hi!",
+                  "spokenText": "Awesome, tell her I said hi!",
+                  "meaning": {
+                    "en": "Giving a roommate a heads-up before friends visit",
+                    "ja": "いいね、マヤにもよろしく言っといて！",
+                    "ne": "बढिया, उनलाई मेरो नमस्ते सुनाइदेऊ है!",
+                    "zh": "好呀，替我跟她问声好！",
+                    "ko": "좋네, 마야한테 안부 전해 줘!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Tells your roommate when and where so shared spaces never feel ambushed.",
+                "ja": "時間と過ごす場所を伝えておくと、共有スペースで鉢合わせして驚くことがありません。",
+                "ne": "कतिखेर आउने र कहाँ बस्ने भनिदिँदा साझा ठाउँमा अचानक असहज हुँदैन।",
+                "zh": "说明时间和主要待在哪儿，室友在公共区域就不会觉得突然。",
+                "ko": "언제 오는지와 주로 어디에 있을지 알려 주면 공용 공간에서 당황할 일이 없어요."
+              }
+            },
+            {
+              "id": "l23-cl-6",
+              "situation": {
+                "en": "Asking & replying about an overnight guest",
+                "ja": "友達が1泊していいか聞き、快くOK・または別日を提案する",
+                "ne": "साथी एक रात बास बस्न मिल्छ भनी सोध्दा र जवाफ दिँदा",
+                "zh": "询问室友能否让朋友借宿一晚及回应",
+                "ko": "친구가 하룻밤 자고 가도 될지 묻고 답하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask first",
+                "ja": "まず確認する",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你先问",
+                "ko": "먼저 물어보기"
+              },
+              "replyRole": {
+                "en": "Roommate replies",
+                "ja": "ルームメイトの返し",
+                "ne": "रूममेटको जवाफ",
+                "zh": "室友回应",
+                "ko": "룸메이트 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l23-p-7",
+                  "en": "Hey, do you mind if my friend crashes here Saturday night?",
+                  "spokenText": "Hey, do you mind if my friend crashes here Saturday night?",
+                  "meaning": {
+                    "en": "Asking & replying about an overnight guest",
+                    "ja": "ねえ、土曜の夜に友達がうちに泊まっていっても大丈夫かな？",
+                    "ne": "ए, शनिबार राति मेरो साथी यहाँ बास बस्दा तिमीलाई ठीकै हुन्छ?",
+                    "zh": "嘿，周六晚上我朋友在咱们这儿借宿一晚，你介意吗？",
+                    "ko": "있잖아, 토요일 밤에 내 친구 여기서 하룻밤 자고 가도 괜찮을까?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l23-r-11",
+                  "en": "Yeah, totally fine - thanks for the heads-up!",
+                  "spokenText": "Yeah, totally fine, thanks for the heads-up!",
+                  "tag": {
+                    "en": "Green light",
+                    "ja": "快くOK",
+                    "ne": "सजिलै अनुमति",
+                    "zh": "爽快答应",
+                    "ko": "흔쾌히 OK"
+                  },
+                  "meaning": {
+                    "en": "Asking & replying about an overnight guest",
+                    "ja": "うん、全然いいよ！事前に教えてくれてありがとう。",
+                    "ne": "अँ, मजाले हुन्छ नि - पहिल्यै जानकारी दिएकोमा धन्यवाद!",
+                    "zh": "完全没问题呀 - 谢谢你提前跟我说一声！",
+                    "ko": "응, 완전 괜찮아 - 미리 말해 줘서 고마워!"
+                  }
+                },
+                {
+                  "id": "l23-r-12",
+                  "en": "Actually I have an early morning - could we keep it quiet after eleven?",
+                  "spokenText": "Actually I have an early morning, could we keep it quiet after eleven?",
+                  "tag": {
+                    "en": "Gentle boundary",
+                    "ja": "穏やかなお願い",
+                    "ne": "सहज सीमा",
+                    "zh": "温和约法",
+                    "ko": "부드러운 조건"
+                  },
+                  "meaning": {
+                    "en": "Asking & replying about an overnight guest",
+                    "ja": "実は次の日朝が早いんだ。11時以降は静かめにしてもらえるかな？",
+                    "ne": "खासमा भोलिपल्ट मेरो बिहानै काम छ - एघार बजेपछि अलि शान्त राख्न मिल्ला?",
+                    "zh": "其实我第二天一早有事，十一点后能安静一点吗？",
+                    "ko": "사실 다음 날 일찍 나가야 해서 그러는데 11시 넘어서만 좀 조용히 해 줄 수 있을까?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Checking before inviting overnight guests keeps shared apartments stress-free.",
+                "ja": "泊まりの来客は事前に一言聞いておくと、ルームシェアがずっと快適になります。",
+                "ne": "रातभरि बस्ने पाहुना बोलाउनुअघि एक वचन सोध्दा साझा बसाइ सधैं सहज रहन्छ।",
+                "zh": "有朋友过夜前先问一句室友，合租生活会省去很多小摩擦。",
+                "ko": "자고 가는 손님은 초대하기 전에 먼저 물어보면 룸메이트 사이가 훨씬 편안해져요."
+              }
+            },
+            {
+              "id": "l23-cl-7",
+              "situation": {
+                "en": "Reconnecting warmly with a friend & locking in real plans",
+                "ja": "久しぶりに会った友達と近況を聞き合い、具体的な予定を立てる",
+                "ne": "व्यस्ततापछि भेटिएको साथीसँग हालखबर साट्दै पक्का योजना बनाउँदा",
+                "zh": "重逢老友热情寒暄并把见面落实下来",
+                "ko": "오랜만에 만난 친구와 반갑게 인사하고 실제 약속 잡기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Friend says",
+                "ja": "友達のひとこと",
+                "ne": "साथीले सोध्दा",
+                "zh": "朋友寒暄",
+                "ko": "친구의 인사"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l23-p-8",
+                  "en": "Feels like I haven't seen you in forever! What have you been up to lately?",
+                  "spokenText": "Feels like I haven't seen you in forever! What have you been up to lately?",
+                  "meaning": {
+                    "en": "Reconnecting warmly with a friend & locking in real plans",
+                    "ja": "めっちゃ久しぶりな気がする！最近はどうしてた？",
+                    "ne": "कति जुगपछि भेटेजस्तो लाग्यो! आजभोलि के-कस्ता काममा व्यस्त छौ नि?",
+                    "zh": "感觉好久没见了！你最近都在忙些什么呀？",
+                    "ko": "진짜 백만 년 만에 보는 것 같아! 요즘 뭐 하고 지냈어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l23-r-13",
+                  "en": "So good to see you! Busy month - we need a proper catch-up.",
+                  "spokenText": "So good to see you! Busy month, we need a proper catch-up.",
+                  "tag": {
+                    "en": "Warm catch-up",
+                    "ja": "再会の喜び",
+                    "ne": "न्यानो भेट",
+                    "zh": "热情叙旧",
+                    "ko": "반가운 재회"
+                  },
+                  "meaning": {
+                    "en": "Reconnecting warmly with a friend & locking in real plans",
+                    "ja": "会えてほんと嬉しい！今月バタバタだったから、ゆっくり近況報告し合わなきゃね。",
+                    "ne": "भेटेर सारै खुसी लाग्यो! यो महिना व्यस्त भइयो - अब मजाले गफ गर्नुपर्छ।",
+                    "zh": "见到你太开心了！这阵子太忙，咱们真得找时间好好叙叙旧。",
+                    "ko": "만나서 너무 반갑다! 이번 달 정신없었네 - 우리 날 잡아서 제대로 수다 떨어야 해."
+                  }
+                },
+                {
+                  "id": "l23-r-14",
+                  "en": "Life's been crazy lately, let's get dinner on the calendar this week.",
+                  "spokenText": "Life's been crazy lately, let's get dinner on the calendar this week.",
+                  "tag": {
+                    "en": "Lock in a plan",
+                    "ja": "予定を決める",
+                    "ne": "मिति पक्का",
+                    "zh": "敲定约饭",
+                    "ko": "약속 확정"
+                  },
+                  "meaning": {
+                    "en": "Reconnecting warmly with a friend & locking in real plans",
+                    "ja": "最近バタバタだったよね、今週どこかで夜ごはんの予定入れようよ。",
+                    "ne": "आजकल जिन्दगी एकदम दौडधुपमा बित्यो, यो हप्ता डिनरको मिति पक्का गरौँ न।",
+                    "zh": "最近忙得飞起，咱们这周把晚饭约上吧。",
+                    "ko": "요즘 너무 정신없었지, 이번 주에 저녁 약속 꼭 잡자."
+                  }
+                },
+                {
+                  "id": "l23-r-15",
+                  "en": "We really need to hang out soon - are you free Thursday?",
+                  "spokenText": "We really need to hang out soon, are you free Thursday?",
+                  "tag": {
+                    "en": "Pick a day",
+                    "ja": "曜日を提案",
+                    "ne": "बार तोक्ने",
+                    "zh": "提议具体某天",
+                    "ko": "요일 제안"
+                  },
+                  "meaning": {
+                    "en": "Reconnecting warmly with a friend & locking in real plans",
+                    "ja": "ほんとそろそろ集まらなきゃね - 木曜日って空いてる？",
+                    "ne": "हामी छिट्टै भेट्नैपर्छ - बिहीबार फुर्सद छ तिमीलाई?",
+                    "zh": "咱们真得尽快聚聚了 - 你周四有空吗？",
+                    "ko": "우리 진짜 조만간 한 번 봐야 해 - 목요일에 시간 돼?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Turns vague \"miss you\" energy into an actual plan on the calendar that deepens friendship.",
+                "ja": "「会いたいね」で終わらせず、カレンダーに入れる具体的な予定に変えて友情を深めます。",
+                "ne": "'भेटौँला नि' भन्ने अधुरो कुरालाई वास्तविक डिनर योजनामा बदल्दा मित्रता गहिरिन्छ।",
+                "zh": "把口头上的“好想你”变成敲定日期的实际约饭，让友情更进一步。",
+                "ko": "막연한 '언제 밥 먹자'를 실제 일정으로 바꿔서 우정을 돈독하게 해 줘요."
+              }
+            }
+          ],
+          "note": {
+            "en": "\"Crash\" (\"Mind if my friend crashes on the couch?\") is everyday casual English for sleeping over for a night or two - it has nothing to do with breaking anything.",
+            "ja": "**Crash**（例：**Mind if my friend crashes on the couch?**）は「1〜2晩気軽に泊まる・寝かせてもらう」という日常のカジュアル表現で、何かを壊したりぶつけたりする意味は全くありません。",
+            "ne": "**Crash** (जस्तै **Mind if my friend crashes on the couch?**) को अर्थ एक-दुई रात सामान्य रूपमा बास बस्नु वा सुत्नु भन्ने हुन्छ - यसको कुनै सामान फुटाउने वा ठोक्काउने सँग कुनै सम्बन्ध छैन।",
+            "zh": "**Crash**（比如 **Mind if my friend crashes on the couch?**）在日常口语里表示“借宿一两晚、凑合睡一觉”，跟撞坏东西完全没关系。",
+            "ko": "**Crash** (예: **Mind if my friend crashes on the couch?**)는 일상 구어에서 '하루 이틀 편하게 자고 가다'라는 뜻이에요. 무언가를 부수거나 충돌한다는 뜻과는 전혀 관련이 없답니다."
+          }
+        },
+        {
+          "kind": "conversation",
+          "id": "l23-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Inside 4A: Roommate Emma & Weekend Guest Plans",
+            "ja": "4Aの部屋で：エマへの来客連絡と今週のディナー約束",
+            "ne": "४ए कोठाभित्र: रूममेट एमासँग पाहुना र डिनर योजना",
+            "zh": "回到4A：和室友艾玛沟通留宿与约饭",
+            "ko": "4A호 집 안에서: 룸메이트 엠마와 손님 및 저녁 약속 잡기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Later that afternoon inside apartment 4A. After unpacking her delivery, Sakura checks in with her roommate Emma about a weekend visitor and catching up with their friend Maya.",
+            "ja": "その日の午後、4Aの部屋の中にて。荷物を開けたサクラは、週末に泊まりに来る友だちのことや共通の友人マヤと集まる予定をエマと相談します。",
+            "ne": "त्यही दिउँसो ४ए अपार्टमेन्टभित्र। पार्सल खोलिसकेपछि सकुरा रूममेट एमासँग सप्ताहन्तको पाहुना र साथी माया सँग भेट्ने योजनाबारे सल्लाह गर्छिन्।",
+            "zh": "当天下午晚些时候在4A公寓里。拆完快递后，樱向室友艾玛提前打招呼询问周末朋友借宿的事，并聊起约好友玛雅聚餐。",
+            "ko": "그날 오후 늦게 4A호 집 안. 택배를 정리한 사쿠라는 룸메이트 엠마에게 주말 손님 이야기를 꺼내며 친구 마야와 함께 볼 저녁 약속을 잡습니다."
+          },
+          "turns": [
+            {
+              "id": "l23-c2-t1",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Hey, do you mind if my friend crashes here Saturday night?",
+              "spokenText": "Hey, do you mind if my friend crashes here Saturday night?",
+              "highlights": [
+                "do you mind if my friend crashes here Saturday night?"
+              ],
+              "meaning": {
+                "en": "Hey, do you mind if my friend crashes here Saturday night?",
+                "ja": "ねえ、土曜の夜に友達がうちに泊まっていってもいいかな？",
+                "ne": "ए, शनिबार राति मेरो साथी यहाँ बास बस्दा ठीकै हुन्छ नि?",
+                "zh": "嘿，周六晚上我朋友在咱这儿借宿一晚你介意吗？",
+                "ko": "있잖아, 토요일 밤에 내 친구 여기서 자고 가도 괜찮을까?"
+              }
+            },
+            {
+              "id": "l23-c2-t2",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Yeah, totally fine - thanks for the heads-up! Maya's coming by tonight.",
+              "spokenText": "Yeah, totally fine, thanks for the heads-up! Maya's coming by tonight.",
+              "highlights": [
+                "Yeah, totally fine - thanks for the heads-up!"
+              ],
+              "meaning": {
+                "en": "Yeah, totally fine - thanks for the heads-up! Maya's coming by tonight.",
+                "ja": "うん、全然いいよ、事前にありがとう！今夜はマヤがうちに寄るんだ。",
+                "ne": "अँ, मजाले हुन्छ - पहिल्यै भनेकोमा धन्यवाद! आज साँझ चाहिँ माया आउँदै छिन्।",
+                "zh": "完全没问题，谢谢提前说一声！今晚玛雅也会过来坐坐。",
+                "ko": "응, 완전 괜찮아, 미리 말해 줘서 고마워! 오늘 저녁엔 마야가 잠깐 들를 거야."
+              }
+            },
+            {
+              "id": "l23-c2-t3",
+              "who": "Sakura",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Oh nice! We three need to hang out soon.",
+              "spokenText": "Oh nice! We three need to hang out soon.",
+              "highlights": [
+                "hang out soon"
+              ],
+              "meaning": {
+                "en": "Oh nice! We three need to hang out soon.",
+                "ja": "おお、いいね！そろそろまた3人でゆっくり集まりたいよね。",
+                "ne": "ओहो कस्तो राम्रो! हामी तीन जना छिट्टै सँगै बसेर गफ गर्नुपर्छ।",
+                "zh": "噢太好了！咱们仨真该尽快聚一聚了。",
+                "ko": "오 좋다! 우리 셋이 조만간 제대로 한번 뭉쳐야 해."
+              }
+            },
+            {
+              "id": "l23-c2-t4",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Right? Life's been crazy lately, let's get dinner on the calendar this week.",
+              "spokenText": "Right? Life's been crazy lately, let's get dinner on the calendar this week.",
+              "highlights": [
+                "let's get dinner on the calendar this week"
+              ],
+              "meaning": {
+                "en": "Right? Life's been crazy lately, let's get dinner on the calendar this week.",
+                "ja": "だよね？最近バタバタだったし、今週みんなで夜ごはんの予定入れようよ。",
+                "ne": "हो त नि! आजकल खुब व्यस्त भइयो, यो हप्ता डिनरको मिति पक्का गरौँ न।",
+                "zh": "可不是嘛！最近忙得飞起，咱们这周把晚饭约上吧。",
+                "ko": "그치? 요즘 너무 정신없었으니까 이번 주에 저녁 약속 꼭 잡자."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l23-p-1",
+      "en": "Hey! I'm Sam in 4A - just moved in across the hall.",
+      "spokenText": "Hey! I'm Sam in 4A, just moved in across the hall.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Welcome, neighbor! Let me know if you ever need someone to grab a package for you.",
+        "spokenText": "Welcome, neighbor! Let me know if you ever need someone to grab a package for you."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "Introducing yourself across the hall & offering a favor - Giving your unit number builds instant neighbor trust, and offering to grab a package is friendly without overstepping.",
+        "ja": "廊下で引っ越しのあいさつをして荷物の受け取りを申し出る（部屋番号を添えると一気に親近感が生まれ、荷物の受け取り協力は重すぎないちょうどいい親切になります。）",
+        "ne": "करिडोरमा छिमेकीसँग परिचय र सहयोगको प्रस्ताव राख्दा (कोठा नम्बर बताउँदा तुरुन्तै विश्वास बढ्छ, र पार्सल टिपिदिने प्रस्ताव सहज र मित्रवत् सुनिन्छ।)",
+        "zh": "在走廊向新邻居介绍自己并互留善意（报上门牌号能立刻拉近距离，顺手帮忙收快递既实用又不过界。）",
+        "ko": "복도에서 이사 인사 나누고 작은 도움 제안하기 (호수를 함께 말하면 금방 친근해지고, 택배를 받아 주겠다는 제안은 부담 없는 좋은 배려예요.)"
+      },
+      "meaning": {
+        "en": "Introducing yourself across the hall & offering a favor",
+        "ja": "こんにちは！向かいの4Aに引っ越してきたサムです。",
+        "ne": "नमस्ते! म ४ए को साम हुँ - भर्खरै पारिपट्टि सरेर आएको।",
+        "zh": "嗨！我是住4A的Sam - 刚搬到对门。",
+        "ko": "안녕하세요! 맞은편 4A호로 막 이사 온 샘이에요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 23,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l23-r-1",
+      "en": "Welcome, neighbor! Let me know if you ever need someone to grab a package for you.",
+      "spokenText": "Welcome, neighbor! Let me know if you ever need someone to grab a package for you.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! I'm Sam in 4A - just moved in across the hall.\" (Giving your unit number builds instant neighbor trust, and offering to grab a package is friendly without overstepping.)",
+        "ja": "「Hey! I'm Sam in 4A - just moved in across the hall.」と言われたときの返事（部屋番号を添えると一気に親近感が生まれ、荷物の受け取り協力は重すぎないちょうどいい親切になります。）",
+        "ne": "\"Hey! I'm Sam in 4A - just moved in across the hall.\" भन्दा फर्काउने जवाफ (कोठा नम्बर बताउँदा तुरुन्तै विश्वास बढ्छ, र पार्सल टिपिदिने प्रस्ताव सहज र मित्रवत् सुनिन्छ।)",
+        "zh": "当对方说“Hey! I'm Sam in 4A - just moved in across the hall.”时的回应（报上门牌号能立刻拉近距离，顺手帮忙收快递既实用又不过界。）",
+        "ko": "\"Hey! I'm Sam in 4A - just moved in across the hall.\"라고 말을 걸어왔을 때의 대답 (호수를 함께 말하면 금방 친근해지고, 택배를 받아 주겠다는 제안은 부담 없는 좋은 배려예요.)"
+      },
+      "meaning": {
+        "en": "Introducing yourself across the hall & offering a favor",
+        "ja": "ようこそ、お隣さん！荷物の受け取りをお願いしたいときはいつでも言ってくださいね。",
+        "ne": "स्वागत छ छिमेकी! कहिल्यै पार्सल टिपिदिनुपर्ने भयो भने बेधडक भन्नुस् है।",
+        "zh": "欢迎呀新邻居！以后要是需要人帮忙代收包裹，随时跟我说一声。",
+        "ko": "반가워요 이웃님! 혹시 택배 대신 받아 줄 사람 필요하면 언제든 말씀하세요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 24,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l23-r-2",
+      "en": "Oh hey! I'm Maya in 4B - nice to finally meet you.",
+      "spokenText": "Oh hey! I'm Maya in 4B, nice to finally meet you.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! I'm Sam in 4A - just moved in across the hall.\" (Giving your unit number builds instant neighbor trust, and offering to grab a package is friendly without overstepping.)",
+        "ja": "「Hey! I'm Sam in 4A - just moved in across the hall.」と言われたときの返事（部屋番号を添えると一気に親近感が生まれ、荷物の受け取り協力は重すぎないちょうどいい親切になります。）",
+        "ne": "\"Hey! I'm Sam in 4A - just moved in across the hall.\" भन्दा फर्काउने जवाफ (कोठा नम्बर बताउँदा तुरुन्तै विश्वास बढ्छ, र पार्सल टिपिदिने प्रस्ताव सहज र मित्रवत् सुनिन्छ।)",
+        "zh": "当对方说“Hey! I'm Sam in 4A - just moved in across the hall.”时的回应（报上门牌号能立刻拉近距离，顺手帮忙收快递既实用又不过界。）",
+        "ko": "\"Hey! I'm Sam in 4A - just moved in across the hall.\"라고 말을 걸어왔을 때의 대답 (호수를 함께 말하면 금방 친근해지고, 택배를 받아 주겠다는 제안은 부담 없는 좋은 배려예요.)"
+      },
+      "meaning": {
+        "en": "Introducing yourself across the hall & offering a favor",
+        "ja": "あ、こんにちは！4Bのマヤです。お会いできてうれしいです。",
+        "ne": "ए नमस्ते! म ४बी की माया हुँ - भेटेर खुसी लाग्यो।",
+        "zh": "噢嗨！我住4B叫Maya - 很高兴终于见到你。",
+        "ko": "어 안녕하세요! 저 4B호 마야예요 - 만나서 반갑네요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 25,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l23-p-2",
+      "en": "Hey! Your package got left by my door - here you go.",
+      "spokenText": "Hey! Your package got left by my door, here you go.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Oh awesome, thank you - I've been waiting on that!",
+        "spokenText": "Oh awesome, thank you, I've been waiting on that!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "When a neighbor drops off your misdelivered package - Warm enthusiasm builds instant goodwill in a shared apartment building.",
+        "ja": "誤配された荷物を隣人が届けてくれたとき（「待ってたんです、助かりました！」と明るく伝えるとご近所関係がぐっと良くなります。）",
+        "ne": "गलत ढोकामा पुगेको पार्सल छिमेकीले ल्याइदिँदा ('मैले यही कुरिरहेको थिएँ' भनी खुसीसाथ धन्यवाद दिँदा छिमेकीसँग आत्मीयता बढ्छ।)",
+        "zh": "邻居把投递错门的包裹送来给你时（热情说一句“我正等这个呢”，能迅速拉近邻里之间的好感。）",
+        "ko": "잘못 배달된 택배를 이웃이 챙겨 건네줄 때 ('딱 기다리던 거였어요'라고 반갑게 인사하면 이웃 사이가 금세 따뜻해져요.)"
+      },
+      "meaning": {
+        "en": "When a neighbor drops off your misdelivered package",
+        "ja": "こんにちは！お宅の荷物がうちのドアの前に置いてありましたよ、どうぞ。",
+        "ne": "नमस्ते! तपाईंको पार्सल मेरो ढोकानेर छोडिएको रहेछ - लिनुस् त।",
+        "zh": "嗨！你的包裹放到我门口了 - 给你。",
+        "ko": "안녕하세요! 택배가 저희 집 문 앞에 잘못 놓였더라고요 - 여기요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 26,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l23-r-3",
+      "en": "Oh awesome, thank you - I've been waiting on that!",
+      "spokenText": "Oh awesome, thank you, I've been waiting on that!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! Your package got left by my door - here you go.\" (Warm enthusiasm builds instant goodwill in a shared apartment building.)",
+        "ja": "「Hey! Your package got left by my door - here you go.」と言われたときの返事（「待ってたんです、助かりました！」と明るく伝えるとご近所関係がぐっと良くなります。）",
+        "ne": "\"Hey! Your package got left by my door - here you go.\" भन्दा फर्काउने जवाफ ('मैले यही कुरिरहेको थिएँ' भनी खुसीसाथ धन्यवाद दिँदा छिमेकीसँग आत्मीयता बढ्छ।)",
+        "zh": "当对方说“Hey! Your package got left by my door - here you go.”时的回应（热情说一句“我正等这个呢”，能迅速拉近邻里之间的好感。）",
+        "ko": "\"Hey! Your package got left by my door - here you go.\"라고 말을 걸어왔을 때의 대답 ('딱 기다리던 거였어요'라고 반갑게 인사하면 이웃 사이가 금세 따뜻해져요.)"
+      },
+      "meaning": {
+        "en": "When a neighbor drops off your misdelivered package",
+        "ja": "わあ助かります、ありがとうございます！ずっと届くのを待ってたんです。",
+        "ne": "ओहो कस्तो राम्रो, धेरै धन्यवाद - म यही पार्सल कुरिरहेको थिएँ!",
+        "zh": "哇太棒了，非常感谢 - 我一直盼着这个快递呢！",
+        "ko": "아 정말 고마워요 - 딱 기다리고 있던 택배였거든요!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 27,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-r-4",
+      "en": "You're a lifesaver! Appreciate you bringing it over.",
+      "spokenText": "You're a lifesaver! Appreciate you bringing it over.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! Your package got left by my door - here you go.\" (Warm enthusiasm builds instant goodwill in a shared apartment building.)",
+        "ja": "「Hey! Your package got left by my door - here you go.」と言われたときの返事（「待ってたんです、助かりました！」と明るく伝えるとご近所関係がぐっと良くなります。）",
+        "ne": "\"Hey! Your package got left by my door - here you go.\" भन्दा फर्काउने जवाफ ('मैले यही कुरिरहेको थिएँ' भनी खुसीसाथ धन्यवाद दिँदा छिमेकीसँग आत्मीयता बढ्छ।)",
+        "zh": "当对方说“Hey! Your package got left by my door - here you go.”时的回应（热情说一句“我正等这个呢”，能迅速拉近邻里之间的好感。）",
+        "ko": "\"Hey! Your package got left by my door - here you go.\"라고 말을 걸어왔을 때의 대답 ('딱 기다리던 거였어요'라고 반갑게 인사하면 이웃 사이가 금세 따뜻해져요.)"
+      },
+      "meaning": {
+        "en": "When a neighbor drops off your misdelivered package",
+        "ja": "ほんと助かりました！わざわざ持ってきてくれてありがとうございます。",
+        "ne": "धेरै गुण लगाउनुभयो! ल्याइदिनुभएकोमा मनदेखि धन्यवाद।",
+        "zh": "真是帮大忙了！谢谢你特意拿过来。",
+        "ko": "진짜 살았어요! 직접 가져다주셔서 감사합니다."
+      },
+      "scene": "offer-carry-box",
+      "seed": 28,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-p-3",
+      "en": "Hey, sorry to bug you - would you mind turning the bass down a bit?",
+      "spokenText": "Hey, sorry to bug you, would you mind turning the bass down a bit?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Oh my bad! Turning it down right now.",
+        "spokenText": "Oh my bad! Turning it down right now."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "Asking a neighbor to lower late-night music - Starting with \"sorry to bug you\" and \"would you mind... a bit?\" gets the volume lowered calmly without conflict.",
+        "ja": "深夜の音量を穏やかに下げてもらうよう頼む（\"sorry to bug you\" と \"would you mind... a bit?\" で、角を立てず穏やかに音量調整をお願いできます。）",
+        "ne": "राति अबेरको म्युजिक नम्र भई कम गर्न अनुरोध गर्दा (\"Sorry to bug you\" र \"would you mind... a bit?\" ले झगडा नगरी शान्त ढंगले आवाज कम गर्न लगाउँछ।)",
+        "zh": "礼貌请邻居把深夜音乐低音调小（先说“sorry to bug you”再用“would you mind... a bit?”提要求，既礼貌又不伤邻里和气。）",
+        "ko": "밤늦은 음악 소음을 차분하게 줄여 달라고 부탁하기 (\"sorry to bug you\"와 \"would you mind... a bit?\"을 쓰면 얼굴 붉히지 않고 차분하게 부탁할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking a neighbor to lower late-night music",
+        "ja": "すみません、夜分に失礼します - 重低音を少しだけ下げてもらえますか？",
+        "ne": "माफ गर्नुस् है डिस्टर्ब गरेकोमा - म्युजिकको बास अलि कम गरिदिन सक्नुहुन्छ कि?",
+        "zh": "嗨，不好意思打扰一下 - 能麻烦把低音稍微调小一点吗？",
+        "ko": "저기, 방해해서 죄송한데요 - 베이스 소리만 조금 줄여 주실 수 있을까요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 29,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-r-5",
+      "en": "Oh my bad! Turning it down right now.",
+      "spokenText": "Oh my bad! Turning it down right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, sorry to bug you - would you mind turning the bass down a bit?\" (Starting with \"sorry to bug you\" and \"would you mind... a bit?\" gets the volume lowered calmly without conflict.)",
+        "ja": "「Hey, sorry to bug you - would you mind turning the bass down a bit?」と言われたときの返事（\"sorry to bug you\" と \"would you mind... a bit?\" で、角を立てず穏やかに音量調整をお願いできます。）",
+        "ne": "\"Hey, sorry to bug you - would you mind turning the bass down a bit?\" भन्दा फर्काउने जवाफ (\"Sorry to bug you\" र \"would you mind... a bit?\" ले झगडा नगरी शान्त ढंगले आवाज कम गर्न लगाउँछ।)",
+        "zh": "当对方说“Hey, sorry to bug you - would you mind turning the bass down a bit?”时的回应（先说“sorry to bug you”再用“would you mind... a bit?”提要求，既礼貌又不伤邻里和气。）",
+        "ko": "\"Hey, sorry to bug you - would you mind turning the bass down a bit?\"라고 말을 걸어왔을 때의 대답 (\"sorry to bug you\"와 \"would you mind... a bit?\"을 쓰면 얼굴 붉히지 않고 차분하게 부탁할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking a neighbor to lower late-night music",
+        "ja": "あ、ごめんなさい！今すぐ音下げますね。",
+        "ne": "ए मेरो गल्ती! म अहिल्यै सानो पारिहाल्छु है।",
+        "zh": "噢不好意思！我这就调小点。",
+        "ko": "아 죄송해요! 지금 바로 소리 줄일게요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 30,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-r-5b",
+      "en": "Sure thing, sorry about that - I'll lower it.",
+      "spokenText": "Sure thing, sorry about that, I'll lower it.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, sorry to bug you - would you mind turning the bass down a bit?\" (Starting with \"sorry to bug you\" and \"would you mind... a bit?\" gets the volume lowered calmly without conflict.)",
+        "ja": "「Hey, sorry to bug you - would you mind turning the bass down a bit?」と言われたときの返事（\"sorry to bug you\" と \"would you mind... a bit?\" で、角を立てず穏やかに音量調整をお願いできます。）",
+        "ne": "\"Hey, sorry to bug you - would you mind turning the bass down a bit?\" भन्दा फर्काउने जवाफ (\"Sorry to bug you\" र \"would you mind... a bit?\" ले झगडा नगरी शान्त ढंगले आवाज कम गर्न लगाउँछ।)",
+        "zh": "当对方说“Hey, sorry to bug you - would you mind turning the bass down a bit?”时的回应（先说“sorry to bug you”再用“would you mind... a bit?”提要求，既礼貌又不伤邻里和气。）",
+        "ko": "\"Hey, sorry to bug you - would you mind turning the bass down a bit?\"라고 말을 걸어왔을 때의 대답 (\"sorry to bug you\"와 \"would you mind... a bit?\"을 쓰면 얼굴 붉히지 않고 차분하게 부탁할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking a neighbor to lower late-night music",
+        "ja": "もちろんです、すみませんでした - 下げますね。",
+        "ne": "अवश्य, त्यसका लागि माफ गर्नुस् - म कम गरिहाल्छु।",
+        "zh": "没问题，不好意思啊 - 我这就调小。",
+        "ko": "물론이죠, 죄송해요 - 소리 줄일게요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 31,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-p-4",
+      "en": "Sorry, was our music too loud last night?",
+      "spokenText": "Sorry, was our music too loud last night?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Honestly a little after midnight - appreciate you asking!",
+        "spokenText": "Honestly a little after midnight, appreciate you asking!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "Checking if your own music was too loud - Checking in after a gathering builds instant goodwill, and pairing honest feedback with \"appreciate you asking\" keeps zero awkwardness.",
+        "ja": "自分たちの音がうるさくなかったか翌日気遣って聞く（集まりの翌日に「うるさくなかったですか」と聞くだけで印象がぐっと良くなり、聞かれた側も「気にかけてくれてありがとう」で穏やかに返せます。）",
+        "ne": "आफ्नो घरको म्युजिक अलि चर्को भयो कि भनी भोलिपल्ट सोध्दा (भेलालगत्तै सोध्दा छिमेकीमा राम्रो प्रभाव पर्छ, र 'सोध्नुभएकोमा धन्यवाद' जोड्दा कुनै तिक्तता रहँदैन।)",
+        "zh": "次日主动询问邻居昨晚自家音乐是否太吵（聚会次日主动问一句就能赢得邻居好感；对方如实反馈时加上“很感谢你特意来问”，双方都不会尴尬。）",
+        "ko": "어젯밤 우리 집 음악 소리가 너무 컸는지 먼저 확인하기 (모임 다음 날 먼저 물어보는 것만으로도 좋은 인상을 주고, 답할 때도 '물어봐 주셔서 감사해요'를 덧붙이면 어색함이 없어요.)"
+      },
+      "meaning": {
+        "en": "Checking if your own music was too loud",
+        "ja": "すみません、昨夜うちの音楽うるさすぎませんでしたか？",
+        "ne": "माफ गर्नुस् है, हिजो राति हाम्रो म्युजिक अलि चर्को भएको थियो कि?",
+        "zh": "不好意思，昨晚我们放音乐是不是太吵了？",
+        "ko": "죄송해요, 어젯밤에 저희 음악 소리가 너무 컸나요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 32,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-r-6",
+      "en": "Honestly a little after midnight - appreciate you asking!",
+      "spokenText": "Honestly a little after midnight, appreciate you asking!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry, was our music too loud last night?\" (Checking in after a gathering builds instant goodwill, and pairing honest feedback with \"appreciate you asking\" keeps zero awkwardness.)",
+        "ja": "「Sorry, was our music too loud last night?」と言われたときの返事（集まりの翌日に「うるさくなかったですか」と聞くだけで印象がぐっと良くなり、聞かれた側も「気にかけてくれてありがとう」で穏やかに返せます。）",
+        "ne": "\"Sorry, was our music too loud last night?\" भन्दा फर्काउने जवाफ (भेलालगत्तै सोध्दा छिमेकीमा राम्रो प्रभाव पर्छ, र 'सोध्नुभएकोमा धन्यवाद' जोड्दा कुनै तिक्तता रहँदैन।)",
+        "zh": "当对方说“Sorry, was our music too loud last night?”时的回应（聚会次日主动问一句就能赢得邻居好感；对方如实反馈时加上“很感谢你特意来问”，双方都不会尴尬。）",
+        "ko": "\"Sorry, was our music too loud last night?\"라고 말을 걸어왔을 때의 대답 (모임 다음 날 먼저 물어보는 것만으로도 좋은 인상을 주고, 답할 때도 '물어봐 주셔서 감사해요'를 덧붙이면 어색함이 없어요.)"
+      },
+      "meaning": {
+        "en": "Checking if your own music was too loud",
+        "ja": "正直、夜12時過ぎに少しだけ響いてました。気にかけてくれてありがとうございます！",
+        "ne": "साँच्चै भन्नुपर्दा मध्यरातपछि अलि सुनिएको थियो - सोध्नुभएकोमा धन्यवाद!",
+        "zh": "老实说半夜十二点后有一点点吵 - 不过很感谢你特意来问！",
+        "ko": "솔직히 자정 넘어서 조금 들렸어요 - 그래도 먼저 물어봐 주셔서 감사해요!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 33,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-r-6b",
+      "en": "Not at all, I barely heard anything!",
+      "spokenText": "Not at all, I barely heard anything!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry, was our music too loud last night?\" (Checking in after a gathering builds instant goodwill, and pairing honest feedback with \"appreciate you asking\" keeps zero awkwardness.)",
+        "ja": "「Sorry, was our music too loud last night?」と言われたときの返事（集まりの翌日に「うるさくなかったですか」と聞くだけで印象がぐっと良くなり、聞かれた側も「気にかけてくれてありがとう」で穏やかに返せます。）",
+        "ne": "\"Sorry, was our music too loud last night?\" भन्दा फर्काउने जवाफ (भेलालगत्तै सोध्दा छिमेकीमा राम्रो प्रभाव पर्छ, र 'सोध्नुभएकोमा धन्यवाद' जोड्दा कुनै तिक्तता रहँदैन।)",
+        "zh": "当对方说“Sorry, was our music too loud last night?”时的回应（聚会次日主动问一句就能赢得邻居好感；对方如实反馈时加上“很感谢你特意来问”，双方都不会尴尬。）",
+        "ko": "\"Sorry, was our music too loud last night?\"라고 말을 걸어왔을 때의 대답 (모임 다음 날 먼저 물어보는 것만으로도 좋은 인상을 주고, 답할 때도 '물어봐 주셔서 감사해요'를 덧붙이면 어색함이 없어요.)"
+      },
+      "meaning": {
+        "en": "Checking if your own music was too loud",
+        "ja": "いえいえ全然、ほとんど聞こえませんでしたよ！",
+        "ne": "अहँ पटक्कै होइन, मैले त खासै आवाज नै सुनिनँ!",
+        "zh": "完全不吵，我几乎没听到什么声音！",
+        "ko": "전혀요, 소리가 거의 안 들렸어요!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 34,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-p-5",
+      "en": "Hey, any chance that's your silver Civic? Could I squeeze out real quick?",
+      "spokenText": "Hey, any chance that's your silver Civic? Could I squeeze out real quick?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Oh yeah, that's me - let me move it right now!",
+        "spokenText": "Oh yeah, that's me, let me move it right now!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "Resolving a blocked car in a shared parking spot - Polite, zero-blame way to resolve blocked driveways or tandem parking.",
+        "ja": "共用駐車場で出られない車を穏やかに確認する（誰かを責める響きゼロで、縦列駐車や出入り口の車移動をお願いできます。）",
+        "ne": "साझा पार्किङमा बाटो छेकिएको गाडीबारे सोध्दा (कसैलाई दोष नलगाई पार्किङबाट गाडी निकाल्न विनम्र अनुरोध गर्ने तरिका।)",
+        "zh": "在共用车位礼貌请挡道的车主挪车（毫无指责感，客气解决双排停车或车道被挡的问题。）",
+        "ko": "공용 주차장에서 막힌 차 정중히 빼 달라고 하기 (탓하는 느낌 전혀 없이 겹주차나 막힌 차로를 정중하게 해결하는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Resolving a blocked car in a shared parking spot",
+        "ja": "すみません、あのシルバーのシビックってもしかしてお宅のですか？さっと車を出させてもらってもいいですか？",
+        "ne": "ए, कतै त्यो सिल्भर सिभिक तपाईंको त होइन? म एकछिन मेरो गाडी बाहिर निकाल्न पाउँछु कि?",
+        "zh": "嗨，请问那辆银色思域是你的吗？能让我先挪出去一下吗？",
+        "ko": "혹시 저 은색 시빅 차주분이신가요? 제가 잠깐 차 좀 뺄 수 있을까요?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 35,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-r-7",
+      "en": "Oh yeah, that's me - let me move it right now!",
+      "spokenText": "Oh yeah, that's me, let me move it right now!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, any chance that's your silver Civic? Could I squeeze out real quick?\" (Polite, zero-blame way to resolve blocked driveways or tandem parking.)",
+        "ja": "「Hey, any chance that's your silver Civic? Could I squeeze out real quick?」と言われたときの返事（誰かを責める響きゼロで、縦列駐車や出入り口の車移動をお願いできます。）",
+        "ne": "\"Hey, any chance that's your silver Civic? Could I squeeze out real quick?\" भन्दा फर्काउने जवाफ (कसैलाई दोष नलगाई पार्किङबाट गाडी निकाल्न विनम्र अनुरोध गर्ने तरिका।)",
+        "zh": "当对方说“Hey, any chance that's your silver Civic? Could I squeeze out real quick?”时的回应（毫无指责感，客气解决双排停车或车道被挡的问题。）",
+        "ko": "\"Hey, any chance that's your silver Civic? Could I squeeze out real quick?\"라고 말을 걸어왔을 때의 대답 (탓하는 느낌 전혀 없이 겹주차나 막힌 차로를 정중하게 해결하는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Resolving a blocked car in a shared parking spot",
+        "ja": "あ、はい、うちのです！今すぐ動かしますね。",
+        "ne": "ए अँ, मेरो हो - म अहिल्यै सारिदिन्छु है!",
+        "zh": "噢对，是我的车 - 我这就去挪一下！",
+        "ko": "아 네, 제 차예요 - 지금 바로 빼 드릴게요!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 36,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-r-8",
+      "en": "Not mine, sorry - might be 2C's guest.",
+      "spokenText": "Not mine, sorry, might be 2C's guest.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Neighbors & Hallway",
+        "ja": "ご近所と廊下の配慮",
+        "ne": "छिमेकी र करिडोर",
+        "zh": "邻里打招呼与协商",
+        "ko": "이웃 인사와 생활 배려"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, any chance that's your silver Civic? Could I squeeze out real quick?\" (Polite, zero-blame way to resolve blocked driveways or tandem parking.)",
+        "ja": "「Hey, any chance that's your silver Civic? Could I squeeze out real quick?」と言われたときの返事（誰かを責める響きゼロで、縦列駐車や出入り口の車移動をお願いできます。）",
+        "ne": "\"Hey, any chance that's your silver Civic? Could I squeeze out real quick?\" भन्दा फर्काउने जवाफ (कसैलाई दोष नलगाई पार्किङबाट गाडी निकाल्न विनम्र अनुरोध गर्ने तरिका।)",
+        "zh": "当对方说“Hey, any chance that's your silver Civic? Could I squeeze out real quick?”时的回应（毫无指责感，客气解决双排停车或车道被挡的问题。）",
+        "ko": "\"Hey, any chance that's your silver Civic? Could I squeeze out real quick?\"라고 말을 걸어왔을 때의 대답 (탓하는 느낌 전혀 없이 겹주차나 막힌 차로를 정중하게 해결하는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Resolving a blocked car in a shared parking spot",
+        "ja": "ごめんなさい、うちじゃないです。2Cのお客さんかも。",
+        "ne": "मेरो त होइन माफ गर्नुस् - २सी को पाहुनाको हुन सक्छ।",
+        "zh": "不好意思不是我的 - 可能是2C客人的车。",
+        "ko": "죄송해요, 제 차는 아니에요 - 아마 2C호 손님 차일 거예요."
+      },
+      "scene": "offer-carry-box",
+      "seed": 37,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-p-6",
+      "en": "Heads up, Maya's coming over around 7 - we'll mostly be in my room.",
+      "spokenText": "Heads up, Maya's coming over around 7, we'll mostly be in my room.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sounds good, thanks for the heads-up!",
+        "spokenText": "Sounds good, thanks for the heads-up!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Roommates & Catch-Ups",
+        "ja": "来客連絡と友達との再会",
+        "ne": "पाहुना जानकारी र भेटघाट",
+        "zh": "室友知会与老友约饭",
+        "ko": "손님 공유와 친구 약속"
+      },
+      "contextCue": {
+        "en": "Giving a roommate a heads-up before friends visit - Tells your roommate when and where so shared spaces never feel ambushed.",
+        "ja": "友達が遊びに来る前にルームメイトへ一言伝える（時間と過ごす場所を伝えておくと、共有スペースで鉢合わせして驚くことがありません。）",
+        "ne": "साथी आउनुअघि रूममेटलाई जानकारी दिँदा (कतिखेर आउने र कहाँ बस्ने भनिदिँदा साझा ठाउँमा अचानक असहज हुँदैन।)",
+        "zh": "朋友来玩前提前跟室友打招呼（说明时间和主要待在哪儿，室友在公共区域就不会觉得突然。）",
+        "ko": "친구가 놀러 오기 전 룸메이트에게 미리 알리기 (언제 오는지와 주로 어디에 있을지 알려 주면 공용 공간에서 당황할 일이 없어요.)"
+      },
+      "meaning": {
+        "en": "Giving a roommate a heads-up before friends visit",
+        "ja": "一応連絡ね、7時ごろマヤが来るんだけど、だいたい私の部屋にいると思う。",
+        "ne": "जानकारीको लागि है, माया ७ बजेतिर आउँदै छिन् - हामी प्रायः मेरै कोठामा हुनेछौं।",
+        "zh": "跟你说一声，Maya七点左右过来 - 我们基本都在我房间待着。",
+        "ko": "미리 말해 둘게, 7시쯤 마야가 놀러 오는데 거의 내 방에 있을 거야."
+      },
+      "scene": "offer-carry-box",
+      "seed": 38,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l23-r-9",
+      "en": "Sounds good, thanks for the heads-up!",
+      "spokenText": "Sounds good, thanks for the heads-up!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Roommates & Catch-Ups",
+        "ja": "来客連絡と友達との再会",
+        "ne": "पाहुना जानकारी र भेटघाट",
+        "zh": "室友知会与老友约饭",
+        "ko": "손님 공유와 친구 약속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Heads up, Maya's coming over around 7 - we'll mostly be in my room.\" (Tells your roommate when and where so shared spaces never feel ambushed.)",
+        "ja": "「Heads up, Maya's coming over around 7 - we'll mostly be in my room.」と言われたときの返事（時間と過ごす場所を伝えておくと、共有スペースで鉢合わせして驚くことがありません。）",
+        "ne": "\"Heads up, Maya's coming over around 7 - we'll mostly be in my room.\" भन्दा फर्काउने जवाफ (कतिखेर आउने र कहाँ बस्ने भनिदिँदा साझा ठाउँमा अचानक असहज हुँदैन।)",
+        "zh": "当对方说“Heads up, Maya's coming over around 7 - we'll mostly be in my room.”时的回应（说明时间和主要待在哪儿，室友在公共区域就不会觉得突然。）",
+        "ko": "\"Heads up, Maya's coming over around 7 - we'll mostly be in my room.\"라고 말을 걸어왔을 때의 대답 (언제 오는지와 주로 어디에 있을지 알려 주면 공용 공간에서 당황할 일이 없어요.)"
+      },
+      "meaning": {
+        "en": "Giving a roommate a heads-up before friends visit",
+        "ja": "了解、事前に教えてくれてありがとう！",
+        "ne": "हुन्छ, पहिल्यै भनेकोमा धन्यवाद!",
+        "zh": "没问题，谢谢你提前跟我说！",
+        "ko": "좋아, 미리 말해 줘서 고마워!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 39,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l23-r-10",
+      "en": "Awesome, tell her I said hi!",
+      "spokenText": "Awesome, tell her I said hi!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Roommates & Catch-Ups",
+        "ja": "来客連絡と友達との再会",
+        "ne": "पाहुना जानकारी र भेटघाट",
+        "zh": "室友知会与老友约饭",
+        "ko": "손님 공유와 친구 약속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Heads up, Maya's coming over around 7 - we'll mostly be in my room.\" (Tells your roommate when and where so shared spaces never feel ambushed.)",
+        "ja": "「Heads up, Maya's coming over around 7 - we'll mostly be in my room.」と言われたときの返事（時間と過ごす場所を伝えておくと、共有スペースで鉢合わせして驚くことがありません。）",
+        "ne": "\"Heads up, Maya's coming over around 7 - we'll mostly be in my room.\" भन्दा फर्काउने जवाफ (कतिखेर आउने र कहाँ बस्ने भनिदिँदा साझा ठाउँमा अचानक असहज हुँदैन।)",
+        "zh": "当对方说“Heads up, Maya's coming over around 7 - we'll mostly be in my room.”时的回应（说明时间和主要待在哪儿，室友在公共区域就不会觉得突然。）",
+        "ko": "\"Heads up, Maya's coming over around 7 - we'll mostly be in my room.\"라고 말을 걸어왔을 때의 대답 (언제 오는지와 주로 어디에 있을지 알려 주면 공용 공간에서 당황할 일이 없어요.)"
+      },
+      "meaning": {
+        "en": "Giving a roommate a heads-up before friends visit",
+        "ja": "いいね、マヤにもよろしく言っといて！",
+        "ne": "बढिया, उनलाई मेरो नमस्ते सुनाइदेऊ है!",
+        "zh": "好呀，替我跟她问声好！",
+        "ko": "좋네, 마야한테 안부 전해 줘!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 40,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l23-p-7",
+      "en": "Hey, do you mind if my friend crashes here Saturday night?",
+      "spokenText": "Hey, do you mind if my friend crashes here Saturday night?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, totally fine - thanks for the heads-up!",
+        "spokenText": "Yeah, totally fine, thanks for the heads-up!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Roommates & Catch-Ups",
+        "ja": "来客連絡と友達との再会",
+        "ne": "पाहुना जानकारी र भेटघाट",
+        "zh": "室友知会与老友约饭",
+        "ko": "손님 공유와 친구 약속"
+      },
+      "contextCue": {
+        "en": "Asking & replying about an overnight guest - Checking before inviting overnight guests keeps shared apartments stress-free.",
+        "ja": "友達が1泊していいか聞き、快くOK・または別日を提案する（泊まりの来客は事前に一言聞いておくと、ルームシェアがずっと快適になります。）",
+        "ne": "साथी एक रात बास बस्न मिल्छ भनी सोध्दा र जवाफ दिँदा (रातभरि बस्ने पाहुना बोलाउनुअघि एक वचन सोध्दा साझा बसाइ सधैं सहज रहन्छ।)",
+        "zh": "询问室友能否让朋友借宿一晚及回应（有朋友过夜前先问一句室友，合租生活会省去很多小摩擦。）",
+        "ko": "친구가 하룻밤 자고 가도 될지 묻고 답하기 (자고 가는 손님은 초대하기 전에 먼저 물어보면 룸메이트 사이가 훨씬 편안해져요.)"
+      },
+      "meaning": {
+        "en": "Asking & replying about an overnight guest",
+        "ja": "ねえ、土曜の夜に友達がうちに泊まっていっても大丈夫かな？",
+        "ne": "ए, शनिबार राति मेरो साथी यहाँ बास बस्दा तिमीलाई ठीकै हुन्छ?",
+        "zh": "嘿，周六晚上我朋友在咱们这儿借宿一晚，你介意吗？",
+        "ko": "있잖아, 토요일 밤에 내 친구 여기서 하룻밤 자고 가도 괜찮을까?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 41,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l23-r-11",
+      "en": "Yeah, totally fine - thanks for the heads-up!",
+      "spokenText": "Yeah, totally fine, thanks for the heads-up!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Roommates & Catch-Ups",
+        "ja": "来客連絡と友達との再会",
+        "ne": "पाहुना जानकारी र भेटघाट",
+        "zh": "室友知会与老友约饭",
+        "ko": "손님 공유와 친구 약속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, do you mind if my friend crashes here Saturday night?\" (Checking before inviting overnight guests keeps shared apartments stress-free.)",
+        "ja": "「Hey, do you mind if my friend crashes here Saturday night?」と言われたときの返事（泊まりの来客は事前に一言聞いておくと、ルームシェアがずっと快適になります。）",
+        "ne": "\"Hey, do you mind if my friend crashes here Saturday night?\" भन्दा फर्काउने जवाफ (रातभरि बस्ने पाहुना बोलाउनुअघि एक वचन सोध्दा साझा बसाइ सधैं सहज रहन्छ।)",
+        "zh": "当对方说“Hey, do you mind if my friend crashes here Saturday night?”时的回应（有朋友过夜前先问一句室友，合租生活会省去很多小摩擦。）",
+        "ko": "\"Hey, do you mind if my friend crashes here Saturday night?\"라고 말을 걸어왔을 때의 대답 (자고 가는 손님은 초대하기 전에 먼저 물어보면 룸메이트 사이가 훨씬 편안해져요.)"
+      },
+      "meaning": {
+        "en": "Asking & replying about an overnight guest",
+        "ja": "うん、全然いいよ！事前に教えてくれてありがとう。",
+        "ne": "अँ, मजाले हुन्छ नि - पहिल्यै जानकारी दिएकोमा धन्यवाद!",
+        "zh": "完全没问题呀 - 谢谢你提前跟我说一声！",
+        "ko": "응, 완전 괜찮아 - 미리 말해 줘서 고마워!"
+      },
+      "scene": "offer-carry-box",
+      "seed": 42,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-r-12",
+      "en": "Actually I have an early morning - could we keep it quiet after eleven?",
+      "spokenText": "Actually I have an early morning, could we keep it quiet after eleven?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Roommates & Catch-Ups",
+        "ja": "来客連絡と友達との再会",
+        "ne": "पाहुना जानकारी र भेटघाट",
+        "zh": "室友知会与老友约饭",
+        "ko": "손님 공유와 친구 약속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, do you mind if my friend crashes here Saturday night?\" (Checking before inviting overnight guests keeps shared apartments stress-free.)",
+        "ja": "「Hey, do you mind if my friend crashes here Saturday night?」と言われたときの返事（泊まりの来客は事前に一言聞いておくと、ルームシェアがずっと快適になります。）",
+        "ne": "\"Hey, do you mind if my friend crashes here Saturday night?\" भन्दा फर्काउने जवाफ (रातभरि बस्ने पाहुना बोलाउनुअघि एक वचन सोध्दा साझा बसाइ सधैं सहज रहन्छ।)",
+        "zh": "当对方说“Hey, do you mind if my friend crashes here Saturday night?”时的回应（有朋友过夜前先问一句室友，合租生活会省去很多小摩擦。）",
+        "ko": "\"Hey, do you mind if my friend crashes here Saturday night?\"라고 말을 걸어왔을 때의 대답 (자고 가는 손님은 초대하기 전에 먼저 물어보면 룸메이트 사이가 훨씬 편안해져요.)"
+      },
+      "meaning": {
+        "en": "Asking & replying about an overnight guest",
+        "ja": "実は次の日朝が早いんだ。11時以降は静かめにしてもらえるかな？",
+        "ne": "खासमा भोलिपल्ट मेरो बिहानै काम छ - एघार बजेपछि अलि शान्त राख्न मिल्ला?",
+        "zh": "其实我第二天一早有事，十一点后能安静一点吗？",
+        "ko": "사실 다음 날 일찍 나가야 해서 그러는데 11시 넘어서만 좀 조용히 해 줄 수 있을까?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 43,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-p-8",
+      "en": "Feels like I haven't seen you in forever! What have you been up to lately?",
+      "spokenText": "Feels like I haven't seen you in forever! What have you been up to lately?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "So good to see you! Busy month - we need a proper catch-up.",
+        "spokenText": "So good to see you! Busy month, we need a proper catch-up."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Roommates & Catch-Ups",
+        "ja": "来客連絡と友達との再会",
+        "ne": "पाहुना जानकारी र भेटघाट",
+        "zh": "室友知会与老友约饭",
+        "ko": "손님 공유와 친구 약속"
+      },
+      "contextCue": {
+        "en": "Reconnecting warmly with a friend & locking in real plans - Turns vague \"miss you\" energy into an actual plan on the calendar that deepens friendship.",
+        "ja": "久しぶりに会った友達と近況を聞き合い、具体的な予定を立てる（「会いたいね」で終わらせず、カレンダーに入れる具体的な予定に変えて友情を深めます。）",
+        "ne": "व्यस्ततापछि भेटिएको साथीसँग हालखबर साट्दै पक्का योजना बनाउँदा ('भेटौँला नि' भन्ने अधुरो कुरालाई वास्तविक डिनर योजनामा बदल्दा मित्रता गहिरिन्छ।)",
+        "zh": "重逢老友热情寒暄并把见面落实下来（把口头上的“好想你”变成敲定日期的实际约饭，让友情更进一步。）",
+        "ko": "오랜만에 만난 친구와 반갑게 인사하고 실제 약속 잡기 (막연한 '언제 밥 먹자'를 실제 일정으로 바꿔서 우정을 돈독하게 해 줘요.)"
+      },
+      "meaning": {
+        "en": "Reconnecting warmly with a friend & locking in real plans",
+        "ja": "めっちゃ久しぶりな気がする！最近はどうしてた？",
+        "ne": "कति जुगपछि भेटेजस्तो लाग्यो! आजभोलि के-कस्ता काममा व्यस्त छौ नि?",
+        "zh": "感觉好久没见了！你最近都在忙些什么呀？",
+        "ko": "진짜 백만 년 만에 보는 것 같아! 요즘 뭐 하고 지냈어?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 44,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-r-13",
+      "en": "So good to see you! Busy month - we need a proper catch-up.",
+      "spokenText": "So good to see you! Busy month, we need a proper catch-up.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Roommates & Catch-Ups",
+        "ja": "来客連絡と友達との再会",
+        "ne": "पाहुना जानकारी र भेटघाट",
+        "zh": "室友知会与老友约饭",
+        "ko": "손님 공유와 친구 약속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Feels like I haven't seen you in forever! What have you been up to lately?\" (Turns vague \"miss you\" energy into an actual plan on the calendar that deepens friendship.)",
+        "ja": "「Feels like I haven't seen you in forever! What have you been up to lately?」と言われたときの返事（「会いたいね」で終わらせず、カレンダーに入れる具体的な予定に変えて友情を深めます。）",
+        "ne": "\"Feels like I haven't seen you in forever! What have you been up to lately?\" भन्दा फर्काउने जवाफ ('भेटौँला नि' भन्ने अधुरो कुरालाई वास्तविक डिनर योजनामा बदल्दा मित्रता गहिरिन्छ।)",
+        "zh": "当对方说“Feels like I haven't seen you in forever! What have you been up to lately?”时的回应（把口头上的“好想你”变成敲定日期的实际约饭，让友情更进一步。）",
+        "ko": "\"Feels like I haven't seen you in forever! What have you been up to lately?\"라고 말을 걸어왔을 때의 대답 (막연한 '언제 밥 먹자'를 실제 일정으로 바꿔서 우정을 돈독하게 해 줘요.)"
+      },
+      "meaning": {
+        "en": "Reconnecting warmly with a friend & locking in real plans",
+        "ja": "会えてほんと嬉しい！今月バタバタだったから、ゆっくり近況報告し合わなきゃね。",
+        "ne": "भेटेर सारै खुसी लाग्यो! यो महिना व्यस्त भइयो - अब मजाले गफ गर्नुपर्छ।",
+        "zh": "见到你太开心了！这阵子太忙，咱们真得找时间好好叙叙旧。",
+        "ko": "만나서 너무 반갑다! 이번 달 정신없었네 - 우리 날 잡아서 제대로 수다 떨어야 해."
+      },
+      "scene": "offer-carry-box",
+      "seed": 45,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-r-14",
+      "en": "Life's been crazy lately, let's get dinner on the calendar this week.",
+      "spokenText": "Life's been crazy lately, let's get dinner on the calendar this week.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Roommates & Catch-Ups",
+        "ja": "来客連絡と友達との再会",
+        "ne": "पाहुना जानकारी र भेटघाट",
+        "zh": "室友知会与老友约饭",
+        "ko": "손님 공유와 친구 약속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Feels like I haven't seen you in forever! What have you been up to lately?\" (Turns vague \"miss you\" energy into an actual plan on the calendar that deepens friendship.)",
+        "ja": "「Feels like I haven't seen you in forever! What have you been up to lately?」と言われたときの返事（「会いたいね」で終わらせず、カレンダーに入れる具体的な予定に変えて友情を深めます。）",
+        "ne": "\"Feels like I haven't seen you in forever! What have you been up to lately?\" भन्दा फर्काउने जवाफ ('भेटौँला नि' भन्ने अधुरो कुरालाई वास्तविक डिनर योजनामा बदल्दा मित्रता गहिरिन्छ।)",
+        "zh": "当对方说“Feels like I haven't seen you in forever! What have you been up to lately?”时的回应（把口头上的“好想你”变成敲定日期的实际约饭，让友情更进一步。）",
+        "ko": "\"Feels like I haven't seen you in forever! What have you been up to lately?\"라고 말을 걸어왔을 때의 대답 (막연한 '언제 밥 먹자'를 실제 일정으로 바꿔서 우정을 돈독하게 해 줘요.)"
+      },
+      "meaning": {
+        "en": "Reconnecting warmly with a friend & locking in real plans",
+        "ja": "最近バタバタだったよね、今週どこかで夜ごはんの予定入れようよ。",
+        "ne": "आजकल जिन्दगी एकदम दौडधुपमा बित्यो, यो हप्ता डिनरको मिति पक्का गरौँ न।",
+        "zh": "最近忙得飞起，咱们这周把晚饭约上吧。",
+        "ko": "요즘 너무 정신없었지, 이번 주에 저녁 약속 꼭 잡자."
+      },
+      "scene": "offer-carry-box",
+      "seed": 46,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l23-r-15",
+      "en": "We really need to hang out soon - are you free Thursday?",
+      "spokenText": "We really need to hang out soon, are you free Thursday?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Roommates & Catch-Ups",
+        "ja": "来客連絡と友達との再会",
+        "ne": "पाहुना जानकारी र भेटघाट",
+        "zh": "室友知会与老友约饭",
+        "ko": "손님 공유와 친구 약속"
+      },
+      "contextCue": {
+        "en": "When someone says \"Feels like I haven't seen you in forever! What have you been up to lately?\" (Turns vague \"miss you\" energy into an actual plan on the calendar that deepens friendship.)",
+        "ja": "「Feels like I haven't seen you in forever! What have you been up to lately?」と言われたときの返事（「会いたいね」で終わらせず、カレンダーに入れる具体的な予定に変えて友情を深めます。）",
+        "ne": "\"Feels like I haven't seen you in forever! What have you been up to lately?\" भन्दा फर्काउने जवाफ ('भेटौँला नि' भन्ने अधुरो कुरालाई वास्तविक डिनर योजनामा बदल्दा मित्रता गहिरिन्छ।)",
+        "zh": "当对方说“Feels like I haven't seen you in forever! What have you been up to lately?”时的回应（把口头上的“好想你”变成敲定日期的实际约饭，让友情更进一步。）",
+        "ko": "\"Feels like I haven't seen you in forever! What have you been up to lately?\"라고 말을 걸어왔을 때의 대답 (막연한 '언제 밥 먹자'를 실제 일정으로 바꿔서 우정을 돈독하게 해 줘요.)"
+      },
+      "meaning": {
+        "en": "Reconnecting warmly with a friend & locking in real plans",
+        "ja": "ほんとそろそろ集まらなきゃね - 木曜日って空いてる？",
+        "ne": "हामी छिट्टै भेट्नैपर्छ - बिहीबार फुर्सद छ तिमीलाई?",
+        "zh": "咱们真得尽快聚聚了 - 你周四有空吗？",
+        "ko": "우리 진짜 조만간 한 번 봐야 해 - 목요일에 시간 돼?"
+      },
+      "scene": "offer-carry-box",
+      "seed": 47,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l23-q1",
+      "prompt": {
+        "en": "Your hallway neighbor knocks and hands you a box, saying, \"Hey! A package for 3B got left by my door - here you go.\" What is the warmest natural response?",
+        "ja": "同じ階の隣人がノックして箱を差し出し、「Hey! A package for 3B got left by my door - here you go.」と言ってくれました。最も自然で温かい返事はどれですか？",
+        "ne": "करिडोरको छिमेकीले ढोका ढकढक्याएर बक्स दिँदै भन्यो, \"Hey! A package for 3B got left by my door - here you go.\" सबैभन्दा न्यानो र स्वाभाविक जवाफ कुन हो?",
+        "zh": "走廊邻居敲门递给你一个箱子，说：“Hey! A package for 3B got left by my door - here you go.” 最自然热情的回应是哪句？",
+        "ko": "복도 이웃이 노크를 하고 상자를 건네며 \"Hey! A package for 3B got left by my door - here you go.\"라고 말해요. 가장 따뜻하고 자연스러운 대답은 무엇일까요?"
+      },
+      "options": [
+        "Oh awesome, thank you so much - I've been waiting on that!",
+        "Why did you touch my private delivery?",
+        "Delivery drivers are inefficient, goodbye.",
+        "I confirm receipt of this parcel."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Expressing warm appreciation right away makes quick hallway favors feel great for both neighbors.",
+        "ja": "「Oh awesome, thank you so much - I've been waiting on that!」と明るく感謝を伝えると、気持ちのよいご近所関係が作れます。",
+        "ne": "तुरुन्तै खुसी हुँदै धन्यवाद दिँदा छिमेकीसँगको सम्बन्ध सहज र मित्रवत् बन्छ।",
+        "zh": "当场热情道谢能让顺手帮忙的邻居感到很舒心，迅速拉近邻里关系。",
+        "ko": "반갑게 고마움을 표현하면 작은 도움을 준 이웃과 기분 좋은 관계를 만들 수 있어요."
+      }
+    },
+    {
+      "id": "l23-q2",
+      "prompt": {
+        "en": "Your roommate texts you: \"Hey, do you mind if my friend crashes here Saturday night?\" You are totally fine with their friend sleeping over. How do you reply?",
+        "ja": "ルームメイトから「Hey, do you mind if my friend crashes here Saturday night?」とメッセージが来ました。友達が泊まるのは全く問題ありません。どう返信しますか？",
+        "ne": "रूममेटले म्यासेज पठायो: \"Hey, do you mind if my friend crashes here Saturday night?\" उसको साथी एक रात बास बस्दा तपाईंलाई कुनै आपत्ति छैन। कसरी जवाफ दिनुहुन्छ?",
+        "zh": "室友给你发消息：“Hey, do you mind if my friend crashes here Saturday night?” 你完全不介意TA朋友来借宿一晚。你怎么回？",
+        "ko": "룸메이트가 \"Hey, do you mind if my friend crashes here Saturday night?\"라고 문자를 보냈어요. 친구가 자고 가도 전혀 상관없을 때 어떻게 답장할까요?"
+      },
+      "options": [
+        "Only if he promises not to break the furniture!",
+        "Yes, I do mind very much, welcome!",
+        "Yeah, totally fine - thanks for the heads-up!",
+        "Why is your friend having an accident here?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Crash\" simply means sleep over casually for a night or two, and \"Yeah, totally fine - thanks for the heads-up!\" gives a clear green light.",
+        "ja": "「crash」は気軽に一晩泊まるという意味で、何かを壊す意味ではありません。「Yeah, totally fine - thanks for the heads-up!」で快くOKできます。",
+        "ne": "\"Crash\" को अर्थ सामान्य रूपमा एक रात बास बस्नु हो (केही फुटाउनु होइन), र \"Yeah, totally fine - thanks for the heads-up!\" ले स्पष्ट सहमति दिन्छ।",
+        "zh": "这里的“crash”只是借宿一晚的意思，不是撞坏东西；用“Yeah, totally fine - thanks for the heads-up!”就能爽快答应。",
+        "ko": "여기서 \"crash\"는 가볍게 하룻밤 자고 간다는 뜻이에요. \"Yeah, totally fine - thanks for the heads-up!\"으로 흔쾌히 승낙할 수 있어요."
+      }
+    },
+    {
+      "id": "l23-q3",
+      "prompt": {
+        "en": "It is past midnight on a weeknight and your neighbor's speaker bass is vibrating through the wall. How do you ask them calmly to lower it?",
+        "ja": "平日の深夜0時過ぎ、隣人のスピーカーの重低音が壁ごしに響いています。角を立てずに音を下げてもらうには何と言いますか？",
+        "ne": "हप्ताको बीचमा मध्यरात भइसक्यो र छिमेकीको स्पिकरको बास भित्ताबाट थर्किरहेको छ। झगडा नगरी शान्त पारामा आवाज कम गर्न कसरी भन्नुहुन्छ?",
+        "zh": "工作日过了午夜十二点，邻居音箱的低音震得墙壁嗡嗡响。你怎么平和客气地请对方调小？",
+        "ko": "평일 자정이 넘었는데 옆집 스피커 베이스 소리가 벽을 타고 울려요. 얼굴 붉히지 않고 차분하게 줄여 달라고 하려면 어떻게 말할까요?"
+      },
+      "options": [
+        "Turn off your terrible music immediately!",
+        "Do you know what time it is right now?",
+        "I am reporting your speakers to the police.",
+        "Hey, sorry to bug you - would you mind turning the bass down a bit?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Softening with \"sorry to bug you\" and \"would you mind ... a bit?\" gets the volume lowered without starting neighbor drama.",
+        "ja": "「sorry to bug you」と「would you mind ... a bit?」を添えることで、関係を悪くせずに音量を下げてもらえます。",
+        "ne": "\"Sorry to bug you\" र \"would you mind ... a bit?\" प्रयोग गर्दा छिमेकीसँग मनमुटाव नगरी आवाज घटाउन लगाउन सकिन्छ।",
+        "zh": "加上“sorry to bug you”和“would you mind ... a bit?”既礼貌又有分寸，能和平解决问题。",
+        "ko": "\"sorry to bug you\"와 \"would you mind ... a bit?\"으로 부드럽게 말하면 이웃과 트러블 없이 소리를 줄여 달라고 할 수 있어요."
+      }
+    },
+    {
+      "id": "l23-q4",
+      "prompt": {
+        "en": "Your friend Maya is coming over around 7 PM tonight. How do you give your roommate a considerate heads-up?",
+        "ja": "今夜7時ごろ友達のマヤが遊びに来ます。ルームメイトが驚かないよう配慮して事前連絡するなら何と言いますか？",
+        "ne": "आज साँझ ७ बजेतिर तपाईंकी साथी माया आउँदै छिन्। रूममेटलाई असहज नहोस् भनेर कसरी पूर्वजानकारी दिनुहुन्छ?",
+        "zh": "你朋友Maya今晚七点左右过来玩。你怎么体贴地提前跟室友打个招呼？",
+        "ko": "오늘 저녁 7시쯤 친구 마야가 집에 놀러 와요. 룸메이트를 배려해서 미리 알려 주려면 뭐라고 할까요?"
+      },
+      "options": [
+        "Do not enter the hallway after 7 PM.",
+        "Heads up, Maya's coming over around 7 - we'll mostly be in my room.",
+        "A visitor will occupy this residence tonight.",
+        "You must stay out of our way at seven."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Sharing both the arrival time and where you will hang out makes shared apartment life effortless.",
+        "ja": "来る時間と主にどこで過ごすかを一言伝えておくと、ルームメイトも安心して過ごせます。",
+        "ne": "आउने समय र कहाँ बस्ने भन्ने दुवै कुरा पहिले भनिदिँदा साझा अपार्टमेन्टमा बस्न एकदम सहज हुन्छ।",
+        "zh": "提前告知来访时间和主要待在哪个区域，能让合租生活非常省心。",
+        "ko": "방문 시간과 주로 머물 공간을 함께 알려 주면 룸메이트도 편하게 지낼 수 있어요."
+      }
+    },
+    {
+      "id": "l23-q5",
+      "prompt": {
+        "en": "You run into a close friend on the street after a crazy month, and they say, \"Feels like I haven't seen you in forever! How've you been?\" How do you reply and turn it into a real plan?",
+        "ja": "バタバタしていた1ヶ月のあと道で親友にばったり会い、「Feels like I haven't seen you in forever! How've you been?」と言われました。温かく返しつつ実際の予定につなげるには何と言いますか？",
+        "ne": "एकदम व्यस्त महिनापछि बाटोमा मिल्ने साथीसँग जम्काभेट हुँदा उसले भन्यो, \"Feels like I haven't seen you in forever! How've you been?\" न्यानो जवाफ दिँदै भेट्ने पक्का योजना कसरी बनाउनुहुन्छ?",
+        "zh": "忙乱了一个月后你在街上偶遇好友，对方说：“Feels like I haven't seen you in forever! How've you been?” 你怎么热情回应并把见面落实下来？",
+        "ko": "정신없던 한 달을 보낸 뒤 길에서 친한 친구를 마주쳤더니 \"Feels like I haven't seen you in forever! How've you been?\"이라고 해요. 반갑게 답하면서 실제 약속으로 이어 가려면 뭐라고 할까요?"
+      },
+      "options": [
+        "So good to see you! Life's been crazy lately - let's get dinner on the calendar this week.",
+        "I have existed normally during the past month.",
+        "My schedule prevented visual contact with you.",
+        "Goodbye, maybe we will meet next year."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Pairing warm excitement with \"let's get dinner on the calendar this week\" turns a quick street run-in into real quality time.",
+        "ja": "再会を喜びつつ「let's get dinner on the calendar this week」と具体的に誘うことで、立ち話で終わらず予定が決まります。",
+        "ne": "भेट्दाको खुसीसँगै \"let's get dinner on the calendar this week\" जोड्दा बाटोको छोटो भेट वास्तविक डिनर योजनामा बदलिन्छ।",
+        "zh": "在热情寒暄后加上“let's get dinner on the calendar this week”，能把街头偶遇变成真正的聚餐计划。",
+        "ko": "반가움을 표현하면서 \"let's get dinner on the calendar this week\"라고 덧붙이면 스쳐 가는 인사를 실제 약속으로 만들 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 22,
+    "title": "Reading Moods, Needing Space & Making Up",
+    "localizedTitle": {
+      "en": "Reading Moods, Needing Space & Making Up",
+      "ja": "気分の察し合い・ひとり時間・仲直り",
+      "ne": "मूड बुझ्ने, एकान्त समय माग्ने र मेलमिलाप गर्ने",
+      "zh": "察觉情绪、留出独处空间与和解",
+      "ko": "기분 살피기, 혼자만의 시간 요청하기, 화해하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 24,
+    "title": "Dating, Defining Vibes & Relationship Updates",
+    "localizedTitle": {
+      "en": "Dating, Defining Vibes & Relationship Updates",
+      "ja": "デートのお誘い・関係性の確認・恋愛の近況報告",
+      "ne": "डेटिङ, सम्बन्धको संकेत बुझ्ने र अपडेट सुनाउने",
+      "zh": "约会邀请、确认氛围与感情近况",
+      "ko": "데이트 신청, 분위기 확인, 연애 근황 전하기"
+    }
+  }
+}

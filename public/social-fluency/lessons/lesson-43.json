@@ -1,0 +1,2622 @@
+{
+  "lessonNumber": 43,
+  "slug": "fast-casual-counters-takeout-and-delivery-apps",
+  "title": "Fast-Casual Counters, Takeout & Delivery Apps",
+  "localizedTitle": {
+    "en": "Fast-Casual Counters, Takeout & Delivery Apps",
+    "ja": "ファストカジュアル・テイクアウト・デリバリーアプリ",
+    "ne": "फास्ट-क्याजुअल काउन्टर, टेकआउट र डेलिभरी एप",
+    "zh": "快休闲餐厅、外带自提与外卖App",
+    "ko": "패스트캐주얼 카운터, 포장 픽업 & 배달 앱"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "A",
+  "subunitTitle": "Cafes, Restaurants, Delivery & Bars",
+  "localizedSubunitTitle": {
+    "en": "Cafes, Restaurants, Delivery & Bars",
+    "ja": "カフェ・レストラン・テイクアウト・バー",
+    "ne": "क्याफे, रेस्टुरेन्ट, डेलिभरी र बार",
+    "zh": "咖啡馆、餐厅堂食、外卖与酒吧",
+    "ko": "카페 · 레스토랑 · 포장 배달 · 바"
+  },
+  "goal": {
+    "en": "Customize bowls and sandwiches down a fast counter line, pick up mobile orders, and coordinate delivery or missing items smoothly.",
+    "ja": "ボウルやサンドイッチの具材カスタム、モバイルオーダーの受け取り、配達や入れ忘れへの対応をスムーズに行えるようになります。",
+    "ne": "कचौरा वा स्यान्डविच बनाउने लाइनमा सामग्री रोज्न, मोबाइल अर्डर पिकअप गर्न र डेलिभरी वा छुटेको सामानबारे सहजै कुरा गर्न सिक्नुहोस्।",
+    "zh": "在快节奏点餐线流利定制碗餐与三明治，顺畅自提手机订单，并礼貌处理外卖交接或漏餐。",
+    "ko": "빠르게 진행되는 카운터에서 볼이나 샌드위치 재료를 고르고, 모바일 주문을 픽업하며, 배달 안내와 누락 메뉴 확인까지 자연스럽게 해봐요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Build-your-own bowl and sandwich counters fire three or four rapid questions in a row while moving your tray down the line. Having crisp customization chunks and quick pickup scripts keeps lunch effortless and fixes takeout mix-ups fast.",
+        "ja": "自分で具材を選ぶボウルやサンドイッチのお店では、トレイを動かしながら3〜4つの質問がテンポよく続きます。カスタマイズの短い定番表現や受け取りの一言を知っておけば、ランチの注文も入れ忘れの確認も驚くほどラクになります。",
+        "ne": "आफैंले सामग्री छान्ने बाउल वा स्यान्डविच काउन्टरमा ट्रे सार्दै लगातार तीन-चारवटा छिटा प्रश्नहरू सोधिन्छन्। सामग्री घटाउने-थप्ने छोटा वाक्य र पिकअप गर्ने तरिका थाहा भए खाजा अर्डर गर्न र छुटेका परिकार मिलाउन एकदमै सजिलो हुन्छ।",
+        "zh": "自选碗餐和三明治柜台会一边推着托盘一边连问三四个问题。掌握简短的配料定制表达和自提话术，不仅点午餐毫不费力，遇到漏装也能马上礼貌解决。",
+        "ko": "직접 재료를 고르는 볼이나 샌드위치 매장에서는 트레이를 옮기며 서너 가지 질문이 연달아 이어져요. 짧은 커스텀 표현과 픽업 멘트를 익혀 두면 점심 주문도 여유롭고 누락된 메뉴도 금방 해결할 수 있어요."
+      }
+    ],
+    "scene": "cafe-counter",
+    "sceneFraming": "spot",
+    "seed": 43
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Fast-Casual Menu & Takeout Words",
+        "ja": "ファストカジュアルのメニュー＆受取ワード",
+        "ne": "फास्ट-क्याजुअल मेनु र टेकआउट शब्दहरू",
+        "zh": "快休闲菜单与外带词汇",
+        "ko": "패스트캐주얼 메뉴 · 픽업 단어"
+      },
+      "shortTitle": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "lead": {
+        "en": "Quickly review bases, proteins, toppings, sauce phrases, and pickup terms before ordering down the line.",
+        "ja": "ベース、メイン具材、トッピング、ソースの頼み方、受け取り棚や置き配の単語を先に整理しましょう。",
+        "ne": "लाइनमा उभिनुअघि बेस, प्रोटिन, टपिङ्स, सस र पिकअप सेल्फका शब्दहरू चिनौँ।",
+        "zh": "点餐前先按顺序过一遍打底主食、蛋白质、配料、酱汁和自提配送高频词。",
+        "ko": "줄에 서기 전에 베이스, 단백질, 토핑, 소스 표현과 픽업 용어를 한눈에 정리해요."
+      },
+      "accent": "warm",
+      "phraseScene": "cafe-counter",
+      "phraseSceneCaption": {
+        "en": "Fast-casual bowl, wrap, topping, and takeout terms you hear at every build-your-own line.",
+        "ja": "ボウルやサンドイッチの注文台・受け取り棚でよく耳にする言葉をまとめました。",
+        "ne": "बाउल बनाउने काउन्टर र पिकअप सेल्फमा लगातार आउने मुख्य शब्दहरू।",
+        "zh": "沿自助点餐台点碗餐、选配料和取外卖袋时最常用的高频词。",
+        "ko": "주문 라인과 픽업 선반에서 바로 들리는 핵심 단어들을 먼저 모아봤어요."
+      },
+      "phraseSeed": 431,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l43-vocab-prep",
+          "title": {
+            "en": "Fast-Casual Menu & Takeout Words",
+            "ja": "ファストカジュアルのメニュー＆受取ワード",
+            "ne": "फास्ट-क्याजुअल मेनु र टेकआउट शब्दहरू",
+            "zh": "快休闲菜单与外带词汇",
+            "ko": "패스트캐주얼 메뉴 · 픽업 단어"
+          },
+          "topicSlug": "cafe-dining",
+          "groups": [
+            {
+              "id": "l43-vp-g1",
+              "title": {
+                "en": "Bases & Formats",
+                "ja": "ベースとスタイル",
+                "ne": "बेस र परिकारको रूप",
+                "zh": "打底主食与餐型",
+                "ko": "베이스 · 메뉴 형태"
+              },
+              "items": [
+                {
+                  "id": "l43-vc-1",
+                  "en": "base",
+                  "spokenText": "base",
+                  "shortGloss": {
+                    "ja": "土台の主食",
+                    "ne": "तलको भाग",
+                    "zh": "打底主食",
+                    "ko": "베이스"
+                  },
+                  "meaning": {
+                    "en": "the bottom layer of a bowl, such as rice, greens, or noodles",
+                    "ja": "ボウルの土台になる主食・野菜（ご飯、葉物野菜、麺など）",
+                    "ne": "बाउलको तल्लो तहमा राखिने भात, सागपात वा नुडल्स",
+                    "zh": "碗餐底层的打底食材（如米饭、蔬菜或面条）",
+                    "ko": "볼 맨 아래에 까는 밥, 채소, 면 등의 기본 재료"
+                  },
+                  "example": "Pick your base before choosing toppings.",
+                  "exampleSpokenText": "Pick your base before choosing toppings.",
+                  "exampleUnderline": "base"
+                },
+                {
+                  "id": "l43-vp-2",
+                  "en": "bowl",
+                  "spokenText": "bowl",
+                  "shortGloss": {
+                    "ja": "ボウル",
+                    "ne": "बाउल",
+                    "zh": "碗餐",
+                    "ko": "볼 메뉴"
+                  },
+                  "meaning": {
+                    "en": "a custom meal layered in a round bowl instead of a tortilla or bread",
+                    "ja": "パンやトルティーヤではなくボウルに盛りつけるカスタムメニュー",
+                    "ne": "रोटी वा पाउरोटीको सट्टा बाउलमा तह-तह बनाएर राखिने खाना",
+                    "zh": "不用饼皮或面包，而是用碗盛装的多层定制餐",
+                    "ko": "빵이나 토르티야 대신 그릇에 재료를 담아내는 볼 메뉴"
+                  },
+                  "example": "I'll do a chicken bowl, please.",
+                  "exampleSpokenText": "I'll do a chicken bowl, please.",
+                  "exampleUnderline": "bowl"
+                },
+                {
+                  "id": "l43-vp-3",
+                  "en": "wrap",
+                  "spokenText": "wrap",
+                  "shortGloss": {
+                    "ja": "ラップサンド",
+                    "ne": "र्‍याप",
+                    "zh": "卷饼",
+                    "ko": "랩 샌드위치"
+                  },
+                  "meaning": {
+                    "en": "salad or sandwich fillings rolled tightly inside a soft flatbread",
+                    "ja": "柔らかいトルティーヤなどで具材を巻いたラップサンド",
+                    "ne": "नरम रोटीभित्र मासु र सागपात बेरेर बनाइएको खाजा",
+                    "zh": "用软饼皮将蔬菜、肉类和酱料卷起来的卷饼",
+                    "ko": "부드러운 플랫브레드에 속재료를 돌돌 말아 만든 메뉴"
+                  },
+                  "example": "Could I get that in a spinach wrap?",
+                  "exampleSpokenText": "Could I get that in a spinach wrap?",
+                  "exampleUnderline": "wrap"
+                },
+                {
+                  "id": "l43-vp-4",
+                  "en": "half and half",
+                  "spokenText": "half and half",
+                  "shortGloss": {
+                    "ja": "半分ずつ",
+                    "ne": "आधा-आधा",
+                    "zh": "各要一半",
+                    "ko": "반반"
+                  },
+                  "meaning": {
+                    "en": "splitting two options equally in one bowl, like half rice and half greens",
+                    "ja": "ご飯とサラダなど2種類を半分ずつ混ぜてもらう頼み方",
+                    "ne": "एउटै बाउलमा दुईथरी चिज आधा-आधा राख्ने तरिका",
+                    "zh": "在同一个碗里把两种食材各装一半（如半米饭半蔬菜）",
+                    "ko": "밥 반, 샐러드 반처럼 두 가지를 절반씩 섞어 담는 방식"
+                  },
+                  "example": "Can I do half and half for my base?",
+                  "exampleSpokenText": "Can I do half and half for my base?",
+                  "exampleUnderline": "half and half"
+                }
+              ]
+            },
+            {
+              "id": "l43-vp-g2",
+              "title": {
+                "en": "Proteins & Sides",
+                "ja": "メイン具材とサイド",
+                "ne": "प्रोटिन र साइड",
+                "zh": "蛋白质与配餐",
+                "ko": "단백질 · 사이드"
+              },
+              "items": [
+                {
+                  "id": "l43-vc-2",
+                  "en": "protein",
+                  "spokenText": "protein",
+                  "shortGloss": {
+                    "ja": "メイン具材",
+                    "ne": "मुख्य प्रोटिन",
+                    "zh": "主菜肉/豆",
+                    "ko": "단백질 토핑"
+                  },
+                  "meaning": {
+                    "en": "meat, tofu, falafel, or beans added as the main filling",
+                    "ja": "メインのたんぱく質具材（肉、豆腐、ファラフェル、豆など）",
+                    "ne": "मुख्य सामग्रीका रूपमा राखिने मासु, तोफु वा गेडागुडी",
+                    "zh": "作为主菜的蛋白质食材（肉类、豆腐、鹰嘴豆丸或豆类）",
+                    "ko": "고기, 두부, 팔라펠, 콩 등 메인 단백질 토핑"
+                  },
+                  "example": "Which protein would you like today?",
+                  "exampleSpokenText": "Which protein would you like today?",
+                  "exampleUnderline": "protein"
+                },
+                {
+                  "id": "l43-vc-ex-1",
+                  "en": "side order",
+                  "spokenText": "side order",
+                  "shortGloss": {
+                    "ja": "サイド注文",
+                    "ne": "साइड अर्डर",
+                    "zh": "单点配餐",
+                    "ko": "사이드 메뉴"
+                  },
+                  "meaning": {
+                    "en": "a smaller extra item like chips, soup, or guac ordered alongside your main meal",
+                    "ja": "メインと一緒に頼むチップスやスープなどの小皿・副菜",
+                    "ne": "मुख्य खानासँगै मगाइने चिप्स वा सुपजस्तो सानो अतिरिक्त परिकार",
+                    "zh": "随主食一起加点的薯片、浓汤等小份配餐",
+                    "ko": "메인 요리와 함께 시키는 칩이나 수프 등의 추가 메뉴"
+                  },
+                  "example": "Let's grab a side order of chips and salsa.",
+                  "exampleSpokenText": "Let's grab a side order of chips and salsa.",
+                  "exampleUnderline": "side order"
+                },
+                {
+                  "id": "l43-vp-7",
+                  "en": "extra",
+                  "spokenText": "extra",
+                  "shortGloss": {
+                    "ja": "追加・多め",
+                    "ne": "थप/अतिरिक्त",
+                    "zh": "多加/额外",
+                    "ko": "추가"
+                  },
+                  "meaning": {
+                    "en": "adding more of an ingredient (sometimes for a small extra charge)",
+                    "ja": "具材を追加・増量すること（有料の場合あり）",
+                    "ne": "कुनै सामग्री अझै थप राख्नु (केहीमा अतिरिक्त शुल्क लाग्न सक्छ)",
+                    "zh": "多加一份某种配料（牛油果或肉类通常会加收少量费用）",
+                    "ko": "특정 재료를 더 얹어 달라는 말 (아보카도 등은 추가 요금 발생)"
+                  },
+                  "example": "Can I do extra avocado on that?",
+                  "exampleSpokenText": "Can I do extra avocado on that?",
+                  "exampleUnderline": "extra"
+                }
+              ]
+            },
+            {
+              "id": "l43-vp-g3",
+              "title": {
+                "en": "Toppings & Sauces",
+                "ja": "トッピングとソース",
+                "ne": "टपिङ्स र सस",
+                "zh": "配菜与酱汁",
+                "ko": "토핑 · 소스"
+              },
+              "items": [
+                {
+                  "id": "l43-vp-8",
+                  "en": "toppings",
+                  "spokenText": "toppings",
+                  "shortGloss": {
+                    "ja": "トッピング",
+                    "ne": "टपिङ्स",
+                    "zh": "配菜浇头",
+                    "ko": "토핑"
+                  },
+                  "meaning": {
+                    "en": "veggies, cheese, salsa, or crunch added near the end of the line",
+                    "ja": "仕上げにのせる野菜、チーズ、サルサなどの具材",
+                    "ne": "अन्तिममा माथि राखिने तरकारी, चिज वा साल्सा",
+                    "zh": "最后铺在餐品上的蔬菜、芝士或莎莎酱等配菜",
+                    "ko": "마지막에 위에 얹어 주는 채소, 치즈, 살사 등의 추가 재료"
+                  },
+                  "example": "Which toppings would you like on top?",
+                  "exampleSpokenText": "Which toppings would you like on top?",
+                  "exampleUnderline": "toppings"
+                },
+                {
+                  "id": "l43-vp-9",
+                  "en": "dressing",
+                  "spokenText": "dressing",
+                  "shortGloss": {
+                    "ja": "ドレッシング",
+                    "ne": "ड्रेसिङ/सस",
+                    "zh": "沙拉酱",
+                    "ko": "드레싱"
+                  },
+                  "meaning": {
+                    "en": "liquid sauce drizzled or tossed over salads and grain bowls",
+                    "ja": "サラダやボウルにかけるソースやドレッシング",
+                    "ne": "सलाद वा बाउलमाथि छर्किने तरल सस",
+                    "zh": "淋在或拌在沙拉与谷物碗里的调味酱汁",
+                    "ko": "샐러드나 볼 위에 뿌리거나 버무리는 소스"
+                  },
+                  "example": "What kind of dressing comes with it?",
+                  "exampleSpokenText": "What kind of dressing comes with it?",
+                  "exampleUnderline": "dressing"
+                },
+                {
+                  "id": "l43-vp-10",
+                  "en": "on the side",
+                  "spokenText": "on the side",
+                  "shortGloss": {
+                    "ja": "別添えで",
+                    "ne": "छुट्टै कपमा",
+                    "zh": "单独装盒",
+                    "ko": "따로 담아서"
+                  },
+                  "meaning": {
+                    "en": "packed in a small separate cup instead of poured on top of your food",
+                    "ja": "料理に直接かけず、小さな別カップに入れてもらう頼み方",
+                    "ne": "खानामै नहाली सानो छुट्टै कपमा राखिदिनु भनी माग्दा",
+                    "zh": "不直接淋在食物上，而是单独装在小盒子里",
+                    "ko": "음식 위에 뿌리지 않고 작은 컵에 따로 담아 달라는 표현"
+                  },
+                  "example": "Could I get the spicy ranch on the side?",
+                  "exampleSpokenText": "Could I get the spicy ranch on the side?",
+                  "exampleUnderline": "on the side"
+                },
+                {
+                  "id": "l43-vp-11",
+                  "en": "toasted",
+                  "spokenText": "toasted",
+                  "shortGloss": {
+                    "ja": "トーストする",
+                    "ne": "टोस्ट गरेको",
+                    "zh": "烤热",
+                    "ko": "구워서/토스트"
+                  },
+                  "meaning": {
+                    "en": "warmed through in a quick oven so the bread is crisp and cheese melts",
+                    "ja": "パンをカリッとさせチーズを溶かすために軽く焼いた状態",
+                    "ne": "पाउरोटी कुरमुरे र चिज पग्लिने गरी तातो ओभनमा सेकेको",
+                    "zh": "放进烤箱快速烤一下，让面包微脆、芝士融化",
+                    "ko": "빵이 바삭하고 치즈가 녹도록 오븐에 살짝 구운 상태"
+                  },
+                  "example": "Yeah, could I get that toasted, please?",
+                  "exampleSpokenText": "Yeah, could I get that toasted, please?",
+                  "exampleUnderline": "toasted"
+                },
+                {
+                  "id": "l43-vp-12",
+                  "en": "hold the",
+                  "spokenText": "hold the",
+                  "shortGloss": {
+                    "ja": "〜抜きで",
+                    "ne": "त्यो नहाली",
+                    "zh": "不要加…",
+                    "ko": "…은 빼고"
+                  },
+                  "meaning": {
+                    "en": "a fast two-word signal meaning please leave this ingredient off",
+                    "ja": "「〜は入れないで」と手短にはっきり伝える定番フレーズ",
+                    "ne": "कुनै सामग्री नराख्नुस् भनी छिट्टै संकेत गर्ने शब्द",
+                    "zh": "提示店员“别加某样配料”的最简短口语",
+                    "ko": "특정 재료를 넣지 말아 달라고 짧게 말하는 표현"
+                  },
+                  "example": "Could you hold the onions?",
+                  "exampleSpokenText": "Could you hold the onions?",
+                  "exampleUnderline": "hold the"
+                }
+              ]
+            },
+            {
+              "id": "l43-vp-g4",
+              "title": {
+                "en": "Takeout & Delivery",
+                "ja": "持ち帰り・デリバリー",
+                "ne": "टेकआउट र डेलिभरी",
+                "zh": "自提与外卖",
+                "ko": "포장 · 배달"
+              },
+              "items": [
+                {
+                  "id": "l43-vc-3",
+                  "en": "utensils",
+                  "spokenText": "utensils",
+                  "shortGloss": {
+                    "ja": "カトラリー",
+                    "ne": "चम्चा-काँटा",
+                    "zh": "餐具",
+                    "ko": "일회용 식기"
+                  },
+                  "meaning": {
+                    "en": "disposable forks, spoons, and knives",
+                    "ja": "使い捨てのフォーク・スプーン・ナイフ類",
+                    "ne": "डिस्पोजेबल काँटा, चम्चा र चक्कु",
+                    "zh": "一次性叉子、勺子和餐刀",
+                    "ko": "일회용 포크, 스푼, 나이프 등의 식기류"
+                  },
+                  "example": "Do you need utensils and napkins in the bag?",
+                  "exampleSpokenText": "Do you need utensils and napkins in the bag?",
+                  "exampleUnderline": "utensils"
+                },
+                {
+                  "id": "l43-vc-4",
+                  "en": "pickup shelf",
+                  "spokenText": "pickup shelf",
+                  "shortGloss": {
+                    "ja": "受け取り棚",
+                    "ne": "पिकअप सेल्फ",
+                    "zh": "取餐架",
+                    "ko": "픽업 선반"
+                  },
+                  "meaning": {
+                    "en": "the counter rack holding ready mobile orders",
+                    "ja": "完成したモバイルオーダーが並ぶ受け取り棚",
+                    "ne": "तयार भइसकेका मोबाइल अर्डर राखिने काउन्टर र्याक",
+                    "zh": "摆放已做好手机订单的取餐架",
+                    "ko": "완성된 모바일 주문 음식을 올려두는 픽업 선반"
+                  },
+                  "example": "Check the pickup shelf under your first name.",
+                  "exampleSpokenText": "Check the pickup shelf under your first name.",
+                  "exampleUnderline": "pickup shelf"
+                },
+                {
+                  "id": "l43-vp-15",
+                  "en": "mobile order",
+                  "spokenText": "mobile order",
+                  "shortGloss": {
+                    "ja": "モバイル注文",
+                    "ne": "मोबाइल अर्डर",
+                    "zh": "手机预点单",
+                    "ko": "모바일 주문"
+                  },
+                  "meaning": {
+                    "en": "food ordered and paid for ahead on a restaurant app or website",
+                    "ja": "アプリやサイトから事前に注文・決済しておくオーダー",
+                    "ne": "पसलको एप वा वेबसाइटबाट पहिल्यै अर्डर र भुक्तानी गरिएको खाना",
+                    "zh": "提前在餐厅 App 或网页下单付款的订单",
+                    "ko": "매장 앱이나 웹으로 미리 주문하고 결제해 두는 것"
+                  },
+                  "example": "Hey! I'm picking up a mobile order for Leo.",
+                  "exampleSpokenText": "Hey! I'm picking up a mobile order for Leo.",
+                  "exampleUnderline": "mobile order"
+                },
+                {
+                  "id": "l43-vc-5",
+                  "en": "contactless drop-off",
+                  "spokenText": "contactless drop off",
+                  "shortGloss": {
+                    "ja": "置き配",
+                    "ne": "सम्पर्करहित डेलिभरी",
+                    "zh": "无接触配送",
+                    "ko": "비대면 배달"
+                  },
+                  "meaning": {
+                    "en": "having a driver leave your food at the door",
+                    "ja": "置き配（ドアの前に料理を置いてもらう受け取り方）",
+                    "ne": "ढोकाबाहिर खाना छोडेर जाने सम्पर्करहित डेलिभरी",
+                    "zh": "无接触配送（骑手把餐放在门口）",
+                    "ko": "문 앞에 음식을 두고 가는 비대면 배달"
+                  },
+                  "example": "I chose contactless drop-off in the app.",
+                  "exampleSpokenText": "I chose contactless drop-off in the app.",
+                  "exampleUnderline": "contactless drop-off"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Customizing a Bowl or Sandwich Down the Line",
+        "ja": "カウンターでボウルやサンドイッチをカスタマイズする",
+        "ne": "लाइनमा सर्दै बाउल वा स्यान्डविच आफूअनुकूल बनाउँदा",
+        "zh": "沿着点餐台一步步定制碗餐或三明治",
+        "ko": "주문 라인을 따라 볼·샌드위치 커스텀하기"
+      },
+      "shortTitle": {
+        "en": "Customizing a Bowl",
+        "ja": "ボウルのカスタム注文",
+        "ne": "बाउल कस्टमाइज गर्ने",
+        "zh": "定制碗餐配料",
+        "ko": "볼 메뉴 커스텀"
+      },
+      "lead": {
+        "en": "Move smoothly down the counter: pick or split your base, hold or double toppings, and ask for sauces on the side.",
+        "ja": "カウンターの流れに合わせて、ベースの半分ずつ注文、具材の抜き・追加、トーストやソース別添えをテンポよく伝えましょう。",
+        "ne": "काउन्टरमा अगाडि बढ्दै आधा-आधा बेस छान्न, सामग्री घटाउन-थप्न र सस छुट्टै माग्न सिक्नुहोस्।",
+        "zh": "跟着柜台点单节奏，利落说出双拼打底、去加配料、是否烘烤和酱汁单装。",
+        "ko": "주문 라인 속도에 맞춰 반반 베이스 고르기, 재료 빼기·추가, 토스트와 소스 따로 받기를 깔끔하게 말해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "cafe-counter",
+      "phraseSceneCaption": {
+        "en": "Moving down a fast-casual counter to split bases, skip onions, and get ranch on the side.",
+        "ja": "ファストカジュアルのカウンターで、ベースを半分ずつ選び、玉ねぎ抜きと別添えソースを頼む場面です。",
+        "ne": "फास्ट-क्याजुअल काउन्टरमा आधा-आधा बेस, प्याज नहाली अनि छुट्टै कपमा सस मगाउँदै।",
+        "zh": "在快休闲餐厅点餐台前选择双拼打底、去掉洋葱并把酱汁单独装盒。",
+        "ko": "패스트캐주얼 카운터에서 반반 베이스를 고르고 양파는 빼고 소스는 따로 받는 장면이에요."
+      },
+      "phraseSeed": 432,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l43-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l43-cl-1",
+              "situation": {
+                "en": "Choosing or splitting your bowl base",
+                "ja": "ボウルやサラダのベース（または半分ずつ）を選ぶ",
+                "ne": "बाउलको बेस छान्दा वा आधा-आधा माग्दा",
+                "zh": "选择或双拼打底主食",
+                "ko": "볼 베이스 고르기 · 반반 선택하기"
+              },
+              "promptSpeaker": "them",
+              "prompts": [
+                {
+                  "id": "l43-p-1",
+                  "en": "Hi there! What can I start for you today?",
+                  "spokenText": "Hi there! What can I start for you today?",
+                  "meaning": {
+                    "en": "Choosing or splitting your bowl base",
+                    "ja": "いらっしゃいませ！今日は何からお作りしますか？",
+                    "ne": "नमस्ते! आज तपाईंको लागि केबाट सुरु गरूँ?",
+                    "zh": "你好！今天想点什么餐？",
+                    "ko": "안녕하세요! 오늘 어떤 메뉴로 시작해 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l43-r-1",
+                  "en": "I'll do a chicken bowl, please.",
+                  "spokenText": "I'll do a chicken bowl, please.",
+                  "tag": {
+                    "en": "Simple",
+                    "ja": "シンプル",
+                    "ne": "सरल",
+                    "zh": "直接点餐",
+                    "ko": "간단함"
+                  },
+                  "meaning": {
+                    "en": "Choosing or splitting your bowl base",
+                    "ja": "チキンボウルをお願いします。",
+                    "ne": "मलाई चिकेन बाउल दिनुस् न।",
+                    "zh": "我要一份鸡肉碗，谢谢。",
+                    "ko": "치킨 볼로 할게요."
+                  }
+                },
+                {
+                  "id": "l43-r-2",
+                  "en": "Could I do half brown rice, half greens?",
+                  "spokenText": "Could I do half brown rice, half greens?",
+                  "tag": {
+                    "en": "Split base",
+                    "ja": "半分ずつ",
+                    "ne": "आधा-आधा",
+                    "zh": "双拼打底",
+                    "ko": "반반 베이스"
+                  },
+                  "meaning": {
+                    "en": "Choosing or splitting your bowl base",
+                    "ja": "玄米とグリーンを半分ずつにできますか？",
+                    "ne": "आधा ब्राउन राइस र आधा सागपात राख्न मिल्छ?",
+                    "zh": "可以一半糙米、一半蔬菜吗？",
+                    "ko": "현미 반, 채소 반으로 할 수 있을까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Splitting two bases (half X, half Y) is standard and free at most bowl spots.",
+                "ja": "多くのボウル専門店では、2種類のベースを半分ずつ（half and half）にしても追加料金はかかりません。",
+                "ne": "प्रायः बाउल पसलहरूमा दुईवटा बेस आधा-आधा (half X, half Y) राख्न निःशुल्क मिल्छ।",
+                "zh": "大多数碗餐店都可以免费选两种主食各一半（half X, half Y）。",
+                "ko": "대부분의 볼 전문점에서는 베이스 두 가지를 반반씩 고르는 게 기본이고 추가 요금도 없어요."
+              }
+            },
+            {
+              "id": "l43-cl-2",
+              "situation": {
+                "en": "Toppings, toasted bread & skipping one item",
+                "ja": "トーストの有無、具材の抜き・追加をテンポよく答える",
+                "ne": "टपिङ्स, टोस्ट र कुनै चिज हटाउँदा वा थप्दा",
+                "zh": "回应是否烘烤、全加还是单独去掉/多加",
+                "ko": "토스트 여부, 토핑 빼기·추가 답하기"
+              },
+              "promptSpeaker": "them",
+              "prompts": [
+                {
+                  "id": "l43-p-2",
+                  "en": "Want everything on it? Need it toasted?",
+                  "spokenText": "Want everything on it? Need it toasted?",
+                  "meaning": {
+                    "en": "Toppings, toasted bread & skipping one item",
+                    "ja": "トッピングは全部入れますか？パンはトーストしますか？",
+                    "ne": "सबै सामग्री राखूँ? टोस्ट गरिदिऊँ?",
+                    "zh": "配菜要全加吗？需要帮您烤一下吗？",
+                    "ko": "토핑 다 넣어 드릴까요? 빵은 토스트해 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l43-r-3",
+                  "en": "Everything except onions, please.",
+                  "spokenText": "Everything except onions, please.",
+                  "meaning": {
+                    "en": "Toppings, toasted bread & skipping one item",
+                    "ja": "玉ねぎ以外ぜんぶお願いします。",
+                    "ne": "प्याजबाहेक अरू सबै राखिदिनुस् न।",
+                    "zh": "除了洋葱以外全都加，谢谢。",
+                    "ko": "양파 빼고 다 넣어 주세요."
+                  }
+                },
+                {
+                  "id": "l43-r-4",
+                  "en": "Could you hold the onions and do extra avocado?",
+                  "spokenText": "Could you hold the onions and do extra avocado?",
+                  "tag": {
+                    "en": "Skip + extra",
+                    "ja": "抜き＆追加",
+                    "ne": "हटाउने र थप्ने",
+                    "zh": "去掉+加料",
+                    "ko": "빼고 + 추가"
+                  },
+                  "meaning": {
+                    "en": "Toppings, toasted bread & skipping one item",
+                    "ja": "玉ねぎは抜きにして、アボカドを追加してもらえますか？",
+                    "ne": "प्याज नराखी एभोकाडो चाहिँ अलिकति थपिदिन मिल्छ?",
+                    "zh": "可以不要洋葱，再多加一份牛油果吗？",
+                    "ko": "양파는 빼고 아보카도는 추가해 주시겠어요?"
+                  }
+                },
+                {
+                  "id": "l43-r-5",
+                  "en": "Yeah, toasted, please!",
+                  "spokenText": "Yeah, toasted, please!",
+                  "meaning": {
+                    "en": "Toppings, toasted bread & skipping one item",
+                    "ja": "はい、トーストお願いします！",
+                    "ne": "हजुर, टोस्ट गरिदिनुस् है!",
+                    "zh": "好的，请帮我烤一下！",
+                    "ko": "네, 토스트해 주세요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Everything except...\" saves naming ten veggies when you only want to skip one.",
+                "ja": "抜きたい1品だけ言える \"Everything except...\" なら野菜を全部読み上げずに済みます。",
+                "ne": "दसवटा चिजको नाम भन्नुको सट्टा नचाहिने एउटा मात्र भन्न \"Everything except...\" छिटो हुन्छ।",
+                "zh": "只说去掉哪一样的 “Everything except...” 比挨个报十几种配菜快得多。",
+                "ko": "열 가지 채소를 다 말할 필요 없이 \"Everything except...\"로 뺄 것만 말하면 빨라요."
+              }
+            },
+            {
+              "id": "l43-cl-3",
+              "situation": {
+                "en": "Keeping sauce or dressing in a cup",
+                "ja": "ソースやドレッシングを別カップでもらう",
+                "ne": "सस वा ड्रेसिङ छुट्टै कपमा माग्दा",
+                "zh": "请店员把酱汁单独装在小盒里",
+                "ko": "소스·드레싱 따로 담아 달라고 하기"
+              },
+              "promptSpeaker": "you",
+              "prompts": [
+                {
+                  "id": "l43-p-3",
+                  "en": "Could I get the spicy ranch on the side?",
+                  "spokenText": "Could I get the spicy ranch on the side?",
+                  "meaning": {
+                    "en": "Keeping sauce or dressing in a cup",
+                    "ja": "スパイシーランチは別添えでもらえますか？",
+                    "ne": "स्पाइसी र्यान्च छुट्टै कपमा पाउन सकिन्छ?",
+                    "zh": "可以把香辣牧场酱单独装吗？",
+                    "ko": "스파이시 랜치 소스는 따로 담아 주시겠어요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l43-r-6",
+                  "en": "Easy! Here you go, meet you at the register.",
+                  "spokenText": "Easy! Here you go, meet you at the register.",
+                  "meaning": {
+                    "en": "Keeping sauce or dressing in a cup",
+                    "ja": "お安い御用です！どうぞ、レジでお会計しますね。",
+                    "ne": "सजिलै भइहाल्छ! ल लिनुस्, अब काउन्टरमा भेटौँ है।",
+                    "zh": "好嘞！给您装好了，请到收银台结账。",
+                    "ko": "네, 여기 담아 드렸어요. 계산대에서 뵐게요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Keeps salads crisp and lets you control spice levels yourself.",
+                "ja": "サラダがしんなりせず、辛さも自分の好みに合わせて調整できます。",
+                "ne": "सलाद गिलो हुँदैन र पिरोको मात्रा पनि आफैं मिलाउन सजिलो हुन्छ।",
+                "zh": "既能保持蔬菜爽脆不泡软，也能自己控制辣度。",
+                "ko": "샐러드가 눅눅해지는 걸 막고 매운맛도 직접 조절할 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l43-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Building a Custom Lunch Bowl",
+            "ja": "ランチボウルを自分好みに注文する",
+            "ne": "लन्च बाउल आफूअनुकूल बनाउँदा",
+            "zh": "定制一份专属午餐碗",
+            "ko": "나만의 런치 볼 커스텀 주문하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Lunchtime on Friday at a busy grain-bowl spot. Mei stops in with her friend Sam and steps up to the counter to build her own custom lunch bowl.",
+            "ja": "金曜日の昼どき、にぎわうグレインボウル専門店にて。友人のサムと一緒にランチに来たメイが、カウンターに並んで自分のボウルをカスタム注文します。",
+            "ne": "शुक्रबार दिउँसो व्यस्त ग्रेन-बाउल पसलमा। साथी सामसँग लन्च लिन आएकी मेई काउन्टरमा उभिएर आफ्नो बाउल आफूअनुकूल बनाउँछिन्।",
+            "zh": "周五中午在一家热闹的谷物碗餐厅。梅和朋友山姆一起来吃午饭，她走到点餐台前亲自搭配自己的定制午餐碗。",
+            "ko": "금요일 점심시간 붐비는 볼 전문점. 친구 샘과 함께 점심을 사러 온 메이가 주문 라인 앞에서 나만의 볼을 커스텀합니다."
+          },
+          "turns": [
+            {
+              "id": "l43-c1-t1",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi! Could I do half brown rice, half greens for my base?",
+              "spokenText": "Hi! Could I do half brown rice, half greens for my base?",
+              "highlights": [
+                "Could I do half brown rice, half greens",
+                "base"
+              ],
+              "meaning": {
+                "en": "Hi! Could I do half brown rice, half greens for my base?",
+                "ja": "こんにちは！ベースは玄米とグリーンを半分ずつにできますか？",
+                "ne": "हाय! मेरो बेसमा आधा ब्राउन राइस र आधा सागपात राख्न मिल्छ?",
+                "zh": "你好！打底可以一半糙米、一半蔬菜吗？",
+                "ko": "안녕하세요! 베이스는 현미 반, 채소 반으로 할 수 있을까요?"
+              }
+            },
+            {
+              "id": "l43-c1-t2",
+              "who": "Counter Staff",
+              "avatar": "dan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "You got it! Which protein and toppings would you like?",
+              "spokenText": "You got it! Which protein and toppings would you like?",
+              "highlights": [
+                "protein",
+                "toppings"
+              ],
+              "meaning": {
+                "en": "You got it! Which protein and toppings would you like?",
+                "ja": "かしこまりました！メインの具材とトッピングはどうしますか？",
+                "ne": "भइहाल्छ! कुन प्रोटिन र टपिङ्स राखूँ?",
+                "zh": "没问题！主菜蛋白质和配料想要哪些？",
+                "ko": "네! 단백질 토핑이랑 추가 재료는 어떤 걸로 드릴까요?"
+              }
+            },
+            {
+              "id": "l43-c1-t3",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Chicken, everything except onions, please - and ranch on the side.",
+              "spokenText": "Chicken, everything except onions, please, and ranch on the side.",
+              "highlights": [
+                "everything except onions, please",
+                "on the side"
+              ],
+              "meaning": {
+                "en": "Chicken, everything except onions, please - and ranch on the side.",
+                "ja": "チキンで、玉ねぎ以外ぜんぶお願いします。あとランチソースは別添えで。",
+                "ne": "चिकेन, अनि प्याजबाहेक सबै राखिदिनुस् - र्यान्च सस चाहिँ छुट्टै कपमा है।",
+                "zh": "鸡肉，除了洋葱全加，谢谢，再把牧场酱单独装。",
+                "ko": "치킨에 양파 빼고 다 넣어 주시고, 랜치 소스는 따로 담아 주세요."
+              }
+            },
+            {
+              "id": "l43-c1-t4",
+              "who": "Counter Staff",
+              "avatar": "dan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Easy! Ranch is in the cup - meet you at the register.",
+              "spokenText": "Easy! Ranch is in the cup, meet you at the register.",
+              "highlights": [],
+              "meaning": {
+                "en": "Easy! Ranch is in the cup - meet you at the register.",
+                "ja": "お安い御用です！ソースはカップに入れました。レジでお会計しますね。",
+                "ne": "सजिलै भइहाल्छ! र्यान्च कपमा छ - अब काउन्टरमा भेटौँ है।",
+                "zh": "好嘞！酱装进小盒里了，请到收银台结账。",
+                "ko": "물론이죠! 소스는 컵에 담았고요, 계산대에서 뵐게요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Mobile Pickup Shelves, Delivery Notes & Missing Items",
+        "ja": "モバイルオーダーの受け取り・配達メモ・入れ忘れ確認",
+        "ne": "मोबाइल पिकअप र्याक, डेलिभरी नोट र छुटेको सामान सोधपुछ",
+        "zh": "手机自提架、外卖备注与补拿漏装餐品",
+        "ko": "모바일 픽업 선반, 배달 메모 & 빠진 메뉴 챙기기"
+      },
+      "shortTitle": {
+        "en": "Takeout & Delivery",
+        "ja": "受取・配達・入れ忘れ",
+        "ne": "टेकआउट र डेलिभरी",
+        "zh": "自提与外卖核对",
+        "ko": "포장 픽업·배달"
+      },
+      "lead": {
+        "en": "Pick up mobile orders, share clear buzzer codes for delivery drivers, and flag missing sides warmly.",
+        "ja": "モバイル注文の受け取り確認、配達員への置き配・インターホン案内、入れ忘れの声がけを気持ちよく行いましょう。",
+        "ne": "मोबाइल अर्डर लिन, डेलिभरी ड्राइभरलाई ढोका र कोड बुझाउन अनि छुटेको सामान नम्र भई माग्न अभ्यास गर्नुहोस्।",
+        "zh": "轻松领取手机预点单、给外卖骑手留清门禁说明，并在离开前礼貌补要漏装餐品。",
+        "ko": "모바일 주문 수령 확인, 배달 기사님 안내 메모, 빠진 사이드 정중하게 요청하기를 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "excuse-vs-sorry",
+      "phraseSceneCaption": {
+        "en": "Checking behind the counter when a mobile bag isn't on the pickup shelf and politely flagging missing chips.",
+        "ja": "受け取り棚に袋がないときに店員へ声をかけ、チップスが入っていないことを優しく伝える場面です。",
+        "ne": "पिकअप सेल्फमा झोला नदेखिँदा सोधपुछ गर्दै छुटेको चिप्सबारे नम्रतापूर्वक बताउँदै।",
+        "zh": "取餐架上没看到外带袋时询问店员，并在离开前礼貌指出漏装了薯片。",
+        "ko": "픽업 선반에 봉투가 없을 때 직원에게 묻고 빠진 칩을 정중하게 챙기는 장면이에요."
+      },
+      "phraseSeed": 433,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l43-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l43-cl-4",
+              "situation": {
+                "en": "Checking in for a mobile order or answering the driver",
+                "ja": "「受け取りですか？」や配達員からの電話に即答する",
+                "ne": "पिकअप सोधपुछ वा डेलिभरी ड्राइभरको फोनमा जवाफ दिँदा",
+                "zh": "在取餐区应答或接听骑手到达电话",
+                "ko": "모바일 픽업 확인 질문 · 배달 기사님 전화 받기"
+              },
+              "promptSpeaker": "them",
+              "prompts": [
+                {
+                  "id": "l43-p-4",
+                  "en": "Hi! Picking up a mobile order?",
+                  "spokenText": "Hi! Picking up a mobile order?",
+                  "meaning": {
+                    "en": "Checking in for a mobile order or answering the driver",
+                    "ja": "こんにちは！モバイルオーダーの受け取りですか？",
+                    "ne": "नमस्ते! मोबाइल अर्डर लिन आउनुभएको हो?",
+                    "zh": "你好！来取手机订单的吗？",
+                    "ko": "안녕하세요! 모바일 주문 픽업하러 오셨나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l43-r-7",
+                  "en": "Yeah, mobile pickup for Leo!",
+                  "spokenText": "Yeah, mobile pickup for Leo!",
+                  "meaning": {
+                    "en": "Checking in for a mobile order or answering the driver",
+                    "ja": "はい、レオの名前でモバイルオーダーの受け取りです！",
+                    "ne": "हजुर, लियोको नाममा मोबाइल पिकअप हो!",
+                    "zh": "对，取 Leo 的手机订单！",
+                    "ko": "네, 리오 이름으로 모바일 픽업이요!"
+                  }
+                },
+                {
+                  "id": "l43-r-8",
+                  "en": "I didn't see it on the pickup shelf - order for Leo?",
+                  "spokenText": "I didn't see it on the pickup shelf, order for Leo?",
+                  "tag": {
+                    "en": "Not on rack yet",
+                    "ja": "棚にないとき",
+                    "ne": "सेल्फमा नदेखिँदा",
+                    "zh": "架上没看到",
+                    "ko": "선반에 없을 때"
+                  },
+                  "meaning": {
+                    "en": "Checking in for a mobile order or answering the driver",
+                    "ja": "受け取り棚に見当たらなくて、レオの注文ってありますか？",
+                    "ne": "पिकअप सेल्फमा देखिनँ नि - लियोको अर्डर तयार छ कि?",
+                    "zh": "取餐架上没看到，请问有 Leo 的单吗？",
+                    "ko": "픽업 선반에 안 보여서요. 리오 주문 나왔을까요?"
+                  }
+                },
+                {
+                  "id": "l43-r-9",
+                  "en": "Awesome, I'm coming right down!",
+                  "spokenText": "Awesome, I'm coming right down!",
+                  "tag": {
+                    "en": "Driver arrived",
+                    "ja": "配達到着",
+                    "ne": "ड्राइभर आइपुग्दा",
+                    "zh": "骑手到了",
+                    "ko": "기사님 도착"
+                  },
+                  "meaning": {
+                    "en": "Checking in for a mobile order or answering the driver",
+                    "ja": "ありがとうございます、今すぐ下に降りますね！",
+                    "ne": "बढिया, म अहिल्यै तल झर्दै छु!",
+                    "zh": "太好了，我现在马上下来拿！",
+                    "ko": "좋아요, 지금 바로 내려갈게요!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l43-cl-5",
+              "situation": {
+                "en": "Giving clear drop-off notes & asking for wait time",
+                "ja": "配達メモ・インターホン番号を伝える / 待ち時間を聞く",
+                "ne": "डेलिभरी नोट र कोड बताउँदा वा कति समय लाग्छ भनी सोध्दा",
+                "zh": "写清无接触配送说明或温和询问出餐还要多久",
+                "ko": "배달 요청 메모 · 남은 대기 시간 물어보기"
+              },
+              "promptSpeaker": "you",
+              "prompts": [
+                {
+                  "id": "l43-p-5",
+                  "en": "Feel free to leave it at the front door - buzzer code is 402.",
+                  "spokenText": "Feel free to leave it at the front door, buzzer code is 402.",
+                  "meaning": {
+                    "en": "Giving clear drop-off notes & asking for wait time",
+                    "ja": "玄関前に置いてください。インターホン番号は402です。",
+                    "ne": "ढोकाअगाडि राखिदिनुभए हुन्छ - बजर कोड ४०२ हो।",
+                    "zh": "请直接放在大门口就好，门禁密码是 402。",
+                    "ko": "현관문 앞에 편하게 두고 가주세요. 호출 번호는 402번이에요."
+                  }
+                },
+                {
+                  "id": "l43-p-6",
+                  "en": "Roughly how much longer will that order take?",
+                  "spokenText": "Roughly how much longer will that order take?",
+                  "meaning": {
+                    "en": "Giving clear drop-off notes & asking for wait time",
+                    "ja": "その注文、だいたいあとどれくらいかかりそうですか？",
+                    "ne": "त्यो अर्डर तयार हुन अझै कति समय जति लाग्ला?",
+                    "zh": "请问那单大概还要等多久？",
+                    "ko": "그 주문 대략 얼마나 더 걸릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l43-r-10",
+                  "en": "Just wrapping it up now - maybe two minutes!",
+                  "spokenText": "Just wrapping it up now, maybe two minutes!",
+                  "meaning": {
+                    "en": "Giving clear drop-off notes & asking for wait time",
+                    "ja": "ちょうど今包んでいるところなので、あと2分ほどです！",
+                    "ne": "भर्खरै प्याक गर्दै छौँ - करिब दुई मिनेट लाग्ला!",
+                    "zh": "现在正在打包，大约再等两分钟！",
+                    "ko": "지금 막 포장 중이라 한 2분 정도 걸릴 거예요!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l43-cl-6",
+              "situation": {
+                "en": "Flagging a missing side or wrong bag nicely",
+                "ja": "入れ忘れや袋の取り違えを優しく伝える",
+                "ne": "छुटेको साइड वा साटिएको झोलाबारे नम्र भई बताउँदा",
+                "zh": "礼貌指出漏装的配餐或拿错的外带袋",
+                "ko": "빠진 사이드나 바뀐 봉투 부드럽게 알리기"
+              },
+              "promptSpeaker": "you",
+              "prompts": [
+                {
+                  "id": "l43-p-7",
+                  "en": "Hey, sorry to bug you - I think my bag is missing the chips.",
+                  "spokenText": "Hey, sorry to bug you, I think my bag is missing the chips.",
+                  "meaning": {
+                    "en": "Flagging a missing side or wrong bag nicely",
+                    "ja": "すみません、お忙しいところごめんなさい。チップスが入っていないみたいで。",
+                    "ne": "हेल्लो, डिस्टर्ब गरेकोमा माफ गर्नुस् - झोलामा चिप्स छुटेजस्तो छ।",
+                    "zh": "嗨，不好意思打扰一下，我袋子里好像漏了薯片。",
+                    "ko": "저기 바쁘신데 죄송해요, 봉투에 칩이 빠진 것 같아서요."
+                  }
+                },
+                {
+                  "id": "l43-p-8",
+                  "en": "Looks like we got the wrong bag by mistake.",
+                  "spokenText": "Looks like we got the wrong bag by mistake.",
+                  "meaning": {
+                    "en": "Flagging a missing side or wrong bag nicely",
+                    "ja": "すみません、間違えて別の袋を受け取ってしまったみたいです。",
+                    "ne": "झुक्किएर अर्कै झोला परेछ जस्तो छ।",
+                    "zh": "不好意思，我们好像不小心拿错袋子了。",
+                    "ko": "실수로 다른 주문 봉투를 받은 것 같아요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l43-r-11",
+                  "en": "My bad! Let me toss those right in for you.",
+                  "spokenText": "My bad! Let me toss those right in for you.",
+                  "meaning": {
+                    "en": "Flagging a missing side or wrong bag nicely",
+                    "ja": "すみません！今すぐお入れしますね。",
+                    "ne": "मेरो गल्ती भएछ! म अहिल्यै हालिदिन्छु है।",
+                    "zh": "不好意思我疏忽了！马上帮您装进去。",
+                    "ko": "제 실수네요! 지금 바로 넣어 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Hey, sorry to bug you -\" keeps it friendly so staff fix mix-ups fast.",
+                "ja": "\"Hey, sorry to bug you\" を最初に添えると、店員さんも快くすぐ対応してくれます。",
+                "ne": "सुरुमा \"Hey, sorry to bug you\" भन्दा स्टाफले खुसीसाथ तुरुन्तै मिलाइदिन्छन्।",
+                "zh": "开头加上 “Hey, sorry to bug you” 很温和，店员都会马上热情帮你补齐。",
+                "ko": "앞에 \"Hey, sorry to bug you\"를 붙이면 바쁜 직원도 기분 좋게 바로 챙겨 줘요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l43-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Next Week: Mobile Takeout & Missing Chips",
+            "ja": "翌週：モバイル注文の受け取りと入れ忘れ確認",
+            "ne": "अर्को हप्ता: मोबाइल टेकआउट र छुटेको साइड",
+            "zh": "下周：手机自提与补拿漏装薯片",
+            "ko": "다음 주: 모바일 포장 픽업과 빠진 사이드 챙기기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "A week later, back at the same lunch spot before a busy afternoon. Mei placed a mobile order for herself and Sam, so she heads straight to the pickup shelf to grab their bag.",
+            "ja": "1週間後、同じランチのお店にて。午後の予定の前に、メイは自分とサムの分をモバイルオーダーしておき、受け取り棚へ袋を取りに向かいます。",
+            "ne": "एक हप्तापछि त्यही लन्च पसलमा। दिउँसोको व्यस्त तालिकाअघि मेईले आफ्नो र सामको लागि मोबाइल अर्डर गरेकी छिन् र झोला लिन पिकअप सेल्फतिर जान्छिन्।",
+            "zh": "一周后回到同一家午餐店。下午日程很满，梅提前用手机为自己和山姆点好外带，直接去取餐架拿他们的餐袋。",
+            "ko": "일주일 뒤 같은 점심 가게. 바쁜 오후 일정을 앞두고 메이가 자신과 샘의 몫을 모바일로 미리 주문한 뒤 픽업 선반으로 향합니다."
+          },
+          "turns": [
+            {
+              "id": "l43-c2-t1",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey! I didn't see it on the pickup shelf - order for Mei?",
+              "spokenText": "Hey! I didn't see it on the pickup shelf, order for Mei?",
+              "highlights": [
+                "I didn't see it on the pickup shelf"
+              ],
+              "meaning": {
+                "en": "Hey! I didn't see it on the pickup shelf - order for Mei?",
+                "ja": "こんにちは！受け取り棚に見当たらなくて、メイの注文ってありますか？",
+                "ne": "हाय! पिकअप सेल्फमा देखिनँ नि - मेईको अर्डर तयार छ कि?",
+                "zh": "嗨！取餐架上没看到，请问有梅的单吗？",
+                "ko": "안녕하세요! 픽업 선반에 안 보여서요. 메이 주문 나왔을까요?"
+              }
+            },
+            {
+              "id": "l43-c2-t2",
+              "who": "Cashier",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Just finished bagging it! Do you need utensils in there?",
+              "spokenText": "Just finished bagging it! Do you need utensils in there?",
+              "highlights": [
+                "utensils"
+              ],
+              "meaning": {
+                "en": "Just finished bagging it! Do you need utensils in there?",
+                "ja": "今ちょうど袋に入れたところです！フォークなどは入れますか？",
+                "ne": "भर्खरै प्याक गरिसकेँ! झोलामा चम्चा-काँटा चाहिन्छ?",
+                "zh": "刚装好袋！里面需要放一次性餐具吗？",
+                "ko": "방금 포장 다 됐어요! 일회용 식기 넣어 드릴까요?"
+              }
+            },
+            {
+              "id": "l43-c2-t3",
+              "who": "Mei",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "All set! Hey, sorry to bug you - my bag is missing the chips.",
+              "spokenText": "All set! Hey, sorry to bug you, my bag is missing the chips.",
+              "highlights": [
+                "Hey, sorry to bug you"
+              ],
+              "meaning": {
+                "en": "All set! Hey, sorry to bug you - my bag is missing the chips.",
+                "ja": "大丈夫です！あ、お忙しいところすみません、チップスが入っていないみたいで。",
+                "ne": "पर्दैन, धन्यवाद! ए, डिस्टर्ब गरेकोमा माफ गर्नुस् - झोलामा चिप्स छुटेछ।",
+                "zh": "不用了！嗨，不好意思打扰一下，我袋子里漏了薯片。",
+                "ko": "괜찮아요! 저기 바쁘신데 죄송해요, 봉투에 칩이 빠졌네요."
+              }
+            },
+            {
+              "id": "l43-c2-t4",
+              "who": "Cashier",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "My bad! Let me toss those chips right in for you.",
+              "spokenText": "My bad! Let me toss those chips right in for you.",
+              "highlights": [],
+              "meaning": {
+                "en": "My bad! Let me toss those chips right in for you.",
+                "ja": "すみません！今すぐチップスをお入れしますね。",
+                "ne": "मेरो गल्ती भएछ! म अहिल्यै चिप्स हालिदिन्छु है।",
+                "zh": "怪我疏忽了！我马上给您装进去。",
+                "ko": "아이고 죄송해요! 지금 바로 봉투에 넣어 드릴게요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l43-vc-1",
+      "en": "Pick your base before choosing toppings.",
+      "spokenText": "Pick your base before choosing toppings.",
+      "practiceKind": "vocab",
+      "vocabWord": "base",
+      "vocabWordSpoken": "base",
+      "vocabShortGloss": {
+        "ja": "土台の主食",
+        "ne": "तलको भाग",
+        "zh": "打底主食",
+        "ko": "베이스"
+      },
+      "vocabMeaningEn": "the bottom layer of a bowl, such as rice, greens, or noodles",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "base",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: base",
+        "ja": "重要単語：base",
+        "ne": "मुख्य शब्द: base",
+        "zh": "核心词汇：base",
+        "ko": "핵심 단어: base"
+      },
+      "meaning": {
+        "en": "the bottom layer of a bowl, such as rice, greens, or noodles",
+        "ja": "ボウルの土台になる主食・野菜（ご飯、葉物野菜、麺など）",
+        "ne": "बाउलको तल्लो तहमा राखिने भात, सागपात वा नुडल्स",
+        "zh": "碗餐底层的打底食材（如米饭、蔬菜或面条）",
+        "ko": "볼 맨 아래에 까는 밥, 채소, 면 등의 기본 재료"
+      },
+      "scene": "cafe-counter",
+      "seed": 43,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vp-2",
+      "en": "I'll do a chicken bowl, please.",
+      "spokenText": "I'll do a chicken bowl, please.",
+      "practiceKind": "vocab",
+      "vocabWord": "bowl",
+      "vocabWordSpoken": "bowl",
+      "vocabShortGloss": {
+        "ja": "ボウル",
+        "ne": "बाउल",
+        "zh": "碗餐",
+        "ko": "볼 메뉴"
+      },
+      "vocabMeaningEn": "a custom meal layered in a round bowl instead of a tortilla or bread",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "bowl",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: bowl",
+        "ja": "重要単語：bowl",
+        "ne": "मुख्य शब्द: bowl",
+        "zh": "核心词汇：bowl",
+        "ko": "핵심 단어: bowl"
+      },
+      "meaning": {
+        "en": "a custom meal layered in a round bowl instead of a tortilla or bread",
+        "ja": "パンやトルティーヤではなくボウルに盛りつけるカスタムメニュー",
+        "ne": "रोटी वा पाउरोटीको सट्टा बाउलमा तह-तह बनाएर राखिने खाना",
+        "zh": "不用饼皮或面包，而是用碗盛装的多层定制餐",
+        "ko": "빵이나 토르티야 대신 그릇에 재료를 담아내는 볼 메뉴"
+      },
+      "scene": "cafe-counter",
+      "seed": 44,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vp-3",
+      "en": "Could I get that in a spinach wrap?",
+      "spokenText": "Could I get that in a spinach wrap?",
+      "practiceKind": "vocab",
+      "vocabWord": "wrap",
+      "vocabWordSpoken": "wrap",
+      "vocabShortGloss": {
+        "ja": "ラップサンド",
+        "ne": "र्‍याप",
+        "zh": "卷饼",
+        "ko": "랩 샌드위치"
+      },
+      "vocabMeaningEn": "salad or sandwich fillings rolled tightly inside a soft flatbread",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "wrap",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: wrap",
+        "ja": "重要単語：wrap",
+        "ne": "मुख्य शब्द: wrap",
+        "zh": "核心词汇：wrap",
+        "ko": "핵심 단어: wrap"
+      },
+      "meaning": {
+        "en": "salad or sandwich fillings rolled tightly inside a soft flatbread",
+        "ja": "柔らかいトルティーヤなどで具材を巻いたラップサンド",
+        "ne": "नरम रोटीभित्र मासु र सागपात बेरेर बनाइएको खाजा",
+        "zh": "用软饼皮将蔬菜、肉类和酱料卷起来的卷饼",
+        "ko": "부드러운 플랫브레드에 속재료를 돌돌 말아 만든 메뉴"
+      },
+      "scene": "cafe-counter",
+      "seed": 45,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vp-4",
+      "en": "Can I do half and half for my base?",
+      "spokenText": "Can I do half and half for my base?",
+      "practiceKind": "vocab",
+      "vocabWord": "half and half",
+      "vocabWordSpoken": "half and half",
+      "vocabShortGloss": {
+        "ja": "半分ずつ",
+        "ne": "आधा-आधा",
+        "zh": "各要一半",
+        "ko": "반반"
+      },
+      "vocabMeaningEn": "splitting two options equally in one bowl, like half rice and half greens",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "half and half",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: half and half",
+        "ja": "重要単語：half and half",
+        "ne": "मुख्य शब्द: half and half",
+        "zh": "核心词汇：half and half",
+        "ko": "핵심 단어: half and half"
+      },
+      "meaning": {
+        "en": "splitting two options equally in one bowl, like half rice and half greens",
+        "ja": "ご飯とサラダなど2種類を半分ずつ混ぜてもらう頼み方",
+        "ne": "एउटै बाउलमा दुईथरी चिज आधा-आधा राख्ने तरिका",
+        "zh": "在同一个碗里把两种食材各装一半（如半米饭半蔬菜）",
+        "ko": "밥 반, 샐러드 반처럼 두 가지를 절반씩 섞어 담는 방식"
+      },
+      "scene": "cafe-counter",
+      "seed": 46,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vc-2",
+      "en": "Which protein would you like today?",
+      "spokenText": "Which protein would you like today?",
+      "practiceKind": "vocab",
+      "vocabWord": "protein",
+      "vocabWordSpoken": "protein",
+      "vocabShortGloss": {
+        "ja": "メイン具材",
+        "ne": "मुख्य प्रोटिन",
+        "zh": "主菜肉/豆",
+        "ko": "단백질 토핑"
+      },
+      "vocabMeaningEn": "meat, tofu, falafel, or beans added as the main filling",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "protein",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: protein",
+        "ja": "重要単語：protein",
+        "ne": "मुख्य शब्द: protein",
+        "zh": "核心词汇：protein",
+        "ko": "핵심 단어: protein"
+      },
+      "meaning": {
+        "en": "meat, tofu, falafel, or beans added as the main filling",
+        "ja": "メインのたんぱく質具材（肉、豆腐、ファラフェル、豆など）",
+        "ne": "मुख्य सामग्रीका रूपमा राखिने मासु, तोफु वा गेडागुडी",
+        "zh": "作为主菜的蛋白质食材（肉类、豆腐、鹰嘴豆丸或豆类）",
+        "ko": "고기, 두부, 팔라펠, 콩 등 메인 단백질 토핑"
+      },
+      "scene": "cafe-counter",
+      "seed": 47,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vc-ex-1",
+      "en": "Let's grab a side order of chips and salsa.",
+      "spokenText": "Let's grab a side order of chips and salsa.",
+      "practiceKind": "vocab",
+      "vocabWord": "side order",
+      "vocabWordSpoken": "side order",
+      "vocabShortGloss": {
+        "ja": "サイド注文",
+        "ne": "साइड अर्डर",
+        "zh": "单点配餐",
+        "ko": "사이드 메뉴"
+      },
+      "vocabMeaningEn": "a smaller extra item like chips, soup, or guac ordered alongside your main meal",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "side order",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: side order",
+        "ja": "重要単語：side order",
+        "ne": "मुख्य शब्द: side order",
+        "zh": "核心词汇：side order",
+        "ko": "핵심 단어: side order"
+      },
+      "meaning": {
+        "en": "a smaller extra item like chips, soup, or guac ordered alongside your main meal",
+        "ja": "メインと一緒に頼むチップスやスープなどの小皿・副菜",
+        "ne": "मुख्य खानासँगै मगाइने चिप्स वा सुपजस्तो सानो अतिरिक्त परिकार",
+        "zh": "随主食一起加点的薯片、浓汤等小份配餐",
+        "ko": "메인 요리와 함께 시키는 칩이나 수프 등의 추가 메뉴"
+      },
+      "scene": "cafe-counter",
+      "seed": 48,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vp-7",
+      "en": "Can I do extra avocado on that?",
+      "spokenText": "Can I do extra avocado on that?",
+      "practiceKind": "vocab",
+      "vocabWord": "extra",
+      "vocabWordSpoken": "extra",
+      "vocabShortGloss": {
+        "ja": "追加・多め",
+        "ne": "थप/अतिरिक्त",
+        "zh": "多加/额外",
+        "ko": "추가"
+      },
+      "vocabMeaningEn": "adding more of an ingredient (sometimes for a small extra charge)",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "extra",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: extra",
+        "ja": "重要単語：extra",
+        "ne": "मुख्य शब्द: extra",
+        "zh": "核心词汇：extra",
+        "ko": "핵심 단어: extra"
+      },
+      "meaning": {
+        "en": "adding more of an ingredient (sometimes for a small extra charge)",
+        "ja": "具材を追加・増量すること（有料の場合あり）",
+        "ne": "कुनै सामग्री अझै थप राख्नु (केहीमा अतिरिक्त शुल्क लाग्न सक्छ)",
+        "zh": "多加一份某种配料（牛油果或肉类通常会加收少量费用）",
+        "ko": "특정 재료를 더 얹어 달라는 말 (아보카도 등은 추가 요금 발생)"
+      },
+      "scene": "cafe-counter",
+      "seed": 49,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vp-8",
+      "en": "Which toppings would you like on top?",
+      "spokenText": "Which toppings would you like on top?",
+      "practiceKind": "vocab",
+      "vocabWord": "toppings",
+      "vocabWordSpoken": "toppings",
+      "vocabShortGloss": {
+        "ja": "トッピング",
+        "ne": "टपिङ्स",
+        "zh": "配菜浇头",
+        "ko": "토핑"
+      },
+      "vocabMeaningEn": "veggies, cheese, salsa, or crunch added near the end of the line",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "toppings",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: toppings",
+        "ja": "重要単語：toppings",
+        "ne": "मुख्य शब्द: toppings",
+        "zh": "核心词汇：toppings",
+        "ko": "핵심 단어: toppings"
+      },
+      "meaning": {
+        "en": "veggies, cheese, salsa, or crunch added near the end of the line",
+        "ja": "仕上げにのせる野菜、チーズ、サルサなどの具材",
+        "ne": "अन्तिममा माथि राखिने तरकारी, चिज वा साल्सा",
+        "zh": "最后铺在餐品上的蔬菜、芝士或莎莎酱等配菜",
+        "ko": "마지막에 위에 얹어 주는 채소, 치즈, 살사 등의 추가 재료"
+      },
+      "scene": "cafe-counter",
+      "seed": 50,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vp-9",
+      "en": "What kind of dressing comes with it?",
+      "spokenText": "What kind of dressing comes with it?",
+      "practiceKind": "vocab",
+      "vocabWord": "dressing",
+      "vocabWordSpoken": "dressing",
+      "vocabShortGloss": {
+        "ja": "ドレッシング",
+        "ne": "ड्रेसिङ/सस",
+        "zh": "沙拉酱",
+        "ko": "드레싱"
+      },
+      "vocabMeaningEn": "liquid sauce drizzled or tossed over salads and grain bowls",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "dressing",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: dressing",
+        "ja": "重要単語：dressing",
+        "ne": "मुख्य शब्द: dressing",
+        "zh": "核心词汇：dressing",
+        "ko": "핵심 단어: dressing"
+      },
+      "meaning": {
+        "en": "liquid sauce drizzled or tossed over salads and grain bowls",
+        "ja": "サラダやボウルにかけるソースやドレッシング",
+        "ne": "सलाद वा बाउलमाथि छर्किने तरल सस",
+        "zh": "淋在或拌在沙拉与谷物碗里的调味酱汁",
+        "ko": "샐러드나 볼 위에 뿌리거나 버무리는 소스"
+      },
+      "scene": "cafe-counter",
+      "seed": 51,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vp-10",
+      "en": "Could I get the spicy ranch on the side?",
+      "spokenText": "Could I get the spicy ranch on the side?",
+      "practiceKind": "vocab",
+      "vocabWord": "on the side",
+      "vocabWordSpoken": "on the side",
+      "vocabShortGloss": {
+        "ja": "別添えで",
+        "ne": "छुट्टै कपमा",
+        "zh": "单独装盒",
+        "ko": "따로 담아서"
+      },
+      "vocabMeaningEn": "packed in a small separate cup instead of poured on top of your food",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "on the side",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: on the side",
+        "ja": "重要単語：on the side",
+        "ne": "मुख्य शब्द: on the side",
+        "zh": "核心词汇：on the side",
+        "ko": "핵심 단어: on the side"
+      },
+      "meaning": {
+        "en": "packed in a small separate cup instead of poured on top of your food",
+        "ja": "料理に直接かけず、小さな別カップに入れてもらう頼み方",
+        "ne": "खानामै नहाली सानो छुट्टै कपमा राखिदिनु भनी माग्दा",
+        "zh": "不直接淋在食物上，而是单独装在小盒子里",
+        "ko": "음식 위에 뿌리지 않고 작은 컵에 따로 담아 달라는 표현"
+      },
+      "scene": "cafe-counter",
+      "seed": 52,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vp-11",
+      "en": "Yeah, could I get that toasted, please?",
+      "spokenText": "Yeah, could I get that toasted, please?",
+      "practiceKind": "vocab",
+      "vocabWord": "toasted",
+      "vocabWordSpoken": "toasted",
+      "vocabShortGloss": {
+        "ja": "トーストする",
+        "ne": "टोस्ट गरेको",
+        "zh": "烤热",
+        "ko": "구워서/토스트"
+      },
+      "vocabMeaningEn": "warmed through in a quick oven so the bread is crisp and cheese melts",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "toasted",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: toasted",
+        "ja": "重要単語：toasted",
+        "ne": "मुख्य शब्द: toasted",
+        "zh": "核心词汇：toasted",
+        "ko": "핵심 단어: toasted"
+      },
+      "meaning": {
+        "en": "warmed through in a quick oven so the bread is crisp and cheese melts",
+        "ja": "パンをカリッとさせチーズを溶かすために軽く焼いた状態",
+        "ne": "पाउरोटी कुरमुरे र चिज पग्लिने गरी तातो ओभनमा सेकेको",
+        "zh": "放进烤箱快速烤一下，让面包微脆、芝士融化",
+        "ko": "빵이 바삭하고 치즈가 녹도록 오븐에 살짝 구운 상태"
+      },
+      "scene": "cafe-counter",
+      "seed": 53,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vp-12",
+      "en": "Could you hold the onions?",
+      "spokenText": "Could you hold the onions?",
+      "practiceKind": "vocab",
+      "vocabWord": "hold the",
+      "vocabWordSpoken": "hold the",
+      "vocabShortGloss": {
+        "ja": "〜抜きで",
+        "ne": "त्यो नहाली",
+        "zh": "不要加…",
+        "ko": "…은 빼고"
+      },
+      "vocabMeaningEn": "a fast two-word signal meaning please leave this ingredient off",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "hold the",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: hold the",
+        "ja": "重要単語：hold the",
+        "ne": "मुख्य शब्द: hold the",
+        "zh": "核心词汇：hold the",
+        "ko": "핵심 단어: hold the"
+      },
+      "meaning": {
+        "en": "a fast two-word signal meaning please leave this ingredient off",
+        "ja": "「〜は入れないで」と手短にはっきり伝える定番フレーズ",
+        "ne": "कुनै सामग्री नराख्नुस् भनी छिट्टै संकेत गर्ने शब्द",
+        "zh": "提示店员“别加某样配料”的最简短口语",
+        "ko": "특정 재료를 넣지 말아 달라고 짧게 말하는 표현"
+      },
+      "scene": "cafe-counter",
+      "seed": 54,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vc-3",
+      "en": "Do you need utensils and napkins in the bag?",
+      "spokenText": "Do you need utensils and napkins in the bag?",
+      "practiceKind": "vocab",
+      "vocabWord": "utensils",
+      "vocabWordSpoken": "utensils",
+      "vocabShortGloss": {
+        "ja": "カトラリー",
+        "ne": "चम्चा-काँटा",
+        "zh": "餐具",
+        "ko": "일회용 식기"
+      },
+      "vocabMeaningEn": "disposable forks, spoons, and knives",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "utensils",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: utensils",
+        "ja": "重要単語：utensils",
+        "ne": "मुख्य शब्द: utensils",
+        "zh": "核心词汇：utensils",
+        "ko": "핵심 단어: utensils"
+      },
+      "meaning": {
+        "en": "disposable forks, spoons, and knives",
+        "ja": "使い捨てのフォーク・スプーン・ナイフ類",
+        "ne": "डिस्पोजेबल काँटा, चम्चा र चक्कु",
+        "zh": "一次性叉子、勺子和餐刀",
+        "ko": "일회용 포크, 스푼, 나이프 등의 식기류"
+      },
+      "scene": "cafe-counter",
+      "seed": 55,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vc-4",
+      "en": "Check the pickup shelf under your first name.",
+      "spokenText": "Check the pickup shelf under your first name.",
+      "practiceKind": "vocab",
+      "vocabWord": "pickup shelf",
+      "vocabWordSpoken": "pickup shelf",
+      "vocabShortGloss": {
+        "ja": "受け取り棚",
+        "ne": "पिकअप सेल्फ",
+        "zh": "取餐架",
+        "ko": "픽업 선반"
+      },
+      "vocabMeaningEn": "the counter rack holding ready mobile orders",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "pickup shelf",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: pickup shelf",
+        "ja": "重要単語：pickup shelf",
+        "ne": "मुख्य शब्द: pickup shelf",
+        "zh": "核心词汇：pickup shelf",
+        "ko": "핵심 단어: pickup shelf"
+      },
+      "meaning": {
+        "en": "the counter rack holding ready mobile orders",
+        "ja": "完成したモバイルオーダーが並ぶ受け取り棚",
+        "ne": "तयार भइसकेका मोबाइल अर्डर राखिने काउन्टर र्याक",
+        "zh": "摆放已做好手机订单的取餐架",
+        "ko": "완성된 모바일 주문 음식을 올려두는 픽업 선반"
+      },
+      "scene": "cafe-counter",
+      "seed": 56,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vp-15",
+      "en": "Hey! I'm picking up a mobile order for Leo.",
+      "spokenText": "Hey! I'm picking up a mobile order for Leo.",
+      "practiceKind": "vocab",
+      "vocabWord": "mobile order",
+      "vocabWordSpoken": "mobile order",
+      "vocabShortGloss": {
+        "ja": "モバイル注文",
+        "ne": "मोबाइल अर्डर",
+        "zh": "手机预点单",
+        "ko": "모바일 주문"
+      },
+      "vocabMeaningEn": "food ordered and paid for ahead on a restaurant app or website",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "mobile order",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: mobile order",
+        "ja": "重要単語：mobile order",
+        "ne": "मुख्य शब्द: mobile order",
+        "zh": "核心词汇：mobile order",
+        "ko": "핵심 단어: mobile order"
+      },
+      "meaning": {
+        "en": "food ordered and paid for ahead on a restaurant app or website",
+        "ja": "アプリやサイトから事前に注文・決済しておくオーダー",
+        "ne": "पसलको एप वा वेबसाइटबाट पहिल्यै अर्डर र भुक्तानी गरिएको खाना",
+        "zh": "提前在餐厅 App 或网页下单付款的订单",
+        "ko": "매장 앱이나 웹으로 미리 주문하고 결제해 두는 것"
+      },
+      "scene": "cafe-counter",
+      "seed": 57,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-vc-5",
+      "en": "I chose contactless drop-off in the app.",
+      "spokenText": "I chose contactless drop-off in the app.",
+      "practiceKind": "vocab",
+      "vocabWord": "contactless drop-off",
+      "vocabWordSpoken": "contactless drop off",
+      "vocabShortGloss": {
+        "ja": "置き配",
+        "ne": "सम्पर्करहित डेलिभरी",
+        "zh": "无接触配送",
+        "ko": "비대면 배달"
+      },
+      "vocabMeaningEn": "having a driver leave your food at the door",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "contactless drop-off",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Menu & Takeout Words",
+        "ja": "メニュー・受取単語",
+        "ne": "मेनु र टेकआउट",
+        "zh": "菜单与取餐词",
+        "ko": "메뉴·픽업 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: contactless drop-off",
+        "ja": "重要単語：contactless drop-off",
+        "ne": "मुख्य शब्द: contactless drop-off",
+        "zh": "核心词汇：contactless drop-off",
+        "ko": "핵심 단어: contactless drop-off"
+      },
+      "meaning": {
+        "en": "having a driver leave your food at the door",
+        "ja": "置き配（ドアの前に料理を置いてもらう受け取り方）",
+        "ne": "ढोकाबाहिर खाना छोडेर जाने सम्पर्करहित डेलिभरी",
+        "zh": "无接触配送（骑手把餐放在门口）",
+        "ko": "문 앞에 음식을 두고 가는 비대면 배달"
+      },
+      "scene": "cafe-counter",
+      "seed": 58,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-p-1",
+      "en": "Hi there! What can I start for you today?",
+      "spokenText": "Hi there! What can I start for you today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I'll do a chicken bowl, please.",
+        "spokenText": "I'll do a chicken bowl, please."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Customizing a Bowl",
+        "ja": "ボウルのカスタム注文",
+        "ne": "बाउल कस्टमाइज गर्ने",
+        "zh": "定制碗餐配料",
+        "ko": "볼 메뉴 커스텀"
+      },
+      "contextCue": {
+        "en": "Choosing or splitting your bowl base - Splitting two bases (half X, half Y) is standard and free at most bowl spots.",
+        "ja": "ボウルやサラダのベース（または半分ずつ）を選ぶ（多くのボウル専門店では、2種類のベースを半分ずつ（half and half）にしても追加料金はかかりません。）",
+        "ne": "बाउलको बेस छान्दा वा आधा-आधा माग्दा (प्रायः बाउल पसलहरूमा दुईवटा बेस आधा-आधा (half X, half Y) राख्न निःशुल्क मिल्छ।)",
+        "zh": "选择或双拼打底主食（大多数碗餐店都可以免费选两种主食各一半（half X, half Y）。）",
+        "ko": "볼 베이스 고르기 · 반반 선택하기 (대부분의 볼 전문점에서는 베이스 두 가지를 반반씩 고르는 게 기본이고 추가 요금도 없어요.)"
+      },
+      "meaning": {
+        "en": "Choosing or splitting your bowl base",
+        "ja": "いらっしゃいませ！今日は何からお作りしますか？",
+        "ne": "नमस्ते! आज तपाईंको लागि केबाट सुरु गरूँ?",
+        "zh": "你好！今天想点什么餐？",
+        "ko": "안녕하세요! 오늘 어떤 메뉴로 시작해 드릴까요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 59,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l43-r-1",
+      "en": "I'll do a chicken bowl, please.",
+      "spokenText": "I'll do a chicken bowl, please.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Customizing a Bowl",
+        "ja": "ボウルのカスタム注文",
+        "ne": "बाउल कस्टमाइज गर्ने",
+        "zh": "定制碗餐配料",
+        "ko": "볼 메뉴 커스텀"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi there! What can I start for you today?\" (Splitting two bases (half X, half Y) is standard and free at most bowl spots.)",
+        "ja": "「Hi there! What can I start for you today?」と言われたときの返事（多くのボウル専門店では、2種類のベースを半分ずつ（half and half）にしても追加料金はかかりません。）",
+        "ne": "\"Hi there! What can I start for you today?\" भन्दा फर्काउने जवाफ (प्रायः बाउल पसलहरूमा दुईवटा बेस आधा-आधा (half X, half Y) राख्न निःशुल्क मिल्छ।)",
+        "zh": "当对方说“Hi there! What can I start for you today?”时的回应（大多数碗餐店都可以免费选两种主食各一半（half X, half Y）。）",
+        "ko": "\"Hi there! What can I start for you today?\"라고 말을 걸어왔을 때의 대답 (대부분의 볼 전문점에서는 베이스 두 가지를 반반씩 고르는 게 기본이고 추가 요금도 없어요.)"
+      },
+      "meaning": {
+        "en": "Choosing or splitting your bowl base",
+        "ja": "チキンボウルをお願いします。",
+        "ne": "मलाई चिकेन बाउल दिनुस् न।",
+        "zh": "我要一份鸡肉碗，谢谢。",
+        "ko": "치킨 볼로 할게요."
+      },
+      "scene": "cafe-counter",
+      "seed": 60,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l43-r-2",
+      "en": "Could I do half brown rice, half greens?",
+      "spokenText": "Could I do half brown rice, half greens?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Customizing a Bowl",
+        "ja": "ボウルのカスタム注文",
+        "ne": "बाउल कस्टमाइज गर्ने",
+        "zh": "定制碗餐配料",
+        "ko": "볼 메뉴 커스텀"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi there! What can I start for you today?\" (Splitting two bases (half X, half Y) is standard and free at most bowl spots.)",
+        "ja": "「Hi there! What can I start for you today?」と言われたときの返事（多くのボウル専門店では、2種類のベースを半分ずつ（half and half）にしても追加料金はかかりません。）",
+        "ne": "\"Hi there! What can I start for you today?\" भन्दा फर्काउने जवाफ (प्रायः बाउल पसलहरूमा दुईवटा बेस आधा-आधा (half X, half Y) राख्न निःशुल्क मिल्छ।)",
+        "zh": "当对方说“Hi there! What can I start for you today?”时的回应（大多数碗餐店都可以免费选两种主食各一半（half X, half Y）。）",
+        "ko": "\"Hi there! What can I start for you today?\"라고 말을 걸어왔을 때의 대답 (대부분의 볼 전문점에서는 베이스 두 가지를 반반씩 고르는 게 기본이고 추가 요금도 없어요.)"
+      },
+      "meaning": {
+        "en": "Choosing or splitting your bowl base",
+        "ja": "玄米とグリーンを半分ずつにできますか？",
+        "ne": "आधा ब्राउन राइस र आधा सागपात राख्न मिल्छ?",
+        "zh": "可以一半糙米、一半蔬菜吗？",
+        "ko": "현미 반, 채소 반으로 할 수 있을까요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 61,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l43-p-2",
+      "en": "Want everything on it? Need it toasted?",
+      "spokenText": "Want everything on it? Need it toasted?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Everything except onions, please.",
+        "spokenText": "Everything except onions, please."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Customizing a Bowl",
+        "ja": "ボウルのカスタム注文",
+        "ne": "बाउल कस्टमाइज गर्ने",
+        "zh": "定制碗餐配料",
+        "ko": "볼 메뉴 커스텀"
+      },
+      "contextCue": {
+        "en": "Toppings, toasted bread & skipping one item - \"Everything except...\" saves naming ten veggies when you only want to skip one.",
+        "ja": "トーストの有無、具材の抜き・追加をテンポよく答える（抜きたい1品だけ言える \"Everything except...\" なら野菜を全部読み上げずに済みます。）",
+        "ne": "टपिङ्स, टोस्ट र कुनै चिज हटाउँदा वा थप्दा (दसवटा चिजको नाम भन्नुको सट्टा नचाहिने एउटा मात्र भन्न \"Everything except...\" छिटो हुन्छ।)",
+        "zh": "回应是否烘烤、全加还是单独去掉/多加（只说去掉哪一样的 “Everything except...” 比挨个报十几种配菜快得多。）",
+        "ko": "토스트 여부, 토핑 빼기·추가 답하기 (열 가지 채소를 다 말할 필요 없이 \"Everything except...\"로 뺄 것만 말하면 빨라요.)"
+      },
+      "meaning": {
+        "en": "Toppings, toasted bread & skipping one item",
+        "ja": "トッピングは全部入れますか？パンはトーストしますか？",
+        "ne": "सबै सामग्री राखूँ? टोस्ट गरिदिऊँ?",
+        "zh": "配菜要全加吗？需要帮您烤一下吗？",
+        "ko": "토핑 다 넣어 드릴까요? 빵은 토스트해 드릴까요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 62,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l43-r-3",
+      "en": "Everything except onions, please.",
+      "spokenText": "Everything except onions, please.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Customizing a Bowl",
+        "ja": "ボウルのカスタム注文",
+        "ne": "बाउल कस्टमाइज गर्ने",
+        "zh": "定制碗餐配料",
+        "ko": "볼 메뉴 커스텀"
+      },
+      "contextCue": {
+        "en": "When someone says \"Want everything on it? Need it toasted?\" (\"Everything except...\" saves naming ten veggies when you only want to skip one.)",
+        "ja": "「Want everything on it? Need it toasted?」と言われたときの返事（抜きたい1品だけ言える \"Everything except...\" なら野菜を全部読み上げずに済みます。）",
+        "ne": "\"Want everything on it? Need it toasted?\" भन्दा फर्काउने जवाफ (दसवटा चिजको नाम भन्नुको सट्टा नचाहिने एउटा मात्र भन्न \"Everything except...\" छिटो हुन्छ।)",
+        "zh": "当对方说“Want everything on it? Need it toasted?”时的回应（只说去掉哪一样的 “Everything except...” 比挨个报十几种配菜快得多。）",
+        "ko": "\"Want everything on it? Need it toasted?\"라고 말을 걸어왔을 때의 대답 (열 가지 채소를 다 말할 필요 없이 \"Everything except...\"로 뺄 것만 말하면 빨라요.)"
+      },
+      "meaning": {
+        "en": "Toppings, toasted bread & skipping one item",
+        "ja": "玉ねぎ以外ぜんぶお願いします。",
+        "ne": "प्याजबाहेक अरू सबै राखिदिनुस् न।",
+        "zh": "除了洋葱以外全都加，谢谢。",
+        "ko": "양파 빼고 다 넣어 주세요."
+      },
+      "scene": "cafe-counter",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-r-4",
+      "en": "Could you hold the onions and do extra avocado?",
+      "spokenText": "Could you hold the onions and do extra avocado?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Customizing a Bowl",
+        "ja": "ボウルのカスタム注文",
+        "ne": "बाउल कस्टमाइज गर्ने",
+        "zh": "定制碗餐配料",
+        "ko": "볼 메뉴 커스텀"
+      },
+      "contextCue": {
+        "en": "When someone says \"Want everything on it? Need it toasted?\" (\"Everything except...\" saves naming ten veggies when you only want to skip one.)",
+        "ja": "「Want everything on it? Need it toasted?」と言われたときの返事（抜きたい1品だけ言える \"Everything except...\" なら野菜を全部読み上げずに済みます。）",
+        "ne": "\"Want everything on it? Need it toasted?\" भन्दा फर्काउने जवाफ (दसवटा चिजको नाम भन्नुको सट्टा नचाहिने एउटा मात्र भन्न \"Everything except...\" छिटो हुन्छ।)",
+        "zh": "当对方说“Want everything on it? Need it toasted?”时的回应（只说去掉哪一样的 “Everything except...” 比挨个报十几种配菜快得多。）",
+        "ko": "\"Want everything on it? Need it toasted?\"라고 말을 걸어왔을 때의 대답 (열 가지 채소를 다 말할 필요 없이 \"Everything except...\"로 뺄 것만 말하면 빨라요.)"
+      },
+      "meaning": {
+        "en": "Toppings, toasted bread & skipping one item",
+        "ja": "玉ねぎは抜きにして、アボカドを追加してもらえますか？",
+        "ne": "प्याज नराखी एभोकाडो चाहिँ अलिकति थपिदिन मिल्छ?",
+        "zh": "可以不要洋葱，再多加一份牛油果吗？",
+        "ko": "양파는 빼고 아보카도는 추가해 주시겠어요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-r-5",
+      "en": "Yeah, toasted, please!",
+      "spokenText": "Yeah, toasted, please!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Customizing a Bowl",
+        "ja": "ボウルのカスタム注文",
+        "ne": "बाउल कस्टमाइज गर्ने",
+        "zh": "定制碗餐配料",
+        "ko": "볼 메뉴 커스텀"
+      },
+      "contextCue": {
+        "en": "When someone says \"Want everything on it? Need it toasted?\" (\"Everything except...\" saves naming ten veggies when you only want to skip one.)",
+        "ja": "「Want everything on it? Need it toasted?」と言われたときの返事（抜きたい1品だけ言える \"Everything except...\" なら野菜を全部読み上げずに済みます。）",
+        "ne": "\"Want everything on it? Need it toasted?\" भन्दा फर्काउने जवाफ (दसवटा चिजको नाम भन्नुको सट्टा नचाहिने एउटा मात्र भन्न \"Everything except...\" छिटो हुन्छ।)",
+        "zh": "当对方说“Want everything on it? Need it toasted?”时的回应（只说去掉哪一样的 “Everything except...” 比挨个报十几种配菜快得多。）",
+        "ko": "\"Want everything on it? Need it toasted?\"라고 말을 걸어왔을 때의 대답 (열 가지 채소를 다 말할 필요 없이 \"Everything except...\"로 뺄 것만 말하면 빨라요.)"
+      },
+      "meaning": {
+        "en": "Toppings, toasted bread & skipping one item",
+        "ja": "はい、トーストお願いします！",
+        "ne": "हजुर, टोस्ट गरिदिनुस् है!",
+        "zh": "好的，请帮我烤一下！",
+        "ko": "네, 토스트해 주세요!"
+      },
+      "scene": "cafe-counter",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-p-3",
+      "en": "Could I get the spicy ranch on the side?",
+      "spokenText": "Could I get the spicy ranch on the side?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Easy! Here you go, meet you at the register.",
+        "spokenText": "Easy! Here you go, meet you at the register."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Customizing a Bowl",
+        "ja": "ボウルのカスタム注文",
+        "ne": "बाउल कस्टमाइज गर्ने",
+        "zh": "定制碗餐配料",
+        "ko": "볼 메뉴 커스텀"
+      },
+      "contextCue": {
+        "en": "Keeping sauce or dressing in a cup - Keeps salads crisp and lets you control spice levels yourself.",
+        "ja": "ソースやドレッシングを別カップでもらう（サラダがしんなりせず、辛さも自分の好みに合わせて調整できます。）",
+        "ne": "सस वा ड्रेसिङ छुट्टै कपमा माग्दा (सलाद गिलो हुँदैन र पिरोको मात्रा पनि आफैं मिलाउन सजिलो हुन्छ।)",
+        "zh": "请店员把酱汁单独装在小盒里（既能保持蔬菜爽脆不泡软，也能自己控制辣度。）",
+        "ko": "소스·드레싱 따로 담아 달라고 하기 (샐러드가 눅눅해지는 걸 막고 매운맛도 직접 조절할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Keeping sauce or dressing in a cup",
+        "ja": "スパイシーランチは別添えでもらえますか？",
+        "ne": "स्पाइसी र्यान्च छुट्टै कपमा पाउन सकिन्छ?",
+        "zh": "可以把香辣牧场酱单独装吗？",
+        "ko": "스파이시 랜치 소스는 따로 담아 주시겠어요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-r-6",
+      "en": "Easy! Here you go, meet you at the register.",
+      "spokenText": "Easy! Here you go, meet you at the register.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Customizing a Bowl",
+        "ja": "ボウルのカスタム注文",
+        "ne": "बाउल कस्टमाइज गर्ने",
+        "zh": "定制碗餐配料",
+        "ko": "볼 메뉴 커스텀"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could I get the spicy ranch on the side?\" (Keeps salads crisp and lets you control spice levels yourself.)",
+        "ja": "「Could I get the spicy ranch on the side?」と言われたときの返事（サラダがしんなりせず、辛さも自分の好みに合わせて調整できます。）",
+        "ne": "\"Could I get the spicy ranch on the side?\" भन्दा फर्काउने जवाफ (सलाद गिलो हुँदैन र पिरोको मात्रा पनि आफैं मिलाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“Could I get the spicy ranch on the side?”时的回应（既能保持蔬菜爽脆不泡软，也能自己控制辣度。）",
+        "ko": "\"Could I get the spicy ranch on the side?\"라고 말을 걸어왔을 때의 대답 (샐러드가 눅눅해지는 걸 막고 매운맛도 직접 조절할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Keeping sauce or dressing in a cup",
+        "ja": "お安い御用です！どうぞ、レジでお会計しますね。",
+        "ne": "सजिलै भइहाल्छ! ल लिनुस्, अब काउन्टरमा भेटौँ है।",
+        "zh": "好嘞！给您装好了，请到收银台结账。",
+        "ko": "네, 여기 담아 드렸어요. 계산대에서 뵐게요!"
+      },
+      "scene": "cafe-counter",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-p-4",
+      "en": "Hi! Picking up a mobile order?",
+      "spokenText": "Hi! Picking up a mobile order?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, mobile pickup for Leo!",
+        "spokenText": "Yeah, mobile pickup for Leo!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Takeout & Delivery",
+        "ja": "受取・配達・入れ忘れ",
+        "ne": "टेकआउट र डेलिभरी",
+        "zh": "自提与外卖核对",
+        "ko": "포장 픽업·배달"
+      },
+      "contextCue": {
+        "en": "Checking in for a mobile order or answering the driver",
+        "ja": "「受け取りですか？」や配達員からの電話に即答する",
+        "ne": "पिकअप सोधपुछ वा डेलिभरी ड्राइभरको फोनमा जवाफ दिँदा",
+        "zh": "在取餐区应答或接听骑手到达电话",
+        "ko": "모바일 픽업 확인 질문 · 배달 기사님 전화 받기"
+      },
+      "meaning": {
+        "en": "Checking in for a mobile order or answering the driver",
+        "ja": "こんにちは！モバイルオーダーの受け取りですか？",
+        "ne": "नमस्ते! मोबाइल अर्डर लिन आउनुभएको हो?",
+        "zh": "你好！来取手机订单的吗？",
+        "ko": "안녕하세요! 모바일 주문 픽업하러 오셨나요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 68,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l43-r-7",
+      "en": "Yeah, mobile pickup for Leo!",
+      "spokenText": "Yeah, mobile pickup for Leo!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Takeout & Delivery",
+        "ja": "受取・配達・入れ忘れ",
+        "ne": "टेकआउट र डेलिभरी",
+        "zh": "自提与外卖核对",
+        "ko": "포장 픽업·배달"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Picking up a mobile order?\" (Checking in for a mobile order or answering the driver)",
+        "ja": "「Hi! Picking up a mobile order?」と言われたときの返事（「受け取りですか？」や配達員からの電話に即答する）",
+        "ne": "\"Hi! Picking up a mobile order?\" भन्दा फर्काउने जवाफ (पिकअप सोधपुछ वा डेलिभरी ड्राइभरको फोनमा जवाफ दिँदा)",
+        "zh": "当对方说“Hi! Picking up a mobile order?”时的回应（在取餐区应答或接听骑手到达电话）",
+        "ko": "\"Hi! Picking up a mobile order?\"라고 말을 걸어왔을 때의 대답 (모바일 픽업 확인 질문 · 배달 기사님 전화 받기)"
+      },
+      "meaning": {
+        "en": "Checking in for a mobile order or answering the driver",
+        "ja": "はい、レオの名前でモバイルオーダーの受け取りです！",
+        "ne": "हजुर, लियोको नाममा मोबाइल पिकअप हो!",
+        "zh": "对，取 Leo 的手机订单！",
+        "ko": "네, 리오 이름으로 모바일 픽업이요!"
+      },
+      "scene": "cafe-counter",
+      "seed": 69,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l43-r-8",
+      "en": "I didn't see it on the pickup shelf - order for Leo?",
+      "spokenText": "I didn't see it on the pickup shelf, order for Leo?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Takeout & Delivery",
+        "ja": "受取・配達・入れ忘れ",
+        "ne": "टेकआउट र डेलिभरी",
+        "zh": "自提与外卖核对",
+        "ko": "포장 픽업·배달"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Picking up a mobile order?\" (Checking in for a mobile order or answering the driver)",
+        "ja": "「Hi! Picking up a mobile order?」と言われたときの返事（「受け取りですか？」や配達員からの電話に即答する）",
+        "ne": "\"Hi! Picking up a mobile order?\" भन्दा फर्काउने जवाफ (पिकअप सोधपुछ वा डेलिभरी ड्राइभरको फोनमा जवाफ दिँदा)",
+        "zh": "当对方说“Hi! Picking up a mobile order?”时的回应（在取餐区应答或接听骑手到达电话）",
+        "ko": "\"Hi! Picking up a mobile order?\"라고 말을 걸어왔을 때의 대답 (모바일 픽업 확인 질문 · 배달 기사님 전화 받기)"
+      },
+      "meaning": {
+        "en": "Checking in for a mobile order or answering the driver",
+        "ja": "受け取り棚に見当たらなくて、レオの注文ってありますか？",
+        "ne": "पिकअप सेल्फमा देखिनँ नि - लियोको अर्डर तयार छ कि?",
+        "zh": "取餐架上没看到，请问有 Leo 的单吗？",
+        "ko": "픽업 선반에 안 보여서요. 리오 주문 나왔을까요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 70,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l43-r-9",
+      "en": "Awesome, I'm coming right down!",
+      "spokenText": "Awesome, I'm coming right down!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Takeout & Delivery",
+        "ja": "受取・配達・入れ忘れ",
+        "ne": "टेकआउट र डेलिभरी",
+        "zh": "自提与外卖核对",
+        "ko": "포장 픽업·배달"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Picking up a mobile order?\" (Checking in for a mobile order or answering the driver)",
+        "ja": "「Hi! Picking up a mobile order?」と言われたときの返事（「受け取りですか？」や配達員からの電話に即答する）",
+        "ne": "\"Hi! Picking up a mobile order?\" भन्दा फर्काउने जवाफ (पिकअप सोधपुछ वा डेलिभरी ड्राइभरको फोनमा जवाफ दिँदा)",
+        "zh": "当对方说“Hi! Picking up a mobile order?”时的回应（在取餐区应答或接听骑手到达电话）",
+        "ko": "\"Hi! Picking up a mobile order?\"라고 말을 걸어왔을 때의 대답 (모바일 픽업 확인 질문 · 배달 기사님 전화 받기)"
+      },
+      "meaning": {
+        "en": "Checking in for a mobile order or answering the driver",
+        "ja": "ありがとうございます、今すぐ下に降りますね！",
+        "ne": "बढिया, म अहिल्यै तल झर्दै छु!",
+        "zh": "太好了，我现在马上下来拿！",
+        "ko": "좋아요, 지금 바로 내려갈게요!"
+      },
+      "scene": "cafe-counter",
+      "seed": 71,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l43-p-5",
+      "en": "Feel free to leave it at the front door - buzzer code is 402.",
+      "spokenText": "Feel free to leave it at the front door, buzzer code is 402.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Just wrapping it up now - maybe two minutes!",
+        "spokenText": "Just wrapping it up now, maybe two minutes!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Takeout & Delivery",
+        "ja": "受取・配達・入れ忘れ",
+        "ne": "टेकआउट र डेलिभरी",
+        "zh": "自提与外卖核对",
+        "ko": "포장 픽업·배달"
+      },
+      "contextCue": {
+        "en": "Giving clear drop-off notes & asking for wait time",
+        "ja": "配達メモ・インターホン番号を伝える / 待ち時間を聞く",
+        "ne": "डेलिभरी नोट र कोड बताउँदा वा कति समय लाग्छ भनी सोध्दा",
+        "zh": "写清无接触配送说明或温和询问出餐还要多久",
+        "ko": "배달 요청 메모 · 남은 대기 시간 물어보기"
+      },
+      "meaning": {
+        "en": "Giving clear drop-off notes & asking for wait time",
+        "ja": "玄関前に置いてください。インターホン番号は402です。",
+        "ne": "ढोकाअगाडि राखिदिनुभए हुन्छ - बजर कोड ४०२ हो।",
+        "zh": "请直接放在大门口就好，门禁密码是 402。",
+        "ko": "현관문 앞에 편하게 두고 가주세요. 호출 번호는 402번이에요."
+      },
+      "scene": "cafe-counter",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-p-6",
+      "en": "Roughly how much longer will that order take?",
+      "spokenText": "Roughly how much longer will that order take?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Just wrapping it up now - maybe two minutes!",
+        "spokenText": "Just wrapping it up now, maybe two minutes!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Takeout & Delivery",
+        "ja": "受取・配達・入れ忘れ",
+        "ne": "टेकआउट र डेलिभरी",
+        "zh": "自提与外卖核对",
+        "ko": "포장 픽업·배달"
+      },
+      "contextCue": {
+        "en": "Giving clear drop-off notes & asking for wait time",
+        "ja": "配達メモ・インターホン番号を伝える / 待ち時間を聞く",
+        "ne": "डेलिभरी नोट र कोड बताउँदा वा कति समय लाग्छ भनी सोध्दा",
+        "zh": "写清无接触配送说明或温和询问出餐还要多久",
+        "ko": "배달 요청 메모 · 남은 대기 시간 물어보기"
+      },
+      "meaning": {
+        "en": "Giving clear drop-off notes & asking for wait time",
+        "ja": "その注文、だいたいあとどれくらいかかりそうですか？",
+        "ne": "त्यो अर्डर तयार हुन अझै कति समय जति लाग्ला?",
+        "zh": "请问那单大概还要等多久？",
+        "ko": "그 주문 대략 얼마나 더 걸릴까요?"
+      },
+      "scene": "cafe-counter",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-r-10",
+      "en": "Just wrapping it up now - maybe two minutes!",
+      "spokenText": "Just wrapping it up now, maybe two minutes!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Takeout & Delivery",
+        "ja": "受取・配達・入れ忘れ",
+        "ne": "टेकआउट र डेलिभरी",
+        "zh": "自提与外卖核对",
+        "ko": "포장 픽업·배달"
+      },
+      "contextCue": {
+        "en": "When someone says \"Feel free to leave it at the front door - buzzer code is 402.\" (Giving clear drop-off notes & asking for wait time)",
+        "ja": "「Feel free to leave it at the front door - buzzer code is 402.」と言われたときの返事（配達メモ・インターホン番号を伝える / 待ち時間を聞く）",
+        "ne": "\"Feel free to leave it at the front door - buzzer code is 402.\" भन्दा फर्काउने जवाफ (डेलिभरी नोट र कोड बताउँदा वा कति समय लाग्छ भनी सोध्दा)",
+        "zh": "当对方说“Feel free to leave it at the front door - buzzer code is 402.”时的回应（写清无接触配送说明或温和询问出餐还要多久）",
+        "ko": "\"Feel free to leave it at the front door - buzzer code is 402.\"라고 말을 걸어왔을 때의 대답 (배달 요청 메모 · 남은 대기 시간 물어보기)"
+      },
+      "meaning": {
+        "en": "Giving clear drop-off notes & asking for wait time",
+        "ja": "ちょうど今包んでいるところなので、あと2分ほどです！",
+        "ne": "भर्खरै प्याक गर्दै छौँ - करिब दुई मिनेट लाग्ला!",
+        "zh": "现在正在打包，大约再等两分钟！",
+        "ko": "지금 막 포장 중이라 한 2분 정도 걸릴 거예요!"
+      },
+      "scene": "cafe-counter",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-p-7",
+      "en": "Hey, sorry to bug you - I think my bag is missing the chips.",
+      "spokenText": "Hey, sorry to bug you, I think my bag is missing the chips.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "My bad! Let me toss those right in for you.",
+        "spokenText": "My bad! Let me toss those right in for you."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Takeout & Delivery",
+        "ja": "受取・配達・入れ忘れ",
+        "ne": "टेकआउट र डेलिभरी",
+        "zh": "自提与外卖核对",
+        "ko": "포장 픽업·배달"
+      },
+      "contextCue": {
+        "en": "Flagging a missing side or wrong bag nicely - \"Hey, sorry to bug you -\" keeps it friendly so staff fix mix-ups fast.",
+        "ja": "入れ忘れや袋の取り違えを優しく伝える（\"Hey, sorry to bug you\" を最初に添えると、店員さんも快くすぐ対応してくれます。）",
+        "ne": "छुटेको साइड वा साटिएको झोलाबारे नम्र भई बताउँदा (सुरुमा \"Hey, sorry to bug you\" भन्दा स्टाफले खुसीसाथ तुरुन्तै मिलाइदिन्छन्।)",
+        "zh": "礼貌指出漏装的配餐或拿错的外带袋（开头加上 “Hey, sorry to bug you” 很温和，店员都会马上热情帮你补齐。）",
+        "ko": "빠진 사이드나 바뀐 봉투 부드럽게 알리기 (앞에 \"Hey, sorry to bug you\"를 붙이면 바쁜 직원도 기분 좋게 바로 챙겨 줘요.)"
+      },
+      "meaning": {
+        "en": "Flagging a missing side or wrong bag nicely",
+        "ja": "すみません、お忙しいところごめんなさい。チップスが入っていないみたいで。",
+        "ne": "हेल्लो, डिस्टर्ब गरेकोमा माफ गर्नुस् - झोलामा चिप्स छुटेजस्तो छ।",
+        "zh": "嗨，不好意思打扰一下，我袋子里好像漏了薯片。",
+        "ko": "저기 바쁘신데 죄송해요, 봉투에 칩이 빠진 것 같아서요."
+      },
+      "scene": "cafe-counter",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-p-8",
+      "en": "Looks like we got the wrong bag by mistake.",
+      "spokenText": "Looks like we got the wrong bag by mistake.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "My bad! Let me toss those right in for you.",
+        "spokenText": "My bad! Let me toss those right in for you."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Takeout & Delivery",
+        "ja": "受取・配達・入れ忘れ",
+        "ne": "टेकआउट र डेलिभरी",
+        "zh": "自提与外卖核对",
+        "ko": "포장 픽업·배달"
+      },
+      "contextCue": {
+        "en": "Flagging a missing side or wrong bag nicely - \"Hey, sorry to bug you -\" keeps it friendly so staff fix mix-ups fast.",
+        "ja": "入れ忘れや袋の取り違えを優しく伝える（\"Hey, sorry to bug you\" を最初に添えると、店員さんも快くすぐ対応してくれます。）",
+        "ne": "छुटेको साइड वा साटिएको झोलाबारे नम्र भई बताउँदा (सुरुमा \"Hey, sorry to bug you\" भन्दा स्टाफले खुसीसाथ तुरुन्तै मिलाइदिन्छन्।)",
+        "zh": "礼貌指出漏装的配餐或拿错的外带袋（开头加上 “Hey, sorry to bug you” 很温和，店员都会马上热情帮你补齐。）",
+        "ko": "빠진 사이드나 바뀐 봉투 부드럽게 알리기 (앞에 \"Hey, sorry to bug you\"를 붙이면 바쁜 직원도 기분 좋게 바로 챙겨 줘요.)"
+      },
+      "meaning": {
+        "en": "Flagging a missing side or wrong bag nicely",
+        "ja": "すみません、間違えて別の袋を受け取ってしまったみたいです。",
+        "ne": "झुक्किएर अर्कै झोला परेछ जस्तो छ।",
+        "zh": "不好意思，我们好像不小心拿错袋子了。",
+        "ko": "실수로 다른 주문 봉투를 받은 것 같아요."
+      },
+      "scene": "cafe-counter",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l43-r-11",
+      "en": "My bad! Let me toss those right in for you.",
+      "spokenText": "My bad! Let me toss those right in for you.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Takeout & Delivery",
+        "ja": "受取・配達・入れ忘れ",
+        "ne": "टेकआउट र डेलिभरी",
+        "zh": "自提与外卖核对",
+        "ko": "포장 픽업·배달"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, sorry to bug you - I think my bag is missing the chips.\" (\"Hey, sorry to bug you -\" keeps it friendly so staff fix mix-ups fast.)",
+        "ja": "「Hey, sorry to bug you - I think my bag is missing the chips.」と言われたときの返事（\"Hey, sorry to bug you\" を最初に添えると、店員さんも快くすぐ対応してくれます。）",
+        "ne": "\"Hey, sorry to bug you - I think my bag is missing the chips.\" भन्दा फर्काउने जवाफ (सुरुमा \"Hey, sorry to bug you\" भन्दा स्टाफले खुसीसाथ तुरुन्तै मिलाइदिन्छन्।)",
+        "zh": "当对方说“Hey, sorry to bug you - I think my bag is missing the chips.”时的回应（开头加上 “Hey, sorry to bug you” 很温和，店员都会马上热情帮你补齐。）",
+        "ko": "\"Hey, sorry to bug you - I think my bag is missing the chips.\"라고 말을 걸어왔을 때의 대답 (앞에 \"Hey, sorry to bug you\"를 붙이면 바쁜 직원도 기분 좋게 바로 챙겨 줘요.)"
+      },
+      "meaning": {
+        "en": "Flagging a missing side or wrong bag nicely",
+        "ja": "すみません！今すぐお入れしますね。",
+        "ne": "मेरो गल्ती भएछ! म अहिल्यै हालिदिन्छु है।",
+        "zh": "不好意思我疏忽了！马上帮您装进去。",
+        "ko": "제 실수네요! 지금 바로 넣어 드릴게요."
+      },
+      "scene": "cafe-counter",
+      "seed": 77,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l43-q1",
+      "prompt": {
+        "en": "At a build-your-own bowl counter, the worker asks, \"What kind of base can I get for you?\" You want half brown rice and half leafy greens. What do you say?",
+        "ja": "ボウル専門店のカウンターで店員さんに「What kind of base can I get for you?」と聞かれました。玄米と葉物野菜を半分ずつにしたいとき、何と言いますか？",
+        "ne": "बाउल काउन्टरमा स्टाफले \"What kind of base can I get for you?\" भन्छन्। आधा ब्राउन राइस र आधा सागपात माग्न के भन्नुहुन्छ?",
+        "zh": "在自选碗餐柜台，店员问：“What kind of base can I get for you?”你想要一半糙米、一半蔬菜，该怎么说？",
+        "ko": "볼 전문점 카운터에서 직원이 \"What kind of base can I get for you?\"라고 묻습니다. 현미 반, 채소 반으로 달라고 할 때 뭐라고 할까요?"
+      },
+      "options": [
+        "Divide rice and green leaves fifty-fifty in the bottom.",
+        "Could I do half brown rice, half greens?",
+        "Give me semi brown rice and semi salad.",
+        "I need utensils for my brown rice base."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Could I do half [X], half [Y]?\" is the crisp, everyday way to split two bases at a bowl counter.",
+        "ja": "「Could I do half X, half Y?」は、2種類のベースを半分ずつ頼むときのすっきり自然な定番表現です。",
+        "ne": "दुईवटा बेस आधा-आधा माग्न \"Could I do half X, half Y?\" भन्नु सबैभन्दा छोटो र स्वाभाविक हुन्छ।",
+        "zh": "“Could I do half X, half Y?”是在碗餐柜台要求双拼打底最利落自然的说法。",
+        "ko": "\"Could I do half X, half Y?\"는 베이스 두 가지를 반반으로 주문할 때 가장 깔끔하고 자연스러운 표현이에요."
+      }
+    },
+    {
+      "id": "l43-q2",
+      "prompt": {
+        "en": "Over noisy kitchen sounds, the staff asks about toppings and dressing. You want NO onions, and you want the spicy ranch in a separate little cup. Which line gets both across cleanly?",
+        "ja": "キッチンの音が賑やかな中、トッピングとドレッシングを聞かれました。玉ねぎは抜きにして、スパイシーランチは別カップでもらいたいとき、一番はっきり伝わるのはどれですか？",
+        "ne": "किचनको हल्लाबीच स्टाफले टपिङ र ड्रेसिङ सोध्छन्। तपाईंलाई प्याज नराखी स्पाइसी र्यान्च छुट्टै सानो कपमा चाहिएको छ। कुन वाक्य सबैभन्दा स्पष्ट हुन्छ?",
+        "zh": "在嘈杂的厨房背景音下，店员问你要什么配菜和酱汁。你不要洋葱，并且想把香辣牧场酱单独装小盒，哪句话最清楚地道？",
+        "ko": "주방 소음이 있는 카운터에서 직원이 토핑과 드레싱을 묻습니다. 양파는 빼고 스파이시 랜치 소스는 따로 작은 컵에 받고 싶을 때 가장 자연스러운 말은 무엇인가요?"
+      },
+      "options": [
+        "Keep holding the onions in my bowl, and put ranch next to me.",
+        "Delete onions and separate the ranch cup outside.",
+        "Stop onions please, ranch is out of the bowl.",
+        "Could you hold the onions, and could I get the spicy ranch on the side?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "In food orders, \"hold the onions\" means skip them completely, and \"on the side\" means served in a separate cup.",
+        "ja": "注文での「hold the onions」は「玉ねぎ抜きで」、「on the side」は「別カップ（別添え）で」という意味になります。",
+        "ne": "खाना अर्डर गर्दा \"hold the onions\" भन्नाले प्याज नराख्ने र \"on the side\" भन्नाले सस छुट्टै कपमा दिने बुझिन्छ।",
+        "zh": "点餐时“hold the onions”表示完全不加洋葱，“on the side”表示酱料单独装小盒。",
+        "ko": "음식 주문에서 \"hold the onions\"는 양파를 빼 달라는 뜻이고, \"on the side\"는 소스를 별도 용기에 담아 달라는 뜻이에요."
+      }
+    },
+    {
+      "id": "l43-q3",
+      "prompt": {
+        "en": "You walk in for your app order under Leo, check the empty rack, and the cashier asks, \"Hi there! Are you picking up?\" How do you reply?",
+        "ja": "Leoの名前でアプリ注文した商品を取りに行きましたが、棚にありません。レジ係に「Hi there! Are you picking up?」と聞かれたらどう答えますか？",
+        "ne": "तपाईं लियोको नाममा एपबाट गरेको अर्डर लिन जानुभयो तर र्याक खाली छ। क्यासियरले \"Hi there! Are you picking up?\" सोध्दा के भन्नुहुन्छ?",
+        "zh": "你进店取署名 Leo 的手机订单，看了一眼空着的取餐架，收银员问：“Hi there! Are you picking up?”你怎么回答？",
+        "ko": "리오 이름으로 앱 주문한 음식을 찾으러 갔는데 선반이 비어 있습니다. 직원이 \"Hi there! Are you picking up?\"라고 물으면 어떻게 답할까요?"
+      },
+      "options": [
+        "Yeah, mobile pickup for Leo! I didn't see it on the pickup shelf - order for Leo?",
+        "Yes, why is the pickup shelf empty for me?",
+        "Contactless drop-off for Leo, please.",
+        "I am taking out Leo from the mobile phone."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Confirming \"mobile pickup for [Name]\" and calmly noting you didn't see it on the shelf lets staff grab it from behind the counter right away.",
+        "ja": "「mobile pickup for Leo」と伝えた上で棚に見当たらなかったことを添えると、カウンター奥からすぐに出してもらえます。",
+        "ne": "\"mobile pickup for Leo\" भन्दै सेल्फमा नदेखेको कुरा शान्त भएर बताउँदा स्टाफले काउन्टरपछाडिबाट तुरुन्तै झिकिदिन्छन्।",
+        "zh": "先确认“mobile pickup for Leo”，再平和说明取餐架上没看到，店员就会马上从柜台后递给你。",
+        "ko": "\"mobile pickup for Leo\"라고 밝히고 선반에 안 보인다고 덧붙이면 직원이 카운터 안쪽에서 바로 찾아 줘요."
+      }
+    },
+    {
+      "id": "l43-q4",
+      "prompt": {
+        "en": "Before leaving the counter, you peek inside your takeout bag and realize your side of chips wasn't packed. How do you flag it kindly?",
+        "ja": "カウンターを離れる前に袋の中を見ると、サイドのチップスが入っていませんでした。感じよく伝えるにはどう言いますか？",
+        "ne": "काउन्टर छोड्नुअघि झोला हेर्दा साइडको चिप्स राख्न छुटेको थाहा पाउनुभयो। नम्र भएर कसरी भन्नुहुन्छ?",
+        "zh": "离开柜台前你瞄了一眼外带袋，发现漏装了配餐薯片。怎么礼貌提醒店员？",
+        "ko": "카운터를 떠나기 전 포장 봉투 안을 보니 사이드 칩이 빠져 있습니다. 어떻게 기분 좋게 말할까요?"
+      },
+      "options": [
+        "You forgot my chips. Check my receipt now.",
+        "Could you hold the side of chips?",
+        "Hey, sorry to bug you, I think my bag is missing the side of chips.",
+        "All good on utensils, thanks!"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Softening with \"Hey, sorry to bug you, I think my bag is missing...\" avoids sounding accusatory and gets a fast, warm fix.",
+        "ja": "「Hey, sorry to bug you, I think my bag is missing...」と柔らかく切り出すことで、相手を責めずにすぐ入れてもらえます。",
+        "ne": "\"Hey, sorry to bug you, I think my bag is missing...\" ले दोष नलगाई नरम भाषामा तुरुन्तै छुटेको सामान पाउन मद्दत गर्छ।",
+        "zh": "用“Hey, sorry to bug you, I think my bag is missing...”温和开口，不带指责感，店员会马上帮你补上。",
+        "ko": "\"Hey, sorry to bug you, I think my bag is missing...\"으로 부드럽게 말하면 직원을 탓하는 느낌 없이 바로 챙겨 받을 수 있어요."
+      }
+    },
+    {
+      "id": "l43-q5",
+      "prompt": {
+        "en": "Your delivery driver texts you: \"Hey, this is your driver - I'm outside by the main gate.\" You are heading downstairs right now. What is the most natural reply?",
+        "ja": "配達ドライバーから「Hey, this is your driver - I'm outside by the main gate.」とメッセージが届きました。今すぐ下に降りるとき、自然な返信はどれですか？",
+        "ne": "डेलिभरी ड्राइभरले मेसेज गर्छन्: \"Hey, this is your driver - I'm outside by the main gate.\" तपाईं अहिल्यै तल झर्दै हुनुहुन्छ भने कुन जवाफ स्वाभाविक हुन्छ?",
+        "zh": "外卖骑手发消息说：“Hey, this is your driver - I'm outside by the main gate.”你正准备下楼去拿，最自然的回复是哪句？",
+        "ko": "배달 기사님에게서 \"Hey, this is your driver - I'm outside by the main gate.\"라고 문자가 왔습니다. 지금 바로 내려간다고 답할 때 가장 자연스러운 표현은 무엇인가요?"
+      },
+      "options": [
+        "I didn't see it on the pickup shelf.",
+        "Awesome, I'm coming right down!",
+        "Wait there until my arrival downstairs.",
+        "Looks like we got the wrong bag by mistake."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Awesome, I'm coming right down!\" reassures the driver immediately that you are already on the way.",
+        "ja": "「Awesome, I'm coming right down!」と返せば、今すぐ向かっていることがドライバーに気持ちよく伝わります。",
+        "ne": "\"Awesome, I'm coming right down!\" ले आफू तुरुन्तै तल आउँदै गरेको कुरा ड्राइभरलाई स्पष्ट र मित्रवत् रूपमा बुझाउँछ।",
+        "zh": "回复“Awesome, I'm coming right down!”能马上让骑手放心知道你正下楼。",
+        "ko": "\"Awesome, I'm coming right down!\"이라고 답하면 지금 바로 내려가고 있다는 뜻을 밝고 명확하게 전할 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 42,
+    "title": "Coffee Shops, Bakeries & Drive-Thrus",
+    "localizedTitle": {
+      "en": "Coffee Shops, Bakeries & Drive-Thrus",
+      "ja": "カフェ・ベーカリー・ドライブスルー",
+      "ne": "कफी पसल, बेकरी र ड्राइभ-थ्रु",
+      "zh": "咖啡店、烘焙店与得来速",
+      "ko": "카페, 베이커리 & 드라이브스루"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 44,
+    "title": "Host Stands, Waitlists & Getting Seated",
+    "localizedTitle": {
+      "en": "Host Stands, Waitlists & Getting Seated",
+      "ja": "受付カウンター・順番待ちリスト・席への案内",
+      "ne": "होस्ट स्ट्यान्ड, वेटलिस्ट र टेबलमा बस्ने तरिका",
+      "zh": "餐厅迎宾台、等位名单与入座",
+      "ko": "호스트 스탠드, 웨이팅 등록 & 자리 안내받기"
+    }
+  }
+}

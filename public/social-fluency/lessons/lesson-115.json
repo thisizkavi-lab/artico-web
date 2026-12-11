@@ -1,0 +1,2778 @@
+{
+  "lessonNumber": 115,
+  "slug": "ai-algorithms-and-privacy-in-daily-life",
+  "title": "AI, Algorithms & Privacy in Daily Life",
+  "localizedTitle": {
+    "en": "AI, Algorithms & Privacy in Daily Life",
+    "ja": "日常の中のAI・アルゴリズム・プライバシー",
+    "ne": "दैनिक जीवनमा एआई (AI), एल्गोरिदम र गोपनीयता",
+    "zh": "日常生活中的 AI、推荐算法与隐私",
+    "ko": "일상 속 AI, 알고리즘과 개인정보 보호"
+  },
+  "unitRoman": "IV",
+  "unitTitle": "Talking About the World",
+  "localizedUnitTitle": {
+    "en": "Talking About the World",
+    "ja": "身近な世界やカルチャーを語り合う",
+    "ne": "वरपरको संसार र समसामयिक कुराकानी",
+    "zh": "畅聊大千世界与当代生活",
+    "ko": "세상 이야기와 요즘 문화 나누기"
+  },
+  "subunitLetter": "D",
+  "subunitTitle": "Social Feeds, Headlines, Doomscrolling & AI",
+  "localizedSubunitTitle": {
+    "en": "Social Feeds, Headlines, Doomscrolling & AI",
+    "ja": "ニュース・SNSマナー・夜更かしスクロール・AIと日常",
+    "ne": "समाचार, सामाजिक सञ्जाल, स्क्रिन बानी र दैनिक एआई",
+    "zh": "热点新闻、社交发图礼仪、刷屏习惯与日常AI",
+    "ko": "헤드라인 · SNS 사진 매너 · 둠스크롤링 · 일상 속 AI"
+  },
+  "goal": {
+    "en": "Talk practically about how you use AI at work, joke about hyper-specific targeted ads and algorithms, and share where you draw personal boundaries.",
+    "ja": "仕事でのAIの実用的な使い方を専門用語なしで話し、ピンポイントすぎる広告やアルゴリズムをネタにして笑い、自分なりの線引きを自然に伝えられるようになる。",
+    "ne": "काममा AI को व्यावहारिक प्रयोगबारे कुरा गर्न, अचम्मलाग्दा लक्षित विज्ञापन र एल्गोरिदममाथि ठट्टा गर्न र आफ्नो व्यक्तिगत सीमा स्पष्ट राख्न सिक्ने।",
+    "zh": "不用技术术语地聊工作中实用的 AI 小帮手、调侃精准得吓人的推送广告和算法，并自然表达自己的个人边界。",
+    "ko": "직장에서 AI를 실용적으로 활용하는 법을 편하게 이야기하고, 소름 돋게 정확한 맞춤형 광고와 알고리즘을 유머로 나누며, 나만의 기준선을 자연스럽게 말해 본다."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Everyone has thoughts on using AI tools at work, algorithms hijacking their feed, and seeing an ad five minutes after saying a product name out loud. Talking practically about what saves time versus where you draw the line makes for smart, relatable conversation.",
+        "ja": "仕事でのAIツールの使い方や、タイムラインを乗っ取るおすすめアルゴリズム、口に出した5分後にその商品の広告が出てくる現象については、誰もが言いたいネタを持っています。時短になる便利なところと「ここから先は人間がやるべき」という自分なりの線引きを実用的に話せると、知的で共感される会話になります。",
+        "ne": "काममा AI टुलको प्रयोग, फिड भरिने एल्गोरिदम र कुनै सामानको नाम मुखबाट निस्केको पाँच मिनेटमै त्यसकै विज्ञापन देखिने कुरामा सबैको आ-आफ्नै अनुभव हुन्छ। के कुराले समय बचाउँछ र कहाँ पुगेर आफूले सीमा कोर्ने भन्नेबारे व्यावहारिक गफ गर्दा कुराकानी स्मार्ट र सान्दर्भिक सुनिन्छ।",
+        "zh": "工作中怎么用 AI 工具、算法怎么霸占首页推荐、刚随口提了某样东西五分钟后手机就刷出广告，每个人对此都有一肚子话想聊。务实地聊聊哪些地方省时间、哪些地方是你坚守的底线，能让对话既聪明又有共鸣。",
+        "ko": "직장에서 AI 도구를 쓰는 법부터 피드를 점령한 알고리즘, 말 꺼낸 지 5분 만에 뜨는 광고까지 누구나 한마디씩 할 말이 있는 주제죠. 시간을 아껴 주는 실용적인 부분과 내가 선을 긋는 기준을 균형 있게 이야기하면 센스 있고 공감 가는 대화가 됩니다."
+      }
+    ],
+    "scene": "office-desk",
+    "sceneFraming": "spot",
+    "seed": 115
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "AI, Algorithms & Privacy Words",
+        "ja": "AI・アルゴリズム・プライバシー単語",
+        "ne": "AI, एल्गोरिदम र गोपनीयता शब्द",
+        "zh": "AI、算法与隐私词汇",
+        "ko": "AI · 알고리즘 · 개인정보 단어"
+      },
+      "shortTitle": {
+        "en": "AI & Privacy Words",
+        "ja": "AI・プライバシー単語",
+        "ne": "AI र गोपनीयता शब्द",
+        "zh": "AI 与隐私词",
+        "ko": "AI·프라이버시 단어"
+      },
+      "lead": {
+        "en": "Review practical AI terms and algorithm or privacy words before sharing shortcuts or joking about targeted ads.",
+        "ja": "職場のAI時短術やピンポイント広告の話をする前に、身近なAI・アルゴリズム・プライバシー用語を確認しましょう。",
+        "ne": "कामको सर्टकट सुनाउनु वा विज्ञापनबारे ठट्टा गर्नुअघि AI, एल्गोरिदम र गोपनीयताका शब्दहरू हेर्नुहोस्।",
+        "zh": "分享 AI 省时技巧或调侃精准广告前，先熟悉这组最实用的日常科技与隐私词。",
+        "ko": "AI 활용 팁이나 맞춤형 광고 이야기를 나누기 전에 핵심 AI·알고리즘·프라이버시 단어를 살펴보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "texting-email",
+      "phraseSceneCaption": {
+        "en": "Everyday AI, feed-algorithm, and privacy terms you hear in office chats and couch conversations.",
+        "ja": "仕事でのAI活用やSNSのアルゴリズム・プライバシーを話すときによく出てくる定番ワードです。",
+        "ne": "अफिसको गफ र घरको कुराकानीमा AI, एल्गोरिदम र गोपनीयताबारे आउने दैनिक शब्दहरू।",
+        "zh": "在办公室闲聊和日常吐槽里经常用到的 AI、算法与隐私核心词汇。",
+        "ko": "직장과 일상 대화에서 AI, 추천 알고리즘, 개인정보를 이야기할 때 자주 나오는 단어예요."
+      },
+      "phraseSeed": 1151,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l115-vocab-prep",
+          "title": {
+            "en": "AI, Algorithms & Privacy Words",
+            "ja": "AI・アルゴリズム・プライバシー単語",
+            "ne": "AI, एल्गोरिदम र गोपनीयता शब्द",
+            "zh": "AI、算法与隐私词汇",
+            "ko": "AI · 알고리즘 · 개인정보 단어"
+          },
+          "topicSlug": "media-world",
+          "groups": [
+            {
+              "id": "l115-vp-g1",
+              "title": {
+                "en": "AI & Everyday Tech",
+                "ja": "AIと身近なテクノロジー",
+                "ne": "AI र दैनिक प्रविधि",
+                "zh": "AI 与日常科技",
+                "ko": "AI · 일상 기술"
+              },
+              "items": [
+                {
+                  "id": "l115-vp-1",
+                  "en": "prompt",
+                  "spokenText": "prompt",
+                  "shortGloss": {
+                    "ja": "プロンプト・指示文",
+                    "ne": "प्रम्प्ट (निर्देशन)",
+                    "zh": "提示词",
+                    "ko": "프롬프트(명령어)"
+                  },
+                  "meaning": {
+                    "en": "the question or instruction you type into an AI tool to get a useful answer",
+                    "ja": "AIツールに望む答えを出してもらうために入力する質問文や指示",
+                    "ne": "AI टुलबाट सही जवाफ पाउन लेखिने प्रश्न वा निर्देशन (प्रम्प्ट)",
+                    "zh": "输入给 AI 工具以获得想要结果的问题或指令（提示词）",
+                    "ko": "AI 도구에서 원하는 답을 얻기 위해 입력하는 질문이나 지시문"
+                  },
+                  "example": "Write a clear prompt so it gives shorter bullet points.",
+                  "exampleSpokenText": "Write a clear prompt so it gives shorter bullet points.",
+                  "exampleUnderline": "prompt"
+                },
+                {
+                  "id": "l115-vp-2",
+                  "en": "chatbot",
+                  "spokenText": "chatbot",
+                  "shortGloss": {
+                    "ja": "チャットボット",
+                    "ne": "च्याटबट",
+                    "zh": "聊天机器人",
+                    "ko": "챗봇"
+                  },
+                  "meaning": {
+                    "en": "an automated text assistant used on websites, support pages, or AI apps",
+                    "ja": "サポート窓口やAIアプリでテキストのやり取りをする自動会話プログラム",
+                    "ne": "वेबसाइट, कस्टमर सपोर्ट वा AI एपमा कुरा गर्ने स्वचालित च्याट सहायक",
+                    "zh": "网站客服或 AI 应用里自动文字对话的程序（聊天机器人）",
+                    "ko": "웹사이트, 고객센터, AI 앱 등에서 텍스트로 응대하는 자동 대화 프로그램"
+                  },
+                  "example": "I tried the support chatbot first, then called a human.",
+                  "exampleSpokenText": "I tried the support chatbot first, then called a human.",
+                  "exampleUnderline": "chatbot"
+                },
+                {
+                  "id": "l115-vc-3",
+                  "en": "AI-generated",
+                  "spokenText": "A I generated",
+                  "shortGloss": {
+                    "ja": "AI生成の",
+                    "ne": "AI द्वारा निर्मित",
+                    "zh": "AI 生成的",
+                    "ko": "AI가 생성한"
+                  },
+                  "meaning": {
+                    "en": "image, voice, or text created by artificial intelligence",
+                    "ja": "AI生成の（人工知能によって作られた画像・音声・文章）",
+                    "ne": "आर्टिफिसियल इन्टेलिजेन्स (AI) द्वारा तयार पारिएको फोटो, आवाज वा लेख",
+                    "zh": "AI 生成的（由人工智能生成的图像、声音或文字）",
+                    "ko": "AI가 생성한 (인공지능으로 만든 이미지, 음성, 텍스트)"
+                  },
+                  "example": "That customer-service reply sounded totally AI-generated.",
+                  "exampleSpokenText": "That customer-service reply sounded totally AI-generated.",
+                  "exampleUnderline": "AI-generated"
+                },
+                {
+                  "id": "l115-vp-4",
+                  "en": "hallucinations",
+                  "spokenText": "hallucinations",
+                  "shortGloss": {
+                    "ja": "ハルシネーション",
+                    "ne": "गलत तथ्य सिर्जना",
+                    "zh": "AI 幻觉/瞎编",
+                    "ko": "환각(잘못된 생성)"
+                  },
+                  "meaning": {
+                    "en": "moments when an AI confidently invents false facts, quotes, or links",
+                    "ja": "AIがもっともらしく嘘の事実や架空のリンク・引用を作り出してしまう現象",
+                    "ne": "AI ले विश्वस्त भएरै मनगढन्ते गलत तथ्य वा नक्कली लिङ्क बनाउने समस्या",
+                    "zh": "AI 一本正经地编造出假事实、假引用或假链接（AI 幻觉）",
+                    "ko": "AI가 그럴듯한 말투로 거짓 정보나 가짜 출처를 지어내는 현상"
+                  },
+                  "example": "Watch out for AI hallucinations when it cites sources.",
+                  "exampleSpokenText": "Watch out for AI hallucinations when it cites sources.",
+                  "exampleUnderline": "hallucinations"
+                },
+                {
+                  "id": "l115-vp-5",
+                  "en": "autocomplete",
+                  "spokenText": "autocomplete",
+                  "shortGloss": {
+                    "ja": "自動補完・予測変換",
+                    "ne": "अटोकम्प्लिट",
+                    "zh": "自动补全",
+                    "ko": "자동 완성"
+                  },
+                  "meaning": {
+                    "en": "software suggesting the rest of a word, search query, or sentence while you type",
+                    "ja": "入力中に単語やメール文の続きを自動で提案してくれる機能",
+                    "ne": "टाइप गर्दागर्दै शब्द वा वाक्यको बाँकी भाग आफैँ सुझाइदिने सुविधा",
+                    "zh": "打字或搜索时软件自动预测并补全后半句话的功能",
+                    "ko": "입력하는 동안 단어나 문장의 뒷부분을 자동으로 추천해 채워 주는 기능"
+                  },
+                  "example": "Autocomplete finished half my email for me.",
+                  "exampleSpokenText": "Autocomplete finished half my email for me.",
+                  "exampleUnderline": "Autocomplete"
+                }
+              ]
+            },
+            {
+              "id": "l115-vp-g2",
+              "title": {
+                "en": "Algorithms & Privacy",
+                "ja": "アルゴリズムとプライバシー",
+                "ne": "एल्गोरिदम र गोपनीयता",
+                "zh": "算法与隐私保护",
+                "ko": "알고리즘 · 개인정보"
+              },
+              "items": [
+                {
+                  "id": "l115-vc-1",
+                  "en": "algorithm",
+                  "spokenText": "algorithm",
+                  "shortGloss": {
+                    "ja": "アルゴリズム",
+                    "ne": "एल्गोरिदम",
+                    "zh": "推荐算法",
+                    "ko": "알고리즘"
+                  },
+                  "meaning": {
+                    "en": "system choosing which videos or posts fill your feed",
+                    "ja": "アルゴリズム（あなたのフィードにどの動画や投稿を表示するか選ぶ仕組み）",
+                    "ne": "तपाईंको फिडमा कस्ता भिडियो वा पोस्ट देखाउने भनी छान्ने प्रणाली (एल्गोरिदम)",
+                    "zh": "推荐算法（决定哪些视频或帖子出现在你首页的系统）",
+                    "ko": "알고리즘 (내 피드에 어떤 영상이나 게시물을 띄울지 골라 주는 시스템)"
+                  },
+                  "example": "My algorithm is 90% travel clips right now.",
+                  "exampleSpokenText": "My algorithm is 90% travel clips right now.",
+                  "exampleUnderline": "algorithm"
+                },
+                {
+                  "id": "l115-vp-7",
+                  "en": "feed",
+                  "spokenText": "feed",
+                  "shortGloss": {
+                    "ja": "フィード・タイムライン",
+                    "ne": "फिड (टाइमलाइन)",
+                    "zh": "动态主页",
+                    "ko": "피드"
+                  },
+                  "meaning": {
+                    "en": "the main scrolling stream of posts, clips, and ads inside a social or news app",
+                    "ja": "アプリを開いたときに投稿や動画が次々流れてくるメイン画面",
+                    "ne": "एप खोल्दा पोस्ट र भिडियोहरू निरन्तर आइरहने मुख्य स्क्रिन (फिड)",
+                    "zh": "打开软件后不断刷出帖子、视频和广告的主页面信息流",
+                    "ko": "소셜 앱을 열면 게시물과 영상이 계속 이어져 나오는 메인 화면"
+                  },
+                  "example": "Cooking clips completely took over my feed this week.",
+                  "exampleSpokenText": "Cooking clips completely took over my feed this week.",
+                  "exampleUnderline": "feed"
+                },
+                {
+                  "id": "l115-vc-2",
+                  "en": "targeted ad",
+                  "spokenText": "targeted ad",
+                  "shortGloss": {
+                    "ja": "ターゲティング広告",
+                    "ne": "लक्षित विज्ञापन",
+                    "zh": "精准定向广告",
+                    "ko": "맞춤형 광고"
+                  },
+                  "meaning": {
+                    "en": "online ad matched closely to your searches or habits",
+                    "ja": "ターゲティング広告（検索履歴や行動パターンにぴったり合わせて表示されるネット広告）",
+                    "ne": "तपाईंको खोजी वा बानीअनुसार ठ्याक्कै मिलाएर देखाइने अनलाइन विज्ञापन",
+                    "zh": "定向广告、精准推送广告（根据你的搜索或习惯精准匹配的在线广告）",
+                    "ko": "맞춤형 타깃 광고 (내 검색 기록이나 습관에 맞춰 뜨는 온라인 광고)"
+                  },
+                  "example": "One search for tents gave me targeted ads all month.",
+                  "exampleSpokenText": "One search for tents gave me targeted ads all month.",
+                  "exampleUnderline": "targeted ads"
+                },
+                {
+                  "id": "l115-vp-9",
+                  "en": "cookies",
+                  "spokenText": "cookies",
+                  "shortGloss": {
+                    "ja": "Cookie（閲覧追跡）",
+                    "ne": "कुकिज",
+                    "zh": "网站 Cookies",
+                    "ko": "쿠키"
+                  },
+                  "meaning": {
+                    "en": "small files websites save in your browser to remember logins or track browsing",
+                    "ja": "ログイン状態の保持や閲覧履歴の追跡のためにサイトが保存する小さなデータ",
+                    "ne": "लग-इन सम्झिन वा ब्राउजिङ ट्र्याक गर्न वेबसाइटले सेभ गर्ने साना फाइल (कुकिज)",
+                    "zh": "网站存在浏览器里用来记住登录状态或跟踪浏览习惯的小文件",
+                    "ko": "로그인 유지나 방문 기록 추적을 위해 웹사이트가 브라우저에 저장하는 작은 파일"
+                  },
+                  "example": "I always click reject all on website cookies.",
+                  "exampleSpokenText": "I always click reject all on website cookies.",
+                  "exampleUnderline": "cookies"
+                },
+                {
+                  "id": "l115-vp-10",
+                  "en": "data privacy",
+                  "spokenText": "data privacy",
+                  "shortGloss": {
+                    "ja": "データプライバシー",
+                    "ne": "डेटा गोपनीयता",
+                    "zh": "数据隐私",
+                    "ko": "데이터 프라이버시"
+                  },
+                  "meaning": {
+                    "en": "protecting what personal info companies, apps, and websites collect and share",
+                    "ja": "アプリや企業が収集・共有する個人データを守り管理すること",
+                    "ne": "एप वा कम्पनीहरूले कति व्यक्तिगत जानकारी सङ्कलन गर्छन् भनी सुरक्षित राख्नु",
+                    "zh": "控制和保护个人数据不被网站或手机应用过度收集与共享",
+                    "ko": "앱이나 기업이 개인 정보를 얼마나 수집하고 공유하는지 보호하고 관리하는 것"
+                  },
+                  "example": "I always check data privacy settings on new apps.",
+                  "exampleSpokenText": "I always check data privacy settings on new apps.",
+                  "exampleUnderline": "data privacy"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Practical AI Shortcuts & Personal Boundaries",
+        "ja": "実用的なAI時短術と自分なりの線引き",
+        "ne": "AI का व्यावहारिक उपयोग र आफ्नो व्यक्तिगत सीमा",
+        "zh": "工作中的实用 AI 技巧与个人底线",
+        "ko": "실용적인 AI 활용법과 나만의 기준선"
+      },
+      "shortTitle": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "lead": {
+        "en": "Share grounded ways you use AI to save time on drafts, remind people to verify facts, and explain where you draw the line.",
+        "ja": "下書きの時短など現実的なAIの使い方をシェアしつつ、事実確認の大切さや自分なりの線引きを自然に伝えましょう。",
+        "ne": "खेस्रा लेख्दा समय जोगाउने AI को व्यावहारिक तरिका सुनाउन, तथ्य जाँच्न र आफ्नो व्यक्तिगत सीमा बताउन सिक्नुहोस्।",
+        "zh": "分享用 AI 省下初稿时间的实用经验，聊聊核实事实的重要性，并自然表达你的个人底线。",
+        "ko": "초안 시간을 아껴 주는 현실적인 AI 활용법을 나누고, 사실 확인의 중요성과 내가 선을 긋는 기준을 말해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Comparing everyday AI time-savers with a coworker while keeping personal messages human.",
+        "ja": "同僚と仕事でのAI時短術を話しつつ、プライベートの連絡は自分で書くという線引きを共有する場面です。",
+        "ne": "सहकर्मीसँग काममा AI बाट हुने सहजताबारे गफ गर्दै निजी सन्देशमा मानवीयपन जोगाउने कुरा गर्दा।",
+        "zh": "和同事交流工作里的 AI 省时妙招，同时聊起私人消息坚持亲手写的底线。",
+        "ko": "동료와 업무용 AI 시간 단축 팁을 나누며 개인적인 연락만큼은 직접 쓴다는 기준을 이야기하는 장면이에요."
+      },
+      "phraseSeed": 1152,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l115-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l115-cl-1",
+              "situation": {
+                "en": "Asking & sharing practical AI uses at work",
+                "ja": "仕事でのAIの使い方を聞いて現実的な時短術を答える",
+                "ne": "काममा AI कसरी प्रयोग हुन्छ भनी सोध्दा र व्यावहारिक उत्तर दिँदा",
+                "zh": "问起上班怎么用 AI 并分享实用省时做法",
+                "ko": "직장에서 AI를 어떻게 쓰는지 묻고 현실적인 활용법 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Coworker asks",
+                "ja": "同僚の質問",
+                "ne": "सहकर्मीले सोध्दा",
+                "zh": "同事问",
+                "ko": "동료 질문"
+              },
+              "replyRole": {
+                "en": "Grounded answer",
+                "ja": "あなたの答え",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "현실적인 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l115-st-ex-1",
+                  "en": "Do you use AI much at work?",
+                  "spokenText": "Do you use A I much at work?",
+                  "meaning": {
+                    "en": "Asking & sharing practical AI uses at work",
+                    "ja": "仕事でAIって結構使ってる？",
+                    "ne": "तिमी काममा AI कत्तिको प्रयोग गर्छौ?",
+                    "zh": "你平时上班用 AI 多吗？",
+                    "ko": "회사에서 일할 때 AI 많이 쓰는 편이야?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l115-st-ex-3",
+                  "en": "Mostly for summarizing messy notes and rough outlines.",
+                  "spokenText": "Mostly for summarizing messy notes and rough outlines.",
+                  "tag": {
+                    "en": "Specific use",
+                    "ja": "具体的な用途",
+                    "ne": "खास प्रयोग",
+                    "zh": "具体场景",
+                    "ko": "구체적 용도"
+                  },
+                  "meaning": {
+                    "en": "Asking & sharing practical AI uses at work",
+                    "ja": "主に散らかったメモの要約とか、ざっくりした構成案づくりかな。",
+                    "ne": "प्रायः छरिएका टिपोट संक्षेप गर्न र सुरुवाती खाका बनाउन मात्र।",
+                    "zh": "主要用来总结零散笔记和列个粗略提纲。",
+                    "ko": "주로 어수선한 메모 요약하거나 대략적인 개요 짤 때 써."
+                  }
+                },
+                {
+                  "id": "l115-st-2",
+                  "en": "It saves me twenty minutes on rough drafts.",
+                  "spokenText": "It saves me twenty minutes on rough drafts.",
+                  "tag": {
+                    "en": "Time-saver",
+                    "ja": "時短メリット",
+                    "ne": "समय बचत",
+                    "zh": "省时妙招",
+                    "ko": "시간 절약"
+                  },
+                  "meaning": {
+                    "en": "Asking & sharing practical AI uses at work",
+                    "ja": "たたき台の下書きで20分は時短になってるよ。",
+                    "ne": "सुरुवाती खेस्रा तयार पार्दा यसले मेरो बीस मिनेट जति समय बचाइदिन्छ।",
+                    "zh": "写初稿的时候它能帮我省下二十分钟。",
+                    "ko": "초안 작성할 때 20분은 아껴 주더라고."
+                  }
+                },
+                {
+                  "id": "l115-st-1",
+                  "en": "It's great for brainstorming, though you still have to double-check everything.",
+                  "spokenText": "It's great for brainstorming, though you still have to double-check everything.",
+                  "tag": {
+                    "en": "Smart caveat",
+                    "ja": "注意点つき",
+                    "ne": "सचेत धारणा",
+                    "zh": "保持核对",
+                    "ko": "균형 잡힌 답"
+                  },
+                  "meaning": {
+                    "en": "Asking & sharing practical AI uses at work",
+                    "ja": "アイデア出しにはすごくいいけど、結局ぜんぶ自分で裏取り確認はしなきゃだよね。",
+                    "ne": "नयाँ आइडिया फुराउन त एकदम राम्रो छ, तर सबै कुरा दोहोर्याएर जाँच्नैपर्छ।",
+                    "zh": "用来头脑风暴特别好，不过所有内容还是得自己再核对一遍。",
+                    "ko": "브레인스토밍할 땐 정말 좋은데, 그래도 모든 내용을 다시 확인해 봐야 해."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Grounded take that shows you use AI smartly for outlines and drafts, not blindly.",
+                "ja": "丸投げではなく、たたき台や要約に賢く使っていることが伝わる落ち着いた言い方です。",
+                "ne": "अन्धधुन्ध भर नपरी खाका र संक्षेपमा मात्र प्रयोग गरेको देखाउने सन्तुलित भनाइ।",
+                "zh": "展现出你聪明善用工具做提纲和初稿、但不盲目依赖的务实态度。",
+                "ko": "무작정 맡기지 않고 개요나 초안 정리에 똑똑하게 활용한다는 인상을 줘요."
+              }
+            },
+            {
+              "id": "l115-cl-2",
+              "situation": {
+                "en": "Naming personal boundaries & verifying facts",
+                "ja": "どこに線を引くか伝え、ハルシネーション対策の事実確認をすすめる",
+                "ne": "आफ्नो व्यक्तिगत सीमा तोक्ने र तथ्य जाँच्न सम्झाउँदा",
+                "zh": "说明个人底线并提醒自己核实事实",
+                "ko": "개인적 기준선 말하고 사실 확인 강조하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Coworker asks",
+                "ja": "相手の質問",
+                "ne": "सहकर्मीले सोध्दा",
+                "zh": "同事问",
+                "ko": "동료 질문"
+              },
+              "replyRole": {
+                "en": "Clear limits",
+                "ja": "あなたの線引き",
+                "ne": "तपाईंको सीमा",
+                "zh": "你的原则",
+                "ko": "분명한 기준"
+              },
+              "prompts": [
+                {
+                  "id": "l115-p-1",
+                  "en": "Do you ever let a chatbot write personal messages or research stats?",
+                  "spokenText": "Do you ever let a chatbot write personal messages or research stats?",
+                  "meaning": {
+                    "en": "Naming personal boundaries & verifying facts",
+                    "ja": "プライベートな連絡やリサーチの数字もチャットボットに任せることある？",
+                    "ne": "निजी सन्देश वा अनुसन्धानका तथ्याङ्क लेख्न पनि कहिल्यै च्याटबट चलाउँछौ?",
+                    "zh": "你会让聊天机器人帮你写私人消息或查统计数据吗？",
+                    "ko": "개인적인 문자나 자료 조사의 숫자도 챗봇한테 맡겨 본 적 있어?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l115-st-3",
+                  "en": "That's where I draw the line - personal messages should stay human.",
+                  "spokenText": "That's where I draw the line, personal messages should stay human.",
+                  "tag": {
+                    "en": "Personal boundary",
+                    "ja": "人間らしさ重視",
+                    "ne": "व्यक्तिगत सीमा",
+                    "zh": "坚守底线",
+                    "ko": "개인적 기준"
+                  },
+                  "meaning": {
+                    "en": "Naming personal boundaries & verifying facts",
+                    "ja": "そこは私の中で一線を引いてるな。個人的なメッセージは生身の人間が書くべきだよ。",
+                    "ne": "म चाहिँ त्यहाँ सीमा कोर्छु - व्यक्तिगत सन्देशहरू त मान्छे आफैँले लेख्नुपर्छ।",
+                    "zh": "那就是我的底线了，私人消息还是应该由真人来写。",
+                    "ko": "난 거기까진 선을 그어. 개인적인 메시지는 사람이 직접 써야지."
+                  }
+                },
+                {
+                  "id": "l115-st-4",
+                  "en": "You have to verify facts so it doesn't make stuff up.",
+                  "spokenText": "You have to verify facts so it doesn't make stuff up.",
+                  "tag": {
+                    "en": "Catch hallucinations",
+                    "ja": "嘘を防ぐ",
+                    "ne": "तथ्य जाँच",
+                    "zh": "防瞎编",
+                    "ko": "팩트 체크"
+                  },
+                  "meaning": {
+                    "en": "Naming personal boundaries & verifying facts",
+                    "ja": "適当なことをでっち上げないように、事実確認はちゃんとしなきゃダメだよ。",
+                    "ne": "त्यसले मनगढन्ते कुरा नबनाओस् भनेर तथ्यहरू चाहिँ पक्का जाँच्नुपर्छ।",
+                    "zh": "你得核实事实，免得它一本正经地胡编乱造。",
+                    "ko": "없는 얘기를 지어내지 못하게 사실 확인은 꼭 직접 해야 해."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Draw the line\" expresses a personal boundary clearly without sounding judgmental.",
+                "ja": "\"draw the line\" を使うと、相手を否定せずに自分のこだわりや基準を自然に伝えられます。",
+                "ne": "\"draw the line\" ले अर्कोको आलोचना नगरी आफ्नो स्पष्ट सीमा देखाउँछ।",
+                "zh": "用 \"draw the line\" 表达个人底线，清晰有力又不会像在说教。",
+                "ko": "\"draw the line\"은 상대 선택을 비난하지 않으면서 내 기준만 분명히 말할 때 좋아요."
+              }
+            },
+            {
+              "id": "l115-cl-3",
+              "situation": {
+                "en": "Spotting bot replies & AI-generated images online",
+                "ja": "ボットの返信やAI生成画像を見抜いて話す",
+                "ne": "बटको रिप्लाई वा AI फोटो चिनेर कुरा गर्दा",
+                "zh": "识别机器人回复与网上的 AI 假图",
+                "ko": "봇 답글과 AI 생성 이미지 알아채고 말하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you notice",
+                "ja": "あなたの気づき",
+                "ne": "तपाईंको टिप्पणी",
+                "zh": "你的观察",
+                "ko": "내가 알아챘을 때"
+              },
+              "replyRole": {
+                "en": "Friend agrees",
+                "ja": "相手の共感",
+                "ne": "साथीको सहमति",
+                "zh": "朋友附和",
+                "ko": "친구 맞장구"
+              },
+              "prompts": [
+                {
+                  "id": "l115-st-7",
+                  "en": "You can tell right away when a reply was written by a bot.",
+                  "spokenText": "You can tell right away when a reply was written by a bot.",
+                  "tag": {
+                    "en": "Bot text",
+                    "ja": "ボット返信",
+                    "ne": "बट रिप्लाई",
+                    "zh": "机器人话术",
+                    "ko": "봇 답글"
+                  },
+                  "meaning": {
+                    "en": "Spotting bot replies & AI-generated images online",
+                    "ja": "ボットが書いた返信って、見たら一発でわかるよね。",
+                    "ne": "कुनै रिप्लाई बटले लेखेको हो भने त हेर्नेबित्तिकै थाहा भइहाल्छ।",
+                    "zh": "一条回复是不是机器人写的，一眼就能看出来。",
+                    "ko": "답글이 봇이 쓴 건지는 보자마자 바로 티가 나더라."
+                  }
+                },
+                {
+                  "id": "l115-st-8",
+                  "en": "Half those polished photos on my feed look AI-generated.",
+                  "spokenText": "Half those polished photos on my feed look A I generated.",
+                  "tag": {
+                    "en": "Fake visuals",
+                    "ja": "AI画像",
+                    "ne": "AI फोटो",
+                    "zh": "AI 假图",
+                    "ko": "AI 이미지"
+                  },
+                  "meaning": {
+                    "en": "Spotting bot replies & AI-generated images online",
+                    "ja": "フィードに流れてくるキラキラした写真の半分くらい、AI生成っぽく見えるよ。",
+                    "ne": "मेरो फिडमा आउने अति चिटिक्क पारिएका आधाजसो फोटो त AI ले बनाए जस्ता देखिन्छन्।",
+                    "zh": "我首页上那些精致过头的照片，有一半看着都像 AI 生成的。",
+                    "ko": "내 피드에 뜨는 매끈한 사진들 절반은 AI로 만든 것 같아 보여."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l115-r-1",
+                  "en": "Right? One weird prompt and it sounds totally robotic.",
+                  "spokenText": "Right? One weird prompt and it sounds totally robotic.",
+                  "meaning": {
+                    "en": "Spotting bot replies & AI-generated images online",
+                    "ja": "だよね？プロンプトが変だと一気にロボットっぽくなるもんね。",
+                    "ne": "हो नि? अलि नमिलेको प्रम्प्ट पर्‍यो कि पूरै रोबोट जस्तो सुनिन्छ।",
+                    "zh": "可不是嘛？提示词稍微怪一点，听着就特别像机器人。",
+                    "ko": "그러니까? 프롬프트 하나만 이상해도 완전 로봇 말투가 나잖아."
+                  }
+                },
+                {
+                  "id": "l115-r-2",
+                  "en": "Totally, even autocomplete sounds more natural sometimes.",
+                  "spokenText": "Totally, even autocomplete sounds more natural sometimes.",
+                  "meaning": {
+                    "en": "Spotting bot replies & AI-generated images online",
+                    "ja": "ほんとそれ、たまに予測変換のほうがまだ自然に聞こえるくらいだよね。",
+                    "ne": "एकदम सही, कहिलेकाहीँ त अटोकम्प्लिट नै अझ स्वाभाविक लाग्छ।",
+                    "zh": "真的，有时候甚至自动补全听着都更自然。",
+                    "ko": "맞아, 어떨 땐 자동 완성 문구가 차라리 더 자연스러울 정도야."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l115-cl-4",
+              "situation": {
+                "en": "When a web tool or AI page stalls mid-workday",
+                "ja": "アクセス集中でページが固まったときに同僚と確認する",
+                "ne": "कामको बीचमा वेबसाइट वा सर्भर अड्किँदा",
+                "zh": "网页工具卡住加载不出来时随口问同事",
+                "ko": "업무 중 웹 도구가 먹통일 때 동료와 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You flag it",
+                "ja": "状況の共有",
+                "ne": "तपाईंले बताउँदा",
+                "zh": "你吐槽卡顿",
+                "ko": "상황 말하기"
+              },
+              "replyRole": {
+                "en": "Coworker replies",
+                "ja": "同僚の返し",
+                "ne": "सहकर्मीको जवाफ",
+                "zh": "同事回应",
+                "ko": "동료 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l115-st-ex-4",
+                  "en": "The page won't load - their server is overloaded.",
+                  "spokenText": "The page won't load, their server is overloaded.",
+                  "meaning": {
+                    "en": "When a web tool or AI page stalls mid-workday",
+                    "ja": "ページが読み込まれないね。向こうのサーバーがパンクしてるっぽい。",
+                    "ne": "पेज नै खुलिरहेको छैन - उनीहरूको सर्भरमा चाप बढेजस्तो छ।",
+                    "zh": "页面一直加载不出来 - 他们服务器肯定挤爆了。",
+                    "ko": "페이지가 안 열리네 - 저쪽 서버가 과부하 걸렸나 봐."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l115-r-3",
+                  "en": "Same here, give it a minute and hit refresh.",
+                  "spokenText": "Same here, give it a minute and hit refresh.",
+                  "meaning": {
+                    "en": "When a web tool or AI page stalls mid-workday",
+                    "ja": "こっちも同じだよ。1分ほど待ってから更新してみよう。",
+                    "ne": "यता पनि त्यस्तै छ, एकछिन कुरेर रिफ्रेस गर त।",
+                    "zh": "我这边也一样，等一分钟再刷新看看。",
+                    "ko": "여기도 마찬가지야, 잠깐 기다렸다 새로고침 해 봐."
+                  }
+                },
+                {
+                  "id": "l115-r-4",
+                  "en": "Ugh, everyone must be using it at once right now.",
+                  "spokenText": "Ugh, everyone must be using it at once right now.",
+                  "meaning": {
+                    "en": "When a web tool or AI page stalls mid-workday",
+                    "ja": "うわあ、今ちょうどみんな一斉にアクセスしてるんだろうね。",
+                    "ne": "अरे, अहिले सबैले एकैचोटि चलाइरहेको हुनुपर्छ।",
+                    "zh": "唉，肯定是因为现在大家都在同一时间挤着用。",
+                    "ko": "아, 지금 다들 한꺼번에 접속해서 몰렸나 보네."
+                  }
+                }
+              ]
+            }
+          ],
+          "note": {
+            "en": "Everyday AI talk rarely uses engineering jargon - people mostly trade practical time-savers (\"saves me twenty minutes on rough drafts\") alongside healthy caution (\"you still have to double-check everything\").",
+            "ja": "日常のAIトークでは専門的なエンジニア用語はほとんど使われず、**saves me twenty minutes on rough drafts** のような実用的な時短メリットと、**you still have to double-check everything** のような健全な慎重さをセットで話すのが定番です。",
+            "ne": "दैनिक बोलीचालीमा AI को कुरा गर्दा प्राविधिक शब्द बिरलै प्रयोग हुन्छन् - मानिसहरू प्रायः **saves me twenty minutes on rough drafts** जस्ता समय बचाउने फाइदा र **you still have to double-check everything** जस्ता सतर्कताका कुरा गर्छन्।",
+            "zh": "日常聊 AI 很少用工程技术术语，大家主要交流实用的省时技巧（如 **saves me twenty minutes on rough drafts**），同时搭配理性的谨慎态度（如 **you still have to double-check everything**）。",
+            "ko": "일상적인 AI 대화에서는 어려운 공학 용어 대신 **saves me twenty minutes on rough drafts** 같은 실용적인 시간 절약 팁과 **you still have to double-check everything** 같은 건강한 주의를 함께 이야기하는 경우가 대부분이에요."
+          }
+        },
+        {
+          "kind": "conversation",
+          "id": "l115-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Afternoon Coffee Break: Wei and Emma Trade AI Tips",
+            "ja": "午後のコーヒー休憩：ウェイとエマがAI活用法を話す",
+            "ne": "दिउँसोको कफी ब्रेक: वेई र एमाले AI प्रयोगबारे गफ गर्दा",
+            "zh": "下午茶时间：伟和艾玛交流工作中的 AI 技巧",
+            "ko": "오후 커피 타임: 웨이와 에마의 AI 활용 수다"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Wednesday afternoon by the office espresso machine. Wei asks his coworker Emma how much she relies on AI tools for writing drafts and where she keeps things human.",
+            "ja": "水曜の午後、オフィスのエスプレッソマシンのそばにて。ウェイは同僚のエマに、仕事の文章作成でどのくらいAIを使っているのか、そしてどこに線引きをしているのか尋ねます。",
+            "ne": "बुधबार दिउँसो अफिसको कफी मेसिन छेउमा। वेईले सहकर्मी एमासँग खेस्रा लेख्न AI कति प्रयोग गर्छिन् र व्यक्तिगत कुरामा कसरी सीमा राख्छिन् भनी सोध्छन्।",
+            "zh": "周三下午，在办公室咖啡机旁。伟问同事艾玛平时写初稿有多依赖 AI 工具，以及她在哪些地方坚持自己手写。",
+            "ko": "수요일 오후, 사무실 커피 머신 옆. 웨이는 동료 에마에게 업무 초안을 쓸 때 AI 도구를 얼마나 쓰는지, 그리고 어디까지 선을 긋는지 물어봅니다."
+          },
+          "turns": [
+            {
+              "id": "l115-c1-t1",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Do you use AI much at work?",
+              "spokenText": "Do you use A I much at work?",
+              "highlights": [
+                "Do you use AI much at work?"
+              ],
+              "meaning": {
+                "en": "Do you use AI much at work?",
+                "ja": "仕事でAIって結構使ってる？",
+                "ne": "तिमी काममा AI कत्तिको चलाउँछौ?",
+                "zh": "你平时工作里用 AI 多吗？",
+                "ko": "일할 때 AI 많이 쓰는 편이야?"
+              }
+            },
+            {
+              "id": "l115-c1-t2",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Mostly outlines - it saves me twenty minutes on rough drafts.",
+              "spokenText": "Mostly outlines, it saves me twenty minutes on rough drafts.",
+              "highlights": [
+                "it saves me twenty minutes on rough drafts."
+              ],
+              "meaning": {
+                "en": "Mostly outlines - it saves me twenty minutes on rough drafts.",
+                "ja": "主に構成案かな。たたき台の下書きで20分は時短になるよ。",
+                "ne": "प्रायः खाका बनाउन - सुरुवाती खेस्रामा यसले मेरो बीस मिनेट जोगाउँछ।",
+                "zh": "主要用来列大纲 - 写初稿能帮我省二十分钟呢。",
+                "ko": "주로 개요 짤 때 써. 초안 잡는 시간을 20분은 아껴 주거든."
+              }
+            },
+            {
+              "id": "l115-c1-t3",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Same! Though you have to verify facts every single time.",
+              "spokenText": "Same! Though you have to verify facts every single time.",
+              "highlights": [
+                "you have to verify facts"
+              ],
+              "meaning": {
+                "en": "Same! Though you have to verify facts every single time.",
+                "ja": "わかる！ただ、毎回ちゃんと事実確認はしなきゃだよね。",
+                "ne": "मेरो नि त्यही हो! तर हरेक चोटि तथ्य चाहिँ आफैँ जाँच्नैपर्छ।",
+                "zh": "我也是！不过每次都得自己核实一遍事实。",
+                "ko": "나도 그래! 그래도 매번 사실 확인은 꼭 직접 해야 하더라."
+              }
+            },
+            {
+              "id": "l115-c1-t4",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Totally, and personal texts are where I draw the line.",
+              "spokenText": "Totally, and personal texts are where I draw the line.",
+              "highlights": [
+                "draw the line"
+              ],
+              "meaning": {
+                "en": "Totally, and personal texts are where I draw the line.",
+                "ja": "ほんとそれ。あと個人的な連絡に使うのは私の中でナシかな。",
+                "ne": "एकदम सही, अनि व्यक्तिगत म्यासेजमा चाहिँ म स्पष्ट सीमा कोर्छु।",
+                "zh": "完全同意，而且拿去回私人消息就是我的底线了。",
+                "ko": "맞아, 그리고 개인적인 문자까지 맡기는 건 내가 선을 긋는 부분이야."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Feed Algorithms, Targeted Ads & App Privacy",
+        "ja": "おすすめアルゴリズム・ピンポイント広告・アプリのプライバシー",
+        "ne": "फिड एल्गोरिदम, लक्षित विज्ञापन र एप गोपनीयता",
+        "zh": "推荐算法、精准广告与手机软件隐私",
+        "ko": "피드 알고리즘, 맞춤형 광고와 앱 개인정보 설정"
+      },
+      "shortTitle": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "lead": {
+        "en": "Joke about dramatic feed algorithms and creepily specific phone ads, then chat casually about turning off app tracking.",
+        "ja": "極端すぎるおすすめ表示やピンポイントな広告をネタにしつつ、アプリの追跡オフなど日常のプライバシー対策を気軽に話しましょう。",
+        "ne": "अचम्मको एल्गोरिदम र ठ्याक्कै मिल्ने विज्ञापनबारे रमाइलो ठट्टा गर्दै एप ट्र्याकिङ बन्द गर्ने सामान्य कुराकानी सिकौँ।",
+        "zh": "笑着吐槽执着的推荐算法和准得离谱的手机广告，再轻松聊聊随手关掉软件跟踪权限。",
+        "ko": "극단적인 추천 알고리즘과 소름 돋는 맞춤형 광고를 유머로 넘기고, 앱 추적 끄기 같은 가벼운 개인정보 이야기를 나눠 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "home-living",
+      "phraseSceneCaption": {
+        "en": "Laughing on the couch when a phone ad pops up ten minutes after talking about running shoes.",
+        "ja": "ランニングシューズの話をした10分後に広告が出てきて、ソファで笑い合う場面です。",
+        "ne": "दगुर्ने जुत्ताको कुरा गरेको दस मिनेटमै फोनमा त्यही विज्ञापन आउँदा सोफामा हाँसो चल्दै।",
+        "zh": "刚聊完跑鞋十分钟手机就刷出同款广告，朋友们窝在沙发上哭笑不得。",
+        "ko": "러닝화 얘기를 꺼낸 지 10분 만에 똑같은 광고가 떠서 소파에서 웃음 터진 장면이에요."
+      },
+      "phraseSeed": 1153,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l115-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l115-cl-5",
+              "situation": {
+                "en": "Joking about creepy targeted ads & extreme algorithms",
+                "ja": "「スマホ絶対聞いてるよね」や極端なアルゴリズムを笑い合う",
+                "ne": "लक्षित विज्ञापन र एल्गोरिदमबारे हाँसोठट्टा गर्दा",
+                "zh": "调侃准得吓人的广告与固执的推荐算法",
+                "ko": "소름 돋는 맞춤형 광고와 알고리즘 유머로 말하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You react",
+                "ja": "あなたの驚き",
+                "ne": "तपाईंको प्रतिक्रिया",
+                "zh": "你忍不住吐槽",
+                "ko": "내가 한마디 하기"
+              },
+              "replyRole": {
+                "en": "Friend laughs along",
+                "ja": "相手の笑い返し",
+                "ne": "साथीको सहमति",
+                "zh": "朋友爆笑附和",
+                "ko": "친구 맞장구"
+              },
+              "prompts": [
+                {
+                  "id": "l115-st-ex-2",
+                  "en": "I swear my phone is listening to me!",
+                  "spokenText": "I swear my phone is listening to me!",
+                  "tag": {
+                    "en": "Creepy ad",
+                    "ja": "盗聴疑惑ジョーク",
+                    "ne": "फोनले सुनेजस्तो",
+                    "zh": "怀疑偷听",
+                    "ko": "엿듣기 농담"
+                  },
+                  "meaning": {
+                    "en": "Joking about creepy targeted ads & extreme algorithms",
+                    "ja": "絶対うちのスマホ、会話聞いてるって！",
+                    "ne": "कसम भन्या, मेरो फोनले हाम्रो कुरा सुन्दै छ जस्तो छ!",
+                    "zh": "我发誓我手机肯定在偷听我说话！",
+                    "ko": "진짜 내 휴대폰이 우리 대화 다 듣고 있다니까!"
+                  }
+                },
+                {
+                  "id": "l115-st-6",
+                  "en": "These targeted ads are getting way too specific.",
+                  "spokenText": "These targeted ads are getting way too specific.",
+                  "tag": {
+                    "en": "Too accurate",
+                    "ja": "ピンポイントすぎ",
+                    "ne": "ठ्याक्कै मिल्ने",
+                    "zh": "准过头了",
+                    "ko": "너무 정확함"
+                  },
+                  "meaning": {
+                    "en": "Joking about creepy targeted ads & extreme algorithms",
+                    "ja": "最近のターゲティング広告、ピンポイントすぎてちょっと怖いよね。",
+                    "ne": "अचेलका लक्षित विज्ञापनहरू त अलि बढी नै सटीक हुन थालेका छन्।",
+                    "zh": "现在的定向广告精准得有点过头了。",
+                    "ko": "요즘 맞춤형 광고들은 너무 소름 돋게 구체적이야."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l115-st-ex-5",
+                  "en": "Right?! We literally talked about running shoes ten minutes ago!",
+                  "spokenText": "Right?! We literally talked about running shoes ten minutes ago!",
+                  "tag": {
+                    "en": "Just talked about it",
+                    "ja": "さっき話したばかり",
+                    "ne": "भर्खरै कुरा गरेको",
+                    "zh": "刚才聊过",
+                    "ko": "방금 말한 것"
+                  },
+                  "meaning": {
+                    "en": "Joking about creepy targeted ads & extreme algorithms",
+                    "ja": "だよね？！文字通り10分前にランニングシューズの話したばっかりじゃん！",
+                    "ne": "हो नि?! हामीले ठ्याक्कै दस मिनेटअघि मात्र रनिङ जुत्ताको कुरा गरेका थियौँ!",
+                    "zh": "可不是嘛？！咱俩明明十分钟前才刚聊过跑鞋！",
+                    "ko": "그러니까?! 우리 진짜 딱 10분 전에 러닝화 얘기했잖아!"
+                  }
+                },
+                {
+                  "id": "l115-st-5",
+                  "en": "I watched one baking video and now my algorithm thinks I'm a pastry chef.",
+                  "spokenText": "I watched one baking video and now my algorithm thinks I'm a pastry chef.",
+                  "tag": {
+                    "en": "Feed takeover",
+                    "ja": "おすすめ独占",
+                    "ne": "फिड कब्जा",
+                    "zh": "算法跑偏",
+                    "ko": "알고리즘 점령"
+                  },
+                  "meaning": {
+                    "en": "Joking about creepy targeted ads & extreme algorithms",
+                    "ja": "お菓子作りの動画を1本見たら、アルゴリズムにパティシエだと勘違いされたみたい。",
+                    "ne": "बेकिङको एउटा भिडियो के हेरेको थिएँ, मेरो एल्गोरिदमले त मलाई पेस्ट्री सेफ नै ठान्न थाल्यो।",
+                    "zh": "我就看了一条烘焙视频，现在我的算法以为我是专业甜点师了。",
+                    "ko": "베이킹 영상 딱 하나 봤더니 이제 내 알고리즘은 내가 파티시에인 줄 알아."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Classic observational humor everyone with a smartphone instantly recognizes.",
+                "ja": "スマホを持っている人なら誰もが「わかる！」と笑ってしまう定番ネタです。",
+                "ne": "स्मार्टफोन चलाउने हरेकले तुरुन्तै बुझ्ने रमाइलो दैनिक अनुभव।",
+                "zh": "只要用手机的人都会秒懂并笑出声的经典日常幽默。",
+                "ko": "스마트폰 쓰는 사람이라면 누구나 웃으며 공감하는 대표 유머예요."
+              }
+            },
+            {
+              "id": "l115-cl-6",
+              "situation": {
+                "en": "Chatting casually about app tracking, cookies & data privacy",
+                "ja": "アプリの追跡オフやCookie拒否など気軽なプライバシー対策を話す",
+                "ne": "एप ट्र्याकिङ र कुकिज बन्द गर्ने सामान्य गोपनीयता गफ गर्दा",
+                "zh": "轻松聊关掉应用跟踪、拒绝 Cookies 与隐私设置",
+                "ko": "앱 추적 끄기와 쿠키 거부 등 가벼운 프라이버시 관리 이야기하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You mention data",
+                "ja": "あなたのひとこと",
+                "ne": "तपाईंको कुरा",
+                "zh": "你提起数据",
+                "ko": "내 이야기"
+              },
+              "replyRole": {
+                "en": "Easy privacy steps",
+                "ja": "みんなの対策",
+                "ne": "गोपनीयताको उपाय",
+                "zh": "隐私习惯",
+                "ko": "관리 습관"
+              },
+              "prompts": [
+                {
+                  "id": "l115-st-10",
+                  "en": "It's wild how much data random apps ask for.",
+                  "spokenText": "It's wild how much data random apps ask for.",
+                  "meaning": {
+                    "en": "Chatting casually about app tracking, cookies & data privacy",
+                    "ja": "ちょっとした普通のアプリが求めてくるデータ量って、すごいよね。",
+                    "ne": "सामान्य एपहरूले पनि कति धेरै डेटा माग्छन् भन्या, अचम्मै लाग्छ।",
+                    "zh": "随便一个什么小软件都要索取那么多数据，真是离谱。",
+                    "ko": "별것 아닌 앱들도 요구하는 데이터 양이 어마어마하더라."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l115-st-9",
+                  "en": "I turned off tracking on almost all my apps.",
+                  "spokenText": "I turned off tracking on almost all my apps.",
+                  "tag": {
+                    "en": "No tracking",
+                    "ja": "追跡オフ",
+                    "ne": "ट्र्याकिङ बन्द",
+                    "zh": "关掉跟踪",
+                    "ko": "추적 끄기"
+                  },
+                  "meaning": {
+                    "en": "Chatting casually about app tracking, cookies & data privacy",
+                    "ja": "アプリのトラッキング許可は、ほぼ全部オフにしたよ。",
+                    "ne": "मैले त लगभग सबै एपमा ट्र्याकिङ अफ गरिदिएको छु।",
+                    "zh": "我把手机里几乎所有软件的跟踪权限都关掉了。",
+                    "ko": "난 거의 모든 앱에서 추적 허용을 다 꺼 놨어."
+                  }
+                },
+                {
+                  "id": "l115-r-5",
+                  "en": "Same, I reject cookies and lock down my data privacy settings too.",
+                  "spokenText": "Same, I reject cookies and lock down my data privacy settings too.",
+                  "tag": {
+                    "en": "Cookies & settings",
+                    "ja": "設定見直し",
+                    "ne": "कुकिज र सेटिङ",
+                    "zh": "隐私设置",
+                    "ko": "쿠키·설정 관리"
+                  },
+                  "meaning": {
+                    "en": "Chatting casually about app tracking, cookies & data privacy",
+                    "ja": "同じ！私もCookieは拒否して、データプライバシー設定もきっちり閉じてるよ。",
+                    "ne": "मेरो नि त्यही हो, म पनि कुकिज अस्वीकार गर्छु र डेटा गोपनीयता सेटिङ कडा राख्छु।",
+                    "zh": "我也是，我都点拒绝 Cookies，顺便把隐私权限全都收紧了。",
+                    "ko": "나도 그래, 쿠키도 다 거부하고 데이터 프라이버시 설정도 꽉 잠가 뒀어."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Shows everyday digital hygiene without sounding paranoid or overly technical.",
+                "ja": "神経質になりすぎず、普段のちょっとした設定習慣としてさらっと話せます。",
+                "ne": "अति आत्तिए जस्तो नदेखाई सामान्य डिजिटल सचेतनाका रूपमा कुरा गर्न सकिन्छ।",
+                "zh": "展现日常隐私意识，又不会显得神经过敏或满口术语。",
+                "ko": "너무 예민해 보이지 않으면서 자연스럽게 일상 속 보안 습관을 나눌 수 있어요."
+              }
+            },
+            {
+              "id": "l115-cl-7",
+              "situation": {
+                "en": "Talking about sharing live phone location with close people",
+                "ja": "リアルタイムの位置情報を誰と共有しているか話す",
+                "ne": "नजिकका साथी वा परिवारसँग लाइभ लोकेसन सेयर गर्ने कुरा गर्दा",
+                "zh": "聊聊跟亲友共享手机实时位置的习惯",
+                "ko": "실시간 위치 공유를 누구와 해 두는지 이야기하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Friend asks",
+                "ja": "相手の質問",
+                "ne": "साथीले सोध्दा",
+                "zh": "朋友问",
+                "ko": "친구 질문"
+              },
+              "replyRole": {
+                "en": "Your boundary",
+                "ja": "あなたの距離感",
+                "ne": "तपाईंको सीमा",
+                "zh": "你的做法",
+                "ko": "내 기준"
+              },
+              "prompts": [
+                {
+                  "id": "l115-st-ex-6",
+                  "en": "Do you share your live phone location with friends?",
+                  "spokenText": "Do you share your live phone location with friends?",
+                  "meaning": {
+                    "en": "Talking about sharing live phone location with close people",
+                    "ja": "友達とスマホのリアルタイム位置情報って共有してる？",
+                    "ne": "तिमी साथीहरूसँग फोनको लाइभ लोकेसन सेयर गर्छौ?",
+                    "zh": "你会和朋友共享手机实时位置吗？",
+                    "ko": "친구들이랑 휴대폰 실시간 위치 공유 켜 둬?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l115-st-ex-7",
+                  "en": "Just with my roommate and sister when I'm heading home late.",
+                  "spokenText": "Just with my roommate and sister when I'm heading home late.",
+                  "meaning": {
+                    "en": "Talking about sharing live phone location with close people",
+                    "ja": "夜遅く帰るときだけ、ルームメイトと姉に共有してるよ。",
+                    "ne": "राति ढिलो घर फर्किँदा मेरो रुममेट र दिदीसँग मात्र सेयर गर्छु।",
+                    "zh": "只有很晚回家的时候，才会跟室友和姐姐开一下。",
+                    "ko": "밤늦게 집에 갈 때만 룸메이트랑 언니한테 켜 놔."
+                  }
+                },
+                {
+                  "id": "l115-r-6",
+                  "en": "Only for road trips or late nights - otherwise I leave it off.",
+                  "spokenText": "Only for road trips or late nights, otherwise I leave it off.",
+                  "meaning": {
+                    "en": "Talking about sharing live phone location with close people",
+                    "ja": "ドライブ旅行とか夜遅いときだけだね。普段はオフにしてるよ。",
+                    "ne": "लामो यात्रा वा राति अबेर हुँदा मात्र हो - नत्र त अफ नै राख्छु।",
+                    "zh": "只有自驾游或走夜路才开一下，平时我都关着。",
+                    "ko": "장거리 여행이나 늦은 밤 귀가할 때만 켜고 평소엔 꺼 둬."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l115-cl-8",
+              "situation": {
+                "en": "Locking down logins & avoiding sketchy links",
+                "ja": "多要素認証や怪しいリンク対策について話す",
+                "ne": "लग-इन सुरक्षित राख्ने र शंकास्पद लिङ्कबाट जोगिने कुरा गर्दा",
+                "zh": "聊开启多重身份验证与防范陌生链接",
+                "ko": "다중 인증 설정과 수상한 링크 조심하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You share a habit",
+                "ja": "あなたの対策",
+                "ne": "तपाईंको बानी",
+                "zh": "你分享习惯",
+                "ko": "내 보안 습관"
+              },
+              "replyRole": {
+                "en": "Friend agrees",
+                "ja": "相手の共感",
+                "ne": "साथीको समर्थन",
+                "zh": "朋友赞同",
+                "ko": "친구 공감"
+              },
+              "prompts": [
+                {
+                  "id": "l115-st-ex-8",
+                  "en": "I turned on multi-factor authentication on all my accounts.",
+                  "spokenText": "I turned on multi-factor authentication on all my accounts.",
+                  "meaning": {
+                    "en": "Locking down logins & avoiding sketchy links",
+                    "ja": "自分のアカウントは全部、多要素認証をオンにしたよ。",
+                    "ne": "मैले त आफ्ना सबै अकाउन्टमा मल्टि-फ्याक्टर अथेन्टिकेसन अन गरेको छु।",
+                    "zh": "我把所有账号都开了多重身份验证。",
+                    "ko": "난 내 계정에 전부 다중 인증을 켜 놨어."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l115-r-7",
+                  "en": "Smart move, especially with all those sketchy text links lately.",
+                  "spokenText": "Smart move, especially with all those sketchy text links lately.",
+                  "meaning": {
+                    "en": "Locking down logins & avoiding sketchy links",
+                    "ja": "それ賢いね！最近ほんと怪しいSMSリンクが多いもんね。",
+                    "ne": "एकदम बाठो काम गऱ्यौ, झन् आजकल त शंकास्पद म्यासेज लिङ्क कति आउँछन् कति।",
+                    "zh": "干得漂亮，尤其是最近莫名其妙的诈骗短信链接太多了。",
+                    "ko": "잘했네, 특히 요즘 수상한 문자 링크가 너무 많이 오잖아."
+                  }
+                },
+                {
+                  "id": "l115-r-8",
+                  "en": "Same, it takes two seconds and saves so much stress.",
+                  "spokenText": "Same, it takes two seconds and saves so much stress.",
+                  "meaning": {
+                    "en": "Locking down logins & avoiding sketchy links",
+                    "ja": "私も！2秒で済むのに、そのぶん安心感がぜんぜん違うよね。",
+                    "ne": "मैले नि त्यही गरेको छु, दुई सेकेन्ड लाग्छ अनि तनाव घट्छ।",
+                    "zh": "我也是，也就两秒钟的事，能省掉好多麻烦。",
+                    "ko": "나도 해 뒀어, 2초밖에 안 걸리는데 마음은 훨씬 놓이더라."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l115-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "After Work: Wei Spots Eerily Specific Camping Ads",
+            "ja": "仕事終わりの部屋：ウェイの画面にピンポイントな広告が出る",
+            "ne": "कामपछि: वेईको फोनमा ठ्याक्कै मिल्ने विज्ञापन आउँदा",
+            "zh": "下班后：伟吐槽手机刷出准得吓人的露营广告",
+            "ko": "퇴근 후: 웨이의 폰에 뜬 소름 돋는 맞춤형 캠핑 광고"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "That evening on the couch after Wei and Emma wrap up work and chat about weekend camping plans. Minutes later, Wei glances at his phone and bursts out laughing at his feed.",
+            "ja": "その日の夜、仕事を終えたウェイとエマがソファで週末のキャンプ計画を話したあとのこと。数分後、自分のスマホ画面を見たウェイは思わず吹き出します。",
+            "ne": "त्यही साँझ काम सकेर वेई र एमाले सोफामा बसेर सप्ताहन्तको क्याम्पिङ योजनाबारे गफ गरेपछि। केही मिनेटमै वेईले फोनको फिड देखेर छक्क पर्दै हाँस्छन्।",
+            "zh": "当晚下班后，伟和艾玛窝在沙发上聊完周末露营计划。没过几分钟，伟低头看了一眼手机主页，当场笑出声来。",
+            "ko": "그날 저녁, 퇴근 후 소파에 앉아 주말 캠핑 계획을 이야기한 웨이와 에마. 몇 분 뒤 휴대폰 피드를 확인한 웨이는 어이없다는 듯 웃음을 터뜨립니다."
+          },
+          "turns": [
+            {
+              "id": "l115-c2-t1",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Wait - I swear my phone is listening to me!",
+              "spokenText": "Wait, I swear my phone is listening to me!",
+              "highlights": [
+                "I swear my phone is listening to me!"
+              ],
+              "meaning": {
+                "en": "Wait - I swear my phone is listening to me!",
+                "ja": "ちょっと待って、絶対このスマホ会話聞いてるよ！",
+                "ne": "पख त - मेरो फोनले पक्कै हाम्रो कुरा सुन्दै छ!",
+                "zh": "等等 - 我发誓我手机肯定在偷听！",
+                "ko": "잠깐만 - 진짜 내 폰이 대화 엿듣고 있다니까!"
+              }
+            },
+            {
+              "id": "l115-c2-t2",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Haha why? Another weirdly specific targeted ad?",
+              "spokenText": "Haha why? Another weirdly specific targeted ad?",
+              "highlights": [
+                "targeted ad"
+              ],
+              "meaning": {
+                "en": "Haha why? Another weirdly specific targeted ad?",
+                "ja": "あはは、なんで？またピンポイントすぎる広告でも出た？",
+                "ne": "हाहा किन नि? फेरि ठ्याक्कै मिल्ने लक्षित विज्ञापन आयो?",
+                "zh": "哈哈怎么啦？又刷到准得吓人的定向广告了？",
+                "ko": "하하 왜? 또 소름 돋게 딱 맞는 타깃 광고 떴어?"
+              }
+            },
+            {
+              "id": "l115-c2-t3",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yep, one camping chat and now my algorithm is all tents!",
+              "spokenText": "Yep, one camping chat and now my algorithm is all tents!",
+              "highlights": [
+                "algorithm"
+              ],
+              "meaning": {
+                "en": "Yep, one camping chat and now my algorithm is all tents!",
+                "ja": "うん、1回キャンプの話しただけでアルゴリズムがテントだらけ！",
+                "ne": "अँ भन्या, एकचोटि क्याम्पिङको गफ गरेको थिएँ, फिडभरि टेन्टै टेन्ट आयो!",
+                "zh": "对啊，刚聊了一次露营，现在算法推给我的全是帐篷！",
+                "ko": "응, 캠핑 얘기 한 번 했더니 알고리즘이 온통 텐트 천지야!"
+              }
+            },
+            {
+              "id": "l115-c2-t4",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Wild! I turned off tracking on almost all my apps.",
+              "spokenText": "Wild! I turned off tracking on almost all my apps.",
+              "highlights": [
+                "I turned off tracking on almost all my apps."
+              ],
+              "meaning": {
+                "en": "Wild! I turned off tracking on almost all my apps.",
+                "ja": "すごいね！私はアプリのトラッキング許可、ほぼ全部オフにしたよ。",
+                "ne": "अचम्मै हो! मैले त लगभग सबै एपमा ट्र्याकिङ बन्द गरिदिएकी छु।",
+                "zh": "太夸张了！所以我把几乎所有软件的跟踪权限都关了。",
+                "ko": "대박이네! 난 그래서 거의 모든 앱에서 추적 허용을 꺼 놨어."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l115-vp-1",
+      "en": "Write a clear prompt so it gives shorter bullet points.",
+      "spokenText": "Write a clear prompt so it gives shorter bullet points.",
+      "practiceKind": "vocab",
+      "vocabWord": "prompt",
+      "vocabWordSpoken": "prompt",
+      "vocabShortGloss": {
+        "ja": "プロンプト・指示文",
+        "ne": "प्रम्प्ट (निर्देशन)",
+        "zh": "提示词",
+        "ko": "프롬프트(명령어)"
+      },
+      "vocabMeaningEn": "the question or instruction you type into an AI tool to get a useful answer",
+      "vocabTopicSlug": "media-world",
+      "exampleUnderline": "prompt",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "AI & Privacy Words",
+        "ja": "AI・プライバシー単語",
+        "ne": "AI र गोपनीयता शब्द",
+        "zh": "AI 与隐私词",
+        "ko": "AI·프라이버시 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: prompt",
+        "ja": "重要単語：prompt",
+        "ne": "मुख्य शब्द: prompt",
+        "zh": "核心词汇：prompt",
+        "ko": "핵심 단어: prompt"
+      },
+      "meaning": {
+        "en": "the question or instruction you type into an AI tool to get a useful answer",
+        "ja": "AIツールに望む答えを出してもらうために入力する質問文や指示",
+        "ne": "AI टुलबाट सही जवाफ पाउन लेखिने प्रश्न वा निर्देशन (प्रम्प्ट)",
+        "zh": "输入给 AI 工具以获得想要结果的问题或指令（提示词）",
+        "ko": "AI 도구에서 원하는 답을 얻기 위해 입력하는 질문이나 지시문"
+      },
+      "scene": "office-desk",
+      "seed": 115,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-vp-2",
+      "en": "I tried the support chatbot first, then called a human.",
+      "spokenText": "I tried the support chatbot first, then called a human.",
+      "practiceKind": "vocab",
+      "vocabWord": "chatbot",
+      "vocabWordSpoken": "chatbot",
+      "vocabShortGloss": {
+        "ja": "チャットボット",
+        "ne": "च्याटबट",
+        "zh": "聊天机器人",
+        "ko": "챗봇"
+      },
+      "vocabMeaningEn": "an automated text assistant used on websites, support pages, or AI apps",
+      "vocabTopicSlug": "media-world",
+      "exampleUnderline": "chatbot",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "AI & Privacy Words",
+        "ja": "AI・プライバシー単語",
+        "ne": "AI र गोपनीयता शब्द",
+        "zh": "AI 与隐私词",
+        "ko": "AI·프라이버시 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: chatbot",
+        "ja": "重要単語：chatbot",
+        "ne": "मुख्य शब्द: chatbot",
+        "zh": "核心词汇：chatbot",
+        "ko": "핵심 단어: chatbot"
+      },
+      "meaning": {
+        "en": "an automated text assistant used on websites, support pages, or AI apps",
+        "ja": "サポート窓口やAIアプリでテキストのやり取りをする自動会話プログラム",
+        "ne": "वेबसाइट, कस्टमर सपोर्ट वा AI एपमा कुरा गर्ने स्वचालित च्याट सहायक",
+        "zh": "网站客服或 AI 应用里自动文字对话的程序（聊天机器人）",
+        "ko": "웹사이트, 고객센터, AI 앱 등에서 텍스트로 응대하는 자동 대화 프로그램"
+      },
+      "scene": "office-desk",
+      "seed": 116,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-vc-3",
+      "en": "That customer-service reply sounded totally AI-generated.",
+      "spokenText": "That customer-service reply sounded totally AI-generated.",
+      "practiceKind": "vocab",
+      "vocabWord": "AI-generated",
+      "vocabWordSpoken": "A I generated",
+      "vocabShortGloss": {
+        "ja": "AI生成の",
+        "ne": "AI द्वारा निर्मित",
+        "zh": "AI 生成的",
+        "ko": "AI가 생성한"
+      },
+      "vocabMeaningEn": "image, voice, or text created by artificial intelligence",
+      "vocabTopicSlug": "media-world",
+      "exampleUnderline": "AI-generated",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "AI & Privacy Words",
+        "ja": "AI・プライバシー単語",
+        "ne": "AI र गोपनीयता शब्द",
+        "zh": "AI 与隐私词",
+        "ko": "AI·프라이버시 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: AI-generated",
+        "ja": "重要単語：AI-generated",
+        "ne": "मुख्य शब्द: AI-generated",
+        "zh": "核心词汇：AI-generated",
+        "ko": "핵심 단어: AI-generated"
+      },
+      "meaning": {
+        "en": "image, voice, or text created by artificial intelligence",
+        "ja": "AI生成の（人工知能によって作られた画像・音声・文章）",
+        "ne": "आर्टिफिसियल इन्टेलिजेन्स (AI) द्वारा तयार पारिएको फोटो, आवाज वा लेख",
+        "zh": "AI 生成的（由人工智能生成的图像、声音或文字）",
+        "ko": "AI가 생성한 (인공지능으로 만든 이미지, 음성, 텍스트)"
+      },
+      "scene": "office-desk",
+      "seed": 117,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-vp-4",
+      "en": "Watch out for AI hallucinations when it cites sources.",
+      "spokenText": "Watch out for AI hallucinations when it cites sources.",
+      "practiceKind": "vocab",
+      "vocabWord": "hallucinations",
+      "vocabWordSpoken": "hallucinations",
+      "vocabShortGloss": {
+        "ja": "ハルシネーション",
+        "ne": "गलत तथ्य सिर्जना",
+        "zh": "AI 幻觉/瞎编",
+        "ko": "환각(잘못된 생성)"
+      },
+      "vocabMeaningEn": "moments when an AI confidently invents false facts, quotes, or links",
+      "vocabTopicSlug": "media-world",
+      "exampleUnderline": "hallucinations",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "AI & Privacy Words",
+        "ja": "AI・プライバシー単語",
+        "ne": "AI र गोपनीयता शब्द",
+        "zh": "AI 与隐私词",
+        "ko": "AI·프라이버시 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: hallucinations",
+        "ja": "重要単語：hallucinations",
+        "ne": "मुख्य शब्द: hallucinations",
+        "zh": "核心词汇：hallucinations",
+        "ko": "핵심 단어: hallucinations"
+      },
+      "meaning": {
+        "en": "moments when an AI confidently invents false facts, quotes, or links",
+        "ja": "AIがもっともらしく嘘の事実や架空のリンク・引用を作り出してしまう現象",
+        "ne": "AI ले विश्वस्त भएरै मनगढन्ते गलत तथ्य वा नक्कली लिङ्क बनाउने समस्या",
+        "zh": "AI 一本正经地编造出假事实、假引用或假链接（AI 幻觉）",
+        "ko": "AI가 그럴듯한 말투로 거짓 정보나 가짜 출처를 지어내는 현상"
+      },
+      "scene": "office-desk",
+      "seed": 118,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-vp-5",
+      "en": "Autocomplete finished half my email for me.",
+      "spokenText": "Autocomplete finished half my email for me.",
+      "practiceKind": "vocab",
+      "vocabWord": "autocomplete",
+      "vocabWordSpoken": "autocomplete",
+      "vocabShortGloss": {
+        "ja": "自動補完・予測変換",
+        "ne": "अटोकम्प्लिट",
+        "zh": "自动补全",
+        "ko": "자동 완성"
+      },
+      "vocabMeaningEn": "software suggesting the rest of a word, search query, or sentence while you type",
+      "vocabTopicSlug": "media-world",
+      "exampleUnderline": "Autocomplete",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "AI & Privacy Words",
+        "ja": "AI・プライバシー単語",
+        "ne": "AI र गोपनीयता शब्द",
+        "zh": "AI 与隐私词",
+        "ko": "AI·프라이버시 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: autocomplete",
+        "ja": "重要単語：autocomplete",
+        "ne": "मुख्य शब्द: autocomplete",
+        "zh": "核心词汇：autocomplete",
+        "ko": "핵심 단어: autocomplete"
+      },
+      "meaning": {
+        "en": "software suggesting the rest of a word, search query, or sentence while you type",
+        "ja": "入力中に単語やメール文の続きを自動で提案してくれる機能",
+        "ne": "टाइप गर्दागर्दै शब्द वा वाक्यको बाँकी भाग आफैँ सुझाइदिने सुविधा",
+        "zh": "打字或搜索时软件自动预测并补全后半句话的功能",
+        "ko": "입력하는 동안 단어나 문장의 뒷부분을 자동으로 추천해 채워 주는 기능"
+      },
+      "scene": "office-desk",
+      "seed": 119,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-vc-1",
+      "en": "My algorithm is 90% travel clips right now.",
+      "spokenText": "My algorithm is 90% travel clips right now.",
+      "practiceKind": "vocab",
+      "vocabWord": "algorithm",
+      "vocabWordSpoken": "algorithm",
+      "vocabShortGloss": {
+        "ja": "アルゴリズム",
+        "ne": "एल्गोरिदम",
+        "zh": "推荐算法",
+        "ko": "알고리즘"
+      },
+      "vocabMeaningEn": "system choosing which videos or posts fill your feed",
+      "vocabTopicSlug": "media-world",
+      "exampleUnderline": "algorithm",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "AI & Privacy Words",
+        "ja": "AI・プライバシー単語",
+        "ne": "AI र गोपनीयता शब्द",
+        "zh": "AI 与隐私词",
+        "ko": "AI·프라이버시 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: algorithm",
+        "ja": "重要単語：algorithm",
+        "ne": "मुख्य शब्द: algorithm",
+        "zh": "核心词汇：algorithm",
+        "ko": "핵심 단어: algorithm"
+      },
+      "meaning": {
+        "en": "system choosing which videos or posts fill your feed",
+        "ja": "アルゴリズム（あなたのフィードにどの動画や投稿を表示するか選ぶ仕組み）",
+        "ne": "तपाईंको फिडमा कस्ता भिडियो वा पोस्ट देखाउने भनी छान्ने प्रणाली (एल्गोरिदम)",
+        "zh": "推荐算法（决定哪些视频或帖子出现在你首页的系统）",
+        "ko": "알고리즘 (내 피드에 어떤 영상이나 게시물을 띄울지 골라 주는 시스템)"
+      },
+      "scene": "office-desk",
+      "seed": 120,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-vp-7",
+      "en": "Cooking clips completely took over my feed this week.",
+      "spokenText": "Cooking clips completely took over my feed this week.",
+      "practiceKind": "vocab",
+      "vocabWord": "feed",
+      "vocabWordSpoken": "feed",
+      "vocabShortGloss": {
+        "ja": "フィード・タイムライン",
+        "ne": "फिड (टाइमलाइन)",
+        "zh": "动态主页",
+        "ko": "피드"
+      },
+      "vocabMeaningEn": "the main scrolling stream of posts, clips, and ads inside a social or news app",
+      "vocabTopicSlug": "media-world",
+      "exampleUnderline": "feed",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "AI & Privacy Words",
+        "ja": "AI・プライバシー単語",
+        "ne": "AI र गोपनीयता शब्द",
+        "zh": "AI 与隐私词",
+        "ko": "AI·프라이버시 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: feed",
+        "ja": "重要単語：feed",
+        "ne": "मुख्य शब्द: feed",
+        "zh": "核心词汇：feed",
+        "ko": "핵심 단어: feed"
+      },
+      "meaning": {
+        "en": "the main scrolling stream of posts, clips, and ads inside a social or news app",
+        "ja": "アプリを開いたときに投稿や動画が次々流れてくるメイン画面",
+        "ne": "एप खोल्दा पोस्ट र भिडियोहरू निरन्तर आइरहने मुख्य स्क्रिन (फिड)",
+        "zh": "打开软件后不断刷出帖子、视频和广告的主页面信息流",
+        "ko": "소셜 앱을 열면 게시물과 영상이 계속 이어져 나오는 메인 화면"
+      },
+      "scene": "office-desk",
+      "seed": 121,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-vc-2",
+      "en": "One search for tents gave me targeted ads all month.",
+      "spokenText": "One search for tents gave me targeted ads all month.",
+      "practiceKind": "vocab",
+      "vocabWord": "targeted ad",
+      "vocabWordSpoken": "targeted ad",
+      "vocabShortGloss": {
+        "ja": "ターゲティング広告",
+        "ne": "लक्षित विज्ञापन",
+        "zh": "精准定向广告",
+        "ko": "맞춤형 광고"
+      },
+      "vocabMeaningEn": "online ad matched closely to your searches or habits",
+      "vocabTopicSlug": "media-world",
+      "exampleUnderline": "targeted ads",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "AI & Privacy Words",
+        "ja": "AI・プライバシー単語",
+        "ne": "AI र गोपनीयता शब्द",
+        "zh": "AI 与隐私词",
+        "ko": "AI·프라이버시 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: targeted ad",
+        "ja": "重要単語：targeted ad",
+        "ne": "मुख्य शब्द: targeted ad",
+        "zh": "核心词汇：targeted ad",
+        "ko": "핵심 단어: targeted ad"
+      },
+      "meaning": {
+        "en": "online ad matched closely to your searches or habits",
+        "ja": "ターゲティング広告（検索履歴や行動パターンにぴったり合わせて表示されるネット広告）",
+        "ne": "तपाईंको खोजी वा बानीअनुसार ठ्याक्कै मिलाएर देखाइने अनलाइन विज्ञापन",
+        "zh": "定向广告、精准推送广告（根据你的搜索或习惯精准匹配的在线广告）",
+        "ko": "맞춤형 타깃 광고 (내 검색 기록이나 습관에 맞춰 뜨는 온라인 광고)"
+      },
+      "scene": "office-desk",
+      "seed": 122,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-vp-9",
+      "en": "I always click reject all on website cookies.",
+      "spokenText": "I always click reject all on website cookies.",
+      "practiceKind": "vocab",
+      "vocabWord": "cookies",
+      "vocabWordSpoken": "cookies",
+      "vocabShortGloss": {
+        "ja": "Cookie（閲覧追跡）",
+        "ne": "कुकिज",
+        "zh": "网站 Cookies",
+        "ko": "쿠키"
+      },
+      "vocabMeaningEn": "small files websites save in your browser to remember logins or track browsing",
+      "vocabTopicSlug": "media-world",
+      "exampleUnderline": "cookies",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "AI & Privacy Words",
+        "ja": "AI・プライバシー単語",
+        "ne": "AI र गोपनीयता शब्द",
+        "zh": "AI 与隐私词",
+        "ko": "AI·프라이버시 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: cookies",
+        "ja": "重要単語：cookies",
+        "ne": "मुख्य शब्द: cookies",
+        "zh": "核心词汇：cookies",
+        "ko": "핵심 단어: cookies"
+      },
+      "meaning": {
+        "en": "small files websites save in your browser to remember logins or track browsing",
+        "ja": "ログイン状態の保持や閲覧履歴の追跡のためにサイトが保存する小さなデータ",
+        "ne": "लग-इन सम्झिन वा ब्राउजिङ ट्र्याक गर्न वेबसाइटले सेभ गर्ने साना फाइल (कुकिज)",
+        "zh": "网站存在浏览器里用来记住登录状态或跟踪浏览习惯的小文件",
+        "ko": "로그인 유지나 방문 기록 추적을 위해 웹사이트가 브라우저에 저장하는 작은 파일"
+      },
+      "scene": "office-desk",
+      "seed": 123,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-vp-10",
+      "en": "I always check data privacy settings on new apps.",
+      "spokenText": "I always check data privacy settings on new apps.",
+      "practiceKind": "vocab",
+      "vocabWord": "data privacy",
+      "vocabWordSpoken": "data privacy",
+      "vocabShortGloss": {
+        "ja": "データプライバシー",
+        "ne": "डेटा गोपनीयता",
+        "zh": "数据隐私",
+        "ko": "데이터 프라이버시"
+      },
+      "vocabMeaningEn": "protecting what personal info companies, apps, and websites collect and share",
+      "vocabTopicSlug": "media-world",
+      "exampleUnderline": "data privacy",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "AI & Privacy Words",
+        "ja": "AI・プライバシー単語",
+        "ne": "AI र गोपनीयता शब्द",
+        "zh": "AI 与隐私词",
+        "ko": "AI·프라이버시 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: data privacy",
+        "ja": "重要単語：data privacy",
+        "ne": "मुख्य शब्द: data privacy",
+        "zh": "核心词汇：data privacy",
+        "ko": "핵심 단어: data privacy"
+      },
+      "meaning": {
+        "en": "protecting what personal info companies, apps, and websites collect and share",
+        "ja": "アプリや企業が収集・共有する個人データを守り管理すること",
+        "ne": "एप वा कम्पनीहरूले कति व्यक्तिगत जानकारी सङ्कलन गर्छन् भनी सुरक्षित राख्नु",
+        "zh": "控制和保护个人数据不被网站或手机应用过度收集与共享",
+        "ko": "앱이나 기업이 개인 정보를 얼마나 수집하고 공유하는지 보호하고 관리하는 것"
+      },
+      "scene": "office-desk",
+      "seed": 124,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-st-ex-1",
+      "en": "Do you use AI much at work?",
+      "spokenText": "Do you use A I much at work?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Mostly for summarizing messy notes and rough outlines.",
+        "spokenText": "Mostly for summarizing messy notes and rough outlines."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "Asking & sharing practical AI uses at work - Grounded take that shows you use AI smartly for outlines and drafts, not blindly.",
+        "ja": "仕事でのAIの使い方を聞いて現実的な時短術を答える（丸投げではなく、たたき台や要約に賢く使っていることが伝わる落ち着いた言い方です。）",
+        "ne": "काममा AI कसरी प्रयोग हुन्छ भनी सोध्दा र व्यावहारिक उत्तर दिँदा (अन्धधुन्ध भर नपरी खाका र संक्षेपमा मात्र प्रयोग गरेको देखाउने सन्तुलित भनाइ।)",
+        "zh": "问起上班怎么用 AI 并分享实用省时做法（展现出你聪明善用工具做提纲和初稿、但不盲目依赖的务实态度。）",
+        "ko": "직장에서 AI를 어떻게 쓰는지 묻고 현실적인 활용법 답하기 (무작정 맡기지 않고 개요나 초안 정리에 똑똑하게 활용한다는 인상을 줘요.)"
+      },
+      "meaning": {
+        "en": "Asking & sharing practical AI uses at work",
+        "ja": "仕事でAIって結構使ってる？",
+        "ne": "तिमी काममा AI कत्तिको प्रयोग गर्छौ?",
+        "zh": "你平时上班用 AI 多吗？",
+        "ko": "회사에서 일할 때 AI 많이 쓰는 편이야?"
+      },
+      "scene": "office-desk",
+      "seed": 125,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l115-st-ex-3",
+      "en": "Mostly for summarizing messy notes and rough outlines.",
+      "spokenText": "Mostly for summarizing messy notes and rough outlines.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you use AI much at work?\" (Grounded take that shows you use AI smartly for outlines and drafts, not blindly.)",
+        "ja": "「Do you use AI much at work?」と言われたときの返事（丸投げではなく、たたき台や要約に賢く使っていることが伝わる落ち着いた言い方です。）",
+        "ne": "\"Do you use AI much at work?\" भन्दा फर्काउने जवाफ (अन्धधुन्ध भर नपरी खाका र संक्षेपमा मात्र प्रयोग गरेको देखाउने सन्तुलित भनाइ।)",
+        "zh": "当对方说“Do you use AI much at work?”时的回应（展现出你聪明善用工具做提纲和初稿、但不盲目依赖的务实态度。）",
+        "ko": "\"Do you use AI much at work?\"라고 말을 걸어왔을 때의 대답 (무작정 맡기지 않고 개요나 초안 정리에 똑똑하게 활용한다는 인상을 줘요.)"
+      },
+      "meaning": {
+        "en": "Asking & sharing practical AI uses at work",
+        "ja": "主に散らかったメモの要約とか、ざっくりした構成案づくりかな。",
+        "ne": "प्रायः छरिएका टिपोट संक्षेप गर्न र सुरुवाती खाका बनाउन मात्र।",
+        "zh": "主要用来总结零散笔记和列个粗略提纲。",
+        "ko": "주로 어수선한 메모 요약하거나 대략적인 개요 짤 때 써."
+      },
+      "scene": "office-desk",
+      "seed": 126,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l115-st-2",
+      "en": "It saves me twenty minutes on rough drafts.",
+      "spokenText": "It saves me twenty minutes on rough drafts.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you use AI much at work?\" (Grounded take that shows you use AI smartly for outlines and drafts, not blindly.)",
+        "ja": "「Do you use AI much at work?」と言われたときの返事（丸投げではなく、たたき台や要約に賢く使っていることが伝わる落ち着いた言い方です。）",
+        "ne": "\"Do you use AI much at work?\" भन्दा फर्काउने जवाफ (अन्धधुन्ध भर नपरी खाका र संक्षेपमा मात्र प्रयोग गरेको देखाउने सन्तुलित भनाइ।)",
+        "zh": "当对方说“Do you use AI much at work?”时的回应（展现出你聪明善用工具做提纲和初稿、但不盲目依赖的务实态度。）",
+        "ko": "\"Do you use AI much at work?\"라고 말을 걸어왔을 때의 대답 (무작정 맡기지 않고 개요나 초안 정리에 똑똑하게 활용한다는 인상을 줘요.)"
+      },
+      "meaning": {
+        "en": "Asking & sharing practical AI uses at work",
+        "ja": "たたき台の下書きで20分は時短になってるよ。",
+        "ne": "सुरुवाती खेस्रा तयार पार्दा यसले मेरो बीस मिनेट जति समय बचाइदिन्छ।",
+        "zh": "写初稿的时候它能帮我省下二十分钟。",
+        "ko": "초안 작성할 때 20분은 아껴 주더라고."
+      },
+      "scene": "office-desk",
+      "seed": 127,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l115-st-1",
+      "en": "It's great for brainstorming, though you still have to double-check everything.",
+      "spokenText": "It's great for brainstorming, though you still have to double-check everything.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you use AI much at work?\" (Grounded take that shows you use AI smartly for outlines and drafts, not blindly.)",
+        "ja": "「Do you use AI much at work?」と言われたときの返事（丸投げではなく、たたき台や要約に賢く使っていることが伝わる落ち着いた言い方です。）",
+        "ne": "\"Do you use AI much at work?\" भन्दा फर्काउने जवाफ (अन्धधुन्ध भर नपरी खाका र संक्षेपमा मात्र प्रयोग गरेको देखाउने सन्तुलित भनाइ।)",
+        "zh": "当对方说“Do you use AI much at work?”时的回应（展现出你聪明善用工具做提纲和初稿、但不盲目依赖的务实态度。）",
+        "ko": "\"Do you use AI much at work?\"라고 말을 걸어왔을 때의 대답 (무작정 맡기지 않고 개요나 초안 정리에 똑똑하게 활용한다는 인상을 줘요.)"
+      },
+      "meaning": {
+        "en": "Asking & sharing practical AI uses at work",
+        "ja": "アイデア出しにはすごくいいけど、結局ぜんぶ自分で裏取り確認はしなきゃだよね。",
+        "ne": "नयाँ आइडिया फुराउन त एकदम राम्रो छ, तर सबै कुरा दोहोर्याएर जाँच्नैपर्छ।",
+        "zh": "用来头脑风暴特别好，不过所有内容还是得自己再核对一遍。",
+        "ko": "브레인스토밍할 땐 정말 좋은데, 그래도 모든 내용을 다시 확인해 봐야 해."
+      },
+      "scene": "office-desk",
+      "seed": 128,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l115-p-1",
+      "en": "Do you ever let a chatbot write personal messages or research stats?",
+      "spokenText": "Do you ever let a chatbot write personal messages or research stats?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "That's where I draw the line - personal messages should stay human.",
+        "spokenText": "That's where I draw the line, personal messages should stay human."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "Naming personal boundaries & verifying facts - \"Draw the line\" expresses a personal boundary clearly without sounding judgmental.",
+        "ja": "どこに線を引くか伝え、ハルシネーション対策の事実確認をすすめる（\"draw the line\" を使うと、相手を否定せずに自分のこだわりや基準を自然に伝えられます。）",
+        "ne": "आफ्नो व्यक्तिगत सीमा तोक्ने र तथ्य जाँच्न सम्झाउँदा (\"draw the line\" ले अर्कोको आलोचना नगरी आफ्नो स्पष्ट सीमा देखाउँछ।)",
+        "zh": "说明个人底线并提醒自己核实事实（用 \"draw the line\" 表达个人底线，清晰有力又不会像在说教。）",
+        "ko": "개인적 기준선 말하고 사실 확인 강조하기 (\"draw the line\"은 상대 선택을 비난하지 않으면서 내 기준만 분명히 말할 때 좋아요.)"
+      },
+      "meaning": {
+        "en": "Naming personal boundaries & verifying facts",
+        "ja": "プライベートな連絡やリサーチの数字もチャットボットに任せることある？",
+        "ne": "निजी सन्देश वा अनुसन्धानका तथ्याङ्क लेख्न पनि कहिल्यै च्याटबट चलाउँछौ?",
+        "zh": "你会让聊天机器人帮你写私人消息或查统计数据吗？",
+        "ko": "개인적인 문자나 자료 조사의 숫자도 챗봇한테 맡겨 본 적 있어?"
+      },
+      "scene": "office-desk",
+      "seed": 129,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-st-3",
+      "en": "That's where I draw the line - personal messages should stay human.",
+      "spokenText": "That's where I draw the line, personal messages should stay human.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you ever let a chatbot write personal messages or research stats?\" (\"Draw the line\" expresses a personal boundary clearly without sounding judgmental.)",
+        "ja": "「Do you ever let a chatbot write personal messages or research stats?」と言われたときの返事（\"draw the line\" を使うと、相手を否定せずに自分のこだわりや基準を自然に伝えられます。）",
+        "ne": "\"Do you ever let a chatbot write personal messages or research stats?\" भन्दा फर्काउने जवाफ (\"draw the line\" ले अर्कोको आलोचना नगरी आफ्नो स्पष्ट सीमा देखाउँछ।)",
+        "zh": "当对方说“Do you ever let a chatbot write personal messages or research stats?”时的回应（用 \"draw the line\" 表达个人底线，清晰有力又不会像在说教。）",
+        "ko": "\"Do you ever let a chatbot write personal messages or research stats?\"라고 말을 걸어왔을 때의 대답 (\"draw the line\"은 상대 선택을 비난하지 않으면서 내 기준만 분명히 말할 때 좋아요.)"
+      },
+      "meaning": {
+        "en": "Naming personal boundaries & verifying facts",
+        "ja": "そこは私の中で一線を引いてるな。個人的なメッセージは生身の人間が書くべきだよ。",
+        "ne": "म चाहिँ त्यहाँ सीमा कोर्छु - व्यक्तिगत सन्देशहरू त मान्छे आफैँले लेख्नुपर्छ।",
+        "zh": "那就是我的底线了，私人消息还是应该由真人来写。",
+        "ko": "난 거기까진 선을 그어. 개인적인 메시지는 사람이 직접 써야지."
+      },
+      "scene": "office-desk",
+      "seed": 130,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-st-4",
+      "en": "You have to verify facts so it doesn't make stuff up.",
+      "spokenText": "You have to verify facts so it doesn't make stuff up.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you ever let a chatbot write personal messages or research stats?\" (\"Draw the line\" expresses a personal boundary clearly without sounding judgmental.)",
+        "ja": "「Do you ever let a chatbot write personal messages or research stats?」と言われたときの返事（\"draw the line\" を使うと、相手を否定せずに自分のこだわりや基準を自然に伝えられます。）",
+        "ne": "\"Do you ever let a chatbot write personal messages or research stats?\" भन्दा फर्काउने जवाफ (\"draw the line\" ले अर्कोको आलोचना नगरी आफ्नो स्पष्ट सीमा देखाउँछ।)",
+        "zh": "当对方说“Do you ever let a chatbot write personal messages or research stats?”时的回应（用 \"draw the line\" 表达个人底线，清晰有力又不会像在说教。）",
+        "ko": "\"Do you ever let a chatbot write personal messages or research stats?\"라고 말을 걸어왔을 때의 대답 (\"draw the line\"은 상대 선택을 비난하지 않으면서 내 기준만 분명히 말할 때 좋아요.)"
+      },
+      "meaning": {
+        "en": "Naming personal boundaries & verifying facts",
+        "ja": "適当なことをでっち上げないように、事実確認はちゃんとしなきゃダメだよ。",
+        "ne": "त्यसले मनगढन्ते कुरा नबनाओस् भनेर तथ्यहरू चाहिँ पक्का जाँच्नुपर्छ।",
+        "zh": "你得核实事实，免得它一本正经地胡编乱造。",
+        "ko": "없는 얘기를 지어내지 못하게 사실 확인은 꼭 직접 해야 해."
+      },
+      "scene": "office-desk",
+      "seed": 131,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-st-7",
+      "en": "You can tell right away when a reply was written by a bot.",
+      "spokenText": "You can tell right away when a reply was written by a bot.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Right? One weird prompt and it sounds totally robotic.",
+        "spokenText": "Right? One weird prompt and it sounds totally robotic."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "Spotting bot replies & AI-generated images online",
+        "ja": "ボットの返信やAI生成画像を見抜いて話す",
+        "ne": "बटको रिप्लाई वा AI फोटो चिनेर कुरा गर्दा",
+        "zh": "识别机器人回复与网上的 AI 假图",
+        "ko": "봇 답글과 AI 생성 이미지 알아채고 말하기"
+      },
+      "meaning": {
+        "en": "Spotting bot replies & AI-generated images online",
+        "ja": "ボットが書いた返信って、見たら一発でわかるよね。",
+        "ne": "कुनै रिप्लाई बटले लेखेको हो भने त हेर्नेबित्तिकै थाहा भइहाल्छ।",
+        "zh": "一条回复是不是机器人写的，一眼就能看出来。",
+        "ko": "답글이 봇이 쓴 건지는 보자마자 바로 티가 나더라."
+      },
+      "scene": "office-desk",
+      "seed": 132,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-st-8",
+      "en": "Half those polished photos on my feed look AI-generated.",
+      "spokenText": "Half those polished photos on my feed look A I generated.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Right? One weird prompt and it sounds totally robotic.",
+        "spokenText": "Right? One weird prompt and it sounds totally robotic."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "Spotting bot replies & AI-generated images online",
+        "ja": "ボットの返信やAI生成画像を見抜いて話す",
+        "ne": "बटको रिप्लाई वा AI फोटो चिनेर कुरा गर्दा",
+        "zh": "识别机器人回复与网上的 AI 假图",
+        "ko": "봇 답글과 AI 생성 이미지 알아채고 말하기"
+      },
+      "meaning": {
+        "en": "Spotting bot replies & AI-generated images online",
+        "ja": "フィードに流れてくるキラキラした写真の半分くらい、AI生成っぽく見えるよ。",
+        "ne": "मेरो फिडमा आउने अति चिटिक्क पारिएका आधाजसो फोटो त AI ले बनाए जस्ता देखिन्छन्।",
+        "zh": "我首页上那些精致过头的照片，有一半看着都像 AI 生成的。",
+        "ko": "내 피드에 뜨는 매끈한 사진들 절반은 AI로 만든 것 같아 보여."
+      },
+      "scene": "office-desk",
+      "seed": 133,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-r-1",
+      "en": "Right? One weird prompt and it sounds totally robotic.",
+      "spokenText": "Right? One weird prompt and it sounds totally robotic.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "When someone says \"You can tell right away when a reply was written by a bot.\" (Spotting bot replies & AI-generated images online)",
+        "ja": "「You can tell right away when a reply was written by a bot.」と言われたときの返事（ボットの返信やAI生成画像を見抜いて話す）",
+        "ne": "\"You can tell right away when a reply was written by a bot.\" भन्दा फर्काउने जवाफ (बटको रिप्लाई वा AI फोटो चिनेर कुरा गर्दा)",
+        "zh": "当对方说“You can tell right away when a reply was written by a bot.”时的回应（识别机器人回复与网上的 AI 假图）",
+        "ko": "\"You can tell right away when a reply was written by a bot.\"라고 말을 걸어왔을 때의 대답 (봇 답글과 AI 생성 이미지 알아채고 말하기)"
+      },
+      "meaning": {
+        "en": "Spotting bot replies & AI-generated images online",
+        "ja": "だよね？プロンプトが変だと一気にロボットっぽくなるもんね。",
+        "ne": "हो नि? अलि नमिलेको प्रम्प्ट पर्‍यो कि पूरै रोबोट जस्तो सुनिन्छ।",
+        "zh": "可不是嘛？提示词稍微怪一点，听着就特别像机器人。",
+        "ko": "그러니까? 프롬프트 하나만 이상해도 완전 로봇 말투가 나잖아."
+      },
+      "scene": "office-desk",
+      "seed": 134,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-r-2",
+      "en": "Totally, even autocomplete sounds more natural sometimes.",
+      "spokenText": "Totally, even autocomplete sounds more natural sometimes.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "When someone says \"You can tell right away when a reply was written by a bot.\" (Spotting bot replies & AI-generated images online)",
+        "ja": "「You can tell right away when a reply was written by a bot.」と言われたときの返事（ボットの返信やAI生成画像を見抜いて話す）",
+        "ne": "\"You can tell right away when a reply was written by a bot.\" भन्दा फर्काउने जवाफ (बटको रिप्लाई वा AI फोटो चिनेर कुरा गर्दा)",
+        "zh": "当对方说“You can tell right away when a reply was written by a bot.”时的回应（识别机器人回复与网上的 AI 假图）",
+        "ko": "\"You can tell right away when a reply was written by a bot.\"라고 말을 걸어왔을 때의 대답 (봇 답글과 AI 생성 이미지 알아채고 말하기)"
+      },
+      "meaning": {
+        "en": "Spotting bot replies & AI-generated images online",
+        "ja": "ほんとそれ、たまに予測変換のほうがまだ自然に聞こえるくらいだよね。",
+        "ne": "एकदम सही, कहिलेकाहीँ त अटोकम्प्लिट नै अझ स्वाभाविक लाग्छ।",
+        "zh": "真的，有时候甚至自动补全听着都更自然。",
+        "ko": "맞아, 어떨 땐 자동 완성 문구가 차라리 더 자연스러울 정도야."
+      },
+      "scene": "office-desk",
+      "seed": 135,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-st-ex-4",
+      "en": "The page won't load - their server is overloaded.",
+      "spokenText": "The page won't load, their server is overloaded.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Same here, give it a minute and hit refresh.",
+        "spokenText": "Same here, give it a minute and hit refresh."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "When a web tool or AI page stalls mid-workday",
+        "ja": "アクセス集中でページが固まったときに同僚と確認する",
+        "ne": "कामको बीचमा वेबसाइट वा सर्भर अड्किँदा",
+        "zh": "网页工具卡住加载不出来时随口问同事",
+        "ko": "업무 중 웹 도구가 먹통일 때 동료와 확인하기"
+      },
+      "meaning": {
+        "en": "When a web tool or AI page stalls mid-workday",
+        "ja": "ページが読み込まれないね。向こうのサーバーがパンクしてるっぽい。",
+        "ne": "पेज नै खुलिरहेको छैन - उनीहरूको सर्भरमा चाप बढेजस्तो छ।",
+        "zh": "页面一直加载不出来 - 他们服务器肯定挤爆了。",
+        "ko": "페이지가 안 열리네 - 저쪽 서버가 과부하 걸렸나 봐."
+      },
+      "scene": "office-desk",
+      "seed": 136,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-r-3",
+      "en": "Same here, give it a minute and hit refresh.",
+      "spokenText": "Same here, give it a minute and hit refresh.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "When someone says \"The page won't load - their server is overloaded.\" (When a web tool or AI page stalls mid-workday)",
+        "ja": "「The page won't load - their server is overloaded.」と言われたときの返事（アクセス集中でページが固まったときに同僚と確認する）",
+        "ne": "\"The page won't load - their server is overloaded.\" भन्दा फर्काउने जवाफ (कामको बीचमा वेबसाइट वा सर्भर अड्किँदा)",
+        "zh": "当对方说“The page won't load - their server is overloaded.”时的回应（网页工具卡住加载不出来时随口问同事）",
+        "ko": "\"The page won't load - their server is overloaded.\"라고 말을 걸어왔을 때의 대답 (업무 중 웹 도구가 먹통일 때 동료와 확인하기)"
+      },
+      "meaning": {
+        "en": "When a web tool or AI page stalls mid-workday",
+        "ja": "こっちも同じだよ。1分ほど待ってから更新してみよう。",
+        "ne": "यता पनि त्यस्तै छ, एकछिन कुरेर रिफ्रेस गर त।",
+        "zh": "我这边也一样，等一分钟再刷新看看。",
+        "ko": "여기도 마찬가지야, 잠깐 기다렸다 새로고침 해 봐."
+      },
+      "scene": "office-desk",
+      "seed": 137,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-r-4",
+      "en": "Ugh, everyone must be using it at once right now.",
+      "spokenText": "Ugh, everyone must be using it at once right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "AI Uses & Limits",
+        "ja": "AI活用と線引き",
+        "ne": "AI प्रयोग र सीमा",
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
+      },
+      "contextCue": {
+        "en": "When someone says \"The page won't load - their server is overloaded.\" (When a web tool or AI page stalls mid-workday)",
+        "ja": "「The page won't load - their server is overloaded.」と言われたときの返事（アクセス集中でページが固まったときに同僚と確認する）",
+        "ne": "\"The page won't load - their server is overloaded.\" भन्दा फर्काउने जवाफ (कामको बीचमा वेबसाइट वा सर्भर अड्किँदा)",
+        "zh": "当对方说“The page won't load - their server is overloaded.”时的回应（网页工具卡住加载不出来时随口问同事）",
+        "ko": "\"The page won't load - their server is overloaded.\"라고 말을 걸어왔을 때의 대답 (업무 중 웹 도구가 먹통일 때 동료와 확인하기)"
+      },
+      "meaning": {
+        "en": "When a web tool or AI page stalls mid-workday",
+        "ja": "うわあ、今ちょうどみんな一斉にアクセスしてるんだろうね。",
+        "ne": "अरे, अहिले सबैले एकैचोटि चलाइरहेको हुनुपर्छ।",
+        "zh": "唉，肯定是因为现在大家都在同一时间挤着用。",
+        "ko": "아, 지금 다들 한꺼번에 접속해서 몰렸나 보네."
+      },
+      "scene": "office-desk",
+      "seed": 138,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-st-ex-2",
+      "en": "I swear my phone is listening to me!",
+      "spokenText": "I swear my phone is listening to me!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Right?! We literally talked about running shoes ten minutes ago!",
+        "spokenText": "Right?! We literally talked about running shoes ten minutes ago!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "Joking about creepy targeted ads & extreme algorithms - Classic observational humor everyone with a smartphone instantly recognizes.",
+        "ja": "「スマホ絶対聞いてるよね」や極端なアルゴリズムを笑い合う（スマホを持っている人なら誰もが「わかる！」と笑ってしまう定番ネタです。）",
+        "ne": "लक्षित विज्ञापन र एल्गोरिदमबारे हाँसोठट्टा गर्दा (स्मार्टफोन चलाउने हरेकले तुरुन्तै बुझ्ने रमाइलो दैनिक अनुभव।)",
+        "zh": "调侃准得吓人的广告与固执的推荐算法（只要用手机的人都会秒懂并笑出声的经典日常幽默。）",
+        "ko": "소름 돋는 맞춤형 광고와 알고리즘 유머로 말하기 (스마트폰 쓰는 사람이라면 누구나 웃으며 공감하는 대표 유머예요.)"
+      },
+      "meaning": {
+        "en": "Joking about creepy targeted ads & extreme algorithms",
+        "ja": "絶対うちのスマホ、会話聞いてるって！",
+        "ne": "कसम भन्या, मेरो फोनले हाम्रो कुरा सुन्दै छ जस्तो छ!",
+        "zh": "我发誓我手机肯定在偷听我说话！",
+        "ko": "진짜 내 휴대폰이 우리 대화 다 듣고 있다니까!"
+      },
+      "scene": "office-desk",
+      "seed": 139,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l115-st-6",
+      "en": "These targeted ads are getting way too specific.",
+      "spokenText": "These targeted ads are getting way too specific.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Right?! We literally talked about running shoes ten minutes ago!",
+        "spokenText": "Right?! We literally talked about running shoes ten minutes ago!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "Joking about creepy targeted ads & extreme algorithms - Classic observational humor everyone with a smartphone instantly recognizes.",
+        "ja": "「スマホ絶対聞いてるよね」や極端なアルゴリズムを笑い合う（スマホを持っている人なら誰もが「わかる！」と笑ってしまう定番ネタです。）",
+        "ne": "लक्षित विज्ञापन र एल्गोरिदमबारे हाँसोठट्टा गर्दा (स्मार्टफोन चलाउने हरेकले तुरुन्तै बुझ्ने रमाइलो दैनिक अनुभव।)",
+        "zh": "调侃准得吓人的广告与固执的推荐算法（只要用手机的人都会秒懂并笑出声的经典日常幽默。）",
+        "ko": "소름 돋는 맞춤형 광고와 알고리즘 유머로 말하기 (스마트폰 쓰는 사람이라면 누구나 웃으며 공감하는 대표 유머예요.)"
+      },
+      "meaning": {
+        "en": "Joking about creepy targeted ads & extreme algorithms",
+        "ja": "最近のターゲティング広告、ピンポイントすぎてちょっと怖いよね。",
+        "ne": "अचेलका लक्षित विज्ञापनहरू त अलि बढी नै सटीक हुन थालेका छन्।",
+        "zh": "现在的定向广告精准得有点过头了。",
+        "ko": "요즘 맞춤형 광고들은 너무 소름 돋게 구체적이야."
+      },
+      "scene": "office-desk",
+      "seed": 140,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l115-st-ex-5",
+      "en": "Right?! We literally talked about running shoes ten minutes ago!",
+      "spokenText": "Right?! We literally talked about running shoes ten minutes ago!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "When someone says \"I swear my phone is listening to me!\" (Classic observational humor everyone with a smartphone instantly recognizes.)",
+        "ja": "「I swear my phone is listening to me!」と言われたときの返事（スマホを持っている人なら誰もが「わかる！」と笑ってしまう定番ネタです。）",
+        "ne": "\"I swear my phone is listening to me!\" भन्दा फर्काउने जवाफ (स्मार्टफोन चलाउने हरेकले तुरुन्तै बुझ्ने रमाइलो दैनिक अनुभव।)",
+        "zh": "当对方说“I swear my phone is listening to me!”时的回应（只要用手机的人都会秒懂并笑出声的经典日常幽默。）",
+        "ko": "\"I swear my phone is listening to me!\"라고 말을 걸어왔을 때의 대답 (스마트폰 쓰는 사람이라면 누구나 웃으며 공감하는 대표 유머예요.)"
+      },
+      "meaning": {
+        "en": "Joking about creepy targeted ads & extreme algorithms",
+        "ja": "だよね？！文字通り10分前にランニングシューズの話したばっかりじゃん！",
+        "ne": "हो नि?! हामीले ठ्याक्कै दस मिनेटअघि मात्र रनिङ जुत्ताको कुरा गरेका थियौँ!",
+        "zh": "可不是嘛？！咱俩明明十分钟前才刚聊过跑鞋！",
+        "ko": "그러니까?! 우리 진짜 딱 10분 전에 러닝화 얘기했잖아!"
+      },
+      "scene": "office-desk",
+      "seed": 141,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l115-st-5",
+      "en": "I watched one baking video and now my algorithm thinks I'm a pastry chef.",
+      "spokenText": "I watched one baking video and now my algorithm thinks I'm a pastry chef.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "When someone says \"I swear my phone is listening to me!\" (Classic observational humor everyone with a smartphone instantly recognizes.)",
+        "ja": "「I swear my phone is listening to me!」と言われたときの返事（スマホを持っている人なら誰もが「わかる！」と笑ってしまう定番ネタです。）",
+        "ne": "\"I swear my phone is listening to me!\" भन्दा फर्काउने जवाफ (स्मार्टफोन चलाउने हरेकले तुरुन्तै बुझ्ने रमाइलो दैनिक अनुभव।)",
+        "zh": "当对方说“I swear my phone is listening to me!”时的回应（只要用手机的人都会秒懂并笑出声的经典日常幽默。）",
+        "ko": "\"I swear my phone is listening to me!\"라고 말을 걸어왔을 때의 대답 (스마트폰 쓰는 사람이라면 누구나 웃으며 공감하는 대표 유머예요.)"
+      },
+      "meaning": {
+        "en": "Joking about creepy targeted ads & extreme algorithms",
+        "ja": "お菓子作りの動画を1本見たら、アルゴリズムにパティシエだと勘違いされたみたい。",
+        "ne": "बेकिङको एउटा भिडियो के हेरेको थिएँ, मेरो एल्गोरिदमले त मलाई पेस्ट्री सेफ नै ठान्न थाल्यो।",
+        "zh": "我就看了一条烘焙视频，现在我的算法以为我是专业甜点师了。",
+        "ko": "베이킹 영상 딱 하나 봤더니 이제 내 알고리즘은 내가 파티시에인 줄 알아."
+      },
+      "scene": "office-desk",
+      "seed": 142,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l115-st-10",
+      "en": "It's wild how much data random apps ask for.",
+      "spokenText": "It's wild how much data random apps ask for.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I turned off tracking on almost all my apps.",
+        "spokenText": "I turned off tracking on almost all my apps."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "Chatting casually about app tracking, cookies & data privacy - Shows everyday digital hygiene without sounding paranoid or overly technical.",
+        "ja": "アプリの追跡オフやCookie拒否など気軽なプライバシー対策を話す（神経質になりすぎず、普段のちょっとした設定習慣としてさらっと話せます。）",
+        "ne": "एप ट्र्याकिङ र कुकिज बन्द गर्ने सामान्य गोपनीयता गफ गर्दा (अति आत्तिए जस्तो नदेखाई सामान्य डिजिटल सचेतनाका रूपमा कुरा गर्न सकिन्छ।)",
+        "zh": "轻松聊关掉应用跟踪、拒绝 Cookies 与隐私设置（展现日常隐私意识，又不会显得神经过敏或满口术语。）",
+        "ko": "앱 추적 끄기와 쿠키 거부 등 가벼운 프라이버시 관리 이야기하기 (너무 예민해 보이지 않으면서 자연스럽게 일상 속 보안 습관을 나눌 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Chatting casually about app tracking, cookies & data privacy",
+        "ja": "ちょっとした普通のアプリが求めてくるデータ量って、すごいよね。",
+        "ne": "सामान्य एपहरूले पनि कति धेरै डेटा माग्छन् भन्या, अचम्मै लाग्छ।",
+        "zh": "随便一个什么小软件都要索取那么多数据，真是离谱。",
+        "ko": "별것 아닌 앱들도 요구하는 데이터 양이 어마어마하더라."
+      },
+      "scene": "office-desk",
+      "seed": 143,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-st-9",
+      "en": "I turned off tracking on almost all my apps.",
+      "spokenText": "I turned off tracking on almost all my apps.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "When someone says \"It's wild how much data random apps ask for.\" (Shows everyday digital hygiene without sounding paranoid or overly technical.)",
+        "ja": "「It's wild how much data random apps ask for.」と言われたときの返事（神経質になりすぎず、普段のちょっとした設定習慣としてさらっと話せます。）",
+        "ne": "\"It's wild how much data random apps ask for.\" भन्दा फर्काउने जवाफ (अति आत्तिए जस्तो नदेखाई सामान्य डिजिटल सचेतनाका रूपमा कुरा गर्न सकिन्छ।)",
+        "zh": "当对方说“It's wild how much data random apps ask for.”时的回应（展现日常隐私意识，又不会显得神经过敏或满口术语。）",
+        "ko": "\"It's wild how much data random apps ask for.\"라고 말을 걸어왔을 때의 대답 (너무 예민해 보이지 않으면서 자연스럽게 일상 속 보안 습관을 나눌 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Chatting casually about app tracking, cookies & data privacy",
+        "ja": "アプリのトラッキング許可は、ほぼ全部オフにしたよ。",
+        "ne": "मैले त लगभग सबै एपमा ट्र्याकिङ अफ गरिदिएको छु।",
+        "zh": "我把手机里几乎所有软件的跟踪权限都关掉了。",
+        "ko": "난 거의 모든 앱에서 추적 허용을 다 꺼 놨어."
+      },
+      "scene": "office-desk",
+      "seed": 144,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-r-5",
+      "en": "Same, I reject cookies and lock down my data privacy settings too.",
+      "spokenText": "Same, I reject cookies and lock down my data privacy settings too.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "When someone says \"It's wild how much data random apps ask for.\" (Shows everyday digital hygiene without sounding paranoid or overly technical.)",
+        "ja": "「It's wild how much data random apps ask for.」と言われたときの返事（神経質になりすぎず、普段のちょっとした設定習慣としてさらっと話せます。）",
+        "ne": "\"It's wild how much data random apps ask for.\" भन्दा फर्काउने जवाफ (अति आत्तिए जस्तो नदेखाई सामान्य डिजिटल सचेतनाका रूपमा कुरा गर्न सकिन्छ।)",
+        "zh": "当对方说“It's wild how much data random apps ask for.”时的回应（展现日常隐私意识，又不会显得神经过敏或满口术语。）",
+        "ko": "\"It's wild how much data random apps ask for.\"라고 말을 걸어왔을 때의 대답 (너무 예민해 보이지 않으면서 자연스럽게 일상 속 보안 습관을 나눌 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Chatting casually about app tracking, cookies & data privacy",
+        "ja": "同じ！私もCookieは拒否して、データプライバシー設定もきっちり閉じてるよ。",
+        "ne": "मेरो नि त्यही हो, म पनि कुकिज अस्वीकार गर्छु र डेटा गोपनीयता सेटिङ कडा राख्छु।",
+        "zh": "我也是，我都点拒绝 Cookies，顺便把隐私权限全都收紧了。",
+        "ko": "나도 그래, 쿠키도 다 거부하고 데이터 프라이버시 설정도 꽉 잠가 뒀어."
+      },
+      "scene": "office-desk",
+      "seed": 145,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-st-ex-6",
+      "en": "Do you share your live phone location with friends?",
+      "spokenText": "Do you share your live phone location with friends?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Just with my roommate and sister when I'm heading home late.",
+        "spokenText": "Just with my roommate and sister when I'm heading home late."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "Talking about sharing live phone location with close people",
+        "ja": "リアルタイムの位置情報を誰と共有しているか話す",
+        "ne": "नजिकका साथी वा परिवारसँग लाइभ लोकेसन सेयर गर्ने कुरा गर्दा",
+        "zh": "聊聊跟亲友共享手机实时位置的习惯",
+        "ko": "실시간 위치 공유를 누구와 해 두는지 이야기하기"
+      },
+      "meaning": {
+        "en": "Talking about sharing live phone location with close people",
+        "ja": "友達とスマホのリアルタイム位置情報って共有してる？",
+        "ne": "तिमी साथीहरूसँग फोनको लाइभ लोकेसन सेयर गर्छौ?",
+        "zh": "你会和朋友共享手机实时位置吗？",
+        "ko": "친구들이랑 휴대폰 실시간 위치 공유 켜 둬?"
+      },
+      "scene": "office-desk",
+      "seed": 146,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-st-ex-7",
+      "en": "Just with my roommate and sister when I'm heading home late.",
+      "spokenText": "Just with my roommate and sister when I'm heading home late.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you share your live phone location with friends?\" (Talking about sharing live phone location with close people)",
+        "ja": "「Do you share your live phone location with friends?」と言われたときの返事（リアルタイムの位置情報を誰と共有しているか話す）",
+        "ne": "\"Do you share your live phone location with friends?\" भन्दा फर्काउने जवाफ (नजिकका साथी वा परिवारसँग लाइभ लोकेसन सेयर गर्ने कुरा गर्दा)",
+        "zh": "当对方说“Do you share your live phone location with friends?”时的回应（聊聊跟亲友共享手机实时位置的习惯）",
+        "ko": "\"Do you share your live phone location with friends?\"라고 말을 걸어왔을 때의 대답 (실시간 위치 공유를 누구와 해 두는지 이야기하기)"
+      },
+      "meaning": {
+        "en": "Talking about sharing live phone location with close people",
+        "ja": "夜遅く帰るときだけ、ルームメイトと姉に共有してるよ。",
+        "ne": "राति ढिलो घर फर्किँदा मेरो रुममेट र दिदीसँग मात्र सेयर गर्छु।",
+        "zh": "只有很晚回家的时候，才会跟室友和姐姐开一下。",
+        "ko": "밤늦게 집에 갈 때만 룸메이트랑 언니한테 켜 놔."
+      },
+      "scene": "office-desk",
+      "seed": 147,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-r-6",
+      "en": "Only for road trips or late nights - otherwise I leave it off.",
+      "spokenText": "Only for road trips or late nights, otherwise I leave it off.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you share your live phone location with friends?\" (Talking about sharing live phone location with close people)",
+        "ja": "「Do you share your live phone location with friends?」と言われたときの返事（リアルタイムの位置情報を誰と共有しているか話す）",
+        "ne": "\"Do you share your live phone location with friends?\" भन्दा फर्काउने जवाफ (नजिकका साथी वा परिवारसँग लाइभ लोकेसन सेयर गर्ने कुरा गर्दा)",
+        "zh": "当对方说“Do you share your live phone location with friends?”时的回应（聊聊跟亲友共享手机实时位置的习惯）",
+        "ko": "\"Do you share your live phone location with friends?\"라고 말을 걸어왔을 때의 대답 (실시간 위치 공유를 누구와 해 두는지 이야기하기)"
+      },
+      "meaning": {
+        "en": "Talking about sharing live phone location with close people",
+        "ja": "ドライブ旅行とか夜遅いときだけだね。普段はオフにしてるよ。",
+        "ne": "लामो यात्रा वा राति अबेर हुँदा मात्र हो - नत्र त अफ नै राख्छु।",
+        "zh": "只有自驾游或走夜路才开一下，平时我都关着。",
+        "ko": "장거리 여행이나 늦은 밤 귀가할 때만 켜고 평소엔 꺼 둬."
+      },
+      "scene": "office-desk",
+      "seed": 148,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-st-ex-8",
+      "en": "I turned on multi-factor authentication on all my accounts.",
+      "spokenText": "I turned on multi-factor authentication on all my accounts.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Smart move, especially with all those sketchy text links lately.",
+        "spokenText": "Smart move, especially with all those sketchy text links lately."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "Locking down logins & avoiding sketchy links",
+        "ja": "多要素認証や怪しいリンク対策について話す",
+        "ne": "लग-इन सुरक्षित राख्ने र शंकास्पद लिङ्कबाट जोगिने कुरा गर्दा",
+        "zh": "聊开启多重身份验证与防范陌生链接",
+        "ko": "다중 인증 설정과 수상한 링크 조심하기"
+      },
+      "meaning": {
+        "en": "Locking down logins & avoiding sketchy links",
+        "ja": "自分のアカウントは全部、多要素認証をオンにしたよ。",
+        "ne": "मैले त आफ्ना सबै अकाउन्टमा मल्टि-फ्याक्टर अथेन्टिकेसन अन गरेको छु।",
+        "zh": "我把所有账号都开了多重身份验证。",
+        "ko": "난 내 계정에 전부 다중 인증을 켜 놨어."
+      },
+      "scene": "office-desk",
+      "seed": 149,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-r-7",
+      "en": "Smart move, especially with all those sketchy text links lately.",
+      "spokenText": "Smart move, especially with all those sketchy text links lately.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "When someone says \"I turned on multi-factor authentication on all my accounts.\" (Locking down logins & avoiding sketchy links)",
+        "ja": "「I turned on multi-factor authentication on all my accounts.」と言われたときの返事（多要素認証や怪しいリンク対策について話す）",
+        "ne": "\"I turned on multi-factor authentication on all my accounts.\" भन्दा फर्काउने जवाफ (लग-इन सुरक्षित राख्ने र शंकास्पद लिङ्कबाट जोगिने कुरा गर्दा)",
+        "zh": "当对方说“I turned on multi-factor authentication on all my accounts.”时的回应（聊开启多重身份验证与防范陌生链接）",
+        "ko": "\"I turned on multi-factor authentication on all my accounts.\"라고 말을 걸어왔을 때의 대답 (다중 인증 설정과 수상한 링크 조심하기)"
+      },
+      "meaning": {
+        "en": "Locking down logins & avoiding sketchy links",
+        "ja": "それ賢いね！最近ほんと怪しいSMSリンクが多いもんね。",
+        "ne": "एकदम बाठो काम गऱ्यौ, झन् आजकल त शंकास्पद म्यासेज लिङ्क कति आउँछन् कति।",
+        "zh": "干得漂亮，尤其是最近莫名其妙的诈骗短信链接太多了。",
+        "ko": "잘했네, 특히 요즘 수상한 문자 링크가 너무 많이 오잖아."
+      },
+      "scene": "office-desk",
+      "seed": 150,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l115-r-8",
+      "en": "Same, it takes two seconds and saves so much stress.",
+      "spokenText": "Same, it takes two seconds and saves so much stress.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Algorithms & Privacy",
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
+      },
+      "contextCue": {
+        "en": "When someone says \"I turned on multi-factor authentication on all my accounts.\" (Locking down logins & avoiding sketchy links)",
+        "ja": "「I turned on multi-factor authentication on all my accounts.」と言われたときの返事（多要素認証や怪しいリンク対策について話す）",
+        "ne": "\"I turned on multi-factor authentication on all my accounts.\" भन्दा फर्काउने जवाफ (लग-इन सुरक्षित राख्ने र शंकास्पद लिङ्कबाट जोगिने कुरा गर्दा)",
+        "zh": "当对方说“I turned on multi-factor authentication on all my accounts.”时的回应（聊开启多重身份验证与防范陌生链接）",
+        "ko": "\"I turned on multi-factor authentication on all my accounts.\"라고 말을 걸어왔을 때의 대답 (다중 인증 설정과 수상한 링크 조심하기)"
+      },
+      "meaning": {
+        "en": "Locking down logins & avoiding sketchy links",
+        "ja": "私も！2秒で済むのに、そのぶん安心感がぜんぜん違うよね。",
+        "ne": "मैले नि त्यही गरेको छु, दुई सेकेन्ड लाग्छ अनि तनाव घट्छ।",
+        "zh": "我也是，也就两秒钟的事，能省掉好多麻烦。",
+        "ko": "나도 해 뒀어, 2초밖에 안 걸리는데 마음은 훨씬 놓이더라."
+      },
+      "scene": "office-desk",
+      "seed": 151,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l115-q1",
+      "prompt": {
+        "en": "Over coffee, a friend asks, \"Do you guys use AI much at work?\" Based on the lesson Note, which reply sounds practical and natural in everyday conversation?",
+        "ja": "コーヒーを飲みながら友だちに「職場でAIって結構使ってる？」と聞かれました。レッスンのNoteを踏まえ、日常会話として実用的で自然な返事はどれですか？",
+        "ne": "कफी पिउँदा साथीले सोध्छ, \"Do you guys use AI much at work?\" पाठको Note अनुसार व्यावहारिक र स्वाभाविक सुनिने जवाफ कुन हो?",
+        "zh": "喝咖啡时朋友问：“你们平时工作用 AI 多吗？” 根据本课 Note，哪句回答既务实又符合日常口语？",
+        "ko": "커피를 마시며 친구가 \"회사에서 AI 많이 써?\"라고 묻습니다. 레슨 Note에 비추어 일상 대화에서 가장 실용적이고 자연스럽게 들리는 답은 무엇인가요?"
+      },
+      "options": [
+        "We deploy transformer inference pipelines across neural weights.",
+        "AI executes 100 percent of my employment without human review.",
+        "It's great for brainstorming, though you still have to double-check everything.",
+        "I share my live phone location with the office algorithm."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Pairing a practical time-saver with healthy caution (\"you still have to double-check everything\") sounds smart and jargon-free.",
+        "ja": "専門用語を並べるのではなく、便利な点と **you still have to double-check everything** という慎重さをセットで話すのが自然です。",
+        "ne": "प्राविधिक शब्दको सट्टा फाइदा र \"you still have to double-check everything\" जस्तो सतर्कता जोडेर बोल्दा कुराकानी परिपक्व सुनिन्छ।",
+        "zh": "把实用便利和理性复核（“you still have to double-check everything”）结合起来说，既聪明又不掉书袋。",
+        "ko": "어려운 기술 용어 대신 실용적인 장점과 \"you still have to double-check everything\"이라는 주의점을 함께 말하면 훨씬 자연스럽고 스마트하게 들려요."
+      }
+    },
+    {
+      "id": "l115-q2",
+      "prompt": {
+        "en": "Ten minutes after you and your roommate chat about camping tents, your roommate gasps, \"I swear my phone is listening to me - I just got an ad for tents!\" How do you join the joke?",
+        "ja": "ルームメイトとキャンプ用テントの話をした10分後、相手が「絶対スマホが聞いてるって、今テントの広告が出た！」と驚いています。楽しく乗っかる一言はどれですか？",
+        "ne": "रुममेटसँग टेन्टबारे कुरा गरेको १० मिनेटमै उसले अचम्म मान्दै भन्छ, \"I swear my phone is listening to me - I just got an ad for tents!\" ठट्टामा साथ दिँदै के भन्नुहुन्छ?",
+        "zh": "你和室友刚聊完露营帐篷十分钟，室友惊呼：“我发誓手机在偷听我说话，刚就刷到帐篷广告了！” 你怎么顺着一起调侃？",
+        "ko": "룸메이트와 캠핑 텐트 이야기를 한 지 10분 만에 룸메이트가 \"내 폰이 엿듣나 봐, 방금 텐트 광고 떴어!\"라고 놀랍니다. 농담에 맞장구치는 말은 무엇인가요?"
+      },
+      "options": [
+        "Right?! These targeted ads are getting way too specific.",
+        "Look at the hands in the background of the tent.",
+        "Mostly for summarizing messy notes and rough outlines.",
+        "Your microphone hardware is owned by tent companies."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Right?! These targeted ads are getting way too specific\" matches the playful everyday humor around hyper-accurate ads.",
+        "ja": "**targeted ads**（ターゲティング広告）を使って「ほんとピンポイントすぎるよね！」と笑って共感する定番の返しです。",
+        "ne": "\"Right?! These targeted ads are getting way too specific.\" ले सटीक विज्ञापनमाथिको रमाइलो ठट्टालाई स्वाभाविक रूपमा अघि बढाउँछ।",
+        "zh": "“Right?! These targeted ads are getting way too specific.” 用轻松共鸣接住关于精准推送广告的玩笑。",
+        "ko": "\"Right?! These targeted ads are getting way too specific.\"이라고 맞장구치면 소름 돋는 맞춤형 광고 농담을 유쾌하게 이어 갈 수 있어요."
+      }
+    },
+    {
+      "id": "l115-q3",
+      "prompt": {
+        "en": "Someone mentions using AI to write an apology text to a close friend, and you feel personal relationships shouldn't be automated. How do you express your boundary naturally?",
+        "ja": "親しい友だちへの謝罪メッセージをAIに書かせたと聞き、「個人的なやり取りは人間が書くべきだ」という自分の線引きを自然に伝えたいとき、何と言いますか？",
+        "ne": "कसैले मिल्ने साथीलाई पठाउने माफीको म्यासेज पनि AI बाट लेखाएको कुरा गर्दा व्यक्तिगत सम्बन्धका सन्देश मान्छे आफैँले लेख्नुपर्छ भन्ने आफ्नो सीमा कसरी राख्नुहुन्छ?",
+        "zh": "有人提到用 AI 给好朋友写道歉消息，你觉得私人感情不该交给机器代写。你怎么自然表达自己的底线？",
+        "ko": "누군가 친한 친구에게 보낼 사과 문자를 AI로 썼다고 말할 때, 개인적인 마음은 사람이 직접 써야 한다는 내 기준선을 어떻게 표현할까요?"
+      },
+      "options": [
+        "It saves me twenty minutes on rough drafts.",
+        "Just with my roommate and sister when I'm heading home late.",
+        "I watched one baking video and now I'm a chef.",
+        "That's where I draw the line - personal messages should stay human."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"That's where I draw the line\" states a personal limit clearly without lecturing the other person.",
+        "ja": "**That's where I draw the line**（そこは私の中で一線を引いている）は、相手を攻撃せずに自分のポリシーを伝える便利な表現です。",
+        "ne": "\"That's where I draw the line\" ले अरूलाई उपदेश नदिई आफ्नो व्यक्तिगत सीमा स्पष्ट पार्छ।",
+        "zh": "“That's where I draw the line” 清楚表明自己的个人底线，同时不会显得在教训对方。",
+        "ko": "\"That's where I draw the line\"은 상대를 가르치려 들지 않으면서 내 기준선을 깔끔하게 밝히는 표현이에요."
+      }
+    },
+    {
+      "id": "l115-q4",
+      "prompt": {
+        "en": "You clicked on a single cake-decorating clip yesterday, and today your entire feed is full of frosting and croissants. How do you joke about it?",
+        "ja": "昨日ケーキのデコレーション動画を1本だけ見たところ、今日はフィード中がケーキとクロワッサンだらけになりました。ユーモアたっぷりにどう表現しますか？",
+        "ne": "हिजो केक सजाउने एउटा क्लिप के हेर्नुभएको थियो, आज त पूरै फिड केक र बेकरीले भरियो। यसबारे रमाइलो ठट्टा कसरी गर्नुहुन्छ?",
+        "zh": "你昨天只点开看了一条裱花视频，结果今天整个首页全是奶油蛋糕和羊角包。你怎么幽默吐槽？",
+        "ko": "어제 케이크 데코 영상을 딱 하나 클릭했더니 오늘 피드 전체가 빵과 케이크로 도배됐습니다. 어떻게 유머러스하게 말할까요?"
+      },
+      "options": [
+        "You have to verify facts so cakes don't make stuff up.",
+        "I watched one baking video and now my algorithm thinks I'm a pastry chef.",
+        "I turned off tracking on almost all my ovens.",
+        "Do you guys use AI much at the bakery?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Now my algorithm thinks I'm a...\" is a favorite everyday joke format for sudden feed takeovers.",
+        "ja": "**now my algorithm thinks I'm a...**（アルゴリズムに〜だと勘違いされた）は、フィードが1つのジャンルに染まったときの鉄板ジョークです。",
+        "ne": "\"now my algorithm thinks I'm a...\" फिड एउटै विषयले भरिँदा गरिने निकै रमाइलो र प्रचलित ठट्टा हो।",
+        "zh": "“now my algorithm thinks I'm a...” 是吐槽首页突然被同一类内容刷屏最经典的幽默句式。",
+        "ko": "\"now my algorithm thinks I'm a...\"는 피드가 한 가지 주제로 도배됐을 때 쓰는 단골 유머 패턴이에요."
+      }
+    },
+    {
+      "id": "l115-q5",
+      "prompt": {
+        "en": "A friend shows you an ultra-glossy street photo online and asks, \"Wait, is this photo real or AI-generated?\" You notice six fingers on someone in the crowd. What do you say?",
+        "ja": "友だちがネット上の妙にツルツルした街角写真を見せて「これ本物？それともAI生成？」と聞いてきました。背景の人の指が不自然なのに気づいたとき、何と言いますか？",
+        "ne": "साथीले अति चिटिक्क देखिने फोटो देखाउँदै सोध्छ, \"Wait, is this photo real or AI-generated?\" पछाडि भीडमा कसैको औँला अमिल्दो देख्दा के भन्नुहुन्छ?",
+        "zh": "朋友给你看一张精致过头的街拍图问：“这是真的还是 AI 生成的？” 你发现背景人群里有人长了六根手指，怎么说？",
+        "ko": "친구가 유난히 매끈한 거리 사진을 보여 주며 \"이거 진짜야, AI 생성이야?\"라고 묻습니다. 배경 속 사람 손가락이 이상한 걸 발견했을 때 뭐라고 답할까요?"
+      },
+      "options": [
+        "You can tell right away when a reply was written by a bot.",
+        "Do you share your live phone location with friends?",
+        "Look at the hands in the background - definitely AI-generated.",
+        "It's wild how much data random apps ask for."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Pointing out a concrete visual clue and calling it \"AI-generated\" is the natural everyday way to answer.",
+        "ja": "背景の手など具体的な違和感を示して **definitely AI-generated** と答えるのが自然な日常表現です。",
+        "ne": "पछाडिको हातजस्तो स्पष्ट संकेत देखाउँदै **definitely AI-generated** भन्नु एकदम स्वाभाविक जवाफ हो।",
+        "zh": "指出背景里的手部细节并用 “definitely AI-generated” 下结论，非常自然地道。",
+        "ko": "배경 속 손 모양 같은 구체적인 단서를 짚으며 \"definitely AI-generated\"라고 답하는 것이 가장 자연스러워요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 114,
+    "title": "Social Media Etiquette, Photo Consent & Doomscrolling",
+    "localizedTitle": {
+      "en": "Social Media Etiquette, Photo Consent & Doomscrolling",
+      "ja": "SNSのマナー・写真投稿の確認と夜更かしスクロール",
+      "ne": "सोसल मिडिया शिष्टाचार, फोटो हाल्नुअघिको अनुमति र डुमस्क्रोलिङ",
+      "zh": "社交软件礼仪、发照片先问一声与熬夜刷屏",
+      "ko": "소셜 미디어 매너, 사진 업로드 동의와 밤샘 스크롤링"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 116,
+    "title": "Podcast Facts, Brain Habits & Wellness Trends",
+    "localizedTitle": {
+      "en": "Podcast Facts, Brain Habits & Wellness Trends",
+      "ja": "ポッドキャストの小ネタ・脳のクセ・ウェルネスの流行",
+      "ne": "पोडकास्टका रोचक कुरा, दिमागका बानी र वेलनेस ट्रेन्ड",
+      "zh": "播客冷知识、大脑习惯与养生潮流",
+      "ko": "팟캐스트 상식, 뇌 습관과 웰니스 트렌드"
+    }
+  }
+}

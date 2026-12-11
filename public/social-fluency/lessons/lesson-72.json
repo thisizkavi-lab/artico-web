@@ -1,0 +1,2828 @@
+{
+  "lessonNumber": 72,
+  "slug": "official-forms-dmv-counters-and-status-documents",
+  "title": "Official Forms, DMV Counters & Status Documents",
+  "localizedTitle": {
+    "en": "Official Forms, DMV Counters & Status Documents",
+    "ja": "公的書類・DMV窓口・滞在ステータス書類の手続き",
+    "ne": "सरकारी फारम, DMV काउन्टर र स्टाटस सम्बन्धी कागजातहरू",
+    "zh": "官方表格、车管所（DMV）窗口与身份证明文件",
+    "ko": "공식 서류, DMV 창구와 체류 신분 서류 처리하기"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "H",
+  "subunitTitle": "IDs, DMV, Phone Trees & Practical Messages",
+  "localizedSubunitTitle": {
+    "en": "IDs, DMV, Phone Trees & Practical Messages",
+    "ja": "公的窓口・自動音声電話・実用メールとチャット",
+    "ne": "सरकारी फारम, फोन सेवा र कामकाजी इमेल",
+    "zh": "证件柜台、客服电话语音与简明事务邮件",
+    "ko": "신분증 창구 · 고객센터 전화 · 실용 이메일과 채팅"
+  },
+  "goal": {
+    "en": "State MM/DD/YYYY birthdays and ID digits clearly, present printed REAL ID address proofs or visa documents, and catch typos on screen before printing.",
+    "ja": "月／日／年の生年月日やID番号をはっきり伝え、印刷したREAL ID用の住所証明やビザ書類を提示し、印刷前に画面上のスペルミスを指摘できるようになる。",
+    "ne": "महिना/गते/साल ढाँचाको जन्ममिति र आईडी अंक प्रस्ट भन्न, REAL ID को लागि छापिएको ठेगाना प्रमाण वा भिसा कागजात बुझाउन, अनि कार्ड छापिनुअघि स्क्रिनमै गल्ती सच्याउन सिक्ने।",
+    "zh": "清晰报出月/日/年格式的生日与证件尾号，出示纸质版 REAL ID 住址证明或签证文件，并在制卡前及时纠正屏幕上的拼写错误。",
+    "ko": "월/일/년 순서의 생년월일과 번호를 또렷이 말하고, 출력한 REAL ID 주소 증빙이나 비자 서류를 제시하며, 발급 전 화면에서 오타를 바로잡을 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Counter clerks at the DMV, HR desks, and campus international offices process hundreds of people a day and ask for dates, digits, and address proofs at top speed. Having your spoken MM/DD/YYYY birthday, last four of your Social, and physical printouts ready keeps you from losing your spot in line.",
+        "ja": "DMV（車両管理局）、人事窓口、大学の留学生オフィスでは毎日何百人も対応するため、日付や番号、住所証明の確認がかなりのスピードで進みます。月／日／年の生年月日、社会保障番号（SSN）の下4桁、そして紙に印刷した証明書類をすぐ出せるようにしておけば、せっかく並んだ順番を無駄にせずに済みます。",
+        "ne": "DMV, HR डेस्क र युनिभर्सिटीका अफिसहरूमा दिनहुँ सयौँ मानिसको काम हुने भएकाले कर्मचारीले मिति, नम्बर र ठेगानाको प्रमाण फटाफट माग्छन्। जन्ममिति (महिना/गते/साल), सोसल सेक्युरिटीको अन्तिम चार अंक र कागजमा प्रिन्ट गरिएका प्रमाण तयारी राख्दा लाइनको पालो गुम्दैन।",
+        "zh": "车管所（DMV）、公司人事窗口和学校国际生办公室每天要接待几百人，工作人员核对日期、数字和住址证明的语速非常快。提前准备好月/日/年格式的口头生日、社安号后四位以及纸质打印件，才不会白排一趟队。",
+        "ko": "DMV, 인사팀 데스크, 대학 국제처 창구에서는 하루에 수백 명을 처리하기 때문에 날짜와 번호, 주소 증빙을 아주 빠르게 확인해요. 월/일/년 생년월일과 소셜 번호 뒷자리 네 개, 그리고 종이로 출력한 증빙 서류를 미리 준비해 두면 줄 서서 기다린 순서를 놓치지 않을 수 있습니다."
+      }
+    ],
+    "scene": "bank-post-desk",
+    "sceneFraming": "spot",
+    "seed": 72
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "IDs, Proofs & DMV Counter Words",
+        "ja": "身分証・証明書類・DMV窓口ワード",
+        "ne": "परिचयपत्र, प्रमाण र DMV शब्दहरू",
+        "zh": "证件、证明与车管所窗口词",
+        "ko": "신분증 · 증빙 서류 · DMV 단어"
+      },
+      "shortTitle": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "lead": {
+        "en": "Review official ID types, address proof words, and DMV counter terms before your appointment.",
+        "ja": "窓口へ行く前に、公的IDの種類や居住証明の呼び方、DMVでよく聞く単語を確認しましょう。",
+        "ne": "अपोइन्टमेन्टमा जानुअघि आधिकारिक परिचयपत्र, ठेगाना प्रमाण र DMV का शब्दहरू एकछिन हेरौँ।",
+        "zh": "去办事窗口前，先熟悉各类官方证件、住址证明和车管所常用词汇。",
+        "ko": "창구에 가기 전에 공식 신분증 종류, 거주 증빙 표현, DMV 기본 용어를 먼저 익혀 보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "bank-post-desk",
+      "phraseSceneCaption": {
+        "en": "Key ID, residency proof, and DMV counter terms before stepping up to an official window.",
+        "ja": "DMVや公的窓口に並ぶ前に知っておきたい、身分証・住所証明・手続きの基本ワードです。",
+        "ne": "DMV र सरकारी काउन्टरको लाइनमा बस्नुअघि जान्नुपर्ने परिचयपत्र र फारमका मुख्य शब्दहरू।",
+        "zh": "去车管所（DMV）或官方窗口排队前最常听到的证件与手续核心词。",
+        "ko": "DMV나 관공서 창구 앞에 서기 전에 꼭 알아두어야 할 신분증·서류 핵심 단어예요."
+      },
+      "phraseSeed": 721,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l72-vocab-prep",
+          "title": {
+            "en": "IDs, Proofs & DMV Counter Words",
+            "ja": "身分証・証明書類・DMV窓口ワード",
+            "ne": "परिचयपत्र, प्रमाण र DMV शब्दहरू",
+            "zh": "证件、证明与车管所窗口词",
+            "ko": "신분증 · 증빙 서류 · DMV 단어"
+          },
+          "topicSlug": "pharmacy-safety",
+          "groups": [
+            {
+              "id": "l72-vp-g1",
+              "title": {
+                "en": "Official IDs & Proofs",
+                "ja": "公的ID・証明書類",
+                "ne": "आधिकारिक परिचयपत्र र प्रमाण",
+                "zh": "官方证件与证明文件",
+                "ko": "공식 신분증 · 증빙 서류"
+              },
+              "items": [
+                {
+                  "id": "l72-vc-1",
+                  "en": "REAL ID",
+                  "spokenText": "REAL I D",
+                  "shortGloss": {
+                    "ja": "星付き連邦基準ID",
+                    "ne": "स्टार चिन्ह REAL ID",
+                    "zh": "联邦合规星标证件",
+                    "ko": "별표 연방 기준 ID"
+                  },
+                  "meaning": {
+                    "en": "a federally compliant driver's license or state ID (with a star) accepted for domestic flights",
+                    "ja": "国内線フライトの搭乗にも使える星マーク付きの連邦基準準拠免許証・州ID",
+                    "ne": "आन्तरिक हवाई उडानमा समेत चल्ने तारा चिन्ह भएको आधिकारिक लाइसेन्स वा स्टेट आईडी",
+                    "zh": "右上角带星标、可用于搭乘国内航班的联邦合规驾照或州身份证",
+                    "ko": "별표가 표시되어 국내선 항공기 탑승에도 인정되는 연방 기준 운전면허증·주 신분증"
+                  },
+                  "example": "Bring two address proofs for a REAL ID.",
+                  "exampleSpokenText": "Bring two address proofs for a REAL ID.",
+                  "exampleUnderline": "REAL ID"
+                },
+                {
+                  "id": "l72-vc-4",
+                  "en": "non-driver state ID",
+                  "spokenText": "non-driver state I D",
+                  "shortGloss": {
+                    "ja": "非運転者用州ID",
+                    "ne": "नन-ड्राइभर स्टेट आईडी",
+                    "zh": "非驾驶州身份证",
+                    "ko": "비운전자용 주 신분증"
+                  },
+                  "meaning": {
+                    "en": "an official DMV photo ID card for people who don't drive",
+                    "ja": "運転しない人向けにDMVが発行する公式の写真付き州IDカード",
+                    "ne": "गाडी नचलाउनेहरूका लागि DMV ले जारी गर्ने फोटोसहितको आधिकारिक परिचयपत्र",
+                    "zh": "由车管所（DMV）为不开车人士签发的官方带照片身份证",
+                    "ko": "운전하지 않는 사람을 위해 DMV에서 발급하는 사진 부착 공식 신분증"
+                  },
+                  "example": "A non-driver state ID works at banks and airports.",
+                  "exampleSpokenText": "A non-driver state ID works at banks and airports.",
+                  "exampleUnderline": "non-driver state ID"
+                },
+                {
+                  "id": "l72-vp-3",
+                  "en": "passport",
+                  "spokenText": "passport",
+                  "shortGloss": {
+                    "ja": "パスポート",
+                    "ne": "पासपोर्ट",
+                    "zh": "护照",
+                    "ko": "여권"
+                  },
+                  "meaning": {
+                    "en": "your government-issued travel and primary identity booklet",
+                    "ja": "身分証明や出入国手続きで最初に求められるパスポート",
+                    "ne": "सरकारद्वारा जारी यात्रा र मुख्य परिचयपत्र (पासपोर्ट)",
+                    "zh": "用于核实法定身份与出入境的官方护照",
+                    "ko": "신분 확인과 출입국 절차에 쓰이는 공식 여권"
+                  },
+                  "example": "Bring your passport and signed visa forms.",
+                  "exampleSpokenText": "Bring your passport and signed visa forms.",
+                  "exampleUnderline": "passport"
+                },
+                {
+                  "id": "l72-vc-2",
+                  "en": "proof of residency",
+                  "spokenText": "proof of residency",
+                  "shortGloss": {
+                    "ja": "居住証明",
+                    "ne": "बसोबासको प्रमाण",
+                    "zh": "居住地址证明",
+                    "ko": "거주 증빙 서류"
+                  },
+                  "meaning": {
+                    "en": "printed official mail or bill (like a lease or utility bill) showing your name and street address",
+                    "ja": "氏名と現住所が印字された紙の公的証明（賃貸契約書や公共料金明細など）",
+                    "ne": "तपाईंको नाम र हालको ठेगाना छापिएको भाडा सम्झौता वा बिजुलीको बिलजस्तो प्रमाण",
+                    "zh": "印有本人姓名和当前住址的纸质文件（如租房合同或水电账单）",
+                    "ko": "본인 이름과 현재 주소가 인쇄된 임대 계약서나 공과금 고지서 등의 증빙 서류"
+                  },
+                  "example": "A signed lease and electric bill count as proof of residency.",
+                  "exampleSpokenText": "A signed lease and electric bill count as proof of residency.",
+                  "exampleUnderline": "proof of residency"
+                },
+                {
+                  "id": "l72-vp-5",
+                  "en": "notarized",
+                  "spokenText": "notarized",
+                  "shortGloss": {
+                    "ja": "公証済みの",
+                    "ne": "नोटरी प्रमाणित",
+                    "zh": "经公证的",
+                    "ko": "공증된"
+                  },
+                  "meaning": {
+                    "en": "officially stamped and signed by a licensed notary public to verify a signature",
+                    "ja": "本人の署名であることを公証人が立ち会って証明・押印した状態",
+                    "ne": "हस्ताक्षर साँचो हो भनी आधिकारिक नोटरी पब्लिकबाट छाप र सही गरिएको",
+                    "zh": "由持牌公证员核验签名并盖章签字的正式公证状态",
+                    "ko": "공증인이 본인 서명임을 확인하고 공식 도장을 찍어 증명한 상태"
+                  },
+                  "example": "Does this consent letter need to be notarized?",
+                  "exampleSpokenText": "Does this consent letter need to be notarized?",
+                  "exampleUnderline": "notarized"
+                },
+                {
+                  "id": "l72-vc-5",
+                  "en": "I-94",
+                  "spokenText": "I ninety four",
+                  "shortGloss": {
+                    "ja": "出入国記録 I-94",
+                    "ne": "प्रवेश रेकर्ड I-94",
+                    "zh": "出入境记录 I-94",
+                    "ko": "출입국 기록 I-94"
+                  },
+                  "meaning": {
+                    "en": "official arrival and departure record showing your entry date and legal stay status",
+                    "ja": "入国日と滞在資格を証明する公式の出入国記録",
+                    "ne": "प्रवेश मिति र कानुनी बसाइको अवस्था देखाउने आधिकारिक प्रवेश-बहिर्गमन रेकर्ड",
+                    "zh": "记录入境日期与合法停留身份的官方出入境记录单",
+                    "ko": "입국 날짜와 합법 체류 자격을 증명하는 공식 출입국 기록서"
+                  },
+                  "usageNote": {
+                    "en": "Students also bring a signed I-20 form, and work-authorized grads show an EAD card.",
+                    "ja": "留学生は署名済みの I-20、就労許可を持つ人は EAD カードもあわせて提示します。",
+                    "ne": "विद्यार्थीले हस्ताक्षर भएको I-20 फारम पनि ल्याउँछन्, र काम गर्ने अनुमति पाएकाहरूले EAD कार्ड देखाउँछन्।",
+                    "zh": "留学生通常还需带上签字的 I-20 表格，持有工作许可的人则会出示 EAD 工卡。",
+                    "ko": "유학생은 서명된 I-20 서류를 함께 챙기고, 취업 허가를 받은 경우 EAD 카드를 제시해요."
+                  },
+                  "example": "Keep a fresh printout of your I-94.",
+                  "exampleSpokenText": "Keep a fresh printout of your I-94.",
+                  "exampleUnderline": "I-94"
+                }
+              ]
+            },
+            {
+              "id": "l72-vp-g2",
+              "title": {
+                "en": "DMV & Counters",
+                "ja": "DMV・窓口の手続き",
+                "ne": "DMV र काउन्टर शब्द",
+                "zh": "车管所与窗口用语",
+                "ko": "DMV · 창구 절차"
+              },
+              "items": [
+                {
+                  "id": "l72-vp-7",
+                  "en": "DMV",
+                  "spokenText": "D M V",
+                  "shortGloss": {
+                    "ja": "車両管理局",
+                    "ne": "DMV (यातायात कार्यालय)",
+                    "zh": "车管所",
+                    "ko": "차량국(DMV)"
+                  },
+                  "meaning": {
+                    "en": "Department of Motor Vehicles, the state office that handles driver's licenses, state IDs, and car titles",
+                    "ja": "運転免許証・州ID・車両登録などを扱う州の車両管理局",
+                    "ne": "ड्राइभिङ लाइसेन्स, स्टेट आईडी र गाडी दर्ता हेर्ने सरकारी कार्यालय",
+                    "zh": "办理驾照、非驾驶州身份证和车辆登记的州立机动车辆管理局",
+                    "ko": "운전면허증, 주 신분증, 차량 등록 업무를 처리하는 주정부 차량국"
+                  },
+                  "example": "Book a DMV appointment online before you go.",
+                  "exampleSpokenText": "Book a DMV appointment online before you go.",
+                  "exampleUnderline": "DMV"
+                },
+                {
+                  "id": "l72-vp-8",
+                  "en": "ticket number",
+                  "spokenText": "ticket number",
+                  "shortGloss": {
+                    "ja": "整理番号",
+                    "ne": "पालो नम्बर",
+                    "zh": "叫号凭条号",
+                    "ko": "대기 번호표"
+                  },
+                  "meaning": {
+                    "en": "the queue code printed or texted at check-in so you know when your window is called",
+                    "ja": "受付発券機やSMSで発行される、呼び出し用の順番番号",
+                    "ne": "चेक-इन गर्दा आउने वा प्रिन्ट हुने पालोको कोड नम्बर",
+                    "zh": "签到取号后叫号屏幕上显示的排队号码",
+                    "ko": "접수 시 발급받아 창구 호출을 기다리는 대기 순번"
+                  },
+                  "example": "Grab a ticket number at the kiosk and wait.",
+                  "exampleSpokenText": "Grab a ticket number at the kiosk and wait.",
+                  "exampleUnderline": "ticket number"
+                },
+                {
+                  "id": "l72-vp-9",
+                  "en": "registration",
+                  "spokenText": "registration",
+                  "shortGloss": {
+                    "ja": "車両登録",
+                    "ne": "गाडी दर्ता (नवीकरण)",
+                    "zh": "车辆登记",
+                    "ko": "차량 등록"
+                  },
+                  "meaning": {
+                    "en": "official state paperwork and sticker proving your car is legally registered to drive",
+                    "ja": "自動車を公道で走らせるための州の車両登録証および更新手続き",
+                    "ne": "गाडी कानुनी रूपमा दर्ता भएको प्रमाणपत्र र नवीकरण",
+                    "zh": "证明车辆合法注册上路的州登记证及年检续期",
+                    "ko": "차량이 주정부에 합법적으로 등록되었음을 증명하는 등록증과 갱신 절차"
+                  },
+                  "example": "I'm here to renew my car registration.",
+                  "exampleSpokenText": "I'm here to renew my car registration.",
+                  "exampleUnderline": "registration"
+                },
+                {
+                  "id": "l72-vp-10",
+                  "en": "written test",
+                  "spokenText": "written test",
+                  "shortGloss": {
+                    "ja": "筆記試験",
+                    "ne": "लिखित परीक्षा",
+                    "zh": "笔试(交规考试)",
+                    "ko": "필기시험"
+                  },
+                  "meaning": {
+                    "en": "the multiple-choice traffic rules exam on a DMV touchscreen before getting a permit or license",
+                    "ja": "仮免許や免許取得の前にDMVの端末で受ける交通ルールの筆記試験",
+                    "ne": "लाइसेन्स लिनुअघि ट्राफिक नियमको बारेमा कम्प्युटरमा दिइने लिखित जाँच",
+                    "zh": "考取驾照前在车管所触摸屏上进行的交通法规选择题考试",
+                    "ko": "면허 취득 전 DMV 단말기로 보는 도로교통법 객관식 필기시험"
+                  },
+                  "example": "You have to pass a short written test first.",
+                  "exampleSpokenText": "You have to pass a short written test first.",
+                  "exampleUnderline": "written test"
+                },
+                {
+                  "id": "l72-vp-11",
+                  "en": "fee waiver",
+                  "spokenText": "fee waiver",
+                  "shortGloss": {
+                    "ja": "手数料免除",
+                    "ne": "शुल्क छुट",
+                    "zh": "费用减免",
+                    "ko": "수수료 면제"
+                  },
+                  "meaning": {
+                    "en": "official approval allowing you to skip or reduce an application fee based on eligibility",
+                    "ja": "条件を満たす場合に申請手数料を免除・減額してもらえる制度",
+                    "ne": "पात्रता पुगेमा आवेदन शुल्क नलाग्ने वा छुट हुने स्वीकृति",
+                    "zh": "符合条件时申请免除或减免官方手续费的许可",
+                    "ko": "자격 요건을 충족할 때 신청 수수료를 면제받거나 감면받는 제도"
+                  },
+                  "example": "Can I check if I qualify for a fee waiver?",
+                  "exampleSpokenText": "Can I check if I qualify for a fee waiver?",
+                  "exampleUnderline": "fee waiver"
+                },
+                {
+                  "id": "l72-vp-12",
+                  "en": "form",
+                  "spokenText": "form",
+                  "shortGloss": {
+                    "ja": "申請用紙",
+                    "ne": "फारम",
+                    "zh": "申请表格",
+                    "ko": "신청서 양식"
+                  },
+                  "meaning": {
+                    "en": "the paper or digital application sheet where you fill in your legal details",
+                    "ja": "氏名・住所・生年月日などを記入する紙またはデジタルの申請書類",
+                    "ne": "नाम, ठेगाना र विवरण भरिने कागजी वा अनलाइन आवेदन पत्र",
+                    "zh": "填写个人法定信息的纸质或电子申请表格",
+                    "ko": "성명, 주소, 생년월일 등 인적 사항을 기입하는 종이 또는 전자 신청서"
+                  },
+                  "example": "Double-check every line on the form before signing.",
+                  "exampleSpokenText": "Double-check every line on the form before signing.",
+                  "exampleUnderline": "form"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "DMV Counters: REAL ID, State IDs & Residency Proof",
+        "ja": "DMV窓口：REAL ID・州ID申請と居住証明の提出",
+        "ne": "DMV काउन्टर: REAL ID, स्टेट आईडी र बसोबासको प्रमाण",
+        "zh": "车管所（DMV）窗口：办理 REAL ID、州身份证与居住证明",
+        "ko": "DMV 창구: REAL ID·주 신분증 신청과 거주 증빙 서류"
+      },
+      "shortTitle": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "lead": {
+        "en": "Answer your ticket number, apply for a REAL ID, non-driver state ID, or registration, hand over residency proofs, and catch screen typos fast.",
+        "ja": "整理番号で呼ばれたら手続きを伝え、REAL IDや州ID・車両登録を申請し、居住証明を出して画面上のミスをその場で直しましょう。",
+        "ne": "टिकट नम्बरमा गएर REAL ID, नन-ड्राइभर स्टेट आईडी वा दर्ताको काम गर्नुहोस्, बसोबास प्रमाण दिनुहोस् र स्क्रिनमै गल्ती सच्याउनुहोस्।",
+        "zh": "叫号后说明办理 REAL ID、非驾驶州身份证或车辆登记，递交纸质居住证明并当场纠正屏幕上的拼写错误。",
+        "ko": "호출 번호에 맞춰 창구에서 REAL ID·비운전자 신분증·차량 등록을 신청하고, 거주 증빙 제출과 화면 오타 수정을 해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "bank-post-desk",
+      "phraseSceneCaption": {
+        "en": "Handing over two printed proofs of residency at DMV Window 4 to upgrade to a REAL ID.",
+        "ja": "DMVの窓口で印刷した居住証明を2点提出し、REAL IDへの切り替えを進める場面です。",
+        "ne": "DMV झ्यालमा REAL ID बनाउन छापिएका दुईवटा बसोबास प्रमाणपत्र बुझाउँदै।",
+        "zh": "在车管所窗口递交两份纸质居住证明，升级办理带星标的 REAL ID。",
+        "ko": "DMV 창구에서 출력해 온 거주 증빙 서류 두 가지를 제출하며 REAL ID로 업그레이드하는 장면이에요."
+      },
+      "phraseSeed": 722,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l72-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l72-cl-1",
+              "situation": {
+                "en": "Checking in with your ticket number & stating what you need",
+                "ja": "整理番号で窓口に呼ばれ、REAL IDや州ID・車両登録などの用件を伝える",
+                "ne": "टिकट नम्बरमा बोलाइएपछि आफ्नो काम बताउँदा",
+                "zh": "叫号到窗口后说明要办的证件或车辆登记业务",
+                "ko": "대기 번호 호출 후 창구에서 신청할 용무 말하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "DMV Clerk calls",
+                "ja": "窓口係の呼び出し",
+                "ne": "कर्मचारीले बोलाउँदा",
+                "zh": "窗口办事员问",
+                "ko": "창구 직원 호출"
+              },
+              "replyRole": {
+                "en": "How you respond",
+                "ja": "あなたの答え",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "이렇게 말해요"
+              },
+              "prompts": [
+                {
+                  "id": "l72-p-1",
+                  "en": "Ticket number B-14 at Window 4! Do you have an appointment?",
+                  "spokenText": "Ticket number B fourteen at Window four! Do you have an appointment?",
+                  "meaning": {
+                    "en": "Checking in with your ticket number & stating what you need",
+                    "ja": "番号B-14の方、4番窓口へどうぞ！予約はお持ちですか？",
+                    "ne": "टिकट नम्बर B-14, झ्याल ४ मा आउनुस्! तपाईंको अपोइन्टमेन्ट छ?",
+                    "zh": "B-14 号请到 4 号窗口！请问您有预约吗？",
+                    "ko": "B-14번 고객님 4번 창구로 오세요! 예약하고 오셨나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l72-r-1",
+                  "en": "Yes, 10:30 appointment - I'm upgrading to a REAL ID driver's license today.",
+                  "spokenText": "Yes, ten thirty appointment, I'm upgrading to a REAL I D driver's license today.",
+                  "meaning": {
+                    "en": "Checking in with your ticket number & stating what you need",
+                    "ja": "はい、10時半の予約です。今日はREAL ID対応の運転免許証に切り替えたいです。",
+                    "ne": "हजुर, १०:३० को अपोइन्टमेन्ट हो - आज म REAL ID ड्राइभिङ लाइसेन्समा अपग्रेड गर्न आएको।",
+                    "zh": "有的，10点半预约 - 我今天来升级办理 REAL ID 驾照。",
+                    "ko": "네, 10시 30분 예약이고요, 오늘 REAL ID 운전면허증으로 업그레이드하려고요."
+                  }
+                },
+                {
+                  "id": "l72-r-2",
+                  "en": "I don't drive yet, so I'm applying for a non-driver state ID.",
+                  "spokenText": "I don't drive yet, so I'm applying for a non-driver state I D.",
+                  "meaning": {
+                    "en": "Checking in with your ticket number & stating what you need",
+                    "ja": "まだ運転はしないので、非運転者向けの州IDカードを申請したいです。",
+                    "ne": "म अझै गाडी चलाउँदिनँ, त्यसैले नन-ड्राइभर स्टेट आईडीको लागि निवेदन दिँदैछु।",
+                    "zh": "我还不开车，所以想申请一张非驾驶类的州身份证。",
+                    "ko": "아직 운전을 안 해서 비운전자용 주 신분증을 신청하려고 해요."
+                  }
+                },
+                {
+                  "id": "l72-r-3",
+                  "en": "I just moved here - I need to transfer my license and update car registration.",
+                  "spokenText": "I just moved here, I need to transfer my license and update car registration.",
+                  "meaning": {
+                    "en": "Checking in with your ticket number & stating what you need",
+                    "ja": "引っ越してきたばかりで、免許の切り替えと車両登録の更新をお願いします。",
+                    "ne": "म भर्खरै यहाँ सरेको हुँ - लाइसेन्स सार्न र गाडी दर्ता अद्यावधिक गर्नुपरेको छ।",
+                    "zh": "我刚搬过来 - 需要把驾照转入本州并更新车辆登记。",
+                    "ko": "얼마 전에 이사 와서 면허증 이전이랑 차량 등록 변경을 하려고요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "A non-driver state ID gives you full everyday photo ID without taking a written test or road test.",
+                "ja": "non-driver state ID なら、筆記・実技試験なしで日常に使える写真付き公的IDが持てます。",
+                "ne": "गाडी नचलाए पनि नन-ड्राइभर स्टेट आईडी बनाएमा जाँचबिनै आधिकारिक फोटो आईडी पाइन्छ।",
+                "zh": "不用考笔试和路考也能办非驾驶州身份证，日常查验身份完全够用。",
+                "ko": "운전 시험 없이 비운전자용 주 신분증을 발급받으면 일상 어디서나 공식 신분증으로 쓸 수 있어요."
+              }
+            },
+            {
+              "id": "l72-cl-2",
+              "situation": {
+                "en": "Handing over printed proofs of residency",
+                "ja": "印刷した居住証明と署名済みの申請書を提出する",
+                "ne": "छापिएका बसोबास प्रमाण र हस्ताक्षर गरेको फारम बुझाउँदा",
+                "zh": "递交纸质居住证明与签字申请表",
+                "ko": "출력한 거주 증빙 서류와 신청서 제출하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "DMV Clerk says",
+                "ja": "窓口係の指示",
+                "ne": "कर्मचारीले भन्दा",
+                "zh": "办事员说",
+                "ko": "창구 직원 안내"
+              },
+              "replyRole": {
+                "en": "How you respond",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "이렇게 말해요"
+              },
+              "prompts": [
+                {
+                  "id": "l72-p-2",
+                  "en": "I need two printed documents for proof of residency, plus your signed form.",
+                  "spokenText": "I need two printed documents for proof of residency, plus your signed form.",
+                  "meaning": {
+                    "en": "Handing over printed proofs of residency",
+                    "ja": "印刷した居住証明書類2点と、署名済みの申請用紙をお願いします。",
+                    "ne": "बसोबासको प्रमाणका लागि छापिएका दुईवटा कागजात र हस्ताक्षर भएको फारम दिनुहोस्।",
+                    "zh": "我需要两份打印好的居住证明文件，还有您签好字的申请表。",
+                    "ko": "거주 증빙용 출력 서류 두 가지와 서명하신 신청서를 주세요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l72-r-4",
+                  "en": "Here's my signed lease and electric bill as proof of residency.",
+                  "spokenText": "Here's my signed lease and electric bill as proof of residency.",
+                  "meaning": {
+                    "en": "Handing over printed proofs of residency",
+                    "ja": "居住証明として、署名済みの賃貸契約書と電気料金の明細をお持ちしました。",
+                    "ne": "बसोबासको प्रमाणका रूपमा मेरो घरभाडा सम्झौता र बिजुलीको बिल यहाँ छ।",
+                    "zh": "这是我的租房合同和电费账单，作为居住证明。",
+                    "ko": "거주 증빙 서류로 서명된 임대차 계약서랑 전기요금 고지서 가져왔어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Always bring paper printouts for REAL ID residency proofs, because phone PDFs are usually turned away.",
+                "ja": "REAL IDの居住証明はスマホ画面のPDFだと断られることが多いため、必ず紙に印刷して持参しましょう。",
+                "ne": "REAL ID को ठेगाना प्रमाणका लागि फोनको PDF प्रायः अस्वीकार गरिने हुँदा कागजमै प्रिन्ट गरेर लैजानुहोस्।",
+                "zh": "办理 REAL ID 的住址证明务必带纸质打印件，手机上的 PDF 通常不予受理。",
+                "ko": "REAL ID 거주 증빙은 휴대폰 PDF 화면을 안 받아 주는 경우가 많으니 꼭 종이로 출력해 가세요."
+              }
+            },
+            {
+              "id": "l72-cl-2b",
+              "situation": {
+                "en": "Asking about written tests, notarizing or fee waivers",
+                "ja": "筆記試験・公証・手数料免除（fee waiver）を確認する",
+                "ne": "लिखित जाँच, नोटरी वा शुल्क छुटबारे सोध्दा",
+                "zh": "确认是否需要笔试、公证或费用减免",
+                "ko": "필기시험 · 공증 · 수수료 면제 여부 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "창구에서 묻기"
+              },
+              "replyRole": {
+                "en": "DMV Clerk answers",
+                "ja": "窓口係の答え",
+                "ne": "कर्मचारीको जवाफ",
+                "zh": "办事员回答",
+                "ko": "창구 직원 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l72-r-5",
+                  "en": "Do I need the written test, and does this form have to be notarized?",
+                  "spokenText": "Do I need the written test, and does this form have to be notarized?",
+                  "meaning": {
+                    "en": "Asking about written tests, notarizing or fee waivers",
+                    "ja": "筆記試験は必要ですか？あとこの用紙は公証が必要でしょうか？",
+                    "ne": "मैले लिखित परीक्षा दिनुपर्छ, अनि यो फारम नोटरी गराउनुपर्छ?",
+                    "zh": "请问我需要考笔试吗，还有这张表需要公证吗？",
+                    "ko": "필기시험을 봐야 하나요, 그리고 이 신청서는 공증을 받아야 하나요?"
+                  }
+                },
+                {
+                  "id": "l72-r-6",
+                  "en": "Could I check if I qualify for a fee waiver on this?",
+                  "spokenText": "Could I check if I qualify for a fee waiver on this?",
+                  "meaning": {
+                    "en": "Asking about written tests, notarizing or fee waivers",
+                    "ja": "こちら、手数料免除（fee waiver）の対象になるか確認できますか？",
+                    "ne": "यसमा म शुल्क छुट (fee waiver) को लागि योग्य छु कि हेर्न मिल्छ?",
+                    "zh": "请问能帮我查一下这项申请是否符合费用减免条件吗？",
+                    "ko": "혹시 이 신청에 수수료 면제 대상이 되는지 확인해 볼 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l72-r-6b",
+                  "en": "No written test or notary needed today - let me check if you qualify for a fee waiver.",
+                  "spokenText": "No written test or notary needed today, let me check if you qualify for a fee waiver.",
+                  "meaning": {
+                    "en": "Asking about written tests, notarizing or fee waivers",
+                    "ja": "今日は筆記試験も公証も不要ですよ。手数料免除の対象か確認しますね。",
+                    "ne": "आज लिखित जाँच वा नोटरी चाहिँदैन - शुल्क छुट मिल्छ कि म हेरिदिन्छु है।",
+                    "zh": "今天不需要考笔试也不用公证 - 我帮您查一下是否符合费用减免条件。",
+                    "ko": "오늘은 필기시험도 공증도 필요 없어요. 수수료 면제 대상인지 바로 확인해 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking upfront saves a wasted trip - transfers often skip the written test, and eligible applicants can get a fee waiver.",
+                "ja": "先に確認しておくと二度手間を防げます。免許の切り替えでは筆記試験が免除されたり、条件次第で手数料免除を受けられたりします。",
+                "ne": "सुरुमै सोध्दा समय जोगिन्छ - लाइसेन्स सार्दा जाँच नचाहिन सक्छ र योग्य भए शुल्क छुट पनि पाइन्छ।",
+                "zh": "先开口问清能少跑冤枉路 - 驾照转入常常免笔试，符合条件还能减免手续费。",
+                "ko": "미리 물어보면 헛걸음을 줄일 수 있어요. 면허 이전 시 시험이 면제되기도 하고 대상자에겐 수수료 면제도 있어요."
+              }
+            },
+            {
+              "id": "l72-cl-3",
+              "situation": {
+                "en": "Catching a screen typo immediately & peeking at your ID photo",
+                "ja": "確定前に画面のスペルミスを指摘し、撮った写真を見せてもらう",
+                "ne": "स्क्रिनमा हिज्जेको गल्ती सच्याउँदा र खिचिएको फोटो हेर्न माग्दा",
+                "zh": "当场纠正屏幕上的拼写错误并礼貌看一眼证件照",
+                "ko": "발급 전 화면 오타 즉시 수정 및 신분증 사진 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You speak up",
+                "ja": "あなたのひとこと",
+                "ne": "तपाईंले भन्दा",
+                "zh": "你立刻提醒",
+                "ko": "바로 말하기"
+              },
+              "replyRole": {
+                "en": "DMV Clerk replies",
+                "ja": "窓口係の対応",
+                "ne": "कर्मचारीको जवाफ",
+                "zh": "办事员回应",
+                "ko": "창구 직원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l72-p-3",
+                  "en": "Sorry, there's a small typo in my name on line two.",
+                  "spokenText": "Sorry, there's a small typo in my name on line two.",
+                  "meaning": {
+                    "en": "Catching a screen typo immediately & peeking at your ID photo",
+                    "ja": "すみません、2行目の私の名前に少しスペルミスがあります。",
+                    "ne": "माफ गर्नुस्, दोस्रो लाइनमा मेरो नामको हिज्जेमा सानो गल्ती रहेछ।",
+                    "zh": "不好意思，第二行我的名字有一处小拼写错误。",
+                    "ko": "죄송한데 두 번째 줄 제 이름에 작은 오타가 하나 있어요."
+                  }
+                },
+                {
+                  "id": "l72-p-4",
+                  "en": "Got it - any chance I can peek at how that photo came out?",
+                  "spokenText": "Got it, any chance I can peek at how that photo came out?",
+                  "meaning": {
+                    "en": "Catching a screen typo immediately & peeking at your ID photo",
+                    "ja": "わかりました。写真どんなふうに写ったかチラッと見せていただけますか？",
+                    "ne": "बुझेँ - फोटो कस्तो आयो एकचोटि हेर्न मिल्छ कि?",
+                    "zh": "好的 - 请问能让我看一眼刚才照片拍得怎么样吗？",
+                    "ko": "네 - 혹시 방금 찍은 사진이 어떻게 나왔는지 살짝 볼 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l72-r-7",
+                  "en": "Good catch, fixed! Sure, take a look - happy to retake it if you blinked.",
+                  "spokenText": "Good catch, fixed! Sure, take a look, happy to retake it if you blinked.",
+                  "meaning": {
+                    "en": "Catching a screen typo immediately & peeking at your ID photo",
+                    "ja": "よく気づきましたね、直しました！どうぞご覧ください。目をつぶっていたら撮り直しますよ。",
+                    "ne": "धन्न देख्नुभयो, सच्याएँ! ल हेर्नुस् - आँखा चिम्लिएको भए फेरि खिचिदिन्छु है।",
+                    "zh": "幸好您发现了，已经改好！您看一眼，如果闭眼了我很乐意帮您重拍。",
+                    "ko": "잘 찾아내셨네요, 고쳤어요! 한번 보세요, 눈 감으셨으면 다시 찍어 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Fixing a letter on screen takes five seconds; fixing a printed ID means another DMV trip.",
+                "ja": "確定前の画面なら5秒で直せますが、カード発行後だとDMVに再訪することになります。",
+                "ne": "स्क्रिनमै हुँदा ५ सेकेन्डमा सच्चिन्छ, कार्ड छापिएपछि फेरि DMV धाउनुपर्छ।",
+                "zh": "确认前在屏幕上改字母只需五秒钟，等实体卡印出来就得重跑一趟车管所。",
+                "ko": "확정 전 화면에서는 5초면 고치지만, 카드가 발급된 뒤엔 DMV에 다시 방문해야 해요."
+              }
+            },
+            {
+              "id": "l72-cl-4",
+              "situation": {
+                "en": "Checking paper temporary licenses & card mail timing",
+                "ja": "紙の仮免許証がすぐ使えるかと本カードの郵送時期を聞く",
+                "ne": "कागजको अस्थायी लाइसेन्स र सक्कली कार्ड आउने समय सोध्दा",
+                "zh": "确认纸质临时驾照的效力及实体卡寄到时间",
+                "ko": "종이 임시면허증 효력과 실물 카드 배송 기간 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "마무리 질문"
+              },
+              "replyRole": {
+                "en": "DMV Clerk confirms",
+                "ja": "窓口係の答え",
+                "ne": "कर्मचारीको जवाफ",
+                "zh": "办事员答复",
+                "ko": "창구 직원 안내"
+              },
+              "prompts": [
+                {
+                  "id": "l72-p-5",
+                  "en": "Does this paper temporary license work for driving right away?",
+                  "spokenText": "Does this paper temporary license work for driving right away?",
+                  "meaning": {
+                    "en": "Checking paper temporary licenses & card mail timing",
+                    "ja": "この紙の仮免許証で、今日からすぐ運転しても大丈夫ですか？",
+                    "ne": "यो कागजको अस्थायी लाइसेन्सले आजैदेखि गाडी चलाउन मिल्छ?",
+                    "zh": "凭这张纸质临时驾照，我现在就可以直接开车上路吗？",
+                    "ko": "이 종이 임시면허증으로 당장 오늘부터 운전해도 되나요?"
+                  }
+                },
+                {
+                  "id": "l72-p-6",
+                  "en": "Roughly how many weeks until the physical card arrives in the mail?",
+                  "spokenText": "Roughly how many weeks until the physical card arrives in the mail?",
+                  "meaning": {
+                    "en": "Checking paper temporary licenses & card mail timing",
+                    "ja": "実物のカードが郵送で届くまで、だいたい何週間くらいかかりますか？",
+                    "ne": "सक्कली कार्ड हुलाकबाट आइपुग्न अन्दाजी कति हप्ता लाग्छ?",
+                    "zh": "实体卡大概需要几周才会寄到？",
+                    "ko": "실물 카드가 우편으로 도착하기까지 대략 몇 주 정도 걸리나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l72-r-8",
+                  "en": "Works right away, and your plastic card arrives in two weeks!",
+                  "spokenText": "Works right away, and your plastic card arrives in two weeks!",
+                  "meaning": {
+                    "en": "Checking paper temporary licenses & card mail timing",
+                    "ja": "すぐ運転できますよ。プラスチックのカードは2週間ほどで届きます！",
+                    "ne": "आजैदेखि चल्छ, अनि सक्कली प्लास्टिक कार्ड चाहिँ दुई हप्तामा आइपुग्छ!",
+                    "zh": "马上就能用，您的实体塑料卡两周左右寄到！",
+                    "ko": "오늘 바로 쓰실 수 있고, 실물 카드는 2주 뒤에 도착해요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Plastic cards mail out in 1 to 3 weeks while your paper temporary license covers driving right away.",
+                "ja": "プラスチック製の本カードは1〜3週間で郵送され、その間は紙の仮免許で運転できます。",
+                "ne": "सक्कली प्लास्टिक कार्ड १-३ हप्तामा हुलाकबाट आउँछ, त्यतिन्जेल कागजको अस्थायी लाइसेन्सले गाडी चलाउन मिल्छ।",
+                "zh": "塑料实体卡通常在 1 到 3 周内寄到，期间凭纸质临时驾照即可开车。",
+                "ko": "플라스틱 실물 카드는 1~3주 내 우편으로 오고, 그사이에는 종이 임시면허증으로 운전할 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l72-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Morning at the DMV: Minho Upgrades to a REAL ID",
+            "ja": "朝のDMV窓口：ミンホがREAL IDに切り替える",
+            "ne": "बिहान DMV मा: मिन्होले REAL ID मा अपग्रेड गर्दा",
+            "zh": "上午在车管所：珉豪升级办理 REAL ID",
+            "ko": "오전 DMV 창구: 민호가 REAL ID로 업그레이드하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Tuesday morning at DMV Window 4. After moving into a new place with his roommate Sam, Minho brings a folder of printed documents to upgrade his driver's license to a REAL ID.",
+            "ja": "火曜の朝、DMVの4番窓口にて。ルームメイトのサムと新しい部屋へ引っ越したミンホが、印刷した書類をファイルにまとめてREAL IDへの切り替えにやって来ました。",
+            "ne": "मंगलबार बिहान DMV को झ्याल ४ मा। रूममेट सामसँग नयाँ अपार्टमेन्टमा सरेपछि मिन्होले छापिएका कागजातको फाइल बोकेर REAL ID मा अपग्रेड गर्न आएका छन्।",
+            "zh": "周二上午在车管所 4 号窗口。和室友山姆搬进新公寓后，珉豪带好一叠打印出来的纸质材料，准备把驾照升级成 REAL ID。",
+            "ko": "화요일 아침 DMV 4번 창구. 룸메이트 샘과 새집으로 이사한 민호가 출력한 서류 파일철을 챙겨 운전면허증을 REAL ID로 업그레이드하러 왔습니다."
+          },
+          "turns": [
+            {
+              "id": "l72-c1-t1",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi! I'm upgrading to a REAL ID driver's license today.",
+              "spokenText": "Hi! I'm upgrading to a REAL I D driver's license today.",
+              "highlights": [
+                "I'm upgrading to a REAL ID driver's license today."
+              ],
+              "meaning": {
+                "en": "Hi! I'm upgrading to a REAL ID driver's license today.",
+                "ja": "こんにちは！今日はREAL ID対応の運転免許証に切り替えたいです。",
+                "ne": "नमस्ते! आज म REAL ID ड्राइभिङ लाइसेन्समा अपग्रेड गर्न आएको।",
+                "zh": "您好！我今天来升级办理 REAL ID 驾照。",
+                "ko": "안녕하세요! 오늘 REAL ID 운전면허증으로 업그레이드하려고요."
+              }
+            },
+            {
+              "id": "l72-c1-t2",
+              "who": "DMV Clerk",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Great! Did you bring two printed documents for proof of residency?",
+              "spokenText": "Great! Did you bring two printed documents for proof of residency?",
+              "highlights": [
+                "proof of residency"
+              ],
+              "meaning": {
+                "en": "Great! Did you bring two printed documents for proof of residency?",
+                "ja": "いいですね！印刷した居住証明書類を2点お持ちですか？",
+                "ne": "हुन्छ! बसोबासको प्रमाणका लागि छापिएका दुईवटा कागजात ल्याउनुभएको छ?",
+                "zh": "好的！您带了两份纸质打印的居住证明文件吗？",
+                "ko": "좋습니다! 거주 증빙용으로 출력한 서류 두 가지 가져오셨나요?"
+              }
+            },
+            {
+              "id": "l72-c1-t3",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Yep, lease and electric bill! Does this paper temporary license work today?",
+              "spokenText": "Yep, lease and electric bill! Does this paper temporary license work today?",
+              "highlights": [
+                "paper temporary license"
+              ],
+              "meaning": {
+                "en": "Yep, lease and electric bill! Does this paper temporary license work today?",
+                "ja": "はい、契約書と電気代明細です！この紙の仮免許証で今日から運転できますか？",
+                "ne": "हजुर, घरभाडा सम्झौता र बिजुलीको बिल! यो कागजको अस्थायी लाइसेन्स आजै चल्छ?",
+                "zh": "带了，租约和电费单！这张纸质临时驾照今天就能用来开车吗？",
+                "ko": "네, 계약서랑 전기요금 고지서요! 이 종이 임시면허증으로 오늘 바로 운전되나요?"
+              }
+            },
+            {
+              "id": "l72-c1-t4",
+              "who": "DMV Clerk",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Works right away, and your plastic card arrives in two weeks!",
+              "spokenText": "Works right away, and your plastic card arrives in two weeks!",
+              "highlights": [],
+              "meaning": {
+                "en": "Works right away, and your plastic card arrives in two weeks!",
+                "ja": "すぐ運転できますよ。プラスチックのカードは2週間ほどで届きます！",
+                "ne": "आजैदेखि चल्छ, अनि सक्कली प्लास्टिक कार्ड चाहिँ दुई हप्तामा आइपुग्छ!",
+                "zh": "马上就能用，您的实体塑料卡两周左右寄到！",
+                "ko": "오늘 바로 쓰실 수 있고, 실물 카드는 2주 뒤에 도착해요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "HR & Campus Counters: Spoken Dates, SSN & Visa Docs",
+        "ja": "人事・大学窓口：生年月日・SSN下4桁とビザ書類の提示",
+        "ne": "HR र क्याम्पस डेस्क: जन्ममिति, SSN र भिसा कागजात",
+        "zh": "人事与学校窗口：报生日、社安号后四位与身份文件",
+        "ko": "인사팀·캠퍼스 창구: 생년월일, SSN 끝 네 자리와 비자 서류"
+      },
+      "shortTitle": {
+        "en": "HR & Visa Documents",
+        "ja": "本人確認とステータス書類",
+        "ne": "कागजात र स्टाटस रुजु",
+        "zh": "身份核验与签证文件",
+        "ko": "본인 확인과 체류 서류"
+      },
+      "lead": {
+        "en": "Say MM/DD/YYYY dates and ZIP codes clearly, share only the last four of your Social aloud, and present passport and visa or work forms.",
+        "ja": "月／日／年の生年月日や郵便番号を誤解なく伝え、SSNの下4桁の確認やパスポート・I-20・I-94・EADの提示をスムーズに行いましょう。",
+        "ne": "महिना/गते/सालमा जन्ममिति र जिप कोड प्रस्ट भन्नुहोस्, सोसलको अन्तिम चार अंक मात्र बताउनुहोस् र पासपोर्ट तथा I-20, I-94 वा EAD बुझाउनुहोस्।",
+        "zh": "清晰报出月/日/年格式生日与邮编，口头只报社安号后四位，并利落递交护照及 I-20、I-94 或 EAD 表格。",
+        "ko": "월/일/년 생년월일과 우편번호를 명확히 말하고, 사회보장번호 끝 네 자리 확인과 여권·비자·취업 허가 서류 제출을 깔끔하게 해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "classroom-campus",
+      "phraseSceneCaption": {
+        "en": "Confirming your birthday and the last four of your Social at the campus desk while handing over your I-20.",
+        "ja": "キャンパスの窓口で生年月日とSSNの下4桁を伝え、パスポートやI-20を提出する場面です。",
+        "ne": "क्याम्पस डेस्कमा जन्ममिति र सोसलको अन्तिम चार अंक बताउँदै पासपोर्ट र I-20 बुझाउँदै।",
+        "zh": "在学校或入职窗口核对生日与社安号后四位，并递交护照、I-94 与签好字的 I-20。",
+        "ko": "캠퍼스 창구에서 생년월일과 사회보장번호 끝 네 자리를 말하고 여권과 I-20 서류를 건네는 장면이에요."
+      },
+      "phraseSeed": 723,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l72-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l72-cl-5",
+              "situation": {
+                "en": "Stating your birthday, ZIP code & last four of your Social",
+                "ja": "生年月日（月名入り）・郵便番号・SSNの下4桁だけを伝える",
+                "ne": "जन्ममिति, जिप कोड र सोसलको अन्तिम चार अंक मात्र बताउँदा",
+                "zh": "清晰报出生日、邮编并安全报出社安号最后四位",
+                "ko": "생년월일, 우편번호(ZIP), 사회보장번호 끝 네 자리 말하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Coordinator asks",
+                "ja": "窓口担当の質問",
+                "ne": "संयोजकले सोध्दा",
+                "zh": "专员询问",
+                "ko": "담당자 질문"
+              },
+              "replyRole": {
+                "en": "How you answer",
+                "ja": "あなたの答え方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l72-p-7",
+                  "en": "Welcome! Could I get your birthday and the last four of your Social?",
+                  "spokenText": "Welcome! Could I get your birthday and the last four of your Social?",
+                  "meaning": {
+                    "en": "Stating your birthday, ZIP code & last four of your Social",
+                    "ja": "ようこそ！生年月日とソーシャルセキュリティ番号の下4桁をいただけますか？",
+                    "ne": "स्वागत छ! तपाईंको जन्ममिति र सोसलको अन्तिम चार अंक भन्नुहुन्छ कि?",
+                    "zh": "欢迎！能报一下您的生日和社安号最后四位吗？",
+                    "ko": "환영합니다! 생년월일이랑 사회보장번호 끝 네 자리 알려주시겠어요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l72-r-9",
+                  "en": "November fourth, two thousand one - and the last four are 4-8-2-0.",
+                  "spokenText": "November fourth, two thousand one, and the last four are four eight two zero.",
+                  "meaning": {
+                    "en": "Stating your birthday, ZIP code & last four of your Social",
+                    "ja": "2001年11月4日で、下4桁は 4-8-2-0 です。",
+                    "ne": "नोभेम्बर चार, दुई हजार एक - अनि अन्तिम चार अंक ४-८-२-० हो।",
+                    "zh": "2001年11月4日，最后四位是 4-8-2-0。",
+                    "ko": "2001년 11월 4일이고, 끝 네 자리는 4-8-2-0이에요."
+                  }
+                },
+                {
+                  "id": "l72-r-10",
+                  "en": "My ZIP code is 0-2-1-3-9, and my phone is 617-555-0148.",
+                  "spokenText": "My ZIP code is zero two one three nine, and my phone is six one seven, five five five, zero one four eight.",
+                  "meaning": {
+                    "en": "Stating your birthday, ZIP code & last four of your Social",
+                    "ja": "郵便番号は 0-2-1-3-9、電話番号は 617-555-0148 です。",
+                    "ne": "मेरो जिप कोड ०-२-१-३-९ हो, र फोन नम्बर ६१७-५५५-०१४८ हो।",
+                    "zh": "我的邮编是 0-2-1-3-9，电话是 617-555-0148。",
+                    "ko": "우편번호는 0-2-1-3-9이고, 전화번호는 617-555-0148이에요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying the month name aloud prevents 11/04 vs. 04/11 date mix-ups, and desks ask only for the final four digits so your full SSN stays private.",
+                "ja": "月の名前を声に出せば月日を取り違えません。また、後ろの人に全桁が聞こえないよう下4桁だけで本人確認します。",
+                "ne": "महिनाको नाम बोल्दा मिति झुक्किँदैन, र गोपनीयताको लागि पूरा SSN नभनी अन्तिम चार अंक मात्र भनिन्छ।",
+                "zh": "读出月份名可防止 11/04 和 04/11 混淆，只报社安号最后四位也能保护隐私。",
+                "ko": "달 이름을 직접 말하면 날짜 혼동을 막고, 끝 네 자리만 말해 개인정보도 보호할 수 있어요."
+              }
+            },
+            {
+              "id": "l72-cl-6",
+              "situation": {
+                "en": "Presenting your passport & visa or work documents",
+                "ja": "パスポートとI-20・I-94・EADなどの滞在書類を提示する",
+                "ne": "पासपोर्ट र भिसा वा काम गर्ने अनुमतिपत्र बुझाउँदा",
+                "zh": "递交护照与签证或工作许可文件",
+                "ko": "여권 및 비자·취업 허가 서류 제출하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Coordinator asks",
+                "ja": "窓口担当の確認",
+                "ne": "संयोजकले सोध्दा",
+                "zh": "专员询问",
+                "ko": "담당자 확인"
+              },
+              "replyRole": {
+                "en": "How you hand them over",
+                "ja": "あなたの提示の仕方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的递交方式",
+                "ko": "서류 건네기"
+              },
+              "prompts": [
+                {
+                  "id": "l72-p-8",
+                  "en": "Did you bring your passport and visa documents today?",
+                  "spokenText": "Did you bring your passport and visa documents today?",
+                  "meaning": {
+                    "en": "Presenting your passport & visa or work documents",
+                    "ja": "本日、パスポートとビザ関連の書類はお持ちですか？",
+                    "ne": "आज पासपोर्ट र भिसासम्बन्धी कागजात ल्याउनुभएको छ?",
+                    "zh": "今天带护照和签证文件了吗？",
+                    "ko": "오늘 여권이랑 비자 서류 챙겨 오셨나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l72-r-11",
+                  "en": "Here's my passport, my I-94 printout, and my signed I-20.",
+                  "spokenText": "Here's my passport, my I ninety-four printout, and my signed I twenty.",
+                  "meaning": {
+                    "en": "Presenting your passport & visa or work documents",
+                    "ja": "こちらがパスポート、印刷したI-94、署名済みのI-20です。",
+                    "ne": "यी मेरो पासपोर्ट, I-94 को प्रिन्ट र हस्ताक्षर भएको I-20 हुन्।",
+                    "zh": "这是我的护照、I-94打印件和签好字的 I-20。",
+                    "ko": "여기 여권이랑 I-94 출력본, 그리고 서명된 I-20입니다."
+                  }
+                },
+                {
+                  "id": "l72-r-12",
+                  "en": "I'm on STEM OPT - here's my EAD card.",
+                  "spokenText": "I'm on STEM O P T, here's my E A D card.",
+                  "meaning": {
+                    "en": "Presenting your passport & visa or work documents",
+                    "ja": "STEM OPTで滞在しています。こちらがEADカードです。",
+                    "ne": "म STEM OPT मा छु - यो मेरो EAD कार्ड हो।",
+                    "zh": "我目前是 STEM OPT 身份 - 这是我的 EAD 工卡。",
+                    "ko": "저는 STEM OPT 신분이고, 여기 제 EAD 카드예요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Naming each document aloud as you hand the folder over speeds up verification.",
+                "ja": "クリアファイルから出しながら各書類の名前を口頭で添えると、確認がぐっと早くなります。",
+                "ne": "कागजात दिँदै प्रत्येकको नाम भनिदिँदा जाँच छिटो टुंगिन्छ।",
+                "zh": "递材料时顺口报出每份文件的名称，核验会快很多。",
+                "ko": "서류를 건네면서 각각의 이름을 함께 말해 주면 확인 절차가 훨씬 빨라져요."
+              }
+            },
+            {
+              "id": "l72-cl-7",
+              "situation": {
+                "en": "Clarifying legal passport name vs. preferred name",
+                "ja": "パスポートの本名と、普段呼ばれる通称を分けて伝える",
+                "ne": "पासपोर्टको आधिकारिक नाम र बोलाउने नाम खुलाउँदा",
+                "zh": "说明护照法定姓名与日常常用名",
+                "ko": "여권상 법적 이름과 선호 이름 구분해 알리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You clarify",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको स्पष्टीकरण",
+                "zh": "你说明确认",
+                "ko": "확인 요청하기"
+              },
+              "replyRole": {
+                "en": "Coordinator confirms",
+                "ja": "窓口担当の回答",
+                "ne": "संयोजकको जवाफ",
+                "zh": "专员答复",
+                "ko": "담당자 확인"
+              },
+              "prompts": [
+                {
+                  "id": "l72-p-9",
+                  "en": "My legal name on my passport is Jihoon, and I go by Leo.",
+                  "spokenText": "My legal name on my passport is Jihoon, and I go by Leo.",
+                  "meaning": {
+                    "en": "Clarifying legal passport name vs. preferred name",
+                    "ja": "パスポート上の本名はジフンで、普段はレオで通っています。",
+                    "ne": "मेरो पासपोर्टको आधिकारिक नाम जिहुन हो, र मलाई लियो भनेर बोलाइन्छ।",
+                    "zh": "我护照上的法定名字是 Jihoon，平时大家叫我 Leo。",
+                    "ko": "여권상 법적 이름은 지훈이고, 평소에는 리오라고 불려요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l72-r-13a",
+                  "en": "Got it - we'll use your legal name on tax forms and Leo on your badge.",
+                  "spokenText": "Got it, we'll use your legal name on tax forms and Leo on your badge.",
+                  "meaning": {
+                    "en": "Clarifying legal passport name vs. preferred name",
+                    "ja": "承知しました。税務書類は本名、IDバッジはレオで登録しますね。",
+                    "ne": "बुझेँ - कर फारममा आधिकारिक नाम र ब्याजमा लियो नै राखिदिन्छौँ।",
+                    "zh": "明白 - 税务表格用您的法定姓名，工牌上印 Leo。",
+                    "ko": "알겠습니다. 세금 서류에는 법적 이름으로 적고 출입증에는 리오로 넣어 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Tax and visa forms must match your passport letter for letter, while badges can use your everyday name.",
+                "ja": "税務やビザの書類はパスポート表記と完全に一致させ、社員証や学生証には普段使う名前を入れられます。",
+                "ne": "कर र भिसा फारममा पासपोर्टकै नाम लेखिन्छ, तर परिचय ब्याजमा बोलाउने नाम राख्न मिल्छ।",
+                "zh": "税务和签证表格必须严格对照护照拼写，工牌或胸卡可以印日常常用名。",
+                "ko": "세금과 비자 서류는 여권 철자대로 적어야 하고, 사원증이나 학생증에는 평소 쓰는 이름을 넣을 수 있어요."
+              }
+            },
+            {
+              "id": "l72-cl-7b",
+              "situation": {
+                "en": "Making sure you get original documents right back",
+                "ja": "スキャン後に書類の原本をすぐ返してもらえるか確認する",
+                "ne": "स्क्यानपछि सक्कली कागजात तुरुन्तै फिर्ता पाइन्छ कि सोध्दा",
+                "zh": "确认扫描完当场退还文件原件",
+                "ko": "스캔 후 서류 원본을 바로 돌려받는지 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你确认",
+                "ko": "원본 확인"
+              },
+              "replyRole": {
+                "en": "Coordinator confirms",
+                "ja": "窓口担当の回答",
+                "ne": "संयोजकको जवाफ",
+                "zh": "专员答复",
+                "ko": "담당자 확인"
+              },
+              "prompts": [
+                {
+                  "id": "l72-p-10",
+                  "en": "Do I get my original documents right back after you scan them?",
+                  "spokenText": "Do I get my original documents right back after you scan them?",
+                  "meaning": {
+                    "en": "Making sure you get original documents right back",
+                    "ja": "スキャンしていただいたあと、原本はこの場ですぐ返してもらえますか？",
+                    "ne": "तपाईंले स्क्यान गरिसकेपछि सक्कली कागजात अहिल्यै फिर्ता पाइन्छ नि?",
+                    "zh": "请问您扫描完之后，原件是当场就还给我吗？",
+                    "ko": "스캔하신 뒤에 서류 원본은 지금 바로 돌려받는 거죠?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l72-r-13",
+                  "en": "Yes, we hand your passport and signed originals right back after scanning.",
+                  "spokenText": "Yes, we hand your passport and signed originals right back after scanning.",
+                  "meaning": {
+                    "en": "Making sure you get original documents right back",
+                    "ja": "はい、スキャンが終わったらパスポートも署名入りの原本もすぐお返しします。",
+                    "ne": "हजुर, स्क्यान गरेपछि पासपोर्ट र हस्ताक्षर गरिएका सक्कली कागजात तुरुन्तै फिर्ता दिन्छौँ।",
+                    "zh": "是的，扫描完就把您的护照和签名原件当场还给您。",
+                    "ko": "네, 스캔이 끝나면 여권과 서명된 원본 서류는 바로 돌려드려요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Always keep signed originals like your I-20 or EAD card with you - offices only keep scans on file.",
+                "ja": "I-20やEADの原本は預けず必ず手元に戻しましょう。窓口で保管するのはスキャンデータだけです。",
+                "ne": "I-20 वा EAD जस्ता सक्कली कागजात कहिल्यै नछोड्नुहोस् - कार्यालयले स्क्यान मात्र राख्छ।",
+                "zh": "I-20 和 EAD 原件扫描后务必当场收回，办事处只保留扫描件存档。",
+                "ko": "I-20·EAD 원본은 창구에서 스캔만 하므로 확인이 끝나면 반드시 바로 돌려받아 챙기세요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l72-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Afternoon Onboarding: Minho Presents His Documents",
+            "ja": "午後の窓口確認：ミンホが滞在書類を提出する",
+            "ne": "दिउँसोको दर्ता डेस्क: मिन्होले कागजात बुझाउँदा",
+            "zh": "下午入职报到：珉豪核验身份并递交文件",
+            "ko": "오후 등록 창구: 민호가 본인 확인 및 서류 제출하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Early that afternoon at the campus onboarding desk before meeting Sam for a late lunch. Carrying the same document folder from his morning DMV trip, Minho checks in with the coordinator.",
+            "ja": "その日の午後早め、サムとの遅めのランチの前にキャンパス窓口にて。朝のDMVと同じ書類ファイルを持ったミンホが担当者と本人確認を進めます。",
+            "ne": "त्यही दिन दिउँसो, सामसँग ढिलो लन्च भेट्नुअघि क्याम्पस डेस्कमा। बिहान DMV जाँदा बोकेको उही कागजातको फाइल लिएर आएका मिन्होले संयोजकसँग जाँच पूरा गर्छन्।",
+            "zh": "当天下午早些时候，在校园报到窗口，随后他还约了山姆吃午饭。带着早上跑车管所时的同一份文件夹，珉豪向专员办理核验登记。",
+            "ko": "그날 이른 오후, 샘과 늦은 점심을 먹기 전 들른 캠퍼스 창구. 오전에 DMV에 가져갔던 서류 파일철을 그대로 들고 온 민호가 담당자와 확인 절차를 마칩니다."
+          },
+          "turns": [
+            {
+              "id": "l72-c2-t1",
+              "who": "Coordinator",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Welcome! Could I get your birthday and the last four of your Social?",
+              "spokenText": "Welcome! Could I get your birthday and the last four of your Social?",
+              "highlights": [
+                "last four of your Social"
+              ],
+              "meaning": {
+                "en": "Welcome! Could I get your birthday and the last four of your Social?",
+                "ja": "ようこそ！生年月日とソーシャルセキュリティ番号の下4桁をいただけますか？",
+                "ne": "स्वागत छ! तपाईंको जन्ममिति र सोसलको अन्तिम चार अंक भन्नुहुन्छ कि?",
+                "zh": "欢迎！能报一下您的生日和社安号最后四位吗？",
+                "ko": "환영합니다! 생년월일이랑 사회보장번호 끝 네 자리 알려주시겠어요?"
+              }
+            },
+            {
+              "id": "l72-c2-t2",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "November fourth, two thousand one - and the last four are 4-8-2-0.",
+              "spokenText": "November fourth, two thousand one, and the last four are four eight two zero.",
+              "highlights": [
+                "November fourth, two thousand one"
+              ],
+              "meaning": {
+                "en": "November fourth, two thousand one - and the last four are 4-8-2-0.",
+                "ja": "2001年11月4日で、下4桁は 4-8-2-0 です。",
+                "ne": "नोभेम्बर चार, दुई हजार एक - अनि अन्तिम चार अंक ४-८-२-० हो।",
+                "zh": "2001年11月4日，最后四位是 4-8-2-0。",
+                "ko": "2001년 11월 4일이고, 끝 네 자리는 4-8-2-0이에요."
+              }
+            },
+            {
+              "id": "l72-c2-t3",
+              "who": "Coordinator",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Perfect! Did you bring your passport and visa documents today?",
+              "spokenText": "Perfect! Did you bring your passport and visa documents today?",
+              "highlights": [
+                "passport"
+              ],
+              "meaning": {
+                "en": "Perfect! Did you bring your passport and visa documents today?",
+                "ja": "バッチリです！本日、パスポートとビザ関連の書類はお持ちですか？",
+                "ne": "एकदम ठीक! आज पासपोर्ट र भिसासम्बन्धी कागजात ल्याउनुभएको छ?",
+                "zh": "核对无误！今天带护照和签证文件了吗？",
+                "ko": "확인됐습니다! 오늘 여권이랑 비자 서류 챙겨 오셨나요?"
+              }
+            },
+            {
+              "id": "l72-c2-t4",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Right here! Here's my passport, my I-94 printout, and my signed I-20.",
+              "spokenText": "Right here! Here's my passport, my I ninety-four printout, and my signed I twenty.",
+              "highlights": [
+                "Here's my passport, my I-94 printout, and my signed I-20."
+              ],
+              "meaning": {
+                "en": "Right here! Here's my passport, my I-94 printout, and my signed I-20.",
+                "ja": "こちらです！パスポート、印刷したI-94、署名済みのI-20です。",
+                "ne": "यहीँ छन्! मेरो पासपोर्ट, I-94 को प्रिन्ट र हस्ताक्षर भएको I-20।",
+                "zh": "都在这儿！这是我的护照、I-94打印件和签好字的 I-20。",
+                "ko": "여기 있어요! 여권이랑 I-94 출력본, 그리고 서명된 I-20입니다."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l72-vc-1",
+      "en": "Bring two address proofs for a REAL ID.",
+      "spokenText": "Bring two address proofs for a REAL ID.",
+      "practiceKind": "vocab",
+      "vocabWord": "REAL ID",
+      "vocabWordSpoken": "REAL I D",
+      "vocabShortGloss": {
+        "ja": "星付き連邦基準ID",
+        "ne": "स्टार चिन्ह REAL ID",
+        "zh": "联邦合规星标证件",
+        "ko": "별표 연방 기준 ID"
+      },
+      "vocabMeaningEn": "a federally compliant driver's license or state ID (with a star) accepted for domestic flights",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "REAL ID",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: REAL ID",
+        "ja": "重要単語：REAL ID",
+        "ne": "मुख्य शब्द: REAL ID",
+        "zh": "核心词汇：REAL ID",
+        "ko": "핵심 단어: REAL ID"
+      },
+      "meaning": {
+        "en": "a federally compliant driver's license or state ID (with a star) accepted for domestic flights",
+        "ja": "国内線フライトの搭乗にも使える星マーク付きの連邦基準準拠免許証・州ID",
+        "ne": "आन्तरिक हवाई उडानमा समेत चल्ने तारा चिन्ह भएको आधिकारिक लाइसेन्स वा स्टेट आईडी",
+        "zh": "右上角带星标、可用于搭乘国内航班的联邦合规驾照或州身份证",
+        "ko": "별표가 표시되어 국내선 항공기 탑승에도 인정되는 연방 기준 운전면허증·주 신분증"
+      },
+      "scene": "bank-post-desk",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-vc-4",
+      "en": "A non-driver state ID works at banks and airports.",
+      "spokenText": "A non-driver state ID works at banks and airports.",
+      "practiceKind": "vocab",
+      "vocabWord": "non-driver state ID",
+      "vocabWordSpoken": "non-driver state I D",
+      "vocabShortGloss": {
+        "ja": "非運転者用州ID",
+        "ne": "नन-ड्राइभर स्टेट आईडी",
+        "zh": "非驾驶州身份证",
+        "ko": "비운전자용 주 신분증"
+      },
+      "vocabMeaningEn": "an official DMV photo ID card for people who don't drive",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "non-driver state ID",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: non-driver state ID",
+        "ja": "重要単語：non-driver state ID",
+        "ne": "मुख्य शब्द: non-driver state ID",
+        "zh": "核心词汇：non-driver state ID",
+        "ko": "핵심 단어: non-driver state ID"
+      },
+      "meaning": {
+        "en": "an official DMV photo ID card for people who don't drive",
+        "ja": "運転しない人向けにDMVが発行する公式の写真付き州IDカード",
+        "ne": "गाडी नचलाउनेहरूका लागि DMV ले जारी गर्ने फोटोसहितको आधिकारिक परिचयपत्र",
+        "zh": "由车管所（DMV）为不开车人士签发的官方带照片身份证",
+        "ko": "운전하지 않는 사람을 위해 DMV에서 발급하는 사진 부착 공식 신분증"
+      },
+      "scene": "bank-post-desk",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-vp-3",
+      "en": "Bring your passport and signed visa forms.",
+      "spokenText": "Bring your passport and signed visa forms.",
+      "practiceKind": "vocab",
+      "vocabWord": "passport",
+      "vocabWordSpoken": "passport",
+      "vocabShortGloss": {
+        "ja": "パスポート",
+        "ne": "पासपोर्ट",
+        "zh": "护照",
+        "ko": "여권"
+      },
+      "vocabMeaningEn": "your government-issued travel and primary identity booklet",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "passport",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: passport",
+        "ja": "重要単語：passport",
+        "ne": "मुख्य शब्द: passport",
+        "zh": "核心词汇：passport",
+        "ko": "핵심 단어: passport"
+      },
+      "meaning": {
+        "en": "your government-issued travel and primary identity booklet",
+        "ja": "身分証明や出入国手続きで最初に求められるパスポート",
+        "ne": "सरकारद्वारा जारी यात्रा र मुख्य परिचयपत्र (पासपोर्ट)",
+        "zh": "用于核实法定身份与出入境的官方护照",
+        "ko": "신분 확인과 출입국 절차에 쓰이는 공식 여권"
+      },
+      "scene": "bank-post-desk",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-vc-2",
+      "en": "A signed lease and electric bill count as proof of residency.",
+      "spokenText": "A signed lease and electric bill count as proof of residency.",
+      "practiceKind": "vocab",
+      "vocabWord": "proof of residency",
+      "vocabWordSpoken": "proof of residency",
+      "vocabShortGloss": {
+        "ja": "居住証明",
+        "ne": "बसोबासको प्रमाण",
+        "zh": "居住地址证明",
+        "ko": "거주 증빙 서류"
+      },
+      "vocabMeaningEn": "printed official mail or bill (like a lease or utility bill) showing your name and street address",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "proof of residency",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: proof of residency",
+        "ja": "重要単語：proof of residency",
+        "ne": "मुख्य शब्द: proof of residency",
+        "zh": "核心词汇：proof of residency",
+        "ko": "핵심 단어: proof of residency"
+      },
+      "meaning": {
+        "en": "printed official mail or bill (like a lease or utility bill) showing your name and street address",
+        "ja": "氏名と現住所が印字された紙の公的証明（賃貸契約書や公共料金明細など）",
+        "ne": "तपाईंको नाम र हालको ठेगाना छापिएको भाडा सम्झौता वा बिजुलीको बिलजस्तो प्रमाण",
+        "zh": "印有本人姓名和当前住址的纸质文件（如租房合同或水电账单）",
+        "ko": "본인 이름과 현재 주소가 인쇄된 임대 계약서나 공과금 고지서 등의 증빙 서류"
+      },
+      "scene": "bank-post-desk",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-vp-5",
+      "en": "Does this consent letter need to be notarized?",
+      "spokenText": "Does this consent letter need to be notarized?",
+      "practiceKind": "vocab",
+      "vocabWord": "notarized",
+      "vocabWordSpoken": "notarized",
+      "vocabShortGloss": {
+        "ja": "公証済みの",
+        "ne": "नोटरी प्रमाणित",
+        "zh": "经公证的",
+        "ko": "공증된"
+      },
+      "vocabMeaningEn": "officially stamped and signed by a licensed notary public to verify a signature",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "notarized",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: notarized",
+        "ja": "重要単語：notarized",
+        "ne": "मुख्य शब्द: notarized",
+        "zh": "核心词汇：notarized",
+        "ko": "핵심 단어: notarized"
+      },
+      "meaning": {
+        "en": "officially stamped and signed by a licensed notary public to verify a signature",
+        "ja": "本人の署名であることを公証人が立ち会って証明・押印した状態",
+        "ne": "हस्ताक्षर साँचो हो भनी आधिकारिक नोटरी पब्लिकबाट छाप र सही गरिएको",
+        "zh": "由持牌公证员核验签名并盖章签字的正式公证状态",
+        "ko": "공증인이 본인 서명임을 확인하고 공식 도장을 찍어 증명한 상태"
+      },
+      "scene": "bank-post-desk",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-vc-5",
+      "en": "Keep a fresh printout of your I-94.",
+      "spokenText": "Keep a fresh printout of your I-94.",
+      "practiceKind": "vocab",
+      "vocabWord": "I-94",
+      "vocabWordSpoken": "I ninety four",
+      "vocabShortGloss": {
+        "ja": "出入国記録 I-94",
+        "ne": "प्रवेश रेकर्ड I-94",
+        "zh": "出入境记录 I-94",
+        "ko": "출입국 기록 I-94"
+      },
+      "vocabMeaningEn": "official arrival and departure record showing your entry date and legal stay status",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "I-94",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: I-94",
+        "ja": "重要単語：I-94",
+        "ne": "मुख्य शब्द: I-94",
+        "zh": "核心词汇：I-94",
+        "ko": "핵심 단어: I-94"
+      },
+      "meaning": {
+        "en": "official arrival and departure record showing your entry date and legal stay status",
+        "ja": "入国日と滞在資格を証明する公式の出入国記録",
+        "ne": "प्रवेश मिति र कानुनी बसाइको अवस्था देखाउने आधिकारिक प्रवेश-बहिर्गमन रेकर्ड",
+        "zh": "记录入境日期与合法停留身份的官方出入境记录单",
+        "ko": "입국 날짜와 합법 체류 자격을 증명하는 공식 출입국 기록서"
+      },
+      "scene": "bank-post-desk",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-vp-7",
+      "en": "Book a DMV appointment online before you go.",
+      "spokenText": "Book a DMV appointment online before you go.",
+      "practiceKind": "vocab",
+      "vocabWord": "DMV",
+      "vocabWordSpoken": "D M V",
+      "vocabShortGloss": {
+        "ja": "車両管理局",
+        "ne": "DMV (यातायात कार्यालय)",
+        "zh": "车管所",
+        "ko": "차량국(DMV)"
+      },
+      "vocabMeaningEn": "Department of Motor Vehicles, the state office that handles driver's licenses, state IDs, and car titles",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "DMV",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: DMV",
+        "ja": "重要単語：DMV",
+        "ne": "मुख्य शब्द: DMV",
+        "zh": "核心词汇：DMV",
+        "ko": "핵심 단어: DMV"
+      },
+      "meaning": {
+        "en": "Department of Motor Vehicles, the state office that handles driver's licenses, state IDs, and car titles",
+        "ja": "運転免許証・州ID・車両登録などを扱う州の車両管理局",
+        "ne": "ड्राइभिङ लाइसेन्स, स्टेट आईडी र गाडी दर्ता हेर्ने सरकारी कार्यालय",
+        "zh": "办理驾照、非驾驶州身份证和车辆登记的州立机动车辆管理局",
+        "ko": "운전면허증, 주 신분증, 차량 등록 업무를 처리하는 주정부 차량국"
+      },
+      "scene": "bank-post-desk",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-vp-8",
+      "en": "Grab a ticket number at the kiosk and wait.",
+      "spokenText": "Grab a ticket number at the kiosk and wait.",
+      "practiceKind": "vocab",
+      "vocabWord": "ticket number",
+      "vocabWordSpoken": "ticket number",
+      "vocabShortGloss": {
+        "ja": "整理番号",
+        "ne": "पालो नम्बर",
+        "zh": "叫号凭条号",
+        "ko": "대기 번호표"
+      },
+      "vocabMeaningEn": "the queue code printed or texted at check-in so you know when your window is called",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "ticket number",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: ticket number",
+        "ja": "重要単語：ticket number",
+        "ne": "मुख्य शब्द: ticket number",
+        "zh": "核心词汇：ticket number",
+        "ko": "핵심 단어: ticket number"
+      },
+      "meaning": {
+        "en": "the queue code printed or texted at check-in so you know when your window is called",
+        "ja": "受付発券機やSMSで発行される、呼び出し用の順番番号",
+        "ne": "चेक-इन गर्दा आउने वा प्रिन्ट हुने पालोको कोड नम्बर",
+        "zh": "签到取号后叫号屏幕上显示的排队号码",
+        "ko": "접수 시 발급받아 창구 호출을 기다리는 대기 순번"
+      },
+      "scene": "bank-post-desk",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-vp-9",
+      "en": "I'm here to renew my car registration.",
+      "spokenText": "I'm here to renew my car registration.",
+      "practiceKind": "vocab",
+      "vocabWord": "registration",
+      "vocabWordSpoken": "registration",
+      "vocabShortGloss": {
+        "ja": "車両登録",
+        "ne": "गाडी दर्ता (नवीकरण)",
+        "zh": "车辆登记",
+        "ko": "차량 등록"
+      },
+      "vocabMeaningEn": "official state paperwork and sticker proving your car is legally registered to drive",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "registration",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: registration",
+        "ja": "重要単語：registration",
+        "ne": "मुख्य शब्द: registration",
+        "zh": "核心词汇：registration",
+        "ko": "핵심 단어: registration"
+      },
+      "meaning": {
+        "en": "official state paperwork and sticker proving your car is legally registered to drive",
+        "ja": "自動車を公道で走らせるための州の車両登録証および更新手続き",
+        "ne": "गाडी कानुनी रूपमा दर्ता भएको प्रमाणपत्र र नवीकरण",
+        "zh": "证明车辆合法注册上路的州登记证及年检续期",
+        "ko": "차량이 주정부에 합법적으로 등록되었음을 증명하는 등록증과 갱신 절차"
+      },
+      "scene": "bank-post-desk",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-vp-10",
+      "en": "You have to pass a short written test first.",
+      "spokenText": "You have to pass a short written test first.",
+      "practiceKind": "vocab",
+      "vocabWord": "written test",
+      "vocabWordSpoken": "written test",
+      "vocabShortGloss": {
+        "ja": "筆記試験",
+        "ne": "लिखित परीक्षा",
+        "zh": "笔试(交规考试)",
+        "ko": "필기시험"
+      },
+      "vocabMeaningEn": "the multiple-choice traffic rules exam on a DMV touchscreen before getting a permit or license",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "written test",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: written test",
+        "ja": "重要単語：written test",
+        "ne": "मुख्य शब्द: written test",
+        "zh": "核心词汇：written test",
+        "ko": "핵심 단어: written test"
+      },
+      "meaning": {
+        "en": "the multiple-choice traffic rules exam on a DMV touchscreen before getting a permit or license",
+        "ja": "仮免許や免許取得の前にDMVの端末で受ける交通ルールの筆記試験",
+        "ne": "लाइसेन्स लिनुअघि ट्राफिक नियमको बारेमा कम्प्युटरमा दिइने लिखित जाँच",
+        "zh": "考取驾照前在车管所触摸屏上进行的交通法规选择题考试",
+        "ko": "면허 취득 전 DMV 단말기로 보는 도로교통법 객관식 필기시험"
+      },
+      "scene": "bank-post-desk",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-vp-11",
+      "en": "Can I check if I qualify for a fee waiver?",
+      "spokenText": "Can I check if I qualify for a fee waiver?",
+      "practiceKind": "vocab",
+      "vocabWord": "fee waiver",
+      "vocabWordSpoken": "fee waiver",
+      "vocabShortGloss": {
+        "ja": "手数料免除",
+        "ne": "शुल्क छुट",
+        "zh": "费用减免",
+        "ko": "수수료 면제"
+      },
+      "vocabMeaningEn": "official approval allowing you to skip or reduce an application fee based on eligibility",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "fee waiver",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: fee waiver",
+        "ja": "重要単語：fee waiver",
+        "ne": "मुख्य शब्द: fee waiver",
+        "zh": "核心词汇：fee waiver",
+        "ko": "핵심 단어: fee waiver"
+      },
+      "meaning": {
+        "en": "official approval allowing you to skip or reduce an application fee based on eligibility",
+        "ja": "条件を満たす場合に申請手数料を免除・減額してもらえる制度",
+        "ne": "पात्रता पुगेमा आवेदन शुल्क नलाग्ने वा छुट हुने स्वीकृति",
+        "zh": "符合条件时申请免除或减免官方手续费的许可",
+        "ko": "자격 요건을 충족할 때 신청 수수료를 면제받거나 감면받는 제도"
+      },
+      "scene": "bank-post-desk",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-vp-12",
+      "en": "Double-check every line on the form before signing.",
+      "spokenText": "Double-check every line on the form before signing.",
+      "practiceKind": "vocab",
+      "vocabWord": "form",
+      "vocabWordSpoken": "form",
+      "vocabShortGloss": {
+        "ja": "申請用紙",
+        "ne": "फारम",
+        "zh": "申请表格",
+        "ko": "신청서 양식"
+      },
+      "vocabMeaningEn": "the paper or digital application sheet where you fill in your legal details",
+      "vocabTopicSlug": "pharmacy-safety",
+      "exampleUnderline": "form",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "IDs & DMV Words",
+        "ja": "ID・DMV単語",
+        "ne": "आईडी र DMV शब्द",
+        "zh": "证件与 DMV 词",
+        "ko": "신분증·DMV 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: form",
+        "ja": "重要単語：form",
+        "ne": "मुख्य शब्द: form",
+        "zh": "核心词汇：form",
+        "ko": "핵심 단어: form"
+      },
+      "meaning": {
+        "en": "the paper or digital application sheet where you fill in your legal details",
+        "ja": "氏名・住所・生年月日などを記入する紙またはデジタルの申請書類",
+        "ne": "नाम, ठेगाना र विवरण भरिने कागजी वा अनलाइन आवेदन पत्र",
+        "zh": "填写个人法定信息的纸质或电子申请表格",
+        "ko": "성명, 주소, 생년월일 등 인적 사항을 기입하는 종이 또는 전자 신청서"
+      },
+      "scene": "bank-post-desk",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-p-1",
+      "en": "Ticket number B-14 at Window 4! Do you have an appointment?",
+      "spokenText": "Ticket number B fourteen at Window four! Do you have an appointment?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes, 10:30 appointment - I'm upgrading to a REAL ID driver's license today.",
+        "spokenText": "Yes, ten thirty appointment, I'm upgrading to a REAL I D driver's license today."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "Checking in with your ticket number & stating what you need - A non-driver state ID gives you full everyday photo ID without taking a written test or road test.",
+        "ja": "整理番号で窓口に呼ばれ、REAL IDや州ID・車両登録などの用件を伝える（non-driver state ID なら、筆記・実技試験なしで日常に使える写真付き公的IDが持てます。）",
+        "ne": "टिकट नम्बरमा बोलाइएपछि आफ्नो काम बताउँदा (गाडी नचलाए पनि नन-ड्राइभर स्टेट आईडी बनाएमा जाँचबिनै आधिकारिक फोटो आईडी पाइन्छ।)",
+        "zh": "叫号到窗口后说明要办的证件或车辆登记业务（不用考笔试和路考也能办非驾驶州身份证，日常查验身份完全够用。）",
+        "ko": "대기 번호 호출 후 창구에서 신청할 용무 말하기 (운전 시험 없이 비운전자용 주 신분증을 발급받으면 일상 어디서나 공식 신분증으로 쓸 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking in with your ticket number & stating what you need",
+        "ja": "番号B-14の方、4番窓口へどうぞ！予約はお持ちですか？",
+        "ne": "टिकट नम्बर B-14, झ्याल ४ मा आउनुस्! तपाईंको अपोइन्टमेन्ट छ?",
+        "zh": "B-14 号请到 4 号窗口！请问您有预约吗？",
+        "ko": "B-14번 고객님 4번 창구로 오세요! 예약하고 오셨나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 84,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l72-r-1",
+      "en": "Yes, 10:30 appointment - I'm upgrading to a REAL ID driver's license today.",
+      "spokenText": "Yes, ten thirty appointment, I'm upgrading to a REAL I D driver's license today.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "When someone says \"Ticket number B-14 at Window 4! Do you have an appointment?\" (A non-driver state ID gives you full everyday photo ID without taking a written test or road test.)",
+        "ja": "「Ticket number B-14 at Window 4! Do you have an appointment?」と言われたときの返事（non-driver state ID なら、筆記・実技試験なしで日常に使える写真付き公的IDが持てます。）",
+        "ne": "\"Ticket number B-14 at Window 4! Do you have an appointment?\" भन्दा फर्काउने जवाफ (गाडी नचलाए पनि नन-ड्राइभर स्टेट आईडी बनाएमा जाँचबिनै आधिकारिक फोटो आईडी पाइन्छ।)",
+        "zh": "当对方说“Ticket number B-14 at Window 4! Do you have an appointment?”时的回应（不用考笔试和路考也能办非驾驶州身份证，日常查验身份完全够用。）",
+        "ko": "\"Ticket number B-14 at Window 4! Do you have an appointment?\"라고 말을 걸어왔을 때의 대답 (운전 시험 없이 비운전자용 주 신분증을 발급받으면 일상 어디서나 공식 신분증으로 쓸 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking in with your ticket number & stating what you need",
+        "ja": "はい、10時半の予約です。今日はREAL ID対応の運転免許証に切り替えたいです。",
+        "ne": "हजुर, १०:३० को अपोइन्टमेन्ट हो - आज म REAL ID ड्राइभिङ लाइसेन्समा अपग्रेड गर्न आएको।",
+        "zh": "有的，10点半预约 - 我今天来升级办理 REAL ID 驾照。",
+        "ko": "네, 10시 30분 예약이고요, 오늘 REAL ID 운전면허증으로 업그레이드하려고요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 85,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l72-r-2",
+      "en": "I don't drive yet, so I'm applying for a non-driver state ID.",
+      "spokenText": "I don't drive yet, so I'm applying for a non-driver state I D.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "When someone says \"Ticket number B-14 at Window 4! Do you have an appointment?\" (A non-driver state ID gives you full everyday photo ID without taking a written test or road test.)",
+        "ja": "「Ticket number B-14 at Window 4! Do you have an appointment?」と言われたときの返事（non-driver state ID なら、筆記・実技試験なしで日常に使える写真付き公的IDが持てます。）",
+        "ne": "\"Ticket number B-14 at Window 4! Do you have an appointment?\" भन्दा फर्काउने जवाफ (गाडी नचलाए पनि नन-ड्राइभर स्टेट आईडी बनाएमा जाँचबिनै आधिकारिक फोटो आईडी पाइन्छ।)",
+        "zh": "当对方说“Ticket number B-14 at Window 4! Do you have an appointment?”时的回应（不用考笔试和路考也能办非驾驶州身份证，日常查验身份完全够用。）",
+        "ko": "\"Ticket number B-14 at Window 4! Do you have an appointment?\"라고 말을 걸어왔을 때의 대답 (운전 시험 없이 비운전자용 주 신분증을 발급받으면 일상 어디서나 공식 신분증으로 쓸 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking in with your ticket number & stating what you need",
+        "ja": "まだ運転はしないので、非運転者向けの州IDカードを申請したいです。",
+        "ne": "म अझै गाडी चलाउँदिनँ, त्यसैले नन-ड्राइभर स्टेट आईडीको लागि निवेदन दिँदैछु।",
+        "zh": "我还不开车，所以想申请一张非驾驶类的州身份证。",
+        "ko": "아직 운전을 안 해서 비운전자용 주 신분증을 신청하려고 해요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 86,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l72-r-3",
+      "en": "I just moved here - I need to transfer my license and update car registration.",
+      "spokenText": "I just moved here, I need to transfer my license and update car registration.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "When someone says \"Ticket number B-14 at Window 4! Do you have an appointment?\" (A non-driver state ID gives you full everyday photo ID without taking a written test or road test.)",
+        "ja": "「Ticket number B-14 at Window 4! Do you have an appointment?」と言われたときの返事（non-driver state ID なら、筆記・実技試験なしで日常に使える写真付き公的IDが持てます。）",
+        "ne": "\"Ticket number B-14 at Window 4! Do you have an appointment?\" भन्दा फर्काउने जवाफ (गाडी नचलाए पनि नन-ड्राइभर स्टेट आईडी बनाएमा जाँचबिनै आधिकारिक फोटो आईडी पाइन्छ।)",
+        "zh": "当对方说“Ticket number B-14 at Window 4! Do you have an appointment?”时的回应（不用考笔试和路考也能办非驾驶州身份证，日常查验身份完全够用。）",
+        "ko": "\"Ticket number B-14 at Window 4! Do you have an appointment?\"라고 말을 걸어왔을 때의 대답 (운전 시험 없이 비운전자용 주 신분증을 발급받으면 일상 어디서나 공식 신분증으로 쓸 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking in with your ticket number & stating what you need",
+        "ja": "引っ越してきたばかりで、免許の切り替えと車両登録の更新をお願いします。",
+        "ne": "म भर्खरै यहाँ सरेको हुँ - लाइसेन्स सार्न र गाडी दर्ता अद्यावधिक गर्नुपरेको छ।",
+        "zh": "我刚搬过来 - 需要把驾照转入本州并更新车辆登记。",
+        "ko": "얼마 전에 이사 와서 면허증 이전이랑 차량 등록 변경을 하려고요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 87,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l72-p-2",
+      "en": "I need two printed documents for proof of residency, plus your signed form.",
+      "spokenText": "I need two printed documents for proof of residency, plus your signed form.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Here's my signed lease and electric bill as proof of residency.",
+        "spokenText": "Here's my signed lease and electric bill as proof of residency."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "Handing over printed proofs of residency - Always bring paper printouts for REAL ID residency proofs, because phone PDFs are usually turned away.",
+        "ja": "印刷した居住証明と署名済みの申請書を提出する（REAL IDの居住証明はスマホ画面のPDFだと断られることが多いため、必ず紙に印刷して持参しましょう。）",
+        "ne": "छापिएका बसोबास प्रमाण र हस्ताक्षर गरेको फारम बुझाउँदा (REAL ID को ठेगाना प्रमाणका लागि फोनको PDF प्रायः अस्वीकार गरिने हुँदा कागजमै प्रिन्ट गरेर लैजानुहोस्।)",
+        "zh": "递交纸质居住证明与签字申请表（办理 REAL ID 的住址证明务必带纸质打印件，手机上的 PDF 通常不予受理。）",
+        "ko": "출력한 거주 증빙 서류와 신청서 제출하기 (REAL ID 거주 증빙은 휴대폰 PDF 화면을 안 받아 주는 경우가 많으니 꼭 종이로 출력해 가세요.)"
+      },
+      "meaning": {
+        "en": "Handing over printed proofs of residency",
+        "ja": "印刷した居住証明書類2点と、署名済みの申請用紙をお願いします。",
+        "ne": "बसोबासको प्रमाणका लागि छापिएका दुईवटा कागजात र हस्ताक्षर भएको फारम दिनुहोस्।",
+        "zh": "我需要两份打印好的居住证明文件，还有您签好字的申请表。",
+        "ko": "거주 증빙용 출력 서류 두 가지와 서명하신 신청서를 주세요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-r-4",
+      "en": "Here's my signed lease and electric bill as proof of residency.",
+      "spokenText": "Here's my signed lease and electric bill as proof of residency.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "When someone says \"I need two printed documents for proof of residency, plus your signed form.\" (Always bring paper printouts for REAL ID residency proofs, because phone PDFs are usually turned away.)",
+        "ja": "「I need two printed documents for proof of residency, plus your signed form.」と言われたときの返事（REAL IDの居住証明はスマホ画面のPDFだと断られることが多いため、必ず紙に印刷して持参しましょう。）",
+        "ne": "\"I need two printed documents for proof of residency, plus your signed form.\" भन्दा फर्काउने जवाफ (REAL ID को ठेगाना प्रमाणका लागि फोनको PDF प्रायः अस्वीकार गरिने हुँदा कागजमै प्रिन्ट गरेर लैजानुहोस्।)",
+        "zh": "当对方说“I need two printed documents for proof of residency, plus your signed form.”时的回应（办理 REAL ID 的住址证明务必带纸质打印件，手机上的 PDF 通常不予受理。）",
+        "ko": "\"I need two printed documents for proof of residency, plus your signed form.\"라고 말을 걸어왔을 때의 대답 (REAL ID 거주 증빙은 휴대폰 PDF 화면을 안 받아 주는 경우가 많으니 꼭 종이로 출력해 가세요.)"
+      },
+      "meaning": {
+        "en": "Handing over printed proofs of residency",
+        "ja": "居住証明として、署名済みの賃貸契約書と電気料金の明細をお持ちしました。",
+        "ne": "बसोबासको प्रमाणका रूपमा मेरो घरभाडा सम्झौता र बिजुलीको बिल यहाँ छ।",
+        "zh": "这是我的租房合同和电费账单，作为居住证明。",
+        "ko": "거주 증빙 서류로 서명된 임대차 계약서랑 전기요금 고지서 가져왔어요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-r-5",
+      "en": "Do I need the written test, and does this form have to be notarized?",
+      "spokenText": "Do I need the written test, and does this form have to be notarized?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "No written test or notary needed today - let me check if you qualify for a fee waiver.",
+        "spokenText": "No written test or notary needed today, let me check if you qualify for a fee waiver."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "Asking about written tests, notarizing or fee waivers - Asking upfront saves a wasted trip - transfers often skip the written test, and eligible applicants can get a fee waiver.",
+        "ja": "筆記試験・公証・手数料免除（fee waiver）を確認する（先に確認しておくと二度手間を防げます。免許の切り替えでは筆記試験が免除されたり、条件次第で手数料免除を受けられたりします。）",
+        "ne": "लिखित जाँच, नोटरी वा शुल्क छुटबारे सोध्दा (सुरुमै सोध्दा समय जोगिन्छ - लाइसेन्स सार्दा जाँच नचाहिन सक्छ र योग्य भए शुल्क छुट पनि पाइन्छ।)",
+        "zh": "确认是否需要笔试、公证或费用减免（先开口问清能少跑冤枉路 - 驾照转入常常免笔试，符合条件还能减免手续费。）",
+        "ko": "필기시험 · 공증 · 수수료 면제 여부 묻기 (미리 물어보면 헛걸음을 줄일 수 있어요. 면허 이전 시 시험이 면제되기도 하고 대상자에겐 수수료 면제도 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking about written tests, notarizing or fee waivers",
+        "ja": "筆記試験は必要ですか？あとこの用紙は公証が必要でしょうか？",
+        "ne": "मैले लिखित परीक्षा दिनुपर्छ, अनि यो फारम नोटरी गराउनुपर्छ?",
+        "zh": "请问我需要考笔试吗，还有这张表需要公证吗？",
+        "ko": "필기시험을 봐야 하나요, 그리고 이 신청서는 공증을 받아야 하나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-r-6",
+      "en": "Could I check if I qualify for a fee waiver on this?",
+      "spokenText": "Could I check if I qualify for a fee waiver on this?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "No written test or notary needed today - let me check if you qualify for a fee waiver.",
+        "spokenText": "No written test or notary needed today, let me check if you qualify for a fee waiver."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "Asking about written tests, notarizing or fee waivers - Asking upfront saves a wasted trip - transfers often skip the written test, and eligible applicants can get a fee waiver.",
+        "ja": "筆記試験・公証・手数料免除（fee waiver）を確認する（先に確認しておくと二度手間を防げます。免許の切り替えでは筆記試験が免除されたり、条件次第で手数料免除を受けられたりします。）",
+        "ne": "लिखित जाँच, नोटरी वा शुल्क छुटबारे सोध्दा (सुरुमै सोध्दा समय जोगिन्छ - लाइसेन्स सार्दा जाँच नचाहिन सक्छ र योग्य भए शुल्क छुट पनि पाइन्छ।)",
+        "zh": "确认是否需要笔试、公证或费用减免（先开口问清能少跑冤枉路 - 驾照转入常常免笔试，符合条件还能减免手续费。）",
+        "ko": "필기시험 · 공증 · 수수료 면제 여부 묻기 (미리 물어보면 헛걸음을 줄일 수 있어요. 면허 이전 시 시험이 면제되기도 하고 대상자에겐 수수료 면제도 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking about written tests, notarizing or fee waivers",
+        "ja": "こちら、手数料免除（fee waiver）の対象になるか確認できますか？",
+        "ne": "यसमा म शुल्क छुट (fee waiver) को लागि योग्य छु कि हेर्न मिल्छ?",
+        "zh": "请问能帮我查一下这项申请是否符合费用减免条件吗？",
+        "ko": "혹시 이 신청에 수수료 면제 대상이 되는지 확인해 볼 수 있을까요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-r-6b-chunk1",
+      "en": "No written test or notary needed today.",
+      "spokenText": "No written test or notary needed today.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do I need the written test, and does this form have to be notarized?\" (Asking upfront saves a wasted trip - transfers often skip the written test, and eligible applicants can get a fee waiver.)",
+        "ja": "「Do I need the written test, and does this form have to be notarized?」と言われたときの返事（先に確認しておくと二度手間を防げます。免許の切り替えでは筆記試験が免除されたり、条件次第で手数料免除を受けられたりします。）",
+        "ne": "\"Do I need the written test, and does this form have to be notarized?\" भन्दा फर्काउने जवाफ (सुरुमै सोध्दा समय जोगिन्छ - लाइसेन्स सार्दा जाँच नचाहिन सक्छ र योग्य भए शुल्क छुट पनि पाइन्छ।)",
+        "zh": "当对方说“Do I need the written test, and does this form have to be notarized?”时的回应（先开口问清能少跑冤枉路 - 驾照转入常常免笔试，符合条件还能减免手续费。）",
+        "ko": "\"Do I need the written test, and does this form have to be notarized?\"라고 말을 걸어왔을 때의 대답 (미리 물어보면 헛걸음을 줄일 수 있어요. 면허 이전 시 시험이 면제되기도 하고 대상자에겐 수수료 면제도 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking about written tests, notarizing or fee waivers",
+        "ja": "今日は筆記試験も公証も不要ですよ。手数料免除の対象か確認しますね。",
+        "ne": "आज लिखित जाँच वा नोटरी चाहिँदैन - शुल्क छुट मिल्छ कि म हेरिदिन्छु है।",
+        "zh": "今天不需要考笔试也不用公证 - 我帮您查一下是否符合费用减免条件。",
+        "ko": "오늘은 필기시험도 공증도 필요 없어요. 수수료 면제 대상인지 바로 확인해 드릴게요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-r-6b-chunk2",
+      "en": "Let me check if you qualify for a fee waiver.",
+      "spokenText": "Let me check if you qualify for a fee waiver.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do I need the written test, and does this form have to be notarized?\" (Asking upfront saves a wasted trip - transfers often skip the written test, and eligible applicants can get a fee waiver.)",
+        "ja": "「Do I need the written test, and does this form have to be notarized?」と言われたときの返事（先に確認しておくと二度手間を防げます。免許の切り替えでは筆記試験が免除されたり、条件次第で手数料免除を受けられたりします。）",
+        "ne": "\"Do I need the written test, and does this form have to be notarized?\" भन्दा फर्काउने जवाफ (सुरुमै सोध्दा समय जोगिन्छ - लाइसेन्स सार्दा जाँच नचाहिन सक्छ र योग्य भए शुल्क छुट पनि पाइन्छ।)",
+        "zh": "当对方说“Do I need the written test, and does this form have to be notarized?”时的回应（先开口问清能少跑冤枉路 - 驾照转入常常免笔试，符合条件还能减免手续费。）",
+        "ko": "\"Do I need the written test, and does this form have to be notarized?\"라고 말을 걸어왔을 때의 대답 (미리 물어보면 헛걸음을 줄일 수 있어요. 면허 이전 시 시험이 면제되기도 하고 대상자에겐 수수료 면제도 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking about written tests, notarizing or fee waivers",
+        "ja": "今日は筆記試験も公証も不要ですよ。手数料免除の対象か確認しますね。",
+        "ne": "आज लिखित जाँच वा नोटरी चाहिँदैन - शुल्क छुट मिल्छ कि म हेरिदिन्छु है।",
+        "zh": "今天不需要考笔试也不用公证 - 我帮您查一下是否符合费用减免条件。",
+        "ko": "오늘은 필기시험도 공증도 필요 없어요. 수수료 면제 대상인지 바로 확인해 드릴게요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-p-3",
+      "en": "Sorry, there's a small typo in my name on line two.",
+      "spokenText": "Sorry, there's a small typo in my name on line two.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good catch, fixed! Sure, take a look - happy to retake it if you blinked.",
+        "spokenText": "Good catch, fixed! Sure, take a look, happy to retake it if you blinked."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "Catching a screen typo immediately & peeking at your ID photo - Fixing a letter on screen takes five seconds; fixing a printed ID means another DMV trip.",
+        "ja": "確定前に画面のスペルミスを指摘し、撮った写真を見せてもらう（確定前の画面なら5秒で直せますが、カード発行後だとDMVに再訪することになります。）",
+        "ne": "स्क्रिनमा हिज्जेको गल्ती सच्याउँदा र खिचिएको फोटो हेर्न माग्दा (स्क्रिनमै हुँदा ५ सेकेन्डमा सच्चिन्छ, कार्ड छापिएपछि फेरि DMV धाउनुपर्छ।)",
+        "zh": "当场纠正屏幕上的拼写错误并礼貌看一眼证件照（确认前在屏幕上改字母只需五秒钟，等实体卡印出来就得重跑一趟车管所。）",
+        "ko": "발급 전 화면 오타 즉시 수정 및 신분증 사진 확인하기 (확정 전 화면에서는 5초면 고치지만, 카드가 발급된 뒤엔 DMV에 다시 방문해야 해요.)"
+      },
+      "meaning": {
+        "en": "Catching a screen typo immediately & peeking at your ID photo",
+        "ja": "すみません、2行目の私の名前に少しスペルミスがあります。",
+        "ne": "माफ गर्नुस्, दोस्रो लाइनमा मेरो नामको हिज्जेमा सानो गल्ती रहेछ।",
+        "zh": "不好意思，第二行我的名字有一处小拼写错误。",
+        "ko": "죄송한데 두 번째 줄 제 이름에 작은 오타가 하나 있어요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-p-4",
+      "en": "Got it - any chance I can peek at how that photo came out?",
+      "spokenText": "Got it, any chance I can peek at how that photo came out?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good catch, fixed! Sure, take a look - happy to retake it if you blinked.",
+        "spokenText": "Good catch, fixed! Sure, take a look, happy to retake it if you blinked."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "Catching a screen typo immediately & peeking at your ID photo - Fixing a letter on screen takes five seconds; fixing a printed ID means another DMV trip.",
+        "ja": "確定前に画面のスペルミスを指摘し、撮った写真を見せてもらう（確定前の画面なら5秒で直せますが、カード発行後だとDMVに再訪することになります。）",
+        "ne": "स्क्रिनमा हिज्जेको गल्ती सच्याउँदा र खिचिएको फोटो हेर्न माग्दा (स्क्रिनमै हुँदा ५ सेकेन्डमा सच्चिन्छ, कार्ड छापिएपछि फेरि DMV धाउनुपर्छ।)",
+        "zh": "当场纠正屏幕上的拼写错误并礼貌看一眼证件照（确认前在屏幕上改字母只需五秒钟，等实体卡印出来就得重跑一趟车管所。）",
+        "ko": "발급 전 화면 오타 즉시 수정 및 신분증 사진 확인하기 (확정 전 화면에서는 5초면 고치지만, 카드가 발급된 뒤엔 DMV에 다시 방문해야 해요.)"
+      },
+      "meaning": {
+        "en": "Catching a screen typo immediately & peeking at your ID photo",
+        "ja": "わかりました。写真どんなふうに写ったかチラッと見せていただけますか？",
+        "ne": "बुझेँ - फोटो कस्तो आयो एकचोटि हेर्न मिल्छ कि?",
+        "zh": "好的 - 请问能让我看一眼刚才照片拍得怎么样吗？",
+        "ko": "네 - 혹시 방금 찍은 사진이 어떻게 나왔는지 살짝 볼 수 있을까요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 95,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-r-7",
+      "en": "Good catch, fixed! Sure, take a look - happy to retake it if you blinked.",
+      "spokenText": "Good catch, fixed! Sure, take a look, happy to retake it if you blinked.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry, there's a small typo in my name on line two.\" (Fixing a letter on screen takes five seconds; fixing a printed ID means another DMV trip.)",
+        "ja": "「Sorry, there's a small typo in my name on line two.」と言われたときの返事（確定前の画面なら5秒で直せますが、カード発行後だとDMVに再訪することになります。）",
+        "ne": "\"Sorry, there's a small typo in my name on line two.\" भन्दा फर्काउने जवाफ (स्क्रिनमै हुँदा ५ सेकेन्डमा सच्चिन्छ, कार्ड छापिएपछि फेरि DMV धाउनुपर्छ।)",
+        "zh": "当对方说“Sorry, there's a small typo in my name on line two.”时的回应（确认前在屏幕上改字母只需五秒钟，等实体卡印出来就得重跑一趟车管所。）",
+        "ko": "\"Sorry, there's a small typo in my name on line two.\"라고 말을 걸어왔을 때의 대답 (확정 전 화면에서는 5초면 고치지만, 카드가 발급된 뒤엔 DMV에 다시 방문해야 해요.)"
+      },
+      "meaning": {
+        "en": "Catching a screen typo immediately & peeking at your ID photo",
+        "ja": "よく気づきましたね、直しました！どうぞご覧ください。目をつぶっていたら撮り直しますよ。",
+        "ne": "धन्न देख्नुभयो, सच्याएँ! ल हेर्नुस् - आँखा चिम्लिएको भए फेरि खिचिदिन्छु है।",
+        "zh": "幸好您发现了，已经改好！您看一眼，如果闭眼了我很乐意帮您重拍。",
+        "ko": "잘 찾아내셨네요, 고쳤어요! 한번 보세요, 눈 감으셨으면 다시 찍어 드릴게요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 96,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-p-5",
+      "en": "Does this paper temporary license work for driving right away?",
+      "spokenText": "Does this paper temporary license work for driving right away?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Works right away, and your plastic card arrives in two weeks!",
+        "spokenText": "Works right away, and your plastic card arrives in two weeks!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "Checking paper temporary licenses & card mail timing - Plastic cards mail out in 1 to 3 weeks while your paper temporary license covers driving right away.",
+        "ja": "紙の仮免許証がすぐ使えるかと本カードの郵送時期を聞く（プラスチック製の本カードは1〜3週間で郵送され、その間は紙の仮免許で運転できます。）",
+        "ne": "कागजको अस्थायी लाइसेन्स र सक्कली कार्ड आउने समय सोध्दा (सक्कली प्लास्टिक कार्ड १-३ हप्तामा हुलाकबाट आउँछ, त्यतिन्जेल कागजको अस्थायी लाइसेन्सले गाडी चलाउन मिल्छ।)",
+        "zh": "确认纸质临时驾照的效力及实体卡寄到时间（塑料实体卡通常在 1 到 3 周内寄到，期间凭纸质临时驾照即可开车。）",
+        "ko": "종이 임시면허증 효력과 실물 카드 배송 기간 묻기 (플라스틱 실물 카드는 1~3주 내 우편으로 오고, 그사이에는 종이 임시면허증으로 운전할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking paper temporary licenses & card mail timing",
+        "ja": "この紙の仮免許証で、今日からすぐ運転しても大丈夫ですか？",
+        "ne": "यो कागजको अस्थायी लाइसेन्सले आजैदेखि गाडी चलाउन मिल्छ?",
+        "zh": "凭这张纸质临时驾照，我现在就可以直接开车上路吗？",
+        "ko": "이 종이 임시면허증으로 당장 오늘부터 운전해도 되나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 97,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-p-6",
+      "en": "Roughly how many weeks until the physical card arrives in the mail?",
+      "spokenText": "Roughly how many weeks until the physical card arrives in the mail?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Works right away, and your plastic card arrives in two weeks!",
+        "spokenText": "Works right away, and your plastic card arrives in two weeks!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "Checking paper temporary licenses & card mail timing - Plastic cards mail out in 1 to 3 weeks while your paper temporary license covers driving right away.",
+        "ja": "紙の仮免許証がすぐ使えるかと本カードの郵送時期を聞く（プラスチック製の本カードは1〜3週間で郵送され、その間は紙の仮免許で運転できます。）",
+        "ne": "कागजको अस्थायी लाइसेन्स र सक्कली कार्ड आउने समय सोध्दा (सक्कली प्लास्टिक कार्ड १-३ हप्तामा हुलाकबाट आउँछ, त्यतिन्जेल कागजको अस्थायी लाइसेन्सले गाडी चलाउन मिल्छ।)",
+        "zh": "确认纸质临时驾照的效力及实体卡寄到时间（塑料实体卡通常在 1 到 3 周内寄到，期间凭纸质临时驾照即可开车。）",
+        "ko": "종이 임시면허증 효력과 실물 카드 배송 기간 묻기 (플라스틱 실물 카드는 1~3주 내 우편으로 오고, 그사이에는 종이 임시면허증으로 운전할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking paper temporary licenses & card mail timing",
+        "ja": "実物のカードが郵送で届くまで、だいたい何週間くらいかかりますか？",
+        "ne": "सक्कली कार्ड हुलाकबाट आइपुग्न अन्दाजी कति हप्ता लाग्छ?",
+        "zh": "实体卡大概需要几周才会寄到？",
+        "ko": "실물 카드가 우편으로 도착하기까지 대략 몇 주 정도 걸리나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-r-8",
+      "en": "Works right away, and your plastic card arrives in two weeks!",
+      "spokenText": "Works right away, and your plastic card arrives in two weeks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "DMV & REAL ID",
+        "ja": "DMVとREAL ID申請",
+        "ne": "DMV र REAL ID",
+        "zh": "车管所与 REAL ID",
+        "ko": "DMV와 REAL ID"
+      },
+      "contextCue": {
+        "en": "When someone says \"Does this paper temporary license work for driving right away?\" (Plastic cards mail out in 1 to 3 weeks while your paper temporary license covers driving right away.)",
+        "ja": "「Does this paper temporary license work for driving right away?」と言われたときの返事（プラスチック製の本カードは1〜3週間で郵送され、その間は紙の仮免許で運転できます。）",
+        "ne": "\"Does this paper temporary license work for driving right away?\" भन्दा फर्काउने जवाफ (सक्कली प्लास्टिक कार्ड १-३ हप्तामा हुलाकबाट आउँछ, त्यतिन्जेल कागजको अस्थायी लाइसेन्सले गाडी चलाउन मिल्छ।)",
+        "zh": "当对方说“Does this paper temporary license work for driving right away?”时的回应（塑料实体卡通常在 1 到 3 周内寄到，期间凭纸质临时驾照即可开车。）",
+        "ko": "\"Does this paper temporary license work for driving right away?\"라고 말을 걸어왔을 때의 대답 (플라스틱 실물 카드는 1~3주 내 우편으로 오고, 그사이에는 종이 임시면허증으로 운전할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking paper temporary licenses & card mail timing",
+        "ja": "すぐ運転できますよ。プラスチックのカードは2週間ほどで届きます！",
+        "ne": "आजैदेखि चल्छ, अनि सक्कली प्लास्टिक कार्ड चाहिँ दुई हप्तामा आइपुग्छ!",
+        "zh": "马上就能用，您的实体塑料卡两周左右寄到！",
+        "ko": "오늘 바로 쓰실 수 있고, 실물 카드는 2주 뒤에 도착해요!"
+      },
+      "scene": "bank-post-desk",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-p-7",
+      "en": "Welcome! Could I get your birthday and the last four of your Social?",
+      "spokenText": "Welcome! Could I get your birthday and the last four of your Social?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "November fourth, two thousand one - and the last four are 4-8-2-0.",
+        "spokenText": "November fourth, two thousand one, and the last four are four eight two zero."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "HR & Visa Documents",
+        "ja": "本人確認とステータス書類",
+        "ne": "कागजात र स्टाटस रुजु",
+        "zh": "身份核验与签证文件",
+        "ko": "본인 확인과 체류 서류"
+      },
+      "contextCue": {
+        "en": "Stating your birthday, ZIP code & last four of your Social - Saying the month name aloud prevents 11/04 vs. 04/11 date mix-ups, and desks ask only for the final four digits so your full SSN stays private.",
+        "ja": "生年月日（月名入り）・郵便番号・SSNの下4桁だけを伝える（月の名前を声に出せば月日を取り違えません。また、後ろの人に全桁が聞こえないよう下4桁だけで本人確認します。）",
+        "ne": "जन्ममिति, जिप कोड र सोसलको अन्तिम चार अंक मात्र बताउँदा (महिनाको नाम बोल्दा मिति झुक्किँदैन, र गोपनीयताको लागि पूरा SSN नभनी अन्तिम चार अंक मात्र भनिन्छ।)",
+        "zh": "清晰报出生日、邮编并安全报出社安号最后四位（读出月份名可防止 11/04 和 04/11 混淆，只报社安号最后四位也能保护隐私。）",
+        "ko": "생년월일, 우편번호(ZIP), 사회보장번호 끝 네 자리 말하기 (달 이름을 직접 말하면 날짜 혼동을 막고, 끝 네 자리만 말해 개인정보도 보호할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Stating your birthday, ZIP code & last four of your Social",
+        "ja": "ようこそ！生年月日とソーシャルセキュリティ番号の下4桁をいただけますか？",
+        "ne": "स्वागत छ! तपाईंको जन्ममिति र सोसलको अन्तिम चार अंक भन्नुहुन्छ कि?",
+        "zh": "欢迎！能报一下您的生日和社安号最后四位吗？",
+        "ko": "환영합니다! 생년월일이랑 사회보장번호 끝 네 자리 알려주시겠어요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 100,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l72-r-9",
+      "en": "November fourth, two thousand one - and the last four are 4-8-2-0.",
+      "spokenText": "November fourth, two thousand one, and the last four are four eight two zero.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "HR & Visa Documents",
+        "ja": "本人確認とステータス書類",
+        "ne": "कागजात र स्टाटस रुजु",
+        "zh": "身份核验与签证文件",
+        "ko": "본인 확인과 체류 서류"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome! Could I get your birthday and the last four of your Social?\" (Saying the month name aloud prevents 11/04 vs. 04/11 date mix-ups, and desks ask only for the final four digits so your full SSN stays private.)",
+        "ja": "「Welcome! Could I get your birthday and the last four of your Social?」と言われたときの返事（月の名前を声に出せば月日を取り違えません。また、後ろの人に全桁が聞こえないよう下4桁だけで本人確認します。）",
+        "ne": "\"Welcome! Could I get your birthday and the last four of your Social?\" भन्दा फर्काउने जवाफ (महिनाको नाम बोल्दा मिति झुक्किँदैन, र गोपनीयताको लागि पूरा SSN नभनी अन्तिम चार अंक मात्र भनिन्छ।)",
+        "zh": "当对方说“Welcome! Could I get your birthday and the last four of your Social?”时的回应（读出月份名可防止 11/04 和 04/11 混淆，只报社安号最后四位也能保护隐私。）",
+        "ko": "\"Welcome! Could I get your birthday and the last four of your Social?\"라고 말을 걸어왔을 때의 대답 (달 이름을 직접 말하면 날짜 혼동을 막고, 끝 네 자리만 말해 개인정보도 보호할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Stating your birthday, ZIP code & last four of your Social",
+        "ja": "2001年11月4日で、下4桁は 4-8-2-0 です。",
+        "ne": "नोभेम्बर चार, दुई हजार एक - अनि अन्तिम चार अंक ४-८-२-० हो।",
+        "zh": "2001年11月4日，最后四位是 4-8-2-0。",
+        "ko": "2001년 11월 4일이고, 끝 네 자리는 4-8-2-0이에요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 101,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l72-r-10",
+      "en": "My ZIP code is 0-2-1-3-9, and my phone is 617-555-0148.",
+      "spokenText": "My ZIP code is zero two one three nine, and my phone is six one seven, five five five, zero one four eight.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "HR & Visa Documents",
+        "ja": "本人確認とステータス書類",
+        "ne": "कागजात र स्टाटस रुजु",
+        "zh": "身份核验与签证文件",
+        "ko": "본인 확인과 체류 서류"
+      },
+      "contextCue": {
+        "en": "When someone says \"Welcome! Could I get your birthday and the last four of your Social?\" (Saying the month name aloud prevents 11/04 vs. 04/11 date mix-ups, and desks ask only for the final four digits so your full SSN stays private.)",
+        "ja": "「Welcome! Could I get your birthday and the last four of your Social?」と言われたときの返事（月の名前を声に出せば月日を取り違えません。また、後ろの人に全桁が聞こえないよう下4桁だけで本人確認します。）",
+        "ne": "\"Welcome! Could I get your birthday and the last four of your Social?\" भन्दा फर्काउने जवाफ (महिनाको नाम बोल्दा मिति झुक्किँदैन, र गोपनीयताको लागि पूरा SSN नभनी अन्तिम चार अंक मात्र भनिन्छ।)",
+        "zh": "当对方说“Welcome! Could I get your birthday and the last four of your Social?”时的回应（读出月份名可防止 11/04 和 04/11 混淆，只报社安号最后四位也能保护隐私。）",
+        "ko": "\"Welcome! Could I get your birthday and the last four of your Social?\"라고 말을 걸어왔을 때의 대답 (달 이름을 직접 말하면 날짜 혼동을 막고, 끝 네 자리만 말해 개인정보도 보호할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Stating your birthday, ZIP code & last four of your Social",
+        "ja": "郵便番号は 0-2-1-3-9、電話番号は 617-555-0148 です。",
+        "ne": "मेरो जिप कोड ०-२-१-३-९ हो, र फोन नम्बर ६१७-५५५-०१४८ हो।",
+        "zh": "我的邮编是 0-2-1-3-9，电话是 617-555-0148。",
+        "ko": "우편번호는 0-2-1-3-9이고, 전화번호는 617-555-0148이에요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 102,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l72-p-8",
+      "en": "Did you bring your passport and visa documents today?",
+      "spokenText": "Did you bring your passport and visa documents today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Here's my passport, my I-94 printout, and my signed I-20.",
+        "spokenText": "Here's my passport, my I ninety-four printout, and my signed I twenty."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "HR & Visa Documents",
+        "ja": "本人確認とステータス書類",
+        "ne": "कागजात र स्टाटस रुजु",
+        "zh": "身份核验与签证文件",
+        "ko": "본인 확인과 체류 서류"
+      },
+      "contextCue": {
+        "en": "Presenting your passport & visa or work documents - Naming each document aloud as you hand the folder over speeds up verification.",
+        "ja": "パスポートとI-20・I-94・EADなどの滞在書類を提示する（クリアファイルから出しながら各書類の名前を口頭で添えると、確認がぐっと早くなります。）",
+        "ne": "पासपोर्ट र भिसा वा काम गर्ने अनुमतिपत्र बुझाउँदा (कागजात दिँदै प्रत्येकको नाम भनिदिँदा जाँच छिटो टुंगिन्छ।)",
+        "zh": "递交护照与签证或工作许可文件（递材料时顺口报出每份文件的名称，核验会快很多。）",
+        "ko": "여권 및 비자·취업 허가 서류 제출하기 (서류를 건네면서 각각의 이름을 함께 말해 주면 확인 절차가 훨씬 빨라져요.)"
+      },
+      "meaning": {
+        "en": "Presenting your passport & visa or work documents",
+        "ja": "本日、パスポートとビザ関連の書類はお持ちですか？",
+        "ne": "आज पासपोर्ट र भिसासम्बन्धी कागजात ल्याउनुभएको छ?",
+        "zh": "今天带护照和签证文件了吗？",
+        "ko": "오늘 여권이랑 비자 서류 챙겨 오셨나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 103,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l72-r-11",
+      "en": "Here's my passport, my I-94 printout, and my signed I-20.",
+      "spokenText": "Here's my passport, my I ninety-four printout, and my signed I twenty.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "HR & Visa Documents",
+        "ja": "本人確認とステータス書類",
+        "ne": "कागजात र स्टाटस रुजु",
+        "zh": "身份核验与签证文件",
+        "ko": "본인 확인과 체류 서류"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you bring your passport and visa documents today?\" (Naming each document aloud as you hand the folder over speeds up verification.)",
+        "ja": "「Did you bring your passport and visa documents today?」と言われたときの返事（クリアファイルから出しながら各書類の名前を口頭で添えると、確認がぐっと早くなります。）",
+        "ne": "\"Did you bring your passport and visa documents today?\" भन्दा फर्काउने जवाफ (कागजात दिँदै प्रत्येकको नाम भनिदिँदा जाँच छिटो टुंगिन्छ।)",
+        "zh": "当对方说“Did you bring your passport and visa documents today?”时的回应（递材料时顺口报出每份文件的名称，核验会快很多。）",
+        "ko": "\"Did you bring your passport and visa documents today?\"라고 말을 걸어왔을 때의 대답 (서류를 건네면서 각각의 이름을 함께 말해 주면 확인 절차가 훨씬 빨라져요.)"
+      },
+      "meaning": {
+        "en": "Presenting your passport & visa or work documents",
+        "ja": "こちらがパスポート、印刷したI-94、署名済みのI-20です。",
+        "ne": "यी मेरो पासपोर्ट, I-94 को प्रिन्ट र हस्ताक्षर भएको I-20 हुन्।",
+        "zh": "这是我的护照、I-94打印件和签好字的 I-20。",
+        "ko": "여기 여권이랑 I-94 출력본, 그리고 서명된 I-20입니다."
+      },
+      "scene": "bank-post-desk",
+      "seed": 104,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-r-12",
+      "en": "I'm on STEM OPT - here's my EAD card.",
+      "spokenText": "I'm on STEM O P T, here's my E A D card.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "HR & Visa Documents",
+        "ja": "本人確認とステータス書類",
+        "ne": "कागजात र स्टाटस रुजु",
+        "zh": "身份核验与签证文件",
+        "ko": "본인 확인과 체류 서류"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you bring your passport and visa documents today?\" (Naming each document aloud as you hand the folder over speeds up verification.)",
+        "ja": "「Did you bring your passport and visa documents today?」と言われたときの返事（クリアファイルから出しながら各書類の名前を口頭で添えると、確認がぐっと早くなります。）",
+        "ne": "\"Did you bring your passport and visa documents today?\" भन्दा फर्काउने जवाफ (कागजात दिँदै प्रत्येकको नाम भनिदिँदा जाँच छिटो टुंगिन्छ।)",
+        "zh": "当对方说“Did you bring your passport and visa documents today?”时的回应（递材料时顺口报出每份文件的名称，核验会快很多。）",
+        "ko": "\"Did you bring your passport and visa documents today?\"라고 말을 걸어왔을 때의 대답 (서류를 건네면서 각각의 이름을 함께 말해 주면 확인 절차가 훨씬 빨라져요.)"
+      },
+      "meaning": {
+        "en": "Presenting your passport & visa or work documents",
+        "ja": "STEM OPTで滞在しています。こちらがEADカードです。",
+        "ne": "म STEM OPT मा छु - यो मेरो EAD कार्ड हो।",
+        "zh": "我目前是 STEM OPT 身份 - 这是我的 EAD 工卡。",
+        "ko": "저는 STEM OPT 신분이고, 여기 제 EAD 카드예요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 105,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-p-9",
+      "en": "My legal name on my passport is Jihoon, and I go by Leo.",
+      "spokenText": "My legal name on my passport is Jihoon, and I go by Leo.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it - we'll use your legal name on tax forms and Leo on your badge.",
+        "spokenText": "Got it, we'll use your legal name on tax forms and Leo on your badge."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "HR & Visa Documents",
+        "ja": "本人確認とステータス書類",
+        "ne": "कागजात र स्टाटस रुजु",
+        "zh": "身份核验与签证文件",
+        "ko": "본인 확인과 체류 서류"
+      },
+      "contextCue": {
+        "en": "Clarifying legal passport name vs. preferred name - Tax and visa forms must match your passport letter for letter, while badges can use your everyday name.",
+        "ja": "パスポートの本名と、普段呼ばれる通称を分けて伝える（税務やビザの書類はパスポート表記と完全に一致させ、社員証や学生証には普段使う名前を入れられます。）",
+        "ne": "पासपोर्टको आधिकारिक नाम र बोलाउने नाम खुलाउँदा (कर र भिसा फारममा पासपोर्टकै नाम लेखिन्छ, तर परिचय ब्याजमा बोलाउने नाम राख्न मिल्छ।)",
+        "zh": "说明护照法定姓名与日常常用名（税务和签证表格必须严格对照护照拼写，工牌或胸卡可以印日常常用名。）",
+        "ko": "여권상 법적 이름과 선호 이름 구분해 알리기 (세금과 비자 서류는 여권 철자대로 적어야 하고, 사원증이나 학생증에는 평소 쓰는 이름을 넣을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Clarifying legal passport name vs. preferred name",
+        "ja": "パスポート上の本名はジフンで、普段はレオで通っています。",
+        "ne": "मेरो पासपोर्टको आधिकारिक नाम जिहुन हो, र मलाई लियो भनेर बोलाइन्छ।",
+        "zh": "我护照上的法定名字是 Jihoon，平时大家叫我 Leo。",
+        "ko": "여권상 법적 이름은 지훈이고, 평소에는 리오라고 불려요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 106,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-r-13a",
+      "en": "Got it - we'll use your legal name on tax forms and Leo on your badge.",
+      "spokenText": "Got it, we'll use your legal name on tax forms and Leo on your badge.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "HR & Visa Documents",
+        "ja": "本人確認とステータス書類",
+        "ne": "कागजात र स्टाटस रुजु",
+        "zh": "身份核验与签证文件",
+        "ko": "본인 확인과 체류 서류"
+      },
+      "contextCue": {
+        "en": "When someone says \"My legal name on my passport is Jihoon, and I go by Leo.\" (Tax and visa forms must match your passport letter for letter, while badges can use your everyday name.)",
+        "ja": "「My legal name on my passport is Jihoon, and I go by Leo.」と言われたときの返事（税務やビザの書類はパスポート表記と完全に一致させ、社員証や学生証には普段使う名前を入れられます。）",
+        "ne": "\"My legal name on my passport is Jihoon, and I go by Leo.\" भन्दा फर्काउने जवाफ (कर र भिसा फारममा पासपोर्टकै नाम लेखिन्छ, तर परिचय ब्याजमा बोलाउने नाम राख्न मिल्छ।)",
+        "zh": "当对方说“My legal name on my passport is Jihoon, and I go by Leo.”时的回应（税务和签证表格必须严格对照护照拼写，工牌或胸卡可以印日常常用名。）",
+        "ko": "\"My legal name on my passport is Jihoon, and I go by Leo.\"라고 말을 걸어왔을 때의 대답 (세금과 비자 서류는 여권 철자대로 적어야 하고, 사원증이나 학생증에는 평소 쓰는 이름을 넣을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Clarifying legal passport name vs. preferred name",
+        "ja": "承知しました。税務書類は本名、IDバッジはレオで登録しますね。",
+        "ne": "बुझेँ - कर फारममा आधिकारिक नाम र ब्याजमा लियो नै राखिदिन्छौँ।",
+        "zh": "明白 - 税务表格用您的法定姓名，工牌上印 Leo。",
+        "ko": "알겠습니다. 세금 서류에는 법적 이름으로 적고 출입증에는 리오로 넣어 드릴게요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 107,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-p-10",
+      "en": "Do I get my original documents right back after you scan them?",
+      "spokenText": "Do I get my original documents right back after you scan them?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes, we hand your passport and signed originals right back after scanning.",
+        "spokenText": "Yes, we hand your passport and signed originals right back after scanning."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "HR & Visa Documents",
+        "ja": "本人確認とステータス書類",
+        "ne": "कागजात र स्टाटस रुजु",
+        "zh": "身份核验与签证文件",
+        "ko": "본인 확인과 체류 서류"
+      },
+      "contextCue": {
+        "en": "Making sure you get original documents right back - Always keep signed originals like your I-20 or EAD card with you - offices only keep scans on file.",
+        "ja": "スキャン後に書類の原本をすぐ返してもらえるか確認する（I-20やEADの原本は預けず必ず手元に戻しましょう。窓口で保管するのはスキャンデータだけです。）",
+        "ne": "स्क्यानपछि सक्कली कागजात तुरुन्तै फिर्ता पाइन्छ कि सोध्दा (I-20 वा EAD जस्ता सक्कली कागजात कहिल्यै नछोड्नुहोस् - कार्यालयले स्क्यान मात्र राख्छ।)",
+        "zh": "确认扫描完当场退还文件原件（I-20 和 EAD 原件扫描后务必当场收回，办事处只保留扫描件存档。）",
+        "ko": "스캔 후 서류 원본을 바로 돌려받는지 확인하기 (I-20·EAD 원본은 창구에서 스캔만 하므로 확인이 끝나면 반드시 바로 돌려받아 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Making sure you get original documents right back",
+        "ja": "スキャンしていただいたあと、原本はこの場ですぐ返してもらえますか？",
+        "ne": "तपाईंले स्क्यान गरिसकेपछि सक्कली कागजात अहिल्यै फिर्ता पाइन्छ नि?",
+        "zh": "请问您扫描完之后，原件是当场就还给我吗？",
+        "ko": "스캔하신 뒤에 서류 원본은 지금 바로 돌려받는 거죠?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 108,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l72-r-13",
+      "en": "Yes, we hand your passport and signed originals right back after scanning.",
+      "spokenText": "Yes, we hand your passport and signed originals right back after scanning.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "HR & Visa Documents",
+        "ja": "本人確認とステータス書類",
+        "ne": "कागजात र स्टाटस रुजु",
+        "zh": "身份核验与签证文件",
+        "ko": "본인 확인과 체류 서류"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do I get my original documents right back after you scan them?\" (Always keep signed originals like your I-20 or EAD card with you - offices only keep scans on file.)",
+        "ja": "「Do I get my original documents right back after you scan them?」と言われたときの返事（I-20やEADの原本は預けず必ず手元に戻しましょう。窓口で保管するのはスキャンデータだけです。）",
+        "ne": "\"Do I get my original documents right back after you scan them?\" भन्दा फर्काउने जवाफ (I-20 वा EAD जस्ता सक्कली कागजात कहिल्यै नछोड्नुहोस् - कार्यालयले स्क्यान मात्र राख्छ।)",
+        "zh": "当对方说“Do I get my original documents right back after you scan them?”时的回应（I-20 和 EAD 原件扫描后务必当场收回，办事处只保留扫描件存档。）",
+        "ko": "\"Do I get my original documents right back after you scan them?\"라고 말을 걸어왔을 때의 대답 (I-20·EAD 원본은 창구에서 스캔만 하므로 확인이 끝나면 반드시 바로 돌려받아 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Making sure you get original documents right back",
+        "ja": "はい、スキャンが終わったらパスポートも署名入りの原本もすぐお返しします。",
+        "ne": "हजुर, स्क्यान गरेपछि पासपोर्ट र हस्ताक्षर गरिएका सक्कली कागजात तुरुन्तै फिर्ता दिन्छौँ।",
+        "zh": "是的，扫描完就把您的护照和签名原件当场还给您。",
+        "ko": "네, 스캔이 끝나면 여권과 서명된 원본 서류는 바로 돌려드려요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 109,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l72-q1",
+      "prompt": {
+        "en": "At an HR onboarding desk, the coordinator asks: 'Can I get your date of birth and the last four of your Social?' You were born July 8, 1999, and your SSN ends in 4820. What do you say?",
+        "ja": "入社手続きの窓口で「生年月日とソーシャルセキュリティ番号の下4桁をお願いします」と言われました。1999年7月8日生まれで末尾が4820のとき、どう答えますか？",
+        "ne": "HR डेस्कमा कोअर्डिनेटरले सोध्छन्: 'तपाईंको जन्ममिति र सोसलको अन्तिम चार अंक पाऊँ न?' तपाईंको जन्म जुलाई ८, १९९९ र अन्तिम अंक ४८२० हो भने के भन्नुहुन्छ?",
+        "zh": "在入职办理窗口，专员问：“请报一下出生日期和社安号后四位？”你生于 1999 年 7 月 8 日，尾号是 4820，该怎么说？",
+        "ko": "인사팀 온보딩 창구에서 담당자가 '생년월일과 소셜 번호 마지막 네 자리를 알려주시겠어요?'라고 묻습니다. 1999년 7월 8일생이고 끝자리가 4820일 때 어떻게 답할까요?"
+      },
+      "options": [
+        "Eighth of seven, nineteen ninety-nine, and I will shout all nine digits.",
+        "July eighth, ninety-nine - and the last four are 4-8-2-0.",
+        "08/07/99 and I don't know what last four means.",
+        "My birthday is summer ninety-nine."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Saying the month name aloud prevents MM/DD vs. DD/MM confusion, and reading just the final four digits protects your privacy.",
+        "ja": "月名を声に出して言えば月と日の取り違えが起きず、下4桁だけを伝えることで個人情報の漏洩も防げます。",
+        "ne": "महिनाको नाम नै भनिदिँदा महिना र गते झुक्किँदैन, र अन्तिम चार अंक मात्र भन्नु गोपनीयताको हिसाबले सुरक्षित हुन्छ।",
+        "zh": "直接读出月份名称能防止月日顺序搞混，只报后四位数字也能保护个人隐私。",
+        "ko": "달 이름을 직접 말하면 월/일 순서가 헷갈리지 않고, 끝 네 자리만 말하면 개인정보도 안전하게 지킬 수 있어요."
+      }
+    },
+    {
+      "id": "l72-q2",
+      "prompt": {
+        "en": "At the DMV counter for your REAL ID, the clerk says: 'I need two physical proofs of residency with your current street address.' Which response works?",
+        "ja": "REAL ID申請のDMV窓口で「現住所が記載された紙の居住証明が2点必要です」と言われました。無事通る返答はどれですか？",
+        "ne": "REAL ID बनाउँदा DMV कर्मचारीले भन्छन्: 'तपाईंको हालको ठेगाना देखिने कागजी बसोबास प्रमाण दुईवटा चाहिन्छ।' कुन जवाफ सही हुन्छ?",
+        "zh": "在 DMV 办理 REAL ID 时，办事员说：“我需要两份印有您现住址的纸质居住证明。”哪种回答能顺利过关？",
+        "ko": "REAL ID 발급을 위해 간 DMV 창구에서 직원이 '현재 주소가 적힌 실물 거주 증빙 서류 두 장이 필요합니다'라고 합니다. 통과되는 답변은 무엇일까요?"
+      },
+      "options": [
+        "Can I hold up two PDF files on my phone screen?",
+        "I memorized my address, let me tell you verbally.",
+        "I brought my signed lease and last month's electric bill.",
+        "Here is my gym membership card with no address."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "DMV counters turn away phone PDFs for REAL ID, so bringing two printed official documents like a lease and utility bill is essential.",
+        "ja": "REAL ID手続きではスマホ画面のPDFは断られるため、賃貸契約書や公共料金請求書など紙の印刷物を2点出す必要があります。",
+        "ne": "REAL ID को लागि फोनको PDF नचल्ने हुनाले भाडा सम्झौता र बिजुलीको बिल जस्ता दुईवटा छापिएका कागजात देखाउनुपर्छ।",
+        "zh": "车管所办 REAL ID 通常拒收手机屏幕上的 PDF，带上租房合同和水电账单两份纸质文件才能顺利办理。",
+        "ko": "REAL ID 신청 시 휴대폰 화면 PDF는 거절되므로 임대 계약서와 공과금 고지서 같은 실물 출력본 두 장을 제시해야 해요."
+      }
+    },
+    {
+      "id": "l72-q3",
+      "prompt": {
+        "en": "You don't drive, but you want an official DMV photo ID so you don't have to carry your passport everywhere. How do you explain this at the counter?",
+        "ja": "運転はしませんが、パスポートを毎回持ち歩かなくて済むよう公式の写真付きIDを作りたいです。窓口でどう伝えますか？",
+        "ne": "तपाईं गाडी चलाउनुहुन्न तर जताततै पासपोर्ट बोक्न नपरोस् भनेर आधिकारिक फोटो आईडी बनाउन चाहनुहुन्छ। काउन्टरमा के भन्नुहुन्छ?",
+        "zh": "你不开车，但想办一张官方带照片身份证，省得天天随身带护照。在窗口该怎么说明？",
+        "ko": "운전은 하지 않지만 여권을 매번 들고 다니지 않도록 공식 사진 신분증을 만들고 싶습니다. 창구에서 어떻게 말할까요?"
+      },
+      "options": [
+        "I don't drive yet, so I'm applying for a non-driver state ID.",
+        "Give me a driver's license without any driving test.",
+        "I want a fake car card for restaurants.",
+        "Can you stamp my passport into a license?"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "'Non-driver state ID' is the exact official term for a DMV photo card issued to residents who don't drive.",
+        "ja": "運転しない居住者向けにDMVが発行する写真付き身分証は、non-driver state ID と伝えるとすぐ通じます。",
+        "ne": "गाडी नचलाउनेहरूका लागि DMV ले दिने फोटोसहितको परिचयपत्रलाई 'non-driver state ID' भनिन्छ।",
+        "zh": "车管所专为不开车居民签发的官方照片身份证就叫 non-driver state ID。",
+        "ko": "운전하지 않는 거주자에게 DMV가 발급하는 공식 신분증 명칭이 바로 'non-driver state ID'예요."
+      }
+    },
+    {
+      "id": "l72-q4",
+      "prompt": {
+        "en": "Before the clerk hits print on your ID application, you notice an extra letter in your middle name on the review screen. What do you say right away?",
+        "ja": "係員がID申請を確定する直前、確認画面のミドルネームに余分な文字が入っているのに気づきました。その場で何と言いますか？",
+        "ne": "कर्मचारीले आईडी फारम फाइनल गर्नुअघि स्क्रिनमा आफ्नो मिडल नेममा एउटा अक्षर गल्ती देख्नुभयो। तुरुन्तै के भन्नुहुन्छ?",
+        "zh": "办事员点击最终提交前，你在核对屏幕上发现自己中间名多打了一个字母。你该马上怎么说？",
+        "ko": "직원이 신청서를 최종 확정하기 직전, 확인 화면에서 미들네임 철자가 틀린 것을 발견했습니다. 바로 뭐라고 말할까요?"
+      },
+      "options": [
+        "Wait until the plastic card arrives, then I will complain.",
+        "You typed my name badly!",
+        "Never mind, wrong names on IDs don't matter.",
+        "Sorry, before we finalize this - there's a small typo in my middle name on line two."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Polite, immediate intervention ('before we finalize this - there's a small typo...') gets it fixed in two seconds before anything prints.",
+        "ja": "before we finalize this と前置きして small typo を穏やかに指摘すれば、印刷前に数秒で直してもらえます。",
+        "ne": "'before we finalize this' भन्दै नम्रतापूर्वक गल्ती देखाएमा कार्ड छापिनुअघि दुई सेकेन्डमै सच्याइन्छ।",
+        "zh": "礼貌及时地说出 before we finalize this 并指出 small typo，办事员两秒钟就能在制卡前改好。",
+        "ko": "'before we finalize this'라며 부드럽게 오타를 짚어 주면 인쇄되기 전에 몇 초 만에 바로 수정할 수 있어요."
+      }
+    },
+    {
+      "id": "l72-q5",
+      "prompt": {
+        "en": "The DMV clerk hands you a printed paper temporary license and says your plastic card will come in the mail. You plan to drive home today - what should you confirm?",
+        "ja": "窓口で紙の仮免許証を渡され、本カードは郵送になると言われました。今日このあと運転して帰る予定のとき、どう確認しますか？",
+        "ne": "DMV कर्मचारीले कागजको अस्थायी लाइसेन्स दिँदै सक्कली कार्ड हुलाकमा आउँछ भन्छन्। आजै गाडी चलाएर घर जानु छ भने के पक्का गर्नुहुन्छ?",
+        "zh": "DMV 办事员递给你一张纸质临时驾照，说塑料卡之后邮寄。你今天就要开车回家，该怎么确认？",
+        "ko": "DMV 직원이 종이 임시면허증을 건네며 실물 카드는 우편으로 온다고 합니다. 당장 오늘 운전해서 집에 가야 할 때 어떻게 확인할까요?"
+      },
+      "options": [
+        "Can I laminate this paper into a REAL ID myself?",
+        "Should I leave my car at the DMV for three weeks?",
+        "Does this paper temporary license work for driving right away?",
+        "Why didn't you print plastic right now?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Confirming that the 'paper temporary license' works for driving right away gives you clear peace of mind while waiting for mail delivery.",
+        "ja": "paper temporary license で今日から運転してよいか確認しておけば、本カードが届くまでの間も安心して運転できます。",
+        "ne": "'paper temporary license' ले आजैदेखि गाडी चलाउन मिल्छ कि मिल्दैन सोध्दा कार्ड आउन्जेल ढुक्क भइन्छ।",
+        "zh": "确认 paper temporary license 是否能立即合法开车，在等待实体卡寄达期间就能安心上路。",
+        "ko": "'paper temporary license'로 당장 운전이 가능한지 확인해 두면 실물 카드가 오기 전까지 안심하고 운전할 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 71,
+    "title": "Urgent Care vs. ER, Dental Visits & Therapy Intake",
+    "localizedTitle": {
+      "en": "Urgent Care vs. ER, Dental Visits & Therapy Intake",
+      "ja": "Urgent Careと救急外来の使い分け・歯科受診・セラピー初回相談",
+      "ne": "अर्जेन्ट केयर र इमर्जेन्सी (ER), दाँतको जाँच र थेरापी परामर्श",
+      "zh": "急诊诊所（Urgent Care）与医院急诊（ER）、看牙与心理咨询初访",
+      "ko": "어전트 케어(Urgent Care) vs. 응급실(ER), 치과 진료와 심리상담 첫 통화"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 73,
+    "title": "Phone Calls, Voicemails & Customer-Service Phone Trees",
+    "localizedTitle": {
+      "en": "Phone Calls, Voicemails & Customer-Service Phone Trees",
+      "ja": "電話応対・留守番電話・自動音声メニューの突破法",
+      "ne": "फोन कुराकानी, भ्वाइसमेल र कस्टमर-सर्भिस अटोमेटेड मेनु",
+      "zh": "电话沟通、语音信箱与客服语音菜单技巧",
+      "ko": "전화 통화, 음성사서함과 고객센터 ARS 통과하기"
+    }
+  }
+}

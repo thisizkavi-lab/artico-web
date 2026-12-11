@@ -1,0 +1,2726 @@
+{
+  "lessonNumber": 52,
+  "slug": "haircuts-and-salon-appointments",
+  "title": "Haircuts & Salon Appointments",
+  "localizedTitle": {
+    "en": "Haircuts & Salon Appointments",
+    "ja": "美容院・バーバーでの予約とオーダー",
+    "ne": "कपाल काट्ने र सैलुनको अपोइन्टमेन्ट",
+    "zh": "理发与美发沙龙预约",
+    "ko": "미용실·바버샵 예약과 스타일 주문"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "B",
+  "subunitTitle": "Shopping, Returns, Salons & Errands",
+  "localizedSubunitTitle": {
+    "en": "Shopping, Returns, Salons & Errands",
+    "ja": "買い物・スーパー・試着・返品・美容室",
+    "ne": "किनमेल, सुपरमार्केट, फिर्ता र सैलुन",
+    "zh": "逛街购物、超市结账、退换货与理发",
+    "ko": "쇼핑 · 마트 계산 · 피팅룸 · 반품 · 미용실"
+  },
+  "goal": {
+    "en": "Book a haircut, explain exact length and style with a reference photo, and ask for small adjustments in the chair.",
+    "ja": "ヘアカットを予約し、参考写真と具体的な長さで希望のスタイルを伝え、カット中にもやんわり微調整をお願いできるようになる。",
+    "ne": "कपाल काट्ने समय बुक गर्न, फोटो र इन्चको नापसहित कति काट्ने भनी बुझाउन र कुर्सीमै बसेर नम्रतापूर्वक सानोतिनो मिलाउन भन्न सिक्नुहोस्।",
+    "zh": "预约理发、结合参考图和具体英寸数说明发型长度，并在理发过程中礼貌提出微调。",
+    "ko": "미용실 예약부터 참고 사진과 정확한 길이로 스타일을 설명하고, 자르는 도중 자연스럽게 수정을 요청할 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Explaining a haircut in another language feels high-stakes because \"short\" means something different to everyone. Pairing a reference photo with clear inch measurements and friendly mid-cut check-ins ensures you walk out loving your hair.",
+        "ja": "外国語で髪型を説明するのは緊張するものです。「短め」の感覚は人によってまったく違うからです。参考写真を見せつつ、インチ単位で具体的な長さを伝え、カット中にも気軽に確認すれば、理想通りの仕上がりになります。",
+        "ne": "अर्को भाषामा कपाल कस्तो काट्ने भनेर बुझाउन अलि डर लाग्न सक्छ, किनकि 'छोटो' भन्नाले हरेकले फरक लम्बाइ बुझ्छन्। फोटो देखाएर इन्चमा स्पष्ट नाप भन्न र बीचमा नम्रतापूर्वक चेक गर्न जानियो भने मन परेकै स्टाइलमा निस्कन सकिन्छ।",
+        "zh": "用外语沟通剪头发常常让人紧张，因为每个人对“剪短一点”的理解都不一样。拿出参考照片、说明具体剪掉几英寸，再加上剪发途中的友好确认，就能剪出满意的效果。",
+        "ko": "외국어로 머리 스타일을 설명할 때는 '짧게'라는 기준이 사람마다 달라서 긴장되기 쉬워요. 참고 사진을 보여 주며 인치 단위로 정확한 길이를 말하고, 중간중간 편하게 피드백을 주면 마음에 쏙 드는 머리를 할 수 있어요."
+      }
+    ],
+    "scene": "compliment-smile",
+    "sceneFraming": "spot",
+    "seed": 52
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Haircut Styles & Styling Words",
+        "ja": "ヘアスタイル・道具・仕上げワード",
+        "ne": "कपाल कट, औजार र स्टाइलिङ शब्दहरू",
+        "zh": "发型款式与美发工具词汇",
+        "ko": "헤어 스타일 · 도구 · 마무리 단어"
+      },
+      "shortTitle": {
+        "en": "Salon & Barber Words",
+        "ja": "美容院・バーバー単語",
+        "ne": "सैलुन र बार्बर शब्द",
+        "zh": "理发与沙龙词",
+        "ko": "미용실·바버 단어"
+      },
+      "lead": {
+        "en": "Scan cut names, bangs, clippers, and styling terms so you can explain the exact look you want.",
+        "ja": "毛先カット、レイヤー、前髪、バリカン、仕上げの言葉を押さえて、理想の髪型を迷わず伝えましょう。",
+        "ne": "ट्रिम, लेयर, ब्याङ्स र क्लिपरका शब्दहरू पहिले नै बुझेर आफूले चाहेको स्टाइल स्पष्ट भन्नुहोस्।",
+        "zh": "坐上理发椅前先过一遍修剪、层次、刘海、电推和吹干造型词，剪出满意发型。",
+        "ko": "다듬기, 레이어드, 앞머리, 클리퍼, 드라이 용어를 미리 훑어보고 원하는 스타일을 정확히 말해 보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "compliment-smile",
+      "phraseSceneCaption": {
+        "en": "Haircut styles, clipper terms, and styling words you hear in every salon or barbershop chair.",
+        "ja": "美容院やバーバーの椅子でよく使うカットのスタイル、道具、スタイリング用語をまとめました。",
+        "ne": "सैलुन र बार्बरसपमा कपाल कटाउँदा सधैं प्रयोग हुने कट र स्टाइलका शब्दहरू।",
+        "zh": "坐在美发沙龙或理发店椅子上沟通发型、推子和造型时的高频词。",
+        "ko": "미용실이나 바버샵 의자에 앉아 스타일과 도구를 설명할 때 꼭 쓰는 핵심 단어예요."
+      },
+      "phraseSeed": 521,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l52-vocab-prep",
+          "title": {
+            "en": "Haircut Styles & Styling Words",
+            "ja": "ヘアスタイル・道具・仕上げワード",
+            "ne": "कपाल कट, औजार र स्टाइलिङ शब्दहरू",
+            "zh": "发型款式与美发工具词汇",
+            "ko": "헤어 스타일 · 도구 · 마무리 단어"
+          },
+          "topicSlug": "home-chores",
+          "groups": [
+            {
+              "id": "l52-vp-g1",
+              "title": {
+                "en": "Haircut Styles & Requests",
+                "ja": "ヘアスタイルとカットの希望",
+                "ne": "कपालका स्टाइल र अनुरोध",
+                "zh": "发型款式与剪发要求",
+                "ko": "헤어 스타일 · 커트 요청"
+              },
+              "items": [
+                {
+                  "id": "l52-vc-1",
+                  "en": "trim",
+                  "spokenText": "trim",
+                  "shortGloss": {
+                    "ja": "少し整える",
+                    "ne": "हल्का मिलाउने",
+                    "zh": "微修/修剪",
+                    "ko": "다듬기"
+                  },
+                  "meaning": {
+                    "en": "a light cut neatening your current shape without changing the overall length much",
+                    "ja": "スタイルを大きく変えず、毛先や輪郭を軽く整えるカット",
+                    "ne": "हालको आकार नबिगारी टुप्पो र छेउछाउ हल्का मिलाउने कट",
+                    "zh": "微修或修整，不大改发型只把发尾或边缘修整齐",
+                    "ko": "전체 길이나 스타일은 유지하면서 끝부분만 살짝 다듬어 정리하는 커트"
+                  },
+                  "usageNote": {
+                    "en": "Barbers also call a quick tidy-up around the ears and neck a \"clean-up\" between full haircuts.",
+                    "ja": "カットとカットの間に耳まわりや襟足だけ整えることを、バーバーでは \"clean-up\" とも言います。",
+                    "ne": "बार्बरसपमा कान र गर्धनवरिपरि हल्का सफा गर्ने कामलाई \"clean-up\" पनि भनिन्छ।",
+                    "zh": "理发店里把两次剪发之间修齐耳边和后颈的快剪也常叫 \"clean-up\"。",
+                    "ko": "바버샵에서는 귀 옆이나 뒷목선만 가볍게 다듬는 걸 \"clean-up\"이라고도 해요."
+                  },
+                  "example": "Just here for a quick trim around the neck and ears.",
+                  "exampleSpokenText": "Just here for a quick trim around the neck and ears.",
+                  "exampleUnderline": "trim"
+                },
+                {
+                  "id": "l52-vc-3",
+                  "en": "layers",
+                  "spokenText": "layers",
+                  "shortGloss": {
+                    "ja": "レイヤー(段)",
+                    "ne": "लेयर कट",
+                    "zh": "层次",
+                    "ko": "레이어드"
+                  },
+                  "meaning": {
+                    "en": "varied hair lengths cut for movement, bounce, and lighter volume",
+                    "ja": "動きや軽さを出すために長さに段差をつけて切るスタイル",
+                    "ne": "कपालमा हल्कापन र लचक ल्याउन लामो-छोटो पारेर काटिने तह",
+                    "zh": "剪出长短落差，让头发更有动感和轻盈感",
+                    "ko": "움직임과 가벼운 볼륨감을 위해 기장에 단차를 주는 층 내기"
+                  },
+                  "example": "Long layers around the face would be great.",
+                  "exampleSpokenText": "Long layers around the face would be great.",
+                  "exampleUnderline": "layers"
+                },
+                {
+                  "id": "l52-vp-3",
+                  "en": "bangs",
+                  "spokenText": "bangs",
+                  "shortGloss": {
+                    "ja": "前髪",
+                    "ne": "अगाडिको कपाल",
+                    "zh": "刘海",
+                    "ko": "앞머리"
+                  },
+                  "meaning": {
+                    "en": "the front section of hair cut to fall across your forehead",
+                    "ja": "額にかかる前髪",
+                    "ne": "निधारमाथि झर्ने अगाडिको काटिएको कपाल",
+                    "zh": "垂在额头前面的刘海",
+                    "ko": "이마 위로 내려오는 앞머리"
+                  },
+                  "usageNote": {
+                    "en": "Always use plural \"bangs\" with a plural verb, such as \"My bangs are getting too long.\"",
+                    "ja": "前髪は常に複数形の \"bangs\" を使います（例：\"My bangs are getting too long.\"）。",
+                    "ne": "अगाडिको कपालका लागि सधैं बहुवचन \"bangs\" प्रयोग गरिन्छ (जस्तै: \"My bangs are getting too long.\")।",
+                    "zh": "英语里“刘海”固定用复数 \"bangs\"，搭配复数动词（如 \"My bangs are getting too long.\"）。",
+                    "ko": "앞머리는 항상 복수형 \"bangs\"로 써서 \"My bangs are getting too long.\"처럼 말해요."
+                  },
+                  "example": "Could we keep my bangs right below my eyebrows?",
+                  "exampleSpokenText": "Could we keep my bangs right below my eyebrows?",
+                  "exampleUnderline": "bangs"
+                },
+                {
+                  "id": "l52-vc-4",
+                  "en": "taper",
+                  "spokenText": "taper",
+                  "shortGloss": {
+                    "ja": "テーパー",
+                    "ne": "टेपर कट",
+                    "zh": "微渐变",
+                    "ko": "테이퍼"
+                  },
+                  "meaning": {
+                    "en": "gradually blending hair shorter around the ears and down the neckline",
+                    "ja": "耳まわりや襟足に向かって徐々に短く自然になじませるカット",
+                    "ne": "छेउ र गर्धनतिर क्रमशः छोटो बनाउँदै मिलाइने कट",
+                    "zh": "沿着耳边和后颈由长到短自然收窄过渡的渐变修剪",
+                    "ko": "옆머리와 목선 쪽으로 갈수록 자연스럽게 짧아지는 커트"
+                  },
+                  "usageNote": {
+                    "en": "A \"taper\" softens naturally around your ears and neck, while a \"fade\" shaves shorter up the sides toward the skin.",
+                    "ja": "\"taper\" は耳まわりや襟足だけを自然になじませるスタイルで、\"fade\" はサイドをより高く地肌近くまで刈り上げます。",
+                    "ne": "\"taper\" ले कान र गर्धनको किनारा मात्र मिलाउँछ भने \"fade\" ले छेउमा अझै छोटो बनाउँदै छालासँग मिलाउँछ।",
+                    "zh": "\"taper\" 只在耳边和后颈做自然收短，而 \"fade\" 会把两侧推得更高、更贴近头皮。",
+                    "ko": "\"taper\"는 귀와 목선 끝만 자연스럽게 연결하는 커트이고, \"fade\"는 옆머리를 위쪽까지 더 짧게 밀어 올리는 스타일이에요."
+                  },
+                  "example": "A clean low taper, not too high.",
+                  "exampleSpokenText": "A clean low taper, not too high.",
+                  "exampleUnderline": "taper"
+                },
+                {
+                  "id": "l52-vc-2",
+                  "en": "dead ends",
+                  "spokenText": "dead ends",
+                  "shortGloss": {
+                    "ja": "傷んだ毛先",
+                    "ne": "बिग्रेको टुप्पो",
+                    "zh": "干枯发梢",
+                    "ko": "상한 머리끝"
+                  },
+                  "meaning": {
+                    "en": "dry, frayed, or split tips at the bottom of your hair",
+                    "ja": "乾燥してパサついたり枝毛になったりした毛先",
+                    "ne": "सुख्खा भएर टुक्रिएको वा हाँगा फाटेको कपालको टुप्पो",
+                    "zh": "头发末端干枯、受损或开叉的部分",
+                    "ko": "건조해서 부스스하거나 갈라진 모발 끝부분"
+                  },
+                  "usageNote": {
+                    "en": "People also say \"split ends\" when talking about frayed tips that need a trim.",
+                    "ja": "枝分かれした毛先は \"split ends\" ともよく言います。",
+                    "ne": "हाँगा फाटेको कपालको टुप्पोलाई \"split ends\" पनि भनिन्छ।",
+                    "zh": "开叉的发梢也常直接称为 \"split ends\"。",
+                    "ko": "갈라진 머리끝은 \"split ends\"라고도 자주 표현해요."
+                  },
+                  "example": "Just take off the dead ends, please.",
+                  "exampleSpokenText": "Just take off the dead ends, please.",
+                  "exampleUnderline": "dead ends"
+                }
+              ]
+            },
+            {
+              "id": "l52-vp-g2",
+              "title": {
+                "en": "Tools & Styling",
+                "ja": "道具とスタイリング",
+                "ne": "औजार र स्टाइलिङ",
+                "zh": "美发工具与造型",
+                "ko": "도구 · 스타일링"
+              },
+              "items": [
+                {
+                  "id": "l52-vp-6",
+                  "en": "clippers",
+                  "spokenText": "clippers",
+                  "shortGloss": {
+                    "ja": "バリカン",
+                    "ne": "क्लिपर मेसिन",
+                    "zh": "电推剪",
+                    "ko": "이발기(클리퍼)"
+                  },
+                  "meaning": {
+                    "en": "electric hair trimmers fitted with numbered guards like #1, #2, or #3 for short sides",
+                    "ja": "1番・2番・3番などの番号付きアタッチメントを付けて使う電動バリカン",
+                    "ne": "#1, #2 वा #3 जस्ता नम्बरवाला गार्ड राखेर छोटो कपाल काट्ने मेसिन",
+                    "zh": "可换 1 号、2 号、3 号等卡尺的电动理发推子",
+                    "ko": "#1, #2, #3 같은 탭 번호를 끼워 옆머리를 짧게 밀 때 쓰는 전동 바리캉"
+                  },
+                  "example": "Use a number two guard on the clippers for the sides.",
+                  "exampleSpokenText": "Use a number two guard on the clippers for the sides.",
+                  "exampleUnderline": "clippers"
+                },
+                {
+                  "id": "l52-vc-5",
+                  "en": "thinning shears",
+                  "spokenText": "thinning shears",
+                  "shortGloss": {
+                    "ja": "すきバサミ",
+                    "ne": "पातलो पार्ने कैंची",
+                    "zh": "牙剪/打薄剪",
+                    "ko": "숱가위"
+                  },
+                  "meaning": {
+                    "en": "notched scissors that remove heavy bulk without shortening the overall length",
+                    "ja": "長さを変えずに髪の重さやボリュームを減らすギザギザのハサミ",
+                    "ne": "लम्बाइ नघटाई बाक्लो कपाल पातलो बनाउने दाँते कैंची",
+                    "zh": "不剪短整体长度、专门打薄厚重发量的锯齿剪刀",
+                    "ko": "전체 기장은 줄이지 않고 무거운 머리숱만 가볍게 쳐 내는 가위"
+                  },
+                  "example": "Could we lighten the ends a bit with thinning shears?",
+                  "exampleSpokenText": "Could we lighten the ends a bit with thinning shears?",
+                  "exampleUnderline": "thinning shears"
+                },
+                {
+                  "id": "l52-vp-8",
+                  "en": "buzzer",
+                  "spokenText": "buzzer",
+                  "shortGloss": {
+                    "ja": "電動シェーバー・バリカン",
+                    "ne": "बजर मेसिन",
+                    "zh": "电动推子",
+                    "ko": "전동 이발기"
+                  },
+                  "meaning": {
+                    "en": "everyday casual word for electric clippers or trimmers used around the neck and sides",
+                    "ja": "襟足やサイドを整えるときに使う電動バリカンのくだけた呼び方",
+                    "ne": "गर्धन र छेउछाउ सफा गर्न चलाइने बिजुली क्लिपरको बोलिचाली शब्द",
+                    "zh": "口语里对修理后颈和两侧的电动推子的常见叫法",
+                    "ko": "뒷목이나 옆머리를 정리할 때 쓰는 전동 클리퍼의 일상적인 표현"
+                  },
+                  "example": "Just clean up the neckline with the buzzer.",
+                  "exampleSpokenText": "Just clean up the neckline with the buzzer.",
+                  "exampleUnderline": "buzzer"
+                },
+                {
+                  "id": "l52-vp-9",
+                  "en": "product",
+                  "spokenText": "product",
+                  "shortGloss": {
+                    "ja": "整髪料",
+                    "ne": "हेयर प्रोडक्ट",
+                    "zh": "造型品",
+                    "ko": "스타일링제"
+                  },
+                  "meaning": {
+                    "en": "styling wax, cream, gel, or paste put in your hair at the end of a cut",
+                    "ja": "カットの仕上げにつけるワックス、クリーム、ジェルなどの整髪料",
+                    "ne": "कपाल काटेपछि सेट गर्न लगाइने वाक्स, क्रिम वा जेल",
+                    "zh": "剪完头发最后用来定型的发蜡、发乳或发胶",
+                    "ko": "커트 마무리 단계에 바르는 왁스, 크림, 젤 등의 헤어 제품"
+                  },
+                  "usageNote": {
+                    "en": "Barbers also often offer \"pomade\", a smooth styling paste for shine and hold, or ask if you want any \"product\" in your hair.",
+                    "ja": "バーバーではツヤとまとまりを出す \"pomade\"（ポマード）を提案されたり、まとめて \"product\" をつけるか聞かれたりします。",
+                    "ne": "बार्बरसपमा चमक र सेटिङका लागि \"pomade\" लगाइदिऊँ कि भनी सोधिन्छ, वा समग्रमा \"product\" भनिन्छ।",
+                    "zh": "理发店里也常具体问要不要抹 \"pomade\"（顺滑定型发油），或者统称 \"product\"。",
+                    "ko": "바버샵에서는 윤기와 고정력을 주는 \"pomade\"(포마드)를 바를지 묻거나 통틀어 \"product\"를 쓰곤 해요."
+                  },
+                  "example": "No product or pomade today, thanks - just leave it natural.",
+                  "exampleSpokenText": "No product or pomade today, thanks, just leave it natural.",
+                  "exampleUnderline": "product"
+                },
+                {
+                  "id": "l52-vp-10",
+                  "en": "blow-dry",
+                  "spokenText": "blow dry",
+                  "shortGloss": {
+                    "ja": "ブロー乾燥",
+                    "ne": "ब्लो-ड्राई",
+                    "zh": "吹风造型",
+                    "ko": "블로우 드라이"
+                  },
+                  "meaning": {
+                    "en": "drying and shaping hair with a handheld hairdryer and round brush",
+                    "ja": "ドライヤーとブラシで髪を乾かしながら形を整えること",
+                    "ne": "हेयर ड्रायर र ब्रसले कपाल सुकाउँदै स्टाइल मिलाउने काम",
+                    "zh": "用吹风机配合梳子把头发吹干并吹出造型",
+                    "ko": "헤어드라이어와 브러시로 머리를 말리며 모양을 잡는 것"
+                  },
+                  "example": "Can we skip the blow-dry today?",
+                  "exampleSpokenText": "Can we skip the blow-dry today?",
+                  "exampleUnderline": "blow-dry"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Booking & Explaining Length and Layers at a Salon",
+        "ja": "美容院の予約を取り、長さとレイヤーを伝える",
+        "ne": "सैलुनमा समय लिने र कपालको लम्बाइ तथा लेयर बुझाउने",
+        "zh": "预约美发沙龙并沟通长度与层次",
+        "ko": "미용실 예약하고 기장과 레이어드 설명하기"
+      },
+      "shortTitle": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "lead": {
+        "en": "Book a slot, check in at the front desk, show a reference photo, and give exact length, layer, and styling cues.",
+        "ja": "予約の空き確認と受付チェックインから、参考写真の提示、インチ単位の長さ・レイヤー・ブローの希望まで自然に伝えましょう。",
+        "ne": "समय बुक गर्न, रिसेप्सनमा चेक-इन गर्न, फोटो देखाउन र लम्बाइ-लेयर प्रस्ट बताउन अभ्यास गर्नुहोस्।",
+        "zh": "预约空档、前台签到、展示参考照片，并清楚说出修剪英寸数、层次、打薄和吹风要求。",
+        "ko": "예약 문의와 접수부터 참고 사진 보여 주기, 정확한 기장과 레이어드, 드라이 요청까지 자연스럽게 말해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "thinking-choice",
+      "phraseSceneCaption": {
+        "en": "Showing a reference photo in the salon chair to agree on exact length, layers, and texture.",
+        "ja": "美容院の椅子で参考写真を見せながら、切る長さやレイヤー、量感の調整をすり合わせる場面です。",
+        "ne": "सैलुनको कुर्सीमा बसेर फोटो देखाउँदै कपालको लम्बाइ, लेयर र बाक्लोपन मिलाउने सल्लाह गर्दै।",
+        "zh": "坐在美发椅上展示参考照片，和发型师确认修剪长度、层次与打薄方式。",
+        "ko": "미용실 의자에서 참고 사진을 보여 주며 기장과 레이어드, 숱 정리를 상담하는 장면이에요."
+      },
+      "phraseSeed": 522,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l52-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l52-cl-1",
+              "situation": {
+                "en": "Booking a haircut & checking in at the front desk",
+                "ja": "予約の空きを聞く・受付で予約名を伝える",
+                "ne": "समय बुक गर्दा र रिसेप्सनमा चेक-इन गर्दा",
+                "zh": "预约剪发空档并在前台报到",
+                "ko": "예약 문의하고 카운터에서 체크인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you say",
+                "ja": "あなたのひとこと",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你开口问",
+                "ko": "내가 말하기"
+              },
+              "replyRole": {
+                "en": "Salon replies",
+                "ja": "受付・美容師の返し",
+                "ne": "सैलुनको जवाफ",
+                "zh": "沙龙回应",
+                "ko": "미용실 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l52-p-1",
+                  "en": "Hi! Do you have any openings for a haircut this Saturday afternoon?",
+                  "spokenText": "Hi! Do you have any openings for a haircut this Saturday afternoon?",
+                  "tag": {
+                    "en": "Book slot",
+                    "ja": "空き確認",
+                    "ne": "समय सोध्ने",
+                    "zh": "约时间",
+                    "ko": "예약 문의"
+                  },
+                  "meaning": {
+                    "en": "Booking a haircut & checking in at the front desk",
+                    "ja": "こんにちは！今週土曜の午後にカットの空きはありますか？",
+                    "ne": "नमस्ते! यो शनिबार दिउँसो कपाल काट्न कुनै समय खाली छ?",
+                    "zh": "你好！这周六下午还有剪发的空档吗？",
+                    "ko": "안녕하세요! 이번 주 토요일 오후에 커트 예약 가능한 시간 있나요?"
+                  }
+                },
+                {
+                  "id": "l52-p-2",
+                  "en": "Hey! Yep, checking in for my 2:00 with Alex.",
+                  "spokenText": "Hey! Yep, checking in for my two o'clock with Alex.",
+                  "tag": {
+                    "en": "Check in",
+                    "ja": "受付到着",
+                    "ne": "चेक-इन",
+                    "zh": "前台签到",
+                    "ko": "도착 확인"
+                  },
+                  "meaning": {
+                    "en": "Booking a haircut & checking in at the front desk",
+                    "ja": "こんにちは！はい、2時にAlexさんで予約しています。",
+                    "ne": "नमस्ते! हजुर, २ बजे Alex सँगको अपोइन्टमेन्टको लागि आएको हुँ।",
+                    "zh": "嗨！对，我预约了两点找Alex剪头发。",
+                    "ko": "안녕하세요! 네, 2시에 Alex 디자이너 예약으로 왔어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l52-r-1",
+                  "en": "We have a 2:30 opening Saturday - want me to grab that for you?",
+                  "spokenText": "We have a two thirty opening Saturday, want me to grab that for you?",
+                  "meaning": {
+                    "en": "Booking a haircut & checking in at the front desk",
+                    "ja": "土曜の2時半に空きがありますが、お取りしましょうか？",
+                    "ne": "शनिबार साढे २ बजे खाली छ - त्यो बुक गरिदिऊँ?",
+                    "zh": "周六两点半有个空档，要帮您约上吗？",
+                    "ko": "토요일 2시 반 빈자리가 있는데 그 시간으로 잡아 드릴까요?"
+                  }
+                },
+                {
+                  "id": "l52-r-2",
+                  "en": "Awesome, have a seat - Alex will be right with you!",
+                  "spokenText": "Awesome, have a seat, Alex will be right with you!",
+                  "meaning": {
+                    "en": "Booking a haircut & checking in at the front desk",
+                    "ja": "ありがとうございます、どうぞお掛けください。Alexがすぐ参ります！",
+                    "ne": "बढिया, बस्नुस् है - Alex अहिल्यै आउँदै हुनुहुन्छ!",
+                    "zh": "好嘞，请坐，Alex马上过来！",
+                    "ko": "네, 자리에서 잠깐 기다리시면 Alex 디자이너가 바로 올 거예요!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l52-cl-2",
+              "situation": {
+                "en": "Showing a reference photo & giving exact inches",
+                "ja": "参考写真を見せて、切る長さとレイヤーを具体的に伝える",
+                "ne": "फोटो देखाउँदै काटिने इन्च र लेयर स्पष्ट बताउँदा",
+                "zh": "展示参考照片并说清具体剪几英寸和层次",
+                "ko": "참고 사진 보여 주고 정확한 인치와 레이어드 말하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Stylist asks",
+                "ja": "美容師の質問",
+                "ne": "स्टाइलिस्टको प्रश्न",
+                "zh": "发型师问",
+                "ko": "디자이너 질문"
+              },
+              "replyRole": {
+                "en": "How you explain",
+                "ja": "あなたの伝え方",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你沟通需求",
+                "ko": "이렇게 설명해요"
+              },
+              "prompts": [
+                {
+                  "id": "l52-p-3",
+                  "en": "Hey, have a seat! What are we thinking today?",
+                  "spokenText": "Hey, have a seat! What are we thinking today?",
+                  "meaning": {
+                    "en": "Showing a reference photo & giving exact inches",
+                    "ja": "こんにちは、どうぞ座って！今日はどんな感じにしましょうか？",
+                    "ne": "नमस्ते, बस्नुस् न! आज कस्तो बनाउने सोचमा हुनुहुन्छ?",
+                    "zh": "嗨，请坐！今天想剪个什么感觉？",
+                    "ko": "안녕하세요, 앉으세요! 오늘은 어떤 스타일로 할까요?"
+                  }
+                },
+                {
+                  "id": "l52-p-4",
+                  "en": "How much length do you want to take off?",
+                  "spokenText": "How much length do you want to take off?",
+                  "meaning": {
+                    "en": "Showing a reference photo & giving exact inches",
+                    "ja": "長さはどれくらい切りますか？",
+                    "ne": "लम्बाइ कति जति घटाउने होला?",
+                    "zh": "长度想剪掉多少？",
+                    "ko": "길이는 어느 정도 자를까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l52-r-3",
+                  "en": "Mostly a trim - can I show you a quick reference photo?",
+                  "spokenText": "Mostly a trim, can I show you a quick reference photo?",
+                  "tag": {
+                    "en": "Show photo",
+                    "ja": "写真を見せる",
+                    "ne": "फोटो देखाउने",
+                    "zh": "看参考图",
+                    "ko": "참고 사진"
+                  },
+                  "meaning": {
+                    "en": "Showing a reference photo & giving exact inches",
+                    "ja": "基本的には毛先を整える感じで。イメージの写真をお見せしてもいいですか？",
+                    "ne": "धेरैजसो हल्का ट्रिम मात्र हो - म एउटा रेफरेन्स फोटो देखाउन सक्छु?",
+                    "zh": "主要是修整一下，我能给你看张参考照片吗？",
+                    "ko": "전체적으로 살짝 다듬으려고요. 참고 사진 잠깐 보여 드려도 될까요?"
+                  }
+                },
+                {
+                  "id": "l52-r-4",
+                  "en": "Just an inch off the ends to clear the dead ends, with some soft layers.",
+                  "spokenText": "Just an inch off the ends to clear the dead ends, with some soft layers.",
+                  "tag": {
+                    "en": "Exact length",
+                    "ja": "1インチ＆レイヤー",
+                    "ne": "स्पष्ट नाप",
+                    "zh": "具体长度",
+                    "ko": "정확한 기장"
+                  },
+                  "meaning": {
+                    "en": "Showing a reference photo & giving exact inches",
+                    "ja": "傷んだ毛先を落とす感じで1インチだけ切って、柔らかいレイヤーを入れてください。",
+                    "ne": "हाँगा फाटेको टुप्पो फाल्न एक इन्च मात्र काटेर हल्का लेयर राखिदिनुस्।",
+                    "zh": "发尾剪掉一英寸去掉干枯分叉，再加点柔和的层次。",
+                    "ko": "상한 끝부분 정리하게 1인치만 자르고 부드럽게 레이어드 넣어 주세요."
+                  }
+                },
+                {
+                  "id": "l52-r-5",
+                  "en": "Could you show me how much you're taking off first?",
+                  "spokenText": "Could you show me how much you're taking off first?",
+                  "tag": {
+                    "en": "Visual check",
+                    "ja": "切る前に確認",
+                    "ne": "पहिले देखाउने",
+                    "zh": "先比划确认",
+                    "ko": "길이 먼저 확인"
+                  },
+                  "meaning": {
+                    "en": "Showing a reference photo & giving exact inches",
+                    "ja": "切る前に、どれくらいの長さを切るか見せてもらえますか？",
+                    "ne": "काट्नुअघि कति जति लामो काटिँदै छ, मलाई देखाइदिनुहुन्छ कि?",
+                    "zh": "剪之前能先比划给我看一下要剪掉多少吗？",
+                    "ko": "자르기 전에 어느 정도 길이로 자를지 먼저 보여 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying \"Just a trim\" on its own is risky because one stylist's trim is three inches - always give inches (an inch = ~2.5 cm) or point.",
+                "ja": "\"Just a trim\" だけだと切りすぎられることがあるので、必ず inches（1インチ＝約2.5cm）や指差しで長さを伝えましょう。",
+                "ne": "\"Just a trim\" मात्र भन्दा धेरै छोटो हुन सक्छ, त्यसैले सधैं इन्चमा नाप भन्नुस् वा औंलाले देखाउनुस्।",
+                "zh": "只说“Just a trim”容易被剪太短，一定要说出几英寸（1英寸约2.5厘米）或用手比划。",
+                "ko": "\"Just a trim\"이라고만 하면 확 짧아질 수 있어요. 꼭 인치(1인치 약 2.5cm)나 손으로 길이를 짚어 주세요."
+              }
+            },
+            {
+              "id": "l52-cl-3",
+              "situation": {
+                "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+                "ja": "シャンプーのお湯加減、すきバサミ、ブロー・整髪料の希望を答える",
+                "ne": "स्याम्पुको पानी, थिनिङ सियर्स र ब्लो-ड्राईबारे जवाफ दिँदा",
+                "zh": "回应洗头水温、要求牙剪打薄和说明是否吹干定型",
+                "ko": "샴푸 물 온도, 숱가위 요청 & 블로우 드라이 선택 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Stylist asks",
+                "ja": "美容師の質問",
+                "ne": "स्टाइलिस्टको प्रश्न",
+                "zh": "发型师问",
+                "ko": "디자이너 질문"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l52-p-5",
+                  "en": "How's the water temperature - too hot, or pretty good?",
+                  "spokenText": "How's the water temperature, too hot, or pretty good?",
+                  "meaning": {
+                    "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+                    "ja": "お湯の温度はいかがですか？熱すぎませんか、ちょうどいいですか？",
+                    "ne": "पानीको तापक्रम कस्तो छ - तातो भयो कि ठीकै छ?",
+                    "zh": "水温怎么样，会不会太烫？",
+                    "ko": "물 온도는 어떠세요? 너무 뜨겁진 않나요?"
+                  }
+                },
+                {
+                  "id": "l52-p-6",
+                  "en": "Want me to blow-dry and put any product in it today?",
+                  "spokenText": "Want me to blow dry and put any product in it today?",
+                  "meaning": {
+                    "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+                    "ja": "ブローして、最後に何か整髪料（プロダクト）をつけますか？",
+                    "ne": "ब्लो-ड्राई गरेर अलि कपालको प्रोडक्ट लगाइदिऊँ?",
+                    "zh": "今天要给您吹干造型、擦一点造型品吗？",
+                    "ko": "오늘 블로우 드라이해 드리고 스타일링제도 조금 발라 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l52-r-6",
+                  "en": "Water feels great, thank you!",
+                  "spokenText": "Water feels great, thank you!",
+                  "tag": {
+                    "en": "Wash bowl",
+                    "ja": "お湯加減",
+                    "ne": "पानी ठीक छ",
+                    "zh": "水温合适",
+                    "ko": "물 온도"
+                  },
+                  "meaning": {
+                    "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+                    "ja": "お湯加減ちょうどいいです、ありがとうございます！",
+                    "ne": "पानीको तापक्रम एकदम ठीक छ, धन्यवाद!",
+                    "zh": "水温刚刚好，谢谢！",
+                    "ko": "물 온도 딱 좋아요, 감사합니다!"
+                  }
+                },
+                {
+                  "id": "l52-r-7",
+                  "en": "My hair's pretty thick - could we lighten the ends with thinning shears?",
+                  "spokenText": "My hair's pretty thick, could we lighten the ends with thinning shears?",
+                  "tag": {
+                    "en": "Thick hair",
+                    "ja": "毛量調整",
+                    "ne": "पातलो पार्ने",
+                    "zh": "打薄发尾",
+                    "ko": "숱 정리"
+                  },
+                  "meaning": {
+                    "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+                    "ja": "髪がかなり多いので、すきバサミで毛先の重さを軽くしてもらえますか？",
+                    "ne": "मेरो कपाल अलि बाक्लो छ - थिनिङ सियर्सले टुप्पोतिर हलुका बनाइदिन मिल्छ?",
+                    "zh": "我头发挺厚的，能用打薄剪把发尾稍微打薄一点吗？",
+                    "ko": "제 머리숱이 꽤 많은데, 숱가위로 끝부분을 조금 가볍게 쳐 주실 수 있나요?"
+                  }
+                },
+                {
+                  "id": "l52-r-8",
+                  "en": "A quick blow-dry is great, and no product today, thanks!",
+                  "spokenText": "A quick blow dry is great, and no product today, thanks!",
+                  "tag": {
+                    "en": "Finish",
+                    "ja": "仕上げ希望",
+                    "ne": "फिनिसिङ",
+                    "zh": "吹干不涂抹",
+                    "ko": "마무리 요청"
+                  },
+                  "meaning": {
+                    "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+                    "ja": "さっとブローしてもらえると嬉しいです、整髪料は今日はなしで大丈夫です！",
+                    "ne": "हल्का ब्लो-ड्राई गरिदिनुस्, अनि आज प्रोडक्ट चाहिँ नलगाईदिनुस् है, धन्यवाद!",
+                    "zh": "稍微吹干一下就好，今天不用抹造型品，谢谢！",
+                    "ko": "가볍게 블로우 드라이해 주시면 좋고, 스타일링제는 오늘은 안 바를게요!"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l52-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Consulting on Length & Soft Layers",
+            "ja": "毛先のカットとレイヤーを相談する",
+            "ne": "लम्बाइ र नरम लेयरबारे सल्लाह लिँदा",
+            "zh": "沟通修剪发尾与柔和层次",
+            "ko": "기장 정리와 레이어드 상담하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Saturday afternoon at a neighborhood hair studio. Rohan brings his friend Jake along and sits in the stylist's chair with a reference photo for his medium-length hair.",
+            "ja": "土曜日の午後、近所のヘアスタジオにて。友達のジェイクと来たロハンが、ミディアムヘアの参考写真を見せながら美容師に希望を伝えています。",
+            "ne": "शनिबार दिउँसो टोलको हेयर स्टुडियोमा। साथी जेकसँगै आएका रोहन स्टाइलिस्टको कुर्सीमा बसेर आफ्नो मध्यम लम्बाइको कपालका लागि फोटो देखाउँदै छन्।",
+            "zh": "周六下午在街角美发工作室。罗汉和朋友杰克一起来，坐上造型师的椅子后，拿出参考照片沟通自己中长发的修剪想法。",
+            "ko": "토요일 오후 동네 헤어 스튜디오. 친구 제이크와 함께 온 로한이 미용실 의자에 앉아 중장발 참고 사진을 보여 주며 스타일을 상담합니다."
+          },
+          "turns": [
+            {
+              "id": "l52-c1-t1",
+              "who": "Stylist",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Hey, have a seat! What are we thinking today?",
+              "spokenText": "Hey, have a seat! What are we thinking today?",
+              "highlights": [],
+              "meaning": {
+                "en": "Hey, have a seat! What are we thinking today?",
+                "ja": "こんにちは、どうぞ座って！今日はどんな感じにしますか？",
+                "ne": "नमस्ते, बस्नुस् न! आज कस्तो बनाउने विचार छ?",
+                "zh": "嗨，请坐！今天想剪个什么感觉？",
+                "ko": "안녕하세요, 앉으세요! 오늘은 어떤 스타일로 할까요?"
+              }
+            },
+            {
+              "id": "l52-c1-t2",
+              "who": "Rohan",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Can I show you a quick reference photo?",
+              "spokenText": "Can I show you a quick reference photo?",
+              "highlights": [
+                "Can I show you a quick reference photo?"
+              ],
+              "meaning": {
+                "en": "Can I show you a quick reference photo?",
+                "ja": "イメージの写真をお見せしてもいいですか？",
+                "ne": "म एउटा रेफरेन्स फोटो देखाउन सक्छु?",
+                "zh": "能给你看一张参考照片吗？",
+                "ko": "참고 사진 잠깐 보여 드려도 될까요?"
+              }
+            },
+            {
+              "id": "l52-c1-t3",
+              "who": "Stylist",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Love that shape! How much length should we take off?",
+              "spokenText": "Love that shape! How much length should we take off?",
+              "highlights": [],
+              "meaning": {
+                "en": "Love that shape! How much length should we take off?",
+                "ja": "いいシルエットですね！長さはどれくらい切りますか？",
+                "ne": "कस्तो राम्रो सेप! लम्बाइ कति जति घटाउने होला?",
+                "zh": "这个轮廓很好看！长度要剪掉多少？",
+                "ko": "라인 정말 예쁘네요! 기장은 얼마나 자를까요?"
+              }
+            },
+            {
+              "id": "l52-c1-t4",
+              "who": "Rohan",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Just an inch off the ends to clear the dead ends, plus soft layers.",
+              "spokenText": "Just an inch off the ends to clear the dead ends, plus soft layers.",
+              "highlights": [
+                "Just an inch off the ends",
+                "dead ends",
+                "soft layers"
+              ],
+              "meaning": {
+                "en": "Just an inch off the ends to clear the dead ends, plus soft layers.",
+                "ja": "傷んだ毛先を落とすのに1インチだけ切って、柔らかいレイヤーをお願いします。",
+                "ne": "हाँगा फाटेको टुप्पो हटाउन एक इन्च मात्र काटेर हल्का लेयर राखिदिनुस्।",
+                "zh": "发尾剪一英寸去一下分叉，再加一点柔和的层次。",
+                "ko": "상한 끝부분 정리하게 1인치만 자르고, 부드럽게 레이어드 넣어 주세요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Ordering a Taper, Speaking Up Mid-Cut & Tipping",
+        "ja": "テーパーの注文・カット中の微調整・チップ支払い",
+        "ne": "टेपर कट अर्डर गर्ने, बीचमा मिलाउन भन्ने र टिप्स दिने",
+        "zh": "理发店推渐变、中途微调与付小费",
+        "ko": "바버샵 테이퍼 주문, 중간 수정 요청 및 팁 결제"
+      },
+      "shortTitle": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "lead": {
+        "en": "Give clear clipper guard numbers, ask warmly for small mirror-check tweaks, and wrap up smoothly with a tip.",
+        "ja": "バリカンの番号をはっきり伝え、鏡を見ながらやんわり微調整をお願いし、会計とチップまでスマートに済ませましょう。",
+        "ne": "क्लिपरको नम्बर स्पष्ट तोकौँ, ऐना हेरेर सानोतिनो सुधार नम्रतापूर्वक मागौँ र टिप्ससहित सहजै बिल तिरौँ।",
+        "zh": "清楚报出推子卡尺号数，照镜子时温和提出细节微调，并在结账时顺畅付好小费。",
+        "ko": "클리퍼 탭 번호를 정확히 말하고, 거울을 보며 자연스럽게 수정을 요청한 뒤 팁 결제까지 깔끔하게 마쳐 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "compliment-smile",
+      "phraseSceneCaption": {
+        "en": "Checking the mirror mid-cut, asking to blend the sides a little more, and paying at the front.",
+        "ja": "カットの途中で鏡を確認し、サイドをもう少しなじませてから気持ちよくお会計する場面です。",
+        "ne": "काटिरहँदा ऐना हेरेर छेउको भाग अझै मिलाउन भनी खुसीसाथ बिल तिर्दै।",
+        "zh": "剪发途中照镜子请理发师把两侧再晕染自然一点，满意地去前台买单。",
+        "ko": "중간에 거울을 확인하며 옆머리를 조금 더 자연스럽게 연결해 달라고 한 뒤 기분 좋게 결제하는 장면이에요."
+      },
+      "phraseSeed": 523,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l52-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l52-cl-4",
+              "situation": {
+                "en": "Giving clipper guard numbers & fade height",
+                "ja": "バーバーでバリカンの番号と刈り上げの高さを伝える",
+                "ne": "बार्बरसपमा क्लिपर नम्बर र टेपर बताउँदा",
+                "zh": "指定推子卡尺号数与渐变高度",
+                "ko": "바버샵에서 클리퍼 탭 번호와 테이퍼 주문하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Barber asks",
+                "ja": "バーバーの質問",
+                "ne": "बार्बरको प्रश्न",
+                "zh": "理发师问",
+                "ko": "바버 질문"
+              },
+              "replyRole": {
+                "en": "How you order",
+                "ja": "あなたの注文",
+                "ne": "तपाईंको अर्डर",
+                "zh": "你的要求",
+                "ko": "이렇게 주문해요"
+              },
+              "prompts": [
+                {
+                  "id": "l52-p-7",
+                  "en": "What guard on the clippers today - fade or taper?",
+                  "spokenText": "What guard on the clippers today, fade or taper?",
+                  "meaning": {
+                    "en": "Giving clipper guard numbers & fade height",
+                    "ja": "今日はバリカン何番にしますか？フェードにしますか、テーパーにしますか？",
+                    "ne": "आज क्लिपरमा कति नम्बर लगाउने - फेड कि टेपर?",
+                    "zh": "今天推子用几号卡尺: 推高渐变（fade）还是微渐变（taper）？",
+                    "ko": "오늘 클리퍼 몇 번으로 할까요, 페이드인가요 아니면 테이퍼인가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l52-r-9",
+                  "en": "Could I do a low taper with a two on the sides, scissors on top?",
+                  "spokenText": "Could I do a low taper with a two on the sides, scissors on top?",
+                  "tag": {
+                    "en": "#2 guard",
+                    "ja": "2番・ローテーパー",
+                    "ne": "२ नम्बर",
+                    "zh": "2号推渐变",
+                    "ko": "2번 테이퍼"
+                  },
+                  "meaning": {
+                    "en": "Giving clipper guard numbers & fade height",
+                    "ja": "サイドは2番のローテーパーで、トップはハサミでお願いできますか？",
+                    "ne": "छेउमा दुई नम्बर लगाएर लो-टेपर अनि माथि चाहिँ कैंचीले मिलाउन मिल्छ?",
+                    "zh": "两侧能用2号推子推个低渐变，头顶用剪刀修吗？",
+                    "ko": "옆은 2번으로 낮게 테이퍼 치고, 위에는 가위로 잘라 주실 수 있나요?"
+                  }
+                },
+                {
+                  "id": "l52-r-10",
+                  "en": "Keep the volume on top, and clean up the neckline with the buzzer.",
+                  "spokenText": "Keep the volume on top, and clean up the neckline with the buzzer.",
+                  "tag": {
+                    "en": "Neckline",
+                    "ja": "襟足整え",
+                    "ne": "गर्धन सफा",
+                    "zh": "修后颈",
+                    "ko": "목선 정리"
+                  },
+                  "meaning": {
+                    "en": "Giving clipper guard numbers & fade height",
+                    "ja": "トップのボリュームは残して、襟足はバリカンできれいに整えてください。",
+                    "ne": "माथिको बाक्लोपन कायमै राखेर गर्धनतिर बजरले सफा बनाइदिनुस्।",
+                    "zh": "保留头顶的蓬松度，后颈用电动推子修干净就好。",
+                    "ko": "윗머리 볼륨은 살려 두고 뒷목선만 클리퍼로 깔끔하게 정리해 주세요."
+                  }
+                },
+                {
+                  "id": "l52-r-11",
+                  "en": "Could we add a quick beard trim too?",
+                  "spokenText": "Could we add a quick beard trim too?",
+                  "tag": {
+                    "en": "Add beard",
+                    "ja": "ヒゲ整え",
+                    "ne": "दाह्री ट्रिम",
+                    "zh": "顺便修胡须",
+                    "ko": "수염 추가"
+                  },
+                  "meaning": {
+                    "en": "Giving clipper guard numbers & fade height",
+                    "ja": "ヒゲのトリムもさっと追加でお願いできますか？",
+                    "ne": "दाह्री पनि हल्का ट्रिम गरिदिन मिल्छ कि?",
+                    "zh": "能顺便帮我快速修一下胡子吗？",
+                    "ko": "수염 다듬는 것도 간단히 추가할 수 있을까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Clipper guards run by number: #1 is very short, #2 is a quarter inch (~6mm), and #3 is three-eighths inch (~9.5mm).",
+                "ja": "バリカンは番号で長さを指定します。#1＝かなり短め、#2＝約6mm、#3＝約9.5mmが目安です。",
+                "ne": "क्लिपरको नाप नम्बरमा हुन्छ: #1 धेरै छोटो, #2 करिब ६ मि.मि. र #3 करिब ९.५ मि.मि. हुन्छ।",
+                "zh": "推子卡尺按号数区分长短：1号极短，2号约6毫米，3号约9.5毫米。",
+                "ko": "클리퍼 탭은 숫자가 클수록 길어요. #1은 아주 짧고, #2는 약 6mm, #3은 약 9.5mm예요."
+              }
+            },
+            {
+              "id": "l52-cl-5",
+              "situation": {
+                "en": "Speaking up kindly mid-cut & at the mirror check",
+                "ja": "前髪の長さや鏡チェックでやんわり微調整をお願いする",
+                "ne": "काटिरहँदा र ऐना हेरेर सानोतिनो सुधार माग्दा",
+                "zh": "剪刘海时提前提醒以及照镜子礼貌提出微调",
+                "ko": "앞머리 길이와 거울 점검 시 부드럽게 수정 요청하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Stylist / barber asks",
+                "ja": "店員の確認",
+                "ne": "स्टाइलिस्टको प्रश्न",
+                "zh": "理发师问",
+                "ko": "디자이너·바버 확인"
+              },
+              "replyRole": {
+                "en": "How you speak up",
+                "ja": "あなたの伝え方",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你温和微调",
+                "ko": "이렇게 말해요"
+              },
+              "prompts": [
+                {
+                  "id": "l52-p-8",
+                  "en": "Take a look in the mirror - how's that feeling around the sides?",
+                  "spokenText": "Take a look in the mirror, how's that feeling around the sides?",
+                  "meaning": {
+                    "en": "Speaking up kindly mid-cut & at the mirror check",
+                    "ja": "鏡で見てみてください。サイドの感じはいかがですか？",
+                    "ne": "ऐनामा हेर्नुस् त - छेउछाउको भाग कस्तो लागिरहेको छ?",
+                    "zh": "照镜子看看，两侧感觉怎么样？",
+                    "ko": "거울 한번 보시겠어요? 옆머리 느낌은 어떠세요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l52-r-12",
+                  "en": "Sorry, could we keep the bangs right below my eyebrows? They bounce up when they dry.",
+                  "spokenText": "Sorry, could we keep the bangs right below my eyebrows? They bounce up when they dry.",
+                  "tag": {
+                    "en": "Bangs warning",
+                    "ja": "前髪キープ",
+                    "ne": "अगाडिको कपाल",
+                    "zh": "留住刘海",
+                    "ko": "앞머리 기준"
+                  },
+                  "meaning": {
+                    "en": "Speaking up kindly mid-cut & at the mirror check",
+                    "ja": "すみません、前髪は眉のすぐ下くらいで残せますか？乾くと浮きやすいので。",
+                    "ne": "माफ गर्नुस् है, अगाडिको कपाल आँखीभौंभन्दा ठीक तल राखिदिन मिल्छ? सुकेपछि माथि उचालिन्छ के।",
+                    "zh": "不好意思，刘海能留到眉毛正下方吗？我头发干了会往上缩。",
+                    "ko": "죄송한데 앞머리는 눈썹 바로 아래로 남겨 주실 수 있나요? 마르면 위로 붕 떠서요."
+                  }
+                },
+                {
+                  "id": "l52-r-13",
+                  "en": "Love the top! Could we go a tiny bit shorter around the ears?",
+                  "spokenText": "Love the top! Could we go a tiny bit shorter around the ears?",
+                  "tag": {
+                    "en": "Praise + tweak",
+                    "ja": "褒めて微調整",
+                    "ne": "तारिफ र सुधार",
+                    "zh": "先夸再微调",
+                    "ko": "칭찬 + 살짝 수정"
+                  },
+                  "meaning": {
+                    "en": "Speaking up kindly mid-cut & at the mirror check",
+                    "ja": "トップ最高です！耳まわりだけほんの少し短くできますか？",
+                    "ne": "माथिको भाग एकदम मन पर्यो! कानवरिपरि अलिकति मात्र छोटो बनाउन मिल्छ?",
+                    "zh": "头顶剪得超棒！耳朵周围能再稍微修短一点点吗？",
+                    "ko": "윗머리는 딱 좋아요! 귀 주변만 아주 조금 더 짧게 다듬을 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l52-r-14",
+                  "en": "Could we blend the sides just a little more?",
+                  "spokenText": "Could we blend the sides just a little more?",
+                  "tag": {
+                    "en": "Blend more",
+                    "ja": "境目をなじませる",
+                    "ne": "अझै मिलाउने",
+                    "zh": "晕染自然",
+                    "ko": "블렌딩 요청"
+                  },
+                  "meaning": {
+                    "en": "Speaking up kindly mid-cut & at the mirror check",
+                    "ja": "サイドの境目をもう少しだけなじませてもらえますか？",
+                    "ne": "छेउको भागलाई अझै अलिकति स्मूथ देखिने गरी मिलाइदिन मिल्छ?",
+                    "zh": "两侧过渡的地方能再稍微晕染自然一点吗？",
+                    "ko": "옆머리 연결되는 부분을 조금만 더 자연스럽게 블렌딩해 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Start with quick praise (\"Love the top!\") before asking for a small tweak so the vibe stays friendly and collaborative.",
+                "ja": "最初に \"Love the top!\" と気に入った部分を褒めてから微調整を頼むと、お互いにとても気持ちよく仕上がります。",
+                "ne": "सुरुमा \"Love the top!\" भनेर प्रशंसा गरेपछि सानो सुधार माग्दा वातावरण निकै रमाइलो रहन्छ।",
+                "zh": "先夸一句满意的部分（“Love the top!”），再提出微调要求，气氛最友好自然。",
+                "ko": "먼저 \"Love the top!\"처럼 마음에 드는 부분을 칭찬한 뒤 수정 요청을 하면 분위기가 훨씬 부드러워져요."
+              }
+            },
+            {
+              "id": "l52-cl-6",
+              "situation": {
+                "en": "Thanking your stylist & asking how to tip",
+                "ja": "仕上がりに感謝し、チップ（カードかVenmoか）の支払い方を聞く",
+                "ne": "कपाल मन परेकोमा धन्यवाद दिँदै टिप्स तिर्ने तरिका सोध्दा",
+                "zh": "夸赞满意发型并在结账时确认小费支付方式",
+                "ko": "감사 인사를 전하고 팁 결제 방식 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you say",
+                "ja": "お会計時の一言",
+                "ne": "तपाईंको भनाइ",
+                "zh": "结账时你说",
+                "ko": "결제할 때 말하기"
+              },
+              "replyRole": {
+                "en": "Stylist replies",
+                "ja": "店員の返事",
+                "ne": "स्टाइलिस्टको जवाफ",
+                "zh": "理发师回应",
+                "ko": "디자이너 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l52-p-9",
+                  "en": "That looks awesome, thank you so much!",
+                  "spokenText": "That looks awesome, thank you so much!",
+                  "meaning": {
+                    "en": "Thanking your stylist & asking how to tip",
+                    "ja": "すごくいい感じです、本当にありがとうございます！",
+                    "ne": "एकदमै राम्रो देखियो, धेरै-धेरै धन्यवाद!",
+                    "zh": "剪得太好看了，非常感谢！",
+                    "ko": "정말 마음에 들어요, 너무 감사합니다!"
+                  }
+                },
+                {
+                  "id": "l52-p-10",
+                  "en": "Can I put the tip on the card, or is Venmo better?",
+                  "spokenText": "Can I put the tip on the card, or is Venmo better?",
+                  "meaning": {
+                    "en": "Thanking your stylist & asking how to tip",
+                    "ja": "チップはカードに入れられますか？それともVenmoがいいですか？",
+                    "ne": "टिप्स कार्डमै राख्न मिल्छ कि Venmo गर्दा राम्रो हुन्छ?",
+                    "zh": "小费可以一起刷卡吗，还是转Venmo更好？",
+                    "ko": "팁도 카드로 같이 결제되나요, 아니면 Venmo가 더 편하세요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l52-r-15",
+                  "en": "Glad you like it! Card or Venmo both work up front - want a little pomade before you head out?",
+                  "spokenText": "Glad you like it! Card or Venmo both work up front, want a little pomade before you head out?",
+                  "meaning": {
+                    "en": "Thanking your stylist & asking how to tip",
+                    "ja": "気に入ってもらえてよかったです！レジでカードもVenmoも使えますよ。お帰りの前にポマード少しつけますか？",
+                    "ne": "मन परेकोमा खुसी लाग्यो! अगाडि काउन्टरमा कार्ड वा Venmo दुवै चल्छ - निस्किनुअघि अलि पोमेड लगाइदिऊँ?",
+                    "zh": "您喜欢就好！前台刷卡或转Venmo都可以，走之前需要抹一点点发油定型吗？",
+                    "ko": "마음에 드셨다니 다행이에요! 앞쪽 카운터에서 카드랑 Venmo 둘 다 돼요. 나가시기 전에 포마드 살짝 발라 드릴까요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Many salons let you add a tip (18-20%) on your card, though some stylists prefer Venmo or cash.",
+                "ja": "カード決済でチップ（18〜20%程度）を乗せられる店も多いですが、チップだけVenmoや現金を好む美容師もいます。",
+                "ne": "धेरै सैलुनमा कार्डमै टिप्स (१८-२०%) दिन मिल्छ, तर कोही स्टाइलिस्टले Venmo वा नगद रुचाउँछन्।",
+                "zh": "很多沙龙刷卡时就能一起加小费（18%-20%），也有部分发型师更喜欢收 Venmo 或现金。",
+                "ko": "카드로 팁(18~20%)을 같이 결제할 수 있는 곳도 많지만, 팁은 Venmo나 현금을 선호하는 디자이너도 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l52-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Barbershop Taper & Quick Mirror Check",
+            "ja": "バーバーでテーパーを頼み、鏡で微調整する",
+            "ne": "बार्बरसपमा टेपर कट र ऐनामा छोटो जाँच",
+            "zh": "理发店推渐变与照镜微调",
+            "ko": "바버샵 테이퍼 주문과 거울 중간 점검"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "A month later at a nearby barbershop. Ready for a shorter style, Rohan stops by with Jake and asks the barber for a clean low taper.",
+            "ja": "1か月後、近くのバーバーショップにて。短めのスタイルにしようと決めたロハンは、ジェイクと一緒に立ち寄り、バーバーにすっきりしたローテーパーを注文します。",
+            "ne": "एक महिनापछि नजिकैको बार्बरसपमा। अलि छोटो स्टाइल काट्ने विचार गरेर रोहन जेकसँगै आउँछन् र बार्बरलाई सफा लो-टेपर गरिदिन भन्छन्।",
+            "zh": "一个月后，在附近的一家理发店。打算换个更利落短发的罗汉和杰克一起过来，请理发师修一个清爽的低渐变。",
+            "ko": "한 달 뒤 근처 바버샵. 이번엔 좀 더 짧은 스타일로 바꾸기로 한 로한이 제이크와 함께 들러 바버에게 깔끔한 로우 테이퍼를 주문합니다."
+          },
+          "turns": [
+            {
+              "id": "l52-c2-t1",
+              "who": "Rohan",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey! Could I do a low taper with a two on the sides?",
+              "spokenText": "Hey! Could I do a low taper with a two on the sides?",
+              "highlights": [
+                "Could I do a low taper with a two on the sides"
+              ],
+              "meaning": {
+                "en": "Hey! Could I do a low taper with a two on the sides?",
+                "ja": "こんにちは！サイドは2番のローテーパーでお願いできますか？",
+                "ne": "नमस्ते! छेउमा दुई नम्बर लगाएर लो-टेपर गरिदिन मिल्छ?",
+                "zh": "嗨！两侧能用2号推子推个低渐变吗？",
+                "ko": "안녕하세요! 옆머리는 2번으로 낮게 테이퍼 쳐 주실 수 있나요?"
+              }
+            },
+            {
+              "id": "l52-c2-t2",
+              "who": "Barber",
+              "avatar": "leo",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Got you! Check the mirror - how's that feeling?",
+              "spokenText": "Got you! Check the mirror, how's that feeling?",
+              "highlights": [],
+              "meaning": {
+                "en": "Got you! Check the mirror - how's that feeling?",
+                "ja": "了解！鏡を見てみて、どんな感じ？",
+                "ne": "भइहाल्छ! ऐनामा हेर्नुस् त - कस्तो लाग्दै छ?",
+                "zh": "没问题！照镜子看看，感觉怎么样？",
+                "ko": "알겠습니다! 거울 한번 보시겠어요? 느낌이 어때요?"
+              }
+            },
+            {
+              "id": "l52-c2-t3",
+              "who": "Rohan",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Love the top! Could we blend the sides just a little more?",
+              "spokenText": "Love the top! Could we blend the sides just a little more?",
+              "highlights": [
+                "Love the top!",
+                "Could we blend the sides just a little more?"
+              ],
+              "meaning": {
+                "en": "Love the top! Could we blend the sides just a little more?",
+                "ja": "トップ最高です！サイドの境目だけもう少しなじませてもらえますか？",
+                "ne": "माथिको भाग एकदम राम्रो छ! छेउको भाग अझै अलिकति स्मूथ मिलाइदिन मिल्छ?",
+                "zh": "头顶超赞！两侧过渡能再稍微晕染自然一点吗？",
+                "ko": "윗머리는 딱 좋아요! 옆머리 연결만 조금 더 자연스럽게 블렌딩해 주실래요?"
+              }
+            },
+            {
+              "id": "l52-c2-t4",
+              "who": "Barber",
+              "avatar": "leo",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "All blended! Card or Venmo both work up front.",
+              "spokenText": "All blended! Card or Venmo both work up front.",
+              "highlights": [],
+              "meaning": {
+                "en": "All blended! Card or Venmo both work up front.",
+                "ja": "ばっちりなじんだよ！レジでカードもVenmoも使えるからね。",
+                "ne": "ल ट्याक्क मिल्यो! अगाडि काउन्टरमा कार्ड वा Venmo दुवै चल्छ है।",
+                "zh": "修自然啦！前台刷卡或转Venmo都可以。",
+                "ko": "깔끔하게 연결됐습니다! 앞쪽 카운터에서 카드랑 Venmo 둘 다 돼요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l52-vc-1",
+      "en": "Just here for a quick trim around the neck and ears.",
+      "spokenText": "Just here for a quick trim around the neck and ears.",
+      "practiceKind": "vocab",
+      "vocabWord": "trim",
+      "vocabWordSpoken": "trim",
+      "vocabShortGloss": {
+        "ja": "少し整える",
+        "ne": "हल्का मिलाउने",
+        "zh": "微修/修剪",
+        "ko": "다듬기"
+      },
+      "vocabMeaningEn": "a light cut neatening your current shape without changing the overall length much",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "trim",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Salon & Barber Words",
+        "ja": "美容院・バーバー単語",
+        "ne": "सैलुन र बार्बर शब्द",
+        "zh": "理发与沙龙词",
+        "ko": "미용실·바버 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: trim",
+        "ja": "重要単語：trim",
+        "ne": "मुख्य शब्द: trim",
+        "zh": "核心词汇：trim",
+        "ko": "핵심 단어: trim"
+      },
+      "meaning": {
+        "en": "a light cut neatening your current shape without changing the overall length much",
+        "ja": "スタイルを大きく変えず、毛先や輪郭を軽く整えるカット",
+        "ne": "हालको आकार नबिगारी टुप्पो र छेउछाउ हल्का मिलाउने कट",
+        "zh": "微修或修整，不大改发型只把发尾或边缘修整齐",
+        "ko": "전체 길이나 스타일은 유지하면서 끝부분만 살짝 다듬어 정리하는 커트"
+      },
+      "scene": "compliment-smile",
+      "seed": 52,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-vc-3",
+      "en": "Long layers around the face would be great.",
+      "spokenText": "Long layers around the face would be great.",
+      "practiceKind": "vocab",
+      "vocabWord": "layers",
+      "vocabWordSpoken": "layers",
+      "vocabShortGloss": {
+        "ja": "レイヤー(段)",
+        "ne": "लेयर कट",
+        "zh": "层次",
+        "ko": "레이어드"
+      },
+      "vocabMeaningEn": "varied hair lengths cut for movement, bounce, and lighter volume",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "layers",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Salon & Barber Words",
+        "ja": "美容院・バーバー単語",
+        "ne": "सैलुन र बार्बर शब्द",
+        "zh": "理发与沙龙词",
+        "ko": "미용실·바버 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: layers",
+        "ja": "重要単語：layers",
+        "ne": "मुख्य शब्द: layers",
+        "zh": "核心词汇：layers",
+        "ko": "핵심 단어: layers"
+      },
+      "meaning": {
+        "en": "varied hair lengths cut for movement, bounce, and lighter volume",
+        "ja": "動きや軽さを出すために長さに段差をつけて切るスタイル",
+        "ne": "कपालमा हल्कापन र लचक ल्याउन लामो-छोटो पारेर काटिने तह",
+        "zh": "剪出长短落差，让头发更有动感和轻盈感",
+        "ko": "움직임과 가벼운 볼륨감을 위해 기장에 단차를 주는 층 내기"
+      },
+      "scene": "compliment-smile",
+      "seed": 53,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-vp-3",
+      "en": "Could we keep my bangs right below my eyebrows?",
+      "spokenText": "Could we keep my bangs right below my eyebrows?",
+      "practiceKind": "vocab",
+      "vocabWord": "bangs",
+      "vocabWordSpoken": "bangs",
+      "vocabShortGloss": {
+        "ja": "前髪",
+        "ne": "अगाडिको कपाल",
+        "zh": "刘海",
+        "ko": "앞머리"
+      },
+      "vocabMeaningEn": "the front section of hair cut to fall across your forehead",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "bangs",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Salon & Barber Words",
+        "ja": "美容院・バーバー単語",
+        "ne": "सैलुन र बार्बर शब्द",
+        "zh": "理发与沙龙词",
+        "ko": "미용실·바버 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: bangs",
+        "ja": "重要単語：bangs",
+        "ne": "मुख्य शब्द: bangs",
+        "zh": "核心词汇：bangs",
+        "ko": "핵심 단어: bangs"
+      },
+      "meaning": {
+        "en": "the front section of hair cut to fall across your forehead",
+        "ja": "額にかかる前髪",
+        "ne": "निधारमाथि झर्ने अगाडिको काटिएको कपाल",
+        "zh": "垂在额头前面的刘海",
+        "ko": "이마 위로 내려오는 앞머리"
+      },
+      "scene": "compliment-smile",
+      "seed": 54,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-vc-4",
+      "en": "A clean low taper, not too high.",
+      "spokenText": "A clean low taper, not too high.",
+      "practiceKind": "vocab",
+      "vocabWord": "taper",
+      "vocabWordSpoken": "taper",
+      "vocabShortGloss": {
+        "ja": "テーパー",
+        "ne": "टेपर कट",
+        "zh": "微渐变",
+        "ko": "테이퍼"
+      },
+      "vocabMeaningEn": "gradually blending hair shorter around the ears and down the neckline",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "taper",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Salon & Barber Words",
+        "ja": "美容院・バーバー単語",
+        "ne": "सैलुन र बार्बर शब्द",
+        "zh": "理发与沙龙词",
+        "ko": "미용실·바버 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: taper",
+        "ja": "重要単語：taper",
+        "ne": "मुख्य शब्द: taper",
+        "zh": "核心词汇：taper",
+        "ko": "핵심 단어: taper"
+      },
+      "meaning": {
+        "en": "gradually blending hair shorter around the ears and down the neckline",
+        "ja": "耳まわりや襟足に向かって徐々に短く自然になじませるカット",
+        "ne": "छेउ र गर्धनतिर क्रमशः छोटो बनाउँदै मिलाइने कट",
+        "zh": "沿着耳边和后颈由长到短自然收窄过渡的渐变修剪",
+        "ko": "옆머리와 목선 쪽으로 갈수록 자연스럽게 짧아지는 커트"
+      },
+      "scene": "compliment-smile",
+      "seed": 55,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-vc-2",
+      "en": "Just take off the dead ends, please.",
+      "spokenText": "Just take off the dead ends, please.",
+      "practiceKind": "vocab",
+      "vocabWord": "dead ends",
+      "vocabWordSpoken": "dead ends",
+      "vocabShortGloss": {
+        "ja": "傷んだ毛先",
+        "ne": "बिग्रेको टुप्पो",
+        "zh": "干枯发梢",
+        "ko": "상한 머리끝"
+      },
+      "vocabMeaningEn": "dry, frayed, or split tips at the bottom of your hair",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "dead ends",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Salon & Barber Words",
+        "ja": "美容院・バーバー単語",
+        "ne": "सैलुन र बार्बर शब्द",
+        "zh": "理发与沙龙词",
+        "ko": "미용실·바버 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: dead ends",
+        "ja": "重要単語：dead ends",
+        "ne": "मुख्य शब्द: dead ends",
+        "zh": "核心词汇：dead ends",
+        "ko": "핵심 단어: dead ends"
+      },
+      "meaning": {
+        "en": "dry, frayed, or split tips at the bottom of your hair",
+        "ja": "乾燥してパサついたり枝毛になったりした毛先",
+        "ne": "सुख्खा भएर टुक्रिएको वा हाँगा फाटेको कपालको टुप्पो",
+        "zh": "头发末端干枯、受损或开叉的部分",
+        "ko": "건조해서 부스스하거나 갈라진 모발 끝부분"
+      },
+      "scene": "compliment-smile",
+      "seed": 56,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-vp-6",
+      "en": "Use a number two guard on the clippers for the sides.",
+      "spokenText": "Use a number two guard on the clippers for the sides.",
+      "practiceKind": "vocab",
+      "vocabWord": "clippers",
+      "vocabWordSpoken": "clippers",
+      "vocabShortGloss": {
+        "ja": "バリカン",
+        "ne": "क्लिपर मेसिन",
+        "zh": "电推剪",
+        "ko": "이발기(클리퍼)"
+      },
+      "vocabMeaningEn": "electric hair trimmers fitted with numbered guards like #1, #2, or #3 for short sides",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "clippers",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Salon & Barber Words",
+        "ja": "美容院・バーバー単語",
+        "ne": "सैलुन र बार्बर शब्द",
+        "zh": "理发与沙龙词",
+        "ko": "미용실·바버 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: clippers",
+        "ja": "重要単語：clippers",
+        "ne": "मुख्य शब्द: clippers",
+        "zh": "核心词汇：clippers",
+        "ko": "핵심 단어: clippers"
+      },
+      "meaning": {
+        "en": "electric hair trimmers fitted with numbered guards like #1, #2, or #3 for short sides",
+        "ja": "1番・2番・3番などの番号付きアタッチメントを付けて使う電動バリカン",
+        "ne": "#1, #2 वा #3 जस्ता नम्बरवाला गार्ड राखेर छोटो कपाल काट्ने मेसिन",
+        "zh": "可换 1 号、2 号、3 号等卡尺的电动理发推子",
+        "ko": "#1, #2, #3 같은 탭 번호를 끼워 옆머리를 짧게 밀 때 쓰는 전동 바리캉"
+      },
+      "scene": "compliment-smile",
+      "seed": 57,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-vc-5",
+      "en": "Could we lighten the ends a bit with thinning shears?",
+      "spokenText": "Could we lighten the ends a bit with thinning shears?",
+      "practiceKind": "vocab",
+      "vocabWord": "thinning shears",
+      "vocabWordSpoken": "thinning shears",
+      "vocabShortGloss": {
+        "ja": "すきバサミ",
+        "ne": "पातलो पार्ने कैंची",
+        "zh": "牙剪/打薄剪",
+        "ko": "숱가위"
+      },
+      "vocabMeaningEn": "notched scissors that remove heavy bulk without shortening the overall length",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "thinning shears",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Salon & Barber Words",
+        "ja": "美容院・バーバー単語",
+        "ne": "सैलुन र बार्बर शब्द",
+        "zh": "理发与沙龙词",
+        "ko": "미용실·바버 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: thinning shears",
+        "ja": "重要単語：thinning shears",
+        "ne": "मुख्य शब्द: thinning shears",
+        "zh": "核心词汇：thinning shears",
+        "ko": "핵심 단어: thinning shears"
+      },
+      "meaning": {
+        "en": "notched scissors that remove heavy bulk without shortening the overall length",
+        "ja": "長さを変えずに髪の重さやボリュームを減らすギザギザのハサミ",
+        "ne": "लम्बाइ नघटाई बाक्लो कपाल पातलो बनाउने दाँते कैंची",
+        "zh": "不剪短整体长度、专门打薄厚重发量的锯齿剪刀",
+        "ko": "전체 기장은 줄이지 않고 무거운 머리숱만 가볍게 쳐 내는 가위"
+      },
+      "scene": "compliment-smile",
+      "seed": 58,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-vp-8",
+      "en": "Just clean up the neckline with the buzzer.",
+      "spokenText": "Just clean up the neckline with the buzzer.",
+      "practiceKind": "vocab",
+      "vocabWord": "buzzer",
+      "vocabWordSpoken": "buzzer",
+      "vocabShortGloss": {
+        "ja": "電動シェーバー・バリカン",
+        "ne": "बजर मेसिन",
+        "zh": "电动推子",
+        "ko": "전동 이발기"
+      },
+      "vocabMeaningEn": "everyday casual word for electric clippers or trimmers used around the neck and sides",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "buzzer",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Salon & Barber Words",
+        "ja": "美容院・バーバー単語",
+        "ne": "सैलुन र बार्बर शब्द",
+        "zh": "理发与沙龙词",
+        "ko": "미용실·바버 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: buzzer",
+        "ja": "重要単語：buzzer",
+        "ne": "मुख्य शब्द: buzzer",
+        "zh": "核心词汇：buzzer",
+        "ko": "핵심 단어: buzzer"
+      },
+      "meaning": {
+        "en": "everyday casual word for electric clippers or trimmers used around the neck and sides",
+        "ja": "襟足やサイドを整えるときに使う電動バリカンのくだけた呼び方",
+        "ne": "गर्धन र छेउछाउ सफा गर्न चलाइने बिजुली क्लिपरको बोलिचाली शब्द",
+        "zh": "口语里对修理后颈和两侧的电动推子的常见叫法",
+        "ko": "뒷목이나 옆머리를 정리할 때 쓰는 전동 클리퍼의 일상적인 표현"
+      },
+      "scene": "compliment-smile",
+      "seed": 59,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-vp-9",
+      "en": "No product or pomade today, thanks - just leave it natural.",
+      "spokenText": "No product or pomade today, thanks, just leave it natural.",
+      "practiceKind": "vocab",
+      "vocabWord": "product",
+      "vocabWordSpoken": "product",
+      "vocabShortGloss": {
+        "ja": "整髪料",
+        "ne": "हेयर प्रोडक्ट",
+        "zh": "造型品",
+        "ko": "스타일링제"
+      },
+      "vocabMeaningEn": "styling wax, cream, gel, or paste put in your hair at the end of a cut",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "product",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Salon & Barber Words",
+        "ja": "美容院・バーバー単語",
+        "ne": "सैलुन र बार्बर शब्द",
+        "zh": "理发与沙龙词",
+        "ko": "미용실·바버 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: product",
+        "ja": "重要単語：product",
+        "ne": "मुख्य शब्द: product",
+        "zh": "核心词汇：product",
+        "ko": "핵심 단어: product"
+      },
+      "meaning": {
+        "en": "styling wax, cream, gel, or paste put in your hair at the end of a cut",
+        "ja": "カットの仕上げにつけるワックス、クリーム、ジェルなどの整髪料",
+        "ne": "कपाल काटेपछि सेट गर्न लगाइने वाक्स, क्रिम वा जेल",
+        "zh": "剪完头发最后用来定型的发蜡、发乳或发胶",
+        "ko": "커트 마무리 단계에 바르는 왁스, 크림, 젤 등의 헤어 제품"
+      },
+      "scene": "compliment-smile",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-vp-10",
+      "en": "Can we skip the blow-dry today?",
+      "spokenText": "Can we skip the blow-dry today?",
+      "practiceKind": "vocab",
+      "vocabWord": "blow-dry",
+      "vocabWordSpoken": "blow dry",
+      "vocabShortGloss": {
+        "ja": "ブロー乾燥",
+        "ne": "ब्लो-ड्राई",
+        "zh": "吹风造型",
+        "ko": "블로우 드라이"
+      },
+      "vocabMeaningEn": "drying and shaping hair with a handheld hairdryer and round brush",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "blow-dry",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Salon & Barber Words",
+        "ja": "美容院・バーバー単語",
+        "ne": "सैलुन र बार्बर शब्द",
+        "zh": "理发与沙龙词",
+        "ko": "미용실·바버 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: blow-dry",
+        "ja": "重要単語：blow-dry",
+        "ne": "मुख्य शब्द: blow-dry",
+        "zh": "核心词汇：blow-dry",
+        "ko": "핵심 단어: blow-dry"
+      },
+      "meaning": {
+        "en": "drying and shaping hair with a handheld hairdryer and round brush",
+        "ja": "ドライヤーとブラシで髪を乾かしながら形を整えること",
+        "ne": "हेयर ड्रायर र ब्रसले कपाल सुकाउँदै स्टाइल मिलाउने काम",
+        "zh": "用吹风机配合梳子把头发吹干并吹出造型",
+        "ko": "헤어드라이어와 브러시로 머리를 말리며 모양을 잡는 것"
+      },
+      "scene": "compliment-smile",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-p-1",
+      "en": "Hi! Do you have any openings for a haircut this Saturday afternoon?",
+      "spokenText": "Hi! Do you have any openings for a haircut this Saturday afternoon?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "We have a 2:30 opening Saturday - want me to grab that for you?",
+        "spokenText": "We have a two thirty opening Saturday, want me to grab that for you?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "Booking a haircut & checking in at the front desk",
+        "ja": "予約の空きを聞く・受付で予約名を伝える",
+        "ne": "समय बुक गर्दा र रिसेप्सनमा चेक-इन गर्दा",
+        "zh": "预约剪发空档并在前台报到",
+        "ko": "예약 문의하고 카운터에서 체크인하기"
+      },
+      "meaning": {
+        "en": "Booking a haircut & checking in at the front desk",
+        "ja": "こんにちは！今週土曜の午後にカットの空きはありますか？",
+        "ne": "नमस्ते! यो शनिबार दिउँसो कपाल काट्न कुनै समय खाली छ?",
+        "zh": "你好！这周六下午还有剪发的空档吗？",
+        "ko": "안녕하세요! 이번 주 토요일 오후에 커트 예약 가능한 시간 있나요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 62,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l52-p-2",
+      "en": "Hey! Yep, checking in for my 2:00 with Alex.",
+      "spokenText": "Hey! Yep, checking in for my two o'clock with Alex.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "We have a 2:30 opening Saturday - want me to grab that for you?",
+        "spokenText": "We have a two thirty opening Saturday, want me to grab that for you?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "Booking a haircut & checking in at the front desk",
+        "ja": "予約の空きを聞く・受付で予約名を伝える",
+        "ne": "समय बुक गर्दा र रिसेप्सनमा चेक-इन गर्दा",
+        "zh": "预约剪发空档并在前台报到",
+        "ko": "예약 문의하고 카운터에서 체크인하기"
+      },
+      "meaning": {
+        "en": "Booking a haircut & checking in at the front desk",
+        "ja": "こんにちは！はい、2時にAlexさんで予約しています。",
+        "ne": "नमस्ते! हजुर, २ बजे Alex सँगको अपोइन्टमेन्टको लागि आएको हुँ।",
+        "zh": "嗨！对，我预约了两点找Alex剪头发。",
+        "ko": "안녕하세요! 네, 2시에 Alex 디자이너 예약으로 왔어요."
+      },
+      "scene": "compliment-smile",
+      "seed": 63,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l52-r-1",
+      "en": "We have a 2:30 opening Saturday - want me to grab that for you?",
+      "spokenText": "We have a two thirty opening Saturday, want me to grab that for you?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Do you have any openings for a haircut this Saturday afternoon?\" (Booking a haircut & checking in at the front desk)",
+        "ja": "「Hi! Do you have any openings for a haircut this Saturday afternoon?」と言われたときの返事（予約の空きを聞く・受付で予約名を伝える）",
+        "ne": "\"Hi! Do you have any openings for a haircut this Saturday afternoon?\" भन्दा फर्काउने जवाफ (समय बुक गर्दा र रिसेप्सनमा चेक-इन गर्दा)",
+        "zh": "当对方说“Hi! Do you have any openings for a haircut this Saturday afternoon?”时的回应（预约剪发空档并在前台报到）",
+        "ko": "\"Hi! Do you have any openings for a haircut this Saturday afternoon?\"라고 말을 걸어왔을 때의 대답 (예약 문의하고 카운터에서 체크인하기)"
+      },
+      "meaning": {
+        "en": "Booking a haircut & checking in at the front desk",
+        "ja": "土曜の2時半に空きがありますが、お取りしましょうか？",
+        "ne": "शनिबार साढे २ बजे खाली छ - त्यो बुक गरिदिऊँ?",
+        "zh": "周六两点半有个空档，要帮您约上吗？",
+        "ko": "토요일 2시 반 빈자리가 있는데 그 시간으로 잡아 드릴까요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 64,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l52-r-2",
+      "en": "Awesome, have a seat - Alex will be right with you!",
+      "spokenText": "Awesome, have a seat, Alex will be right with you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Do you have any openings for a haircut this Saturday afternoon?\" (Booking a haircut & checking in at the front desk)",
+        "ja": "「Hi! Do you have any openings for a haircut this Saturday afternoon?」と言われたときの返事（予約の空きを聞く・受付で予約名を伝える）",
+        "ne": "\"Hi! Do you have any openings for a haircut this Saturday afternoon?\" भन्दा फर्काउने जवाफ (समय बुक गर्दा र रिसेप्सनमा चेक-इन गर्दा)",
+        "zh": "当对方说“Hi! Do you have any openings for a haircut this Saturday afternoon?”时的回应（预约剪发空档并在前台报到）",
+        "ko": "\"Hi! Do you have any openings for a haircut this Saturday afternoon?\"라고 말을 걸어왔을 때의 대답 (예약 문의하고 카운터에서 체크인하기)"
+      },
+      "meaning": {
+        "en": "Booking a haircut & checking in at the front desk",
+        "ja": "ありがとうございます、どうぞお掛けください。Alexがすぐ参ります！",
+        "ne": "बढिया, बस्नुस् है - Alex अहिल्यै आउँदै हुनुहुन्छ!",
+        "zh": "好嘞，请坐，Alex马上过来！",
+        "ko": "네, 자리에서 잠깐 기다리시면 Alex 디자이너가 바로 올 거예요!"
+      },
+      "scene": "compliment-smile",
+      "seed": 65,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l52-p-3",
+      "en": "Hey, have a seat! What are we thinking today?",
+      "spokenText": "Hey, have a seat! What are we thinking today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Mostly a trim - can I show you a quick reference photo?",
+        "spokenText": "Mostly a trim, can I show you a quick reference photo?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "Showing a reference photo & giving exact inches - Saying \"Just a trim\" on its own is risky because one stylist's trim is three inches - always give inches (an inch = ~2.5 cm) or point.",
+        "ja": "参考写真を見せて、切る長さとレイヤーを具体的に伝える（\"Just a trim\" だけだと切りすぎられることがあるので、必ず inches（1インチ＝約2.5cm）や指差しで長さを伝えましょう。）",
+        "ne": "फोटो देखाउँदै काटिने इन्च र लेयर स्पष्ट बताउँदा (\"Just a trim\" मात्र भन्दा धेरै छोटो हुन सक्छ, त्यसैले सधैं इन्चमा नाप भन्नुस् वा औंलाले देखाउनुस्।)",
+        "zh": "展示参考照片并说清具体剪几英寸和层次（只说“Just a trim”容易被剪太短，一定要说出几英寸（1英寸约2.5厘米）或用手比划。）",
+        "ko": "참고 사진 보여 주고 정확한 인치와 레이어드 말하기 (\"Just a trim\"이라고만 하면 확 짧아질 수 있어요. 꼭 인치(1인치 약 2.5cm)나 손으로 길이를 짚어 주세요.)"
+      },
+      "meaning": {
+        "en": "Showing a reference photo & giving exact inches",
+        "ja": "こんにちは、どうぞ座って！今日はどんな感じにしましょうか？",
+        "ne": "नमस्ते, बस्नुस् न! आज कस्तो बनाउने सोचमा हुनुहुन्छ?",
+        "zh": "嗨，请坐！今天想剪个什么感觉？",
+        "ko": "안녕하세요, 앉으세요! 오늘은 어떤 스타일로 할까요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-p-4",
+      "en": "How much length do you want to take off?",
+      "spokenText": "How much length do you want to take off?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Mostly a trim - can I show you a quick reference photo?",
+        "spokenText": "Mostly a trim, can I show you a quick reference photo?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "Showing a reference photo & giving exact inches - Saying \"Just a trim\" on its own is risky because one stylist's trim is three inches - always give inches (an inch = ~2.5 cm) or point.",
+        "ja": "参考写真を見せて、切る長さとレイヤーを具体的に伝える（\"Just a trim\" だけだと切りすぎられることがあるので、必ず inches（1インチ＝約2.5cm）や指差しで長さを伝えましょう。）",
+        "ne": "फोटो देखाउँदै काटिने इन्च र लेयर स्पष्ट बताउँदा (\"Just a trim\" मात्र भन्दा धेरै छोटो हुन सक्छ, त्यसैले सधैं इन्चमा नाप भन्नुस् वा औंलाले देखाउनुस्।)",
+        "zh": "展示参考照片并说清具体剪几英寸和层次（只说“Just a trim”容易被剪太短，一定要说出几英寸（1英寸约2.5厘米）或用手比划。）",
+        "ko": "참고 사진 보여 주고 정확한 인치와 레이어드 말하기 (\"Just a trim\"이라고만 하면 확 짧아질 수 있어요. 꼭 인치(1인치 약 2.5cm)나 손으로 길이를 짚어 주세요.)"
+      },
+      "meaning": {
+        "en": "Showing a reference photo & giving exact inches",
+        "ja": "長さはどれくらい切りますか？",
+        "ne": "लम्बाइ कति जति घटाउने होला?",
+        "zh": "长度想剪掉多少？",
+        "ko": "길이는 어느 정도 자를까요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-r-3",
+      "en": "Mostly a trim - can I show you a quick reference photo?",
+      "spokenText": "Mostly a trim, can I show you a quick reference photo?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, have a seat! What are we thinking today?\" (Saying \"Just a trim\" on its own is risky because one stylist's trim is three inches - always give inches (an inch = ~2.5 cm) or point.)",
+        "ja": "「Hey, have a seat! What are we thinking today?」と言われたときの返事（\"Just a trim\" だけだと切りすぎられることがあるので、必ず inches（1インチ＝約2.5cm）や指差しで長さを伝えましょう。）",
+        "ne": "\"Hey, have a seat! What are we thinking today?\" भन्दा फर्काउने जवाफ (\"Just a trim\" मात्र भन्दा धेरै छोटो हुन सक्छ, त्यसैले सधैं इन्चमा नाप भन्नुस् वा औंलाले देखाउनुस्।)",
+        "zh": "当对方说“Hey, have a seat! What are we thinking today?”时的回应（只说“Just a trim”容易被剪太短，一定要说出几英寸（1英寸约2.5厘米）或用手比划。）",
+        "ko": "\"Hey, have a seat! What are we thinking today?\"라고 말을 걸어왔을 때의 대답 (\"Just a trim\"이라고만 하면 확 짧아질 수 있어요. 꼭 인치(1인치 약 2.5cm)나 손으로 길이를 짚어 주세요.)"
+      },
+      "meaning": {
+        "en": "Showing a reference photo & giving exact inches",
+        "ja": "基本的には毛先を整える感じで。イメージの写真をお見せしてもいいですか？",
+        "ne": "धेरैजसो हल्का ट्रिम मात्र हो - म एउटा रेफरेन्स फोटो देखाउन सक्छु?",
+        "zh": "主要是修整一下，我能给你看张参考照片吗？",
+        "ko": "전체적으로 살짝 다듬으려고요. 참고 사진 잠깐 보여 드려도 될까요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 68,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-r-4",
+      "en": "Just an inch off the ends to clear the dead ends, with some soft layers.",
+      "spokenText": "Just an inch off the ends to clear the dead ends, with some soft layers.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, have a seat! What are we thinking today?\" (Saying \"Just a trim\" on its own is risky because one stylist's trim is three inches - always give inches (an inch = ~2.5 cm) or point.)",
+        "ja": "「Hey, have a seat! What are we thinking today?」と言われたときの返事（\"Just a trim\" だけだと切りすぎられることがあるので、必ず inches（1インチ＝約2.5cm）や指差しで長さを伝えましょう。）",
+        "ne": "\"Hey, have a seat! What are we thinking today?\" भन्दा फर्काउने जवाफ (\"Just a trim\" मात्र भन्दा धेरै छोटो हुन सक्छ, त्यसैले सधैं इन्चमा नाप भन्नुस् वा औंलाले देखाउनुस्।)",
+        "zh": "当对方说“Hey, have a seat! What are we thinking today?”时的回应（只说“Just a trim”容易被剪太短，一定要说出几英寸（1英寸约2.5厘米）或用手比划。）",
+        "ko": "\"Hey, have a seat! What are we thinking today?\"라고 말을 걸어왔을 때의 대답 (\"Just a trim\"이라고만 하면 확 짧아질 수 있어요. 꼭 인치(1인치 약 2.5cm)나 손으로 길이를 짚어 주세요.)"
+      },
+      "meaning": {
+        "en": "Showing a reference photo & giving exact inches",
+        "ja": "傷んだ毛先を落とす感じで1インチだけ切って、柔らかいレイヤーを入れてください。",
+        "ne": "हाँगा फाटेको टुप्पो फाल्न एक इन्च मात्र काटेर हल्का लेयर राखिदिनुस्।",
+        "zh": "发尾剪掉一英寸去掉干枯分叉，再加点柔和的层次。",
+        "ko": "상한 끝부분 정리하게 1인치만 자르고 부드럽게 레이어드 넣어 주세요."
+      },
+      "scene": "compliment-smile",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-r-5",
+      "en": "Could you show me how much you're taking off first?",
+      "spokenText": "Could you show me how much you're taking off first?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, have a seat! What are we thinking today?\" (Saying \"Just a trim\" on its own is risky because one stylist's trim is three inches - always give inches (an inch = ~2.5 cm) or point.)",
+        "ja": "「Hey, have a seat! What are we thinking today?」と言われたときの返事（\"Just a trim\" だけだと切りすぎられることがあるので、必ず inches（1インチ＝約2.5cm）や指差しで長さを伝えましょう。）",
+        "ne": "\"Hey, have a seat! What are we thinking today?\" भन्दा फर्काउने जवाफ (\"Just a trim\" मात्र भन्दा धेरै छोटो हुन सक्छ, त्यसैले सधैं इन्चमा नाप भन्नुस् वा औंलाले देखाउनुस्।)",
+        "zh": "当对方说“Hey, have a seat! What are we thinking today?”时的回应（只说“Just a trim”容易被剪太短，一定要说出几英寸（1英寸约2.5厘米）或用手比划。）",
+        "ko": "\"Hey, have a seat! What are we thinking today?\"라고 말을 걸어왔을 때의 대답 (\"Just a trim\"이라고만 하면 확 짧아질 수 있어요. 꼭 인치(1인치 약 2.5cm)나 손으로 길이를 짚어 주세요.)"
+      },
+      "meaning": {
+        "en": "Showing a reference photo & giving exact inches",
+        "ja": "切る前に、どれくらいの長さを切るか見せてもらえますか？",
+        "ne": "काट्नुअघि कति जति लामो काटिँदै छ, मलाई देखाइदिनुहुन्छ कि?",
+        "zh": "剪之前能先比划给我看一下要剪掉多少吗？",
+        "ko": "자르기 전에 어느 정도 길이로 자를지 먼저 보여 주실 수 있을까요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-p-5",
+      "en": "How's the water temperature - too hot, or pretty good?",
+      "spokenText": "How's the water temperature, too hot, or pretty good?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Water feels great, thank you!",
+        "spokenText": "Water feels great, thank you!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+        "ja": "シャンプーのお湯加減、すきバサミ、ブロー・整髪料の希望を答える",
+        "ne": "स्याम्पुको पानी, थिनिङ सियर्स र ब्लो-ड्राईबारे जवाफ दिँदा",
+        "zh": "回应洗头水温、要求牙剪打薄和说明是否吹干定型",
+        "ko": "샴푸 물 온도, 숱가위 요청 & 블로우 드라이 선택 답하기"
+      },
+      "meaning": {
+        "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+        "ja": "お湯の温度はいかがですか？熱すぎませんか、ちょうどいいですか？",
+        "ne": "पानीको तापक्रम कस्तो छ - तातो भयो कि ठीकै छ?",
+        "zh": "水温怎么样，会不会太烫？",
+        "ko": "물 온도는 어떠세요? 너무 뜨겁진 않나요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-p-6",
+      "en": "Want me to blow-dry and put any product in it today?",
+      "spokenText": "Want me to blow dry and put any product in it today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Water feels great, thank you!",
+        "spokenText": "Water feels great, thank you!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+        "ja": "シャンプーのお湯加減、すきバサミ、ブロー・整髪料の希望を答える",
+        "ne": "स्याम्पुको पानी, थिनिङ सियर्स र ब्लो-ड्राईबारे जवाफ दिँदा",
+        "zh": "回应洗头水温、要求牙剪打薄和说明是否吹干定型",
+        "ko": "샴푸 물 온도, 숱가위 요청 & 블로우 드라이 선택 답하기"
+      },
+      "meaning": {
+        "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+        "ja": "ブローして、最後に何か整髪料（プロダクト）をつけますか？",
+        "ne": "ब्लो-ड्राई गरेर अलि कपालको प्रोडक्ट लगाइदिऊँ?",
+        "zh": "今天要给您吹干造型、擦一点造型品吗？",
+        "ko": "오늘 블로우 드라이해 드리고 스타일링제도 조금 발라 드릴까요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-r-6",
+      "en": "Water feels great, thank you!",
+      "spokenText": "Water feels great, thank you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"How's the water temperature - too hot, or pretty good?\" (Wash bowl, thinning thick hair & blow-dry preferences)",
+        "ja": "「How's the water temperature - too hot, or pretty good?」と言われたときの返事（シャンプーのお湯加減、すきバサミ、ブロー・整髪料の希望を答える）",
+        "ne": "\"How's the water temperature - too hot, or pretty good?\" भन्दा फर्काउने जवाफ (स्याम्पुको पानी, थिनिङ सियर्स र ब्लो-ड्राईबारे जवाफ दिँदा)",
+        "zh": "当对方说“How's the water temperature - too hot, or pretty good?”时的回应（回应洗头水温、要求牙剪打薄和说明是否吹干定型）",
+        "ko": "\"How's the water temperature - too hot, or pretty good?\"라고 말을 걸어왔을 때의 대답 (샴푸 물 온도, 숱가위 요청 & 블로우 드라이 선택 답하기)"
+      },
+      "meaning": {
+        "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+        "ja": "お湯加減ちょうどいいです、ありがとうございます！",
+        "ne": "पानीको तापक्रम एकदम ठीक छ, धन्यवाद!",
+        "zh": "水温刚刚好，谢谢！",
+        "ko": "물 온도 딱 좋아요, 감사합니다!"
+      },
+      "scene": "compliment-smile",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-r-7",
+      "en": "My hair's pretty thick - could we lighten the ends with thinning shears?",
+      "spokenText": "My hair's pretty thick, could we lighten the ends with thinning shears?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"How's the water temperature - too hot, or pretty good?\" (Wash bowl, thinning thick hair & blow-dry preferences)",
+        "ja": "「How's the water temperature - too hot, or pretty good?」と言われたときの返事（シャンプーのお湯加減、すきバサミ、ブロー・整髪料の希望を答える）",
+        "ne": "\"How's the water temperature - too hot, or pretty good?\" भन्दा फर्काउने जवाफ (स्याम्पुको पानी, थिनिङ सियर्स र ब्लो-ड्राईबारे जवाफ दिँदा)",
+        "zh": "当对方说“How's the water temperature - too hot, or pretty good?”时的回应（回应洗头水温、要求牙剪打薄和说明是否吹干定型）",
+        "ko": "\"How's the water temperature - too hot, or pretty good?\"라고 말을 걸어왔을 때의 대답 (샴푸 물 온도, 숱가위 요청 & 블로우 드라이 선택 답하기)"
+      },
+      "meaning": {
+        "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+        "ja": "髪がかなり多いので、すきバサミで毛先の重さを軽くしてもらえますか？",
+        "ne": "मेरो कपाल अलि बाक्लो छ - थिनिङ सियर्सले टुप्पोतिर हलुका बनाइदिन मिल्छ?",
+        "zh": "我头发挺厚的，能用打薄剪把发尾稍微打薄一点吗？",
+        "ko": "제 머리숱이 꽤 많은데, 숱가위로 끝부분을 조금 가볍게 쳐 주실 수 있나요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-r-8",
+      "en": "A quick blow-dry is great, and no product today, thanks!",
+      "spokenText": "A quick blow dry is great, and no product today, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Salon Consultation",
+        "ja": "美容院でのオーダー",
+        "ne": "सैलुनमा परामर्श",
+        "zh": "沙龙剪发沟通",
+        "ko": "미용실 스타일 상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"How's the water temperature - too hot, or pretty good?\" (Wash bowl, thinning thick hair & blow-dry preferences)",
+        "ja": "「How's the water temperature - too hot, or pretty good?」と言われたときの返事（シャンプーのお湯加減、すきバサミ、ブロー・整髪料の希望を答える）",
+        "ne": "\"How's the water temperature - too hot, or pretty good?\" भन्दा फर्काउने जवाफ (स्याम्पुको पानी, थिनिङ सियर्स र ब्लो-ड्राईबारे जवाफ दिँदा)",
+        "zh": "当对方说“How's the water temperature - too hot, or pretty good?”时的回应（回应洗头水温、要求牙剪打薄和说明是否吹干定型）",
+        "ko": "\"How's the water temperature - too hot, or pretty good?\"라고 말을 걸어왔을 때의 대답 (샴푸 물 온도, 숱가위 요청 & 블로우 드라이 선택 답하기)"
+      },
+      "meaning": {
+        "en": "Wash bowl, thinning thick hair & blow-dry preferences",
+        "ja": "さっとブローしてもらえると嬉しいです、整髪料は今日はなしで大丈夫です！",
+        "ne": "हल्का ब्लो-ड्राई गरिदिनुस्, अनि आज प्रोडक्ट चाहिँ नलगाईदिनुस् है, धन्यवाद!",
+        "zh": "稍微吹干一下就好，今天不用抹造型品，谢谢！",
+        "ko": "가볍게 블로우 드라이해 주시면 좋고, 스타일링제는 오늘은 안 바를게요!"
+      },
+      "scene": "compliment-smile",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-p-7",
+      "en": "What guard on the clippers today - fade or taper?",
+      "spokenText": "What guard on the clippers today, fade or taper?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Could I do a low taper with a two on the sides, scissors on top?",
+        "spokenText": "Could I do a low taper with a two on the sides, scissors on top?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "Giving clipper guard numbers & fade height - Clipper guards run by number: #1 is very short, #2 is a quarter inch (~6mm), and #3 is three-eighths inch (~9.5mm).",
+        "ja": "バーバーでバリカンの番号と刈り上げの高さを伝える（バリカンは番号で長さを指定します。#1＝かなり短め、#2＝約6mm、#3＝約9.5mmが目安です。）",
+        "ne": "बार्बरसपमा क्लिपर नम्बर र टेपर बताउँदा (क्लिपरको नाप नम्बरमा हुन्छ: #1 धेरै छोटो, #2 करिब ६ मि.मि. र #3 करिब ९.५ मि.मि. हुन्छ।)",
+        "zh": "指定推子卡尺号数与渐变高度（推子卡尺按号数区分长短：1号极短，2号约6毫米，3号约9.5毫米。）",
+        "ko": "바버샵에서 클리퍼 탭 번호와 테이퍼 주문하기 (클리퍼 탭은 숫자가 클수록 길어요. #1은 아주 짧고, #2는 약 6mm, #3은 약 9.5mm예요.)"
+      },
+      "meaning": {
+        "en": "Giving clipper guard numbers & fade height",
+        "ja": "今日はバリカン何番にしますか？フェードにしますか、テーパーにしますか？",
+        "ne": "आज क्लिपरमा कति नम्बर लगाउने - फेड कि टेपर?",
+        "zh": "今天推子用几号卡尺: 推高渐变（fade）还是微渐变（taper）？",
+        "ko": "오늘 클리퍼 몇 번으로 할까요, 페이드인가요 아니면 테이퍼인가요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 76,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l52-r-9",
+      "en": "Could I do a low taper with a two on the sides, scissors on top?",
+      "spokenText": "Could I do a low taper with a two on the sides, scissors on top?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"What guard on the clippers today - fade or taper?\" (Clipper guards run by number: #1 is very short, #2 is a quarter inch (~6mm), and #3 is three-eighths inch (~9.5mm).)",
+        "ja": "「What guard on the clippers today - fade or taper?」と言われたときの返事（バリカンは番号で長さを指定します。#1＝かなり短め、#2＝約6mm、#3＝約9.5mmが目安です。）",
+        "ne": "\"What guard on the clippers today - fade or taper?\" भन्दा फर्काउने जवाफ (क्लिपरको नाप नम्बरमा हुन्छ: #1 धेरै छोटो, #2 करिब ६ मि.मि. र #3 करिब ९.५ मि.मि. हुन्छ।)",
+        "zh": "当对方说“What guard on the clippers today - fade or taper?”时的回应（推子卡尺按号数区分长短：1号极短，2号约6毫米，3号约9.5毫米。）",
+        "ko": "\"What guard on the clippers today - fade or taper?\"라고 말을 걸어왔을 때의 대답 (클리퍼 탭은 숫자가 클수록 길어요. #1은 아주 짧고, #2는 약 6mm, #3은 약 9.5mm예요.)"
+      },
+      "meaning": {
+        "en": "Giving clipper guard numbers & fade height",
+        "ja": "サイドは2番のローテーパーで、トップはハサミでお願いできますか？",
+        "ne": "छेउमा दुई नम्बर लगाएर लो-टेपर अनि माथि चाहिँ कैंचीले मिलाउन मिल्छ?",
+        "zh": "两侧能用2号推子推个低渐变，头顶用剪刀修吗？",
+        "ko": "옆은 2번으로 낮게 테이퍼 치고, 위에는 가위로 잘라 주실 수 있나요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 77,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l52-r-10",
+      "en": "Keep the volume on top, and clean up the neckline with the buzzer.",
+      "spokenText": "Keep the volume on top, and clean up the neckline with the buzzer.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"What guard on the clippers today - fade or taper?\" (Clipper guards run by number: #1 is very short, #2 is a quarter inch (~6mm), and #3 is three-eighths inch (~9.5mm).)",
+        "ja": "「What guard on the clippers today - fade or taper?」と言われたときの返事（バリカンは番号で長さを指定します。#1＝かなり短め、#2＝約6mm、#3＝約9.5mmが目安です。）",
+        "ne": "\"What guard on the clippers today - fade or taper?\" भन्दा फर्काउने जवाफ (क्लिपरको नाप नम्बरमा हुन्छ: #1 धेरै छोटो, #2 करिब ६ मि.मि. र #3 करिब ९.५ मि.मि. हुन्छ।)",
+        "zh": "当对方说“What guard on the clippers today - fade or taper?”时的回应（推子卡尺按号数区分长短：1号极短，2号约6毫米，3号约9.5毫米。）",
+        "ko": "\"What guard on the clippers today - fade or taper?\"라고 말을 걸어왔을 때의 대답 (클리퍼 탭은 숫자가 클수록 길어요. #1은 아주 짧고, #2는 약 6mm, #3은 약 9.5mm예요.)"
+      },
+      "meaning": {
+        "en": "Giving clipper guard numbers & fade height",
+        "ja": "トップのボリュームは残して、襟足はバリカンできれいに整えてください。",
+        "ne": "माथिको बाक्लोपन कायमै राखेर गर्धनतिर बजरले सफा बनाइदिनुस्।",
+        "zh": "保留头顶的蓬松度，后颈用电动推子修干净就好。",
+        "ko": "윗머리 볼륨은 살려 두고 뒷목선만 클리퍼로 깔끔하게 정리해 주세요."
+      },
+      "scene": "compliment-smile",
+      "seed": 78,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l52-r-11",
+      "en": "Could we add a quick beard trim too?",
+      "spokenText": "Could we add a quick beard trim too?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"What guard on the clippers today - fade or taper?\" (Clipper guards run by number: #1 is very short, #2 is a quarter inch (~6mm), and #3 is three-eighths inch (~9.5mm).)",
+        "ja": "「What guard on the clippers today - fade or taper?」と言われたときの返事（バリカンは番号で長さを指定します。#1＝かなり短め、#2＝約6mm、#3＝約9.5mmが目安です。）",
+        "ne": "\"What guard on the clippers today - fade or taper?\" भन्दा फर्काउने जवाफ (क्लिपरको नाप नम्बरमा हुन्छ: #1 धेरै छोटो, #2 करिब ६ मि.मि. र #3 करिब ९.५ मि.मि. हुन्छ।)",
+        "zh": "当对方说“What guard on the clippers today - fade or taper?”时的回应（推子卡尺按号数区分长短：1号极短，2号约6毫米，3号约9.5毫米。）",
+        "ko": "\"What guard on the clippers today - fade or taper?\"라고 말을 걸어왔을 때의 대답 (클리퍼 탭은 숫자가 클수록 길어요. #1은 아주 짧고, #2는 약 6mm, #3은 약 9.5mm예요.)"
+      },
+      "meaning": {
+        "en": "Giving clipper guard numbers & fade height",
+        "ja": "ヒゲのトリムもさっと追加でお願いできますか？",
+        "ne": "दाह्री पनि हल्का ट्रिम गरिदिन मिल्छ कि?",
+        "zh": "能顺便帮我快速修一下胡子吗？",
+        "ko": "수염 다듬는 것도 간단히 추가할 수 있을까요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 79,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l52-p-8",
+      "en": "Take a look in the mirror - how's that feeling around the sides?",
+      "spokenText": "Take a look in the mirror, how's that feeling around the sides?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sorry, could we keep the bangs right below my eyebrows? They bounce up when they dry.",
+        "spokenText": "Sorry, could we keep the bangs right below my eyebrows? They bounce up when they dry."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "Speaking up kindly mid-cut & at the mirror check - Start with quick praise (\"Love the top!\") before asking for a small tweak so the vibe stays friendly and collaborative.",
+        "ja": "前髪の長さや鏡チェックでやんわり微調整をお願いする（最初に \"Love the top!\" と気に入った部分を褒めてから微調整を頼むと、お互いにとても気持ちよく仕上がります。）",
+        "ne": "काटिरहँदा र ऐना हेरेर सानोतिनो सुधार माग्दा (सुरुमा \"Love the top!\" भनेर प्रशंसा गरेपछि सानो सुधार माग्दा वातावरण निकै रमाइलो रहन्छ।)",
+        "zh": "剪刘海时提前提醒以及照镜子礼貌提出微调（先夸一句满意的部分（“Love the top!”），再提出微调要求，气氛最友好自然。）",
+        "ko": "앞머리 길이와 거울 점검 시 부드럽게 수정 요청하기 (먼저 \"Love the top!\"처럼 마음에 드는 부분을 칭찬한 뒤 수정 요청을 하면 분위기가 훨씬 부드러워져요.)"
+      },
+      "meaning": {
+        "en": "Speaking up kindly mid-cut & at the mirror check",
+        "ja": "鏡で見てみてください。サイドの感じはいかがですか？",
+        "ne": "ऐनामा हेर्नुस् त - छेउछाउको भाग कस्तो लागिरहेको छ?",
+        "zh": "照镜子看看，两侧感觉怎么样？",
+        "ko": "거울 한번 보시겠어요? 옆머리 느낌은 어떠세요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-r-12-chunk1",
+      "en": "Sorry, could we keep the bangs right below my eyebrows?",
+      "spokenText": "Sorry, could we keep the bangs right below my eyebrows?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"Take a look in the mirror - how's that feeling around the sides?\" (Start with quick praise (\"Love the top!\") before asking for a small tweak so the vibe stays friendly and collaborative.)",
+        "ja": "「Take a look in the mirror - how's that feeling around the sides?」と言われたときの返事（最初に \"Love the top!\" と気に入った部分を褒めてから微調整を頼むと、お互いにとても気持ちよく仕上がります。）",
+        "ne": "\"Take a look in the mirror - how's that feeling around the sides?\" भन्दा फर्काउने जवाफ (सुरुमा \"Love the top!\" भनेर प्रशंसा गरेपछि सानो सुधार माग्दा वातावरण निकै रमाइलो रहन्छ।)",
+        "zh": "当对方说“Take a look in the mirror - how's that feeling around the sides?”时的回应（先夸一句满意的部分（“Love the top!”），再提出微调要求，气氛最友好自然。）",
+        "ko": "\"Take a look in the mirror - how's that feeling around the sides?\"라고 말을 걸어왔을 때의 대답 (먼저 \"Love the top!\"처럼 마음에 드는 부분을 칭찬한 뒤 수정 요청을 하면 분위기가 훨씬 부드러워져요.)"
+      },
+      "meaning": {
+        "en": "Speaking up kindly mid-cut & at the mirror check",
+        "ja": "すみません、前髪は眉のすぐ下くらいで残せますか？乾くと浮きやすいので。",
+        "ne": "माफ गर्नुस् है, अगाडिको कपाल आँखीभौंभन्दा ठीक तल राखिदिन मिल्छ? सुकेपछि माथि उचालिन्छ के।",
+        "zh": "不好意思，刘海能留到眉毛正下方吗？我头发干了会往上缩。",
+        "ko": "죄송한데 앞머리는 눈썹 바로 아래로 남겨 주실 수 있나요? 마르면 위로 붕 떠서요."
+      },
+      "scene": "compliment-smile",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-r-12-chunk2",
+      "en": "They bounce up when they dry.",
+      "spokenText": "They bounce up when they dry.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"Take a look in the mirror - how's that feeling around the sides?\" (Start with quick praise (\"Love the top!\") before asking for a small tweak so the vibe stays friendly and collaborative.)",
+        "ja": "「Take a look in the mirror - how's that feeling around the sides?」と言われたときの返事（最初に \"Love the top!\" と気に入った部分を褒めてから微調整を頼むと、お互いにとても気持ちよく仕上がります。）",
+        "ne": "\"Take a look in the mirror - how's that feeling around the sides?\" भन्दा फर्काउने जवाफ (सुरुमा \"Love the top!\" भनेर प्रशंसा गरेपछि सानो सुधार माग्दा वातावरण निकै रमाइलो रहन्छ।)",
+        "zh": "当对方说“Take a look in the mirror - how's that feeling around the sides?”时的回应（先夸一句满意的部分（“Love the top!”），再提出微调要求，气氛最友好自然。）",
+        "ko": "\"Take a look in the mirror - how's that feeling around the sides?\"라고 말을 걸어왔을 때의 대답 (먼저 \"Love the top!\"처럼 마음에 드는 부분을 칭찬한 뒤 수정 요청을 하면 분위기가 훨씬 부드러워져요.)"
+      },
+      "meaning": {
+        "en": "Speaking up kindly mid-cut & at the mirror check",
+        "ja": "すみません、前髪は眉のすぐ下くらいで残せますか？乾くと浮きやすいので。",
+        "ne": "माफ गर्नुस् है, अगाडिको कपाल आँखीभौंभन्दा ठीक तल राखिदिन मिल्छ? सुकेपछि माथि उचालिन्छ के।",
+        "zh": "不好意思，刘海能留到眉毛正下方吗？我头发干了会往上缩。",
+        "ko": "죄송한데 앞머리는 눈썹 바로 아래로 남겨 주실 수 있나요? 마르면 위로 붕 떠서요."
+      },
+      "scene": "compliment-smile",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-r-13",
+      "en": "Love the top! Could we go a tiny bit shorter around the ears?",
+      "spokenText": "Love the top! Could we go a tiny bit shorter around the ears?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"Take a look in the mirror - how's that feeling around the sides?\" (Start with quick praise (\"Love the top!\") before asking for a small tweak so the vibe stays friendly and collaborative.)",
+        "ja": "「Take a look in the mirror - how's that feeling around the sides?」と言われたときの返事（最初に \"Love the top!\" と気に入った部分を褒めてから微調整を頼むと、お互いにとても気持ちよく仕上がります。）",
+        "ne": "\"Take a look in the mirror - how's that feeling around the sides?\" भन्दा फर्काउने जवाफ (सुरुमा \"Love the top!\" भनेर प्रशंसा गरेपछि सानो सुधार माग्दा वातावरण निकै रमाइलो रहन्छ।)",
+        "zh": "当对方说“Take a look in the mirror - how's that feeling around the sides?”时的回应（先夸一句满意的部分（“Love the top!”），再提出微调要求，气氛最友好自然。）",
+        "ko": "\"Take a look in the mirror - how's that feeling around the sides?\"라고 말을 걸어왔을 때의 대답 (먼저 \"Love the top!\"처럼 마음에 드는 부분을 칭찬한 뒤 수정 요청을 하면 분위기가 훨씬 부드러워져요.)"
+      },
+      "meaning": {
+        "en": "Speaking up kindly mid-cut & at the mirror check",
+        "ja": "トップ最高です！耳まわりだけほんの少し短くできますか？",
+        "ne": "माथिको भाग एकदम मन पर्यो! कानवरिपरि अलिकति मात्र छोटो बनाउन मिल्छ?",
+        "zh": "头顶剪得超棒！耳朵周围能再稍微修短一点点吗？",
+        "ko": "윗머리는 딱 좋아요! 귀 주변만 아주 조금 더 짧게 다듬을 수 있을까요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-r-14",
+      "en": "Could we blend the sides just a little more?",
+      "spokenText": "Could we blend the sides just a little more?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"Take a look in the mirror - how's that feeling around the sides?\" (Start with quick praise (\"Love the top!\") before asking for a small tweak so the vibe stays friendly and collaborative.)",
+        "ja": "「Take a look in the mirror - how's that feeling around the sides?」と言われたときの返事（最初に \"Love the top!\" と気に入った部分を褒めてから微調整を頼むと、お互いにとても気持ちよく仕上がります。）",
+        "ne": "\"Take a look in the mirror - how's that feeling around the sides?\" भन्दा फर्काउने जवाफ (सुरुमा \"Love the top!\" भनेर प्रशंसा गरेपछि सानो सुधार माग्दा वातावरण निकै रमाइलो रहन्छ।)",
+        "zh": "当对方说“Take a look in the mirror - how's that feeling around the sides?”时的回应（先夸一句满意的部分（“Love the top!”），再提出微调要求，气氛最友好自然。）",
+        "ko": "\"Take a look in the mirror - how's that feeling around the sides?\"라고 말을 걸어왔을 때의 대답 (먼저 \"Love the top!\"처럼 마음에 드는 부분을 칭찬한 뒤 수정 요청을 하면 분위기가 훨씬 부드러워져요.)"
+      },
+      "meaning": {
+        "en": "Speaking up kindly mid-cut & at the mirror check",
+        "ja": "サイドの境目をもう少しだけなじませてもらえますか？",
+        "ne": "छेउको भागलाई अझै अलिकति स्मूथ देखिने गरी मिलाइदिन मिल्छ?",
+        "zh": "两侧过渡的地方能再稍微晕染自然一点吗？",
+        "ko": "옆머리 연결되는 부분을 조금만 더 자연스럽게 블렌딩해 주실 수 있을까요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-p-9",
+      "en": "That looks awesome, thank you so much!",
+      "spokenText": "That looks awesome, thank you so much!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Glad you like it! Card or Venmo both work up front - want a little pomade before you head out?",
+        "spokenText": "Glad you like it! Card or Venmo both work up front, want a little pomade before you head out?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "Thanking your stylist & asking how to tip - Many salons let you add a tip (18-20%) on your card, though some stylists prefer Venmo or cash.",
+        "ja": "仕上がりに感謝し、チップ（カードかVenmoか）の支払い方を聞く（カード決済でチップ（18〜20%程度）を乗せられる店も多いですが、チップだけVenmoや現金を好む美容師もいます。）",
+        "ne": "कपाल मन परेकोमा धन्यवाद दिँदै टिप्स तिर्ने तरिका सोध्दा (धेरै सैलुनमा कार्डमै टिप्स (१८-२०%) दिन मिल्छ, तर कोही स्टाइलिस्टले Venmo वा नगद रुचाउँछन्।)",
+        "zh": "夸赞满意发型并在结账时确认小费支付方式（很多沙龙刷卡时就能一起加小费（18%-20%），也有部分发型师更喜欢收 Venmo 或现金。）",
+        "ko": "감사 인사를 전하고 팁 결제 방식 묻기 (카드로 팁(18~20%)을 같이 결제할 수 있는 곳도 많지만, 팁은 Venmo나 현금을 선호하는 디자이너도 있어요.)"
+      },
+      "meaning": {
+        "en": "Thanking your stylist & asking how to tip",
+        "ja": "すごくいい感じです、本当にありがとうございます！",
+        "ne": "एकदमै राम्रो देखियो, धेरै-धेरै धन्यवाद!",
+        "zh": "剪得太好看了，非常感谢！",
+        "ko": "정말 마음에 들어요, 너무 감사합니다!"
+      },
+      "scene": "compliment-smile",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-p-10",
+      "en": "Can I put the tip on the card, or is Venmo better?",
+      "spokenText": "Can I put the tip on the card, or is Venmo better?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Glad you like it! Card or Venmo both work up front - want a little pomade before you head out?",
+        "spokenText": "Glad you like it! Card or Venmo both work up front, want a little pomade before you head out?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "Thanking your stylist & asking how to tip - Many salons let you add a tip (18-20%) on your card, though some stylists prefer Venmo or cash.",
+        "ja": "仕上がりに感謝し、チップ（カードかVenmoか）の支払い方を聞く（カード決済でチップ（18〜20%程度）を乗せられる店も多いですが、チップだけVenmoや現金を好む美容師もいます。）",
+        "ne": "कपाल मन परेकोमा धन्यवाद दिँदै टिप्स तिर्ने तरिका सोध्दा (धेरै सैलुनमा कार्डमै टिप्स (१८-२०%) दिन मिल्छ, तर कोही स्टाइलिस्टले Venmo वा नगद रुचाउँछन्।)",
+        "zh": "夸赞满意发型并在结账时确认小费支付方式（很多沙龙刷卡时就能一起加小费（18%-20%），也有部分发型师更喜欢收 Venmo 或现金。）",
+        "ko": "감사 인사를 전하고 팁 결제 방식 묻기 (카드로 팁(18~20%)을 같이 결제할 수 있는 곳도 많지만, 팁은 Venmo나 현금을 선호하는 디자이너도 있어요.)"
+      },
+      "meaning": {
+        "en": "Thanking your stylist & asking how to tip",
+        "ja": "チップはカードに入れられますか？それともVenmoがいいですか？",
+        "ne": "टिप्स कार्डमै राख्न मिल्छ कि Venmo गर्दा राम्रो हुन्छ?",
+        "zh": "小费可以一起刷卡吗，还是转Venmo更好？",
+        "ko": "팁도 카드로 같이 결제되나요, 아니면 Venmo가 더 편하세요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-r-15-chunk1",
+      "en": "Glad you like it!",
+      "spokenText": "Glad you like it!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"That looks awesome, thank you so much!\" (Many salons let you add a tip (18-20%) on your card, though some stylists prefer Venmo or cash.)",
+        "ja": "「That looks awesome, thank you so much!」と言われたときの返事（カード決済でチップ（18〜20%程度）を乗せられる店も多いですが、チップだけVenmoや現金を好む美容師もいます。）",
+        "ne": "\"That looks awesome, thank you so much!\" भन्दा फर्काउने जवाफ (धेरै सैलुनमा कार्डमै टिप्स (१८-२०%) दिन मिल्छ, तर कोही स्टाइलिस्टले Venmo वा नगद रुचाउँछन्।)",
+        "zh": "当对方说“That looks awesome, thank you so much!”时的回应（很多沙龙刷卡时就能一起加小费（18%-20%），也有部分发型师更喜欢收 Venmo 或现金。）",
+        "ko": "\"That looks awesome, thank you so much!\"라고 말을 걸어왔을 때의 대답 (카드로 팁(18~20%)을 같이 결제할 수 있는 곳도 많지만, 팁은 Venmo나 현금을 선호하는 디자이너도 있어요.)"
+      },
+      "meaning": {
+        "en": "Thanking your stylist & asking how to tip",
+        "ja": "気に入ってもらえてよかったです！レジでカードもVenmoも使えますよ。お帰りの前にポマード少しつけますか？",
+        "ne": "मन परेकोमा खुसी लाग्यो! अगाडि काउन्टरमा कार्ड वा Venmo दुवै चल्छ - निस्किनुअघि अलि पोमेड लगाइदिऊँ?",
+        "zh": "您喜欢就好！前台刷卡或转Venmo都可以，走之前需要抹一点点发油定型吗？",
+        "ko": "마음에 드셨다니 다행이에요! 앞쪽 카운터에서 카드랑 Venmo 둘 다 돼요. 나가시기 전에 포마드 살짝 발라 드릴까요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l52-r-15-chunk2",
+      "en": "Card or Venmo both work up front - want a little pomade before you head out?",
+      "spokenText": "Card or Venmo both work up front, want a little pomade before you head out?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Taper & Mirror Check",
+        "ja": "テーパーと鏡チェック",
+        "ne": "टेपर र ऐना जाँच",
+        "zh": "推渐变与照镜微调",
+        "ko": "테이퍼와 거울 확인"
+      },
+      "contextCue": {
+        "en": "When someone says \"That looks awesome, thank you so much!\" (Many salons let you add a tip (18-20%) on your card, though some stylists prefer Venmo or cash.)",
+        "ja": "「That looks awesome, thank you so much!」と言われたときの返事（カード決済でチップ（18〜20%程度）を乗せられる店も多いですが、チップだけVenmoや現金を好む美容師もいます。）",
+        "ne": "\"That looks awesome, thank you so much!\" भन्दा फर्काउने जवाफ (धेरै सैलुनमा कार्डमै टिप्स (१८-२०%) दिन मिल्छ, तर कोही स्टाइलिस्टले Venmo वा नगद रुचाउँछन्।)",
+        "zh": "当对方说“That looks awesome, thank you so much!”时的回应（很多沙龙刷卡时就能一起加小费（18%-20%），也有部分发型师更喜欢收 Venmo 或现金。）",
+        "ko": "\"That looks awesome, thank you so much!\"라고 말을 걸어왔을 때의 대답 (카드로 팁(18~20%)을 같이 결제할 수 있는 곳도 많지만, 팁은 Venmo나 현금을 선호하는 디자이너도 있어요.)"
+      },
+      "meaning": {
+        "en": "Thanking your stylist & asking how to tip",
+        "ja": "気に入ってもらえてよかったです！レジでカードもVenmoも使えますよ。お帰りの前にポマード少しつけますか？",
+        "ne": "मन परेकोमा खुसी लाग्यो! अगाडि काउन्टरमा कार्ड वा Venmo दुवै चल्छ - निस्किनुअघि अलि पोमेड लगाइदिऊँ?",
+        "zh": "您喜欢就好！前台刷卡或转Venmo都可以，走之前需要抹一点点发油定型吗？",
+        "ko": "마음에 드셨다니 다행이에요! 앞쪽 카운터에서 카드랑 Venmo 둘 다 돼요. 나가시기 전에 포마드 살짝 발라 드릴까요?"
+      },
+      "scene": "compliment-smile",
+      "seed": 88,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l52-q1",
+      "prompt": {
+        "en": "You sit down in the salon chair with a photo saved on your phone. The stylist asks, \"What are we thinking today?\" What is the most natural way to start?",
+        "ja": "スマホに保存した髪型の写真を持って美容院の椅子に座りました。美容師に「What are we thinking today?」と聞かれたら、どう切り出すのが一番自然ですか？",
+        "ne": "फोनमा फोटो सेभ गरेर तपाईं सैलुनको कुर्सीमा बस्नुभयो। स्टाइलिस्टले \"What are we thinking today?\" भनेर सोध्दा कसरी कुरा सुरु गर्नुहुन्छ?",
+        "zh": "你存好了发型照片坐到美发椅上，发型师问：“What are we thinking today?” 怎么回答最自然？",
+        "ko": "휴대폰에 원하는 머리 사진을 저장해 두고 의자에 앉았더니 디자이너가 \"What are we thinking today?\"라고 물어요. 어떻게 말문을 열까요?"
+      },
+      "options": [
+        "Cut my hair identical to this screen image.",
+        "Can I show you a quick reference photo? My hair's pretty thick, so whatever works best for my texture.",
+        "Feels great, thank you!",
+        "Can I put the tip on the card, or is Venmo better?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Offering a reference photo while asking what works for your hair texture sets a clear visual goal and invites the stylist's professional judgment.",
+        "ja": "参考写真を見せつつ自分の髪質に合うように相談すると、イメージが正確に伝わり美容師も提案しやすくなります。",
+        "ne": "फोटो देखाएर आफ्नो कपालको बनावटअनुसार के सुहाउँछ भनी सोध्दा स्टाइलिस्टले तपाईंको चाहना स्पष्ट बुझ्छन्।",
+        "zh": "先展示参考照片，再请发型师结合你的发质调整，既直观又尊重专业意见。",
+        "ko": "참고 사진을 보여 주면서 내 모질에 맞게 조언을 구하면 원하는 방향도 확실히 전달되고 결과물도 훨씬 자연스러워져요."
+      }
+    },
+    {
+      "id": "l52-q2",
+      "prompt": {
+        "en": "The stylist asks, \"How much length do you want to take off?\" You want to keep your long hair and only remove about 2.5 cm of dry ends. What should you say?",
+        "ja": "美容師に「How much length do you want to take off?」と聞かれました。長さは残したまま、傷んだ毛先を約2.5cmだけ切りたいとき何と言いますか？",
+        "ne": "स्टाइलिस्टले \"How much length do you want to take off?\" सोध्दा, लामो कपाल कायमै राखेर करिब २.५ से.मी. जति मात्र टुप्पो काट्न के भन्नुपर्छ?",
+        "zh": "发型师问：“How much length do you want to take off?” 你想保留长发，只剪掉约2.5厘米的干枯发尾，该怎么说？",
+        "ko": "디자이너가 \"How much length do you want to take off?\"라고 물어요. 긴 머리를 유지하면서 상한 끝만 약 2.5cm 자르고 싶다면 뭐라고 할까요?"
+      },
+      "options": [
+        "Just a trim, do whatever you think.",
+        "Cut off two point five metric centimeters.",
+        "Could we blend the sides just a little more?",
+        "Just an inch off the ends, I'm trying to keep most of the length."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Saying \"Just a trim\" alone can cost you three inches! Giving a specific measurement in inches (\"an inch off the ends\") protects your length.",
+        "ja": "「Just a trim」だけだと想像以上に切られることがあります。「an inch off the ends（毛先を1インチだけ）」と具体的に伝えるのが安心です。",
+        "ne": "\"Just a trim\" मात्र भन्दा धेरै छोटो काटिन सक्छ! त्यसैले \"an inch off the ends\" भनेर इन्चमा स्पष्ट नाप दिनु सुरक्षित हुन्छ।",
+        "zh": "只说“Just a trim”很容易被剪短一大截，用英寸给出具体数字（一英寸约2.5厘米）最稳妥。",
+        "ko": "\"Just a trim\"이라고만 하면 생각보다 훨씬 많이 잘릴 수 있어요! \"an inch off the ends\"처럼 인치로 정확한 길이를 말해 주세요."
+      }
+    },
+    {
+      "id": "l52-q3",
+      "prompt": {
+        "en": "At a barbershop, you want the sides blended low using a #2 clipper guard and the top trimmed with scissors. How do you ask?",
+        "ja": "バーバーで、サイドは2番のバリカンで低めにグラデーションを入れ、トップはハサミで切ってほしいとき何と言いますか？",
+        "ne": "बार्बरसपमा छेउको कपाल २ नम्बरको क्लिपरले तलतिर मिलाउन र माथिको भाग कैंचीले काट्न लगाउँदा कसरी भन्नुहुन्छ?",
+        "zh": "在理发店，你想让两侧用2号推子推成低渐变、头顶用剪刀修剪，该怎么表达？",
+        "ko": "바버샵에서 옆머리는 2번 탭으로 낮게 그라데이션을 넣고 윗머리는 가위로 자르고 싶을 때 어떻게 말할까요?"
+      },
+      "options": [
+        "Could I do a low taper with a two on the sides, scissors on top?",
+        "Shave side number two and blade top.",
+        "Just an inch off the dead ends with soft layers.",
+        "Do you have any openings this Saturday afternoon?"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Barbers work by clipper guard numbers and fade/taper height, so \"a low taper with a two on the sides, scissors on top\" is crystal clear.",
+        "ja": "バーバーではアタッチメント番号と高さを指定する「a low taper with a two on the sides, scissors on top」が一発で通じます。",
+        "ne": "बार्बरहरूले क्लिपर नम्बर र टेपरको उचाइबाट काम गर्ने हुँदा \"a low taper with a two on the sides, scissors on top\" भन्नु एकदम स्पष्ट हुन्छ।",
+        "zh": "理发师按卡尺号数和渐变高度理发，“a low taper with a two on the sides, scissors on top”表达得非常精准。",
+        "ko": "바버샵에서는 탭 번호와 테이퍼 높이로 소통하므로 \"a low taper with a two on the sides, scissors on top\"이라고 하면 완벽하게 통합니다."
+      }
+    },
+    {
+      "id": "l52-q4",
+      "prompt": {
+        "en": "Before wrapping up, your barber hands you a mirror and asks, \"Take a look in the mirror - how's that feeling around the sides?\" You love the top, and you want the area around your ears slightly shorter. What do you say?",
+        "ja": "仕上げの前にバーバーが鏡を渡して「Take a look in the mirror - how's that feeling around the sides?」と聞いてくれました。トップは気に入っていて、耳まわりだけほんの少し短くしたいときどう答えますか？",
+        "ne": "अन्तिममा बार्बरले ऐना दिँदै \"Take a look in the mirror - how's that feeling around the sides?\" सोधे। माथिको भाग मन पर्यो तर कान वरिपरि थोरै छोटो पार्न मन छ भने के भन्नुहुन्छ?",
+        "zh": "快剪完时，理发师递过镜子问：“Take a look in the mirror - how's that feeling around the sides?” 你很喜欢头顶，但想把耳朵周围再修短一点点，怎么说？",
+        "ko": "마무리 전에 바버가 거울을 건네며 \"Take a look in the mirror - how's that feeling around the sides?\"라고 물어요. 윗머리는 맘에 들고 귀 주변만 아주 조금 더 짧게 하고 싶다면 뭐라고 할까요?"
+      },
+      "options": [
+        "Around the ears is too long, fix it.",
+        "Hey! Yep, checking in for 2:00.",
+        "Love the top! Could we actually go a tiny bit shorter around the ears?",
+        "How's the water temperature?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Starting with quick praise (\"Love the top!\") before asking for a small tweak keeps the vibe warm and collaborative.",
+        "ja": "最初に「Love the top!」と良いところを褒めてから「Could we actually go a tiny bit shorter...?」と添えると、とても気持ちよく直してもらえます。",
+        "ne": "सुरुमा \"Love the top!\" भनेर प्रशंसा गरेपछि नम्र भएर कान वरिपरि अलिकति छोटो बनाइदिन आग्रह गर्दा वातावरण एकदम सहज रहन्छ।",
+        "zh": "先夸一句满意的地方（“Love the top!”），再温和提出小幅修改，沟通起来既礼貌又顺畅。",
+        "ko": "먼저 \"Love the top!\"이라며 마음에 드는 부분을 칭찬한 뒤 살짝 수정을 부탁하면 훨씬 기분 좋게 조율할 수 있어요."
+      }
+    },
+    {
+      "id": "l52-q5",
+      "prompt": {
+        "en": "Your stylist is about to cut your wet bangs, and you know your bangs always shrink higher once dry. How do you speak up kindly right now?",
+        "ja": "美容師が濡れた状態の前髪を切ろうとしていますが、あなたの前髪は乾くと上に浮きやすいです。今のうちに感じよく伝えるには何と言いますか？",
+        "ne": "स्टाइलिस्टले भिजेको अगाडिको कपाल काट्नै आँटेका छन्, तर तपाईंको कपाल सुकेपछि माथि उचालिन्छ। अहिल्यै नम्रतापूर्वक कसरी सचेत गराउनुहुन्छ?",
+        "zh": "发型师准备剪你湿着的刘海，而你知道自己的刘海吹干后会往上缩。现在怎么礼貌提醒对方？",
+        "ko": "디자이너가 젖은 앞머리를 자르려는데, 내 앞머리는 마르면 위로 붕 올라가는 편이에요. 지금 부드럽게 말씀드리려면 어떻게 할까요?"
+      },
+      "options": [
+        "Stop! Wet hair shrinks!",
+        "Sorry, could we keep the bangs right below my eyebrows? They bounce up when they dry.",
+        "Keep the volume on top and fade the neckline.",
+        "Whatever works best for thick hair."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Giving a clear landmark (\"right below my eyebrows\") and explaining why (\"they bounce up when they dry\") prevents overly short bangs.",
+        "ja": "「眉のすぐ下（right below my eyebrows）」という目印と「乾くと浮く（bounce up when they dry）」理由を添えると、前髪の切りすぎを防げます。",
+        "ne": "\"आँखीभौंभन्दा ठीक तल\" भनेर स्पष्ट चिनारी दिनु र \"सुकेपछि माथि सर्छ\" भनी कारण बताउनुले अगाडिको कपाल धेरै छोटो हुनबाट जोगाउँछ।",
+        "zh": "给出明确的位置参照（眉毛正下方）并说明吹干会回弹，能有效避免刘海剪太短。",
+        "ko": "\"눈썹 바로 아래\"라는 명확한 기준점과 \"마르면 위로 올라간다\"는 이유를 함께 말하면 앞머리가 너무 짧아지는 걸 막을 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 51,
+    "title": "Returns, Exchanges & QR Package Drop-Offs",
+    "localizedTitle": {
+      "en": "Returns, Exchanges & QR Package Drop-Offs",
+      "ja": "返品・交換とQRコードでの荷物発送",
+      "ne": "सामान फिर्ता, साटफेर र QR कोडबाट पार्सल बुझाउने तरिका",
+      "zh": "退换货与扫码寄回包裹",
+      "ko": "반품, 교환 및 QR 코드 택배 접수"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 53,
+    "title": "Tap-to-Pay, Sales Tax & Splitting with Venmo/Zelle",
+    "localizedTitle": {
+      "en": "Tap-to-Pay, Sales Tax & Splitting with Venmo/Zelle",
+      "ja": "タッチ決済・売上税・VenmoやZelleでの割り勘",
+      "ne": "ट्याप-टु-पे, सेल्स ट्याक्स र Venmo/Zelle बाट बिल बाँड्ने तरिका",
+      "zh": "感应支付、消费税与用Venmo/ZelleAA制分账",
+      "ko": "탭 결제, 소비세, 그리고 Venmo·Zelle 정산하기"
+    }
+  }
+}

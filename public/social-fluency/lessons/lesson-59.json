@@ -1,0 +1,2599 @@
+{
+  "lessonNumber": 59,
+  "slug": "urgent-leaks-lockouts-and-moving-out-cleanly",
+  "title": "Urgent Leaks, Lockouts & Moving Out Cleanly",
+  "localizedTitle": {
+    "en": "Urgent Leaks, Lockouts & Moving Out Cleanly",
+    "ja": "緊急の水漏れ・締め出し・すっきり退去する手続き",
+    "ne": "आपतकालीन पानी चुहावट, बाहिरै थुनिँदा र सफासँग कोठा छोड्ने तरिका",
+    "zh": "紧急漏水、忘带钥匙被锁门外与顺利退租",
+    "ko": "긴급 누수, 문 잠김 대처 및 깔끔하게 퇴거하기"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "D",
+  "subunitTitle": "Apartment Hunting, Leases & Home Repairs",
+  "localizedSubunitTitle": {
+    "en": "Apartment Hunting, Leases & Home Repairs",
+    "ja": "部屋探し・契約・入居チェック・修理依頼",
+    "ne": "कोठा खोज्ने, सम्झौता र मर्मतसम्भार",
+    "zh": "看房签约、搬家开通网络与维修报急",
+    "ko": "집 구하기 · 임대 계약 · 입주 점검 · 수리 요청"
+  },
+  "goal": {
+    "en": "Handle urgent leaks and lockouts fast, send timely written move-out notice, and get your full security deposit back.",
+    "ja": "夜間の水漏れや締め出しに素早く対応し、期限通りに書面で退去通知を出し、敷金を全額返金してもらえるようになる。",
+    "ne": "आकस्मिक पानी चुहावट र लकआउटमा छिटो कदम चाल्न, समयमै लिखित रूपमा घर छोड्ने सूचना दिन र पूरा धरौटी रकम फिर्ता पाउन सिक्नुहोस्।",
+    "zh": "快速处理突发漏水与被锁门外、按时提交书面退租通知，并在退房交钥匙时拿回全额押金。",
+    "ko": "한밤중 누수나 문 잠김 상황에 신속히 대처하고, 기한 내에 서면 퇴거 통보를 보내며 보증금을 전액 돌려받을 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Late-night water leaks and accidental lockouts demand fast, unmistakable English, while moving out smoothly requires hitting strict notice deadlines. Mastering both scripts protects your apartment in an emergency and gets your full security deposit back when you leave.",
+        "ja": "深夜の水漏れやうっかり鍵を閉じ込めた締め出しには即座に伝わる明確な英語が必要であり、トラブルなく退去するには事前通知の期限を厳守することが欠かせません。両方の定番フレーズを押さえて、緊急時に部屋を守り、退去時には敷金を満額取り戻しましょう。",
+        "ne": "राति अचानक पानी चुहिँदा वा साँचो भित्रै छुटेर थुनिँदा तुरुन्त बुझिने स्पष्ट अंग्रेजी चाहिन्छ भने सफासँग घर छोड्न तोकिएको म्यादभित्रै सूचना दिनुपर्छ। यी दुवै अवस्थाका वाक्य जानेमा आपतमा कोठा जोगिन्छ र निस्किँदा पूरै धरौटी फिर्ता पाइन्छ।",
+        "zh": "半夜突发漏水或不小心把自己锁在门外时，需要干脆利落、毫不含糊的英语；而顺利退租的关键则是卡准提前通知的截止期。掌握这两套话术，既能在紧急关头护住房子，又能在搬走时全额拿回押金。",
+        "ko": "한밤중 누수나 실수로 문이 잠겼을 때는 빠르고 명확한 영어가 필요하고, 깔끔한 퇴거를 위해서는 사전 통보 기한을 정확히 지켜야 해요. 두 상황의 핵심 표현을 익혀 위급할 때 집을 지키고 이사 나갈 때 보증금도 전액 돌려받으세요."
+      }
+    ],
+    "scene": "home-repair",
+    "sceneFraming": "spot",
+    "seed": 59
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Emergency & Move-Out Words",
+        "ja": "緊急トラブル＆退去手続きワード",
+        "ne": "आपतकाल र कोठा छोड्ने शब्दहरू",
+        "zh": "紧急报修与退租核心词",
+        "ko": "긴급 대처 · 퇴거 준비 단어"
+      },
+      "shortTitle": {
+        "en": "Emergency & Move-Out",
+        "ja": "緊急＆退去単語",
+        "ne": "आपत र छोड्ने शब्द",
+        "zh": "应急与退租词",
+        "ko": "긴급·퇴거 단어"
+      },
+      "lead": {
+        "en": "Scan urgent leak, lockout, and move-out terms so you can act fast in emergencies and wrap up your lease cleanly.",
+        "ja": "水漏れ・ガス臭・締め出し時の緊急ワードと、書面通知・掃除・敷金返還の重要表現を先に整理しましょう。",
+        "ne": "पानी चुहावट, ग्यासको गन्ध र बाहिर थुनिँदाका शब्द अनि लिखित सूचना र अन्तिम जाँचका मुख्य शब्दहरू हेर्नुहोस्।",
+        "zh": "先快速过一遍漏水、燃气、锁门外和退租流程的高频词，关键时刻能说准，退租也能拿回全额押金。",
+        "ko": "누수·가스 냄새·문 잠김 같은 응급 용어와 서면 통보·입주 청소·보증금 정산 단어를 미리 정리해 보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "home-repair",
+      "phraseSceneCaption": {
+        "en": "Key apartment emergency and move-out terms to know before an urgent call or final walkthrough.",
+        "ja": "緊急トラブルの連絡や退去時の立ち会い前に覚えておきたい、水漏れ・締め出し・退去手続きの基本ワードです。",
+        "ne": "आकस्मिक फोन गर्नु र अन्तिम जाँचमा बस्नुअघि जान्नुपर्ने घरको आपतकालीन र सर्ने बेलाका शब्दहरू।",
+        "zh": "拨打紧急报修电话或参加退房终检前必须熟悉的关键应急与退租词汇。",
+        "ko": "긴급 신고 전화나 퇴거 최종 점검 전에 꼭 알아두어야 할 응급 대처 · 이사 마무리 핵심 단어예요."
+      },
+      "phraseSeed": 591,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l59-vocab-prep",
+          "title": {
+            "en": "Emergency & Move-Out Words",
+            "ja": "緊急トラブル＆退去手続きワード",
+            "ne": "आपतकाल र कोठा छोड्ने शब्दहरू",
+            "zh": "紧急报修与退租核心词",
+            "ko": "긴급 대처 · 퇴거 준비 단어"
+          },
+          "topicSlug": "home-chores",
+          "groups": [
+            {
+              "id": "l59-vp-g1",
+              "title": {
+                "en": "Urgent Emergencies",
+                "ja": "緊急トラブル対応",
+                "ne": "तत्काल आपतकालीन अवस्था",
+                "zh": "突发紧急状况",
+                "ko": "긴급 상황 대처"
+              },
+              "items": [
+                {
+                  "id": "l59-vp-1",
+                  "en": "active leak",
+                  "spokenText": "active leak",
+                  "shortGloss": {
+                    "ja": "進行中の水漏れ",
+                    "ne": "अहिले चुहिरहेको पानी",
+                    "zh": "正在漏水",
+                    "ko": "실시간 누수"
+                  },
+                  "meaning": {
+                    "en": "water currently dripping, spraying, or spreading from a pipe, ceiling, or appliance",
+                    "ja": "配管や天井、家電などからまさに今水が出続けている緊急の水漏れ",
+                    "ne": "पाइप, सिलिङ वा मेसिनबाट अहिल्यै लगातार पानी चुहिरहनु",
+                    "zh": "水管、天花板或电器此时此刻仍在不停渗水或流水",
+                    "ko": "배관이나 천장, 가전에서 지금 바로 물이 계속 새고 있는 상태"
+                  },
+                  "example": "Report an active leak right away so water doesn't spread.",
+                  "exampleSpokenText": "Report an active leak right away so water doesn't spread.",
+                  "exampleUnderline": "active leak"
+                },
+                {
+                  "id": "l59-vc-1",
+                  "en": "shut-off valve",
+                  "spokenText": "shut off valve",
+                  "shortGloss": {
+                    "ja": "止水栓・元栓",
+                    "ne": "पानी बन्द गर्ने भल्भ",
+                    "zh": "止水阀",
+                    "ko": "지수 밸브"
+                  },
+                  "meaning": {
+                    "en": "the oval knob under sinks or behind toilets that stops flowing water",
+                    "ja": "シンク下やトイレ裏にある、水の流れを止める楕円形のつまみ（止水栓）",
+                    "ne": "बेसिनमुनि वा ट्वाइलेटपछाडि हुने बगिरहेको पानी बन्द गर्ने चुकुल",
+                    "zh": "水槽下方或马桶后方用来切断水流的椭圆形旋钮",
+                    "ko": "싱크대 밑이나 변기 뒤에서 흐르는 물을 잠그는 타원형 손잡이"
+                  },
+                  "example": "Twist the shut-off valve clockwise to stop the leak.",
+                  "exampleSpokenText": "Twist the shut-off valve clockwise to stop the leak.",
+                  "exampleUnderline": "shut-off valve"
+                },
+                {
+                  "id": "l59-vp-3",
+                  "en": "locked out",
+                  "spokenText": "locked out",
+                  "shortGloss": {
+                    "ja": "締め出された",
+                    "ne": "बाहिरै थुनिएको",
+                    "zh": "被锁门外",
+                    "ko": "문이 잠겨 못 들어감"
+                  },
+                  "meaning": {
+                    "en": "stuck outside your apartment or car with the keys still inside",
+                    "ja": "鍵を部屋や車の中に置いたままドアが閉まって入れなくなった状態",
+                    "ne": "साँचो भित्रै छुटेर कोठा वा गाडीबाहिरै अड्किएको अवस्था",
+                    "zh": "钥匙落在屋里或车里，人被关在门外进不去",
+                    "ko": "열쇠를 안에 두고 나와 문이 잠겨 버려 들어가지 못하는 상태"
+                  },
+                  "example": "I got locked out without my keys in the hallway.",
+                  "exampleSpokenText": "I got locked out without my keys in the hallway.",
+                  "exampleUnderline": "locked out"
+                },
+                {
+                  "id": "l59-vc-2",
+                  "en": "locksmith",
+                  "spokenText": "locksmith",
+                  "shortGloss": {
+                    "ja": "鍵屋・開錠業者",
+                    "ne": "ताल्चा खोल्ने मिस्त्री",
+                    "zh": "锁匠",
+                    "ko": "열쇠 수리공"
+                  },
+                  "meaning": {
+                    "en": "a licensed pro who unlocks apartment or car doors",
+                    "ja": "自宅や車の鍵を開けたり交換したりしてくれる専門の鍵業者",
+                    "ne": "घर वा गाडीको बन्द भएको ढोकाको ताल्चा खोलिदिने मिस्त्री",
+                    "zh": "上门开启公寓门锁或车门锁的专业锁匠",
+                    "ko": "잠긴 집 현관문이나 차 문을 전문적으로 열어 주는 기술자"
+                  },
+                  "example": "Check with building staff before calling a locksmith.",
+                  "exampleSpokenText": "Check with building staff before calling a locksmith.",
+                  "exampleUnderline": "locksmith"
+                },
+                {
+                  "id": "l59-vp-5",
+                  "en": "gas smell",
+                  "spokenText": "gas smell",
+                  "shortGloss": {
+                    "ja": "ガス臭",
+                    "ne": "ग्यासको गन्ध",
+                    "zh": "燃气味",
+                    "ko": "가스 냄새"
+                  },
+                  "meaning": {
+                    "en": "a strong rotten-egg odor from a stove, heater, or gas line leak",
+                    "ja": "コンロや暖房などからする、卵が腐ったような強いガスの臭い",
+                    "ne": "चुलो वा हिटरबाट आउने सडेको अण्डाजस्तो कडा ग्यासको गन्ध",
+                    "zh": "灶台或管道泄漏时散发的刺鼻燃气异味",
+                    "ko": "가스레인지나 배관 누출 시 나는 특유의 매캐한 가스 냄새"
+                  },
+                  "example": "Step outside right away if you notice a gas smell.",
+                  "exampleSpokenText": "Step outside right away if you notice a gas smell.",
+                  "exampleUnderline": "gas smell"
+                }
+              ]
+            },
+            {
+              "id": "l59-vp-g2",
+              "title": {
+                "en": "Moving Out Cleanly",
+                "ja": "退去手続きと返金",
+                "ne": "सफासँग कोठा छोड्ने",
+                "zh": "顺利退租与退押金",
+                "ko": "깔끔한 퇴거 마무리"
+              },
+              "items": [
+                {
+                  "id": "l59-vc-3",
+                  "en": "written notice",
+                  "spokenText": "written notice",
+                  "shortGloss": {
+                    "ja": "書面通知",
+                    "ne": "लिखित सूचना",
+                    "zh": "书面通知",
+                    "ko": "서면 통보"
+                  },
+                  "meaning": {
+                    "en": "an official email or portal message stating your exact move-out date",
+                    "ja": "退去日を明記して送る公式なメールやポータル上の書面通知",
+                    "ne": "घर छोड्ने मिति खुलाएर पठाइने औपचारिक इमेल वा सन्देश",
+                    "zh": "明确写明搬离日期的正式退租邮件或住户系统留言",
+                    "ko": "퇴거 날짜를 공식적으로 적어 보내는 이메일이나 포털 메시지"
+                  },
+                  "example": "Send 60 days' written notice before your lease ends.",
+                  "exampleSpokenText": "Send 60 days' written notice before your lease ends.",
+                  "exampleUnderline": "written notice"
+                },
+                {
+                  "id": "l59-vp-7",
+                  "en": "deep clean",
+                  "spokenText": "deep clean",
+                  "shortGloss": {
+                    "ja": "徹底清掃",
+                    "ne": "गहिरो सरसफाइ",
+                    "zh": "深度保洁",
+                    "ko": "대청소·구석 청소"
+                  },
+                  "meaning": {
+                    "en": "a thorough scrub of kitchen appliances, bathrooms, baseboards, and floors before leaving",
+                    "ja": "退去前にオーブン・冷蔵庫・水回り・床などを隅々までしっかり掃除すること",
+                    "ne": "कोठा छोड्नुअघि चुलो, फ्रिज, बाथरुम र कुनाकाप्चा राम्ररी सफा गर्नु",
+                    "zh": "搬离前对厨房电器、卫生间和地板角落进行的彻底大扫除",
+                    "ko": "이사 나가기 전에 오븐, 냉장고, 욕실, 바닥 구석까지 꼼꼼하게 청소하는 것"
+                  },
+                  "example": "Do a quick deep clean of the oven and fridge before leaving.",
+                  "exampleSpokenText": "Do a quick deep clean of the oven and fridge before leaving.",
+                  "exampleUnderline": "deep clean"
+                },
+                {
+                  "id": "l59-vp-8",
+                  "en": "final walkthrough",
+                  "spokenText": "final walkthrough",
+                  "shortGloss": {
+                    "ja": "最終立ち会い",
+                    "ne": "अन्तिम जाँच",
+                    "zh": "退房终检",
+                    "ko": "최종 점검"
+                  },
+                  "meaning": {
+                    "en": "a quick room-by-room check with management right before handing back your keys",
+                    "ja": "鍵を返す直前に管理担当者と一緒に部屋の状態を確かめる最終確認",
+                    "ne": "साँचो बुझाउनुअघि म्यानेजरसँग मिलेर कोठाको अवस्था सँगै हेर्ने काम",
+                    "zh": "交还钥匙前与物业一起逐间核对房屋状况的退房终检",
+                    "ko": "열쇠를 반납하기 직전 관리자와 함께 집 상태를 최종 확인하는 절차"
+                  },
+                  "example": "Schedule a final walkthrough before handing back your keys.",
+                  "exampleSpokenText": "Schedule a final walkthrough before handing back your keys.",
+                  "exampleUnderline": "final walkthrough"
+                },
+                {
+                  "id": "l59-vc-5",
+                  "en": "forwarding address",
+                  "spokenText": "forwarding address",
+                  "shortGloss": {
+                    "ja": "転居先住所",
+                    "ne": "नयाँ ठेगाना",
+                    "zh": "新收件地址",
+                    "ko": "새 주소·전달 주소"
+                  },
+                  "meaning": {
+                    "en": "your new mailing address for security deposit checks and forwarded mail",
+                    "ja": "敷金の小切手や郵便物を送ってもらうための引っ越し先住所",
+                    "ne": "धरौटीको चेक र चिठीपत्र पठाउन दिइने तपाईंको नयाँ ठेगाना",
+                    "zh": "供物业寄还押金支票及转寄信件的新住址",
+                    "ko": "보증금 수표나 우편물을 전달받을 이사 가는 새 주소"
+                  },
+                  "example": "Leave your forwarding address for your security deposit check.",
+                  "exampleSpokenText": "Leave your forwarding address for your security deposit check.",
+                  "exampleUnderline": "forwarding address"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Handling Urgent Water Leaks, Gas Smells & Lockouts",
+        "ja": "緊急の水漏れ・ガス臭・締め出し（ロックアウト）時の連絡",
+        "ne": "आपतकालीन पानी चुहावट, ग्यासको गन्ध र ढोका बाहिरै थुनिँदा",
+        "zh": "应对突发漏水、燃气味与忘带钥匙被锁门外",
+        "ko": "긴급 누수·가스 냄새·현관문 잠김 도움 요청하기"
+      },
+      "shortTitle": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "lead": {
+        "en": "Call emergency maintenance for an active leak or gas smell, turn the shut-off valve, and handle accidental lockouts.",
+        "ja": "水が漏れている緊急時やガス臭の通報、止水栓の閉め方、うっかり締め出されたときのスペアキー・鍵屋の確認を身につけましょう。",
+        "ne": "पानी चुहिरहँदा वा ग्यास गन्हाउँदा आपतकालीन फोन गर्न, सट-अफ भल्भ बन्द गर्न र बाहिरै थुनिँदा सहयोग माग्न सिकौँ।",
+        "zh": "掌握突发漏水或闻到燃气味时的紧急报修、关闭止水阀方法，以及锁在门外时如何联系物业或锁匠。",
+        "ko": "실시간 누수나 가스 냄새 신고, 지수 밸브 잠그기, 문이 잠겼을 때 여분 열쇠·수리공 문의법을 익혀 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "home-repair",
+      "phraseSceneCaption": {
+        "en": "Calling after-hours maintenance while turning the shut-off valve clockwise under the sink.",
+        "ja": "夜間窓口に電話しながら、シンク下の止水栓を時計回りにひねって水を止める場面です。",
+        "ne": "रातिको इमर्जेन्सी लाइनमा फोन गर्दै बेसिनमुनिको सट-अफ भल्भ घुमाएर पानी बन्द गर्दै।",
+        "zh": "一边拨打夜间紧急维修电话，一边顺时针拧紧水槽下方的止水阀止水。",
+        "ko": "야간 긴급 수리실에 전화하면서 싱크대 아래 지수 밸브를 시계 방향으로 잠그는 장면이에요."
+      },
+      "phraseSeed": 592,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l59-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l59-cl-1",
+              "situation": {
+                "en": "Reporting an active water leak or gas smell on the emergency line",
+                "ja": "夜間・緊急窓口に水漏れやガス臭を通報する",
+                "ne": "आपतकालीन लाइनमा पानी चुहावट वा ग्यासको गन्धबारे खबर गर्दा",
+                "zh": "在紧急专线报修正在漏水或闻到燃气味",
+                "ko": "긴급 당직 라인에 실시간 누수나 가스 냄새 신고하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Dispatch asks",
+                "ja": "窓口の質問",
+                "ne": "डिस्प्याचको प्रश्न",
+                "zh": "值班员问",
+                "ko": "당직실 질문"
+              },
+              "replyRole": {
+                "en": "How you report",
+                "ja": "あなたの伝え方",
+                "ne": "तपाईंको जानकारी",
+                "zh": "你报告情况",
+                "ko": "상황 알리기"
+              },
+              "prompts": [
+                {
+                  "id": "l59-p-1",
+                  "en": "Emergency maintenance - what unit are you in, and what's going on?",
+                  "spokenText": "Emergency maintenance, what unit are you in, and what's going on?",
+                  "meaning": {
+                    "en": "Reporting an active water leak or gas smell on the emergency line",
+                    "ja": "緊急メンテナンス窓口です。何号室で、どのような状況ですか？",
+                    "ne": "इमर्जेन्सी मेन्टेनेन्स हो - कुन युनिटबाट हो र के भइरहेको छ?",
+                    "zh": "这里是紧急维修中心 - 请问几号房，出了什么情况？",
+                    "ko": "긴급 유지보수팀입니다. 몇 호이시고 어떤 상황인가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l59-r-1",
+                  "en": "Hi, sorry to call late - I'm in Unit 204 and there's an active leak! Is there a shut-off valve?",
+                  "spokenText": "Hi, sorry to call late, I'm in Unit two-oh-four and there's an active leak! Is there a shut-off valve?",
+                  "tag": {
+                    "en": "Active leak",
+                    "ja": "水漏れ通報",
+                    "ne": "पानी चुहावट",
+                    "zh": "正在漏水",
+                    "ko": "실시간 누수"
+                  },
+                  "meaning": {
+                    "en": "Reporting an active water leak or gas smell on the emergency line",
+                    "ja": "夜分にすみません、204号室ですが今まさに水漏れしています！止める止水栓はありますか？",
+                    "ne": "राति फोन गरेकोमा माफ पाऊँ - युनिट २०४ मा अहिले पानी चुहिरहेको छ! सट-अफ भल्भ छ?",
+                    "zh": "抱歉这么晚打扰 - 204房现在正在漏水！有能关的止水阀吗？",
+                    "ko": "늦게 전화해서 죄송해요, 204호인데 지금 물이 계속 새고 있어요! 지수 밸브가 있나요?"
+                  }
+                },
+                {
+                  "id": "l59-r-2",
+                  "en": "Unit 204 - water is actively leaking through my ceiling. How soon can someone come?",
+                  "spokenText": "Unit two-oh-four, water is actively leaking through my ceiling. How soon can someone come?",
+                  "tag": {
+                    "en": "Ceiling leak",
+                    "ja": "天井からの水漏れ",
+                    "ne": "सिलिङ चुहावट",
+                    "zh": "天花板漏水",
+                    "ko": "천장 누수"
+                  },
+                  "meaning": {
+                    "en": "Reporting an active water leak or gas smell on the emergency line",
+                    "ja": "204号室です、天井から水が漏れてきています。どのくらいで誰か来られますか？",
+                    "ne": "युनिट २०४ - मेरो सिलिङबाट पानी चुहिरहेको छ। कोही कति छिटो आउन सक्नुहुन्छ?",
+                    "zh": "204房 - 天花板正在往下漏水。请问大概多久能派人过来？",
+                    "ko": "204호예요, 천장에서 물이 새고 있어요. 얼마나 빨리 와 주실 수 있나요?"
+                  }
+                },
+                {
+                  "id": "l59-r-3",
+                  "en": "Unit 204 - there's a strong gas smell by the stove, so I'm stepping outside now.",
+                  "spokenText": "Unit two-oh-four, there's a strong gas smell by the stove, so I'm stepping outside now.",
+                  "tag": {
+                    "en": "Gas smell",
+                    "ja": "ガス臭",
+                    "ne": "ग्यासको गन्ध",
+                    "zh": "燃气异味",
+                    "ko": "가스 냄새"
+                  },
+                  "meaning": {
+                    "en": "Reporting an active water leak or gas smell on the emergency line",
+                    "ja": "204号室です、コンロのあたりで強いガス臭がするので今外へ出ています。",
+                    "ne": "युनिट २०४ - चुलोनेर ग्यासको कडा गन्ध आइरहेको छ, म अहिल्यै बाहिर निस्कँदै छु।",
+                    "zh": "204房 - 炉灶旁边有很浓的燃气味，我现在先撤到室外了。",
+                    "ko": "204호인데요, 가스레인지 쪽에서 심한 가스 냄새가 나서 지금 밖으로 나가고 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying 'active leak' or 'gas smell' triggers immediate emergency dispatch; for gas, step outside first without flipping light switches.",
+                "ja": "'active leak' や 'gas smell' と言うと即時緊急出動の対象になります。ガス臭いときはスイッチに触れずすぐ外へ出ましょう。",
+                "ne": "'active leak' वा 'gas smell' भन्दा तुरुन्तै आपतकालीन टोली आउँछ; ग्यास गन्हाउँदा तुरुन्त बाहिर निस्कनुहोस्।",
+                "zh": "说出 active leak 或 gas smell 会立刻按紧急事故派单；闻到燃气味先走出门外再打电话。",
+                "ko": "'active leak'이나 'gas smell'이라고 말하면 즉시 긴급 출동이 배정돼요. 가스 냄새가 날 때는 바로 밖으로 대피하세요."
+              }
+            },
+            {
+              "id": "l59-cl-2",
+              "situation": {
+                "en": "Turning the shut-off valve clockwise during the call",
+                "ja": "電話の指示通りに止水栓を閉めて状況を伝える",
+                "ne": "फोनमा भनेअनुसार सट-अफ भल्भ घुमाएर पानी घटाउँदा",
+                "zh": "按电话指引拧紧止水阀并汇报情况",
+                "ko": "통화 안내에 따라 지수 밸브 잠그고 상황 전하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Dispatch directs",
+                "ja": "窓口の指示",
+                "ne": "डिस्प्याचको निर्देशन",
+                "zh": "值班指引",
+                "ko": "당직실 안내"
+              },
+              "replyRole": {
+                "en": "Your replies",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l59-p-2",
+                  "en": "Turn the silver shut-off valve under the sink clockwise all the way.",
+                  "spokenText": "Turn the silver shut-off valve under the sink clockwise all the way.",
+                  "meaning": {
+                    "en": "Turning the shut-off valve clockwise during the call",
+                    "ja": "シンク下にある銀色の止水栓を、時計回りに最後まで回してください。",
+                    "ne": "बेसिनमुनिको चाँदी रङको सट-अफ भल्भ घडी घुम्ने दिशामा पूरा घुमाउनुस्।",
+                    "zh": "把水槽底下那个银色止水阀顺时针拧到底。",
+                    "ko": "싱크대 밑 은색 지수 밸브를 시계 방향으로 끝까지 돌리세요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l59-r-4",
+                  "en": "Turning it clockwise now - okay, it slowed down!",
+                  "spokenText": "Turning it clockwise now, okay, it slowed down!",
+                  "meaning": {
+                    "en": "Turning the shut-off valve clockwise during the call",
+                    "ja": "今時計回りに回しています……あ、水の勢いが弱まりました！",
+                    "ne": "घडीको दिशामा घुमाउँदै छु - ल, पानी कम भयो!",
+                    "zh": "正在顺时针拧 - 好了，水流小下来了！",
+                    "ko": "지금 시계 방향으로 돌리고 있어요. 어, 물줄기가 줄었어요!"
+                  }
+                },
+                {
+                  "id": "l59-r-5",
+                  "en": "I put a bucket under it - our plumber is 20 minutes out?",
+                  "spokenText": "I put a bucket under it, our plumber is twenty minutes out?",
+                  "meaning": {
+                    "en": "Turning the shut-off valve clockwise during the call",
+                    "ja": "下にバケツを置きました。配管工の方はあと20分ほどで着きますか？",
+                    "ne": "मैले मुनि बाल्टिन थापेको छु - प्लम्बर २० मिनेटमा आइपुग्नुहुन्छ?",
+                    "zh": "我在下面垫了个水桶 - 修理工大概二十分钟能到吗？",
+                    "ko": "밑에 양동이 받쳐 뒀어요. 배관 기사님 20분쯤 뒤에 오시나요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Righty-tighty (clockwise) closes shut-off valves under sinks and behind toilets.",
+                "ja": "シンク下やトイレ裏の止水栓は、時計回り（clockwise）に回すと閉まります。",
+                "ne": "बेसिन वा ट्वाइलेटपछाडिको सट-अफ भल्भ घडीको सुई घुम्ने दिशामा घुमाउँदा बन्द हुन्छ।",
+                "zh": "水槽下方和马桶后面的止水阀都是顺时针（clockwise）拧紧关水。",
+                "ko": "싱크대 밑이나 변기 뒤 지수 밸브는 시계 방향(clockwise)으로 돌려야 물이 잠겨요."
+              }
+            },
+            {
+              "id": "l59-cl-3",
+              "situation": {
+                "en": "Getting back inside when locked out",
+                "ja": "締め出されたときにスペアキー・鍵屋・身分証を確認する",
+                "ne": "बाहिर थुनिँदा जगेडा साँचो, लकस्मिथ र आइडीबारे सोध्दा",
+                "zh": "被锁门外时询问备用钥匙、锁匠并准备证件",
+                "ko": "문이 잠겼을 때 여분 열쇠·열쇠 수리공·신분증 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You call for help",
+                "ja": "あなたの連絡",
+                "ne": "तपाईंको सोधपुछ",
+                "zh": "你求助询问",
+                "ko": "도움 요청"
+              },
+              "replyRole": {
+                "en": "Building staff replies",
+                "ja": "管理側の返事",
+                "ne": "स्टाफको जवाफ",
+                "zh": "物业回应",
+                "ko": "관리실 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l59-p-3",
+                  "en": "I got locked out of 3B - does anyone have a spare key, or should I call a locksmith?",
+                  "spokenText": "I got locked out of three B, does anyone have a spare key, or should I call a locksmith?",
+                  "tag": {
+                    "en": "Check spare key",
+                    "ja": "スペアキー優先",
+                    "ne": "जगेडा साँचो",
+                    "zh": "先问备用钥匙",
+                    "ko": "여분 열쇠 먼저"
+                  },
+                  "meaning": {
+                    "en": "Getting back inside when locked out",
+                    "ja": "3B号室から締め出されてしまって……スペアキーを持つ方はいますか？それとも鍵屋を呼ぶべきですか？",
+                    "ne": "म ३बी बाहिरै थुनिएँ - त्यहाँ कसैसँग जगेडा साँचो छ कि मैले लकस्मिथ बोलाउनुपर्छ?",
+                    "zh": "我被锁在3B门外了 - 楼里有备用钥匙吗，还是我得自己叫个锁匠？",
+                    "ko": "3B호 문이 잠겨서 못 들어가고 있는데, 여분 열쇠 가진 분이 계신가요, 아니면 열쇠 수리공을 불러야 할까요?"
+                  }
+                },
+                {
+                  "id": "l59-p-4",
+                  "en": "Totally fine on the lockout fee - I'm in the lobby with my ID, thank you!",
+                  "spokenText": "Totally fine on the lockout fee, I'm in the lobby with my I D, thank you!",
+                  "tag": {
+                    "en": "Ready with ID",
+                    "ja": "ID持参・同意",
+                    "ne": "आइडीसहित प्रतीक्षा",
+                    "zh": "带证等候",
+                    "ko": "신분증 지참"
+                  },
+                  "meaning": {
+                    "en": "Getting back inside when locked out",
+                    "ja": "開錠手数料は大丈夫です、IDを持ってロビーで待っています。ありがとうございます！",
+                    "ne": "लकआउट शुल्क ठीकै छ - म मेरो आइडी लिएर लबीमा छु, धन्यवाद!",
+                    "zh": "开锁费没问题 - 我带着身份证件在大堂等，谢谢！",
+                    "ko": "개문 수수료 괜찮아요, 신분증 가지고 로비에 내려와 있어요. 감사합니다!"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l59-r-6",
+                  "en": "No locksmith needed - we can unlock it for a $50 fee. Wait in the lobby with your photo ID!",
+                  "spokenText": "No locksmith needed, we can unlock it for a fifty-dollar fee. Wait in the lobby with your photo I D!",
+                  "meaning": {
+                    "en": "Getting back inside when locked out",
+                    "ja": "鍵屋は呼ばなくて大丈夫ですよ、50ドルの手数料で開けられます。写真付きIDを持ってロビーでお待ちください！",
+                    "ne": "लकस्मिथ पर्दैन - ५० डलर शुल्कमा हामी खोलिदिन्छौँ। फोटो भएको आइडी लिएर लबीमा बस्नुस् है!",
+                    "zh": "不用叫锁匠 - 我们收50美元就能帮您开锁。拿好带照片的证件在大堂等！",
+                    "ko": "열쇠 수리공 안 부르셔도 돼요, 50달러 수수료로 열어 드릴게요. 신분증 들고 로비에서 기다려 주세요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Always ask if building staff have a spare key before paying $150+ for an outside locksmith, and have photo ID ready.",
+                "ja": "外部の鍵屋は高額になりやすいのでまず建物側のスペアキーを確認し、本人確認用の写真付きIDを手元に用意しましょう。",
+                "ne": "बाहिरको लकस्मिथ महँगो पर्ने हुनाले पहिले बिल्डिङमै जगेडा साँचो सोध्नुस् र फोटो आइडी साथमा राख्नुस्।",
+                "zh": "外面叫锁匠通常150美元起，先问楼里工作人员有没有备用钥匙能省一大笔，并准备好证件。",
+                "ko": "외부 열쇠 수리공은 비용이 크니 먼저 관리실 여분 열쇠를 묻고 본인 확인용 신분증을 챙기세요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l59-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Calling Dispatch for an Active Water Leak",
+            "ja": "緊急窓口に電話して止水栓で水漏れを止める",
+            "ne": "पानी चुहिँदा फोन गरी सट-अफ भल्भ बन्द गर्दा",
+            "zh": "深夜漏水致电值班室并关闭止水阀",
+            "ko": "긴급 누수로 당직실에 전화해 밸브 잠그기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Late Tuesday night in Unit 204. Sabina spots water pooling under the kitchen sink and calls emergency maintenance for help.",
+            "ja": "火曜日の深夜、204号室でのこと。キッチンシンクの下に水溜りができているのを見つけたサビナが、緊急メンテナンス窓口へ電話します。",
+            "ne": "मंगलबार राति अबेर युनिट २०४ मा। भान्साको बेसिनमुनि पानी जमेको देखेपछि सबिनाले आकस्मिक मर्मत लाइनमा फोन गर्छिन्।",
+            "zh": "周二深夜，204室。萨比娜发现厨房水槽下面积了一摊水，立刻拨打紧急维修热线求助。",
+            "ko": "화요일 늦은 밤 204호. 주방 싱크대 아래 물이 고인 걸 본 사비나가 긴급 유지보수팀에 전화를 겁니다."
+          },
+          "turns": [
+            {
+              "id": "l59-c1-t1",
+              "who": "Dispatch",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Emergency maintenance - what unit are you in, and what's going on?",
+              "spokenText": "Emergency maintenance, what unit are you in, and what's going on?",
+              "highlights": [
+                "Emergency maintenance - what unit are you in, and what's going on?"
+              ],
+              "meaning": {
+                "en": "Emergency maintenance - what unit are you in, and what's going on?",
+                "ja": "緊急メンテナンス窓口です。何号室で、どのような状況ですか？",
+                "ne": "इमर्जेन्सी मेन्टेनेन्स हो - कुन युनिटबाट हो र के भइरहेको छ?",
+                "zh": "这里是紧急维修中心 - 请问几号房，出了什么情况？",
+                "ko": "긴급 유지보수팀입니다. 몇 호이시고 어떤 상황인가요?"
+              }
+            },
+            {
+              "id": "l59-c1-t2",
+              "who": "Sabina",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Unit 204 - there's an active leak! Should I turn the shut-off valve?",
+              "spokenText": "Unit two-oh-four, there's an active leak! Should I turn the shut-off valve?",
+              "highlights": [
+                "active leak",
+                "shut-off valve"
+              ],
+              "meaning": {
+                "en": "Unit 204 - there's an active leak! Should I turn the shut-off valve?",
+                "ja": "204号室です、今まさに水漏れしています！止水栓を回したほうがいいですか？",
+                "ne": "युनिट २०४ - अहिले पानी चुहिरहेको छ! मैले सट-अफ भल्भ घुमाऊँ?",
+                "zh": "204房 - 现在正在漏水！我需要拧止水阀吗？",
+                "ko": "204호인데요, 지금 물이 계속 새요! 지수 밸브를 잠글까요?"
+              }
+            },
+            {
+              "id": "l59-c1-t3",
+              "who": "Dispatch",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yes! Turn the silver shut-off valve under the sink clockwise.",
+              "spokenText": "Yes! Turn the silver shut-off valve under the sink clockwise.",
+              "highlights": [
+                "Turn the silver shut-off valve under the sink clockwise"
+              ],
+              "meaning": {
+                "en": "Yes! Turn the silver shut-off valve under the sink clockwise.",
+                "ja": "はい！シンク下の銀色の止水栓を時計回りに回してください。",
+                "ne": "अँ! बेसिनमुनिको चाँदी रङको सट-अफ भल्भ घडी घुम्ने दिशामा घुमाउनुस्।",
+                "zh": "对！把水槽下面那个银色止水阀顺时针拧紧。",
+                "ko": "네! 싱크대 밑 은색 지수 밸브를 시계 방향으로 돌리세요."
+              }
+            },
+            {
+              "id": "l59-c1-t4",
+              "who": "Sabina",
+              "avatar": "maya",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Turning it clockwise now - okay, it slowed down!",
+              "spokenText": "Turning it clockwise now, okay, it slowed down!",
+              "highlights": [
+                "Turning it clockwise now - okay, it slowed down!"
+              ],
+              "meaning": {
+                "en": "Turning it clockwise now - okay, it slowed down!",
+                "ja": "今時計回りに回しています……よし、水が弱まりました！",
+                "ne": "घडीको दिशामा घुमाउँदै छु - ल, पानी कम भयो!",
+                "zh": "正在顺时针拧 - 好了，水流小下来了！",
+                "ko": "지금 시계 방향으로 돌리고 있어요. 어, 물줄기가 줄었어요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Giving Written Notice & Getting Your Security Deposit Back",
+        "ja": "書面で退去通知を出し、立ち会い確認で敷金を満額取り戻す",
+        "ne": "लिखित सूचना दिएर अन्तिम जाँचपछि पूरै धरौटी फिर्ता लिने",
+        "zh": "发送书面退租通知、当面终检并拿回全额押金",
+        "ko": "서면 퇴거 통보 후 최종 점검으로 보증금 돌려받기"
+      },
+      "shortTitle": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "lead": {
+        "en": "Send written notice on time, finish a deep clean, request a final walkthrough, and leave your forwarding address.",
+        "ja": "期限内に書面通知を出し、退去前の掃除・最終立ち会いと通常損耗の確認を済ませて新住所を伝えましょう。",
+        "ne": "समयमै लिखित सूचना पठाऔँ, गहिरो सरसफाइ सकौँ, अन्तिम जाँच मागौँ र नयाँ ठेगाना दिऔँ।",
+        "zh": "按期发送书面退租通知，做完深度保洁并约好终检，说明正常损耗且留下新地址退押金。",
+        "ko": "기한 내에 서면 통보를 보내고, 대청소와 최종 점검을 마친 뒤 새 주소를 전달해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "goodbye-doorway-wave",
+      "phraseSceneCaption": {
+        "en": "Doing a quick final walkthrough before handing back the keys and leaving a forwarding address.",
+        "ja": "鍵を返す前に管理担当者と室内を最終チェックし、敷金送付用の新住所を渡す場面です。",
+        "ne": "साँचो बुझाउनुअघि कोठाको अन्तिम जाँच सँगै गरेर धरौटी पठाउने नयाँ ठेगाना दिँदै।",
+        "zh": "交还钥匙前和物业经理一起快速终检房屋，并留下寄退押金支票的新地址。",
+        "ko": "열쇠를 반납하기 전 관리 담당자와 최종 점검을 마치고 보증금을 받을 새 주소를 전달하는 장면이에요."
+      },
+      "phraseSeed": 593,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l59-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l59-cl-4",
+              "situation": {
+                "en": "Sending formal written move-out notice on time",
+                "ja": "期限に合わせて書面（メール）で退去日を通知する",
+                "ne": "समयमै लिखित रूपमा घर छोड्ने सूचना पठाउँदा",
+                "zh": "按期发送写明退租日期的书面通知",
+                "ko": "기한에 맞춰 공식 서면 퇴거 통보 보내기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you email/say",
+                "ja": "あなたの通知",
+                "ne": "तपाईंको सूचना",
+                "zh": "你发通知",
+                "ko": "내 통보"
+              },
+              "replyRole": {
+                "en": "Office replies",
+                "ja": "管理側の返事",
+                "ne": "अफिसको जवाफ",
+                "zh": "物业回应",
+                "ko": "관리실 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l59-p-5",
+                  "en": "Sending written notice we won't renew - our last day is August 31st.",
+                  "spokenText": "Sending written notice we won't renew, our last day is August thirty-first.",
+                  "tag": {
+                    "en": "60-day notice",
+                    "ja": "退去日明記",
+                    "ne": "अन्तिम दिन",
+                    "zh": "不续租通知",
+                    "ko": "퇴거일 통보"
+                  },
+                  "meaning": {
+                    "en": "Sending formal written move-out notice on time",
+                    "ja": "契約を更新しない旨を書面でお知らせします。最終入居日は8月31日です。",
+                    "ne": "हामी नवीकरण गर्दैनौँ भनी लिखित सूचना पठाउँदै छौँ - अन्तिम दिन अगस्ट ३१ हो।",
+                    "zh": "特此发送不续租书面通知 - 我们的最后居住日是8月31日。",
+                    "ko": "계약 연장하지 않겠다고 서면 통보 드립니다. 마지막 날은 8월 31일이에요."
+                  }
+                },
+                {
+                  "id": "l59-p-6",
+                  "en": "Got it - I'll email over our written notice today.",
+                  "spokenText": "Got it, I'll email over our written notice today.",
+                  "tag": {
+                    "en": "Confirming",
+                    "ja": "期限確認後",
+                    "ne": "पक्का गर्दा",
+                    "zh": "当天补发",
+                    "ko": "확인 답장"
+                  },
+                  "meaning": {
+                    "en": "Sending formal written move-out notice on time",
+                    "ja": "承知しました、本日中に書面での退去通知をメールでお送りします。",
+                    "ne": "बुझें - म आजै हाम्रो लिखित सूचना इमेल गरिदिन्छु।",
+                    "zh": "明白了 - 我今天就把正式书面通知发邮件过去。",
+                    "ko": "알겠습니다. 오늘 바로 서면 통보 이메일 보낼게요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l59-r-7",
+                  "en": "Thanks for the written notice! Just make sure to do a deep clean before key drop.",
+                  "spokenText": "Thanks for the written notice! Just make sure to do a deep clean before key drop.",
+                  "meaning": {
+                    "en": "Sending formal written move-out notice on time",
+                    "ja": "書面通知ありがとうございます！鍵の返却前にしっかり掃除（ディープクリーン）をお願いしますね。",
+                    "ne": "लिखित सूचनाको लागि धन्यवाद! साँचो बुझाउनुअघि राम्ररी गहिरो सरसफाइ गर्न नबिर्सनुहोला।",
+                    "zh": "收到书面通知！交钥匙前记得做一下深度清洁就行。",
+                    "ko": "서면 통보 감사합니다! 열쇠 반납 전에 대청소만 꼼꼼히 부탁드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Stating 'written notice' plus your exact move-out date prevents automatic renewal or steep month-to-month fees.",
+                "ja": "口頭の相談では無効になりやすいため、「書面での通知」と最終日を明記して自動更新を防ぎましょう。",
+                "ne": "मौखिक कुराले काम नगर्ने हुँदा 'written notice' र छोड्ने पक्का मिति लेखेर पठाउनुपर्छ।",
+                "zh": "一定要写明“written notice”和具体退房日期，才能避免租约自动续期或按高价月租扣费。",
+                "ko": "말로만 하는 것은 효력이 없는 경우가 많아 '서면 통보'와 정확한 퇴거일을 이메일로 남기는 게 필수예요."
+              }
+            },
+            {
+              "id": "l59-cl-5",
+              "situation": {
+                "en": "Requesting a final walkthrough & defending normal wear and tear",
+                "ja": "退去前の立ち会い確認を頼み、通常損耗を丁寧に伝える",
+                "ne": "अन्तिम जाँच माग्दा र सामान्य घिसाइ प्रस्ट्याउँदा",
+                "zh": "预约退房终检并礼貌指出正常居住损耗",
+                "ko": "최종 점검 요청하고 자연 마모 차분히 설명하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "What you say",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你沟通确认",
+                "ko": "내가 하는 말"
+              },
+              "replyRole": {
+                "en": "Manager replies",
+                "ja": "管理担当者の返事",
+                "ne": "म्यानेजरको जवाफ",
+                "zh": "物业回应",
+                "ko": "관리자 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l59-p-7",
+                  "en": "We finished the deep clean - could we do a quick final walkthrough before I hand back the keys?",
+                  "spokenText": "We finished the deep clean, could we do a quick final walkthrough before I hand back the keys?",
+                  "tag": {
+                    "en": "Walkthrough",
+                    "ja": "立ち会い依頼",
+                    "ne": "अन्तिम जाँच",
+                    "zh": "约终检",
+                    "ko": "점검 요청"
+                  },
+                  "meaning": {
+                    "en": "Requesting a final walkthrough & defending normal wear and tear",
+                    "ja": "掃除が終わりました！鍵をお返しする前に、一緒にサッと最終確認をしていただけますか？",
+                    "ne": "सरसफाइ सकियो - साँचो बुझाउनुअघि के हामी सँगै एकसरो अन्तिम जाँच गर्न सक्छौँ?",
+                    "zh": "深度清洁做完了 - 交钥匙前咱们能一起快速做个退房终检吗？",
+                    "ko": "대청소 다 마쳤어요! 열쇠 반납하기 전에 같이 짧게 최종 점검 해 볼 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l59-p-8",
+                  "en": "Those light scuffs were just normal wear and tear - here are our move-in photos for reference.",
+                  "spokenText": "Those light scuffs were just normal wear and tear, here are our move-in photos for reference.",
+                  "tag": {
+                    "en": "Protect deposit",
+                    "ja": "不当請求を防ぐ",
+                    "ne": "धरौटी जोगाउनु",
+                    "zh": "反驳扣款",
+                    "ko": "자연 마모 설명"
+                  },
+                  "meaning": {
+                    "en": "Requesting a final walkthrough & defending normal wear and tear",
+                    "ja": "その軽い擦れ跡は通常損耗の範囲ですし、こちらが入居初日に撮った写真です。",
+                    "ne": "ती हल्का दाग त सामान्य घिसाइ मात्र हुन् - सन्दर्भका लागि सर्दाका फोटोहरू यहाँ छन्।",
+                    "zh": "那些浅擦痕只是正常使用损耗 - 这里有我们入住首日拍的照片供参考。",
+                    "ko": "그 가벼운 스침 자국은 일상적인 자연 마모고요, 참고하실 입주 첫날 사진도 여기 있어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l59-r-8",
+                  "en": "Of course! Kitchen looks spotless, just two tiny marks in the hall.",
+                  "spokenText": "Of course! Kitchen looks spotless, just two tiny marks in the hall.",
+                  "meaning": {
+                    "en": "Requesting a final walkthrough & defending normal wear and tear",
+                    "ja": "もちろんです！キッチンはピカピカですね、廊下に小さな跡が2つあるくらいかな。",
+                    "ne": "भइहाल्छ नि! भान्सा त टिलिक्कै रहेछ, खाली प्यासेजमा दुइटा साना दाग देखिए।",
+                    "zh": "当然！厨房一尘不染，就是走廊有两处很小的小印子。",
+                    "ko": "물론이죠! 주방은 정말 깨끗하고, 복도에 아주 작은 자국 두 개만 보이네요."
+                  }
+                },
+                {
+                  "id": "l59-r-9",
+                  "en": "Totally fair, those count as normal wear and tear - no deductions!",
+                  "spokenText": "Totally fair, those count as normal wear and tear, no deductions!",
+                  "meaning": {
+                    "en": "Requesting a final walkthrough & defending normal wear and tear",
+                    "ja": "確かにそうですね、通常損耗の範囲内ですので敷金からの差し引きはありません！",
+                    "ne": "एकदम ठीक, ती सामान्य घिसाइ नै हुन् - पैसा काटिँदैन!",
+                    "zh": "有道理，这属于正常损耗，不会扣钱！",
+                    "ko": "맞아요, 그건 자연 마모에 해당하니 공제 없이 진행할게요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "An in-person final walkthrough paired with Day-1 move-in photos stops surprise cleaning or scuff charges.",
+                "ja": "立ち会い確認と入居初日の写真があれば、退去後の思わぬクリーニング代や修理代の請求を防げます。",
+                "ne": "सँगै बसेर अन्तिम जाँच गर्दा र पहिलो दिनका फोटो देखाउँदा पछि अनपेक्षित बिल आउँदैन।",
+                "zh": "当面终检加上入住首日照片存档，能避免搬走后莫名其妙被扣清洁费或维修费。",
+                "ko": "대면 최종 점검과 입주 첫날 사진을 함께 챙기면 퇴거 후 예상치 못한 청소비·수리비 청구를 막을 수 있어요."
+              }
+            },
+            {
+              "id": "l59-cl-6",
+              "situation": {
+                "en": "Leaving your forwarding address & checking deposit timing",
+                "ja": "転居先住所を渡し、敷金の返金時期を確認する",
+                "ne": "नयाँ ठेगाना दिँदै धरौटी फिर्ता आउने समय सोध्दा",
+                "zh": "留下新收件地址并确认押金支票寄出时间",
+                "ko": "새 주소 전달하고 보증금 반환 시기 확인하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Manager asks",
+                "ja": "管理担当者の質問",
+                "ne": "म्यानेजरको प्रश्न",
+                "zh": "物业问",
+                "ko": "관리자 질문"
+              },
+              "replyRole": {
+                "en": "Your replies",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l59-p-9",
+                  "en": "Everything looks super clean - where should we send your security deposit?",
+                  "spokenText": "Everything looks super clean, where should we send your security deposit?",
+                  "meaning": {
+                    "en": "Leaving your forwarding address & checking deposit timing",
+                    "ja": "お部屋すごくきれいですね！敷金はどちらへお送りしましょうか？",
+                    "ne": "सबै एकदम सफा रहेछ - तपाईंको धरौटी कुन ठेगानामा पठाइदिऊँ?",
+                    "zh": "屋里打扫得特别干净 - 押金支票寄到您的哪个地址？",
+                    "ko": "집 상태가 아주 깨끗하네요! 보증금은 어디로 보내 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l59-r-10",
+                  "en": "Here's my forwarding address - roughly when does the deposit go out?",
+                  "spokenText": "Here's my forwarding address, roughly when does the deposit go out?",
+                  "tag": {
+                    "en": "Address + timing",
+                    "ja": "住所＆返金時期",
+                    "ne": "ठेगाना र समय",
+                    "zh": "地址+时效",
+                    "ko": "주소·발송 시기"
+                  },
+                  "meaning": {
+                    "en": "Leaving your forwarding address & checking deposit timing",
+                    "ja": "こちらが転居先の住所です。大体いつ頃の発送になりますか？",
+                    "ne": "मेरो नयाँ ठेगाना यहाँ छ - करिब कहिलेतिर पठाइन्छ होला?",
+                    "zh": "这是我的新收件地址 - 大概什么时候会寄出？",
+                    "ko": "여기 보증금 보내 주실 새 주소예요. 대략 언제쯤 발송되나요?"
+                  }
+                },
+                {
+                  "id": "l59-r-11",
+                  "en": "Awesome! Here's my forwarding address.",
+                  "spokenText": "Awesome! Here's my forwarding address.",
+                  "tag": {
+                    "en": "Quick handoff",
+                    "ja": "シンプル",
+                    "ne": "छोटो जवाफ",
+                    "zh": "直接递地址",
+                    "ko": "간단히 전달"
+                  },
+                  "meaning": {
+                    "en": "Leaving your forwarding address & checking deposit timing",
+                    "ja": "よかったです！こちらが新住所です。",
+                    "ne": "बढिया! मेरो नयाँ ठेगाना यहाँ छ।",
+                    "zh": "太好了！这是我的新地址。",
+                    "ko": "좋아요! 여기 제 새 주소예요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Most states require landlords to return deposits within 14 to 30 days once you share a forwarding address.",
+                "ja": "多くの地域では転居先住所を伝えたあと14〜30日以内の返金が義務付けられているため、確認しておくと安心です。",
+                "ne": "नयाँ ठेगाना दिएपछि प्रायः १४ देखि ३० दिनभित्र धरौटी फिर्ता गर्नुपर्ने नियम हुन्छ।",
+                "zh": "留下新收件地址后，多数地区规定房东须在14至30天内寄还押金。",
+                "ko": "새 주소를 전달하면 보통 14~30일 이내에 보증금을 돌려주도록 정해진 곳이 많아요."
+              }
+            }
+          ],
+          "note": {
+            "en": "Most leases automatically renew or charge steep month-to-month rates unless you email **written notice** 30 or 60 days ahead, so check your lease two months early! Landlords can charge for damage or skipped deep cleaning, never for **normal wear and tear**.",
+            "ja": "多くの賃貸契約では、30日〜60日前までにメール等で **written notice**（書面通知）を出さないと自動更新されたり割高な月契約になったりします。大家さんが請求できるのは実損や掃除不足のみで、軽い擦れなどの **normal wear and tear**（通常損耗）は対象外です。",
+            "ne": "धेरैजसो सम्झौतामा ३० वा ६० दिनअगावै **written notice** नपठाए स्वतः नवीकरण हुने वा महँगो मासिक भाडा लाग्ने नियम हुन्छ। घरधनीले वास्तविक टुटफुट वा सफाइ नभएकोमा मात्र काट्न पाउँछन्, **normal wear and tear** मा होइन।",
+            "zh": "多数租约如果不提前30天或60天发邮件提交 **written notice**（书面通知），就会自动续约或变成高价月租。房东只能扣实际损坏或未清扫费用，绝不能因 **normal wear and tear**（正常损耗）扣押金。",
+            "ko": "대부분의 임대 계약은 30일 또는 60일 전까지 **written notice**(서면 통보)를 보내지 않으면 자동 연장되거나 비싼 월 단위 요금으로 바뀌어요. 집주인은 파손이나 청소 미비만 청구할 수 있고 **normal wear and tear**(자연 마모)에는 비용을 물릴 수 없어요."
+          }
+        },
+        {
+          "kind": "conversation",
+          "id": "l59-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Final Walkthrough & Full Deposit Refund",
+            "ja": "最終立ち会いを済ませて敷金を返してもらう",
+            "ne": "अन्तिम जाँच गरेर पूरै धरौटी फिर्ता लिँदा",
+            "zh": "完成退房终检并确认押金寄还",
+            "ko": "최종 점검 마치고 보증금 전액 돌려받기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "A few months later, Sabina and Jake wrap up their lease in Unit 204. After deep cleaning, Sabina meets the building manager for the final walkthrough.",
+            "ja": "数か月後、サビナとジェイクは204号室の契約を終えて引っ越すことに。徹底掃除のあと、サビナが管理担当者と退去前の最終立ち会いを行います。",
+            "ne": "केही महिनापछि सबिना र जेक युनिट २०४ को बसाइ टुंग्याउँदै छन्। गहिरो सरसफाइ सकेपछि सबिनाले बिल्डिङ म्यानेजरसँग अन्तिम जाँच गर्छिन्।",
+            "zh": "几个月后，萨比娜和杰克结束204室的租约准备搬家。做完深度保洁后，萨比娜约大楼管理员一起做退房终检。",
+            "ko": "몇 달 뒤, 사비나와 제이크가 204호 임대 계약을 마무리하게 되었습니다. 대청소를 끝낸 사비나가 건물 관리자와 최종 점검을 진행합니다."
+          },
+          "turns": [
+            {
+              "id": "l59-c2-t1",
+              "who": "Sabina",
+              "avatar": "maya",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Finished the deep clean! Can we do a quick final walkthrough?",
+              "spokenText": "Finished the deep clean! Can we do a quick final walkthrough?",
+              "highlights": [
+                "deep clean",
+                "final walkthrough"
+              ],
+              "meaning": {
+                "en": "Finished the deep clean! Can we do a quick final walkthrough?",
+                "ja": "掃除が終わりました！鍵を返す前にサッと最終立ち会いをしていただけますか？",
+                "ne": "गहिरो सरसफाइ सकियो! के हामी एकसरो अन्तिम जाँच गर्न सक्छौँ?",
+                "zh": "深度保洁做好了！咱们能快速做个退房终检吗？",
+                "ko": "대청소 다 마쳤어요! 짧게 최종 점검 해 볼 수 있을까요?"
+              }
+            },
+            {
+              "id": "l59-c2-t2",
+              "who": "Manager",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Of course! Kitchen looks spotless, just two tiny marks in the hall.",
+              "spokenText": "Of course! Kitchen looks spotless, just two tiny marks in the hall.",
+              "highlights": [],
+              "meaning": {
+                "en": "Of course! Kitchen looks spotless, just two tiny marks in the hall.",
+                "ja": "もちろんです！キッチンはピカピカですね。廊下に小さな跡が2つあるくらいかな。",
+                "ne": "भइहाल्छ नि! भान्सा त एकदम सफा रहेछ, खाली प्यासेजमा दुइटा साना दाग देखिए।",
+                "zh": "当然！厨房一尘不染，就是走廊有两处很小的小擦印。",
+                "ko": "물론이죠! 주방은 정말 깨끗하고, 복도에 아주 작은 자국 두 개만 보이네요."
+              }
+            },
+            {
+              "id": "l59-c2-t3",
+              "who": "Sabina",
+              "avatar": "maya",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Those were normal wear and tear - here's my forwarding address!",
+              "spokenText": "Those were normal wear and tear, here's my forwarding address!",
+              "highlights": [
+                "normal wear and tear",
+                "forwarding address"
+              ],
+              "meaning": {
+                "en": "Those were normal wear and tear - here's my forwarding address!",
+                "ja": "そこは通常損耗の範囲ですね。こちらが敷金送付用の新住所です！",
+                "ne": "ती त सामान्य घिसाइ मात्र हुन् - मेरो नयाँ ठेगाना यहाँ छ है!",
+                "zh": "那是正常居住损耗啦 - 这是我的新收件地址！",
+                "ko": "그건 일상적인 자연 마모 수준이죠. 여기 보증금 보내 주실 새 주소예요!"
+              }
+            },
+            {
+              "id": "l59-c2-t4",
+              "who": "Manager",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Totally fair! Your full deposit check goes out within two weeks.",
+              "spokenText": "Totally fair! Your full deposit check goes out within two weeks.",
+              "highlights": [],
+              "meaning": {
+                "en": "Totally fair! Your full deposit check goes out within two weeks.",
+                "ja": "確かにそうですね！敷金の全額小切手は2週間以内に発送します。",
+                "ne": "एकदम ठीक! तपाईंको पूरा धरौटीको चेक दुई हप्ताभित्र पठाइनेछ।",
+                "zh": "没毛病！全额押金支票会在两周内寄出。",
+                "ko": "맞아요! 보증금 전액 수표는 2주 안에 발송됩니다."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l59-vp-1",
+      "en": "Report an active leak right away so water doesn't spread.",
+      "spokenText": "Report an active leak right away so water doesn't spread.",
+      "practiceKind": "vocab",
+      "vocabWord": "active leak",
+      "vocabWordSpoken": "active leak",
+      "vocabShortGloss": {
+        "ja": "進行中の水漏れ",
+        "ne": "अहिले चुहिरहेको पानी",
+        "zh": "正在漏水",
+        "ko": "실시간 누수"
+      },
+      "vocabMeaningEn": "water currently dripping, spraying, or spreading from a pipe, ceiling, or appliance",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "active leak",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Emergency & Move-Out",
+        "ja": "緊急＆退去単語",
+        "ne": "आपत र छोड्ने शब्द",
+        "zh": "应急与退租词",
+        "ko": "긴급·퇴거 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: active leak",
+        "ja": "重要単語：active leak",
+        "ne": "मुख्य शब्द: active leak",
+        "zh": "核心词汇：active leak",
+        "ko": "핵심 단어: active leak"
+      },
+      "meaning": {
+        "en": "water currently dripping, spraying, or spreading from a pipe, ceiling, or appliance",
+        "ja": "配管や天井、家電などからまさに今水が出続けている緊急の水漏れ",
+        "ne": "पाइप, सिलिङ वा मेसिनबाट अहिल्यै लगातार पानी चुहिरहनु",
+        "zh": "水管、天花板或电器此时此刻仍在不停渗水或流水",
+        "ko": "배관이나 천장, 가전에서 지금 바로 물이 계속 새고 있는 상태"
+      },
+      "scene": "home-repair",
+      "seed": 59,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-vc-1",
+      "en": "Twist the shut-off valve clockwise to stop the leak.",
+      "spokenText": "Twist the shut-off valve clockwise to stop the leak.",
+      "practiceKind": "vocab",
+      "vocabWord": "shut-off valve",
+      "vocabWordSpoken": "shut off valve",
+      "vocabShortGloss": {
+        "ja": "止水栓・元栓",
+        "ne": "पानी बन्द गर्ने भल्भ",
+        "zh": "止水阀",
+        "ko": "지수 밸브"
+      },
+      "vocabMeaningEn": "the oval knob under sinks or behind toilets that stops flowing water",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "shut-off valve",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Emergency & Move-Out",
+        "ja": "緊急＆退去単語",
+        "ne": "आपत र छोड्ने शब्द",
+        "zh": "应急与退租词",
+        "ko": "긴급·퇴거 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: shut-off valve",
+        "ja": "重要単語：shut-off valve",
+        "ne": "मुख्य शब्द: shut-off valve",
+        "zh": "核心词汇：shut-off valve",
+        "ko": "핵심 단어: shut-off valve"
+      },
+      "meaning": {
+        "en": "the oval knob under sinks or behind toilets that stops flowing water",
+        "ja": "シンク下やトイレ裏にある、水の流れを止める楕円形のつまみ（止水栓）",
+        "ne": "बेसिनमुनि वा ट्वाइलेटपछाडि हुने बगिरहेको पानी बन्द गर्ने चुकुल",
+        "zh": "水槽下方或马桶后方用来切断水流的椭圆形旋钮",
+        "ko": "싱크대 밑이나 변기 뒤에서 흐르는 물을 잠그는 타원형 손잡이"
+      },
+      "scene": "home-repair",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-vp-3",
+      "en": "I got locked out without my keys in the hallway.",
+      "spokenText": "I got locked out without my keys in the hallway.",
+      "practiceKind": "vocab",
+      "vocabWord": "locked out",
+      "vocabWordSpoken": "locked out",
+      "vocabShortGloss": {
+        "ja": "締め出された",
+        "ne": "बाहिरै थुनिएको",
+        "zh": "被锁门外",
+        "ko": "문이 잠겨 못 들어감"
+      },
+      "vocabMeaningEn": "stuck outside your apartment or car with the keys still inside",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "locked out",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Emergency & Move-Out",
+        "ja": "緊急＆退去単語",
+        "ne": "आपत र छोड्ने शब्द",
+        "zh": "应急与退租词",
+        "ko": "긴급·퇴거 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: locked out",
+        "ja": "重要単語：locked out",
+        "ne": "मुख्य शब्द: locked out",
+        "zh": "核心词汇：locked out",
+        "ko": "핵심 단어: locked out"
+      },
+      "meaning": {
+        "en": "stuck outside your apartment or car with the keys still inside",
+        "ja": "鍵を部屋や車の中に置いたままドアが閉まって入れなくなった状態",
+        "ne": "साँचो भित्रै छुटेर कोठा वा गाडीबाहिरै अड्किएको अवस्था",
+        "zh": "钥匙落在屋里或车里，人被关在门外进不去",
+        "ko": "열쇠를 안에 두고 나와 문이 잠겨 버려 들어가지 못하는 상태"
+      },
+      "scene": "home-repair",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-vc-2",
+      "en": "Check with building staff before calling a locksmith.",
+      "spokenText": "Check with building staff before calling a locksmith.",
+      "practiceKind": "vocab",
+      "vocabWord": "locksmith",
+      "vocabWordSpoken": "locksmith",
+      "vocabShortGloss": {
+        "ja": "鍵屋・開錠業者",
+        "ne": "ताल्चा खोल्ने मिस्त्री",
+        "zh": "锁匠",
+        "ko": "열쇠 수리공"
+      },
+      "vocabMeaningEn": "a licensed pro who unlocks apartment or car doors",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "locksmith",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Emergency & Move-Out",
+        "ja": "緊急＆退去単語",
+        "ne": "आपत र छोड्ने शब्द",
+        "zh": "应急与退租词",
+        "ko": "긴급·퇴거 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: locksmith",
+        "ja": "重要単語：locksmith",
+        "ne": "मुख्य शब्द: locksmith",
+        "zh": "核心词汇：locksmith",
+        "ko": "핵심 단어: locksmith"
+      },
+      "meaning": {
+        "en": "a licensed pro who unlocks apartment or car doors",
+        "ja": "自宅や車の鍵を開けたり交換したりしてくれる専門の鍵業者",
+        "ne": "घर वा गाडीको बन्द भएको ढोकाको ताल्चा खोलिदिने मिस्त्री",
+        "zh": "上门开启公寓门锁或车门锁的专业锁匠",
+        "ko": "잠긴 집 현관문이나 차 문을 전문적으로 열어 주는 기술자"
+      },
+      "scene": "home-repair",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-vp-5",
+      "en": "Step outside right away if you notice a gas smell.",
+      "spokenText": "Step outside right away if you notice a gas smell.",
+      "practiceKind": "vocab",
+      "vocabWord": "gas smell",
+      "vocabWordSpoken": "gas smell",
+      "vocabShortGloss": {
+        "ja": "ガス臭",
+        "ne": "ग्यासको गन्ध",
+        "zh": "燃气味",
+        "ko": "가스 냄새"
+      },
+      "vocabMeaningEn": "a strong rotten-egg odor from a stove, heater, or gas line leak",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "gas smell",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Emergency & Move-Out",
+        "ja": "緊急＆退去単語",
+        "ne": "आपत र छोड्ने शब्द",
+        "zh": "应急与退租词",
+        "ko": "긴급·퇴거 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: gas smell",
+        "ja": "重要単語：gas smell",
+        "ne": "मुख्य शब्द: gas smell",
+        "zh": "核心词汇：gas smell",
+        "ko": "핵심 단어: gas smell"
+      },
+      "meaning": {
+        "en": "a strong rotten-egg odor from a stove, heater, or gas line leak",
+        "ja": "コンロや暖房などからする、卵が腐ったような強いガスの臭い",
+        "ne": "चुलो वा हिटरबाट आउने सडेको अण्डाजस्तो कडा ग्यासको गन्ध",
+        "zh": "灶台或管道泄漏时散发的刺鼻燃气异味",
+        "ko": "가스레인지나 배관 누출 시 나는 특유의 매캐한 가스 냄새"
+      },
+      "scene": "home-repair",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-vc-3",
+      "en": "Send 60 days' written notice before your lease ends.",
+      "spokenText": "Send 60 days' written notice before your lease ends.",
+      "practiceKind": "vocab",
+      "vocabWord": "written notice",
+      "vocabWordSpoken": "written notice",
+      "vocabShortGloss": {
+        "ja": "書面通知",
+        "ne": "लिखित सूचना",
+        "zh": "书面通知",
+        "ko": "서면 통보"
+      },
+      "vocabMeaningEn": "an official email or portal message stating your exact move-out date",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "written notice",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Emergency & Move-Out",
+        "ja": "緊急＆退去単語",
+        "ne": "आपत र छोड्ने शब्द",
+        "zh": "应急与退租词",
+        "ko": "긴급·퇴거 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: written notice",
+        "ja": "重要単語：written notice",
+        "ne": "मुख्य शब्द: written notice",
+        "zh": "核心词汇：written notice",
+        "ko": "핵심 단어: written notice"
+      },
+      "meaning": {
+        "en": "an official email or portal message stating your exact move-out date",
+        "ja": "退去日を明記して送る公式なメールやポータル上の書面通知",
+        "ne": "घर छोड्ने मिति खुलाएर पठाइने औपचारिक इमेल वा सन्देश",
+        "zh": "明确写明搬离日期的正式退租邮件或住户系统留言",
+        "ko": "퇴거 날짜를 공식적으로 적어 보내는 이메일이나 포털 메시지"
+      },
+      "scene": "home-repair",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-vp-7",
+      "en": "Do a quick deep clean of the oven and fridge before leaving.",
+      "spokenText": "Do a quick deep clean of the oven and fridge before leaving.",
+      "practiceKind": "vocab",
+      "vocabWord": "deep clean",
+      "vocabWordSpoken": "deep clean",
+      "vocabShortGloss": {
+        "ja": "徹底清掃",
+        "ne": "गहिरो सरसफाइ",
+        "zh": "深度保洁",
+        "ko": "대청소·구석 청소"
+      },
+      "vocabMeaningEn": "a thorough scrub of kitchen appliances, bathrooms, baseboards, and floors before leaving",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "deep clean",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Emergency & Move-Out",
+        "ja": "緊急＆退去単語",
+        "ne": "आपत र छोड्ने शब्द",
+        "zh": "应急与退租词",
+        "ko": "긴급·퇴거 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: deep clean",
+        "ja": "重要単語：deep clean",
+        "ne": "मुख्य शब्द: deep clean",
+        "zh": "核心词汇：deep clean",
+        "ko": "핵심 단어: deep clean"
+      },
+      "meaning": {
+        "en": "a thorough scrub of kitchen appliances, bathrooms, baseboards, and floors before leaving",
+        "ja": "退去前にオーブン・冷蔵庫・水回り・床などを隅々までしっかり掃除すること",
+        "ne": "कोठा छोड्नुअघि चुलो, फ्रिज, बाथरुम र कुनाकाप्चा राम्ररी सफा गर्नु",
+        "zh": "搬离前对厨房电器、卫生间和地板角落进行的彻底大扫除",
+        "ko": "이사 나가기 전에 오븐, 냉장고, 욕실, 바닥 구석까지 꼼꼼하게 청소하는 것"
+      },
+      "scene": "home-repair",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-vp-8",
+      "en": "Schedule a final walkthrough before handing back your keys.",
+      "spokenText": "Schedule a final walkthrough before handing back your keys.",
+      "practiceKind": "vocab",
+      "vocabWord": "final walkthrough",
+      "vocabWordSpoken": "final walkthrough",
+      "vocabShortGloss": {
+        "ja": "最終立ち会い",
+        "ne": "अन्तिम जाँच",
+        "zh": "退房终检",
+        "ko": "최종 점검"
+      },
+      "vocabMeaningEn": "a quick room-by-room check with management right before handing back your keys",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "final walkthrough",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Emergency & Move-Out",
+        "ja": "緊急＆退去単語",
+        "ne": "आपत र छोड्ने शब्द",
+        "zh": "应急与退租词",
+        "ko": "긴급·퇴거 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: final walkthrough",
+        "ja": "重要単語：final walkthrough",
+        "ne": "मुख्य शब्द: final walkthrough",
+        "zh": "核心词汇：final walkthrough",
+        "ko": "핵심 단어: final walkthrough"
+      },
+      "meaning": {
+        "en": "a quick room-by-room check with management right before handing back your keys",
+        "ja": "鍵を返す直前に管理担当者と一緒に部屋の状態を確かめる最終確認",
+        "ne": "साँचो बुझाउनुअघि म्यानेजरसँग मिलेर कोठाको अवस्था सँगै हेर्ने काम",
+        "zh": "交还钥匙前与物业一起逐间核对房屋状况的退房终检",
+        "ko": "열쇠를 반납하기 직전 관리자와 함께 집 상태를 최종 확인하는 절차"
+      },
+      "scene": "home-repair",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-vc-5",
+      "en": "Leave your forwarding address for your security deposit check.",
+      "spokenText": "Leave your forwarding address for your security deposit check.",
+      "practiceKind": "vocab",
+      "vocabWord": "forwarding address",
+      "vocabWordSpoken": "forwarding address",
+      "vocabShortGloss": {
+        "ja": "転居先住所",
+        "ne": "नयाँ ठेगाना",
+        "zh": "新收件地址",
+        "ko": "새 주소·전달 주소"
+      },
+      "vocabMeaningEn": "your new mailing address for security deposit checks and forwarded mail",
+      "vocabTopicSlug": "home-chores",
+      "exampleUnderline": "forwarding address",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Emergency & Move-Out",
+        "ja": "緊急＆退去単語",
+        "ne": "आपत र छोड्ने शब्द",
+        "zh": "应急与退租词",
+        "ko": "긴급·퇴거 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: forwarding address",
+        "ja": "重要単語：forwarding address",
+        "ne": "मुख्य शब्द: forwarding address",
+        "zh": "核心词汇：forwarding address",
+        "ko": "핵심 단어: forwarding address"
+      },
+      "meaning": {
+        "en": "your new mailing address for security deposit checks and forwarded mail",
+        "ja": "敷金の小切手や郵便物を送ってもらうための引っ越し先住所",
+        "ne": "धरौटीको चेक र चिठीपत्र पठाउन दिइने तपाईंको नयाँ ठेगाना",
+        "zh": "供物业寄还押金支票及转寄信件的新住址",
+        "ko": "보증금 수표나 우편물을 전달받을 이사 가는 새 주소"
+      },
+      "scene": "home-repair",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-p-1",
+      "en": "Emergency maintenance - what unit are you in, and what's going on?",
+      "spokenText": "Emergency maintenance, what unit are you in, and what's going on?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Hi, sorry to call late - I'm in Unit 204 and there's an active leak! Is there a shut-off valve?",
+        "spokenText": "Hi, sorry to call late, I'm in Unit two-oh-four and there's an active leak! Is there a shut-off valve?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "Reporting an active water leak or gas smell on the emergency line - Saying 'active leak' or 'gas smell' triggers immediate emergency dispatch; for gas, step outside first without flipping light switches.",
+        "ja": "夜間・緊急窓口に水漏れやガス臭を通報する（'active leak' や 'gas smell' と言うと即時緊急出動の対象になります。ガス臭いときはスイッチに触れずすぐ外へ出ましょう。）",
+        "ne": "आपतकालीन लाइनमा पानी चुहावट वा ग्यासको गन्धबारे खबर गर्दा ('active leak' वा 'gas smell' भन्दा तुरुन्तै आपतकालीन टोली आउँछ; ग्यास गन्हाउँदा तुरुन्त बाहिर निस्कनुहोस्।)",
+        "zh": "在紧急专线报修正在漏水或闻到燃气味（说出 active leak 或 gas smell 会立刻按紧急事故派单；闻到燃气味先走出门外再打电话。）",
+        "ko": "긴급 당직 라인에 실시간 누수나 가스 냄새 신고하기 ('active leak'이나 'gas smell'이라고 말하면 즉시 긴급 출동이 배정돼요. 가스 냄새가 날 때는 바로 밖으로 대피하세요.)"
+      },
+      "meaning": {
+        "en": "Reporting an active water leak or gas smell on the emergency line",
+        "ja": "緊急メンテナンス窓口です。何号室で、どのような状況ですか？",
+        "ne": "इमर्जेन्सी मेन्टेनेन्स हो - कुन युनिटबाट हो र के भइरहेको छ?",
+        "zh": "这里是紧急维修中心 - 请问几号房，出了什么情况？",
+        "ko": "긴급 유지보수팀입니다. 몇 호이시고 어떤 상황인가요?"
+      },
+      "scene": "home-repair",
+      "seed": 68,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l59-r-1-chunk1",
+      "en": "Hi, sorry to call late - I'm in Unit 204 and there's an active leak!",
+      "spokenText": "Hi, sorry to call late, I'm in Unit 204 and there's an active leak!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "When someone says \"Emergency maintenance - what unit are you in, and what's going on?\" (Saying 'active leak' or 'gas smell' triggers immediate emergency dispatch; for gas, step outside first without flipping light switches.)",
+        "ja": "「Emergency maintenance - what unit are you in, and what's going on?」と言われたときの返事（'active leak' や 'gas smell' と言うと即時緊急出動の対象になります。ガス臭いときはスイッチに触れずすぐ外へ出ましょう。）",
+        "ne": "\"Emergency maintenance - what unit are you in, and what's going on?\" भन्दा फर्काउने जवाफ ('active leak' वा 'gas smell' भन्दा तुरुन्तै आपतकालीन टोली आउँछ; ग्यास गन्हाउँदा तुरुन्त बाहिर निस्कनुहोस्।)",
+        "zh": "当对方说“Emergency maintenance - what unit are you in, and what's going on?”时的回应（说出 active leak 或 gas smell 会立刻按紧急事故派单；闻到燃气味先走出门外再打电话。）",
+        "ko": "\"Emergency maintenance - what unit are you in, and what's going on?\"라고 말을 걸어왔을 때의 대답 ('active leak'이나 'gas smell'이라고 말하면 즉시 긴급 출동이 배정돼요. 가스 냄새가 날 때는 바로 밖으로 대피하세요.)"
+      },
+      "meaning": {
+        "en": "Reporting an active water leak or gas smell on the emergency line",
+        "ja": "夜分にすみません、204号室ですが今まさに水漏れしています！止める止水栓はありますか？",
+        "ne": "राति फोन गरेकोमा माफ पाऊँ - युनिट २०४ मा अहिले पानी चुहिरहेको छ! सट-अफ भल्भ छ?",
+        "zh": "抱歉这么晚打扰 - 204房现在正在漏水！有能关的止水阀吗？",
+        "ko": "늦게 전화해서 죄송해요, 204호인데 지금 물이 계속 새고 있어요! 지수 밸브가 있나요?"
+      },
+      "scene": "home-repair",
+      "seed": 69,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l59-r-1-chunk2",
+      "en": "Is there a shut-off valve?",
+      "spokenText": "Is there a shut-off valve?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "When someone says \"Emergency maintenance - what unit are you in, and what's going on?\" (Saying 'active leak' or 'gas smell' triggers immediate emergency dispatch; for gas, step outside first without flipping light switches.)",
+        "ja": "「Emergency maintenance - what unit are you in, and what's going on?」と言われたときの返事（'active leak' や 'gas smell' と言うと即時緊急出動の対象になります。ガス臭いときはスイッチに触れずすぐ外へ出ましょう。）",
+        "ne": "\"Emergency maintenance - what unit are you in, and what's going on?\" भन्दा फर्काउने जवाफ ('active leak' वा 'gas smell' भन्दा तुरुन्तै आपतकालीन टोली आउँछ; ग्यास गन्हाउँदा तुरुन्त बाहिर निस्कनुहोस्।)",
+        "zh": "当对方说“Emergency maintenance - what unit are you in, and what's going on?”时的回应（说出 active leak 或 gas smell 会立刻按紧急事故派单；闻到燃气味先走出门外再打电话。）",
+        "ko": "\"Emergency maintenance - what unit are you in, and what's going on?\"라고 말을 걸어왔을 때의 대답 ('active leak'이나 'gas smell'이라고 말하면 즉시 긴급 출동이 배정돼요. 가스 냄새가 날 때는 바로 밖으로 대피하세요.)"
+      },
+      "meaning": {
+        "en": "Reporting an active water leak or gas smell on the emergency line",
+        "ja": "夜分にすみません、204号室ですが今まさに水漏れしています！止める止水栓はありますか？",
+        "ne": "राति फोन गरेकोमा माफ पाऊँ - युनिट २०४ मा अहिले पानी चुहिरहेको छ! सट-अफ भल्भ छ?",
+        "zh": "抱歉这么晚打扰 - 204房现在正在漏水！有能关的止水阀吗？",
+        "ko": "늦게 전화해서 죄송해요, 204호인데 지금 물이 계속 새고 있어요! 지수 밸브가 있나요?"
+      },
+      "scene": "home-repair",
+      "seed": 70,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l59-r-2",
+      "en": "Unit 204 - water is actively leaking through my ceiling. How soon can someone come?",
+      "spokenText": "Unit two-oh-four, water is actively leaking through my ceiling. How soon can someone come?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "When someone says \"Emergency maintenance - what unit are you in, and what's going on?\" (Saying 'active leak' or 'gas smell' triggers immediate emergency dispatch; for gas, step outside first without flipping light switches.)",
+        "ja": "「Emergency maintenance - what unit are you in, and what's going on?」と言われたときの返事（'active leak' や 'gas smell' と言うと即時緊急出動の対象になります。ガス臭いときはスイッチに触れずすぐ外へ出ましょう。）",
+        "ne": "\"Emergency maintenance - what unit are you in, and what's going on?\" भन्दा फर्काउने जवाफ ('active leak' वा 'gas smell' भन्दा तुरुन्तै आपतकालीन टोली आउँछ; ग्यास गन्हाउँदा तुरुन्त बाहिर निस्कनुहोस्।)",
+        "zh": "当对方说“Emergency maintenance - what unit are you in, and what's going on?”时的回应（说出 active leak 或 gas smell 会立刻按紧急事故派单；闻到燃气味先走出门外再打电话。）",
+        "ko": "\"Emergency maintenance - what unit are you in, and what's going on?\"라고 말을 걸어왔을 때의 대답 ('active leak'이나 'gas smell'이라고 말하면 즉시 긴급 출동이 배정돼요. 가스 냄새가 날 때는 바로 밖으로 대피하세요.)"
+      },
+      "meaning": {
+        "en": "Reporting an active water leak or gas smell on the emergency line",
+        "ja": "204号室です、天井から水が漏れてきています。どのくらいで誰か来られますか？",
+        "ne": "युनिट २०४ - मेरो सिलिङबाट पानी चुहिरहेको छ। कोही कति छिटो आउन सक्नुहुन्छ?",
+        "zh": "204房 - 天花板正在往下漏水。请问大概多久能派人过来？",
+        "ko": "204호예요, 천장에서 물이 새고 있어요. 얼마나 빨리 와 주실 수 있나요?"
+      },
+      "scene": "home-repair",
+      "seed": 71,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l59-r-3",
+      "en": "Unit 204 - there's a strong gas smell by the stove, so I'm stepping outside now.",
+      "spokenText": "Unit two-oh-four, there's a strong gas smell by the stove, so I'm stepping outside now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "When someone says \"Emergency maintenance - what unit are you in, and what's going on?\" (Saying 'active leak' or 'gas smell' triggers immediate emergency dispatch; for gas, step outside first without flipping light switches.)",
+        "ja": "「Emergency maintenance - what unit are you in, and what's going on?」と言われたときの返事（'active leak' や 'gas smell' と言うと即時緊急出動の対象になります。ガス臭いときはスイッチに触れずすぐ外へ出ましょう。）",
+        "ne": "\"Emergency maintenance - what unit are you in, and what's going on?\" भन्दा फर्काउने जवाफ ('active leak' वा 'gas smell' भन्दा तुरुन्तै आपतकालीन टोली आउँछ; ग्यास गन्हाउँदा तुरुन्त बाहिर निस्कनुहोस्।)",
+        "zh": "当对方说“Emergency maintenance - what unit are you in, and what's going on?”时的回应（说出 active leak 或 gas smell 会立刻按紧急事故派单；闻到燃气味先走出门外再打电话。）",
+        "ko": "\"Emergency maintenance - what unit are you in, and what's going on?\"라고 말을 걸어왔을 때의 대답 ('active leak'이나 'gas smell'이라고 말하면 즉시 긴급 출동이 배정돼요. 가스 냄새가 날 때는 바로 밖으로 대피하세요.)"
+      },
+      "meaning": {
+        "en": "Reporting an active water leak or gas smell on the emergency line",
+        "ja": "204号室です、コンロのあたりで強いガス臭がするので今外へ出ています。",
+        "ne": "युनिट २०४ - चुलोनेर ग्यासको कडा गन्ध आइरहेको छ, म अहिल्यै बाहिर निस्कँदै छु।",
+        "zh": "204房 - 炉灶旁边有很浓的燃气味，我现在先撤到室外了。",
+        "ko": "204호인데요, 가스레인지 쪽에서 심한 가스 냄새가 나서 지금 밖으로 나가고 있어요."
+      },
+      "scene": "home-repair",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-p-2",
+      "en": "Turn the silver shut-off valve under the sink clockwise all the way.",
+      "spokenText": "Turn the silver shut-off valve under the sink clockwise all the way.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Turning it clockwise now - okay, it slowed down!",
+        "spokenText": "Turning it clockwise now, okay, it slowed down!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "Turning the shut-off valve clockwise during the call - Righty-tighty (clockwise) closes shut-off valves under sinks and behind toilets.",
+        "ja": "電話の指示通りに止水栓を閉めて状況を伝える（シンク下やトイレ裏の止水栓は、時計回り（clockwise）に回すと閉まります。）",
+        "ne": "फोनमा भनेअनुसार सट-अफ भल्भ घुमाएर पानी घटाउँदा (बेसिन वा ट्वाइलेटपछाडिको सट-अफ भल्भ घडीको सुई घुम्ने दिशामा घुमाउँदा बन्द हुन्छ।)",
+        "zh": "按电话指引拧紧止水阀并汇报情况（水槽下方和马桶后面的止水阀都是顺时针（clockwise）拧紧关水。）",
+        "ko": "통화 안내에 따라 지수 밸브 잠그고 상황 전하기 (싱크대 밑이나 변기 뒤 지수 밸브는 시계 방향(clockwise)으로 돌려야 물이 잠겨요.)"
+      },
+      "meaning": {
+        "en": "Turning the shut-off valve clockwise during the call",
+        "ja": "シンク下にある銀色の止水栓を、時計回りに最後まで回してください。",
+        "ne": "बेसिनमुनिको चाँदी रङको सट-अफ भल्भ घडी घुम्ने दिशामा पूरा घुमाउनुस्।",
+        "zh": "把水槽底下那个银色止水阀顺时针拧到底。",
+        "ko": "싱크대 밑 은색 지수 밸브를 시계 방향으로 끝까지 돌리세요."
+      },
+      "scene": "home-repair",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-r-4",
+      "en": "Turning it clockwise now - okay, it slowed down!",
+      "spokenText": "Turning it clockwise now, okay, it slowed down!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "When someone says \"Turn the silver shut-off valve under the sink clockwise all the way.\" (Righty-tighty (clockwise) closes shut-off valves under sinks and behind toilets.)",
+        "ja": "「Turn the silver shut-off valve under the sink clockwise all the way.」と言われたときの返事（シンク下やトイレ裏の止水栓は、時計回り（clockwise）に回すと閉まります。）",
+        "ne": "\"Turn the silver shut-off valve under the sink clockwise all the way.\" भन्दा फर्काउने जवाफ (बेसिन वा ट्वाइलेटपछाडिको सट-अफ भल्भ घडीको सुई घुम्ने दिशामा घुमाउँदा बन्द हुन्छ।)",
+        "zh": "当对方说“Turn the silver shut-off valve under the sink clockwise all the way.”时的回应（水槽下方和马桶后面的止水阀都是顺时针（clockwise）拧紧关水。）",
+        "ko": "\"Turn the silver shut-off valve under the sink clockwise all the way.\"라고 말을 걸어왔을 때의 대답 (싱크대 밑이나 변기 뒤 지수 밸브는 시계 방향(clockwise)으로 돌려야 물이 잠겨요.)"
+      },
+      "meaning": {
+        "en": "Turning the shut-off valve clockwise during the call",
+        "ja": "今時計回りに回しています……あ、水の勢いが弱まりました！",
+        "ne": "घडीको दिशामा घुमाउँदै छु - ल, पानी कम भयो!",
+        "zh": "正在顺时针拧 - 好了，水流小下来了！",
+        "ko": "지금 시계 방향으로 돌리고 있어요. 어, 물줄기가 줄었어요!"
+      },
+      "scene": "home-repair",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-r-5",
+      "en": "I put a bucket under it - our plumber is 20 minutes out?",
+      "spokenText": "I put a bucket under it, our plumber is twenty minutes out?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "When someone says \"Turn the silver shut-off valve under the sink clockwise all the way.\" (Righty-tighty (clockwise) closes shut-off valves under sinks and behind toilets.)",
+        "ja": "「Turn the silver shut-off valve under the sink clockwise all the way.」と言われたときの返事（シンク下やトイレ裏の止水栓は、時計回り（clockwise）に回すと閉まります。）",
+        "ne": "\"Turn the silver shut-off valve under the sink clockwise all the way.\" भन्दा फर्काउने जवाफ (बेसिन वा ट्वाइलेटपछाडिको सट-अफ भल्भ घडीको सुई घुम्ने दिशामा घुमाउँदा बन्द हुन्छ।)",
+        "zh": "当对方说“Turn the silver shut-off valve under the sink clockwise all the way.”时的回应（水槽下方和马桶后面的止水阀都是顺时针（clockwise）拧紧关水。）",
+        "ko": "\"Turn the silver shut-off valve under the sink clockwise all the way.\"라고 말을 걸어왔을 때의 대답 (싱크대 밑이나 변기 뒤 지수 밸브는 시계 방향(clockwise)으로 돌려야 물이 잠겨요.)"
+      },
+      "meaning": {
+        "en": "Turning the shut-off valve clockwise during the call",
+        "ja": "下にバケツを置きました。配管工の方はあと20分ほどで着きますか？",
+        "ne": "मैले मुनि बाल्टिन थापेको छु - प्लम्बर २० मिनेटमा आइपुग्नुहुन्छ?",
+        "zh": "我在下面垫了个水桶 - 修理工大概二十分钟能到吗？",
+        "ko": "밑에 양동이 받쳐 뒀어요. 배관 기사님 20분쯤 뒤에 오시나요?"
+      },
+      "scene": "home-repair",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-p-3-chunk1",
+      "en": "I got locked out of 3B.",
+      "spokenText": "I got locked out of 3B.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "No locksmith needed - we can unlock it for a $50 fee. Wait in the lobby with your photo ID!",
+        "spokenText": "No locksmith needed, we can unlock it for a fifty-dollar fee. Wait in the lobby with your photo I D!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "Getting back inside when locked out - Always ask if building staff have a spare key before paying $150+ for an outside locksmith, and have photo ID ready.",
+        "ja": "締め出されたときにスペアキー・鍵屋・身分証を確認する（外部の鍵屋は高額になりやすいのでまず建物側のスペアキーを確認し、本人確認用の写真付きIDを手元に用意しましょう。）",
+        "ne": "बाहिर थुनिँदा जगेडा साँचो, लकस्मिथ र आइडीबारे सोध्दा (बाहिरको लकस्मिथ महँगो पर्ने हुनाले पहिले बिल्डिङमै जगेडा साँचो सोध्नुस् र फोटो आइडी साथमा राख्नुस्।)",
+        "zh": "被锁门外时询问备用钥匙、锁匠并准备证件（外面叫锁匠通常150美元起，先问楼里工作人员有没有备用钥匙能省一大笔，并准备好证件。）",
+        "ko": "문이 잠겼을 때 여분 열쇠·열쇠 수리공·신분증 확인하기 (외부 열쇠 수리공은 비용이 크니 먼저 관리실 여분 열쇠를 묻고 본인 확인용 신분증을 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Getting back inside when locked out",
+        "ja": "3B号室から締め出されてしまって……スペアキーを持つ方はいますか？それとも鍵屋を呼ぶべきですか？",
+        "ne": "म ३बी बाहिरै थुनिएँ - त्यहाँ कसैसँग जगेडा साँचो छ कि मैले लकस्मिथ बोलाउनुपर्छ?",
+        "zh": "我被锁在3B门外了 - 楼里有备用钥匙吗，还是我得自己叫个锁匠？",
+        "ko": "3B호 문이 잠겨서 못 들어가고 있는데, 여분 열쇠 가진 분이 계신가요, 아니면 열쇠 수리공을 불러야 할까요?"
+      },
+      "scene": "home-repair",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-p-3-chunk2",
+      "en": "Does anyone have a spare key.",
+      "spokenText": "Does anyone have a spare key.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "Getting back inside when locked out - Always ask if building staff have a spare key before paying $150+ for an outside locksmith, and have photo ID ready.",
+        "ja": "締め出されたときにスペアキー・鍵屋・身分証を確認する（外部の鍵屋は高額になりやすいのでまず建物側のスペアキーを確認し、本人確認用の写真付きIDを手元に用意しましょう。）",
+        "ne": "बाहिर थुनिँदा जगेडा साँचो, लकस्मिथ र आइडीबारे सोध्दा (बाहिरको लकस्मिथ महँगो पर्ने हुनाले पहिले बिल्डिङमै जगेडा साँचो सोध्नुस् र फोटो आइडी साथमा राख्नुस्।)",
+        "zh": "被锁门外时询问备用钥匙、锁匠并准备证件（外面叫锁匠通常150美元起，先问楼里工作人员有没有备用钥匙能省一大笔，并准备好证件。）",
+        "ko": "문이 잠겼을 때 여분 열쇠·열쇠 수리공·신분증 확인하기 (외부 열쇠 수리공은 비용이 크니 먼저 관리실 여분 열쇠를 묻고 본인 확인용 신분증을 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Getting back inside when locked out",
+        "ja": "3B号室から締め出されてしまって……スペアキーを持つ方はいますか？それとも鍵屋を呼ぶべきですか？",
+        "ne": "म ३बी बाहिरै थुनिएँ - त्यहाँ कसैसँग जगेडा साँचो छ कि मैले लकस्मिथ बोलाउनुपर्छ?",
+        "zh": "我被锁在3B门外了 - 楼里有备用钥匙吗，还是我得自己叫个锁匠？",
+        "ko": "3B호 문이 잠겨서 못 들어가고 있는데, 여분 열쇠 가진 분이 계신가요, 아니면 열쇠 수리공을 불러야 할까요?"
+      },
+      "scene": "home-repair",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-p-3-chunk3",
+      "en": "Or should I call a locksmith?",
+      "spokenText": "Or should I call a locksmith?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "Getting back inside when locked out - Always ask if building staff have a spare key before paying $150+ for an outside locksmith, and have photo ID ready.",
+        "ja": "締め出されたときにスペアキー・鍵屋・身分証を確認する（外部の鍵屋は高額になりやすいのでまず建物側のスペアキーを確認し、本人確認用の写真付きIDを手元に用意しましょう。）",
+        "ne": "बाहिर थुनिँदा जगेडा साँचो, लकस्मिथ र आइडीबारे सोध्दा (बाहिरको लकस्मिथ महँगो पर्ने हुनाले पहिले बिल्डिङमै जगेडा साँचो सोध्नुस् र फोटो आइडी साथमा राख्नुस्।)",
+        "zh": "被锁门外时询问备用钥匙、锁匠并准备证件（外面叫锁匠通常150美元起，先问楼里工作人员有没有备用钥匙能省一大笔，并准备好证件。）",
+        "ko": "문이 잠겼을 때 여분 열쇠·열쇠 수리공·신분증 확인하기 (외부 열쇠 수리공은 비용이 크니 먼저 관리실 여분 열쇠를 묻고 본인 확인용 신분증을 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Getting back inside when locked out",
+        "ja": "3B号室から締め出されてしまって……スペアキーを持つ方はいますか？それとも鍵屋を呼ぶべきですか？",
+        "ne": "म ३बी बाहिरै थुनिएँ - त्यहाँ कसैसँग जगेडा साँचो छ कि मैले लकस्मिथ बोलाउनुपर्छ?",
+        "zh": "我被锁在3B门外了 - 楼里有备用钥匙吗，还是我得自己叫个锁匠？",
+        "ko": "3B호 문이 잠겨서 못 들어가고 있는데, 여분 열쇠 가진 분이 계신가요, 아니면 열쇠 수리공을 불러야 할까요?"
+      },
+      "scene": "home-repair",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-p-4-chunk1",
+      "en": "Totally fine on the lockout fee.",
+      "spokenText": "Totally fine on the lockout fee.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "No locksmith needed - we can unlock it for a $50 fee. Wait in the lobby with your photo ID!",
+        "spokenText": "No locksmith needed, we can unlock it for a fifty-dollar fee. Wait in the lobby with your photo I D!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "Getting back inside when locked out - Always ask if building staff have a spare key before paying $150+ for an outside locksmith, and have photo ID ready.",
+        "ja": "締め出されたときにスペアキー・鍵屋・身分証を確認する（外部の鍵屋は高額になりやすいのでまず建物側のスペアキーを確認し、本人確認用の写真付きIDを手元に用意しましょう。）",
+        "ne": "बाहिर थुनिँदा जगेडा साँचो, लकस्मिथ र आइडीबारे सोध्दा (बाहिरको लकस्मिथ महँगो पर्ने हुनाले पहिले बिल्डिङमै जगेडा साँचो सोध्नुस् र फोटो आइडी साथमा राख्नुस्।)",
+        "zh": "被锁门外时询问备用钥匙、锁匠并准备证件（外面叫锁匠通常150美元起，先问楼里工作人员有没有备用钥匙能省一大笔，并准备好证件。）",
+        "ko": "문이 잠겼을 때 여분 열쇠·열쇠 수리공·신분증 확인하기 (외부 열쇠 수리공은 비용이 크니 먼저 관리실 여분 열쇠를 묻고 본인 확인용 신분증을 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Getting back inside when locked out",
+        "ja": "開錠手数料は大丈夫です、IDを持ってロビーで待っています。ありがとうございます！",
+        "ne": "लकआउट शुल्क ठीकै छ - म मेरो आइडी लिएर लबीमा छु, धन्यवाद!",
+        "zh": "开锁费没问题 - 我带着身份证件在大堂等，谢谢！",
+        "ko": "개문 수수료 괜찮아요, 신분증 가지고 로비에 내려와 있어요. 감사합니다!"
+      },
+      "scene": "home-repair",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-p-4-chunk2",
+      "en": "I'm in the lobby with my ID, thank you!",
+      "spokenText": "I'm in the lobby with my ID, thank you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "Getting back inside when locked out - Always ask if building staff have a spare key before paying $150+ for an outside locksmith, and have photo ID ready.",
+        "ja": "締め出されたときにスペアキー・鍵屋・身分証を確認する（外部の鍵屋は高額になりやすいのでまず建物側のスペアキーを確認し、本人確認用の写真付きIDを手元に用意しましょう。）",
+        "ne": "बाहिर थुनिँदा जगेडा साँचो, लकस्मिथ र आइडीबारे सोध्दा (बाहिरको लकस्मिथ महँगो पर्ने हुनाले पहिले बिल्डिङमै जगेडा साँचो सोध्नुस् र फोटो आइडी साथमा राख्नुस्।)",
+        "zh": "被锁门外时询问备用钥匙、锁匠并准备证件（外面叫锁匠通常150美元起，先问楼里工作人员有没有备用钥匙能省一大笔，并准备好证件。）",
+        "ko": "문이 잠겼을 때 여분 열쇠·열쇠 수리공·신분증 확인하기 (외부 열쇠 수리공은 비용이 크니 먼저 관리실 여분 열쇠를 묻고 본인 확인용 신분증을 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Getting back inside when locked out",
+        "ja": "開錠手数料は大丈夫です、IDを持ってロビーで待っています。ありがとうございます！",
+        "ne": "लकआउट शुल्क ठीकै छ - म मेरो आइडी लिएर लबीमा छु, धन्यवाद!",
+        "zh": "开锁费没问题 - 我带着身份证件在大堂等，谢谢！",
+        "ko": "개문 수수료 괜찮아요, 신분증 가지고 로비에 내려와 있어요. 감사합니다!"
+      },
+      "scene": "home-repair",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-r-6-chunk1",
+      "en": "No locksmith needed - we can unlock it for a $50 fee.",
+      "spokenText": "No locksmith needed, we can unlock it for a $50 fee.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "When someone says \"I got locked out of 3B - does anyone have a spare key, or should I call a locksmith?\" (Always ask if building staff have a spare key before paying $150+ for an outside locksmith, and have photo ID ready.)",
+        "ja": "「I got locked out of 3B - does anyone have a spare key, or should I call a locksmith?」と言われたときの返事（外部の鍵屋は高額になりやすいのでまず建物側のスペアキーを確認し、本人確認用の写真付きIDを手元に用意しましょう。）",
+        "ne": "\"I got locked out of 3B - does anyone have a spare key, or should I call a locksmith?\" भन्दा फर्काउने जवाफ (बाहिरको लकस्मिथ महँगो पर्ने हुनाले पहिले बिल्डिङमै जगेडा साँचो सोध्नुस् र फोटो आइडी साथमा राख्नुस्।)",
+        "zh": "当对方说“I got locked out of 3B - does anyone have a spare key, or should I call a locksmith?”时的回应（外面叫锁匠通常150美元起，先问楼里工作人员有没有备用钥匙能省一大笔，并准备好证件。）",
+        "ko": "\"I got locked out of 3B - does anyone have a spare key, or should I call a locksmith?\"라고 말을 걸어왔을 때의 대답 (외부 열쇠 수리공은 비용이 크니 먼저 관리실 여분 열쇠를 묻고 본인 확인용 신분증을 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Getting back inside when locked out",
+        "ja": "鍵屋は呼ばなくて大丈夫ですよ、50ドルの手数料で開けられます。写真付きIDを持ってロビーでお待ちください！",
+        "ne": "लकस्मिथ पर्दैन - ५० डलर शुल्कमा हामी खोलिदिन्छौँ। फोटो भएको आइडी लिएर लबीमा बस्नुस् है!",
+        "zh": "不用叫锁匠 - 我们收50美元就能帮您开锁。拿好带照片的证件在大堂等！",
+        "ko": "열쇠 수리공 안 부르셔도 돼요, 50달러 수수료로 열어 드릴게요. 신분증 들고 로비에서 기다려 주세요!"
+      },
+      "scene": "home-repair",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-r-6-chunk2",
+      "en": "Wait in the lobby with your photo ID!",
+      "spokenText": "Wait in the lobby with your photo ID!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Leaks, Gas & Lockouts",
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
+      },
+      "contextCue": {
+        "en": "When someone says \"I got locked out of 3B - does anyone have a spare key, or should I call a locksmith?\" (Always ask if building staff have a spare key before paying $150+ for an outside locksmith, and have photo ID ready.)",
+        "ja": "「I got locked out of 3B - does anyone have a spare key, or should I call a locksmith?」と言われたときの返事（外部の鍵屋は高額になりやすいのでまず建物側のスペアキーを確認し、本人確認用の写真付きIDを手元に用意しましょう。）",
+        "ne": "\"I got locked out of 3B - does anyone have a spare key, or should I call a locksmith?\" भन्दा फर्काउने जवाफ (बाहिरको लकस्मिथ महँगो पर्ने हुनाले पहिले बिल्डिङमै जगेडा साँचो सोध्नुस् र फोटो आइडी साथमा राख्नुस्।)",
+        "zh": "当对方说“I got locked out of 3B - does anyone have a spare key, or should I call a locksmith?”时的回应（外面叫锁匠通常150美元起，先问楼里工作人员有没有备用钥匙能省一大笔，并准备好证件。）",
+        "ko": "\"I got locked out of 3B - does anyone have a spare key, or should I call a locksmith?\"라고 말을 걸어왔을 때의 대답 (외부 열쇠 수리공은 비용이 크니 먼저 관리실 여분 열쇠를 묻고 본인 확인용 신분증을 챙기세요.)"
+      },
+      "meaning": {
+        "en": "Getting back inside when locked out",
+        "ja": "鍵屋は呼ばなくて大丈夫ですよ、50ドルの手数料で開けられます。写真付きIDを持ってロビーでお待ちください！",
+        "ne": "लकस्मिथ पर्दैन - ५० डलर शुल्कमा हामी खोलिदिन्छौँ। फोटो भएको आइडी लिएर लबीमा बस्नुस् है!",
+        "zh": "不用叫锁匠 - 我们收50美元就能帮您开锁。拿好带照片的证件在大堂等！",
+        "ko": "열쇠 수리공 안 부르셔도 돼요, 50달러 수수료로 열어 드릴게요. 신분증 들고 로비에서 기다려 주세요!"
+      },
+      "scene": "home-repair",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-p-5",
+      "en": "Sending written notice we won't renew - our last day is August 31st.",
+      "spokenText": "Sending written notice we won't renew, our last day is August thirty-first.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Thanks for the written notice! Just make sure to do a deep clean before key drop.",
+        "spokenText": "Thanks for the written notice! Just make sure to do a deep clean before key drop."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "Sending formal written move-out notice on time - Stating 'written notice' plus your exact move-out date prevents automatic renewal or steep month-to-month fees.",
+        "ja": "期限に合わせて書面（メール）で退去日を通知する（口頭の相談では無効になりやすいため、「書面での通知」と最終日を明記して自動更新を防ぎましょう。）",
+        "ne": "समयमै लिखित रूपमा घर छोड्ने सूचना पठाउँदा (मौखिक कुराले काम नगर्ने हुँदा 'written notice' र छोड्ने पक्का मिति लेखेर पठाउनुपर्छ।)",
+        "zh": "按期发送写明退租日期的书面通知（一定要写明“written notice”和具体退房日期，才能避免租约自动续期或按高价月租扣费。）",
+        "ko": "기한에 맞춰 공식 서면 퇴거 통보 보내기 (말로만 하는 것은 효력이 없는 경우가 많아 '서면 통보'와 정확한 퇴거일을 이메일로 남기는 게 필수예요.)"
+      },
+      "meaning": {
+        "en": "Sending formal written move-out notice on time",
+        "ja": "契約を更新しない旨を書面でお知らせします。最終入居日は8月31日です。",
+        "ne": "हामी नवीकरण गर्दैनौँ भनी लिखित सूचना पठाउँदै छौँ - अन्तिम दिन अगस्ट ३१ हो।",
+        "zh": "特此发送不续租书面通知 - 我们的最后居住日是8月31日。",
+        "ko": "계약 연장하지 않겠다고 서면 통보 드립니다. 마지막 날은 8월 31일이에요."
+      },
+      "scene": "home-repair",
+      "seed": 83,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l59-p-6",
+      "en": "Got it - I'll email over our written notice today.",
+      "spokenText": "Got it, I'll email over our written notice today.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Thanks for the written notice! Just make sure to do a deep clean before key drop.",
+        "spokenText": "Thanks for the written notice! Just make sure to do a deep clean before key drop."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "Sending formal written move-out notice on time - Stating 'written notice' plus your exact move-out date prevents automatic renewal or steep month-to-month fees.",
+        "ja": "期限に合わせて書面（メール）で退去日を通知する（口頭の相談では無効になりやすいため、「書面での通知」と最終日を明記して自動更新を防ぎましょう。）",
+        "ne": "समयमै लिखित रूपमा घर छोड्ने सूचना पठाउँदा (मौखिक कुराले काम नगर्ने हुँदा 'written notice' र छोड्ने पक्का मिति लेखेर पठाउनुपर्छ।)",
+        "zh": "按期发送写明退租日期的书面通知（一定要写明“written notice”和具体退房日期，才能避免租约自动续期或按高价月租扣费。）",
+        "ko": "기한에 맞춰 공식 서면 퇴거 통보 보내기 (말로만 하는 것은 효력이 없는 경우가 많아 '서면 통보'와 정확한 퇴거일을 이메일로 남기는 게 필수예요.)"
+      },
+      "meaning": {
+        "en": "Sending formal written move-out notice on time",
+        "ja": "承知しました、本日中に書面での退去通知をメールでお送りします。",
+        "ne": "बुझें - म आजै हाम्रो लिखित सूचना इमेल गरिदिन्छु।",
+        "zh": "明白了 - 我今天就把正式书面通知发邮件过去。",
+        "ko": "알겠습니다. 오늘 바로 서면 통보 이메일 보낼게요."
+      },
+      "scene": "home-repair",
+      "seed": 84,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l59-r-7-chunk1",
+      "en": "Thanks for the written notice!",
+      "spokenText": "Thanks for the written notice!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sending written notice we won't renew - our last day is August 31st.\" (Stating 'written notice' plus your exact move-out date prevents automatic renewal or steep month-to-month fees.)",
+        "ja": "「Sending written notice we won't renew - our last day is August 31st.」と言われたときの返事（口頭の相談では無効になりやすいため、「書面での通知」と最終日を明記して自動更新を防ぎましょう。）",
+        "ne": "\"Sending written notice we won't renew - our last day is August 31st.\" भन्दा फर्काउने जवाफ (मौखिक कुराले काम नगर्ने हुँदा 'written notice' र छोड्ने पक्का मिति लेखेर पठाउनुपर्छ।)",
+        "zh": "当对方说“Sending written notice we won't renew - our last day is August 31st.”时的回应（一定要写明“written notice”和具体退房日期，才能避免租约自动续期或按高价月租扣费。）",
+        "ko": "\"Sending written notice we won't renew - our last day is August 31st.\"라고 말을 걸어왔을 때의 대답 (말로만 하는 것은 효력이 없는 경우가 많아 '서면 통보'와 정확한 퇴거일을 이메일로 남기는 게 필수예요.)"
+      },
+      "meaning": {
+        "en": "Sending formal written move-out notice on time",
+        "ja": "書面通知ありがとうございます！鍵の返却前にしっかり掃除（ディープクリーン）をお願いしますね。",
+        "ne": "लिखित सूचनाको लागि धन्यवाद! साँचो बुझाउनुअघि राम्ररी गहिरो सरसफाइ गर्न नबिर्सनुहोला।",
+        "zh": "收到书面通知！交钥匙前记得做一下深度清洁就行。",
+        "ko": "서면 통보 감사합니다! 열쇠 반납 전에 대청소만 꼼꼼히 부탁드릴게요."
+      },
+      "scene": "home-repair",
+      "seed": 85,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l59-r-7-chunk2",
+      "en": "Just make sure to do a deep clean before key drop.",
+      "spokenText": "Just make sure to do a deep clean before key drop.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sending written notice we won't renew - our last day is August 31st.\" (Stating 'written notice' plus your exact move-out date prevents automatic renewal or steep month-to-month fees.)",
+        "ja": "「Sending written notice we won't renew - our last day is August 31st.」と言われたときの返事（口頭の相談では無効になりやすいため、「書面での通知」と最終日を明記して自動更新を防ぎましょう。）",
+        "ne": "\"Sending written notice we won't renew - our last day is August 31st.\" भन्दा फर्काउने जवाफ (मौखिक कुराले काम नगर्ने हुँदा 'written notice' र छोड्ने पक्का मिति लेखेर पठाउनुपर्छ।)",
+        "zh": "当对方说“Sending written notice we won't renew - our last day is August 31st.”时的回应（一定要写明“written notice”和具体退房日期，才能避免租约自动续期或按高价月租扣费。）",
+        "ko": "\"Sending written notice we won't renew - our last day is August 31st.\"라고 말을 걸어왔을 때의 대답 (말로만 하는 것은 효력이 없는 경우가 많아 '서면 통보'와 정확한 퇴거일을 이메일로 남기는 게 필수예요.)"
+      },
+      "meaning": {
+        "en": "Sending formal written move-out notice on time",
+        "ja": "書面通知ありがとうございます！鍵の返却前にしっかり掃除（ディープクリーン）をお願いしますね。",
+        "ne": "लिखित सूचनाको लागि धन्यवाद! साँचो बुझाउनुअघि राम्ररी गहिरो सरसफाइ गर्न नबिर्सनुहोला।",
+        "zh": "收到书面通知！交钥匙前记得做一下深度清洁就行。",
+        "ko": "서면 통보 감사합니다! 열쇠 반납 전에 대청소만 꼼꼼히 부탁드릴게요."
+      },
+      "scene": "home-repair",
+      "seed": 86,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l59-p-7-chunk1",
+      "en": "We finished the deep clean.",
+      "spokenText": "We finished the deep clean.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course! Kitchen looks spotless, just two tiny marks in the hall.",
+        "spokenText": "Of course! Kitchen looks spotless, just two tiny marks in the hall."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "Requesting a final walkthrough & defending normal wear and tear - An in-person final walkthrough paired with Day-1 move-in photos stops surprise cleaning or scuff charges.",
+        "ja": "退去前の立ち会い確認を頼み、通常損耗を丁寧に伝える（立ち会い確認と入居初日の写真があれば、退去後の思わぬクリーニング代や修理代の請求を防げます。）",
+        "ne": "अन्तिम जाँच माग्दा र सामान्य घिसाइ प्रस्ट्याउँदा (सँगै बसेर अन्तिम जाँच गर्दा र पहिलो दिनका फोटो देखाउँदा पछि अनपेक्षित बिल आउँदैन।)",
+        "zh": "预约退房终检并礼貌指出正常居住损耗（当面终检加上入住首日照片存档，能避免搬走后莫名其妙被扣清洁费或维修费。）",
+        "ko": "최종 점검 요청하고 자연 마모 차분히 설명하기 (대면 최종 점검과 입주 첫날 사진을 함께 챙기면 퇴거 후 예상치 못한 청소비·수리비 청구를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting a final walkthrough & defending normal wear and tear",
+        "ja": "掃除が終わりました！鍵をお返しする前に、一緒にサッと最終確認をしていただけますか？",
+        "ne": "सरसफाइ सकियो - साँचो बुझाउनुअघि के हामी सँगै एकसरो अन्तिम जाँच गर्न सक्छौँ?",
+        "zh": "深度清洁做完了 - 交钥匙前咱们能一起快速做个退房终检吗？",
+        "ko": "대청소 다 마쳤어요! 열쇠 반납하기 전에 같이 짧게 최종 점검 해 볼 수 있을까요?"
+      },
+      "scene": "home-repair",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-p-7-chunk2",
+      "en": "Could we do a quick final walkthrough before I hand back the keys?",
+      "spokenText": "Could we do a quick final walkthrough before I hand back the keys?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "Requesting a final walkthrough & defending normal wear and tear - An in-person final walkthrough paired with Day-1 move-in photos stops surprise cleaning or scuff charges.",
+        "ja": "退去前の立ち会い確認を頼み、通常損耗を丁寧に伝える（立ち会い確認と入居初日の写真があれば、退去後の思わぬクリーニング代や修理代の請求を防げます。）",
+        "ne": "अन्तिम जाँच माग्दा र सामान्य घिसाइ प्रस्ट्याउँदा (सँगै बसेर अन्तिम जाँच गर्दा र पहिलो दिनका फोटो देखाउँदा पछि अनपेक्षित बिल आउँदैन।)",
+        "zh": "预约退房终检并礼貌指出正常居住损耗（当面终检加上入住首日照片存档，能避免搬走后莫名其妙被扣清洁费或维修费。）",
+        "ko": "최종 점검 요청하고 자연 마모 차분히 설명하기 (대면 최종 점검과 입주 첫날 사진을 함께 챙기면 퇴거 후 예상치 못한 청소비·수리비 청구를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting a final walkthrough & defending normal wear and tear",
+        "ja": "掃除が終わりました！鍵をお返しする前に、一緒にサッと最終確認をしていただけますか？",
+        "ne": "सरसफाइ सकियो - साँचो बुझाउनुअघि के हामी सँगै एकसरो अन्तिम जाँच गर्न सक्छौँ?",
+        "zh": "深度清洁做完了 - 交钥匙前咱们能一起快速做个退房终检吗？",
+        "ko": "대청소 다 마쳤어요! 열쇠 반납하기 전에 같이 짧게 최종 점검 해 볼 수 있을까요?"
+      },
+      "scene": "home-repair",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-p-8-chunk1",
+      "en": "Those light scuffs were just normal wear and tear.",
+      "spokenText": "Those light scuffs were just normal wear and tear.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course! Kitchen looks spotless, just two tiny marks in the hall.",
+        "spokenText": "Of course! Kitchen looks spotless, just two tiny marks in the hall."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "Requesting a final walkthrough & defending normal wear and tear - An in-person final walkthrough paired with Day-1 move-in photos stops surprise cleaning or scuff charges.",
+        "ja": "退去前の立ち会い確認を頼み、通常損耗を丁寧に伝える（立ち会い確認と入居初日の写真があれば、退去後の思わぬクリーニング代や修理代の請求を防げます。）",
+        "ne": "अन्तिम जाँच माग्दा र सामान्य घिसाइ प्रस्ट्याउँदा (सँगै बसेर अन्तिम जाँच गर्दा र पहिलो दिनका फोटो देखाउँदा पछि अनपेक्षित बिल आउँदैन।)",
+        "zh": "预约退房终检并礼貌指出正常居住损耗（当面终检加上入住首日照片存档，能避免搬走后莫名其妙被扣清洁费或维修费。）",
+        "ko": "최종 점검 요청하고 자연 마모 차분히 설명하기 (대면 최종 점검과 입주 첫날 사진을 함께 챙기면 퇴거 후 예상치 못한 청소비·수리비 청구를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting a final walkthrough & defending normal wear and tear",
+        "ja": "その軽い擦れ跡は通常損耗の範囲ですし、こちらが入居初日に撮った写真です。",
+        "ne": "ती हल्का दाग त सामान्य घिसाइ मात्र हुन् - सन्दर्भका लागि सर्दाका फोटोहरू यहाँ छन्।",
+        "zh": "那些浅擦痕只是正常使用损耗 - 这里有我们入住首日拍的照片供参考。",
+        "ko": "그 가벼운 스침 자국은 일상적인 자연 마모고요, 참고하실 입주 첫날 사진도 여기 있어요."
+      },
+      "scene": "home-repair",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-p-8-chunk2",
+      "en": "Here are our move-in photos for reference.",
+      "spokenText": "Here are our move-in photos for reference.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "Requesting a final walkthrough & defending normal wear and tear - An in-person final walkthrough paired with Day-1 move-in photos stops surprise cleaning or scuff charges.",
+        "ja": "退去前の立ち会い確認を頼み、通常損耗を丁寧に伝える（立ち会い確認と入居初日の写真があれば、退去後の思わぬクリーニング代や修理代の請求を防げます。）",
+        "ne": "अन्तिम जाँच माग्दा र सामान्य घिसाइ प्रस्ट्याउँदा (सँगै बसेर अन्तिम जाँच गर्दा र पहिलो दिनका फोटो देखाउँदा पछि अनपेक्षित बिल आउँदैन।)",
+        "zh": "预约退房终检并礼貌指出正常居住损耗（当面终检加上入住首日照片存档，能避免搬走后莫名其妙被扣清洁费或维修费。）",
+        "ko": "최종 점검 요청하고 자연 마모 차분히 설명하기 (대면 최종 점검과 입주 첫날 사진을 함께 챙기면 퇴거 후 예상치 못한 청소비·수리비 청구를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting a final walkthrough & defending normal wear and tear",
+        "ja": "その軽い擦れ跡は通常損耗の範囲ですし、こちらが入居初日に撮った写真です。",
+        "ne": "ती हल्का दाग त सामान्य घिसाइ मात्र हुन् - सन्दर्भका लागि सर्दाका फोटोहरू यहाँ छन्।",
+        "zh": "那些浅擦痕只是正常使用损耗 - 这里有我们入住首日拍的照片供参考。",
+        "ko": "그 가벼운 스침 자국은 일상적인 자연 마모고요, 참고하실 입주 첫날 사진도 여기 있어요."
+      },
+      "scene": "home-repair",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-r-8",
+      "en": "Of course! Kitchen looks spotless, just two tiny marks in the hall.",
+      "spokenText": "Of course! Kitchen looks spotless, just two tiny marks in the hall.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "When someone says \"We finished the deep clean - could we do a quick final walkthrough before I hand back the keys?\" (An in-person final walkthrough paired with Day-1 move-in photos stops surprise cleaning or scuff charges.)",
+        "ja": "「We finished the deep clean - could we do a quick final walkthrough before I hand back the keys?」と言われたときの返事（立ち会い確認と入居初日の写真があれば、退去後の思わぬクリーニング代や修理代の請求を防げます。）",
+        "ne": "\"We finished the deep clean - could we do a quick final walkthrough before I hand back the keys?\" भन्दा फर्काउने जवाफ (सँगै बसेर अन्तिम जाँच गर्दा र पहिलो दिनका फोटो देखाउँदा पछि अनपेक्षित बिल आउँदैन।)",
+        "zh": "当对方说“We finished the deep clean - could we do a quick final walkthrough before I hand back the keys?”时的回应（当面终检加上入住首日照片存档，能避免搬走后莫名其妙被扣清洁费或维修费。）",
+        "ko": "\"We finished the deep clean - could we do a quick final walkthrough before I hand back the keys?\"라고 말을 걸어왔을 때의 대답 (대면 최종 점검과 입주 첫날 사진을 함께 챙기면 퇴거 후 예상치 못한 청소비·수리비 청구를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting a final walkthrough & defending normal wear and tear",
+        "ja": "もちろんです！キッチンはピカピカですね、廊下に小さな跡が2つあるくらいかな。",
+        "ne": "भइहाल्छ नि! भान्सा त टिलिक्कै रहेछ, खाली प्यासेजमा दुइटा साना दाग देखिए।",
+        "zh": "当然！厨房一尘不染，就是走廊有两处很小的小印子。",
+        "ko": "물론이죠! 주방은 정말 깨끗하고, 복도에 아주 작은 자국 두 개만 보이네요."
+      },
+      "scene": "home-repair",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-r-9",
+      "en": "Totally fair, those count as normal wear and tear - no deductions!",
+      "spokenText": "Totally fair, those count as normal wear and tear, no deductions!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "When someone says \"We finished the deep clean - could we do a quick final walkthrough before I hand back the keys?\" (An in-person final walkthrough paired with Day-1 move-in photos stops surprise cleaning or scuff charges.)",
+        "ja": "「We finished the deep clean - could we do a quick final walkthrough before I hand back the keys?」と言われたときの返事（立ち会い確認と入居初日の写真があれば、退去後の思わぬクリーニング代や修理代の請求を防げます。）",
+        "ne": "\"We finished the deep clean - could we do a quick final walkthrough before I hand back the keys?\" भन्दा फर्काउने जवाफ (सँगै बसेर अन्तिम जाँच गर्दा र पहिलो दिनका फोटो देखाउँदा पछि अनपेक्षित बिल आउँदैन।)",
+        "zh": "当对方说“We finished the deep clean - could we do a quick final walkthrough before I hand back the keys?”时的回应（当面终检加上入住首日照片存档，能避免搬走后莫名其妙被扣清洁费或维修费。）",
+        "ko": "\"We finished the deep clean - could we do a quick final walkthrough before I hand back the keys?\"라고 말을 걸어왔을 때의 대답 (대면 최종 점검과 입주 첫날 사진을 함께 챙기면 퇴거 후 예상치 못한 청소비·수리비 청구를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting a final walkthrough & defending normal wear and tear",
+        "ja": "確かにそうですね、通常損耗の範囲内ですので敷金からの差し引きはありません！",
+        "ne": "एकदम ठीक, ती सामान्य घिसाइ नै हुन् - पैसा काटिँदैन!",
+        "zh": "有道理，这属于正常损耗，不会扣钱！",
+        "ko": "맞아요, 그건 자연 마모에 해당하니 공제 없이 진행할게요!"
+      },
+      "scene": "home-repair",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-p-9",
+      "en": "Everything looks super clean - where should we send your security deposit?",
+      "spokenText": "Everything looks super clean, where should we send your security deposit?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Here's my forwarding address - roughly when does the deposit go out?",
+        "spokenText": "Here's my forwarding address, roughly when does the deposit go out?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "Leaving your forwarding address & checking deposit timing - Most states require landlords to return deposits within 14 to 30 days once you share a forwarding address.",
+        "ja": "転居先住所を渡し、敷金の返金時期を確認する（多くの地域では転居先住所を伝えたあと14〜30日以内の返金が義務付けられているため、確認しておくと安心です。）",
+        "ne": "नयाँ ठेगाना दिँदै धरौटी फिर्ता आउने समय सोध्दा (नयाँ ठेगाना दिएपछि प्रायः १४ देखि ३० दिनभित्र धरौटी फिर्ता गर्नुपर्ने नियम हुन्छ।)",
+        "zh": "留下新收件地址并确认押金支票寄出时间（留下新收件地址后，多数地区规定房东须在14至30天内寄还押金。）",
+        "ko": "새 주소 전달하고 보증금 반환 시기 확인하기 (새 주소를 전달하면 보통 14~30일 이내에 보증금을 돌려주도록 정해진 곳이 많아요.)"
+      },
+      "meaning": {
+        "en": "Leaving your forwarding address & checking deposit timing",
+        "ja": "お部屋すごくきれいですね！敷金はどちらへお送りしましょうか？",
+        "ne": "सबै एकदम सफा रहेछ - तपाईंको धरौटी कुन ठेगानामा पठाइदिऊँ?",
+        "zh": "屋里打扫得特别干净 - 押金支票寄到您的哪个地址？",
+        "ko": "집 상태가 아주 깨끗하네요! 보증금은 어디로 보내 드릴까요?"
+      },
+      "scene": "home-repair",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-r-10",
+      "en": "Here's my forwarding address - roughly when does the deposit go out?",
+      "spokenText": "Here's my forwarding address, roughly when does the deposit go out?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Everything looks super clean - where should we send your security deposit?\" (Most states require landlords to return deposits within 14 to 30 days once you share a forwarding address.)",
+        "ja": "「Everything looks super clean - where should we send your security deposit?」と言われたときの返事（多くの地域では転居先住所を伝えたあと14〜30日以内の返金が義務付けられているため、確認しておくと安心です。）",
+        "ne": "\"Everything looks super clean - where should we send your security deposit?\" भन्दा फर्काउने जवाफ (नयाँ ठेगाना दिएपछि प्रायः १४ देखि ३० दिनभित्र धरौटी फिर्ता गर्नुपर्ने नियम हुन्छ।)",
+        "zh": "当对方说“Everything looks super clean - where should we send your security deposit?”时的回应（留下新收件地址后，多数地区规定房东须在14至30天内寄还押金。）",
+        "ko": "\"Everything looks super clean - where should we send your security deposit?\"라고 말을 걸어왔을 때의 대답 (새 주소를 전달하면 보통 14~30일 이내에 보증금을 돌려주도록 정해진 곳이 많아요.)"
+      },
+      "meaning": {
+        "en": "Leaving your forwarding address & checking deposit timing",
+        "ja": "こちらが転居先の住所です。大体いつ頃の発送になりますか？",
+        "ne": "मेरो नयाँ ठेगाना यहाँ छ - करिब कहिलेतिर पठाइन्छ होला?",
+        "zh": "这是我的新收件地址 - 大概什么时候会寄出？",
+        "ko": "여기 보증금 보내 주실 새 주소예요. 대략 언제쯤 발송되나요?"
+      },
+      "scene": "home-repair",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l59-r-11",
+      "en": "Awesome! Here's my forwarding address.",
+      "spokenText": "Awesome! Here's my forwarding address.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Move-Out & Deposit",
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
+      },
+      "contextCue": {
+        "en": "When someone says \"Everything looks super clean - where should we send your security deposit?\" (Most states require landlords to return deposits within 14 to 30 days once you share a forwarding address.)",
+        "ja": "「Everything looks super clean - where should we send your security deposit?」と言われたときの返事（多くの地域では転居先住所を伝えたあと14〜30日以内の返金が義務付けられているため、確認しておくと安心です。）",
+        "ne": "\"Everything looks super clean - where should we send your security deposit?\" भन्दा फर्काउने जवाफ (नयाँ ठेगाना दिएपछि प्रायः १४ देखि ३० दिनभित्र धरौटी फिर्ता गर्नुपर्ने नियम हुन्छ।)",
+        "zh": "当对方说“Everything looks super clean - where should we send your security deposit?”时的回应（留下新收件地址后，多数地区规定房东须在14至30天内寄还押金。）",
+        "ko": "\"Everything looks super clean - where should we send your security deposit?\"라고 말을 걸어왔을 때의 대답 (새 주소를 전달하면 보통 14~30일 이내에 보증금을 돌려주도록 정해진 곳이 많아요.)"
+      },
+      "meaning": {
+        "en": "Leaving your forwarding address & checking deposit timing",
+        "ja": "よかったです！こちらが新住所です。",
+        "ne": "बढिया! मेरो नयाँ ठेगाना यहाँ छ।",
+        "zh": "太好了！这是我的新地址。",
+        "ko": "좋아요! 여기 제 새 주소예요."
+      },
+      "scene": "home-repair",
+      "seed": 95,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l59-q1",
+      "prompt": {
+        "en": "At 11:30 PM, water starts dripping fast through your bathroom ceiling in Unit 204. You call the emergency line and dispatch asks, \"what unit are you in and what's going on?\" What do you say?",
+        "ja": "夜11時半、204号室のバスルームの天井からポタポタ激しく水が漏れてきました。緊急窓口で「what unit are you in and what's going on?」と聞かれたら何と言いますか？",
+        "ne": "राति ११:३० बजे युनिट २०४ को बाथरुमको सिलिङबाट जोडले पानी चुहिन थाल्यो। आपतकालीन फोनमा \"what unit are you in and what's going on?\" सोध्दा के भन्नुहुन्छ?",
+        "zh": "晚上11点半，你住的204房卫生间天花板突然快速往下滴水。打通紧急专线后对方问：“what unit are you in and what's going on?” 你怎么说？",
+        "ko": "밤 11시 반에 204호 욕실 천장에서 물이 빠르게 떨어지기 시작했어요. 긴급 당직 라인에서 \"what unit are you in and what's going on?\"이라고 물으면 뭐라고 할까요?"
+      },
+      "options": [
+        "I'm in Unit 204 - water is actively leaking through my ceiling.",
+        "Not an emergency at all, just flagging a ceiling scuff.",
+        "Here's my forwarding address for Unit 204.",
+        "Could we do a quick final walkthrough together?"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Giving your unit number immediately and saying \"actively leaking\" triggers urgent dispatch right away.",
+        "ja": "最初に部屋番号を伝え、「actively leaking（今まさに漏れている）」と言うことで、夜間でも即座に緊急スタッフを手配してもらえます。",
+        "ne": "सुरुमै युनिट नम्बर र \"actively leaking\" भन्नाले राति नै तुरुन्तै मिस्त्री पठाउने व्यवस्था हुन्छ।",
+        "zh": "先报房号并强调“actively leaking”（正在漏水），值班台就会立即派紧急水管工上门。",
+        "ko": "호수를 먼저 말하고 \"actively leaking\"이라고 정확히 표현하면 한밤중에도 즉시 긴급 출동이 이루어져요."
+      }
+    },
+    {
+      "id": "l59-q2",
+      "prompt": {
+        "en": "You step into the hallway in slippers to grab takeout, and the door clicks locked behind you without your keys. Before calling a $150 locksmith, what do you ask building management?",
+        "ja": "スリッパのまま廊下に出てデリバリーを受け取った瞬間、鍵を持たずに部屋のドアが閉まってロックされました。150ドルかかる鍵屋を呼ぶ前に、管理側へ何と聞きますか？",
+        "ne": "डेलिभरी लिन स्लिपर लगाएर बाहिर निस्कँदा साँचो भित्रै छुटेर ढोका लक भयो। $१५० पर्ने लकस्मिथ बोलाउनुअघि म्यानेजमेन्टलाई के सोध्नुहुन्छ?",
+        "zh": "你穿着拖鞋出门拿外卖，房门咔哒一声锁上了，钥匙还在屋里。在花150美元叫锁匠之前，先怎么问物业？",
+        "ko": "슬리퍼 차림으로 배달 음식을 받으러 나왔다가 열쇠 없이 문이 잠겨 버렸어요. 150달러짜리 열쇠 수리공을 부르기 전에 관리실에 뭐라고 물어볼까요?"
+      },
+      "options": [
+        "Turn the silver shut-off valve clockwise.",
+        "Your lease requires 60 days' written notice.",
+        "Hey, I accidentally locked myself out of Unit 3B - is anyone on-site with a spare key, or should I call a locksmith?",
+        "Those light scuffs were just normal wear and tear."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Checking whether staff are on-site with a master or spare key is much faster and cheaper than hiring an outside locksmith.",
+        "ja": "建物内にスペアキーを持ったスタッフがいるか（is anyone on-site with a spare key）を先に聞くほうが、外部の鍵屋を呼ぶよりずっと安くて早いです。",
+        "ne": "बाहिरको महँगो मान्छे बोलाउनुभन्दा बिल्डिङमै कोही जगेडा साँचो लिएर बसेको छ कि भनेर सोध्दा सस्तो र छिटो हुन्छ।",
+        "zh": "先问物业现场有没有人拿备用钥匙（on-site with a spare key），通常比叫外部锁匠便宜得多也快得多。",
+        "ko": "현장에 여분 열쇠를 가진 직원이 있는지 먼저 확인하는 것이 외부 열쇠 수리공을 부르는 것보다 훨씬 빠르고 저렴해요."
+      }
+    },
+    {
+      "id": "l59-q3",
+      "prompt": {
+        "en": "Your lease ends August 31st and requires 60 days' advance notice so it doesn't auto-renew. How should you email the leasing office in late June?",
+        "ja": "賃貸契約は8月31日満了で、自動更新を防ぐには60日前の事前通知が必要です。6月下旬に管理オフィスへどんなメールを送りますか？",
+        "ne": "तपाईंको सम्झौता अगस्ट ३१ मा सकिन्छ र अटो-रिन्यु नहुन ६० दिनअगावै खबर गर्नुपर्छ। जुनको अन्त्यतिर अफिसलाई कसरी इमेल लेख्नुहुन्छ?",
+        "zh": "你的租约8月31日到期，按规定需提前60天通知才不会自动续约。6月底你该怎么给物业发邮件？",
+        "ko": "계약 만료일이 8월 31일이고 자동 연장을 막으려면 60일 전 통보가 필수예요. 6월 말에 관리사무소로 어떻게 이메일을 보낼까요?"
+      },
+      "options": [
+        "We might move out sometime in late summer.",
+        "Hi! Just letting you know in writing that we won't be renewing our lease, so our last day will be August 31st.",
+        "Everything looks super clean - where should we send your deposit?",
+        "Totally fine, I'm in the lobby with my ID."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Casual chats don't count under most leases - stating \"in writing\" with your exact final day meets the 30/60-day written notice rule.",
+        "ja": "口頭や曖昧な連絡は無効になることがあるため、「in writing（書面にて）」と最終退去日をはっきりメールに残すのが鉄則です。",
+        "ne": "मौखिक कुरा मान्य नहुने भएकाले \"in writing\" र घर छोड्ने स्पष्ट मिति लेखेर इमेल पठाउनु अनिवार्य हुन्छ।",
+        "zh": "口头随口一提通常不算数，邮件里明确写出“in writing”和具体最后居住日才符合合同要求。",
+        "ko": "구두로 흘리듯 한 말은 인정되지 않는 경우가 많으므로 \"in writing\"과 정확한 마지막 거주일을 이메일로 못 박아 두어야 해요."
+      }
+    },
+    {
+      "id": "l59-q4",
+      "prompt": {
+        "en": "During your move-out inspection, the manager points to two faint shoe marks by the hallway baseboard that were already noted on Day 1. How do you calmly protect your deposit?",
+        "ja": "退去の立ち会い中、管理担当者が廊下の巾木にある薄い靴跡を指摘しましたが、それは入居初日からあった軽い擦れです。落ち着いて敷金を守るには何と言いますか？",
+        "ne": "घर छोड्ने जाँचका बेला म्यानेजरले भित्तामुनिको हल्का दाग देखाए, जुन पहिलो दिनै टिपोट गरिएको थियो। शान्त भएर आफ्नो धरौटी कसरी जोगाउनुहुन्छ?",
+        "zh": "退房检查时，管理员指着走廊踢脚线旁两道浅鞋印，那其实是入住首日就记下的轻微痕迹。怎么平和回应保住押金？",
+        "ko": "퇴거 점검 중 관리 직원이 복도 걸레받이 쪽의 옅은 자국을 짚는데, 첫날에도 기록해 둔 가벼운 흔적이에요. 차분하게 보증금을 지키려면 뭐라고 말할까요?"
+      },
+      "options": [
+        "Fine, keep half of my security deposit.",
+        "Is there a main shut-off valve I should turn?",
+        "Should I call a locksmith right now?",
+        "Those light scuffs were just normal wear and tear - here are our move-in photos for reference."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Landlords cannot legally deduct for \"normal wear and tear,\" and showing your Day-1 move-in photos settles the question instantly.",
+        "ja": "大家さんは「normal wear and tear（通常損耗）」を敷金から差し引けません。初日の写真を見せればその場で納得してもらえます。",
+        "ne": "घरधनीले \"normal wear and tear\" को पैसा काट्न पाउँदैनन्, अनि सुरुको दिनको फोटो देखाउनेबित्तिकै कुरा मिलिहाल्छ।",
+        "zh": "法律不允许房东扣除“normal wear and tear”（正常损耗）费用，再拿出入住首日照片立马就能说清。",
+        "ko": "집주인은 \"normal wear and tear\"(자연 마모)에 대해 공제할 수 없고, 입주 첫날 사진까지 보여 주면 그 자리에서 깔끔하게 정리돼요."
+      }
+    },
+    {
+      "id": "l59-q5",
+      "prompt": {
+        "en": "After inspecting your clean apartment, the manager asks, \"Everything looks super clean - where should we send your security deposit?\" How do you give your info and check the timeline?",
+        "ja": "きれいになった部屋を確認した担当者から「Everything looks super clean - where should we send your security deposit?」と聞かれました。新住所を渡しつつ返金時期を聞くには何と言いますか？",
+        "ne": "सफा कोठा हेरेपछि म्यानेजरले \"Everything looks super clean - where should we send your security deposit?\" सोधे। नयाँ ठेगाना दिँदै पैसा कहिले आउँछ भनी कसरी सोध्नुहुन्छ?",
+        "zh": "检查完打扫干净的空房后，管理员问：“Everything looks super clean - where should we send your security deposit?” 你怎么递上新地址并确认退还时间？",
+        "ko": "깨끗하게 비운 집을 확인한 직원이 \"Everything looks super clean - where should we send your security deposit?\"라고 물어요. 새 주소를 건네며 반환 시점도 함께 물어보려면요?"
+      },
+      "options": [
+        "Water is actively leaking through my ceiling.",
+        "Turning it clockwise now - okay, it slowed down!",
+        "Here's my forwarding address for the security deposit - roughly when does that go out?",
+        "Send cash to this old apartment mailbox."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Giving your \"forwarding address\" and asking \"roughly when does that go out?\" ensures your deposit check arrives at your new home on schedule.",
+        "ja": "「forwarding address（転居先住所）」を渡して「roughly when does that go out?（大体いつ頃発送ですか？）」と聞いておけば、敷金の小切手を確実に受け取れます。",
+        "ne": "\"forwarding address\" दिएर \"roughly when does that go out?\" सोध्दा धरौटीको चेक समयमै नयाँ घरमा आइपुग्छ।",
+        "zh": "提供“forwarding address”（新收件地址）并顺口问清寄出时间，能确保押金支票按时寄到新家。",
+        "ko": "\"forwarding address\"(이사 가는 새 주소)를 전달하며 발송 시점을 물어보면 보증금 수표를 제때 안전하게 받아 볼 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 58,
+    "title": "Landlord Maintenance Requests & Repair Techs",
+    "localizedTitle": {
+      "en": "Landlord Maintenance Requests & Repair Techs",
+      "ja": "管理会社への修理依頼とメンテナンス対応",
+      "ne": "घर मर्मतको निवेदन र प्राविधिकसँगको कुराकानी",
+      "zh": "提交公寓报修单与接待维修师傅",
+      "ko": "아파트 수리 요청과 방문 기사 응대하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 60,
+    "title": "Asking & Giving Everyday Directions",
+    "localizedTitle": {
+      "en": "Asking & Giving Everyday Directions",
+      "ja": "日常の道案内・道を聞く表現",
+      "ne": "दैनिक बाटो सोध्ने र बताउने तरिका",
+      "zh": "日常问路与指路",
+      "ko": "일상에서 길 묻고 알려주기"
+    }
+  }
+}

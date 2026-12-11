@@ -1,0 +1,2974 @@
+{
+  "lessonNumber": 47,
+  "slug": "bars-happy-hour-and-tabs",
+  "title": "Bars, Happy Hour & Tabs",
+  "localizedTitle": {
+    "en": "Bars, Happy Hour & Tabs",
+    "ja": "バー・ハッピーアワー・ツケ払い（タブ）",
+    "ne": "बार, ह्याप्पी आवर र ट्याब चलाउने तरिका",
+    "zh": "酒吧、欢乐时光与挂账买单（Tab）",
+    "ko": "바, 해피아워 & 탭(Tab) 결제"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "A",
+  "subunitTitle": "Cafes, Restaurants, Delivery & Bars",
+  "localizedSubunitTitle": {
+    "en": "Cafes, Restaurants, Delivery & Bars",
+    "ja": "カフェ・レストラン・テイクアウト・バー",
+    "ne": "क्याफे, रेस्टुरेन्ट, डेलिभरी र बार",
+    "zh": "咖啡馆、餐厅堂食、外卖与酒吧",
+    "ko": "카페 · 레스토랑 · 포장 배달 · 바"
+  },
+  "goal": {
+    "en": "Navigate bar ID checks, ask what's on tap, order alcoholic or zero-proof drinks, and open or close a bar tab.",
+    "ja": "入口での身分証提示、樽生ビールやハッピーアワーの確認、ノンアルドリンクの注文、タブ（まとめて後払い）の開始から精算までを自然にこなせるようになります。",
+    "ne": "बारको ढोकामा आईडी देखाउन, ट्यापमा कुन बियर छ सोध्न, अल्कोहल वा नन-अल्कोहल ड्रिंक मगाउन र बार ट्याब खोल्न वा बन्द गर्न सिक्नुहोस्।",
+    "zh": "从容应对酒吧门口查证件、询问现打生啤、点酒水或无酒精特调，以及开卡挂账（open a tab）与结账。",
+    "ko": "입구 신분증 확인부터 생맥주 리스트 묻기, 주류나 논알코올 음료 주문하기, 탭(tab) 열어 두고 마감 결제하기까지 자연스럽게 익혀 봐요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Bars run on their own quick rhythm: showing ID at the door, ordering straight from the bartender, and choosing whether to open a tab or pay right away. Knowing these cues lets you order draft beers, happy hour deals, or casual zero-proof drinks like a regular.",
+        "ja": "バーには独自のテンポがあります。入口で身分証を見せ、バーテンダーに直接注文し、その都度払うか「タブ（tab）」を開いてまとめて精算するかを選びます。これらの流れを知っておけば、生ビールやハッピーアワー、気軽に頼めるノンアルドリンクも常連のように楽しめます。",
+        "ne": "बारको आफ्नै छिटो लय हुन्छ: ढोकामा आईडी देखाउने, सिधै बारटेन्डरलाई अर्डर दिने र ट्याब खुला राख्ने कि तुरुन्तै पैसा तिर्ने भनी छान्ने। यी संकेतहरू थाहा पाउँदा ड्राफ्ट बियर, ह्याप्पी आवर अफर वा बिनाअल्कोहलका ड्रिंकहरू एकदम सहज भएर मगाउन सकिन्छ।",
+        "zh": "酒吧有自己独特的节奏：进门先出示身份证件，直接向调酒师点单，并选择先挂账记单（open a tab）还是当场买单。熟悉这些暗号后，点现打生啤、欢乐时光特惠或清爽无酒精饮品都会像熟客一样自在。",
+        "ko": "바에는 특유의 빠른 리듬이 있어요. 입구에서 신분증을 보여주고, 바텐더에게 직접 주문한 뒤, 탭(tab)을 열어 둘지 바로 결제할지 고르면 돼요. 이 흐름만 알면 생맥주나 해피아워 메뉴, 가벼운 논알코올 음료까지 단골처럼 편하게 주문할 수 있어요."
+      }
+    ],
+    "scene": "evening-night",
+    "sceneFraming": "spot",
+    "seed": 47
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Bar Drinks, Tabs & Rounds Words",
+        "ja": "バーのドリンク＆タブ（ツケ）ワード",
+        "ne": "बार ड्रिंक्स र ट्याब शब्दहरू",
+        "zh": "酒吧点单与挂账词汇",
+        "ko": "바 음료 · 탭 · 라운드 필수 단어"
+      },
+      "shortTitle": {
+        "en": "Bar & Tab Words",
+        "ja": "バー・会計単語",
+        "ne": "बार र ट्याब शब्द",
+        "zh": "酒吧与挂账词",
+        "ko": "바·탭 단어"
+      },
+      "lead": {
+        "en": "Scan draft beer, cocktail pour, mocktail, and bar tab terms before stepping up to the counter.",
+        "ja": "バーカウンターに向かう前に、生ビールやハウスワイン、お酒の出し方、タブやラストオーダーの単語を確認しましょう。",
+        "ne": "बार काउन्टरमा जानुअघि ड्राफ्ट बियर, ककटेल, मकटेल र ट्याबका शब्दहरू ससरती हेर्नुहोस्।",
+        "zh": "走近吧台点单前，先过一遍生啤、红白店酒、纯饮加冰、无酒精特调和挂账买单高频词。",
+        "ko": "바 카운터로 가기 전에 생맥주, 하우스 와인, 온더락·니트, 바 탭과 라스트콜 단어를 먼저 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "evening-night",
+      "phraseSceneCaption": {
+        "en": "Key bar, tap list, cocktail, and tab terms you hear at a neighborhood pub or lounge.",
+        "ja": "バーやパブでよく使う、お酒の種類・割り方・タブ（ツケ）と精算の定番ワードです。",
+        "ne": "बार वा पबमा अर्डर गर्दा र ट्याब चलाउँदा प्रायः सुनिने मुख्य शब्दहरू।",
+        "zh": "在街角酒吧点现打生啤、特调饮品以及开单结账时最常用的高频词。",
+        "ko": "바나 펍에 들어갈 때부터 주문하고 탭을 마감할 때까지 자주 쓰이는 핵심 단어예요."
+      },
+      "phraseSeed": 471,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l47-vocab-prep",
+          "title": {
+            "en": "Bar Drinks, Tabs & Rounds Words",
+            "ja": "バーのドリンク＆タブ（ツケ）ワード",
+            "ne": "बार ड्रिंक्स र ट्याब शब्दहरू",
+            "zh": "酒吧点单与挂账词汇",
+            "ko": "바 음료 · 탭 · 라운드 필수 단어"
+          },
+          "topicSlug": "cafe-dining",
+          "groups": [
+            {
+              "id": "l47-vp-g1",
+              "title": {
+                "en": "Beer, Wine & Cocktails",
+                "ja": "ビール・ワイン・カクテル",
+                "ne": "बियर, वाइन र ककटेल",
+                "zh": "啤酒、葡萄酒与鸡尾酒",
+                "ko": "맥주 · 와인 · 칵테일"
+              },
+              "items": [
+                {
+                  "id": "l47-vc-1",
+                  "en": "on tap",
+                  "spokenText": "on tap",
+                  "shortGloss": {
+                    "ja": "樽生",
+                    "ne": "ट्याप बियर",
+                    "zh": "现打生啤",
+                    "ko": "생맥주 · 탭"
+                  },
+                  "meaning": {
+                    "en": "fresh cold beer poured directly from a tap handle instead of a bottle or can",
+                    "ja": "瓶や缶ではなく、バーのサーバーから直接注ぐ新鮮な樽生ビール",
+                    "ne": "बोतल वा क्यानको साटो सिधै ट्यापबाट खन्याइने ताजा बियर",
+                    "zh": "不装在瓶罐里、直接从吧台酒头现打出来的冰镇生啤",
+                    "ko": "병이나 캔이 아니라 탭에서 바로 따라 주는 시원한 생맥주"
+                  },
+                  "usageNote": {
+                    "en": "Menus and chalkboard specials often call this \"draft beer\", while people ask \"What do you have on tap?\" at the bar.",
+                    "ja": "メニューや黒板では \"draft beer\" と書かれることが多く、バーでは \"What do you have on tap?\" と聞くのが定番です。",
+                    "ne": "मेनु र बोर्डमा प्रायः \"draft beer\" लेखिन्छ, तर बारमा सोध्दा \"What do you have on tap?\" भनिन्छ।",
+                    "zh": "酒单和黑板特价牌常写作 \"draft beer\"，而在吧台点酒时大家通常问 \"What do you have on tap?\"。",
+                    "ko": "메뉴판에는 \"draft beer\"라고 적히는 경우가 많고, 바에서 말로 물을 땐 \"What do you have on tap?\"이라고 자주 물어요."
+                  },
+                  "example": "We have eight local beers on tap tonight.",
+                  "exampleSpokenText": "We have eight local beers on tap tonight.",
+                  "exampleUnderline": "on tap"
+                },
+                {
+                  "id": "l47-vp-2",
+                  "en": "IPA",
+                  "spokenText": "I P A",
+                  "shortGloss": {
+                    "ja": "IPAビール",
+                    "ne": "आईपीए बियर",
+                    "zh": "IPA精酿啤酒",
+                    "ko": "IPA 맥주"
+                  },
+                  "meaning": {
+                    "en": "India Pale Ale, a hoppy, aromatic craft beer often served hazy or citrusy",
+                    "ja": "ホップの香りとほどよい苦味が特徴の人気クラフトビール（インディア・ペールエール）",
+                    "ne": "फलफूल र हप्सको वास्ना आउने लोकप्रिय क्राफ्ट बियर",
+                    "zh": "印度淡色艾尔啤酒，酒花香气浓郁、口感爽朗的常见精酿款式",
+                    "ko": "홉의 향긋한 풍미와 쌉싸름한 맛이 특징인 인기 수제 맥주"
+                  },
+                  "example": "Could I get a pint of your hazy IPA?",
+                  "exampleSpokenText": "Could I get a pint of your hazy I P A?",
+                  "exampleUnderline": "IPA"
+                },
+                {
+                  "id": "l47-vp-3",
+                  "en": "house wine",
+                  "spokenText": "house wine",
+                  "shortGloss": {
+                    "ja": "ハウスワイン",
+                    "ne": "हाउस वाइन",
+                    "zh": "店选平价葡萄酒",
+                    "ko": "하우스 와인"
+                  },
+                  "meaning": {
+                    "en": "the bar's standard affordable red, white, or sparkling wine poured by the glass",
+                    "ja": "バーが定番としてグラスで提供している手頃な価格のワイン",
+                    "ne": "बारमा गिलासअनुसार पाइने सामान्य र किफायती वाइन",
+                    "zh": "酒吧默认按杯售卖、价格实惠的基础款葡萄酒",
+                    "ko": "바에서 글라스로 부담 없이 내주는 기본 하우스 와인"
+                  },
+                  "example": "I'll just have a glass of the house wine, please.",
+                  "exampleSpokenText": "I'll just have a glass of the house wine, please.",
+                  "exampleUnderline": "house wine"
+                },
+                {
+                  "id": "l47-vc-3",
+                  "en": "well drink",
+                  "spokenText": "well drink",
+                  "shortGloss": {
+                    "ja": "定番カクテル",
+                    "ne": "साधारण मिक्स्ड ड्रिंक",
+                    "zh": "基础款调酒",
+                    "ko": "기본 하우스 칵테일"
+                  },
+                  "meaning": {
+                    "en": "a simple two-ingredient cocktail made with the bar's standard lower-cost spirits",
+                    "ja": "お店の基本スピリッツと割り材で作るお手頃なシンプルカクテル（ウォッカソーダなど）",
+                    "ne": "बारको सामान्य हाउस लिकरबाट बनाइने छरितो मिक्स्ड ड्रिंक",
+                    "zh": "用吧台默认基础基酒调制的简单鸡尾酒（如伏特加苏打）",
+                    "ko": "바의 기본 하우스 증류주와 탄산·주스를 섞어 만드는 기본 칵테일"
+                  },
+                  "example": "Well drinks are $7 during happy hour.",
+                  "exampleSpokenText": "Well drinks are seven dollars during happy hour.",
+                  "exampleUnderline": "Well drinks"
+                },
+                {
+                  "id": "l47-vc-4",
+                  "en": "mocktail",
+                  "spokenText": "mocktail",
+                  "shortGloss": {
+                    "ja": "ノンアルカクテル",
+                    "ne": "नन-अल्कोहल ककटेल",
+                    "zh": "无酒精特调",
+                    "ko": "목테일(논알콜)"
+                  },
+                  "meaning": {
+                    "en": "a flavorful mixed cocktail made with zero alcohol",
+                    "ja": "お酒を一切使わずに作る本格的なノンアルコールカクテル",
+                    "ne": "अल्कोहल रत्तिभर नहाली बनाइएको स्वादिष्ट ककटेल",
+                    "zh": "完全不含酒精的果味或香料特调饮品",
+                    "ko": "알코올을 전혀 넣지 않고 칵테일처럼 만든 논알코올 음료"
+                  },
+                  "example": "Their spicy ginger mocktail is super good.",
+                  "exampleSpokenText": "Their spicy ginger mocktail is super good.",
+                  "exampleUnderline": "mocktail"
+                },
+                {
+                  "id": "l47-vp-6",
+                  "en": "neat vs. on the rocks",
+                  "spokenText": "neat versus on the rocks",
+                  "shortGloss": {
+                    "ja": "ストレート／ロック",
+                    "ne": "सादा वा बरफमा",
+                    "zh": "纯饮/加冰块",
+                    "ko": "니트 / 온더락"
+                  },
+                  "meaning": {
+                    "en": "whiskey or spirits poured straight at room temperature with no ice (neat) vs. poured over ice cubes (on the rocks)",
+                    "ja": "氷を入れず常温そのまま注ぐ（neat）か、氷入りのグラスに注ぐ（on the rocks）かの頼み方",
+                    "ne": "बरफ नहाली सादा राख्नु (neat) वा बरफको टुक्रामाथि खन्याउनु (on the rocks)",
+                    "zh": "不加冰块常温纯饮（neat）还是倒在冰块上喝（on the rocks）",
+                    "ko": "얼음 없이 상온 원액 그대로 따르는 것(neat)과 얼음 위에 부어 마시는 것(on the rocks)"
+                  },
+                  "example": "Would you like that whiskey neat or on the rocks?",
+                  "exampleSpokenText": "Would you like that whiskey neat or on the rocks?",
+                  "exampleUnderline": "neat or on the rocks"
+                }
+              ]
+            },
+            {
+              "id": "l47-vp-g2",
+              "title": {
+                "en": "Tabs & Rounds",
+                "ja": "タブ・おごり合い・入店確認",
+                "ne": "ट्याब, राउन्ड र आईडी जाँच",
+                "zh": "挂账、轮流请酒与查证件",
+                "ko": "바 탭 · 라운드 · 신분증 확인"
+              },
+              "items": [
+                {
+                  "id": "l47-vp-7",
+                  "en": "open a tab",
+                  "spokenText": "open a tab",
+                  "shortGloss": {
+                    "ja": "タブ（ツケ）を開く",
+                    "ne": "ट्याब खोल्नु",
+                    "zh": "开一张挂账单",
+                    "ko": "탭을 열다"
+                  },
+                  "meaning": {
+                    "en": "leave your card on file at the bar so all your drinks go onto one running bill",
+                    "ja": "注文のたびに支払わず、カードを預けるか登録して最後にまとめて精算する仕組みを始めること",
+                    "ne": "बारमा कार्ड दर्ता गरेर पछि एकैचोटि तिर्न चालु बिल खोल्नु",
+                    "zh": "把银行卡留档在吧台，先把当晚点的一轮轮酒水累计在同一张账单上",
+                    "ko": "매 잔마다 결제하지 않고 카드를 등록해 두어 나중에 한꺼번에 계산하기 시작하다"
+                  },
+                  "example": "Can I open a tab with this card, please?",
+                  "exampleSpokenText": "Can I open a tab with this card, please?",
+                  "exampleUnderline": "open a tab"
+                },
+                {
+                  "id": "l47-vp-8",
+                  "en": "close out",
+                  "spokenText": "close out",
+                  "shortGloss": {
+                    "ja": "会計を締める",
+                    "ne": "बिल तिरेर बन्द गर्नु",
+                    "zh": "结账清账",
+                    "ko": "마감 결제하다"
+                  },
+                  "meaning": {
+                    "en": "pay your final bar tab, sign the receipt, and pick up your card before leaving",
+                    "ja": "帰る前にバーのタブを精算して支払いを完了すること",
+                    "ne": "निस्कनुअघि आफ्नो बार ट्याबको पूरै पैसा तिरेर बन्द गर्नु",
+                    "zh": "喝完准备离开时让酒保把挂账单打印出来结清付款",
+                    "ko": "자리를 뜨기 전에 열어 둔 바 탭을 최종 결제하고 영수증에 서명하다"
+                  },
+                  "example": "Could I close out my tab under Patel?",
+                  "exampleSpokenText": "Could I close out my tab under Patel?",
+                  "exampleUnderline": "close out"
+                },
+                {
+                  "id": "l47-vp-9",
+                  "en": "last call",
+                  "spokenText": "last call",
+                  "shortGloss": {
+                    "ja": "ラストオーダー",
+                    "ne": "अन्तिम अर्डर",
+                    "zh": "最后一轮点酒",
+                    "ko": "라스트 콜"
+                  },
+                  "meaning": {
+                    "en": "the bartender's final announcement for drink orders before the bar closes for the night",
+                    "ja": "閉店前にバーテンダーが知らせる「最後のお酒の注文」タイム",
+                    "ne": "बार बन्द हुनुअघि अन्तिम ड्रिंक अर्डर गर्न गरिने घोषणा",
+                    "zh": "酒吧打烊前酒保提醒大家点最后一杯的时间",
+                    "ko": "바 마감 전 마지막으로 주문을 받는 안내"
+                  },
+                  "example": "Last call for drinks is at 1:30 AM.",
+                  "exampleSpokenText": "Last call for drinks is at one thirty A M.",
+                  "exampleUnderline": "Last call"
+                },
+                {
+                  "id": "l47-vp-10",
+                  "en": "round",
+                  "spokenText": "round",
+                  "shortGloss": {
+                    "ja": "みんなの一巡分",
+                    "ne": "एक राउन्ड",
+                    "zh": "一轮酒水",
+                    "ko": "한 라운드(한 턱)"
+                  },
+                  "meaning": {
+                    "en": "one drink ordered and paid for at the same time for everyone in your group",
+                    "ja": "グループ全員の分を1杯ずつまとめて注文すること（「今回は私のおごり」でよく使う）",
+                    "ne": "समूहका सबै जनाको लागि एकैपटक मगाइने एक-एक गिलास ड्रिंक",
+                    "zh": "给同桌或同组每个人同时点好并买单的一轮酒",
+                    "ko": "일행 모두를 위해 한 번에 한 잔씩 주문하고 결제하는 한 차례"
+                  },
+                  "example": "I've got this round - what are you having?",
+                  "exampleSpokenText": "I've got this round, what are you having?",
+                  "exampleUnderline": "round"
+                },
+                {
+                  "id": "l47-vp-11",
+                  "en": "ID check",
+                  "spokenText": "I D check",
+                  "shortGloss": {
+                    "ja": "年齢・身分証確認",
+                    "ne": "आईडी जाँच",
+                    "zh": "查验身份证件",
+                    "ko": "신분증 검사"
+                  },
+                  "meaning": {
+                    "en": "showing a physical photo ID (driver's license or passport) to the bouncer at the door or bartender",
+                    "ja": "入口のセキュリティ（bouncer）やバーテンダーに写真付き身分証（免許証・パスポート等）を提示すること",
+                    "ne": "ढोकाको बाउन्सर वा बारटेन्डरलाई फोटोसहितको आईडी देखाउने जाँच",
+                    "zh": "在门口安保或吧台处出示带照片的实体证件（驾照或护照）核验年龄",
+                    "ko": "입구 보안 직원이나 바텐더에게 사진이 있는 실물 신분증을 보여 주고 확인받는 절차"
+                  },
+                  "example": "Have your driver's license ready for the ID check at the door.",
+                  "exampleSpokenText": "Have your driver's license ready for the I D check at the door.",
+                  "exampleUnderline": "ID check"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Ordering Draft Beers, Cocktails & Mocktails at Happy Hour",
+        "ja": "ハッピーアワーで樽生ビール・カクテル・モクテルを頼む",
+        "ne": "ह्याप्पी आवरमा ट्याप बियर, ककटेल र मकटेल अर्डर गर्दा",
+        "zh": "在欢乐时光点生啤、鸡尾酒与无酒精特调",
+        "ko": "해피아워에 생맥주, 칵테일 & 목테일 주문하기"
+      },
+      "shortTitle": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "lead": {
+        "en": "Ask what's on tap during happy hour, order draft beer, house wine, neat or on-the-rocks pours, and zero-proof mocktails cleanly over bar noise.",
+        "ja": "にぎやかなバーでも聞き取りやすい言い方で、樽生ビールやハッピーアワーの確認、ワインやロック・ストレートの指定、モクテルの注文をこなしましょう。",
+        "ne": "ह्याप्पी आवर र ट्याप बियर सोध्न, वाइन वा बरफ हालेको ड्रिंक मगाउन अनि बारको हल्लामा स्पष्टसँग मकटेल अर्डर गर्न अभ्यास गर्नुहोस्।",
+        "zh": "练习在热闹的酒吧里顺畅询问生啤和欢乐时光，利落点好精酿、店选红酒、纯饮或加冰酒以及无酒精特调。",
+        "ko": "시끌벅적한 바에서도 생맥주와 해피아워 확인, 와인이나 온더락·니트 주문, 논알코올 목테일과 안주 메뉴 요청까지 깔끔하게 해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "evening-night",
+      "phraseSceneCaption": {
+        "en": "Checking whether happy hour is still running and ordering a local IPA and a zero-proof mocktail.",
+        "ja": "まだハッピーアワー中かを確認し、地元のIPAとノンアルコールのモクテルを注文する場面です。",
+        "ne": "ह्याप्पी आवर चलिरहेको छ कि सोध्दै लोकल आईपीए र अल्कोहल नभएको मकटेल अर्डर गर्दै।",
+        "zh": "询问酒吧是否还在欢乐时光时段，并点一杯本地 IPA 与一杯无酒精特调。",
+        "ko": "해피아워가 아직 진행 중인지 묻고 로컬 IPA와 논알코올 목테일을 주문하는 장면이에요."
+      },
+      "phraseSeed": 472,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l47-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l47-cl-1",
+              "situation": {
+                "en": "Checking draft options & happy hour specials",
+                "ja": "樽生ビール（on tap）のラインナップやハッピーアワーを聞く",
+                "ne": "ट्यापको बियर र ह्याप्पी आवरबारे सोधपुछ गर्दा",
+                "zh": "打听有哪些现打生啤以及是否还在欢乐时光时段",
+                "ko": "생맥주 리스트와 해피아워 진행 여부 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの第一声",
+                "ne": "तपाईंले सोध्दा",
+                "zh": "你开场问",
+                "ko": "이렇게 물어요"
+              },
+              "replyRole": {
+                "en": "Bartender replies",
+                "ja": "バーテンダーの返事",
+                "ne": "बारटेन्डरको जवाफ",
+                "zh": "酒保回应",
+                "ko": "바텐더 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l47-p-1",
+                  "en": "What do you have on tap right now?",
+                  "spokenText": "What do you have on tap right now?",
+                  "tag": {
+                    "en": "Draft list",
+                    "ja": "樽生確認",
+                    "ne": "ट्याप बियर",
+                    "zh": "问生啤",
+                    "ko": "생맥주 문의"
+                  },
+                  "meaning": {
+                    "en": "Checking draft options & happy hour specials",
+                    "ja": "今、タップ（樽生）は何がありますか？",
+                    "ne": "अहिले ट्यापमा के-के छ?",
+                    "zh": "现在有哪些现打生啤？",
+                    "ko": "지금 탭(생맥주)으로 뭐가 있나요?"
+                  }
+                },
+                {
+                  "id": "l47-p-2",
+                  "en": "Hey! Are you guys still doing happy hour?",
+                  "spokenText": "Hey! Are you guys still doing happy hour?",
+                  "tag": {
+                    "en": "Happy hour",
+                    "ja": "割引タイム",
+                    "ne": "ह्याप्पी आवर",
+                    "zh": "欢乐时光",
+                    "ko": "해피아워"
+                  },
+                  "meaning": {
+                    "en": "Checking draft options & happy hour specials",
+                    "ja": "こんにちは！まだハッピーアワーはやっていますか？",
+                    "ne": "हाय! तपाईंहरूको ह्याप्पी आवर अझै चलिरहेको छ?",
+                    "zh": "嗨！你们现在还在欢乐时光时段吗？",
+                    "ko": "안녕하세요! 지금도 해피아워 시간인가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l47-r-1",
+                  "en": "Till six! Well drinks and local draft beers on tap are $6.",
+                  "spokenText": "Till six! Well drinks and local draft beers on tap are six dollars.",
+                  "meaning": {
+                    "en": "Checking draft options & happy hour specials",
+                    "ja": "6時までやっていますよ！基本カクテルと地元の樽生ビールが6ドルです。",
+                    "ne": "छ बजेसम्म छ! साधारण मिक्स्ड ड्रिंक र ट्यापका लोकल बियर ६ डलरमा पाइन्छ।",
+                    "zh": "到六点！基础调酒和本地现打生啤都是 6 美元。",
+                    "ko": "6시까지예요! 하우스 기본 칵테일이랑 로컬 생맥주가 6달러예요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Easy openers when there isn't a paper menu in front of you; happy hour typically runs 4-6 PM on weekdays.",
+                "ja": "手元にメニューがないときの自然な第一声です。ハッピーアワーは平日の夕方（16〜18時頃）に実施しているお店が多いです。",
+                "ne": "अगाडि मेनु नहुँदा कुरा सुरु गर्ने सजिलो तरिका; ह्याप्पी आवर प्रायः बेलुका ४-६ बजे चल्छ।",
+                "zh": "手边没有酒单时最自然的开场白；欢乐时光多在工作日下午四点到六点。",
+                "ko": "앞에 메뉴판이 없을 때 꺼내기 좋은 첫마디예요. 해피아워는 보통 평일 오후 4~6시에 운영해요."
+              }
+            },
+            {
+              "id": "l47-cl-2",
+              "situation": {
+                "en": "Ordering draft beer, mixed drinks & house wine",
+                "ja": "樽生ビール・割り物カクテル・ハウスワインを注文する",
+                "ne": "ट्याप बियर, मिक्स्ड ड्रिंक र हाउस वाइन अर्डर गर्दा",
+                "zh": "点现打精酿啤酒、基础调酒或店选葡萄酒",
+                "ko": "생맥주, 칵테일, 하우스 와인 주문하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Bartender asks",
+                "ja": "バーテンダーの質問",
+                "ne": "बारटेन्डरको प्रश्न",
+                "zh": "酒保问",
+                "ko": "바텐더 질문"
+              },
+              "replyRole": {
+                "en": "How you order",
+                "ja": "あなたの注文",
+                "ne": "तपाईंको अर्डर",
+                "zh": "你的点单",
+                "ko": "이렇게 주문해요"
+              },
+              "prompts": [
+                {
+                  "id": "l47-p-3",
+                  "en": "What can I pour for you tonight?",
+                  "spokenText": "What can I pour for you tonight?",
+                  "meaning": {
+                    "en": "Ordering draft beer, mixed drinks & house wine",
+                    "ja": "今夜は何をお注ぎしましょうか？",
+                    "ne": "आज साँझ तपाईंलाई के बनाइदिऊँ?",
+                    "zh": "今晚想喝点什么？",
+                    "ko": "오늘 밤 어떤 걸로 따라 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l47-r-2",
+                  "en": "Could I get a hazy IPA and a vodka soda with lime?",
+                  "spokenText": "Could I get a hazy I P A and a vodka soda with lime?",
+                  "tag": {
+                    "en": "Beer & mixed",
+                    "ja": "ビール＆割り物",
+                    "ne": "बियर र मिक्स्ड",
+                    "zh": "精酿+调酒",
+                    "ko": "맥주+하이볼"
+                  },
+                  "meaning": {
+                    "en": "Ordering draft beer, mixed drinks & house wine",
+                    "ja": "ヘイジーIPAと、ウォッカソーダのライム添えをもらえますか？",
+                    "ne": "मलाई एउटा हेजी आईपीए र लाइम हालेको भोड्का सोडा दिन मिल्छ?",
+                    "zh": "能给我来一杯浑浊 IPA，再加一杯青柠伏特加苏打吗？",
+                    "ko": "헤이지 IPA 한 잔이랑 라임 넣은 보드카 소다 한 잔 주시겠어요?"
+                  }
+                },
+                {
+                  "id": "l47-r-3",
+                  "en": "I'll do the house cabernet, please.",
+                  "spokenText": "I'll do the house cabernet, please.",
+                  "tag": {
+                    "en": "House wine",
+                    "ja": "ハウスワイン",
+                    "ne": "हाउस वाइन",
+                    "zh": "店选红酒",
+                    "ko": "하우스 와인"
+                  },
+                  "meaning": {
+                    "en": "Ordering draft beer, mixed drinks & house wine",
+                    "ja": "ハウスワインのカベルネをお願いします。",
+                    "ne": "म हाउस क्याबर्ने (रेड वाइन) लिन्छु नि।",
+                    "zh": "我要一杯店选赤霞珠红酒，谢谢。",
+                    "ko": "하우스 카베르네 와인으로 한 잔 주세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Crisp phrasing cuts right through bar music; ordering \"house\" red or white gives you the bar's standard glass pour.",
+                "ja": "短くはっきり言うと音楽の中でも伝わります。ワインを手軽に頼みたいときは \"house\" が便利です。",
+                "ne": "होहल्लामा छोटो र स्पष्ट वाक्य सजिलै बुझिन्छ; वाइनको मानक गिलास माग्न \"house\" भन्नुहोस्।",
+                "zh": "短句最容易穿透背景音乐；想省心点一杯店里的招牌红白葡萄酒直接说 \"house\" 即可。",
+                "ko": "짧고 분명하게 말하면 시끄러운 음악 속에서도 잘 들려요. 기본 글라스 와인을 원할 땐 \"house\"라고 말하세요."
+              }
+            },
+            {
+              "id": "l47-cl-2b",
+              "situation": {
+                "en": "Ordering spirits neat vs. on the rocks",
+                "ja": "ウイスキーなどをストレート（neat）かロックで頼む",
+                "ne": "ह्विस्की वा बर्बन सादा (neat) वा बरफमा (on the rocks) माग्दा",
+                "zh": "点纯饮（neat）或加冰块（on the rocks）烈酒",
+                "ko": "위스키·버번 니트(neat) 또는 온더락 주문하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Bartender checks",
+                "ja": "バーテンダーの確認",
+                "ne": "बारटेन्डरको प्रश्न",
+                "zh": "酒保确认",
+                "ko": "바텐더 확인"
+              },
+              "replyRole": {
+                "en": "How you specify",
+                "ja": "あなたの指定",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的选择",
+                "ko": "이렇게 말해요"
+              },
+              "prompts": [
+                {
+                  "id": "l47-p-3b",
+                  "en": "Would you like that whiskey neat or on the rocks?",
+                  "spokenText": "Would you like that whiskey neat or on the rocks?",
+                  "meaning": {
+                    "en": "Ordering spirits neat vs. on the rocks",
+                    "ja": "そのウイスキーはストレートになさいますか、それともロックにしますか？",
+                    "ne": "त्यो ह्विस्की सादा (neat) बनाइदिऊँ कि बरफ (on the rocks) हालेर?",
+                    "zh": "这杯威士忌您要纯饮（neat）还是加冰块（on the rocks）？",
+                    "ko": "그 위스키는 니트로 드릴까요, 온더락으로 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l47-r-4",
+                  "en": "Could I do a bourbon on the rocks - or whiskey neat?",
+                  "spokenText": "Could I do a bourbon on the rocks, or whiskey neat?",
+                  "tag": {
+                    "en": "Order upfront",
+                    "ja": "注文例",
+                    "ne": "सुरुमै अर्डर",
+                    "zh": "直接点法",
+                    "ko": "주문 표현"
+                  },
+                  "meaning": {
+                    "en": "Ordering spirits neat vs. on the rocks",
+                    "ja": "バーボンをロックで、それかウイスキーをストレートでもらえますか？",
+                    "ne": "बर्बन बरफ हालेर (on the rocks) वा ह्विस्की सादा (neat) दिन मिल्छ?",
+                    "zh": "可以来一杯加冰波本，或者纯饮威士忌吗？",
+                    "ko": "버번 온더락이나 위스키 니트로 주실 수 있나요?"
+                  }
+                },
+                {
+                  "id": "l47-r-4b",
+                  "en": "Whiskey neat, please - no ice.",
+                  "spokenText": "Whiskey neat, please, no ice.",
+                  "tag": {
+                    "en": "Neat (no ice)",
+                    "ja": "ストレート",
+                    "ne": "सादा (बिना बरफ)",
+                    "zh": "纯饮不加冰",
+                    "ko": "니트 (얼음 없음)"
+                  },
+                  "meaning": {
+                    "en": "Ordering spirits neat vs. on the rocks",
+                    "ja": "ウイスキーをストレートでお願いします。氷なしで。",
+                    "ne": "ह्विस्की सादा (neat) दिनुस् न - बरफ नराखी।",
+                    "zh": "威士忌纯饮就好，不加冰，谢谢。",
+                    "ko": "위스키 니트로 주세요, 얼음은 빼고요."
+                  }
+                },
+                {
+                  "id": "l47-r-4c",
+                  "en": "On the rocks would be great, thanks!",
+                  "spokenText": "On the rocks would be great, thanks!",
+                  "tag": {
+                    "en": "With ice",
+                    "ja": "ロック（氷入り）",
+                    "ne": "बरफसहित",
+                    "zh": "加冰块",
+                    "ko": "온더락 (얼음 있음)"
+                  },
+                  "meaning": {
+                    "en": "Ordering spirits neat vs. on the rocks",
+                    "ja": "ロック（氷入り）でお願いします、ありがとう！",
+                    "ne": "बरफ हालेर (on the rocks) बनाइदिनुभयो भने राम्रो हुन्छ, धन्यवाद!",
+                    "zh": "加冰块喝就好，谢谢！",
+                    "ko": "온더락으로 주시면 좋겠어요, 감사합니다!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Say \"neat\" for spirits poured straight at room temperature with no ice, and \"on the rocks\" for ice cubes.",
+                "ja": "氷なし・常温ストレートは neat、氷入りは on the rocks がバーでの定番ワードです。",
+                "ne": "बरफ नहाली सादा पिउन neat र बरफको टुक्रामाथि राखेर पिउन on the rocks भन्नुहोस्।",
+                "zh": "不要冰块常温纯饮说 neat，倒在冰块上喝则说 on the rocks。",
+                "ko": "얼음 없이 상온 원액 그대로 마실 땐 neat, 얼음 위에 부어 마실 땐 on the rocks라고 말해요."
+              }
+            },
+            {
+              "id": "l47-cl-3",
+              "situation": {
+                "en": "Ordering zero-alcohol mocktails & double-checking drinks",
+                "ja": "ノンアルコールのモクテルやソフトドリンクを頼む・お酒入りか確かめる",
+                "ne": "नन-अल्कोहल मकटेल मगाउँदा र अल्कोहल छ कि पक्का गर्दा",
+                "zh": "点无酒精饮品并确认特调是否不含酒精",
+                "ko": "논알코올 목테일 주문하고 알코올 유무 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの注文・確認",
+                "ne": "तपाईंको अर्डर",
+                "zh": "你点单或确认",
+                "ko": "주문 · 확인"
+              },
+              "replyRole": {
+                "en": "Bartender replies",
+                "ja": "バーテンダーの返事",
+                "ne": "बारटेन्डरको जवाफ",
+                "zh": "酒保回答",
+                "ko": "바텐더 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l47-p-4",
+                  "en": "Do you guys have any non-alcoholic beers or mocktails? Or I'll do club soda with cranberry and lime.",
+                  "spokenText": "Do you guys have any non alcoholic beers or mocktails? Or I'll do club soda with cranberry and lime.",
+                  "tag": {
+                    "en": "Zero-proof",
+                    "ja": "ノンアル選択",
+                    "ne": "अल्कोहलरहित",
+                    "zh": "无酒精选择",
+                    "ko": "논알코올"
+                  },
+                  "meaning": {
+                    "en": "Ordering zero-alcohol mocktails & double-checking drinks",
+                    "ja": "ノンアルコールビールかモクテルはありますか？なければクラブソーダのクランベリー＆ライム割りにします。",
+                    "ne": "नन-अल्कोहलिक बियर वा मकटेल छ कि? नत्र क्र्यानबेरी र लाइम हालेको क्लब सोडा दिनुस् है।",
+                    "zh": "请问你们有无醇啤酒或无酒精特调吗？没有的话我就点苏打水加蔓越莓汁和青柠。",
+                    "ko": "논알코올 맥주나 목테일이 있나요? 아니면 클럽 소다에 크랜베리랑 라임 넣어서 주세요."
+                  }
+                },
+                {
+                  "id": "l47-p-5",
+                  "en": "Just checking - does that drink contain any alcohol?",
+                  "spokenText": "Just checking, does that drink contain any alcohol?",
+                  "tag": {
+                    "en": "Double-check",
+                    "ja": "アルコール確認",
+                    "ne": "पक्का गर्ने",
+                    "zh": "核实不含酒",
+                    "ko": "성분 재확인"
+                  },
+                  "meaning": {
+                    "en": "Ordering zero-alcohol mocktails & double-checking drinks",
+                    "ja": "念のため確認なんですが、そのドリンクにお酒は入っていますか？",
+                    "ne": "पक्का गर्न सोधेको है - त्यो ड्रिंकमा अल्कोहल त मिसाइएको छैन नि?",
+                    "zh": "想确认一下，那杯特调里面含有酒精吗？",
+                    "ko": "확인차 여쭤보는데, 그 음료에 알코올이 들어가나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l47-r-5",
+                  "en": "Zero alcohol in that ginger mocktail! Super refreshing.",
+                  "spokenText": "Zero alcohol in that ginger mocktail! Super refreshing.",
+                  "meaning": {
+                    "en": "Ordering zero-alcohol mocktails & double-checking drinks",
+                    "ja": "そのジンジャーモクテルはお酒ゼロですよ！すごく爽やかで人気です。",
+                    "ne": "त्यो जिन्जर मकटेलमा अल्कोहल पटक्कै छैन! एकदम ताजा र मिठो छ।",
+                    "zh": "那杯姜味无酒精特调完全不含酒精，喝起来特别清爽！",
+                    "ko": "그 진저 목테일은 알코올이 전혀 안 들어가요! 정말 상쾌해요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Club soda with cranberry and lime looks like a cocktail without alcohol, and asking \"does that drink contain any alcohol?\" helps with creative menu names.",
+                "ja": "クランベリー＆ライム入りのクラブソーダはお酒を飲まない日の定番。オリジナル名のドリンクはお酒入りか確認すると安心です。",
+                "ne": "अल्कोहल नपिउँदा क्र्यानबेरी र लाइम हालेको क्लब सोडा सहज विकल्प हो; अनौठो नाम भएका ड्रिंकमा अल्कोहल छ कि सोधिहाल्नु राम्रो हुन्छ।",
+                "zh": "不想喝酒时点苏打水加蔓越莓汁和青柠很常见；遇到名字花哨的招牌特调随口确认一次最稳妥。",
+                "ko": "술을 안 마실 때는 크랜베리와 라임을 넣은 클럽 소다가 가장 자연스럽고, 특이한 이름의 메뉴는 알코올 여부를 먼저 확인하면 좋아요."
+              }
+            },
+            {
+              "id": "l47-cl-4",
+              "situation": {
+                "en": "Reordering the same drink, pacing with water & asking for food",
+                "ja": "同じドリンクのおかわり・お水で一息つく・フードメニューを頼む",
+                "ne": "फेरि उही ड्रिंक मगाउँदा, पानी पिउँदा र खानाको मेनु माग्दा",
+                "zh": "再来一杯、点杯水缓一缓或要食物菜单",
+                "ko": "같은 음료 추가 주문, 물로 템포 조절 & 안주 메뉴판 요청"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの頼み方",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你请求",
+                "ko": "이렇게 말해요"
+              },
+              "replyRole": {
+                "en": "Bartender replies",
+                "ja": "バーテンダーの返事",
+                "ne": "बारटेन्डरको जवाफ",
+                "zh": "酒保答",
+                "ko": "바텐더 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l47-p-6",
+                  "en": "Could I do another one of these, please?",
+                  "spokenText": "Could I do another one of these, please?",
+                  "tag": {
+                    "en": "Same again",
+                    "ja": "同じものをもう1杯",
+                    "ne": "अर्को त्यही",
+                    "zh": "再来一杯",
+                    "ko": "한 잔 더"
+                  },
+                  "meaning": {
+                    "en": "Reordering the same drink, pacing with water & asking for food",
+                    "ja": "これと同じものをもう1杯もらえますか？",
+                    "ne": "यही ड्रिंक अर्को एक गिलास दिन मिल्छ?",
+                    "zh": "可以再给我来一杯这个吗？",
+                    "ko": "이걸로 한 잔 더 주시겠어요?"
+                  }
+                },
+                {
+                  "id": "l47-p-7",
+                  "en": "Just a glass of water for me this time - also, could we see a food menu?",
+                  "spokenText": "Just a glass of water for me this time, also, could we see a food menu?",
+                  "tag": {
+                    "en": "Water + food",
+                    "ja": "お水とフード",
+                    "ne": "पानी र मेनु",
+                    "zh": "喝水+看菜单",
+                    "ko": "물+안주 메뉴"
+                  },
+                  "meaning": {
+                    "en": "Reordering the same drink, pacing with water & asking for food",
+                    "ja": "今回はお水1杯だけでお願いします。あと、フードメニューも見せてもらえますか？",
+                    "ne": "यसपटक मलाई एक गिलास पानी मात्र दिनुस् न - अनि फुड मेनु हेर्न मिल्छ?",
+                    "zh": "这次先给我一杯水就好，谢谢，顺便能看下餐食菜单吗？",
+                    "ko": "이번엔 물 한 잔만 주시고, 혹시 푸드 메뉴판도 볼 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l47-r-6",
+                  "en": "Coming right up! Here's a water and our kitchen menu.",
+                  "spokenText": "Coming right up! Here's a water and our kitchen menu.",
+                  "meaning": {
+                    "en": "Reordering the same drink, pacing with water & asking for food",
+                    "ja": "すぐお持ちしますね！お水とフードメニューをどうぞ。",
+                    "ne": "अहिल्यै आउँछ! ल पानी र खानाको मेनु लिनुस्।",
+                    "zh": "马上好！水给您倒好，这是餐食菜单。",
+                    "ko": "금방 드릴게요! 물이랑 주방 메뉴판 여기 있습니다."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Ordering a water round between drinks is completely normal at every bar, and many bars run a kitchen menu alongside drinks.",
+                "ja": "お酒の合間に「今回はお水で」と頼むのはごく普通のこと。バーテンダーも快く出してくれます。",
+                "ne": "ड्रिंक्सको बीचमा पानी मगाउनु बारमा एकदम सामान्य हो; धेरै बारमा खानाको मेनु पनि हुन्छ।",
+                "zh": "喝酒间隙点杯白水缓缓在酒吧非常普遍，很多酒吧也兼营小吃餐食。",
+                "ko": "중간에 물 한 잔을 시켜 템포를 조절하는 건 아주 자연스럽고, 안주를 함께 파는 바도 많아요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l47-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Happy Hour at the Pub: Ordering Drafts & Mocktails",
+            "ja": "近所のパブで：ハッピーアワーの樽生とモクテルを注文",
+            "ne": "टोलको पबमा: ह्याप्पी आवरमा ट्याप बियर र मकटेल अर्डर",
+            "zh": "街角酒馆欢乐时光：点本地生啤与无酒精特调",
+            "ko": "동네 펍 해피아워: 생맥주와 목테일 주문하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Friday at 5:30 PM at a lively neighborhood pub. Kenji meets his friend Hannah after work and steps up to the bar right before happy hour ends.",
+            "ja": "金曜日の夕方5時半、にぎやかな近所のパブにて。仕事終わりにハンナと合流したケンジが、ハッピーアワー終了間際にバーカウンターへ注文に行きます。",
+            "ne": "शुक्रबार साँझ ५:३० बजे टोलको रमाइलो पबमा। कामपछि हन्नासँग भेटेका केन्जी ह्याप्पी आवर सकिनुअघि बार काउन्टरमा अर्डर गर्न जान्छन्।",
+            "zh": "周五傍晚五点半，在一家热闹的街角酒馆。下班后健二约了朋友汉娜小聚，趁着欢乐时光还没结束走到吧台点单。",
+            "ko": "금요일 오후 5시 반, 활기찬 동네 펍. 퇴근 후 친구 해나를 만난 켄지가 해피아워가 끝나기 직전에 바 카운터로 가 주문합니다."
+          },
+          "turns": [
+            {
+              "id": "l47-c1-t1",
+              "who": "Kenji",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey! Are you guys still doing happy hour?",
+              "spokenText": "Hey! Are you guys still doing happy hour?",
+              "highlights": [
+                "Are you guys still doing happy hour?"
+              ],
+              "meaning": {
+                "en": "Hey! Are you guys still doing happy hour?",
+                "ja": "こんにちは！まだハッピーアワーはやっていますか？",
+                "ne": "हाय! तपाईंहरूको ह्याप्पी आवर अझै चलिरहेको छ?",
+                "zh": "嗨！你们现在还在欢乐时光时段吗？",
+                "ko": "안녕하세요! 지금도 해피아워 시간인가요?"
+              }
+            },
+            {
+              "id": "l47-c1-t2",
+              "who": "Bartender",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Till six! Well drinks and local beers on tap are $6.",
+              "spokenText": "Till six! Well drinks and local beers on tap are six dollars.",
+              "highlights": [
+                "Well drinks",
+                "on tap"
+              ],
+              "meaning": {
+                "en": "Till six! Well drinks and local beers on tap are $6.",
+                "ja": "6時までやっていますよ！基本カクテルと地元の樽生ビールが6ドルです。",
+                "ne": "छ बजेसम्म छ! साधारण मिक्स्ड ड्रिंक र ट्यापका लोकल बियर ६ डलरमा पाइन्छ।",
+                "zh": "到六点！基础调酒和本地现打生啤都是 6 美元。",
+                "ko": "6시까지예요! 하우스 기본 칵테일이랑 로컬 생맥주가 6달러예요."
+              }
+            },
+            {
+              "id": "l47-c1-t3",
+              "who": "Kenji",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Nice! Could I get a hazy IPA and a ginger mocktail?",
+              "spokenText": "Nice! Could I get a hazy I P A and a ginger mocktail?",
+              "highlights": [
+                "mocktail"
+              ],
+              "meaning": {
+                "en": "Nice! Could I get a hazy IPA and a ginger mocktail?",
+                "ja": "いいですね！ヘイジーIPAとジンジャーモクテルをもらえますか？",
+                "ne": "राम्रो! मलाई एउटा हेजी आईपीए र जिन्जर मकटेल दिन मिल्छ?",
+                "zh": "太棒了！能给我一杯浑浊 IPA 和一杯姜味无酒精特调吗？",
+                "ko": "좋네요! 헤이지 IPA 한 잔이랑 진저 목테일 한 잔 주시겠어요?"
+              }
+            },
+            {
+              "id": "l47-c1-t4",
+              "who": "Bartender",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Coming right up! Grab a seat anywhere you like.",
+              "spokenText": "Coming right up! Grab a seat anywhere you like.",
+              "highlights": [],
+              "meaning": {
+                "en": "Coming right up! Grab a seat anywhere you like.",
+                "ja": "すぐお作りしますね！お好きな席にどうぞ。",
+                "ne": "अहिल्यै बनाइदिन्छु! मन लागेको ठाउँमा बस्नुस् न।",
+                "zh": "马上好！随便找喜欢的位置坐吧。",
+                "ko": "금방 만들어 드릴게요! 편하신 자리에 앉으세요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Door ID Checks, Opening a Tab & Closing Out",
+        "ja": "入口のID確認・タブ（ツケ）の開始・おごり合い・精算",
+        "ne": "ढोकामा आईडी जाँच, बार ट्याब खोल्ने र अन्त्यमा बिल तिर्ने",
+        "zh": "门口查证件、开启挂账单、轮流请酒与买单离店",
+        "ko": "입구 신분증 확인, 바 탭 열기, 라운드 & 마감 계산하기"
+      },
+      "shortTitle": {
+        "en": "Tabs, Rounds & Closing",
+        "ja": "タブ・おごり合い・精算",
+        "ne": "ट्याब र बिल क्लोज",
+        "zh": "挂账请客与结账",
+        "ko": "바 탭·라운드·마감"
+      },
+      "lead": {
+        "en": "Sail through door ID checks, choose whether to open a tab or pay separately, trade rounds with friends, and close out smoothly at last call.",
+        "ja": "入口での身分証チェックへの受け答えから、タブを開くか個別精算にするかの選択、友達同士のおごり合い、ラストコール後の精算まで身につけましょう。",
+        "ne": "ढोकाको आईडी जाँच, ट्याब खोल्ने कि छुट्टै तिर्ने, साथीहरूसँग राउन्ड बाँड्ने र लास्ट कलमा बिल क्लोज गर्ने तरिका सिक्नुहोस्।",
+        "zh": "从容应对门口查证、选择先挂账还是各自结、和朋友轮流请一轮，并在最后点酒时利落结清账单。",
+        "ko": "입구 신분증 검사부터 바 탭 열기 또는 각자 계산, 친구들과 한 잔씩 번갈아 사기, 라스트콜 마감 정산까지 자연스럽게 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "group-gathering",
+      "phraseSceneCaption": {
+        "en": "Putting a round of drinks on your tab for friends and closing out under your last name before heading home.",
+        "ja": "友達の分のドリンクも自分のタブにつけ、帰る前に苗字を伝えて精算する場面です。",
+        "ne": "साथीहरूको ड्रिंक आफ्नो ट्याबमा जोड्दै घर फर्किनुअघि थर बताएर बिल क्लोज गर्दै।",
+        "zh": "把朋友这轮酒水记在自己账上，临走时报出姓氏结清挂账单。",
+        "ko": "친구들 음료까지 내 탭에 올리고 집에 가기 전 성을 말하며 탭을 마감하는 장면이에요."
+      },
+      "phraseSeed": 473,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l47-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l47-cl-5",
+              "situation": {
+                "en": "Handling the door ID check & opening a tab vs. paying now",
+                "ja": "入口でのID確認と、タブを開くかその場で払うかの返答",
+                "ne": "ढोकामा आईडी देखाउँदा अनि ट्याब खोल्ने कि त्यतिबेलै तिर्ने भन्दा",
+                "zh": "配合门口查证件，并决定先挂账还是直接结账",
+                "ko": "입구 신분증 확인 & 바 탭 열기 또는 바로 결제하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Staff asks",
+                "ja": "スタッフの質問",
+                "ne": "स्टाफको प्रश्न",
+                "zh": "工作人员问",
+                "ko": "직원 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l47-p-8",
+                  "en": "Hey, can I see your ID at the door?",
+                  "spokenText": "Hey, can I see your I D at the door?",
+                  "meaning": {
+                    "en": "Handling the door ID check & opening a tab vs. paying now",
+                    "ja": "こんばんは、入口で身分証明書を拝見できますか？",
+                    "ne": "हाय, ढोकामा तपाईंको आईडी हेर्न मिल्छ?",
+                    "zh": "你好，请在门口出示一下身份证件好吗？",
+                    "ko": "안녕하세요, 입구에서 신분증 좀 보여 주시겠어요?"
+                  }
+                },
+                {
+                  "id": "l47-p-9",
+                  "en": "Want to open a tab or close it out right now?",
+                  "spokenText": "Want to open a tab or close it out right now?",
+                  "meaning": {
+                    "en": "Handling the door ID check & opening a tab vs. paying now",
+                    "ja": "タブを開いておきますか、それとも今お会計しますか？",
+                    "ne": "ट्याब खोल्ने कि अहिल्यै पैसा तिर्ने हो?",
+                    "zh": "是要开个挂账单，还是现在直接买单？",
+                    "ko": "탭을 열어 둘까요, 아니면 지금 바로 계산하실래요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l47-r-7",
+                  "en": "Yeah, of course - here's my ID.",
+                  "spokenText": "Yeah, of course, here's my I D.",
+                  "tag": {
+                    "en": "Door check",
+                    "ja": "ID提示",
+                    "ne": "आईडी देखाउँदा",
+                    "zh": "出示证件",
+                    "ko": "신분증 제시"
+                  },
+                  "meaning": {
+                    "en": "Handling the door ID check & opening a tab vs. paying now",
+                    "ja": "はい、もちろんです。どうぞ（身分証です）。",
+                    "ne": "हजुर, भइहाल्छ नि - लिनुस् मेरो आईडी।",
+                    "zh": "好的当然，给您看我的证件。",
+                    "ko": "네, 물론이죠. 여기 신분증이요."
+                  }
+                },
+                {
+                  "id": "l47-r-8",
+                  "en": "Can I open a tab and keep it open, please?",
+                  "spokenText": "Can I open a tab and keep it open, please?",
+                  "tag": {
+                    "en": "Open tab",
+                    "ja": "タブを開く",
+                    "ne": "ट्याब खोल्न",
+                    "zh": "先挂账",
+                    "ko": "탭 열기"
+                  },
+                  "meaning": {
+                    "en": "Handling the door ID check & opening a tab vs. paying now",
+                    "ja": "タブを開いて、そのまま開けたままにしてもらえますか？",
+                    "ne": "ट्याब खोलेर अहिले खुलै राखिदिन मिल्छ?",
+                    "zh": "可以开一张挂账单先留着吗？",
+                    "ko": "탭 열고 계속 열어 두실 수 있나요?"
+                  }
+                },
+                {
+                  "id": "l47-r-9",
+                  "en": "Let's pay separately and close it out right now, thanks!",
+                  "spokenText": "Let's pay separately and close it out right now, thanks!",
+                  "tag": {
+                    "en": "Pay right away",
+                    "ja": "都度払い",
+                    "ne": "छुट्टै तिर्ने",
+                    "zh": "当场各自付",
+                    "ko": "바로 각자 계산"
+                  },
+                  "meaning": {
+                    "en": "Handling the door ID check & opening a tab vs. paying now",
+                    "ja": "別々に払って今ここで精算しますね、ありがとう！",
+                    "ne": "छुट्टाछुट्टै तिरेर अहिल्यै क्लोज गरौँ, धन्यवाद!",
+                    "zh": "我们各自付，现在直接结掉吧，谢谢！",
+                    "ko": "각자 따로 계산해서 지금 바로 결제할게요, 감사합니다!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Opening a tab holds your card on file so you don't swipe every drink; paying right away makes sense if you're only having one.",
+                "ja": "タブを開くとカードを預けて後からまとめて払えます。1杯だけで帰るときはその場で精算するのがスマートです。",
+                "ne": "ट्याब खोल्दा पटक-पटक कार्ड घोट्नुपर्दैन; एक गिलास मात्र पिउने भए त्यतिबेलै क्लोज गर्नु राम्रो हुन्छ।",
+                "zh": "开挂账单不用每点一杯就刷一次卡；如果只喝一杯就走，当场结清最干脆。",
+                "ko": "탭을 열어 두면 매번 카드를 꺼내지 않아도 되고, 한 잔만 마실 거면 바로 결제하는 게 편해요."
+              }
+            },
+            {
+              "id": "l47-cl-6",
+              "situation": {
+                "en": "Trading rounds with friends & putting drinks on your tab",
+                "ja": "友達と1杯ずつおごり合う・まとめて自分のタブにつける",
+                "ne": "साथीहरूसँग राउन्ड बाँड्दा र आफ्नो ट्याबमा ड्रिंक जोड्दा",
+                "zh": "和朋友轮流请酒并把酒水记在自己账上",
+                "ko": "친구들과 한 라운드씩 사고 내 탭에 올리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You offer / order",
+                "ja": "あなたの提案・注文",
+                "ne": "तपाईंको अफर",
+                "zh": "你请客或下单",
+                "ko": "제안 · 주문"
+              },
+              "replyRole": {
+                "en": "Friend replies",
+                "ja": "友達の返事",
+                "ne": "साथीको जवाफ",
+                "zh": "朋友回应",
+                "ko": "친구 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l47-p-10",
+                  "en": "I've got this round - what are you having?",
+                  "spokenText": "I've got this round, what are you having?",
+                  "tag": {
+                    "en": "Buy a round",
+                    "ja": "今回はおごる",
+                    "ne": "यो राउन्ड मेरो",
+                    "zh": "这轮我请",
+                    "ko": "이번 잔 내가 삼"
+                  },
+                  "meaning": {
+                    "en": "Trading rounds with friends & putting drinks on your tab",
+                    "ja": "この1杯は私が出すよ。何飲む？",
+                    "ne": "यो राउन्ड मेरो तर्फबाट - के पिउँछौ?",
+                    "zh": "这一轮我请，你喝什么？",
+                    "ko": "이번 잔은 내가 살게. 뭐 마실래?"
+                  }
+                },
+                {
+                  "id": "l47-p-11",
+                  "en": "Put both of these on mine, please.",
+                  "spokenText": "Put both of these on mine, please.",
+                  "tag": {
+                    "en": "To bartender",
+                    "ja": "自分のタブへ",
+                    "ne": "मेरो ट्याबमा",
+                    "zh": "记我账上",
+                    "ko": "내 탭에 추가"
+                  },
+                  "meaning": {
+                    "en": "Trading rounds with friends & putting drinks on your tab",
+                    "ja": "この2杯とも私のタブにつけてください。",
+                    "ne": "यी दुवै ड्रिंक मेरो ट्याबमा जोडिदिनुस् न।",
+                    "zh": "这两杯都记在我账上吧，谢谢。",
+                    "ko": "이거 두 잔 다 제 탭에 올려 주세요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l47-r-10",
+                  "en": "Thanks! I've got the next round.",
+                  "spokenText": "Thanks! I've got the next round.",
+                  "meaning": {
+                    "en": "Trading rounds with friends & putting drinks on your tab",
+                    "ja": "ありがとう！じゃあ次の1杯は私が出すね。",
+                    "ne": "धन्यवाद! त्यसो भए अर्को राउन्ड म खुवाउँछु है।",
+                    "zh": "谢啦！那下一轮算我的。",
+                    "ko": "고마워! 그럼 다음 잔은 내가 살게."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Trading rounds is an easy rhythm with one or two friends; saying \"on mine\" tells the bartender which tab gets both drinks.",
+                "ja": "少人数の友達と飲みに行くときは「今回は私、次は君」と順番に頼むと会計もスマートです。",
+                "ne": "मिल्ने साथीहरूसँग पालैपालो एक-एक राउन्ड तिर्ने चलन रमाइलो हुन्छ; बारटेन्डरलाई \"on mine\" भन्दा मेरो ट्याबमा लेख्नुस् भन्नु हो।",
+                "zh": "和一两个朋友小聚时轮流买单很常见；对酒保说 \"on mine\" 就是全记在我名下。",
+                "ko": "친한 친구 한두 명과 마실 땐 번갈아 한 잔씩 사는 게 자연스럽고, 바텐더에겐 \"on mine\"이라고 말하면 내 탭에 올라가요."
+              }
+            },
+            {
+              "id": "l47-cl-7",
+              "situation": {
+                "en": "Responding at last call & closing out your tab",
+                "ja": "ラストコールに答えて、苗字を伝えてタブを精算する",
+                "ne": "लास्ट कलमा जवाफ दिँदै थर बताएर ट्याब क्लोज गर्दा",
+                "zh": "回应最后一轮点酒并报姓氏结账走人",
+                "ko": "라스트 콜에 답하고 성을 말해 탭 마감하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Bartender calls",
+                "ja": "バーテンダーの声かけ",
+                "ne": "बारटेन्डरको आवाज",
+                "zh": "酒保提醒",
+                "ko": "바텐더 안내"
+              },
+              "replyRole": {
+                "en": "How you close out",
+                "ja": "あなたの精算",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你结账离场",
+                "ko": "마감 결제하기"
+              },
+              "prompts": [
+                {
+                  "id": "l47-p-12",
+                  "en": "Last call! Still keeping that tab open, or closing out?",
+                  "spokenText": "Last call! Still keeping that tab open, or closing out?",
+                  "meaning": {
+                    "en": "Responding at last call & closing out your tab",
+                    "ja": "ラストオーダーです！タブはまだ開けておきますか、それとも締めますか？",
+                    "ne": "लास्ट कल है! ट्याब अझै खुला राख्ने कि क्लोज गर्ने?",
+                    "zh": "最后一轮啦！挂账单还留着，还是现在结掉？",
+                    "ko": "라스트 콜입니다! 탭 계속 열어 둘까요, 아니면 마감할까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l47-r-11",
+                  "en": "We're all good, just closing out - thanks!",
+                  "spokenText": "We're all good, just closing out, thanks!",
+                  "tag": {
+                    "en": "Pass last call",
+                    "ja": "追加なしで精算",
+                    "ne": "थप नलिई क्लोज",
+                    "zh": "不加点结账",
+                    "ko": "추가 없이 마감"
+                  },
+                  "meaning": {
+                    "en": "Responding at last call & closing out your tab",
+                    "ja": "追加は大丈夫です、お会計だけお願いします。ありがとう！",
+                    "ne": "हामीलाई अरू पर्दैन, बिल मात्र क्लोज गरौँ - धन्यवाद!",
+                    "zh": "我们不加点了，直接买单就好，谢谢！",
+                    "ko": "저희는 더 안 시키고 계산만 할게요, 감사합니다!"
+                  }
+                },
+                {
+                  "id": "l47-r-12",
+                  "en": "Could I close out my tab? Last name is Patel.",
+                  "spokenText": "Could I close out my tab? Last name is Patel.",
+                  "tag": {
+                    "en": "Give last name",
+                    "ja": "苗字を伝える",
+                    "ne": "थर बताउँदै",
+                    "zh": "报姓氏结单",
+                    "ko": "성 알려 주기"
+                  },
+                  "meaning": {
+                    "en": "Responding at last call & closing out your tab",
+                    "ja": "タブを精算してもらえますか？苗字はパテルです。",
+                    "ne": "मेरो ट्याब क्लोज गरिदिनुहुन्छ कि? थर पटेल हो।",
+                    "zh": "能帮我把挂账单结了吗？姓氏是 Patel。",
+                    "ko": "탭 마감 계산해 주실 수 있나요? 성은 파텔이에요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Giving your last name pulls up your receipt fast; $1-$2 tip per drink is standard, and forgotten tabs usually auto-close overnight with a 20% tip.",
+                "ja": "苗字を一緒に言うとすぐ伝票が出ます（チップは1杯1〜2ドルが目安）。精算を忘れて帰っても、閉店後に20%込みで自動決済されるお店が多いです。",
+                "ne": "थर सँगै भन्दा रसिद छिटो भेटिन्छ (प्रति ड्रिंक $1-$2 टिप चलन छ); क्लोज गर्न बिर्सिएमा बारले राति २०% टिप जोडेर काट्ने गर्छन्।",
+                "zh": "顺口报姓氏酒保很快就能找出账单（通常每杯给 1-2 美元小费）；忘了结账直接走，多数酒吧也会在打烊后按 20% 小费自动扣款。",
+                "ko": "성을 함께 말하면 영수증을 바로 찾을 수 있어요(팁은 한 잔당 1~2달러가 기본). 깜빡하고 그냥 가더라도 보통 마감 후 20% 팁을 포함해 자동 결제돼요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l47-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Later That Night: Last Round & Closing the Tab",
+            "ja": "その夜おそく：最後の1杯を自分のタブにつけて精算する",
+            "ne": "त्यही रात पछि: अन्तिम राउन्ड आफ्नो ट्याबमा जोडेर क्लोज गर्दा",
+            "zh": "当晚稍后：把最后一轮记账并结清买单",
+            "ko": "그날 밤 늦게: 마지막 잔을 내 탭에 올리고 마감 결제하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Two hours later at the same pub. Kenji and Hannah grab one last round, put it on Kenji's tab, and close out before heading home.",
+            "ja": "2時間後、同じパブにて。ケンジとハンナは最後の1杯をケンジのタブにまとめてもらい、帰る前にバーカウンターで精算します。",
+            "ne": "दुई घण्टापछि त्यही पबमा। केन्जी र हन्नाले अन्तिम राउन्ड केन्जीको ट्याबमा राख्छन् र घर फर्किनुअघि बिल क्लोज गर्छन्।",
+            "zh": "两小时后，同一家酒馆。健二和汉娜点了最后一杯记在健二的账单上，准备回家前到吧台结清离开。",
+            "ko": "두 시간 뒤 같은 펍. 켄지와 해나는 마지막 잔을 켄지의 탭에 함께 올리고 집으로 가기 전에 바에서 계산을 마칩니다."
+          },
+          "turns": [
+            {
+              "id": "l47-c2-t1",
+              "who": "Bartender",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Last round! Still keeping that tab open, or closing out?",
+              "spokenText": "Last round! Still keeping that tab open, or closing out?",
+              "highlights": [],
+              "meaning": {
+                "en": "Last round! Still keeping that tab open, or closing out?",
+                "ja": "ラストオーダーの分ですね！タブはまだ開けておきますか、それとも締めますか？",
+                "ne": "यो अन्तिम राउन्ड! ट्याब अझै खुला राख्ने कि क्लोज गर्ने?",
+                "zh": "最后一轮来啦！挂账单继续留着，还是现在结掉？",
+                "ko": "마지막 잔 나왔습니다! 탭 계속 열어 둘까요, 아니면 마감할까요?"
+              }
+            },
+            {
+              "id": "l47-c2-t2",
+              "who": "Kenji",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Put both of these on mine, and could I close out my tab?",
+              "spokenText": "Put both of these on mine, and could I close out my tab?",
+              "highlights": [
+                "Put both of these on mine",
+                "could I close out my tab?"
+              ],
+              "meaning": {
+                "en": "Put both of these on mine, and could I close out my tab?",
+                "ja": "この2杯とも私のにつけて、そのままタブを精算してもらえますか？",
+                "ne": "यी दुवै मेरोमा जोडिदिनुस्, अनि मेरो ट्याब पनि क्लोज गरिदिन मिल्छ?",
+                "zh": "这两杯都记我账上，然后能帮我把账结了吗？",
+                "ko": "이거 두 잔 다 제 걸로 올리고, 탭 마감 계산해 주실래요?"
+              }
+            },
+            {
+              "id": "l47-c2-t3",
+              "who": "Bartender",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "You got it! What's the last name on the card?",
+              "spokenText": "You got it! What's the last name on the card?",
+              "highlights": [],
+              "meaning": {
+                "en": "You got it! What's the last name on the card?",
+                "ja": "かしこまりました！カードの苗字は何ですか？",
+                "ne": "भइहाल्छ! कार्डमा भएको थर के हो नि?",
+                "zh": "没问题！请问卡上的姓氏是什么？",
+                "ko": "네! 카드에 적힌 성이 어떻게 되시나요?"
+              }
+            },
+            {
+              "id": "l47-c2-t4",
+              "who": "Kenji",
+              "avatar": "alex",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Last name is Sato. Thanks so much!",
+              "spokenText": "Last name is Sato. Thanks so much!",
+              "highlights": [
+                "Last name"
+              ],
+              "meaning": {
+                "en": "Last name is Sato. Thanks so much!",
+                "ja": "サトウです。ありがとうございます！",
+                "ne": "थर सातो हो। धेरै-धेरै धन्यवाद!",
+                "zh": "姓氏是 Sato，非常感谢！",
+                "ko": "성은 사토예요. 정말 감사합니다!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l47-vc-1",
+      "en": "We have eight local beers on tap tonight.",
+      "spokenText": "We have eight local beers on tap tonight.",
+      "practiceKind": "vocab",
+      "vocabWord": "on tap",
+      "vocabWordSpoken": "on tap",
+      "vocabShortGloss": {
+        "ja": "樽生",
+        "ne": "ट्याप बियर",
+        "zh": "现打生啤",
+        "ko": "생맥주 · 탭"
+      },
+      "vocabMeaningEn": "fresh cold beer poured directly from a tap handle instead of a bottle or can",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "on tap",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Bar & Tab Words",
+        "ja": "バー・会計単語",
+        "ne": "बार र ट्याब शब्द",
+        "zh": "酒吧与挂账词",
+        "ko": "바·탭 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: on tap",
+        "ja": "重要単語：on tap",
+        "ne": "मुख्य शब्द: on tap",
+        "zh": "核心词汇：on tap",
+        "ko": "핵심 단어: on tap"
+      },
+      "meaning": {
+        "en": "fresh cold beer poured directly from a tap handle instead of a bottle or can",
+        "ja": "瓶や缶ではなく、バーのサーバーから直接注ぐ新鮮な樽生ビール",
+        "ne": "बोतल वा क्यानको साटो सिधै ट्यापबाट खन्याइने ताजा बियर",
+        "zh": "不装在瓶罐里、直接从吧台酒头现打出来的冰镇生啤",
+        "ko": "병이나 캔이 아니라 탭에서 바로 따라 주는 시원한 생맥주"
+      },
+      "scene": "evening-night",
+      "seed": 47,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-vp-2",
+      "en": "Could I get a pint of your hazy IPA?",
+      "spokenText": "Could I get a pint of your hazy I P A?",
+      "practiceKind": "vocab",
+      "vocabWord": "IPA",
+      "vocabWordSpoken": "I P A",
+      "vocabShortGloss": {
+        "ja": "IPAビール",
+        "ne": "आईपीए बियर",
+        "zh": "IPA精酿啤酒",
+        "ko": "IPA 맥주"
+      },
+      "vocabMeaningEn": "India Pale Ale, a hoppy, aromatic craft beer often served hazy or citrusy",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "IPA",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Bar & Tab Words",
+        "ja": "バー・会計単語",
+        "ne": "बार र ट्याब शब्द",
+        "zh": "酒吧与挂账词",
+        "ko": "바·탭 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: IPA",
+        "ja": "重要単語：IPA",
+        "ne": "मुख्य शब्द: IPA",
+        "zh": "核心词汇：IPA",
+        "ko": "핵심 단어: IPA"
+      },
+      "meaning": {
+        "en": "India Pale Ale, a hoppy, aromatic craft beer often served hazy or citrusy",
+        "ja": "ホップの香りとほどよい苦味が特徴の人気クラフトビール（インディア・ペールエール）",
+        "ne": "फलफूल र हप्सको वास्ना आउने लोकप्रिय क्राफ्ट बियर",
+        "zh": "印度淡色艾尔啤酒，酒花香气浓郁、口感爽朗的常见精酿款式",
+        "ko": "홉의 향긋한 풍미와 쌉싸름한 맛이 특징인 인기 수제 맥주"
+      },
+      "scene": "evening-night",
+      "seed": 48,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-vp-3",
+      "en": "I'll just have a glass of the house wine, please.",
+      "spokenText": "I'll just have a glass of the house wine, please.",
+      "practiceKind": "vocab",
+      "vocabWord": "house wine",
+      "vocabWordSpoken": "house wine",
+      "vocabShortGloss": {
+        "ja": "ハウスワイン",
+        "ne": "हाउस वाइन",
+        "zh": "店选平价葡萄酒",
+        "ko": "하우스 와인"
+      },
+      "vocabMeaningEn": "the bar's standard affordable red, white, or sparkling wine poured by the glass",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "house wine",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Bar & Tab Words",
+        "ja": "バー・会計単語",
+        "ne": "बार र ट्याब शब्द",
+        "zh": "酒吧与挂账词",
+        "ko": "바·탭 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: house wine",
+        "ja": "重要単語：house wine",
+        "ne": "मुख्य शब्द: house wine",
+        "zh": "核心词汇：house wine",
+        "ko": "핵심 단어: house wine"
+      },
+      "meaning": {
+        "en": "the bar's standard affordable red, white, or sparkling wine poured by the glass",
+        "ja": "バーが定番としてグラスで提供している手頃な価格のワイン",
+        "ne": "बारमा गिलासअनुसार पाइने सामान्य र किफायती वाइन",
+        "zh": "酒吧默认按杯售卖、价格实惠的基础款葡萄酒",
+        "ko": "바에서 글라스로 부담 없이 내주는 기본 하우스 와인"
+      },
+      "scene": "evening-night",
+      "seed": 49,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-vc-3",
+      "en": "Well drinks are $7 during happy hour.",
+      "spokenText": "Well drinks are seven dollars during happy hour.",
+      "practiceKind": "vocab",
+      "vocabWord": "well drink",
+      "vocabWordSpoken": "well drink",
+      "vocabShortGloss": {
+        "ja": "定番カクテル",
+        "ne": "साधारण मिक्स्ड ड्रिंक",
+        "zh": "基础款调酒",
+        "ko": "기본 하우스 칵테일"
+      },
+      "vocabMeaningEn": "a simple two-ingredient cocktail made with the bar's standard lower-cost spirits",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "Well drinks",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Bar & Tab Words",
+        "ja": "バー・会計単語",
+        "ne": "बार र ट्याब शब्द",
+        "zh": "酒吧与挂账词",
+        "ko": "바·탭 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: well drink",
+        "ja": "重要単語：well drink",
+        "ne": "मुख्य शब्द: well drink",
+        "zh": "核心词汇：well drink",
+        "ko": "핵심 단어: well drink"
+      },
+      "meaning": {
+        "en": "a simple two-ingredient cocktail made with the bar's standard lower-cost spirits",
+        "ja": "お店の基本スピリッツと割り材で作るお手頃なシンプルカクテル（ウォッカソーダなど）",
+        "ne": "बारको सामान्य हाउस लिकरबाट बनाइने छरितो मिक्स्ड ड्रिंक",
+        "zh": "用吧台默认基础基酒调制的简单鸡尾酒（如伏特加苏打）",
+        "ko": "바의 기본 하우스 증류주와 탄산·주스를 섞어 만드는 기본 칵테일"
+      },
+      "scene": "evening-night",
+      "seed": 50,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-vc-4",
+      "en": "Their spicy ginger mocktail is super good.",
+      "spokenText": "Their spicy ginger mocktail is super good.",
+      "practiceKind": "vocab",
+      "vocabWord": "mocktail",
+      "vocabWordSpoken": "mocktail",
+      "vocabShortGloss": {
+        "ja": "ノンアルカクテル",
+        "ne": "नन-अल्कोहल ककटेल",
+        "zh": "无酒精特调",
+        "ko": "목테일(논알콜)"
+      },
+      "vocabMeaningEn": "a flavorful mixed cocktail made with zero alcohol",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "mocktail",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Bar & Tab Words",
+        "ja": "バー・会計単語",
+        "ne": "बार र ट्याब शब्द",
+        "zh": "酒吧与挂账词",
+        "ko": "바·탭 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: mocktail",
+        "ja": "重要単語：mocktail",
+        "ne": "मुख्य शब्द: mocktail",
+        "zh": "核心词汇：mocktail",
+        "ko": "핵심 단어: mocktail"
+      },
+      "meaning": {
+        "en": "a flavorful mixed cocktail made with zero alcohol",
+        "ja": "お酒を一切使わずに作る本格的なノンアルコールカクテル",
+        "ne": "अल्कोहल रत्तिभर नहाली बनाइएको स्वादिष्ट ककटेल",
+        "zh": "完全不含酒精的果味或香料特调饮品",
+        "ko": "알코올을 전혀 넣지 않고 칵테일처럼 만든 논알코올 음료"
+      },
+      "scene": "evening-night",
+      "seed": 51,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-vp-6",
+      "en": "Would you like that whiskey neat or on the rocks?",
+      "spokenText": "Would you like that whiskey neat or on the rocks?",
+      "practiceKind": "vocab",
+      "vocabWord": "neat vs. on the rocks",
+      "vocabWordSpoken": "neat versus on the rocks",
+      "vocabShortGloss": {
+        "ja": "ストレート／ロック",
+        "ne": "सादा वा बरफमा",
+        "zh": "纯饮/加冰块",
+        "ko": "니트 / 온더락"
+      },
+      "vocabMeaningEn": "whiskey or spirits poured straight at room temperature with no ice (neat) vs. poured over ice cubes (on the rocks)",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "neat or on the rocks",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Bar & Tab Words",
+        "ja": "バー・会計単語",
+        "ne": "बार र ट्याब शब्द",
+        "zh": "酒吧与挂账词",
+        "ko": "바·탭 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: neat vs. on the rocks",
+        "ja": "重要単語：neat vs. on the rocks",
+        "ne": "मुख्य शब्द: neat vs. on the rocks",
+        "zh": "核心词汇：neat vs. on the rocks",
+        "ko": "핵심 단어: neat vs. on the rocks"
+      },
+      "meaning": {
+        "en": "whiskey or spirits poured straight at room temperature with no ice (neat) vs. poured over ice cubes (on the rocks)",
+        "ja": "氷を入れず常温そのまま注ぐ（neat）か、氷入りのグラスに注ぐ（on the rocks）かの頼み方",
+        "ne": "बरफ नहाली सादा राख्नु (neat) वा बरफको टुक्रामाथि खन्याउनु (on the rocks)",
+        "zh": "不加冰块常温纯饮（neat）还是倒在冰块上喝（on the rocks）",
+        "ko": "얼음 없이 상온 원액 그대로 따르는 것(neat)과 얼음 위에 부어 마시는 것(on the rocks)"
+      },
+      "scene": "evening-night",
+      "seed": 52,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-vp-7",
+      "en": "Can I open a tab with this card, please?",
+      "spokenText": "Can I open a tab with this card, please?",
+      "practiceKind": "vocab",
+      "vocabWord": "open a tab",
+      "vocabWordSpoken": "open a tab",
+      "vocabShortGloss": {
+        "ja": "タブ（ツケ）を開く",
+        "ne": "ट्याब खोल्नु",
+        "zh": "开一张挂账单",
+        "ko": "탭을 열다"
+      },
+      "vocabMeaningEn": "leave your card on file at the bar so all your drinks go onto one running bill",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "open a tab",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Bar & Tab Words",
+        "ja": "バー・会計単語",
+        "ne": "बार र ट्याब शब्द",
+        "zh": "酒吧与挂账词",
+        "ko": "바·탭 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: open a tab",
+        "ja": "重要単語：open a tab",
+        "ne": "मुख्य शब्द: open a tab",
+        "zh": "核心词汇：open a tab",
+        "ko": "핵심 단어: open a tab"
+      },
+      "meaning": {
+        "en": "leave your card on file at the bar so all your drinks go onto one running bill",
+        "ja": "注文のたびに支払わず、カードを預けるか登録して最後にまとめて精算する仕組みを始めること",
+        "ne": "बारमा कार्ड दर्ता गरेर पछि एकैचोटि तिर्न चालु बिल खोल्नु",
+        "zh": "把银行卡留档在吧台，先把当晚点的一轮轮酒水累计在同一张账单上",
+        "ko": "매 잔마다 결제하지 않고 카드를 등록해 두어 나중에 한꺼번에 계산하기 시작하다"
+      },
+      "scene": "evening-night",
+      "seed": 53,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-vp-8",
+      "en": "Could I close out my tab under Patel?",
+      "spokenText": "Could I close out my tab under Patel?",
+      "practiceKind": "vocab",
+      "vocabWord": "close out",
+      "vocabWordSpoken": "close out",
+      "vocabShortGloss": {
+        "ja": "会計を締める",
+        "ne": "बिल तिरेर बन्द गर्नु",
+        "zh": "结账清账",
+        "ko": "마감 결제하다"
+      },
+      "vocabMeaningEn": "pay your final bar tab, sign the receipt, and pick up your card before leaving",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "close out",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Bar & Tab Words",
+        "ja": "バー・会計単語",
+        "ne": "बार र ट्याब शब्द",
+        "zh": "酒吧与挂账词",
+        "ko": "바·탭 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: close out",
+        "ja": "重要単語：close out",
+        "ne": "मुख्य शब्द: close out",
+        "zh": "核心词汇：close out",
+        "ko": "핵심 단어: close out"
+      },
+      "meaning": {
+        "en": "pay your final bar tab, sign the receipt, and pick up your card before leaving",
+        "ja": "帰る前にバーのタブを精算して支払いを完了すること",
+        "ne": "निस्कनुअघि आफ्नो बार ट्याबको पूरै पैसा तिरेर बन्द गर्नु",
+        "zh": "喝完准备离开时让酒保把挂账单打印出来结清付款",
+        "ko": "자리를 뜨기 전에 열어 둔 바 탭을 최종 결제하고 영수증에 서명하다"
+      },
+      "scene": "evening-night",
+      "seed": 54,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-vp-9",
+      "en": "Last call for drinks is at 1:30 AM.",
+      "spokenText": "Last call for drinks is at one thirty A M.",
+      "practiceKind": "vocab",
+      "vocabWord": "last call",
+      "vocabWordSpoken": "last call",
+      "vocabShortGloss": {
+        "ja": "ラストオーダー",
+        "ne": "अन्तिम अर्डर",
+        "zh": "最后一轮点酒",
+        "ko": "라스트 콜"
+      },
+      "vocabMeaningEn": "the bartender's final announcement for drink orders before the bar closes for the night",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "Last call",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Bar & Tab Words",
+        "ja": "バー・会計単語",
+        "ne": "बार र ट्याब शब्द",
+        "zh": "酒吧与挂账词",
+        "ko": "바·탭 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: last call",
+        "ja": "重要単語：last call",
+        "ne": "मुख्य शब्द: last call",
+        "zh": "核心词汇：last call",
+        "ko": "핵심 단어: last call"
+      },
+      "meaning": {
+        "en": "the bartender's final announcement for drink orders before the bar closes for the night",
+        "ja": "閉店前にバーテンダーが知らせる「最後のお酒の注文」タイム",
+        "ne": "बार बन्द हुनुअघि अन्तिम ड्रिंक अर्डर गर्न गरिने घोषणा",
+        "zh": "酒吧打烊前酒保提醒大家点最后一杯的时间",
+        "ko": "바 마감 전 마지막으로 주문을 받는 안내"
+      },
+      "scene": "evening-night",
+      "seed": 55,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-vp-10",
+      "en": "I've got this round - what are you having?",
+      "spokenText": "I've got this round, what are you having?",
+      "practiceKind": "vocab",
+      "vocabWord": "round",
+      "vocabWordSpoken": "round",
+      "vocabShortGloss": {
+        "ja": "みんなの一巡分",
+        "ne": "एक राउन्ड",
+        "zh": "一轮酒水",
+        "ko": "한 라운드(한 턱)"
+      },
+      "vocabMeaningEn": "one drink ordered and paid for at the same time for everyone in your group",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "round",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Bar & Tab Words",
+        "ja": "バー・会計単語",
+        "ne": "बार र ट्याब शब्द",
+        "zh": "酒吧与挂账词",
+        "ko": "바·탭 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: round",
+        "ja": "重要単語：round",
+        "ne": "मुख्य शब्द: round",
+        "zh": "核心词汇：round",
+        "ko": "핵심 단어: round"
+      },
+      "meaning": {
+        "en": "one drink ordered and paid for at the same time for everyone in your group",
+        "ja": "グループ全員の分を1杯ずつまとめて注文すること（「今回は私のおごり」でよく使う）",
+        "ne": "समूहका सबै जनाको लागि एकैपटक मगाइने एक-एक गिलास ड्रिंक",
+        "zh": "给同桌或同组每个人同时点好并买单的一轮酒",
+        "ko": "일행 모두를 위해 한 번에 한 잔씩 주문하고 결제하는 한 차례"
+      },
+      "scene": "evening-night",
+      "seed": 56,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-vp-11",
+      "en": "Have your driver's license ready for the ID check at the door.",
+      "spokenText": "Have your driver's license ready for the I D check at the door.",
+      "practiceKind": "vocab",
+      "vocabWord": "ID check",
+      "vocabWordSpoken": "I D check",
+      "vocabShortGloss": {
+        "ja": "年齢・身分証確認",
+        "ne": "आईडी जाँच",
+        "zh": "查验身份证件",
+        "ko": "신분증 검사"
+      },
+      "vocabMeaningEn": "showing a physical photo ID (driver's license or passport) to the bouncer at the door or bartender",
+      "vocabTopicSlug": "cafe-dining",
+      "exampleUnderline": "ID check",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Bar & Tab Words",
+        "ja": "バー・会計単語",
+        "ne": "बार र ट्याब शब्द",
+        "zh": "酒吧与挂账词",
+        "ko": "바·탭 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: ID check",
+        "ja": "重要単語：ID check",
+        "ne": "मुख्य शब्द: ID check",
+        "zh": "核心词汇：ID check",
+        "ko": "핵심 단어: ID check"
+      },
+      "meaning": {
+        "en": "showing a physical photo ID (driver's license or passport) to the bouncer at the door or bartender",
+        "ja": "入口のセキュリティ（bouncer）やバーテンダーに写真付き身分証（免許証・パスポート等）を提示すること",
+        "ne": "ढोकाको बाउन्सर वा बारटेन्डरलाई फोटोसहितको आईडी देखाउने जाँच",
+        "zh": "在门口安保或吧台处出示带照片的实体证件（驾照或护照）核验年龄",
+        "ko": "입구 보안 직원이나 바텐더에게 사진이 있는 실물 신분증을 보여 주고 확인받는 절차"
+      },
+      "scene": "evening-night",
+      "seed": 57,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-p-1",
+      "en": "What do you have on tap right now?",
+      "spokenText": "What do you have on tap right now?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Till six! Well drinks and local draft beers on tap are $6.",
+        "spokenText": "Till six! Well drinks and local draft beers on tap are six dollars."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "Checking draft options & happy hour specials - Easy openers when there isn't a paper menu in front of you; happy hour typically runs 4-6 PM on weekdays.",
+        "ja": "樽生ビール（on tap）のラインナップやハッピーアワーを聞く（手元にメニューがないときの自然な第一声です。ハッピーアワーは平日の夕方（16〜18時頃）に実施しているお店が多いです。）",
+        "ne": "ट्यापको बियर र ह्याप्पी आवरबारे सोधपुछ गर्दा (अगाडि मेनु नहुँदा कुरा सुरु गर्ने सजिलो तरिका; ह्याप्पी आवर प्रायः बेलुका ४-६ बजे चल्छ।)",
+        "zh": "打听有哪些现打生啤以及是否还在欢乐时光时段（手边没有酒单时最自然的开场白；欢乐时光多在工作日下午四点到六点。）",
+        "ko": "생맥주 리스트와 해피아워 진행 여부 묻기 (앞에 메뉴판이 없을 때 꺼내기 좋은 첫마디예요. 해피아워는 보통 평일 오후 4~6시에 운영해요.)"
+      },
+      "meaning": {
+        "en": "Checking draft options & happy hour specials",
+        "ja": "今、タップ（樽生）は何がありますか？",
+        "ne": "अहिले ट्यापमा के-के छ?",
+        "zh": "现在有哪些现打生啤？",
+        "ko": "지금 탭(생맥주)으로 뭐가 있나요?"
+      },
+      "scene": "evening-night",
+      "seed": 58,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l47-p-2",
+      "en": "Hey! Are you guys still doing happy hour?",
+      "spokenText": "Hey! Are you guys still doing happy hour?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Till six! Well drinks and local draft beers on tap are $6.",
+        "spokenText": "Till six! Well drinks and local draft beers on tap are six dollars."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "Checking draft options & happy hour specials - Easy openers when there isn't a paper menu in front of you; happy hour typically runs 4-6 PM on weekdays.",
+        "ja": "樽生ビール（on tap）のラインナップやハッピーアワーを聞く（手元にメニューがないときの自然な第一声です。ハッピーアワーは平日の夕方（16〜18時頃）に実施しているお店が多いです。）",
+        "ne": "ट्यापको बियर र ह्याप्पी आवरबारे सोधपुछ गर्दा (अगाडि मेनु नहुँदा कुरा सुरु गर्ने सजिलो तरिका; ह्याप्पी आवर प्रायः बेलुका ४-६ बजे चल्छ।)",
+        "zh": "打听有哪些现打生啤以及是否还在欢乐时光时段（手边没有酒单时最自然的开场白；欢乐时光多在工作日下午四点到六点。）",
+        "ko": "생맥주 리스트와 해피아워 진행 여부 묻기 (앞에 메뉴판이 없을 때 꺼내기 좋은 첫마디예요. 해피아워는 보통 평일 오후 4~6시에 운영해요.)"
+      },
+      "meaning": {
+        "en": "Checking draft options & happy hour specials",
+        "ja": "こんにちは！まだハッピーアワーはやっていますか？",
+        "ne": "हाय! तपाईंहरूको ह्याप्पी आवर अझै चलिरहेको छ?",
+        "zh": "嗨！你们现在还在欢乐时光时段吗？",
+        "ko": "안녕하세요! 지금도 해피아워 시간인가요?"
+      },
+      "scene": "evening-night",
+      "seed": 59,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l47-r-1",
+      "en": "Till six! Well drinks and local draft beers on tap are $6.",
+      "spokenText": "Till six! Well drinks and local draft beers on tap are six dollars.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "When someone says \"What do you have on tap right now?\" (Easy openers when there isn't a paper menu in front of you; happy hour typically runs 4-6 PM on weekdays.)",
+        "ja": "「What do you have on tap right now?」と言われたときの返事（手元にメニューがないときの自然な第一声です。ハッピーアワーは平日の夕方（16〜18時頃）に実施しているお店が多いです。）",
+        "ne": "\"What do you have on tap right now?\" भन्दा फर्काउने जवाफ (अगाडि मेनु नहुँदा कुरा सुरु गर्ने सजिलो तरिका; ह्याप्पी आवर प्रायः बेलुका ४-६ बजे चल्छ।)",
+        "zh": "当对方说“What do you have on tap right now?”时的回应（手边没有酒单时最自然的开场白；欢乐时光多在工作日下午四点到六点。）",
+        "ko": "\"What do you have on tap right now?\"라고 말을 걸어왔을 때의 대답 (앞에 메뉴판이 없을 때 꺼내기 좋은 첫마디예요. 해피아워는 보통 평일 오후 4~6시에 운영해요.)"
+      },
+      "meaning": {
+        "en": "Checking draft options & happy hour specials",
+        "ja": "6時までやっていますよ！基本カクテルと地元の樽生ビールが6ドルです。",
+        "ne": "छ बजेसम्म छ! साधारण मिक्स्ड ड्रिंक र ट्यापका लोकल बियर ६ डलरमा पाइन्छ।",
+        "zh": "到六点！基础调酒和本地现打生啤都是 6 美元。",
+        "ko": "6시까지예요! 하우스 기본 칵테일이랑 로컬 생맥주가 6달러예요."
+      },
+      "scene": "evening-night",
+      "seed": 60,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l47-p-3",
+      "en": "What can I pour for you tonight?",
+      "spokenText": "What can I pour for you tonight?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Could I get a hazy IPA and a vodka soda with lime?",
+        "spokenText": "Could I get a hazy I P A and a vodka soda with lime?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "Ordering draft beer, mixed drinks & house wine - Crisp phrasing cuts right through bar music; ordering \"house\" red or white gives you the bar's standard glass pour.",
+        "ja": "樽生ビール・割り物カクテル・ハウスワインを注文する（短くはっきり言うと音楽の中でも伝わります。ワインを手軽に頼みたいときは \"house\" が便利です。）",
+        "ne": "ट्याप बियर, मिक्स्ड ड्रिंक र हाउस वाइन अर्डर गर्दा (होहल्लामा छोटो र स्पष्ट वाक्य सजिलै बुझिन्छ; वाइनको मानक गिलास माग्न \"house\" भन्नुहोस्।)",
+        "zh": "点现打精酿啤酒、基础调酒或店选葡萄酒（短句最容易穿透背景音乐；想省心点一杯店里的招牌红白葡萄酒直接说 \"house\" 即可。）",
+        "ko": "생맥주, 칵테일, 하우스 와인 주문하기 (짧고 분명하게 말하면 시끄러운 음악 속에서도 잘 들려요. 기본 글라스 와인을 원할 땐 \"house\"라고 말하세요.)"
+      },
+      "meaning": {
+        "en": "Ordering draft beer, mixed drinks & house wine",
+        "ja": "今夜は何をお注ぎしましょうか？",
+        "ne": "आज साँझ तपाईंलाई के बनाइदिऊँ?",
+        "zh": "今晚想喝点什么？",
+        "ko": "오늘 밤 어떤 걸로 따라 드릴까요?"
+      },
+      "scene": "evening-night",
+      "seed": 61,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l47-r-2",
+      "en": "Could I get a hazy IPA and a vodka soda with lime?",
+      "spokenText": "Could I get a hazy I P A and a vodka soda with lime?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "When someone says \"What can I pour for you tonight?\" (Crisp phrasing cuts right through bar music; ordering \"house\" red or white gives you the bar's standard glass pour.)",
+        "ja": "「What can I pour for you tonight?」と言われたときの返事（短くはっきり言うと音楽の中でも伝わります。ワインを手軽に頼みたいときは \"house\" が便利です。）",
+        "ne": "\"What can I pour for you tonight?\" भन्दा फर्काउने जवाफ (होहल्लामा छोटो र स्पष्ट वाक्य सजिलै बुझिन्छ; वाइनको मानक गिलास माग्न \"house\" भन्नुहोस्।)",
+        "zh": "当对方说“What can I pour for you tonight?”时的回应（短句最容易穿透背景音乐；想省心点一杯店里的招牌红白葡萄酒直接说 \"house\" 即可。）",
+        "ko": "\"What can I pour for you tonight?\"라고 말을 걸어왔을 때의 대답 (짧고 분명하게 말하면 시끄러운 음악 속에서도 잘 들려요. 기본 글라스 와인을 원할 땐 \"house\"라고 말하세요.)"
+      },
+      "meaning": {
+        "en": "Ordering draft beer, mixed drinks & house wine",
+        "ja": "ヘイジーIPAと、ウォッカソーダのライム添えをもらえますか？",
+        "ne": "मलाई एउटा हेजी आईपीए र लाइम हालेको भोड्का सोडा दिन मिल्छ?",
+        "zh": "能给我来一杯浑浊 IPA，再加一杯青柠伏特加苏打吗？",
+        "ko": "헤이지 IPA 한 잔이랑 라임 넣은 보드카 소다 한 잔 주시겠어요?"
+      },
+      "scene": "evening-night",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-r-3",
+      "en": "I'll do the house cabernet, please.",
+      "spokenText": "I'll do the house cabernet, please.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "When someone says \"What can I pour for you tonight?\" (Crisp phrasing cuts right through bar music; ordering \"house\" red or white gives you the bar's standard glass pour.)",
+        "ja": "「What can I pour for you tonight?」と言われたときの返事（短くはっきり言うと音楽の中でも伝わります。ワインを手軽に頼みたいときは \"house\" が便利です。）",
+        "ne": "\"What can I pour for you tonight?\" भन्दा फर्काउने जवाफ (होहल्लामा छोटो र स्पष्ट वाक्य सजिलै बुझिन्छ; वाइनको मानक गिलास माग्न \"house\" भन्नुहोस्।)",
+        "zh": "当对方说“What can I pour for you tonight?”时的回应（短句最容易穿透背景音乐；想省心点一杯店里的招牌红白葡萄酒直接说 \"house\" 即可。）",
+        "ko": "\"What can I pour for you tonight?\"라고 말을 걸어왔을 때의 대답 (짧고 분명하게 말하면 시끄러운 음악 속에서도 잘 들려요. 기본 글라스 와인을 원할 땐 \"house\"라고 말하세요.)"
+      },
+      "meaning": {
+        "en": "Ordering draft beer, mixed drinks & house wine",
+        "ja": "ハウスワインのカベルネをお願いします。",
+        "ne": "म हाउस क्याबर्ने (रेड वाइन) लिन्छु नि।",
+        "zh": "我要一杯店选赤霞珠红酒，谢谢。",
+        "ko": "하우스 카베르네 와인으로 한 잔 주세요."
+      },
+      "scene": "evening-night",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-p-3b",
+      "en": "Would you like that whiskey neat or on the rocks?",
+      "spokenText": "Would you like that whiskey neat or on the rocks?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Could I do a bourbon on the rocks - or whiskey neat?",
+        "spokenText": "Could I do a bourbon on the rocks, or whiskey neat?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "Ordering spirits neat vs. on the rocks - Say \"neat\" for spirits poured straight at room temperature with no ice, and \"on the rocks\" for ice cubes.",
+        "ja": "ウイスキーなどをストレート（neat）かロックで頼む（氷なし・常温ストレートは neat、氷入りは on the rocks がバーでの定番ワードです。）",
+        "ne": "ह्विस्की वा बर्बन सादा (neat) वा बरफमा (on the rocks) माग्दा (बरफ नहाली सादा पिउन neat र बरफको टुक्रामाथि राखेर पिउन on the rocks भन्नुहोस्।)",
+        "zh": "点纯饮（neat）或加冰块（on the rocks）烈酒（不要冰块常温纯饮说 neat，倒在冰块上喝则说 on the rocks。）",
+        "ko": "위스키·버번 니트(neat) 또는 온더락 주문하기 (얼음 없이 상온 원액 그대로 마실 땐 neat, 얼음 위에 부어 마실 땐 on the rocks라고 말해요.)"
+      },
+      "meaning": {
+        "en": "Ordering spirits neat vs. on the rocks",
+        "ja": "そのウイスキーはストレートになさいますか、それともロックにしますか？",
+        "ne": "त्यो ह्विस्की सादा (neat) बनाइदिऊँ कि बरफ (on the rocks) हालेर?",
+        "zh": "这杯威士忌您要纯饮（neat）还是加冰块（on the rocks）？",
+        "ko": "그 위스키는 니트로 드릴까요, 온더락으로 드릴까요?"
+      },
+      "scene": "evening-night",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-r-4",
+      "en": "Could I do a bourbon on the rocks - or whiskey neat?",
+      "spokenText": "Could I do a bourbon on the rocks, or whiskey neat?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "When someone says \"Would you like that whiskey neat or on the rocks?\" (Say \"neat\" for spirits poured straight at room temperature with no ice, and \"on the rocks\" for ice cubes.)",
+        "ja": "「Would you like that whiskey neat or on the rocks?」と言われたときの返事（氷なし・常温ストレートは neat、氷入りは on the rocks がバーでの定番ワードです。）",
+        "ne": "\"Would you like that whiskey neat or on the rocks?\" भन्दा फर्काउने जवाफ (बरफ नहाली सादा पिउन neat र बरफको टुक्रामाथि राखेर पिउन on the rocks भन्नुहोस्।)",
+        "zh": "当对方说“Would you like that whiskey neat or on the rocks?”时的回应（不要冰块常温纯饮说 neat，倒在冰块上喝则说 on the rocks。）",
+        "ko": "\"Would you like that whiskey neat or on the rocks?\"라고 말을 걸어왔을 때의 대답 (얼음 없이 상온 원액 그대로 마실 땐 neat, 얼음 위에 부어 마실 땐 on the rocks라고 말해요.)"
+      },
+      "meaning": {
+        "en": "Ordering spirits neat vs. on the rocks",
+        "ja": "バーボンをロックで、それかウイスキーをストレートでもらえますか？",
+        "ne": "बर्बन बरफ हालेर (on the rocks) वा ह्विस्की सादा (neat) दिन मिल्छ?",
+        "zh": "可以来一杯加冰波本，或者纯饮威士忌吗？",
+        "ko": "버번 온더락이나 위스키 니트로 주실 수 있나요?"
+      },
+      "scene": "evening-night",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-r-4b",
+      "en": "Whiskey neat, please - no ice.",
+      "spokenText": "Whiskey neat, please, no ice.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "When someone says \"Would you like that whiskey neat or on the rocks?\" (Say \"neat\" for spirits poured straight at room temperature with no ice, and \"on the rocks\" for ice cubes.)",
+        "ja": "「Would you like that whiskey neat or on the rocks?」と言われたときの返事（氷なし・常温ストレートは neat、氷入りは on the rocks がバーでの定番ワードです。）",
+        "ne": "\"Would you like that whiskey neat or on the rocks?\" भन्दा फर्काउने जवाफ (बरफ नहाली सादा पिउन neat र बरफको टुक्रामाथि राखेर पिउन on the rocks भन्नुहोस्।)",
+        "zh": "当对方说“Would you like that whiskey neat or on the rocks?”时的回应（不要冰块常温纯饮说 neat，倒在冰块上喝则说 on the rocks。）",
+        "ko": "\"Would you like that whiskey neat or on the rocks?\"라고 말을 걸어왔을 때의 대답 (얼음 없이 상온 원액 그대로 마실 땐 neat, 얼음 위에 부어 마실 땐 on the rocks라고 말해요.)"
+      },
+      "meaning": {
+        "en": "Ordering spirits neat vs. on the rocks",
+        "ja": "ウイスキーをストレートでお願いします。氷なしで。",
+        "ne": "ह्विस्की सादा (neat) दिनुस् न - बरफ नराखी।",
+        "zh": "威士忌纯饮就好，不加冰，谢谢。",
+        "ko": "위스키 니트로 주세요, 얼음은 빼고요."
+      },
+      "scene": "evening-night",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-r-4c",
+      "en": "On the rocks would be great, thanks!",
+      "spokenText": "On the rocks would be great, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "When someone says \"Would you like that whiskey neat or on the rocks?\" (Say \"neat\" for spirits poured straight at room temperature with no ice, and \"on the rocks\" for ice cubes.)",
+        "ja": "「Would you like that whiskey neat or on the rocks?」と言われたときの返事（氷なし・常温ストレートは neat、氷入りは on the rocks がバーでの定番ワードです。）",
+        "ne": "\"Would you like that whiskey neat or on the rocks?\" भन्दा फर्काउने जवाफ (बरफ नहाली सादा पिउन neat र बरफको टुक्रामाथि राखेर पिउन on the rocks भन्नुहोस्।)",
+        "zh": "当对方说“Would you like that whiskey neat or on the rocks?”时的回应（不要冰块常温纯饮说 neat，倒在冰块上喝则说 on the rocks。）",
+        "ko": "\"Would you like that whiskey neat or on the rocks?\"라고 말을 걸어왔을 때의 대답 (얼음 없이 상온 원액 그대로 마실 땐 neat, 얼음 위에 부어 마실 땐 on the rocks라고 말해요.)"
+      },
+      "meaning": {
+        "en": "Ordering spirits neat vs. on the rocks",
+        "ja": "ロック（氷入り）でお願いします、ありがとう！",
+        "ne": "बरफ हालेर (on the rocks) बनाइदिनुभयो भने राम्रो हुन्छ, धन्यवाद!",
+        "zh": "加冰块喝就好，谢谢！",
+        "ko": "온더락으로 주시면 좋겠어요, 감사합니다!"
+      },
+      "scene": "evening-night",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-p-4-chunk1",
+      "en": "Do you guys have any non-alcoholic beers or mocktails?",
+      "spokenText": "Do you guys have any non-alcoholic beers or mocktails?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Zero alcohol in that ginger mocktail! Super refreshing.",
+        "spokenText": "Zero alcohol in that ginger mocktail! Super refreshing."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "Ordering zero-alcohol mocktails & double-checking drinks - Club soda with cranberry and lime looks like a cocktail without alcohol, and asking \"does that drink contain any alcohol?\" helps with creative menu names.",
+        "ja": "ノンアルコールのモクテルやソフトドリンクを頼む・お酒入りか確かめる（クランベリー＆ライム入りのクラブソーダはお酒を飲まない日の定番。オリジナル名のドリンクはお酒入りか確認すると安心です。）",
+        "ne": "नन-अल्कोहल मकटेल मगाउँदा र अल्कोहल छ कि पक्का गर्दा (अल्कोहल नपिउँदा क्र्यानबेरी र लाइम हालेको क्लब सोडा सहज विकल्प हो; अनौठो नाम भएका ड्रिंकमा अल्कोहल छ कि सोधिहाल्नु राम्रो हुन्छ।)",
+        "zh": "点无酒精饮品并确认特调是否不含酒精（不想喝酒时点苏打水加蔓越莓汁和青柠很常见；遇到名字花哨的招牌特调随口确认一次最稳妥。）",
+        "ko": "논알코올 목테일 주문하고 알코올 유무 확인하기 (술을 안 마실 때는 크랜베리와 라임을 넣은 클럽 소다가 가장 자연스럽고, 특이한 이름의 메뉴는 알코올 여부를 먼저 확인하면 좋아요.)"
+      },
+      "meaning": {
+        "en": "Ordering zero-alcohol mocktails & double-checking drinks",
+        "ja": "ノンアルコールビールかモクテルはありますか？なければクラブソーダのクランベリー＆ライム割りにします。",
+        "ne": "नन-अल्कोहलिक बियर वा मकटेल छ कि? नत्र क्र्यानबेरी र लाइम हालेको क्लब सोडा दिनुस् है।",
+        "zh": "请问你们有无醇啤酒或无酒精特调吗？没有的话我就点苏打水加蔓越莓汁和青柠。",
+        "ko": "논알코올 맥주나 목테일이 있나요? 아니면 클럽 소다에 크랜베리랑 라임 넣어서 주세요."
+      },
+      "scene": "evening-night",
+      "seed": 68,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-p-4-chunk2",
+      "en": "Or I'll do club soda with cranberry and lime.",
+      "spokenText": "Or I'll do club soda with cranberry and lime.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "Ordering zero-alcohol mocktails & double-checking drinks - Club soda with cranberry and lime looks like a cocktail without alcohol, and asking \"does that drink contain any alcohol?\" helps with creative menu names.",
+        "ja": "ノンアルコールのモクテルやソフトドリンクを頼む・お酒入りか確かめる（クランベリー＆ライム入りのクラブソーダはお酒を飲まない日の定番。オリジナル名のドリンクはお酒入りか確認すると安心です。）",
+        "ne": "नन-अल्कोहल मकटेल मगाउँदा र अल्कोहल छ कि पक्का गर्दा (अल्कोहल नपिउँदा क्र्यानबेरी र लाइम हालेको क्लब सोडा सहज विकल्प हो; अनौठो नाम भएका ड्रिंकमा अल्कोहल छ कि सोधिहाल्नु राम्रो हुन्छ।)",
+        "zh": "点无酒精饮品并确认特调是否不含酒精（不想喝酒时点苏打水加蔓越莓汁和青柠很常见；遇到名字花哨的招牌特调随口确认一次最稳妥。）",
+        "ko": "논알코올 목테일 주문하고 알코올 유무 확인하기 (술을 안 마실 때는 크랜베리와 라임을 넣은 클럽 소다가 가장 자연스럽고, 특이한 이름의 메뉴는 알코올 여부를 먼저 확인하면 좋아요.)"
+      },
+      "meaning": {
+        "en": "Ordering zero-alcohol mocktails & double-checking drinks",
+        "ja": "ノンアルコールビールかモクテルはありますか？なければクラブソーダのクランベリー＆ライム割りにします。",
+        "ne": "नन-अल्कोहलिक बियर वा मकटेल छ कि? नत्र क्र्यानबेरी र लाइम हालेको क्लब सोडा दिनुस् है।",
+        "zh": "请问你们有无醇啤酒或无酒精特调吗？没有的话我就点苏打水加蔓越莓汁和青柠。",
+        "ko": "논알코올 맥주나 목테일이 있나요? 아니면 클럽 소다에 크랜베리랑 라임 넣어서 주세요."
+      },
+      "scene": "evening-night",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-p-5",
+      "en": "Just checking - does that drink contain any alcohol?",
+      "spokenText": "Just checking, does that drink contain any alcohol?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Zero alcohol in that ginger mocktail! Super refreshing.",
+        "spokenText": "Zero alcohol in that ginger mocktail! Super refreshing."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "Ordering zero-alcohol mocktails & double-checking drinks - Club soda with cranberry and lime looks like a cocktail without alcohol, and asking \"does that drink contain any alcohol?\" helps with creative menu names.",
+        "ja": "ノンアルコールのモクテルやソフトドリンクを頼む・お酒入りか確かめる（クランベリー＆ライム入りのクラブソーダはお酒を飲まない日の定番。オリジナル名のドリンクはお酒入りか確認すると安心です。）",
+        "ne": "नन-अल्कोहल मकटेल मगाउँदा र अल्कोहल छ कि पक्का गर्दा (अल्कोहल नपिउँदा क्र्यानबेरी र लाइम हालेको क्लब सोडा सहज विकल्प हो; अनौठो नाम भएका ड्रिंकमा अल्कोहल छ कि सोधिहाल्नु राम्रो हुन्छ।)",
+        "zh": "点无酒精饮品并确认特调是否不含酒精（不想喝酒时点苏打水加蔓越莓汁和青柠很常见；遇到名字花哨的招牌特调随口确认一次最稳妥。）",
+        "ko": "논알코올 목테일 주문하고 알코올 유무 확인하기 (술을 안 마실 때는 크랜베리와 라임을 넣은 클럽 소다가 가장 자연스럽고, 특이한 이름의 메뉴는 알코올 여부를 먼저 확인하면 좋아요.)"
+      },
+      "meaning": {
+        "en": "Ordering zero-alcohol mocktails & double-checking drinks",
+        "ja": "念のため確認なんですが、そのドリンクにお酒は入っていますか？",
+        "ne": "पक्का गर्न सोधेको है - त्यो ड्रिंकमा अल्कोहल त मिसाइएको छैन नि?",
+        "zh": "想确认一下，那杯特调里面含有酒精吗？",
+        "ko": "확인차 여쭤보는데, 그 음료에 알코올이 들어가나요?"
+      },
+      "scene": "evening-night",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-r-5",
+      "en": "Zero alcohol in that ginger mocktail! Super refreshing.",
+      "spokenText": "Zero alcohol in that ginger mocktail! Super refreshing.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you guys have any non-alcoholic beers or mocktails? Or I'll do club soda with cranberry and lime.\" (Club soda with cranberry and lime looks like a cocktail without alcohol, and asking \"does that drink contain any alcohol?\" helps with creative menu names.)",
+        "ja": "「Do you guys have any non-alcoholic beers or mocktails? Or I'll do club soda with cranberry and lime.」と言われたときの返事（クランベリー＆ライム入りのクラブソーダはお酒を飲まない日の定番。オリジナル名のドリンクはお酒入りか確認すると安心です。）",
+        "ne": "\"Do you guys have any non-alcoholic beers or mocktails? Or I'll do club soda with cranberry and lime.\" भन्दा फर्काउने जवाफ (अल्कोहल नपिउँदा क्र्यानबेरी र लाइम हालेको क्लब सोडा सहज विकल्प हो; अनौठो नाम भएका ड्रिंकमा अल्कोहल छ कि सोधिहाल्नु राम्रो हुन्छ।)",
+        "zh": "当对方说“Do you guys have any non-alcoholic beers or mocktails? Or I'll do club soda with cranberry and lime.”时的回应（不想喝酒时点苏打水加蔓越莓汁和青柠很常见；遇到名字花哨的招牌特调随口确认一次最稳妥。）",
+        "ko": "\"Do you guys have any non-alcoholic beers or mocktails? Or I'll do club soda with cranberry and lime.\"라고 말을 걸어왔을 때의 대답 (술을 안 마실 때는 크랜베리와 라임을 넣은 클럽 소다가 가장 자연스럽고, 특이한 이름의 메뉴는 알코올 여부를 먼저 확인하면 좋아요.)"
+      },
+      "meaning": {
+        "en": "Ordering zero-alcohol mocktails & double-checking drinks",
+        "ja": "そのジンジャーモクテルはお酒ゼロですよ！すごく爽やかで人気です。",
+        "ne": "त्यो जिन्जर मकटेलमा अल्कोहल पटक्कै छैन! एकदम ताजा र मिठो छ।",
+        "zh": "那杯姜味无酒精特调完全不含酒精，喝起来特别清爽！",
+        "ko": "그 진저 목테일은 알코올이 전혀 안 들어가요! 정말 상쾌해요."
+      },
+      "scene": "evening-night",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-p-6",
+      "en": "Could I do another one of these, please?",
+      "spokenText": "Could I do another one of these, please?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Coming right up! Here's a water and our kitchen menu.",
+        "spokenText": "Coming right up! Here's a water and our kitchen menu."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "Reordering the same drink, pacing with water & asking for food - Ordering a water round between drinks is completely normal at every bar, and many bars run a kitchen menu alongside drinks.",
+        "ja": "同じドリンクのおかわり・お水で一息つく・フードメニューを頼む（お酒の合間に「今回はお水で」と頼むのはごく普通のこと。バーテンダーも快く出してくれます。）",
+        "ne": "फेरि उही ड्रिंक मगाउँदा, पानी पिउँदा र खानाको मेनु माग्दा (ड्रिंक्सको बीचमा पानी मगाउनु बारमा एकदम सामान्य हो; धेरै बारमा खानाको मेनु पनि हुन्छ।)",
+        "zh": "再来一杯、点杯水缓一缓或要食物菜单（喝酒间隙点杯白水缓缓在酒吧非常普遍，很多酒吧也兼营小吃餐食。）",
+        "ko": "같은 음료 추가 주문, 물로 템포 조절 & 안주 메뉴판 요청 (중간에 물 한 잔을 시켜 템포를 조절하는 건 아주 자연스럽고, 안주를 함께 파는 바도 많아요.)"
+      },
+      "meaning": {
+        "en": "Reordering the same drink, pacing with water & asking for food",
+        "ja": "これと同じものをもう1杯もらえますか？",
+        "ne": "यही ड्रिंक अर्को एक गिलास दिन मिल्छ?",
+        "zh": "可以再给我来一杯这个吗？",
+        "ko": "이걸로 한 잔 더 주시겠어요?"
+      },
+      "scene": "evening-night",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-p-7-chunk1",
+      "en": "Just a glass of water for me this time.",
+      "spokenText": "Just a glass of water for me this time.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Coming right up! Here's a water and our kitchen menu.",
+        "spokenText": "Coming right up! Here's a water and our kitchen menu."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "Reordering the same drink, pacing with water & asking for food - Ordering a water round between drinks is completely normal at every bar, and many bars run a kitchen menu alongside drinks.",
+        "ja": "同じドリンクのおかわり・お水で一息つく・フードメニューを頼む（お酒の合間に「今回はお水で」と頼むのはごく普通のこと。バーテンダーも快く出してくれます。）",
+        "ne": "फेरि उही ड्रिंक मगाउँदा, पानी पिउँदा र खानाको मेनु माग्दा (ड्रिंक्सको बीचमा पानी मगाउनु बारमा एकदम सामान्य हो; धेरै बारमा खानाको मेनु पनि हुन्छ।)",
+        "zh": "再来一杯、点杯水缓一缓或要食物菜单（喝酒间隙点杯白水缓缓在酒吧非常普遍，很多酒吧也兼营小吃餐食。）",
+        "ko": "같은 음료 추가 주문, 물로 템포 조절 & 안주 메뉴판 요청 (중간에 물 한 잔을 시켜 템포를 조절하는 건 아주 자연스럽고, 안주를 함께 파는 바도 많아요.)"
+      },
+      "meaning": {
+        "en": "Reordering the same drink, pacing with water & asking for food",
+        "ja": "今回はお水1杯だけでお願いします。あと、フードメニューも見せてもらえますか？",
+        "ne": "यसपटक मलाई एक गिलास पानी मात्र दिनुस् न - अनि फुड मेनु हेर्न मिल्छ?",
+        "zh": "这次先给我一杯水就好，谢谢，顺便能看下餐食菜单吗？",
+        "ko": "이번엔 물 한 잔만 주시고, 혹시 푸드 메뉴판도 볼 수 있을까요?"
+      },
+      "scene": "evening-night",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-p-7-chunk2",
+      "en": "Also, could we see a food menu?",
+      "spokenText": "Also, could we see a food menu?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "Reordering the same drink, pacing with water & asking for food - Ordering a water round between drinks is completely normal at every bar, and many bars run a kitchen menu alongside drinks.",
+        "ja": "同じドリンクのおかわり・お水で一息つく・フードメニューを頼む（お酒の合間に「今回はお水で」と頼むのはごく普通のこと。バーテンダーも快く出してくれます。）",
+        "ne": "फेरि उही ड्रिंक मगाउँदा, पानी पिउँदा र खानाको मेनु माग्दा (ड्रिंक्सको बीचमा पानी मगाउनु बारमा एकदम सामान्य हो; धेरै बारमा खानाको मेनु पनि हुन्छ।)",
+        "zh": "再来一杯、点杯水缓一缓或要食物菜单（喝酒间隙点杯白水缓缓在酒吧非常普遍，很多酒吧也兼营小吃餐食。）",
+        "ko": "같은 음료 추가 주문, 물로 템포 조절 & 안주 메뉴판 요청 (중간에 물 한 잔을 시켜 템포를 조절하는 건 아주 자연스럽고, 안주를 함께 파는 바도 많아요.)"
+      },
+      "meaning": {
+        "en": "Reordering the same drink, pacing with water & asking for food",
+        "ja": "今回はお水1杯だけでお願いします。あと、フードメニューも見せてもらえますか？",
+        "ne": "यसपटक मलाई एक गिलास पानी मात्र दिनुस् न - अनि फुड मेनु हेर्न मिल्छ?",
+        "zh": "这次先给我一杯水就好，谢谢，顺便能看下餐食菜单吗？",
+        "ko": "이번엔 물 한 잔만 주시고, 혹시 푸드 메뉴판도 볼 수 있을까요?"
+      },
+      "scene": "evening-night",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-r-6",
+      "en": "Coming right up! Here's a water and our kitchen menu.",
+      "spokenText": "Coming right up! Here's a water and our kitchen menu.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Happy Hour & Drafts",
+        "ja": "ハッピーアワー＆樽生",
+        "ne": "ह्याप्पी आवर र ड्रिंक्स",
+        "zh": "欢乐时光与生啤",
+        "ko": "해피아워·생맥주"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could I do another one of these, please?\" (Ordering a water round between drinks is completely normal at every bar, and many bars run a kitchen menu alongside drinks.)",
+        "ja": "「Could I do another one of these, please?」と言われたときの返事（お酒の合間に「今回はお水で」と頼むのはごく普通のこと。バーテンダーも快く出してくれます。）",
+        "ne": "\"Could I do another one of these, please?\" भन्दा फर्काउने जवाफ (ड्रिंक्सको बीचमा पानी मगाउनु बारमा एकदम सामान्य हो; धेरै बारमा खानाको मेनु पनि हुन्छ।)",
+        "zh": "当对方说“Could I do another one of these, please?”时的回应（喝酒间隙点杯白水缓缓在酒吧非常普遍，很多酒吧也兼营小吃餐食。）",
+        "ko": "\"Could I do another one of these, please?\"라고 말을 걸어왔을 때의 대답 (중간에 물 한 잔을 시켜 템포를 조절하는 건 아주 자연스럽고, 안주를 함께 파는 바도 많아요.)"
+      },
+      "meaning": {
+        "en": "Reordering the same drink, pacing with water & asking for food",
+        "ja": "すぐお持ちしますね！お水とフードメニューをどうぞ。",
+        "ne": "अहिल्यै आउँछ! ल पानी र खानाको मेनु लिनुस्।",
+        "zh": "马上好！水给您倒好，这是餐食菜单。",
+        "ko": "금방 드릴게요! 물이랑 주방 메뉴판 여기 있습니다."
+      },
+      "scene": "evening-night",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-p-8",
+      "en": "Hey, can I see your ID at the door?",
+      "spokenText": "Hey, can I see your I D at the door?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, of course - here's my ID.",
+        "spokenText": "Yeah, of course, here's my I D."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Tabs, Rounds & Closing",
+        "ja": "タブ・おごり合い・精算",
+        "ne": "ट्याब र बिल क्लोज",
+        "zh": "挂账请客与结账",
+        "ko": "바 탭·라운드·마감"
+      },
+      "contextCue": {
+        "en": "Handling the door ID check & opening a tab vs. paying now - Opening a tab holds your card on file so you don't swipe every drink; paying right away makes sense if you're only having one.",
+        "ja": "入口でのID確認と、タブを開くかその場で払うかの返答（タブを開くとカードを預けて後からまとめて払えます。1杯だけで帰るときはその場で精算するのがスマートです。）",
+        "ne": "ढोकामा आईडी देखाउँदा अनि ट्याब खोल्ने कि त्यतिबेलै तिर्ने भन्दा (ट्याब खोल्दा पटक-पटक कार्ड घोट्नुपर्दैन; एक गिलास मात्र पिउने भए त्यतिबेलै क्लोज गर्नु राम्रो हुन्छ।)",
+        "zh": "配合门口查证件，并决定先挂账还是直接结账（开挂账单不用每点一杯就刷一次卡；如果只喝一杯就走，当场结清最干脆。）",
+        "ko": "입구 신분증 확인 & 바 탭 열기 또는 바로 결제하기 (탭을 열어 두면 매번 카드를 꺼내지 않아도 되고, 한 잔만 마실 거면 바로 결제하는 게 편해요.)"
+      },
+      "meaning": {
+        "en": "Handling the door ID check & opening a tab vs. paying now",
+        "ja": "こんばんは、入口で身分証明書を拝見できますか？",
+        "ne": "हाय, ढोकामा तपाईंको आईडी हेर्न मिल्छ?",
+        "zh": "你好，请在门口出示一下身份证件好吗？",
+        "ko": "안녕하세요, 입구에서 신분증 좀 보여 주시겠어요?"
+      },
+      "scene": "evening-night",
+      "seed": 76,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l47-p-9",
+      "en": "Want to open a tab or close it out right now?",
+      "spokenText": "Want to open a tab or close it out right now?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, of course - here's my ID.",
+        "spokenText": "Yeah, of course, here's my I D."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Tabs, Rounds & Closing",
+        "ja": "タブ・おごり合い・精算",
+        "ne": "ट्याब र बिल क्लोज",
+        "zh": "挂账请客与结账",
+        "ko": "바 탭·라운드·마감"
+      },
+      "contextCue": {
+        "en": "Handling the door ID check & opening a tab vs. paying now - Opening a tab holds your card on file so you don't swipe every drink; paying right away makes sense if you're only having one.",
+        "ja": "入口でのID確認と、タブを開くかその場で払うかの返答（タブを開くとカードを預けて後からまとめて払えます。1杯だけで帰るときはその場で精算するのがスマートです。）",
+        "ne": "ढोकामा आईडी देखाउँदा अनि ट्याब खोल्ने कि त्यतिबेलै तिर्ने भन्दा (ट्याब खोल्दा पटक-पटक कार्ड घोट्नुपर्दैन; एक गिलास मात्र पिउने भए त्यतिबेलै क्लोज गर्नु राम्रो हुन्छ।)",
+        "zh": "配合门口查证件，并决定先挂账还是直接结账（开挂账单不用每点一杯就刷一次卡；如果只喝一杯就走，当场结清最干脆。）",
+        "ko": "입구 신분증 확인 & 바 탭 열기 또는 바로 결제하기 (탭을 열어 두면 매번 카드를 꺼내지 않아도 되고, 한 잔만 마실 거면 바로 결제하는 게 편해요.)"
+      },
+      "meaning": {
+        "en": "Handling the door ID check & opening a tab vs. paying now",
+        "ja": "タブを開いておきますか、それとも今お会計しますか？",
+        "ne": "ट्याब खोल्ने कि अहिल्यै पैसा तिर्ने हो?",
+        "zh": "是要开个挂账单，还是现在直接买单？",
+        "ko": "탭을 열어 둘까요, 아니면 지금 바로 계산하실래요?"
+      },
+      "scene": "evening-night",
+      "seed": 77,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l47-r-7",
+      "en": "Yeah, of course - here's my ID.",
+      "spokenText": "Yeah, of course, here's my I D.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Tabs, Rounds & Closing",
+        "ja": "タブ・おごり合い・精算",
+        "ne": "ट्याब र बिल क्लोज",
+        "zh": "挂账请客与结账",
+        "ko": "바 탭·라운드·마감"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, can I see your ID at the door?\" (Opening a tab holds your card on file so you don't swipe every drink; paying right away makes sense if you're only having one.)",
+        "ja": "「Hey, can I see your ID at the door?」と言われたときの返事（タブを開くとカードを預けて後からまとめて払えます。1杯だけで帰るときはその場で精算するのがスマートです。）",
+        "ne": "\"Hey, can I see your ID at the door?\" भन्दा फर्काउने जवाफ (ट्याब खोल्दा पटक-पटक कार्ड घोट्नुपर्दैन; एक गिलास मात्र पिउने भए त्यतिबेलै क्लोज गर्नु राम्रो हुन्छ।)",
+        "zh": "当对方说“Hey, can I see your ID at the door?”时的回应（开挂账单不用每点一杯就刷一次卡；如果只喝一杯就走，当场结清最干脆。）",
+        "ko": "\"Hey, can I see your ID at the door?\"라고 말을 걸어왔을 때의 대답 (탭을 열어 두면 매번 카드를 꺼내지 않아도 되고, 한 잔만 마실 거면 바로 결제하는 게 편해요.)"
+      },
+      "meaning": {
+        "en": "Handling the door ID check & opening a tab vs. paying now",
+        "ja": "はい、もちろんです。どうぞ（身分証です）。",
+        "ne": "हजुर, भइहाल्छ नि - लिनुस् मेरो आईडी।",
+        "zh": "好的当然，给您看我的证件。",
+        "ko": "네, 물론이죠. 여기 신분증이요."
+      },
+      "scene": "evening-night",
+      "seed": 78,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l47-r-8",
+      "en": "Can I open a tab and keep it open, please?",
+      "spokenText": "Can I open a tab and keep it open, please?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Tabs, Rounds & Closing",
+        "ja": "タブ・おごり合い・精算",
+        "ne": "ट्याब र बिल क्लोज",
+        "zh": "挂账请客与结账",
+        "ko": "바 탭·라운드·마감"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, can I see your ID at the door?\" (Opening a tab holds your card on file so you don't swipe every drink; paying right away makes sense if you're only having one.)",
+        "ja": "「Hey, can I see your ID at the door?」と言われたときの返事（タブを開くとカードを預けて後からまとめて払えます。1杯だけで帰るときはその場で精算するのがスマートです。）",
+        "ne": "\"Hey, can I see your ID at the door?\" भन्दा फर्काउने जवाफ (ट्याब खोल्दा पटक-पटक कार्ड घोट्नुपर्दैन; एक गिलास मात्र पिउने भए त्यतिबेलै क्लोज गर्नु राम्रो हुन्छ।)",
+        "zh": "当对方说“Hey, can I see your ID at the door?”时的回应（开挂账单不用每点一杯就刷一次卡；如果只喝一杯就走，当场结清最干脆。）",
+        "ko": "\"Hey, can I see your ID at the door?\"라고 말을 걸어왔을 때의 대답 (탭을 열어 두면 매번 카드를 꺼내지 않아도 되고, 한 잔만 마실 거면 바로 결제하는 게 편해요.)"
+      },
+      "meaning": {
+        "en": "Handling the door ID check & opening a tab vs. paying now",
+        "ja": "タブを開いて、そのまま開けたままにしてもらえますか？",
+        "ne": "ट्याब खोलेर अहिले खुलै राखिदिन मिल्छ?",
+        "zh": "可以开一张挂账单先留着吗？",
+        "ko": "탭 열고 계속 열어 두실 수 있나요?"
+      },
+      "scene": "evening-night",
+      "seed": 79,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l47-r-9",
+      "en": "Let's pay separately and close it out right now, thanks!",
+      "spokenText": "Let's pay separately and close it out right now, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Tabs, Rounds & Closing",
+        "ja": "タブ・おごり合い・精算",
+        "ne": "ट्याब र बिल क्लोज",
+        "zh": "挂账请客与结账",
+        "ko": "바 탭·라운드·마감"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, can I see your ID at the door?\" (Opening a tab holds your card on file so you don't swipe every drink; paying right away makes sense if you're only having one.)",
+        "ja": "「Hey, can I see your ID at the door?」と言われたときの返事（タブを開くとカードを預けて後からまとめて払えます。1杯だけで帰るときはその場で精算するのがスマートです。）",
+        "ne": "\"Hey, can I see your ID at the door?\" भन्दा फर्काउने जवाफ (ट्याब खोल्दा पटक-पटक कार्ड घोट्नुपर्दैन; एक गिलास मात्र पिउने भए त्यतिबेलै क्लोज गर्नु राम्रो हुन्छ।)",
+        "zh": "当对方说“Hey, can I see your ID at the door?”时的回应（开挂账单不用每点一杯就刷一次卡；如果只喝一杯就走，当场结清最干脆。）",
+        "ko": "\"Hey, can I see your ID at the door?\"라고 말을 걸어왔을 때의 대답 (탭을 열어 두면 매번 카드를 꺼내지 않아도 되고, 한 잔만 마실 거면 바로 결제하는 게 편해요.)"
+      },
+      "meaning": {
+        "en": "Handling the door ID check & opening a tab vs. paying now",
+        "ja": "別々に払って今ここで精算しますね、ありがとう！",
+        "ne": "छुट्टाछुट्टै तिरेर अहिल्यै क्लोज गरौँ, धन्यवाद!",
+        "zh": "我们各自付，现在直接结掉吧，谢谢！",
+        "ko": "각자 따로 계산해서 지금 바로 결제할게요, 감사합니다!"
+      },
+      "scene": "evening-night",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-p-10",
+      "en": "I've got this round - what are you having?",
+      "spokenText": "I've got this round, what are you having?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Thanks! I've got the next round.",
+        "spokenText": "Thanks! I've got the next round."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Tabs, Rounds & Closing",
+        "ja": "タブ・おごり合い・精算",
+        "ne": "ट्याब र बिल क्लोज",
+        "zh": "挂账请客与结账",
+        "ko": "바 탭·라운드·마감"
+      },
+      "contextCue": {
+        "en": "Trading rounds with friends & putting drinks on your tab - Trading rounds is an easy rhythm with one or two friends; saying \"on mine\" tells the bartender which tab gets both drinks.",
+        "ja": "友達と1杯ずつおごり合う・まとめて自分のタブにつける（少人数の友達と飲みに行くときは「今回は私、次は君」と順番に頼むと会計もスマートです。）",
+        "ne": "साथीहरूसँग राउन्ड बाँड्दा र आफ्नो ट्याबमा ड्रिंक जोड्दा (मिल्ने साथीहरूसँग पालैपालो एक-एक राउन्ड तिर्ने चलन रमाइलो हुन्छ; बारटेन्डरलाई \"on mine\" भन्दा मेरो ट्याबमा लेख्नुस् भन्नु हो।)",
+        "zh": "和朋友轮流请酒并把酒水记在自己账上（和一两个朋友小聚时轮流买单很常见；对酒保说 \"on mine\" 就是全记在我名下。）",
+        "ko": "친구들과 한 라운드씩 사고 내 탭에 올리기 (친한 친구 한두 명과 마실 땐 번갈아 한 잔씩 사는 게 자연스럽고, 바텐더에겐 \"on mine\"이라고 말하면 내 탭에 올라가요.)"
+      },
+      "meaning": {
+        "en": "Trading rounds with friends & putting drinks on your tab",
+        "ja": "この1杯は私が出すよ。何飲む？",
+        "ne": "यो राउन्ड मेरो तर्फबाट - के पिउँछौ?",
+        "zh": "这一轮我请，你喝什么？",
+        "ko": "이번 잔은 내가 살게. 뭐 마실래?"
+      },
+      "scene": "evening-night",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-p-11",
+      "en": "Put both of these on mine, please.",
+      "spokenText": "Put both of these on mine, please.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Thanks! I've got the next round.",
+        "spokenText": "Thanks! I've got the next round."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Tabs, Rounds & Closing",
+        "ja": "タブ・おごり合い・精算",
+        "ne": "ट्याब र बिल क्लोज",
+        "zh": "挂账请客与结账",
+        "ko": "바 탭·라운드·마감"
+      },
+      "contextCue": {
+        "en": "Trading rounds with friends & putting drinks on your tab - Trading rounds is an easy rhythm with one or two friends; saying \"on mine\" tells the bartender which tab gets both drinks.",
+        "ja": "友達と1杯ずつおごり合う・まとめて自分のタブにつける（少人数の友達と飲みに行くときは「今回は私、次は君」と順番に頼むと会計もスマートです。）",
+        "ne": "साथीहरूसँग राउन्ड बाँड्दा र आफ्नो ट्याबमा ड्रिंक जोड्दा (मिल्ने साथीहरूसँग पालैपालो एक-एक राउन्ड तिर्ने चलन रमाइलो हुन्छ; बारटेन्डरलाई \"on mine\" भन्दा मेरो ट्याबमा लेख्नुस् भन्नु हो।)",
+        "zh": "和朋友轮流请酒并把酒水记在自己账上（和一两个朋友小聚时轮流买单很常见；对酒保说 \"on mine\" 就是全记在我名下。）",
+        "ko": "친구들과 한 라운드씩 사고 내 탭에 올리기 (친한 친구 한두 명과 마실 땐 번갈아 한 잔씩 사는 게 자연스럽고, 바텐더에겐 \"on mine\"이라고 말하면 내 탭에 올라가요.)"
+      },
+      "meaning": {
+        "en": "Trading rounds with friends & putting drinks on your tab",
+        "ja": "この2杯とも私のタブにつけてください。",
+        "ne": "यी दुवै ड्रिंक मेरो ट्याबमा जोडिदिनुस् न।",
+        "zh": "这两杯都记在我账上吧，谢谢。",
+        "ko": "이거 두 잔 다 제 탭에 올려 주세요."
+      },
+      "scene": "evening-night",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-r-10",
+      "en": "Thanks! I've got the next round.",
+      "spokenText": "Thanks! I've got the next round.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Tabs, Rounds & Closing",
+        "ja": "タブ・おごり合い・精算",
+        "ne": "ट्याब र बिल क्लोज",
+        "zh": "挂账请客与结账",
+        "ko": "바 탭·라운드·마감"
+      },
+      "contextCue": {
+        "en": "When someone says \"I've got this round - what are you having?\" (Trading rounds is an easy rhythm with one or two friends; saying \"on mine\" tells the bartender which tab gets both drinks.)",
+        "ja": "「I've got this round - what are you having?」と言われたときの返事（少人数の友達と飲みに行くときは「今回は私、次は君」と順番に頼むと会計もスマートです。）",
+        "ne": "\"I've got this round - what are you having?\" भन्दा फर्काउने जवाफ (मिल्ने साथीहरूसँग पालैपालो एक-एक राउन्ड तिर्ने चलन रमाइलो हुन्छ; बारटेन्डरलाई \"on mine\" भन्दा मेरो ट्याबमा लेख्नुस् भन्नु हो।)",
+        "zh": "当对方说“I've got this round - what are you having?”时的回应（和一两个朋友小聚时轮流买单很常见；对酒保说 \"on mine\" 就是全记在我名下。）",
+        "ko": "\"I've got this round - what are you having?\"라고 말을 걸어왔을 때의 대답 (친한 친구 한두 명과 마실 땐 번갈아 한 잔씩 사는 게 자연스럽고, 바텐더에겐 \"on mine\"이라고 말하면 내 탭에 올라가요.)"
+      },
+      "meaning": {
+        "en": "Trading rounds with friends & putting drinks on your tab",
+        "ja": "ありがとう！じゃあ次の1杯は私が出すね。",
+        "ne": "धन्यवाद! त्यसो भए अर्को राउन्ड म खुवाउँछु है।",
+        "zh": "谢啦！那下一轮算我的。",
+        "ko": "고마워! 그럼 다음 잔은 내가 살게."
+      },
+      "scene": "evening-night",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-p-12",
+      "en": "Last call! Still keeping that tab open, or closing out?",
+      "spokenText": "Last call! Still keeping that tab open, or closing out?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "We're all good, just closing out - thanks!",
+        "spokenText": "We're all good, just closing out, thanks!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Tabs, Rounds & Closing",
+        "ja": "タブ・おごり合い・精算",
+        "ne": "ट्याब र बिल क्लोज",
+        "zh": "挂账请客与结账",
+        "ko": "바 탭·라운드·마감"
+      },
+      "contextCue": {
+        "en": "Responding at last call & closing out your tab - Giving your last name pulls up your receipt fast; $1-$2 tip per drink is standard, and forgotten tabs usually auto-close overnight with a 20% tip.",
+        "ja": "ラストコールに答えて、苗字を伝えてタブを精算する（苗字を一緒に言うとすぐ伝票が出ます（チップは1杯1〜2ドルが目安）。精算を忘れて帰っても、閉店後に20%込みで自動決済されるお店が多いです。）",
+        "ne": "लास्ट कलमा जवाफ दिँदै थर बताएर ट्याब क्लोज गर्दा (थर सँगै भन्दा रसिद छिटो भेटिन्छ (प्रति ड्रिंक $1-$2 टिप चलन छ); क्लोज गर्न बिर्सिएमा बारले राति २०% टिप जोडेर काट्ने गर्छन्।)",
+        "zh": "回应最后一轮点酒并报姓氏结账走人（顺口报姓氏酒保很快就能找出账单（通常每杯给 1-2 美元小费）；忘了结账直接走，多数酒吧也会在打烊后按 20% 小费自动扣款。）",
+        "ko": "라스트 콜에 답하고 성을 말해 탭 마감하기 (성을 함께 말하면 영수증을 바로 찾을 수 있어요(팁은 한 잔당 1~2달러가 기본). 깜빡하고 그냥 가더라도 보통 마감 후 20% 팁을 포함해 자동 결제돼요.)"
+      },
+      "meaning": {
+        "en": "Responding at last call & closing out your tab",
+        "ja": "ラストオーダーです！タブはまだ開けておきますか、それとも締めますか？",
+        "ne": "लास्ट कल है! ट्याब अझै खुला राख्ने कि क्लोज गर्ने?",
+        "zh": "最后一轮啦！挂账单还留着，还是现在结掉？",
+        "ko": "라스트 콜입니다! 탭 계속 열어 둘까요, 아니면 마감할까요?"
+      },
+      "scene": "evening-night",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-r-11",
+      "en": "We're all good, just closing out - thanks!",
+      "spokenText": "We're all good, just closing out, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Tabs, Rounds & Closing",
+        "ja": "タブ・おごり合い・精算",
+        "ne": "ट्याब र बिल क्लोज",
+        "zh": "挂账请客与结账",
+        "ko": "바 탭·라운드·마감"
+      },
+      "contextCue": {
+        "en": "When someone says \"Last call! Still keeping that tab open, or closing out?\" (Giving your last name pulls up your receipt fast; $1-$2 tip per drink is standard, and forgotten tabs usually auto-close overnight with a 20% tip.)",
+        "ja": "「Last call! Still keeping that tab open, or closing out?」と言われたときの返事（苗字を一緒に言うとすぐ伝票が出ます（チップは1杯1〜2ドルが目安）。精算を忘れて帰っても、閉店後に20%込みで自動決済されるお店が多いです。）",
+        "ne": "\"Last call! Still keeping that tab open, or closing out?\" भन्दा फर्काउने जवाफ (थर सँगै भन्दा रसिद छिटो भेटिन्छ (प्रति ड्रिंक $1-$2 टिप चलन छ); क्लोज गर्न बिर्सिएमा बारले राति २०% टिप जोडेर काट्ने गर्छन्।)",
+        "zh": "当对方说“Last call! Still keeping that tab open, or closing out?”时的回应（顺口报姓氏酒保很快就能找出账单（通常每杯给 1-2 美元小费）；忘了结账直接走，多数酒吧也会在打烊后按 20% 小费自动扣款。）",
+        "ko": "\"Last call! Still keeping that tab open, or closing out?\"라고 말을 걸어왔을 때의 대답 (성을 함께 말하면 영수증을 바로 찾을 수 있어요(팁은 한 잔당 1~2달러가 기본). 깜빡하고 그냥 가더라도 보통 마감 후 20% 팁을 포함해 자동 결제돼요.)"
+      },
+      "meaning": {
+        "en": "Responding at last call & closing out your tab",
+        "ja": "追加は大丈夫です、お会計だけお願いします。ありがとう！",
+        "ne": "हामीलाई अरू पर्दैन, बिल मात्र क्लोज गरौँ - धन्यवाद!",
+        "zh": "我们不加点了，直接买单就好，谢谢！",
+        "ko": "저희는 더 안 시키고 계산만 할게요, 감사합니다!"
+      },
+      "scene": "evening-night",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l47-r-12",
+      "en": "Could I close out my tab? Last name is Patel.",
+      "spokenText": "Could I close out my tab? Last name is Patel.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Tabs, Rounds & Closing",
+        "ja": "タブ・おごり合い・精算",
+        "ne": "ट्याब र बिल क्लोज",
+        "zh": "挂账请客与结账",
+        "ko": "바 탭·라운드·마감"
+      },
+      "contextCue": {
+        "en": "When someone says \"Last call! Still keeping that tab open, or closing out?\" (Giving your last name pulls up your receipt fast; $1-$2 tip per drink is standard, and forgotten tabs usually auto-close overnight with a 20% tip.)",
+        "ja": "「Last call! Still keeping that tab open, or closing out?」と言われたときの返事（苗字を一緒に言うとすぐ伝票が出ます（チップは1杯1〜2ドルが目安）。精算を忘れて帰っても、閉店後に20%込みで自動決済されるお店が多いです。）",
+        "ne": "\"Last call! Still keeping that tab open, or closing out?\" भन्दा फर्काउने जवाफ (थर सँगै भन्दा रसिद छिटो भेटिन्छ (प्रति ड्रिंक $1-$2 टिप चलन छ); क्लोज गर्न बिर्सिएमा बारले राति २०% टिप जोडेर काट्ने गर्छन्।)",
+        "zh": "当对方说“Last call! Still keeping that tab open, or closing out?”时的回应（顺口报姓氏酒保很快就能找出账单（通常每杯给 1-2 美元小费）；忘了结账直接走，多数酒吧也会在打烊后按 20% 小费自动扣款。）",
+        "ko": "\"Last call! Still keeping that tab open, or closing out?\"라고 말을 걸어왔을 때의 대답 (성을 함께 말하면 영수증을 바로 찾을 수 있어요(팁은 한 잔당 1~2달러가 기본). 깜빡하고 그냥 가더라도 보통 마감 후 20% 팁을 포함해 자동 결제돼요.)"
+      },
+      "meaning": {
+        "en": "Responding at last call & closing out your tab",
+        "ja": "タブを精算してもらえますか？苗字はパテルです。",
+        "ne": "मेरो ट्याब क्लोज गरिदिनुहुन्छ कि? थर पटेल हो।",
+        "zh": "能帮我把挂账单结了吗？姓氏是 Patel。",
+        "ko": "탭 마감 계산해 주실 수 있나요? 성은 파텔이에요."
+      },
+      "scene": "evening-night",
+      "seed": 86,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l47-q1",
+      "prompt": {
+        "en": "At the entrance to a neighborhood bar, the bouncer smiles and asks, \"Hey guys, can I see some IDs real quick?\" How do you respond?",
+        "ja": "近所のバーの入口で、セキュリティスタッフに「Hey guys, can I see some IDs real quick?」と聞かれました。どう返しますか？",
+        "ne": "बारको प्रवेशद्वारमा बाउन्सरले \"Hey guys, can I see some IDs real quick?\" सोध्छन्। कसरी जवाफ दिनुहुन्छ?",
+        "zh": "在街区酒吧门口，安保人员笑着问：“Hey guys, can I see some IDs real quick?”你怎么回应？",
+        "ko": "동네 바 입구에서 보안 직원이 \"Hey guys, can I see some IDs real quick?\"라고 묻습니다. 어떻게 답할까요?"
+      },
+      "options": [
+        "Why are you checking me? I look old.",
+        "Yeah, of course - here you go.",
+        "It's under Patel.",
+        "Let's keep the ID open, please."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Door ID checks are routine for everyone; handing your ID over with \"Yeah, of course - here you go\" is friendly and effortless.",
+        "ja": "入口でのID確認は全員に対する通常の手順なので、「Yeah, of course - here you go.」と気軽に見せるのが自然です。",
+        "ne": "ढोकामा आईडी जाँच सबैका लागि सामान्य नियम हो; \"Yeah, of course - here you go\" भन्दै देखाउनु सहज र मित्रवत् हुन्छ।",
+        "zh": "进门查证件是常规流程，微笑递上并说“Yeah, of course - here you go”最自然得体。",
+        "ko": "입구 신분증 확인은 모든 손님에게 하는 일상적인 절차예요. \"Yeah, of course - here you go\"라며 건네주면 자연스러워요."
+      }
+    },
+    {
+      "id": "l47-q2",
+      "prompt": {
+        "en": "You walk up to a brewery bar counter where there isn't a printed drink list in front of you, and you want to know which fresh draft beers they are pouring. What do you ask?",
+        "ja": "ブルワリーのカウンターに立ちましたが、手元にメニューがありません。今注げる樽生ビールに何があるか聞きたいとき、何と言いますか？",
+        "ne": "तपाईं ब्रुअरी बार काउन्टरमा पुग्नुभयो तर अगाडि छापिएको मेनु छैन। ताजा ड्राफ्ट बियर के-के छन् भनी कसरी सोध्नुहुन्छ?",
+        "zh": "你走到精酿酒吧吧台前，手边没有纸质酒单，想问现在有哪些现打生啤，怎么说最地道？",
+        "ko": "브루어리 바 카운터에 갔는데 앞에 종이 메뉴판이 없습니다. 지금 어떤 생맥주가 나오는지 물어보려면 뭐라고 할까요?"
+      },
+      "options": [
+        "Which beer cans are open inside your fridge?",
+        "Last call if anyone wants one more!",
+        "Put both of these on mine, please.",
+        "What do you have on tap right now?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"What do you have on tap right now?\" is the standard bar question for checking current draft beers.",
+        "ja": "「What do you have on tap right now?」は、今つながっている樽生ビールのラインナップを聞く定番フレーズです。",
+        "ne": "\"What do you have on tap right now?\" भन्नाले अहिले ट्यापबाट कुन-कुन ताजा ड्राफ्ट बियर पाइन्छ भनी सोध्ने चलनचल्तीको प्रश्न हो।",
+        "zh": "“What do you have on tap right now?”是询问吧台当前有哪些现打生啤的标准说法。",
+        "ko": "\"What do you have on tap right now?\"는 현재 주문 가능한 생맥주 종류를 물어보는 가장 기본적인 표현이에요."
+      }
+    },
+    {
+      "id": "l47-q3",
+      "prompt": {
+        "en": "You hand the bartender your credit card for your first drink, and they ask, \"Want to keep the tab open or close it out?\" You plan to stay for two more rounds and pay once at the end. What do you say?",
+        "ja": "最初の1杯でバーテンダーにカードを渡すと「Want to keep the tab open or close it out?」と聞かれました。あと2杯ほど飲んで最後にまとめて払いたいとき、何と言いますか？",
+        "ne": "पहिलो ड्रिंक मगाउँदा कार्ड दिनासाथ बारटेन्डरले \"Want to keep the tab open or close it out?\" सोध्छन्। अझै दुई राउन्ड बसेर अन्तिममा एकैचोटि तिर्ने विचार छ भने के भन्नुहुन्छ?",
+        "zh": "点第一杯酒递上信用卡时，调酒师问：“Want to keep the tab open or close it out?”你打算再喝两轮、走之前统一买单，该怎么说？",
+        "ko": "첫 잔을 시키며 카드를 건네자 바텐더가 \"Want to keep the tab open or close it out?\"이라고 묻습니다. 두어 잔 더 마시고 마지막에 한꺼번에 결제하려면 뭐라고 답할까요?"
+      },
+      "options": [
+        "Let's keep it open, please.",
+        "I'll close it out right now, thanks.",
+        "Close the bar door, please.",
+        "Delete my card file immediately."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Let's keep it open, please\" keeps your tab active on file so you can order more drinks without swiping your card each time.",
+        "ja": "「Let's keep it open, please.」と言えばタブが開いた状態になり、毎回カードを出さずに追加注文できます。",
+        "ne": "\"Let's keep it open, please\" भन्दा तपाईंको ट्याब खुला रहन्छ र हरेकचोटि कार्ड नघोटी थप ड्रिंक अर्डर गर्न सकिन्छ।",
+        "zh": "说“Let's keep it open, please”会把账单保持开启，之后加点酒水无需每次重新刷卡。",
+        "ko": "\"Let's keep it open, please\"라고 하면 탭이 열린 상태로 유지되어 추가 주문할 때마다 카드를 다시 긁지 않아도 돼요."
+      }
+    },
+    {
+      "id": "l47-q4",
+      "prompt": {
+        "en": "You're hanging out at a bar with coworkers, aren't drinking alcohol tonight, and want a refreshing zero-alcohol drink without making a big deal of it. Which order sounds completely natural?",
+        "ja": "同僚たちとバーに来ていますが今夜はお酒を飲まない気分で、さりげなくさっぱりしたノンアルコールドリンクを頼みたいです。最も自然な注文はどれですか？",
+        "ne": "सहकर्मीहरूसँग बारमा बस्दा आज तपाईंलाई अल्कोहल पिउन मन छैन, र सहजै रिफ्रेसिङ बिनाअल्कोहलको ड्रिंक मगाउन चाहनुहुन्छ। कुन वाक्य स्वाभाविक सुनिन्छ?",
+        "zh": "你和同事在酒吧聚会，今晚不想喝酒，想自然点一杯清爽的无酒精饮品。哪句点单最地道？",
+        "ko": "동료들과 바에 왔는데 오늘은 술을 마시지 않고 가볍고 상큼한 논알코올 음료를 자연스럽게 시키고 싶습니다. 어떤 주문이 가장 좋을까요?"
+      },
+      "options": [
+        "I prohibit alcohol tonight, give me tap water.",
+        "I'll do the house cabernet, please.",
+        "Could I do a club soda with cranberry and lime?",
+        "Give me one well drink with zero liquor."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Could I do a club soda with cranberry and lime?\" (or asking about mocktails) is a classic, effortless zero-proof bar order.",
+        "ja": "「Could I do a club soda with cranberry and lime?」はバーでとても定番の、自然でおしゃれなノンアル注文です。",
+        "ne": "\"Could I do a club soda with cranberry and lime?\" बारमा अल्कोहलबिनाको ताजा ड्रिंक मगाउने एकदम प्रचलित र सहज तरिका हो।",
+        "zh": "“Could I do a club soda with cranberry and lime?”是酒吧里非常经典又自然的无酒精点法。",
+        "ko": "\"Could I do a club soda with cranberry and lime?\"은 바에서 부담 없이 즐기기 좋은 대표적인 논알코올 주문이에요."
+      }
+    },
+    {
+      "id": "l47-q5",
+      "prompt": {
+        "en": "You're ready to head home, and your open tab is saved under your last name, Patel. How do you ask the bartender for your final receipt?",
+        "ja": "そろそろ帰るところで、開けてあるタブは苗字の Patel で登録されています。バーテンダーに最終精算をお願いするとき何と言いますか？",
+        "ne": "तपाईं अब घर फर्कन तयार हुनुहुन्छ र तपाईंको खुला ट्याब Patel थरमा सेभ छ। अन्तिम बिल तिर्न बारटेन्डरलाई कसरी भन्नुहुन्छ?",
+        "zh": "你准备回家了，挂账单记在你的姓氏 Patel 名下。怎么请调酒师帮你结账打单？",
+        "ko": "이제 집에 가려고 하는데 열어 둔 탭이 성인 Patel로 등록되어 있습니다. 바텐더에게 최종 계산을 요청하려면 뭐라고 할까요?"
+      },
+      "options": [
+        "Can I put Patel on a new tab?",
+        "Excuse me, could I close out my tab? Last name is Patel.",
+        "I've got the next round for Patel.",
+        "Are you guys still doing happy hour?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Asking \"could I close out my tab?\" along with your last name lets the bartender pull up your check immediately.",
+        "ja": "「could I close out my tab?」に苗字を添えることで、バーテンダーがすぐにあなたの伝票を出してくれます。",
+        "ne": "\"could I close out my tab?\" सँगै आफ्नो थर भनिदिँदा बारटेन्डरले तुरुन्तै तपाईंको बिल निकालिदिन्छन्।",
+        "zh": "用“could I close out my tab?”并报上姓氏，调酒师就能立刻调出你的账单。",
+        "ko": "\"could I close out my tab?\"와 함께 등록한 성을 말하면 바텐더가 바로 영수증을 찾아 줘요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 46,
+    "title": "Mid-Meal Check-Ins, Order Fixes, Splitting & Tipping",
+    "localizedTitle": {
+      "en": "Mid-Meal Check-Ins, Order Fixes, Splitting & Tipping",
+      "ja": "食事中の声かけ・注文ミスの修正・割り勘とチップ",
+      "ne": "खानाको बीचमा सोधपुछ, गल्ती सच्याउने, बिल बाँड्ने र टिप",
+      "zh": "席间巡台问候、礼貌换菜、AA分账与小费",
+      "ko": "식사 중 체크인, 주문 오류 정정, 더치페이 & 팁"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 48,
+    "title": "Retail Browsing, Finding Aisles & Describing Items",
+    "localizedTitle": {
+      "en": "Retail Browsing, Finding Aisles & Describing Items",
+      "ja": "お店を見て回る・売り場を聞く・名前がわからない商品を説明する",
+      "ne": "पसलमा सामान हेर्ने, आइल सोध्ने र नाम थाहा नभएको सामान बुझाउने",
+      "zh": "随便逛店、询问货架通道与描述叫不出名字的商品",
+      "ko": "매장 둘러보기, 진열 통로 묻기 & 이름 모를 물건 설명하기"
+    }
+  }
+}

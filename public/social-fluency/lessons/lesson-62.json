@@ -1,0 +1,2834 @@
+{
+  "lessonNumber": 62,
+  "slug": "uber-lyft-and-pickup-coordination",
+  "title": "Uber, Lyft & Pickup Coordination",
+  "localizedTitle": {
+    "en": "Uber, Lyft & Pickup Coordination",
+    "ja": "Uber・Lyftの乗車とピックアップ調整",
+    "ne": "Uber, Lyft र पिकअप समन्वय",
+    "zh": "Uber、Lyft打车与上车沟通",
+    "ko": "우버·리프트 탑승과 픽업 조율"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "E",
+  "subunitTitle": "Getting Around: Directions, Transit, Rideshares & Cars",
+  "localizedSubunitTitle": {
+    "en": "Getting Around: Directions, Transit, Rideshares & Cars",
+    "ja": "道案内・電車とバス・配車アプリ・車のトラブル",
+    "ne": "बाटो सोध्ने, बस-रेल, राइडसेयर र गाडी मर्मत",
+    "zh": "问路指路、公交地铁、网约车与日常用车",
+    "ko": "길 찾기 · 대중교통 · 우버 · 주유와 차량 관리"
+  },
+  "goal": {
+    "en": "Coordinate tricky pickup pins, verify your rideshare safely at the curb, ask politely for trunk or AC adjustments, and guide smooth drop-offs.",
+    "ja": "ずれた乗車ピンの調整や乗車前の安全な車両確認、トランク・エアコンのお願い、降車場所の指定が自然にできるようになる。",
+    "ne": "पिकअप पिन सरेको बेला मिलाउन, गाडी चढ्नुअघि सुरक्षित रूपमा पक्का गर्न, डिकी वा एसीबारे नम्रतापूर्वक भन्न र ठीक ठाउँमा ओराल्न लगाउन।",
+    "zh": "快速纠正偏移的定位点、在路边安全核对网约车、礼貌提出后备箱或空调需求，并顺畅指引停靠下车。",
+    "ko": "어긋난 픽업 핀을 조율하고, 탑승 전 차량을 안전하게 확인하며, 트렁크·에어컨 요청과 하차 위치 안내를 매끄럽게 말할 수 있다."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Rideshare pickups happen in ten fast seconds along busy curbs where drivers ask your name first and GPS pins often land across the street. Having crisp curb, comfort, and drop-off lines ready makes every ride safe and smooth.",
+        "ja": "配車アプリの乗車は、混雑した道路脇でわずか10秒ほどの間に進みます。ドライバーがまず名前を確認し、GPSのピンが通りの向かい側にずれることも珍しくありません。合流・車内の快適さ・降車位置を伝える短いフレーズを用意しておけば、毎回安全でスムーズに乗れます。",
+        "ne": "व्यस्त सडकको छेउमा राइडशेयर गाडी चढ्ने काम दस सेकेन्डमै हुन्छ, जहाँ ड्राइभरले पहिले नाम सोध्छन् र कहिलेकाहीँ GPS पिन सडकको अर्कोपट्टि परिदिन्छ। बाटोको छेउमा भेट्ने, गाडीभित्र सहज बस्ने र झर्ने ठाउँ बताउने छोटा वाक्य थाहा भए यात्रा सुरक्षित र सजिलो हुन्छ।",
+        "zh": "网约车路边上车往往就在短短十秒内完成，司机会先核对名字，而且GPS定位点经常飘到马路对面。备好路边碰头、车内调节和停靠下车的简短表达，每次乘车都能既安全又顺畅。",
+        "ko": "승차 공유 차량 픽업은 복잡한 도로변에서 단 10초 만에 이루어져요. 기사님이 이름을 먼저 확인하고, GPS 핀이 길 건너편에 찍히는 일도 흔하죠. 픽업 위치 조율, 차 안 온도·창문 요청, 하차 지점 안내 표현을 익혀 두면 매번 안전하고 편안하게 이동할 수 있어요."
+      }
+    ],
+    "scene": "directions-map",
+    "sceneFraming": "spot",
+    "seed": 62
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Rideshare Pickup, Match & Trip Words",
+        "ja": "配車確認＆乗車オプションワード",
+        "ne": "राइडसेयर पिकअप र यात्राका शब्द",
+        "zh": "网约车接驳与行程选项词汇",
+        "ko": "우버·리프트 픽업 · 옵션 단어"
+      },
+      "shortTitle": {
+        "en": "Rideshare Words",
+        "ja": "配車アプリ単語",
+        "ne": "राइडसेयर शब्द",
+        "zh": "网约车词汇",
+        "ko": "승차공유 단어"
+      },
+      "lead": {
+        "en": "Scan pickup, safety-match, and app-trip terms right before meeting your Uber or Lyft at the curb.",
+        "ja": "UberやLyftが到着する前に、ピン・ナンバープレート・ハザード・割り勘・経由地・チップの定番語を確認しましょう。",
+        "ne": "Uber वा Lyft आउनुअघि पिकअप पिन, नम्बर प्लेट, हजार्ड लाइट, ड्रप-अफ र एप विकल्पका शब्दहरू हेरौँ।",
+        "zh": "在等 Uber 或 Lyft 靠边前，先快速过一遍定位点、车牌、双闪灯、分摊车费和评价小费等高频词。",
+        "ko": "우버나 리프트가 오기 전에 픽업 핀, 번호판, 비상등, 하차 지점, 요금 나누기·경유지·팁 표현을 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "directions-map",
+      "phraseSceneCaption": {
+        "en": "Key rideshare words for spotting your car at the curb and customizing your trip in the app.",
+        "ja": "配車アプリで車を安全に見つけて乗り込み、乗車オプションを調整するための定番ワードです。",
+        "ne": "सडक छेउमा गाडी चिन्न र एपमा यात्राका विकल्पहरू मिलाउन प्रयोग हुने मुख्य राइडसेयर शब्दहरू।",
+        "zh": "在路边快速核对网约车并在应用内选择乘车偏好的高频词。",
+        "ko": "도로변에서 내 차를 정확히 확인하고 앱 옵션을 조율할 때 쓰는 승차 공유 핵심 단어예요."
+      },
+      "phraseSeed": 621,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l62-vocab-prep",
+          "title": {
+            "en": "Rideshare Pickup, Match & Trip Words",
+            "ja": "配車確認＆乗車オプションワード",
+            "ne": "राइडसेयर पिकअप र यात्राका शब्द",
+            "zh": "网约车接驳与行程选项词汇",
+            "ko": "우버·리프트 픽업 · 옵션 단어"
+          },
+          "topicSlug": "transit-travel",
+          "groups": [
+            {
+              "id": "l62-vp-g1",
+              "title": {
+                "en": "Pickup & Match",
+                "ja": "合流と車両チェック",
+                "ne": "पिकअप र गाडी जाँच",
+                "zh": "接驳与核对车辆",
+                "ko": "픽업 · 차량 확인"
+              },
+              "items": [
+                {
+                  "id": "l62-vp-1",
+                  "en": "pickup pin",
+                  "spokenText": "pickup pin",
+                  "shortGloss": {
+                    "ja": "乗車ピン",
+                    "ne": "पिकअप पिन",
+                    "zh": "上车定位点",
+                    "ko": "픽업 핀"
+                  },
+                  "meaning": {
+                    "en": "the map dot showing your driver where you are waiting to be picked up",
+                    "ja": "ドライバーに待ち合わせ位置を知らせるアプリ地図上のピン",
+                    "ne": "तपाईं कहाँ पर्खिरहनुभएको छ भनी नक्सामा देखिने पिकअप बिन्दु",
+                    "zh": "地图上标出你所在上车位置的定位点",
+                    "ko": "기사님께 내가 서 있는 탑승 위치를 표시해 주는 지도 핀"
+                  },
+                  "example": "I moved the pickup pin to the front entrance.",
+                  "exampleSpokenText": "I moved the pickup pin to the front entrance.",
+                  "exampleUnderline": "pickup pin"
+                },
+                {
+                  "id": "l62-vp-2",
+                  "en": "license plate",
+                  "spokenText": "license plate",
+                  "shortGloss": {
+                    "ja": "ナンバープレート",
+                    "ne": "नम्बर प्लेट",
+                    "zh": "车牌号",
+                    "ko": "번호판"
+                  },
+                  "meaning": {
+                    "en": "the official number tag on the car to match against your app before riding",
+                    "ja": "乗る前にアプリと照合する車のナンバープレート",
+                    "ne": "गाडी चढ्नुअघि एपसँग मिलाएर हेरिने गाडीको नम्बर प्लेट",
+                    "zh": "上车前需要对照应用核对的车辆牌照号",
+                    "ko": "타기 전에 앱 정보와 대조해 보는 차량 번호판"
+                  },
+                  "example": "Always check the license plate before you hop in.",
+                  "exampleSpokenText": "Always check the license plate before you hop in.",
+                  "exampleUnderline": "license plate"
+                },
+                {
+                  "id": "l62-vp-3",
+                  "en": "hazard lights",
+                  "spokenText": "hazard lights",
+                  "shortGloss": {
+                    "ja": "ハザードランプ",
+                    "ne": "हजार्ड लाइट",
+                    "zh": "双闪灯",
+                    "ko": "비상등"
+                  },
+                  "meaning": {
+                    "en": "both sets of turn signals blinking together while a car stops briefly at the curb",
+                    "ja": "路肩で一時停車しているドライバーがつける両側点滅のハザードランプ",
+                    "ne": "सडक छेउ गाडी रोक्दा दुवैतिर झिलिक्क बल्ने चेतावनी बत्ती",
+                    "zh": "车辆路边临时停靠接客时开启的左右双闪警示灯",
+                    "ko": "도로변에 잠시 정차할 때 켜 두는 차량 양쪽 비상 깜빡이"
+                  },
+                  "example": "Look for my white sedan with the hazard lights on.",
+                  "exampleSpokenText": "Look for my white sedan with the hazard lights on.",
+                  "exampleUnderline": "hazard lights"
+                },
+                {
+                  "id": "l62-vp-4",
+                  "en": "drop-off",
+                  "spokenText": "drop off",
+                  "shortGloss": {
+                    "ja": "降車地点",
+                    "ne": "झर्ने ठाउँ",
+                    "zh": "下车点",
+                    "ko": "하차 지점"
+                  },
+                  "meaning": {
+                    "en": "letting a passenger out at the curb at the end of a trip",
+                    "ja": "目的地に到着して車から降りること・降車スポット",
+                    "ne": "यात्राको अन्त्यमा गाडीबाट ओर्लने ठाउँ वा प्रक्रिया",
+                    "zh": "行程结束时靠边让乘客下车的地点",
+                    "ko": "목적지에 도착해 승객이 내리는 지점이나 하차 과정"
+                  },
+                  "example": "Right past the crosswalk is great for drop-off.",
+                  "exampleSpokenText": "Right past the crosswalk is great for drop-off.",
+                  "exampleUnderline": "drop-off"
+                },
+                {
+                  "id": "l62-vp-5",
+                  "en": "curbside",
+                  "spokenText": "curbside",
+                  "shortGloss": {
+                    "ja": "歩道際・車寄せ",
+                    "ne": "सडक छेउ",
+                    "zh": "路边通道",
+                    "ko": "도로변 픽업 구역"
+                  },
+                  "meaning": {
+                    "en": "right along the sidewalk edge outside a building, station, or terminal",
+                    "ja": "駅・空港・建物のすぐ外の歩道沿い（車寄せ）",
+                    "ne": "भवन, स्टेशन वा टर्मिनल बाहिरको सडक छेउको भाग",
+                    "zh": "大楼、车站或航站楼门口紧挨人行道的路边上车区",
+                    "ko": "건물·역·공항 터미널 바로 바깥 도로변 정차 구역"
+                  },
+                  "example": "Head outside for curbside pickup at Door 3.",
+                  "exampleSpokenText": "Head outside for curbside pickup at Door 3.",
+                  "exampleUnderline": "curbside"
+                }
+              ]
+            },
+            {
+              "id": "l62-vp-g2",
+              "title": {
+                "en": "Trip Choices",
+                "ja": "料金・乗車設定・チップ",
+                "ne": "यात्राका विकल्प",
+                "zh": "行程与费用选项",
+                "ko": "요금 · 탑승 옵션"
+              },
+              "items": [
+                {
+                  "id": "l62-vp-6",
+                  "en": "split fare",
+                  "spokenText": "split fare",
+                  "shortGloss": {
+                    "ja": "割り勘",
+                    "ne": "भाडा बाँड्नु",
+                    "zh": "平摊车费",
+                    "ko": "요금 나누기"
+                  },
+                  "meaning": {
+                    "en": "dividing the ride price evenly with friends inside the rideshare app",
+                    "ja": "一緒に乗った友人とアプリ内で運賃を割り勘にすること",
+                    "ne": "सँगै चढेका साथीहरूसँग एपभित्रै भाडा बराबर बाँड्नु",
+                    "zh": "在打车应用内和同行好友平分这趟车费",
+                    "ko": "함께 탄 일행과 앱 안에서 요금을 똑같이 나누어 내는 기능"
+                  },
+                  "example": "I'll send you a split fare invite in the app.",
+                  "exampleSpokenText": "I'll send you a split fare invite in the app.",
+                  "exampleUnderline": "split fare"
+                },
+                {
+                  "id": "l62-vp-7",
+                  "en": "add a stop",
+                  "spokenText": "add a stop",
+                  "shortGloss": {
+                    "ja": "経由地追加",
+                    "ne": "स्टप थप्नु",
+                    "zh": "中途加停一站",
+                    "ko": "경유지 추가"
+                  },
+                  "meaning": {
+                    "en": "inserting a quick extra errand destination along your existing ride",
+                    "ja": "乗車中または注文時に途中の立ち寄り先を1か所追加すること",
+                    "ne": "जाँदै गरेको बाटोमै छोटो कामको लागि अर्को स्टप थप्नु",
+                    "zh": "在原有行程中顺路增加一个短暂停靠点",
+                    "ko": "가는 길에 잠깐 들를 수 있도록 앱에 경유지를 추가하기"
+                  },
+                  "example": "Mind if I add a stop at the ATM on the way?",
+                  "exampleSpokenText": "Mind if I add a stop at the ATM on the way?",
+                  "exampleUnderline": "add a stop"
+                },
+                {
+                  "id": "l62-vp-8",
+                  "en": "quiet ride",
+                  "spokenText": "quiet ride",
+                  "shortGloss": {
+                    "ja": "会話なし希望",
+                    "ne": "शान्त यात्रा",
+                    "zh": "安静乘车",
+                    "ko": "조용히 가기 옵션"
+                  },
+                  "meaning": {
+                    "en": "an app setting letting your driver know you prefer little or no small talk",
+                    "ja": "車内で静かに過ごしたいことをアプリで事前に伝える設定",
+                    "ne": "ड्राइभरलाई बाटोमा कुराकानी नगरी शान्त यात्रा मनपर्छ भनी जनाउने विकल्प",
+                    "zh": "在应用内选择希望安静休息、少聊天的乘车偏好",
+                    "ko": "대화 없이 조용히 이동하고 싶을 때 앱에서 선택하는 옵션"
+                  },
+                  "example": "I chose quiet ride so I can rest before my flight.",
+                  "exampleSpokenText": "I chose quiet ride so I can rest before my flight.",
+                  "exampleUnderline": "quiet ride"
+                },
+                {
+                  "id": "l62-vp-9",
+                  "en": "surge pricing",
+                  "spokenText": "surge pricing",
+                  "shortGloss": {
+                    "ja": "混雑時割増",
+                    "ne": "बढेको भाडा",
+                    "zh": "高峰溢价",
+                    "ko": "할증 요금"
+                  },
+                  "meaning": {
+                    "en": "temporary higher fares when many people request rides at the same time",
+                    "ja": "雨の日や終演後など需要が集中したときに一時的に運賃が上がること",
+                    "ne": "एकैपटक धेरै यात्रु हुँदा अस्थायी रूपमा भाडा महँगो हुनु",
+                    "zh": "同时打车人数激增时车费临时上涨的动态加价",
+                    "ko": "수요가 몰릴 때 일시적으로 요금이 올라가는 탄력 할증"
+                  },
+                  "example": "Wait ten minutes for surge pricing to calm down.",
+                  "exampleSpokenText": "Wait ten minutes for surge pricing to calm down.",
+                  "exampleUnderline": "surge pricing"
+                },
+                {
+                  "id": "l62-vp-10",
+                  "en": "rating",
+                  "spokenText": "rating",
+                  "shortGloss": {
+                    "ja": "星評価",
+                    "ne": "रेटिङ",
+                    "zh": "星级评分",
+                    "ko": "별점 평가"
+                  },
+                  "meaning": {
+                    "en": "the star score you give your driver in the app after stepping out",
+                    "ja": "降車後にアプリ内でドライバーにつける星評価",
+                    "ne": "गाडीबाट ओर्लेपछि एपमै ड्राइभरलाई दिइने तारा रेटिङ",
+                    "zh": "下车后在应用里给司机打的星级评价",
+                    "ko": "하차 후 앱에서 기사님께 남기는 별점 평가"
+                  },
+                  "usageNote": {
+                    "en": "Right below the star rating, the app also lets you add a \"tip\" (an optional extra thank-you amount that goes straight to your driver).",
+                    "ja": "星評価のすぐ下には感謝の「チップ（tip）」を添える画面もあり、任意で追加の金額をドライバーに贈れます。",
+                    "ne": "तारा रेटिङको ठीक तल चालकलाई अतिरिक्त धन्यवाद रकम अर्थात् \"tip\" थप्ने विकल्प पनि हुन्छ।",
+                    "zh": "星级评分下方通常还有添加“小费”（tip）的选项，可自愿额外给司机一笔感谢费。",
+                    "ko": "별점 평가 바로 아래에는 기사님께 고마움을 전하는 선택적 추가 금액인 \"tip\"(팁)을 더하는 화면도 함께 떠요."
+                  },
+                  "example": "You can add a rating and tip right in the app.",
+                  "exampleSpokenText": "You can add a rating and tip right in the app.",
+                  "exampleUnderline": "rating"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Finding Your Ride, Verifying the Car & Loading Bags",
+        "ja": "配車ピンを修正し、車両確認をして荷物を積む",
+        "ne": "राइड भेट्टाउने, गाडी पक्का गर्ने र सुटकेस राख्ने",
+        "zh": "找准上车点、核对车辆并放置行李",
+        "ko": "탑승 위치 맞추고 차량 확인 후 짐 싣기"
+      },
+      "shortTitle": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "lead": {
+        "en": "Guide your driver when downtown GPS drifts, spot their hazard lights and license plate safely, and ask to pop the trunk.",
+        "ja": "GPSがずれたときに居場所を伝え、ハザードやナンバープレートで安全確認をして、トランクを開けてもらいましょう。",
+        "ne": "जीपीएस पिन सर्दा आफ्नो ठाउँ बताउनुहोस्, हजार्ड लाइट र नम्बर प्लेट हेरेर गाडी पक्का गर्नुहोस् र डिकी खोल्न लगाउनुहोस्।",
+        "zh": "在市中心定位漂移时指引司机，看清双闪灯和车牌安全核对车辆，并礼貌请司机打开后备箱。",
+        "ko": "도심 GPS 핀이 어긋났을 때 위치를 알리고, 비상등과 번호판을 안전하게 확인한 뒤 트렁크를 열어 달라고 해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "directions-map",
+      "phraseSceneCaption": {
+        "en": "Spotting your Uber on Main Street, checking the plate, and asking to pop the trunk.",
+        "ja": "表通りでUberを見つけ、ナンバーを確認してトランクを開けてもらう場面です。",
+        "ne": "मेन स्ट्रिटमा आफ्नो Uber भेटेर नम्बर प्लेट हेर्दै डिकी खोल्न अनुरोध गरेको क्षण।",
+        "zh": "在主街找到网约车，核对车牌后请司机打开后备箱放行李。",
+        "ko": "큰길에서 호출한 차량을 찾아 번호판을 확인하고 트렁크를 열어 달라고 하는 장면이에요."
+      },
+      "phraseSeed": 622,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l62-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l62-cl-1",
+              "situation": {
+                "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup",
+                "ja": "乗車ピンがずれたときにメッセージや電話で位置を伝え、乗り場を探す",
+                "ne": "पिकअप पिन गलत ठाउँमा पर्दा वा राइडशेयर क्षेत्र खोज्दा",
+                "zh": "定位飘移时发消息或找机场车站专用上车区",
+                "ko": "어긋난 픽업 핀 알리기 및 차량 호출 픽업 구역 찾기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You message / ask",
+                "ja": "あなたの連絡・質問",
+                "ne": "तपाईंको सन्देश/प्रश्न",
+                "zh": "你发消息/询问",
+                "ko": "메시지·질문하기"
+              },
+              "replyRole": {
+                "en": "Driver / staff replies",
+                "ja": "相手の返事",
+                "ne": "जवाफ",
+                "zh": "对方回应",
+                "ko": "상대방 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l62-p-1",
+                  "en": "The pickup pin dropped around back - I'm on Main Street right out front in a green jacket.",
+                  "spokenText": "The pickup pin dropped around back, I'm on Main Street right out front in a green jacket.",
+                  "tag": {
+                    "en": "Fix pin",
+                    "ja": "ピン修正",
+                    "ne": "पिन सच्याउँदा",
+                    "zh": "纠正定位",
+                    "ko": "위치 안내"
+                  },
+                  "meaning": {
+                    "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup",
+                    "ja": "乗車ピンが裏手に落ちちゃったんですが、私は緑のジャケットを着てMain Street側の正面に立っています。",
+                    "ne": "पिकअप पिन पछाडिपट्टि परेछ - म हरियो ज्याकेट लगाएर Main Street को ठीक अगाडि उभिरहेको छु।",
+                    "zh": "上车定位掉到后门去了 - 我穿绿色外套站在Main Street正门口。",
+                    "ko": "픽업 핀이 뒤쪽으로 찍혔는데, 저는 초록색 재킷 입고 Main Street 정문 바로 앞에 서 있어요."
+                  }
+                },
+                {
+                  "id": "l62-p-2",
+                  "en": "Excuse me, where's the curbside rideshare pickup area? Which door are you near?",
+                  "spokenText": "Excuse me, where's the curbside rideshare pickup area? Which door are you near?",
+                  "tag": {
+                    "en": "Find zone",
+                    "ja": "乗り場確認",
+                    "ne": "ठाउँ खोज्दा",
+                    "zh": "找上车区",
+                    "ko": "구역 찾기"
+                  },
+                  "meaning": {
+                    "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup",
+                    "ja": "すみません、配車アプリの乗り場はどちらですか？何番ドアの近くにいますか？",
+                    "ne": "माफ गर्नुस्, राइडशेयर चढ्ने सडक छेउको ठाउँ कता पर्छ? तपाईं कुन ढोकानेर हुनुहुन्छ?",
+                    "zh": "打扰一下，路边网约车上车区在哪里？请问您停在几号门附近？",
+                    "ko": "실례지만 차량 호출 픽업 구역이 어디인가요? 몇 번 출입구 쪽에 계시나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l62-r-1",
+                  "en": "See you! Pulling around to Main Street now with my hazard lights on.",
+                  "spokenText": "See you! Pulling around to Main Street now with my hazard lights on.",
+                  "meaning": {
+                    "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup",
+                    "ja": "見えました！ハザードランプをつけて今Main Street側へ回りますね。",
+                    "ne": "देखेँ! हजार्ड लाइट बालेर अहिले Main Street मा आउँदै छु।",
+                    "zh": "看到您了！我开着双闪这就绕到Main Street正门。",
+                    "ko": "보이네요! 비상등 켜고 지금 Main Street 앞으로 돌아갈게요."
+                  }
+                },
+                {
+                  "id": "l62-r-2",
+                  "en": "I'm outside Door 3 by the green rideshare sign.",
+                  "spokenText": "I'm outside Door three by the green rideshare sign.",
+                  "meaning": {
+                    "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup",
+                    "ja": "3番ドアを出て緑のライドシェア案内板のそばに停まっています。",
+                    "ne": "म हरियो राइडशेयर बोर्डनिर ३ नम्बर ढोकाबाहिर छु।",
+                    "zh": "我停在3号门外绿色网约车指示牌旁边。",
+                    "ko": "3번 출입구 밖 초록색 차량 호출 표지판 옆에 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Giving a street name plus what you're wearing helps the driver spot you immediately when downtown GPS drifts.",
+                "ja": "街中でGPSがずれても、通りの名前と服装の色をセットで伝えればすぐ見つけてもらえます。",
+                "ne": "सडकको नाम र लगाएको लुगाको रङ भनिदिँदा GPS सरेको बेला पनि ड्राइभरले तुरुन्तै देख्छन्।",
+                "zh": "市中心定位容易飘移，报出街道名和衣服颜色能让司机一眼认出你。",
+                "ko": "도심에서 GPS가 튀었을 때 거리 이름과 옷 색깔을 알려주면 기사님이 금방 알아봐요."
+              }
+            },
+            {
+              "id": "l62-cl-2",
+              "situation": {
+                "en": "Asking the driver who they're picking up",
+                "ja": "乗る前に運転手へ「どなたのお迎えですか」と名前を確認する",
+                "ne": "चढ्नुअघि चालकलाई कसलाई लिन आएको भनी सोध्दा",
+                "zh": "上车前先让司机报出接的乘客名字",
+                "ko": "타기 전 기사님께 누구 픽업인지 먼저 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check",
+                "ja": "あなたの安全確認",
+                "ne": "तपाईंको जाँच",
+                "zh": "你核对",
+                "ko": "안전 확인"
+              },
+              "replyRole": {
+                "en": "Driver confirms",
+                "ja": "ドライバーの返答",
+                "ne": "ड्राइभरको पुष्टि",
+                "zh": "司机确认",
+                "ko": "기사님 확인"
+              },
+              "prompts": [
+                {
+                  "id": "l62-p-3",
+                  "en": "Hey! Who are you picking up for?",
+                  "spokenText": "Hey! Who are you picking up for?",
+                  "meaning": {
+                    "en": "Asking the driver who they're picking up",
+                    "ja": "こんにちは！どなたのお迎えですか？",
+                    "ne": "हाय! तपाईं कसलाई लिन आउनुभएको हो?",
+                    "zh": "嗨！请问您是接哪位的？",
+                    "ko": "안녕하세요! 누구 픽업 오셨나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l62-r-3",
+                  "en": "Picking up for Momo, heading to Market Street!",
+                  "spokenText": "Picking up for Momo, heading to Market Street!",
+                  "meaning": {
+                    "en": "Asking the driver who they're picking up",
+                    "ja": "モモさんのお迎えです。マーケット・ストリート行きですね！",
+                    "ne": "मोमोलाई लिन आएको, मार्केट स्ट्रिट जाने हो नि!",
+                    "zh": "接 Momo，去 Market Street 对吧！",
+                    "ko": "모모 님 픽업이요, 마켓 스트리트로 가시죠!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking \"Who are you picking up for?\" lets the driver confirm your name instead of just nodding yes to yours.",
+                "ja": "こちらから名前を言わず \"Who are you picking up for?\" と聞けば、間違いなく自分の配車か確かめられます。",
+                "ne": "आफ्नो नाम पहिले नभनी \"Who are you picking up for?\" सोध्दा सही गाडी हो भन्ने पूरै पक्का हुन्छ।",
+                "zh": "不先报自己名字，而是问“Who are you picking up for?”并对照车牌号，能彻底避免上错车。",
+                "ko": "내 이름을 먼저 대지 않고 \"Who are you picking up for?\"라고 물어 기사님이 직접 이름을 말하게 하면 훨씬 안전해요."
+              }
+            },
+            {
+              "id": "l62-cl-2b",
+              "situation": {
+                "en": "Double-checking the license plate & destination",
+                "ja": "ナンバープレートと行き先を最終確認して乗り込む",
+                "ne": "नम्बर प्लेट र गन्तव्य दोहोर्‍याएर पक्का गर्दा",
+                "zh": "核对车牌号和目的地后再上车",
+                "ko": "차량 번호판과 목적지 확인하고 탑승하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check",
+                "ja": "あなたの安全確認",
+                "ne": "तपाईंको जाँच",
+                "zh": "你核对",
+                "ko": "안전 확인"
+              },
+              "replyRole": {
+                "en": "Driver confirms",
+                "ja": "ドライバーの返答",
+                "ne": "ड्राइभरको पुष्टि",
+                "zh": "司机确认",
+                "ko": "기사님 확인"
+              },
+              "prompts": [
+                {
+                  "id": "l62-p-4",
+                  "en": "Just double-checking your plate - heading to Market Street, right?",
+                  "spokenText": "Just double-checking your plate, heading to Market Street, right?",
+                  "meaning": {
+                    "en": "Double-checking the license plate & destination",
+                    "ja": "念のためナンバーを確認しました！マーケット・ストリート行きですよね？",
+                    "ne": "नम्बर प्लेट पक्का गरेको है - मार्केट स्ट्रिट जाने हो नि, हैन?",
+                    "zh": "核对一下车牌 - 是去 Market Street 对吧？",
+                    "ko": "번호판 한 번 확인했어요! 마켓 스트리트로 가는 거 맞죠?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l62-r-4",
+                  "en": "Yep, license plate matches! Hop right in.",
+                  "spokenText": "Yep, license plate matches! Hop right in.",
+                  "meaning": {
+                    "en": "Double-checking the license plate & destination",
+                    "ja": "はい、ナンバーも合っていますよ！どうぞお乗りください。",
+                    "ne": "हजुर, नम्बर प्लेट मिल्यो! भित्र बस्नुस्।",
+                    "zh": "对，车牌对得上！快上车吧。",
+                    "ko": "네, 번호판 맞아요! 편하게 타세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Match the license plate on your app with the back of the car before pulling the door handle.",
+                "ja": "ドアノブを引く前に、アプリの画面と車の後ろのナンバープレートが一致するか必ず確認しましょう。",
+                "ne": "ढोकाको ह्यान्डल तान्नुअघि एपमा देखिएको नम्बर प्लेट गाडीसँग मेल खान्छ कि खाँदैन पक्का गर्नुहोस्।",
+                "zh": "拉开车门前，先对照应用里的车牌号和车尾实际车牌是否一致。",
+                "ko": "차 문을 열기 전에 앱에 뜬 번호판과 실제 차량 번호판이 일치하는지 꼭 확인하세요."
+              }
+            },
+            {
+              "id": "l62-cl-3",
+              "situation": {
+                "en": "Asking to open the trunk for suitcases",
+                "ja": "トランクを開けてもらって荷物を積む",
+                "ne": "सुटकेस राख्न डिकी खोल्न लगाउँदा",
+                "zh": "请司机开后备箱放行李箱",
+                "ko": "캐리어 싣기 위해 트렁크 열어 달라고 하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask / say",
+                "ja": "あなたのお願い",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你请求",
+                "ko": "트렁크 요청"
+              },
+              "replyRole": {
+                "en": "Driver replies",
+                "ja": "ドライバーの返事",
+                "ne": "ड्राइभरको जवाफ",
+                "zh": "司机回应",
+                "ko": "기사님 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l62-p-5",
+                  "en": "Hey, do you mind popping the trunk for my suitcase?",
+                  "spokenText": "Hey, do you mind popping the trunk for my suitcase?",
+                  "meaning": {
+                    "en": "Asking to open the trunk for suitcases",
+                    "ja": "すみません、スーツケースを入れたいのでトランクを開けていただけますか？",
+                    "ne": "ए हजुर, मेरो सुटकेस राख्न डिकी खोलिदिनुहुन्छ कि?",
+                    "zh": "嗨，能麻烦开一下后备箱放我的行李箱吗？",
+                    "ko": "저기요, 캐리어 좀 실으려고 하는데 트렁크 열어 주실 수 있나요?"
+                  }
+                },
+                {
+                  "id": "l62-p-6",
+                  "en": "I just have one carry-on.",
+                  "spokenText": "I just have one carry-on.",
+                  "meaning": {
+                    "en": "Asking to open the trunk for suitcases",
+                    "ja": "機内持ち込みサイズのが1つだけです。",
+                    "ne": "मसँग सानो क्यारी-अन झोला एउटा मात्र छ।",
+                    "zh": "我就只有一个登机箱。",
+                    "ko": "기내용 캐리어 하나뿐이에요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l62-r-5",
+                  "en": "Trunk's open! Hop right in whenever you're ready.",
+                  "spokenText": "Trunk's open! Hop right in whenever you're ready.",
+                  "meaning": {
+                    "en": "Asking to open the trunk for suitcases",
+                    "ja": "トランク開きましたよ！準備ができたらどうぞ乗ってください。",
+                    "ne": "डिकी खुल्यो! तयार भएपछि भित्र बस्नुस् है।",
+                    "zh": "后备箱开啦！放好随时上车就行。",
+                    "ko": "트렁크 열렸어요! 실으시고 편하게 타세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Polite heads-up before pulling on a locked rear handle.",
+                "ja": "ロックされたトランクの取っ手をいきなり引く前に、一言声をかけるとスマートです。",
+                "ne": "लक भएको डिकीको ह्यान्डल तान्नुअघि यसो भनिदिँदा सभ्य सुनिन्छ।",
+                "zh": "别直接去拽锁着的后备箱把手，先礼貌招呼司机解锁。",
+                "ko": "잠긴 트렁크 손잡이를 당기기 전에 먼저 한마디 건네는 게 매너예요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l62-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Verifying Your Uber & Loading a Suitcase",
+            "ja": "Uberを確認してスーツケースを積む",
+            "ne": "Uber पक्का गरेर सुटकेस डिकीमा राख्दा",
+            "zh": "核对Uber车辆并把行李箱放进后备箱",
+            "ko": "우버 차량 확인하고 캐리어 싣기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Evening outside a cafe on Main Street. Momo spots a white sedan pulling up with its hazard lights on and checks her driver's name and license plate before loading her suitcase.",
+            "ja": "夕方、メイン・ストリート沿いのカフェの前。ハザードランプをつけて近づく白いセダンを見つけたモモは、スーツケースを積む前に運転手とナンバープレートを確認します。",
+            "ne": "साँझपख मेन स्ट्रिटको क्याफेबाहिर। हजार्ड लाइट बालेर आउँदै गरेको सेतो सेडान देखेपछि मोमोले सुटकेस राख्नुअघि चालकको नाम र नम्बर प्लेट जाँच गर्छिन्।",
+            "zh": "傍晚在主街咖啡店门口。莫莫看到一辆打着双闪的白色轿车靠过来，在放行李箱前先核对司机接的乘客姓名和车牌号。",
+            "ko": "저녁 무렵 메인 스트리트 카페 앞. 비상등을 켜고 다가오는 흰색 세단을 본 모모가 캐리어를 싣기 전에 기사님 이름과 번호판을 확인합니다."
+          },
+          "turns": [
+            {
+              "id": "l62-c1-t1",
+              "who": "Momo",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey! Who are you picking up for?",
+              "spokenText": "Hey! Who are you picking up for?",
+              "highlights": [
+                "Who are you picking up for?"
+              ],
+              "meaning": {
+                "en": "Hey! Who are you picking up for?",
+                "ja": "こんにちは！どなたのお迎えですか？",
+                "ne": "हाय! तपाईं कसलाई लिन आउनुभएको हो?",
+                "zh": "嗨！请问您是接哪位的？",
+                "ko": "안녕하세요! 누구 픽업 오셨나요?"
+              }
+            },
+            {
+              "id": "l62-c1-t2",
+              "who": "Driver",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Picking up for Momo, heading to Market Street!",
+              "spokenText": "Picking up for Momo, heading to Market Street!",
+              "highlights": [],
+              "meaning": {
+                "en": "Picking up for Momo, heading to Market Street!",
+                "ja": "モモさんのお迎えです。マーケット・ストリート行きですね！",
+                "ne": "मोमोलाई लिन आएको, मार्केट स्ट्रिट जाने हो नि!",
+                "zh": "接 Momo，去 Market Street 对吧！",
+                "ko": "모모 님 픽업이요, 마켓 스트리트로 가시죠!"
+              }
+            },
+            {
+              "id": "l62-c1-t3",
+              "who": "Momo",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Just double-checking your plate! Do you mind popping the trunk?",
+              "spokenText": "Just double-checking your plate! Do you mind popping the trunk?",
+              "highlights": [
+                "Just double-checking your plate",
+                "Do you mind popping the trunk"
+              ],
+              "meaning": {
+                "en": "Just double-checking your plate! Do you mind popping the trunk?",
+                "ja": "念のためナンバーを確認しました！トランクを開けていただけますか？",
+                "ne": "नम्बर प्लेट पक्का गरेको मात्र! डिकी खोलिदिनुहुन्छ कि?",
+                "zh": "我刚核对了一下车牌！能麻烦开一下后备箱吗？",
+                "ko": "번호판 한 번 확인했어요! 트렁크 좀 열어 주실 수 있나요?"
+              }
+            },
+            {
+              "id": "l62-c1-t4",
+              "who": "Driver",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Trunk's open! Hop right in whenever you're ready.",
+              "spokenText": "Trunk's open! Hop right in whenever you're ready.",
+              "highlights": [],
+              "meaning": {
+                "en": "Trunk's open! Hop right in whenever you're ready.",
+                "ja": "トランク開きましたよ！準備ができたらどうぞ乗ってください。",
+                "ne": "डिकी खुल्यो! तयार भएपछि भित्र बस्नुस् है।",
+                "zh": "后备箱开啦！放好随时上车就行。",
+                "ko": "트렁크 열렸어요! 실으시고 편하게 타세요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "In-Ride Comfort, Stops & Pinpoint Drop-Off",
+        "ja": "車内の空調・経由地・降車位置の案内",
+        "ne": "गाडीभित्र एसी, स्टप र झर्ने ठाउँ बताउने",
+        "zh": "车内空调调节、加停靠点与精准下车",
+        "ko": "차내 에어컨·경유지 요청과 정확한 하차 안내"
+      },
+      "shortTitle": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "lead": {
+        "en": "Ask politely for AC, a window crack, or an extra stop, green-light the GPS route, and guide the exact drop-off spot before stepping out warmly.",
+        "ja": "エアコンや窓・経由地の追加をやわらかく頼み、GPSルートに同意して、降りる場所を案内し温かくお礼を言いましょう。",
+        "ne": "नम्र भएर एसी, झ्याल वा स्टप थप्न भन्नुहोस्, जीपीएस बाटो ठीक छ भन्नुहोस् र ठीक ठाउँमा रोकेर धन्यवाद दिँदै ओर्लनुहोस्।",
+        "zh": "礼貌请求调空调、开窗或加停一站，确认按导航走即可，并提前指引路边停靠点、热情道谢下车。",
+        "ko": "에어컨·창문·경유지 요청을 부드럽게 부탁하고, 내비게이션 경로에 동의한 뒤 정확한 하차 지점을 안내하고 따뜻하게 인사해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "morning-street",
+      "phraseSceneCaption": {
+        "en": "Pointing out a safe pull-over spot right past the crosswalk and thanking your driver.",
+        "ja": "横断歩道のすぐ先で安全に停められる場所を伝え、お礼を言って降りる場面です。",
+        "ne": "जेब्रा क्रसिङ कटेपछि सुरक्षित ठाउँमा गाडी रोक्न लगाएर चालकलाई धन्यवाद दिँदै।",
+        "zh": "请司机在斑马线前方安全靠边停车，并在下车时礼貌道谢。",
+        "ko": "횡단보도 바로 지나 안전한 정차 위치를 알려 주고 기사님께 감사 인사를 건네는 장면이에요."
+      },
+      "phraseSeed": 623,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l62-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l62-cl-4",
+              "situation": {
+                "en": "Asking politely for a window crack or the AC",
+                "ja": "窓を少し開けたりエアコンを調整してもらったりする",
+                "ne": "झ्याल थोरै खोल्न वा एसी मिलाउन विनम्र अनुरोध गर्दा",
+                "zh": "礼貌请司机开点窗或调一下空调",
+                "ko": "창문 조금 열거나 에어컨 조절 정중히 부탁하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたのお願い",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你礼貌提出",
+                "ko": "부드럽게 부탁"
+              },
+              "replyRole": {
+                "en": "Driver replies",
+                "ja": "ドライバーの返事",
+                "ne": "ड्राइभरको जवाफ",
+                "zh": "司机回应",
+                "ko": "기사님 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l62-p-7",
+                  "en": "Would you mind cracking the window a little?",
+                  "spokenText": "Would you mind cracking the window a little?",
+                  "tag": {
+                    "en": "Window",
+                    "ja": "窓を少し",
+                    "ne": "झ्याल खोल्दा",
+                    "zh": "开点窗",
+                    "ko": "창문 열기"
+                  },
+                  "meaning": {
+                    "en": "Asking politely for a window crack or the AC",
+                    "ja": "窓を少しだけ開けていただいてもいいですか？",
+                    "ne": "झ्याल थोरै खोलिदिन मिल्छ कि?",
+                    "zh": "介意把车窗稍微开条缝吗？",
+                    "ko": "창문만 살짝 열어 주실 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l62-p-8",
+                  "en": "Could we turn the AC up just a bit?",
+                  "spokenText": "Could we turn the A C up just a bit?",
+                  "tag": {
+                    "en": "AC",
+                    "ja": "冷房強め",
+                    "ne": "एसी बढाउँदा",
+                    "zh": "调大空调",
+                    "ko": "에어컨"
+                  },
+                  "meaning": {
+                    "en": "Asking politely for a window crack or the AC",
+                    "ja": "エアコンをほんの少し強めてもらえますか？",
+                    "ne": "एसी अलि कति बढाइदिन मिल्छ होला?",
+                    "zh": "能把空调稍微调凉一点吗？",
+                    "ko": "에어컨을 조금만 더 세게 틀어 주실 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l62-r-6b",
+                  "en": "Sure thing, cracking it a bit for you!",
+                  "spokenText": "Sure thing, cracking it a bit for you!",
+                  "meaning": {
+                    "en": "Asking politely for a window crack or the AC",
+                    "ja": "もちろんです、少し開けますね！",
+                    "ne": "भइहाल्छ, अलि कति खोलिदिन्छु है!",
+                    "zh": "没问题，帮您开条缝透透气！",
+                    "ko": "그럼요, 살짝 열어 드릴게요!"
+                  }
+                },
+                {
+                  "id": "l62-r-6",
+                  "en": "Not at all - turning it up now!",
+                  "spokenText": "Not at all, turning it up now!",
+                  "meaning": {
+                    "en": "Asking politely for a window crack or the AC",
+                    "ja": "もちろんですよ、今上げますね！",
+                    "ne": "कत्ति फरक पर्दैन - अहिले बढाइहाल्छु!",
+                    "zh": "完全没问题，这就给您调！",
+                    "ko": "물론이죠, 지금 바로 올려 드릴게요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Softening requests with \"Would you mind...\" or \"Could we...\" makes any in-ride request friendly and never bossy.",
+                "ja": "\"Would you mind\" や \"Could we\" を使うと、命令口調にならず柔らかく伝わります。",
+                "ne": "\"Would you mind\" वा \"Could we\" थप्दा आदेश दिएजस्तो नलागी विनम्र सुनिन्छ।",
+                "zh": "加上“Would you mind”或“Could we”软化语气，一点也不会显得生硬。",
+                "ko": "\"Would you mind\"나 \"Could we\"를 쓰면 명령조가 아니라 부드러운 부탁이 돼요."
+              }
+            },
+            {
+              "id": "l62-cl-4b",
+              "situation": {
+                "en": "Asking to add a quick stop along the way",
+                "ja": "途中で立ち寄り先（経由地）を追加してもよいか尋ねる",
+                "ne": "जाँदै गरेको बाटोमा छिटो स्टप थप्न सोध्दा",
+                "zh": "礼貌询问能否在途中顺路加停一站",
+                "ko": "가는 길에 경유지 하나 추가해도 될지 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたのお願い",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你礼貌提出",
+                "ko": "부드럽게 부탁"
+              },
+              "replyRole": {
+                "en": "Driver replies",
+                "ja": "ドライバーの返事",
+                "ne": "ड्राइभरको जवाफ",
+                "zh": "司机回应",
+                "ko": "기사님 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l62-p-9",
+                  "en": "Mind if I add a stop in the app on the way?",
+                  "spokenText": "Mind if I add a stop in the app on the way?",
+                  "meaning": {
+                    "en": "Asking to add a quick stop along the way",
+                    "ja": "途中でアプリに立ち寄り先を1つ追加してもよろしいですか？",
+                    "ne": "जाँदै गर्दा एपमा एउटा स्टप थप्दा फरक पर्दैन नि?",
+                    "zh": "介意我在应用里顺路加停一站吗？",
+                    "ko": "가는 길에 앱으로 경유지 하나 추가해도 괜찮을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l62-r-7",
+                  "en": "Go ahead and put the stop in the app - happy to swing by.",
+                  "spokenText": "Go ahead and put the stop in the app, happy to swing by.",
+                  "meaning": {
+                    "en": "Asking to add a quick stop along the way",
+                    "ja": "どうぞアプリに追加してください。喜んで寄りますよ。",
+                    "ne": "एपमा स्टप राख्नुस् न - म रोकिदिहाल्छु।",
+                    "zh": "您在应用里加上就行，很乐意顺路过去。",
+                    "ko": "네, 앱에 경유지 추가해 주세요. 편하게 들러 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Ask the driver before editing the route in the app so they aren't caught off guard by a sudden turn.",
+                "ja": "アプリで経由地を追加する前に一言ドライバーに声をかけると、急なルート変更に驚かれません。",
+                "ne": "एपमा स्टप थप्नुअघि चालकलाई एक वचन सोधिदिँदा अचानक बाटो बदल्नुपर्दा असजिलो हुँदैन।",
+                "zh": "在应用里修改行程前先口头问一声司机，避免对方因突然改道而措手不及。",
+                "ko": "앱에서 경로를 수정하기 전에 기사님께 먼저 한마디 물어보면 갑작스러운 경로 변경에도 당황하지 않으세요."
+              }
+            },
+            {
+              "id": "l62-cl-5",
+              "situation": {
+                "en": "Replying when the driver checks temperature or GPS route",
+                "ja": "運転手から車内の温度やナビのルートを聞かれたときの返答",
+                "ne": "चालकले तापक्रम वा जीपीएस रुटबारे सोध्दा जवाफ दिँदा",
+                "zh": "回应司机对车内温度和导航路线的确认",
+                "ko": "기사님이 온도나 내비게이션 경로를 물을 때 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Driver asks",
+                "ja": "ドライバーの確認",
+                "ne": "ड्राइभरको प्रश्न",
+                "zh": "司机确认",
+                "ko": "기사님 질문"
+              },
+              "replyRole": {
+                "en": "Easy reply",
+                "ja": "自然な返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l62-p-10",
+                  "en": "Any preferred route today, or is GPS good?",
+                  "spokenText": "Any preferred route today, or is G P S good?",
+                  "meaning": {
+                    "en": "Replying when the driver checks temperature or GPS route",
+                    "ja": "今日はご希望のルートはありますか？ナビ通りでいいですか？",
+                    "ne": "आज कुनै खास बाटो जाने विचार छ कि जीपीएस ठीक छ?",
+                    "zh": "今天有偏好的路线吗，还是按导航走就行？",
+                    "ko": "오늘 선호하시는 길이 있나요, 아니면 내비대로 갈까요?"
+                  }
+                },
+                {
+                  "id": "l62-p-11",
+                  "en": "Temperature comfortable back there?",
+                  "spokenText": "Temperature comfortable back there?",
+                  "meaning": {
+                    "en": "Replying when the driver checks temperature or GPS route",
+                    "ja": "後ろの席、温度はちょうどいいですか？",
+                    "ne": "पछाडि तापक्रम ठीक छ नि?",
+                    "zh": "后排温度还合适吗？",
+                    "ko": "뒷자리 온도는 괜찮으세요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l62-r-8",
+                  "en": "Whatever your GPS says is totally fine.",
+                  "spokenText": "Whatever your G P S says is totally fine.",
+                  "meaning": {
+                    "en": "Replying when the driver checks temperature or GPS route",
+                    "ja": "ナビの通りでまったく問題ありません。",
+                    "ne": "तपाईंको जीपीएसले जे देखाउँछ त्यही बाटो एकदम ठीक छ।",
+                    "zh": "完全按您的导航走就行。",
+                    "ko": "내비게이션이 안내하는 대로 가 주시면 돼요."
+                  }
+                },
+                {
+                  "id": "l62-r-9",
+                  "en": "Feels great back here, thank you!",
+                  "spokenText": "Feels great back here, thank you!",
+                  "meaning": {
+                    "en": "Replying when the driver checks temperature or GPS route",
+                    "ja": "後ろもちょうど快適です、ありがとうございます！",
+                    "ne": "यहाँ पछाडि एकदम ठीक छ, धन्यवाद!",
+                    "zh": "后排温度刚刚好，谢谢您！",
+                    "ko": "뒷자리 온도 딱 좋아요, 감사합니다!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l62-cl-6",
+              "situation": {
+                "en": "Guiding the exact pull-over & drop-off spot",
+                "ja": "停車する目印や横断歩道の先の降車位置を案内する",
+                "ne": "गाडी रोक्ने ठ्याक्कै ठाउँ र ड्रप-अफ स्थान बताउँदा",
+                "zh": "指引具体的路边停靠与下车位置",
+                "ko": "정확한 정차 위치와 하차 지점 안내하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You guide",
+                "ja": "降車位置の案内",
+                "ne": "तपाईंको निर्देशन",
+                "zh": "你指路靠边",
+                "ko": "정차 위치 안내"
+              },
+              "replyRole": {
+                "en": "Driver replies",
+                "ja": "ドライバーの返事",
+                "ne": "ड्राइभरको जवाफ",
+                "zh": "司机回应",
+                "ko": "기사님 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l62-p-12",
+                  "en": "You can pull over right up ahead by the coffee shop.",
+                  "spokenText": "You can pull over right up ahead by the coffee shop.",
+                  "tag": {
+                    "en": "Landmark",
+                    "ja": "お店の前",
+                    "ne": "पसलनेर",
+                    "zh": "指店铺",
+                    "ko": "가게 앞"
+                  },
+                  "meaning": {
+                    "en": "Guiding the exact pull-over & drop-off spot",
+                    "ja": "すぐ先のカフェのあたりに停めてもらえれば大丈夫です。",
+                    "ne": "अगाडिको कफी पसल निर साइड लगाइदिनुभए हुन्छ।",
+                    "zh": "就在前面咖啡店旁边靠边停就行。",
+                    "ko": "바로 앞 카페 옆에 세워 주시면 돼요."
+                  }
+                },
+                {
+                  "id": "l62-p-13",
+                  "en": "Right after the crosswalk is perfect - here on the right works great.",
+                  "spokenText": "Right after the crosswalk is perfect, here on the right works great.",
+                  "tag": {
+                    "en": "Exact curb",
+                    "ja": "横断歩道の先",
+                    "ne": "जेब्रा क्रसिङपछि",
+                    "zh": "斑马线前方",
+                    "ko": "횡단보도 앞"
+                  },
+                  "meaning": {
+                    "en": "Guiding the exact pull-over & drop-off spot",
+                    "ja": "横断歩道を渡ったすぐ先でバッチリです。ここの右側でお願いします。",
+                    "ne": "जेब्रा क्रसिङ कटेपछिको ठाउँ एकदम ठीक हुन्छ - यहीँ दाहिनेपट्टि रोकिदिनुस्।",
+                    "zh": "过了斑马线停就刚刚好 - 停在这儿右边就很好。",
+                    "ko": "횡단보도 바로 지나서 세워 주시면 딱 좋아요. 여기 오른쪽이요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l62-r-10",
+                  "en": "Got it, pulling right up here! Watch for bikes when you open.",
+                  "spokenText": "Got it, pulling right up here! Watch for bikes when you open.",
+                  "meaning": {
+                    "en": "Guiding the exact pull-over & drop-off spot",
+                    "ja": "了解です、ここに寄せますね！ドアを開けるとき自転車に気をつけて。",
+                    "ne": "बुझेँ, यहीँ रोकेँ है! ढोका खोल्दा साइकल विचार गर्नुहोला।",
+                    "zh": "好嘞，就在这儿靠边！开门时留神自行车啊。",
+                    "ko": "알겠습니다, 바로 여기에 세울게요! 문 열 때 자전거 조심하세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Giving 5 to 10 seconds' notice near a landmark lets the driver merge cleanly.",
+                "ja": "5〜10秒ほど手前で目印を伝えると、ドライバーが安全に車線を寄せられます。",
+                "ne": "रोक्ने ठाउँ आउनुभन्दा ५-१० सेकेन्ड अगाडि नै भनिदिँदा ड्राइभरलाई साइड लगाउन सजिलो हुन्छ।",
+                "zh": "提前5到10秒开口提醒，方便司机安全变道靠边。",
+                "ko": "5~10초 정도 여유를 두고 말해 주면 기사님이 안전하게 차를 댈 수 있어요."
+              }
+            },
+            {
+              "id": "l62-cl-7",
+              "situation": {
+                "en": "Stepping out warmly at the end",
+                "ja": "降車時に温かくお礼を伝えて別れる",
+                "ne": "ओर्लने बेला न्यानो धन्यवाद र बिदाइ दिँदा",
+                "zh": "下车时热情道谢告别",
+                "ko": "내릴 때 따뜻하게 인사하고 내리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You say",
+                "ja": "お礼のひとこと",
+                "ne": "तपाईंको धन्यवाद",
+                "zh": "你道谢告别",
+                "ko": "하차 인사"
+              },
+              "replyRole": {
+                "en": "Driver replies",
+                "ja": "ドライバーの挨拶",
+                "ne": "ड्राइभरको बिदाइ",
+                "zh": "司机回复",
+                "ko": "기사님 인사"
+              },
+              "prompts": [
+                {
+                  "id": "l62-p-14",
+                  "en": "Thanks so much for the ride, drive safe!",
+                  "spokenText": "Thanks so much for the ride, drive safe!",
+                  "meaning": {
+                    "en": "Stepping out warmly at the end",
+                    "ja": "ありがとうございました、お気をつけて運転してくださいね！",
+                    "ne": "पुर्‍याइदिनुभएकोमा धेरै धन्यवाद, सुरक्षित यात्रा गर्नुहोला!",
+                    "zh": "非常感谢送我过来，开车注意安全！",
+                    "ko": "태워다 주셔서 정말 감사해요, 안전 운전하세요!"
+                  }
+                },
+                {
+                  "id": "l62-p-15",
+                  "en": "Appreciate it, have a good night!",
+                  "spokenText": "Appreciate it, have a good night!",
+                  "meaning": {
+                    "en": "Stepping out warmly at the end",
+                    "ja": "助かりました、良い夜を！",
+                    "ne": "धेरै धन्यवाद, शुभ रात्री!",
+                    "zh": "谢谢啦，祝你今晚愉快！",
+                    "ko": "감사합니다, 좋은 밤 보내세요!"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l62-r-11",
+                  "en": "You too, take care!",
+                  "spokenText": "You too, take care!",
+                  "meaning": {
+                    "en": "Stepping out warmly at the end",
+                    "ja": "こちらこそ、お気をつけて！",
+                    "ne": "तपाईंलाई पनि, ख्याल राख्नुहोला!",
+                    "zh": "您也是，路上慢走！",
+                    "ko": "네, 좋은 시간 보내세요!"
+                  }
+                }
+              ]
+            }
+          ],
+          "note": {
+            "en": "If a driver pulls up without saying your name, ask \"Who are you picking up for?\" and match the license plate in your app before opening the door. Splitting the fare, choosing quiet ride, and leaving a rating or tip all happen smoothly inside the app.",
+            "ja": "ドライバーから先に名前を言わずに車が止まったときは、ドアを開ける前に **Who are you picking up for?** と聞き、ナンバープレートをアプリと照らし合わせましょう。割り勘（split fare）・静かな乗車設定（quiet ride）・評価やチップはすべてアプリ内でスマートに行えます。",
+            "ne": "यदि ड्राइभरले तपाईंको नाम नभनी गाडी रोके भने ढोका खोल्नुअघि **Who are you picking up for?** भनेर सोध्नुस् र एपमा देखिएको नम्बर प्लेट जाँच्नुस्। भाडा बाँड्ने, शान्त यात्रा रोज्ने र रेटिङ वा टिप दिने काम एपभित्रै सहजै हुन्छ।",
+            "zh": "如果司机停下后没有先报你的名字，拉开车门前请先问一句 **Who are you picking up for?**，并对照应用核对车牌号。平摊车费（split fare）、选择安静乘车（quiet ride）以及下车后评分和小费都在应用里完成。",
+            "ko": "기사님이 이름을 먼저 말하지 않고 차를 세웠다면 문을 열기 전에 **Who are you picking up for?**라고 묻고 앱의 번호판과 대조해 보세요. 요금 나누기(split fare), 조용히 가기 옵션(quiet ride), 별점과 팁은 모두 앱 안에서 간편하게 처리할 수 있어요."
+          }
+        },
+        {
+          "kind": "conversation",
+          "id": "l62-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Adjusting the AC & Guiding the Drop-Off",
+            "ja": "エアコンを調整してもらい降車位置を伝える",
+            "ne": "एसी मिलाउन भनेर ओर्लने ठाउँ देखाउँदा",
+            "zh": "请司机调空调并指引路边下车点",
+            "ko": "에어컨 조절 부탁하고 하차 위치 안내하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Ten minutes later on the ride to Market Street. Momo settles into the back seat, asks to adjust the AC, and guides the driver to a safe drop-off spot right past the crosswalk.",
+            "ja": "10分後、マーケット・ストリートへ向かう車内。後部座席に落ち着いたモモはエアコンの調整をお願いし、横断歩道を渡った先の安全な降車場所を案内します。",
+            "ne": "दस मिनेटपछि मार्केट स्ट्रिटतर्फ जाँदै गर्दा गाडीभित्र। पछाडिको सिटमा बसेकी मोमो एसी बढाउन अनुरोध गर्छिन् र जेब्रा क्रसिङ कटेपछि सुरक्षित झर्ने ठाउँ देखाउँछिन्।",
+            "zh": "十分钟后，车子行驶在前往市场街的路上。莫莫在后座坐稳后请司机调高空调，并在快到目的地时指引对方在斑马线前方安全靠边停车。",
+            "ko": "10분 뒤 마켓 스트리트로 가는 차 안. 뒷자리에 편히 앉은 모모가 에어컨 조절을 부탁한 뒤, 횡단보도 바로 지난 안전한 하차 지점을 안내합니다."
+          },
+          "turns": [
+            {
+              "id": "l62-c2-t1",
+              "who": "Driver",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Any preferred route today, or is GPS good?",
+              "spokenText": "Any preferred route today, or is G P S good?",
+              "highlights": [
+                "GPS"
+              ],
+              "meaning": {
+                "en": "Any preferred route today, or is GPS good?",
+                "ja": "今日はご希望のルートはありますか？ナビ通りでいいですか？",
+                "ne": "आज कुनै खास बाटो जाने विचार छ कि जीपीएस ठीक छ?",
+                "zh": "今天有偏好的路线吗，还是按导航走就行？",
+                "ko": "오늘 선호하시는 길이 있나요, 아니면 내비대로 갈까요?"
+              }
+            },
+            {
+              "id": "l62-c2-t2",
+              "who": "Momo",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Whatever your GPS says is totally fine. Could we turn the AC up?",
+              "spokenText": "Whatever your G P S says is totally fine. Could we turn the A C up?",
+              "highlights": [
+                "Whatever your GPS says is totally fine",
+                "Could we turn the AC up"
+              ],
+              "meaning": {
+                "en": "Whatever your GPS says is totally fine. Could we turn the AC up?",
+                "ja": "ナビ通りで大丈夫です。エアコンを少し強めてもらえますか？",
+                "ne": "जीपीएसले देखाएकै बाटो ठीक छ। एसी अलि बढाइदिन मिल्छ?",
+                "zh": "按导航走就行。能把空调稍微调凉一点吗？",
+                "ko": "내비대로 가시면 돼요. 에어컨만 조금 더 세게 틀어 주실래요?"
+              }
+            },
+            {
+              "id": "l62-c2-t3",
+              "who": "Driver",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Turning it up now! Anywhere up ahead good to drop you?",
+              "spokenText": "Turning it up now! Anywhere up ahead good to drop you?",
+              "highlights": [],
+              "meaning": {
+                "en": "Turning it up now! Anywhere up ahead good to drop you?",
+                "ja": "今強めますね！この先、どのあたりでお降りになりますか？",
+                "ne": "अहिले बढाइहाल्छु! अगाडि कतै रोकिदिँदा ठीक हुन्छ?",
+                "zh": "马上调大！前面停哪儿方便您下车？",
+                "ko": "지금 올릴게요! 앞쪽 어디쯤에 내려 드리면 될까요?"
+              }
+            },
+            {
+              "id": "l62-c2-t4",
+              "who": "Momo",
+              "avatar": "emma",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Right after the crosswalk is perfect. Thanks so much for the ride!",
+              "spokenText": "Right after the crosswalk is perfect. Thanks so much for the ride!",
+              "highlights": [
+                "Right after the crosswalk is perfect",
+                "Thanks so much for the ride"
+              ],
+              "meaning": {
+                "en": "Right after the crosswalk is perfect. Thanks so much for the ride!",
+                "ja": "横断歩道のすぐ先でバッチリです。ありがとうございました！",
+                "ne": "जेब्रा क्रसिङ कटेपछि एकदम ठीक हुन्छ। पुर्‍याइदिनुभएकोमा धेरै धन्यवाद!",
+                "zh": "过了斑马线停就刚刚好。非常感谢送我过来！",
+                "ko": "횡단보도 바로 지나서 세워 주시면 딱 좋아요. 태워다 주셔서 정말 감사합니다!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l62-vp-1",
+      "en": "I moved the pickup pin to the front entrance.",
+      "spokenText": "I moved the pickup pin to the front entrance.",
+      "practiceKind": "vocab",
+      "vocabWord": "pickup pin",
+      "vocabWordSpoken": "pickup pin",
+      "vocabShortGloss": {
+        "ja": "乗車ピン",
+        "ne": "पिकअप पिन",
+        "zh": "上车定位点",
+        "ko": "픽업 핀"
+      },
+      "vocabMeaningEn": "the map dot showing your driver where you are waiting to be picked up",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "pickup pin",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rideshare Words",
+        "ja": "配車アプリ単語",
+        "ne": "राइडसेयर शब्द",
+        "zh": "网约车词汇",
+        "ko": "승차공유 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: pickup pin",
+        "ja": "重要単語：pickup pin",
+        "ne": "मुख्य शब्द: pickup pin",
+        "zh": "核心词汇：pickup pin",
+        "ko": "핵심 단어: pickup pin"
+      },
+      "meaning": {
+        "en": "the map dot showing your driver where you are waiting to be picked up",
+        "ja": "ドライバーに待ち合わせ位置を知らせるアプリ地図上のピン",
+        "ne": "तपाईं कहाँ पर्खिरहनुभएको छ भनी नक्सामा देखिने पिकअप बिन्दु",
+        "zh": "地图上标出你所在上车位置的定位点",
+        "ko": "기사님께 내가 서 있는 탑승 위치를 표시해 주는 지도 핀"
+      },
+      "scene": "directions-map",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-vp-2",
+      "en": "Always check the license plate before you hop in.",
+      "spokenText": "Always check the license plate before you hop in.",
+      "practiceKind": "vocab",
+      "vocabWord": "license plate",
+      "vocabWordSpoken": "license plate",
+      "vocabShortGloss": {
+        "ja": "ナンバープレート",
+        "ne": "नम्बर प्लेट",
+        "zh": "车牌号",
+        "ko": "번호판"
+      },
+      "vocabMeaningEn": "the official number tag on the car to match against your app before riding",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "license plate",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rideshare Words",
+        "ja": "配車アプリ単語",
+        "ne": "राइडसेयर शब्द",
+        "zh": "网约车词汇",
+        "ko": "승차공유 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: license plate",
+        "ja": "重要単語：license plate",
+        "ne": "मुख्य शब्द: license plate",
+        "zh": "核心词汇：license plate",
+        "ko": "핵심 단어: license plate"
+      },
+      "meaning": {
+        "en": "the official number tag on the car to match against your app before riding",
+        "ja": "乗る前にアプリと照合する車のナンバープレート",
+        "ne": "गाडी चढ्नुअघि एपसँग मिलाएर हेरिने गाडीको नम्बर प्लेट",
+        "zh": "上车前需要对照应用核对的车辆牌照号",
+        "ko": "타기 전에 앱 정보와 대조해 보는 차량 번호판"
+      },
+      "scene": "directions-map",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-vp-3",
+      "en": "Look for my white sedan with the hazard lights on.",
+      "spokenText": "Look for my white sedan with the hazard lights on.",
+      "practiceKind": "vocab",
+      "vocabWord": "hazard lights",
+      "vocabWordSpoken": "hazard lights",
+      "vocabShortGloss": {
+        "ja": "ハザードランプ",
+        "ne": "हजार्ड लाइट",
+        "zh": "双闪灯",
+        "ko": "비상등"
+      },
+      "vocabMeaningEn": "both sets of turn signals blinking together while a car stops briefly at the curb",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "hazard lights",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rideshare Words",
+        "ja": "配車アプリ単語",
+        "ne": "राइडसेयर शब्द",
+        "zh": "网约车词汇",
+        "ko": "승차공유 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: hazard lights",
+        "ja": "重要単語：hazard lights",
+        "ne": "मुख्य शब्द: hazard lights",
+        "zh": "核心词汇：hazard lights",
+        "ko": "핵심 단어: hazard lights"
+      },
+      "meaning": {
+        "en": "both sets of turn signals blinking together while a car stops briefly at the curb",
+        "ja": "路肩で一時停車しているドライバーがつける両側点滅のハザードランプ",
+        "ne": "सडक छेउ गाडी रोक्दा दुवैतिर झिलिक्क बल्ने चेतावनी बत्ती",
+        "zh": "车辆路边临时停靠接客时开启的左右双闪警示灯",
+        "ko": "도로변에 잠시 정차할 때 켜 두는 차량 양쪽 비상 깜빡이"
+      },
+      "scene": "directions-map",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-vp-4",
+      "en": "Right past the crosswalk is great for drop-off.",
+      "spokenText": "Right past the crosswalk is great for drop-off.",
+      "practiceKind": "vocab",
+      "vocabWord": "drop-off",
+      "vocabWordSpoken": "drop off",
+      "vocabShortGloss": {
+        "ja": "降車地点",
+        "ne": "झर्ने ठाउँ",
+        "zh": "下车点",
+        "ko": "하차 지점"
+      },
+      "vocabMeaningEn": "letting a passenger out at the curb at the end of a trip",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "drop-off",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rideshare Words",
+        "ja": "配車アプリ単語",
+        "ne": "राइडसेयर शब्द",
+        "zh": "网约车词汇",
+        "ko": "승차공유 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: drop-off",
+        "ja": "重要単語：drop-off",
+        "ne": "मुख्य शब्द: drop-off",
+        "zh": "核心词汇：drop-off",
+        "ko": "핵심 단어: drop-off"
+      },
+      "meaning": {
+        "en": "letting a passenger out at the curb at the end of a trip",
+        "ja": "目的地に到着して車から降りること・降車スポット",
+        "ne": "यात्राको अन्त्यमा गाडीबाट ओर्लने ठाउँ वा प्रक्रिया",
+        "zh": "行程结束时靠边让乘客下车的地点",
+        "ko": "목적지에 도착해 승객이 내리는 지점이나 하차 과정"
+      },
+      "scene": "directions-map",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-vp-5",
+      "en": "Head outside for curbside pickup at Door 3.",
+      "spokenText": "Head outside for curbside pickup at Door 3.",
+      "practiceKind": "vocab",
+      "vocabWord": "curbside",
+      "vocabWordSpoken": "curbside",
+      "vocabShortGloss": {
+        "ja": "歩道際・車寄せ",
+        "ne": "सडक छेउ",
+        "zh": "路边通道",
+        "ko": "도로변 픽업 구역"
+      },
+      "vocabMeaningEn": "right along the sidewalk edge outside a building, station, or terminal",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "curbside",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rideshare Words",
+        "ja": "配車アプリ単語",
+        "ne": "राइडसेयर शब्द",
+        "zh": "网约车词汇",
+        "ko": "승차공유 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: curbside",
+        "ja": "重要単語：curbside",
+        "ne": "मुख्य शब्द: curbside",
+        "zh": "核心词汇：curbside",
+        "ko": "핵심 단어: curbside"
+      },
+      "meaning": {
+        "en": "right along the sidewalk edge outside a building, station, or terminal",
+        "ja": "駅・空港・建物のすぐ外の歩道沿い（車寄せ）",
+        "ne": "भवन, स्टेशन वा टर्मिनल बाहिरको सडक छेउको भाग",
+        "zh": "大楼、车站或航站楼门口紧挨人行道的路边上车区",
+        "ko": "건물·역·공항 터미널 바로 바깥 도로변 정차 구역"
+      },
+      "scene": "directions-map",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-vp-6",
+      "en": "I'll send you a split fare invite in the app.",
+      "spokenText": "I'll send you a split fare invite in the app.",
+      "practiceKind": "vocab",
+      "vocabWord": "split fare",
+      "vocabWordSpoken": "split fare",
+      "vocabShortGloss": {
+        "ja": "割り勘",
+        "ne": "भाडा बाँड्नु",
+        "zh": "平摊车费",
+        "ko": "요금 나누기"
+      },
+      "vocabMeaningEn": "dividing the ride price evenly with friends inside the rideshare app",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "split fare",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rideshare Words",
+        "ja": "配車アプリ単語",
+        "ne": "राइडसेयर शब्द",
+        "zh": "网约车词汇",
+        "ko": "승차공유 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: split fare",
+        "ja": "重要単語：split fare",
+        "ne": "मुख्य शब्द: split fare",
+        "zh": "核心词汇：split fare",
+        "ko": "핵심 단어: split fare"
+      },
+      "meaning": {
+        "en": "dividing the ride price evenly with friends inside the rideshare app",
+        "ja": "一緒に乗った友人とアプリ内で運賃を割り勘にすること",
+        "ne": "सँगै चढेका साथीहरूसँग एपभित्रै भाडा बराबर बाँड्नु",
+        "zh": "在打车应用内和同行好友平分这趟车费",
+        "ko": "함께 탄 일행과 앱 안에서 요금을 똑같이 나누어 내는 기능"
+      },
+      "scene": "directions-map",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-vp-7",
+      "en": "Mind if I add a stop at the ATM on the way?",
+      "spokenText": "Mind if I add a stop at the ATM on the way?",
+      "practiceKind": "vocab",
+      "vocabWord": "add a stop",
+      "vocabWordSpoken": "add a stop",
+      "vocabShortGloss": {
+        "ja": "経由地追加",
+        "ne": "स्टप थप्नु",
+        "zh": "中途加停一站",
+        "ko": "경유지 추가"
+      },
+      "vocabMeaningEn": "inserting a quick extra errand destination along your existing ride",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "add a stop",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rideshare Words",
+        "ja": "配車アプリ単語",
+        "ne": "राइडसेयर शब्द",
+        "zh": "网约车词汇",
+        "ko": "승차공유 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: add a stop",
+        "ja": "重要単語：add a stop",
+        "ne": "मुख्य शब्द: add a stop",
+        "zh": "核心词汇：add a stop",
+        "ko": "핵심 단어: add a stop"
+      },
+      "meaning": {
+        "en": "inserting a quick extra errand destination along your existing ride",
+        "ja": "乗車中または注文時に途中の立ち寄り先を1か所追加すること",
+        "ne": "जाँदै गरेको बाटोमै छोटो कामको लागि अर्को स्टप थप्नु",
+        "zh": "在原有行程中顺路增加一个短暂停靠点",
+        "ko": "가는 길에 잠깐 들를 수 있도록 앱에 경유지를 추가하기"
+      },
+      "scene": "directions-map",
+      "seed": 68,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-vp-8",
+      "en": "I chose quiet ride so I can rest before my flight.",
+      "spokenText": "I chose quiet ride so I can rest before my flight.",
+      "practiceKind": "vocab",
+      "vocabWord": "quiet ride",
+      "vocabWordSpoken": "quiet ride",
+      "vocabShortGloss": {
+        "ja": "会話なし希望",
+        "ne": "शान्त यात्रा",
+        "zh": "安静乘车",
+        "ko": "조용히 가기 옵션"
+      },
+      "vocabMeaningEn": "an app setting letting your driver know you prefer little or no small talk",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "quiet ride",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rideshare Words",
+        "ja": "配車アプリ単語",
+        "ne": "राइडसेयर शब्द",
+        "zh": "网约车词汇",
+        "ko": "승차공유 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: quiet ride",
+        "ja": "重要単語：quiet ride",
+        "ne": "मुख्य शब्द: quiet ride",
+        "zh": "核心词汇：quiet ride",
+        "ko": "핵심 단어: quiet ride"
+      },
+      "meaning": {
+        "en": "an app setting letting your driver know you prefer little or no small talk",
+        "ja": "車内で静かに過ごしたいことをアプリで事前に伝える設定",
+        "ne": "ड्राइभरलाई बाटोमा कुराकानी नगरी शान्त यात्रा मनपर्छ भनी जनाउने विकल्प",
+        "zh": "在应用内选择希望安静休息、少聊天的乘车偏好",
+        "ko": "대화 없이 조용히 이동하고 싶을 때 앱에서 선택하는 옵션"
+      },
+      "scene": "directions-map",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-vp-9",
+      "en": "Wait ten minutes for surge pricing to calm down.",
+      "spokenText": "Wait ten minutes for surge pricing to calm down.",
+      "practiceKind": "vocab",
+      "vocabWord": "surge pricing",
+      "vocabWordSpoken": "surge pricing",
+      "vocabShortGloss": {
+        "ja": "混雑時割増",
+        "ne": "बढेको भाडा",
+        "zh": "高峰溢价",
+        "ko": "할증 요금"
+      },
+      "vocabMeaningEn": "temporary higher fares when many people request rides at the same time",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "surge pricing",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rideshare Words",
+        "ja": "配車アプリ単語",
+        "ne": "राइडसेयर शब्द",
+        "zh": "网约车词汇",
+        "ko": "승차공유 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: surge pricing",
+        "ja": "重要単語：surge pricing",
+        "ne": "मुख्य शब्द: surge pricing",
+        "zh": "核心词汇：surge pricing",
+        "ko": "핵심 단어: surge pricing"
+      },
+      "meaning": {
+        "en": "temporary higher fares when many people request rides at the same time",
+        "ja": "雨の日や終演後など需要が集中したときに一時的に運賃が上がること",
+        "ne": "एकैपटक धेरै यात्रु हुँदा अस्थायी रूपमा भाडा महँगो हुनु",
+        "zh": "同时打车人数激增时车费临时上涨的动态加价",
+        "ko": "수요가 몰릴 때 일시적으로 요금이 올라가는 탄력 할증"
+      },
+      "scene": "directions-map",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-vp-10",
+      "en": "You can add a rating and tip right in the app.",
+      "spokenText": "You can add a rating and tip right in the app.",
+      "practiceKind": "vocab",
+      "vocabWord": "rating",
+      "vocabWordSpoken": "rating",
+      "vocabShortGloss": {
+        "ja": "星評価",
+        "ne": "रेटिङ",
+        "zh": "星级评分",
+        "ko": "별점 평가"
+      },
+      "vocabMeaningEn": "the star score you give your driver in the app after stepping out",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "rating",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Rideshare Words",
+        "ja": "配車アプリ単語",
+        "ne": "राइडसेयर शब्द",
+        "zh": "网约车词汇",
+        "ko": "승차공유 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: rating",
+        "ja": "重要単語：rating",
+        "ne": "मुख्य शब्द: rating",
+        "zh": "核心词汇：rating",
+        "ko": "핵심 단어: rating"
+      },
+      "meaning": {
+        "en": "the star score you give your driver in the app after stepping out",
+        "ja": "降車後にアプリ内でドライバーにつける星評価",
+        "ne": "गाडीबाट ओर्लेपछि एपमै ड्राइभरलाई दिइने तारा रेटिङ",
+        "zh": "下车后在应用里给司机打的星级评价",
+        "ko": "하차 후 앱에서 기사님께 남기는 별점 평가"
+      },
+      "scene": "directions-map",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-p-1-chunk1",
+      "en": "The pickup pin dropped around back.",
+      "spokenText": "The pickup pin dropped around back.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "See you! Pulling around to Main Street now with my hazard lights on.",
+        "spokenText": "See you! Pulling around to Main Street now with my hazard lights on."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "contextCue": {
+        "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup - Giving a street name plus what you're wearing helps the driver spot you immediately when downtown GPS drifts.",
+        "ja": "乗車ピンがずれたときにメッセージや電話で位置を伝え、乗り場を探す（街中でGPSがずれても、通りの名前と服装の色をセットで伝えればすぐ見つけてもらえます。）",
+        "ne": "पिकअप पिन गलत ठाउँमा पर्दा वा राइडशेयर क्षेत्र खोज्दा (सडकको नाम र लगाएको लुगाको रङ भनिदिँदा GPS सरेको बेला पनि ड्राइभरले तुरुन्तै देख्छन्।)",
+        "zh": "定位飘移时发消息或找机场车站专用上车区（市中心定位容易飘移，报出街道名和衣服颜色能让司机一眼认出你。）",
+        "ko": "어긋난 픽업 핀 알리기 및 차량 호출 픽업 구역 찾기 (도심에서 GPS가 튀었을 때 거리 이름과 옷 색깔을 알려주면 기사님이 금방 알아봐요.)"
+      },
+      "meaning": {
+        "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup",
+        "ja": "乗車ピンが裏手に落ちちゃったんですが、私は緑のジャケットを着てMain Street側の正面に立っています。",
+        "ne": "पिकअप पिन पछाडिपट्टि परेछ - म हरियो ज्याकेट लगाएर Main Street को ठीक अगाडि उभिरहेको छु।",
+        "zh": "上车定位掉到后门去了 - 我穿绿色外套站在Main Street正门口。",
+        "ko": "픽업 핀이 뒤쪽으로 찍혔는데, 저는 초록색 재킷 입고 Main Street 정문 바로 앞에 서 있어요."
+      },
+      "scene": "directions-map",
+      "seed": 72,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l62-p-1-chunk2",
+      "en": "I'm on Main Street right out front in a green jacket.",
+      "spokenText": "I'm on Main Street right out front in a green jacket.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "contextCue": {
+        "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup - Giving a street name plus what you're wearing helps the driver spot you immediately when downtown GPS drifts.",
+        "ja": "乗車ピンがずれたときにメッセージや電話で位置を伝え、乗り場を探す（街中でGPSがずれても、通りの名前と服装の色をセットで伝えればすぐ見つけてもらえます。）",
+        "ne": "पिकअप पिन गलत ठाउँमा पर्दा वा राइडशेयर क्षेत्र खोज्दा (सडकको नाम र लगाएको लुगाको रङ भनिदिँदा GPS सरेको बेला पनि ड्राइभरले तुरुन्तै देख्छन्।)",
+        "zh": "定位飘移时发消息或找机场车站专用上车区（市中心定位容易飘移，报出街道名和衣服颜色能让司机一眼认出你。）",
+        "ko": "어긋난 픽업 핀 알리기 및 차량 호출 픽업 구역 찾기 (도심에서 GPS가 튀었을 때 거리 이름과 옷 색깔을 알려주면 기사님이 금방 알아봐요.)"
+      },
+      "meaning": {
+        "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup",
+        "ja": "乗車ピンが裏手に落ちちゃったんですが、私は緑のジャケットを着てMain Street側の正面に立っています。",
+        "ne": "पिकअप पिन पछाडिपट्टि परेछ - म हरियो ज्याकेट लगाएर Main Street को ठीक अगाडि उभिरहेको छु।",
+        "zh": "上车定位掉到后门去了 - 我穿绿色外套站在Main Street正门口。",
+        "ko": "픽업 핀이 뒤쪽으로 찍혔는데, 저는 초록색 재킷 입고 Main Street 정문 바로 앞에 서 있어요."
+      },
+      "scene": "directions-map",
+      "seed": 73,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l62-p-2",
+      "en": "Excuse me, where's the curbside rideshare pickup area? Which door are you near?",
+      "spokenText": "Excuse me, where's the curbside rideshare pickup area? Which door are you near?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "See you! Pulling around to Main Street now with my hazard lights on.",
+        "spokenText": "See you! Pulling around to Main Street now with my hazard lights on."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "contextCue": {
+        "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup - Giving a street name plus what you're wearing helps the driver spot you immediately when downtown GPS drifts.",
+        "ja": "乗車ピンがずれたときにメッセージや電話で位置を伝え、乗り場を探す（街中でGPSがずれても、通りの名前と服装の色をセットで伝えればすぐ見つけてもらえます。）",
+        "ne": "पिकअप पिन गलत ठाउँमा पर्दा वा राइडशेयर क्षेत्र खोज्दा (सडकको नाम र लगाएको लुगाको रङ भनिदिँदा GPS सरेको बेला पनि ड्राइभरले तुरुन्तै देख्छन्।)",
+        "zh": "定位飘移时发消息或找机场车站专用上车区（市中心定位容易飘移，报出街道名和衣服颜色能让司机一眼认出你。）",
+        "ko": "어긋난 픽업 핀 알리기 및 차량 호출 픽업 구역 찾기 (도심에서 GPS가 튀었을 때 거리 이름과 옷 색깔을 알려주면 기사님이 금방 알아봐요.)"
+      },
+      "meaning": {
+        "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup",
+        "ja": "すみません、配車アプリの乗り場はどちらですか？何番ドアの近くにいますか？",
+        "ne": "माफ गर्नुस्, राइडशेयर चढ्ने सडक छेउको ठाउँ कता पर्छ? तपाईं कुन ढोकानेर हुनुहुन्छ?",
+        "zh": "打扰一下，路边网约车上车区在哪里？请问您停在几号门附近？",
+        "ko": "실례지만 차량 호출 픽업 구역이 어디인가요? 몇 번 출입구 쪽에 계시나요?"
+      },
+      "scene": "directions-map",
+      "seed": 74,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l62-r-1",
+      "en": "See you! Pulling around to Main Street now with my hazard lights on.",
+      "spokenText": "See you! Pulling around to Main Street now with my hazard lights on.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "contextCue": {
+        "en": "When someone says \"The pickup pin dropped around back - I'm on Main Street right out front in a green jacket.\" (Giving a street name plus what you're wearing helps the driver spot you immediately when downtown GPS drifts.)",
+        "ja": "「The pickup pin dropped around back - I'm on Main Street right out front in a green jacket.」と言われたときの返事（街中でGPSがずれても、通りの名前と服装の色をセットで伝えればすぐ見つけてもらえます。）",
+        "ne": "\"The pickup pin dropped around back - I'm on Main Street right out front in a green jacket.\" भन्दा फर्काउने जवाफ (सडकको नाम र लगाएको लुगाको रङ भनिदिँदा GPS सरेको बेला पनि ड्राइभरले तुरुन्तै देख्छन्।)",
+        "zh": "当对方说“The pickup pin dropped around back - I'm on Main Street right out front in a green jacket.”时的回应（市中心定位容易飘移，报出街道名和衣服颜色能让司机一眼认出你。）",
+        "ko": "\"The pickup pin dropped around back - I'm on Main Street right out front in a green jacket.\"라고 말을 걸어왔을 때의 대답 (도심에서 GPS가 튀었을 때 거리 이름과 옷 색깔을 알려주면 기사님이 금방 알아봐요.)"
+      },
+      "meaning": {
+        "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup",
+        "ja": "見えました！ハザードランプをつけて今Main Street側へ回りますね。",
+        "ne": "देखेँ! हजार्ड लाइट बालेर अहिले Main Street मा आउँदै छु।",
+        "zh": "看到您了！我开着双闪这就绕到Main Street正门。",
+        "ko": "보이네요! 비상등 켜고 지금 Main Street 앞으로 돌아갈게요."
+      },
+      "scene": "directions-map",
+      "seed": 75,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l62-r-2",
+      "en": "I'm outside Door 3 by the green rideshare sign.",
+      "spokenText": "I'm outside Door three by the green rideshare sign.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "contextCue": {
+        "en": "When someone says \"The pickup pin dropped around back - I'm on Main Street right out front in a green jacket.\" (Giving a street name plus what you're wearing helps the driver spot you immediately when downtown GPS drifts.)",
+        "ja": "「The pickup pin dropped around back - I'm on Main Street right out front in a green jacket.」と言われたときの返事（街中でGPSがずれても、通りの名前と服装の色をセットで伝えればすぐ見つけてもらえます。）",
+        "ne": "\"The pickup pin dropped around back - I'm on Main Street right out front in a green jacket.\" भन्दा फर्काउने जवाफ (सडकको नाम र लगाएको लुगाको रङ भनिदिँदा GPS सरेको बेला पनि ड्राइभरले तुरुन्तै देख्छन्।)",
+        "zh": "当对方说“The pickup pin dropped around back - I'm on Main Street right out front in a green jacket.”时的回应（市中心定位容易飘移，报出街道名和衣服颜色能让司机一眼认出你。）",
+        "ko": "\"The pickup pin dropped around back - I'm on Main Street right out front in a green jacket.\"라고 말을 걸어왔을 때의 대답 (도심에서 GPS가 튀었을 때 거리 이름과 옷 색깔을 알려주면 기사님이 금방 알아봐요.)"
+      },
+      "meaning": {
+        "en": "Fixing a drifted pickup pin or finding curbside rideshare pickup",
+        "ja": "3番ドアを出て緑のライドシェア案内板のそばに停まっています。",
+        "ne": "म हरियो राइडशेयर बोर्डनिर ३ नम्बर ढोकाबाहिर छु।",
+        "zh": "我停在3号门外绿色网约车指示牌旁边。",
+        "ko": "3번 출입구 밖 초록색 차량 호출 표지판 옆에 있어요."
+      },
+      "scene": "directions-map",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-p-3",
+      "en": "Hey! Who are you picking up for?",
+      "spokenText": "Hey! Who are you picking up for?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Picking up for Momo, heading to Market Street!",
+        "spokenText": "Picking up for Momo, heading to Market Street!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "contextCue": {
+        "en": "Asking the driver who they're picking up - Asking \"Who are you picking up for?\" lets the driver confirm your name instead of just nodding yes to yours.",
+        "ja": "乗る前に運転手へ「どなたのお迎えですか」と名前を確認する（こちらから名前を言わず \"Who are you picking up for?\" と聞けば、間違いなく自分の配車か確かめられます。）",
+        "ne": "चढ्नुअघि चालकलाई कसलाई लिन आएको भनी सोध्दा (आफ्नो नाम पहिले नभनी \"Who are you picking up for?\" सोध्दा सही गाडी हो भन्ने पूरै पक्का हुन्छ।)",
+        "zh": "上车前先让司机报出接的乘客名字（不先报自己名字，而是问“Who are you picking up for?”并对照车牌号，能彻底避免上错车。）",
+        "ko": "타기 전 기사님께 누구 픽업인지 먼저 묻기 (내 이름을 먼저 대지 않고 \"Who are you picking up for?\"라고 물어 기사님이 직접 이름을 말하게 하면 훨씬 안전해요.)"
+      },
+      "meaning": {
+        "en": "Asking the driver who they're picking up",
+        "ja": "こんにちは！どなたのお迎えですか？",
+        "ne": "हाय! तपाईं कसलाई लिन आउनुभएको हो?",
+        "zh": "嗨！请问您是接哪位的？",
+        "ko": "안녕하세요! 누구 픽업 오셨나요?"
+      },
+      "scene": "directions-map",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-r-3",
+      "en": "Picking up for Momo, heading to Market Street!",
+      "spokenText": "Picking up for Momo, heading to Market Street!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey! Who are you picking up for?\" (Asking \"Who are you picking up for?\" lets the driver confirm your name instead of just nodding yes to yours.)",
+        "ja": "「Hey! Who are you picking up for?」と言われたときの返事（こちらから名前を言わず \"Who are you picking up for?\" と聞けば、間違いなく自分の配車か確かめられます。）",
+        "ne": "\"Hey! Who are you picking up for?\" भन्दा फर्काउने जवाफ (आफ्नो नाम पहिले नभनी \"Who are you picking up for?\" सोध्दा सही गाडी हो भन्ने पूरै पक्का हुन्छ।)",
+        "zh": "当对方说“Hey! Who are you picking up for?”时的回应（不先报自己名字，而是问“Who are you picking up for?”并对照车牌号，能彻底避免上错车。）",
+        "ko": "\"Hey! Who are you picking up for?\"라고 말을 걸어왔을 때의 대답 (내 이름을 먼저 대지 않고 \"Who are you picking up for?\"라고 물어 기사님이 직접 이름을 말하게 하면 훨씬 안전해요.)"
+      },
+      "meaning": {
+        "en": "Asking the driver who they're picking up",
+        "ja": "モモさんのお迎えです。マーケット・ストリート行きですね！",
+        "ne": "मोमोलाई लिन आएको, मार्केट स्ट्रिट जाने हो नि!",
+        "zh": "接 Momo，去 Market Street 对吧！",
+        "ko": "모모 님 픽업이요, 마켓 스트리트로 가시죠!"
+      },
+      "scene": "directions-map",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-p-4",
+      "en": "Just double-checking your plate - heading to Market Street, right?",
+      "spokenText": "Just double-checking your plate, heading to Market Street, right?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep, license plate matches! Hop right in.",
+        "spokenText": "Yep, license plate matches! Hop right in."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "contextCue": {
+        "en": "Double-checking the license plate & destination - Match the license plate on your app with the back of the car before pulling the door handle.",
+        "ja": "ナンバープレートと行き先を最終確認して乗り込む（ドアノブを引く前に、アプリの画面と車の後ろのナンバープレートが一致するか必ず確認しましょう。）",
+        "ne": "नम्बर प्लेट र गन्तव्य दोहोर्‍याएर पक्का गर्दा (ढोकाको ह्यान्डल तान्नुअघि एपमा देखिएको नम्बर प्लेट गाडीसँग मेल खान्छ कि खाँदैन पक्का गर्नुहोस्।)",
+        "zh": "核对车牌号和目的地后再上车（拉开车门前，先对照应用里的车牌号和车尾实际车牌是否一致。）",
+        "ko": "차량 번호판과 목적지 확인하고 탑승하기 (차 문을 열기 전에 앱에 뜬 번호판과 실제 차량 번호판이 일치하는지 꼭 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Double-checking the license plate & destination",
+        "ja": "念のためナンバーを確認しました！マーケット・ストリート行きですよね？",
+        "ne": "नम्बर प्लेट पक्का गरेको है - मार्केट स्ट्रिट जाने हो नि, हैन?",
+        "zh": "核对一下车牌 - 是去 Market Street 对吧？",
+        "ko": "번호판 한 번 확인했어요! 마켓 스트리트로 가는 거 맞죠?"
+      },
+      "scene": "directions-map",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-r-4",
+      "en": "Yep, license plate matches! Hop right in.",
+      "spokenText": "Yep, license plate matches! Hop right in.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Just double-checking your plate - heading to Market Street, right?\" (Match the license plate on your app with the back of the car before pulling the door handle.)",
+        "ja": "「Just double-checking your plate - heading to Market Street, right?」と言われたときの返事（ドアノブを引く前に、アプリの画面と車の後ろのナンバープレートが一致するか必ず確認しましょう。）",
+        "ne": "\"Just double-checking your plate - heading to Market Street, right?\" भन्दा फर्काउने जवाफ (ढोकाको ह्यान्डल तान्नुअघि एपमा देखिएको नम्बर प्लेट गाडीसँग मेल खान्छ कि खाँदैन पक्का गर्नुहोस्।)",
+        "zh": "当对方说“Just double-checking your plate - heading to Market Street, right?”时的回应（拉开车门前，先对照应用里的车牌号和车尾实际车牌是否一致。）",
+        "ko": "\"Just double-checking your plate - heading to Market Street, right?\"라고 말을 걸어왔을 때의 대답 (차 문을 열기 전에 앱에 뜬 번호판과 실제 차량 번호판이 일치하는지 꼭 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Double-checking the license plate & destination",
+        "ja": "はい、ナンバーも合っていますよ！どうぞお乗りください。",
+        "ne": "हजुर, नम्बर प्लेट मिल्यो! भित्र बस्नुस्।",
+        "zh": "对，车牌对得上！快上车吧。",
+        "ko": "네, 번호판 맞아요! 편하게 타세요."
+      },
+      "scene": "directions-map",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-p-5",
+      "en": "Hey, do you mind popping the trunk for my suitcase?",
+      "spokenText": "Hey, do you mind popping the trunk for my suitcase?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Trunk's open! Hop right in whenever you're ready.",
+        "spokenText": "Trunk's open! Hop right in whenever you're ready."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "contextCue": {
+        "en": "Asking to open the trunk for suitcases - Polite heads-up before pulling on a locked rear handle.",
+        "ja": "トランクを開けてもらって荷物を積む（ロックされたトランクの取っ手をいきなり引く前に、一言声をかけるとスマートです。）",
+        "ne": "सुटकेस राख्न डिकी खोल्न लगाउँदा (लक भएको डिकीको ह्यान्डल तान्नुअघि यसो भनिदिँदा सभ्य सुनिन्छ।)",
+        "zh": "请司机开后备箱放行李箱（别直接去拽锁着的后备箱把手，先礼貌招呼司机解锁。）",
+        "ko": "캐리어 싣기 위해 트렁크 열어 달라고 하기 (잠긴 트렁크 손잡이를 당기기 전에 먼저 한마디 건네는 게 매너예요.)"
+      },
+      "meaning": {
+        "en": "Asking to open the trunk for suitcases",
+        "ja": "すみません、スーツケースを入れたいのでトランクを開けていただけますか？",
+        "ne": "ए हजुर, मेरो सुटकेस राख्न डिकी खोलिदिनुहुन्छ कि?",
+        "zh": "嗨，能麻烦开一下后备箱放我的行李箱吗？",
+        "ko": "저기요, 캐리어 좀 실으려고 하는데 트렁크 열어 주실 수 있나요?"
+      },
+      "scene": "directions-map",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-p-6",
+      "en": "I just have one carry-on.",
+      "spokenText": "I just have one carry-on.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Trunk's open! Hop right in whenever you're ready.",
+        "spokenText": "Trunk's open! Hop right in whenever you're ready."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "contextCue": {
+        "en": "Asking to open the trunk for suitcases - Polite heads-up before pulling on a locked rear handle.",
+        "ja": "トランクを開けてもらって荷物を積む（ロックされたトランクの取っ手をいきなり引く前に、一言声をかけるとスマートです。）",
+        "ne": "सुटकेस राख्न डिकी खोल्न लगाउँदा (लक भएको डिकीको ह्यान्डल तान्नुअघि यसो भनिदिँदा सभ्य सुनिन्छ।)",
+        "zh": "请司机开后备箱放行李箱（别直接去拽锁着的后备箱把手，先礼貌招呼司机解锁。）",
+        "ko": "캐리어 싣기 위해 트렁크 열어 달라고 하기 (잠긴 트렁크 손잡이를 당기기 전에 먼저 한마디 건네는 게 매너예요.)"
+      },
+      "meaning": {
+        "en": "Asking to open the trunk for suitcases",
+        "ja": "機内持ち込みサイズのが1つだけです。",
+        "ne": "मसँग सानो क्यारी-अन झोला एउटा मात्र छ।",
+        "zh": "我就只有一个登机箱。",
+        "ko": "기내용 캐리어 하나뿐이에요."
+      },
+      "scene": "directions-map",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-r-5",
+      "en": "Trunk's open! Hop right in whenever you're ready.",
+      "spokenText": "Trunk's open! Hop right in whenever you're ready.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Curbside Pickup",
+        "ja": "乗車確認と荷物積み込み",
+        "ne": "पिकअप र झोला राख्ने",
+        "zh": "路边核对与上车",
+        "ko": "픽업 확인과 짐 싣기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, do you mind popping the trunk for my suitcase?\" (Polite heads-up before pulling on a locked rear handle.)",
+        "ja": "「Hey, do you mind popping the trunk for my suitcase?」と言われたときの返事（ロックされたトランクの取っ手をいきなり引く前に、一言声をかけるとスマートです。）",
+        "ne": "\"Hey, do you mind popping the trunk for my suitcase?\" भन्दा फर्काउने जवाफ (लक भएको डिकीको ह्यान्डल तान्नुअघि यसो भनिदिँदा सभ्य सुनिन्छ।)",
+        "zh": "当对方说“Hey, do you mind popping the trunk for my suitcase?”时的回应（别直接去拽锁着的后备箱把手，先礼貌招呼司机解锁。）",
+        "ko": "\"Hey, do you mind popping the trunk for my suitcase?\"라고 말을 걸어왔을 때의 대답 (잠긴 트렁크 손잡이를 당기기 전에 먼저 한마디 건네는 게 매너예요.)"
+      },
+      "meaning": {
+        "en": "Asking to open the trunk for suitcases",
+        "ja": "トランク開きましたよ！準備ができたらどうぞ乗ってください。",
+        "ne": "डिकी खुल्यो! तयार भएपछि भित्र बस्नुस् है।",
+        "zh": "后备箱开啦！放好随时上车就行。",
+        "ko": "트렁크 열렸어요! 실으시고 편하게 타세요."
+      },
+      "scene": "directions-map",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-p-7",
+      "en": "Would you mind cracking the window a little?",
+      "spokenText": "Would you mind cracking the window a little?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure thing, cracking it a bit for you!",
+        "spokenText": "Sure thing, cracking it a bit for you!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "Asking politely for a window crack or the AC - Softening requests with \"Would you mind...\" or \"Could we...\" makes any in-ride request friendly and never bossy.",
+        "ja": "窓を少し開けたりエアコンを調整してもらったりする（\"Would you mind\" や \"Could we\" を使うと、命令口調にならず柔らかく伝わります。）",
+        "ne": "झ्याल थोरै खोल्न वा एसी मिलाउन विनम्र अनुरोध गर्दा (\"Would you mind\" वा \"Could we\" थप्दा आदेश दिएजस्तो नलागी विनम्र सुनिन्छ।)",
+        "zh": "礼貌请司机开点窗或调一下空调（加上“Would you mind”或“Could we”软化语气，一点也不会显得生硬。）",
+        "ko": "창문 조금 열거나 에어컨 조절 정중히 부탁하기 (\"Would you mind\"나 \"Could we\"를 쓰면 명령조가 아니라 부드러운 부탁이 돼요.)"
+      },
+      "meaning": {
+        "en": "Asking politely for a window crack or the AC",
+        "ja": "窓を少しだけ開けていただいてもいいですか？",
+        "ne": "झ्याल थोरै खोलिदिन मिल्छ कि?",
+        "zh": "介意把车窗稍微开条缝吗？",
+        "ko": "창문만 살짝 열어 주실 수 있을까요?"
+      },
+      "scene": "directions-map",
+      "seed": 84,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l62-p-8",
+      "en": "Could we turn the AC up just a bit?",
+      "spokenText": "Could we turn the A C up just a bit?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure thing, cracking it a bit for you!",
+        "spokenText": "Sure thing, cracking it a bit for you!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "Asking politely for a window crack or the AC - Softening requests with \"Would you mind...\" or \"Could we...\" makes any in-ride request friendly and never bossy.",
+        "ja": "窓を少し開けたりエアコンを調整してもらったりする（\"Would you mind\" や \"Could we\" を使うと、命令口調にならず柔らかく伝わります。）",
+        "ne": "झ्याल थोरै खोल्न वा एसी मिलाउन विनम्र अनुरोध गर्दा (\"Would you mind\" वा \"Could we\" थप्दा आदेश दिएजस्तो नलागी विनम्र सुनिन्छ।)",
+        "zh": "礼貌请司机开点窗或调一下空调（加上“Would you mind”或“Could we”软化语气，一点也不会显得生硬。）",
+        "ko": "창문 조금 열거나 에어컨 조절 정중히 부탁하기 (\"Would you mind\"나 \"Could we\"를 쓰면 명령조가 아니라 부드러운 부탁이 돼요.)"
+      },
+      "meaning": {
+        "en": "Asking politely for a window crack or the AC",
+        "ja": "エアコンをほんの少し強めてもらえますか？",
+        "ne": "एसी अलि कति बढाइदिन मिल्छ होला?",
+        "zh": "能把空调稍微调凉一点吗？",
+        "ko": "에어컨을 조금만 더 세게 틀어 주실 수 있나요?"
+      },
+      "scene": "directions-map",
+      "seed": 85,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l62-r-6b",
+      "en": "Sure thing, cracking it a bit for you!",
+      "spokenText": "Sure thing, cracking it a bit for you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"Would you mind cracking the window a little?\" (Softening requests with \"Would you mind...\" or \"Could we...\" makes any in-ride request friendly and never bossy.)",
+        "ja": "「Would you mind cracking the window a little?」と言われたときの返事（\"Would you mind\" や \"Could we\" を使うと、命令口調にならず柔らかく伝わります。）",
+        "ne": "\"Would you mind cracking the window a little?\" भन्दा फर्काउने जवाफ (\"Would you mind\" वा \"Could we\" थप्दा आदेश दिएजस्तो नलागी विनम्र सुनिन्छ।)",
+        "zh": "当对方说“Would you mind cracking the window a little?”时的回应（加上“Would you mind”或“Could we”软化语气，一点也不会显得生硬。）",
+        "ko": "\"Would you mind cracking the window a little?\"라고 말을 걸어왔을 때의 대답 (\"Would you mind\"나 \"Could we\"를 쓰면 명령조가 아니라 부드러운 부탁이 돼요.)"
+      },
+      "meaning": {
+        "en": "Asking politely for a window crack or the AC",
+        "ja": "もちろんです、少し開けますね！",
+        "ne": "भइहाल्छ, अलि कति खोलिदिन्छु है!",
+        "zh": "没问题，帮您开条缝透透气！",
+        "ko": "그럼요, 살짝 열어 드릴게요!"
+      },
+      "scene": "directions-map",
+      "seed": 86,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l62-r-6",
+      "en": "Not at all - turning it up now!",
+      "spokenText": "Not at all, turning it up now!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"Would you mind cracking the window a little?\" (Softening requests with \"Would you mind...\" or \"Could we...\" makes any in-ride request friendly and never bossy.)",
+        "ja": "「Would you mind cracking the window a little?」と言われたときの返事（\"Would you mind\" や \"Could we\" を使うと、命令口調にならず柔らかく伝わります。）",
+        "ne": "\"Would you mind cracking the window a little?\" भन्दा फर्काउने जवाफ (\"Would you mind\" वा \"Could we\" थप्दा आदेश दिएजस्तो नलागी विनम्र सुनिन्छ।)",
+        "zh": "当对方说“Would you mind cracking the window a little?”时的回应（加上“Would you mind”或“Could we”软化语气，一点也不会显得生硬。）",
+        "ko": "\"Would you mind cracking the window a little?\"라고 말을 걸어왔을 때의 대답 (\"Would you mind\"나 \"Could we\"를 쓰면 명령조가 아니라 부드러운 부탁이 돼요.)"
+      },
+      "meaning": {
+        "en": "Asking politely for a window crack or the AC",
+        "ja": "もちろんですよ、今上げますね！",
+        "ne": "कत्ति फरक पर्दैन - अहिले बढाइहाल्छु!",
+        "zh": "完全没问题，这就给您调！",
+        "ko": "물론이죠, 지금 바로 올려 드릴게요!"
+      },
+      "scene": "directions-map",
+      "seed": 87,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l62-p-9",
+      "en": "Mind if I add a stop in the app on the way?",
+      "spokenText": "Mind if I add a stop in the app on the way?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Go ahead and put the stop in the app - happy to swing by.",
+        "spokenText": "Go ahead and put the stop in the app, happy to swing by."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "Asking to add a quick stop along the way - Ask the driver before editing the route in the app so they aren't caught off guard by a sudden turn.",
+        "ja": "途中で立ち寄り先（経由地）を追加してもよいか尋ねる（アプリで経由地を追加する前に一言ドライバーに声をかけると、急なルート変更に驚かれません。）",
+        "ne": "जाँदै गरेको बाटोमा छिटो स्टप थप्न सोध्दा (एपमा स्टप थप्नुअघि चालकलाई एक वचन सोधिदिँदा अचानक बाटो बदल्नुपर्दा असजिलो हुँदैन।)",
+        "zh": "礼貌询问能否在途中顺路加停一站（在应用里修改行程前先口头问一声司机，避免对方因突然改道而措手不及。）",
+        "ko": "가는 길에 경유지 하나 추가해도 될지 묻기 (앱에서 경로를 수정하기 전에 기사님께 먼저 한마디 물어보면 갑작스러운 경로 변경에도 당황하지 않으세요.)"
+      },
+      "meaning": {
+        "en": "Asking to add a quick stop along the way",
+        "ja": "途中でアプリに立ち寄り先を1つ追加してもよろしいですか？",
+        "ne": "जाँदै गर्दा एपमा एउटा स्टप थप्दा फरक पर्दैन नि?",
+        "zh": "介意我在应用里顺路加停一站吗？",
+        "ko": "가는 길에 앱으로 경유지 하나 추가해도 괜찮을까요?"
+      },
+      "scene": "directions-map",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-r-7",
+      "en": "Go ahead and put the stop in the app - happy to swing by.",
+      "spokenText": "Go ahead and put the stop in the app, happy to swing by.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"Mind if I add a stop in the app on the way?\" (Ask the driver before editing the route in the app so they aren't caught off guard by a sudden turn.)",
+        "ja": "「Mind if I add a stop in the app on the way?」と言われたときの返事（アプリで経由地を追加する前に一言ドライバーに声をかけると、急なルート変更に驚かれません。）",
+        "ne": "\"Mind if I add a stop in the app on the way?\" भन्दा फर्काउने जवाफ (एपमा स्टप थप्नुअघि चालकलाई एक वचन सोधिदिँदा अचानक बाटो बदल्नुपर्दा असजिलो हुँदैन।)",
+        "zh": "当对方说“Mind if I add a stop in the app on the way?”时的回应（在应用里修改行程前先口头问一声司机，避免对方因突然改道而措手不及。）",
+        "ko": "\"Mind if I add a stop in the app on the way?\"라고 말을 걸어왔을 때의 대답 (앱에서 경로를 수정하기 전에 기사님께 먼저 한마디 물어보면 갑작스러운 경로 변경에도 당황하지 않으세요.)"
+      },
+      "meaning": {
+        "en": "Asking to add a quick stop along the way",
+        "ja": "どうぞアプリに追加してください。喜んで寄りますよ。",
+        "ne": "एपमा स्टप राख्नुस् न - म रोकिदिहाल्छु।",
+        "zh": "您在应用里加上就行，很乐意顺路过去。",
+        "ko": "네, 앱에 경유지 추가해 주세요. 편하게 들러 드릴게요."
+      },
+      "scene": "directions-map",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-p-10",
+      "en": "Any preferred route today, or is GPS good?",
+      "spokenText": "Any preferred route today, or is G P S good?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Whatever your GPS says is totally fine.",
+        "spokenText": "Whatever your G P S says is totally fine."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "Replying when the driver checks temperature or GPS route",
+        "ja": "運転手から車内の温度やナビのルートを聞かれたときの返答",
+        "ne": "चालकले तापक्रम वा जीपीएस रुटबारे सोध्दा जवाफ दिँदा",
+        "zh": "回应司机对车内温度和导航路线的确认",
+        "ko": "기사님이 온도나 내비게이션 경로를 물을 때 답하기"
+      },
+      "meaning": {
+        "en": "Replying when the driver checks temperature or GPS route",
+        "ja": "今日はご希望のルートはありますか？ナビ通りでいいですか？",
+        "ne": "आज कुनै खास बाटो जाने विचार छ कि जीपीएस ठीक छ?",
+        "zh": "今天有偏好的路线吗，还是按导航走就行？",
+        "ko": "오늘 선호하시는 길이 있나요, 아니면 내비대로 갈까요?"
+      },
+      "scene": "directions-map",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-p-11",
+      "en": "Temperature comfortable back there?",
+      "spokenText": "Temperature comfortable back there?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Whatever your GPS says is totally fine.",
+        "spokenText": "Whatever your G P S says is totally fine."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "Replying when the driver checks temperature or GPS route",
+        "ja": "運転手から車内の温度やナビのルートを聞かれたときの返答",
+        "ne": "चालकले तापक्रम वा जीपीएस रुटबारे सोध्दा जवाफ दिँदा",
+        "zh": "回应司机对车内温度和导航路线的确认",
+        "ko": "기사님이 온도나 내비게이션 경로를 물을 때 답하기"
+      },
+      "meaning": {
+        "en": "Replying when the driver checks temperature or GPS route",
+        "ja": "後ろの席、温度はちょうどいいですか？",
+        "ne": "पछाडि तापक्रम ठीक छ नि?",
+        "zh": "后排温度还合适吗？",
+        "ko": "뒷자리 온도는 괜찮으세요?"
+      },
+      "scene": "directions-map",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-r-8",
+      "en": "Whatever your GPS says is totally fine.",
+      "spokenText": "Whatever your G P S says is totally fine.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"Any preferred route today, or is GPS good?\" (Replying when the driver checks temperature or GPS route)",
+        "ja": "「Any preferred route today, or is GPS good?」と言われたときの返事（運転手から車内の温度やナビのルートを聞かれたときの返答）",
+        "ne": "\"Any preferred route today, or is GPS good?\" भन्दा फर्काउने जवाफ (चालकले तापक्रम वा जीपीएस रुटबारे सोध्दा जवाफ दिँदा)",
+        "zh": "当对方说“Any preferred route today, or is GPS good?”时的回应（回应司机对车内温度和导航路线的确认）",
+        "ko": "\"Any preferred route today, or is GPS good?\"라고 말을 걸어왔을 때의 대답 (기사님이 온도나 내비게이션 경로를 물을 때 답하기)"
+      },
+      "meaning": {
+        "en": "Replying when the driver checks temperature or GPS route",
+        "ja": "ナビの通りでまったく問題ありません。",
+        "ne": "तपाईंको जीपीएसले जे देखाउँछ त्यही बाटो एकदम ठीक छ।",
+        "zh": "完全按您的导航走就行。",
+        "ko": "내비게이션이 안내하는 대로 가 주시면 돼요."
+      },
+      "scene": "directions-map",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-r-9",
+      "en": "Feels great back here, thank you!",
+      "spokenText": "Feels great back here, thank you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"Any preferred route today, or is GPS good?\" (Replying when the driver checks temperature or GPS route)",
+        "ja": "「Any preferred route today, or is GPS good?」と言われたときの返事（運転手から車内の温度やナビのルートを聞かれたときの返答）",
+        "ne": "\"Any preferred route today, or is GPS good?\" भन्दा फर्काउने जवाफ (चालकले तापक्रम वा जीपीएस रुटबारे सोध्दा जवाफ दिँदा)",
+        "zh": "当对方说“Any preferred route today, or is GPS good?”时的回应（回应司机对车内温度和导航路线的确认）",
+        "ko": "\"Any preferred route today, or is GPS good?\"라고 말을 걸어왔을 때의 대답 (기사님이 온도나 내비게이션 경로를 물을 때 답하기)"
+      },
+      "meaning": {
+        "en": "Replying when the driver checks temperature or GPS route",
+        "ja": "後ろもちょうど快適です、ありがとうございます！",
+        "ne": "यहाँ पछाडि एकदम ठीक छ, धन्यवाद!",
+        "zh": "后排温度刚刚好，谢谢您！",
+        "ko": "뒷자리 온도 딱 좋아요, 감사합니다!"
+      },
+      "scene": "directions-map",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-p-12",
+      "en": "You can pull over right up ahead by the coffee shop.",
+      "spokenText": "You can pull over right up ahead by the coffee shop.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it, pulling right up here! Watch for bikes when you open.",
+        "spokenText": "Got it, pulling right up here! Watch for bikes when you open."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "Guiding the exact pull-over & drop-off spot - Giving 5 to 10 seconds' notice near a landmark lets the driver merge cleanly.",
+        "ja": "停車する目印や横断歩道の先の降車位置を案内する（5〜10秒ほど手前で目印を伝えると、ドライバーが安全に車線を寄せられます。）",
+        "ne": "गाडी रोक्ने ठ्याक्कै ठाउँ र ड्रप-अफ स्थान बताउँदा (रोक्ने ठाउँ आउनुभन्दा ५-१० सेकेन्ड अगाडि नै भनिदिँदा ड्राइभरलाई साइड लगाउन सजिलो हुन्छ।)",
+        "zh": "指引具体的路边停靠与下车位置（提前5到10秒开口提醒，方便司机安全变道靠边。）",
+        "ko": "정확한 정차 위치와 하차 지점 안내하기 (5~10초 정도 여유를 두고 말해 주면 기사님이 안전하게 차를 댈 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Guiding the exact pull-over & drop-off spot",
+        "ja": "すぐ先のカフェのあたりに停めてもらえれば大丈夫です。",
+        "ne": "अगाडिको कफी पसल निर साइड लगाइदिनुभए हुन्छ।",
+        "zh": "就在前面咖啡店旁边靠边停就行。",
+        "ko": "바로 앞 카페 옆에 세워 주시면 돼요."
+      },
+      "scene": "directions-map",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-p-13",
+      "en": "Right after the crosswalk is perfect - here on the right works great.",
+      "spokenText": "Right after the crosswalk is perfect, here on the right works great.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it, pulling right up here! Watch for bikes when you open.",
+        "spokenText": "Got it, pulling right up here! Watch for bikes when you open."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "Guiding the exact pull-over & drop-off spot - Giving 5 to 10 seconds' notice near a landmark lets the driver merge cleanly.",
+        "ja": "停車する目印や横断歩道の先の降車位置を案内する（5〜10秒ほど手前で目印を伝えると、ドライバーが安全に車線を寄せられます。）",
+        "ne": "गाडी रोक्ने ठ्याक्कै ठाउँ र ड्रप-अफ स्थान बताउँदा (रोक्ने ठाउँ आउनुभन्दा ५-१० सेकेन्ड अगाडि नै भनिदिँदा ड्राइभरलाई साइड लगाउन सजिलो हुन्छ।)",
+        "zh": "指引具体的路边停靠与下车位置（提前5到10秒开口提醒，方便司机安全变道靠边。）",
+        "ko": "정확한 정차 위치와 하차 지점 안내하기 (5~10초 정도 여유를 두고 말해 주면 기사님이 안전하게 차를 댈 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Guiding the exact pull-over & drop-off spot",
+        "ja": "横断歩道を渡ったすぐ先でバッチリです。ここの右側でお願いします。",
+        "ne": "जेब्रा क्रसिङ कटेपछिको ठाउँ एकदम ठीक हुन्छ - यहीँ दाहिनेपट्टि रोकिदिनुस्।",
+        "zh": "过了斑马线停就刚刚好 - 停在这儿右边就很好。",
+        "ko": "횡단보도 바로 지나서 세워 주시면 딱 좋아요. 여기 오른쪽이요."
+      },
+      "scene": "directions-map",
+      "seed": 95,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-r-10",
+      "en": "Got it, pulling right up here! Watch for bikes when you open.",
+      "spokenText": "Got it, pulling right up here! Watch for bikes when you open.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"You can pull over right up ahead by the coffee shop.\" (Giving 5 to 10 seconds' notice near a landmark lets the driver merge cleanly.)",
+        "ja": "「You can pull over right up ahead by the coffee shop.」と言われたときの返事（5〜10秒ほど手前で目印を伝えると、ドライバーが安全に車線を寄せられます。）",
+        "ne": "\"You can pull over right up ahead by the coffee shop.\" भन्दा फर्काउने जवाफ (रोक्ने ठाउँ आउनुभन्दा ५-१० सेकेन्ड अगाडि नै भनिदिँदा ड्राइभरलाई साइड लगाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“You can pull over right up ahead by the coffee shop.”时的回应（提前5到10秒开口提醒，方便司机安全变道靠边。）",
+        "ko": "\"You can pull over right up ahead by the coffee shop.\"라고 말을 걸어왔을 때의 대답 (5~10초 정도 여유를 두고 말해 주면 기사님이 안전하게 차를 댈 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Guiding the exact pull-over & drop-off spot",
+        "ja": "了解です、ここに寄せますね！ドアを開けるとき自転車に気をつけて。",
+        "ne": "बुझेँ, यहीँ रोकेँ है! ढोका खोल्दा साइकल विचार गर्नुहोला।",
+        "zh": "好嘞，就在这儿靠边！开门时留神自行车啊。",
+        "ko": "알겠습니다, 바로 여기에 세울게요! 문 열 때 자전거 조심하세요."
+      },
+      "scene": "directions-map",
+      "seed": 96,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-p-14",
+      "en": "Thanks so much for the ride, drive safe!",
+      "spokenText": "Thanks so much for the ride, drive safe!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "You too, take care!",
+        "spokenText": "You too, take care!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "Stepping out warmly at the end",
+        "ja": "降車時に温かくお礼を伝えて別れる",
+        "ne": "ओर्लने बेला न्यानो धन्यवाद र बिदाइ दिँदा",
+        "zh": "下车时热情道谢告别",
+        "ko": "내릴 때 따뜻하게 인사하고 내리기"
+      },
+      "meaning": {
+        "en": "Stepping out warmly at the end",
+        "ja": "ありがとうございました、お気をつけて運転してくださいね！",
+        "ne": "पुर्‍याइदिनुभएकोमा धेरै धन्यवाद, सुरक्षित यात्रा गर्नुहोला!",
+        "zh": "非常感谢送我过来，开车注意安全！",
+        "ko": "태워다 주셔서 정말 감사해요, 안전 운전하세요!"
+      },
+      "scene": "directions-map",
+      "seed": 97,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-p-15",
+      "en": "Appreciate it, have a good night!",
+      "spokenText": "Appreciate it, have a good night!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "You too, take care!",
+        "spokenText": "You too, take care!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "Stepping out warmly at the end",
+        "ja": "降車時に温かくお礼を伝えて別れる",
+        "ne": "ओर्लने बेला न्यानो धन्यवाद र बिदाइ दिँदा",
+        "zh": "下车时热情道谢告别",
+        "ko": "내릴 때 따뜻하게 인사하고 내리기"
+      },
+      "meaning": {
+        "en": "Stepping out warmly at the end",
+        "ja": "助かりました、良い夜を！",
+        "ne": "धेरै धन्यवाद, शुभ रात्री!",
+        "zh": "谢谢啦，祝你今晚愉快！",
+        "ko": "감사합니다, 좋은 밤 보내세요!"
+      },
+      "scene": "directions-map",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l62-r-11",
+      "en": "You too, take care!",
+      "spokenText": "You too, take care!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Ride & Drop-Off",
+        "ja": "車内の快適さと降車案内",
+        "ne": "यात्रा र झर्ने ठाउँ",
+        "zh": "乘车沟通与靠边下车",
+        "ko": "차내 요청 · 하차 안내"
+      },
+      "contextCue": {
+        "en": "When someone says \"Thanks so much for the ride, drive safe!\" (Stepping out warmly at the end)",
+        "ja": "「Thanks so much for the ride, drive safe!」と言われたときの返事（降車時に温かくお礼を伝えて別れる）",
+        "ne": "\"Thanks so much for the ride, drive safe!\" भन्दा फर्काउने जवाफ (ओर्लने बेला न्यानो धन्यवाद र बिदाइ दिँदा)",
+        "zh": "当对方说“Thanks so much for the ride, drive safe!”时的回应（下车时热情道谢告别）",
+        "ko": "\"Thanks so much for the ride, drive safe!\"라고 말을 걸어왔을 때의 대답 (내릴 때 따뜻하게 인사하고 내리기)"
+      },
+      "meaning": {
+        "en": "Stepping out warmly at the end",
+        "ja": "こちらこそ、お気をつけて！",
+        "ne": "तपाईंलाई पनि, ख्याल राख्नुहोला!",
+        "zh": "您也是，路上慢走！",
+        "ko": "네, 좋은 시간 보내세요!"
+      },
+      "scene": "directions-map",
+      "seed": 99,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l62-q1",
+      "prompt": {
+        "en": "Once you buckle in, your Uber driver asks, \"Do you have a preferred route, or is GPS good?\" You're happy with the standard map route. What do you say?",
+        "ja": "シートベルトを締めると、ドライバーが「ご希望のルートはありますか？それともナビ通りでいいですか？」と聞いてきました。ナビ通りで問題ないとき、なんと答えますか？",
+        "ne": "सिटबेल्ट बाँधेपछि Uber ड्राइभरले \"तपाईंको कुनै रोजाइको रुट छ कि GPS अनुसारै जाँदा ठीक हुन्छ?\" भनेर सोधे। सामान्य नक्साको बाटो ठीक लाग्दा के भन्नुहुन्छ?",
+        "zh": "系好安全带后，Uber司机问：“你有偏好的路线吗，还是按导航走就行？”你觉得按导航走就可以，怎么回答？",
+        "ko": "안전벨트를 매자 우버 기사님이 \"선호하시는 경로가 있나요, 아니면 내비대로 가면 될까요?\"라고 묻습니다. 기본 내비게이션 경로로 충분할 때 어떻게 답할까요?"
+      },
+      "options": [
+        "Why don't you memorize every street yourself?",
+        "I demand the highway regardless of traffic.",
+        "Do not use technology while driving me.",
+        "Whatever your GPS says is totally fine."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"Whatever your GPS says is totally fine\" is the relaxed, everyday way to let the driver follow the app.",
+        "ja": "特にこだわりがないときは「ナビの通りで全然大丈夫ですよ」と任せるのが一番自然です。",
+        "ne": "खास बाटो रोज्नु नपर्दा \"Whatever your GPS says is totally fine\" भन्नु सबैभन्दा सहज र मिजासिलो जवाफ हो।",
+        "zh": "没有特定路线偏好时，说“Whatever your GPS says is totally fine”最轻松自然。",
+        "ko": "특별히 원하는 길이 없을 때 \"Whatever your GPS says is totally fine\"이라고 답하면 가장 편안하고 자연스러워요."
+      }
+    },
+    {
+      "id": "l62-q2",
+      "prompt": {
+        "en": "As you approach your block, the driver asks, \"Anywhere along here good to drop you?\" You want to stop right past the crosswalk. What do you say?",
+        "ja": "目的地付近に近づき、ドライバーに「この辺りならどこで降りても大丈夫ですか？」と聞かれました。横断歩道を過ぎたすぐ先で降りたいとき、なんと伝えますか？",
+        "ne": "गन्तव्य नजिक पुग्दा ड्राइभरले \"यही लाइनमा कतै रोकिदिँदा ठीक हुन्छ?\" भनेर सोधे। क्रसवाक कटेपछि ठीक अगाडि रोक्न भन्नुपर्दा के भन्नुहुन्छ?",
+        "zh": "快到目的地街区时，司机问：“这一带随便停哪儿下车都可以吗？”你想在刚过人行横道的地方停，怎么说？",
+        "ko": "목적지 블록에 다가가자 기사님이 \"이 근처 아무 데나 세워 드리면 될까요?\"라고 묻습니다. 횡단보도 바로 지나서 내리고 싶을 때 어떻게 말할까요?"
+      },
+      "options": [
+        "Halt the vehicle in the middle of the crosswalk.",
+        "Right after the crosswalk is perfect.",
+        "Stop instantaneously right now!",
+        "I refuse to tell you until we pass it."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Right after the crosswalk is perfect\" gives the driver a clear, legal, and safe spot to pull over.",
+        "ja": "「横断歩道を過ぎたすぐ先がありがたいです」と具体的に伝えると、ドライバーも安全に車を寄せられます。",
+        "ne": "\"Right after the crosswalk is perfect\" भन्दा ड्राइभरले सुरक्षित र स्पष्ट ठाउँमा गाडी रोक्न पाउँछन्।",
+        "zh": "用“Right after the crosswalk is perfect”指明具体位置，既清晰又方便司机安全合法地靠边。",
+        "ko": "\"Right after the crosswalk is perfect\"라고 짚어 주면 기사님이 안전하고 정확하게 차를 댈 수 있어요."
+      }
+    },
+    {
+      "id": "l62-q3",
+      "prompt": {
+        "en": "Your app shows the pickup pin dropped behind the building, while you're out front on Main Street wearing a green jacket. What do you message the driver?",
+        "ja": "アプリを見ると乗車ピンが建物の裏手にずれていますが、あなたは緑のジャケットを着てMain Street側の正面に立っています。ドライバーになんと送りますか？",
+        "ne": "एपमा पिकअप पिन भवनको पछाडिपट्टि परेको देखियो, तर तपाईं हरियो ज्याकेट लगाएर Main Street को अगाडि उभिरहनुभएको छ। ड्राइभरलाई के म्यासेज पठाउनुहुन्छ?",
+        "zh": "App显示上车定位点掉到了大楼后门，而你穿绿色外套站在Main Street正门口。给司机发哪条消息最清楚？",
+        "ko": "앱을 보니 픽업 핀이 건물 뒤쪽에 찍혔는데, 당신은 초록색 재킷을 입고 Main Street 정문 앞에 서 있습니다. 기사님께 어떻게 메시지를 보낼까요?"
+      },
+      "options": [
+        "Your GPS is terrible, figure out where I am.",
+        "Come find me somewhere downtown.",
+        "The pin dropped around back, I'm on Main Street - standing right out front in a green jacket.",
+        "I am canceling because the map drifted."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Naming the right street plus what you're wearing helps the driver spot you immediately when GPS drifts.",
+        "ja": "正しい通り名と服装の色をセットで伝えると、GPSがずれていてもすぐに見つけてもらえます。",
+        "ne": "सही सडकको नाम र आफूले लगाएको लुगाको रङ लेखेर पठाउँदा GPS सरेको बेला पनि ड्राइभरले तुरुन्तै चिन्छन्।",
+        "zh": "同时说明准确的街道名和衣服颜色，即使GPS定位偏移，司机也能一眼认出你。",
+        "ko": "정확한 거리 이름과 옷차림을 함께 알려주면 GPS가 튀어도 기사님이 한눈에 찾을 수 있어요."
+      }
+    },
+    {
+      "id": "l62-q4",
+      "prompt": {
+        "en": "You walk up to your rideshare with a large suitcase and need the driver to unlock the trunk. How do you ask politely?",
+        "ja": "大きなスーツケースを持って配車に近づき、ドライバーにトランクを開けてもらいたいです。丁寧な頼み方はどれですか？",
+        "ne": "ठूलो सुटकेस लिएर गाडी नजिक पुग्दा ड्राइभरलाई डिकी खोलिदिन विनम्रतापूर्वक कसरी भन्नुहुन्छ?",
+        "zh": "拖着大行李箱走到网约车旁，想请司机解锁后备箱，怎么说最礼貌？",
+        "ko": "큰 캐리어를 끌고 차량에 다가가 기사님께 트렁크를 열어 달라고 정중히 부탁할 때 어떻게 말할까요?"
+      },
+      "options": [
+        "Hey, do you mind popping the trunk for my suitcase?",
+        "Unlock the rear compartment right now.",
+        "Why isn't the trunk already open for me?",
+        "Put my heavy bag inside by yourself."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Do you mind popping the trunk for my suitcase?\" is friendly and avoids yanking on a locked handle.",
+        "ja": "ロックされた取っ手を無理に引く前に「Do you mind popping the trunk...?」と声をかけるのが丁寧でスマートです。",
+        "ne": "बन्द ह्यान्डल तान्नुको सट्टा \"Do you mind popping the trunk for my suitcase?\" भन्नु निकै सभ्य र मित्रवत् सुनिन्छ।",
+        "zh": "用“Do you mind popping the trunk for my suitcase?”提前打声招呼，比直接硬拉锁着的把手礼貌得多。",
+        "ko": "잠긴 손잡이를 바로 당기지 않고 \"Do you mind popping the trunk for my suitcase?\"라고 먼저 요청하면 훨씬 매너 있어요."
+      }
+    },
+    {
+      "id": "l62-q5",
+      "prompt": {
+        "en": "A car matching the color in your app pulls up to a busy curb, and the driver rolls down the window without saying a name. What is the safest thing to ask before getting in?",
+        "ja": "アプリと同じ色の車が混雑した歩道脇に止まりましたが、ドライバーは何も名前を言わずに窓を開けました。乗る前に安全を確認する一番良い聞き方はどれですか？",
+        "ne": "एपमा देखिएको जस्तै रङको गाडी व्यस्त सडक छेउ आएर रोकियो, तर ड्राइभरले नाम नभनी झ्याल मात्र खोले। गाडी चढ्नुअघि सबैभन्दा सुरक्षित प्रश्न कुन हो?",
+        "zh": "一辆与App里颜色相同的车停在热闹的路边，司机摇下车窗却没报名字。上车前怎么问最安全？",
+        "ko": "앱에 표시된 것과 같은 색상의 차가 붐비는 도로변에 섰는데, 기사님이 이름을 말하지 않고 창문만 내립니다. 타기 전에 가장 안전하게 확인하는 질문은 무엇일까요?"
+      },
+      "options": [
+        "Are you here for Maya, yes or no?",
+        "How much cash tip do you require upfront?",
+        "Hey! Who are you picking up for?",
+        "Just unlock the door so I can hop in fast."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Asking \"Who are you picking up for?\" (and checking the license plate) ensures the driver actually has your ride in their app instead of just saying yes to your name.",
+        "ja": "こちらから先に自分の名前を言わず **Who are you picking up for?** と聞き、ナンバープレートも確認するのが安全な乗り方です。",
+        "ne": "आफ्नै नाम पहिले नभनी **Who are you picking up for?** सोध्दा र नम्बर प्लेट हेर्दा सही गाडी हो कि होइन पक्का हुन्छ।",
+        "zh": "先问“Who are you picking up for?”并核对车牌号，能让对方报出乘客名字，避免随便答应上错车。",
+        "ko": "내 이름을 먼저 대지 않고 \"Who are you picking up for?\"라고 물어 기사님이 직접 이름을 말하게 하고 번호판까지 확인하는 것이 가장 안전해요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 61,
+    "title": "Buses, Subways & Transit Delays",
+    "localizedTitle": {
+      "en": "Buses, Subways & Transit Delays",
+      "ja": "バス・地下鉄の利用と遅延への対応",
+      "ne": "बस, सबवे र यातायात ढिलाइ हुँदाको कुराकानी",
+      "zh": "公交、地铁与延误应对",
+      "ko": "버스·지하철 이용과 지연 대처"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 63,
+    "title": "Gas Pumps, Parking Signs, Flat Tires & Auto Shops",
+    "localizedTitle": {
+      "en": "Gas Pumps, Parking Signs, Flat Tires & Auto Shops",
+      "ja": "ガソリンスタンド・駐車標識・パンクと修理工場",
+      "ne": "पेट्रोल पम्प, पार्किङ बोर्ड, टायर पन्चर र वर्कशप",
+      "zh": "加油站、停车牌、爆胎与修车行",
+      "ko": "주유소·주차 표지판·타이어 펑크와 정비소"
+    }
+  }
+}

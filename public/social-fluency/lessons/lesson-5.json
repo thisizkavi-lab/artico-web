@@ -1,0 +1,2026 @@
+{
+  "lessonNumber": 5,
+  "slug": "casual-requests-permission-and-offering-help",
+  "title": "Casual Requests, Permission & Offering Help",
+  "localizedTitle": {
+    "en": "Casual Requests, Permission & Offering Help",
+    "ja": "気軽なお願い・許可確認・手助けの申し出",
+    "ne": "सहज अनुरोध, अनुमति लिने र मद्दत अफर गर्ने",
+    "zh": "随口请求、征求许可与主动帮忙",
+    "ko": "가벼운 부탁, 양해 구하기와 도움 건네기"
+  },
+  "unitRoman": "I",
+  "unitTitle": "People & Everyday Life",
+  "localizedUnitTitle": {
+    "en": "People & Everyday Life",
+    "ja": "人とのつながりと毎日の暮らし",
+    "ne": "मानिसहरू र दैनिक जीवन",
+    "zh": "人际交往与日常生活",
+    "ko": "사람들과 일상생활"
+  },
+  "subunitLetter": "A",
+  "subunitTitle": "Everyday Conversation Basics",
+  "localizedSubunitTitle": {
+    "en": "Everyday Conversation Basics",
+    "ja": "毎日の会話の基本リアクション",
+    "ne": "दैनिक कुराकानीका आधारभूत सीप",
+    "zh": "日常对话核心基本功",
+    "ko": "일상 대화의 기본기"
+  },
+  "goal": {
+    "en": "Ask for small favors or shared-space permission softly, give warm green-light replies, and offer everyday help.",
+    "ja": "共有スペースでの許可確認やちょっとしたお願いを柔らかく伝え、快くOKを出したり手助けを申し出たりできるようになる。",
+    "ne": "साझा ठाउँमा विनम्रतापूर्वक अनुमति माग्न, साना सहयोग अनुरोध गर्न र खुसीसाथ सहमति वा मद्दत दिन सिक्नुहोस्।",
+    "zh": "在公共空间柔和地征求许可或请人搭把手，热情给出肯定答复，并自然主动提供帮助。",
+    "ko": "공용 공간에서 부드럽게 양해를 구하거나 작은 부탁을 하고, 흔쾌히 승낙하거나 도움을 건네 봐요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Every day in cafes, classrooms, and hallways, people ask if a chair is free, ask to borrow a charger, or offer to hold a door. Knowing soft request frames and quick green-light replies makes shared public spaces easy to navigate.",
+        "ja": "カフェや教室、廊下では毎日、席が空いているか聞いたり、コンセントを使わせてもらったり、ドアを押さえてあげたりする場面があります。柔らかいお願いの型と気持ちのいいOKの返し方を知っておくと、共有スペースでのやり取りがぐっと快適になります。",
+        "ne": "क्याफे, कक्षा वा बाटोमा कुर्सी खाली छ कि भनी सोध्ने, चार्जर जोड्ने वा ढोका समातिदिने साना कुराहरू दिनहुँ भइरहन्छन्। नरम अनुरोध गर्ने तरिका र सहज स्वीकृति दिने बानीले सार्वजनिक ठाउँको व्यवहार एकदमै सजिलो बनाउँछ।",
+        "zh": "每天在咖啡馆、教室和走廊里，大家都会问座位有没有人、借插座充电，或者顺手帮人扶门。掌握柔和的请求句式和爽快的答应方式，能让公共场合的互动轻松自如。",
+        "ko": "카페나 강의실, 복도에서는 자리가 비었는지 묻거나 충전기를 꽂아도 되는지 확인하고, 문을 잡아 주는 일이 매일 일어나요. 부드러운 부탁 표현과 흔쾌한 승낙 인사를 익혀 두면 공용 공간에서의 소통이 한결 편해져요."
+      }
+    ],
+    "scene": "favor-empty-chair",
+    "sceneFraming": "spot",
+    "seed": 5
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Asking Permission & Sharing Space",
+        "ja": "カフェや共有スペースでの許可確認と返事",
+        "ne": "साझा ठाउँमा अनुमति माग्ने र सहज जवाफ दिने",
+        "zh": "在公共空间征求许可与自然回应",
+        "ko": "공용 공간에서 양해 구하기와 답하기"
+      },
+      "shortTitle": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "lead": {
+        "en": "Ask for open chairs, outlets, or napkins casually, give a warm green light, or decline kindly with a quick reason.",
+        "ja": "空いている椅子やコンセント、ナプキンを使う許可を気軽に尋ね、気持ちよくOKを出すか短い理由でやんわり断りましょう。",
+        "ne": "खाली कुर्सी, चार्जर वा न्यापकिनका लागि सहजै अनुमति सोध्नुहोस्, खुसीसाथ सहमति दिनुहोस् वा छोटो कारण देखाई नम्रतापूर्वक मनाही गर्नुहोस्।",
+        "zh": "在咖啡店随口询问能否坐空位、插充电器或拿纸巾，学会爽快答应或带个小理由温和婉拒。",
+        "ko": "빈 의자나 콘센트, 냅킨 사용을 가볍게 물어보고, 흔쾌히 승낙하거나 짧은 이유를 붙여 부드럽게 거절해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "favor-empty-chair",
+      "phraseSceneCaption": {
+        "en": "Checking if an extra chair and wall outlet are free at a busy coffee shop table.",
+        "ja": "混み合うカフェで空いている椅子やコンセントを使っていいか気軽に確認する場面です。",
+        "ne": "भिडभाड कफी सपमा खाली कुर्सी र चार्जर प्लग प्रयोग गर्न मिल्छ कि भनी सोध्ने क्षण।",
+        "zh": "在满座的咖啡店里询问桌边空椅和插座是否可以使用。",
+        "ko": "붐비는 카페에서 빈 의자와 콘센트를 써도 되는지 가볍게 물어보는 장면이에요."
+      },
+      "phraseSeed": 51,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l5-sit01-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l5-cl-1",
+              "situation": {
+                "en": "Checking if a chair or seat is free",
+                "ja": "空いていそうな席に人がいるか確認する",
+                "ne": "खाली देखिएको सिट वा कुर्सीबारे सोध्दा",
+                "zh": "快速确认空位或空椅子有没有人",
+                "ko": "빈 자리나 의자에 임자가 있는지 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの確認",
+                "ne": "तपाईंले सोध्ने",
+                "zh": "你先问",
+                "ko": "내가 묻기"
+              },
+              "replyRole": {
+                "en": "Easy yes or gentle no",
+                "ja": "OK・やんわり断る返事",
+                "ne": "सहमति वा नरम अस्वीकृति",
+                "zh": "爽快答应或温和婉拒",
+                "ko": "승낙 또는 부드러운 거절"
+              },
+              "prompts": [
+                {
+                  "id": "l5-st-15",
+                  "en": "Is anyone sitting here?",
+                  "spokenText": "Is anyone sitting here?",
+                  "tag": {
+                    "en": "Most common",
+                    "ja": "いちばん定番",
+                    "ne": "सबैभन्दा चल्ती",
+                    "zh": "最常用",
+                    "ko": "가장 흔함"
+                  },
+                  "meaning": {
+                    "en": "Checking if a chair or seat is free",
+                    "ja": "ここ、どなたか座っていますか？",
+                    "ne": "यहाँ कोही बसेको छ र?",
+                    "zh": "这儿有人坐吗？",
+                    "ko": "혹시 여기 앉으시는 분 있나요?"
+                  }
+                },
+                {
+                  "id": "l5-st-16",
+                  "en": "Is this seat taken?",
+                  "spokenText": "Is this seat taken?",
+                  "tag": {
+                    "en": "Quick",
+                    "ja": "手早く",
+                    "ne": "छोटो",
+                    "zh": "简短直接",
+                    "ko": "짧고 깔끔함"
+                  },
+                  "meaning": {
+                    "en": "Checking if a chair or seat is free",
+                    "ja": "この席、空いていますか？",
+                    "ne": "यो सिट खाली छ कि कसैको हो?",
+                    "zh": "这个座位有人占了吗？",
+                    "ko": "이 자리 비어 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l5-st-p1",
+                  "en": "Nope, all yours!",
+                  "spokenText": "Nope, all yours!",
+                  "tag": {
+                    "en": "Open",
+                    "ja": "空いてるよ",
+                    "ne": "खाली छ",
+                    "zh": "空着呢",
+                    "ko": "비어 있음"
+                  },
+                  "meaning": {
+                    "en": "Checking if a chair or seat is free",
+                    "ja": "ううん、空いてるよ、どうぞ！",
+                    "ne": "अहँ, खाली नै छ, बस्नुस्!",
+                    "zh": "没人，你坐吧！",
+                    "ko": "아니요, 비어 있어요. 앉으세요!"
+                  }
+                },
+                {
+                  "id": "l5-st-11",
+                  "en": "Sorry, someone's actually sitting there.",
+                  "spokenText": "Sorry, someone's actually sitting there.",
+                  "tag": {
+                    "en": "Soft no",
+                    "ja": "連れがいるとき",
+                    "ne": "नरम अस्वीकृति",
+                    "zh": "温和婉拒",
+                    "ko": "부드러운 거절"
+                  },
+                  "meaning": {
+                    "en": "Checking if a chair or seat is free",
+                    "ja": "ごめんなさい、実はそこ人が座ってるんです。",
+                    "ne": "माफ गर्नुस् है, खासमा त्यहाँ अर्कै मान्छे बसेको छ।",
+                    "zh": "不好意思，其实那儿已经有人坐了。",
+                    "ko": "죄송해요, 실은 거기 일행이 앉아 있어서요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Adding \"actually\" plus a tiny reason keeps a \"no\" kind and polite.",
+                "ja": "\"actually\" と短い理由を添えるだけで、断るときもトゲのない優しい響きになります。",
+                "ne": "\"actually\" र सानो कारण थप्दा \"नाइँ\" पनि न्यानो र शिष्ट सुनिन्छ।",
+                "zh": "加上“actually”和一个小理由，能让拒绝依然友好体面。",
+                "ko": "\"actually\"와 짧은 이유를 덧붙이면 거절도 훨씬 부드럽게 들려요."
+              }
+            },
+            {
+              "id": "l5-cl-2",
+              "situation": {
+                "en": "Asking permission in shared spots",
+                "ja": "共有スペースで座る・充電する許可を聞く",
+                "ne": "साझा ठाउँमा बस्न वा चार्जर जोड्न अनुमति सोध्दा",
+                "zh": "在公共区域询问能否坐下或借用插座",
+                "ko": "공용 공간에서 앉거나 콘센트 써도 되는지 양해 구하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの確認",
+                "ne": "तपाईंले सोध्ने",
+                "zh": "你先问",
+                "ko": "내가 묻기"
+              },
+              "replyRole": {
+                "en": "How people reply",
+                "ja": "相手の返し方",
+                "ne": "अर्कोको जवाफ",
+                "zh": "对方回应",
+                "ko": "상대방 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l5-st-3",
+                  "en": "Do you mind if I sit here?",
+                  "spokenText": "Do you mind if I sit here?",
+                  "tag": {
+                    "en": "Polite",
+                    "ja": "ていねい",
+                    "ne": "शिष्ट",
+                    "zh": "礼貌自然",
+                    "ko": "정중하게"
+                  },
+                  "meaning": {
+                    "en": "Asking permission in shared spots",
+                    "ja": "ここ座っても大丈夫ですか？",
+                    "ne": "म यहाँ बसेँ भने केही फरक पर्छ कि?",
+                    "zh": "你介意我坐这儿吗？",
+                    "ko": "여기 앉아도 괜찮을까요?"
+                  }
+                },
+                {
+                  "id": "l5-st-4",
+                  "en": "Is it cool if I plug my charger in here?",
+                  "spokenText": "Is it cool if I plug my charger in here?",
+                  "tag": {
+                    "en": "Casual",
+                    "ja": "カジュアル",
+                    "ne": "सहज",
+                    "zh": "轻松随和",
+                    "ko": "편하게"
+                  },
+                  "meaning": {
+                    "en": "Asking permission in shared spots",
+                    "ja": "ここに充電器を差してもいいですか？",
+                    "ne": "यहाँ मेरो चार्जर जोडेँ भने ठीकै हुन्छ?",
+                    "zh": "我把充电器插这儿可以吗？",
+                    "ko": "여기에 충전기 좀 꽂아도 괜찮을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l5-st-9",
+                  "en": "Not at all, go for it!",
+                  "spokenText": "Not at all, go for it!",
+                  "tag": {
+                    "en": "Warm yes",
+                    "ja": "快くOK",
+                    "ne": "न्यानो सहमति",
+                    "zh": "热情放行",
+                    "ko": "흔쾌한 승낙"
+                  },
+                  "meaning": {
+                    "en": "Asking permission in shared spots",
+                    "ja": "全然大丈夫、どうぞ！",
+                    "ne": "पटक्कै फरक पर्दैन, बस्नुस् न!",
+                    "zh": "完全不介意，请便！",
+                    "ko": "전혀 괜찮아요, 편하게 쓰세요!"
+                  }
+                },
+                {
+                  "id": "l5-st-8",
+                  "en": "Yeah, go for it!",
+                  "spokenText": "Yeah, go for it!",
+                  "tag": {
+                    "en": "Casual yes",
+                    "ja": "気さくなOK",
+                    "ne": "सहज सहमति",
+                    "zh": "爽快答应",
+                    "ko": "가벼운 승낙"
+                  },
+                  "meaning": {
+                    "en": "Asking permission in shared spots",
+                    "ja": "うん、どうぞどうぞ！",
+                    "ne": "अँ, भइहाल्छ नि, गर्नुस् न!",
+                    "zh": "行呀，请便！",
+                    "ko": "네, 편하게 하세요!"
+                  }
+                },
+                {
+                  "id": "l5-st-12",
+                  "en": "Sorry, I'm actually about to head out.",
+                  "spokenText": "Sorry, I'm actually about to head out.",
+                  "tag": {
+                    "en": "Soft no",
+                    "ja": "出るところ",
+                    "ne": "नरम अस्वीकृति",
+                    "zh": "温和婉拒",
+                    "ko": "부드러운 거절"
+                  },
+                  "meaning": {
+                    "en": "Asking permission in shared spots",
+                    "ja": "ごめんなさい、実はちょうど今出るところなんです。",
+                    "ne": "माफ गर्नुस् है, खासमा म भर्खरै निस्किन लागेको छु।",
+                    "zh": "不好意思，其实我正好马上要走了。",
+                    "ko": "죄송해요, 실은 저도 막 나가려던 참이라서요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Literally, \"Do you mind...?\" asks if it bothers them, so \"Not at all!\" means yes - and \"Yeah, go for it!\" also gives a clear green light.",
+                "ja": "\"Do you mind...?\" は「気になりますか？」という意味なので、\"Not at all!\" がOKの合図。日常では \"Yeah, go for it!\" もよく使われます。",
+                "ne": "\"Do you mind...?\" को अर्थ \"आपत्ति छ कि?\" हुने हुँदा \"Not at all!\" ले हुन्छ भन्ने जनाउँछ; बोलचालमा \"Yeah, go for it!\" पनि उत्तिकै चल्छ।",
+                "zh": "“Do you mind...?”字面问“你介意吗”，所以“Not at all!”就是同意；口语里说“Yeah, go for it!”也是干脆放行。",
+                "ko": "\"Do you mind...?\"는 신경 쓰이는지 묻는 거라 \"Not at all!\"이 승낙이고, 일상에서는 \"Yeah, go for it!\"도 흔한 OK 신호예요."
+              }
+            },
+            {
+              "id": "l5-cl-3",
+              "situation": {
+                "en": "Asking for something within arm's reach",
+                "ja": "近くにある物を取るとき・取ってほしいとき",
+                "ne": "छेउको सामान माग्दा वा पास गर्न भन्दा",
+                "zh": "拿取或请人递手边的东西",
+                "ko": "손이 닿는 물건을 집거나 건네 달라고 부탁하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "お願いの仕方",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你开口请",
+                "ko": "내가 부탁하기"
+              },
+              "replyRole": {
+                "en": "Friendly replies",
+                "ja": "相手の返し方",
+                "ne": "अर्कोको जवाफ",
+                "zh": "对方回应",
+                "ko": "상대방 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l5-st-1",
+                  "en": "Could I grab a napkin real quick?",
+                  "spokenText": "Could I grab a napkin real quick?",
+                  "tag": {
+                    "en": "Grabbing one",
+                    "ja": "取るだけ",
+                    "ne": "आफैँ लिँदा",
+                    "zh": "顺手拿一下",
+                    "ko": "직접 집을 때"
+                  },
+                  "meaning": {
+                    "en": "Asking for something within arm's reach",
+                    "ja": "ちょっとだけナプキンを1枚取ってもいいですか？",
+                    "ne": "म एकैछिन न्यापकिन लिन सक्छु?",
+                    "zh": "我能顺手拿张纸巾吗？",
+                    "ko": "잠깐 냅킨 하나만 집어도 될까요?"
+                  }
+                },
+                {
+                  "id": "l5-st-2",
+                  "en": "Could you pass me that pen?",
+                  "spokenText": "Could you pass me that pen?",
+                  "tag": {
+                    "en": "Passing",
+                    "ja": "取ってもらう",
+                    "ne": "पास गरिदिन",
+                    "zh": "请人递一下",
+                    "ko": "건네 달라고 하기"
+                  },
+                  "meaning": {
+                    "en": "Asking for something within arm's reach",
+                    "ja": "そのペンを取ってもらえますか？",
+                    "ne": "त्यो कलम मलाई पास गरिदिनुहुन्छ कि?",
+                    "zh": "能把那支笔递给我吗？",
+                    "ko": "그 펜 좀 건네주실래요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l5-st-10",
+                  "en": "Sure thing!",
+                  "spokenText": "Sure thing!",
+                  "tag": {
+                    "en": "Quick yes",
+                    "ja": "もちろん",
+                    "ne": "पक्कै पनि",
+                    "zh": "当然没问题",
+                    "ko": "그럼요"
+                  },
+                  "meaning": {
+                    "en": "Asking for something within arm's reach",
+                    "ja": "いいよ、お安い御用！",
+                    "ne": "पक्कै पनि, भइहाल्छ!",
+                    "zh": "当然没问题！",
+                    "ko": "그럼요, 얼마든지요!"
+                  }
+                },
+                {
+                  "id": "l5-st-p2",
+                  "en": "Yeah, here you go!",
+                  "spokenText": "Yeah, here you go!",
+                  "tag": {
+                    "en": "Handing it over",
+                    "ja": "渡すとき",
+                    "ne": "दिँदै गर्दा",
+                    "zh": "递过去时",
+                    "ko": "건네줄 때"
+                  },
+                  "meaning": {
+                    "en": "Asking for something within arm's reach",
+                    "ja": "うん、はいどうぞ！",
+                    "ne": "अँ, ल लिनुस्!",
+                    "zh": "好呀，给你！",
+                    "ko": "네, 여기 있어요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Real quick\" makes small everyday asks feel tiny and effortless.",
+                "ja": "\"real quick\" を添えると「ほんの一瞬だけ」という軽さが出て、相手も気負わず応じられます。",
+                "ne": "\"real quick\" थप्दा सानो अनुरोध अझ सहज र छरितो सुनिन्छ।",
+                "zh": "加上“real quick”会让小请求显得毫不费事，听起来更轻松。",
+                "ko": "\"real quick\"을 붙이면 아주 잠깐이라는 가벼운 느낌이 살아나요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l5-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Sharing a Table at a Packed Cafe",
+            "ja": "混み合うカフェでテーブルをシェアする",
+            "ne": "भिडभाड क्याफेमा टेबल बाँड्दा",
+            "zh": "在满座的咖啡店拼桌",
+            "ko": "붐비는 카페에서 합석하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Late afternoon at a busy neighborhood cafe. Wei needs a seat and an outlet before heading home, and Maya has space at her table.",
+            "ja": "夕方の混み合う近所のカフェにて。帰る前に少し作業したいウェイは、コンセント近くの席に座っているマヤに声をかけます。",
+            "ne": "दिउँसो ढिलो गरी भिडभाड छिमेकी क्याफेमा। घर फर्किनुअघि वेईलाई सिट र चार्जर प्लग चाहिएको छ, र मायाको टेबुलमा ठाउँ खाली छ।",
+            "zh": "傍晚时分，家附近一家坐满人的咖啡店。伟回家前想找个能充电的座位，玛雅那桌刚好还有空位。",
+            "ko": "늦은 오후, 붐비는 동네 카페. 집에 가기 전에 자리와 콘센트가 필요한 웨이가 마야의 테이블에 말을 겁니다."
+          },
+          "turns": [
+            {
+              "id": "l5-c1-t1",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey, is anyone sitting here?",
+              "spokenText": "Hey, is anyone sitting here?",
+              "highlights": [
+                "is anyone sitting here?"
+              ],
+              "meaning": {
+                "en": "Hey, is anyone sitting here?",
+                "ja": "すみません、ここ誰か座っていますか？",
+                "ne": "हे, यहाँ कोही बसेको छ र?",
+                "zh": "你好，请问这儿有人坐吗？",
+                "ko": "저기, 혹시 여기 앉으시는 분 있나요?"
+              }
+            },
+            {
+              "id": "l5-c1-t2",
+              "who": "Maya",
+              "avatar": "maya",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Sorry, someone's actually sitting there. That end chair is open though!",
+              "spokenText": "Sorry, someone's actually sitting there. That end chair is open though!",
+              "highlights": [
+                "Sorry, someone's actually sitting there."
+              ],
+              "meaning": {
+                "en": "Sorry, someone's actually sitting there. That end chair is open though!",
+                "ja": "ごめんなさい、そこ実は連れが座ってて。端の椅子なら空いてますよ！",
+                "ne": "माफ गर्नुस् है, त्यहाँ अर्कै मान्छे बसेको छ। त्यो छेउको कुर्सी चाहिँ खाली छ नि!",
+                "zh": "不好意思，那儿其实有人坐了。不过尽头那把椅子空着！",
+                "ko": "죄송해요, 거긴 일행 자리예요. 저쪽 끝 의자는 비어 있어요!"
+              }
+            },
+            {
+              "id": "l5-c1-t3",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Awesome, thanks! Is it cool if I plug my charger in here?",
+              "spokenText": "Awesome, thanks! Is it cool if I plug my charger in here?",
+              "highlights": [
+                "Is it cool if I plug my charger in here?"
+              ],
+              "meaning": {
+                "en": "Awesome, thanks! Is it cool if I plug my charger in here?",
+                "ja": "助かります、ありがとう！ここに充電器を差してもいいですか？",
+                "ne": "कति राम्रो, धन्यवाद! यहाँ मेरो चार्जर जोडेँ भने ठीकै हुन्छ?",
+                "zh": "太好了，谢谢！我把充电器插这儿可以吗？",
+                "ko": "다행이네요, 고마워요! 여기에 충전기 좀 꽂아도 괜찮을까요?"
+              }
+            },
+            {
+              "id": "l5-c1-t4",
+              "who": "Maya",
+              "avatar": "maya",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Not at all, go for it!",
+              "spokenText": "Not at all, go for it!",
+              "highlights": [
+                "Not at all, go for it!"
+              ],
+              "meaning": {
+                "en": "Not at all, go for it!",
+                "ja": "全然大丈夫ですよ、どうぞ！",
+                "ne": "पटक्कै फरक पर्दैन, जोड्नुस् न!",
+                "zh": "完全不介意，请便！",
+                "ko": "전혀 괜찮아요, 편하게 쓰세요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Quick Favors & Offering a Hand",
+        "ja": "ちょっとしたお願いと手助けの申し出",
+        "ne": "सानो सहयोग माग्ने र मद्दत अफर गर्ने",
+        "zh": "请人帮个小忙与主动搭把手",
+        "ko": "가벼운 부탁하기와 도움 건네기"
+      },
+      "shortTitle": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "lead": {
+        "en": "Ask a passerby for a tiny favor, step in casually to help with doors or boxes, and accept help warmly.",
+        "ja": "写真を撮ってもらうなどの小さなお願いをしたり、荷物やドアでさっと手を貸したりするときの自然なやり取りです。",
+        "ne": "कसैलाई सानो कामका लागि अनुरोध गर्नुहोस्, ढोका वा सामानमा सघाउन अफर गर्नुहोस् र मद्दतलाई न्यानो गरी स्वीकार्नुहोस्।",
+        "zh": "礼貌请路人帮个小忙，看到别人拎重物时随口搭把手，并热情接受他人的好意。",
+        "ko": "지나가는 사람에게 가벼운 부탁을 하거나, 짐과 문을 잡아 주며 자연스럽게 도움을 주고받아 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "offer-carry-box",
+      "phraseSceneCaption": {
+        "en": "Offering a neighbor a quick hand with heavy delivery boxes at the lobby door.",
+        "ja": "重い荷物を抱えるご近所さんに声をかけ、ロビーのドアを開けてあげる場面です。",
+        "ne": "भारी बाकस बोकेका छिमेकीलाई सघाउन अफर गर्दै लबीको ढोका खोलिदिने क्षण।",
+        "zh": "在公寓大厅门口主动帮拎着重快递箱的邻居搭把手并扶门。",
+        "ko": "무거운 택배 상자를 든 이웃에게 도움을 건네고 로비 문을 잡아 주는 장면이에요."
+      },
+      "phraseSeed": 52,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l5-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l5-cl-4",
+              "situation": {
+                "en": "Asking a passerby for a quick favor",
+                "ja": "通りかかった人に小さなお願いをする",
+                "ne": "बाटो हिँड्ने मान्छेसँग सानो सहयोग माग्दा",
+                "zh": "请路人顺手帮个小忙",
+                "ko": "지나가는 사람에게 가벼운 부탁하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "お願いの仕方",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你开口请",
+                "ko": "내가 부탁하기"
+              },
+              "replyRole": {
+                "en": "Friendly replies",
+                "ja": "相手の返し方",
+                "ne": "अर्कोको जवाफ",
+                "zh": "对方回应",
+                "ko": "상대방 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l5-st-5",
+                  "en": "Would you mind taking a quick photo of us?",
+                  "spokenText": "Would you mind taking a quick photo of us?",
+                  "tag": {
+                    "en": "Photo favor",
+                    "ja": "写真をお願い",
+                    "ne": "फोटो अनुरोध",
+                    "zh": "请人拍照",
+                    "ko": "사진 부탁"
+                  },
+                  "meaning": {
+                    "en": "Asking a passerby for a quick favor",
+                    "ja": "よかったら私たちの写真を1枚撮ってもらえませんか？",
+                    "ne": "हाम्रो एउटा फोटो खिचिदिनुहुन्छ कि?",
+                    "zh": "方便帮我们快速拍张照吗？",
+                    "ko": "혹시 저희 사진 한 장만 찍어 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l5-st-p3",
+                  "en": "Of course! Happy to.",
+                  "spokenText": "Of course! Happy to.",
+                  "tag": {
+                    "en": "Warm yes",
+                    "ja": "喜んで",
+                    "ne": "खुसीसाथ",
+                    "zh": "乐意帮忙",
+                    "ko": "기꺼이 승낙"
+                  },
+                  "meaning": {
+                    "en": "Asking a passerby for a quick favor",
+                    "ja": "もちろんです！喜んで。",
+                    "ne": "भइहाल्छ नि! खुसीसाथ गरिदिन्छु।",
+                    "zh": "当然！很乐意帮忙。",
+                    "ko": "물론이죠! 기꺼이 찍어 드릴게요."
+                  }
+                },
+                {
+                  "id": "l5-st-p4",
+                  "en": "Yeah, sure! Let's get a good one.",
+                  "spokenText": "Yeah, sure! Let's get a good one.",
+                  "tag": {
+                    "en": "Friendly",
+                    "ja": "気さく",
+                    "ne": "मित्रवत्",
+                    "zh": "热心",
+                    "ko": "친근하게"
+                  },
+                  "meaning": {
+                    "en": "Asking a passerby for a quick favor",
+                    "ja": "いいですよ！きれいに撮りましょうね。",
+                    "ne": "अँ, भइहाल्छ नि! राम्रो फोटो खिचौँ है।",
+                    "zh": "好呀！咱们拍张好看的。",
+                    "ko": "네, 그럼요! 잘 나오게 찍어 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Would you mind + -ing\" with \"quick\" makes small favors easy for strangers to say yes to.",
+                "ja": "\"Would you mind 〜ing\" に \"quick\" を組み合わせると、初対面の人でも快く引き受けやすい柔らかい表現になります。",
+                "ne": "\"Would you mind\" सँग \"quick\" थप्दा अपरिचित व्यक्तिले पनि खुसीसाथ मान्ने नरम अनुरोध बन्छ।",
+                "zh": "“Would you mind + -ing”搭配“quick”，语气客气又显耗时极短，路人都会乐意帮忙。",
+                "ko": "\"Would you mind -ing\"에 \"quick\"을 넣으면 낯선 사람도 기꺼이 들어줄 만큼 부드럽고 가벼운 부탁이 돼요."
+              }
+            },
+            {
+              "id": "l5-cl-5",
+              "situation": {
+                "en": "Asking someone nearby to watch your bag briefly",
+                "ja": "少し席を外す間だけ荷物を見ていてもらう",
+                "ne": "एकैछिन उठ्दा नजिकैको मान्छेलाई झोला हेरिदिन भन्दा",
+                "zh": "暂时离开一分钟请邻座帮忙照看包",
+                "ko": "잠깐 자리 비울 때 가방 좀 봐 달라고 부탁하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの頼み方",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你开口托付",
+                "ko": "내가 부탁하기"
+              },
+              "replyRole": {
+                "en": "Reassuring replies",
+                "ja": "安心させる返し",
+                "ne": "ढुक्क पार्ने जवाफ",
+                "zh": "让人放心的回应",
+                "ko": "안심시켜 주는 답"
+              },
+              "prompts": [
+                {
+                  "id": "l5-st-17",
+                  "en": "Could you watch my bag for literally one minute?",
+                  "spokenText": "Could you watch my bag for literally one minute?",
+                  "tag": {
+                    "en": "Cafe trust",
+                    "ja": "カフェ定番",
+                    "ne": "क्याफेमा चल्ती",
+                    "zh": "咖啡馆实用",
+                    "ko": "카페 실전"
+                  },
+                  "meaning": {
+                    "en": "Asking someone nearby to watch your bag briefly",
+                    "ja": "ほんの1分だけ、バッグを見ていてもらえますか？",
+                    "ne": "एक मिनेटका लागि मात्र मेरो झोला हेरिदिन सक्नुहुन्छ कि?",
+                    "zh": "能帮我看一下包吗？就一分钟马上回来。",
+                    "ko": "딱 1분만 제 가방 좀 봐 주실 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l5-st-p5",
+                  "en": "Mind keeping an eye on my stuff for a sec?",
+                  "spokenText": "Mind keeping an eye on my stuff for a sec?",
+                  "tag": {
+                    "en": "Casual",
+                    "ja": "カジュアル",
+                    "ne": "सहज",
+                    "zh": "随和口语",
+                    "ko": "편하게"
+                  },
+                  "meaning": {
+                    "en": "Asking someone nearby to watch your bag briefly",
+                    "ja": "ちょっとだけ荷物に目を配っておいてもらえますか？",
+                    "ne": "एकैछिन मेरो सामानमा नजर राखिदिनुहुन्छ?",
+                    "zh": "介意帮我稍微看一秒东西吗？",
+                    "ko": "잠깐만 제 짐 좀 지켜봐 주실래요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l5-st-18",
+                  "en": "Yeah, for sure! Take your time.",
+                  "spokenText": "Yeah, for sure! Take your time.",
+                  "tag": {
+                    "en": "Warm & unhurried",
+                    "ja": "安心させる",
+                    "ne": "ढुक्क पार्ने",
+                    "zh": "从容体贴",
+                    "ko": "여유 있게"
+                  },
+                  "meaning": {
+                    "en": "Asking someone nearby to watch your bag briefly",
+                    "ja": "うん、もちろん！ゆっくり行っておいで。",
+                    "ne": "अँ, भइहाल्छ नि! नहतारिकन आउनुस्।",
+                    "zh": "没问题，包在我身上！你慢慢来不急。",
+                    "ko": "네, 물론이죠! 천천히 다녀오세요."
+                  }
+                },
+                {
+                  "id": "l5-st-p6",
+                  "en": "No problem, I've got it!",
+                  "spokenText": "No problem, I've got it!",
+                  "tag": {
+                    "en": "Reliable",
+                    "ja": "任せて",
+                    "ne": "भरोसायोग्य",
+                    "zh": "放心交给我",
+                    "ko": "든든한 답"
+                  },
+                  "meaning": {
+                    "en": "Asking someone nearby to watch your bag briefly",
+                    "ja": "大丈夫ですよ、任せてください！",
+                    "ne": "केही समस्या छैन, म हेर्छु नि!",
+                    "zh": "没事儿，交给我看着！",
+                    "ko": "괜찮아요, 제가 보고 있을게요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Adding \"Take your time\" right after yes puts the other person at ease so they don't rush back.",
+                "ja": "OKのあとに \"Take your time.\" を添えると、相手が慌てずに用事を済ませられます。",
+                "ne": "सहमतिपछि \"Take your time\" थप्दा अर्को व्यक्ति नहतारिकन ढुक्क भएर फर्किन पाउँछ।",
+                "zh": "答应后加上一句“Take your time.”能让对方彻底安心，不用急匆匆赶回来。",
+                "ko": "승낙한 뒤 \"Take your time.\"을 덧붙이면 상대가 조급해하지 않고 편히 다녀올 수 있어요."
+              }
+            },
+            {
+              "id": "l5-cl-6",
+              "situation": {
+                "en": "Offering a hand with doors or heavy items & accepting warmly",
+                "ja": "ドアや荷物の手助けを申し出る・ありがたく受ける",
+                "ne": "ढोका वा भारी सामानमा मद्दत अफर गर्दा र स्वीकार्दा",
+                "zh": "主动帮拿重物或扶门，以及热情接受好意",
+                "ko": "짐이나 문을 도와주며 자연스럽게 호의 주고받기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Offering help",
+                "ja": "手助けの申し出",
+                "ne": "मद्दत अफर गर्ने",
+                "zh": "主动帮忙",
+                "ko": "도움 건네기"
+              },
+              "replyRole": {
+                "en": "Accepting warmly",
+                "ja": "受け取る返し",
+                "ne": "स्वीकार्ने जवाफ",
+                "zh": "热情接受",
+                "ko": "고맙게 받기"
+              },
+              "prompts": [
+                {
+                  "id": "l5-st-6",
+                  "en": "Need a hand?",
+                  "spokenText": "Need a hand?",
+                  "tag": {
+                    "en": "Zero-pressure",
+                    "ja": "さりげない",
+                    "ne": "सहज अफर",
+                    "zh": "随口搭把手",
+                    "ko": "부담 없는 제안"
+                  },
+                  "meaning": {
+                    "en": "Offering a hand with doors or heavy items & accepting warmly",
+                    "ja": "手伝おうか？",
+                    "ne": "सघाऊँ कि?",
+                    "zh": "需要搭把手吗？",
+                    "ko": "좀 도와드릴까요?"
+                  }
+                },
+                {
+                  "id": "l5-st-7",
+                  "en": "Want me to get the door for you?",
+                  "spokenText": "Want me to get the door for you?",
+                  "tag": {
+                    "en": "Doorway",
+                    "ja": "ドアを開ける",
+                    "ne": "ढोका खोलिदिने",
+                    "zh": "帮忙扶门",
+                    "ko": "문 잡아 주기"
+                  },
+                  "meaning": {
+                    "en": "Offering a hand with doors or heavy items & accepting warmly",
+                    "ja": "ドア開けておきましょうか？",
+                    "ne": "तपाईंको लागि ढोका खोलिदिऊँ?",
+                    "zh": "要我帮你扶下门吗？",
+                    "ko": "문 잡아 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l5-st-13",
+                  "en": "That'd be awesome, thanks!",
+                  "spokenText": "That'd be awesome, thanks!",
+                  "tag": {
+                    "en": "Grateful",
+                    "ja": "助かります",
+                    "ne": "आभारी",
+                    "zh": "非常感激",
+                    "ko": "고마움 표현"
+                  },
+                  "meaning": {
+                    "en": "Offering a hand with doors or heavy items & accepting warmly",
+                    "ja": "すごく助かります、ありがとう！",
+                    "ne": "त्यसो भए त गज्जब हुन्थ्यो, धन्यवाद!",
+                    "zh": "那太棒了，谢谢你！",
+                    "ko": "그러면 너무 좋죠, 고마워요!"
+                  }
+                },
+                {
+                  "id": "l5-st-14",
+                  "en": "Yes please, thank you!",
+                  "spokenText": "Yes please, thank you!",
+                  "tag": {
+                    "en": "Clear yes",
+                    "ja": "ぜひお願い",
+                    "ne": "स्पष्ट सहमति",
+                    "zh": "爽快接受",
+                    "ko": "분명한 승낙"
+                  },
+                  "meaning": {
+                    "en": "Offering a hand with doors or heavy items & accepting warmly",
+                    "ja": "ぜひお願いします、ありがとうございます！",
+                    "ne": "हुन्छ नि प्लिज, धेरै धन्यवाद!",
+                    "zh": "好的麻烦啦，谢谢你！",
+                    "ko": "네 부탁드려요, 감사합니다!"
+                  }
+                },
+                {
+                  "id": "l5-st-p7",
+                  "en": "I've got it, thanks so much though!",
+                  "spokenText": "I've got it, thanks so much though!",
+                  "tag": {
+                    "en": "Warm decline",
+                    "ja": "大丈夫なとき",
+                    "ne": "नम्र अस्वीकृति",
+                    "zh": "礼貌谢绝",
+                    "ko": "고마운 사양"
+                  },
+                  "meaning": {
+                    "en": "Offering a hand with doors or heavy items & accepting warmly",
+                    "ja": "自分で持てるよ、でも気にかけてくれてありがとう！",
+                    "ne": "म आफैँ सक्छु, तर सोधिदिएकोमा धेरै धन्यवाद!",
+                    "zh": "我拿得动，不过还是太谢谢你啦！",
+                    "ko": "저 혼자 들 수 있어요, 그래도 신경 써 주셔서 감사해요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Give a clear, upbeat yes when you do want help - and add \"thanks so much though!\" if your hands are fine.",
+                "ja": "手を借りたいときは遠慮せず明るくお礼を伝え、自分で大丈夫なときも \"thanks so much though!\" で温かく返せます。",
+                "ne": "मद्दत चाहिँदा खुलेर धन्यवाद भन्नुहोस् - नचाहिँदा पनि \"thanks so much though!\" ले आत्मीयता देखाउँछ।",
+                "zh": "需要帮忙时大方道谢接住好意；就算不用帮，加一句“thanks so much though!”也特别暖心。",
+                "ko": "도움이 필요할 땐 사양하지 말고 반갑게 고마움을 전하고, 괜찮을 때도 \"thanks so much though!\"로 따뜻하게 답하세요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l5-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Carrying Boxes Into an Apartment Lobby",
+            "ja": "荷物を抱えてマンションのロビーに入る",
+            "ne": "बाकस बोकेर अपार्टमेन्टको लबीमा पस्दा",
+            "zh": "抱快递箱进公寓大厅",
+            "ko": "상자를 들고 아파트 로비에 들어갈 때"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "An hour later, Wei gets back to his apartment lobby with a stack of delivery boxes. His friend Emma spots him near the front door.",
+            "ja": "1時間後、ウェイが宅配の箱を抱えてマンションのロビーに戻ってきました。入り口近くで友達のエマが気づいて声をかけます。",
+            "ne": "एक घण्टापछि, वेई डेलिभरीका भारी बाकस बोकेर अपार्टमेन्टको लबीमा फर्किन्छन्। ढोकानेर साथी एमाले उनलाई देख्छिन्।",
+            "zh": "一小时后，伟抱着一摞快递盒回到公寓大厅。朋友艾玛在门口附近刚好看到他。",
+            "ko": "한 시간 뒤, 웨이가 택배 상자를 잔뜩 들고 아파트 로비에 들어섭니다. 현관 근처에서 친구 엠마가 웨이를 알아봅니다."
+          },
+          "turns": [
+            {
+              "id": "l5-c2-t1",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Whoa, heavy boxes! Need a hand?",
+              "spokenText": "Whoa, heavy boxes! Need a hand?",
+              "highlights": [
+                "Need a hand?"
+              ],
+              "meaning": {
+                "en": "Whoa, heavy boxes! Need a hand?",
+                "ja": "うわ、重そうな箱だね！手伝おうか？",
+                "ne": "ओहो, कति गह्रौँ बाकस! सघाऊँ कि?",
+                "zh": "哇，箱子好沉！需要搭把手吗？",
+                "ko": "와, 상자 무겁겠다! 좀 도와줄까?"
+              }
+            },
+            {
+              "id": "l5-c2-t2",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "That'd be awesome, thanks! Could you watch my bag for literally one minute?",
+              "spokenText": "That'd be awesome, thanks! Could you watch my bag for literally one minute?",
+              "highlights": [
+                "That'd be awesome, thanks!",
+                "Could you watch my bag for literally one minute?"
+              ],
+              "meaning": {
+                "en": "That'd be awesome, thanks! Could you watch my bag for literally one minute?",
+                "ja": "すごく助かる、ありがとう！ほんの1分だけバッグ見ててもらえる？",
+                "ne": "त्यसो भए त गज्जब हुन्थ्यो, धन्यवाद! एक मिनेट मेरो झोला हेरिदिन्छौ कि?",
+                "zh": "那太棒了，谢谢！能顺便帮我看一分钟包吗？",
+                "ko": "그럼 너무 좋지, 고마워! 딱 1분만 내 가방 좀 봐 줄래?"
+              }
+            },
+            {
+              "id": "l5-c2-t3",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yeah, for sure! Take your time. Want me to get the door for you?",
+              "spokenText": "Yeah, for sure! Take your time. Want me to get the door for you?",
+              "highlights": [
+                "Yeah, for sure! Take your time.",
+                "Want me to get the door for you?"
+              ],
+              "meaning": {
+                "en": "Yeah, for sure! Take your time. Want me to get the door for you?",
+                "ja": "うん、もちろん！ゆっくりでいいよ。ドアも開けておこうか？",
+                "ne": "अँ, भइहाल्छ नि! आरामले गर। ढोका पनि खोलिदिऊँ?",
+                "zh": "没问题！你慢慢来。要我帮你扶着门吗？",
+                "ko": "응, 당연하지! 천천히 해. 문도 잡아 줄까?"
+              }
+            },
+            {
+              "id": "l5-c2-t4",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Yes please, thank you!",
+              "spokenText": "Yes please, thank you!",
+              "highlights": [
+                "Yes please, thank you!"
+              ],
+              "meaning": {
+                "en": "Yes please, thank you!",
+                "ja": "ぜひお願い、ありがとう！",
+                "ne": "हुन्छ प्लिज, धेरै धन्यवाद!",
+                "zh": "好的麻烦啦，谢谢！",
+                "ko": "응 부탁할게, 고마워!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l5-st-15",
+      "en": "Is anyone sitting here?",
+      "spokenText": "Is anyone sitting here?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Nope, all yours!",
+        "spokenText": "Nope, all yours!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "Checking if a chair or seat is free - Adding \"actually\" plus a tiny reason keeps a \"no\" kind and polite.",
+        "ja": "空いていそうな席に人がいるか確認する（\"actually\" と短い理由を添えるだけで、断るときもトゲのない優しい響きになります。）",
+        "ne": "खाली देखिएको सिट वा कुर्सीबारे सोध्दा (\"actually\" र सानो कारण थप्दा \"नाइँ\" पनि न्यानो र शिष्ट सुनिन्छ।)",
+        "zh": "快速确认空位或空椅子有没有人（加上“actually”和一个小理由，能让拒绝依然友好体面。）",
+        "ko": "빈 자리나 의자에 임자가 있는지 확인하기 (\"actually\"와 짧은 이유를 덧붙이면 거절도 훨씬 부드럽게 들려요.)"
+      },
+      "meaning": {
+        "en": "Checking if a chair or seat is free",
+        "ja": "ここ、どなたか座っていますか？",
+        "ne": "यहाँ कोही बसेको छ र?",
+        "zh": "这儿有人坐吗？",
+        "ko": "혹시 여기 앉으시는 분 있나요?"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 5,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l5-st-16",
+      "en": "Is this seat taken?",
+      "spokenText": "Is this seat taken?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Nope, all yours!",
+        "spokenText": "Nope, all yours!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "Checking if a chair or seat is free - Adding \"actually\" plus a tiny reason keeps a \"no\" kind and polite.",
+        "ja": "空いていそうな席に人がいるか確認する（\"actually\" と短い理由を添えるだけで、断るときもトゲのない優しい響きになります。）",
+        "ne": "खाली देखिएको सिट वा कुर्सीबारे सोध्दा (\"actually\" र सानो कारण थप्दा \"नाइँ\" पनि न्यानो र शिष्ट सुनिन्छ।)",
+        "zh": "快速确认空位或空椅子有没有人（加上“actually”和一个小理由，能让拒绝依然友好体面。）",
+        "ko": "빈 자리나 의자에 임자가 있는지 확인하기 (\"actually\"와 짧은 이유를 덧붙이면 거절도 훨씬 부드럽게 들려요.)"
+      },
+      "meaning": {
+        "en": "Checking if a chair or seat is free",
+        "ja": "この席、空いていますか？",
+        "ne": "यो सिट खाली छ कि कसैको हो?",
+        "zh": "这个座位有人占了吗？",
+        "ko": "이 자리 비어 있나요?"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 6,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l5-st-p1",
+      "en": "Nope, all yours!",
+      "spokenText": "Nope, all yours!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "When someone says \"Is anyone sitting here?\" (Adding \"actually\" plus a tiny reason keeps a \"no\" kind and polite.)",
+        "ja": "「Is anyone sitting here?」と言われたときの返事（\"actually\" と短い理由を添えるだけで、断るときもトゲのない優しい響きになります。）",
+        "ne": "\"Is anyone sitting here?\" भन्दा फर्काउने जवाफ (\"actually\" र सानो कारण थप्दा \"नाइँ\" पनि न्यानो र शिष्ट सुनिन्छ।)",
+        "zh": "当对方说“Is anyone sitting here?”时的回应（加上“actually”和一个小理由，能让拒绝依然友好体面。）",
+        "ko": "\"Is anyone sitting here?\"라고 말을 걸어왔을 때의 대답 (\"actually\"와 짧은 이유를 덧붙이면 거절도 훨씬 부드럽게 들려요.)"
+      },
+      "meaning": {
+        "en": "Checking if a chair or seat is free",
+        "ja": "ううん、空いてるよ、どうぞ！",
+        "ne": "अहँ, खाली नै छ, बस्नुस्!",
+        "zh": "没人，你坐吧！",
+        "ko": "아니요, 비어 있어요. 앉으세요!"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 7,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l5-st-11",
+      "en": "Sorry, someone's actually sitting there.",
+      "spokenText": "Sorry, someone's actually sitting there.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "When someone says \"Is anyone sitting here?\" (Adding \"actually\" plus a tiny reason keeps a \"no\" kind and polite.)",
+        "ja": "「Is anyone sitting here?」と言われたときの返事（\"actually\" と短い理由を添えるだけで、断るときもトゲのない優しい響きになります。）",
+        "ne": "\"Is anyone sitting here?\" भन्दा फर्काउने जवाफ (\"actually\" र सानो कारण थप्दा \"नाइँ\" पनि न्यानो र शिष्ट सुनिन्छ।)",
+        "zh": "当对方说“Is anyone sitting here?”时的回应（加上“actually”和一个小理由，能让拒绝依然友好体面。）",
+        "ko": "\"Is anyone sitting here?\"라고 말을 걸어왔을 때의 대답 (\"actually\"와 짧은 이유를 덧붙이면 거절도 훨씬 부드럽게 들려요.)"
+      },
+      "meaning": {
+        "en": "Checking if a chair or seat is free",
+        "ja": "ごめんなさい、実はそこ人が座ってるんです。",
+        "ne": "माफ गर्नुस् है, खासमा त्यहाँ अर्कै मान्छे बसेको छ।",
+        "zh": "不好意思，其实那儿已经有人坐了。",
+        "ko": "죄송해요, 실은 거기 일행이 앉아 있어서요."
+      },
+      "scene": "favor-empty-chair",
+      "seed": 8,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l5-st-3",
+      "en": "Do you mind if I sit here?",
+      "spokenText": "Do you mind if I sit here?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Not at all, go for it!",
+        "spokenText": "Not at all, go for it!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "Asking permission in shared spots - Literally, \"Do you mind...?\" asks if it bothers them, so \"Not at all!\" means yes - and \"Yeah, go for it!\" also gives a clear green light.",
+        "ja": "共有スペースで座る・充電する許可を聞く（\"Do you mind...?\" は「気になりますか？」という意味なので、\"Not at all!\" がOKの合図。日常では \"Yeah, go for it!\" もよく使われます。）",
+        "ne": "साझा ठाउँमा बस्न वा चार्जर जोड्न अनुमति सोध्दा (\"Do you mind...?\" को अर्थ \"आपत्ति छ कि?\" हुने हुँदा \"Not at all!\" ले हुन्छ भन्ने जनाउँछ; बोलचालमा \"Yeah, go for it!\" पनि उत्तिकै चल्छ।)",
+        "zh": "在公共区域询问能否坐下或借用插座（“Do you mind...?”字面问“你介意吗”，所以“Not at all!”就是同意；口语里说“Yeah, go for it!”也是干脆放行。）",
+        "ko": "공용 공간에서 앉거나 콘센트 써도 되는지 양해 구하기 (\"Do you mind...?\"는 신경 쓰이는지 묻는 거라 \"Not at all!\"이 승낙이고, 일상에서는 \"Yeah, go for it!\"도 흔한 OK 신호예요.)"
+      },
+      "meaning": {
+        "en": "Asking permission in shared spots",
+        "ja": "ここ座っても大丈夫ですか？",
+        "ne": "म यहाँ बसेँ भने केही फरक पर्छ कि?",
+        "zh": "你介意我坐这儿吗？",
+        "ko": "여기 앉아도 괜찮을까요?"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 9,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-4",
+      "en": "Is it cool if I plug my charger in here?",
+      "spokenText": "Is it cool if I plug my charger in here?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Not at all, go for it!",
+        "spokenText": "Not at all, go for it!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "Asking permission in shared spots - Literally, \"Do you mind...?\" asks if it bothers them, so \"Not at all!\" means yes - and \"Yeah, go for it!\" also gives a clear green light.",
+        "ja": "共有スペースで座る・充電する許可を聞く（\"Do you mind...?\" は「気になりますか？」という意味なので、\"Not at all!\" がOKの合図。日常では \"Yeah, go for it!\" もよく使われます。）",
+        "ne": "साझा ठाउँमा बस्न वा चार्जर जोड्न अनुमति सोध्दा (\"Do you mind...?\" को अर्थ \"आपत्ति छ कि?\" हुने हुँदा \"Not at all!\" ले हुन्छ भन्ने जनाउँछ; बोलचालमा \"Yeah, go for it!\" पनि उत्तिकै चल्छ।)",
+        "zh": "在公共区域询问能否坐下或借用插座（“Do you mind...?”字面问“你介意吗”，所以“Not at all!”就是同意；口语里说“Yeah, go for it!”也是干脆放行。）",
+        "ko": "공용 공간에서 앉거나 콘센트 써도 되는지 양해 구하기 (\"Do you mind...?\"는 신경 쓰이는지 묻는 거라 \"Not at all!\"이 승낙이고, 일상에서는 \"Yeah, go for it!\"도 흔한 OK 신호예요.)"
+      },
+      "meaning": {
+        "en": "Asking permission in shared spots",
+        "ja": "ここに充電器を差してもいいですか？",
+        "ne": "यहाँ मेरो चार्जर जोडेँ भने ठीकै हुन्छ?",
+        "zh": "我把充电器插这儿可以吗？",
+        "ko": "여기에 충전기 좀 꽂아도 괜찮을까요?"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 10,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-9",
+      "en": "Not at all, go for it!",
+      "spokenText": "Not at all, go for it!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you mind if I sit here?\" (Literally, \"Do you mind...?\" asks if it bothers them, so \"Not at all!\" means yes - and \"Yeah, go for it!\" also gives a clear green light.)",
+        "ja": "「Do you mind if I sit here?」と言われたときの返事（\"Do you mind...?\" は「気になりますか？」という意味なので、\"Not at all!\" がOKの合図。日常では \"Yeah, go for it!\" もよく使われます。）",
+        "ne": "\"Do you mind if I sit here?\" भन्दा फर्काउने जवाफ (\"Do you mind...?\" को अर्थ \"आपत्ति छ कि?\" हुने हुँदा \"Not at all!\" ले हुन्छ भन्ने जनाउँछ; बोलचालमा \"Yeah, go for it!\" पनि उत्तिकै चल्छ।)",
+        "zh": "当对方说“Do you mind if I sit here?”时的回应（“Do you mind...?”字面问“你介意吗”，所以“Not at all!”就是同意；口语里说“Yeah, go for it!”也是干脆放行。）",
+        "ko": "\"Do you mind if I sit here?\"라고 말을 걸어왔을 때의 대답 (\"Do you mind...?\"는 신경 쓰이는지 묻는 거라 \"Not at all!\"이 승낙이고, 일상에서는 \"Yeah, go for it!\"도 흔한 OK 신호예요.)"
+      },
+      "meaning": {
+        "en": "Asking permission in shared spots",
+        "ja": "全然大丈夫、どうぞ！",
+        "ne": "पटक्कै फरक पर्दैन, बस्नुस् न!",
+        "zh": "完全不介意，请便！",
+        "ko": "전혀 괜찮아요, 편하게 쓰세요!"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 11,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-8",
+      "en": "Yeah, go for it!",
+      "spokenText": "Yeah, go for it!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you mind if I sit here?\" (Literally, \"Do you mind...?\" asks if it bothers them, so \"Not at all!\" means yes - and \"Yeah, go for it!\" also gives a clear green light.)",
+        "ja": "「Do you mind if I sit here?」と言われたときの返事（\"Do you mind...?\" は「気になりますか？」という意味なので、\"Not at all!\" がOKの合図。日常では \"Yeah, go for it!\" もよく使われます。）",
+        "ne": "\"Do you mind if I sit here?\" भन्दा फर्काउने जवाफ (\"Do you mind...?\" को अर्थ \"आपत्ति छ कि?\" हुने हुँदा \"Not at all!\" ले हुन्छ भन्ने जनाउँछ; बोलचालमा \"Yeah, go for it!\" पनि उत्तिकै चल्छ।)",
+        "zh": "当对方说“Do you mind if I sit here?”时的回应（“Do you mind...?”字面问“你介意吗”，所以“Not at all!”就是同意；口语里说“Yeah, go for it!”也是干脆放行。）",
+        "ko": "\"Do you mind if I sit here?\"라고 말을 걸어왔을 때의 대답 (\"Do you mind...?\"는 신경 쓰이는지 묻는 거라 \"Not at all!\"이 승낙이고, 일상에서는 \"Yeah, go for it!\"도 흔한 OK 신호예요.)"
+      },
+      "meaning": {
+        "en": "Asking permission in shared spots",
+        "ja": "うん、どうぞどうぞ！",
+        "ne": "अँ, भइहाल्छ नि, गर्नुस् न!",
+        "zh": "行呀，请便！",
+        "ko": "네, 편하게 하세요!"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 12,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-12",
+      "en": "Sorry, I'm actually about to head out.",
+      "spokenText": "Sorry, I'm actually about to head out.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you mind if I sit here?\" (Literally, \"Do you mind...?\" asks if it bothers them, so \"Not at all!\" means yes - and \"Yeah, go for it!\" also gives a clear green light.)",
+        "ja": "「Do you mind if I sit here?」と言われたときの返事（\"Do you mind...?\" は「気になりますか？」という意味なので、\"Not at all!\" がOKの合図。日常では \"Yeah, go for it!\" もよく使われます。）",
+        "ne": "\"Do you mind if I sit here?\" भन्दा फर्काउने जवाफ (\"Do you mind...?\" को अर्थ \"आपत्ति छ कि?\" हुने हुँदा \"Not at all!\" ले हुन्छ भन्ने जनाउँछ; बोलचालमा \"Yeah, go for it!\" पनि उत्तिकै चल्छ।)",
+        "zh": "当对方说“Do you mind if I sit here?”时的回应（“Do you mind...?”字面问“你介意吗”，所以“Not at all!”就是同意；口语里说“Yeah, go for it!”也是干脆放行。）",
+        "ko": "\"Do you mind if I sit here?\"라고 말을 걸어왔을 때의 대답 (\"Do you mind...?\"는 신경 쓰이는지 묻는 거라 \"Not at all!\"이 승낙이고, 일상에서는 \"Yeah, go for it!\"도 흔한 OK 신호예요.)"
+      },
+      "meaning": {
+        "en": "Asking permission in shared spots",
+        "ja": "ごめんなさい、実はちょうど今出るところなんです。",
+        "ne": "माफ गर्नुस् है, खासमा म भर्खरै निस्किन लागेको छु।",
+        "zh": "不好意思，其实我正好马上要走了。",
+        "ko": "죄송해요, 실은 저도 막 나가려던 참이라서요."
+      },
+      "scene": "favor-empty-chair",
+      "seed": 13,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-1",
+      "en": "Could I grab a napkin real quick?",
+      "spokenText": "Could I grab a napkin real quick?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure thing!",
+        "spokenText": "Sure thing!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "Asking for something within arm's reach - \"Real quick\" makes small everyday asks feel tiny and effortless.",
+        "ja": "近くにある物を取るとき・取ってほしいとき（\"real quick\" を添えると「ほんの一瞬だけ」という軽さが出て、相手も気負わず応じられます。）",
+        "ne": "छेउको सामान माग्दा वा पास गर्न भन्दा (\"real quick\" थप्दा सानो अनुरोध अझ सहज र छरितो सुनिन्छ।)",
+        "zh": "拿取或请人递手边的东西（加上“real quick”会让小请求显得毫不费事，听起来更轻松。）",
+        "ko": "손이 닿는 물건을 집거나 건네 달라고 부탁하기 (\"real quick\"을 붙이면 아주 잠깐이라는 가벼운 느낌이 살아나요.)"
+      },
+      "meaning": {
+        "en": "Asking for something within arm's reach",
+        "ja": "ちょっとだけナプキンを1枚取ってもいいですか？",
+        "ne": "म एकैछिन न्यापकिन लिन सक्छु?",
+        "zh": "我能顺手拿张纸巾吗？",
+        "ko": "잠깐 냅킨 하나만 집어도 될까요?"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 14,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-2",
+      "en": "Could you pass me that pen?",
+      "spokenText": "Could you pass me that pen?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure thing!",
+        "spokenText": "Sure thing!"
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "Asking for something within arm's reach - \"Real quick\" makes small everyday asks feel tiny and effortless.",
+        "ja": "近くにある物を取るとき・取ってほしいとき（\"real quick\" を添えると「ほんの一瞬だけ」という軽さが出て、相手も気負わず応じられます。）",
+        "ne": "छेउको सामान माग्दा वा पास गर्न भन्दा (\"real quick\" थप्दा सानो अनुरोध अझ सहज र छरितो सुनिन्छ।)",
+        "zh": "拿取或请人递手边的东西（加上“real quick”会让小请求显得毫不费事，听起来更轻松。）",
+        "ko": "손이 닿는 물건을 집거나 건네 달라고 부탁하기 (\"real quick\"을 붙이면 아주 잠깐이라는 가벼운 느낌이 살아나요.)"
+      },
+      "meaning": {
+        "en": "Asking for something within arm's reach",
+        "ja": "そのペンを取ってもらえますか？",
+        "ne": "त्यो कलम मलाई पास गरिदिनुहुन्छ कि?",
+        "zh": "能把那支笔递给我吗？",
+        "ko": "그 펜 좀 건네주실래요?"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 15,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-10",
+      "en": "Sure thing!",
+      "spokenText": "Sure thing!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could I grab a napkin real quick?\" (\"Real quick\" makes small everyday asks feel tiny and effortless.)",
+        "ja": "「Could I grab a napkin real quick?」と言われたときの返事（\"real quick\" を添えると「ほんの一瞬だけ」という軽さが出て、相手も気負わず応じられます。）",
+        "ne": "\"Could I grab a napkin real quick?\" भन्दा फर्काउने जवाफ (\"real quick\" थप्दा सानो अनुरोध अझ सहज र छरितो सुनिन्छ।)",
+        "zh": "当对方说“Could I grab a napkin real quick?”时的回应（加上“real quick”会让小请求显得毫不费事，听起来更轻松。）",
+        "ko": "\"Could I grab a napkin real quick?\"라고 말을 걸어왔을 때의 대답 (\"real quick\"을 붙이면 아주 잠깐이라는 가벼운 느낌이 살아나요.)"
+      },
+      "meaning": {
+        "en": "Asking for something within arm's reach",
+        "ja": "いいよ、お安い御用！",
+        "ne": "पक्कै पनि, भइहाल्छ!",
+        "zh": "当然没问题！",
+        "ko": "그럼요, 얼마든지요!"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 16,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-p2",
+      "en": "Yeah, here you go!",
+      "spokenText": "Yeah, here you go!",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Permission & Seats",
+        "ja": "席・電源の許可確認",
+        "ne": "अनुमति र सिट",
+        "zh": "座位与插座许可",
+        "ko": "좌석·콘센트 양해"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could I grab a napkin real quick?\" (\"Real quick\" makes small everyday asks feel tiny and effortless.)",
+        "ja": "「Could I grab a napkin real quick?」と言われたときの返事（\"real quick\" を添えると「ほんの一瞬だけ」という軽さが出て、相手も気負わず応じられます。）",
+        "ne": "\"Could I grab a napkin real quick?\" भन्दा फर्काउने जवाफ (\"real quick\" थप्दा सानो अनुरोध अझ सहज र छरितो सुनिन्छ।)",
+        "zh": "当对方说“Could I grab a napkin real quick?”时的回应（加上“real quick”会让小请求显得毫不费事，听起来更轻松。）",
+        "ko": "\"Could I grab a napkin real quick?\"라고 말을 걸어왔을 때의 대답 (\"real quick\"을 붙이면 아주 잠깐이라는 가벼운 느낌이 살아나요.)"
+      },
+      "meaning": {
+        "en": "Asking for something within arm's reach",
+        "ja": "うん、はいどうぞ！",
+        "ne": "अँ, ल लिनुस्!",
+        "zh": "好呀，给你！",
+        "ko": "네, 여기 있어요!"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 17,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-5",
+      "en": "Would you mind taking a quick photo of us?",
+      "spokenText": "Would you mind taking a quick photo of us?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course! Happy to.",
+        "spokenText": "Of course! Happy to."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "contextCue": {
+        "en": "Asking a passerby for a quick favor - \"Would you mind + -ing\" with \"quick\" makes small favors easy for strangers to say yes to.",
+        "ja": "通りかかった人に小さなお願いをする（\"Would you mind 〜ing\" に \"quick\" を組み合わせると、初対面の人でも快く引き受けやすい柔らかい表現になります。）",
+        "ne": "बाटो हिँड्ने मान्छेसँग सानो सहयोग माग्दा (\"Would you mind\" सँग \"quick\" थप्दा अपरिचित व्यक्तिले पनि खुसीसाथ मान्ने नरम अनुरोध बन्छ।)",
+        "zh": "请路人顺手帮个小忙（“Would you mind + -ing”搭配“quick”，语气客气又显耗时极短，路人都会乐意帮忙。）",
+        "ko": "지나가는 사람에게 가벼운 부탁하기 (\"Would you mind -ing\"에 \"quick\"을 넣으면 낯선 사람도 기꺼이 들어줄 만큼 부드럽고 가벼운 부탁이 돼요.)"
+      },
+      "meaning": {
+        "en": "Asking a passerby for a quick favor",
+        "ja": "よかったら私たちの写真を1枚撮ってもらえませんか？",
+        "ne": "हाम्रो एउटा फोटो खिचिदिनुहुन्छ कि?",
+        "zh": "方便帮我们快速拍张照吗？",
+        "ko": "혹시 저희 사진 한 장만 찍어 주실 수 있을까요?"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 18,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l5-st-p3",
+      "en": "Of course! Happy to.",
+      "spokenText": "Of course! Happy to.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Would you mind taking a quick photo of us?\" (\"Would you mind + -ing\" with \"quick\" makes small favors easy for strangers to say yes to.)",
+        "ja": "「Would you mind taking a quick photo of us?」と言われたときの返事（\"Would you mind 〜ing\" に \"quick\" を組み合わせると、初対面の人でも快く引き受けやすい柔らかい表現になります。）",
+        "ne": "\"Would you mind taking a quick photo of us?\" भन्दा फर्काउने जवाफ (\"Would you mind\" सँग \"quick\" थप्दा अपरिचित व्यक्तिले पनि खुसीसाथ मान्ने नरम अनुरोध बन्छ।)",
+        "zh": "当对方说“Would you mind taking a quick photo of us?”时的回应（“Would you mind + -ing”搭配“quick”，语气客气又显耗时极短，路人都会乐意帮忙。）",
+        "ko": "\"Would you mind taking a quick photo of us?\"라고 말을 걸어왔을 때의 대답 (\"Would you mind -ing\"에 \"quick\"을 넣으면 낯선 사람도 기꺼이 들어줄 만큼 부드럽고 가벼운 부탁이 돼요.)"
+      },
+      "meaning": {
+        "en": "Asking a passerby for a quick favor",
+        "ja": "もちろんです！喜んで。",
+        "ne": "भइहाल्छ नि! खुसीसाथ गरिदिन्छु।",
+        "zh": "当然！很乐意帮忙。",
+        "ko": "물론이죠! 기꺼이 찍어 드릴게요."
+      },
+      "scene": "favor-empty-chair",
+      "seed": 19,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l5-st-p4",
+      "en": "Yeah, sure! Let's get a good one.",
+      "spokenText": "Yeah, sure! Let's get a good one.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Would you mind taking a quick photo of us?\" (\"Would you mind + -ing\" with \"quick\" makes small favors easy for strangers to say yes to.)",
+        "ja": "「Would you mind taking a quick photo of us?」と言われたときの返事（\"Would you mind 〜ing\" に \"quick\" を組み合わせると、初対面の人でも快く引き受けやすい柔らかい表現になります。）",
+        "ne": "\"Would you mind taking a quick photo of us?\" भन्दा फर्काउने जवाफ (\"Would you mind\" सँग \"quick\" थप्दा अपरिचित व्यक्तिले पनि खुसीसाथ मान्ने नरम अनुरोध बन्छ।)",
+        "zh": "当对方说“Would you mind taking a quick photo of us?”时的回应（“Would you mind + -ing”搭配“quick”，语气客气又显耗时极短，路人都会乐意帮忙。）",
+        "ko": "\"Would you mind taking a quick photo of us?\"라고 말을 걸어왔을 때의 대답 (\"Would you mind -ing\"에 \"quick\"을 넣으면 낯선 사람도 기꺼이 들어줄 만큼 부드럽고 가벼운 부탁이 돼요.)"
+      },
+      "meaning": {
+        "en": "Asking a passerby for a quick favor",
+        "ja": "いいですよ！きれいに撮りましょうね。",
+        "ne": "अँ, भइहाल्छ नि! राम्रो फोटो खिचौँ है।",
+        "zh": "好呀！咱们拍张好看的。",
+        "ko": "네, 그럼요! 잘 나오게 찍어 드릴게요."
+      },
+      "scene": "favor-empty-chair",
+      "seed": 20,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l5-st-17",
+      "en": "Could you watch my bag for literally one minute?",
+      "spokenText": "Could you watch my bag for literally one minute?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, for sure! Take your time.",
+        "spokenText": "Yeah, for sure! Take your time."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "contextCue": {
+        "en": "Asking someone nearby to watch your bag briefly - Adding \"Take your time\" right after yes puts the other person at ease so they don't rush back.",
+        "ja": "少し席を外す間だけ荷物を見ていてもらう（OKのあとに \"Take your time.\" を添えると、相手が慌てずに用事を済ませられます。）",
+        "ne": "एकैछिन उठ्दा नजिकैको मान्छेलाई झोला हेरिदिन भन्दा (सहमतिपछि \"Take your time\" थप्दा अर्को व्यक्ति नहतारिकन ढुक्क भएर फर्किन पाउँछ।)",
+        "zh": "暂时离开一分钟请邻座帮忙照看包（答应后加上一句“Take your time.”能让对方彻底安心，不用急匆匆赶回来。）",
+        "ko": "잠깐 자리 비울 때 가방 좀 봐 달라고 부탁하기 (승낙한 뒤 \"Take your time.\"을 덧붙이면 상대가 조급해하지 않고 편히 다녀올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking someone nearby to watch your bag briefly",
+        "ja": "ほんの1分だけ、バッグを見ていてもらえますか？",
+        "ne": "एक मिनेटका लागि मात्र मेरो झोला हेरिदिन सक्नुहुन्छ कि?",
+        "zh": "能帮我看一下包吗？就一分钟马上回来。",
+        "ko": "딱 1분만 제 가방 좀 봐 주실 수 있을까요?"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 21,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l5-st-p5",
+      "en": "Mind keeping an eye on my stuff for a sec?",
+      "spokenText": "Mind keeping an eye on my stuff for a sec?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, for sure! Take your time.",
+        "spokenText": "Yeah, for sure! Take your time."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "contextCue": {
+        "en": "Asking someone nearby to watch your bag briefly - Adding \"Take your time\" right after yes puts the other person at ease so they don't rush back.",
+        "ja": "少し席を外す間だけ荷物を見ていてもらう（OKのあとに \"Take your time.\" を添えると、相手が慌てずに用事を済ませられます。）",
+        "ne": "एकैछिन उठ्दा नजिकैको मान्छेलाई झोला हेरिदिन भन्दा (सहमतिपछि \"Take your time\" थप्दा अर्को व्यक्ति नहतारिकन ढुक्क भएर फर्किन पाउँछ।)",
+        "zh": "暂时离开一分钟请邻座帮忙照看包（答应后加上一句“Take your time.”能让对方彻底安心，不用急匆匆赶回来。）",
+        "ko": "잠깐 자리 비울 때 가방 좀 봐 달라고 부탁하기 (승낙한 뒤 \"Take your time.\"을 덧붙이면 상대가 조급해하지 않고 편히 다녀올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking someone nearby to watch your bag briefly",
+        "ja": "ちょっとだけ荷物に目を配っておいてもらえますか？",
+        "ne": "एकैछिन मेरो सामानमा नजर राखिदिनुहुन्छ?",
+        "zh": "介意帮我稍微看一秒东西吗？",
+        "ko": "잠깐만 제 짐 좀 지켜봐 주실래요?"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 22,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-18",
+      "en": "Yeah, for sure! Take your time.",
+      "spokenText": "Yeah, for sure! Take your time.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could you watch my bag for literally one minute?\" (Adding \"Take your time\" right after yes puts the other person at ease so they don't rush back.)",
+        "ja": "「Could you watch my bag for literally one minute?」と言われたときの返事（OKのあとに \"Take your time.\" を添えると、相手が慌てずに用事を済ませられます。）",
+        "ne": "\"Could you watch my bag for literally one minute?\" भन्दा फर्काउने जवाफ (सहमतिपछि \"Take your time\" थप्दा अर्को व्यक्ति नहतारिकन ढुक्क भएर फर्किन पाउँछ।)",
+        "zh": "当对方说“Could you watch my bag for literally one minute?”时的回应（答应后加上一句“Take your time.”能让对方彻底安心，不用急匆匆赶回来。）",
+        "ko": "\"Could you watch my bag for literally one minute?\"라고 말을 걸어왔을 때의 대답 (승낙한 뒤 \"Take your time.\"을 덧붙이면 상대가 조급해하지 않고 편히 다녀올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking someone nearby to watch your bag briefly",
+        "ja": "うん、もちろん！ゆっくり行っておいで。",
+        "ne": "अँ, भइहाल्छ नि! नहतारिकन आउनुस्।",
+        "zh": "没问题，包在我身上！你慢慢来不急。",
+        "ko": "네, 물론이죠! 천천히 다녀오세요."
+      },
+      "scene": "favor-empty-chair",
+      "seed": 23,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-p6",
+      "en": "No problem, I've got it!",
+      "spokenText": "No problem, I've got it!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could you watch my bag for literally one minute?\" (Adding \"Take your time\" right after yes puts the other person at ease so they don't rush back.)",
+        "ja": "「Could you watch my bag for literally one minute?」と言われたときの返事（OKのあとに \"Take your time.\" を添えると、相手が慌てずに用事を済ませられます。）",
+        "ne": "\"Could you watch my bag for literally one minute?\" भन्दा फर्काउने जवाफ (सहमतिपछि \"Take your time\" थप्दा अर्को व्यक्ति नहतारिकन ढुक्क भएर फर्किन पाउँछ।)",
+        "zh": "当对方说“Could you watch my bag for literally one minute?”时的回应（答应后加上一句“Take your time.”能让对方彻底安心，不用急匆匆赶回来。）",
+        "ko": "\"Could you watch my bag for literally one minute?\"라고 말을 걸어왔을 때의 대답 (승낙한 뒤 \"Take your time.\"을 덧붙이면 상대가 조급해하지 않고 편히 다녀올 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking someone nearby to watch your bag briefly",
+        "ja": "大丈夫ですよ、任せてください！",
+        "ne": "केही समस्या छैन, म हेर्छु नि!",
+        "zh": "没事儿，交给我看着！",
+        "ko": "괜찮아요, 제가 보고 있을게요!"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 24,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-6",
+      "en": "Need a hand?",
+      "spokenText": "Need a hand?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "That'd be awesome, thanks!",
+        "spokenText": "That'd be awesome, thanks!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "contextCue": {
+        "en": "Offering a hand with doors or heavy items & accepting warmly - Give a clear, upbeat yes when you do want help - and add \"thanks so much though!\" if your hands are fine.",
+        "ja": "ドアや荷物の手助けを申し出る・ありがたく受ける（手を借りたいときは遠慮せず明るくお礼を伝え、自分で大丈夫なときも \"thanks so much though!\" で温かく返せます。）",
+        "ne": "ढोका वा भारी सामानमा मद्दत अफर गर्दा र स्वीकार्दा (मद्दत चाहिँदा खुलेर धन्यवाद भन्नुहोस् - नचाहिँदा पनि \"thanks so much though!\" ले आत्मीयता देखाउँछ।)",
+        "zh": "主动帮拿重物或扶门，以及热情接受好意（需要帮忙时大方道谢接住好意；就算不用帮，加一句“thanks so much though!”也特别暖心。）",
+        "ko": "짐이나 문을 도와주며 자연스럽게 호의 주고받기 (도움이 필요할 땐 사양하지 말고 반갑게 고마움을 전하고, 괜찮을 때도 \"thanks so much though!\"로 따뜻하게 답하세요.)"
+      },
+      "meaning": {
+        "en": "Offering a hand with doors or heavy items & accepting warmly",
+        "ja": "手伝おうか？",
+        "ne": "सघाऊँ कि?",
+        "zh": "需要搭把手吗？",
+        "ko": "좀 도와드릴까요?"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 25,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-7",
+      "en": "Want me to get the door for you?",
+      "spokenText": "Want me to get the door for you?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "That'd be awesome, thanks!",
+        "spokenText": "That'd be awesome, thanks!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "contextCue": {
+        "en": "Offering a hand with doors or heavy items & accepting warmly - Give a clear, upbeat yes when you do want help - and add \"thanks so much though!\" if your hands are fine.",
+        "ja": "ドアや荷物の手助けを申し出る・ありがたく受ける（手を借りたいときは遠慮せず明るくお礼を伝え、自分で大丈夫なときも \"thanks so much though!\" で温かく返せます。）",
+        "ne": "ढोका वा भारी सामानमा मद्दत अफर गर्दा र स्वीकार्दा (मद्दत चाहिँदा खुलेर धन्यवाद भन्नुहोस् - नचाहिँदा पनि \"thanks so much though!\" ले आत्मीयता देखाउँछ।)",
+        "zh": "主动帮拿重物或扶门，以及热情接受好意（需要帮忙时大方道谢接住好意；就算不用帮，加一句“thanks so much though!”也特别暖心。）",
+        "ko": "짐이나 문을 도와주며 자연스럽게 호의 주고받기 (도움이 필요할 땐 사양하지 말고 반갑게 고마움을 전하고, 괜찮을 때도 \"thanks so much though!\"로 따뜻하게 답하세요.)"
+      },
+      "meaning": {
+        "en": "Offering a hand with doors or heavy items & accepting warmly",
+        "ja": "ドア開けておきましょうか？",
+        "ne": "तपाईंको लागि ढोका खोलिदिऊँ?",
+        "zh": "要我帮你扶下门吗？",
+        "ko": "문 잡아 드릴까요?"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 26,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-13",
+      "en": "That'd be awesome, thanks!",
+      "spokenText": "That'd be awesome, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Need a hand?\" (Give a clear, upbeat yes when you do want help - and add \"thanks so much though!\" if your hands are fine.)",
+        "ja": "「Need a hand?」と言われたときの返事（手を借りたいときは遠慮せず明るくお礼を伝え、自分で大丈夫なときも \"thanks so much though!\" で温かく返せます。）",
+        "ne": "\"Need a hand?\" भन्दा फर्काउने जवाफ (मद्दत चाहिँदा खुलेर धन्यवाद भन्नुहोस् - नचाहिँदा पनि \"thanks so much though!\" ले आत्मीयता देखाउँछ।)",
+        "zh": "当对方说“Need a hand?”时的回应（需要帮忙时大方道谢接住好意；就算不用帮，加一句“thanks so much though!”也特别暖心。）",
+        "ko": "\"Need a hand?\"라고 말을 걸어왔을 때의 대답 (도움이 필요할 땐 사양하지 말고 반갑게 고마움을 전하고, 괜찮을 때도 \"thanks so much though!\"로 따뜻하게 답하세요.)"
+      },
+      "meaning": {
+        "en": "Offering a hand with doors or heavy items & accepting warmly",
+        "ja": "すごく助かります、ありがとう！",
+        "ne": "त्यसो भए त गज्जब हुन्थ्यो, धन्यवाद!",
+        "zh": "那太棒了，谢谢你！",
+        "ko": "그러면 너무 좋죠, 고마워요!"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 27,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-14",
+      "en": "Yes please, thank you!",
+      "spokenText": "Yes please, thank you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Need a hand?\" (Give a clear, upbeat yes when you do want help - and add \"thanks so much though!\" if your hands are fine.)",
+        "ja": "「Need a hand?」と言われたときの返事（手を借りたいときは遠慮せず明るくお礼を伝え、自分で大丈夫なときも \"thanks so much though!\" で温かく返せます。）",
+        "ne": "\"Need a hand?\" भन्दा फर्काउने जवाफ (मद्दत चाहिँदा खुलेर धन्यवाद भन्नुहोस् - नचाहिँदा पनि \"thanks so much though!\" ले आत्मीयता देखाउँछ।)",
+        "zh": "当对方说“Need a hand?”时的回应（需要帮忙时大方道谢接住好意；就算不用帮，加一句“thanks so much though!”也特别暖心。）",
+        "ko": "\"Need a hand?\"라고 말을 걸어왔을 때의 대답 (도움이 필요할 땐 사양하지 말고 반갑게 고마움을 전하고, 괜찮을 때도 \"thanks so much though!\"로 따뜻하게 답하세요.)"
+      },
+      "meaning": {
+        "en": "Offering a hand with doors or heavy items & accepting warmly",
+        "ja": "ぜひお願いします、ありがとうございます！",
+        "ne": "हुन्छ नि प्लिज, धेरै धन्यवाद!",
+        "zh": "好的麻烦啦，谢谢你！",
+        "ko": "네 부탁드려요, 감사합니다!"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 28,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l5-st-p7",
+      "en": "I've got it, thanks so much though!",
+      "spokenText": "I've got it, thanks so much though!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Favors & Offering Help",
+        "ja": "お願いと手助け",
+        "ne": "सहयोग र अफर",
+        "zh": "求助与帮忙",
+        "ko": "부탁과 도움 건네기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Need a hand?\" (Give a clear, upbeat yes when you do want help - and add \"thanks so much though!\" if your hands are fine.)",
+        "ja": "「Need a hand?」と言われたときの返事（手を借りたいときは遠慮せず明るくお礼を伝え、自分で大丈夫なときも \"thanks so much though!\" で温かく返せます。）",
+        "ne": "\"Need a hand?\" भन्दा फर्काउने जवाफ (मद्दत चाहिँदा खुलेर धन्यवाद भन्नुहोस् - नचाहिँदा पनि \"thanks so much though!\" ले आत्मीयता देखाउँछ।)",
+        "zh": "当对方说“Need a hand?”时的回应（需要帮忙时大方道谢接住好意；就算不用帮，加一句“thanks so much though!”也特别暖心。）",
+        "ko": "\"Need a hand?\"라고 말을 걸어왔을 때의 대답 (도움이 필요할 땐 사양하지 말고 반갑게 고마움을 전하고, 괜찮을 때도 \"thanks so much though!\"로 따뜻하게 답하세요.)"
+      },
+      "meaning": {
+        "en": "Offering a hand with doors or heavy items & accepting warmly",
+        "ja": "自分で持てるよ、でも気にかけてくれてありがとう！",
+        "ne": "म आफैँ सक्छु, तर सोधिदिएकोमा धेरै धन्यवाद!",
+        "zh": "我拿得动，不过还是太谢谢你啦！",
+        "ko": "저 혼자 들 수 있어요, 그래도 신경 써 주셔서 감사해요!"
+      },
+      "scene": "favor-empty-chair",
+      "seed": 29,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l5-q1",
+      "prompt": {
+        "en": "At a communal bakery table, someone points to the empty chair next to you and asks, \"Do you mind if I sit here?\" The chair is free. What should you say?",
+        "ja": "パン屋さんの共有テーブルで、隣の空席を指して「Do you mind if I sit here?」と聞かれました。席は空いています。どう返しますか？",
+        "ne": "बेकरीको साझा टेबलमा कसैले खाली कुर्सी देखाउँदै \"Do you mind if I sit here?\" सोध्छ। कुर्सी खाली छ भने के भन्नुहुन्छ?",
+        "zh": "在面包店的大长桌旁，有人指着你身边的空椅子问：“Do you mind if I sit here?” 椅子没人坐，你该怎么答？",
+        "ko": "베이커리의 공용 테이블에서 누군가 옆 빈 의자를 가리키며 \"Do you mind if I sit here?\"라고 물어요. 자리가 비어 있을 때 뭐라고 답할까요?"
+      },
+      "options": [
+        "Not at all, go for it!",
+        "Yes, I mind very much.",
+        "Need a hand?",
+        "Sorry, I'm actually about to head out."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Since \"Do you mind...?\" asks if it bothers you, \"Not at all, go for it!\" warmly gives permission.",
+        "ja": "「Do you mind...?（気になりますか？）」へのOKは「Not at all, go for it!（全然気になりません、どうぞ！）」がぴったりです。",
+        "ne": "\"Do you mind...?\" ले आपत्ति छ कि भनी सोध्ने हुँदा \"Not at all, go for it!\" ले न्यानो सहमति दिन्छ।",
+        "zh": "“Do you mind...?”问的是介不介意，回答“Not at all, go for it!”能热情清楚地表示同意。",
+        "ko": "\"Do you mind...?\"는 신경 쓰이는지 묻는 표현이므로 \"Not at all, go for it!\"이라고 해야 흔쾌히 승낙하는 뜻이 돼요."
+      }
+    },
+    {
+      "id": "l5-q2",
+      "prompt": {
+        "en": "You and your friend are at a scenic overlook and want to ask a passerby to take a photo of the two of you. How do you ask politely?",
+        "ja": "景色のきれいな展望スポットで、通りかかった人に友達とのツーショット写真を撮ってもらいたいです。丁寧にお願いするならどれですか？",
+        "ne": "सुन्दर दृश्य देखिने ठाउँमा बाटो हिँड्ने मान्छेलाई आफू र साथीको फोटो खिचिदिन विनम्रतापूर्वक कसरी अनुरोध गर्नुहुन्छ?",
+        "zh": "你和朋友在观景台，想请路人帮你们俩拍张照，怎么礼貌开口？",
+        "ko": "전망 좋은 곳에서 지나가는 분에게 친구와 함께 찍는 사진을 부탁하고 싶어요. 정중하게 물어보려면 뭐라고 할까요?"
+      },
+      "options": [
+        "Take a photo of us right now.",
+        "Want me to take a photo for you?",
+        "Would you mind taking a quick photo of us?",
+        "Sure thing, go for it!"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Would you mind taking a quick photo of us?\" softens the favor so strangers happily say yes.",
+        "ja": "「Would you mind taking a quick photo of us?」のように柔らかく切り出すと、初対面の人でも快く引き受けてくれます。",
+        "ne": "\"Would you mind taking a quick photo of us?\" भन्नाले अपरिचित व्यक्तिले पनि खुसीसाथ मान्ने नरम अनुरोध बन्छ।",
+        "zh": "“Would you mind taking a quick photo of us?”语气柔和礼貌，路人都会很乐意帮忙。",
+        "ko": "\"Would you mind taking a quick photo of us?\"처럼 부드럽게 부탁하면 낯선 사람도 기꺼이 들어줘요."
+      }
+    },
+    {
+      "id": "l5-q3",
+      "prompt": {
+        "en": "You are carrying two heavy packages toward the elevator when a neighbor smiles and asks, \"Need a hand with those?\" How do you accept warmly?",
+        "ja": "重い荷物を2つ抱えてエレベーターへ向かっていると、ご近所さんが「Need a hand with those?」と声をかけてくれました。温かくお願いする返事はどれですか？",
+        "ne": "दुइटा गह्रौँ पार्सल बोकेर लिफ्टतिर जाँदा छिमेकीले \"Need a hand with those?\" भन्छन्। मद्दत स्वीकार्दै के भन्नुहुन्छ?",
+        "zh": "你抱着两个沉包裹走向电梯，邻居微笑着问：“Need a hand with those?” 怎么热情接受帮助？",
+        "ko": "무거운 택배 두 개를 들고 엘리베이터로 가는데 이웃이 \"Need a hand with those?\"라고 물어요. 반갑게 도움을 받으려면 뭐라고 답할까요?"
+      },
+      "options": [
+        "Not at all, go for it!",
+        "Sorry, someone's actually sitting there.",
+        "Could you pass me that pen?",
+        "Oh, that'd be awesome, thanks!"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"Oh, that'd be awesome, thanks!\" accepts everyday help appreciatively and naturally.",
+        "ja": "手助けの申し出を受け入れるときは「Oh, that'd be awesome, thanks!」が感謝と嬉しさが伝わる自然な一言です。",
+        "ne": "कसैले सघाउन खोज्दा \"Oh, that'd be awesome, thanks!\" भन्नु कृतज्ञ र सहज सुनिन्छ।",
+        "zh": "接受别人的日常帮忙时，“Oh, that'd be awesome, thanks!”既自然又充满谢意。",
+        "ko": "도움을 건네받았을 때 \"Oh, that'd be awesome, thanks!\"라고 하면 고마움을 자연스럽고 밝게 전할 수 있어요."
+      }
+    },
+    {
+      "id": "l5-q4",
+      "prompt": {
+        "en": "Someone asks if the chair across from you is open, and your friend just went to the counter and is coming right back. How do you say no kindly?",
+        "ja": "向かいの椅子が空いているか聞かれましたが、友達がカウンターに行っているだけですぐ戻ってきます。感じよく断るならどれですか？",
+        "ne": "तपाईंको अगाडिको कुर्सी खाली छ कि भनी कसैले सोध्यो, तर तपाईंको साथी काउन्टरमा गएको छ र तुरुन्तै फर्किँदै छ। नम्र भएर कसरी मनाही गर्नुहुन्छ?",
+        "zh": "有人问你对面的椅子空不空，但你朋友只是去吧台拿东西马上回来。怎么温和婉拒？",
+        "ko": "누군가 맞은편 의자가 비었는지 묻는데, 친구가 잠깐 카운터에 간 상황이에요. 기분 상하지 않게 거절하려면 뭐라고 할까요?"
+      },
+      "options": [
+        "No. That is forbidden.",
+        "Sorry, someone's actually sitting there.",
+        "Yeah, go for it!",
+        "Want me to get the door for you?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Starting with \"Sorry\" and adding \"actually\" plus the quick reason keeps your \"no\" friendly and polite.",
+        "ja": "「Sorry」に「actually」と短い理由を添えることで、断りつつもトゲのない丁寧な印象になります。",
+        "ne": "\"Sorry\" सँगै \"actually\" र सानो कारण जोड्दा अस्वीकार गर्दा पनि बोली एकदम नरम रहन्छ।",
+        "zh": "用“Sorry”开头并加上“actually”和简短原因，能让拒绝听起来依然客气友好。",
+        "ko": "\"Sorry\"로 시작해 \"actually\"와 짧은 이유를 덧붙이면 거절도 훨씬 부드럽고 정중하게 들려요."
+      }
+    },
+    {
+      "id": "l5-q5",
+      "prompt": {
+        "en": "At an airport lounge, there is an open outlet right next to someone's bag. How do you casually check before plugging in your charger?",
+        "ja": "空港のラウンジで、隣の人のバッグのすぐ横に空いているコンセントがあります。充電器を差す前に軽く確認するならどれですか？",
+        "ne": "एयरपोर्ट लाउन्जमा अर्को व्यक्तिको झोलाको ठीक छेउमा प्लग खाली छ। चार्जर जोड्नुअघि सहज रूपमा कसरी सोध्नुहुन्छ?",
+        "zh": "在机场休息室，别人包旁边正好有个空插座。插充电器前怎么随和地问一声？",
+        "ko": "공항 라운지에서 옆 사람 가방 바로 옆에 빈 콘센트가 있어요. 충전기를 꽂기 전에 가볍게 양해를 구하려면 뭐라고 할까요?"
+      },
+      "options": [
+        "Is it cool if I plug my charger in here?",
+        "Could you watch my charger for one hour?",
+        "Sure thing!",
+        "Plug my charger in now."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Is it cool if I plug my charger in here?\" is relaxed, polite, and easy for the person nearby to answer.",
+        "ja": "「Is it cool if I plug my charger in here?」は気取らず丁寧で、相手も「Yeah, go for it!」と返しやすい表現です。",
+        "ne": "\"Is it cool if I plug my charger in here?\" सहज र शिष्ट सुनिन्छ, जसले गर्दा छेउको मान्छेलाई जवाफ दिन सजिलो हुन्छ।",
+        "zh": "“Is it cool if I plug my charger in here?”既礼貌又放松，旁人很容易爽快答应。",
+        "ko": "\"Is it cool if I plug my charger in here?\"는 편안하면서도 예의 바른 표현이라 상대도 흔쾌히 답하기 좋아요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 4,
+    "title": "Catching Missed Words & Clarifying Meaning",
+    "localizedTitle": {
+      "en": "Catching Missed Words & Clarifying Meaning",
+      "ja": "聞き逃しのフォローと意味の確認",
+      "ne": "नबुझेको शब्द सोध्ने र अर्थ स्पष्ट पार्ने",
+      "zh": "没听清时的追问与确认意思",
+      "ko": "놓친 말 다시 묻기와 뜻 확인하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 6,
+    "title": "Likes, Gentle Dislikes & Choosing Options",
+    "localizedTitle": {
+      "en": "Likes, Gentle Dislikes & Choosing Options",
+      "ja": "好きなこと・やんわり伝える苦手・選択肢の選び方",
+      "ne": "मन पर्ने कुरा, नरम अस्वीकृति र विकल्प छनोट",
+      "zh": "表达喜欢、委婉说不喜欢与做选择",
+      "ko": "호감 표현, 부드러운 비호감과 선택하기"
+    }
+  }
+}

@@ -1,0 +1,2917 @@
+{
+  "lessonNumber": 82,
+  "slug": "exams-grades-and-growing-from-feedback",
+  "title": "Exams, Grades & Growing from Feedback",
+  "localizedTitle": {
+    "en": "Exams, Grades & Growing from Feedback",
+    "ja": "試験当日のルール・成績確認・フィードバックの活かし方",
+    "ne": "परीक्षा, नतिजा र फिडब्याकबाट सुधार गर्ने तरिका",
+    "zh": "考场规则、成绩沟通与善用反馈",
+    "ko": "시험장 규칙, 성적 확인과 피드백으로 성장하기"
+  },
+  "unitRoman": "III",
+  "unitTitle": "Learning & Work",
+  "localizedUnitTitle": {
+    "en": "Learning & Work",
+    "ja": "学びの場と職場のコミュニケーション",
+    "ne": "अध्ययन र कार्यस्थलको संवाद",
+    "zh": "校园学习与职场沟通",
+    "ko": "캠퍼스 생활과 직장 커뮤니케이션"
+  },
+  "subunitLetter": "A",
+  "subunitTitle": "College, Courses & Campus Life",
+  "localizedSubunitTitle": {
+    "en": "College, Courses & Campus Life",
+    "ja": "大学の履修・授業発言・グループ課題・研究室訪問",
+    "ne": "कलेज, कक्षामा सहभागिता, समूह परियोजना र अफिस आवर",
+    "zh": "大学选课、课堂发言、小组作业与教授答疑",
+    "ko": "대학 수강신청 · 세미나 발언 · 팀플 · 오피스아워"
+  },
+  "goal": {
+    "en": "Handle brisk exam-room instructions calmly, discuss disappointing grades constructively, and tap into campus tutoring support.",
+    "ja": "試験会場での手短な指示に落ち着いて対応し、思うようにいかなかった成績についても前向きに相談し、学内の学習サポートを活用できるようになります。",
+    "ne": "परीक्षा हलका छरिता निर्देशनहरू शान्त भएर पालना गर्न, कम नम्बर आउँदा सकारात्मक ढंगले छलफल गर्न र क्याम्पसका सिकाइ सेवाहरू प्रयोग गर्न सिक्नुहोस्।",
+    "zh": "从容应对考场上的简短指令，建设性地沟通不理想的成绩，并善用校园写作与辅导资源。",
+    "ko": "시험장의 간결한 안내에 침착하게 대응하고, 아쉬운 성적도 발전적으로 상담하며, 교내 첨삭·튜터링 지원을 적극 활용해 봐요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Exam rooms run on brisk, strict instructions, and getting a lower grade than you hoped can trigger an urge to argue or shut down. Staying calm at turn-in and asking forward-looking feedback questions turns tough critiques into higher scores next time.",
+        "ja": "試験会場では監督者から簡潔で厳格な指示が飛び、また期待より低い成績が返ってくるとつい反論したくなったり落ち込んで黙り込んだりしがちです。提出時も落ち着いて確認し、次にどう伸ばせるかという前向きな質問に変えることで、厳しい講評が次回のスコアアップにつながります。",
+        "ne": "परीक्षा कोठामा छिटो र कडा निर्देशनहरू दिइन्छन्, र सोचेभन्दा कम ग्रेड आउँदा बहस गर्ने वा चुप लाग्ने मन हुन सक्छ। उत्तरपुस्तिका बुझाउँदा शान्त रहने र अब अर्कोपटक कसरी राम्रो गर्ने भनी सकारात्मक प्रश्न सोध्नाले कडा टिप्पणी पनि अर्को परीक्षाको उच्च अंकमा बदलिन्छ।",
+        "zh": "考场里的指令通常简短严格，而拿到低于预期的分数时，人很容易想争辩或干脆沉默。交卷时保持从容，复盘成绩时多问面向下一次改进的问题，就能把严格点评变成提分利器。",
+        "ko": "시험장에서는 감독관의 빠르고 엄격한 안내가 이어지고, 기대보다 낮은 성적을 받으면 따지고 싶거나 입을 닫게 되기 쉬워요. 답안지를 낼 때 침착하게 확인하고 다음 과제에서는 어떻게 보완할지 미래지향적으로 질문하면 날카로운 피드백이 다음 성적 향상으로 이어집니다."
+      }
+    ],
+    "scene": "classroom-campus",
+    "sceneFraming": "spot",
+    "seed": 82
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Exam Formats & Grading Words",
+        "ja": "試験形式＆成績・評価ワード",
+        "ne": "परीक्षाका स्वरूप र ग्रेड शब्दहरू",
+        "zh": "考试形式与评分术语",
+        "ko": "시험 형식 · 성적 평가 단어"
+      },
+      "shortTitle": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "lead": {
+        "en": "Scan exam supply terms and grading vocabulary before stepping into the test hall or reviewing a score.",
+        "ja": "試験会場に入る前や成績の相談に行く前に、試験形式・提出用紙・成績評価の定番ワードを押さえましょう。",
+        "ne": "परीक्षा हलमा पस्नुअघि वा नतिजा सोध्नुअघि परीक्षाका सामग्री र ग्रेडका मुख्य शब्दहरू छिट्टै चिनौँ।",
+        "zh": "走进考场或去找老师复盘分数前，先快速过一遍考试用具和评分规则核心词。",
+        "ko": "시험장에 들어가거나 성적을 상담하기 전에 시험 준비물과 평가 관련 핵심 단어를 먼저 확인해 보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "classroom-campus",
+      "phraseSceneCaption": {
+        "en": "Common exam-hall supplies, grading systems, and feedback terms you hear across midterms and finals.",
+        "ja": "中間・期末試験の会場や成績返却のやり取りで必ず出てくる、試験形式と評価ルールの基本ワードです。",
+        "ne": "मिडटर्म र फाइनल परीक्षाको हलमा अनि नतिजा बुझ्दा सधैं प्रयोग हुने परीक्षा र ग्रेडसम्बन्धी मुख्य शब्दहरू।",
+        "zh": "期中期末考场以及复盘分数时最常遇到的考试形式、试卷用品和评分术语。",
+        "ko": "중간·기말고사 시험장과 성적 상담에서 꼭 쓰이는 시험 형식 및 평가 핵심 단어예요."
+      },
+      "phraseSeed": 821,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l82-vocab-prep",
+          "title": {
+            "en": "Exam Formats & Grading Words",
+            "ja": "試験形式＆成績・評価ワード",
+            "ne": "परीक्षाका स्वरूप र ग्रेड शब्दहरू",
+            "zh": "考试形式与评分术语",
+            "ko": "시험 형식 · 성적 평가 단어"
+          },
+          "topicSlug": "campus-work",
+          "groups": [
+            {
+              "id": "l82-vp-g1",
+              "title": {
+                "en": "Exam Formats",
+                "ja": "試験の種類・形式・用具",
+                "ne": "परीक्षाका स्वरूप र सामग्री",
+                "zh": "考试形式与用具",
+                "ko": "시험 형식 · 준비물"
+              },
+              "items": [
+                {
+                  "id": "l82-vp-1",
+                  "en": "midterm",
+                  "spokenText": "midterm",
+                  "shortGloss": {
+                    "ja": "中間試験",
+                    "ne": "मध्यावधि परीक्षा",
+                    "zh": "期中考试",
+                    "ko": "중간고사"
+                  },
+                  "meaning": {
+                    "en": "a major exam given roughly halfway through a semester or quarter",
+                    "ja": "学期の中盤ごろに行われる大きな試験",
+                    "ne": "सेमेस्टरको बीचतिर लिइने मुख्य मध्यावधि परीक्षा",
+                    "zh": "学期中段进行的主要考试",
+                    "ko": "학기 중간 무렵에 보는 주요 시험"
+                  },
+                  "example": "Is the midterm cumulative, or just chapters one through five?",
+                  "exampleSpokenText": "Is the midterm cumulative, or just chapters one through five?",
+                  "exampleUnderline": "midterm"
+                },
+                {
+                  "id": "l82-vp-2",
+                  "en": "final",
+                  "spokenText": "final",
+                  "shortGloss": {
+                    "ja": "期末試験",
+                    "ne": "अन्तिम परीक्षा",
+                    "zh": "期末考试",
+                    "ko": "기말고사"
+                  },
+                  "meaning": {
+                    "en": "the end-of-term exam taken during finals week, often covering the whole course",
+                    "ja": "学期末の試験期間に行われるまとめの最終試験",
+                    "ne": "सेमेस्टरको अन्त्यमा पूरै कोर्स समेटेर लिइने अन्तिम परीक्षा",
+                    "zh": "学期末考试周进行的结课大考",
+                    "ko": "학기 말 시험 기간에 치르는 최종 시험"
+                  },
+                  "example": "Our final is next Thursday morning in the main hall.",
+                  "exampleSpokenText": "Our final is next Thursday morning in the main hall.",
+                  "exampleUnderline": "final"
+                },
+                {
+                  "id": "l82-vp-3",
+                  "en": "Scantron",
+                  "spokenText": "Scantron",
+                  "shortGloss": {
+                    "ja": "マークシート",
+                    "ne": "ओएमआर सिट",
+                    "zh": "机读答题卡",
+                    "ko": "OMR 마킹지"
+                  },
+                  "meaning": {
+                    "en": "a bubble sheet filled in with a pencil for machine-graded multiple-choice exams",
+                    "ja": "選択式の試験で鉛筆を使って丸を塗りつぶすマークシート用紙",
+                    "ne": "बहुवैकल्पिक परीक्षामा पेन्सिलले गोलो भरेर मेसिनले जाँच्ने उत्तरपाना",
+                    "zh": "选择题考试中用铅笔涂卡、由机器扫描评分的机读答题卡",
+                    "ko": "객관식 시험에서 연필로 동그라미를 칠해 기계로 채점하는 OMR 답안지"
+                  },
+                  "example": "Make sure your name is bubbled in on your Scantron.",
+                  "exampleSpokenText": "Make sure your name is bubbled in on your Scantron.",
+                  "exampleUnderline": "Scantron"
+                },
+                {
+                  "id": "l82-vp-4",
+                  "en": "blue book",
+                  "spokenText": "blue book",
+                  "shortGloss": {
+                    "ja": "論述用冊子",
+                    "ne": "लिखित उत्तरपुस्तिका",
+                    "zh": "论述答题册",
+                    "ko": "서술형 답안지"
+                  },
+                  "meaning": {
+                    "en": "a thin lined booklet sold at campus bookstores for handwritten essay exams",
+                    "ja": "大学の売店などで購入する、手書きの論述試験用ノート冊子",
+                    "ne": "विश्वविद्यालयको किताब पसलमा पाइने हातले निबन्ध वा लामो उत्तर लेख्ने पातलो पुस्तिका",
+                    "zh": "校园书店出售的薄本横线纸册子，专用于手写论述题考试",
+                    "ko": "대학 서점에서 파는 서술형·논술형 시험용 얇은 줄노트 답안 책자"
+                  },
+                  "example": "Grab two blue books from the bookstore before finals.",
+                  "exampleSpokenText": "Grab two blue books from the bookstore before finals.",
+                  "exampleUnderline": "blue books"
+                },
+                {
+                  "id": "l82-vc-3",
+                  "en": "proctor",
+                  "spokenText": "proctor",
+                  "shortGloss": {
+                    "ja": "試験監督",
+                    "ne": "निरीक्षक",
+                    "zh": "监考老师",
+                    "ko": "시험 감독관"
+                  },
+                  "meaning": {
+                    "en": "the instructor or staff member supervising the exam room",
+                    "ja": "試験会場で進行・監督や追加用紙の配布を行う教員・スタッフ",
+                    "ne": "परीक्षा कोठामा निगरानी र नियम पालना गराउने शिक्षक वा कर्मचारी",
+                    "zh": "在考场内监督秩序并分发备用答题册的监考人员",
+                    "ko": "시험장에서 감독과 진행, 추가 답안지 배부를 맡는 감독관"
+                  },
+                  "example": "Raise your hand if you need extra paper from the proctor.",
+                  "exampleSpokenText": "Raise your hand if you need extra paper from the proctor.",
+                  "exampleUnderline": "proctor"
+                },
+                {
+                  "id": "l82-vp-6",
+                  "en": "open-book",
+                  "spokenText": "open book",
+                  "shortGloss": {
+                    "ja": "持ち込み可",
+                    "ne": "पुस्तक खुला",
+                    "zh": "开卷考试",
+                    "ko": "오픈북"
+                  },
+                  "meaning": {
+                    "en": "an exam format where textbooks or class notes are officially permitted",
+                    "ja": "教科書や授業ノートを見ながら受験できる試験形式",
+                    "ne": "परीक्षा हलभित्र पाठ्यपुस्तक वा कक्षाको नोट हेर्न आधिकारिक अनुमति भएको परीक्षा",
+                    "zh": "考试时正式允许翻阅教材或课堂笔记的开卷形式",
+                    "ko": "시험 중 교재나 필기 노트를 참고하는 것이 공식 허용되는 방식"
+                  },
+                  "example": "The midterm is open-book, so bring your annotated textbook.",
+                  "exampleSpokenText": "The midterm is open-book, so bring your annotated textbook.",
+                  "exampleUnderline": "open-book"
+                }
+              ]
+            },
+            {
+              "id": "l82-vp-g2",
+              "title": {
+                "en": "Grades & Feedback",
+                "ja": "成績評価とフィードバック",
+                "ne": "ग्रेड र फिडब्याक",
+                "zh": "评分标准与成绩反馈",
+                "ko": "성적 · 피드백"
+              },
+              "items": [
+                {
+                  "id": "l82-vp-7",
+                  "en": "curve",
+                  "spokenText": "curve",
+                  "shortGloss": {
+                    "ja": "成績の底上げ調整",
+                    "ne": "ग्रेड समायोजन",
+                    "zh": "调分曲线",
+                    "ko": "상대평가·점수 보정"
+                  },
+                  "meaning": {
+                    "en": "adjusting exam scores upward based on the overall class score distribution",
+                    "ja": "クラス全体の平均点や分布に応じて試験の点数を底上げ調整すること",
+                    "ne": "पूरा कक्षाको औसत अंकअनुसार परीक्षाको नतिजा माथि सारेर समायोजन गर्नु",
+                    "zh": "根据全班分数分布情况对考试成绩进行向上调分",
+                    "ko": "반 전체 평균이나 분포를 기준으로 시험 점수를 올려 보정하는 것"
+                  },
+                  "example": "The average was 64, so the professor will curve the exam.",
+                  "exampleSpokenText": "The average was sixty-four, so the professor will curve the exam.",
+                  "exampleUnderline": "curve"
+                },
+                {
+                  "id": "l82-vp-8",
+                  "en": "rubric",
+                  "spokenText": "rubric",
+                  "shortGloss": {
+                    "ja": "採点基準表",
+                    "ne": "मूल्याङ्कन मापदण्ड",
+                    "zh": "评分细则",
+                    "ko": "채점 기준표"
+                  },
+                  "meaning": {
+                    "en": "the point breakdown showing exactly how an essay or project is graded",
+                    "ja": "レポートや課題のどこに何点が配点されているかを示す採点基準表",
+                    "ne": "असाइनमेन्ट वा एस्सेको कुन भागमा कति अंक दिइन्छ भनी देखाइएको मापदण्ड तालिका",
+                    "zh": "明确列出论文或项目各部分得分细项的评分标准表",
+                    "ko": "에세이나 과제의 어느 항목에 몇 점이 배정되는지 알려 주는 채점 기준표"
+                  },
+                  "example": "Check the rubric before you submit so you don't miss easy points.",
+                  "exampleSpokenText": "Check the rubric before you submit so you don't miss easy points.",
+                  "exampleUnderline": "rubric"
+                },
+                {
+                  "id": "l82-vp-9",
+                  "en": "extra credit",
+                  "spokenText": "extra credit",
+                  "shortGloss": {
+                    "ja": "加点課題",
+                    "ne": "थप अंक",
+                    "zh": "额外加分",
+                    "ko": "추가 학점 과제"
+                  },
+                  "meaning": {
+                    "en": "optional bonus work you can complete to boost your course grade",
+                    "ja": "本試験の点数に上乗せして成績を上げられる任意のボーナス課題",
+                    "ne": "नियमित अंकमा थप गरी समग्र ग्रेड बढाउन सकिने ऐच्छिक अतिरिक्त काम",
+                    "zh": "可以自愿完成以拉高课程总成绩的额外加分任务",
+                    "ko": "정규 점수 외에 성적을 올리기 위해 선택적으로 수행하는 보너스 과제"
+                  },
+                  "example": "Are there any extra credit options before the final?",
+                  "exampleSpokenText": "Are there any extra credit options before the final?",
+                  "exampleUnderline": "extra credit"
+                },
+                {
+                  "id": "l82-vp-10",
+                  "en": "regrade",
+                  "spokenText": "regrade",
+                  "shortGloss": {
+                    "ja": "再採点申請",
+                    "ne": "पुनः जाँच",
+                    "zh": "复核改分",
+                    "ko": "재채점 요청"
+                  },
+                  "meaning": {
+                    "en": "asking an instructor or TA to double-check a score for a grading error",
+                    "ja": "合計ミスや見落としがあったときに教員やTAへ再採点をお願いすること",
+                    "ne": "नम्बर जोडाइ वा जाँचमा गल्ती देखिएमा पुनः परीक्षण गरिदिन गरिने अनुरोध",
+                    "zh": "发现算分误差或漏批时申请老师或助教重新核查分数",
+                    "ko": "채점 착오나 합산 실수가 보일 때 교수님이나 조교에게 다시 봐달라고 요청하는 것"
+                  },
+                  "example": "You can submit a regrade request if they miscounted your points.",
+                  "exampleSpokenText": "You can submit a regrade request if they miscounted your points.",
+                  "exampleUnderline": "regrade"
+                },
+                {
+                  "id": "l82-vp-11",
+                  "en": "office hours review",
+                  "spokenText": "office hours review",
+                  "shortGloss": {
+                    "ja": "面談での答案見直し",
+                    "ne": "अफिस आवर्स समीक्षा",
+                    "zh": "答疑复盘试卷",
+                    "ko": "오피스 아워 복기"
+                  },
+                  "meaning": {
+                    "en": "going over a graded exam or paper one-on-one with your professor or TA",
+                    "ja": "返却された試験やレポートを、オフィスアワーで教授やTAと一緒に1対1で見直すこと",
+                    "ne": "जाँचिएको परीक्षा वा पेपर प्रोफेसर वा टीएसँग अफिस आवर्समा सँगै बसेर समीक्षा गर्नु",
+                    "zh": "利用办公答疑时间和教授或助教一对一复盘已批改的试卷或论文",
+                    "ko": "채점된 시험지나 레포트를 오피스 아워에 교수님·조교와 함께 다시 짚어 보는 것"
+                  },
+                  "example": "Stop by for an office hours review to see what you missed on question four.",
+                  "exampleSpokenText": "Stop by for an office hours review to see what you missed on question four.",
+                  "exampleUnderline": "office hours review"
+                },
+                {
+                  "id": "l82-vp-12",
+                  "en": "pass/fail",
+                  "spokenText": "pass fail",
+                  "shortGloss": {
+                    "ja": "合否評価",
+                    "ne": "उत्तीर्ण/अनुत्तीर्ण",
+                    "zh": "及格/不及格制",
+                    "ko": "패스/논패스"
+                  },
+                  "meaning": {
+                    "en": "a grading option where you earn credit without a letter grade affecting your GPA",
+                    "ja": "A〜Fの成績ではなく合格・不合格だけで単位を取得し、GPAに影響しない履修方式",
+                    "ne": "A-F ग्रेडको सट्टा पास वा फेल मात्र देखिने र जीपीएमा असर नपर्ने मूल्याङ्कन विकल्प",
+                    "zh": "只记录通过与否而不给字母等级、不计入 GPA 绩点的选课评分方式",
+                    "ko": "등급 대신 통과 여부로만 평가되어 GPA 평점에 반영되지 않는 수강 방식"
+                  },
+                  "usageNote": {
+                    "en": "People say \"pass fail\" aloud without pronouncing the slash. Some campuses also call this option Credit/No Credit.",
+                    "ja": "会話ではスラッシュを読まずそのまま \"pass fail\" と続けます。大学によっては Credit/No Credit とも呼ばれます。",
+                    "ne": "बोल्दा स्ल्यास नपढी सिधै \"pass fail\" भनिन्छ। कतिपय कलेजमा यसलाई Credit/No Credit पनि भनिन्छ।",
+                    "zh": "口语中直接连读成 \"pass fail\"，不读出斜杠。有些学校也会把这种评分方式称为 Credit/No Credit。",
+                    "ko": "말할 때는 슬래시를 읽지 않고 그대로 \"pass fail\"이라고 이어 발음해요. 학교에 따라 Credit/No Credit이라고 부르기도 해요."
+                  },
+                  "example": "I'm taking this elective pass/fail so I can focus on my major.",
+                  "exampleSpokenText": "I'm taking this elective pass fail so I can focus on my major.",
+                  "exampleUnderline": "pass/fail"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Checking Exam Rules & Handing In Your Test",
+        "ja": "試験の持ち込みルール確認と答案提出のやり取り",
+        "ne": "परीक्षाका नियम बुझ्ने र उत्तरपुस्तिका बुझाउने तरिका",
+        "zh": "确认考场规则与交卷时的轻声核对",
+        "ko": "시험 반입 규칙 확인하기와 답안지 제출하기"
+      },
+      "shortTitle": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "lead": {
+        "en": "Confirm allowed notes or cheat sheets a week before a midterm or final, whisper quick questions to a proctor, and double-check turn-in piles.",
+        "ja": "中間・期末試験の持ち込み可否や必要用紙の事前確認から、試験監督への小声の質問、提出時の置き場所確認まで落ち着いて対応しましょう。",
+        "ne": "मिडटर्म र फाइनलअघि नियम सोध्न, परीक्षा हलमा निरीक्षकसँग बिस्तारै प्रश्न राख्न र कापी बुझाउने चाङ पक्का गर्न अभ्यास गरौँ।",
+        "zh": "在期中或期末考前确认是否开卷或带速查纸，考中轻声向监考提问，并在交卷时核对放卷位置。",
+        "ko": "시험 전 오픈북 여부와 준비물을 확인하고, 시험 중 감독관 질문과 답안지 제출 위치 확인까지 차분히 익혀 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "classroom-campus",
+      "phraseSceneCaption": {
+        "en": "Whispering a quick check with the proctor at the front desk when handing in your Scantron and essay.",
+        "ja": "試験終了時、前の机で試験監督にマークシートと論述冊子の出し方を小声で確認する場面です。",
+        "ne": "परीक्षा सकिँदा अगाडिको डेस्कमा निरीक्षकसँग ओएमआर र एस्से कापी कहाँ राख्ने भनी बिस्तारै सोध्दै।",
+        "zh": "交卷时在讲台前轻声向监考老师确认答题卡与论述册分别放哪一摞。",
+        "ko": "답안지를 낼 때 앞자리 감독관에게 마킹 답안지와 서술형 답안지 놓는 곳을 조용히 확인하는 장면이에요."
+      },
+      "phraseSeed": 822,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l82-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l82-cl-1",
+              "situation": {
+                "en": "Checking allowed materials & supplies beforehand",
+                "ja": "試験に持ち込めるものや持参する用紙を事前に確かめる",
+                "ne": "परीक्षामा लान पाइने सामग्री र उत्तरपुस्तिका पहिल्यै सोध्दा",
+                "zh": "考前确认是否开卷以及需要自备哪些答题用品",
+                "ko": "시험 일주일 전 반입 자료와 준비물 미리 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "사전 질문"
+              },
+              "replyRole": {
+                "en": "Instructor replies",
+                "ja": "教員・TAの返事",
+                "ne": "शिक्षकको जवाफ",
+                "zh": "老师回应",
+                "ko": "교수·조교 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l82-st-1",
+                  "en": "Is the midterm open-book, or are we allowed a one-page cheat sheet?",
+                  "spokenText": "Is the midterm open book, or are we allowed a one page cheat sheet?",
+                  "tag": {
+                    "en": "Check format",
+                    "ja": "持ち込み確認",
+                    "ne": "नियम जाँच",
+                    "zh": "确认形式",
+                    "ko": "반입 확인"
+                  },
+                  "meaning": {
+                    "en": "Checking allowed materials & supplies beforehand",
+                    "ja": "中間試験は持ち込み可ですか？それとも1枚だけまとめシート（cheat sheet）を持ち込めますか？",
+                    "ne": "के मिडटर्म ओपन-बुक हो, कि हामीलाई एक पेजको चिट सिट लान दिइन्छ?",
+                    "zh": "期中考试是开卷，还是允许带一页单页速查纸？",
+                    "ko": "중간고사는 오픈북인가요, 아니면 한 장짜리 요약 노트만 허용되나요?"
+                  }
+                },
+                {
+                  "id": "l82-p-2",
+                  "en": "Do we bring our own blue book and Scantron for the final?",
+                  "spokenText": "Do we bring our own blue book and Scantron for the final?",
+                  "tag": {
+                    "en": "Supplies",
+                    "ja": "用具確認",
+                    "ne": "सामग्री जाँच",
+                    "zh": "自备用品",
+                    "ko": "준비물 확인"
+                  },
+                  "meaning": {
+                    "en": "Checking allowed materials & supplies beforehand",
+                    "ja": "期末試験では、論述冊子とマークシートは自分で持参しますか？",
+                    "ne": "फाइनल परीक्षाको लागि ब्लु बुक र स्क्यान्ट्रन आफैंले ल्याउनुपर्छ?",
+                    "zh": "期末考试的论述答题册和机读卡需要自己带吗？",
+                    "ko": "기말고사 때는 서술형 답안지와 OMR 카드를 개인이 챙겨 와야 하나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l82-r-1",
+                  "en": "Closed-book, yet you can bring one handwritten cheat sheet.",
+                  "spokenText": "Closed book, yet you can bring one handwritten cheat sheet.",
+                  "meaning": {
+                    "en": "Checking allowed materials & supplies beforehand",
+                    "ja": "教科書は持ち込み不可ですが、手書きのまとめシート1枚だけは持参できますよ。",
+                    "ne": "किताब त लान पाइँदैन, तर हातले लेखेको एक पेजको चिट सिट चाहिँ लान मिल्छ।",
+                    "zh": "不能翻教材，不过可以带一张手写的速查纸。",
+                    "ko": "교재 반입은 안 되지만 손으로 적은 요약 노트 한 장은 지참할 수 있어요."
+                  }
+                },
+                {
+                  "id": "l82-r-2",
+                  "en": "We provide the blue books - just bring a pencil for the Scantron.",
+                  "spokenText": "We provide the blue books, just bring a pencil for the Scantron.",
+                  "meaning": {
+                    "en": "Checking allowed materials & supplies beforehand",
+                    "ja": "論述冊子は大学側で用意するので、マークシート用の鉛筆だけ持ってきてね。",
+                    "ne": "ब्लु बुक हामी नै दिन्छौं, स्क्यान्ट्रनको लागि पेन्सिल मात्र ल्याउनुहोला।",
+                    "zh": "答题册我们统一发，你只需带支填涂机读卡的铅笔就行。",
+                    "ko": "서술형 책자는 나눠 드리니 OMR 마킹용 연필만 챙겨 오세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "In campus speech, \"cheat sheet\" refers to an instructor-approved formula or summary page, never actual cheating.",
+                "ja": "大学の英語では、教員公認の公式・要点まとめ用紙のことを普通に cheat sheet と呼びます。",
+                "ne": "कलेजमा शिक्षकले अनुमति दिएको सूत्र पानालाई सामान्य बोलीचालीमा 'cheat sheet' भनिन्छ, यो चिट चोर्ने अर्थमा होइन।",
+                "zh": "在校园口语中，cheat sheet 指老师允许带进考场的公式或重点速查纸，并不是作弊。",
+                "ko": "대학 영어에서 cheat sheet는 부정행위가 아니라 교수님이 공식 허용한 요약 노트를 뜻해요."
+              }
+            },
+            {
+              "id": "l82-cl-2",
+              "situation": {
+                "en": "Checking desk rules before the exam starts",
+                "ja": "試験開始前に机の上に出せるものを確認する",
+                "ne": "परीक्षा सुरु हुनुअघि डेस्क नियम सोध्दा",
+                "zh": "开考前向监考确认桌面物品规定",
+                "ko": "시험 시작 전 책상 위 허용 물품 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "시험 전 질문"
+              },
+              "replyRole": {
+                "en": "Proctor replies",
+                "ja": "試験監督の返事",
+                "ne": "निरीक्षकको जवाफ",
+                "zh": "监考回应",
+                "ko": "감독관 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l82-st-ex1",
+                  "en": "Do we just keep a pencil and student ID out?",
+                  "spokenText": "Do we just keep a pencil and student I D out?",
+                  "tag": {
+                    "en": "Desk items",
+                    "ja": "机上の確認",
+                    "ne": "डेस्क नियम",
+                    "zh": "桌面物品",
+                    "ko": "책상 물품"
+                  },
+                  "meaning": {
+                    "en": "Checking desk rules before the exam starts",
+                    "ja": "机の上には鉛筆と学生証だけ出しておけばいいですか？",
+                    "ne": "हामीले बाहिर पेन्सिल र विद्यार्थी परिचयपत्र मात्र राख्ने हो?",
+                    "zh": "桌面上只需要留铅笔和学生证吗？",
+                    "ko": "책상 위에는 연필이랑 학생증만 꺼내 두면 되나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l82-r-3",
+                  "en": "Yep, everything else zipped in your bag under your seat.",
+                  "spokenText": "Yep, everything else zipped in your bag under your seat.",
+                  "meaning": {
+                    "en": "Checking desk rules before the exam starts",
+                    "ja": "はい、それ以外はバッグにしまってチャックを閉め、椅子の下に置いてください。",
+                    "ne": "हो, अरू सबै सामान झोलामा हालेर चेन बन्द गरी सिटमुनि राख्नुहोस्।",
+                    "zh": "对，其他东西全放进包里拉好拉链，塞在椅子底下。",
+                    "ko": "네, 나머지는 전부 가방에 넣어 지퍼를 잠그고 의자 아래에 두시면 됩니다."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Confirming what belongs on your desk before the timer starts prevents proctors from flagging stray items later.",
+                "ja": "試験開始前に机の上に出してよい物を確認しておくと、途中で持ち物を注意される心配がなくなります。",
+                "ne": "समय सुरु हुनुअघि नै डेस्कमा राख्न मिल्ने सामान सोधेर पक्का गर्दा पछि निरीक्षकले टोकने झन्झट हुँदैन।",
+                "zh": "开考前先确认桌面允许放什么，能避免考试途中因为多放了东西被监考提醒。",
+                "ko": "시험 시작 전에 책상 위 허용 물품을 미리 확인하면 시험 중 괜한 주의를 받을 일이 없어요."
+              }
+            },
+            {
+              "id": "l82-cl-2b",
+              "situation": {
+                "en": "Whispering to clarify wording or grab an extra blue book",
+                "ja": "試験中に設問の意図や追加の論述冊子を小声で頼む",
+                "ne": "निरीक्षकसँग प्रश्नको भाषा वा थप ब्लु बुक बिस्तारै माग्दा",
+                "zh": "考试中轻声核对题意或索要加页答题册",
+                "ko": "시험 중 감독관에게 문항 확인 및 추가 답안지 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask quietly",
+                "ja": "小声で確認",
+                "ne": "बिस्तारै सोध्दा",
+                "zh": "你轻声问",
+                "ko": "조용히 묻기"
+              },
+              "replyRole": {
+                "en": "Proctor replies",
+                "ja": "試験監督の返事",
+                "ne": "निरीक्षकको जवाफ",
+                "zh": "监考回应",
+                "ko": "감독관 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l82-st-ex5",
+                  "en": "Sorry - could you clarify what question three is asking?",
+                  "spokenText": "Sorry, could you clarify what question three is asking?",
+                  "tag": {
+                    "en": "Wording check",
+                    "ja": "設問の意図",
+                    "ne": "प्रश्नको अर्थ",
+                    "zh": "核对题意",
+                    "ko": "문항 확인"
+                  },
+                  "meaning": {
+                    "en": "Whispering to clarify wording or grab an extra blue book",
+                    "ja": "すみません、問3が何を求めているのか表現を確認させていただけますか？",
+                    "ne": "माफ गर्नुस्, तेस्रो प्रश्नले के सोध्न खोजेको हो प्रस्ट पारिदिनुहुन्छ कि?",
+                    "zh": "不好意思，能请教一下第三题题干具体问的是哪方面吗？",
+                    "ko": "죄송한데 3번 문항이 무엇을 묻는 건지 표현을 확인해 주실 수 있나요?"
+                  }
+                },
+                {
+                  "id": "l82-st-ex6",
+                  "en": "Could I grab one more blue book, please?",
+                  "spokenText": "Could I grab one more blue book, please?",
+                  "tag": {
+                    "en": "Extra booklet",
+                    "ja": "追加冊子",
+                    "ne": "थप कापी",
+                    "zh": "加领答题册",
+                    "ko": "추가 답안지"
+                  },
+                  "meaning": {
+                    "en": "Whispering to clarify wording or grab an extra blue book",
+                    "ja": "論述用の冊子をもう1冊いただけますか？",
+                    "ne": "कृपया मैले अर्को एउटा ब्लु बुक पाउन सक्छु?",
+                    "zh": "请问能再给我一本论述答题册吗？",
+                    "ko": "서술형 답안지 한 권만 더 받을 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l82-r-4b",
+                  "en": "Sure, it's asking you to compare both cases, not list every step.",
+                  "spokenText": "Sure, it's asking you to compare both cases, not list every step.",
+                  "meaning": {
+                    "en": "Whispering to clarify wording or grab an extra blue book",
+                    "ja": "はい、手順を全部並べるのではなく、2つの事例を比較するよう求めていますよ。",
+                    "ne": "हुन्छ, यसले हरेक चरण लेख्न नभई दुवै केसको तुलना गर्न खोजेको हो।",
+                    "zh": "好的，这题是让你对比两个案例，不用把所有步骤都列出来。",
+                    "ko": "네, 모든 단계를 나열하는 게 아니라 두 사례를 비교하라는 뜻이에요."
+                  }
+                },
+                {
+                  "id": "l82-r-4",
+                  "en": "Sure, here's a fresh blue book - good luck!",
+                  "spokenText": "Sure, here's a fresh blue book, good luck!",
+                  "meaning": {
+                    "en": "Whispering to clarify wording or grab an extra blue book",
+                    "ja": "はいどうぞ、新しい冊子です。がんばって！",
+                    "ne": "हुन्छ, लिनुहोस् नयाँ ब्लु बुक - शुभकामना!",
+                    "zh": "好的，给您一本新的答题册 - 祝考试顺利！",
+                    "ko": "네, 여기 새 답안지 있어요. 시험 잘 보세요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Proctors can't give hints, yet they happily clarify unclear wording or typos and hand out extra blue books.",
+                "ja": "試験監督は答えのヒントは出せませんが、設問の表現の確認や追加冊子の配布にはすぐ応じてくれます。",
+                "ne": "निरीक्षकले उत्तर त बताउँदैनन् तर प्रश्नको भाषा प्रस्ट पार्न र थप ब्लु बुक दिन तुरुन्तै मद्दत गर्छन्।",
+                "zh": "监考人员不能提示答案，但很乐意说明题干要求或递来新答题册。",
+                "ko": "감독관이 힌트를 줄 순 없지만, 지시문 의미 확인이나 추가 답안지 배부는 흔쾌히 도와줘요."
+              }
+            },
+            {
+              "id": "l82-cl-3",
+              "situation": {
+                "en": "Confirming turn-in piles up front",
+                "ja": "提出時に答案や下書き用紙の置き場所をさっと確認する",
+                "ne": "कापी बुझाउँदा कुन चाङमा राख्ने भनी छिट्टै पक्का गर्दा",
+                "zh": "交卷时快速确认答题卡、答题册与草稿纸的摆放位置",
+                "ko": "앞자리에서 답안지 제출 위치 빠르게 확인하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Proctor says",
+                "ja": "試験監督の案内",
+                "ne": "निरीक्षकको सूचना",
+                "zh": "监考提醒",
+                "ko": "감독관 안내"
+              },
+              "replyRole": {
+                "en": "Your quick check",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको सोधपुछ",
+                "zh": "你快速确认",
+                "ko": "짧게 확인하기"
+              },
+              "prompts": [
+                {
+                  "id": "l82-p-6",
+                  "en": "Five minutes left - make sure your name is on your Scantron.",
+                  "spokenText": "Five minutes left, make sure your name is on your Scantron.",
+                  "meaning": {
+                    "en": "Confirming turn-in piles up front",
+                    "ja": "残り5分です。マークシートに名前が書いてあるか確認してください。",
+                    "ne": "पाँच मिनेट बाँकी छ - आफ्नो स्क्यान्ट्रनमा नाम लेखेको पक्का गर्नुहोला।",
+                    "zh": "还剩五分钟，请确认答题卡上已经写好姓名。",
+                    "ko": "5분 남았습니다. OMR 답안지에 이름이 적혀 있는지 확인하세요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l82-st-ex2",
+                  "en": "Quick check - do essays go in the left pile?",
+                  "spokenText": "Quick check, do essays go in the left pile?",
+                  "tag": {
+                    "en": "Turn-in pile",
+                    "ja": "提出の列",
+                    "ne": "बुझाउने चाङ",
+                    "zh": "放哪一摞",
+                    "ko": "제출 위치"
+                  },
+                  "meaning": {
+                    "en": "Confirming turn-in piles up front",
+                    "ja": "ちょっと確認ですが、論述の解答は左の山に出しますか？",
+                    "ne": "छोटो सोधपुछ - एस्सेको कापी देब्रेतिरको चाङमा राख्ने हो?",
+                    "zh": "快速确认一下，论述答卷是放左边这一摞吗？",
+                    "ko": "짧게 확인이요, 서술형 답안지는 왼쪽 더미에 내면 되나요?"
+                  }
+                },
+                {
+                  "id": "l82-st-2",
+                  "en": "Sorry, should I turn in the scratch paper too, or just the exam booklet?",
+                  "spokenText": "Sorry, should I turn in the scratch paper too, or just the exam booklet?",
+                  "tag": {
+                    "en": "Scratch paper",
+                    "ja": "下書き用紙",
+                    "ne": "रफ कागज",
+                    "zh": "草稿纸",
+                    "ko": "연습지 여부"
+                  },
+                  "meaning": {
+                    "en": "Confirming turn-in piles up front",
+                    "ja": "すみません、下書き用紙も一緒に出しますか？それとも解答冊子だけでいいですか？",
+                    "ne": "माफ गर्नुहोस्, रफ कागज पनि बुझाउनुपर्छ कि परीक्षाको पुस्तिका मात्र?",
+                    "zh": "不好意思，草稿纸也要一起交吗，还是只交答卷册？",
+                    "ko": "죄송한데 연습지도 같이 제출하나요, 아니면 답안지 책자만 내면 되나요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "A quick five-second check at the front desk avoids misplacing your Scantron or blue book in large lecture halls.",
+                "ja": "大教室の試験でも、提出時に5秒で確認しておけば提出ミスを防げます。",
+                "ne": "ठूलो हलमा ५ सेकेन्ड सोधेर पक्का गर्दा कापी अर्को चाङमा पर्ने गल्ती हुन पाउँदैन।",
+                "zh": "大阶梯教室考完交卷时花五秒问清，免得把答题卡和答题册放混。",
+                "ko": "대형 강의실 시험에서도 5초만 짧게 확인하면 답안지를 잘못 내는 실수를 막을 수 있어요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l82-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Midterm Hall: Wei Hands In His Exam Up Front",
+            "ja": "試験会場：ウェイが中間試験の答案を前の机へ提出する",
+            "ne": "परीक्षा हल: वेइले अगाडि गएर मिडटर्म कापी बुझाउँदा",
+            "zh": "考场讲台前：阿伟上交期中试卷",
+            "ko": "시험장 앞자리: 웨이가 중간고사 답안지 제출하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Friday morning in Lecture Hall B after studying all week with Emma. Wei finishes both the essay and multiple-choice sections of his midterm and walks up to the front desk as time winds down.",
+            "ja": "金曜の朝、エマと1週間一緒にテスト勉強をして迎えたB講義室にて。ウェイは論述と選択問題の両方を書き終え、終了間際に前の机へ提出に向かいます。",
+            "ne": "शुक्रबार बिहान, एम्मासँग हप्ताभरि सँगै पढेपछि लेक्चर हल B मा। वेइले मिडटर्मको निबन्ध र बहुवैकल्पिक दुवै खण्ड सकेर समय सकिन लाग्दा अगाडिको डेस्कमा बुझाउन जान्छन्।",
+            "zh": "周五上午在 B 阶梯教室，阿伟和艾玛一起复习了一整周。刚刚答完期中考试的论述和选择题，趁着交卷倒计时，阿伟走到讲台前准备交卷。",
+            "ko": "금요일 오전, 일주일간 에마와 함께 시험공부를 한 뒤 들어선 B 강의실. 웨이는 중간고사 서술형과 객관식 문제를 모두 마치고 마감 직전 앞자리 데스크로 걸어갑니다."
+          },
+          "turns": [
+            {
+              "id": "l82-c1-t1",
+              "who": "Proctor",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Five minutes left - make sure your name is on your Scantron.",
+              "spokenText": "Five minutes left, make sure your name is on your Scantron.",
+              "highlights": [
+                "Scantron"
+              ],
+              "meaning": {
+                "en": "Five minutes left - make sure your name is on your Scantron.",
+                "ja": "残り5分です。マークシートに名前が書いてあるか確認してください。",
+                "ne": "पाँच मिनेट बाँकी छ - आफ्नो स्क्यान्ट्रनमा नाम लेखेको पक्का गर्नुहोला।",
+                "zh": "还剩五分钟，请确认答题卡上已写好姓名。",
+                "ko": "5분 남았습니다. OMR 답안지에 이름이 적혀 있는지 확인하세요."
+              }
+            },
+            {
+              "id": "l82-c1-t2",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Quick check - do essays go in the left pile?",
+              "spokenText": "Quick check, do essays go in the left pile?",
+              "highlights": [
+                "Quick check - do essays go in the left pile?"
+              ],
+              "meaning": {
+                "en": "Quick check - do essays go in the left pile?",
+                "ja": "確認ですが、論述冊子は左の山に出せばいいですか？",
+                "ne": "छोटो सोधपुछ - एस्से चाहिँ देब्रेतिरको चाङमा राख्ने हो?",
+                "zh": "确认一下，论述题答卷放左边这一摞对吗？",
+                "ko": "짧게 확인이요, 서술형 답안지는 왼쪽에 놓으면 되나요?"
+              }
+            },
+            {
+              "id": "l82-c1-t3",
+              "who": "Proctor",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yep, essays in blue books on the left and Scantrons on the right.",
+              "spokenText": "Yep, essays in blue books on the left and Scantrons on the right.",
+              "highlights": [
+                "blue books"
+              ],
+              "meaning": {
+                "en": "Yep, essays in blue books on the left and Scantrons on the right.",
+                "ja": "はい、論述の冊子が左で、マークシートが右です。",
+                "ne": "अँ, ब्लु बुकका एस्से देब्रेपट्टि र स्क्यान्ट्रन दाहिनेपट्टि राख्नुस्।",
+                "zh": "对，写在答题册里的论述放左边，机读答题卡放右边。",
+                "ko": "네, 서술형 답안 책자는 왼쪽이고 OMR 카드는 오른쪽이에요."
+              }
+            },
+            {
+              "id": "l82-c1-t4",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Got it! Dropping my cheat sheet in the bin too.",
+              "spokenText": "Got it! Dropping my cheat sheet in the bin too.",
+              "highlights": [
+                "cheat sheet"
+              ],
+              "meaning": {
+                "en": "Got it! Dropping my cheat sheet in the bin too.",
+                "ja": "わかりました！持ち込みまとめシートも回収箱に入れておきます。",
+                "ne": "बुझेँ! मेरो चिट सिट पनि यहीँ बिनमा राखिदिन्छु है।",
+                "zh": "明白！我把单页速查纸也顺手投进回收箱里。",
+                "ko": "알겠습니다! 요약 노트도 수거함에 같이 넣고 갈게요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Reviewing Tough Grades, Rubrics & Regrades",
+        "ja": "成績の振り返り・採点基準の確認・再採点の相談",
+        "ne": "नतिजा, रुब्रिक समीक्षा र पुनः जाँचको कुराकानी",
+        "zh": "成绩复盘、核对评分标准与申请复核",
+        "ko": "성적 복기, 채점 기준표 확인과 재채점 요청하기"
+      },
+      "shortTitle": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "lead": {
+        "en": "Use rubric feedback to strengthen your next paper during an office hours review, catch scoring errors calmly for a regrade, and check curve or pass/fail options.",
+        "ja": "点数交渉ではなく講評と採点基準から次回の改善点を尋ね、集計ミスも穏やかに確認しつつカーブや合否評価制度の期限を確かめましょう。",
+        "ne": "नम्बरमा झगडा नगरी रुब्रिक र फिडब्याकबाट सुधारका उपाय बुझ्न, पुनः जाँच माग्न र कर्व वा पास/फेल विकल्प सोध्न अभ्यास गरौँ।",
+        "zh": "对照评分细则请教下篇如何提分，平和核对算分误差并申请复核，同时问清调分曲线、加分与及格制截止日。",
+        "ko": "채점 기준표와 피드백으로 다음 과제 보완법을 여쭤보고, 합산 실수 확인부터 성적 보정·패스/논패스 마감까지 확인해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Going over essay comments with your professor during an office hours review to strengthen your next draft.",
+        "ja": "オフィスアワーで教授と一緒にエッセイの講評を見直し、次回の改善点と配点の内訳を穏やかに確認する場面です。",
+        "ne": "अर्को ड्राफ्ट सुधार्न र प्राप्तांक बुझ्न अफिस आवर्समा प्रोफेसरसँग एस्सेका टिप्पणीहरू केलाउँदै।",
+        "zh": "在办公答疑时段和教授一起复盘论文批注，请教下篇改进方向并核对小题分数。",
+        "ko": "오피스 아워에 교수님과 에세이 코멘트를 함께 보며 다음 초안 보완점과 문항 점수를 차분히 확인하는 장면이에요."
+      },
+      "phraseSeed": 823,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l82-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l82-cl-4",
+              "situation": {
+                "en": "Asking how to strengthen your next paper",
+                "ja": "次回のレポートを良くする改善点を教授に聞く",
+                "ne": "अर्को पेपर कसरी बलियो बनाउने भनी सोध्दा",
+                "zh": "向老师请教下一篇论文该如何写得更扎实",
+                "ko": "다음 과제 보완 방향 여쭤보기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの相談",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你请教",
+                "ko": "피드백 질문"
+              },
+              "replyRole": {
+                "en": "Professor replies",
+                "ja": "教授の返事",
+                "ne": "प्रोफेसरको जवाफ",
+                "zh": "教授回应",
+                "ko": "교수님 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l82-st-ex3",
+                  "en": "Could we walk through how I can strengthen the next paper?",
+                  "spokenText": "Could we walk through how I can strengthen the next paper?",
+                  "tag": {
+                    "en": "Forward-looking",
+                    "ja": "前向きな相談",
+                    "ne": "सकारात्मक सल्लाह",
+                    "zh": "面向改进",
+                    "ko": "발전적인 질문"
+                  },
+                  "meaning": {
+                    "en": "Asking how to strengthen your next paper",
+                    "ja": "次回のレポートをさらに良くするためにどうすればいいか、一緒に見ていただけますか？",
+                    "ne": "अर्को पेपर अझ बलियो बनाउन के गर्न सकिन्छ, एकपटक सँगै हेर्न मिल्छ कि?",
+                    "zh": "能带我看看下一篇论文该怎么写得更扎实吗？",
+                    "ko": "다음번 레포트를 더 탄탄하게 쓰려면 어떻게 하면 좋을지 같이 봐주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l82-r-7",
+                  "en": "Looking at the rubric, part two just needed tighter evidence.",
+                  "spokenText": "Looking at the rubric, part two just needed tighter evidence.",
+                  "meaning": {
+                    "en": "Asking how to strengthen your next paper",
+                    "ja": "採点基準で見ると、パート2の根拠をもう少し絞れるとぐっと良くなるよ。",
+                    "ne": "रुब्रिकअनुसार हेर्दा दोस्रो भागमा अलि ठोस प्रमाण मात्र थप्नुपर्थ्यो।",
+                    "zh": "对照评分细则看，第二部分只需要更紧凑有力的论据。",
+                    "ko": "채점 기준표로 보면 파트 2의 근거만 조금 더 촘촘하게 뒷받침되면 좋았어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Framing your office hours visit around future growth instead of arguing past points makes instructors eager to coach you.",
+                "ja": "「なぜ減点したか」と詰め寄るより「次回どう伸ばせるか」を聞くと、親身な指導を引き出せます。",
+                "ne": "पुरानो अंकमा बहस गर्नुभन्दा आगामी सुधारमा ध्यान दिँदा शिक्षकले खुसीसाथ राम्रो मार्गदर्शन दिनुहुन्छ।",
+                "zh": "围绕下一篇如何进步发问，能避免让老师产生防备心，收获实打实的指导。",
+                "ko": "과거 점수를 따지기보다 다음 과제 성장 방향을 여쭤보면 훨씬 적극적으로 코칭해 주셔요."
+              }
+            },
+            {
+              "id": "l82-cl-4b",
+              "situation": {
+                "en": "Setting a goal at the writing center",
+                "ja": "ライティング指導で見てもらいたい重点を伝える",
+                "ne": "राइटिङ ट्युटोरिङमा लक्ष्य तोक्दा",
+                "zh": "在写作辅导时明确提出想改进的重点",
+                "ko": "글쓰기 튜터링에서 상담 목표 정하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの相談",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你提出目标",
+                "ko": "상담 목표 말하기"
+              },
+              "replyRole": {
+                "en": "Tutor replies",
+                "ja": "チューターの返事",
+                "ne": "ट्युटरको जवाफ",
+                "zh": "辅导员回应",
+                "ko": "튜터 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l82-st-5",
+                  "en": "Hi, I have a draft due Friday - could we focus on structure and flow today?",
+                  "spokenText": "Hi, I have a draft due Friday, could we focus on structure and flow today?",
+                  "tag": {
+                    "en": "Tutoring goal",
+                    "ja": "指導の目的提示",
+                    "ne": "ट्युटोरिङ लक्ष्य",
+                    "zh": "明确辅导重点",
+                    "ko": "상담 목표 제시"
+                  },
+                  "meaning": {
+                    "en": "Setting a goal at the writing center",
+                    "ja": "金曜締切の下書きがあるのですが、今日は構成と全体の流れを中心に見ていただけますか？",
+                    "ne": "शुक्रबार बुझाउनुपर्ने ड्राफ्ट छ - आज हामी यसको ढाँचा र प्रवाहमा केन्द्रित हुन सक्छौँ कि?",
+                    "zh": "我有一篇周五截止的初稿，今天能重点帮我看看结构和行文逻辑吗？",
+                    "ko": "금요일 마감인 초안이 있는데 오늘은 글의 구조와 흐름 위주로 봐주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l82-r-8",
+                  "en": "For sure! Also, you can book tutoring slots online before Friday.",
+                  "spokenText": "For sure! Also, you can book tutoring slots online before Friday.",
+                  "meaning": {
+                    "en": "Setting a goal at the writing center",
+                    "ja": "もちろん！あと、金曜前にオンラインで指導枠の予約もできるからね。",
+                    "ne": "पक्कै पनि! साथै शुक्रबारअघि अनलाइनबाट ट्युटोरिङ स्लट बुक गर्न मिल्छ है।",
+                    "zh": "没问题！另外周五前还可以在网上预约辅导时段。",
+                    "ko": "물론이죠! 그리고 금요일 전까지 온라인으로 튜터링 시간도 예약할 수 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Naming one or two priorities like structure or flow helps a writing tutor make the most of a short session.",
+                "ja": "「構成や流れを見たい」と重点を1〜2点絞って伝えると、短い指導時間でも的確なアドバイスがもらえます。",
+                "ne": "ढाँचा वा प्रवाहजस्ता एक-दुई मुख्य कुरा सुरुमै तोक्दा छोटो ट्युटोरिङ सत्र निकै उपयोगी बन्छ।",
+                "zh": "一开始就点明想重点看结构还是行文逻辑，能让辅导员在短时间内给你更有针对性的修改建议。",
+                "ko": "글의 구조나 흐름처럼 한두 가지 목표를 먼저 짚어 주면 짧은 튜터링 시간도 알차게 쓸 수 있어요."
+              }
+            },
+            {
+              "id": "l82-cl-5",
+              "situation": {
+                "en": "Checking a scoring slip or asking for a regrade calmly",
+                "ja": "採点の疑問点や計算ミスがないか穏やかに確認・再採点申請をする",
+                "ne": "नम्बर जोडाइ वा रुब्रिकमा के छुट्यो भनी शान्त भई पुनः जाँच माग्दा",
+                "zh": "平和地核对小题失分原因，并提出复核改分请求",
+                "ko": "감점 사유를 부드럽게 묻거나 재채점 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check calmly",
+                "ja": "穏やかな確認",
+                "ne": "तपाईंको विनम्र सोधपुछ",
+                "zh": "你平和核对",
+                "ko": "부드러운 확인"
+              },
+              "replyRole": {
+                "en": "Professor replies",
+                "ja": "教授の返事",
+                "ne": "प्रोफेसरको जवाफ",
+                "zh": "教授回应",
+                "ko": "교수님 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l82-st-ex4",
+                  "en": "Question four says 6 out of 10 - what did I miss there?",
+                  "spokenText": "Question four says six out of ten, what did I miss there?",
+                  "tag": {
+                    "en": "Understand score",
+                    "ja": "減点理由の確認",
+                    "ne": "प्राप्तांक बुझ्ने",
+                    "zh": "了解扣分点",
+                    "ko": "감점 사유"
+                  },
+                  "meaning": {
+                    "en": "Checking a scoring slip or asking for a regrade calmly",
+                    "ja": "問4が10点中6点になっていたのですが、どこが足りなかったのでしょうか？",
+                    "ne": "चौथो प्रश्नमा १० मा ६ रहेछ, त्यहाँ मैले के छुटाएछु होला?",
+                    "zh": "第四题显示 10 分得了 6 分，请问我是漏掉了哪一点？",
+                    "ko": "4번 문항이 10점 만점에 6점으로 되어 있던데, 어떤 부분이 부족했나요?"
+                  }
+                },
+                {
+                  "id": "l82-p-10",
+                  "en": "There may be a quick math slip on page two - can I request a regrade?",
+                  "spokenText": "There may be a quick math slip on page two, can I request a regrade?",
+                  "tag": {
+                    "en": "Regrade",
+                    "ja": "再採点相談",
+                    "ne": "पुनः जाँच",
+                    "zh": "申请复核",
+                    "ko": "재채점 요청"
+                  },
+                  "meaning": {
+                    "en": "Checking a scoring slip or asking for a regrade calmly",
+                    "ja": "2ページ目に少し計算ミスがありそうなのですが、再採点をお願いできますか？",
+                    "ne": "दोस्रो पानामा अंक जोडाइमा थोरै गल्ती भएजस्तो छ, पुनः जाँचको अनुरोध गर्न मिल्छ?",
+                    "zh": "第二页可能有个小算分失误，请问可以申请复核改分吗？",
+                    "ko": "2쪽 점수 합산에 착오가 있는 것 같은데 재채점 요청을 드려도 될까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l82-r-9",
+                  "en": "Oh, math slip - that's 8 out of 10! No regrade form needed.",
+                  "spokenText": "Oh, math slip, that's eight out of ten! No regrade form needed.",
+                  "meaning": {
+                    "en": "Checking a scoring slip or asking for a regrade calmly",
+                    "ja": "あ、足し算のミスだね。8点に直すから再採点申請は出さなくていいよ！",
+                    "ne": "ओहो, जोडाइ गल्ती भएछ - त्यो १० मा ८ हो! पुनः जाँचको फारम भर्नु पर्दैन।",
+                    "zh": "噢算错分了 - 应该是 8 分！不用交复核表了，我这就给你改过来。",
+                    "ko": "아, 합산 실수였네요. 10점 만점에 8점이에요! 재채점 신청서 안 내셔도 돼요."
+                  }
+                },
+                {
+                  "id": "l82-r-10",
+                  "en": "Happy to check it during an office hours review on Tuesday.",
+                  "spokenText": "Happy to check it during an office hours review on Tuesday.",
+                  "meaning": {
+                    "en": "Checking a scoring slip or asking for a regrade calmly",
+                    "ja": "火曜日のオフィスアワー見直しで喜んで一緒に確認するよ。",
+                    "ne": "मंगलबारको अफिस आवर्स समीक्षामा सँगै हेर्न मिल्छ नि।",
+                    "zh": "周二答疑复盘试卷时很乐意帮你再核对一下。",
+                    "ko": "화요일 오피스 아워 시험지 복기 시간에 기꺼이 같이 확인해 볼게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking what you missed lets graders catch genuine math slips without feeling accused or defensive.",
+                "ja": "「どこが足りなかったか知りたい」と聞くことで、採点ミスがあっても気まずさなく直してもらえます。",
+                "ne": "'के छुटेछ बुझ्न खोजेको' भन्दा साँच्चै जोडाइ गल्ती भए पनि बिनाअप्ठ्यारो सच्याइन्छ।",
+                "zh": "以“想了解漏了哪一点”来发问，即使真是算分失误，老师也能毫无负担地帮你改过来。",
+                "ko": "'어떤 부분이 부족했는지 이해하고 싶다'고 물으면 단순 합산 실수도 어색함 없이 바로잡아 주셔요."
+              }
+            },
+            {
+              "id": "l82-cl-6",
+              "situation": {
+                "en": "Asking about curves, extra credit & pass/fail deadlines",
+                "ja": "カーブ調整・追加課題・合否評価（Pass/Fail）の締切を確認する",
+                "ne": "कर्व, अतिरिक्त अंक र पास/फेल छान्ने म्यादबारे सोध्दा",
+                "zh": "询问调分曲线、额外加分以及及格制转换截止时间",
+                "ko": "점수 보정, 추가 과제 및 패스/논패스 전환 마감 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "성적 제도 질문"
+              },
+              "replyRole": {
+                "en": "Instructor replies",
+                "ja": "教員の返事",
+                "ne": "शिक्षकको जवाफ",
+                "zh": "老师回应",
+                "ko": "교수님 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l82-p-11",
+                  "en": "Will you curve the midterm, or are there any extra credit options?",
+                  "spokenText": "Will you curve the midterm, or are there any extra credit options?",
+                  "tag": {
+                    "en": "Curve / bonus",
+                    "ja": "調整・加点",
+                    "ne": "कर्व र थप अंक",
+                    "zh": "调分与加分",
+                    "ko": "보정 · 추가점"
+                  },
+                  "meaning": {
+                    "en": "Asking about curves, extra credit & pass/fail deadlines",
+                    "ja": "中間試験にカーブ調整は入りますか？または加点課題（extra credit）はありますか？",
+                    "ne": "मिडटर्ममा कर्व लाग्छ कि, वा कुनै अतिरिक्त अंक (एक्स्ट्रा क्रेडिट) को विकल्प छ?",
+                    "zh": "这次期中会按曲线调分吗，或者还有额外加分机会吗？",
+                    "ko": "중간고사 점수 보정(커브)이 들어가나요, 아니면 추가 학점 과제가 있나요?"
+                  }
+                },
+                {
+                  "id": "l82-p-12",
+                  "en": "When is the deadline to switch this class to pass/fail?",
+                  "spokenText": "When is the deadline to switch this class to pass fail?",
+                  "tag": {
+                    "en": "Pass/fail",
+                    "ja": "合否評価締切",
+                    "ne": "पास/फेल म्याद",
+                    "zh": "及格制截止日",
+                    "ko": "패스/논패스"
+                  },
+                  "meaning": {
+                    "en": "Asking about curves, extra credit & pass/fail deadlines",
+                    "ja": "この授業を合否評価（Pass/Fail）に切り替える締切はいつですか？",
+                    "ne": "यो कक्षालाई पास/फेल विकल्पमा सार्ने अन्तिम म्याद कहिलेसम्म हो?",
+                    "zh": "把这门课改成及格/不及格制评分的截止日期是什么时候？",
+                    "ko": "이 수업을 패스/논패스 평가로 전환할 수 있는 마감일이 언제인가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l82-r-11",
+                  "en": "We're adding a small curve and one extra credit lab next week.",
+                  "spokenText": "We're adding a small curve and one extra credit lab next week.",
+                  "meaning": {
+                    "en": "Asking about curves, extra credit & pass/fail deadlines",
+                    "ja": "少しカーブ調整を入れて、来週ボーナス課題のラボも1つ出す予定だよ。",
+                    "ne": "हामी थोरै कर्व र अर्को हप्ता एक अतिरिक्त अंक आउने ल्याब थप्दै छौं।",
+                    "zh": "我们会稍微拉一下分，下周还会有一个额外加分实验。",
+                    "ko": "약간의 점수 보정을 넣고 다음 주에 추가 점수 실습도 하나 열 거예요."
+                  }
+                },
+                {
+                  "id": "l82-r-12",
+                  "en": "Next Friday - check with your advisor before switching to pass/fail.",
+                  "spokenText": "Next Friday, check with your advisor before switching to pass fail.",
+                  "meaning": {
+                    "en": "Asking about curves, extra credit & pass/fail deadlines",
+                    "ja": "来週金曜までだよ。合否評価に変える前に履修アドバイザーにも確認してね。",
+                    "ne": "अर्को शुक्रबारसम्म छ - पास/फेलमा सार्नुअघि आफ्नो एडभाइजरसँग सल्लाह गर है।",
+                    "zh": "下周五截止，切及格制之前记得先找学业顾问确认一下。",
+                    "ko": "다음 주 금요일까지예요. 전환하기 전에 지도교수·어드바이저와 먼저 상의해 보세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Checking curve policies and pass/fail deadlines early keeps your options open before final grades lock in.",
+                "ja": "期末後に慌てる前に、スコア調整や合否評価の締切を早めに確認しておくと選択肢が広がります。",
+                "ne": "अन्तिम ग्रेड तय हुनुअघि नै कर्व र पास/फेलको म्याद बुझ्दा सही निर्णय लिन सजिलो हुन्छ।",
+                "zh": "提前了解调分规则、加分机会与及格制截止日，能避免期末措手不及。",
+                "ko": "최종 성적이 확정되기 전에 점수 보정이나 패스/논패스 전환 기한을 미리 확인해 두면 선택의 폭이 넓어져요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l82-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Office Hours: Wei Reviews His Graded Midterm Essay",
+            "ja": "オフィスアワー：ウェイが返却された中間試験の論述を見直す",
+            "ne": "अफिस आवर्स: वेइले जाँचिएको मिडटर्म एस्से समीक्षा गर्दा",
+            "zh": "答疑时间：阿伟与教授复盘批改后的期中答卷",
+            "ko": "오피스 아워: 웨이가 채점된 중간고사 에세이 복기하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "The following Tuesday afternoon in Professor Rivera's office before meeting Emma at the library. Carrying the graded blue book from Friday's midterm, Wei reviews his essay feedback and question four's score.",
+            "ja": "翌週火曜の午後、図書館でエマと待ち合わせる前のリベラ教授の研究室にて。金曜の中間試験の論述冊子を持参したウェイが、講評と問4の点数を一緒に見直します。",
+            "ne": "अर्को मंगलबार दिउँसो, पुस्तकालयमा एम्मालाई भेट्नुअघि प्रोफेसर रिभेराको अफिसमा। शुक्रबारको मिडटर्मको जाँचिएको ब्लु बुक बोकेर आएका वेइले एस्सेको टिप्पणी र चौथो प्रश्नको अंकबारे छलफल गर्छन्।",
+            "zh": "下周二下午在里维拉教授办公室，稍后他还要去图书馆和艾玛会合。带着周五期中考试批改好的论述答题册，阿伟请教改进方向并核对第四题得分。",
+            "ko": "다음 주 화요일 오후, 도서관에서 에마를 만나기 전 들른 리베라 교수님 연구실. 금요일 중간고사의 채점된 서술형 답안 책자를 들고 온 웨이가 피드백과 4번 점수를 확인합니다."
+          },
+          "turns": [
+            {
+              "id": "l82-c2-t1",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Thanks for the office hours review! How can I strengthen the next paper?",
+              "spokenText": "Thanks for the office hours review! How can I strengthen the next paper?",
+              "highlights": [
+                "office hours review",
+                "strengthen the next paper"
+              ],
+              "meaning": {
+                "en": "Thanks for the office hours review! How can I strengthen the next paper?",
+                "ja": "オフィスアワーでの見直しありがとうございます！次のレポートはどうすればさらに良くなりますか？",
+                "ne": "अफिस आवर्स समीक्षाको लागि धन्यवाद! अर्को पेपर अझ बलियो कसरी बनाउन सक्छु?",
+                "zh": "谢谢您抽答疑时间帮我复盘！下一篇论文我该怎么写得更扎实？",
+                "ko": "오피스 아워에 복기해 주셔서 감사합니다! 다음 레포트를 어떻게 더 탄탄히 쓸 수 있을까요?"
+              }
+            },
+            {
+              "id": "l82-c2-t2",
+              "who": "Professor",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Looking at the rubric, part two just needed tighter evidence.",
+              "spokenText": "Looking at the rubric, part two just needed tighter evidence.",
+              "highlights": [
+                "rubric"
+              ],
+              "meaning": {
+                "en": "Looking at the rubric, part two just needed tighter evidence.",
+                "ja": "採点基準で見ると、パート2の根拠だけもう少し絞れるとよかったね。",
+                "ne": "रुब्रिकअनुसार हेर्दा दोस्रो भागमा मात्र अलि ठोस प्रमाण चाहिन्थ्यो।",
+                "zh": "对照评分细则看，第二部分只需要更紧凑有力的论据。",
+                "ko": "채점 기준표로 보면 파트 2의 근거만 조금 더 촘촘하면 됐어요."
+              }
+            },
+            {
+              "id": "l82-c2-t3",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Makes sense! Question four says 6 out of 10 - what did I miss there?",
+              "spokenText": "Makes sense! Question four says six out of ten, what did I miss there?",
+              "highlights": [
+                "Question four says 6 out of 10 - what did I miss there?"
+              ],
+              "meaning": {
+                "en": "Makes sense! Question four says 6 out of 10 - what did I miss there?",
+                "ja": "なるほど！あと、問4が10点中6点なのですが、どこが足りなかったでしょうか？",
+                "ne": "बुझेँ! अनि चौथो प्रश्नमा १० मा ६ रहेछ, त्यहाँ मैले के छुटाएछु?",
+                "zh": "明白了！另外第四题是 6 分（满分 10 分），我是漏了哪一点呢？",
+                "ko": "이해됐어요! 그리고 4번이 10점 만점에 6점이던데 어떤 점이 부족했나요?"
+              }
+            },
+            {
+              "id": "l82-c2-t4",
+              "who": "Professor",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Oh, math slip - that's 8 out of 10! No regrade form needed.",
+              "spokenText": "Oh, math slip, that's eight out of ten! No regrade form needed.",
+              "highlights": [
+                "regrade"
+              ],
+              "meaning": {
+                "en": "Oh, math slip - that's 8 out of 10! No regrade form needed.",
+                "ja": "あっ、計算ミスだ。8点に直すよ！再採点申請は出さなくていいからね。",
+                "ne": "ओहो, जोडाइ गल्ती भएछ - त्यो १० मा ८ हो! पुनः जाँचको फारम पर्दैन।",
+                "zh": "噢算错分了 - 应该是 8 分！不用交复核改分表了。",
+                "ko": "아, 합산 실수네요. 8점으로 고쳐 줄게요! 재채점 신청서 안 내셔도 돼요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l82-vp-1",
+      "en": "Is the midterm cumulative, or just chapters one through five?",
+      "spokenText": "Is the midterm cumulative, or just chapters one through five?",
+      "practiceKind": "vocab",
+      "vocabWord": "midterm",
+      "vocabWordSpoken": "midterm",
+      "vocabShortGloss": {
+        "ja": "中間試験",
+        "ne": "मध्यावधि परीक्षा",
+        "zh": "期中考试",
+        "ko": "중간고사"
+      },
+      "vocabMeaningEn": "a major exam given roughly halfway through a semester or quarter",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "midterm",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: midterm",
+        "ja": "重要単語：midterm",
+        "ne": "मुख्य शब्द: midterm",
+        "zh": "核心词汇：midterm",
+        "ko": "핵심 단어: midterm"
+      },
+      "meaning": {
+        "en": "a major exam given roughly halfway through a semester or quarter",
+        "ja": "学期の中盤ごろに行われる大きな試験",
+        "ne": "सेमेस्टरको बीचतिर लिइने मुख्य मध्यावधि परीक्षा",
+        "zh": "学期中段进行的主要考试",
+        "ko": "학기 중간 무렵에 보는 주요 시험"
+      },
+      "scene": "classroom-campus",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-vp-2",
+      "en": "Our final is next Thursday morning in the main hall.",
+      "spokenText": "Our final is next Thursday morning in the main hall.",
+      "practiceKind": "vocab",
+      "vocabWord": "final",
+      "vocabWordSpoken": "final",
+      "vocabShortGloss": {
+        "ja": "期末試験",
+        "ne": "अन्तिम परीक्षा",
+        "zh": "期末考试",
+        "ko": "기말고사"
+      },
+      "vocabMeaningEn": "the end-of-term exam taken during finals week, often covering the whole course",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "final",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: final",
+        "ja": "重要単語：final",
+        "ne": "मुख्य शब्द: final",
+        "zh": "核心词汇：final",
+        "ko": "핵심 단어: final"
+      },
+      "meaning": {
+        "en": "the end-of-term exam taken during finals week, often covering the whole course",
+        "ja": "学期末の試験期間に行われるまとめの最終試験",
+        "ne": "सेमेस्टरको अन्त्यमा पूरै कोर्स समेटेर लिइने अन्तिम परीक्षा",
+        "zh": "学期末考试周进行的结课大考",
+        "ko": "학기 말 시험 기간에 치르는 최종 시험"
+      },
+      "scene": "classroom-campus",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-vp-3",
+      "en": "Make sure your name is bubbled in on your Scantron.",
+      "spokenText": "Make sure your name is bubbled in on your Scantron.",
+      "practiceKind": "vocab",
+      "vocabWord": "Scantron",
+      "vocabWordSpoken": "Scantron",
+      "vocabShortGloss": {
+        "ja": "マークシート",
+        "ne": "ओएमआर सिट",
+        "zh": "机读答题卡",
+        "ko": "OMR 마킹지"
+      },
+      "vocabMeaningEn": "a bubble sheet filled in with a pencil for machine-graded multiple-choice exams",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "Scantron",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: Scantron",
+        "ja": "重要単語：Scantron",
+        "ne": "मुख्य शब्द: Scantron",
+        "zh": "核心词汇：Scantron",
+        "ko": "핵심 단어: Scantron"
+      },
+      "meaning": {
+        "en": "a bubble sheet filled in with a pencil for machine-graded multiple-choice exams",
+        "ja": "選択式の試験で鉛筆を使って丸を塗りつぶすマークシート用紙",
+        "ne": "बहुवैकल्पिक परीक्षामा पेन्सिलले गोलो भरेर मेसिनले जाँच्ने उत्तरपाना",
+        "zh": "选择题考试中用铅笔涂卡、由机器扫描评分的机读答题卡",
+        "ko": "객관식 시험에서 연필로 동그라미를 칠해 기계로 채점하는 OMR 답안지"
+      },
+      "scene": "classroom-campus",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-vp-4",
+      "en": "Grab two blue books from the bookstore before finals.",
+      "spokenText": "Grab two blue books from the bookstore before finals.",
+      "practiceKind": "vocab",
+      "vocabWord": "blue book",
+      "vocabWordSpoken": "blue book",
+      "vocabShortGloss": {
+        "ja": "論述用冊子",
+        "ne": "लिखित उत्तरपुस्तिका",
+        "zh": "论述答题册",
+        "ko": "서술형 답안지"
+      },
+      "vocabMeaningEn": "a thin lined booklet sold at campus bookstores for handwritten essay exams",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "blue books",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: blue book",
+        "ja": "重要単語：blue book",
+        "ne": "मुख्य शब्द: blue book",
+        "zh": "核心词汇：blue book",
+        "ko": "핵심 단어: blue book"
+      },
+      "meaning": {
+        "en": "a thin lined booklet sold at campus bookstores for handwritten essay exams",
+        "ja": "大学の売店などで購入する、手書きの論述試験用ノート冊子",
+        "ne": "विश्वविद्यालयको किताब पसलमा पाइने हातले निबन्ध वा लामो उत्तर लेख्ने पातलो पुस्तिका",
+        "zh": "校园书店出售的薄本横线纸册子，专用于手写论述题考试",
+        "ko": "대학 서점에서 파는 서술형·논술형 시험용 얇은 줄노트 답안 책자"
+      },
+      "scene": "classroom-campus",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-vc-3",
+      "en": "Raise your hand if you need extra paper from the proctor.",
+      "spokenText": "Raise your hand if you need extra paper from the proctor.",
+      "practiceKind": "vocab",
+      "vocabWord": "proctor",
+      "vocabWordSpoken": "proctor",
+      "vocabShortGloss": {
+        "ja": "試験監督",
+        "ne": "निरीक्षक",
+        "zh": "监考老师",
+        "ko": "시험 감독관"
+      },
+      "vocabMeaningEn": "the instructor or staff member supervising the exam room",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "proctor",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: proctor",
+        "ja": "重要単語：proctor",
+        "ne": "मुख्य शब्द: proctor",
+        "zh": "核心词汇：proctor",
+        "ko": "핵심 단어: proctor"
+      },
+      "meaning": {
+        "en": "the instructor or staff member supervising the exam room",
+        "ja": "試験会場で進行・監督や追加用紙の配布を行う教員・スタッフ",
+        "ne": "परीक्षा कोठामा निगरानी र नियम पालना गराउने शिक्षक वा कर्मचारी",
+        "zh": "在考场内监督秩序并分发备用答题册的监考人员",
+        "ko": "시험장에서 감독과 진행, 추가 답안지 배부를 맡는 감독관"
+      },
+      "scene": "classroom-campus",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-vp-6",
+      "en": "The midterm is open-book, so bring your annotated textbook.",
+      "spokenText": "The midterm is open-book, so bring your annotated textbook.",
+      "practiceKind": "vocab",
+      "vocabWord": "open-book",
+      "vocabWordSpoken": "open book",
+      "vocabShortGloss": {
+        "ja": "持ち込み可",
+        "ne": "पुस्तक खुला",
+        "zh": "开卷考试",
+        "ko": "오픈북"
+      },
+      "vocabMeaningEn": "an exam format where textbooks or class notes are officially permitted",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "open-book",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: open-book",
+        "ja": "重要単語：open-book",
+        "ne": "मुख्य शब्द: open-book",
+        "zh": "核心词汇：open-book",
+        "ko": "핵심 단어: open-book"
+      },
+      "meaning": {
+        "en": "an exam format where textbooks or class notes are officially permitted",
+        "ja": "教科書や授業ノートを見ながら受験できる試験形式",
+        "ne": "परीक्षा हलभित्र पाठ्यपुस्तक वा कक्षाको नोट हेर्न आधिकारिक अनुमति भएको परीक्षा",
+        "zh": "考试时正式允许翻阅教材或课堂笔记的开卷形式",
+        "ko": "시험 중 교재나 필기 노트를 참고하는 것이 공식 허용되는 방식"
+      },
+      "scene": "classroom-campus",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-vp-7",
+      "en": "The average was 64, so the professor will curve the exam.",
+      "spokenText": "The average was sixty-four, so the professor will curve the exam.",
+      "practiceKind": "vocab",
+      "vocabWord": "curve",
+      "vocabWordSpoken": "curve",
+      "vocabShortGloss": {
+        "ja": "成績の底上げ調整",
+        "ne": "ग्रेड समायोजन",
+        "zh": "调分曲线",
+        "ko": "상대평가·점수 보정"
+      },
+      "vocabMeaningEn": "adjusting exam scores upward based on the overall class score distribution",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "curve",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: curve",
+        "ja": "重要単語：curve",
+        "ne": "मुख्य शब्द: curve",
+        "zh": "核心词汇：curve",
+        "ko": "핵심 단어: curve"
+      },
+      "meaning": {
+        "en": "adjusting exam scores upward based on the overall class score distribution",
+        "ja": "クラス全体の平均点や分布に応じて試験の点数を底上げ調整すること",
+        "ne": "पूरा कक्षाको औसत अंकअनुसार परीक्षाको नतिजा माथि सारेर समायोजन गर्नु",
+        "zh": "根据全班分数分布情况对考试成绩进行向上调分",
+        "ko": "반 전체 평균이나 분포를 기준으로 시험 점수를 올려 보정하는 것"
+      },
+      "scene": "classroom-campus",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-vp-8",
+      "en": "Check the rubric before you submit so you don't miss easy points.",
+      "spokenText": "Check the rubric before you submit so you don't miss easy points.",
+      "practiceKind": "vocab",
+      "vocabWord": "rubric",
+      "vocabWordSpoken": "rubric",
+      "vocabShortGloss": {
+        "ja": "採点基準表",
+        "ne": "मूल्याङ्कन मापदण्ड",
+        "zh": "评分细则",
+        "ko": "채점 기준표"
+      },
+      "vocabMeaningEn": "the point breakdown showing exactly how an essay or project is graded",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "rubric",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: rubric",
+        "ja": "重要単語：rubric",
+        "ne": "मुख्य शब्द: rubric",
+        "zh": "核心词汇：rubric",
+        "ko": "핵심 단어: rubric"
+      },
+      "meaning": {
+        "en": "the point breakdown showing exactly how an essay or project is graded",
+        "ja": "レポートや課題のどこに何点が配点されているかを示す採点基準表",
+        "ne": "असाइनमेन्ट वा एस्सेको कुन भागमा कति अंक दिइन्छ भनी देखाइएको मापदण्ड तालिका",
+        "zh": "明确列出论文或项目各部分得分细项的评分标准表",
+        "ko": "에세이나 과제의 어느 항목에 몇 점이 배정되는지 알려 주는 채점 기준표"
+      },
+      "scene": "classroom-campus",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-vp-9",
+      "en": "Are there any extra credit options before the final?",
+      "spokenText": "Are there any extra credit options before the final?",
+      "practiceKind": "vocab",
+      "vocabWord": "extra credit",
+      "vocabWordSpoken": "extra credit",
+      "vocabShortGloss": {
+        "ja": "加点課題",
+        "ne": "थप अंक",
+        "zh": "额外加分",
+        "ko": "추가 학점 과제"
+      },
+      "vocabMeaningEn": "optional bonus work you can complete to boost your course grade",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "extra credit",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: extra credit",
+        "ja": "重要単語：extra credit",
+        "ne": "मुख्य शब्द: extra credit",
+        "zh": "核心词汇：extra credit",
+        "ko": "핵심 단어: extra credit"
+      },
+      "meaning": {
+        "en": "optional bonus work you can complete to boost your course grade",
+        "ja": "本試験の点数に上乗せして成績を上げられる任意のボーナス課題",
+        "ne": "नियमित अंकमा थप गरी समग्र ग्रेड बढाउन सकिने ऐच्छिक अतिरिक्त काम",
+        "zh": "可以自愿完成以拉高课程总成绩的额外加分任务",
+        "ko": "정규 점수 외에 성적을 올리기 위해 선택적으로 수행하는 보너스 과제"
+      },
+      "scene": "classroom-campus",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-vp-10",
+      "en": "You can submit a regrade request if they miscounted your points.",
+      "spokenText": "You can submit a regrade request if they miscounted your points.",
+      "practiceKind": "vocab",
+      "vocabWord": "regrade",
+      "vocabWordSpoken": "regrade",
+      "vocabShortGloss": {
+        "ja": "再採点申請",
+        "ne": "पुनः जाँच",
+        "zh": "复核改分",
+        "ko": "재채점 요청"
+      },
+      "vocabMeaningEn": "asking an instructor or TA to double-check a score for a grading error",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "regrade",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: regrade",
+        "ja": "重要単語：regrade",
+        "ne": "मुख्य शब्द: regrade",
+        "zh": "核心词汇：regrade",
+        "ko": "핵심 단어: regrade"
+      },
+      "meaning": {
+        "en": "asking an instructor or TA to double-check a score for a grading error",
+        "ja": "合計ミスや見落としがあったときに教員やTAへ再採点をお願いすること",
+        "ne": "नम्बर जोडाइ वा जाँचमा गल्ती देखिएमा पुनः परीक्षण गरिदिन गरिने अनुरोध",
+        "zh": "发现算分误差或漏批时申请老师或助教重新核查分数",
+        "ko": "채점 착오나 합산 실수가 보일 때 교수님이나 조교에게 다시 봐달라고 요청하는 것"
+      },
+      "scene": "classroom-campus",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-vp-11",
+      "en": "Stop by for an office hours review to see what you missed on question four.",
+      "spokenText": "Stop by for an office hours review to see what you missed on question four.",
+      "practiceKind": "vocab",
+      "vocabWord": "office hours review",
+      "vocabWordSpoken": "office hours review",
+      "vocabShortGloss": {
+        "ja": "面談での答案見直し",
+        "ne": "अफिस आवर्स समीक्षा",
+        "zh": "答疑复盘试卷",
+        "ko": "오피스 아워 복기"
+      },
+      "vocabMeaningEn": "going over a graded exam or paper one-on-one with your professor or TA",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "office hours review",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: office hours review",
+        "ja": "重要単語：office hours review",
+        "ne": "मुख्य शब्द: office hours review",
+        "zh": "核心词汇：office hours review",
+        "ko": "핵심 단어: office hours review"
+      },
+      "meaning": {
+        "en": "going over a graded exam or paper one-on-one with your professor or TA",
+        "ja": "返却された試験やレポートを、オフィスアワーで教授やTAと一緒に1対1で見直すこと",
+        "ne": "जाँचिएको परीक्षा वा पेपर प्रोफेसर वा टीएसँग अफिस आवर्समा सँगै बसेर समीक्षा गर्नु",
+        "zh": "利用办公答疑时间和教授或助教一对一复盘已批改的试卷或论文",
+        "ko": "채점된 시험지나 레포트를 오피스 아워에 교수님·조교와 함께 다시 짚어 보는 것"
+      },
+      "scene": "classroom-campus",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-vp-12",
+      "en": "I'm taking this elective pass/fail so I can focus on my major.",
+      "spokenText": "I'm taking this elective pass fail so I can focus on my major.",
+      "practiceKind": "vocab",
+      "vocabWord": "pass/fail",
+      "vocabWordSpoken": "pass fail",
+      "vocabShortGloss": {
+        "ja": "合否評価",
+        "ne": "उत्तीर्ण/अनुत्तीर्ण",
+        "zh": "及格/不及格制",
+        "ko": "패스/논패스"
+      },
+      "vocabMeaningEn": "a grading option where you earn credit without a letter grade affecting your GPA",
+      "vocabTopicSlug": "campus-work",
+      "exampleUnderline": "pass/fail",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Exam & Grade Words",
+        "ja": "試験・成績単語",
+        "ne": "परीक्षा र ग्रेड शब्द",
+        "zh": "考试与评分词",
+        "ko": "시험·성적 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: pass/fail",
+        "ja": "重要単語：pass/fail",
+        "ne": "मुख्य शब्द: pass/fail",
+        "zh": "核心词汇：pass/fail",
+        "ko": "핵심 단어: pass/fail"
+      },
+      "meaning": {
+        "en": "a grading option where you earn credit without a letter grade affecting your GPA",
+        "ja": "A〜Fの成績ではなく合格・不合格だけで単位を取得し、GPAに影響しない履修方式",
+        "ne": "A-F ग्रेडको सट्टा पास वा फेल मात्र देखिने र जीपीएमा असर नपर्ने मूल्याङ्कन विकल्प",
+        "zh": "只记录通过与否而不给字母等级、不计入 GPA 绩点的选课评分方式",
+        "ko": "등급 대신 통과 여부로만 평가되어 GPA 평점에 반영되지 않는 수강 방식"
+      },
+      "scene": "classroom-campus",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-st-1",
+      "en": "Is the midterm open-book, or are we allowed a one-page cheat sheet?",
+      "spokenText": "Is the midterm open book, or are we allowed a one page cheat sheet?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Closed-book, yet you can bring one handwritten cheat sheet.",
+        "spokenText": "Closed book, yet you can bring one handwritten cheat sheet."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "Checking allowed materials & supplies beforehand - In campus speech, \"cheat sheet\" refers to an instructor-approved formula or summary page, never actual cheating.",
+        "ja": "試験に持ち込めるものや持参する用紙を事前に確かめる（大学の英語では、教員公認の公式・要点まとめ用紙のことを普通に cheat sheet と呼びます。）",
+        "ne": "परीक्षामा लान पाइने सामग्री र उत्तरपुस्तिका पहिल्यै सोध्दा (कलेजमा शिक्षकले अनुमति दिएको सूत्र पानालाई सामान्य बोलीचालीमा 'cheat sheet' भनिन्छ, यो चिट चोर्ने अर्थमा होइन।)",
+        "zh": "考前确认是否开卷以及需要自备哪些答题用品（在校园口语中，cheat sheet 指老师允许带进考场的公式或重点速查纸，并不是作弊。）",
+        "ko": "시험 일주일 전 반입 자료와 준비물 미리 확인하기 (대학 영어에서 cheat sheet는 부정행위가 아니라 교수님이 공식 허용한 요약 노트를 뜻해요.)"
+      },
+      "meaning": {
+        "en": "Checking allowed materials & supplies beforehand",
+        "ja": "中間試験は持ち込み可ですか？それとも1枚だけまとめシート（cheat sheet）を持ち込めますか？",
+        "ne": "के मिडटर्म ओपन-बुक हो, कि हामीलाई एक पेजको चिट सिट लान दिइन्छ?",
+        "zh": "期中考试是开卷，还是允许带一页单页速查纸？",
+        "ko": "중간고사는 오픈북인가요, 아니면 한 장짜리 요약 노트만 허용되나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 94,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l82-p-2",
+      "en": "Do we bring our own blue book and Scantron for the final?",
+      "spokenText": "Do we bring our own blue book and Scantron for the final?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Closed-book, yet you can bring one handwritten cheat sheet.",
+        "spokenText": "Closed book, yet you can bring one handwritten cheat sheet."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "Checking allowed materials & supplies beforehand - In campus speech, \"cheat sheet\" refers to an instructor-approved formula or summary page, never actual cheating.",
+        "ja": "試験に持ち込めるものや持参する用紙を事前に確かめる（大学の英語では、教員公認の公式・要点まとめ用紙のことを普通に cheat sheet と呼びます。）",
+        "ne": "परीक्षामा लान पाइने सामग्री र उत्तरपुस्तिका पहिल्यै सोध्दा (कलेजमा शिक्षकले अनुमति दिएको सूत्र पानालाई सामान्य बोलीचालीमा 'cheat sheet' भनिन्छ, यो चिट चोर्ने अर्थमा होइन।)",
+        "zh": "考前确认是否开卷以及需要自备哪些答题用品（在校园口语中，cheat sheet 指老师允许带进考场的公式或重点速查纸，并不是作弊。）",
+        "ko": "시험 일주일 전 반입 자료와 준비물 미리 확인하기 (대학 영어에서 cheat sheet는 부정행위가 아니라 교수님이 공식 허용한 요약 노트를 뜻해요.)"
+      },
+      "meaning": {
+        "en": "Checking allowed materials & supplies beforehand",
+        "ja": "期末試験では、論述冊子とマークシートは自分で持参しますか？",
+        "ne": "फाइनल परीक्षाको लागि ब्लु बुक र स्क्यान्ट्रन आफैंले ल्याउनुपर्छ?",
+        "zh": "期末考试的论述答题册和机读卡需要自己带吗？",
+        "ko": "기말고사 때는 서술형 답안지와 OMR 카드를 개인이 챙겨 와야 하나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 95,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l82-r-1",
+      "en": "Closed-book, yet you can bring one handwritten cheat sheet.",
+      "spokenText": "Closed book, yet you can bring one handwritten cheat sheet.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "When someone says \"Is the midterm open-book, or are we allowed a one-page cheat sheet?\" (In campus speech, \"cheat sheet\" refers to an instructor-approved formula or summary page, never actual cheating.)",
+        "ja": "「Is the midterm open-book, or are we allowed a one-page cheat sheet?」と言われたときの返事（大学の英語では、教員公認の公式・要点まとめ用紙のことを普通に cheat sheet と呼びます。）",
+        "ne": "\"Is the midterm open-book, or are we allowed a one-page cheat sheet?\" भन्दा फर्काउने जवाफ (कलेजमा शिक्षकले अनुमति दिएको सूत्र पानालाई सामान्य बोलीचालीमा 'cheat sheet' भनिन्छ, यो चिट चोर्ने अर्थमा होइन।)",
+        "zh": "当对方说“Is the midterm open-book, or are we allowed a one-page cheat sheet?”时的回应（在校园口语中，cheat sheet 指老师允许带进考场的公式或重点速查纸，并不是作弊。）",
+        "ko": "\"Is the midterm open-book, or are we allowed a one-page cheat sheet?\"라고 말을 걸어왔을 때의 대답 (대학 영어에서 cheat sheet는 부정행위가 아니라 교수님이 공식 허용한 요약 노트를 뜻해요.)"
+      },
+      "meaning": {
+        "en": "Checking allowed materials & supplies beforehand",
+        "ja": "教科書は持ち込み不可ですが、手書きのまとめシート1枚だけは持参できますよ。",
+        "ne": "किताब त लान पाइँदैन, तर हातले लेखेको एक पेजको चिट सिट चाहिँ लान मिल्छ।",
+        "zh": "不能翻教材，不过可以带一张手写的速查纸。",
+        "ko": "교재 반입은 안 되지만 손으로 적은 요약 노트 한 장은 지참할 수 있어요."
+      },
+      "scene": "classroom-campus",
+      "seed": 96,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l82-r-2",
+      "en": "We provide the blue books - just bring a pencil for the Scantron.",
+      "spokenText": "We provide the blue books, just bring a pencil for the Scantron.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "When someone says \"Is the midterm open-book, or are we allowed a one-page cheat sheet?\" (In campus speech, \"cheat sheet\" refers to an instructor-approved formula or summary page, never actual cheating.)",
+        "ja": "「Is the midterm open-book, or are we allowed a one-page cheat sheet?」と言われたときの返事（大学の英語では、教員公認の公式・要点まとめ用紙のことを普通に cheat sheet と呼びます。）",
+        "ne": "\"Is the midterm open-book, or are we allowed a one-page cheat sheet?\" भन्दा फर्काउने जवाफ (कलेजमा शिक्षकले अनुमति दिएको सूत्र पानालाई सामान्य बोलीचालीमा 'cheat sheet' भनिन्छ, यो चिट चोर्ने अर्थमा होइन।)",
+        "zh": "当对方说“Is the midterm open-book, or are we allowed a one-page cheat sheet?”时的回应（在校园口语中，cheat sheet 指老师允许带进考场的公式或重点速查纸，并不是作弊。）",
+        "ko": "\"Is the midterm open-book, or are we allowed a one-page cheat sheet?\"라고 말을 걸어왔을 때의 대답 (대학 영어에서 cheat sheet는 부정행위가 아니라 교수님이 공식 허용한 요약 노트를 뜻해요.)"
+      },
+      "meaning": {
+        "en": "Checking allowed materials & supplies beforehand",
+        "ja": "論述冊子は大学側で用意するので、マークシート用の鉛筆だけ持ってきてね。",
+        "ne": "ब्लु बुक हामी नै दिन्छौं, स्क्यान्ट्रनको लागि पेन्सिल मात्र ल्याउनुहोला।",
+        "zh": "答题册我们统一发，你只需带支填涂机读卡的铅笔就行。",
+        "ko": "서술형 책자는 나눠 드리니 OMR 마킹용 연필만 챙겨 오세요."
+      },
+      "scene": "classroom-campus",
+      "seed": 97,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l82-st-ex1",
+      "en": "Do we just keep a pencil and student ID out?",
+      "spokenText": "Do we just keep a pencil and student I D out?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep, everything else zipped in your bag under your seat.",
+        "spokenText": "Yep, everything else zipped in your bag under your seat."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "Checking desk rules before the exam starts - Confirming what belongs on your desk before the timer starts prevents proctors from flagging stray items later.",
+        "ja": "試験開始前に机の上に出せるものを確認する（試験開始前に机の上に出してよい物を確認しておくと、途中で持ち物を注意される心配がなくなります。）",
+        "ne": "परीक्षा सुरु हुनुअघि डेस्क नियम सोध्दा (समय सुरु हुनुअघि नै डेस्कमा राख्न मिल्ने सामान सोधेर पक्का गर्दा पछि निरीक्षकले टोकने झन्झट हुँदैन।)",
+        "zh": "开考前向监考确认桌面物品规定（开考前先确认桌面允许放什么，能避免考试途中因为多放了东西被监考提醒。）",
+        "ko": "시험 시작 전 책상 위 허용 물품 확인하기 (시험 시작 전에 책상 위 허용 물품을 미리 확인하면 시험 중 괜한 주의를 받을 일이 없어요.)"
+      },
+      "meaning": {
+        "en": "Checking desk rules before the exam starts",
+        "ja": "机の上には鉛筆と学生証だけ出しておけばいいですか？",
+        "ne": "हामीले बाहिर पेन्सिल र विद्यार्थी परिचयपत्र मात्र राख्ने हो?",
+        "zh": "桌面上只需要留铅笔和学生证吗？",
+        "ko": "책상 위에는 연필이랑 학생증만 꺼내 두면 되나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-r-3",
+      "en": "Yep, everything else zipped in your bag under your seat.",
+      "spokenText": "Yep, everything else zipped in your bag under your seat.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do we just keep a pencil and student ID out?\" (Confirming what belongs on your desk before the timer starts prevents proctors from flagging stray items later.)",
+        "ja": "「Do we just keep a pencil and student ID out?」と言われたときの返事（試験開始前に机の上に出してよい物を確認しておくと、途中で持ち物を注意される心配がなくなります。）",
+        "ne": "\"Do we just keep a pencil and student ID out?\" भन्दा फर्काउने जवाफ (समय सुरु हुनुअघि नै डेस्कमा राख्न मिल्ने सामान सोधेर पक्का गर्दा पछि निरीक्षकले टोकने झन्झट हुँदैन।)",
+        "zh": "当对方说“Do we just keep a pencil and student ID out?”时的回应（开考前先确认桌面允许放什么，能避免考试途中因为多放了东西被监考提醒。）",
+        "ko": "\"Do we just keep a pencil and student ID out?\"라고 말을 걸어왔을 때의 대답 (시험 시작 전에 책상 위 허용 물품을 미리 확인하면 시험 중 괜한 주의를 받을 일이 없어요.)"
+      },
+      "meaning": {
+        "en": "Checking desk rules before the exam starts",
+        "ja": "はい、それ以外はバッグにしまってチャックを閉め、椅子の下に置いてください。",
+        "ne": "हो, अरू सबै सामान झोलामा हालेर चेन बन्द गरी सिटमुनि राख्नुहोस्।",
+        "zh": "对，其他东西全放进包里拉好拉链，塞在椅子底下。",
+        "ko": "네, 나머지는 전부 가방에 넣어 지퍼를 잠그고 의자 아래에 두시면 됩니다."
+      },
+      "scene": "classroom-campus",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-st-ex5",
+      "en": "Sorry - could you clarify what question three is asking?",
+      "spokenText": "Sorry, could you clarify what question three is asking?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure, it's asking you to compare both cases, not list every step.",
+        "spokenText": "Sure, it's asking you to compare both cases, not list every step."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "Whispering to clarify wording or grab an extra blue book - Proctors can't give hints, yet they happily clarify unclear wording or typos and hand out extra blue books.",
+        "ja": "試験中に設問の意図や追加の論述冊子を小声で頼む（試験監督は答えのヒントは出せませんが、設問の表現の確認や追加冊子の配布にはすぐ応じてくれます。）",
+        "ne": "निरीक्षकसँग प्रश्नको भाषा वा थप ब्लु बुक बिस्तारै माग्दा (निरीक्षकले उत्तर त बताउँदैनन् तर प्रश्नको भाषा प्रस्ट पार्न र थप ब्लु बुक दिन तुरुन्तै मद्दत गर्छन्।)",
+        "zh": "考试中轻声核对题意或索要加页答题册（监考人员不能提示答案，但很乐意说明题干要求或递来新答题册。）",
+        "ko": "시험 중 감독관에게 문항 확인 및 추가 답안지 요청하기 (감독관이 힌트를 줄 순 없지만, 지시문 의미 확인이나 추가 답안지 배부는 흔쾌히 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Whispering to clarify wording or grab an extra blue book",
+        "ja": "すみません、問3が何を求めているのか表現を確認させていただけますか？",
+        "ne": "माफ गर्नुस्, तेस्रो प्रश्नले के सोध्न खोजेको हो प्रस्ट पारिदिनुहुन्छ कि?",
+        "zh": "不好意思，能请教一下第三题题干具体问的是哪方面吗？",
+        "ko": "죄송한데 3번 문항이 무엇을 묻는 건지 표현을 확인해 주실 수 있나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-st-ex6",
+      "en": "Could I grab one more blue book, please?",
+      "spokenText": "Could I grab one more blue book, please?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure, it's asking you to compare both cases, not list every step.",
+        "spokenText": "Sure, it's asking you to compare both cases, not list every step."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "Whispering to clarify wording or grab an extra blue book - Proctors can't give hints, yet they happily clarify unclear wording or typos and hand out extra blue books.",
+        "ja": "試験中に設問の意図や追加の論述冊子を小声で頼む（試験監督は答えのヒントは出せませんが、設問の表現の確認や追加冊子の配布にはすぐ応じてくれます。）",
+        "ne": "निरीक्षकसँग प्रश्नको भाषा वा थप ब्लु बुक बिस्तारै माग्दा (निरीक्षकले उत्तर त बताउँदैनन् तर प्रश्नको भाषा प्रस्ट पार्न र थप ब्लु बुक दिन तुरुन्तै मद्दत गर्छन्।)",
+        "zh": "考试中轻声核对题意或索要加页答题册（监考人员不能提示答案，但很乐意说明题干要求或递来新答题册。）",
+        "ko": "시험 중 감독관에게 문항 확인 및 추가 답안지 요청하기 (감독관이 힌트를 줄 순 없지만, 지시문 의미 확인이나 추가 답안지 배부는 흔쾌히 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Whispering to clarify wording or grab an extra blue book",
+        "ja": "論述用の冊子をもう1冊いただけますか？",
+        "ne": "कृपया मैले अर्को एउटा ब्लु बुक पाउन सक्छु?",
+        "zh": "请问能再给我一本论述答题册吗？",
+        "ko": "서술형 답안지 한 권만 더 받을 수 있을까요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-r-4b",
+      "en": "Sure, it's asking you to compare both cases, not list every step.",
+      "spokenText": "Sure, it's asking you to compare both cases, not list every step.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry - could you clarify what question three is asking?\" (Proctors can't give hints, yet they happily clarify unclear wording or typos and hand out extra blue books.)",
+        "ja": "「Sorry - could you clarify what question three is asking?」と言われたときの返事（試験監督は答えのヒントは出せませんが、設問の表現の確認や追加冊子の配布にはすぐ応じてくれます。）",
+        "ne": "\"Sorry - could you clarify what question three is asking?\" भन्दा फर्काउने जवाफ (निरीक्षकले उत्तर त बताउँदैनन् तर प्रश्नको भाषा प्रस्ट पार्न र थप ब्लु बुक दिन तुरुन्तै मद्दत गर्छन्।)",
+        "zh": "当对方说“Sorry - could you clarify what question three is asking?”时的回应（监考人员不能提示答案，但很乐意说明题干要求或递来新答题册。）",
+        "ko": "\"Sorry - could you clarify what question three is asking?\"라고 말을 걸어왔을 때의 대답 (감독관이 힌트를 줄 순 없지만, 지시문 의미 확인이나 추가 답안지 배부는 흔쾌히 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Whispering to clarify wording or grab an extra blue book",
+        "ja": "はい、手順を全部並べるのではなく、2つの事例を比較するよう求めていますよ。",
+        "ne": "हुन्छ, यसले हरेक चरण लेख्न नभई दुवै केसको तुलना गर्न खोजेको हो।",
+        "zh": "好的，这题是让你对比两个案例，不用把所有步骤都列出来。",
+        "ko": "네, 모든 단계를 나열하는 게 아니라 두 사례를 비교하라는 뜻이에요."
+      },
+      "scene": "classroom-campus",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-r-4",
+      "en": "Sure, here's a fresh blue book - good luck!",
+      "spokenText": "Sure, here's a fresh blue book, good luck!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry - could you clarify what question three is asking?\" (Proctors can't give hints, yet they happily clarify unclear wording or typos and hand out extra blue books.)",
+        "ja": "「Sorry - could you clarify what question three is asking?」と言われたときの返事（試験監督は答えのヒントは出せませんが、設問の表現の確認や追加冊子の配布にはすぐ応じてくれます。）",
+        "ne": "\"Sorry - could you clarify what question three is asking?\" भन्दा फर्काउने जवाफ (निरीक्षकले उत्तर त बताउँदैनन् तर प्रश्नको भाषा प्रस्ट पार्न र थप ब्लु बुक दिन तुरुन्तै मद्दत गर्छन्।)",
+        "zh": "当对方说“Sorry - could you clarify what question three is asking?”时的回应（监考人员不能提示答案，但很乐意说明题干要求或递来新答题册。）",
+        "ko": "\"Sorry - could you clarify what question three is asking?\"라고 말을 걸어왔을 때의 대답 (감독관이 힌트를 줄 순 없지만, 지시문 의미 확인이나 추가 답안지 배부는 흔쾌히 도와줘요.)"
+      },
+      "meaning": {
+        "en": "Whispering to clarify wording or grab an extra blue book",
+        "ja": "はいどうぞ、新しい冊子です。がんばって！",
+        "ne": "हुन्छ, लिनुहोस् नयाँ ब्लु बुक - शुभकामना!",
+        "zh": "好的，给您一本新的答题册 - 祝考试顺利！",
+        "ko": "네, 여기 새 답안지 있어요. 시험 잘 보세요!"
+      },
+      "scene": "classroom-campus",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-p-6",
+      "en": "Five minutes left - make sure your name is on your Scantron.",
+      "spokenText": "Five minutes left, make sure your name is on your Scantron.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Quick check - do essays go in the left pile?",
+        "spokenText": "Quick check, do essays go in the left pile?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "Confirming turn-in piles up front - A quick five-second check at the front desk avoids misplacing your Scantron or blue book in large lecture halls.",
+        "ja": "提出時に答案や下書き用紙の置き場所をさっと確認する（大教室の試験でも、提出時に5秒で確認しておけば提出ミスを防げます。）",
+        "ne": "कापी बुझाउँदा कुन चाङमा राख्ने भनी छिट्टै पक्का गर्दा (ठूलो हलमा ५ सेकेन्ड सोधेर पक्का गर्दा कापी अर्को चाङमा पर्ने गल्ती हुन पाउँदैन।)",
+        "zh": "交卷时快速确认答题卡、答题册与草稿纸的摆放位置（大阶梯教室考完交卷时花五秒问清，免得把答题卡和答题册放混。）",
+        "ko": "앞자리에서 답안지 제출 위치 빠르게 확인하기 (대형 강의실 시험에서도 5초만 짧게 확인하면 답안지를 잘못 내는 실수를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Confirming turn-in piles up front",
+        "ja": "残り5分です。マークシートに名前が書いてあるか確認してください。",
+        "ne": "पाँच मिनेट बाँकी छ - आफ्नो स्क्यान्ट्रनमा नाम लेखेको पक्का गर्नुहोला।",
+        "zh": "还剩五分钟，请确认答题卡上已经写好姓名。",
+        "ko": "5분 남았습니다. OMR 답안지에 이름이 적혀 있는지 확인하세요."
+      },
+      "scene": "classroom-campus",
+      "seed": 104,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-st-ex2",
+      "en": "Quick check - do essays go in the left pile?",
+      "spokenText": "Quick check, do essays go in the left pile?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "When someone says \"Five minutes left - make sure your name is on your Scantron.\" (A quick five-second check at the front desk avoids misplacing your Scantron or blue book in large lecture halls.)",
+        "ja": "「Five minutes left - make sure your name is on your Scantron.」と言われたときの返事（大教室の試験でも、提出時に5秒で確認しておけば提出ミスを防げます。）",
+        "ne": "\"Five minutes left - make sure your name is on your Scantron.\" भन्दा फर्काउने जवाफ (ठूलो हलमा ५ सेकेन्ड सोधेर पक्का गर्दा कापी अर्को चाङमा पर्ने गल्ती हुन पाउँदैन।)",
+        "zh": "当对方说“Five minutes left - make sure your name is on your Scantron.”时的回应（大阶梯教室考完交卷时花五秒问清，免得把答题卡和答题册放混。）",
+        "ko": "\"Five minutes left - make sure your name is on your Scantron.\"라고 말을 걸어왔을 때의 대답 (대형 강의실 시험에서도 5초만 짧게 확인하면 답안지를 잘못 내는 실수를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Confirming turn-in piles up front",
+        "ja": "ちょっと確認ですが、論述の解答は左の山に出しますか？",
+        "ne": "छोटो सोधपुछ - एस्सेको कापी देब्रेतिरको चाङमा राख्ने हो?",
+        "zh": "快速确认一下，论述答卷是放左边这一摞吗？",
+        "ko": "짧게 확인이요, 서술형 답안지는 왼쪽 더미에 내면 되나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 105,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-st-2",
+      "en": "Sorry, should I turn in the scratch paper too, or just the exam booklet?",
+      "spokenText": "Sorry, should I turn in the scratch paper too, or just the exam booklet?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Exam-Day Rules",
+        "ja": "試験当日のルール",
+        "ne": "परीक्षाका नियम",
+        "zh": "考场规则与交卷",
+        "ko": "시험장 규칙과 제출"
+      },
+      "contextCue": {
+        "en": "When someone says \"Five minutes left - make sure your name is on your Scantron.\" (A quick five-second check at the front desk avoids misplacing your Scantron or blue book in large lecture halls.)",
+        "ja": "「Five minutes left - make sure your name is on your Scantron.」と言われたときの返事（大教室の試験でも、提出時に5秒で確認しておけば提出ミスを防げます。）",
+        "ne": "\"Five minutes left - make sure your name is on your Scantron.\" भन्दा फर्काउने जवाफ (ठूलो हलमा ५ सेकेन्ड सोधेर पक्का गर्दा कापी अर्को चाङमा पर्ने गल्ती हुन पाउँदैन।)",
+        "zh": "当对方说“Five minutes left - make sure your name is on your Scantron.”时的回应（大阶梯教室考完交卷时花五秒问清，免得把答题卡和答题册放混。）",
+        "ko": "\"Five minutes left - make sure your name is on your Scantron.\"라고 말을 걸어왔을 때의 대답 (대형 강의실 시험에서도 5초만 짧게 확인하면 답안지를 잘못 내는 실수를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Confirming turn-in piles up front",
+        "ja": "すみません、下書き用紙も一緒に出しますか？それとも解答冊子だけでいいですか？",
+        "ne": "माफ गर्नुहोस्, रफ कागज पनि बुझाउनुपर्छ कि परीक्षाको पुस्तिका मात्र?",
+        "zh": "不好意思，草稿纸也要一起交吗，还是只交答卷册？",
+        "ko": "죄송한데 연습지도 같이 제출하나요, 아니면 답안지 책자만 내면 되나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 106,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-st-ex3",
+      "en": "Could we walk through how I can strengthen the next paper?",
+      "spokenText": "Could we walk through how I can strengthen the next paper?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Looking at the rubric, part two just needed tighter evidence.",
+        "spokenText": "Looking at the rubric, part two just needed tighter evidence."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "Asking how to strengthen your next paper - Framing your office hours visit around future growth instead of arguing past points makes instructors eager to coach you.",
+        "ja": "次回のレポートを良くする改善点を教授に聞く（「なぜ減点したか」と詰め寄るより「次回どう伸ばせるか」を聞くと、親身な指導を引き出せます。）",
+        "ne": "अर्को पेपर कसरी बलियो बनाउने भनी सोध्दा (पुरानो अंकमा बहस गर्नुभन्दा आगामी सुधारमा ध्यान दिँदा शिक्षकले खुसीसाथ राम्रो मार्गदर्शन दिनुहुन्छ।)",
+        "zh": "向老师请教下一篇论文该如何写得更扎实（围绕下一篇如何进步发问，能避免让老师产生防备心，收获实打实的指导。）",
+        "ko": "다음 과제 보완 방향 여쭤보기 (과거 점수를 따지기보다 다음 과제 성장 방향을 여쭤보면 훨씬 적극적으로 코칭해 주셔요.)"
+      },
+      "meaning": {
+        "en": "Asking how to strengthen your next paper",
+        "ja": "次回のレポートをさらに良くするためにどうすればいいか、一緒に見ていただけますか？",
+        "ne": "अर्को पेपर अझ बलियो बनाउन के गर्न सकिन्छ, एकपटक सँगै हेर्न मिल्छ कि?",
+        "zh": "能带我看看下一篇论文该怎么写得更扎实吗？",
+        "ko": "다음번 레포트를 더 탄탄하게 쓰려면 어떻게 하면 좋을지 같이 봐주실 수 있을까요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 107,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l82-r-7",
+      "en": "Looking at the rubric, part two just needed tighter evidence.",
+      "spokenText": "Looking at the rubric, part two just needed tighter evidence.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could we walk through how I can strengthen the next paper?\" (Framing your office hours visit around future growth instead of arguing past points makes instructors eager to coach you.)",
+        "ja": "「Could we walk through how I can strengthen the next paper?」と言われたときの返事（「なぜ減点したか」と詰め寄るより「次回どう伸ばせるか」を聞くと、親身な指導を引き出せます。）",
+        "ne": "\"Could we walk through how I can strengthen the next paper?\" भन्दा फर्काउने जवाफ (पुरानो अंकमा बहस गर्नुभन्दा आगामी सुधारमा ध्यान दिँदा शिक्षकले खुसीसाथ राम्रो मार्गदर्शन दिनुहुन्छ।)",
+        "zh": "当对方说“Could we walk through how I can strengthen the next paper?”时的回应（围绕下一篇如何进步发问，能避免让老师产生防备心，收获实打实的指导。）",
+        "ko": "\"Could we walk through how I can strengthen the next paper?\"라고 말을 걸어왔을 때의 대답 (과거 점수를 따지기보다 다음 과제 성장 방향을 여쭤보면 훨씬 적극적으로 코칭해 주셔요.)"
+      },
+      "meaning": {
+        "en": "Asking how to strengthen your next paper",
+        "ja": "採点基準で見ると、パート2の根拠をもう少し絞れるとぐっと良くなるよ。",
+        "ne": "रुब्रिकअनुसार हेर्दा दोस्रो भागमा अलि ठोस प्रमाण मात्र थप्नुपर्थ्यो।",
+        "zh": "对照评分细则看，第二部分只需要更紧凑有力的论据。",
+        "ko": "채점 기준표로 보면 파트 2의 근거만 조금 더 촘촘하게 뒷받침되면 좋았어요."
+      },
+      "scene": "classroom-campus",
+      "seed": 108,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l82-st-5-chunk1",
+      "en": "Hi, I have a draft due Friday.",
+      "spokenText": "Hi, I have a draft due Friday.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "For sure! Also, you can book tutoring slots online before Friday.",
+        "spokenText": "For sure! Also, you can book tutoring slots online before Friday."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "Setting a goal at the writing center - Naming one or two priorities like structure or flow helps a writing tutor make the most of a short session.",
+        "ja": "ライティング指導で見てもらいたい重点を伝える（「構成や流れを見たい」と重点を1〜2点絞って伝えると、短い指導時間でも的確なアドバイスがもらえます。）",
+        "ne": "राइटिङ ट्युटोरिङमा लक्ष्य तोक्दा (ढाँचा वा प्रवाहजस्ता एक-दुई मुख्य कुरा सुरुमै तोक्दा छोटो ट्युटोरिङ सत्र निकै उपयोगी बन्छ।)",
+        "zh": "在写作辅导时明确提出想改进的重点（一开始就点明想重点看结构还是行文逻辑，能让辅导员在短时间内给你更有针对性的修改建议。）",
+        "ko": "글쓰기 튜터링에서 상담 목표 정하기 (글의 구조나 흐름처럼 한두 가지 목표를 먼저 짚어 주면 짧은 튜터링 시간도 알차게 쓸 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Setting a goal at the writing center",
+        "ja": "金曜締切の下書きがあるのですが、今日は構成と全体の流れを中心に見ていただけますか？",
+        "ne": "शुक्रबार बुझाउनुपर्ने ड्राफ्ट छ - आज हामी यसको ढाँचा र प्रवाहमा केन्द्रित हुन सक्छौँ कि?",
+        "zh": "我有一篇周五截止的初稿，今天能重点帮我看看结构和行文逻辑吗？",
+        "ko": "금요일 마감인 초안이 있는데 오늘은 글의 구조와 흐름 위주로 봐주실 수 있을까요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 109,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l82-st-5-chunk2",
+      "en": "Could we focus on structure and flow today?",
+      "spokenText": "Could we focus on structure and flow today?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "Setting a goal at the writing center - Naming one or two priorities like structure or flow helps a writing tutor make the most of a short session.",
+        "ja": "ライティング指導で見てもらいたい重点を伝える（「構成や流れを見たい」と重点を1〜2点絞って伝えると、短い指導時間でも的確なアドバイスがもらえます。）",
+        "ne": "राइटिङ ट्युटोरिङमा लक्ष्य तोक्दा (ढाँचा वा प्रवाहजस्ता एक-दुई मुख्य कुरा सुरुमै तोक्दा छोटो ट्युटोरिङ सत्र निकै उपयोगी बन्छ।)",
+        "zh": "在写作辅导时明确提出想改进的重点（一开始就点明想重点看结构还是行文逻辑，能让辅导员在短时间内给你更有针对性的修改建议。）",
+        "ko": "글쓰기 튜터링에서 상담 목표 정하기 (글의 구조나 흐름처럼 한두 가지 목표를 먼저 짚어 주면 짧은 튜터링 시간도 알차게 쓸 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Setting a goal at the writing center",
+        "ja": "金曜締切の下書きがあるのですが、今日は構成と全体の流れを中心に見ていただけますか？",
+        "ne": "शुक्रबार बुझाउनुपर्ने ड्राफ्ट छ - आज हामी यसको ढाँचा र प्रवाहमा केन्द्रित हुन सक्छौँ कि?",
+        "zh": "我有一篇周五截止的初稿，今天能重点帮我看看结构和行文逻辑吗？",
+        "ko": "금요일 마감인 초안이 있는데 오늘은 글의 구조와 흐름 위주로 봐주실 수 있을까요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 110,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l82-r-8",
+      "en": "For sure! Also, you can book tutoring slots online before Friday.",
+      "spokenText": "For sure! Also, you can book tutoring slots online before Friday.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi, I have a draft due Friday - could we focus on structure and flow today?\" (Naming one or two priorities like structure or flow helps a writing tutor make the most of a short session.)",
+        "ja": "「Hi, I have a draft due Friday - could we focus on structure and flow today?」と言われたときの返事（「構成や流れを見たい」と重点を1〜2点絞って伝えると、短い指導時間でも的確なアドバイスがもらえます。）",
+        "ne": "\"Hi, I have a draft due Friday - could we focus on structure and flow today?\" भन्दा फर्काउने जवाफ (ढाँचा वा प्रवाहजस्ता एक-दुई मुख्य कुरा सुरुमै तोक्दा छोटो ट्युटोरिङ सत्र निकै उपयोगी बन्छ।)",
+        "zh": "当对方说“Hi, I have a draft due Friday - could we focus on structure and flow today?”时的回应（一开始就点明想重点看结构还是行文逻辑，能让辅导员在短时间内给你更有针对性的修改建议。）",
+        "ko": "\"Hi, I have a draft due Friday - could we focus on structure and flow today?\"라고 말을 걸어왔을 때의 대답 (글의 구조나 흐름처럼 한두 가지 목표를 먼저 짚어 주면 짧은 튜터링 시간도 알차게 쓸 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Setting a goal at the writing center",
+        "ja": "もちろん！あと、金曜前にオンラインで指導枠の予約もできるからね。",
+        "ne": "पक्कै पनि! साथै शुक्रबारअघि अनलाइनबाट ट्युटोरिङ स्लट बुक गर्न मिल्छ है।",
+        "zh": "没问题！另外周五前还可以在网上预约辅导时段。",
+        "ko": "물론이죠! 그리고 금요일 전까지 온라인으로 튜터링 시간도 예약할 수 있어요."
+      },
+      "scene": "classroom-campus",
+      "seed": 111,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-st-ex4",
+      "en": "Question four says 6 out of 10 - what did I miss there?",
+      "spokenText": "Question four says six out of ten, what did I miss there?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Oh, math slip - that's 8 out of 10! No regrade form needed.",
+        "spokenText": "Oh, math slip, that's eight out of ten! No regrade form needed."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "Checking a scoring slip or asking for a regrade calmly - Asking what you missed lets graders catch genuine math slips without feeling accused or defensive.",
+        "ja": "採点の疑問点や計算ミスがないか穏やかに確認・再採点申請をする（「どこが足りなかったか知りたい」と聞くことで、採点ミスがあっても気まずさなく直してもらえます。）",
+        "ne": "नम्बर जोडाइ वा रुब्रिकमा के छुट्यो भनी शान्त भई पुनः जाँच माग्दा ('के छुटेछ बुझ्न खोजेको' भन्दा साँच्चै जोडाइ गल्ती भए पनि बिनाअप्ठ्यारो सच्याइन्छ।)",
+        "zh": "平和地核对小题失分原因，并提出复核改分请求（以“想了解漏了哪一点”来发问，即使真是算分失误，老师也能毫无负担地帮你改过来。）",
+        "ko": "감점 사유를 부드럽게 묻거나 재채점 요청하기 ('어떤 부분이 부족했는지 이해하고 싶다'고 물으면 단순 합산 실수도 어색함 없이 바로잡아 주셔요.)"
+      },
+      "meaning": {
+        "en": "Checking a scoring slip or asking for a regrade calmly",
+        "ja": "問4が10点中6点になっていたのですが、どこが足りなかったのでしょうか？",
+        "ne": "चौथो प्रश्नमा १० मा ६ रहेछ, त्यहाँ मैले के छुटाएछु होला?",
+        "zh": "第四题显示 10 分得了 6 分，请问我是漏掉了哪一点？",
+        "ko": "4번 문항이 10점 만점에 6점으로 되어 있던데, 어떤 부분이 부족했나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 112,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-p-10-chunk1",
+      "en": "There may be a quick math slip on page two.",
+      "spokenText": "There may be a quick math slip on page two.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Oh, math slip - that's 8 out of 10! No regrade form needed.",
+        "spokenText": "Oh, math slip, that's eight out of ten! No regrade form needed."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "Checking a scoring slip or asking for a regrade calmly - Asking what you missed lets graders catch genuine math slips without feeling accused or defensive.",
+        "ja": "採点の疑問点や計算ミスがないか穏やかに確認・再採点申請をする（「どこが足りなかったか知りたい」と聞くことで、採点ミスがあっても気まずさなく直してもらえます。）",
+        "ne": "नम्बर जोडाइ वा रुब्रिकमा के छुट्यो भनी शान्त भई पुनः जाँच माग्दा ('के छुटेछ बुझ्न खोजेको' भन्दा साँच्चै जोडाइ गल्ती भए पनि बिनाअप्ठ्यारो सच्याइन्छ।)",
+        "zh": "平和地核对小题失分原因，并提出复核改分请求（以“想了解漏了哪一点”来发问，即使真是算分失误，老师也能毫无负担地帮你改过来。）",
+        "ko": "감점 사유를 부드럽게 묻거나 재채점 요청하기 ('어떤 부분이 부족했는지 이해하고 싶다'고 물으면 단순 합산 실수도 어색함 없이 바로잡아 주셔요.)"
+      },
+      "meaning": {
+        "en": "Checking a scoring slip or asking for a regrade calmly",
+        "ja": "2ページ目に少し計算ミスがありそうなのですが、再採点をお願いできますか？",
+        "ne": "दोस्रो पानामा अंक जोडाइमा थोरै गल्ती भएजस्तो छ, पुनः जाँचको अनुरोध गर्न मिल्छ?",
+        "zh": "第二页可能有个小算分失误，请问可以申请复核改分吗？",
+        "ko": "2쪽 점수 합산에 착오가 있는 것 같은데 재채점 요청을 드려도 될까요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 113,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-p-10-chunk2",
+      "en": "Can I request a regrade?",
+      "spokenText": "Can I request a regrade?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "Checking a scoring slip or asking for a regrade calmly - Asking what you missed lets graders catch genuine math slips without feeling accused or defensive.",
+        "ja": "採点の疑問点や計算ミスがないか穏やかに確認・再採点申請をする（「どこが足りなかったか知りたい」と聞くことで、採点ミスがあっても気まずさなく直してもらえます。）",
+        "ne": "नम्बर जोडाइ वा रुब्रिकमा के छुट्यो भनी शान्त भई पुनः जाँच माग्दा ('के छुटेछ बुझ्न खोजेको' भन्दा साँच्चै जोडाइ गल्ती भए पनि बिनाअप्ठ्यारो सच्याइन्छ।)",
+        "zh": "平和地核对小题失分原因，并提出复核改分请求（以“想了解漏了哪一点”来发问，即使真是算分失误，老师也能毫无负担地帮你改过来。）",
+        "ko": "감점 사유를 부드럽게 묻거나 재채점 요청하기 ('어떤 부분이 부족했는지 이해하고 싶다'고 물으면 단순 합산 실수도 어색함 없이 바로잡아 주셔요.)"
+      },
+      "meaning": {
+        "en": "Checking a scoring slip or asking for a regrade calmly",
+        "ja": "2ページ目に少し計算ミスがありそうなのですが、再採点をお願いできますか？",
+        "ne": "दोस्रो पानामा अंक जोडाइमा थोरै गल्ती भएजस्तो छ, पुनः जाँचको अनुरोध गर्न मिल्छ?",
+        "zh": "第二页可能有个小算分失误，请问可以申请复核改分吗？",
+        "ko": "2쪽 점수 합산에 착오가 있는 것 같은데 재채점 요청을 드려도 될까요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 114,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-r-9",
+      "en": "Oh, math slip - that's 8 out of 10! No regrade form needed.",
+      "spokenText": "Oh, math slip, that's eight out of ten! No regrade form needed.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "When someone says \"Question four says 6 out of 10 - what did I miss there?\" (Asking what you missed lets graders catch genuine math slips without feeling accused or defensive.)",
+        "ja": "「Question four says 6 out of 10 - what did I miss there?」と言われたときの返事（「どこが足りなかったか知りたい」と聞くことで、採点ミスがあっても気まずさなく直してもらえます。）",
+        "ne": "\"Question four says 6 out of 10 - what did I miss there?\" भन्दा फर्काउने जवाफ ('के छुटेछ बुझ्न खोजेको' भन्दा साँच्चै जोडाइ गल्ती भए पनि बिनाअप्ठ्यारो सच्याइन्छ।)",
+        "zh": "当对方说“Question four says 6 out of 10 - what did I miss there?”时的回应（以“想了解漏了哪一点”来发问，即使真是算分失误，老师也能毫无负担地帮你改过来。）",
+        "ko": "\"Question four says 6 out of 10 - what did I miss there?\"라고 말을 걸어왔을 때의 대답 ('어떤 부분이 부족했는지 이해하고 싶다'고 물으면 단순 합산 실수도 어색함 없이 바로잡아 주셔요.)"
+      },
+      "meaning": {
+        "en": "Checking a scoring slip or asking for a regrade calmly",
+        "ja": "あ、足し算のミスだね。8点に直すから再採点申請は出さなくていいよ！",
+        "ne": "ओहो, जोडाइ गल्ती भएछ - त्यो १० मा ८ हो! पुनः जाँचको फारम भर्नु पर्दैन।",
+        "zh": "噢算错分了 - 应该是 8 分！不用交复核表了，我这就给你改过来。",
+        "ko": "아, 합산 실수였네요. 10점 만점에 8점이에요! 재채점 신청서 안 내셔도 돼요."
+      },
+      "scene": "classroom-campus",
+      "seed": 115,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-r-10",
+      "en": "Happy to check it during an office hours review on Tuesday.",
+      "spokenText": "Happy to check it during an office hours review on Tuesday.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "When someone says \"Question four says 6 out of 10 - what did I miss there?\" (Asking what you missed lets graders catch genuine math slips without feeling accused or defensive.)",
+        "ja": "「Question four says 6 out of 10 - what did I miss there?」と言われたときの返事（「どこが足りなかったか知りたい」と聞くことで、採点ミスがあっても気まずさなく直してもらえます。）",
+        "ne": "\"Question four says 6 out of 10 - what did I miss there?\" भन्दा फर्काउने जवाफ ('के छुटेछ बुझ्न खोजेको' भन्दा साँच्चै जोडाइ गल्ती भए पनि बिनाअप्ठ्यारो सच्याइन्छ।)",
+        "zh": "当对方说“Question four says 6 out of 10 - what did I miss there?”时的回应（以“想了解漏了哪一点”来发问，即使真是算分失误，老师也能毫无负担地帮你改过来。）",
+        "ko": "\"Question four says 6 out of 10 - what did I miss there?\"라고 말을 걸어왔을 때의 대답 ('어떤 부분이 부족했는지 이해하고 싶다'고 물으면 단순 합산 실수도 어색함 없이 바로잡아 주셔요.)"
+      },
+      "meaning": {
+        "en": "Checking a scoring slip or asking for a regrade calmly",
+        "ja": "火曜日のオフィスアワー見直しで喜んで一緒に確認するよ。",
+        "ne": "मंगलबारको अफिस आवर्स समीक्षामा सँगै हेर्न मिल्छ नि।",
+        "zh": "周二答疑复盘试卷时很乐意帮你再核对一下。",
+        "ko": "화요일 오피스 아워 시험지 복기 시간에 기꺼이 같이 확인해 볼게요."
+      },
+      "scene": "classroom-campus",
+      "seed": 116,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-p-11",
+      "en": "Will you curve the midterm, or are there any extra credit options?",
+      "spokenText": "Will you curve the midterm, or are there any extra credit options?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "We're adding a small curve and one extra credit lab next week.",
+        "spokenText": "We're adding a small curve and one extra credit lab next week."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "Asking about curves, extra credit & pass/fail deadlines - Checking curve policies and pass/fail deadlines early keeps your options open before final grades lock in.",
+        "ja": "カーブ調整・追加課題・合否評価（Pass/Fail）の締切を確認する（期末後に慌てる前に、スコア調整や合否評価の締切を早めに確認しておくと選択肢が広がります。）",
+        "ne": "कर्व, अतिरिक्त अंक र पास/फेल छान्ने म्यादबारे सोध्दा (अन्तिम ग्रेड तय हुनुअघि नै कर्व र पास/फेलको म्याद बुझ्दा सही निर्णय लिन सजिलो हुन्छ।)",
+        "zh": "询问调分曲线、额外加分以及及格制转换截止时间（提前了解调分规则、加分机会与及格制截止日，能避免期末措手不及。）",
+        "ko": "점수 보정, 추가 과제 및 패스/논패스 전환 마감 확인하기 (최종 성적이 확정되기 전에 점수 보정이나 패스/논패스 전환 기한을 미리 확인해 두면 선택의 폭이 넓어져요.)"
+      },
+      "meaning": {
+        "en": "Asking about curves, extra credit & pass/fail deadlines",
+        "ja": "中間試験にカーブ調整は入りますか？または加点課題（extra credit）はありますか？",
+        "ne": "मिडटर्ममा कर्व लाग्छ कि, वा कुनै अतिरिक्त अंक (एक्स्ट्रा क्रेडिट) को विकल्प छ?",
+        "zh": "这次期中会按曲线调分吗，或者还有额外加分机会吗？",
+        "ko": "중간고사 점수 보정(커브)이 들어가나요, 아니면 추가 학점 과제가 있나요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 117,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-p-12",
+      "en": "When is the deadline to switch this class to pass/fail?",
+      "spokenText": "When is the deadline to switch this class to pass fail?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "We're adding a small curve and one extra credit lab next week.",
+        "spokenText": "We're adding a small curve and one extra credit lab next week."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "Asking about curves, extra credit & pass/fail deadlines - Checking curve policies and pass/fail deadlines early keeps your options open before final grades lock in.",
+        "ja": "カーブ調整・追加課題・合否評価（Pass/Fail）の締切を確認する（期末後に慌てる前に、スコア調整や合否評価の締切を早めに確認しておくと選択肢が広がります。）",
+        "ne": "कर्व, अतिरिक्त अंक र पास/फेल छान्ने म्यादबारे सोध्दा (अन्तिम ग्रेड तय हुनुअघि नै कर्व र पास/फेलको म्याद बुझ्दा सही निर्णय लिन सजिलो हुन्छ।)",
+        "zh": "询问调分曲线、额外加分以及及格制转换截止时间（提前了解调分规则、加分机会与及格制截止日，能避免期末措手不及。）",
+        "ko": "점수 보정, 추가 과제 및 패스/논패스 전환 마감 확인하기 (최종 성적이 확정되기 전에 점수 보정이나 패스/논패스 전환 기한을 미리 확인해 두면 선택의 폭이 넓어져요.)"
+      },
+      "meaning": {
+        "en": "Asking about curves, extra credit & pass/fail deadlines",
+        "ja": "この授業を合否評価（Pass/Fail）に切り替える締切はいつですか？",
+        "ne": "यो कक्षालाई पास/फेल विकल्पमा सार्ने अन्तिम म्याद कहिलेसम्म हो?",
+        "zh": "把这门课改成及格/不及格制评分的截止日期是什么时候？",
+        "ko": "이 수업을 패스/논패스 평가로 전환할 수 있는 마감일이 언제인가요?"
+      },
+      "scene": "classroom-campus",
+      "seed": 118,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-r-11",
+      "en": "We're adding a small curve and one extra credit lab next week.",
+      "spokenText": "We're adding a small curve and one extra credit lab next week.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "When someone says \"Will you curve the midterm, or are there any extra credit options?\" (Checking curve policies and pass/fail deadlines early keeps your options open before final grades lock in.)",
+        "ja": "「Will you curve the midterm, or are there any extra credit options?」と言われたときの返事（期末後に慌てる前に、スコア調整や合否評価の締切を早めに確認しておくと選択肢が広がります。）",
+        "ne": "\"Will you curve the midterm, or are there any extra credit options?\" भन्दा फर्काउने जवाफ (अन्तिम ग्रेड तय हुनुअघि नै कर्व र पास/फेलको म्याद बुझ्दा सही निर्णय लिन सजिलो हुन्छ।)",
+        "zh": "当对方说“Will you curve the midterm, or are there any extra credit options?”时的回应（提前了解调分规则、加分机会与及格制截止日，能避免期末措手不及。）",
+        "ko": "\"Will you curve the midterm, or are there any extra credit options?\"라고 말을 걸어왔을 때의 대답 (최종 성적이 확정되기 전에 점수 보정이나 패스/논패스 전환 기한을 미리 확인해 두면 선택의 폭이 넓어져요.)"
+      },
+      "meaning": {
+        "en": "Asking about curves, extra credit & pass/fail deadlines",
+        "ja": "少しカーブ調整を入れて、来週ボーナス課題のラボも1つ出す予定だよ。",
+        "ne": "हामी थोरै कर्व र अर्को हप्ता एक अतिरिक्त अंक आउने ल्याब थप्दै छौं।",
+        "zh": "我们会稍微拉一下分，下周还会有一个额外加分实验。",
+        "ko": "약간의 점수 보정을 넣고 다음 주에 추가 점수 실습도 하나 열 거예요."
+      },
+      "scene": "classroom-campus",
+      "seed": 119,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l82-r-12",
+      "en": "Next Friday - check with your advisor before switching to pass/fail.",
+      "spokenText": "Next Friday, check with your advisor before switching to pass fail.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Grades & Feedback",
+        "ja": "成績相談と講評",
+        "ne": "नतिजा र फिडब्याक",
+        "zh": "成绩复盘与反馈",
+        "ko": "성적 상담과 피드백"
+      },
+      "contextCue": {
+        "en": "When someone says \"Will you curve the midterm, or are there any extra credit options?\" (Checking curve policies and pass/fail deadlines early keeps your options open before final grades lock in.)",
+        "ja": "「Will you curve the midterm, or are there any extra credit options?」と言われたときの返事（期末後に慌てる前に、スコア調整や合否評価の締切を早めに確認しておくと選択肢が広がります。）",
+        "ne": "\"Will you curve the midterm, or are there any extra credit options?\" भन्दा फर्काउने जवाफ (अन्तिम ग्रेड तय हुनुअघि नै कर्व र पास/फेलको म्याद बुझ्दा सही निर्णय लिन सजिलो हुन्छ।)",
+        "zh": "当对方说“Will you curve the midterm, or are there any extra credit options?”时的回应（提前了解调分规则、加分机会与及格制截止日，能避免期末措手不及。）",
+        "ko": "\"Will you curve the midterm, or are there any extra credit options?\"라고 말을 걸어왔을 때의 대답 (최종 성적이 확정되기 전에 점수 보정이나 패스/논패스 전환 기한을 미리 확인해 두면 선택의 폭이 넓어져요.)"
+      },
+      "meaning": {
+        "en": "Asking about curves, extra credit & pass/fail deadlines",
+        "ja": "来週金曜までだよ。合否評価に変える前に履修アドバイザーにも確認してね。",
+        "ne": "अर्को शुक्रबारसम्म छ - पास/फेलमा सार्नुअघि आफ्नो एडभाइजरसँग सल्लाह गर है।",
+        "zh": "下周五截止，切及格制之前记得先找学业顾问确认一下。",
+        "ko": "다음 주 금요일까지예요. 전환하기 전에 지도교수·어드바이저와 먼저 상의해 보세요."
+      },
+      "scene": "classroom-campus",
+      "seed": 120,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l82-q1",
+      "prompt": {
+        "en": "Before the exam begins, the proctor announces, \"Phones and smartwatches off and zipped in your bags, please.\" How do you quickly confirm what stays on your desk?",
+        "ja": "試験開始前、監督者から「Phones and smartwatches off and zipped in your bags, please.」と指示がありました。机の上に出しておくものを手短に確認するにはどう言いますか？",
+        "ne": "परीक्षा सुरु हुनुअघि निरीक्षकले \"Phones and smartwatches off and zipped in your bags, please.\" भन्नुहुन्छ। डेस्कमा के-के मात्र राख्ने भनी छोटकरीमा कसरी पक्का गर्नुहुन्छ?",
+        "zh": "开考前监考老师宣布：“Phones and smartwatches off and zipped in your bags, please.” 你怎么快速确认桌上留哪些物品？",
+        "ko": "시험 시작 전 감독관이 \"Phones and smartwatches off and zipped in your bags, please.\"라고 안내합니다. 책상 위에 무엇만 꺼내 두면 되는지 짧게 확인하려면 어떻게 말할까요?"
+      },
+      "options": [
+        "Got it - do we just keep a pencil and student ID out?",
+        "I promise not to look at my watch on the desk.",
+        "Why do you distrust smartwatches?",
+        "My phone is silent mode on my table."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Got it - do we just keep a pencil and student ID out?\" shows immediate compliance while confirming exact desk rules.",
+        "ja": "「Got it - do we just keep a pencil and student ID out?」は、指示にすぐ従いつつ机の上のルールを簡潔に確認できます。",
+        "ne": "\"Got it - do we just keep a pencil and student ID out?\" ले नियम तुरुन्त मान्दै डेस्कमा राख्ने सामानबारे स्पष्ट पक्का गर्छ।",
+        "zh": "“Got it - do we just keep a pencil and student ID out?”既表示立刻配合，又清楚确认了桌面要求。",
+        "ko": "'Got it - do we just keep a pencil and student ID out?'은 안내를 바로 따르면서 책상 위 허용 물품을 깔끔하게 확인하는 말이에요."
+      }
+    },
+    {
+      "id": "l82-q2",
+      "prompt": {
+        "en": "While reviewing your draft, your professor asks, \"Have you checked out the Writing Center yet?\" You haven't gone before. What is a natural reply?",
+        "ja": "下書きを見直しているとき、教授から「Have you checked out the Writing Center yet?」と聞かれました。まだ行ったことがない場合、どう自然に返しますか？",
+        "ne": "तपाईंको ड्राफ्ट हेर्दै गर्दा प्रोफेसरले \"Have you checked out the Writing Center yet?\" भनेर सोध्नुहुन्छ। अझै जानुभएको छैन भने कसरी स्वाभाविक जवाफ दिनुहुन्छ?",
+        "zh": "教授看你的初稿时问：“Have you checked out the Writing Center yet?” 你还没去过，怎么回答最自然？",
+        "ko": "초안을 봐주시던 교수님이 \"Have you checked out the Writing Center yet?\"이라고 물으십니다. 아직 가 본 적이 없다면 어떻게 자연스럽게 답할까요?"
+      },
+      "options": [
+        "No, tutoring centers are only for bad writers.",
+        "I refuse outside assistance.",
+        "Not yet, actually - can you book slots online?",
+        "What is the meaning of center?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Not yet, actually - can you book slots online?\" sounds open to coaching and moves straight to taking action.",
+        "ja": "「Not yet, actually - can you book slots online?」と返すと、アドバイスを前向きに受け止めてすぐ行動に移す姿勢が伝わります。",
+        "ne": "\"Not yet, actually - can you book slots online?\" ले सुझावप्रति सकारात्मक रुचि र तुरुन्त कदम चाल्ने तत्परता देखाउँछ।",
+        "zh": "“Not yet, actually - can you book slots online?”展现出乐于接受建议并准备马上预约的积极态度。",
+        "ko": "'Not yet, actually - can you book slots online?'이라고 답하면 조언을 열린 마음으로 받아들이고 바로 실행하려는 인상을 줘요."
+      }
+    },
+    {
+      "id": "l82-q3",
+      "prompt": {
+        "en": "A week before the midterm, you want to clarify whether notes or a summary sheet are permitted in the exam. How do you ask?",
+        "ja": "中間試験の1週間前、ノートや1枚のまとめシートの持ち込みが認められるか確認したいです。どう質問しますか？",
+        "ne": "मिडटर्मको एक हप्ताअघि परीक्षामा नोट वा एक पेजको सारांश सिट लान पाइन्छ कि पाइँदैन भनेर कसरी सोध्नुहुन्छ?",
+        "zh": "期中考试前一周，你想确认考场上能不能看笔记或带一页总结纸，该怎么问？",
+        "ko": "중간고사 일주일 전, 노트나 한 장짜리 요약본 반입이 허용되는지 확인하려면 어떻게 질문할까요?"
+      },
+      "options": [
+        "Can we cheat on the midterm exam?",
+        "Is the midterm open-note, or are we allowed a one-page cheat sheet?",
+        "Do I have to memorize everything?",
+        "Give us formulas during the test."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "In campus English, \"open-note\" and \"a one-page cheat sheet\" are the standard, above-board terms for instructor-approved reference sheets.",
+        "ja": "大学の英語では、教員公認のまとめ用紙のことを「a one-page cheat sheet」、ノート持ち込み可を「open-note」と普通に呼びます。",
+        "ne": "क्याम्पस अंग्रेजीमा शिक्षकले अनुमति दिएको सूत्र/सारांश पानालाई \"a one-page cheat sheet\" र नोट हेर्न मिल्ने परीक्षालाई \"open-note\" भनिन्छ।",
+        "zh": "在校园英语里，“open-note”和“a one-page cheat sheet”是指经老师批准携带的参考笔记或单页速查纸，并非作弊。",
+        "ko": "대학 영어에서 'open-note'와 'a one-page cheat sheet'는 교수님이 공식 허용한 참고 노트와 단면·양면 요약지를 뜻하는 표준 표현이에요."
+      }
+    },
+    {
+      "id": "l82-q4",
+      "prompt": {
+        "en": "You sit down for a 30-minute session at the campus Writing Center with an essay due Friday. How do you set a clear goal for the tutor?",
+        "ja": "金曜締切のエッセイを持って、学内ライティングセンターの30分枠に座りました。チューターに今日の目的をわかりやすく伝えるにはどう言いますか？",
+        "ne": "शुक्रबार बुझाउनुपर्ने एस्से लिएर क्याम्पस राइटिङ सेन्टरको ३० मिनेटे सेसनमा बस्नुभयो। ट्युटरलाई आजको स्पष्ट लक्ष्य कसरी बताउनुहुन्छ?",
+        "zh": "你带着周五截止的论文坐进校园写作中心的 30 分钟辅导时段。怎么给辅导员设定清晰的目标？",
+        "ko": "금요일 마감인 에세이를 들고 교내 라이팅 센터 30분 상담 자리에 앉았습니다. 튜터에게 오늘의 목표를 어떻게 명확히 전달할까요?"
+      },
+      "options": [
+        "Rewrite this essay for me so I get an A.",
+        "Fix every grammar mistake while I check my phone.",
+        "Read this and tell me my score.",
+        "Hi, I have a draft due Friday - could we focus on structure and flow today?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Naming your deadline and two specific priorities (\"structure and flow\") helps a Writing Center tutor coach you effectively.",
+        "ja": "締切と重点項目（structure and flow）を具体的に伝えることで、30分のセッションを最大限有効に使えます。",
+        "ne": "बुझाउने मिति र मुख्य प्राथमिकता (\"structure and flow\") तोकेर भन्नाले ट्युटरलाई ३० मिनेटभित्र प्रभावकारी सल्लाह दिन सजिलो हुन्छ।",
+        "zh": "点明截止时间和两个具体重点（“structure and flow”），能让写作辅导员在半小时内给你最高效的指导。",
+        "ko": "마감일과 집중하고 싶은 두 가지 포인트('structure and flow')를 짚어 주면 짧은 상담 시간을 훨씬 알차게 쓸 수 있어요."
+      }
+    },
+    {
+      "id": "l82-q5",
+      "prompt": {
+        "en": "You got a B- on an essay you worked hard on and visit office hours to get feedback without putting the instructor on the defensive. What should you say?",
+        "ja": "一生懸命書いたエッセイがBマイナスでした。先生を身構えさせずにオフィスアワーで有意義なフィードバックをもらうには、どう切り出しますか？",
+        "ne": "मेहनत गरेको एस्सेमा B- आयो र शिक्षकलाई प्रतिरक्षात्मक नबनाई अफिस आवर्समा राम्रो फिडब्याक लिन चाहनुहुन्छ। तपाईं के भन्नुहुन्छ?",
+        "zh": "你认真写的论文只拿了 B-，去答疑时间想获得有效反馈又不让老师产生防备心，该怎么开口？",
+        "ko": "열심히 쓴 에세이에서 B-를 받아 오피스 아워를 찾았습니다. 교수님이 방어적으로 느끼지 않게 피드백을 구하려면 어떻게 말할까요?"
+      },
+      "options": [
+        "Why did you take points off when I worked all weekend?",
+        "Change my grade to an A- please.",
+        "Thanks for the comments on my paper - could we walk through how I can strengthen the next one?",
+        "Your grading rubric was unfair to me."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Asking how to strengthen the next paper invites constructive coaching instead of triggering a defensive argument over past points.",
+        "ja": "「なぜ減点したのか」と詰め寄るのではなく「次回どう伸ばせるか」を聞くことで、丁寧な指導を引き出せ、採点の見直しにも応じてもらいやすくなります。",
+        "ne": "नम्बर किन काटियो भनेर झगडा गर्नुभन्दा अर्को पेपर कसरी सुधार्ने भनी सोध्दा रचनात्मक सिकाइ र खुला सहयोग पाइन्छ।",
+        "zh": "请教“下一篇怎样写得更好”能换来悉心指导，避免陷入争分对立。",
+        "ko": "왜 감점했냐고 따지기보다 다음 과제를 어떻게 보완할지 여쭤보면 훨씬 실질적이고 우호적인 코칭을 받을 수 있어요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 81,
+    "title": "Professor Office Hours & Asking for Extensions",
+    "localizedTitle": {
+      "en": "Professor Office Hours & Asking for Extensions",
+      "ja": "教授のオフィスアワーと締切延長のお願い",
+      "ne": "प्रोफेसरको अफिस आवर्स र म्याद थप्ने अनुरोध",
+      "zh": "教授办公答疑时间与申请延期",
+      "ko": "교수님 오피스 아워 방문과 마감 연장 요청"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 83,
+    "title": "Networking, Coffee Chats & Asking for Referrals",
+    "localizedTitle": {
+      "en": "Networking, Coffee Chats & Asking for Referrals",
+      "ja": "ネットワーキング・コーヒーチャット・リファラル依頼",
+      "ne": "नेटवर्किङ, कफी च्याट र रेफरल माग्ने कला",
+      "zh": "职场社交、咖啡闲聊与请求内推",
+      "ko": "네트워킹, 커피챗과 사내 추천(리퍼럴) 요청하기"
+    }
+  }
+}

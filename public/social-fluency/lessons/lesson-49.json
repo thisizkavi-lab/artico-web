@@ -1,0 +1,3006 @@
+{
+  "lessonNumber": 49,
+  "slug": "supermarkets-deli-counters-and-the-5-step-checkout",
+  "title": "Supermarkets, Deli Counters & the 5-Step Checkout",
+  "localizedTitle": {
+    "en": "Supermarkets, Deli Counters & the 5-Step Checkout",
+    "ja": "スーパーマーケット・デリカカウンター・レジの5ステップ",
+    "ne": "सुपरमार्केट, डेली काउन्टर र ५-चरणको चेकआउट",
+    "zh": "超市采购、熟食称重柜台与收银五步问答",
+    "ko": "슈퍼마켓, 델리 카운터 & 5단계 계산대 질문"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "B",
+  "subunitTitle": "Shopping, Returns, Salons & Errands",
+  "localizedSubunitTitle": {
+    "en": "Shopping, Returns, Salons & Errands",
+    "ja": "買い物・スーパー・試着・返品・美容室",
+    "ne": "किनमेल, सुपरमार्केट, फिर्ता र सैलुन",
+    "zh": "逛街购物、超市结账、退换货与理发",
+    "ko": "쇼핑 · 마트 계산 · 피팅룸 · 반품 · 미용실"
+  },
+  "goal": {
+    "en": "Order deli meats and cheeses by the pound, breeze through the 5-step grocery register flow, and fix sale-price or self-checkout glitches.",
+    "ja": "デリカカウンターでのポンド単位の量り売り注文、スーパーのレジで連続する5つの質問への返答、セール価格の間違いやセルフレジの不具合への対応を自然にこなせるようになります。",
+    "ne": "डेली काउन्टरमा पाउन्डका हिसाबले मासु वा चिज किन्न, सुपरमार्केट काउन्टरका ५ वटा छिटा प्रश्नको जवाफ दिन र सेल मूल्य वा सेल्फ-चेकआउटको समस्या मिलाउन सिक्नुहोस्।",
+    "zh": "熟练按磅（pound）购买熟食奶酪、轻松应对超市收银台连环五问，并礼貌处理促销价差错或自助结账卡屏。",
+    "ko": "델리 카운터에서 파운드 단위로 주문하고, 마트 계산대의 5가지 연속 질문에 막힘없이 답하며, 할인 가격 오류나 셀프 계산대 멈춤도 자연스럽게 해결해 봐요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Grocery runs come down to two fast moments: ordering fresh items by the pound at the counter and answering five back-to-back cashier questions at the register. Knowing that exact checkout rhythm and how to flag a scanning glitch makes every supermarket trip effortless.",
+        "ja": "スーパーでの買い物の山場は2つあります。デリカカウンターでポンド（lb）単位で量り売りを頼む場面と、レジで5つの質問が20秒以内に次々と飛んでくる場面です。このレジの決まったリズムと、読み取りエラーの伝え方を知っておけば、毎日の買い出しがぐっと快適になります。",
+        "ne": "किराना पसलको किनमेल मुख्य गरी दुईवटा छिटा क्षणमा अडेको हुन्छ: काउन्टरमा पाउन्डको हिसाबले ताजा सामान मगाउने र रजिस्टरमा क्यासियरका लगातार पाँचवटा प्रश्नको जवाफ दिने। चेकआउटको यो लय र स्क्यान गडबडी हुँदा बोल्ने तरिका बुझेपछि हरेक सुपरमार्केट यात्रा सहज बन्छ।",
+        "zh": "逛超市最关键的就是两个快节奏时刻：在熟食柜台按磅（pound）称重点单，以及在收银台二十秒内连答收银员的五个例行问题。摸清这套结账节奏并学会指出扫码差错，每次买菜都会轻松自如。",
+        "ko": "마트 장보기에서 가장 빠르게 지나가는 순간은 두 가지예요. 델리 카운터에서 파운드 단위로 주문할 때와 계산대에서 20초 안에 다섯 가지 질문이 연달아 쏟아질 때죠. 이 계산대 리듬과 스캔 오류 대처법만 익혀 두면 매번 장보기가 훨씬 수월해져요."
+      }
+    ],
+    "scene": "grocery-checkout",
+    "sceneFraming": "spot",
+    "seed": 49
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Supermarket Sections, Deli & Checkout Words",
+        "ja": "スーパーの売り場・デリカ・レジワード",
+        "ne": "सुपरमार्केट सेक्सन, डेली र चेकआउट शब्दहरू",
+        "zh": "超市分区、熟食称重与结账词汇",
+        "ko": "마트 코너 · 델리 · 계산대 필수 단어"
+      },
+      "shortTitle": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "lead": {
+        "en": "Scan store departments, deli weights, and the five checkout words you hear at the register before stepping in line.",
+        "ja": "売り場の名前、デリカの量り売り表現、レジの5ステップで聞こえる単語を先にさっと確認しましょう。",
+        "ne": "लाइनमा उभिनुअघि पसलका सेक्सन, डेली तौल र काउन्टरमा सुनिने मुख्य शब्दहरू एकपटक हेर्नुहोस्।",
+        "zh": "排队结账前，先快速过一遍超市各区域、熟食称重以及收银五步里的核心词汇。",
+        "ko": "줄에 서기 전에 매장 코너 이름, 델리 무게 표현, 계산대 핵심 단어들을 먼저 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "grocery-checkout",
+      "phraseSceneCaption": {
+        "en": "Store sections, deli weight terms, and checkout words you see and hear on every supermarket run.",
+        "ja": "スーパーの売り場名、デリカの重さ表現、レジ会計でよく出る定番ワードを整理しました。",
+        "ne": "सुपरमार्केट जाँदा हरेकपटक देखिने सेक्सन, तौल र चेकआउटका मुख्य शब्दहरू।",
+        "zh": "每次逛超市都会在各分区、熟食称重台和收银台用到和听到的高频词。",
+        "ko": "마트에 갈 때마다 매장 코너, 델리 계량, 계산대에서 꼭 듣게 되는 핵심 단어예요."
+      },
+      "phraseSeed": 491,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l49-vocab-prep",
+          "title": {
+            "en": "Supermarket Sections, Deli & Checkout Words",
+            "ja": "スーパーの売り場・デリカ・レジワード",
+            "ne": "सुपरमार्केट सेक्सन, डेली र चेकआउट शब्दहरू",
+            "zh": "超市分区、熟食称重与结账词汇",
+            "ko": "마트 코너 · 델리 · 계산대 필수 단어"
+          },
+          "topicSlug": "shopping-errands",
+          "groups": [
+            {
+              "id": "l49-vp-g1",
+              "title": {
+                "en": "Supermarket Sections",
+                "ja": "スーパーの売り場",
+                "ne": "सुपरमार्केटका सेक्सनहरू",
+                "zh": "超市分区",
+                "ko": "마트 코너"
+              },
+              "items": [
+                {
+                  "id": "l49-vc-2",
+                  "en": "produce",
+                  "spokenText": "produce",
+                  "shortGloss": {
+                    "ja": "青果コーナー",
+                    "ne": "ताजा सागसब्जी",
+                    "zh": "生鲜蔬果区",
+                    "ko": "청과 코너"
+                  },
+                  "meaning": {
+                    "en": "the fresh fruit and vegetable section",
+                    "ja": "新鮮な野菜や果物が並ぶ青果コーナー",
+                    "ne": "ताजा फलफूल तथा हरियो तरकारी राखिने सेक्सन",
+                    "zh": "摆放新鲜水果和蔬菜的生鲜蔬果区",
+                    "ko": "신선한 과일과 채소를 파는 청과 코너"
+                  },
+                  "example": "Fresh basil is over in produce.",
+                  "exampleSpokenText": "Fresh basil is over in produce.",
+                  "exampleUnderline": "produce"
+                },
+                {
+                  "id": "l49-vp-2",
+                  "en": "dairy aisle",
+                  "spokenText": "dairy aisle",
+                  "shortGloss": {
+                    "ja": "乳製品売り場",
+                    "ne": "दूध-दही आइल",
+                    "zh": "乳制品区",
+                    "ko": "유제품 코너"
+                  },
+                  "meaning": {
+                    "en": "the refrigerated section with milk, butter, yogurt, and eggs",
+                    "ja": "牛乳、バター、ヨーグルト、卵などが並ぶ冷蔵コーナー",
+                    "ne": "दूध, बटर, दही र अण्डा राखिने चिसो सेक्सन",
+                    "zh": "摆放牛奶、黄油、酸奶和鸡蛋的冷藏货架通道",
+                    "ko": "우유, 버터, 요거트, 달걀 등이 있는 냉장 유제품 통로"
+                  },
+                  "example": "Oat creamer is at the end of the dairy aisle.",
+                  "exampleSpokenText": "Oat creamer is at the end of the dairy aisle.",
+                  "exampleUnderline": "dairy aisle"
+                },
+                {
+                  "id": "l49-vp-3",
+                  "en": "bakery",
+                  "spokenText": "bakery",
+                  "shortGloss": {
+                    "ja": "パン売り場",
+                    "ne": "बेकरी सेक्सन",
+                    "zh": "烘焙面包区",
+                    "ko": "베이커리"
+                  },
+                  "meaning": {
+                    "en": "the store section selling fresh bread, bagels, muffins, and cakes",
+                    "ja": "焼きたてパンやベーグル、ケーキが並ぶベーカリーコーナー",
+                    "ne": "ताजा पाउरोटी, बेगल र केक पाइने बेकरी भाग",
+                    "zh": "售卖现烤面包、贝果、麦芬和蛋糕的区域",
+                    "ko": "갓 구운 빵, 베이글, 케이크 등을 파는 매장 내 베이커리"
+                  },
+                  "example": "Grab a sourdough loaf from the bakery.",
+                  "exampleSpokenText": "Grab a sourdough loaf from the bakery.",
+                  "exampleUnderline": "bakery"
+                },
+                {
+                  "id": "l49-vc-3",
+                  "en": "deli counter",
+                  "spokenText": "deli counter",
+                  "shortGloss": {
+                    "ja": "デリカ対面",
+                    "ne": "डेली काउन्टर",
+                    "zh": "熟食柜台",
+                    "ko": "델리 카운터"
+                  },
+                  "meaning": {
+                    "en": "the fresh counter slicing turkey, ham, and cheeses to order",
+                    "ja": "ターキーやハム、チーズを注文に応じてスライスしてくれる対面カウンター",
+                    "ne": "अर्डरअनुसार टर्की, ह्याम र चिज काटेर दिने ताजा काउन्टर",
+                    "zh": "按顾客要求现切火鸡肉、火腿和奶酪的熟食柜台",
+                    "ko": "칠면조, 햄, 치즈 등을 주문 즉시 썰어 주는 델리 코너"
+                  },
+                  "example": "They slice everything fresh at the deli counter.",
+                  "exampleSpokenText": "They slice everything fresh at the deli counter.",
+                  "exampleUnderline": "deli counter"
+                }
+              ]
+            },
+            {
+              "id": "l49-vp-g2",
+              "title": {
+                "en": "Weight & Meat/Deli",
+                "ja": "重さ・精肉・デリカ注文",
+                "ne": "तौल र मासु/डेली अर्डर",
+                "zh": "称重与熟食生肉",
+                "ko": "무게 · 정육 · 델리 주문"
+              },
+              "items": [
+                {
+                  "id": "l49-vc-1",
+                  "en": "pound",
+                  "spokenText": "pound",
+                  "shortGloss": {
+                    "ja": "ポンド(約450g)",
+                    "ne": "पाउन्ड",
+                    "zh": "磅(约450克)",
+                    "ko": "파운드(약 450g)"
+                  },
+                  "meaning": {
+                    "en": "the standard grocery weight unit equal to 16 ounces (about 450 grams)",
+                    "ja": "スーパーの基本の重さ単位「ポンド」（16オンス＝約450g）",
+                    "ne": "किराना सामान जोख्ने एकाइ 'पाउन्ड' (१६ औंस वा करिब ४५० ग्राम)",
+                    "zh": "超市常用重量单位“磅”（16盎司，约450克）",
+                    "ko": "마트의 기본 무게 단위인 파운드 (16온스, 약 450g)"
+                  },
+                  "example": "Cherries are $3.99 a pound right now.",
+                  "exampleSpokenText": "Cherries are $3.99 a pound right now.",
+                  "exampleUnderline": "pound"
+                },
+                {
+                  "id": "l49-vp-6",
+                  "en": "quarter-pound",
+                  "spokenText": "quarter pound",
+                  "shortGloss": {
+                    "ja": "1/4ポンド",
+                    "ne": "चौथाइ पाउन्ड",
+                    "zh": "四分之一磅",
+                    "ko": "쿼터 파운드"
+                  },
+                  "meaning": {
+                    "en": "a quarter of a pound (4 ounces, about 115 grams), a common small deli order",
+                    "ja": "1/4ポンド（約115g）。一人分や味見にちょうどいい定番の量り売り単位",
+                    "ne": "चौथाइ पाउन्ड (करिब ११५ ग्राम), सानो डेली अर्डरको सामान्य नाप",
+                    "zh": "四分之一磅（约115克），在熟食柜台单人买肉或奶酪最常用的分量",
+                    "ko": "4분의 1파운드 (약 115g)로 소량 주문할 때 자주 쓰는 단위"
+                  },
+                  "example": "Can I do a quarter pound of sharp cheddar?",
+                  "exampleSpokenText": "Can I do a quarter pound of sharp cheddar?",
+                  "exampleUnderline": "quarter pound"
+                },
+                {
+                  "id": "l49-vp-7",
+                  "en": "sliced thin",
+                  "spokenText": "sliced thin",
+                  "shortGloss": {
+                    "ja": "薄切りで",
+                    "ne": "पातलो काटेको",
+                    "zh": "切薄一点",
+                    "ko": "얇게 썰어서"
+                  },
+                  "meaning": {
+                    "en": "cut into thin, easy-to-fold sandwich slices at the deli counter",
+                    "ja": "サンドイッチに挟みやすいよう薄くスライスした状態",
+                    "ne": "स्यान्डविचमा राख्न सजिलो हुने गरी पातलो पारेर काटिएको",
+                    "zh": "在熟食柜台切得薄薄的（适合夹三明治）",
+                    "ko": "샌드위치에 넣기 좋게 얇게 슬라이스한 상태"
+                  },
+                  "example": "Could I get half a pound of turkey, sliced thin?",
+                  "exampleSpokenText": "Could I get half a pound of turkey, sliced thin?",
+                  "exampleUnderline": "sliced thin"
+                },
+                {
+                  "id": "l49-vp-8",
+                  "en": "pre-packaged",
+                  "spokenText": "pre packaged",
+                  "shortGloss": {
+                    "ja": "パック詰め済み",
+                    "ne": "पहिले नै प्याक",
+                    "zh": "提前包装好",
+                    "ko": "포장된 완제품"
+                  },
+                  "meaning": {
+                    "en": "already weighed, sealed, and priced in grab-and-go packs",
+                    "ja": "すでに計量・パック詰めされて棚に並んでいる商品",
+                    "ne": "पहिले नै जोखेर र मूल्य टाँसेर प्याक गरिसकिएको सामान",
+                    "zh": "已经提前称重封盒贴价、可直接拿走的商品",
+                    "ko": "미리 무게를 달아 포장해 진열해 둔 제품"
+                  },
+                  "example": "We also have pre-packaged turkey in the cold case.",
+                  "exampleSpokenText": "We also have pre-packaged turkey in the cold case.",
+                  "exampleUnderline": "pre-packaged"
+                }
+              ]
+            },
+            {
+              "id": "l49-vp-g3",
+              "title": {
+                "en": "5-Step Checkout",
+                "ja": "レジの5ステップ用語",
+                "ne": "५-चरणको चेकआउट शब्द",
+                "zh": "收银五步高频词",
+                "ko": "계산대 5단계 용어"
+              },
+              "items": [
+                {
+                  "id": "l49-vp-9",
+                  "en": "rewards number",
+                  "spokenText": "rewards number",
+                  "shortGloss": {
+                    "ja": "会員電話番号",
+                    "ne": "रिवार्ड्स नम्बर",
+                    "zh": "会员手机号",
+                    "ko": "적립 전화번호"
+                  },
+                  "meaning": {
+                    "en": "the phone number or store account you enter for member sale prices",
+                    "ja": "会員価格やポイントを適用するためにレジで入力する登録電話番号",
+                    "ne": "छुट मूल्य पाउन पसलको किप्याडमा थिचिने दर्ता फोन नम्बर",
+                    "zh": "结账时输入用来享受会员折扣的注册手机号",
+                    "ko": "할인가와 적립 혜택을 받기 위해 단말기에 누르는 회원 전화번호"
+                  },
+                  "example": "Do you have a rewards number with us?",
+                  "exampleSpokenText": "Do you have a rewards number with us?",
+                  "exampleUnderline": "rewards number"
+                },
+                {
+                  "id": "l49-vp-10",
+                  "en": "bag fee",
+                  "spokenText": "bag fee",
+                  "shortGloss": {
+                    "ja": "レジ袋代",
+                    "ne": "झोला शुल्क",
+                    "zh": "购物袋费",
+                    "ko": "봉투 요금"
+                  },
+                  "meaning": {
+                    "en": "the small charge (often 5-10 cents per bag) when you do not bring your own bags",
+                    "ja": "マイバッグがないときにかかるレジ袋の有料料金（1枚5〜10セントほど）",
+                    "ne": "आफ्नै झोला नल्याउँदा पसलको झोलामा लाग्ने सानो शुल्क",
+                    "zh": "没带环保袋时门店每个购物袋收取的小额费用",
+                    "ko": "개인 장바구니가 없을 때 매장 봉투에 부과되는 소액의 요금"
+                  },
+                  "example": "I brought my own tote to skip the bag fee.",
+                  "exampleSpokenText": "I brought my own tote to skip the bag fee.",
+                  "exampleUnderline": "bag fee"
+                },
+                {
+                  "id": "l49-vc-5",
+                  "en": "self-checkout",
+                  "spokenText": "self checkout",
+                  "shortGloss": {
+                    "ja": "セルフレジ",
+                    "ne": "सेल्फ-चेकआउट",
+                    "zh": "自助结账",
+                    "ko": "셀프 계산대"
+                  },
+                  "meaning": {
+                    "en": "scan-it-yourself kiosks for faster small grocery trips",
+                    "ja": "自分でバーコードをスキャンして支払うセルフレジ",
+                    "ne": "आफैंले सामान स्क्यान गरेर छिटो पैसा तिर्ने मेसिन",
+                    "zh": "顾客自己扫码付款的自助结账机",
+                    "ko": "직접 바코드를 찍고 결제하는 셀프 계산대"
+                  },
+                  "example": "Self-checkout is open for 15 items or fewer.",
+                  "exampleSpokenText": "Self-checkout is open for 15 items or fewer.",
+                  "exampleUnderline": "Self-checkout"
+                },
+                {
+                  "id": "l49-vp-12",
+                  "en": "receipt",
+                  "spokenText": "receipt",
+                  "shortGloss": {
+                    "ja": "レシート",
+                    "ne": "रसिद / बिल",
+                    "zh": "购物小票",
+                    "ko": "영수증"
+                  },
+                  "meaning": {
+                    "en": "the printed or digital slip listing everything you paid for",
+                    "ja": "購入した明細が書かれた紙またはデジタルのレシート",
+                    "ne": "किनेका सामान र तिरेको रकम लेखिएको कागज वा डिजिटल बिल",
+                    "zh": "印有商品明细和付款金额的纸质或电子小票",
+                    "ko": "결제한 품목과 금액이 적힌 종이 또는 디지털 영수증"
+                  },
+                  "example": "Would you like your receipt in the bag?",
+                  "exampleSpokenText": "Would you like your receipt in the bag?",
+                  "exampleUnderline": "receipt"
+                },
+                {
+                  "id": "l49-vc-4",
+                  "en": "cash back",
+                  "spokenText": "cash back",
+                  "shortGloss": {
+                    "ja": "レジ現金引出",
+                    "ne": "क्यास ब्याक",
+                    "zh": "借记卡取现",
+                    "ko": "현금 인출"
+                  },
+                  "meaning": {
+                    "en": "withdrawing extra cash from your debit card while paying for groceries",
+                    "ja": "デビットカード決済のついでにレジで現金を引き出すサービス",
+                    "ne": "डेबिट कार्डबाट सामानको पैसा तिर्दा काउन्टरबाटै अतिरिक्त नगद झिक्ने सुविधा",
+                    "zh": "刷借记卡结账时顺便从收银台提取现金的服务",
+                    "ko": "체크카드로 장본 금액을 결제하면서 현금을 함께 인출하는 기능"
+                  },
+                  "example": "Hit 'No' on the cash back prompt.",
+                  "exampleSpokenText": "Hit 'No' on the cash back prompt.",
+                  "exampleUnderline": "cash back"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Ordering by the Pound at the Deli & Finding Ingredients",
+        "ja": "デリカカウンターでポンド注文し、食材の場所を聞く",
+        "ne": "डेली काउन्टरमा पाउन्डअनुसार सामान लिने र मसला खोज्ने",
+        "zh": "在熟食柜台按磅称重点单并询问特定食材位置",
+        "ko": "델리 카운터에서 파운드로 주문하고 식재료 위치 묻기"
+      },
+      "shortTitle": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "lead": {
+        "en": "Order freshly sliced meats and cheeses by weight, approve test slices, and track down items across store sections.",
+        "ja": "スライスハムやチーズをポンド単位で頼み、テストカットの厚みを伝え、店内の食材の場所を自然に聞きましょう。",
+        "ne": "ताजा मासु र चिज पाउन्डको तौलमा मगाउन, स्लाइसको मोटाइ भन्न र पसलका सेक्सनमा सामान खोज्न अभ्यास गर्नुहोस्।",
+        "zh": "用磅和切片厚薄点现切熟食，确认试切样品，并在超市各区自然打听找不到的食材。",
+        "ko": "파운드 단위로 델리 육류·치즈를 주문하고, 시식용 슬라이스 두께를 조율하며, 매장 내 코너와 식재료 위치를 자연스럽게 물어보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "cafe-counter",
+      "phraseSceneCaption": {
+        "en": "Asking the deli clerk for half a pound of thinly sliced turkey before heading toward produce.",
+        "ja": "デリカカウンターで薄切りのローストターキーをハーフポンド頼み、調味料の売り場も聞く場面です。",
+        "ne": "डेली काउन्टरमा पातलो काटेको आधा पाउन्ड टर्की माग्दै ताहिनी राखिएको ठाउँ सोध्दै।",
+        "zh": "在熟食柜台请店员薄切半磅烤火鸡胸肉，并顺便打听芝麻酱放在哪边。",
+        "ko": "델리 코너에서 얇게 썬 로스트 터키 반 파운드를 주문하고 타히니 위치도 물어보는 장면이에요."
+      },
+      "phraseSeed": 492,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l49-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l49-cl-1",
+              "situation": {
+                "en": "Ordering sliced meat or cheese by the pound",
+                "ja": "デリカカウンターで重さ（ポンド）と薄さを指定する",
+                "ne": "डेली काउन्टरमा तौल र पातलो-बाक्लो तोकेर अर्डर गर्दा",
+                "zh": "在熟食柜台按磅和厚薄点单",
+                "ko": "델리 카운터에서 파운드 무게와 두께 주문하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Deli clerk asks",
+                "ja": "店員のひとこと",
+                "ne": "स्टाफले सोध्दा",
+                "zh": "店员问",
+                "ko": "직원 질문"
+              },
+              "replyRole": {
+                "en": "How you order",
+                "ja": "あなたの注文",
+                "ne": "तपाईंको अर्डर",
+                "zh": "你的点单",
+                "ko": "이렇게 주문해요"
+              },
+              "prompts": [
+                {
+                  "id": "l49-p-1",
+                  "en": "Hi! What can I slice for you at the deli counter today?",
+                  "spokenText": "Hi! What can I slice for you at the deli counter today?",
+                  "meaning": {
+                    "en": "Ordering sliced meat or cheese by the pound",
+                    "ja": "いらっしゃいませ！今日はデリカカウンターで何をスライスしましょうか？",
+                    "ne": "नमस्ते! आज डेली काउन्टरमा के काटिदिऊँ होला?",
+                    "zh": "你好！今天熟食柜台想切点什么？",
+                    "ko": "안녕하세요! 오늘 델리 카운터에서 어떤 걸 썰어 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l49-r-1",
+                  "en": "Could I get half a pound of the roasted turkey, sliced thin?",
+                  "spokenText": "Could I get half a pound of the roasted turkey, sliced thin?",
+                  "tag": {
+                    "en": "1/2 lb (~225g)",
+                    "ja": "約225g・薄切り",
+                    "ne": "आधा पाउन्ड",
+                    "zh": "半磅薄切",
+                    "ko": "반 파운드·얇게"
+                  },
+                  "meaning": {
+                    "en": "Ordering sliced meat or cheese by the pound",
+                    "ja": "ローストターキーをハーフポンド（約225g）、薄切りでもらえますか？",
+                    "ne": "रोस्टेड टर्की पातलो स्लाइस पारेर आधा पाउन्ड दिन मिल्छ?",
+                    "zh": "能给我切半磅烤火鸡胸肉吗，要薄切？",
+                    "ko": "로스트 터키 얇게 썰어서 하프 파운드(반 파운드) 주시겠어요?"
+                  }
+                },
+                {
+                  "id": "l49-r-2",
+                  "en": "Can I do a quarter pound of sharp cheddar?",
+                  "spokenText": "Can I do a quarter pound of sharp cheddar?",
+                  "tag": {
+                    "en": "1/4 lb (~115g)",
+                    "ja": "約115g",
+                    "ne": "चौथाइ पाउन्ड",
+                    "zh": "四分之一磅",
+                    "ko": "쿼터 파운드"
+                  },
+                  "meaning": {
+                    "en": "Ordering sliced meat or cheese by the pound",
+                    "ja": "シャープチェダーチーズをクォーターポンド（約115g）お願いします。",
+                    "ne": "मलाई चौथाइ पाउन्ड सार्प चेडर चिज दिनुहुन्छ कि?",
+                    "zh": "能给我来四分之一磅陈年切达奶酪吗？",
+                    "ko": "샤프 체다 치즈 쿼터 파운드(4분의 1파운드)로 할 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l49-r-3",
+                  "en": "Actually, I'll grab the pre-packaged turkey instead - thanks!",
+                  "spokenText": "Actually, I'll grab the pre packaged turkey instead, thanks!",
+                  "tag": {
+                    "en": "Grab-and-go",
+                    "ja": "パック品にする",
+                    "ne": "प्याक गरेको लिने",
+                    "zh": "拿现成盒装",
+                    "ko": "완제품 선택"
+                  },
+                  "meaning": {
+                    "en": "Ordering sliced meat or cheese by the pound",
+                    "ja": "あ、やっぱりパック詰めされているターキーにしますね、ありがとう！",
+                    "ne": "खासमा म पहिले नै प्याक गरिएको टर्की लिन्छु होला - धन्यवाद!",
+                    "zh": "我还是去拿提前盒装好的火鸡肉吧，谢谢！",
+                    "ko": "아, 그냥 미리 포장된 터키로 집어 갈게요, 감사합니다!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Deli weights use fractional pound chunks: a quarter pound (~115g), half a pound (~225g), or a pound (~450g).",
+                "ja": "デリカでは 1/4ポンド（約115g）、1/2ポンド（約225g）、1ポンド（約450g）の区切りで頼むのが定番です。",
+                "ne": "डेलीमा प्रायः चौथाइ पाउन्ड (करिब ११५g), आधा पाउन्ड (करिब २२५g) वा एक पाउन्ड (करिब ४५०g) मा मगाइन्छ।",
+                "zh": "熟食柜台习惯按分数磅点单：四分之一磅（约115克）、半磅（约225克）或一磅（约450克）。",
+                "ko": "델리에서는 쿼터 파운드(약 115g), 하프 파운드(약 225g), 1파운드(약 450g) 단위로 주문해요."
+              }
+            },
+            {
+              "id": "l49-cl-2",
+              "situation": {
+                "en": "Approving slice thickness & wrapping up at the deli",
+                "ja": "テストスライスの厚さを確認して注文を終える",
+                "ne": "स्लाइसको मोटाइ पक्का गरेर डेली अर्डर टुंग्याउँदा",
+                "zh": "确认切片厚薄并结束熟食柜台点单",
+                "ko": "슬라이스 두께 확인하고 델리 주문 마무리하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Clerk shows a slice",
+                "ja": "店員の確認",
+                "ne": "स्टाफले देखाउँदा",
+                "zh": "店员确认",
+                "ko": "직원 확인"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l49-p-2",
+                  "en": "How's this thickness look? Anything else from the deli?",
+                  "spokenText": "How's this thickness look? Anything else from the deli?",
+                  "meaning": {
+                    "en": "Approving slice thickness & wrapping up at the deli",
+                    "ja": "厚さはこれくらいで大丈夫ですか？ほかにデリカから何かありますか？",
+                    "ne": "यत्तिको पातलो ठीक छ? डेलीबाट अरू केही चाहिन्छ?",
+                    "zh": "这个厚薄度可以吗？熟食柜台还需要别的吗？",
+                    "ko": "이 정도 두께면 괜찮을까요? 델리에서 더 필요한 건 없으세요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l49-r-4",
+                  "en": "That thickness looks perfect, thank you!",
+                  "spokenText": "That thickness looks perfect, thank you!",
+                  "meaning": {
+                    "en": "Approving slice thickness & wrapping up at the deli",
+                    "ja": "その厚さでぴったりです、ありがとうございます！",
+                    "ne": "त्यो मोटाइ एकदम ठीक छ, धन्यवाद!",
+                    "zh": "这个厚薄度刚刚好，谢谢！",
+                    "ko": "그 두께가 딱 좋네요, 감사합니다!"
+                  }
+                },
+                {
+                  "id": "l49-r-5",
+                  "en": "That'll be all from the deli today, thanks!",
+                  "spokenText": "That'll be all from the deli today, thanks!",
+                  "meaning": {
+                    "en": "Approving slice thickness & wrapping up at the deli",
+                    "ja": "今日のデリカは以上で大丈夫です、ありがとう！",
+                    "ne": "आज डेलीबाट लिने यति नै हो, धन्यवाद!",
+                    "zh": "今天熟食柜台就要这些了，谢谢！",
+                    "ko": "오늘 델리 코너에서는 이게 전부예요, 고맙습니다!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Deli clerks hold up the first test slice so you can adjust thickness before they cut the whole order.",
+                "ja": "店員は最初に1枚だけ切って厚みを見せてくれるので、好みならその場で「完璧です」と伝えましょう。",
+                "ne": "स्टाफले पूरै काट्नुअघि पहिलो टुक्रा देखाएर मोटाइ सोध्ने भएकाले त्यही बेला भन्न सजिलो हुन्छ।",
+                "zh": "店员通常会先切第一片让你确认厚薄，满意就直接点头或说完美。",
+                "ko": "직원이 전체를 썰기 전에 첫 한 장을 먼저 보여 주므로 그때 원하는 두께를 편하게 말하면 돼요."
+              }
+            },
+            {
+              "id": "l49-cl-3",
+              "situation": {
+                "en": "Finding aisles & swapping a leaking item",
+                "ja": "調味料・売り場の場所や取扱いを聞く / 漏れているパックを交換する",
+                "ne": "सामान राखेको सेक्सन सोध्दा वा चुहिएको बट्टा साट्दा",
+                "zh": "打听特定食材在哪区或更换渗漏包装",
+                "ko": "식재료·코너 위치 묻기 및 새는 팩 교환하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask staff",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको सोधपुछ",
+                "zh": "你询问店员",
+                "ko": "직원에게 묻기"
+              },
+              "replyRole": {
+                "en": "Helpful answers",
+                "ja": "店員の案内",
+                "ne": "स्टाफको जवाफ",
+                "zh": "店员回答",
+                "ko": "직원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l49-p-3",
+                  "en": "Excuse me, where do you guys keep the tahini?",
+                  "spokenText": "Excuse me, where do you guys keep the tahini?",
+                  "tag": {
+                    "en": "Find aisle",
+                    "ja": "場所を聞く",
+                    "ne": "ठाउँ सोध्ने",
+                    "zh": "问货架位置",
+                    "ko": "위치 묻기"
+                  },
+                  "meaning": {
+                    "en": "Finding aisles & swapping a leaking item",
+                    "ja": "すみません、タヒニ（練りごま）はどのあたりに置いていますか？",
+                    "ne": "एक्सक्युज मी, तपाईंहरूले ताहिनी कतातिर राख्नुहुन्छ?",
+                    "zh": "不好意思，请问芝麻酱放在哪个位置？",
+                    "ko": "저기 죄송한데, 타히니는 어느 쪽에 있나요?"
+                  }
+                },
+                {
+                  "id": "l49-p-4",
+                  "en": "Do you guys carry oat creamer, or are you out? Also, this carton is leaking - could I grab another one?",
+                  "spokenText": "Do you guys carry oat creamer, or are you out? Also, this carton is leaking, could I grab another one?",
+                  "tag": {
+                    "en": "Stock + swap",
+                    "ja": "在庫確認・交換",
+                    "ne": "स्टक र साटफेर",
+                    "zh": "问库存/换盒",
+                    "ko": "재고·교환"
+                  },
+                  "meaning": {
+                    "en": "Finding aisles & swapping a leaking item",
+                    "ja": "オーツクリーマーは扱っていますか、それとも品切れですか？あとこのパック少し漏れていて、別のを取ってきてもいいですか？",
+                    "ne": "यहाँ ओट क्रिमर पाइन्छ कि अहिले सकिएको हो? अनि यो बट्टा अलि चुहिरहेको रहेछ - अर्को ल्याउँदा हुन्छ?",
+                    "zh": "请问你们店里有卖燕麦奶精吗，还是刚好卖完了？另外这盒有点漏了，我去换一盒可以吗？",
+                    "ko": "혹시 오트 크리머 취급하시나요, 아니면 품절인가요? 그리고 이 팩이 좀 새는데 다른 걸로 바꿔 와도 될까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l49-r-6",
+                  "en": "Right across from produce on aisle two!",
+                  "spokenText": "Right across from produce on aisle two!",
+                  "meaning": {
+                    "en": "Finding aisles & swapping a leaking item",
+                    "ja": "青果コーナーのすぐ向かい、2番通路にありますよ！",
+                    "ne": "ताजा तरकारी सेक्सनको ठ्याक्कै अगाडि २ नम्बर आइलमा छ!",
+                    "zh": "就在生鲜蔬果区正对面的 2 号通道！",
+                    "ko": "청과 코너 바로 맞은편 2번 통로에 있어요!"
+                  }
+                },
+                {
+                  "id": "l49-r-7",
+                  "en": "Oat creamer is in the dairy aisle past the bakery - and yeah, grab a fresh carton!",
+                  "spokenText": "Oat creamer is in the dairy aisle past the bakery, and yeah, grab a fresh carton!",
+                  "meaning": {
+                    "en": "Finding aisles & swapping a leaking item",
+                    "ja": "オーツクリーマーはベーカリーの先の乳製品コーナーですよ。ええ、新しいパックを取ってきてくださいね！",
+                    "ne": "ओट क्रिमर बेकरी कटेर दूध-दही आइलमा छ - अनि अँ, अर्को सफा बट्टा ल्याउनुस् है!",
+                    "zh": "燕麦奶精在面包区后面的乳制品区，快去换一盒新的吧！",
+                    "ko": "오트 크리머는 베이커리 지나서 유제품 코너에 있어요. 네, 새 걸로 바꿔 오세요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Where do you guys keep...?\" and \"Do you carry...?\" sound way more natural in grocery aisles than \"Do you sell...?\"",
+                "ja": "スーパーでは \"Do you sell...?\" より \"Where do you guys keep...?\"（どこに置いてる？）や \"Do you carry...?\"（扱ってる？）が自然です。",
+                "ne": "सुपरमार्केटमा \"Do you sell...?\" भन्दा \"Where do you guys keep...?\" र \"Do you carry...?\" धेरै स्वाभाविक सुनिन्छ।",
+                "zh": "在超市问“Where do you guys keep...?”或“Do you carry...?”比“Do you sell...?”地道得多。",
+                "ko": "마트에서는 \"Do you sell...?\"보다 \"Where do you guys keep...?\"와 \"Do you carry...?\"가 훨씬 자연스러워요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l49-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Grocery Run: Ordering Sliced Turkey at the Deli",
+            "ja": "スーパーの買い物：デリカでターキーとタヒニの場所を聞く",
+            "ne": "किराना किनमेल: डेली काउन्टरमा स्लाइस टर्की र ताहिनी सोध्दा",
+            "zh": "超市采购：在熟食柜台称半磅火鸡肉并问芝麻酱",
+            "ko": "마트 장보기: 델리 카운터에서 슬라이스 터키 주문하고 타히니 묻기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Sunday afternoon at the neighborhood supermarket. Wei and Emma are shopping for lunch prep together, starting with sliced turkey at the deli counter.",
+            "ja": "日曜日の午後、近所のスーパーにて。ウェイとエマはランチ用の食材を買いに来ており、まずはデリカカウンターでスライスターキーを注文します。",
+            "ne": "आइतबार दिउँसो नजिकैको सुपरमार्केटमा। वेई र एमा दिउँसोको खाजाको सामान किन्दै छन्, र सुरुमा डेली काउन्टरमा टर्की अर्डर गर्छन्।",
+            "zh": "周日下午在社区超市。伟和艾玛正一起采购做午饭的食材，先来到熟食柜台点现切火鸡肉。",
+            "ko": "일요일 오후 동네 마트. 웨이와 엠마가 점심 재료를 함께 사러 와서 먼저 델리 카운터에서 터키를 주문합니다."
+          },
+          "turns": [
+            {
+              "id": "l49-c1-t1",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi! Could I get half a pound of the roasted turkey, sliced thin?",
+              "spokenText": "Hi! Could I get half a pound of the roasted turkey, sliced thin?",
+              "highlights": [
+                "Could I get half a pound of the roasted turkey, sliced thin?"
+              ],
+              "meaning": {
+                "en": "Hi! Could I get half a pound of the roasted turkey, sliced thin?",
+                "ja": "こんにちは！ローストターキーをハーフポンド、薄切りでもらえますか？",
+                "ne": "हाय! रोस्टेड टर्की पातलो स्लाइस पारेर आधा पाउन्ड दिन मिल्छ?",
+                "zh": "你好！能给我切半磅烤火鸡胸肉吗，要薄切？",
+                "ko": "안녕하세요! 로스트 터키 얇게 썰어서 반 파운드 주시겠어요?"
+              }
+            },
+            {
+              "id": "l49-c1-t2",
+              "who": "Deli Clerk",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Coming right up! Anything else from the deli counter today?",
+              "spokenText": "Coming right up! Anything else from the deli counter today?",
+              "highlights": [
+                "deli counter"
+              ],
+              "meaning": {
+                "en": "Coming right up! Anything else from the deli counter today?",
+                "ja": "すぐ切りますね！ほかにデリカカウンターから何かありますか？",
+                "ne": "अहिल्यै काटिदिन्छु! आज डेली काउन्टरबाट अरू केही चाहिन्छ?",
+                "zh": "马上切好！熟食柜台这边还需要别的吗？",
+                "ko": "바로 썰어 드릴게요! 오늘 델리 코너에서 더 필요한 건 없으세요?"
+              }
+            },
+            {
+              "id": "l49-c1-t3",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Just that, thanks! Quick question - where do you guys keep the tahini?",
+              "spokenText": "Just that, thanks! Quick question, where do you guys keep the tahini?",
+              "highlights": [
+                "where do you guys keep the tahini?"
+              ],
+              "meaning": {
+                "en": "Just that, thanks! Quick question - where do you guys keep the tahini?",
+                "ja": "それだけで大丈夫です！ちょっと聞きたいんですが、タヒニはどこにありますか？",
+                "ne": "यति नै हो, धन्यवाद! सानो सोधपुछ - ताहिनी कतातिर राख्नुहुन्छ नि?",
+                "zh": "就这个啦，谢谢！顺便问下，你们芝麻酱放在哪里？",
+                "ko": "그것만요, 감사합니다! 하나만 여쭤볼게요, 타히니는 어느 쪽에 있나요?"
+              }
+            },
+            {
+              "id": "l49-c1-t4",
+              "who": "Deli Clerk",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Right across from produce on aisle two!",
+              "spokenText": "Right across from produce on aisle two!",
+              "highlights": [
+                "produce"
+              ],
+              "meaning": {
+                "en": "Right across from produce on aisle two!",
+                "ja": "青果コーナーのすぐ向かい、2番通路にありますよ！",
+                "ne": "ताजा तरकारी सेक्सनको ठ्याक्कै अगाडि २ नम्बर आइलमा छ!",
+                "zh": "就在生鲜蔬果区正对面的 2 号通道！",
+                "ko": "청과 코너 바로 맞은편 2번 통로에 있어요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Supermarket Registers, Price Checks & Self-Checkout",
+        "ja": "スーパーのレジ応答・セール価格の確認・セルフレジ",
+        "ne": "सुपरमार्केट काउन्टरका प्रश्न, मूल्य जाँच र सेल्फ-चेकआउट",
+        "zh": "超市收银问答、核对促销价与自助结账求助",
+        "ko": "슈퍼마켓 계산대 응답, 할인가 확인 & 셀프 계산대"
+      },
+      "shortTitle": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "lead": {
+        "en": "Breeze through the five rapid-fire cashier questions at the register, flag wrong promo prices warmly, and fix self-checkout glitches.",
+        "ja": "レジでテンポよく飛んでくる5つの質問に自然に答え、セール価格の修正やセルフレジのエラー対応までスムーズにこなしましょう。",
+        "ne": "काउन्टरमा छिटो सोधिने पाँचवटै प्रश्नको सहज जवाफ दिन, सेल मूल्य सच्याउन र सेल्फ-चेकआउटको समस्या मिलाउन अभ्यास गर्नुहोस्।",
+        "zh": "从容应对收银台连环五问、礼貌指出未生效的促销价，并在自助结账机卡住时请店员帮忙。",
+        "ko": "계산대에서 이어지는 5가지 단골 질문에 막힘없이 답하고, 할인가 정정 요청과 셀프 계산대 오류 해결까지 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "grocery-checkout",
+      "phraseSceneCaption": {
+        "en": "Catching a missed two-for-$6 berry promo at the register while using your own grocery bags.",
+        "ja": "マイバッグを出しつつ、2パック6ドルのセール価格が反映されていないことを優しく伝える場面です。",
+        "ne": "आफ्नै झोला देखाउँदै दुईवटाको ६ डलर पर्ने छुट मूल्य नमिलेको कुरा नम्र भएर बताउँदै।",
+        "zh": "自带购物袋结账时，礼貌提醒收银员两盒 6 美元的促销价没算上。",
+        "ko": "개인 장바구니를 꺼내며 두 개 6달러 할인 가격이 적용되지 않았다고 정중히 말하는 장면이에요."
+      },
+      "phraseSeed": 493,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l49-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l49-cl-4",
+              "situation": {
+                "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+                "ja": "レジでの挨拶と会員番号の確認に答える（ステップ1〜2）",
+                "ne": "काउन्टरको अभिवादन र फोन नम्बरको प्रश्नमा जवाफ दिँदा",
+                "zh": "回应收银员开场问候与会员手机号提问（第1-2步）",
+                "ko": "계산대 첫인사 및 적립 번호 질문에 답하기 (1~2단계)"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Cashier asks",
+                "ja": "レジ係の質問",
+                "ne": "क्यासियरको प्रश्न",
+                "zh": "收银员问",
+                "ko": "계산원 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l49-p-5",
+                  "en": "Did you find everything okay today?",
+                  "spokenText": "Did you find everything okay today?",
+                  "meaning": {
+                    "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+                    "ja": "今日はお探しのものは見つかりましたか？",
+                    "ne": "आज खोजेका सबै सामान भेट्टाउनुभयो त?",
+                    "zh": "今天想买的东西都买齐了吗？",
+                    "ko": "오늘 찾으시는 물건은 다 잘 고르셨나요?"
+                  }
+                },
+                {
+                  "id": "l49-p-6",
+                  "en": "Do you have a phone number or rewards number with us?",
+                  "spokenText": "Do you have a phone number or rewards number with us?",
+                  "meaning": {
+                    "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+                    "ja": "会員用の電話番号はお持ちですか？",
+                    "ne": "हाम्रो पसलको रिवार्ड्स नम्बर वा फोन नम्बर छ?",
+                    "zh": "有我们店的会员手机号吗？",
+                    "ko": "적립용 전화번호나 멤버십 번호 있으신가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l49-r-8",
+                  "en": "Yeah, got everything, thanks! How's your day going?",
+                  "spokenText": "Yeah, got everything, thanks! How's your day going?",
+                  "tag": {
+                    "en": "Friendly reply",
+                    "ja": "自然な挨拶",
+                    "ne": "मित्रवत् जवाफ",
+                    "zh": "亲切寒暄",
+                    "ko": "가벼운 인사"
+                  },
+                  "meaning": {
+                    "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+                    "ja": "ええ、全部見つかりました、ありがとう！今日はお忙しいですか？",
+                    "ne": "हजुर, सबै सामान भेटियो, धन्यवाद! तपाईंको दिन कस्तो चलिरहेछ?",
+                    "zh": "都买齐啦，谢谢！你今天过得怎么样？",
+                    "ko": "네, 다 찾았어요, 감사합니다! 오늘 하루 어떠세요?"
+                  }
+                },
+                {
+                  "id": "l49-r-9",
+                  "en": "Yeah, let me type my number in.",
+                  "spokenText": "Yeah, let me type my number in.",
+                  "tag": {
+                    "en": "Enter number",
+                    "ja": "番号を入力",
+                    "ne": "नम्बर हाल्ने",
+                    "zh": "输手机号",
+                    "ko": "번호 입력"
+                  },
+                  "meaning": {
+                    "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+                    "ja": "はい、電話番号を入力しますね。",
+                    "ne": "हजुर, म मेरो फोन नम्बर थिच्छु है।",
+                    "zh": "有的，我来在屏幕上输一下手机号。",
+                    "ko": "네, 단말기에 제 전화번호 입력할게요."
+                  }
+                },
+                {
+                  "id": "l49-r-10",
+                  "en": "Not today, that's okay!",
+                  "spokenText": "Not today, that's okay!",
+                  "tag": {
+                    "en": "Skip rewards",
+                    "ja": "会員なし",
+                    "ne": "नम्बर छैन",
+                    "zh": "跳过会员",
+                    "ko": "적립 건너뛰기"
+                  },
+                  "meaning": {
+                    "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+                    "ja": "今日は大丈夫です！",
+                    "ne": "आज छैन, यत्तिकै ठीक छ!",
+                    "zh": "今天不用输会员，没关系！",
+                    "ko": "오늘은 없어요, 괜찮습니다!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l49-cl-5",
+              "situation": {
+                "en": "Bags, cash back & receipt (steps 3-5)",
+                "ja": "レジ袋・キャッシュバック・レシートの質問に答える（ステップ3〜5）",
+                "ne": "झोला, क्यास ब्याक र रसिदका प्रश्नको जवाफ दिँदा",
+                "zh": "回应购物袋、取现与小票问题（第3-5步）",
+                "ko": "봉투, 캐시백, 영수증 질문에 답하기 (3~5단계)"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Cashier asks",
+                "ja": "レジ係の質問",
+                "ne": "क्यासियरको प्रश्न",
+                "zh": "收银员问",
+                "ko": "계산원 질문"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l49-p-7",
+                  "en": "Did you need any bags today? Any cash back?",
+                  "spokenText": "Did you need any bags today? Any cash back?",
+                  "meaning": {
+                    "en": "Bags, cash back & receipt (steps 3-5)",
+                    "ja": "袋はご利用ですか？キャッシュバック（現金の引き出し）は必要ですか？",
+                    "ne": "आज झोला चाहिन्छ? क्यास ब्याक (नगद झिक्ने) त पर्दैन नि?",
+                    "zh": "今天需要购物袋吗？需要顺便取现吗？",
+                    "ko": "오늘 봉투 필요하신가요? 캐시백 인출은 하시나요?"
+                  }
+                },
+                {
+                  "id": "l49-p-8",
+                  "en": "Would you like your receipt with you or in the bag?",
+                  "spokenText": "Would you like your receipt with you or in the bag?",
+                  "meaning": {
+                    "en": "Bags, cash back & receipt (steps 3-5)",
+                    "ja": "レシートはお手元にお渡ししますか、袋にお入れしますか？",
+                    "ne": "तपाईंको रसिद हातमा लिने कि झोलामै हालिदिऊँ?",
+                    "zh": "小票给您拿着还是放进袋子里？",
+                    "ko": "영수증은 손에 드릴까요, 봉투에 넣어 드릴까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l49-r-11",
+                  "en": "I brought my own bags, thanks - and no cash back.",
+                  "spokenText": "I brought my own bags, thanks, and no cash back.",
+                  "tag": {
+                    "en": "Own bag",
+                    "ja": "マイバッグ",
+                    "ne": "आफ्नै झोला",
+                    "zh": "自带袋子",
+                    "ko": "장바구니 지참"
+                  },
+                  "meaning": {
+                    "en": "Bags, cash back & receipt (steps 3-5)",
+                    "ja": "マイバッグを持ってきました、ありがとう。キャッシュバックも不要です。",
+                    "ne": "मैले आफ्नै झोला ल्याएको छु, धन्यवाद - अनि क्यास ब्याक पर्दैन।",
+                    "zh": "我自己带袋子了，谢谢，也不用取现。",
+                    "ko": "장바구니 가져왔어요, 감사합니다. 캐시백 인출도 안 할게요."
+                  }
+                },
+                {
+                  "id": "l49-r-12",
+                  "en": "Yeah, two bags please - I don't mind the bag fee.",
+                  "spokenText": "Yeah, two bags please, I don't mind the bag fee.",
+                  "tag": {
+                    "en": "Buy bags",
+                    "ja": "袋をもらう",
+                    "ne": "झोला लिने",
+                    "zh": "买购物袋",
+                    "ko": "봉투 구매"
+                  },
+                  "meaning": {
+                    "en": "Bags, cash back & receipt (steps 3-5)",
+                    "ja": "はい、袋を2枚お願いします。袋代がかかっても大丈夫です。",
+                    "ne": "हजुर, दुइटा झोला दिनुस् न - झोलाको शुल्क लाग्दा ठीकै छ।",
+                    "zh": "要的，给我两个袋子，加收袋子费没关系。",
+                    "ko": "네, 봉투 두 장 주세요. 봉투 요금 괜찮아요."
+                  }
+                },
+                {
+                  "id": "l49-r-13",
+                  "en": "In the bag is great, thanks!",
+                  "spokenText": "In the bag is great, thanks!",
+                  "tag": {
+                    "en": "Receipt",
+                    "ja": "レシート",
+                    "ne": "रसिद",
+                    "zh": "放袋子里",
+                    "ko": "영수증 위치"
+                  },
+                  "meaning": {
+                    "en": "Bags, cash back & receipt (steps 3-5)",
+                    "ja": "（レシートは）袋の中に入れてもらえると助かります、ありがとう！",
+                    "ne": "(रसिद) झोलामै हालिदिँदा राम्रो हुन्छ, धन्यवाद!",
+                    "zh": "（小票）直接放进袋子里就好，谢谢！",
+                    "ko": "(영수증은) 봉투 안에 넣어 주시면 좋아요, 감사합니다!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "At grocery registers, \"cash back\" means withdrawing extra bills from your debit card - not a discount.",
+                "ja": "スーパーのレジの cash back はポイント還元ではなく、デビット口座から現金を引き出すサービスのことです。",
+                "ne": "सुपरमार्केट रजिस्टरमा \"cash back\" भन्नाले छुट नभई डेबिट कार्डबाट नगद झिक्ने सुविधा हो।",
+                "zh": "超市收银台的 cash back 指刷借记卡顺便取现，而不是打折返现。",
+                "ko": "마트 계산대의 cash back은 할인 적립이 아니라 체크카드로 현금을 인출하는 기능이에요."
+              }
+            },
+            {
+              "id": "l49-cl-6",
+              "situation": {
+                "en": "Flagging a missed sale price or putting an item back",
+                "ja": "セール価格の反映漏れを伝える / レジで1品やめる",
+                "ne": "सेलको मूल्य नमिल्दा बताउँदा वा कुनै सामान छोड्दा",
+                "zh": "提醒促销价没算上或礼貌退掉一件商品",
+                "ko": "할인가 누락을 정중히 알리거나 물건 하나 빼기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You say kindly",
+                "ja": "あなたの伝え方",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你温和说明",
+                "ko": "이렇게 말해요"
+              },
+              "replyRole": {
+                "en": "Cashier replies",
+                "ja": "レジ係の返し",
+                "ne": "क्यासियरको जवाफ",
+                "zh": "收银员回应",
+                "ko": "계산원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l49-p-9",
+                  "en": "Oh wait - I think the tag on the shelf said two for $6?",
+                  "spokenText": "Oh wait, I think the tag on the shelf said two for six dollars?",
+                  "meaning": {
+                    "en": "Flagging a missed sale price or putting an item back",
+                    "ja": "あ、ちょっと待ってください。棚の値札には2つで6ドルと書いてあったと思うんですが？",
+                    "ne": "ए पख्नुस् त - र्याकको ट्यागमा त दुइटाको ६ डलर लेखिएको थियो जस्तो लाग्छ नि?",
+                    "zh": "哦等一下，货架标签上好像写着两个 6 美元？",
+                    "ko": "아 잠깐만요, 진열대 가격표에는 두 개에 6달러라고 적혀 있었던 것 같은데요?"
+                  }
+                },
+                {
+                  "id": "l49-p-10",
+                  "en": "Actually, sorry, I'm gonna hold off on this one.",
+                  "spokenText": "Actually, sorry, I'm gonna hold off on this one.",
+                  "meaning": {
+                    "en": "Flagging a missed sale price or putting an item back",
+                    "ja": "あ、すみません、やっぱりこれは今回はやめておきます。",
+                    "ne": "खासमा माफ गर्नुस् है, यो चाहिँ म अहिले नलिऊँ होला।",
+                    "zh": "不好意思，这件我这次先不买了。",
+                    "ko": "아 죄송한데, 이건 다음에 살게요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l49-r-14",
+                  "en": "Good catch, fixed that promo! No problem at all.",
+                  "spokenText": "Good catch, fixed that promo! No problem at all.",
+                  "meaning": {
+                    "en": "Flagging a missed sale price or putting an item back",
+                    "ja": "教えてくださって助かります、セール価格に直しました！全然大丈夫ですよ。",
+                    "ne": "राम्रो याद दिलाउनुभयो, छुट मिलाइदिएँ! केही समस्या छैन।",
+                    "zh": "幸亏您提醒，促销价改好啦！完全没问题。",
+                    "ko": "잘 봐주셨네요, 할인가로 고쳤어요! 전혀 문제없습니다."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Softening with \"Oh wait - I think...\" lets the cashier fix the price smoothly with zero tension.",
+                "ja": "\"Oh wait - I think...\" と柔らかく切り出すと、気まずくならずにセール価格へ直してもらえます。",
+                "ne": "\"Oh wait - I think...\" भनेर नरम स्वरमा भन्दा क्यासियरले सहजै अफर मूल्य मिलाइदिन्छन्।",
+                "zh": "用“Oh wait - I think...”温和提醒，收银员会很乐意核对改价，气氛一点不尴尬。",
+                "ko": "\"Oh wait - I think...\"로 부드럽게 말하면 계산원도 기분 좋게 바로 가격을 수정해 줘요."
+              }
+            },
+            {
+              "id": "l49-cl-7",
+              "situation": {
+                "en": "Getting help when self-checkout glitches",
+                "ja": "セルフレジのフリーズや重複スキャンを助けてもらう",
+                "ne": "सेल्फ-चेकआउट अड्किँदा वा दोहोरिएर स्क्यान हुँदा मद्दत माग्दा",
+                "zh": "自助结账机卡顿或扫重时招呼店员",
+                "ko": "셀프 계산대 멈춤·중복 스캔 도움 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You call staff",
+                "ja": "スタッフを呼ぶ",
+                "ne": "स्टाफ बोलाउँदा",
+                "zh": "你招呼店员",
+                "ko": "직원 부르기"
+              },
+              "replyRole": {
+                "en": "Attendant replies",
+                "ja": "スタッフの返し",
+                "ne": "स्टाफको जवाफ",
+                "zh": "店员回应",
+                "ko": "직원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l49-p-11",
+                  "en": "Excuse me, sorry - the screen froze when I scanned the avocados.",
+                  "spokenText": "Excuse me, sorry, the screen froze when I scanned the avocados.",
+                  "meaning": {
+                    "en": "Getting help when self-checkout glitches",
+                    "ja": "すみません、アボカドをスキャンしたら画面が固まってしまって。",
+                    "ne": "एक्सक्युज मी, माफ गर्नुस् - एभोकाडो स्क्यान गर्दा स्क्रिन नै अड्कियो नि।",
+                    "zh": "不好意思，我扫牛油果的时候屏幕卡住了。",
+                    "ko": "저기 죄송한데, 아보카도를 찍었더니 화면이 멈췄어요."
+                  }
+                },
+                {
+                  "id": "l49-p-12",
+                  "en": "Could you clear this double scan for me?",
+                  "spokenText": "Could you clear this double scan for me?",
+                  "meaning": {
+                    "en": "Getting help when self-checkout glitches",
+                    "ja": "2回スキャンされてしまった分を消してもらえますか？",
+                    "ne": "यो दुईपटक स्क्यान भएको रहेछ, हटाइदिन मिल्छ?",
+                    "zh": "能帮我删掉这个重复扫码的记录吗？",
+                    "ko": "이거 두 번 찍혔는데 하나 취소해 주실 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l49-r-15",
+                  "en": "Coming right over - let me clear that for you!",
+                  "spokenText": "Coming right over, let me clear that for you!",
+                  "meaning": {
+                    "en": "Getting help when self-checkout glitches",
+                    "ja": "すぐ行きますね、今こちらで解除します！",
+                    "ne": "अहिल्यै आउँदै छु - म हटाइदिन्छु है!",
+                    "zh": "马上过来，我帮您清掉重扫的记录！",
+                    "ko": "바로 갈게요, 제가 취소해 드릴게요!"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l49-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Same Store Checkout: Fixing a Sale Price & Bagging Up",
+            "ja": "同じスーパーのレジ：セール価格を直してもらいスムーズに終える",
+            "ne": "त्यही पसलको काउन्टरमा: सेल मूल्य सच्याएर छरितोसँग चेकआउट सक्दा",
+            "zh": "同一家超市结账：修正促销价格并顺畅完成买单",
+            "ko": "같은 마트 계산대: 할인 가격 수정받고 깔끔하게 계산 마치기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Twenty minutes later at the checkout lane in the same store. Wei and Emma grabbed the tahini on aisle two and bring their reusable bags to the cashier.",
+            "ja": "20分後、同じスーパーのレジにて。2番通路でタヒニも見つけたウェイとエマは、マイバッグを持ってレジでお会計をします。",
+            "ne": "बिस मिनेटपछि त्यही पसलको काउन्टरमा। २ नम्बर आइलबाट ताहिनी पनि लिएपछि वेई र एमा आफ्नै झोलासहित बिल तिर्न आइपुग्छन्।",
+            "zh": "二十分钟后，同一家超市的收银台。伟和艾玛在 2 号通道拿好了芝麻酱，提着环保袋来到收银台结账。",
+            "ko": "20분 뒤 같은 마트 계산대. 2번 통로에서 타히니까지 챙긴 웨이와 엠마는 장바구니를 들고 계산원 앞에 섭니다."
+          },
+          "turns": [
+            {
+              "id": "l49-c2-t1",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Oh wait - I think the tag on the shelf said two for $6?",
+              "spokenText": "Oh wait, I think the tag on the shelf said two for six dollars?",
+              "highlights": [
+                "Oh wait - I think the tag on the shelf said two for $6?"
+              ],
+              "meaning": {
+                "en": "Oh wait - I think the tag on the shelf said two for $6?",
+                "ja": "あ、ちょっと待ってください。棚の値札には2つで6ドルと書いてあったと思うんですが？",
+                "ne": "ए पख्नुस् त - र्याकको ट्यागमा त दुइटाको ६ डलर लेखिएको थियो जस्तो लाग्छ नि?",
+                "zh": "哦等一下，货架标签上好像写着两个 6 美元？",
+                "ko": "아 잠깐만요, 진열대 가격표에는 두 개에 6달러라고 적혀 있었던 것 같은데요?"
+              }
+            },
+            {
+              "id": "l49-c2-t2",
+              "who": "Cashier",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Good catch, fixed that promo! Did you need any bags today?",
+              "spokenText": "Good catch, fixed that promo! Did you need any bags today?",
+              "highlights": [
+                "Good catch, fixed that promo!"
+              ],
+              "meaning": {
+                "en": "Good catch, fixed that promo! Did you need any bags today?",
+                "ja": "教えてくださって助かります、セール価格に直しました！袋はお使いになりますか？",
+                "ne": "राम्रो याद दिलाउनुभयो, छुट मिलाइदिएँ! आज झोला चाहिन्छ होला?",
+                "zh": "幸亏您提醒，促销价改好啦！今天需要购物袋吗？",
+                "ko": "잘 봐주셨네요, 할인가로 고쳤어요! 오늘 봉투 필요하신가요?"
+              }
+            },
+            {
+              "id": "l49-c2-t3",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "I brought my own bags, thanks - and no cash back.",
+              "spokenText": "I brought my own bags, thanks, and no cash back.",
+              "highlights": [
+                "I brought my own bags, thanks - and no cash back."
+              ],
+              "meaning": {
+                "en": "I brought my own bags, thanks - and no cash back.",
+                "ja": "マイバッグを持ってきました、ありがとう。キャッシュバックもなしです。",
+                "ne": "मैले आफ्नै झोला ल्याएको छु, धन्यवाद - अनि क्यास ब्याक पर्दैन।",
+                "zh": "我自己带袋子了，谢谢，也不用取现。",
+                "ko": "장바구니 가져왔어요, 감사합니다. 캐시백도 안 할게요."
+              }
+            },
+            {
+              "id": "l49-c2-t4",
+              "who": "Cashier",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "All set! Put your receipt right in the bag for you.",
+              "spokenText": "All set! Put your receipt right in the bag for you.",
+              "highlights": [
+                "receipt"
+              ],
+              "meaning": {
+                "en": "All set! Put your receipt right in the bag for you.",
+                "ja": "お会計完了です！レシートはバッグの中に入れておきましたね。",
+                "ne": "सबै मिल्यो! रसिद तपाईंको झोलामै राखिदिएको छु है।",
+                "zh": "结好啦！小票直接帮您放进袋子里了。",
+                "ko": "다 됐습니다! 영수증은 가방 안에 바로 넣어 드렸어요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l49-vc-2",
+      "en": "Fresh basil is over in produce.",
+      "spokenText": "Fresh basil is over in produce.",
+      "practiceKind": "vocab",
+      "vocabWord": "produce",
+      "vocabWordSpoken": "produce",
+      "vocabShortGloss": {
+        "ja": "青果コーナー",
+        "ne": "ताजा सागसब्जी",
+        "zh": "生鲜蔬果区",
+        "ko": "청과 코너"
+      },
+      "vocabMeaningEn": "the fresh fruit and vegetable section",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "produce",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: produce",
+        "ja": "重要単語：produce",
+        "ne": "मुख्य शब्द: produce",
+        "zh": "核心词汇：produce",
+        "ko": "핵심 단어: produce"
+      },
+      "meaning": {
+        "en": "the fresh fruit and vegetable section",
+        "ja": "新鮮な野菜や果物が並ぶ青果コーナー",
+        "ne": "ताजा फलफूल तथा हरियो तरकारी राखिने सेक्सन",
+        "zh": "摆放新鲜水果和蔬菜的生鲜蔬果区",
+        "ko": "신선한 과일과 채소를 파는 청과 코너"
+      },
+      "scene": "grocery-checkout",
+      "seed": 49,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-vp-2",
+      "en": "Oat creamer is at the end of the dairy aisle.",
+      "spokenText": "Oat creamer is at the end of the dairy aisle.",
+      "practiceKind": "vocab",
+      "vocabWord": "dairy aisle",
+      "vocabWordSpoken": "dairy aisle",
+      "vocabShortGloss": {
+        "ja": "乳製品売り場",
+        "ne": "दूध-दही आइल",
+        "zh": "乳制品区",
+        "ko": "유제품 코너"
+      },
+      "vocabMeaningEn": "the refrigerated section with milk, butter, yogurt, and eggs",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "dairy aisle",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: dairy aisle",
+        "ja": "重要単語：dairy aisle",
+        "ne": "मुख्य शब्द: dairy aisle",
+        "zh": "核心词汇：dairy aisle",
+        "ko": "핵심 단어: dairy aisle"
+      },
+      "meaning": {
+        "en": "the refrigerated section with milk, butter, yogurt, and eggs",
+        "ja": "牛乳、バター、ヨーグルト、卵などが並ぶ冷蔵コーナー",
+        "ne": "दूध, बटर, दही र अण्डा राखिने चिसो सेक्सन",
+        "zh": "摆放牛奶、黄油、酸奶和鸡蛋的冷藏货架通道",
+        "ko": "우유, 버터, 요거트, 달걀 등이 있는 냉장 유제품 통로"
+      },
+      "scene": "grocery-checkout",
+      "seed": 50,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-vp-3",
+      "en": "Grab a sourdough loaf from the bakery.",
+      "spokenText": "Grab a sourdough loaf from the bakery.",
+      "practiceKind": "vocab",
+      "vocabWord": "bakery",
+      "vocabWordSpoken": "bakery",
+      "vocabShortGloss": {
+        "ja": "パン売り場",
+        "ne": "बेकरी सेक्सन",
+        "zh": "烘焙面包区",
+        "ko": "베이커리"
+      },
+      "vocabMeaningEn": "the store section selling fresh bread, bagels, muffins, and cakes",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "bakery",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: bakery",
+        "ja": "重要単語：bakery",
+        "ne": "मुख्य शब्द: bakery",
+        "zh": "核心词汇：bakery",
+        "ko": "핵심 단어: bakery"
+      },
+      "meaning": {
+        "en": "the store section selling fresh bread, bagels, muffins, and cakes",
+        "ja": "焼きたてパンやベーグル、ケーキが並ぶベーカリーコーナー",
+        "ne": "ताजा पाउरोटी, बेगल र केक पाइने बेकरी भाग",
+        "zh": "售卖现烤面包、贝果、麦芬和蛋糕的区域",
+        "ko": "갓 구운 빵, 베이글, 케이크 등을 파는 매장 내 베이커리"
+      },
+      "scene": "grocery-checkout",
+      "seed": 51,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-vc-3",
+      "en": "They slice everything fresh at the deli counter.",
+      "spokenText": "They slice everything fresh at the deli counter.",
+      "practiceKind": "vocab",
+      "vocabWord": "deli counter",
+      "vocabWordSpoken": "deli counter",
+      "vocabShortGloss": {
+        "ja": "デリカ対面",
+        "ne": "डेली काउन्टर",
+        "zh": "熟食柜台",
+        "ko": "델리 카운터"
+      },
+      "vocabMeaningEn": "the fresh counter slicing turkey, ham, and cheeses to order",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "deli counter",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: deli counter",
+        "ja": "重要単語：deli counter",
+        "ne": "मुख्य शब्द: deli counter",
+        "zh": "核心词汇：deli counter",
+        "ko": "핵심 단어: deli counter"
+      },
+      "meaning": {
+        "en": "the fresh counter slicing turkey, ham, and cheeses to order",
+        "ja": "ターキーやハム、チーズを注文に応じてスライスしてくれる対面カウンター",
+        "ne": "अर्डरअनुसार टर्की, ह्याम र चिज काटेर दिने ताजा काउन्टर",
+        "zh": "按顾客要求现切火鸡肉、火腿和奶酪的熟食柜台",
+        "ko": "칠면조, 햄, 치즈 등을 주문 즉시 썰어 주는 델리 코너"
+      },
+      "scene": "grocery-checkout",
+      "seed": 52,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-vc-1",
+      "en": "Cherries are $3.99 a pound right now.",
+      "spokenText": "Cherries are $3.99 a pound right now.",
+      "practiceKind": "vocab",
+      "vocabWord": "pound",
+      "vocabWordSpoken": "pound",
+      "vocabShortGloss": {
+        "ja": "ポンド(約450g)",
+        "ne": "पाउन्ड",
+        "zh": "磅(约450克)",
+        "ko": "파운드(약 450g)"
+      },
+      "vocabMeaningEn": "the standard grocery weight unit equal to 16 ounces (about 450 grams)",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "pound",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: pound",
+        "ja": "重要単語：pound",
+        "ne": "मुख्य शब्द: pound",
+        "zh": "核心词汇：pound",
+        "ko": "핵심 단어: pound"
+      },
+      "meaning": {
+        "en": "the standard grocery weight unit equal to 16 ounces (about 450 grams)",
+        "ja": "スーパーの基本の重さ単位「ポンド」（16オンス＝約450g）",
+        "ne": "किराना सामान जोख्ने एकाइ 'पाउन्ड' (१६ औंस वा करिब ४५० ग्राम)",
+        "zh": "超市常用重量单位“磅”（16盎司，约450克）",
+        "ko": "마트의 기본 무게 단위인 파운드 (16온스, 약 450g)"
+      },
+      "scene": "grocery-checkout",
+      "seed": 53,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-vp-6",
+      "en": "Can I do a quarter pound of sharp cheddar?",
+      "spokenText": "Can I do a quarter pound of sharp cheddar?",
+      "practiceKind": "vocab",
+      "vocabWord": "quarter-pound",
+      "vocabWordSpoken": "quarter pound",
+      "vocabShortGloss": {
+        "ja": "1/4ポンド",
+        "ne": "चौथाइ पाउन्ड",
+        "zh": "四分之一磅",
+        "ko": "쿼터 파운드"
+      },
+      "vocabMeaningEn": "a quarter of a pound (4 ounces, about 115 grams), a common small deli order",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "quarter pound",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: quarter-pound",
+        "ja": "重要単語：quarter-pound",
+        "ne": "मुख्य शब्द: quarter-pound",
+        "zh": "核心词汇：quarter-pound",
+        "ko": "핵심 단어: quarter-pound"
+      },
+      "meaning": {
+        "en": "a quarter of a pound (4 ounces, about 115 grams), a common small deli order",
+        "ja": "1/4ポンド（約115g）。一人分や味見にちょうどいい定番の量り売り単位",
+        "ne": "चौथाइ पाउन्ड (करिब ११५ ग्राम), सानो डेली अर्डरको सामान्य नाप",
+        "zh": "四分之一磅（约115克），在熟食柜台单人买肉或奶酪最常用的分量",
+        "ko": "4분의 1파운드 (약 115g)로 소량 주문할 때 자주 쓰는 단위"
+      },
+      "scene": "grocery-checkout",
+      "seed": 54,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-vp-7",
+      "en": "Could I get half a pound of turkey, sliced thin?",
+      "spokenText": "Could I get half a pound of turkey, sliced thin?",
+      "practiceKind": "vocab",
+      "vocabWord": "sliced thin",
+      "vocabWordSpoken": "sliced thin",
+      "vocabShortGloss": {
+        "ja": "薄切りで",
+        "ne": "पातलो काटेको",
+        "zh": "切薄一点",
+        "ko": "얇게 썰어서"
+      },
+      "vocabMeaningEn": "cut into thin, easy-to-fold sandwich slices at the deli counter",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "sliced thin",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sliced thin",
+        "ja": "重要単語：sliced thin",
+        "ne": "मुख्य शब्द: sliced thin",
+        "zh": "核心词汇：sliced thin",
+        "ko": "핵심 단어: sliced thin"
+      },
+      "meaning": {
+        "en": "cut into thin, easy-to-fold sandwich slices at the deli counter",
+        "ja": "サンドイッチに挟みやすいよう薄くスライスした状態",
+        "ne": "स्यान्डविचमा राख्न सजिलो हुने गरी पातलो पारेर काटिएको",
+        "zh": "在熟食柜台切得薄薄的（适合夹三明治）",
+        "ko": "샌드위치에 넣기 좋게 얇게 슬라이스한 상태"
+      },
+      "scene": "grocery-checkout",
+      "seed": 55,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-vp-8",
+      "en": "We also have pre-packaged turkey in the cold case.",
+      "spokenText": "We also have pre-packaged turkey in the cold case.",
+      "practiceKind": "vocab",
+      "vocabWord": "pre-packaged",
+      "vocabWordSpoken": "pre packaged",
+      "vocabShortGloss": {
+        "ja": "パック詰め済み",
+        "ne": "पहिले नै प्याक",
+        "zh": "提前包装好",
+        "ko": "포장된 완제품"
+      },
+      "vocabMeaningEn": "already weighed, sealed, and priced in grab-and-go packs",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "pre-packaged",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: pre-packaged",
+        "ja": "重要単語：pre-packaged",
+        "ne": "मुख्य शब्द: pre-packaged",
+        "zh": "核心词汇：pre-packaged",
+        "ko": "핵심 단어: pre-packaged"
+      },
+      "meaning": {
+        "en": "already weighed, sealed, and priced in grab-and-go packs",
+        "ja": "すでに計量・パック詰めされて棚に並んでいる商品",
+        "ne": "पहिले नै जोखेर र मूल्य टाँसेर प्याक गरिसकिएको सामान",
+        "zh": "已经提前称重封盒贴价、可直接拿走的商品",
+        "ko": "미리 무게를 달아 포장해 진열해 둔 제품"
+      },
+      "scene": "grocery-checkout",
+      "seed": 56,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-vp-9",
+      "en": "Do you have a rewards number with us?",
+      "spokenText": "Do you have a rewards number with us?",
+      "practiceKind": "vocab",
+      "vocabWord": "rewards number",
+      "vocabWordSpoken": "rewards number",
+      "vocabShortGloss": {
+        "ja": "会員電話番号",
+        "ne": "रिवार्ड्स नम्बर",
+        "zh": "会员手机号",
+        "ko": "적립 전화번호"
+      },
+      "vocabMeaningEn": "the phone number or store account you enter for member sale prices",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "rewards number",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: rewards number",
+        "ja": "重要単語：rewards number",
+        "ne": "मुख्य शब्द: rewards number",
+        "zh": "核心词汇：rewards number",
+        "ko": "핵심 단어: rewards number"
+      },
+      "meaning": {
+        "en": "the phone number or store account you enter for member sale prices",
+        "ja": "会員価格やポイントを適用するためにレジで入力する登録電話番号",
+        "ne": "छुट मूल्य पाउन पसलको किप्याडमा थिचिने दर्ता फोन नम्बर",
+        "zh": "结账时输入用来享受会员折扣的注册手机号",
+        "ko": "할인가와 적립 혜택을 받기 위해 단말기에 누르는 회원 전화번호"
+      },
+      "scene": "grocery-checkout",
+      "seed": 57,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-vp-10",
+      "en": "I brought my own tote to skip the bag fee.",
+      "spokenText": "I brought my own tote to skip the bag fee.",
+      "practiceKind": "vocab",
+      "vocabWord": "bag fee",
+      "vocabWordSpoken": "bag fee",
+      "vocabShortGloss": {
+        "ja": "レジ袋代",
+        "ne": "झोला शुल्क",
+        "zh": "购物袋费",
+        "ko": "봉투 요금"
+      },
+      "vocabMeaningEn": "the small charge (often 5-10 cents per bag) when you do not bring your own bags",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "bag fee",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: bag fee",
+        "ja": "重要単語：bag fee",
+        "ne": "मुख्य शब्द: bag fee",
+        "zh": "核心词汇：bag fee",
+        "ko": "핵심 단어: bag fee"
+      },
+      "meaning": {
+        "en": "the small charge (often 5-10 cents per bag) when you do not bring your own bags",
+        "ja": "マイバッグがないときにかかるレジ袋の有料料金（1枚5〜10セントほど）",
+        "ne": "आफ्नै झोला नल्याउँदा पसलको झोलामा लाग्ने सानो शुल्क",
+        "zh": "没带环保袋时门店每个购物袋收取的小额费用",
+        "ko": "개인 장바구니가 없을 때 매장 봉투에 부과되는 소액의 요금"
+      },
+      "scene": "grocery-checkout",
+      "seed": 58,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-vc-5",
+      "en": "Self-checkout is open for 15 items or fewer.",
+      "spokenText": "Self-checkout is open for 15 items or fewer.",
+      "practiceKind": "vocab",
+      "vocabWord": "self-checkout",
+      "vocabWordSpoken": "self checkout",
+      "vocabShortGloss": {
+        "ja": "セルフレジ",
+        "ne": "सेल्फ-चेकआउट",
+        "zh": "自助结账",
+        "ko": "셀프 계산대"
+      },
+      "vocabMeaningEn": "scan-it-yourself kiosks for faster small grocery trips",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "Self-checkout",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: self-checkout",
+        "ja": "重要単語：self-checkout",
+        "ne": "मुख्य शब्द: self-checkout",
+        "zh": "核心词汇：self-checkout",
+        "ko": "핵심 단어: self-checkout"
+      },
+      "meaning": {
+        "en": "scan-it-yourself kiosks for faster small grocery trips",
+        "ja": "自分でバーコードをスキャンして支払うセルフレジ",
+        "ne": "आफैंले सामान स्क्यान गरेर छिटो पैसा तिर्ने मेसिन",
+        "zh": "顾客自己扫码付款的自助结账机",
+        "ko": "직접 바코드를 찍고 결제하는 셀프 계산대"
+      },
+      "scene": "grocery-checkout",
+      "seed": 59,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-vp-12",
+      "en": "Would you like your receipt in the bag?",
+      "spokenText": "Would you like your receipt in the bag?",
+      "practiceKind": "vocab",
+      "vocabWord": "receipt",
+      "vocabWordSpoken": "receipt",
+      "vocabShortGloss": {
+        "ja": "レシート",
+        "ne": "रसिद / बिल",
+        "zh": "购物小票",
+        "ko": "영수증"
+      },
+      "vocabMeaningEn": "the printed or digital slip listing everything you paid for",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "receipt",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: receipt",
+        "ja": "重要単語：receipt",
+        "ne": "मुख्य शब्द: receipt",
+        "zh": "核心词汇：receipt",
+        "ko": "핵심 단어: receipt"
+      },
+      "meaning": {
+        "en": "the printed or digital slip listing everything you paid for",
+        "ja": "購入した明細が書かれた紙またはデジタルのレシート",
+        "ne": "किनेका सामान र तिरेको रकम लेखिएको कागज वा डिजिटल बिल",
+        "zh": "印有商品明细和付款金额的纸质或电子小票",
+        "ko": "결제한 품목과 금액이 적힌 종이 또는 디지털 영수증"
+      },
+      "scene": "grocery-checkout",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-vc-4",
+      "en": "Hit 'No' on the cash back prompt.",
+      "spokenText": "Hit 'No' on the cash back prompt.",
+      "practiceKind": "vocab",
+      "vocabWord": "cash back",
+      "vocabWordSpoken": "cash back",
+      "vocabShortGloss": {
+        "ja": "レジ現金引出",
+        "ne": "क्यास ब्याक",
+        "zh": "借记卡取现",
+        "ko": "현금 인출"
+      },
+      "vocabMeaningEn": "withdrawing extra cash from your debit card while paying for groceries",
+      "vocabTopicSlug": "shopping-errands",
+      "exampleUnderline": "cash back",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Grocery & Checkout",
+        "ja": "売り場＆レジ単語",
+        "ne": "किराना र चेकआउट",
+        "zh": "超市与结账词",
+        "ko": "마트·계산대 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: cash back",
+        "ja": "重要単語：cash back",
+        "ne": "मुख्य शब्द: cash back",
+        "zh": "核心词汇：cash back",
+        "ko": "핵심 단어: cash back"
+      },
+      "meaning": {
+        "en": "withdrawing extra cash from your debit card while paying for groceries",
+        "ja": "デビットカード決済のついでにレジで現金を引き出すサービス",
+        "ne": "डेबिट कार्डबाट सामानको पैसा तिर्दा काउन्टरबाटै अतिरिक्त नगद झिक्ने सुविधा",
+        "zh": "刷借记卡结账时顺便从收银台提取现金的服务",
+        "ko": "체크카드로 장본 금액을 결제하면서 현금을 함께 인출하는 기능"
+      },
+      "scene": "grocery-checkout",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-p-1",
+      "en": "Hi! What can I slice for you at the deli counter today?",
+      "spokenText": "Hi! What can I slice for you at the deli counter today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Could I get half a pound of the roasted turkey, sliced thin?",
+        "spokenText": "Could I get half a pound of the roasted turkey, sliced thin?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "Ordering sliced meat or cheese by the pound - Deli weights use fractional pound chunks: a quarter pound (~115g), half a pound (~225g), or a pound (~450g).",
+        "ja": "デリカカウンターで重さ（ポンド）と薄さを指定する（デリカでは 1/4ポンド（約115g）、1/2ポンド（約225g）、1ポンド（約450g）の区切りで頼むのが定番です。）",
+        "ne": "डेली काउन्टरमा तौल र पातलो-बाक्लो तोकेर अर्डर गर्दा (डेलीमा प्रायः चौथाइ पाउन्ड (करिब ११५g), आधा पाउन्ड (करिब २२५g) वा एक पाउन्ड (करिब ४५०g) मा मगाइन्छ।)",
+        "zh": "在熟食柜台按磅和厚薄点单（熟食柜台习惯按分数磅点单：四分之一磅（约115克）、半磅（约225克）或一磅（约450克）。）",
+        "ko": "델리 카운터에서 파운드 무게와 두께 주문하기 (델리에서는 쿼터 파운드(약 115g), 하프 파운드(약 225g), 1파운드(약 450g) 단위로 주문해요.)"
+      },
+      "meaning": {
+        "en": "Ordering sliced meat or cheese by the pound",
+        "ja": "いらっしゃいませ！今日はデリカカウンターで何をスライスしましょうか？",
+        "ne": "नमस्ते! आज डेली काउन्टरमा के काटिदिऊँ होला?",
+        "zh": "你好！今天熟食柜台想切点什么？",
+        "ko": "안녕하세요! 오늘 델리 카운터에서 어떤 걸 썰어 드릴까요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 62,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l49-r-1",
+      "en": "Could I get half a pound of the roasted turkey, sliced thin?",
+      "spokenText": "Could I get half a pound of the roasted turkey, sliced thin?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! What can I slice for you at the deli counter today?\" (Deli weights use fractional pound chunks: a quarter pound (~115g), half a pound (~225g), or a pound (~450g).)",
+        "ja": "「Hi! What can I slice for you at the deli counter today?」と言われたときの返事（デリカでは 1/4ポンド（約115g）、1/2ポンド（約225g）、1ポンド（約450g）の区切りで頼むのが定番です。）",
+        "ne": "\"Hi! What can I slice for you at the deli counter today?\" भन्दा फर्काउने जवाफ (डेलीमा प्रायः चौथाइ पाउन्ड (करिब ११५g), आधा पाउन्ड (करिब २२५g) वा एक पाउन्ड (करिब ४५०g) मा मगाइन्छ।)",
+        "zh": "当对方说“Hi! What can I slice for you at the deli counter today?”时的回应（熟食柜台习惯按分数磅点单：四分之一磅（约115克）、半磅（约225克）或一磅（约450克）。）",
+        "ko": "\"Hi! What can I slice for you at the deli counter today?\"라고 말을 걸어왔을 때의 대답 (델리에서는 쿼터 파운드(약 115g), 하프 파운드(약 225g), 1파운드(약 450g) 단위로 주문해요.)"
+      },
+      "meaning": {
+        "en": "Ordering sliced meat or cheese by the pound",
+        "ja": "ローストターキーをハーフポンド（約225g）、薄切りでもらえますか？",
+        "ne": "रोस्टेड टर्की पातलो स्लाइस पारेर आधा पाउन्ड दिन मिल्छ?",
+        "zh": "能给我切半磅烤火鸡胸肉吗，要薄切？",
+        "ko": "로스트 터키 얇게 썰어서 하프 파운드(반 파운드) 주시겠어요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 63,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l49-r-2",
+      "en": "Can I do a quarter pound of sharp cheddar?",
+      "spokenText": "Can I do a quarter pound of sharp cheddar?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! What can I slice for you at the deli counter today?\" (Deli weights use fractional pound chunks: a quarter pound (~115g), half a pound (~225g), or a pound (~450g).)",
+        "ja": "「Hi! What can I slice for you at the deli counter today?」と言われたときの返事（デリカでは 1/4ポンド（約115g）、1/2ポンド（約225g）、1ポンド（約450g）の区切りで頼むのが定番です。）",
+        "ne": "\"Hi! What can I slice for you at the deli counter today?\" भन्दा फर्काउने जवाफ (डेलीमा प्रायः चौथाइ पाउन्ड (करिब ११५g), आधा पाउन्ड (करिब २२५g) वा एक पाउन्ड (करिब ४५०g) मा मगाइन्छ।)",
+        "zh": "当对方说“Hi! What can I slice for you at the deli counter today?”时的回应（熟食柜台习惯按分数磅点单：四分之一磅（约115克）、半磅（约225克）或一磅（约450克）。）",
+        "ko": "\"Hi! What can I slice for you at the deli counter today?\"라고 말을 걸어왔을 때의 대답 (델리에서는 쿼터 파운드(약 115g), 하프 파운드(약 225g), 1파운드(약 450g) 단위로 주문해요.)"
+      },
+      "meaning": {
+        "en": "Ordering sliced meat or cheese by the pound",
+        "ja": "シャープチェダーチーズをクォーターポンド（約115g）お願いします。",
+        "ne": "मलाई चौथाइ पाउन्ड सार्प चेडर चिज दिनुहुन्छ कि?",
+        "zh": "能给我来四分之一磅陈年切达奶酪吗？",
+        "ko": "샤프 체다 치즈 쿼터 파운드(4분의 1파운드)로 할 수 있을까요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 64,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l49-r-3",
+      "en": "Actually, I'll grab the pre-packaged turkey instead - thanks!",
+      "spokenText": "Actually, I'll grab the pre packaged turkey instead, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! What can I slice for you at the deli counter today?\" (Deli weights use fractional pound chunks: a quarter pound (~115g), half a pound (~225g), or a pound (~450g).)",
+        "ja": "「Hi! What can I slice for you at the deli counter today?」と言われたときの返事（デリカでは 1/4ポンド（約115g）、1/2ポンド（約225g）、1ポンド（約450g）の区切りで頼むのが定番です。）",
+        "ne": "\"Hi! What can I slice for you at the deli counter today?\" भन्दा फर्काउने जवाफ (डेलीमा प्रायः चौथाइ पाउन्ड (करिब ११५g), आधा पाउन्ड (करिब २२५g) वा एक पाउन्ड (करिब ४५०g) मा मगाइन्छ।)",
+        "zh": "当对方说“Hi! What can I slice for you at the deli counter today?”时的回应（熟食柜台习惯按分数磅点单：四分之一磅（约115克）、半磅（约225克）或一磅（约450克）。）",
+        "ko": "\"Hi! What can I slice for you at the deli counter today?\"라고 말을 걸어왔을 때의 대답 (델리에서는 쿼터 파운드(약 115g), 하프 파운드(약 225g), 1파운드(약 450g) 단위로 주문해요.)"
+      },
+      "meaning": {
+        "en": "Ordering sliced meat or cheese by the pound",
+        "ja": "あ、やっぱりパック詰めされているターキーにしますね、ありがとう！",
+        "ne": "खासमा म पहिले नै प्याक गरिएको टर्की लिन्छु होला - धन्यवाद!",
+        "zh": "我还是去拿提前盒装好的火鸡肉吧，谢谢！",
+        "ko": "아, 그냥 미리 포장된 터키로 집어 갈게요, 감사합니다!"
+      },
+      "scene": "grocery-checkout",
+      "seed": 65,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l49-p-2",
+      "en": "How's this thickness look? Anything else from the deli?",
+      "spokenText": "How's this thickness look? Anything else from the deli?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "That thickness looks perfect, thank you!",
+        "spokenText": "That thickness looks perfect, thank you!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "Approving slice thickness & wrapping up at the deli - Deli clerks hold up the first test slice so you can adjust thickness before they cut the whole order.",
+        "ja": "テストスライスの厚さを確認して注文を終える（店員は最初に1枚だけ切って厚みを見せてくれるので、好みならその場で「完璧です」と伝えましょう。）",
+        "ne": "स्लाइसको मोटाइ पक्का गरेर डेली अर्डर टुंग्याउँदा (स्टाफले पूरै काट्नुअघि पहिलो टुक्रा देखाएर मोटाइ सोध्ने भएकाले त्यही बेला भन्न सजिलो हुन्छ।)",
+        "zh": "确认切片厚薄并结束熟食柜台点单（店员通常会先切第一片让你确认厚薄，满意就直接点头或说完美。）",
+        "ko": "슬라이스 두께 확인하고 델리 주문 마무리하기 (직원이 전체를 썰기 전에 첫 한 장을 먼저 보여 주므로 그때 원하는 두께를 편하게 말하면 돼요.)"
+      },
+      "meaning": {
+        "en": "Approving slice thickness & wrapping up at the deli",
+        "ja": "厚さはこれくらいで大丈夫ですか？ほかにデリカから何かありますか？",
+        "ne": "यत्तिको पातलो ठीक छ? डेलीबाट अरू केही चाहिन्छ?",
+        "zh": "这个厚薄度可以吗？熟食柜台还需要别的吗？",
+        "ko": "이 정도 두께면 괜찮을까요? 델리에서 더 필요한 건 없으세요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-r-4",
+      "en": "That thickness looks perfect, thank you!",
+      "spokenText": "That thickness looks perfect, thank you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"How's this thickness look? Anything else from the deli?\" (Deli clerks hold up the first test slice so you can adjust thickness before they cut the whole order.)",
+        "ja": "「How's this thickness look? Anything else from the deli?」と言われたときの返事（店員は最初に1枚だけ切って厚みを見せてくれるので、好みならその場で「完璧です」と伝えましょう。）",
+        "ne": "\"How's this thickness look? Anything else from the deli?\" भन्दा फर्काउने जवाफ (स्टाफले पूरै काट्नुअघि पहिलो टुक्रा देखाएर मोटाइ सोध्ने भएकाले त्यही बेला भन्न सजिलो हुन्छ।)",
+        "zh": "当对方说“How's this thickness look? Anything else from the deli?”时的回应（店员通常会先切第一片让你确认厚薄，满意就直接点头或说完美。）",
+        "ko": "\"How's this thickness look? Anything else from the deli?\"라고 말을 걸어왔을 때의 대답 (직원이 전체를 썰기 전에 첫 한 장을 먼저 보여 주므로 그때 원하는 두께를 편하게 말하면 돼요.)"
+      },
+      "meaning": {
+        "en": "Approving slice thickness & wrapping up at the deli",
+        "ja": "その厚さでぴったりです、ありがとうございます！",
+        "ne": "त्यो मोटाइ एकदम ठीक छ, धन्यवाद!",
+        "zh": "这个厚薄度刚刚好，谢谢！",
+        "ko": "그 두께가 딱 좋네요, 감사합니다!"
+      },
+      "scene": "grocery-checkout",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-r-5",
+      "en": "That'll be all from the deli today, thanks!",
+      "spokenText": "That'll be all from the deli today, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"How's this thickness look? Anything else from the deli?\" (Deli clerks hold up the first test slice so you can adjust thickness before they cut the whole order.)",
+        "ja": "「How's this thickness look? Anything else from the deli?」と言われたときの返事（店員は最初に1枚だけ切って厚みを見せてくれるので、好みならその場で「完璧です」と伝えましょう。）",
+        "ne": "\"How's this thickness look? Anything else from the deli?\" भन्दा फर्काउने जवाफ (स्टाफले पूरै काट्नुअघि पहिलो टुक्रा देखाएर मोटाइ सोध्ने भएकाले त्यही बेला भन्न सजिलो हुन्छ।)",
+        "zh": "当对方说“How's this thickness look? Anything else from the deli?”时的回应（店员通常会先切第一片让你确认厚薄，满意就直接点头或说完美。）",
+        "ko": "\"How's this thickness look? Anything else from the deli?\"라고 말을 걸어왔을 때의 대답 (직원이 전체를 썰기 전에 첫 한 장을 먼저 보여 주므로 그때 원하는 두께를 편하게 말하면 돼요.)"
+      },
+      "meaning": {
+        "en": "Approving slice thickness & wrapping up at the deli",
+        "ja": "今日のデリカは以上で大丈夫です、ありがとう！",
+        "ne": "आज डेलीबाट लिने यति नै हो, धन्यवाद!",
+        "zh": "今天熟食柜台就要这些了，谢谢！",
+        "ko": "오늘 델리 코너에서는 이게 전부예요, 고맙습니다!"
+      },
+      "scene": "grocery-checkout",
+      "seed": 68,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-p-3",
+      "en": "Excuse me, where do you guys keep the tahini?",
+      "spokenText": "Excuse me, where do you guys keep the tahini?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Right across from produce on aisle two!",
+        "spokenText": "Right across from produce on aisle two!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "Finding aisles & swapping a leaking item - \"Where do you guys keep...?\" and \"Do you carry...?\" sound way more natural in grocery aisles than \"Do you sell...?\"",
+        "ja": "調味料・売り場の場所や取扱いを聞く / 漏れているパックを交換する（スーパーでは \"Do you sell...?\" より \"Where do you guys keep...?\"（どこに置いてる？）や \"Do you carry...?\"（扱ってる？）が自然です。）",
+        "ne": "सामान राखेको सेक्सन सोध्दा वा चुहिएको बट्टा साट्दा (सुपरमार्केटमा \"Do you sell...?\" भन्दा \"Where do you guys keep...?\" र \"Do you carry...?\" धेरै स्वाभाविक सुनिन्छ।)",
+        "zh": "打听特定食材在哪区或更换渗漏包装（在超市问“Where do you guys keep...?”或“Do you carry...?”比“Do you sell...?”地道得多。）",
+        "ko": "식재료·코너 위치 묻기 및 새는 팩 교환하기 (마트에서는 \"Do you sell...?\"보다 \"Where do you guys keep...?\"와 \"Do you carry...?\"가 훨씬 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Finding aisles & swapping a leaking item",
+        "ja": "すみません、タヒニ（練りごま）はどのあたりに置いていますか？",
+        "ne": "एक्सक्युज मी, तपाईंहरूले ताहिनी कतातिर राख्नुहुन्छ?",
+        "zh": "不好意思，请问芝麻酱放在哪个位置？",
+        "ko": "저기 죄송한데, 타히니는 어느 쪽에 있나요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-p-4-chunk1",
+      "en": "Do you guys carry oat creamer, or are you out?",
+      "spokenText": "Do you guys carry oat creamer, or are you out?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Right across from produce on aisle two!",
+        "spokenText": "Right across from produce on aisle two!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "Finding aisles & swapping a leaking item - \"Where do you guys keep...?\" and \"Do you carry...?\" sound way more natural in grocery aisles than \"Do you sell...?\"",
+        "ja": "調味料・売り場の場所や取扱いを聞く / 漏れているパックを交換する（スーパーでは \"Do you sell...?\" より \"Where do you guys keep...?\"（どこに置いてる？）や \"Do you carry...?\"（扱ってる？）が自然です。）",
+        "ne": "सामान राखेको सेक्सन सोध्दा वा चुहिएको बट्टा साट्दा (सुपरमार्केटमा \"Do you sell...?\" भन्दा \"Where do you guys keep...?\" र \"Do you carry...?\" धेरै स्वाभाविक सुनिन्छ।)",
+        "zh": "打听特定食材在哪区或更换渗漏包装（在超市问“Where do you guys keep...?”或“Do you carry...?”比“Do you sell...?”地道得多。）",
+        "ko": "식재료·코너 위치 묻기 및 새는 팩 교환하기 (마트에서는 \"Do you sell...?\"보다 \"Where do you guys keep...?\"와 \"Do you carry...?\"가 훨씬 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Finding aisles & swapping a leaking item",
+        "ja": "オーツクリーマーは扱っていますか、それとも品切れですか？あとこのパック少し漏れていて、別のを取ってきてもいいですか？",
+        "ne": "यहाँ ओट क्रिमर पाइन्छ कि अहिले सकिएको हो? अनि यो बट्टा अलि चुहिरहेको रहेछ - अर्को ल्याउँदा हुन्छ?",
+        "zh": "请问你们店里有卖燕麦奶精吗，还是刚好卖完了？另外这盒有点漏了，我去换一盒可以吗？",
+        "ko": "혹시 오트 크리머 취급하시나요, 아니면 품절인가요? 그리고 이 팩이 좀 새는데 다른 걸로 바꿔 와도 될까요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-p-4-chunk2",
+      "en": "Also, this carton is leaking - could I grab another one?",
+      "spokenText": "Also, this carton is leaking, could I grab another one?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "Finding aisles & swapping a leaking item - \"Where do you guys keep...?\" and \"Do you carry...?\" sound way more natural in grocery aisles than \"Do you sell...?\"",
+        "ja": "調味料・売り場の場所や取扱いを聞く / 漏れているパックを交換する（スーパーでは \"Do you sell...?\" より \"Where do you guys keep...?\"（どこに置いてる？）や \"Do you carry...?\"（扱ってる？）が自然です。）",
+        "ne": "सामान राखेको सेक्सन सोध्दा वा चुहिएको बट्टा साट्दा (सुपरमार्केटमा \"Do you sell...?\" भन्दा \"Where do you guys keep...?\" र \"Do you carry...?\" धेरै स्वाभाविक सुनिन्छ।)",
+        "zh": "打听特定食材在哪区或更换渗漏包装（在超市问“Where do you guys keep...?”或“Do you carry...?”比“Do you sell...?”地道得多。）",
+        "ko": "식재료·코너 위치 묻기 및 새는 팩 교환하기 (마트에서는 \"Do you sell...?\"보다 \"Where do you guys keep...?\"와 \"Do you carry...?\"가 훨씬 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Finding aisles & swapping a leaking item",
+        "ja": "オーツクリーマーは扱っていますか、それとも品切れですか？あとこのパック少し漏れていて、別のを取ってきてもいいですか？",
+        "ne": "यहाँ ओट क्रिमर पाइन्छ कि अहिले सकिएको हो? अनि यो बट्टा अलि चुहिरहेको रहेछ - अर्को ल्याउँदा हुन्छ?",
+        "zh": "请问你们店里有卖燕麦奶精吗，还是刚好卖完了？另外这盒有点漏了，我去换一盒可以吗？",
+        "ko": "혹시 오트 크리머 취급하시나요, 아니면 품절인가요? 그리고 이 팩이 좀 새는데 다른 걸로 바꿔 와도 될까요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-r-6",
+      "en": "Right across from produce on aisle two!",
+      "spokenText": "Right across from produce on aisle two!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, where do you guys keep the tahini?\" (\"Where do you guys keep...?\" and \"Do you carry...?\" sound way more natural in grocery aisles than \"Do you sell...?\")",
+        "ja": "「Excuse me, where do you guys keep the tahini?」と言われたときの返事（スーパーでは \"Do you sell...?\" より \"Where do you guys keep...?\"（どこに置いてる？）や \"Do you carry...?\"（扱ってる？）が自然です。）",
+        "ne": "\"Excuse me, where do you guys keep the tahini?\" भन्दा फर्काउने जवाफ (सुपरमार्केटमा \"Do you sell...?\" भन्दा \"Where do you guys keep...?\" र \"Do you carry...?\" धेरै स्वाभाविक सुनिन्छ।)",
+        "zh": "当对方说“Excuse me, where do you guys keep the tahini?”时的回应（在超市问“Where do you guys keep...?”或“Do you carry...?”比“Do you sell...?”地道得多。）",
+        "ko": "\"Excuse me, where do you guys keep the tahini?\"라고 말을 걸어왔을 때의 대답 (마트에서는 \"Do you sell...?\"보다 \"Where do you guys keep...?\"와 \"Do you carry...?\"가 훨씬 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Finding aisles & swapping a leaking item",
+        "ja": "青果コーナーのすぐ向かい、2番通路にありますよ！",
+        "ne": "ताजा तरकारी सेक्सनको ठ्याक्कै अगाडि २ नम्बर आइलमा छ!",
+        "zh": "就在生鲜蔬果区正对面的 2 号通道！",
+        "ko": "청과 코너 바로 맞은편 2번 통로에 있어요!"
+      },
+      "scene": "grocery-checkout",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-r-7-chunk1",
+      "en": "Oat creamer is in the dairy aisle past the bakery.",
+      "spokenText": "Oat creamer is in the dairy aisle past the bakery.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, where do you guys keep the tahini?\" (\"Where do you guys keep...?\" and \"Do you carry...?\" sound way more natural in grocery aisles than \"Do you sell...?\")",
+        "ja": "「Excuse me, where do you guys keep the tahini?」と言われたときの返事（スーパーでは \"Do you sell...?\" より \"Where do you guys keep...?\"（どこに置いてる？）や \"Do you carry...?\"（扱ってる？）が自然です。）",
+        "ne": "\"Excuse me, where do you guys keep the tahini?\" भन्दा फर्काउने जवाफ (सुपरमार्केटमा \"Do you sell...?\" भन्दा \"Where do you guys keep...?\" र \"Do you carry...?\" धेरै स्वाभाविक सुनिन्छ।)",
+        "zh": "当对方说“Excuse me, where do you guys keep the tahini?”时的回应（在超市问“Where do you guys keep...?”或“Do you carry...?”比“Do you sell...?”地道得多。）",
+        "ko": "\"Excuse me, where do you guys keep the tahini?\"라고 말을 걸어왔을 때의 대답 (마트에서는 \"Do you sell...?\"보다 \"Where do you guys keep...?\"와 \"Do you carry...?\"가 훨씬 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Finding aisles & swapping a leaking item",
+        "ja": "オーツクリーマーはベーカリーの先の乳製品コーナーですよ。ええ、新しいパックを取ってきてくださいね！",
+        "ne": "ओट क्रिमर बेकरी कटेर दूध-दही आइलमा छ - अनि अँ, अर्को सफा बट्टा ल्याउनुस् है!",
+        "zh": "燕麦奶精在面包区后面的乳制品区，快去换一盒新的吧！",
+        "ko": "오트 크리머는 베이커리 지나서 유제품 코너에 있어요. 네, 새 걸로 바꿔 오세요!"
+      },
+      "scene": "grocery-checkout",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-r-7-chunk2",
+      "en": "And yeah, grab a fresh carton!",
+      "spokenText": "And yeah, grab a fresh carton!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Deli & Specialty Items",
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, where do you guys keep the tahini?\" (\"Where do you guys keep...?\" and \"Do you carry...?\" sound way more natural in grocery aisles than \"Do you sell...?\")",
+        "ja": "「Excuse me, where do you guys keep the tahini?」と言われたときの返事（スーパーでは \"Do you sell...?\" より \"Where do you guys keep...?\"（どこに置いてる？）や \"Do you carry...?\"（扱ってる？）が自然です。）",
+        "ne": "\"Excuse me, where do you guys keep the tahini?\" भन्दा फर्काउने जवाफ (सुपरमार्केटमा \"Do you sell...?\" भन्दा \"Where do you guys keep...?\" र \"Do you carry...?\" धेरै स्वाभाविक सुनिन्छ।)",
+        "zh": "当对方说“Excuse me, where do you guys keep the tahini?”时的回应（在超市问“Where do you guys keep...?”或“Do you carry...?”比“Do you sell...?”地道得多。）",
+        "ko": "\"Excuse me, where do you guys keep the tahini?\"라고 말을 걸어왔을 때의 대답 (마트에서는 \"Do you sell...?\"보다 \"Where do you guys keep...?\"와 \"Do you carry...?\"가 훨씬 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Finding aisles & swapping a leaking item",
+        "ja": "オーツクリーマーはベーカリーの先の乳製品コーナーですよ。ええ、新しいパックを取ってきてくださいね！",
+        "ne": "ओट क्रिमर बेकरी कटेर दूध-दही आइलमा छ - अनि अँ, अर्को सफा बट्टा ल्याउनुस् है!",
+        "zh": "燕麦奶精在面包区后面的乳制品区，快去换一盒新的吧！",
+        "ko": "오트 크리머는 베이커리 지나서 유제품 코너에 있어요. 네, 새 걸로 바꿔 오세요!"
+      },
+      "scene": "grocery-checkout",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-p-5",
+      "en": "Did you find everything okay today?",
+      "spokenText": "Did you find everything okay today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, got everything, thanks! How's your day going?",
+        "spokenText": "Yeah, got everything, thanks! How's your day going?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+        "ja": "レジでの挨拶と会員番号の確認に答える（ステップ1〜2）",
+        "ne": "काउन्टरको अभिवादन र फोन नम्बरको प्रश्नमा जवाफ दिँदा",
+        "zh": "回应收银员开场问候与会员手机号提问（第1-2步）",
+        "ko": "계산대 첫인사 및 적립 번호 질문에 답하기 (1~2단계)"
+      },
+      "meaning": {
+        "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+        "ja": "今日はお探しのものは見つかりましたか？",
+        "ne": "आज खोजेका सबै सामान भेट्टाउनुभयो त?",
+        "zh": "今天想买的东西都买齐了吗？",
+        "ko": "오늘 찾으시는 물건은 다 잘 고르셨나요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 75,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l49-p-6",
+      "en": "Do you have a phone number or rewards number with us?",
+      "spokenText": "Do you have a phone number or rewards number with us?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yeah, got everything, thanks! How's your day going?",
+        "spokenText": "Yeah, got everything, thanks! How's your day going?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+        "ja": "レジでの挨拶と会員番号の確認に答える（ステップ1〜2）",
+        "ne": "काउन्टरको अभिवादन र फोन नम्बरको प्रश्नमा जवाफ दिँदा",
+        "zh": "回应收银员开场问候与会员手机号提问（第1-2步）",
+        "ko": "계산대 첫인사 및 적립 번호 질문에 답하기 (1~2단계)"
+      },
+      "meaning": {
+        "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+        "ja": "会員用の電話番号はお持ちですか？",
+        "ne": "हाम्रो पसलको रिवार्ड्स नम्बर वा फोन नम्बर छ?",
+        "zh": "有我们店的会员手机号吗？",
+        "ko": "적립용 전화번호나 멤버십 번호 있으신가요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 76,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l49-r-8",
+      "en": "Yeah, got everything, thanks! How's your day going?",
+      "spokenText": "Yeah, got everything, thanks! How's your day going?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you find everything okay today?\" (Cashier greeting & rewards number prompt (steps 1-2))",
+        "ja": "「Did you find everything okay today?」と言われたときの返事（レジでの挨拶と会員番号の確認に答える（ステップ1〜2））",
+        "ne": "\"Did you find everything okay today?\" भन्दा फर्काउने जवाफ (काउन्टरको अभिवादन र फोन नम्बरको प्रश्नमा जवाफ दिँदा)",
+        "zh": "当对方说“Did you find everything okay today?”时的回应（回应收银员开场问候与会员手机号提问（第1-2步））",
+        "ko": "\"Did you find everything okay today?\"라고 말을 걸어왔을 때의 대답 (계산대 첫인사 및 적립 번호 질문에 답하기 (1~2단계))"
+      },
+      "meaning": {
+        "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+        "ja": "ええ、全部見つかりました、ありがとう！今日はお忙しいですか？",
+        "ne": "हजुर, सबै सामान भेटियो, धन्यवाद! तपाईंको दिन कस्तो चलिरहेछ?",
+        "zh": "都买齐啦，谢谢！你今天过得怎么样？",
+        "ko": "네, 다 찾았어요, 감사합니다! 오늘 하루 어떠세요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 77,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l49-r-9",
+      "en": "Yeah, let me type my number in.",
+      "spokenText": "Yeah, let me type my number in.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you find everything okay today?\" (Cashier greeting & rewards number prompt (steps 1-2))",
+        "ja": "「Did you find everything okay today?」と言われたときの返事（レジでの挨拶と会員番号の確認に答える（ステップ1〜2））",
+        "ne": "\"Did you find everything okay today?\" भन्दा फर्काउने जवाफ (काउन्टरको अभिवादन र फोन नम्बरको प्रश्नमा जवाफ दिँदा)",
+        "zh": "当对方说“Did you find everything okay today?”时的回应（回应收银员开场问候与会员手机号提问（第1-2步））",
+        "ko": "\"Did you find everything okay today?\"라고 말을 걸어왔을 때의 대답 (계산대 첫인사 및 적립 번호 질문에 답하기 (1~2단계))"
+      },
+      "meaning": {
+        "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+        "ja": "はい、電話番号を入力しますね。",
+        "ne": "हजुर, म मेरो फोन नम्बर थिच्छु है।",
+        "zh": "有的，我来在屏幕上输一下手机号。",
+        "ko": "네, 단말기에 제 전화번호 입력할게요."
+      },
+      "scene": "grocery-checkout",
+      "seed": 78,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l49-r-10",
+      "en": "Not today, that's okay!",
+      "spokenText": "Not today, that's okay!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you find everything okay today?\" (Cashier greeting & rewards number prompt (steps 1-2))",
+        "ja": "「Did you find everything okay today?」と言われたときの返事（レジでの挨拶と会員番号の確認に答える（ステップ1〜2））",
+        "ne": "\"Did you find everything okay today?\" भन्दा फर्काउने जवाफ (काउन्टरको अभिवादन र फोन नम्बरको प्रश्नमा जवाफ दिँदा)",
+        "zh": "当对方说“Did you find everything okay today?”时的回应（回应收银员开场问候与会员手机号提问（第1-2步））",
+        "ko": "\"Did you find everything okay today?\"라고 말을 걸어왔을 때의 대답 (계산대 첫인사 및 적립 번호 질문에 답하기 (1~2단계))"
+      },
+      "meaning": {
+        "en": "Cashier greeting & rewards number prompt (steps 1-2)",
+        "ja": "今日は大丈夫です！",
+        "ne": "आज छैन, यत्तिकै ठीक छ!",
+        "zh": "今天不用输会员，没关系！",
+        "ko": "오늘은 없어요, 괜찮습니다!"
+      },
+      "scene": "grocery-checkout",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-p-7",
+      "en": "Did you need any bags today? Any cash back?",
+      "spokenText": "Did you need any bags today? Any cash back?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I brought my own bags, thanks - and no cash back.",
+        "spokenText": "I brought my own bags, thanks, and no cash back."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "Bags, cash back & receipt (steps 3-5) - At grocery registers, \"cash back\" means withdrawing extra bills from your debit card - not a discount.",
+        "ja": "レジ袋・キャッシュバック・レシートの質問に答える（ステップ3〜5）（スーパーのレジの cash back はポイント還元ではなく、デビット口座から現金を引き出すサービスのことです。）",
+        "ne": "झोला, क्यास ब्याक र रसिदका प्रश्नको जवाफ दिँदा (सुपरमार्केट रजिस्टरमा \"cash back\" भन्नाले छुट नभई डेबिट कार्डबाट नगद झिक्ने सुविधा हो।)",
+        "zh": "回应购物袋、取现与小票问题（第3-5步）（超市收银台的 cash back 指刷借记卡顺便取现，而不是打折返现。）",
+        "ko": "봉투, 캐시백, 영수증 질문에 답하기 (3~5단계) (마트 계산대의 cash back은 할인 적립이 아니라 체크카드로 현금을 인출하는 기능이에요.)"
+      },
+      "meaning": {
+        "en": "Bags, cash back & receipt (steps 3-5)",
+        "ja": "袋はご利用ですか？キャッシュバック（現金の引き出し）は必要ですか？",
+        "ne": "आज झोला चाहिन्छ? क्यास ब्याक (नगद झिक्ने) त पर्दैन नि?",
+        "zh": "今天需要购物袋吗？需要顺便取现吗？",
+        "ko": "오늘 봉투 필요하신가요? 캐시백 인출은 하시나요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-p-8",
+      "en": "Would you like your receipt with you or in the bag?",
+      "spokenText": "Would you like your receipt with you or in the bag?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I brought my own bags, thanks - and no cash back.",
+        "spokenText": "I brought my own bags, thanks, and no cash back."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "Bags, cash back & receipt (steps 3-5) - At grocery registers, \"cash back\" means withdrawing extra bills from your debit card - not a discount.",
+        "ja": "レジ袋・キャッシュバック・レシートの質問に答える（ステップ3〜5）（スーパーのレジの cash back はポイント還元ではなく、デビット口座から現金を引き出すサービスのことです。）",
+        "ne": "झोला, क्यास ब्याक र रसिदका प्रश्नको जवाफ दिँदा (सुपरमार्केट रजिस्टरमा \"cash back\" भन्नाले छुट नभई डेबिट कार्डबाट नगद झिक्ने सुविधा हो।)",
+        "zh": "回应购物袋、取现与小票问题（第3-5步）（超市收银台的 cash back 指刷借记卡顺便取现，而不是打折返现。）",
+        "ko": "봉투, 캐시백, 영수증 질문에 답하기 (3~5단계) (마트 계산대의 cash back은 할인 적립이 아니라 체크카드로 현금을 인출하는 기능이에요.)"
+      },
+      "meaning": {
+        "en": "Bags, cash back & receipt (steps 3-5)",
+        "ja": "レシートはお手元にお渡ししますか、袋にお入れしますか？",
+        "ne": "तपाईंको रसिद हातमा लिने कि झोलामै हालिदिऊँ?",
+        "zh": "小票给您拿着还是放进袋子里？",
+        "ko": "영수증은 손에 드릴까요, 봉투에 넣어 드릴까요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-r-11",
+      "en": "I brought my own bags, thanks - and no cash back.",
+      "spokenText": "I brought my own bags, thanks, and no cash back.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you need any bags today? Any cash back?\" (At grocery registers, \"cash back\" means withdrawing extra bills from your debit card - not a discount.)",
+        "ja": "「Did you need any bags today? Any cash back?」と言われたときの返事（スーパーのレジの cash back はポイント還元ではなく、デビット口座から現金を引き出すサービスのことです。）",
+        "ne": "\"Did you need any bags today? Any cash back?\" भन्दा फर्काउने जवाफ (सुपरमार्केट रजिस्टरमा \"cash back\" भन्नाले छुट नभई डेबिट कार्डबाट नगद झिक्ने सुविधा हो।)",
+        "zh": "当对方说“Did you need any bags today? Any cash back?”时的回应（超市收银台的 cash back 指刷借记卡顺便取现，而不是打折返现。）",
+        "ko": "\"Did you need any bags today? Any cash back?\"라고 말을 걸어왔을 때의 대답 (마트 계산대의 cash back은 할인 적립이 아니라 체크카드로 현금을 인출하는 기능이에요.)"
+      },
+      "meaning": {
+        "en": "Bags, cash back & receipt (steps 3-5)",
+        "ja": "マイバッグを持ってきました、ありがとう。キャッシュバックも不要です。",
+        "ne": "मैले आफ्नै झोला ल्याएको छु, धन्यवाद - अनि क्यास ब्याक पर्दैन।",
+        "zh": "我自己带袋子了，谢谢，也不用取现。",
+        "ko": "장바구니 가져왔어요, 감사합니다. 캐시백 인출도 안 할게요."
+      },
+      "scene": "grocery-checkout",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-r-12",
+      "en": "Yeah, two bags please - I don't mind the bag fee.",
+      "spokenText": "Yeah, two bags please, I don't mind the bag fee.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you need any bags today? Any cash back?\" (At grocery registers, \"cash back\" means withdrawing extra bills from your debit card - not a discount.)",
+        "ja": "「Did you need any bags today? Any cash back?」と言われたときの返事（スーパーのレジの cash back はポイント還元ではなく、デビット口座から現金を引き出すサービスのことです。）",
+        "ne": "\"Did you need any bags today? Any cash back?\" भन्दा फर्काउने जवाफ (सुपरमार्केट रजिस्टरमा \"cash back\" भन्नाले छुट नभई डेबिट कार्डबाट नगद झिक्ने सुविधा हो।)",
+        "zh": "当对方说“Did you need any bags today? Any cash back?”时的回应（超市收银台的 cash back 指刷借记卡顺便取现，而不是打折返现。）",
+        "ko": "\"Did you need any bags today? Any cash back?\"라고 말을 걸어왔을 때의 대답 (마트 계산대의 cash back은 할인 적립이 아니라 체크카드로 현금을 인출하는 기능이에요.)"
+      },
+      "meaning": {
+        "en": "Bags, cash back & receipt (steps 3-5)",
+        "ja": "はい、袋を2枚お願いします。袋代がかかっても大丈夫です。",
+        "ne": "हजुर, दुइटा झोला दिनुस् न - झोलाको शुल्क लाग्दा ठीकै छ।",
+        "zh": "要的，给我两个袋子，加收袋子费没关系。",
+        "ko": "네, 봉투 두 장 주세요. 봉투 요금 괜찮아요."
+      },
+      "scene": "grocery-checkout",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-r-13",
+      "en": "In the bag is great, thanks!",
+      "spokenText": "In the bag is great, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "When someone says \"Did you need any bags today? Any cash back?\" (At grocery registers, \"cash back\" means withdrawing extra bills from your debit card - not a discount.)",
+        "ja": "「Did you need any bags today? Any cash back?」と言われたときの返事（スーパーのレジの cash back はポイント還元ではなく、デビット口座から現金を引き出すサービスのことです。）",
+        "ne": "\"Did you need any bags today? Any cash back?\" भन्दा फर्काउने जवाफ (सुपरमार्केट रजिस्टरमा \"cash back\" भन्नाले छुट नभई डेबिट कार्डबाट नगद झिक्ने सुविधा हो।)",
+        "zh": "当对方说“Did you need any bags today? Any cash back?”时的回应（超市收银台的 cash back 指刷借记卡顺便取现，而不是打折返现。）",
+        "ko": "\"Did you need any bags today? Any cash back?\"라고 말을 걸어왔을 때의 대답 (마트 계산대의 cash back은 할인 적립이 아니라 체크카드로 현금을 인출하는 기능이에요.)"
+      },
+      "meaning": {
+        "en": "Bags, cash back & receipt (steps 3-5)",
+        "ja": "（レシートは）袋の中に入れてもらえると助かります、ありがとう！",
+        "ne": "(रसिद) झोलामै हालिदिँदा राम्रो हुन्छ, धन्यवाद!",
+        "zh": "（小票）直接放进袋子里就好，谢谢！",
+        "ko": "(영수증은) 봉투 안에 넣어 주시면 좋아요, 감사합니다!"
+      },
+      "scene": "grocery-checkout",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-p-9",
+      "en": "Oh wait - I think the tag on the shelf said two for $6?",
+      "spokenText": "Oh wait, I think the tag on the shelf said two for six dollars?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good catch, fixed that promo! No problem at all.",
+        "spokenText": "Good catch, fixed that promo! No problem at all."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "Flagging a missed sale price or putting an item back - Softening with \"Oh wait - I think...\" lets the cashier fix the price smoothly with zero tension.",
+        "ja": "セール価格の反映漏れを伝える / レジで1品やめる（\"Oh wait - I think...\" と柔らかく切り出すと、気まずくならずにセール価格へ直してもらえます。）",
+        "ne": "सेलको मूल्य नमिल्दा बताउँदा वा कुनै सामान छोड्दा (\"Oh wait - I think...\" भनेर नरम स्वरमा भन्दा क्यासियरले सहजै अफर मूल्य मिलाइदिन्छन्।)",
+        "zh": "提醒促销价没算上或礼貌退掉一件商品（用“Oh wait - I think...”温和提醒，收银员会很乐意核对改价，气氛一点不尴尬。）",
+        "ko": "할인가 누락을 정중히 알리거나 물건 하나 빼기 (\"Oh wait - I think...\"로 부드럽게 말하면 계산원도 기분 좋게 바로 가격을 수정해 줘요.)"
+      },
+      "meaning": {
+        "en": "Flagging a missed sale price or putting an item back",
+        "ja": "あ、ちょっと待ってください。棚の値札には2つで6ドルと書いてあったと思うんですが？",
+        "ne": "ए पख्नुस् त - र्याकको ट्यागमा त दुइटाको ६ डलर लेखिएको थियो जस्तो लाग्छ नि?",
+        "zh": "哦等一下，货架标签上好像写着两个 6 美元？",
+        "ko": "아 잠깐만요, 진열대 가격표에는 두 개에 6달러라고 적혀 있었던 것 같은데요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-p-10",
+      "en": "Actually, sorry, I'm gonna hold off on this one.",
+      "spokenText": "Actually, sorry, I'm gonna hold off on this one.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good catch, fixed that promo! No problem at all.",
+        "spokenText": "Good catch, fixed that promo! No problem at all."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "Flagging a missed sale price or putting an item back - Softening with \"Oh wait - I think...\" lets the cashier fix the price smoothly with zero tension.",
+        "ja": "セール価格の反映漏れを伝える / レジで1品やめる（\"Oh wait - I think...\" と柔らかく切り出すと、気まずくならずにセール価格へ直してもらえます。）",
+        "ne": "सेलको मूल्य नमिल्दा बताउँदा वा कुनै सामान छोड्दा (\"Oh wait - I think...\" भनेर नरम स्वरमा भन्दा क्यासियरले सहजै अफर मूल्य मिलाइदिन्छन्।)",
+        "zh": "提醒促销价没算上或礼貌退掉一件商品（用“Oh wait - I think...”温和提醒，收银员会很乐意核对改价，气氛一点不尴尬。）",
+        "ko": "할인가 누락을 정중히 알리거나 물건 하나 빼기 (\"Oh wait - I think...\"로 부드럽게 말하면 계산원도 기분 좋게 바로 가격을 수정해 줘요.)"
+      },
+      "meaning": {
+        "en": "Flagging a missed sale price or putting an item back",
+        "ja": "あ、すみません、やっぱりこれは今回はやめておきます。",
+        "ne": "खासमा माफ गर्नुस् है, यो चाहिँ म अहिले नलिऊँ होला।",
+        "zh": "不好意思，这件我这次先不买了。",
+        "ko": "아 죄송한데, 이건 다음에 살게요."
+      },
+      "scene": "grocery-checkout",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-r-14",
+      "en": "Good catch, fixed that promo! No problem at all.",
+      "spokenText": "Good catch, fixed that promo! No problem at all.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "When someone says \"Oh wait - I think the tag on the shelf said two for $6?\" (Softening with \"Oh wait - I think...\" lets the cashier fix the price smoothly with zero tension.)",
+        "ja": "「Oh wait - I think the tag on the shelf said two for $6?」と言われたときの返事（\"Oh wait - I think...\" と柔らかく切り出すと、気まずくならずにセール価格へ直してもらえます。）",
+        "ne": "\"Oh wait - I think the tag on the shelf said two for $6?\" भन्दा फर्काउने जवाफ (\"Oh wait - I think...\" भनेर नरम स्वरमा भन्दा क्यासियरले सहजै अफर मूल्य मिलाइदिन्छन्।)",
+        "zh": "当对方说“Oh wait - I think the tag on the shelf said two for $6?”时的回应（用“Oh wait - I think...”温和提醒，收银员会很乐意核对改价，气氛一点不尴尬。）",
+        "ko": "\"Oh wait - I think the tag on the shelf said two for $6?\"라고 말을 걸어왔을 때의 대답 (\"Oh wait - I think...\"로 부드럽게 말하면 계산원도 기분 좋게 바로 가격을 수정해 줘요.)"
+      },
+      "meaning": {
+        "en": "Flagging a missed sale price or putting an item back",
+        "ja": "教えてくださって助かります、セール価格に直しました！全然大丈夫ですよ。",
+        "ne": "राम्रो याद दिलाउनुभयो, छुट मिलाइदिएँ! केही समस्या छैन।",
+        "zh": "幸亏您提醒，促销价改好啦！完全没问题。",
+        "ko": "잘 봐주셨네요, 할인가로 고쳤어요! 전혀 문제없습니다."
+      },
+      "scene": "grocery-checkout",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-p-11",
+      "en": "Excuse me, sorry - the screen froze when I scanned the avocados.",
+      "spokenText": "Excuse me, sorry, the screen froze when I scanned the avocados.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Coming right over - let me clear that for you!",
+        "spokenText": "Coming right over, let me clear that for you!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "Getting help when self-checkout glitches",
+        "ja": "セルフレジのフリーズや重複スキャンを助けてもらう",
+        "ne": "सेल्फ-चेकआउट अड्किँदा वा दोहोरिएर स्क्यान हुँदा मद्दत माग्दा",
+        "zh": "自助结账机卡顿或扫重时招呼店员",
+        "ko": "셀프 계산대 멈춤·중복 스캔 도움 요청하기"
+      },
+      "meaning": {
+        "en": "Getting help when self-checkout glitches",
+        "ja": "すみません、アボカドをスキャンしたら画面が固まってしまって。",
+        "ne": "एक्सक्युज मी, माफ गर्नुस् - एभोकाडो स्क्यान गर्दा स्क्रिन नै अड्कियो नि।",
+        "zh": "不好意思，我扫牛油果的时候屏幕卡住了。",
+        "ko": "저기 죄송한데, 아보카도를 찍었더니 화면이 멈췄어요."
+      },
+      "scene": "grocery-checkout",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-p-12",
+      "en": "Could you clear this double scan for me?",
+      "spokenText": "Could you clear this double scan for me?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Coming right over - let me clear that for you!",
+        "spokenText": "Coming right over, let me clear that for you!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "Getting help when self-checkout glitches",
+        "ja": "セルフレジのフリーズや重複スキャンを助けてもらう",
+        "ne": "सेल्फ-चेकआउट अड्किँदा वा दोहोरिएर स्क्यान हुँदा मद्दत माग्दा",
+        "zh": "自助结账机卡顿或扫重时招呼店员",
+        "ko": "셀프 계산대 멈춤·중복 스캔 도움 요청하기"
+      },
+      "meaning": {
+        "en": "Getting help when self-checkout glitches",
+        "ja": "2回スキャンされてしまった分を消してもらえますか？",
+        "ne": "यो दुईपटक स्क्यान भएको रहेछ, हटाइदिन मिल्छ?",
+        "zh": "能帮我删掉这个重复扫码的记录吗？",
+        "ko": "이거 두 번 찍혔는데 하나 취소해 주실 수 있나요?"
+      },
+      "scene": "grocery-checkout",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l49-r-15",
+      "en": "Coming right over - let me clear that for you!",
+      "spokenText": "Coming right over, let me clear that for you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Register & Self-Checkout",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
+        "zh": "收银台与自助结账",
+        "ko": "계산대·셀프 체크아웃"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, sorry - the screen froze when I scanned the avocados.\" (Getting help when self-checkout glitches)",
+        "ja": "「Excuse me, sorry - the screen froze when I scanned the avocados.」と言われたときの返事（セルフレジのフリーズや重複スキャンを助けてもらう）",
+        "ne": "\"Excuse me, sorry - the screen froze when I scanned the avocados.\" भन्दा फर्काउने जवाफ (सेल्फ-चेकआउट अड्किँदा वा दोहोरिएर स्क्यान हुँदा मद्दत माग्दा)",
+        "zh": "当对方说“Excuse me, sorry - the screen froze when I scanned the avocados.”时的回应（自助结账机卡顿或扫重时招呼店员）",
+        "ko": "\"Excuse me, sorry - the screen froze when I scanned the avocados.\"라고 말을 걸어왔을 때의 대답 (셀프 계산대 멈춤·중복 스캔 도움 요청하기)"
+      },
+      "meaning": {
+        "en": "Getting help when self-checkout glitches",
+        "ja": "すぐ行きますね、今こちらで解除します！",
+        "ne": "अहिल्यै आउँदै छु - म हटाइदिन्छु है!",
+        "zh": "马上过来，我帮您清掉重扫的记录！",
+        "ko": "바로 갈게요, 제가 취소해 드릴게요!"
+      },
+      "scene": "grocery-checkout",
+      "seed": 90,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l49-q1",
+      "prompt": {
+        "en": "At the supermarket deli counter, you want around 225 grams of thinly sliced roasted turkey for sandwiches. What is the natural way to order?",
+        "ja": "スーパーのデリカカウンターで、サンドイッチ用に薄切りのローストターキーを約225グラム買いたいです。自然な注文の仕方はどれですか？",
+        "ne": "सुपरमार्केटको डेली काउन्टरमा स्यान्डविचका लागि करिब २२५ ग्राम पातलो काटेको रोस्टेड टर्की किन्न कसरी मगाउनुहुन्छ?",
+        "zh": "在超市熟食柜台，你想买大约 225 克薄切烤火鸡肉做三明治，最地道的点法是哪句？",
+        "ko": "마트 델리 카운터에서 샌드위치용으로 얇게 썬 로스트 터키 약 225g을 사고 싶습니다. 가장 자연스러운 주문 표현은 무엇인가요?"
+      },
+      "options": [
+        "Give me two hundred twenty-five grams of turkey.",
+        "Can I do two pounds of thick turkey?",
+        "Could I get half a pound of the roasted turkey, sliced thin?",
+        "Where do you guys keep the roasted turkey?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Deli counters measure in pounds (~450g per lb), so \"half a pound\" (~225g) with \"sliced thin\" is the exact everyday chunk.",
+        "ja": "デリカカウンターはポンド（1ポンド＝約450g）単位なので、約225gなら「half a pound」に「sliced thin」を添えるのが定番です。",
+        "ne": "डेली काउन्टरमा पाउन्ड (१ पाउन्ड = करिब ४५० ग्राम) चल्छ, त्यसैले २२५ ग्रामलाई \"half a pound\" र पातलो काट्न \"sliced thin\" भनिन्छ।",
+        "zh": "熟食柜台按磅称重（1磅约450克），约225克就说“half a pound”，再加“sliced thin”最地道。",
+        "ko": "델리 코너는 파운드(1파운드 약 450g) 단위를 쓰므로 약 225g은 \"half a pound\"라고 하고 \"sliced thin\"을 덧붙이면 정확해요."
+      }
+    },
+    {
+      "id": "l49-q2",
+      "prompt": {
+        "en": "At checkout, the cashier asks, \"Did you need any bags today?\" You have your own canvas tote bag folded under your arm. What do you say?",
+        "ja": "レジで店員さんに「Did you need any bags today?」と聞かれました。自分のエコバッグを持っているとき、何と言いますか？",
+        "ne": "चेकआउटमा क्यासियरले \"Did you need any bags today?\" सोध्छन्। तपाईंसँग आफ्नै कपडाको झोला छ भने के भन्नुहुन्छ?",
+        "zh": "结账时收银员问：“Did you need any bags today?”你腋下夹着自己带的帆布购物袋，该怎么说？",
+        "ko": "계산대에서 직원이 \"Did you need any bags today?\"라고 묻습니다. 내 에코백을 챙겨 왔을 때 뭐라고 답할까요?"
+      },
+      "options": [
+        "I brought my own, thanks!",
+        "No cash back, thanks.",
+        "Not today, let me type my number in.",
+        "Actually, I'm gonna hold off on this bag."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"I brought my own, thanks!\" lets the cashier know right away not to charge you for store bags.",
+        "ja": "「I brought my own, thanks!」と答えれば、有料レジ袋が不要であることがすぐに伝わります。",
+        "ne": "\"I brought my own, thanks!\" भन्दा क्यासियरले पसलको झोलाको शुल्क नजोड्ने कुरा तुरुन्तै बुझ्छन्।",
+        "zh": "回答“I brought my own, thanks!”能让收银员立刻知道不用给你算购物袋费用。",
+        "ko": "\"I brought my own, thanks!\"라고 답하면 유료 봉투가 필요 없다는 뜻을 바로 전달할 수 있어요."
+      }
+    },
+    {
+      "id": "l49-q3",
+      "prompt": {
+        "en": "When you pay with your debit card, the cashier asks, \"Do you want any cash back?\" You just want to pay for your groceries without withdrawing extra cash. How do you respond?",
+        "ja": "デビットカードで支払う際、レジ係に「Do you want any cash back?」と聞かれました。現金の引き出しはせず買い物代金だけ払いたいとき、どう答えますか？",
+        "ne": "डेबिट कार्डबाट तिर्दा क्यासियरले \"Do you want any cash back?\" सोध्छन्। अतिरिक्त नगद नझिकी सामानको पैसा मात्र तिर्न के भन्नुहुन्छ?",
+        "zh": "刷借记卡付款时，收银员问：“Do you want any cash back?”你只想付买菜的钱、不需要提取现金，怎么回答？",
+        "ko": "체크카드로 결제할 때 계산원이 \"Do you want any cash back?\"이라고 묻습니다. 현금 인출 없이 장본 금액만 결제하려면 어떻게 답할까요?"
+      },
+      "options": [
+        "Yes, give me my discount reward money!",
+        "Please return my change in coins.",
+        "In the bag is great, thanks!",
+        "No cash back, thanks."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "At a grocery register, \"cash back\" means withdrawing extra bills from your bank account via debit card (not a reward rebate), so \"No cash back, thanks\" skips it cleanly.",
+        "ja": "スーパーのレジでの「cash back」はポイント還元ではなくデビット口座からの現金引き出しのことです。不要なら「No cash back, thanks.」でOKです。",
+        "ne": "सुपरमार्केट रजिस्टरमा \"cash back\" भन्नाले छुट नभई डेबिट कार्डबाट नगद झिक्ने सुविधा हो; नचाहिँदा \"No cash back, thanks\" भन्नुपर्छ।",
+        "zh": "超市收银台的“cash back”是指从借记卡顺便取现而非返利，不需要时说“No cash back, thanks”即可。",
+        "ko": "마트 계산대의 \"cash back\"은 포인트 환급이 아니라 체크카드 현금 인출 기능이에요. 필요 없을 땐 \"No cash back, thanks\"라고 하면 돼요."
+      }
+    },
+    {
+      "id": "l49-q4",
+      "prompt": {
+        "en": "You watch two boxes of strawberries ring up for $9 total on the register screen, even though the shelf tag said \"2 for $6.\" How do you point it out warmly?",
+        "ja": "棚の値札には「2つで6ドル」と書いてあったイチゴ2パックが、レジ画面で合計9ドルになりました。感じよく確認するには何と言いますか？",
+        "ne": "र्याकमा \"2 for $6\" लेखिएको स्ट्रबेरीको दुई बट्टा स्क्रिनमा ९ डलर देखियो। नम्र पारामा कसरी ध्यान आकर्षण गर्नुहुन्छ?",
+        "zh": "货架标签写着“2 for $6”的两盒草莓，在收银屏上扫出来一共 9 美元。怎么温和提醒收银员？",
+        "ko": "진열대 가격표에 \"2 for $6\"라고 적혀 있던 딸기 두 팩이 계산대 화면에 9달러로 찍혔습니다. 어떻게 부드럽게 말할까요?"
+      },
+      "options": [
+        "You overcharged me three dollars!",
+        "Oh wait - I think the tag on the shelf said two for $6?",
+        "Could you clear this double scan for me?",
+        "Did you find everything okay today?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Softening with \"Oh wait - I think the tag on the shelf said...\" lets the cashier check and adjust the promo price happily.",
+        "ja": "「Oh wait - I think the tag on the shelf said...」と柔らかく切り出せば、レジ係も気持ちよくセール価格に修正してくれます。",
+        "ne": "\"Oh wait - I think the tag on the shelf said...\" भनेर नम्र स्वरमा भन्दा क्यासियरले सहजै अफर मूल्य मिलाइदिन्छन्।",
+        "zh": "用“Oh wait - I think the tag on the shelf said...”温和提出，收银员会很乐意帮你核对并改成促销价。",
+        "ko": "\"Oh wait - I think the tag on the shelf said...\"로 부드럽게 짚어 주면 직원이 기분 좋게 행사가로 고쳐 줘요."
+      }
+    },
+    {
+      "id": "l49-q5",
+      "prompt": {
+        "en": "At self-checkout, a box of cereal accidentally beeped twice and the screen won't let you delete it yourself. What do you say to the attendant nearby?",
+        "ja": "セルフレジでシリアルの箱がうっかり2回ピッと鳴ってしまい、自分では取り消せません。近くのスタッフに何と言いますか？",
+        "ne": "सेल्फ-चेकआउटमा सिरियलको बट्टा झुक्किएर दुईपटक स्क्यान भयो र आफैं हटाउन मिलेन। नजिकैका स्टाफलाई के भन्नुहुन्छ?",
+        "zh": "在自助结账机扫麦片时不小心响了两声扫重了，屏幕无法自行删除。怎么请旁边的值守店员帮忙？",
+        "ko": "셀프 계산대에서 시리얼 상자가 실수로 두 번 찍혔는데 직접 삭제가 안 됩니다. 근처 담당 직원에게 뭐라고 할까요?"
+      },
+      "options": [
+        "Can I do a quarter pound of cereal?",
+        "Would you like your receipt in the bag?",
+        "Excuse me, sorry - could you clear this double scan for me?",
+        "Yeah, two bags please."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Could you clear this double scan for me?\" tells the attendant the exact override needed in two seconds.",
+        "ja": "「Could you clear this double scan for me?」と言えば、2回スキャンされた分の取り消しだと一瞬で伝わります。",
+        "ne": "\"Could you clear this double scan for me?\" ले दुईचोटि स्क्यान भएको रेकर्ड हटाइदिनुस् भनी तुरुन्तै बुझाउँछ।",
+        "zh": "说“Could you clear this double scan for me?”能让工作人员两秒钟就明白需要帮你刷卡取消重复扫码。",
+        "ko": "\"Could you clear this double scan for me?\"라고 말하면 중복 스캔을 취소해 달라는 뜻이 단번에 전달돼요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 48,
+    "title": "Retail Browsing, Finding Aisles & Describing Items",
+    "localizedTitle": {
+      "en": "Retail Browsing, Finding Aisles & Describing Items",
+      "ja": "お店を見て回る・売り場を聞く・名前がわからない商品を説明する",
+      "ne": "पसलमा सामान हेर्ने, आइल सोध्ने र नाम थाहा नभएको सामान बुझाउने",
+      "zh": "随便逛店、询问货架通道与描述叫不出名字的商品",
+      "ko": "매장 둘러보기, 진열 통로 묻기 & 이름 모를 물건 설명하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 50,
+    "title": "Clothes, Shoes & Fitting Rooms",
+    "localizedTitle": {
+      "en": "Clothes, Shoes & Fitting Rooms",
+      "ja": "洋服・靴・試着室でのやり取り",
+      "ne": "लुगा, जुत्ता र ट्रायल रुमका कुराकानी",
+      "zh": "买衣服、试鞋与试衣间交流",
+      "ko": "옷, 신발 쇼핑 & 피팅룸 표현"
+    }
+  }
+}

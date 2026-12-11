@@ -1,0 +1,2757 @@
+{
+  "lessonNumber": 53,
+  "slug": "tap-to-pay-sales-tax-and-splitting-with-venmo-zelle",
+  "title": "Tap-to-Pay, Sales Tax & Splitting with Venmo/Zelle",
+  "localizedTitle": {
+    "en": "Tap-to-Pay, Sales Tax & Splitting with Venmo/Zelle",
+    "ja": "タッチ決済・売上税・VenmoやZelleでの割り勘",
+    "ne": "ट्याप-टु-पे, सेल्स ट्याक्स र Venmo/Zelle बाट बिल बाँड्ने तरिका",
+    "zh": "感应支付、消费税与用Venmo/ZelleAA制分账",
+    "ko": "탭 결제, 소비세, 그리고 Venmo·Zelle 정산하기"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "C",
+  "subunitTitle": "Money, Splitting Costs, Banking & Disputed Charges",
+  "localizedSubunitTitle": {
+    "en": "Money, Splitting Costs, Banking & Disputed Charges",
+    "ja": "キャッシュレス決済・割り勘・銀行・請求トラブル",
+    "ne": "कार्ड भुक्तानी, खर्च बाँडफाँड, बैंक र बिल समस्या",
+    "zh": "刷卡分账、银行信用与账单争议处理",
+    "ko": "카드 결제 · 정산 · 은행 계좌 · 청구 오류 해결"
+  },
+  "goal": {
+    "en": "Pay smoothly with contactless terminals, check why totals rise with sales tax, and split group bills fairly on Venmo or Zelle.",
+    "ja": "タッチ決済でスムーズに支払い、売上税で合計金額が上がる仕組みを確認し、VenmoやZelleで友達と公平に割り勘できるようになる。",
+    "ne": "ट्याप गरेर सहजै पैसा तिर्न, सेल्स ट्याक्सले बिल किन बढ्छ भनी बुझ्न र Venmo वा Zelle बाट साथीहरूसँग निष्पक्ष रूपमा खर्च बाँड्न सिक्नुहोस्।",
+    "zh": "顺畅使用感应刷卡机付款、弄清加上消费税后总价变高的原因，并用Venmo或Zelle和朋友公平分摊账单。",
+    "ko": "비접촉 단말기로 간편하게 결제하고, 소비세 때문에 총액이 올라가는 이유를 확인하며, Venmo나 Zelle로 친구들과 깔끔하게 정산할 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Almost every daily purchase happens with a quick phone tap at the register or a Venmo request among friends after dinner. Knowing why register totals jump above the shelf price and how friends split tax and tip keeps money talk casual and awkward-free.",
+        "ja": "毎日の買い物のほとんどは、レジでのスマホのタッチ決済か、食事のあとに友達と送り合うVenmoリクエストで完結します。値札よりレジの合計が高くなる理由や、税金・チップ込みの割り勘マナーを知っておけば、お金のやり取りも気まずくなりません。",
+        "ne": "दैनिक किनमेल प्रायः काउन्टरमा फोन ट्याप गरेर वा खानापछि साथीहरूबीच Venmo रिक्वेस्ट पठाएरै टुंगिन्छ। ट्यागमा लेखिएको भाउभन्दा बिल किन बढी आउँछ र कर तथा टिप्स कसरी बाँडिन्छ भन्ने थाहा भए पैसाले कहिल्यै असहज स्थिति ल्याउँदैन।",
+        "zh": "日常消费几乎都是收银台手机一碰付款，或者聚餐后朋友间发个Venmo收款请求。了解为什么结账金额比价签高，以及朋友间怎么把税和小费算进分账里，谈钱就会自然又不尴尬。",
+        "ko": "일상적인 결제는 대부분 계산대에서 휴대폰을 탭하거나 식사 후 친구끼리 Venmo 요청을 보내며 끝나요. 가격표보다 결제 금액이 더 나오는 이유와 세금·팁을 포함해 정산하는 법을 알아 두면 돈 얘기도 어색함 없이 깔끔해져요."
+      }
+    ],
+    "scene": "bank-post-desk",
+    "sceneFraming": "spot",
+    "seed": 53
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Checkout, Fees & Payment App Words",
+        "ja": "お会計・手数料・送金アプリワード",
+        "ne": "चेकआउट, शुल्क र पेमेन्ट एप शब्दहरू",
+        "zh": "结账、税费与转账词汇",
+        "ko": "결제 · 수수료 · 송금 앱 단어"
+      },
+      "shortTitle": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "lead": {
+        "en": "Scan checkout methods, extra fees, and payment app words before stepping up to the register or splitting a tab.",
+        "ja": "レジや割り勘の前に、決済方法・税金や手数料・VenmoやZelle周りの単語をさっと確認しましょう。",
+        "ne": "काउन्टर जानु वा बिल बाँड्नुअघि भुक्तानीका तरिका, शुल्क र एपका शब्दहरू एकपटक हेर्नुहोस्।",
+        "zh": "结账或分账前，先按场景过一遍付款方式、税费和常用转账软件词汇。",
+        "ko": "계산대 앞에 서거나 정산하기 전에 결제 수단, 수수료, 송금 앱 용어를 한눈에 익혀 보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "bank-post-desk",
+      "phraseSceneCaption": {
+        "en": "Key register, fee, and peer-to-peer payment app words you hear at checkouts and group dinners.",
+        "ja": "レジでのお会計や友達との割り勘で毎回登場する支払い・手数料・送金アプリの定番ワードです。",
+        "ne": "काउन्टरमा बिल तिर्दा र साथीहरूसँग खर्च बाँड्दा सधैं सुनिने मुख्य शब्दहरू।",
+        "zh": "结账刷卡与聚餐AA分账时最常听到的收银、税费与转账词汇。",
+        "ko": "계산대 결제와 친구들과의 더치페이에서 늘 쓰이는 핵심 단어예요."
+      },
+      "phraseSeed": 531,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l53-vocab-prep",
+          "title": {
+            "en": "Checkout, Fees & Payment App Words",
+            "ja": "お会計・手数料・送金アプリワード",
+            "ne": "चेकआउट, शुल्क र पेमेन्ट एप शब्दहरू",
+            "zh": "结账、税费与转账词汇",
+            "ko": "결제 · 수수료 · 송금 앱 단어"
+          },
+          "topicSlug": "money-leases",
+          "groups": [
+            {
+              "id": "l53-vp-g1",
+              "title": {
+                "en": "Checkout & Fees",
+                "ja": "お会計と税金・手数料",
+                "ne": "चेकआउट र शुल्कहरू",
+                "zh": "收银结账与税费",
+                "ko": "계산대 · 세금 · 수수료"
+              },
+              "items": [
+                {
+                  "id": "l53-vc-1",
+                  "en": "tap-to-pay",
+                  "spokenText": "tap to pay",
+                  "shortGloss": {
+                    "ja": "タッチ決済",
+                    "ne": "ट्याप भुक्तानी",
+                    "zh": "感应支付",
+                    "ko": "탭 결제"
+                  },
+                  "meaning": {
+                    "en": "holding your card, phone, or watch near the screen to pay",
+                    "ja": "カードやスマホ、スマートウォッチを端末にかざして支払うタッチ決済",
+                    "ne": "मेसिनको स्क्रिन नजिक कार्ड, फोन वा घडी छुवाएर पैसा तिर्ने तरिका",
+                    "zh": "把银行卡、手机或手表贴近读卡器完成的感应支付",
+                    "ko": "카드나 휴대폰, 워치를 단말기에 대서 결제하는 비접촉 결제"
+                  },
+                  "example": "Look for the tap-to-pay wave symbol on top.",
+                  "exampleSpokenText": "Look for the tap to pay wave symbol on top.",
+                  "exampleUnderline": "tap-to-pay"
+                },
+                {
+                  "id": "l53-vp-2",
+                  "en": "insert",
+                  "spokenText": "insert",
+                  "shortGloss": {
+                    "ja": "カード差し込み",
+                    "ne": "कार्ड घुसाउने",
+                    "zh": "插卡付款",
+                    "ko": "카드 삽입"
+                  },
+                  "meaning": {
+                    "en": "pushing the metal-chip end of your card into the bottom slot when tap is unavailable",
+                    "ja": "タッチ決済が使えないとき、カードのICチップ側を端末の差し込み口に入れること",
+                    "ne": "ट्याप नचल्दा कार्डको धातुको चिप भएको भाग मेसिनमा घुसाउने काम",
+                    "zh": "不能感应付款时，把银行卡带金属芯片的一端插进卡槽",
+                    "ko": "탭 결제가 안 될 때 카드의 금속 칩 부분을 단말기 아래 홈에 꽂는 것"
+                  },
+                  "usageNote": {
+                    "en": "Cashiers often say \"insert the chip\" or ask for your \"chip card\" when tap-to-pay isn't working on the reader.",
+                    "ja": "端末でタッチ決済が使えないとき、店員はよく \"insert the chip\" や \"chip card\" と言います。",
+                    "ne": "ट्याप-टु-पे नचल्दा क्यासियरले प्रायः \"insert the chip\" वा \"chip card\" भन्छन्।",
+                    "zh": "读卡器不支持感应付款时，收银员常说 \"insert the chip\" 或请您用 \"chip card\"。",
+                    "ko": "단말기에서 탭 결제가 안 될 때 직원이 \"insert the chip\"이나 \"chip card\"라고 자주 말해요."
+                  },
+                  "example": "My tap isn't working, should I insert the chip?",
+                  "exampleSpokenText": "My tap isn't working, should I insert the chip?",
+                  "exampleUnderline": "insert"
+                },
+                {
+                  "id": "l53-vc-2",
+                  "en": "sales tax",
+                  "spokenText": "sales tax",
+                  "shortGloss": {
+                    "ja": "売上税",
+                    "ne": "सेल्स ट्याक्स",
+                    "zh": "消费税",
+                    "ko": "소비세"
+                  },
+                  "meaning": {
+                    "en": "state and local tax added on top of the listed price at checkout",
+                    "ja": "レジでの会計時に表示価格に上乗せされる州・地域の税金",
+                    "ne": "तोकिएको मूल्यमा बिल तिर्ने बेला थपिने राज्य र स्थानीय कर",
+                    "zh": "结账时在商品标价之外另加的州税与地方税",
+                    "ko": "계산할 때 표시 가격 위에 추가로 붙는 주 및 지방 세금"
+                  },
+                  "example": "Sales tax gets calculated at the register.",
+                  "exampleSpokenText": "Sales tax gets calculated at the register.",
+                  "exampleUnderline": "Sales tax"
+                },
+                {
+                  "id": "l53-vc-3",
+                  "en": "card minimum",
+                  "spokenText": "card minimum",
+                  "shortGloss": {
+                    "ja": "最低利用額",
+                    "ne": "न्यूनतम कार्ड रकम",
+                    "zh": "最低刷卡额",
+                    "ko": "최소 결제액"
+                  },
+                  "meaning": {
+                    "en": "the lowest purchase amount a small shop accepts on a card",
+                    "ja": "小さなお店でカード払いを受け付ける最低購入金額",
+                    "ne": "साना पसलले कार्डबाट भुक्तानी लिन तोकेको न्यूनतम खरिद रकम",
+                    "zh": "小店允许刷卡付款的最低消费门槛",
+                    "ko": "소규모 매장에서 카드 결제를 받아 주는 최소 구매 금액"
+                  },
+                  "example": "Sorry, we have a $10 card minimum.",
+                  "exampleSpokenText": "Sorry, we have a ten dollar card minimum.",
+                  "exampleUnderline": "card minimum"
+                },
+                {
+                  "id": "l53-vp-5",
+                  "en": "service fee",
+                  "spokenText": "service fee",
+                  "shortGloss": {
+                    "ja": "サービス料",
+                    "ne": "सेवा शुल्क",
+                    "zh": "服务费",
+                    "ko": "서비스 수수료"
+                  },
+                  "meaning": {
+                    "en": "an extra processing or dining charge added to your bill",
+                    "ja": "カード決済手数料や店舗独自のサービス料として請求に加算される追加料金",
+                    "ne": "बिलमा थपिने अतिरिक्त सेवा वा कार्ड प्रशोधन शुल्क",
+                    "zh": "账单上额外加收的服务费或刷卡手续费",
+                    "ko": "결제 수수료나 매장 서비스 비용으로 청구서에 추가되는 요금"
+                  },
+                  "example": "Is there a service fee for paying by card?",
+                  "exampleSpokenText": "Is there a service fee for paying by card?",
+                  "exampleUnderline": "service fee"
+                },
+                {
+                  "id": "l53-vc-e1",
+                  "en": "receipt",
+                  "spokenText": "receipt",
+                  "shortGloss": {
+                    "ja": "レシート",
+                    "ne": "रसिद/बिल",
+                    "zh": "小票/收据",
+                    "ko": "영수증"
+                  },
+                  "meaning": {
+                    "en": "printed or emailed proof showing item prices and tax paid",
+                    "ja": "商品代や税金の内訳がわかる紙またはメールの領収書",
+                    "ne": "सामानको मूल्य र कर देखिने छापिएको वा इमेल रसिद",
+                    "zh": "列明商品价格和已付税费的纸质或电子小票",
+                    "ko": "품목 가격과 세금 내역이 적힌 결제 영수증"
+                  },
+                  "example": "Could I grab a printed receipt to split the bill?",
+                  "exampleSpokenText": "Could I grab a printed receipt to split the bill?",
+                  "exampleUnderline": "receipt"
+                }
+              ]
+            },
+            {
+              "id": "l53-vp-g2",
+              "title": {
+                "en": "Splitting & Apps",
+                "ja": "割り勘と送金アプリ",
+                "ne": "खर्च बाँडफाँड र एपहरू",
+                "zh": "AA分账与转账应用",
+                "ko": "더치페이 · 송금 앱"
+              },
+              "items": [
+                {
+                  "id": "l53-vp-7",
+                  "en": "split evenly",
+                  "spokenText": "split evenly",
+                  "shortGloss": {
+                    "ja": "均等に割る",
+                    "ne": "बराबर बाँड्ने",
+                    "zh": "平摊",
+                    "ko": "똑같이 나누기"
+                  },
+                  "meaning": {
+                    "en": "dividing the total bill equally among everyone instead of item by item",
+                    "ja": "品目ごとではなく全員で同じ金額ずつ均等に割り勘すること",
+                    "ne": "खानाको एक-एक हिसाब नगरी सबैजना मिलेर बराबर रकम बाँड्नु",
+                    "zh": "不按各自点的菜算，而是把总账单大家平分",
+                    "ko": "메뉴별로 따로 계산하지 않고 전체 금액을 인원수대로 똑같이 나누는 것"
+                  },
+                  "example": "Want to just split evenly with tax and tip?",
+                  "exampleSpokenText": "Want to just split evenly with tax and tip?",
+                  "exampleUnderline": "split evenly"
+                },
+                {
+                  "id": "l53-vc-4",
+                  "en": "Venmo",
+                  "spokenText": "Venmo",
+                  "shortGloss": {
+                    "ja": "Venmo送金",
+                    "ne": "भेन्मो एप",
+                    "zh": "Venmo转账",
+                    "ko": "Venmo 송금"
+                  },
+                  "meaning": {
+                    "en": "popular social payment app for sending and requesting money between friends",
+                    "ja": "友達同士の割り勘や送金・請求で定番の個人間決済アプリ",
+                    "ne": "साथीहरूबीच तुरुन्त पैसा पठाउन र माग्न चल्ने लोकप्रिय एप",
+                    "zh": "朋友间用于转账和发起收款请求的热门支付应用",
+                    "ko": "친구끼리 간편하게 송금하고 정산 요청을 보내는 대표적인 앱"
+                  },
+                  "example": "I can pay if you guys want to Venmo me.",
+                  "exampleSpokenText": "I can pay if you guys want to Venmo me.",
+                  "exampleUnderline": "Venmo"
+                },
+                {
+                  "id": "l53-vp-9",
+                  "en": "Zelle",
+                  "spokenText": "Zelle",
+                  "shortGloss": {
+                    "ja": "Zelle送金",
+                    "ne": "जेल ट्रान्सफर",
+                    "zh": "Zelle直转",
+                    "ko": "Zelle 이체"
+                  },
+                  "meaning": {
+                    "en": "instant bank-to-bank transfer built straight into most mobile banking apps",
+                    "ja": "多くの銀行アプリに組み込まれている即時口座間送金サービス",
+                    "ne": "धेरैजसो बैंक एपभित्रै जोडिएको तुरुन्तै बैंक-टु-बैंक पैसा पठाउने सेवा",
+                    "zh": "大多数银行App自带的即时银行账户互转功能",
+                    "ko": "대부분의 은행 앱에 기본 탑재된 실시간 계좌 이체 서비스"
+                  },
+                  "example": "Do you take Zelle through your bank app?",
+                  "exampleSpokenText": "Do you take Zelle through your bank app?",
+                  "exampleUnderline": "Zelle"
+                },
+                {
+                  "id": "l53-vp-10",
+                  "en": "request",
+                  "spokenText": "request",
+                  "shortGloss": {
+                    "ja": "送金リクエスト",
+                    "ne": "रकम अनुरोध",
+                    "zh": "收款请求",
+                    "ko": "정산 요청"
+                  },
+                  "meaning": {
+                    "en": "an in-app payment prompt you send a friend asking for their share",
+                    "ja": "VenmoやZelleなどで相手に「この金額を払ってね」と送る請求通知",
+                    "ne": "साथीलाई आफ्नो हिस्सा पठाउन Venmo वा Zelle मा पठाइने बिल अनुरोध",
+                    "zh": "在转账软件里发给朋友、让对方确认付款的收款提醒",
+                    "ko": "송금 앱에서 친구에게 몫을 보내 달라고 띄우는 정산 알림"
+                  },
+                  "example": "Just send me a Venmo request for dinner.",
+                  "exampleSpokenText": "Just send me a Venmo request for dinner.",
+                  "exampleUnderline": "request"
+                },
+                {
+                  "id": "l53-vp-11",
+                  "en": "pay you back",
+                  "spokenText": "pay you back",
+                  "shortGloss": {
+                    "ja": "後で返す",
+                    "ne": "फिर्ता तिर्ने",
+                    "zh": "还你钱",
+                    "ko": "돈 갚다/보내다"
+                  },
+                  "meaning": {
+                    "en": "repaying a friend who covered your meal, ticket, or coffee",
+                    "ja": "食事代やチケット代を立て替えてくれた相手に自分の分を返すこと",
+                    "ne": "आफ्नो खर्च तिरिदिएको साथीलाई पछि पैसा फिर्ता पठाउनु",
+                    "zh": "把朋友先垫付的饭钱、票钱转还给对方",
+                    "ko": "밥값이나 커피값을 먼저 내준 친구에게 내 몫을 돌려주는 것"
+                  },
+                  "example": "Let me pay you back for my ticket right now.",
+                  "exampleSpokenText": "Let me pay you back for my ticket right now.",
+                  "exampleUnderline": "pay you back"
+                },
+                {
+                  "id": "l53-vc-5",
+                  "en": "last four digits",
+                  "spokenText": "last four digits",
+                  "shortGloss": {
+                    "ja": "下4桁",
+                    "ne": "अन्तिम ४ अंक",
+                    "zh": "后四位数字",
+                    "ko": "끝 네 자리"
+                  },
+                  "meaning": {
+                    "en": "the final four numbers of your phone number or card used to verify an account",
+                    "ja": "送金時の本人確認などで入力する電話番号やカードの最後の4桁",
+                    "ne": "खाता पक्का गर्न प्रयोग हुने फोन नम्बर वा कार्डको अन्तिम चार अंक",
+                    "zh": "转账核实收款人身份时常需输入的手机号或卡号后四位",
+                    "ko": "계정 본인 확인을 위해 입력하는 전화번호나 카드 번호 마지막 4자리"
+                  },
+                  "example": "Enter the last four digits to verify my account.",
+                  "exampleSpokenText": "Enter the last four digits to verify my account.",
+                  "exampleUnderline": "last four digits"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Paying at the Register & Checking Sales Tax",
+        "ja": "レジでのタッチ決済と売上税・手数料の確認",
+        "ne": "काउन्टरमा ट्याप-टु-पे र सेल्स ट्याक्स जाँच्दा",
+        "zh": "收银台感应支付与核对消费税、手续费",
+        "ko": "계산대에서 탭 결제하고 소비세·수수료 확인하기"
+      },
+      "shortTitle": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "lead": {
+        "en": "Check Apple Pay, chip insertion, and card minimums at the counter, and ask politely why a total jumped with sales tax or fees.",
+        "ja": "レジでApple Payやカード最低金額・チップ差し込みを確認し、売上税や手数料で合計が変わったときも自然に聞きましょう。",
+        "ne": "काउन्टरमा Apple Pay, कार्ड न्यूनतम र चिप घुसाउने नियम सोध्न तथा सेल्स ट्याक्स वा शुल्कले बिल बढ्दा सहजै बुझ्न सिक्नुहोस्।",
+        "zh": "在柜台顺畅确认Apple Pay、插卡或最低刷卡额，并礼貌核对因消费税或服务费变高的总价。",
+        "ko": "계산대에서 애플페이와 카드 최소 금액, 칩 삽입 여부를 묻고, 소비세나 서비스 수수료로 총액이 올랐을 때도 자연스럽게 확인해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "grocery-checkout",
+      "phraseSceneCaption": {
+        "en": "Checking whether there is a card minimum and tapping your phone at the checkout reader.",
+        "ja": "カードの最低利用金額があるか確認し、決済端末にスマホをかざして支払う場面です。",
+        "ne": "कार्डको न्यूनतम रकम सोधेर मेसिनमा फोन ट्याप गरी पैसा तिर्दै।",
+        "zh": "确认没有最低刷卡消费限制后，用手机贴近终端完成感应付款。",
+        "ko": "카드 최소 결제 금액이 있는지 확인하고 단말기에 휴대폰을 탭해 결제하는 장면이에요."
+      },
+      "phraseSeed": 532,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l53-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l53-cl-1",
+              "situation": {
+                "en": "Checking payment options, chip, or card minimums",
+                "ja": "Apple Pay・カード最低額・ICチップ差し込み・QR決済を聞く",
+                "ne": "Apple Pay, चिप र कार्ड न्यूनतम वा Venmo QR बारे सोध्दा",
+                "zh": "询问Apple Pay、最低刷卡额、插卡或摊位扫码付款",
+                "ko": "애플페이, 카드 최소 금액, 칩 결제 및 부스 QR 확인하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Cashier says",
+                "ja": "店員のひとこと",
+                "ne": "क्यासियरले भन्दा",
+                "zh": "收银员说",
+                "ko": "직원 말"
+              },
+              "replyRole": {
+                "en": "How you reply",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l53-p-1",
+                  "en": "Your total is $18.40. Cash or card?",
+                  "spokenText": "Your total is eighteen forty. Cash or card?",
+                  "meaning": {
+                    "en": "Checking payment options, chip, or card minimums",
+                    "ja": "合計18ドル40セントです。現金とカード、どちらになさいますか？",
+                    "ne": "तपाईंको जम्मा बिल १८ डलर ४० सेन्ट भयो। नगद कि कार्ड?",
+                    "zh": "一共18.40美元。现金还是刷卡？",
+                    "ko": "총 18달러 40센트입니다. 현금으로 하시나요, 카드로 하시나요?"
+                  }
+                },
+                {
+                  "id": "l53-p-2",
+                  "en": "Tap isn't working on this reader, so insert the chip.",
+                  "spokenText": "Tap isn't working on this reader, so insert the chip.",
+                  "meaning": {
+                    "en": "Checking payment options, chip, or card minimums",
+                    "ja": "この端末はタッチが使えないので、カードを差し込んでください。",
+                    "ne": "यो मेसिनमा ट्याप चल्दैन, त्यसैले चिप घुसाउनुस् है।",
+                    "zh": "这台机器不能感应，麻烦把芯片插进去刷。",
+                    "ko": "이 단말기는 탭이 안 돼서 카드를 꽂아 주셔야 해요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l53-r-1",
+                  "en": "Do you guys take Apple Pay, or is there a card minimum?",
+                  "spokenText": "Do you guys take Apple Pay, or is there a card minimum?",
+                  "tag": {
+                    "en": "Tap / Minimum",
+                    "ja": "タッチ・最低額",
+                    "ne": "ट्याप र न्यूनतम",
+                    "zh": "感应与门槛",
+                    "ko": "탭 · 최소 금액"
+                  },
+                  "meaning": {
+                    "en": "Checking payment options, chip, or card minimums",
+                    "ja": "Apple Payは使えますか？カードの最低利用金額はありますか？",
+                    "ne": "Apple Pay चल्छ त? अनि कार्डको न्यूनतम रकम छ कि?",
+                    "zh": "能用Apple Pay吗，刷卡有最低消费限制吗？",
+                    "ko": "애플페이 되나요? 혹시 카드 최소 결제 금액이 있나요?"
+                  }
+                },
+                {
+                  "id": "l53-r-2",
+                  "en": "No problem, I'll insert my chip card.",
+                  "spokenText": "No problem, I'll insert my chip card.",
+                  "tag": {
+                    "en": "Chip card",
+                    "ja": "差し込み",
+                    "ne": "चिप कार्ड",
+                    "zh": "插卡支付",
+                    "ko": "칩 삽입"
+                  },
+                  "meaning": {
+                    "en": "Checking payment options, chip, or card minimums",
+                    "ja": "大丈夫です、ICチップを差し込みますね。",
+                    "ne": "ठिकै छ, म चिप भएको कार्ड घुसाउँछु।",
+                    "zh": "没问题，我把芯片卡插进去。",
+                    "ko": "괜찮아요, 칩 카드로 꽂을게요."
+                  }
+                },
+                {
+                  "id": "l53-r-3",
+                  "en": "Venmo works! Do you have a QR code I can scan?",
+                  "spokenText": "Venmo works! Do you have a QR code I can scan?",
+                  "tag": {
+                    "en": "Market booth",
+                    "ja": "屋台・ブース",
+                    "ne": "स्टलमा",
+                    "zh": "市集摊位",
+                    "ko": "마켓 부스"
+                  },
+                  "meaning": {
+                    "en": "Checking payment options, chip, or card minimums",
+                    "ja": "Venmoで大丈夫です！スキャンできるQRコードはありますか？",
+                    "ne": "Venmo भइहाल्छ नि! स्क्यान गर्ने QR कोड छ?",
+                    "zh": "Venmo可以的！有二维码能让我扫一下吗？",
+                    "ko": "Venmo 괜찮아요! 스캔할 수 있는 QR 코드 있나요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Corner shops often set a $5 or $10 card minimum, while pop-up booths usually display a printed Venmo QR code.",
+                "ja": "小さなお店は5ドル・10ドル以上のカード最低額を設けていることが多く、市場の屋台ではVenmoのQRコード決済が定番です。",
+                "ne": "साना पसलमा प्रायः ५ वा १० डलरको कार्ड न्यूनतम हुन्छ भने बजारका स्टलमा Venmo QR कोड राखिएको हुन्छ।",
+                "zh": "街角小店常设5或10美元的刷卡门槛，而市集摊位大多直接摆出Venmo收款码。",
+                "ko": "동네 작은 가게는 5~10달러 카드 최소 금액이 있는 편이고, 마켓 부스에는 보통 Venmo QR 코드가 놓여 있어요."
+              }
+            },
+            {
+              "id": "l53-cl-2",
+              "situation": {
+                "en": "Checking why a register total jumped",
+                "ja": "レジの合計が上がった理由（売上税・サービス料）を確認する",
+                "ne": "बिलको रकम सेल्स ट्याक्स वा सेवा शुल्कले बढ्यो कि भनी बुझ्दा",
+                "zh": "礼貌确认总价因消费税或服务费变高的原因",
+                "ko": "총액이 올라간 이유(소비세·수수료) 가볍게 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check nicely",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको सोधाइ",
+                "zh": "你温和确认",
+                "ko": "가볍게 묻기"
+              },
+              "replyRole": {
+                "en": "Cashier explains",
+                "ja": "店員の説明",
+                "ne": "क्यासियरको जवाफ",
+                "zh": "收银员说明",
+                "ko": "직원 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l53-p-3",
+                  "en": "Oh quick check - is that just with sales tax added?",
+                  "spokenText": "Oh quick check, is that just with sales tax added?",
+                  "meaning": {
+                    "en": "Checking why a register total jumped",
+                    "ja": "あ、念のため確認なんですが、これは売上税が入った金額ですか？",
+                    "ne": "ए एकछिन है - यो सेल्स ट्याक्स जोडिएर यति भएको हो?",
+                    "zh": "哦我确认一下，这是加上消费税后的价格对吧？",
+                    "ko": "아, 잠깐 확인만 할게요. 소비세가 추가된 금액인 거죠?"
+                  }
+                },
+                {
+                  "id": "l53-p-4",
+                  "en": "Is there a service fee if I pay with a card?",
+                  "spokenText": "Is there a service fee if I pay with a card?",
+                  "meaning": {
+                    "en": "Checking why a register total jumped",
+                    "ja": "カードで払うとサービス手数料はかかりますか？",
+                    "ne": "कार्डबाट तिर्दा कुनै सेवा शुल्क लाग्छ?",
+                    "zh": "请问刷卡有额外的服务手续费吗？",
+                    "ko": "카드로 결제하면 서비스 수수료가 붙나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l53-r-4",
+                  "en": "Yep, with sales tax your total comes out to $21.75.",
+                  "spokenText": "Yep, with sales tax your total comes out to twenty-one seventy-five.",
+                  "meaning": {
+                    "en": "Checking why a register total jumped",
+                    "ja": "はい、売上税込みで合計21ドル75セントになります。",
+                    "ne": "हजुर, सेल्स ट्याक्स जोडेर जम्मा २१ डलर ७५ सेन्ट भयो।",
+                    "zh": "对的，加上消费税一共是21.75美元。",
+                    "ko": "네, 소비세 포함해서 총 21달러 75센트예요."
+                  }
+                },
+                {
+                  "id": "l53-r-5",
+                  "en": "Yeah, there's a 3% card service fee, or no fee with cash.",
+                  "spokenText": "Yeah, there's a three percent card service fee, or no fee with cash.",
+                  "meaning": {
+                    "en": "Checking why a register total jumped",
+                    "ja": "はい、カードだと3%の手数料がかかりますが、現金なら無料です。",
+                    "ne": "हजुर, कार्डमा ३% सेवा शुल्क लाग्छ, नगद तिर्दा चाहिँ शुल्क लाग्दैन।",
+                    "zh": "对，刷卡收3%手续费，付现金免收。",
+                    "ko": "네, 카드 결제 시 3% 수수료가 붙고 현금은 무료예요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Oh quick check...\" keeps it friendly while verifying whether tax, a card service fee, or a double scan raised the total.",
+                "ja": "\"Oh quick check...\" と切り出せば、税金やカード手数料、打ち間違いを角を立てずに確認できます。",
+                "ne": "\"Oh quick check...\" बाट सुरु गर्दा कर, कार्ड शुल्क वा गल्तीले रकम बढेको हो भनी मीठो तरिकाले बुझ्न सकिन्छ।",
+                "zh": "用 \"Oh quick check...\" 开口很友好，能顺便看清是消费税、刷卡费还是多扫了商品。",
+                "ko": "\"Oh quick check...\"로 운을 떼면 세금인지 카드 수수료인지 기분 상하지 않게 확인할 수 있어요."
+              }
+            },
+            {
+              "id": "l53-cl-3",
+              "situation": {
+                "en": "Tapping right away & asking for a receipt",
+                "ja": "金額に納得してタッチ決済し、レシートをもらう",
+                "ne": "बिल बुझेर ट्याप गर्दा र रसिद माग्दा",
+                "zh": "确认金额后感应支付并索要小票",
+                "ko": "금액 확인 후 바로 탭 결제하고 영수증 챙기기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Cashier says",
+                "ja": "店員の案内",
+                "ne": "क्यासियरले भन्दा",
+                "zh": "收银员说",
+                "ko": "직원 안내"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l53-p-5",
+                  "en": "Go ahead and use tap-to-pay right on top!",
+                  "spokenText": "Go ahead and use tap to pay right on top!",
+                  "meaning": {
+                    "en": "Tapping right away & asking for a receipt",
+                    "ja": "どうぞ、端末の上でタッチ決済してください！",
+                    "ne": "मेसिनको माथिपट्टि ट्याप-टु-पे गर्नुस् न!",
+                    "zh": "请在机器顶部直接感应付款吧！",
+                    "ko": "단말기 위쪽에 바로 탭 결제하시면 돼요!"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l53-r-6",
+                  "en": "Makes sense, tapping right now!",
+                  "spokenText": "Makes sense, tapping right now!",
+                  "meaning": {
+                    "en": "Tapping right away & asking for a receipt",
+                    "ja": "なるほど、では今タッチしますね！",
+                    "ne": "ए बुझें, ल अहिल्यै ट्याप गर्दै छु!",
+                    "zh": "明白了，我现在就刷！",
+                    "ko": "아하 알겠어요, 지금 바로 찍을게요!"
+                  }
+                },
+                {
+                  "id": "l53-r-7",
+                  "en": "Could I get a receipt when you have a second?",
+                  "spokenText": "Could I get a receipt when you have a second?",
+                  "tag": {
+                    "en": "Grabbing receipt",
+                    "ja": "レシート希望",
+                    "ne": "रसिद माग्दा",
+                    "zh": "索要小票",
+                    "ko": "영수증 요청"
+                  },
+                  "meaning": {
+                    "en": "Tapping right away & asking for a receipt",
+                    "ja": "お手すきのときにレシートをいただけますか？",
+                    "ne": "मिल्छ भने मलाई एउटा रसिद दिनुहुन्छ कि?",
+                    "zh": "方便的时候能给我打一张小票吗？",
+                    "ko": "잠깐 괜찮으실 때 영수증 한 장 주실 수 있을까요?"
+                  }
+                },
+                {
+                  "id": "l53-r-8",
+                  "en": "No receipt needed, thanks!",
+                  "spokenText": "No receipt needed, thanks!",
+                  "tag": {
+                    "en": "Skip receipt",
+                    "ja": "レシート不要",
+                    "ne": "रसिद नचाहिँदा",
+                    "zh": "不用小票",
+                    "ko": "영수증 거절"
+                  },
+                  "meaning": {
+                    "en": "Tapping right away & asking for a receipt",
+                    "ja": "レシートは大丈夫です、ありがとう！",
+                    "ne": "रसिद पर्दैन, धन्यवाद!",
+                    "zh": "不用小票了，谢谢！",
+                    "ko": "영수증은 괜찮아요, 감사합니다!"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l53-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Checking Sales Tax & Tapping to Pay",
+            "ja": "売上税込みの合計を確認してタッチ決済する",
+            "ne": "सेल्स ट्याक्स बुझेर ट्याप गरी पैसा तिर्दा",
+            "zh": "确认含税总价并感应支付",
+            "ko": "소비세 포함 금액 확인하고 탭 결제하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Saturday afternoon at a weekend street market. Jisoo and her friend Emma pick out a handmade mug at a craft booth, and Jisoo steps up to pay the vendor.",
+            "ja": "土曜日の午後、週末のストリートマーケットにて。ジスと友達のエマはクラフト屋台で手作りのマグカップを選び、ジスが店主にお会計をします。",
+            "ne": "शनिबार दिउँसो सप्ताहन्तको मार्केटमा। जिसु र उनकी साथी एमाले एउटा स्टलमा हातले बनाएको मग छान्छन् र जिसु पैसा तिर्न अघि बढ्छिन्।",
+            "zh": "周六下午在周末市集。智秀和朋友艾玛在一个手作摊位挑中了一只马克杯，智秀走上前向摊主结账。",
+            "ko": "토요일 오후 주말 스트리트 마켓. 지수와 친구 엠마가 공예 부스에서 수제 머그컵을 고른 뒤 지수가 판매자 앞에서 계산합니다."
+          },
+          "turns": [
+            {
+              "id": "l53-c1-t1",
+              "who": "Vendor",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "With sales tax, your total comes out to $21.75.",
+              "spokenText": "With sales tax, your total comes out to twenty-one seventy-five.",
+              "highlights": [
+                "sales tax"
+              ],
+              "meaning": {
+                "en": "With sales tax, your total comes out to $21.75.",
+                "ja": "売上税込みで、合計は21ドル75セントになります。",
+                "ne": "सेल्स ट्याक्स जोडेर जम्मा बिल २१ डलर ७५ सेन्ट भयो।",
+                "zh": "加上消费税，总共是21.75美元。",
+                "ko": "소비세 포함해서 총 21달러 75센트입니다."
+              }
+            },
+            {
+              "id": "l53-c1-t2",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Gotcha! Do you guys take Apple Pay, or is there a card minimum?",
+              "spokenText": "Gotcha! Do you guys take Apple Pay, or is there a card minimum?",
+              "highlights": [
+                "Do you guys take Apple Pay",
+                "is there a card minimum?"
+              ],
+              "meaning": {
+                "en": "Gotcha! Do you guys take Apple Pay, or is there a card minimum?",
+                "ja": "なるほど！Apple Payは使えますか？カードの最低利用金額はありますか？",
+                "ne": "ए बुझें! Apple Pay चल्छ त? अनि कार्डको कुनै न्यूनतम रकम छ कि?",
+                "zh": "明白！能用Apple Pay吗，刷卡有没有最低消费限制？",
+                "ko": "아하! 애플페이 되나요? 혹시 카드 최소 결제 금액이 있나요?"
+              }
+            },
+            {
+              "id": "l53-c1-t3",
+              "who": "Vendor",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "No minimum! Just use tap-to-pay right on top.",
+              "spokenText": "No minimum! Just use tap to pay right on top.",
+              "highlights": [
+                "tap-to-pay"
+              ],
+              "meaning": {
+                "en": "No minimum! Just use tap-to-pay right on top.",
+                "ja": "最低金額はないですよ！端末の上でそのままタッチ決済してください。",
+                "ne": "न्यूनतम नियम छैन! मेसिनको माथिपट्टि ट्याप-टु-पे गर्नुस् न।",
+                "zh": "没有最低消费！直接在机器顶部感应支付就行。",
+                "ko": "최소 금액 없어요! 단말기 위쪽에 바로 탭 결제하시면 됩니다."
+              }
+            },
+            {
+              "id": "l53-c1-t4",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Makes sense, tapping right now! Could I get a receipt?",
+              "spokenText": "Makes sense, tapping right now! Could I get a receipt?",
+              "highlights": [
+                "Makes sense, tapping right now!",
+                "receipt"
+              ],
+              "meaning": {
+                "en": "Makes sense, tapping right now! Could I get a receipt?",
+                "ja": "なるほど、今タッチしますね！レシートもいただけますか？",
+                "ne": "बुझें, अहिल्यै ट्याप गर्दै छु! मलाई रसिद पनि दिनुहुन्छ कि?",
+                "zh": "明白了，我现在刷！能给我一张小票吗？",
+                "ko": "알겠어요, 지금 바로 찍을게요! 영수증도 한 장 주실래요?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Putting One Card Down & Splitting on Venmo or Zelle",
+        "ja": "代表で1枚のカードで払い、VenmoやZelleで割り勘する",
+        "ne": "एउटै कार्ड राखेर Venmo वा Zelle बाट बिल बाँड्ने",
+        "zh": "一人先刷卡再用Venmo或Zelle分账",
+        "ko": "카드 하나로 계산하고 Venmo·Zelle로 정산하기"
+      },
+      "shortTitle": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "lead": {
+        "en": "Offer to put one card down, split evenly with tax and tip, verify handles, and pay friends back cleanly on Venmo or Zelle.",
+        "ja": "代表でカードを出し、税金・チップ込みで均等に割り勘し、相手のIDを確認してVenmoやZelleで気持ちよく精算しましょう。",
+        "ne": "आफ्नो कार्डले तिरेर कर-टिप्ससहित बराबर बाँड्न, ह्यान्डल पक्का गर्न र Venmo वा Zelle बाट पैसा फिर्ता पठाउन सिक्नुहोस्।",
+        "zh": "主动用一张卡帮大家买单，算上税和小费均摊费用，核对好账号并在Venmo或Zelle上干脆结清。",
+        "ko": "대표로 결제하고 세금·팁을 포함해 똑같이 나누며, 상대 계정을 확인해 Venmo나 Zelle로 깔끔하게 정산해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "restaurant-table",
+      "phraseSceneCaption": {
+        "en": "Putting one card down for dinner while friends send their share with tax and tip on Venmo.",
+        "ja": "ディナーの会計を1枚のカードでまとめ、友達がその場で税・チップ込みの金額をVenmo送金する場面です。",
+        "ne": "डिनरको बिल एउटै कार्डले तिरेर साथीहरूले कर र टिप्ससहितको हिस्सा Venmo बाट पठाउँदै।",
+        "zh": "晚餐时一个人先刷卡结账，朋友们当场把含税和小费的份额通过Venmo转过去。",
+        "ko": "저녁 식사 후 한 사람이 대표로 결제하고 친구들이 세금과 팁을 포함한 몫을 Venmo로 보내는 장면이에요."
+      },
+      "phraseSeed": 533,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l53-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l53-cl-4",
+              "situation": {
+                "en": "Putting one card down & splitting evenly",
+                "ja": "1枚のカードでまとめて払い、割り勘方法を決める",
+                "ne": "एउटै कार्डले बिल तिर्दा र बराबर बाँड्न सल्लाह गर्दा",
+                "zh": "先刷一张卡买单并提议平摊",
+                "ko": "카드 하나로 계산하고 똑같이 나누기 제안하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You suggest",
+                "ja": "あなたの提案",
+                "ne": "तपाईंको प्रस्ताव",
+                "zh": "你提议",
+                "ko": "먼저 제안하기"
+              },
+              "replyRole": {
+                "en": "Friend replies",
+                "ja": "友達の返事",
+                "ne": "साथीको जवाफ",
+                "zh": "朋友回应",
+                "ko": "친구 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l53-p-6",
+                  "en": "I can put my card down if you guys want to Venmo or Zelle me.",
+                  "spokenText": "I can put my card down if you guys want to Venmo or Zelle me.",
+                  "meaning": {
+                    "en": "Putting one card down & splitting evenly",
+                    "ja": "あとでVenmoかZelleしてくれるなら、私のカードでまとめて払えるよ。",
+                    "ne": "तिमीहरूले मलाई पछि Venmo वा Zelle गर्छौ भने म मेरो कार्ड राखिदिन्छु नि।",
+                    "zh": "要是你们回头用Venmo或Zelle转我，我可以先刷我的卡。",
+                    "ko": "너희가 나중에 Venmo나 Zelle로 보내 주면 내 카드로 한 번에 결제할게."
+                  }
+                },
+                {
+                  "id": "l53-p-7",
+                  "en": "Should we just split evenly?",
+                  "spokenText": "Should we just split evenly?",
+                  "meaning": {
+                    "en": "Putting one card down & splitting evenly",
+                    "ja": "みんなで均等に割り勘にしない？",
+                    "ne": "हामी बराबर बाँडौं त?",
+                    "zh": "我们直接平摊好不好？",
+                    "ko": "그냥 다 똑같이 나눌까?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l53-r-9",
+                  "en": "Yes please! Just send me a Venmo request and I'll pay you back.",
+                  "spokenText": "Yes please! Just send me a Venmo request and I'll pay you back.",
+                  "tag": {
+                    "en": "Send request",
+                    "ja": "リクエスト希望",
+                    "ne": "अनुरोध पठाऊ",
+                    "zh": "发收款请求",
+                    "ko": "요청 보내기"
+                  },
+                  "meaning": {
+                    "en": "Putting one card down & splitting evenly",
+                    "ja": "ありがとう、助かる！Venmoのリクエスト送ってくれたらすぐ返すね。",
+                    "ne": "ल हुन्छ नि! मलाई Venmo रिक्वेस्ट पठाऊ है, म फिर्ता तिर्छु।",
+                    "zh": "太好啦！发我个Venmo收款请求，我转还给你。",
+                    "ko": "고마워! Venmo 요청 보내 주면 바로 갚을게."
+                  }
+                },
+                {
+                  "id": "l53-r-10",
+                  "en": "Sounds good! Let's split evenly - what's your Venmo handle?",
+                  "spokenText": "Sounds good! Let's split evenly, what's your Venmo handle?",
+                  "tag": {
+                    "en": "Ask handle",
+                    "ja": "IDを聞く",
+                    "ne": "ह्यान्डल सोध्दा",
+                    "zh": "问用户名",
+                    "ko": "아이디 묻기"
+                  },
+                  "meaning": {
+                    "en": "Putting one card down & splitting evenly",
+                    "ja": "いいね、均等に割ろう！VenmoのIDは何？",
+                    "ne": "ल ठिक छ! बराबर बाँडौं - तिम्रो Venmo ह्यान्डल के हो?",
+                    "zh": "好呀，那就平摊！你的Venmo用户名是什么？",
+                    "ko": "좋아, 똑같이 나누자! 너 Venmo 아이디가 뭐야?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Putting one card down saves servers from running five cards and lets the payer earn card rewards.",
+                "ja": "店員にカードを何枚も切らせる手間が省け、代表で払った人はポイントも貯まります。",
+                "ne": "एउटै कार्डले तिर्दा वेटरलाई पाँचवटा कार्ड स्वाइप गर्ने झन्झट हुँदैन र कार्ड पोइन्ट पनि बन्छ।",
+                "zh": "用一张卡结账省去服务员刷多张卡的麻烦，先刷卡的人还能顺便攒积分。",
+                "ko": "카드 하나로 결제하면 직원도 편하고 대표로 낸 사람은 카드 포인트도 쌓을 수 있어요."
+              }
+            },
+            {
+              "id": "l53-cl-5",
+              "situation": {
+                "en": "Verifying a friend's Venmo or Zelle account",
+                "ja": "友達のVenmoの下4桁やZelleアカウントを確認する",
+                "ne": "साथीको फोनको अन्तिम चार अंक वा Zelle पक्का गर्दा",
+                "zh": "核对朋友的Venmo手机号后四位或Zelle账号",
+                "ko": "친구 Venmo 번호 뒷자리·Zelle 계정 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You check",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你核对",
+                "ko": "계정 확인하기"
+              },
+              "replyRole": {
+                "en": "Friend replies",
+                "ja": "友達の返事",
+                "ne": "साथीको जवाफ",
+                "zh": "朋友回答",
+                "ko": "친구 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l53-p-8",
+                  "en": "What are the last four digits of your phone number?",
+                  "spokenText": "What are the last four digits of your phone number?",
+                  "meaning": {
+                    "en": "Verifying a friend's Venmo or Zelle account",
+                    "ja": "電話番号の下4桁を教えてくれる？",
+                    "ne": "तिम्रो फोन नम्बरको अन्तिम चार अंक के हो?",
+                    "zh": "你手机号后四位是多少？",
+                    "ko": "전화번호 뒷자리 네 개가 뭐야?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l53-r-11",
+                  "en": "It's @sam-parker, and my last four digits are 4819.",
+                  "spokenText": "It's sam parker, and my last four digits are four eight one nine.",
+                  "meaning": {
+                    "en": "Verifying a friend's Venmo or Zelle account",
+                    "ja": "@sam-parker だよ。電話番号の下4桁は4819ね。",
+                    "ne": "@sam-parker हो, अनि मेरो अन्तिम चार अंक ४८१९ हो।",
+                    "zh": "是 @sam-parker，我手机号后四位是4819。",
+                    "ko": "@sam-parker고, 내 번호 뒷자리 네 개는 4819야."
+                  }
+                },
+                {
+                  "id": "l53-r-12",
+                  "en": "I prefer Zelle - just send it to my phone number.",
+                  "spokenText": "I prefer Zelle, just send it to my phone number.",
+                  "tag": {
+                    "en": "Zelle",
+                    "ja": "Zelle派",
+                    "ne": "Zelle मा",
+                    "zh": "用Zelle",
+                    "ko": "Zelle 선호"
+                  },
+                  "meaning": {
+                    "en": "Verifying a friend's Venmo or Zelle account",
+                    "ja": "Zelleのほうが助かるな、私の電話番号宛に送って！",
+                    "ne": "मलाई Zelle सजिलो लाग्छ - मेरो फोन नम्बरमै पठाऊ है।",
+                    "zh": "我更喜欢用Zelle，直接转我手机号就行。",
+                    "ko": "나는 Zelle가 더 편해, 내 전화번호로 보내 줘."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Venmo asks for the recipient's last four phone digits to prevent sending money to the wrong person.",
+                "ja": "Venmoでは誤送金を防ぐため、相手の電話番号の下4桁を入力して本人確認をすることがよくあります。",
+                "ne": "गलत मान्छेलाई पैसा नजाओस् भनेर Venmo ले प्रापकको फोनको अन्तिम चार अंक सोध्छ।",
+                "zh": "为避免转错同名同姓的人，Venmo常会让输入对方手机号后四位来核实。",
+                "ko": "Venmo에서는 잘못 송금하는 걸 막기 위해 상대방 전화번호 뒷자리 네 개를 확인하곤 해요."
+              }
+            },
+            {
+              "id": "l53-cl-6",
+              "situation": {
+                "en": "Rounding with tax & tip, paying back, or nudging a friend",
+                "ja": "税・チップ込みでキリのいい額にする / 支払い報告・軽いリマインド",
+                "ne": "कर-टिप्स जोडेर पठाउँदा र बिर्सेको साथीलाई हल्का सम्झाउँदा",
+                "zh": "算入税和小费凑整转账，或温和提醒忘了付的朋友",
+                "ko": "세금·팁 포함해 정산 완료 알리기 & 가볍게 리마인드하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You say",
+                "ja": "あなたのひとこと",
+                "ne": "तपाईंको कुरा",
+                "zh": "你说",
+                "ko": "이렇게 말해요"
+              },
+              "replyRole": {
+                "en": "Wrapping up",
+                "ja": "相手の返し",
+                "ne": "अर्कोको जवाफ",
+                "zh": "对方回应",
+                "ko": "마무리 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l53-p-9",
+                  "en": "With tax and tip, call it $28 even?",
+                  "spokenText": "With tax and tip, call it twenty-eight dollars even?",
+                  "meaning": {
+                    "en": "Rounding with tax & tip, paying back, or nudging a friend",
+                    "ja": "税金とチップ込みで、キリよく28ドルでいい？",
+                    "ne": "कर र टिप्स जोडेर ठ्याक्कै २८ डलर मानौं?",
+                    "zh": "算上税和小费，就算28块整行吗？",
+                    "ko": "세금이랑 팁 합쳐서 딱 28달러로 할까?"
+                  }
+                },
+                {
+                  "id": "l53-p-10",
+                  "en": "Hey! No rush at all, just bumped the Venmo from Saturday whenever you get a chance.",
+                  "spokenText": "Hey! No rush at all, just bumped the Venmo from Saturday whenever you get a chance.",
+                  "tag": {
+                    "en": "Gentle nudge",
+                    "ja": "軽い催促",
+                    "ne": "हल्का सम्झाइ",
+                    "zh": "温和提醒",
+                    "ko": "부담 없는 알림"
+                  },
+                  "meaning": {
+                    "en": "Rounding with tax & tip, paying back, or nudging a friend",
+                    "ja": "やっほー！急がないんだけど、土曜日のVenmoをもう一度通知送ったから時間あるときにお願い！",
+                    "ne": "हे! हतार पटक्कै छैन, शनिबारको Venmo एकपल्ट बम्प गरेको छु, फुर्सद हुँदा हेर है।",
+                    "zh": "嗨！完全不急哈，我顶了一下周六那笔Venmo请求，有空时点一下就行。",
+                    "ko": "안녕! 전혀 급한 건 아닌데 토요일 Venmo 요청 살짝 다시 보냈어. 편할 때 확인해 줘!"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l53-r-13",
+                  "en": "Just sent it over! Thanks for putting your card down.",
+                  "spokenText": "Just sent it over! Thanks for putting your card down.",
+                  "meaning": {
+                    "en": "Rounding with tax & tip, paying back, or nudging a friend",
+                    "ja": "今送ったよ！まとめてカードで払ってくれてありがとう。",
+                    "ne": "भर्खरै पठाएँ है! कार्डले बिल तिरिदिएकोमा धन्यवाद।",
+                    "zh": "刚转过去啦！谢谢你先刷卡买单。",
+                    "ko": "방금 보냈어! 대표로 카드 긁어 줘서 고마워."
+                  }
+                },
+                {
+                  "id": "l53-r-14",
+                  "en": "Did my Zelle just go through on your end?",
+                  "spokenText": "Did my Zelle just go through on your end?",
+                  "tag": {
+                    "en": "Check Zelle",
+                    "ja": "着金確認",
+                    "ne": "Zelle पक्का गर्दा",
+                    "zh": "确认到账",
+                    "ko": "Zelle 입금 확인"
+                  },
+                  "meaning": {
+                    "en": "Rounding with tax & tip, paying back, or nudging a friend",
+                    "ja": "今Zelle送ったんだけど、そっちに届いた？",
+                    "ne": "मैले भर्खर पठाएको Zelle तिम्रोमा आयो त?",
+                    "zh": "我刚转的Zelle你那边收到了吗？",
+                    "ko": "방금 보낸 Zelle 너한테 잘 들어갔어?"
+                  }
+                },
+                {
+                  "id": "l53-r-15",
+                  "en": "My bad, I missed the notification - just paid you back!",
+                  "spokenText": "My bad, I missed the notification, just paid you back!",
+                  "tag": {
+                    "en": "Reply to nudge",
+                    "ja": "お詫び＆送金",
+                    "ne": "माफी र भुक्तानी",
+                    "zh": "回应提醒",
+                    "ko": "알림 답장"
+                  },
+                  "meaning": {
+                    "en": "Rounding with tax & tip, paying back, or nudging a friend",
+                    "ja": "ごめん、通知を見逃してた！今すぐ返したよ！",
+                    "ne": "माफ गर है, मैले नोटिफिकेसन देखिनछु - भर्खरै पठाएँ!",
+                    "zh": "不好意思漏看通知了，刚转还给你！",
+                    "ko": "미안, 알림을 놓쳤네! 방금 바로 보냈어!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Don't forget to include tax and tip when you pay friends back - rounding up to an even dollar keeps friend math fast.",
+                "ja": "立て替えてもらった分を返すときは税金とチップも忘れずに。端数を切り上げてキリのいい金額にするとスマートです。",
+                "ne": "साथीलाई पैसा फिर्ता पठाउँदा कर र टिप्स नबिर्सनुहोला - गोलो अंक (जस्तै \"$28 even\") मा पठाउँदा छिटो र सहज हुन्छ।",
+                "zh": "给朋友转还饭钱时别漏算税和小费，凑个整美元数既利落又大方。",
+                "ko": "정산할 때 세금과 팁을 꼭 포함하세요. 센트를 올려 딱 떨어지는 달러로 보내면 계산이 빨라져요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l53-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Splitting Dinner Fairly on Venmo",
+            "ja": "ディナー代を税・チップ込みでVenmo送金する",
+            "ne": "डिनरको बिल कर र टिप्स जोडेर Venmo गर्दा",
+            "zh": "晚餐后含税与小费用Venmo AA分摊",
+            "ko": "세금·팁 포함해 저녁 식사비 Venmo로 나누기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "That evening after the market, Jisoo and Emma stop at a neighborhood taco spot for dinner. Emma puts one card down for the check, and Jisoo pays her back on Venmo.",
+            "ja": "その日の夜、マーケット帰りに近所のタコス屋さんで食事をするジスとエマ。エマがカード1枚でまとめて払い、ジスがVenmoで自分の分を送金します。",
+            "ne": "त्यही साँझ मार्केटपछि जिसु र एमा नजिकैको टाको पसलमा डिनर खान पस्छन्। एमाले एउटै कार्डले बिल तिर्छिन् र जिसुले Venmo बाट आफ्नो हिस्सा पठाउँछिन्।",
+            "zh": "当天傍晚逛完市集后，智秀和艾玛去街角的塔可店吃晚饭。艾玛先刷一张卡买单，智秀用 Venmo 把自己的那份转还给她。",
+            "ko": "그날 저녁 마켓을 다녀온 뒤 동네 타코 가게에서 저녁을 먹는 지수와 엠마. 엠마가 카드 하나로 먼저 계산하고 지수가 Venmo로 자기 몫을 보내 줍니다."
+          },
+          "turns": [
+            {
+              "id": "l53-c2-t1",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "I can put my card down if you guys want to Venmo me.",
+              "spokenText": "I can put my card down if you guys want to Venmo me.",
+              "highlights": [
+                "I can put my card down",
+                "Venmo"
+              ],
+              "meaning": {
+                "en": "I can put my card down if you guys want to Venmo me.",
+                "ja": "あとでVenmoしてくれるなら、私のカードでまとめて払うよ。",
+                "ne": "तिमीहरूले पछि Venmo गर्छौ भने म मेरो कार्ड राखिदिन्छु नि।",
+                "zh": "要是你们用Venmo转我，我可以先刷我的卡。",
+                "ko": "너희가 Venmo로 보내 주면 내 카드로 한 번에 긁을게."
+              }
+            },
+            {
+              "id": "l53-c2-t2",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Yes please! What's your Venmo handle?",
+              "spokenText": "Yes please! What's your Venmo handle?",
+              "highlights": [
+                "What's your Venmo handle?"
+              ],
+              "meaning": {
+                "en": "Yes please! What's your Venmo handle?",
+                "ja": "助かる、お願い！VenmoのIDは何？",
+                "ne": "ल हुन्छ नि! तिम्रो Venmo ह्यान्डल के हो?",
+                "zh": "太好了，麻烦啦！你的Venmo用户名是什么？",
+                "ko": "고마워! 너 Venmo 아이디가 뭐야?"
+              }
+            },
+            {
+              "id": "l53-c2-t3",
+              "who": "Emma",
+              "avatar": "emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "It's @emma-reed, and my last four digits are 4819.",
+              "spokenText": "It's emma reed, and my last four digits are four eight one nine.",
+              "highlights": [
+                "last four digits"
+              ],
+              "meaning": {
+                "en": "It's @emma-reed, and my last four digits are 4819.",
+                "ja": "@emma-reed だよ。電話番号の下4桁は4819ね。",
+                "ne": "@emma-reed हो, अनि मेरो फोनको अन्तिम चार अंक ४८१९ हो।",
+                "zh": "是 @emma-reed，我手机号后四位是4819。",
+                "ko": "@emma-reed고, 내 번호 뒷자리 네 개는 4819야."
+              }
+            },
+            {
+              "id": "l53-c2-t4",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "With tax and tip, call it $28 even? Just sent!",
+              "spokenText": "With tax and tip, call it twenty-eight dollars even? Just sent!",
+              "highlights": [
+                "tax and tip",
+                "call it $28 even?"
+              ],
+              "meaning": {
+                "en": "With tax and tip, call it $28 even? Just sent!",
+                "ja": "税金とチップ込みで、キリよく28ドルでいい？今送ったよ！",
+                "ne": "कर र टिप्स जोडेर ठ्याक्कै २८ डलर मानौं? भर्खर पठाएँ है!",
+                "zh": "算上税和小费，凑整28块行吗？刚转过去啦！",
+                "ko": "세금이랑 팁 합쳐서 깔끔하게 28달러로 할까? 방금 보냈어!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l53-vc-1",
+      "en": "Look for the tap-to-pay wave symbol on top.",
+      "spokenText": "Look for the tap to pay wave symbol on top.",
+      "practiceKind": "vocab",
+      "vocabWord": "tap-to-pay",
+      "vocabWordSpoken": "tap to pay",
+      "vocabShortGloss": {
+        "ja": "タッチ決済",
+        "ne": "ट्याप भुक्तानी",
+        "zh": "感应支付",
+        "ko": "탭 결제"
+      },
+      "vocabMeaningEn": "holding your card, phone, or watch near the screen to pay",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "tap-to-pay",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: tap-to-pay",
+        "ja": "重要単語：tap-to-pay",
+        "ne": "मुख्य शब्द: tap-to-pay",
+        "zh": "核心词汇：tap-to-pay",
+        "ko": "핵심 단어: tap-to-pay"
+      },
+      "meaning": {
+        "en": "holding your card, phone, or watch near the screen to pay",
+        "ja": "カードやスマホ、スマートウォッチを端末にかざして支払うタッチ決済",
+        "ne": "मेसिनको स्क्रिन नजिक कार्ड, फोन वा घडी छुवाएर पैसा तिर्ने तरिका",
+        "zh": "把银行卡、手机或手表贴近读卡器完成的感应支付",
+        "ko": "카드나 휴대폰, 워치를 단말기에 대서 결제하는 비접촉 결제"
+      },
+      "scene": "bank-post-desk",
+      "seed": 53,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-vp-2",
+      "en": "My tap isn't working, should I insert the chip?",
+      "spokenText": "My tap isn't working, should I insert the chip?",
+      "practiceKind": "vocab",
+      "vocabWord": "insert",
+      "vocabWordSpoken": "insert",
+      "vocabShortGloss": {
+        "ja": "カード差し込み",
+        "ne": "कार्ड घुसाउने",
+        "zh": "插卡付款",
+        "ko": "카드 삽입"
+      },
+      "vocabMeaningEn": "pushing the metal-chip end of your card into the bottom slot when tap is unavailable",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "insert",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: insert",
+        "ja": "重要単語：insert",
+        "ne": "मुख्य शब्द: insert",
+        "zh": "核心词汇：insert",
+        "ko": "핵심 단어: insert"
+      },
+      "meaning": {
+        "en": "pushing the metal-chip end of your card into the bottom slot when tap is unavailable",
+        "ja": "タッチ決済が使えないとき、カードのICチップ側を端末の差し込み口に入れること",
+        "ne": "ट्याप नचल्दा कार्डको धातुको चिप भएको भाग मेसिनमा घुसाउने काम",
+        "zh": "不能感应付款时，把银行卡带金属芯片的一端插进卡槽",
+        "ko": "탭 결제가 안 될 때 카드의 금속 칩 부분을 단말기 아래 홈에 꽂는 것"
+      },
+      "scene": "bank-post-desk",
+      "seed": 54,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-vc-2",
+      "en": "Sales tax gets calculated at the register.",
+      "spokenText": "Sales tax gets calculated at the register.",
+      "practiceKind": "vocab",
+      "vocabWord": "sales tax",
+      "vocabWordSpoken": "sales tax",
+      "vocabShortGloss": {
+        "ja": "売上税",
+        "ne": "सेल्स ट्याक्स",
+        "zh": "消费税",
+        "ko": "소비세"
+      },
+      "vocabMeaningEn": "state and local tax added on top of the listed price at checkout",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "Sales tax",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sales tax",
+        "ja": "重要単語：sales tax",
+        "ne": "मुख्य शब्द: sales tax",
+        "zh": "核心词汇：sales tax",
+        "ko": "핵심 단어: sales tax"
+      },
+      "meaning": {
+        "en": "state and local tax added on top of the listed price at checkout",
+        "ja": "レジでの会計時に表示価格に上乗せされる州・地域の税金",
+        "ne": "तोकिएको मूल्यमा बिल तिर्ने बेला थपिने राज्य र स्थानीय कर",
+        "zh": "结账时在商品标价之外另加的州税与地方税",
+        "ko": "계산할 때 표시 가격 위에 추가로 붙는 주 및 지방 세금"
+      },
+      "scene": "bank-post-desk",
+      "seed": 55,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-vc-3",
+      "en": "Sorry, we have a $10 card minimum.",
+      "spokenText": "Sorry, we have a ten dollar card minimum.",
+      "practiceKind": "vocab",
+      "vocabWord": "card minimum",
+      "vocabWordSpoken": "card minimum",
+      "vocabShortGloss": {
+        "ja": "最低利用額",
+        "ne": "न्यूनतम कार्ड रकम",
+        "zh": "最低刷卡额",
+        "ko": "최소 결제액"
+      },
+      "vocabMeaningEn": "the lowest purchase amount a small shop accepts on a card",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "card minimum",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: card minimum",
+        "ja": "重要単語：card minimum",
+        "ne": "मुख्य शब्द: card minimum",
+        "zh": "核心词汇：card minimum",
+        "ko": "핵심 단어: card minimum"
+      },
+      "meaning": {
+        "en": "the lowest purchase amount a small shop accepts on a card",
+        "ja": "小さなお店でカード払いを受け付ける最低購入金額",
+        "ne": "साना पसलले कार्डबाट भुक्तानी लिन तोकेको न्यूनतम खरिद रकम",
+        "zh": "小店允许刷卡付款的最低消费门槛",
+        "ko": "소규모 매장에서 카드 결제를 받아 주는 최소 구매 금액"
+      },
+      "scene": "bank-post-desk",
+      "seed": 56,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-vp-5",
+      "en": "Is there a service fee for paying by card?",
+      "spokenText": "Is there a service fee for paying by card?",
+      "practiceKind": "vocab",
+      "vocabWord": "service fee",
+      "vocabWordSpoken": "service fee",
+      "vocabShortGloss": {
+        "ja": "サービス料",
+        "ne": "सेवा शुल्क",
+        "zh": "服务费",
+        "ko": "서비스 수수료"
+      },
+      "vocabMeaningEn": "an extra processing or dining charge added to your bill",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "service fee",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: service fee",
+        "ja": "重要単語：service fee",
+        "ne": "मुख्य शब्द: service fee",
+        "zh": "核心词汇：service fee",
+        "ko": "핵심 단어: service fee"
+      },
+      "meaning": {
+        "en": "an extra processing or dining charge added to your bill",
+        "ja": "カード決済手数料や店舗独自のサービス料として請求に加算される追加料金",
+        "ne": "बिलमा थपिने अतिरिक्त सेवा वा कार्ड प्रशोधन शुल्क",
+        "zh": "账单上额外加收的服务费或刷卡手续费",
+        "ko": "결제 수수료나 매장 서비스 비용으로 청구서에 추가되는 요금"
+      },
+      "scene": "bank-post-desk",
+      "seed": 57,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-vc-e1",
+      "en": "Could I grab a printed receipt to split the bill?",
+      "spokenText": "Could I grab a printed receipt to split the bill?",
+      "practiceKind": "vocab",
+      "vocabWord": "receipt",
+      "vocabWordSpoken": "receipt",
+      "vocabShortGloss": {
+        "ja": "レシート",
+        "ne": "रसिद/बिल",
+        "zh": "小票/收据",
+        "ko": "영수증"
+      },
+      "vocabMeaningEn": "printed or emailed proof showing item prices and tax paid",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "receipt",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: receipt",
+        "ja": "重要単語：receipt",
+        "ne": "मुख्य शब्द: receipt",
+        "zh": "核心词汇：receipt",
+        "ko": "핵심 단어: receipt"
+      },
+      "meaning": {
+        "en": "printed or emailed proof showing item prices and tax paid",
+        "ja": "商品代や税金の内訳がわかる紙またはメールの領収書",
+        "ne": "सामानको मूल्य र कर देखिने छापिएको वा इमेल रसिद",
+        "zh": "列明商品价格和已付税费的纸质或电子小票",
+        "ko": "품목 가격과 세금 내역이 적힌 결제 영수증"
+      },
+      "scene": "bank-post-desk",
+      "seed": 58,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-vp-7",
+      "en": "Want to just split evenly with tax and tip?",
+      "spokenText": "Want to just split evenly with tax and tip?",
+      "practiceKind": "vocab",
+      "vocabWord": "split evenly",
+      "vocabWordSpoken": "split evenly",
+      "vocabShortGloss": {
+        "ja": "均等に割る",
+        "ne": "बराबर बाँड्ने",
+        "zh": "平摊",
+        "ko": "똑같이 나누기"
+      },
+      "vocabMeaningEn": "dividing the total bill equally among everyone instead of item by item",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "split evenly",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: split evenly",
+        "ja": "重要単語：split evenly",
+        "ne": "मुख्य शब्द: split evenly",
+        "zh": "核心词汇：split evenly",
+        "ko": "핵심 단어: split evenly"
+      },
+      "meaning": {
+        "en": "dividing the total bill equally among everyone instead of item by item",
+        "ja": "品目ごとではなく全員で同じ金額ずつ均等に割り勘すること",
+        "ne": "खानाको एक-एक हिसाब नगरी सबैजना मिलेर बराबर रकम बाँड्नु",
+        "zh": "不按各自点的菜算，而是把总账单大家平分",
+        "ko": "메뉴별로 따로 계산하지 않고 전체 금액을 인원수대로 똑같이 나누는 것"
+      },
+      "scene": "bank-post-desk",
+      "seed": 59,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-vc-4",
+      "en": "I can pay if you guys want to Venmo me.",
+      "spokenText": "I can pay if you guys want to Venmo me.",
+      "practiceKind": "vocab",
+      "vocabWord": "Venmo",
+      "vocabWordSpoken": "Venmo",
+      "vocabShortGloss": {
+        "ja": "Venmo送金",
+        "ne": "भेन्मो एप",
+        "zh": "Venmo转账",
+        "ko": "Venmo 송금"
+      },
+      "vocabMeaningEn": "popular social payment app for sending and requesting money between friends",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "Venmo",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: Venmo",
+        "ja": "重要単語：Venmo",
+        "ne": "मुख्य शब्द: Venmo",
+        "zh": "核心词汇：Venmo",
+        "ko": "핵심 단어: Venmo"
+      },
+      "meaning": {
+        "en": "popular social payment app for sending and requesting money between friends",
+        "ja": "友達同士の割り勘や送金・請求で定番の個人間決済アプリ",
+        "ne": "साथीहरूबीच तुरुन्त पैसा पठाउन र माग्न चल्ने लोकप्रिय एप",
+        "zh": "朋友间用于转账和发起收款请求的热门支付应用",
+        "ko": "친구끼리 간편하게 송금하고 정산 요청을 보내는 대표적인 앱"
+      },
+      "scene": "bank-post-desk",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-vp-9",
+      "en": "Do you take Zelle through your bank app?",
+      "spokenText": "Do you take Zelle through your bank app?",
+      "practiceKind": "vocab",
+      "vocabWord": "Zelle",
+      "vocabWordSpoken": "Zelle",
+      "vocabShortGloss": {
+        "ja": "Zelle送金",
+        "ne": "जेल ट्रान्सफर",
+        "zh": "Zelle直转",
+        "ko": "Zelle 이체"
+      },
+      "vocabMeaningEn": "instant bank-to-bank transfer built straight into most mobile banking apps",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "Zelle",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: Zelle",
+        "ja": "重要単語：Zelle",
+        "ne": "मुख्य शब्द: Zelle",
+        "zh": "核心词汇：Zelle",
+        "ko": "핵심 단어: Zelle"
+      },
+      "meaning": {
+        "en": "instant bank-to-bank transfer built straight into most mobile banking apps",
+        "ja": "多くの銀行アプリに組み込まれている即時口座間送金サービス",
+        "ne": "धेरैजसो बैंक एपभित्रै जोडिएको तुरुन्तै बैंक-टु-बैंक पैसा पठाउने सेवा",
+        "zh": "大多数银行App自带的即时银行账户互转功能",
+        "ko": "대부분의 은행 앱에 기본 탑재된 실시간 계좌 이체 서비스"
+      },
+      "scene": "bank-post-desk",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-vp-10",
+      "en": "Just send me a Venmo request for dinner.",
+      "spokenText": "Just send me a Venmo request for dinner.",
+      "practiceKind": "vocab",
+      "vocabWord": "request",
+      "vocabWordSpoken": "request",
+      "vocabShortGloss": {
+        "ja": "送金リクエスト",
+        "ne": "रकम अनुरोध",
+        "zh": "收款请求",
+        "ko": "정산 요청"
+      },
+      "vocabMeaningEn": "an in-app payment prompt you send a friend asking for their share",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "request",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: request",
+        "ja": "重要単語：request",
+        "ne": "मुख्य शब्द: request",
+        "zh": "核心词汇：request",
+        "ko": "핵심 단어: request"
+      },
+      "meaning": {
+        "en": "an in-app payment prompt you send a friend asking for their share",
+        "ja": "VenmoやZelleなどで相手に「この金額を払ってね」と送る請求通知",
+        "ne": "साथीलाई आफ्नो हिस्सा पठाउन Venmo वा Zelle मा पठाइने बिल अनुरोध",
+        "zh": "在转账软件里发给朋友、让对方确认付款的收款提醒",
+        "ko": "송금 앱에서 친구에게 몫을 보내 달라고 띄우는 정산 알림"
+      },
+      "scene": "bank-post-desk",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-vp-11",
+      "en": "Let me pay you back for my ticket right now.",
+      "spokenText": "Let me pay you back for my ticket right now.",
+      "practiceKind": "vocab",
+      "vocabWord": "pay you back",
+      "vocabWordSpoken": "pay you back",
+      "vocabShortGloss": {
+        "ja": "後で返す",
+        "ne": "फिर्ता तिर्ने",
+        "zh": "还你钱",
+        "ko": "돈 갚다/보내다"
+      },
+      "vocabMeaningEn": "repaying a friend who covered your meal, ticket, or coffee",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "pay you back",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: pay you back",
+        "ja": "重要単語：pay you back",
+        "ne": "मुख्य शब्द: pay you back",
+        "zh": "核心词汇：pay you back",
+        "ko": "핵심 단어: pay you back"
+      },
+      "meaning": {
+        "en": "repaying a friend who covered your meal, ticket, or coffee",
+        "ja": "食事代やチケット代を立て替えてくれた相手に自分の分を返すこと",
+        "ne": "आफ्नो खर्च तिरिदिएको साथीलाई पछि पैसा फिर्ता पठाउनु",
+        "zh": "把朋友先垫付的饭钱、票钱转还给对方",
+        "ko": "밥값이나 커피값을 먼저 내준 친구에게 내 몫을 돌려주는 것"
+      },
+      "scene": "bank-post-desk",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-vc-5",
+      "en": "Enter the last four digits to verify my account.",
+      "spokenText": "Enter the last four digits to verify my account.",
+      "practiceKind": "vocab",
+      "vocabWord": "last four digits",
+      "vocabWordSpoken": "last four digits",
+      "vocabShortGloss": {
+        "ja": "下4桁",
+        "ne": "अन्तिम ४ अंक",
+        "zh": "后四位数字",
+        "ko": "끝 네 자리"
+      },
+      "vocabMeaningEn": "the final four numbers of your phone number or card used to verify an account",
+      "vocabTopicSlug": "money-leases",
+      "exampleUnderline": "last four digits",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Pay & Split Words",
+        "ja": "決済・割り勘単語",
+        "ne": "बिल र बाँडफाँड शब्द",
+        "zh": "付款与分账词",
+        "ko": "결제·정산 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: last four digits",
+        "ja": "重要単語：last four digits",
+        "ne": "मुख्य शब्द: last four digits",
+        "zh": "核心词汇：last four digits",
+        "ko": "핵심 단어: last four digits"
+      },
+      "meaning": {
+        "en": "the final four numbers of your phone number or card used to verify an account",
+        "ja": "送金時の本人確認などで入力する電話番号やカードの最後の4桁",
+        "ne": "खाता पक्का गर्न प्रयोग हुने फोन नम्बर वा कार्डको अन्तिम चार अंक",
+        "zh": "转账核实收款人身份时常需输入的手机号或卡号后四位",
+        "ko": "계정 본인 확인을 위해 입력하는 전화번호나 카드 번호 마지막 4자리"
+      },
+      "scene": "bank-post-desk",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-p-1",
+      "en": "Your total is $18.40. Cash or card?",
+      "spokenText": "Your total is eighteen forty. Cash or card?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Do you guys take Apple Pay, or is there a card minimum?",
+        "spokenText": "Do you guys take Apple Pay, or is there a card minimum?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "Checking payment options, chip, or card minimums - Corner shops often set a $5 or $10 card minimum, while pop-up booths usually display a printed Venmo QR code.",
+        "ja": "Apple Pay・カード最低額・ICチップ差し込み・QR決済を聞く（小さなお店は5ドル・10ドル以上のカード最低額を設けていることが多く、市場の屋台ではVenmoのQRコード決済が定番です。）",
+        "ne": "Apple Pay, चिप र कार्ड न्यूनतम वा Venmo QR बारे सोध्दा (साना पसलमा प्रायः ५ वा १० डलरको कार्ड न्यूनतम हुन्छ भने बजारका स्टलमा Venmo QR कोड राखिएको हुन्छ।)",
+        "zh": "询问Apple Pay、最低刷卡额、插卡或摊位扫码付款（街角小店常设5或10美元的刷卡门槛，而市集摊位大多直接摆出Venmo收款码。）",
+        "ko": "애플페이, 카드 최소 금액, 칩 결제 및 부스 QR 확인하기 (동네 작은 가게는 5~10달러 카드 최소 금액이 있는 편이고, 마켓 부스에는 보통 Venmo QR 코드가 놓여 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking payment options, chip, or card minimums",
+        "ja": "合計18ドル40セントです。現金とカード、どちらになさいますか？",
+        "ne": "तपाईंको जम्मा बिल १८ डलर ४० सेन्ट भयो। नगद कि कार्ड?",
+        "zh": "一共18.40美元。现金还是刷卡？",
+        "ko": "총 18달러 40센트입니다. 현금으로 하시나요, 카드로 하시나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 65,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l53-p-2",
+      "en": "Tap isn't working on this reader, so insert the chip.",
+      "spokenText": "Tap isn't working on this reader, so insert the chip.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Do you guys take Apple Pay, or is there a card minimum?",
+        "spokenText": "Do you guys take Apple Pay, or is there a card minimum?"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "Checking payment options, chip, or card minimums - Corner shops often set a $5 or $10 card minimum, while pop-up booths usually display a printed Venmo QR code.",
+        "ja": "Apple Pay・カード最低額・ICチップ差し込み・QR決済を聞く（小さなお店は5ドル・10ドル以上のカード最低額を設けていることが多く、市場の屋台ではVenmoのQRコード決済が定番です。）",
+        "ne": "Apple Pay, चिप र कार्ड न्यूनतम वा Venmo QR बारे सोध्दा (साना पसलमा प्रायः ५ वा १० डलरको कार्ड न्यूनतम हुन्छ भने बजारका स्टलमा Venmo QR कोड राखिएको हुन्छ।)",
+        "zh": "询问Apple Pay、最低刷卡额、插卡或摊位扫码付款（街角小店常设5或10美元的刷卡门槛，而市集摊位大多直接摆出Venmo收款码。）",
+        "ko": "애플페이, 카드 최소 금액, 칩 결제 및 부스 QR 확인하기 (동네 작은 가게는 5~10달러 카드 최소 금액이 있는 편이고, 마켓 부스에는 보통 Venmo QR 코드가 놓여 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking payment options, chip, or card minimums",
+        "ja": "この端末はタッチが使えないので、カードを差し込んでください。",
+        "ne": "यो मेसिनमा ट्याप चल्दैन, त्यसैले चिप घुसाउनुस् है।",
+        "zh": "这台机器不能感应，麻烦把芯片插进去刷。",
+        "ko": "이 단말기는 탭이 안 돼서 카드를 꽂아 주셔야 해요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 66,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l53-r-1",
+      "en": "Do you guys take Apple Pay, or is there a card minimum?",
+      "spokenText": "Do you guys take Apple Pay, or is there a card minimum?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "When someone says \"Your total is $18.40. Cash or card?\" (Corner shops often set a $5 or $10 card minimum, while pop-up booths usually display a printed Venmo QR code.)",
+        "ja": "「Your total is $18.40. Cash or card?」と言われたときの返事（小さなお店は5ドル・10ドル以上のカード最低額を設けていることが多く、市場の屋台ではVenmoのQRコード決済が定番です。）",
+        "ne": "\"Your total is $18.40. Cash or card?\" भन्दा फर्काउने जवाफ (साना पसलमा प्रायः ५ वा १० डलरको कार्ड न्यूनतम हुन्छ भने बजारका स्टलमा Venmo QR कोड राखिएको हुन्छ।)",
+        "zh": "当对方说“Your total is $18.40. Cash or card?”时的回应（街角小店常设5或10美元的刷卡门槛，而市集摊位大多直接摆出Venmo收款码。）",
+        "ko": "\"Your total is $18.40. Cash or card?\"라고 말을 걸어왔을 때의 대답 (동네 작은 가게는 5~10달러 카드 최소 금액이 있는 편이고, 마켓 부스에는 보통 Venmo QR 코드가 놓여 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking payment options, chip, or card minimums",
+        "ja": "Apple Payは使えますか？カードの最低利用金額はありますか？",
+        "ne": "Apple Pay चल्छ त? अनि कार्डको न्यूनतम रकम छ कि?",
+        "zh": "能用Apple Pay吗，刷卡有最低消费限制吗？",
+        "ko": "애플페이 되나요? 혹시 카드 최소 결제 금액이 있나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 67,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l53-r-2",
+      "en": "No problem, I'll insert my chip card.",
+      "spokenText": "No problem, I'll insert my chip card.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "When someone says \"Your total is $18.40. Cash or card?\" (Corner shops often set a $5 or $10 card minimum, while pop-up booths usually display a printed Venmo QR code.)",
+        "ja": "「Your total is $18.40. Cash or card?」と言われたときの返事（小さなお店は5ドル・10ドル以上のカード最低額を設けていることが多く、市場の屋台ではVenmoのQRコード決済が定番です。）",
+        "ne": "\"Your total is $18.40. Cash or card?\" भन्दा फर्काउने जवाफ (साना पसलमा प्रायः ५ वा १० डलरको कार्ड न्यूनतम हुन्छ भने बजारका स्टलमा Venmo QR कोड राखिएको हुन्छ।)",
+        "zh": "当对方说“Your total is $18.40. Cash or card?”时的回应（街角小店常设5或10美元的刷卡门槛，而市集摊位大多直接摆出Venmo收款码。）",
+        "ko": "\"Your total is $18.40. Cash or card?\"라고 말을 걸어왔을 때의 대답 (동네 작은 가게는 5~10달러 카드 최소 금액이 있는 편이고, 마켓 부스에는 보통 Venmo QR 코드가 놓여 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking payment options, chip, or card minimums",
+        "ja": "大丈夫です、ICチップを差し込みますね。",
+        "ne": "ठिकै छ, म चिप भएको कार्ड घुसाउँछु।",
+        "zh": "没问题，我把芯片卡插进去。",
+        "ko": "괜찮아요, 칩 카드로 꽂을게요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 68,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l53-r-3",
+      "en": "Venmo works! Do you have a QR code I can scan?",
+      "spokenText": "Venmo works! Do you have a QR code I can scan?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "When someone says \"Your total is $18.40. Cash or card?\" (Corner shops often set a $5 or $10 card minimum, while pop-up booths usually display a printed Venmo QR code.)",
+        "ja": "「Your total is $18.40. Cash or card?」と言われたときの返事（小さなお店は5ドル・10ドル以上のカード最低額を設けていることが多く、市場の屋台ではVenmoのQRコード決済が定番です。）",
+        "ne": "\"Your total is $18.40. Cash or card?\" भन्दा फर्काउने जवाफ (साना पसलमा प्रायः ५ वा १० डलरको कार्ड न्यूनतम हुन्छ भने बजारका स्टलमा Venmo QR कोड राखिएको हुन्छ।)",
+        "zh": "当对方说“Your total is $18.40. Cash or card?”时的回应（街角小店常设5或10美元的刷卡门槛，而市集摊位大多直接摆出Venmo收款码。）",
+        "ko": "\"Your total is $18.40. Cash or card?\"라고 말을 걸어왔을 때의 대답 (동네 작은 가게는 5~10달러 카드 최소 금액이 있는 편이고, 마켓 부스에는 보통 Venmo QR 코드가 놓여 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking payment options, chip, or card minimums",
+        "ja": "Venmoで大丈夫です！スキャンできるQRコードはありますか？",
+        "ne": "Venmo भइहाल्छ नि! स्क्यान गर्ने QR कोड छ?",
+        "zh": "Venmo可以的！有二维码能让我扫一下吗？",
+        "ko": "Venmo 괜찮아요! 스캔할 수 있는 QR 코드 있나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-p-3",
+      "en": "Oh quick check - is that just with sales tax added?",
+      "spokenText": "Oh quick check, is that just with sales tax added?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep, with sales tax your total comes out to $21.75.",
+        "spokenText": "Yep, with sales tax your total comes out to twenty-one seventy-five."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "Checking why a register total jumped - \"Oh quick check...\" keeps it friendly while verifying whether tax, a card service fee, or a double scan raised the total.",
+        "ja": "レジの合計が上がった理由（売上税・サービス料）を確認する（\"Oh quick check...\" と切り出せば、税金やカード手数料、打ち間違いを角を立てずに確認できます。）",
+        "ne": "बिलको रकम सेल्स ट्याक्स वा सेवा शुल्कले बढ्यो कि भनी बुझ्दा (\"Oh quick check...\" बाट सुरु गर्दा कर, कार्ड शुल्क वा गल्तीले रकम बढेको हो भनी मीठो तरिकाले बुझ्न सकिन्छ।)",
+        "zh": "礼貌确认总价因消费税或服务费变高的原因（用 \"Oh quick check...\" 开口很友好，能顺便看清是消费税、刷卡费还是多扫了商品。）",
+        "ko": "총액이 올라간 이유(소비세·수수료) 가볍게 확인하기 (\"Oh quick check...\"로 운을 떼면 세금인지 카드 수수료인지 기분 상하지 않게 확인할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking why a register total jumped",
+        "ja": "あ、念のため確認なんですが、これは売上税が入った金額ですか？",
+        "ne": "ए एकछिन है - यो सेल्स ट्याक्स जोडिएर यति भएको हो?",
+        "zh": "哦我确认一下，这是加上消费税后的价格对吧？",
+        "ko": "아, 잠깐 확인만 할게요. 소비세가 추가된 금액인 거죠?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-p-4",
+      "en": "Is there a service fee if I pay with a card?",
+      "spokenText": "Is there a service fee if I pay with a card?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep, with sales tax your total comes out to $21.75.",
+        "spokenText": "Yep, with sales tax your total comes out to twenty-one seventy-five."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "Checking why a register total jumped - \"Oh quick check...\" keeps it friendly while verifying whether tax, a card service fee, or a double scan raised the total.",
+        "ja": "レジの合計が上がった理由（売上税・サービス料）を確認する（\"Oh quick check...\" と切り出せば、税金やカード手数料、打ち間違いを角を立てずに確認できます。）",
+        "ne": "बिलको रकम सेल्स ट्याक्स वा सेवा शुल्कले बढ्यो कि भनी बुझ्दा (\"Oh quick check...\" बाट सुरु गर्दा कर, कार्ड शुल्क वा गल्तीले रकम बढेको हो भनी मीठो तरिकाले बुझ्न सकिन्छ।)",
+        "zh": "礼貌确认总价因消费税或服务费变高的原因（用 \"Oh quick check...\" 开口很友好，能顺便看清是消费税、刷卡费还是多扫了商品。）",
+        "ko": "총액이 올라간 이유(소비세·수수료) 가볍게 확인하기 (\"Oh quick check...\"로 운을 떼면 세금인지 카드 수수료인지 기분 상하지 않게 확인할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking why a register total jumped",
+        "ja": "カードで払うとサービス手数料はかかりますか？",
+        "ne": "कार्डबाट तिर्दा कुनै सेवा शुल्क लाग्छ?",
+        "zh": "请问刷卡有额外的服务手续费吗？",
+        "ko": "카드로 결제하면 서비스 수수료가 붙나요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-r-4",
+      "en": "Yep, with sales tax your total comes out to $21.75.",
+      "spokenText": "Yep, with sales tax your total comes out to twenty-one seventy-five.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "When someone says \"Oh quick check - is that just with sales tax added?\" (\"Oh quick check...\" keeps it friendly while verifying whether tax, a card service fee, or a double scan raised the total.)",
+        "ja": "「Oh quick check - is that just with sales tax added?」と言われたときの返事（\"Oh quick check...\" と切り出せば、税金やカード手数料、打ち間違いを角を立てずに確認できます。）",
+        "ne": "\"Oh quick check - is that just with sales tax added?\" भन्दा फर्काउने जवाफ (\"Oh quick check...\" बाट सुरु गर्दा कर, कार्ड शुल्क वा गल्तीले रकम बढेको हो भनी मीठो तरिकाले बुझ्न सकिन्छ।)",
+        "zh": "当对方说“Oh quick check - is that just with sales tax added?”时的回应（用 \"Oh quick check...\" 开口很友好，能顺便看清是消费税、刷卡费还是多扫了商品。）",
+        "ko": "\"Oh quick check - is that just with sales tax added?\"라고 말을 걸어왔을 때의 대답 (\"Oh quick check...\"로 운을 떼면 세금인지 카드 수수료인지 기분 상하지 않게 확인할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking why a register total jumped",
+        "ja": "はい、売上税込みで合計21ドル75セントになります。",
+        "ne": "हजुर, सेल्स ट्याक्स जोडेर जम्मा २१ डलर ७५ सेन्ट भयो।",
+        "zh": "对的，加上消费税一共是21.75美元。",
+        "ko": "네, 소비세 포함해서 총 21달러 75센트예요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-r-5",
+      "en": "Yeah, there's a 3% card service fee, or no fee with cash.",
+      "spokenText": "Yeah, there's a three percent card service fee, or no fee with cash.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "When someone says \"Oh quick check - is that just with sales tax added?\" (\"Oh quick check...\" keeps it friendly while verifying whether tax, a card service fee, or a double scan raised the total.)",
+        "ja": "「Oh quick check - is that just with sales tax added?」と言われたときの返事（\"Oh quick check...\" と切り出せば、税金やカード手数料、打ち間違いを角を立てずに確認できます。）",
+        "ne": "\"Oh quick check - is that just with sales tax added?\" भन्दा फर्काउने जवाफ (\"Oh quick check...\" बाट सुरु गर्दा कर, कार्ड शुल्क वा गल्तीले रकम बढेको हो भनी मीठो तरिकाले बुझ्न सकिन्छ।)",
+        "zh": "当对方说“Oh quick check - is that just with sales tax added?”时的回应（用 \"Oh quick check...\" 开口很友好，能顺便看清是消费税、刷卡费还是多扫了商品。）",
+        "ko": "\"Oh quick check - is that just with sales tax added?\"라고 말을 걸어왔을 때의 대답 (\"Oh quick check...\"로 운을 떼면 세금인지 카드 수수료인지 기분 상하지 않게 확인할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking why a register total jumped",
+        "ja": "はい、カードだと3%の手数料がかかりますが、現金なら無料です。",
+        "ne": "हजुर, कार्डमा ३% सेवा शुल्क लाग्छ, नगद तिर्दा चाहिँ शुल्क लाग्दैन।",
+        "zh": "对，刷卡收3%手续费，付现金免收。",
+        "ko": "네, 카드 결제 시 3% 수수료가 붙고 현금은 무료예요."
+      },
+      "scene": "bank-post-desk",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-p-5",
+      "en": "Go ahead and use tap-to-pay right on top!",
+      "spokenText": "Go ahead and use tap to pay right on top!",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Makes sense, tapping right now!",
+        "spokenText": "Makes sense, tapping right now!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "Tapping right away & asking for a receipt",
+        "ja": "金額に納得してタッチ決済し、レシートをもらう",
+        "ne": "बिल बुझेर ट्याप गर्दा र रसिद माग्दा",
+        "zh": "确认金额后感应支付并索要小票",
+        "ko": "금액 확인 후 바로 탭 결제하고 영수증 챙기기"
+      },
+      "meaning": {
+        "en": "Tapping right away & asking for a receipt",
+        "ja": "どうぞ、端末の上でタッチ決済してください！",
+        "ne": "मेसिनको माथिपट्टि ट्याप-टु-पे गर्नुस् न!",
+        "zh": "请在机器顶部直接感应付款吧！",
+        "ko": "단말기 위쪽에 바로 탭 결제하시면 돼요!"
+      },
+      "scene": "bank-post-desk",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-r-6",
+      "en": "Makes sense, tapping right now!",
+      "spokenText": "Makes sense, tapping right now!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "When someone says \"Go ahead and use tap-to-pay right on top!\" (Tapping right away & asking for a receipt)",
+        "ja": "「Go ahead and use tap-to-pay right on top!」と言われたときの返事（金額に納得してタッチ決済し、レシートをもらう）",
+        "ne": "\"Go ahead and use tap-to-pay right on top!\" भन्दा फर्काउने जवाफ (बिल बुझेर ट्याप गर्दा र रसिद माग्दा)",
+        "zh": "当对方说“Go ahead and use tap-to-pay right on top!”时的回应（确认金额后感应支付并索要小票）",
+        "ko": "\"Go ahead and use tap-to-pay right on top!\"라고 말을 걸어왔을 때의 대답 (금액 확인 후 바로 탭 결제하고 영수증 챙기기)"
+      },
+      "meaning": {
+        "en": "Tapping right away & asking for a receipt",
+        "ja": "なるほど、では今タッチしますね！",
+        "ne": "ए बुझें, ल अहिल्यै ट्याप गर्दै छु!",
+        "zh": "明白了，我现在就刷！",
+        "ko": "아하 알겠어요, 지금 바로 찍을게요!"
+      },
+      "scene": "bank-post-desk",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-r-7",
+      "en": "Could I get a receipt when you have a second?",
+      "spokenText": "Could I get a receipt when you have a second?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "When someone says \"Go ahead and use tap-to-pay right on top!\" (Tapping right away & asking for a receipt)",
+        "ja": "「Go ahead and use tap-to-pay right on top!」と言われたときの返事（金額に納得してタッチ決済し、レシートをもらう）",
+        "ne": "\"Go ahead and use tap-to-pay right on top!\" भन्दा फर्काउने जवाफ (बिल बुझेर ट्याप गर्दा र रसिद माग्दा)",
+        "zh": "当对方说“Go ahead and use tap-to-pay right on top!”时的回应（确认金额后感应支付并索要小票）",
+        "ko": "\"Go ahead and use tap-to-pay right on top!\"라고 말을 걸어왔을 때의 대답 (금액 확인 후 바로 탭 결제하고 영수증 챙기기)"
+      },
+      "meaning": {
+        "en": "Tapping right away & asking for a receipt",
+        "ja": "お手すきのときにレシートをいただけますか？",
+        "ne": "मिल्छ भने मलाई एउटा रसिद दिनुहुन्छ कि?",
+        "zh": "方便的时候能给我打一张小票吗？",
+        "ko": "잠깐 괜찮으실 때 영수증 한 장 주실 수 있을까요?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-r-8",
+      "en": "No receipt needed, thanks!",
+      "spokenText": "No receipt needed, thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Tap-to-Pay & Tax",
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
+      },
+      "contextCue": {
+        "en": "When someone says \"Go ahead and use tap-to-pay right on top!\" (Tapping right away & asking for a receipt)",
+        "ja": "「Go ahead and use tap-to-pay right on top!」と言われたときの返事（金額に納得してタッチ決済し、レシートをもらう）",
+        "ne": "\"Go ahead and use tap-to-pay right on top!\" भन्दा फर्काउने जवाफ (बिल बुझेर ट्याप गर्दा र रसिद माग्दा)",
+        "zh": "当对方说“Go ahead and use tap-to-pay right on top!”时的回应（确认金额后感应支付并索要小票）",
+        "ko": "\"Go ahead and use tap-to-pay right on top!\"라고 말을 걸어왔을 때의 대답 (금액 확인 후 바로 탭 결제하고 영수증 챙기기)"
+      },
+      "meaning": {
+        "en": "Tapping right away & asking for a receipt",
+        "ja": "レシートは大丈夫です、ありがとう！",
+        "ne": "रसिद पर्दैन, धन्यवाद!",
+        "zh": "不用小票了，谢谢！",
+        "ko": "영수증은 괜찮아요, 감사합니다!"
+      },
+      "scene": "bank-post-desk",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-p-6",
+      "en": "I can put my card down if you guys want to Venmo or Zelle me.",
+      "spokenText": "I can put my card down if you guys want to Venmo or Zelle me.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes please! Just send me a Venmo request and I'll pay you back.",
+        "spokenText": "Yes please! Just send me a Venmo request and I'll pay you back."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "contextCue": {
+        "en": "Putting one card down & splitting evenly - Putting one card down saves servers from running five cards and lets the payer earn card rewards.",
+        "ja": "1枚のカードでまとめて払い、割り勘方法を決める（店員にカードを何枚も切らせる手間が省け、代表で払った人はポイントも貯まります。）",
+        "ne": "एउटै कार्डले बिल तिर्दा र बराबर बाँड्न सल्लाह गर्दा (एउटै कार्डले तिर्दा वेटरलाई पाँचवटा कार्ड स्वाइप गर्ने झन्झट हुँदैन र कार्ड पोइन्ट पनि बन्छ।)",
+        "zh": "先刷一张卡买单并提议平摊（用一张卡结账省去服务员刷多张卡的麻烦，先刷卡的人还能顺便攒积分。）",
+        "ko": "카드 하나로 계산하고 똑같이 나누기 제안하기 (카드 하나로 결제하면 직원도 편하고 대표로 낸 사람은 카드 포인트도 쌓을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Putting one card down & splitting evenly",
+        "ja": "あとでVenmoかZelleしてくれるなら、私のカードでまとめて払えるよ。",
+        "ne": "तिमीहरूले मलाई पछि Venmo वा Zelle गर्छौ भने म मेरो कार्ड राखिदिन्छु नि।",
+        "zh": "要是你们回头用Venmo或Zelle转我，我可以先刷我的卡。",
+        "ko": "너희가 나중에 Venmo나 Zelle로 보내 주면 내 카드로 한 번에 결제할게."
+      },
+      "scene": "bank-post-desk",
+      "seed": 78,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l53-p-7",
+      "en": "Should we just split evenly?",
+      "spokenText": "Should we just split evenly?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes please! Just send me a Venmo request and I'll pay you back.",
+        "spokenText": "Yes please! Just send me a Venmo request and I'll pay you back."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "contextCue": {
+        "en": "Putting one card down & splitting evenly - Putting one card down saves servers from running five cards and lets the payer earn card rewards.",
+        "ja": "1枚のカードでまとめて払い、割り勘方法を決める（店員にカードを何枚も切らせる手間が省け、代表で払った人はポイントも貯まります。）",
+        "ne": "एउटै कार्डले बिल तिर्दा र बराबर बाँड्न सल्लाह गर्दा (एउटै कार्डले तिर्दा वेटरलाई पाँचवटा कार्ड स्वाइप गर्ने झन्झट हुँदैन र कार्ड पोइन्ट पनि बन्छ।)",
+        "zh": "先刷一张卡买单并提议平摊（用一张卡结账省去服务员刷多张卡的麻烦，先刷卡的人还能顺便攒积分。）",
+        "ko": "카드 하나로 계산하고 똑같이 나누기 제안하기 (카드 하나로 결제하면 직원도 편하고 대표로 낸 사람은 카드 포인트도 쌓을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Putting one card down & splitting evenly",
+        "ja": "みんなで均等に割り勘にしない？",
+        "ne": "हामी बराबर बाँडौं त?",
+        "zh": "我们直接平摊好不好？",
+        "ko": "그냥 다 똑같이 나눌까?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 79,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l53-r-9",
+      "en": "Yes please! Just send me a Venmo request and I'll pay you back.",
+      "spokenText": "Yes please! Just send me a Venmo request and I'll pay you back.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "contextCue": {
+        "en": "When someone says \"I can put my card down if you guys want to Venmo or Zelle me.\" (Putting one card down saves servers from running five cards and lets the payer earn card rewards.)",
+        "ja": "「I can put my card down if you guys want to Venmo or Zelle me.」と言われたときの返事（店員にカードを何枚も切らせる手間が省け、代表で払った人はポイントも貯まります。）",
+        "ne": "\"I can put my card down if you guys want to Venmo or Zelle me.\" भन्दा फर्काउने जवाफ (एउटै कार्डले तिर्दा वेटरलाई पाँचवटा कार्ड स्वाइप गर्ने झन्झट हुँदैन र कार्ड पोइन्ट पनि बन्छ।)",
+        "zh": "当对方说“I can put my card down if you guys want to Venmo or Zelle me.”时的回应（用一张卡结账省去服务员刷多张卡的麻烦，先刷卡的人还能顺便攒积分。）",
+        "ko": "\"I can put my card down if you guys want to Venmo or Zelle me.\"라고 말을 걸어왔을 때의 대답 (카드 하나로 결제하면 직원도 편하고 대표로 낸 사람은 카드 포인트도 쌓을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Putting one card down & splitting evenly",
+        "ja": "ありがとう、助かる！Venmoのリクエスト送ってくれたらすぐ返すね。",
+        "ne": "ल हुन्छ नि! मलाई Venmo रिक्वेस्ट पठाऊ है, म फिर्ता तिर्छु।",
+        "zh": "太好啦！发我个Venmo收款请求，我转还给你。",
+        "ko": "고마워! Venmo 요청 보내 주면 바로 갚을게."
+      },
+      "scene": "bank-post-desk",
+      "seed": 80,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l53-r-10",
+      "en": "Sounds good! Let's split evenly - what's your Venmo handle?",
+      "spokenText": "Sounds good! Let's split evenly, what's your Venmo handle?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "contextCue": {
+        "en": "When someone says \"I can put my card down if you guys want to Venmo or Zelle me.\" (Putting one card down saves servers from running five cards and lets the payer earn card rewards.)",
+        "ja": "「I can put my card down if you guys want to Venmo or Zelle me.」と言われたときの返事（店員にカードを何枚も切らせる手間が省け、代表で払った人はポイントも貯まります。）",
+        "ne": "\"I can put my card down if you guys want to Venmo or Zelle me.\" भन्दा फर्काउने जवाफ (एउटै कार्डले तिर्दा वेटरलाई पाँचवटा कार्ड स्वाइप गर्ने झन्झट हुँदैन र कार्ड पोइन्ट पनि बन्छ।)",
+        "zh": "当对方说“I can put my card down if you guys want to Venmo or Zelle me.”时的回应（用一张卡结账省去服务员刷多张卡的麻烦，先刷卡的人还能顺便攒积分。）",
+        "ko": "\"I can put my card down if you guys want to Venmo or Zelle me.\"라고 말을 걸어왔을 때의 대답 (카드 하나로 결제하면 직원도 편하고 대표로 낸 사람은 카드 포인트도 쌓을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Putting one card down & splitting evenly",
+        "ja": "いいね、均等に割ろう！VenmoのIDは何？",
+        "ne": "ल ठिक छ! बराबर बाँडौं - तिम्रो Venmo ह्यान्डल के हो?",
+        "zh": "好呀，那就平摊！你的Venmo用户名是什么？",
+        "ko": "좋아, 똑같이 나누자! 너 Venmo 아이디가 뭐야?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 81,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l53-p-8",
+      "en": "What are the last four digits of your phone number?",
+      "spokenText": "What are the last four digits of your phone number?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "It's @sam-parker, and my last four digits are 4819.",
+        "spokenText": "It's sam parker, and my last four digits are four eight one nine."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "contextCue": {
+        "en": "Verifying a friend's Venmo or Zelle account - Venmo asks for the recipient's last four phone digits to prevent sending money to the wrong person.",
+        "ja": "友達のVenmoの下4桁やZelleアカウントを確認する（Venmoでは誤送金を防ぐため、相手の電話番号の下4桁を入力して本人確認をすることがよくあります。）",
+        "ne": "साथीको फोनको अन्तिम चार अंक वा Zelle पक्का गर्दा (गलत मान्छेलाई पैसा नजाओस् भनेर Venmo ले प्रापकको फोनको अन्तिम चार अंक सोध्छ।)",
+        "zh": "核对朋友的Venmo手机号后四位或Zelle账号（为避免转错同名同姓的人，Venmo常会让输入对方手机号后四位来核实。）",
+        "ko": "친구 Venmo 번호 뒷자리·Zelle 계정 확인하기 (Venmo에서는 잘못 송금하는 걸 막기 위해 상대방 전화번호 뒷자리 네 개를 확인하곤 해요.)"
+      },
+      "meaning": {
+        "en": "Verifying a friend's Venmo or Zelle account",
+        "ja": "電話番号の下4桁を教えてくれる？",
+        "ne": "तिम्रो फोन नम्बरको अन्तिम चार अंक के हो?",
+        "zh": "你手机号后四位是多少？",
+        "ko": "전화번호 뒷자리 네 개가 뭐야?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-r-11",
+      "en": "It's @sam-parker, and my last four digits are 4819.",
+      "spokenText": "It's sam parker, and my last four digits are four eight one nine.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "contextCue": {
+        "en": "When someone says \"What are the last four digits of your phone number?\" (Venmo asks for the recipient's last four phone digits to prevent sending money to the wrong person.)",
+        "ja": "「What are the last four digits of your phone number?」と言われたときの返事（Venmoでは誤送金を防ぐため、相手の電話番号の下4桁を入力して本人確認をすることがよくあります。）",
+        "ne": "\"What are the last four digits of your phone number?\" भन्दा फर्काउने जवाफ (गलत मान्छेलाई पैसा नजाओस् भनेर Venmo ले प्रापकको फोनको अन्तिम चार अंक सोध्छ।)",
+        "zh": "当对方说“What are the last four digits of your phone number?”时的回应（为避免转错同名同姓的人，Venmo常会让输入对方手机号后四位来核实。）",
+        "ko": "\"What are the last four digits of your phone number?\"라고 말을 걸어왔을 때의 대답 (Venmo에서는 잘못 송금하는 걸 막기 위해 상대방 전화번호 뒷자리 네 개를 확인하곤 해요.)"
+      },
+      "meaning": {
+        "en": "Verifying a friend's Venmo or Zelle account",
+        "ja": "@sam-parker だよ。電話番号の下4桁は4819ね。",
+        "ne": "@sam-parker हो, अनि मेरो अन्तिम चार अंक ४८१९ हो।",
+        "zh": "是 @sam-parker，我手机号后四位是4819。",
+        "ko": "@sam-parker고, 내 번호 뒷자리 네 개는 4819야."
+      },
+      "scene": "bank-post-desk",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-r-12",
+      "en": "I prefer Zelle - just send it to my phone number.",
+      "spokenText": "I prefer Zelle, just send it to my phone number.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "contextCue": {
+        "en": "When someone says \"What are the last four digits of your phone number?\" (Venmo asks for the recipient's last four phone digits to prevent sending money to the wrong person.)",
+        "ja": "「What are the last four digits of your phone number?」と言われたときの返事（Venmoでは誤送金を防ぐため、相手の電話番号の下4桁を入力して本人確認をすることがよくあります。）",
+        "ne": "\"What are the last four digits of your phone number?\" भन्दा फर्काउने जवाफ (गलत मान्छेलाई पैसा नजाओस् भनेर Venmo ले प्रापकको फोनको अन्तिम चार अंक सोध्छ।)",
+        "zh": "当对方说“What are the last four digits of your phone number?”时的回应（为避免转错同名同姓的人，Venmo常会让输入对方手机号后四位来核实。）",
+        "ko": "\"What are the last four digits of your phone number?\"라고 말을 걸어왔을 때의 대답 (Venmo에서는 잘못 송금하는 걸 막기 위해 상대방 전화번호 뒷자리 네 개를 확인하곤 해요.)"
+      },
+      "meaning": {
+        "en": "Verifying a friend's Venmo or Zelle account",
+        "ja": "Zelleのほうが助かるな、私の電話番号宛に送って！",
+        "ne": "मलाई Zelle सजिलो लाग्छ - मेरो फोन नम्बरमै पठाऊ है।",
+        "zh": "我更喜欢用Zelle，直接转我手机号就行。",
+        "ko": "나는 Zelle가 더 편해, 내 전화번호로 보내 줘."
+      },
+      "scene": "bank-post-desk",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-p-9",
+      "en": "With tax and tip, call it $28 even?",
+      "spokenText": "With tax and tip, call it twenty-eight dollars even?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Just sent it over! Thanks for putting your card down.",
+        "spokenText": "Just sent it over! Thanks for putting your card down."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "contextCue": {
+        "en": "Rounding with tax & tip, paying back, or nudging a friend - Don't forget to include tax and tip when you pay friends back - rounding up to an even dollar keeps friend math fast.",
+        "ja": "税・チップ込みでキリのいい額にする / 支払い報告・軽いリマインド（立て替えてもらった分を返すときは税金とチップも忘れずに。端数を切り上げてキリのいい金額にするとスマートです。）",
+        "ne": "कर-टिप्स जोडेर पठाउँदा र बिर्सेको साथीलाई हल्का सम्झाउँदा (साथीलाई पैसा फिर्ता पठाउँदा कर र टिप्स नबिर्सनुहोला - गोलो अंक (जस्तै \"$28 even\") मा पठाउँदा छिटो र सहज हुन्छ।)",
+        "zh": "算入税和小费凑整转账，或温和提醒忘了付的朋友（给朋友转还饭钱时别漏算税和小费，凑个整美元数既利落又大方。）",
+        "ko": "세금·팁 포함해 정산 완료 알리기 & 가볍게 리마인드하기 (정산할 때 세금과 팁을 꼭 포함하세요. 센트를 올려 딱 떨어지는 달러로 보내면 계산이 빨라져요.)"
+      },
+      "meaning": {
+        "en": "Rounding with tax & tip, paying back, or nudging a friend",
+        "ja": "税金とチップ込みで、キリよく28ドルでいい？",
+        "ne": "कर र टिप्स जोडेर ठ्याक्कै २८ डलर मानौं?",
+        "zh": "算上税和小费，就算28块整行吗？",
+        "ko": "세금이랑 팁 합쳐서 딱 28달러로 할까?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-p-10",
+      "en": "Hey! No rush at all, just bumped the Venmo from Saturday whenever you get a chance.",
+      "spokenText": "Hey! No rush at all, just bumped the Venmo from Saturday whenever you get a chance.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Just sent it over! Thanks for putting your card down.",
+        "spokenText": "Just sent it over! Thanks for putting your card down."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "contextCue": {
+        "en": "Rounding with tax & tip, paying back, or nudging a friend - Don't forget to include tax and tip when you pay friends back - rounding up to an even dollar keeps friend math fast.",
+        "ja": "税・チップ込みでキリのいい額にする / 支払い報告・軽いリマインド（立て替えてもらった分を返すときは税金とチップも忘れずに。端数を切り上げてキリのいい金額にするとスマートです。）",
+        "ne": "कर-टिप्स जोडेर पठाउँदा र बिर्सेको साथीलाई हल्का सम्झाउँदा (साथीलाई पैसा फिर्ता पठाउँदा कर र टिप्स नबिर्सनुहोला - गोलो अंक (जस्तै \"$28 even\") मा पठाउँदा छिटो र सहज हुन्छ।)",
+        "zh": "算入税和小费凑整转账，或温和提醒忘了付的朋友（给朋友转还饭钱时别漏算税和小费，凑个整美元数既利落又大方。）",
+        "ko": "세금·팁 포함해 정산 완료 알리기 & 가볍게 리마인드하기 (정산할 때 세금과 팁을 꼭 포함하세요. 센트를 올려 딱 떨어지는 달러로 보내면 계산이 빨라져요.)"
+      },
+      "meaning": {
+        "en": "Rounding with tax & tip, paying back, or nudging a friend",
+        "ja": "やっほー！急がないんだけど、土曜日のVenmoをもう一度通知送ったから時間あるときにお願い！",
+        "ne": "हे! हतार पटक्कै छैन, शनिबारको Venmo एकपल्ट बम्प गरेको छु, फुर्सद हुँदा हेर है।",
+        "zh": "嗨！完全不急哈，我顶了一下周六那笔Venmo请求，有空时点一下就行。",
+        "ko": "안녕! 전혀 급한 건 아닌데 토요일 Venmo 요청 살짝 다시 보냈어. 편할 때 확인해 줘!"
+      },
+      "scene": "bank-post-desk",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-r-13",
+      "en": "Just sent it over! Thanks for putting your card down.",
+      "spokenText": "Just sent it over! Thanks for putting your card down.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "contextCue": {
+        "en": "When someone says \"With tax and tip, call it $28 even?\" (Don't forget to include tax and tip when you pay friends back - rounding up to an even dollar keeps friend math fast.)",
+        "ja": "「With tax and tip, call it $28 even?」と言われたときの返事（立て替えてもらった分を返すときは税金とチップも忘れずに。端数を切り上げてキリのいい金額にするとスマートです。）",
+        "ne": "\"With tax and tip, call it $28 even?\" भन्दा फर्काउने जवाफ (साथीलाई पैसा फिर्ता पठाउँदा कर र टिप्स नबिर्सनुहोला - गोलो अंक (जस्तै \"$28 even\") मा पठाउँदा छिटो र सहज हुन्छ।)",
+        "zh": "当对方说“With tax and tip, call it $28 even?”时的回应（给朋友转还饭钱时别漏算税和小费，凑个整美元数既利落又大方。）",
+        "ko": "\"With tax and tip, call it $28 even?\"라고 말을 걸어왔을 때의 대답 (정산할 때 세금과 팁을 꼭 포함하세요. 센트를 올려 딱 떨어지는 달러로 보내면 계산이 빨라져요.)"
+      },
+      "meaning": {
+        "en": "Rounding with tax & tip, paying back, or nudging a friend",
+        "ja": "今送ったよ！まとめてカードで払ってくれてありがとう。",
+        "ne": "भर्खरै पठाएँ है! कार्डले बिल तिरिदिएकोमा धन्यवाद।",
+        "zh": "刚转过去啦！谢谢你先刷卡买单。",
+        "ko": "방금 보냈어! 대표로 카드 긁어 줘서 고마워."
+      },
+      "scene": "bank-post-desk",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-r-14",
+      "en": "Did my Zelle just go through on your end?",
+      "spokenText": "Did my Zelle just go through on your end?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "contextCue": {
+        "en": "When someone says \"With tax and tip, call it $28 even?\" (Don't forget to include tax and tip when you pay friends back - rounding up to an even dollar keeps friend math fast.)",
+        "ja": "「With tax and tip, call it $28 even?」と言われたときの返事（立て替えてもらった分を返すときは税金とチップも忘れずに。端数を切り上げてキリのいい金額にするとスマートです。）",
+        "ne": "\"With tax and tip, call it $28 even?\" भन्दा फर्काउने जवाफ (साथीलाई पैसा फिर्ता पठाउँदा कर र टिप्स नबिर्सनुहोला - गोलो अंक (जस्तै \"$28 even\") मा पठाउँदा छिटो र सहज हुन्छ।)",
+        "zh": "当对方说“With tax and tip, call it $28 even?”时的回应（给朋友转还饭钱时别漏算税和小费，凑个整美元数既利落又大方。）",
+        "ko": "\"With tax and tip, call it $28 even?\"라고 말을 걸어왔을 때의 대답 (정산할 때 세금과 팁을 꼭 포함하세요. 센트를 올려 딱 떨어지는 달러로 보내면 계산이 빨라져요.)"
+      },
+      "meaning": {
+        "en": "Rounding with tax & tip, paying back, or nudging a friend",
+        "ja": "今Zelle送ったんだけど、そっちに届いた？",
+        "ne": "मैले भर्खर पठाएको Zelle तिम्रोमा आयो त?",
+        "zh": "我刚转的Zelle你那边收到了吗？",
+        "ko": "방금 보낸 Zelle 너한테 잘 들어갔어?"
+      },
+      "scene": "bank-post-desk",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l53-r-15",
+      "en": "My bad, I missed the notification - just paid you back!",
+      "spokenText": "My bad, I missed the notification, just paid you back!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Splitting on Venmo",
+        "ja": "Venmoでの割り勘",
+        "ne": "Venmo मा बिल बाँड्ने",
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
+      },
+      "contextCue": {
+        "en": "When someone says \"With tax and tip, call it $28 even?\" (Don't forget to include tax and tip when you pay friends back - rounding up to an even dollar keeps friend math fast.)",
+        "ja": "「With tax and tip, call it $28 even?」と言われたときの返事（立て替えてもらった分を返すときは税金とチップも忘れずに。端数を切り上げてキリのいい金額にするとスマートです。）",
+        "ne": "\"With tax and tip, call it $28 even?\" भन्दा फर्काउने जवाफ (साथीलाई पैसा फिर्ता पठाउँदा कर र टिप्स नबिर्सनुहोला - गोलो अंक (जस्तै \"$28 even\") मा पठाउँदा छिटो र सहज हुन्छ।)",
+        "zh": "当对方说“With tax and tip, call it $28 even?”时的回应（给朋友转还饭钱时别漏算税和小费，凑个整美元数既利落又大方。）",
+        "ko": "\"With tax and tip, call it $28 even?\"라고 말을 걸어왔을 때의 대답 (정산할 때 세금과 팁을 꼭 포함하세요. 센트를 올려 딱 떨어지는 달러로 보내면 계산이 빨라져요.)"
+      },
+      "meaning": {
+        "en": "Rounding with tax & tip, paying back, or nudging a friend",
+        "ja": "ごめん、通知を見逃してた！今すぐ返したよ！",
+        "ne": "माफ गर है, मैले नोटिफिकेसन देखिनछु - भर्खरै पठाएँ!",
+        "zh": "不好意思漏看通知了，刚转还给你！",
+        "ko": "미안, 알림을 놓쳤네! 방금 바로 보냈어!"
+      },
+      "scene": "bank-post-desk",
+      "seed": 89,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l53-q1",
+      "prompt": {
+        "en": "At a weekend market booth, you hold up your credit card and the seller says, \"Sorry, we're actually cash or Venmo only at this booth.\" You have the Venmo app ready. What do you say?",
+        "ja": "週末のマーケットの屋台でクレジットカードを出したら、店員に「Sorry, we're actually cash or Venmo only at this booth.」と言われました。Venmoアプリを持っているあなたは何と返しますか？",
+        "ne": "हाटबजारको स्टलमा कार्ड देखाउँदा बिक्रेताले \"Sorry, we're actually cash or Venmo only at this booth.\" भने। तपाईंको फोनमा Venmo छ भने के भन्नुहुन्छ?",
+        "zh": "在周末市集摊位，你拿出信用卡，摊主说：“Sorry, we're actually cash or Venmo only at this booth.” 你手机里有Venmo，怎么接话最自然？",
+        "ko": "주말 마켓 부스에서 카드를 내밀었더니 판매자가 \"Sorry, we're actually cash or Venmo only at this booth.\"라고 해요. 휴대폰에 Venmo 앱이 있다면 뭐라고 답할까요?"
+      },
+      "options": [
+        "Oh, Venmo works! Do you have a QR code?",
+        "Is there a card minimum on cash?",
+        "What are the last four digits of your credit card?",
+        "Just bumped the Venmo from Saturday."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Market vendors who take Venmo almost always keep a printed QR code right at the table for quick scanning.",
+        "ja": "Venmo対応の屋台にはたいていスキャン用のQRコードが置いてあるので、「Oh, Venmo works! Do you have a QR code?」と聞くのが一番スムーズです。",
+        "ne": "Venmo चल्ने स्टलमा प्रायः स्क्यान गर्न मिल्ने QR कोड राखिएको हुन्छ, त्यसैले \"Oh, Venmo works! Do you have a QR code?\" भन्नु सबैभन्दा छिटो हुन्छ।",
+        "zh": "收Venmo的摊位几乎都会摆出二维码牌子，顺口问一句“Do you have a QR code?”最省事。",
+        "ko": "Venmo를 받는 부스는 대부분 테이블에 스캔용 QR 코드를 비치해 두므로 \"Oh, Venmo works! Do you have a QR code?\"라고 묻는 게 가장 빨라요."
+      }
+    },
+    {
+      "id": "l53-q2",
+      "prompt": {
+        "en": "A tote bag has a $20 price tag, and the checkout screen shows $21.75. How do you casually verify why the total went up?",
+        "ja": "20ドルの値札がついたトートバッグをレジに持っていくと、画面に21ドル75セントと表示されました。金額が上がった理由をさりげなく確認するには何と言いますか？",
+        "ne": "२० डलरको ट्याग भएको झोला किन्दा काउन्टरको स्क्रिनमा २१.७५ डलर देखियो। रकम किन बढ्यो भनेर सहज रूपमा कसरी सोध्नुहुन्छ?",
+        "zh": "帆布袋标价20美元，收银屏幕却显示21.75美元。怎么随口礼貌确认一下多出来的金额是什么？",
+        "ko": "가격표에 20달러라고 적힌 에코백을 계산하는데 화면에 21.75달러가 떴어요. 금액이 올라간 이유를 가볍게 확인하려면 뭐라고 할까요?"
+      },
+      "options": [
+        "Why are you charging me extra money?",
+        "Sorry, we're cash or Venmo only.",
+        "Oh quick check - is that just with sales tax added?",
+        "Call it $28 even?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Oh quick check - is that just with sales tax added?\" is friendly and non-accusatory while making sure nothing extra got scanned.",
+        "ja": "「Oh quick check - is that just with sales tax added?」なら、相手を疑う感じを出さずに税金分かどうかをスマートに確認できます。",
+        "ne": "\"Oh quick check - is that just with sales tax added?\" भन्दा कसैलाई दोष नलगाई कर मात्र जोडिएको हो कि होइन भनी स्पष्ट हुन सकिन्छ।",
+        "zh": "用“Oh quick check - is that just with sales tax added?”既温和不呛人，又能确认是不是单纯加了消费税。",
+        "ko": "\"Oh quick check - is that just with sales tax added?\"라고 물으면 따지는 느낌 없이 세금이 붙은 건지 기분 좋게 확인할 수 있어요."
+      }
+    },
+    {
+      "id": "l53-q3",
+      "prompt": {
+        "en": "The dinner check arrives for four people, and your friend asks, \"Want me to put my card down and you guys just Venmo me?\" How do you agree and ask for their info?",
+        "ja": "4人での夕食のお会計が来たとき、友達が「Want me to put my card down and you guys just Venmo me?」と提案してくれました。賛成してアカウントを聞くとき何と言いますか？",
+        "ne": "चार जनाको डिनर बिल आएपछि साथीले \"Want me to put my card down and you guys just Venmo me?\" भन्यो। सहमति जनाउँदै उसको एकाउन्ट सोध्न के भन्नुहुन्छ?",
+        "zh": "四人聚餐账单来了，朋友问：“Want me to put my card down and you guys just Venmo me?” 你怎么赞成并问对方的账号？",
+        "ko": "네 명이 저녁을 먹고 계산서가 나왔는데 친구가 \"Want me to put my card down and you guys just Venmo me?\"라고 해요. 좋다고 답하며 계정을 물어보려면요?"
+      },
+      "options": [
+        "You can tap, insert, or swipe whenever you're ready.",
+        "Yeah, let's do that - what's your Venmo?",
+        "Makes sense, tapping right now.",
+        "Is there a card minimum at this table?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Yeah, let's do that - what's your Venmo?\" keeps group checkout fast and gets their handle right away so nobody forgets later.",
+        "ja": "その場で「Yeah, let's do that - what's your Venmo?」と聞いておけば、会計もスムーズであとから送り忘れることもありません。",
+        "ne": "\"Yeah, let's do that - what's your Venmo?\" भन्नाले बिल तिर्न छिटो हुन्छ र त्यहीँ एकाउन्ट लिएपछि पछि बिर्सिने डर हुँदैन।",
+        "zh": "当场说“Yeah, let's do that - what's your Venmo?”既能爽快定下买单方式，又能马上拿到账号避免事后忘转。",
+        "ko": "\"Yeah, let's do that - what's your Venmo?\"라고 바로 아이디를 물어보면 계산도 빠르고 나중에 깜빡할 일도 없어요."
+      }
+    },
+    {
+      "id": "l53-q4",
+      "prompt": {
+        "en": "Your meal was $21 on the menu, and your friend put their card down for the whole table including sales tax and a 20% tip. Why shouldn't you send just $21, and what should you say?",
+        "ja": "メニューで21ドルの料理を頼み、友達が売上税と20%のチップ込みでテーブル全体の会計をカードで払ってくれました。21ドルだけ送るのがNGな理由を踏まえ、何と言って精算しますか？",
+        "ne": "मेनुमा २१ डलर पर्ने खाना खाएपछि साथीले सेल्स ट्याक्स र २०% टिप्ससहित पूरै टेबलको बिल तिर्यो। २१ डलर मात्र पठाउनुको सट्टा के भन्नु उचित हुन्छ?",
+        "zh": "你点的菜菜单价是21美元，朋友刷卡付了全桌包含消费税和20%小费的总账单。为什么不能只转21美元，你该怎么说？",
+        "ko": "메뉴판 가격으로 21달러짜리 음식을 먹었고, 친구가 소비세와 20% 팁까지 포함해 테이블 전체 금액을 카드로 결제했어요. 21달러만 보내지 않고 뭐라고 말하며 정산할까요?"
+      },
+      "options": [
+        "Menu price is $21, so I am sending $21.00.",
+        "Tax and tip belong to the cardholder.",
+        "Do you guys take Apple Pay?",
+        "Don't forget to include tax and tip - call it $28 even?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Menu prices exclude sales tax (~8-10%) and tip (18-20%). Including both and rounding to an even dollar keeps your friend from paying extra out of pocket.",
+        "ja": "メニュー価格には税金とチップが入っていないため、メニュー代だけ送ると立て替えた友達が損をしてしまいます。税・チップ込みでキリのいい金額を提案するのがマナーです。",
+        "ne": "मेनुको भाउमा कर र टिप्स नहुने भएकाले २१ डलर मात्र पठाउँदा कार्ड तिर्ने साथीलाई घाटा पर्छ। कर र टिप्स जोडेर गोलो रकम प्रस्ताव गर्नु नै सही तरिका हो।",
+        "zh": "菜单标价不含税和小费，只转菜价会让刷卡的朋友倒贴钱。主动算上税和小费并凑整最地道。",
+        "ko": "메뉴 가격에는 세금과 팁이 빠져 있어서 음식값만 보내면 결제한 친구가 손해를 봐요. 세금과 팁을 더해 딱 떨어지는 금액으로 맞추는 게 매너예요."
+      }
+    },
+    {
+      "id": "l53-q5",
+      "prompt": {
+        "en": "You look up your friend on Venmo, and the app asks you to confirm part of their phone number before sending the money. What do you ask them?",
+        "ja": "Venmoで友達を検索したところ、誤送金防止のために電話番号の一部を入力する画面が出ました。友達に何と聞きますか？",
+        "ne": "Venmo मा साथीलाई खोज्दा पैसा पठाउनुअघि फोन नम्बरको केही अंक पक्का गर्न भनियो। साथीलाई के सोध्नुहुन्छ?",
+        "zh": "你在Venmo上搜到朋友，App提示转账前需要验证对方手机号的一部分。你怎么问朋友？",
+        "ko": "Venmo에서 친구를 찾았는데 송금 전에 전화번호 일부를 확인하라는 창이 떴어요. 친구에게 뭐라고 물어볼까요?"
+      },
+      "options": [
+        "What are the last four digits of your phone number?",
+        "Give me your complete telephone code.",
+        "Just requested you on Venmo - no rush!",
+        "With sales tax, what does your phone come out to?"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Venmo uses the recipient's \"last four digits\" of their phone number as a security check so you never pay the wrong person.",
+        "ja": "Venmoの本人確認では電話番号の下4桁を入力するため、「What are the last four digits of your phone number?」がそのまま使えます。",
+        "ne": "गलत मान्छेलाई पैसा नजाओस् भनेर Venmo ले फोन नम्बरको अन्तिम चार अंक माग्ने हुँदा \"What are the last four digits of your phone number?\" भन्नु एकदम सही हुन्छ।",
+        "zh": "Venmo用手机号后四位做防转错验证，直接问“What are the last four digits of your phone number?”最准确。",
+        "ko": "Venmo는 오송금 방지를 위해 전화번호 끝 네 자리를 확인하므로 \"What are the last four digits of your phone number?\"라고 물으면 돼요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 52,
+    "title": "Haircuts & Salon Appointments",
+    "localizedTitle": {
+      "en": "Haircuts & Salon Appointments",
+      "ja": "美容院・バーバーでの予約とオーダー",
+      "ne": "कपाल काट्ने र सैलुनको अपोइन्टमेन्ट",
+      "zh": "理发与美发沙龙预约",
+      "ko": "미용실·바버샵 예약과 스타일 주문"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 54,
+    "title": "Bank Accounts, Credit Basics & Subscriptions",
+    "localizedTitle": {
+      "en": "Bank Accounts, Credit Basics & Subscriptions",
+      "ja": "銀行口座・クレジットの基本・サブスク解約",
+      "ne": "बैंक खाता, क्रेडिटको आधारभूत कुरा र सब्स्क्रिप्सन रद्द गर्ने तरिका",
+      "zh": "银行开户、信用入门与取消订阅",
+      "ko": "은행 계좌 개설, 신용점수 기초 및 구독 해지"
+    }
+  }
+}

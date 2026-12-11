@@ -1,0 +1,3064 @@
+{
+  "lessonNumber": 64,
+  "slug": "airport-check-in-tsa-security-and-on-the-plane",
+  "title": "Airport Check-In, TSA Security & On the Plane",
+  "localizedTitle": {
+    "en": "Airport Check-In, TSA Security & On the Plane",
+    "ja": "空港チェックイン・保安検査（TSA）・機内での会話",
+    "ne": "एयरपोर्ट चेक-इन, TSA सुरक्षा जाँच र जहाजभित्रको कुराकानी",
+    "zh": "机场值机、TSA安检与机舱沟通",
+    "ko": "공항 체크인·보안검색(TSA)과 기내 대화"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "F",
+  "subunitTitle": "Flights, Customs, Hotels & Travel Hiccups",
+  "localizedSubunitTitle": {
+    "en": "Flights, Customs, Hotels & Travel Hiccups",
+    "ja": "空港・入国審査・ホテル・欠航や荷物トラブル",
+    "ne": "विमानस्थल, भन्सार, होटल र यात्राका समस्या",
+    "zh": "机场安检、海关租车、酒店住宿与航班变动",
+    "ko": "공항 수속 · 입국심사 · 호텔 · 결항과 수하물 대처"
+  },
+  "goal": {
+    "en": "Handle bag-drop weight checks, clarify TSA lane scanner rules on the fly, manage gate-checked bags, and navigate cabin seat etiquette smoothly.",
+    "ja": "手荷物カウンターでの重量調整や最終目的地までの預け入れ確認、保安検査レーンごとのルール確認、ゲートでの手荷物預けや機内での座席マナーに落ち着いて対応できるようになる。",
+    "ne": "एयरपोर्टमा झोलाको तौल मिलाउन, TSA लाइनका नियम बुझ्न, गेटमा झोला चेक गर्न र जहाजभित्र सिटसम्बन्धी शिष्टाचार सहजै निभाउन।",
+    "zh": "从容应对托运行李超重调整、快速确认TSA安检通道规则、处理登机口免费托运，并得体应对机舱座位礼仪。",
+    "ko": "수하물 무게 조정과 최종 목적지 연결 확인, TSA 검색대 규정 질문, 탑승구 위탁 수하물 처리 및 기내 좌석 에티켓을 침착하게 소화할 수 있다."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Departure day moves at rush speed, especially when bag scales tip over 50 pounds, TSA officers bark scanner instructions, and overhead bins fill up early. Knowing exact checkpoint prompts and polite seat-row etiquette keeps you calm from check-in to takeoff.",
+        "ja": "出発当日の空港は慌ただしく進みます。スーツケースが50ポンドを少し超えたり、保安検査官が早口で指示を出したり、機内の頭上の棚が早めに埋まったりすることも日常茶飯事です。検査場での確認フレーズや座席周りの丁寧な声かけを知っておけば、チェックインから離陸まで落ち着いて過ごせます。",
+        "ne": "उडानको दिन एयरपोर्टमा सबै कुरा निकै छिटो चल्छ - कहिले झोलाको तौल ५० पाउन्डभन्दा थोरै बढी भइदिन्छ, TSA अफिसरहरूले छिटो-छिटो निर्देशन दिन्छन्, त कहिले जहाजभित्र माथिको बिन भरिसकेको हुन्छ। जाँच चौकीका छोटा प्रश्न र सिट वरिपरिका विनम्र वाक्य थाहा भए चेक-इनदेखि उडानसम्म ढुक्क भइन्छ।",
+        "zh": "出发当天的机场节奏飞快：托运行李可能刚好超过50磅，TSA安检员语速极快地喊着指令，机舱头顶行李架也常常早早塞满。掌握安检口确认句和座位间的礼貌用语，就能从值机一路从容到起飞。",
+        "ko": "출발 당일 공항은 모든 게 숨 가쁘게 돌아가요. 수하물 무게가 50파운드를 살짝 넘기거나, 보안요원이 빠른 속도로 지시를 외치거나, 기내 선반이 일찍 차 버리는 일도 흔하죠. 검색대 확인 표현과 좌석 예절 표현을 익혀 두면 체크인부터 이륙까지 여유롭게 움직일 수 있어요."
+      }
+    ],
+    "scene": "airport-hotel",
+    "sceneFraming": "spot",
+    "seed": 64
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Airport Bags, Security & Cabin Words",
+        "ja": "手荷物・TSA検査＆機内ワード",
+        "ne": "एयरपोर्ट झोला, सुरक्षा र सिट शब्द",
+        "zh": "机场行李、安检与客舱词汇",
+        "ko": "공항 수하물 · 보안검색 · 기내 단어"
+      },
+      "shortTitle": {
+        "en": "Airport & Cabin Words",
+        "ja": "空港・機内単語",
+        "ne": "एयरपोर्ट शब्द",
+        "zh": "机场与客舱词",
+        "ko": "공항·기내 단어"
+      },
+      "lead": {
+        "en": "Scan bag types, boarding terms, TSA security rules, and cabin seat words right before heading to the counter or gate.",
+        "ja": "カウンターや保安検査へ行く前に、手荷物の区分、搭乗グループ、液体物制限、機内の棚や座席の単語を確認しましょう。",
+        "ne": "काउन्टर वा गेटमा जानुअघि झोलाका प्रकार, बोर्डिङ पास, TSA नियम र जहाजभित्रका सिट शब्दहरू हेरिहालौँ।",
+        "zh": "去柜台值机或过安检前，先快速过一遍行李分类、登机牌分组、液体限额和客舱座位词。",
+        "ko": "체크인 카운터나 탑승구로 가기 전에 수하물 구분, 탑승권·그룹, 보안검색, 기내 좌석 단어를 먼저 훑어보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "airport-hotel",
+      "phraseSceneCaption": {
+        "en": "Key airport bag, boarding, security, and cabin seat words you hear from check-in to takeoff.",
+        "ja": "空港のチェックイン、保安検査（TSA）、搭乗ゲート、機内でよく聞く基本ワードです。",
+        "ne": "चेक-इनदेखि उडानसम्म एयरपोर्ट र जहाजभित्र लगातार सुनिने मुख्य शब्दहरू।",
+        "zh": "从机场值机、安检、登机口到机舱就座全程高频用到的核心词汇。",
+        "ko": "공항 체크인, 보안검색, 탑승구, 기내에서 출발 전까지 계속 듣게 되는 핵심 단어예요."
+      },
+      "phraseSeed": 641,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l64-vocab-prep",
+          "title": {
+            "en": "Airport Bags, Security & Cabin Words",
+            "ja": "手荷物・TSA検査＆機内ワード",
+            "ne": "एयरपोर्ट झोला, सुरक्षा र सिट शब्द",
+            "zh": "机场行李、安检与客舱词汇",
+            "ko": "공항 수하물 · 보안검색 · 기내 단어"
+          },
+          "topicSlug": "transit-travel",
+          "groups": [
+            {
+              "id": "l64-vp-g1",
+              "title": {
+                "en": "Bags & Boarding",
+                "ja": "手荷物と搭乗手続き",
+                "ne": "झोला र बोर्डिङ",
+                "zh": "行李与登机",
+                "ko": "수하물 · 탑승"
+              },
+              "items": [
+                {
+                  "id": "l64-vp-1",
+                  "en": "carry-on",
+                  "spokenText": "carry on",
+                  "shortGloss": {
+                    "ja": "機内持ち込み",
+                    "ne": "क्यारी-अन",
+                    "zh": "登机箱",
+                    "ko": "기내 반입 수하물"
+                  },
+                  "meaning": {
+                    "en": "a compact roller bag or duffel sized for the overhead bin above your seat",
+                    "ja": "頭上の収納棚に入るサイズの機内持ち込み手荷物",
+                    "ne": "जहाजभित्र माथिको बिनमा अट्ने सानो सुटकेस वा झोला",
+                    "zh": "可放进机舱头顶行李架的登机行李箱或旅行袋",
+                    "ko": "기내 머리 위 선반에 들어가는 크기의 반입용 캐리어나 가방"
+                  },
+                  "example": "One carry-on and one personal item.",
+                  "exampleSpokenText": "One carry-on and one personal item.",
+                  "exampleUnderline": "carry-on"
+                },
+                {
+                  "id": "l64-vp-2",
+                  "en": "personal item",
+                  "spokenText": "personal item",
+                  "shortGloss": {
+                    "ja": "身の回り品",
+                    "ne": "व्यक्तिगत झोला",
+                    "zh": "随身小包",
+                    "ko": "개인 휴대품"
+                  },
+                  "meaning": {
+                    "en": "a backpack, purse, or laptop tote that slides under the seat in front of you",
+                    "ja": "前の座席の下に収まるリュックやトートバッグなどの身の回り品",
+                    "ne": "अगाडिको सिटमुनि छिराउन मिल्ने ब्याकप्याक वा सानो झोला",
+                    "zh": "可放在前排座椅下方的双肩包、电脑包或手提袋",
+                    "ko": "앞 좌석 아래에 들어가는 백팩이나 토트백 같은 개인 휴대품"
+                  },
+                  "example": "Keep medications in your personal item.",
+                  "exampleSpokenText": "Keep medications in your personal item.",
+                  "exampleUnderline": "personal item"
+                },
+                {
+                  "id": "l64-vp-3",
+                  "en": "checked bag",
+                  "spokenText": "checked bag",
+                  "shortGloss": {
+                    "ja": "預け荷物",
+                    "ne": "चेक-इन झोला",
+                    "zh": "托运行李",
+                    "ko": "위탁 수하물"
+                  },
+                  "meaning": {
+                    "en": "a larger suitcase dropped off at check-in to ride in the cargo hold",
+                    "ja": "カウンターで預けて貨物室に積んでもらう大きめのスーツケース",
+                    "ne": "काउन्टरमा बुझाएर जहाजको तल कार्गोमा पठाइने ठूलो सुटकेस",
+                    "zh": "在柜台办理托运、放进飞机货舱的大型行李箱",
+                    "ko": "카운터에서 부쳐 화물칸으로 보내는 큰 위탁 수하물"
+                  },
+                  "example": "Is there a fee for my first checked bag?",
+                  "exampleSpokenText": "Is there a fee for my first checked bag?",
+                  "exampleUnderline": "checked bag"
+                },
+                {
+                  "id": "l64-vp-4",
+                  "en": "boarding pass",
+                  "spokenText": "boarding pass",
+                  "shortGloss": {
+                    "ja": "搭乗券",
+                    "ne": "बोर्डिङ पास",
+                    "zh": "登机牌",
+                    "ko": "탑승권"
+                  },
+                  "meaning": {
+                    "en": "the paper or phone pass with your gate, seat, and barcode for boarding",
+                    "ja": "ゲート番号・座席・バーコードが書かれた紙またはスマホの搭乗券",
+                    "ne": "गेट, सिट र बारकोड देखिने कागजी वा मोबाइल टिकट",
+                    "zh": "印有登机口、座位号和二维码的纸质或电子登机牌",
+                    "ko": "게이트, 좌석 번호, 바코드가 적힌 종이 또는 모바일 탑승권"
+                  },
+                  "example": "Have your ID and boarding pass ready at security.",
+                  "exampleSpokenText": "Have your ID and boarding pass ready at security.",
+                  "exampleUnderline": "boarding pass"
+                },
+                {
+                  "id": "l64-vp-5",
+                  "en": "boarding group",
+                  "spokenText": "boarding group",
+                  "shortGloss": {
+                    "ja": "搭乗グループ",
+                    "ne": "बोर्डिङ ग्रुप",
+                    "zh": "登机分组",
+                    "ko": "탑승 그룹"
+                  },
+                  "meaning": {
+                    "en": "the zone number or letter announced in order when your section boards",
+                    "ja": "機内へ案内される順番を示すグループ番号やアルファベット",
+                    "ne": "जहाज चढ्ने पालो बोलाइने जोन नम्बर वा अक्षर",
+                    "zh": "登机口按顺序广播叫号登机的组别编号或字母",
+                    "ko": "순서대로 비행기에 탈 때 호명되는 구역 번호나 알파벳"
+                  },
+                  "example": "They just called Boarding Group 5.",
+                  "exampleSpokenText": "They just called Boarding Group 5.",
+                  "exampleUnderline": "Boarding Group"
+                },
+                {
+                  "id": "l64-vp-6",
+                  "en": "gate",
+                  "spokenText": "gate",
+                  "shortGloss": {
+                    "ja": "搭乗口",
+                    "ne": "बोर्डिङ गेट",
+                    "zh": "登机口",
+                    "ko": "탑승구·게이트"
+                  },
+                  "meaning": {
+                    "en": "the numbered waiting area and doorway where passengers board the plane",
+                    "ja": "飛行機に乗り込む番号付きの待合エリア・搭乗口",
+                    "ne": "जहाज चढ्न पर्खिने र भित्र पस्ने नम्बर राखिएको ढोका",
+                    "zh": "乘客候机并扫码登机的编号通道口",
+                    "ko": "비행기를 타기 위해 기다리고 탑승하는 번호가 붙은 탑승구"
+                  },
+                  "example": "Our flight leaves from Gate B8 in twenty minutes.",
+                  "exampleSpokenText": "Our flight leaves from Gate B8 in twenty minutes.",
+                  "exampleUnderline": "Gate"
+                }
+              ]
+            },
+            {
+              "id": "l64-vp-g2",
+              "title": {
+                "en": "Security & Cabin",
+                "ja": "保安検査＆機内",
+                "ne": "सुरक्षा जाँच र केबिन",
+                "zh": "安检与客舱",
+                "ko": "보안검색 · 기내"
+              },
+              "items": [
+                {
+                  "id": "l64-vp-7",
+                  "en": "TSA PreCheck",
+                  "spokenText": "T S A PreCheck",
+                  "shortGloss": {
+                    "ja": "優先保安検査",
+                    "ne": "छिटो सुरक्षा लाइन",
+                    "zh": "TSA快速安检",
+                    "ko": "TSA 사전승인"
+                  },
+                  "meaning": {
+                    "en": "a fast airport security lane where shoes, light jackets, and laptops usually stay on",
+                    "ja": "靴や上着、ノートPCを出さずに通れる空港の優先保安検査プログラム",
+                    "ne": "जुत्ता र ल्यापटप नझिकी छिटो सुरक्षा जाँच पार गर्ने विशेष लाइन",
+                    "zh": "通常无需脱鞋或取出电脑的机场快速安检通道项目",
+                    "ko": "신발이나 노트북을 꺼내지 않고 빠르게 통과하는 우선 보안검색 제도"
+                  },
+                  "example": "With TSA PreCheck, you don't need to take your shoes off.",
+                  "exampleSpokenText": "With TSA PreCheck, you don't need to take your shoes off.",
+                  "exampleUnderline": "TSA PreCheck"
+                },
+                {
+                  "id": "l64-vp-8",
+                  "en": "liquid limit",
+                  "spokenText": "liquid limit",
+                  "shortGloss": {
+                    "ja": "液体物制限",
+                    "ne": "झोल सामान सीमा",
+                    "zh": "液体携带限制",
+                    "ko": "액체류 반입 제한"
+                  },
+                  "meaning": {
+                    "en": "the 3.4 oz (100 mL) per-container rule for liquids and gels in carry-on bags",
+                    "ja": "機内持ち込み手荷物における液体・ジェル類（100mL / 3.4オンス以下）の制限",
+                    "ne": "क्यारी-अन झोलामा १०० एमएल वा ३.४ औंससम्म मात्र झोल लैजान पाउने नियम",
+                    "zh": "随身行李携带液体和凝胶每瓶不超过 100 毫升（3.4 盎司）的规定",
+                    "ko": "기내 반입 수하물 속 액체·젤류 용기당 100mL(3.4온스) 이하 제한"
+                  },
+                  "example": "Check the liquid limit before packing full-size lotion.",
+                  "exampleSpokenText": "Check the liquid limit before packing full-size lotion.",
+                  "exampleUnderline": "liquid limit"
+                },
+                {
+                  "id": "l64-vp-9",
+                  "en": "overhead bin",
+                  "spokenText": "overhead bin",
+                  "shortGloss": {
+                    "ja": "頭上の収納棚",
+                    "ne": "माथिको बिन",
+                    "zh": "头顶行李架",
+                    "ko": "머리 위 선반"
+                  },
+                  "meaning": {
+                    "en": "the latching storage compartment above passenger seats for carry-on bags",
+                    "ja": "座席の頭上にある機内持ち込み荷物用の収納棚",
+                    "ne": "सिटमाथि क्यारी-अन झोला राख्न बनाइएको ढक्कन भएको खण्ड",
+                    "zh": "客舱座椅上方存放登机行李的带门行李架",
+                    "ko": "좌석 바로 위쪽에 기내 수하물을 넣는 수납 선반"
+                  },
+                  "example": "Is there room in the overhead bin above Row 14?",
+                  "exampleSpokenText": "Is there room in the overhead bin above Row 14?",
+                  "exampleUnderline": "overhead bin"
+                },
+                {
+                  "id": "l64-vp-10",
+                  "en": "aisle",
+                  "spokenText": "aisle",
+                  "shortGloss": {
+                    "ja": "通路側",
+                    "ne": "छेउको सिट",
+                    "zh": "过道座",
+                    "ko": "통로석"
+                  },
+                  "meaning": {
+                    "en": "the walkway edge seat on a plane where you can step out easily",
+                    "ja": "通路に面していて席を立ちやすい飛行機内の通路側の座席",
+                    "ne": "जहाजमा हिँड्ने बाटो छेउको सिट जहाँबाट सजिलै उठ्न मिल्छ",
+                    "zh": "飞机上靠走道、方便起身走动的座位",
+                    "ko": "비행기에서 통로 쪽에 있어 편하게 일어날 수 있는 좌석"
+                  },
+                  "usageNote": {
+                    "en": "The other two plane seats are \"window\" (next to the outer wall) and \"middle\" (wedged between two passengers).",
+                    "ja": "ほかの2つの席は、窓際が \"window\"、両側を人に挟まれる真ん中の席が \"middle\" と呼ばれます。",
+                    "ne": "अरू दुई सिटमध्ये झ्यालपट्टिकोलाई \"window\" र बीचको सिटलाई \"middle\" भनिन्छ।",
+                    "zh": "另外两种座位分别是靠窗座 \"window\" 和夹在两人中间的中间座 \"middle\"。",
+                    "ko": "나머지 두 자리는 창가 쪽인 \"window\"와 양옆 사람 사이에 낀 가운데 자리인 \"middle\"이라고 해요."
+                  },
+                  "example": "Do you prefer an aisle or window seat?",
+                  "exampleSpokenText": "Do you prefer an aisle or window seat?",
+                  "exampleUnderline": "aisle"
+                },
+                {
+                  "id": "l64-vp-11",
+                  "en": "tray table",
+                  "spokenText": "tray table",
+                  "shortGloss": {
+                    "ja": "座席テーブル",
+                    "ne": "फोल्डिङ टेबल",
+                    "zh": "小桌板",
+                    "ko": "좌석 테이블"
+                  },
+                  "meaning": {
+                    "en": "the fold-down table mounted on the back of the seat in front of you",
+                    "ja": "前の座席の背面に収納されている折りたたみ式のテーブル",
+                    "ne": "अगाडिको सिटको पछाडि पट्याएर राखिएको सानो टेबल",
+                    "zh": "安装在前面座椅靠背上的可折叠小桌板",
+                    "ko": "앞 좌석 등받이에 접혀 있는 기내용 간이 테이블"
+                  },
+                  "example": "Please put your tray table up for landing.",
+                  "exampleSpokenText": "Please put your tray table up for landing.",
+                  "exampleUnderline": "tray table"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Airline Bag Drop, TSA Lanes & Gate-Checking",
+        "ja": "空港カウンターでの手荷物預け・保安検査（TSA）・ゲート預け",
+        "ne": "एयरलाइन काउन्टरमा झोला बुझाउने, TSA सुरक्षा र गेट-चेक",
+        "zh": "机场柜台托运、TSA安检确认与登机口托运",
+        "ko": "항공사 수하물 위탁, TSA 보안검색과 게이트 체크"
+      },
+      "shortTitle": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "lead": {
+        "en": "Confirm through-checked bags and weight limits at the counter, clarify TSA scanner rules fast, and handle free gate-checks smoothly.",
+        "ja": "最終目的地までの荷物確認や50ポンド超過時の調整、TSAレーンごとのルール確認、ゲート預けのやり取りをスマートにこなしましょう。",
+        "ne": "काउन्टरमा अन्तिम गन्तव्यसम्म झोला पुग्ने कुरा र तौल मिलाउन, TSA नियम सोध्न अनि गेट-चेक सहजै गर्न अभ्यास गरौँ।",
+        "zh": "学会在柜台确认行李直挂与超重调整、快速问清TSA安检规则，并配合处理登机口免费托运。",
+        "ko": "카운터에서 최종 목적지 연결과 수하물 무게 조정을 하고, TSA 검색대 규정 확인 및 탑승구 무료 위탁을 매끄럽게 처리해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "airport-hotel",
+      "phraseSceneCaption": {
+        "en": "Checking a suitcase through to your final destination and confirming your boarding group.",
+        "ja": "カウンターでスーツケースを最終目的地まで預け、搭乗グループを受け取る場面です。",
+        "ne": "काउन्टरमा अन्तिम गन्तव्यसम्म पुग्ने गरी सुटकेस बुझाएर बोर्डिङ ग्रुप लिँदै।",
+        "zh": "在值机柜台将行李箱直挂到最终目的地，并领取带登机分组的登机牌。",
+        "ko": "카운터에서 최종 목적지까지 캐리어를 부치고 탑승 그룹이 적힌 탑승권을 받는 장면이에요."
+      },
+      "phraseSeed": 642,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l64-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l64-cl-1",
+              "situation": {
+                "en": "Checking in & declaring your checked bag vs. personal item",
+                "ja": "カウンターでチェックインし、預け荷物と手荷物を伝える",
+                "ne": "काउन्टरमा चेक-इन गरी बुझाउने र आफैँ राख्ने झोला बताउँदा",
+                "zh": "在柜台办理值机并说明托运与随身背包",
+                "ko": "체크인하며 위탁 수하물과 개인 휴대품 구분해 말하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You say",
+                "ja": "あなたの受付会話",
+                "ne": "तपाईंको कुरा",
+                "zh": "你办理值机",
+                "ko": "카운터에서 말하기"
+              },
+              "replyRole": {
+                "en": "Agent replies",
+                "ja": "係員の案内",
+                "ne": "कर्मचारीको जवाफ",
+                "zh": "地勤回应",
+                "ko": "직원 안내"
+              },
+              "prompts": [
+                {
+                  "id": "l64-p-1",
+                  "en": "Hi! Checking in for the flight to Chicago - here's my ID.",
+                  "spokenText": "Hi! Checking in for the flight to Chicago, here's my I D.",
+                  "tag": {
+                    "en": "Start check-in",
+                    "ja": "チェックイン開始",
+                    "ne": "सुरुवात",
+                    "zh": "开始值机",
+                    "ko": "체크인 시작"
+                  },
+                  "meaning": {
+                    "en": "Checking in & declaring your checked bag vs. personal item",
+                    "ja": "こんにちは！シカゴ行きの便にチェックインお願いします。身分証はこちらです。",
+                    "ne": "नमस्ते! शिकागो जाने फ्लाइटको चेक-इन गर्न आएको - मेरो आईडी यहाँ छ।",
+                    "zh": "您好！办理去芝加哥航班的值机，这是我的证件。",
+                    "ko": "안녕하세요! 시카고행 항공편 체크인하려고요. 신분증 여기 있습니다."
+                  }
+                },
+                {
+                  "id": "l64-p-2",
+                  "en": "Just checking this one suitcase, and keeping my backpack as my personal item.",
+                  "spokenText": "Just checking this one suitcase, and keeping my backpack as my personal item.",
+                  "tag": {
+                    "en": "Split bags",
+                    "ja": "荷物を分ける",
+                    "ne": "झोला छुट्ट्याउँदा",
+                    "zh": "说明托运与随身",
+                    "ko": "짐 구분하기"
+                  },
+                  "meaning": {
+                    "en": "Checking in & declaring your checked bag vs. personal item",
+                    "ja": "このスーツケース1つだけ預けて、リュックは身の回り品として機内に持ち込みます。",
+                    "ne": "यो एउटा सुटकेस मात्र चेक-इन गर्ने, अनि ब्याकप्याक व्यक्तिगत झोलाका रूपमा आफैँसँग राख्छु।",
+                    "zh": "只托运这一个行李箱，双肩包作为个人物品我自己随身背着。",
+                    "ko": "이 캐리어 하나만 부치고, 백팩은 개인 휴대품으로 제가 들고 탈게요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l64-r-1a",
+                  "en": "Got it! Go ahead and set your suitcase right on the scale.",
+                  "spokenText": "Got it! Go ahead and set your suitcase right on the scale.",
+                  "meaning": {
+                    "en": "Checking in & declaring your checked bag vs. personal item",
+                    "ja": "かしこまりました！そのスーツケースを量りの上に乗せてください。",
+                    "ne": "बुझेँ! सुटकेस यता तौलने मेसिनमाथि राख्नुस् त।",
+                    "zh": "好的！请把您的行李箱放到秤上吧。",
+                    "ko": "알겠습니다! 캐리어를 저울 위에 올려 주세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Naming what you're checking vs. keeping as a personal item keeps bag drop fast and clear.",
+                "ja": "預ける荷物と身の回り品（personal item）として持ち込む荷物を最初に一言添えると、手続きがスムーズです。",
+                "ne": "कुन झोला चेक-इन गर्ने र कुन आफैँ राख्ने सुरुमै स्पष्ट पार्दा काउन्टरको काम छिटो सकिन्छ।",
+                "zh": "一开始就说明哪个箱子托运、哪个包随身携带，值机托运最顺畅。",
+                "ko": "처음에 부칠 가방과 개인 휴대품(personal item)을 구분해 말해 주면 수속이 훨씬 빨라요."
+              }
+            },
+            {
+              "id": "l64-cl-1b",
+              "situation": {
+                "en": "Confirming your checked bag goes to your final destination",
+                "ja": "乗り継ぎ便で預け荷物が最終目的地まで届くか確認する",
+                "ne": "झोला सिधै अन्तिम गन्तव्यसम्मै पुग्छ कि भनेर पक्का गर्दा",
+                "zh": "确认托运行李是否直挂到最终目的地",
+                "ko": "위탁 수하물이 최종 목적지까지 바로 연결되는지 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你确认",
+                "ko": "연결 수하물 확인"
+              },
+              "replyRole": {
+                "en": "Agent replies",
+                "ja": "係員の案内",
+                "ne": "कर्मचारीको जवाफ",
+                "zh": "地勤回应",
+                "ko": "직원 안내"
+              },
+              "prompts": [
+                {
+                  "id": "l64-p-3",
+                  "en": "Is my bag checked all the way through to my final destination?",
+                  "spokenText": "Is my bag checked all the way through to my final destination?",
+                  "meaning": {
+                    "en": "Confirming your checked bag goes to your final destination",
+                    "ja": "荷物は最終目的地までそのまま運ばれますか？",
+                    "ne": "मेरो झोला सिधै अन्तिम गन्तव्यसम्मै जान्छ नि?",
+                    "zh": "我的行李是直挂到最终目的地吗？",
+                    "ko": "제 짐은 최종 목적지까지 바로 연결되나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l64-r-1",
+                  "en": "All the way through! Here's your boarding pass - Boarding Group 3 at Gate B8.",
+                  "spokenText": "All the way through! Here's your boarding pass, Boarding Group three at Gate B eight.",
+                  "meaning": {
+                    "en": "Confirming your checked bag goes to your final destination",
+                    "ja": "最終目的地まで直行しますよ！搭乗券をどうぞ。B8ゲートで搭乗グループ3番です。",
+                    "ne": "सिधै पुग्छ! तपाईंको बोर्डिङ पास लिनुस् - गेट B8 मा बोर्डिङ ग्रुप ३ हो।",
+                    "zh": "直挂到底！这是您的登机牌 - 在 B8 登机口，第 3 登机分组。",
+                    "ko": "최종 목적지까지 바로 연결돼요! 탑승권 여기 있고, B8 게이트 탑승 그룹 3번입니다."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Whenever you have a connecting flight, confirm whether your checked bag goes all the way through or needs to be claimed at customs.",
+                "ja": "乗り継ぎ便があるときは、預け荷物が最終目的地までスルーで運ばれるか必ず確認しましょう。",
+                "ne": "बीचमा कनेक्टिङ फ्लाइट छ भने झोला सिधै अन्तिम ठाउँमा पुग्छ कि बीचमा झिक्नुपर्छ सोध्न नछुटाउनुस्।",
+                "zh": "凡是有中转航班，一定要确认托运行李是否直挂到最终目的地。",
+                "ko": "경유편이 있을 때는 위탁 수하물이 최종 목적지까지 바로 연결되는지 꼭 확인하세요."
+              }
+            },
+            {
+              "id": "l64-cl-2",
+              "situation": {
+                "en": "Shifting weight when a checked bag is slightly over 50 pounds",
+                "ja": "預け荷物が50ポンドを少し超えたときに手荷物へ中身を移す",
+                "ne": "चेक-इन झोला ५० पाउन्डभन्दा अलि बढी हुँदा तौल मिलाउने",
+                "zh": "托运行李略超 50 磅时当场腾出一两件重物",
+                "ko": "위탁 수하물이 50파운드를 살짝 넘었을 때 짐 덜어 내기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Agent says",
+                "ja": "係員のひとこと",
+                "ne": "कर्मचारीको भनाइ",
+                "zh": "地勤提醒",
+                "ko": "직원 안내"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの対応",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l64-p-4",
+                  "en": "Your checked bag's slightly over 50 pounds - want to shift a couple things?",
+                  "spokenText": "Your checked bag's slightly over fifty pounds, want to shift a couple things?",
+                  "meaning": {
+                    "en": "Shifting weight when a checked bag is slightly over 50 pounds",
+                    "ja": "お荷物が50ポンドを少し超えていますね。いくつか中身を移されますか？",
+                    "ne": "तपाईंको झोला ५० पाउन्डभन्दा थोरै बढी छ - केही सामान सार्नुहुन्छ कि?",
+                    "zh": "您的托运行李稍微超过50磅了 - 要腾几样东西出来吗？",
+                    "ko": "위탁 수하물이 50파운드를 살짝 넘었네요. 짐을 조금 옮기시겠어요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l64-r-2",
+                  "en": "Let me move my jacket into my backpack real quick.",
+                  "spokenText": "Let me move my jacket into my backpack real quick.",
+                  "meaning": {
+                    "en": "Shifting weight when a checked bag is slightly over 50 pounds",
+                    "ja": "今すぐ上着をリュックのほうへ移しますね。",
+                    "ne": "पर्खनुस् है, म मेरो ज्याकेट झट्ट ब्याकप्याकमा सारिहाल्छु।",
+                    "zh": "让我赶紧把外套挪到双肩包里去。",
+                    "ko": "잠깐만요, 외투를 제 백팩으로 얼른 옮길게요."
+                  }
+                },
+                {
+                  "id": "l64-r-3",
+                  "en": "Thanks for catching that - let me pull my shoes out.",
+                  "spokenText": "Thanks for catching that, let me pull my shoes out.",
+                  "meaning": {
+                    "en": "Shifting weight when a checked bag is slightly over 50 pounds",
+                    "ja": "教えてくださってありがとうございます。靴だけ出しますね。",
+                    "ne": "भनिदिनुभएकोमा धन्यवाद - म जुत्ता बाहिर निकाल्छु।",
+                    "zh": "多谢提醒 - 我把鞋拿出来装随身包。",
+                    "ko": "알려 주셔서 감사해요. 신발만 얼른 뺄게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Moving one heavy jacket or pair of shoes into your personal item avoids a $100 overweight fee in seconds.",
+                "ja": "上着や靴を1つ身の回り品に移すだけで、高額な重量超過料金をすぐ回避できます。",
+                "ne": "ज्याकेट वा जुत्ता ब्याकप्याकमा सार्दा महँगो अतिरिक्त शुल्क तिर्नु पर्दैन।",
+                "zh": "把一件厚外套或鞋子挪进随身包，几秒钟就能省下上百美元超重费。",
+                "ko": "외투나 신발 하나만 개인 휴대품으로 옮기면 비싼 무게 초과 요금을 바로 아낄 수 있어요."
+              }
+            },
+            {
+              "id": "l64-cl-3",
+              "situation": {
+                "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line",
+                "ja": "保安検査の列で靴・液体物・優先レーン（TSA PreCheck）のルールを確かめる",
+                "ne": "TSA सुरक्षा लाइनमा जुत्ता, झोल र PreCheck नियम सोध्दा",
+                "zh": "在TSA安检队里确认脱鞋、液体和快速通道规则",
+                "ko": "보안검색 줄에서 신발, 액체류 및 TSA PreCheck 규정 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "検査場での質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "검색대 질문"
+              },
+              "replyRole": {
+                "en": "Officer replies",
+                "ja": "検査官の返事",
+                "ne": "अफिसरको जवाफ",
+                "zh": "安检员回应",
+                "ko": "보안요원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l64-p-5",
+                  "en": "Do shoes stay on, or come off?",
+                  "spokenText": "Do shoes stay on, or come off?",
+                  "meaning": {
+                    "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line",
+                    "ja": "靴は履いたままですか、それとも脱ぎますか？",
+                    "ne": "जुत्ता लगाइराख्ने हो कि खोल्नुपर्छ?",
+                    "zh": "鞋子是穿着就行，还是要脱掉？",
+                    "ko": "신발은 신고 지나가나요, 아니면 벗어야 하나요?"
+                  }
+                },
+                {
+                  "id": "l64-p-6",
+                  "en": "Should I take my liquids bag out?",
+                  "spokenText": "Should I take my liquids bag out?",
+                  "meaning": {
+                    "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line",
+                    "ja": "液体物の袋は外に出した方がいいですか？",
+                    "ne": "झोल सामान राखेको पाउच बाहिर निकाल्नुपर्छ?",
+                    "zh": "装液体的袋子需要拿出来吗？",
+                    "ko": "액체류 지퍼백은 밖으로 꺼내야 하나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l64-r-4",
+                  "en": "Shoes stay on in TSA PreCheck - laptops and liquids stay packed too.",
+                  "spokenText": "Shoes stay on in T S A PreCheck, laptops and liquids stay packed too.",
+                  "tag": {
+                    "en": "PreCheck lane",
+                    "ja": "優先レーン",
+                    "ne": "PreCheck लाइन",
+                    "zh": "快速通道",
+                    "ko": "PreCheck 줄"
+                  },
+                  "meaning": {
+                    "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line",
+                    "ja": "TSA PreCheckのレーンは靴を履いたままでOK、ノートPCや液体もしまったままで大丈夫です。",
+                    "ne": "TSA PreCheck मा जुत्ता लगाइराख्दा हुन्छ - ल्यापटप र झोल पनि झोलामै राख्नुस्।",
+                    "zh": "TSA PreCheck 通道不用脱鞋 - 电脑和液体也不用拿出来。",
+                    "ko": "TSA PreCheck 줄에서는 신발을 신은 채로, 노트북과 액체류도 가방 안에 두시면 돼요."
+                  }
+                },
+                {
+                  "id": "l64-r-5",
+                  "en": "Standard lane: shoes off, and watch the 3.4 oz liquid limit.",
+                  "spokenText": "Standard lane: shoes off, and watch the three point four ounce liquid limit.",
+                  "tag": {
+                    "en": "Regular lane",
+                    "ja": "通常レーン",
+                    "ne": "सामान्य लाइन",
+                    "zh": "普通通道",
+                    "ko": "일반 검색대"
+                  },
+                  "meaning": {
+                    "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line",
+                    "ja": "通常レーンは靴を脱いで、3.4オンス（100mL）の液体物制限に気をつけてね。",
+                    "ne": "सामान्य लाइनमा जुत्ता खोल्नुस्, अनि ३.४ औंस झोल सामान सीमा ध्यान दिनुस्।",
+                    "zh": "普通通道请脱鞋，注意单瓶液体不要超过 3.4 盎司限制。",
+                    "ko": "일반 검색대에서는 신발을 벗으셔야 하고, 3.4온스 액체류 제한을 지켜 주세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Scanner equipment varies by airport and lane; a 3-second check prevents bin reruns.",
+                "ja": "空港やレーンによってスキャナーが違うため、3秒で確認すればトレイの再検査を防げます。",
+                "ne": "एयरपोर्टपिच्छे मेसिन फरक हुने हुँदा तीन सेकेन्ड सोध्दा सामान दोहोर्‍याएर जाँच्नुपर्दैन।",
+                "zh": "不同机场和通道的安检仪要求不同，花三秒问一句能避免箱包被退回重过。",
+                "ko": "공항과 줄마다 검색 장비가 달라서 3초만 물어보면 바구니 재검사를 피할 수 있어요."
+              }
+            },
+            {
+              "id": "l64-cl-4",
+              "situation": {
+                "en": "Grabbing essentials before a free gate-check",
+                "ja": "搭乗口で機内持ち込みバッグを無料預けにする前にパソコンを出す",
+                "ne": "गेट-चेकमा झोला बुझाउनुअघि ल्यापटप र ब्याट्री झिक्दा",
+                "zh": "登机口免费托运登机箱前先取出电脑和电池",
+                "ko": "탑승구 무료 위탁 전에 노트북과 배터리 먼저 꺼내기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Gate agent says",
+                "ja": "搭乗口係員の案内",
+                "ne": "गेट कर्मचारीको भनाइ",
+                "zh": "登机口地勤说",
+                "ko": "게이트 직원 안내"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの返事",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 말해요"
+              },
+              "prompts": [
+                {
+                  "id": "l64-p-7",
+                  "en": "Overhead bins are full, so we'll need to gate-check roller bags for free.",
+                  "spokenText": "Overhead bins are full, so we'll need to gate check roller bags for free.",
+                  "meaning": {
+                    "en": "Grabbing essentials before a free gate-check",
+                    "ja": "頭上の棚が満杯のため、キャスター付きバッグは搭乗口で無料でお預かりします。",
+                    "ne": "माथिको बिन भरिसक्यो - पाङ्ग्रा भएका झोलाहरू गेटमै नि:शुल्क चेक गर्नुपर्ने हुन्छ।",
+                    "zh": "头顶行李架满了，带轮登机箱需要在登机口免费办理托运。",
+                    "ko": "기내 선반이 다 차서 바퀴 달린 캐리어는 탑승구에서 무료로 위탁 처리해야 합니다."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l64-r-6",
+                  "en": "Let me grab my laptop before we gate-check my carry-on.",
+                  "spokenText": "Let me grab my laptop before we gate check my carry on.",
+                  "meaning": {
+                    "en": "Grabbing essentials before a free gate-check",
+                    "ja": "機内持ち込みバッグをゲート預けにする前に、パソコンだけ出させてください。",
+                    "ne": "मेरो क्यारी-अन गेट-चेक गर्नुअघि ल्यापटप मात्र झिक्न दिनुस् है।",
+                    "zh": "把登机箱交由登机口托运之前，请让我先把笔记本电脑拿出来。",
+                    "ko": "기내용 캐리어를 게이트 체크하기 전에 노트북만 먼저 꺼낼게요."
+                  }
+                },
+                {
+                  "id": "l64-r-7",
+                  "en": "No problem - let me take my medications and power bank out first.",
+                  "spokenText": "No problem, let me take my medications and power bank out first.",
+                  "meaning": {
+                    "en": "Grabbing essentials before a free gate-check",
+                    "ja": "わかりました。先に常備薬とモバイルバッテリーを出しますね。",
+                    "ne": "केही छैन - पहिले औषधि र पावरब्यांक बाहिर झिकिहाल्छु।",
+                    "zh": "没问题 - 我先把常用药和充电宝拿出来。",
+                    "ko": "괜찮아요, 먼저 상비약이랑 보조배터리만 꺼낼게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Laptops, medications, and lithium batteries must always stay inside the cabin with you.",
+                "ja": "ノートPC・常備薬・モバイルバッテリー（リチウム電池）は貨物室に入れられないため、必ず手元に出しましょう。",
+                "ne": "ल्यापटप, औषधि र पावरब्यांक जस्ता सामान सधैँ आफूसँगै जहाजभित्र लैजानुपर्छ।",
+                "zh": "笔记本电脑、常用药和充电宝不能进货舱，务必先取出来随身带着。",
+                "ko": "노트북, 상비약, 보조배터리는 화물칸에 실을 수 없으니 꼭 먼저 꺼내야 해요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l64-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Checking a Bag Through at the Airline Desk",
+            "ja": "カウンターで最終目的地まで荷物を預ける",
+            "ne": "काउन्टरमा अन्तिम गन्तव्यसम्म झोला चेक-इन गर्दा",
+            "zh": "在航司柜台办理行李直挂",
+            "ko": "항공사 카운터에서 최종 목적지까지 짐 부치기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Early morning at the airport check-in counter. Jisoo is flying to Chicago with one suitcase to check and her backpack as a personal item.",
+            "ja": "早朝の空港チェックインカウンター。シカゴ行きの便に乗るジスは、スーツケースを1つ預け、リュックを身の回り品として持ち込む手続きをします。",
+            "ne": "बिहान सबेरै एयरपोर्टको चेक-इन काउन्टरमा। शिकागो उड्न लागेकी जिसु एउटा सुटकेस चेक-इन गर्न र ब्याकप्याक आफैँसँग लैजान काउन्टरमा कुरा गर्छिन्।",
+            "zh": "清晨在机场值机柜台。智秀正准备飞往芝加哥，她要托运一个行李箱，把双肩包作为个人随身物品带上飞机。",
+            "ko": "이른 아침 공항 체크인 카운터. 시카고행 비행기를 타려는 지수가 캐리어 하나를 위탁하고 백팩을 개인 휴대품으로 챙겨 수속을 밟습니다."
+          },
+          "turns": [
+            {
+              "id": "l64-c1-t1",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hi! Checking in for the flight to Chicago - here's my ID.",
+              "spokenText": "Hi! Checking in for the flight to Chicago, here's my I D.",
+              "highlights": [
+                "Checking in for the flight to Chicago - here's my ID."
+              ],
+              "meaning": {
+                "en": "Hi! Checking in for the flight to Chicago - here's my ID.",
+                "ja": "こんにちは！シカゴ行きの便にチェックインお願いします。身分証はこちらです。",
+                "ne": "नमस्ते! शिकागो जाने फ्लाइटको चेक-इन गर्न आएको - मेरो आईडी यहाँ छ।",
+                "zh": "您好！办理去芝加哥航班的值机，这是我的证件。",
+                "ko": "안녕하세요! 시카고행 항공편 체크인하려고요. 신분증 여기 있습니다."
+              }
+            },
+            {
+              "id": "l64-c1-t2",
+              "who": "Agent",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Checking this suitcase and keeping your backpack as your personal item?",
+              "spokenText": "Checking this suitcase and keeping your backpack as your personal item?",
+              "highlights": [
+                "personal item"
+              ],
+              "meaning": {
+                "en": "Checking this suitcase and keeping your backpack as your personal item?",
+                "ja": "こちらのスーツケースをお預けで、リュックは身の回り品として機内へお持ち込みですね？",
+                "ne": "यो सुटकेस बुझाउने र ब्याकप्याक चाहिँ व्यक्तिगत झोलाका रूपमा भित्रै लैजाने हो?",
+                "zh": "托运这个行李箱，双肩包作为随身个人物品带上飞机对吧？",
+                "ko": "이 캐리어는 부치시고, 백팩은 개인 휴대품으로 들고 타시는 거죠?"
+              }
+            },
+            {
+              "id": "l64-c1-t3",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Yep! Is my bag checked all the way through to my final destination?",
+              "spokenText": "Yep! Is my bag checked all the way through to my final destination?",
+              "highlights": [
+                "Is my bag checked all the way through to my final destination?"
+              ],
+              "meaning": {
+                "en": "Yep! Is my bag checked all the way through to my final destination?",
+                "ja": "はい！荷物は最終目的地までそのまま運ばれますか？",
+                "ne": "हजुर! मेरो झोला सिधै अन्तिम गन्तव्यसम्मै पुग्छ नि?",
+                "zh": "对！请问我的行李是直挂到最终目的地吗？",
+                "ko": "네! 제 짐은 최종 목적지까지 바로 연결되나요?"
+              }
+            },
+            {
+              "id": "l64-c1-t4",
+              "who": "Agent",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "All the way through! You're in boarding group 3 at Gate B8.",
+              "spokenText": "All the way through! You're in boarding group three at Gate B eight.",
+              "highlights": [
+                "boarding group"
+              ],
+              "meaning": {
+                "en": "All the way through! You're in boarding group 3 at Gate B8.",
+                "ja": "最終目的地まで直行しますよ！B8ゲートで搭乗グループ3番です。",
+                "ne": "सिधै पुग्छ! तपाईं गेट B8 मा बोर्डिङ ग्रुप ३ मा हुनुहुन्छ।",
+                "zh": "直挂到底！您在 B8 登机口，第 3 登机分组。",
+                "ko": "최종 목적지까지 바로 가요! B8 게이트, 탑승 그룹 3번입니다."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Overhead Bins, Seat Swaps & In-Flight Etiquette",
+        "ja": "機内の収納棚・座席交換のマナー・ドリンクと通路の声かけ",
+        "ne": "माथिको बिन, सिट साट्ने शिष्टाचार र उडानभित्रको कुराकानी",
+        "zh": "机舱行李架配合、换座礼仪与机上服务",
+        "ko": "기내 선반 공유, 좌석 교환 매너와 기내 에티켓"
+      },
+      "shortTitle": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "lead": {
+        "en": "Share overhead bin space politely, handle aisle-vs.-middle seat swaps without awkwardness, and ask for drinks or step out mid-flight.",
+        "ja": "頭上の収納棚を気持ちよく譲り合い、座席交換の依頼や断り、ドリンク注文やお手洗いに立つときの声かけを自然に伝えましょう。",
+        "ne": "माथिको बिनमा नम्र भएर ठाउँ मिलाउनुहोस्, असहज सिट साट्ने प्रस्ताव सहजै टार्नुहोस् र पेय वा शौचालयका लागि शिष्ट भई बोल्नुहोस्।",
+        "zh": "礼貌共用头顶行李架，得体处理过道与中间座的换座请求，并在飞行途中自然点饮品或借过上洗手间。",
+        "ko": "머리 위 선반 공간을 기분 좋게 나누어 쓰고, 좌석 교환 요청·거절과 음료 주문, 기내 이동 양해를 자연스럽게 말해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "transit-train",
+      "phraseSceneCaption": {
+        "en": "Sharing overhead bin space in the cabin and politely keeping the aisle seat you booked.",
+        "ja": "機内で頭上の棚にバッグを入れつつ、予約した通路側席を角を立てずに守る場面です。",
+        "ne": "माथि बिनमा झोला मिलाउँदै आफूले पैसा तिरेर रोजेको छेउको सिट विनम्र भई आफैँ राख्ने क्षण।",
+        "zh": "在机舱配合放好背包，并礼貌婉拒用自己付费选的过道座去换中间座。",
+        "ko": "기내 선반에 가방을 같이 넣고, 비용을 내고 지정한 통로석을 부드럽게 지키는 장면이에요."
+      },
+      "phraseSeed": 643,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l64-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l64-cl-5",
+              "situation": {
+                "en": "Finding & sharing overhead bin space onboard",
+                "ja": "機内で頭上の収納棚の空きを探したり、譲り合って荷物を入れたりする",
+                "ne": "जहाजभित्र माथिको बिनमा ठाउँ खोज्दा र मिलेर झोला राख्दा",
+                "zh": "在机舱寻找或礼貌共用头顶行李架空间",
+                "ko": "기내 머리 위 선반 빈자리 찾고 양해 구해 짐 넣기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの声かけ",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你礼貌询问",
+                "ko": "선반 자리 묻기"
+              },
+              "replyRole": {
+                "en": "Seatmate / crew replies",
+                "ja": "乗客・客室乗務員の返事",
+                "ne": "सहयात्री/क्रूको जवाफ",
+                "zh": "邻座或乘务员回应",
+                "ko": "승객·승무원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l64-p-8",
+                  "en": "Mind if I slide my backpack in next to yours?",
+                  "spokenText": "Mind if I slide my backpack in next to yours?",
+                  "meaning": {
+                    "en": "Finding & sharing overhead bin space onboard",
+                    "ja": "お隣のスペースに私のリュックを滑り込ませてもいいですか？",
+                    "ne": "तपाईंको झोलाको छेउमा मेरो ब्याकप्याक राख्दा फरक पर्दैन नि?",
+                    "zh": "介意我把双肩包塞在你的包旁边吗？",
+                    "ko": "가방 옆에 제 백팩 좀 같이 넣어도 괜찮을까요?"
+                  }
+                },
+                {
+                  "id": "l64-p-9",
+                  "en": "Is there any bin space a few rows back?",
+                  "spokenText": "Is there any bin space a few rows back?",
+                  "meaning": {
+                    "en": "Finding & sharing overhead bin space onboard",
+                    "ja": "少し後ろの列に、頭上の棚の空きはありますか？",
+                    "ne": "अलि पछाडिका सिटतिर माथि बिनमा ठाउँ खाली छ कि?",
+                    "zh": "往后几排的行李架还有空位吗？",
+                    "ko": "몇 줄 뒤쪽 선반에는 빈자리가 좀 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l64-r-8",
+                  "en": "Go right ahead, plenty of room!",
+                  "spokenText": "Go right ahead, plenty of room!",
+                  "meaning": {
+                    "en": "Finding & sharing overhead bin space onboard",
+                    "ja": "どうぞどうぞ、まだ十分スペースがありますよ！",
+                    "ne": "राख्नुस् न, अझै प्रशस्त ठाउँ छ!",
+                    "zh": "尽管放，空间还宽敞着呢！",
+                    "ko": "얼마든지요, 자리 넉넉해요!"
+                  }
+                },
+                {
+                  "id": "l64-r-9",
+                  "en": "Try Row 18 - there's open space in that overhead bin.",
+                  "spokenText": "Try Row eighteen, there's open space in that overhead bin.",
+                  "meaning": {
+                    "en": "Finding & sharing overhead bin space onboard",
+                    "ja": "18列目の上なら棚が空いていますよ。",
+                    "ne": "लाइन १८ माथि हेर्नुस् - त्यहाँको ओभरहेड बिन खाली छ।",
+                    "zh": "看看18排那儿 - 那个头顶行李架还有空位。",
+                    "ko": "18열 쪽 한번 보세요, 그 위 선반에 빈 공간이 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Polite teamwork before cramming bags next to someone's coat or suitcase.",
+                "ja": "他の人の上着やバッグに押し込む前に一言断ると、お互い気持ちよく使えます。",
+                "ne": "अरूको कोट वा झोला नमाडिने गरी एक वचन सोधेर राख्दा राम्रो देखिन्छ।",
+                "zh": "别硬塞压到别人的衣服，先客气问一声更显礼貌。",
+                "ko": "다른 승객의 외투나 가방을 구기지 않도록 먼저 가볍게 양해를 구하세요."
+              }
+            },
+            {
+              "id": "l64-cl-6",
+              "situation": {
+                "en": "Letting a rowmate step into their seat",
+                "ja": "窓側や真ん中の席の人が入れるよう気持ちよく立ち上がる",
+                "ne": "सहयात्रीलाई भित्रको सिटमा पस्न सहजै बाटो दिँदा",
+                "zh": "热情起身让同排邻座走进里面的座位",
+                "ko": "옆 승객이 안쪽 좌석으로 들어갈 수 있게 비켜 주기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Rowmate says",
+                "ja": "隣の乗客のひとこと",
+                "ne": "सहयात्रीको कुरा",
+                "zh": "邻座说",
+                "ko": "옆 승객 말"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l64-p-10",
+                  "en": "Excuse me, I think I'm in the window seat.",
+                  "spokenText": "Excuse me, I think I'm in the window seat.",
+                  "meaning": {
+                    "en": "Letting a rowmate step into their seat",
+                    "ja": "すみません、私たぶんその窓側の席なんです。",
+                    "ne": "माफ गर्नुस्, मेरो सिट झ्यालपट्टिको हो जस्तो छ।",
+                    "zh": "不好意思，我好像是靠窗的座位。",
+                    "ko": "실례지만 제가 창가 자리인 것 같은데요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l64-r-10",
+                  "en": "Oh yeah, let me hop up so you can get in!",
+                  "spokenText": "Oh yeah, let me hop up so you can get in!",
+                  "meaning": {
+                    "en": "Letting a rowmate step into their seat",
+                    "ja": "あ、はい！どうぞ入れるように今立ちますね！",
+                    "ne": "ए हजुर, भित्र पस्न सजिलो होस् भनेर म उठिदिन्छु है!",
+                    "zh": "噢好呀，我这就站起来让您进去！",
+                    "ko": "아, 네! 들어가실 수 있게 제가 얼른 일어날게요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying \"let me hop up\" shows you're happy to move so they don't have to squeeze past awkwardly.",
+                "ja": "\"let me hop up\"（すぐ立ちますね）と明るく声をかけると、相手も気兼ねなく席に入れます。",
+                "ne": "\"let me hop up\" भन्दा सहयात्रीलाई असजिलो नमानी भित्र पस्न सजिलो हुन्छ।",
+                "zh": "说一句“let me hop up（我站起来让您进去）”，能让对方不用尴尬地硬挤进去。",
+                "ko": "\"let me hop up\"이라고 밝게 말하며 일어나 주면 상대가 미안해하지 않고 편하게 들어갈 수 있어요."
+              }
+            },
+            {
+              "id": "l64-cl-6b",
+              "situation": {
+                "en": "Declining an unfair seat swap kindly",
+                "ja": "真ん中席との交換を角を立てずにやんわり断る",
+                "ne": "असमान सिट साट्ने प्रस्ताव नम्रतापूर्वक अस्वीकार गर्दा",
+                "zh": "礼貌婉拒用靠窗或过道换中间座",
+                "ko": "불리한 가운데 좌석 교환 요청 정중히 거절하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Rowmate asks",
+                "ja": "隣の乗客のひとこと",
+                "ne": "सहयात्रीको कुरा",
+                "zh": "邻座问",
+                "ko": "옆 승객 말"
+              },
+              "replyRole": {
+                "en": "How you respond",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l64-p-11",
+                  "en": "Hey, would you trade for my middle seat?",
+                  "spokenText": "Hey, would you trade for my middle seat?",
+                  "meaning": {
+                    "en": "Declining an unfair seat swap kindly",
+                    "ja": "あの、もしよければ私の真ん中の席と替えてもらえたりしますか？",
+                    "ne": "सुन्नुस् त, मेरो बीचको सिटसँग साट्न मिल्छ कि?",
+                    "zh": "对了，你愿意跟我换一下中间座吗？",
+                    "ko": "저기, 혹시 제 가운데 좌석이랑 바꿔 주실 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l64-r-11",
+                  "en": "Sorry, I actually paid for the aisle so I can stretch my legs.",
+                  "spokenText": "Sorry, I actually paid for the aisle so I can stretch my legs.",
+                  "meaning": {
+                    "en": "Declining an unfair seat swap kindly",
+                    "ja": "すみません、足を伸ばせるように追加料金を払って通路側を取ったんです。",
+                    "ne": "माफ गर्नुस् है, खुट्टा तन्काउन सजिलो होस् भनेर पैसा तिरेरै छेउको सिट लिएको हुँ।",
+                    "zh": "不好意思啊，我是专门花钱选了过道位好伸开腿的。",
+                    "ko": "죄송해요, 다리 좀 펴고 가려고 일부러 돈 더 내고 통로석을 지정했거든요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Mentioning you paid for the aisle or window sets a friendly, indisputable boundary when someone offers a middle seat.",
+                "ja": "追加料金を払って指定した席だと穏やかに伝えれば、真ん中席との交換を角を立てずに断れます。",
+                "ne": "पैसा तिरेरै रोजेको सिट हो भन्दा बीचको सिट साट्ने प्रस्ताव विनम्र भई टार्न सजिलो हुन्छ।",
+                "zh": "说明自己是花钱选的过道或靠窗位，既礼貌又能干脆拒绝对方用中间座来换。",
+                "ko": "추가 요금을 내고 지정한 자리라고 부드럽게 말하면 얼굴 붉히지 않고 깔끔히 선을 그을 수 있어요."
+              }
+            },
+            {
+              "id": "l64-cl-7",
+              "situation": {
+                "en": "Offering a fair like-for-like seat swap",
+                "ja": "同条件の座席と交換してもらえるかプレッシャーをかけずに尋ねる",
+                "ne": "बराबरीको सिट साट्न कर नगरी सोध्दा",
+                "zh": "毫无压力地提出同等条件的换座请求",
+                "ko": "부담 없이 동등한 조건의 좌석 교환 제안하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask kindly",
+                "ja": "あなたのお願い",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你友好询问",
+                "ko": "정중히 제안하기"
+              },
+              "replyRole": {
+                "en": "Passenger replies",
+                "ja": "相手の返事",
+                "ne": "यात्रुको जवाफ",
+                "zh": "乘客回应",
+                "ko": "상대 승객 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l64-p-12",
+                  "en": "No pressure at all - would you swap for 16C aisle?",
+                  "spokenText": "No pressure at all, would you swap for sixteen C aisle?",
+                  "meaning": {
+                    "en": "Offering a fair like-for-like seat swap",
+                    "ja": "全然無理のない範囲で、16Cの通路側と替わっていただくことはできますか？",
+                    "ne": "कुनै कर छैन है - १६सी को छेउको सिटसँग साट्न मिल्छ कि?",
+                    "zh": "完全别有压力 - 请问您愿意换到 16C 的过道座吗？",
+                    "ko": "전혀 부담 갖지 마시고요, 혹시 16C 통로석이랑 바꿔 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l64-r-12",
+                  "en": "Oh sure, aisle for aisle works great!",
+                  "spokenText": "Oh sure, aisle for aisle works great!",
+                  "meaning": {
+                    "en": "Offering a fair like-for-like seat swap",
+                    "ja": "あ、いいですよ、同じ通路側同士なら全然構いません！",
+                    "ne": "ए हुन्छ, छेउको सिटसँग त साटिहाल्छु नि!",
+                    "zh": "噢没问题，过道换过道完全可以！",
+                    "ko": "아 네, 같은 통로석이면 얼마든지 좋아요!"
+                  }
+                },
+                {
+                  "id": "l64-r-13",
+                  "en": "Sorry, I'm actually sitting with family here.",
+                  "spokenText": "Sorry, I'm actually sitting with family here.",
+                  "meaning": {
+                    "en": "Offering a fair like-for-like seat swap",
+                    "ja": "すみません、実はここ家族と隣同士で座っていて。",
+                    "ne": "माफ गर्नुहोला, म यहाँ परिवारसँग बसेको छु।",
+                    "zh": "不好意思啊，我这排其实是和家人一起坐的。",
+                    "ko": "죄송해요, 제가 여기 가족과 같이 앉아 있어서요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Only offer an equal or better seat (aisle for aisle, window for window), and always add \"no pressure at all.\"",
+                "ja": "通路側同士・窓側同士など同等以上の席を提示し、\"no pressure at all\"（無理にとは言いませんが）を添えるのがマナーです。",
+                "ne": "उस्तै वा अझ राम्रो सिट मात्र अफर गर्नुस् र \"no pressure at all\" भनी थप्नुस्।",
+                "zh": "只提议同等或更好的座位（过道换过道、靠窗换靠窗），并加上“no pressure at all”。",
+                "ko": "통로석 대 통로석처럼 동등하거나 더 나은 좌석만 제안하고 \"no pressure at all\"을 덧붙여 주세요."
+              }
+            },
+            {
+              "id": "l64-cl-8",
+              "situation": {
+                "en": "Ordering from the drink cart onboard",
+                "ja": "機内のドリンクサービスで飲み物を注文する",
+                "ne": "उडानको बीचमा ड्रिङ्क कार्टबाट पेय मगाउँदा",
+                "zh": "在机舱向推车乘务员点饮料",
+                "ko": "기내 음료 카트에서 마실 것 주문하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask crew",
+                "ja": "乗務員への注文",
+                "ne": "क्रूलाई अनुरोध",
+                "zh": "向乘务员点单",
+                "ko": "승무원에게 주문"
+              },
+              "replyRole": {
+                "en": "Crew replies",
+                "ja": "客室乗務員の返事",
+                "ne": "क्रूको जवाफ",
+                "zh": "乘务员回应",
+                "ko": "승무원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l64-p-13",
+                  "en": "Could I just do a sparkling water, no ice?",
+                  "spokenText": "Could I just do a sparkling water, no ice?",
+                  "meaning": {
+                    "en": "Ordering from the drink cart onboard",
+                    "ja": "炭酸水を氷なしでいただけますか？",
+                    "ne": "मलाई बिनाआइसको स्पार्कलिंग वाटर मात्र दिन मिल्छ?",
+                    "zh": "能给我一杯气泡水吗，不要冰？",
+                    "ko": "탄산수 얼음 빼고 한 잔 주시겠어요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l64-r-14",
+                  "en": "Sure thing! Watch your tray table.",
+                  "spokenText": "Sure thing! Watch your tray table.",
+                  "meaning": {
+                    "en": "Ordering from the drink cart onboard",
+                    "ja": "かしこまりました！テーブルにお気をつけくださいね。",
+                    "ne": "भइहाल्छ! तपाईंको ट्रे टेबलमा ध्यान दिनुहोला।",
+                    "zh": "好的！小心别碰到小桌板。",
+                    "ko": "네, 드릴게요! 앞 테이블 조심하세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Could I just do...\" is the go-to polite phrasing when the cart pauses at your row; add \"no ice\" if you prefer it straight.",
+                "ja": "ドリンクカートが来たら \"Could I just do...\" が自然な頼み方です。氷なしなら \"no ice\" を添えましょう。",
+                "ne": "ड्रिङ्क कार्ट आउँदा \"Could I just do...\" भनी मगाउनु सहज हुन्छ; आइस नचाहिने भए \"no ice\" थप्नुहोस्।",
+                "zh": "饮料车停在旁边时用“Could I just do...”点单最自然，不要冰直接加“no ice”。",
+                "ko": "음료 카트가 오면 \"Could I just do...\"로 가볍게 주문하고 얼음을 빼려면 \"no ice\"를 붙이면 돼요."
+              }
+            },
+            {
+              "id": "l64-cl-8b",
+              "situation": {
+                "en": "Squeezing past a rowmate to use the restroom",
+                "ja": "フライト中にお手洗いに立つため隣の人に通してもらう",
+                "ne": "शौचालय जान सहयात्रीसँग बाटो माग्दा",
+                "zh": "飞行途中请邻座让路去洗手间",
+                "ko": "기내에서 화장실 가려고 옆 승객에게 비켜 달라고 하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask rowmate",
+                "ja": "隣の人への声かけ",
+                "ne": "सहयात्रीलाई अनुरोध",
+                "zh": "向邻座借过",
+                "ko": "옆 승객에게 양해 구하기"
+              },
+              "replyRole": {
+                "en": "Rowmate replies",
+                "ja": "隣の人の返事",
+                "ne": "सहयात्रीको जवाफ",
+                "zh": "邻座回应",
+                "ko": "옆 승객 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l64-p-14",
+                  "en": "So sorry to bug you - could I squeeze out to use the restroom?",
+                  "spokenText": "So sorry to bug you, could I squeeze out to use the restroom?",
+                  "meaning": {
+                    "en": "Squeezing past a rowmate to use the restroom",
+                    "ja": "お休み中すみません、お手洗いに行きたいので少し通していただけますか？",
+                    "ne": "डिस्टर्ब गरेकोमा माफ पाऊँ है - शौचालय जान एकछिन बाहिर निस्कन मिल्छ?",
+                    "zh": "真不好意思打扰你，能让我出去上个洗手间吗？",
+                    "ko": "번거롭게 해 드려 정말 죄송한데, 화장실 좀 다녀오게 잠깐 나가도 될까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l64-r-15",
+                  "en": "Of course, let me fold my tray table up and hop out.",
+                  "spokenText": "Of course, let me fold my tray table up and hop out.",
+                  "meaning": {
+                    "en": "Squeezing past a rowmate to use the restroom",
+                    "ja": "もちろんですよ、テーブルをたたんで外に出ますね。",
+                    "ne": "अवश्य, म मेरो ट्रे टेबल पट्याएर बाहिर निस्कन्छु।",
+                    "zh": "当然可以，我把小桌板收起来出去让你过。",
+                    "ko": "물론이죠, 제 테이블 접고 바로 비켜 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Could I squeeze out...\" signals a quick trip to the aisle while giving your neighbor a second to fold their tray table.",
+                "ja": "\"Could I squeeze out...\" と声をかけると、相手もテーブルをたたんで立つ準備をしやすくなります。",
+                "ne": "\"Could I squeeze out...\" भन्दा छेउको सहयात्रीले ट्रे टेबल पट्याएर बाटो छोड्न सजिलो मान्छन्।",
+                "zh": "先说“Could I squeeze out...”，能给邻座留出收起小桌板起身的时间。",
+                "ko": "\"Could I squeeze out...\"라고 양해를 구하면 옆 사람이 테이블을 접고 일어설 여유를 줄 수 있어요."
+              }
+            }
+          ],
+          "note": {
+            "en": "TSA scanner rules vary by lane, so listen for whether laptops and shoes stay on or come off. When asking to swap seats onboard, only offer an equal or better seat (aisle for aisle, window for window) with \"no pressure at all.\"",
+            "ja": "TSA保安検査のスキャナー規則はレーンごとに異なるため、ノートPCや靴をそのままにするか外すか案内をよく聞きましょう。機内で席を替わってもらうときは、必ず同等以上の席（通路側と通路側、窓側と窓側）を提示し、**no pressure at all** を添えるのがマナーです。",
+            "ne": "TSA सुरक्षा जाँचमा लाइनअनुसार नियम फरक हुन्छ, त्यसैले ल्यापटप र जुत्ता निकाल्ने कि ननिकाल्ने ध्यान दिएर सुन्नुस्। जहाजमा सिट साट्न सोध्दा सधैँ उस्तै वा अझ राम्रो सिट (जस्तै झ्यालसँग झ्याल) अफर गर्नुस् र **no pressure at all** भन्न नबिर्सनुस्।",
+            "zh": "TSA安检各条通道的设备规定不同，请留意听清电脑和鞋子是不用动还是需要脱下取出。在机上请求换座时，只应用同等或更好的座位去换（过道换过道、靠窗换靠窗），并加上一句 **no pressure at all**。",
+            "ko": "TSA 보안검색 규정은 줄마다 다르니 노트북과 신발을 그대로 두는지 꺼내야 하는지 안내를 잘 들어 보세요. 기내에서 좌석 교환을 부탁할 때는 동등하거나 더 나은 자리(통로석끼리, 창가석끼리)만 제안하고 **no pressure at all**을 덧붙이는 것이 예의예요."
+          }
+        },
+        {
+          "kind": "conversation",
+          "id": "l64-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Sharing Bin Space & Declining a Middle-Seat Swap",
+            "ja": "棚を譲り合い、真ん中席との交換をやんわり断る",
+            "ne": "बिनमा ठाउँ मिलाउँदै बीचको सिट साट्न नम्र अस्वीकार",
+            "zh": "共用行李架并礼貌婉拒换到中间座",
+            "ko": "선반 공간 나누고 가운데 좌석 교환 부드럽게 거절하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Thirty minutes later, once Boarding Group 3 boards the plane at Gate B8. Jisoo reaches her row, asks to share the overhead bin, and handles a seat-swap request from her rowmate.",
+            "ja": "30分後、B8ゲートから搭乗グループ3番で機内へ入ったジス。自分の列に着くと、隣の乗客に頭上の棚を譲り合ってもらい、座席交換の申し出にも丁寧に対応します。",
+            "ne": "आधा घण्टापछि गेट B8 बाट बोर्डिङ ग्रुप ३ मा जहाज चढेकी जिसु आफ्नो सिटमा पुग्छिन्, बिनमा झोला राख्न सोध्छिन् र छेउको सहयात्रीको सिट साट्ने प्रस्तावको जवाफ दिन्छिन्।",
+            "zh": "半小时后，第 3 登机分组从 B8 登机口登机。智秀走到自己的那一排，礼貌询问能否共用头顶行李架，并得体回应邻座的换座请求。",
+            "ko": "30분 뒤 B8 게이트에서 탑승 그룹 3번으로 비행기에 오른 지수. 자리에 도착해 옆 승객에게 머리 위 선반 공간을 양해 구하고 좌석 교환 요청에도 정중히 답합니다."
+          },
+          "turns": [
+            {
+              "id": "l64-c2-t1",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey, mind if I slide my backpack in next to yours?",
+              "spokenText": "Hey, mind if I slide my backpack in next to yours?",
+              "highlights": [
+                "mind if I slide my backpack in next to yours?"
+              ],
+              "meaning": {
+                "en": "Hey, mind if I slide my backpack in next to yours?",
+                "ja": "こんにちは、お隣に私のリュックを滑り込ませてもいいですか？",
+                "ne": "हाय, तपाईंको झोलाको छेउमा मेरो ब्याकप्याक राख्दा हुन्छ नि?",
+                "zh": "嗨，介意我把双肩包塞在你的包旁边吗？",
+                "ko": "안녕하세요, 가방 옆에 제 백팩 좀 같이 넣어도 괜찮을까요?"
+              }
+            },
+            {
+              "id": "l64-c2-t2",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Go right ahead! Hey, would you trade for my middle seat?",
+              "spokenText": "Go right ahead! Hey, would you trade for my middle seat?",
+              "highlights": [
+                "middle"
+              ],
+              "meaning": {
+                "en": "Go right ahead! Hey, would you trade for my middle seat?",
+                "ja": "どうぞどうぞ！あの、もしよければ私の真ん中の席と替わってもらえたりしますか？",
+                "ne": "राख्नुस् न! सुन्नुस् त, मेरो बीचको सिटसँग साट्न मिल्छ कि?",
+                "zh": "尽管放！对了，你愿意跟我换一下中间座吗？",
+                "ko": "얼마든지요! 저기, 혹시 제 가운데 좌석이랑 바꿔 주실 수 있나요?"
+              }
+            },
+            {
+              "id": "l64-c2-t3",
+              "who": "Jisoo",
+              "avatar": "sara",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Sorry, I actually paid for the aisle so I can stretch my legs.",
+              "spokenText": "Sorry, I actually paid for the aisle so I can stretch my legs.",
+              "highlights": [
+                "Sorry, I actually paid for the aisle so I can stretch my legs."
+              ],
+              "meaning": {
+                "en": "Sorry, I actually paid for the aisle so I can stretch my legs.",
+                "ja": "すみません、足を伸ばせるように追加料金を払って通路側を取ったんです。",
+                "ne": "माफ गर्नुस् है, खुट्टा तन्काउन सजिलो होस् भनेर पैसा तिरेरै छेउको सिट लिएको हुँ।",
+                "zh": "不好意思啊，我是专门花钱选了过道位好伸开腿的。",
+                "ko": "죄송해요, 다리 좀 펴고 가려고 일부러 돈 더 내고 통로석을 지정했거든요."
+              }
+            },
+            {
+              "id": "l64-c2-t4",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Totally fair, no worries at all! Have a good flight.",
+              "spokenText": "Totally fair, no worries at all! Have a good flight.",
+              "highlights": [],
+              "meaning": {
+                "en": "Totally fair, no worries at all! Have a good flight.",
+                "ja": "そりゃそうですよね、全然大丈夫です！良いフライトを。",
+                "ne": "एकदम स्वाभाविक हो, केही छैन! यात्रा शुभ रहोस्।",
+                "zh": "完全理解，没事没事！祝你飞行愉快。",
+                "ko": "당연하죠, 전혀 괜찮아요! 편안한 비행 되세요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l64-vp-1",
+      "en": "One carry-on and one personal item.",
+      "spokenText": "One carry-on and one personal item.",
+      "practiceKind": "vocab",
+      "vocabWord": "carry-on",
+      "vocabWordSpoken": "carry on",
+      "vocabShortGloss": {
+        "ja": "機内持ち込み",
+        "ne": "क्यारी-अन",
+        "zh": "登机箱",
+        "ko": "기내 반입 수하물"
+      },
+      "vocabMeaningEn": "a compact roller bag or duffel sized for the overhead bin above your seat",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "carry-on",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Airport & Cabin Words",
+        "ja": "空港・機内単語",
+        "ne": "एयरपोर्ट शब्द",
+        "zh": "机场与客舱词",
+        "ko": "공항·기내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: carry-on",
+        "ja": "重要単語：carry-on",
+        "ne": "मुख्य शब्द: carry-on",
+        "zh": "核心词汇：carry-on",
+        "ko": "핵심 단어: carry-on"
+      },
+      "meaning": {
+        "en": "a compact roller bag or duffel sized for the overhead bin above your seat",
+        "ja": "頭上の収納棚に入るサイズの機内持ち込み手荷物",
+        "ne": "जहाजभित्र माथिको बिनमा अट्ने सानो सुटकेस वा झोला",
+        "zh": "可放进机舱头顶行李架的登机行李箱或旅行袋",
+        "ko": "기내 머리 위 선반에 들어가는 크기의 반입용 캐리어나 가방"
+      },
+      "scene": "airport-hotel",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-vp-2",
+      "en": "Keep medications in your personal item.",
+      "spokenText": "Keep medications in your personal item.",
+      "practiceKind": "vocab",
+      "vocabWord": "personal item",
+      "vocabWordSpoken": "personal item",
+      "vocabShortGloss": {
+        "ja": "身の回り品",
+        "ne": "व्यक्तिगत झोला",
+        "zh": "随身小包",
+        "ko": "개인 휴대품"
+      },
+      "vocabMeaningEn": "a backpack, purse, or laptop tote that slides under the seat in front of you",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "personal item",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Airport & Cabin Words",
+        "ja": "空港・機内単語",
+        "ne": "एयरपोर्ट शब्द",
+        "zh": "机场与客舱词",
+        "ko": "공항·기내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: personal item",
+        "ja": "重要単語：personal item",
+        "ne": "मुख्य शब्द: personal item",
+        "zh": "核心词汇：personal item",
+        "ko": "핵심 단어: personal item"
+      },
+      "meaning": {
+        "en": "a backpack, purse, or laptop tote that slides under the seat in front of you",
+        "ja": "前の座席の下に収まるリュックやトートバッグなどの身の回り品",
+        "ne": "अगाडिको सिटमुनि छिराउन मिल्ने ब्याकप्याक वा सानो झोला",
+        "zh": "可放在前排座椅下方的双肩包、电脑包或手提袋",
+        "ko": "앞 좌석 아래에 들어가는 백팩이나 토트백 같은 개인 휴대품"
+      },
+      "scene": "airport-hotel",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-vp-3",
+      "en": "Is there a fee for my first checked bag?",
+      "spokenText": "Is there a fee for my first checked bag?",
+      "practiceKind": "vocab",
+      "vocabWord": "checked bag",
+      "vocabWordSpoken": "checked bag",
+      "vocabShortGloss": {
+        "ja": "預け荷物",
+        "ne": "चेक-इन झोला",
+        "zh": "托运行李",
+        "ko": "위탁 수하물"
+      },
+      "vocabMeaningEn": "a larger suitcase dropped off at check-in to ride in the cargo hold",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "checked bag",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Airport & Cabin Words",
+        "ja": "空港・機内単語",
+        "ne": "एयरपोर्ट शब्द",
+        "zh": "机场与客舱词",
+        "ko": "공항·기내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: checked bag",
+        "ja": "重要単語：checked bag",
+        "ne": "मुख्य शब्द: checked bag",
+        "zh": "核心词汇：checked bag",
+        "ko": "핵심 단어: checked bag"
+      },
+      "meaning": {
+        "en": "a larger suitcase dropped off at check-in to ride in the cargo hold",
+        "ja": "カウンターで預けて貨物室に積んでもらう大きめのスーツケース",
+        "ne": "काउन्टरमा बुझाएर जहाजको तल कार्गोमा पठाइने ठूलो सुटकेस",
+        "zh": "在柜台办理托运、放进飞机货舱的大型行李箱",
+        "ko": "카운터에서 부쳐 화물칸으로 보내는 큰 위탁 수하물"
+      },
+      "scene": "airport-hotel",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-vp-4",
+      "en": "Have your ID and boarding pass ready at security.",
+      "spokenText": "Have your ID and boarding pass ready at security.",
+      "practiceKind": "vocab",
+      "vocabWord": "boarding pass",
+      "vocabWordSpoken": "boarding pass",
+      "vocabShortGloss": {
+        "ja": "搭乗券",
+        "ne": "बोर्डिङ पास",
+        "zh": "登机牌",
+        "ko": "탑승권"
+      },
+      "vocabMeaningEn": "the paper or phone pass with your gate, seat, and barcode for boarding",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "boarding pass",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Airport & Cabin Words",
+        "ja": "空港・機内単語",
+        "ne": "एयरपोर्ट शब्द",
+        "zh": "机场与客舱词",
+        "ko": "공항·기내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: boarding pass",
+        "ja": "重要単語：boarding pass",
+        "ne": "मुख्य शब्द: boarding pass",
+        "zh": "核心词汇：boarding pass",
+        "ko": "핵심 단어: boarding pass"
+      },
+      "meaning": {
+        "en": "the paper or phone pass with your gate, seat, and barcode for boarding",
+        "ja": "ゲート番号・座席・バーコードが書かれた紙またはスマホの搭乗券",
+        "ne": "गेट, सिट र बारकोड देखिने कागजी वा मोबाइल टिकट",
+        "zh": "印有登机口、座位号和二维码的纸质或电子登机牌",
+        "ko": "게이트, 좌석 번호, 바코드가 적힌 종이 또는 모바일 탑승권"
+      },
+      "scene": "airport-hotel",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-vp-5",
+      "en": "They just called Boarding Group 5.",
+      "spokenText": "They just called Boarding Group 5.",
+      "practiceKind": "vocab",
+      "vocabWord": "boarding group",
+      "vocabWordSpoken": "boarding group",
+      "vocabShortGloss": {
+        "ja": "搭乗グループ",
+        "ne": "बोर्डिङ ग्रुप",
+        "zh": "登机分组",
+        "ko": "탑승 그룹"
+      },
+      "vocabMeaningEn": "the zone number or letter announced in order when your section boards",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "Boarding Group",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Airport & Cabin Words",
+        "ja": "空港・機内単語",
+        "ne": "एयरपोर्ट शब्द",
+        "zh": "机场与客舱词",
+        "ko": "공항·기내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: boarding group",
+        "ja": "重要単語：boarding group",
+        "ne": "मुख्य शब्द: boarding group",
+        "zh": "核心词汇：boarding group",
+        "ko": "핵심 단어: boarding group"
+      },
+      "meaning": {
+        "en": "the zone number or letter announced in order when your section boards",
+        "ja": "機内へ案内される順番を示すグループ番号やアルファベット",
+        "ne": "जहाज चढ्ने पालो बोलाइने जोन नम्बर वा अक्षर",
+        "zh": "登机口按顺序广播叫号登机的组别编号或字母",
+        "ko": "순서대로 비행기에 탈 때 호명되는 구역 번호나 알파벳"
+      },
+      "scene": "airport-hotel",
+      "seed": 68,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-vp-6",
+      "en": "Our flight leaves from Gate B8 in twenty minutes.",
+      "spokenText": "Our flight leaves from Gate B8 in twenty minutes.",
+      "practiceKind": "vocab",
+      "vocabWord": "gate",
+      "vocabWordSpoken": "gate",
+      "vocabShortGloss": {
+        "ja": "搭乗口",
+        "ne": "बोर्डिङ गेट",
+        "zh": "登机口",
+        "ko": "탑승구·게이트"
+      },
+      "vocabMeaningEn": "the numbered waiting area and doorway where passengers board the plane",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "Gate",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Airport & Cabin Words",
+        "ja": "空港・機内単語",
+        "ne": "एयरपोर्ट शब्द",
+        "zh": "机场与客舱词",
+        "ko": "공항·기내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: gate",
+        "ja": "重要単語：gate",
+        "ne": "मुख्य शब्द: gate",
+        "zh": "核心词汇：gate",
+        "ko": "핵심 단어: gate"
+      },
+      "meaning": {
+        "en": "the numbered waiting area and doorway where passengers board the plane",
+        "ja": "飛行機に乗り込む番号付きの待合エリア・搭乗口",
+        "ne": "जहाज चढ्न पर्खिने र भित्र पस्ने नम्बर राखिएको ढोका",
+        "zh": "乘客候机并扫码登机的编号通道口",
+        "ko": "비행기를 타기 위해 기다리고 탑승하는 번호가 붙은 탑승구"
+      },
+      "scene": "airport-hotel",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-vp-7",
+      "en": "With TSA PreCheck, you don't need to take your shoes off.",
+      "spokenText": "With TSA PreCheck, you don't need to take your shoes off.",
+      "practiceKind": "vocab",
+      "vocabWord": "TSA PreCheck",
+      "vocabWordSpoken": "T S A PreCheck",
+      "vocabShortGloss": {
+        "ja": "優先保安検査",
+        "ne": "छिटो सुरक्षा लाइन",
+        "zh": "TSA快速安检",
+        "ko": "TSA 사전승인"
+      },
+      "vocabMeaningEn": "a fast airport security lane where shoes, light jackets, and laptops usually stay on",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "TSA PreCheck",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Airport & Cabin Words",
+        "ja": "空港・機内単語",
+        "ne": "एयरपोर्ट शब्द",
+        "zh": "机场与客舱词",
+        "ko": "공항·기내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: TSA PreCheck",
+        "ja": "重要単語：TSA PreCheck",
+        "ne": "मुख्य शब्द: TSA PreCheck",
+        "zh": "核心词汇：TSA PreCheck",
+        "ko": "핵심 단어: TSA PreCheck"
+      },
+      "meaning": {
+        "en": "a fast airport security lane where shoes, light jackets, and laptops usually stay on",
+        "ja": "靴や上着、ノートPCを出さずに通れる空港の優先保安検査プログラム",
+        "ne": "जुत्ता र ल्यापटप नझिकी छिटो सुरक्षा जाँच पार गर्ने विशेष लाइन",
+        "zh": "通常无需脱鞋或取出电脑的机场快速安检通道项目",
+        "ko": "신발이나 노트북을 꺼내지 않고 빠르게 통과하는 우선 보안검색 제도"
+      },
+      "scene": "airport-hotel",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-vp-8",
+      "en": "Check the liquid limit before packing full-size lotion.",
+      "spokenText": "Check the liquid limit before packing full-size lotion.",
+      "practiceKind": "vocab",
+      "vocabWord": "liquid limit",
+      "vocabWordSpoken": "liquid limit",
+      "vocabShortGloss": {
+        "ja": "液体物制限",
+        "ne": "झोल सामान सीमा",
+        "zh": "液体携带限制",
+        "ko": "액체류 반입 제한"
+      },
+      "vocabMeaningEn": "the 3.4 oz (100 mL) per-container rule for liquids and gels in carry-on bags",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "liquid limit",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Airport & Cabin Words",
+        "ja": "空港・機内単語",
+        "ne": "एयरपोर्ट शब्द",
+        "zh": "机场与客舱词",
+        "ko": "공항·기내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: liquid limit",
+        "ja": "重要単語：liquid limit",
+        "ne": "मुख्य शब्द: liquid limit",
+        "zh": "核心词汇：liquid limit",
+        "ko": "핵심 단어: liquid limit"
+      },
+      "meaning": {
+        "en": "the 3.4 oz (100 mL) per-container rule for liquids and gels in carry-on bags",
+        "ja": "機内持ち込み手荷物における液体・ジェル類（100mL / 3.4オンス以下）の制限",
+        "ne": "क्यारी-अन झोलामा १०० एमएल वा ३.४ औंससम्म मात्र झोल लैजान पाउने नियम",
+        "zh": "随身行李携带液体和凝胶每瓶不超过 100 毫升（3.4 盎司）的规定",
+        "ko": "기내 반입 수하물 속 액체·젤류 용기당 100mL(3.4온스) 이하 제한"
+      },
+      "scene": "airport-hotel",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-vp-9",
+      "en": "Is there room in the overhead bin above Row 14?",
+      "spokenText": "Is there room in the overhead bin above Row 14?",
+      "practiceKind": "vocab",
+      "vocabWord": "overhead bin",
+      "vocabWordSpoken": "overhead bin",
+      "vocabShortGloss": {
+        "ja": "頭上の収納棚",
+        "ne": "माथिको बिन",
+        "zh": "头顶行李架",
+        "ko": "머리 위 선반"
+      },
+      "vocabMeaningEn": "the latching storage compartment above passenger seats for carry-on bags",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "overhead bin",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Airport & Cabin Words",
+        "ja": "空港・機内単語",
+        "ne": "एयरपोर्ट शब्द",
+        "zh": "机场与客舱词",
+        "ko": "공항·기내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: overhead bin",
+        "ja": "重要単語：overhead bin",
+        "ne": "मुख्य शब्द: overhead bin",
+        "zh": "核心词汇：overhead bin",
+        "ko": "핵심 단어: overhead bin"
+      },
+      "meaning": {
+        "en": "the latching storage compartment above passenger seats for carry-on bags",
+        "ja": "座席の頭上にある機内持ち込み荷物用の収納棚",
+        "ne": "सिटमाथि क्यारी-अन झोला राख्न बनाइएको ढक्कन भएको खण्ड",
+        "zh": "客舱座椅上方存放登机行李的带门行李架",
+        "ko": "좌석 바로 위쪽에 기내 수하물을 넣는 수납 선반"
+      },
+      "scene": "airport-hotel",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-vp-10",
+      "en": "Do you prefer an aisle or window seat?",
+      "spokenText": "Do you prefer an aisle or window seat?",
+      "practiceKind": "vocab",
+      "vocabWord": "aisle",
+      "vocabWordSpoken": "aisle",
+      "vocabShortGloss": {
+        "ja": "通路側",
+        "ne": "छेउको सिट",
+        "zh": "过道座",
+        "ko": "통로석"
+      },
+      "vocabMeaningEn": "the walkway edge seat on a plane where you can step out easily",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "aisle",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Airport & Cabin Words",
+        "ja": "空港・機内単語",
+        "ne": "एयरपोर्ट शब्द",
+        "zh": "机场与客舱词",
+        "ko": "공항·기내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: aisle",
+        "ja": "重要単語：aisle",
+        "ne": "मुख्य शब्द: aisle",
+        "zh": "核心词汇：aisle",
+        "ko": "핵심 단어: aisle"
+      },
+      "meaning": {
+        "en": "the walkway edge seat on a plane where you can step out easily",
+        "ja": "通路に面していて席を立ちやすい飛行機内の通路側の座席",
+        "ne": "जहाजमा हिँड्ने बाटो छेउको सिट जहाँबाट सजिलै उठ्न मिल्छ",
+        "zh": "飞机上靠走道、方便起身走动的座位",
+        "ko": "비행기에서 통로 쪽에 있어 편하게 일어날 수 있는 좌석"
+      },
+      "scene": "airport-hotel",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-vp-11",
+      "en": "Please put your tray table up for landing.",
+      "spokenText": "Please put your tray table up for landing.",
+      "practiceKind": "vocab",
+      "vocabWord": "tray table",
+      "vocabWordSpoken": "tray table",
+      "vocabShortGloss": {
+        "ja": "座席テーブル",
+        "ne": "फोल्डिङ टेबल",
+        "zh": "小桌板",
+        "ko": "좌석 테이블"
+      },
+      "vocabMeaningEn": "the fold-down table mounted on the back of the seat in front of you",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "tray table",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Airport & Cabin Words",
+        "ja": "空港・機内単語",
+        "ne": "एयरपोर्ट शब्द",
+        "zh": "机场与客舱词",
+        "ko": "공항·기내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: tray table",
+        "ja": "重要単語：tray table",
+        "ne": "मुख्य शब्द: tray table",
+        "zh": "核心词汇：tray table",
+        "ko": "핵심 단어: tray table"
+      },
+      "meaning": {
+        "en": "the fold-down table mounted on the back of the seat in front of you",
+        "ja": "前の座席の背面に収納されている折りたたみ式のテーブル",
+        "ne": "अगाडिको सिटको पछाडि पट्याएर राखिएको सानो टेबल",
+        "zh": "安装在前面座椅靠背上的可折叠小桌板",
+        "ko": "앞 좌석 등받이에 접혀 있는 기내용 간이 테이블"
+      },
+      "scene": "airport-hotel",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-p-1",
+      "en": "Hi! Checking in for the flight to Chicago - here's my ID.",
+      "spokenText": "Hi! Checking in for the flight to Chicago, here's my I D.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it! Go ahead and set your suitcase right on the scale.",
+        "spokenText": "Got it! Go ahead and set your suitcase right on the scale."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "Checking in & declaring your checked bag vs. personal item - Naming what you're checking vs. keeping as a personal item keeps bag drop fast and clear.",
+        "ja": "カウンターでチェックインし、預け荷物と手荷物を伝える（預ける荷物と身の回り品（personal item）として持ち込む荷物を最初に一言添えると、手続きがスムーズです。）",
+        "ne": "काउन्टरमा चेक-इन गरी बुझाउने र आफैँ राख्ने झोला बताउँदा (कुन झोला चेक-इन गर्ने र कुन आफैँ राख्ने सुरुमै स्पष्ट पार्दा काउन्टरको काम छिटो सकिन्छ।)",
+        "zh": "在柜台办理值机并说明托运与随身背包（一开始就说明哪个箱子托运、哪个包随身携带，值机托运最顺畅。）",
+        "ko": "체크인하며 위탁 수하물과 개인 휴대품 구분해 말하기 (처음에 부칠 가방과 개인 휴대품(personal item)을 구분해 말해 주면 수속이 훨씬 빨라요.)"
+      },
+      "meaning": {
+        "en": "Checking in & declaring your checked bag vs. personal item",
+        "ja": "こんにちは！シカゴ行きの便にチェックインお願いします。身分証はこちらです。",
+        "ne": "नमस्ते! शिकागो जाने फ्लाइटको चेक-इन गर्न आएको - मेरो आईडी यहाँ छ।",
+        "zh": "您好！办理去芝加哥航班的值机，这是我的证件。",
+        "ko": "안녕하세요! 시카고행 항공편 체크인하려고요. 신분증 여기 있습니다."
+      },
+      "scene": "airport-hotel",
+      "seed": 75,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l64-p-2",
+      "en": "Just checking this one suitcase, and keeping my backpack as my personal item.",
+      "spokenText": "Just checking this one suitcase, and keeping my backpack as my personal item.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it! Go ahead and set your suitcase right on the scale.",
+        "spokenText": "Got it! Go ahead and set your suitcase right on the scale."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "Checking in & declaring your checked bag vs. personal item - Naming what you're checking vs. keeping as a personal item keeps bag drop fast and clear.",
+        "ja": "カウンターでチェックインし、預け荷物と手荷物を伝える（預ける荷物と身の回り品（personal item）として持ち込む荷物を最初に一言添えると、手続きがスムーズです。）",
+        "ne": "काउन्टरमा चेक-इन गरी बुझाउने र आफैँ राख्ने झोला बताउँदा (कुन झोला चेक-इन गर्ने र कुन आफैँ राख्ने सुरुमै स्पष्ट पार्दा काउन्टरको काम छिटो सकिन्छ।)",
+        "zh": "在柜台办理值机并说明托运与随身背包（一开始就说明哪个箱子托运、哪个包随身携带，值机托运最顺畅。）",
+        "ko": "체크인하며 위탁 수하물과 개인 휴대품 구분해 말하기 (처음에 부칠 가방과 개인 휴대품(personal item)을 구분해 말해 주면 수속이 훨씬 빨라요.)"
+      },
+      "meaning": {
+        "en": "Checking in & declaring your checked bag vs. personal item",
+        "ja": "このスーツケース1つだけ預けて、リュックは身の回り品として機内に持ち込みます。",
+        "ne": "यो एउटा सुटकेस मात्र चेक-इन गर्ने, अनि ब्याकप्याक व्यक्तिगत झोलाका रूपमा आफैँसँग राख्छु।",
+        "zh": "只托运这一个行李箱，双肩包作为个人物品我自己随身背着。",
+        "ko": "이 캐리어 하나만 부치고, 백팩은 개인 휴대품으로 제가 들고 탈게요."
+      },
+      "scene": "airport-hotel",
+      "seed": 76,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l64-r-1a",
+      "en": "Got it! Go ahead and set your suitcase right on the scale.",
+      "spokenText": "Got it! Go ahead and set your suitcase right on the scale.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Checking in for the flight to Chicago - here's my ID.\" (Naming what you're checking vs. keeping as a personal item keeps bag drop fast and clear.)",
+        "ja": "「Hi! Checking in for the flight to Chicago - here's my ID.」と言われたときの返事（預ける荷物と身の回り品（personal item）として持ち込む荷物を最初に一言添えると、手続きがスムーズです。）",
+        "ne": "\"Hi! Checking in for the flight to Chicago - here's my ID.\" भन्दा फर्काउने जवाफ (कुन झोला चेक-इन गर्ने र कुन आफैँ राख्ने सुरुमै स्पष्ट पार्दा काउन्टरको काम छिटो सकिन्छ।)",
+        "zh": "当对方说“Hi! Checking in for the flight to Chicago - here's my ID.”时的回应（一开始就说明哪个箱子托运、哪个包随身携带，值机托运最顺畅。）",
+        "ko": "\"Hi! Checking in for the flight to Chicago - here's my ID.\"라고 말을 걸어왔을 때의 대답 (처음에 부칠 가방과 개인 휴대품(personal item)을 구분해 말해 주면 수속이 훨씬 빨라요.)"
+      },
+      "meaning": {
+        "en": "Checking in & declaring your checked bag vs. personal item",
+        "ja": "かしこまりました！そのスーツケースを量りの上に乗せてください。",
+        "ne": "बुझेँ! सुटकेस यता तौलने मेसिनमाथि राख्नुस् त।",
+        "zh": "好的！请把您的行李箱放到秤上吧。",
+        "ko": "알겠습니다! 캐리어를 저울 위에 올려 주세요."
+      },
+      "scene": "airport-hotel",
+      "seed": 77,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l64-p-3",
+      "en": "Is my bag checked all the way through to my final destination?",
+      "spokenText": "Is my bag checked all the way through to my final destination?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "All the way through! Here's your boarding pass - Boarding Group 3 at Gate B8.",
+        "spokenText": "All the way through! Here's your boarding pass, Boarding Group three at Gate B eight."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "Confirming your checked bag goes to your final destination - Whenever you have a connecting flight, confirm whether your checked bag goes all the way through or needs to be claimed at customs.",
+        "ja": "乗り継ぎ便で預け荷物が最終目的地まで届くか確認する（乗り継ぎ便があるときは、預け荷物が最終目的地までスルーで運ばれるか必ず確認しましょう。）",
+        "ne": "झोला सिधै अन्तिम गन्तव्यसम्मै पुग्छ कि भनेर पक्का गर्दा (बीचमा कनेक्टिङ फ्लाइट छ भने झोला सिधै अन्तिम ठाउँमा पुग्छ कि बीचमा झिक्नुपर्छ सोध्न नछुटाउनुस्।)",
+        "zh": "确认托运行李是否直挂到最终目的地（凡是有中转航班，一定要确认托运行李是否直挂到最终目的地。）",
+        "ko": "위탁 수하물이 최종 목적지까지 바로 연결되는지 확인하기 (경유편이 있을 때는 위탁 수하물이 최종 목적지까지 바로 연결되는지 꼭 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Confirming your checked bag goes to your final destination",
+        "ja": "荷物は最終目的地までそのまま運ばれますか？",
+        "ne": "मेरो झोला सिधै अन्तिम गन्तव्यसम्मै जान्छ नि?",
+        "zh": "我的行李是直挂到最终目的地吗？",
+        "ko": "제 짐은 최종 목적지까지 바로 연결되나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 78,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l64-r-1",
+      "en": "All the way through! Here's your boarding pass - Boarding Group 3 at Gate B8.",
+      "spokenText": "All the way through! Here's your boarding pass, Boarding Group three at Gate B eight.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "When someone says \"Is my bag checked all the way through to my final destination?\" (Whenever you have a connecting flight, confirm whether your checked bag goes all the way through or needs to be claimed at customs.)",
+        "ja": "「Is my bag checked all the way through to my final destination?」と言われたときの返事（乗り継ぎ便があるときは、預け荷物が最終目的地までスルーで運ばれるか必ず確認しましょう。）",
+        "ne": "\"Is my bag checked all the way through to my final destination?\" भन्दा फर्काउने जवाफ (बीचमा कनेक्टिङ फ्लाइट छ भने झोला सिधै अन्तिम ठाउँमा पुग्छ कि बीचमा झिक्नुपर्छ सोध्न नछुटाउनुस्।)",
+        "zh": "当对方说“Is my bag checked all the way through to my final destination?”时的回应（凡是有中转航班，一定要确认托运行李是否直挂到最终目的地。）",
+        "ko": "\"Is my bag checked all the way through to my final destination?\"라고 말을 걸어왔을 때의 대답 (경유편이 있을 때는 위탁 수하물이 최종 목적지까지 바로 연결되는지 꼭 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Confirming your checked bag goes to your final destination",
+        "ja": "最終目的地まで直行しますよ！搭乗券をどうぞ。B8ゲートで搭乗グループ3番です。",
+        "ne": "सिधै पुग्छ! तपाईंको बोर्डिङ पास लिनुस् - गेट B8 मा बोर्डिङ ग्रुप ३ हो।",
+        "zh": "直挂到底！这是您的登机牌 - 在 B8 登机口，第 3 登机分组。",
+        "ko": "최종 목적지까지 바로 연결돼요! 탑승권 여기 있고, B8 게이트 탑승 그룹 3번입니다."
+      },
+      "scene": "airport-hotel",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-p-4",
+      "en": "Your checked bag's slightly over 50 pounds - want to shift a couple things?",
+      "spokenText": "Your checked bag's slightly over fifty pounds, want to shift a couple things?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Let me move my jacket into my backpack real quick.",
+        "spokenText": "Let me move my jacket into my backpack real quick."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "Shifting weight when a checked bag is slightly over 50 pounds - Moving one heavy jacket or pair of shoes into your personal item avoids a $100 overweight fee in seconds.",
+        "ja": "預け荷物が50ポンドを少し超えたときに手荷物へ中身を移す（上着や靴を1つ身の回り品に移すだけで、高額な重量超過料金をすぐ回避できます。）",
+        "ne": "चेक-इन झोला ५० पाउन्डभन्दा अलि बढी हुँदा तौल मिलाउने (ज्याकेट वा जुत्ता ब्याकप्याकमा सार्दा महँगो अतिरिक्त शुल्क तिर्नु पर्दैन।)",
+        "zh": "托运行李略超 50 磅时当场腾出一两件重物（把一件厚外套或鞋子挪进随身包，几秒钟就能省下上百美元超重费。）",
+        "ko": "위탁 수하물이 50파운드를 살짝 넘었을 때 짐 덜어 내기 (외투나 신발 하나만 개인 휴대품으로 옮기면 비싼 무게 초과 요금을 바로 아낄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Shifting weight when a checked bag is slightly over 50 pounds",
+        "ja": "お荷物が50ポンドを少し超えていますね。いくつか中身を移されますか？",
+        "ne": "तपाईंको झोला ५० पाउन्डभन्दा थोरै बढी छ - केही सामान सार्नुहुन्छ कि?",
+        "zh": "您的托运行李稍微超过50磅了 - 要腾几样东西出来吗？",
+        "ko": "위탁 수하물이 50파운드를 살짝 넘었네요. 짐을 조금 옮기시겠어요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-r-2",
+      "en": "Let me move my jacket into my backpack real quick.",
+      "spokenText": "Let me move my jacket into my backpack real quick.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "When someone says \"Your checked bag's slightly over 50 pounds - want to shift a couple things?\" (Moving one heavy jacket or pair of shoes into your personal item avoids a $100 overweight fee in seconds.)",
+        "ja": "「Your checked bag's slightly over 50 pounds - want to shift a couple things?」と言われたときの返事（上着や靴を1つ身の回り品に移すだけで、高額な重量超過料金をすぐ回避できます。）",
+        "ne": "\"Your checked bag's slightly over 50 pounds - want to shift a couple things?\" भन्दा फर्काउने जवाफ (ज्याकेट वा जुत्ता ब्याकप्याकमा सार्दा महँगो अतिरिक्त शुल्क तिर्नु पर्दैन।)",
+        "zh": "当对方说“Your checked bag's slightly over 50 pounds - want to shift a couple things?”时的回应（把一件厚外套或鞋子挪进随身包，几秒钟就能省下上百美元超重费。）",
+        "ko": "\"Your checked bag's slightly over 50 pounds - want to shift a couple things?\"라고 말을 걸어왔을 때의 대답 (외투나 신발 하나만 개인 휴대품으로 옮기면 비싼 무게 초과 요금을 바로 아낄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Shifting weight when a checked bag is slightly over 50 pounds",
+        "ja": "今すぐ上着をリュックのほうへ移しますね。",
+        "ne": "पर्खनुस् है, म मेरो ज्याकेट झट्ट ब्याकप्याकमा सारिहाल्छु।",
+        "zh": "让我赶紧把外套挪到双肩包里去。",
+        "ko": "잠깐만요, 외투를 제 백팩으로 얼른 옮길게요."
+      },
+      "scene": "airport-hotel",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-r-3",
+      "en": "Thanks for catching that - let me pull my shoes out.",
+      "spokenText": "Thanks for catching that, let me pull my shoes out.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "When someone says \"Your checked bag's slightly over 50 pounds - want to shift a couple things?\" (Moving one heavy jacket or pair of shoes into your personal item avoids a $100 overweight fee in seconds.)",
+        "ja": "「Your checked bag's slightly over 50 pounds - want to shift a couple things?」と言われたときの返事（上着や靴を1つ身の回り品に移すだけで、高額な重量超過料金をすぐ回避できます。）",
+        "ne": "\"Your checked bag's slightly over 50 pounds - want to shift a couple things?\" भन्दा फर्काउने जवाफ (ज्याकेट वा जुत्ता ब्याकप्याकमा सार्दा महँगो अतिरिक्त शुल्क तिर्नु पर्दैन।)",
+        "zh": "当对方说“Your checked bag's slightly over 50 pounds - want to shift a couple things?”时的回应（把一件厚外套或鞋子挪进随身包，几秒钟就能省下上百美元超重费。）",
+        "ko": "\"Your checked bag's slightly over 50 pounds - want to shift a couple things?\"라고 말을 걸어왔을 때의 대답 (외투나 신발 하나만 개인 휴대품으로 옮기면 비싼 무게 초과 요금을 바로 아낄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Shifting weight when a checked bag is slightly over 50 pounds",
+        "ja": "教えてくださってありがとうございます。靴だけ出しますね。",
+        "ne": "भनिदिनुभएकोमा धन्यवाद - म जुत्ता बाहिर निकाल्छु।",
+        "zh": "多谢提醒 - 我把鞋拿出来装随身包。",
+        "ko": "알려 주셔서 감사해요. 신발만 얼른 뺄게요."
+      },
+      "scene": "airport-hotel",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-p-5",
+      "en": "Do shoes stay on, or come off?",
+      "spokenText": "Do shoes stay on, or come off?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Shoes stay on in TSA PreCheck - laptops and liquids stay packed too.",
+        "spokenText": "Shoes stay on in T S A PreCheck, laptops and liquids stay packed too."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line - Scanner equipment varies by airport and lane; a 3-second check prevents bin reruns.",
+        "ja": "保安検査の列で靴・液体物・優先レーン（TSA PreCheck）のルールを確かめる（空港やレーンによってスキャナーが違うため、3秒で確認すればトレイの再検査を防げます。）",
+        "ne": "TSA सुरक्षा लाइनमा जुत्ता, झोल र PreCheck नियम सोध्दा (एयरपोर्टपिच्छे मेसिन फरक हुने हुँदा तीन सेकेन्ड सोध्दा सामान दोहोर्‍याएर जाँच्नुपर्दैन।)",
+        "zh": "在TSA安检队里确认脱鞋、液体和快速通道规则（不同机场和通道的安检仪要求不同，花三秒问一句能避免箱包被退回重过。）",
+        "ko": "보안검색 줄에서 신발, 액체류 및 TSA PreCheck 규정 확인하기 (공항과 줄마다 검색 장비가 달라서 3초만 물어보면 바구니 재검사를 피할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line",
+        "ja": "靴は履いたままですか、それとも脱ぎますか？",
+        "ne": "जुत्ता लगाइराख्ने हो कि खोल्नुपर्छ?",
+        "zh": "鞋子是穿着就行，还是要脱掉？",
+        "ko": "신발은 신고 지나가나요, 아니면 벗어야 하나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-p-6",
+      "en": "Should I take my liquids bag out?",
+      "spokenText": "Should I take my liquids bag out?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Shoes stay on in TSA PreCheck - laptops and liquids stay packed too.",
+        "spokenText": "Shoes stay on in T S A PreCheck, laptops and liquids stay packed too."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line - Scanner equipment varies by airport and lane; a 3-second check prevents bin reruns.",
+        "ja": "保安検査の列で靴・液体物・優先レーン（TSA PreCheck）のルールを確かめる（空港やレーンによってスキャナーが違うため、3秒で確認すればトレイの再検査を防げます。）",
+        "ne": "TSA सुरक्षा लाइनमा जुत्ता, झोल र PreCheck नियम सोध्दा (एयरपोर्टपिच्छे मेसिन फरक हुने हुँदा तीन सेकेन्ड सोध्दा सामान दोहोर्‍याएर जाँच्नुपर्दैन।)",
+        "zh": "在TSA安检队里确认脱鞋、液体和快速通道规则（不同机场和通道的安检仪要求不同，花三秒问一句能避免箱包被退回重过。）",
+        "ko": "보안검색 줄에서 신발, 액체류 및 TSA PreCheck 규정 확인하기 (공항과 줄마다 검색 장비가 달라서 3초만 물어보면 바구니 재검사를 피할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line",
+        "ja": "液体物の袋は外に出した方がいいですか？",
+        "ne": "झोल सामान राखेको पाउच बाहिर निकाल्नुपर्छ?",
+        "zh": "装液体的袋子需要拿出来吗？",
+        "ko": "액체류 지퍼백은 밖으로 꺼내야 하나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-r-4",
+      "en": "Shoes stay on in TSA PreCheck - laptops and liquids stay packed too.",
+      "spokenText": "Shoes stay on in T S A PreCheck, laptops and liquids stay packed too.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do shoes stay on, or come off?\" (Scanner equipment varies by airport and lane; a 3-second check prevents bin reruns.)",
+        "ja": "「Do shoes stay on, or come off?」と言われたときの返事（空港やレーンによってスキャナーが違うため、3秒で確認すればトレイの再検査を防げます。）",
+        "ne": "\"Do shoes stay on, or come off?\" भन्दा फर्काउने जवाफ (एयरपोर्टपिच्छे मेसिन फरक हुने हुँदा तीन सेकेन्ड सोध्दा सामान दोहोर्‍याएर जाँच्नुपर्दैन।)",
+        "zh": "当对方说“Do shoes stay on, or come off?”时的回应（不同机场和通道的安检仪要求不同，花三秒问一句能避免箱包被退回重过。）",
+        "ko": "\"Do shoes stay on, or come off?\"라고 말을 걸어왔을 때의 대답 (공항과 줄마다 검색 장비가 달라서 3초만 물어보면 바구니 재검사를 피할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line",
+        "ja": "TSA PreCheckのレーンは靴を履いたままでOK、ノートPCや液体もしまったままで大丈夫です。",
+        "ne": "TSA PreCheck मा जुत्ता लगाइराख्दा हुन्छ - ल्यापटप र झोल पनि झोलामै राख्नुस्।",
+        "zh": "TSA PreCheck 通道不用脱鞋 - 电脑和液体也不用拿出来。",
+        "ko": "TSA PreCheck 줄에서는 신발을 신은 채로, 노트북과 액체류도 가방 안에 두시면 돼요."
+      },
+      "scene": "airport-hotel",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-r-5",
+      "en": "Standard lane: shoes off, and watch the 3.4 oz liquid limit.",
+      "spokenText": "Standard lane: shoes off, and watch the three point four ounce liquid limit.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do shoes stay on, or come off?\" (Scanner equipment varies by airport and lane; a 3-second check prevents bin reruns.)",
+        "ja": "「Do shoes stay on, or come off?」と言われたときの返事（空港やレーンによってスキャナーが違うため、3秒で確認すればトレイの再検査を防げます。）",
+        "ne": "\"Do shoes stay on, or come off?\" भन्दा फर्काउने जवाफ (एयरपोर्टपिच्छे मेसिन फरक हुने हुँदा तीन सेकेन्ड सोध्दा सामान दोहोर्‍याएर जाँच्नुपर्दैन।)",
+        "zh": "当对方说“Do shoes stay on, or come off?”时的回应（不同机场和通道的安检仪要求不同，花三秒问一句能避免箱包被退回重过。）",
+        "ko": "\"Do shoes stay on, or come off?\"라고 말을 걸어왔을 때의 대답 (공항과 줄마다 검색 장비가 달라서 3초만 물어보면 바구니 재검사를 피할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line",
+        "ja": "通常レーンは靴を脱いで、3.4オンス（100mL）の液体物制限に気をつけてね。",
+        "ne": "सामान्य लाइनमा जुत्ता खोल्नुस्, अनि ३.४ औंस झोल सामान सीमा ध्यान दिनुस्।",
+        "zh": "普通通道请脱鞋，注意单瓶液体不要超过 3.4 盎司限制。",
+        "ko": "일반 검색대에서는 신발을 벗으셔야 하고, 3.4온스 액체류 제한을 지켜 주세요."
+      },
+      "scene": "airport-hotel",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-p-7",
+      "en": "Overhead bins are full, so we'll need to gate-check roller bags for free.",
+      "spokenText": "Overhead bins are full, so we'll need to gate check roller bags for free.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Let me grab my laptop before we gate-check my carry-on.",
+        "spokenText": "Let me grab my laptop before we gate check my carry on."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "Grabbing essentials before a free gate-check - Laptops, medications, and lithium batteries must always stay inside the cabin with you.",
+        "ja": "搭乗口で機内持ち込みバッグを無料預けにする前にパソコンを出す（ノートPC・常備薬・モバイルバッテリー（リチウム電池）は貨物室に入れられないため、必ず手元に出しましょう。）",
+        "ne": "गेट-चेकमा झोला बुझाउनुअघि ल्यापटप र ब्याट्री झिक्दा (ल्यापटप, औषधि र पावरब्यांक जस्ता सामान सधैँ आफूसँगै जहाजभित्र लैजानुपर्छ।)",
+        "zh": "登机口免费托运登机箱前先取出电脑和电池（笔记本电脑、常用药和充电宝不能进货舱，务必先取出来随身带着。）",
+        "ko": "탑승구 무료 위탁 전에 노트북과 배터리 먼저 꺼내기 (노트북, 상비약, 보조배터리는 화물칸에 실을 수 없으니 꼭 먼저 꺼내야 해요.)"
+      },
+      "meaning": {
+        "en": "Grabbing essentials before a free gate-check",
+        "ja": "頭上の棚が満杯のため、キャスター付きバッグは搭乗口で無料でお預かりします。",
+        "ne": "माथिको बिन भरिसक्यो - पाङ्ग्रा भएका झोलाहरू गेटमै नि:शुल्क चेक गर्नुपर्ने हुन्छ।",
+        "zh": "头顶行李架满了，带轮登机箱需要在登机口免费办理托运。",
+        "ko": "기내 선반이 다 차서 바퀴 달린 캐리어는 탑승구에서 무료로 위탁 처리해야 합니다."
+      },
+      "scene": "airport-hotel",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-r-6",
+      "en": "Let me grab my laptop before we gate-check my carry-on.",
+      "spokenText": "Let me grab my laptop before we gate check my carry on.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "When someone says \"Overhead bins are full, so we'll need to gate-check roller bags for free.\" (Laptops, medications, and lithium batteries must always stay inside the cabin with you.)",
+        "ja": "「Overhead bins are full, so we'll need to gate-check roller bags for free.」と言われたときの返事（ノートPC・常備薬・モバイルバッテリー（リチウム電池）は貨物室に入れられないため、必ず手元に出しましょう。）",
+        "ne": "\"Overhead bins are full, so we'll need to gate-check roller bags for free.\" भन्दा फर्काउने जवाफ (ल्यापटप, औषधि र पावरब्यांक जस्ता सामान सधैँ आफूसँगै जहाजभित्र लैजानुपर्छ।)",
+        "zh": "当对方说“Overhead bins are full, so we'll need to gate-check roller bags for free.”时的回应（笔记本电脑、常用药和充电宝不能进货舱，务必先取出来随身带着。）",
+        "ko": "\"Overhead bins are full, so we'll need to gate-check roller bags for free.\"라고 말을 걸어왔을 때의 대답 (노트북, 상비약, 보조배터리는 화물칸에 실을 수 없으니 꼭 먼저 꺼내야 해요.)"
+      },
+      "meaning": {
+        "en": "Grabbing essentials before a free gate-check",
+        "ja": "機内持ち込みバッグをゲート預けにする前に、パソコンだけ出させてください。",
+        "ne": "मेरो क्यारी-अन गेट-चेक गर्नुअघि ल्यापटप मात्र झिक्न दिनुस् है।",
+        "zh": "把登机箱交由登机口托运之前，请让我先把笔记本电脑拿出来。",
+        "ko": "기내용 캐리어를 게이트 체크하기 전에 노트북만 먼저 꺼낼게요."
+      },
+      "scene": "airport-hotel",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-r-7",
+      "en": "No problem - let me take my medications and power bank out first.",
+      "spokenText": "No problem, let me take my medications and power bank out first.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Check-In & TSA",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
+        "ko": "체크인과 보안검색"
+      },
+      "contextCue": {
+        "en": "When someone says \"Overhead bins are full, so we'll need to gate-check roller bags for free.\" (Laptops, medications, and lithium batteries must always stay inside the cabin with you.)",
+        "ja": "「Overhead bins are full, so we'll need to gate-check roller bags for free.」と言われたときの返事（ノートPC・常備薬・モバイルバッテリー（リチウム電池）は貨物室に入れられないため、必ず手元に出しましょう。）",
+        "ne": "\"Overhead bins are full, so we'll need to gate-check roller bags for free.\" भन्दा फर्काउने जवाफ (ल्यापटप, औषधि र पावरब्यांक जस्ता सामान सधैँ आफूसँगै जहाजभित्र लैजानुपर्छ।)",
+        "zh": "当对方说“Overhead bins are full, so we'll need to gate-check roller bags for free.”时的回应（笔记本电脑、常用药和充电宝不能进货舱，务必先取出来随身带着。）",
+        "ko": "\"Overhead bins are full, so we'll need to gate-check roller bags for free.\"라고 말을 걸어왔을 때의 대답 (노트북, 상비약, 보조배터리는 화물칸에 실을 수 없으니 꼭 먼저 꺼내야 해요.)"
+      },
+      "meaning": {
+        "en": "Grabbing essentials before a free gate-check",
+        "ja": "わかりました。先に常備薬とモバイルバッテリーを出しますね。",
+        "ne": "केही छैन - पहिले औषधि र पावरब्यांक बाहिर झिकिहाल्छु।",
+        "zh": "没问题 - 我先把常用药和充电宝拿出来。",
+        "ko": "괜찮아요, 먼저 상비약이랑 보조배터리만 꺼낼게요."
+      },
+      "scene": "airport-hotel",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-p-8",
+      "en": "Mind if I slide my backpack in next to yours?",
+      "spokenText": "Mind if I slide my backpack in next to yours?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Go right ahead, plenty of room!",
+        "spokenText": "Go right ahead, plenty of room!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "Finding & sharing overhead bin space onboard - Polite teamwork before cramming bags next to someone's coat or suitcase.",
+        "ja": "機内で頭上の収納棚の空きを探したり、譲り合って荷物を入れたりする（他の人の上着やバッグに押し込む前に一言断ると、お互い気持ちよく使えます。）",
+        "ne": "जहाजभित्र माथिको बिनमा ठाउँ खोज्दा र मिलेर झोला राख्दा (अरूको कोट वा झोला नमाडिने गरी एक वचन सोधेर राख्दा राम्रो देखिन्छ।)",
+        "zh": "在机舱寻找或礼貌共用头顶行李架空间（别硬塞压到别人的衣服，先客气问一声更显礼貌。）",
+        "ko": "기내 머리 위 선반 빈자리 찾고 양해 구해 짐 넣기 (다른 승객의 외투나 가방을 구기지 않도록 먼저 가볍게 양해를 구하세요.)"
+      },
+      "meaning": {
+        "en": "Finding & sharing overhead bin space onboard",
+        "ja": "お隣のスペースに私のリュックを滑り込ませてもいいですか？",
+        "ne": "तपाईंको झोलाको छेउमा मेरो ब्याकप्याक राख्दा फरक पर्दैन नि?",
+        "zh": "介意我把双肩包塞在你的包旁边吗？",
+        "ko": "가방 옆에 제 백팩 좀 같이 넣어도 괜찮을까요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 90,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l64-p-9",
+      "en": "Is there any bin space a few rows back?",
+      "spokenText": "Is there any bin space a few rows back?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Go right ahead, plenty of room!",
+        "spokenText": "Go right ahead, plenty of room!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "Finding & sharing overhead bin space onboard - Polite teamwork before cramming bags next to someone's coat or suitcase.",
+        "ja": "機内で頭上の収納棚の空きを探したり、譲り合って荷物を入れたりする（他の人の上着やバッグに押し込む前に一言断ると、お互い気持ちよく使えます。）",
+        "ne": "जहाजभित्र माथिको बिनमा ठाउँ खोज्दा र मिलेर झोला राख्दा (अरूको कोट वा झोला नमाडिने गरी एक वचन सोधेर राख्दा राम्रो देखिन्छ।)",
+        "zh": "在机舱寻找或礼貌共用头顶行李架空间（别硬塞压到别人的衣服，先客气问一声更显礼貌。）",
+        "ko": "기내 머리 위 선반 빈자리 찾고 양해 구해 짐 넣기 (다른 승객의 외투나 가방을 구기지 않도록 먼저 가볍게 양해를 구하세요.)"
+      },
+      "meaning": {
+        "en": "Finding & sharing overhead bin space onboard",
+        "ja": "少し後ろの列に、頭上の棚の空きはありますか？",
+        "ne": "अलि पछाडिका सिटतिर माथि बिनमा ठाउँ खाली छ कि?",
+        "zh": "往后几排的行李架还有空位吗？",
+        "ko": "몇 줄 뒤쪽 선반에는 빈자리가 좀 있나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 91,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l64-r-8",
+      "en": "Go right ahead, plenty of room!",
+      "spokenText": "Go right ahead, plenty of room!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "When someone says \"Mind if I slide my backpack in next to yours?\" (Polite teamwork before cramming bags next to someone's coat or suitcase.)",
+        "ja": "「Mind if I slide my backpack in next to yours?」と言われたときの返事（他の人の上着やバッグに押し込む前に一言断ると、お互い気持ちよく使えます。）",
+        "ne": "\"Mind if I slide my backpack in next to yours?\" भन्दा फर्काउने जवाफ (अरूको कोट वा झोला नमाडिने गरी एक वचन सोधेर राख्दा राम्रो देखिन्छ।)",
+        "zh": "当对方说“Mind if I slide my backpack in next to yours?”时的回应（别硬塞压到别人的衣服，先客气问一声更显礼貌。）",
+        "ko": "\"Mind if I slide my backpack in next to yours?\"라고 말을 걸어왔을 때의 대답 (다른 승객의 외투나 가방을 구기지 않도록 먼저 가볍게 양해를 구하세요.)"
+      },
+      "meaning": {
+        "en": "Finding & sharing overhead bin space onboard",
+        "ja": "どうぞどうぞ、まだ十分スペースがありますよ！",
+        "ne": "राख्नुस् न, अझै प्रशस्त ठाउँ छ!",
+        "zh": "尽管放，空间还宽敞着呢！",
+        "ko": "얼마든지요, 자리 넉넉해요!"
+      },
+      "scene": "airport-hotel",
+      "seed": 92,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l64-r-9",
+      "en": "Try Row 18 - there's open space in that overhead bin.",
+      "spokenText": "Try Row eighteen, there's open space in that overhead bin.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "When someone says \"Mind if I slide my backpack in next to yours?\" (Polite teamwork before cramming bags next to someone's coat or suitcase.)",
+        "ja": "「Mind if I slide my backpack in next to yours?」と言われたときの返事（他の人の上着やバッグに押し込む前に一言断ると、お互い気持ちよく使えます。）",
+        "ne": "\"Mind if I slide my backpack in next to yours?\" भन्दा फर्काउने जवाफ (अरूको कोट वा झोला नमाडिने गरी एक वचन सोधेर राख्दा राम्रो देखिन्छ।)",
+        "zh": "当对方说“Mind if I slide my backpack in next to yours?”时的回应（别硬塞压到别人的衣服，先客气问一声更显礼貌。）",
+        "ko": "\"Mind if I slide my backpack in next to yours?\"라고 말을 걸어왔을 때의 대답 (다른 승객의 외투나 가방을 구기지 않도록 먼저 가볍게 양해를 구하세요.)"
+      },
+      "meaning": {
+        "en": "Finding & sharing overhead bin space onboard",
+        "ja": "18列目の上なら棚が空いていますよ。",
+        "ne": "लाइन १८ माथि हेर्नुस् - त्यहाँको ओभरहेड बिन खाली छ।",
+        "zh": "看看18排那儿 - 那个头顶行李架还有空位。",
+        "ko": "18열 쪽 한번 보세요, 그 위 선반에 빈 공간이 있어요."
+      },
+      "scene": "airport-hotel",
+      "seed": 93,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l64-p-10",
+      "en": "Excuse me, I think I'm in the window seat.",
+      "spokenText": "Excuse me, I think I'm in the window seat.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Oh yeah, let me hop up so you can get in!",
+        "spokenText": "Oh yeah, let me hop up so you can get in!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "Letting a rowmate step into their seat - Saying \"let me hop up\" shows you're happy to move so they don't have to squeeze past awkwardly.",
+        "ja": "窓側や真ん中の席の人が入れるよう気持ちよく立ち上がる（\"let me hop up\"（すぐ立ちますね）と明るく声をかけると、相手も気兼ねなく席に入れます。）",
+        "ne": "सहयात्रीलाई भित्रको सिटमा पस्न सहजै बाटो दिँदा (\"let me hop up\" भन्दा सहयात्रीलाई असजिलो नमानी भित्र पस्न सजिलो हुन्छ।)",
+        "zh": "热情起身让同排邻座走进里面的座位（说一句“let me hop up（我站起来让您进去）”，能让对方不用尴尬地硬挤进去。）",
+        "ko": "옆 승객이 안쪽 좌석으로 들어갈 수 있게 비켜 주기 (\"let me hop up\"이라고 밝게 말하며 일어나 주면 상대가 미안해하지 않고 편하게 들어갈 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Letting a rowmate step into their seat",
+        "ja": "すみません、私たぶんその窓側の席なんです。",
+        "ne": "माफ गर्नुस्, मेरो सिट झ्यालपट्टिको हो जस्तो छ।",
+        "zh": "不好意思，我好像是靠窗的座位。",
+        "ko": "실례지만 제가 창가 자리인 것 같은데요."
+      },
+      "scene": "airport-hotel",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-r-10",
+      "en": "Oh yeah, let me hop up so you can get in!",
+      "spokenText": "Oh yeah, let me hop up so you can get in!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, I think I'm in the window seat.\" (Saying \"let me hop up\" shows you're happy to move so they don't have to squeeze past awkwardly.)",
+        "ja": "「Excuse me, I think I'm in the window seat.」と言われたときの返事（\"let me hop up\"（すぐ立ちますね）と明るく声をかけると、相手も気兼ねなく席に入れます。）",
+        "ne": "\"Excuse me, I think I'm in the window seat.\" भन्दा फर्काउने जवाफ (\"let me hop up\" भन्दा सहयात्रीलाई असजिलो नमानी भित्र पस्न सजिलो हुन्छ।)",
+        "zh": "当对方说“Excuse me, I think I'm in the window seat.”时的回应（说一句“let me hop up（我站起来让您进去）”，能让对方不用尴尬地硬挤进去。）",
+        "ko": "\"Excuse me, I think I'm in the window seat.\"라고 말을 걸어왔을 때의 대답 (\"let me hop up\"이라고 밝게 말하며 일어나 주면 상대가 미안해하지 않고 편하게 들어갈 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Letting a rowmate step into their seat",
+        "ja": "あ、はい！どうぞ入れるように今立ちますね！",
+        "ne": "ए हजुर, भित्र पस्न सजिलो होस् भनेर म उठिदिन्छु है!",
+        "zh": "噢好呀，我这就站起来让您进去！",
+        "ko": "아, 네! 들어가실 수 있게 제가 얼른 일어날게요!"
+      },
+      "scene": "airport-hotel",
+      "seed": 95,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-p-11",
+      "en": "Hey, would you trade for my middle seat?",
+      "spokenText": "Hey, would you trade for my middle seat?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sorry, I actually paid for the aisle so I can stretch my legs.",
+        "spokenText": "Sorry, I actually paid for the aisle so I can stretch my legs."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "Declining an unfair seat swap kindly - Mentioning you paid for the aisle or window sets a friendly, indisputable boundary when someone offers a middle seat.",
+        "ja": "真ん中席との交換を角を立てずにやんわり断る（追加料金を払って指定した席だと穏やかに伝えれば、真ん中席との交換を角を立てずに断れます。）",
+        "ne": "असमान सिट साट्ने प्रस्ताव नम्रतापूर्वक अस्वीकार गर्दा (पैसा तिरेरै रोजेको सिट हो भन्दा बीचको सिट साट्ने प्रस्ताव विनम्र भई टार्न सजिलो हुन्छ।)",
+        "zh": "礼貌婉拒用靠窗或过道换中间座（说明自己是花钱选的过道或靠窗位，既礼貌又能干脆拒绝对方用中间座来换。）",
+        "ko": "불리한 가운데 좌석 교환 요청 정중히 거절하기 (추가 요금을 내고 지정한 자리라고 부드럽게 말하면 얼굴 붉히지 않고 깔끔히 선을 그을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Declining an unfair seat swap kindly",
+        "ja": "あの、もしよければ私の真ん中の席と替えてもらえたりしますか？",
+        "ne": "सुन्नुस् त, मेरो बीचको सिटसँग साट्न मिल्छ कि?",
+        "zh": "对了，你愿意跟我换一下中间座吗？",
+        "ko": "저기, 혹시 제 가운데 좌석이랑 바꿔 주실 수 있나요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 96,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-r-11",
+      "en": "Sorry, I actually paid for the aisle so I can stretch my legs.",
+      "spokenText": "Sorry, I actually paid for the aisle so I can stretch my legs.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, would you trade for my middle seat?\" (Mentioning you paid for the aisle or window sets a friendly, indisputable boundary when someone offers a middle seat.)",
+        "ja": "「Hey, would you trade for my middle seat?」と言われたときの返事（追加料金を払って指定した席だと穏やかに伝えれば、真ん中席との交換を角を立てずに断れます。）",
+        "ne": "\"Hey, would you trade for my middle seat?\" भन्दा फर्काउने जवाफ (पैसा तिरेरै रोजेको सिट हो भन्दा बीचको सिट साट्ने प्रस्ताव विनम्र भई टार्न सजिलो हुन्छ।)",
+        "zh": "当对方说“Hey, would you trade for my middle seat?”时的回应（说明自己是花钱选的过道或靠窗位，既礼貌又能干脆拒绝对方用中间座来换。）",
+        "ko": "\"Hey, would you trade for my middle seat?\"라고 말을 걸어왔을 때의 대답 (추가 요금을 내고 지정한 자리라고 부드럽게 말하면 얼굴 붉히지 않고 깔끔히 선을 그을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Declining an unfair seat swap kindly",
+        "ja": "すみません、足を伸ばせるように追加料金を払って通路側を取ったんです。",
+        "ne": "माफ गर्नुस् है, खुट्टा तन्काउन सजिलो होस् भनेर पैसा तिरेरै छेउको सिट लिएको हुँ।",
+        "zh": "不好意思啊，我是专门花钱选了过道位好伸开腿的。",
+        "ko": "죄송해요, 다리 좀 펴고 가려고 일부러 돈 더 내고 통로석을 지정했거든요."
+      },
+      "scene": "airport-hotel",
+      "seed": 97,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-p-12",
+      "en": "No pressure at all - would you swap for 16C aisle?",
+      "spokenText": "No pressure at all, would you swap for sixteen C aisle?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Oh sure, aisle for aisle works great!",
+        "spokenText": "Oh sure, aisle for aisle works great!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "Offering a fair like-for-like seat swap - Only offer an equal or better seat (aisle for aisle, window for window), and always add \"no pressure at all.\"",
+        "ja": "同条件の座席と交換してもらえるかプレッシャーをかけずに尋ねる（通路側同士・窓側同士など同等以上の席を提示し、\"no pressure at all\"（無理にとは言いませんが）を添えるのがマナーです。）",
+        "ne": "बराबरीको सिट साट्न कर नगरी सोध्दा (उस्तै वा अझ राम्रो सिट मात्र अफर गर्नुस् र \"no pressure at all\" भनी थप्नुस्।)",
+        "zh": "毫无压力地提出同等条件的换座请求（只提议同等或更好的座位（过道换过道、靠窗换靠窗），并加上“no pressure at all”。）",
+        "ko": "부담 없이 동등한 조건의 좌석 교환 제안하기 (통로석 대 통로석처럼 동등하거나 더 나은 좌석만 제안하고 \"no pressure at all\"을 덧붙여 주세요.)"
+      },
+      "meaning": {
+        "en": "Offering a fair like-for-like seat swap",
+        "ja": "全然無理のない範囲で、16Cの通路側と替わっていただくことはできますか？",
+        "ne": "कुनै कर छैन है - १६सी को छेउको सिटसँग साट्न मिल्छ कि?",
+        "zh": "完全别有压力 - 请问您愿意换到 16C 的过道座吗？",
+        "ko": "전혀 부담 갖지 마시고요, 혹시 16C 통로석이랑 바꿔 주실 수 있을까요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-r-12",
+      "en": "Oh sure, aisle for aisle works great!",
+      "spokenText": "Oh sure, aisle for aisle works great!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "When someone says \"No pressure at all - would you swap for 16C aisle?\" (Only offer an equal or better seat (aisle for aisle, window for window), and always add \"no pressure at all.\")",
+        "ja": "「No pressure at all - would you swap for 16C aisle?」と言われたときの返事（通路側同士・窓側同士など同等以上の席を提示し、\"no pressure at all\"（無理にとは言いませんが）を添えるのがマナーです。）",
+        "ne": "\"No pressure at all - would you swap for 16C aisle?\" भन्दा फर्काउने जवाफ (उस्तै वा अझ राम्रो सिट मात्र अफर गर्नुस् र \"no pressure at all\" भनी थप्नुस्।)",
+        "zh": "当对方说“No pressure at all - would you swap for 16C aisle?”时的回应（只提议同等或更好的座位（过道换过道、靠窗换靠窗），并加上“no pressure at all”。）",
+        "ko": "\"No pressure at all - would you swap for 16C aisle?\"라고 말을 걸어왔을 때의 대답 (통로석 대 통로석처럼 동등하거나 더 나은 좌석만 제안하고 \"no pressure at all\"을 덧붙여 주세요.)"
+      },
+      "meaning": {
+        "en": "Offering a fair like-for-like seat swap",
+        "ja": "あ、いいですよ、同じ通路側同士なら全然構いません！",
+        "ne": "ए हुन्छ, छेउको सिटसँग त साटिहाल्छु नि!",
+        "zh": "噢没问题，过道换过道完全可以！",
+        "ko": "아 네, 같은 통로석이면 얼마든지 좋아요!"
+      },
+      "scene": "airport-hotel",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-r-13",
+      "en": "Sorry, I'm actually sitting with family here.",
+      "spokenText": "Sorry, I'm actually sitting with family here.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "When someone says \"No pressure at all - would you swap for 16C aisle?\" (Only offer an equal or better seat (aisle for aisle, window for window), and always add \"no pressure at all.\")",
+        "ja": "「No pressure at all - would you swap for 16C aisle?」と言われたときの返事（通路側同士・窓側同士など同等以上の席を提示し、\"no pressure at all\"（無理にとは言いませんが）を添えるのがマナーです。）",
+        "ne": "\"No pressure at all - would you swap for 16C aisle?\" भन्दा फर्काउने जवाफ (उस्तै वा अझ राम्रो सिट मात्र अफर गर्नुस् र \"no pressure at all\" भनी थप्नुस्।)",
+        "zh": "当对方说“No pressure at all - would you swap for 16C aisle?”时的回应（只提议同等或更好的座位（过道换过道、靠窗换靠窗），并加上“no pressure at all”。）",
+        "ko": "\"No pressure at all - would you swap for 16C aisle?\"라고 말을 걸어왔을 때의 대답 (통로석 대 통로석처럼 동등하거나 더 나은 좌석만 제안하고 \"no pressure at all\"을 덧붙여 주세요.)"
+      },
+      "meaning": {
+        "en": "Offering a fair like-for-like seat swap",
+        "ja": "すみません、実はここ家族と隣同士で座っていて。",
+        "ne": "माफ गर्नुहोला, म यहाँ परिवारसँग बसेको छु।",
+        "zh": "不好意思啊，我这排其实是和家人一起坐的。",
+        "ko": "죄송해요, 제가 여기 가족과 같이 앉아 있어서요."
+      },
+      "scene": "airport-hotel",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-p-13",
+      "en": "Could I just do a sparkling water, no ice?",
+      "spokenText": "Could I just do a sparkling water, no ice?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure thing! Watch your tray table.",
+        "spokenText": "Sure thing! Watch your tray table."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "Ordering from the drink cart onboard - \"Could I just do...\" is the go-to polite phrasing when the cart pauses at your row; add \"no ice\" if you prefer it straight.",
+        "ja": "機内のドリンクサービスで飲み物を注文する（ドリンクカートが来たら \"Could I just do...\" が自然な頼み方です。氷なしなら \"no ice\" を添えましょう。）",
+        "ne": "उडानको बीचमा ड्रिङ्क कार्टबाट पेय मगाउँदा (ड्रिङ्क कार्ट आउँदा \"Could I just do...\" भनी मगाउनु सहज हुन्छ; आइस नचाहिने भए \"no ice\" थप्नुहोस्।)",
+        "zh": "在机舱向推车乘务员点饮料（饮料车停在旁边时用“Could I just do...”点单最自然，不要冰直接加“no ice”。）",
+        "ko": "기내 음료 카트에서 마실 것 주문하기 (음료 카트가 오면 \"Could I just do...\"로 가볍게 주문하고 얼음을 빼려면 \"no ice\"를 붙이면 돼요.)"
+      },
+      "meaning": {
+        "en": "Ordering from the drink cart onboard",
+        "ja": "炭酸水を氷なしでいただけますか？",
+        "ne": "मलाई बिनाआइसको स्पार्कलिंग वाटर मात्र दिन मिल्छ?",
+        "zh": "能给我一杯气泡水吗，不要冰？",
+        "ko": "탄산수 얼음 빼고 한 잔 주시겠어요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-r-14",
+      "en": "Sure thing! Watch your tray table.",
+      "spokenText": "Sure thing! Watch your tray table.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could I just do a sparkling water, no ice?\" (\"Could I just do...\" is the go-to polite phrasing when the cart pauses at your row; add \"no ice\" if you prefer it straight.)",
+        "ja": "「Could I just do a sparkling water, no ice?」と言われたときの返事（ドリンクカートが来たら \"Could I just do...\" が自然な頼み方です。氷なしなら \"no ice\" を添えましょう。）",
+        "ne": "\"Could I just do a sparkling water, no ice?\" भन्दा फर्काउने जवाफ (ड्रिङ्क कार्ट आउँदा \"Could I just do...\" भनी मगाउनु सहज हुन्छ; आइस नचाहिने भए \"no ice\" थप्नुहोस्।)",
+        "zh": "当对方说“Could I just do a sparkling water, no ice?”时的回应（饮料车停在旁边时用“Could I just do...”点单最自然，不要冰直接加“no ice”。）",
+        "ko": "\"Could I just do a sparkling water, no ice?\"라고 말을 걸어왔을 때의 대답 (음료 카트가 오면 \"Could I just do...\"로 가볍게 주문하고 얼음을 빼려면 \"no ice\"를 붙이면 돼요.)"
+      },
+      "meaning": {
+        "en": "Ordering from the drink cart onboard",
+        "ja": "かしこまりました！テーブルにお気をつけくださいね。",
+        "ne": "भइहाल्छ! तपाईंको ट्रे टेबलमा ध्यान दिनुहोला।",
+        "zh": "好的！小心别碰到小桌板。",
+        "ko": "네, 드릴게요! 앞 테이블 조심하세요."
+      },
+      "scene": "airport-hotel",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-p-14",
+      "en": "So sorry to bug you - could I squeeze out to use the restroom?",
+      "spokenText": "So sorry to bug you, could I squeeze out to use the restroom?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course, let me fold my tray table up and hop out.",
+        "spokenText": "Of course, let me fold my tray table up and hop out."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "Squeezing past a rowmate to use the restroom - \"Could I squeeze out...\" signals a quick trip to the aisle while giving your neighbor a second to fold their tray table.",
+        "ja": "フライト中にお手洗いに立つため隣の人に通してもらう（\"Could I squeeze out...\" と声をかけると、相手もテーブルをたたんで立つ準備をしやすくなります。）",
+        "ne": "शौचालय जान सहयात्रीसँग बाटो माग्दा (\"Could I squeeze out...\" भन्दा छेउको सहयात्रीले ट्रे टेबल पट्याएर बाटो छोड्न सजिलो मान्छन्।)",
+        "zh": "飞行途中请邻座让路去洗手间（先说“Could I squeeze out...”，能给邻座留出收起小桌板起身的时间。）",
+        "ko": "기내에서 화장실 가려고 옆 승객에게 비켜 달라고 하기 (\"Could I squeeze out...\"라고 양해를 구하면 옆 사람이 테이블을 접고 일어설 여유를 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Squeezing past a rowmate to use the restroom",
+        "ja": "お休み中すみません、お手洗いに行きたいので少し通していただけますか？",
+        "ne": "डिस्टर्ब गरेकोमा माफ पाऊँ है - शौचालय जान एकछिन बाहिर निस्कन मिल्छ?",
+        "zh": "真不好意思打扰你，能让我出去上个洗手间吗？",
+        "ko": "번거롭게 해 드려 정말 죄송한데, 화장실 좀 다녀오게 잠깐 나가도 될까요?"
+      },
+      "scene": "airport-hotel",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l64-r-15",
+      "en": "Of course, let me fold my tray table up and hop out.",
+      "spokenText": "Of course, let me fold my tray table up and hop out.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Onboard Etiquette",
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
+      },
+      "contextCue": {
+        "en": "When someone says \"So sorry to bug you - could I squeeze out to use the restroom?\" (\"Could I squeeze out...\" signals a quick trip to the aisle while giving your neighbor a second to fold their tray table.)",
+        "ja": "「So sorry to bug you - could I squeeze out to use the restroom?」と言われたときの返事（\"Could I squeeze out...\" と声をかけると、相手もテーブルをたたんで立つ準備をしやすくなります。）",
+        "ne": "\"So sorry to bug you - could I squeeze out to use the restroom?\" भन्दा फर्काउने जवाफ (\"Could I squeeze out...\" भन्दा छेउको सहयात्रीले ट्रे टेबल पट्याएर बाटो छोड्न सजिलो मान्छन्।)",
+        "zh": "当对方说“So sorry to bug you - could I squeeze out to use the restroom?”时的回应（先说“Could I squeeze out...”，能给邻座留出收起小桌板起身的时间。）",
+        "ko": "\"So sorry to bug you - could I squeeze out to use the restroom?\"라고 말을 걸어왔을 때의 대답 (\"Could I squeeze out...\"라고 양해를 구하면 옆 사람이 테이블을 접고 일어설 여유를 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Squeezing past a rowmate to use the restroom",
+        "ja": "もちろんですよ、テーブルをたたんで外に出ますね。",
+        "ne": "अवश्य, म मेरो ट्रे टेबल पट्याएर बाहिर निस्कन्छु।",
+        "zh": "当然可以，我把小桌板收起来出去让你过。",
+        "ko": "물론이죠, 제 테이블 접고 바로 비켜 드릴게요."
+      },
+      "scene": "airport-hotel",
+      "seed": 104,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l64-q1",
+      "prompt": {
+        "en": "At the check-in counter, the agent looks at the scale and says, \"Your bag's slightly over 50 pounds - want to shift a couple things?\" How do you reply to avoid the fee?",
+        "ja": "チェックインカウンターで係員が計量器を見て「50ポンドを少し超えていますね。いくつか移されますか？」と言いました。追加料金を避ける自然な返答はどれですか？",
+        "ne": "चेक-इन काउन्टरमा कर्मचारीले तौल हेरेर \"तपाईंको झोला ५० पाउन्डभन्दा थोरै बढी छ - केही सामान सार्नुहुन्छ कि?\" भने। शुल्क जोगाउन के जवाफ दिनुहुन्छ?",
+        "zh": "在值机柜台，工作人员看了眼秤说：“你的箱子稍微超过50磅了，要腾两样东西出来吗？”怎么回答能顺畅免掉超重费？",
+        "ko": "체크인 카운터 직원이 저울을 보며 \"가방이 50파운드를 살짝 넘었는데 짐을 조금 옮기시겠어요?\"라고 묻습니다. 추가 요금을 피하는 자연스러운 대답은 무엇일까요?"
+      },
+      "options": [
+        "Your scale is wrong, check it anyway for free.",
+        "I will abandon my entire suitcase right here.",
+        "Yeah, let me move my jacket into my backpack real quick.",
+        "Fifty-two pounds is close enough to forty."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Quickly shifting one heavy item into your carry-on or backpack brings the suitcase under 50 pounds in seconds.",
+        "ja": "重めの服や小物を手持ちのリュックにさっと移せば、数秒で50ポンド以内に収められます。",
+        "ne": "एउटा गह्रौँ कपडा वा सामान तुरुन्तै ब्याकप्याकमा सार्दा केही सेकेन्डमै ५० पाउन्डभित्र पर्छ।",
+        "zh": "快速把一件重衣物挪进随身双肩包，几秒钟就能降到50磅以内。",
+        "ko": "재킷 같은 무게 나가는 물건 하나만 백팩으로 얼른 옮기면 몇 초 만에 50파운드 아래로 맞출 수 있어요."
+      }
+    },
+    {
+      "id": "l64-q2",
+      "prompt": {
+        "en": "At the boarding gate, a crew member tells you, \"Overhead bins are full - we'll need to gate-check roller bags for free.\" Your laptop is inside your roller bag. What do you say?",
+        "ja": "搭乗口で係員に「頭上の棚が満杯のため、キャスター付きバッグは無料でゲート預かりにします」と言われました。中にノートPCが入っているとき、なんと伝えますか？",
+        "ne": "बोर्डिङ गेटमा क्रूले \"माथिको बिन भरियो - पाङ्ग्रा भएको झोला गेटमै नि:शुल्क चेक गर्नुपर्छ\" भने। झोलाभित्र ल्यापटप छ भने के भन्नुहुन्छ?",
+        "zh": "登机口工作人员对你说：“头顶行李架满了，带轮登机箱需要在登机口免费托运。”你的笔记本电脑还在箱子里，怎么说？",
+        "ko": "탑승구 직원이 \"기내 선반이 다 차서 캐리어는 무료로 위탁 처리해야 합니다\"라고 안내합니다. 캐리어 안에 노트북이 들어 있을 때 어떻게 말할까요?"
+      },
+      "options": [
+        "No problem, let me just grab my laptop out first.",
+        "Put my lithium laptop battery in the cargo hold anyway.",
+        "I refuse to board unless someone else removes their bag.",
+        "Throw my laptop away with the luggage tag."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Laptops, power banks, and medications should always come out before a bag goes under the plane.",
+        "ja": "貨室に預ける前にノートPCやモバイルバッテリーを取り出す必要があるため、一言断ってさっと出しましょう。",
+        "ne": "झोला तल कार्गोमा जानुअघि ल्यापटप र पावर बैंक बाहिर झिक्नुपर्ने हुनाले पहिले नै भन्नु एकदम सही हुन्छ।",
+        "zh": "箱子进货舱前必须取出电脑和锂电池，先说一声拿出来既安全又配合工作。",
+        "ko": "화물칸에 실리기 전에 노트북과 보조배터리는 반드시 꺼내야 하므로 양해를 구하고 먼저 챙기면 돼요."
+      }
+    },
+    {
+      "id": "l64-q3",
+      "prompt": {
+        "en": "You're checking a suitcase on a flight with one connection and want to make sure you don't have to pick it up during your layover. What do you ask at the counter?",
+        "ja": "乗り継ぎが1回ある便でスーツケースを預ける際、途中の空港で受け取る必要がないかカウンターで確認したいです。なんと聞きますか？",
+        "ne": "एक ठाउँ ट्रान्जिट भएको उडानमा सुटकेस बुझाउँदा बीचको एयरपोर्टमा झोला झिक्न त पर्दैन नि भनेर काउन्टरमा के सोध्नुहुन्छ?",
+        "zh": "你乘坐需要中转一次的航班办理托运，想确认中途转机时用不用取行李，在柜台怎么问？",
+        "ko": "한 번 경유하는 항공편에서 캐리어를 부치며, 환승 공항에서 짐을 다시 찾을 필요가 없는지 카운터에 확인하고 싶습니다. 어떻게 물어볼까요?"
+      },
+      "options": [
+        "Where do suitcases sleep during layovers?",
+        "Send my luggage to a random airport.",
+        "Do you allow bags on airplanes today?",
+        "Is my bag checked all the way through to my final destination?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"Checked all the way through to my final destination\" is the exact phrase airline staff use for through-checked luggage.",
+        "ja": "「checked all the way through to my final destination（最終目的地までスルーで預け入れされるか）」が空港カウンターでの定番表現です。",
+        "ne": "अन्तिम गन्तव्यसम्मै झोला सिधै पुग्छ कि पुग्दैन बुझ्न \"checked all the way through to my final destination\" भनिन्छ।",
+        "zh": "“checked all the way through to my final destination”就是航司确认行李直挂终点的标准说法。",
+        "ko": "\"checked all the way through to my final destination\"이 수하물 최종 연결 여부를 묻는 정확한 공항 표현이에요."
+      }
+    },
+    {
+      "id": "l64-q4",
+      "prompt": {
+        "en": "A passenger asks if you'll trade your aisle seat for their middle seat two rows back, and you paid extra to sit on the aisle. How do you decline kindly?",
+        "ja": "他の乗客から「あなたの通路側の席と、2列後ろの真ん中の席を替えてくれませんか」と聞かれましたが、あなたは追加料金を払って通路側を指定しています。角を立てずに断る言い方はどれですか？",
+        "ne": "अर्को यात्रुले तपाईंको छेउको सिट (aisle) दुई लाइन पछाडिको बीचको सिटसँग साट्न आग्रह गरे, तर तपाईंले पैसा तिरेर त्यो सिट रोज्नुभएको हो। नम्रतापूर्वक कसरी नकार्नुहुन्छ?",
+        "zh": "有乘客问能不能拿他后两排的中间座换你的过道座，而你是花钱选的过道位。怎么温和拒绝？",
+        "ko": "다른 승객이 두 줄 뒤 가운데 좌석과 당신의 통로석을 바꿔 달라고 요청했지만, 당신은 추가 요금을 내고 통로석을 지정했습니다. 부드럽게 거절하는 말은 무엇일까요?"
+      },
+      "options": [
+        "How dare you offer me a middle seat!",
+        "Sorry, I actually paid for the aisle so I can stretch my legs.",
+        "Pay me two hundred dollars in cash right now.",
+        "Pretend you cannot hear or see them."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Explaining calmly that you paid for the aisle gives a clear, polite boundary that ends the request without tension.",
+        "ja": "追加料金を払って通路側を取ったと穏やかに伝えれば、気まずくならずにすんなり納得してもらえます。",
+        "ne": "आफूले खुट्टा तन्काउन पैसा तिरेरै यो सिट लिएको हो भनेर शान्त स्वरमा भन्दा कुनै तनावबिना कुरा टुंगिन्छ।",
+        "zh": "平和说明自己是专门付费选了过道位，理由充分又礼貌，不会引起尴尬。",
+        "ko": "다리 공간 때문에 유료로 지정한 통로석이라고 차분히 설명하면 어색함 없이 정중하게 거절할 수 있어요."
+      }
+    },
+    {
+      "id": "l64-q5",
+      "prompt": {
+        "en": "You have aisle seat 16C, and your friend is in middle seat 14B next to a solo traveler in aisle seat 14C. Following good cabin etiquette, how do you ask the traveler in 14C to swap?",
+        "ja": "あなたは通路側の16C、友人は14B（真ん中）にいて、その隣の14C（通路側）に1人客が座っています。機内マナーに沿って14Cの人に席交換をお願いするとき、なんと言いますか？",
+        "ne": "तपाईंसँग छेउको 16C सिट छ र साथी 14B (बीचको सिट) मा हुनुहुन्छ। साथीको छेउ 14C (छेउकै सिट) मा बसेका यात्रुलाई शिष्टाचारपूर्वक सिट साट्न कसरी सोध्नुहुन्छ?",
+        "zh": "你的座位是过道16C，朋友坐中间14B，旁边过道14C是一位独行乘客。按照得体的机舱礼仪，你怎么请14C乘客换座？",
+        "ko": "당신은 통로석 16C이고 일행은 14B(가운데)에 앉아 있으며, 옆 통로석 14C에는 혼자 탄 승객이 있습니다. 기내 에티켓에 맞게 14C 승객에게 자리 교환을 부탁하려면 어떻게 말할까요?"
+      },
+      "options": [
+        "Move to 16C right now because we are friends.",
+        "Trade your aisle seat 14C for my friend's middle seat 16E.",
+        "Hey, no pressure at all, would you be open to swapping for 16C so we can sit together?",
+        "You are required by airline policy to let friends sit together."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Offering an equal aisle-for-aisle trade (16C for 14C) with \"no pressure at all\" respects the other passenger completely.",
+        "ja": "同じ通路側同士（16Cと14C）の対等な交換を提示し、**no pressure at all**（無理にとは言いません）を添えるのが気持ちのよいマナーです。",
+        "ne": "उस्तै छेउको सिटसँग छेउको सिट (16C सँग 14C) साट्न प्रस्ताव गर्दै **no pressure at all** भन्नु अर्को यात्रुप्रतिको पूर्ण सम्मान हो।",
+        "zh": "用同等的过道位换过道位（16C换14C），并加上“no pressure at all”，既体面又尊重对方。",
+        "ko": "같은 통로석끼리(16C와 14C) 교환을 제안하면서 \"no pressure at all\"을 덧붙이면 상대방을 배려하는 깔끔한 매너가 돼요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 63,
+    "title": "Gas Pumps, Parking Signs, Flat Tires & Auto Shops",
+    "localizedTitle": {
+      "en": "Gas Pumps, Parking Signs, Flat Tires & Auto Shops",
+      "ja": "ガソリンスタンド・駐車標識・パンクと修理工場",
+      "ne": "पेट्रोल पम्प, पार्किङ बोर्ड, टायर पन्चर र वर्कशप",
+      "zh": "加油站、停车牌、爆胎与修车行",
+      "ko": "주유소·주차 표지판·타이어 펑크와 정비소"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 65,
+    "title": "US Customs (CBP) & Rental Car Counters",
+    "localizedTitle": {
+      "en": "US Customs (CBP) & Rental Car Counters",
+      "ja": "入国審査・税関（CBP）とレンタカーの受付",
+      "ne": "भन्सार जाँच (CBP) र रेन्टल कार काउन्टर",
+      "zh": "入境海关检查（CBP）与租车柜台",
+      "ko": "입국심사·세관(CBP)과 렌터카 카운터"
+    }
+  }
+}

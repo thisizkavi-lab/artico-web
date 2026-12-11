@@ -1,0 +1,3124 @@
+{
+  "lessonNumber": 63,
+  "slug": "gas-pumps-parking-signs-flat-tires-and-auto-shops",
+  "title": "Gas Pumps, Parking Signs, Flat Tires & Auto Shops",
+  "localizedTitle": {
+    "en": "Gas Pumps, Parking Signs, Flat Tires & Auto Shops",
+    "ja": "ガソリンスタンド・駐車標識・パンクと修理工場",
+    "ne": "पेट्रोल पम्प, पार्किङ बोर्ड, टायर पन्चर र वर्कशप",
+    "zh": "加油站、停车牌、爆胎与修车行",
+    "ko": "주유소·주차 표지판·타이어 펑크와 정비소"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "E",
+  "subunitTitle": "Getting Around: Directions, Transit, Rideshares & Cars",
+  "localizedSubunitTitle": {
+    "en": "Getting Around: Directions, Transit, Rideshares & Cars",
+    "ja": "道案内・電車とバス・配車アプリ・車のトラブル",
+    "ne": "बाटो सोध्ने, बस-रेल, राइडसेयर र गाडी मर्मत",
+    "zh": "问路指路、公交地铁、网约车与日常用车",
+    "ko": "길 찾기 · 대중교통 · 우버 · 주유와 차량 관리"
+  },
+  "goal": {
+    "en": "Prepay gas inside when a pump rejects your card, double-check tricky street-parking signs, ask for roadside help, and get clear auto-repair estimates upfront.",
+    "ja": "給油機でカードが弾かれたときに店内で前払いし、紛らわしい駐車標識の確認、バッテリー上がりやパンク時の救援依頼、修理前の見積もり確認ができるようになる。",
+    "ne": "पम्पमा कार्ड नचल्दा भित्र गएर प्रिपेड ग्यास हाल्न, जटिल पार्किङ साइन बुझ्न, बाटोमा गाडी बिग्रिँदा सहयोग माग्न र मर्मतअघि लिखित इस्टिमेट माग्न।",
+    "zh": "在加油机拒卡时进店预付油费、核实复杂的路边停车牌、寻求道路救援，并在修车前提前确认报价。",
+    "ko": "주유기에서 카드가 안 될 때 매장 안에서 선결제하고, 헷갈리는 주차 표지판을 확인하며, 배터리 방전·펑크 구조 요청과 정비 전 견적 확인을 자연스럽게 할 수 있다."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Driving brings small practical curveballs, from gas pumps rejecting out-of-area cards to stacked parking signs and surprise check-engine lights. Knowing exact pump, roadside, and repair-shop phrases saves you from tow trucks and surprise mechanic bills.",
+        "ja": "運転中は、給油機で郵便番号エラーが出てカードが使えなかったり、何枚も重なった駐車標識に迷ったり、急にエンジン警告灯がついたりと、細かなトラブルがつきものです。スタンドのレジ、路上、修理工場で使える定番フレーズを知っておけば、レッカー移動や思わぬ高額請求を防げます。",
+        "ne": "गाडी चलाउँदा सानातिना व्यवहारिक झन्झट आइरहन्छन् - जस्तै बाहिरको कार्ड पम्पले नमान्नु, एकमाथि अर्को राखिएका पार्किङ बोर्डले झुक्क्याउनु वा अचानक चेक-इन्जिन लाइट बल्नु। पम्प, सडक र वर्कशपमा बोलिने सही वाक्यहरू थाहा भए गाडी टोइङ हुनबाट र नसोचेको महँगो बिलबाट जोगिन सकिन्छ।",
+        "zh": "开车出门常会遇到一些实际小状况：加油机刷不了外地或境外卡、路边叠着好几块停车牌让人看花眼，或是发动机故障灯突然亮起。掌握加油站、路边救援和修车行的实用表达，能帮你避开拖车罚单和意外高额账单。",
+        "ko": "운전을 하다 보면 주유기에서 우편번호 오류로 카드가 거절되거나, 여러 겹 붙은 주차 표지판이 헷갈리거나, 갑자기 엔진 경고등이 켜지는 등 크고 작은 변수가 생겨요. 주유소, 도로변, 정비소에서 쓰는 핵심 표현을 알아 두면 견인이나 예상치 못한 수리비 폭탄을 피할 수 있어요."
+      }
+    ],
+    "scene": "directions-map",
+    "sceneFraming": "spot",
+    "seed": 63
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Gas, EV Charging & Auto Repair Words",
+        "ja": "給油・EV充電＆自動車修理ワード",
+        "ne": "इन्धन, ईभी चार्जिङ र मर्मतका शब्द",
+        "zh": "加油、充电与修车词汇",
+        "ko": "주유 · 전기차 충전 · 정비 단어"
+      },
+      "shortTitle": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "lead": {
+        "en": "Scan fuel grades, pump prepay, EV charging, roadside tools, and repair shop terms before pulling into a station or shop.",
+        "ja": "ガソリンスタンドや整備工場に行く前に、レギュラー・前払い・EV充電・パンク・バッテリー上がり・点検の単語を確認しましょう。",
+        "ne": "पम्प वा वर्कशप जानुअघि पेट्रोलको प्रकार, प्रिपेड, ईभी चार्जर, टायर पन्चर, ब्याट्री डाउन र मर्मतका शब्द हेरौँ।",
+        "zh": "进加油站或修车行前，先快速过一遍油品标号、预付、快充、爆胎、搭电和常规保养核心词。",
+        "ko": "주유소나 정비소에 들어가기 전에 휘발유 등급, 선결제, 전기차 충전, 타이어·배터리·정비 용어를 먼저 살펴보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "directions-map",
+      "phraseSceneCaption": {
+        "en": "Key fuel, EV charging, roadside breakdown, and auto shop terms you need behind the wheel.",
+        "ja": "ガソリンスタンド、EV充電、路上トラブル、修理工場でよく使う定番ワードです。",
+        "ne": "पेट्रोल पम्प, ईभी चार्जिङ, बाटोमा गाडी बिग्रिँदा र वर्कशपमा चाहिने मुख्य शब्दहरू।",
+        "zh": "在加油站、充电站、路边抛锚救援和修车行最常用的高频词汇。",
+        "ko": "주유소, 전기차 충전, 도로 위 고장 대처와 정비소에서 꼭 쓰는 핵심 단어예요."
+      },
+      "phraseSeed": 631,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l63-vocab-prep",
+          "title": {
+            "en": "Gas, EV Charging & Auto Repair Words",
+            "ja": "給油・EV充電＆自動車修理ワード",
+            "ne": "इन्धन, ईभी चार्जिङ र मर्मतका शब्द",
+            "zh": "加油、充电与修车词汇",
+            "ko": "주유 · 전기차 충전 · 정비 단어"
+          },
+          "topicSlug": "transit-travel",
+          "groups": [
+            {
+              "id": "l63-vp-g1",
+              "title": {
+                "en": "Gas & EV Stations",
+                "ja": "ガソリンスタンド＆EV充電",
+                "ne": "ग्यास र ईभी स्टेशन",
+                "zh": "加油与充电站",
+                "ko": "주유소 · 전기차 충전소"
+              },
+              "items": [
+                {
+                  "id": "l63-vp-1",
+                  "en": "regular unleaded",
+                  "spokenText": "regular unleaded",
+                  "shortGloss": {
+                    "ja": "レギュラー",
+                    "ne": "साधारण पेट्रोल",
+                    "zh": "普通无铅汽油",
+                    "ko": "일반 무연"
+                  },
+                  "meaning": {
+                    "en": "the standard everyday gasoline grade (87 octane) used by most rental and personal cars",
+                    "ja": "ほとんどの普通車やレンタカーで使う標準グレードのレギュラーガソリン",
+                    "ne": "सामान्य गाडी र रेन्टल कारमा हालिने स्ट्यान्डर्ड पेट्रोल",
+                    "zh": "大多数家用车和租车使用的标准标号无铅汽油",
+                    "ko": "일반 승용차와 렌터카에 가장 흔히 넣는 기본 등급 휘발유"
+                  },
+                  "example": "Just fill it with regular unleaded.",
+                  "exampleSpokenText": "Just fill it with regular unleaded.",
+                  "exampleUnderline": "regular unleaded"
+                },
+                {
+                  "id": "l63-vp-2",
+                  "en": "pump number",
+                  "spokenText": "pump number",
+                  "shortGloss": {
+                    "ja": "給油機番号",
+                    "ne": "पम्प नम्बर",
+                    "zh": "油枪号",
+                    "ko": "주유기 번호"
+                  },
+                  "meaning": {
+                    "en": "the big number above the gas dispenser you are parked beside",
+                    "ja": "車を停めている給油機（ポンプ）の番号",
+                    "ne": "तपाईंको गाडी रोकिएको पेट्रोल मेसिनमा लेखिएको पम्प नम्बर",
+                    "zh": "你停车旁边那台加油机的编号",
+                    "ko": "내 차를 세워 둔 주유기 위에 적힌 번호"
+                  },
+                  "example": "Tell the cashier your pump number when paying inside.",
+                  "exampleSpokenText": "Tell the cashier your pump number when paying inside.",
+                  "exampleUnderline": "pump number"
+                },
+                {
+                  "id": "l63-vp-3",
+                  "en": "prepay",
+                  "spokenText": "prepay",
+                  "shortGloss": {
+                    "ja": "店内前払い",
+                    "ne": "अग्रिम भुक्तानी",
+                    "zh": "进店预付",
+                    "ko": "선결제"
+                  },
+                  "meaning": {
+                    "en": "pay the cashier inside for a set dollar amount before pumping your gas",
+                    "ja": "給油する前に店内のレジで金額を指定して先払いすること",
+                    "ne": "तेल हाल्नुअघि पसलभित्र क्यासियरलाई निश्चित रकम पहिल्यै तिर्नु",
+                    "zh": "加油前先在便利店收银台按金额预付油费",
+                    "ko": "주유하기 전에 매장 카운터에서 금액을 정해 미리 결제하기"
+                  },
+                  "example": "Pump 4 isn't taking my ZIP code, so I'll prepay inside.",
+                  "exampleSpokenText": "Pump 4 isn't taking my ZIP code, so I'll prepay inside.",
+                  "exampleUnderline": "prepay"
+                },
+                {
+                  "id": "l63-vp-4",
+                  "en": "EV charger",
+                  "spokenText": "E V charger",
+                  "shortGloss": {
+                    "ja": "EV充電器",
+                    "ne": "ईभी चार्जर",
+                    "zh": "电动车充电桩",
+                    "ko": "전기차 충전기"
+                  },
+                  "meaning": {
+                    "en": "a plug-in charging station for electric vehicles at lots, garages, or rest stops",
+                    "ja": "駐車場やサービスエリアなどにある電気自動車用の充電設備",
+                    "ne": "पार्किङ र राजमार्गमा बिजुली गाडी चार्ज गर्ने स्टेसन",
+                    "zh": "停车场、车库或高速休息区的电动汽车充电桩",
+                    "ko": "주차장이나 휴게소에 설치된 전기차 충전기"
+                  },
+                  "example": "Is there an open EV charger near the entrance?",
+                  "exampleSpokenText": "Is there an open EV charger near the entrance?",
+                  "exampleUnderline": "EV charger"
+                },
+                {
+                  "id": "l63-vp-5",
+                  "en": "supercharger",
+                  "spokenText": "supercharger",
+                  "shortGloss": {
+                    "ja": "急速充電器",
+                    "ne": "फास्ट चार्जर",
+                    "zh": "超充桩",
+                    "ko": "초고속 충전기"
+                  },
+                  "meaning": {
+                    "en": "a high-speed DC fast charger that tops up an EV battery in 20 to 30 minutes",
+                    "ja": "20〜30分ほどでEVバッテリーを一気に充電できる高速充電器",
+                    "ne": "२०-३० मिनेटमै बिजुली गाडी छिटो चार्ज गर्ने हाई-स्पिड चार्जर",
+                    "zh": "能在二三十分钟内快速补电的高功率直流快充桩",
+                    "ko": "20~30분 만에 전기차 배터리를 빠르게 충전하는 초고속 충전기"
+                  },
+                  "example": "Let's pull over at a supercharger off the highway.",
+                  "exampleSpokenText": "Let's pull over at a supercharger off the highway.",
+                  "exampleUnderline": "supercharger"
+                }
+              ]
+            },
+            {
+              "id": "l63-vp-g2",
+              "title": {
+                "en": "Car Trouble & Auto Shop",
+                "ja": "車のトラブル＆整備工場",
+                "ne": "गाडी बिग्रँदा र वर्कशप",
+                "zh": "车辆故障与修车行",
+                "ko": "차량 고장 · 정비소"
+              },
+              "items": [
+                {
+                  "id": "l63-vp-6",
+                  "en": "flat tire",
+                  "spokenText": "flat tire",
+                  "shortGloss": {
+                    "ja": "パンク",
+                    "ne": "पन्चर टायर",
+                    "zh": "爆胎/漏气",
+                    "ko": "타이어 펑크"
+                  },
+                  "meaning": {
+                    "en": "a car tire that has lost its air from a puncture or leak",
+                    "ja": "釘などを踏んだり空気が抜けたりしてぺちゃんこになったタイヤ",
+                    "ne": "हावा निस्किएर दबिएको वा पन्चर भएको गाडीको टायर",
+                    "zh": "因扎钉或漏气而瘪掉的轮胎",
+                    "ko": "못에 찔리거나 바람이 빠져 주저앉은 타이어"
+                  },
+                  "example": "I pulled onto the shoulder with a flat tire.",
+                  "exampleSpokenText": "I pulled onto the shoulder with a flat tire.",
+                  "exampleUnderline": "flat tire"
+                },
+                {
+                  "id": "l63-vp-7",
+                  "en": "spare",
+                  "spokenText": "spare",
+                  "shortGloss": {
+                    "ja": "スペアタイヤ",
+                    "ne": "जगेडा टायर",
+                    "zh": "备胎",
+                    "ko": "스페어타이어"
+                  },
+                  "meaning": {
+                    "en": "the backup emergency tire stored in your trunk or under the vehicle",
+                    "ja": "パンク時に一時的に履き替えるトランク内の応急用スペアタイヤ",
+                    "ne": "आपत्कालीन अवस्थामा फेर्न डिकीमा राखिएको जगेडा टायर",
+                    "zh": "存放在后备箱或车底的应急备用轮胎",
+                    "ko": "펑크 났을 때 임시로 갈아 끼우는 트렁크 속 비상용 타이어"
+                  },
+                  "example": "Can I drive on the spare until we hit a tire shop?",
+                  "exampleSpokenText": "Can I drive on the spare until we hit a tire shop?",
+                  "exampleUnderline": "spare"
+                },
+                {
+                  "id": "l63-vp-8",
+                  "en": "jumper cables",
+                  "spokenText": "jumper cables",
+                  "shortGloss": {
+                    "ja": "ブースターケーブル",
+                    "ne": "जम्पर केबल",
+                    "zh": "搭电线",
+                    "ko": "점프선"
+                  },
+                  "meaning": {
+                    "en": "heavy clamp wires used to boost a dead car battery from another running car",
+                    "ja": "バッテリーが上がった車を別の車とつないで始動させるケーブル",
+                    "ne": "अर्को गाडीबाट डाउन भएको ब्याट्री स्टार्ट गर्न जोडिने तार",
+                    "zh": "借另一辆车电量启动亏电电瓶的粗夹线",
+                    "ko": "방전된 차량 배터리를 다른 차와 연결해 시동을 거는 케이블"
+                  },
+                  "example": "I keep jumper cables in the trunk.",
+                  "exampleSpokenText": "I keep jumper cables in the trunk.",
+                  "exampleUnderline": "jumper cables"
+                },
+                {
+                  "id": "l63-vp-9",
+                  "en": "battery dead",
+                  "spokenText": "battery dead",
+                  "shortGloss": {
+                    "ja": "バッテリー上がり",
+                    "ne": "ब्याट्री डेड",
+                    "zh": "电瓶没电",
+                    "ko": "배터리 방전"
+                  },
+                  "meaning": {
+                    "en": "when a car battery has no charge left so the engine will not start",
+                    "ja": "ライトの消し忘れなどでバッテリーが放電しエンジンがかからない状態",
+                    "ne": "चार्ज पूरै सकिएर गाडी स्टार्ट नहुने अवस्था",
+                    "zh": "汽车电瓶完全亏电、车子打不着火的状态",
+                    "ko": "배터리가 완전히 방전되어 시동이 걸리지 않는 상태"
+                  },
+                  "example": "Left my headlights on, and now my battery's dead.",
+                  "exampleSpokenText": "Left my headlights on, and now my battery's dead.",
+                  "exampleUnderline": "battery's dead"
+                },
+                {
+                  "id": "l63-vp-10",
+                  "en": "inspection",
+                  "spokenText": "inspection",
+                  "shortGloss": {
+                    "ja": "点検・車検",
+                    "ne": "जाँच/इन्सपेक्सन",
+                    "zh": "安全检查",
+                    "ko": "점검·검사"
+                  },
+                  "meaning": {
+                    "en": "a mechanic's safety or diagnostic check before recommending repairs",
+                    "ja": "修理や車検の前に整備工場で行う安全点検・診断",
+                    "ne": "मर्मत गर्नुअघि मेकानिकले गाडीको अवस्था जाँच्ने प्रक्रिया",
+                    "zh": "维修或年检前技师做的安全与故障检查",
+                    "ko": "수리 전 정비사가 차량 상태를 확인하는 점검·검사"
+                  },
+                  "example": "Could you do a quick brake inspection first?",
+                  "exampleSpokenText": "Could you do a quick brake inspection first?",
+                  "exampleUnderline": "inspection"
+                },
+                {
+                  "id": "l63-vp-11",
+                  "en": "fender",
+                  "spokenText": "fender",
+                  "shortGloss": {
+                    "ja": "フェンダー",
+                    "ne": "फेन्डर/बडी पाता",
+                    "zh": "翼子板",
+                    "ko": "펜더·차체 옆면"
+                  },
+                  "meaning": {
+                    "en": "the outer body panel curving over each wheel well, often dinged in small scrapes",
+                    "ja": "タイヤのすぐ上を覆う車体側面の外板パネル（軽い接触で傷つきやすい部分）",
+                    "ne": "गाडीको चक्कामाथि ढाक्ने बाहिरी पाता (साना ठक्करमा कोतरिने भाग)",
+                    "zh": "车轮上方外侧的车身金属板（轻微刮擦常碰到的位置）",
+                    "ko": "바퀴 위쪽을 감싸는 차량 옆면 외판 패널"
+                  },
+                  "example": "Someone scraped my front fender in the garage.",
+                  "exampleSpokenText": "Someone scraped my front fender in the garage.",
+                  "exampleUnderline": "fender"
+                },
+                {
+                  "id": "l63-vp-12",
+                  "en": "oil change",
+                  "spokenText": "oil change",
+                  "shortGloss": {
+                    "ja": "オイル交換",
+                    "ne": "ओयल चेन्ज",
+                    "zh": "换机油",
+                    "ko": "엔진오일 교환"
+                  },
+                  "meaning": {
+                    "en": "routine maintenance draining old engine oil and replacing the filter",
+                    "ja": "古いエンジンオイルを抜き、新しいオイルとフィルターに交換する定期整備",
+                    "ne": "पुरानो इन्जिन ओयल झिकेर नयाँ ओयल र फिल्टर हाल्ने नियमित मर्मत",
+                    "zh": "放掉旧机油并更换新机油和滤芯的常规保养",
+                    "ko": "오래된 엔진오일과 필터를 새것으로 교체하는 정기 정비"
+                  },
+                  "example": "I just came in for an oil change today.",
+                  "exampleSpokenText": "I just came in for an oil change today.",
+                  "exampleUnderline": "oil change"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Gas Pumps, EV Chargers & Street Parking",
+        "ja": "給油の前払い・EV充電と路上駐車の標識確認",
+        "ne": "पेट्रोल पम्प प्रिपेड, ईभी चार्जर र सडक पार्किङ जाँच",
+        "zh": "加油站预付、EV充电与核实路边停车牌",
+        "ko": "주유소 선결제·전기차 충전 및 노상 주차 확인"
+      },
+      "shortTitle": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "lead": {
+        "en": "Prepay smoothly inside by pump number, check open EV chargers, and decode stacked street-parking signs before walking away.",
+        "ja": "郵便番号エラー時のポンプ番号での店内前払い、EV充電器の空き確認、複雑な駐車標識やレッカー時間帯の確認をこなしましょう。",
+        "ne": "पम्प नम्बर भनी भित्र प्रिपेड तिर्न, ईभी चार्जर सोध्न र पार्किङ बोर्ड पक्का गर्न अभ्यास गरौँ।",
+        "zh": "学会报油枪号进店预付油费、询问空闲充电桩，并在离开前核实多层路边停车牌。",
+        "ko": "주유기 번호로 매장 선결제를 하고, 빈 전기차 충전기를 확인하며, 겹쳐 붙은 주차 표지판을 확인해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "directions-map",
+      "phraseSceneCaption": {
+        "en": "Prepaying inside by pump number when the card reader rejects your ZIP code, then checking curb rules.",
+        "ja": "郵便番号エラーのときに店内でポンプ番号を伝えて前払いし、駐車標識も確認する場面です。",
+        "ne": "पम्पले ZIP कोड नमान्दा पसलभित्र पम्प नम्बर भनी पैसा तिर्ने र बाहिर पार्किङ नियम बुझ्ने क्षण।",
+        "zh": "刷卡器不认邮编时进店按油枪号预付油费，顺便核实路边禁停时段。",
+        "ko": "단말기 우편번호 오류 때 매장 안에서 주유기 번호로 선결제하고 주차 표지판까지 확인하는 장면이에요."
+      },
+      "phraseSeed": 632,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l63-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l63-cl-1",
+              "situation": {
+                "en": "Prepaying inside by pump number when your card fails outside",
+                "ja": "屋外の給油機で郵便番号が通らず、店内でポンプ番号を伝えて前払いする",
+                "ne": "पम्पमा ZIP कोड नचल्दा पसलभित्र पम्प नम्बर भनी प्रिपेड तिर्दा",
+                "zh": "加油机刷卡报错时进店按油枪号预付油费",
+                "ko": "단말기 오류 시 매장 안에서 주유기 번호로 선결제하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You say",
+                "ja": "あなたの伝え方",
+                "ne": "तपाईंको भनाइ",
+                "zh": "你说明需求",
+                "ko": "매장에서 말하기"
+              },
+              "replyRole": {
+                "en": "Cashier replies",
+                "ja": "店員の返事",
+                "ne": "क्यासियरको जवाफ",
+                "zh": "收银员回应",
+                "ko": "캐셔 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l63-p-1",
+                  "en": "Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?",
+                  "spokenText": "Hey, pump four isn't taking my ZIP code. Can I prepay inside?",
+                  "tag": {
+                    "en": "Explain error",
+                    "ja": "エラーを伝える",
+                    "ne": "समस्या बताउँदा",
+                    "zh": "说明报错",
+                    "ko": "오류 설명"
+                  },
+                  "meaning": {
+                    "en": "Prepaying inside by pump number when your card fails outside",
+                    "ja": "すみません、4番ポンプで郵便番号が通らなくて。中で前払いできますか？",
+                    "ne": "ए हजुर, पम्प ४ ले मेरो ZIP कोड लिएन। भित्रै प्रिपेड तिर्न मिल्छ?",
+                    "zh": "嗨，4号油枪不认我的邮编，我可以在店里预付吗？",
+                    "ko": "저기요, 4번 주유기에서 우편번호가 안 먹히는데 안에서 선결제할 수 있나요?"
+                  }
+                },
+                {
+                  "id": "l63-p-2",
+                  "en": "Could I put $35 on pump 4, please? Just regular unleaded.",
+                  "spokenText": "Could I put thirty-five dollars on pump four, please? Just regular unleaded.",
+                  "tag": {
+                    "en": "Amount + grade",
+                    "ja": "金額と油種",
+                    "ne": "रकम र पेट्रोल",
+                    "zh": "金额和标号",
+                    "ko": "금액·유종"
+                  },
+                  "meaning": {
+                    "en": "Prepaying inside by pump number when your card fails outside",
+                    "ja": "4番ポンプに35ドル分お願いします。普通のレギュラーガソリンで。",
+                    "ne": "पम्प ४ मा ३५ डलरको गरिदिनुस् न। साधारण रेगुलर पेट्रोल भए पुग्छ।",
+                    "zh": "麻烦帮我在4号油枪预充35美元好吗？普通无铅汽油就行。",
+                    "ko": "4번 주유기에 35달러어치 부탁해요. 일반 무연 휘발유요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l63-r-1",
+                  "en": "Happens all the time! You're set on pump 4 - any unused money refunds automatically.",
+                  "spokenText": "Happens all the time! You're set on pump four, any unused money refunds automatically.",
+                  "meaning": {
+                    "en": "Prepaying inside by pump number when your card fails outside",
+                    "ja": "よくあるんですよ！4番にセットしました。余った金額は自動で返金されますよ。",
+                    "ne": "यस्तो भइरहन्छ नि! पम्प ४ सेट भयो - पैसा उब्रिएमा आफैँ फिर्ता हुन्छ।",
+                    "zh": "经常这样！4号枪给您开好了，没加完的钱会自动退回。",
+                    "ko": "자주 있는 일이에요! 4번 설정됐고, 덜 들어가면 차액은 자동 환불돼요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Remember your pump number before walking inside, and don't worry about guessing exact gallons: unused dollars refund automatically if your tank clicks full early.",
+                "ja": "店に入る前にポンプ番号を覚えておき、金額は多めでも大丈夫です。満タンになって余った分は自動でカードへ返金されます。",
+                "ne": "पसलभित्र पस्नुअघि पम्प नम्बर हेरेर जानुस्; ट्याङ्की छिटै भरिएमा बाँकी रकम कार्डमै आफैँ फिर्ता हुन्छ।",
+                "zh": "进店前记好油枪编号就行；就算充多了也不用担心，油箱提前加满时差额会自动退回卡里。",
+                "ko": "매장에 들어가기 전 주유기 번호만 기억해 두세요. 중간에 가득 차서 남은 금액은 카드로 자동 환불됩니다."
+              }
+            },
+            {
+              "id": "l63-cl-2",
+              "situation": {
+                "en": "Asking for a pump receipt or checking an open EV charger",
+                "ja": "レシートをレジでもらう、またはEV充電器・急速充電器の空きを尋ねる",
+                "ne": "पम्पको बिल माग्दा वा खाली ईभी चार्जर र सुपरचार्जरबारे सोध्दा",
+                "zh": "在柜台补打加油小票或询问空闲充电桩",
+                "ko": "주유 영수증 요청 및 빈 전기차 충전기 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "질문하기"
+              },
+              "replyRole": {
+                "en": "Attendant / driver replies",
+                "ja": "相手の返事",
+                "ne": "जवाफ",
+                "zh": "对方回应",
+                "ko": "상대방 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l63-p-3",
+                  "en": "Could I grab a receipt for pump 4?",
+                  "spokenText": "Could I grab a receipt for pump four?",
+                  "tag": {
+                    "en": "Fuel receipt",
+                    "ja": "レシート発行",
+                    "ne": "बिल माग्दा",
+                    "zh": "补打小票",
+                    "ko": "영수증 요청"
+                  },
+                  "meaning": {
+                    "en": "Asking for a pump receipt or checking an open EV charger",
+                    "ja": "4番ポンプのレシートを1枚いただけますか？",
+                    "ne": "पम्प ४ को बिल पाउन सकिन्छ कि?",
+                    "zh": "能帮我打一张4号油枪的小票吗？",
+                    "ko": "4번 주유기 영수증 한 장 뽑아 주시겠어요?"
+                  }
+                },
+                {
+                  "id": "l63-p-4",
+                  "en": "Is that supercharger open, or is the EV charger app-only?",
+                  "spokenText": "Is that supercharger open, or is the E V charger app only?",
+                  "tag": {
+                    "en": "EV charging",
+                    "ja": "EV充電確認",
+                    "ne": "ईभी चार्जिङ",
+                    "zh": "充电确认",
+                    "ko": "전기차 충전"
+                  },
+                  "meaning": {
+                    "en": "Asking for a pump receipt or checking an open EV charger",
+                    "ja": "そこの急速充電器は空いていますか？EV充電器はアプリ専用でしょうか？",
+                    "ne": "त्यो सुपरचार्जर खाली छ कि ईभी चार्जर एपबाट मात्र चल्ने हो?",
+                    "zh": "那个超充桩空着吗，还是这个充电桩只能用App启动？",
+                    "ko": "저 초고속 충전기 비어 있나요, 아니면 앱으로만 결제되나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l63-r-2",
+                  "en": "Here you go! Outdoor pump printers run out of paper all the time.",
+                  "spokenText": "Here you go! Outdoor pump printers run out of paper all the time.",
+                  "meaning": {
+                    "en": "Asking for a pump receipt or checking an open EV charger",
+                    "ja": "はいどうぞ！外の給油機はよく紙切れになっちゃうんですよね。",
+                    "ne": "ल लिनुस्! बाहिरको पम्पमा कागज सकिइरहन्छ नि।",
+                    "zh": "给您小票！外面的油枪经常缺打印纸。",
+                    "ko": "여기 있어요! 바깥 주유기는 영수증 용지가 자주 떨어져요."
+                  }
+                },
+                {
+                  "id": "l63-r-3",
+                  "en": "Stall 3 is open - you can tap a credit card or start it in the app.",
+                  "spokenText": "Stall three is open, you can tap a credit card or start it in the app.",
+                  "meaning": {
+                    "en": "Asking for a pump receipt or checking an open EV charger",
+                    "ja": "3番が空いていますよ。クレカのタッチかアプリで始められます。",
+                    "ne": "३ नम्बर खाली छ - कार्ड ट्याप गर्न वा एपबाट सुरु गर्न मिल्छ।",
+                    "zh": "3号桩空着 - 可以直接刷银行卡或用应用启动。",
+                    "ko": "3번 자리 비어 있어요. 카드 태그하시거나 앱으로 시작하시면 돼요."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "l63-cl-3",
+              "situation": {
+                "en": "Double-checking stacked street-parking signs & meters",
+                "ja": "重なった駐車標識とパーキングメーターのルールを確認する",
+                "ne": "खप्टिएका सडक पार्किङ साइन र मिटर नियम पक्का गर्दा",
+                "zh": "核实多层路边停车牌和收费计时表规则",
+                "ko": "겹쳐 붙은 주차 표지판과 파킹 미터 규정 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको सोधपुछ",
+                "zh": "你询问",
+                "ko": "규정 확인"
+              },
+              "replyRole": {
+                "en": "Local replies",
+                "ja": "地元の人の返事",
+                "ne": "स्थानीयको जवाफ",
+                "zh": "路人回应",
+                "ko": "동네 주민 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l63-p-5",
+                  "en": "Excuse me, is street parking free here after 6?",
+                  "spokenText": "Excuse me, is street parking free here after six?",
+                  "meaning": {
+                    "en": "Double-checking stacked street-parking signs & meters",
+                    "ja": "すみません、ここは6時以降なら路上駐車は無料ですか？",
+                    "ne": "माफ गर्नुस्, यहाँ ६ बजेपछि सडकमा पार्क गर्दा पैसा लाग्दैन हो?",
+                    "zh": "打扰一下，这儿6点以后路边停车免费吗？",
+                    "ko": "실례지만, 여기 6시 이후에는 노상 주차가 무료인가요?"
+                  }
+                },
+                {
+                  "id": "l63-p-6",
+                  "en": "Is this spot two-hour parking or permit only?",
+                  "spokenText": "Is this spot two-hour parking or permit only?",
+                  "meaning": {
+                    "en": "Double-checking stacked street-parking signs & meters",
+                    "ja": "ここは2時間まで駐車OKですか、それとも許可証が必要ですか？",
+                    "ne": "यो ठाउँमा दुई घण्टा पार्क गर्न मिल्ने हो कि परमिट भएकालाई मात्र हो?",
+                    "zh": "这个车位是限停两小时，还是只限持证车辆？",
+                    "ko": "이 자리는 2시간 주차 가능 구역인가요, 아니면 거주자 허가증 전용인가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l63-r-4",
+                  "en": "Free after 6, just pay the parking meter until then!",
+                  "spokenText": "Free after six, just pay the parking meter until then!",
+                  "meaning": {
+                    "en": "Double-checking stacked street-parking signs & meters",
+                    "ja": "6時以降は無料ですよ。それまではパーキングメーターで払ってね！",
+                    "ne": "६ बजेपछि नि:शुल्क छ, त्यतिन्जेल पार्किङ मिटरमा तिर्नुस् है!",
+                    "zh": "6点后免费，在那之前在计时表付下费就行！",
+                    "ko": "6시 이후엔 무료예요, 그전까지만 파킹 미터에 결제하시면 돼요!"
+                  }
+                },
+                {
+                  "id": "l63-r-5",
+                  "en": "Two hours free, just watch out for street sweeping tomorrow morning.",
+                  "spokenText": "Two hours free, just watch out for street sweeping tomorrow morning.",
+                  "meaning": {
+                    "en": "Double-checking stacked street-parking signs & meters",
+                    "ja": "2時間無料ですよ。ただ明日の朝の道路清掃の時間帯には気をつけてね。",
+                    "ne": "दुई घण्टा नि:शुल्क छ, भोलि बिहान सडक सरसफाइ हुने समय चाहिँ ख्याल गर्नुहोला।",
+                    "zh": "两小时免费，不过留意一下明早有街道清扫。",
+                    "ko": "2시간 무료인데, 내일 아침 도로 물청소 시간만 조심하세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "A 3-second sidewalk check beats a $90 parking ticket.",
+                "ja": "歩道で一言確かめるだけで、高額な駐車違反切符を防げます。",
+                "ne": "फुटपाथमा एक वचन सोधिदिँदा महँगो पार्किङ जरिवानाबाट बचिन्छ।",
+                "zh": "在路边顺口确认一句，总比吃一张90美元罚单强。",
+                "ko": "인도에서 짧게 한 번 확인하는 편이 비싼 주차 위반 딱지를 떼이는 것보다 훨씬 나아요."
+              }
+            },
+            {
+              "id": "l63-cl-4",
+              "situation": {
+                "en": "Thanking a local for a tow-zone heads-up",
+                "ja": "レッカー移動の時間帯を教えてくれた人にお礼を言う",
+                "ne": "गाडी तान्ने समयबारे सचेत गराउने व्यक्तिलाई धन्यवाद दिँदा",
+                "zh": "感谢路人提醒即将到点的拖车禁停时段",
+                "ko": "견인 단속 시간을 알려 준 사람에게 고마움 전하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Local warns",
+                "ja": "地元の人の注意",
+                "ne": "स्थानीयको सल्लाह",
+                "zh": "路人提醒",
+                "ko": "동네 주민 알림"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l63-p-7",
+                  "en": "Careful parking there - they tow right at 4 PM, and tomorrow is street sweeping.",
+                  "spokenText": "Careful parking there, they tow right at four P M, and tomorrow is street sweeping.",
+                  "meaning": {
+                    "en": "Thanking a local for a tow-zone heads-up",
+                    "ja": "そこに停めるの気をつけて。4時ちょうどにレッカーされますし、明日は道路清掃ですよ。",
+                    "ne": "त्यहाँ पार्क गर्दा विचार गर्नुस् है - ठीक ४ बजे गाडी टो गर्छन्, अनि भोलि सडक सरसफाइ छ।",
+                    "zh": "停那儿当心点 - 下午4点准时拖车，而且明天有街道清扫。",
+                    "ko": "거기 주차 조심하세요. 4시 정각에 바로 견인해 가고 내일은 도로 물청소 날이거든요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l63-r-6",
+                  "en": "Oh wow, thanks for the heads-up! Moving now.",
+                  "spokenText": "Oh wow, thanks for the heads-up! Moving now.",
+                  "meaning": {
+                    "en": "Thanking a local for a tow-zone heads-up",
+                    "ja": "うわあ、教えてくれて助かりました！今すぐ動かします。",
+                    "ne": "ओहो, समयमै भनिदिनुभएकोमा धन्यवाद! म अहिल्यै गाडी सार्छु।",
+                    "zh": "哇，太感谢提醒了！我现在就挪车。",
+                    "ko": "아이고, 미리 알려 주셔서 정말 감사해요! 지금 바로 차 뺄게요."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l63-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Prepaying for Gas & Catching a Street-Sweeping Sign",
+            "ja": "店内で給油を前払いし、道路清掃の標識に気づく",
+            "ne": "भित्र पेट्रोलको पैसा तिर्दै सडक सरसफाइको नियम थाहा पाउँदा",
+            "zh": "进店预付油费并留意街道清扫禁停",
+            "ko": "매장에서 주유 선결제하고 도로 청소 시간 확인하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Morning at a neighborhood gas station. Rohan's card fails the ZIP code check at the pump, so he steps inside to prepay with the cashier before hitting the road.",
+            "ja": "朝、近所のガソリンスタンドにて。外の給油機で郵便番号が通らなかったロハンは、出発前に店内のレジで前払い手続きをします。",
+            "ne": "बिहान छिमेकको पेट्रोल पम्पमा। बाहिरको मेसिनमा कार्डको ZIP कोड नमिलेपछि रोहन हिँड्नुअघि पसलभित्र क्यासियरसँग प्रिपेड तिर्न जान्छन्।",
+            "zh": "早晨在街区加油站。罗汉在外面油枪刷卡时邮编验证没通过，于是走进便利店找收银员预付油费。",
+            "ko": "아침 동네 주유소. 바깥 주유기에서 우편번호 인증이 안 된 로한이 출발 전 매장 안으로 들어가 캐셔에게 선결제를 부탁합니다."
+          },
+          "turns": [
+            {
+              "id": "l63-c1-t1",
+              "who": "Rohan",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?",
+              "spokenText": "Hey, pump four isn't taking my ZIP code. Can I prepay inside?",
+              "highlights": [
+                "Can I prepay inside?"
+              ],
+              "meaning": {
+                "en": "Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?",
+                "ja": "すみません、4番ポンプで郵便番号が通らなくて。中で前払いできますか？",
+                "ne": "ए हजुर, पम्प ४ ले मेरो ZIP कोड लिएन। भित्र प्रिपेड तिर्न मिल्छ?",
+                "zh": "嗨，4号油枪不认我的邮编，可以在店里预付吗？",
+                "ko": "저기요, 4번 주유기에서 우편번호가 안 넘어가는데 안에서 선결제되나요?"
+              }
+            },
+            {
+              "id": "l63-c1-t2",
+              "who": "Cashier",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Happens all the time! How much do you want on it?",
+              "spokenText": "Happens all the time! How much do you want on it?",
+              "highlights": [],
+              "meaning": {
+                "en": "Happens all the time! How much do you want on it?",
+                "ja": "よくあるんですよ！いくら分入れますか？",
+                "ne": "यस्तो भइरहन्छ नि! कति डलरको हाल्ने भन्नुस् त?",
+                "zh": "经常这样！你想充多少钱的油？",
+                "ko": "자주 있는 일이에요! 얼마어치 넣어 드릴까요?"
+              }
+            },
+            {
+              "id": "l63-c1-t3",
+              "who": "Rohan",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Could I put $35 on pump 4, please? Just regular unleaded.",
+              "spokenText": "Could I put thirty-five dollars on pump four, please? Just regular unleaded.",
+              "highlights": [
+                "Could I put $35 on pump 4, please?",
+                "regular unleaded"
+              ],
+              "meaning": {
+                "en": "Could I put $35 on pump 4, please? Just regular unleaded.",
+                "ja": "4番ポンプに35ドル分お願いします。普通のレギュラーで。",
+                "ne": "पम्प ४ मा ३५ डलरको गरिदिनुस् न। साधारण रेगुलर पेट्रोल।",
+                "zh": "麻烦在4号枪充35美元，普通无铅汽油就行。",
+                "ko": "4번 주유기에 35달러어치 부탁해요. 일반 무연 휘발유요."
+              }
+            },
+            {
+              "id": "l63-c1-t4",
+              "who": "Cashier",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "All set! Watch that curb out front - today is street sweeping.",
+              "spokenText": "All set! Watch that curb out front, today is street sweeping.",
+              "highlights": [
+                "street sweeping"
+              ],
+              "meaning": {
+                "en": "All set! Watch that curb out front - today is street sweeping.",
+                "ja": "セットできました！表の縁石は気をつけてくださいね、今日は道路清掃の日なので。",
+                "ne": "भइहाल्यो! बाहिर सडक छेउमा ख्याल गर्नुहोला है - आज सडक सरसफाइ हुने दिन हो।",
+                "zh": "弄好啦！注意门口路边别停太久，今天是街道清扫日。",
+                "ko": "설정됐어요! 가게 앞 도로변은 조심하세요, 오늘 도로 물청소 날이거든요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Roadside Breakdowns & Auto Shop Repair Quotes",
+        "ja": "バッテリー上がり・レッカー手配と修理工場の見積もり",
+        "ne": "ब्याट्री डाउन, टोइङ सहायता र वर्कशपको मर्मत इस्टिमेट",
+        "zh": "搭电救援、呼叫拖车与核对修车报价",
+        "ko": "배터리 점프·견인 요청과 정비소 수리 견적 확인"
+      },
+      "shortTitle": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "lead": {
+        "en": "Ask for a battery jump or tow for a flat tire, describe warning lights or fender dents, get a written estimate upfront, and skip extra add-ons politely.",
+        "ja": "ジャンプスタートやレッカーを頼み、症状やフェンダーの傷・点検を伝えて書面見積もりを求め、急がない追加整備を上手に断りましょう。",
+        "ne": "ब्याट्री जम्प वा टो-ट्रक माग्नुहोस्, गाडीको समस्या र इन्सपेक्सनबारे बताउनुहोस्, कामअघि लिखित इस्टिमेट लिनुहोस् र अनावश्यक खर्च टार्नुहोस्।",
+        "zh": "学会请求搭电或拖车救援，描述故障灯、划痕与检查需求，修车前索要书面报价，并得体婉拒多余附加项目。",
+        "ko": "배터리 점프나 견인차를 요청하고, 증상 설명과 점검 후 서면 견적서를 받은 뒤 급하지 않은 추가 정비는 정중히 보류해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "home-repair",
+      "phraseSceneCaption": {
+        "en": "Reviewing parts and labor on a written estimate before approving brake work at the shop.",
+        "ja": "整備工場で書面の見積もりを確認し、部品代と工賃を聞いてからブレーキ修理を頼む場面です。",
+        "ne": "वर्कशपमा ब्रेक बनाउनुअघि लिखित इस्टिमेटमा पार्टपुर्जा र ज्यालाको हिसाब बुझ्दै।",
+        "zh": "在修车行核对书面报价单上的零件与人工费，再决定要做的刹车项目。",
+        "ko": "정비소에서 서면 견적서의 부품비와 공임을 먼저 확인한 뒤 브레이크 수리를 승인하는 장면이에요."
+      },
+      "phraseSeed": 633,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l63-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l63-cl-5",
+              "situation": {
+                "en": "Asking another driver for a battery jump in a parking lot",
+                "ja": "駐車場でバッテリーが上がったときに近くのドライバーへ助けを求める",
+                "ne": "पार्किङमा ब्याट्री डेड हुँदा नजिकैको ड्राइभरसँग जम्प स्टार्ट माग्दा",
+                "zh": "在停车场电瓶亏电时礼貌向附近车主借电启动",
+                "ko": "주차장에서 배터리 방전 시 근처 운전자에게 점프 부탁하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask politely",
+                "ja": "あなたのお願い",
+                "ne": "तपाईंको अनुरोध",
+                "zh": "你礼貌求助",
+                "ko": "도움 요청하기"
+              },
+              "replyRole": {
+                "en": "Driver replies",
+                "ja": "相手の返事",
+                "ne": "अर्को ड्राइभरको जवाफ",
+                "zh": "车主回应",
+                "ko": "상대 운전자 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l63-p-8",
+                  "en": "Hey, so sorry to bother you - my battery's dead. Any chance you have jumper cables?",
+                  "spokenText": "Hey, so sorry to bother you, my battery's dead. Any chance you have jumper cables?",
+                  "meaning": {
+                    "en": "Asking another driver for a battery jump in a parking lot",
+                    "ja": "すみません、お忙しいところ申し訳ないのですが、バッテリーが上がってしまって。もしやブースターケーブルをお持ちですか？",
+                    "ne": "माफ गर्नुस् है, दुःख दिएँ - मेरो ब्याट्री डेड भएछ। कतै तपाईंसँग जम्पर केबल छ कि?",
+                    "zh": "嗨，真不好意思打扰您 - 我电瓶没电了，请问车上刚好有搭电线吗？",
+                    "ko": "저기 죄송한데, 제 차 배터리가 방전돼서요. 혹시 점프선 가지고 계신가요?"
+                  }
+                },
+                {
+                  "id": "l63-p-9",
+                  "en": "Do you have two minutes to give me a jump?",
+                  "spokenText": "Do you have two minutes to give me a jump?",
+                  "meaning": {
+                    "en": "Asking another driver for a battery jump in a parking lot",
+                    "ja": "2分ほどジャンプスタートを手伝っていただけませんか？",
+                    "ne": "दुई मिनेट समय दिएर जम्प गरिदिन मिल्छ कि?",
+                    "zh": "能耽误您两分钟帮我搭个电吗？",
+                    "ko": "2분만 시간 내서 점프 좀 도와주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l63-r-7",
+                  "en": "Sure thing! I keep jumper cables in my trunk - let me pull closer.",
+                  "spokenText": "Sure thing! I keep jumper cables in my trunk, let me pull closer.",
+                  "meaning": {
+                    "en": "Asking another driver for a battery jump in a parking lot",
+                    "ja": "もちろんです！トランクにケーブルがあるので、車を寄せますね。",
+                    "ne": "भइहाल्छ नि! मेरो डिकीमा जम्पर केबल छ - गाडी अलि नजिक ल्याउँछु है।",
+                    "zh": "没问题！我后备箱备着搭电线，我把车开近一点。",
+                    "ko": "물론이죠! 트렁크에 점프선 있어요. 차 좀 가까이 댈게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Opening with \"so sorry to bother you\" and \"Any chance you have...\" makes a parking-lot favor feel low-pressure.",
+                "ja": "\"so sorry to bother you\" と \"Any chance you have...\" を添えると、相手もプレッシャーなく応じやすくなります。",
+                "ne": "\"so sorry to bother you\" र \"Any chance you have...\" भन्दा मद्दत माग्न सहज र विनम्र सुनिन्छ।",
+                "zh": "先说“so sorry to bother you”再加“Any chance you have...”，客气又不会让对方感到为难。",
+                "ko": "\"so sorry to bother you\"와 \"Any chance you have...\"로 시작하면 상대가 부담 없이 도와주기 좋아요."
+              }
+            },
+            {
+              "id": "l63-cl-6",
+              "situation": {
+                "en": "Calling roadside assistance for a flat tire or tow",
+                "ja": "パンクや故障でロードサービスに場所と到着時刻を確認する",
+                "ne": "टायर पन्चर वा टो-ट्रकका लागि रोडसाइड सहायता बोलाउँदा",
+                "zh": "爆胎或需要拖车时呼叫道路救援并询问到达时间",
+                "ko": "타이어 펑크·견인을 위해 긴급 출동 위치 알리고 도착 시간 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You report / ask",
+                "ja": "場所の連絡・確認",
+                "ne": "तपाईंको जानकारी/प्रश्न",
+                "zh": "你报告位置",
+                "ko": "위치·도착 시간 문의"
+              },
+              "replyRole": {
+                "en": "Dispatch replies",
+                "ja": "オペレーターの返事",
+                "ne": "डिस्प्याचको जवाफ",
+                "zh": "客服回应",
+                "ko": "상담원 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l63-p-10",
+                  "en": "I have a flat tire on the shoulder of I-95 northbound, near Exit 14.",
+                  "spokenText": "I have a flat tire on the shoulder of I ninety-five northbound, near Exit fourteen.",
+                  "tag": {
+                    "en": "Give location",
+                    "ja": "場所を伝える",
+                    "ne": "ठाउँ बताउँदा",
+                    "zh": "报具体位置",
+                    "ko": "위치 알리기"
+                  },
+                  "meaning": {
+                    "en": "Calling roadside assistance for a flat tire or tow",
+                    "ja": "I-95北行きの14番出口付近の路肩で、タイヤがパンクして止まっています。",
+                    "ne": "म I-95 नर्थबाउन्डको एक्जिट १४ नजिकै सडकको छेउमा टायर पन्चर भएर रोकिएको छु।",
+                    "zh": "我车胎爆了，停在I-95北向靠近14号出口的路肩上。",
+                    "ko": "I-95 북쪽 방향 14번 출구 근처 갓길에서 타이어가 펑크 나 멈춰 있어요."
+                  }
+                },
+                {
+                  "id": "l63-p-11",
+                  "en": "I don't have a spare - what's the ETA on the tow truck?",
+                  "spokenText": "I don't have a spare, what's the E T A on the tow truck?",
+                  "tag": {
+                    "en": "No spare + ETA",
+                    "ja": "スペアなし・到着時間",
+                    "ne": "स्पेयर छैन / समय",
+                    "zh": "无备胎问多久到",
+                    "ko": "스페어 없음·도착 시간"
+                  },
+                  "meaning": {
+                    "en": "Calling roadside assistance for a flat tire or tow",
+                    "ja": "スペアタイヤがないんです。レッカー車はあとどれくらいで着きますか？",
+                    "ne": "मसँग जगेडा टायर छैन - टो-ट्रक आइपुग्न कति समय लाग्ला?",
+                    "zh": "我车上没有备胎 - 拖车大概多久能到？",
+                    "ko": "스페어타이어가 없어요. 견인차 도착 예정 시간이 얼마나 되나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l63-r-8",
+                  "en": "Got your location locked in - the tow truck is about 25 minutes out.",
+                  "spokenText": "Got your location locked in, the tow truck is about twenty-five minutes out.",
+                  "meaning": {
+                    "en": "Calling roadside assistance for a flat tire or tow",
+                    "ja": "場所を登録しました。レッカー車はあと25分ほどで到着します。",
+                    "ne": "तपाईंको ठाउँ टिपियो - टो-ट्रक करिब २५ मिनेटमा आइपुग्छ।",
+                    "zh": "位置记下了 - 拖车大约25分钟后到达。",
+                    "ko": "위치 접수됐어요. 견인차는 약 25분 뒤에 도착합니다."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Always name the highway direction (northbound/southbound) and nearest exit number so roadside trucks find you fast.",
+                "ja": "高速道路の進行方向と一番近い出口番号を伝えると、救援車がすぐ見つけてくれます。",
+                "ne": "हाइवेको दिशा र नजिकको एक्जिट नम्बर बताउँदा उद्धार टोलीले चाँडै भेट्टाउँछ।",
+                "zh": "报出高速行驶方向和最近的出口编号，救援车能最快找到你。",
+                "ko": "고속도로 진행 방향과 가장 가까운 출구 번호를 말해주면 출동 기사가 빠르게 찾을 수 있어요."
+              }
+            },
+            {
+              "id": "l63-cl-7",
+              "situation": {
+                "en": "Describing car symptoms & fender scrapes at drop-off",
+                "ja": "受付で警告灯・異音・タイヤの空気漏れやフェンダーの傷を伝える",
+                "ne": "वर्कशपमा गाडीको समस्या, टायर र फेन्डरको कोतरिएको दाग बताउँदा",
+                "zh": "交车时描述车辆故障灯、异响与翼子板刮擦",
+                "ko": "정비소 접수 시 차량 증상과 펜더 긁힘 설명하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You explain",
+                "ja": "症状の説明",
+                "ne": "तपाईंको विवरण",
+                "zh": "你说明故障",
+                "ko": "증상 설명"
+              },
+              "replyRole": {
+                "en": "Advisor replies",
+                "ja": "担当者の返事",
+                "ne": "सल्लाहकारको जवाफ",
+                "zh": "顾问回应",
+                "ko": "어드바이저 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l63-p-12",
+                  "en": "The check-engine light came on, and the brakes are squeaking.",
+                  "spokenText": "The check-engine light came on, and the brakes are squeaking.",
+                  "tag": {
+                    "en": "Warning / sound",
+                    "ja": "警告灯と異音",
+                    "ne": "बत्ती र आवाज",
+                    "zh": "故障灯与异响",
+                    "ko": "경고등·소음"
+                  },
+                  "meaning": {
+                    "en": "Describing car symptoms & fender scrapes at drop-off",
+                    "ja": "エンジン警告灯がついて、ブレーキからキーキー音がします。",
+                    "ne": "चेक-इञ्जिन लाइट बल्यो, अनि ब्रेक लगाउँदा चुइँय्य आवाज आइरहेको छ।",
+                    "zh": "发动机故障灯亮了，而且踩刹车时吱吱响。",
+                    "ko": "엔진 경고등이 들어왔고, 브레이크 밟을 때 끼익 소리가 나요."
+                  }
+                },
+                {
+                  "id": "l63-p-13",
+                  "en": "My back right tire keeps losing air, and someone scraped my fender.",
+                  "spokenText": "My back right tire keeps losing air, and someone scraped my fender.",
+                  "tag": {
+                    "en": "Tire / fender",
+                    "ja": "タイヤと傷",
+                    "ne": "टायर र फेन्डर",
+                    "zh": "漏气与擦伤",
+                    "ko": "타이어·펜더"
+                  },
+                  "meaning": {
+                    "en": "Describing car symptoms & fender scrapes at drop-off",
+                    "ja": "右後ろのタイヤから空気が抜けていて、フェンダーも擦られてしまいました。",
+                    "ne": "पछाडि दाहिने टायरबाट हावा कम भइरहेको छ, अनि कसैले फेन्डर कोतर्‍यो।",
+                    "zh": "我的右后轮一直在漏气，而且翼子板被人擦伤了。",
+                    "ko": "오른쪽 뒷바퀴 바람이 자꾸 빠지고, 누가 제 펜더를 긁었어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l63-r-9a",
+                  "en": "Got those noted down - we'll run an inspection and check everything out.",
+                  "spokenText": "Got those noted down, we'll run an inspection and check everything out.",
+                  "meaning": {
+                    "en": "Describing car symptoms & fender scrapes at drop-off",
+                    "ja": "症状メモしました。これから点検して一通り確認しますね。",
+                    "ne": "ती सबै टिपियो - हामी इन्सपेक्सन गरेर सबै कुरा जाँच गर्छौँ।",
+                    "zh": "这些我都记下了，我们先做个检查把问题都查清楚。",
+                    "ko": "말씀하신 부분 다 적었어요. 점검하면서 전체적으로 살펴볼게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Describing exact sounds (\"squeaking\") and which corner of the car is affected helps the mechanic diagnose faster.",
+                "ja": "「キーキー鳴る（squeaking）」などの音の種類と、「右後ろ（back right）」など位置を具体的に伝えると診断が早くなります。",
+                "ne": "आवाजको किसिम र कुन साइडको चक्का वा भाग हो स्पष्ट भन्दा मेकानिकलाई समस्या पत्ता लगाउन सजिलो हुन्छ।",
+                "zh": "说清异响类型和具体哪个位置的轮胎或车身，技师排查起来最快。",
+                "ko": "어디서 어떤 소리가 나는지 구체적인 위치와 증상을 함께 말하면 정비사가 훨씬 빨리 진단해요."
+              }
+            },
+            {
+              "id": "l63-cl-7b",
+              "situation": {
+                "en": "Requesting a written estimate & pickup time upfront",
+                "ja": "作業前に書面の見積もりと仕上がり予定時刻を確認する",
+                "ne": "काम थाल्नुअघि लिखित इस्टिमेट र गाडी तयार हुने समय सोध्दा",
+                "zh": "修车前索要书面报价单并确认取车时间",
+                "ko": "작업 전 서면 견적서와 완료 예정 시간 요청하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの確認",
+                "ne": "तपाईंको सोधपुछ",
+                "zh": "你询问",
+                "ko": "견적·시간 요청"
+              },
+              "replyRole": {
+                "en": "Advisor replies",
+                "ja": "担当者の返事",
+                "ne": "सल्लाहकारको जवाफ",
+                "zh": "顾问回应",
+                "ko": "어드바이저 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l63-p-14",
+                  "en": "Could you call me with a written estimate before doing any work? Roughly when will it be ready?",
+                  "spokenText": "Could you call me with a written estimate before doing any work? Roughly when will it be ready?",
+                  "meaning": {
+                    "en": "Requesting a written estimate & pickup time upfront",
+                    "ja": "作業を始める前に書面の見積もりを出して電話してもらえますか？だいたい何時ごろ終わりますか？",
+                    "ne": "कुनै काम थाल्नुअघि लिखित इस्टिमेटसहित फोन गरिदिन मिल्छ? अन्दाजी कति बजे तयार होला?",
+                    "zh": "动手修之前能先打电话给我一份书面报价吗？大概什么时候能好？",
+                    "ko": "작업 전에 서면 견적으로 먼저 전화 주실 수 있나요? 대략 언제쯤 완료될까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l63-r-9",
+                  "en": "Of course - we'll finish the inspection and call with your written estimate before touching anything.",
+                  "spokenText": "Of course, we'll finish the inspection and call with your written estimate before touching anything.",
+                  "meaning": {
+                    "en": "Requesting a written estimate & pickup time upfront",
+                    "ja": "もちろんです。点検が終わったら作業前に書面の見積もりをお伝えしますね。",
+                    "ne": "अवश्य, इन्सपेक्सन सकिएपछि कुनै काम नथाली लिखित इस्टिमेट लिएर फोन गर्छौँ।",
+                    "zh": "没问题，我们做完检查后一定先给您打电话核对书面报价再动工。",
+                    "ko": "물론이죠, 점검 끝나는 대로 손대기 전에 서면 견적 먼저 전화로 안내해 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Requesting a written estimate upfront protects you from unauthorized repairs before they turn a wrench.",
+                "ja": "作業を始める前に書面見積もりをお願いしておくと、勝手な追加整備や高額請求を防げます。",
+                "ne": "काम थाल्नुअघि नै लिखित इस्टिमेट माग्दा अनावश्यक खर्च लाग्नबाट बचिन्छ।",
+                "zh": "动手修之前要求先给书面报价，能有效防止出现未经同意的费用。",
+                "ko": "승인 전에 서면 견적부터 받으면 원치 않는 추가 수리비 청구를 막을 수 있어요."
+              }
+            },
+            {
+              "id": "l63-cl-8",
+              "situation": {
+                "en": "Checking parts and labor & declining non-urgent add-on repairs",
+                "ja": "部品代と工賃の総額を確かめ、急がない追加整備を断る",
+                "ne": "पार्टपुर्जा र ज्याला सोधेर तुरुन्त नचाहिने काम टार्दा",
+                "zh": "核对零件加工时总价，并婉拒不着急的附加项目",
+                "ko": "부품비·공임 총액 확인하고 급하지 않은 추가 정비 거절하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Advisor calls",
+                "ja": "担当者からの連絡",
+                "ne": "सल्लाहकारको फोन",
+                "zh": "顾问来电",
+                "ko": "어드바이저 전화"
+              },
+              "replyRole": {
+                "en": "How you respond",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l63-p-15",
+                  "en": "Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.",
+                  "spokenText": "Calling with your written estimate, your front brakes need replacing, plus we suggest a sixty-five dollar cabin filter.",
+                  "meaning": {
+                    "en": "Checking parts and labor & declining non-urgent add-on repairs",
+                    "ja": "書面の見積もりができました。前のブレーキ交換が必要で、あと65ドルのエアコンフィルター交換もおすすめです。",
+                    "ne": "लिखित इस्टिमेट लिएर फोन गरेको - अगाडिको ब्रेक फेर्नुपर्ने रहेछ, अनि ६५ डलरको केबिन फिल्टर पनि फेर्ने कि?",
+                    "zh": "给您打电话说一下书面报价 - 您的前刹车需要更换，另外建议花65美元换个空调滤芯。",
+                    "ko": "서면 견적 안내차 연락드렸어요. 앞 브레이크 교체가 필요하고 65달러짜리 에어컨 필터 교체도 권장드려요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l63-r-10",
+                  "en": "How much would parts and labor come out to?",
+                  "spokenText": "How much would parts and labor come out to?",
+                  "tag": {
+                    "en": "Check total",
+                    "ja": "総額確認",
+                    "ne": "कुल खर्च",
+                    "zh": "问总价",
+                    "ko": "총액 확인"
+                  },
+                  "meaning": {
+                    "en": "Checking parts and labor & declining non-urgent add-on repairs",
+                    "ja": "部品代と工賃を合わせると、総額はいくらになりますか？",
+                    "ne": "पार्टपुर्जा र ज्याला सबै जोड्दा कति जति पर्छ होला?",
+                    "zh": "零件加人工费总共算下来要多少钱？",
+                    "ko": "부품비랑 공임 합치면 총 얼마쯤 나올까요?"
+                  }
+                },
+                {
+                  "id": "l63-r-11",
+                  "en": "Go ahead on the brakes, and hold off on the cabin filter.",
+                  "spokenText": "Go ahead on the brakes, and hold off on the cabin filter.",
+                  "tag": {
+                    "en": "Skip add-on",
+                    "ja": "追加を見送る",
+                    "ne": "थप काम टार्दा",
+                    "zh": "婉拒附加项",
+                    "ko": "추가 정비 보류"
+                  },
+                  "meaning": {
+                    "en": "Checking parts and labor & declining non-urgent add-on repairs",
+                    "ja": "ブレーキだけお願いして、エアコンフィルターは見送ります。",
+                    "ne": "ब्रेकको काम अघि बढाउनुस्, केबिन फिल्टर चाहिँ अहिले नगरौँ।",
+                    "zh": "刹车先做吧，空调滤芯今天暂时不换了。",
+                    "ko": "브레이크만 진행해 주시고, 에어컨 필터는 다음에 할게요."
+                  }
+                },
+                {
+                  "id": "l63-r-12",
+                  "en": "Let's just stick to the oil change today, and hold off on the cabin filter.",
+                  "spokenText": "Let's just stick to the oil change today, and hold off on the cabin filter.",
+                  "tag": {
+                    "en": "Oil change only",
+                    "ja": "オイル交換のみ",
+                    "ne": "ओयल मात्र",
+                    "zh": "只换机油",
+                    "ko": "오일 교환만"
+                  },
+                  "meaning": {
+                    "en": "Checking parts and labor & declining non-urgent add-on repairs",
+                    "ja": "今日はオイル交換だけにして、エアコンフィルターは見送ります。",
+                    "ne": "आजलाई ओयल चेन्ज मात्र गरौँ, केबिन फिल्टर चाहिँ पछि गरौँला।",
+                    "zh": "今天先只做换机油吧，空调滤芯暂时先不换了。",
+                    "ko": "오늘은 엔진오일 교환만 하고, 에어컨 필터는 다음에 할게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "\"Let's stick to... and hold off on...\" is firm, friendly, and skips marked-up extras cleanly.",
+                "ja": "\"stick to... and hold off on...\" と言えば、割高なオプションを角を立てずにきっぱり断れます。",
+                "ne": "\"stick to... and hold off on...\" भन्दा महँगो थप काम विनम्र तर स्पष्ट तरिकाले टार्न सकिन्छ।",
+                "zh": "用“stick to... and hold off on...”拒绝高价附加项目，态度礼貌又干脆。",
+                "ko": "\"stick to... and hold off on...\"을 쓰면 필요 없는 추가 정비를 기분 상하지 않게 거절할 수 있어요."
+              }
+            }
+          ],
+          "note": {
+            "en": "Outdoor gas pumps often ask for a 5-digit billing ZIP code; if your card fails outside, tell the cashier \"Could I put $35 on pump 4?\" and unused dollars refund automatically. At repair shops, always ask for a written estimate with parts and labor before approving work.",
+            "ja": "屋外の給油機では請求先の5桁の郵便番号（ZIP code）を求められます。カードが通らないときはレジで **Could I put $35 on pump 4?** と伝えれば前払いでき、余った金額は自動で返金されます。車の修理を頼む際は、必ず作業前に部品代と工賃（parts and labor）を含めた **written estimate**（書面見積もり）をもらいましょう。",
+            "ne": "पेट्रोल पम्पको मेसिनले ५ अंकको बिलिङ ZIP कोड माग्छ; बाहिर कार्ड चलेन भने भित्र क्यासियरलाई **Could I put $35 on pump 4?** भन्नुस्, बाँकी रकम आफैँ फिर्ता हुन्छ। गाडी मर्मत गर्न दिनुअघि सधैँ **written estimate** र **parts and labor** को हिसाब माग्नुहोला।",
+            "zh": "自助加油机通常会要求输入5位账单邮编（ZIP code）；如果外面刷不过，进店对收银员说 **Could I put $35 on pump 4?** 即可预付，没加完的差额会自动退回卡里。授权修车前，请务必先要一份列明 **parts and labor** 的 **written estimate**（书面报价单）。",
+            "ko": "주유기 결제 시 5자리 청구지 우편번호(ZIP code) 입력을 요구해요. 밖에서 카드가 안 먹히면 캐셔에게 **Could I put $35 on pump 4?**라고 말해 선결제하면 되고, 남은 금액은 자동 환불됩니다. 자동차 수리를 맡길 때는 승인 전에 꼭 부품비와 공임(parts and labor)이 적힌 **written estimate**(서면 견적서)를 먼저 받으세요."
+          }
+        },
+        {
+          "kind": "conversation",
+          "id": "l63-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Checking a Brake Estimate & Skipping Add-Ons",
+            "ja": "ブレーキ修理の見積もりを確認し追加項目を見送る",
+            "ne": "ब्रेक मर्मतको इस्टिमेट हेरी अनावश्यक खर्च टार्दा",
+            "zh": "核对刹车维修报价并婉拒附加项目",
+            "ko": "브레이크 수리 견적 확인하고 추가 정비 보류하기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Later that afternoon after Rohan drops his car off at an auto shop for squeaking brakes. The service advisor calls him back with the written inspection estimate.",
+            "ja": "その日の午後、ブレーキの異音が気になって修理工場に車を預けたロハン。点検を終えた担当者から書面の見積もりについて電話がかかってきます。",
+            "ne": "त्यही दिउँसो, ब्रेकबाट आवाज आएपछि रोहनले गाडी मर्मत केन्द्रमा छोड्छन्। जाँच सकिएपछि सल्लाहकारले लिखित इस्टिमेटबारे उनलाई फोन गर्छन्।",
+            "zh": "当天下午，罗汉因为刹车异响把车送进修车行。技师检查完后，服务顾问打电话来向他核对书面报价单。",
+            "ko": "그날 오후, 브레이크 소음 때문에 동네 정비소에 차를 맡긴 로한. 점검이 끝난 뒤 정비 어드바이저가 서면 견적 안내 전화를 걸어옵니다."
+          },
+          "turns": [
+            {
+              "id": "l63-c2-t1",
+              "who": "Advisor",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Calling with your written estimate! Your front brake pads need replacing.",
+              "spokenText": "Calling with your written estimate! Your front brake pads need replacing.",
+              "highlights": [
+                "written estimate"
+              ],
+              "meaning": {
+                "en": "Calling with your written estimate! Your front brake pads need replacing.",
+                "ja": "書面の見積もりができました！前のブレーキパッドが交換時期です。",
+                "ne": "तपाईंको लिखित इस्टिमेट लिएर फोन गरेको! अगाडिको ब्रेक प्याड फेर्नुपर्ने रहेछ।",
+                "zh": "给您打电话核对书面报价单！您的前刹车片需要更换了。",
+                "ko": "서면 견적 안내차 전화드렸어요! 앞쪽 브레이크 패드를 교체하셔야 합니다."
+              }
+            },
+            {
+              "id": "l63-c2-t2",
+              "who": "Rohan",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Got it. How much would parts and labor come out to?",
+              "spokenText": "Got it. How much would parts and labor come out to?",
+              "highlights": [
+                "How much would parts and labor come out to?"
+              ],
+              "meaning": {
+                "en": "Got it. How much would parts and labor come out to?",
+                "ja": "わかりました。部品代と工賃で総額いくらになりますか？",
+                "ne": "बुझेँ। पार्टपुर्जा र ज्याला जोड्दा कति जति पर्छ?",
+                "zh": "明白了。零件加人工总共算下来多少钱？",
+                "ko": "알겠습니다. 부품비랑 공임 합쳐서 얼마쯤 나오나요?"
+              }
+            },
+            {
+              "id": "l63-c2-t3",
+              "who": "Advisor",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "$290 total, plus $65 if you want a new cabin filter.",
+              "spokenText": "Two ninety total, plus sixty-five dollars if you want a new cabin filter.",
+              "highlights": [],
+              "meaning": {
+                "en": "$290 total, plus $65 if you want a new cabin filter.",
+                "ja": "合計290ドルで、エアコンフィルターも新品にするならプラス65ドルです。",
+                "ne": "जम्मा २९० डलर, अनि नयाँ केबिन फिल्टर पनि फेर्ने भए थप ६५ डलर लाग्छ।",
+                "zh": "一共290美元，如果要顺便换空调滤芯再加65美元。",
+                "ko": "총 290달러고, 에어컨 필터도 새로 교체하시면 65달러 추가됩니다."
+              }
+            },
+            {
+              "id": "l63-c2-t4",
+              "who": "Rohan",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Go ahead on the brakes, and hold off on the cabin filter.",
+              "spokenText": "Go ahead on the brakes, and hold off on the cabin filter.",
+              "highlights": [
+                "hold off on the cabin filter"
+              ],
+              "meaning": {
+                "en": "Go ahead on the brakes, and hold off on the cabin filter.",
+                "ja": "ブレーキだけお願いして、エアコンフィルターは見送ります。",
+                "ne": "ब्रेकको काम अघि बढाउनुस्, केबिन फिल्टर चाहिँ अहिले नगरौँ।",
+                "zh": "刹车先做吧，空调滤芯今天暂时不换了。",
+                "ko": "브레이크만 진행해 주시고, 에어컨 필터는 다음에 할게요."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l63-vp-1",
+      "en": "Just fill it with regular unleaded.",
+      "spokenText": "Just fill it with regular unleaded.",
+      "practiceKind": "vocab",
+      "vocabWord": "regular unleaded",
+      "vocabWordSpoken": "regular unleaded",
+      "vocabShortGloss": {
+        "ja": "レギュラー",
+        "ne": "साधारण पेट्रोल",
+        "zh": "普通无铅汽油",
+        "ko": "일반 무연"
+      },
+      "vocabMeaningEn": "the standard everyday gasoline grade (87 octane) used by most rental and personal cars",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "regular unleaded",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: regular unleaded",
+        "ja": "重要単語：regular unleaded",
+        "ne": "मुख्य शब्द: regular unleaded",
+        "zh": "核心词汇：regular unleaded",
+        "ko": "핵심 단어: regular unleaded"
+      },
+      "meaning": {
+        "en": "the standard everyday gasoline grade (87 octane) used by most rental and personal cars",
+        "ja": "ほとんどの普通車やレンタカーで使う標準グレードのレギュラーガソリン",
+        "ne": "सामान्य गाडी र रेन्टल कारमा हालिने स्ट्यान्डर्ड पेट्रोल",
+        "zh": "大多数家用车和租车使用的标准标号无铅汽油",
+        "ko": "일반 승용차와 렌터카에 가장 흔히 넣는 기본 등급 휘발유"
+      },
+      "scene": "directions-map",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-vp-2",
+      "en": "Tell the cashier your pump number when paying inside.",
+      "spokenText": "Tell the cashier your pump number when paying inside.",
+      "practiceKind": "vocab",
+      "vocabWord": "pump number",
+      "vocabWordSpoken": "pump number",
+      "vocabShortGloss": {
+        "ja": "給油機番号",
+        "ne": "पम्प नम्बर",
+        "zh": "油枪号",
+        "ko": "주유기 번호"
+      },
+      "vocabMeaningEn": "the big number above the gas dispenser you are parked beside",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "pump number",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: pump number",
+        "ja": "重要単語：pump number",
+        "ne": "मुख्य शब्द: pump number",
+        "zh": "核心词汇：pump number",
+        "ko": "핵심 단어: pump number"
+      },
+      "meaning": {
+        "en": "the big number above the gas dispenser you are parked beside",
+        "ja": "車を停めている給油機（ポンプ）の番号",
+        "ne": "तपाईंको गाडी रोकिएको पेट्रोल मेसिनमा लेखिएको पम्प नम्बर",
+        "zh": "你停车旁边那台加油机的编号",
+        "ko": "내 차를 세워 둔 주유기 위에 적힌 번호"
+      },
+      "scene": "directions-map",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-vp-3",
+      "en": "Pump 4 isn't taking my ZIP code, so I'll prepay inside.",
+      "spokenText": "Pump 4 isn't taking my ZIP code, so I'll prepay inside.",
+      "practiceKind": "vocab",
+      "vocabWord": "prepay",
+      "vocabWordSpoken": "prepay",
+      "vocabShortGloss": {
+        "ja": "店内前払い",
+        "ne": "अग्रिम भुक्तानी",
+        "zh": "进店预付",
+        "ko": "선결제"
+      },
+      "vocabMeaningEn": "pay the cashier inside for a set dollar amount before pumping your gas",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "prepay",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: prepay",
+        "ja": "重要単語：prepay",
+        "ne": "मुख्य शब्द: prepay",
+        "zh": "核心词汇：prepay",
+        "ko": "핵심 단어: prepay"
+      },
+      "meaning": {
+        "en": "pay the cashier inside for a set dollar amount before pumping your gas",
+        "ja": "給油する前に店内のレジで金額を指定して先払いすること",
+        "ne": "तेल हाल्नुअघि पसलभित्र क्यासियरलाई निश्चित रकम पहिल्यै तिर्नु",
+        "zh": "加油前先在便利店收银台按金额预付油费",
+        "ko": "주유하기 전에 매장 카운터에서 금액을 정해 미리 결제하기"
+      },
+      "scene": "directions-map",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-vp-4",
+      "en": "Is there an open EV charger near the entrance?",
+      "spokenText": "Is there an open EV charger near the entrance?",
+      "practiceKind": "vocab",
+      "vocabWord": "EV charger",
+      "vocabWordSpoken": "E V charger",
+      "vocabShortGloss": {
+        "ja": "EV充電器",
+        "ne": "ईभी चार्जर",
+        "zh": "电动车充电桩",
+        "ko": "전기차 충전기"
+      },
+      "vocabMeaningEn": "a plug-in charging station for electric vehicles at lots, garages, or rest stops",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "EV charger",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: EV charger",
+        "ja": "重要単語：EV charger",
+        "ne": "मुख्य शब्द: EV charger",
+        "zh": "核心词汇：EV charger",
+        "ko": "핵심 단어: EV charger"
+      },
+      "meaning": {
+        "en": "a plug-in charging station for electric vehicles at lots, garages, or rest stops",
+        "ja": "駐車場やサービスエリアなどにある電気自動車用の充電設備",
+        "ne": "पार्किङ र राजमार्गमा बिजुली गाडी चार्ज गर्ने स्टेसन",
+        "zh": "停车场、车库或高速休息区的电动汽车充电桩",
+        "ko": "주차장이나 휴게소에 설치된 전기차 충전기"
+      },
+      "scene": "directions-map",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-vp-5",
+      "en": "Let's pull over at a supercharger off the highway.",
+      "spokenText": "Let's pull over at a supercharger off the highway.",
+      "practiceKind": "vocab",
+      "vocabWord": "supercharger",
+      "vocabWordSpoken": "supercharger",
+      "vocabShortGloss": {
+        "ja": "急速充電器",
+        "ne": "फास्ट चार्जर",
+        "zh": "超充桩",
+        "ko": "초고속 충전기"
+      },
+      "vocabMeaningEn": "a high-speed DC fast charger that tops up an EV battery in 20 to 30 minutes",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "supercharger",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: supercharger",
+        "ja": "重要単語：supercharger",
+        "ne": "मुख्य शब्द: supercharger",
+        "zh": "核心词汇：supercharger",
+        "ko": "핵심 단어: supercharger"
+      },
+      "meaning": {
+        "en": "a high-speed DC fast charger that tops up an EV battery in 20 to 30 minutes",
+        "ja": "20〜30分ほどでEVバッテリーを一気に充電できる高速充電器",
+        "ne": "२०-३० मिनेटमै बिजुली गाडी छिटो चार्ज गर्ने हाई-स्पिड चार्जर",
+        "zh": "能在二三十分钟内快速补电的高功率直流快充桩",
+        "ko": "20~30분 만에 전기차 배터리를 빠르게 충전하는 초고속 충전기"
+      },
+      "scene": "directions-map",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-vp-6",
+      "en": "I pulled onto the shoulder with a flat tire.",
+      "spokenText": "I pulled onto the shoulder with a flat tire.",
+      "practiceKind": "vocab",
+      "vocabWord": "flat tire",
+      "vocabWordSpoken": "flat tire",
+      "vocabShortGloss": {
+        "ja": "パンク",
+        "ne": "पन्चर टायर",
+        "zh": "爆胎/漏气",
+        "ko": "타이어 펑크"
+      },
+      "vocabMeaningEn": "a car tire that has lost its air from a puncture or leak",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "flat tire",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: flat tire",
+        "ja": "重要単語：flat tire",
+        "ne": "मुख्य शब्द: flat tire",
+        "zh": "核心词汇：flat tire",
+        "ko": "핵심 단어: flat tire"
+      },
+      "meaning": {
+        "en": "a car tire that has lost its air from a puncture or leak",
+        "ja": "釘などを踏んだり空気が抜けたりしてぺちゃんこになったタイヤ",
+        "ne": "हावा निस्किएर दबिएको वा पन्चर भएको गाडीको टायर",
+        "zh": "因扎钉或漏气而瘪掉的轮胎",
+        "ko": "못에 찔리거나 바람이 빠져 주저앉은 타이어"
+      },
+      "scene": "directions-map",
+      "seed": 68,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-vp-7",
+      "en": "Can I drive on the spare until we hit a tire shop?",
+      "spokenText": "Can I drive on the spare until we hit a tire shop?",
+      "practiceKind": "vocab",
+      "vocabWord": "spare",
+      "vocabWordSpoken": "spare",
+      "vocabShortGloss": {
+        "ja": "スペアタイヤ",
+        "ne": "जगेडा टायर",
+        "zh": "备胎",
+        "ko": "스페어타이어"
+      },
+      "vocabMeaningEn": "the backup emergency tire stored in your trunk or under the vehicle",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "spare",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: spare",
+        "ja": "重要単語：spare",
+        "ne": "मुख्य शब्द: spare",
+        "zh": "核心词汇：spare",
+        "ko": "핵심 단어: spare"
+      },
+      "meaning": {
+        "en": "the backup emergency tire stored in your trunk or under the vehicle",
+        "ja": "パンク時に一時的に履き替えるトランク内の応急用スペアタイヤ",
+        "ne": "आपत्कालीन अवस्थामा फेर्न डिकीमा राखिएको जगेडा टायर",
+        "zh": "存放在后备箱或车底的应急备用轮胎",
+        "ko": "펑크 났을 때 임시로 갈아 끼우는 트렁크 속 비상용 타이어"
+      },
+      "scene": "directions-map",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-vp-8",
+      "en": "I keep jumper cables in the trunk.",
+      "spokenText": "I keep jumper cables in the trunk.",
+      "practiceKind": "vocab",
+      "vocabWord": "jumper cables",
+      "vocabWordSpoken": "jumper cables",
+      "vocabShortGloss": {
+        "ja": "ブースターケーブル",
+        "ne": "जम्पर केबल",
+        "zh": "搭电线",
+        "ko": "점프선"
+      },
+      "vocabMeaningEn": "heavy clamp wires used to boost a dead car battery from another running car",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "jumper cables",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: jumper cables",
+        "ja": "重要単語：jumper cables",
+        "ne": "मुख्य शब्द: jumper cables",
+        "zh": "核心词汇：jumper cables",
+        "ko": "핵심 단어: jumper cables"
+      },
+      "meaning": {
+        "en": "heavy clamp wires used to boost a dead car battery from another running car",
+        "ja": "バッテリーが上がった車を別の車とつないで始動させるケーブル",
+        "ne": "अर्को गाडीबाट डाउन भएको ब्याट्री स्टार्ट गर्न जोडिने तार",
+        "zh": "借另一辆车电量启动亏电电瓶的粗夹线",
+        "ko": "방전된 차량 배터리를 다른 차와 연결해 시동을 거는 케이블"
+      },
+      "scene": "directions-map",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-vp-9",
+      "en": "Left my headlights on, and now my battery's dead.",
+      "spokenText": "Left my headlights on, and now my battery's dead.",
+      "practiceKind": "vocab",
+      "vocabWord": "battery dead",
+      "vocabWordSpoken": "battery dead",
+      "vocabShortGloss": {
+        "ja": "バッテリー上がり",
+        "ne": "ब्याट्री डेड",
+        "zh": "电瓶没电",
+        "ko": "배터리 방전"
+      },
+      "vocabMeaningEn": "when a car battery has no charge left so the engine will not start",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "battery's dead",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: battery dead",
+        "ja": "重要単語：battery dead",
+        "ne": "मुख्य शब्द: battery dead",
+        "zh": "核心词汇：battery dead",
+        "ko": "핵심 단어: battery dead"
+      },
+      "meaning": {
+        "en": "when a car battery has no charge left so the engine will not start",
+        "ja": "ライトの消し忘れなどでバッテリーが放電しエンジンがかからない状態",
+        "ne": "चार्ज पूरै सकिएर गाडी स्टार्ट नहुने अवस्था",
+        "zh": "汽车电瓶完全亏电、车子打不着火的状态",
+        "ko": "배터리가 완전히 방전되어 시동이 걸리지 않는 상태"
+      },
+      "scene": "directions-map",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-vp-10",
+      "en": "Could you do a quick brake inspection first?",
+      "spokenText": "Could you do a quick brake inspection first?",
+      "practiceKind": "vocab",
+      "vocabWord": "inspection",
+      "vocabWordSpoken": "inspection",
+      "vocabShortGloss": {
+        "ja": "点検・車検",
+        "ne": "जाँच/इन्सपेक्सन",
+        "zh": "安全检查",
+        "ko": "점검·검사"
+      },
+      "vocabMeaningEn": "a mechanic's safety or diagnostic check before recommending repairs",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "inspection",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: inspection",
+        "ja": "重要単語：inspection",
+        "ne": "मुख्य शब्द: inspection",
+        "zh": "核心词汇：inspection",
+        "ko": "핵심 단어: inspection"
+      },
+      "meaning": {
+        "en": "a mechanic's safety or diagnostic check before recommending repairs",
+        "ja": "修理や車検の前に整備工場で行う安全点検・診断",
+        "ne": "मर्मत गर्नुअघि मेकानिकले गाडीको अवस्था जाँच्ने प्रक्रिया",
+        "zh": "维修或年检前技师做的安全与故障检查",
+        "ko": "수리 전 정비사가 차량 상태를 확인하는 점검·검사"
+      },
+      "scene": "directions-map",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-vp-11",
+      "en": "Someone scraped my front fender in the garage.",
+      "spokenText": "Someone scraped my front fender in the garage.",
+      "practiceKind": "vocab",
+      "vocabWord": "fender",
+      "vocabWordSpoken": "fender",
+      "vocabShortGloss": {
+        "ja": "フェンダー",
+        "ne": "फेन्डर/बडी पाता",
+        "zh": "翼子板",
+        "ko": "펜더·차체 옆면"
+      },
+      "vocabMeaningEn": "the outer body panel curving over each wheel well, often dinged in small scrapes",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "fender",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: fender",
+        "ja": "重要単語：fender",
+        "ne": "मुख्य शब्द: fender",
+        "zh": "核心词汇：fender",
+        "ko": "핵심 단어: fender"
+      },
+      "meaning": {
+        "en": "the outer body panel curving over each wheel well, often dinged in small scrapes",
+        "ja": "タイヤのすぐ上を覆う車体側面の外板パネル（軽い接触で傷つきやすい部分）",
+        "ne": "गाडीको चक्कामाथि ढाक्ने बाहिरी पाता (साना ठक्करमा कोतरिने भाग)",
+        "zh": "车轮上方外侧的车身金属板（轻微刮擦常碰到的位置）",
+        "ko": "바퀴 위쪽을 감싸는 차량 옆면 외판 패널"
+      },
+      "scene": "directions-map",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-vp-12",
+      "en": "I just came in for an oil change today.",
+      "spokenText": "I just came in for an oil change today.",
+      "practiceKind": "vocab",
+      "vocabWord": "oil change",
+      "vocabWordSpoken": "oil change",
+      "vocabShortGloss": {
+        "ja": "オイル交換",
+        "ne": "ओयल चेन्ज",
+        "zh": "换机油",
+        "ko": "엔진오일 교환"
+      },
+      "vocabMeaningEn": "routine maintenance draining old engine oil and replacing the filter",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "oil change",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Gas, EV & Auto Words",
+        "ja": "給油・EV・整備単語",
+        "ne": "इन्धन र मर्मत शब्द",
+        "zh": "加油充电与修车词",
+        "ko": "주유·정비 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: oil change",
+        "ja": "重要単語：oil change",
+        "ne": "मुख्य शब्द: oil change",
+        "zh": "核心词汇：oil change",
+        "ko": "핵심 단어: oil change"
+      },
+      "meaning": {
+        "en": "routine maintenance draining old engine oil and replacing the filter",
+        "ja": "古いエンジンオイルを抜き、新しいオイルとフィルターに交換する定期整備",
+        "ne": "पुरानो इन्जिन ओयल झिकेर नयाँ ओयल र फिल्टर हाल्ने नियमित मर्मत",
+        "zh": "放掉旧机油并更换新机油和滤芯的常规保养",
+        "ko": "오래된 엔진오일과 필터를 새것으로 교체하는 정기 정비"
+      },
+      "scene": "directions-map",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-p-1",
+      "en": "Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?",
+      "spokenText": "Hey, pump four isn't taking my ZIP code. Can I prepay inside?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Happens all the time! You're set on pump 4 - any unused money refunds automatically.",
+        "spokenText": "Happens all the time! You're set on pump four, any unused money refunds automatically."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "Prepaying inside by pump number when your card fails outside - Remember your pump number before walking inside, and don't worry about guessing exact gallons: unused dollars refund automatically if your tank clicks full early.",
+        "ja": "屋外の給油機で郵便番号が通らず、店内でポンプ番号を伝えて前払いする（店に入る前にポンプ番号を覚えておき、金額は多めでも大丈夫です。満タンになって余った分は自動でカードへ返金されます。）",
+        "ne": "पम्पमा ZIP कोड नचल्दा पसलभित्र पम्प नम्बर भनी प्रिपेड तिर्दा (पसलभित्र पस्नुअघि पम्प नम्बर हेरेर जानुस्; ट्याङ्की छिटै भरिएमा बाँकी रकम कार्डमै आफैँ फिर्ता हुन्छ।)",
+        "zh": "加油机刷卡报错时进店按油枪号预付油费（进店前记好油枪编号就行；就算充多了也不用担心，油箱提前加满时差额会自动退回卡里。）",
+        "ko": "단말기 오류 시 매장 안에서 주유기 번호로 선결제하기 (매장에 들어가기 전 주유기 번호만 기억해 두세요. 중간에 가득 차서 남은 금액은 카드로 자동 환불됩니다.)"
+      },
+      "meaning": {
+        "en": "Prepaying inside by pump number when your card fails outside",
+        "ja": "すみません、4番ポンプで郵便番号が通らなくて。中で前払いできますか？",
+        "ne": "ए हजुर, पम्प ४ ले मेरो ZIP कोड लिएन। भित्रै प्रिपेड तिर्न मिल्छ?",
+        "zh": "嗨，4号油枪不认我的邮编，我可以在店里预付吗？",
+        "ko": "저기요, 4번 주유기에서 우편번호가 안 먹히는데 안에서 선결제할 수 있나요?"
+      },
+      "scene": "directions-map",
+      "seed": 75,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l63-p-2",
+      "en": "Could I put $35 on pump 4, please? Just regular unleaded.",
+      "spokenText": "Could I put thirty-five dollars on pump four, please? Just regular unleaded.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Happens all the time! You're set on pump 4 - any unused money refunds automatically.",
+        "spokenText": "Happens all the time! You're set on pump four, any unused money refunds automatically."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "Prepaying inside by pump number when your card fails outside - Remember your pump number before walking inside, and don't worry about guessing exact gallons: unused dollars refund automatically if your tank clicks full early.",
+        "ja": "屋外の給油機で郵便番号が通らず、店内でポンプ番号を伝えて前払いする（店に入る前にポンプ番号を覚えておき、金額は多めでも大丈夫です。満タンになって余った分は自動でカードへ返金されます。）",
+        "ne": "पम्पमा ZIP कोड नचल्दा पसलभित्र पम्प नम्बर भनी प्रिपेड तिर्दा (पसलभित्र पस्नुअघि पम्प नम्बर हेरेर जानुस्; ट्याङ्की छिटै भरिएमा बाँकी रकम कार्डमै आफैँ फिर्ता हुन्छ।)",
+        "zh": "加油机刷卡报错时进店按油枪号预付油费（进店前记好油枪编号就行；就算充多了也不用担心，油箱提前加满时差额会自动退回卡里。）",
+        "ko": "단말기 오류 시 매장 안에서 주유기 번호로 선결제하기 (매장에 들어가기 전 주유기 번호만 기억해 두세요. 중간에 가득 차서 남은 금액은 카드로 자동 환불됩니다.)"
+      },
+      "meaning": {
+        "en": "Prepaying inside by pump number when your card fails outside",
+        "ja": "4番ポンプに35ドル分お願いします。普通のレギュラーガソリンで。",
+        "ne": "पम्प ४ मा ३५ डलरको गरिदिनुस् न। साधारण रेगुलर पेट्रोल भए पुग्छ।",
+        "zh": "麻烦帮我在4号油枪预充35美元好吗？普通无铅汽油就行。",
+        "ko": "4번 주유기에 35달러어치 부탁해요. 일반 무연 휘발유요."
+      },
+      "scene": "directions-map",
+      "seed": 76,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l63-r-1",
+      "en": "Happens all the time! You're set on pump 4 - any unused money refunds automatically.",
+      "spokenText": "Happens all the time! You're set on pump four, any unused money refunds automatically.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?\" (Remember your pump number before walking inside, and don't worry about guessing exact gallons: unused dollars refund automatically if your tank clicks full early.)",
+        "ja": "「Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?」と言われたときの返事（店に入る前にポンプ番号を覚えておき、金額は多めでも大丈夫です。満タンになって余った分は自動でカードへ返金されます。）",
+        "ne": "\"Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?\" भन्दा फर्काउने जवाफ (पसलभित्र पस्नुअघि पम्प नम्बर हेरेर जानुस्; ट्याङ्की छिटै भरिएमा बाँकी रकम कार्डमै आफैँ फिर्ता हुन्छ।)",
+        "zh": "当对方说“Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?”时的回应（进店前记好油枪编号就行；就算充多了也不用担心，油箱提前加满时差额会自动退回卡里。）",
+        "ko": "\"Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?\"라고 말을 걸어왔을 때의 대답 (매장에 들어가기 전 주유기 번호만 기억해 두세요. 중간에 가득 차서 남은 금액은 카드로 자동 환불됩니다.)"
+      },
+      "meaning": {
+        "en": "Prepaying inside by pump number when your card fails outside",
+        "ja": "よくあるんですよ！4番にセットしました。余った金額は自動で返金されますよ。",
+        "ne": "यस्तो भइरहन्छ नि! पम्प ४ सेट भयो - पैसा उब्रिएमा आफैँ फिर्ता हुन्छ।",
+        "zh": "经常这样！4号枪给您开好了，没加完的钱会自动退回。",
+        "ko": "자주 있는 일이에요! 4번 설정됐고, 덜 들어가면 차액은 자동 환불돼요."
+      },
+      "scene": "directions-map",
+      "seed": 77,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l63-p-3",
+      "en": "Could I grab a receipt for pump 4?",
+      "spokenText": "Could I grab a receipt for pump four?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Here you go! Outdoor pump printers run out of paper all the time.",
+        "spokenText": "Here you go! Outdoor pump printers run out of paper all the time."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "Asking for a pump receipt or checking an open EV charger",
+        "ja": "レシートをレジでもらう、またはEV充電器・急速充電器の空きを尋ねる",
+        "ne": "पम्पको बिल माग्दा वा खाली ईभी चार्जर र सुपरचार्जरबारे सोध्दा",
+        "zh": "在柜台补打加油小票或询问空闲充电桩",
+        "ko": "주유 영수증 요청 및 빈 전기차 충전기 확인하기"
+      },
+      "meaning": {
+        "en": "Asking for a pump receipt or checking an open EV charger",
+        "ja": "4番ポンプのレシートを1枚いただけますか？",
+        "ne": "पम्प ४ को बिल पाउन सकिन्छ कि?",
+        "zh": "能帮我打一张4号油枪的小票吗？",
+        "ko": "4번 주유기 영수증 한 장 뽑아 주시겠어요?"
+      },
+      "scene": "directions-map",
+      "seed": 78,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l63-p-4",
+      "en": "Is that supercharger open, or is the EV charger app-only?",
+      "spokenText": "Is that supercharger open, or is the E V charger app only?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Here you go! Outdoor pump printers run out of paper all the time.",
+        "spokenText": "Here you go! Outdoor pump printers run out of paper all the time."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "Asking for a pump receipt or checking an open EV charger",
+        "ja": "レシートをレジでもらう、またはEV充電器・急速充電器の空きを尋ねる",
+        "ne": "पम्पको बिल माग्दा वा खाली ईभी चार्जर र सुपरचार्जरबारे सोध्दा",
+        "zh": "在柜台补打加油小票或询问空闲充电桩",
+        "ko": "주유 영수증 요청 및 빈 전기차 충전기 확인하기"
+      },
+      "meaning": {
+        "en": "Asking for a pump receipt or checking an open EV charger",
+        "ja": "そこの急速充電器は空いていますか？EV充電器はアプリ専用でしょうか？",
+        "ne": "त्यो सुपरचार्जर खाली छ कि ईभी चार्जर एपबाट मात्र चल्ने हो?",
+        "zh": "那个超充桩空着吗，还是这个充电桩只能用App启动？",
+        "ko": "저 초고속 충전기 비어 있나요, 아니면 앱으로만 결제되나요?"
+      },
+      "scene": "directions-map",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-r-2",
+      "en": "Here you go! Outdoor pump printers run out of paper all the time.",
+      "spokenText": "Here you go! Outdoor pump printers run out of paper all the time.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could I grab a receipt for pump 4?\" (Asking for a pump receipt or checking an open EV charger)",
+        "ja": "「Could I grab a receipt for pump 4?」と言われたときの返事（レシートをレジでもらう、またはEV充電器・急速充電器の空きを尋ねる）",
+        "ne": "\"Could I grab a receipt for pump 4?\" भन्दा फर्काउने जवाफ (पम्पको बिल माग्दा वा खाली ईभी चार्जर र सुपरचार्जरबारे सोध्दा)",
+        "zh": "当对方说“Could I grab a receipt for pump 4?”时的回应（在柜台补打加油小票或询问空闲充电桩）",
+        "ko": "\"Could I grab a receipt for pump 4?\"라고 말을 걸어왔을 때의 대답 (주유 영수증 요청 및 빈 전기차 충전기 확인하기)"
+      },
+      "meaning": {
+        "en": "Asking for a pump receipt or checking an open EV charger",
+        "ja": "はいどうぞ！外の給油機はよく紙切れになっちゃうんですよね。",
+        "ne": "ल लिनुस्! बाहिरको पम्पमा कागज सकिइरहन्छ नि।",
+        "zh": "给您小票！外面的油枪经常缺打印纸。",
+        "ko": "여기 있어요! 바깥 주유기는 영수증 용지가 자주 떨어져요."
+      },
+      "scene": "directions-map",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-r-3-chunk1",
+      "en": "Stall 3 is open.",
+      "spokenText": "Stall 3 is open.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could I grab a receipt for pump 4?\" (Asking for a pump receipt or checking an open EV charger)",
+        "ja": "「Could I grab a receipt for pump 4?」と言われたときの返事（レシートをレジでもらう、またはEV充電器・急速充電器の空きを尋ねる）",
+        "ne": "\"Could I grab a receipt for pump 4?\" भन्दा फर्काउने जवाफ (पम्पको बिल माग्दा वा खाली ईभी चार्जर र सुपरचार्जरबारे सोध्दा)",
+        "zh": "当对方说“Could I grab a receipt for pump 4?”时的回应（在柜台补打加油小票或询问空闲充电桩）",
+        "ko": "\"Could I grab a receipt for pump 4?\"라고 말을 걸어왔을 때의 대답 (주유 영수증 요청 및 빈 전기차 충전기 확인하기)"
+      },
+      "meaning": {
+        "en": "Asking for a pump receipt or checking an open EV charger",
+        "ja": "3番が空いていますよ。クレカのタッチかアプリで始められます。",
+        "ne": "३ नम्बर खाली छ - कार्ड ट्याप गर्न वा एपबाट सुरु गर्न मिल्छ।",
+        "zh": "3号桩空着 - 可以直接刷银行卡或用应用启动。",
+        "ko": "3번 자리 비어 있어요. 카드 태그하시거나 앱으로 시작하시면 돼요."
+      },
+      "scene": "directions-map",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-r-3-chunk2",
+      "en": "You can tap a credit card or start it in the app.",
+      "spokenText": "You can tap a credit card or start it in the app.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could I grab a receipt for pump 4?\" (Asking for a pump receipt or checking an open EV charger)",
+        "ja": "「Could I grab a receipt for pump 4?」と言われたときの返事（レシートをレジでもらう、またはEV充電器・急速充電器の空きを尋ねる）",
+        "ne": "\"Could I grab a receipt for pump 4?\" भन्दा फर्काउने जवाफ (पम्पको बिल माग्दा वा खाली ईभी चार्जर र सुपरचार्जरबारे सोध्दा)",
+        "zh": "当对方说“Could I grab a receipt for pump 4?”时的回应（在柜台补打加油小票或询问空闲充电桩）",
+        "ko": "\"Could I grab a receipt for pump 4?\"라고 말을 걸어왔을 때의 대답 (주유 영수증 요청 및 빈 전기차 충전기 확인하기)"
+      },
+      "meaning": {
+        "en": "Asking for a pump receipt or checking an open EV charger",
+        "ja": "3番が空いていますよ。クレカのタッチかアプリで始められます。",
+        "ne": "३ नम्बर खाली छ - कार्ड ट्याप गर्न वा एपबाट सुरु गर्न मिल्छ।",
+        "zh": "3号桩空着 - 可以直接刷银行卡或用应用启动。",
+        "ko": "3번 자리 비어 있어요. 카드 태그하시거나 앱으로 시작하시면 돼요."
+      },
+      "scene": "directions-map",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-p-5",
+      "en": "Excuse me, is street parking free here after 6?",
+      "spokenText": "Excuse me, is street parking free here after six?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Free after 6, just pay the parking meter until then!",
+        "spokenText": "Free after six, just pay the parking meter until then!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "Double-checking stacked street-parking signs & meters - A 3-second sidewalk check beats a $90 parking ticket.",
+        "ja": "重なった駐車標識とパーキングメーターのルールを確認する（歩道で一言確かめるだけで、高額な駐車違反切符を防げます。）",
+        "ne": "खप्टिएका सडक पार्किङ साइन र मिटर नियम पक्का गर्दा (फुटपाथमा एक वचन सोधिदिँदा महँगो पार्किङ जरिवानाबाट बचिन्छ।)",
+        "zh": "核实多层路边停车牌和收费计时表规则（在路边顺口确认一句，总比吃一张90美元罚单强。）",
+        "ko": "겹쳐 붙은 주차 표지판과 파킹 미터 규정 확인하기 (인도에서 짧게 한 번 확인하는 편이 비싼 주차 위반 딱지를 떼이는 것보다 훨씬 나아요.)"
+      },
+      "meaning": {
+        "en": "Double-checking stacked street-parking signs & meters",
+        "ja": "すみません、ここは6時以降なら路上駐車は無料ですか？",
+        "ne": "माफ गर्नुस्, यहाँ ६ बजेपछि सडकमा पार्क गर्दा पैसा लाग्दैन हो?",
+        "zh": "打扰一下，这儿6点以后路边停车免费吗？",
+        "ko": "실례지만, 여기 6시 이후에는 노상 주차가 무료인가요?"
+      },
+      "scene": "directions-map",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-p-6",
+      "en": "Is this spot two-hour parking or permit only?",
+      "spokenText": "Is this spot two-hour parking or permit only?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Free after 6, just pay the parking meter until then!",
+        "spokenText": "Free after six, just pay the parking meter until then!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "Double-checking stacked street-parking signs & meters - A 3-second sidewalk check beats a $90 parking ticket.",
+        "ja": "重なった駐車標識とパーキングメーターのルールを確認する（歩道で一言確かめるだけで、高額な駐車違反切符を防げます。）",
+        "ne": "खप्टिएका सडक पार्किङ साइन र मिटर नियम पक्का गर्दा (फुटपाथमा एक वचन सोधिदिँदा महँगो पार्किङ जरिवानाबाट बचिन्छ।)",
+        "zh": "核实多层路边停车牌和收费计时表规则（在路边顺口确认一句，总比吃一张90美元罚单强。）",
+        "ko": "겹쳐 붙은 주차 표지판과 파킹 미터 규정 확인하기 (인도에서 짧게 한 번 확인하는 편이 비싼 주차 위반 딱지를 떼이는 것보다 훨씬 나아요.)"
+      },
+      "meaning": {
+        "en": "Double-checking stacked street-parking signs & meters",
+        "ja": "ここは2時間まで駐車OKですか、それとも許可証が必要ですか？",
+        "ne": "यो ठाउँमा दुई घण्टा पार्क गर्न मिल्ने हो कि परमिट भएकालाई मात्र हो?",
+        "zh": "这个车位是限停两小时，还是只限持证车辆？",
+        "ko": "이 자리는 2시간 주차 가능 구역인가요, 아니면 거주자 허가증 전용인가요?"
+      },
+      "scene": "directions-map",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-r-4",
+      "en": "Free after 6, just pay the parking meter until then!",
+      "spokenText": "Free after six, just pay the parking meter until then!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, is street parking free here after 6?\" (A 3-second sidewalk check beats a $90 parking ticket.)",
+        "ja": "「Excuse me, is street parking free here after 6?」と言われたときの返事（歩道で一言確かめるだけで、高額な駐車違反切符を防げます。）",
+        "ne": "\"Excuse me, is street parking free here after 6?\" भन्दा फर्काउने जवाफ (फुटपाथमा एक वचन सोधिदिँदा महँगो पार्किङ जरिवानाबाट बचिन्छ।)",
+        "zh": "当对方说“Excuse me, is street parking free here after 6?”时的回应（在路边顺口确认一句，总比吃一张90美元罚单强。）",
+        "ko": "\"Excuse me, is street parking free here after 6?\"라고 말을 걸어왔을 때의 대답 (인도에서 짧게 한 번 확인하는 편이 비싼 주차 위반 딱지를 떼이는 것보다 훨씬 나아요.)"
+      },
+      "meaning": {
+        "en": "Double-checking stacked street-parking signs & meters",
+        "ja": "6時以降は無料ですよ。それまではパーキングメーターで払ってね！",
+        "ne": "६ बजेपछि नि:शुल्क छ, त्यतिन्जेल पार्किङ मिटरमा तिर्नुस् है!",
+        "zh": "6点后免费，在那之前在计时表付下费就行！",
+        "ko": "6시 이후엔 무료예요, 그전까지만 파킹 미터에 결제하시면 돼요!"
+      },
+      "scene": "directions-map",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-r-5",
+      "en": "Two hours free, just watch out for street sweeping tomorrow morning.",
+      "spokenText": "Two hours free, just watch out for street sweeping tomorrow morning.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, is street parking free here after 6?\" (A 3-second sidewalk check beats a $90 parking ticket.)",
+        "ja": "「Excuse me, is street parking free here after 6?」と言われたときの返事（歩道で一言確かめるだけで、高額な駐車違反切符を防げます。）",
+        "ne": "\"Excuse me, is street parking free here after 6?\" भन्दा फर्काउने जवाफ (फुटपाथमा एक वचन सोधिदिँदा महँगो पार्किङ जरिवानाबाट बचिन्छ।)",
+        "zh": "当对方说“Excuse me, is street parking free here after 6?”时的回应（在路边顺口确认一句，总比吃一张90美元罚单强。）",
+        "ko": "\"Excuse me, is street parking free here after 6?\"라고 말을 걸어왔을 때의 대답 (인도에서 짧게 한 번 확인하는 편이 비싼 주차 위반 딱지를 떼이는 것보다 훨씬 나아요.)"
+      },
+      "meaning": {
+        "en": "Double-checking stacked street-parking signs & meters",
+        "ja": "2時間無料ですよ。ただ明日の朝の道路清掃の時間帯には気をつけてね。",
+        "ne": "दुई घण्टा नि:शुल्क छ, भोलि बिहान सडक सरसफाइ हुने समय चाहिँ ख्याल गर्नुहोला।",
+        "zh": "两小时免费，不过留意一下明早有街道清扫。",
+        "ko": "2시간 무료인데, 내일 아침 도로 물청소 시간만 조심하세요."
+      },
+      "scene": "directions-map",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-p-7",
+      "en": "Careful parking there - they tow right at 4 PM, and tomorrow is street sweeping.",
+      "spokenText": "Careful parking there, they tow right at four P M, and tomorrow is street sweeping.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Oh wow, thanks for the heads-up! Moving now.",
+        "spokenText": "Oh wow, thanks for the heads-up! Moving now."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "Thanking a local for a tow-zone heads-up",
+        "ja": "レッカー移動の時間帯を教えてくれた人にお礼を言う",
+        "ne": "गाडी तान्ने समयबारे सचेत गराउने व्यक्तिलाई धन्यवाद दिँदा",
+        "zh": "感谢路人提醒即将到点的拖车禁停时段",
+        "ko": "견인 단속 시간을 알려 준 사람에게 고마움 전하기"
+      },
+      "meaning": {
+        "en": "Thanking a local for a tow-zone heads-up",
+        "ja": "そこに停めるの気をつけて。4時ちょうどにレッカーされますし、明日は道路清掃ですよ。",
+        "ne": "त्यहाँ पार्क गर्दा विचार गर्नुस् है - ठीक ४ बजे गाडी टो गर्छन्, अनि भोलि सडक सरसफाइ छ।",
+        "zh": "停那儿当心点 - 下午4点准时拖车，而且明天有街道清扫。",
+        "ko": "거기 주차 조심하세요. 4시 정각에 바로 견인해 가고 내일은 도로 물청소 날이거든요."
+      },
+      "scene": "directions-map",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-r-6",
+      "en": "Oh wow, thanks for the heads-up! Moving now.",
+      "spokenText": "Oh wow, thanks for the heads-up! Moving now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Gas, EV & Parking",
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
+      },
+      "contextCue": {
+        "en": "When someone says \"Careful parking there - they tow right at 4 PM, and tomorrow is street sweeping.\" (Thanking a local for a tow-zone heads-up)",
+        "ja": "「Careful parking there - they tow right at 4 PM, and tomorrow is street sweeping.」と言われたときの返事（レッカー移動の時間帯を教えてくれた人にお礼を言う）",
+        "ne": "\"Careful parking there - they tow right at 4 PM, and tomorrow is street sweeping.\" भन्दा फर्काउने जवाफ (गाडी तान्ने समयबारे सचेत गराउने व्यक्तिलाई धन्यवाद दिँदा)",
+        "zh": "当对方说“Careful parking there - they tow right at 4 PM, and tomorrow is street sweeping.”时的回应（感谢路人提醒即将到点的拖车禁停时段）",
+        "ko": "\"Careful parking there - they tow right at 4 PM, and tomorrow is street sweeping.\"라고 말을 걸어왔을 때의 대답 (견인 단속 시간을 알려 준 사람에게 고마움 전하기)"
+      },
+      "meaning": {
+        "en": "Thanking a local for a tow-zone heads-up",
+        "ja": "うわあ、教えてくれて助かりました！今すぐ動かします。",
+        "ne": "ओहो, समयमै भनिदिनुभएकोमा धन्यवाद! म अहिल्यै गाडी सार्छु।",
+        "zh": "哇，太感谢提醒了！我现在就挪车。",
+        "ko": "아이고, 미리 알려 주셔서 정말 감사해요! 지금 바로 차 뺄게요."
+      },
+      "scene": "directions-map",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-p-8-chunk1",
+      "en": "Hey, so sorry to bother you - my battery's dead.",
+      "spokenText": "Hey, so sorry to bother you, my battery's dead.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure thing! I keep jumper cables in my trunk - let me pull closer.",
+        "spokenText": "Sure thing! I keep jumper cables in my trunk, let me pull closer."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "Asking another driver for a battery jump in a parking lot - Opening with \"so sorry to bother you\" and \"Any chance you have...\" makes a parking-lot favor feel low-pressure.",
+        "ja": "駐車場でバッテリーが上がったときに近くのドライバーへ助けを求める（\"so sorry to bother you\" と \"Any chance you have...\" を添えると、相手もプレッシャーなく応じやすくなります。）",
+        "ne": "पार्किङमा ब्याट्री डेड हुँदा नजिकैको ड्राइभरसँग जम्प स्टार्ट माग्दा (\"so sorry to bother you\" र \"Any chance you have...\" भन्दा मद्दत माग्न सहज र विनम्र सुनिन्छ।)",
+        "zh": "在停车场电瓶亏电时礼貌向附近车主借电启动（先说“so sorry to bother you”再加“Any chance you have...”，客气又不会让对方感到为难。）",
+        "ko": "주차장에서 배터리 방전 시 근처 운전자에게 점프 부탁하기 (\"so sorry to bother you\"와 \"Any chance you have...\"로 시작하면 상대가 부담 없이 도와주기 좋아요.)"
+      },
+      "meaning": {
+        "en": "Asking another driver for a battery jump in a parking lot",
+        "ja": "すみません、お忙しいところ申し訳ないのですが、バッテリーが上がってしまって。もしやブースターケーブルをお持ちですか？",
+        "ne": "माफ गर्नुस् है, दुःख दिएँ - मेरो ब्याट्री डेड भएछ। कतै तपाईंसँग जम्पर केबल छ कि?",
+        "zh": "嗨，真不好意思打扰您 - 我电瓶没电了，请问车上刚好有搭电线吗？",
+        "ko": "저기 죄송한데, 제 차 배터리가 방전돼서요. 혹시 점프선 가지고 계신가요?"
+      },
+      "scene": "directions-map",
+      "seed": 89,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l63-p-8-chunk2",
+      "en": "Any chance you have jumper cables?",
+      "spokenText": "Any chance you have jumper cables?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "Asking another driver for a battery jump in a parking lot - Opening with \"so sorry to bother you\" and \"Any chance you have...\" makes a parking-lot favor feel low-pressure.",
+        "ja": "駐車場でバッテリーが上がったときに近くのドライバーへ助けを求める（\"so sorry to bother you\" と \"Any chance you have...\" を添えると、相手もプレッシャーなく応じやすくなります。）",
+        "ne": "पार्किङमा ब्याट्री डेड हुँदा नजिकैको ड्राइभरसँग जम्प स्टार्ट माग्दा (\"so sorry to bother you\" र \"Any chance you have...\" भन्दा मद्दत माग्न सहज र विनम्र सुनिन्छ।)",
+        "zh": "在停车场电瓶亏电时礼貌向附近车主借电启动（先说“so sorry to bother you”再加“Any chance you have...”，客气又不会让对方感到为难。）",
+        "ko": "주차장에서 배터리 방전 시 근처 운전자에게 점프 부탁하기 (\"so sorry to bother you\"와 \"Any chance you have...\"로 시작하면 상대가 부담 없이 도와주기 좋아요.)"
+      },
+      "meaning": {
+        "en": "Asking another driver for a battery jump in a parking lot",
+        "ja": "すみません、お忙しいところ申し訳ないのですが、バッテリーが上がってしまって。もしやブースターケーブルをお持ちですか？",
+        "ne": "माफ गर्नुस् है, दुःख दिएँ - मेरो ब्याट्री डेड भएछ। कतै तपाईंसँग जम्पर केबल छ कि?",
+        "zh": "嗨，真不好意思打扰您 - 我电瓶没电了，请问车上刚好有搭电线吗？",
+        "ko": "저기 죄송한데, 제 차 배터리가 방전돼서요. 혹시 점프선 가지고 계신가요?"
+      },
+      "scene": "directions-map",
+      "seed": 90,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l63-p-9",
+      "en": "Do you have two minutes to give me a jump?",
+      "spokenText": "Do you have two minutes to give me a jump?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure thing! I keep jumper cables in my trunk - let me pull closer.",
+        "spokenText": "Sure thing! I keep jumper cables in my trunk, let me pull closer."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "Asking another driver for a battery jump in a parking lot - Opening with \"so sorry to bother you\" and \"Any chance you have...\" makes a parking-lot favor feel low-pressure.",
+        "ja": "駐車場でバッテリーが上がったときに近くのドライバーへ助けを求める（\"so sorry to bother you\" と \"Any chance you have...\" を添えると、相手もプレッシャーなく応じやすくなります。）",
+        "ne": "पार्किङमा ब्याट्री डेड हुँदा नजिकैको ड्राइभरसँग जम्प स्टार्ट माग्दा (\"so sorry to bother you\" र \"Any chance you have...\" भन्दा मद्दत माग्न सहज र विनम्र सुनिन्छ।)",
+        "zh": "在停车场电瓶亏电时礼貌向附近车主借电启动（先说“so sorry to bother you”再加“Any chance you have...”，客气又不会让对方感到为难。）",
+        "ko": "주차장에서 배터리 방전 시 근처 운전자에게 점프 부탁하기 (\"so sorry to bother you\"와 \"Any chance you have...\"로 시작하면 상대가 부담 없이 도와주기 좋아요.)"
+      },
+      "meaning": {
+        "en": "Asking another driver for a battery jump in a parking lot",
+        "ja": "2分ほどジャンプスタートを手伝っていただけませんか？",
+        "ne": "दुई मिनेट समय दिएर जम्प गरिदिन मिल्छ कि?",
+        "zh": "能耽误您两分钟帮我搭个电吗？",
+        "ko": "2분만 시간 내서 점프 좀 도와주실 수 있을까요?"
+      },
+      "scene": "directions-map",
+      "seed": 91,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l63-r-7",
+      "en": "Sure thing! I keep jumper cables in my trunk - let me pull closer.",
+      "spokenText": "Sure thing! I keep jumper cables in my trunk, let me pull closer.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, so sorry to bother you - my battery's dead. Any chance you have jumper cables?\" (Opening with \"so sorry to bother you\" and \"Any chance you have...\" makes a parking-lot favor feel low-pressure.)",
+        "ja": "「Hey, so sorry to bother you - my battery's dead. Any chance you have jumper cables?」と言われたときの返事（\"so sorry to bother you\" と \"Any chance you have...\" を添えると、相手もプレッシャーなく応じやすくなります。）",
+        "ne": "\"Hey, so sorry to bother you - my battery's dead. Any chance you have jumper cables?\" भन्दा फर्काउने जवाफ (\"so sorry to bother you\" र \"Any chance you have...\" भन्दा मद्दत माग्न सहज र विनम्र सुनिन्छ।)",
+        "zh": "当对方说“Hey, so sorry to bother you - my battery's dead. Any chance you have jumper cables?”时的回应（先说“so sorry to bother you”再加“Any chance you have...”，客气又不会让对方感到为难。）",
+        "ko": "\"Hey, so sorry to bother you - my battery's dead. Any chance you have jumper cables?\"라고 말을 걸어왔을 때의 대답 (\"so sorry to bother you\"와 \"Any chance you have...\"로 시작하면 상대가 부담 없이 도와주기 좋아요.)"
+      },
+      "meaning": {
+        "en": "Asking another driver for a battery jump in a parking lot",
+        "ja": "もちろんです！トランクにケーブルがあるので、車を寄せますね。",
+        "ne": "भइहाल्छ नि! मेरो डिकीमा जम्पर केबल छ - गाडी अलि नजिक ल्याउँछु है।",
+        "zh": "没问题！我后备箱备着搭电线，我把车开近一点。",
+        "ko": "물론이죠! 트렁크에 점프선 있어요. 차 좀 가까이 댈게요."
+      },
+      "scene": "directions-map",
+      "seed": 92,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l63-p-10",
+      "en": "I have a flat tire on the shoulder of I-95 northbound, near Exit 14.",
+      "spokenText": "I have a flat tire on the shoulder of I ninety-five northbound, near Exit fourteen.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got your location locked in - the tow truck is about 25 minutes out.",
+        "spokenText": "Got your location locked in, the tow truck is about twenty-five minutes out."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "Calling roadside assistance for a flat tire or tow - Always name the highway direction (northbound/southbound) and nearest exit number so roadside trucks find you fast.",
+        "ja": "パンクや故障でロードサービスに場所と到着時刻を確認する（高速道路の進行方向と一番近い出口番号を伝えると、救援車がすぐ見つけてくれます。）",
+        "ne": "टायर पन्चर वा टो-ट्रकका लागि रोडसाइड सहायता बोलाउँदा (हाइवेको दिशा र नजिकको एक्जिट नम्बर बताउँदा उद्धार टोलीले चाँडै भेट्टाउँछ।)",
+        "zh": "爆胎或需要拖车时呼叫道路救援并询问到达时间（报出高速行驶方向和最近的出口编号，救援车能最快找到你。）",
+        "ko": "타이어 펑크·견인을 위해 긴급 출동 위치 알리고 도착 시간 묻기 (고속도로 진행 방향과 가장 가까운 출구 번호를 말해주면 출동 기사가 빠르게 찾을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Calling roadside assistance for a flat tire or tow",
+        "ja": "I-95北行きの14番出口付近の路肩で、タイヤがパンクして止まっています。",
+        "ne": "म I-95 नर्थबाउन्डको एक्जिट १४ नजिकै सडकको छेउमा टायर पन्चर भएर रोकिएको छु।",
+        "zh": "我车胎爆了，停在I-95北向靠近14号出口的路肩上。",
+        "ko": "I-95 북쪽 방향 14번 출구 근처 갓길에서 타이어가 펑크 나 멈춰 있어요."
+      },
+      "scene": "directions-map",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-p-11",
+      "en": "I don't have a spare - what's the ETA on the tow truck?",
+      "spokenText": "I don't have a spare, what's the E T A on the tow truck?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got your location locked in - the tow truck is about 25 minutes out.",
+        "spokenText": "Got your location locked in, the tow truck is about twenty-five minutes out."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "Calling roadside assistance for a flat tire or tow - Always name the highway direction (northbound/southbound) and nearest exit number so roadside trucks find you fast.",
+        "ja": "パンクや故障でロードサービスに場所と到着時刻を確認する（高速道路の進行方向と一番近い出口番号を伝えると、救援車がすぐ見つけてくれます。）",
+        "ne": "टायर पन्चर वा टो-ट्रकका लागि रोडसाइड सहायता बोलाउँदा (हाइवेको दिशा र नजिकको एक्जिट नम्बर बताउँदा उद्धार टोलीले चाँडै भेट्टाउँछ।)",
+        "zh": "爆胎或需要拖车时呼叫道路救援并询问到达时间（报出高速行驶方向和最近的出口编号，救援车能最快找到你。）",
+        "ko": "타이어 펑크·견인을 위해 긴급 출동 위치 알리고 도착 시간 묻기 (고속도로 진행 방향과 가장 가까운 출구 번호를 말해주면 출동 기사가 빠르게 찾을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Calling roadside assistance for a flat tire or tow",
+        "ja": "スペアタイヤがないんです。レッカー車はあとどれくらいで着きますか？",
+        "ne": "मसँग जगेडा टायर छैन - टो-ट्रक आइपुग्न कति समय लाग्ला?",
+        "zh": "我车上没有备胎 - 拖车大概多久能到？",
+        "ko": "스페어타이어가 없어요. 견인차 도착 예정 시간이 얼마나 되나요?"
+      },
+      "scene": "directions-map",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-r-8",
+      "en": "Got your location locked in - the tow truck is about 25 minutes out.",
+      "spokenText": "Got your location locked in, the tow truck is about twenty-five minutes out.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "When someone says \"I have a flat tire on the shoulder of I-95 northbound, near Exit 14.\" (Always name the highway direction (northbound/southbound) and nearest exit number so roadside trucks find you fast.)",
+        "ja": "「I have a flat tire on the shoulder of I-95 northbound, near Exit 14.」と言われたときの返事（高速道路の進行方向と一番近い出口番号を伝えると、救援車がすぐ見つけてくれます。）",
+        "ne": "\"I have a flat tire on the shoulder of I-95 northbound, near Exit 14.\" भन्दा फर्काउने जवाफ (हाइवेको दिशा र नजिकको एक्जिट नम्बर बताउँदा उद्धार टोलीले चाँडै भेट्टाउँछ।)",
+        "zh": "当对方说“I have a flat tire on the shoulder of I-95 northbound, near Exit 14.”时的回应（报出高速行驶方向和最近的出口编号，救援车能最快找到你。）",
+        "ko": "\"I have a flat tire on the shoulder of I-95 northbound, near Exit 14.\"라고 말을 걸어왔을 때의 대답 (고속도로 진행 방향과 가장 가까운 출구 번호를 말해주면 출동 기사가 빠르게 찾을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Calling roadside assistance for a flat tire or tow",
+        "ja": "場所を登録しました。レッカー車はあと25分ほどで到着します。",
+        "ne": "तपाईंको ठाउँ टिपियो - टो-ट्रक करिब २५ मिनेटमा आइपुग्छ।",
+        "zh": "位置记下了 - 拖车大约25分钟后到达。",
+        "ko": "위치 접수됐어요. 견인차는 약 25분 뒤에 도착합니다."
+      },
+      "scene": "directions-map",
+      "seed": 95,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-p-12",
+      "en": "The check-engine light came on, and the brakes are squeaking.",
+      "spokenText": "The check-engine light came on, and the brakes are squeaking.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got those noted down - we'll run an inspection and check everything out.",
+        "spokenText": "Got those noted down, we'll run an inspection and check everything out."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "Describing car symptoms & fender scrapes at drop-off - Describing exact sounds (\"squeaking\") and which corner of the car is affected helps the mechanic diagnose faster.",
+        "ja": "受付で警告灯・異音・タイヤの空気漏れやフェンダーの傷を伝える（「キーキー鳴る（squeaking）」などの音の種類と、「右後ろ（back right）」など位置を具体的に伝えると診断が早くなります。）",
+        "ne": "वर्कशपमा गाडीको समस्या, टायर र फेन्डरको कोतरिएको दाग बताउँदा (आवाजको किसिम र कुन साइडको चक्का वा भाग हो स्पष्ट भन्दा मेकानिकलाई समस्या पत्ता लगाउन सजिलो हुन्छ।)",
+        "zh": "交车时描述车辆故障灯、异响与翼子板刮擦（说清异响类型和具体哪个位置的轮胎或车身，技师排查起来最快。）",
+        "ko": "정비소 접수 시 차량 증상과 펜더 긁힘 설명하기 (어디서 어떤 소리가 나는지 구체적인 위치와 증상을 함께 말하면 정비사가 훨씬 빨리 진단해요.)"
+      },
+      "meaning": {
+        "en": "Describing car symptoms & fender scrapes at drop-off",
+        "ja": "エンジン警告灯がついて、ブレーキからキーキー音がします。",
+        "ne": "चेक-इञ्जिन लाइट बल्यो, अनि ब्रेक लगाउँदा चुइँय्य आवाज आइरहेको छ।",
+        "zh": "发动机故障灯亮了，而且踩刹车时吱吱响。",
+        "ko": "엔진 경고등이 들어왔고, 브레이크 밟을 때 끼익 소리가 나요."
+      },
+      "scene": "directions-map",
+      "seed": 96,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-p-13",
+      "en": "My back right tire keeps losing air, and someone scraped my fender.",
+      "spokenText": "My back right tire keeps losing air, and someone scraped my fender.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got those noted down - we'll run an inspection and check everything out.",
+        "spokenText": "Got those noted down, we'll run an inspection and check everything out."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "Describing car symptoms & fender scrapes at drop-off - Describing exact sounds (\"squeaking\") and which corner of the car is affected helps the mechanic diagnose faster.",
+        "ja": "受付で警告灯・異音・タイヤの空気漏れやフェンダーの傷を伝える（「キーキー鳴る（squeaking）」などの音の種類と、「右後ろ（back right）」など位置を具体的に伝えると診断が早くなります。）",
+        "ne": "वर्कशपमा गाडीको समस्या, टायर र फेन्डरको कोतरिएको दाग बताउँदा (आवाजको किसिम र कुन साइडको चक्का वा भाग हो स्पष्ट भन्दा मेकानिकलाई समस्या पत्ता लगाउन सजिलो हुन्छ।)",
+        "zh": "交车时描述车辆故障灯、异响与翼子板刮擦（说清异响类型和具体哪个位置的轮胎或车身，技师排查起来最快。）",
+        "ko": "정비소 접수 시 차량 증상과 펜더 긁힘 설명하기 (어디서 어떤 소리가 나는지 구체적인 위치와 증상을 함께 말하면 정비사가 훨씬 빨리 진단해요.)"
+      },
+      "meaning": {
+        "en": "Describing car symptoms & fender scrapes at drop-off",
+        "ja": "右後ろのタイヤから空気が抜けていて、フェンダーも擦られてしまいました。",
+        "ne": "पछाडि दाहिने टायरबाट हावा कम भइरहेको छ, अनि कसैले फेन्डर कोतर्‍यो।",
+        "zh": "我的右后轮一直在漏气，而且翼子板被人擦伤了。",
+        "ko": "오른쪽 뒷바퀴 바람이 자꾸 빠지고, 누가 제 펜더를 긁었어요."
+      },
+      "scene": "directions-map",
+      "seed": 97,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-r-9a",
+      "en": "Got those noted down - we'll run an inspection and check everything out.",
+      "spokenText": "Got those noted down, we'll run an inspection and check everything out.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "When someone says \"The check-engine light came on, and the brakes are squeaking.\" (Describing exact sounds (\"squeaking\") and which corner of the car is affected helps the mechanic diagnose faster.)",
+        "ja": "「The check-engine light came on, and the brakes are squeaking.」と言われたときの返事（「キーキー鳴る（squeaking）」などの音の種類と、「右後ろ（back right）」など位置を具体的に伝えると診断が早くなります。）",
+        "ne": "\"The check-engine light came on, and the brakes are squeaking.\" भन्दा फर्काउने जवाफ (आवाजको किसिम र कुन साइडको चक्का वा भाग हो स्पष्ट भन्दा मेकानिकलाई समस्या पत्ता लगाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“The check-engine light came on, and the brakes are squeaking.”时的回应（说清异响类型和具体哪个位置的轮胎或车身，技师排查起来最快。）",
+        "ko": "\"The check-engine light came on, and the brakes are squeaking.\"라고 말을 걸어왔을 때의 대답 (어디서 어떤 소리가 나는지 구체적인 위치와 증상을 함께 말하면 정비사가 훨씬 빨리 진단해요.)"
+      },
+      "meaning": {
+        "en": "Describing car symptoms & fender scrapes at drop-off",
+        "ja": "症状メモしました。これから点検して一通り確認しますね。",
+        "ne": "ती सबै टिपियो - हामी इन्सपेक्सन गरेर सबै कुरा जाँच गर्छौँ।",
+        "zh": "这些我都记下了，我们先做个检查把问题都查清楚。",
+        "ko": "말씀하신 부분 다 적었어요. 점검하면서 전체적으로 살펴볼게요."
+      },
+      "scene": "directions-map",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-p-14-chunk1",
+      "en": "Could you call me with a written estimate before doing any work?",
+      "spokenText": "Could you call me with a written estimate before doing any work?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course - we'll finish the inspection and call with your written estimate before touching anything.",
+        "spokenText": "Of course, we'll finish the inspection and call with your written estimate before touching anything."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "Requesting a written estimate & pickup time upfront - Requesting a written estimate upfront protects you from unauthorized repairs before they turn a wrench.",
+        "ja": "作業前に書面の見積もりと仕上がり予定時刻を確認する（作業を始める前に書面見積もりをお願いしておくと、勝手な追加整備や高額請求を防げます。）",
+        "ne": "काम थाल्नुअघि लिखित इस्टिमेट र गाडी तयार हुने समय सोध्दा (काम थाल्नुअघि नै लिखित इस्टिमेट माग्दा अनावश्यक खर्च लाग्नबाट बचिन्छ।)",
+        "zh": "修车前索要书面报价单并确认取车时间（动手修之前要求先给书面报价，能有效防止出现未经同意的费用。）",
+        "ko": "작업 전 서면 견적서와 완료 예정 시간 요청하기 (승인 전에 서면 견적부터 받으면 원치 않는 추가 수리비 청구를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting a written estimate & pickup time upfront",
+        "ja": "作業を始める前に書面の見積もりを出して電話してもらえますか？だいたい何時ごろ終わりますか？",
+        "ne": "कुनै काम थाल्नुअघि लिखित इस्टिमेटसहित फोन गरिदिन मिल्छ? अन्दाजी कति बजे तयार होला?",
+        "zh": "动手修之前能先打电话给我一份书面报价吗？大概什么时候能好？",
+        "ko": "작업 전에 서면 견적으로 먼저 전화 주실 수 있나요? 대략 언제쯤 완료될까요?"
+      },
+      "scene": "directions-map",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-p-14-chunk2",
+      "en": "Roughly when will it be ready?",
+      "spokenText": "Roughly when will it be ready?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "Requesting a written estimate & pickup time upfront - Requesting a written estimate upfront protects you from unauthorized repairs before they turn a wrench.",
+        "ja": "作業前に書面の見積もりと仕上がり予定時刻を確認する（作業を始める前に書面見積もりをお願いしておくと、勝手な追加整備や高額請求を防げます。）",
+        "ne": "काम थाल्नुअघि लिखित इस्टिमेट र गाडी तयार हुने समय सोध्दा (काम थाल्नुअघि नै लिखित इस्टिमेट माग्दा अनावश्यक खर्च लाग्नबाट बचिन्छ।)",
+        "zh": "修车前索要书面报价单并确认取车时间（动手修之前要求先给书面报价，能有效防止出现未经同意的费用。）",
+        "ko": "작업 전 서면 견적서와 완료 예정 시간 요청하기 (승인 전에 서면 견적부터 받으면 원치 않는 추가 수리비 청구를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting a written estimate & pickup time upfront",
+        "ja": "作業を始める前に書面の見積もりを出して電話してもらえますか？だいたい何時ごろ終わりますか？",
+        "ne": "कुनै काम थाल्नुअघि लिखित इस्टिमेटसहित फोन गरिदिन मिल्छ? अन्दाजी कति बजे तयार होला?",
+        "zh": "动手修之前能先打电话给我一份书面报价吗？大概什么时候能好？",
+        "ko": "작업 전에 서면 견적으로 먼저 전화 주실 수 있나요? 대략 언제쯤 완료될까요?"
+      },
+      "scene": "directions-map",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-r-9",
+      "en": "Of course - we'll finish the inspection and call with your written estimate before touching anything.",
+      "spokenText": "Of course, we'll finish the inspection and call with your written estimate before touching anything.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "When someone says \"Could you call me with a written estimate before doing any work? Roughly when will it be ready?\" (Requesting a written estimate upfront protects you from unauthorized repairs before they turn a wrench.)",
+        "ja": "「Could you call me with a written estimate before doing any work? Roughly when will it be ready?」と言われたときの返事（作業を始める前に書面見積もりをお願いしておくと、勝手な追加整備や高額請求を防げます。）",
+        "ne": "\"Could you call me with a written estimate before doing any work? Roughly when will it be ready?\" भन्दा फर्काउने जवाफ (काम थाल्नुअघि नै लिखित इस्टिमेट माग्दा अनावश्यक खर्च लाग्नबाट बचिन्छ।)",
+        "zh": "当对方说“Could you call me with a written estimate before doing any work? Roughly when will it be ready?”时的回应（动手修之前要求先给书面报价，能有效防止出现未经同意的费用。）",
+        "ko": "\"Could you call me with a written estimate before doing any work? Roughly when will it be ready?\"라고 말을 걸어왔을 때의 대답 (승인 전에 서면 견적부터 받으면 원치 않는 추가 수리비 청구를 막을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Requesting a written estimate & pickup time upfront",
+        "ja": "もちろんです。点検が終わったら作業前に書面の見積もりをお伝えしますね。",
+        "ne": "अवश्य, इन्सपेक्सन सकिएपछि कुनै काम नथाली लिखित इस्टिमेट लिएर फोन गर्छौँ।",
+        "zh": "没问题，我们做完检查后一定先给您打电话核对书面报价再动工。",
+        "ko": "물론이죠, 점검 끝나는 대로 손대기 전에 서면 견적 먼저 전화로 안내해 드릴게요."
+      },
+      "scene": "directions-map",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-p-15-chunk1",
+      "en": "Calling with your written estimate.",
+      "spokenText": "Calling with your written estimate.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "How much would parts and labor come out to?",
+        "spokenText": "How much would parts and labor come out to?"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "Checking parts and labor & declining non-urgent add-on repairs - \"Let's stick to... and hold off on...\" is firm, friendly, and skips marked-up extras cleanly.",
+        "ja": "部品代と工賃の総額を確かめ、急がない追加整備を断る（\"stick to... and hold off on...\" と言えば、割高なオプションを角を立てずにきっぱり断れます。）",
+        "ne": "पार्टपुर्जा र ज्याला सोधेर तुरुन्त नचाहिने काम टार्दा (\"stick to... and hold off on...\" भन्दा महँगो थप काम विनम्र तर स्पष्ट तरिकाले टार्न सकिन्छ।)",
+        "zh": "核对零件加工时总价，并婉拒不着急的附加项目（用“stick to... and hold off on...”拒绝高价附加项目，态度礼貌又干脆。）",
+        "ko": "부품비·공임 총액 확인하고 급하지 않은 추가 정비 거절하기 (\"stick to... and hold off on...\"을 쓰면 필요 없는 추가 정비를 기분 상하지 않게 거절할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking parts and labor & declining non-urgent add-on repairs",
+        "ja": "書面の見積もりができました。前のブレーキ交換が必要で、あと65ドルのエアコンフィルター交換もおすすめです。",
+        "ne": "लिखित इस्टिमेट लिएर फोन गरेको - अगाडिको ब्रेक फेर्नुपर्ने रहेछ, अनि ६५ डलरको केबिन फिल्टर पनि फेर्ने कि?",
+        "zh": "给您打电话说一下书面报价 - 您的前刹车需要更换，另外建议花65美元换个空调滤芯。",
+        "ko": "서면 견적 안내차 연락드렸어요. 앞 브레이크 교체가 필요하고 65달러짜리 에어컨 필터 교체도 권장드려요."
+      },
+      "scene": "directions-map",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-p-15-chunk2",
+      "en": "Your front brakes need replacing, plus we suggest a $65 cabin filter.",
+      "spokenText": "Your front brakes need replacing, plus we suggest a $65 cabin filter.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "Checking parts and labor & declining non-urgent add-on repairs - \"Let's stick to... and hold off on...\" is firm, friendly, and skips marked-up extras cleanly.",
+        "ja": "部品代と工賃の総額を確かめ、急がない追加整備を断る（\"stick to... and hold off on...\" と言えば、割高なオプションを角を立てずにきっぱり断れます。）",
+        "ne": "पार्टपुर्जा र ज्याला सोधेर तुरुन्त नचाहिने काम टार्दा (\"stick to... and hold off on...\" भन्दा महँगो थप काम विनम्र तर स्पष्ट तरिकाले टार्न सकिन्छ।)",
+        "zh": "核对零件加工时总价，并婉拒不着急的附加项目（用“stick to... and hold off on...”拒绝高价附加项目，态度礼貌又干脆。）",
+        "ko": "부품비·공임 총액 확인하고 급하지 않은 추가 정비 거절하기 (\"stick to... and hold off on...\"을 쓰면 필요 없는 추가 정비를 기분 상하지 않게 거절할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking parts and labor & declining non-urgent add-on repairs",
+        "ja": "書面の見積もりができました。前のブレーキ交換が必要で、あと65ドルのエアコンフィルター交換もおすすめです。",
+        "ne": "लिखित इस्टिमेट लिएर फोन गरेको - अगाडिको ब्रेक फेर्नुपर्ने रहेछ, अनि ६५ डलरको केबिन फिल्टर पनि फेर्ने कि?",
+        "zh": "给您打电话说一下书面报价 - 您的前刹车需要更换，另外建议花65美元换个空调滤芯。",
+        "ko": "서면 견적 안내차 연락드렸어요. 앞 브레이크 교체가 필요하고 65달러짜리 에어컨 필터 교체도 권장드려요."
+      },
+      "scene": "directions-map",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-r-10",
+      "en": "How much would parts and labor come out to?",
+      "spokenText": "How much would parts and labor come out to?",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "When someone says \"Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.\" (\"Let's stick to... and hold off on...\" is firm, friendly, and skips marked-up extras cleanly.)",
+        "ja": "「Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.」と言われたときの返事（\"stick to... and hold off on...\" と言えば、割高なオプションを角を立てずにきっぱり断れます。）",
+        "ne": "\"Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.\" भन्दा फर्काउने जवाफ (\"stick to... and hold off on...\" भन्दा महँगो थप काम विनम्र तर स्पष्ट तरिकाले टार्न सकिन्छ।)",
+        "zh": "当对方说“Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.”时的回应（用“stick to... and hold off on...”拒绝高价附加项目，态度礼貌又干脆。）",
+        "ko": "\"Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.\"라고 말을 걸어왔을 때의 대답 (\"stick to... and hold off on...\"을 쓰면 필요 없는 추가 정비를 기분 상하지 않게 거절할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking parts and labor & declining non-urgent add-on repairs",
+        "ja": "部品代と工賃を合わせると、総額はいくらになりますか？",
+        "ne": "पार्टपुर्जा र ज्याला सबै जोड्दा कति जति पर्छ होला?",
+        "zh": "零件加人工费总共算下来要多少钱？",
+        "ko": "부품비랑 공임 합치면 총 얼마쯤 나올까요?"
+      },
+      "scene": "directions-map",
+      "seed": 104,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-r-11",
+      "en": "Go ahead on the brakes, and hold off on the cabin filter.",
+      "spokenText": "Go ahead on the brakes, and hold off on the cabin filter.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "When someone says \"Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.\" (\"Let's stick to... and hold off on...\" is firm, friendly, and skips marked-up extras cleanly.)",
+        "ja": "「Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.」と言われたときの返事（\"stick to... and hold off on...\" と言えば、割高なオプションを角を立てずにきっぱり断れます。）",
+        "ne": "\"Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.\" भन्दा फर्काउने जवाफ (\"stick to... and hold off on...\" भन्दा महँगो थप काम विनम्र तर स्पष्ट तरिकाले टार्न सकिन्छ।)",
+        "zh": "当对方说“Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.”时的回应（用“stick to... and hold off on...”拒绝高价附加项目，态度礼貌又干脆。）",
+        "ko": "\"Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.\"라고 말을 걸어왔을 때의 대답 (\"stick to... and hold off on...\"을 쓰면 필요 없는 추가 정비를 기분 상하지 않게 거절할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking parts and labor & declining non-urgent add-on repairs",
+        "ja": "ブレーキだけお願いして、エアコンフィルターは見送ります。",
+        "ne": "ब्रेकको काम अघि बढाउनुस्, केबिन फिल्टर चाहिँ अहिले नगरौँ।",
+        "zh": "刹车先做吧，空调滤芯今天暂时不换了。",
+        "ko": "브레이크만 진행해 주시고, 에어컨 필터는 다음에 할게요."
+      },
+      "scene": "directions-map",
+      "seed": 105,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l63-r-12",
+      "en": "Let's just stick to the oil change today, and hold off on the cabin filter.",
+      "spokenText": "Let's just stick to the oil change today, and hold off on the cabin filter.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Breakdowns & Auto Shop",
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
+      },
+      "contextCue": {
+        "en": "When someone says \"Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.\" (\"Let's stick to... and hold off on...\" is firm, friendly, and skips marked-up extras cleanly.)",
+        "ja": "「Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.」と言われたときの返事（\"stick to... and hold off on...\" と言えば、割高なオプションを角を立てずにきっぱり断れます。）",
+        "ne": "\"Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.\" भन्दा फर्काउने जवाफ (\"stick to... and hold off on...\" भन्दा महँगो थप काम विनम्र तर स्पष्ट तरिकाले टार्न सकिन्छ।)",
+        "zh": "当对方说“Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.”时的回应（用“stick to... and hold off on...”拒绝高价附加项目，态度礼貌又干脆。）",
+        "ko": "\"Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.\"라고 말을 걸어왔을 때의 대답 (\"stick to... and hold off on...\"을 쓰면 필요 없는 추가 정비를 기분 상하지 않게 거절할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking parts and labor & declining non-urgent add-on repairs",
+        "ja": "今日はオイル交換だけにして、エアコンフィルターは見送ります。",
+        "ne": "आजलाई ओयल चेन्ज मात्र गरौँ, केबिन फिल्टर चाहिँ पछि गरौँला।",
+        "zh": "今天先只做换机油吧，空调滤芯暂时先不换了。",
+        "ko": "오늘은 엔진오일 교환만 하고, 에어컨 필터는 다음에 할게요."
+      },
+      "scene": "directions-map",
+      "seed": 106,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l63-q1",
+      "prompt": {
+        "en": "You pull up to a street spot at 3:50 PM, and a local driver says, \"Careful parking there - they tow right at 4 PM.\" How do you reply?",
+        "ja": "午後3時50分に路肩へ車を寄せたところ、地元のドライバーに「そこに停めるの気をつけて、4時ちょうどにレッカーされますよ」と声をかけられました。なんと返しますか？",
+        "ne": "दिउँसो ३:५० मा सडक छेउ गाडी रोक्दा स्थानीय ड्राइभरले \"त्यहाँ पार्क गर्दा विचार गर्नुस् है - ठीक ४ बजे गाडी टो गर्छन्\" भने। तपाईं के भन्नुहुन्छ?",
+        "zh": "下午3点50分你把车停在路边，一位当地司机提醒道：“停那儿当心点，下午4点准时拖车。”怎么回应最自然？",
+        "ko": "오후 3시 50분에 길가에 차를 대는데 동네 운전자가 \"거기 주차 조심하세요, 4시 정각에 바로 견인해 가요\"라고 알려줍니다. 어떻게 답할까요?"
+      },
+      "options": [
+        "Mind your own vehicle and stop talking to me.",
+        "Oh wow, thanks for the heads-up! Moving now.",
+        "Tow trucks are illegal before midnight.",
+        "I will contest your statement with the city."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Thanks for the heads-up!\" is the go-to warm thank-you whenever someone warns you about a costly mistake.",
+        "ja": "トラブルになる前に教えてくれた相手には「thanks for the heads-up!（教えてくれてありがとうございます！）」と返すのが自然です。",
+        "ne": "आउन लागेको झन्झटबारे सचेत गराउने मान्छेलाई \"thanks for the heads-up!\" भन्दै धन्यवाद दिनु एकदम स्वाभाविक हुन्छ।",
+        "zh": "别人好心提前提醒帮你避坑时，“thanks for the heads-up!”是最地道的致谢方式。",
+        "ko": "미리 알려줘서 큰 손해를 피했을 때 \"thanks for the heads-up!\"이라고 고마움을 전하면 딱 좋아요."
+      }
+    },
+    {
+      "id": "l63-q2",
+      "prompt": {
+        "en": "The auto shop calls and says, \"Your front pads are worn down - want us to go ahead and replace them?\" What should you ask before approving the work?",
+        "ja": "修理工場から電話があり、「前のブレーキパッドがすり減っています。このまま交換してよろしいですか？」と聞かれました。了承する前に確認すべき一言はどれですか？",
+        "ne": "वर्कशपबाट फोन आएर \"तपाईंको अगाडिको ब्रेक प्याड खिएछ - फेरिदिऊँ त?\" भनेर सोधे। काम सुरु गर्न अनुमति दिनुअघि के सोध्नुपर्छ?",
+        "zh": "修车行打来电话问：“你的前刹车片磨薄了，要直接帮你换掉吗？”在同意更换前应该先问哪一句？",
+        "ko": "정비소에서 전화가 와 \"앞 브레이크 패드가 닳았는데 바로 교체할까요?\"라고 묻습니다. 승인하기 전에 먼저 물어볼 말은 무엇일까요?"
+      },
+      "options": [
+        "Replace everything without telling me the price.",
+        "Why do cars even have brake pads?",
+        "Send me the worn pads by mail next month.",
+        "How much would parts and labor come out to?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Asking \"How much would parts and labor come out to?\" gives you the full repair price before you commit.",
+        "ja": "部品代（parts）だけでなく工賃（labor）も含めた合計額を先に確認することで、想定外の請求を防げます。",
+        "ne": "सामान र ज्याला (parts and labor) दुवै जोडेर कति पर्छ भनेर पहिले नै सोध्दा कुल खर्च स्पष्ट हुन्छ।",
+        "zh": "先问清“零件加工时费一共多少”，能在点头同意前掌握真实总价。",
+        "ko": "부품비와 공임(parts and labor)을 합친 총액을 먼저 물어봐야 예상 밖의 청구를 막을 수 있어요."
+      }
+    },
+    {
+      "id": "l63-q3",
+      "prompt": {
+        "en": "Your car battery died in a shopping center lot, and you see another driver loading bags into their trunk nearby. How do you politely ask for help?",
+        "ja": "ショッピングセンターの駐車場でバッテリーが上がってしまい、近くで荷物を積んでいる別のドライバーが見えました。丁寧に助けを求める一言はどれですか？",
+        "ne": "सपिङ सेन्टरको पार्किङमा गाडीको ब्याट्री डेड भयो र नजिकै अर्को ड्राइभरले डिकीमा सामान राख्दै गरेको देखियो। विनम्रतापूर्वक कसरी मद्दत माग्नुहुन्छ?",
+        "zh": "在商场停车场车子电瓶没电了，看到附近有位车主正在往后备箱放东西。怎么礼貌求助？",
+        "ko": "쇼핑센터 주차장에서 차 배터리가 방전됐는데 근처에서 짐을 싣고 있는 다른 운전자가 보입니다. 어떻게 정중히 도움을 청할까요?"
+      },
+      "options": [
+        "Hey, so sorry to bother you - my battery's dead. Any chance you have jumper cables?",
+        "Give me your car battery for two minutes.",
+        "You must jump-start my vehicle immediately.",
+        "Why didn't you bring jumper cables for me?"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Opening with \"so sorry to bother you\" and \"Any chance you have...\" makes a parking-lot favor feel low-pressure and polite.",
+        "ja": "「お忙しいところすみません」「もしや〜をお持ちだったりしますか？」と切り出すと、相手もプレッシャーを感じずに応じやすくなります。",
+        "ne": "\"दुःख दिएकोमा माफ पाऊँ\" र \"कतै तपाईंसँग... छ कि?\" भनेर सोध्दा अर्को व्यक्तिलाई बोझ नलागी मद्दत गर्न मन लाग्छ।",
+        "zh": "先说“真不好意思打扰你”再用“Any chance you have...”询问，既客气又不会给对方造成压力。",
+        "ko": "\"방해해서 죄송한데요\"와 \"혹시 ~ 가지고 계신가요?\"로 운을 떼면 상대방도 부담 없이 도와주기 쉬워요."
+      }
+    },
+    {
+      "id": "l63-q4",
+      "prompt": {
+        "en": "You went in for an oil change, and the service advisor suggests adding a $65 cabin air filter today. How do you politely decline the extra item?",
+        "ja": "オイル交換に行ったところ、担当者から65ドルのエアコンフィルター交換も勧められました。追加項目を角を立てずに断る言い方はどれですか？",
+        "ne": "ओयल चेन्ज गर्न जाँदा एडभाइजरले ६५ डलरको केबिन फिल्टर पनि फेर्न सुझाए। त्यो अतिरिक्त काम नम्रतापूर्वक कसरी नकार्नुहुन्छ?",
+        "zh": "你去换机油，顾问建议今天顺便花65美元换个空调滤芯。怎么礼貌婉拒这个附加项目？",
+        "ko": "엔진오일을 갈러 갔는데 어드바이저가 65달러짜리 에어컨 필터 교체를 추가로 권합니다. 정중하게 거절하려면 어떻게 말할까요?"
+      },
+      "options": [
+        "Never speak to me about filters again.",
+        "I am walking out without my car right now.",
+        "Let's just stick to the oil change today, and hold off on the cabin filter.",
+        "Do the cabin filter for zero dollars instead."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Let's just stick to... and hold off on...\" is firm, friendly, and keeps the conversation completely comfortable.",
+        "ja": "「今日は〜だけにして、…は見送ります（hold off on）」と言えば、気まずくならずにきっぱり断れます。",
+        "ne": "\"आजलाई यो मात्र गरौँ, र अर्को चाहिँ पछि गरौँला (hold off on)\" भन्दा विनम्र र स्पष्ट दुवै सुनिन्छ।",
+        "zh": "用“今天先只做……，暂时先不换……”来拒绝推销，既礼貌又干脆。",
+        "ko": "\"오늘은 ~만 하고, …은 보류할게요(hold off on)\"라고 말하면 기분 상하지 않게 깔끔히 거절할 수 있어요."
+      }
+    },
+    {
+      "id": "l63-q5",
+      "prompt": {
+        "en": "You're parked at Pump 4, and the outdoor card reader keeps rejecting your 5-digit billing ZIP code. What should you say to the cashier inside?",
+        "ja": "4番の給油機に車を停めましたが、外のカードリーダーで5桁の郵便番号（ZIP code）が弾かれてしまいます。店内のレジでなんと伝えますか？",
+        "ne": "तपाईं पम्प ४ मा हुनुहुन्छ तर बाहिरको मेसिनले ५ अंकको ZIP कोड अस्वीकार गरिरह्यो। पसलभित्र क्यासियरलाई के भन्नुहुन्छ?",
+        "zh": "你停在4号加油机旁，外面的刷卡机一直不认你的5位账单邮编。进店后怎么跟收银员说最合适？",
+        "ko": "4번 주유기에 차를 댔는데 외부 단말기에서 5자리 우편번호(ZIP code)가 계속 거절됩니다. 매장 안 캐셔에게 어떻게 말하면 될까요?"
+      },
+      "options": [
+        "Disable the ZIP code security on all pumps outside.",
+        "Could I put $35 on pump 4, please?",
+        "I cannot buy gas here unless you pump it first for free.",
+        "Charge me $100 with no refund if my tank only takes $30."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Prepaying a set dollar amount on your pump number inside bypasses the outdoor ZIP prompt, and any unused balance refunds automatically.",
+        "ja": "レジで給油機番号と金額を指定して前払いすれば外のZIPコード入力を省け、入らなかった差額は自動でカードに返金されます。",
+        "ne": "भित्र पम्प नम्बर र रकम तोकेर प्रिपेड तिर्दा बाहिर ZIP कोड चाहिँदैन, र ट्याङ्की भरिएर बचेको पैसा आफैँ फिर्ता आउँछ।",
+        "zh": "进店报出几号机和预付金额就能绕过邮编验证，没加完的余额会自动原路退回。",
+        "ko": "매장 안에서 주유기 번호와 금액을 말하고 선결제하면 우편번호 입력 없이 주유할 수 있고, 남은 차액은 자동 환불돼요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 62,
+    "title": "Uber, Lyft & Pickup Coordination",
+    "localizedTitle": {
+      "en": "Uber, Lyft & Pickup Coordination",
+      "ja": "Uber・Lyftの乗車とピックアップ調整",
+      "ne": "Uber, Lyft र पिकअप समन्वय",
+      "zh": "Uber、Lyft打车与上车沟通",
+      "ko": "우버·리프트 탑승과 픽업 조율"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 64,
+    "title": "Airport Check-In, TSA Security & On the Plane",
+    "localizedTitle": {
+      "en": "Airport Check-In, TSA Security & On the Plane",
+      "ja": "空港チェックイン・保安検査（TSA）・機内での会話",
+      "ne": "एयरपोर्ट चेक-इन, TSA सुरक्षा जाँच र जहाजभित्रको कुराकानी",
+      "zh": "机场值机、TSA安检与机舱沟通",
+      "ko": "공항 체크인·보안검색(TSA)과 기내 대화"
+    }
+  }
+}

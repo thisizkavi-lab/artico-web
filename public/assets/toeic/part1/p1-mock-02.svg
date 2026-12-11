@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8eff7"/>
+      <stop offset="100%" stop-color="#f6f8fb"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+    <rect x="0" y="0" width="800" height="250" fill="#d3e5f5"/>
+    <!-- Sheltered glass canopy -->
+    <polygon points="0,85 800,120 800,155 0,130" fill="#b9d6ec" stroke="#5c7188" stroke-width="4"/>
+    <rect x="140" y="130" width="14" height="240" fill="#5c7188"/><rect x="390" y="130" width="14" height="240" fill="#5c7188"/><rect x="640" y="130" width="14" height="240" fill="#5c7188"/>
+    <!-- Platform stone surface (ZERO people) -->
+    <rect x="0" y="360" width="800" height="240" fill="#cfd5dd"/>
+    <rect x="0" y="545" width="800" height="18" fill="#e6c347"/>
+    <!-- Metal benches lined up evenly along platform -->
+    
+      <g transform="translate(170,330)">
+        <rect x="0" y="0" width="135" height="36" rx="4" fill="#4f637a"/>
+        <rect x="0" y="40" width="135" height="16" rx="3" fill="#354659"/>
+        <rect x="14" y="56" width="8" height="36" fill="#2d3947"/>
+        <rect x="113" y="56" width="8" height="36" fill="#2d3947"/>
+      </g>
+    
+      <g transform="translate(365,330)">
+        <rect x="0" y="0" width="135" height="36" rx="4" fill="#4f637a"/>
+        <rect x="0" y="40" width="135" height="16" rx="3" fill="#354659"/>
+        <rect x="14" y="56" width="8" height="36" fill="#2d3947"/>
+        <rect x="113" y="56" width="8" height="36" fill="#2d3947"/>
+      </g>
+    
+      <g transform="translate(555,330)">
+        <rect x="0" y="0" width="135" height="36" rx="4" fill="#4f637a"/>
+        <rect x="0" y="40" width="135" height="16" rx="3" fill="#354659"/>
+        <rect x="14" y="56" width="8" height="36" fill="#2d3947"/>
+        <rect x="113" y="56" width="8" height="36" fill="#2d3947"/>
+      </g>
+    
+    <!-- Metal railing on far left with commuter bicycle LEANING against it -->
+    <line x1="20" y1="360" x2="145" y2="360" stroke="#47586c" stroke-width="7"/>
+    <line x1="20" y1="360" x2="20" y2="445" stroke="#47586c" stroke-width="6"/>
+    <line x1="145" y1="360" x2="145" y2="445" stroke="#47586c" stroke-width="6"/>
+    <g transform="translate(36,375)">
+      <circle cx="24" cy="64" r="24" fill="none" stroke="#1e3c66" stroke-width="5"/>
+      <circle cx="96" cy="64" r="24" fill="none" stroke="#1e3c66" stroke-width="5"/>
+      <polyline points="24,64 56,30 96,64 56,64 24,64" fill="none" stroke="#176963" stroke-width="4.5"/>
+      <line x1="56" y1="30" x2="48" y2="18" stroke="#2c3a4b" stroke-width="4"/>
+      <line x1="82" y1="24" x2="96" y2="64" stroke="#2c3a4b" stroke-width="4"/>
+    </g>
+  
+</svg>

@@ -1,0 +1,1742 @@
+{
+  "lessonNumber": 138,
+  "slug": "explaining-why-and-weighing-trade-offs",
+  "title": "Explaining *Why* & Weighing Trade-Offs",
+  "localizedTitle": {
+    "en": "Explaining *Why* & Weighing Trade-Offs",
+    "ja": "理由をわかりやすく伝える・トレードオフを比べる",
+    "ne": "'किन' भनेर कारण खुलाउने र फाइदा-बेफाइदा तौलने",
+    "zh": "清晰说明原因与权衡利弊",
+    "ko": "이유를 깔끔하게 설명하고 장단점 저울질하기"
+  },
+  "unitRoman": "V",
+  "unitTitle": "Expressing Yourself",
+  "localizedUnitTitle": {
+    "en": "Expressing Yourself",
+    "ja": "自分らしい言葉とニュアンスで伝える",
+    "ne": "आफ्नो भावना र विचार स्पष्ट राख्ने कला",
+    "zh": "地道表达真实自我与分寸感",
+    "ko": "나다움과 섬세한 뉘앙스 표현하기"
+  },
+  "subunitLetter": "E",
+  "subunitTitle": "Nuanced Opinions, Fair Reasoning & Changing Your Mind",
+  "localizedSubunitTitle": {
+    "en": "Nuanced Opinions, Fair Reasoning & Changing Your Mind",
+    "ja": "理由の伝え方・フェアな反論・柔軟に意見を更新する",
+    "ne": "सन्तुलित विचार, निष्पक्ष तर्क र खुला मनले विचार सुधार्ने",
+    "zh": "有理有据表达观点、先确认再反驳与大度认理",
+    "ko": "근거 있는 의견 · 공정한 반론 · 열린 마음으로 수긍하기"
+  },
+  "goal": {
+    "en": "Lead with your main reason, back it up with one quick real-life example, and weigh both sides smoothly before landing on a clear takeaway.",
+    "ja": "まず一番の理由から切り出し、身近な具体例をひとつ添え、両面のトレードオフを自然に比べて自分の結論をすっきり伝えられるようになる。",
+    "ne": "आफ्नो मुख्य कारण सुरुमै राख्न, एउटा व्यावहारिक उदाहरण दिन र दुवै पक्षका फाइदा-बेफाइदा सहजै केलाएर स्पष्ट निष्कर्ष सुनाउन।",
+    "zh": "学会先说核心原因、举一个具体的生活例子，并平和地权衡正反两面后给出清晰结论。",
+    "ko": "가장 큰 이유를 먼저 말하고 짧은 실제 예시를 덧붙인 뒤, 양쪽 장단점을 부드럽게 짚으며 깔끔하게 결론을 내릴 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Whether friends are debating remote work, electric cars, or city living, a bare \"I like it\" stops conversation, while a five-minute speech loses the room. Pairing one clear main reason with a quick example and a fair look at the flip side makes every opinion sound sharp and effortless.",
+        "ja": "リモートワークや電気自動車、都会暮らしについて友達と話しているとき、ただ「好きだから」だけでは会話が止まり、逆に5分も演説すると場が白けてしまいます。一番の理由をシンプルに伝え、身近な例をひとつ添えて反対側の視点にも公平に触れると、どんな意見も知的で聞きやすく響きます。",
+        "ne": "रिमोट काम, बिजुली गाडी वा सहरिया बसाइबारे साथीभाइबीच गफ हुँदा खाली 'मलाई मन पर्छ' मात्र भन्दा कुराकानी त्यहीँ रोकिन्छ, अनि पाँच मिनेट लामो भाषण दिँदा अरूलाई दिक्क लाग्छ। एउटा मुख्य कारण सुरुमै राखेर छोटो उदाहरण दिने र अर्को पाटोलाई पनि निष्पक्ष भएर हेर्ने हो भने तपाईंको हरेक विचार स्पष्ट र प्रभावकारी सुनिन्छ।",
+        "zh": "不管朋友间是在聊远程办公、电动车还是住市中心，只说一句“我喜欢”会把天聊死，可长篇大论讲五分钟又让人走神。先抛出一个核心理由，配上一个身边的小例子，再客观顾及另一面，你的观点听起来就会既利落又有说服力。",
+        "ko": "재택근무나 전기차, 도심 생활 같은 주제로 친구들과 이야기할 때 그냥 \"좋아서\"라고만 하면 대화가 끊기고, 5분 동안 장황하게 설명하면 집중력이 흐트러지죠. 가장 큰 이유 하나에 짧은 실제 예시를 곁들이고 반대쪽 측면까지 공정하게 짚어 주면 어떤 의견이든 명쾌하고 세련되게 들려요."
+      }
+    ],
+    "scene": "opinion-table-chat",
+    "sceneFraming": "spot",
+    "seed": 138
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Leading With Your Main Reason & One Real Example",
+        "ja": "一番の理由から切り出し、身近な実例を添える",
+        "ne": "मुख्य कारणबाट थालनी गरी वास्तविक उदाहरण दिने",
+        "zh": "开门见山说首要原因，并举一个真实例子",
+        "ko": "가장 큰 이유부터 꺼내고 실제 예시 덧붙이기"
+      },
+      "shortTitle": {
+        "en": "Explaining Why",
+        "ja": "理由と実例を伝える",
+        "ne": "कारण र उदाहरण",
+        "zh": "说明原因与实例",
+        "ko": "이유와 예시 말하기"
+      },
+      "lead": {
+        "en": "State your #1 reason right up front, anchor it with one lived example, and invite the other person's view warmly.",
+        "ja": "最初に一番の理由をすっきり述べ、実体験の例をひとつ添えてから相手の意見も温かく聞いてみましょう。",
+        "ne": "सबैभन्दा मुख्य कारण सुरुमै राख्नुहोस्, आफ्नै अनुभवको एउटा उदाहरण दिनुहोस् र अर्काको विचार पनि सोध्नुहोस्।",
+        "zh": "先直接说出最核心的原因，用一个亲身经历的例子撑住观点，再温和询问对方的看法。",
+        "ko": "가장 중요한 이유를 먼저 말하고 직접 겪은 예시 하나를 곁들인 뒤, 상대의 생각도 따뜻하게 물어보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "opinion-table-chat",
+      "phraseSceneCaption": {
+        "en": "Explaining clearly over coffee why hybrid work fits your routine better than full remote.",
+        "ja": "フルリモートよりハイブリッド勤務が自分に合う一番の理由を実体験つきで話す場面です。",
+        "ne": "पूर्ण रिमोटभन्दा हाइब्रिड काम किन उपयुक्त लाग्छ भनी आफ्नै अनुभवसहित स्पष्ट पार्दै।",
+        "zh": "在聊天时结合亲身经历，清晰说明为什么自己比起全远程更喜欢混合办公。",
+        "ko": "재택만 하는 것보다 하이브리드 근무가 더 잘 맞는 이유를 직접 겪은 일화로 설명하는 장면이에요."
+      },
+      "phraseSeed": 1381,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l138-sit01-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l138-cl-1",
+              "situation": {
+                "en": "Leading with your #1 reason & passing the mic back",
+                "ja": "一番の理由を最初に言い切り、相手にも話を振る",
+                "ne": "आफ्नो मुख्य कारण सुरुमै राखेर अर्कोको राय सोध्दा",
+                "zh": "开门见山说出首要原因，再把话筒递给对方",
+                "ko": "가장 큰 이유를 먼저 말하고 상대 생각도 물어보기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Friend asks why",
+                "ja": "相手の質問",
+                "ne": "साथीको प्रश्न",
+                "zh": "朋友问原因",
+                "ko": "이유 묻는 질문"
+              },
+              "replyRole": {
+                "en": "Clear main point",
+                "ja": "明快な答え方",
+                "ne": "स्पष्ट मुख्य तर्क",
+                "zh": "清晰回答",
+                "ko": "핵심 이유 말하기"
+              },
+              "prompts": [
+                {
+                  "id": "l138-p-1",
+                  "en": "Wait, why do you prefer hybrid over working fully remote?",
+                  "spokenText": "Wait, why do you prefer hybrid over working fully remote?",
+                  "meaning": {
+                    "en": "Leading with your #1 reason & passing the mic back",
+                    "ja": "ねえ、どうしてフルリモートよりハイブリッド勤務の方が好きなの？",
+                    "ne": "पर्ख त, पूर्ण रिमोटभन्दा तिमीलाई किन हाइब्रिड काम बढी मन पर्छ?",
+                    "zh": "等等，你为什么比起全远程更喜欢混合办公呀？",
+                    "ko": "잠깐, 완전 재택보다 하이브리드 근무를 더 선호하는 이유가 뭐야?"
+                  }
+                },
+                {
+                  "id": "l138-p-2",
+                  "en": "Why do you prefer taking the train instead of driving?",
+                  "spokenText": "Why do you prefer taking the train instead of driving?",
+                  "meaning": {
+                    "en": "Leading with your #1 reason & passing the mic back",
+                    "ja": "どうして車より電車に乗る方が好きなの？",
+                    "ne": "गाडी चलाउनुभन्दा तिमीलाई किन रेल चढ्न मन पर्छ?",
+                    "zh": "你为什么宁愿坐火车也不想自己开车呀？",
+                    "ko": "운전하는 것보다 기차 타는 걸 더 좋아하는 이유가 뭐야?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l138-st-1",
+                  "en": "The main thing for me is...",
+                  "spokenText": "The main thing for me is.",
+                  "tag": {
+                    "en": "#1 reason",
+                    "ja": "一番の理由",
+                    "ne": "मुख्य कारण",
+                    "zh": "首要原因",
+                    "ko": "핵심 이유"
+                  },
+                  "meaning": {
+                    "en": "Leading with your #1 reason & passing the mic back",
+                    "ja": "僕にとって一番大きいのは〜なんだ。",
+                    "ne": "मेरो लागि सबैभन्दा मुख्य कुरा चाहिँ ... हो।",
+                    "zh": "对我来说最主要的一点是……",
+                    "ko": "나한테 제일 중요한 건 ...이야."
+                  }
+                },
+                {
+                  "id": "l138-st-2",
+                  "en": "A big part of why I think that is...",
+                  "spokenText": "A big part of why I think that is.",
+                  "tag": {
+                    "en": "Key factor",
+                    "ja": "大きな理由",
+                    "ne": "ठूलो कारण",
+                    "zh": "重要因素",
+                    "ko": "큰 이유"
+                  },
+                  "meaning": {
+                    "en": "Leading with your #1 reason & passing the mic back",
+                    "ja": "そう思う大きな理由のひとつは〜だからかな。",
+                    "ne": "मैले त्यस्तो सोच्नुको एउटा ठूलो कारण चाहिँ ... हो।",
+                    "zh": "我这么想很大一部分原因是……",
+                    "ko": "내가 그렇게 생각하는 큰 이유 중 하나는 ...거든."
+                  }
+                },
+                {
+                  "id": "l138-st-11",
+                  "en": "How do you see it from your side?",
+                  "spokenText": "How do you see it from your side?",
+                  "tag": {
+                    "en": "Pass the mic",
+                    "ja": "相手にも聞く",
+                    "ne": "अर्कोको मत",
+                    "zh": "反问对方",
+                    "ko": "상대 의견 묻기"
+                  },
+                  "meaning": {
+                    "en": "Leading with your #1 reason & passing the mic back",
+                    "ja": "そっちの立場からだとどう見える？",
+                    "ne": "तिम्रो तर्फबाट हेर्दा चाहिँ यो कुरा कस्तो लाग्छ?",
+                    "zh": "从你的角度来看，你怎么想？",
+                    "ko": "네 입장에선 어떻게 보여?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Leading with \"The main thing for me is...\" organizes your thought right away so you never ramble, and \"How do you see it from your side?\" invites the other person in warmly.",
+                "ja": "「The main thing for me is...」で最初に軸を決めれば長話にならず、「How do you see it from your side?」で自然に会話のバトンを渡せます。",
+                "ne": "\"The main thing for me is...\" ले विचार तुरुन्तै व्यवस्थित पार्छ, अनि \"How do you see it from your side?\" ले अर्काको कुरा सुन्ने खुलापन देखाउँछ।",
+                "zh": "先用“The main thing for me is...”亮出主线能避免东拉西扯，再用“How do you see it from your side?”温和邀请对方接话。",
+                "ko": "\"The main thing for me is...\"로 중심을 잡으면 말이 길어지지 않고, \"How do you see it from your side?\"로 상대에게 자연스럽게 공을 넘길 수 있어요."
+              }
+            },
+            {
+              "id": "l138-cl-2",
+              "situation": {
+                "en": "Backing up a point with one quick real-world example",
+                "ja": "理由を聞かれたとき、身近な実例をひとつ添えて答える",
+                "ne": "कारण वा उदाहरण सोधिँदा आफ्नै अनुभवको छोटो उदाहरण दिँदा",
+                "zh": "被好奇追问时，用一个身边的真实例子来撑住观点",
+                "ko": "이유를 물을 때 생생한 실제 경험 예시 하나 덧붙이기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Curious follow-up",
+                "ja": "理由への質問",
+                "ne": "उत्सुक प्रश्न",
+                "zh": "好奇追问",
+                "ko": "궁금해하며 묻기"
+              },
+              "replyRole": {
+                "en": "Lived example",
+                "ja": "具体的な実例",
+                "ne": "वास्तविक उदाहरण",
+                "zh": "举出实例",
+                "ko": "실제 예시 답하기"
+              },
+              "prompts": [
+                {
+                  "id": "l138-st-12",
+                  "en": "What makes you say that?",
+                  "spokenText": "What makes you say that?",
+                  "tag": {
+                    "en": "Curious ask",
+                    "ja": "さりげなく聞く",
+                    "ne": "जिज्ञासु प्रश्न",
+                    "zh": "真诚好奇",
+                    "ko": "호기심 질문"
+                  },
+                  "meaning": {
+                    "en": "Backing up a point with one quick real-world example",
+                    "ja": "どういうところからそう思ったの？",
+                    "ne": "कुन कुराले तिमीलाई त्यस्तो लाग्यो नि?",
+                    "zh": "是什么让你这么觉得呀？",
+                    "ko": "어떤 점 때문에 그렇게 생각하게 됐어?"
+                  }
+                },
+                {
+                  "id": "l138-st-13",
+                  "en": "That's a good point - what made you switch?",
+                  "spokenText": "That's a good point, what made you switch?",
+                  "tag": {
+                    "en": "Follow-up",
+                    "ja": "きっかけを聞く",
+                    "ne": "कारण खोतल्दा",
+                    "zh": "追问契机",
+                    "ko": "계기 묻기"
+                  },
+                  "meaning": {
+                    "en": "Backing up a point with one quick real-world example",
+                    "ja": "たしかにいい視点だね。何がきっかけで変えたの？",
+                    "ne": "कुरा त सही हो - खासमा के कारणले तिमीले त्यो बदल्यौ नि?",
+                    "zh": "说得很有道理，当初是什么契机让你改主意的？",
+                    "ko": "좋은 지적이네. 어떤 계기로 바꾸게 된 거야?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l138-st-4",
+                  "en": "I noticed this firsthand when...",
+                  "spokenText": "I noticed this firsthand when.",
+                  "tag": {
+                    "en": "Lived moment",
+                    "ja": "実体験",
+                    "ne": "प्रत्यक्ष अनुभव",
+                    "zh": "亲身体会",
+                    "ko": "직접 겪은 일"
+                  },
+                  "meaning": {
+                    "en": "Backing up a point with one quick real-world example",
+                    "ja": "〜したときに、これを肌で感じたんだよね。",
+                    "ne": "मैले यो कुरा आफैं प्रत्यक्ष अनुभव गरेँ जब...",
+                    "zh": "我在……的时候亲身体会到了这一点。",
+                    "ko": "내가 ...했을 때 이걸 직접 체감했거든."
+                  }
+                },
+                {
+                  "id": "l138-st-3",
+                  "en": "Like, take my commute for example...",
+                  "spokenText": "Like, take my commute for example.",
+                  "tag": {
+                    "en": "Real example",
+                    "ja": "身近な例",
+                    "ne": "छोटो उदाहरण",
+                    "zh": "举个例子",
+                    "ko": "구체적 예시"
+                  },
+                  "meaning": {
+                    "en": "Backing up a point with one quick real-world example",
+                    "ja": "ほら、たとえば僕の通勤なんかを見てみるとさ……",
+                    "ne": "जस्तै, उदाहरणका लागि मेरै आउजाउलाई नै लिऊँ न...",
+                    "zh": "就拿我平时的通勤来举个例子吧……",
+                    "ko": "예를 들어 내 출퇴근길만 봐도..."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "One vivid everyday example beats three abstract arguments - and asking \"What makes you say that?\" invites a story warmly instead of sounding like an interrogation.",
+                "ja": "抽象的な理屈を並べるより身近な実例ひとつがずっと伝わります。また「What makes you say that?」は詰問にならず体験談を引き出せます。",
+                "ne": "तीनवटा अमूर्त तर्कभन्दा एउटै जीवन्त उदाहरण बढी प्रभावकारी हुन्छ; \"What makes you say that?\" ले केरकार गरेजस्तो नसुनिई अनुभव सोध्छ।",
+                "zh": "一个鲜活的日常例子胜过三条抽象道理；问一句“What makes you say that?”也比直接盘问温和得多。",
+                "ko": "추상적인 논리보다 생생한 일상 예시 하나가 훨씬 설득력 있고, \"What makes you say that?\"은 따지는 느낌 없이 상대 이야기를 끌어내 줘요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l138-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Coffee Catch-Up: Why Minho Prefers Hybrid Work",
+            "ja": "カフェでの会話：ミンホがハイブリッド勤務を選ぶ理由",
+            "ne": "कफी गफ: मिन्होले हाइब्रिड काम रोज्नुको कारण",
+            "zh": "咖啡叙旧：珉豪聊为什么偏爱混合办公",
+            "ko": "커피 타임: 민호가 하이브리드 근무를 선호하는 이유"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Saturday afternoon over coffee near Sam's neighborhood. Sam asks Minho why he likes going into the office a few days a week instead of working fully remote.",
+            "ja": "土曜日の午後、サムの近所のカフェでコーヒーを飲みながら。サムがミンホに、フルリモートではなく週に数日出社するハイブリッド勤務を好む理由を尋ねます。",
+            "ne": "शनिबार दिउँसो सामको टोलतिरको क्याफेमा कफी पिउँदै गर्दा। सामले मिन्होलाई पूरै घरबाट काम गर्नुको साटो हप्तामा केही दिन अफिस जाने हाइब्रिड काम किन मन पर्छ भनी सोध्छन्।",
+            "zh": "周六下午在萨姆住处附近的咖啡馆喝咖啡。萨姆问珉豪，为什么比起全远程办公，他更喜欢每周去公司几天的混合办公。",
+            "ko": "토요일 오후, 샘의 동네 근처 카페에서 커피를 마시는 자리. 샘은 민호에게 완전 재택 대신 주 몇 회 출근하는 하이브리드 근무를 좋아하는 이유를 묻습니다."
+          },
+          "turns": [
+            {
+              "id": "l138-c1-t1",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Wait, why do you prefer hybrid over working fully remote?",
+              "spokenText": "Wait, why do you prefer hybrid over working fully remote?",
+              "highlights": [
+                "Wait, why do you prefer hybrid over working fully remote?"
+              ],
+              "meaning": {
+                "en": "Wait, why do you prefer hybrid over working fully remote?",
+                "ja": "ねえ、どうしてフルリモートよりハイブリッド勤務の方が好きなの？",
+                "ne": "पर्ख त, पूर्ण रिमोटभन्दा तिमीलाई किन हाइब्रिड काम बढी मन पर्छ?",
+                "zh": "等等，你为什么比起全远程更喜欢混合办公呀？",
+                "ko": "잠깐, 완전 재택보다 하이브리드 근무를 더 선호하는 이유가 뭐야?"
+              }
+            },
+            {
+              "id": "l138-c1-t2",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "The main thing for me is separating home brain from work brain.",
+              "spokenText": "The main thing for me is separating home brain from work brain.",
+              "highlights": [
+                "The main thing for me is"
+              ],
+              "meaning": {
+                "en": "The main thing for me is separating home brain from work brain.",
+                "ja": "僕にとって一番大きいのは、家のモードと仕事のモードを切り替えられることかな。",
+                "ne": "मेरो लागि सबैभन्दा मुख्य कुरा घरको मुड र कामको दिमाग अलग राख्नु हो।",
+                "zh": "对我来说最主要的一点，是能把居家状态和工作状态分开。",
+                "ko": "나한테 제일 중요한 건 집에서의 뇌랑 일할 때의 뇌를 분리하는 거야."
+              }
+            },
+            {
+              "id": "l138-c1-t3",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "That's a good point! Did full remote blur your evenings together?",
+              "spokenText": "That's a good point! Did full remote blur your evenings together?",
+              "highlights": [
+                "That's a good point"
+              ],
+              "meaning": {
+                "en": "That's a good point! Did full remote blur your evenings together?",
+                "ja": "たしかにいい視点だね！フルリモートだと夜との境目があいまいになった？",
+                "ne": "कुरा त सही हो! सधैं घरबाट काम गर्दा साँझ र कामको सीमा हराउँथ्यो?",
+                "zh": "说得很有道理！全远程的时候是不是连晚上都分不清下没下班？",
+                "ko": "좋은 지적이네! 완전 재택할 땐 저녁 시간까지 경계가 흐려졌어?"
+              }
+            },
+            {
+              "id": "l138-c1-t4",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Totally! I noticed this firsthand when I kept checking Slack at midnight.",
+              "spokenText": "Totally! I noticed this firsthand when I kept checking Slack at midnight.",
+              "highlights": [
+                "I noticed this firsthand when"
+              ],
+              "meaning": {
+                "en": "Totally! I noticed this firsthand when I kept checking Slack at midnight.",
+                "ja": "そうなんだよ！夜中にずっとSlackを見ちゃってたときに、それを肌で感じたよ。",
+                "ne": "एकदमै! राति बाह्र बजे पनि स्ल्याक हेरिरहँदा मैले यो कुरा प्रत्यक्ष अनुभव गरेँ।",
+                "zh": "可不是嘛！有阵子我半夜还在刷工作消息，那会儿真是亲身体会到了。",
+                "ko": "완전 그렇지! 자정에도 계속 슬랙을 확인하고 있을 때 직접 체감했거든."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Weighing Both Sides & Landing on a Bottom Line",
+        "ja": "両面のトレードオフを比べて結論を出す",
+        "ne": "दुवै पाटो तौलेर स्पष्ट निष्कर्षमा पुग्ने",
+        "zh": "平滑权衡利弊并给出清晰结论",
+        "ko": "양쪽 장단점을 저울질하고 결론 내리기"
+      },
+      "shortTitle": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "lead": {
+        "en": "Acknowledge the flip side smoothly with \"at the same time\" before landing clearly on why the pros outweigh the cons for you.",
+        "ja": "「ただ一方で」と反対側の良さも認めたうえで、自分にとってはメリットが上回る結論をすっきり伝えましょう。",
+        "ne": "'तर सँगसँगै' भन्दै अर्को पाटो पनि स्वीकारेर आफूलाई किन फाइदा बढी लाग्छ भनी स्पष्ट निष्कर्ष राखौँ।",
+        "zh": "用“与此同时”自然带出另一面考量，再干脆地总结为什么对你而言依然利大于弊。",
+        "ko": "'그러면서도 한편으론'으로 반대 측면도 짚어 준 뒤, 왜 나에겐 장점이 더 큰지 깔끔하게 마무리해 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "thinking-choice",
+      "phraseSceneCaption": {
+        "en": "Comparing downtown convenience against quiet sleep and landing confidently on your choice.",
+        "ja": "中心街の便利さと静かな睡眠環境を比べ、自分なりの結論を落ち着いて話す場面です。",
+        "ne": "सहरको सुविधा र शान्त निद्राको तुलना गर्दै आफ्नो रोजाइमा प्रस्ट हुने क्षण।",
+        "zh": "对比市中心的热闹便利与安静街区的好睡眠，笃定说出自己的取舍。",
+        "ko": "도심의 편리함과 조용한 수면 환경을 비교하며 나만의 결론을 분명히 말하는 장면이에요."
+      },
+      "phraseSeed": 1382,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l138-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l138-cl-3",
+              "situation": {
+                "en": "Weighing the flip side smoothly without a sharp \"but\"",
+                "ja": "強い「but」を使わず、反対側の視点にもスムーズに触れる",
+                "ne": "ठाडो \"but\" नचलाई अर्को पाटोलाई पनि सहजै जोड्दा",
+                "zh": "不用生硬的“but”，平滑地带出事物的另一面",
+                "ko": "날카로운 \"but\" 없이 반대 측면도 부드럽게 짚어 주기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Friend asks",
+                "ja": "友達の質問",
+                "ne": "साथीको प्रश्न",
+                "zh": "朋友提问",
+                "ko": "상대 질문"
+              },
+              "replyRole": {
+                "en": "Balanced contrast",
+                "ja": "柔らかな対比",
+                "ne": "सन्तुलित जवाफ",
+                "zh": "柔和过渡",
+                "ko": "균형 잡힌 답"
+              },
+              "prompts": [
+                {
+                  "id": "l138-p-3",
+                  "en": "Don't you miss walking everywhere now that you moved uptown?",
+                  "spokenText": "Don't you miss walking everywhere now that you moved uptown?",
+                  "meaning": {
+                    "en": "Weighing the flip side smoothly without a sharp \"but\"",
+                    "ja": "中心街から離れた場所に引っ越して、どこでも歩けた便利さが恋しくない？",
+                    "ne": "अलि टाढा सरेपछि जताततै हिँडेर जान पाइने सुविधा मिस हुँदैन त?",
+                    "zh": "你搬去城北之后，不会怀念以前去哪儿都能走路的日子吗？",
+                    "ko": "외곽 쪽으로 이사 가니까 어디든 걸어 다니던 게 그립지 않아?"
+                  }
+                },
+                {
+                  "id": "l138-p-4",
+                  "en": "Don't you think food delivery apps made weeknights way easier?",
+                  "spokenText": "Don't you think food delivery apps made weeknights way easier?",
+                  "meaning": {
+                    "en": "Weighing the flip side smoothly without a sharp \"but\"",
+                    "ja": "デリバリーアプリのおかげで、平日の夜ってすごく楽になったと思わない？",
+                    "ne": "फुड डेलिभरी एपले हप्ताका साँझहरू कति सजिलो बनायो हैन र?",
+                    "zh": "你不觉得外卖软件让工作日的晚上省事多了吗？",
+                    "ko": "배달 앱 덕분에 평일 저녁이 훨씬 편해졌다고 생각하지 않아?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l138-st-5",
+                  "en": "To some extent, yeah - at the same time...",
+                  "spokenText": "To some extent, yeah, at the same time.",
+                  "tag": {
+                    "en": "Soft contrast",
+                    "ja": "柔らかな対比",
+                    "ne": "नरम तुलना",
+                    "zh": "温和转折",
+                    "ko": "부드러운 전환"
+                  },
+                  "meaning": {
+                    "en": "Weighing the flip side smoothly without a sharp \"but\"",
+                    "ja": "ある程度はそうだね。ただ一方で……",
+                    "ne": "केही हदसम्म त हो - तर सँगसँगै...",
+                    "zh": "某种程度上是这样，不过与此同时……",
+                    "ko": "어느 정도는 맞지. 그러면서도 한편으론..."
+                  }
+                },
+                {
+                  "id": "l138-st-6",
+                  "en": "On one hand it's convenient, though there's a catch.",
+                  "spokenText": "On one hand it's convenient, though there's a catch.",
+                  "tag": {
+                    "en": "Flip side",
+                    "ja": "気をつけたい点",
+                    "ne": "अर्को पाटो",
+                    "zh": "存在代价",
+                    "ko": "아쉬운 점"
+                  },
+                  "meaning": {
+                    "en": "Weighing the flip side smoothly without a sharp \"but\"",
+                    "ja": "便利な面もあるんだけど、ひとつ落とし穴があってさ。",
+                    "ne": "एकातिर यो सजिलो त छ, तर एउटा सानो समस्या पनि छ।",
+                    "zh": "一方面确实方便，不过也有个小代价。",
+                    "ko": "한편으론 편하긴 한데, 단점이 하나 있어."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Bridging two sides with \"At the same time...\" instead of a blunt \"But...\" lets you introduce a counterpoint while keeping the conversation relaxed.",
+                "ja": "ぶっきらぼうな「But...」の代わりに「At the same time...」でつなぐと、会話をリラックスした協力的な空気のまま別視点を出せます。",
+                "ne": "ठाडो \"But...\" को साटो \"At the same time...\" प्रयोग गरेर दुई पाटो जोड्दा माहोल सहज राख्दै फरक तर्क राख्न सकिन्छ।",
+                "zh": "用“At the same time...”代替生硬的“But...”引出另一面，既能补充观点，又能保持聊天轻松友好。",
+                "ko": "직설적인 \"But...\" 대신 \"At the same time...\"으로 연결하면 분위기를 편안하게 유지하면서 다른 측면을 짚을 수 있어요."
+              }
+            },
+            {
+              "id": "l138-cl-4",
+              "situation": {
+                "en": "Naming the trade-off & validating someone's balance",
+                "ja": "トレードオフを公平に言語化し、相手の選び方に共感する",
+                "ne": "फाइदा-बेफाइदाको सन्तुलन देखाउँदै अर्काको रोजाइमा सहमति जनाउँदा",
+                "zh": "客观指出背后的取舍，并温和认同对方的选择逻辑",
+                "ko": "선택의 기준을 공정하게 짚고 상대의 결정에 공감하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "Framing the trade-off",
+                "ja": "バランスの整理",
+                "ne": "सन्तुलन देखाउने",
+                "zh": "点明取舍",
+                "ko": "기준 정리하기"
+              },
+              "replyRole": {
+                "en": "Warm validation",
+                "ja": "温かい共感",
+                "ne": "न्यानो समर्थन",
+                "zh": "温暖认同",
+                "ko": "따뜻한 맞장구"
+              },
+              "prompts": [
+                {
+                  "id": "l138-st-7",
+                  "en": "It really comes down to what you value more.",
+                  "spokenText": "It really comes down to what you value more.",
+                  "tag": {
+                    "en": "Core priority",
+                    "ja": "重視する軸",
+                    "ne": "मुख्य प्राथमिकता",
+                    "zh": "看重的点",
+                    "ko": "핵심 가치"
+                  },
+                  "meaning": {
+                    "en": "Naming the trade-off & validating someone's balance",
+                    "ja": "結局は、どっちをより大事にするか次第だよね。",
+                    "ne": "अन्त्यमा कुरा के हो भने तपाईं कुन कुरालाई बढी महत्त्व दिनुहुन्छ भन्नेमा भर पर्छ।",
+                    "zh": "说到底就看你更看重什么了。",
+                    "ko": "결국엔 뭘 더 중요하게 여기느냐의 문제지."
+                  }
+                },
+                {
+                  "id": "l138-st-8",
+                  "en": "Everything has a trade-off.",
+                  "spokenText": "Everything has a trade-off.",
+                  "tag": {
+                    "en": "Fair framing",
+                    "ja": "一長一短",
+                    "ne": "हरेक कुराको सन्तुलन",
+                    "zh": "各有取舍",
+                    "ko": "일장일단"
+                  },
+                  "meaning": {
+                    "en": "Naming the trade-off & validating someone's balance",
+                    "ja": "何事にも一長一短があるからね。",
+                    "ne": "हरेक कुरामा केही पाउँदा केही गुमाउनै पर्छ।",
+                    "zh": "凡事都有利弊取舍嘛。",
+                    "ko": "모든 건 다 얻는 게 있으면 잃는 게 있잖아."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l138-st-15",
+                  "en": "I know what you mean - that's always the tough balance.",
+                  "spokenText": "I know what you mean, that's always the tough balance.",
+                  "tag": {
+                    "en": "Relatable",
+                    "ja": "わかるよ",
+                    "ne": "बुझाइ",
+                    "zh": "深有同感",
+                    "ko": "공감"
+                  },
+                  "meaning": {
+                    "en": "Naming the trade-off & validating someone's balance",
+                    "ja": "言いたいことわかるなあ、そこはいつも悩ましいバランスだよね。",
+                    "ne": "मैले बुझेँ - सधैं मिलाउन गाह्रो हुने सन्तुलन नै त्यही हो।",
+                    "zh": "我明白你的意思，这一块向来是最难平衡的地方。",
+                    "ko": "무슨 뜻인지 알아. 늘 그 균형 맞추기가 제일 어렵지."
+                  }
+                },
+                {
+                  "id": "l138-st-14",
+                  "en": "I hear you - good sleep makes up for a longer commute.",
+                  "spokenText": "I hear you, good sleep makes up for a longer commute.",
+                  "tag": {
+                    "en": "Validating",
+                    "ja": "納得する",
+                    "ne": "सहमति",
+                    "zh": "认同理由",
+                    "ko": "판단 지지"
+                  },
+                  "meaning": {
+                    "en": "Naming the trade-off & validating someone's balance",
+                    "ja": "わかるよ、ぐっすり眠れるなら通勤が少し長くてもお釣りがくるよね。",
+                    "ne": "तिम्रो कुरा बुझेँ - मीठो निद्राले लामो बाटोको थकान पूरै बिर्साइदिन्छ नि।",
+                    "zh": "我懂你，能睡个好觉完全能弥补通勤远一点的麻烦。",
+                    "ko": "무슨 말인지 알지. 잠을 푹 잘 수 있으면 출퇴근 좀 길어지는 건 충분히 상쇄되잖아."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Framing differing preferences as personal priorities - and validating the other person's logic - keeps the tone fair so nobody feels wrong.",
+                "ja": "好みの違いを「何を大事にするか」のバランスとして整理し、相手の感覚に共感することで、誰も否定された気持ちになりません。",
+                "ne": "फरक रोजाइलाई प्राथमिकताको सन्तुलनका रूपमा राख्दा र अर्काको तर्क बुझिदिँदा कसैलाई पनि आफू गलत छु जस्तो लाग्दैन।",
+                "zh": "把分歧归结为个人看重的点不同并认同对方的考量，能让两边都不觉得自己被否定。",
+                "ko": "취향 차이를 각자의 우선순위 문제로 정리하고 상대의 기준에 공감해 주면 누구도 틀렸다는 기분이 들지 않아요."
+              }
+            },
+            {
+              "id": "l138-cl-5",
+              "situation": {
+                "en": "Landing confidently on your bottom line",
+                "ja": "両面を比べたあと、自分なりの結論をはっきりまとめる",
+                "ne": "दुवै पाटो तौलेपछि आत्मविश्वासका साथ निष्कर्ष सुनाउँदा",
+                "zh": "权衡清楚后干脆亮出自己的最终结论",
+                "ko": "장단점을 비교한 뒤 내 최종 결론을 깔끔하게 매듭짓기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Checking verdict",
+                "ja": "結論を聞く",
+                "ne": "निष्कर्ष सोध्दा",
+                "zh": "问结论",
+                "ko": "결론 묻기"
+              },
+              "replyRole": {
+                "en": "Clear bottom line",
+                "ja": "すっきり結論",
+                "ne": "स्पष्ट निचोड",
+                "zh": "明确结论",
+                "ko": "분명한 결론"
+              },
+              "prompts": [
+                {
+                  "id": "l138-p-5",
+                  "en": "So overall, was moving further out actually worth it?",
+                  "spokenText": "So overall, was moving further out actually worth it?",
+                  "meaning": {
+                    "en": "Landing confidently on your bottom line",
+                    "ja": "じゃあ総合的に見て、少し離れた場所に引っ越した価値はあった？",
+                    "ne": "अनि समग्रमा भन्नुपर्दा, अलि टाढा सर्नु फाइदाजनक नै रह्यो त?",
+                    "zh": "那总的来说，搬得稍微远一点到底值不值？",
+                    "ko": "그래서 전체적으로 보면 좀 더 먼 곳으로 이사한 보람이 있어?"
+                  }
+                },
+                {
+                  "id": "l138-p-6",
+                  "en": "Which way would you go if you had to decide today?",
+                  "spokenText": "Which way would you go if you had to decide today?",
+                  "meaning": {
+                    "en": "Landing confidently on your bottom line",
+                    "ja": "もし今日決めるなら、どっちを選ぶ？",
+                    "ne": "आजै निर्णय गर्नुपरे कुनचाहिँ रोज्छौ त?",
+                    "zh": "如果今天让你拍板，你会选哪一边？",
+                    "ko": "만약 오늘 당장 골라야 한다면 어느 쪽을 택할래?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l138-st-10",
+                  "en": "For me, the pros outweigh the cons.",
+                  "spokenText": "For me, the pros outweigh the cons.",
+                  "tag": {
+                    "en": "Bottom line",
+                    "ja": "メリットが大きい",
+                    "ne": "निचोड",
+                    "zh": "利大于弊",
+                    "ko": "결론"
+                  },
+                  "meaning": {
+                    "en": "Landing confidently on your bottom line",
+                    "ja": "僕にとっては、デメリットよりメリットの方が大きいんだ。",
+                    "ne": "मेरो लागि चाहिँ बेफाइदाभन्दा फाइदा नै बढी छ।",
+                    "zh": "对我而言，利大于弊。",
+                    "ko": "나한테는 단점보다 장점이 더 커."
+                  }
+                },
+                {
+                  "id": "l138-st-9",
+                  "en": "All things considered, I'd still pick...",
+                  "spokenText": "All things considered, I'd still pick.",
+                  "tag": {
+                    "en": "Clear choice",
+                    "ja": "迷わない結論",
+                    "ne": "स्पष्ट रोजाइ",
+                    "zh": "综合抉择",
+                    "ko": "분명한 선택"
+                  },
+                  "meaning": {
+                    "en": "Landing confidently on your bottom line",
+                    "ja": "いろいろひっくるめて考えても、やっぱり僕は〜を選ぶかな。",
+                    "ne": "सबै कुरा विचार गर्दा म अझै पनि ... नै रोज्छु।",
+                    "zh": "综合各方面来看，我还是会选……",
+                    "ko": "이것저것 다 따져 봐도 난 역시 ... 고를래."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying \"the pros outweigh the cons\" brings balanced reasoning to a confident, crisp finish.",
+                "ja": "「For me, the pros outweigh the cons」と結ぶことで、両面を冷静に比べたうえで迷いのない結論が伝わります。",
+                "ne": "\"For me, the pros outweigh the cons\" भन्दा दुवै पाटो बुझेर आत्मविश्वासका साथ निचोड निकालेको प्रस्ट हुन्छ।",
+                "zh": "用“the pros outweigh the cons”收尾，能把反复权衡后的决定说得笃定又利落。",
+                "ko": "\"For me, the pros outweigh the cons\"로 마무리하면 양쪽을 충분히 따져 본 뒤 내린 자신감 있는 결론으로 들려요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l138-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Walking Back: Minho Weighs His Uptown Move",
+            "ja": "帰り道の会話：ミンホが静かな街への引っ越しを語る",
+            "ne": "फर्कने बाटोमा: मिन्होले शान्त टोल सरेको अनुभव सुनाउँदा",
+            "zh": "散步回程：珉豪权衡搬去城北安静街区的取舍",
+            "ko": "산책하며 나눈 대화: 민호가 조용한 동네로 이사한 이유"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Half an hour later as Sam and Minho walk to the subway station after coffee. Their chat shifts from work routines to Minho's new apartment uptown, and Sam wonders if he misses downtown convenience.",
+            "ja": "カフェを出て30分後、駅へ向かって歩きながら。仕事のリズムの話からミンホが新しく越したアパートの話題に移り、サムは中心街の便利さが恋しくないか尋ねます。",
+            "ne": "कफी खाएको आधा घण्टापछि साम र मिन्हो स्टेसनतिर हिँड्दै गर्दा। कुराकानी कामको शैलीबाट मिन्होको नयाँ अपार्टमेन्टतिर मोडिन्छ, र सामले सहरको बीचमा हिँडडुल गर्ने सुविधा मिस हुँदैन भनी सोध्छन्।",
+            "zh": "喝完咖啡半小时后，萨姆和珉豪一起散步去地铁站。话题从办公方式聊到珉豪刚搬去的城北新公寓，萨姆好奇他会不会怀念市中心的便利。",
+            "ko": "커피를 마신 지 30분 뒤, 지하철역으로 걸어가던 샘과 민호. 일하는 방식에 대한 대화는 민호가 새로 이사한 외곽 아파트 이야기로 이어지고, 샘은 도심의 편리함이 아쉽지 않은지 묻습니다."
+          },
+          "turns": [
+            {
+              "id": "l138-c2-t1",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Don't you miss walking everywhere now that you moved uptown?",
+              "spokenText": "Don't you miss walking everywhere now that you moved uptown?",
+              "highlights": [
+                "Don't you miss walking everywhere now that you moved uptown?"
+              ],
+              "meaning": {
+                "en": "Don't you miss walking everywhere now that you moved uptown?",
+                "ja": "中心街から離れた場所に引っ越して、どこでも歩けた便利さが恋しくない？",
+                "ne": "अलि टाढा सरेपछि जताततै हिँडेर जान पाइने सुविधा मिस हुँदैन त?",
+                "zh": "你搬去城北之后，不会怀念以前去哪儿都能走路的日子吗？",
+                "ko": "외곽 쪽으로 이사 가니까 어디든 걸어 다니던 게 그립지 않아?"
+              }
+            },
+            {
+              "id": "l138-c2-t2",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "To some extent, yeah - at the same time, my street is super quiet.",
+              "spokenText": "To some extent, yeah, at the same time, my street is super quiet.",
+              "highlights": [
+                "To some extent, yeah - at the same time"
+              ],
+              "meaning": {
+                "en": "To some extent, yeah - at the same time, my street is super quiet.",
+                "ja": "ある程度はね。ただ一方で、今の通りはすごく静かなんだ。",
+                "ne": "केही हदसम्म त हुन्छ - तर सँगसँगै मेरो अहिलेको गल्ली एकदमै शान्त छ।",
+                "zh": "某种程度上会呀，不过与此同时，我现在住的街区特别安静。",
+                "ko": "어느 정도는 그렇지. 그러면서도 한편으론 지금 사는 골목이 정말 조용해."
+              }
+            },
+            {
+              "id": "l138-c2-t3",
+              "who": "Sam",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "True, everything has a trade-off with city apartments.",
+              "spokenText": "True, everything has a trade-off with city apartments.",
+              "highlights": [
+                "everything has a trade-off"
+              ],
+              "meaning": {
+                "en": "True, everything has a trade-off with city apartments.",
+                "ja": "たしかに、都会の部屋選びは何事にも一長一短があるもんね。",
+                "ne": "त्यो त हो, सहरको अपार्टमेन्टमा हरेक कुराको फाइदा र बेफाइदा दुवै हुन्छ।",
+                "zh": "确实，在城里租房凡事都有利弊取舍。",
+                "ko": "맞아, 도시 아파트 고를 땐 모든 게 다 얻는 게 있으면 잃는 게 있지."
+              }
+            },
+            {
+              "id": "l138-c2-t4",
+              "who": "Minho",
+              "avatar": "dan",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Exactly. For me, the pros outweigh the cons because I sleep great!",
+              "spokenText": "Exactly. For me, the pros outweigh the cons because I sleep great!",
+              "highlights": [
+                "For me, the pros outweigh the cons"
+              ],
+              "meaning": {
+                "en": "Exactly. For me, the pros outweigh the cons because I sleep great!",
+                "ja": "ほんとそう。ぐっすり眠れるから、僕にはメリットの方がずっと大きいよ！",
+                "ne": "ठ्याक्कै त्यही। मजाले निदाउन पाएकाले मेरो लागि त बेफाइदाभन्दा फाइदा नै बढी छ!",
+                "zh": "没错。对我来说利大于弊，因为现在每天睡得超香！",
+                "ko": "딱 그래. 잠을 푹 잘 수 있어서 나한테는 단점보다 장점이 훨씬 커!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l138-p-1",
+      "en": "Wait, why do you prefer hybrid over working fully remote?",
+      "spokenText": "Wait, why do you prefer hybrid over working fully remote?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "The main thing for me is...",
+        "spokenText": "The main thing for me is."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Explaining Why",
+        "ja": "理由と実例を伝える",
+        "ne": "कारण र उदाहरण",
+        "zh": "说明原因与实例",
+        "ko": "이유와 예시 말하기"
+      },
+      "contextCue": {
+        "en": "Leading with your #1 reason & passing the mic back - Leading with \"The main thing for me is...\" organizes your thought right away so you never ramble, and \"How do you see it from your side?\" invites the other person in warmly.",
+        "ja": "一番の理由を最初に言い切り、相手にも話を振る（「The main thing for me is...」で最初に軸を決めれば長話にならず、「How do you see it from your side?」で自然に会話のバトンを渡せます。）",
+        "ne": "आफ्नो मुख्य कारण सुरुमै राखेर अर्कोको राय सोध्दा (\"The main thing for me is...\" ले विचार तुरुन्तै व्यवस्थित पार्छ, अनि \"How do you see it from your side?\" ले अर्काको कुरा सुन्ने खुलापन देखाउँछ।)",
+        "zh": "开门见山说出首要原因，再把话筒递给对方（先用“The main thing for me is...”亮出主线能避免东拉西扯，再用“How do you see it from your side?”温和邀请对方接话。）",
+        "ko": "가장 큰 이유를 먼저 말하고 상대 생각도 물어보기 (\"The main thing for me is...\"로 중심을 잡으면 말이 길어지지 않고, \"How do you see it from your side?\"로 상대에게 자연스럽게 공을 넘길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Leading with your #1 reason & passing the mic back",
+        "ja": "ねえ、どうしてフルリモートよりハイブリッド勤務の方が好きなの？",
+        "ne": "पर्ख त, पूर्ण रिमोटभन्दा तिमीलाई किन हाइब्रिड काम बढी मन पर्छ?",
+        "zh": "等等，你为什么比起全远程更喜欢混合办公呀？",
+        "ko": "잠깐, 완전 재택보다 하이브리드 근무를 더 선호하는 이유가 뭐야?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 138,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l138-p-2",
+      "en": "Why do you prefer taking the train instead of driving?",
+      "spokenText": "Why do you prefer taking the train instead of driving?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "The main thing for me is...",
+        "spokenText": "The main thing for me is."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Explaining Why",
+        "ja": "理由と実例を伝える",
+        "ne": "कारण र उदाहरण",
+        "zh": "说明原因与实例",
+        "ko": "이유와 예시 말하기"
+      },
+      "contextCue": {
+        "en": "Leading with your #1 reason & passing the mic back - Leading with \"The main thing for me is...\" organizes your thought right away so you never ramble, and \"How do you see it from your side?\" invites the other person in warmly.",
+        "ja": "一番の理由を最初に言い切り、相手にも話を振る（「The main thing for me is...」で最初に軸を決めれば長話にならず、「How do you see it from your side?」で自然に会話のバトンを渡せます。）",
+        "ne": "आफ्नो मुख्य कारण सुरुमै राखेर अर्कोको राय सोध्दा (\"The main thing for me is...\" ले विचार तुरुन्तै व्यवस्थित पार्छ, अनि \"How do you see it from your side?\" ले अर्काको कुरा सुन्ने खुलापन देखाउँछ।)",
+        "zh": "开门见山说出首要原因，再把话筒递给对方（先用“The main thing for me is...”亮出主线能避免东拉西扯，再用“How do you see it from your side?”温和邀请对方接话。）",
+        "ko": "가장 큰 이유를 먼저 말하고 상대 생각도 물어보기 (\"The main thing for me is...\"로 중심을 잡으면 말이 길어지지 않고, \"How do you see it from your side?\"로 상대에게 자연스럽게 공을 넘길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Leading with your #1 reason & passing the mic back",
+        "ja": "どうして車より電車に乗る方が好きなの？",
+        "ne": "गाडी चलाउनुभन्दा तिमीलाई किन रेल चढ्न मन पर्छ?",
+        "zh": "你为什么宁愿坐火车也不想自己开车呀？",
+        "ko": "운전하는 것보다 기차 타는 걸 더 좋아하는 이유가 뭐야?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 139,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l138-st-1",
+      "en": "The main thing for me is...",
+      "spokenText": "The main thing for me is.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Explaining Why",
+        "ja": "理由と実例を伝える",
+        "ne": "कारण र उदाहरण",
+        "zh": "说明原因与实例",
+        "ko": "이유와 예시 말하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Wait, why do you prefer hybrid over working fully remote?\" (Leading with \"The main thing for me is...\" organizes your thought right away so you never ramble, and \"How do you see it from your side?\" invites the other person in warmly.)",
+        "ja": "「Wait, why do you prefer hybrid over working fully remote?」と言われたときの返事（「The main thing for me is...」で最初に軸を決めれば長話にならず、「How do you see it from your side?」で自然に会話のバトンを渡せます。）",
+        "ne": "\"Wait, why do you prefer hybrid over working fully remote?\" भन्दा फर्काउने जवाफ (\"The main thing for me is...\" ले विचार तुरुन्तै व्यवस्थित पार्छ, अनि \"How do you see it from your side?\" ले अर्काको कुरा सुन्ने खुलापन देखाउँछ।)",
+        "zh": "当对方说“Wait, why do you prefer hybrid over working fully remote?”时的回应（先用“The main thing for me is...”亮出主线能避免东拉西扯，再用“How do you see it from your side?”温和邀请对方接话。）",
+        "ko": "\"Wait, why do you prefer hybrid over working fully remote?\"라고 말을 걸어왔을 때의 대답 (\"The main thing for me is...\"로 중심을 잡으면 말이 길어지지 않고, \"How do you see it from your side?\"로 상대에게 자연스럽게 공을 넘길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Leading with your #1 reason & passing the mic back",
+        "ja": "僕にとって一番大きいのは〜なんだ。",
+        "ne": "मेरो लागि सबैभन्दा मुख्य कुरा चाहिँ ... हो।",
+        "zh": "对我来说最主要的一点是……",
+        "ko": "나한테 제일 중요한 건 ...이야."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 140,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l138-st-2",
+      "en": "A big part of why I think that is...",
+      "spokenText": "A big part of why I think that is.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Explaining Why",
+        "ja": "理由と実例を伝える",
+        "ne": "कारण र उदाहरण",
+        "zh": "说明原因与实例",
+        "ko": "이유와 예시 말하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Wait, why do you prefer hybrid over working fully remote?\" (Leading with \"The main thing for me is...\" organizes your thought right away so you never ramble, and \"How do you see it from your side?\" invites the other person in warmly.)",
+        "ja": "「Wait, why do you prefer hybrid over working fully remote?」と言われたときの返事（「The main thing for me is...」で最初に軸を決めれば長話にならず、「How do you see it from your side?」で自然に会話のバトンを渡せます。）",
+        "ne": "\"Wait, why do you prefer hybrid over working fully remote?\" भन्दा फर्काउने जवाफ (\"The main thing for me is...\" ले विचार तुरुन्तै व्यवस्थित पार्छ, अनि \"How do you see it from your side?\" ले अर्काको कुरा सुन्ने खुलापन देखाउँछ।)",
+        "zh": "当对方说“Wait, why do you prefer hybrid over working fully remote?”时的回应（先用“The main thing for me is...”亮出主线能避免东拉西扯，再用“How do you see it from your side?”温和邀请对方接话。）",
+        "ko": "\"Wait, why do you prefer hybrid over working fully remote?\"라고 말을 걸어왔을 때의 대답 (\"The main thing for me is...\"로 중심을 잡으면 말이 길어지지 않고, \"How do you see it from your side?\"로 상대에게 자연스럽게 공을 넘길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Leading with your #1 reason & passing the mic back",
+        "ja": "そう思う大きな理由のひとつは〜だからかな。",
+        "ne": "मैले त्यस्तो सोच्नुको एउटा ठूलो कारण चाहिँ ... हो।",
+        "zh": "我这么想很大一部分原因是……",
+        "ko": "내가 그렇게 생각하는 큰 이유 중 하나는 ...거든."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 141,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l138-st-11",
+      "en": "How do you see it from your side?",
+      "spokenText": "How do you see it from your side?",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Explaining Why",
+        "ja": "理由と実例を伝える",
+        "ne": "कारण र उदाहरण",
+        "zh": "说明原因与实例",
+        "ko": "이유와 예시 말하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Wait, why do you prefer hybrid over working fully remote?\" (Leading with \"The main thing for me is...\" organizes your thought right away so you never ramble, and \"How do you see it from your side?\" invites the other person in warmly.)",
+        "ja": "「Wait, why do you prefer hybrid over working fully remote?」と言われたときの返事（「The main thing for me is...」で最初に軸を決めれば長話にならず、「How do you see it from your side?」で自然に会話のバトンを渡せます。）",
+        "ne": "\"Wait, why do you prefer hybrid over working fully remote?\" भन्दा फर्काउने जवाफ (\"The main thing for me is...\" ले विचार तुरुन्तै व्यवस्थित पार्छ, अनि \"How do you see it from your side?\" ले अर्काको कुरा सुन्ने खुलापन देखाउँछ।)",
+        "zh": "当对方说“Wait, why do you prefer hybrid over working fully remote?”时的回应（先用“The main thing for me is...”亮出主线能避免东拉西扯，再用“How do you see it from your side?”温和邀请对方接话。）",
+        "ko": "\"Wait, why do you prefer hybrid over working fully remote?\"라고 말을 걸어왔을 때의 대답 (\"The main thing for me is...\"로 중심을 잡으면 말이 길어지지 않고, \"How do you see it from your side?\"로 상대에게 자연스럽게 공을 넘길 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Leading with your #1 reason & passing the mic back",
+        "ja": "そっちの立場からだとどう見える？",
+        "ne": "तिम्रो तर्फबाट हेर्दा चाहिँ यो कुरा कस्तो लाग्छ?",
+        "zh": "从你的角度来看，你怎么想？",
+        "ko": "네 입장에선 어떻게 보여?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 142,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l138-st-12",
+      "en": "What makes you say that?",
+      "spokenText": "What makes you say that?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I noticed this firsthand when...",
+        "spokenText": "I noticed this firsthand when."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Explaining Why",
+        "ja": "理由と実例を伝える",
+        "ne": "कारण र उदाहरण",
+        "zh": "说明原因与实例",
+        "ko": "이유와 예시 말하기"
+      },
+      "contextCue": {
+        "en": "Backing up a point with one quick real-world example - One vivid everyday example beats three abstract arguments - and asking \"What makes you say that?\" invites a story warmly instead of sounding like an interrogation.",
+        "ja": "理由を聞かれたとき、身近な実例をひとつ添えて答える（抽象的な理屈を並べるより身近な実例ひとつがずっと伝わります。また「What makes you say that?」は詰問にならず体験談を引き出せます。）",
+        "ne": "कारण वा उदाहरण सोधिँदा आफ्नै अनुभवको छोटो उदाहरण दिँदा (तीनवटा अमूर्त तर्कभन्दा एउटै जीवन्त उदाहरण बढी प्रभावकारी हुन्छ; \"What makes you say that?\" ले केरकार गरेजस्तो नसुनिई अनुभव सोध्छ।)",
+        "zh": "被好奇追问时，用一个身边的真实例子来撑住观点（一个鲜活的日常例子胜过三条抽象道理；问一句“What makes you say that?”也比直接盘问温和得多。）",
+        "ko": "이유를 물을 때 생생한 실제 경험 예시 하나 덧붙이기 (추상적인 논리보다 생생한 일상 예시 하나가 훨씬 설득력 있고, \"What makes you say that?\"은 따지는 느낌 없이 상대 이야기를 끌어내 줘요.)"
+      },
+      "meaning": {
+        "en": "Backing up a point with one quick real-world example",
+        "ja": "どういうところからそう思ったの？",
+        "ne": "कुन कुराले तिमीलाई त्यस्तो लाग्यो नि?",
+        "zh": "是什么让你这么觉得呀？",
+        "ko": "어떤 점 때문에 그렇게 생각하게 됐어?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 143,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l138-st-13",
+      "en": "That's a good point - what made you switch?",
+      "spokenText": "That's a good point, what made you switch?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I noticed this firsthand when...",
+        "spokenText": "I noticed this firsthand when."
+      },
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Explaining Why",
+        "ja": "理由と実例を伝える",
+        "ne": "कारण र उदाहरण",
+        "zh": "说明原因与实例",
+        "ko": "이유와 예시 말하기"
+      },
+      "contextCue": {
+        "en": "Backing up a point with one quick real-world example - One vivid everyday example beats three abstract arguments - and asking \"What makes you say that?\" invites a story warmly instead of sounding like an interrogation.",
+        "ja": "理由を聞かれたとき、身近な実例をひとつ添えて答える（抽象的な理屈を並べるより身近な実例ひとつがずっと伝わります。また「What makes you say that?」は詰問にならず体験談を引き出せます。）",
+        "ne": "कारण वा उदाहरण सोधिँदा आफ्नै अनुभवको छोटो उदाहरण दिँदा (तीनवटा अमूर्त तर्कभन्दा एउटै जीवन्त उदाहरण बढी प्रभावकारी हुन्छ; \"What makes you say that?\" ले केरकार गरेजस्तो नसुनिई अनुभव सोध्छ।)",
+        "zh": "被好奇追问时，用一个身边的真实例子来撑住观点（一个鲜活的日常例子胜过三条抽象道理；问一句“What makes you say that?”也比直接盘问温和得多。）",
+        "ko": "이유를 물을 때 생생한 실제 경험 예시 하나 덧붙이기 (추상적인 논리보다 생생한 일상 예시 하나가 훨씬 설득력 있고, \"What makes you say that?\"은 따지는 느낌 없이 상대 이야기를 끌어내 줘요.)"
+      },
+      "meaning": {
+        "en": "Backing up a point with one quick real-world example",
+        "ja": "たしかにいい視点だね。何がきっかけで変えたの？",
+        "ne": "कुरा त सही हो - खासमा के कारणले तिमीले त्यो बदल्यौ नि?",
+        "zh": "说得很有道理，当初是什么契机让你改主意的？",
+        "ko": "좋은 지적이네. 어떤 계기로 바꾸게 된 거야?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 144,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l138-st-4",
+      "en": "I noticed this firsthand when...",
+      "spokenText": "I noticed this firsthand when.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Explaining Why",
+        "ja": "理由と実例を伝える",
+        "ne": "कारण र उदाहरण",
+        "zh": "说明原因与实例",
+        "ko": "이유와 예시 말하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"What makes you say that?\" (One vivid everyday example beats three abstract arguments - and asking \"What makes you say that?\" invites a story warmly instead of sounding like an interrogation.)",
+        "ja": "「What makes you say that?」と言われたときの返事（抽象的な理屈を並べるより身近な実例ひとつがずっと伝わります。また「What makes you say that?」は詰問にならず体験談を引き出せます。）",
+        "ne": "\"What makes you say that?\" भन्दा फर्काउने जवाफ (तीनवटा अमूर्त तर्कभन्दा एउटै जीवन्त उदाहरण बढी प्रभावकारी हुन्छ; \"What makes you say that?\" ले केरकार गरेजस्तो नसुनिई अनुभव सोध्छ।)",
+        "zh": "当对方说“What makes you say that?”时的回应（一个鲜活的日常例子胜过三条抽象道理；问一句“What makes you say that?”也比直接盘问温和得多。）",
+        "ko": "\"What makes you say that?\"라고 말을 걸어왔을 때의 대답 (추상적인 논리보다 생생한 일상 예시 하나가 훨씬 설득력 있고, \"What makes you say that?\"은 따지는 느낌 없이 상대 이야기를 끌어내 줘요.)"
+      },
+      "meaning": {
+        "en": "Backing up a point with one quick real-world example",
+        "ja": "〜したときに、これを肌で感じたんだよね。",
+        "ne": "मैले यो कुरा आफैं प्रत्यक्ष अनुभव गरेँ जब...",
+        "zh": "我在……的时候亲身体会到了这一点。",
+        "ko": "내가 ...했을 때 이걸 직접 체감했거든."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 145,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l138-st-3",
+      "en": "Like, take my commute for example...",
+      "spokenText": "Like, take my commute for example.",
+      "practiceKind": "phrase",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Explaining Why",
+        "ja": "理由と実例を伝える",
+        "ne": "कारण र उदाहरण",
+        "zh": "说明原因与实例",
+        "ko": "이유와 예시 말하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"What makes you say that?\" (One vivid everyday example beats three abstract arguments - and asking \"What makes you say that?\" invites a story warmly instead of sounding like an interrogation.)",
+        "ja": "「What makes you say that?」と言われたときの返事（抽象的な理屈を並べるより身近な実例ひとつがずっと伝わります。また「What makes you say that?」は詰問にならず体験談を引き出せます。）",
+        "ne": "\"What makes you say that?\" भन्दा फर्काउने जवाफ (तीनवटा अमूर्त तर्कभन्दा एउटै जीवन्त उदाहरण बढी प्रभावकारी हुन्छ; \"What makes you say that?\" ले केरकार गरेजस्तो नसुनिई अनुभव सोध्छ।)",
+        "zh": "当对方说“What makes you say that?”时的回应（一个鲜活的日常例子胜过三条抽象道理；问一句“What makes you say that?”也比直接盘问温和得多。）",
+        "ko": "\"What makes you say that?\"라고 말을 걸어왔을 때의 대답 (추상적인 논리보다 생생한 일상 예시 하나가 훨씬 설득력 있고, \"What makes you say that?\"은 따지는 느낌 없이 상대 이야기를 끌어내 줘요.)"
+      },
+      "meaning": {
+        "en": "Backing up a point with one quick real-world example",
+        "ja": "ほら、たとえば僕の通勤なんかを見てみるとさ……",
+        "ne": "जस्तै, उदाहरणका लागि मेरै आउजाउलाई नै लिऊँ न...",
+        "zh": "就拿我平时的通勤来举个例子吧……",
+        "ko": "예를 들어 내 출퇴근길만 봐도..."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 146,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l138-p-3",
+      "en": "Don't you miss walking everywhere now that you moved uptown?",
+      "spokenText": "Don't you miss walking everywhere now that you moved uptown?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "To some extent, yeah - at the same time...",
+        "spokenText": "To some extent, yeah, at the same time."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "contextCue": {
+        "en": "Weighing the flip side smoothly without a sharp \"but\" - Bridging two sides with \"At the same time...\" instead of a blunt \"But...\" lets you introduce a counterpoint while keeping the conversation relaxed.",
+        "ja": "強い「but」を使わず、反対側の視点にもスムーズに触れる（ぶっきらぼうな「But...」の代わりに「At the same time...」でつなぐと、会話をリラックスした協力的な空気のまま別視点を出せます。）",
+        "ne": "ठाडो \"but\" नचलाई अर्को पाटोलाई पनि सहजै जोड्दा (ठाडो \"But...\" को साटो \"At the same time...\" प्रयोग गरेर दुई पाटो जोड्दा माहोल सहज राख्दै फरक तर्क राख्न सकिन्छ।)",
+        "zh": "不用生硬的“but”，平滑地带出事物的另一面（用“At the same time...”代替生硬的“But...”引出另一面，既能补充观点，又能保持聊天轻松友好。）",
+        "ko": "날카로운 \"but\" 없이 반대 측면도 부드럽게 짚어 주기 (직설적인 \"But...\" 대신 \"At the same time...\"으로 연결하면 분위기를 편안하게 유지하면서 다른 측면을 짚을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Weighing the flip side smoothly without a sharp \"but\"",
+        "ja": "中心街から離れた場所に引っ越して、どこでも歩けた便利さが恋しくない？",
+        "ne": "अलि टाढा सरेपछि जताततै हिँडेर जान पाइने सुविधा मिस हुँदैन त?",
+        "zh": "你搬去城北之后，不会怀念以前去哪儿都能走路的日子吗？",
+        "ko": "외곽 쪽으로 이사 가니까 어디든 걸어 다니던 게 그립지 않아?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 147,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l138-p-4",
+      "en": "Don't you think food delivery apps made weeknights way easier?",
+      "spokenText": "Don't you think food delivery apps made weeknights way easier?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "To some extent, yeah - at the same time...",
+        "spokenText": "To some extent, yeah, at the same time."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "contextCue": {
+        "en": "Weighing the flip side smoothly without a sharp \"but\" - Bridging two sides with \"At the same time...\" instead of a blunt \"But...\" lets you introduce a counterpoint while keeping the conversation relaxed.",
+        "ja": "強い「but」を使わず、反対側の視点にもスムーズに触れる（ぶっきらぼうな「But...」の代わりに「At the same time...」でつなぐと、会話をリラックスした協力的な空気のまま別視点を出せます。）",
+        "ne": "ठाडो \"but\" नचलाई अर्को पाटोलाई पनि सहजै जोड्दा (ठाडो \"But...\" को साटो \"At the same time...\" प्रयोग गरेर दुई पाटो जोड्दा माहोल सहज राख्दै फरक तर्क राख्न सकिन्छ।)",
+        "zh": "不用生硬的“but”，平滑地带出事物的另一面（用“At the same time...”代替生硬的“But...”引出另一面，既能补充观点，又能保持聊天轻松友好。）",
+        "ko": "날카로운 \"but\" 없이 반대 측면도 부드럽게 짚어 주기 (직설적인 \"But...\" 대신 \"At the same time...\"으로 연결하면 분위기를 편안하게 유지하면서 다른 측면을 짚을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Weighing the flip side smoothly without a sharp \"but\"",
+        "ja": "デリバリーアプリのおかげで、平日の夜ってすごく楽になったと思わない？",
+        "ne": "फुड डेलिभरी एपले हप्ताका साँझहरू कति सजिलो बनायो हैन र?",
+        "zh": "你不觉得外卖软件让工作日的晚上省事多了吗？",
+        "ko": "배달 앱 덕분에 평일 저녁이 훨씬 편해졌다고 생각하지 않아?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 148,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l138-st-5",
+      "en": "To some extent, yeah - at the same time...",
+      "spokenText": "To some extent, yeah, at the same time.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Don't you miss walking everywhere now that you moved uptown?\" (Bridging two sides with \"At the same time...\" instead of a blunt \"But...\" lets you introduce a counterpoint while keeping the conversation relaxed.)",
+        "ja": "「Don't you miss walking everywhere now that you moved uptown?」と言われたときの返事（ぶっきらぼうな「But...」の代わりに「At the same time...」でつなぐと、会話をリラックスした協力的な空気のまま別視点を出せます。）",
+        "ne": "\"Don't you miss walking everywhere now that you moved uptown?\" भन्दा फर्काउने जवाफ (ठाडो \"But...\" को साटो \"At the same time...\" प्रयोग गरेर दुई पाटो जोड्दा माहोल सहज राख्दै फरक तर्क राख्न सकिन्छ।)",
+        "zh": "当对方说“Don't you miss walking everywhere now that you moved uptown?”时的回应（用“At the same time...”代替生硬的“But...”引出另一面，既能补充观点，又能保持聊天轻松友好。）",
+        "ko": "\"Don't you miss walking everywhere now that you moved uptown?\"라고 말을 걸어왔을 때의 대답 (직설적인 \"But...\" 대신 \"At the same time...\"으로 연결하면 분위기를 편안하게 유지하면서 다른 측면을 짚을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Weighing the flip side smoothly without a sharp \"but\"",
+        "ja": "ある程度はそうだね。ただ一方で……",
+        "ne": "केही हदसम्म त हो - तर सँगसँगै...",
+        "zh": "某种程度上是这样，不过与此同时……",
+        "ko": "어느 정도는 맞지. 그러면서도 한편으론..."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 149,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l138-st-6",
+      "en": "On one hand it's convenient, though there's a catch.",
+      "spokenText": "On one hand it's convenient, though there's a catch.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Don't you miss walking everywhere now that you moved uptown?\" (Bridging two sides with \"At the same time...\" instead of a blunt \"But...\" lets you introduce a counterpoint while keeping the conversation relaxed.)",
+        "ja": "「Don't you miss walking everywhere now that you moved uptown?」と言われたときの返事（ぶっきらぼうな「But...」の代わりに「At the same time...」でつなぐと、会話をリラックスした協力的な空気のまま別視点を出せます。）",
+        "ne": "\"Don't you miss walking everywhere now that you moved uptown?\" भन्दा फर्काउने जवाफ (ठाडो \"But...\" को साटो \"At the same time...\" प्रयोग गरेर दुई पाटो जोड्दा माहोल सहज राख्दै फरक तर्क राख्न सकिन्छ।)",
+        "zh": "当对方说“Don't you miss walking everywhere now that you moved uptown?”时的回应（用“At the same time...”代替生硬的“But...”引出另一面，既能补充观点，又能保持聊天轻松友好。）",
+        "ko": "\"Don't you miss walking everywhere now that you moved uptown?\"라고 말을 걸어왔을 때의 대답 (직설적인 \"But...\" 대신 \"At the same time...\"으로 연결하면 분위기를 편안하게 유지하면서 다른 측면을 짚을 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Weighing the flip side smoothly without a sharp \"but\"",
+        "ja": "便利な面もあるんだけど、ひとつ落とし穴があってさ。",
+        "ne": "एकातिर यो सजिलो त छ, तर एउटा सानो समस्या पनि छ।",
+        "zh": "一方面确实方便，不过也有个小代价。",
+        "ko": "한편으론 편하긴 한데, 단점이 하나 있어."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 150,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l138-st-7",
+      "en": "It really comes down to what you value more.",
+      "spokenText": "It really comes down to what you value more.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I know what you mean - that's always the tough balance.",
+        "spokenText": "I know what you mean, that's always the tough balance."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "contextCue": {
+        "en": "Naming the trade-off & validating someone's balance - Framing differing preferences as personal priorities - and validating the other person's logic - keeps the tone fair so nobody feels wrong.",
+        "ja": "トレードオフを公平に言語化し、相手の選び方に共感する（好みの違いを「何を大事にするか」のバランスとして整理し、相手の感覚に共感することで、誰も否定された気持ちになりません。）",
+        "ne": "फाइदा-बेफाइदाको सन्तुलन देखाउँदै अर्काको रोजाइमा सहमति जनाउँदा (फरक रोजाइलाई प्राथमिकताको सन्तुलनका रूपमा राख्दा र अर्काको तर्क बुझिदिँदा कसैलाई पनि आफू गलत छु जस्तो लाग्दैन।)",
+        "zh": "客观指出背后的取舍，并温和认同对方的选择逻辑（把分歧归结为个人看重的点不同并认同对方的考量，能让两边都不觉得自己被否定。）",
+        "ko": "선택의 기준을 공정하게 짚고 상대의 결정에 공감하기 (취향 차이를 각자의 우선순위 문제로 정리하고 상대의 기준에 공감해 주면 누구도 틀렸다는 기분이 들지 않아요.)"
+      },
+      "meaning": {
+        "en": "Naming the trade-off & validating someone's balance",
+        "ja": "結局は、どっちをより大事にするか次第だよね。",
+        "ne": "अन्त्यमा कुरा के हो भने तपाईं कुन कुरालाई बढी महत्त्व दिनुहुन्छ भन्नेमा भर पर्छ।",
+        "zh": "说到底就看你更看重什么了。",
+        "ko": "결국엔 뭘 더 중요하게 여기느냐의 문제지."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 151,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l138-st-8",
+      "en": "Everything has a trade-off.",
+      "spokenText": "Everything has a trade-off.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I know what you mean - that's always the tough balance.",
+        "spokenText": "I know what you mean, that's always the tough balance."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "contextCue": {
+        "en": "Naming the trade-off & validating someone's balance - Framing differing preferences as personal priorities - and validating the other person's logic - keeps the tone fair so nobody feels wrong.",
+        "ja": "トレードオフを公平に言語化し、相手の選び方に共感する（好みの違いを「何を大事にするか」のバランスとして整理し、相手の感覚に共感することで、誰も否定された気持ちになりません。）",
+        "ne": "फाइदा-बेफाइदाको सन्तुलन देखाउँदै अर्काको रोजाइमा सहमति जनाउँदा (फरक रोजाइलाई प्राथमिकताको सन्तुलनका रूपमा राख्दा र अर्काको तर्क बुझिदिँदा कसैलाई पनि आफू गलत छु जस्तो लाग्दैन।)",
+        "zh": "客观指出背后的取舍，并温和认同对方的选择逻辑（把分歧归结为个人看重的点不同并认同对方的考量，能让两边都不觉得自己被否定。）",
+        "ko": "선택의 기준을 공정하게 짚고 상대의 결정에 공감하기 (취향 차이를 각자의 우선순위 문제로 정리하고 상대의 기준에 공감해 주면 누구도 틀렸다는 기분이 들지 않아요.)"
+      },
+      "meaning": {
+        "en": "Naming the trade-off & validating someone's balance",
+        "ja": "何事にも一長一短があるからね。",
+        "ne": "हरेक कुरामा केही पाउँदा केही गुमाउनै पर्छ।",
+        "zh": "凡事都有利弊取舍嘛。",
+        "ko": "모든 건 다 얻는 게 있으면 잃는 게 있잖아."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 152,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l138-st-15",
+      "en": "I know what you mean - that's always the tough balance.",
+      "spokenText": "I know what you mean, that's always the tough balance.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"It really comes down to what you value more.\" (Framing differing preferences as personal priorities - and validating the other person's logic - keeps the tone fair so nobody feels wrong.)",
+        "ja": "「It really comes down to what you value more.」と言われたときの返事（好みの違いを「何を大事にするか」のバランスとして整理し、相手の感覚に共感することで、誰も否定された気持ちになりません。）",
+        "ne": "\"It really comes down to what you value more.\" भन्दा फर्काउने जवाफ (फरक रोजाइलाई प्राथमिकताको सन्तुलनका रूपमा राख्दा र अर्काको तर्क बुझिदिँदा कसैलाई पनि आफू गलत छु जस्तो लाग्दैन।)",
+        "zh": "当对方说“It really comes down to what you value more.”时的回应（把分歧归结为个人看重的点不同并认同对方的考量，能让两边都不觉得自己被否定。）",
+        "ko": "\"It really comes down to what you value more.\"라고 말을 걸어왔을 때의 대답 (취향 차이를 각자의 우선순위 문제로 정리하고 상대의 기준에 공감해 주면 누구도 틀렸다는 기분이 들지 않아요.)"
+      },
+      "meaning": {
+        "en": "Naming the trade-off & validating someone's balance",
+        "ja": "言いたいことわかるなあ、そこはいつも悩ましいバランスだよね。",
+        "ne": "मैले बुझेँ - सधैं मिलाउन गाह्रो हुने सन्तुलन नै त्यही हो।",
+        "zh": "我明白你的意思，这一块向来是最难平衡的地方。",
+        "ko": "무슨 뜻인지 알아. 늘 그 균형 맞추기가 제일 어렵지."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 153,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l138-st-14",
+      "en": "I hear you - good sleep makes up for a longer commute.",
+      "spokenText": "I hear you, good sleep makes up for a longer commute.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"It really comes down to what you value more.\" (Framing differing preferences as personal priorities - and validating the other person's logic - keeps the tone fair so nobody feels wrong.)",
+        "ja": "「It really comes down to what you value more.」と言われたときの返事（好みの違いを「何を大事にするか」のバランスとして整理し、相手の感覚に共感することで、誰も否定された気持ちになりません。）",
+        "ne": "\"It really comes down to what you value more.\" भन्दा फर्काउने जवाफ (फरक रोजाइलाई प्राथमिकताको सन्तुलनका रूपमा राख्दा र अर्काको तर्क बुझिदिँदा कसैलाई पनि आफू गलत छु जस्तो लाग्दैन।)",
+        "zh": "当对方说“It really comes down to what you value more.”时的回应（把分歧归结为个人看重的点不同并认同对方的考量，能让两边都不觉得自己被否定。）",
+        "ko": "\"It really comes down to what you value more.\"라고 말을 걸어왔을 때의 대답 (취향 차이를 각자의 우선순위 문제로 정리하고 상대의 기준에 공감해 주면 누구도 틀렸다는 기분이 들지 않아요.)"
+      },
+      "meaning": {
+        "en": "Naming the trade-off & validating someone's balance",
+        "ja": "わかるよ、ぐっすり眠れるなら通勤が少し長くてもお釣りがくるよね。",
+        "ne": "तिम्रो कुरा बुझेँ - मीठो निद्राले लामो बाटोको थकान पूरै बिर्साइदिन्छ नि।",
+        "zh": "我懂你，能睡个好觉完全能弥补通勤远一点的麻烦。",
+        "ko": "무슨 말인지 알지. 잠을 푹 잘 수 있으면 출퇴근 좀 길어지는 건 충분히 상쇄되잖아."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 154,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l138-p-5",
+      "en": "So overall, was moving further out actually worth it?",
+      "spokenText": "So overall, was moving further out actually worth it?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "For me, the pros outweigh the cons.",
+        "spokenText": "For me, the pros outweigh the cons."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "contextCue": {
+        "en": "Landing confidently on your bottom line - Saying \"the pros outweigh the cons\" brings balanced reasoning to a confident, crisp finish.",
+        "ja": "両面を比べたあと、自分なりの結論をはっきりまとめる（「For me, the pros outweigh the cons」と結ぶことで、両面を冷静に比べたうえで迷いのない結論が伝わります。）",
+        "ne": "दुवै पाटो तौलेपछि आत्मविश्वासका साथ निष्कर्ष सुनाउँदा (\"For me, the pros outweigh the cons\" भन्दा दुवै पाटो बुझेर आत्मविश्वासका साथ निचोड निकालेको प्रस्ट हुन्छ।)",
+        "zh": "权衡清楚后干脆亮出自己的最终结论（用“the pros outweigh the cons”收尾，能把反复权衡后的决定说得笃定又利落。）",
+        "ko": "장단점을 비교한 뒤 내 최종 결론을 깔끔하게 매듭짓기 (\"For me, the pros outweigh the cons\"로 마무리하면 양쪽을 충분히 따져 본 뒤 내린 자신감 있는 결론으로 들려요.)"
+      },
+      "meaning": {
+        "en": "Landing confidently on your bottom line",
+        "ja": "じゃあ総合的に見て、少し離れた場所に引っ越した価値はあった？",
+        "ne": "अनि समग्रमा भन्नुपर्दा, अलि टाढा सर्नु फाइदाजनक नै रह्यो त?",
+        "zh": "那总的来说，搬得稍微远一点到底值不值？",
+        "ko": "그래서 전체적으로 보면 좀 더 먼 곳으로 이사한 보람이 있어?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 155,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l138-p-6",
+      "en": "Which way would you go if you had to decide today?",
+      "spokenText": "Which way would you go if you had to decide today?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "For me, the pros outweigh the cons.",
+        "spokenText": "For me, the pros outweigh the cons."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "contextCue": {
+        "en": "Landing confidently on your bottom line - Saying \"the pros outweigh the cons\" brings balanced reasoning to a confident, crisp finish.",
+        "ja": "両面を比べたあと、自分なりの結論をはっきりまとめる（「For me, the pros outweigh the cons」と結ぶことで、両面を冷静に比べたうえで迷いのない結論が伝わります。）",
+        "ne": "दुवै पाटो तौलेपछि आत्मविश्वासका साथ निष्कर्ष सुनाउँदा (\"For me, the pros outweigh the cons\" भन्दा दुवै पाटो बुझेर आत्मविश्वासका साथ निचोड निकालेको प्रस्ट हुन्छ।)",
+        "zh": "权衡清楚后干脆亮出自己的最终结论（用“the pros outweigh the cons”收尾，能把反复权衡后的决定说得笃定又利落。）",
+        "ko": "장단점을 비교한 뒤 내 최종 결론을 깔끔하게 매듭짓기 (\"For me, the pros outweigh the cons\"로 마무리하면 양쪽을 충분히 따져 본 뒤 내린 자신감 있는 결론으로 들려요.)"
+      },
+      "meaning": {
+        "en": "Landing confidently on your bottom line",
+        "ja": "もし今日決めるなら、どっちを選ぶ？",
+        "ne": "आजै निर्णय गर्नुपरे कुनचाहिँ रोज्छौ त?",
+        "zh": "如果今天让你拍板，你会选哪一边？",
+        "ko": "만약 오늘 당장 골라야 한다면 어느 쪽을 택할래?"
+      },
+      "scene": "opinion-table-chat",
+      "seed": 156,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l138-st-10",
+      "en": "For me, the pros outweigh the cons.",
+      "spokenText": "For me, the pros outweigh the cons.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"So overall, was moving further out actually worth it?\" (Saying \"the pros outweigh the cons\" brings balanced reasoning to a confident, crisp finish.)",
+        "ja": "「So overall, was moving further out actually worth it?」と言われたときの返事（「For me, the pros outweigh the cons」と結ぶことで、両面を冷静に比べたうえで迷いのない結論が伝わります。）",
+        "ne": "\"So overall, was moving further out actually worth it?\" भन्दा फर्काउने जवाफ (\"For me, the pros outweigh the cons\" भन्दा दुवै पाटो बुझेर आत्मविश्वासका साथ निचोड निकालेको प्रस्ट हुन्छ।)",
+        "zh": "当对方说“So overall, was moving further out actually worth it?”时的回应（用“the pros outweigh the cons”收尾，能把反复权衡后的决定说得笃定又利落。）",
+        "ko": "\"So overall, was moving further out actually worth it?\"라고 말을 걸어왔을 때의 대답 (\"For me, the pros outweigh the cons\"로 마무리하면 양쪽을 충분히 따져 본 뒤 내린 자신감 있는 결론으로 들려요.)"
+      },
+      "meaning": {
+        "en": "Landing confidently on your bottom line",
+        "ja": "僕にとっては、デメリットよりメリットの方が大きいんだ。",
+        "ne": "मेरो लागि चाहिँ बेफाइदाभन्दा फाइदा नै बढी छ।",
+        "zh": "对我而言，利大于弊。",
+        "ko": "나한테는 단점보다 장점이 더 커."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 157,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l138-st-9",
+      "en": "All things considered, I'd still pick...",
+      "spokenText": "All things considered, I'd still pick.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Weighing Trade-Offs",
+        "ja": "トレードオフの比較",
+        "ne": "फाइदा-बेफाइदा तौलने",
+        "zh": "权衡利弊取舍",
+        "ko": "장단점 저울질하기"
+      },
+      "contextCue": {
+        "en": "When someone says \"So overall, was moving further out actually worth it?\" (Saying \"the pros outweigh the cons\" brings balanced reasoning to a confident, crisp finish.)",
+        "ja": "「So overall, was moving further out actually worth it?」と言われたときの返事（「For me, the pros outweigh the cons」と結ぶことで、両面を冷静に比べたうえで迷いのない結論が伝わります。）",
+        "ne": "\"So overall, was moving further out actually worth it?\" भन्दा फर्काउने जवाफ (\"For me, the pros outweigh the cons\" भन्दा दुवै पाटो बुझेर आत्मविश्वासका साथ निचोड निकालेको प्रस्ट हुन्छ।)",
+        "zh": "当对方说“So overall, was moving further out actually worth it?”时的回应（用“the pros outweigh the cons”收尾，能把反复权衡后的决定说得笃定又利落。）",
+        "ko": "\"So overall, was moving further out actually worth it?\"라고 말을 걸어왔을 때의 대답 (\"For me, the pros outweigh the cons\"로 마무리하면 양쪽을 충분히 따져 본 뒤 내린 자신감 있는 결론으로 들려요.)"
+      },
+      "meaning": {
+        "en": "Landing confidently on your bottom line",
+        "ja": "いろいろひっくるめて考えても、やっぱり僕は〜を選ぶかな。",
+        "ne": "सबै कुरा विचार गर्दा म अझै पनि ... नै रोज्छु।",
+        "zh": "综合各方面来看，我还是会选……",
+        "ko": "이것저것 다 따져 봐도 난 역시 ... 고를래."
+      },
+      "scene": "opinion-table-chat",
+      "seed": 158,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l138-q1",
+      "prompt": {
+        "en": "At lunch, a coworker asks curiously, \"Wait, why do you prefer taking the train over driving?\" How do you lead clearly with your main reason?",
+        "ja": "ランチ中、同僚に「なんで車より電車の方が好きなの？」と興味深そうに聞かれました。一番の理由をわかりやすく最初に伝えるにはどれですか？",
+        "ne": "दिउँसोको खाजामा सहकर्मीले उत्सुक हुँदै सोधे, \"तिमीलाई गाडी चलाउनुभन्दा रेल चढ्न किन मन पर्छ?\" आफ्नो मुख्य कारण सुरुमै स्पष्ट राख्न के भन्नुहुन्छ?",
+        "zh": "午饭时同事好奇地问：“诶，你为什么更喜欢坐火车而不是开车呀？”怎么开门见山说出你的核心原因？",
+        "ko": "점심시간에 동료가 \"왜 운전하는 것보다 기차 타는 걸 더 좋아해?\"라고 물어요. 가장 큰 이유부터 깔끔하게 꺼내려면 어떻게 말할까요?"
+      },
+      "options": [
+        "Allow me to recite twelve transportation statistics.",
+        "Automobiles are inferior in every conceivable way.",
+        "Why are you interrogating my commute method?",
+        "The main thing for me is being able to read instead of sitting in traffic."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"The main thing for me is...\" organizes your point right away without rambling or sounding defensive.",
+        "ja": "「The main thing for me is...」から始めると、長話にならず自分の軸をすっきり伝えられます。",
+        "ne": "\"The main thing for me is...\" बाट सुरु गर्दा कुरा नअलमलिई आफ्नो मुख्य कारण प्रस्टसँग राखिन्छ।",
+        "zh": "用“The main thing for me is...”开头能立刻亮出重点，既利落又自然。",
+        "ko": "\"The main thing for me is...\"로 시작하면 장황해지지 않고 핵심 이유를 바로 정리해 말할 수 있어요."
+      }
+    },
+    {
+      "id": "l138-q2",
+      "prompt": {
+        "en": "You mention that local bookstores seem busier lately, and your friend asks, \"What makes you say that?\" How do you back up your point with a quick real-world example?",
+        "ja": "「最近、街の本屋さんが賑わってる気がする」と言ったら、友達に「どういうところからそう思うの？」と聞かれました。身近な実例をさっと挙げるならどれですか？",
+        "ne": "तपाईंले आजकल स्थानीय पुस्तक पसलमा भीड बढेजस्तो छ भन्दा साथीले \"के देखेर त्यसो भनेको?\" भनेर सोध्यो। वास्तविक उदाहरण दिएर कसरी प्रस्ट पार्नुहुन्छ?",
+        "zh": "你提到最近街边书店好像更热闹了，朋友问：“What makes you say that?”怎么举一个身边的真实例子来回应？",
+        "ko": "동네 서점들이 요즘 더 붐비는 것 같다고 했더니 친구가 \"어떤 점 때문에 그렇게 생각해?\"라고 물어요. 짧은 실제 예시를 들어 답하려면?"
+      },
+      "options": [
+        "Stop doubting my cultural accuracy.",
+        "Like, take the shop on my block for example - their evening book clubs sell out every week.",
+        "Macroeconomic trends prove my statement beyond doubt.",
+        "I have no need to provide evidence at dinner."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Like, take X for example...\" grounds your opinion in one vivid, relatable detail.",
+        "ja": "「Like, take X for example...」で身近な実例をひとつ挙げると、抽象的な議論よりずっと説得力が出ます。",
+        "ne": "\"Like, take X for example...\" भन्दै आफ्नै टोलको उदाहरण दिँदा कुरा तुरुन्तै छर्लङ्ग र पत्यारिलो हुन्छ।",
+        "zh": "用“Like, take X for example...”抛出一个具体的身边例子，比讲抽象道理生动得多。",
+        "ko": "\"Like, take X for example...\"로 가까운 일상 예시를 하나 들면 훨씬 생생하고 설득력 있게 들려요."
+      }
+    },
+    {
+      "id": "l138-q3",
+      "prompt": {
+        "en": "A friend says, \"Don't you think food delivery apps made weeknight dinners way easier?\" You partly agree, and want to mention high fees without sounding combative. Which response bridges both sides best?",
+        "ja": "友達が「デリバリーアプリのおかげで平日の夕飯ってすごく楽になったと思わない？」と言いました。一部同意しつつ、手数料の高さにも穏やかに触れるにはどれがベストですか？",
+        "ne": "साथीले \"फुड डेलिभरी एपले बेलुकाको खाना कति सजिलो बनायो है?\" भन्यो। तपाईं आंशिक सहमत हुनुहुन्छ तर महँगो शुल्कबारे पनि नरम पारामा भन्न चाहनुहुन्छ। कुन वाक्य उपयुक्त हुन्छ?",
+        "zh": "朋友说：“你不觉得外卖软件让工作日吃晚饭省事多了吗？”你部分认同，同时想温和地提到配送费贵的问题，哪句衔接最自然？",
+        "ko": "친구가 \"배달 앱 덕분에 평일 저녁 해결하기가 훨씬 편해지지 않았어?\"라고 해요. 일부 공감하면서도 비싼 수수료 얘기를 부드럽게 꺼내려면 어떤 표현이 좋을까요?"
+      },
+      "options": [
+        "Wrong, but the service fees ruin everything.",
+        "No, however you forgot to calculate delivery markups.",
+        "To some extent, yeah - at the same time, the extra fees add up fast.",
+        "Incorrect, delivery applications overcharge customers."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Bridging with \"at the same time\" introduces the flip side smoothly instead of cutting the person off with a blunt \"But.\"",
+        "ja": "強い「But」で否定せず、「To some extent, yeah - at the same time...」でつなぐと、会話を和やかに保ったまま別視点を出せます。",
+        "ne": "ठाडो \"But\" ले काट्नुको साटो \"To some extent, yeah - at the same time...\" प्रयोग गर्दा माहोल सहज राख्दै अर्को पाटो देखाउन सकिन्छ।",
+        "zh": "用“To some extent, yeah - at the same time...”过渡，比生硬的“But”温和得多，既肯定对方又自然引出另一面。",
+        "ko": "딱 잘라 \"But\"으로 반박하는 대신 \"To some extent, yeah - at the same time...\"으로 이으면 편안한 분위기 속에서 다른 측면을 말할 수 있어요."
+      }
+    },
+    {
+      "id": "l138-q4",
+      "prompt": {
+        "en": "After weighing the pros and cons of living in a smaller apartment closer to work, you want to state your bottom line and warmly invite your friend's view. What do you say?",
+        "ja": "職場に近い小さめの部屋に住むメリット・デメリットを話したあと、自分の結論をまとめて相手の意見も温かく聞くには何と言いますか？",
+        "ne": "अफिस नजिकको सानो फ्ल्याटमा बस्नुका फाइदा र बेफाइदा केलाएपछि आफ्नो निचोड सुनाएर साथीको विचार पनि न्यानो गरी सोध्न के भन्नुहुन्छ?",
+        "zh": "权衡完住公司附近小公寓的利弊后，你想给出自己的结论并友好地听听朋友怎么看，该怎么说？",
+        "ko": "직장 가까운 작은 집에 사는 장단점을 이야기한 뒤, 내 결론을 말하고 친구의 생각도 따뜻하게 물어보려면 뭐라고 할까요?"
+      },
+      "options": [
+        "For me, the pros outweigh the cons. How do you see it from your side?",
+        "My housing verdict is complete; present your argument.",
+        "I have finished speaking about apartments.",
+        "Everyone must prioritize short commutes like I do."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Pairing a personal takeaway (\"For me, the pros outweigh the cons\") with \"How do you see it from your side?\" sounds confident and curious.",
+        "ja": "「For me, the pros outweigh the cons」と自分なりの結論を述べ、「How do you see it from your side?」で相手にパスすると知的で会話が弾みます。",
+        "ne": "\"For me, the pros outweigh the cons\" भनेर आफ्नो निचोड राख्दै \"How do you see it from your side?\" सोध्दा आत्मविश्वासी र खुला मनको सुनिन्छ।",
+        "zh": "先用“For me, the pros outweigh the cons”收尾，再用“How do you see it from your side?”把话筒递给对方，既清晰又有互动感。",
+        "ko": "\"For me, the pros outweigh the cons\"로 내 결론을 정리하고 \"How do you see it from your side?\"로 마이크를 넘기면 여유롭고 열린 대화가 돼요."
+      }
+    },
+    {
+      "id": "l138-q5",
+      "prompt": {
+        "en": "Two friends at dinner disagree over buying a car versus using transit, and you want to name the trade-off fairly so neither person feels wrong. Which line fits best?",
+        "ja": "夕食の席で友達2人が「車を買うか公共交通機関を使うか」で意見が分かれています。どちらも否定せず公平にトレードオフをまとめる一言は？",
+        "ne": "खानाको टेबलमा दुई जना साथीबीच गाडी किन्ने कि सार्वजनिक यातायात चढ्ने भन्नेमा मत बाझियो। दुवैलाई गलत नदेखाई निष्पक्ष रूपमा कुरा टुङ्ग्याउन कुन भनाइ उपयुक्त हुन्छ?",
+        "zh": "饭桌上两个朋友在争买车好还是坐公交地铁好，你想客观总结背后的取舍，让两边都不觉得被否定，哪句最合适？",
+        "ko": "저녁 자리에서 두 친구가 자차 구매와 대중교통 이용을 두고 의견이 갈렸어요. 어느 쪽도 틀렸다고 느끼지 않게 핵심 기준을 공정하게 짚어 주려면?"
+      },
+      "options": [
+        "One of you is clearly bad at math.",
+        "Cease debating transportation immediately.",
+        "Cars and trains have zero differences.",
+        "It really comes down to what you value more: door-to-door freedom or zero parking stress."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"It really comes down to what you value more\" frames differing opinions around personal priorities rather than right vs. wrong.",
+        "ja": "「It really comes down to what you value more（何をより重視するか次第）」と言うと、勝ち負けではなく価値観の違いとして公平に整理できます。",
+        "ne": "\"It really comes down to what you value more\" ले कसको कुरा ठीक वा बेठीक भन्नुको साटो आ-आफ्नो प्राथमिकताको कुरा हो भनेर निष्पक्ष रूपले देखाउँछ।",
+        "zh": "“It really comes down to what you value more”把分歧归结为个人看重的点不同，而不是谁对谁错。",
+        "ko": "\"It really comes down to what you value more\"는 옳고 그름이 아니라 각자 무엇을 더 중시하느냐의 차이로 공정하게 정리해 줘요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 137,
+    "title": "Regrets, Personal Goals & Everyday Gratitude",
+    "localizedTitle": {
+      "en": "Regrets, Personal Goals & Everyday Gratitude",
+      "ja": "過去への納得感・個人的な目標・日常の感謝",
+      "ne": "विगतका पछुतोसँग सहजता, व्यक्तिगत लक्ष्य र दैनिक कृतज्ञता",
+      "zh": "释怀遗憾、低调谈目标与日常表达感谢",
+      "ko": "지난 아쉬움 털어내기, 개인적인 목표와 일상의 감사"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 139,
+    "title": "Clarifying Before Pushing Back",
+    "localizedTitle": {
+      "en": "Clarifying Before Pushing Back",
+      "ja": "反論する前にまず真意を確かめる",
+      "ne": "प्रतिवाद गर्नुअघि कुरोको चुरो प्रस्ट पार्ने",
+      "zh": "先确认本意，再提出不同看法",
+      "ko": "반박하기 전에 상대의 진의부터 확인하기"
+    }
+  }
+}

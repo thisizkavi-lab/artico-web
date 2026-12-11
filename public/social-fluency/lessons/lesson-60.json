@@ -1,0 +1,2769 @@
+{
+  "lessonNumber": 60,
+  "slug": "asking-and-giving-everyday-directions",
+  "title": "Asking & Giving Everyday Directions",
+  "localizedTitle": {
+    "en": "Asking & Giving Everyday Directions",
+    "ja": "日常の道案内・道を聞く表現",
+    "ne": "दैनिक बाटो सोध्ने र बताउने तरिका",
+    "zh": "日常问路与指路",
+    "ko": "일상에서 길 묻고 알려주기"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "E",
+  "subunitTitle": "Getting Around: Directions, Transit, Rideshares & Cars",
+  "localizedSubunitTitle": {
+    "en": "Getting Around: Directions, Transit, Rideshares & Cars",
+    "ja": "道案内・電車とバス・配車アプリ・車のトラブル",
+    "ne": "बाटो सोध्ने, बस-रेल, राइडसेयर र गाडी मर्मत",
+    "zh": "问路指路、公交地铁、网约车与日常用车",
+    "ko": "길 찾기 · 대중교통 · 우버 · 주유와 차량 관리"
+  },
+  "goal": {
+    "en": "Ask passersby or front-desk staff to sanity-check your walking direction, find indoor suites, and give simple landmark-based directions.",
+    "ja": "通行人や受付で歩く方向をさっと確認し、建物内の部屋を探したり、目印を使ってシンプルに道案内できるようになる。",
+    "ne": "बाटोमा हिँड्ने मान्छे वा रिसेप्सनमा आफू हिँडेको दिशा ठीक छ कि छैन जाँच्न, भवनभित्र कोठा खोज्न र चिनिने ठाउँहरू देखाएर सजिलै बाटो बताउन।",
+    "zh": "向路人或前台快速确认步行方向、寻找楼内房间，并用显眼地标简单指路。",
+    "ko": "행인이나 안내 데스크에 걷는 방향이 맞는지 가볍게 확인하고, 건물 안 호실을 찾거나 눈에 띄는 건물을 기준으로 쉽게 길을 알려줄 수 있다."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Phone maps spin in tall downtown corridors, and office buildings rarely label where suites hide. Knowing how locals trade landmark-based directions lets you sanity-check your route and guide others in seconds.",
+        "ja": "高層ビルが並ぶ街中ではスマホの地図がくるくる回り、オフィスビルでは部屋番号の案内が見当たらないこともよくあります。目印やブロック数を使った自然な聞き方・教え方を知っておけば、数秒でルートを確認でき、聞かれたときもスムーズに案内できます。",
+        "ne": "अग्ला भवनहरू भएको सहरको बीचमा फोनको नक्सा घुमिरहन्छ, अनि अफिस भवनहरूमा कुन सुइट कता छ भनेर सधैं स्पष्ट लेखिएको हुँदैन। स्थानीयहरूले जस्तै चिनिने पसल र ब्लक गनेर बाटो सोध्ने र बताउने तरिका थाहा पाए केही सेकेन्डमै आफ्नो बाटो पक्का गर्न र अरूलाई सघाउन सकिन्छ।",
+        "zh": "在高楼林立的市中心，手机地图常常乱转，写字楼里也很少清楚标出各个房间的位置。掌握当地人用地标和街区指路的习惯说法，几秒钟就能确认路线，也能轻松帮别人指路。",
+        "ko": "고층 빌딩 사이에서는 휴대폰 지도가 빙글빙글 돌기 일쑤고, 오피스 빌딩 안에서는 호실 표지판이 안 보일 때가 많아요. 현지에서 자주 쓰는 랜드마크·블록 기준 길 안내 표현을 익혀 두면 몇 초 만에 방향을 확인하고 다른 사람에게도 자연스럽게 길을 알려줄 수 있어요."
+      }
+    ],
+    "scene": "directions-map",
+    "sceneFraming": "spot",
+    "seed": 60
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Street Layout & Direction Words",
+        "ja": "街の区画＆道案内ワード",
+        "ne": "सडक र दिशाका मुख्य शब्द",
+        "zh": "街区布局与指路词汇",
+        "ko": "거리 구조 · 길 안내 단어"
+      },
+      "shortTitle": {
+        "en": "Direction Words",
+        "ja": "道案内単語",
+        "ne": "बाटोका शब्द",
+        "zh": "指路核心词",
+        "ko": "길 안내 단어"
+      },
+      "lead": {
+        "en": "Scan everyday street terms and landmark direction words before asking passersby or lobby desks for help.",
+        "ja": "道で人に尋ねたりビル内で部屋を探したりする前に、交差点・ブロック・目印の定番語をさっと確認しましょう。",
+        "ne": "बाटोमा वा लबीमा सोध्नुअघि चोक, ब्लक, क्रसवाक र चिनिने ठाउँका शब्दहरू पहिले नै हेरिहालौँ।",
+        "zh": "向路人问路或在大楼前台寻路前，先快速熟悉路口、街区、斑马线和常见方位表达。",
+        "ko": "거리나 빌딩 로비에서 길을 묻기 전에 교차로, 블록, 랜드마크 표현을 먼저 살펴보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "directions-map",
+      "phraseSceneCaption": {
+        "en": "Everyday street layout and direction words locals actually use instead of compass headings.",
+        "ja": "東西南北ではなく実際の会話で使う、街の区画や目印・道案内の基本ワードです。",
+        "ne": "दैनिक बाटो सोध्दा र बताउँदा कम्पासको सट्टा प्रयोग हुने सडक र दिशाका मुख्य शब्दहरू।",
+        "zh": "日常指路不靠东西南北，先熟悉街头布局和当地人最常用的方位词。",
+        "ko": "동서남북 대신 실제 길 안내에서 늘 쓰는 거리 구조와 방향 핵심 단어예요."
+      },
+      "phraseSeed": 601,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l60-vocab-prep",
+          "title": {
+            "en": "Street Layout & Direction Words",
+            "ja": "街の区画＆道案内ワード",
+            "ne": "सडक र दिशाका मुख्य शब्द",
+            "zh": "街区布局与指路词汇",
+            "ko": "거리 구조 · 길 안내 단어"
+          },
+          "topicSlug": "transit-travel",
+          "groups": [
+            {
+              "id": "l60-vp-g1",
+              "title": {
+                "en": "Street Layout",
+                "ja": "街のつくり・道路",
+                "ne": "सडकको बनावट",
+                "zh": "街道布局",
+                "ko": "거리 구조"
+              },
+              "items": [
+                {
+                  "id": "l60-vc-2",
+                  "en": "intersection",
+                  "spokenText": "intersection",
+                  "shortGloss": {
+                    "ja": "交差点",
+                    "ne": "चोक",
+                    "zh": "十字路口",
+                    "ko": "교차로"
+                  },
+                  "meaning": {
+                    "en": "where two streets cross, usually with traffic lights",
+                    "ja": "2本の通りが交わる交差点（通常は信号がある場所）",
+                    "ne": "दुईवटा सडक काटिने चोक वा चौबाटो",
+                    "zh": "两条街道交汇的十字路口（通常有红绿灯）",
+                    "ko": "두 길이 만나는 교차로·사거리"
+                  },
+                  "example": "Make a right at the next intersection.",
+                  "exampleSpokenText": "Make a right at the next intersection.",
+                  "exampleUnderline": "intersection"
+                },
+                {
+                  "id": "l60-vp-2",
+                  "en": "cross street",
+                  "spokenText": "cross street",
+                  "shortGloss": {
+                    "ja": "交差する通り",
+                    "ne": "काटिने बाटो",
+                    "zh": "交叉街道",
+                    "ko": "교차 도로"
+                  },
+                  "meaning": {
+                    "en": "the intersecting street next to an address used to pinpoint exact location",
+                    "ja": "目当ての建物の場所を特定するときに挙げる「交差する通り」",
+                    "ne": "ठ्याक्कै ठाउँ चिनाउन भनिने नजिकै काटिने अर्को सडक",
+                    "zh": "用来精确定位某地点的相邻交叉路口街名",
+                    "ko": "목적지 위치를 정확히 짚어 줄 때 말하곤 하는 교차 도로 이름"
+                  },
+                  "example": "What's the nearest cross street to the cafe?",
+                  "exampleSpokenText": "What's the nearest cross street to the cafe?",
+                  "exampleUnderline": "cross street"
+                },
+                {
+                  "id": "l60-vc-1",
+                  "en": "block",
+                  "spokenText": "block",
+                  "shortGloss": {
+                    "ja": "1区画",
+                    "ne": "ब्लक",
+                    "zh": "街区",
+                    "ko": "블록"
+                  },
+                  "meaning": {
+                    "en": "the stretch of street between two cross streets",
+                    "ja": "交差点から次の交差点までの1区画（ブロック）",
+                    "ne": "एउटा चोकदेखि अर्को चोकसम्मको सडकको खण्ड",
+                    "zh": "两个十字路口之间的一段街道（街区）",
+                    "ko": "교차로에서 다음 교차로까지의 한 구간"
+                  },
+                  "example": "It's just two blocks up.",
+                  "exampleSpokenText": "It's just two blocks up.",
+                  "exampleUnderline": "blocks"
+                },
+                {
+                  "id": "l60-vp-4",
+                  "en": "sidewalk",
+                  "spokenText": "sidewalk",
+                  "shortGloss": {
+                    "ja": "歩道",
+                    "ne": "फुटपाथ",
+                    "zh": "人行道",
+                    "ko": "인도"
+                  },
+                  "meaning": {
+                    "en": "the paved walking path along the side of a street",
+                    "ja": "車道の脇にある歩行者専用の舗装された歩道",
+                    "ne": "सडकको छेउमा पैदल यात्रु हिँड्ने बाटो",
+                    "zh": "马路旁边供行人走的铺砌人行道",
+                    "ko": "차도 옆에 보행자가 걷도록 만든 인도"
+                  },
+                  "example": "Stay on this sidewalk until you reach the light.",
+                  "exampleSpokenText": "Stay on this sidewalk until you reach the light.",
+                  "exampleUnderline": "sidewalk"
+                },
+                {
+                  "id": "l60-vc-e1",
+                  "en": "crosswalk",
+                  "spokenText": "crosswalk",
+                  "shortGloss": {
+                    "ja": "横断歩道",
+                    "ne": "जेब्रा क्रसिङ",
+                    "zh": "斑马线",
+                    "ko": "횡단보도"
+                  },
+                  "meaning": {
+                    "en": "the painted stripes where pedestrians cross the street",
+                    "ja": "歩行者が道路を渡るための白い線が引かれた横断歩道",
+                    "ne": "पैदल यात्रुले बाटो काट्ने सेतो धर्का भएको ठाउँ",
+                    "zh": "供行人过马路的斑马线人行横道",
+                    "ko": "보행자가 안전하게 길을 건너는 횡단보도"
+                  },
+                  "example": "Cross at the crosswalk, then turn right.",
+                  "exampleSpokenText": "Cross at the crosswalk, then turn right.",
+                  "exampleUnderline": "crosswalk"
+                },
+                {
+                  "id": "l60-vp-6",
+                  "en": "dead end",
+                  "spokenText": "dead end",
+                  "shortGloss": {
+                    "ja": "行き止まり",
+                    "ne": "बन्द गल्ली",
+                    "zh": "死胡同",
+                    "ko": "막다른 길"
+                  },
+                  "meaning": {
+                    "en": "a street that stops completely with no exit on the other side",
+                    "ja": "先が塞がっていて通り抜けできない行き止まりの道",
+                    "ne": "अगाडि निकास नभएको बन्द गल्ली वा बाटो",
+                    "zh": "前方不通、没有出口的死胡同或尽头路",
+                    "ko": "더 이상 나아갈 출구가 없는 막다른 골목"
+                  },
+                  "example": "Don't turn down that lane, it's a dead end.",
+                  "exampleSpokenText": "Don't turn down that lane, it's a dead end.",
+                  "exampleUnderline": "dead end"
+                }
+              ]
+            },
+            {
+              "id": "l60-vp-g2",
+              "title": {
+                "en": "Direction Words",
+                "ja": "位置・目印の表現",
+                "ne": "दिशा बताउने शब्द",
+                "zh": "方位与地标词",
+                "ko": "위치 · 방향 표현"
+              },
+              "items": [
+                {
+                  "id": "l60-vc-3",
+                  "en": "right across from",
+                  "spokenText": "right across from",
+                  "shortGloss": {
+                    "ja": "すぐ向かい",
+                    "ne": "ठीक पारिपट्टि",
+                    "zh": "正对面",
+                    "ko": "바로 맞은편"
+                  },
+                  "meaning": {
+                    "en": "directly on the opposite side of the street facing a spot",
+                    "ja": "道を挟んでちょうど真正面・向かい側にある位置",
+                    "ne": "सडकको ठीक पारिपट्टि वा आमनेसामने",
+                    "zh": "隔着马路就在正对着的那一侧",
+                    "ko": "길을 건너 마주 보는 바로 맞은편"
+                  },
+                  "example": "The entrance is right across from the park.",
+                  "exampleSpokenText": "The entrance is right across from the park.",
+                  "exampleUnderline": "right across from"
+                },
+                {
+                  "id": "l60-vp-8",
+                  "en": "a couple blocks down",
+                  "spokenText": "a couple blocks down",
+                  "shortGloss": {
+                    "ja": "2〜3区画先",
+                    "ne": "दुई ब्लक अगाडि",
+                    "zh": "再走两三个街区",
+                    "ko": "두세 블록 앞"
+                  },
+                  "meaning": {
+                    "en": "about two or three blocks farther along the same street",
+                    "ja": "同じ通りをまっすぐ2〜3ブロックほど進んだ先",
+                    "ne": "त्यही बाटो सिधै दुई-तीन ब्लक अगाडि",
+                    "zh": "顺着同一条街再往前走两三个街区",
+                    "ko": "같은 길을 따라 두세 블록 정도 더 내려간 곳"
+                  },
+                  "example": "There's a bakery a couple blocks down on your left.",
+                  "exampleSpokenText": "There's a bakery a couple blocks down on your left.",
+                  "exampleUnderline": "a bakery a couple blocks down"
+                },
+                {
+                  "id": "l60-vp-9",
+                  "en": "kitty-corner",
+                  "spokenText": "kitty corner",
+                  "shortGloss": {
+                    "ja": "斜め向かい",
+                    "ne": "छड्के कुनामा",
+                    "zh": "斜对面转角",
+                    "ko": "대각선 맞은편"
+                  },
+                  "meaning": {
+                    "en": "diagonally across the intersection on the opposite street corner",
+                    "ja": "交差点を挟んで斜め向かいの角にある位置関係",
+                    "ne": "चोकको छड्के पारेर पारिपट्टिको कुनामा",
+                    "zh": "隔着十字路口处于斜对角的方向",
+                    "ko": "교차로를 대각선으로 건너 맞은편 모퉁이에 있는 위치"
+                  },
+                  "example": "The pharmacy is kitty-corner from the station.",
+                  "exampleSpokenText": "The pharmacy is kitty-corner from the station.",
+                  "exampleUnderline": "kitty-corner"
+                },
+                {
+                  "id": "l60-vp-10",
+                  "en": "landmark",
+                  "spokenText": "landmark",
+                  "shortGloss": {
+                    "ja": "目印",
+                    "ne": "चिनिने ठाउँ",
+                    "zh": "显眼地标",
+                    "ko": "랜드마크·이정표"
+                  },
+                  "meaning": {
+                    "en": "an easy-to-spot store, park, or building used as a visual guide",
+                    "ja": "道案内の目印になる、誰が見てもすぐ分かる建物やお店",
+                    "ne": "बाटो चिनाउन प्रयोग हुने सजिलै देखिने भवन वा पसल",
+                    "zh": "指路时最容易一眼认出的商店、建筑或广场",
+                    "ko": "길을 찾을 때 기준으로 삼는 눈에 잘 띄는 건물이나 매장"
+                  },
+                  "example": "Look for the clock tower as a landmark.",
+                  "exampleSpokenText": "Look for the clock tower as a landmark.",
+                  "exampleUnderline": "landmark"
+                },
+                {
+                  "id": "l60-vp-11",
+                  "en": "shortcut",
+                  "spokenText": "shortcut",
+                  "shortGloss": {
+                    "ja": "近道",
+                    "ne": "छोटो बाटो",
+                    "zh": "近路捷径",
+                    "ko": "지름길"
+                  },
+                  "meaning": {
+                    "en": "a faster, shorter walking path through a park, plaza, or alley",
+                    "ja": "公園や広場などを抜けて目的地へ早く着ける近道",
+                    "ne": "पार्क वा गल्ली हुँदै छिटो पुगिने छोटो बाटो",
+                    "zh": "穿过公园、广场或小巷更快到达目的地的近道",
+                    "ko": "공원이나 광장 등을 가로질러 더 빨리 가는 지름길"
+                  },
+                  "example": "Walking through the park is a great shortcut.",
+                  "exampleSpokenText": "Walking through the park is a great shortcut.",
+                  "exampleUnderline": "shortcut"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Checking Your Walking Direction & Using Street Landmarks",
+        "ja": "歩いている方向を確かめ、ブロック数と目印で道案内する",
+        "ne": "हिँडेको दिशा पक्का गर्ने र ब्लक तथा चिनिने पसलबाट बाटो बताउने",
+        "zh": "确认步行方向并用街区数和显眼店铺指路",
+        "ko": "걷는 방향 확인하고 블록 수와 랜드마크로 길 안내하기"
+      },
+      "shortTitle": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "lead": {
+        "en": "Sanity-check your walking direction, ask about cross streets or shortcuts, and give clear landmark-based turns.",
+        "ja": "歩いている方向の確認、交差する通りや近道の聞き方、目印を使った分かりやすい道案内を練習しましょう。",
+        "ne": "आफू हिँडेको दिशा पक्का गर्न, काटिने सडक र छोटो बाटो सोध्न अनि चिनिने ठाउँ देखाएर बाटो बताउन अभ्यास गरौँ।",
+        "zh": "练习快速核对步行方向、询问交叉路名或近道，并用显眼地标与路口清楚指路。",
+        "ko": "걷는 방향 확인하기, 교차 도로와 지름길 묻기, 랜드마크를 기준으로 길 알려 주기를 연습해 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "directions-map",
+      "phraseSceneCaption": {
+        "en": "Sanity-checking your direction on the sidewalk and pointing two blocks ahead toward a landmark.",
+        "ja": "歩道でスマホ地図を見ながら方向が合っているか尋ね、2ブロック先の目印を教えてもらう場面です。",
+        "ne": "फुटपाथमा आफू हिँडेको दिशा सोध्दै र दुई ब्लक अगाडिको चिनिने ठाउँ देखाउँदै।",
+        "zh": "在人行道上确认自己走没走反，并按对方指点直走两个街区去找显眼地标。",
+        "ko": "인도에서 걷는 방향이 맞는지 물어보고 두 블록 앞 랜드마크 위치를 안내받는 장면이에요."
+      },
+      "phraseSeed": 602,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l60-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l60-cl-1",
+              "situation": {
+                "en": "Sanity-checking your walking direction",
+                "ja": "歩いている方向が合っているか確かめる",
+                "ne": "हिँडेको दिशा ठीक छ कि भनी पक्का गर्दा",
+                "zh": "快速确认步行方向有没有走反",
+                "ko": "걷는 방향이 맞는지 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "길 묻기"
+              },
+              "replyRole": {
+                "en": "Passerby replies",
+                "ja": "通行人の返事",
+                "ne": "बटुवाको जवाफ",
+                "zh": "路人回应",
+                "ko": "행인 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l60-p-1",
+                  "en": "Excuse me, am I heading the right way toward Pine Street?",
+                  "spokenText": "Excuse me, am I heading the right way toward Pine Street?",
+                  "tag": {
+                    "en": "Check direction",
+                    "ja": "方向確認",
+                    "ne": "दिशा जाँच",
+                    "zh": "确认方向",
+                    "ko": "방향 확인"
+                  },
+                  "meaning": {
+                    "en": "Sanity-checking your walking direction",
+                    "ja": "すみません、Pine Streetに行くにはこの方向で合っていますか？",
+                    "ne": "माफ गर्नुस्, Pine Street जान यो बाटो ठीक छ?",
+                    "zh": "打扰一下，去Pine Street是往这个方向走吗？",
+                    "ko": "실례지만, Pine Street 가려면 이쪽으로 가는 게 맞나요?"
+                  }
+                },
+                {
+                  "id": "l60-p-2",
+                  "en": "Is the subway entrance back that way?",
+                  "spokenText": "Is the subway entrance back that way?",
+                  "tag": {
+                    "en": "Behind me?",
+                    "ja": "逆側かな？",
+                    "ne": "पछाडिपट्टि?",
+                    "zh": "在后面吗",
+                    "ko": "반대쪽인지"
+                  },
+                  "meaning": {
+                    "en": "Sanity-checking your walking direction",
+                    "ja": "地下鉄の入り口はあっちに戻った方ですか？",
+                    "ne": "सबवेको प्रवेशद्वार उता पछाडिपट्टि हो?",
+                    "zh": "地铁入口是在后面那个方向吗？",
+                    "ko": "지하철 입구가 저쪽 뒤편인가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l60-r-1",
+                  "en": "Yep! Stay on this sidewalk for two blocks.",
+                  "spokenText": "Yep! Stay on this sidewalk for two blocks.",
+                  "meaning": {
+                    "en": "Sanity-checking your walking direction",
+                    "ja": "合っていますよ！この歩道をこのまま2ブロック進んでください。",
+                    "ne": "ठीक छ! यही फुटपाथमा सिधै दुई ब्लक अगाडि जानुस्।",
+                    "zh": "对的！顺着这条人行道直走两个街区就行。",
+                    "ko": "맞아요! 이 인도를 따라 두 블록 쭉 가시면 돼요."
+                  }
+                },
+                {
+                  "id": "l60-r-2",
+                  "en": "You're actually heading the wrong way - go back toward that crosswalk.",
+                  "spokenText": "You're actually heading the wrong way, go back toward that crosswalk.",
+                  "meaning": {
+                    "en": "Sanity-checking your walking direction",
+                    "ja": "実は逆方向ですね。あの横断歩道のほうに戻ってください。",
+                    "ne": "तपाईं त उल्टो दिशामा पो हुनुहुन्छ - ऊ त्यो क्रसवाकतिर फर्केर जानुस्।",
+                    "zh": "您其实走反了 - 往回走到那个斑马线那边。",
+                    "ko": "실은 반대 방향으로 가고 계세요. 저기 횡단보도 쪽으로 돌아가셔야 해요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking 'Am I heading the right way?' lets busy passersby give you a quick yes or point you back in seconds.",
+                "ja": "一から道を聞くより「この方向で合っていますか？」と聞くほうが、急いでいる人にもすぐ答えてもらえます。",
+                "ne": "पूरै बाटो सोध्नुभन्दा 'यो दिशा ठीक छ?' भनेर सोध्दा बटुवाले तुरुन्तै जवाफ दिन सक्छन्।",
+                "zh": "比起从头问完整路线，直接问“方向对不对”能让忙着赶路的人一秒给你答案。",
+                "ko": "전체 길을 묻기보다 '이 방향이 맞나요?'라고 짧게 물으면 바쁜 행인도 바로 답해 줄 수 있어요."
+              }
+            },
+            {
+              "id": "l60-cl-1b",
+              "situation": {
+                "en": "Asking the cross street or checking a phone map",
+                "ja": "交差する通りを聞く、または地図上で指してもらう",
+                "ne": "नजिकको काटिने बाटो वा फोनको नक्सामा ठाउँ सोध्दा",
+                "zh": "询问交叉路口或请人指一下手机地图",
+                "ko": "교차 도로 묻기 · 지도에서 위치 짚어 달라고 하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "위치 확인"
+              },
+              "replyRole": {
+                "en": "Passerby replies",
+                "ja": "通行人の返事",
+                "ne": "बटुवाको जवाफ",
+                "zh": "路人回应",
+                "ko": "행인 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l60-p-3",
+                  "en": "What's the nearest cross street, or could you show me on my map?",
+                  "spokenText": "What's the nearest cross street, or could you show me on my map?",
+                  "tag": {
+                    "en": "Cross street / map",
+                    "ja": "通り名＆地図",
+                    "ne": "सडक र नक्सा",
+                    "zh": "路名/地图指点",
+                    "ko": "교차로·지도"
+                  },
+                  "meaning": {
+                    "en": "Asking the cross street or checking a phone map",
+                    "ja": "一番近い交差する通りは何ですか？地図上で指してもらえますか？",
+                    "ne": "नजिकैको काटिने बाटो कुन हो, वा मेरो नक्सामा देखाइदिन सक्नुहुन्छ?",
+                    "zh": "最近的交叉路口叫什么街？或者您能在我地图上指一下吗？",
+                    "ko": "가장 가까운 교차 도로가 어디인가요? 아니면 제 지도에서 짚어 주실 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l60-r-1b",
+                  "en": "We're at 4th and Pine - go two blocks up from here.",
+                  "spokenText": "We're at Fourth and Pine, go two blocks up from here.",
+                  "meaning": {
+                    "en": "Asking the cross street or checking a phone map",
+                    "ja": "ここは4番街とPine通りの角なので、ここから2ブロック進んでください。",
+                    "ne": "हामी फोर्थ र पाइनको चोकमा छौँ - यहाँबाट दुई ब्लक अगाडि जानुस्।",
+                    "zh": "这儿是4街和Pine街路口 - 从这儿再往前走两个街区。",
+                    "ko": "여기가 4번가와 Pine 스트리트 교차로예요. 여기서 두 블록 올라가세요."
+                  }
+                },
+                {
+                  "id": "l60-r-2b",
+                  "en": "See this blue dot? Turn left at the next cross street.",
+                  "spokenText": "See this blue dot? Turn left at the next cross street.",
+                  "meaning": {
+                    "en": "Asking the cross street or checking a phone map",
+                    "ja": "この青い点が見えますか？次の交差する通りで左に曲がってください。",
+                    "ne": "यो नीलो थोप्लो देख्नुभयो? अर्को काटिने बाटोमा देब्रे मोडिनुस्।",
+                    "zh": "看到这个蓝点了吗？到下一个交叉路口左转就行。",
+                    "ko": "이 파란 점 보이시죠? 다음 교차 도로에서 좌회전하세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Holding out your phone map and asking 'Could you show me?' helps right away when street names sound unfamiliar.",
+                "ja": "通りの名前が聞き取りにくいときは、スマホの地図を見せて指差ししてもらうのが一番確実です。",
+                "ne": "सडकको नाम नौलो लाग्दा फोनको नक्सा देखाएर 'यसमा देखाइदिन सक्नुहुन्छ?' भन्नु सबैभन्दा सजिलो हुन्छ।",
+                "zh": "路名不太熟时，直接递上手机地图请对方指一下位置最省心。",
+                "ko": "도로 이름이 낯설 때는 휴대폰 지도를 보여 주며 직접 짚어 달라고 하는 게 가장 정확해요."
+              }
+            },
+            {
+              "id": "l60-cl-2",
+              "situation": {
+                "en": "Checking walking distance, shortcuts & dead ends",
+                "ja": "歩いて行ける距離か、近道や行き止まりがないか確かめる",
+                "ne": "हिँड्ने दूरी, छोटो बाटो र बन्द गल्लीबारे सोध्दा",
+                "zh": "确认步行远近、有没有近路或死胡同",
+                "ko": "걸어갈 거리인지, 지름길이나 막다른 길이 있는지 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "거리·지름길 질문"
+              },
+              "replyRole": {
+                "en": "Local replies",
+                "ja": "地元の人の返事",
+                "ne": "स्थानीयको जवाफ",
+                "zh": "当地人回应",
+                "ko": "현지인 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l60-p-4",
+                  "en": "Is it walkable from here, or pretty far?",
+                  "spokenText": "Is it walkable from here, or pretty far?",
+                  "meaning": {
+                    "en": "Checking walking distance, shortcuts & dead ends",
+                    "ja": "ここから歩いて行けますか？それとも結構遠いですか？",
+                    "ne": "यहाँबाट हिँडेरै जान सकिन्छ कि अलि टाढै छ?",
+                    "zh": "从这儿走得过去吗，还是挺远的？",
+                    "ko": "여기서 걸어갈 만한가요, 아니면 꽤 먼가요?"
+                  }
+                },
+                {
+                  "id": "l60-p-5",
+                  "en": "Roughly how many blocks is it, or is there a shortcut?",
+                  "spokenText": "Roughly how many blocks is it, or is there a shortcut?",
+                  "meaning": {
+                    "en": "Checking walking distance, shortcuts & dead ends",
+                    "ja": "だいたい何ブロックくらいありますか？近道とかあったりしますか？",
+                    "ne": "अन्दाजी कति ब्लक पर्छ, वा कुनै छोटो बाटो छ?",
+                    "zh": "大概有几个街区？有没有近道可走？",
+                    "ko": "대략 몇 블록 정도 되나요? 혹시 지름길도 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l60-r-3",
+                  "en": "Super walkable - just a couple blocks down, or take the park shortcut!",
+                  "spokenText": "Super walkable, just a couple blocks down, or take the park shortcut!",
+                  "tag": {
+                    "en": "Close + shortcut",
+                    "ja": "徒歩圏内",
+                    "ne": "नजिकै छ",
+                    "zh": "走得过去",
+                    "ko": "도보 가능"
+                  },
+                  "meaning": {
+                    "en": "Checking walking distance, shortcuts & dead ends",
+                    "ja": "余裕で歩けますよ。2ブロックほど先か、公園を抜ける近道もあります！",
+                    "ne": "आरामले हिँड्न मिल्छ - दुई ब्लक अगाडि छ, वा पार्क हुँदै छोटो बाटो लिनुस्!",
+                    "zh": "走过去完全没问题 - 再往下走两三个街区，或者穿过公园走近道！",
+                    "ko": "충분히 걸어가요. 두세 블록만 내려가거나 공원 지름길로 가시면 돼요!"
+                  }
+                },
+                {
+                  "id": "l60-r-4",
+                  "en": "Skip Elm Lane though, it's a dead end.",
+                  "spokenText": "Skip Elm Lane though, it's a dead end.",
+                  "tag": {
+                    "en": "Watch out",
+                    "ja": "行き止まり注意",
+                    "ne": "बन्द गल्ली",
+                    "zh": "避开死胡同",
+                    "ko": "막다른 길 주의"
+                  },
+                  "meaning": {
+                    "en": "Checking walking distance, shortcuts & dead ends",
+                    "ja": "ただElm通りには入らないでね、行き止まりなので。",
+                    "ne": "Elm गल्लीतिर चाहिँ नजानुस् है, त्यो बन्द बाटो (डेड एन्ड) हो।",
+                    "zh": "不过别往Elm小巷拐，那是条死胡同。",
+                    "ko": "근데 Elm 골목으로는 들어가지 마세요, 거긴 막다른 길이에요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking 'Is it walkable?' helps you decide in seconds whether to walk or call a rideshare.",
+                "ja": "'Is it walkable?' と聞けば、歩いて行くか配車アプリを呼ぶかすぐ判断できます。",
+                "ne": "'Is it walkable?' सोध्दा हिँड्ने कि गाडी बोलाउने भनेर तुरुन्तै निर्णय गर्न सजिलो हुन्छ।",
+                "zh": "问一句“Is it walkable?”能帮你当场决定步行还是打车。",
+                "ko": "'Is it walkable?'라고 물으면 걸어갈지 차를 부를지 바로 결정할 수 있어요."
+              }
+            },
+            {
+              "id": "l60-cl-3",
+              "situation": {
+                "en": "Following landmark directions & echoing back to confirm",
+                "ja": "ブロック数・目印の案内を聞き、復唱したりお礼を言ったりする",
+                "ne": "चिनिने ठाउँ र मोडको निर्देशन सुनेर दोहोर्‍याउँदा र धन्यवाद दिँदा",
+                "zh": "听懂路口和地标指路，并复述确认或道谢",
+                "ko": "블록·랜드마크 안내 듣고 되짚어 확인하거나 고마움 전하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Local directs",
+                "ja": "地元の人の案内",
+                "ne": "स्थानीयको निर्देशन",
+                "zh": "路人指路",
+                "ko": "길 안내"
+              },
+              "replyRole": {
+                "en": "How you respond",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l60-p-6",
+                  "en": "Go straight two blocks and turn left at the intersection - it's right across from Trader Joe's.",
+                  "spokenText": "Go straight two blocks and turn left at the intersection, it's right across from Trader Joe's.",
+                  "meaning": {
+                    "en": "Following landmark directions & echoing back to confirm",
+                    "ja": "2ブロックまっすぐ行って交差点を左に曲がると、Trader Joe'sのちょうど向かいです。",
+                    "ne": "सिधै दुई ब्लक गएर चोकमा देब्रे मोडिनुस् - त्यो Trader Joe's को ठीक पारिपट्टि छ।",
+                    "zh": "直走两个街区到十字路口左转 - 就在Trader Joe's正对面。",
+                    "ko": "두 블록 직진해서 교차로에서 좌회전하면 Trader Joe's 바로 맞은편이에요."
+                  }
+                },
+                {
+                  "id": "l60-p-7",
+                  "en": "Cross at the crosswalk, and look for the clock landmark - it's kitty-corner from Target.",
+                  "spokenText": "Cross at the crosswalk, and look for the clock landmark, it's kitty-corner from Target.",
+                  "meaning": {
+                    "en": "Following landmark directions & echoing back to confirm",
+                    "ja": "横断歩道を渡って時計台の目印を見てね、Targetの斜め向かいの角ですよ。",
+                    "ne": "क्रसवाकबाट बाटो काटेर घडी भएको भवन हेर्नुस् - Target को छड्के कुनामा छ।",
+                    "zh": "过斑马线留意那个大钟地标 - 就在Target斜对角。",
+                    "ko": "횡단보도 건너서 시계탑 랜드마크를 찾으세요. Target 대각선 맞은편에 있어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l60-r-5",
+                  "en": "Got it, two blocks past Target. Thanks!",
+                  "spokenText": "Got it, two blocks past Target. Thanks!",
+                  "tag": {
+                    "en": "Echo landmark",
+                    "ja": "目印を復唱",
+                    "ne": "दोहोर्‍याउने",
+                    "zh": "复述确认",
+                    "ko": "복창 확인"
+                  },
+                  "meaning": {
+                    "en": "Following landmark directions & echoing back to confirm",
+                    "ja": "わかりました、Targetを過ぎて2ブロックですね。ありがとうございます！",
+                    "ne": "बुझें, Target कटेपछि दुई ब्लक अगाडि। धन्यवाद!",
+                    "zh": "明白了，过了Target再走两个街区。谢谢！",
+                    "ko": "알겠어요, Target 지나서 두 블록이요. 감사합니다!"
+                  }
+                },
+                {
+                  "id": "l60-r-6",
+                  "en": "Oh, good thing I asked! Appreciate it.",
+                  "spokenText": "Oh, good thing I asked! Appreciate it.",
+                  "tag": {
+                    "en": "Saved a detour",
+                    "ja": "聞いてよかった",
+                    "ne": "धन्न सोधेछु",
+                    "zh": "幸亏问了",
+                    "ko": "물어보길 잘함"
+                  },
+                  "meaning": {
+                    "en": "Following landmark directions & echoing back to confirm",
+                    "ja": "あ、聞いてみてよかったです！助かりました。",
+                    "ne": "ओहो, धन्न सोधेछु! धेरै धन्यवाद।",
+                    "zh": "噢，幸亏问了一下！太感谢了。",
+                    "ko": "아, 물어보길 잘했네요! 정말 고마워요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Echoing back a landmark ('two blocks past Target') confirms you heard right and keeps the route fresh in mind.",
+                "ja": "教えてもらった目印を軽く復唱して返すと、聞き違いを防げてお礼もスマートに伝わります。",
+                "ne": "चिनिने पसल दोहोर्‍याएर धन्यवाद भन्दा सही बुझेको पक्का हुन्छ र बाटो बिर्सिँदैन।",
+                "zh": "顺口复述一遍关键地标再道谢，既能防止听混，又能把路线牢牢记住。",
+                "ko": "안내받은 랜드마크를 짧게 되짚으며 감사 인사를 하면 실수도 막고 기억에도 오래 남아요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l60-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Checking Directions on a Downtown Sidewalk",
+            "ja": "街中の歩道で方向とブロック数を確認する",
+            "ne": "बजारको बाटोमा दिशा र ब्लक सोध्दा",
+            "zh": "在市中心人行道上核对方向与街区",
+            "ko": "도심 인도에서 방향과 블록 수 확인하기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Weekday morning downtown. Wei is walking toward Pine Street with time for a quick pharmacy stop before his appointment, so he checks his route with a passerby.",
+            "ja": "平日の朝、ダウンタウンにて。予定の前に薬局へ立ち寄ろうとPine Street方面へ歩いていたウェイが、道が合っているか通行人に尋ねます。",
+            "ne": "हप्ताको बिहान डाउनटाउनमा। अपोइन्टमेन्टअघि फार्मेसी पस्न Pine Street तिर हिँड्दै गरेका वेइले एक बटुवासँग बाटो जाँच गर्छन्।",
+            "zh": "工作日早上在市中心。伟正往Pine Street方向走，想在赴约前顺路去趟药店，于是向一位路人确认方向。",
+            "ko": "평일 오전 시내 거리. 약속 전에 약국에 들르려고 Pine Street 쪽으로 걷던 웨이가 지나가는 행인에게 방향이 맞는지 물어봅니다."
+          },
+          "turns": [
+            {
+              "id": "l60-c1-t1",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Excuse me, am I heading the right way toward Pine Street?",
+              "spokenText": "Excuse me, am I heading the right way toward Pine Street?",
+              "highlights": [
+                "Excuse me, am I heading the right way toward Pine Street?"
+              ],
+              "meaning": {
+                "en": "Excuse me, am I heading the right way toward Pine Street?",
+                "ja": "すみません、Pine Streetに行くにはこの方向で合っていますか？",
+                "ne": "माफ गर्नुस्, Pine Street जान यो बाटो ठीक छ?",
+                "zh": "打扰一下，去Pine Street是往这个方向走吗？",
+                "ko": "실례지만, Pine Street 가려면 이쪽으로 가는 게 맞나요?"
+              }
+            },
+            {
+              "id": "l60-c1-t2",
+              "who": "Passerby",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Yep! Go straight two blocks and turn left at the intersection.",
+              "spokenText": "Yep! Go straight two blocks and turn left at the intersection.",
+              "highlights": [
+                "Go straight two blocks",
+                "intersection"
+              ],
+              "meaning": {
+                "en": "Yep! Go straight two blocks and turn left at the intersection.",
+                "ja": "合っていますよ！2ブロックまっすぐ行って、交差点を左に曲がってください。",
+                "ne": "ठीक छ! सिधै दुई ब्लक जानुस् र चोकमा देब्रे मोडिनुस्।",
+                "zh": "对的！直走两个街区，到十字路口左转。",
+                "ko": "맞아요! 두 블록 쭉 가다가 교차로에서 좌회전하세요."
+              }
+            },
+            {
+              "id": "l60-c1-t3",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Awesome, appreciate it! Is the pharmacy easy to spot?",
+              "spokenText": "Awesome, appreciate it! Is the pharmacy easy to spot?",
+              "highlights": [],
+              "meaning": {
+                "en": "Awesome, appreciate it! Is the pharmacy easy to spot?",
+                "ja": "よかった、助かります！薬局はすぐ見つかりますか？",
+                "ne": "ल गज्जब, धन्यवाद! फार्मेसी सजिलै देखिन्छ त?",
+                "zh": "太好了，谢谢你！那家药店好找吗？",
+                "ko": "다행이네요, 고마워요! 약국은 눈에 잘 띄나요?"
+              }
+            },
+            {
+              "id": "l60-c1-t4",
+              "who": "Passerby",
+              "avatar": "ben",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Super easy - it's kitty-corner from Target, right across from Trader Joe's!",
+              "spokenText": "Super easy, it's kitty-corner from Target, right across from Trader Joe's!",
+              "highlights": [
+                "kitty-corner",
+                "right across from"
+              ],
+              "meaning": {
+                "en": "Super easy - it's kitty-corner from Target, right across from Trader Joe's!",
+                "ja": "すぐ分かりますよ、Targetの斜め向かいでTrader Joe'sのちょうど正面です！",
+                "ne": "एकदम सजिलो छ - Target को छड्के कुनामा, Trader Joe's को ठीक पारिपट्टि छ!",
+                "zh": "超好找 - 就在Target斜对角，Trader Joe's正对面！",
+                "ko": "엄청 찾기 쉬워요. Target 대각선 맞은편이고 Trader Joe's 바로 건너편이에요!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Finding an Indoor Suite & Admitting You Don't Know the Area",
+        "ja": "ビル内の部屋（Suite）を探し、詳しくないときは自然に断る",
+        "ne": "भवनभित्र सुइट खोज्ने र ठाउँ थाहा नहुँदा नम्र भई बताउने",
+        "zh": "在写字楼寻找房间号并自然说明自己对附近不熟",
+        "ko": "건물 내 호실 찾기와 동네를 잘 모를 때 자연스럽게 답하기"
+      },
+      "shortTitle": {
+        "en": "Suites & Side Doors",
+        "ja": "ビル内の案内と返答",
+        "ne": "सुइट र भित्री बाटो",
+        "zh": "楼内寻路与礼貌回应",
+        "ko": "실내 호실·입구 찾기"
+      },
+      "lead": {
+        "en": "Find suites, restrooms, and side entrances around the corner, or let passersby know warmly when you aren't from around here.",
+        "ja": "ビル内の号室やお手洗い、角を曲がった脇の入り口を尋ねる表現と、土地勘がないときの感じよい返し方を覚えましょう。",
+        "ne": "भवनभित्र सुइट, शौचालय र कुनापट्टिको ढोका सोध्न अनि आफूलाई थाहा नहुँदा मिठो गरी भन्न सिकौँ।",
+        "zh": "学会在楼内询问室号、洗手间与拐角侧门，以及自己不熟路时轻松友好的回应方式。",
+        "ko": "건물 안에서 호실과 화장실, 모퉁이 입구를 묻는 표현과 동네 초행길일 때 부담 없이 답하는 표현을 익혀 보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "office-desk",
+      "phraseSceneCaption": {
+        "en": "Checking in at a building lobby desk to find Suite 302 and the entrance around the corner.",
+        "ja": "ビルのロビー受付で302号室の場所や、角を曲がった入り口を案内してもらう場面です。",
+        "ne": "भवनको लबी डेस्कमा सुइट ३०२ र कुनापट्टिको प्रवेशद्वारबारे बुझ्दै।",
+        "zh": "在大楼前台询问302室怎么走，并获知侧门入口就在拐角处。",
+        "ko": "빌딩 로비 안내 데스크에서 302호 위치와 모퉁이 쪽 입구를 안내받는 장면이에요."
+      },
+      "phraseSeed": 603,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l60-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l60-cl-4",
+              "situation": {
+                "en": "Finding an indoor suite, restroom, or side entrance",
+                "ja": "建物の中で部屋番号・お手洗い・脇の入り口を聞く",
+                "ne": "भवनभित्र सुइट, शौचालय वा साइड ढोका सोध्दा",
+                "zh": "在大楼内询问房间号、洗手间或拐角侧门",
+                "ko": "건물 안에서 호실·화장실·모퉁이 입구 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "위치 묻기"
+              },
+              "replyRole": {
+                "en": "Desk replies",
+                "ja": "受付の案内",
+                "ne": "डेस्कको जवाफ",
+                "zh": "前台回答",
+                "ko": "안내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l60-p-8",
+                  "en": "Hi, I'm looking for Suite 302?",
+                  "spokenText": "Hi, I'm looking for Suite three-oh-two?",
+                  "tag": {
+                    "en": "Find suite",
+                    "ja": "部屋を探す",
+                    "ne": "कोठा खोज्दा",
+                    "zh": "找房间",
+                    "ko": "호실 찾기"
+                  },
+                  "meaning": {
+                    "en": "Finding an indoor suite, restroom, or side entrance",
+                    "ja": "こんにちは、302号室を探しているのですが。",
+                    "ne": "नमस्ते, म सुइट ३०२ खोज्दै थिएँ?",
+                    "zh": "您好，请问302室怎么走？",
+                    "ko": "안녕하세요, 302호 찾고 있는데요."
+                  }
+                },
+                {
+                  "id": "l60-p-9",
+                  "en": "Which way are the restrooms?",
+                  "spokenText": "Which way are the restrooms?",
+                  "tag": {
+                    "en": "Restrooms",
+                    "ja": "お手洗い",
+                    "ne": "शौचालय",
+                    "zh": "洗手间",
+                    "ko": "화장실"
+                  },
+                  "meaning": {
+                    "en": "Finding an indoor suite, restroom, or side entrance",
+                    "ja": "お手洗いはどちらですか？",
+                    "ne": "शौचालय कतातिर पर्छ होला?",
+                    "zh": "请问洗手间往哪边走？",
+                    "ko": "화장실은 어느 쪽인가요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l60-r-7",
+                  "en": "The entrance is actually around the corner on Oak. You can't miss it!",
+                  "spokenText": "The entrance is actually around the corner on Oak. You can't miss it!",
+                  "meaning": {
+                    "en": "Finding an indoor suite, restroom, or side entrance",
+                    "ja": "入り口は実は角を曲がったOak通り側にあるんです。すぐ分かりますよ！",
+                    "ne": "प्रवेशद्वार खासमा कुना मोडेर Oak स्ट्रिटपट्टि छ। सजिलै देख्नुहुन्छ!",
+                    "zh": "入口其实在拐过去Oak街那边，特别显眼不会错过！",
+                    "ko": "입구는 실은 모퉁이 돌아서 Oak 스트리트 쪽에 있어요. 바로 눈에 띌 거예요!"
+                  }
+                },
+                {
+                  "id": "l60-r-8",
+                  "en": "Right down this hall on your left!",
+                  "spokenText": "Right down this hall on your left!",
+                  "meaning": {
+                    "en": "Finding an indoor suite, restroom, or side entrance",
+                    "ja": "この廊下を進んですぐ左手にありますよ！",
+                    "ne": "यो प्यासेजबाट सिधै गएर देब्रेपट्टि छ!",
+                    "zh": "顺着这条走廊过去左手边就是！",
+                    "ko": "이 복도 따라 쭉 가시면 바로 왼쪽에 있어요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Saying 'Hi, I'm looking for Suite 302?' with a slight upward tone sounds polite and natural at any front desk.",
+                "ja": "受付や警備デスクでは語尾を少し上げて 'I'm looking for Suite 302?' と言うと柔らかい印象になります。",
+                "ne": "रिसेप्सनमा हल्का प्रश्नवाचक स्वरमा 'Hi, I'm looking for Suite 302?' भन्नु एकदम विनम्र सुनिन्छ।",
+                "zh": "在前台用微微上扬的语气说“Hi, I'm looking for Suite 302?”客气又自然。",
+                "ko": "안내 데스크에서 끝을 살짝 올려 말하면 부드럽고 자연스러워요."
+              }
+            },
+            {
+              "id": "l60-cl-5",
+              "situation": {
+                "en": "Confirming elevator floor & hallway directions back",
+                "ja": "エレベーターの階数と廊下の左右の案内を復唱して確認する",
+                "ne": "लिफ्टको तला र प्यासेजको दिशा सुनेर दोहोर्‍याउँदा",
+                "zh": "听清电梯楼层与走廊方向并简短复述确认",
+                "ko": "엘리베이터 층수와 복도 방향 안내 듣고 복창하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Receptionist says",
+                "ja": "受付の案内",
+                "ne": "रिसेप्सनिस्ट",
+                "zh": "前台指引",
+                "ko": "안내 데스크"
+              },
+              "replyRole": {
+                "en": "Your reply",
+                "ja": "あなたの復唱",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l60-p-10",
+                  "en": "Take the elevator to 4, and it's down the hall on your right.",
+                  "spokenText": "Take the elevator to four, and it's down the hall on your right.",
+                  "meaning": {
+                    "en": "Confirming elevator floor & hallway directions back",
+                    "ja": "エレベーターで4階まで上がって、廊下を進んだ右手にあります。",
+                    "ne": "लिफ्टबाट ४ तलामा जानुस्, अनि प्यासेज हुँदै दाहिनेपट्टि छ।",
+                    "zh": "坐电梯上4楼，顺着走廊过去右手边就是。",
+                    "ko": "엘리베이터 타고 4층으로 올라가셔서 복도 따라가면 오른쪽에 있어요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l60-r-9",
+                  "en": "Fourth floor, down on the right - thank you!",
+                  "spokenText": "Fourth floor, down on the right, thank you!",
+                  "meaning": {
+                    "en": "Confirming elevator floor & hallway directions back",
+                    "ja": "4階の奥の右手ですね、ありがとうございます！",
+                    "ne": "चौथो तला, पर दाहिनेपट्टि - धन्यवाद!",
+                    "zh": "四楼过去右手边 - 谢谢您！",
+                    "ko": "4층 안쪽 오른쪽이요. 감사합니다!"
+                  }
+                },
+                {
+                  "id": "l60-r-10",
+                  "en": "Got it, appreciate the help!",
+                  "spokenText": "Got it, appreciate the help!",
+                  "meaning": {
+                    "en": "Confirming elevator floor & hallway directions back",
+                    "ja": "わかりました、助かります！",
+                    "ne": "बुझें, सहयोगको लागि धन्यवाद!",
+                    "zh": "明白了，太感谢帮忙！",
+                    "ko": "알겠습니다, 도와주셔서 감사해요!"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Receptionists usually say 'take the elevator to 4' without saying 'floor' - echo the floor and turn back to lock it in.",
+                "ja": "受付では floor を省いて 'to 4' のように数字だけで案内することが多いので、短く復唱すると間違いありません。",
+                "ne": "रिसेप्सनमा प्रायः 'floor' नभनी सिधै 'to 4' भनिन्छ, छोटकरीमा दोहोर्‍याउँदा पक्का हुन्छ।",
+                "zh": "前台常省略 floor 直接说“take the elevator to 4”，简短复述楼层和左右最保险。",
+                "ko": "안내 데스크에서는 floor를 빼고 숫자만 말하는 경우가 많으니 층수와 방향을 짧게 되짚어 확인하세요."
+              }
+            },
+            {
+              "id": "l60-cl-6",
+              "situation": {
+                "en": "Admitting you don't know the area when someone asks you",
+                "ja": "道を聞かれたときに「この辺りに詳しくない」と明るく伝える",
+                "ne": "अरूले बाटो सोध्दा आफूलाई यो ठाउँ थाहा नभएको सहजै बताउँदा",
+                "zh": "被问路时友好自然地说明自己对附近不熟",
+                "ko": "길을 질문받았을 때 이 동네를 잘 모른다고 자연스럽게 답하기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Stranger asks",
+                "ja": "通行人の質問",
+                "ne": "अपरिचितको प्रश्न",
+                "zh": "路人问",
+                "ko": "행인 질문"
+              },
+              "replyRole": {
+                "en": "Warm reply",
+                "ja": "あなたの返し",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回答",
+                "ko": "내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l60-p-11",
+                  "en": "Hey, sorry, do you know if there's a pharmacy around here?",
+                  "spokenText": "Hey, sorry, do you know if there's a pharmacy around here?",
+                  "meaning": {
+                    "en": "Admitting you don't know the area when someone asks you",
+                    "ja": "すみません、この近くに薬局があるかご存じですか？",
+                    "ne": "माफ गर्नुस् है, यो वरिपरि कतै फार्मेसी छ कि थाहा छ?",
+                    "zh": "嗨，不好意思，请问这附近有药店吗？",
+                    "ko": "저기 죄송한데, 혹시 이 근처에 약국 있는지 아세요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l60-r-11",
+                  "en": "Honestly, I'm not from around here - sorry!",
+                  "spokenText": "Honestly, I'm not from around here, sorry!",
+                  "tag": {
+                    "en": "Not local",
+                    "ja": "土地勘なし",
+                    "ne": "थाहा नहुँदा",
+                    "zh": "不熟附近",
+                    "ko": "초행길"
+                  },
+                  "meaning": {
+                    "en": "Admitting you don't know the area when someone asks you",
+                    "ja": "実はこの辺りの者じゃなくて、すみません！",
+                    "ne": "साँच्चै भन्नुपर्दा म यताको होइन - माफ गर्नुस् है!",
+                    "zh": "说实话我不是这附近的人，不好意思啊！",
+                    "ko": "사실 저도 이 동네 사람이 아니라서요, 죄송해요!"
+                  }
+                },
+                {
+                  "id": "l60-r-12",
+                  "en": "I'm actually not sure, let me check my map.",
+                  "spokenText": "I'm actually not sure, let me check my map.",
+                  "tag": {
+                    "en": "Offer to check",
+                    "ja": "調べてあげる",
+                    "ne": "नक्सा हेर्दा",
+                    "zh": "帮查地图",
+                    "ko": "지도 확인"
+                  },
+                  "meaning": {
+                    "en": "Admitting you don't know the area when someone asks you",
+                    "ja": "ちょっとわからないので、地図を見てみますね。",
+                    "ne": "मलाई खासै थाहा भएन, एकछिन मेरो नक्सामा हेर्छु है।",
+                    "zh": "我还真不太确定，我看看手机地图。",
+                    "ko": "저도 잘 모르겠는데, 지도 한번 봐 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Warm, zero-guilt replies when someone flags you down in an unfamiliar neighborhood.",
+                "ja": "土地勘のない場所で声をかけられたときも、気まずくならずに気持ちよく答えられます。",
+                "ne": "नचिनेको ठाउँमा कसैले बाटो सोध्दा नअकमकिई मित्रवत् जवाफ दिन सकिन्छ।",
+                "zh": "在不熟悉的地方被问路时，这样回答友好自然又没压力。",
+                "ko": "낯선 동네에서 길을 물었을 때 미안해하지 않고 따뜻하게 넘기는 표현이에요."
+              }
+            }
+          ],
+          "note": {
+            "en": "Everyday spoken directions rely on **blocks**, **intersections**, and recognizable landmarks (\"right across from Trader Joe's\") rather than compass headings or exact distances. When someone asks you and you aren't sure, \"Honestly, I'm not from around here - sorry!\" sounds friendly and natural.",
+            "ja": "日常の道案内では、東西南北や正確な距離よりも、**blocks**（ブロック数）・**intersections**（交差点）・分かりやすい目印（**right across from Trader Joe's** など）を使います。分からないときは **Honestly, I'm not from around here - sorry!** と返せば感じが良く自然です。",
+            "ne": "दैनिक बोलीचालीमा कम्पास वा मिटरभन्दा **blocks**, **intersections** र चिनिने ठाउँ (**right across from Trader Joe's**) प्रयोग गरिन्छ। थाहा नहुँदा **Honestly, I'm not from around here - sorry!** भन्दा मित्रवत् र सहज सुनिन्छ।",
+            "zh": "日常指路靠 **blocks**（街区）、**intersections**（路口）和显眼地标（如 **right across from Trader Joe's**），而不是东西南北或精确米数。被问路而不熟时，说一句 **Honestly, I'm not from around here - sorry!** 友好又自然。",
+            "ko": "일상적인 길 안내에서는 동서남북이나 미터 단위보다 **blocks**(블록 수), **intersections**(교차로), 눈에 익은 랜드마크(**right across from Trader Joe's** 등)를 기준으로 말해요. 잘 모를 때는 **Honestly, I'm not from around here - sorry!**라고 답하면 친근하고 자연스러워요."
+          }
+        },
+        {
+          "kind": "conversation",
+          "id": "l60-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Finding Suite 302 & a Side Entrance",
+            "ja": "受付で302号室と入り口の場所を聞く",
+            "ne": "लबीमा सुइट ३०२ र ढोका खोज्दा",
+            "zh": "在前台寻找302室与拐角入口",
+            "ko": "로비에서 302호와 모퉁이 입구 찾기"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Ten minutes later, Wei reaches the building near Pine and Oak to meet Emma for an appointment in Suite 302. He stops by the lobby desk to find the right entrance.",
+            "ja": "10分後、ウェイはエマと待ち合わせているPine通りとOak通り近くのビルに到着。302号室への入り口をロビー受付で尋ねます。",
+            "ne": "दस मिनेटपछि वेइ एमासँग भेट्न Pine र Oak नजिकैको भवनमा पुग्छन्। सुइट ३०२ को प्रवेशद्वार सोध्न उनी लबी डेस्कमा जान्छन्।",
+            "zh": "十分钟后，伟来到Pine街与Oak街附近的写字楼准备去302室和艾玛汇合，并在大堂前台询问正确的入口位置。",
+            "ko": "10분 뒤, 웨이는 엠마와 만나기로 한 Pine 스트리트와 Oak 스트리트 근처 건물에 도착해 로비 안내 데스크에서 302호 입구를 묻습니다."
+          },
+          "turns": [
+            {
+              "id": "l60-c2-t1",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Morning! Hi, I'm looking for Suite 302?",
+              "spokenText": "Morning! Hi, I'm looking for Suite three-oh-two?",
+              "highlights": [
+                "Hi, I'm looking for Suite 302?"
+              ],
+              "meaning": {
+                "en": "Morning! Hi, I'm looking for Suite 302?",
+                "ja": "おはようございます！すみません、302号室を探しているのですが。",
+                "ne": "शुभ प्रभात! नमस्ते, म सुइट ३०२ खोज्दै थिएँ?",
+                "zh": "早！您好，请问302室怎么走？",
+                "ko": "좋은 아침이에요! 저, 302호 찾고 있는데요."
+              }
+            },
+            {
+              "id": "l60-c2-t2",
+              "who": "Lobby Desk",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "The entrance is actually around the corner on Oak. You can't miss it!",
+              "spokenText": "The entrance is actually around the corner on Oak. You can't miss it!",
+              "highlights": [
+                "The entrance is actually around the corner on Oak.",
+                "You can't miss it"
+              ],
+              "meaning": {
+                "en": "The entrance is actually around the corner on Oak. You can't miss it!",
+                "ja": "そちらの入り口は角を曲がったOak通り側にあるんです。すぐ分かりますよ！",
+                "ne": "त्यहाँ पस्ने ढोका खासमा कुना मोडेर Oak पट्टि छ। सजिलै देख्नुहुन्छ!",
+                "zh": "那边的入口其实在拐过去Oak街上，特别显眼，肯定不会错过！",
+                "ko": "그쪽 입구는 모퉁이 돌아서 Oak 스트리트 편에 있어요. 바로 눈에 띌 거예요!"
+              }
+            },
+            {
+              "id": "l60-c2-t3",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Oh got it, thank you! Also, which way are the restrooms?",
+              "spokenText": "Oh got it, thank you! Also, which way are the restrooms?",
+              "highlights": [
+                "which way are the restrooms?"
+              ],
+              "meaning": {
+                "en": "Oh got it, thank you! Also, which way are the restrooms?",
+                "ja": "なるほど、ありがとうございます！あと、お手洗いはどちらですか？",
+                "ne": "ए बुझें, धन्यवाद! अनि शौचालय चाहिँ कतातिर पर्छ?",
+                "zh": "哦明白，谢谢！另外请问洗手间往哪边走？",
+                "ko": "아 알겠습니다, 감사해요! 그리고 화장실은 어느 쪽인가요?"
+              }
+            },
+            {
+              "id": "l60-c2-t4",
+              "who": "Lobby Desk",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Right down this hall on your left!",
+              "spokenText": "Right down this hall on your left!",
+              "highlights": [
+                "Right down this hall on your left!"
+              ],
+              "meaning": {
+                "en": "Right down this hall on your left!",
+                "ja": "この廊下を進んですぐ左手にありますよ！",
+                "ne": "यो प्यासेजबाट सिधै गएर देब्रेपट्टि छ!",
+                "zh": "顺着这条走廊过去左手边就是！",
+                "ko": "이 복도 따라 쭉 가시면 바로 왼쪽에 있어요!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l60-vc-2",
+      "en": "Make a right at the next intersection.",
+      "spokenText": "Make a right at the next intersection.",
+      "practiceKind": "vocab",
+      "vocabWord": "intersection",
+      "vocabWordSpoken": "intersection",
+      "vocabShortGloss": {
+        "ja": "交差点",
+        "ne": "चोक",
+        "zh": "十字路口",
+        "ko": "교차로"
+      },
+      "vocabMeaningEn": "where two streets cross, usually with traffic lights",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "intersection",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Direction Words",
+        "ja": "道案内単語",
+        "ne": "बाटोका शब्द",
+        "zh": "指路核心词",
+        "ko": "길 안내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: intersection",
+        "ja": "重要単語：intersection",
+        "ne": "मुख्य शब्द: intersection",
+        "zh": "核心词汇：intersection",
+        "ko": "핵심 단어: intersection"
+      },
+      "meaning": {
+        "en": "where two streets cross, usually with traffic lights",
+        "ja": "2本の通りが交わる交差点（通常は信号がある場所）",
+        "ne": "दुईवटा सडक काटिने चोक वा चौबाटो",
+        "zh": "两条街道交汇的十字路口（通常有红绿灯）",
+        "ko": "두 길이 만나는 교차로·사거리"
+      },
+      "scene": "directions-map",
+      "seed": 60,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-vp-2",
+      "en": "What's the nearest cross street to the cafe?",
+      "spokenText": "What's the nearest cross street to the cafe?",
+      "practiceKind": "vocab",
+      "vocabWord": "cross street",
+      "vocabWordSpoken": "cross street",
+      "vocabShortGloss": {
+        "ja": "交差する通り",
+        "ne": "काटिने बाटो",
+        "zh": "交叉街道",
+        "ko": "교차 도로"
+      },
+      "vocabMeaningEn": "the intersecting street next to an address used to pinpoint exact location",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "cross street",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Direction Words",
+        "ja": "道案内単語",
+        "ne": "बाटोका शब्द",
+        "zh": "指路核心词",
+        "ko": "길 안내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: cross street",
+        "ja": "重要単語：cross street",
+        "ne": "मुख्य शब्द: cross street",
+        "zh": "核心词汇：cross street",
+        "ko": "핵심 단어: cross street"
+      },
+      "meaning": {
+        "en": "the intersecting street next to an address used to pinpoint exact location",
+        "ja": "目当ての建物の場所を特定するときに挙げる「交差する通り」",
+        "ne": "ठ्याक्कै ठाउँ चिनाउन भनिने नजिकै काटिने अर्को सडक",
+        "zh": "用来精确定位某地点的相邻交叉路口街名",
+        "ko": "목적지 위치를 정확히 짚어 줄 때 말하곤 하는 교차 도로 이름"
+      },
+      "scene": "directions-map",
+      "seed": 61,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-vc-1",
+      "en": "It's just two blocks up.",
+      "spokenText": "It's just two blocks up.",
+      "practiceKind": "vocab",
+      "vocabWord": "block",
+      "vocabWordSpoken": "block",
+      "vocabShortGloss": {
+        "ja": "1区画",
+        "ne": "ब्लक",
+        "zh": "街区",
+        "ko": "블록"
+      },
+      "vocabMeaningEn": "the stretch of street between two cross streets",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "blocks",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Direction Words",
+        "ja": "道案内単語",
+        "ne": "बाटोका शब्द",
+        "zh": "指路核心词",
+        "ko": "길 안내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: block",
+        "ja": "重要単語：block",
+        "ne": "मुख्य शब्द: block",
+        "zh": "核心词汇：block",
+        "ko": "핵심 단어: block"
+      },
+      "meaning": {
+        "en": "the stretch of street between two cross streets",
+        "ja": "交差点から次の交差点までの1区画（ブロック）",
+        "ne": "एउटा चोकदेखि अर्को चोकसम्मको सडकको खण्ड",
+        "zh": "两个十字路口之间的一段街道（街区）",
+        "ko": "교차로에서 다음 교차로까지의 한 구간"
+      },
+      "scene": "directions-map",
+      "seed": 62,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-vp-4",
+      "en": "Stay on this sidewalk until you reach the light.",
+      "spokenText": "Stay on this sidewalk until you reach the light.",
+      "practiceKind": "vocab",
+      "vocabWord": "sidewalk",
+      "vocabWordSpoken": "sidewalk",
+      "vocabShortGloss": {
+        "ja": "歩道",
+        "ne": "फुटपाथ",
+        "zh": "人行道",
+        "ko": "인도"
+      },
+      "vocabMeaningEn": "the paved walking path along the side of a street",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "sidewalk",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Direction Words",
+        "ja": "道案内単語",
+        "ne": "बाटोका शब्द",
+        "zh": "指路核心词",
+        "ko": "길 안내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sidewalk",
+        "ja": "重要単語：sidewalk",
+        "ne": "मुख्य शब्द: sidewalk",
+        "zh": "核心词汇：sidewalk",
+        "ko": "핵심 단어: sidewalk"
+      },
+      "meaning": {
+        "en": "the paved walking path along the side of a street",
+        "ja": "車道の脇にある歩行者専用の舗装された歩道",
+        "ne": "सडकको छेउमा पैदल यात्रु हिँड्ने बाटो",
+        "zh": "马路旁边供行人走的铺砌人行道",
+        "ko": "차도 옆에 보행자가 걷도록 만든 인도"
+      },
+      "scene": "directions-map",
+      "seed": 63,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-vc-e1",
+      "en": "Cross at the crosswalk, then turn right.",
+      "spokenText": "Cross at the crosswalk, then turn right.",
+      "practiceKind": "vocab",
+      "vocabWord": "crosswalk",
+      "vocabWordSpoken": "crosswalk",
+      "vocabShortGloss": {
+        "ja": "横断歩道",
+        "ne": "जेब्रा क्रसिङ",
+        "zh": "斑马线",
+        "ko": "횡단보도"
+      },
+      "vocabMeaningEn": "the painted stripes where pedestrians cross the street",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "crosswalk",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Direction Words",
+        "ja": "道案内単語",
+        "ne": "बाटोका शब्द",
+        "zh": "指路核心词",
+        "ko": "길 안내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: crosswalk",
+        "ja": "重要単語：crosswalk",
+        "ne": "मुख्य शब्द: crosswalk",
+        "zh": "核心词汇：crosswalk",
+        "ko": "핵심 단어: crosswalk"
+      },
+      "meaning": {
+        "en": "the painted stripes where pedestrians cross the street",
+        "ja": "歩行者が道路を渡るための白い線が引かれた横断歩道",
+        "ne": "पैदल यात्रुले बाटो काट्ने सेतो धर्का भएको ठाउँ",
+        "zh": "供行人过马路的斑马线人行横道",
+        "ko": "보행자가 안전하게 길을 건너는 횡단보도"
+      },
+      "scene": "directions-map",
+      "seed": 64,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-vp-6",
+      "en": "Don't turn down that lane, it's a dead end.",
+      "spokenText": "Don't turn down that lane, it's a dead end.",
+      "practiceKind": "vocab",
+      "vocabWord": "dead end",
+      "vocabWordSpoken": "dead end",
+      "vocabShortGloss": {
+        "ja": "行き止まり",
+        "ne": "बन्द गल्ली",
+        "zh": "死胡同",
+        "ko": "막다른 길"
+      },
+      "vocabMeaningEn": "a street that stops completely with no exit on the other side",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "dead end",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Direction Words",
+        "ja": "道案内単語",
+        "ne": "बाटोका शब्द",
+        "zh": "指路核心词",
+        "ko": "길 안내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: dead end",
+        "ja": "重要単語：dead end",
+        "ne": "मुख्य शब्द: dead end",
+        "zh": "核心词汇：dead end",
+        "ko": "핵심 단어: dead end"
+      },
+      "meaning": {
+        "en": "a street that stops completely with no exit on the other side",
+        "ja": "先が塞がっていて通り抜けできない行き止まりの道",
+        "ne": "अगाडि निकास नभएको बन्द गल्ली वा बाटो",
+        "zh": "前方不通、没有出口的死胡同或尽头路",
+        "ko": "더 이상 나아갈 출구가 없는 막다른 골목"
+      },
+      "scene": "directions-map",
+      "seed": 65,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-vc-3",
+      "en": "The entrance is right across from the park.",
+      "spokenText": "The entrance is right across from the park.",
+      "practiceKind": "vocab",
+      "vocabWord": "right across from",
+      "vocabWordSpoken": "right across from",
+      "vocabShortGloss": {
+        "ja": "すぐ向かい",
+        "ne": "ठीक पारिपट्टि",
+        "zh": "正对面",
+        "ko": "바로 맞은편"
+      },
+      "vocabMeaningEn": "directly on the opposite side of the street facing a spot",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "right across from",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Direction Words",
+        "ja": "道案内単語",
+        "ne": "बाटोका शब्द",
+        "zh": "指路核心词",
+        "ko": "길 안내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: right across from",
+        "ja": "重要単語：right across from",
+        "ne": "मुख्य शब्द: right across from",
+        "zh": "核心词汇：right across from",
+        "ko": "핵심 단어: right across from"
+      },
+      "meaning": {
+        "en": "directly on the opposite side of the street facing a spot",
+        "ja": "道を挟んでちょうど真正面・向かい側にある位置",
+        "ne": "सडकको ठीक पारिपट्टि वा आमनेसामने",
+        "zh": "隔着马路就在正对着的那一侧",
+        "ko": "길을 건너 마주 보는 바로 맞은편"
+      },
+      "scene": "directions-map",
+      "seed": 66,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-vp-8",
+      "en": "There's a bakery a couple blocks down on your left.",
+      "spokenText": "There's a bakery a couple blocks down on your left.",
+      "practiceKind": "vocab",
+      "vocabWord": "a couple blocks down",
+      "vocabWordSpoken": "a couple blocks down",
+      "vocabShortGloss": {
+        "ja": "2〜3区画先",
+        "ne": "दुई ब्लक अगाडि",
+        "zh": "再走两三个街区",
+        "ko": "두세 블록 앞"
+      },
+      "vocabMeaningEn": "about two or three blocks farther along the same street",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "a bakery a couple blocks down",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Direction Words",
+        "ja": "道案内単語",
+        "ne": "बाटोका शब्द",
+        "zh": "指路核心词",
+        "ko": "길 안내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: a couple blocks down",
+        "ja": "重要単語：a couple blocks down",
+        "ne": "मुख्य शब्द: a couple blocks down",
+        "zh": "核心词汇：a couple blocks down",
+        "ko": "핵심 단어: a couple blocks down"
+      },
+      "meaning": {
+        "en": "about two or three blocks farther along the same street",
+        "ja": "同じ通りをまっすぐ2〜3ブロックほど進んだ先",
+        "ne": "त्यही बाटो सिधै दुई-तीन ब्लक अगाडि",
+        "zh": "顺着同一条街再往前走两三个街区",
+        "ko": "같은 길을 따라 두세 블록 정도 더 내려간 곳"
+      },
+      "scene": "directions-map",
+      "seed": 67,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-vp-9",
+      "en": "The pharmacy is kitty-corner from the station.",
+      "spokenText": "The pharmacy is kitty-corner from the station.",
+      "practiceKind": "vocab",
+      "vocabWord": "kitty-corner",
+      "vocabWordSpoken": "kitty corner",
+      "vocabShortGloss": {
+        "ja": "斜め向かい",
+        "ne": "छड्के कुनामा",
+        "zh": "斜对面转角",
+        "ko": "대각선 맞은편"
+      },
+      "vocabMeaningEn": "diagonally across the intersection on the opposite street corner",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "kitty-corner",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Direction Words",
+        "ja": "道案内単語",
+        "ne": "बाटोका शब्द",
+        "zh": "指路核心词",
+        "ko": "길 안내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: kitty-corner",
+        "ja": "重要単語：kitty-corner",
+        "ne": "मुख्य शब्द: kitty-corner",
+        "zh": "核心词汇：kitty-corner",
+        "ko": "핵심 단어: kitty-corner"
+      },
+      "meaning": {
+        "en": "diagonally across the intersection on the opposite street corner",
+        "ja": "交差点を挟んで斜め向かいの角にある位置関係",
+        "ne": "चोकको छड्के पारेर पारिपट्टिको कुनामा",
+        "zh": "隔着十字路口处于斜对角的方向",
+        "ko": "교차로를 대각선으로 건너 맞은편 모퉁이에 있는 위치"
+      },
+      "scene": "directions-map",
+      "seed": 68,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-vp-10",
+      "en": "Look for the clock tower as a landmark.",
+      "spokenText": "Look for the clock tower as a landmark.",
+      "practiceKind": "vocab",
+      "vocabWord": "landmark",
+      "vocabWordSpoken": "landmark",
+      "vocabShortGloss": {
+        "ja": "目印",
+        "ne": "चिनिने ठाउँ",
+        "zh": "显眼地标",
+        "ko": "랜드마크·이정표"
+      },
+      "vocabMeaningEn": "an easy-to-spot store, park, or building used as a visual guide",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "landmark",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Direction Words",
+        "ja": "道案内単語",
+        "ne": "बाटोका शब्द",
+        "zh": "指路核心词",
+        "ko": "길 안내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: landmark",
+        "ja": "重要単語：landmark",
+        "ne": "मुख्य शब्द: landmark",
+        "zh": "核心词汇：landmark",
+        "ko": "핵심 단어: landmark"
+      },
+      "meaning": {
+        "en": "an easy-to-spot store, park, or building used as a visual guide",
+        "ja": "道案内の目印になる、誰が見てもすぐ分かる建物やお店",
+        "ne": "बाटो चिनाउन प्रयोग हुने सजिलै देखिने भवन वा पसल",
+        "zh": "指路时最容易一眼认出的商店、建筑或广场",
+        "ko": "길을 찾을 때 기준으로 삼는 눈에 잘 띄는 건물이나 매장"
+      },
+      "scene": "directions-map",
+      "seed": 69,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-vp-11",
+      "en": "Walking through the park is a great shortcut.",
+      "spokenText": "Walking through the park is a great shortcut.",
+      "practiceKind": "vocab",
+      "vocabWord": "shortcut",
+      "vocabWordSpoken": "shortcut",
+      "vocabShortGloss": {
+        "ja": "近道",
+        "ne": "छोटो बाटो",
+        "zh": "近路捷径",
+        "ko": "지름길"
+      },
+      "vocabMeaningEn": "a faster, shorter walking path through a park, plaza, or alley",
+      "vocabTopicSlug": "transit-travel",
+      "exampleUnderline": "shortcut",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Direction Words",
+        "ja": "道案内単語",
+        "ne": "बाटोका शब्द",
+        "zh": "指路核心词",
+        "ko": "길 안내 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: shortcut",
+        "ja": "重要単語：shortcut",
+        "ne": "मुख्य शब्द: shortcut",
+        "zh": "核心词汇：shortcut",
+        "ko": "핵심 단어: shortcut"
+      },
+      "meaning": {
+        "en": "a faster, shorter walking path through a park, plaza, or alley",
+        "ja": "公園や広場などを抜けて目的地へ早く着ける近道",
+        "ne": "पार्क वा गल्ली हुँदै छिटो पुगिने छोटो बाटो",
+        "zh": "穿过公园、广场或小巷更快到达目的地的近道",
+        "ko": "공원이나 광장 등을 가로질러 더 빨리 가는 지름길"
+      },
+      "scene": "directions-map",
+      "seed": 70,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-p-1",
+      "en": "Excuse me, am I heading the right way toward Pine Street?",
+      "spokenText": "Excuse me, am I heading the right way toward Pine Street?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep! Stay on this sidewalk for two blocks.",
+        "spokenText": "Yep! Stay on this sidewalk for two blocks."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "Sanity-checking your walking direction - Asking 'Am I heading the right way?' lets busy passersby give you a quick yes or point you back in seconds.",
+        "ja": "歩いている方向が合っているか確かめる（一から道を聞くより「この方向で合っていますか？」と聞くほうが、急いでいる人にもすぐ答えてもらえます。）",
+        "ne": "हिँडेको दिशा ठीक छ कि भनी पक्का गर्दा (पूरै बाटो सोध्नुभन्दा 'यो दिशा ठीक छ?' भनेर सोध्दा बटुवाले तुरुन्तै जवाफ दिन सक्छन्।)",
+        "zh": "快速确认步行方向有没有走反（比起从头问完整路线，直接问“方向对不对”能让忙着赶路的人一秒给你答案。）",
+        "ko": "걷는 방향이 맞는지 확인하기 (전체 길을 묻기보다 '이 방향이 맞나요?'라고 짧게 물으면 바쁜 행인도 바로 답해 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Sanity-checking your walking direction",
+        "ja": "すみません、Pine Streetに行くにはこの方向で合っていますか？",
+        "ne": "माफ गर्नुस्, Pine Street जान यो बाटो ठीक छ?",
+        "zh": "打扰一下，去Pine Street是往这个方向走吗？",
+        "ko": "실례지만, Pine Street 가려면 이쪽으로 가는 게 맞나요?"
+      },
+      "scene": "directions-map",
+      "seed": 71,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l60-p-2",
+      "en": "Is the subway entrance back that way?",
+      "spokenText": "Is the subway entrance back that way?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yep! Stay on this sidewalk for two blocks.",
+        "spokenText": "Yep! Stay on this sidewalk for two blocks."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "Sanity-checking your walking direction - Asking 'Am I heading the right way?' lets busy passersby give you a quick yes or point you back in seconds.",
+        "ja": "歩いている方向が合っているか確かめる（一から道を聞くより「この方向で合っていますか？」と聞くほうが、急いでいる人にもすぐ答えてもらえます。）",
+        "ne": "हिँडेको दिशा ठीक छ कि भनी पक्का गर्दा (पूरै बाटो सोध्नुभन्दा 'यो दिशा ठीक छ?' भनेर सोध्दा बटुवाले तुरुन्तै जवाफ दिन सक्छन्।)",
+        "zh": "快速确认步行方向有没有走反（比起从头问完整路线，直接问“方向对不对”能让忙着赶路的人一秒给你答案。）",
+        "ko": "걷는 방향이 맞는지 확인하기 (전체 길을 묻기보다 '이 방향이 맞나요?'라고 짧게 물으면 바쁜 행인도 바로 답해 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Sanity-checking your walking direction",
+        "ja": "地下鉄の入り口はあっちに戻った方ですか？",
+        "ne": "सबवेको प्रवेशद्वार उता पछाडिपट्टि हो?",
+        "zh": "地铁入口是在后面那个方向吗？",
+        "ko": "지하철 입구가 저쪽 뒤편인가요?"
+      },
+      "scene": "directions-map",
+      "seed": 72,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l60-r-1",
+      "en": "Yep! Stay on this sidewalk for two blocks.",
+      "spokenText": "Yep! Stay on this sidewalk for two blocks.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, am I heading the right way toward Pine Street?\" (Asking 'Am I heading the right way?' lets busy passersby give you a quick yes or point you back in seconds.)",
+        "ja": "「Excuse me, am I heading the right way toward Pine Street?」と言われたときの返事（一から道を聞くより「この方向で合っていますか？」と聞くほうが、急いでいる人にもすぐ答えてもらえます。）",
+        "ne": "\"Excuse me, am I heading the right way toward Pine Street?\" भन्दा फर्काउने जवाफ (पूरै बाटो सोध्नुभन्दा 'यो दिशा ठीक छ?' भनेर सोध्दा बटुवाले तुरुन्तै जवाफ दिन सक्छन्।)",
+        "zh": "当对方说“Excuse me, am I heading the right way toward Pine Street?”时的回应（比起从头问完整路线，直接问“方向对不对”能让忙着赶路的人一秒给你答案。）",
+        "ko": "\"Excuse me, am I heading the right way toward Pine Street?\"라고 말을 걸어왔을 때의 대답 (전체 길을 묻기보다 '이 방향이 맞나요?'라고 짧게 물으면 바쁜 행인도 바로 답해 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Sanity-checking your walking direction",
+        "ja": "合っていますよ！この歩道をこのまま2ブロック進んでください。",
+        "ne": "ठीक छ! यही फुटपाथमा सिधै दुई ब्लक अगाडि जानुस्।",
+        "zh": "对的！顺着这条人行道直走两个街区就行。",
+        "ko": "맞아요! 이 인도를 따라 두 블록 쭉 가시면 돼요."
+      },
+      "scene": "directions-map",
+      "seed": 73,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l60-r-2",
+      "en": "You're actually heading the wrong way - go back toward that crosswalk.",
+      "spokenText": "You're actually heading the wrong way, go back toward that crosswalk.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Excuse me, am I heading the right way toward Pine Street?\" (Asking 'Am I heading the right way?' lets busy passersby give you a quick yes or point you back in seconds.)",
+        "ja": "「Excuse me, am I heading the right way toward Pine Street?」と言われたときの返事（一から道を聞くより「この方向で合っていますか？」と聞くほうが、急いでいる人にもすぐ答えてもらえます。）",
+        "ne": "\"Excuse me, am I heading the right way toward Pine Street?\" भन्दा फर्काउने जवाफ (पूरै बाटो सोध्नुभन्दा 'यो दिशा ठीक छ?' भनेर सोध्दा बटुवाले तुरुन्तै जवाफ दिन सक्छन्।)",
+        "zh": "当对方说“Excuse me, am I heading the right way toward Pine Street?”时的回应（比起从头问完整路线，直接问“方向对不对”能让忙着赶路的人一秒给你答案。）",
+        "ko": "\"Excuse me, am I heading the right way toward Pine Street?\"라고 말을 걸어왔을 때의 대답 (전체 길을 묻기보다 '이 방향이 맞나요?'라고 짧게 물으면 바쁜 행인도 바로 답해 줄 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Sanity-checking your walking direction",
+        "ja": "実は逆方向ですね。あの横断歩道のほうに戻ってください。",
+        "ne": "तपाईं त उल्टो दिशामा पो हुनुहुन्छ - ऊ त्यो क्रसवाकतिर फर्केर जानुस्।",
+        "zh": "您其实走反了 - 往回走到那个斑马线那边。",
+        "ko": "실은 반대 방향으로 가고 계세요. 저기 횡단보도 쪽으로 돌아가셔야 해요."
+      },
+      "scene": "directions-map",
+      "seed": 74,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l60-p-3",
+      "en": "What's the nearest cross street, or could you show me on my map?",
+      "spokenText": "What's the nearest cross street, or could you show me on my map?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "We're at 4th and Pine - go two blocks up from here.",
+        "spokenText": "We're at Fourth and Pine, go two blocks up from here."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "Asking the cross street or checking a phone map - Holding out your phone map and asking 'Could you show me?' helps right away when street names sound unfamiliar.",
+        "ja": "交差する通りを聞く、または地図上で指してもらう（通りの名前が聞き取りにくいときは、スマホの地図を見せて指差ししてもらうのが一番確実です。）",
+        "ne": "नजिकको काटिने बाटो वा फोनको नक्सामा ठाउँ सोध्दा (सडकको नाम नौलो लाग्दा फोनको नक्सा देखाएर 'यसमा देखाइदिन सक्नुहुन्छ?' भन्नु सबैभन्दा सजिलो हुन्छ।)",
+        "zh": "询问交叉路口或请人指一下手机地图（路名不太熟时，直接递上手机地图请对方指一下位置最省心。）",
+        "ko": "교차 도로 묻기 · 지도에서 위치 짚어 달라고 하기 (도로 이름이 낯설 때는 휴대폰 지도를 보여 주며 직접 짚어 달라고 하는 게 가장 정확해요.)"
+      },
+      "meaning": {
+        "en": "Asking the cross street or checking a phone map",
+        "ja": "一番近い交差する通りは何ですか？地図上で指してもらえますか？",
+        "ne": "नजिकैको काटिने बाटो कुन हो, वा मेरो नक्सामा देखाइदिन सक्नुहुन्छ?",
+        "zh": "最近的交叉路口叫什么街？或者您能在我地图上指一下吗？",
+        "ko": "가장 가까운 교차 도로가 어디인가요? 아니면 제 지도에서 짚어 주실 수 있을까요?"
+      },
+      "scene": "directions-map",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-r-1b",
+      "en": "We're at 4th and Pine - go two blocks up from here.",
+      "spokenText": "We're at Fourth and Pine, go two blocks up from here.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"What's the nearest cross street, or could you show me on my map?\" (Holding out your phone map and asking 'Could you show me?' helps right away when street names sound unfamiliar.)",
+        "ja": "「What's the nearest cross street, or could you show me on my map?」と言われたときの返事（通りの名前が聞き取りにくいときは、スマホの地図を見せて指差ししてもらうのが一番確実です。）",
+        "ne": "\"What's the nearest cross street, or could you show me on my map?\" भन्दा फर्काउने जवाफ (सडकको नाम नौलो लाग्दा फोनको नक्सा देखाएर 'यसमा देखाइदिन सक्नुहुन्छ?' भन्नु सबैभन्दा सजिलो हुन्छ।)",
+        "zh": "当对方说“What's the nearest cross street, or could you show me on my map?”时的回应（路名不太熟时，直接递上手机地图请对方指一下位置最省心。）",
+        "ko": "\"What's the nearest cross street, or could you show me on my map?\"라고 말을 걸어왔을 때의 대답 (도로 이름이 낯설 때는 휴대폰 지도를 보여 주며 직접 짚어 달라고 하는 게 가장 정확해요.)"
+      },
+      "meaning": {
+        "en": "Asking the cross street or checking a phone map",
+        "ja": "ここは4番街とPine通りの角なので、ここから2ブロック進んでください。",
+        "ne": "हामी फोर्थ र पाइनको चोकमा छौँ - यहाँबाट दुई ब्लक अगाडि जानुस्।",
+        "zh": "这儿是4街和Pine街路口 - 从这儿再往前走两个街区。",
+        "ko": "여기가 4번가와 Pine 스트리트 교차로예요. 여기서 두 블록 올라가세요."
+      },
+      "scene": "directions-map",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-r-2b",
+      "en": "See this blue dot? Turn left at the next cross street.",
+      "spokenText": "See this blue dot? Turn left at the next cross street.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"What's the nearest cross street, or could you show me on my map?\" (Holding out your phone map and asking 'Could you show me?' helps right away when street names sound unfamiliar.)",
+        "ja": "「What's the nearest cross street, or could you show me on my map?」と言われたときの返事（通りの名前が聞き取りにくいときは、スマホの地図を見せて指差ししてもらうのが一番確実です。）",
+        "ne": "\"What's the nearest cross street, or could you show me on my map?\" भन्दा फर्काउने जवाफ (सडकको नाम नौलो लाग्दा फोनको नक्सा देखाएर 'यसमा देखाइदिन सक्नुहुन्छ?' भन्नु सबैभन्दा सजिलो हुन्छ।)",
+        "zh": "当对方说“What's the nearest cross street, or could you show me on my map?”时的回应（路名不太熟时，直接递上手机地图请对方指一下位置最省心。）",
+        "ko": "\"What's the nearest cross street, or could you show me on my map?\"라고 말을 걸어왔을 때의 대답 (도로 이름이 낯설 때는 휴대폰 지도를 보여 주며 직접 짚어 달라고 하는 게 가장 정확해요.)"
+      },
+      "meaning": {
+        "en": "Asking the cross street or checking a phone map",
+        "ja": "この青い点が見えますか？次の交差する通りで左に曲がってください。",
+        "ne": "यो नीलो थोप्लो देख्नुभयो? अर्को काटिने बाटोमा देब्रे मोडिनुस्।",
+        "zh": "看到这个蓝点了吗？到下一个交叉路口左转就行。",
+        "ko": "이 파란 점 보이시죠? 다음 교차 도로에서 좌회전하세요."
+      },
+      "scene": "directions-map",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-p-4",
+      "en": "Is it walkable from here, or pretty far?",
+      "spokenText": "Is it walkable from here, or pretty far?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Super walkable - just a couple blocks down, or take the park shortcut!",
+        "spokenText": "Super walkable, just a couple blocks down, or take the park shortcut!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "Checking walking distance, shortcuts & dead ends - Asking 'Is it walkable?' helps you decide in seconds whether to walk or call a rideshare.",
+        "ja": "歩いて行ける距離か、近道や行き止まりがないか確かめる（'Is it walkable?' と聞けば、歩いて行くか配車アプリを呼ぶかすぐ判断できます。）",
+        "ne": "हिँड्ने दूरी, छोटो बाटो र बन्द गल्लीबारे सोध्दा ('Is it walkable?' सोध्दा हिँड्ने कि गाडी बोलाउने भनेर तुरुन्तै निर्णय गर्न सजिलो हुन्छ।)",
+        "zh": "确认步行远近、有没有近路或死胡同（问一句“Is it walkable?”能帮你当场决定步行还是打车。）",
+        "ko": "걸어갈 거리인지, 지름길이나 막다른 길이 있는지 묻기 ('Is it walkable?'라고 물으면 걸어갈지 차를 부를지 바로 결정할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking walking distance, shortcuts & dead ends",
+        "ja": "ここから歩いて行けますか？それとも結構遠いですか？",
+        "ne": "यहाँबाट हिँडेरै जान सकिन्छ कि अलि टाढै छ?",
+        "zh": "从这儿走得过去吗，还是挺远的？",
+        "ko": "여기서 걸어갈 만한가요, 아니면 꽤 먼가요?"
+      },
+      "scene": "directions-map",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-p-5",
+      "en": "Roughly how many blocks is it, or is there a shortcut?",
+      "spokenText": "Roughly how many blocks is it, or is there a shortcut?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Super walkable - just a couple blocks down, or take the park shortcut!",
+        "spokenText": "Super walkable, just a couple blocks down, or take the park shortcut!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "Checking walking distance, shortcuts & dead ends - Asking 'Is it walkable?' helps you decide in seconds whether to walk or call a rideshare.",
+        "ja": "歩いて行ける距離か、近道や行き止まりがないか確かめる（'Is it walkable?' と聞けば、歩いて行くか配車アプリを呼ぶかすぐ判断できます。）",
+        "ne": "हिँड्ने दूरी, छोटो बाटो र बन्द गल्लीबारे सोध्दा ('Is it walkable?' सोध्दा हिँड्ने कि गाडी बोलाउने भनेर तुरुन्तै निर्णय गर्न सजिलो हुन्छ।)",
+        "zh": "确认步行远近、有没有近路或死胡同（问一句“Is it walkable?”能帮你当场决定步行还是打车。）",
+        "ko": "걸어갈 거리인지, 지름길이나 막다른 길이 있는지 묻기 ('Is it walkable?'라고 물으면 걸어갈지 차를 부를지 바로 결정할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking walking distance, shortcuts & dead ends",
+        "ja": "だいたい何ブロックくらいありますか？近道とかあったりしますか？",
+        "ne": "अन्दाजी कति ब्लक पर्छ, वा कुनै छोटो बाटो छ?",
+        "zh": "大概有几个街区？有没有近道可走？",
+        "ko": "대략 몇 블록 정도 되나요? 혹시 지름길도 있나요?"
+      },
+      "scene": "directions-map",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-r-3",
+      "en": "Super walkable - just a couple blocks down, or take the park shortcut!",
+      "spokenText": "Super walkable, just a couple blocks down, or take the park shortcut!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Is it walkable from here, or pretty far?\" (Asking 'Is it walkable?' helps you decide in seconds whether to walk or call a rideshare.)",
+        "ja": "「Is it walkable from here, or pretty far?」と言われたときの返事（'Is it walkable?' と聞けば、歩いて行くか配車アプリを呼ぶかすぐ判断できます。）",
+        "ne": "\"Is it walkable from here, or pretty far?\" भन्दा फर्काउने जवाफ ('Is it walkable?' सोध्दा हिँड्ने कि गाडी बोलाउने भनेर तुरुन्तै निर्णय गर्न सजिलो हुन्छ।)",
+        "zh": "当对方说“Is it walkable from here, or pretty far?”时的回应（问一句“Is it walkable?”能帮你当场决定步行还是打车。）",
+        "ko": "\"Is it walkable from here, or pretty far?\"라고 말을 걸어왔을 때의 대답 ('Is it walkable?'라고 물으면 걸어갈지 차를 부를지 바로 결정할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking walking distance, shortcuts & dead ends",
+        "ja": "余裕で歩けますよ。2ブロックほど先か、公園を抜ける近道もあります！",
+        "ne": "आरामले हिँड्न मिल्छ - दुई ब्लक अगाडि छ, वा पार्क हुँदै छोटो बाटो लिनुस्!",
+        "zh": "走过去完全没问题 - 再往下走两三个街区，或者穿过公园走近道！",
+        "ko": "충분히 걸어가요. 두세 블록만 내려가거나 공원 지름길로 가시면 돼요!"
+      },
+      "scene": "directions-map",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-r-4",
+      "en": "Skip Elm Lane though, it's a dead end.",
+      "spokenText": "Skip Elm Lane though, it's a dead end.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Is it walkable from here, or pretty far?\" (Asking 'Is it walkable?' helps you decide in seconds whether to walk or call a rideshare.)",
+        "ja": "「Is it walkable from here, or pretty far?」と言われたときの返事（'Is it walkable?' と聞けば、歩いて行くか配車アプリを呼ぶかすぐ判断できます。）",
+        "ne": "\"Is it walkable from here, or pretty far?\" भन्दा फर्काउने जवाफ ('Is it walkable?' सोध्दा हिँड्ने कि गाडी बोलाउने भनेर तुरुन्तै निर्णय गर्न सजिलो हुन्छ।)",
+        "zh": "当对方说“Is it walkable from here, or pretty far?”时的回应（问一句“Is it walkable?”能帮你当场决定步行还是打车。）",
+        "ko": "\"Is it walkable from here, or pretty far?\"라고 말을 걸어왔을 때의 대답 ('Is it walkable?'라고 물으면 걸어갈지 차를 부를지 바로 결정할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking walking distance, shortcuts & dead ends",
+        "ja": "ただElm通りには入らないでね、行き止まりなので。",
+        "ne": "Elm गल्लीतिर चाहिँ नजानुस् है, त्यो बन्द बाटो (डेड एन्ड) हो।",
+        "zh": "不过别往Elm小巷拐，那是条死胡同。",
+        "ko": "근데 Elm 골목으로는 들어가지 마세요, 거긴 막다른 길이에요."
+      },
+      "scene": "directions-map",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-p-6-chunk1",
+      "en": "Go straight two blocks and turn left at the intersection.",
+      "spokenText": "Go straight two blocks and turn left at the intersection.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it, two blocks past Target. Thanks!",
+        "spokenText": "Got it, two blocks past Target. Thanks!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "Following landmark directions & echoing back to confirm - Echoing back a landmark ('two blocks past Target') confirms you heard right and keeps the route fresh in mind.",
+        "ja": "ブロック数・目印の案内を聞き、復唱したりお礼を言ったりする（教えてもらった目印を軽く復唱して返すと、聞き違いを防げてお礼もスマートに伝わります。）",
+        "ne": "चिनिने ठाउँ र मोडको निर्देशन सुनेर दोहोर्‍याउँदा र धन्यवाद दिँदा (चिनिने पसल दोहोर्‍याएर धन्यवाद भन्दा सही बुझेको पक्का हुन्छ र बाटो बिर्सिँदैन।)",
+        "zh": "听懂路口和地标指路，并复述确认或道谢（顺口复述一遍关键地标再道谢，既能防止听混，又能把路线牢牢记住。）",
+        "ko": "블록·랜드마크 안내 듣고 되짚어 확인하거나 고마움 전하기 (안내받은 랜드마크를 짧게 되짚으며 감사 인사를 하면 실수도 막고 기억에도 오래 남아요.)"
+      },
+      "meaning": {
+        "en": "Following landmark directions & echoing back to confirm",
+        "ja": "2ブロックまっすぐ行って交差点を左に曲がると、Trader Joe'sのちょうど向かいです。",
+        "ne": "सिधै दुई ब्लक गएर चोकमा देब्रे मोडिनुस् - त्यो Trader Joe's को ठीक पारिपट्टि छ।",
+        "zh": "直走两个街区到十字路口左转 - 就在Trader Joe's正对面。",
+        "ko": "두 블록 직진해서 교차로에서 좌회전하면 Trader Joe's 바로 맞은편이에요."
+      },
+      "scene": "directions-map",
+      "seed": 82,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-p-6-chunk2",
+      "en": "It's right across from Trader Joe's.",
+      "spokenText": "It's right across from Trader Joe's.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "Following landmark directions & echoing back to confirm - Echoing back a landmark ('two blocks past Target') confirms you heard right and keeps the route fresh in mind.",
+        "ja": "ブロック数・目印の案内を聞き、復唱したりお礼を言ったりする（教えてもらった目印を軽く復唱して返すと、聞き違いを防げてお礼もスマートに伝わります。）",
+        "ne": "चिनिने ठाउँ र मोडको निर्देशन सुनेर दोहोर्‍याउँदा र धन्यवाद दिँदा (चिनिने पसल दोहोर्‍याएर धन्यवाद भन्दा सही बुझेको पक्का हुन्छ र बाटो बिर्सिँदैन।)",
+        "zh": "听懂路口和地标指路，并复述确认或道谢（顺口复述一遍关键地标再道谢，既能防止听混，又能把路线牢牢记住。）",
+        "ko": "블록·랜드마크 안내 듣고 되짚어 확인하거나 고마움 전하기 (안내받은 랜드마크를 짧게 되짚으며 감사 인사를 하면 실수도 막고 기억에도 오래 남아요.)"
+      },
+      "meaning": {
+        "en": "Following landmark directions & echoing back to confirm",
+        "ja": "2ブロックまっすぐ行って交差点を左に曲がると、Trader Joe'sのちょうど向かいです。",
+        "ne": "सिधै दुई ब्लक गएर चोकमा देब्रे मोडिनुस् - त्यो Trader Joe's को ठीक पारिपट्टि छ।",
+        "zh": "直走两个街区到十字路口左转 - 就在Trader Joe's正对面。",
+        "ko": "두 블록 직진해서 교차로에서 좌회전하면 Trader Joe's 바로 맞은편이에요."
+      },
+      "scene": "directions-map",
+      "seed": 83,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-p-7",
+      "en": "Cross at the crosswalk, and look for the clock landmark - it's kitty-corner from Target.",
+      "spokenText": "Cross at the crosswalk, and look for the clock landmark, it's kitty-corner from Target.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it, two blocks past Target. Thanks!",
+        "spokenText": "Got it, two blocks past Target. Thanks!"
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "Following landmark directions & echoing back to confirm - Echoing back a landmark ('two blocks past Target') confirms you heard right and keeps the route fresh in mind.",
+        "ja": "ブロック数・目印の案内を聞き、復唱したりお礼を言ったりする（教えてもらった目印を軽く復唱して返すと、聞き違いを防げてお礼もスマートに伝わります。）",
+        "ne": "चिनिने ठाउँ र मोडको निर्देशन सुनेर दोहोर्‍याउँदा र धन्यवाद दिँदा (चिनिने पसल दोहोर्‍याएर धन्यवाद भन्दा सही बुझेको पक्का हुन्छ र बाटो बिर्सिँदैन।)",
+        "zh": "听懂路口和地标指路，并复述确认或道谢（顺口复述一遍关键地标再道谢，既能防止听混，又能把路线牢牢记住。）",
+        "ko": "블록·랜드마크 안내 듣고 되짚어 확인하거나 고마움 전하기 (안내받은 랜드마크를 짧게 되짚으며 감사 인사를 하면 실수도 막고 기억에도 오래 남아요.)"
+      },
+      "meaning": {
+        "en": "Following landmark directions & echoing back to confirm",
+        "ja": "横断歩道を渡って時計台の目印を見てね、Targetの斜め向かいの角ですよ。",
+        "ne": "क्रसवाकबाट बाटो काटेर घडी भएको भवन हेर्नुस् - Target को छड्के कुनामा छ।",
+        "zh": "过斑马线留意那个大钟地标 - 就在Target斜对角。",
+        "ko": "횡단보도 건너서 시계탑 랜드마크를 찾으세요. Target 대각선 맞은편에 있어요."
+      },
+      "scene": "directions-map",
+      "seed": 84,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-r-5",
+      "en": "Got it, two blocks past Target. Thanks!",
+      "spokenText": "Got it, two blocks past Target. Thanks!",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Go straight two blocks and turn left at the intersection - it's right across from Trader Joe's.\" (Echoing back a landmark ('two blocks past Target') confirms you heard right and keeps the route fresh in mind.)",
+        "ja": "「Go straight two blocks and turn left at the intersection - it's right across from Trader Joe's.」と言われたときの返事（教えてもらった目印を軽く復唱して返すと、聞き違いを防げてお礼もスマートに伝わります。）",
+        "ne": "\"Go straight two blocks and turn left at the intersection - it's right across from Trader Joe's.\" भन्दा फर्काउने जवाफ (चिनिने पसल दोहोर्‍याएर धन्यवाद भन्दा सही बुझेको पक्का हुन्छ र बाटो बिर्सिँदैन।)",
+        "zh": "当对方说“Go straight two blocks and turn left at the intersection - it's right across from Trader Joe's.”时的回应（顺口复述一遍关键地标再道谢，既能防止听混，又能把路线牢牢记住。）",
+        "ko": "\"Go straight two blocks and turn left at the intersection - it's right across from Trader Joe's.\"라고 말을 걸어왔을 때의 대답 (안내받은 랜드마크를 짧게 되짚으며 감사 인사를 하면 실수도 막고 기억에도 오래 남아요.)"
+      },
+      "meaning": {
+        "en": "Following landmark directions & echoing back to confirm",
+        "ja": "わかりました、Targetを過ぎて2ブロックですね。ありがとうございます！",
+        "ne": "बुझें, Target कटेपछि दुई ब्लक अगाडि। धन्यवाद!",
+        "zh": "明白了，过了Target再走两个街区。谢谢！",
+        "ko": "알겠어요, Target 지나서 두 블록이요. 감사합니다!"
+      },
+      "scene": "directions-map",
+      "seed": 85,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-r-6",
+      "en": "Oh, good thing I asked! Appreciate it.",
+      "spokenText": "Oh, good thing I asked! Appreciate it.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Street Directions",
+        "ja": "街角での道案内",
+        "ne": "सडकको बाटो सोधपुछ",
+        "zh": "街头问路与指路",
+        "ko": "거리에서 길 묻기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Go straight two blocks and turn left at the intersection - it's right across from Trader Joe's.\" (Echoing back a landmark ('two blocks past Target') confirms you heard right and keeps the route fresh in mind.)",
+        "ja": "「Go straight two blocks and turn left at the intersection - it's right across from Trader Joe's.」と言われたときの返事（教えてもらった目印を軽く復唱して返すと、聞き違いを防げてお礼もスマートに伝わります。）",
+        "ne": "\"Go straight two blocks and turn left at the intersection - it's right across from Trader Joe's.\" भन्दा फर्काउने जवाफ (चिनिने पसल दोहोर्‍याएर धन्यवाद भन्दा सही बुझेको पक्का हुन्छ र बाटो बिर्सिँदैन।)",
+        "zh": "当对方说“Go straight two blocks and turn left at the intersection - it's right across from Trader Joe's.”时的回应（顺口复述一遍关键地标再道谢，既能防止听混，又能把路线牢牢记住。）",
+        "ko": "\"Go straight two blocks and turn left at the intersection - it's right across from Trader Joe's.\"라고 말을 걸어왔을 때의 대답 (안내받은 랜드마크를 짧게 되짚으며 감사 인사를 하면 실수도 막고 기억에도 오래 남아요.)"
+      },
+      "meaning": {
+        "en": "Following landmark directions & echoing back to confirm",
+        "ja": "あ、聞いてみてよかったです！助かりました。",
+        "ne": "ओहो, धन्न सोधेछु! धेरै धन्यवाद।",
+        "zh": "噢，幸亏问了一下！太感谢了。",
+        "ko": "아, 물어보길 잘했네요! 정말 고마워요."
+      },
+      "scene": "directions-map",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-p-8",
+      "en": "Hi, I'm looking for Suite 302?",
+      "spokenText": "Hi, I'm looking for Suite three-oh-two?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "The entrance is actually around the corner on Oak. You can't miss it!",
+        "spokenText": "The entrance is actually around the corner on Oak. You can't miss it!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Suites & Side Doors",
+        "ja": "ビル内の案内と返答",
+        "ne": "सुइट र भित्री बाटो",
+        "zh": "楼内寻路与礼貌回应",
+        "ko": "실내 호실·입구 찾기"
+      },
+      "contextCue": {
+        "en": "Finding an indoor suite, restroom, or side entrance - Saying 'Hi, I'm looking for Suite 302?' with a slight upward tone sounds polite and natural at any front desk.",
+        "ja": "建物の中で部屋番号・お手洗い・脇の入り口を聞く（受付や警備デスクでは語尾を少し上げて 'I'm looking for Suite 302?' と言うと柔らかい印象になります。）",
+        "ne": "भवनभित्र सुइट, शौचालय वा साइड ढोका सोध्दा (रिसेप्सनमा हल्का प्रश्नवाचक स्वरमा 'Hi, I'm looking for Suite 302?' भन्नु एकदम विनम्र सुनिन्छ।)",
+        "zh": "在大楼内询问房间号、洗手间或拐角侧门（在前台用微微上扬的语气说“Hi, I'm looking for Suite 302?”客气又自然。）",
+        "ko": "건물 안에서 호실·화장실·모퉁이 입구 묻기 (안내 데스크에서 끝을 살짝 올려 말하면 부드럽고 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Finding an indoor suite, restroom, or side entrance",
+        "ja": "こんにちは、302号室を探しているのですが。",
+        "ne": "नमस्ते, म सुइट ३०२ खोज्दै थिएँ?",
+        "zh": "您好，请问302室怎么走？",
+        "ko": "안녕하세요, 302호 찾고 있는데요."
+      },
+      "scene": "directions-map",
+      "seed": 87,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l60-p-9",
+      "en": "Which way are the restrooms?",
+      "spokenText": "Which way are the restrooms?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "The entrance is actually around the corner on Oak. You can't miss it!",
+        "spokenText": "The entrance is actually around the corner on Oak. You can't miss it!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Suites & Side Doors",
+        "ja": "ビル内の案内と返答",
+        "ne": "सुइट र भित्री बाटो",
+        "zh": "楼内寻路与礼貌回应",
+        "ko": "실내 호실·입구 찾기"
+      },
+      "contextCue": {
+        "en": "Finding an indoor suite, restroom, or side entrance - Saying 'Hi, I'm looking for Suite 302?' with a slight upward tone sounds polite and natural at any front desk.",
+        "ja": "建物の中で部屋番号・お手洗い・脇の入り口を聞く（受付や警備デスクでは語尾を少し上げて 'I'm looking for Suite 302?' と言うと柔らかい印象になります。）",
+        "ne": "भवनभित्र सुइट, शौचालय वा साइड ढोका सोध्दा (रिसेप्सनमा हल्का प्रश्नवाचक स्वरमा 'Hi, I'm looking for Suite 302?' भन्नु एकदम विनम्र सुनिन्छ।)",
+        "zh": "在大楼内询问房间号、洗手间或拐角侧门（在前台用微微上扬的语气说“Hi, I'm looking for Suite 302?”客气又自然。）",
+        "ko": "건물 안에서 호실·화장실·모퉁이 입구 묻기 (안내 데스크에서 끝을 살짝 올려 말하면 부드럽고 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Finding an indoor suite, restroom, or side entrance",
+        "ja": "お手洗いはどちらですか？",
+        "ne": "शौचालय कतातिर पर्छ होला?",
+        "zh": "请问洗手间往哪边走？",
+        "ko": "화장실은 어느 쪽인가요?"
+      },
+      "scene": "directions-map",
+      "seed": 88,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l60-r-7",
+      "en": "The entrance is actually around the corner on Oak. You can't miss it!",
+      "spokenText": "The entrance is actually around the corner on Oak. You can't miss it!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Suites & Side Doors",
+        "ja": "ビル内の案内と返答",
+        "ne": "सुइट र भित्री बाटो",
+        "zh": "楼内寻路与礼貌回应",
+        "ko": "실내 호실·입구 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi, I'm looking for Suite 302?\" (Saying 'Hi, I'm looking for Suite 302?' with a slight upward tone sounds polite and natural at any front desk.)",
+        "ja": "「Hi, I'm looking for Suite 302?」と言われたときの返事（受付や警備デスクでは語尾を少し上げて 'I'm looking for Suite 302?' と言うと柔らかい印象になります。）",
+        "ne": "\"Hi, I'm looking for Suite 302?\" भन्दा फर्काउने जवाफ (रिसेप्सनमा हल्का प्रश्नवाचक स्वरमा 'Hi, I'm looking for Suite 302?' भन्नु एकदम विनम्र सुनिन्छ।)",
+        "zh": "当对方说“Hi, I'm looking for Suite 302?”时的回应（在前台用微微上扬的语气说“Hi, I'm looking for Suite 302?”客气又自然。）",
+        "ko": "\"Hi, I'm looking for Suite 302?\"라고 말을 걸어왔을 때의 대답 (안내 데스크에서 끝을 살짝 올려 말하면 부드럽고 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Finding an indoor suite, restroom, or side entrance",
+        "ja": "入り口は実は角を曲がったOak通り側にあるんです。すぐ分かりますよ！",
+        "ne": "प्रवेशद्वार खासमा कुना मोडेर Oak स्ट्रिटपट्टि छ। सजिलै देख्नुहुन्छ!",
+        "zh": "入口其实在拐过去Oak街那边，特别显眼不会错过！",
+        "ko": "입구는 실은 모퉁이 돌아서 Oak 스트리트 쪽에 있어요. 바로 눈에 띌 거예요!"
+      },
+      "scene": "directions-map",
+      "seed": 89,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l60-r-8",
+      "en": "Right down this hall on your left!",
+      "spokenText": "Right down this hall on your left!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Suites & Side Doors",
+        "ja": "ビル内の案内と返答",
+        "ne": "सुइट र भित्री बाटो",
+        "zh": "楼内寻路与礼貌回应",
+        "ko": "실내 호실·입구 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi, I'm looking for Suite 302?\" (Saying 'Hi, I'm looking for Suite 302?' with a slight upward tone sounds polite and natural at any front desk.)",
+        "ja": "「Hi, I'm looking for Suite 302?」と言われたときの返事（受付や警備デスクでは語尾を少し上げて 'I'm looking for Suite 302?' と言うと柔らかい印象になります。）",
+        "ne": "\"Hi, I'm looking for Suite 302?\" भन्दा फर्काउने जवाफ (रिसेप्सनमा हल्का प्रश्नवाचक स्वरमा 'Hi, I'm looking for Suite 302?' भन्नु एकदम विनम्र सुनिन्छ।)",
+        "zh": "当对方说“Hi, I'm looking for Suite 302?”时的回应（在前台用微微上扬的语气说“Hi, I'm looking for Suite 302?”客气又自然。）",
+        "ko": "\"Hi, I'm looking for Suite 302?\"라고 말을 걸어왔을 때의 대답 (안내 데스크에서 끝을 살짝 올려 말하면 부드럽고 자연스러워요.)"
+      },
+      "meaning": {
+        "en": "Finding an indoor suite, restroom, or side entrance",
+        "ja": "この廊下を進んですぐ左手にありますよ！",
+        "ne": "यो प्यासेजबाट सिधै गएर देब्रेपट्टि छ!",
+        "zh": "顺着这条走廊过去左手边就是！",
+        "ko": "이 복도 따라 쭉 가시면 바로 왼쪽에 있어요!"
+      },
+      "scene": "directions-map",
+      "seed": 90,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l60-p-10",
+      "en": "Take the elevator to 4, and it's down the hall on your right.",
+      "spokenText": "Take the elevator to four, and it's down the hall on your right.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Fourth floor, down on the right - thank you!",
+        "spokenText": "Fourth floor, down on the right, thank you!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Suites & Side Doors",
+        "ja": "ビル内の案内と返答",
+        "ne": "सुइट र भित्री बाटो",
+        "zh": "楼内寻路与礼貌回应",
+        "ko": "실내 호실·입구 찾기"
+      },
+      "contextCue": {
+        "en": "Confirming elevator floor & hallway directions back - Receptionists usually say 'take the elevator to 4' without saying 'floor' - echo the floor and turn back to lock it in.",
+        "ja": "エレベーターの階数と廊下の左右の案内を復唱して確認する（受付では floor を省いて 'to 4' のように数字だけで案内することが多いので、短く復唱すると間違いありません。）",
+        "ne": "लिफ्टको तला र प्यासेजको दिशा सुनेर दोहोर्‍याउँदा (रिसेप्सनमा प्रायः 'floor' नभनी सिधै 'to 4' भनिन्छ, छोटकरीमा दोहोर्‍याउँदा पक्का हुन्छ।)",
+        "zh": "听清电梯楼层与走廊方向并简短复述确认（前台常省略 floor 直接说“take the elevator to 4”，简短复述楼层和左右最保险。）",
+        "ko": "엘리베이터 층수와 복도 방향 안내 듣고 복창하기 (안내 데스크에서는 floor를 빼고 숫자만 말하는 경우가 많으니 층수와 방향을 짧게 되짚어 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Confirming elevator floor & hallway directions back",
+        "ja": "エレベーターで4階まで上がって、廊下を進んだ右手にあります。",
+        "ne": "लिफ्टबाट ४ तलामा जानुस्, अनि प्यासेज हुँदै दाहिनेपट्टि छ।",
+        "zh": "坐电梯上4楼，顺着走廊过去右手边就是。",
+        "ko": "엘리베이터 타고 4층으로 올라가셔서 복도 따라가면 오른쪽에 있어요."
+      },
+      "scene": "directions-map",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-r-9",
+      "en": "Fourth floor, down on the right - thank you!",
+      "spokenText": "Fourth floor, down on the right, thank you!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Suites & Side Doors",
+        "ja": "ビル内の案内と返答",
+        "ne": "सुइट र भित्री बाटो",
+        "zh": "楼内寻路与礼貌回应",
+        "ko": "실내 호실·입구 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Take the elevator to 4, and it's down the hall on your right.\" (Receptionists usually say 'take the elevator to 4' without saying 'floor' - echo the floor and turn back to lock it in.)",
+        "ja": "「Take the elevator to 4, and it's down the hall on your right.」と言われたときの返事（受付では floor を省いて 'to 4' のように数字だけで案内することが多いので、短く復唱すると間違いありません。）",
+        "ne": "\"Take the elevator to 4, and it's down the hall on your right.\" भन्दा फर्काउने जवाफ (रिसेप्सनमा प्रायः 'floor' नभनी सिधै 'to 4' भनिन्छ, छोटकरीमा दोहोर्‍याउँदा पक्का हुन्छ।)",
+        "zh": "当对方说“Take the elevator to 4, and it's down the hall on your right.”时的回应（前台常省略 floor 直接说“take the elevator to 4”，简短复述楼层和左右最保险。）",
+        "ko": "\"Take the elevator to 4, and it's down the hall on your right.\"라고 말을 걸어왔을 때의 대답 (안내 데스크에서는 floor를 빼고 숫자만 말하는 경우가 많으니 층수와 방향을 짧게 되짚어 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Confirming elevator floor & hallway directions back",
+        "ja": "4階の奥の右手ですね、ありがとうございます！",
+        "ne": "चौथो तला, पर दाहिनेपट्टि - धन्यवाद!",
+        "zh": "四楼过去右手边 - 谢谢您！",
+        "ko": "4층 안쪽 오른쪽이요. 감사합니다!"
+      },
+      "scene": "directions-map",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-r-10",
+      "en": "Got it, appreciate the help!",
+      "spokenText": "Got it, appreciate the help!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Suites & Side Doors",
+        "ja": "ビル内の案内と返答",
+        "ne": "सुइट र भित्री बाटो",
+        "zh": "楼内寻路与礼貌回应",
+        "ko": "실내 호실·입구 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Take the elevator to 4, and it's down the hall on your right.\" (Receptionists usually say 'take the elevator to 4' without saying 'floor' - echo the floor and turn back to lock it in.)",
+        "ja": "「Take the elevator to 4, and it's down the hall on your right.」と言われたときの返事（受付では floor を省いて 'to 4' のように数字だけで案内することが多いので、短く復唱すると間違いありません。）",
+        "ne": "\"Take the elevator to 4, and it's down the hall on your right.\" भन्दा फर्काउने जवाफ (रिसेप्सनमा प्रायः 'floor' नभनी सिधै 'to 4' भनिन्छ, छोटकरीमा दोहोर्‍याउँदा पक्का हुन्छ।)",
+        "zh": "当对方说“Take the elevator to 4, and it's down the hall on your right.”时的回应（前台常省略 floor 直接说“take the elevator to 4”，简短复述楼层和左右最保险。）",
+        "ko": "\"Take the elevator to 4, and it's down the hall on your right.\"라고 말을 걸어왔을 때의 대답 (안내 데스크에서는 floor를 빼고 숫자만 말하는 경우가 많으니 층수와 방향을 짧게 되짚어 확인하세요.)"
+      },
+      "meaning": {
+        "en": "Confirming elevator floor & hallway directions back",
+        "ja": "わかりました、助かります！",
+        "ne": "बुझें, सहयोगको लागि धन्यवाद!",
+        "zh": "明白了，太感谢帮忙！",
+        "ko": "알겠습니다, 도와주셔서 감사해요!"
+      },
+      "scene": "directions-map",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-p-11",
+      "en": "Hey, sorry, do you know if there's a pharmacy around here?",
+      "spokenText": "Hey, sorry, do you know if there's a pharmacy around here?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Honestly, I'm not from around here - sorry!",
+        "spokenText": "Honestly, I'm not from around here, sorry!"
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Suites & Side Doors",
+        "ja": "ビル内の案内と返答",
+        "ne": "सुइट र भित्री बाटो",
+        "zh": "楼内寻路与礼貌回应",
+        "ko": "실내 호실·입구 찾기"
+      },
+      "contextCue": {
+        "en": "Admitting you don't know the area when someone asks you - Warm, zero-guilt replies when someone flags you down in an unfamiliar neighborhood.",
+        "ja": "道を聞かれたときに「この辺りに詳しくない」と明るく伝える（土地勘のない場所で声をかけられたときも、気まずくならずに気持ちよく答えられます。）",
+        "ne": "अरूले बाटो सोध्दा आफूलाई यो ठाउँ थाहा नभएको सहजै बताउँदा (नचिनेको ठाउँमा कसैले बाटो सोध्दा नअकमकिई मित्रवत् जवाफ दिन सकिन्छ।)",
+        "zh": "被问路时友好自然地说明自己对附近不熟（在不熟悉的地方被问路时，这样回答友好自然又没压力。）",
+        "ko": "길을 질문받았을 때 이 동네를 잘 모른다고 자연스럽게 답하기 (낯선 동네에서 길을 물었을 때 미안해하지 않고 따뜻하게 넘기는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Admitting you don't know the area when someone asks you",
+        "ja": "すみません、この近くに薬局があるかご存じですか？",
+        "ne": "माफ गर्नुस् है, यो वरिपरि कतै फार्मेसी छ कि थाहा छ?",
+        "zh": "嗨，不好意思，请问这附近有药店吗？",
+        "ko": "저기 죄송한데, 혹시 이 근처에 약국 있는지 아세요?"
+      },
+      "scene": "directions-map",
+      "seed": 94,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-r-11",
+      "en": "Honestly, I'm not from around here - sorry!",
+      "spokenText": "Honestly, I'm not from around here, sorry!",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Suites & Side Doors",
+        "ja": "ビル内の案内と返答",
+        "ne": "सुइट र भित्री बाटो",
+        "zh": "楼内寻路与礼貌回应",
+        "ko": "실내 호실·입구 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, sorry, do you know if there's a pharmacy around here?\" (Warm, zero-guilt replies when someone flags you down in an unfamiliar neighborhood.)",
+        "ja": "「Hey, sorry, do you know if there's a pharmacy around here?」と言われたときの返事（土地勘のない場所で声をかけられたときも、気まずくならずに気持ちよく答えられます。）",
+        "ne": "\"Hey, sorry, do you know if there's a pharmacy around here?\" भन्दा फर्काउने जवाफ (नचिनेको ठाउँमा कसैले बाटो सोध्दा नअकमकिई मित्रवत् जवाफ दिन सकिन्छ।)",
+        "zh": "当对方说“Hey, sorry, do you know if there's a pharmacy around here?”时的回应（在不熟悉的地方被问路时，这样回答友好自然又没压力。）",
+        "ko": "\"Hey, sorry, do you know if there's a pharmacy around here?\"라고 말을 걸어왔을 때의 대답 (낯선 동네에서 길을 물었을 때 미안해하지 않고 따뜻하게 넘기는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Admitting you don't know the area when someone asks you",
+        "ja": "実はこの辺りの者じゃなくて、すみません！",
+        "ne": "साँच्चै भन्नुपर्दा म यताको होइन - माफ गर्नुस् है!",
+        "zh": "说实话我不是这附近的人，不好意思啊！",
+        "ko": "사실 저도 이 동네 사람이 아니라서요, 죄송해요!"
+      },
+      "scene": "directions-map",
+      "seed": 95,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l60-r-12",
+      "en": "I'm actually not sure, let me check my map.",
+      "spokenText": "I'm actually not sure, let me check my map.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Suites & Side Doors",
+        "ja": "ビル内の案内と返答",
+        "ne": "सुइट र भित्री बाटो",
+        "zh": "楼内寻路与礼貌回应",
+        "ko": "실내 호실·입구 찾기"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hey, sorry, do you know if there's a pharmacy around here?\" (Warm, zero-guilt replies when someone flags you down in an unfamiliar neighborhood.)",
+        "ja": "「Hey, sorry, do you know if there's a pharmacy around here?」と言われたときの返事（土地勘のない場所で声をかけられたときも、気まずくならずに気持ちよく答えられます。）",
+        "ne": "\"Hey, sorry, do you know if there's a pharmacy around here?\" भन्दा फर्काउने जवाफ (नचिनेको ठाउँमा कसैले बाटो सोध्दा नअकमकिई मित्रवत् जवाफ दिन सकिन्छ।)",
+        "zh": "当对方说“Hey, sorry, do you know if there's a pharmacy around here?”时的回应（在不熟悉的地方被问路时，这样回答友好自然又没压力。）",
+        "ko": "\"Hey, sorry, do you know if there's a pharmacy around here?\"라고 말을 걸어왔을 때의 대답 (낯선 동네에서 길을 물었을 때 미안해하지 않고 따뜻하게 넘기는 표현이에요.)"
+      },
+      "meaning": {
+        "en": "Admitting you don't know the area when someone asks you",
+        "ja": "ちょっとわからないので、地図を見てみますね。",
+        "ne": "मलाई खासै थाहा भएन, एकछिन मेरो नक्सामा हेर्छु है।",
+        "zh": "我还真不太确定，我看看手机地图。",
+        "ko": "저도 잘 모르겠는데, 지도 한번 봐 드릴게요."
+      },
+      "scene": "directions-map",
+      "seed": 96,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l60-q1",
+      "prompt": {
+        "en": "You ask a passerby about your route, and they say, \"You're actually heading the wrong way - you want to go back that way.\" How do you respond naturally?",
+        "ja": "道を確認したところ、通行人に「実は逆方向に進んでいますよ、あっちに戻る感じです」と言われました。自然に返す一言はどれですか？",
+        "ne": "तपाईंले बाटो सोध्दा बटुवाले \"तपाईं त उल्टो दिशामा पो हिँड्दै हुनुहुन्छ - उता फर्कनुपर्छ\" भने। अब कसरी सहज जवाफ दिनुहुन्छ?",
+        "zh": "你向路人确认方向，对方说“你其实走反了，得往那边走回去”。怎么回答最自然？",
+        "ko": "행인에게 길을 물었더니 \"실은 반대 방향으로 가고 계세요, 저쪽으로 돌아가셔야 해요\"라고 알려줍니다. 자연스러운 대답은 무엇일까요?"
+      },
+      "options": [
+        "Why did you make me walk this way?",
+        "I refuse to turn around right now.",
+        "Oh, good thing I asked! Appreciate it.",
+        "That is incorrect according to my compass."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Oh, good thing I asked! Appreciate it.\" warmly acknowledges the save and wraps up the exchange smoothly.",
+        "ja": "「聞いてよかったです！ありがとうございます」と明るく感謝を伝える定番の返しです。",
+        "ne": "\"धन्न सोधेछु! धन्यवाद\" भन्दा सहयोगको कदर पनि हुन्छ र कुराकानी सहजै टुंगिन्छ।",
+        "zh": "用“幸亏问了一下！太感谢了”回应，既轻松又礼貌地表达谢意。",
+        "ko": "\"아, 물어보길 잘했네요! 감사합니다\"라고 말하면 고마움을 산뜻하게 전할 수 있어요."
+      }
+    },
+    {
+      "id": "l60-q2",
+      "prompt": {
+        "en": "Your phone map keeps spinning on a busy sidewalk, and you just want to confirm you're walking toward Pine Street. What do you ask someone nearby?",
+        "ja": "歩道でスマホの地図が回ってしまい、Pine Streetに向かって歩く方向が合っているかだけ確認したいです。近くの人になんと聞きますか？",
+        "ne": "व्यस्त फुटपाथमा फोनको नक्सा घुमिरह्यो, र तपाईं Pine Street तिर ठीक दिशामा हिँड्दै हुनुहुन्छ कि छैन मात्र पक्का गर्न चाहनुहुन्छ। नजिकैको मान्छेलाई के सोध्नुहुन्छ?",
+        "zh": "在热闹的人行道上手机地图直打转，你只想确认自己是不是正朝Pine Street方向走。怎么问路人最合适？",
+        "ko": "복잡한 인도에서 휴대폰 지도가 계속 돌아서, Pine Street 쪽으로 맞게 걷고 있는지만 확인하고 싶습니다. 지나가는 사람에게 어떻게 물어볼까요?"
+      },
+      "options": [
+        "Excuse me, am I heading the right way toward Pine Street?",
+        "Give me the complete geographical route to Pine Street.",
+        "Where is Pine Street in exact meters from this spot?",
+        "Hey you, point me to Pine Street immediately."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Asking \"am I heading the right way toward...?\" lets a busy passerby answer in two seconds.",
+        "ja": "「〜へ行くにはこの方向で合っていますか？」と聞けば、急いでいる通行人でも一言で答えられます。",
+        "ne": "\"यो दिशा ठीक छ?\" भनेर सोध्दा हतारमा हिँड्ने मान्छेले पनि दुई सेकेन्डमै जवाफ दिन सक्छन्।",
+        "zh": "用“am I heading the right way toward...?”发问，路人一两秒就能轻松回答。",
+        "ko": "\"이쪽으로 가는 게 맞나요?\"라고 물으면 바쁜 행인도 바로 쉽게 답해 줄 수 있어요."
+      }
+    },
+    {
+      "id": "l60-q3",
+      "prompt": {
+        "en": "At an office lobby desk, the receptionist tells you, \"Take the elevator to 4, and it's down the hall on your right.\" What is a natural reply?",
+        "ja": "オフィスの受付で「エレベーターで4階まで上がって、廊下を進んだ右手です」と案内されました。自然な返答はどれですか？",
+        "ne": "अफिसको लबी डेस्कमा रिसेप्सनिस्टले \"लिफ्टबाट ४ तलामा जानुस्, हलवे हुँदै दाहिनेपट्टि छ\" भनिन्। सहज जवाफ कुन हो?",
+        "zh": "写字楼前台告诉你：“坐电梯到4楼，顺着走廊往前在右手边。”怎么回应最自然？",
+        "ko": "오피스 로비 안내 데스크에서 \"엘리베이터로 4층 가셔서 복도 오른쪽이에요\"라고 안내받았습니다. 자연스러운 대답은 무엇일까요?"
+      },
+      "options": [
+        "Please escort me personally to that suite.",
+        "I already knew it was on the fourth floor.",
+        "Repeat every word slowly one more time.",
+        "Fourth floor, down on the right - thank you!"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Briefly echoing the floor and turn (\"Fourth floor, down on the right - thank you!\") confirms you got the directions and thanks the staff.",
+        "ja": "階数と曲がる方向を短く復唱してお礼を言うと、聞き間違いも防げてスマートです。",
+        "ne": "तला र मोड छोटकरीमा दोहोर्‍याएर धन्यवाद भन्दा कुरा पक्का हुन्छ र विनम्र पनि सुनिन्छ।",
+        "zh": "简短复述楼层和左右方向再道谢，既确认无误又显得礼貌干脆。",
+        "ko": "층수와 방향을 짧게 되짚으며 감사 인사를 건네면 정확하고 깔끔해요."
+      }
+    },
+    {
+      "id": "l60-q4",
+      "prompt": {
+        "en": "You walk up to a building's lobby desk because you can't tell where Suite 302 is located. How do you ask?",
+        "ja": "ビルのロビーに入り、302号室がどこにあるか受付で尋ねたいとき、なんと言いますか？",
+        "ne": "भवनको लबीमा पुगेपछि सुइट ३०२ कता छ भनेर रिसेप्सनमा सोध्दा के भन्नुहुन्छ?",
+        "zh": "走进大楼大堂找不到302室，上前询问前台时怎么说最自然？",
+        "ko": "건물 로비 안내 데스크에 가서 302호 위치를 물어볼 때 어떻게 말할까요?"
+      },
+      "options": [
+        "Suite 302. Tell me the floor.",
+        "Hi, I'm looking for Suite 302?",
+        "Why are the suites hidden in this building?",
+        "Inform me of the coordinates for room 302."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Hi, I'm looking for Suite 302?\" with a friendly upward tone is the everyday way to check in at a lobby desk.",
+        "ja": "「Hi, I'm looking for Suite 302?」と語尾を少し上げて尋ねるのが受付での定番フレーズです。",
+        "ne": "मुस्कानसहित हल्का प्रश्नवाचक स्वरमा \"Hi, I'm looking for Suite 302?\" भन्नु लबी डेस्कमा सोध्ने सबैभन्दा सहज तरिका हो।",
+        "zh": "带一点上扬语调说“Hi, I'm looking for Suite 302?”是在前台问路最地道的说法。",
+        "ko": "끝을 살짝 올려 \"Hi, I'm looking for Suite 302?\"라고 말하면 안내 데스크에서 가장 자연스러워요."
+      }
+    },
+    {
+      "id": "l60-q5",
+      "prompt": {
+        "en": "Someone asks you how to get to a cafe that is two intersections ahead, left at the traffic signal, directly opposite Trader Joe's. How do you explain it naturally?",
+        "ja": "2つ先の交差点の信号を左に曲がり、Trader Joe'sの真向かいにあるカフェへの道順を聞かれました。日常会話で最も分かりやすい案内はどれですか？",
+        "ne": "दुई चोक अगाडि गएर ट्राफिक लाइटमा देब्रे मोडिँदा Trader Joe's को ठीक पारिपट्टि पर्ने क्याफे जाने बाटो कसैले सोध्यो। सबैभन्दा स्वाभाविक तरिकाले कसरी बताउनुहुन्छ?",
+        "zh": "有人向你打听一家咖啡馆：往前走两个路口，红绿灯左转，就在Trader Joe's正对面。怎么指路最地道好懂？",
+        "ko": "두 블록 직진 후 신호등에서 좌회전하면 Trader Joe's 바로 맞은편에 있는 카페 길을 누군가 물었습니다. 가장 자연스럽고 알기 쉬운 설명은 무엇일까요?"
+      },
+      "options": [
+        "Proceed 260 meters north and turn 90 degrees west.",
+        "Walk northwest for 0.16 miles past the latitude marker.",
+        "Go straight for two blocks and make a left at the light - it's right across from Trader Joe's.",
+        "Follow your compass heading due north until the western avenue."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Everyday spoken directions use blocks, traffic lights, and recognizable stores rather than compass headings or exact meter counts.",
+        "ja": "口頭の道案内では、方角やメートル数ではなく、ブロック数・信号・目立つお店を使うのが一番伝わりやすいです。",
+        "ne": "बोलीचालीमा बाटो बताउँदा कम्पासको दिशा वा मिटरभन्दा ब्लक, ट्राफिक लाइट र चिनिने पसलको नाम भन्नु सबैभन्दा बुझिने तरिका हो।",
+        "zh": "日常口头指路用街区、红绿灯和显眼门店做参照，比说东西南北或米数直观得多。",
+        "ko": "일상적인 길 안내에서는 방위나 미터 단위보다 블록 수, 신호등, 눈에 띄는 매장을 짚어 주는 것이 훨씬 이해하기 쉬워요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 59,
+    "title": "Urgent Leaks, Lockouts & Moving Out Cleanly",
+    "localizedTitle": {
+      "en": "Urgent Leaks, Lockouts & Moving Out Cleanly",
+      "ja": "緊急の水漏れ・締め出し・すっきり退去する手続き",
+      "ne": "आपतकालीन पानी चुहावट, बाहिरै थुनिँदा र सफासँग कोठा छोड्ने तरिका",
+      "zh": "紧急漏水、忘带钥匙被锁门外与顺利退租",
+      "ko": "긴급 누수, 문 잠김 대처 및 깔끔하게 퇴거하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 61,
+    "title": "Buses, Subways & Transit Delays",
+    "localizedTitle": {
+      "en": "Buses, Subways & Transit Delays",
+      "ja": "バス・地下鉄の利用と遅延への対応",
+      "ne": "बस, सबवे र यातायात ढिलाइ हुँदाको कुराकानी",
+      "zh": "公交、地铁与延误应对",
+      "ko": "버스·지하철 이용과 지연 대처"
+    }
+  }
+}

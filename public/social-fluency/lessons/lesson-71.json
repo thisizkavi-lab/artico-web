@@ -1,0 +1,2773 @@
+{
+  "lessonNumber": 71,
+  "slug": "urgent-care-vs-er-dental-visits-and-therapy-intake",
+  "title": "Urgent Care vs. ER, Dental Visits & Therapy Intake",
+  "localizedTitle": {
+    "en": "Urgent Care vs. ER, Dental Visits & Therapy Intake",
+    "ja": "Urgent Careと救急外来の使い分け・歯科受診・セラピー初回相談",
+    "ne": "अर्जेन्ट केयर र इमर्जेन्सी (ER), दाँतको जाँच र थेरापी परामर्श",
+    "zh": "急诊诊所（Urgent Care）与医院急诊（ER）、看牙与心理咨询初访",
+    "ko": "어전트 케어(Urgent Care) vs. 응급실(ER), 치과 진료와 심리상담 첫 통화"
+  },
+  "unitRoman": "II",
+  "unitTitle": "Getting Things Done",
+  "localizedUnitTitle": {
+    "en": "Getting Things Done",
+    "ja": "街に出て用事をこなす",
+    "ne": "दैनिक कामकाज र सेवाहरू",
+    "zh": "搞定日常外出与生活事务",
+    "ko": "일상 용무와 서비스 해결하기"
+  },
+  "subunitLetter": "G",
+  "subunitTitle": "Pharmacies, Doctors, Insurance & Urgent Care",
+  "localizedSubunitTitle": {
+    "en": "Pharmacies, Doctors, Insurance & Urgent Care",
+    "ja": "薬局・医療保険・病院の受診・Urgent Care",
+    "ne": "औषधि पसल, स्वास्थ्य बीमा, डाक्टर र अर्जेन्ट केयर",
+    "zh": "药房买药、医疗保险、看病问诊与急诊选择",
+    "ko": "약국 · 건강보험 · 병원 진료 · 어전트 케어"
+  },
+  "goal": {
+    "en": "Choose Urgent Care over the ER for everyday non-emergencies, signal discomfort clearly in the dental chair, and ask fit and reimbursement questions on therapy intro calls.",
+    "ja": "命に関わらない急な症状でUrgent Careを選び、歯科治療中に痛みを遠慮なく伝え、セラピーの初回相談で相性や保険還付を確認できるようになる。",
+    "ne": "सामान्य आकस्मिक समस्यामा ER को सट्टा अर्जेन्ट केयर रोज्न, दाँतको उपचारमा दुखेमा तुरुन्त भन्न, र थेरापीको सुरुवाती कलमा शैली तथा बिमा सोधभर्ना बुझ्न सिक्ने।",
+    "zh": "在非危及生命的突发不适时选择 Urgent Care 而非医院 ER，看牙时及时表达疼痛并要求补麻药，并在心理咨询初访通话中问清风格与报销单据。",
+    "ko": "생명에 지장 없는 급한 증상엔 응급실 대신 어전트 케어를 찾고, 치과 치료 중 통증을 바로 알리며, 심리상담 사전 통화에서 진행 방식과 보험 환급을 물어볼 수 있어요."
+  },
+  "sectionZero": {
+    "title": {
+      "en": "Start",
+      "ja": "はじめに",
+      "ne": "सुरुवात",
+      "zh": "开始",
+      "ko": "시작하기"
+    },
+    "paragraphs": [
+      {
+        "en": "Sudden health needs rarely wait for a weekday clinic slot: weekend sprains belong at Urgent Care, tooth sensitivity needs clear signals in the dentist's chair, and finding a therapist starts with a short fit-check call. Knowing the exact phrases for all three protects your comfort, health, and wallet.",
+        "ja": "急な体調不良やケガは平日の予約枠を待ってくれません。週末の捻挫ならUrgent Care、歯科治療中のしみる痛みはその場での合図、そしてセラピスト探しは短い相性確認の電話から始まります。この3場面の自然なフレーズを知っておけば、体も心もお財布も守れます。",
+        "ne": "अचानक आइपर्ने स्वास्थ्य समस्याले बार र समय कुर्दैन: सप्ताहान्तमा खुट्टा मर्किँदा अर्जेन्ट केयर जानुपर्छ, दाँत सिल्काउँदा कुर्सीमै तुरुन्त भन्नुपर्छ, र थेरापिस्ट छान्दा छोटो फोन कुराकानीबाट सुरु हुन्छ। यी तीनै अवस्थाका सही वाक्यले तपाईंको स्वास्थ्य, सहजता र खर्च जोगाउँछन्।",
+        "zh": "突发健康问题很少会凑巧赶上工作日的门诊空档：周末扭伤该去 Urgent Care，看牙酸痛得在牙椅上及时示意，找心理咨询师则要先打一通简短的匹配沟通电话。掌握这三类场景的地道表达，既能照顾好身心，也能省下冤枉钱。",
+        "ko": "갑작스러운 건강 문제는 평일 병원 예약 시간을 기다려 주지 않죠. 주말에 삔 손목은 어전트 케어로 가야 하고, 치과 의자에서 시린 통증이 느껴지면 바로 신호를 줘야 하며, 상담사 찾기는 짧은 사전 통화에서 시작됩니다. 세 상황의 핵심 표현을 알아 두면 몸도 마음도 지갑도 지킬 수 있어요."
+      }
+    ],
+    "scene": "doctor-clinic",
+    "sceneFraming": "spot",
+    "seed": 71
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "number": "01",
+      "title": {
+        "en": "Care Options, Dental & Therapy Words",
+        "ja": "受診先・歯科・セラピー用語",
+        "ne": "उपचार विकल्प, दाँत र थेरापी शब्द",
+        "zh": "急诊选择、牙科与心理咨询词",
+        "ko": "진료 선택 · 치과 · 심리상담 단어"
+      },
+      "shortTitle": {
+        "en": "Care, Dental & Therapy",
+        "ja": "受診先・歯科・相談単語",
+        "ne": "उपचार, दाँत र थेरापी",
+        "zh": "急诊·牙科·咨询词",
+        "ko": "진료·치과·상담 단어"
+      },
+      "lead": {
+        "en": "Distinguish Urgent Care from the ER, and scan essential dental chair and therapy words ahead of time.",
+        "ja": "Urgent CareとERの違いを押さえ、歯科とセラピーでよく使う基本語を先に確認しましょう。",
+        "ne": "अर्जेन्ट केयर र ER को फरक बुझ्नुहोस्, अनि दाँत र थेरापीका मुख्य शब्दहरू पहिले नै हेर्नुहोस्।",
+        "zh": "先分清急诊诊所与医院急诊室，再熟悉看牙和心理咨询的高频词。",
+        "ko": "어전트 케어와 응급실의 차이를 익히고, 치과·심리상담 필수 단어를 먼저 확인해 보세요."
+      },
+      "accent": "warm",
+      "phraseScene": "doctor-clinic",
+      "phraseSceneCaption": {
+        "en": "Key care options, dental chair words, and therapy consult terms before walking in or hopping on a call.",
+        "ja": "受診先・歯科治療・セラピー相談の前に知っておくと安心な医療ワードをまとめました。",
+        "ne": "अर्जेन्ट केयर, दाँतको जाँच वा थेरापी कलअघि जान्नुपर्ने मुख्य शब्दहरू।",
+        "zh": "去急诊诊所、看牙或做心理咨询初访前最实用的核心词汇。",
+        "ko": "어전트 케어 방문, 치과 진료, 심리상담 통화 전에 알아두면 든든한 핵심 단어예요."
+      },
+      "phraseSeed": 711,
+      "blocks": [
+        {
+          "kind": "vocab-prep",
+          "id": "l71-vocab-prep",
+          "title": {
+            "en": "Care Options, Dental & Therapy Words",
+            "ja": "受診先・歯科・セラピー用語",
+            "ne": "उपचार विकल्प, दाँत र थेरापी शब्द",
+            "zh": "急诊选择、牙科与心理咨询词",
+            "ko": "진료 선택 · 치과 · 심리상담 단어"
+          },
+          "topicSlug": "body-health",
+          "groups": [
+            {
+              "id": "l71-vp-g1",
+              "title": {
+                "en": "Care Options",
+                "ja": "受診先の選び方",
+                "ne": "उपचारका विकल्प",
+                "zh": "就诊去处选择",
+                "ko": "진료 기관 선택"
+              },
+              "items": [
+                {
+                  "id": "l71-vc-1",
+                  "en": "Urgent Care vs. ER",
+                  "spokenText": "Urgent Care versus E R",
+                  "shortGloss": {
+                    "ja": "準救急 vs 救急室",
+                    "ne": "अर्जेन्ट केयर / ER",
+                    "zh": "急诊诊所 vs 急诊室",
+                    "ko": "어전트 케어 vs 응급실"
+                  },
+                  "meaning": {
+                    "en": "walk-in clinic for everyday sprains, X-rays, and infections vs. 24/7 hospital Emergency Room for severe trauma",
+                    "ja": "軽いケガや急病向けの予約不要クリニック（Urgent Care） ／ 命に関わる重症向けの24時間病院救急外来（ER）",
+                    "ne": "सामान्य मर्काइ र एक्स-रेको वाक-इन क्लिनिक / गम्भीर अवस्थाको २४ सै घण्टा चल्ने अस्पतालको इमर्जेन्सी कक्ष",
+                    "zh": "处理扭伤、X光和日常急病的免预约诊所（Urgent Care） / 救治危重急症的医院24小时急诊室（ER）",
+                    "ko": "염좌·엑스레이 등 당일 진료 클리닉(Urgent Care) / 생명 위급 상황용 병원 24시간 응급실(ER)"
+                  },
+                  "example": "Let's go to Urgent Care instead of the ER.",
+                  "exampleSpokenText": "Let's go to Urgent Care instead of the ER.",
+                  "exampleUnderline": "Urgent Care"
+                },
+                {
+                  "id": "l71-vp-2",
+                  "en": "emergency",
+                  "spokenText": "emergency",
+                  "shortGloss": {
+                    "ja": "緊急事態",
+                    "ne": "आपत्कालीन अवस्था",
+                    "zh": "紧急危重情况",
+                    "ko": "응급 상황"
+                  },
+                  "meaning": {
+                    "en": "a sudden, severe, or life-threatening crisis (chest pain, heavy bleeding, trouble breathing) needing the ER or 911",
+                    "ja": "胸の痛み・呼吸困難・大量出血など、すぐ病院ERや911が必要な命に関わる緊急事態",
+                    "ne": "छाती दुख्ने, सास रोकिने वा धेरै रगत बग्ने जस्तो तुरुन्त ER वा ९११ चाहिने गम्भीर अवस्था",
+                    "zh": "胸闷、呼吸困难、大出血等必须立刻去急诊室或拨打 911 的危急情况",
+                    "ko": "가슴 통증, 호흡 곤란, 심한 출혈 등 즉시 응급실이나 911이 필요한 위급 상황"
+                  },
+                  "example": "Go straight to the hospital for a real emergency.",
+                  "exampleSpokenText": "Go straight to the hospital for a real emergency.",
+                  "exampleUnderline": "emergency"
+                },
+                {
+                  "id": "l71-vp-3",
+                  "en": "walk-in clinic",
+                  "spokenText": "walk in clinic",
+                  "shortGloss": {
+                    "ja": "予約不要医院",
+                    "ne": "बिनाबुकिङ क्लिनिक",
+                    "zh": "免预约诊所",
+                    "ko": "예약 없는 클리닉"
+                  },
+                  "meaning": {
+                    "en": "a clinic where you can show up without an appointment and be seen in order",
+                    "ja": "事前予約なしでそのまま受診できるクリニック",
+                    "ne": "पहिले अपोइन्टमेन्ट नलिई सिधै गएर जँचाउन मिल्ने क्लिनिक",
+                    "zh": "不用提前预约、直接到现场挂号排队的诊所",
+                    "ko": "사전 예약 없이 바로 방문해 접수하고 진료받는 클리닉"
+                  },
+                  "example": "This walk-in clinic sees patients without an appointment.",
+                  "exampleSpokenText": "This walk-in clinic sees patients without an appointment.",
+                  "exampleUnderline": "walk-in clinic"
+                },
+                {
+                  "id": "l71-vp-4",
+                  "en": "triage",
+                  "spokenText": "triage",
+                  "shortGloss": {
+                    "ja": "トリアージ(優先度判定)",
+                    "ne": "प्राथमिकता जाँच (ट्राइएज)",
+                    "zh": "分诊(按轻重排序)",
+                    "ko": "트리아지(중증도 분류)"
+                  },
+                  "meaning": {
+                    "en": "quick initial screening by a nurse to decide who needs urgent care first",
+                    "ja": "看護師が症状の緊急度を素早く確認し、診察の優先順位を決めること",
+                    "ne": "कसको अवस्था कति गम्भीर छ भनी नर्सले सुरुमै प्राथमिकता छुट्याउने प्रक्रिया",
+                    "zh": "护士在候诊前快速评估病情轻重、决定就诊先后顺序的分诊流程",
+                    "ko": "간호사가 증상의 위급도를 빠르게 확인해 진료 우선순위를 정하는 절차"
+                  },
+                  "example": "The triage nurse will check your symptoms right away.",
+                  "exampleSpokenText": "The triage nurse will check your symptoms right away.",
+                  "exampleUnderline": "triage"
+                }
+              ]
+            },
+            {
+              "id": "l71-vp-g2",
+              "title": {
+                "en": "Dental & Therapy",
+                "ja": "歯科・セラピーの用語",
+                "ne": "दाँत र थेरापीका शब्द",
+                "zh": "牙科与心理咨询",
+                "ko": "치과 · 심리상담"
+              },
+              "items": [
+                {
+                  "id": "l71-vc-3",
+                  "en": "cleaning",
+                  "spokenText": "cleaning",
+                  "shortGloss": {
+                    "ja": "歯石除去・クリーニング",
+                    "ne": "दाँत सफाइ",
+                    "zh": "洗牙",
+                    "ko": "스케일링(치아 세정)"
+                  },
+                  "meaning": {
+                    "en": "routine six-month dental visit to remove plaque and polish your teeth",
+                    "ja": "歯石や歯垢を落とす半年ごとの定期歯科クリーニング",
+                    "ne": "छ-छ महिनामा दाँतको फोहोर सफा गर्ने नियमित जाँच",
+                    "zh": "每半年一次的常规洗牙洁治",
+                    "ko": "치석과 플라그를 제거하는 6개월 정기 치과 스케일링"
+                  },
+                  "example": "I'm booking my six-month dental cleaning.",
+                  "exampleSpokenText": "I'm booking my six-month dental cleaning.",
+                  "exampleUnderline": "cleaning"
+                },
+                {
+                  "id": "l71-vp-6",
+                  "en": "cavity",
+                  "spokenText": "cavity",
+                  "shortGloss": {
+                    "ja": "虫歯",
+                    "ne": "दाँतको कीरा (प्वाल)",
+                    "zh": "蛀牙",
+                    "ko": "충치"
+                  },
+                  "meaning": {
+                    "en": "a decayed spot or small hole in a tooth that usually needs a filling",
+                    "ja": "詰め物などの治療が必要になる虫歯の穴",
+                    "ne": "दाँतमा कीरा लागेर बनेको सानो प्वाल",
+                    "zh": "需要补牙的蛀牙龋洞",
+                    "ko": "때우기 등 치료가 필요한 치아의 충치 부위"
+                  },
+                  "example": "Good news: you don't have a single cavity today.",
+                  "exampleSpokenText": "Good news: you don't have a single cavity today.",
+                  "exampleUnderline": "cavity"
+                },
+                {
+                  "id": "l71-vp-7",
+                  "en": "X-ray",
+                  "spokenText": "X ray",
+                  "shortGloss": {
+                    "ja": "レントゲン",
+                    "ne": "एक्स-रे",
+                    "zh": "X光拍片",
+                    "ko": "엑스레이"
+                  },
+                  "meaning": {
+                    "en": "quick medical or dental scan that shows bones, joints, or tooth roots",
+                    "ja": "骨や関節・歯の根元を映し出すレントゲン撮影",
+                    "ne": "हड्डी, जोर्नी वा दाँतको भित्रको अवस्था हेर्ने एक्स-रे फोटो",
+                    "zh": "查看骨骼、关节或牙根内部情况的 X 光拍片",
+                    "ko": "뼈, 관절, 치아 뿌리 상태를 확인하는 엑스레이 촬영"
+                  },
+                  "example": "They took a quick X-ray of my wrist.",
+                  "exampleSpokenText": "They took a quick X-ray of my wrist.",
+                  "exampleUnderline": "X-ray"
+                },
+                {
+                  "id": "l71-vc-4",
+                  "en": "numbing",
+                  "spokenText": "numbing",
+                  "shortGloss": {
+                    "ja": "局所麻酔",
+                    "ne": "लठ्याउने औषधि",
+                    "zh": "局部麻药",
+                    "ko": "부분 마취"
+                  },
+                  "meaning": {
+                    "en": "local dental anesthetic gel or injection that blocks pain in part of your mouth",
+                    "ja": "口の一部の痛みを一時的に消す歯科の局所麻酔",
+                    "ne": "मुखको भाग नदुखोस् भनेर लगाइने लठ्याउने सुई वा जेल",
+                    "zh": "让口腔局部暂时失去痛觉的牙科麻药",
+                    "ko": "입안 특정 부위의 통증을 막아 주는 치과 부분 마취"
+                  },
+                  "example": "Give the numbing two more minutes to kick in.",
+                  "exampleSpokenText": "Give the numbing two more minutes to kick in.",
+                  "exampleUnderline": "numbing"
+                },
+                {
+                  "id": "l71-vp-9",
+                  "en": "intake session",
+                  "spokenText": "intake session",
+                  "shortGloss": {
+                    "ja": "初回セッション",
+                    "ne": "पहिलो परिचय सेसन",
+                    "zh": "初访评估会谈",
+                    "ko": "초기 면담 세션"
+                  },
+                  "meaning": {
+                    "en": "your first therapy appointment covering background, goals, and comfort level",
+                    "ja": "これまでの背景や相談の目的・ペースをすり合わせるセラピー初回面談",
+                    "ne": "पृष्ठभूमि, लक्ष्य र सहजताबारे कुरा हुने थेरापीको पहिलो सेसन",
+                    "zh": "心理咨询的第一次正式面谈，主要了解背景情况与咨询目标",
+                    "ko": "배경과 상담 목표, 속도를 함께 맞추는 심리상담 첫 회기"
+                  },
+                  "example": "The first therapy appointment is an intake session.",
+                  "exampleSpokenText": "The first therapy appointment is an intake session.",
+                  "exampleUnderline": "intake session"
+                },
+                {
+                  "id": "l71-vp-10",
+                  "en": "sliding scale",
+                  "spokenText": "sliding scale",
+                  "shortGloss": {
+                    "ja": "収入連動料金",
+                    "ne": "आम्दानीअनुसार शुल्क",
+                    "zh": "浮动阶梯收费",
+                    "ko": "소득 연동 차등 요금"
+                  },
+                  "meaning": {
+                    "en": "reduced therapy fee adjusted based on your income or ability to pay",
+                    "ja": "収入や支払い能力に応じて柔軟に割り引かれるセラピー料金制度",
+                    "ne": "तपाईंको आम्दानीअनुसार घटाइने थेरापीको लचिलो शुल्क दर",
+                    "zh": "根据个人收入或支付能力灵活减免的阶梯咨询费",
+                    "ko": "소득이나 지불 여력에 맞춰 상담료를 낮춰 주는 차등 요금제"
+                  },
+                  "example": "Do you offer a sliding scale based on income?",
+                  "exampleSpokenText": "Do you offer a sliding scale based on income?",
+                  "exampleUnderline": "sliding scale"
+                },
+                {
+                  "id": "l71-vc-5",
+                  "en": "superbill",
+                  "spokenText": "superbill",
+                  "shortGloss": {
+                    "ja": "保険還付用明細",
+                    "ne": "बिमा दाबी बिल",
+                    "zh": "报销明细单",
+                    "ko": "환급용 상세 영수증"
+                  },
+                  "meaning": {
+                    "en": "itemized therapy receipt you upload to insurance for partial out-of-network payback",
+                    "ja": "保険会社に提出して一部還付を受けるための詳細な領収書",
+                    "ne": "बिमाबाट आंशिक पैसा फिर्ता लिन पेश गरिने थेरापीको विस्तृत बिल",
+                    "zh": "上传给保险公司以申请网络外部分报销的心理咨询明细收据",
+                    "ko": "보험사에 제출해 일부 비용을 환급받을 수 있는 상세 심리상담 영수증"
+                  },
+                  "example": "My therapist sends a monthly superbill.",
+                  "exampleSpokenText": "My therapist sends a monthly superbill.",
+                  "exampleUnderline": "superbill"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "number": "02",
+      "title": {
+        "en": "Choosing Walk-In Urgent Care vs. the Emergency Room",
+        "ja": "予約不要のUrgent Careと救急外来（ER）を使い分ける",
+        "ne": "वाक-इन अर्जेन्ट केयर र अस्पतालको इमर्जेन्सी (ER) चिन्ने",
+        "zh": "区分免预约急诊诊所（Urgent Care）与医院急诊（ER）",
+        "ko": "당일 진료 어전트 케어(Urgent Care)와 응급실(ER) 구분하기"
+      },
+      "shortTitle": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "lead": {
+        "en": "Check walk-in X-ray availability, wait times, and stitches at Urgent Care, or head straight to the ER for severe emergencies.",
+        "ja": "Urgent Careでレントゲンや縫合・待ち時間を確認し、命に関わる緊急事態は迷わず病院のERへ向かいましょう。",
+        "ne": "वाक-इन अर्जेन्ट केयरमा एक्स-रे, टाँका र कुर्नुपर्ने समय सोध्नुहोस्, वा गम्भीर आपत्कालीन अवस्थामा सिधै ER जानुहोस्।",
+        "zh": "在 Urgent Care 询问现场拍 X 光、排队时长和缝针处理，遇到严重危急状况则直奔医院急诊室。",
+        "ko": "어전트 케어에서 현장 엑스레이, 대기 시간, 상처 봉합을 확인하고, 위급 상황에는 바로 응급실로 가는 표현을 익혀 보세요."
+      },
+      "accent": "blue",
+      "phraseScene": "doctor-clinic",
+      "phraseSceneCaption": {
+        "en": "Walking into Urgent Care to check on-site X-rays and wait times for a sprained wrist.",
+        "ja": "手首をひねってUrgent Careに入り、レントゲンが撮れるかと待ち時間を聞く場面です。",
+        "ne": "नाडी मर्किएपछि अर्जेन्ट केयरमा पसेर एक्स-रे सुविधा र कुर्नुपर्ने समय सोध्दै।",
+        "zh": "扭伤手腕后走进 Urgent Care，确认现场能否拍 X 光以及需要等多久。",
+        "ko": "손목을 삐어 어전트 케어에 들러 엑스레이 촬영 가능 여부와 대기 시간을 묻는 장면이에요."
+      },
+      "phraseSeed": 712,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l71-sit02-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l71-cl-1",
+              "situation": {
+                "en": "Checking in at a walk-in clinic & asking about X-rays",
+                "ja": "予約なしで受付し、院内でレントゲンが撮れるか聞く",
+                "ne": "वाक-इन क्लिनिकमा दर्ता गर्दा र एक्स-रेबारे सोध्दा",
+                "zh": "免预约现场挂号并确认能否拍 X 光",
+                "ko": "워크인 클리닉 현장 접수 및 엑스레이 가능 여부 묻기"
+              },
+              "promptSpeaker": "them",
+              "promptRole": {
+                "en": "Front Desk asks",
+                "ja": "受付の質問",
+                "ne": "रिसेप्सनले सोध्दा",
+                "zh": "前台问",
+                "ko": "접수처 질문"
+              },
+              "replyRole": {
+                "en": "How you check in",
+                "ja": "あなたの返し方",
+                "ne": "तपाईंको जवाफ",
+                "zh": "你的回应",
+                "ko": "이렇게 답해요"
+              },
+              "prompts": [
+                {
+                  "id": "l71-p-1",
+                  "en": "Hi there! Walking in today, or did you save a spot online?",
+                  "spokenText": "Hi there! Walking in today, or did you save a spot online?",
+                  "meaning": {
+                    "en": "Checking in at a walk-in clinic & asking about X-rays",
+                    "ja": "こんにちは！本日は直接のご来院ですか、それともネット受付ですか？",
+                    "ne": "नमस्ते! आज सिधै आउनुभएको हो कि अनलाइनमा नाम टिपाउनुभएको थियो?",
+                    "zh": "您好！今天是直接现场挂号，还是在网上排了号？",
+                    "ko": "안녕하세요! 오늘 현장 접수로 오셨나요, 아니면 온라인으로 대기 걸어 두셨나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l71-r-1",
+                  "en": "Walking in today - I think my wrist needs an X-ray.",
+                  "spokenText": "Walking in today, I think my wrist needs an X ray.",
+                  "meaning": {
+                    "en": "Checking in at a walk-in clinic & asking about X-rays",
+                    "ja": "予約なしで来ました。手首のレントゲンを撮ってもらいたくて。",
+                    "ne": "आज सिधै वाक-इनमा आएको - मेरो नाडीको एक्स-रे गर्नुपर्छ जस्तो छ।",
+                    "zh": "我是直接过来挂号的 - 感觉手腕得拍个 X 光。",
+                    "ko": "예약 없이 바로 왔는데요, 손목 엑스레이를 찍어 봐야 할 것 같아요."
+                  }
+                },
+                {
+                  "id": "l71-r-2",
+                  "en": "Do you guys do X-rays here at Urgent Care?",
+                  "spokenText": "Do you guys do X rays here at Urgent Care?",
+                  "meaning": {
+                    "en": "Checking in at a walk-in clinic & asking about X-rays",
+                    "ja": "こちらのUrgent Careでレントゲンも撮れますか？",
+                    "ne": "यहाँ अर्जेन्ट केयरमा एक्स-रे पनि गरिन्छ?",
+                    "zh": "请问你们这家 Urgent Care 能拍 X 光吗？",
+                    "ko": "여기 어전트 케어에서 엑스레이도 찍을 수 있나요?"
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Asking about X-rays right at check-in tells you immediately whether a tech is on duty before you sit and wait.",
+                "ja": "受付で最初にレントゲンの可否を聞けば、座って待つ前に技師が勤務中かすぐ確認できます。",
+                "ne": "सुरुमै एक्स-रे सोध्दा बस्नुअघि नै प्राविधिक छन् कि छैनन् भनी तुरुन्त थाहा हुन्छ।",
+                "zh": "进门先问能不能拍 X 光，坐下排队前就能确认技师是否在岗。",
+                "ko": "접수할 때 엑스레이 가능 여부를 먼저 물으면 대기하기 전에 촬영 기사가 있는지 바로 알 수 있어요."
+              }
+            },
+            {
+              "id": "l71-cl-1b",
+              "situation": {
+                "en": "Asking how long the walk-in wait is right now",
+                "ja": "今の予約なし待ち時間がどのくらいか聞く",
+                "ne": "अहिले वाक-इनमा कति बेर कुर्नुपर्छ भनी सोध्दा",
+                "zh": "询问当前现场挂号大概需要等多久",
+                "ko": "지금 워크인 대기 시간이 얼마나 되는지 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "대기 시간 묻기"
+              },
+              "replyRole": {
+                "en": "Front Desk replies",
+                "ja": "受付の答え",
+                "ne": "रिसेप्सनको जवाफ",
+                "zh": "前台回答",
+                "ko": "접수처 안내"
+              },
+              "prompts": [
+                {
+                  "id": "l71-r-3",
+                  "en": "Roughly how long is the walk-in wait right now?",
+                  "spokenText": "Roughly how long is the walk-in wait right now?",
+                  "meaning": {
+                    "en": "Asking how long the walk-in wait is right now",
+                    "ja": "今、予約なしの待ち時間はだいたいどのくらいですか？",
+                    "ne": "अहिले वाक-इनमा अन्दाजी कति बेर कुर्नुपर्ला?",
+                    "zh": "现在现场挂号大概需要等多久？",
+                    "ko": "지금 예약 없이 대기하면 대략 얼마나 걸리나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l71-r-3b",
+                  "en": "About twenty minutes right now - feel free to scan your card and have a seat.",
+                  "spokenText": "About twenty minutes right now, feel free to scan your card and have a seat.",
+                  "meaning": {
+                    "en": "Asking how long the walk-in wait is right now",
+                    "ja": "今は20分ほどです。保険証をスキャンして掛けてお待ちください。",
+                    "ne": "अहिले करिब २० मिनेट जति छ - कार्ड स्क्यान गरेर सिटमा बस्नुहोला।",
+                    "zh": "现在大概二十分钟左右 - 您可以先扫保险卡再入座等候。",
+                    "ko": "지금은 20분 정도 걸려요. 카드 스캔하시고 편하게 앉아 계세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Checking the wait time upfront lets you decide whether to stay or try another nearby walk-in branch.",
+                "ja": "最初に待ち時間の目安を聞いておくと、このまま待つか近くの別の院にするかすぐ判断できます。",
+                "ne": "सुरुमै कुर्नुपर्ने समय बुझ्दा त्यहीँ बस्ने कि नजिकको अर्को क्लिनिक जाने निर्णय गर्न सजिलो हुन्छ।",
+                "zh": "进门先问清等待时长，就能决定是留在这里等还是换去附近人少些的分点。",
+                "ko": "처음에 대기 시간을 물어보면 여기서 기다릴지 근처 다른 지점에 갈지 바로 판단할 수 있어요."
+              }
+            },
+            {
+              "id": "l71-cl-2",
+              "situation": {
+                "en": "Checking Urgent Care insurance & whether a cut needs stitches",
+                "ja": "保険の適用確認と、切り傷の縫合ができるか聞く",
+                "ne": "अर्जेन्ट केयरमा बिमा चल्छ कि र घाउमा टाँका लगाइन्छ कि सोध्दा",
+                "zh": "确认急诊诊所是否在医保网络内及能否处理伤口缝针",
+                "ko": "어전트 케어 보험 적용 및 상처 봉합 가능 여부 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "문의하기"
+              },
+              "replyRole": {
+                "en": "Desk replies",
+                "ja": "受付の返事",
+                "ne": "डेस्कको जवाफ",
+                "zh": "前台回答",
+                "ko": "안내 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l71-p-2",
+                  "en": "Are you in-network with Blue Cross for Urgent Care?",
+                  "spokenText": "Are you in-network with Blue Cross for Urgent Care?",
+                  "meaning": {
+                    "en": "Checking Urgent Care insurance & whether a cut needs stitches",
+                    "ja": "こちらのUrgent Careはブルークロスのネットワーク内ですか？",
+                    "ne": "यहाँको अर्जेन्ट केयर ब्लू क्रसको इन-नेटवर्कमा पर्छ?",
+                    "zh": "请问你们这家 Urgent Care 在 Blue Cross 医保网络内吗？",
+                    "ko": "여기 어전트 케어는 블루크로스 인네트워크에 해당하나요?"
+                  }
+                },
+                {
+                  "id": "l71-p-3",
+                  "en": "Do you think this cut on my hand needs stitches?",
+                  "spokenText": "Do you think this cut on my hand needs stitches?",
+                  "meaning": {
+                    "en": "Checking Urgent Care insurance & whether a cut needs stitches",
+                    "ja": "手のこの切り傷、縫ったほうがよさそうでしょうか？",
+                    "ne": "मेरो हातको यो घाउमा टाँका लगाउनुपर्छ जस्तो लाग्छ?",
+                    "zh": "您看我手上这道口子需要缝针吗？",
+                    "ko": "손에 베인 이 상처는 꿰매야 할까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l71-r-4",
+                  "en": "Yes, we're in-network! Right down the hall - way cheaper than the Emergency Room.",
+                  "spokenText": "Yes, we're in-network! Right down the hall, way cheaper than the Emergency Room.",
+                  "meaning": {
+                    "en": "Checking Urgent Care insurance & whether a cut needs stitches",
+                    "ja": "はい、ネットワーク内です！廊下の奥ですよ。病院の救急外来（ER）よりずっと安く済みます。",
+                    "ne": "हजुर, इन-नेटवर्कमा छौँ! भित्रपट्टि छ - अस्पतालको इमर्जेन्सी (ER) भन्दा निकै सस्तो पर्छ।",
+                    "zh": "是的，我们在网络内！就在走廊里面，比去医院急诊室便宜太多了。",
+                    "ko": "네, 인네트워크예요! 복도 안쪽에 있고 병원 응급실보다 비용이 훨씬 저렴해요."
+                  }
+                },
+                {
+                  "id": "l71-r-5",
+                  "en": "Let's have our triage nurse look at it right away.",
+                  "spokenText": "Let's have our triage nurse look at it right away.",
+                  "meaning": {
+                    "en": "Checking Urgent Care insurance & whether a cut needs stitches",
+                    "ja": "今すぐトリアージ担当の看護師に診てもらいましょう。",
+                    "ne": "हाम्रो ट्राइएज नर्सलाई अहिल्यै हेर्न लगाऔँ है।",
+                    "zh": "让我们分诊护士马上帮您看一下伤口。",
+                    "ko": "지금 바로 트리아지 간호사에게 상처를 보여 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Urgent Care handles minor cuts, simple stitches, and sprains at a fraction of an ER bill.",
+                "ja": "浅い切り傷の縫合や捻挫ならUrgent Careで十分対応でき、病院ERよりずっと費用を抑えられます。",
+                "ne": "सामान्य घाउको टाँका र मर्काइ अर्जेन्ट केयरमै हेरिन्छ र ER भन्दा धेरै सस्तो पर्छ।",
+                "zh": "普通外伤缝针和扭伤在 Urgent Care 就能处理，费用比医院 ER 低得多。",
+                "ko": "가벼운 상처 봉합이나 염좌는 어전트 케어에서도 가능해 응급실보다 비용이 훨씬 적게 들어요."
+              }
+            },
+            {
+              "id": "l71-cl-3",
+              "situation": {
+                "en": "Heading straight to the ER for a true emergency",
+                "ja": "命に関わる緊急症状のときに迷わず病院のERへ行く",
+                "ne": "साँच्चिकै गम्भीर आपत्कालीन अवस्थामा सिधै ER जाँदा",
+                "zh": "遇到危重急症时果断直奔医院急诊室（ER）",
+                "ko": "진짜 응급 상황에서 바로 응급실(ER)로 향하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You tell triage / family",
+                "ja": "あなたの判断・報告",
+                "ne": "तपाईंको जानकारी",
+                "zh": "你紧急说明",
+                "ko": "위급 상황 전달"
+              },
+              "replyRole": {
+                "en": "Triage replies",
+                "ja": "医療スタッフの反応",
+                "ne": "स्टाफको जवाफ",
+                "zh": "医护回应",
+                "ko": "의료진 안내"
+              },
+              "prompts": [
+                {
+                  "id": "l71-p-4",
+                  "en": "He's having chest pressure and trouble breathing - we're heading straight to the ER.",
+                  "spokenText": "He's having chest pressure and trouble breathing, we're heading straight to the E R.",
+                  "meaning": {
+                    "en": "Heading straight to the ER for a true emergency",
+                    "ja": "胸の圧迫感があって息苦しそうなので、このまま病院のERに直行します。",
+                    "ne": "उहाँको छातीमा चाप छ र सास फेर्न गाह्रो भइरहेको छ - हामी सिधै ER जाँदैछौँ।",
+                    "zh": "他胸口发闷而且呼吸困难 - 我们直接去医院急诊室。",
+                    "ko": "가슴이 답답하고 숨쉬기 힘들어해서 바로 응급실(ER)로 가는 길이에요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l71-r-6",
+                  "en": "Good call - check in at the ER triage desk as soon as you arrive.",
+                  "spokenText": "Good call, check in at the E R triage desk as soon as you arrive.",
+                  "meaning": {
+                    "en": "Heading straight to the ER for a true emergency",
+                    "ja": "正しい判断です。着いたらすぐERのトリアージ窓口で症状を伝えてください。",
+                    "ne": "सही निर्णय हो - पुग्नेबित्तिकै ER को ट्राइएज डेस्कमा जानुहोला।",
+                    "zh": "决定非常正确，一到医院就立刻去急诊分诊台登记。",
+                    "ko": "잘 판단하셨어요. 도착하자마자 응급실 트리아지 접수처로 바로 가세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Severe chest pain, trouble breathing, heavy bleeding, or head trauma are real emergencies that belong at a hospital ER.",
+                "ja": "強い胸の痛み・呼吸困難・大量出血・頭部の強打は命に関わる緊急事態なので、必ず病院ERへ行きましょう。",
+                "ne": "छाती दुख्ने, सास फेर्न गाह्रो हुने, धेरै रगत बग्ने वा टाउकोमा गम्भीर चोट लागेमा तुरुन्तै अस्पतालको ER जानुपर्छ।",
+                "zh": "剧烈胸痛、呼吸困难、大出血或头部重伤属于危重急症，必须直接去医院 ER。",
+                "ko": "심한 가슴 통증, 호흡 곤란, 과다 출혈, 머리 외상은 반드시 병원 응급실(ER)로 가야 해요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l71-conv-1",
+          "mode": "spoken",
+          "title": {
+            "en": "Walk-In Urgent Care: Wei Checks on Wrist X-Rays",
+            "ja": "予約なし受診：ウェイが手首のレントゲンを確認する",
+            "ne": "वाक-इन अर्जेन्ट केयर: वेईले नाडीको एक्स-रेबारे सोध्दा",
+            "zh": "免预约急诊：伟确认手腕能否现场拍 X 光",
+            "ko": "어전트 케어 방문: 웨이가 손목 엑스레이 가능 여부 묻기"
+          },
+          "storyPart": {
+            "en": "Scene 01",
+            "ja": "シーン 01",
+            "ne": "दृश्य 01",
+            "zh": "场景 01",
+            "ko": "장면 01"
+          },
+          "setting": {
+            "en": "Tuesday afternoon at a neighborhood Urgent Care clinic. After Wei slipped on wet steps and bruised his wrist, his friend Emma comes along to help him check in at the front desk.",
+            "ja": "火曜の午後、近所のUrgent Careクリニックにて。濡れた階段で滑って手首を痛めたウェイに、友人のエマが付き添って受付へやって来ました。",
+            "ne": "मंगलबार दिउँसो नजिकैको अर्जेन्ट केयर क्लिनिकमा। चिप्लो सिँढीमा लडेर नाडी मर्किएपछि वेईसँगै आएकी साथी एमा रिसेप्सनमा दर्ता गर्न सघाउँछिन्।",
+            "zh": "周二下午在社区 Urgent Care 诊所。伟在湿滑的台阶上滑倒摔伤了手腕，朋友艾玛陪他一起来前台挂号。",
+            "ko": "화요일 오후 동네 어전트 케어 클리닉. 젖은 계단에서 미끄러져 손목을 다친 웨이와 친구 엠마가 함께 접수처에 도착했습니다."
+          },
+          "turns": [
+            {
+              "id": "l71-c1-t1",
+              "who": "Front Desk",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Hi there! Walking in today, or did you save a spot online?",
+              "spokenText": "Hi there! Walking in today, or did you save a spot online?",
+              "highlights": [],
+              "meaning": {
+                "en": "Hi there! Walking in today, or did you save a spot online?",
+                "ja": "こんにちは！本日は直接のご来院ですか、それともネット受付ですか？",
+                "ne": "नमस्ते! आज सिधै आउनुभएको हो कि अनलाइनमा नाम टिपाउनुभएको थियो?",
+                "zh": "您好！今天是直接现场挂号，还是在网上排了号？",
+                "ko": "안녕하세요! 오늘 현장 접수로 오셨나요, 아니면 온라인으로 대기 걸어 두셨나요?"
+              }
+            },
+            {
+              "id": "l71-c1-t2",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Walking in today - do you guys do X-rays here at Urgent Care?",
+              "spokenText": "Walking in today, do you guys do X rays here at Urgent Care?",
+              "highlights": [
+                "Walking in today",
+                "do you guys do X-rays here at Urgent Care?"
+              ],
+              "meaning": {
+                "en": "Walking in today - do you guys do X-rays here at Urgent Care?",
+                "ja": "直接来ました。こちらのUrgent Careでレントゲンも撮れますか？",
+                "ne": "सिधै आएको हुँ - यहाँ अर्जेन्ट केयरमा एक्स-रे पनि गरिन्छ?",
+                "zh": "直接过来的 - 请问你们这家 Urgent Care 能拍 X 光吗？",
+                "ko": "그냥 바로 왔는데요, 여기 어전트 케어에서 엑스레이도 찍을 수 있나요?"
+              }
+            },
+            {
+              "id": "l71-c1-t3",
+              "who": "Front Desk",
+              "avatar": "alex",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yep, right down the hall! Way cheaper than the Emergency Room.",
+              "spokenText": "Yep, right down the hall! Way cheaper than the Emergency Room.",
+              "highlights": [
+                "Emergency Room"
+              ],
+              "meaning": {
+                "en": "Yep, right down the hall! Way cheaper than the Emergency Room.",
+                "ja": "はい、廊下のすぐ奥で撮れますよ！病院の救急外来（ER）よりずっと安く済みます。",
+                "ne": "गरिन्छ नि, यही हलको भित्रपट्टि! अस्पतालको इमर्जेन्सी (ER) भन्दा निकै सस्तो पर्छ।",
+                "zh": "能拍，就在走廊里面！比去医院急诊室便宜太多了。",
+                "ko": "네, 복도 안쪽에서 바로 돼요! 대학병원 응급실보다 비용도 훨씬 저렴하고요."
+              }
+            },
+            {
+              "id": "l71-c1-t4",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Huge relief! I'll scan my insurance card and grab a seat.",
+              "spokenText": "Huge relief! I'll scan my insurance card and grab a seat.",
+              "highlights": [],
+              "meaning": {
+                "en": "Huge relief! I'll scan my insurance card and grab a seat.",
+                "ja": "助かりました！保険証をスキャンして掛けて待ちますね。",
+                "ne": "ढुक्क पो भइयो! म बिमा कार्ड स्क्यान गरेर सिटमा बस्छु है।",
+                "zh": "太让人松一口气了！我扫一下保险卡就过去坐着等。",
+                "ko": "정말 다행이네요! 보험 카드 스캔하고 앉아서 기다릴게요."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "number": "03",
+      "title": {
+        "en": "Dental Visits & 15-Minute Therapy Consults",
+        "ja": "歯科の費用・麻酔確認とセラピーの15分初回相談",
+        "ne": "दाँतको जाँच, लठ्याउने सुई र १५ मिनेटको थेरापी परामर्श",
+        "zh": "看牙核实报销与麻药、15分钟心理咨询初访",
+        "ko": "치과 치료비·마취 확인과 15분 심리상담 사전 통화"
+      },
+      "shortTitle": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "lead": {
+        "en": "Check dental coverage before major work, ask for another minute of numbing in the chair, and vet therapists on intake sessions, sliding scale fees, and superbills.",
+        "ja": "歯科の保険カバーを調べ、治療中の麻酔確認を伝え、セラピーの初回面談や収入連動料金・スーパービルを確認しましょう。",
+        "ne": "दाँतको उपचारअघि बिमा कभरेज सोध्नुहोस्, लठ्याउने औषधि कुर्न भन्नुहोस् र थेरापीको इन्टेक सेसन, स्लाइडिङ स्केल र सुपरबिल बुझ्नुहोस्।",
+        "zh": "做大额牙科治疗前先查报销，看牙时及时等麻药生效，并在心理咨询通话中问清初访流程、阶梯收费与报销单。",
+        "ko": "큰 치과 치료 전 보험 보장을 확인하고, 시술 중 마취 시간을 요청하며, 심리상담 초기 면담·차등 요금·슈퍼빌을 물어보세요."
+      },
+      "accent": "teal",
+      "phraseScene": "video-call",
+      "phraseSceneCaption": {
+        "en": "Hopping on a 15-minute video intro call with a therapist to ask about session style and superbills.",
+        "ja": "セラピストとの15分オンライン事前相談で、進め方や保険還付用のスーパービルを確認する場面です。",
+        "ne": "थेरापिस्टसँग १५ मिनेटको भिडियो कलमा सेसनको शैली र सुपरबिलबारे सोधपुछ गर्दै।",
+        "zh": "与心理咨询师进行 15 分钟视频初访，了解平时咨询流程与 superbill 报销单。",
+        "ko": "상담사와 15분 화상 사전 통화를 하며 상담 진행 방식과 보험 환급용 슈퍼빌을 확인하는 장면이에요."
+      },
+      "phraseSeed": 713,
+      "blocks": [
+        {
+          "kind": "phrase-clusters",
+          "id": "l71-sit03-clusters",
+          "title": {
+            "en": "Key Phrases & Follow-Ups",
+            "ja": "使えるフレーズとつなぎ方",
+            "ne": "मुख्य वाक्य र थप कुराकानी",
+            "zh": "实用表达与追问",
+            "ko": "핵심 표현과 이어가기"
+          },
+          "clusters": [
+            {
+              "id": "l71-cl-4",
+              "situation": {
+                "en": "Booking a dental cleaning & flagging cold sensitivity",
+                "ja": "定期歯科クリーニングの予約と、冷たいものがしみる症状の伝達",
+                "ne": "दाँत सफाइ बुक गर्दा र चिसो सिल्काइ बताउँदा",
+                "zh": "预约定期洗牙并说明牙齿遇冷酸痛",
+                "ko": "치과 스케일링 예약 및 찬물 시린 증상 알리기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You say",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको कुरा",
+                "zh": "你说明",
+                "ko": "치과에서 말하기"
+              },
+              "replyRole": {
+                "en": "Clinic replies",
+                "ja": "歯科の案内",
+                "ne": "क्लिनिकको जवाफ",
+                "zh": "诊所回答",
+                "ko": "치과 안내"
+              },
+              "prompts": [
+                {
+                  "id": "l71-p-5",
+                  "en": "Hi! Booking a six-month cleaning and exam.",
+                  "spokenText": "Hi! Booking a six-month cleaning and exam.",
+                  "meaning": {
+                    "en": "Booking a dental cleaning & flagging cold sensitivity",
+                    "ja": "こんにちは！半年ごとのクリーニングと検診を予約したいです。",
+                    "ne": "नमस्ते! छ-छ महिनाको दाँत सफाइ र जाँच बुक गर्न खोजेको।",
+                    "zh": "您好！我想预约半年一次的洗牙和检查。",
+                    "ko": "안녕하세요! 6개월 정기 스케일링이랑 검진 예약하려고요."
+                  }
+                },
+                {
+                  "id": "l71-p-6",
+                  "en": "My bottom left molar has been sensitive to cold water.",
+                  "spokenText": "My bottom left molar has been sensitive to cold water.",
+                  "meaning": {
+                    "en": "Booking a dental cleaning & flagging cold sensitivity",
+                    "ja": "左下の奥歯が、冷たい水を飲むとしみるんです。",
+                    "ne": "मेरो तल्लो देब्रे बंगारा चिसो पानी खाँदा सिरिङ्ग भइरहेको छ।",
+                    "zh": "我左下方的后槽牙最近喝冷水有点酸痛敏感。",
+                    "ko": "왼쪽 아래 어금니가 찬물을 마실 때 시려요."
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l71-r-7b",
+                  "en": "Got it - we'll note that molar on your chart so the dentist checks it first.",
+                  "spokenText": "Got it, we'll note that molar on your chart so the dentist checks it first.",
+                  "meaning": {
+                    "en": "Booking a dental cleaning & flagging cold sensitivity",
+                    "ja": "承知しました。先生が一番に診られるようカルテにメモしておきますね。",
+                    "ne": "बुझेँ - डक्टरले सुरुमै हेर्नुहोस् भनेर त्यो बंगाराको कुरा कार्डमा लेखिराख्छौँ।",
+                    "zh": "明白 - 我们会记在病历上，让牙医先重点检查那颗后槽牙。",
+                    "ko": "알겠습니다. 치과의사가 먼저 확인해 볼 수 있게 차트에 해당 어금니 증상을 메모해 둘게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Mentioning tooth sensitivity when booking a cleaning lets the clinic set aside extra time for an exam.",
+                "ja": "定期クリーニングの予約時にしみる症状を伝えておくと、検診や診察の時間をあらかじめ確保してもらえます。",
+                "ne": "नियमित सफाइ बुक गर्दा नै दाँत सिल्किने कुरा बताउँदा क्लिनिकले जाँचको लागि थप समय छुट्याइदिन्छ।",
+                "zh": "预约常规洗牙时顺便说明牙齿酸痛，诊所就会提前预留检查时间。",
+                "ko": "정기 스케일링을 예약할 때 시린 증상을 미리 말하면 검진 시간을 넉넉히 잡아 줘요."
+              }
+            },
+            {
+              "id": "l71-cl-4b",
+              "situation": {
+                "en": "Checking dental insurance & cavity cost estimates",
+                "ja": "虫歯治療の保険カバーと事前見積もりを確認する",
+                "ne": "कीरा लागेको दाँतको उपचार खर्च र बिमा अनुमान सोध्दा",
+                "zh": "提前核实补牙费用估算与牙科保险报销",
+                "ko": "충치 치료비 예상 견적과 치과 보험 적용 확인하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "비용 문의하기"
+              },
+              "replyRole": {
+                "en": "Clinic replies",
+                "ja": "歯科の案内",
+                "ne": "क्लिनिकको जवाफ",
+                "zh": "诊所回答",
+                "ko": "치과 안내"
+              },
+              "prompts": [
+                {
+                  "id": "l71-p-7",
+                  "en": "If it's a cavity, could you check how much my dental insurance covers?",
+                  "spokenText": "If it's a cavity, could you check how much my dental insurance covers?",
+                  "meaning": {
+                    "en": "Checking dental insurance & cavity cost estimates",
+                    "ja": "もし虫歯だった場合、歯科保険でいくらカバーされるか調べてもらえますか？",
+                    "ne": "यदि दाँतमा कीरा लागेको रहेछ भने मेरो डेन्टल बिमाले कति बेहोर्छ हेरिदिन मिल्छ?",
+                    "zh": "如果真是蛀牙，能帮我先查一下牙科保险能报销多少吗？",
+                    "ko": "만약 충치라면 치과 보험에서 얼마나 보장되는지 먼저 확인해 주실 수 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l71-r-7",
+                  "en": "Sure! We'll take quick dental X-rays and send a cost estimate first.",
+                  "spokenText": "Sure! We'll take quick dental X rays and send a cost estimate first.",
+                  "meaning": {
+                    "en": "Checking dental insurance & cavity cost estimates",
+                    "ja": "もちろんです！先に歯科用レントゲンを撮って見積もりをお出ししますね。",
+                    "ne": "हुन्छ! हामी पहिले छिट्टै दाँतको एक्स-रे गरेर खर्चको अनुमान पठाउँछौँ।",
+                    "zh": "好的！我们先拍个牙科 X 光片，然后提前给您出费用预算。",
+                    "ko": "네! 먼저 치과 엑스레이를 찍고 예상 비용 내역서부터 보내 드릴게요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Dental plans cap yearly payouts, so always ask for an estimate before scheduling fillings or crowns.",
+                "ja": "歯科保険には年間上限額があるため、詰め物や被せ物の治療前に必ず見積もりを頼みましょう。",
+                "ne": "डेन्टल बिमामा वार्षिक सीमा हुने भएकाले फिलिङ वा क्राउन अघि अनुमानित खर्च सोध्नु बुद्धिमानी हुन्छ।",
+                "zh": "牙科保险有年度赔付上限，安排补牙或牙冠前一定要先要预算单。",
+                "ko": "치과 보험은 연간 한도가 정해져 있으니 충치 치료나 크라운 전에 예상 견적을 꼭 먼저 받아 보세요."
+              }
+            },
+            {
+              "id": "l71-cl-5",
+              "situation": {
+                "en": "Pausing mid-procedure in the dental chair",
+                "ja": "治療の途中で麻酔がまだ効ききっていないと伝える",
+                "ne": "उपचारको बीचमै लठ्याउने औषधि कुर्न अनुरोध गर्दा",
+                "zh": "看牙中途及时示意疼痛并等待麻药生效",
+                "ko": "치과 시술 중 통증이 느껴져 잠깐 멈춰 달라고 하기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You raise a hand & say",
+                "ja": "あなたの合図",
+                "ne": "तपाईंको संकेत",
+                "zh": "你举手示意",
+                "ko": "손을 들고 말하기"
+              },
+              "replyRole": {
+                "en": "Dentist replies",
+                "ja": "歯科医の対応",
+                "ne": "डक्टरको जवाफ",
+                "zh": "牙医回应",
+                "ko": "치과의사 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l71-p-8",
+                  "en": "Sorry, I'm still feeling that a bit - could we give the numbing another minute?",
+                  "spokenText": "Sorry, I'm still feeling that a bit, could we give the numbing another minute?",
+                  "meaning": {
+                    "en": "Pausing mid-procedure in the dental chair",
+                    "ja": "すみません、まだ少し響く感じがするので、あと1分だけ麻酔が効くのを待ってもらえますか？",
+                    "ne": "माफ गर्नुस्, अझै अलि दुखेजस्तो भइरहेको छ - लठ्याउने औषधिले काम गर्न अर्को एक मिनेट मिल्छ?",
+                    "zh": "不好意思，还是有点感觉 - 能再等一分钟让麻药更起效一点吗？",
+                    "ko": "죄송한데 아직 조금 느껴져서요. 마취가 더 돌게 1분만 더 기다렸다 할 수 있을까요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l71-r-8",
+                  "en": "Of course! Raise your left hand anytime if you need more numbing.",
+                  "spokenText": "Of course! Raise your left hand anytime if you need more numbing.",
+                  "meaning": {
+                    "en": "Pausing mid-procedure in the dental chair",
+                    "ja": "もちろんです！麻酔を足してほしいときはいつでも左手を挙げてくださいね。",
+                    "ne": "भइहाल्छ नि! अझै लठ्याउने औषधि चाहिए जुनसुकै बेला देब्रे हात उठाउनुहोला।",
+                    "zh": "当然没问题！如果需要再补麻药，随时举左手就好。",
+                    "ko": "물론이죠! 마취가 더 필요하시면 언제든 왼손을 들어 주세요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "Dentists expect and appreciate immediate feedback if local numbing hasn't fully kicked in.",
+                "ja": "麻酔の効きが不十分なときは我慢せずすぐ伝えるほうが、歯科医にとっても安心で安全です。",
+                "ne": "लठ्याउने सुईले पूरा काम नगरेको भए तुरुन्त भन्नु नै डक्टरका लागि पनि सहज हुन्छ।",
+                "zh": "如果局部麻药还没完全起效，牙医非常希望你立刻说出来。",
+                "ko": "부분 마취가 덜 돌았을 땐 참지 말고 바로 말씀드리는 게 치과의사에게도 훨씬 좋아요."
+              }
+            },
+            {
+              "id": "l71-cl-6",
+              "situation": {
+                "en": "Booking a 15-minute therapy intro call & checking intake sessions",
+                "ja": "15分の無料事前相談を頼み、通常セッションや初回面談について聞く",
+                "ne": "१५ मिनेटको थेरापी कल माग्दा र इन्टेक सेसनबारे सोध्दा",
+                "zh": "预约15分钟初访通话并了解正式初访面谈流程",
+                "ko": "15분 심리상담 사전 통화 요청 및 초기 면담 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "상담사에게 묻기"
+              },
+              "replyRole": {
+                "en": "Therapist replies",
+                "ja": "セラピストの答え",
+                "ne": "थेरापिस्टको जवाफ",
+                "zh": "咨询师回应",
+                "ko": "상담사 답변"
+              },
+              "prompts": [
+                {
+                  "id": "l71-p-9",
+                  "en": "Do you offer a 15-minute intro call to check fit?",
+                  "spokenText": "Do you offer a fifteen-minute intro call to check fit?",
+                  "tag": {
+                    "en": "Free consult",
+                    "ja": "無料相談",
+                    "ne": "नि:शुल्क कल",
+                    "zh": "免费初访",
+                    "ko": "무료 사전 통화"
+                  },
+                  "meaning": {
+                    "en": "Booking a 15-minute therapy intro call & checking intake sessions",
+                    "ja": "相性が合うか確認できる15分ほどの初回通話はありますか？",
+                    "ne": "हामीबीच कुरा मिल्छ कि भनी हेर्न १५ मिनेटको परिचयात्मक कल हुन्छ?",
+                    "zh": "请问您提供15分钟的初访通话，看看我们是否合适吗？",
+                    "ko": "서로 잘 맞는지 알아보는 15분 사전 통화가 가능할까요?"
+                  }
+                },
+                {
+                  "id": "l71-p-10",
+                  "en": "What does a typical session with you look like?",
+                  "spokenText": "What does a typical session with you look like?",
+                  "tag": {
+                    "en": "Session style",
+                    "ja": "進め方",
+                    "ne": "सेसन शैली",
+                    "zh": "咨询方式",
+                    "ko": "진행 방식"
+                  },
+                  "meaning": {
+                    "en": "Booking a 15-minute therapy intro call & checking intake sessions",
+                    "ja": "普段のセッションはどのような流れで進みますか？",
+                    "ne": "तपाईंसँगको सामान्य सेसन कस्तो किसिमले चल्छ?",
+                    "zh": "请问平时跟您做咨询大概是什么流程？",
+                    "ko": "보통 상담 세션은 어떤 식으로 진행되나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l71-r-9",
+                  "en": "Very collaborative - weekly check-ins plus practical tools for work stress.",
+                  "spokenText": "Very collaborative, weekly check-ins plus practical tools for work stress.",
+                  "meaning": {
+                    "en": "Booking a 15-minute therapy intro call & checking intake sessions",
+                    "ja": "対話重視で、毎週の振り返りと仕事のストレス対策を一緒に整理していきます。",
+                    "ne": "आपसी सल्लाहमा चल्छ - हप्ताको अपडेट र कामको तनाव घटाउने व्यावहारिक उपायहरू सिक्छौँ।",
+                    "zh": "非常注重互动，每周梳理近况并搭配应对工作压力的实用方法。",
+                    "ko": "함께 대화하며 주간 점검도 하고 직장 스트레스를 다루는 실질적인 방법을 연습해요."
+                  }
+                },
+                {
+                  "id": "l71-r-10",
+                  "en": "In our intake session, we go over your goals and go at your pace.",
+                  "spokenText": "In our intake session, we go over your goals and go at your pace.",
+                  "meaning": {
+                    "en": "Booking a 15-minute therapy intro call & checking intake sessions",
+                    "ja": "初回面談（intake session）では、あなたのペースに合わせて相談目標を整理します。",
+                    "ne": "हाम्रो पहिलो इन्टेक सेसनमा तपाईंको लक्ष्य र सहज गतिअनुसार अघि बढ्छौँ।",
+                    "zh": "在第一次初访评估里，我们会按您的节奏慢慢梳理咨询目标。",
+                    "ko": "초기 면담 세션에서는 원하시는 목표를 살펴보고 편한 속도에 맞춰 진행해요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "You never have to share everything on day one - you can always pass on heavy topics until you feel ready.",
+                "ja": "初回からすべてを話す必要はなく、重い話題は準備ができるまでパスしても大丈夫です。",
+                "ne": "पहिलो दिनमै सबै कुरा खोल्नुपर्छ भन्ने छैन - तयार नहुन्जेल कुनै विषय पछि सार्न मिल्छ।",
+                "zh": "第一次沟通不必全盘托出，沉重的话题随时可以先跳过。",
+                "ko": "첫날부터 모든 이야기를 다 꺼낼 필요 없이 준비될 때까지 무거운 주제는 넘어가도 괜찮아요."
+              }
+            },
+            {
+              "id": "l71-cl-7",
+              "situation": {
+                "en": "Checking insurance superbills & sliding scale rates",
+                "ja": "保険適用・スーパービル（還付明細）・収入連動料金を確認する",
+                "ne": "सुपरबिल र स्लाइडिङ स्केल शुल्कबारे सोध्दा",
+                "zh": "询问保险网络、报销单（superbill）和浮动收费（sliding scale）",
+                "ko": "보험 적용, 슈퍼빌 발급 · 소득 연동 요금 묻기"
+              },
+              "promptSpeaker": "you",
+              "promptRole": {
+                "en": "You ask",
+                "ja": "あなたの質問",
+                "ne": "तपाईंको प्रश्न",
+                "zh": "你询问",
+                "ko": "비용 · 환급 문의"
+              },
+              "replyRole": {
+                "en": "Therapist replies",
+                "ja": "セラピストの返事",
+                "ne": "थेरापिस्टको जवाफ",
+                "zh": "咨询师回答",
+                "ko": "상담사 대답"
+              },
+              "prompts": [
+                {
+                  "id": "l71-p-11",
+                  "en": "Are you in-network, or do you provide a superbill?",
+                  "spokenText": "Are you in-network, or do you provide a superbill?",
+                  "meaning": {
+                    "en": "Checking insurance superbills & sliding scale rates",
+                    "ja": "保険のネットワーク内ですか、それともスーパービルを出していただけますか？",
+                    "ne": "तपाईं इन-नेटवर्कमा हुनुहुन्छ कि सुपरबिल दिनुहुन्छ?",
+                    "zh": "请问您在保险网络内，还是提供 superbill 报销单？",
+                    "ko": "인네트워크 소속이신가요, 아니면 슈퍼빌을 발급해 주시나요?"
+                  }
+                },
+                {
+                  "id": "l71-p-12",
+                  "en": "Do you have any sliding scale spots open right now?",
+                  "spokenText": "Do you have any sliding scale spots open right now?",
+                  "meaning": {
+                    "en": "Checking insurance superbills & sliding scale rates",
+                    "ja": "現在、収入連動料金（sliding scale）の枠に空きはありますか？",
+                    "ne": "अहिले स्लाइडिङ स्केल शुल्कमा कुनै खाली ठाउँ छ कि?",
+                    "zh": "请问您现在还有按收入调节的阶梯收费名额吗？",
+                    "ko": "지금 소득 연동 차등 요금(슬라이딩 스케일) 자리가 남아 있나요?"
+                  }
+                }
+              ],
+              "replies": [
+                {
+                  "id": "l71-r-11",
+                  "en": "I send a monthly superbill, and I also have two sliding scale slots open.",
+                  "spokenText": "I send a monthly superbill, and I also have two sliding scale slots open.",
+                  "meaning": {
+                    "en": "Checking insurance superbills & sliding scale rates",
+                    "ja": "毎月スーパービルをお送りしていますし、収入連動料金の枠も2つ空いていますよ。",
+                    "ne": "म हरेक महिना सुपरबिल पठाउँछु, र स्लाइडिङ स्केलका दुईवटा सिट पनि खाली छन्।",
+                    "zh": "我每月会提供报销单，另外目前还有两个阶梯收费名额。",
+                    "ko": "매달 슈퍼빌을 보내 드리고, 슬라이딩 스케일 자리도 두 개 비어 있어요."
+                  }
+                }
+              ],
+              "tip": {
+                "en": "If a therapist isn't in-network, ask about both monthly superbills (for partial insurance payback) and sliding scale openings.",
+                "ja": "保険適用外でも、スーパービルでの還付や収入連動料金（sliding scale）を使えることが多いです。",
+                "ne": "इन-नेटवर्क नभए पनि सुपरबिल वा स्लाइडिङ स्केलबारे सोध्दा खर्च निकै कम पर्न सक्छ।",
+                "zh": "即便不在医保网络内，也记得问问能否开 superbill 报销或申请阶梯收费。",
+                "ko": "인네트워크가 아니더라도 슈퍼빌 환급이나 슬라이딩 스케일 자리가 있는지 꼭 물어보세요."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "conversation",
+          "id": "l71-conv-2",
+          "mode": "spoken",
+          "title": {
+            "en": "Later That Week: Wei's 15-Minute Therapy Intro Call",
+            "ja": "同じ週の後半：ウェイの15分セラピー初回相談",
+            "ne": "त्यही हप्ताको पछि: वेईको १५ मिनेटको थेरापी परिचयात्मक कल",
+            "zh": "同一周晚些时候：伟的 15 分钟心理咨询初访通话",
+            "ko": "그 주 후반: 웨이의 15분 심리상담 사전 화상 통화"
+          },
+          "storyPart": {
+            "en": "Scene 02",
+            "ja": "シーン 02",
+            "ne": "दृश्य 02",
+            "zh": "场景 02",
+            "ko": "장면 02"
+          },
+          "setting": {
+            "en": "Friday afternoon from Wei's apartment once his wrist is resting comfortably in a brace. Taking a recommendation from Emma, he hops on a 15-minute video intro call with a therapist to ask about session style and superbills.",
+            "ja": "金曜の午後、手首をサポーターで固定して落ち着いたウェイの部屋にて。エマから紹介されたセラピストとの15分ビデオ相談で、進め方やスーパービルを確認します。",
+            "ne": "शुक्रबार दिउँसो नाडीमा सामान्य ब्रेस लगाएर आराम गरिरहेका वेईको कोठाबाट। एमाको सल्लाहमा उनले थेरापिस्टसँग १५ मिनेटको भिडियो कल गरी सेसन र सुपरबिलबारे बुझ्छन्।",
+            "zh": "周五下午在伟的公寓里，他的手腕戴上护具后已无大碍。他按艾玛的推荐与心理咨询师进行 15 分钟视频初访，了解咨询方式和报销明细单。",
+            "ko": "금요일 오후, 손목에 보호대를 차고 한숨 돌린 웨이의 집. 엠마의 추천을 받아 상담사와 15분 화상 사전 통화를 하며 진행 방식과 슈퍼빌을 물어봅니다."
+          },
+          "turns": [
+            {
+              "id": "l71-c2-t1",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Thanks for chatting! What does a typical session with you look like?",
+              "spokenText": "Thanks for chatting! What does a typical session with you look like?",
+              "highlights": [
+                "What does a typical session with you look like?"
+              ],
+              "meaning": {
+                "en": "Thanks for chatting! What does a typical session with you look like?",
+                "ja": "お時間ありがとうございます！普段のセッションはどんな流れで進みますか？",
+                "ne": "कुराकानीको लागि धन्यवाद! तपाईंसँगको सामान्य सेसन कस्तो किसिमले चल्छ?",
+                "zh": "谢谢抽空沟通！请问平时跟您做咨询大概是什么流程？",
+                "ko": "시간 내주셔서 감사해요! 보통 상담 세션은 어떤 식으로 진행되나요?"
+              }
+            },
+            {
+              "id": "l71-c2-t2",
+              "who": "Therapist",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Super collaborative - weekly check-ins plus practical tools for work stress.",
+              "spokenText": "Super collaborative, weekly check-ins plus practical tools for work stress.",
+              "highlights": [],
+              "meaning": {
+                "en": "Super collaborative - weekly check-ins plus practical tools for work stress.",
+                "ja": "対話重視で、毎週の振り返りと仕事のストレス対策を一緒に整理していきます。",
+                "ne": "आपसी सल्लाहमा चल्छ - हप्ताको अपडेट र कामको तनाव घटाउने व्यावहारिक उपायहरू सिक्छौँ।",
+                "zh": "非常注重互动，每周梳理近况并搭配应对工作压力的实用方法。",
+                "ko": "함께 대화하며 주간 점검도 하고 직장 스트레스를 다루는 실질적인 방법을 연습해요."
+              }
+            },
+            {
+              "id": "l71-c2-t3",
+              "who": "Wei",
+              "avatar": "sam",
+              "side": "right",
+              "speakerIndex": 1,
+              "en": "Love that. Are you in-network, or do you provide a superbill?",
+              "spokenText": "Love that. Are you in-network, or do you provide a superbill?",
+              "highlights": [
+                "superbill"
+              ],
+              "meaning": {
+                "en": "Love that. Are you in-network, or do you provide a superbill?",
+                "ja": "すごくいいですね。保険のネットワーク内ですか、それともスーパービルを出していただけますか？",
+                "ne": "मन पर्‍यो। तपाईं इन-नेटवर्कमा हुनुहुन्छ कि सुपरबिल दिनुहुन्छ?",
+                "zh": "太适合我了。请问您在保险网络内，还是提供 superbill 报销单？",
+                "ko": "정말 좋네요. 인네트워크 소속이신가요, 아니면 슈퍼빌을 발급해 주시나요?"
+              }
+            },
+            {
+              "id": "l71-c2-t4",
+              "who": "Therapist",
+              "avatar": "sara",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "I send a monthly superbill that takes thirty seconds to upload!",
+              "spokenText": "I send a monthly superbill that takes thirty seconds to upload!",
+              "highlights": [
+                "superbill"
+              ],
+              "meaning": {
+                "en": "I send a monthly superbill that takes thirty seconds to upload!",
+                "ja": "毎月スーパービルをお送りしていて、30秒で保険アプリに提出できますよ！",
+                "ne": "म हरेक महिना सुपरबिल पठाउँछु, जुन ३० सेकेन्डमै बिमा एपमा अपलोड हुन्छ!",
+                "zh": "我每月都会发 superbill，您花三十秒传到保险应用就能报销！",
+                "ko": "매달 슈퍼빌을 보내 드리는데 보험사 앱에 올리는 데 30초면 충분해요!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "practicePhrases": [
+    {
+      "id": "l71-vc-1",
+      "en": "Let's go to Urgent Care instead of the ER.",
+      "spokenText": "Let's go to Urgent Care instead of the ER.",
+      "practiceKind": "vocab",
+      "vocabWord": "Urgent Care vs. ER",
+      "vocabWordSpoken": "Urgent Care versus E R",
+      "vocabShortGloss": {
+        "ja": "準救急 vs 救急室",
+        "ne": "अर्जेन्ट केयर / ER",
+        "zh": "急诊诊所 vs 急诊室",
+        "ko": "어전트 케어 vs 응급실"
+      },
+      "vocabMeaningEn": "walk-in clinic for everyday sprains, X-rays, and infections vs. 24/7 hospital Emergency Room for severe trauma",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "Urgent Care",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Care, Dental & Therapy",
+        "ja": "受診先・歯科・相談単語",
+        "ne": "उपचार, दाँत र थेरापी",
+        "zh": "急诊·牙科·咨询词",
+        "ko": "진료·치과·상담 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: Urgent Care vs. ER",
+        "ja": "重要単語：Urgent Care vs. ER",
+        "ne": "मुख्य शब्द: Urgent Care vs. ER",
+        "zh": "核心词汇：Urgent Care vs. ER",
+        "ko": "핵심 단어: Urgent Care vs. ER"
+      },
+      "meaning": {
+        "en": "walk-in clinic for everyday sprains, X-rays, and infections vs. 24/7 hospital Emergency Room for severe trauma",
+        "ja": "軽いケガや急病向けの予約不要クリニック（Urgent Care） ／ 命に関わる重症向けの24時間病院救急外来（ER）",
+        "ne": "सामान्य मर्काइ र एक्स-रेको वाक-इन क्लिनिक / गम्भीर अवस्थाको २४ सै घण्टा चल्ने अस्पतालको इमर्जेन्सी कक्ष",
+        "zh": "处理扭伤、X光和日常急病的免预约诊所（Urgent Care） / 救治危重急症的医院24小时急诊室（ER）",
+        "ko": "염좌·엑스레이 등 당일 진료 클리닉(Urgent Care) / 생명 위급 상황용 병원 24시간 응급실(ER)"
+      },
+      "scene": "doctor-clinic",
+      "seed": 71,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-vp-2",
+      "en": "Go straight to the hospital for a real emergency.",
+      "spokenText": "Go straight to the hospital for a real emergency.",
+      "practiceKind": "vocab",
+      "vocabWord": "emergency",
+      "vocabWordSpoken": "emergency",
+      "vocabShortGloss": {
+        "ja": "緊急事態",
+        "ne": "आपत्कालीन अवस्था",
+        "zh": "紧急危重情况",
+        "ko": "응급 상황"
+      },
+      "vocabMeaningEn": "a sudden, severe, or life-threatening crisis (chest pain, heavy bleeding, trouble breathing) needing the ER or 911",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "emergency",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Care, Dental & Therapy",
+        "ja": "受診先・歯科・相談単語",
+        "ne": "उपचार, दाँत र थेरापी",
+        "zh": "急诊·牙科·咨询词",
+        "ko": "진료·치과·상담 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: emergency",
+        "ja": "重要単語：emergency",
+        "ne": "मुख्य शब्द: emergency",
+        "zh": "核心词汇：emergency",
+        "ko": "핵심 단어: emergency"
+      },
+      "meaning": {
+        "en": "a sudden, severe, or life-threatening crisis (chest pain, heavy bleeding, trouble breathing) needing the ER or 911",
+        "ja": "胸の痛み・呼吸困難・大量出血など、すぐ病院ERや911が必要な命に関わる緊急事態",
+        "ne": "छाती दुख्ने, सास रोकिने वा धेरै रगत बग्ने जस्तो तुरुन्त ER वा ९११ चाहिने गम्भीर अवस्था",
+        "zh": "胸闷、呼吸困难、大出血等必须立刻去急诊室或拨打 911 的危急情况",
+        "ko": "가슴 통증, 호흡 곤란, 심한 출혈 등 즉시 응급실이나 911이 필요한 위급 상황"
+      },
+      "scene": "doctor-clinic",
+      "seed": 72,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-vp-3",
+      "en": "This walk-in clinic sees patients without an appointment.",
+      "spokenText": "This walk-in clinic sees patients without an appointment.",
+      "practiceKind": "vocab",
+      "vocabWord": "walk-in clinic",
+      "vocabWordSpoken": "walk in clinic",
+      "vocabShortGloss": {
+        "ja": "予約不要医院",
+        "ne": "बिनाबुकिङ क्लिनिक",
+        "zh": "免预约诊所",
+        "ko": "예약 없는 클리닉"
+      },
+      "vocabMeaningEn": "a clinic where you can show up without an appointment and be seen in order",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "walk-in clinic",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Care, Dental & Therapy",
+        "ja": "受診先・歯科・相談単語",
+        "ne": "उपचार, दाँत र थेरापी",
+        "zh": "急诊·牙科·咨询词",
+        "ko": "진료·치과·상담 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: walk-in clinic",
+        "ja": "重要単語：walk-in clinic",
+        "ne": "मुख्य शब्द: walk-in clinic",
+        "zh": "核心词汇：walk-in clinic",
+        "ko": "핵심 단어: walk-in clinic"
+      },
+      "meaning": {
+        "en": "a clinic where you can show up without an appointment and be seen in order",
+        "ja": "事前予約なしでそのまま受診できるクリニック",
+        "ne": "पहिले अपोइन्टमेन्ट नलिई सिधै गएर जँचाउन मिल्ने क्लिनिक",
+        "zh": "不用提前预约、直接到现场挂号排队的诊所",
+        "ko": "사전 예약 없이 바로 방문해 접수하고 진료받는 클리닉"
+      },
+      "scene": "doctor-clinic",
+      "seed": 73,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-vp-4",
+      "en": "The triage nurse will check your symptoms right away.",
+      "spokenText": "The triage nurse will check your symptoms right away.",
+      "practiceKind": "vocab",
+      "vocabWord": "triage",
+      "vocabWordSpoken": "triage",
+      "vocabShortGloss": {
+        "ja": "トリアージ(優先度判定)",
+        "ne": "प्राथमिकता जाँच (ट्राइएज)",
+        "zh": "分诊(按轻重排序)",
+        "ko": "트리아지(중증도 분류)"
+      },
+      "vocabMeaningEn": "quick initial screening by a nurse to decide who needs urgent care first",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "triage",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Care, Dental & Therapy",
+        "ja": "受診先・歯科・相談単語",
+        "ne": "उपचार, दाँत र थेरापी",
+        "zh": "急诊·牙科·咨询词",
+        "ko": "진료·치과·상담 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: triage",
+        "ja": "重要単語：triage",
+        "ne": "मुख्य शब्द: triage",
+        "zh": "核心词汇：triage",
+        "ko": "핵심 단어: triage"
+      },
+      "meaning": {
+        "en": "quick initial screening by a nurse to decide who needs urgent care first",
+        "ja": "看護師が症状の緊急度を素早く確認し、診察の優先順位を決めること",
+        "ne": "कसको अवस्था कति गम्भीर छ भनी नर्सले सुरुमै प्राथमिकता छुट्याउने प्रक्रिया",
+        "zh": "护士在候诊前快速评估病情轻重、决定就诊先后顺序的分诊流程",
+        "ko": "간호사가 증상의 위급도를 빠르게 확인해 진료 우선순위를 정하는 절차"
+      },
+      "scene": "doctor-clinic",
+      "seed": 74,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-vc-3",
+      "en": "I'm booking my six-month dental cleaning.",
+      "spokenText": "I'm booking my six-month dental cleaning.",
+      "practiceKind": "vocab",
+      "vocabWord": "cleaning",
+      "vocabWordSpoken": "cleaning",
+      "vocabShortGloss": {
+        "ja": "歯石除去・クリーニング",
+        "ne": "दाँत सफाइ",
+        "zh": "洗牙",
+        "ko": "스케일링(치아 세정)"
+      },
+      "vocabMeaningEn": "routine six-month dental visit to remove plaque and polish your teeth",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "cleaning",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Care, Dental & Therapy",
+        "ja": "受診先・歯科・相談単語",
+        "ne": "उपचार, दाँत र थेरापी",
+        "zh": "急诊·牙科·咨询词",
+        "ko": "진료·치과·상담 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: cleaning",
+        "ja": "重要単語：cleaning",
+        "ne": "मुख्य शब्द: cleaning",
+        "zh": "核心词汇：cleaning",
+        "ko": "핵심 단어: cleaning"
+      },
+      "meaning": {
+        "en": "routine six-month dental visit to remove plaque and polish your teeth",
+        "ja": "歯石や歯垢を落とす半年ごとの定期歯科クリーニング",
+        "ne": "छ-छ महिनामा दाँतको फोहोर सफा गर्ने नियमित जाँच",
+        "zh": "每半年一次的常规洗牙洁治",
+        "ko": "치석과 플라그를 제거하는 6개월 정기 치과 스케일링"
+      },
+      "scene": "doctor-clinic",
+      "seed": 75,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-vp-6",
+      "en": "Good news: you don't have a single cavity today.",
+      "spokenText": "Good news: you don't have a single cavity today.",
+      "practiceKind": "vocab",
+      "vocabWord": "cavity",
+      "vocabWordSpoken": "cavity",
+      "vocabShortGloss": {
+        "ja": "虫歯",
+        "ne": "दाँतको कीरा (प्वाल)",
+        "zh": "蛀牙",
+        "ko": "충치"
+      },
+      "vocabMeaningEn": "a decayed spot or small hole in a tooth that usually needs a filling",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "cavity",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Care, Dental & Therapy",
+        "ja": "受診先・歯科・相談単語",
+        "ne": "उपचार, दाँत र थेरापी",
+        "zh": "急诊·牙科·咨询词",
+        "ko": "진료·치과·상담 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: cavity",
+        "ja": "重要単語：cavity",
+        "ne": "मुख्य शब्द: cavity",
+        "zh": "核心词汇：cavity",
+        "ko": "핵심 단어: cavity"
+      },
+      "meaning": {
+        "en": "a decayed spot or small hole in a tooth that usually needs a filling",
+        "ja": "詰め物などの治療が必要になる虫歯の穴",
+        "ne": "दाँतमा कीरा लागेर बनेको सानो प्वाल",
+        "zh": "需要补牙的蛀牙龋洞",
+        "ko": "때우기 등 치료가 필요한 치아의 충치 부위"
+      },
+      "scene": "doctor-clinic",
+      "seed": 76,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-vp-7",
+      "en": "They took a quick X-ray of my wrist.",
+      "spokenText": "They took a quick X-ray of my wrist.",
+      "practiceKind": "vocab",
+      "vocabWord": "X-ray",
+      "vocabWordSpoken": "X ray",
+      "vocabShortGloss": {
+        "ja": "レントゲン",
+        "ne": "एक्स-रे",
+        "zh": "X光拍片",
+        "ko": "엑스레이"
+      },
+      "vocabMeaningEn": "quick medical or dental scan that shows bones, joints, or tooth roots",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "X-ray",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Care, Dental & Therapy",
+        "ja": "受診先・歯科・相談単語",
+        "ne": "उपचार, दाँत र थेरापी",
+        "zh": "急诊·牙科·咨询词",
+        "ko": "진료·치과·상담 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: X-ray",
+        "ja": "重要単語：X-ray",
+        "ne": "मुख्य शब्द: X-ray",
+        "zh": "核心词汇：X-ray",
+        "ko": "핵심 단어: X-ray"
+      },
+      "meaning": {
+        "en": "quick medical or dental scan that shows bones, joints, or tooth roots",
+        "ja": "骨や関節・歯の根元を映し出すレントゲン撮影",
+        "ne": "हड्डी, जोर्नी वा दाँतको भित्रको अवस्था हेर्ने एक्स-रे फोटो",
+        "zh": "查看骨骼、关节或牙根内部情况的 X 光拍片",
+        "ko": "뼈, 관절, 치아 뿌리 상태를 확인하는 엑스레이 촬영"
+      },
+      "scene": "doctor-clinic",
+      "seed": 77,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-vc-4",
+      "en": "Give the numbing two more minutes to kick in.",
+      "spokenText": "Give the numbing two more minutes to kick in.",
+      "practiceKind": "vocab",
+      "vocabWord": "numbing",
+      "vocabWordSpoken": "numbing",
+      "vocabShortGloss": {
+        "ja": "局所麻酔",
+        "ne": "लठ्याउने औषधि",
+        "zh": "局部麻药",
+        "ko": "부분 마취"
+      },
+      "vocabMeaningEn": "local dental anesthetic gel or injection that blocks pain in part of your mouth",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "numbing",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Care, Dental & Therapy",
+        "ja": "受診先・歯科・相談単語",
+        "ne": "उपचार, दाँत र थेरापी",
+        "zh": "急诊·牙科·咨询词",
+        "ko": "진료·치과·상담 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: numbing",
+        "ja": "重要単語：numbing",
+        "ne": "मुख्य शब्द: numbing",
+        "zh": "核心词汇：numbing",
+        "ko": "핵심 단어: numbing"
+      },
+      "meaning": {
+        "en": "local dental anesthetic gel or injection that blocks pain in part of your mouth",
+        "ja": "口の一部の痛みを一時的に消す歯科の局所麻酔",
+        "ne": "मुखको भाग नदुखोस् भनेर लगाइने लठ्याउने सुई वा जेल",
+        "zh": "让口腔局部暂时失去痛觉的牙科麻药",
+        "ko": "입안 특정 부위의 통증을 막아 주는 치과 부분 마취"
+      },
+      "scene": "doctor-clinic",
+      "seed": 78,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-vp-9",
+      "en": "The first therapy appointment is an intake session.",
+      "spokenText": "The first therapy appointment is an intake session.",
+      "practiceKind": "vocab",
+      "vocabWord": "intake session",
+      "vocabWordSpoken": "intake session",
+      "vocabShortGloss": {
+        "ja": "初回セッション",
+        "ne": "पहिलो परिचय सेसन",
+        "zh": "初访评估会谈",
+        "ko": "초기 면담 세션"
+      },
+      "vocabMeaningEn": "your first therapy appointment covering background, goals, and comfort level",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "intake session",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Care, Dental & Therapy",
+        "ja": "受診先・歯科・相談単語",
+        "ne": "उपचार, दाँत र थेरापी",
+        "zh": "急诊·牙科·咨询词",
+        "ko": "진료·치과·상담 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: intake session",
+        "ja": "重要単語：intake session",
+        "ne": "मुख्य शब्द: intake session",
+        "zh": "核心词汇：intake session",
+        "ko": "핵심 단어: intake session"
+      },
+      "meaning": {
+        "en": "your first therapy appointment covering background, goals, and comfort level",
+        "ja": "これまでの背景や相談の目的・ペースをすり合わせるセラピー初回面談",
+        "ne": "पृष्ठभूमि, लक्ष्य र सहजताबारे कुरा हुने थेरापीको पहिलो सेसन",
+        "zh": "心理咨询的第一次正式面谈，主要了解背景情况与咨询目标",
+        "ko": "배경과 상담 목표, 속도를 함께 맞추는 심리상담 첫 회기"
+      },
+      "scene": "doctor-clinic",
+      "seed": 79,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-vp-10",
+      "en": "Do you offer a sliding scale based on income?",
+      "spokenText": "Do you offer a sliding scale based on income?",
+      "practiceKind": "vocab",
+      "vocabWord": "sliding scale",
+      "vocabWordSpoken": "sliding scale",
+      "vocabShortGloss": {
+        "ja": "収入連動料金",
+        "ne": "आम्दानीअनुसार शुल्क",
+        "zh": "浮动阶梯收费",
+        "ko": "소득 연동 차등 요금"
+      },
+      "vocabMeaningEn": "reduced therapy fee adjusted based on your income or ability to pay",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "sliding scale",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Care, Dental & Therapy",
+        "ja": "受診先・歯科・相談単語",
+        "ne": "उपचार, दाँत र थेरापी",
+        "zh": "急诊·牙科·咨询词",
+        "ko": "진료·치과·상담 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: sliding scale",
+        "ja": "重要単語：sliding scale",
+        "ne": "मुख्य शब्द: sliding scale",
+        "zh": "核心词汇：sliding scale",
+        "ko": "핵심 단어: sliding scale"
+      },
+      "meaning": {
+        "en": "reduced therapy fee adjusted based on your income or ability to pay",
+        "ja": "収入や支払い能力に応じて柔軟に割り引かれるセラピー料金制度",
+        "ne": "तपाईंको आम्दानीअनुसार घटाइने थेरापीको लचिलो शुल्क दर",
+        "zh": "根据个人收入或支付能力灵活减免的阶梯咨询费",
+        "ko": "소득이나 지불 여력에 맞춰 상담료를 낮춰 주는 차등 요금제"
+      },
+      "scene": "doctor-clinic",
+      "seed": 80,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-vc-5",
+      "en": "My therapist sends a monthly superbill.",
+      "spokenText": "My therapist sends a monthly superbill.",
+      "practiceKind": "vocab",
+      "vocabWord": "superbill",
+      "vocabWordSpoken": "superbill",
+      "vocabShortGloss": {
+        "ja": "保険還付用明細",
+        "ne": "बिमा दाबी बिल",
+        "zh": "报销明细单",
+        "ko": "환급용 상세 영수증"
+      },
+      "vocabMeaningEn": "itemized therapy receipt you upload to insurance for partial out-of-network payback",
+      "vocabTopicSlug": "body-health",
+      "exampleUnderline": "superbill",
+      "sectionNumber": "01",
+      "sectionLabel": {
+        "en": "Care, Dental & Therapy",
+        "ja": "受診先・歯科・相談単語",
+        "ne": "उपचार, दाँत र थेरापी",
+        "zh": "急诊·牙科·咨询词",
+        "ko": "진료·치과·상담 단어"
+      },
+      "contextCue": {
+        "en": "Menu & Key Word: superbill",
+        "ja": "重要単語：superbill",
+        "ne": "मुख्य शब्द: superbill",
+        "zh": "核心词汇：superbill",
+        "ko": "핵심 단어: superbill"
+      },
+      "meaning": {
+        "en": "itemized therapy receipt you upload to insurance for partial out-of-network payback",
+        "ja": "保険会社に提出して一部還付を受けるための詳細な領収書",
+        "ne": "बिमाबाट आंशिक पैसा फिर्ता लिन पेश गरिने थेरापीको विस्तृत बिल",
+        "zh": "上传给保险公司以申请网络外部分报销的心理咨询明细收据",
+        "ko": "보험사에 제출해 일부 비용을 환급받을 수 있는 상세 심리상담 영수증"
+      },
+      "scene": "doctor-clinic",
+      "seed": 81,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-p-1",
+      "en": "Hi there! Walking in today, or did you save a spot online?",
+      "spokenText": "Hi there! Walking in today, or did you save a spot online?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Walking in today - I think my wrist needs an X-ray.",
+        "spokenText": "Walking in today, I think my wrist needs an X ray."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "contextCue": {
+        "en": "Checking in at a walk-in clinic & asking about X-rays - Asking about X-rays right at check-in tells you immediately whether a tech is on duty before you sit and wait.",
+        "ja": "予約なしで受付し、院内でレントゲンが撮れるか聞く（受付で最初にレントゲンの可否を聞けば、座って待つ前に技師が勤務中かすぐ確認できます。）",
+        "ne": "वाक-इन क्लिनिकमा दर्ता गर्दा र एक्स-रेबारे सोध्दा (सुरुमै एक्स-रे सोध्दा बस्नुअघि नै प्राविधिक छन् कि छैनन् भनी तुरुन्त थाहा हुन्छ।)",
+        "zh": "免预约现场挂号并确认能否拍 X 光（进门先问能不能拍 X 光，坐下排队前就能确认技师是否在岗。）",
+        "ko": "워크인 클리닉 현장 접수 및 엑스레이 가능 여부 묻기 (접수할 때 엑스레이 가능 여부를 먼저 물으면 대기하기 전에 촬영 기사가 있는지 바로 알 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking in at a walk-in clinic & asking about X-rays",
+        "ja": "こんにちは！本日は直接のご来院ですか、それともネット受付ですか？",
+        "ne": "नमस्ते! आज सिधै आउनुभएको हो कि अनलाइनमा नाम टिपाउनुभएको थियो?",
+        "zh": "您好！今天是直接现场挂号，还是在网上排了号？",
+        "ko": "안녕하세요! 오늘 현장 접수로 오셨나요, 아니면 온라인으로 대기 걸어 두셨나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 82,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l71-r-1",
+      "en": "Walking in today - I think my wrist needs an X-ray.",
+      "spokenText": "Walking in today, I think my wrist needs an X ray.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi there! Walking in today, or did you save a spot online?\" (Asking about X-rays right at check-in tells you immediately whether a tech is on duty before you sit and wait.)",
+        "ja": "「Hi there! Walking in today, or did you save a spot online?」と言われたときの返事（受付で最初にレントゲンの可否を聞けば、座って待つ前に技師が勤務中かすぐ確認できます。）",
+        "ne": "\"Hi there! Walking in today, or did you save a spot online?\" भन्दा फर्काउने जवाफ (सुरुमै एक्स-रे सोध्दा बस्नुअघि नै प्राविधिक छन् कि छैनन् भनी तुरुन्त थाहा हुन्छ।)",
+        "zh": "当对方说“Hi there! Walking in today, or did you save a spot online?”时的回应（进门先问能不能拍 X 光，坐下排队前就能确认技师是否在岗。）",
+        "ko": "\"Hi there! Walking in today, or did you save a spot online?\"라고 말을 걸어왔을 때의 대답 (접수할 때 엑스레이 가능 여부를 먼저 물으면 대기하기 전에 촬영 기사가 있는지 바로 알 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking in at a walk-in clinic & asking about X-rays",
+        "ja": "予約なしで来ました。手首のレントゲンを撮ってもらいたくて。",
+        "ne": "आज सिधै वाक-इनमा आएको - मेरो नाडीको एक्स-रे गर्नुपर्छ जस्तो छ।",
+        "zh": "我是直接过来挂号的 - 感觉手腕得拍个 X 光。",
+        "ko": "예약 없이 바로 왔는데요, 손목 엑스레이를 찍어 봐야 할 것 같아요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 83,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l71-r-2",
+      "en": "Do you guys do X-rays here at Urgent Care?",
+      "spokenText": "Do you guys do X rays here at Urgent Care?",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi there! Walking in today, or did you save a spot online?\" (Asking about X-rays right at check-in tells you immediately whether a tech is on duty before you sit and wait.)",
+        "ja": "「Hi there! Walking in today, or did you save a spot online?」と言われたときの返事（受付で最初にレントゲンの可否を聞けば、座って待つ前に技師が勤務中かすぐ確認できます。）",
+        "ne": "\"Hi there! Walking in today, or did you save a spot online?\" भन्दा फर्काउने जवाफ (सुरुमै एक्स-रे सोध्दा बस्नुअघि नै प्राविधिक छन् कि छैनन् भनी तुरुन्त थाहा हुन्छ।)",
+        "zh": "当对方说“Hi there! Walking in today, or did you save a spot online?”时的回应（进门先问能不能拍 X 光，坐下排队前就能确认技师是否在岗。）",
+        "ko": "\"Hi there! Walking in today, or did you save a spot online?\"라고 말을 걸어왔을 때의 대답 (접수할 때 엑스레이 가능 여부를 먼저 물으면 대기하기 전에 촬영 기사가 있는지 바로 알 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Checking in at a walk-in clinic & asking about X-rays",
+        "ja": "こちらのUrgent Careでレントゲンも撮れますか？",
+        "ne": "यहाँ अर्जेन्ट केयरमा एक्स-रे पनि गरिन्छ?",
+        "zh": "请问你们这家 Urgent Care 能拍 X 光吗？",
+        "ko": "여기 어전트 케어에서 엑스레이도 찍을 수 있나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 84,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l71-r-3",
+      "en": "Roughly how long is the walk-in wait right now?",
+      "spokenText": "Roughly how long is the walk-in wait right now?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "About twenty minutes right now - feel free to scan your card and have a seat.",
+        "spokenText": "About twenty minutes right now, feel free to scan your card and have a seat."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "contextCue": {
+        "en": "Asking how long the walk-in wait is right now - Checking the wait time upfront lets you decide whether to stay or try another nearby walk-in branch.",
+        "ja": "今の予約なし待ち時間がどのくらいか聞く（最初に待ち時間の目安を聞いておくと、このまま待つか近くの別の院にするかすぐ判断できます。）",
+        "ne": "अहिले वाक-इनमा कति बेर कुर्नुपर्छ भनी सोध्दा (सुरुमै कुर्नुपर्ने समय बुझ्दा त्यहीँ बस्ने कि नजिकको अर्को क्लिनिक जाने निर्णय गर्न सजिलो हुन्छ।)",
+        "zh": "询问当前现场挂号大概需要等多久（进门先问清等待时长，就能决定是留在这里等还是换去附近人少些的分点。）",
+        "ko": "지금 워크인 대기 시간이 얼마나 되는지 묻기 (처음에 대기 시간을 물어보면 여기서 기다릴지 근처 다른 지점에 갈지 바로 판단할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking how long the walk-in wait is right now",
+        "ja": "今、予約なしの待ち時間はだいたいどのくらいですか？",
+        "ne": "अहिले वाक-इनमा अन्दाजी कति बेर कुर्नुपर्ला?",
+        "zh": "现在现场挂号大概需要等多久？",
+        "ko": "지금 예약 없이 대기하면 대략 얼마나 걸리나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 85,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l71-r-3b-chunk1",
+      "en": "About twenty minutes right now.",
+      "spokenText": "About twenty minutes right now.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "contextCue": {
+        "en": "When someone says \"Roughly how long is the walk-in wait right now?\" (Checking the wait time upfront lets you decide whether to stay or try another nearby walk-in branch.)",
+        "ja": "「Roughly how long is the walk-in wait right now?」と言われたときの返事（最初に待ち時間の目安を聞いておくと、このまま待つか近くの別の院にするかすぐ判断できます。）",
+        "ne": "\"Roughly how long is the walk-in wait right now?\" भन्दा फर्काउने जवाफ (सुरुमै कुर्नुपर्ने समय बुझ्दा त्यहीँ बस्ने कि नजिकको अर्को क्लिनिक जाने निर्णय गर्न सजिलो हुन्छ।)",
+        "zh": "当对方说“Roughly how long is the walk-in wait right now?”时的回应（进门先问清等待时长，就能决定是留在这里等还是换去附近人少些的分点。）",
+        "ko": "\"Roughly how long is the walk-in wait right now?\"라고 말을 걸어왔을 때의 대답 (처음에 대기 시간을 물어보면 여기서 기다릴지 근처 다른 지점에 갈지 바로 판단할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking how long the walk-in wait is right now",
+        "ja": "今は20分ほどです。保険証をスキャンして掛けてお待ちください。",
+        "ne": "अहिले करिब २० मिनेट जति छ - कार्ड स्क्यान गरेर सिटमा बस्नुहोला।",
+        "zh": "现在大概二十分钟左右 - 您可以先扫保险卡再入座等候。",
+        "ko": "지금은 20분 정도 걸려요. 카드 스캔하시고 편하게 앉아 계세요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 86,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-r-3b-chunk2",
+      "en": "Feel free to scan your card and have a seat.",
+      "spokenText": "Feel free to scan your card and have a seat.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "contextCue": {
+        "en": "When someone says \"Roughly how long is the walk-in wait right now?\" (Checking the wait time upfront lets you decide whether to stay or try another nearby walk-in branch.)",
+        "ja": "「Roughly how long is the walk-in wait right now?」と言われたときの返事（最初に待ち時間の目安を聞いておくと、このまま待つか近くの別の院にするかすぐ判断できます。）",
+        "ne": "\"Roughly how long is the walk-in wait right now?\" भन्दा फर्काउने जवाफ (सुरुमै कुर्नुपर्ने समय बुझ्दा त्यहीँ बस्ने कि नजिकको अर्को क्लिनिक जाने निर्णय गर्न सजिलो हुन्छ।)",
+        "zh": "当对方说“Roughly how long is the walk-in wait right now?”时的回应（进门先问清等待时长，就能决定是留在这里等还是换去附近人少些的分点。）",
+        "ko": "\"Roughly how long is the walk-in wait right now?\"라고 말을 걸어왔을 때의 대답 (처음에 대기 시간을 물어보면 여기서 기다릴지 근처 다른 지점에 갈지 바로 판단할 수 있어요.)"
+      },
+      "meaning": {
+        "en": "Asking how long the walk-in wait is right now",
+        "ja": "今は20分ほどです。保険証をスキャンして掛けてお待ちください。",
+        "ne": "अहिले करिब २० मिनेट जति छ - कार्ड स्क्यान गरेर सिटमा बस्नुहोला।",
+        "zh": "现在大概二十分钟左右 - 您可以先扫保险卡再入座等候。",
+        "ko": "지금은 20분 정도 걸려요. 카드 스캔하시고 편하게 앉아 계세요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 87,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-p-2",
+      "en": "Are you in-network with Blue Cross for Urgent Care?",
+      "spokenText": "Are you in-network with Blue Cross for Urgent Care?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes, we're in-network! Right down the hall - way cheaper than the Emergency Room.",
+        "spokenText": "Yes, we're in-network! Right down the hall, way cheaper than the Emergency Room."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "contextCue": {
+        "en": "Checking Urgent Care insurance & whether a cut needs stitches - Urgent Care handles minor cuts, simple stitches, and sprains at a fraction of an ER bill.",
+        "ja": "保険の適用確認と、切り傷の縫合ができるか聞く（浅い切り傷の縫合や捻挫ならUrgent Careで十分対応でき、病院ERよりずっと費用を抑えられます。）",
+        "ne": "अर्जेन्ट केयरमा बिमा चल्छ कि र घाउमा टाँका लगाइन्छ कि सोध्दा (सामान्य घाउको टाँका र मर्काइ अर्जेन्ट केयरमै हेरिन्छ र ER भन्दा धेरै सस्तो पर्छ।)",
+        "zh": "确认急诊诊所是否在医保网络内及能否处理伤口缝针（普通外伤缝针和扭伤在 Urgent Care 就能处理，费用比医院 ER 低得多。）",
+        "ko": "어전트 케어 보험 적용 및 상처 봉합 가능 여부 묻기 (가벼운 상처 봉합이나 염좌는 어전트 케어에서도 가능해 응급실보다 비용이 훨씬 적게 들어요.)"
+      },
+      "meaning": {
+        "en": "Checking Urgent Care insurance & whether a cut needs stitches",
+        "ja": "こちらのUrgent Careはブルークロスのネットワーク内ですか？",
+        "ne": "यहाँको अर्जेन्ट केयर ब्लू क्रसको इन-नेटवर्कमा पर्छ?",
+        "zh": "请问你们这家 Urgent Care 在 Blue Cross 医保网络内吗？",
+        "ko": "여기 어전트 케어는 블루크로스 인네트워크에 해당하나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 88,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-p-3",
+      "en": "Do you think this cut on my hand needs stitches?",
+      "spokenText": "Do you think this cut on my hand needs stitches?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Yes, we're in-network! Right down the hall - way cheaper than the Emergency Room.",
+        "spokenText": "Yes, we're in-network! Right down the hall, way cheaper than the Emergency Room."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "contextCue": {
+        "en": "Checking Urgent Care insurance & whether a cut needs stitches - Urgent Care handles minor cuts, simple stitches, and sprains at a fraction of an ER bill.",
+        "ja": "保険の適用確認と、切り傷の縫合ができるか聞く（浅い切り傷の縫合や捻挫ならUrgent Careで十分対応でき、病院ERよりずっと費用を抑えられます。）",
+        "ne": "अर्जेन्ट केयरमा बिमा चल्छ कि र घाउमा टाँका लगाइन्छ कि सोध्दा (सामान्य घाउको टाँका र मर्काइ अर्जेन्ट केयरमै हेरिन्छ र ER भन्दा धेरै सस्तो पर्छ।)",
+        "zh": "确认急诊诊所是否在医保网络内及能否处理伤口缝针（普通外伤缝针和扭伤在 Urgent Care 就能处理，费用比医院 ER 低得多。）",
+        "ko": "어전트 케어 보험 적용 및 상처 봉합 가능 여부 묻기 (가벼운 상처 봉합이나 염좌는 어전트 케어에서도 가능해 응급실보다 비용이 훨씬 적게 들어요.)"
+      },
+      "meaning": {
+        "en": "Checking Urgent Care insurance & whether a cut needs stitches",
+        "ja": "手のこの切り傷、縫ったほうがよさそうでしょうか？",
+        "ne": "मेरो हातको यो घाउमा टाँका लगाउनुपर्छ जस्तो लाग्छ?",
+        "zh": "您看我手上这道口子需要缝针吗？",
+        "ko": "손에 베인 이 상처는 꿰매야 할까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 89,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-r-4",
+      "en": "Yes, we're in-network! Right down the hall - way cheaper than the Emergency Room.",
+      "spokenText": "Yes, we're in-network! Right down the hall, way cheaper than the Emergency Room.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are you in-network with Blue Cross for Urgent Care?\" (Urgent Care handles minor cuts, simple stitches, and sprains at a fraction of an ER bill.)",
+        "ja": "「Are you in-network with Blue Cross for Urgent Care?」と言われたときの返事（浅い切り傷の縫合や捻挫ならUrgent Careで十分対応でき、病院ERよりずっと費用を抑えられます。）",
+        "ne": "\"Are you in-network with Blue Cross for Urgent Care?\" भन्दा फर्काउने जवाफ (सामान्य घाउको टाँका र मर्काइ अर्जेन्ट केयरमै हेरिन्छ र ER भन्दा धेरै सस्तो पर्छ।)",
+        "zh": "当对方说“Are you in-network with Blue Cross for Urgent Care?”时的回应（普通外伤缝针和扭伤在 Urgent Care 就能处理，费用比医院 ER 低得多。）",
+        "ko": "\"Are you in-network with Blue Cross for Urgent Care?\"라고 말을 걸어왔을 때의 대답 (가벼운 상처 봉합이나 염좌는 어전트 케어에서도 가능해 응급실보다 비용이 훨씬 적게 들어요.)"
+      },
+      "meaning": {
+        "en": "Checking Urgent Care insurance & whether a cut needs stitches",
+        "ja": "はい、ネットワーク内です！廊下の奥ですよ。病院の救急外来（ER）よりずっと安く済みます。",
+        "ne": "हजुर, इन-नेटवर्कमा छौँ! भित्रपट्टि छ - अस्पतालको इमर्जेन्सी (ER) भन्दा निकै सस्तो पर्छ।",
+        "zh": "是的，我们在网络内！就在走廊里面，比去医院急诊室便宜太多了。",
+        "ko": "네, 인네트워크예요! 복도 안쪽에 있고 병원 응급실보다 비용이 훨씬 저렴해요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 90,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-r-5",
+      "en": "Let's have our triage nurse look at it right away.",
+      "spokenText": "Let's have our triage nurse look at it right away.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are you in-network with Blue Cross for Urgent Care?\" (Urgent Care handles minor cuts, simple stitches, and sprains at a fraction of an ER bill.)",
+        "ja": "「Are you in-network with Blue Cross for Urgent Care?」と言われたときの返事（浅い切り傷の縫合や捻挫ならUrgent Careで十分対応でき、病院ERよりずっと費用を抑えられます。）",
+        "ne": "\"Are you in-network with Blue Cross for Urgent Care?\" भन्दा फर्काउने जवाफ (सामान्य घाउको टाँका र मर्काइ अर्जेन्ट केयरमै हेरिन्छ र ER भन्दा धेरै सस्तो पर्छ।)",
+        "zh": "当对方说“Are you in-network with Blue Cross for Urgent Care?”时的回应（普通外伤缝针和扭伤在 Urgent Care 就能处理，费用比医院 ER 低得多。）",
+        "ko": "\"Are you in-network with Blue Cross for Urgent Care?\"라고 말을 걸어왔을 때의 대답 (가벼운 상처 봉합이나 염좌는 어전트 케어에서도 가능해 응급실보다 비용이 훨씬 적게 들어요.)"
+      },
+      "meaning": {
+        "en": "Checking Urgent Care insurance & whether a cut needs stitches",
+        "ja": "今すぐトリアージ担当の看護師に診てもらいましょう。",
+        "ne": "हाम्रो ट्राइएज नर्सलाई अहिल्यै हेर्न लगाऔँ है।",
+        "zh": "让我们分诊护士马上帮您看一下伤口。",
+        "ko": "지금 바로 트리아지 간호사에게 상처를 보여 드릴게요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 91,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-p-4",
+      "en": "He's having chest pressure and trouble breathing - we're heading straight to the ER.",
+      "spokenText": "He's having chest pressure and trouble breathing, we're heading straight to the E R.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Good call - check in at the ER triage desk as soon as you arrive.",
+        "spokenText": "Good call, check in at the E R triage desk as soon as you arrive."
+      },
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "contextCue": {
+        "en": "Heading straight to the ER for a true emergency - Severe chest pain, trouble breathing, heavy bleeding, or head trauma are real emergencies that belong at a hospital ER.",
+        "ja": "命に関わる緊急症状のときに迷わず病院のERへ行く（強い胸の痛み・呼吸困難・大量出血・頭部の強打は命に関わる緊急事態なので、必ず病院ERへ行きましょう。）",
+        "ne": "साँच्चिकै गम्भीर आपत्कालीन अवस्थामा सिधै ER जाँदा (छाती दुख्ने, सास फेर्न गाह्रो हुने, धेरै रगत बग्ने वा टाउकोमा गम्भीर चोट लागेमा तुरुन्तै अस्पतालको ER जानुपर्छ।)",
+        "zh": "遇到危重急症时果断直奔医院急诊室（ER）（剧烈胸痛、呼吸困难、大出血或头部重伤属于危重急症，必须直接去医院 ER。）",
+        "ko": "진짜 응급 상황에서 바로 응급실(ER)로 향하기 (심한 가슴 통증, 호흡 곤란, 과다 출혈, 머리 외상은 반드시 병원 응급실(ER)로 가야 해요.)"
+      },
+      "meaning": {
+        "en": "Heading straight to the ER for a true emergency",
+        "ja": "胸の圧迫感があって息苦しそうなので、このまま病院のERに直行します。",
+        "ne": "उहाँको छातीमा चाप छ र सास फेर्न गाह्रो भइरहेको छ - हामी सिधै ER जाँदैछौँ।",
+        "zh": "他胸口发闷而且呼吸困难 - 我们直接去医院急诊室。",
+        "ko": "가슴이 답답하고 숨쉬기 힘들어해서 바로 응급실(ER)로 가는 길이에요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 92,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-r-6",
+      "en": "Good call - check in at the ER triage desk as soon as you arrive.",
+      "spokenText": "Good call, check in at the E R triage desk as soon as you arrive.",
+      "practiceKind": "phrase",
+      "sectionNumber": "02",
+      "sectionLabel": {
+        "en": "Urgent Care vs. ER",
+        "ja": "Urgent CareとER",
+        "ne": "अर्जेन्ट केयर र ER",
+        "zh": "急诊诊所与ER",
+        "ko": "어전트 케어와 응급실"
+      },
+      "contextCue": {
+        "en": "When someone says \"He's having chest pressure and trouble breathing - we're heading straight to the ER.\" (Severe chest pain, trouble breathing, heavy bleeding, or head trauma are real emergencies that belong at a hospital ER.)",
+        "ja": "「He's having chest pressure and trouble breathing - we're heading straight to the ER.」と言われたときの返事（強い胸の痛み・呼吸困難・大量出血・頭部の強打は命に関わる緊急事態なので、必ず病院ERへ行きましょう。）",
+        "ne": "\"He's having chest pressure and trouble breathing - we're heading straight to the ER.\" भन्दा फर्काउने जवाफ (छाती दुख्ने, सास फेर्न गाह्रो हुने, धेरै रगत बग्ने वा टाउकोमा गम्भीर चोट लागेमा तुरुन्तै अस्पतालको ER जानुपर्छ।)",
+        "zh": "当对方说“He's having chest pressure and trouble breathing - we're heading straight to the ER.”时的回应（剧烈胸痛、呼吸困难、大出血或头部重伤属于危重急症，必须直接去医院 ER。）",
+        "ko": "\"He's having chest pressure and trouble breathing - we're heading straight to the ER.\"라고 말을 걸어왔을 때의 대답 (심한 가슴 통증, 호흡 곤란, 과다 출혈, 머리 외상은 반드시 병원 응급실(ER)로 가야 해요.)"
+      },
+      "meaning": {
+        "en": "Heading straight to the ER for a true emergency",
+        "ja": "正しい判断です。着いたらすぐERのトリアージ窓口で症状を伝えてください。",
+        "ne": "सही निर्णय हो - पुग्नेबित्तिकै ER को ट्राइएज डेस्कमा जानुहोला।",
+        "zh": "决定非常正确，一到医院就立刻去急诊分诊台登记。",
+        "ko": "잘 판단하셨어요. 도착하자마자 응급실 트리아지 접수처로 바로 가세요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 93,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-p-5",
+      "en": "Hi! Booking a six-month cleaning and exam.",
+      "spokenText": "Hi! Booking a six-month cleaning and exam.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it - we'll note that molar on your chart so the dentist checks it first.",
+        "spokenText": "Got it, we'll note that molar on your chart so the dentist checks it first."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "Booking a dental cleaning & flagging cold sensitivity - Mentioning tooth sensitivity when booking a cleaning lets the clinic set aside extra time for an exam.",
+        "ja": "定期歯科クリーニングの予約と、冷たいものがしみる症状の伝達（定期クリーニングの予約時にしみる症状を伝えておくと、検診や診察の時間をあらかじめ確保してもらえます。）",
+        "ne": "दाँत सफाइ बुक गर्दा र चिसो सिल्काइ बताउँदा (नियमित सफाइ बुक गर्दा नै दाँत सिल्किने कुरा बताउँदा क्लिनिकले जाँचको लागि थप समय छुट्याइदिन्छ।)",
+        "zh": "预约定期洗牙并说明牙齿遇冷酸痛（预约常规洗牙时顺便说明牙齿酸痛，诊所就会提前预留检查时间。）",
+        "ko": "치과 스케일링 예약 및 찬물 시린 증상 알리기 (정기 스케일링을 예약할 때 시린 증상을 미리 말하면 검진 시간을 넉넉히 잡아 줘요.)"
+      },
+      "meaning": {
+        "en": "Booking a dental cleaning & flagging cold sensitivity",
+        "ja": "こんにちは！半年ごとのクリーニングと検診を予約したいです。",
+        "ne": "नमस्ते! छ-छ महिनाको दाँत सफाइ र जाँच बुक गर्न खोजेको।",
+        "zh": "您好！我想预约半年一次的洗牙和检查。",
+        "ko": "안녕하세요! 6개월 정기 스케일링이랑 검진 예약하려고요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 94,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l71-p-6",
+      "en": "My bottom left molar has been sensitive to cold water.",
+      "spokenText": "My bottom left molar has been sensitive to cold water.",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Got it - we'll note that molar on your chart so the dentist checks it first.",
+        "spokenText": "Got it, we'll note that molar on your chart so the dentist checks it first."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "Booking a dental cleaning & flagging cold sensitivity - Mentioning tooth sensitivity when booking a cleaning lets the clinic set aside extra time for an exam.",
+        "ja": "定期歯科クリーニングの予約と、冷たいものがしみる症状の伝達（定期クリーニングの予約時にしみる症状を伝えておくと、検診や診察の時間をあらかじめ確保してもらえます。）",
+        "ne": "दाँत सफाइ बुक गर्दा र चिसो सिल्काइ बताउँदा (नियमित सफाइ बुक गर्दा नै दाँत सिल्किने कुरा बताउँदा क्लिनिकले जाँचको लागि थप समय छुट्याइदिन्छ।)",
+        "zh": "预约定期洗牙并说明牙齿遇冷酸痛（预约常规洗牙时顺便说明牙齿酸痛，诊所就会提前预留检查时间。）",
+        "ko": "치과 스케일링 예약 및 찬물 시린 증상 알리기 (정기 스케일링을 예약할 때 시린 증상을 미리 말하면 검진 시간을 넉넉히 잡아 줘요.)"
+      },
+      "meaning": {
+        "en": "Booking a dental cleaning & flagging cold sensitivity",
+        "ja": "左下の奥歯が、冷たい水を飲むとしみるんです。",
+        "ne": "मेरो तल्लो देब्रे बंगारा चिसो पानी खाँदा सिरिङ्ग भइरहेको छ।",
+        "zh": "我左下方的后槽牙最近喝冷水有点酸痛敏感。",
+        "ko": "왼쪽 아래 어금니가 찬물을 마실 때 시려요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 95,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l71-r-7b",
+      "en": "Got it - we'll note that molar on your chart so the dentist checks it first.",
+      "spokenText": "Got it, we'll note that molar on your chart so the dentist checks it first.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"Hi! Booking a six-month cleaning and exam.\" (Mentioning tooth sensitivity when booking a cleaning lets the clinic set aside extra time for an exam.)",
+        "ja": "「Hi! Booking a six-month cleaning and exam.」と言われたときの返事（定期クリーニングの予約時にしみる症状を伝えておくと、検診や診察の時間をあらかじめ確保してもらえます。）",
+        "ne": "\"Hi! Booking a six-month cleaning and exam.\" भन्दा फर्काउने जवाफ (नियमित सफाइ बुक गर्दा नै दाँत सिल्किने कुरा बताउँदा क्लिनिकले जाँचको लागि थप समय छुट्याइदिन्छ।)",
+        "zh": "当对方说“Hi! Booking a six-month cleaning and exam.”时的回应（预约常规洗牙时顺便说明牙齿酸痛，诊所就会提前预留检查时间。）",
+        "ko": "\"Hi! Booking a six-month cleaning and exam.\"라고 말을 걸어왔을 때의 대답 (정기 스케일링을 예약할 때 시린 증상을 미리 말하면 검진 시간을 넉넉히 잡아 줘요.)"
+      },
+      "meaning": {
+        "en": "Booking a dental cleaning & flagging cold sensitivity",
+        "ja": "承知しました。先生が一番に診られるようカルテにメモしておきますね。",
+        "ne": "बुझेँ - डक्टरले सुरुमै हेर्नुहोस् भनेर त्यो बंगाराको कुरा कार्डमा लेखिराख्छौँ।",
+        "zh": "明白 - 我们会记在病历上，让牙医先重点检查那颗后槽牙。",
+        "ko": "알겠습니다. 치과의사가 먼저 확인해 볼 수 있게 차트에 해당 어금니 증상을 메모해 둘게요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 96,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l71-p-7",
+      "en": "If it's a cavity, could you check how much my dental insurance covers?",
+      "spokenText": "If it's a cavity, could you check how much my dental insurance covers?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Sure! We'll take quick dental X-rays and send a cost estimate first.",
+        "spokenText": "Sure! We'll take quick dental X rays and send a cost estimate first."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "Checking dental insurance & cavity cost estimates - Dental plans cap yearly payouts, so always ask for an estimate before scheduling fillings or crowns.",
+        "ja": "虫歯治療の保険カバーと事前見積もりを確認する（歯科保険には年間上限額があるため、詰め物や被せ物の治療前に必ず見積もりを頼みましょう。）",
+        "ne": "कीरा लागेको दाँतको उपचार खर्च र बिमा अनुमान सोध्दा (डेन्टल बिमामा वार्षिक सीमा हुने भएकाले फिलिङ वा क्राउन अघि अनुमानित खर्च सोध्नु बुद्धिमानी हुन्छ।)",
+        "zh": "提前核实补牙费用估算与牙科保险报销（牙科保险有年度赔付上限，安排补牙或牙冠前一定要先要预算单。）",
+        "ko": "충치 치료비 예상 견적과 치과 보험 적용 확인하기 (치과 보험은 연간 한도가 정해져 있으니 충치 치료나 크라운 전에 예상 견적을 꼭 먼저 받아 보세요.)"
+      },
+      "meaning": {
+        "en": "Checking dental insurance & cavity cost estimates",
+        "ja": "もし虫歯だった場合、歯科保険でいくらカバーされるか調べてもらえますか？",
+        "ne": "यदि दाँतमा कीरा लागेको रहेछ भने मेरो डेन्टल बिमाले कति बेहोर्छ हेरिदिन मिल्छ?",
+        "zh": "如果真是蛀牙，能帮我先查一下牙科保险能报销多少吗？",
+        "ko": "만약 충치라면 치과 보험에서 얼마나 보장되는지 먼저 확인해 주실 수 있나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 97,
+      "isCoreStarter": true
+    },
+    {
+      "id": "l71-r-7",
+      "en": "Sure! We'll take quick dental X-rays and send a cost estimate first.",
+      "spokenText": "Sure! We'll take quick dental X rays and send a cost estimate first.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"If it's a cavity, could you check how much my dental insurance covers?\" (Dental plans cap yearly payouts, so always ask for an estimate before scheduling fillings or crowns.)",
+        "ja": "「If it's a cavity, could you check how much my dental insurance covers?」と言われたときの返事（歯科保険には年間上限額があるため、詰め物や被せ物の治療前に必ず見積もりを頼みましょう。）",
+        "ne": "\"If it's a cavity, could you check how much my dental insurance covers?\" भन्दा फर्काउने जवाफ (डेन्टल बिमामा वार्षिक सीमा हुने भएकाले फिलिङ वा क्राउन अघि अनुमानित खर्च सोध्नु बुद्धिमानी हुन्छ।)",
+        "zh": "当对方说“If it's a cavity, could you check how much my dental insurance covers?”时的回应（牙科保险有年度赔付上限，安排补牙或牙冠前一定要先要预算单。）",
+        "ko": "\"If it's a cavity, could you check how much my dental insurance covers?\"라고 말을 걸어왔을 때의 대답 (치과 보험은 연간 한도가 정해져 있으니 충치 치료나 크라운 전에 예상 견적을 꼭 먼저 받아 보세요.)"
+      },
+      "meaning": {
+        "en": "Checking dental insurance & cavity cost estimates",
+        "ja": "もちろんです！先に歯科用レントゲンを撮って見積もりをお出ししますね。",
+        "ne": "हुन्छ! हामी पहिले छिट्टै दाँतको एक्स-रे गरेर खर्चको अनुमान पठाउँछौँ।",
+        "zh": "好的！我们先拍个牙科 X 光片，然后提前给您出费用预算。",
+        "ko": "네! 먼저 치과 엑스레이를 찍고 예상 비용 내역서부터 보내 드릴게요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 98,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-p-8",
+      "en": "Sorry, I'm still feeling that a bit - could we give the numbing another minute?",
+      "spokenText": "Sorry, I'm still feeling that a bit, could we give the numbing another minute?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Of course! Raise your left hand anytime if you need more numbing.",
+        "spokenText": "Of course! Raise your left hand anytime if you need more numbing."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "Pausing mid-procedure in the dental chair - Dentists expect and appreciate immediate feedback if local numbing hasn't fully kicked in.",
+        "ja": "治療の途中で麻酔がまだ効ききっていないと伝える（麻酔の効きが不十分なときは我慢せずすぐ伝えるほうが、歯科医にとっても安心で安全です。）",
+        "ne": "उपचारको बीचमै लठ्याउने औषधि कुर्न अनुरोध गर्दा (लठ्याउने सुईले पूरा काम नगरेको भए तुरुन्त भन्नु नै डक्टरका लागि पनि सहज हुन्छ।)",
+        "zh": "看牙中途及时示意疼痛并等待麻药生效（如果局部麻药还没完全起效，牙医非常希望你立刻说出来。）",
+        "ko": "치과 시술 중 통증이 느껴져 잠깐 멈춰 달라고 하기 (부분 마취가 덜 돌았을 땐 참지 말고 바로 말씀드리는 게 치과의사에게도 훨씬 좋아요.)"
+      },
+      "meaning": {
+        "en": "Pausing mid-procedure in the dental chair",
+        "ja": "すみません、まだ少し響く感じがするので、あと1分だけ麻酔が効くのを待ってもらえますか？",
+        "ne": "माफ गर्नुस्, अझै अलि दुखेजस्तो भइरहेको छ - लठ्याउने औषधिले काम गर्न अर्को एक मिनेट मिल्छ?",
+        "zh": "不好意思，还是有点感觉 - 能再等一分钟让麻药更起效一点吗？",
+        "ko": "죄송한데 아직 조금 느껴져서요. 마취가 더 돌게 1분만 더 기다렸다 할 수 있을까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 99,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-r-8",
+      "en": "Of course! Raise your left hand anytime if you need more numbing.",
+      "spokenText": "Of course! Raise your left hand anytime if you need more numbing.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"Sorry, I'm still feeling that a bit - could we give the numbing another minute?\" (Dentists expect and appreciate immediate feedback if local numbing hasn't fully kicked in.)",
+        "ja": "「Sorry, I'm still feeling that a bit - could we give the numbing another minute?」と言われたときの返事（麻酔の効きが不十分なときは我慢せずすぐ伝えるほうが、歯科医にとっても安心で安全です。）",
+        "ne": "\"Sorry, I'm still feeling that a bit - could we give the numbing another minute?\" भन्दा फर्काउने जवाफ (लठ्याउने सुईले पूरा काम नगरेको भए तुरुन्त भन्नु नै डक्टरका लागि पनि सहज हुन्छ।)",
+        "zh": "当对方说“Sorry, I'm still feeling that a bit - could we give the numbing another minute?”时的回应（如果局部麻药还没完全起效，牙医非常希望你立刻说出来。）",
+        "ko": "\"Sorry, I'm still feeling that a bit - could we give the numbing another minute?\"라고 말을 걸어왔을 때의 대답 (부분 마취가 덜 돌았을 땐 참지 말고 바로 말씀드리는 게 치과의사에게도 훨씬 좋아요.)"
+      },
+      "meaning": {
+        "en": "Pausing mid-procedure in the dental chair",
+        "ja": "もちろんです！麻酔を足してほしいときはいつでも左手を挙げてくださいね。",
+        "ne": "भइहाल्छ नि! अझै लठ्याउने औषधि चाहिए जुनसुकै बेला देब्रे हात उठाउनुहोला।",
+        "zh": "当然没问题！如果需要再补麻药，随时举左手就好。",
+        "ko": "물론이죠! 마취가 더 필요하시면 언제든 왼손을 들어 주세요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 100,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-p-9",
+      "en": "Do you offer a 15-minute intro call to check fit?",
+      "spokenText": "Do you offer a fifteen-minute intro call to check fit?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Very collaborative - weekly check-ins plus practical tools for work stress.",
+        "spokenText": "Very collaborative, weekly check-ins plus practical tools for work stress."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "Booking a 15-minute therapy intro call & checking intake sessions - You never have to share everything on day one - you can always pass on heavy topics until you feel ready.",
+        "ja": "15分の無料事前相談を頼み、通常セッションや初回面談について聞く（初回からすべてを話す必要はなく、重い話題は準備ができるまでパスしても大丈夫です。）",
+        "ne": "१५ मिनेटको थेरापी कल माग्दा र इन्टेक सेसनबारे सोध्दा (पहिलो दिनमै सबै कुरा खोल्नुपर्छ भन्ने छैन - तयार नहुन्जेल कुनै विषय पछि सार्न मिल्छ।)",
+        "zh": "预约15分钟初访通话并了解正式初访面谈流程（第一次沟通不必全盘托出，沉重的话题随时可以先跳过。）",
+        "ko": "15분 심리상담 사전 통화 요청 및 초기 면담 묻기 (첫날부터 모든 이야기를 다 꺼낼 필요 없이 준비될 때까지 무거운 주제는 넘어가도 괜찮아요.)"
+      },
+      "meaning": {
+        "en": "Booking a 15-minute therapy intro call & checking intake sessions",
+        "ja": "相性が合うか確認できる15分ほどの初回通話はありますか？",
+        "ne": "हामीबीच कुरा मिल्छ कि भनी हेर्न १५ मिनेटको परिचयात्मक कल हुन्छ?",
+        "zh": "请问您提供15分钟的初访通话，看看我们是否合适吗？",
+        "ko": "서로 잘 맞는지 알아보는 15분 사전 통화가 가능할까요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 101,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-p-10",
+      "en": "What does a typical session with you look like?",
+      "spokenText": "What does a typical session with you look like?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "Very collaborative - weekly check-ins plus practical tools for work stress.",
+        "spokenText": "Very collaborative, weekly check-ins plus practical tools for work stress."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "Booking a 15-minute therapy intro call & checking intake sessions - You never have to share everything on day one - you can always pass on heavy topics until you feel ready.",
+        "ja": "15分の無料事前相談を頼み、通常セッションや初回面談について聞く（初回からすべてを話す必要はなく、重い話題は準備ができるまでパスしても大丈夫です。）",
+        "ne": "१५ मिनेटको थेरापी कल माग्दा र इन्टेक सेसनबारे सोध्दा (पहिलो दिनमै सबै कुरा खोल्नुपर्छ भन्ने छैन - तयार नहुन्जेल कुनै विषय पछि सार्न मिल्छ।)",
+        "zh": "预约15分钟初访通话并了解正式初访面谈流程（第一次沟通不必全盘托出，沉重的话题随时可以先跳过。）",
+        "ko": "15분 심리상담 사전 통화 요청 및 초기 면담 묻기 (첫날부터 모든 이야기를 다 꺼낼 필요 없이 준비될 때까지 무거운 주제는 넘어가도 괜찮아요.)"
+      },
+      "meaning": {
+        "en": "Booking a 15-minute therapy intro call & checking intake sessions",
+        "ja": "普段のセッションはどのような流れで進みますか？",
+        "ne": "तपाईंसँगको सामान्य सेसन कस्तो किसिमले चल्छ?",
+        "zh": "请问平时跟您做咨询大概是什么流程？",
+        "ko": "보통 상담 세션은 어떤 식으로 진행되나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 102,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-r-9",
+      "en": "Very collaborative - weekly check-ins plus practical tools for work stress.",
+      "spokenText": "Very collaborative, weekly check-ins plus practical tools for work stress.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you offer a 15-minute intro call to check fit?\" (You never have to share everything on day one - you can always pass on heavy topics until you feel ready.)",
+        "ja": "「Do you offer a 15-minute intro call to check fit?」と言われたときの返事（初回からすべてを話す必要はなく、重い話題は準備ができるまでパスしても大丈夫です。）",
+        "ne": "\"Do you offer a 15-minute intro call to check fit?\" भन्दा फर्काउने जवाफ (पहिलो दिनमै सबै कुरा खोल्नुपर्छ भन्ने छैन - तयार नहुन्जेल कुनै विषय पछि सार्न मिल्छ।)",
+        "zh": "当对方说“Do you offer a 15-minute intro call to check fit?”时的回应（第一次沟通不必全盘托出，沉重的话题随时可以先跳过。）",
+        "ko": "\"Do you offer a 15-minute intro call to check fit?\"라고 말을 걸어왔을 때의 대답 (첫날부터 모든 이야기를 다 꺼낼 필요 없이 준비될 때까지 무거운 주제는 넘어가도 괜찮아요.)"
+      },
+      "meaning": {
+        "en": "Booking a 15-minute therapy intro call & checking intake sessions",
+        "ja": "対話重視で、毎週の振り返りと仕事のストレス対策を一緒に整理していきます。",
+        "ne": "आपसी सल्लाहमा चल्छ - हप्ताको अपडेट र कामको तनाव घटाउने व्यावहारिक उपायहरू सिक्छौँ।",
+        "zh": "非常注重互动，每周梳理近况并搭配应对工作压力的实用方法。",
+        "ko": "함께 대화하며 주간 점검도 하고 직장 스트레스를 다루는 실질적인 방법을 연습해요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 103,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-r-10",
+      "en": "In our intake session, we go over your goals and go at your pace.",
+      "spokenText": "In our intake session, we go over your goals and go at your pace.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"Do you offer a 15-minute intro call to check fit?\" (You never have to share everything on day one - you can always pass on heavy topics until you feel ready.)",
+        "ja": "「Do you offer a 15-minute intro call to check fit?」と言われたときの返事（初回からすべてを話す必要はなく、重い話題は準備ができるまでパスしても大丈夫です。）",
+        "ne": "\"Do you offer a 15-minute intro call to check fit?\" भन्दा फर्काउने जवाफ (पहिलो दिनमै सबै कुरा खोल्नुपर्छ भन्ने छैन - तयार नहुन्जेल कुनै विषय पछि सार्न मिल्छ।)",
+        "zh": "当对方说“Do you offer a 15-minute intro call to check fit?”时的回应（第一次沟通不必全盘托出，沉重的话题随时可以先跳过。）",
+        "ko": "\"Do you offer a 15-minute intro call to check fit?\"라고 말을 걸어왔을 때의 대답 (첫날부터 모든 이야기를 다 꺼낼 필요 없이 준비될 때까지 무거운 주제는 넘어가도 괜찮아요.)"
+      },
+      "meaning": {
+        "en": "Booking a 15-minute therapy intro call & checking intake sessions",
+        "ja": "初回面談（intake session）では、あなたのペースに合わせて相談目標を整理します。",
+        "ne": "हाम्रो पहिलो इन्टेक सेसनमा तपाईंको लक्ष्य र सहज गतिअनुसार अघि बढ्छौँ।",
+        "zh": "在第一次初访评估里，我们会按您的节奏慢慢梳理咨询目标。",
+        "ko": "초기 면담 세션에서는 원하시는 목표를 살펴보고 편한 속도에 맞춰 진행해요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 104,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-p-11",
+      "en": "Are you in-network, or do you provide a superbill?",
+      "spokenText": "Are you in-network, or do you provide a superbill?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I send a monthly superbill, and I also have two sliding scale slots open.",
+        "spokenText": "I send a monthly superbill, and I also have two sliding scale slots open."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "Checking insurance superbills & sliding scale rates - If a therapist isn't in-network, ask about both monthly superbills (for partial insurance payback) and sliding scale openings.",
+        "ja": "保険適用・スーパービル（還付明細）・収入連動料金を確認する（保険適用外でも、スーパービルでの還付や収入連動料金（sliding scale）を使えることが多いです。）",
+        "ne": "सुपरबिल र स्लाइडिङ स्केल शुल्कबारे सोध्दा (इन-नेटवर्क नभए पनि सुपरबिल वा स्लाइडिङ स्केलबारे सोध्दा खर्च निकै कम पर्न सक्छ।)",
+        "zh": "询问保险网络、报销单（superbill）和浮动收费（sliding scale）（即便不在医保网络内，也记得问问能否开 superbill 报销或申请阶梯收费。）",
+        "ko": "보험 적용, 슈퍼빌 발급 · 소득 연동 요금 묻기 (인네트워크가 아니더라도 슈퍼빌 환급이나 슬라이딩 스케일 자리가 있는지 꼭 물어보세요.)"
+      },
+      "meaning": {
+        "en": "Checking insurance superbills & sliding scale rates",
+        "ja": "保険のネットワーク内ですか、それともスーパービルを出していただけますか？",
+        "ne": "तपाईं इन-नेटवर्कमा हुनुहुन्छ कि सुपरबिल दिनुहुन्छ?",
+        "zh": "请问您在保险网络内，还是提供 superbill 报销单？",
+        "ko": "인네트워크 소속이신가요, 아니면 슈퍼빌을 발급해 주시나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 105,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-p-12",
+      "en": "Do you have any sliding scale spots open right now?",
+      "spokenText": "Do you have any sliding scale spots open right now?",
+      "practiceKind": "phrase",
+      "coupledReply": {
+        "en": "I send a monthly superbill, and I also have two sliding scale slots open.",
+        "spokenText": "I send a monthly superbill, and I also have two sliding scale slots open."
+      },
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "Checking insurance superbills & sliding scale rates - If a therapist isn't in-network, ask about both monthly superbills (for partial insurance payback) and sliding scale openings.",
+        "ja": "保険適用・スーパービル（還付明細）・収入連動料金を確認する（保険適用外でも、スーパービルでの還付や収入連動料金（sliding scale）を使えることが多いです。）",
+        "ne": "सुपरबिल र स्लाइडिङ स्केल शुल्कबारे सोध्दा (इन-नेटवर्क नभए पनि सुपरबिल वा स्लाइडिङ स्केलबारे सोध्दा खर्च निकै कम पर्न सक्छ।)",
+        "zh": "询问保险网络、报销单（superbill）和浮动收费（sliding scale）（即便不在医保网络内，也记得问问能否开 superbill 报销或申请阶梯收费。）",
+        "ko": "보험 적용, 슈퍼빌 발급 · 소득 연동 요금 묻기 (인네트워크가 아니더라도 슈퍼빌 환급이나 슬라이딩 스케일 자리가 있는지 꼭 물어보세요.)"
+      },
+      "meaning": {
+        "en": "Checking insurance superbills & sliding scale rates",
+        "ja": "現在、収入連動料金（sliding scale）の枠に空きはありますか？",
+        "ne": "अहिले स्लाइडिङ स्केल शुल्कमा कुनै खाली ठाउँ छ कि?",
+        "zh": "请问您现在还有按收入调节的阶梯收费名额吗？",
+        "ko": "지금 소득 연동 차등 요금(슬라이딩 스케일) 자리가 남아 있나요?"
+      },
+      "scene": "doctor-clinic",
+      "seed": 106,
+      "isCoreStarter": false
+    },
+    {
+      "id": "l71-r-11",
+      "en": "I send a monthly superbill, and I also have two sliding scale slots open.",
+      "spokenText": "I send a monthly superbill, and I also have two sliding scale slots open.",
+      "practiceKind": "phrase",
+      "sectionNumber": "03",
+      "sectionLabel": {
+        "en": "Dental & Therapy",
+        "ja": "歯科受診とセラピー相談",
+        "ne": "दाँत र थेरापी सल्लाह",
+        "zh": "看牙与心理咨询",
+        "ko": "치과와 심리상담"
+      },
+      "contextCue": {
+        "en": "When someone says \"Are you in-network, or do you provide a superbill?\" (If a therapist isn't in-network, ask about both monthly superbills (for partial insurance payback) and sliding scale openings.)",
+        "ja": "「Are you in-network, or do you provide a superbill?」と言われたときの返事（保険適用外でも、スーパービルでの還付や収入連動料金（sliding scale）を使えることが多いです。）",
+        "ne": "\"Are you in-network, or do you provide a superbill?\" भन्दा फर्काउने जवाफ (इन-नेटवर्क नभए पनि सुपरबिल वा स्लाइडिङ स्केलबारे सोध्दा खर्च निकै कम पर्न सक्छ।)",
+        "zh": "当对方说“Are you in-network, or do you provide a superbill?”时的回应（即便不在医保网络内，也记得问问能否开 superbill 报销或申请阶梯收费。）",
+        "ko": "\"Are you in-network, or do you provide a superbill?\"라고 말을 걸어왔을 때의 대답 (인네트워크가 아니더라도 슈퍼빌 환급이나 슬라이딩 스케일 자리가 있는지 꼭 물어보세요.)"
+      },
+      "meaning": {
+        "en": "Checking insurance superbills & sliding scale rates",
+        "ja": "毎月スーパービルをお送りしていますし、収入連動料金の枠も2つ空いていますよ。",
+        "ne": "म हरेक महिना सुपरबिल पठाउँछु, र स्लाइडिङ स्केलका दुईवटा सिट पनि खाली छन्।",
+        "zh": "我每月会提供报销单，另外目前还有两个阶梯收费名额。",
+        "ko": "매달 슈퍼빌을 보내 드리고, 슬라이딩 스케일 자리도 두 개 비어 있어요."
+      },
+      "scene": "doctor-clinic",
+      "seed": 107,
+      "isCoreStarter": false
+    }
+  ],
+  "situationalQuestions": [
+    {
+      "id": "l71-q1",
+      "prompt": {
+        "en": "You twisted your wrist playing weekend tennis - it's swollen, but you have no life-threatening symptoms. You walk into neighborhood Urgent Care and want to confirm they can image it before waiting. What do you ask?",
+        "ja": "週末のテニスで手首をひねって腫れていますが、命に関わる症状はありません。近所のUrgent Careに入り、待つ前に撮影できるか確認したいとき何と聞きますか？",
+        "ne": "सप्ताहान्तमा टेनिस खेल्दा नाडी मर्किएर सुन्नियो तर गम्भीर खतरा छैन। नजिकैको अर्जेन्ट केयरमा गएर पालो कुर्नुअघि फोटो खिच्ने सुविधा पक्का गर्न के सोध्नुहुन्छ?",
+        "zh": "周末打网球扭伤了手腕，有些肿但没有生命危险。你走进附近的 Urgent Care，想在排队前先确认能不能拍片，该怎么问？",
+        "ko": "주말에 테니스를 치다 손목을 삐어 부었지만 위급한 증상은 없습니다. 동네 어전트 케어에 들어가 대기하기 전 촬영이 가능한지 확인하려면 뭐라고 물어볼까요?"
+      },
+      "options": [
+        "Should I call an ambulance to the Emergency Room for my wrist?",
+        "Can you do wrist surgery right here at the desk?",
+        "Give me a hospital bed for a sprained wrist.",
+        "Do you guys do X-rays here at Urgent Care?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Minor sprains belong at Urgent Care rather than a costly hospital ER, and checking X-ray availability upfront saves waiting time.",
+        "ja": "軽い捻挫は高額な病院のERではなくUrgent Careが適しており、最初にレントゲンの有無を聞けば無駄に待たずに済みます。",
+        "ne": "सामान्य मर्काइको लागि महँगो ER जानुभन्दा अर्जेन्ट केयर उपयुक्त हुन्छ, र सुरुमै एक्स-रे छ कि छैन सोध्दा समय बच्छ।",
+        "zh": "普通扭伤适合去 Urgent Care 而非昂贵的医院急诊室，进门先确认能否拍 X 光最省时间。",
+        "ko": "가벼운 염좌는 비싼 응급실 대신 어전트 케어가 알맞고, 접수 전에 엑스레이 촬영 여부를 먼저 확인하면 시간을 아낄 수 있어요."
+      }
+    },
+    {
+      "id": "l71-q2",
+      "prompt": {
+        "en": "Before starting your routine cleaning, the dental hygienist asks: 'Any tooth sensitivity or jaw pain since your last cleaning?' Ice water has been stinging a back tooth on your lower left. How do you answer?",
+        "ja": "定期クリーニングの前に、歯科衛生士から「前回以降、歯がしみたり顎が痛んだりしますか？」と聞かれました。左下の奥歯に冷たい水がしみる場合、どう答えますか？",
+        "ne": "दाँत सफा गर्नुअघि हाइजिनिस्टले सोध्छिन्: 'अघिल्लो सफाइपछि दाँत सिरिङ्ग हुने वा बङ्गारा दुख्ने केही छ?' देब्रे तल्लो बंगारामा चिसो पानीले सिल्काउँछ भने के भन्नुहुन्छ?",
+        "zh": "开始常规洗牙前，洗牙师问：“上次洗牙后有牙齿敏感或下巴疼吗？”你左下方的后槽牙喝冰水一直刺痛，该怎么回答？",
+        "ko": "정기 스케일링을 시작하기 전 치과위생사가 '지난번 이후 이가 시리거나 턱 아픈 곳 있으셨나요?'라고 묻습니다. 왼쪽 아래 어금니가 찬물에 시리다면 어떻게 답할까요?"
+      },
+      "options": [
+        "Actually yeah, my bottom left molar has been sensitive to cold water.",
+        "My left down big tooth hates coldness.",
+        "No, everything is fine, please avoid cold water secretly.",
+        "I have a cavity crown in my jaw."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Pinpointing 'bottom left molar' and 'sensitive to cold water' tells the hygienist exactly where to be gentle and have the dentist check.",
+        "ja": "bottom left molar（左下の奥歯）と sensitive to cold water と具体的に伝えると、衛生士も気をつけてくれ、歯科医にも重点的に診てもらえます。",
+        "ne": "'bottom left molar' र 'sensitive to cold water' तोकेर भन्दा कुन दाँतमा ध्यान दिनुपर्छ भन्ने तुरुन्तै प्रस्ट हुन्छ।",
+        "zh": "准确说出 bottom left molar 和 sensitive to cold water，洗牙师就能轻柔避开并请牙医重点检查。",
+        "ko": "'bottom left molar'와 'sensitive to cold water'로 정확한 위치와 증상을 짚어 주면 조심해서 처치하고 의사도 바로 살펴볼 수 있어요."
+      }
+    },
+    {
+      "id": "l71-q3",
+      "prompt": {
+        "en": "The dentist begins working on a filling, and you still feel a sharp pinch because the anesthetic hasn't fully kicked in. You raise your left hand - what do you say?",
+        "ja": "虫歯の治療が始まりましたが、麻酔がまだ効ききっておらずチクッと痛みます。左手を挙げたあと、どう伝えますか？",
+        "ne": "डक्टरले दाँत भर्न थाल्दा लठ्याउने सुईले पूरा काम नगरेर अझै चस्कियो। देब्रे हात उठाएर के भन्नुहुन्छ?",
+        "zh": "牙医开始补牙时，因为麻药还没完全生效，你仍感到一阵刺痛。举起左手后该怎么说？",
+        "ko": "충치 치료가 시작됐는데 마취가 덜 돌아서 아직 따끔하게 느껴집니다. 왼손을 든 뒤 뭐라고 말할까요?"
+      },
+      "options": [
+        "Stop everything, your medicine is broken!",
+        "I will just endure the pain silently.",
+        "Sorry, I'm still feeling that a bit - could we give the numbing another minute?",
+        "Put me to sleep completely please."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Polite, immediate feedback ('still feeling that a bit') lets the dentist pause or add numbing right away.",
+        "ja": "still feeling that a bit と早めに穏やかに伝えれば、歯科医がすぐ手を止めて麻酔が効くのを待ったり追加したりしてくれます。",
+        "ne": "'still feeling that a bit' भनेर नम्रतापूर्वक तुरुन्तै जानकारी दिँदा डक्टरले रोकेर लठ्याउने औषधि थप्न वा कुर्न सक्छन्।",
+        "zh": "温和及时地说出 still feeling that a bit，牙医就会立刻暂停等待或补一点麻药。",
+        "ko": "'still feeling that a bit'이라고 바로 부드럽게 알리면 치과의사가 즉시 멈추고 마취가 돌기를 기다리거나 추가해 줘요."
+      }
+    },
+    {
+      "id": "l71-q4",
+      "prompt": {
+        "en": "On a free 15-minute intro call, a therapist asks: 'What's making you consider starting therapy right now?' How do you share your goal concisely?",
+        "ja": "無料の15分事前相談で、セラピストから「今回セラピーを検討されたきっかけは何ですか？」と聞かれました。簡潔に目的を伝える一言は？",
+        "ne": "१५ मिनेटको निःशुल्क परिचयात्मक कलमा थेरापिस्टले सोध्छन्: 'अहिले थेरापी सुरु गर्ने सोच के कारणले आयो?' आफ्नो उद्देश्य छोटकरीमा कसरी बताउनुहुन्छ?",
+        "zh": "在 15 分钟免费初访电话里，心理咨询师问：“是什么让你现在想开始咨询？”你如何简明说出自己的目标？",
+        "ko": "15분 무료 사전 통화에서 상담사가 '요즘 어떤 계기로 상담을 시작해 보려 하시나요?'라고 묻습니다. 목적을 간결하게 전달하려면 어떻게 답할까요?"
+      },
+      "options": [
+        "Tell me my entire personality in fifteen minutes.",
+        "Work stress and trouble sleeping lately - looking for practical tools.",
+        "I need a superbill receipt right now.",
+        "Everything since childhood in one sentence."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "A short summary of what's going on ('work stress and trouble sleeping') plus what you hope for ('practical tools') sets up a great fit check.",
+        "ja": "今の悩み（仕事のストレスと睡眠）と求めるサポート（実践的な対処法）を端的に伝えると、相性確認がとてもスムーズに進みます。",
+        "ne": "अहिलेको समस्या (कामको तनाव र निद्रा) र खोजेको मद्दत (व्यावहारिक उपाय) छोटोमा राख्दा कुराकानी सहज हुन्छ।",
+        "zh": "简短概括困扰（工作压力与睡眠）加上期望（实用方法），最利于在初访通话中高效确认是否合拍。",
+        "ko": "현재 겪는 어려움(업무 스트레스와 수면 문제)과 바라는 방향(실질적인 도구)을 짧게 짚어 주면 합이 맞는지 확인하기가 훨씬 수월해요."
+      }
+    },
+    {
+      "id": "l71-q5",
+      "prompt": {
+        "en": "You really like a therapist on your intro call and want to know whether they bill your insurance directly or give itemized receipts you can submit for partial payback. What do you ask?",
+        "ja": "事前電話で話したセラピストがとても合いそうで、保険がそのまま使えるか、あるいは還付申請用の明細が出るか確認したいです。何と聞きますか？",
+        "ne": "परिचयात्मक कलमा थेरापिस्ट मन पर्यो र अब उहाँ इन-नेटवर्कमा हुनुहुन्छ कि बिमा सोधभर्नाको लागि बिल दिनुहुन्छ भनी सोध्न चाहनुहुन्छ। के भन्नुहुन्छ?",
+        "zh": "初访电话里你觉得这位咨询师很合拍，想确认对方是直接走保险网络，还是能开具明细收据供你向保险申请报销。该怎么问？",
+        "ko": "사전 통화에서 상담사가 마음에 들어 보험이 바로 적용되는지, 아니면 사후 환급용 영수증을 주는지 확인하고 싶어요. 어떻게 물어볼까요?"
+      },
+      "options": [
+        "Can you make your therapy free for me?",
+        "Do you have a hospital copay machine?",
+        "Why don't therapists take every insurance?",
+        "Are you in-network, or do you provide a superbill for out-of-network reimbursement?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Many private-practice therapists are out-of-network but issue a monthly 'superbill' so your insurance can reimburse part of the fee.",
+        "ja": "個人開業のセラピストはネットワーク外でも毎月 superbill（還付用明細書）を発行してくれることが多く、この一文で両方確認できます。",
+        "ne": "धेरै निजी थेरापिस्टहरू आउट-अफ-नेटवर्क भए पनि बिमाबाट पैसा फिर्ता माग्न मिल्ने 'superbill' दिन्छन्, यो प्रश्नले दुवै प्रस्ट पार्छ।",
+        "zh": "许多私人执业咨询师虽不在保险网络内，但会提供月度 superbill 让你申请部分报销，这样问最专业清楚。",
+        "ko": "개인 상담사는 네트워크 외인 경우가 많지만 매달 'superbill'을 발급해 주어 보험 환급을 받을 수 있으니 이렇게 물어보면 정확해요."
+      }
+    }
+  ],
+  "prevLesson": {
+    "lessonNumber": 70,
+    "title": "Nurse Intake, Describing Symptoms & Doctor Questions",
+    "localizedTitle": {
+      "en": "Nurse Intake, Describing Symptoms & Doctor Questions",
+      "ja": "看護師の問診・症状の伝え方・医師への質問",
+      "ne": "नर्सको प्रारम्भिक जाँच, लक्षण बताउने तरिका र डक्टरसँगका प्रश्नहरू",
+      "zh": "护士问诊、描述症状与咨询医生",
+      "ko": "간호사 예진, 증상 설명과 의사에게 질문하기"
+    }
+  },
+  "nextLesson": {
+    "lessonNumber": 72,
+    "title": "Official Forms, DMV Counters & Status Documents",
+    "localizedTitle": {
+      "en": "Official Forms, DMV Counters & Status Documents",
+      "ja": "公的書類・DMV窓口・滞在ステータス書類の手続き",
+      "ne": "सरकारी फारम, DMV काउन्टर र स्टाटस सम्बन्धी कागजातहरू",
+      "zh": "官方表格、车管所（DMV）窗口与身份证明文件",
+      "ko": "공식 서류, DMV 창구와 체류 신분 서류 처리하기"
+    }
+  }
+}

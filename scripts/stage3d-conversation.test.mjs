@@ -5,13 +5,29 @@ import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { createServer } from 'vite'
 
+const modelIds = ['brunette', 'david', 'avaturn', 'avatarsdk']
+
 test('all 4 rigged humanoid GLB assets are bundled locally in public/models/avatars', () => {
-  for (const file of ['brunette.glb', 'david.glb', 'avaturn.glb', 'avatarsdk.glb', 'LICENSE.txt']) {
+  for (const file of [...modelIds.map(id => `${id}.glb`), 'LICENSE.txt']) {
     const url = new URL(`../public/models/avatars/${file}`, import.meta.url)
     assert.ok(existsSync(url), `missing ${file}`)
     assert.ok(statSync(url).size > 100, `${file} must be non-empty`)
   }
 })
+
+for (const base of ['/', '/artico-web/']) {
+  test(`cast model URLs respect the Vite base ${base}`, async () => {
+    const vite = await createServer({ base, appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
+    try {
+      const { castModelURL } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/castRegistry.ts')
+      for (const id of modelIds) {
+        assert.equal(castModelURL(id), `${base}models/avatars/${id}.glb`)
+      }
+    } finally {
+      await vite.close()
+    }
+  })
+}
 
 test('3D situation-adaptive blocking director, personalized props, poses, and Other Half editorial visuals work cleanly', async () => {
   const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
@@ -281,20 +297,23 @@ test('3D situation-adaptive blocking director, personalized props, poses, and Ot
   }
 })
 
-test('all 92 Social Fluency scenes across Chapters 1-46 have hand-directed blueprints, valid clearances, and 100% pooled GPU resources', async () => {
+test('all 145 Social Fluency lessons render a complete first frame, with safe 3D spacing and pooled resources for spoken scenes', async () => {
   const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
   try {
     const THREE = await vite.ssrLoadModule('three')
     const { resolveBackdropTheme } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/StageCharacters.tsx')
     const { CHAPTER_SCENES_01_TO_46 } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes01To46.ts')
+    const { ConversationCard } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/StudyBlocks.tsx')
     const { resolveStageDirectorPlan, populateEnvironment3D } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/environments3d.ts')
     const { getPoolStats } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/geoMatPool.ts')
 
-    let totalScenesChecked = 0
+    let directedScenes = 0
+    const emailThreads = []
+    const threeSpeakerScenes = []
     let totalMeshesBuilt = 0
     const plansById = new Map()
 
-    for (let ch = 1; ch <= 46; ch++) {
+    for (let ch = 1; ch <= 145; ch++) {
       const lessonUrl = new URL(`../public/social-fluency/lessons/lesson-${ch}.json`, import.meta.url)
       assert.ok(existsSync(lessonUrl), `missing lesson-${ch}.json`)
       const lesson = JSON.parse(readFileSync(lessonUrl, 'utf8'))
@@ -307,21 +326,34 @@ test('all 92 Social Fluency scenes across Chapters 1-46 have hand-directed bluep
       assert.ok(convBlocks.length >= 2, `lesson ${ch} should have at least 2 conversation blocks`)
 
       for (const block of convBlocks) {
-        totalScenesChecked += 1
-        assert.ok(
-          CHAPTER_SCENES_01_TO_46[block.id],
-          `missing explicit director blueprint in CHAPTER_SCENES_01_TO_46 for ${block.id}`
-        )
+        // Render the same entry point as the lesson, before any 3D imports or model downloads.
+        const html = renderToStaticMarkup(createElement(ConversationCard, { lesson, block, lang: 'en' }))
+        if (block.mode === 'email-thread') {
+          emailThreads.push(block.id)
+          assert.ok(html.includes('ar-email-thread') && !html.includes('pia-scene-world'), block.id)
+          assert.ok(block.emails.length > 0, `missing messages in ${block.id}`)
+          for (const email of block.emails) assert.ok(html.includes(`id="line-${email.id}"`), email.id)
+          continue
+        }
+        if (ch <= 46) {
+          directedScenes += 1
+          assert.ok(CHAPTER_SCENES_01_TO_46[block.id], `missing explicit director blueprint for ${block.id}`)
+        }
+        assert.ok(html.includes('pia-backdrop-svg'), `missing immediate backdrop in ${block.id}`)
+        assert.ok(html.includes('pia-bubble-lines') && html.includes('pia-floating-stepper'), block.id)
+        for (const turn of block.turns) assert.ok(html.includes(`id="line-${turn.id}"`), turn.id)
 
         // Derive left/right actor counts matching PhrasesInActionPlayer
         const actorMap = new Map()
         for (const t of block.turns || []) {
           const k = `${t.speakerIndex}:${t.who}`
-          if (!actorMap.has(k) && actorMap.size < 3) {
+          if (!actorMap.has(k)) {
             actorMap.set(k, { who: t.who, side: t.side })
           }
         }
         const all = Array.from(actorMap.values())
+        if (all.length === 3) threeSpeakerScenes.push(block.id)
+        assert.equal(html.match(/pia-fullbody-svg/g)?.length, all.length, `missing first-frame speaker in ${block.id}`)
         const left = all.filter((a) => a.side === 'left')
         const right = all.filter((a) => a.side === 'right')
         if (left.length === 0 && right.length >= 2) left.push(right.shift())
@@ -342,6 +374,8 @@ test('all 92 Social Fluency scenes across Chapters 1-46 have hand-directed bluep
           block.id
         )
         plansById.set(block.id, plan)
+        assert.equal(plan.leftSlots.length, left.length, `left actor slots in ${block.id}`)
+        assert.equal(plan.rightSlots.length, right.length, `right actor slots in ${block.id}`)
 
         // Verify pairwise horizontal actor separation >= 0.50m (and >= 0.72m for 2-actor scenes)
         const allSlots = [...plan.leftSlots, ...plan.rightSlots]
@@ -386,21 +420,24 @@ test('all 92 Social Fluency scenes across Chapters 1-46 have hand-directed bluep
       }
     }
 
-    assert.equal(totalScenesChecked, 92, 'expected exactly 92 directed scenes across Chapters 1-46')
+    assert.equal(directedScenes, 92, 'expected exactly 92 directed scenes across Chapters 1-46')
+    assert.equal(plansById.size, 289, 'expected 289 distinct spoken scenes across Chapters 1-145')
+    assert.deepEqual(threeSpeakerScenes, ['l2-conv-2'])
+    assert.deepEqual(emailThreads, ['l74-conv-1'])
 
-    // Verify pool efficiency across ALL 92 environments combined
+    // Verify pool efficiency across all spoken environments combined
     const stats = getPoolStats()
     assert.ok(
       stats.materials <= 460,
-      `material pool should stay bounded across all 92 scenes, got ${stats.materials}`
+      `material pool should stay bounded across all scenes, got ${stats.materials}`
     )
     assert.ok(
       totalMeshesBuilt / stats.materials >= 10,
-      `expected >=10x material reuse across 92 scenes (${totalMeshesBuilt} meshes / ${stats.materials} mats)`
+      `expected >=10x material reuse across all scenes (${totalMeshesBuilt} meshes / ${stats.materials} mats)`
     )
     assert.ok(
       stats.cylinders <= 45,
-      `cylinder geometry pool should stay compact across all 92 scenes, got ${stats.cylinders}`
+      `cylinder geometry pool should stay compact across all scenes, got ${stats.cylinders}`
     )
 
     // Spot-check signature scene directions across Chapters 1-46

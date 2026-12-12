@@ -12,6 +12,8 @@ export interface SpeakOptions {
   rate?: number;
   audioUrl?: string;
   recordingId?: string;
+  /** A practice card can keep its one buffered recording between plays. */
+  replay?: { element?: HTMLAudioElement; url?: string };
   startAt?: number;
   onStart?: () => void;
   onEnd?: () => void;
@@ -469,12 +471,20 @@ function playRecording(url: string, token: number, opts: SpeakOptions): void {
   };
   let audio: HTMLAudioElement;
   try {
-    if (preparedAudio?.url === url) {
+    const replay = opts.replay;
+    if (replay?.url === url && replay.element && !replay.element.error) {
+      audio = replay.element;
+      if (audio.currentTime > 0) audio.currentTime = 0;
+    } else if (preparedAudio?.url === url) {
       audio = preparedAudio.element;
       preparedAudio = null;
     } else {
       discardPreparedAudio();
       audio = recordingElement(url);
+    }
+    if (replay) {
+      replay.url = url;
+      replay.element = audio;
     }
     audio.playbackRate = opts.rate ?? (opts.slow ? 0.78 : 1);
   } catch {
@@ -496,7 +506,8 @@ function playRecording(url: string, token: number, opts: SpeakOptions): void {
   audio.onplaying = () => {
     if (activeAudio !== audio || activeToken !== token) return;
     activeAudioPlaying = true;
-    tryAttachAudioAnalyser(audio);
+    // Practice has no lip sync. Keep its reusable element on the native audio path.
+    if (!opts.replay) tryAttachAudioAnalyser(audio);
     if (!startedNotified) {
       startedNotified = true;
       opts.onStart?.();
@@ -565,6 +576,11 @@ export function speak(text: string, opts: SpeakOptions = {}): () => void {
 
   playWithRecording(cleaned, myToken, opts, () => {
     if (!cleaned || !isSpeechSupported()) {
+      // A failed practice clip must not be treated as the end of a successful loop.
+      if (opts.replay && opts.onError) {
+        opts.onError();
+        return;
+      }
       opts.onStart?.();
       if (typeof window !== 'undefined' && opts.onEnd) {
         activeTimer = window.setTimeout(() => {

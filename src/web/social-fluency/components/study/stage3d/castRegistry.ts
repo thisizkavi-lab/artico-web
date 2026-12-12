@@ -48,12 +48,9 @@ export interface CastCharacterSpec {
   stubbleStrength?: number;
 }
 
-const MODEL_PATHS: Record<BaseModelId, string> = {
-  brunette: '/models/avatars/brunette.glb',
-  david: '/models/avatars/david.glb',
-  avaturn: '/models/avatars/avaturn.glb',
-  avatarsdk: '/models/avatars/avatarsdk.glb',
-};
+export function castModelURL(modelId: BaseModelId): string {
+  return `${import.meta.env?.BASE_URL ?? '/'}models/avatars/${modelId}.glb`;
+}
 
 /**
  * Clean posture-only retargeting (no spine stretching or uneven hip/eye rescaling;
@@ -189,33 +186,6 @@ const poseGroundingCache = new Map<
   string,
   { groundShift: number; crownWorldY: number }
 >();
-
-let preloadScheduled = false;
-
-/**
- * Silently warms all 4 compact GLB avatar templates during browser idle time so
- * navigating across Chapters 1-46 renders new scenes instantaneously.
- */
-export function preloadAllCastTemplates(): void {
-  if (preloadScheduled || typeof window === 'undefined') return;
-  preloadScheduled = true;
-  const run = () => {
-    const ids: BaseModelId[] = ['brunette', 'david', 'avaturn', 'avatarsdk'];
-    ids.forEach((id) => {
-      void loadBaseTemplate(id).catch(() => {
-        /* ignore background preload failures */
-      });
-    });
-  };
-  const win = window as Window & {
-    requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
-  };
-  if (typeof win.requestIdleCallback === 'function') {
-    win.requestIdleCallback(run, { timeout: 2200 });
-  } else {
-    window.setTimeout(run, 600);
-  }
-}
 
 /**
  * Returns deterministic floor-grounding shift and head-crown height for a posed
@@ -354,7 +324,7 @@ function loadBaseTemplate(modelId: BaseModelId): Promise<LoadedModelTemplate> {
   const existing = templatePromises.get(modelId);
   if (existing) return existing;
 
-  const url = MODEL_PATHS[modelId];
+  const url = castModelURL(modelId);
   const promise = loader.loadAsync(url).then((gltf) => {
     gltf.scene.traverse((node) => {
       if ((node as THREE.Bone).isBone) {
@@ -418,6 +388,8 @@ function loadBaseTemplate(modelId: BaseModelId): Promise<LoadedModelTemplate> {
     };
   });
 
+  // A temporary network failure shouldn't disable an actor for the whole session.
+  void promise.catch(() => templatePromises.delete(modelId));
   templatePromises.set(modelId, promise);
   return promise;
 }

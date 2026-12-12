@@ -2,11 +2,9 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import type { AvatarKey } from '../../../types/course';
 import { getLiveSpeechSync } from '../../../lib/speech';
-import { isArticoIOS } from '../../../../iosCourseHost';
 import type { BackdropTheme, CharacterPose } from '../StageCharacters';
 import {
   createCastActor3D,
-  preloadAllCastTemplates,
   resolveCachedPoseGrounding,
   type InstantiatedActor3D,
 } from './castRegistry';
@@ -163,7 +161,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
   const [webglFailed, setWebglFailed] = useState(false);
 
   // Kept in refs so scrolling offscreen pauses GPU frames at 0fps WITHOUT tearing down the scene
-  const isVisibleRef = useRef(!isArticoIOS || typeof IntersectionObserver === 'undefined');
+  const isVisibleRef = useRef(typeof IntersectionObserver === 'undefined');
   const stageIdRef = useRef<number | null>(null);
   const boostUntilMsRef = useRef(0);
 
@@ -266,8 +264,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
           boostUntilMsRef.current = performance.now() + 260;
           stage3DRenderHub.markDirty(stageIdRef.current);
         }
-      },
-      { rootMargin: isArticoIOS ? '0px' : '260px 0px' }
+      }
     );
     obs.observe(el);
     return () => obs.disconnect();
@@ -508,7 +505,11 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         runtimeActors.push(actor);
       }
 
-      if (!isArticoIOS) preloadAllCastTemplates();
+      // Allow parallel shader compilation before handing off the illustrated stage.
+      if (hub.renderer.extensions.has('KHR_parallel_shader_compile')) {
+        await hub.renderer.compileAsync(scene, camera);
+        if (cancelled) return;
+      }
 
       emitProjectedAnchors();
       boostUntilMsRef.current = performance.now() + 450;
@@ -524,11 +525,18 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
           liveStateRef.current.isSpeechActive ||
           performance.now() < boostUntilMsRef.current,
         animate: animateFrame,
+        onRenderError: () => {
+          if (cancelled) return;
+          onReadyChange?.(false);
+          setWebglFailed(true);
+        },
+        onFirstFrame: () => {
+          if (cancelled) return;
+          setIsReady(true);
+          onReadyChange?.(true);
+        },
       });
       stageIdRef.current = registeredId;
-      stage3DRenderHub.renderImmediate(registeredId);
-      setIsReady(true);
-      onReadyChange?.(true);
     };
 
     const animateFrame = (nowSec: number, dt: number) => {

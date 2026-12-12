@@ -24,6 +24,8 @@ export interface RegisteredStage3D {
   getSize: () => { width: number; height: number };
   isVisible: () => boolean;
   isHighPriority: () => boolean;
+  onFirstFrame?: () => void;
+  onRenderError: () => void;
   animate: (nowSec: number, dt: number) => void;
   lastRenderMs: number;
   lastTickSec: number;
@@ -143,18 +145,6 @@ class Stage3DRenderHub {
     this.scheduleLoop();
   }
 
-  public renderImmediate(id: number): void {
-    const st = this.stages.get(id);
-    if (!st) return;
-    const ready = this.ensureRenderer();
-    if (!ready) return;
-    const nowMs = typeof performance !== 'undefined' ? performance.now() : 0;
-    this.renderSingleStage(ready.renderer, st, nowMs, 1 / 60);
-    st.lastRenderMs = nowMs;
-    st.lastTickSec = nowMs / 1000;
-    st.dirty = false;
-  }
-
   private scheduleLoop(): void {
     if (this.rafId !== null || typeof window === 'undefined') return;
     if (typeof document !== 'undefined' && document.hidden) return;
@@ -189,8 +179,7 @@ class Stage3DRenderHub {
       this.bufW = width;
       this.bufH = height;
       this.bufDpr = dpr;
-      renderer.setPixelRatio(dpr);
-      renderer.setSize(width, height, false);
+      renderer.setDrawingBufferSize(width, height, dpr);
     }
 
     if (
@@ -204,6 +193,8 @@ class Stage3DRenderHub {
     st.animate(nowMs / 1000, dt);
     renderer.render(st.scene, st.camera);
     st.ctx2d.drawImage(renderer.domElement, 0, 0, backingW, backingH);
+    st.onFirstFrame?.();
+    st.onFirstFrame = undefined;
   }
 
   private tick = (nowMs: number): void => {
@@ -212,15 +203,14 @@ class Stage3DRenderHub {
     if (this.stages.size === 0) return;
 
     const ready = this.ensureRenderer();
-    if (!ready) return;
+    if (!ready || ready.renderer.getContext().isContextLost()) return;
 
     let anyVisible = false;
     const nowSec = nowMs / 1000;
 
     for (const st of this.stages.values()) {
-      const visible = st.isVisible();
-      if (!visible && !st.dirty) continue;
-      if (visible) anyVisible = true;
+      if (!st.isVisible()) continue;
+      anyVisible = true;
 
       const highPrio = st.isHighPriority();
       const elapsedMs = nowMs - st.lastRenderMs;
@@ -233,7 +223,14 @@ class Stage3DRenderHub {
       st.lastTickSec = nowSec;
       st.lastRenderMs = nowMs;
       st.dirty = false;
-      this.renderSingleStage(ready.renderer, st, nowMs, dt);
+      // A failed frame should leave this conversation illustrated and the others running.
+      try {
+        this.renderSingleStage(ready.renderer, st, nowMs, dt);
+      } catch (error) {
+        this.unregister(st.id);
+        st.onRenderError();
+        console.warn('Conversation switched to illustration', error);
+      }
     }
 
     if (anyVisible) {

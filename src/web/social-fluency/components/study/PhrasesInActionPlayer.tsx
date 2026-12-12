@@ -32,7 +32,12 @@ import type { ActorScreenAnchor3D } from './stage3d/Stage3DWorld';
 import { isArticoIOS } from '../../../iosCourseHost';
 import './phrases-in-action-player.css';
 
-const LazyStage3DWorld = React.lazy(() => import('./stage3d/Stage3DWorld'));
+// Keep the illustrated player fully interactive even if the optional chunk fails.
+const LazyStage3DWorld = React.lazy(() =>
+  import('./stage3d/Stage3DWorld').catch(() => ({ default: () => null }))
+);
+const SceneBackdrop = React.memo(StageBackdropSvg);
+const SceneCharacter = React.memo(StageCharacterSvg);
 
 let cachedClientWebGL: boolean | null = null;
 
@@ -43,16 +48,9 @@ function detectClientWebGL(): boolean {
   }
   try {
     const canvas = document.createElement('canvas');
-    const gl =
-      window.WebGLRenderingContext &&
-      (canvas.getContext('webgl2') || canvas.getContext('webgl'));
+    const gl = canvas.getContext('webgl2', { failIfMajorPerformanceCaveat: true });
     cachedClientWebGL = Boolean(gl);
-    if (gl && 'getExtension' in gl) {
-      const loseCtx = (gl as WebGLRenderingContext).getExtension(
-        'WEBGL_lose_context'
-      );
-      loseCtx?.loseContext();
-    }
+    gl?.getExtension('WEBGL_lose_context')?.loseContext();
     return cachedClientWebGL;
   } catch {
     cachedClientWebGL = false;
@@ -157,21 +155,31 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   const [liveTurnFrac, setLiveTurnFrac] = useState<number>(0);
   const [playProgress, setPlayProgress] = useState<number>(0);
   const [mount3DStage, setMount3DStage] = useState(false);
-  const [nativeStageReady, setNativeStageReady] = useState(false);
+  const [stageReady, setStageReady] = useState(false);
   const [actorAnchors, setActorAnchors] = useState<
     Record<string, ActorScreenAnchor3D>
   >({});
   const sceneWorldRef = useRef<HTMLDivElement>(null);
-  const use3DStage = mount3DStage && (!isArticoIOS || nativeStageReady);
+  const use3DStage = mount3DStage && stageReady;
 
   useEffect(() => {
     const scene = sceneWorldRef.current;
-    if (!isArticoIOS || !scene || typeof IntersectionObserver === 'undefined') {
+    if (!scene || typeof IntersectionObserver === 'undefined') {
       setMount3DStage(detectClientWebGL());
       return;
     }
 
     const viewport = scene.closest('main');
+    if (!isArticoIOS) {
+      const observer = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        observer.disconnect();
+        setMount3DStage(detectClientWebGL());
+      }, { root: viewport, rootMargin: '560px 0px' });
+      observer.observe(scene);
+      return () => observer.disconnect();
+    }
+
     const scrollTarget = viewport ?? window;
     let nearViewport = false;
     let timer: number | undefined;
@@ -645,8 +653,13 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     [leftActors, rightActors, activeTurn]
   );
 
-  const bubble3DStyle = useMemo<React.CSSProperties | undefined>(() => {
-    if (!use3DStage) return undefined;
+  const bubbleStyle = useMemo(() => {
+    // Keep the bubble above the characters even on a slow connection.
+    if (!use3DStage) {
+      const side = isBubblePointingRight ? rightActors : leftActors;
+      const offset = side.length > 1 ? (side[0] === activeStageActor ? 18 : 42) : 25;
+      return { '--pia-bubble-x': `${isBubblePointingRight ? 100 - offset : offset}%` } as React.CSSProperties;
+    }
     const anchor = activeStageActor
       ? actorAnchors[activeStageActor.key]
       : undefined;
@@ -665,11 +678,9 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
     return {
       '--pia-bubble-x': `${clampedX}%`,
-      '--pia-bubble-bias': `-${clampedX}%`,
-      '--pia-tail-x': `${clampedX}%`,
       '--pia-bubble-bottom': `${bottomPct}%`,
     } as React.CSSProperties;
-  }, [use3DStage, activeStageActor, actorAnchors, isBubblePointingRight]);
+  }, [use3DStage, activeStageActor, actorAnchors, isBubblePointingRight, leftActors, rightActors]);
 
   // Sentence-level active spoken focus when a turn spans multiple sentences
   const bubbleSentences = useMemo(
@@ -730,47 +741,106 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
           {settingText && <p className="pia-topic-subtext">{settingText}</p>}
         </div>
 
-        <button
-          type="button"
-          className={`ar-play ar-play-progress${isPlaying ? ' is-playing' : ''}`}
-          title={playBtnTitle}
-          aria-label={`${playBtnTitle}: ${titleText}`}
-          aria-pressed={isPlaying}
-          data-progress={Math.round(playProgress * 100)}
-          onClick={handleTogglePlay}
-        >
-          <svg className="ar-play-ring" viewBox="0 0 44 44" aria-hidden="true">
-            <circle
-              className="ar-play-ring-track"
-              cx="22"
-              cy="22"
-              r={PLAY_RING_RADIUS}
-            />
-            <circle
-              className="ar-play-ring-arc"
-              cx="22"
-              cy="22"
-              r={PLAY_RING_RADIUS}
-              strokeDasharray={PLAY_RING_CIRCUMFERENCE}
-              strokeDashoffset={PLAY_RING_CIRCUMFERENCE * (1 - playProgress)}
-              style={{ opacity: playProgress > 0.001 ? 1 : 0 }}
-            />
-          </svg>
-          <span className="ar-play-core" aria-hidden="true">
-            {isPlaying ? <PauseBarsSvg /> : <PlayOrSpeakerSvg full />}
-          </span>
-        </button>
+        <div className="pia-controls">
+          {turns.length > 1 && (
+            <div
+              className="pia-floating-stepper"
+              role="group"
+              aria-label="Conversation lines"
+            >
+              <button
+                type="button"
+                className="pia-step-arrow"
+                disabled={currentTurnIdx === 0}
+                onClick={() => handleStepToTurn(currentTurnIdx - 1)}
+                aria-label="Previous line"
+              >
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M10 3.5 5.5 8 10 12.5"
+                    stroke="currentColor"
+                    strokeWidth="1.9"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </button>
+              <span className="pia-step-count">
+                {currentTurnIdx + 1} / {turns.length}
+              </span>
+              <button
+                type="button"
+                className="pia-step-arrow"
+                disabled={currentTurnIdx >= turns.length - 1}
+                onClick={() => handleStepToTurn(currentTurnIdx + 1)}
+                aria-label="Next line"
+              >
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 3.5 10.5 8 6 12.5"
+                    stroke="currentColor"
+                    strokeWidth="1.9"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+          )}
+          <button
+            type="button"
+            className={`ar-play ar-play-progress${isPlaying ? ' is-playing' : ''}`}
+            title={playBtnTitle}
+            aria-label={`${playBtnTitle}: ${titleText}`}
+            aria-pressed={isPlaying}
+            data-progress={Math.round(playProgress * 100)}
+            onClick={handleTogglePlay}
+          >
+            <svg className="ar-play-ring" viewBox="0 0 44 44" aria-hidden="true">
+              <circle
+                className="ar-play-ring-track"
+                cx="22"
+                cy="22"
+                r={PLAY_RING_RADIUS}
+              />
+              <circle
+                className="ar-play-ring-arc"
+                cx="22"
+                cy="22"
+                r={PLAY_RING_RADIUS}
+                strokeDasharray={PLAY_RING_CIRCUMFERENCE}
+                strokeDashoffset={PLAY_RING_CIRCUMFERENCE * (1 - playProgress)}
+                style={{ opacity: playProgress > 0.001 ? 1 : 0 }}
+              />
+            </svg>
+            <span className="ar-play-core" aria-hidden="true">
+              {isPlaying ? <PauseBarsSvg /> : <PlayOrSpeakerSvg full />}
+            </span>
+          </button>
+        </div>
       </div>
 
       {/* Single Immersive Environment Stage (3D WebGL Cast + Graceful 2D Fallback) */}
       <div
         ref={sceneWorldRef}
-        className={`pia-scene-world${use3DStage ? ' is-stage-3d' : isArticoIOS ? ' is-stage-pending' : ''}${
+        className={`pia-scene-world${use3DStage ? ' is-stage-3d' : ' is-stage-pending'}${
           rightActors.length >= 2 ? ' has-two-right' : ''
         }${leftActors.length >= 2 ? ' has-two-left' : ''}`}
         data-backdrop-theme={backdropTheme}
       >
-        {!use3DStage && <StageBackdropSvg theme={backdropTheme} />}
+        <SceneBackdrop theme={backdropTheme} />
         {mount3DStage && (
           <Suspense fallback={null}>
             <LazyStage3DWorld
@@ -785,7 +855,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
               isSpeechActive={isSpeechActive}
               turnProgress={isSpeechActive ? liveTurnFrac : null}
               onActorAnchors={setActorAnchors}
-              onReadyChange={isArticoIOS ? setNativeStageReady : undefined}
+              onReadyChange={setStageReady}
             />
           </Suspense>
         )}
@@ -815,7 +885,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
                 title={actor.who}
               >
                 {!use3DStage && (
-                  <StageCharacterSvg
+                  <SceneCharacter
                     avatar={actor.avatar}
                     who={actor.who}
                     speakerIndex={actor.speakerIndex}
@@ -860,7 +930,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
                 title={actor.who}
               >
                 {!use3DStage && (
-                  <StageCharacterSvg
+                  <SceneCharacter
                     avatar={actor.avatar}
                     who={actor.who}
                     speakerIndex={actor.speakerIndex}
@@ -882,12 +952,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
         {/* 3D-Head-Anchored Speech Bubble with Live Voice Sync */}
         {activeTurn && (
-          <div
-            className={`pia-stage-bubble-zone ${
-              isBubblePointingRight ? 'points-right' : 'points-left'
-            }${use3DStage ? ' is-anchored-3d' : ''}`}
-            style={bubble3DStyle}
-          >
+          <div className="pia-stage-bubble-zone" style={bubbleStyle}>
             <button
               key={activeTurn.id || currentTurnIdx}
               id={`line-${activeTurn.id}`}
@@ -898,43 +963,10 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
               onClick={handleReplayCurrentLine}
               aria-label={`${activeTurn.who}: ${activeTurn.en}`}
             >
-              {use3DStage ? (
-                <svg
-                  className="pia-bubble-tail is-tail-down"
-                  viewBox="0 0 24 14"
-                  aria-hidden="true"
-                >
-                  <polygon points="3,0 21,0 12,13" className="pia-tail-fill" />
-                  <polyline
-                    points="3.5,0.5 12,13 20.5,0.5"
-                    className="pia-tail-stroke"
-                  />
-                </svg>
-              ) : !isBubblePointingRight ? (
-                <svg
-                  className="pia-bubble-tail is-tail-left"
-                  viewBox="0 0 22 22"
-                  aria-hidden="true"
-                >
-                  <polygon points="22,2 3,5 22,19" className="pia-tail-fill" />
-                  <polyline
-                    points="20,3.2 3,5 20,17.8"
-                    className="pia-tail-stroke"
-                  />
-                </svg>
-              ) : (
-                <svg
-                  className="pia-bubble-tail is-tail-right"
-                  viewBox="0 0 22 22"
-                  aria-hidden="true"
-                >
-                  <polygon points="0,2 19,5 0,19" className="pia-tail-fill" />
-                  <polyline
-                    points="2,3.2 19,5 2,17.8"
-                    className="pia-tail-stroke"
-                  />
-                </svg>
-              )}
+              <svg className="pia-bubble-tail" viewBox="0 0 24 14" aria-hidden="true">
+                <polygon points="3,0 21,0 12,13" className="pia-tail-fill" />
+                <polyline points="3.5,0.5 12,13 20.5,0.5" className="pia-tail-stroke" />
+              </svg>
 
               <span className="pia-bubble-body-row">
                 <span className="pia-bubble-lines" lang="en">
@@ -978,65 +1010,6 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
                   aria-hidden="true"
                 />
               )}
-            </button>
-          </div>
-        )}
-
-        {/* Whisper-Minimal Floating Step Pill inside bottom edge of scene */}
-        {turns.length > 1 && (
-          <div
-            className="pia-floating-stepper"
-            role="group"
-            aria-label="Conversation lines"
-          >
-            <button
-              type="button"
-              className="pia-step-arrow"
-              disabled={currentTurnIdx === 0}
-              onClick={() => handleStepToTurn(currentTurnIdx - 1)}
-              aria-label="Previous line"
-            >
-              <svg
-                width="14"
-                height="14"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-              >
-                <path
-                  d="M10 3.5 5.5 8 10 12.5"
-                  stroke="currentColor"
-                  strokeWidth="1.9"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            </button>
-            <span className="pia-step-count">
-              {currentTurnIdx + 1} / {turns.length}
-            </span>
-            <button
-              type="button"
-              className="pia-step-arrow"
-              disabled={currentTurnIdx >= turns.length - 1}
-              onClick={() => handleStepToTurn(currentTurnIdx + 1)}
-              aria-label="Next line"
-            >
-              <svg
-                width="14"
-                height="14"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-              >
-                <path
-                  d="M6 3.5 10.5 8 6 12.5"
-                  stroke="currentColor"
-                  strokeWidth="1.9"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
             </button>
           </div>
         )}

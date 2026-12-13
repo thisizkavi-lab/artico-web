@@ -90,6 +90,15 @@ test('every studio actor can speak, listen and sit with independent facial anima
         assert.ok(Math.abs(partner.head.quaternion.length() - 1) < 0.001)
       }
     }
+    // Real wrist targeting changes joint positions, not just a gesture weight.
+    const driver=await createCastActor3D('emma','seated-lounge',.4);
+    const hand=driver.group.getObjectByName('Bip01_L_Hand');
+    const elbow=driver.group.getObjectByName('Bip01_L_Forearm');
+    const target=hand.getWorldPosition(hand.position.clone()).lerp(elbow.getWorldPosition(hand.position.clone()),.18);
+    driver.reachHand('L',target);
+    assert.ok(hand.getWorldPosition(hand.position.clone()).distanceTo(target)<.035,'reachable wrist target');
+    for(let i=0;i<30;i++){driver.animate(1/30,0,0,0,0);driver.reachHand('L',target);}
+    assert.ok(hand.getWorldPosition(hand.position.clone()).distanceTo(target)<.055,'stable wrist target across mixer frames');
     // A scene may change the outfit without changing a character's portrait or animation rig.
     const original = await createCastActor3D('ben', 'standing', .4)
     const clothed = await createCastActor3D('ben', 'standing', .4, 'sam')

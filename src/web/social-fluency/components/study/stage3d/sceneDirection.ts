@@ -19,6 +19,7 @@ export interface ActorCue {
   brow?: number;
   gesture?: number;
   roll?: number;
+  focus?: string;
 }
 export interface SceneDirection {
   facts: string;
@@ -153,8 +154,30 @@ export function sceneWardrobe(blockId: string | undefined, who: string): AvatarK
   return blockId ? SCENE_DIRECTIONS[blockId]?.wardrobe?.[who] : undefined;
 }
 
+const OBJECT_FOCUS: Record<string,Record<string,string>> = {
+  'l96-c1-t2': {Jake:'may-spike'},
+  'l96-c1-t3': {Rohan:'may-spike', Jake:'may-spike'},
+  'l108-c2-t1': {Emma:'green-compost-bin'},
+  'l108-c2-t2': {Jisoo:'green-compost-bin', Emma:'green-compost-bin'},
+  'l110-c1-t2': {Asha:'phone'},
+  'l116-c1-t1': {Sam:'iced-matcha'},
+  'l116-c1-t2': {Minho:'iced-matcha'},
+  'l117-c1-t1': {Ben:'twenty-dollar-sandwich'},
+  'l117-c1-t3': {Ben:'tip-tablet-pivot', Momo:'tip-tablet-pivot'},
+  'l119-c1-t1': {Emma:'secondhand-coffee-table'},
+  'l119-c1-t3': {Emma:'pasta-maker', Jisoo:'pasta-maker'},
+  'l133-c2-t1': {Emma:'sakura-stapler', Sakura:'sakura-stapler'},
+  'l140-c1-t1': {Rohan:'vintage-camera'},
+  'l143-c2-t1': {Hannah:'neon-lime-test-patch'},
+  'l143-c2-t2': {Asha:'neon-lime-test-patch'},
+  'l143-c2-t3': {Hannah:'sage-green-sample', Asha:'sage-green-sample'},
+  'l144-c1-t2': {Sakura:'broken-umbrella', Emma:'broken-umbrella'},
+};
 export function sceneActorCue(blockId: string | undefined, activeTurnKey: string, who: string): ActorCue | undefined {
-  return blockId ? SCENE_DIRECTIONS[blockId]?.turns[activeTurnKey.split(':').at(-1) ?? '']?.[who] : undefined;
+  const turn=activeTurnKey.split(':').at(-1) ?? '';
+  const cue=blockId ? SCENE_DIRECTIONS[blockId]?.turns[turn]?.[who] : undefined;
+  const focus=OBJECT_FOCUS[turn]?.[who];
+  return focus ? {...cue,focus} : cue;
 }
 
 export function sceneFootwear(blockId: string | undefined, who: string): 'sneakers' | undefined {

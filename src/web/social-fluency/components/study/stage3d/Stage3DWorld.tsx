@@ -301,7 +301,10 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     scene.environmentIntensity = isNightEnv ? 0.46 : 0.56;
 
     const environment = populateEnvironment3D(scene, plan);
-    const roadside = environment.getObjectByName('moving-roadside');
+    const roadside = environment.getObjectByName('moving-roadside') ?? environment.getObjectByName('front-car-roadside');
+    const steeringGrips={L:environment.getObjectByName('driver-grip-L'),R:environment.getObjectByName('driver-grip-R')};
+    const focusPosition=new THREE.Vector3(),headPosition=new THREE.Vector3(),handTarget=new THREE.Vector3();
+    const focusObjects=new Map<string,THREE.Object3D|undefined>();
     const trunk = environment.getObjectByName('sedan-trunk');
     const valve = environment.getObjectByName('turnable-shut-off-valve');
     const puddle = environment.getObjectByName('leak-puddle');
@@ -630,6 +633,20 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         // Apply authored object-directed gaze even on manually selected, paused lines.
         if (cue?.pitch !== undefined) targetPitch = cue.pitch;
         if (cue?.roll !== undefined) headRoll = cue.roll;
+        if (cue?.focus) {
+          if(!focusObjects.has(cue.focus))focusObjects.set(cue.focus,environment.getObjectByName(cue.focus));
+          const target=focusObjects.get(cue.focus);
+          if(target){
+            target.getWorldPosition(focusPosition);
+            actor.instance.head.getWorldPosition(headPosition);
+            focusPosition.sub(headPosition);
+            const yaw= Math.atan2(focusPosition.x,focusPosition.z)-actor.slot.rotY;
+            targetYaw=THREE.MathUtils.clamp(Math.atan2(Math.sin(yaw),Math.cos(yaw)),-.60,.60);
+            targetPitch=THREE.MathUtils.clamp(Math.atan2(-focusPosition.y,Math.hypot(focusPosition.x,focusPosition.z)),-.38,.46);
+          }
+        }
+        const drives=(blockId==='l62-conv-2'&&actor.who==='Driver')||(blockId==='l110-conv-1'&&actor.who==='Hannah');
+        if(drives){targetYaw=0;targetPitch=0;headRoll=0;}
         actor.headYawOffset += (targetYaw - actor.headYawOffset) * dampSlow;
         actor.headPitchOffset +=
           (targetPitch - actor.headPitchOffset) * dampMed;
@@ -646,11 +663,17 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
           setMorphByName(morphMeshes, 'eyeLookInRight', lookHoriz);
         }
 
-        const targetGesture = isSpeakingNow ? (cue?.gesture ?? 1) : isThinkingNow ? 0.15 : 0;
+        const targetGesture = drives ? 0 : isSpeakingNow ? (cue?.gesture ?? 1) : isThinkingNow ? 0.15 : 0;
         actor.gestureWeight += (targetGesture - actor.gestureWeight) * dampMed;
         actor.instance.animate(
           dt, actor.gestureWeight, actor.headYawOffset, actor.headPitchOffset, headRoll
         );
+        if(drives){
+          for(const side of ['L','R'] as const){
+            steeringGrips[side]?.getWorldPosition(handTarget);
+            if(steeringGrips[side])actor.instance.reachHand(side,handTarget);
+          }
+        }
 
         // 4. Crisp 15-Viseme Lip-Sync + Jaw Open + Warm Conversational Expressions
         for (let vIdx = 0; vIdx < OCULUS_VISEME_KEYS.length; vIdx++) {

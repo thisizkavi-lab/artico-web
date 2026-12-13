@@ -79,7 +79,16 @@ try {
     if(kind==='apartment-tour') assert.ok(env.getObjectByName('in-unit-washer'),id);
     if(kind==='deli') assert.ok(env.getObjectByName('sliced-turkey'),id);
     if(kind==='pub') assert.ok(env.getObjectByName('beer-tap'),id);
-    if(kind==='car-ride'){assert.ok(env.getObjectByName('moving-roadside'),id);assert.equal(plan.leftSlots[0].rotY,plan.rightSlots[0].rotY);}
+    if(kind==='car-ride'){
+      assert.ok(env.getObjectByName('moving-roadside')||env.getObjectByName('front-car-roadside'),id);
+      assert.equal(plan.leftSlots[0].rotY,plan.rightSlots[0].rotY);
+      assert.ok(env.getObjectByName('driver-grip-L')&&env.getObjectByName('driver-grip-R'),id);
+      if(id==='l110-conv-1'){
+        assert.equal(plan.leftSlots[0].z,plan.rightSlots[0].z,'same front row');
+        assert.equal(plan.leftSlots[0].rotY,0);
+        assert.ok(env.getObjectByName('front-row-floor'));
+      }else assert.ok(plan.leftSlots[0].x<plan.rightSlots[0].x,'rideshare rear passenger');
+    }
     if(kind==='plane-row')assert.ok(env.getObjectByName('overhead-bin'),id);
     if(kind==='exam-room')assert.ok(env.getObjectByName('exam-table'),id);
     if(kind==='baggage-desk')assert.ok(!env.getObjectByName('checked-suitcase'),id);
@@ -94,6 +103,14 @@ try {
     if(kind==='bookstore-street')assert.ok(env.getObjectByName('display-book'),id);
     if(kind==='phone-cafe'||kind==='photo-patio'||kind==='phone-lounge')assert.ok(env.getObjectByName('phone'),id);
     if(kind==='cafe-pickup')assert.equal(env.getObjectByName('delivered-panini').visible,false,id);
+    if(kind==='matcha-counter'||kind==='sandwich-tip-counter'){
+      const solid=env.getObjectByName('counter-solid');
+      env.updateMatrixWorld(true);
+      const bounds=new THREE.Box3().setFromObject(solid);
+      for(const slot of [...plan.leftSlots,...plan.rightSlots]){
+        assert.ok(slot.x<bounds.min.x-.20||slot.x>bounds.max.x+.20,id+': body clears counter');
+      }
+    }
     if(id==='l72-conv-1')assert.ok(env.getObjectByName('sign-4'),id);
     if(id==='l82-conv-1')assert.ok(env.getObjectByName('blue-book') && env.getObjectByName('scantron'),id);
   }

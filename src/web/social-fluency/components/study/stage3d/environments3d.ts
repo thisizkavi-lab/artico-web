@@ -658,11 +658,22 @@ export function resolveStageDirectorPlan(
   }
 
   if (blueprint?.setKind === 'car-ride') {
-    leftSlots[0].rotY = -1.20; rightSlots[0].rotY = -1.20;
-    leftSlots[0].x = -.66; rightSlots[0].x = .64;
+    if (blockId === 'l110-conv-1') {
+      // US left-hand-drive car viewed from the hood: driver is on the viewer's right.
+      leftSlots[0].rotY = 0; rightSlots[0].rotY = 0;
+      leftSlots[0].x = .49; rightSlots[0].x = -.49;
+      leftSlots[0].z = rightSlots[0].z = -.03;
+    } else {
+      leftSlots[0].rotY = -1.20; rightSlots[0].rotY = -1.20;
+      leftSlots[0].x = -.66; rightSlots[0].x = .64;
+    }
   } else if (blueprint?.setKind === 'plane-row') {
     leftSlots[0].rotY = 0; rightSlots[0].rotY = 0;
     leftSlots[0].x = -.59; rightSlots[0].x = .59;
+  } else if (blueprint?.setKind === 'matcha-counter' || blueprint?.setKind === 'sandwich-tip-counter') {
+    // Two customers chatting near a small island, not one customer behind the till.
+    leftSlots[0].x = -.69; rightSlots[0].x = .69;
+    leftSlots[0].z = rightSlots[0].z = .16;
   }
   // Portrait-telephoto two-shot camera framing calibrated per blocking formation
   let cameraPos: [number, number, number];
@@ -698,6 +709,9 @@ export function resolveStageDirectorPlan(
 
   if (blueprint?.setKind === 'car-ride' || blueprint?.setKind === 'plane-row') {
     cameraPos=[0,1.10,4.12];cameraTarget=[0,1.01,0];fov=35;
+    if (blockId === 'l110-conv-1') {
+      cameraPos=[0,1.18,3.08]; cameraTarget=[0,1.04,0]; fov=35;
+    }
   }
   const skyPalette: Record<ExtendedEnvTheme, string> = {
     'elevator-lobby': '#ebe4da',

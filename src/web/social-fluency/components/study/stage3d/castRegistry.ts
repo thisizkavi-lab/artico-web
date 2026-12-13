@@ -223,15 +223,62 @@ export async function createCastActor3D(
   // property bindings skip writes on constant tracks, so deltas must not accumulate.
   const neutral = head.quaternion.clone();
   const offset = new THREE.Euler();
+  const arms = (['L','R'] as const).map(side => {
+    const upper=rig.getObjectByName('Bip01_'+side+'_UpperArm');
+    const fore=rig.getObjectByName('Bip01_'+side+'_Forearm');
+    const hand=rig.getObjectByName('Bip01_'+side+'_Hand');
+    if(!upper || !fore || !hand) return undefined;
+    return {side,upper,fore,hand,upperNeutral:upper.quaternion.clone(),foreNeutral:fore.quaternion.clone()};
+  });
+  const shoulderPos=new THREE.Vector3(), elbowPos=new THREE.Vector3(), handPos=new THREE.Vector3();
+  const targetDir=new THREE.Vector3(), elbowDir=new THREE.Vector3(), elbowTarget=new THREE.Vector3(), wristTarget=new THREE.Vector3();
+  const fromDir=new THREE.Vector3(),toDir=new THREE.Vector3(),parentQ=new THREE.Quaternion(),worldQ=new THREE.Quaternion(),aimQ=new THREE.Quaternion();
+  function aimBone(bone:THREE.Object3D,child:THREE.Object3D,target:THREE.Vector3){
+    bone.getWorldPosition(shoulderPos); child.getWorldPosition(handPos);
+    fromDir.subVectors(handPos,shoulderPos).normalize();
+    toDir.subVectors(target,shoulderPos).normalize();
+    bone.getWorldQuaternion(worldQ);
+    aimQ.setFromUnitVectors(fromDir,toDir).multiply(worldQ);
+    bone.parent!.getWorldQuaternion(parentQ).invert();
+    bone.quaternion.copy(parentQ.multiply(aimQ)).normalize();
+    bone.updateWorldMatrix(false,true);
+  }
+  function reachHand(side:'L'|'R',target:THREE.Vector3){
+    const arm=arms.find(a=>a?.side===side);
+    if(!arm)return;
+    group.updateMatrixWorld(true);
+    arm.upper.getWorldPosition(shoulderPos); arm.fore.getWorldPosition(elbowPos); arm.hand.getWorldPosition(handPos);
+    const a=shoulderPos.distanceTo(elbowPos),b=elbowPos.distanceTo(handPos);
+    if(a<.01||b<.01)return;
+    targetDir.subVectors(target,shoulderPos);
+    const dist=THREE.MathUtils.clamp(targetDir.length(),Math.abs(a-b)+.003,a+b-.003);
+    targetDir.normalize();
+    // Preserve the elbow's natural bending plane, with gravity as a fallback.
+    elbowDir.subVectors(elbowPos,shoulderPos);
+    elbowDir.addScaledVector(targetDir,-elbowDir.dot(targetDir));
+    if(elbowDir.lengthSq()<.00001){
+      elbowDir.set(0,-1,0).addScaledVector(targetDir,targetDir.y);
+      if(elbowDir.lengthSq()<.00001)elbowDir.set(1,0,0);
+    }
+    elbowDir.normalize();
+    const along=(a*a-b*b+dist*dist)/(2*dist);
+    elbowTarget.copy(shoulderPos).addScaledVector(targetDir,along).addScaledVector(elbowDir,Math.sqrt(Math.max(0,a*a-along*along)));
+    wristTarget.copy(shoulderPos).addScaledVector(targetDir,dist);
+    aimBone(arm.upper,arm.fore,elbowTarget);
+    aimBone(arm.fore,arm.hand,wristTarget);
+  }
   function animate(dt: number, gesture: number, yaw: number, pitch: number, roll: number) {
     head.quaternion.copy(neutral);
+    for(const arm of arms)if(arm){arm.upper.quaternion.copy(arm.upperNeutral);arm.fore.quaternion.copy(arm.foreNeutral);}
+
     // Keep the base legs fully weighted. The talk clip only keys the upper body.
     const weight = gesture * (rest.getClip() === clips.sit_table_idle ? 0.08 : pose === 'seated-lounge' ? 0.25 : 0.8);
     talk.setEffectiveWeight(weight / (1 - weight));
     mixer.update(dt);
     neutral.copy(head.quaternion);
+    for(const arm of arms)if(arm){arm.upperNeutral.copy(arm.upper.quaternion);arm.foreNeutral.copy(arm.fore.quaternion);}
     head.quaternion.multiply(delta.setFromEuler(offset.set(yaw, roll, pitch)));
   }
   const delta = new THREE.Quaternion();
-  return { key, wardrobeKey, group, head, morphMeshes, animate, crownWorldY: max - min };
+  return { key, wardrobeKey, group, head, morphMeshes, animate, reachHand, crownWorldY: max - min };
 }

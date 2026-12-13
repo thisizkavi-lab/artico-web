@@ -139,9 +139,13 @@ function shelf(g:THREE.Group,x:number,w:number,rows:number,z=-1.53) {
 function counter(plan:StageDirectorPlan, g:THREE.Group) {
   const dir=plan.deskOwnerSide==='left'?1:-1;
   const c=new THREE.Group();
-  c.position.set(-.18*dir,0,-.08);c.rotation.y=.22*dir;
-  addPooledBox(c,1.16,.9,.44,wood(),0,.45,0);
-  addPooledBox(c,1.22,.045,.5,white(),0,.922,0);
+  const twoCustomers=plan.blocking==='counter-chat';
+  c.position.set(twoCustomers?0:-.18*dir,0,twoCustomers?-.23:-.08);
+  c.rotation.y=twoCustomers?0:.22*dir;
+  c.name='directed-counter';
+  const width=twoCustomers?.82:1.16;
+  addPooledBox(c,width,.9,.44,wood(),0,.45,0).name='counter-solid';
+  addPooledBox(c,width+.06,.045,.5,white(),0,.922,0);
   g.add(c);return c;
 }
 function terminal(g:THREE.Group,x:number,y:number,z:number) {
@@ -225,6 +229,22 @@ function seat(g:THREE.Group,x:number,z:number,color='#323b45',height=.40,rotatio
   addPooledBox(chair,.31,.18,.13,m(color),0,height+.68,-.27);
   for(const a of [-.27,.27])addPooledBox(chair,.052,.06,.38,steel(),a,height+.20,-.04);
   g.add(chair);return chair;
+}
+// The wheel's grip targets are geometry-local and travel with the set.
+function buildSteeringWheel(wheel:THREE.Group,rotation:number){
+  wheel.rotation.y=rotation;
+  for(let i=0;i<16;i++){
+    const a=i*Math.PI/8;
+    const rim=addPooledBox(wheel,.064,.032,.032,dark(),.147*Math.cos(a),.147*Math.sin(a),0);
+    rim.rotation.z=a+Math.PI/2;
+  }
+  addPooledBox(wheel,.23,.038,.032,dark(),0,0,0);
+  addPooledBox(wheel,.038,.14,.032,dark(),0,-.063,0);
+  addPooledBox(wheel,.072,.065,.041,steel(),0,0,0);
+  for(const [side,x] of [['L',.135],['R',-.135]] as const){
+    const grip=new THREE.Object3D();grip.name='driver-grip-'+side;
+    grip.position.set(x,.055,-.018);wheel.add(grip);
+  }
 }
 function numberLabel(g:THREE.Group,value:string,x:number,y:number,z:number,scale=.12){
   const masks:Record<string,number[]>={'0':[0,1,2,3,4,5],'1':[1,2],'2':[0,1,6,4,3],'3':[0,1,6,2,3],'4':[5,6,1,2],'5':[0,5,6,2,3],'6':[0,5,6,4,2,3],'7':[0,1,2],'8':[0,1,2,3,4,5,6],'9':[0,1,2,3,5,6]};
@@ -494,6 +514,29 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
         outside.add(group);
       }
       s.add(outside);
+      if(plan.sceneId==='l110-conv-1'){
+        outside.name='front-car-roadside';
+        outside.position.z=-.10;
+        const seats=[...plan.leftSlots,...plan.rightSlots];
+        for(const slot of seats)seat(s,slot.x,slot.z,'#323b45',.39,0);
+        addPooledBox(s,2.1,.12,1.35,steel(),0,.07,0).name='front-row-floor';
+        // Rear window and roof/pillars create a front-facing interior cutaway.
+        addPooledBox(s,2.2,.13,1.08,steel(),0,1.74,-.29).name='cabin-roof';
+        addPooledBox(s,2.14,.12,.09,dark(),0,1.59,-.76);
+        addPooledBox(s,2.14,.30,.12,dark(),0,.81,-.76);
+        for(const x of [-1.03,1.03]){
+          addPooledBox(s,.10,1.0,.10,steel(),x,1.24,-.69);
+          addPooledBox(s,.13,.51,1.0,dark(),x,.42,-.05).name='interior-door';
+        }
+        addPooledBox(s,.13,.40,.60,dark(),0,.22,.20).name='center-console';
+        // Phone belongs to Asha, in the front passenger seat.
+        phone(s,-.17,.428,.17);
+        addPooledBox(s,1.96,.18,.30,dark(),0,.65,.69).name='dashboard';
+        const wheel=new THREE.Group();wheel.name='steering-wheel';
+        wheel.position.set(.49,.91,.36);s.add(wheel);
+        buildSteeringWheel(wheel,0);
+        break;
+      }
       addPooledBox(s,3.05,.17,1.03,white(),0,.13,-.07).name='sedan-floor-cutaway';
       addPooledBox(s,3.07,.14,.08,steel(),0,.25,.42);
       addPooledBox(s,3.68,.14,.78,steel(),-.04,.10,-.05).name='car-chassis';
@@ -508,13 +551,9 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
       for(const x of [-1.40,.03,1.40])addPooledBox(s,.05,1.24,.09,white(),x,1.05,-.55);
       for(const slot of [...plan.leftSlots,...plan.rightSlots])seat(s,slot.x,slot.z,'#323b45',.38,slot.rotY);
       addPooledBox(s,.37,.45,.60,dark(),-1.35,.65,-.08).name='dashboard';
-      const wheel=new THREE.Group();wheel.position.set(-1.11,.91,.01);
-      for(let i=0;i<12;i++){
-        const a=i*Math.PI/6,spoke=addPooledBox(wheel,.055,.055,.028,dark(),0,.13*Math.cos(a),.13*Math.sin(a));
-        spoke.rotation.x=a;
-      }
-      addPooledBox(wheel,.05,.25,.025,dark(),0,0,0);
+      const wheel=new THREE.Group();wheel.position.set(-1.03,.91,.11);
       s.add(wheel);wheel.name='steering-wheel';
+      buildSteeringWheel(wheel,-1.20);
       addPooledBox(s,.085,.135,.018,blue(),-1.28,1.0,.18).name='gps-screen';
       break;
     }
@@ -715,9 +754,9 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
     }
     case 'presentation-room': {
       room(s,'#f3f5f8','#d6c6b2');
-      const screen=addPooledBox(s,2.38,1.25,.064,dark(),0,1.72,-1.70);screen.name='presentation-screen';
-      addPooledBox(s,2.27,1.14,.068,white(),0,1.72,-1.66);
-      const chart=new THREE.Group();chart.position.set(0,1.66,-1.612);chart.name='illustrative-q2-chart';
+      const screen=addPooledBox(s,2.38,1.08,.064,dark(),0,1.94,-1.70);screen.name='presentation-screen';
+      addPooledBox(s,2.27,.97,.068,white(),0,1.94,-1.66);
+      const chart=new THREE.Group();chart.position.set(0,1.94,-1.612);chart.name='illustrative-q2-chart';
       addPooledBox(chart,1.63,.02,.01,steel(),0,-.37,0,false,false);
       addPooledBox(chart,.02,.76,.01,steel(),-.80,.01,0,false,false);
       // Only a relative spike is asserted in the script; no numerical values invented.
@@ -727,6 +766,11 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
       }
       s.add(chart);
       const slot=plan.rightSlots[0];seat(s,slot.x,slot.z,'#5c829e',.40,slot.rotY);
+      // Conference table edge beside the listener; clear of the actor's leg volume.
+      const desk=new THREE.Group();desk.position.set(1.19,0,.18);
+      addPooledBox(desk,.56,.05,.57,wood(),0,.72,0).name='conference-table';
+      for(const x of [-.23,.23])addPooledBox(desk,.044,.70,.044,steel(),x,.35,-.20);
+      paper(desk,0,.746,.04,'presentation-notes');s.add(desk);
       break;
     }
     case 'cafe-pickup': {
@@ -815,9 +859,9 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
         for(const [x,z] of [[.25,.11],[.29,.14]])addPooledBox(c,.025,.020,.025,white(),x,1.068,z);
         addPooledCyl(c,.005,.005,.09,8,white(),.29,1.11,.12);
       }else{
-        const bread=addPooledSphere(c,.13,10,8,gold(),.18,1.01,.08);bread.scale.set(.16,.048,.084);bread.name='twenty-dollar-sandwich';
+        const bread=addPooledSphere(c,.13,10,8,gold(),.21,1.01,.08);bread.scale.set(.16,.048,.084);bread.name='twenty-dollar-sandwich';
         addPooledBox(c,.29,.018,.14,green(),.18,.994,.08);
-        const tablet=new THREE.Group();tablet.name='tip-tablet-pivot';tablet.position.set(-.32,.95,.08);tablet.rotation.y=Math.PI;
+        const tablet=new THREE.Group();tablet.name='tip-tablet-pivot';tablet.position.set(-.14,.95,.10);tablet.rotation.y=Math.PI;
         addPooledBox(tablet,.18,.025,.14,steel(),0,.014,0);
         addPooledBox(tablet,.035,.16,.035,steel(),0,.10,0);
         const screen=addPooledBox(tablet,.25,.18,.027,dark(),0,.21,0);screen.rotation.x=-.23;
@@ -953,13 +997,19 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
     case 'paint-sample-street': case 'paint-test-room': {
       room(s,set==='paint-test-room'?'#f6efe4':'#dceaf5','#d8c8b4');
       if(set==='paint-test-room'){
-        addPooledBox(s,.65,.58,.012,m('#b3ed45'),.83,1.46,-1.76).name='neon-lime-test-patch';
-        addPooledBox(s,.27,.24,.013,m('#6b8373'),1.45,1.31,-1.758).name='sage-green-sample';
+        // Put the two color samples above the eye line and between the actors,
+        // not directly behind Asha's head.
+        addPooledBox(s,.68,.46,.012,m('#b3ed45'),-.36,1.88,-1.76).name='neon-lime-test-patch';
+        addPooledBox(s,.35,.33,.013,m('#6b8373'),.34,1.88,-1.758).name='sage-green-sample';
+        addPooledBox(s,.83,.40,.41,wood(),-1.30,.25,-1.25).name='living-room-console';
+        addPooledBox(s,.88,.04,.44,white(),-1.30,.47,-1.25);
+        addPooledCyl(s,.105,.075,.22,14,wood(),1.38,.12,-1.24);
+        const leaves=addPooledSphere(s,.20,10,8,green(),1.38,.37,-1.24);leaves.scale.set(.16,.24,.15);
       }else{
         shelf(s,-1.18,.94,3);
         for(let i=0;i<4;i++)addPooledCyl(s,.063,.063,.17,14,[blue(),white(),green()][i%3],-1.5+i*.20,1.22,-1.34);
       }
-      const canX=set==='paint-test-room'?1.13:.99;
+      const canX=set==='paint-test-room'?.05:.99;
       const can=addPooledCyl(s,.092,.092,.17,14,steel(),canX,.10,-.03);can.name='paint-sample-can';
       addPooledCyl(s,.098,.098,.018,14,m('#b3ed45'),canX,.194,-.03);
       break;

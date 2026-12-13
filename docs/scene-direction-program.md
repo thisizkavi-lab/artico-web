@@ -45,3 +45,7 @@ The Chapter 50 fitting-room render showed Minho in a shirt despite the jacket di
 ## Seventh batch
 
 Chapters 86–100 add 30 individually read and directed scenes, taking the authored count to 199. Explicit written Slack conversations and sick-day messages, phone and video modes, office visitor/seated-owner blocking, presentation screen with a schematic May spike, standup board, and the pickup counter's panini appears on the fourth line. These are implementation and review candidates, not finished cinematography. The source does not provide the presentation's exact values, so the chart is illustrative only.
+
+## Eighth batch
+
+Chapters 101–115 add 30 individual conversation directions, taking the candidate to 229/289. Special sets cover the changing neighborhood, bookstore, compost bin, conversations centered on a phone, patio and a more legible car cutaway. Explicit remote-call and text-message modes follow the source context. Actual hand-object contact and complex movement remain review items. Removed repeated decorative section-heading artwork separately; conversation and explanatory illustrations remain.

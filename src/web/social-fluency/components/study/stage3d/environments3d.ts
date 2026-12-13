@@ -16,6 +16,7 @@ import { CHAPTER_SCENES_47_TO_56 } from './chapterScenes47To56';
 import { CHAPTER_SCENES_57_TO_70 } from './chapterScenes57To70';
 import { CHAPTER_SCENES_71_TO_85 } from './chapterScenes71To85';
 import { CHAPTER_SCENES_86_TO_100 } from './chapterScenes86To100';
+import { CHAPTER_SCENES_101_TO_115 } from './chapterScenes101To115';
 import { remoteSceneMedium } from './sceneMedium';
 import { buildSpecificSet, buildRemoteCommunication, type SceneSetKind } from './sceneSpecificSets';
 import {
@@ -214,7 +215,7 @@ export function resolveStageDirectorPlan(
   rightActorName = '',
   blockId?: string
 ): StageDirectorPlan {
-  const blueprint = blockId ? (CHAPTER_SCENES_01_TO_46[blockId] ?? CHAPTER_SCENES_47_TO_56[blockId] ?? CHAPTER_SCENES_57_TO_70[blockId] ?? CHAPTER_SCENES_71_TO_85[blockId] ?? CHAPTER_SCENES_86_TO_100[blockId]) : undefined;
+  const blueprint = blockId ? (CHAPTER_SCENES_01_TO_46[blockId] ?? CHAPTER_SCENES_47_TO_56[blockId] ?? CHAPTER_SCENES_57_TO_70[blockId] ?? CHAPTER_SCENES_71_TO_85[blockId] ?? CHAPTER_SCENES_86_TO_100[blockId] ?? CHAPTER_SCENES_101_TO_115[blockId]) : undefined;
   const combined = `${titleText} ${settingText}`.toLowerCase();
   const totalActors = leftCount + rightCount;
 

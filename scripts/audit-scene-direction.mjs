@@ -6,6 +6,7 @@ const server = await createServer({ appType: 'custom', server: { middlewareMode:
 try {
   const { isTextMessageScene, remoteSceneMedium } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/sceneMedium.ts');
   const { SCENE_DIRECTIONS, sceneActorCue, sceneWardrobe } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/sceneDirection.ts');
+  const { CHAPTER_SCENES_101_TO_115 } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes101To115.ts');
   const { CHAPTER_SCENES_86_TO_100 } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes86To100.ts');
   const { CHAPTER_SCENES_71_TO_85 } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes71To85.ts');
   const { CHAPTER_SCENES_57_TO_70 } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes57To70.ts');
@@ -43,7 +44,7 @@ try {
         lesson, id: block.id, title: block.title?.en || block.title, setting: block.setting?.en || block.setting,
         actors: actors.map(t => ({who:t.who, avatar:t.avatar, side:t.side})),
         dialogue: block.turns.map(t => ({id:t.id, who:t.who, en:t.en})),
-        environmentBlueprint: CHAPTER_SCENES_01_TO_46[block.id] || CHAPTER_SCENES_47_TO_56[block.id] || CHAPTER_SCENES_57_TO_70[block.id] || CHAPTER_SCENES_71_TO_85[block.id] || CHAPTER_SCENES_86_TO_100[block.id] || null,
+        environmentBlueprint: CHAPTER_SCENES_01_TO_46[block.id] || CHAPTER_SCENES_47_TO_56[block.id] || CHAPTER_SCENES_57_TO_70[block.id] || CHAPTER_SCENES_71_TO_85[block.id] || CHAPTER_SCENES_86_TO_100[block.id] || CHAPTER_SCENES_101_TO_115[block.id] || null,
         medium: isTextMessageScene(block.id) ? 'text-message' : (remoteSceneMedium(block.id) || 'spoken'),
         direction: direction || null,
         status: direction ? 'authored-needs-visual-review' : 'needs-scene-direction',
@@ -62,6 +63,7 @@ try {
   Object.assign(expectedSets,{"l57-conv-1":"leasing","l57-conv-2":"move-in","l58-conv-2":"maintenance-kitchen","l59-conv-2":"maintenance-kitchen","l60-conv-2":"building-lobby","l61-conv-1":"subway-platform","l61-conv-2":"subway-platform","l62-conv-1":"car-pickup","l62-conv-2":"car-ride","l63-conv-1":"gas-station","l64-conv-1":"airport-checkin","l64-conv-2":"plane-row","l65-conv-1":"border-booth","l65-conv-2":"rental-counter","l66-conv-1":"hotel-desk","l67-conv-1":"airport-gate","l67-conv-2":"baggage-desk","l68-conv-1":"pharmacy","l68-conv-2":"pharmacy","l70-conv-1":"exam-room","l70-conv-2":"exam-room"});
   Object.assign(expectedSets,{"l71-conv-1":"clinic-reception","l72-conv-1":"document-desk","l72-conv-2":"document-desk","l76-conv-1":"parking-lot","l77-conv-2":"storm-apartment","l78-conv-1":"faculty-office","l78-conv-2":"lecture-hall","l79-conv-1":"lecture-hall","l79-conv-2":"seminar-room","l80-conv-1":"lecture-hall","l80-conv-2":"library-table","l81-conv-1":"faculty-office","l81-conv-2":"faculty-office","l82-conv-1":"lecture-hall","l82-conv-2":"faculty-office","l85-conv-1":"interview-room"});
   Object.assign(expectedSets,{"l87-conv-1":"standup-board","l88-conv-2":"faculty-office","l89-conv-1":"standup-board","l89-conv-2":"standup-board","l91-conv-1":"cafe-pickup","l92-conv-2":"faculty-office","l95-conv-2":"standup-board","l96-conv-1":"presentation-room","l96-conv-2":"presentation-room","l99-conv-1":"faculty-office","l99-conv-2":"faculty-office","l100-conv-2":"faculty-office"});
+  Object.assign(expectedSets,{"l105-conv-1":"restaurant-street","l105-conv-2":"changing-street","l108-conv-2":"compost-kitchen","l110-conv-1":"car-ride","l110-conv-2":"bookstore-street","l112-conv-1":"phone-cafe","l113-conv-2":"phone-cafe","l114-conv-1":"photo-patio","l115-conv-2":"phone-lounge"});
   for (const [id,kind] of Object.entries(expectedSets)) {
     const item=entries.find(e=>e.id===id);
     const left=item.actors.filter(a=>a.side==='left'), right=item.actors.filter(a=>a.side==='right');
@@ -81,6 +83,10 @@ try {
     if(kind==='subway-platform')assert.ok(env.getObjectByName('platform-safety-strip'),id);
     if(kind==='clinic-reception')assert.ok(env.getObjectByName('insurance-card-reader'),id);
     if(kind==='presentation-room')assert.ok(env.getObjectByName('may-spike'),id);
+    if(kind==='compost-kitchen')assert.ok(env.getObjectByName('green-compost-bin'),id);
+    if(kind==='changing-street')assert.ok(env.getObjectByName('closed-storefront'),id);
+    if(kind==='bookstore-street')assert.ok(env.getObjectByName('display-book'),id);
+    if(kind==='phone-cafe'||kind==='photo-patio'||kind==='phone-lounge')assert.ok(env.getObjectByName('phone'),id);
     if(kind==='cafe-pickup')assert.equal(env.getObjectByName('delivered-panini').visible,false,id);
     if(id==='l72-conv-1')assert.ok(env.getObjectByName('sign-4'),id);
     if(id==='l82-conv-1')assert.ok(env.getObjectByName('blue-book') && env.getObjectByName('scantron'),id);

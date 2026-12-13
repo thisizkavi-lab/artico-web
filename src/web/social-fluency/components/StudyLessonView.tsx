@@ -336,9 +336,7 @@ export const StudyLessonView: React.FC<StudyLessonViewProps> = ({
           >
             <header
               id={sec.id !== `study-${sec.id}` ? sec.id : undefined}
-              className={`ar-section-heading${
-                usesSingleHeader && sec.phraseScene ? ' has-inline-scene' : ''
-              }`}
+              className="ar-section-heading"
               style={{ scrollMarginTop: '110px' }}
             >
               <div className="ar-section-heading-copy">
@@ -347,21 +345,6 @@ export const StudyLessonView: React.FC<StudyLessonViewProps> = ({
                 </h2>
                 <p>{resolveText(sec.lead, lang)}</p>
               </div>
-              {usesSingleHeader && sec.phraseScene && (
-                <div
-                  className="ar-spot-art ar-section-head-art"
-                  aria-hidden="true"
-                >
-                  <SpotArtwork
-                    scene={sec.phraseScene}
-                    framing="spot"
-                    seed={
-                      sec.phraseSeed ??
-                      lesson.lessonNumber * 10 + (idx + 1)
-                    }
-                  />
-                </div>
-              )}
             </header>
 
             {(() => {

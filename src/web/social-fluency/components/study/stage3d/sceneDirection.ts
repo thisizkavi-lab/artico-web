@@ -2,6 +2,7 @@ import type { AvatarKey } from '../../../types/course';
 import { BATCH_2_DIRECTIONS } from './sceneDirectionsBatch2';
 import { BATCH_3_DIRECTIONS } from './sceneDirectionsBatch3';
 import { BATCH_4_DIRECTIONS } from './sceneDirectionsBatch4';
+import { BATCH_5_DIRECTIONS } from './sceneDirectionsBatch5';
 
 /**
  * Scene directions are authored against stable conversation/turn IDs, not inferred
@@ -27,6 +28,7 @@ export const SCENE_DIRECTIONS: Record<string, SceneDirection> = {
   ...BATCH_2_DIRECTIONS,
   ...BATCH_3_DIRECTIONS,
   ...BATCH_4_DIRECTIONS,
+  ...BATCH_5_DIRECTIONS,
   'l1-conv-1': {
     facts: 'Morning inside the apartment elevator; Sakura is going out for coffee and the neighbor is leaving for a meeting. Both stand.',
     pending: ['Elevator door movement, arrival and exit timing; no claim of completed motion.'],

@@ -5,7 +5,11 @@ import { addPooledBox, addPooledCyl, addPooledPlane, addPooledSphere, getPooledS
 export type SceneSetKind =
   | 'pub' | 'home-goods' | 'deli' | 'checkout' | 'fitting-room' | 'shoe-store'
   | 'clothing-return' | 'parcel-counter' | 'hair-salon' | 'market-stall'
-  | 'bank' | 'apartment-tour' | 'leasing';
+  | 'bank' | 'apartment-tour' | 'leasing'
+  | 'move-in' | 'maintenance-kitchen' | 'building-lobby' | 'subway-platform'
+  | 'car-pickup' | 'car-ride' | 'gas-station' | 'airport-checkin' | 'plane-row'
+  | 'border-booth' | 'rental-counter' | 'hotel-desk' | 'airport-gate' | 'baggage-desk'
+  | 'pharmacy' | 'exam-room';
 
 // Share the established stage material palette rather than expanding the global GPU pool.
 const palette: Record<string,[string,number,number]> = {
@@ -199,6 +203,70 @@ function salonChair(g:THREE.Group,plan:StageDirectorPlan) {
   g.add(chair);
 }
 
+
+function luggage(g:THREE.Group,x:number,z:number,h=.57,color='#5c829e',name='suitcase'){
+  const bag=addPooledBox(g,.37,h,.24,m(color),x,h*.5+.035,z);bag.name=name;
+  for(const a of [-.125,.125]){
+    addPooledCyl(g,.035,.035,.025,14,dark(),x+a,.034,z).rotation.x=Math.PI/2;
+    addPooledBox(g,.015,.18,.016,steel(),x+a*.55,h+.12,z);
+  }
+  addPooledBox(g,.15,.03,.028,dark(),x,h+.22,z);
+}
+function seat(g:THREE.Group,x:number,z:number,color='#323b45',height=.40,rotation=0){
+  const chair=new THREE.Group();chair.position.set(x,0,z);chair.rotation.y=rotation;chair.name='vehicle-seat';
+  addPooledBox(chair,.49,.13,.43,m(color),0,height-.045,0);
+  const back=addPooledBox(chair,.49,.60,.13,m(color),0,height+.30,-.24);
+  back.rotation.x=-.10;
+  addPooledBox(chair,.31,.18,.13,m(color),0,height+.68,-.27);
+  for(const a of [-.27,.27])addPooledBox(chair,.052,.06,.38,steel(),a,height+.20,-.04);
+  g.add(chair);return chair;
+}
+function numberLabel(g:THREE.Group,value:string,x:number,y:number,z:number,scale=.12){
+  const masks:Record<string,number[]>={'0':[0,1,2,3,4,5],'1':[1,2],'2':[0,1,6,4,3],'3':[0,1,6,2,3],'4':[5,6,1,2],'5':[0,5,6,2,3],'6':[0,5,6,4,2,3],'7':[0,1,2],'8':[0,1,2,3,4,5,6],'9':[0,1,2,3,5,6]};
+  const segments=[[0,.50,.64,.105],[.36,.25,.105,.46],[.36,-.25,.105,.46],[0,-.50,.64,.105],[-.36,-.25,.105,.46],[-.36,.25,.105,.46],[0,0,.64,.105]];
+  const group=new THREE.Group();group.position.set(x,y,z);group.name='sign-'+value;
+  for(let i=0;i<value.length;i++)for(const j of masks[value[i]]||[]){
+    const [sx,sy,w,h]=segments[j];addPooledBox(group,w*scale,h*scale,.008,white(),(i-(value.length-1)/2)*scale+sx*scale,sy*scale,0,false,false);
+  }
+  g.add(group);return group;
+}
+function kitchen(g:THREE.Group,leak=false){
+  // Appliances remain at the same positions for maintenance and later walkthrough.
+  addPooledBox(g,.68,1.68,.52,steel(),-1.30,.84,-1.34).name='refrigerator';
+  addPooledBox(g,.62,.052,.54,dark(),-1.30,1.16,-1.32);
+  addPooledBox(g,.035,.29,.045,dark(),-1.07,.80,-1.04);
+  addPooledBox(g,.035,.21,.045,dark(),-1.07,1.42,-1.04);
+  addPooledBox(g,1.60,.88,.49,wood(),.55,.44,-1.36);
+  addPooledBox(g,1.67,.044,.56,white(),.55,.90,-1.36);
+  addPooledBox(g,.42,.037,.34,steel(),.63,.927,-1.29).name='kitchen-sink';
+  addPooledBox(g,.34,.015,.26,dark(),.63,.948,-1.29);
+  addPooledCyl(g,.018,.018,.17,14,steel(),.63,1.03,-1.52);
+  addPooledBox(g,.035,.035,.17,steel(),.63,1.12,-1.45);
+  if(leak){
+    // The active water leak is represented visibly, not as an invisible flag.
+    addPooledBox(g,.42,.52,.04,dark(),.63,.39,-1.086).name='open-sink-cabinet';
+    addPooledCyl(g,.035,.035,.32,14,steel(),.63,.45,-1.02);
+    const valve=addPooledCyl(g,.065,.065,.022,14,steel(),.74,.33,-.98);valve.rotation.x=Math.PI/2;valve.name='shut-off-valve';
+    const puddle=addPooledSphere(g,.2,10,8,blue(),.63,.009,-.75);puddle.scale.set(.33,.009,.23);puddle.name='water-puddle';
+  }
+}
+function carExterior(g:THREE.Group){
+  const car=new THREE.Group();car.position.set(0,0,-1.04);car.name='white-sedan';
+  addPooledBox(car,2.15,.36,.65,white(),0,.42,0);
+  const front=addPooledBox(car,.62,.16,.65,white(),-.88,.60,0);front.rotation.z=.02;
+  addPooledBox(car,1.04,.38,.57,steel(),-.13,.76,0);
+  addPooledBox(car,1.02,.33,.585,blue(),-.13,.77,0).name='sedan-windows';
+  addPooledBox(car,1.13,.055,.62,white(),-.13,.97,0);
+  for(const x of [-.72,.75]){
+    const wheel=addPooledCyl(car,.20,.20,.13,14,dark(),x,.205,.34);wheel.rotation.x=Math.PI/2;
+    const hub=addPooledCyl(car,.09,.09,.14,14,steel(),x,.205,.35);hub.rotation.x=Math.PI/2;
+  }
+  addPooledBox(car,.65,.055,.62,white(),.83,.69,0);
+  const trunk=new THREE.Group();trunk.position.set(.56,.70,0);trunk.rotation.z=.65;
+  addPooledBox(trunk,.62,.055,.62,white(),.30,0,0).name='raised-trunk-lid';
+  car.add(trunk);g.add(car);
+}
+
 /** Dedicated renderable sets; a named mesh is a tangible scene object, not a
  * label claiming that a generic background depicts it. */
 export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
@@ -355,6 +423,181 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
         addPooledBox(s,.12,.012,.03,steel(),.20,.725,.08).name='apartment-key';
         addPooledBox(s,.04,.012,.055,steel(),.25,.725,.08);
       }
+      break;
+    }
+
+    case 'move-in': {
+      room(s,'#f6efe4','#d8c8b4');
+      addPooledBox(s,1.13,.46,.48,blue(),-.55,.32,-1.24);
+      addPooledBox(s,1.16,.45,.13,blue(),-.55,.68,-1.44).name='couch';
+      for(const x of [-1.08,-.02])addPooledBox(s,.15,.34,.48,blue(),x,.49,-1.24);
+      addPooledBox(s,.083,.083,.015,white(),.28,.29,-1.755).name='wall-network-jack';
+      addPooledBox(s,.034,.019,.019,dark(),.28,.29,-1.744);
+      addPooledBox(s,.48,.055,.29,wood(),.77,.63,-1.25);
+      for(const x of [.57,.97])addPooledBox(s,.035,.62,.035,wood(),x,.31,-1.25);
+      addPooledBox(s,.23,.067,.16,dark(),.72,.69,-1.21).name='modem';
+      addPooledBox(s,.22,.043,.15,white(),.72,.754,-1.21).name='wifi-router';
+      for(const x of [.63,.80])addPooledBox(s,.012,.19,.012,dark(),x,.85,-1.27);
+      for(const x of [-1.3,1.3])parcel(s,x,0,-.68,.36,.34,.36,true);
+      parcel(s,1.30,.34,-.68,.30,.25,.29,false);
+      break;
+    }
+    case 'maintenance-kitchen': {
+      room(s,'#f6efe4','#d8c8b4');kitchen(s,plan.storyProps.activeLeak);
+      break;
+    }
+    case 'building-lobby': {
+      room(s,'#f5f3ee','#e6e2da');
+      addPooledBox(s,1.4,2.1,.08,steel(),1.10,1.05,-1.64).name='elevator-bank';
+      addPooledBox(s,.018,2.07,.09,dark(),1.10,1.05,-1.59);
+      addPooledBox(s,.32,.18,.035,blue(),1.10,2.22,-1.58);
+      numberLabel(s,'3',1.10,2.22,-1.553,.12);
+      const c=counter(plan,s);addPooledBox(c,.27,.15,.04,dark(),-.28,1.07,-.10);
+      paper(c,.20,.95,.04,'building-directory');
+      break;
+    }
+    case 'subway-platform': {
+      room(s,'#e6ecf2','#e6e2da');
+      addPooledBox(s,26,.02,.20,gold(),0,.014,-.90).name='platform-safety-strip';
+      addPooledBox(s,26,.24,.70,dark(),0,.12,-1.30).name='track-bed';
+      addPooledBox(s,8.5,1.92,.45,steel(),0,1.28,-1.70).name='subway-train';
+      for(let i=0;i<9;i++){
+        const x=(i-4)*.82;
+        addPooledBox(s,.59,.66,.03,blue(),x,1.56,-1.457);
+        if(i%3===0){addPooledBox(s,.67,1.73,.04,steel(),x,1.26,-1.442);addPooledBox(s,.018,1.72,.045,dark(),x,1.26,-1.418);addPooledBox(s,.30,.60,.052,blue(),x,1.62,-1.41);}
+      }
+      addPooledBox(s,.90,.22,.10,dark(),0,2.49,-1.18).name='platform-announcement-display';
+      addPooledBox(s,.67,.035,.11,white(),0,2.51,-1.17);
+      addPooledBox(s,.15,.11,.12,dark(),-1.42,2.17,-1.44).name='platform-speaker';
+      break;
+    }
+    case 'car-pickup': {
+      room(s,'#e6ecf2','#e6e2da');carExterior(s);
+      luggage(s,1.18,-.30,.47,'#323b45','traveler-suitcase');
+      break;
+    }
+    case 'car-ride': {
+      room(s,'#e6ecf2','#e6e2da');
+      // A side cutaway: front driver and rear rider face the direction of travel.
+      const outside=new THREE.Group();outside.name='moving-roadside';
+      for(let i=0;i<7;i++){
+        const x=(i-3)*1.55,group=new THREE.Group();group.position.x=x;
+        addPooledBox(group,.78,1.05,.18,[wood(),steel(),white()][i%3],0,.91,-1.65);
+        addPooledBox(group,.53,.40,.19,blue(),0,1.15,-1.64);
+        addPooledBox(group,.05,.69,.05,wood(),.57,.58,-1.49);
+        const leaves=addPooledSphere(group,.22,10,8,green(),.57,1.07,-1.49);leaves.scale.set(.23,.35,.22);
+        outside.add(group);
+      }
+      s.add(outside);
+      addPooledBox(s,3.05,.17,1.03,white(),0,.13,-.07).name='sedan-floor-cutaway';
+      addPooledBox(s,3.07,.22,.08,white(),0,.30,.42);
+      addPooledBox(s,3.0,.05,.60,white(),0,1.70,-.29);
+      for(const x of [-1.40,.03,1.40])addPooledBox(s,.05,1.24,.09,white(),x,1.05,-.55);
+      for(const slot of [...plan.leftSlots,...plan.rightSlots])seat(s,slot.x,slot.z,'#323b45',.38,slot.rotY);
+      addPooledBox(s,.37,.45,.60,dark(),-1.35,.65,-.08).name='dashboard';
+      const wheel=new THREE.Group();wheel.position.set(-1.11,.91,.01);
+      for(let i=0;i<12;i++){
+        const a=i*Math.PI/6,spoke=addPooledBox(wheel,.055,.055,.028,dark(),0,.13*Math.cos(a),.13*Math.sin(a));
+        spoke.rotation.x=a;
+      }
+      addPooledBox(wheel,.05,.25,.025,dark(),0,0,0);
+      s.add(wheel);wheel.name='steering-wheel';
+      addPooledBox(s,.085,.135,.018,blue(),-1.28,1.0,.18).name='gps-screen';
+      break;
+    }
+    case 'gas-station': {
+      room(s,'#f5f3ee','#e6e2da');
+      addPooledBox(s,1.34,1.23,.07,steel(),1.15,1.50,-1.69);
+      addPooledBox(s,1.26,1.15,.08,blue(),1.15,1.50,-1.68);
+      addPooledBox(s,.45,1.16,.26,white(),1.18,.93,-1.45).name='fuel-pump-four';
+      addPooledBox(s,.35,.25,.28,dark(),1.18,1.18,-1.44);
+      numberLabel(s,'4',1.18,1.18,-1.285,.14);
+      const c=counter(plan,s);terminal(c,-.26,.95,.12);paper(c,.27,.95,.06,'prepay-receipt');
+      break;
+    }
+    case 'airport-checkin': case 'airport-gate': case 'border-booth': case 'rental-counter': case 'hotel-desk': case 'baggage-desk': {
+      room(s,set==='hotel-desk'?'#f6efe4':'#f3f5f8','#e6e2da');
+      const c=counter(plan,s);
+      const screen=addPooledBox(c,.30,.20,.03,dark(),-.27,1.09,-.07);screen.name='staff-terminal';
+      paper(c,.22,.95,.10,set==='airport-checkin'?'boarding-pass':set==='airport-gate'?'meal-voucher':set==='baggage-desk'?'bag-claim-tag':'reservation-paper');
+      if(set==='airport-checkin'||set==='airport-gate'||set==='baggage-desk'){
+        addPooledBox(s,1.15,.33,.07,dark(),-.98,1.99,-1.67).name='flight-information-board';
+        for(let i=0;i<3;i++)addPooledBox(s,.88,.032,.08,white(),-.98,1.90+i*.08,-1.66);
+        if(set==='airport-checkin'){
+          addPooledBox(s,.65,.15,.50,steel(),1.2,.075,-.22).name='luggage-scale';
+          luggage(s,1.20,-.22,.60,'#5c829e','checked-suitcase');
+          addPooledBox(s,.23,.34,.18,green(),.95,.19,.28).name='personal-backpack';
+        }else if(set==='airport-gate'){
+          addPooledBox(s,1.55,1.26,.065,blue(),1.12,1.40,-1.67);
+          for(let i=0;i<3;i++)seat(s,.67+i*.45,-1.1,'#5c829e');
+        }else{
+          // Missing navy case is deliberately NOT placed in view.
+          addPooledBox(s,1.6,.12,.62,dark(),1.15,.62,-1.25).name='baggage-carousel';
+          addPooledBox(s,1.5,.56,.54,steel(),1.15,.28,-1.25);
+          addPooledBox(s,.28,.23,.04,dark(),1.22,1.82,-1.65);numberLabel(s,'3',1.22,1.82,-1.62,.14);
+        }
+      }else if(set==='border-booth'){
+        addPooledBox(s,.62,1.28,.09,steel(),-.96,1.07,-1.38).name='border-control-booth';
+        addPooledBox(c,.095,.012,.13,blue(),.18,.96,.10).name='passport';
+        addPooledBox(c,.15,.07,.12,steel(),-.34,.98,.14).name='passport-scanner';
+        luggage(s,1.22,-.18,.47,'#323b45','carry-on');
+      }else if(set==='rental-counter'){
+        addPooledBox(c,.095,.018,.032,dark(),.10,.96,.13).name='rental-car-key';
+        terminal(c,.39,.95,.10);luggage(s,1.16,-.16);
+      }else{
+        shelf(s,-1.28,.90,3);
+        luggage(s,.97,-.49,.51,'#5c829e','guest-luggage-one');
+        luggage(s,1.46,-.57,.63,'#323b45','guest-luggage-two');
+        terminal(c,.36,.95,.13);
+      }
+      break;
+    }
+    case 'plane-row': {
+      room(s,'#f3f5f8','#e6ecf2');
+      for(const x of [-1.34,-.40,.55,1.5]){
+        const frame=addPooledSphere(s,.24,10,8,steel(),x,1.38,-1.62);frame.scale.set(.20,.33,.055);
+        const win=addPooledSphere(s,.20,10,8,blue(),x,1.38,-1.568);win.scale.set(.15,.26,.04);win.name='aircraft-window';
+      }
+      for(const slot of [...plan.leftSlots,...plan.rightSlots])seat(s,slot.x,slot.z,'#5c829e',.39,slot.rotY);
+      seat(s,-1.54,-.06,'#5c829e',.39,0);
+      addPooledBox(s,2.68,.37,.45,white(),-.37,1.99,-.88).name='overhead-bin';
+      addPooledBox(s,1.33,.25,.025,dark(),-.37,1.98,-.636).name='open-overhead-compartment';
+      addPooledBox(s,.36,.19,.25,green(),-.39,1.98,-.65).name='backpack-in-bin';
+      addPooledBox(s,.40,.016,1.2,steel(),1.3,.01,0).name='airplane-aisle';
+      break;
+    }
+    case 'pharmacy': {
+      room(s,'#f3f5f8','#e6ecf2');
+      for(const x of [-1.28,0,1.28]){
+        shelf(s,x,1.10,4);
+        for(let row=0;row<4;row++)for(let i=0;i<5;i++){
+          addPooledBox(s,.15,.16,.095,[white(),blue(),green()][(i+row)%3],x-.39+i*.19,.47+row*.47,-1.37).name='medicine-box';
+        }
+      }
+      const c=counter(plan,s);
+      addPooledBox(c,.13,.08,.04,white(),.23,.99,.10).name='medication-carton';
+      addPooledBox(c,.16,.07,.13,dark(),-.31,.99,.09).name='id-scanner';
+      terminal(c,.41,.95,.1);paper(c,.07,.95,-.10);
+      break;
+    }
+    case 'exam-room': {
+      room(s,'#e6ecf2','#f5f3ee');
+      const slot=plan.deskOwnerSide==='right'?plan.rightSlots[0]:plan.leftSlots[0];
+      const bed=new THREE.Group();bed.position.set(slot.x,0,slot.z);bed.rotation.y=slot.rotY;
+      addPooledBox(bed,.62,.10,.69,steel(),0,.31,-.04);
+      addPooledBox(bed,.62,.10,.70,white(),0,.42,-.04).name='exam-table';
+      addPooledBox(bed,.62,.43,.10,white(),0,.66,-.34);
+      for(const x of [-.23,.23])addPooledBox(bed,.045,.29,.045,steel(),x,.15,-.08);
+      s.add(bed);
+      addPooledBox(s,.64,.52,.30,white(),-1.36,.56,-1.32);
+      addPooledBox(s,.32,.23,.04,dark(),-1.36,1.32,-1.63).name='vitals-monitor';
+      addPooledBox(s,.22,.13,.045,blue(),-1.36,1.32,-1.61);
+      addPooledBox(s,.03,.03,.03,steel(),-1.36,1.16,-1.58);
+      addPooledBox(s,.59,.66,.04,steel(),1.24,1.60,-1.61).name='xray-viewer';
+      const film=addPooledBox(s,.49,.55,.045,dark(),1.24,1.60,-1.58);
+      // Simple ankle radiograph silhouette, not a diagnostic image.
+      for(const x of [1.19,1.29])addPooledBox(s,.055,.25,.049,white(),x,1.69,-1.551);
+      for(let i=0;i<3;i++){const bone=addPooledSphere(s,.044,10,8,white(),1.17+i*.07,1.45,-1.55);bone.scale.set(.055,.055,.023);}
       break;
     }
     case 'apartment-tour': {

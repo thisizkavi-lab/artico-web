@@ -1,7 +1,7 @@
 name: Verify scene direction pilot
 on:
   push:
-    branches: [scene-direction-v1, scene-direction-batch3, scene-direction-batch4]
+    branches: [scene-direction-v1, scene-direction-batch3, scene-direction-batch4, scene-direction-batch5]
   workflow_dispatch:
 permissions:
   contents: read

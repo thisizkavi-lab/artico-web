@@ -300,7 +300,9 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       plan.envTheme === 'restaurant-dining';
     scene.environmentIntensity = isNightEnv ? 0.46 : 0.56;
 
-    populateEnvironment3D(scene, plan);
+    const environment = populateEnvironment3D(scene, plan);
+    const roadside = environment.getObjectByName('moving-roadside');
+    const reduceMotion = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     const camera = new THREE.PerspectiveCamera(plan.fov, 16 / 9, 0.1, 24);
     const runtimeActors: ManagedActorRuntime[] = [];
@@ -530,6 +532,10 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         rawJaw *= energyGate;
       }
 
+      if (roadside && !reduceMotion) {
+        const travel = Math.max(0, nowSec - mountTimeSec) * .68;
+        roadside.children.forEach((object, i) => { object.position.x = ((i * 1.55 + travel) % 10.85) - 5.425; });
+      }
       // Subtle living camera micro-drift
       camera.position.x = plan.cameraPos[0] + Math.sin(nowSec * 0.35) * 0.01;
 
@@ -546,7 +552,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
 
         // 2. Eye contact & conversational head tracking tailored to the blocking formation
         const inwardSign = actor.side === 'left' ? 1 : -1;
-        const isSplitCall = plan.blocking === 'split-call';
+        const isSplitCall = plan.blocking === 'split-call' || plan.setKind === 'car-ride' || plan.setKind === 'plane-row';
         const isAsymmetricHeight =
           plan.blocking === 'desk-dropby' ||
           plan.blocking === 'table-dropby' ||

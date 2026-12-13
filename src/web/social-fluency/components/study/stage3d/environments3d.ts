@@ -13,6 +13,7 @@ import {
   type SplitHalfPreset,
 } from './chapterScenes01To46';
 import { CHAPTER_SCENES_47_TO_56 } from './chapterScenes47To56';
+import { CHAPTER_SCENES_57_TO_70 } from './chapterScenes57To70';
 import { buildSpecificSet, type SceneSetKind } from './sceneSpecificSets';
 import {
   buildCardGameProp,
@@ -103,6 +104,7 @@ export interface StoryProps3D {
   espressoBar: boolean;
   bakeryCounter: boolean;
   icedLatte: boolean;
+  activeLeak: boolean;
   waterStation: boolean;
   runTrack: boolean;
   shoppingCart: boolean;
@@ -164,6 +166,7 @@ function makeEmptyStoryProps(): StoryProps3D {
     espressoBar: false,
     bakeryCounter: false,
     icedLatte: false,
+    activeLeak: false,
     waterStation: false,
     runTrack: false,
     shoppingCart: false,
@@ -202,7 +205,7 @@ export function resolveStageDirectorPlan(
   rightActorName = '',
   blockId?: string
 ): StageDirectorPlan {
-  const blueprint = blockId ? (CHAPTER_SCENES_01_TO_46[blockId] ?? CHAPTER_SCENES_47_TO_56[blockId]) : undefined;
+  const blueprint = blockId ? (CHAPTER_SCENES_01_TO_46[blockId] ?? CHAPTER_SCENES_47_TO_56[blockId] ?? CHAPTER_SCENES_57_TO_70[blockId]) : undefined;
   const combined = `${titleText} ${settingText}`.toLowerCase();
   const totalActors = leftCount + rightCount;
 
@@ -643,6 +646,13 @@ export function resolveStageDirectorPlan(
     }
   }
 
+  if (blueprint?.setKind === 'car-ride') {
+    leftSlots[0].rotY = -1.20; rightSlots[0].rotY = -1.20;
+    leftSlots[0].x = -.66; rightSlots[0].x = .64;
+  } else if (blueprint?.setKind === 'plane-row') {
+    leftSlots[0].rotY = 0; rightSlots[0].rotY = 0;
+    leftSlots[0].x = -.59; rightSlots[0].x = .59;
+  }
   // Portrait-telephoto two-shot camera framing calibrated per blocking formation
   let cameraPos: [number, number, number];
   let cameraTarget: [number, number, number];
@@ -675,6 +685,9 @@ export function resolveStageDirectorPlan(
     fov = 34.5;
   }
 
+  if (blueprint?.setKind === 'car-ride' || blueprint?.setKind === 'plane-row') {
+    cameraPos=[0,1.10,4.12];cameraTarget=[0,1.01,0];fov=35;
+  }
   const skyPalette: Record<ExtendedEnvTheme, string> = {
     'elevator-lobby': '#ebe4da',
     'cafe-interior': storyProps.rainyOutside ? '#e3e4e6' : '#efe7dc',
@@ -2128,7 +2141,9 @@ export function populateEnvironment3D(
   }
 
   // --- Conversational Furniture Matched to Blocking Mode ---
-  if (plan.blocking === 'desk-dropby') {
+  if (plan.setKind === 'car-ride' || plan.setKind === 'plane-row' || plan.setKind === 'exam-room' || plan.setKind === 'hair-salon') {
+    // The dedicated set already has accurate seats; do not add café furniture.
+  } else if (plan.blocking === 'desk-dropby') {
     const seatedSlot =
       plan.deskOwnerSide === 'right' ? plan.rightSlots[0]! : plan.leftSlots[0]!;
     envGroup.add(buildCafeChair(seatedSlot.x, seatedSlot.z, seatedSlot.rotY, '#434d59', '#5c6c7d'));

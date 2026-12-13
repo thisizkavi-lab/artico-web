@@ -29,3 +29,7 @@ Chapters 21–33 (26 spoken scenes) have been read and authored. Total: 86 direc
 ## Fourth batch
 
 Chapters 34–46: 26 more conversations individually read and authored, bringing the total to 112 of 289. Four verified text-message scenes now use a real message thread with audio narration instead of depicting spoken dialogue. Raju's running shoes are explicitly set in both Chapter 35 scenes. This batch remains a review candidate until validated in a browser.
+
+## Fifth batch
+
+Chapters 57–70: 28 additional individually read conversations and explicit staging plans. The candidate has 140 of 289 spoken scene directions. Dedicated transport, airport, move-in, maintenance, pharmacy, and clinic sets; car cabin with independently scrolling roadside and separate driver/front and passenger/rear seats; airplane cabin seats and overhead bin; fifth text-message scene. These are scene-specific functional renderings, not visual certification: exact prop handoffs, hand poses, camera blocking and silent extras still require review. The unchanged pooled material budget is a release gate.

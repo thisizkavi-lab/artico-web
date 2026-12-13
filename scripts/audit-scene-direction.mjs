@@ -95,10 +95,20 @@ try {
         assert.ok(env.getObjectByName('front-row-floor'));
       }else assert.ok(plan.leftSlots[0].x<plan.rightSlots[0].x,'rideshare rear passenger');
     }
-    if(kind==='plane-row')assert.ok(env.getObjectByName('overhead-bin'),id);
-    if(kind==='exam-room')assert.ok(env.getObjectByName('exam-table'),id);
+    if(kind==='plane-row'){
+      assert.ok(env.getObjectByName('overhead-bin'),id);
+      assert.ok(env.getObjectByName('aircraft-cabin-floor')&&env.getObjectByName('seat-floor-support'),id);
+    }
+    if(kind==='exam-room'){
+      assert.ok(env.getObjectByName('exam-table'),id);
+      assert.equal(!!env.getObjectByName('ankle-film'),id==='l70-conv-2','radiograph only after imaging');
+    }
     if(kind==='baggage-desk')assert.ok(!env.getObjectByName('checked-suitcase'),id);
-    if(kind==='move-in')assert.ok(env.getObjectByName('wifi-router'),id);
+    if(kind==='move-in'){
+      assert.equal(!!env.getObjectByName('wifi-router'),id==='l57-conv-2','router belongs only in its installation scene');
+      if(id==='l57-conv-2')assert.ok(env.getObjectByName('router-cable')&&!env.getObjectByName('router-cable').visible,id);
+      else assert.ok(env.getObjectByName('coffee-table'),id);
+    }
     if(kind==='subway-platform')assert.ok(env.getObjectByName('platform-safety-strip'),id);
     if(kind==='clinic-reception')assert.ok(env.getObjectByName('insurance-card-reader'),id);
     if(kind==='presentation-room')assert.ok(env.getObjectByName('may-spike'),id);

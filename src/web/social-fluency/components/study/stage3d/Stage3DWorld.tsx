@@ -309,6 +309,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     const valve = environment.getObjectByName('turnable-shut-off-valve');
     const puddle = environment.getObjectByName('leak-puddle');
     const deliveredPanini = environment.getObjectByName('delivered-panini');
+    const routerCable=environment.getObjectByName('router-cable');
     const tipTablet = environment.getObjectByName('tip-tablet-pivot');
     const reduceMotion = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -547,6 +548,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       // These actions occur on the specific line where the story says they do.
       const fourthLine = st.activeTurnKey.endsWith('-t4');
       if (deliveredPanini) deliveredPanini.visible = fourthLine;
+      if (routerCable) routerCable.visible = fourthLine;
       if (tipTablet) {
         const towardGuest = /-t[34]$/.test(st.activeTurnKey);
         const angle = towardGuest ? 0 : Math.PI;
@@ -646,6 +648,9 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
           }
         }
         const drives=(blockId==='l62-conv-2'&&actor.who==='Driver')||(blockId==='l110-conv-1'&&actor.who==='Hannah');
+        // Side-by-side seats do not mean the two people talk to the camera.
+        if(plan.setKind==='plane-row'&&!cue?.focus)targetYaw=inwardSign*(isSpeakingNow?.36:.25);
+        if(blockId==='l110-conv-1'&&!drives&&!cue?.focus)targetYaw=.32;
         if(drives){targetYaw=0;targetPitch=0;headRoll=0;}
         actor.headYawOffset += (targetYaw - actor.headYawOffset) * dampSlow;
         actor.headPitchOffset +=

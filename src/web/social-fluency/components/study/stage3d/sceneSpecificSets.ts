@@ -228,6 +228,12 @@ function seat(g:THREE.Group,x:number,z:number,color='#323b45',height=.40,rotatio
   back.rotation.x=-.10;
   addPooledBox(chair,.31,.18,.13,m(color),0,height+.68,-.27);
   for(const a of [-.27,.27])addPooledBox(chair,.052,.06,.38,steel(),a,height+.20,-.04);
+  // Weight-bearing legs connect the cushion to the floor. The original
+  // generic seat suspended the whole seat assembly in mid-air.
+  const supportH=height-.11;
+  for(const x of [-.18,.18])for(const z of [-.15,.13]){
+    addPooledBox(chair,.045,supportH,.045,steel(),x,supportH/2,z).name='seat-floor-support';
+  }
   g.add(chair);return chair;
 }
 // The wheel's grip targets are geometry-local and travel with the set.
@@ -456,13 +462,26 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
       addPooledBox(s,1.13,.46,.48,blue(),-.55,.32,-1.24);
       addPooledBox(s,1.16,.45,.13,blue(),-.55,.68,-1.44).name='couch';
       for(const x of [-1.08,-.02])addPooledBox(s,.15,.34,.48,blue(),x,.49,-1.24);
-      addPooledBox(s,.083,.083,.015,white(),.28,.29,-1.755).name='wall-network-jack';
-      addPooledBox(s,.034,.019,.019,dark(),.28,.29,-1.744);
-      addPooledBox(s,.48,.055,.29,wood(),.77,.63,-1.25);
-      for(const x of [.57,.97])addPooledBox(s,.035,.62,.035,wood(),x,.31,-1.25);
-      addPooledBox(s,.23,.067,.16,dark(),.72,.69,-1.21).name='modem';
-      addPooledBox(s,.22,.043,.15,white(),.72,.754,-1.21).name='wifi-router';
-      for(const x of [.63,.80])addPooledBox(s,.012,.19,.012,dark(),x,.85,-1.27);
+      if(plan.sceneId==='l57-conv-2'){
+        // Place equipment in the clear space between the speakers, not behind
+        // Raju's legs. The network jack remains on the wall.
+        addPooledBox(s,.095,.095,.015,white(),.22,.30,-1.755).name='wall-network-jack';
+        addPooledBox(s,.037,.024,.019,dark(),.22,.30,-1.744);
+        addPooledBox(s,.47,.045,.34,wood(),.04,.69,-.68);
+        for(const x of [-.16,.24])for(const z of [-.80,-.57])addPooledBox(s,.035,.67,.035,wood(),x,.335,z);
+        addPooledBox(s,.24,.067,.17,dark(),.02,.748,-.68).name='modem';
+        addPooledBox(s,.23,.044,.16,white(),.02,.806,-.68).name='wifi-router';
+        for(const x of [-.06,.10])addPooledBox(s,.012,.22,.012,dark(),x,.93,-.74);
+        const cable=new THREE.Group();cable.name='router-cable';cable.visible=false;
+        addPooledBox(cable,.017,.41,.017,dark(),.14,.48,-.81);
+        addPooledBox(cable,.017,.017,.70,dark(),.14,.30,-1.19);
+        addPooledBox(cable,.10,.017,.017,dark(),.18,.30,-1.55);
+        s.add(cable);
+      }else{
+        // This is Wei's move-in thank-you scene, not a router installation.
+        addPooledBox(s,.73,.045,.42,wood(),.66,.42,-1.16).name='coffee-table';
+        for(const x of [.34,.98])for(const z of [-1.31,-1.01])addPooledBox(s,.035,.40,.035,wood(),x,.20,z);
+      }
       for(const x of [-1.3,1.3])parcel(s,x,0,-.68,.36,.34,.36,true);
       parcel(s,1.30,.34,-.68,.30,.25,.29,false);
       break;
@@ -612,6 +631,12 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
       }
       for(const slot of [...plan.leftSlots,...plan.rightSlots])seat(s,slot.x,slot.z,'#5c829e',.39,slot.rotY);
       seat(s,-1.54,-.06,'#5c829e',.39,0);
+      // The cutaway needs a visible cabin floor and overhead structure,
+      // not isolated chairs and windows suspended in an empty room.
+      addPooledBox(s,4.12,.038,2.5,steel(),-.15,.001,-.25).name='aircraft-cabin-floor';
+      addPooledBox(s,3.15,.027,2.38,m('#e6e2da'),-.46,.028,-.25);
+      for(const z of [-.24,.22])addPooledBox(s,2.97,.022,.045,dark(),-.48,.043,z).name='seat-mounting-rail';
+      addPooledBox(s,3.62,.10,.42,white(),-.20,2.27,-1.22).name='cabin-ceiling';
       addPooledBox(s,2.68,.37,.45,white(),-.37,1.99,-.88).name='overhead-bin';
       addPooledBox(s,1.33,.25,.025,dark(),-.37,1.98,-.636).name='open-overhead-compartment';
       addPooledBox(s,.36,.19,.25,green(),-.39,1.98,-.65).name='backpack-in-bin';
@@ -646,10 +671,18 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
       addPooledBox(s,.22,.13,.045,blue(),-1.36,1.32,-1.61);
       addPooledBox(s,.03,.03,.03,steel(),-1.36,1.16,-1.58);
       addPooledBox(s,.59,.66,.04,steel(),1.24,1.60,-1.61).name='xray-viewer';
-      const film=addPooledBox(s,.49,.55,.045,dark(),1.24,1.60,-1.58);
-      // Simple ankle radiograph silhouette, not a diagnostic image.
-      for(const x of [1.19,1.29])addPooledBox(s,.055,.25,.049,white(),x,1.69,-1.551);
-      for(let i=0;i<3;i++){const bone=addPooledSphere(s,.044,10,8,white(),1.17+i*.07,1.45,-1.55);bone.scale.set(.055,.055,.023);}
+      if(plan.sceneId==='l70-conv-2'){
+        addPooledBox(s,.49,.55,.045,dark(),1.24,1.60,-1.58).name='ankle-film';
+        // The radiograph appears only after the X-ray, never in the intake.
+        for(const x of [1.19,1.29])addPooledBox(s,.055,.25,.049,white(),x,1.69,-1.551);
+        for(let i=0;i<3;i++){const bone=addPooledSphere(s,.044,10,8,white(),1.17+i*.07,1.45,-1.55);bone.scale.set(.055,.055,.023);}
+      }else{
+        addPooledBox(s,.49,.55,.045,white(),1.24,1.60,-1.58).name='empty-xray-viewer';
+      }
+      // Exam-room storage and a privacy curtain reinforce the actual clinical context.
+      for(let i=0;i<7;i++)addPooledBox(s,.075,1.94,.08,blue(),-1.66+i*.08,1.12,-1.67);
+      addPooledBox(s,.64,.04,.08,steel(),-1.42,2.13,-1.68);
+      addPooledBox(s,.54,.03,.035,steel(),-1.36,.84,-1.12);
       break;
     }
 

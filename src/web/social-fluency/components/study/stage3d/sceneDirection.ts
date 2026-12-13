@@ -155,6 +155,12 @@ export function sceneWardrobe(blockId: string | undefined, who: string): AvatarK
 }
 
 const OBJECT_FOCUS: Record<string,Record<string,string>> = {
+  'l57-c2-t1': {Tech:'wifi-router'},
+  'l57-c2-t2': {Raju:'wall-network-jack', Tech:'wall-network-jack'},
+  'l57-c2-t3': {Tech:'wifi-router'},
+  'l64-c2-t1': {Sam:'backpack-in-bin', Jisoo:'backpack-in-bin'},
+  'l70-c1-t1': {Nurse:'vitals-monitor'},
+  'l70-c2-t2': {Doctor:'ankle-film'},
   'l96-c1-t2': {Jake:'may-spike'},
   'l96-c1-t3': {Rohan:'may-spike', Jake:'may-spike'},
   'l108-c2-t1': {Emma:'green-compost-bin'},

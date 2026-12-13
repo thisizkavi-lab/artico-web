@@ -302,6 +302,8 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
 
     const environment = populateEnvironment3D(scene, plan);
     const roadside = environment.getObjectByName('moving-roadside') ?? environment.getObjectByName('front-car-roadside');
+    const walkingScenery=environment.getObjectByName('walking-scenery');
+    let walkedDistance=0;
     const steeringGrips={L:environment.getObjectByName('driver-grip-L'),R:environment.getObjectByName('driver-grip-R')};
     const focusPosition=new THREE.Vector3(),headPosition=new THREE.Vector3(),handTarget=new THREE.Vector3();
     const focusObjects=new Map<string,THREE.Object3D|undefined>();
@@ -421,7 +423,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         specsToLoad.map(async ({ desc, slot, idx }, index) => {
           const phaseOffset = idx * 1.73 + 0.4;
           const instance = await createCastActor3D(
-            roles[index]!, slot.poseKind, phaseOffset, sceneWardrobe(blockId, desc.who), sceneFootwear(blockId, desc.who)
+            roles[index]!, reduceMotion&&slot.poseKind==='standing-walk'?'standing':slot.poseKind, phaseOffset, sceneWardrobe(blockId, desc.who), sceneFootwear(blockId, desc.who)
           );
           instance.group.position.set(slot.x, 0, slot.z);
           instance.group.rotation.y = slot.rotY;
@@ -545,6 +547,12 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         const travel = Math.max(0, nowSec - mountTimeSec) * .68;
         roadside.children.forEach((object, i) => { object.position.x = ((i * 1.55 + travel) % 10.85) - 5.425; });
       }
+      if(walkingScenery&&!reduceMotion){
+        walkedDistance+=dt*.82;
+        walkingScenery.children.forEach((object,i)=>{
+          object.position.z=4.4-((walkedDistance+(7-i)*1.8)%14.4);
+        });
+      }
       // These actions occur on the specific line where the story says they do.
       const fourthLine = st.activeTurnKey.endsWith('-t4');
       if (deliveredPanini) deliveredPanini.visible = fourthLine;
@@ -587,9 +595,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
           plan.blocking === 'desk-dropby' ||
           plan.blocking === 'table-dropby' ||
           plan.blocking === 'table-service';
-        const isActorSeated =
-          actor.slot.poseKind !== 'standing' &&
-          actor.slot.poseKind !== 'standing-open';
+        const isActorSeated = !actor.slot.poseKind.startsWith('standing');
 
         // Standing visitor looks gently down toward seated partner; seated partner looks up
         const heightPitchBias = isAsymmetricHeight
@@ -650,6 +656,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         const drives=(blockId==='l62-conv-2'&&actor.who==='Driver')||(blockId==='l110-conv-1'&&actor.who==='Hannah');
         // Side-by-side seats do not mean the two people talk to the camera.
         if(plan.setKind==='plane-row'&&!cue?.focus)targetYaw=inwardSign*(isSpeakingNow?.36:.25);
+        if(plan.setKind==='walking-park'&&!cue?.focus)targetYaw=inwardSign*(isSpeakingNow?.31:.18);
         if(blockId==='l110-conv-1'&&!drives&&!cue?.focus)targetYaw=.32;
         if(drives){targetYaw=0;targetPitch=0;headRoll=0;}
         actor.headYawOffset += (targetYaw - actor.headYawOffset) * dampSlow;

@@ -85,6 +85,7 @@ export type BlockingMode =
 export type ActorPoseKind3D =
   | 'standing'
   | 'standing-open'
+  | 'standing-walk'
   | 'seated-table'
   | 'seated-desk'
   | 'seated-lounge';
@@ -670,6 +671,11 @@ export function resolveStageDirectorPlan(
   } else if (blueprint?.setKind === 'plane-row') {
     leftSlots[0].rotY = 0; rightSlots[0].rotY = 0;
     leftSlots[0].x = -.59; rightSlots[0].x = .59;
+  } else if(blueprint?.setKind==='walking-park'){
+    leftSlots[0].x=-.46;rightSlots[0].x=.46;
+    leftSlots[0].z=.04;rightSlots[0].z=-.04;
+    leftSlots[0].rotY=.08;rightSlots[0].rotY=-.08;
+    leftSlots[0].poseKind=rightSlots[0].poseKind='standing-walk';
   } else if (blueprint?.setKind === 'matcha-counter' || blueprint?.setKind === 'sandwich-tip-counter') {
     // Two customers chatting near a small island, not one customer behind the till.
     leftSlots[0].x = -.69; rightSlots[0].x = .69;

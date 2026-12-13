@@ -10,6 +10,7 @@ import { fitSneakers } from './sceneFootwear';
 type Wardrobe = 'linen' | 'rose' | 'sage' | 'indigo' | 'ink' | 'oat' | 'slate' | 'cedar';
 type Rig = 'female' | 'male';
 type Motion = 'idle_breathe' | 'sit_chair_idle' | 'sit_table_idle' | 'talk';
+type ExtraMotion='stroll'|'wave'|'phone_talk'|'phone_text';
 type Motions = Record<Motion, THREE.AnimationClip>;
 type Profile = {
   model: Wardrobe;
@@ -57,6 +58,7 @@ export const castModelURL = (model: Wardrobe) => root + model + '.glb';
 const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
 const models = new Map<AvatarKey, Promise<{ source: THREE.Group; clips: Motions; scale: number }>>();
 const motionSets = new Map<Rig, Promise<Motions>>();
+const extraMotionSets=new Map<Rig,Promise<Record<ExtraMotion,THREE.AnimationClip>>>();
 
 // Reuse immutable assets, while allowing a retry on the next mount after a network error.
 function cached<K, T>(cache: Map<K, Promise<T>>, id: K, load: () => Promise<T>): Promise<T> {
@@ -78,6 +80,15 @@ function loadMotion(rig: Rig) {
     return Object.fromEntries(Object.keys(data).map(name =>
       [name, THREE.AnimationClip.parse(data[name])]
     )) as Motions;
+  });
+}
+
+function loadExtraMotion(rig:Rig){
+  return cached(extraMotionSets,rig,async()=>{
+    const response=await fetch(root+'locomotion-'+rig+'.json');
+    if(!response.ok)throw Error('Could not load '+rig+' locomotion ('+response.status+')');
+    const raw=await response.json();
+    return Object.fromEntries(Object.entries(raw).map(([name,data])=>[name,THREE.AnimationClip.parse(data as THREE.AnimationClipJSON)])) as Record<ExtraMotion,THREE.AnimationClip>;
   });
 }
 
@@ -211,13 +222,19 @@ export async function createCastActor3D(
     morphMeshes.push(mesh);
   });
   const mixer = new THREE.AnimationMixer(rig);
-  const rest = mixer.clipAction(clips[motionForPose(pose)]).play();
-  rest.time = phase % rest.getClip().duration;
+  const walking=pose==='standing-walk';
+  const extra=walking?await loadExtraMotion(CAST_SPECS[key].rig):undefined;
+  const rest = mixer.clipAction(extra?.stroll??clips[motionForPose(pose)]).play();
+  // Pace both walkers together; source strolls are 0.93 m/s (female),
+  // 0.69 m/s (male). Preserve the licensed gait rather than synthesizing it.
+  if(walking)rest.timeScale=.82/(CAST_SPECS[key].rig==='female'?.93:.69);
+  rest.time = walking?0:phase % rest.getClip().duration;
   const talk = mixer.clipAction(clips.talk).setEffectiveWeight(0).play();
   talk.time = phase % clips.talk.duration;
   mixer.update(0);
   const { min, max } = heightRange(group);
   rig.position.y = -min / scale;
+  if(walking){rest.time=phase%rest.getClip().duration;mixer.update(0);}
   if (footwear === 'sneakers') fitSneakers(group);
   // Restore the unmodified animation pose before advancing the mixer. Its
   // property bindings skip writes on constant tracks, so deltas must not accumulate.
@@ -272,7 +289,7 @@ export async function createCastActor3D(
     for(const arm of arms)if(arm){arm.upper.quaternion.copy(arm.upperNeutral);arm.fore.quaternion.copy(arm.foreNeutral);}
 
     // Keep the base legs fully weighted. The talk clip only keys the upper body.
-    const weight = gesture * (rest.getClip() === clips.sit_table_idle ? 0.08 : pose === 'seated-lounge' ? 0.25 : 0.8);
+    const weight = gesture * (walking?.10:rest.getClip() === clips.sit_table_idle ? 0.08 : pose === 'seated-lounge' ? 0.25 : 0.8);
     talk.setEffectiveWeight(weight / (1 - weight));
     mixer.update(dt);
     neutral.copy(head.quaternion);

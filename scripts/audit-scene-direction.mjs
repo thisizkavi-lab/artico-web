@@ -70,6 +70,7 @@ try {
   Object.assign(expectedSets,{"l87-conv-1":"standup-board","l88-conv-2":"faculty-office","l89-conv-1":"standup-board","l89-conv-2":"standup-board","l91-conv-1":"cafe-pickup","l92-conv-2":"faculty-office","l95-conv-2":"standup-board","l96-conv-1":"presentation-room","l96-conv-2":"presentation-room","l99-conv-1":"faculty-office","l99-conv-2":"faculty-office","l100-conv-2":"faculty-office"});
   Object.assign(expectedSets,{"l105-conv-1":"restaurant-street","l105-conv-2":"changing-street","l108-conv-2":"compost-kitchen","l110-conv-1":"car-ride","l110-conv-2":"bookstore-street","l112-conv-1":"phone-cafe","l113-conv-2":"phone-cafe","l114-conv-1":"photo-patio","l115-conv-2":"phone-lounge"});
   Object.assign(expectedSets,{"l116-conv-1":"matcha-counter","l117-conv-1":"sandwich-tip-counter","l117-conv-2":"grocery-kitchen","l118-conv-1":"backyard-patio","l119-conv-1":"secondhand-living-room","l119-conv-2":"market-stall","l120-conv-2":"riverfront-park","l121-conv-2":"iced-coffee-table","l124-conv-1":"packed-trip-room","l125-conv-2":"tea-kitchen","l126-conv-1":"iced-coffee-table","l129-conv-2":"moving-kitchen","l132-conv-1":"iced-coffee-table","l132-conv-2":"iced-coffee-table","l133-conv-2":"stapler-breakroom","l134-conv-2":"iced-coffee-table","l135-conv-1":"ramen-counter","l136-conv-2":"backyard-patio","l137-conv-2":"move-in","l138-conv-2":"subway-entrance","l140-conv-1":"camera-cafe","l141-conv-1":"precall-office","l141-conv-2":"summit-lobby","l143-conv-1":"paint-sample-street","l143-conv-2":"paint-test-room","l144-conv-1":"rainy-office-lobby","l145-conv-2":"standup-board"});
+  Object.assign(expectedSets,{'l118-conv-2':'walking-park','l125-conv-1':'walking-park','l135-conv-2':'walking-park'});
   for (const [id,kind] of Object.entries(expectedSets)) {
     const item=entries.find(e=>e.id===id);
     const left=item.actors.filter(a=>a.side==='left'), right=item.actors.filter(a=>a.side==='right');
@@ -80,6 +81,11 @@ try {
     for(const turn of item.dialogue)for(const actor of item.actors){
       const cue=sceneActorCue(id, id+':'+turn.id, actor.who);
       if(cue?.focus)assert.ok(env.getObjectByName(cue.focus),id+': missing gaze object '+cue.focus);
+    }
+    if(kind==='walking-park'){
+      assert.ok(env.getObjectByName('walking-scenery'),id);
+      assert.equal(plan.leftSlots[0].poseKind,'standing-walk',id);
+      assert.equal(plan.rightSlots[0].poseKind,'standing-walk',id);
     }
     if(kind==='hair-salon') assert.ok(env.getObjectByName('salon-chair'),id);
     if(kind==='apartment-tour') assert.ok(env.getObjectByName('in-unit-washer'),id);

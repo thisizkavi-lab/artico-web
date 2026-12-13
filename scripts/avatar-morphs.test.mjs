@@ -90,6 +90,14 @@ test('every studio actor can speak, listen and sit with independent facial anima
         assert.ok(Math.abs(partner.head.quaternion.length() - 1) < 0.001)
       }
     }
+    // The walking pilot must actually animate leg joints using the licensed clip.
+    for(const key of ['emma','ben']){
+      const walker=await createCastActor3D(key,'standing-walk',.2);
+      const leg=walker.group.getObjectByName('Bip01_L_Thigh');
+      const initial=leg.quaternion.clone();
+      walker.animate(.35,0,0,0,0);
+      assert.ok(leg.quaternion.angleTo(initial)>.03,'real locomotion '+key);
+    }
     // Real wrist targeting changes joint positions, not just a gesture weight.
     const driver=await createCastActor3D('emma','seated-lounge',.4);
     const hand=driver.group.getObjectByName('Bip01_L_Hand');

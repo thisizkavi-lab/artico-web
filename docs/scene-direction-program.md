@@ -63,3 +63,7 @@ The separate complete-scene atlas workflow captures all turns in ten independent
 ### Second round of screenshot corrections
 
 Supported formerly floating seats with physical legs and added cabin floor/rails in the airplane cutaway. Side-by-side passengers now turn toward the conversation rather than addressing the camera. Corrected the shared move-in set: the router and jack belong only to the installation scene, the cable becomes visible after setup, and the unrelated move-in thank-you scene no longer displays that equipment. The exam-room radiograph is absent until the post-X-ray scene. Added contextual gaze cues and regression assertions for these distinctions.
+
+## Genuine locomotion pilot
+
+Imported the actual MIT-licensed Rocketbox stroll, wave and phone action takes from the same pinned animation release. Three explicitly walking park conversations (118.2, 125.1, 135.2) use the recorded gait, a common walking pace, and tracking scenery. Other scenes remain unchanged pending visual review. The release gate checks leg motion in both rigs and browser rendering; reduced-motion users retain static standing. The extracted wave and phone takes are not yet used by the curriculum.

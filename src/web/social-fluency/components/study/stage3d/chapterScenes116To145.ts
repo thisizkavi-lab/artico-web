@@ -26,7 +26,8 @@ export const CHAPTER_SCENES_116_TO_145:Record<string,SceneDirectorBlueprint>={
   },
   "l118-conv-2": {
     "envTheme": "park-outdoors",
-    "blocking": "standing-walk-talk"
+    "blocking": "standing-walk-talk",
+    "setKind": "walking-park"
   },
   "l119-conv-1": {
     "envTheme": "home-cozy",
@@ -92,7 +93,8 @@ export const CHAPTER_SCENES_116_TO_145:Record<string,SceneDirectorBlueprint>={
   },
   "l125-conv-1": {
     "envTheme": "park-outdoors",
-    "blocking": "standing-walk-talk"
+    "blocking": "standing-walk-talk",
+    "setKind": "walking-park"
   },
   "l125-conv-2": {
     "envTheme": "home-cozy",
@@ -205,7 +207,8 @@ export const CHAPTER_SCENES_116_TO_145:Record<string,SceneDirectorBlueprint>={
   },
   "l135-conv-2": {
     "envTheme": "park-outdoors",
-    "blocking": "standing-walk-talk"
+    "blocking": "standing-walk-talk",
+    "setKind": "walking-park"
   },
   "l136-conv-1": {
     "envTheme": "bakery-street-day",

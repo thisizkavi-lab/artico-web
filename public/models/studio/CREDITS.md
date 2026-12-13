@@ -14,3 +14,5 @@ node scripts/build-studio-motion.mjs /path/to/animations
 ```
 
 The English lip sync rules were adapted from [TalkingHead](https://github.com/met4citizen/TalkingHead). See [the TalkingHead license](LICENSE-TALKINGHEAD.txt).
+
+The optional locomotion/action JSON is extracted from the same SHA-256-verified Rocketbox animation GLBs using `scripts/import-scene-motion.mjs`. It adds the original stroll, wave, phone talk and phone text takes; only the stroll is activated in the first walking-scene pilot. Horizontal locomotion is removed for a camera-tracking shot, while recorded joint motion is preserved.

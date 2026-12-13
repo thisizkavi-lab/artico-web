@@ -1,0 +1,57 @@
+name: Import and verify licensed scene motion
+on:
+  push:
+    branches: [scene-motion-pilot]
+    paths: ['scripts/import-scene-motion.mjs', '.github/workflows/import-scene-motion.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.9.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Extract the same licensed animation pack used by Artico
+        run: |
+          curl -fsSL --retry 3 https://github.com/ch-bas/rocketbox-threejs/releases/download/v0.1.2/rocketbox-threejs-animations.zip -o /tmp/rocketbox-motion.zip
+          unzip -q /tmp/rocketbox-motion.zip -d /tmp/rocketbox-motion
+          directory=$(dirname "$(find /tmp/rocketbox-motion -name rocketbox-anims-female.glb -print -quit)")
+          test -f "$directory/rocketbox-anims-male.glb"
+          node scripts/import-scene-motion.mjs "$directory"
+      - name: Validate imported motion and curriculum
+        run: |
+          pnpm lessons
+          node scripts/audit-scene-direction.mjs
+          node --test scripts/avatar-morphs.test.mjs scripts/stage3d-conversation.test.mjs
+      - name: Install Chromium
+        run: |
+          python3 -m pip install playwright pillow
+          python3 -m playwright install --with-deps chromium
+      - name: Verify walking scenes in Chromium
+        run: |
+          pnpm exec vite --host 127.0.0.1 > /tmp/artico-vite.log 2>&1 &
+          python scripts/capture-all-scenes.py --first 118 --last 118 --all-turns
+          python scripts/capture-all-scenes.py --first 125 --last 125 --all-turns
+          python scripts/capture-all-scenes.py --first 135 --last 135 --all-turns
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: walking-pilot-evidence
+          path: |
+            reports/full-scene-review/
+            public/models/studio/locomotion-*.json
+      - name: Commit verified generated motion assets to pilot branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/models/studio/locomotion-female.json public/models/studio/locomotion-male.json
+          git commit -m "Add verified licensed Rocketbox locomotion and action takes"
+          git push origin HEAD:scene-motion-pilot

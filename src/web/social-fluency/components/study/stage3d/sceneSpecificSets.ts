@@ -12,7 +12,7 @@ export type SceneSetKind =
   | 'pharmacy' | 'exam-room'
   | 'clinic-reception' | 'document-desk' | 'lecture-hall' | 'seminar-room' | 'library-table' | 'faculty-office' | 'interview-room' | 'parking-lot' | 'storm-apartment' | 'standup-board' | 'presentation-room' | 'cafe-pickup'
   | 'restaurant-street' | 'changing-street' | 'bookstore-street' | 'compost-kitchen' | 'phone-cafe' | 'photo-patio' | 'phone-lounge'
-  | 'matcha-counter' | 'sandwich-tip-counter' | 'grocery-kitchen' | 'backyard-patio' | 'secondhand-living-room' | 'riverfront-park' | 'iced-coffee-table' | 'packed-trip-room' | 'tea-kitchen' | 'moving-kitchen' | 'stapler-breakroom' | 'ramen-counter' | 'subway-entrance' | 'camera-cafe' | 'precall-office' | 'summit-lobby' | 'paint-sample-street' | 'paint-test-room' | 'rainy-office-lobby';
+  | 'matcha-counter' | 'sandwich-tip-counter' | 'grocery-kitchen' | 'backyard-patio' | 'secondhand-living-room' | 'riverfront-park' | 'iced-coffee-table' | 'packed-trip-room' | 'tea-kitchen' | 'moving-kitchen' | 'stapler-breakroom' | 'ramen-counter' | 'subway-entrance' | 'camera-cafe' | 'precall-office' | 'summit-lobby' | 'paint-sample-street' | 'paint-test-room' | 'rainy-office-lobby' | 'walking-park';
 
 // Share the established stage material palette rather than expanding the global GPU pool.
 const palette: Record<string,[string,number,number]> = {
@@ -944,6 +944,35 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
         paper(s,1.11,1.112,-1.31,'folded-paper-map');
         for(let i=0;i<3;i++)addPooledBox(s,.10,.002,.006,blue(),1.11,1.116,-1.36+i*.03,false,false);
       }
+      break;
+    }
+    case 'walking-park': {
+      // Front-facing tracking shot: a path and vegetation at its sides.
+      // The floor remains under the walkers; scenery recedes at gait speed.
+      addPooledPlane(s,26,28,green(),0,-.008,-5,true).rotation.x=-Math.PI/2;
+      addPooledPlane(s,2.6,28,m('#d8c8b4'),0,.002,-5,true).rotation.x=-Math.PI/2;
+      addPooledPlane(s,26,8,m('#dceaf5'),0,3.5,-12,false);
+      const moving=new THREE.Group();moving.name='walking-scenery';
+      for(let i=0;i<8;i++){
+        const segment=new THREE.Group();segment.position.z=-10+i*1.8;
+        for(const side of [-1,1]){
+          const x=side*(1.82+(i%3)*.17);
+          addPooledBox(segment,.12,1.85,.12,wood(),x,.93,0);
+          const crown=addPooledSphere(segment,.43,10,8,green(),x,2.02,0);
+          crown.scale.set(.53,.67,.48);
+          for(let j=0;j<3;j++){
+            const bush=addPooledSphere(segment,.13,10,8,green(),side*(1.47+j*.17),.14,.48+j*.15);
+            bush.scale.set(.18,.18,.22);
+          }
+        }
+        if(i===3){
+          addPooledBox(segment,.77,.055,.30,wood(),-1.78,.42,0);
+          addPooledBox(segment,.77,.22,.055,wood(),-1.78,.64,-.14);
+          for(const x of [-2.09,-1.47])addPooledBox(segment,.04,.40,.04,steel(),x,.20,0);
+        }
+        moving.add(segment);
+      }
+      s.add(moving);
       break;
     }
     case 'riverfront-park': {

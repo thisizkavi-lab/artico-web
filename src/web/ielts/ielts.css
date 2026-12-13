@@ -1647,3 +1647,25 @@
 .ie3-error { color:#a34540; }
 @media(max-width:600px) { .ie3-room{min-height:270px;aspect-ratio:4/3;} .ie3-current-turn{padding:13px;} .ie3-caption{font-size:15px;} .ie3-prep-grid,.ie3-compare{grid-template-columns:1fr;} .ie3-cue{border-right:0;border-bottom:1px solid #e3e5df;} .ie3-compare>div+div{border-left:0;padding-left:0;border-top:1px solid #dfe5e0;padding-top:12px;} .ie2-root .ie2-reader-layout{gap:18px;} }
 @media(prefers-reduced-motion:reduce){.ie3-room .pia-stage3d-mount{transition:none;}}
+
+/* A single global course rail. The lesson picker is grouped by exam part/task. */
+.ie2-root .ie3-reader { display:block; max-width:1120px; }
+.ie3-unit-nav { display:flex; align-items:center; gap:12px; margin:0 0 26px; border-bottom:1px solid #e1e5e3; padding:3px 0 13px; color:#627067; font-size:12px; }
+.ie3-unit-nav label { font-weight:650; }
+.ie3-unit-nav select { min-width:0; max-width:100%; flex:1; padding:7px 10px; border:1px solid #dce2de; border-radius:5px; background:#fff; color:#26352c; font-size:13px; }
+.ie3-unit-nav > span { font-variant-numeric:tabular-nums; white-space:nowrap; }
+.ie3-unit-next { color:#3d5d4e; margin-left:4px; white-space:nowrap; text-decoration:none; }
+.ie2-root .ie3-reader .ie2-article { max-width:900px; margin:0 auto; }
+.ie2-root .ie3-reader .ie2-article[data-skill=speaking] { max-width:none; }
+.ie3-room-labels[data-view=examiner],.ie3-room-labels[data-view=candidate],.ie3-room-labels[data-view=over-examiner],.ie3-room-labels[data-view=over-candidate] { justify-content:center; }
+.ie3-speaking { container-type:inline-size; }
+@container (min-width:760px) {
+  .ie3-model { display:grid; grid-template-columns:minmax(0,1.38fr) minmax(0,1fr); grid-template-areas:"room turn" "camera turn" "transport turn"; align-items:start; }
+  .ie3-model .ie3-room { grid-area:room; aspect-ratio:16/10; }
+  .ie3-model .ie3-shotbar { grid-area:camera; }
+  .ie3-model .ie3-transport { grid-area:transport; }
+  .ie3-model .ie3-current-turn { grid-area:turn; align-self:stretch; border-top:0; border-left:1px solid #e7ebe7; padding:20px; display:flex; flex-direction:column; }
+  .ie3-model .ie3-caption { flex:1; min-height:80px; max-height:300px; }
+  .ie3-model .ie3-transcript,.ie3-model .ie3-error { grid-column:1/-1; }
+}
+@media(max-width:600px){ .ie3-unit-nav{gap:8px;flex-wrap:wrap;} .ie3-unit-nav select{min-width:120px;} .ie3-unit-next{display:none;} }

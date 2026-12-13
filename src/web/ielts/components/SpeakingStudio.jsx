@@ -24,7 +24,7 @@ function Room({ turn, active, shot, clock, prepPhase, comparison = false, coachi
   const roomRef = useRef(null)
   const [mount, setMount] = useState(false)
   const [ready, setReady] = useState(false)
-  const [timeout, setTimeoutState] = useState(false)
+  const [timeout, setTimeoutState] = useState(() => typeof window !== 'undefined' && typeof window.WebGL2RenderingContext === 'undefined')
   const side = speakerSide(turn?.speaker)
   const person = comparison && turn?.speaker === 'Candidate B' ? 'Candidate B' : comparison ? 'Candidate A' : coaching ? 'Speaker' : 'Candidate'
   const examiner = coaching ? 'Coach' : 'Examiner'
@@ -47,7 +47,7 @@ function Room({ turn, active, shot, clock, prepPhase, comparison = false, coachi
     const timer = window.setTimeout(() => setTimeoutState(true), 18000)
     return () => window.clearTimeout(timer)
   }, [mount, ready, castKey])
-  useEffect(() => { setReady(false); setTimeoutState(false) }, [castKey])
+  useEffect(() => { setReady(false); setTimeoutState(typeof window.WebGL2RenderingContext === 'undefined') }, [castKey])
   const left = [{ key: 'examiner', who: examiner, avatar: 'sara', side: 'left', speakerIndex: 0, isCurrentSpeaker: !!turn && side === 'left', pose: active && side === 'left' ? 'speaking' : 'idle' }]
   const right = [{ key: 'candidate', who: person, avatar: person === 'Candidate B' ? 'leo' : 'dan', side: 'right', speakerIndex: 1, isCurrentSpeaker: (Boolean(turn) && side === 'right') || prepPhase === 'preparing', pose: prepPhase === 'preparing' ? 'thinking' : active && side === 'right' ? 'speaking' : 'idle' }]
   return <div ref={roomRef} className="ie3-room" data-ready={ready} data-shot={cameraView}>
@@ -64,7 +64,7 @@ function Room({ turn, active, shot, clock, prepPhase, comparison = false, coachi
       activeTurnKey={turn?.id || 'prep'} isSpeechActive={active} externalAudioClock={clock}
       cameraView={cameraView} prepPhase={prepPhase} onReadyChange={setReady}
     /></Suspense></StudioBoundary>}
-    {ready && <div className="ie3-room-labels"><span>{examiner}</span><span>{person}</span></div>}
+    {ready && cameraView !== 'desk' && <div className="ie3-room-labels" data-view={cameraView}>{!['candidate', 'over-examiner'].includes(cameraView) && <span>{examiner}</span>}{!['examiner', 'over-candidate'].includes(cameraView) && <span>{person}</span>}</div>}
   </div>
 }
 
@@ -105,7 +105,7 @@ function ModelPlayer({ lab }) {
   const [shot, setShot] = useState('auto')
   const [selected, setSelected] = useState(null)
   const [showAll, setShowAll] = useState(false)
-  const [replayEnd, setReplayEnd] = useState(null)
+  const replayEnd = useRef(null)
   const index = selected ?? turnAtTime(turns, time)
   const turn = turns[index]
   const active = playing && isTurnSpeaking(turn, time)
@@ -120,14 +120,14 @@ function ModelPlayer({ lab }) {
   const toggle = () => {
     if (!audio.current) return
     if (playing) audio.current.pause()
-    else { setReplayEnd(null); setSelected(null); if (audio.current.ended) audio.current.currentTime = 0; start() }
+    else { replayEnd.current = null; setSelected(null); if (audio.current.ended) audio.current.currentTime = 0; start() }
   }
   const jump = (i, replay = false) => {
     const target = turns[i]
     if (!target || target.start == null || !audio.current) return
     setSelected(i)
     setTime(target.start)
-    setReplayEnd(replay ? target.end : null)
+    replayEnd.current = replay ? target.end : null
     audio.current.currentTime = target.start
     if (replay) start()
   }
@@ -135,20 +135,20 @@ function ModelPlayer({ lab }) {
     const t = event.currentTarget.currentTime
     setTime(t)
     if (selected !== null && t >= (turns[selected]?.start ?? 0)) setSelected(null)
-    if (replayEnd != null && t >= replayEnd) { event.currentTarget.pause(); setReplayEnd(null) }
+    if (replayEnd.current != null && t >= replayEnd.current) { event.currentTarget.pause(); replayEnd.current = null }
   }
   return <>
-    <div className="ie3-studio">
+    <div className="ie3-studio ie3-model">
       <Room turn={turn} active={active} shot={shot} clock={clock} comparison={comparison} coaching={coaching}/>
       <CameraControls shot={shot} setShot={setShot} coaching={coaching}/>
       <audio ref={audio} src={resolveIeltsAudioUrl(lab.audio)} preload="metadata"
         onLoadedMetadata={e => { const d = e.currentTarget.duration; setDuration(Number.isFinite(d) ? d : 0) }}
         onPlaying={() => setPlaying(true)} onWaiting={() => setPlaying(false)} onPause={() => setPlaying(false)}
-        onEnded={() => { setPlaying(false); setReplayEnd(null) }} onTimeUpdate={updateTime}
+        onEnded={() => { setPlaying(false); replayEnd.current = null }} onTimeUpdate={updateTime}
         onSeeked={updateTime} onError={() => { setPlaying(false); setError('Recording is unavailable. You can still read the transcript.') }}/>
       <div className="ie3-transport">
         <button type="button" className="ie3-play" onClick={toggle} aria-label={playing ? 'Pause model' : 'Play model'}><Icon kind={playing ? 'pause' : 'play'}/></button>
-        <input type="range" aria-label="Recording position" min="0" max={duration || 1} step=".1" value={Math.min(time, duration || 1)} disabled={!duration} onChange={e => { const t = Number(e.target.value); setReplayEnd(null); setSelected(null); setTime(t); audio.current.currentTime = t }}/>
+        <input type="range" aria-label="Recording position" min="0" max={duration || 1} step=".1" value={Math.min(time, duration || 1)} disabled={!duration} onChange={e => { const t = Number(e.target.value); replayEnd.current = null; setSelected(null); setTime(t); audio.current.currentTime = t }}/>
         <span>{formatStudioTime(time)} / {formatStudioTime(duration)}</span>
       </div>
       {error && <p role="alert" className="ie3-error">{error}</p>}

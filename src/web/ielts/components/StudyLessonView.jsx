@@ -552,34 +552,16 @@ export function StudyLessonView({
       </div>
 
       <div className="ie2-reader-layout ie3-reader">
-        <aside className="ie2-lesson-rail" aria-label={`${skillTitle} study lessons`}>
-          <p className="ie2-rail-title">{skillTitle} Study</p>
-          {groups.map((grp) => (
-            <div key={grp} className="ie2-rail-group">
-              <p className="ie2-rail-group-label">{grp}</p>
-              <ul className="ie2-rail-list">
-                {visibleLessons
-                  .filter((l) => l.partLabel === grp)
-                  .map((lesson) => {
-                    const isActive = lesson.id === activeLesson.id
-                    const isDone = Boolean(store.completedLessons?.[lesson.id])
-                    return (
-                      <li key={lesson.id}>
-                        <a
-                          href={`#/application/tests/ielts/${skill}/study?unit=${lesson.id}&track=${track}`}
-                          className={`ie2-rail-item${isActive ? ' is-active' : ''}`}
-                          aria-current={isActive ? 'page' : undefined}
-                        >
-                          <span>{lesson.title}</span>
-                          {isDone && <span className="ie2-rail-done" aria-label="Completed">✓</span>}
-                        </a>
-                      </li>
-                    )
-                  })}
-              </ul>
-            </div>
-          ))}
-        </aside>
+        <div className="ie3-unit-nav">
+          <label htmlFor="ielts-unit">Contents</label>
+          <select id="ielts-unit" value={activeLesson.id} onChange={e => { window.location.hash = `/application/tests/ielts/${skill}/study?unit=${e.target.value}&track=${track}` }}>
+            {groups.map(group => <optgroup key={group} label={group}>{visibleLessons.filter(l => l.partLabel === group).map(l =>
+              <option key={l.id} value={l.id}>{store.completedLessons?.[l.id] ? '✓ ' : ''}{l.title}</option>
+            )}</optgroup>)}
+          </select>
+          <span>{currentIdx + 1} / {visibleLessons.length}</span>
+          <a className="ie3-unit-next" href={practiceHref}>Practice →</a>
+        </div>
 
         <article className="ie2-article" data-skill={skill}>
           <span className="ie2-article-num">

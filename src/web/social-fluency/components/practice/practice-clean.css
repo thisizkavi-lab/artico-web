@@ -411,6 +411,23 @@
   margin: 2px auto 4px !important;
 }
 
+.prac-focus-phrase[aria-hidden="true"] {
+  filter: blur(0.35em);
+  opacity: 0.66;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .prac-focus-phrase {
+    transition: filter 180ms ease-out, opacity 180ms ease-out;
+  }
+
+  .prac-focus-phrase[aria-hidden="true"] {
+    transition-duration: 120ms;
+  }
+}
+
 .prac-audio-row {
   margin-top: 2px;
 }

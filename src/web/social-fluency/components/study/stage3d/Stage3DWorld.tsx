@@ -2,12 +2,10 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import type { AvatarKey } from '../../../types/course';
 import { getLiveSpeechSync } from '../../../lib/speech';
-import { isArticoIOS } from '../../../../iosCourseHost';
 import type { BackdropTheme, CharacterPose } from '../StageCharacters';
 import {
+  castForScene,
   createCastActor3D,
-  preloadAllCastTemplates,
-  resolveCachedPoseGrounding,
   type InstantiatedActor3D,
 } from './castRegistry';
 import {
@@ -16,23 +14,13 @@ import {
   type ActorSlot3D,
 } from './environments3d';
 import { stage3DRenderHub } from './renderHub';
+import { SCENE_DIRECTIONS, sceneActorCue, sceneWardrobe, sceneFootwear } from './sceneDirection';
 import {
   buildVisemeTimeline,
   OCULUS_VISEME_KEYS,
   sampleVisemeWeights,
   type OculusViseme,
 } from './lipsyncEn';
-import {
-  applyCompiledPoseToRig,
-  compilePose,
-  POSE_SEATED_DESK,
-  POSE_SEATED_LOUNGE,
-  POSE_SEATED_TABLE,
-  POSE_STANDING_CHAT_OPEN,
-  POSE_STANDING_RELAXED,
-  type CompiledPose,
-} from './poses';
-
 export interface Stage3DActorDescriptor {
   key: string;
   who: string;
@@ -63,7 +51,11 @@ export interface Stage3DWorldProps {
   activeTurnKey: string;
   isSpeechActive: boolean;
   /** Optional normalized [0..1] progress fallback */
-  turnProgress?: number | null;
+  turnProgressRef?: { current: number };
+  /** Optional separate media clock for IELTS recordings, never reads Social Fluency's audio. */
+  externalAudioClock?: { current: { element: HTMLAudioElement | null; start: number; end: number } | null };
+  cameraView?: 'wide' | 'examiner' | 'candidate' | 'over-examiner' | 'over-candidate' | 'desk';
+  prepPhase?: 'ready' | 'preparing' | 'prepared' | 'speaking' | 'finished';
   onActorAnchors?: (anchors: Record<string, ActorScreenAnchor3D>) => void;
   onReadyChange?: (ready: boolean) => void;
 }
@@ -74,7 +66,6 @@ interface ManagedActorRuntime {
   side: 'left' | 'right';
   slot: ActorSlot3D;
   instance: InstantiatedActor3D;
-  basePose: CompiledPose;
   crownWorldY: number;
   phaseOffset: number;
   nextBlinkAt: number;
@@ -84,7 +75,6 @@ interface ManagedActorRuntime {
   currentSmile: number;
   currentBrowUp: number;
   gestureWeight: number;
-  thinkWeight: number;
   headYawOffset: number;
   headPitchOffset: number;
 }
@@ -126,23 +116,8 @@ function setMorphByName(
   }
 }
 
-const _tmpEuler = new THREE.Euler(0, 0, 0, 'XYZ');
-const _tmpQuat = new THREE.Quaternion();
 const _projHead = new THREE.Vector3();
 const _projFoot = new THREE.Vector3();
-
-function applyAdditiveBoneEuler(
-  bone: THREE.Bone | undefined,
-  baseQuat: THREE.Quaternion | undefined,
-  rx: number,
-  ry: number,
-  rz: number
-): void {
-  if (!bone || !baseQuat) return;
-  _tmpEuler.set(rx, ry, rz, 'XYZ');
-  _tmpQuat.setFromEuler(_tmpEuler);
-  bone.quaternion.copy(baseQuat).multiply(_tmpQuat);
-}
 
 export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
   blockId,
@@ -154,7 +129,10 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
   activeSpokenText,
   activeTurnKey,
   isSpeechActive,
-  turnProgress,
+  turnProgressRef,
+  externalAudioClock,
+  cameraView,
+  prepPhase,
   onActorAnchors,
   onReadyChange,
 }) => {
@@ -163,7 +141,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
   const [webglFailed, setWebglFailed] = useState(false);
 
   // Kept in refs so scrolling offscreen pauses GPU frames at 0fps WITHOUT tearing down the scene
-  const isVisibleRef = useRef(!isArticoIOS || typeof IntersectionObserver === 'undefined');
+  const isVisibleRef = useRef(typeof IntersectionObserver === 'undefined');
   const stageIdRef = useRef<number | null>(null);
   const boostUntilMsRef = useRef(0);
 
@@ -209,7 +187,10 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     visemeTimeline,
     activeTurnKey,
     isSpeechActive,
-    turnProgress,
+    turnProgressRef,
+    externalAudioClock,
+    cameraView,
+    prepPhase,
     speechStartedAtSec: 0,
     lastSpeechActive: false,
     lastTurnKey: '',
@@ -221,7 +202,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     const nowSec = nowMs / 1000;
     const turnOrSpeechChanged =
       isSpeechActive !== st.lastSpeechActive ||
-      activeTurnKey !== st.lastTurnKey;
+      activeTurnKey !== st.lastTurnKey || cameraView !== st.cameraView || prepPhase !== st.prepPhase;
     if (
       (isSpeechActive && !st.lastSpeechActive) ||
       activeTurnKey !== st.lastTurnKey
@@ -233,15 +214,16 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     st.visemeTimeline = visemeTimeline;
     st.activeTurnKey = activeTurnKey;
     st.isSpeechActive = isSpeechActive;
-    st.turnProgress = turnProgress;
+    st.turnProgressRef = turnProgressRef;
+    st.externalAudioClock = externalAudioClock;
+    st.cameraView = cameraView;
+    st.prepPhase = prepPhase;
     st.lastSpeechActive = isSpeechActive;
     st.lastTurnKey = activeTurnKey;
 
-    if (turnOrSpeechChanged) {
-      boostUntilMsRef.current = nowMs + 550;
-      if (stageIdRef.current !== null) {
-        stage3DRenderHub.markDirty(stageIdRef.current);
-      }
+    if (turnOrSpeechChanged && stageIdRef.current !== null) {
+      boostUntilMsRef.current = nowMs + (cameraView ? 1100 : 550);
+      stage3DRenderHub.markDirty(stageIdRef.current);
     }
   }, [
     leftActors,
@@ -249,7 +231,10 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     visemeTimeline,
     activeTurnKey,
     isSpeechActive,
-    turnProgress,
+    turnProgressRef,
+    externalAudioClock,
+    cameraView,
+    prepPhase,
   ]);
 
   // Pause off-screen stages at 0fps while keeping their scene & avatars warm in memory
@@ -263,11 +248,10 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         const wasVisible = isVisibleRef.current;
         isVisibleRef.current = entry.isIntersecting;
         if (entry.isIntersecting && !wasVisible && stageIdRef.current !== null) {
-          boostUntilMsRef.current = performance.now() + 260;
           stage3DRenderHub.markDirty(stageIdRef.current);
         }
       },
-      { rootMargin: isArticoIOS ? '0px' : '260px 0px' }
+      { root: el.closest('main') }
     );
     obs.observe(el);
     return () => obs.disconnect();
@@ -329,9 +313,35 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       plan.envTheme === 'restaurant-dining';
     scene.environmentIntensity = isNightEnv ? 0.46 : 0.56;
 
-    populateEnvironment3D(scene, plan);
+    const environment = populateEnvironment3D(scene, plan);
+    const examCard = environment.getObjectByName('ielts-cue-card');
+    const roadside = environment.getObjectByName('moving-roadside');
+    const trunk = environment.getObjectByName('sedan-trunk');
+    const valve = environment.getObjectByName('turnable-shut-off-valve');
+    const puddle = environment.getObjectByName('leak-puddle');
+    const deliveredPanini = environment.getObjectByName('delivered-panini');
+    const tipTablet = environment.getObjectByName('tip-tablet-pivot');
+
+    // Bake the fixed set transforms once. Keep the authored moving props and
+    // their descendants live, including the roadside's individual children.
+    environment.updateMatrixWorld(true);
+    environment.traverse(obj => {
+      obj.matrixAutoUpdate = obj.matrixWorldAutoUpdate = false;
+      if (obj instanceof THREE.DirectionalLight && obj.castShadow) {
+        obj.shadow.mapSize.setScalar(stage3DRenderHub.shadowSize);
+      }
+    });
+    for (const prop of [roadside, trunk, valve, puddle, deliveredPanini, tipTablet]) {
+      prop?.traverse(obj => {
+        obj.matrixAutoUpdate = obj.matrixWorldAutoUpdate = true;
+      });
+    }
+    const reduceMotion = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     const camera = new THREE.PerspectiveCamera(plan.fov, 16 / 9, 0.1, 24);
+    const examLook = new THREE.Vector3(...plan.cameraTarget);
+    const shotPos = new THREE.Vector3();
+    const shotLook = new THREE.Vector3();
     const runtimeActors: ManagedActorRuntime[] = [];
     const stageSize = { width: 720, height: 448 };
     let lastAnchorsSig = '';
@@ -344,14 +354,8 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
 
       for (const actor of runtimeActors) {
         actor.instance.group.updateMatrixWorld(true);
-        const headBone =
-          actor.instance.bones.Head || actor.instance.bones.Neck;
-        if (headBone) {
-          headBone.getWorldPosition(_projHead);
-          _projHead.y = actor.crownWorldY + 0.025;
-        } else {
-          _projHead.set(actor.slot.x, actor.crownWorldY + 0.025, actor.slot.z);
-        }
+        actor.instance.head.getWorldPosition(_projHead);
+        _projHead.y = actor.crownWorldY + 0.025;
         _projHead.project(camera);
 
         _projFoot.set(actor.slot.x, 0.04, actor.slot.z);
@@ -389,22 +393,26 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       stageSize.height = h;
       const aspect = w / h;
       camera.aspect = aspect;
-      // On narrow mobile viewports, pull camera gently back so both speakers & bubbles stay framed
+      // Leave room under standing actors for the name labels, including the
+      // person closest to the lens in a three-person conversation.
       const narrowPullback = aspect < 1.35 ? (1.35 - aspect) * 1.55 : 0;
+      const standing = [...plan.leftSlots, ...plan.rightSlots].some(
+        slot => slot.poseKind.startsWith('standing')
+      );
+      const clearance = standing ? Math.max(0.5 - narrowPullback, 0) : 0;
       camera.position.set(
         plan.cameraPos[0],
         plan.cameraPos[1],
-        plan.cameraPos[2] + narrowPullback
+        plan.cameraPos[2] + narrowPullback + clearance
       );
       camera.lookAt(
         plan.cameraTarget[0],
-        plan.cameraTarget[1],
+        plan.cameraTarget[1] - (standing ? 0.06 : 0),
         plan.cameraTarget[2]
       );
       camera.updateProjectionMatrix();
       emitProjectedAnchors();
       if (stageIdRef.current !== null) {
-        boostUntilMsRef.current = performance.now() + 220;
         stage3DRenderHub.markDirty(stageIdRef.current);
       }
     };
@@ -435,43 +443,15 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         specsToLoad.push({ desc, slot, idx: i + 2 });
       });
 
+      const roles = castForScene(specsToLoad.map(({ desc }) => desc));
       const loaded = await Promise.all(
-        specsToLoad.map(async ({ desc, slot, idx }) => {
+        specsToLoad.map(async ({ desc, slot, idx }, index) => {
+          const phaseOffset = idx * 1.73 + 0.4;
           const instance = await createCastActor3D(
-            desc.avatar,
-            desc.who,
-            desc.speakerIndex
+            roles[index]!, slot.poseKind, phaseOffset, sceneWardrobe(blockId, desc.who), sceneFootwear(blockId, desc.who)
           );
-          const poseTemplate =
-            slot.poseKind === 'seated-table'
-              ? POSE_SEATED_TABLE
-              : slot.poseKind === 'seated-desk'
-                ? POSE_SEATED_DESK
-                : slot.poseKind === 'seated-lounge'
-                  ? POSE_SEATED_LOUNGE
-                  : slot.poseKind === 'standing-open'
-                    ? POSE_STANDING_CHAT_OPEN
-                    : POSE_STANDING_RELAXED;
-          const basePose = compilePose(poseTemplate, slot.mirrorPose);
-
-          // Apply initial pose with proportional skeleton hip height BEFORE adding to scene
-          applyCompiledPoseToRig(
-            instance.armature,
-            basePose,
-            instance.restHipsY
-          );
-          instance.armature.position.set(0, 0, 0);
           instance.group.position.set(slot.x, 0, slot.z);
           instance.group.rotation.y = slot.rotY;
-
-          // Cached skinned vertex floor grounding (computes bounds once per avatar+pose per session)
-          const { crownWorldY } = resolveCachedPoseGrounding(
-            instance.key,
-            slot.poseKind,
-            slot.mirrorPose,
-            instance.group,
-            instance.armature
-          );
 
           return {
             descriptorKey: desc.key,
@@ -479,9 +459,8 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
             side: desc.side,
             slot,
             instance,
-            basePose,
-            crownWorldY,
-            phaseOffset: idx * 1.73 + 0.4,
+            crownWorldY: instance.crownWorldY,
+            phaseOffset,
             nextBlinkAt: mountTimeSec + 1.1 + idx * 1.35,
             blinkStartAt: -10,
             currentVisemes: makeEmptyVisemeMap(),
@@ -489,7 +468,6 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
             currentSmile: 0.14,
             currentBrowUp: 0,
             gestureWeight: 0,
-            thinkWeight: 0,
             headYawOffset:
               plan.blocking === 'split-call'
                 ? 0
@@ -508,10 +486,13 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         runtimeActors.push(actor);
       }
 
-      if (!isArticoIOS) preloadAllCastTemplates();
+      // Compile before revealing the first frame of the conversation.
+      if (hub.renderer.extensions.has('KHR_parallel_shader_compile')) {
+        await hub.renderer.compileAsync(scene, camera);
+        if (cancelled) return;
+      }
 
       emitProjectedAnchors();
-      boostUntilMsRef.current = performance.now() + 450;
 
       const registeredId = stage3DRenderHub.register({
         targetCanvas: canvas,
@@ -520,42 +501,55 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         camera,
         getSize: () => stageSize,
         isVisible: () => isVisibleRef.current,
-        isHighPriority: () =>
+        isAnimating: (nowMs) =>
           liveStateRef.current.isSpeechActive ||
-          performance.now() < boostUntilMsRef.current,
+          (!reduceMotion && nowMs < boostUntilMsRef.current),
         animate: animateFrame,
+        onRenderError: () => {
+          if (cancelled) return;
+          onReadyChange?.(false);
+          setWebglFailed(true);
+        },
+        onFirstFrame: () => {
+          if (cancelled) return;
+          setIsReady(true);
+          onReadyChange?.(true);
+        },
       });
       stageIdRef.current = registeredId;
-      stage3DRenderHub.renderImmediate(registeredId);
-      setIsReady(true);
-      onReadyChange?.(true);
     };
 
-    const animateFrame = (nowSec: number, dt: number) => {
+    const animateFrame = (nowSec: number, dt: number, settled: boolean) => {
       const st = liveStateRef.current;
       const allDescs = [...st.leftActors, ...st.rightActors];
-      const dampLipOpen = 1 - Math.exp(-24 * dt);
-      const dampLipClose = 1 - Math.exp(-28 * dt);
-      const dampMed = 1 - Math.exp(-7.5 * dt);
-      const dampSlow = 1 - Math.exp(-4.2 * dt);
+      const dampLipOpen = settled ? 1 : 1 - Math.exp(-24 * dt);
+      const dampLipClose = settled ? 1 : 1 - Math.exp(-28 * dt);
+      const dampMed = settled ? 1 : 1 - Math.exp(-7.5 * dt);
+      const dampSlow = settled ? 1 : 1 - Math.exp(-4.2 * dt);
 
-      // Direct 60fps audio/TTS hardware sync snapshot (zero React state lag)
-      const liveSync = getLiveSpeechSync(st.isSpeechActive);
-      const actuallySpeaking = st.isSpeechActive && liveSync.isSpeaking;
+      // Read the playback position directly, even when the GPU skips frames.
+      const external = st.externalAudioClock?.current;
+      const media = external?.element;
+      const externalActive = Boolean(media && external && !media.paused && !media.ended && media.currentTime >= external.start && media.currentTime < external.end);
+      const liveSync = getLiveSpeechSync(st.isSpeechActive && !st.externalAudioClock);
+      const actuallySpeaking = st.externalAudioClock ? externalActive : st.isSpeechActive && liveSync.isSpeaking;
+      const fallbackProgress = st.turnProgressRef?.current;
 
       let speechU = -1;
       if (actuallySpeaking) {
-        if (
+        if (external && media && external.end > external.start) {
+          speechU = Math.max(0, Math.min(1, (media.currentTime - external.start) / (external.end - external.start)));
+        } else if (
           typeof liveSync.progress === 'number' &&
           Number.isFinite(liveSync.progress)
         ) {
           speechU = Math.min(1, Math.max(0, liveSync.progress));
         } else if (
-          typeof st.turnProgress === 'number' &&
-          Number.isFinite(st.turnProgress) &&
-          st.turnProgress > 0
+          typeof fallbackProgress === 'number' &&
+          Number.isFinite(fallbackProgress) &&
+          fallbackProgress > 0
         ) {
-          speechU = Math.min(1, Math.max(0, st.turnProgress));
+          speechU = Math.min(1, Math.max(0, fallbackProgress));
         } else {
           const elapsed = Math.max(0, nowSec - st.speechStartedAtSec);
           const dur = st.visemeTimeline.estimatedDurationSec;
@@ -571,7 +565,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       // Modulate visemes & jaw openness by real Web Audio RMS waveform energy when available
       // so breath pauses and leading/trailing clip silence close the mouth immediately
       let energyGate = 1;
-      if (actuallySpeaking && typeof liveSync.energy === 'number') {
+      if (actuallySpeaking && !st.externalAudioClock && typeof liveSync.energy === 'number') {
         energyGate =
           liveSync.energy < 0.015
             ? 0.05
@@ -579,8 +573,52 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         rawJaw *= energyGate;
       }
 
-      // Subtle living camera micro-drift
-      camera.position.x = plan.cameraPos[0] + Math.sin(nowSec * 0.35) * 0.01;
+      if (roadside && !reduceMotion) {
+        const travel = Math.max(0, nowSec - mountTimeSec) * .68;
+        roadside.children.forEach((object, i) => { object.position.x = ((i * 1.55 + travel) % 10.85) - 5.425; });
+      }
+      // These actions occur on the specific line where the story says they do.
+      const fourthLine = st.activeTurnKey.endsWith('-t4');
+      if (deliveredPanini) deliveredPanini.visible = fourthLine;
+      if (tipTablet) {
+        const towardGuest = /-t[34]$/.test(st.activeTurnKey);
+        const angle = towardGuest ? 0 : Math.PI;
+        tipTablet.rotation.y += (angle-tipTablet.rotation.y)*(reduceMotion?1:dampMed);
+      }
+      if (trunk && blockId==='l62-conv-1') {
+        const angle = fourthLine ? .92 : 0;
+        trunk.rotation.z += (angle-trunk.rotation.z)*(reduceMotion?1:dampMed);
+      }
+      if (valve && puddle && blockId==='l59-conv-1') {
+        const targetAngle = fourthLine ? -Math.PI/2 : 0;
+        valve.rotation.z += (targetAngle-valve.rotation.z)*(reduceMotion?1:dampMed);
+        // Existing water does not disappear; only a slight reduction in the
+        // visible pooling extent marks that the active leak has slowed.
+        const targetX = fourthLine ? .20 : .24;
+        puddle.scale.x += (targetX-puddle.scale.x)*(reduceMotion?1:dampSlow);
+      }
+      // Optional IELTS camera shots. Existing Social Fluency camera behavior is unchanged.
+      if (st.cameraView) {
+        const pull = Math.max(0, 1.25 - camera.aspect) * 1.2;
+        const shot = st.cameraView;
+        if (shot === 'examiner' || shot === 'candidate') {
+          const x = shot === 'examiner' ? -.62 : .62;
+          shotPos.set(x * .45, 1.24, 1.95 + pull); shotLook.set(x, 1.08, -.03);
+        } else if (shot === 'over-examiner' || shot === 'over-candidate') {
+          const sign = shot === 'over-examiner' ? -1 : 1;
+          shotPos.set(sign * 1.18, 1.31, 1.72 + pull); shotLook.set(-sign * .62, 1.05, -.03);
+        } else if (shot === 'desk') {
+          shotPos.set(.12, 1.9, 1.45 + pull); shotLook.set(.04, .74, .04);
+        } else {
+          shotPos.set(0, plan.cameraPos[1], plan.cameraPos[2] + pull); shotLook.set(...plan.cameraTarget);
+        }
+        const blend = reduceMotion || settled ? 1 : 1 - Math.exp(-5.5 * dt);
+        camera.position.lerp(shotPos, blend); examLook.lerp(shotLook, blend); camera.lookAt(examLook);
+        if (examCard) {
+          const given = st.prepPhase && st.prepPhase !== 'ready';
+          examCard.position.x += ((given ? .20 : -.23) - examCard.position.x) * blend;
+        }
+      } else camera.position.x = plan.cameraPos[0] + Math.sin(nowSec * 0.35) * 0.01;
 
       for (let i = 0; i < runtimeActors.length; i++) {
         const actor = runtimeActors[i]!;
@@ -590,31 +628,12 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         const isThinkingNow = isCurrentSpeaker && desc?.pose === 'thinking';
         const isListeningToSpeech = !isCurrentSpeaker && actuallySpeaking;
 
-        const { bones, morphMeshes } = actor.instance;
-        const baseQ = actor.basePose.quaternions;
+        const { morphMeshes } = actor.instance;
         const t = nowSec + actor.phaseOffset;
-
-        // 1. Natural breathing + micro weight sway on Spine1 & Spine2
-        const breath = Math.sin(t * 1.65) * 0.013;
-        const sway = Math.sin(t * 0.72) * 0.009;
-        applyAdditiveBoneEuler(
-          bones.Spine1,
-          baseQ.Spine1,
-          breath,
-          sway * 0.5,
-          0
-        );
-        applyAdditiveBoneEuler(
-          bones.Spine2,
-          baseQ.Spine2,
-          breath * 0.9,
-          isSpeakingNow ? Math.sin(t * 2.4) * 0.018 : 0,
-          0
-        );
 
         // 2. Eye contact & conversational head tracking tailored to the blocking formation
         const inwardSign = actor.side === 'left' ? 1 : -1;
-        const isSplitCall = plan.blocking === 'split-call';
+        const isSplitCall = plan.blocking === 'split-call' || plan.setKind === 'car-ride' || plan.setKind === 'plane-row';
         const isAsymmetricHeight =
           plan.blocking === 'desk-dropby' ||
           plan.blocking === 'table-dropby' ||
@@ -650,7 +669,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
           headRoll = Math.sin(t * 2.1) * 0.024;
         } else if (isThinkingNow) {
           targetYaw = isSplitCall ? 0 : inwardSign * 0.05;
-          targetPitch = -0.05 + heightPitchBias * 0.5;
+          targetPitch = st.prepPhase === 'preparing' && actor.side === 'right' ? -.28 : -0.05 + heightPitchBias * 0.5;
           headRoll = inwardSign * 0.05;
         } else if (isListeningToSpeech) {
           targetYaw = isSplitCall ? inwardSign * 0.02 : inwardSign * 0.19;
@@ -663,24 +682,13 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
           headRoll = -inwardSign * 0.018;
         }
 
+        const cue = sceneActorCue(blockId, st.activeTurnKey, actor.who);
+        // Apply authored object-directed gaze even on manually selected, paused lines.
+        if (cue?.pitch !== undefined) targetPitch = cue.pitch;
+        if (cue?.roll !== undefined) headRoll = cue.roll;
         actor.headYawOffset += (targetYaw - actor.headYawOffset) * dampSlow;
         actor.headPitchOffset +=
           (targetPitch - actor.headPitchOffset) * dampMed;
-
-        applyAdditiveBoneEuler(
-          bones.Neck,
-          baseQ.Neck,
-          actor.headPitchOffset * 0.42,
-          actor.headYawOffset * 0.45,
-          headRoll * 0.35
-        );
-        applyAdditiveBoneEuler(
-          bones.Head,
-          baseQ.Head,
-          actor.headPitchOffset * 0.58,
-          actor.headYawOffset * 0.55,
-          headRoll * 0.65
-        );
 
         // Subtle eye-gaze morphs toward conversation partner (camera-centered for split calls)
         const lookHoriz = isSplitCall
@@ -694,79 +702,11 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
           setMorphByName(morphMeshes, 'eyeLookInRight', lookHoriz);
         }
 
-        // 3. Natural conversational hand & forearm beat gestures
-        const targetGesture = isSpeakingNow ? 1 : 0;
-        const targetThink = isThinkingNow ? 1 : 0;
+        const targetGesture = isSpeakingNow ? (cue?.gesture ?? 1) : isThinkingNow ? 0.15 : 0;
         actor.gestureWeight += (targetGesture - actor.gestureWeight) * dampMed;
-        actor.thinkWeight += (targetThink - actor.thinkWeight) * dampMed;
-
-        const gw = actor.gestureWeight;
-        const tw = actor.thinkWeight;
-        const isSeated =
-          actor.slot.poseKind !== 'standing' &&
-          actor.slot.poseKind !== 'standing-open';
-
-        if (gw > 0.004 || tw > 0.004) {
-          const beatA = 0.5 + 0.5 * Math.sin(t * 3.7);
-          const beatB = 0.5 + 0.5 * Math.sin(t * 2.4 + 1.1);
-          const lift =
-            gw * (0.14 + beatA * 0.14 + actor.currentJaw * 0.14) + tw * 0.2;
-
-          if (actor.side === 'left') {
-            applyAdditiveBoneEuler(
-              bones.RightArm,
-              baseQ.RightArm,
-              isSeated ? -lift * 0.36 : -lift * 0.34,
-              -lift * 0.18,
-              isSeated ? -lift * 0.22 : -lift * 0.42
-            );
-            applyAdditiveBoneEuler(
-              bones.RightForeArm,
-              baseQ.RightForeArm,
-              -lift * 0.36,
-              -beatB * gw * 0.18,
-              isSeated ? -lift * 0.28 : -lift * 0.72
-            );
-            applyAdditiveBoneEuler(
-              bones.LeftForeArm,
-              baseQ.LeftForeArm,
-              -gw * beatB * 0.12,
-              0,
-              gw * beatB * 0.14
-            );
-          } else {
-            applyAdditiveBoneEuler(
-              bones.LeftArm,
-              baseQ.LeftArm,
-              isSeated ? -lift * 0.36 : -lift * 0.34,
-              lift * 0.18,
-              isSeated ? lift * 0.22 : lift * 0.42
-            );
-            applyAdditiveBoneEuler(
-              bones.LeftForeArm,
-              baseQ.LeftForeArm,
-              -lift * 0.36,
-              beatB * gw * 0.18,
-              isSeated ? lift * 0.28 : lift * 0.72
-            );
-            applyAdditiveBoneEuler(
-              bones.RightForeArm,
-              baseQ.RightForeArm,
-              -gw * beatB * 0.12,
-              0,
-              -gw * beatB * 0.14
-            );
-          }
-        } else {
-          if (bones.LeftArm && baseQ.LeftArm)
-            bones.LeftArm.quaternion.copy(baseQ.LeftArm);
-          if (bones.LeftForeArm && baseQ.LeftForeArm)
-            bones.LeftForeArm.quaternion.copy(baseQ.LeftForeArm);
-          if (bones.RightArm && baseQ.RightArm)
-            bones.RightArm.quaternion.copy(baseQ.RightArm);
-          if (bones.RightForeArm && baseQ.RightForeArm)
-            bones.RightForeArm.quaternion.copy(baseQ.RightForeArm);
-        }
+        actor.instance.animate(
+          dt, actor.gestureWeight, actor.headYawOffset, actor.headPitchOffset, headRoll
+        );
 
         // 4. Crisp 15-Viseme Lip-Sync + Jaw Open + Warm Conversational Expressions
         for (let vIdx = 0; vIdx < OCULUS_VISEME_KEYS.length; vIdx++) {
@@ -787,42 +727,39 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         actor.currentJaw += (targetJaw - actor.currentJaw) * jawDamp;
         const cleanJaw = actor.currentJaw < 0.002 ? 0 : actor.currentJaw;
         setMorphByName(morphMeshes, 'jawOpen', cleanJaw * 0.6);
-        setMorphByName(morphMeshes, 'mouthOpen', cleanJaw * 0.52);
 
-        const targetSmile = isSpeakingNow
+        const targetSmile = cue?.smile ?? (isSpeakingNow
           ? 0.14
           : isListeningToSpeech
             ? 0.19
-            : 0.15;
+            : 0.15);
         actor.currentSmile += (targetSmile - actor.currentSmile) * dampSlow;
-        setMorphByName(morphMeshes, 'mouthSmile', actor.currentSmile);
         setMorphByName(morphMeshes, 'mouthSmileLeft', actor.currentSmile);
         setMorphByName(morphMeshes, 'mouthSmileRight', actor.currentSmile);
 
-        const targetBrow = isSpeakingNow
+        const targetBrow = cue?.brow ?? (isSpeakingNow
           ? 0.1 + cleanJaw * 0.24
           : isThinkingNow
             ? 0.22
             : isListeningToSpeech
               ? 0.08
-              : 0.04;
+              : 0.04);
         actor.currentBrowUp += (targetBrow - actor.currentBrowUp) * dampMed;
         setMorphByName(morphMeshes, 'browInnerUp', actor.currentBrowUp);
 
         // 5. Natural periodic eye blinks
-        if (nowSec >= actor.nextBlinkAt) {
+        if (!settled && nowSec >= actor.nextBlinkAt) {
           actor.blinkStartAt = nowSec;
           actor.nextBlinkAt =
             nowSec + 2.7 + ((i * 1.37 + nowSec * 0.7) % 2.9);
         }
         const blinkElapsed = nowSec - actor.blinkStartAt;
         let blinkVal = 0;
-        if (blinkElapsed >= 0 && blinkElapsed < 0.15) {
+        if (!settled && blinkElapsed >= 0 && blinkElapsed < 0.15) {
           blinkVal = Math.sin((blinkElapsed / 0.15) * Math.PI);
         }
         setMorphByName(morphMeshes, 'eyeBlinkLeft', blinkVal);
         setMorphByName(morphMeshes, 'eyeBlinkRight', blinkVal);
-        setMorphByName(morphMeshes, 'eyesClosed', blinkVal);
       }
     };
 
@@ -845,8 +782,10 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       // Pooled-safe disposal: never dispose shared GLB geometries, cached avatar materials,
       // or geoMatPool buffers shared across scenes
       scene.traverse((obj) => {
+        if (obj instanceof THREE.DirectionalLight) obj.shadow.dispose();
         const m = obj as THREE.Mesh;
         if (!m.isMesh) return;
+        if ((m as THREE.SkinnedMesh).isSkinnedMesh) (m as THREE.SkinnedMesh).skeleton.dispose();
         if (m.geometry && !m.geometry.userData?.isPooled) {
           m.geometry.dispose();
         }
@@ -872,6 +811,10 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       className={`pia-stage3d-mount${isReady ? ' is-ready' : ''}`}
       data-blocking={plan.blocking}
       data-env-theme={plan.envTheme}
+      data-directed={blockId && SCENE_DIRECTIONS[blockId] ? 'true' : undefined}
+      data-directed-turn={blockId && SCENE_DIRECTIONS[blockId] ? activeTurnKey : undefined}
+      data-wardrobe={blockId && SCENE_DIRECTIONS[blockId]?.wardrobe ? JSON.stringify(SCENE_DIRECTIONS[blockId].wardrobe) : undefined}
+      data-footwear={blockId && SCENE_DIRECTIONS[blockId]?.footwear ? JSON.stringify(SCENE_DIRECTIONS[blockId].footwear) : undefined}
       aria-hidden="true"
     />
   );

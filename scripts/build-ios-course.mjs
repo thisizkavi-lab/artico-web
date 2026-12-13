@@ -5,6 +5,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { build } from 'vite'
 import react from '@vitejs/plugin-react'
+import { languageFonts } from '../src/web/languageFonts.js'
 import { applicationIds, applicationArtworkPath } from '../src/web/applicationTracks.js'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
@@ -82,10 +83,10 @@ function compactFontWeights(stylesheet) {
 async function bundleFonts() {
   const index = join(course, 'index.html')
   const html = await readFile(index, 'utf8')
-  const stylesheet = /<link\s+href="(https:\/\/fonts\.googleapis\.com\/css2\?[^"]+)"\s+rel="stylesheet"\s*\/?>/
-  const url = html.match(stylesheet)?.[1]
-  if (!url) throw new Error('The Artico typography stylesheet is missing from index.html.')
-  const stylesheetText = (await download(url)).toString('utf8')
+  // All supported scripts must work offline. Latin fonts and language labels
+  // are already in public/fonts, together with licenses for all families.
+  const sheets = await Promise.all(Object.values(languageFonts).map(download))
+  const stylesheetText = sheets.map(sheet => sheet.toString('utf8')).join('\n')
   const urls = /url\((https:\/\/fonts\.gstatic\.com\/[^)]+)\)/g
   const files = new Map()
   const css = stylesheetText.replace(urls, (_, address) => {
@@ -96,32 +97,29 @@ async function bundleFonts() {
   })
   if (!files.size) throw new Error('No font files were returned by the typography stylesheet.')
   const folder = join(course, 'assets/fonts')
-  const licenseFolder = join(folder, 'licenses')
-  await mkdir(licenseFolder, { recursive: true })
+  await mkdir(folder, { recursive: true })
   const entries = [...files]
   for (let start = 0; start < entries.length; start += 18) {
     await Promise.all(entries.slice(start, start + 18).map(async ([source, name]) =>
       writeFile(join(folder, name), await download(source))))
   }
-  const families = [...new Set(new URL(url).searchParams.getAll('family').map(part =>
-    part.split(':')[0].toLowerCase().replaceAll(' ', '')))]
-  await Promise.all(families.map(async family =>
-    writeFile(join(licenseFolder, family + '.OFL.txt'), await download(
-      'https://raw.githubusercontent.com/google/fonts/main/ofl/' + family + '/OFL.txt'))))
   await writeFile(join(folder, 'artico.css'), compactFontWeights(css))
-  await writeFile(index, html.replace(stylesheet, '<link rel="stylesheet" href="./assets/fonts/artico.css">')
+  await writeFile(index, html.replace('</head>', '<link rel="stylesheet" href="./assets/fonts/artico.css">\n  </head>')
     .replace(/^\s*<link rel="preconnect" href="https:\/\/fonts\.(?:googleapis|gstatic)\.com"[^>]*\/>\s*$/gm, ''))
 }
 
 try {
   await mkdir(cache, { recursive: true })
   await build({
-    root, configFile: false, mode: 'ios', base: './', publicDir: false,
+    root, configFile: false, mode: 'ios', base: './',
     plugins: [react()],
     resolve: {
       alias: { './web/ArticoApp': join(root, 'src/web/ArticoIOSEntry.jsx') },
     },
     build: {
+      // Resolve /fonts/ URLs relative to the built CSS but keep the curated
+      // subset of public assets copied below.
+      copyPublicDir: false,
       outDir: course, emptyOutDir: true, target: 'safari17', reportCompressedSize: false,
       chunkSizeWarningLimit: 1100,
     },
@@ -132,7 +130,7 @@ try {
     .filter(item => item.isDirectory() && item.name.startsWith('vocabulary-'))
     .map(item => item.name)
   await Promise.all([
-    'favicon.svg', 'social-fluency', 'models', 'booklets',
+    'favicon.svg', 'fonts', 'social-fluency', 'models', 'booklets',
     'assets/course', 'assets/figma', 'assets/greetings', 'assets/illustrations', 'assets/landing', 'assets/vocabulary',
     ...applicationIds.map(applicationArtworkPath),
     audio + '/index',

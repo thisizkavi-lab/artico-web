@@ -14,6 +14,7 @@ import {
   supportLanguages,
   translate,
 } from './locale'
+import { languageFonts } from './languageFonts'
 import './language.css'
 
 const LanguageContext = createContext({
@@ -68,6 +69,17 @@ export function LanguageProvider({ children }) {
       setPersistent(false)
     }
   }, [])
+
+  // The language picker and English typefaces are already local. Load only
+  // the active explanation script, after the initial render.
+  useEffect(() => {
+    if (import.meta.env?.MODE === 'ios' || !languageFonts[activeLanguage]) return
+    const link = document.createElement('link')
+    link.rel = 'stylesheet'
+    link.href = languageFonts[activeLanguage]
+    document.head.append(link)
+    return () => link.remove()
+  }, [activeLanguage])
 
   useEffect(() => {
     document.documentElement.lang = activeLanguage

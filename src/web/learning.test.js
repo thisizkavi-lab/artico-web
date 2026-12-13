@@ -37,6 +37,14 @@ test('the public URL always opens Landing before Home, without breaking direct l
   assert.match(app, /window\.history\.replaceState\(/)
 })
 
+test('the lesson viewport contains positioned descendants and stops scrolling at its edges', () => {
+  const css = readFileSync(new URL('./artico.css', import.meta.url), 'utf8')
+  const viewport = css.match(/\.aw-viewport\s*\{([^}]+)\}/)?.[1]
+  assert.match(viewport, /position:\s*relative;/)
+  assert.match(viewport, /overflow-y:\s*auto;/)
+  assert.match(viewport, /overscroll-behavior-y:\s*none;/)
+})
+
 test('landing uses a full-height illustrated hero with a working blue entry and preserved philosophy', () => {
   const landing = readFileSync(new URL('./Landing.jsx', import.meta.url), 'utf8')
   const css = readFileSync(new URL('./landing.css', import.meta.url), 'utf8')
@@ -53,7 +61,14 @@ test('landing uses a full-height illustrated hero with a working blue entry and 
   assert.equal(art.subarray(8, 12).toString(), 'WEBP')
   assert.ok(art.length > 20000)
   assert.doesNotMatch(landing, /landing-hero-background\.svg/)
-  assert.match(index, /family=Poppins/)
+  const fonts = readFileSync(new URL('./fonts.css', import.meta.url), 'utf8')
+  assert.match(fonts, /font-family: 'Poppins'/)
+  assert.match(index, /rel="preload" href="%BASE_URL%fonts\/hanken-grotesk-latin\.woff2" as="font"/)
+  assert.doesNotMatch(index, /fonts\.googleapis\.com\/css/)
+  for (const [, path] of fonts.matchAll(/url\('\/(fonts\/[^']+\.woff2)'\)/g)) {
+    const file = readFileSync(new URL('../../public/' + path, import.meta.url))
+    assert.equal(file.toString('ascii', 0, 4), 'wOF2', path)
+  }
   assert.match(landing, /id="al-why-title">\{language ===/)
   assert.match(landing, /className="al-why-question-mark">\?<\/span>/)
   assert.match(css, /\.al-why-question-mark\s*\{/)
@@ -428,21 +443,13 @@ test('Home has four functional starting points, including Application', () => {
 
 test('Learn keeps Foundations and 145-lesson Social Fluency and links to the Application directory', () => {
   const library = readFileSync(new URL('./Library.jsx', import.meta.url), 'utf8')
-  const style = readFileSync(new URL('./library-readable.css', import.meta.url), 'utf8')
   const v5Catalog = JSON.parse(readFileSync(new URL('./social-fluency/catalog.json', import.meta.url), 'utf8'))
   assert.equal(v5Catalog.totalLessons, 145)
   assert.equal(v5Catalog.units.length, 5)
   assert.match(library, /learningStages\.filter\(stage => stage\.id !== 'orientation'\)/)
-  assert.match(library, /learnStages\.map\(\(stage, index\) =>/)
   assert.match(library, /href="#\/courses\?application"/)
   assert.match(library, /href=\{'#\/foundation\/' \+ id \+ '\/study'\}/)
   assert.match(library, /href=\{'#\/lesson\/' \+ lesson\.id \+ '\/study'\}/)
-  assert.match(library, /className="rl-vertical-group-tree"/)
-  assert.match(library, /className="rl-vertical-subgroup-tree"/)
-  assert.match(library, /hidden=\{!open\}/)
-  assert.match(library, /hidden=\{!unitOpen\}/)
-  assert.match(library, /hidden=\{!subOpen\}/)
-  assert.match(style, /\.rl-vertical-lesson::before/)
   assert.doesNotMatch(library, /Apex Communicator|Unlock|Coming later/)
 })
 
@@ -522,7 +529,7 @@ test('Academic and Ideas remain in Application; Humor is moved to Social Fluency
   assert.equal(sanitizeLearning({...emptyLearning,responses:{'application-humor-0':'My previous answer'}}).responses['application-humor-0'],'My previous answer')
 })
 
-test('learning tree is grayscale with blue selection and Profile picks the top toggle support language', () => {
+test('Learn uses blue for selection and focus and Profile picks the top toggle support language', () => {
   const language = readFileSync(new URL('./Language.jsx', import.meta.url), 'utf8')
   const selectorStyle = readFileSync(new URL('./language.css', import.meta.url), 'utf8')
   const shell = readFileSync(new URL('./english-shell.css', import.meta.url), 'utf8')
@@ -545,18 +552,10 @@ test('learning tree is grayscale with blue selection and Profile picks the top t
   assert.match(selectorStyle, /\.aw-language-toggle\[data-active-side="support"\] \.aw-language-thumb\s*\{\s*transform:translateX\(100%\)/)
   assert.match(selectorStyle, /\.aw-language-option\[aria-pressed="true"\]\s*\{\s*color:#fff/)
   assert.match(selectorStyle, /\.aw-language-option:focus-visible/)
-  assert.match(path, /--rl-v-trunk:#9c9c9c/)
-  assert.match(path, /--rl-v-branch:#c5c5c5/)
-  assert.match(path, /--rl-v-leaf:#dedede/)
-  assert.match(path, /background:#285bcc; color:white; border-color:#285bcc/)
-  assert.match(path, /--rl-v-ink:#242424/)
-  assert.match(path, /color:#242424; font-size:22px/)
+  assert.match(path, /\.rl-vertical-stage-button\[aria-current="page"\]/)
+  assert.match(path, /\.rl-unit-bar/)
   assert.match(path, /\.rl-vertical-lesson\.is-current[^\n]*\{ color:#285bcc; background:#eef3ff;/)
-  assert.match(path, /\.rl-vertical-lesson\.is-current \.curriculum-icon/)
-  assert.match(path, /border-left:3px solid var\(--rl-v-leaf\)/)
-  assert.match(path, /width:3px; background:var\(--rl-v-branch\)/)
-  assert.doesNotMatch(path, /--rl-v-trunk:#7198d2|--rl-v-branch:#a1bae4|--rl-v-leaf:#bfd1ee/)
-
+  assert.match(path, /\.rl-picker:focus-within/)
   assert.match(home, /\.ah-option:focus-visible \{ outline:3px solid #8bb0ef/)
   assert.match(application, /\.ap-exercise-tabs button\.is-selected/)
   assert.match(writing, /\.wr2-prompt-item\.is-selected/)
@@ -647,25 +646,40 @@ test('Social Fluency uses illustrated people and Home actions stay close', () =>
   assert.match(home, /href:'#\/courses\?social'/)
 })
 
-test('Learning Path stage cards stay compact with connected nodes and mobile layout', () => {
-  const css = readFileSync(new URL('./library-readable.css', import.meta.url), 'utf8')
-  const library = readFileSync(new URL('./Library.jsx', import.meta.url), 'utf8')
-  assert.match(css, /\.is-english-pilot \.aw-page\.aw-library-page\.rl-vertical-page \{\s*max-width:920px;/)
-  assert.match(css, /\.rl-vertical-stage-button \{\s*width:100%; min-height:72px; padding:14px 16px;/)
-  assert.match(css, /\.rl-vertical-stages \{ position:relative; display:grid; gap:14px;/)
-  assert.match(css, /\.rl-vertical-stage:not\(:last-child\)::after/)
-  assert.match(css, /top:36px; bottom:-50px; left:19px;/)
-  assert.doesNotMatch(css, /\.rl-vertical-stages::before/)
-  assert.match(css, /\.rl-vertical-stage::before/)
-  assert.match(css, /@media \(max-width:600px\)/)
-  assert.match(css, /min-height:66px; padding:12px; gap:11px;/)
-  assert.match(css, /\.rl-vertical-stage-panel\[hidden\]/)
-  assert.match(library, /aria-expanded=\{open\}/)
-  assert.match(library, /hidden=\{!open\}/)
-  assert.match(library, /<a className="rl-vertical-stage-button rl-application-entry" href="#\/courses\?application"/)
-  assert.match(css, /--rl-v-trunk:#9c9c9c/)
-  assert.match(css, /--rl-v-branch:#c5c5c5/)
-  assert.match(css, /#285bcc/)
+test('Learn shows every chapter in the current unit with one selector and no topic level', async () => {
+  const { createServer } = await import('vite')
+  const { createElement } = await import('react')
+  const { renderToStaticMarkup } = await import('react-dom/server')
+  const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
+  try {
+    const { Courses } = await vite.ssrLoadModule('/src/web/Library.jsx')
+    const { socialUnits } = await vite.ssrLoadModule('/src/web/social-fluency/catalog.js')
+    const render = (last, path = '/courses') =>
+      renderToStaticMarkup(createElement(Courses, { learning: { ...emptyLearning, last }, route: { path } }))
+    const all = []
+    for (const unit of socialUnits) {
+      const lessons = unit.subunits.flatMap(group => group.lessons)
+      for (const last of [lessons[0], lessons.at(-1)]) {
+        const html = render(`/lesson/${last.lessonNumber}/practice`)
+        const links = Array.from(html.matchAll(/href="#\/lesson\/(\d+)\/study"/g), match => match[1])
+        assert.deepEqual(links, [...lessons.map(lesson => lesson.id), '146'])
+        assert.match(html, new RegExp(`href="#/lesson/${last.id}/study" aria-current="location"`))
+        assert.equal(html.match(/aria-current="location"/g)?.length, 1)
+        assert.match(html, /type="search"/)
+        assert.match(html, /href="#\/courses\?application"/)
+        assert.doesNotMatch(html, /aria-expanded|rl-tree-node|rl-topic-/)
+        assert.equal(html.match(/<select\b/g)?.length, 1)
+      }
+      all.push(...lessons.map(lesson => lesson.lessonNumber))
+    }
+    assert.deepEqual(all, Array.from({ length: 145 }, (_, i) => i + 1))
+    const foundation = render('/lesson/06/study', '/courses?foundation')
+    assert.equal(foundation.match(/href="#\/foundation\//g)?.length, 4)
+    assert.doesNotMatch(foundation, /type="search"|href="#\/lesson\//)
+    assert.match(render(null, '/courses?social'), /href="#\/lesson\/01\/study"/)
+  } finally {
+    await vite.close()
+  }
 })
 
 test('Social Fluency 145-lesson numbering links cleanly into Chapter 146 Vocabulary and preserves local progress', () => {
@@ -715,7 +729,8 @@ test('Social Fluency routes through the lazy SocialFluencyLesson experience whil
   const application=readFileSync(new URL('./applicationTracks.js',import.meta.url),'utf8')
   const web=readFileSync(new URL('./ArticoWeb.jsx',import.meta.url),'utf8')
   const icons=readFileSync(new URL('./CurriculumIcon.jsx',import.meta.url),'utf8')
-  assert.match(web,/const loadSocialFluency = \(\) => import\('\.\/social-fluency\/SocialFluencyLesson'\)/)
+  const loaders=readFileSync(new URL('./screenLoaders.js',import.meta.url),'utf8')
+  assert.match(loaders,/const loadSocialFluency = \(\) => import\('\.\/social-fluency\/SocialFluencyLesson'\)/)
   assert.match(web,/const SocialFluencyLesson = lazy\(loadSocialFluency\)/)
   assert.match(web,/<SocialFluencyLesson/)
   assert.doesNotMatch(application,/id:'humor'/)

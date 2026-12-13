@@ -1,11 +1,22 @@
 import { lazy, Suspense, useEffect, useLayoutEffect, useState } from 'react'
 import { useLanguage } from './Language'
-import { shouldShowLanding } from './learning'
+import { parseRoute, shouldShowLanding } from './learning'
 import { isArticoIOS } from './iosCourseHost'
 import Landing from './Landing'
+import { prepareFirstScreen, prepareLesson } from './prepareRoute'
 import './english-shell.css'
 
-const LearningApp = lazy(() => import('./ArticoWeb'))
+const loadLearningApp = () => import('./ArticoWeb')
+const LearningApp = lazy(loadLearningApp)
+
+// Skip the landing page, including the special fresh-visit /home redirect.
+if (typeof window !== 'undefined') {
+  const { hash } = window.location
+  if (!shouldShowLanding(hash) && hash.slice(1).split('?')[0].replace(/\/$/, '') !== '/home') {
+    void loadLearningApp().catch(() => {})
+    prepareFirstScreen(parseRoute(hash))
+  }
+}
 
 function readEntry() {
   return { landing: !isArticoIOS && shouldShowLanding(window.location.hash) }
@@ -29,14 +40,19 @@ export default function ArticoApp() {
   const [entry, setEntry] = useState(readInitialEntry)
   const { t } = useLanguage()
   useEffect(() => {
-    const change = () => setEntry(readEntry())
+    const change = () => {
+      const next = readEntry()
+      if (entry.landing === next.landing) return
+      if (!next.landing) prepareFirstScreen(parseRoute(window.location.hash))
+      setEntry(next)
+    }
     window.addEventListener('hashchange', change)
     window.addEventListener('popstate', change)
     return () => {
       window.removeEventListener('hashchange', change)
       window.removeEventListener('popstate', change)
     }
-  }, [])
+  }, [entry.landing])
   useLayoutEffect(() => {
     // The landing page uses document scrolling; lessons keep their own viewport.
     window.scrollTo({ top: 0, behavior: 'instant' })
@@ -44,7 +60,7 @@ export default function ArticoApp() {
   if (entry.landing) return <Landing />
   return (
     <Suspense fallback={<div className="aw-landing al-loading" role="status">{t('Loading your lesson…')}</div>}>
-      <LearningApp />
+      <LearningApp prepareRoute={prepareLesson} />
     </Suspense>
   )
 }

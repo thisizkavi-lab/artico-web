@@ -10,6 +10,13 @@ const SIMILAR = {
   U: ['V', 'N'], V: ['U', 'Y'], W: ['M', 'V'], X: ['Y', 'K'],
   Y: ['V', 'X'], Z: ['S', 'N'],
 }
+// For listening, contrast letter names with shared sounds, not just similar shapes.
+const SIMILAR_NAMES = {
+  A: 'JK', B: 'DP', C: 'EZ', D: 'BT', E: 'CG', F: 'SX', G: 'JZ', H: 'AK',
+  I: 'YJ', J: 'GK', K: 'JA', L: 'MN', M: 'NL', N: 'ML', O: 'QU', P: 'BT',
+  Q: 'UW', R: 'LA', S: 'FX', T: 'DP', U: 'QW', V: 'BZ', W: 'UQ', X: 'SF',
+  Y: 'IW', Z: 'CV',
+}
 export const LETTERS_PER_CHECK = 10
 export function makeAlphabetRecognitionCards(round = 0) {
   const number = Number.isSafeInteger(round) && round >= 0 ? round : 0
@@ -20,8 +27,8 @@ export function makeAlphabetRecognitionCards(round = 0) {
     const direction = media === 'audio' ? 'upper' : index % 2 === 0 ? 'lower' : 'upper'
     const convert = direction === 'lower' ? value => value.toLowerCase() : value => value.toUpperCase()
     const answer = convert(letter)
-    const distractors = SIMILAR[letter].map(convert)
-    const target = (index + number) % 3
+    const distractors = (media === 'audio' ? [...SIMILAR_NAMES[letter]] : SIMILAR[letter]).map(convert)
+    const target = (letter.charCodeAt(0) + index + number) % 3
     const choices = [...distractors]
     choices.splice(target, 0, answer)
     return {
@@ -36,4 +43,10 @@ export function makeAlphabetRecognitionCards(round = 0) {
       pair: `${letter} · ${letter.toLowerCase()}`,
     }
   })
+}
+
+// Repeat the precise skill the learner missed, with the answer in a new position.
+export function makeLetterReview(cards, responses) {
+  return cards.filter((card, i) => responses[i] && responses[i] !== card.answer)
+    .map(card => ({ ...card, choices: [...card.choices.slice(1), card.choices[0]] }))
 }

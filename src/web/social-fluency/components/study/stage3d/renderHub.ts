@@ -1,17 +1,5 @@
-/**
- * Singleton Shared WebGL Render Hub & Adaptive Frame Scheduler for Social Fluency 3D Stages.
- *
- * Why this is dramatically faster in the browser:
- * 1. ONE persistent WebGL2 context across the entire SPA session (never hits browser
- *    8-16 WebGL context limits, zero per-card renderer creation, zero shader recompiles).
- * 2. ONE shared pre-baked RoomEnvironment PMREM cubemap computed once per session.
- * 3. Adaptive FPS per stage:
- *    - Speaking / turn-transitioning / freshly mounted stages: 60 fps silky lip-sync.
- *    - Visible idle stages (breathing & blinking): 20 fps (3x lower GPU cost).
- *    - Off-screen or background-tab stages: 0 fps (loop auto-sleeps completely!).
- * 4. GPU-accelerated 2D canvas blit (`drawImage`) keeps every scrolling card instant
- *    with zero teardown/rebuild when scrolling up and down a lesson page.
- */
+// Share one WebGL context across all cards. Each card keeps its own last frame,
+// so an idle conversation costs no animation ticks or redraws.
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 
@@ -23,17 +11,27 @@ export interface RegisteredStage3D {
   camera: THREE.PerspectiveCamera;
   getSize: () => { width: number; height: number };
   isVisible: () => boolean;
-  isHighPriority: () => boolean;
-  animate: (nowSec: number, dt: number) => void;
-  lastRenderMs: number;
+  isAnimating: (nowMs: number) => boolean;
+  onFirstFrame?: () => void;
+  onRenderError: () => void;
+  animate: (nowSec: number, dt: number, settled: boolean) => void;
+  nextFrameMs: number;
+  lastShadowMs: number;
   lastTickSec: number;
   dirty: boolean;
 }
 
-const MAX_DPR = 1.5;
-const IDLE_FRAME_INTERVAL_MS = 48; // ~20 fps when visible & idle
+// Start conservatively on older machines. If the GPU misses successive frame
+// deadlines, also scale down on machines that don't expose hardware hints.
+function limitedHardware(): boolean {
+  if (typeof navigator === 'undefined') return false;
+  const memory = (navigator as Navigator & { deviceMemory?: number }).deviceMemory;
+  return navigator.hardwareConcurrency <= 4 || (memory !== undefined && memory <= 4);
+}
 
 class Stage3DRenderHub {
+  private economical = limitedHardware();
+  private missedFrames = 0;
   private renderer: THREE.WebGLRenderer | null = null;
   private envRT: THREE.WebGLRenderTarget | null = null;
   private initFailed = false;
@@ -44,6 +42,10 @@ class Stage3DRenderHub {
   private bufH = 0;
   private bufDpr = 1;
   private visibilityBound = false;
+
+  public get shadowSize(): number {
+    return this.economical ? 512 : 1024;
+  }
 
   public ensureRenderer(): {
     renderer: THREE.WebGLRenderer;
@@ -57,6 +59,7 @@ class Stage3DRenderHub {
     try {
       const renderer = new THREE.WebGLRenderer({
         antialias: true,
+        failIfMajorPerformanceCaveat: true,
         alpha: false,
         powerPreference: 'high-performance',
         stencil: false,
@@ -65,6 +68,7 @@ class Stage3DRenderHub {
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
       renderer.toneMappingExposure = 1.06;
       renderer.shadowMap.enabled = true;
+      renderer.shadowMap.autoUpdate = false;
       renderer.shadowMap.type = THREE.PCFShadowMap;
 
       const pmrem = new THREE.PMREMGenerator(renderer);
@@ -113,7 +117,7 @@ class Stage3DRenderHub {
   public register(
     opts: Omit<
       RegisteredStage3D,
-      'id' | 'lastRenderMs' | 'lastTickSec' | 'dirty'
+      'id' | 'nextFrameMs' | 'lastShadowMs' | 'lastTickSec' | 'dirty'
     >
   ): number {
     const id = this.nextId++;
@@ -121,7 +125,8 @@ class Stage3DRenderHub {
     this.stages.set(id, {
       ...opts,
       id,
-      lastRenderMs: 0,
+      nextFrameMs: 0,
+      lastShadowMs: -Infinity,
       lastTickSec: nowSec,
       dirty: true,
     });
@@ -143,18 +148,6 @@ class Stage3DRenderHub {
     this.scheduleLoop();
   }
 
-  public renderImmediate(id: number): void {
-    const st = this.stages.get(id);
-    if (!st) return;
-    const ready = this.ensureRenderer();
-    if (!ready) return;
-    const nowMs = typeof performance !== 'undefined' ? performance.now() : 0;
-    this.renderSingleStage(ready.renderer, st, nowMs, 1 / 60);
-    st.lastRenderMs = nowMs;
-    st.lastTickSec = nowMs / 1000;
-    st.dirty = false;
-  }
-
   private scheduleLoop(): void {
     if (this.rafId !== null || typeof window === 'undefined') return;
     if (typeof document !== 'undefined' && document.hidden) return;
@@ -173,11 +166,18 @@ class Stage3DRenderHub {
     renderer: THREE.WebGLRenderer,
     st: RegisteredStage3D,
     nowMs: number,
-    dt: number
+    dt: number,
+    settled: boolean
   ): void {
     const { width, height } = st.getSize();
     if (width < 4 || height < 4) return;
-    const dpr = Math.min(window.devicePixelRatio || 1, MAX_DPR);
+    // The screen-space labels and transcript stay at native resolution.
+    const pixelBudget = this.economical ? 420_000 : 1_200_000;
+    const dpr = Math.min(
+      window.devicePixelRatio || 1,
+      this.economical ? 1 : 1.5,
+      Math.sqrt(pixelBudget / (width * height))
+    );
     const backingW = Math.max(2, Math.round(width * dpr));
     const backingH = Math.max(2, Math.round(height * dpr));
 
@@ -189,8 +189,7 @@ class Stage3DRenderHub {
       this.bufW = width;
       this.bufH = height;
       this.bufDpr = dpr;
-      renderer.setPixelRatio(dpr);
-      renderer.setSize(width, height, false);
+      renderer.setDrawingBufferSize(width, height, dpr);
     }
 
     if (
@@ -201,9 +200,17 @@ class Stage3DRenderHub {
       st.targetCanvas.height = backingH;
     }
 
-    st.animate(nowMs / 1000, dt);
+    // Shadow maps belong to each scene's light. Reuse them between updates
+    // while still sampling mouth shapes from the audio clock every frame.
+    const refreshShadow = st.dirty || settled || nowMs - st.lastShadowMs >= (this.economical ? 96 : 48);
+    renderer.shadowMap.needsUpdate = refreshShadow;
+    if (refreshShadow) st.lastShadowMs = nowMs;
+    st.dirty = false;
+    st.animate(nowMs / 1000, dt, settled);
     renderer.render(st.scene, st.camera);
     st.ctx2d.drawImage(renderer.domElement, 0, 0, backingW, backingH);
+    st.onFirstFrame?.();
+    st.onFirstFrame = undefined;
   }
 
   private tick = (nowMs: number): void => {
@@ -212,33 +219,47 @@ class Stage3DRenderHub {
     if (this.stages.size === 0) return;
 
     const ready = this.ensureRenderer();
-    if (!ready) return;
+    if (!ready || ready.renderer.getContext().isContextLost()) return;
 
-    let anyVisible = false;
+    let keepAnimating = false;
     const nowSec = nowMs / 1000;
 
     for (const st of this.stages.values()) {
-      const visible = st.isVisible();
-      if (!visible && !st.dirty) continue;
-      if (visible) anyVisible = true;
+      if (!st.isVisible()) continue;
 
-      const highPrio = st.isHighPriority();
-      const elapsedMs = nowMs - st.lastRenderMs;
+      const moving = st.isAnimating(nowMs);
+      if (!st.dirty && !moving && !st.nextFrameMs) continue;
+      if (moving) {
+        keepAnimating = true;
+        if (!st.dirty && nowMs + 1 < st.nextFrameMs) continue;
 
-      if (!st.dirty && !highPrio && elapsedMs < IDLE_FRAME_INTERVAL_MS) {
-        continue;
+        if (!this.economical && !st.dirty && st.nextFrameMs) {
+          this.missedFrames = nowMs - st.nextFrameMs > 14 ? this.missedFrames + 1 : 0;
+          if (this.missedFrames >= 5) this.economical = true;
+        }
+        const interval = 1000 / (this.economical ? 30 : 60);
+        // Preserve cadence on displays whose refresh isn't a multiple of 60.
+        // After a stall, skip missed frames instead of trying to catch up.
+        const due = st.dirty || nowMs - st.nextFrameMs >= interval ? nowMs : st.nextFrameMs;
+        st.nextFrameMs = due + interval;
+      } else {
+        // One last, fully settled pose avoids freezing a blink or open mouth.
+        st.nextFrameMs = 0;
       }
 
-      const dt = Math.min(0.06, Math.max(0.001, nowSec - st.lastTickSec));
+      const dt = Math.min(0.08, Math.max(0.001, nowSec - st.lastTickSec));
       st.lastTickSec = nowSec;
-      st.lastRenderMs = nowMs;
-      st.dirty = false;
-      this.renderSingleStage(ready.renderer, st, nowMs, dt);
+      // A failed frame should leave dialogue playable and the others running.
+      try {
+        this.renderSingleStage(ready.renderer, st, nowMs, dt, !moving);
+      } catch (error) {
+        this.unregister(st.id);
+        st.onRenderError();
+        console.warn('Conversation switched to dialogue', error);
+      }
     }
 
-    if (anyVisible) {
-      this.rafId = window.requestAnimationFrame(this.tick);
-    }
+    if (keepAnimating) this.scheduleLoop();
   };
 }
 

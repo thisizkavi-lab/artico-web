@@ -1,7 +1,7 @@
 // Artico's General American teaching chart. These are example words,
 // not isolated phonemes and not a claim about an exact universal phoneme count.
-// All lesson audio is generated locally by ONE en_US Piper voice at build time.
-// Never mix speakers, external samples, or browser text-to-speech.
+// The Piper metadata below describes the Pages WAV fallback. The chart plays
+// the packaged American MP3s first, separately from the isolated IPA clips.
 const c = (ipa, word, clue, ja) => ({
   ipa, word, clue, ja,
   audioFile: word.toLowerCase().replace(/[^a-z]/g, '') + '.wav',

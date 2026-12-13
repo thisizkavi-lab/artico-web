@@ -126,6 +126,8 @@ export interface UIStrings {
   speedLabel: string;
   resetSpeed: string;
   shadowYourTurn: string;
+  pauseForMe: string;
+  audioUnavailable: string;
   playReply: string;
   rateHowItFelt: string;
   needsWork: string;
@@ -231,6 +233,8 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     speedLabel: 'Speed',
     resetSpeed: 'Reset',
     shadowYourTurn: 'Your turn',
+    pauseForMe: 'Pause for me to speak',
+    audioUnavailable: 'Audio unavailable. Try Listen again.',
     playReply: 'Hear reply',
     rateHowItFelt: 'How easy was it to say?',
     needsWork: 'Needs practice',
@@ -333,6 +337,8 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     speedLabel: '速度',
     resetSpeed: '戻す',
     shadowYourTurn: 'あなたの番',
+    pauseForMe: '発話の間をあける',
+    audioUnavailable: '音声を再生できません。もう一度「聞く」を押してください。',
     playReply: '返事も聞く',
     rateHowItFelt: '言ってみてどうでしたか？',
     needsWork: 'まだ難しい',
@@ -435,6 +441,8 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     speedLabel: 'गति',
     resetSpeed: 'रिसेट',
     shadowYourTurn: 'तपाईंको पालो',
+    pauseForMe: 'मलाई बोल्ने समय दिनुहोस्',
+    audioUnavailable: 'अडियो उपलब्ध छैन। फेरि सुन्नुहोस्।',
     playReply: 'जवाफ सुन्नुहोस्',
     rateHowItFelt: 'बोल्दा कत्तिको सजिलो भयो?',
     needsWork: 'अझै अभ्यास चाहिन्छ',
@@ -537,6 +545,8 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     speedLabel: '语速',
     resetSpeed: '重置',
     shadowYourTurn: '轮到你读',
+    pauseForMe: '留出跟读时间',
+    audioUnavailable: '音频无法播放，请再试一次。',
     playReply: '听对方回答',
     rateHowItFelt: '刚才说得顺口吗？',
     needsWork: '还要多练',
@@ -639,6 +649,8 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     speedLabel: '속도',
     resetSpeed: '초기화',
     shadowYourTurn: '따라 말하기',
+    pauseForMe: '따라 말할 시간 두기',
+    audioUnavailable: '오디오를 재생할 수 없습니다. 다시 시도해 주세요.',
     playReply: '대답도 듣기',
     rateHowItFelt: '직접 말해 보니 어땠나요?',
     needsWork: '더 연습할래요',

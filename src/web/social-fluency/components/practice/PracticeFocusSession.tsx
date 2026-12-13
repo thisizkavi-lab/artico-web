@@ -7,7 +7,9 @@ import type {
   SupportLang,
 } from '../../types/course';
 import { UI_STRINGS } from '../../lib/i18n';
-import { gapForSpoken, speak, stopSpeech } from '../../lib/speech';
+import {
+  createPracticePlayback, idle, practiceRecordingText, preparePracticeRecording,
+} from '../../lib/practicePlayback';
 import {
   buildPracticeVocabSceneMap,
   PracticeItemArtwork,
@@ -31,8 +33,6 @@ export interface PracticeFocusSessionProps {
   onPracticeNeedsWork: () => void;
   onPracticed?: (lessonNumber: number) => void;
 }
-
-type AudioMode = 'idle' | 'listen' | 'shadow';
 
 const SPEED_STORAGE_KEY = 'artico-practice-speed:v1';
 const SPEED_PRESETS: readonly number[] = [0.75, 1.0, 1.25, 1.5];
@@ -105,6 +105,12 @@ const LoopArrowsSvg: React.FC = () => (
   </svg>
 );
 
+const PlaybackSvg: React.FC<{ stop: boolean }> = ({ stop }) => (
+  <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+    {stop ? <rect x="1.5" y="1.5" width="9" height="9" rx="1.25" /> : <path d="M1.5.5v11L11 6Z" />}
+  </svg>
+);
+
 const SpeedGaugeSvg: React.FC = () => (
   <svg
     width="15"
@@ -161,19 +167,16 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
     initialIndex >= 0 && initialIndex < sessionItems.length ? initialIndex : 0;
 
   const [index, setIndex] = useState<number>(safeInitialIndex);
+  const phraseId = React.useId();
   const [hidden, setHidden] = useState<boolean>(false);
   const [completed, setCompleted] = useState<boolean>(false);
-  const [audioMode, setAudioMode] = useState<AudioMode>('idle');
-  const [shadowWaitingForUser, setShadowWaitingForUser] = useState<boolean>(false);
-  const [loopCount, setLoopCount] = useState<number>(0);
+  const [audio, setAudio] = useState(idle);
+  const [speakingPause, setSpeakingPause] = useState(false);
 
   const [speechRate, setSpeechRate] = useState<number>(readInitialRate);
-  const speechRateRef = useRef<number>(speechRate);
   const [speedOpen, setSpeedOpen] = useState<boolean>(false);
   const [speedPlacement, setSpeedPlacement] = useState<'up' | 'down'>('up');
 
-  const loopRunIdRef = useRef<number>(0);
-  const shadowTimerRef = useRef<number | null>(null);
   const speedWrapRef = useRef<HTMLDivElement | null>(null);
   const speedTriggerRef = useRef<HTMLButtonElement | null>(null);
 
@@ -194,7 +197,6 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
   }, [sessionItems, lessonNumber]);
 
   useEffect(() => {
-    speechRateRef.current = speechRate;
     if (typeof window !== 'undefined') {
       try {
         window.localStorage.setItem(SPEED_STORAGE_KEY, speechRate.toFixed(2));
@@ -232,23 +234,6 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
     };
   }, [speedOpen]);
 
-  const stopAllAudio = useCallback(() => {
-    loopRunIdRef.current += 1;
-    if (shadowTimerRef.current !== null && typeof window !== 'undefined') {
-      window.clearTimeout(shadowTimerRef.current);
-      shadowTimerRef.current = null;
-    }
-    stopSpeech();
-    setAudioMode('idle');
-    setShadowWaitingForUser(false);
-  }, []);
-
-  useEffect(() => {
-    return () => {
-      stopAllAudio();
-    };
-  }, [stopAllAudio]);
-
   useEffect(() => {
     const clamped =
       initialIndex >= 0 && initialIndex < sessionItems.length ? initialIndex : 0;
@@ -264,92 +249,37 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
       ? item.vocabWord || item.en
       : item.en
     : '';
-  const targetSpoken = item
-    ? isVocabItem
-      ? item.vocabWordSpoken || item.vocabWord || item.spokenText
-      : item.spokenText
-    : '';
+  const targetSpoken = item ? practiceRecordingText(item) : '';
+
+  const player = useMemo(
+    () => createPracticePlayback(`practice-${item?.id}`, targetSpoken, setAudio),
+    [item?.id, targetSpoken]
+  );
+  const stopAllAudio = player.stop;
 
   useEffect(() => {
-    if (completed || !item || !targetSpoken) {
-      return;
-    }
-    if (shadowTimerRef.current !== null && typeof window !== 'undefined') {
-      window.clearTimeout(shadowTimerRef.current);
-      shadowTimerRef.current = null;
-    }
-    const runId = ++loopRunIdRef.current;
-    setAudioMode('listen');
-    setShadowWaitingForUser(false);
+    player.configure(speechRate, speakingPause);
+  }, [player, speechRate, speakingPause]);
 
-    speak(targetSpoken, {
-      recordingId: `practice-${item.id}`,
-      speakerIndex: 0,
-      rate: speechRateRef.current,
-      onEnd: () => {
-        if (loopRunIdRef.current === runId) {
-          setAudioMode('idle');
-        }
-      },
-    });
-  }, [completed, item, targetSpoken]);
-
-  const handleToggleListen = useCallback(() => {
-    if (!item || !targetSpoken) return;
-    if (audioMode === 'listen') {
-      stopAllAudio();
-      return;
-    }
-    stopAllAudio();
-    const runId = ++loopRunIdRef.current;
-    setAudioMode('listen');
-    speak(targetSpoken, {
-      recordingId: `practice-${item.id}`,
-      speakerIndex: 0,
-      rate: speechRateRef.current,
-      onEnd: () => {
-        if (loopRunIdRef.current === runId) {
-          setAudioMode('idle');
-        }
-      },
-    });
-  }, [audioMode, item, stopAllAudio, targetSpoken]);
-
-  const handleToggleShadowLoop = useCallback(() => {
-    if (!item || !targetSpoken) return;
-    if (audioMode === 'shadow') {
-      stopAllAudio();
-      return;
-    }
-    stopAllAudio();
-    const runId = ++loopRunIdRef.current;
-    setAudioMode('shadow');
-    setLoopCount(1);
-
-    const runCycle = () => {
-      if (loopRunIdRef.current !== runId) return;
-      setShadowWaitingForUser(false);
-      const activeRate = speechRateRef.current;
-      speak(targetSpoken, {
-        recordingId: `practice-${item.id}`,
-        speakerIndex: 0,
-        rate: activeRate,
-        onEnd: () => {
-          if (loopRunIdRef.current !== runId) return;
-          setShadowWaitingForUser(true);
-          const waitMs = gapForSpoken(targetSpoken, speechRateRef.current);
-          shadowTimerRef.current = window.setTimeout(() => {
-            shadowTimerRef.current = null;
-            if (loopRunIdRef.current !== runId) return;
-            setLoopCount((c) => c + 1);
-            runCycle();
-          }, waitMs);
-        },
-      });
+  useEffect(() => {
+    if (completed || !targetSpoken) return;
+    const stopWhenHidden = () => {
+      if (document.hidden) player.stop();
     };
+    document.addEventListener('visibilitychange', stopWhenHidden);
+    window.addEventListener('pagehide', player.stop);
+    player.toggleListen(true);
+    return () => {
+      document.removeEventListener('visibilitychange', stopWhenHidden);
+      window.removeEventListener('pagehide', player.stop);
+      player.stop();
+    };
+  }, [player, completed, targetSpoken]);
 
-    runCycle();
-  }, [audioMode, item, stopAllAudio, targetSpoken]);
+  const nextItem = completed ? undefined : sessionItems[index + 1];
+  useEffect(() => preparePracticeRecording(nextItem), [nextItem]);
+
+  const handleToggleListen = useCallback(() => player.toggleListen(), [player]);
 
   const toggleSpeedPopover = () => {
     if (!speedOpen && typeof window !== 'undefined') {
@@ -357,9 +287,9 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
       if (rect) {
         const spaceAbove = rect.top;
         const spaceBelow = window.innerHeight - rect.bottom;
-        setSpeedPlacement(
-          spaceBelow >= 165 || spaceBelow >= spaceAbove ? 'down' : 'up'
-        );
+        // On phones the fixed navigation can cover a menu near the bottom.
+        const preferBelow = window.innerWidth > 600 && spaceBelow >= 165;
+        setSpeedPlacement(preferBelow || spaceBelow >= spaceAbove ? 'down' : 'up');
       }
     }
     setSpeedOpen((open) => !open);
@@ -400,8 +330,9 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const target = e.target as HTMLElement | null;
       const tag = target?.tagName;
+      const checkbox = target instanceof HTMLInputElement && target.type === 'checkbox';
       if (
-        tag === 'INPUT' ||
+        (tag === 'INPUT' && !checkbox) ||
         tag === 'TEXTAREA' ||
         tag === 'SELECT' ||
         target?.isContentEditable
@@ -410,6 +341,8 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
       }
 
       if (e.code === 'Space' || e.key === ' ') {
+        // Let Space activate the focused control, including Hide / Show English.
+        if (tag === 'BUTTON' || checkbox) return;
         e.preventDefault();
         handleToggleListen();
         return;
@@ -549,7 +482,9 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
           <button
             type="button"
             className="prac-hide-pill"
-            aria-pressed={hidden}
+            aria-expanded={!hidden}
+            aria-controls={phraseId}
+            aria-keyshortcuts="H"
             onClick={() => setHidden((h) => !h)}
           >
             {hidden ? ui.showExpression : ui.hideExpression}
@@ -575,42 +510,37 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
           className="prac-focus-artwork"
         />
 
-        {/* Clean Target Phrase (No redundant explanation paragraphs) */}
+        {/* Keep the line breaks and controls still while the learner recalls the phrase. */}
         <h2
+          key={item.id}
+          id={phraseId}
           className={`ip-focus-phrase prac-focus-phrase${
             isVocabItem ? ' is-vocab-word' : ''
-          }${hidden ? ' is-covered' : ''}`}
-          lang={hidden ? lang : 'en'}
+          }`}
+          lang="en"
+          aria-hidden={hidden}
+          inert={hidden}
         >
-          {hidden
-            ? isVocabItem
-              ? ui.sayWordFromMemory
-              : ui.sayFromMemory
-            : targetText}
+          {targetText}
         </h2>
 
         {/* Essential Audio Controls */}
         <div className="ip-session-audio ar-practice-controls prac-audio-row">
           <button type="button" className="ip-listen" onClick={handleToggleListen}>
-            {audioMode === 'listen' ? `■ ${ui.stopAudio}` : `▶ ${ui.listen}`}
+            <PlaybackSvg stop={audio.mode === 'listen'} />
+            {audio.mode === 'listen' ? ui.stopAudio : ui.listen}
           </button>
 
           <button
             type="button"
             className={`ip-secondary ar-loop-btn${
-              audioMode === 'shadow' ? ' is-active' : ''
+              audio.mode === 'loop' ? ' is-active' : ''
             }`}
-            aria-pressed={audioMode === 'shadow'}
-            onClick={handleToggleShadowLoop}
+            aria-pressed={audio.mode === 'loop'}
+            onClick={player.toggleLoop}
           >
-            {audioMode === 'shadow' ? (
-              <span>■ {ui.stopLoop}</span>
-            ) : (
-              <>
-                <LoopArrowsSvg />
-                <span>{ui.shadowLoop}</span>
-              </>
-            )}
+            {audio.mode === 'loop' ? <PlaybackSvg stop /> : <LoopArrowsSvg />}
+            <span>{audio.mode === 'loop' ? ui.stopLoop : ui.shadowLoop}</span>
           </button>
 
           <div className="ar-speed-control" ref={speedWrapRef}>
@@ -702,12 +632,22 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
           </div>
         </div>
 
-        {audioMode === 'shadow' && (
-          <p className="ip-repeat-count ar-loop-status" role="status" aria-live="polite">
-            {shadowWaitingForUser ? `🎤 ${ui.shadowYourTurn}...` : `🔊 ${ui.listen}...`}{' '}
-            <span className="ar-loop-count">×{loopCount}</span>
-          </p>
+        {audio.mode === 'loop' && (
+          <div className="ar-loop-status">
+            <span className="ar-loop-count">
+              {audio.yourTurn ? ui.shadowYourTurn : ui.shadowLoop} ×{audio.count}
+            </span>
+            <label>
+              <input
+                type="checkbox"
+                checked={speakingPause}
+                onChange={(event) => setSpeakingPause(event.target.checked)}
+              />
+              {ui.pauseForMe}
+            </label>
+          </div>
         )}
+        {audio.failed && <p role="status">{ui.audioUnavailable}</p>}
 
         {/* Compact Self-Rating Pills Inside the Same Clean Card */}
         <div className="prac-rating-bar" role="group" aria-label={ui.rateHowItFelt}>

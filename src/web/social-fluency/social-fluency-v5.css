@@ -2447,40 +2447,8 @@ mark.ar-key-highlight:nth-of-type(even) {
   }
 }
 
-.ip-page .ar-page .ar-section-heading.has-inline-scene {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
 .ar-section-heading-copy {
-  flex: 1;
   min-width: 0;
-}
-
-.ar-section-head-art {
-  width: 158px;
-  max-width: 158px;
-  flex-shrink: 0;
-}
-
-.ar-section-head-art > svg {
-  max-width: 100%;
-}
-
-@media (width <= 640px) {
-  .ip-page .ar-page .ar-section-heading.has-inline-scene {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-  }
-
-  .ar-section-head-art {
-    width: 140px;
-    max-width: 140px;
-    align-self: center;
-  }
 }
 
 /* 6. Compact iMessage-Style Arrow Exchanges (`PhraseClustersCard`) */
@@ -3410,6 +3378,7 @@ mark.ar-key-highlight:nth-of-type(even) {
 .ip-page .ip-session-audio.ar-practice-controls > .ip-listen,
 .ip-page .ip-session-audio.ar-practice-controls > .ar-loop-btn {
   min-width: 114px;
+  padding-inline: 12px;
 }
 
 .ip-page .ar-loop-btn.is-active {
@@ -3632,36 +3601,70 @@ mark.ar-key-highlight:nth-of-type(even) {
 }
 
 .ar-loop-status {
-  margin-top: 10px;
-  font-size: 12.5px;
-  color: #51667e;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px 16px;
+  color: #455971;
+  font-size: 13px;
+  font-weight: 550;
+}
+
+.ar-loop-status label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  cursor: pointer;
+}
+
+.ar-loop-status input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: #2858c6;
 }
 
 .ar-loop-count {
-  margin-left: 5px;
-  font-size: 11.5px;
+  /* Keep the speaking-pause target still when the cue changes to "Your turn". */
+  min-inline-size: 7.5em;
+  text-align: end;
   font-weight: 650;
   font-variant-numeric: tabular-nums;
-  color: #1f6ae5;
+  color: #1d4fb0;
 }
 
 @media (width <= 600px) {
+  /* Anchor the menu to the whole row, even when Speed wraps to its own line. */
+  .ip-page .ip-session-audio.ar-practice-controls {
+    position: relative;
+    gap: 6px;
+  }
+
+  .ar-speed-control {
+    position: static;
+  }
+
   .ar-speed-popover {
-    left: auto;
-    right: 0;
-    transform: none;
     width: min(256px, calc(100vw - 32px));
   }
 
   .ip-page .ip-session-audio.ar-practice-controls > .ip-listen,
-  .ip-page .ip-session-audio.ar-practice-controls > .ar-loop-btn {
-    min-width: 96px;
-    padding: 0 13px;
+  .ip-page .ip-session-audio.ar-practice-controls .ar-speed-trigger {
+    min-width: 80px;
+    padding: 0 8px;
+    gap: 5px;
   }
 
-  .ip-page .ar-speed-trigger {
-    min-width: 86px;
-    padding: 0 11px;
+  .ip-page .ip-session-audio.ar-practice-controls > .ar-loop-btn {
+    min-width: 102px;
+    padding: 0 6px;
+    gap: 5px;
+  }
+
+  .ar-speed-trigger > svg:first-child {
+    display: none;
   }
 }
 

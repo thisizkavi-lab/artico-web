@@ -21,7 +21,7 @@ import {
 import { isSupportLang, resolveText, UI_STRINGS } from './lib/i18n';
 import { lessonPracticeHref, lessonStudyHref } from './lib/route';
 import { stopSpeech } from './lib/speech';
-import { setLastLesson, useLearnerStore } from './lib/store';
+import { markPracticed, markVisited, setLastLesson } from './lib/store';
 import { StudyLessonView } from './components/StudyLessonView';
 import { PracticeLessonView } from './components/PracticeLessonView';
 import { AlertIcon, CurriculumGlyph, GlyphSvg } from './components/Icons';
@@ -57,7 +57,7 @@ const LEVEL_ZERO_PREV_TITLE: Record<SupportLang, string> = {
   ko: 'Level Zero · 혀 꼬이는 문장',
 };
 
-export default function SocialFluencyLesson({
+function SocialFluencyLesson({
   route,
   save,
 }: SocialFluencyLessonProps) {
@@ -66,7 +66,6 @@ export default function SocialFluencyLesson({
     ? activeLanguage
     : 'en';
   const ui = UI_STRINGS[supportLang];
-  const { actions } = useLearnerStore();
 
   const lessonNumber = Number.parseInt(route.id, 10);
   const mode = route.view === 'practice' ? 'practice' : 'study';
@@ -133,20 +132,6 @@ export default function SocialFluencyLesson({
       cancelled = true;
     };
   }, [lessonNumber, route.id, reloadNonce, DATA_SCHEMA_VERSION]);
-
-  const handleLessonVisited = useCallback(
-    (num: number) => {
-      actions.markVisited(num);
-    },
-    [actions]
-  );
-
-  const handleLessonPracticed = useCallback(
-    (num: number) => {
-      actions.markPracticed(num);
-    },
-    [actions]
-  );
 
   const scrollToStudySection = useCallback(
     (sectionDomId: string, fallbackId?: string) => {
@@ -316,7 +301,7 @@ export default function SocialFluencyLesson({
           lesson={lesson}
           lang={supportLang}
           focusedLineId={lineId}
-          onVisited={handleLessonVisited}
+          onVisited={markVisited}
         />
       ) : (
         <PracticeLessonView
@@ -324,7 +309,7 @@ export default function SocialFluencyLesson({
           lesson={lesson}
           lang={supportLang}
           initialLineId={lineId}
-          onPracticed={handleLessonPracticed}
+          onPracticed={markPracticed}
           onSyncSave={save}
         />
       )}
@@ -411,3 +396,6 @@ export default function SocialFluencyLesson({
     </div>
   );
 }
+
+// Saving a scroll position in the shell must not re-render every study block.
+export default React.memo(SocialFluencyLesson);

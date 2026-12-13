@@ -12,6 +12,14 @@ import {
   CHAPTER_SCENES_01_TO_46,
   type SplitHalfPreset,
 } from './chapterScenes01To46';
+import { CHAPTER_SCENES_47_TO_56 } from './chapterScenes47To56';
+import { CHAPTER_SCENES_57_TO_70 } from './chapterScenes57To70';
+import { CHAPTER_SCENES_71_TO_85 } from './chapterScenes71To85';
+import { CHAPTER_SCENES_86_TO_100 } from './chapterScenes86To100';
+import { CHAPTER_SCENES_101_TO_115 } from './chapterScenes101To115';
+import { CHAPTER_SCENES_116_TO_145 } from './chapterScenes116To145';
+import { remoteSceneMedium } from './sceneMedium';
+import { buildSpecificSet, buildRemoteCommunication, type SceneSetKind } from './sceneSpecificSets';
 import {
   buildCardGameProp,
   buildCinemaTheaterEnv,
@@ -100,6 +108,10 @@ export interface StoryProps3D {
   apartmentDoorway: boolean;
   espressoBar: boolean;
   bakeryCounter: boolean;
+  icedLatte: boolean;
+  activeLeak: boolean;
+  dmvWindowFour: boolean;
+  examSubmission: boolean;
   waterStation: boolean;
   runTrack: boolean;
   shoppingCart: boolean;
@@ -129,6 +141,9 @@ export interface StoryProps3D {
 
 export interface StageDirectorPlan {
   envTheme: ExtendedEnvTheme;
+  setKind?: SceneSetKind;
+  sceneId?: string;
+  remoteMedium?: 'phone'|'video';
   blocking: BlockingMode;
   deskOwnerSide: 'left' | 'right';
   splitHalves?: {
@@ -159,6 +174,10 @@ function makeEmptyStoryProps(): StoryProps3D {
     apartmentDoorway: false,
     espressoBar: false,
     bakeryCounter: false,
+    icedLatte: false,
+    activeLeak: false,
+    dmvWindowFour: false,
+    examSubmission: false,
     waterStation: false,
     runTrack: false,
     shoppingCart: false,
@@ -197,7 +216,7 @@ export function resolveStageDirectorPlan(
   rightActorName = '',
   blockId?: string
 ): StageDirectorPlan {
-  const blueprint = blockId ? CHAPTER_SCENES_01_TO_46[blockId] : undefined;
+  const blueprint = blockId ? (CHAPTER_SCENES_01_TO_46[blockId] ?? CHAPTER_SCENES_47_TO_56[blockId] ?? CHAPTER_SCENES_57_TO_70[blockId] ?? CHAPTER_SCENES_71_TO_85[blockId] ?? CHAPTER_SCENES_86_TO_100[blockId] ?? CHAPTER_SCENES_101_TO_115[blockId] ?? CHAPTER_SCENES_116_TO_145[blockId]) : undefined;
   const combined = `${titleText} ${settingText}`.toLowerCase();
   const totalActors = leftCount + rightCount;
 
@@ -336,7 +355,7 @@ export function resolveStageDirectorPlan(
   const splitSig = splitHalves
     ? `|split:${splitHalves.leftEnv}:${splitHalves.rightEnv}:${splitHalves.leftSeated ? 1 : 0}:${splitHalves.rightSeated ? 1 : 0}`
     : '';
-  const storySignature = `${propKeys}|side:${deskOwnerSide}${splitSig}`;
+  const storySignature = `${propKeys}|side:${deskOwnerSide}${splitSig}|set:${blueprint?.setKind ?? ''}`;
 
   // Build calibrated 3D actor slots with guaranteed clearances & natural eye lines
   const leftSlots: ActorSlot3D[] = [];
@@ -638,6 +657,13 @@ export function resolveStageDirectorPlan(
     }
   }
 
+  if (blueprint?.setKind === 'car-ride') {
+    leftSlots[0].rotY = -1.20; rightSlots[0].rotY = -1.20;
+    leftSlots[0].x = -.66; rightSlots[0].x = .64;
+  } else if (blueprint?.setKind === 'plane-row') {
+    leftSlots[0].rotY = 0; rightSlots[0].rotY = 0;
+    leftSlots[0].x = -.59; rightSlots[0].x = .59;
+  }
   // Portrait-telephoto two-shot camera framing calibrated per blocking formation
   let cameraPos: [number, number, number];
   let cameraTarget: [number, number, number];
@@ -670,6 +696,9 @@ export function resolveStageDirectorPlan(
     fov = 34.5;
   }
 
+  if (blueprint?.setKind === 'car-ride' || blueprint?.setKind === 'plane-row') {
+    cameraPos=[0,1.10,4.12];cameraTarget=[0,1.01,0];fov=35;
+  }
   const skyPalette: Record<ExtendedEnvTheme, string> = {
     'elevator-lobby': '#ebe4da',
     'cafe-interior': storyProps.rainyOutside ? '#e3e4e6' : '#efe7dc',
@@ -694,6 +723,9 @@ export function resolveStageDirectorPlan(
 
   return {
     envTheme,
+    setKind: blueprint?.setKind,
+    sceneId: blockId,
+    remoteMedium: remoteSceneMedium(blockId),
     blocking,
     deskOwnerSide,
     splitHalves,
@@ -869,7 +901,8 @@ function buildModernOfficeDesk(
   seatX: number,
   seatZ: number,
   side: 'left' | 'right' = 'left',
-  showTissues = false
+  showTissues = false,
+  showIcedLatte = false
 ): THREE.Group {
   const dir = side === 'left' ? 1 : -1;
   const g = new THREE.Group();
@@ -901,6 +934,17 @@ function buildModernOfficeDesk(
 
   if (showTissues) {
     g.add(buildTissueBoxProp(0.2 * dir, 0.726, 0.07));
+  } else if (showIcedLatte) {
+    const x = 0.24 * dir, z = 0.13;
+    const latte = getPooledStdMat('#d4ae86', 0.5, 0.02);
+    const lid = getPooledStdMat('#eef5fa', 0.16, 0.12, '#eef5fa', 0.05, 0.42);
+    addPooledCyl(g, 0.052, 0.039, 0.135, 14, latte, x, 0.798, z);
+    addPooledCyl(g, 0.056, 0.056, 0.012, 14, lid, x, 0.872, z);
+    for (const [dx, dz] of [[-.014, .012], [.014, -.012]] as const) {
+      const ice = addPooledBox(g, .023, .024, .023, lid, x + dx, .866, z + dz);
+      ice.rotation.y = dx * 18;
+    }
+    addPooledCyl(g, 0.006, 0.006, 0.075, 8, getPooledStdMat('#558158', 0.62, 0.02), x + .012, .913, z);
   } else {
     addPooledCyl(g, 0.038, 0.029, 0.105, 14, cupMat, 0.2 * dir, 0.778, 0.08);
     addPooledCyl(g, 0.034, 0.027, 0.075, 14, coffeeMat, 0.2 * dir, 0.768, 0.08, false);
@@ -1007,7 +1051,7 @@ function buildPedestalTable(
   topHex: string,
   baseHex: string,
   variant: 'cafe' | 'office' | 'bistro-evening' | 'dinner',
-  extra?: { laptop?: boolean; toGoBox?: boolean }
+  extra?: { laptop?: boolean; toGoBox?: boolean; exam?: boolean }
 ): THREE.Group {
   const g = new THREE.Group();
   g.position.set(0, 0, 0.04);
@@ -1027,7 +1071,19 @@ function buildPedestalTable(
   const ceramicMat = getPooledStdMat('#f8f5ef', 0.32, 0.04);
   const coffeeMat = getPooledStdMat('#4a2e1b', 0.25, 0.05);
 
-  if (variant === 'dinner' || variant === 'bistro-evening') {
+  if (extra?.exam) {
+    // An examiner's notes and recorder, plus the candidate's paper and pencil.
+    const paper = getPooledStdMat('#fffdf6', .86, .01);
+    const ink = getPooledStdMat('#303d42', .67, .05);
+    addPooledBox(g, .15, .010, .20, paper, -.24, .718, -.10).name = 'ielts-examiner-notes';
+    addPooledBox(g, .07, .022, .12, ink, -.07, .725, -.13).name = 'ielts-recorder';
+    addPooledBox(g, .17, .006, .22, paper, .23, .717, -.08).name = 'ielts-candidate-paper';
+    addPooledBox(g, .009, .009, .15, getPooledStdMat('#d49b43', .6, .03), .32, .726, -.08).name = 'ielts-pencil';
+    const card = new THREE.Group(); card.name = 'ielts-cue-card'; card.position.set(-.23,.72,.14);
+    addPooledBox(card, .15, .005, .10, paper, 0, 0, 0);
+    for (let i = 0; i < 4; i++) addPooledBox(card, .10 - i * .008, .001, .002, ink, 0, .003, -.028 + i * .017);
+    g.add(card);
+  } else if (variant === 'dinner' || variant === 'bistro-evening') {
     // Two dinner plates + water glasses + warm amber candle
     addPooledCyl(g, 0.11, 0.095, 0.014, 14, ceramicMat, -0.17, 0.718, 0.03);
     addPooledCyl(g, 0.11, 0.095, 0.014, 14, ceramicMat, 0.17, 0.718, -0.02);
@@ -1281,8 +1337,9 @@ export function populateEnvironment3D(
   rimLight.position.set(0, 2.45, -2.15);
   envGroup.add(rimLight);
 
-  // Environment Set Construction
-  switch (plan.envTheme) {
+  // Dedicated scene sets replace the generic environment when authored.
+  if (plan.setKind) buildSpecificSet(envGroup, plan);
+  else switch (plan.envTheme) {
     case 'grocery-aisle':
       buildGroceryAisleEnv(envGroup, storyProps.shoppingCart);
       break;
@@ -1516,6 +1573,30 @@ export function populateEnvironment3D(
       addPooledCyl(envGroup, 0.032, 0.026, 0.055, 14, getPooledStdMat('#faf7f2', 0.3, 0.02), barX - 0.34, 1.285, barZ - 0.02);
       addPooledCyl(envGroup, 0.032, 0.026, 0.055, 14, getPooledStdMat('#faf7f2', 0.3, 0.02), barX - 0.14, 1.285, barZ - 0.02);
 
+      // Dedicated bakery display: visible loaves and scored baguettes, not a generic espresso machine.
+      if (storyProps.bakeryCounter) {
+        const display = new THREE.Group();
+        display.name = 'bakery-bread-display';
+        display.position.set(1.12, 0, -1.15);
+        const breadMat = getPooledStdMat('#d69649', 0.55, 0.02);
+        const scoreMat = getPooledStdMat('#efe7db', 0.4, 0.04);
+        for (const y of [1.05, 1.40]) {
+          addPooledBox(display, .64, .035, .28, woodBarMat, 0, y, 0);
+          for (let i = 0; i < 3; i++) {
+            const x = -.20 + i * .20;
+            const loaf = addPooledSphere(display, .09, 10, 8, breadMat, x, y + .064, 0);
+            loaf.scale.set(.088, .061, .105);
+            for (const offset of [-.025, .025]) {
+              const cut = addPooledBox(display, .048, .007, .012, scoreMat, x, y + .122, offset);
+              cut.rotation.y = -.32;
+            }
+          }
+        }
+        for (const x of [-.31, .31]) {
+          addPooledBox(display, .032, .76, .28, woodBarMat, x, 1.10, 0);
+        }
+        envGroup.add(display);
+      }
       // Pastry plate & dome
       addPooledCyl(envGroup, 0.14, 0.13, 0.018, 14, getPooledStdMat('#faf6ef', 0.35, 0.02), barX + 0.34, 0.956, barZ + 0.04);
       const pastry = addPooledSphere(envGroup, 0.065, 10, 8, getPooledStdMat('#d69649', 0.55, 0.02), barX + 0.34, 0.99, barZ + 0.04);
@@ -2085,11 +2166,13 @@ export function populateEnvironment3D(
   }
 
   // --- Conversational Furniture Matched to Blocking Mode ---
-  if (plan.blocking === 'desk-dropby') {
+  if (plan.setKind === 'car-ride' || plan.setKind === 'plane-row' || plan.setKind === 'exam-room' || plan.setKind === 'hair-salon' || plan.setKind === 'ramen-counter') {
+    // The dedicated set already has accurate seats; do not add café furniture.
+  } else if (plan.blocking === 'desk-dropby') {
     const seatedSlot =
       plan.deskOwnerSide === 'right' ? plan.rightSlots[0]! : plan.leftSlots[0]!;
     envGroup.add(buildCafeChair(seatedSlot.x, seatedSlot.z, seatedSlot.rotY, '#434d59', '#5c6c7d'));
-    envGroup.add(buildModernOfficeDesk(seatedSlot.x, seatedSlot.z, plan.deskOwnerSide, storyProps.tissueBox));
+    envGroup.add(buildModernOfficeDesk(seatedSlot.x, seatedSlot.z, plan.deskOwnerSide, storyProps.tissueBox, storyProps.icedLatte));
   } else if (plan.blocking === 'table-dropby') {
     const seatedSlot =
       plan.deskOwnerSide === 'right' ? plan.rightSlots[0]! : plan.leftSlots[0]!;
@@ -2120,7 +2203,7 @@ export function populateEnvironment3D(
     envGroup.add(buildCafeChair(dinerSlot.x, dinerSlot.z, dinerSlot.rotY, '#61422e', '#d6c8b8'));
     envGroup.add(buildTablesideDinnerSet(dinerSide, storyProps.toGoBox, isNight));
   } else if (plan.blocking === 'service-counter') {
-    envGroup.add(buildServiceCounterFurniture(plan));
+    if (!plan.setKind) envGroup.add(buildServiceCounterFurniture(plan));
   } else if (plan.blocking === 'split-call') {
     const leftSlot = plan.leftSlots[0];
     const rightSlot = plan.rightSlots[0];
@@ -2142,6 +2225,7 @@ export function populateEnvironment3D(
     envGroup.add(buildParkBench(0, -0.04, 0, 1.44));
   } else if (plan.blocking === 'seated-table') {
     const isOffice = plan.envTheme === 'office-meeting';
+    const isIelts = Boolean(plan.sceneId?.startsWith('ielts-speaking-'));
     const chairWood = isOffice ? '#434d59' : isNight ? '#5d402c' : '#7a563b';
     const chairCushion = isOffice ? '#5c6c7d' : '#dfd5c6';
     for (const slot of [...plan.leftSlots, ...plan.rightSlots]) {
@@ -2166,6 +2250,7 @@ export function populateEnvironment3D(
       buildPedestalTable(tableTopHex, tableBaseHex, tableVariant, {
         laptop: storyProps.laptopOnTable,
         toGoBox: storyProps.toGoBox,
+        exam: isIelts,
       })
     );
   } else if (plan.blocking === 'seated-lounge') {
@@ -2187,6 +2272,7 @@ export function populateEnvironment3D(
     if (storyProps.takeoutBoxes) envGroup.add(buildTakeoutBoxesProp(0.405, 0.14));
   }
 
+  if (plan.blocking === 'split-call') buildRemoteCommunication(envGroup,plan);
   scene.add(envGroup);
   return envGroup;
 }

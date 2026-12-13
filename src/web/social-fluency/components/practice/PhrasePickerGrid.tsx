@@ -8,6 +8,8 @@ import type {
 } from '../../types/course';
 import { UI_STRINGS } from '../../lib/i18n';
 import { speak } from '../../lib/speech';
+import { useSpeechIntent } from '../../lib/useSpeechIntent';
+import { practiceRecordingText, preparePracticeRecording } from '../../lib/practicePlayback';
 import {
   buildPracticeVocabSceneMap,
   PracticeItemArtwork,
@@ -121,6 +123,7 @@ export const PhrasePickerGrid: React.FC<PhrasePickerGridProps> = ({
   onStartSession,
 }) => {
   const ui = UI_STRINGS[lang];
+  const warm = useSpeechIntent();
   const [scope, setScope] = useState<ScopeFilter>('essential');
   const [searchQuery, setSearchQuery] = useState('');
 
@@ -130,6 +133,8 @@ export const PhrasePickerGrid: React.FC<PhrasePickerGridProps> = ({
   }, [lessonNumber]);
 
   const selectedSet = useMemo(() => new Set(selectedIds), [selectedIds]);
+  const firstSelected = phrases.find(item => item.id === selectedIds[0]);
+  useEffect(() => preparePracticeRecording(firstSelected), [firstSelected]);
 
   const counts = useMemo(() => {
     let essential = 0;
@@ -387,9 +392,7 @@ export const PhrasePickerGrid: React.FC<PhrasePickerGridProps> = ({
             const rating = phraseRatings[item.id];
             const isVocabItem = item.practiceKind === 'vocab';
             const primaryText = isVocabItem ? item.vocabWord || item.en : item.en;
-            const audioText = isVocabItem
-              ? item.vocabWordSpoken || item.vocabWord || item.spokenText
-              : item.spokenText;
+            const audioText = practiceRecordingText(item);
             const audioLabel = isVocabItem ? ui.hearWordLabel : ui.listen;
             const spotInfo = spotVisualById.get(item.id) ?? {
               scene: item.scene ?? 'hello-wave',
@@ -442,6 +445,7 @@ export const PhrasePickerGrid: React.FC<PhrasePickerGridProps> = ({
                   <button
                     type="button"
                     className="prac-tile-audio"
+                    {...warm(`practice-${item.id}`, audioText)}
                     onClick={(e) => {
                       e.stopPropagation();
                       speak(audioText, { recordingId: `practice-${item.id}`, speakerIndex: 0 });

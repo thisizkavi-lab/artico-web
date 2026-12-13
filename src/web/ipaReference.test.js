@@ -4,9 +4,44 @@ import { readFileSync } from 'node:fs'
 import { ipaGroups, allIpaSounds, getIpaSound, IPA_VOICE, IPA_VOICE_SOURCE } from './ipaSounds.js'
 import { ipaCurriculum } from './ipaCurriculum.js'
 import { foundationReading } from '../course/foundations-en.js'
+import { createPronunciationCache, pronunciationIntent } from './pronunciationAudio.js'
 
 const source = name => readFileSync(new URL(name, import.meta.url), 'utf8')
 const examples = JSON.parse(source('./ipaExamples.json'))
+
+test('Short pronunciation clips reuse a bounded set of players and never evict active sound', t => {
+  const players = []
+  const original = globalThis.Audio
+  t.after(() => {
+    if (original === undefined) delete globalThis.Audio
+    else globalThis.Audio = original
+  })
+  globalThis.Audio = class {
+    paused = true
+    constructor() { players.push(this) }
+    pause() { this.paused = true }
+    removeAttribute(name) { delete this[name] }
+    load() { this.released = true }
+  }
+  const clips = createPronunciationCache()
+  const intent = pronunciationIntent(() => clips.prepare('a.mp3'))
+  intent.onFocus()
+  intent.onPointerEnter({ pointerType: 'touch' })
+  const first = clips.get('a.mp3')
+  assert.equal(players.length, 1)
+  assert.equal(first.preload, 'auto')
+  first.paused = false
+  for (const letter of 'bcdefghijklmnopqrstuvwxyz') clips.prepare(letter + '.mp3')
+  assert.equal(players.filter(p => !p.released).length, 6)
+  assert.equal(clips.get('a.mp3'), first)
+  assert.equal(first.paused, false)
+  const failed = clips.get('z.mp3')
+  failed.error = true
+  assert.notEqual(clips.get('z.mp3'), failed)
+  assert.ok(failed.released)
+  clips.clear()
+  assert.ok(players.every(p => p.released && p.paused && !p.src))
+})
 
 test('Original American sound inventory and one-voice source remain stable', () => {
   assert.deepEqual(ipaGroups.map(group => group.id), ['consonants', 'vowels', 'diphthongs'])
@@ -62,35 +97,41 @@ test('Exact example words and green highlights are available for every screensho
   assert.ok(names.size > 90)
 })
 
-test('Reference visuals match blue-heading, gray-header, green-spelling sample', () => {
+test('Both chart columns have separate playback, keyboard focus and accessible labels', () => {
   const ui = source('./IpaReference.jsx')
   const css = source('./ipa-reference.css')
-  assert.match(css, /--ipa-blue: #0777b9/)
-  assert.match(css, /--ipa-heading: #0641a7/)
-  assert.match(css, /--ipa-green: #20ac09/)
-  assert.match(css, /--ipa-gray: #c4cfd7/)
-  assert.match(css, /grid-template-columns: minmax\(0, 1fr\) minmax\(0, 1fr\)/)
-  assert.match(css, /border-right: 5px solid #9ba0a4/)
-  assert.match(css, /\.ipa-reference \.ipa-example mark/)
-  assert.match(ui, /<mark key=\{index\}>/)
-  assert.match(ui, /<span className="ipa-comma"/)
-  assert.match(ui, /<Glyph name="speaker"/)
-  assert.doesNotMatch(ui, /<Glyph name="play"/)
-})
-
-test('IPA symbols and words are clickable with separate recordings and accessible controls', () => {
-  const ui = source('./IpaReference.jsx')
   const foundation = source('./Foundation.jsx')
-  assert.ok(ui.includes("audio/ipa-one-voice/"))
-  assert.ok(ui.includes('new Audio('))
-  assert.match(ui, /onClick=\{event => \{ event\.stopPropagation\(\); play\(sound, word\) \}\}/)
-  assert.match(ui, /onClick=\{event => \{ event\.stopPropagation\(\); play\(sound\) \}\}/)
-  assert.match(ui, /onClick=\{\(\) => play\(item\)\}/)
+  assert.match(css, /grid-template-columns: minmax\(0, 1fr\) minmax\(0, 1fr\)/)
+  assert.match(css, /\.ipa-reference \.ipa-example mark/)
+  assert.match(css, /button:focus-visible/)
+  assert.match(css, /min-height: 44px/)
+  assert.match(css, /data-audio="playing"/)
+  assert.match(ui, /<mark key=\{index\}>/)
+  assert.match(ui, /<Glyph name="speaker"/)
+  assert.match(ui, /onClick=\{\(\) => play\(sound, word\)\}/)
+  assert.match(ui, /onClick=\{\(\) => play\(sound\)\}/)
+  assert.doesNotMatch(ui, /<tr [^>]*onClick=/)
   assert.match(ui, /aria-label=\{/)
   assert.match(ui, /if \(mode === 'practice'\)/)
   assert.match(foundation, /section\.id === 'sounds-listen' && <IpaReference mode="study"/)
   assert.match(foundation, /id === 'sounds'\) return <IpaReference mode="practice"/)
   assert.doesNotMatch(ui, /speechSynthesis|SpeechSynthesisUtterance|commons.wikimedia|IPA_SOURCE_BASE|IpaVoicePilot|IpaHamburgPilot/)
+})
+
+test('All 98 chart examples have packaged American MP3s, including the four less common words', () => {
+  const ui = source('./IpaReference.jsx')
+  assert.match(ui, /import\.meta\.env\.BASE_URL/)
+  assert.match(ui, /audio\/ipa-words-ga\//)
+  assert.match(ui, /audio\/ipa-one-voice\//)
+  const words = Object.entries(examples).filter(([ipa]) => !['ɝ', 'ɚ'].includes(ipa)).flatMap(([, items]) => items)
+  const keys = new Set(words.map(word => word.replace(/[^a-z]/g, '')))
+  assert.equal(words.length, 98)
+  assert.equal(keys.size, 95)
+  for (const key of keys) {
+    const audio = readFileSync(new URL(`../../public/audio/ipa-words-ga/${key}.mp3`, import.meta.url))
+    assert.ok(audio.length > 500, key)
+    assert.ok(audio.toString('ascii', 0, 3) === 'ID3' || audio.readUInt16BE(0) >>> 5 === 0x7ff, key)
+  }
 })
 
 test('F03 reading remains five sections and explains the revised chart', () => {
@@ -115,7 +156,7 @@ test('F03 reading remains five sections and explains the revised chart', () => {
   assert.match(doc, /Stage 6/)
 })
 
-test('IPA speaker buttons play all 41 provided sounds immediately; word examples retain Artico WAV', () => {
+test('IPA speaker buttons play all 41 provided sounds immediately; word examples retain the fallback WAV', () => {
   const ui = source('./IpaReference.jsx')
   const clips = source('./ipaIsolatedAudio.js')
   const urls = Object.fromEntries([...clips.matchAll(/^\s*"([^"]+)": "([^"]+\.mp3)"/gm)].map(([,symbol, file]) => [symbol,file]))

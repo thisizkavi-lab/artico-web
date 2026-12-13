@@ -164,6 +164,12 @@ export function prefetchLesson(lessonNumber: number, totalLessons = TOTAL_LESSON
   if (lessonNumber < 1 || lessonNumber > totalLessons) return;
   if (lessonCache.has(lessonNumber) || lessonInflight.has(lessonNumber) || queuedLessons.has(lessonNumber)) return;
 
+  // Give this lesson's recordings the connection on metered or slow links.
+  const connection = (globalThis.navigator as Navigator & {
+    connection?: { saveData?: boolean; effectiveType?: string };
+  } | undefined)?.connection;
+  if (connection?.saveData || ['slow-2g', '2g', '3g'].includes(connection?.effectiveType ?? '')) return;
+
   queuedLessons.add(lessonNumber);
   scheduleIdle(() => {
     queuedLessons.delete(lessonNumber);

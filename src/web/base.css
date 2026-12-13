@@ -1,0 +1,133 @@
+/* Shared defaults for the web shell. Keep this entry independent of the
+   retired course and landing page layouts in src/styles.css. */
+:root {
+  --ink: #3a403b;
+  --paper: #fffefa;
+  --warm: #fbfcfa;
+  --surface: #f3f5f1;
+  --surface-strong: #e8ede7;
+  --line: #e5e9e4;
+  --muted: #7a827a;
+  --olive: #617263;
+  --brand: #70773b;
+  --note: #f4f5ed;
+  --shadow: none;
+  --zenith-ink: #2d3436;
+  --zenith-paper: #ffffff;
+  --zenith-background: #f8f9f7;
+  --zenith-surface: #ffffff;
+  --zenith-surface-soft: #f1f4ef;
+  --zenith-border: #dadad9;
+  --zenith-muted: #667174;
+  --zenith-sage: #588157;
+  --zenith-sage-soft: #a3b18a;
+  --zenith-sage-highlight: #d9e7a9;
+  --zenith-sage-highlight-ink: #4e672d;
+  --zenith-note: #f3f5ef;
+  --zenith-radius: 4px;
+  --zenith-page-margin: 80px;
+  --zenith-gutter: 32px;
+  --zenith-section-gap: 48px;
+  color: var(--zenith-ink);
+  color-scheme: light;
+  font-family: 'Hanken Grotesk', 'Noto Sans JP', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+html, body {
+  background: var(--zenith-paper);
+  color: var(--zenith-ink);
+  color-scheme: light;
+}
+
+html[data-artico-theme="dark"],
+html[data-artico-theme="dark"] body {
+  --zenith-ink: #e2e7e1;
+  --zenith-paper: #171b18;
+  --zenith-background: #111411;
+  --zenith-surface: #202620;
+  --zenith-surface-soft: #232b24;
+  --zenith-border: #384239;
+  --zenith-muted: #a5afa6;
+  --zenith-sage: #a8b8a8;
+  --zenith-sage-soft: #70866f;
+  --zenith-sage-highlight: #394834;
+  --zenith-sage-highlight-ink: #ebf2e5;
+  --zenith-note: #1d241e;
+  background: var(--zenith-background);
+  color: var(--zenith-ink);
+  color-scheme: dark;
+}
+
+button, a { font: inherit; }
+body,
+button,
+input,
+select,
+textarea {
+  font-family: 'Hanken Grotesk', 'Noto Sans JP', sans-serif;
+}
+button {
+  color: inherit;
+  border: 0;
+  border-radius: var(--zenith-radius);
+}
+a { color: inherit; text-decoration: none; }
+svg { display: block; }
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--zenith-sage);
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  :root { --zenith-page-margin: 24px; --zenith-gutter: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
+
+/* Foundation media players share these defaults across course views. */
+.youtube-lesson-player { overflow: hidden; border: 1px solid var(--line); border-radius: 22px; background: white; }
+.youtube-player-frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #1f2d25; }
+.youtube-player-frame iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; }
+.youtube-player-caption { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 11px 15px; color: var(--muted); font-family: 'Noto Sans JP', sans-serif; font-size: 10px; line-height: 1.45; }
+.youtube-player-caption small { color: #9aa29a; font-size: 10px; }
+
+.ipa-table { overflow: hidden; margin: 20px 0; border: 1px solid var(--line); border-radius: 15px; background: white; }
+.ipa-table > div { display: grid; grid-template-columns: 1.2fr 1fr 1fr; }
+.ipa-table > div > * { min-width: 0; padding: 11px 10px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); font-family: 'Noto Sans JP', sans-serif; font-size: 11px; line-height: 1.5; }
+.ipa-table > div > *:last-child { border-right: 0; }
+.ipa-table > div:last-child > * { border-bottom: 0; }
+.ipa-table strong { color: var(--brand); font-size: 10px; }
+.ipa-table span:last-child { color: var(--brand); font-weight: 700; }
+
+.theory-audio-sample { min-width: 0; padding: 15px 16px 12px; border: 1px solid #e4e7e1; border-radius: 17px; background: white; }
+.theory-audio-sample audio { display: none; }
+.theory-audio-head { display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; gap: 12px; align-items: center; }
+.theory-audio-play { display: grid; width: 40px; height: 40px; border-radius: 50%; background: var(--olive); color: white; place-items: center; cursor: pointer; }
+.theory-audio-play:disabled { background: #d4d9d2; cursor: not-allowed; }
+.theory-audio-play svg { width: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
+.theory-audio-waveform { display: flex; align-items: center; gap: 0; height: 39px; overflow: hidden; }
+.theory-audio-waveform i { display: block; width: auto; min-width: 0; flex: 1 1 0; border-radius: 2px; background: #d8ded6; }
+.theory-audio-sample:not(.is-pending) .theory-audio-waveform i:nth-child(-n+9) { background: #9aa996; }
+.theory-audio-times { display: flex; flex-direction: column; gap: 13px; color: #8b938b; font-variant-numeric: tabular-nums; font-size: 10px; text-align: right; }
+.theory-audio-track { height: 5px; margin: 10px 0 11px 54px; overflow: hidden; border-radius: 999px; background: #e5e8e3; }
+.theory-audio-track span { display: block; height: 100%; border-radius: inherit; background: var(--olive); transition: width .12s linear; }
+.theory-audio-controls { display: flex; align-items: center; gap: 8px; margin-left: 54px; }
+.theory-audio-controls button { min-width: 52px; padding: 5px 7px; border: 1px solid #d7ddd5; border-radius: 999px; background: white; color: var(--brand); font-size: 10px; cursor: pointer; }
+.theory-audio-controls button:disabled { color: #aab1aa; cursor: not-allowed; }
+.theory-audio-controls button:nth-child(2) { min-width: 48px; }
+.theory-audio-controls button:nth-child(3) { min-width: 58px; }
+.theory-audio-controls small { margin-left: auto; color: #9aa29a; font-family: 'Noto Sans JP', sans-serif; font-size: 9px; white-space: nowrap; }
+
+@media (max-width: 760px) {
+  .theory-audio-sample { padding: 13px 12px 11px; }
+  .theory-audio-controls { margin-left: 52px; }
+  .theory-audio-controls small { font-size: 8px; }
+}

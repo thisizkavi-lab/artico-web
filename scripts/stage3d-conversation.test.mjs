@@ -5,42 +5,51 @@ import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { createServer } from 'vite'
 
-test('all 4 rigged humanoid GLB assets are bundled locally in public/models/avatars', () => {
-  for (const file of ['brunette.glb', 'david.glb', 'avaturn.glb', 'avatarsdk.glb', 'LICENSE.txt']) {
-    const url = new URL(`../public/models/avatars/${file}`, import.meta.url)
+const modelIds = ['cedar', 'indigo', 'ink', 'linen', 'oat', 'rose', 'sage', 'slate']
+
+test('the eight wardrobe variants, poses and model license ship with the site', () => {
+  for (const file of [...modelIds.map(id => `${id}.glb`), 'female.json', 'male.json', 'LICENSE-ROCKETBOX.md']) {
+    const url = new URL(`../public/models/studio/${file}`, import.meta.url)
     assert.ok(existsSync(url), `missing ${file}`)
     assert.ok(statSync(url).size > 100, `${file} must be non-empty`)
   }
 })
 
+for (const base of ['/', '/artico-web/']) {
+  test(`cast model URLs respect the Vite base ${base}`, async () => {
+    const vite = await createServer({ base, appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
+    try {
+      const { castModelURL } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/castRegistry.ts')
+      for (const id of modelIds) {
+        assert.equal(castModelURL(id), `${base}models/studio/${id}.glb`)
+      }
+    } finally {
+      await vite.close()
+    }
+  })
+}
+
 test('3D situation-adaptive blocking director, personalized props, poses, and Other Half editorial visuals work cleanly', async () => {
   const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
   try {
     const THREE = await vite.ssrLoadModule('three')
-    const { CAST_SPECS, CANONICAL_STANDING_HEIGHT_M } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/castRegistry.ts')
+    const { CAST_SPECS, motionForPose } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/castRegistry.ts')
     const { resolveBackdropTheme } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/StageCharacters.tsx')
     const { getLiveSpeechSync } = await vite.ssrLoadModule('/src/web/social-fluency/lib/speech.ts')
     const { resolveStageDirectorPlan, populateEnvironment3D } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/environments3d.ts')
-    const { compilePose, POSE_STANDING_RELAXED, POSE_STANDING_CHAT_OPEN, POSE_SEATED_DESK } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/poses.ts')
     const { buildVisemeTimeline, sampleVisemeWeights, OCULUS_VISEME_KEYS } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/lipsyncEn.ts')
     const { PhrasesInActionPlayer } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/PhrasesInActionPlayer.tsx')
     const { OhSceneArt, OhAvatar } = await vite.ssrLoadModule('/src/web/other-half/OhBookVisuals.jsx')
 
-    // 1. All 8 cast keys configured with harmonious heightScale (0.98..1.02 around 1.71m) & clean youthful styling
-    assert.equal(CANONICAL_STANDING_HEIGHT_M, 1.71)
-    const keys = ['alex', 'sam', 'sara', 'ben', 'emma', 'leo', 'maya', 'dan']
-    for (const k of keys) {
-      assert.ok(CAST_SPECS[k], `missing CAST_SPECS.${k}`)
-      assert.ok(
-        CAST_SPECS[k].heightScale >= 0.98 && CAST_SPECS[k].heightScale <= 1.02,
-        `expected balanced heightScale for ${k}, got ${CAST_SPECS[k].heightScale}`
-      )
+    // Every course identity has its own outfit and a consistent adult scale.
+    assert.deepEqual(Object.values(CAST_SPECS).map(spec => spec.model).sort(), modelIds)
+    for (const key of ['alex', 'sam', 'sara', 'ben', 'emma', 'leo', 'maya', 'dan']) {
+      const spec = CAST_SPECS[key]
+      assert.ok(spec.height >= 1.60 && spec.height <= 1.80, key)
     }
+    assert.ok(CAST_SPECS.emma.height < CAST_SPECS.sara.height)
     assert.equal(CAST_SPECS.ben.glasses, true)
     assert.equal(CAST_SPECS.maya.glasses, true)
-    assert.equal(CAST_SPECS.sara.glasses, false)
-    assert.equal(CAST_SPECS.dan.beard, false)
-    assert.equal(CAST_SPECS.leo.beard, false)
 
     // 1b. Venue-first backdrop resolution across edge-case Social Fluency scenes
     assert.equal(
@@ -69,16 +78,11 @@ test('3D situation-adaptive blocking director, personalized props, poses, and Ot
     assert.equal(idleSync.isSpeaking, false)
     assert.equal(idleSync.progress, null)
 
-    // 2. Complementary conversational poses compile cleanly
-    for (const [tmpl, mir] of [
-      [POSE_STANDING_RELAXED, false],
-      [POSE_STANDING_CHAT_OPEN, true],
-      [POSE_SEATED_DESK, false],
-    ]) {
-      const compiled = compilePose(tmpl, mir)
-      assert.ok(compiled.quaternions.RightForeArm)
-      assert.ok(compiled.quaternions.LeftForeArm)
-    }
+    assert.equal(motionForPose('standing'), 'idle_breathe')
+    assert.equal(motionForPose('standing-open'), 'idle_breathe')
+    assert.equal(motionForPose('seated-desk'), 'sit_table_idle')
+    assert.equal(motionForPose('seated-table'), 'sit_table_idle')
+    assert.equal(motionForPose('seated-lounge'), 'sit_chair_idle')
 
     // 3. Situation-adaptive blocking: Elevator -> standing-close + insideElevator props
     const elevatorPlan = resolveStageDirectorPlan(
@@ -281,20 +285,24 @@ test('3D situation-adaptive blocking director, personalized props, poses, and Ot
   }
 })
 
-test('all 92 Social Fluency scenes across Chapters 1-46 have hand-directed blueprints, valid clearances, and 100% pooled GPU resources', async () => {
+test('all 145 Social Fluency lessons open with playable dialogue and no stand-in cast, with safe 3D spacing and pooled resources for spoken scenes', async () => {
   const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
   try {
     const THREE = await vite.ssrLoadModule('three')
     const { resolveBackdropTheme } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/StageCharacters.tsx')
     const { CHAPTER_SCENES_01_TO_46 } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes01To46.ts')
+    const { ConversationCard } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/StudyBlocks.tsx')
     const { resolveStageDirectorPlan, populateEnvironment3D } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/environments3d.ts')
     const { getPoolStats } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/geoMatPool.ts')
 
-    let totalScenesChecked = 0
+    const { castForScene, CAST_SPECS } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/castRegistry.ts')
+    let directedScenes = 0
+    const emailThreads = []
+    const threeSpeakerScenes = []
     let totalMeshesBuilt = 0
     const plansById = new Map()
 
-    for (let ch = 1; ch <= 46; ch++) {
+    for (let ch = 1; ch <= 145; ch++) {
       const lessonUrl = new URL(`../public/social-fluency/lessons/lesson-${ch}.json`, import.meta.url)
       assert.ok(existsSync(lessonUrl), `missing lesson-${ch}.json`)
       const lesson = JSON.parse(readFileSync(lessonUrl, 'utf8'))
@@ -307,21 +315,39 @@ test('all 92 Social Fluency scenes across Chapters 1-46 have hand-directed bluep
       assert.ok(convBlocks.length >= 2, `lesson ${ch} should have at least 2 conversation blocks`)
 
       for (const block of convBlocks) {
-        totalScenesChecked += 1
-        assert.ok(
-          CHAPTER_SCENES_01_TO_46[block.id],
-          `missing explicit director blueprint in CHAPTER_SCENES_01_TO_46 for ${block.id}`
-        )
+        // Render the same entry point as the lesson, before any 3D imports or model downloads.
+        const html = renderToStaticMarkup(createElement(ConversationCard, { lesson, block, lang: 'en' }))
+        if (block.mode === 'email-thread') {
+          emailThreads.push(block.id)
+          assert.ok(html.includes('ar-email-thread') && !html.includes('pia-scene-world'), block.id)
+          assert.ok(block.emails.length > 0, `missing messages in ${block.id}`)
+          for (const email of block.emails) assert.ok(html.includes(`id="line-${email.id}"`), email.id)
+          continue
+        }
+        if (ch <= 46) {
+          directedScenes += 1
+          assert.ok(CHAPTER_SCENES_01_TO_46[block.id], `missing explicit director blueprint for ${block.id}`)
+        }
+        assert.doesNotMatch(html, /pia-backdrop-svg|pia-fullbody-svg|<img\b/, block.id)
+        assert.equal(html.match(/class="pia-dialogue-turn"/g)?.length, block.turns.length, block.id)
+        assert.equal(html.match(/aria-current="true"/g)?.length, 1, block.id)
+        assert.ok(html.includes('ar-play-progress'), block.id)
+        assert.ok(html.includes('pia-bubble-lines') && html.includes('pia-floating-stepper'), block.id)
+        for (const turn of block.turns) assert.ok(html.includes(`id="line-${turn.id}"`), turn.id)
 
         // Derive left/right actor counts matching PhrasesInActionPlayer
         const actorMap = new Map()
         for (const t of block.turns || []) {
           const k = `${t.speakerIndex}:${t.who}`
-          if (!actorMap.has(k) && actorMap.size < 3) {
-            actorMap.set(k, { who: t.who, side: t.side })
+          if (!actorMap.has(k)) {
+            actorMap.set(k, { who: t.who, side: t.side, avatar: t.avatar, speakerIndex: t.speakerIndex })
           }
         }
         const all = Array.from(actorMap.values())
+        const portraits = castForScene(all).map(key => CAST_SPECS[key].portrait)
+        assert.equal(new Set(portraits).size, all.length, 'duplicate actor in ' + block.id)
+        if (all.length === 3) threeSpeakerScenes.push(block.id)
+        for (const actor of all) assert.ok(html.includes(actor.who), `missing speaker in ${block.id}`)
         const left = all.filter((a) => a.side === 'left')
         const right = all.filter((a) => a.side === 'right')
         if (left.length === 0 && right.length >= 2) left.push(right.shift())
@@ -342,6 +368,8 @@ test('all 92 Social Fluency scenes across Chapters 1-46 have hand-directed bluep
           block.id
         )
         plansById.set(block.id, plan)
+        assert.equal(plan.leftSlots.length, left.length, `left actor slots in ${block.id}`)
+        assert.equal(plan.rightSlots.length, right.length, `right actor slots in ${block.id}`)
 
         // Verify pairwise horizontal actor separation >= 0.50m (and >= 0.72m for 2-actor scenes)
         const allSlots = [...plan.leftSlots, ...plan.rightSlots]
@@ -386,21 +414,24 @@ test('all 92 Social Fluency scenes across Chapters 1-46 have hand-directed bluep
       }
     }
 
-    assert.equal(totalScenesChecked, 92, 'expected exactly 92 directed scenes across Chapters 1-46')
+    assert.equal(directedScenes, 92, 'expected exactly 92 directed scenes across Chapters 1-46')
+    assert.equal(plansById.size, 289, 'expected 289 distinct spoken scenes across Chapters 1-145')
+    assert.deepEqual(threeSpeakerScenes, ['l2-conv-2'])
+    assert.deepEqual(emailThreads, ['l74-conv-1'])
 
-    // Verify pool efficiency across ALL 92 environments combined
+    // Verify pool efficiency across all spoken environments combined
     const stats = getPoolStats()
     assert.ok(
       stats.materials <= 460,
-      `material pool should stay bounded across all 92 scenes, got ${stats.materials}`
+      `material pool should stay bounded across all scenes, got ${stats.materials}`
     )
     assert.ok(
       totalMeshesBuilt / stats.materials >= 10,
-      `expected >=10x material reuse across 92 scenes (${totalMeshesBuilt} meshes / ${stats.materials} mats)`
+      `expected >=10x material reuse across all scenes (${totalMeshesBuilt} meshes / ${stats.materials} mats)`
     )
     assert.ok(
       stats.cylinders <= 45,
-      `cylinder geometry pool should stay compact across all 92 scenes, got ${stats.cylinders}`
+      `cylinder geometry pool should stay compact across all scenes, got ${stats.cylinders}`
     )
 
     // Spot-check signature scene directions across Chapters 1-46
@@ -435,6 +466,98 @@ test('all 92 Social Fluency scenes across Chapters 1-46 have hand-directed bluep
     assert.equal(plansById.get('l46-conv-2').blocking, 'table-service')
     assert.equal(plansById.get('l46-conv-2').storyProps.toGoBox, true)
   } finally {
+    await vite.close()
+  }
+})
+
+test('3D cards sleep between turns, respect the display budget, and settle after playback', async (t) => {
+  const vite = await createServer({ server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
+  const originalWindow = globalThis.window
+  const originalNavigator = Object.getOwnPropertyDescriptor(globalThis, 'navigator')
+  try {
+    const { stage3DRenderHub } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/renderHub.ts')
+    for (const cores of [8, 2]) {
+      let pending = null
+      globalThis.window = {
+        devicePixelRatio: 2,
+        requestAnimationFrame(callback) {
+          assert.equal(pending, null, 'only one render loop may run')
+          pending = callback
+          return 1
+        },
+        cancelAnimationFrame() { pending = null },
+      }
+      const tick = (time) => {
+        const render = pending
+        pending = null
+        assert.ok(render, 'expected a scheduled frame')
+        render(time)
+      }
+
+      Object.defineProperty(globalThis, 'navigator', { configurable: true, value: { hardwareConcurrency: cores } })
+      const hub = new stage3DRenderHub.constructor()
+      let frames = 0, shadows = 0
+      let moving = false, visible = true, settled
+      const targetCanvas = {}
+      const renderer = {
+        shadowMap: {},
+        getContext: () => ({ isContextLost: () => false }),
+        setDrawingBufferSize() {},
+        render() {
+          frames++
+          if (this.shadowMap.needsUpdate) shadows++
+        },
+      }
+      t.mock.method(hub, 'ensureRenderer', () => ({ renderer }))
+      const id = hub.register({
+        targetCanvas, ctx2d: { drawImage() {} },
+        isVisible: () => visible,
+        isAnimating: () => moving,
+        animate: (_, __, still) => { settled = still },
+        getSize: () => ({ width: 800, height: 450 }),
+        onRenderError: () => assert.fail('frame failed'),
+      })
+      tick(0)
+      assert.equal(frames, 1)
+      assert.equal(settled, true)
+      assert.equal(pending, null)
+      assert.equal(targetCanvas.width, cores === 2 ? 800 : 1200)
+      assert.equal(hub.shadowSize, cores === 2 ? 512 : 1024)
+
+      moving = true
+      hub.markDirty(id)
+      for (let i = 0; i < 120; i++) tick(1000 + i * 1000 / 120)
+      assert.equal(frames - 1, cores === 2 ? 30 : 60)
+      assert.ok(shadows < frames / 2 && shadows > 1)
+      assert.equal(settled, false)
+      moving = false
+      tick(2000)
+      assert.equal(settled, true)
+      assert.equal(pending, null, 'settled cards must stop requesting frames')
+
+      visible = false
+      moving = true
+      const before = frames
+      hub.markDirty(id)
+      tick(2100)
+      assert.equal(frames, before)
+      assert.equal(pending, null)
+      visible = true
+      hub.markDirty(id)
+      tick(2200)
+      assert.equal(frames, before + 1)
+      // Sustained frame misses should engage the smaller pixel budget
+      // even on a computer with many CPU cores.
+      for (let i = 1; i <= 8; i++) tick(2200 + i * 50)
+      assert.equal(targetCanvas.width, 800)
+      hub.unregister(id)
+      assert.equal(pending, null)
+    }
+  } finally {
+    if (originalWindow === undefined) delete globalThis.window
+    else globalThis.window = originalWindow
+    if (originalNavigator) Object.defineProperty(globalThis, 'navigator', originalNavigator)
+    else delete globalThis.navigator
     await vite.close()
   }
 })

@@ -47,3 +47,15 @@ test('Alphabet Practice separates media from question and options and keeps the 
   assert.ok(practice.indexOf('rf-letter-check-question') < practice.indexOf('rf-letter-check-choices'))
   assert.match(practice, /aria-live="polite"/)
 })
+
+test('Study and Practice use the same packaged American letter names', () => {
+  for (const name of ['Foundation.jsx', 'AlphabetRecognition.jsx']) {
+    const source = readFileSync(new URL('./' + name, import.meta.url), 'utf8')
+    assert.match(source, /useLetterAudio\(\)/)
+  }
+  for (const letter of 'abcdefghijklmnopqrstuvwxyz') {
+    const audio = readFileSync(new URL(`../../public/audio/alphabet/ga-v1/${letter}.mp3`, import.meta.url))
+    assert.ok(audio.length > 500, letter)
+    assert.ok(audio.toString('ascii', 0, 3) === 'ID3' || audio.readUInt16BE(0) >>> 5 === 0x7ff, letter)
+  }
+})

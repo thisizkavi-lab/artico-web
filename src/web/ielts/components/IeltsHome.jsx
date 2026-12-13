@@ -88,7 +88,7 @@ export function IeltsHome({ store, track, mode = 'study', counts }) {
     {
       id: 'mock',
       wide: true,
-      title: 'Guided Tests & CD-IELTS Mock Simulator',
+      title: 'Mock Tests',
       desc: 'Unseen annotated Guided Tests exposing real exam traps, plus full 4-skill and single-skill IELTS on Computer simulations with persistent diagnostics.',
       meta: [`${counts.guidedSets} unseen Guided Tests`, `${counts.mockForms} full unseen CD-IELTS Forms`],
       href: `#/application/tests/ielts/mock/practice?track=${track}`,

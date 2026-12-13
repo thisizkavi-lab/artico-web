@@ -10,6 +10,7 @@ import React, { useEffect, useState } from 'react'
 import { IeltsAudioPlayer } from '../ieltsAudioPlayer.jsx'
 import { IeltsVisual } from '../ieltsVisuals.jsx'
 import { isQuestionCorrect } from '../ieltsScoring.js'
+import SpeakingStudio from './SpeakingStudio.jsx'
 
 function renderTaggedText(text, tags) {
   if (!tags || !tags.length) return text
@@ -78,6 +79,7 @@ function ListeningStudyLab({ lab }) {
           title={lab.title}
           accentNote={lab.accentLabel || 'Multi-accent training recording'}
           replayWindow={replayWin}
+          onTimeUpdate={t => { const line = lab.transcript?.find(line => typeof line.start === 'number' && line.start <= t && t < line.end); setActiveLineId(previous => line?.id ?? previous) }}
         />
       )}
 
@@ -488,142 +490,6 @@ function WritingStudyLab({ lab }) {
   )
 }
 
-function SpeakingStudyLab({ lab }) {
-  const [prepLeft, setPrepLeft] = useState(60)
-  const [prepRunning, setPrepRunning] = useState(false)
-  const [prepNotes, setPrepNotes] = useState('')
-  const [revealed, setRevealed] = useState({})
-
-  useEffect(() => {
-    if (!prepRunning) return
-    const id = window.setInterval(() => {
-      setPrepLeft((s) => {
-        if (s <= 1) {
-          setPrepRunning(false)
-          return 0
-        }
-        return s - 1
-      })
-    }, 1000)
-    return () => window.clearInterval(id)
-  }, [prepRunning])
-
-  return (
-    <div className="ie2-lab-box">
-      <p className="ie2-lab-eyebrow">Interactive Speaking Lab</p>
-      <h3 style={{ margin: '0 0 6px' }}>{lab.title}</h3>
-      <p className="ie2-lab-inst">{lab.instruction}</p>
-
-      {lab.audio && (
-        <IeltsAudioPlayer
-          src={lab.audio}
-          title={lab.audioTitle || lab.title}
-          accentNote={lab.accentLabel || 'Natural Band 8.0+ pacing model'}
-        />
-      )}
-
-      {lab.kind === 'speaking-prep' && (
-        <div className="ie2-card" style={{ padding: 16 }}>
-          <p className="ie2-q-prompt">{lab.cueTopic}</p>
-          <ul className="ie2-bullets">
-            {(lab.bullets || []).map((b) => <li key={b}>{b}</li>)}
-          </ul>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 12, margin: '12px 0' }}>
-            <span className="ie2-clock">00:{String(prepLeft).padStart(2, '0')}</span>
-            <button type="button" className="ie2-btn" onClick={() => setPrepRunning((r) => !r)}>
-              {prepRunning ? 'Pause 60s timer' : prepLeft === 0 ? 'Restart 60s timer' : 'Start 60s prep timer'}
-            </button>
-            <button type="button" className="ie2-btn-secondary" onClick={() => { setPrepRunning(false); setPrepLeft(60) }}>
-              Reset
-            </button>
-          </div>
-          <textarea
-            className="ie2-editor"
-            style={{ minHeight: 110 }}
-            value={prepNotes}
-            onChange={(e) => setPrepNotes(e.target.value)}
-            placeholder="Jot 12-15 trigger keywords (Past context -> Core story -> Specific detail -> Reflection)..."
-          />
-          {lab.sampleNotes && (
-            <div className="ie2-rationale" style={{ marginTop: 10 }}>
-              <strong>Model 60-second keyword map:</strong> {lab.sampleNotes.join(' / ')}
-            </div>
-          )}
-        </div>
-      )}
-
-      {lab.band6Sample && lab.band8Sample && (
-        <div className="ie2-diff-grid">
-          <div className="ie2-diff-col is-weak">
-            <h4>Band 6.0 Reply</h4>
-            <p style={{ fontSize: 13.8, whiteSpace: 'pre-line' }}>{lab.band6Sample}</p>
-          </div>
-          <div className="ie2-diff-col is-strong">
-            <h4>Band 8.0+ Reply</h4>
-            <p style={{ fontSize: 13.8, whiteSpace: 'pre-line' }}>{lab.band8Sample}</p>
-          </div>
-        </div>
-      )}
-
-      {(lab.modelTranscript || lab.cueCard?.modelTranscript) && (
-        <div className="ie2-ref-row" style={{ marginTop: 12 }}>
-          <strong>Full Exam-Length Spoken Model Transcript</strong>
-          <p style={{ marginTop: 6, whiteSpace: 'pre-line' }}>{lab.modelTranscript || lab.cueCard.modelTranscript}</p>
-          {lab.roundingOff && (
-            <p style={{ marginTop: 8 }}><strong>Rounding-off follow-up:</strong> {Array.isArray(lab.roundingOff) ? lab.roundingOff.join(' / ') : lab.roundingOff}</p>
-          )}
-        </div>
-      )}
-
-      {Array.isArray(lab.criteriaBreakdown) && lab.criteriaBreakdown.length > 0 && (
-        <div className="ie2-ref-list" style={{ marginTop: 12 }}>
-          {lab.criteriaBreakdown.map((c) => (
-            <div key={c.code} className="ie2-ref-row">
-              <strong>{c.criterion} (Band {c.band6Score} vs. Band {c.band8Score})</strong>
-              <p><strong>Band {c.band6Score}:</strong> {c.band6Note}</p>
-              <p style={{ color: '#1f6645', marginTop: 3 }}><strong>Band {c.band8Score}:</strong> {c.band8Note}</p>
-            </div>
-          ))}
-        </div>
-      )}
-
-      {Array.isArray(lab.reframes) && (
-        <div className="ie2-ref-list" style={{ marginTop: 12 }}>
-          {lab.reframes.map((item) => {
-            const isOpen = Boolean(revealed[item.fn])
-            return (
-              <div key={item.fn} className="ie2-ref-row">
-                <div style={{ display: 'flex', justifyContent: 'space-between', gap: 10, alignItems: 'center' }}>
-                  <strong>{item.fn}: {item.question}</strong>
-                  <button
-                    type="button"
-                    className="ie2-btn-ghost"
-                    onClick={() => setRevealed({ ...revealed, [item.fn]: !isOpen })}
-                  >
-                    {isOpen ? 'Hide Band 8 upgrade' : 'Compare Band 6 -> 8'}
-                  </button>
-                </div>
-                {isOpen && (
-                  <div className="ie2-diff-grid" style={{ marginTop: 10 }}>
-                    <div className="ie2-diff-col is-weak">
-                      <h4>Band 6 (Personal Anecdote)</h4>
-                      <p style={{ margin: 0, fontSize: 13.2 }}>{item.band6}</p>
-                    </div>
-                    <div className="ie2-diff-col is-strong">
-                      <h4>Band 8 (Societal Analysis)</h4>
-                      <p style={{ margin: 0, fontSize: 13.2 }}>{item.band8}</p>
-                    </div>
-                  </div>
-                )}
-              </div>
-            )
-          })}
-        </div>
-      )}
-    </div>
-  )
-}
-
 export function StudyLessonView({
   skill,
   skillTitle,
@@ -685,7 +551,7 @@ export function StudyLessonView({
         </header>
       </div>
 
-      <div className="ie2-reader-layout">
+      <div className="ie2-reader-layout ie3-reader">
         <aside className="ie2-lesson-rail" aria-label={`${skillTitle} study lessons`}>
           <p className="ie2-rail-title">{skillTitle} Study</p>
           {groups.map((grp) => (
@@ -715,12 +581,13 @@ export function StudyLessonView({
           ))}
         </aside>
 
-        <article className="ie2-article">
+        <article className="ie2-article" data-skill={skill}>
           <span className="ie2-article-num">
             {activeLesson.partLabel} · {activeLesson.minutes} min
           </span>
           <h1>{activeLesson.title}</h1>
           <p className="ie2-article-lead">{activeLesson.lead}</p>
+          {skill === 'speaking' && activeLesson.workedLab && <SpeakingStudio key={activeLesson.id} lab={activeLesson.workedLab}/>}
 
           {(activeLesson.sections || []).map((sec) => (
             <section key={sec.heading} className="ie2-section">
@@ -791,9 +658,6 @@ export function StudyLessonView({
               )}
               {(activeLesson.workedLab.kind === 'writing-diff' || activeLesson.workedLab.kind === 'writing-dissector') && (
                 <WritingStudyLab key={activeLesson.id} lab={activeLesson.workedLab} />
-              )}
-              {(activeLesson.workedLab.kind === 'speaking-model' || activeLesson.workedLab.kind === 'speaking-prep' || activeLesson.workedLab.kind === 'speaking-reframe') && (
-                <SpeakingStudyLab key={activeLesson.id} lab={activeLesson.workedLab} />
               )}
             </>
           )}

@@ -52,6 +52,10 @@ export interface Stage3DWorldProps {
   isSpeechActive: boolean;
   /** Optional normalized [0..1] progress fallback */
   turnProgressRef?: { current: number };
+  /** Optional separate media clock for IELTS recordings, never reads Social Fluency's audio. */
+  externalAudioClock?: { current: { element: HTMLAudioElement | null; start: number; end: number } | null };
+  cameraView?: 'wide' | 'examiner' | 'candidate' | 'over-examiner' | 'over-candidate' | 'desk';
+  prepPhase?: 'ready' | 'preparing' | 'prepared' | 'speaking' | 'finished';
   onActorAnchors?: (anchors: Record<string, ActorScreenAnchor3D>) => void;
   onReadyChange?: (ready: boolean) => void;
 }
@@ -126,6 +130,9 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
   activeTurnKey,
   isSpeechActive,
   turnProgressRef,
+  externalAudioClock,
+  cameraView,
+  prepPhase,
   onActorAnchors,
   onReadyChange,
 }) => {
@@ -181,6 +188,9 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     activeTurnKey,
     isSpeechActive,
     turnProgressRef,
+    externalAudioClock,
+    cameraView,
+    prepPhase,
     speechStartedAtSec: 0,
     lastSpeechActive: false,
     lastTurnKey: '',
@@ -192,7 +202,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     const nowSec = nowMs / 1000;
     const turnOrSpeechChanged =
       isSpeechActive !== st.lastSpeechActive ||
-      activeTurnKey !== st.lastTurnKey;
+      activeTurnKey !== st.lastTurnKey || cameraView !== st.cameraView || prepPhase !== st.prepPhase;
     if (
       (isSpeechActive && !st.lastSpeechActive) ||
       activeTurnKey !== st.lastTurnKey
@@ -205,11 +215,14 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     st.activeTurnKey = activeTurnKey;
     st.isSpeechActive = isSpeechActive;
     st.turnProgressRef = turnProgressRef;
+    st.externalAudioClock = externalAudioClock;
+    st.cameraView = cameraView;
+    st.prepPhase = prepPhase;
     st.lastSpeechActive = isSpeechActive;
     st.lastTurnKey = activeTurnKey;
 
     if (turnOrSpeechChanged && stageIdRef.current !== null) {
-      boostUntilMsRef.current = nowMs + 550;
+      boostUntilMsRef.current = nowMs + (cameraView ? 1100 : 550);
       stage3DRenderHub.markDirty(stageIdRef.current);
     }
   }, [
@@ -219,6 +232,9 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     activeTurnKey,
     isSpeechActive,
     turnProgressRef,
+    externalAudioClock,
+    cameraView,
+    prepPhase,
   ]);
 
   // Pause off-screen stages at 0fps while keeping their scene & avatars warm in memory
@@ -298,6 +314,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     scene.environmentIntensity = isNightEnv ? 0.46 : 0.56;
 
     const environment = populateEnvironment3D(scene, plan);
+    const examCard = environment.getObjectByName('ielts-cue-card');
     const roadside = environment.getObjectByName('moving-roadside');
     const trunk = environment.getObjectByName('sedan-trunk');
     const valve = environment.getObjectByName('turnable-shut-off-valve');
@@ -322,6 +339,9 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     const reduceMotion = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     const camera = new THREE.PerspectiveCamera(plan.fov, 16 / 9, 0.1, 24);
+    const examLook = new THREE.Vector3(...plan.cameraTarget);
+    const shotPos = new THREE.Vector3();
+    const shotLook = new THREE.Vector3();
     const runtimeActors: ManagedActorRuntime[] = [];
     const stageSize = { width: 720, height: 448 };
     let lastAnchorsSig = '';
@@ -508,13 +528,18 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       const dampSlow = settled ? 1 : 1 - Math.exp(-4.2 * dt);
 
       // Read the playback position directly, even when the GPU skips frames.
-      const liveSync = getLiveSpeechSync(st.isSpeechActive);
-      const actuallySpeaking = st.isSpeechActive && liveSync.isSpeaking;
+      const external = st.externalAudioClock?.current;
+      const media = external?.element;
+      const externalActive = Boolean(media && external && !media.paused && !media.ended && media.currentTime >= external.start && media.currentTime < external.end);
+      const liveSync = getLiveSpeechSync(st.isSpeechActive && !st.externalAudioClock);
+      const actuallySpeaking = st.externalAudioClock ? externalActive : st.isSpeechActive && liveSync.isSpeaking;
       const fallbackProgress = st.turnProgressRef?.current;
 
       let speechU = -1;
       if (actuallySpeaking) {
-        if (
+        if (external && media && external.end > external.start) {
+          speechU = Math.max(0, Math.min(1, (media.currentTime - external.start) / (external.end - external.start)));
+        } else if (
           typeof liveSync.progress === 'number' &&
           Number.isFinite(liveSync.progress)
         ) {
@@ -540,7 +565,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       // Modulate visemes & jaw openness by real Web Audio RMS waveform energy when available
       // so breath pauses and leading/trailing clip silence close the mouth immediately
       let energyGate = 1;
-      if (actuallySpeaking && typeof liveSync.energy === 'number') {
+      if (actuallySpeaking && !st.externalAudioClock && typeof liveSync.energy === 'number') {
         energyGate =
           liveSync.energy < 0.015
             ? 0.05
@@ -572,8 +597,28 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         const targetX = fourthLine ? .20 : .24;
         puddle.scale.x += (targetX-puddle.scale.x)*(reduceMotion?1:dampSlow);
       }
-      // Subtle living camera micro-drift
-      camera.position.x = plan.cameraPos[0] + Math.sin(nowSec * 0.35) * 0.01;
+      // Optional IELTS camera shots. Existing Social Fluency camera behavior is unchanged.
+      if (st.cameraView) {
+        const pull = Math.max(0, 1.25 - camera.aspect) * 1.2;
+        const shot = st.cameraView;
+        if (shot === 'examiner' || shot === 'candidate') {
+          const x = shot === 'examiner' ? -.62 : .62;
+          shotPos.set(x * .45, 1.24, 1.95 + pull); shotLook.set(x, 1.08, -.03);
+        } else if (shot === 'over-examiner' || shot === 'over-candidate') {
+          const sign = shot === 'over-examiner' ? -1 : 1;
+          shotPos.set(sign * 1.18, 1.31, 1.72 + pull); shotLook.set(-sign * .62, 1.05, -.03);
+        } else if (shot === 'desk') {
+          shotPos.set(.12, 1.9, 1.45 + pull); shotLook.set(.04, .74, .04);
+        } else {
+          shotPos.set(0, plan.cameraPos[1], plan.cameraPos[2] + pull); shotLook.set(...plan.cameraTarget);
+        }
+        const blend = reduceMotion || settled ? 1 : 1 - Math.exp(-5.5 * dt);
+        camera.position.lerp(shotPos, blend); examLook.lerp(shotLook, blend); camera.lookAt(examLook);
+        if (examCard) {
+          const given = st.prepPhase && st.prepPhase !== 'ready';
+          examCard.position.x += ((given ? .20 : -.23) - examCard.position.x) * blend;
+        }
+      } else camera.position.x = plan.cameraPos[0] + Math.sin(nowSec * 0.35) * 0.01;
 
       for (let i = 0; i < runtimeActors.length; i++) {
         const actor = runtimeActors[i]!;
@@ -624,7 +669,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
           headRoll = Math.sin(t * 2.1) * 0.024;
         } else if (isThinkingNow) {
           targetYaw = isSplitCall ? 0 : inwardSign * 0.05;
-          targetPitch = -0.05 + heightPitchBias * 0.5;
+          targetPitch = st.prepPhase === 'preparing' && actor.side === 'right' ? -.28 : -0.05 + heightPitchBias * 0.5;
           headRoll = inwardSign * 0.05;
         } else if (isListeningToSpeech) {
           targetYaw = isSplitCall ? inwardSign * 0.02 : inwardSign * 0.19;

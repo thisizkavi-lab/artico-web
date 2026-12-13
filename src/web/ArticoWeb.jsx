@@ -382,14 +382,11 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
               { id: 'reading', label: 'Reading', href: '#/application/tests/ielts/reading/study' },
               { id: 'writing', label: 'Writing', href: '#/application/tests/ielts/writing/study' },
               { id: 'speaking', label: 'Speaking', href: '#/application/tests/ielts/speaking/study' },
-              { id: 'guided', label: 'Guided Tests', href: '#/application/tests/ielts/guided/study' },
               { id: 'mock', label: 'Mock Tests', href: '#/application/tests/ielts/mock/practice' },
-              { id: 'language', label: 'Language Bank', href: '#/application/tests/ielts/language/study' },
-              { id: 'attempts', label: 'My Attempts', href: '#/application/tests/ielts/attempts/practice' },
             ].map((item) => {
               const isCurrent =
                 route.area === item.id ||
-                (item.id === 'mock' && ['simulation', 'mocks'].includes(route.area))
+                (item.id === 'mock' && ['simulation', 'mocks', 'guided'].includes(route.area))
               return (
                 <a
                   key={item.id}

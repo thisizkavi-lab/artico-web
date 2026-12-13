@@ -1051,7 +1051,7 @@ function buildPedestalTable(
   topHex: string,
   baseHex: string,
   variant: 'cafe' | 'office' | 'bistro-evening' | 'dinner',
-  extra?: { laptop?: boolean; toGoBox?: boolean }
+  extra?: { laptop?: boolean; toGoBox?: boolean; exam?: boolean }
 ): THREE.Group {
   const g = new THREE.Group();
   g.position.set(0, 0, 0.04);
@@ -1071,7 +1071,19 @@ function buildPedestalTable(
   const ceramicMat = getPooledStdMat('#f8f5ef', 0.32, 0.04);
   const coffeeMat = getPooledStdMat('#4a2e1b', 0.25, 0.05);
 
-  if (variant === 'dinner' || variant === 'bistro-evening') {
+  if (extra?.exam) {
+    // An examiner's notes and recorder, plus the candidate's paper and pencil.
+    const paper = getPooledStdMat('#fffdf6', .86, .01);
+    const ink = getPooledStdMat('#303d42', .67, .05);
+    addPooledBox(g, .15, .010, .20, paper, -.24, .718, -.10).name = 'ielts-examiner-notes';
+    addPooledBox(g, .07, .022, .12, ink, -.07, .725, -.13).name = 'ielts-recorder';
+    addPooledBox(g, .17, .006, .22, paper, .23, .717, -.08).name = 'ielts-candidate-paper';
+    addPooledBox(g, .009, .009, .15, getPooledStdMat('#d49b43', .6, .03), .32, .726, -.08).name = 'ielts-pencil';
+    const card = new THREE.Group(); card.name = 'ielts-cue-card'; card.position.set(-.23,.72,.14);
+    addPooledBox(card, .15, .005, .10, paper, 0, 0, 0);
+    for (let i = 0; i < 4; i++) addPooledBox(card, .10 - i * .008, .001, .002, ink, 0, .003, -.028 + i * .017);
+    g.add(card);
+  } else if (variant === 'dinner' || variant === 'bistro-evening') {
     // Two dinner plates + water glasses + warm amber candle
     addPooledCyl(g, 0.11, 0.095, 0.014, 14, ceramicMat, -0.17, 0.718, 0.03);
     addPooledCyl(g, 0.11, 0.095, 0.014, 14, ceramicMat, 0.17, 0.718, -0.02);
@@ -2213,6 +2225,7 @@ export function populateEnvironment3D(
     envGroup.add(buildParkBench(0, -0.04, 0, 1.44));
   } else if (plan.blocking === 'seated-table') {
     const isOffice = plan.envTheme === 'office-meeting';
+    const isIelts = Boolean(plan.sceneId?.startsWith('ielts-speaking-'));
     const chairWood = isOffice ? '#434d59' : isNight ? '#5d402c' : '#7a563b';
     const chairCushion = isOffice ? '#5c6c7d' : '#dfd5c6';
     for (const slot of [...plan.leftSlots, ...plan.rightSlots]) {
@@ -2237,6 +2250,7 @@ export function populateEnvironment3D(
       buildPedestalTable(tableTopHex, tableBaseHex, tableVariant, {
         laptop: storyProps.laptopOnTable,
         toGoBox: storyProps.toGoBox,
+        exam: isIelts,
       })
     );
   } else if (plan.blocking === 'seated-lounge') {

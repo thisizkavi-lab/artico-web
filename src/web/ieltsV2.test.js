@@ -421,3 +421,25 @@ test('Anti-slop prose & code hygiene audit across all IELTS v2 files', () => {
   }
   assert.ok(checkedFiles >= 25, `Expected >= 25 IELTS v2 source files audited, got ${checkedFiles}`)
 })
+
+// Every speaking model uses its own real recording timeline, not estimated turn lengths.
+test('speaking studio turns match all five audio manifests, including the full Part 2 long turn', async () => {
+  const { speakingTurns, turnAtTime, isTurnSpeaking, speakerSide } = await import('./ielts/speakingStudio.js')
+  const units = SPEAKING_LESSONS.filter(u => u.workedLab?.audio)
+  assert.equal(units.length, 5)
+  for (const unit of units) {
+    const lab = unit.workedLab
+    const turns = speakingTurns(lab)
+    assert.equal(turns.length, lab.audioScript.length)
+    turns.forEach((turn, index) => {
+      assert.ok(turn.end > turn.start, turn.id)
+      assert.equal(turnAtTime(turns, turn.start), index)
+      assert.equal(isTurnSpeaking(turn, turn.start), true)
+      assert.equal(isTurnSpeaking(turn, turn.end), false)
+      if (index > 0) assert.ok(turn.start >= turns[index - 1].end)
+    })
+  }
+  assert.equal(speakerSide('Examiner'), 'left')
+  assert.equal(speakerSide('Candidate B'), 'right')
+  assert.ok(speakingTurns(SPEAKING_LESSONS.find(u => u.id === 's-04').workedLab)[0].end > 100)
+})

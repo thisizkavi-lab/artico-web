@@ -179,7 +179,7 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
       if(set==='shoe-store'){
         for(const x of [-1.28,0,1.28]){
           shelf(s,x,1.08,4);
-          for(let r=0;r<4;r++)for(let i=0;i<3;i++)displayShoe(s,x-.32+i*.32,.41+r*.47,-1.34,[green(),blue(),dark()][i]);
+          for(let r=0;r<4;r++)for(let i=0;i<3;i++)displayShoe(s,x-.32+i*.32,.41+r*.47,-1.34,['#558158','#5c829e','#323b45'][i]);
         }
         addPooledBox(s,.68,.09,.32,wood(),-.9,.46,-.66).name='shoe-fitting-bench';
         for(const x of [-1.15,-.65])addPooledBox(s,.035,.45,.03,steel(),x,.225,-.66);

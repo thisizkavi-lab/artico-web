@@ -13,6 +13,7 @@ import {
   type SplitHalfPreset,
 } from './chapterScenes01To46';
 import { CHAPTER_SCENES_47_TO_56 } from './chapterScenes47To56';
+import { buildSpecificSet, type SceneSetKind } from './sceneSpecificSets';
 import {
   buildCardGameProp,
   buildCinemaTheaterEnv,
@@ -131,6 +132,7 @@ export interface StoryProps3D {
 
 export interface StageDirectorPlan {
   envTheme: ExtendedEnvTheme;
+  setKind?: SceneSetKind;
   blocking: BlockingMode;
   deskOwnerSide: 'left' | 'right';
   splitHalves?: {
@@ -339,7 +341,7 @@ export function resolveStageDirectorPlan(
   const splitSig = splitHalves
     ? `|split:${splitHalves.leftEnv}:${splitHalves.rightEnv}:${splitHalves.leftSeated ? 1 : 0}:${splitHalves.rightSeated ? 1 : 0}`
     : '';
-  const storySignature = `${propKeys}|side:${deskOwnerSide}${splitSig}`;
+  const storySignature = `${propKeys}|side:${deskOwnerSide}${splitSig}|set:${blueprint?.setKind ?? ''}`;
 
   // Build calibrated 3D actor slots with guaranteed clearances & natural eye lines
   const leftSlots: ActorSlot3D[] = [];
@@ -697,6 +699,7 @@ export function resolveStageDirectorPlan(
 
   return {
     envTheme,
+    setKind: blueprint?.setKind,
     blocking,
     deskOwnerSide,
     splitHalves,
@@ -1296,8 +1299,9 @@ export function populateEnvironment3D(
   rimLight.position.set(0, 2.45, -2.15);
   envGroup.add(rimLight);
 
-  // Environment Set Construction
-  switch (plan.envTheme) {
+  // Dedicated scene sets replace the generic environment when authored.
+  if (plan.setKind) buildSpecificSet(envGroup, plan);
+  else switch (plan.envTheme) {
     case 'grocery-aisle':
       buildGroceryAisleEnv(envGroup, storyProps.shoppingCart);
       break;
@@ -2159,7 +2163,7 @@ export function populateEnvironment3D(
     envGroup.add(buildCafeChair(dinerSlot.x, dinerSlot.z, dinerSlot.rotY, '#61422e', '#d6c8b8'));
     envGroup.add(buildTablesideDinnerSet(dinerSide, storyProps.toGoBox, isNight));
   } else if (plan.blocking === 'service-counter') {
-    envGroup.add(buildServiceCounterFurniture(plan));
+    if (!plan.setKind) envGroup.add(buildServiceCounterFurniture(plan));
   } else if (plan.blocking === 'split-call') {
     const leftSlot = plan.leftSlots[0];
     const rightSlot = plan.rightSlots[0];

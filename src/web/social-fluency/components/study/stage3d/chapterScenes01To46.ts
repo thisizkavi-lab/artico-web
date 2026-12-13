@@ -13,6 +13,7 @@ import type {
   ExtendedEnvTheme,
   StoryProps3D,
 } from './environments3d';
+import type { SceneSetKind } from './sceneSpecificSets';
 
 export type SplitHalfPreset =
   | 'office-desk'
@@ -26,6 +27,7 @@ export type SplitHalfPreset =
 
 export interface SceneDirectorBlueprint {
   envTheme: ExtendedEnvTheme;
+  setKind?: SceneSetKind;
   blocking: BlockingMode;
   /**
    * Side of the anchored / seated / staff actor for asymmetric modes:

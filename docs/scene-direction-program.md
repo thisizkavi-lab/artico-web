@@ -21,3 +21,7 @@ Run `node scripts/audit-scene-direction.mjs` to generate a complete inventory wi
 ## Second batch
 
 Chapters 11–20 and 47–56: 40 further conversations read and authored, with scene-specific acting cues and unresolved requirements. Chapters 47–56 now have explicit environment/blocking plans; the existing generic geometry is a staging approximation, not a final salon, shop, pub or messaging screen. Total authored: 60 of 289. A rig-fitted sneaker variant and a speech bubble layout with separate dialogue space address the bakery review. Visual evidence remains mandatory.
+
+## Third batch
+
+Chapters 21–33 (26 spoken scenes) have been read and authored. Total: 86 directed conversations. Thirteen specialized set families provide actual scene geometry for the retail and service scenes of chapters 47–56, including a pub, deli, checkout, fitting room, shoe store, return counter, salon chair and mirror, parcel counter, market stall, bank, leasing desk, and the apartment laundry. Their scene objects are validated in the inventory test and sampled in real browser renders. Remaining motion, wardrobe, silent background characters, and precise props are still tracked as pending; no global visual approval is implied.

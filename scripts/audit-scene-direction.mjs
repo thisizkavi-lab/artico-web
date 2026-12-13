@@ -50,6 +50,20 @@ try {
   assert.equal(sceneWardrobe('l8-conv-2', 'Rohan'), 'sam');
   assert.equal(sceneWardrobe('l8-conv-2', 'Jake'), 'ben');
   assert.ok(sceneActorCue('l8-conv-2','l8-conv-2:l8-c2-t3','Jake').pitch > sceneActorCue('l8-conv-2','l8-conv-2:l8-c2-t1','Jake').pitch);
+  // Check actual dedicated set geometry for every newly authored set.
+  const expectedSets = {"l47-conv-1":"pub","l47-conv-2":"pub","l48-conv-1":"home-goods","l49-conv-1":"deli","l49-conv-2":"checkout","l50-conv-1":"fitting-room","l50-conv-2":"shoe-store","l51-conv-1":"clothing-return","l51-conv-2":"parcel-counter","l52-conv-1":"hair-salon","l52-conv-2":"hair-salon","l53-conv-1":"market-stall","l54-conv-1":"bank","l56-conv-1":"apartment-tour","l56-conv-2":"leasing"};
+  for (const [id,kind] of Object.entries(expectedSets)) {
+    const item=entries.find(e=>e.id===id);
+    const left=item.actors.filter(a=>a.side==='left'), right=item.actors.filter(a=>a.side==='right');
+    const plan=resolveStageDirectorPlan(resolveBackdropTheme(undefined,item.title,item.setting),item.title,item.setting,left.length,right.length,left[0]?.who,right[0]?.who,id);
+    const scene=new THREE.Scene(), env=populateEnvironment3D(scene,plan);
+    assert.equal(plan.setKind,kind,id);
+    assert.ok(env.getObjectByName('set-'+kind),id);
+    if(kind==='hair-salon') assert.ok(env.getObjectByName('salon-chair'),id);
+    if(kind==='apartment-tour') assert.ok(env.getObjectByName('in-unit-washer'),id);
+    if(kind==='deli') assert.ok(env.getObjectByName('sliced-turkey'),id);
+    if(kind==='pub') assert.ok(env.getObjectByName('beer-tap'),id);
+  }
   const bakery = entries.find(e => e.id === 'l8-conv-2');
   const plan = resolveStageDirectorPlan(resolveBackdropTheme(undefined,bakery.title,bakery.setting),bakery.title,bakery.setting,1,1,'Jake','Rohan',bakery.id);
   const scene = new THREE.Scene();

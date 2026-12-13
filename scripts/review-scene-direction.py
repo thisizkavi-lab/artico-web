@@ -45,3 +45,21 @@ with sync_playwright() as p:
             print('RENDERED', name, flush=True)
     assert not errors, errors
     browser.close()
+
+# Review the newly specialized sets separately, including the seated salon.
+with sync_playwright() as p:
+    browser=p.chromium.launch(args=['--enable-webgl','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'])
+    page=browser.new_page(viewport={'width':1280,'height':900})
+    errors=[]
+    page.on('pageerror',lambda e:errors.append(str(e)))
+    for chapter,n in [(47,1),(49,1),(49,2),(50,1),(50,2),(51,2),(52,1),(53,1),(56,1)]:
+        page.goto(f'http://127.0.0.1:5173/#/lesson/{chapter}/study',wait_until='domcontentloaded')
+        scene=page.locator(f'#l{chapter}-conv-{n}')
+        scene.scroll_into_view_if_needed(timeout=45000)
+        scene.locator('.pia-stage3d-mount.is-ready').wait_for(timeout=60000)
+        shot=scene.locator('.pia-scene-world').screenshot(type='jpeg',quality=60)
+        name=f'l{chapter}-conv-{n}-set.jpg'
+        (root/name).write_bytes(shot)
+        print('REVIEW_IMAGE '+name+' '+base64.b64encode(shot).decode(),flush=True)
+    assert not errors,errors
+    browser.close()

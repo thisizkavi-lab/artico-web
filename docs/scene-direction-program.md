@@ -41,3 +41,7 @@ Chapters 71–85: 29 spoken conversations individually authored (lesson 74's ema
 ### Render review corrections
 
 The Chapter 50 fitting-room render showed Minho in a shirt despite the jacket dialogue, so his wardrobe now explicitly uses the jacket variant. Mei uses a blazer in Chapter 21's post-interview conversation. The Chapter 62 pickup trunk begins closed and opens on the driver's fourth line, rather than showing the outcome before the request. Chapter 59 adds an actual caller-side sink, shut-off valve and visible water, with the valve turning on the fourth line. The Chapter 75 found earbud case is placed on the host's side. Actual hand-object contact remains unresolved and must not be claimed as implemented.
+
+## Seventh batch
+
+Chapters 86–100 add 30 individually read and directed scenes, taking the authored count to 199. Explicit written Slack conversations and sick-day messages, phone and video modes, office visitor/seated-owner blocking, presentation screen with a schematic May spike, standup board, and the pickup counter's panini appears on the fourth line. These are implementation and review candidates, not finished cinematography. The source does not provide the presentation's exact values, so the chart is illustrative only.

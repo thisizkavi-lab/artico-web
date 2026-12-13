@@ -10,7 +10,7 @@ export type SceneSetKind =
   | 'car-pickup' | 'car-ride' | 'gas-station' | 'airport-checkin' | 'plane-row'
   | 'border-booth' | 'rental-counter' | 'hotel-desk' | 'airport-gate' | 'baggage-desk'
   | 'pharmacy' | 'exam-room'
-  | 'clinic-reception' | 'document-desk' | 'lecture-hall' | 'seminar-room' | 'library-table' | 'faculty-office' | 'interview-room' | 'parking-lot' | 'storm-apartment';
+  | 'clinic-reception' | 'document-desk' | 'lecture-hall' | 'seminar-room' | 'library-table' | 'faculty-office' | 'interview-room' | 'parking-lot' | 'storm-apartment' | 'standup-board' | 'presentation-room' | 'cafe-pickup';
 
 // Share the established stage material palette rather than expanding the global GPU pool.
 const palette: Record<string,[string,number,number]> = {
@@ -686,6 +686,48 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
       for(const x of [-.47,.47])addPooledCyl(other,.18,.18,.12,14,dark(),x,.18,.31).rotation.x=Math.PI/2;
       s.add(other);
       for(const x of [-1.6,1.6])addPooledBox(s,.045,.008,3.1,white(),x,.006,.12);
+      break;
+    }
+
+    case 'standup-board': {
+      room(s,'#f3f5f8','#d6c6b2');
+      addPooledBox(s,2.08,1.05,.065,steel(),0,1.68,-1.70);
+      addPooledBox(s,2.00,.97,.07,white(),0,1.68,-1.66).name='team-task-board';
+      for(const x of [-.34,.34])addPooledBox(s,.016,.82,.01,steel(),x,1.67,-1.618);
+      for(let col=0;col<3;col++)for(let row=0;row<3;row++){
+        if((row+col)%4===3)continue;
+        const note=addPooledBox(s,.24,.14,.013,[blue(),gold(),green()][(row+col)%3],-.67+col*.67,1.88-row*.24,-1.612);
+        note.name='task-card';
+      }
+      break;
+    }
+    case 'presentation-room': {
+      room(s,'#f3f5f8','#d6c6b2');
+      const screen=addPooledBox(s,2.38,1.25,.064,dark(),0,1.72,-1.70);screen.name='presentation-screen';
+      addPooledBox(s,2.27,1.14,.068,white(),0,1.72,-1.66);
+      const chart=new THREE.Group();chart.position.set(0,1.66,-1.612);chart.name='illustrative-q2-chart';
+      addPooledBox(chart,1.63,.02,.01,steel(),0,-.37,0,false,false);
+      addPooledBox(chart,.02,.76,.01,steel(),-.80,.01,0,false,false);
+      // Only a relative spike is asserted in the script; no numerical values invented.
+      const values=[.28,.66,.35];
+      for(let i=0;i<3;i++){
+        const h=values[i];addPooledBox(chart,.27,h,.016,i===1?green():blue(),-.51+i*.52,-.36+h*.5,.013,false,false).name=i===1?'may-spike':'relative-bar';
+      }
+      s.add(chart);
+      const slot=plan.rightSlots[0];seat(s,slot.x,slot.z,'#5c829e',.40,slot.rotY);
+      break;
+    }
+    case 'cafe-pickup': {
+      room(s,'#f6efe4','#d8c8b4');
+      shelf(s,-1.21,1.1,3);shelf(s,1.21,1.1,3);
+      for(const x of [-1.21,1.21])for(let i=0;i<4;i++)cup(s,x-.35+i*.22,1.12,-1.37,'#f5f0e7','takeaway-cup');
+      const c=counter(plan,s);terminal(c,.31,.95,.11);
+      const food=new THREE.Group();food.name='delivered-panini';food.position.set(-.14,.95,.11);food.visible=false;
+      addPooledBox(food,.34,.018,.24,white(),0,.01,0).name='panini-tray';
+      const loaf=(y:number)=>{const bread=addPooledSphere(food,.1,10,8,gold(),0,y,0);bread.scale.set(.13,.035,.087);};
+      loaf(.04);addPooledBox(food,.21,.015,.12,green(),0,.066,0);loaf(.09);
+      for(let i=0;i<3;i++)addPooledBox(food,.015,.008,.13,wood(),-.055+i*.055,.118,0);
+      c.add(food);
       break;
     }
     case 'storm-apartment': {

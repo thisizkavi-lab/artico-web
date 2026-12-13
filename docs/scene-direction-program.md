@@ -25,3 +25,7 @@ Chapters 11–20 and 47–56: 40 further conversations read and authored, with s
 ## Third batch
 
 Chapters 21–33 (26 spoken scenes) have been read and authored. Total: 86 directed conversations. Thirteen specialized set families provide actual scene geometry for the retail and service scenes of chapters 47–56, including a pub, deli, checkout, fitting room, shoe store, return counter, salon chair and mirror, parcel counter, market stall, bank, leasing desk, and the apartment laundry. Their scene objects are validated in the inventory test and sampled in real browser renders. Remaining motion, wardrobe, silent background characters, and precise props are still tracked as pending; no global visual approval is implied.
+
+## Fourth batch
+
+Chapters 34–46: 26 more conversations individually read and authored, bringing the total to 112 of 289. Four verified text-message scenes now use a real message thread with audio narration instead of depicting spoken dialogue. Raju's running shoes are explicitly set in both Chapter 35 scenes. This batch remains a review candidate until validated in a browser.

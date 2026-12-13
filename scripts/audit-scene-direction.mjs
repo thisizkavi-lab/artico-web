@@ -4,6 +4,7 @@ import { createServer } from 'vite';
 
 const server = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' });
 try {
+  const { isTextMessageScene } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/sceneMedium.ts');
   const { SCENE_DIRECTIONS, sceneActorCue, sceneWardrobe } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/sceneDirection.ts');
   const { CHAPTER_SCENES_47_TO_56 } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes47To56.ts');
   const { CHAPTER_SCENES_01_TO_46 } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes01To46.ts');
@@ -40,6 +41,7 @@ try {
         actors: actors.map(t => ({who:t.who, avatar:t.avatar, side:t.side})),
         dialogue: block.turns.map(t => ({id:t.id, who:t.who, en:t.en})),
         environmentBlueprint: CHAPTER_SCENES_01_TO_46[block.id] || CHAPTER_SCENES_47_TO_56[block.id] || null,
+        medium: isTextMessageScene(block.id) ? 'text-message' : 'spoken',
         direction: direction || null,
         status: direction ? 'authored-needs-visual-review' : 'needs-scene-direction',
       });

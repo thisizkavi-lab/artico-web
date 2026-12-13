@@ -26,6 +26,7 @@ import { resolveBackdropTheme, type CharacterPose } from './StageCharacters';
 import type { ActorScreenAnchor3D } from './stage3d/Stage3DWorld';
 import { isArticoIOS } from '../../../iosCourseHost';
 import './phrases-in-action-player.css';
+import { isTextMessageScene } from './stage3d/sceneMedium';
 
 // Keep the dialogue and audio controls usable even if the 3D chunk fails.
 const LazyStage3DWorld = React.lazy(() =>
@@ -134,7 +135,8 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     Record<string, ActorScreenAnchor3D>
   >({});
   const sceneWorldRef = useRef<HTMLDivElement>(null);
-  const use3DStage = mount3DStage && stageReady;
+  const textMessage = isTextMessageScene(block.id);
+  const use3DStage = !textMessage && mount3DStage && stageReady;
 
   // Load only each conversation's opening line with the lesson. As soon as
   // playback starts, its slot can be used to buffer the next speaker.
@@ -147,7 +149,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   useEffect(() => {
     const scene = sceneWorldRef.current;
     // Only the shared renderer should create a WebGL context.
-    if (!scene || typeof window.WebGL2RenderingContext === 'undefined') return;
+    if (textMessage || !scene || typeof window.WebGL2RenderingContext === 'undefined') return;
     if (typeof IntersectionObserver === 'undefined') {
       setMount3DStage(true);
       return;
@@ -176,7 +178,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       observer.disconnect();
       window.clearTimeout(timer);
     };
-  }, [block.id]);
+  }, [block.id, textMessage]);
 
   const playSessionRef = useRef<number>(0);
   const advanceTimerRef = useRef<number | null>(null);
@@ -802,10 +804,10 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       {/* Keep the player's footprint and its audio clock stable while WebGL starts. */}
       <div
         ref={sceneWorldRef}
-        className={`pia-scene-world${use3DStage ? ' is-stage-3d' : ' is-stage-pending'}`}
+        className={`pia-scene-world${textMessage ? ' is-text-message' : use3DStage ? ' is-stage-3d' : ' is-stage-pending'}`}
         data-backdrop-theme={backdropTheme}
       >
-        {mount3DStage && (
+        {!textMessage && mount3DStage && (
           <Suspense fallback={null}>
             <LazyStage3DWorld
               blockId={block.id}
@@ -855,7 +857,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
         {/* A playable transcript is the entire experience on devices without WebGL. */}
         {!use3DStage && (
-          <div className="pia-dialogue">
+          <div className={`pia-dialogue${textMessage ? ' pia-message-thread' : ''}`}>
             {turns.map((turn, index) => {
               const current = turn === activeTurn;
               return (
@@ -864,6 +866,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
                   id={current ? `line-${turn.id}` : undefined}
                   type="button"
                   className="pia-dialogue-turn"
+                  data-side={textMessage ? turn.side : undefined}
                   aria-current={current ? 'true' : undefined}
                   onClick={current ? handleReplayCurrentLine : () => handleStepToTurn(index)}
                 >

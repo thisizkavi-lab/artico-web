@@ -110,6 +110,10 @@ test('every studio actor can speak, listen and sit with independent facial anima
       assert.equal(shoe.parent.name,'Bip01_' + side + '_Foot')
     }
     assert.notEqual(sneakerActor.group.getObjectByName('Wardrobe').geometry, jacketDonor.group.getObjectByName('Wardrobe').geometry)
+    for (const pose of ['standing','seated-table']) {
+      const runner=await createCastActor3D('leo',pose,.4,'leo','sneakers')
+      assert.ok(runner.group.getObjectByName('directed-sneaker-L'))
+    }
     await assert.rejects(() => createCastActor3D('ben', 'standing', .4, 'sara'), /Incompatible wardrobe/)
     assert.equal(loadCount.size, 8)
     assert.ok([...loadCount.values()].every((value) => value === 1))

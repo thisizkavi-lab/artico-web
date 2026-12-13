@@ -693,3 +693,31 @@
   .pia-scene-world.is-stage-3d { grid-template-rows: auto minmax(310px, 1fr); }
   .pia-scene-world.is-stage-3d .pia-stage3d-mount { min-height: 310px; height: 330px; }
 }
+
+/* Written conversations use an actual message thread. Recording playback is
+   narration for the learner, not a depiction of two people speaking aloud. */
+.pia-scene-world.is-text-message {
+  display:block;min-height:0;background:#f1f3f4;
+}
+.pia-message-thread {
+  width:min(620px,100%);padding:22px clamp(14px,4%,32px);
+  display:flex;flex-direction:column;gap:12px;
+}
+.pia-message-thread .pia-dialogue-turn,
+.ip-page .ar-page .pia-message-thread .pia-dialogue-turn {
+  width:fit-content;max-width:85%;min-height:0;
+  grid-template-columns:minmax(0,1fr) 18px;gap:3px 10px;
+  padding:12px 15px;border:1px solid #dce3e6!important;
+  border-radius:14px!important;background:#fff!important;
+  color:#1b2a3d;
+}
+.pia-message-thread .pia-dialogue-turn[data-side=right] {
+  align-self:flex-end;background:#e7efff!important;border-bottom-right-radius:4px!important;
+}
+.pia-message-thread .pia-dialogue-turn[data-side=left] {
+  align-self:flex-start;border-bottom-left-radius:4px!important;
+}
+.pia-message-thread .pia-dialogue-turn[aria-current] {outline:2px solid #90b1e9;outline-offset:1px;}
+.pia-message-thread .pia-dialogue-speaker{grid-row:1;grid-column:1;}
+.pia-message-thread .pia-bubble-lines{grid-row:2;grid-column:1;}
+.pia-message-thread .pia-dialogue-turn > :is(svg,.pia-voice-wave){grid-row:2;grid-column:2;}

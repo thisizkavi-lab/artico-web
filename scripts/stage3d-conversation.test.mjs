@@ -5,11 +5,11 @@ import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { createServer } from 'vite'
 
-const modelIds = ['brunette', 'david', 'avaturn', 'avatarsdk']
+const modelIds = ['cedar', 'indigo', 'ink', 'linen', 'oat', 'rose', 'sage', 'slate']
 
-test('all 4 rigged humanoid GLB assets are bundled locally in public/models/avatars', () => {
-  for (const file of [...modelIds.map(id => `${id}.glb`), 'LICENSE.txt']) {
-    const url = new URL(`../public/models/avatars/${file}`, import.meta.url)
+test('the eight wardrobe variants, poses and model license ship with the site', () => {
+  for (const file of [...modelIds.map(id => `${id}.glb`), 'female.json', 'male.json', 'LICENSE-ROCKETBOX.md']) {
+    const url = new URL(`../public/models/studio/${file}`, import.meta.url)
     assert.ok(existsSync(url), `missing ${file}`)
     assert.ok(statSync(url).size > 100, `${file} must be non-empty`)
   }
@@ -21,7 +21,7 @@ for (const base of ['/', '/artico-web/']) {
     try {
       const { castModelURL } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/castRegistry.ts')
       for (const id of modelIds) {
-        assert.equal(castModelURL(id), `${base}models/avatars/${id}.glb`)
+        assert.equal(castModelURL(id), `${base}models/studio/${id}.glb`)
       }
     } finally {
       await vite.close()
@@ -33,30 +33,23 @@ test('3D situation-adaptive blocking director, personalized props, poses, and Ot
   const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
   try {
     const THREE = await vite.ssrLoadModule('three')
-    const { CAST_SPECS, CANONICAL_STANDING_HEIGHT_M } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/castRegistry.ts')
+    const { CAST_SPECS, motionForPose } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/castRegistry.ts')
     const { resolveBackdropTheme } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/StageCharacters.tsx')
     const { getLiveSpeechSync } = await vite.ssrLoadModule('/src/web/social-fluency/lib/speech.ts')
     const { resolveStageDirectorPlan, populateEnvironment3D } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/environments3d.ts')
-    const { compilePose, POSE_STANDING_RELAXED, POSE_STANDING_CHAT_OPEN, POSE_SEATED_DESK } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/poses.ts')
     const { buildVisemeTimeline, sampleVisemeWeights, OCULUS_VISEME_KEYS } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/lipsyncEn.ts')
     const { PhrasesInActionPlayer } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/PhrasesInActionPlayer.tsx')
     const { OhSceneArt, OhAvatar } = await vite.ssrLoadModule('/src/web/other-half/OhBookVisuals.jsx')
 
-    // 1. All 8 cast keys configured with harmonious heightScale (0.98..1.02 around 1.71m) & clean youthful styling
-    assert.equal(CANONICAL_STANDING_HEIGHT_M, 1.71)
-    const keys = ['alex', 'sam', 'sara', 'ben', 'emma', 'leo', 'maya', 'dan']
-    for (const k of keys) {
-      assert.ok(CAST_SPECS[k], `missing CAST_SPECS.${k}`)
-      assert.ok(
-        CAST_SPECS[k].heightScale >= 0.98 && CAST_SPECS[k].heightScale <= 1.02,
-        `expected balanced heightScale for ${k}, got ${CAST_SPECS[k].heightScale}`
-      )
+    // Every course identity has its own outfit and a consistent adult scale.
+    assert.deepEqual(Object.values(CAST_SPECS).map(spec => spec.model).sort(), modelIds)
+    for (const key of ['alex', 'sam', 'sara', 'ben', 'emma', 'leo', 'maya', 'dan']) {
+      const spec = CAST_SPECS[key]
+      assert.ok(spec.height >= 1.60 && spec.height <= 1.80, key)
     }
+    assert.ok(CAST_SPECS.emma.height < CAST_SPECS.sara.height)
     assert.equal(CAST_SPECS.ben.glasses, true)
     assert.equal(CAST_SPECS.maya.glasses, true)
-    assert.equal(CAST_SPECS.sara.glasses, false)
-    assert.equal(CAST_SPECS.dan.beard, false)
-    assert.equal(CAST_SPECS.leo.beard, false)
 
     // 1b. Venue-first backdrop resolution across edge-case Social Fluency scenes
     assert.equal(
@@ -85,16 +78,11 @@ test('3D situation-adaptive blocking director, personalized props, poses, and Ot
     assert.equal(idleSync.isSpeaking, false)
     assert.equal(idleSync.progress, null)
 
-    // 2. Complementary conversational poses compile cleanly
-    for (const [tmpl, mir] of [
-      [POSE_STANDING_RELAXED, false],
-      [POSE_STANDING_CHAT_OPEN, true],
-      [POSE_SEATED_DESK, false],
-    ]) {
-      const compiled = compilePose(tmpl, mir)
-      assert.ok(compiled.quaternions.RightForeArm)
-      assert.ok(compiled.quaternions.LeftForeArm)
-    }
+    assert.equal(motionForPose('standing'), 'idle_breathe')
+    assert.equal(motionForPose('standing-open'), 'idle_breathe')
+    assert.equal(motionForPose('seated-desk'), 'sit_table_idle')
+    assert.equal(motionForPose('seated-table'), 'sit_table_idle')
+    assert.equal(motionForPose('seated-lounge'), 'sit_chair_idle')
 
     // 3. Situation-adaptive blocking: Elevator -> standing-close + insideElevator props
     const elevatorPlan = resolveStageDirectorPlan(
@@ -297,7 +285,7 @@ test('3D situation-adaptive blocking director, personalized props, poses, and Ot
   }
 })
 
-test('all 145 Social Fluency lessons render a complete first frame, with safe 3D spacing and pooled resources for spoken scenes', async () => {
+test('all 145 Social Fluency lessons open with playable dialogue and no stand-in cast, with safe 3D spacing and pooled resources for spoken scenes', async () => {
   const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
   try {
     const THREE = await vite.ssrLoadModule('three')
@@ -307,6 +295,7 @@ test('all 145 Social Fluency lessons render a complete first frame, with safe 3D
     const { resolveStageDirectorPlan, populateEnvironment3D } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/environments3d.ts')
     const { getPoolStats } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/geoMatPool.ts')
 
+    const { castForScene, CAST_SPECS } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/castRegistry.ts')
     let directedScenes = 0
     const emailThreads = []
     const threeSpeakerScenes = []
@@ -339,7 +328,10 @@ test('all 145 Social Fluency lessons render a complete first frame, with safe 3D
           directedScenes += 1
           assert.ok(CHAPTER_SCENES_01_TO_46[block.id], `missing explicit director blueprint for ${block.id}`)
         }
-        assert.ok(html.includes('pia-backdrop-svg'), `missing immediate backdrop in ${block.id}`)
+        assert.doesNotMatch(html, /pia-backdrop-svg|pia-fullbody-svg|<img\b/, block.id)
+        assert.equal(html.match(/class="pia-dialogue-turn"/g)?.length, block.turns.length, block.id)
+        assert.equal(html.match(/aria-current="true"/g)?.length, 1, block.id)
+        assert.ok(html.includes('ar-play-progress'), block.id)
         assert.ok(html.includes('pia-bubble-lines') && html.includes('pia-floating-stepper'), block.id)
         for (const turn of block.turns) assert.ok(html.includes(`id="line-${turn.id}"`), turn.id)
 
@@ -348,12 +340,14 @@ test('all 145 Social Fluency lessons render a complete first frame, with safe 3D
         for (const t of block.turns || []) {
           const k = `${t.speakerIndex}:${t.who}`
           if (!actorMap.has(k)) {
-            actorMap.set(k, { who: t.who, side: t.side })
+            actorMap.set(k, { who: t.who, side: t.side, avatar: t.avatar, speakerIndex: t.speakerIndex })
           }
         }
         const all = Array.from(actorMap.values())
+        const portraits = castForScene(all).map(key => CAST_SPECS[key].portrait)
+        assert.equal(new Set(portraits).size, all.length, 'duplicate actor in ' + block.id)
         if (all.length === 3) threeSpeakerScenes.push(block.id)
-        assert.equal(html.match(/pia-fullbody-svg/g)?.length, all.length, `missing first-frame speaker in ${block.id}`)
+        for (const actor of all) assert.ok(html.includes(actor.who), `missing speaker in ${block.id}`)
         const left = all.filter((a) => a.side === 'left')
         const right = all.filter((a) => a.side === 'right')
         if (left.length === 0 && right.length >= 2) left.push(right.shift())

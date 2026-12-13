@@ -59,6 +59,7 @@ class Stage3DRenderHub {
     try {
       const renderer = new THREE.WebGLRenderer({
         antialias: true,
+        failIfMajorPerformanceCaveat: true,
         alpha: false,
         powerPreference: 'high-performance',
         stencil: false,
@@ -223,13 +224,13 @@ class Stage3DRenderHub {
       st.lastTickSec = nowSec;
       st.lastRenderMs = nowMs;
       st.dirty = false;
-      // A failed frame should leave this conversation illustrated and the others running.
+      // A failed frame should leave dialogue playable and the others running.
       try {
         this.renderSingleStage(ready.renderer, st, nowMs, dt);
       } catch (error) {
         this.unregister(st.id);
         st.onRenderError();
-        console.warn('Conversation switched to illustration', error);
+        console.warn('Conversation switched to dialogue', error);
       }
     }
 

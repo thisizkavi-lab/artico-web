@@ -22,41 +22,15 @@ import {
   stopSpeech,
 } from '../../lib/speech';
 import { PlayOrSpeakerSvg, renderRichInline } from './StudyBlocks';
-import {
-  resolveBackdropTheme,
-  StageBackdropSvg,
-  StageCharacterSvg,
-  type CharacterPose,
-} from './StageCharacters';
+import { resolveBackdropTheme, type CharacterPose } from './StageCharacters';
 import type { ActorScreenAnchor3D } from './stage3d/Stage3DWorld';
 import { isArticoIOS } from '../../../iosCourseHost';
 import './phrases-in-action-player.css';
 
-// Keep the illustrated player fully interactive even if the optional chunk fails.
+// Keep the dialogue and audio controls usable even if the 3D chunk fails.
 const LazyStage3DWorld = React.lazy(() =>
   import('./stage3d/Stage3DWorld').catch(() => ({ default: () => null }))
 );
-const SceneBackdrop = React.memo(StageBackdropSvg);
-const SceneCharacter = React.memo(StageCharacterSvg);
-
-let cachedClientWebGL: boolean | null = null;
-
-function detectClientWebGL(): boolean {
-  if (cachedClientWebGL !== null) return cachedClientWebGL;
-  if (typeof window === 'undefined' || typeof document === 'undefined') {
-    return false;
-  }
-  try {
-    const canvas = document.createElement('canvas');
-    const gl = canvas.getContext('webgl2', { failIfMajorPerformanceCaveat: true });
-    cachedClientWebGL = Boolean(gl);
-    gl?.getExtension('WEBGL_lose_context')?.loseContext();
-    return cachedClientWebGL;
-  } catch {
-    cachedClientWebGL = false;
-    return false;
-  }
-}
 
 export interface PhrasesInActionPlayerProps {
   block: ConversationCardBlock;
@@ -172,38 +146,35 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
   useEffect(() => {
     const scene = sceneWorldRef.current;
-    if (!scene || typeof IntersectionObserver === 'undefined') {
-      setMount3DStage(detectClientWebGL());
+    // Only the shared renderer should create a WebGL context.
+    if (!scene || typeof window.WebGL2RenderingContext === 'undefined') return;
+    if (typeof IntersectionObserver === 'undefined') {
+      setMount3DStage(true);
       return;
     }
 
-    const viewport = scene.closest('main');
-    const scrollTarget = viewport ?? window;
-    let nearViewport = false;
+    // Prepare the 3D scene as it approaches, even during continuous scrolling.
+    // Only a pending audio start takes priority. Play never switches renderers.
     let timer: number | undefined;
     const prepareStage = () => {
-      window.clearTimeout(timer);
-      if (!nearViewport) return;
-      timer = window.setTimeout(() => {
-        if (isRecordedSpeechStarting()) {
-          prepareStage();
-          return;
-        }
-        observer.disconnect();
-        scrollTarget.removeEventListener('scroll', prepareStage);
-        setMount3DStage(isArticoIOS || detectClientWebGL());
-      }, 120);
+      if (isRecordedSpeechStarting()) {
+        timer = window.setTimeout(prepareStage, 80);
+        return;
+      }
+      setMount3DStage(true);
     };
     const observer = new IntersectionObserver(([entry]) => {
-      nearViewport = entry.isIntersecting;
+      if (!entry?.isIntersecting) return;
+      observer.disconnect();
       prepareStage();
-    }, { root: viewport, rootMargin: isArticoIOS ? '240px 0px' : '560px 0px' });
+    }, {
+      root: scene.closest('main'),
+      rootMargin: isArticoIOS ? '480px 0px' : '900px 0px',
+    });
     observer.observe(scene);
-    scrollTarget.addEventListener('scroll', prepareStage, { passive: true });
     return () => {
       observer.disconnect();
       window.clearTimeout(timer);
-      scrollTarget.removeEventListener('scroll', prepareStage);
     };
   }, [block.id]);
 
@@ -655,12 +626,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   );
 
   const bubbleStyle = useMemo(() => {
-    // Keep the bubble above the characters even on a slow connection.
-    if (!use3DStage) {
-      const side = isBubblePointingRight ? rightActors : leftActors;
-      const offset = side.length > 1 ? (side[0] === activeStageActor ? 18 : 42) : 25;
-      return { '--pia-bubble-x': `${isBubblePointingRight ? 100 - offset : offset}%` } as React.CSSProperties;
-    }
+    if (!use3DStage) return undefined;
     const anchor = activeStageActor
       ? actorAnchors[activeStageActor.key]
       : undefined;
@@ -675,13 +641,13 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
     // Sub-pixel invariant tail formula: left = headX%, translateX(-bias%), tail left = bias%
     const clampedX = Math.max(18, Math.min(82, rawHeadX));
-    const bottomPct = Math.max(61, Math.min(77, 100 - effectiveHeadTopY + 1.8));
+    const bottomPct = Math.max(61, Math.min(79, 100 - effectiveHeadTopY + 3.5));
 
     return {
       '--pia-bubble-x': `${clampedX}%`,
       '--pia-bubble-bottom': `${bottomPct}%`,
     } as React.CSSProperties;
-  }, [use3DStage, activeStageActor, actorAnchors, isBubblePointingRight, leftActors, rightActors]);
+  }, [use3DStage, activeStageActor, actorAnchors, isBubblePointingRight]);
 
   // Sentence-level active spoken focus when a turn spans multiple sentences
   const bubbleSentences = useMemo(
@@ -833,15 +799,12 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
         </div>
       </div>
 
-      {/* Single Immersive Environment Stage (3D WebGL Cast + Graceful 2D Fallback) */}
+      {/* Keep the player's footprint and its audio clock stable while WebGL starts. */}
       <div
         ref={sceneWorldRef}
-        className={`pia-scene-world${use3DStage ? ' is-stage-3d' : ' is-stage-pending'}${
-          rightActors.length >= 2 ? ' has-two-right' : ''
-        }${leftActors.length >= 2 ? ' has-two-left' : ''}`}
+        className={`pia-scene-world${use3DStage ? ' is-stage-3d' : ' is-stage-pending'}`}
         data-backdrop-theme={backdropTheme}
       >
-        <SceneBackdrop theme={backdropTheme} />
         {mount3DStage && (
           <Suspense fallback={null}>
             <LazyStage3DWorld
@@ -861,98 +824,67 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
           </Suspense>
         )}
 
-        {/* Left Character(s) Hit-Target & Name Label */}
-        <div className="pia-actors-side is-left-side">
-          {leftActors.map((actor) => {
-            const isCurrent = activeTurn?.who === actor.who;
-            const anchor = use3DStage ? actorAnchors[actor.key] : undefined;
-            const actorStyle =
-              use3DStage && anchor
-                ? ({
-                    '--pia-actor-x': `${Math.min(37, Math.max(15, anchor.footXPct - 1.8))}%`,
-                  } as React.CSSProperties)
-                : undefined;
-            return (
-              <button
-                key={actor.key}
-                type="button"
-                className={`pia-standing-actor${
-                  isCurrent ? ' is-active-speaker' : ''
-                }${isCurrent && isSpeechActive ? ' is-speaking-live' : ''}${
-                  anchor ? ' is-projected-3d' : ''
-                }`}
-                style={actorStyle}
-                onClick={() => handleClickActor(actor.who)}
-                title={actor.who}
-              >
-                {!use3DStage && (
-                  <SceneCharacter
-                    avatar={actor.avatar}
-                    who={actor.who}
-                    speakerIndex={actor.speakerIndex}
-                    side="left"
-                    pose={getActorPose(actor)}
-                    isAudioPlaying={isCurrent && isSpeechActive}
-                  />
-                )}
-                <span className="pia-standing-label" lang="en">
-                  {isCurrent && isSpeechActive && (
-                    <span className="pia-live-dot" aria-hidden="true" />
-                  )}
-                  {actor.who}
-                </span>
-              </button>
-            );
-          })}
-        </div>
+        {use3DStage && [leftActors, rightActors].map((actors, side) => (
+          <div className={`pia-actors-side is-${side ? 'right' : 'left'}-side`} key={side}>
+            {actors.map((actor) => {
+              const isCurrent = activeTurn?.who === actor.who;
+              const anchor = actorAnchors[actor.key];
+              const x = anchor && (side
+                ? Math.max(63, Math.min(85, anchor.footXPct + 1.8))
+                : Math.min(37, Math.max(15, anchor.footXPct - 1.8)));
+              return (
+                <button
+                  key={actor.key}
+                  type="button"
+                  className={`pia-standing-actor${isCurrent ? ' is-active-speaker' : ''}`}
+                  style={x !== undefined ? { '--pia-actor-x': `${x}%` } as React.CSSProperties : undefined}
+                  onClick={() => handleClickActor(actor.who)}
+                  title={actor.who}
+                >
+                  <span className="pia-standing-label" lang="en">
+                    {isCurrent && isSpeechActive && (
+                      <span className="pia-live-dot" aria-hidden="true" />
+                    )}
+                    {actor.who}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        ))}
 
-        {/* Right Character(s) Hit-Target & Name Label */}
-        <div className="pia-actors-side is-right-side">
-          {rightActors.map((actor) => {
-            const isCurrent = activeTurn?.who === actor.who;
-            const anchor = use3DStage ? actorAnchors[actor.key] : undefined;
-            const actorStyle =
-              use3DStage && anchor
-                ? ({
-                    '--pia-actor-x': `${Math.max(63, Math.min(85, anchor.footXPct + 1.8))}%`,
-                  } as React.CSSProperties)
-                : undefined;
-            return (
-              <button
-                key={actor.key}
-                type="button"
-                className={`pia-standing-actor${
-                  isCurrent ? ' is-active-speaker' : ''
-                }${isCurrent && isSpeechActive ? ' is-speaking-live' : ''}${
-                  anchor ? ' is-projected-3d' : ''
-                }`}
-                style={actorStyle}
-                onClick={() => handleClickActor(actor.who)}
-                title={actor.who}
-              >
-                {!use3DStage && (
-                  <SceneCharacter
-                    avatar={actor.avatar}
-                    who={actor.who}
-                    speakerIndex={actor.speakerIndex}
-                    side="right"
-                    pose={getActorPose(actor)}
-                    isAudioPlaying={isCurrent && isSpeechActive}
-                  />
-                )}
-                <span className="pia-standing-label" lang="en">
-                  {isCurrent && isSpeechActive && (
-                    <span className="pia-live-dot" aria-hidden="true" />
-                  )}
-                  {actor.who}
-                </span>
-              </button>
-            );
-          })}
-        </div>
+        {/* A playable transcript is the entire experience on devices without WebGL. */}
+        {!use3DStage && (
+          <div className="pia-dialogue">
+            {turns.map((turn, index) => {
+              const current = turn === activeTurn;
+              return (
+                <button
+                  key={turn.id}
+                  id={current ? `line-${turn.id}` : undefined}
+                  type="button"
+                  className="pia-dialogue-turn"
+                  aria-current={current ? 'true' : undefined}
+                  onClick={current ? handleReplayCurrentLine : () => handleStepToTurn(index)}
+                >
+                  <span className="pia-dialogue-speaker" lang="en">{turn.who}</span>
+                  <span className="pia-bubble-lines">
+                    <span lang="en">{current ? renderSubtleHighlights(turn.en, turn.highlights) : turn.en}</span>
+                    {current && activeTurnMeaning && (
+                      <span className="pia-bubble-translation" lang={lang}>{activeTurnMeaning}</span>
+                    )}
+                  </span>
+                  {current && isSpeechActive ? (
+                    <span className="pia-voice-wave" aria-hidden="true"><i /><i /><i /></span>
+                  ) : <PlayOrSpeakerSvg />}
+                </button>
+              );
+            })}
+          </div>
+        )}
 
         {/* 3D-Head-Anchored Speech Bubble with Live Voice Sync */}
-        {activeTurn && (
+        {use3DStage && activeTurn && (
           <div className="pia-stage-bubble-zone" style={bubbleStyle}>
             <button
               key={activeTurn.id || currentTurnIdx}

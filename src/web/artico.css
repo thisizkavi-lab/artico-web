@@ -186,9 +186,13 @@ body {
   white-space: nowrap;
 }
 .aw-viewport {
+  /* Keep absolute lesson content (including IPA live announcements) inside
+     the lesson scroller so it cannot extend the outer document. */
+  position: relative;
   flex: 1;
   min-height: 0;
   overflow-y: auto;
+  overscroll-behavior-y: none;
   scrollbar-width: thin;
   scrollbar-color: var(--line) transparent;
 }

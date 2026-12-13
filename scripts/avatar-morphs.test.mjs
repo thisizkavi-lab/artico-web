@@ -1,78 +1,100 @@
 import assert from 'node:assert/strict'
-import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
-import { tmpdir } from 'node:os'
-import { join } from 'node:path'
+import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import { fileURLToPath } from 'node:url'
 import { Texture } from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
-import { build } from 'vite'
+import { createServer } from 'vite'
 
-const stage = readFileSync(new URL('../src/web/social-fluency/components/study/stage3d/Stage3DWorld.tsx', import.meta.url), 'utf8')
-const used = new Set(Array.from(stage.matchAll(/setMorphByName\(morphMeshes, '([^']+)'/g), match => match[1]))
+const directory = new URL('../public/models/studio/', import.meta.url)
 
-async function parse(bytes) {
-  assert.equal(bytes.readUInt32LE(8), bytes.length)
-  // Node has no browser image decoder. Compare the embedded image bytes separately.
-  const loader = new GLTFLoader().register(() => ({
-    name: 'test-textures',
-    loadTexture: async () => new Texture(),
-  }))
-  const { scene, parser } = await loader.parseAsync(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.length), '')
-  const { nodes, materials, textures, images } = parser.json
-  const imageBytes = await Promise.all(images.map(image => parser.getDependency('bufferView', image.bufferView)))
-  const meshes = []
-  scene.traverse(node => { if (node.isMesh) meshes.push(node) })
-  return { meshes, unchanged: { nodes, materials, textures, imageBytes } }
-}
-
-test('Vite prunes only unused morphs from the four known avatar copies and Three loads the result', async t => {
-  const root = mkdtempSync(join(tmpdir(), 'artico-avatars-'))
-  t.after(() => rmSync(root, { recursive: true, force: true }))
-  const input = join(root, 'public/models/avatars')
-  const output = join(root, 'dist/models/avatars')
-  const fixtures = new URL('../public/models/avatars/', import.meta.url)
-  cpSync(fixtures, input, { recursive: true })
-  writeFileSync(join(root, 'index.html'), '<title>Avatar test</title>')
-  const run = () => build({ root, configFile: fileURLToPath(new URL('../vite.config.js', import.meta.url)), logLevel: 'error' })
-  await run()
-
-  let saved = 0
-  for (const file of ['avatarsdk.glb', 'avaturn.glb', 'brunette.glb', 'david.glb']) {
-    const original = readFileSync(new URL(file, fixtures))
-    const built = readFileSync(join(output, file))
-    assert.ok(original.equals(readFileSync(join(input, file))), `${file} source changed`)
-    assert.ok(built.length < original.length, `${file} was not optimized`)
-    saved += original.length - built.length
-    const before = await parse(original)
-    const after = await parse(built)
-    assert.deepEqual(after.unchanged, before.unchanged)
-    assert.equal(after.meshes.length, before.meshes.length)
-    for (const [index, mesh] of before.meshes.entries()) {
-      const copy = after.meshes[index]
-      assert.equal(copy.name, mesh.name)
-      assert.deepEqual(copy.skeleton?.boneInverses, mesh.skeleton?.boneInverses)
-      assert.deepEqual(copy.geometry.index?.array, mesh.geometry.index?.array)
-      for (const [key, attribute] of Object.entries(mesh.geometry.attributes)) {
-        assert.deepEqual(copy.geometry.attributes[key].array, attribute.array)
+test('every studio actor can speak, listen and sit with independent facial animation', async (t) => {
+  const vite = await createServer({ server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
+  const previousSelf = globalThis.self
+  globalThis.self = globalThis
+  try {
+    // Exercise the real decoder and mixer. Replace only network I/O and the
+    // browser-only WebP decoder. Each GLB still needs its embedded image data.
+    const loadCount = new Map()
+    t.mock.method(GLTFLoader.prototype, 'loadAsync', async function (path) {
+      loadCount.set(path, (loadCount.get(path) ?? 0) + 1)
+      const bytes = readFileSync(new URL(path.split('/').pop(), directory))
+      const loader = new GLTFLoader().setMeshoptDecoder(this.meshoptDecoder)
+      loader.register(() => ({
+        name: 'EXT_texture_webp',
+        loadTexture: async () => new Texture(),
+      }))
+      const gltf = await loader.parseAsync(
+        bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength),
+        ''
+      )
+      for (const image of gltf.parser.json.images) {
+        assert.equal(image.mimeType, 'image/webp')
+        assert.ok((await gltf.parser.getDependency('bufferView', image.bufferView)).byteLength > 0)
       }
-      for (const [name, i] of Object.entries(mesh.morphTargetDictionary ?? {})) {
-        const j = copy.morphTargetDictionary?.[name]
-        const needed = used.has(name) || name.startsWith('viseme_') || mesh.morphTargetInfluences[i] !== 0
-        assert.equal(j !== undefined, needed, `${file} ${mesh.name} ${name}`)
-        if (!needed) continue
-        assert.equal(copy.morphTargetInfluences[j], mesh.morphTargetInfluences[i])
-        for (const [key, targets] of Object.entries(mesh.geometry.morphAttributes)) {
-          assert.deepEqual(copy.geometry.morphAttributes[key][j].array, targets[i].array)
-        }
+      return gltf
+    })
+    t.mock.method(
+      globalThis,
+      'fetch',
+      async (url) => new Response(readFileSync(new URL(url.split('/').pop(), directory)))
+    )
+    const { CAST_SPECS, createCastActor3D } = await vite.ssrLoadModule(
+      '/src/web/social-fluency/components/study/stage3d/castRegistry.ts'
+    )
+    for (const [key, profile] of Object.entries(CAST_SPECS)) {
+      const standing = await createCastActor3D(key, 'standing', 0.4)
+      assert.ok(Math.abs(standing.crownWorldY - profile.height) < 0.03, key)
+      const face = standing.morphMeshes.find((mesh) => mesh.morphTargetDictionary.viseme_aa !== undefined)
+      assert.ok(face, key)
+      assert.ok(face.material.name.startsWith(profile.portrait + '_'), key)
+      const shapes = face.morphTargetDictionary
+      for (const name of [
+        'sil',
+        'PP',
+        'FF',
+        'TH',
+        'DD',
+        'kk',
+        'CH',
+        'SS',
+        'nn',
+        'RR',
+        'aa',
+        'E',
+        'I',
+        'O',
+        'U',
+      ]) {
+        assert.ok(shapes['viseme_' + name] >= 0, key + ' ' + name)
+      }
+      for (const name of [
+        'eyeBlinkLeft',
+        'eyeBlinkRight',
+        'jawOpen',
+        'browInnerUp',
+        'mouthSmileLeft',
+        'mouthSmileRight',
+      ]) {
+        assert.ok(shapes[name] >= 0, key + ' ' + name)
+      }
+      face.morphTargetInfluences[shapes.viseme_aa] = 0.75
+      for (const pose of ['seated-table', 'seated-lounge']) {
+        const partner = await createCastActor3D(key, pose, 1)
+        assert.ok(partner.crownWorldY < standing.crownWorldY - 0.2, key)
+        for (const mesh of partner.morphMeshes)
+          assert.ok(mesh.morphTargetInfluences.every((value) => value === 0))
+        const wrist = partner.group.getObjectByName('Bip01_L_Forearm')
+        const initial = wrist.quaternion.clone()
+        for (let i = 0; i < 90; i++) partner.animate(1 / 30, 1, 0.1, 0.03, 0)
+        assert.ok(wrist.quaternion.angleTo(initial) > 0.001)
+        assert.ok(Math.abs(partner.head.quaternion.length() - 1) < 0.001)
       }
     }
+    assert.equal(loadCount.size, 8)
+    assert.ok([...loadCount.values()].every((value) => value === 1))
+  } finally {
+    if (previousSelf === undefined) delete globalThis.self
+    else globalThis.self = previousSelf
+    await vite.close()
   }
-  assert.ok(saved > 7_000_000, `expected >7 MB saved, got ${saved} bytes`)
-  t.diagnostic(`Saved ${saved} bytes across four avatars`)
-
-  const replacement = Buffer.from('unrecognized replacement')
-  writeFileSync(join(input, 'david.glb'), replacement)
-  await run()
-  assert.deepEqual(readFileSync(join(output, 'david.glb')), replacement)
 })

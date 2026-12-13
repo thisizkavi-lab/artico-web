@@ -37,6 +37,14 @@ test('the public URL always opens Landing before Home, without breaking direct l
   assert.match(app, /window\.history\.replaceState\(/)
 })
 
+test('the lesson viewport contains positioned descendants and stops scrolling at its edges', () => {
+  const css = readFileSync(new URL('./artico.css', import.meta.url), 'utf8')
+  const viewport = css.match(/\.aw-viewport\s*\{([^}]+)\}/)?.[1]
+  assert.match(viewport, /position:\s*relative;/)
+  assert.match(viewport, /overflow-y:\s*auto;/)
+  assert.match(viewport, /overscroll-behavior-y:\s*none;/)
+})
+
 test('landing uses a full-height illustrated hero with a working blue entry and preserved philosophy', () => {
   const landing = readFileSync(new URL('./Landing.jsx', import.meta.url), 'utf8')
   const css = readFileSync(new URL('./landing.css', import.meta.url), 'utf8')

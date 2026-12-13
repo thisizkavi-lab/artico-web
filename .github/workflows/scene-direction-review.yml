@@ -1,0 +1,39 @@
+name: Verify scene direction pilot
+on:
+  push:
+    branches: [scene-direction-v1]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.9.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lessons
+      - name: Validate curriculum coverage, actor binding and directed scenes
+        run: |
+          node scripts/audit-scene-direction.mjs
+          node --test scripts/avatar-morphs.test.mjs scripts/stage3d-conversation.test.mjs
+      - name: Install Chromium
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Render directed scenes in a browser
+        run: |
+          pnpm exec vite --host 127.0.0.1 > /tmp/artico-vite.log 2>&1 &
+          python scripts/review-scene-direction.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scene-direction-review
+          path: reports/scene-direction/

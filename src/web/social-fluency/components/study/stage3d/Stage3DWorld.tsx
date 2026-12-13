@@ -14,6 +14,7 @@ import {
   type ActorSlot3D,
 } from './environments3d';
 import { stage3DRenderHub } from './renderHub';
+import { SCENE_DIRECTIONS, sceneActorCue, sceneWardrobe } from './sceneDirection';
 import {
   buildVisemeTimeline,
   OCULUS_VISEME_KEYS,
@@ -409,7 +410,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         specsToLoad.map(async ({ desc, slot, idx }, index) => {
           const phaseOffset = idx * 1.73 + 0.4;
           const instance = await createCastActor3D(
-            roles[index]!, slot.poseKind, phaseOffset
+            roles[index]!, slot.poseKind, phaseOffset, sceneWardrobe(blockId, desc.who)
           );
           instance.group.position.set(slot.x, 0, slot.z);
           instance.group.rotation.y = slot.rotY;
@@ -594,6 +595,10 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
           headRoll = -inwardSign * 0.018;
         }
 
+        const cue = sceneActorCue(blockId, st.activeTurnKey, actor.who);
+        // Apply authored object-directed gaze even on manually selected, paused lines.
+        if (cue?.pitch !== undefined) targetPitch = cue.pitch;
+        if (cue?.roll !== undefined) headRoll = cue.roll;
         actor.headYawOffset += (targetYaw - actor.headYawOffset) * dampSlow;
         actor.headPitchOffset +=
           (targetPitch - actor.headPitchOffset) * dampMed;
@@ -610,7 +615,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
           setMorphByName(morphMeshes, 'eyeLookInRight', lookHoriz);
         }
 
-        const targetGesture = isSpeakingNow ? 1 : isThinkingNow ? 0.15 : 0;
+        const targetGesture = isSpeakingNow ? (cue?.gesture ?? 1) : isThinkingNow ? 0.15 : 0;
         actor.gestureWeight += (targetGesture - actor.gestureWeight) * dampMed;
         actor.instance.animate(
           dt, actor.gestureWeight, actor.headYawOffset, actor.headPitchOffset, headRoll
@@ -636,22 +641,22 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         const cleanJaw = actor.currentJaw < 0.002 ? 0 : actor.currentJaw;
         setMorphByName(morphMeshes, 'jawOpen', cleanJaw * 0.6);
 
-        const targetSmile = isSpeakingNow
+        const targetSmile = cue?.smile ?? (isSpeakingNow
           ? 0.14
           : isListeningToSpeech
             ? 0.19
-            : 0.15;
+            : 0.15);
         actor.currentSmile += (targetSmile - actor.currentSmile) * dampSlow;
         setMorphByName(morphMeshes, 'mouthSmileLeft', actor.currentSmile);
         setMorphByName(morphMeshes, 'mouthSmileRight', actor.currentSmile);
 
-        const targetBrow = isSpeakingNow
+        const targetBrow = cue?.brow ?? (isSpeakingNow
           ? 0.1 + cleanJaw * 0.24
           : isThinkingNow
             ? 0.22
             : isListeningToSpeech
               ? 0.08
-              : 0.04;
+              : 0.04);
         actor.currentBrowUp += (targetBrow - actor.currentBrowUp) * dampMed;
         setMorphByName(morphMeshes, 'browInnerUp', actor.currentBrowUp);
 
@@ -718,6 +723,9 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       className={`pia-stage3d-mount${isReady ? ' is-ready' : ''}`}
       data-blocking={plan.blocking}
       data-env-theme={plan.envTheme}
+      data-directed={blockId && SCENE_DIRECTIONS[blockId] ? 'true' : undefined}
+      data-directed-turn={blockId && SCENE_DIRECTIONS[blockId] ? activeTurnKey : undefined}
+      data-wardrobe={blockId && SCENE_DIRECTIONS[blockId]?.wardrobe ? JSON.stringify(SCENE_DIRECTIONS[blockId].wardrobe) : undefined}
       aria-hidden="true"
     />
   );

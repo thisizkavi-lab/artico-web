@@ -100,6 +100,7 @@ export interface StoryProps3D {
   apartmentDoorway: boolean;
   espressoBar: boolean;
   bakeryCounter: boolean;
+  icedLatte: boolean;
   waterStation: boolean;
   runTrack: boolean;
   shoppingCart: boolean;
@@ -159,6 +160,7 @@ function makeEmptyStoryProps(): StoryProps3D {
     apartmentDoorway: false,
     espressoBar: false,
     bakeryCounter: false,
+    icedLatte: false,
     waterStation: false,
     runTrack: false,
     shoppingCart: false,
@@ -869,7 +871,8 @@ function buildModernOfficeDesk(
   seatX: number,
   seatZ: number,
   side: 'left' | 'right' = 'left',
-  showTissues = false
+  showTissues = false,
+  showIcedLatte = false
 ): THREE.Group {
   const dir = side === 'left' ? 1 : -1;
   const g = new THREE.Group();
@@ -901,6 +904,17 @@ function buildModernOfficeDesk(
 
   if (showTissues) {
     g.add(buildTissueBoxProp(0.2 * dir, 0.726, 0.07));
+  } else if (showIcedLatte) {
+    const x = 0.24 * dir, z = 0.13;
+    const latte = getPooledStdMat('#d4ae86', 0.5, 0.02);
+    const lid = getPooledStdMat('#eef5fa', 0.16, 0.12, '#eef5fa', 0.05, 0.42);
+    addPooledCyl(g, 0.052, 0.039, 0.135, 14, latte, x, 0.798, z);
+    addPooledCyl(g, 0.056, 0.056, 0.012, 14, lid, x, 0.872, z);
+    for (const [dx, dz] of [[-.014, .012], [.014, -.012]] as const) {
+      const ice = addPooledBox(g, .023, .024, .023, lid, x + dx, .866, z + dz);
+      ice.rotation.y = dx * 18;
+    }
+    addPooledCyl(g, 0.006, 0.006, 0.075, 8, getPooledStdMat('#558158', 0.62, 0.02), x + .012, .913, z);
   } else {
     addPooledCyl(g, 0.038, 0.029, 0.105, 14, cupMat, 0.2 * dir, 0.778, 0.08);
     addPooledCyl(g, 0.034, 0.027, 0.075, 14, coffeeMat, 0.2 * dir, 0.768, 0.08, false);
@@ -1516,6 +1530,30 @@ export function populateEnvironment3D(
       addPooledCyl(envGroup, 0.032, 0.026, 0.055, 14, getPooledStdMat('#faf7f2', 0.3, 0.02), barX - 0.34, 1.285, barZ - 0.02);
       addPooledCyl(envGroup, 0.032, 0.026, 0.055, 14, getPooledStdMat('#faf7f2', 0.3, 0.02), barX - 0.14, 1.285, barZ - 0.02);
 
+      // Dedicated bakery display: visible loaves and scored baguettes, not a generic espresso machine.
+      if (storyProps.bakeryCounter) {
+        const display = new THREE.Group();
+        display.name = 'bakery-bread-display';
+        display.position.set(1.12, 0, -1.15);
+        const breadMat = getPooledStdMat('#d69649', 0.55, 0.02);
+        const scoreMat = getPooledStdMat('#efe7db', 0.4, 0.04);
+        for (const y of [1.05, 1.40]) {
+          addPooledBox(display, .64, .035, .28, woodBarMat, 0, y, 0);
+          for (let i = 0; i < 3; i++) {
+            const x = -.20 + i * .20;
+            const loaf = addPooledSphere(display, .09, 10, 8, breadMat, x, y + .064, 0);
+            loaf.scale.set(.088, .061, .105);
+            for (const offset of [-.025, .025]) {
+              const cut = addPooledBox(display, .048, .007, .012, scoreMat, x, y + .122, offset);
+              cut.rotation.y = -.32;
+            }
+          }
+        }
+        for (const x of [-.31, .31]) {
+          addPooledBox(display, .032, .76, .28, woodBarMat, x, 1.10, 0);
+        }
+        envGroup.add(display);
+      }
       // Pastry plate & dome
       addPooledCyl(envGroup, 0.14, 0.13, 0.018, 14, getPooledStdMat('#faf6ef', 0.35, 0.02), barX + 0.34, 0.956, barZ + 0.04);
       const pastry = addPooledSphere(envGroup, 0.065, 10, 8, getPooledStdMat('#d69649', 0.55, 0.02), barX + 0.34, 0.99, barZ + 0.04);
@@ -2089,7 +2127,7 @@ export function populateEnvironment3D(
     const seatedSlot =
       plan.deskOwnerSide === 'right' ? plan.rightSlots[0]! : plan.leftSlots[0]!;
     envGroup.add(buildCafeChair(seatedSlot.x, seatedSlot.z, seatedSlot.rotY, '#434d59', '#5c6c7d'));
-    envGroup.add(buildModernOfficeDesk(seatedSlot.x, seatedSlot.z, plan.deskOwnerSide, storyProps.tissueBox));
+    envGroup.add(buildModernOfficeDesk(seatedSlot.x, seatedSlot.z, plan.deskOwnerSide, storyProps.tissueBox, storyProps.icedLatte));
   } else if (plan.blocking === 'table-dropby') {
     const seatedSlot =
       plan.deskOwnerSide === 'right' ? plan.rightSlots[0]! : plan.leftSlots[0]!;

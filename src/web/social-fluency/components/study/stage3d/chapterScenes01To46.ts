@@ -163,6 +163,7 @@ export const CHAPTER_SCENES_01_TO_46: Record<string, SceneDirectorBlueprint> = {
     envTheme: 'office-meeting',
     blocking: 'desk-dropby',
     primarySide: 'right',
+    props: { icedLatte: true },
   },
   // Jake (left) & Rohan (right) standing in a warm neighborhood bakery line trading compliments
   'l8-conv-2': {

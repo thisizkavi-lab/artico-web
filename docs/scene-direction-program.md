@@ -1,0 +1,19 @@
+# Artico scene direction program
+
+Artico is the source of truth for Sou. Spoken scenes: 289 across 145 lessons; lesson 74 also has a written email thread. 92 spoken scenes already have environment/blocking blueprints. That is not visual certification.
+
+## First batch
+
+Chapters 1–10 (20 spoken scenes) have explicit narrative facts, per-turn acting cues, and unresolved visual requirements in `sceneDirection.ts`. Every scene has a stable conversation ID and each cue has a stable turn and actor ID. The browser consumes those cues for gaze/head angle, expression and speaking gesture weight.
+
+Chapter 8 demonstrates the new actor/wardrobe separation. Jake and Rohan retain their original portraits, voices and face rigs; the bakery scene transfers the jacket wardrobe to Rohan and sweater wardrobe to Jake. A bakery bread display and iced latte prop now have actual scene geometry. A dedicated sneaker asset, pointing, handing the latte over, queue extras, and visual continuity still require review; do not mark this scene complete merely because the renderer starts.
+
+## Review gate for each scene
+
+1. Read the actual setting and all dialogue turns, including preceding/following scene continuity.
+2. Record narrative facts: location, time, actor identity and outfit, posture, relevant objects and recipient, action sequence, gaze and framing.
+3. Implement real assets and motions; do not replace unmet requirements with invented narrative facts or a generic keyword match.
+4. Render each turn in the browser; inspect wardrobe, prop ownership, visibility, scale, collisions, motion and audio synchronization. Check mobile framing and all supported languages.
+5. Record independently reviewed evidence, list remaining issues, and only then approve.
+
+Run `node scripts/audit-scene-direction.mjs` to generate a complete inventory with source dialogue, blueprint, direction and explicit review status. Missing direction and pending work remain visible. The first batch is authored, not yet visually approved. The rest of the curriculum is not yet curated at this level.

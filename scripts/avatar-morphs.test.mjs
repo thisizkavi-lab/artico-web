@@ -90,6 +90,20 @@ test('every studio actor can speak, listen and sit with independent facial anima
         assert.ok(Math.abs(partner.head.quaternion.length() - 1) < 0.001)
       }
     }
+    // A scene may change the outfit without changing a character's portrait or animation rig.
+    const original = await createCastActor3D('ben', 'standing', .4)
+    const clothed = await createCastActor3D('ben', 'standing', .4, 'sam')
+    const jacketDonor = await createCastActor3D('sam', 'standing', .4)
+    assert.equal(clothed.wardrobeKey, 'sam')
+    assert.equal(clothed.key, 'ben')
+    const body = clothed.group.getObjectByName('Wardrobe')
+    assert.equal(body.geometry, jacketDonor.group.getObjectByName('Wardrobe').geometry)
+    assert.notEqual(body.geometry, original.group.getObjectByName('Wardrobe').geometry)
+    assert.ok(clothed.morphMeshes.some(mesh => mesh.material.name.startsWith(CAST_SPECS.ben.portrait + '_')))
+    for (const bone of body.skeleton.bones) assert.equal(clothed.group.getObjectByName(bone.name), bone)
+    for (let i=0; i<30; i++) clothed.animate(1/30, .7, .15, .42, 0)
+    assert.ok(Number.isFinite(clothed.crownWorldY) && clothed.crownWorldY > 1.4 && clothed.crownWorldY < 2.1)
+    await assert.rejects(() => createCastActor3D('ben', 'standing', .4, 'sara'), /Incompatible wardrobe/)
     assert.equal(loadCount.size, 8)
     assert.ok([...loadCount.values()].every((value) => value === 1))
   } finally {

@@ -159,10 +159,36 @@ export function motionForPose(pose: ActorPoseKind3D): Motion {
 export type InstantiatedActor3D = Awaited<ReturnType<typeof createCastActor3D>>;
 
 export async function createCastActor3D(
-  key: AvatarKey, pose: ActorPoseKind3D, phase: number
+  key: AvatarKey, pose: ActorPoseKind3D, phase: number, wardrobeKey: AvatarKey = key
 ) {
   const { source, clips, scale } = await template(key);
   const rig = clone(source);
+  if (wardrobeKey !== key) {
+    // The eight committed GLBs use identical bone names within each sex-specific rig.
+    // Transfer only the skinned outfit, preserving the original portrait, voice,
+    // facial morphs and glasses. Keep the donor's inverse bind matrices.
+    if (CAST_SPECS[wardrobeKey].rig !== CAST_SPECS[key].rig) {
+      throw new Error('Incompatible wardrobe: ' + key + ' / ' + wardrobeKey);
+    }
+    const donor = (await template(wardrobeKey)).source;
+    const oldBody = rig.getObjectByName('Wardrobe') as THREE.SkinnedMesh | undefined;
+    const donorBody = donor.getObjectByName('Wardrobe') as THREE.SkinnedMesh | undefined;
+    if (!oldBody?.isSkinnedMesh || !oldBody.parent || !donorBody?.isSkinnedMesh) {
+      throw new Error('Missing skinned wardrobe for ' + key);
+    }
+    const bones = donorBody.skeleton.bones.map(bone => {
+      const mapped = rig.getObjectByName(bone.name) as THREE.Bone | undefined;
+      if (!mapped?.isBone) throw new Error('Missing wardrobe bone: ' + bone.name);
+      return mapped;
+    });
+    const replacement = donorBody.clone();
+    replacement.bindMode = donorBody.bindMode;
+    replacement.bind(new THREE.Skeleton(bones, donorBody.skeleton.boneInverses.map(m => m.clone())), donorBody.bindMatrix.clone());
+    const parent = oldBody.parent;
+    oldBody.removeFromParent();
+    oldBody.skeleton.dispose();
+    parent.add(replacement);
+  }
   const group = new THREE.Group();
   group.add(rig);
   group.scale.setScalar(scale);
@@ -205,5 +231,5 @@ export async function createCastActor3D(
     head.quaternion.multiply(delta.setFromEuler(offset.set(yaw, roll, pitch)));
   }
   const delta = new THREE.Quaternion();
-  return { key, group, head, morphMeshes, animate, crownWorldY: max - min };
+  return { key, wardrobeKey, group, head, morphMeshes, animate, crownWorldY: max - min };
 }

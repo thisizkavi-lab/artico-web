@@ -6,6 +6,7 @@ import { BATCH_5_DIRECTIONS } from './sceneDirectionsBatch5';
 import { BATCH_6_DIRECTIONS } from './sceneDirectionsBatch6';
 import { BATCH_7_DIRECTIONS } from './sceneDirectionsBatch7';
 import { BATCH_8_DIRECTIONS } from './sceneDirectionsBatch8';
+import { BATCH_9_DIRECTIONS } from './sceneDirectionsBatch9';
 
 /**
  * Scene directions are authored against stable conversation/turn IDs, not inferred
@@ -35,6 +36,7 @@ export const SCENE_DIRECTIONS: Record<string, SceneDirection> = {
   ...BATCH_6_DIRECTIONS,
   ...BATCH_7_DIRECTIONS,
   ...BATCH_8_DIRECTIONS,
+  ...BATCH_9_DIRECTIONS,
   // Outfit is a narrative object in both scenes; identity and voice remain fixed.
   'l50-conv-1': {...BATCH_2_DIRECTIONS['l50-conv-1'], wardrobe: {Minho:'sam'}},
   'l21-conv-2': {...BATCH_3_DIRECTIONS['l21-conv-2'], wardrobe: {Mei:'sara'}},

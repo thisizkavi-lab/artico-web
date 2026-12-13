@@ -306,6 +306,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     const valve = environment.getObjectByName('turnable-shut-off-valve');
     const puddle = environment.getObjectByName('leak-puddle');
     const deliveredPanini = environment.getObjectByName('delivered-panini');
+    const tipTablet = environment.getObjectByName('tip-tablet-pivot');
     const reduceMotion = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     const camera = new THREE.PerspectiveCamera(plan.fov, 16 / 9, 0.1, 24);
@@ -543,6 +544,11 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       // These actions occur on the specific line where the story says they do.
       const fourthLine = st.activeTurnKey.endsWith('-t4');
       if (deliveredPanini) deliveredPanini.visible = fourthLine;
+      if (tipTablet) {
+        const towardGuest = /-t[34]$/.test(st.activeTurnKey);
+        const angle = towardGuest ? 0 : Math.PI;
+        tipTablet.rotation.y += (angle-tipTablet.rotation.y)*(reduceMotion?1:dampMed);
+      }
       if (trunk && blockId==='l62-conv-1') {
         const angle = fourthLine ? .92 : 0;
         trunk.rotation.z += (angle-trunk.rotation.z)*(reduceMotion?1:dampMed);

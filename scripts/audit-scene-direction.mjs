@@ -6,6 +6,7 @@ const server = await createServer({ appType: 'custom', server: { middlewareMode:
 try {
   const { isTextMessageScene, remoteSceneMedium } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/sceneMedium.ts');
   const { SCENE_DIRECTIONS, sceneActorCue, sceneWardrobe } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/sceneDirection.ts');
+  const { CHAPTER_SCENES_116_TO_145 } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes116To145.ts');
   const { CHAPTER_SCENES_101_TO_115 } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes101To115.ts');
   const { CHAPTER_SCENES_86_TO_100 } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes86To100.ts');
   const { CHAPTER_SCENES_71_TO_85 } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes71To85.ts');
@@ -44,7 +45,7 @@ try {
         lesson, id: block.id, title: block.title?.en || block.title, setting: block.setting?.en || block.setting,
         actors: actors.map(t => ({who:t.who, avatar:t.avatar, side:t.side})),
         dialogue: block.turns.map(t => ({id:t.id, who:t.who, en:t.en})),
-        environmentBlueprint: CHAPTER_SCENES_01_TO_46[block.id] || CHAPTER_SCENES_47_TO_56[block.id] || CHAPTER_SCENES_57_TO_70[block.id] || CHAPTER_SCENES_71_TO_85[block.id] || CHAPTER_SCENES_86_TO_100[block.id] || CHAPTER_SCENES_101_TO_115[block.id] || null,
+        environmentBlueprint: CHAPTER_SCENES_01_TO_46[block.id] || CHAPTER_SCENES_47_TO_56[block.id] || CHAPTER_SCENES_57_TO_70[block.id] || CHAPTER_SCENES_71_TO_85[block.id] || CHAPTER_SCENES_86_TO_100[block.id] || CHAPTER_SCENES_101_TO_115[block.id] || CHAPTER_SCENES_116_TO_145[block.id] || null,
         medium: isTextMessageScene(block.id) ? 'text-message' : (remoteSceneMedium(block.id) || 'spoken'),
         direction: direction || null,
         status: direction ? 'authored-needs-visual-review' : 'needs-scene-direction',
@@ -53,6 +54,8 @@ try {
   }
   assert.equal(entries.length, 289);
   assert.equal(seen.size, Object.keys(SCENE_DIRECTIONS).length);
+  assert.equal(seen.size, entries.length, 'every spoken conversation must have individually authored directions');
+  assert.ok(entries.every(e=>e.environmentBlueprint), 'every spoken scene must have an explicit staging blueprint');
   assert.equal(sceneWardrobe('l8-conv-2', 'Rohan'), 'sam');
   assert.equal(sceneWardrobe('l8-conv-2', 'Jake'), 'ben');
   assert.equal(sceneWardrobe('l50-conv-1', 'Minho'), 'sam');
@@ -64,6 +67,7 @@ try {
   Object.assign(expectedSets,{"l71-conv-1":"clinic-reception","l72-conv-1":"document-desk","l72-conv-2":"document-desk","l76-conv-1":"parking-lot","l77-conv-2":"storm-apartment","l78-conv-1":"faculty-office","l78-conv-2":"lecture-hall","l79-conv-1":"lecture-hall","l79-conv-2":"seminar-room","l80-conv-1":"lecture-hall","l80-conv-2":"library-table","l81-conv-1":"faculty-office","l81-conv-2":"faculty-office","l82-conv-1":"lecture-hall","l82-conv-2":"faculty-office","l85-conv-1":"interview-room"});
   Object.assign(expectedSets,{"l87-conv-1":"standup-board","l88-conv-2":"faculty-office","l89-conv-1":"standup-board","l89-conv-2":"standup-board","l91-conv-1":"cafe-pickup","l92-conv-2":"faculty-office","l95-conv-2":"standup-board","l96-conv-1":"presentation-room","l96-conv-2":"presentation-room","l99-conv-1":"faculty-office","l99-conv-2":"faculty-office","l100-conv-2":"faculty-office"});
   Object.assign(expectedSets,{"l105-conv-1":"restaurant-street","l105-conv-2":"changing-street","l108-conv-2":"compost-kitchen","l110-conv-1":"car-ride","l110-conv-2":"bookstore-street","l112-conv-1":"phone-cafe","l113-conv-2":"phone-cafe","l114-conv-1":"photo-patio","l115-conv-2":"phone-lounge"});
+  Object.assign(expectedSets,{"l116-conv-1":"matcha-counter","l117-conv-1":"sandwich-tip-counter","l117-conv-2":"grocery-kitchen","l118-conv-1":"backyard-patio","l119-conv-1":"secondhand-living-room","l119-conv-2":"market-stall","l120-conv-2":"riverfront-park","l121-conv-2":"iced-coffee-table","l124-conv-1":"packed-trip-room","l125-conv-2":"tea-kitchen","l126-conv-1":"iced-coffee-table","l129-conv-2":"moving-kitchen","l132-conv-1":"iced-coffee-table","l132-conv-2":"iced-coffee-table","l133-conv-2":"stapler-breakroom","l134-conv-2":"iced-coffee-table","l135-conv-1":"ramen-counter","l136-conv-2":"backyard-patio","l137-conv-2":"move-in","l138-conv-2":"subway-entrance","l140-conv-1":"camera-cafe","l141-conv-1":"precall-office","l141-conv-2":"summit-lobby","l143-conv-1":"paint-sample-street","l143-conv-2":"paint-test-room","l144-conv-1":"rainy-office-lobby","l145-conv-2":"standup-board"});
   for (const [id,kind] of Object.entries(expectedSets)) {
     const item=entries.find(e=>e.id===id);
     const left=item.actors.filter(a=>a.side==='left'), right=item.actors.filter(a=>a.side==='right');
@@ -84,6 +88,8 @@ try {
     if(kind==='clinic-reception')assert.ok(env.getObjectByName('insurance-card-reader'),id);
     if(kind==='presentation-room')assert.ok(env.getObjectByName('may-spike'),id);
     if(kind==='compost-kitchen')assert.ok(env.getObjectByName('green-compost-bin'),id);
+    const requiredObjects = {'matcha-counter':['iced-matcha'],'sandwich-tip-counter':['tip-tablet-pivot','twenty-dollar-sandwich'],'grocery-kitchen':['small-chip-packet'],'secondhand-living-room':['secondhand-coffee-table','pasta-maker'],'riverfront-park':['river'],'packed-trip-room':['packed-weekend-bag'],'stapler-breakroom':['sakura-stapler'],'ramen-counter':['ramen-bowl'],'camera-cafe':['vintage-camera'],'summit-lobby':['sign-302'],'paint-sample-street':['paint-sample-can'],'paint-test-room':['neon-lime-test-patch','sage-green-sample'],'rainy-office-lobby':['broken-umbrella']};
+    for(const name of requiredObjects[kind]||[]) assert.ok(env.getObjectByName(name),id+': '+name);
     if(kind==='changing-street')assert.ok(env.getObjectByName('closed-storefront'),id);
     if(kind==='bookstore-street')assert.ok(env.getObjectByName('display-book'),id);
     if(kind==='phone-cafe'||kind==='photo-patio'||kind==='phone-lounge')assert.ok(env.getObjectByName('phone'),id);

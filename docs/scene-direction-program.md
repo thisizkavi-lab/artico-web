@@ -49,3 +49,7 @@ Chapters 86–100 add 30 individually read and directed scenes, taking the autho
 ## Eighth batch
 
 Chapters 101–115 add 30 individual conversation directions, taking the candidate to 229/289. Special sets cover the changing neighborhood, bookstore, compost bin, conversations centered on a phone, patio and a more legible car cutaway. Explicit remote-call and text-message modes follow the source context. Actual hand-object contact and complex movement remain review items. Removed repeated decorative section-heading artwork separately; conversation and explanatory illustrations remain.
+
+## Ninth batch: all spoken scenes have authored direction
+
+Chapters 116–145 add the final 60 scenes. The candidate now contains 289/289 explicit narrative directions and environment blueprints; the audit fails if even one source conversation lacks them. Includes matcha, sandwich counter and timed tip tablet, chip packet, secondhand coffee table and pasta maker, riverfront, packed bag, iced drinks, stapler, ramen, vintage camera, summit registration and Room 302, neon-lime versus sage test patches, and broken umbrella. These are rendered staging/prop implementations; precise carrying, contact, extras and full per-turn visual approval are still unresolved. The actual curriculum remains the authority, and narrated events must not be misrepresented as current scene events.

@@ -165,14 +165,14 @@ function SoundExamples({ sound, l, playback }) {
 }
 
 // Only the previously active row and the new row change during playback.
-const SoundRow = memo(function SoundRow({ sound, l, active, play, prepare }) {
+const SoundRow = memo(function SoundRow({ item, l, active, play, prepare }) {
   const playback = { active, play, prepare }
   return (
     <tr className="ipa-sound-row">
       <th scope="row" className="ipa-symbol-cell">
-        <SoundButton sound={sound} l={l} playback={playback}/>
+        <SoundButton sound={item} l={l} playback={playback}/>
       </th>
-      <td className="ipa-word"><SoundExamples sound={sound} l={l} playback={playback}/></td>
+      <td className="ipa-word"><SoundExamples sound={item} l={l} playback={playback}/></td>
     </tr>
   )
 })
@@ -186,7 +186,7 @@ function SoundTable({ group, title, l, playback }) {
           <thead><tr><th scope="col">{l.symbol}</th><th scope="col">{l.word}</th></tr></thead>
           <tbody>
             {group.sounds.map(item => (
-              <SoundRow key={item.ipa} sound={item} l={l} play={playback.play} prepare={playback.prepare}
+              <SoundRow key={item.ipa} item={item} l={l} play={playback.play} prepare={playback.prepare}
                 active={playback.active?.ipa === item.ipa ? playback.active : null}/>
             ))}
           </tbody>

@@ -17,3 +17,7 @@ Chapter 8 demonstrates the new actor/wardrobe separation. Jake and Rohan retain 
 5. Record independently reviewed evidence, list remaining issues, and only then approve.
 
 Run `node scripts/audit-scene-direction.mjs` to generate a complete inventory with source dialogue, blueprint, direction and explicit review status. Missing direction and pending work remain visible. The first batch is authored, not yet visually approved. The rest of the curriculum is not yet curated at this level.
+
+## Second batch
+
+Chapters 11–20 and 47–56: 40 further conversations read and authored, with scene-specific acting cues and unresolved requirements. Chapters 47–56 now have explicit environment/blocking plans; the existing generic geometry is a staging approximation, not a final salon, shop, pub or messaging screen. Total authored: 60 of 289. A rig-fitted sneaker variant and a speech bubble layout with separate dialogue space address the bakery review. Visual evidence remains mandatory.

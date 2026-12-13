@@ -5,6 +5,7 @@ import { createServer } from 'vite';
 const server = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' });
 try {
   const { SCENE_DIRECTIONS, sceneActorCue, sceneWardrobe } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/sceneDirection.ts');
+  const { CHAPTER_SCENES_47_TO_56 } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes47To56.ts');
   const { CHAPTER_SCENES_01_TO_46 } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/chapterScenes01To46.ts');
   const { CAST_SPECS, castForScene } = await server.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/castRegistry.ts');
   const { resolveBackdropTheme } = await server.ssrLoadModule('/src/web/social-fluency/components/study/StageCharacters.tsx');
@@ -38,7 +39,7 @@ try {
         lesson, id: block.id, title: block.title?.en || block.title, setting: block.setting?.en || block.setting,
         actors: actors.map(t => ({who:t.who, avatar:t.avatar, side:t.side})),
         dialogue: block.turns.map(t => ({id:t.id, who:t.who, en:t.en})),
-        environmentBlueprint: CHAPTER_SCENES_01_TO_46[block.id] || null,
+        environmentBlueprint: CHAPTER_SCENES_01_TO_46[block.id] || CHAPTER_SCENES_47_TO_56[block.id] || null,
         direction: direction || null,
         status: direction ? 'authored-needs-visual-review' : 'needs-scene-direction',
       });

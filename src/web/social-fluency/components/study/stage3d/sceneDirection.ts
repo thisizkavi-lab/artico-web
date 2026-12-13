@@ -1,4 +1,5 @@
 import type { AvatarKey } from '../../../types/course';
+import { BATCH_2_DIRECTIONS } from './sceneDirectionsBatch2';
 
 /**
  * Scene directions are authored against stable conversation/turn IDs, not inferred
@@ -16,10 +17,12 @@ export interface SceneDirection {
   facts: string;
   pending: string[];
   wardrobe?: Partial<Record<string, AvatarKey>>;
+  footwear?: Partial<Record<string, 'sneakers'>>;
   turns: Record<string, Partial<Record<string, ActorCue>>>;
 }
 
 export const SCENE_DIRECTIONS: Record<string, SceneDirection> = {
+  ...BATCH_2_DIRECTIONS,
   'l1-conv-1': {
     facts: 'Morning inside the apartment elevator; Sakura is going out for coffee and the neighbor is leaving for a meeting. Both stand.',
     pending: ['Elevator door movement, arrival and exit timing; no claim of completed motion.'],
@@ -98,7 +101,8 @@ export const SCENE_DIRECTIONS: Record<string, SceneDirection> = {
   'l8-conv-2': {
     facts: 'Later at a bakery queue: Rohan has put on his jacket; Jake compliments Rohan’s jacket and then his sneakers. Same characters and voices as the office scene.',
     wardrobe: {Jake: 'ben', Rohan: 'sam'},
-    pending: ['Dedicated sneaker footwear asset (the existing jacket outfit has ordinary shoes); precise hand pointing and additional queue customers; verify appearance and continuity in a rendered browser.'],
+    footwear: {Rohan: 'sneakers'},
+    pending: ['Precise hand pointing and additional queue customers; visually verify sneaker fit and wardrobe continuity.'],
     turns: {
       'l8-c2-t1': {Jake: {pitch: .22, gesture: .55, smile: .35}, Rohan: {smile: .25}},
       'l8-c2-t2': {Rohan: {smile: .52, gesture: .38}},
@@ -134,4 +138,8 @@ export function sceneWardrobe(blockId: string | undefined, who: string): AvatarK
 
 export function sceneActorCue(blockId: string | undefined, activeTurnKey: string, who: string): ActorCue | undefined {
   return blockId ? SCENE_DIRECTIONS[blockId]?.turns[activeTurnKey.split(':').at(-1) ?? '']?.[who] : undefined;
+}
+
+export function sceneFootwear(blockId: string | undefined, who: string): 'sneakers' | undefined {
+  return blockId ? SCENE_DIRECTIONS[blockId]?.footwear?.[who] : undefined;
 }

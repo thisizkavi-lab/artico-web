@@ -14,7 +14,7 @@ import {
   type ActorSlot3D,
 } from './environments3d';
 import { stage3DRenderHub } from './renderHub';
-import { SCENE_DIRECTIONS, sceneActorCue, sceneWardrobe } from './sceneDirection';
+import { SCENE_DIRECTIONS, sceneActorCue, sceneWardrobe, sceneFootwear } from './sceneDirection';
 import {
   buildVisemeTimeline,
   OCULUS_VISEME_KEYS,
@@ -410,7 +410,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         specsToLoad.map(async ({ desc, slot, idx }, index) => {
           const phaseOffset = idx * 1.73 + 0.4;
           const instance = await createCastActor3D(
-            roles[index]!, slot.poseKind, phaseOffset, sceneWardrobe(blockId, desc.who)
+            roles[index]!, slot.poseKind, phaseOffset, sceneWardrobe(blockId, desc.who), sceneFootwear(blockId, desc.who)
           );
           instance.group.position.set(slot.x, 0, slot.z);
           instance.group.rotation.y = slot.rotY;
@@ -726,6 +726,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       data-directed={blockId && SCENE_DIRECTIONS[blockId] ? 'true' : undefined}
       data-directed-turn={blockId && SCENE_DIRECTIONS[blockId] ? activeTurnKey : undefined}
       data-wardrobe={blockId && SCENE_DIRECTIONS[blockId]?.wardrobe ? JSON.stringify(SCENE_DIRECTIONS[blockId].wardrobe) : undefined}
+      data-footwear={blockId && SCENE_DIRECTIONS[blockId]?.footwear ? JSON.stringify(SCENE_DIRECTIONS[blockId].footwear) : undefined}
       aria-hidden="true"
     />
   );

@@ -12,6 +12,7 @@ import {
   CHAPTER_SCENES_01_TO_46,
   type SplitHalfPreset,
 } from './chapterScenes01To46';
+import { CHAPTER_SCENES_47_TO_56 } from './chapterScenes47To56';
 import {
   buildCardGameProp,
   buildCinemaTheaterEnv,
@@ -199,7 +200,7 @@ export function resolveStageDirectorPlan(
   rightActorName = '',
   blockId?: string
 ): StageDirectorPlan {
-  const blueprint = blockId ? CHAPTER_SCENES_01_TO_46[blockId] : undefined;
+  const blueprint = blockId ? (CHAPTER_SCENES_01_TO_46[blockId] ?? CHAPTER_SCENES_47_TO_56[blockId]) : undefined;
   const combined = `${titleText} ${settingText}`.toLowerCase();
   const totalActors = leftCount + rightCount;
 

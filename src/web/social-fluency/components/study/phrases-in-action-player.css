@@ -663,3 +663,33 @@
     transition: none !important;
   }
 }
+
+/* Spoken lines own their own space above the rendered stage. Long bilingual
+   dialogue must not obscure a character's face or the objects being taught. */
+.pia-scene-world.is-stage-3d {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(350px, 1fr);
+  align-items: stretch;
+  background: #eeece7;
+}
+.pia-scene-world.is-stage-3d .pia-stage-bubble-zone {
+  position: relative;
+  inset: auto;
+  grid-row: 1;
+  grid-column: 1;
+  padding: 12px 0 15px;
+  justify-content: center;
+}
+.pia-scene-world.is-stage-3d .pia-stage3d-mount {
+  position: relative;
+  inset: auto;
+  grid-row: 2;
+  grid-column: 1;
+  min-height: 350px;
+  height: clamp(350px, 42vw, 452px);
+}
+@media (max-width: 680px) {
+  .pia-scene-world.is-stage-3d { grid-template-rows: auto minmax(310px, 1fr); }
+  .pia-scene-world.is-stage-3d .pia-stage3d-mount { min-height: 310px; height: 330px; }
+}

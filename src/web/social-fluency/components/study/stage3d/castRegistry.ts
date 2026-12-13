@@ -5,6 +5,7 @@ import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { resolveAvatarKey } from '../../PersonAvatar';
 import type { AvatarKey } from '../../../types/course';
 import type { ActorPoseKind3D } from './environments3d';
+import { fitSneakers } from './sceneFootwear';
 
 type Wardrobe = 'linen' | 'rose' | 'sage' | 'indigo' | 'ink' | 'oat' | 'slate' | 'cedar';
 type Rig = 'female' | 'male';
@@ -159,7 +160,7 @@ export function motionForPose(pose: ActorPoseKind3D): Motion {
 export type InstantiatedActor3D = Awaited<ReturnType<typeof createCastActor3D>>;
 
 export async function createCastActor3D(
-  key: AvatarKey, pose: ActorPoseKind3D, phase: number, wardrobeKey: AvatarKey = key
+  key: AvatarKey, pose: ActorPoseKind3D, phase: number, wardrobeKey: AvatarKey = key, footwear?: 'sneakers'
 ) {
   const { source, clips, scale } = await template(key);
   const rig = clone(source);
@@ -217,6 +218,7 @@ export async function createCastActor3D(
   mixer.update(0);
   const { min, max } = heightRange(group);
   rig.position.y = -min / scale;
+  if (footwear === 'sneakers') fitSneakers(group);
   // Restore the unmodified animation pose before advancing the mixer. Its
   // property bindings skip writes on constant tracks, so deltas must not accumulate.
   const neutral = head.quaternion.clone();

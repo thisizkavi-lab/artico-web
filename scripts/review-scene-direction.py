@@ -28,12 +28,16 @@ with sync_playwright() as p:
         if scene_id == 'l8-conv-2':
             assert '"Rohan":"sam"' in stage.get_attribute('data-wardrobe')
             assert '"Jake":"ben"' in stage.get_attribute('data-wardrobe')
+            assert '"Rohan":"sneakers"' in stage.get_attribute('data-footwear')
         for turn in range(1, 5):
             if turn > 1:
                 scene.get_by_role('button', name='Next line', exact=True).click()
             page.wait_for_timeout(900)
             assert stage.get_attribute('data-directed-turn').endswith('-t' + str(turn))
-            image = scene.locator('.pia-scene-world').screenshot(type='jpeg', quality=65)
+            bubble = scene.locator('.pia-stage-bubble').bounding_box()
+            canvas = stage.bounding_box()
+            assert bubble['y'] + bubble['height'] <= canvas['y'] + 1, (bubble,canvas)
+            image = scene.locator('.pia-scene-world').screenshot(type='jpeg', quality=80)
             name = scene_id + '-t' + str(turn) + '.jpg'
             (root / name).write_bytes(image)
             if scene_id == 'l8-conv-2' and turn in [1, 3]:

@@ -9,7 +9,8 @@ export type SceneSetKind =
   | 'move-in' | 'maintenance-kitchen' | 'building-lobby' | 'subway-platform'
   | 'car-pickup' | 'car-ride' | 'gas-station' | 'airport-checkin' | 'plane-row'
   | 'border-booth' | 'rental-counter' | 'hotel-desk' | 'airport-gate' | 'baggage-desk'
-  | 'pharmacy' | 'exam-room';
+  | 'pharmacy' | 'exam-room'
+  | 'clinic-reception' | 'document-desk' | 'lecture-hall' | 'seminar-room' | 'library-table' | 'faculty-office' | 'interview-room' | 'parking-lot' | 'storm-apartment';
 
 // Share the established stage material palette rather than expanding the global GPU pool.
 const palette: Record<string,[string,number,number]> = {
@@ -600,6 +601,111 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
       for(let i=0;i<3;i++){const bone=addPooledSphere(s,.044,10,8,white(),1.17+i*.07,1.45,-1.55);bone.scale.set(.055,.055,.023);}
       break;
     }
+
+    case 'clinic-reception': {
+      room(s,'#e6ecf2','#f5f3ee');
+      const c=counter(plan,s);
+      addPooledBox(c,.26,.17,.04,dark(),-.31,1.08,-.05).name='check-in-computer';
+      addPooledBox(c,.16,.05,.12,steel(),.31,.98,.10).name='insurance-card-reader';
+      paper(c,.12,.95,.10,'urgent-care-intake-form');
+      for(const x of [.82,1.42])seat(s,x,-1.05,'#5c829e');
+      addPooledBox(s,.78,1.92,.065,wood(),-1.28,1.01,-1.68).name='exam-room-door';
+      addPooledBox(s,.35,.20,.027,white(),-1.28,1.70,-1.63);
+      break;
+    }
+    case 'document-desk': {
+      room(s,'#f3f5f8','#e6e2da');
+      const c=counter(plan,s);
+      addPooledBox(c,.29,.19,.035,dark(),-.35,1.08,-.05).name='document-terminal';
+      addPooledBox(c,.29,.020,.23,blue(),.14,.963,.03).name='document-folder';
+      paper(c,.10,.978,.02,'printed-residency-documents');
+      paper(c,.20,.98,-.08,'identity-form');
+      addPooledBox(c,.095,.008,.13,green(),.34,.957,.12).name='passport';
+      if(plan.storyProps.dmvWindowFour){
+        addPooledBox(s,.35,.24,.06,dark(),1.0,2.03,-1.58);
+        numberLabel(s,'4',1.0,2.03,-1.54,.15);
+      }
+      shelf(s,-1.28,.80,3);
+      for(let i=0;i<5;i++)addPooledBox(s,.11,.26,.14,[white(),blue(),green()][i%3],-1.59+i*.14,1.22,-1.34);
+      break;
+    }
+    case 'lecture-hall': {
+      room(s,'#f6efe4','#d8c8b4');
+      addPooledBox(s,2.45,1.05,.06,dark(),0,1.72,-1.72).name='lecture-board';
+      addPooledBox(s,2.38,.99,.07,white(),0,1.72,-1.68);
+      for(let i=0;i<4;i++)addPooledBox(s,1.45-i*.17,.023,.008,blue(),-.28,1.98-i*.14,-1.638,false,false);
+      // Podium and lecture seating, with aisle space for the conversation.
+      addPooledBox(s,.45,.96,.34,wood(),-1.32,.48,-.63).name='lecture-podium';
+      addPooledBox(s,.49,.045,.39,white(),-1.32,.98,-.63);
+      for(const x of [.88,1.43])seat(s,x,-1.05,'#5c829e');
+      if(plan.storyProps.examSubmission){
+        const c=counter(plan,s);
+        for(let i=0;i<4;i++){
+          addPooledBox(c,.16,.012,.22,blue(),-.30,.96+i*.012,.02).name='blue-book';
+          paper(c,.29,.95+i*.003,-.02,'scantron');
+        }
+        addPooledBox(c,.21,.22,.21,dark(),.05,1.06,-.13).name='cheat-sheet-bin';
+      }
+      break;
+    }
+    case 'seminar-room': case 'library-table': case 'faculty-office': case 'interview-room': {
+      room(s,'#f3f5f8','#d6c6b2');
+      if(set==='seminar-room'){
+        addPooledBox(s,2.2,1.02,.055,white(),0,1.70,-1.73).name='seminar-whiteboard';
+        for(let i=0;i<4;i++)addPooledBox(s,.65,.024,.01,blue(),-.47+i*.23,1.94-i*.13,-1.698);
+      }else{
+        shelf(s,-1.26,.94,4);
+        for(let row=0;row<4;row++)for(let i=0;i<5;i++)addPooledBox(s,.10,.24,.14,[blue(),green(),white(),wood()][(row+i)%4],-1.62+i*.17,.50+row*.47,-1.34).name='book';
+        if(set==='faculty-office')addPooledBox(s,.64,1.90,.065,wood(),1.28,1.01,-1.65).name='office-door';
+        else if(set==='interview-room'){
+          addPooledBox(s,.34,.22,.045,dark(),1.21,1.73,-1.60);numberLabel(s,'2',1.21,1.73,-1.57,.15);
+        }
+      }
+      // The shared seating/table builder supplies the furniture; these are
+      // actual study/work objects on that desk, not decorative text.
+      if(plan.blocking==='seated-table'){
+        paper(s,-.12,.72,.13,set==='library-table'?'research-draft':set==='interview-room'?'resume':'course-paper');
+        paper(s,.15,.723,-.08,set==='seminar-room'?'case-study':'rubric');
+        if(set==='library-table'){
+          const laptop=new THREE.Group();laptop.position.set(.10,.715,.01);laptop.rotation.y=.55;
+          addPooledBox(laptop,.26,.012,.18,steel(),0,.006,0);
+          const lid=addPooledBox(laptop,.26,.17,.014,dark(),0,.084,-.085);lid.rotation.x=-.17;
+          const display=addPooledBox(laptop,.23,.14,.015,blue(),0,.085,-.073);display.rotation.x=-.17;display.name='shared-document-screen';
+          s.add(laptop);
+        }
+      }
+      break;
+    }
+    case 'parking-lot': {
+      room(s,'#493d36','#e6e2da');
+      carExterior(s);
+      // Separate second car; stop positions, no crash animation.
+      const other=new THREE.Group();other.name='second-car';other.position.set(-1.7,0,-1.15);
+      addPooledBox(other,1.4,.33,.57,blue(),0,.39,0);
+      addPooledBox(other,.72,.30,.49,steel(),.08,.69,0);
+      for(const x of [-.47,.47])addPooledCyl(other,.18,.18,.12,14,dark(),x,.18,.31).rotation.x=Math.PI/2;
+      s.add(other);
+      for(const x of [-1.6,1.6])addPooledBox(s,.045,.008,3.1,white(),x,.006,.12);
+      break;
+    }
+    case 'storm-apartment': {
+      room(s,'#f6efe4','#d8c8b4');
+      const frame=addPooledBox(s,1.62,1.30,.09,steel(),.95,1.60,-1.68);frame.name='storm-window';
+      addPooledBox(s,1.51,1.19,.10,dark(),.95,1.60,-1.66);
+      for(const x of [.50,.95,1.40]){
+        const cloud=addPooledSphere(s,.20,10,8,steel(),x,1.91,-1.59);cloud.scale.set(.33,.16,.045);
+      }
+      for(let i=0;i<18;i++){
+        const rain=addPooledBox(s,.013,.21,.012,blue(),.28+(i%6)*.24,1.12+Math.floor(i/6)*.27,-1.592);
+        rain.rotation.z=-.20;
+      }
+      addPooledBox(s,.050,1.19,.11,steel(),.95,1.60,-1.56);
+      addPooledBox(s,1.51,.05,.11,steel(),.95,1.60,-1.56);
+      addPooledBox(s,.56,.045,.35,wood(),-1.24,.61,-.90);
+      for(const x of [-1.47,-1.01])addPooledBox(s,.038,.60,.038,wood(),x,.30,-.90);
+      phone(s,-1.24,.636,-.90);
+      break;
+    }
     case 'apartment-tour': {
       room(s,'#f6efe4','#d8c8b4');
       addPooledBox(s,1.34,1.12,.055,steel(),-1.16,1.58,-1.71);
@@ -617,4 +723,32 @@ export function buildSpecificSet(g:THREE.Group,plan:StageDirectorPlan) {
       break;
     }
   }
+}
+
+/** A phone call or video chat takes place in separate spaces. Objects are
+ * placed relative to each participant's actual slot, rather than showing
+ * a generic pair of empty rooms. */
+export function buildRemoteCommunication(g:THREE.Group,plan:StageDirectorPlan) {
+  if(!plan.remoteMedium)return;
+  const group=new THREE.Group();group.name='remote-'+plan.remoteMedium;
+  for(const slot of [...plan.leftSlots,...plan.rightSlots]){
+    const seated=!slot.poseKind.startsWith('standing');
+    if(plan.remoteMedium==='video'||seated){
+      const x=slot.x,z=slot.z+.30;
+      addPooledBox(group,.56,.032,.36,wood(),x,.71,z).name='remote-work-desk';
+      for(const side of [-1,1])addPooledBox(group,.03,.70,.03,steel(),x+side*.24,.35,z+.10);
+      if(plan.remoteMedium==='video'){
+        // Display faces the participant; it is a laptop, not a third person.
+        addPooledBox(group,.25,.010,.17,steel(),x,.734,z);
+        const lid=addPooledBox(group,.25,.16,.014,dark(),x,.815,z+.07);lid.rotation.x=.10;lid.name='video-call-laptop';
+        addPooledBox(group,.22,.13,.015,blue(),x,.815,z+.061).rotation.x=.10;
+      }else phone(group,x+.10,.73,z);
+    }else{
+      const x=slot.x+(slot.x<0?-.27:.27);
+      addPooledBox(group,.30,.028,.25,wood(),x,.78,-.05);
+      addPooledBox(group,.035,.78,.035,steel(),x,.39,-.05);
+      phone(group,x,.798,-.05);
+    }
+  }
+  g.add(group);
 }

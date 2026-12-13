@@ -33,3 +33,7 @@ Chapters 34–46: 26 more conversations individually read and authored, bringing
 ## Fifth batch
 
 Chapters 57–70: 28 additional individually read conversations and explicit staging plans. The candidate has 140 of 289 spoken scene directions. Dedicated transport, airport, move-in, maintenance, pharmacy, and clinic sets; car cabin with independently scrolling roadside and separate driver/front and passenger/rear seats; airplane cabin seats and overhead bin; fifth text-message scene. These are scene-specific functional renderings, not visual certification: exact prop handoffs, hand poses, camera blocking and silent extras still require review. The unchanged pooled material budget is a release gate.
+
+## Sixth batch
+
+Chapters 71–85: 29 spoken conversations individually authored (lesson 74's email thread is already rendered as written correspondence). Candidate total: 169 of 289. Adds education/administrative/clinical sets, exam submission objects, remote phone and video props, and explicitly renders the support chat as text. Dedicated sets and visual samples remain subject to the same release gates. Remote phone hand poses and background actors are still pending.

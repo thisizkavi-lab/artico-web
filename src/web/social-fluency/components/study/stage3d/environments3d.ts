@@ -14,7 +14,9 @@ import {
 } from './chapterScenes01To46';
 import { CHAPTER_SCENES_47_TO_56 } from './chapterScenes47To56';
 import { CHAPTER_SCENES_57_TO_70 } from './chapterScenes57To70';
-import { buildSpecificSet, type SceneSetKind } from './sceneSpecificSets';
+import { CHAPTER_SCENES_71_TO_85 } from './chapterScenes71To85';
+import { remoteSceneMedium } from './sceneMedium';
+import { buildSpecificSet, buildRemoteCommunication, type SceneSetKind } from './sceneSpecificSets';
 import {
   buildCardGameProp,
   buildCinemaTheaterEnv,
@@ -105,6 +107,8 @@ export interface StoryProps3D {
   bakeryCounter: boolean;
   icedLatte: boolean;
   activeLeak: boolean;
+  dmvWindowFour: boolean;
+  examSubmission: boolean;
   waterStation: boolean;
   runTrack: boolean;
   shoppingCart: boolean;
@@ -135,6 +139,7 @@ export interface StoryProps3D {
 export interface StageDirectorPlan {
   envTheme: ExtendedEnvTheme;
   setKind?: SceneSetKind;
+  remoteMedium?: 'phone'|'video';
   blocking: BlockingMode;
   deskOwnerSide: 'left' | 'right';
   splitHalves?: {
@@ -167,6 +172,8 @@ function makeEmptyStoryProps(): StoryProps3D {
     bakeryCounter: false,
     icedLatte: false,
     activeLeak: false,
+    dmvWindowFour: false,
+    examSubmission: false,
     waterStation: false,
     runTrack: false,
     shoppingCart: false,
@@ -205,7 +212,7 @@ export function resolveStageDirectorPlan(
   rightActorName = '',
   blockId?: string
 ): StageDirectorPlan {
-  const blueprint = blockId ? (CHAPTER_SCENES_01_TO_46[blockId] ?? CHAPTER_SCENES_47_TO_56[blockId] ?? CHAPTER_SCENES_57_TO_70[blockId]) : undefined;
+  const blueprint = blockId ? (CHAPTER_SCENES_01_TO_46[blockId] ?? CHAPTER_SCENES_47_TO_56[blockId] ?? CHAPTER_SCENES_57_TO_70[blockId] ?? CHAPTER_SCENES_71_TO_85[blockId]) : undefined;
   const combined = `${titleText} ${settingText}`.toLowerCase();
   const totalActors = leftCount + rightCount;
 
@@ -713,6 +720,7 @@ export function resolveStageDirectorPlan(
   return {
     envTheme,
     setKind: blueprint?.setKind,
+    remoteMedium: remoteSceneMedium(blockId),
     blocking,
     deskOwnerSide,
     splitHalves,
@@ -2245,6 +2253,7 @@ export function populateEnvironment3D(
     if (storyProps.takeoutBoxes) envGroup.add(buildTakeoutBoxesProp(0.405, 0.14));
   }
 
+  if (plan.blocking === 'split-call') buildRemoteCommunication(envGroup,plan);
   scene.add(envGroup);
   return envGroup;
 }

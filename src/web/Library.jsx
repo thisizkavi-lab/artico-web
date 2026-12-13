@@ -59,18 +59,13 @@ function CourseLesson({ href, number, iconName, title, fullTitle, active = false
   )
 }
 
-export function Courses(props) {
-  return props.route.path === '/courses?application'
-    ? <ApplicationDirectory locked={isArticoIOS} />
-    : <CourseMap {...props} />
-}
-
-function CourseMap({ learning, route, onBrowseSocial }) {
+export function Courses({ learning, route, onBrowseSocial }) {
   const { t, language, activeLanguage } = useLanguage()
   const compact = useSyncExternalStore(subscribeToMapWidth, isCompactMap, isDesktopMapOnServer)
   const learnStages = learningStages.filter(stage => stage.id !== 'orientation')
   const requestedStage = learnStages.find(stage => route.path.includes('?' + stage.id))?.id
-  const initialStage = requestedStage ??
+  const application = route.path === '/courses?application'
+  const selectedStage = requestedStage ??
     (getLearningStage(learning.last)?.id === 'social' ? 'social' : 'foundation')
 
   const currentLessonMatch = learning.last?.match(/\/lesson\/(\d+)/)
@@ -80,22 +75,11 @@ function CourseMap({ learning, route, onBrowseSocial }) {
     currentLessonNum && currentLessonNum >= unit.lessonStart && currentLessonNum <= unit.lessonEnd,
   )
   const resolvedInitialUnit = initialUnitIdx >= 0 ? initialUnitIdx : 0
-  const initialSubunitKey = (() => {
-    const unit = socialUnits[resolvedInitialUnit]
-    if (!unit) return 'I.A'
-    const found = unit.subunits.find((sub) =>
-      currentLessonNum && currentLessonNum >= sub.lessonStart && currentLessonNum <= sub.lessonEnd,
-    )
-    return `${unit.roman}.${(found ?? unit.subunits[0]).letter}`
-  })()
-
-  const [selectedStage, setSelectedStage] = useState(initialStage)
   const [selectedUnit, setSelectedUnit] = useState(socialUnits[resolvedInitialUnit]?.roman ?? 'I')
-  const [selectedTopic, setSelectedTopic] = useState(initialSubunitKey)
   const [search, setSearch] = useState('')
   useEffect(() => {
-    if (selectedStage === 'social') onBrowseSocial?.()
-  }, [selectedStage, onBrowseSocial])
+    if (!application && selectedStage === 'social') onBrowseSocial?.()
+  }, [application, selectedStage, onBrowseSocial])
   const query = search.trim().toLowerCase()
   const chapterNumberQuery = /^\d+$/.test(query) ? Number(query) : null
   const vocabularyMatches = Boolean(query) &&
@@ -140,15 +124,10 @@ function CourseMap({ learning, route, onBrowseSocial }) {
     return { ...unit, subunits }
   }).filter((unit) => unit.subunits.length > 0) : socialUnits
 
-  function selectUnit(unit) {
-    setSelectedUnit(unit.roman)
-    setSelectedTopic(`${unit.roman}.${unit.subunits[0].letter}`)
-  }
-
   const socialLang = activeLanguage || language
   const titleOf = (item) => resolveLocalized(item.localizedTitle, socialLang) || item.title
   const foundation = learnStages.find(stage => stage.id === 'foundation')
-  const social = selectedStage === 'social'
+  const social = !application && selectedStage === 'social'
 
   const showVocabulary = !compact && (!query || vocabularyMatches)
   const showOtherHalf = !isArticoIOS && !query
@@ -161,8 +140,8 @@ function CourseMap({ learning, route, onBrowseSocial }) {
     </label>
   )
 
-  function lessonRows(subunit) {
-    return subunit.lessons.map(lesson => (
+  function lessonRows(lessons) {
+    return lessons.map(lesson => (
       <CourseLesson key={lesson.id}
         href={'#/lesson/' + lesson.id + '/study'}
         number={lesson.id}
@@ -180,21 +159,21 @@ function CourseMap({ learning, route, onBrowseSocial }) {
       </div>
       <nav className="rl-course-switch" aria-label={t('YOUR LEARNING PATH')}>
         {learnStages.map(stage => (
-          <button type="button" key={stage.id} className="rl-vertical-stage-button"
-            aria-pressed={stage.id === selectedStage} aria-controls="rl-course-content"
-            onClick={() => setSelectedStage(stage.id)}>
+          <a key={stage.id} className="rl-vertical-stage-button" href={'#' + stage.overview}
+            aria-current={!application && stage.id === selectedStage ? 'page' : undefined}>
             <CurriculumIcon name={stageIcon(stage.id)} size={24} />
             {t(stage.title)}
-          </button>
+          </a>
         ))}
-        <a className="rl-vertical-stage-button rl-application-entry" href="#/courses?application">
+        <a className="rl-vertical-stage-button rl-application-entry" href="#/courses?application"
+          aria-current={application ? 'page' : undefined}>
           <CurriculumIcon name="globe" size={23} />
           {t('Application')}
         </a>
       </nav>
 
       <div id="rl-course-content">
-        {!social ? (
+        {application ? <ApplicationDirectory embedded locked={isArticoIOS} /> : !social ? (
           <div className="rl-vertical-foundation">
             {foundation.lessonIds.map((id, i) => {
               const lesson = foundationSteps.find(item => item.id === id)
@@ -222,20 +201,20 @@ function CourseMap({ learning, route, onBrowseSocial }) {
             )}
             {query ? (
               <div className="rl-chapter-results">
-                {visibleUnits.map(result => result.subunits.map(group => (
-                  <section key={result.roman + group.letter}>
-                    <h2><span>{result.roman} · {group.letter}</span> {titleOf(group)}</h2>
-                    {lessonRows(group)}
+                {visibleUnits.map(unit => (
+                  <section key={unit.roman}>
+                    <h2><span>{unit.roman}</span> {titleOf(unit)}</h2>
+                    {lessonRows(unit.subunits.flatMap(group => group.lessons))}
                   </section>
-                )))}
+                ))}
                 {!visibleUnits.length && !vocabularyMatches && (
                   <p className="rl-vertical-empty" role="status">{t('No chapters match. Try a shorter search.')}</p>
                 )}
               </div>
             ) : (
               <SocialMap compact={compact} socialLang={socialLang}
-                selectedUnit={selectedUnit} selectedTopic={selectedTopic}
-                onUnitChange={selectUnit} onTopicChange={setSelectedTopic} lessonRows={lessonRows} />
+                selectedUnit={selectedUnit}
+                onUnitChange={setSelectedUnit} lessonRows={lessonRows} />
             )}
 
             {(showVocabulary || showOtherHalf) && (

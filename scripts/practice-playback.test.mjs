@@ -143,3 +143,73 @@ test('Social Fluency practice repeats the current line without reloading it', as
   assert.equal(state.failed, true)
   assert.equal(timers.size, 0)
 })
+
+test('scene openings and the next speaker stay buffered independently of playback and 3D', async (t) => {
+  const vite = await createServer({
+    appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error'
+  })
+  t.after(() => vite.close())
+  const { speak, prepareRecordedSpeech, stopSpeech } = await vite.ssrLoadModule('/src/web/social-fluency/lib/speech.ts')
+  const { readFileSync } = await import('node:fs')
+  const manifest = JSON.parse(readFileSync(new URL('../public/audio/artico-course/v1/index/lesson-001.json', import.meta.url), 'utf8'))
+  const loaded = []
+  class Clip {
+    constructor() { loaded.push(this) }
+    readyState = 4
+    currentTime = 0
+    duration = 2
+    plays = 0
+    async play() { this.plays++; this.onplaying() }
+    pause() {}
+    removeAttribute(key) { if (key === 'src') this.src = '' }
+    load() {}
+  }
+  const original = Object.getOwnPropertyDescriptor(globalThis, 'Audio')
+  Object.defineProperty(globalThis, 'Audio', { configurable: true, value: Clip })
+  t.after(() => original ? Object.defineProperty(globalThis, 'Audio', original) : delete globalThis.Audio)
+  const fetch = t.mock.method(globalThis, 'fetch', async () => ({ ok: true, json: async () => manifest }))
+  const ready = () => new Promise(resolve => setImmediate(resolve))
+  const prepare = id => prepareRecordedSpeech(id, manifest.clips[id][0])
+  const play = (id, startAt = 0) => speak(manifest.clips[id][0], { recordingId: id, startAt })
+
+  const releaseFirst = prepare('l1-c1-t1')
+  const releaseSecond = prepare('l1-c2-t1')
+  const cancelEarly = prepare('l1-c1-t4')
+  cancelEarly()
+  await ready()
+  assert.equal(fetch.mock.callCount(), 1)
+  assert.equal(loaded.length, 2)
+  const [first, second] = loaded
+  assert.equal(first.preload, 'auto')
+  play('l1-c1-t1')
+  releaseFirst()
+  assert.equal(first.plays, 1, 'tap uses the ready clip synchronously')
+  assert.ok(first.src, 'slot cleanup cannot interrupt a consumed clip')
+
+  const releaseReply = prepare('l1-c1-t2')
+  await ready()
+  const reply = loaded[2]
+  assert.ok(reply, 'the next line can load while the current speaker is audible')
+  first.onended()
+  play('l1-c1-t2')
+  releaseReply()
+  assert.equal(reply.plays, 1)
+  stopSpeech()
+  play('l1-c2-t1', 0.5)
+  releaseSecond()
+  assert.equal(loaded.length, 3, 'unrelated playback preserved the second scene’s opening')
+  assert.equal(second.currentTime, 0.5, 'resume seeks even after metadata arrived')
+  stopSpeech()
+
+  const releaseUnused = prepare('l1-c1-t3')
+  await ready()
+  releaseUnused()
+  assert.equal(loaded[3].src, '', 'unmount detaches unused clips')
+  const releaseFailed = prepare('l1-c1-t4')
+  await ready()
+  loaded[4].error = new Error('temporary preload failure')
+  play('l1-c1-t4')
+  assert.equal(loaded[5].plays, 1, 'a failed preload is retried on demand')
+  releaseFailed()
+  stopSpeech()
+})

@@ -1,69 +1,73 @@
-// Artico original stroke guides. Each SVG path represents one pen stroke,
-// authored in writing order rather than auto-traced from a font outline.
-// Four guidelines in this coordinate system: top 18, x-height 60,
-// baseline 102, descender line 144. Capitals reach 18..102;
-// lowercase x-height letters reach 60..102; descenders extend to 144.
+// Each path is one pen-down movement in unjoined manuscript print.
+// The guide coordinates refer to the pen centre. All four rules are equally spaced.
 export const GUIDES = [18, 60, 102, 144]
 export const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')
 
-// These are one consistent, simple, unjoined PRINT handwriting style.
-// A path is a single pen-down stroke. Separate paths mean lift the pencil.
+// SVG arcs keep the extrema and tangents of the round letters exact.
+// Start the lower bowls at their junction with the stem.
+const oval = 'M80 18 A38 42 0 0 0 80 102 A38 42 0 0 0 80 18 Z'
+const bowlRight = 'M101 81 A21 21 0 0 0 59 81 A21 21 0 0 0 101 81 Z'
+const bowlLeft = 'M59 81 A21 21 0 0 1 101 81 A21 21 0 0 1 59 81 Z'
+const shoulder = 'M60 81 A20 21 0 0 1 100 81 L100 102'
+const openCurve = 'M116 34.8 A40 42 0 1 0 116 85.2'
+
 export const CAPITAL_STROKES = {
-  A: ['M30 102 L77 18 L124 102', 'M46 75 L108 75'],
-  B: ['M34 18 L34 102', 'M34 18 L73 18 C127 18 127 60 75 60 L34 60', 'M34 60 L78 60 C133 60 130 102 74 102 L34 102'],
-  C: ['M121 29 C91 11 34 16 31 59 C27 105 88 119 121 91'],
-  D: ['M34 18 L34 102', 'M34 18 L68 18 C132 18 134 102 68 102 L34 102'],
-  E: ['M37 18 L37 102', 'M37 18 L117 18', 'M37 60 L103 60', 'M37 102 L117 102'],
-  F: ['M37 18 L37 102', 'M37 18 L117 18', 'M37 60 L103 60'],
-  G: ['M120 28 C92 10 34 16 31 58 C28 106 88 117 120 90 L120 65 L85 65'],
-  H: ['M36 18 L36 102', 'M118 18 L118 102', 'M36 61 L118 61'],
-  I: ['M41 18 L113 18', 'M77 18 L77 102', 'M41 102 L113 102'],
-  J: ['M42 18 L116 18', 'M100 18 L100 78 C100 111 49 113 35 85'],
-  K: ['M38 18 L38 102', 'M121 18 L38 73', 'M70 52 L125 102'],
-  L: ['M37 18 L37 102 L119 102'],
-  M: ['M26 102 L26 18 L77 67 L128 18 L128 102'],
-  N: ['M32 102 L32 18 L122 102 L122 18'],
-  O: ['M77 18 C18 18 18 102 77 102 C136 102 136 18 77 18 Z'],
-  P: ['M35 102 L35 18 L77 18 C133 18 132 67 77 67 L35 67'],
-  Q: ['M75 18 C19 18 19 102 75 102 C132 102 132 18 75 18 Z', 'M83 85 L129 116'],
-  R: ['M35 102 L35 18 L78 18 C131 18 130 66 77 66 L35 66', 'M75 66 L125 102'],
-  S: ['M117 31 C93 11 36 14 37 48 C38 66 64 67 86 72 C138 83 114 113 68 103 C53 101 44 97 34 87'],
-  T: ['M28 18 L124 18', 'M76 18 L76 102'],
-  U: ['M35 18 L35 75 C35 114 118 114 118 75 L118 18'],
-  V: ['M29 18 L77 102 L125 18'],
-  W: ['M24 18 L48 102 L76 45 L105 102 L130 18'],
-  X: ['M33 18 L120 102', 'M120 18 L33 102'],
-  Y: ['M29 18 L77 66 L125 18', 'M77 66 L77 102'],
-  Z: ['M31 18 L123 18 L31 102 L123 102'],
+  // Each end of the crossbar lies exactly two thirds down its diagonal.
+  A: ['M44 102 L80 18 L116 102', 'M56 74 L104 74'],
+  B: ['M50 18 L50 102', 'M50 18 L86 18 A21 21 0 0 1 86 60 L50 60', 'M50 60 L89 60 A21 21 0 0 1 89 102 L50 102'],
+  C: [openCurve],
+  D: ['M48 18 L48 102', 'M48 18 L70 18 A42 42 0 0 1 70 102 L48 102'],
+  E: ['M51 18 L51 102', 'M51 18 L109 18', 'M51 60 L100 60', 'M51 102 L109 102'],
+  F: ['M51 18 L51 102', 'M51 18 L109 18', 'M51 60 L100 60'],
+  G: [openCurve + ' L116 62 L86 62'],
+  H: ['M46 18 L46 102', 'M114 18 L114 102', 'M46 60 L114 60'],
+  I: ['M56 18 L104 18', 'M80 18 L80 102', 'M56 102 L104 102'],
+  J: ['M50 18 L110 18', 'M98 18 L98 78 A24 24 0 0 1 50 78'],
+  K: ['M48 18 L48 102', 'M112 18 L48 78', 'M72 55.5 L112 102'],
+  L: ['M53 18 L53 102 L107 102'],
+  M: ['M40 102 L40 18 L80 72 L120 18 L120 102'],
+  N: ['M46 102 L46 18 L114 102 L114 18'],
+  O: [oval],
+  P: ['M51 18 L51 102', 'M51 18 L86 18 A23 23 0 0 1 86 64 L51 64'],
+  Q: [oval, 'M93 81 L122 114'],
+  R: ['M49 18 L49 102', 'M49 18 L88 18 A23 23 0 0 1 88 64 L49 64', 'M80 64 L111 102'],
+  S: ['M108 29 C101 22 91 18 80 18 C62 18 52 26 52 38 C52 50 62 55 80 60 C98 65 110 69 110 82 C110 94 98 102 80 102 C67 102 57 98 50 90'],
+  T: ['M43 18 L117 18', 'M80 18 L80 102'],
+  U: ['M47 18 L47 69 A33 33 0 0 0 113 69 L113 18'],
+  V: ['M44 18 L80 102 L116 18'],
+  W: ['M32 18 L56 102 L80 36 L104 102 L128 18'],
+  X: ['M48 18 L112 102', 'M112 18 L48 102'],
+  Y: ['M46 18 L80 60 L114 18', 'M80 60 L80 102'],
+  Z: ['M48 18 L112 18 L48 102 L112 102'],
 }
 
 export const SMALL_STROKES = {
-  a: ['M95 70 C80 53 48 55 40 77 C32 99 64 111 84 98 C91 93 95 86 95 79', 'M95 60 L95 102'],
-  b: ['M38 18 L38 102', 'M38 76 C47 57 69 55 85 63 C111 78 103 105 78 105 C57 105 44 97 38 87'],
-  c: ['M101 68 C81 53 48 55 39 78 C30 106 74 115 101 96'],
-  d: ['M100 76 C90 57 66 56 52 64 C31 76 35 106 62 106 C80 106 95 95 100 82', 'M100 18 L100 102'],
-  e: ['M38 83 L100 83 C98 56 54 52 41 72 C22 105 68 117 100 96'],
-  f: ['M91 25 C67 15 53 31 53 55 L53 102', 'M30 61 L88 61'],
-  g: ['M99 73 C90 57 67 55 53 64 C33 76 35 105 62 105 C81 105 94 94 99 81', 'M99 60 L99 120 C99 153 56 149 39 133'],
-  h: ['M38 18 L38 102', 'M38 83 C42 60 64 56 83 65 C95 71 98 82 98 102'],
-  i: ['M68 60 L68 102', 'M68 36 L68 37'],
-  j: ['M86 60 L86 121 C86 145 59 151 43 133', 'M86 37 L86 38'],
-  k: ['M38 18 L38 102', 'M102 60 L39 88', 'M67 77 L105 102'],
-  l: ['M68 18 L68 102'],
-  m: ['M31 60 L31 102', 'M31 81 C37 61 52 56 64 65 C71 71 71 82 71 102', 'M71 81 C77 61 93 56 107 66 C115 72 115 83 115 102'],
-  n: ['M38 60 L38 102', 'M38 82 C45 60 69 54 85 65 C96 72 98 82 98 102'],
-  o: ['M74 60 C24 60 24 103 74 103 C125 103 125 60 74 60 Z'],
-  p: ['M40 60 L40 143', 'M40 74 C49 58 70 56 87 64 C112 78 104 106 78 105 C58 105 46 96 40 87'],
-  q: ['M100 75 C92 57 68 56 53 64 C31 76 35 105 62 105 C81 105 95 94 100 82', 'M100 60 L100 143'],
-  r: ['M42 60 L42 102', 'M42 83 C47 63 62 55 82 62'],
-  s: ['M99 68 C74 55 39 57 43 76 C45 87 88 83 98 95 C111 111 56 111 37 96'],
-  t: ['M70 25 L70 87 C70 101 77 106 94 100', 'M46 60 L95 60'],
-  u: ['M39 60 L39 88 C39 113 80 109 97 84', 'M97 60 L97 102'],
-  v: ['M35 60 L75 103 L115 60'],
-  w: ['M24 60 L44 102 L72 72 L100 102 L128 60'],
-  x: ['M42 60 L106 102', 'M105 60 L42 102'],
-  y: ['M36 60 L72 102 L109 60', 'M72 102 L62 128 C56 141 47 145 36 140'],
-  z: ['M39 60 L106 60 L39 102 L106 102'],
+  a: [bowlRight, 'M101 60 L101 102'],
+  b: ['M59 18 L59 102', bowlLeft],
+  c: ['M98 68.4 A20 21 0 1 0 98 93.6'],
+  d: [bowlRight, 'M101 18 L101 102'],
+  e: ['M59 81 L101 81 A21 21 0 1 0 96.8 93.6'],
+  f: ['M97 22 C94 19 90 18 86 18 C77 18 72 25 72 34 L72 102', 'M57 60 L94 60'],
+  g: [bowlRight, 'M101 60 L101 123 A21 21 0 0 1 59 123'],
+  h: ['M60 18 L60 102', shoulder],
+  i: ['M80 60 L80 102', 'M80 38 L80 40'],
+  j: ['M97 60 L97 127 A17 17 0 0 1 63 127', 'M97 38 L97 40'],
+  k: ['M60 18 L60 102', 'M100 60 L60 90', 'M76 78 L100 102'],
+  l: ['M80 18 L80 102'],
+  m: ['M44 60 L44 102', 'M44 81 A18 21 0 0 1 80 81 L80 102', 'M80 81 A18 21 0 0 1 116 81 L116 102'],
+  n: ['M60 60 L60 102', shoulder],
+  o: ['M80 60 A21 21 0 0 0 80 102 A21 21 0 0 0 80 60 Z'],
+  p: ['M59 60 L59 144', bowlLeft],
+  q: [bowlRight, 'M101 60 L101 144'],
+  r: ['M66 60 L66 102', 'M66 81 A21 21 0 0 1 87 60 L94 60'],
+  s: ['M94 66 C90 62 85 60 79 60 C70 60 65 64 65 70 C65 76 70 78 80 81 C90 84 96 86 96 92 C96 98 90 102 80 102 C73 102 68 100 64 96'],
+  t: ['M74 32 L74 90 A12 12 0 0 0 86 102 L94 102', 'M59 60 L95 60'],
+  u: ['M60 60 L60 81 A20 21 0 0 0 100 81', 'M100 60 L100 102'],
+  v: ['M59 60 L80 102 L101 60'],
+  w: ['M44 60 L62 102 L80 69 L98 102 L116 60'],
+  x: ['M60 60 L100 102', 'M100 60 L60 102'],
+  y: ['M59 60 L80 102', 'M101 60 L66 130 Q59 144 47 144'],
+  z: ['M60 60 L100 60 L60 102 L100 102'],
 }
 
 export function getLetterStrokes(letter, form = 'capital') {
@@ -78,4 +82,18 @@ export function getLetterStrokes(letter, form = 'capital') {
 export function getStartPosition(d) {
   const found = d.match(/^M\s*([\d.]+)\s+([\d.]+)/)
   return found ? [Number(found[1]), Number(found[2])] : [0, 0]
+}
+
+// Keep labels clear of the ink. Two strokes may share a pen-down point
+// (the upper-left corner of E, for example), but never share a label.
+export function strokeLabelPosition(letter, index, x, y) {
+  if (letter === 'i') return [x - 13, y]
+  if (letter === 'Y' && index === 1) return [x, y - 17]
+  if (letter === 'K' && index === 2) return [x - 12, y - 5]
+  if (letter === 'Q' && index === 1) return [x - 13, y]
+  if (letter === 'R' && index === 2) return [x - 9, y + 11]
+  if (letter === 'k' && index === 2) return [x - 1, y + 14]
+  if (letter === 'm' && index === 2) return [x + 13, y]
+  if (x === 80 || (index === 1 && 'BDEFJPR'.includes(letter))) return [x, y - 12]
+  return [x + (x < 80 ? -13 : 13), y]
 }

@@ -537,8 +537,8 @@ test('Learn uses blue for selection and focus and Profile picks the top toggle s
   assert.match(selectorStyle, /\.aw-language-toggle\[data-active-side="support"\] \.aw-language-thumb\s*\{\s*transform:translateX\(100%\)/)
   assert.match(selectorStyle, /\.aw-language-option\[aria-pressed="true"\]\s*\{\s*color:#fff/)
   assert.match(selectorStyle, /\.aw-language-option:focus-visible/)
-  assert.match(path, /\.rl-vertical-stage-button\[aria-pressed="true"\]/)
-  assert.match(path, /\.rl-topic-list button\[aria-pressed="true"\]/)
+  assert.match(path, /\.rl-vertical-stage-button\[aria-current="page"\]/)
+  assert.match(path, /\.rl-unit-bar/)
   assert.match(path, /\.rl-vertical-lesson\.is-current[^\n]*\{ color:#285bcc; background:#eef3ff;/)
   assert.match(path, /\.rl-picker:focus-within/)
   assert.match(home, /\.ah-option:focus-visible \{ outline:3px solid #8bb0ef/)
@@ -631,7 +631,7 @@ test('Social Fluency uses illustrated people and Home actions stay close', () =>
   assert.match(home, /href:'#\/courses\?social'/)
 })
 
-test('Learn shows only the selected topic’s chapters and resumes each of the 35 topics', async () => {
+test('Learn shows every chapter in the current unit with one selector and no topic level', async () => {
   const { createServer } = await import('vite')
   const { createElement } = await import('react')
   const { renderToStaticMarkup } = await import('react-dom/server')
@@ -643,18 +643,19 @@ test('Learn shows only the selected topic’s chapters and resumes each of the 3
       renderToStaticMarkup(createElement(Courses, { learning: { ...emptyLearning, last }, route: { path } }))
     const all = []
     for (const unit of socialUnits) {
-      for (const topic of unit.subunits) {
-        const last = topic.lessons.at(-1)
+      const lessons = unit.subunits.flatMap(group => group.lessons)
+      for (const last of [lessons[0], lessons.at(-1)]) {
         const html = render(`/lesson/${last.lessonNumber}/practice`)
         const links = Array.from(html.matchAll(/href="#\/lesson\/(\d+)\/study"/g), match => match[1])
-        assert.deepEqual(links, [...topic.lessons.map(lesson => lesson.id), '146'])
+        assert.deepEqual(links, [...lessons.map(lesson => lesson.id), '146'])
         assert.match(html, new RegExp(`href="#/lesson/${last.id}/study" aria-current="location"`))
         assert.equal(html.match(/aria-current="location"/g)?.length, 1)
         assert.match(html, /type="search"/)
         assert.match(html, /href="#\/courses\?application"/)
-        assert.doesNotMatch(html, /aria-expanded|rl-tree-node/)
-        all.push(...links.slice(0, -1).map(Number))
+        assert.doesNotMatch(html, /aria-expanded|rl-tree-node|rl-topic-/)
+        assert.equal(html.match(/<select\b/g)?.length, 1)
       }
+      all.push(...lessons.map(lesson => lesson.lessonNumber))
     }
     assert.deepEqual(all, Array.from({ length: 145 }, (_, i) => i + 1))
     const foundation = render('/lesson/06/study', '/courses?foundation')

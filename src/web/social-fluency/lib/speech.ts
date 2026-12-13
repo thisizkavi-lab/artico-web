@@ -105,7 +105,9 @@ let activeToken = 0;
 let activeTimer: number | null = null;
 let activeAudio: HTMLAudioElement | null = null;
 let activeAudioPlaying = false;
-let preparedAudio: { url: string; element: HTMLAudioElement } | null = null;
+// Each mounted conversation holds one warm line until playback consumes it.
+// Opening a second scene must not evict the first scene's recording.
+const preparedAudio = new Map<string, HTMLAudioElement>();
 let activeRecordingId: string | undefined;
 let activeCancel: (() => void) | undefined;
 let browserVoicesObserved = false;
@@ -396,31 +398,28 @@ function recordingElement(url: string): HTMLAudioElement {
   return audio;
 }
 
-function discardPreparedAudio(): void {
-  const audio = preparedAudio?.element;
-  preparedAudio = null;
-  if (!audio) return;
-  audio.removeAttribute('src');
-  audio.load();
-}
-
 export function prepareRecordedSpeech(id: string, text: string): () => void {
   const group = groupForSocialRecording(id);
   if (!group) return () => {};
   let cancelled = false;
-  let element: HTMLAudioElement | undefined;
+  let release: (() => void) | undefined;
   void loadRecordingGroup(group).then(() => {
-    if (cancelled || activeAudio) return;
+    if (cancelled || activeRecordingId === id) return;
     const clip = recordedClip(group, id, normalizeSpokenText(text));
-    if (!clip || clip.url === preparedAudio?.url) return;
-    discardPreparedAudio();
-    element = recordingElement(clip.url);
-    preparedAudio = { url: clip.url, element };
+    if (!clip || preparedAudio.has(clip.url)) return;
+    const element = recordingElement(clip.url);
+    preparedAudio.set(clip.url, element);
+    release = () => {
+      if (preparedAudio.get(clip.url) !== element) return;
+      preparedAudio.delete(clip.url);
+      element.removeAttribute('src');
+      element.load();
+    };
   }).catch(() => {});
 
   return () => {
     cancelled = true;
-    if (element && preparedAudio?.element === element) discardPreparedAudio();
+    release?.();
   };
 }
 
@@ -475,12 +474,10 @@ function playRecording(url: string, token: number, opts: SpeakOptions): void {
     if (replay?.url === url && replay.element && !replay.element.error) {
       audio = replay.element;
       if (audio.currentTime > 0) audio.currentTime = 0;
-    } else if (preparedAudio?.url === url) {
-      audio = preparedAudio.element;
-      preparedAudio = null;
     } else {
-      discardPreparedAudio();
-      audio = recordingElement(url);
+      const buffered = preparedAudio.get(url);
+      preparedAudio.delete(url);
+      audio = buffered && !buffered.error ? buffered : recordingElement(url);
     }
     if (replay) {
       replay.url = url;
@@ -497,10 +494,12 @@ function playRecording(url: string, token: number, opts: SpeakOptions): void {
   activeCancel = opts.onCancel;
   const resumeAt = opts.startAt ?? 0;
   if (resumeAt > 0) {
-    audio.onloadedmetadata = () => {
+    const seek = () => {
       if (!Number.isFinite(audio.duration)) return;
       audio.currentTime = Math.max(0, Math.min(resumeAt, audio.duration - 0.01));
     };
+    if (audio.readyState >= 1) seek();
+    else audio.onloadedmetadata = seek;
   }
   let startedNotified = false;
   audio.onplaying = () => {

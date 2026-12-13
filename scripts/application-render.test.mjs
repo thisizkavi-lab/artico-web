@@ -358,7 +358,10 @@ test('Application directories preserve course access with minimal navigation', {
     assert.deepEqual(entry, { path:'/courses?application', page:'courses' }, 'the old Application entry opens Learn')
     const learn = renderToStaticMarkup(createElement(LanguageProvider, null,
       createElement(Courses, { route:entry, learning:{ last:null } })))
-    assert.match(learn, /<h1>Application<\/h1>/)
+    assert.match(learn, /Choose your next step\./)
+    assert.match(learn, /href="#\/courses\?application" aria-current="page"/)
+    assert.match(learn, /href="#\/courses\?social"/)
+    assert.match(learn, /href="#\/courses\?foundation"/)
     const groups = [...learn.matchAll(/<section\b[^>]*>[\s\S]*?<\/section>/g)].map(match => match[0])
     assert.equal(groups.length, 2)
     assert.match(groups[0], /Work &amp; study/)

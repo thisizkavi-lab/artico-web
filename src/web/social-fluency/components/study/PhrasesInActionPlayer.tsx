@@ -162,6 +162,14 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   const sceneWorldRef = useRef<HTMLDivElement>(null);
   const use3DStage = mount3DStage && stageReady;
 
+  // Load only each conversation's opening line with the lesson. As soon as
+  // playback starts, its slot can be used to buffer the next speaker.
+  const [warmTurnIdx, setWarmTurnIdx] = useState(0);
+  const warmTurn = turns[warmTurnIdx] ?? turns[0];
+  useEffect(() => {
+    if (warmTurn) return prepareRecordedSpeech(warmTurn.id, warmTurn.spokenText);
+  }, [warmTurn?.id, warmTurn?.spokenText]);
+
   useEffect(() => {
     const scene = sceneWorldRef.current;
     if (!scene || typeof IntersectionObserver === 'undefined') {
@@ -170,20 +178,9 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     }
 
     const viewport = scene.closest('main');
-    if (!isArticoIOS) {
-      const observer = new IntersectionObserver(([entry]) => {
-        if (!entry.isIntersecting) return;
-        observer.disconnect();
-        setMount3DStage(detectClientWebGL());
-      }, { root: viewport, rootMargin: '560px 0px' });
-      observer.observe(scene);
-      return () => observer.disconnect();
-    }
-
     const scrollTarget = viewport ?? window;
     let nearViewport = false;
     let timer: number | undefined;
-    let releasePreparedSpeech: (() => void) | undefined;
     const prepareStage = () => {
       window.clearTimeout(timer);
       if (!nearViewport) return;
@@ -194,29 +191,21 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
         }
         observer.disconnect();
         scrollTarget.removeEventListener('scroll', prepareStage);
-        setMount3DStage(true);
+        setMount3DStage(isArticoIOS || detectClientWebGL());
       }, 120);
     };
     const observer = new IntersectionObserver(([entry]) => {
-      const first = turns[0];
-      if (entry.isIntersecting && !nearViewport && first) {
-        releasePreparedSpeech = prepareRecordedSpeech(first.id, first.spokenText);
-      } else if (!entry.isIntersecting && nearViewport) {
-        releasePreparedSpeech?.();
-        releasePreparedSpeech = undefined;
-      }
       nearViewport = entry.isIntersecting;
       prepareStage();
-    }, { root: viewport, rootMargin: '240px 0px' });
+    }, { root: viewport, rootMargin: isArticoIOS ? '240px 0px' : '560px 0px' });
     observer.observe(scene);
     scrollTarget.addEventListener('scroll', prepareStage, { passive: true });
     return () => {
       observer.disconnect();
       window.clearTimeout(timer);
       scrollTarget.removeEventListener('scroll', prepareStage);
-      releasePreparedSpeech?.();
     };
-  }, [turns]);
+  }, [block.id]);
 
   const playSessionRef = useRef<number>(0);
   const advanceTimerRef = useRef<number | null>(null);
@@ -274,6 +263,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     setLiveTurnFrac(0);
     setStatus('idle');
     setCurrentTurnIdx(0);
+    setWarmTurnIdx(0);
     resumeAtRef.current = 0;
     progressRef.current = 0;
     setPlayProgress(0);
@@ -285,6 +275,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     const matchIdx = turns.findIndex((t) => t.id === highlightedLineId);
     if (matchIdx >= 0) {
       setCurrentTurnIdx(matchIdx);
+      setWarmTurnIdx(matchIdx);
     }
   }, [highlightedLineId, turns]);
 
@@ -378,26 +369,24 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       const turn = turns[turnIdx];
       if (!turn) return;
 
+      const finish = () => {
+        if (playSessionRef.current !== token) return;
+        clearTimers();
+        setIsSpeechActive(false);
+        setLiveTurnFrac(0);
+      };
       speak(turn.spokenText, {
         recordingId: turn.id,
         speakerIndex: turn.speakerIndex,
         onStart: () => {
           if (playSessionRef.current !== token) return;
           setIsSpeechActive(true);
+          setWarmTurnIdx((turnIdx + 1) % turns.length);
           startLiveSyncLoop(turnIdx, token, false);
         },
-        onEnd: () => {
-          if (playSessionRef.current !== token) return;
-          clearTimers();
-          setIsSpeechActive(false);
-          setLiveTurnFrac(0);
-        },
-        onError: () => {
-          if (playSessionRef.current !== token) return;
-          clearTimers();
-          setIsSpeechActive(false);
-          setLiveTurnFrac(0);
-        },
+        onEnd: finish,
+        onError: finish,
+        onCancel: finish,
       });
     },
     [turns, clearTimers, startLiveSyncLoop]
@@ -470,10 +459,21 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
         onStart: () => {
           if (playSessionRef.current !== sessionToken) return;
           setIsSpeechActive(true);
+          setWarmTurnIdx((startIdx + 1) % turns.length);
           startLiveSyncLoop(startIdx, sessionToken, true);
         },
         onEnd: handleTurnFinished,
         onError: handleTurnFinished,
+        onCancel: () => {
+          // Another player took the shared audio channel. Stop animating
+          // this speaker and make their interrupted turn ready to retry.
+          if (playSessionRef.current !== sessionToken) return;
+          clearTimers();
+          setStatus('paused');
+          setWarmTurnIdx(startIdx);
+          setIsSpeechActive(false);
+          setLiveTurnFrac(0);
+        },
       });
     },
     [turns, turnRanges, clearTimers, startLiveSyncLoop]
@@ -486,6 +486,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       resumeAtRef.current = 0;
     } else {
       resumeAtRef.current = turn ? recordedSpeechPosition(turn.id) : 0;
+      setWarmTurnIdx(currentTurnIdx);
     }
     playSessionRef.current += 1;
     clearTimers();

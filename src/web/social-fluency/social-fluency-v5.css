@@ -2447,40 +2447,8 @@ mark.ar-key-highlight:nth-of-type(even) {
   }
 }
 
-.ip-page .ar-page .ar-section-heading.has-inline-scene {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
 .ar-section-heading-copy {
-  flex: 1;
   min-width: 0;
-}
-
-.ar-section-head-art {
-  width: 158px;
-  max-width: 158px;
-  flex-shrink: 0;
-}
-
-.ar-section-head-art > svg {
-  max-width: 100%;
-}
-
-@media (width <= 640px) {
-  .ip-page .ar-page .ar-section-heading.has-inline-scene {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-  }
-
-  .ar-section-head-art {
-    width: 140px;
-    max-width: 140px;
-    align-self: center;
-  }
 }
 
 /* 6. Compact iMessage-Style Arrow Exchanges (`PhraseClustersCard`) */

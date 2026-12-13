@@ -1,0 +1,60 @@
+name: Capture complete Social Fluency scene atlas
+on:
+  push:
+    branches: [scene-visual-polish]
+    paths: ['scripts/capture-all-scenes.py', '.github/workflows/full-scene-atlas.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        include:
+          - first: 1
+            last: 15
+          - first: 16
+            last: 30
+          - first: 31
+            last: 45
+          - first: 46
+            last: 60
+          - first: 61
+            last: 75
+          - first: 76
+            last: 90
+          - first: 91
+            last: 105
+          - first: 106
+            last: 120
+          - first: 121
+            last: 135
+          - first: 136
+            last: 145
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.9.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lessons
+      - run: |
+          python -m pip install playwright pillow
+          python -m playwright install --with-deps chromium
+      - name: Capture every desktop turn
+        run: |
+          pnpm exec vite --host 127.0.0.1 > /tmp/artico-vite.log 2>&1 &
+          python scripts/capture-all-scenes.py --first ${{ matrix.first }} --last ${{ matrix.last }} --all-turns
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scene-atlas-${{ matrix.first }}-${{ matrix.last }}
+          path: reports/full-scene-review/

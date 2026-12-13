@@ -429,7 +429,7 @@ jobs:
           PAGES_ARTIFACT: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
         run: |
           for i in $(seq 1 20); do
-            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq '[.artifacts[] | select(.name == env.PAGES_ARTIFACT and .expired == false)] | length' || echo 0)
+            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" | jq -r --arg name "$PAGES_ARTIFACT" '[.artifacts[] | select(.name == $name and .expired == false)] | length' || echo 0)
             if [ "$count" = 1 ]; then exit 0; fi
             sleep 3
           done

@@ -32,7 +32,9 @@ try {
           for (const [who, cue] of Object.entries(cues)) {
             assert.ok(names.includes(who), block.id + ': unknown actor ' + who);
             for (const [key, value] of Object.entries(cue)) assert.ok(Number.isFinite(value) && (key === 'pitch' || key === 'roll' ? Math.abs(value) <= .6 : value >= 0 && value <= 1));
-            assert.deepEqual(sceneActorCue(block.id, block.id + ':' + turn, who), cue);
+            const {focus,...resolved}=sceneActorCue(block.id, block.id + ':' + turn, who);
+            assert.deepEqual(resolved, cue);
+            if(focus)assert.equal(typeof focus,'string');
           }
         }
         const roles = castForScene(actors);
@@ -75,6 +77,10 @@ try {
     const scene=new THREE.Scene(), env=populateEnvironment3D(scene,plan);
     assert.equal(plan.setKind,kind,id);
     assert.ok(env.getObjectByName('set-'+kind),id);
+    for(const turn of item.dialogue)for(const actor of item.actors){
+      const cue=sceneActorCue(id, id+':'+turn.id, actor.who);
+      if(cue?.focus)assert.ok(env.getObjectByName(cue.focus),id+': missing gaze object '+cue.focus);
+    }
     if(kind==='hair-salon') assert.ok(env.getObjectByName('salon-chair'),id);
     if(kind==='apartment-tour') assert.ok(env.getObjectByName('in-unit-washer'),id);
     if(kind==='deli') assert.ok(env.getObjectByName('sliced-turkey'),id);

@@ -21,6 +21,7 @@ import {
   speak,
   stopSpeech,
 } from '../../lib/speech';
+import { useSpeechIntent } from '../../lib/useSpeechIntent';
 import { PlayOrSpeakerSvg, renderRichInline } from './StudyBlocks';
 import { resolveBackdropTheme, type CharacterPose } from './StageCharacters';
 import type { ActorScreenAnchor3D } from './stage3d/Stage3DWorld';
@@ -122,13 +123,17 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   showInActionBadge = false,
 }) => {
   const ui = UI_STRINGS[lang];
+  const warm = useSpeechIntent();
   const turns = block.turns;
 
   const [status, setStatus] = useState<PlaybackStatus>('idle');
   const [currentTurnIdx, setCurrentTurnIdx] = useState<number>(0);
   const [isSpeechActive, setIsSpeechActive] = useState<boolean>(false);
-  const [liveTurnFrac, setLiveTurnFrac] = useState<number>(0);
-  const [playProgress, setPlayProgress] = useState<number>(0);
+  const [sentenceIndex, setSentenceIndex] = useState(0);
+  const liveTurnRef = useRef(0);
+  const syncBarRef = useRef<HTMLSpanElement>(null);
+  const playButtonRef = useRef<HTMLButtonElement>(null);
+  const ringRef = useRef<SVGCircleElement>(null);
   const [mount3DStage, setMount3DStage] = useState(false);
   const [stageReady, setStageReady] = useState(false);
   const [actorAnchors, setActorAnchors] = useState<
@@ -155,20 +160,20 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       return;
     }
 
-    // Prepare the 3D scene as it approaches, even during continuous scrolling.
-    // Only a pending audio start takes priority. Play never switches renderers.
+    // Skip scenes that pass straight through the preload zone on a long scroll.
+    // The transcript and playback stay available throughout preparation.
     let timer: number | undefined;
     const prepareStage = () => {
       if (isRecordedSpeechStarting()) {
         timer = window.setTimeout(prepareStage, 80);
         return;
       }
+      observer.disconnect();
       setMount3DStage(true);
     };
     const observer = new IntersectionObserver(([entry]) => {
-      if (!entry?.isIntersecting) return;
-      observer.disconnect();
-      prepareStage();
+      window.clearTimeout(timer);
+      if (entry?.isIntersecting) timer = window.setTimeout(prepareStage, 80);
     }, {
       root: scene.closest('main'),
       rootMargin: isArticoIOS ? '480px 0px' : '900px 0px',
@@ -186,6 +191,23 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   const rafRef = useRef<number | null>(null);
   const progressRef = useRef<number>(0);
   const resumeAtRef = useRef<number>(0);
+
+  // Only these two small indicators change on audio ticks. Keeping the clock
+  // out of React state avoids reconciling actors, text and controls every frame.
+  const paintRing = useCallback((value: number) => {
+    progressRef.current = value;
+    const arc = ringRef.current;
+    if (arc) {
+      arc.style.strokeDashoffset = String(PLAY_RING_CIRCUMFERENCE * (1 - value));
+      arc.style.opacity = value > 0.001 ? '1' : '0';
+    }
+    if (playButtonRef.current) playButtonRef.current.dataset.progress = String(Math.round(value * 100));
+  }, []);
+
+  const resetTurn = useCallback(() => {
+    liveTurnRef.current = 0;
+    setSentenceIndex(0);
+  }, []);
 
   // Weighted turn progress intervals for top-right circular ring
   const turnRanges = useMemo(() => {
@@ -233,14 +255,13 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     clearTimers();
     stopSpeech();
     setIsSpeechActive(false);
-    setLiveTurnFrac(0);
+    resetTurn();
     setStatus('idle');
     setCurrentTurnIdx(0);
     setWarmTurnIdx(0);
     resumeAtRef.current = 0;
-    progressRef.current = 0;
-    setPlayProgress(0);
-  }, [block.id, turns.length, clearTimers]);
+    paintRing(0);
+  }, [block.id, turns.length, clearTimers, paintRing, resetTurn]);
 
   // Jump stage to deep-linked highlightedLineId if triggered from a phrase shelf
   useEffect(() => {
@@ -294,13 +315,19 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       const range = turnRanges[idx];
       const fallbackDurationMs = range?.durationMs ?? 1600;
       const startedAt = window.performance.now();
+      const sentences = splitSentencesForBubble(turns[idx]?.en ?? '');
+      const weights = sentences.map(sentence => Math.max(4, sentence.length));
+      const total = weights.reduce((sum, weight) => sum + weight, 0);
+      let cumulative = 0;
+      const boundaries = weights.slice(0, -1).map(weight => (cumulative += weight) / total);
+      let currentSentence = 0;
       let lastReportedFrac = -1;
       let lastUpdate = 0;
 
       const tick = (now: number) => {
         if (playSessionRef.current !== sessionToken) return;
         rafRef.current = window.requestAnimationFrame(tick);
-        if (isArticoIOS && now - lastUpdate < 48) return;
+        if (now - lastUpdate < (isArticoIOS ? 48 : 30)) return;
         lastUpdate = now;
         const snap = getLiveSpeechSync(false);
         let frac: number;
@@ -316,18 +343,27 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
         if (Math.abs(frac - lastReportedFrac) >= 0.014) {
           lastReportedFrac = frac;
-          setLiveTurnFrac(frac);
+          liveTurnRef.current = frac;
+          const bar = syncBarRef.current;
+          if (bar) bar.style.transform = `scaleX(${Math.max(0.04, frac)})`;
+          if (boundaries.length) {
+            let next = 0;
+            while (next < boundaries.length && frac > boundaries[next]!) next++;
+            if (next !== currentSentence) {
+              currentSentence = next;
+              setSentenceIndex(next);
+            }
+          }
           if (updateGlobalRing && range) {
             const ringVal = range.start + (range.end - range.start) * frac;
-            progressRef.current = ringVal;
-            setPlayProgress(ringVal);
+            paintRing(ringVal);
           }
         }
       };
 
       rafRef.current = window.requestAnimationFrame(tick);
     },
-    [turnRanges]
+    [turnRanges, turns, paintRing]
   );
 
   const speakSingleTurn = useCallback(
@@ -337,7 +373,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       clearTimers();
       stopSpeech();
       setIsSpeechActive(false);
-      setLiveTurnFrac(0);
+      resetTurn();
 
       const turn = turns[turnIdx];
       if (!turn) return;
@@ -346,9 +382,10 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
         if (playSessionRef.current !== token) return;
         clearTimers();
         setIsSpeechActive(false);
-        setLiveTurnFrac(0);
+        resetTurn();
       };
       speak(turn.spokenText, {
+        analyse: !textMessage,
         recordingId: turn.id,
         speakerIndex: turn.speakerIndex,
         onStart: () => {
@@ -362,7 +399,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
         onCancel: finish,
       });
     },
-    [turns, clearTimers, startLiveSyncLoop]
+    [turns, clearTimers, startLiveSyncLoop, textMessage, resetTurn]
   );
 
   // Auto-play conversation from startIdx with sound-locked ring & turn advancement
@@ -371,20 +408,18 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       clearTimers();
       stopSpeech();
       setIsSpeechActive(false);
-      setLiveTurnFrac(0);
+      resetTurn();
 
       if (startIdx >= turns.length) {
         setStatus('completed');
-        progressRef.current = 0;
-        setPlayProgress(0);
+        paintRing(0);
         return;
       }
 
       const startRange = turnRanges[startIdx];
       const baseProgress = startRange ? Math.max(0.01, startRange.start) : 0.01;
       if (startIdx === 0 || progressRef.current >= 0.98) {
-        progressRef.current = baseProgress;
-        setPlayProgress(baseProgress);
+        paintRing(baseProgress);
       }
 
       setCurrentTurnIdx(startIdx);
@@ -398,12 +433,11 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
         if (playSessionRef.current !== sessionToken) return;
         clearTimers();
         setIsSpeechActive(false);
-        setLiveTurnFrac(0);
+        resetTurn();
 
         const range = turnRanges[startIdx];
         if (range) {
-          progressRef.current = range.end;
-          setPlayProgress(range.end);
+          paintRing(range.end);
         }
 
         if (startIdx + 1 < turns.length) {
@@ -412,20 +446,19 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
             runFromTurn(startIdx + 1);
           }, 220);
         } else {
-          progressRef.current = 1;
-          setPlayProgress(1);
+          paintRing(1);
           setStatus('completed');
           if (typeof window !== 'undefined') {
             finishResetTimerRef.current = window.setTimeout(() => {
               finishResetTimerRef.current = null;
-              progressRef.current = 0;
-              setPlayProgress(0);
+              paintRing(0);
             }, 340);
           }
         }
       };
 
       speak(turn.spokenText, {
+        analyse: !textMessage,
         recordingId: turn.id,
         startAt: resumeAt,
         speakerIndex: turn.speakerIndex,
@@ -445,11 +478,11 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
           setStatus('paused');
           setWarmTurnIdx(startIdx);
           setIsSpeechActive(false);
-          setLiveTurnFrac(0);
+          resetTurn();
         },
       });
     },
-    [turns, turnRanges, clearTimers, startLiveSyncLoop]
+    [turns, turnRanges, clearTimers, startLiveSyncLoop, textMessage, resetTurn, paintRing]
   );
 
   const pausePlayback = useCallback(() => {
@@ -465,9 +498,9 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     clearTimers();
     stopSpeech();
     setIsSpeechActive(false);
-    setLiveTurnFrac(0);
+    resetTurn();
     setStatus('paused');
-  }, [clearTimers, currentTurnIdx, turns]);
+  }, [clearTimers, currentTurnIdx, turns, resetTurn]);
 
   const handleTogglePlay = useCallback(() => {
     if (status === 'playing') {
@@ -480,10 +513,9 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       runFromTurn(currentTurnIdx, resumeAt);
       return;
     }
-    progressRef.current = 0.01;
-    setPlayProgress(0.01);
+    paintRing(0.01);
     runFromTurn(0);
-  }, [status, pausePlayback, currentTurnIdx, runFromTurn]);
+  }, [status, pausePlayback, currentTurnIdx, runFromTurn, paintRing]);
 
   const handleStepToTurn = useCallback(
     (targetIdx: number) => {
@@ -494,12 +526,11 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       resumeAtRef.current = 0;
       setCurrentTurnIdx(targetIdx);
       const nextProgress = turnRanges[targetIdx]?.start ?? 0;
-      progressRef.current = nextProgress;
-      setPlayProgress(nextProgress);
+      paintRing(nextProgress);
       setStatus('paused');
       speakSingleTurn(targetIdx);
     },
-    [turns.length, clearTimers, turnRanges, speakSingleTurn]
+    [turns.length, clearTimers, turnRanges, speakSingleTurn, paintRing]
   );
 
   const handleReplayCurrentLine = useCallback(() => {
@@ -657,19 +688,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     [activeTurn?.en]
   );
 
-  const activeSentenceIdx = useMemo(() => {
-    if (!isSpeechActive || bubbleSentences.length <= 1) return -1;
-    const lengths = bubbleSentences.map((s) => Math.max(4, s.length));
-    const totalLen = lengths.reduce((a, b) => a + b, 0) || 1;
-    let acc = 0;
-    for (let i = 0; i < lengths.length; i++) {
-      acc += lengths[i]!;
-      if (liveTurnFrac <= acc / totalLen || i === lengths.length - 1) {
-        return i;
-      }
-    }
-    return 0;
-  }, [isSpeechActive, bubbleSentences, liveTurnFrac]);
+  const activeSentenceIdx = isSpeechActive && bubbleSentences.length > 1 ? sentenceIndex : -1;
 
   const playBtnTitle = isPlaying
     ? 'Pause'
@@ -774,7 +793,8 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
             title={playBtnTitle}
             aria-label={`${playBtnTitle}: ${titleText}`}
             aria-pressed={isPlaying}
-            data-progress={Math.round(playProgress * 100)}
+            ref={playButtonRef}
+            data-progress="0"
             onClick={handleTogglePlay}
           >
             <svg className="ar-play-ring" viewBox="0 0 44 44" aria-hidden="true">
@@ -785,13 +805,14 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
                 r={PLAY_RING_RADIUS}
               />
               <circle
+                ref={ringRef}
                 className="ar-play-ring-arc"
                 cx="22"
                 cy="22"
                 r={PLAY_RING_RADIUS}
                 strokeDasharray={PLAY_RING_CIRCUMFERENCE}
-                strokeDashoffset={PLAY_RING_CIRCUMFERENCE * (1 - playProgress)}
-                style={{ opacity: playProgress > 0.001 ? 1 : 0 }}
+                strokeDashoffset={PLAY_RING_CIRCUMFERENCE}
+                style={{ opacity: 0 }}
               />
             </svg>
             <span className="ar-play-core" aria-hidden="true">
@@ -819,7 +840,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
               activeSpokenText={activeTurn?.spokenText || activeTurn?.en || ''}
               activeTurnKey={`${block.id}:${activeTurn?.id ?? currentTurnIdx}`}
               isSpeechActive={isSpeechActive}
-              turnProgress={isSpeechActive ? liveTurnFrac : null}
+              turnProgressRef={liveTurnRef}
               onActorAnchors={setActorAnchors}
               onReadyChange={setStageReady}
             />
@@ -866,6 +887,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
                   id={current ? `line-${turn.id}` : undefined}
                   type="button"
                   className="pia-dialogue-turn"
+                  {...warm(turn.id, turn.spokenText)}
                   data-side={textMessage ? turn.side : undefined}
                   aria-current={current ? 'true' : undefined}
                   onClick={current ? handleReplayCurrentLine : () => handleStepToTurn(index)}
@@ -939,10 +961,9 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
               {isSpeechActive && (
                 <span
+                  ref={syncBarRef}
                   className="pia-bubble-sync-bar"
-                  style={{
-                    transform: `scaleX(${Math.min(1, Math.max(0.04, liveTurnFrac))})`,
-                  }}
+                  style={{ transform: 'scaleX(0.04)' }}
                   aria-hidden="true"
                 />
               )}

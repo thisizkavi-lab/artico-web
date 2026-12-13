@@ -57,6 +57,9 @@ export const castModelURL = (model: Wardrobe) => root + model + '.glb';
 const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
 const models = new Map<AvatarKey, Promise<{ source: THREE.Group; clips: Motions; scale: number }>>();
 const motionSets = new Map<Rig, Promise<Motions>>();
+// The director reuses the same handful of opening poses across chapters.
+// Cache scalar bounds only, never a live rig or animation state.
+const openingBounds = new Map<string, { min: number; max: number }>();
 
 // Reuse immutable assets, while allowing a retry on the next mount after a network error.
 function cached<K, T>(cache: Map<K, Promise<T>>, id: K, load: () => Promise<T>): Promise<T> {
@@ -162,16 +165,18 @@ export type InstantiatedActor3D = Awaited<ReturnType<typeof createCastActor3D>>;
 export async function createCastActor3D(
   key: AvatarKey, pose: ActorPoseKind3D, phase: number, wardrobeKey: AvatarKey = key, footwear?: 'sneakers'
 ) {
-  const { source, clips, scale } = await template(key);
+  if (CAST_SPECS[wardrobeKey].rig !== CAST_SPECS[key].rig) {
+    throw new Error('Incompatible wardrobe: ' + key + ' / ' + wardrobeKey);
+  }
+  // Costume changes shouldn't require a second network round-trip.
+  const [{ source, clips, scale }, { source: donor }] = await Promise.all([
+    template(key), template(wardrobeKey),
+  ]);
   const rig = clone(source);
   if (wardrobeKey !== key) {
     // The eight committed GLBs use identical bone names within each sex-specific rig.
     // Transfer only the skinned outfit, preserving the original portrait, voice,
     // facial morphs and glasses. Keep the donor's inverse bind matrices.
-    if (CAST_SPECS[wardrobeKey].rig !== CAST_SPECS[key].rig) {
-      throw new Error('Incompatible wardrobe: ' + key + ' / ' + wardrobeKey);
-    }
-    const donor = (await template(wardrobeKey)).source;
     const oldBody = rig.getObjectByName('Wardrobe') as THREE.SkinnedMesh | undefined;
     const donorBody = donor.getObjectByName('Wardrobe') as THREE.SkinnedMesh | undefined;
     if (!oldBody?.isSkinnedMesh || !oldBody.parent || !donorBody?.isSkinnedMesh) {
@@ -216,7 +221,10 @@ export async function createCastActor3D(
   const talk = mixer.clipAction(clips.talk).setEffectiveWeight(0).play();
   talk.time = phase % clips.talk.duration;
   mixer.update(0);
-  const { min, max } = heightRange(group);
+  const poseKey = [key, wardrobeKey, motionForPose(pose), phase].join('/');
+  const bounds = openingBounds.get(poseKey) ?? heightRange(group);
+  openingBounds.set(poseKey, bounds);
+  const { min, max } = bounds;
   rig.position.y = -min / scale;
   if (footwear === 'sneakers') fitSneakers(group);
   // Restore the unmodified animation pose before advancing the mixer. Its

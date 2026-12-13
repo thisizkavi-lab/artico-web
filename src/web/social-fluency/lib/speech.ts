@@ -12,6 +12,8 @@ export interface SpeakOptions {
   rate?: number;
   audioUrl?: string;
   recordingId?: string;
+  /** Only a speaking 3D character needs a waveform for lip sync. */
+  analyse?: boolean;
   /** A practice card can keep its one buffered recording between plays. */
   replay?: { element?: HTMLAudioElement; url?: string };
   startAt?: number;
@@ -105,9 +107,13 @@ let activeToken = 0;
 let activeTimer: number | null = null;
 let activeAudio: HTMLAudioElement | null = null;
 let activeAudioPlaying = false;
-// Each mounted conversation holds one warm line until playback consumes it.
-// Opening a second scene must not evict the first scene's recording.
-const preparedAudio = new Map<string, HTMLAudioElement>();
+// Keep a small window of recent recordings for pause, replay, and Back.
+// Upcoming clips have their own slots so repeating a line never evicts the next one.
+const recentAudio = new Map<string, HTMLAudioElement>();
+const preparedAudio = new Map<string, { audio: HTMLAudioElement; owners: number }>();
+const MAX_RECENT = 4;
+const MAX_PREPARED = 4;
+let releaseSequenceClip: (() => void) | undefined;
 let activeRecordingId: string | undefined;
 let activeCancel: (() => void) | undefined;
 let browserVoicesObserved = false;
@@ -117,6 +123,7 @@ let sharedAudioCtx: AudioContext | null = null;
 let sharedAnalyser: AnalyserNode | null = null;
 let analyserPcmBuf: Uint8Array<ArrayBuffer> | null = null;
 let connectedAudioEl: HTMLAudioElement | null = null;
+const sources = new WeakMap<HTMLAudioElement, MediaElementAudioSourceNode>();
 
 interface LiveTtsSyncState {
   active: boolean;
@@ -156,23 +163,10 @@ function tryAttachAudioAnalyser(audio: HTMLAudioElement): void {
       analyserPcmBuf = new Uint8Array(new ArrayBuffer(sharedAnalyser.fftSize));
       sharedAnalyser.connect(sharedAudioCtx.destination);
     }
+    // Don't change output devices in the middle of a syllable. If Web Audio
+    // isn't ready, this line uses native output and the next can analyse.
     if (sharedAudioCtx.state === 'suspended') {
-      void sharedAudioCtx.resume().then(() => {
-        if (
-          sharedAudioCtx?.state === 'running' &&
-          activeAudio === audio &&
-          connectedAudioEl !== audio &&
-          sharedAnalyser
-        ) {
-          try {
-            const src = sharedAudioCtx.createMediaElementSource(audio);
-            src.connect(sharedAnalyser);
-            connectedAudioEl = audio;
-          } catch {
-            /* ignore if media element already bound or unsupported */
-          }
-        }
-      }).catch(() => {});
+      void sharedAudioCtx.resume().catch(() => {});
       return;
     }
     if (
@@ -180,7 +174,9 @@ function tryAttachAudioAnalyser(audio: HTMLAudioElement): void {
       connectedAudioEl !== audio &&
       sharedAnalyser
     ) {
-      const src = sharedAudioCtx.createMediaElementSource(audio);
+      // An element can be bound to a MediaElementSource only once.
+      const src = sources.get(audio) ?? sharedAudioCtx.createMediaElementSource(audio);
+      sources.set(audio, src);
       src.connect(sharedAnalyser);
       connectedAudioEl = audio;
     }
@@ -333,6 +329,22 @@ function buildProfiles(): void {
   profiles = built;
 }
 
+function detachRecording(audio: HTMLAudioElement): void {
+  activeAudioPlaying = false;
+  activeAudio = null;
+  activeRecordingId = undefined;
+  audio.onended = null;
+  audio.onerror = null;
+  audio.onplaying = null;
+  audio.onpause = null;
+  audio.onloadedmetadata = null;
+  audio.ontimeupdate = null;
+  if (audio === connectedAudioEl) {
+    sources.get(audio)?.disconnect();
+    connectedAudioEl = null;
+  }
+}
+
 function clearPendingAsync(): void {
   if (activeTimer !== null && typeof window !== 'undefined') {
     window.clearTimeout(activeTimer);
@@ -340,16 +352,11 @@ function clearPendingAsync(): void {
   }
   activeAudioPlaying = false;
   liveTtsSync.active = false;
+  releaseSequenceClip?.();
+  releaseSequenceClip = undefined;
   if (activeAudio !== null) {
     const previous = activeAudio;
-    activeAudio = null;
-    activeRecordingId = undefined;
-    previous.onended = null;
-    previous.onerror = null;
-    previous.onplaying = null;
-    previous.onpause = null;
-    previous.onloadedmetadata = null;
-    previous.ontimeupdate = null;
+    detachRecording(previous);
     try {
       previous.pause();
     } catch {
@@ -364,7 +371,7 @@ function clearPendingAsync(): void {
 export function stopSpeech(): void {
   activeToken += 1;
   clearPendingAsync();
-  if (isSpeechSupported()) {
+  if (browserVoicesObserved && isSpeechSupported()) {
     try {
       window.speechSynthesis.cancel();
     } catch {
@@ -398,6 +405,29 @@ function recordingElement(url: string): HTMLAudioElement {
   return audio;
 }
 
+/** Claim one shared, cancelable warm recording. Taking it for playback
+ * transfers ownership, so a hover ending or a component unmount cannot stop it. */
+export function prepareAudioURL(url: string): () => void {
+  const recent = recentAudio.get(url);
+  if (!url || (recent && !recent.error)) return () => {};
+  let slot = preparedAudio.get(url);
+  if (!slot) {
+    if (preparedAudio.size >= MAX_PREPARED) return () => {};
+    slot = { audio: recordingElement(url), owners: 0 };
+    preparedAudio.set(url, slot);
+  }
+  slot.owners++;
+  let released = false;
+  return () => {
+    if (released || preparedAudio.get(url) !== slot) return;
+    released = true;
+    if (--slot.owners > 0) return;
+    preparedAudio.delete(url);
+    slot.audio.removeAttribute('src');
+    slot.audio.load();
+  };
+}
+
 export function prepareRecordedSpeech(id: string, text: string): () => void {
   const group = groupForSocialRecording(id);
   if (!group) return () => {};
@@ -406,15 +436,7 @@ export function prepareRecordedSpeech(id: string, text: string): () => void {
   void loadRecordingGroup(group).then(() => {
     if (cancelled || activeRecordingId === id) return;
     const clip = recordedClip(group, id, normalizeSpokenText(text));
-    if (!clip || preparedAudio.has(clip.url)) return;
-    const element = recordingElement(clip.url);
-    preparedAudio.set(clip.url, element);
-    release = () => {
-      if (preparedAudio.get(clip.url) !== element) return;
-      preparedAudio.delete(clip.url);
-      element.removeAttribute('src');
-      element.load();
-    };
+    if (clip) release = prepareAudioURL(clip.url);
   }).catch(() => {});
 
   return () => {
@@ -458,34 +480,36 @@ function createUtterance(
   return u;
 }
 
-function playRecording(url: string, token: number, opts: SpeakOptions): void {
+function playRecording(url: string, token: number, opts: SpeakOptions, retry = true): void {
+  let audio: HTMLAudioElement;
   const finish = (failed = false) => {
-    if (activeToken !== token) return;
-    activeAudioPlaying = false;
-    activeAudio = null;
-    activeRecordingId = undefined;
+    if (activeToken !== token || activeAudio !== audio) return;
+    detachRecording(audio);
     activeCancel = undefined;
+    if (failed) recentAudio.delete(url);
     if (failed && opts.onError) opts.onError();
     else opts.onEnd?.();
   };
-  let audio: HTMLAudioElement;
   try {
     const replay = opts.replay;
-    if (replay?.url === url && replay.element && !replay.element.error) {
-      audio = replay.element;
-      if (audio.currentTime > 0) audio.currentTime = 0;
-    } else {
-      const buffered = preparedAudio.get(url);
-      preparedAudio.delete(url);
-      audio = buffered && !buffered.error ? buffered : recordingElement(url);
-    }
+    const buffered = (replay?.url === url && replay.element) ||
+      preparedAudio.get(url)?.audio || recentAudio.get(url);
+    preparedAudio.delete(url);
+    recentAudio.delete(url);
+    // A bound element cannot switch back to native output if the browser
+    // suspends its AudioContext between plays (e.g. after a tab switch).
+    const reusable = buffered && !buffered.error &&
+      (!sources.has(buffered) || (opts.analyse && sharedAudioCtx?.state === 'running'));
+    audio = reusable ? buffered : recordingElement(url);
+    if (audio.currentTime > 0 && !opts.startAt) audio.currentTime = 0;
     if (replay) {
       replay.url = url;
       replay.element = audio;
     }
     audio.playbackRate = opts.rate ?? (opts.slow ? 0.78 : 1);
   } catch {
-    finish(true);
+    activeCancel = undefined;
+    (opts.onError ?? opts.onEnd)?.();
     return;
   }
   activeAudio = audio;
@@ -505,10 +529,12 @@ function playRecording(url: string, token: number, opts: SpeakOptions): void {
   audio.onplaying = () => {
     if (activeAudio !== audio || activeToken !== token) return;
     activeAudioPlaying = true;
-    // Practice has no lip sync. Keep its reusable element on the native audio path.
-    if (!opts.replay) tryAttachAudioAnalyser(audio);
     if (!startedNotified) {
       startedNotified = true;
+      recentAudio.set(url, audio);
+      if (recentAudio.size > MAX_RECENT) {
+        recentAudio.delete(recentAudio.keys().next().value!);
+      }
       opts.onStart?.();
     }
   };
@@ -526,11 +552,20 @@ function playRecording(url: string, token: number, opts: SpeakOptions): void {
     if (activeAudio === audio) finish();
   };
   audio.onerror = () => {
-    if (activeAudio === audio) finish(true);
+    if (activeToken !== token || activeAudio !== audio) return;
+    // Retry a dropped network request once, never a blocked gesture or a line
+    // that has already been heard in part.
+    if (retry && !startedNotified && audio.error?.code === 2) {
+      detachRecording(audio);
+      playRecording(url, token, opts, false);
+    } else finish(true);
   };
-  void audio.play().catch(() => {
-    if (activeAudio === audio) finish(true);
-  });
+  if (opts.analyse) tryAttachAudioAnalyser(audio);
+  try {
+    void audio.play().catch(() => finish(true));
+  } catch {
+    finish(true);
+  }
 }
 
 export function recordedSpeechPosition(recordingId: string): number {
@@ -552,6 +587,7 @@ function playWithRecording(
   }
   const play = () => {
     if (activeToken !== token) return;
+    activeCancel = undefined;
     const clip = recordedClip(group, id, text);
     if (clip) playRecording(clip.url, token, opts);
     else if (isRecordingGroupComplete(group)) {
@@ -559,7 +595,12 @@ function playWithRecording(
     } else playDevice();
   };
   if (recordedClip(group, id, text)) play();
-  else void loadRecordingGroup(group).then(play);
+  else {
+    // A different control may take the audio channel while the index is
+    // still downloading. Let the interrupted control return to idle too.
+    activeCancel = opts.onCancel;
+    void loadRecordingGroup(group).then(play);
+  }
 }
 
 export function speak(text: string, opts: SpeakOptions = {}): () => void {
@@ -660,6 +701,8 @@ export function speakSequence(
   };
 
   const notifyFinish = () => {
+    releaseSequenceClip?.();
+    releaseSequenceClip = undefined;
     opts?.onEnd?.();
     opts?.onDone?.();
   };
@@ -728,6 +771,8 @@ export function speakSequence(
       }
     };
 
+    const releaseCurrent = releaseSequenceClip;
+    releaseSequenceClip = undefined;
     playWithRecording(cleaned, myToken, {
       recordingId: normalized.recordingId,
       startAt: normalized.startAt,
@@ -745,6 +790,14 @@ export function speakSequence(
       utterance.onerror = advance;
       window.speechSynthesis.speak(utterance);
     });
+    releaseCurrent?.();
+    // Fetch just one line ahead, while this phrase is playing. Don't make
+    // the listener pay network latency on top of the intended speaking gap.
+    const next = items[idx + 1];
+    if (activeToken === myToken && typeof next === 'object' &&
+        next.recordingId && !next.muteAndPauseMs) {
+      releaseSequenceClip = prepareRecordedSpeech(next.recordingId, next.text);
+    }
   };
 
   playStep(0);

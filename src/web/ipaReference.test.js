@@ -4,9 +4,44 @@ import { readFileSync } from 'node:fs'
 import { ipaGroups, allIpaSounds, getIpaSound, IPA_VOICE, IPA_VOICE_SOURCE } from './ipaSounds.js'
 import { ipaCurriculum } from './ipaCurriculum.js'
 import { foundationReading } from '../course/foundations-en.js'
+import { createPronunciationCache, pronunciationIntent } from './pronunciationAudio.js'
 
 const source = name => readFileSync(new URL(name, import.meta.url), 'utf8')
 const examples = JSON.parse(source('./ipaExamples.json'))
+
+test('Short pronunciation clips reuse a bounded set of players and never evict active sound', t => {
+  const players = []
+  const original = globalThis.Audio
+  t.after(() => {
+    if (original === undefined) delete globalThis.Audio
+    else globalThis.Audio = original
+  })
+  globalThis.Audio = class {
+    paused = true
+    constructor() { players.push(this) }
+    pause() { this.paused = true }
+    removeAttribute(name) { delete this[name] }
+    load() { this.released = true }
+  }
+  const clips = createPronunciationCache()
+  const intent = pronunciationIntent(() => clips.prepare('a.mp3'))
+  intent.onFocus()
+  intent.onPointerEnter({ pointerType: 'touch' })
+  const first = clips.get('a.mp3')
+  assert.equal(players.length, 1)
+  assert.equal(first.preload, 'auto')
+  first.paused = false
+  for (const letter of 'bcdefghijklmnopqrstuvwxyz') clips.prepare(letter + '.mp3')
+  assert.equal(players.filter(p => !p.released).length, 6)
+  assert.equal(clips.get('a.mp3'), first)
+  assert.equal(first.paused, false)
+  const failed = clips.get('z.mp3')
+  failed.error = true
+  assert.notEqual(clips.get('z.mp3'), failed)
+  assert.ok(failed.released)
+  clips.clear()
+  assert.ok(players.every(p => p.released && p.paused && !p.src))
+})
 
 test('Original American sound inventory and one-voice source remain stable', () => {
   assert.deepEqual(ipaGroups.map(group => group.id), ['consonants', 'vowels', 'diphthongs'])

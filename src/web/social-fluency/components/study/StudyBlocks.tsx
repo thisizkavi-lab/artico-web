@@ -18,6 +18,7 @@ import type {
 } from '../../types/course';
 import { resolveText, UI_STRINGS } from '../../lib/i18n';
 import { recordedSpeechPosition, speak, speakSequence, stopSpeech } from '../../lib/speech';
+import { useSpeechIntent } from '../../lib/useSpeechIntent';
 import { groupForSocialRecording, recordedClip } from '../../../recordedCourseAudio';
 import { PersonAvatar } from '../PersonAvatar';
 import { SpotArtwork } from '../SpotArtwork';
@@ -1351,6 +1352,7 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
   embedded = false,
   spatialVariant,
 }) => {
+  const warm = useSpeechIntent();
   const ui = UI_STRINGS[lang];
   const [playingLineId, setPlayingLineId] = useState<string | null>(null);
   const pausedLine = useRef<{ id: string; position: number } | null>(null);
@@ -1481,6 +1483,7 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
                                     } ${lIdx === 0 ? 'is-primary' : 'is-alt'}${
                                       isLinePlaying ? ' is-playing' : ''
                                     }${isTarget ? ' is-focused-line' : ''}`}
+                                    {...warm(line.id, line.spokenText)}
                                     aria-label={`${ui.listen}: ${line.en}`}
                                     onClick={() =>
                                       playSingleClusterLine(
@@ -1604,6 +1607,7 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
                   className={`ar-imsg-pill ${tone}${
                     isLinePlaying ? ' is-playing' : ''
                   }${isTarget ? ' is-focused-line' : ''}`}
+                  {...warm(line.id, line.spokenText)}
                   aria-label={`${ui.listen}: ${line.en}`}
                   onClick={() =>
                     playSingleClusterLine(line.id, line.spokenText, speakerIdx)
@@ -1727,6 +1731,7 @@ export const VocabCardsCard: React.FC<VocabCardsProps> = ({
   highlightedLineId,
   hideTitle = false,
 }) => {
+  const warm = useSpeechIntent();
   const ui = UI_STRINGS[lang];
   const cardTitle = resolveText(block.title, lang);
   const noteText = block.note ? resolveText(block.note, lang).trim() : '';
@@ -1802,6 +1807,7 @@ export const VocabCardsCard: React.FC<VocabCardsProps> = ({
         <button
           type="button"
           className={`ar-vocab-word-main-btn${isSpeakingWord ? ' is-playing' : ''}`}
+          {...warm(item.id + '-word', item.spokenText)}
           onClick={() => playWord(item)}
           aria-label={`${ui.hearWordLabel}: ${item.en}`}
         >
@@ -1833,6 +1839,7 @@ export const VocabCardsCard: React.FC<VocabCardsProps> = ({
           <button
             type="button"
             className={`ar-vocab-example-btn${isSpeakingEx ? ' is-playing' : ''}`}
+            {...warm(item.id + '-example', item.exampleSpokenText || item.example)}
             onClick={() => playExample(item)}
             aria-label={`${ui.hearSentenceLabel}: ${item.example}`}
           >
@@ -1929,6 +1936,7 @@ export const VocabPrepCard: React.FC<VocabPrepProps> = ({
   highlightedLineId,
   hideTitle = false,
 }) => {
+  const warm = useSpeechIntent();
   const ui = UI_STRINGS[lang];
   const titleText = resolveText(block.title, lang);
   const noteText = block.note ? resolveText(block.note, lang).trim() : '';
@@ -2034,6 +2042,7 @@ export const VocabPrepCard: React.FC<VocabPrepProps> = ({
                     }${isPlayingWord ? ' is-playing' : ''}${
                       isFocused ? ' is-focused-line' : ''
                     }`}
+                    {...warm(item.id + '-word', item.spokenText)}
                     onClick={() => playWord(item)}
                   >
                     <span lang="en" className="ar-vocab-prep-en">
@@ -2071,6 +2080,7 @@ export const VocabPrepCard: React.FC<VocabPrepProps> = ({
                   activeAudioKey === `word:${selectedItem.id}` ? ' is-playing' : ''
                 }`}
                 aria-label={`${ui.hearWordLabel}: ${selectedItem.en}`}
+                {...warm(selectedItem.id + '-word', selectedItem.spokenText)}
                 onClick={() => playWord(selectedItem)}
               >
                 <strong lang="en">{selectedItem.en}</strong>
@@ -2087,6 +2097,7 @@ export const VocabPrepCard: React.FC<VocabPrepProps> = ({
                 activeAudioKey === `ex:${selectedItem.id}` ? ' is-playing' : ''
               }`}
               aria-label={`${ui.hearSentenceLabel}: ${selectedItem.example}`}
+              {...warm(selectedItem.id + '-example', selectedItem.exampleSpokenText || selectedItem.example)}
               onClick={() => playExample(selectedItem)}
             >
               <span lang="en">

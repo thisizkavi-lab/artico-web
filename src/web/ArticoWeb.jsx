@@ -1,11 +1,15 @@
 import { breadcrumbItems, savedApplicationCourse } from './breadcrumbPaths'
 import Breadcrumbs from './Breadcrumbs.jsx'
 import { LanguageSelector, useLanguage } from './Language'
-import { Component, lazy, Suspense, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { Component, lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Button, Icon, IconButton, Modal } from './components'
 import { foundationSteps } from './content'
 import { findSocialLessonMeta, resolveLocalized } from './social-fluency/catalog'
 import { loadLearning, parseRoute, STORAGE_KEY, toggleSaved, visit } from './learning'
+import {
+  loadApplication, loadFoundation, loadHome, loadLibrary, loadOtherHalf,
+  loadProgress, loadSocialFluency, loadVocabulary,
+} from './screenLoaders'
 import './english-shell.css'
 import { getLearningStage, learningStages } from './pathway'
 import { isStaleAssetFailure, shouldRefreshStaleAssets } from './routeRecovery.js'
@@ -14,18 +18,17 @@ import { isArticoIOS, nativeNavigation } from './iosCourseHost'
 // Route-level chunks: old devices do not parse Home, Progress and the course
 // directory when opening a vocabulary lesson directly.
 const webScreens = import.meta.env.MODE === 'ios' ? null : {
-  Home: lazy(() => import('./Home')),
-  Courses: lazy(() => import('./Library').then(mod => ({ default: mod.Courses }))),
-  Progress: lazy(() => import('./Progress')),
-  PracticeLibrary: lazy(() => import('./Library').then(mod => ({ default: mod.PracticeLibrary }))),
-  Saved: lazy(() => import('./Library').then(mod => ({ default: mod.Saved }))),
+  Home: lazy(loadHome),
+  Courses: lazy(() => loadLibrary().then(mod => ({ default: mod.Courses }))),
+  Progress: lazy(loadProgress),
+  PracticeLibrary: lazy(() => loadLibrary().then(mod => ({ default: mod.PracticeLibrary }))),
+  Saved: lazy(() => loadLibrary().then(mod => ({ default: mod.Saved }))),
 }
 
-const Foundation = lazy(() => import('./Foundation'))
-const Application = import.meta.env.MODE === 'ios' ? null : lazy(() => import('./Application'))
-const Vocabulary = lazy(() => import('./Vocabulary'))
-const OtherHalfCourse = import.meta.env.MODE === 'ios' ? null : lazy(() => import('./OtherHalfCourse'))
-const loadSocialFluency = () => import('./social-fluency/SocialFluencyLesson')
+const Foundation = lazy(loadFoundation)
+const Application = import.meta.env.MODE === 'ios' ? null : lazy(loadApplication)
+const Vocabulary = lazy(loadVocabulary)
+const OtherHalfCourse = import.meta.env.MODE === 'ios' ? null : lazy(loadOtherHalf)
 const SocialFluencyLesson = lazy(loadSocialFluency)
 const destinations = [
   { id: 'home', label: 'Home', icon: 'home' },
@@ -141,7 +144,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const prevRoutePathRef = useRef(route.path)
   learningRef.current = learning
   const notify = (message) => setToast(message)
-  const save = (item) =>
+  const save = useCallback((item) =>
     update((previous) => {
       const id = typeof item === 'string' ? item : item.id
       const saved = toggleSaved(previous.saved, id)
@@ -150,7 +153,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       else if (typeof item !== 'string')
         savedDetails[id] = { id, en: item.en, ja: item.ja ?? '', chapter: item.chapter }
       return { ...previous, saved, savedDetails }
-    })
+    }), [])
   useEffect(() => {
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(learning))

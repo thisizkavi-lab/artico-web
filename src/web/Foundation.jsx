@@ -15,6 +15,7 @@ import OrientationFigure, { orientationFigures } from './OrientationFigures'
 import OrientationPractice from './OrientationPractice'
 import StudyPlan from './StudyPlan.jsx'
 import { useLetterAudio } from './useLetterAudio'
+import { pronunciationIntent } from './pronunciationAudio'
 import AlphabetRecognition from './AlphabetRecognition.jsx'
 import HandwritingWorksheets from './HandwritingWorksheets.jsx'
 import IpaReference from './IpaReference.jsx'
@@ -111,8 +112,7 @@ function AlphabetBoard({ showcase = false }) {
                   aria-pressed={selected === value}
                   data-playing={playing === letter || undefined}
                   data-paired={capital === letter || undefined}
-                  onPointerEnter={() => prepare(letter)}
-                  onFocus={() => prepare(letter)}
+                  {...pronunciationIntent(() => prepare(letter))}
                   onClick={() => {
                     setSelected(value)
                     play(letter)

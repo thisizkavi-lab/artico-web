@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState } from 'react'
+import { memo, useCallback, useEffect, useRef, useState } from 'react'
 import { foundationCopy, useFoundationLanguage } from './useFoundationLanguage'
 import { Glyph } from './LessonExperience'
 import { ipaGroups, allIpaSounds } from './ipaSounds'
 import ipaExamples from './ipaExamples.json'
 import { ipaIsolatedAudio } from './ipaIsolatedAudio'
+import { createPronunciationCache, pronunciationIntent } from './pronunciationAudio'
 import './ipa-reference.css'
 
 // The reference uses two main tables, with the less-common sounds below Vowels.
@@ -55,33 +56,40 @@ const copy = {
   },
 }
 
+function pronunciationUrl(sound, word, backup = false) {
+  if (!word) return ipaIsolatedAudio[sound.ipa]
+  const key = word.toLowerCase().replace(/[^a-z]/g, '')
+  const base = import.meta.env.BASE_URL
+  return backup ? `${base}audio/ipa-one-voice/${key}.wav` : `${base}audio/ipa-words-ga/${key}.mp3`
+}
+
 function useIpaPlayback() {
+  const [clips] = useState(createPronunciationCache)
   const audioRef = useRef(null)
   const [active, setActive] = useState(null)
   useEffect(() => () => {
-    const audio = audioRef.current
     audioRef.current = null
-    audio?.pause()
-  }, [])
+    clips.clear()
+  }, [clips])
 
-  function play(sound, word = null) {
+  const prepare = useCallback((sound, word) => {
+    clips.prepare(pronunciationUrl(sound, word))
+  }, [clips])
+
+  const play = useCallback((sound, word = null) => {
     // A new choice interrupts this clip, including an older pending request.
     audioRef.current?.pause()
     const target = { ipa: sound.ipa, word }
     setActive({ ...target, state: 'loading' })
 
-    const base = import.meta.env.BASE_URL
-    const key = word?.toLowerCase().replace(/[^a-z]/g, '')
-    const src = word ? `${base}audio/ipa-words-ga/${key}.mp3` : ipaIsolatedAudio[sound.ipa]
-    // Pages also generates the original US English WAVs. Keep them as a fallback
-    // for a missing MP3. An IPA symbol must never play a whole word instead.
-    const backup = word ? `${base}audio/ipa-one-voice/${key}.wav` : null
-
     function start(url, fallback) {
-      const audio = new Audio(url)
+      const audio = clips.get(url)
       audioRef.current = audio
+      if (!audio) return setActive({ ...target, state: 'error' })
       const failed = error => {
-        if (audioRef.current !== audio) return
+        // A rapid replay may reuse the same element before its last play()
+        // promise rejects. Only this particular attempt can start a backup.
+        if (audioRef.current !== audio || audio.onerror !== failed) return
         audioRef.current = null
         if (fallback && error?.name !== 'NotAllowedError') start(fallback)
         else setActive({ ...target, state: 'error' })
@@ -95,18 +103,24 @@ function useIpaPlayback() {
         setActive(null)
       }
       audio.onerror = failed
-      try { audio.play().catch(failed) } catch (error) { failed(error) }
+      try {
+        if (audio.currentTime) audio.currentTime = 0
+        audio.play().catch(failed)
+      } catch (error) { failed(error) }
     }
 
-    start(src, backup)
-  }
-  return { play, active }
+    // A missing example MP3 may retry the word WAV. An IPA symbol must
+    // never play a whole word instead.
+    start(pronunciationUrl(sound, word), word && pronunciationUrl(sound, word, true))
+  }, [clips])
+  return { play, prepare, active }
 }
 
 function SoundButton({ sound, l, playback, main = false }) {
   const { active, play } = playback
   const state = active?.ipa === sound.ipa && !active.word ? active.state : undefined
   return <button type="button" className={main ? 'ipa-play ipa-main-play' : 'ipa-play'}
+    {...pronunciationIntent(() => playback.prepare(sound))}
     onClick={() => play(sound)} data-audio={state} aria-busy={state === 'loading'}
     title={`${l.listen}: ${displaySymbol(sound.ipa)}`}
     aria-label={`${l.listen} /${displaySymbol(sound.ipa)}/, ${(ipaExamples[sound.ipa] || [sound.word])[0].replace(/[\[\]]/g, '')}`}>
@@ -121,6 +135,7 @@ function HighlightedExample({ example, sound, l, playback }) {
   const segments = example.split(/(\[[^\]]+\])/g).filter(Boolean)
   const state = active?.ipa === sound.ipa && active.word === word ? active.state : undefined
   return <button type="button" className="ipa-example" lang="en"
+    {...pronunciationIntent(() => playback.prepare(sound, word))}
     onClick={() => play(sound, word)} data-audio={state} aria-busy={state === 'loading'}
     title={`${l.listen}: ${word}`}
     aria-label={`${l.soundIn} ${word} (/${displaySymbol(sound.ipa)}/)`}>
@@ -149,6 +164,19 @@ function SoundExamples({ sound, l, playback }) {
   </>
 }
 
+// Only the previously active row and the new row change during playback.
+const SoundRow = memo(function SoundRow({ sound, l, active, play, prepare }) {
+  const playback = { active, play, prepare }
+  return (
+    <tr className="ipa-sound-row">
+      <th scope="row" className="ipa-symbol-cell">
+        <SoundButton sound={sound} l={l} playback={playback}/>
+      </th>
+      <td className="ipa-word"><SoundExamples sound={sound} l={l} playback={playback}/></td>
+    </tr>
+  )
+})
+
 function SoundTable({ group, title, l, playback }) {
   return (
     <section className="ipa-table-section" id={`ipa-${group.id}`}>
@@ -158,12 +186,8 @@ function SoundTable({ group, title, l, playback }) {
           <thead><tr><th scope="col">{l.symbol}</th><th scope="col">{l.word}</th></tr></thead>
           <tbody>
             {group.sounds.map(item => (
-              <tr className="ipa-sound-row" key={item.ipa}>
-                <th scope="row" className="ipa-symbol-cell">
-                  <SoundButton sound={item} l={l} playback={playback}/>
-                </th>
-                <td className="ipa-word"><SoundExamples sound={item} l={l} playback={playback}/></td>
-              </tr>
+              <SoundRow key={item.ipa} sound={item} l={l} play={playback.play} prepare={playback.prepare}
+                active={playback.active?.ipa === item.ipa ? playback.active : null}/>
             ))}
           </tbody>
         </table>
@@ -207,6 +231,7 @@ export default function IpaReference({ mode = 'study' }) {
             <div className="ipa-symbol-selector">
               {group.sounds.map(item => <button type="button" key={item.ipa}
                 aria-pressed={sound.ipa === item.ipa}
+                {...pronunciationIntent(() => playback.prepare(item))}
                 onClick={() => { setSelected(item.ipa); playback.play(item) }}>
                 {displaySymbol(item.ipa)}
               </button>)}

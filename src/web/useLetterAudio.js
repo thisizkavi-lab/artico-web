@@ -1,25 +1,16 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { createPronunciationCache } from './pronunciationAudio'
 
 const root = `${import.meta.env?.BASE_URL ?? '/'}audio/alphabet/ga-v1/`
+const letterUrl = letter => /^[A-Za-z]$/.test(letter) ? root + letter.toLowerCase() + '.mp3' : null
 
 export function useLetterAudio() {
   const [playing, setPlaying] = useState(null)
   const [error, setError] = useState(false)
-  const clips = useRef(new Map())
+  const [clips] = useState(createPronunciationCache)
   const current = useRef(null)
 
-  const prepare = useCallback((letter) => {
-    const key = letter?.toUpperCase()
-    if (!/^[A-Z]$/.test(key) || typeof Audio === 'undefined') return null
-    const cache = clips.current
-    const cached = cache.get(key)
-    if (cached && !cached.error) return cached
-    const clip = new Audio()
-    clip.preload = 'auto'
-    clip.src = root + key.toLowerCase() + '.mp3'
-    cache.set(key, clip)
-    return clip
-  }, [])
+  const prepare = useCallback(letter => clips.prepare(letterUrl(letter)), [clips])
 
   const stop = useCallback(() => {
     const clip = current.current
@@ -34,7 +25,7 @@ export function useLetterAudio() {
 
   const play = useCallback((letter) => {
     stop()
-    const clip = prepare(letter)
+    const clip = clips.get(letterUrl(letter))
     if (!clip) {
       setError(true)
       return
@@ -55,18 +46,17 @@ export function useLetterAudio() {
     } catch {
       failed()
     }
-  }, [prepare, stop])
+  }, [clips, stop])
 
   useEffect(() => {
-    const cache = clips.current
     const pause = () => { if (document.hidden) stop() }
     document.addEventListener('visibilitychange', pause)
     return () => {
       document.removeEventListener('visibilitychange', pause)
       stop()
-      cache.clear()
+      clips.clear()
     }
-  }, [stop])
+  }, [clips, stop])
 
   return { play, playing, error, stop, prepare }
 }

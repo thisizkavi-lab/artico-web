@@ -469,3 +469,95 @@ test('all 145 Social Fluency lessons open with playable dialogue and no stand-in
     await vite.close()
   }
 })
+
+test('3D cards sleep between turns, respect the display budget, and settle after playback', async (t) => {
+  const vite = await createServer({ server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
+  const originalWindow = globalThis.window
+  const originalNavigator = Object.getOwnPropertyDescriptor(globalThis, 'navigator')
+  try {
+    const { stage3DRenderHub } = await vite.ssrLoadModule('/src/web/social-fluency/components/study/stage3d/renderHub.ts')
+    for (const cores of [8, 2]) {
+      let pending = null
+      globalThis.window = {
+        devicePixelRatio: 2,
+        requestAnimationFrame(callback) {
+          assert.equal(pending, null, 'only one render loop may run')
+          pending = callback
+          return 1
+        },
+        cancelAnimationFrame() { pending = null },
+      }
+      const tick = (time) => {
+        const render = pending
+        pending = null
+        assert.ok(render, 'expected a scheduled frame')
+        render(time)
+      }
+
+      Object.defineProperty(globalThis, 'navigator', { configurable: true, value: { hardwareConcurrency: cores } })
+      const hub = new stage3DRenderHub.constructor()
+      let frames = 0, shadows = 0
+      let moving = false, visible = true, settled
+      const targetCanvas = {}
+      const renderer = {
+        shadowMap: {},
+        getContext: () => ({ isContextLost: () => false }),
+        setDrawingBufferSize() {},
+        render() {
+          frames++
+          if (this.shadowMap.needsUpdate) shadows++
+        },
+      }
+      t.mock.method(hub, 'ensureRenderer', () => ({ renderer }))
+      const id = hub.register({
+        targetCanvas, ctx2d: { drawImage() {} },
+        isVisible: () => visible,
+        isAnimating: () => moving,
+        animate: (_, __, still) => { settled = still },
+        getSize: () => ({ width: 800, height: 450 }),
+        onRenderError: () => assert.fail('frame failed'),
+      })
+      tick(0)
+      assert.equal(frames, 1)
+      assert.equal(settled, true)
+      assert.equal(pending, null)
+      assert.equal(targetCanvas.width, cores === 2 ? 800 : 1200)
+      assert.equal(hub.shadowSize, cores === 2 ? 512 : 1024)
+
+      moving = true
+      hub.markDirty(id)
+      for (let i = 0; i < 120; i++) tick(1000 + i * 1000 / 120)
+      assert.equal(frames - 1, cores === 2 ? 30 : 60)
+      assert.ok(shadows < frames / 2 && shadows > 1)
+      assert.equal(settled, false)
+      moving = false
+      tick(2000)
+      assert.equal(settled, true)
+      assert.equal(pending, null, 'settled cards must stop requesting frames')
+
+      visible = false
+      moving = true
+      const before = frames
+      hub.markDirty(id)
+      tick(2100)
+      assert.equal(frames, before)
+      assert.equal(pending, null)
+      visible = true
+      hub.markDirty(id)
+      tick(2200)
+      assert.equal(frames, before + 1)
+      // Sustained frame misses should engage the smaller pixel budget
+      // even on a computer with many CPU cores.
+      for (let i = 1; i <= 8; i++) tick(2200 + i * 50)
+      assert.equal(targetCanvas.width, 800)
+      hub.unregister(id)
+      assert.equal(pending, null)
+    }
+  } finally {
+    if (originalWindow === undefined) delete globalThis.window
+    else globalThis.window = originalWindow
+    if (originalNavigator) Object.defineProperty(globalThis, 'navigator', originalNavigator)
+    else delete globalThis.navigator
+    await vite.close()
+  }
+})

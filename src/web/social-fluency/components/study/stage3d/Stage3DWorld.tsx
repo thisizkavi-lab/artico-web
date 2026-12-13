@@ -51,7 +51,7 @@ export interface Stage3DWorldProps {
   activeTurnKey: string;
   isSpeechActive: boolean;
   /** Optional normalized [0..1] progress fallback */
-  turnProgress?: number | null;
+  turnProgressRef?: { current: number };
   onActorAnchors?: (anchors: Record<string, ActorScreenAnchor3D>) => void;
   onReadyChange?: (ready: boolean) => void;
 }
@@ -125,7 +125,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
   activeSpokenText,
   activeTurnKey,
   isSpeechActive,
-  turnProgress,
+  turnProgressRef,
   onActorAnchors,
   onReadyChange,
 }) => {
@@ -180,7 +180,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     visemeTimeline,
     activeTurnKey,
     isSpeechActive,
-    turnProgress,
+    turnProgressRef,
     speechStartedAtSec: 0,
     lastSpeechActive: false,
     lastTurnKey: '',
@@ -204,15 +204,13 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     st.visemeTimeline = visemeTimeline;
     st.activeTurnKey = activeTurnKey;
     st.isSpeechActive = isSpeechActive;
-    st.turnProgress = turnProgress;
+    st.turnProgressRef = turnProgressRef;
     st.lastSpeechActive = isSpeechActive;
     st.lastTurnKey = activeTurnKey;
 
-    if (turnOrSpeechChanged) {
+    if (turnOrSpeechChanged && stageIdRef.current !== null) {
       boostUntilMsRef.current = nowMs + 550;
-      if (stageIdRef.current !== null) {
-        stage3DRenderHub.markDirty(stageIdRef.current);
-      }
+      stage3DRenderHub.markDirty(stageIdRef.current);
     }
   }, [
     leftActors,
@@ -220,7 +218,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     visemeTimeline,
     activeTurnKey,
     isSpeechActive,
-    turnProgress,
+    turnProgressRef,
   ]);
 
   // Pause off-screen stages at 0fps while keeping their scene & avatars warm in memory
@@ -234,11 +232,10 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         const wasVisible = isVisibleRef.current;
         isVisibleRef.current = entry.isIntersecting;
         if (entry.isIntersecting && !wasVisible && stageIdRef.current !== null) {
-          boostUntilMsRef.current = performance.now() + 260;
           stage3DRenderHub.markDirty(stageIdRef.current);
         }
       },
-      { rootMargin: '140px 0px' }
+      { root: el.closest('main') }
     );
     obs.observe(el);
     return () => obs.disconnect();
@@ -307,6 +304,21 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
     const puddle = environment.getObjectByName('leak-puddle');
     const deliveredPanini = environment.getObjectByName('delivered-panini');
     const tipTablet = environment.getObjectByName('tip-tablet-pivot');
+
+    // Bake the fixed set transforms once. Keep the authored moving props and
+    // their descendants live, including the roadside's individual children.
+    environment.updateMatrixWorld(true);
+    environment.traverse(obj => {
+      obj.matrixAutoUpdate = obj.matrixWorldAutoUpdate = false;
+      if (obj instanceof THREE.DirectionalLight && obj.castShadow) {
+        obj.shadow.mapSize.setScalar(stage3DRenderHub.shadowSize);
+      }
+    });
+    for (const prop of [roadside, trunk, valve, puddle, deliveredPanini, tipTablet]) {
+      prop?.traverse(obj => {
+        obj.matrixAutoUpdate = obj.matrixWorldAutoUpdate = true;
+      });
+    }
     const reduceMotion = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     const camera = new THREE.PerspectiveCamera(plan.fov, 16 / 9, 0.1, 24);
@@ -381,7 +393,6 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       camera.updateProjectionMatrix();
       emitProjectedAnchors();
       if (stageIdRef.current !== null) {
-        boostUntilMsRef.current = performance.now() + 220;
         stage3DRenderHub.markDirty(stageIdRef.current);
       }
     };
@@ -462,7 +473,6 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       }
 
       emitProjectedAnchors();
-      boostUntilMsRef.current = performance.now() + 450;
 
       const registeredId = stage3DRenderHub.register({
         targetCanvas: canvas,
@@ -471,9 +481,9 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         camera,
         getSize: () => stageSize,
         isVisible: () => isVisibleRef.current,
-        isHighPriority: () =>
+        isAnimating: (nowMs) =>
           liveStateRef.current.isSpeechActive ||
-          performance.now() < boostUntilMsRef.current,
+          (!reduceMotion && nowMs < boostUntilMsRef.current),
         animate: animateFrame,
         onRenderError: () => {
           if (cancelled) return;
@@ -489,17 +499,18 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       stageIdRef.current = registeredId;
     };
 
-    const animateFrame = (nowSec: number, dt: number) => {
+    const animateFrame = (nowSec: number, dt: number, settled: boolean) => {
       const st = liveStateRef.current;
       const allDescs = [...st.leftActors, ...st.rightActors];
-      const dampLipOpen = 1 - Math.exp(-24 * dt);
-      const dampLipClose = 1 - Math.exp(-28 * dt);
-      const dampMed = 1 - Math.exp(-7.5 * dt);
-      const dampSlow = 1 - Math.exp(-4.2 * dt);
+      const dampLipOpen = settled ? 1 : 1 - Math.exp(-24 * dt);
+      const dampLipClose = settled ? 1 : 1 - Math.exp(-28 * dt);
+      const dampMed = settled ? 1 : 1 - Math.exp(-7.5 * dt);
+      const dampSlow = settled ? 1 : 1 - Math.exp(-4.2 * dt);
 
-      // Direct 60fps audio/TTS hardware sync snapshot (zero React state lag)
+      // Read the playback position directly, even when the GPU skips frames.
       const liveSync = getLiveSpeechSync(st.isSpeechActive);
       const actuallySpeaking = st.isSpeechActive && liveSync.isSpeaking;
+      const fallbackProgress = st.turnProgressRef?.current;
 
       let speechU = -1;
       if (actuallySpeaking) {
@@ -509,11 +520,11 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         ) {
           speechU = Math.min(1, Math.max(0, liveSync.progress));
         } else if (
-          typeof st.turnProgress === 'number' &&
-          Number.isFinite(st.turnProgress) &&
-          st.turnProgress > 0
+          typeof fallbackProgress === 'number' &&
+          Number.isFinite(fallbackProgress) &&
+          fallbackProgress > 0
         ) {
-          speechU = Math.min(1, Math.max(0, st.turnProgress));
+          speechU = Math.min(1, Math.max(0, fallbackProgress));
         } else {
           const elapsed = Math.max(0, nowSec - st.speechStartedAtSec);
           const dur = st.visemeTimeline.estimatedDurationSec;
@@ -692,14 +703,14 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
         setMorphByName(morphMeshes, 'browInnerUp', actor.currentBrowUp);
 
         // 5. Natural periodic eye blinks
-        if (nowSec >= actor.nextBlinkAt) {
+        if (!settled && nowSec >= actor.nextBlinkAt) {
           actor.blinkStartAt = nowSec;
           actor.nextBlinkAt =
             nowSec + 2.7 + ((i * 1.37 + nowSec * 0.7) % 2.9);
         }
         const blinkElapsed = nowSec - actor.blinkStartAt;
         let blinkVal = 0;
-        if (blinkElapsed >= 0 && blinkElapsed < 0.15) {
+        if (!settled && blinkElapsed >= 0 && blinkElapsed < 0.15) {
           blinkVal = Math.sin((blinkElapsed / 0.15) * Math.PI);
         }
         setMorphByName(morphMeshes, 'eyeBlinkLeft', blinkVal);
@@ -726,6 +737,7 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       // Pooled-safe disposal: never dispose shared GLB geometries, cached avatar materials,
       // or geoMatPool buffers shared across scenes
       scene.traverse((obj) => {
+        if (obj instanceof THREE.DirectionalLight) obj.shadow.dispose();
         const m = obj as THREE.Mesh;
         if (!m.isMesh) return;
         if ((m as THREE.SkinnedMesh).isSkinnedMesh) (m as THREE.SkinnedMesh).skeleton.dispose();

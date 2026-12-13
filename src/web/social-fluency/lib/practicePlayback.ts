@@ -1,4 +1,19 @@
-import { speak, type SpeakOptions } from './speech';
+import type { PracticePhraseItem } from '../types/course';
+import { prepareRecordedSpeech, speak, type SpeakOptions } from './speech';
+
+export function practiceRecordingText(item: PracticePhraseItem): string {
+  return item.practiceKind === 'vocab'
+    ? item.vocabWordSpoken || item.vocabWord || item.spokenText
+    : item.spokenText;
+}
+
+export function preparePracticeRecording(item?: PracticePhraseItem) {
+  if (!item || typeof document === 'undefined' || document.hidden) return;
+  const release = prepareRecordedSpeech(`practice-${item.id}`, practiceRecordingText(item));
+  // React cleans up the previous card's effect before starting the next one.
+  // Give the incoming card a chance to take its buffered clip in this same turn.
+  return () => queueMicrotask(release);
+}
 
 export interface PracticeAudioState {
   mode: 'idle' | 'listen' | 'loop';

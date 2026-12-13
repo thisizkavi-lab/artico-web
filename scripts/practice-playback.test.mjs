@@ -213,3 +213,126 @@ test('scene openings and the next speaker stay buffered independently of playbac
   releaseFailed()
   stopSpeech()
 })
+
+test('practice and other recorded sequences preload one clip ahead and reuse the last few lines', async t => {
+  const vite = await createServer({
+    appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error'
+  })
+  t.after(() => vite.close())
+  const { speak, speakSequence, stopSpeech, prepareAudioURL } = await vite.ssrLoadModule('/src/web/social-fluency/lib/speech.ts')
+  const { createPracticePlayback, preparePracticeRecording } = await vite.ssrLoadModule('/src/web/social-fluency/lib/practicePlayback.ts')
+  const loaded = [], contexts = [], sources = []
+  class Clip {
+    constructor() { loaded.push(this) }
+    readyState = 4
+    currentTime = 0
+    duration = 2
+    plays = 0
+    async play() { this.plays++; this.onplaying() }
+    pause() {}
+    removeAttribute(key) { if (key === 'src') this.src = '' }
+    load() {}
+  }
+  class Context {
+    constructor() { contexts.push(this) }
+    state = 'running'
+    createAnalyser() { return { connect() {} } }
+    createMediaElementSource(audio) {
+      const src = { audio, connect() { this.live = true }, disconnect() { this.live = false } }
+      sources.push(src)
+      return src
+    }
+    async resume() { this.state = 'running' }
+  }
+  const globals = {
+    window: { AudioContext: Context, setTimeout, clearTimeout },
+    document: { hidden: false }, Audio: Clip,
+  }
+  for (const [key, value] of Object.entries(globals)) {
+    const original = Object.getOwnPropertyDescriptor(globalThis, key)
+    Object.defineProperty(globalThis, key, { configurable: true, value })
+    t.after(() => original ? Object.defineProperty(globalThis, key, original) : delete globalThis[key])
+  }
+  const ready = () => new Promise(resolve => setImmediate(resolve))
+  const clips = {}
+  const step = (text, i) => {
+    const recordingId = `l1-step-${i}`
+    clips[recordingId] = [text, `clips/aa/${String(i).padStart(24, 'a')}-bbbbbbbbbbbb.mp3`, 2]
+    return { text, recordingId }
+  }
+  const steps = ['one', 'two', 'three'].map(step)
+  clips['practice-l1-vocab'] = ['hello', 'clips/aa/aaaaaaaaaaaaaaaaaaaaaaaa-bbbbbbbbbbbb.mp3', 1]
+  t.mock.method(globalThis, 'fetch', async () => ({
+    ok: true, json: async () => ({ schema: 1, complete: true, clips }),
+  }))
+
+  let cancelled = 0
+  speak('one', { recordingId: steps[0].recordingId, onCancel: () => cancelled++ })
+  stopSpeech()
+  await ready()
+  assert.equal(cancelled, 1, 'interrupting an index request resets its controls')
+  assert.equal(loaded.length, 0)
+
+  const leavePicker = preparePracticeRecording({
+    id: 'l1-vocab', practiceKind: 'vocab', spokenText: 'long example', vocabWordSpoken: 'hello',
+  })
+  await ready()
+  assert.equal(loaded.length, 1)
+  leavePicker()
+  const start = () => createPracticePlayback('practice-l1-vocab', 'hello', () => {}).toggleListen(true)
+  start()
+  await ready()
+  assert.ok(loaded[0].src, 'first Listen owns the buffered picker clip')
+  assert.equal(loaded[0].plays, 1)
+  loaded[0].currentTime = 1
+  loaded[0].onended()
+  start()
+  assert.equal(loaded[0].plays, 2, 'Back reuses the recording even across card components')
+  assert.equal(loaded[0].currentTime, 0)
+  stopSpeech()
+
+  const secondPlaying = new Promise(resolve => {
+    speakSequence(steps, { gapMs: 0, onItemStart: idx => { if (idx === 1) resolve() } })
+  })
+  await ready()
+  assert.equal(loaded.length, 3)
+  assert.equal(loaded[1].plays, 1)
+  assert.equal(loaded[2].plays, 0, 'the next recording is ready but still silent')
+  loaded[1].onended()
+  await secondPlaying
+  await ready()
+  assert.equal(loaded[2].plays, 1)
+  assert.equal(loaded.length, 4)
+  stopSpeech()
+  assert.equal(loaded[3].src, '', 'cancel releases the next line')
+
+  const leaveA = prepareAudioURL('/word.mp3')
+  const leaveB = prepareAudioURL('/word.mp3')
+  leaveA()
+  leaveA()
+  assert.ok(loaded[4].src, 'cleanup leaves other controls with a shared clip intact')
+  speak('word', { audioUrl: '/word.mp3' })
+  leaveB()
+  assert.equal(loaded[4].plays, 1)
+  assert.equal(contexts.length, 0, 'no Web Audio graph for ordinary pronunciation')
+
+  const scene = () => speak('Hello!', { audioUrl: '/scene.mp3', analyse: true })
+  scene()
+  assert.equal(sources.length, 1)
+  assert.equal(sources[0].live, true)
+  stopSpeech()
+  assert.equal(sources[0].live, false)
+  scene()
+  assert.equal(sources.length, 1, 'one Web Audio binding per media element')
+  assert.equal(sources[0].live, true)
+  assert.equal(loaded[5].plays, 2)
+  contexts[0].state = 'suspended'
+  scene()
+  assert.equal(loaded[6].plays, 1, 'a suspended audio graph cannot mute the next line')
+  assert.equal(sources[0].live, false)
+  stopSpeech()
+  for (let i = 0; i < 5; i++) speak('word', { audioUrl: `/word-${i}.mp3` })
+  speak('word', { audioUrl: '/word.mp3' })
+  assert.equal(loaded[4].plays, 1, 'old recordings are evicted')
+  stopSpeech()
+})

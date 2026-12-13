@@ -123,6 +123,7 @@ export default function AlphabetRecognition() {
   const promptRef = useRef(null)
   const cards = review ?? makeAlphabetRecognitionCards(round)
   const current = cards[index]
+  const nextPrompt = cards[index + 1]?.media === 'audio' ? cards[index + 1].letter : null
   const selected = responses[index]
   const answered = selected != null
   const missed = makeLetterReview(cards, responses)
@@ -133,8 +134,10 @@ export default function AlphabetRecognition() {
 
   useEffect(() => {
     if (current) prepare(current.letter)
+    // Listening cards speak on Next, so buffer that one letter beforehand.
+    if (nextPrompt) prepare(nextPrompt)
     if (round || review || index) promptRef.current?.focus({ preventScroll: true })
-  }, [index, round, review, current?.letter, prepare])
+  }, [index, round, review, current?.letter, nextPrompt, prepare])
 
   function moveTo(nextIndex, deck = cards) {
     stop()

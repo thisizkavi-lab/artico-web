@@ -7,7 +7,9 @@ import type {
   SupportLang,
 } from '../../types/course';
 import { UI_STRINGS } from '../../lib/i18n';
-import { createPracticePlayback, idle } from '../../lib/practicePlayback';
+import {
+  createPracticePlayback, idle, practiceRecordingText, preparePracticeRecording,
+} from '../../lib/practicePlayback';
 import {
   buildPracticeVocabSceneMap,
   PracticeItemArtwork,
@@ -247,11 +249,7 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
       ? item.vocabWord || item.en
       : item.en
     : '';
-  const targetSpoken = item
-    ? isVocabItem
-      ? item.vocabWordSpoken || item.vocabWord || item.spokenText
-      : item.spokenText
-    : '';
+  const targetSpoken = item ? practiceRecordingText(item) : '';
 
   const player = useMemo(
     () => createPracticePlayback(`practice-${item?.id}`, targetSpoken, setAudio),
@@ -277,6 +275,9 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
       player.stop();
     };
   }, [player, completed, targetSpoken]);
+
+  const nextItem = completed ? undefined : sessionItems[index + 1];
+  useEffect(() => preparePracticeRecording(nextItem), [nextItem]);
 
   const handleToggleListen = useCallback(() => player.toggleListen(), [player]);
 

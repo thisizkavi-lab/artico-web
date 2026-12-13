@@ -53,6 +53,8 @@ try {
   assert.equal(seen.size, Object.keys(SCENE_DIRECTIONS).length);
   assert.equal(sceneWardrobe('l8-conv-2', 'Rohan'), 'sam');
   assert.equal(sceneWardrobe('l8-conv-2', 'Jake'), 'ben');
+  assert.equal(sceneWardrobe('l50-conv-1', 'Minho'), 'sam');
+  assert.equal(sceneWardrobe('l21-conv-2', 'Mei'), 'sara');
   assert.ok(sceneActorCue('l8-conv-2','l8-conv-2:l8-c2-t3','Jake').pitch > sceneActorCue('l8-conv-2','l8-conv-2:l8-c2-t1','Jake').pitch);
   // Check actual dedicated set geometry for every newly authored set.
   const expectedSets = {"l47-conv-1":"pub","l47-conv-2":"pub","l48-conv-1":"home-goods","l49-conv-1":"deli","l49-conv-2":"checkout","l50-conv-1":"fitting-room","l50-conv-2":"shoe-store","l51-conv-1":"clothing-return","l51-conv-2":"parcel-counter","l52-conv-1":"hair-salon","l52-conv-2":"hair-salon","l53-conv-1":"market-stall","l54-conv-1":"bank","l56-conv-1":"apartment-tour","l56-conv-2":"leasing"};
@@ -86,6 +88,8 @@ try {
     const group=populateEnvironment3D(new THREE.Scene(),plan);
     assert.ok(group.getObjectByName('remote-'+item.medium),item.id);
     if(item.medium==='video')assert.ok(group.getObjectByName('video-call-laptop'),item.id);
+    if(item.id==='l59-conv-1')assert.ok(group.getObjectByName('turnable-shut-off-valve')&&group.getObjectByName('leak-puddle'));
+    if(item.id==='l75-conv-1')assert.ok(group.getObjectByName('found-earbuds-case'));
   }
   const bakery = entries.find(e => e.id === 'l8-conv-2');
   const plan = resolveStageDirectorPlan(resolveBackdropTheme(undefined,bakery.title,bakery.setting),bakery.title,bakery.setting,1,1,'Jake','Rohan',bakery.id);

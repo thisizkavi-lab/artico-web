@@ -31,6 +31,9 @@ export const SCENE_DIRECTIONS: Record<string, SceneDirection> = {
   ...BATCH_4_DIRECTIONS,
   ...BATCH_5_DIRECTIONS,
   ...BATCH_6_DIRECTIONS,
+  // Outfit is a narrative object in both scenes; identity and voice remain fixed.
+  'l50-conv-1': {...BATCH_2_DIRECTIONS['l50-conv-1'], wardrobe: {Minho:'sam'}},
+  'l21-conv-2': {...BATCH_3_DIRECTIONS['l21-conv-2'], wardrobe: {Mei:'sara'}},
   'l1-conv-1': {
     facts: 'Morning inside the apartment elevator; Sakura is going out for coffee and the neighbor is leaving for a meeting. Both stand.',
     pending: ['Elevator door movement, arrival and exit timing; no claim of completed motion.'],

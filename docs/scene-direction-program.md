@@ -37,3 +37,7 @@ Chapters 57–70: 28 additional individually read conversations and explicit sta
 ## Sixth batch
 
 Chapters 71–85: 29 spoken conversations individually authored (lesson 74's email thread is already rendered as written correspondence). Candidate total: 169 of 289. Adds education/administrative/clinical sets, exam submission objects, remote phone and video props, and explicitly renders the support chat as text. Dedicated sets and visual samples remain subject to the same release gates. Remote phone hand poses and background actors are still pending.
+
+### Render review corrections
+
+The Chapter 50 fitting-room render showed Minho in a shirt despite the jacket dialogue, so his wardrobe now explicitly uses the jacket variant. Mei uses a blazer in Chapter 21's post-interview conversation. The Chapter 62 pickup trunk begins closed and opens on the driver's fourth line, rather than showing the outcome before the request. Chapter 59 adds an actual caller-side sink, shut-off valve and visible water, with the valve turning on the fourth line. The Chapter 75 found earbud case is placed on the host's side. Actual hand-object contact remains unresolved and must not be claimed as implemented.

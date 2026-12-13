@@ -139,6 +139,7 @@ export interface StoryProps3D {
 export interface StageDirectorPlan {
   envTheme: ExtendedEnvTheme;
   setKind?: SceneSetKind;
+  sceneId?: string;
   remoteMedium?: 'phone'|'video';
   blocking: BlockingMode;
   deskOwnerSide: 'left' | 'right';
@@ -720,6 +721,7 @@ export function resolveStageDirectorPlan(
   return {
     envTheme,
     setKind: blueprint?.setKind,
+    sceneId: blockId,
     remoteMedium: remoteSceneMedium(blockId),
     blocking,
     deskOwnerSide,

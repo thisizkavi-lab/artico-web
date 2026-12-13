@@ -302,6 +302,9 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
 
     const environment = populateEnvironment3D(scene, plan);
     const roadside = environment.getObjectByName('moving-roadside');
+    const trunk = environment.getObjectByName('sedan-trunk');
+    const valve = environment.getObjectByName('turnable-shut-off-valve');
+    const puddle = environment.getObjectByName('leak-puddle');
     const reduceMotion = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     const camera = new THREE.PerspectiveCamera(plan.fov, 16 / 9, 0.1, 24);
@@ -535,6 +538,20 @@ export const Stage3DWorld: React.FC<Stage3DWorldProps> = ({
       if (roadside && !reduceMotion) {
         const travel = Math.max(0, nowSec - mountTimeSec) * .68;
         roadside.children.forEach((object, i) => { object.position.x = ((i * 1.55 + travel) % 10.85) - 5.425; });
+      }
+      // These actions occur on the specific line where the story says they do.
+      const fourthLine = st.activeTurnKey.endsWith('-t4');
+      if (trunk && blockId==='l62-conv-1') {
+        const angle = fourthLine ? .92 : 0;
+        trunk.rotation.z += (angle-trunk.rotation.z)*(reduceMotion?1:dampMed);
+      }
+      if (valve && puddle && blockId==='l59-conv-1') {
+        const targetAngle = fourthLine ? -Math.PI/2 : 0;
+        valve.rotation.z += (targetAngle-valve.rotation.z)*(reduceMotion?1:dampMed);
+        // Existing water does not disappear; only a slight reduction in the
+        // visible pooling extent marks that the active leak has slowed.
+        const targetX = fourthLine ? .20 : .24;
+        puddle.scale.x += (targetX-puddle.scale.x)*(reduceMotion?1:dampSlow);
       }
       // Subtle living camera micro-drift
       camera.position.x = plan.cameraPos[0] + Math.sin(nowSec * 0.35) * 0.01;

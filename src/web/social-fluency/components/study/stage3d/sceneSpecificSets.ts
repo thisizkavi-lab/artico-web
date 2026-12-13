@@ -263,8 +263,8 @@ function carExterior(g:THREE.Group){
     const hub=addPooledCyl(car,.09,.09,.14,14,steel(),x,.205,.35);hub.rotation.x=Math.PI/2;
   }
   addPooledBox(car,.65,.055,.62,white(),.83,.69,0);
-  const trunk=new THREE.Group();trunk.position.set(.56,.70,0);trunk.rotation.z=.65;
-  addPooledBox(trunk,.62,.055,.62,white(),.30,0,0).name='raised-trunk-lid';
+  const trunk=new THREE.Group();trunk.name='sedan-trunk';trunk.position.set(.56,.70,0);trunk.rotation.z=0;
+  addPooledBox(trunk,.62,.055,.62,white(),.30,0,0).name='trunk-lid';
   car.add(trunk);g.add(car);
 }
 
@@ -749,6 +749,30 @@ export function buildRemoteCommunication(g:THREE.Group,plan:StageDirectorPlan) {
       addPooledBox(group,.035,.78,.035,steel(),x,.39,-.05);
       phone(group,x,.798,-.05);
     }
+  }
+  // Story-specific objects belong to the caller's room, not to the remote agent.
+  if(plan.sceneId==='l58-conv-1'){
+    addPooledBox(group,.48,1.55,.32,steel(),1.35,.78,-1.39).name='broken-refrigerator';
+    addPooledBox(group,.43,.035,.33,dark(),1.35,1.08,-1.37);
+    addPooledBox(group,.03,.22,.04,dark(),1.50,.77,-1.20);
+  }
+  if(plan.sceneId==='l59-conv-1'){
+    addPooledBox(group,.69,.88,.40,wood(),1.25,.44,-1.35);
+    addPooledBox(group,.73,.042,.47,white(),1.25,.90,-1.35);
+    addPooledBox(group,.35,.035,.26,steel(),1.25,.928,-1.30).name='leaking-kitchen-sink';
+    addPooledBox(group,.39,.55,.04,dark(),1.25,.36,-1.128).name='open-sink-cabinet';
+    addPooledCyl(group,.029,.029,.32,14,steel(),1.22,.42,-1.06);
+    const valve=new THREE.Group();valve.name='turnable-shut-off-valve';valve.position.set(1.30,.36,-1.025);
+    addPooledCyl(valve,.055,.055,.025,14,steel(),0,0,0).rotation.x=Math.PI/2;
+    addPooledBox(valve,.11,.025,.035,steel(),0,0,.019);group.add(valve);
+    const puddle=addPooledSphere(group,.20,10,8,blue(),1.21,.009,-.80);puddle.scale.set(.24,.009,.16);puddle.name='leak-puddle';
+  }
+  if(plan.sceneId==='l75-conv-1'){
+    // The found case is beside the host, never beside Jisoo.
+    addPooledBox(group,.30,.025,.24,wood(),-1.35,.82,-.15);
+    addPooledBox(group,.035,.81,.035,steel(),-1.35,.405,-.15);
+    const caseMesh=addPooledSphere(group,.05,10,8,white(),-1.35,.863,-.15);
+    caseMesh.scale.set(.036,.028,.024);caseMesh.name='found-earbuds-case';
   }
   g.add(group);
 }

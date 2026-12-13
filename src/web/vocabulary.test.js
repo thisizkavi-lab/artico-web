@@ -351,3 +351,18 @@ test('Lesson 05 colors use reference-style SVG swatches only in the color group'
   assert.match(support, /'5:yellow':'黄色'/)
   assert.match(style, /\.vlt-color-swatch\{display:block;width:100%;height:100%\}/)
 })
+
+test('Vocabulary directory provides lazy full-library search across all 78 lessons', () => {
+  const ui = readFileSync(new URL('./Vocabulary.jsx', import.meta.url), 'utf8')
+  const search = readFileSync(new URL('./vocabularySearch.js', import.meta.url), 'utf8')
+  const css = readFileSync(new URL('./vocabulary.css', import.meta.url), 'utf8')
+  assert.match(ui, /import\('\.\/vocabularySearch'\)/)
+  assert.match(ui, /type="search"/)
+  assert.match(ui, /vl-search-input/)
+  assert.match(ui, /RecordedVocabularyButton[\s\S]*topic=\{hit\.lesson\}/)
+  assert.match(search, /export function buildVocabularySearchIndex/)
+  assert.match(search, /export function searchVocabularyWords/)
+  assert.match(search, /export function filterVocabularyTopics/)
+  assert.match(css, /\.vl-search-box/)
+  assert.match(css, /\.vl-word-hit/)
+})

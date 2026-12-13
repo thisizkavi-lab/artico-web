@@ -352,40 +352,53 @@ export function OverviewModule({ route, store, track, onMarkDone, onSavePlan }) 
   const groups = Array.from(new Set(OVERVIEW_LESSONS.map((l) => l.group)))
 
   return (
-    <div className="ie2-reader-layout">
-      <aside className="ie2-lesson-rail" aria-label="Everything about IELTS lessons">
-        <p className="ie2-rail-title">Everything about IELTS</p>
-        {groups.map((group) => (
-          <div key={group} className="ie2-rail-group">
-            <p className="ie2-rail-group-label">{group}</p>
-            <ul className="ie2-rail-list">
-              {OVERVIEW_LESSONS.filter((l) => l.group === group).map((lesson) => {
-                const isActive = lesson.id === activeLesson.id
-                const isDone = Boolean(store.completedLessons?.[lesson.id])
-                return (
-                  <li key={lesson.id}>
-                    <a
-                      href={`#/application/tests/ielts/overview/study?unit=${lesson.id}`}
-                      className={`ie2-rail-item${isActive ? ' is-active' : ''}`}
-                      aria-current={isActive ? 'page' : undefined}
-                      onClick={() => setPicked(null)}
-                    >
-                      <span>{lesson.title}</span>
-                      {isDone && <span className="ie2-rail-done" aria-label="Completed">✓</span>}
-                    </a>
-                  </li>
-                )
-              })}
-            </ul>
+    <div className="vd-shell">
+      <nav className="vd-rail" aria-label="Everything about IELTS lessons">
+        <div className="vd-rail-sticky">
+          <div style={{ fontSize: 15, fontWeight: 600, color: '#182230', padding: '4px 8px 16px' }}>
+            Everything about IELTS
           </div>
-        ))}
-      </aside>
+          {groups.map((group) => (
+            <div key={group}>
+              <div className="vd-part-btn is-active" style={{ cursor: 'default' }}>
+                {group}
+              </div>
+              <ul className="vd-tree">
+                {OVERVIEW_LESSONS.filter((l) => l.group === group).map((lesson) => {
+                  const isActive = lesson.id === activeLesson.id
+                  const isDone = Boolean(store.completedLessons?.[lesson.id])
+                  return (
+                    <li key={lesson.id}>
+                      <a
+                        href={`#/application/tests/ielts/overview/study?unit=${lesson.id}`}
+                        className={isActive ? 'is-current' : ''}
+                        aria-current={isActive ? 'page' : undefined}
+                        onClick={() => setPicked(null)}
+                      >
+                        <span>{lesson.title}</span>
+                        {isDone && <span className="vd-tree-check" aria-label="Completed">✓</span>}
+                      </a>
+                    </li>
+                  )
+                })}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </nav>
 
-      <article className="ie2-article">
-        <span className="ie2-article-num">{Number(activeLesson.number)}</span>
-        <h1>{activeLesson.title}</h1>
-        <p className="ie2-article-lead">{activeLesson.lead}</p>
+      <main className="vd-main is-narrow">
+        <div className="vd-crumb">
+          <a href="#/application/tests">English Tests</a>
+          <span aria-hidden="true">›</span>
+          <a href={`#/application/tests/ielts/home/study?track=${track}`}>IELTS</a>
+          <span aria-hidden="true">›</span>
+          <span>Everything about IELTS</span>
+        </div>
+        <h1 className="vd-h1">{activeLesson.title}</h1>
+        <p className="vd-lead">{activeLesson.lead}</p>
 
+        <div className="vd-cd" style={{ padding: '28px 32px' }}>
         {activeLesson.sections.map((sec) => (
           <section key={sec.heading} className="ie2-section">
             <h2>{sec.heading}</h2>
@@ -498,40 +511,48 @@ export function OverviewModule({ route, store, track, onMarkDone, onSavePlan }) 
           </section>
         )}
 
-        <footer className="ie2-lesson-foot">
-          <div>
-            {prevLesson ? (
+        </div>
+
+        <footer className="vd-nx">
+          <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
+            <span className="vd-k">
+              Lesson {currentIdx + 1} of {OVERVIEW_LESSONS.length}
+            </span>
+            {prevLesson && (
               <a
                 href={`#/application/tests/ielts/overview/study?unit=${prevLesson.id}`}
-                className="ie2-btn-secondary"
+                className="vd-k"
+                style={{ textDecoration: 'underline' }}
                 onClick={() => setPicked(null)}
               >
-                &larr; {prevLesson.title}
+                &larr; Previous
               </a>
-            ) : <span />}
+            )}
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            {!store.completedLessons?.[activeLesson.id] && (
-              <button type="button" className="ie2-btn-secondary" onClick={() => onMarkDone(activeLesson.id)}>
-                Mark complete
-              </button>
-            )}
             {nextLesson ? (
               <a
                 href={`#/application/tests/ielts/overview/study?unit=${nextLesson.id}`}
-                className="ie2-btn"
-                onClick={() => setPicked(null)}
+                className="vd-btn"
+                onClick={() => {
+                  onMarkDone(activeLesson.id)
+                  setPicked(null)
+                }}
               >
                 Next: {nextLesson.title} &rarr;
               </a>
             ) : (
-              <a href="#/application/tests/ielts/listening/study" className="ie2-btn">
+              <a
+                href="#/application/tests/ielts/listening/study"
+                className="vd-btn"
+                onClick={() => onMarkDone(activeLesson.id)}
+              >
                 Start Listening Study &rarr;
               </a>
             )}
           </div>
         </footer>
-      </article>
+      </main>
     </div>
   )
 }

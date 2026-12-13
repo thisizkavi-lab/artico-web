@@ -1,0 +1,1281 @@
+/* ==========================================================================
+   Artico IELTS Visual Direction Design System
+   Matches "Artico IELTS: visual direction" across Study & Practice:
+   - Serene #F8F9FB canvas, crisp #FFFFFF rail & cards, #E2E7EE hairlines
+   - Inter UI typography + Newsreader editorial headings, passages & essays
+   - Single Artico cobalt #285BC0 accent + strict semantic teaching tints only
+   ========================================================================== */
+
+.ie2-root {
+  background: #f8f9fb;
+  color: #182230;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  padding-bottom: 0;
+}
+
+/* Quiet slim top context strip */
+.ie2-topbar {
+  max-width: none;
+  margin: 0;
+  padding: 10px 28px;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e7ee;
+}
+
+.ie2-track-switch {
+  background: #f1f3f7;
+  border-radius: 10px;
+  padding: 3px;
+}
+
+.ie2-track-switch button {
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #5e6a7a;
+}
+
+.ie2-track-switch button.is-active {
+  background: #ffffff;
+  color: #182230;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+.ie2-top-link {
+  border-color: #e2e7ee;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #5e6a7a;
+  padding: 6px 12px;
+}
+
+.ie2-top-link:hover,
+.ie2-top-link.is-active {
+  border-color: #c9d3e3;
+  color: #285bc0;
+  background: #edf3ff;
+}
+
+/* Editorial Home & Overview typography upgrades */
+.ie2-home-title,
+.ie2-article h1,
+.ie2-skill-head h1 {
+  font-family: Newsreader, Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.ie2-home-title {
+  font-size: 40px;
+  line-height: 1.15;
+}
+
+.ie2-home-sub {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #3b4757;
+}
+
+.ie2-hub-card,
+.ie2-card {
+  border: 1px solid #e2e7ee;
+  border-radius: 16px;
+  box-shadow: none;
+}
+
+.ie2-hub-card:hover {
+  border-color: #c9d3e3;
+  background: #ffffff;
+  transform: none;
+}
+
+/* ==========================================================================
+   Visual Direction 2-Column Workspace Shell (.vd-shell)
+   ========================================================================== */
+.vd-shell {
+  display: grid;
+  grid-template-columns: 264px minmax(0, 1fr);
+  min-height: calc(100vh - 54px);
+  background: #f8f9fb;
+}
+
+.vd-rail {
+  padding: 28px 20px;
+  border-right: 1px solid #e2e7ee;
+  background: #ffffff;
+  font-size: 14px;
+  color: #5e6a7a;
+}
+
+.vd-rail-sticky {
+  position: sticky;
+  top: 20px;
+}
+
+.vd-sw {
+  display: flex;
+  background: #f1f3f7;
+  border-radius: 10px;
+  padding: 3px;
+  margin-bottom: 24px;
+}
+
+.vd-sw a,
+.vd-sw button {
+  flex: 1;
+  text-align: center;
+  border: 0;
+  background: none;
+  padding: 8px;
+  border-radius: 8px;
+  font: 500 14px/1.2 Inter, system-ui, sans-serif;
+  color: #5e6a7a;
+  text-decoration: none;
+  transition: color 0.14s ease, background 0.14s ease;
+}
+
+.vd-sw .is-on {
+  background: #ffffff;
+  color: #182230;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+.vd-part-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border: 0;
+  background: none;
+  padding: 10px 8px;
+  font: 600 14px/1.3 Inter, system-ui, sans-serif;
+  color: #5e6a7a;
+  text-align: left;
+  border-radius: 8px;
+  transition: color 0.14s ease;
+}
+
+.vd-part-btn:hover {
+  color: #182230;
+}
+
+.vd-part-btn.is-active {
+  color: #182230;
+}
+
+.vd-tree {
+  margin: 0 0 8px 11px;
+  padding: 0;
+  list-style: none;
+  border-left: 1px solid #e2e7ee;
+}
+
+.vd-tree a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  position: relative;
+  padding: 6px 6px 6px 18px;
+  color: #5e6a7a;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 1.4;
+  transition: color 0.12s ease;
+}
+
+.vd-tree a:hover {
+  color: #182230;
+}
+
+.vd-tree a.is-current {
+  color: #285bc0;
+  font-weight: 600;
+}
+
+.vd-tree a.is-current::before {
+  content: '';
+  position: absolute;
+  left: -4px;
+  top: 13px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #285bc0;
+}
+
+.vd-tree-check {
+  color: #246b4b;
+  font-size: 12px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+/* Main Editorial Canvas */
+.vd-main {
+  padding: 32px 56px 64px;
+  max-width: 1120px;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.vd-main.is-narrow {
+  max-width: 860px;
+}
+
+.vd-k {
+  font-size: 13px;
+  color: #5e6a7a;
+  line-height: 1.5;
+}
+
+.vd-crumb {
+  font-size: 13px;
+  color: #5e6a7a;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.vd-crumb a {
+  color: #5e6a7a;
+  text-decoration: none;
+}
+
+.vd-crumb a:hover {
+  color: #182230;
+}
+
+.vd-h1 {
+  font-family: Newsreader, Georgia, serif;
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 1.2;
+  color: #182230;
+  margin: 10px 0 12px;
+  letter-spacing: -0.01em;
+}
+
+.vd-lead {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #3b4757;
+  max-width: 620px;
+  margin: 0 0 28px;
+}
+
+.vd-cd {
+  background: #ffffff;
+  border: 1px solid #e2e7ee;
+  border-radius: 16px;
+  padding: 24px 28px;
+}
+
+.vd-cd + .vd-cd {
+  margin-top: 20px;
+}
+
+.vd-nx {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.vd-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #285bc0;
+  color: #ffffff;
+  border: 1px solid #285bc0;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font: 500 14.5px/1.2 Inter, system-ui, sans-serif;
+  text-decoration: none;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.vd-btn:hover:not(:disabled) {
+  background: #1f4ba3;
+  border-color: #1f4ba3;
+}
+
+.vd-btn:disabled {
+  background: #ffffff;
+  color: #5e6a7a;
+  border-color: #c9d3e3;
+  cursor: default;
+}
+
+.vd-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #ffffff;
+  color: #285bc0;
+  border: 1px solid #e2e7ee;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font: 500 14.5px/1.2 Inter, system-ui, sans-serif;
+  text-decoration: none;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+
+.vd-btn-outline:hover {
+  border-color: #c9d3e3;
+  background: #f8faff;
+}
+
+/* ==========================================================================
+   Crisp SVG Waveform Audio Bar (Shared by Demos, Labs & Practice)
+   ========================================================================== */
+.vd-audio-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.vd-play-btn {
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: #285bc0;
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  transition: background 0.14s ease, transform 0.1s ease;
+}
+
+.vd-play-btn.is-lg {
+  width: 44px;
+  height: 44px;
+}
+
+.vd-play-btn:hover:not(:disabled) {
+  background: #1f4ba3;
+}
+
+.vd-play-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.vd-wf {
+  position: relative;
+  flex: 1;
+  height: 44px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.vd-wf.is-lg {
+  height: 56px;
+}
+
+.vd-wf.is-locked {
+  cursor: default;
+}
+
+.vd-wf svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.vd-audio-time {
+  font-size: 13px;
+  color: #5e6a7a;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   Semantic Inline Highlights (Used Strictly for Teaching Meaning)
+   ========================================================================== */
+.vd-d {
+  background: #fceeee;
+  color: #b04743;
+  text-decoration: line-through;
+  padding: 1px 4px;
+  border-radius: 4px;
+}
+
+.vd-c2 {
+  background: #fff5e3;
+  color: #925812;
+  font-weight: 600;
+  border-bottom: 2px dotted #925812;
+  padding: 1px 4px;
+  border-radius: 4px 4px 0 0;
+}
+
+.vd-ok {
+  background: #eaf5ee;
+  color: #246b4b;
+  font-weight: 600;
+  border-bottom: 2px solid #246b4b;
+  padding: 1px 4px;
+  border-radius: 4px 4px 0 0;
+}
+
+.vd-dr {
+  background: #edf3ff;
+  color: #285bc0;
+  font-weight: 600;
+  padding: 1px 4px;
+  border-radius: 4px;
+}
+
+.vd-e1 {
+  background: #eaf5ee;
+  border-bottom: 2px solid #246b4b;
+  padding: 1px 2px;
+}
+
+.vd-e2 {
+  background: #fff5e3;
+  border-bottom: 2px solid #925812;
+  padding: 1px 2px;
+}
+
+.vd-n {
+  border-bottom: 2px dotted #6f7b8b;
+  padding-bottom: 1px;
+}
+
+.vd-sup {
+  font: 600 11px Inter, sans-serif;
+  color: #285bc0;
+  margin-left: 2px;
+  vertical-align: super;
+}
+
+.vd-sup-muted {
+  color: #5e6a7a;
+}
+
+.vd-pt {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 99px;
+  background: #edf3ff;
+  color: #285bc0;
+  font: 500 12px/1.3 Inter, sans-serif;
+}
+
+.vd-bl {
+  display: inline-flex;
+  align-items: center;
+  min-width: 72px;
+  padding: 3px 10px;
+  border: 1px solid #8793a3;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 14px;
+  gap: 6px;
+}
+
+.vd-bl b {
+  color: #285bc0;
+}
+
+.vd-bl.is-filled {
+  border-color: #246b4b;
+  background: #eaf5ee;
+  color: #246b4b;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Study Visual Demonstration Patterns (Artboards 00, 01, 03, 04, 07-11)
+   ========================================================================== */
+
+/* Artboard 03: Timeline + 3 hairline rule columns */
+.vd-tl {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0 6px;
+}
+
+.vd-tl > div {
+  border-top: 3px solid #285bc0;
+  padding-top: 12px;
+}
+
+.vd-tl b {
+  display: block;
+  font-size: 14px;
+  color: #182230;
+  margin-bottom: 10px;
+}
+
+.vd-tl i {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin: 0 4px 4px 0;
+  border-radius: 50%;
+  background: #edf3ff;
+  color: #285bc0;
+  font: 600 12px Inter, sans-serif;
+  font-style: normal;
+}
+
+.vd-ru {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+  margin-top: 28px;
+}
+
+.vd-ru p {
+  margin: 0;
+  padding-top: 14px;
+  border-top: 1px solid #e2e7ee;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: #3b4757;
+}
+
+.vd-ru b {
+  display: block;
+  color: #285bc0;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+/* Artboard 00: Synced Transcript + Margin Notes Grid */
+.vd-g {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 4px 36px;
+  margin-top: 20px;
+  align-items: center;
+}
+
+.vd-ln {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 17.5px;
+  line-height: 1.55;
+  color: #182230;
+  cursor: pointer;
+  transition: background 0.18s ease;
+}
+
+.vd-ln:hover {
+  background: #f5f8fd;
+}
+
+.vd-ln.is-active {
+  background: #edf3ff;
+}
+
+.vd-sp {
+  display: inline-block;
+  width: 108px;
+  font-size: 13px;
+  color: #5e6a7a;
+}
+
+.vd-nt {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #3b4757;
+}
+
+.vd-nt-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.vd-answer-strip {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e7ee;
+}
+
+.vd-answer-pill {
+  min-width: 96px;
+  padding: 8px 14px;
+  border: 1px solid #e2e7ee;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #246b4b;
+  background: #eaf5ee;
+  transition: opacity 0.25s ease;
+}
+
+.vd-answer-pill.is-pending {
+  color: #5e6a7a;
+  background: #f8f9fb;
+  font-weight: 500;
+}
+
+/* Artboard 07: Split Frame Table vs Synced Audio */
+.vd-g5 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  align-items: start;
+}
+
+.vd-tb {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+.vd-tb th {
+  text-align: left;
+  font-size: 13px;
+  font-weight: 500;
+  color: #5e6a7a;
+  padding: 0 12px 10px 0;
+}
+
+.vd-tb td {
+  padding: 12px 12px 12px 0;
+  border-top: 1px solid #e2e7ee;
+  vertical-align: top;
+}
+
+/* Artboard 04: Interactive Map + Synced Directions */
+.vd-g4 {
+  display: grid;
+  grid-template-columns: 440px minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
+}
+
+.vd-dir-note {
+  margin: 2px 0 16px;
+  padding: 0 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #3b4757;
+}
+
+/* Artboard 08: Option Dismissal Rows */
+.vd-op {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  gap: 0 14px;
+  align-items: center;
+  padding: 14px 16px;
+  border: 1px solid #e2e7ee;
+  border-radius: 10px;
+  margin-top: 10px;
+  font-size: 16px;
+  background: #ffffff;
+}
+
+.vd-op b {
+  color: #5e6a7a;
+}
+
+.vd-op.is-yes {
+  background: #eaf5ee;
+  border: 2px solid #246b4b;
+  padding: 13px 15px;
+}
+
+.vd-v {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Artboard 09: Speaker-to-Opinion Connector Diagram */
+.vd-mx {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 120px 250px;
+  align-items: stretch;
+}
+
+.vd-mc {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 260px;
+}
+
+.vd-si,
+.vd-so {
+  box-sizing: border-box;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 10px 16px;
+  border: 1px solid #c9d3e3;
+  border-radius: 10px;
+  background: #ffffff;
+  font-size: 15px;
+  line-height: 1.4;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.vd-si {
+  min-height: 80px;
+  cursor: pointer;
+}
+
+.vd-so {
+  min-height: 56px;
+}
+
+.vd-si.is-active,
+.vd-so.is-active {
+  border-color: #285bc0;
+  background: #edf3ff;
+}
+
+.vd-so.is-unused {
+  border-style: dashed;
+  color: #5e6a7a;
+}
+
+.vd-si > b,
+.vd-so > b {
+  color: #285bc0;
+}
+
+/* Artboard 10: Paraphrase Hanging Pairs */
+.vd-qb {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e7ee;
+}
+
+.vd-qb.is-first {
+  border-top: 0;
+  padding-top: 12px;
+  margin-top: 8px;
+}
+
+.vd-ql {
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 0 0 6px;
+  color: #182230;
+}
+
+.vd-h {
+  padding-left: 118px;
+  text-indent: -108px;
+}
+
+.vd-h .vd-sp {
+  text-indent: 0;
+}
+
+/* Artboard 11: Horizontal Flow-Chart */
+.vd-fw {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  margin: 18px 0 16px;
+}
+
+.vd-fb {
+  flex: 1;
+  padding: 14px;
+  border: 1px solid #c9d3e3;
+  border-radius: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+  background: #ffffff;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.vd-fb.is-active {
+  background: #edf3ff;
+  border-color: #285bc0;
+}
+
+.vd-ar {
+  align-self: center;
+  color: #8793a3;
+  font-size: 20px;
+}
+
+/* Artboard 01: Reading Study Split */
+.vd-g2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 390px;
+  gap: 44px;
+  align-items: start;
+}
+
+.vd-pa {
+  font-family: Newsreader, Georgia, serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.8;
+  margin: 0;
+  color: #182230;
+}
+
+.vd-stmt {
+  padding: 18px 0;
+  border-top: 1px solid #e2e7ee;
+  cursor: pointer;
+}
+
+.vd-stmt.is-focused {
+  background: rgba(237, 243, 255, 0.45);
+  border-radius: 10px;
+  padding: 18px 12px;
+  margin: 0 -12px;
+}
+
+.vd-stmt p {
+  margin: 0 0 10px;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #182230;
+}
+
+.vd-stmt b {
+  color: #5e6a7a;
+  margin-right: 8px;
+}
+
+.vd-stmt small {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #5e6a7a;
+}
+
+.vd-pl {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.vd-pl.is-true {
+  background: #eaf5ee;
+  color: #246b4b;
+}
+
+.vd-pl.is-false {
+  background: #fff5e3;
+  color: #925812;
+}
+
+.vd-pl.is-ng {
+  border: 1px dashed #6f7b8b;
+  color: #5e6a7a;
+  background: transparent;
+}
+
+/* Secondary Lesson Tabs (Worked Exam Lab / Deep Reference / Quick Check) */
+.vd-subtabs {
+  display: flex;
+  gap: 6px;
+  border-bottom: 1px solid #e2e7ee;
+  margin: 32px 0 20px;
+}
+
+.vd-subtabs button {
+  border: 0;
+  background: none;
+  padding: 10px 4px;
+  margin-right: 16px;
+  font: 500 14px/1.2 Inter, sans-serif;
+  color: #5e6a7a;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  transition: color 0.14s ease, border-color 0.14s ease;
+}
+
+.vd-subtabs button:hover {
+  color: #182230;
+}
+
+.vd-subtabs button.is-active {
+  color: #285bc0;
+  font-weight: 600;
+  border-bottom-color: #285bc0;
+}
+
+/* ==========================================================================
+   Practice Attempt & Review (Artboards 02, 05, 06)
+   ========================================================================== */
+
+/* Artboard 06: Listening Form & Radio Attempt */
+.vd-q {
+  display: grid;
+  grid-template-columns: 26px minmax(140px, 210px) minmax(0, 1fr);
+  align-items: center;
+  gap: 8px 14px;
+  padding: 8px 0;
+}
+
+.vd-q-num {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #edf3ff;
+  color: #285bc0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.vd-q label {
+  font-size: 15.5px;
+  line-height: 1.45;
+  color: #182230;
+}
+
+.vd-q input {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 340px;
+  padding: 10px 12px;
+  border: 1px solid #8793a3;
+  border-radius: 8px;
+  font: 15.5px Inter, sans-serif;
+  color: #182230;
+  background: #ffffff;
+  transition: border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.vd-q input:focus {
+  outline: none;
+  border: 2px solid #285bc0;
+  padding: 9px 11px;
+  box-shadow: 0 0 0 3px #edf3ff;
+}
+
+.vd-o {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  border: 1px solid #c9d3e3;
+  border-radius: 10px;
+  font-size: 15.5px;
+  margin-top: 8px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+
+.vd-o input {
+  accent-color: #285bc0;
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.vd-o b {
+  color: #5e6a7a;
+}
+
+.vd-o.is-sel {
+  border: 2px solid #285bc0;
+  background: #edf3ff;
+  padding: 10px 13px;
+}
+
+.vd-ft {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.vd-nv {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.vd-nv button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1.5px solid #8793a3;
+  background: transparent;
+  color: #5e6a7a;
+  font: 500 13px Inter, sans-serif;
+  font-variant-numeric: tabular-nums;
+  padding: 0;
+}
+
+.vd-nv button.is-done {
+  background: #285bc0;
+  border-color: #285bc0;
+  color: #ffffff;
+}
+
+.vd-nv button.is-now {
+  border: 2.5px solid #285bc0;
+  color: #285bc0;
+  background: #ffffff;
+  font-weight: 600;
+}
+
+/* Artboard 05: Listening Practice Review */
+.vd-rw {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) auto;
+  gap: 0 16px;
+  padding: 20px 0;
+  border-top: 1px solid #e2e7ee;
+  align-items: start;
+}
+
+.vd-rw-num {
+  color: #5e6a7a;
+  font-weight: 600;
+  font-size: 14.5px;
+}
+
+.vd-rw-title {
+  margin: 0 0 4px;
+  font-size: 16px;
+  color: #182230;
+  font-weight: 500;
+}
+
+.vd-ev {
+  margin: 12px 0 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f8f9fb;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: #182230;
+}
+
+.vd-ev small {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  color: #5e6a7a;
+}
+
+.vd-hr {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: 1px solid #e2e7ee;
+  border-radius: 99px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #285bc0;
+  background: #ffffff;
+}
+
+.vd-hr:hover {
+  border-color: #c9d3e3;
+  background: #edf3ff;
+}
+
+.vd-st {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.vd-x {
+  color: #b04743;
+  text-decoration: line-through;
+}
+
+/* Artboard 02: Writing Practice Editorial Workspace */
+.vd-pr {
+  font-family: Newsreader, Georgia, serif;
+  font-weight: 500;
+  font-size: 27px;
+  line-height: 1.45;
+  color: #182230;
+  margin: 10px 0 8px;
+  max-width: 900px;
+}
+
+.vd-pr-hi {
+  background: #edf3ff;
+  color: #285bc0;
+  border-radius: 4px;
+  padding: 0 4px;
+}
+
+.vd-g3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.vd-g3 label {
+  display: block;
+  font-size: 13px;
+  color: #5e6a7a;
+  margin-bottom: 6px;
+}
+
+.vd-g3 input {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid #e2e7ee;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font: 15px Inter, sans-serif;
+  color: #182230;
+  background: #ffffff;
+}
+
+.vd-g3 input:focus {
+  outline: none;
+  border-color: #285bc0;
+  box-shadow: 0 0 0 3px #edf3ff;
+}
+
+.vd-ed-area {
+  width: 100%;
+  min-height: 290px;
+  border: 0;
+  outline: none;
+  resize: vertical;
+  background: transparent;
+  font-family: Newsreader, Georgia, serif;
+  font-size: 19px;
+  line-height: 1.75;
+  color: #182230;
+}
+
+.ie2-root .vd-ed-area:focus,
+.ie2-root .vd-ed-area:focus-visible {
+  outline: none;
+}
+
+.vd-cd:has(.vd-ed-area:focus) {
+  border-color: #c9d3e3;
+}
+
+.vd-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-top: 1px solid #e2e7ee;
+  padding-top: 18px;
+  margin-top: 16px;
+}
+
+.vd-pg {
+  width: 180px;
+  height: 4px;
+  border-radius: 2px;
+  background: #e2e7ee;
+  overflow: hidden;
+}
+
+.vd-pg i {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  background: #285bc0;
+  transition: width 0.2s ease, background 0.2s ease;
+}
+
+.vd-pg i.is-met {
+  background: #246b4b;
+}
+
+/* Responsive Breakpoints for Visual Direction Shell */
+@media (max-width: 1040px) {
+  .vd-g,
+  .vd-g2,
+  .vd-g4,
+  .vd-g5 {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .vd-main {
+    padding: 28px 28px 56px;
+  }
+}
+
+@media (max-width: 900px) {
+  .vd-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vd-rail {
+    border-right: 0;
+    border-bottom: 1px solid #e2e7ee;
+    padding: 18px 20px;
+  }
+  .vd-rail-sticky {
+    position: static;
+  }
+  .vd-ru,
+  .vd-g3,
+  .vd-mx {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .vd-mx svg {
+    display: none;
+  }
+  .vd-fw {
+    flex-direction: column;
+  }
+  .vd-ar {
+    transform: rotate(90deg);
+  }
+  .vd-q {
+    grid-template-columns: 26px minmax(0, 1fr);
+  }
+  .vd-q input {
+    grid-column: 1 / -1;
+    max-width: none;
+  }
+}

@@ -1,16 +1,103 @@
 /**
- * Interactive Waveform & Distractor Micro-Replay Audio Player for Artico IELTS v2.
+ * Crisp SVG Waveform Audio Player for Artico IELTS Visual Direction.
  *
- * Supports single-play exam lock for CD-IELTS mocks and 1-click 5-8s micro-window
- * replay for Listening Study & Guided Trap Autopsies.
+ * Matches the calm, uncluttered waveform bar across Study labs, Practice
+ * attempts, Practice review, Guided Tests, and the CD-IELTS Mock Simulator:
+ * - Cobalt circle play/pause control (#285BC0)
+ * - Full-width vertical-stroke SVG waveform (#C9D3E3 base + #285BC0 sweep)
+ * - Click-to-seek when unlocked, single-play lock in exam mode, and 1-click
+ *   micro-window replay via `replayWindow`.
  */
-import React, { useEffect, useRef, useState } from 'react'
+import React, { useEffect, useId, useRef, useState } from 'react'
 import { formatAudioTime, resolveIeltsAudioUrl } from './ieltsAudio.js'
 
-const WAVE_BARS = [
-  28, 44, 62, 48, 76, 84, 54, 40, 70, 92, 60, 46, 80, 68, 52, 86, 74, 42, 64, 88,
-  56, 48, 78, 94, 66, 50, 72, 60, 82, 54, 44, 76, 86, 58, 46, 68, 90, 52, 38, 62,
-]
+export const WAVEFORM_PATH =
+  'M3 17V23M8 13V27M13 8V32M18 14V26M23 5V35M28 11V29M33 16V24M38 9V31M43 4V36M48 12V28M53 15V25M58 7V33M63 10V30M68 14V26M73 17V23M78 12V28M83 6V34M88 9V31M93 15V25M98 18V22M103 13V27M108 5V35M113 8V32M118 14V26M123 11V29M128 16V24M133 7V33M138 12V28M143 4V36M148 10V30M153 15V25M158 8V32M163 13V27M168 17V23M173 9V31M178 12V28M183 16V24M188 14V26M193 18V22'
+
+export function WaveformBar({
+  playing,
+  progress,
+  timeLabel,
+  large = false,
+  locked = false,
+  disabled = false,
+  onToggle,
+  onSeek,
+}) {
+  const waveId = useId()
+  const rightInset = Math.max(0, Math.min(100, (1 - progress) * 100))
+
+  const handleWaveClick = (e) => {
+    if (locked || !onSeek) return
+    const rect = e.currentTarget.getBoundingClientRect()
+    if (!rect.width) return
+    const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width))
+    onSeek(ratio)
+  }
+
+  return (
+    <div className="vd-audio-bar">
+      <button
+        type="button"
+        className={`vd-play-btn${large ? ' is-lg' : ''}`}
+        onClick={onToggle}
+        disabled={disabled}
+        aria-label={playing ? 'Pause recording' : 'Play recording'}
+      >
+        {playing ? (
+          <svg width="13" height="13" viewBox="0 0 14 14" aria-hidden="true">
+            <path d="M3 1v12M11 1v12" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" />
+          </svg>
+        ) : (
+          <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+            <path d="M2 1l9 5-9 5z" fill="#ffffff" />
+          </svg>
+        )}
+      </button>
+
+      <div
+        className={`vd-wf${large ? ' is-lg' : ''}${locked ? ' is-locked' : ''}`}
+        role="slider"
+        aria-label="Audio waveform"
+        aria-valuemin={0}
+        aria-valuemax={100}
+        aria-valuenow={Math.round(progress * 100)}
+        tabIndex={locked ? -1 : 0}
+        onClick={handleWaveClick}
+        onKeyDown={(e) => {
+          if (locked || !onSeek) return
+          if (e.key === 'ArrowRight') onSeek(Math.min(1, progress + 0.08))
+          if (e.key === 'ArrowLeft') onSeek(Math.max(0, progress - 0.08))
+        }}
+      >
+        <svg
+          viewBox="0 0 200 40"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          strokeWidth="3"
+          strokeLinecap="round"
+        >
+          <defs>
+            <path id={waveId} vectorEffect="non-scaling-stroke" d={WAVEFORM_PATH} />
+          </defs>
+          <use href={`#${waveId}`} stroke="#C9D3E3" />
+        </svg>
+        <svg
+          viewBox="0 0 200 40"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          strokeWidth="3"
+          strokeLinecap="round"
+          style={{ clipPath: `inset(0 ${rightInset.toFixed(2)}% 0 0)` }}
+        >
+          <use href={`#${waveId}`} stroke="#285BC0" />
+        </svg>
+      </div>
+
+      {timeLabel && <span className="vd-audio-time">{timeLabel}</span>}
+    </div>
+  )
+}
 
 export function IeltsAudioPlayer({
   src,
@@ -18,10 +105,12 @@ export function IeltsAudioPlayer({
   accentNote,
   examLocked = false,
   alreadyPlayed = false,
+  compact = false,
+  statusLabel,
   onStarted,
   onEnded,
   onTimeUpdate,
-  replayWindow = null, // { start, end, nonce } triggers instant micro-replay
+  replayWindow = null,
 }) {
   const audioRef = useRef(null)
   const stopAtRef = useRef(null)
@@ -88,9 +177,23 @@ export function IeltsAudioPlayer({
   }
 
   const progress = duration > 0 ? Math.min(1, current / duration) : 0
+  const timeText = statusLabel
+    ? statusLabel
+    : examLocked
+      ? finished
+        ? 'Played once'
+        : playing
+          ? `Playing · ${formatAudioTime(current)}`
+          : 'Plays once'
+      : duration > 0
+        ? `${formatAudioTime(current)} / ${formatAudioTime(duration)}`
+        : '0:00'
 
   return (
-    <div className={`ie2-audio${examLocked ? ' is-exam-locked' : ''}`}>
+    <div
+      className={compact ? 'vd-cd' : `ie2-audio${examLocked ? ' is-exam-locked' : ''}`}
+      style={compact ? { padding: '16px 22px' } : { borderRadius: 16, borderColor: '#E2E7EE', padding: '16px 22px' }}
+    >
       <audio
         ref={audioRef}
         src={resolvedUrl}
@@ -123,60 +226,29 @@ export function IeltsAudioPlayer({
         onError={() => setError(true)}
       />
 
-      <div className="ie2-audio-head">
-        <div>
-          {title && <strong className="ie2-audio-title">{title}</strong>}
-          {accentNote && <span className="ie2-audio-meta">{accentNote}</span>}
-        </div>
-        {examLocked && (
-          <span className="ie2-badge-lock">
-            {finished ? 'Recording played once' : playing ? 'Single-play exam lock active' : 'Plays once only'}
-          </span>
-        )}
-      </div>
-
-      <div className="ie2-audio-controls">
-        <button
-          type="button"
-          className="ie2-audio-play"
-          onClick={togglePlay}
-          disabled={examLocked && (started || finished)}
-          aria-label={playing ? 'Pause recording' : 'Play recording'}
-        >
-          {playing ? (
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
-              <rect x="6" y="5" width="4" height="14" rx="1" />
-              <rect x="14" y="5" width="4" height="14" rx="1" />
-            </svg>
-          ) : (
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
-              <polygon points="7,5 19,12 7,19" />
-            </svg>
+      {!compact && (title || accentNote) && (
+        <div className="ie2-audio-head" style={{ marginBottom: 12 }}>
+          <div>
+            {title && <strong className="ie2-audio-title" style={{ fontSize: 14 }}>{title}</strong>}
+            {accentNote && <span className="ie2-audio-meta">{accentNote}</span>}
+          </div>
+          {examLocked && (
+            <span className="vd-k">
+              {finished ? 'Played once' : playing ? 'Playing · once' : 'Plays once'}
+            </span>
           )}
-        </button>
-
-        <div className="ie2-audio-wave" role="group" aria-label="Audio progress">
-          {WAVE_BARS.map((heightPct, i) => {
-            const barRatio = (i + 0.5) / WAVE_BARS.length
-            const isPast = barRatio <= progress
-            return (
-              <button
-                key={i}
-                type="button"
-                className={`ie2-wave-bar${isPast ? ' is-past' : ''}`}
-                style={{ height: `${Math.round(heightPct * 0.42)}px` }}
-                disabled={examLocked}
-                onClick={() => seekToRatio(barRatio)}
-                aria-label={`Jump to ${Math.round(barRatio * 100)}%`}
-              />
-            )
-          })}
         </div>
+      )}
 
-        <span className="ie2-audio-time">
-          {formatAudioTime(current)} / {formatAudioTime(duration)}
-        </span>
-      </div>
+      <WaveformBar
+        playing={playing}
+        progress={progress}
+        timeLabel={timeText}
+        locked={examLocked}
+        disabled={examLocked && (started || finished)}
+        onToggle={togglePlay}
+        onSeek={seekToRatio}
+      />
 
       {error && (
         <p className="ie2-audio-error" role="alert">

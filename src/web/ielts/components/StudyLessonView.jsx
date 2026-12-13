@@ -10,6 +10,7 @@ import React, { useEffect, useState } from 'react'
 import { IeltsAudioPlayer } from '../ieltsAudioPlayer.jsx'
 import { IeltsVisual } from '../ieltsVisuals.jsx'
 import { isQuestionCorrect } from '../ieltsScoring.js'
+import { IeltsVisualDemo } from './IeltsVisualDemos.jsx'
 
 function renderTaggedText(text, tags) {
   if (!tags || !tags.length) return text
@@ -624,10 +625,14 @@ function SpeakingStudyLab({ lab }) {
   )
 }
 
+const HAS_VISUAL_DEMO = new Set([
+  'l-01', 'l-02', 'l-03', 'l-04', 'l-05', 'l-06', 'l-07', 'l-08',
+  'r-01', 'r-02', 'r-03', 'r-04',
+])
+
 export function StudyLessonView({
   skill,
   skillTitle,
-  skillSubtitle,
   lessons,
   activeUnitId,
   track,
@@ -647,11 +652,21 @@ export function StudyLessonView({
       ? visibleLessons[currentIdx + 1]
       : null
 
+  const hasDemo = activeLesson ? HAS_VISUAL_DEMO.has(activeLesson.id) : false
+  const hasLab = Boolean(activeLesson?.workedLab)
+  const defaultTab = hasDemo ? 'visual' : hasLab ? 'lab' : 'guide'
+
+  const [activeTab, setActiveTab] = useState(defaultTab)
   const [picked, setPicked] = useState(null)
+  const [openGroup, setOpenGroup] = useState(activeLesson?.partLabel || '')
 
   useEffect(() => {
     setPicked(null)
-  }, [activeLesson?.id])
+    setActiveTab(hasDemo ? 'visual' : hasLab ? 'lab' : 'guide')
+    if (activeLesson?.partLabel) {
+      setOpenGroup(activeLesson.partLabel)
+    }
+  }, [activeLesson?.id, activeLesson?.partLabel, hasDemo, hasLab])
 
   if (!activeLesson) return null
 
@@ -665,208 +680,282 @@ export function StudyLessonView({
   }
 
   return (
-    <div>
-      <div className="ie2-wrap" style={{ paddingBottom: 0 }}>
-        <header className="ie2-skill-head">
-          <div>
-            <h1>{skillTitle}</h1>
-            <p>{skillSubtitle}</p>
-          </div>
-          <div className="ie2-mode-tabs" role="tablist" aria-label={`${skillTitle} mode`}>
+    <div className="vd-shell">
+      <nav className="vd-rail" aria-label={skillTitle}>
+        <div className="vd-rail-sticky">
+          <div className="vd-sw" role="tablist" aria-label={`${skillTitle} mode`}>
             <a
-              href={`#/application/tests/ielts/${skill}/study?track=${track}`}
-              className="is-active"
+              href={`#/application/tests/ielts/${skill}/study?unit=${activeLesson.id}&track=${track}`}
+              className="is-on"
               aria-current="page"
             >
               Study
             </a>
             <a href={practiceHref}>Practice</a>
           </div>
-        </header>
-      </div>
 
-      <div className="ie2-reader-layout">
-        <aside className="ie2-lesson-rail" aria-label={`${skillTitle} study lessons`}>
-          <p className="ie2-rail-title">{skillTitle} Study</p>
-          {groups.map((grp) => (
-            <div key={grp} className="ie2-rail-group">
-              <p className="ie2-rail-group-label">{grp}</p>
-              <ul className="ie2-rail-list">
-                {visibleLessons
-                  .filter((l) => l.partLabel === grp)
-                  .map((lesson) => {
-                    const isActive = lesson.id === activeLesson.id
-                    const isDone = Boolean(store.completedLessons?.[lesson.id])
-                    return (
-                      <li key={lesson.id}>
-                        <a
-                          href={`#/application/tests/ielts/${skill}/study?unit=${lesson.id}&track=${track}`}
-                          className={`ie2-rail-item${isActive ? ' is-active' : ''}`}
-                          aria-current={isActive ? 'page' : undefined}
-                        >
-                          <span>{lesson.title}</span>
-                          {isDone && <span className="ie2-rail-done" aria-label="Completed">✓</span>}
-                        </a>
-                      </li>
-                    )
-                  })}
-              </ul>
-            </div>
-          ))}
-        </aside>
+          {groups.map((grp) => {
+            const grpLessons = visibleLessons.filter((l) => l.partLabel === grp)
+            const isExpanded = openGroup === grp || grp === activeLesson.partLabel
+            return (
+              <div key={grp}>
+                <button
+                  type="button"
+                  className={`vd-part-btn${isExpanded ? ' is-active' : ''}`}
+                  aria-expanded={isExpanded}
+                  onClick={() => {
+                    setOpenGroup(grp)
+                    if (grp !== activeLesson.partLabel && grpLessons[0]) {
+                      window.location.hash = `#/application/tests/ielts/${skill}/study?unit=${grpLessons[0].id}&track=${track}`
+                    }
+                  }}
+                >
+                  <span>{grp}</span>
+                </button>
+                {isExpanded && (
+                  <ul className="vd-tree">
+                    {grpLessons.map((lesson) => {
+                      const isActive = lesson.id === activeLesson.id
+                      const isDone = Boolean(store.completedLessons?.[lesson.id])
+                      return (
+                        <li key={lesson.id}>
+                          <a
+                            href={`#/application/tests/ielts/${skill}/study?unit=${lesson.id}&track=${track}`}
+                            className={isActive ? 'is-current' : ''}
+                            aria-current={isActive ? 'page' : undefined}
+                          >
+                            <span>{lesson.title}</span>
+                            {isDone && (
+                              <span className="vd-tree-check" aria-label="Completed">
+                                ✓
+                              </span>
+                            )}
+                          </a>
+                        </li>
+                      )
+                    })}
+                  </ul>
+                )}
+              </div>
+            )
+          })}
+        </div>
+      </nav>
 
-        <article className="ie2-article">
-          <span className="ie2-article-num">
-            {activeLesson.partLabel} · {activeLesson.minutes} min
-          </span>
-          <h1>{activeLesson.title}</h1>
-          <p className="ie2-article-lead">{activeLesson.lead}</p>
-
-          {(activeLesson.sections || []).map((sec) => (
-            <section key={sec.heading} className="ie2-section">
-              <h2>{sec.heading}</h2>
-              {(sec.paragraphs || []).map((p, i) => <p key={i}>{p}</p>)}
-              {Array.isArray(sec.bullets) && (
-                <ul className="ie2-bullets">
-                  {sec.bullets.map((b, i) => <li key={i}>{b}</li>)}
-                </ul>
-              )}
-              {sec.table && (
-                <div className="ie2-data-table-wrap">
-                  <table className="ie2-data-table">
-                    <thead>
-                      <tr>{sec.table.headers.map((h) => <th key={h}>{h}</th>)}</tr>
-                    </thead>
-                    <tbody>
-                      {sec.table.rows.map((row, ri) => (
-                        <tr key={ri}>
-                          {row.map((cell, ci) => <td key={ci}>{ci === 0 ? <strong>{cell}</strong> : cell}</td>)}
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              )}
-            </section>
-          ))}
-
-          {activeLesson.table && (
-            <div className="ie2-data-table-wrap">
-              <table className="ie2-data-table">
-                <thead>
-                  <tr>{activeLesson.table.headers.map((h) => <th key={h}>{h}</th>)}</tr>
-                </thead>
-                <tbody>
-                  {activeLesson.table.rows.map((row, ri) => (
-                    <tr key={ri}>
-                      {row.map((cell, ci) => <td key={ci}>{ci === 0 ? <strong>{cell}</strong> : cell}</td>)}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          )}
-
-          {Array.isArray(activeLesson.methodSteps) && activeLesson.methodSteps.length > 0 && (
-            <section className="ie2-method-box">
-              <h3>Repeatable Exam Method</h3>
-              <ol className="ie2-method-steps">
-                {activeLesson.methodSteps.map((step, i) => (
-                  <li key={i}>
-                    <span className="ie2-step-num">{i + 1}</span>
-                    <span>{step}</span>
-                  </li>
-                ))}
-              </ol>
-            </section>
-          )}
-
-          {activeLesson.workedLab && (
+      <main className="vd-main">
+        <div className="vd-crumb">
+          <a href="#/application/tests">English Tests</a>
+          <span aria-hidden="true">›</span>
+          <a href={`#/application/tests/ielts/home/study?track=${track}`}>IELTS</a>
+          <span aria-hidden="true">›</span>
+          <span>{skillTitle}</span>
+          {activeLesson.partLabel && activeLesson.partLabel !== 'All Parts' && (
             <>
-              {(activeLesson.workedLab.kind === 'listening-xray' || activeLesson.workedLab.kind === 'listening-map') && (
-                <ListeningStudyLab key={activeLesson.id} lab={activeLesson.workedLab} />
-              )}
-              {(activeLesson.workedLab.kind === 'reading-evidence' || activeLesson.workedLab.kind === 'reading-umbrella') && (
-                <ReadingStudyLab key={activeLesson.id} lab={activeLesson.workedLab} />
-              )}
-              {(activeLesson.workedLab.kind === 'writing-diff' || activeLesson.workedLab.kind === 'writing-dissector') && (
-                <WritingStudyLab key={activeLesson.id} lab={activeLesson.workedLab} />
-              )}
-              {(activeLesson.workedLab.kind === 'speaking-model' || activeLesson.workedLab.kind === 'speaking-prep' || activeLesson.workedLab.kind === 'speaking-reframe') && (
-                <SpeakingStudyLab key={activeLesson.id} lab={activeLesson.workedLab} />
-              )}
+              <span aria-hidden="true">›</span>
+              <span>{activeLesson.partLabel}</span>
             </>
           )}
+        </div>
 
-          {activeLesson.check && (
-            <section className="ie2-check-box">
-              <p className="ie2-check-label">Quick Mastery Check</p>
-              <p className="ie2-q-prompt">{activeLesson.check.prompt}</p>
-              <div className="ie2-opt-list">
-                {activeLesson.check.options.map((opt, idx) => {
-                  const answered = picked !== null
-                  const isCorrect = idx === activeLesson.check.answer
-                  const cls = answered
-                    ? isCorrect
-                      ? 'is-correct'
-                      : picked === idx
-                        ? 'is-wrong'
-                        : ''
-                    : ''
-                  return (
-                    <button
-                      key={opt}
-                      type="button"
-                      className={`ie2-opt ${cls}`}
-                      onClick={() => handleCheck(idx)}
-                    >
-                      {opt}
-                    </button>
-                  )
-                })}
+        <h1 className="vd-h1">{activeLesson.title}</h1>
+        <p className="vd-lead">{activeLesson.lead}</p>
+
+        {/* Primary Visual Teaching Card (Visual Direction first!) */}
+        {activeTab === 'visual' && hasDemo && (
+          <IeltsVisualDemo lessonId={activeLesson.id} skill={skill} />
+        )}
+
+        {/* Worked Exam Lab */}
+        {activeTab === 'lab' && activeLesson.workedLab && (
+          <>
+            {(activeLesson.workedLab.kind === 'listening-xray' || activeLesson.workedLab.kind === 'listening-map') && (
+              <ListeningStudyLab key={activeLesson.id} lab={activeLesson.workedLab} />
+            )}
+            {(activeLesson.workedLab.kind === 'reading-evidence' || activeLesson.workedLab.kind === 'reading-umbrella') && (
+              <ReadingStudyLab key={activeLesson.id} lab={activeLesson.workedLab} />
+            )}
+            {(activeLesson.workedLab.kind === 'writing-diff' || activeLesson.workedLab.kind === 'writing-dissector') && (
+              <WritingStudyLab key={activeLesson.id} lab={activeLesson.workedLab} />
+            )}
+            {(activeLesson.workedLab.kind === 'speaking-model' || activeLesson.workedLab.kind === 'speaking-prep' || activeLesson.workedLab.kind === 'speaking-reframe') && (
+              <SpeakingStudyLab key={activeLesson.id} lab={activeLesson.workedLab} />
+            )}
+          </>
+        )}
+
+        {/* Structured Guide, Reference Tables & Quick Mastery Check */}
+        {activeTab === 'guide' && (
+          <div className="vd-cd" style={{ padding: '28px 32px' }}>
+            {(activeLesson.sections || []).map((sec) => (
+              <section key={sec.heading} className="ie2-section">
+                <h2>{sec.heading}</h2>
+                {(sec.paragraphs || []).map((p, i) => <p key={i}>{p}</p>)}
+                {Array.isArray(sec.bullets) && (
+                  <ul className="ie2-bullets">
+                    {sec.bullets.map((b, i) => <li key={i}>{b}</li>)}
+                  </ul>
+                )}
+                {sec.table && (
+                  <div className="ie2-data-table-wrap">
+                    <table className="ie2-data-table">
+                      <thead>
+                        <tr>{sec.table.headers.map((h) => <th key={h}>{h}</th>)}</tr>
+                      </thead>
+                      <tbody>
+                        {sec.table.rows.map((row, ri) => (
+                          <tr key={ri}>
+                            {row.map((cell, ci) => <td key={ci}>{ci === 0 ? <strong>{cell}</strong> : cell}</td>)}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+              </section>
+            ))}
+
+            {activeLesson.table && (
+              <div className="ie2-data-table-wrap">
+                <table className="ie2-data-table">
+                  <thead>
+                    <tr>{activeLesson.table.headers.map((h) => <th key={h}>{h}</th>)}</tr>
+                  </thead>
+                  <tbody>
+                    {activeLesson.table.rows.map((row, ri) => (
+                      <tr key={ri}>
+                        {row.map((cell, ci) => <td key={ci}>{ci === 0 ? <strong>{cell}</strong> : cell}</td>)}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
               </div>
-              {picked !== null && (
-                <div className={`ie2-rationale ${picked === activeLesson.check.answer ? 'is-correct' : 'is-wrong'}`}>
-                  <strong>{picked === activeLesson.check.answer ? 'Correct.' : 'Review this point.'}</strong>{' '}
-                  {activeLesson.check.why}
-                </div>
-              )}
-            </section>
-          )}
+            )}
 
-          <footer className="ie2-lesson-foot">
-            <div>
-              {prevLesson ? (
-                <a
-                  href={`#/application/tests/ielts/${skill}/study?unit=${prevLesson.id}&track=${track}`}
-                  className="ie2-btn-secondary"
-                >
-                  &larr; Previous
-                </a>
-              ) : <span />}
-            </div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-              {!store.completedLessons?.[activeLesson.id] && (
-                <button type="button" className="ie2-btn-secondary" onClick={() => onMarkDone(activeLesson.id)}>
-                  Mark complete
-                </button>
-              )}
-              {nextLesson ? (
-                <a
-                  href={`#/application/tests/ielts/${skill}/study?unit=${nextLesson.id}&track=${track}`}
-                  className="ie2-btn"
-                >
-                  Next: {nextLesson.title} &rarr;
-                </a>
-              ) : (
-                <a href={practiceHref} className="ie2-btn">
-                  Go to {skillTitle} Practice &rarr;
-                </a>
-              )}
-            </div>
-          </footer>
-        </article>
-      </div>
+            {Array.isArray(activeLesson.methodSteps) && activeLesson.methodSteps.length > 0 && (
+              <section className="ie2-method-box" style={{ background: '#F8F9FB' }}>
+                <h3>Exam Method</h3>
+                <ol className="ie2-method-steps">
+                  {activeLesson.methodSteps.map((step, i) => (
+                    <li key={i}>
+                      <span className="ie2-step-num">{i + 1}</span>
+                      <span>{step}</span>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
+
+            {activeLesson.check && (
+              <section style={{ marginTop: 24, paddingTop: 22, borderTop: '1px solid #E2E7EE' }}>
+                <p className="vd-k" style={{ marginBottom: 8, fontWeight: 600 }}>Quick check</p>
+                <p className="ie2-q-prompt" style={{ fontSize: 16 }}>{activeLesson.check.prompt}</p>
+                <div className="ie2-opt-list">
+                  {activeLesson.check.options.map((opt, idx) => {
+                    const answered = picked !== null
+                    const isCorrect = idx === activeLesson.check.answer
+                    const cls = answered
+                      ? isCorrect
+                        ? 'is-correct'
+                        : picked === idx
+                          ? 'is-wrong'
+                          : ''
+                      : ''
+                    return (
+                      <button
+                        key={opt}
+                        type="button"
+                        className={`ie2-opt ${cls}`}
+                        onClick={() => handleCheck(idx)}
+                      >
+                        {opt}
+                      </button>
+                    )
+                  })}
+                </div>
+                {picked !== null && (
+                  <div className={`ie2-rationale ${picked === activeLesson.check.answer ? 'is-correct' : 'is-wrong'}`}>
+                    <strong>{picked === activeLesson.check.answer ? 'Correct.' : 'Review this point.'}</strong>{' '}
+                    {activeLesson.check.why}
+                  </div>
+                )}
+              </section>
+            )}
+          </div>
+        )}
+
+        {/* Quiet hairline switcher for deep exam lab & full reference guide */}
+        {(hasDemo || hasLab) && (
+          <div className="vd-subtabs" role="tablist" aria-label="Lesson views">
+            {hasDemo && (
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeTab === 'visual'}
+                className={activeTab === 'visual' ? 'is-active' : ''}
+                onClick={() => setActiveTab('visual')}
+              >
+                Visual walkthrough
+              </button>
+            )}
+            {hasLab && (
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeTab === 'lab'}
+                className={activeTab === 'lab' ? 'is-active' : ''}
+                onClick={() => setActiveTab('lab')}
+              >
+                Worked exam lab
+              </button>
+            )}
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === 'guide'}
+              className={activeTab === 'guide' ? 'is-active' : ''}
+              onClick={() => setActiveTab('guide')}
+            >
+              Lesson notes &amp; check
+            </button>
+          </div>
+        )}
+
+        <footer className="vd-nx">
+          <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
+            <span className="vd-k">
+              Lesson {currentIdx + 1} of {visibleLessons.length}
+            </span>
+            {prevLesson && (
+              <a
+                href={`#/application/tests/ielts/${skill}/study?unit=${prevLesson.id}&track=${track}`}
+                className="vd-k"
+                style={{ textDecoration: 'underline' }}
+              >
+                &larr; Previous
+              </a>
+            )}
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            {nextLesson ? (
+              <a
+                href={`#/application/tests/ielts/${skill}/study?unit=${nextLesson.id}&track=${track}`}
+                className="vd-btn"
+                onClick={() => onMarkDone(activeLesson.id)}
+              >
+                Next: {nextLesson.title} &rarr;
+              </a>
+            ) : (
+              <a
+                href={practiceHref}
+                className="vd-btn"
+                onClick={() => onMarkDone(activeLesson.id)}
+              >
+                Go to {skillTitle} Practice &rarr;
+              </a>
+            )}
+          </div>
+        </footer>
+      </main>
     </div>
   )
 }

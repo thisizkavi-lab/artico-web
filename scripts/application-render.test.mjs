@@ -234,8 +234,7 @@ test('Application directories preserve course access with minimal navigation', {
       assert.equal((html.match(/class="ie2-hub-card/g) || []).length, 6, 'IELTS has exactly the six core hub cards')
       for (const area of ['listening','reading','writing','speaking']) assert.ok(html.includes('/' + area + '/' + mode), area + ' retains the requested mode')
       assert.ok(html.includes('/mock/practice'), 'Mock Tests remain accessible from Study and Practice')
-      assert.ok(html.includes('/guided/study'), 'Annotated Guided Tests remain accessible from Hub')
-      assert.ok(html.includes('/language/study'), 'Language Reference Bank remains accessible from Hub')
+      assert.ok(html.includes('/overview/study'), 'Everything about IELTS remains accessible from Hub')
     }
     const other = await render('OtherHalfCourse', '#/other-half')
     assert.ok(!other.includes('oh-cover'), 'no cover on the unified guide')

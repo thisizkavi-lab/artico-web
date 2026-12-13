@@ -1,0 +1,241 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import { REF_AUDIO_TRACKS, REF_TRANSCRIPT_LINES } from './refAudioManifest.js'
+import { REF_SPEECH_CUES } from './refSpeechCues.js'
+import {
+  REF_ACADEMIC_READING_PAPERS,
+  REF_GT_READING_PAPERS,
+  REF_LISTENING_PAPERS,
+  isRefAnswerCorrect,
+  primaryRefAnswer,
+} from './data/refPapersData.js'
+import { REF_LISTENING_STUDIES } from './data/refListeningData.js'
+import { REF_GUIDED_STEPS } from './data/refGuidedData.js'
+import {
+  getUnifiedListeningSets,
+  getUnifiedMockTests,
+  getUnifiedReadingSets,
+  getUnifiedSpeakingSets,
+  getUnifiedWritingSets,
+  isUnifiedAnswerCorrect,
+  resolveUnifiedMockTest,
+} from './data/refUnifiedBank.js'
+import { parseRoute } from '../../learning.js'
+import {
+  refGuidedHref,
+  refHomeHref,
+  refMocksHubHref,
+  refOverviewHref,
+  refPartIntroHref,
+  refPartPracticeHref,
+  refPartStudyHref,
+  refSimulationHref,
+} from './refRoutes.js'
+
+test('all 25 reference IELTS MP3 files and 3 Speaking Studio GLBs exist in public/', () => {
+  const keys = Object.keys(REF_AUDIO_TRACKS)
+  assert.equal(keys.length, 25)
+  for (const key of keys) {
+    const track = REF_AUDIO_TRACKS[key]
+    assert.ok(
+      existsSync(new URL('../../../../public/' + track.audioPath, import.meta.url)),
+      `Missing audio file: ${track.audioPath}`
+    )
+    assert.ok(track.duration > 1, `Invalid duration for ${key}`)
+    assert.ok(Array.isArray(track.lines) && track.lines.length >= 1, `Missing lines for ${key}`)
+    assert.ok(Array.isArray(REF_TRANSCRIPT_LINES[key]), `Missing transcript for ${key}`)
+    assert.equal(
+      track.lines.length,
+      REF_TRANSCRIPT_LINES[key].length,
+      `Line count mismatch for ${key}`
+    )
+    for (let i = 0; i < track.lines.length; i++) {
+      assert.ok(track.lines[i].start <= track.lines[i].end, `Inverted timestamps in ${key}[${i}]`)
+    }
+  }
+
+  for (const actor of ['examiner', 'luke', 'sam']) {
+    assert.ok(
+      existsSync(new URL(`../../../../public/models/ielts-studio/${actor}.glb`, import.meta.url)),
+      `Missing 3D Speaking actor GLB: ${actor}.glb`
+    )
+  }
+
+  for (const speechKey of ['sam1', 'sam2', 'sam3', 'longturn', 'interview', 's1', 's3', 'q1', 'q2', 'q3']) {
+    assert.ok(Array.isArray(REF_SPEECH_CUES[speechKey]) && REF_SPEECH_CUES[speechKey].length > 10)
+  }
+})
+
+test('Listening 4x10 and Reading 40-item papers have valid IDs, ranges, evidence spans, and strict grading', () => {
+  // Listening: 4 sets of 10 = 40
+  assert.equal(REF_LISTENING_PAPERS.length, 4)
+  const lNums = []
+  for (const paper of REF_LISTENING_PAPERS) {
+    assert.equal(paper.items.length, 10, `${paper.title} must have 10 items`)
+    const lineCount = REF_TRANSCRIPT_LINES[paper.audio].length
+    for (const q of paper.items) {
+      lNums.push(q.n)
+      const [from, to] = Array.isArray(q.proof) ? q.proof : [q.proof, q.proof]
+      assert.ok(from >= 0 && to < lineCount && from <= to, `Invalid audio proof range on Q${q.n}`)
+      assert.equal(isRefAnswerCorrect(q, primaryRefAnswer(q)), true)
+      assert.equal(isRefAnswerCorrect(q, '  ' + primaryRefAnswer(q).toUpperCase() + '  '), true)
+      assert.equal(isRefAnswerCorrect(q, ''), false)
+      assert.equal(isRefAnswerCorrect(q, 'completely wrong answer'), false)
+    }
+  }
+  assert.deepEqual(lNums, Array.from({ length: 40 }, (_, i) => i + 1))
+
+  // Accepted vs near-miss fixtures (Q2 of Photography classes: 14th|14|fourteenth|14th May|14 May|May 14|May 14th)
+  const qDate = REF_LISTENING_PAPERS[0].items[1]
+  assert.equal(isRefAnswerCorrect(qDate, '14th'), true)
+  assert.equal(isRefAnswerCorrect(qDate, ' 14  may '), true)
+  assert.equal(isRefAnswerCorrect(qDate, '21'), false)
+  assert.equal(isRefAnswerCorrect(qDate, '14th June'), false)
+
+  // Academic and GT Reading: 3 sets summing to 40 each, all non-null proofs match verbatim
+  for (const [label, papers] of [
+    ['Academic', REF_ACADEMIC_READING_PAPERS],
+    ['GT', REF_GT_READING_PAPERS],
+  ]) {
+    assert.equal(papers.length, 3, `${label} Reading must have 3 papers`)
+    const nums = []
+    for (const paper of papers) {
+      for (const q of paper.items) {
+        nums.push(q.n)
+        if (q.proof) {
+          assert.ok(
+            paper.paragraphs.some((p) => p.includes(q.proof)),
+            `${label} Q${q.n} evidence span not found verbatim: "${q.proof}"`
+          )
+        }
+        assert.equal(isRefAnswerCorrect(q, primaryRefAnswer(q)), true)
+      }
+    }
+    assert.deepEqual(nums, Array.from({ length: 40 }, (_, i) => i + 1))
+  }
+
+  // Worked example ranges stay in bounds
+  for (const [key, study] of Object.entries(REF_LISTENING_STUDIES)) {
+    const maxIdx = REF_TRANSCRIPT_LINES[key].length - 1
+    for (const item of study.items) {
+      assert.ok(item.from >= 0 && item.to <= maxIdx && item.from <= item.to, `Bad range in ${key}`)
+    }
+  }
+
+  assert.equal(REF_GUIDED_STEPS.length, 17)
+})
+
+test('all reference IELTS routes parse cleanly under #/application/tests/ielts', () => {
+  const routes = [
+    refHomeHref('academic'),
+    refHomeHref('gt'),
+    refOverviewHref(1, 'academic'),
+    refOverviewHref(4, 'gt'),
+    refPartIntroHref('listening', 1, 'academic'),
+    refPartStudyHref('listening', 1, 'academic'),
+    refPartPracticeHref('listening', 1, 'academic'),
+    refPartPracticeHref('listening', 1, 'academic', true),
+    refPartIntroHref('speaking', 2, 'academic'),
+    refPartStudyHref('speaking', 2, 'academic'),
+    refPartPracticeHref('speaking', 2, 'academic'),
+    refMocksHubHref('academic'),
+    refGuidedHref('academic'),
+    refSimulationHref('gt'),
+  ]
+  for (const href of routes) {
+    const parsed = parseRoute(href)
+    assert.equal(parsed.exam, 'ielts', `Route failed to parse as IELTS: ${href}`)
+    assert.ok(parsed.path.startsWith('/application/tests/ielts/'), `Unexpected path: ${parsed.path}`)
+  }
+})
+
+test('unified categorized Practice & Simulated Mock banks expose all sets cleanly', () => {
+  for (let p = 1; p <= 4; p++) {
+    const sets = getUnifiedListeningSets(p)
+    assert.equal(sets.length, 3, `Listening Part ${p} should have 3 unified sets`)
+    for (const s of sets) {
+      assert.equal(s.items.length, 10)
+      for (const q of s.items) {
+        assert.equal(isUnifiedAnswerCorrect(q, primaryRefAnswer(q)), true, `Failed grading ${s.id} Q${q.n}`)
+      }
+    }
+  }
+  for (const isGt of [false, true]) {
+    for (let p = 1; p <= 3; p++) {
+      const sets = getUnifiedReadingSets(p, isGt)
+      assert.equal(sets.length, 3, `Reading ${isGt ? 'GT' : 'AC'} P${p} should have 3 unified sets`)
+      for (const s of sets) {
+        assert.ok(s.items.length >= 13 && s.paragraphs.length >= 3)
+      }
+    }
+    const mocks = getUnifiedMockTests(isGt)
+    assert.equal(mocks.length, 25, `${isGt ? 'GT' : 'AC'} should expose 25 complete simulated tests`)
+    for (const m of mocks.slice(0, 3)) {
+      assert.equal(m.listeningPapers.length, 4)
+      assert.equal(m.readingPapers.length, 3)
+    }
+  }
+  assert.ok(getUnifiedWritingSets(1, false).length >= 10)
+  assert.ok(getUnifiedWritingSets(1, true).length >= 7)
+  assert.ok(getUnifiedWritingSets(2, false).length >= 11)
+  assert.ok(getUnifiedSpeakingSets(1).length >= 7)
+  assert.ok(getUnifiedSpeakingSets(2).length >= 9)
+  assert.ok(getUnifiedSpeakingSets(3).length >= 7)
+})
+
+test('all 25 Academic and 25 General Training simulated tests resolve lazily with 40L/40R/2W/3S and valid grading', async () => {
+  for (const isGt of [false, true]) {
+    const catalog = getUnifiedMockTests(isGt)
+    assert.equal(catalog.length, 25)
+    for (const entry of catalog.slice(3)) {
+      const resolved = await resolveUnifiedMockTest(entry.id, isGt)
+      assert.equal(resolved.number, entry.number)
+      assert.equal(resolved.listeningPapers.length, 4, `${entry.id} listening parts`)
+      assert.equal(resolved.readingPapers.length, 3, `${entry.id} reading sections`)
+      assert.equal(resolved.writingTasks.length, 2, `${entry.id} writing tasks`)
+      assert.ok(resolved.speakingData?.part1?.questions?.length >= 4, `${entry.id} speaking p1`)
+      assert.ok(resolved.speakingData?.part2?.bullets?.length >= 4, `${entry.id} speaking p2`)
+      assert.ok(resolved.speakingData?.part3?.questions?.length >= 4, `${entry.id} speaking p3`)
+
+      const lItems = resolved.listeningPapers.flatMap((p) => p.items)
+      const rItems = resolved.readingPapers.flatMap((p) => p.items)
+      assert.equal(lItems.length, 40, `${entry.id} listening count`)
+      assert.equal(rItems.length, 40, `${entry.id} reading count`)
+      for (const q of [...lItems, ...rItems]) {
+        assert.equal(
+          isUnifiedAnswerCorrect(q, primaryRefAnswer(q)),
+          true,
+          `${entry.id} (${isGt ? 'gt' : 'ac'}) Q${q.n} failed grading`
+        )
+      }
+      for (const p of resolved.readingPapers) {
+        for (const q of p.items) {
+          if (q.proof) {
+            assert.ok(
+              p.paragraphs.some((para) => para.includes(q.proof)),
+              `${entry.id} (${isGt ? 'gt' : 'ac'}) Q${q.n} proof span not found verbatim`
+            )
+          }
+        }
+      }
+    }
+  }
+})
+
+test('zero em dashes or en dashes in all new reference IELTS JS/JSX files', () => {
+  const dirs = [
+    new URL('./', import.meta.url),
+    new URL('./data/', import.meta.url),
+    new URL('./data/simTests/', import.meta.url),
+    new URL('./studio/', import.meta.url),
+  ]
+  for (const dir of dirs) {
+    for (const file of readdirSync(dir)) {
+      if (!file.endsWith('.js') && !file.endsWith('.jsx')) continue
+      const text = readFileSync(new URL(file, dir), 'utf8')
+      assert.doesNotMatch(text, /\u2014/, `Em dash in ${file}`)
+      assert.doesNotMatch(text, /\u2013/, `En dash in ${file}`)
+    }
+  }
+})

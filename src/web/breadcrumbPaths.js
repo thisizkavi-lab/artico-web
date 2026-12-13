@@ -29,7 +29,14 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', fo
       } else if (route.exam === 'ielts' && (route.unit || route.lesson)) {
         items.push({ label: t('Lesson'), href: '#' + route.path })
       } else if (route.exam === 'ielts' && route.set) {
-        items.push({ label: 'Guided Walkthrough', href: '#' + route.path })
+        const simMatch = route.area === 'simulation' && String(route.set).match(/^sim-(\d+)$/)
+        const label =
+          route.area === 'simulation'
+            ? simMatch
+              ? `Simulated Test ${Number(simMatch[1])}`
+              : 'Simulated Test'
+            : 'Guided Walkthrough'
+        items.push({ label, href: '#' + route.path })
       } else if (route.exam === 'ielts' && route.form) {
         items.push({ label: 'CD-IELTS Exam', href: '#' + route.path })
       }

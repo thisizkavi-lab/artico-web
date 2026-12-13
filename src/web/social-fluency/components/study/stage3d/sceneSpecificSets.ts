@@ -7,7 +7,109 @@ export type SceneSetKind =
   | 'clothing-return' | 'parcel-counter' | 'hair-salon' | 'market-stall'
   | 'bank' | 'apartment-tour' | 'leasing';
 
-const m = (hex:string) => getPooledStdMat(hex,.68,.04);
+// Share the established stage material palette rather than expanding the global GPU pool.
+const palette: Record<string,[string,number,number]> = {
+  "#8a6242": [
+    "#8c6343",
+    0.64,
+    0.05
+  ],
+  "#f5f0e7": [
+    "#f5f0e7",
+    0.4,
+    0.04
+  ],
+  "#cfd6df": [
+    "#cfd6df",
+    0.32,
+    0.68
+  ],
+  "#323b45": [
+    "#323b45",
+    0.35,
+    0.4
+  ],
+  "#5c829e": [
+    "#5c829e",
+    0.58,
+    0.08
+  ],
+  "#558158": [
+    "#558158",
+    0.62,
+    0.02
+  ],
+  "#d69649": [
+    "#d69649",
+    0.55,
+    0.02
+  ],
+  "#c99e6e": [
+    "#c99e6e",
+    0.84,
+    0.01
+  ],
+  "#493d36": [
+    "#4a3d33",
+    0.7,
+    0.2
+  ],
+  "#d4ae86": [
+    "#d4ae86",
+    0.5,
+    0.02
+  ],
+  "#f5f3ee": [
+    "#f5f3ee",
+    0.9,
+    0.01
+  ],
+  "#e6e2da": [
+    "#e6e2da",
+    0.64,
+    0.04
+  ],
+  "#f6efe4": [
+    "#f6efe4",
+    0.92,
+    0.01
+  ],
+  "#d8c8b4": [
+    "#d6c6b2",
+    0.68,
+    0.03
+  ],
+  "#4d7ea8": [
+    "#4b79a1",
+    0.72,
+    0.02
+  ],
+  "#e6ecf2": [
+    "#e6ecf2",
+    0.86,
+    0.02
+  ],
+  "#d6c6b2": [
+    "#d6c6b2",
+    0.68,
+    0.03
+  ],
+  "#dceaf5": [
+    "#d8e6f0",
+    0.2,
+    0.15
+  ],
+  "#f3f5f8": [
+    "#f3f5f8",
+    0.9,
+    0.01
+  ]
+};
+const m = (hex:string) => {
+  const color=palette[hex];
+  if(!color) throw new Error('Undirected material: '+hex);
+  return getPooledStdMat(...color);
+};
 const wood = () => m('#8a6242');
 const white = () => m('#f5f0e7');
 const steel = () => m('#cfd6df');

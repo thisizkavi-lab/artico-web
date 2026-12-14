@@ -3,69 +3,10 @@ import Glyph from './Glyph'
 import { useLanguage } from './Language'
 import { languages } from './locale'
 import { landingPageCopy } from './landingCopy'
-import LandingScene from './LandingScene'
-import PathArtwork from './PathArtwork'
+import Film from './landing/Film'
 import './landing.css'
 
 const paths = ['foundation', 'social', 'application']
-// Use the original lesson 1 clips directly so playback starts on the user's tap.
-// The recording test checks these paths against the course audio index.
-const greeting = [
-  ["Hey, how's it going?", 'e2/e2df728bb3205bddb906fe67-ffa603e8c596.mp3'],
-  ['Good, thanks!', 'a9/a9a42905800c50df94ca0e16-5270f0f2ac07.mp3'],
-]
-
-function Conversation({ copy }) {
-  const audio = useRef(null)
-  const [playing, setPlaying] = useState(-1)
-  const [failed, setFailed] = useState(false)
-
-  useEffect(() => () => {
-    audio.current?.pause()
-    audio.current = null
-  }, [])
-
-  function play(index) {
-    audio.current?.pause()
-    audio.current = null
-    setFailed(false)
-    if (playing === index) {
-      setPlaying(-1)
-      return
-    }
-    const clip = new Audio(import.meta.env.BASE_URL + 'audio/artico-course/v1/clips/' + greeting[index][1])
-    audio.current = clip
-    setPlaying(index)
-    clip.onended = () => {
-      if (audio.current === clip) setPlaying(-1)
-    }
-    clip.play().catch(() => {
-      if (audio.current !== clip) return
-      setPlaying(-1)
-      setFailed(true)
-    })
-  }
-
-  return (
-    <figure className="al-sample" aria-label={copy.sample}>
-      <div className="al-scene" data-speaker={playing}>
-        <LandingScene />
-        {greeting.map(([line], i) => (
-          <button type="button" className="al-voice" key={line}
-            aria-label={(playing === i ? copy.stop : copy.listen) + ' · ' + line}
-            onClick={() => play(i)}>
-            <span lang="en">{line}</span>
-            <Glyph name={playing === i ? 'pause' : 'speaker'} size={21} />
-          </button>
-        ))}
-      </div>
-      <figcaption>
-        {failed && <p role="status">{copy.unavailable}</p>}
-        <a href="#/lesson/01/study">{copy.lessonLink} <Glyph name="arrow" size={18} /></a>
-      </figcaption>
-    </figure>
-  )
-}
 
 function LanguageMenu({ language, copy }) {
   const { setLanguage } = useLanguage()
@@ -168,33 +109,60 @@ function reducedMotion() {
   }
 }
 
+function Wordmark() {
+  return <>artico<span className="artico-wordmark-dot" aria-hidden="true">.</span></>
+}
+
+function Flight() {
+  return <svg className="al-flight" aria-hidden="true" viewBox="0 0 240 70" fill="none">
+    <path d="M3 55C42 61 113 55 110 29C108 8 63 36 98 50Q138 65 187 24" stroke="#768482"
+      strokeWidth="1.5" strokeDasharray="3 6" strokeLinecap="round"/>
+    <path fill="#243d3a" d="M177 45Q194 26 185 1Q197 6 201 24Q218 12 239 18Q220 20 204 33L188 38L176 52L178 42L166 46Z"/>
+    <path fill="#df562d" d="M197 27Q204 24 210 29L204 34L191 37Z"/>
+  </svg>
+}
+
 export default function Landing() {
   const { activeLanguage: language } = useLanguage()
   const copy = landingPageCopy[language]
   const [reduce] = useState(reducedMotion)
+  const [prefersStill, setPrefersStill] = useState(() =>
+    globalThis.window?.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false)
+  const [manualPause, setManualPause] = useState(null)
+  const paused = manualPause ?? (reduce || prefersStill)
+
+  useEffect(() => {
+    const query = window.matchMedia('(prefers-reduced-motion: reduce)')
+    function change() {
+      setPrefersStill(query.matches)
+      setManualPause(null)
+    }
+    query.addEventListener('change', change)
+    return () => query.removeEventListener('change', change)
+  }, [])
   useEffect(() => {
     document.title = copy.pageTitle
   }, [copy.pageTitle])
 
-  function move(id) {
-    const target = document.getElementById(id)
-    const instant = reduce || window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  function moveToTop(event) {
+    event.preventDefault()
+    const target = document.getElementById('al-content')
     target.focus({ preventScroll: true })
-    target.scrollIntoView({ behavior: instant ? 'instant' : 'smooth', block: 'start' })
+    window.scrollTo({ top: 0, behavior: paused ? 'instant' : 'smooth' })
   }
 
   return (
-    <div className="aw-landing" lang={language} data-language={language} data-motion={reduce ? 'reduced' : 'system'}>
-      <a className="al-skip" href="#al-content" onClick={e => { e.preventDefault(); move('al-content') }}>{copy.skip}</a>
-      <header className="al-masthead" id="al-top" tabIndex={-1}>
+    <div className="aw-landing" lang={language} data-language={language} data-motion={paused ? 'reduced' : 'system'}>
+      <a className="al-skip" href="#al-content" onClick={moveToTop}>{copy.skip}</a>
+      <header className="al-masthead" id="al-top">
         <div className="al-container">
-          <a className="al-header-logo artico-wordmark" href="#/landing" aria-label={copy.backToLanding} onClick={() => move('al-content')}>
-            artico<span className="artico-wordmark-dot" aria-hidden="true">.</span>
+          <a className="al-header-logo artico-wordmark" href="#/landing" aria-label={copy.backToLanding} onClick={moveToTop}>
+            <Wordmark/>
           </a>
-          <nav aria-label={copy.navigation}>
-            <button type="button" onClick={() => move('al-why')}>{copy.whyLink}</button>
-            <button type="button" onClick={() => move('al-journey')}>{copy.journeyLink}</button>
-          </nav>
+          <button className="al-motion" type="button" aria-label={paused ? copy.play : copy.pause}
+            title={paused ? copy.play : copy.pause} onClick={() => setManualPause(!paused)}>
+            <Glyph name={paused ? 'play' : 'pause'} size={18}/>
+          </button>
           <LanguageMenu language={language} copy={copy} />
           <a className="al-cta" href="#/home">{copy.start}</a>
         </div>
@@ -204,61 +172,49 @@ export default function Landing() {
           <div className="al-hero-copy">
             <h1><span>{copy.heroTitle[0]}</span> <span>{copy.heroTitle[1]}</span></h1>
             <p>{copy.heroDescription}</p>
-            <div className="al-actions">
-              <a className="al-cta" href="#/home">{copy.start}<Glyph name="arrow" size={22} /></a>
-              <button type="button" onClick={() => move('al-journey')}>{copy.journeyLink}<Glyph name="chevron" size={17} /></button>
-            </div>
+            <a className="al-cta" href="#/home">{copy.start}<Glyph name="arrow" size={22}/></a>
           </div>
-          <Conversation copy={copy} />
+          <Film name="journey" label={copy.story} paused={paused}/>
         </section>
-
-        <section className="al-why" id="al-why" tabIndex={-1} aria-labelledby="al-why-title">
-          <div className="al-container">
-            <header>
-              <h2 id="al-why-title">{copy.whyTitle.map(line => <span key={line}>{line}</span>)}</h2>
-              <div className="al-booklet">
-                <Glyph name="book" size={21} /><strong>{copy.booklet}</strong>
-                {['en','ja'].map(id => (
-                  <a key={id} href={import.meta.env.BASE_URL + 'booklets/why-we-built-artico-' + id + '.pdf'}
-                    target="_blank" rel="noopener noreferrer" lang={id}>{id === 'en' ? 'English' : '日本語'} ↗</a>
-                ))}
-              </div>
-            </header>
-            <ol>
-              {copy.principles.map(([title, detail]) => <li key={title}><h3>{title}</h3><p>{detail}</p></li>)}
-            </ol>
+        <section className="al-why al-container" id="al-why" aria-labelledby="al-why-title">
+          <div>
+            <h2 id="al-why-title">{copy.whyTitle.map(line => <span key={line}>{line}</span>)}</h2>
+            <p>{copy.practice}</p>
           </div>
+          <Film name="study" paused={paused}/>
         </section>
-        <section className="al-path al-container" id="al-journey" tabIndex={-1} aria-labelledby="al-path-title">
+        <section className="al-path al-container" id="al-journey" aria-labelledby="al-path-title">
           <h2 id="al-path-title">{copy.journeyTitle}</h2>
           <div className="al-stages">
             {copy.stages.map(([title, detail], i) => (
               <a key={paths[i]} className={'al-stage al-' + paths[i]} href={'#/courses?' + paths[i]}>
-                <PathArtwork name={paths[i]} />
-                <span><Glyph name="arrow" size={22} /></span>
-                <div><h3>{title}</h3><p>{detail}</p></div>
+                <Film name={paths[i]} paused={paused}/>
+                <div className="al-card-label">
+                  <h3>{title}</h3>
+                  <Glyph name="arrow" size={22}/>
+                </div>
+                <p>{detail}</p>
               </a>
             ))}
           </div>
-          <p>{copy.unsure} <a href="#/foundation/orientation/study">{copy.orientation} →</a></p>
         </section>
-        <section className="al-final">
-          <div className="al-container">
-            <h2>{copy.closing}</h2>
-            <a className="al-cta" href="#/home">{copy.start}<Glyph name="arrow" size={22} /></a>
-            <p>{copy.saving}</p>
-          </div>
+        <section className="al-final al-container">
+          <Flight/>
+          <h2>{copy.closing}</h2>
+          <a className="al-cta" href="#/home">{copy.start}<Glyph name="arrow" size={22}/></a>
         </section>
       </main>
       <footer className="al-footer al-container">
-        <a className="al-footer-logo artico-wordmark" href="#/landing" onClick={() => move('al-content')}
-          aria-label={copy.backToLanding}>artico<span className="artico-wordmark-dot" aria-hidden="true">.</span></a>
+        <a className="al-footer-logo artico-wordmark" href="#/landing" onClick={moveToTop}
+          aria-label={copy.backToLanding}><Wordmark/></a>
+        <small>© {new Date().getFullYear()} Artico</small>
         <nav aria-label={copy.footerNavigation}>
-          <button type="button" onClick={() => move('al-why')}>{copy.whyLink}</button>
           <a href="#/foundation/how-it-works/study">{copy.footerHowTo}</a>
           <Feedback copy={copy} />
         </nav>
-        <small>© {new Date().getFullYear()} Artico</small>
+        <a className="al-to-top" href="#al-top" onClick={moveToTop} aria-label={copy.backToLanding}>
+          <Glyph name="arrow" size={20}/>
+        </a>
       </footer>
     </div>
   )

@@ -1,0 +1,194 @@
+/* The opening pose of each loop is a complete still for reduced motion. */
+.am-miniature {
+  display: block;
+  width: 100%;
+  height: auto;
+  --am-period: 13s;
+}
+.am-miniature g, .am-miniature path {
+  animation-duration: var(--am-period);
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.am-miniature [pathLength] { stroke-dasharray: 1 1.02; }
+
+.am-sound, .am-writing, .am-interview, .am-talk { opacity: 0; }
+.am-word, .am-article, .am-can, .am-fly, .am-mark { stroke-dashoffset: 1.01; }
+
+.am-guide { animation-name: am-rules; }
+.am-a { animation-name: am-letter-a; }
+.am-b { animation-name: am-letter-b; }
+.am-c { animation-name: am-letter-c; }
+.am-d { animation-name: am-letter-d; }
+.am-underline { animation-name: am-pencil; }
+.am-sound { animation-name: am-sound; }
+.am-word { animation-name: am-word; }
+.am-article { animation-name: am-article; }
+.am-can { animation-name: am-can; }
+.am-fly { animation-name: am-fly; }
+
+@keyframes am-rules {
+  0%, 12%, 80%, 100% { opacity: 1; }
+  15%, 76% { opacity: 0; }
+}
+@keyframes am-letter-a {
+  0%, 10%, 83%, 100% { stroke-dashoffset: 0; }
+  13%, 78% { stroke-dashoffset: 1.01; }
+}
+@keyframes am-letter-b {
+  0%, 15%, 88%, 100% { stroke-dashoffset: 0; }
+  18%, 83% { stroke-dashoffset: 1.01; }
+}
+@keyframes am-letter-c {
+  0%, 11%, 92%, 100% { stroke-dashoffset: 0; }
+  14%, 88% { stroke-dashoffset: 1.01; }
+}
+@keyframes am-letter-d {
+  0%, 12%, 97%, 100% { stroke-dashoffset: 0; }
+  15%, 92% { stroke-dashoffset: 1.01; }
+}
+@keyframes am-pencil {
+  0%, 11%, 100% { stroke-dashoffset: 0; }
+  14%, 97% { stroke-dashoffset: 1.01; }
+}
+@keyframes am-sound {
+  0%, 16%, 35%, 100% { opacity: 0; transform: translateY(6px); }
+  19%, 32% { opacity: 1; transform: translateY(0); }
+}
+@keyframes am-word {
+  0%, 34%, 79%, 100% { stroke-dashoffset: 1.01; }
+  42%, 75% { stroke-dashoffset: 0; }
+}
+@keyframes am-article {
+  0%, 50%, 78%, 100% { stroke-dashoffset: 1.01; }
+  53%, 74% { stroke-dashoffset: 0; }
+}
+@keyframes am-can {
+  0%, 53%, 78%, 100% { stroke-dashoffset: 1.01; }
+  57%, 74% { stroke-dashoffset: 0; }
+}
+@keyframes am-fly {
+  0%, 57%, 78%, 100% { stroke-dashoffset: 1.01; }
+  62%, 74% { stroke-dashoffset: 0; }
+}
+
+/* The bird leaves D for the ruled line, hops beside its name, then flies over the sentence. */
+.am-sparrow { animation-name: am-flight; }
+.am-head { transform-origin: 249px 49px; animation-name: am-tilt; }
+.am-bird-body { transform-origin: 251px 69px; animation-name: am-bounce; }
+.am-wing { transform-origin: 251px 54px; animation-name: am-flap; }
+.am-feet { animation-name: am-tuck; }
+.am-song { animation-name: am-chirp; }
+
+@keyframes am-flight {
+  0%, 10%, 98%, 100% { transform: translate(0, 0); }
+  13% { transform: translate(5px, -8px); }
+  19%, 32% { transform: translate(8px, 70px); }
+  35% { transform: translate(-10px, 47px); }
+  38%, 47% { transform: translate(-36px, 71px); }
+  52% { transform: translate(-48px, 21px); }
+  63% { transform: translate(-122px, 5px); }
+  72%, 78% { transform: translate(-175px, 74px); }
+  86% { transform: translate(-94px, -3px); }
+  94% { transform: translate(-4px, 10px); }
+}
+@keyframes am-tilt {
+  0%, 8%, 22%, 27%, 42%, 50%, 75%, 80%, 100% { transform: rotate(0); }
+  4%, 24%, 44%, 77% { transform: rotate(15deg); }
+}
+@keyframes am-bounce {
+  0%, 9%, 13%, 18%, 22%, 37%, 40%, 47%, 50%, 71%, 75%, 100% { transform: rotate(0); }
+  11%, 19%, 38%, 48%, 72% { transform: rotate(-10deg); }
+}
+@keyframes am-flap {
+  0%, 12%, 19%, 34%, 39%, 48%, 72%, 78%, 97%, 100% { transform: rotate(0deg); }
+  14%, 17%, 36%, 50%, 54%, 58%, 62%, 66%, 70%, 80%, 84%, 88%, 92%, 95% { transform: rotate(-53deg); }
+  15.5%, 52%, 56%, 60%, 64%, 68%, 82%, 86%, 90%, 94% { transform: rotate(21deg); }
+}
+@keyframes am-tuck {
+  0%, 12%, 18%, 49%, 71%, 79%, 96%, 100% { opacity: 1; }
+  13%, 17%, 50%, 70%, 80%, 95% { opacity: 0; }
+}
+@keyframes am-chirp {
+  0%, 5%, 100% { opacity: 1; }
+  7%, 96% { opacity: 0; }
+}
+
+/* The pencil carries the viewer from the test sheets to a handwritten draft. */
+.am-work { --am-period: 16s; }
+.am-exams { animation-name: am-sheets; }
+.am-mark { animation-name: am-check; }
+.am-writing { animation-name: am-journal; }
+.am-first-line { animation-name: am-first-line; }
+.am-next-line { animation-name: am-next-line; }
+.am-last-line { animation-name: am-last-line; }
+.am-pen { transform-origin: 214px 136px; animation-name: am-write; }
+.am-interview { animation-name: am-interview; }
+.am-question { animation-name: am-ask; }
+.am-answer { animation-name: am-answer; }
+.am-talk { animation-name: am-talk; }
+.am-bars { transform-origin: 174px 116px; animation-name: am-chart; }
+.am-trend { animation-name: am-trend; }
+
+@keyframes am-sheets {
+  0%, 20%, 98%, 100% { opacity: 1; transform: translateY(0); }
+  24%, 94% { opacity: 0; transform: translateY(12px); }
+}
+@keyframes am-check {
+  0%, 5%, 100% { stroke-dashoffset: 1.01; }
+  8%, 23% { stroke-dashoffset: 0; }
+}
+@keyframes am-journal {
+  0%, 21%, 48%, 100% { opacity: 0; }
+  25%, 44% { opacity: 1; }
+}
+@keyframes am-first-line {
+  0%, 27%, 100% { stroke-dashoffset: 1.01; }
+  31.8%, 49% { stroke-dashoffset: 0; }
+}
+@keyframes am-next-line {
+  0%, 33%, 100% { stroke-dashoffset: 1.01; }
+  35.5%, 49% { stroke-dashoffset: 0; }
+}
+@keyframes am-last-line {
+  0%, 37%, 100% { stroke-dashoffset: 1.01; }
+  40%, 49% { stroke-dashoffset: 0; }
+}
+@keyframes am-write {
+  0%, 5%, 100% { opacity: 1; transform: translate(-4px,-10px); }
+  6% { transform: translate(1px,-3px); }
+  8% { transform: translate(21px,-25px); }
+  11%, 19% { transform: translate(28px,-31px) rotate(6deg); }
+  25%, 27% { transform: translate(-18px,-45px) rotate(5deg); }
+  31.8% { transform: translate(36px,-55px) rotate(5deg); }
+  33% { transform: translate(-16px,-30px); }
+  35.5% { transform: translate(14px,-41px); }
+  37% { transform: translate(-13px,-14px); }
+  40% { transform: translate(30px,-26px) rotate(4deg); }
+  43% { opacity: 1; transform: translate(36px,-28px) rotate(12deg); }
+  47%, 94% { opacity: 0; transform: translate(42px,-34px) rotate(18deg); }
+}
+@keyframes am-interview {
+  0%, 46%, 72%, 100% { opacity: 0; transform: translateY(9px); }
+  50%, 68% { opacity: 1; transform: translateY(0); }
+}
+@keyframes am-ask {
+  0%, 50%, 56%, 61%, 66%, 100% { opacity: 0; }
+  51%, 55%, 62%, 65% { opacity: 1; }
+}
+@keyframes am-answer {
+  0%, 55%, 61%, 65%, 71%, 100% { opacity: 0; }
+  56%, 60%, 66%, 70% { opacity: 1; }
+}
+@keyframes am-talk {
+  0%, 70%, 96%, 100% { opacity: 0; transform: translateY(8px); }
+  74%, 92% { opacity: 1; transform: translateY(0); }
+}
+@keyframes am-chart {
+  0%, 73%, 100% { transform: scaleY(.05); }
+  79%, 96% { transform: scaleY(1); }
+}
+@keyframes am-trend {
+  0%, 79%, 100% { stroke-dashoffset: 1.01; }
+  85%, 96% { stroke-dashoffset: 0; }
+}

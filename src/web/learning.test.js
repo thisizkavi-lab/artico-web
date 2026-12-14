@@ -43,7 +43,7 @@ test('the lesson viewport contains positioned descendants and stops scrolling at
   assert.match(viewport, /overscroll-behavior-y:\s*none;/)
 })
 
-test('Landing provides complete content and real lesson links in all five explanation languages', async t => {
+test('Landing provides animated stories and direct course links in all five explanation languages', async t => {
   const { load, render, createElement } = await learningRenderer(t)
   const { default: Landing } = await load('Landing')
   const { LanguageProvider } = await load('Language')
@@ -62,11 +62,10 @@ test('Landing provides complete content and real lesson links in all five explan
     const html = render(LanguageProvider, null, createElement(Landing))
     assert.ok(html.includes('class="aw-landing" lang="' + id + '"'))
     assert.ok(html.includes('data-motion="reduced"'))
-    assert.equal(copy.principles.length, 3)
     assert.equal(copy.stages.length, 3)
     for (const key of Object.keys(landingPageCopy.en)) {
       assert.ok(copy[key], id + ' is missing ' + key)
-      if (['pageTitle','unavailable','listen','stop','feedbackShared','feedbackCopied','feedbackCopyFailed'].includes(key)) continue
+      if (['pageTitle','pause','feedbackShared','feedbackCopied','feedbackCopyFailed'].includes(key)) continue
       for (const text of [copy[key]].flat(2)) {
         assert.ok(html.includes(encode(text)), id + ' missing visible copy for ' + key)
       }
@@ -75,33 +74,27 @@ test('Landing provides complete content and real lesson links in all five explan
       assert.ok(html.includes('lang="' + lang + '" aria-pressed="' + (lang === id) + '"'))
     }
     for (const href of ['#/home','#/courses?foundation','#/courses?social','#/courses?application',
-      '#/lesson/01/study','#/foundation/orientation/study','#/foundation/how-it-works/study']) {
+      '#/foundation/how-it-works/study']) {
       assert.ok(html.includes('href="' + href + '"'), href)
     }
     assert.equal((html.match(/href="#\/home"/g) ?? []).length, 3)
     assert.match(html, /<dialog aria-labelledby="al-feedback-title"/)
     assert.match(html, /aria-controls="al-languages"/)
-    assert.equal((html.match(/class="al-voice"/g) ?? []).length, 2)
-    assert.ok(html.includes(encode(copy.listen) + ' · Hey, how&#x27;s it going?'))
-    assert.ok(html.includes(encode(copy.listen) + ' · Good, thanks!'))
+    for (const name of ['journey', 'study', 'foundation', 'social', 'application']) {
+      assert.ok(html.includes('al-film-' + name + '" data-running="false"'), name)
+    }
+    assert.doesNotMatch(html, /al-voice|al-booklet|al-sample|al-actions|#\/lesson\/01\/study|#\/foundation\/orientation\/study/)
+    assert.match(html, /class="al-motion"/)
   }
 })
 
-test('The landing sample uses verified lesson audio, both booklets and motion preferences', () => {
+test('Landing respects motion preferences and stops off-screen animation', () => {
   const landing = readFileSync(new URL('./Landing.jsx', import.meta.url), 'utf8')
   const css = readFileSync(new URL('./landing.css', import.meta.url), 'utf8')
-  const audioRoot = new URL('../../public/audio/artico-course/v1/', import.meta.url)
-  const { clips } = JSON.parse(readFileSync(new URL('index/lesson-001.json', audioRoot)))
-  for (const id of ['l1-st-1', 'l1-st-6']) {
-    const [line, path] = clips[id]
-    assert.ok(landing.includes(line))
-    assert.ok(landing.includes(path.slice('clips/'.length)))
-    assert.ok(readFileSync(new URL(path, audioRoot)).length > 1000)
-  }
-  for (const lang of ['ja','en']) {
-    const book = readFileSync(new URL('../../public/booklets/why-we-built-artico-' + lang + '.pdf', import.meta.url))
-    assert.equal(book.subarray(0, 4).toString(), '%PDF')
-  }
+  const film = readFileSync(new URL('./landing/Film.jsx', import.meta.url), 'utf8')
+  assert.match(film, /new IntersectionObserver/)
+  assert.match(film, /cancelAnimationFrame/)
+  assert.match(css, /data-running=false.*animation-play-state: paused/)
   assert.match(css, /@media \(prefers-reduced-motion: no-preference\)/)
   assert.match(css, /\[data-motion=system\][^{]*\{\s*animation:/)
   assert.match(css, /\[data-motion=reduced\][^{]*\{\s*transition: none/)

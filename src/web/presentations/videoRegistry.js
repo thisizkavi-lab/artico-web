@@ -1256,7 +1256,7 @@ export const PRESENTATION_SCHOLARLY_SOURCES = [
     category: 'Foundational University Curricula & Original Course Credits',
     title: 'iBiology · Share Your Research: How to Give a Good Talk (CC BY-NC-ND 3.0)',
     url: 'https://www.ibiology.org/educators-resources/online-course/share-your-research/',
-    summary: 'Foundational scientific-talk backbone (22 core videos, public transcripts, and 8 optional worksheets linked directly with attribution; Artico explanations are original).',
+    summary: 'Foundational scientific-talk backbone (22 core videos, public transcripts, and 8 optional worksheets linked directly with attribution; artico explanations are original).',
   },
   {
     category: 'Foundational University Curricula & Original Course Credits',

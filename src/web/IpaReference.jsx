@@ -37,7 +37,7 @@ const copy = {
     practiceStep: 'Listen to the examples, then repeat them aloud.',
     studyNote: 'Blue speakers play the IPA sound. Click an example to hear the complete word.',
     sourceNote: 'The r row represents the American /ɹ/ sound. Actual pronunciation can vary by accent; /ɑ/ and /ɔ/ are merged for many speakers.',
-    specialNote: 'IPA audio comes from the supplied sound reference. Word examples use the Artico voice.',
+    specialNote: 'IPA audio comes from the supplied sound reference. Word examples use the artico voice.',
     stress: '(stressed positions)', unstress: '(unstressed positions)',
     soundIn: 'Hear the word',
   },

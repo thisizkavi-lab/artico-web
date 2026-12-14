@@ -65,29 +65,29 @@ function resolveDocumentTitle(route, resolvedLesson, isJa) {
     if (isJa) {
       const modeLabel = route?.mode === 'practice' ? '実践' : '学ぶ'
       const lessonTitle = resolvedLesson.jaTitle || resolvedLesson.title
-      return `レッスン ${resolvedLesson.id}: ${lessonTitle} (${modeLabel}) | Artico 学術・研究ライティング`
+      return `レッスン ${resolvedLesson.id}: ${lessonTitle} (${modeLabel}) | artico 学術・研究ライティング`
     }
     const modeLabel = route?.mode === 'practice' ? 'Practice' : 'Study'
-    return `Lesson ${resolvedLesson.id}: ${resolvedLesson.title} (${modeLabel}) | Artico Academic Writing`
+    return `Lesson ${resolvedLesson.id}: ${resolvedLesson.title} (${modeLabel}) | artico Academic Writing`
   }
   if (section === 'language') {
     return isJa
-      ? 'アカデミック英語スタジオ | Artico 学術・研究ライティング'
-      : 'Academic Language Studio | Artico Academic & Research Writing'
+      ? 'アカデミック英語スタジオ | artico 学術・研究ライティング'
+      : 'Academic Language Studio | artico Academic & Research Writing'
   }
   if (section === 'workshops') {
     return isJa
-      ? '長編ライティング・ワークショップ | Artico 学術・研究ライティング'
-      : 'Longitudinal Writing Workshops | Artico Academic & Research Writing'
+      ? '長編ライティング・ワークショップ | artico 学術・研究ライティング'
+      : 'Longitudinal Writing Workshops | artico Academic & Research Writing'
   }
   if (section === 'sources') {
     return isJa
-      ? '検証済み論文・動画・出版基準レジストリ | Artico 学術・研究ライティング'
-      : 'Verified Source, Papers & Video Registry | Artico Academic & Research Writing'
+      ? '検証済み論文・動画・出版基準レジストリ | artico 学術・研究ライティング'
+      : 'Verified Source, Papers & Video Registry | artico Academic & Research Writing'
   }
   return isJa
-    ? '学術・研究ライティング | Artico'
-    : 'Academic & Research Writing | Artico'
+    ? '学術・研究ライティング | artico'
+    : 'Academic & Research Writing | artico'
 }
 
 function CourseOverviewHub({ learning, update, invalidLessonRequested }) {

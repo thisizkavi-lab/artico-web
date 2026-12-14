@@ -502,9 +502,9 @@ export const PRESENTATION_LESSONS_A = [
         headline: 'Compression should reveal what matters most, never erase what makes your claim true.',
         jaHeadline: '圧縮は「最も重要な核」を炙り出すための道具であり、真実を支える限定条件を消すためではない',
         body:
-          'Most rambling presentations fail before slide one because the speaker mistakes a Topic ("Neuroinflammation in Parkinson\'s") for a Goal ("Help peers judge whether blocking pathway X slows neuron loss") or a Central Message (a complete, defensible sentence claim). Rapid compression tools such as the 15-word working-message test and Half-Life Your Message (Aurbach et al., 2018: delivering the same idea in 60, 30, 15, and 8 seconds without talking faster) are powerful discovery exercises for stripping away clutter. Yet compression introduces a real epistemic hazard: oversimplification drift. Artico pairs compression with a mandatory Two-Step Qualification Protocol so you first discover the load-bearing spine and then immediately restore the exact model, baseline, magnitude, or uncertainty boundary that keeps your claim honest.',
+          'Most rambling presentations fail before slide one because the speaker mistakes a Topic ("Neuroinflammation in Parkinson\'s") for a Goal ("Help peers judge whether blocking pathway X slows neuron loss") or a Central Message (a complete, defensible sentence claim). Rapid compression tools such as the 15-word working-message test and Half-Life Your Message (Aurbach et al., 2018: delivering the same idea in 60, 30, 15, and 8 seconds without talking faster) are powerful discovery exercises for stripping away clutter. Yet compression introduces a real epistemic hazard: oversimplification drift. artico pairs compression with a mandatory Two-Step Qualification Protocol so you first discover the load-bearing spine and then immediately restore the exact model, baseline, magnitude, or uncertainty boundary that keeps your claim honest.',
         jaBody:
-          '焦点のぼやけた発表の大半は、「テーマ(話題の領域)」「目的(聴衆に起こしたい変化)」「核心メッセージ(根拠ある1文の主張)」「So What(この聴衆にとっての意義)」を混同したまま始まります。15語テストやHalf-Life Your Message(60秒→30秒→15秒→8秒と早口にせず削ぎ落とす演習)は核を掘り出す強力な発見ツールですが、短くしすぎると実験モデル・比較対象・不確実性が抜け落ち誇張に傾く危険があります。Articoでは「第1段階:圧縮で核を発見」「第2段階:必須の科学的限定条件を即座に復元」という二段階プロトコルを徹底します。',
+          '焦点のぼやけた発表の大半は、「テーマ(話題の領域)」「目的(聴衆に起こしたい変化)」「核心メッセージ(根拠ある1文の主張)」「So What(この聴衆にとっての意義)」を混同したまま始まります。15語テストやHalf-Life Your Message(60秒→30秒→15秒→8秒と早口にせず削ぎ落とす演習)は核を掘り出す強力な発見ツールですが、短くしすぎると実験モデル・比較対象・不確実性が抜け落ち誇張に傾く危険があります。articoでは「第1段階:圧縮で核を発見」「第2段階:必須の科学的限定条件を即座に復元」という二段階プロトコルを徹底します。',
       },
       conceptualPillars: [
         {
@@ -541,7 +541,7 @@ export const PRESENTATION_LESSONS_A = [
             'Step 1 (Compress to Discover): uncover the irreducible core claim or open question. Step 2 (Restore Essential Boundaries): immediately add back the minimal qualifying shield (model organism, comparison baseline, effect magnitude, or pending validation) so clarity never turns into hype.',
           jaDetail:
             '第1段階で極限まで削って核(Spine)を掴み、第2段階で主張を科学的に守る最小限の境界(対象モデル・比較基準・効果量・未検証点というShield)を直ちに復元します。',
-          citation: 'Artico Epistemic Integrity Standard; Wasserstein & Lazar (2016)',
+          citation: 'artico Epistemic Integrity Standard; Wasserstein & Lazar (2016)',
         },
       ],
       ruleAndExceptions: {
@@ -1150,7 +1150,7 @@ export const PRESENTATION_LESSONS_A = [
         headline: 'Attention drifts naturally in every live room; strong speakers build deliberate boarding stops and finish on their core contributions.',
         jaHeadline: 'ライブ空間では聴衆の集中が自然に揺らぐ：明快な「再乗車ポイント」とContributionsでの終結を設計する',
         body:
-          'Even in an engaging talk, listeners momentarily "fog out" when decoding a tough term or glancing at a note. Patrick Winston\'s MIT heuristics operationalize live attention recovery: cycle back to your central idea from complementary angles, build a conceptual fence separating your approach from similar methods, announce explicit verbal punctuation seams so listeners can "get back on the bus," and hold roughly 7 seconds of calm silence after a calibrated question. (Artico labels Winston\'s numerical rules such as 7 seconds as practitioner heuristics supported by broader mind-wandering and wait-time research, never rigid psychophysical laws.) Just as crucially, both Winston and Stanford\'s Susan McConnell warn against wasting the final screen on "Thank you / Any questions?" or giant collaborator grids: move acknowledgements before the close, leave a concise Contributions or Takeaways Anchor Slide visible throughout Q&A, and stop cleanly with a deliberate closing sentence.',
+          'Even in an engaging talk, listeners momentarily "fog out" when decoding a tough term or glancing at a note. Patrick Winston\'s MIT heuristics operationalize live attention recovery: cycle back to your central idea from complementary angles, build a conceptual fence separating your approach from similar methods, announce explicit verbal punctuation seams so listeners can "get back on the bus," and hold roughly 7 seconds of calm silence after a calibrated question. (artico labels Winston\'s numerical rules such as 7 seconds as practitioner heuristics supported by broader mind-wandering and wait-time research, never rigid psychophysical laws.) Just as crucially, both Winston and Stanford\'s Susan McConnell warn against wasting the final screen on "Thank you / Any questions?" or giant collaborator grids: move acknowledgements before the close, leave a concise Contributions or Takeaways Anchor Slide visible throughout Q&A, and stop cleanly with a deliberate closing sentence.',
         jaBody:
           'どれほど優れた発表でも、聴衆は専門語の解釈やメモ取りの瞬間に一時的に意識が途切れます。MITのPatrick Winston教授は、この自然な揺らぎを前提に4つの実践技法を体系化しました：核心を別角度から繰り返す「サイクリング」、類似手法との違いを明確にする「概念のフェンス」、途中復帰の目印となる「言葉の句読点」、そして的確な問いのあとに約7秒待つ沈黙です(数値は固定法則ではなく現場の経験則として位置づけます)。さらに結びでは、質疑応答中ずっと画面に残る最終スライドを「Thank you / Questions?」や巨大な謝辞一覧で浪費せず、謝辞を結びの直前へ移し、核心を要約したContributionsスライドを映したまま明快に終える設計が議論の質を大きく高めます。',
       },
@@ -1356,9 +1356,9 @@ export const PRESENTATION_LESSONS_A = [
         headline: 'Build live slides on clear sentence assertions backed by visual evidence, not topic phrases above bulleted scripts.',
         jaHeadline: 'ライブ発表のスライドは「項目名＋箇条書き」ではなく「1文の主張見出し＋視覚的証拠」で組む',
         body:
-          'Default presentation templates push speakers into topic-subtopic layouts ("Results" followed by six prose bullets). Michael Alley\'s Assertion-Evidence (AE) architecture replaces that habit with two disciplined parts: a left-aligned, 1-to-2-line complete sentence headline stating the slide\'s single supported takeaway, paired with visual evidence in the body (a clean chart, schematic, photograph, annotated equation, or compact table) while speech supplies the connective reasoning. In controlled Penn State studies holding the spoken script identical (Garner & Alley, 2013; MRI comprehension experiments), viewers of AE slides scored 59% vs. 42% on conceptual comprehension (p < 0.01), reported lower cognitive load, retained more on delayed recall, and formed roughly 10 times fewer misconceptions. Just as importantly, Artico teaches AE without dogma by specifying four clear cases where alternative layouts are genuinely better.',
+          'Default presentation templates push speakers into topic-subtopic layouts ("Results" followed by six prose bullets). Michael Alley\'s Assertion-Evidence (AE) architecture replaces that habit with two disciplined parts: a left-aligned, 1-to-2-line complete sentence headline stating the slide\'s single supported takeaway, paired with visual evidence in the body (a clean chart, schematic, photograph, annotated equation, or compact table) while speech supplies the connective reasoning. In controlled Penn State studies holding the spoken script identical (Garner & Alley, 2013; MRI comprehension experiments), viewers of AE slides scored 59% vs. 42% on conceptual comprehension (p < 0.01), reported lower cognitive load, retained more on delayed recall, and formed roughly 10 times fewer misconceptions. Just as importantly, artico teaches AE without dogma by specifying four clear cases where alternative layouts are genuinely better.',
         jaBody:
-          'スライド作成ソフトの既定テンプレートは、「結果」「手法」といった名詞句タイトルの下に箇条書きを並べる構造へ誘導します。ペンシルベニア州立大学のMichael Alleyらが提唱したAssertion-Evidence(AE)方式は、スライド上部に「1〜2行の完結した主張文(Assertion)」を置き、本文は箇条書きではなくグラフ・図解・写真・注釈付き数式などの「視覚的証拠(Evidence)」だけで支え、論理の繋がりは口頭で語ります。全く同じ口頭原稿で比較した統制実験では、AE群は理解度が42%から59%へ有意上昇(p < 0.01)し、誤解の発生率が約10分の1に激減しました。同時にArticoでは、AEを教条化せず正当に例外を選ぶ4条件も明確に学びます。',
+          'スライド作成ソフトの既定テンプレートは、「結果」「手法」といった名詞句タイトルの下に箇条書きを並べる構造へ誘導します。ペンシルベニア州立大学のMichael Alleyらが提唱したAssertion-Evidence(AE)方式は、スライド上部に「1〜2行の完結した主張文(Assertion)」を置き、本文は箇条書きではなくグラフ・図解・写真・注釈付き数式などの「視覚的証拠(Evidence)」だけで支え、論理の繋がりは口頭で語ります。全く同じ口頭原稿で比較した統制実験では、AE群は理解度が42%から59%へ有意上昇(p < 0.01)し、誤解の発生率が約10分の1に激減しました。同時にarticoでは、AEを教条化せず正当に例外を選ぶ4条件も明確に学びます。',
       },
       conceptualPillars: [
         {
@@ -1839,7 +1839,7 @@ export const PRESENTATION_LESSONS_A = [
             'Advance the build click, pause 0.8 to 1.2 seconds silently so eyes register what changed, verbally anchor where to look, then explain the causal action. When sharing slides as PDF handouts afterward, export a clean single final-state slide per build (or clean stacked states without overlapping layers).',
           jaDetail:
             'クリックして要素を出したら0.8〜1.2秒だけ黙って聴衆の目が変化を捉えるのを待ち、視線位置を言葉で示してから因果を説明します。終了後のPDF配布では重なり崩れを防ぐため、完成状態1枚に整理した配布版を出力します。',
-          citation: 'Artico Multimodal Synchronization Standard',
+          citation: 'artico Multimodal Synchronization Standard',
         },
       ],
       ruleAndExceptions: {

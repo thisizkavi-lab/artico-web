@@ -564,7 +564,7 @@ export const writingAcademicTask1Units = [
         type: 'annotatedSpecimen',
         kind: 'report',
         title: 'Annotated Table Synthesis Excerpt',
-        provenance: 'Original instructional specimen authored for Artico IELTS Study.',
+        provenance: 'Original instructional specimen authored for artico IELTS Study.',
         segments: [
           { id: '1', label: 'Macro Synthesis', text: 'Across all four educational sectors, funding expanded substantially over the five-year period.', note: 'Synthesizes the overall direction before detailing individual rows.' },
           { id: '2', label: 'Dominant Category', text: 'Secondary education received the largest allocation, rising from £45 million to £62 million.', note: 'Selects the dominant row and supports it with start and end figures.' },

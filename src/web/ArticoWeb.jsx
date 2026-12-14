@@ -108,7 +108,7 @@ class LearningBoundary extends Component {
       return (
         <div className="aw-page aw-empty">
           <h1>{this.props.t(this.state.staleAssets
-            ? 'Artico was updated while this page was open.'
+            ? 'artico was updated while this page was open.'
             : 'This page could not be loaded.')}</h1>
           {this.state.staleAssets && <p>{this.props.t('Reload to open the newest version. Your saved learning stays on this device.')}</p>}
           <Button onClick={() => window.location.reload()}>{this.props.t(this.state.staleAssets ? 'Reload latest version' : 'Try again')}</Button>
@@ -231,7 +231,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     if (route.page === 'application') {
       if (route.id === 'writing') return
       const location = breadcrumbItems(route, { language, t }).slice(2).map(item => item.label).join(' · ')
-      document.title = `${location || (language === 'ja' ? '実践' : 'Application')} · Artico`
+      document.title = `${location || (language === 'ja' ? '実践' : 'Application')} · artico`
       return
     }
     if (route.path === '/courses?application') {
@@ -240,12 +240,12 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     }
     if (route.page === 'vocabulary') {
       const lesson = route.topic ? (language === 'ja' ? `レッスン${Number(route.topic)} · ` : `Lesson ${Number(route.topic)} · `) : ''
-      document.title = `${lesson}${language === 'ja' ? '語彙' : 'Vocabulary'} · Artico`
+      document.title = `${lesson}${language === 'ja' ? '語彙' : 'Vocabulary'} · artico`
       return
     }
     if (route.page === 'other-half') {
       const base = language === 'ja' ? '英語のもう半分' : 'The Other Half of English'
-      document.title = `${base} · Artico`
+      document.title = `${base} · artico`
       return
     }
     const chapter = findSocialLessonMeta(route.id)
@@ -257,7 +257,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
         : chapter.title)
       : null
     const foundationTitle = foundation && (language === 'ja' ? foundation.ja : t(foundation.en))
-    document.title = `${chapterTitle ?? foundationTitle ?? t(pageName ?? 'Courses')} · Artico`
+    document.title = `${chapterTitle ?? foundationTitle ?? t(pageName ?? 'Courses')} · artico`
   }, [route.path, language, activeLanguage, t])
   useEffect(() => () => clearTimeout(scrollTimer.current), [])
   useEffect(() => {

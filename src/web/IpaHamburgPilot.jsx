@@ -6,8 +6,8 @@ import './ipa-hamburg-pilot.css'
 const labels = {
   en: {
     heading: 'Try American recordings · audio preview',
-    subtitle: '10 real samples from the University of Hamburg. Compare them before we choose a single voice for Artico.',
-    caution: 'Temporary comparison only. The files play from the university website; they are not copied into Artico. Reuse rights for a permanent course have not been granted.',
+    subtitle: '10 real samples from the University of Hamburg. Compare them before we choose a single voice for artico.',
+    caution: 'Temporary comparison only. The files play from the university website; they are not copied into artico. Reuse rights for a permanent course have not been granted.',
     source: 'Original university sound chart',
     play: 'Listen',
     stop: 'Stop',
@@ -19,8 +19,8 @@ const labels = {
   },
   ja: {
     heading: 'アメリカ英語の録音を試す · 音声プレビュー',
-    subtitle: 'ハンブルク大学の10種類の録音を聞き比べて、Articoで使う音声の方向性を確かめます。',
-    caution: 'これは比較用です。音声は大学のサイトから直接再生し、Articoには保存していません。正式利用の許可はまだ確認できていません。',
+    subtitle: 'ハンブルク大学の10種類の録音を聞き比べて、articoで使う音声の方向性を確かめます。',
+    caution: 'これは比較用です。音声は大学のサイトから直接再生し、articoには保存していません。正式利用の許可はまだ確認できていません。',
     source: '大学の元の音声表',
     play: '聞く',
     stop: '停止',

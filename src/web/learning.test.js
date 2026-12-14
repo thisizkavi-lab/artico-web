@@ -58,10 +58,12 @@ test('Landing provides animated stories and direct course links in all five expl
   const encode = text => text.replaceAll('&','&amp;').replaceAll("'",'&#x27;').replaceAll('"','&quot;')
   for (const id of languages) {
     const copy = landingPageCopy[id]
+    assert.match(copy.pageTitle, /^artico /)
     saved.set(LANGUAGE_KEY, id)
     const html = render(LanguageProvider, null, createElement(Landing))
     assert.ok(html.includes('class="aw-landing" lang="' + id + '"'))
     assert.ok(html.includes('data-motion="reduced"'))
+    assert.match(html, /<small>© [0-9]{4} artico<\/small>/)
     assert.equal(copy.stages.length, 3)
     for (const key of Object.keys(landingPageCopy.en)) {
       assert.ok(copy[key], id + ' is missing ' + key)

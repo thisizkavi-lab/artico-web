@@ -91,8 +91,8 @@ function Profile({ preferences, storageAvailable, savedCount, onClose }) {
         target="_blank" rel="noopener noreferrer">
         <div>
           <h3>{t('Find a learning partner')}</h3>
-          <p>{t('Meet other learners on Artico Connect. A separate login is required.')}</p>
-          <strong>Artico Connect <span aria-hidden="true">↗</span></strong>
+          <p>{t('Meet other learners on artico Connect. A separate login is required.')}</p>
+          <strong>artico Connect <span aria-hidden="true">↗</span></strong>
         </div>
         <PathArtwork name="social" />
       </a>

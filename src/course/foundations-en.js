@@ -20,11 +20,11 @@ export const orientation = [
 export const howItWorks = [
   section('how-philosophy', 'Our philosophy.', [
     '**Make learning simple, not superficial.**',
-    'Artico provides clear explanations, useful language, and meaningful practice. We remove **unnecessary complexity**, not the effort that helps you learn.',
+    'artico provides clear explanations, useful language, and meaningful practice. We remove **unnecessary complexity**, not the effort that helps you learn.',
     'The goal is not to finish lessons or collect points. **The goal is to understand English and use it in your life.**',
   ]),
   section('how-start-line', 'Choose where to begin.', [
-    'Artico has three learning areas. Choose the one that helps you now:',
+    'artico has three learning areas. Choose the one that helps you now:',
   ], {
     items: [
       'Level Zero — letters, sounds, pronunciation, and rhythm.',
@@ -40,7 +40,7 @@ export const howItWorks = [
   section('how-chapter-loop', 'How learning happens.', [
     '**Understand → Practise → Recall → Use → Review.**',
     'Reading about English is not the same as using English. You need repeated practice, feedback, and real opportunities to communicate.',
-    'Artico provides the material and practice tools. You decide how to use them, at your own pace.',
+    'artico provides the material and practice tools. You decide how to use them, at your own pace.',
   ]),
 ]
 
@@ -51,7 +51,7 @@ export const foundationReading = {
     sections: orientation,
   },
   'how-it-works': {
-    title: 'How Artico works',
+    title: 'How artico works',
     subtitle: 'A little understanding. A lot of meaningful practice.',
     sections: howItWorks,
   },
@@ -122,7 +122,7 @@ export const foundationReading = {
           'A pencil makes corrections easy. Lined paper or a beginner’s guide sheet helps you judge size and position. Typing and tapping do not replace this particular handwriting exercise.',
           'Focus on ordinary print letters first. Cursive connects letters in a flowing style, but it is optional and can come later.',
           'Do not rush toward a fixed deadline. Return for short sessions and aim for clear, recognizable forms.',
-          'In Practice, you can open Artico’s own printable A–Z, letter tracing, and word writing worksheets. Print at 100% on A4 paper.',
+          'In Practice, you can open artico’s own printable A–Z, letter tracing, and word writing worksheets. Print at 100% on A4 paper.',
         ],
       ),
     ],
@@ -144,7 +144,7 @@ export const foundationReading = {
       }),
       section('sounds-reference', 'Which English sounds will we learn?', [
         'English is spoken in many countries, and people do not all pronounce it in exactly the same way. Even within the United States, pronunciation can vary from one speaker or region to another.',
-        'In Artico, we follow **General American English** — a broad, widely recognizable pattern of American pronunciation. It gives us one clear reference to learn from and practise consistently.',
+        'In artico, we follow **General American English** — a broad, widely recognizable pattern of American pronunciation. It gives us one clear reference to learn from and practise consistently.',
         'This does not mean every American sounds identical, or that other accents are wrong. We are simply **choosing one model to guide our learning**.',
       ]),
       section('sounds-ipa', 'How do we write a sound?', [

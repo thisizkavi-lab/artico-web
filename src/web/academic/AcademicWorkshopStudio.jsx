@@ -209,7 +209,7 @@ function buildCompiledPrintHtml(workshop, stageDraftMap) {
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <title>${escapeHtml(workshop.shortTitle)} - Artico Academic Writing Workshop</title>
+  <title>${escapeHtml(workshop.shortTitle)} - artico Academic Writing Workshop</title>
   <style>
     @page { margin: 18mm 18mm 20mm; }
     body {
@@ -287,13 +287,13 @@ function buildCompiledPrintHtml(workshop, stageDraftMap) {
 </head>
 <body>
   <header>
-    <p class="kicker">Artico Academic &amp; Research Writing - Manuscript Workshop</p>
+    <p class="kicker"><span style="text-transform: none">artico</span> Academic &amp; Research Writing - Manuscript Workshop</p>
     <h1>${escapeHtml(workshop.title)}</h1>
     <p class="meta">${escapeHtml(workshop.discipline)} | ${escapeHtml(workshop.reportingStandard)}</p>
   </header>
   <div class="notice"><strong>Simulated Dossier:</strong> ${escapeHtml(WORKSHOP_DISCLAIMER.en)}</div>
   ${sectionsHtml}
-  <footer>Compiled locally in browser via Artico Academic &amp; Research Writing. Simulated practice dataset; do not cite as published research.</footer>
+  <footer>Compiled locally in browser via artico Academic &amp; Research Writing. Simulated practice dataset; do not cite as published research.</footer>
 </body>
 </html>`
 }

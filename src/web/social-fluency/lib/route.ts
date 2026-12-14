@@ -122,19 +122,19 @@ export function scrollViewportToTop(): void {
 export function syncDocumentTitle(route: AppRoute, lessonTitle?: string): void {
   if (typeof document === 'undefined') return;
   if (route.view === 'orientation') {
-    document.title = 'Orientation · Artico Social Fluency';
+    document.title = 'Orientation · artico Social Fluency';
     return;
   }
   if (route.view === 'directory') {
     document.title = route.unit
-      ? `${route.unit} · Artico Social Fluency`
-      : `Artico · Social Fluency · ${TOTAL_LESSONS} Lessons`;
+      ? `${route.unit} · artico Social Fluency`
+      : `artico · Social Fluency · ${TOTAL_LESSONS} Lessons`;
     return;
   }
   const prefix = route.mode === 'practice' ? 'Practice · ' : '';
   document.title = lessonTitle
-    ? `${prefix}Lesson ${route.lessonNumber} · ${lessonTitle} · Artico`
-    : `${prefix}Lesson ${route.lessonNumber} · Artico`;
+    ? `${prefix}Lesson ${route.lessonNumber} · ${lessonTitle} · artico`
+    : `${prefix}Lesson ${route.lessonNumber} · artico`;
 }
 
 function normalizeBrowserHashIfNeeded(route: AppRoute): void {

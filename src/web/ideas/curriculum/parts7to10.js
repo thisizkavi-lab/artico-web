@@ -529,7 +529,7 @@ export const PARTS_7_TO_10_LESSONS = [
       },
       {
         title: 'Persuasive Force and Logical Soundness Are Independent Axes',
-        body: 'Crossing high vs. low persuasive force with sound vs. flawed reasoning creates four distinct zones: Durable Eloquence (the Artico target), Dangerous Polish (sophistry and seduction - the highest epistemic hazard), Buried Insight (valid thinking trapped in jargon or timid fog), and Obvious Noise (weak ideas poorly phrased). Identical rhetorical devices - antithesis, metaphor, tricolon - can live in either Zone 1 or Zone 2 depending strictly on the underlying evidence and scope.',
+        body: 'Crossing high vs. low persuasive force with sound vs. flawed reasoning creates four distinct zones: Durable Eloquence (the artico target), Dangerous Polish (sophistry and seduction - the highest epistemic hazard), Buried Insight (valid thinking trapped in jargon or timid fog), and Obvious Noise (weak ideas poorly phrased). Identical rhetorical devices - antithesis, metaphor, tricolon - can live in either Zone 1 or Zone 2 depending strictly on the underlying evidence and scope.',
         scholarlyAnchor: 'Reber & Schwarz (1999); Nguyen (2021); Frankfurt (2005)',
         misconception: 'Judging an argument\'s logic by how smoothly it flows, or discarding a careful expert\'s Buried Insight just because it was phrased clumsily.',
       },
@@ -709,7 +709,7 @@ export const PARTS_7_TO_10_LESSONS = [
           {
             label: 'Approach A (Analyzing Stephen Fry\'s Debate Clip, iv-24)',
             text: 'On the persuasive-force axis, Stephen Fry\'s Intelligence Squared opening on limbo and purgatory is extraordinary craft. Instead of yelling, he uses mock admiration - "what an extraordinary commercial coup" - and drops a vivid modern image, turning left into first class on the airplane of heaven, straight into medieval theology. The audience laughs, processing fluency spikes, and the moral sting lands effortlessly. Switching to the logical-soundness axis, however, three seams appear. First, attributing limbo and purgatory cleanly to Augustine and Aquinas compresses centuries of distinct theology, and limbo was never formal dogma. Second, highlighting worst-case indulgence abuses skips internal reform movements and the broader institutional ledger required by a net "force for good" debate motion. Studying the clip teaches us to admire dazzling comedic timing while still checking the historical footnotes.',
-            note: 'Models Artico\'s core neutrality invariant: precise admiration of delivery paired with sober factual and structural verification.',
+            note: 'Models artico\'s core neutrality invariant: precise admiration of delivery paired with sober factual and structural verification.',
           },
           {
             label: 'Approach B (Analyzing a Tech Pitch Soundbite)',
@@ -1154,7 +1154,7 @@ export const PARTS_7_TO_10_LESSONS = [
       },
       {
         title: 'Public Updating Builds Trust; Dark Patterns Destroy It',
-        body: 'Studies by Mark Leary and colleagues and by Tenelle Porter and Karina Schumann confirm that intellectual humility - acknowledging fallibility and updating on clear reasons rather than social pressure - strengthens perceived trustworthiness and argument quality. Pair Artico\'s 3-Move Public Update Protocol (Own Prior Model -> Name What Moved You -> State Calibrated Update) with strict refusal of five manipulation dark patterns: Credential Laundering, False Precision, Strategic Ambiguity, Kafka-Trapping, and Gish Galloping.',
+        body: 'Studies by Mark Leary and colleagues and by Tenelle Porter and Karina Schumann confirm that intellectual humility - acknowledging fallibility and updating on clear reasons rather than social pressure - strengthens perceived trustworthiness and argument quality. Pair artico\'s 3-Move Public Update Protocol (Own Prior Model -> Name What Moved You -> State Calibrated Update) with strict refusal of five manipulation dark patterns: Credential Laundering, False Precision, Strategic Ambiguity, Kafka-Trapping, and Gish Galloping.',
         scholarlyAnchor: 'Leary et al. (2017); Porter & Schumann (2018)',
         misconception: 'Thinking that admitting you changed your mind publicly makes you look inconsistent or weak.',
       },
@@ -1287,7 +1287,7 @@ export const PARTS_7_TO_10_LESSONS = [
         title: 'Deliver a 60-Second Public Update Aloud',
         kind: 'speak',
         seconds: 60,
-        prompt: 'Think of a real view you changed your mind about over the past year or two (about learning, health, work habits, technology, or a book/idea). Deliver a 60-second spoken update using Artico\'s 3-Move Public Update Protocol: (1) own your prior model cleanly with zero revisionism, (2) name the exact evidence or person who moved you, and (3) state your updated calibrated view and what you are still watching.',
+        prompt: 'Think of a real view you changed your mind about over the past year or two (about learning, health, work habits, technology, or a book/idea). Deliver a 60-second spoken update using artico\'s 3-Move Public Update Protocol: (1) own your prior model cleanly with zero revisionism, (2) name the exact evidence or person who moved you, and (3) state your updated calibrated view and what you are still watching.',
         starting: 'A year ago, I was pretty confident that... What changed my mind was... Today my updated read is...',
         checks: [
           'Owns the earlier belief plainly without retroactively pretending "I kind of knew all along."',
@@ -1343,7 +1343,7 @@ export const PARTS_7_TO_10_LESSONS = [
       },
       {
         title: 'Two-Bucket Splits and Zoom-Outs Untangle Loaded Prompts',
-        body: 'Many stressful live questions are stressful only because they weld two different issues into one binary ("Is social media ruining teenage friendship?", "Should startups ban Wednesday meetings?"). Splitting the prompt into two clean buckets buys 3 to 5 seconds of composure and prevents false binaries. Stepping back with a Zoom-Out Reframe clarifies the underlying goal - provided you obey Artico\'s anti-evasion rule: never commit "Politician Pivoting"; always circle back and answer the original question.',
+        body: 'Many stressful live questions are stressful only because they weld two different issues into one binary ("Is social media ruining teenage friendship?", "Should startups ban Wednesday meetings?"). Splitting the prompt into two clean buckets buys 3 to 5 seconds of composure and prevents false binaries. Stepping back with a Zoom-Out Reframe clarifies the underlying goal - provided you obey artico\'s anti-evasion rule: never commit "Politician Pivoting"; always circle back and answer the original question.',
         scholarlyAnchor: 'Chalmers (2011); Yeomans et al. (2020)',
         misconception: 'Thinking you must answer a messy yes/no question with a flat "yes" or "no" in the very first second.',
       },
@@ -2347,7 +2347,7 @@ export const PARTS_7_TO_10_LESSONS = [
     videoIds: ['iv-31', 'iv-34'],
     languageFunctionIds: ['fn-11', 'fn-12'],
     distinctionIds: ['dist-14', 'dist-16'],
-    intro: 'Developing an independent intellectual voice is not passive waiting for inspiration; it is deliberate practice structured to protect working memory. Research by Anders Ericsson and colleagues shows that expertise grows from targeted feedback loops rather than mindless repetition, while Ronald Kellogg\'s cognitive science of writing explains why separating ideation, speaking, inspection, and compression lets each mental faculty work at full strength. This final curriculum lesson installs Artico\'s 6-Step Voice Refinement Loop and launches you cleanly into Part XI: The Ideas Laboratory - your open-ended 10-Stage Idea Incubator and Spontaneous Spoken Thought Studio.',
+    intro: 'Developing an independent intellectual voice is not passive waiting for inspiration; it is deliberate practice structured to protect working memory. Research by Anders Ericsson and colleagues shows that expertise grows from targeted feedback loops rather than mindless repetition, while Ronald Kellogg\'s cognitive science of writing explains why separating ideation, speaking, inspection, and compression lets each mental faculty work at full strength. This final curriculum lesson installs artico\'s 6-Step Voice Refinement Loop and launches you cleanly into Part XI: The Ideas Laboratory - your open-ended 10-Stage Idea Incubator and Spontaneous Spoken Thought Studio.',
     principles: [
       {
         title: 'Deliberate Practice Beats Mindless Repetition (Ericsson)',
@@ -2369,7 +2369,7 @@ export const PARTS_7_TO_10_LESSONS = [
       },
       {
         title: 'Your Intellectual Compass for Part XI and Beyond',
-        body: 'Everything across Parts I through X reduces to one compass you can carry into every future conversation and into Artico\'s Ideas Laboratory: (1) anchor abstractions in concrete reality, (2) separate persuasive polish from logical soundness, (3) steelman before critiquing and calibrate uncertainty honestly, (4) repair live slips calmly, and (5) extract mechanisms while staying unmistakably yourself.',
+        body: 'Everything across Parts I through X reduces to one compass you can carry into every future conversation and into artico\'s Ideas Laboratory: (1) anchor abstractions in concrete reality, (2) separate persuasive polish from logical soundness, (3) steelman before critiquing and calibrate uncertainty honestly, (4) repair live slips calmly, and (5) extract mechanisms while staying unmistakably yourself.',
         scholarlyAnchor: 'Chi et al. (1994); Kellogg (2008); Elbow (2012)',
         misconception: 'Treating the end of Lesson 30 as "completing" clear thinking, rather than beginning a lifelong, non-linear practice loop.',
       },
@@ -2459,7 +2459,7 @@ export const PARTS_7_TO_10_LESSONS = [
           },
           {
             domain: 'Step 3: RECORD (60-90s Spoken Studio)',
-            text: 'Capture one unscripted 60-to-90-second audio take with a raw transcript inside Artico\'s Spontaneous Spoken Thought Studio (/application/ideas/speak).',
+            text: 'Capture one unscripted 60-to-90-second audio take with a raw transcript inside artico\'s Spontaneous Spoken Thought Studio (/application/ideas/speak).',
             note: 'Deliberate practice requires objective feedback rather than hazy memory of how you sounded (Ericsson et al., 1993).',
           },
           {

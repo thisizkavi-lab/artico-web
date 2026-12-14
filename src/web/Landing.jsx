@@ -57,7 +57,7 @@ function Feedback({ copy }) {
   const [status, setStatus] = useState('')
   async function share() {
     if (!text.trim()) return
-    const body = 'Artico\n\n' + text.trim()
+    const body = 'artico\n\n' + text.trim()
     if (navigator.share) {
       try {
         await navigator.share({ title: copy.feedbackTitle, text: body })
@@ -207,7 +207,7 @@ export default function Landing() {
       <footer className="al-footer al-container">
         <a className="al-footer-logo artico-wordmark" href="#/landing" onClick={moveToTop}
           aria-label={copy.backToLanding}><Wordmark/></a>
-        <small>© {new Date().getFullYear()} Artico</small>
+        <small>© {new Date().getFullYear()} artico</small>
         <nav aria-label={copy.footerNavigation}>
           <a href="#/foundation/how-it-works/study">{copy.footerHowTo}</a>
           <Feedback copy={copy} />

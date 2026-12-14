@@ -57,7 +57,7 @@ export const PARTS_4_TO_6_LESSONS = [
         body:
           'Before polishing word choice, audit any raw intuition with four sharp checks: (1) Claim-Type Check: is this descriptive (what exists), causal (what drives what), normative (what we ought to do), or definitional? (2) Falsification / Friction Test: what concrete counterexample would force me to revise this? If nobody could plausibly disagree, the sentence carries zero information. (3) Load-Bearing Predicate Test: replace foggy placeholder verbs ("impacts", "affects", "shapes", "is tied to") with directional verbs ("crowds out", "masks", "accelerates", "redistributes risk toward"). (4) Implicit Contrast Test: compared to what, over what time horizon, and for which group?',
         scholarlyAnchor:
-          'Epistemic claim typology and falsifiability discipline (Artico Part IV Diagnostic Framework).',
+          'Epistemic claim typology and falsifiability discipline (artico Part IV Diagnostic Framework).',
         misconception:
           'A broad, unobjectionable statement like "Culture shapes long-term organizational success" is a strong thesis because everyone in the room nods in agreement.',
       },
@@ -403,7 +403,7 @@ export const PARTS_4_TO_6_LESSONS = [
         body:
           'During editing, delete each sentence one by one and inspect what remains. If deleting Sentence X leaves a logical chasm ("Wait, how did you get from A to C?"), Sentence X is load-bearing and demands maximum precision, evidence, and scrutiny. If deleting Sentence Y leaves the reasoning completely intact while merely making the paragraph drier, Sentence Y is illustrative: keep it only if it genuinely clarifies the load-bearing mechanism, and cut redundant second anecdotes ruthlessly.',
         scholarlyAnchor:
-          'Structural Editing Audit & Load-Bearing Warrant Verification (Artico Part IV).',
+          'Structural Editing Audit & Load-Bearing Warrant Verification (artico Part IV).',
         misconception:
           'Cutting an entertaining anecdote or clever side-observation weakens an argument because shorter paragraphs automatically feel less thorough.',
       },
@@ -593,7 +593,7 @@ export const PARTS_4_TO_6_LESSONS = [
       {
         title: 'Granularity Turns Blunt Labels into Accurate Thinking',
         body:
-          'Empirical research on emotion differentiation by Lisa Feldman Barrett and colleagues shows that people who distinguish fine-grained negative states (disappointed vs. resentful vs. overwhelmed) regulate their reactions and communicate far more effectively than people who lump everything under "bad" or "stressed". Artico extends that exact principle to intellectual stance: replacing coarse labels ("I disagree", "I don\'t know", "That\'s biased", "It\'s interesting") with exact cognitive coordinates immediately elevates both thought and dialogue.',
+          'Empirical research on emotion differentiation by Lisa Feldman Barrett and colleagues shows that people who distinguish fine-grained negative states (disappointed vs. resentful vs. overwhelmed) regulate their reactions and communicate far more effectively than people who lump everything under "bad" or "stressed". artico extends that exact principle to intellectual stance: replacing coarse labels ("I disagree", "I don\'t know", "That\'s biased", "It\'s interesting") with exact cognitive coordinates immediately elevates both thought and dialogue.',
         scholarlyAnchor:
           'Barrett, Gross, Christensen, & Benvenuto (2001), Cognition & Emotion; Kashdan, Barrett, & McKnight (2015), Current Directions in Psychological Science.',
         misconception:
@@ -604,7 +604,7 @@ export const PARTS_4_TO_6_LESSONS = [
         body:
           'Saying "I disagree" masks four different stances: unconvinced (evidence falls short of the burden of proof), doubtful (estimated probability is low), opposed (actively reject on factual or normative grounds), and disputing the premise (reasoning may be valid, starting assumption fails). Likewise, "I don\'t know" masks three totally different states: under-informed (facts exist, I have not checked them yet), agnostic (available evidence cannot currently settle the question), and genuinely conflicted (I understand both sides well and see a real value trade-off). Naming which one applies tells your listener exactly what kind of conversation to have next.',
         scholarlyAnchor:
-          'Biber (2006), Stance in spoken and written university registers; Artico Epistemic Stance Matrix.',
+          'Biber (2006), Stance in spoken and written university registers; artico Epistemic Stance Matrix.',
         misconception:
           'Admitting you are agnostic or genuinely conflicted sounds identical to admitting you are under-informed and unprepared.',
       },
@@ -613,7 +613,7 @@ export const PARTS_4_TO_6_LESSONS = [
         body:
           'Mature expression frequently holds two non-contradictory attitudes side by side without letting one erase the other: Admiration + Skepticism ("even though..."), Relief + Regret ("alongside..."), Sympathy for Intent + Critique of Outcome ("understand why..., yet in practice..."), and Intellectual Excitement + Methodological Caution ("which is precisely why..."). Mastering these connectors frees you from oscillating between naive cheerleading and reflexive cynicism.',
         scholarlyAnchor:
-          'Calibrated Duality Syntax (Artico Part IV.5); Corpus Stance Markers (Biber, 2006; Hyland, 2005).',
+          'Calibrated Duality Syntax (artico Part IV.5); Corpus Stance Markers (Biber, 2006; Hyland, 2005).',
         misconception:
           'If you express sympathy for someone\'s intention or admiration for an ambitious study, you weaken or contradict your critique of its outcome.',
       },
@@ -1239,7 +1239,7 @@ export const PARTS_4_TO_6_LESSONS = [
         body:
           'Shorter is NOT always clearer. Pushing past Pass 3 into a 4-to-8-word bumper sticker ("Meetings destroy productivity; cancel them all", "Rent control destroys cities", "Automation makes humans lazy") amputates either the scope boundary, the competing group, or the underlying causal mechanism. Stage 4 slogans feel punchy and decisive precisely because they deleted the inconvenient truth that qualified the real insight.',
         scholarlyAnchor:
-          'Over-Compression Inflection Audit (Artico Part V.2); Lombrozo (2007) on simplicity heuristics misleading causal inference.',
+          'Over-Compression Inflection Audit (artico Part V.2); Lombrozo (2007) on simplicity heuristics misleading causal inference.',
         misconception:
           'If you can shrink an explanation down to a six-word aphorism that fits on a slide or social-media post, you have reached the highest form of clarity.',
       },
@@ -1669,7 +1669,7 @@ export const PARTS_4_TO_6_LESSONS = [
       {
         title: 'Simplicity on the Other Side of Complexity (With Verified Quote Provenance)',
         body:
-          'Even famous quotes about simplicity suffer from internet distortion - so Artico checks primary texts directly. (1) Albert Einstein never wrote the exact line "Make everything as simple as possible, but not simpler"; in his 1933 Oxford Herbert Spencer Lecture (Philosophy of Science, 1934), he wrote that theory aims "to make the irreducible basic elements as simple and as few as possible without having to surrender the adequate representation of a single datum of experience", which composer Roger Sessions paraphrased "in effect" in The New York Times (Jan 8, 1950). (2) Justice Oliver Wendell Holmes Jr. wrote to Lady Pollock (Oct 24, 1902): "The only simplicity for which I would give a straw is that which is on the other side of the complex - not that which never has divined it." (3) H. L. Mencken wrote (Nov 16, 1917): "there is always a well-known solution to every human problem - neat, plausible, and wrong."',
+          'Even famous quotes about simplicity suffer from internet distortion - so artico checks primary texts directly. (1) Albert Einstein never wrote the exact line "Make everything as simple as possible, but not simpler"; in his 1933 Oxford Herbert Spencer Lecture (Philosophy of Science, 1934), he wrote that theory aims "to make the irreducible basic elements as simple and as few as possible without having to surrender the adequate representation of a single datum of experience", which composer Roger Sessions paraphrased "in effect" in The New York Times (Jan 8, 1950). (2) Justice Oliver Wendell Holmes Jr. wrote to Lady Pollock (Oct 24, 1902): "The only simplicity for which I would give a straw is that which is on the other side of the complex - not that which never has divined it." (3) H. L. Mencken wrote (Nov 16, 1917): "there is always a well-known solution to every human problem - neat, plausible, and wrong."',
         scholarlyAnchor:
           'Einstein (1934), Philosophy of Science, 1(2), 163-169; Sessions (1950), NYT; Holmes Jr. (1902), Holmes-Pollock Letters; Mencken (1917/1920).',
         misconception:
@@ -1698,7 +1698,7 @@ export const PARTS_4_TO_6_LESSONS = [
         body:
           'Drawing conceptual distinctions is a precision tool, not a performance of superiority. Never announce "There is a crucial difference between X and Y" when the two terms do not change the causal mechanism or practical decision ("fast" vs. "rapid"). Draw a distinction strictly when standing on Side A versus Side B changes what you predict, diagnose, or do next.',
         scholarlyAnchor:
-          'Artico Function 1 Pragmatic Guardrail (Dossier 02, Section 5); Grice (1975) Maxim of Relation.',
+          'artico Function 1 Pragmatic Guardrail (Dossier 02, Section 5); Grice (1975) Maxim of Relation.',
         misconception:
           'Correcting every loose word choice in conversation makes you sound rigorous and sharp.',
       },
@@ -1993,7 +1993,7 @@ export const PARTS_4_TO_6_LESSONS = [
         body:
           'Weak explainers assume a confused listener merely lacks facts and respond by repeating definitions louder. Skilled explainers pinpoint which of four distinct gaps is blocking comprehension: (1) Missing Problem ("Why would anyone even invent this?"), (2) Missing Prerequisite Schema (an unstated building block missing underneath the target idea), (3) Active Competing Misconception (a plausible folk model actively distorting incoming words), or (4) Missing Scale / Reference Frame (orders of magnitude disconnected from human intuition). Each gap demands a different surgical repair.',
         scholarlyAnchor:
-          'Audience Mental-Model Diagnosis (Artico Part VI.1); Chi et al. (1994) on mental-model repair.',
+          'Audience Mental-Model Diagnosis (artico Part VI.1); Chi et al. (1994) on mental-model repair.',
         misconception:
           'When someone looks blank during your explanation, the reliable fix is to slow down and repeat the textbook definition using simpler synonyms.',
       },

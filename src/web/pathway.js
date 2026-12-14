@@ -5,7 +5,7 @@ export const learningStages = [
     ja: 'はじめに',
     tone: 'lilac',
     description: "Understand how you'll learn.",
-    support: '学ぶ理由と、Articoの進め方を知る。',
+    support: '学ぶ理由と、articoの進め方を知る。',
     topics: ['Your reason to learn', 'How Study & Practice work'],
     lessonIds: ['orientation', 'how-it-works'],
     count: '2 lessons',

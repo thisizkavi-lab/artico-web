@@ -19,7 +19,7 @@ export const OFFICIAL_IELTS_LINKS = [
   {
     title: 'Official Free Sample Test Questions (ielts.org)',
     url: 'https://ielts.org/take-a-test/preparation-resources/sample-test-questions',
-    note: 'Cross-check your Artico mock performance against official released specimens.',
+    note: 'Cross-check your artico mock performance against official released specimens.',
   },
   {
     title: 'How IELTS Is Scored & Band Descriptors (ielts.org)',
@@ -322,7 +322,7 @@ export const OVERVIEW_LESSONS = [
         'Switching back and forth between Task 1 and Task 2',
       ],
       answer: 2,
-      why: 'Real IELTS on Computer disables spellcheck and autocorrect completely, which is why Artico also disables spellcheck inside Practice and Mock writing editors.',
+      why: 'Real IELTS on Computer disables spellcheck and autocorrect completely, which is why artico also disables spellcheck inside Practice and Mock writing editors.',
     },
   },
   {
@@ -362,7 +362,7 @@ export const OVERVIEW_LESSONS = [
     lead: 'Raising an IELTS score by 0.5 to 1.0 band takes targeted repair of specific error patterns, not mindless repetition of full tests.',
     sections: [
       {
-        heading: 'The 4-stage Artico preparation loop',
+        heading: 'The 4-stage artico preparation loop',
         paragraphs: [
           'Stage 1 (Baseline): Sit Mock Form 01 (or one skill mock) under honest exam timing to find your real starting level and exact trap profile.',
           'Stage 2 (Skill Study + Targeted Drills): Study the exact units matching your missed patterns (for example, Listening Part 3 speaker vetoes, Reading False vs. Not Given, or Writing Task 1 Overviews) and drill full exam-length practice tasks.',

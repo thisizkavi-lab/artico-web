@@ -1,92 +1,126 @@
 import { useEffect, useRef, useState } from 'react'
+import Glyph from './Glyph'
 import { useLanguage } from './Language'
+import { languages } from './locale'
 import { landingPageCopy } from './landingCopy'
+import LandingScene from './LandingScene'
+import PathArtwork from './PathArtwork'
 import './landing.css'
 
-/* Three slightly different pen gestures, not a standard CSS underline. */
-const HERO_INK_PATHS = [
-  'M3 12 C29 8.2 54 10.5 75 9.9 S124 11.3 157 7.5',
-  'M3 10.3 C29 12.7 45 8.2 70 9.6 S127 7.3 157 10.8',
-  'M3 11.4 C34 8 54 12.8 83 10.2 S133 8.8 157 8',
+const paths = ['foundation', 'social', 'application']
+// Use the original lesson 1 clips directly so playback starts on the user's tap.
+// The recording test checks these paths against the course audio index.
+const greeting = [
+  ["Hey, how's it going?", 'e2/e2df728bb3205bddb906fe67-ffa603e8c596.mp3'],
+  ['Good, thanks!', 'a9/a9a42905800c50df94ca0e16-5270f0f2ac07.mp3'],
 ]
 
-function InkWord({ children, order }) {
+function Conversation({ copy }) {
+  const audio = useRef(null)
+  const [playing, setPlaying] = useState(-1)
+  const [failed, setFailed] = useState(false)
+
+  useEffect(() => () => {
+    audio.current?.pause()
+    audio.current = null
+  }, [])
+
+  function play(index) {
+    audio.current?.pause()
+    audio.current = null
+    setFailed(false)
+    if (playing === index) {
+      setPlaying(-1)
+      return
+    }
+    const clip = new Audio(import.meta.env.BASE_URL + 'audio/artico-course/v1/clips/' + greeting[index][1])
+    audio.current = clip
+    setPlaying(index)
+    clip.onended = () => {
+      if (audio.current === clip) setPlaying(-1)
+    }
+    clip.play().catch(() => {
+      if (audio.current !== clip) return
+      setPlaying(-1)
+      setFailed(true)
+    })
+  }
+
   return (
-    <span className={`al-splash-ink al-splash-ink-${order}`}>
-      {children}
-      <svg aria-hidden="true" focusable="false" viewBox="0 0 160 20" preserveAspectRatio="none">
-        <path d={HERO_INK_PATHS[order]} pathLength="100" />
-      </svg>
-    </span>
+    <figure className="al-sample" aria-label={copy.sample}>
+      <div className="al-scene" data-speaker={playing}>
+        <LandingScene />
+        {greeting.map(([line], i) => (
+          <button type="button" className="al-voice" key={line}
+            aria-label={(playing === i ? copy.stop : copy.listen) + ' · ' + line}
+            onClick={() => play(i)}>
+            <span lang="en">{line}</span>
+            <Glyph name={playing === i ? 'pause' : 'speaker'} size={21} />
+          </button>
+        ))}
+      </div>
+      <figcaption>
+        {failed && <p role="status">{copy.unavailable}</p>}
+        <a href="#/lesson/01/study">{copy.lessonLink} <Glyph name="arrow" size={18} /></a>
+      </figcaption>
+    </figure>
   )
 }
 
-function renderHeroDescription(description, language) {
-  const words = language === 'ja'
-    ? ['話し', 'つながり', '新しいものを生み出す']
-    : ['communicate', 'connect', 'create']
-  const pattern = language === 'ja'
-    ? /(話し|つながり|新しいものを生み出す)/g
-    : /(communicate|connect|create)/g
-  return description.split(pattern).map((part, index) => {
-    const order = words.indexOf(part)
-    return order === -1 ? part : <InkWord key={index} order={order}>{part}</InkWord>
-  })
+function LanguageMenu({ language, copy }) {
+  const { setLanguage } = useLanguage()
+  const [open, setOpen] = useState(false)
+  const picker = useRef(null)
+  const trigger = useRef(null)
+  useEffect(() => {
+    if (!open) return
+    const outside = event => {
+      if (!picker.current.contains(event.target)) setOpen(false)
+    }
+    document.addEventListener('pointerdown', outside)
+    return () => document.removeEventListener('pointerdown', outside)
+  }, [open])
+  return (
+    <div className="al-language" ref={picker}
+      onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false) }}
+      onKeyDown={event => {
+        if (event.key === 'Escape') {
+          setOpen(false)
+          trigger.current.focus()
+        }
+      }}>
+      <button type="button" ref={trigger} className="al-language-trigger" aria-label={copy.selectLanguage}
+        aria-expanded={open} aria-controls="al-languages" onClick={() => setOpen(!open)}>
+        <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.65">
+          <circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4.2" ry="9"/><path d="M3 12h18"/>
+        </svg>
+        {languages.find(item => language === item.id).label}
+        <Glyph name="chevron" size={17} />
+      </button>
+      <div id="al-languages" className="al-language-popover" hidden={!open} role="group" aria-label={copy.selectLanguage}>
+        {languages.map(item => (
+          <button key={item.id} type="button" lang={item.id} aria-pressed={language === item.id}
+            onClick={() => { setLanguage(item.id); setOpen(false); trigger.current.focus() }}>
+            {item.label}{language === item.id && <Glyph name="check" size={18} />}
+          </button>
+        ))}
+      </div>
+    </div>
+  )
 }
 
-export default function Landing() {
-  const { language, setLanguage } = useLanguage()
-  const copy = landingPageCopy[language]
-  const pathRef = useRef(null)
-  const mainRef = useRef(null)
-  const languageMenuRef = useRef(null)
-  const [languageOpen, setLanguageOpen] = useState(false)
-  const [feedbackOpen, setFeedbackOpen] = useState(false)
-  const [feedbackText, setFeedbackText] = useState('')
-  const [feedbackStatus, setFeedbackStatus] = useState('')
-  const feedbackInputRef = useRef(null)
-
-  useEffect(() => {
-    document.title = copy.pageTitle
-  }, [copy.pageTitle])
-
-  useEffect(() => {
-    if (!languageOpen) return undefined
-    const closeOnOutside = (event) => {
-      if (!languageMenuRef.current?.contains(event.target)) setLanguageOpen(false)
-    }
-    const closeOnEscape = (event) => {
-      if (event.key === 'Escape') {
-        setLanguageOpen(false)
-        languageMenuRef.current?.querySelector('.al-language-trigger')?.focus()
-      }
-    }
-    document.addEventListener('pointerdown', closeOnOutside)
-    document.addEventListener('keydown', closeOnEscape)
-    return () => {
-      document.removeEventListener('pointerdown', closeOnOutside)
-      document.removeEventListener('keydown', closeOnEscape)
-    }
-  }, [languageOpen])
-
-  useEffect(() => {
-    if (!feedbackOpen) return undefined
-    const onEscape = (event) => {
-      if (event.key === 'Escape') setFeedbackOpen(false)
-    }
-    document.addEventListener('keydown', onEscape)
-    feedbackInputRef.current?.focus()
-    return () => document.removeEventListener('keydown', onEscape)
-  }, [feedbackOpen])
-
-  async function shareFeedback() {
-    const message = feedbackText.trim()
-    if (!message) return
-    const body = `Artico feedback:\n\n${message}`
+function Feedback({ copy }) {
+  const dialog = useRef(null)
+  const input = useRef(null)
+  const [text, setText] = useState('')
+  const [status, setStatus] = useState('')
+  async function share() {
+    if (!text.trim()) return
+    const body = 'Artico\n\n' + text.trim()
     if (navigator.share) {
       try {
-        await navigator.share({ title: 'Artico feedback', text: body })
-        setFeedbackStatus(copy.feedbackShared)
+        await navigator.share({ title: copy.feedbackTitle, text: body })
+        setStatus('feedbackShared')
         return
       } catch (error) {
         if (error?.name === 'AbortError') return
@@ -94,215 +128,138 @@ export default function Landing() {
     }
     try {
       await navigator.clipboard.writeText(body)
-      setFeedbackStatus(copy.feedbackCopied)
+      setStatus('feedbackCopied')
     } catch {
-      setFeedbackStatus(copy.feedbackCopyFailed)
-      feedbackInputRef.current?.select()
+      setStatus('feedbackCopyFailed')
+      input.current?.select()
     }
   }
+  return (
+    <>
+      <button type="button" aria-haspopup="dialog" onClick={() => {
+        setStatus('')
+        dialog.current.showModal()
+        input.current.focus()
+      }}>{copy.footerFeedback}</button>
+      <dialog ref={dialog} aria-labelledby="al-feedback-title" className="al-feedback"
+        onClick={event => { if (event.target === dialog.current) dialog.current.close() }}>
+        <section>
+          <header>
+            <h2 id="al-feedback-title">{copy.feedbackTitle}</h2>
+            <button type="button" aria-label={copy.close} onClick={() => dialog.current.close()}>×</button>
+          </header>
+          <label htmlFor="al-message">{copy.feedbackPrompt}</label>
+          <textarea ref={input} id="al-message" rows={5} value={text}
+            onChange={event => { setText(event.target.value); setStatus('') }} />
+          <p>{copy.feedbackNote}</p>
+          <button className="al-cta" type="button" disabled={!text.trim()} onClick={share}>{copy.feedbackShare}</button>
+          {status && <p role="status">{copy[status]}</p>}
+        </section>
+      </dialog>
+    </>
+  )
+}
 
-  function chooseLanguage(next) {
-    setLanguage(next)
-    setLanguageOpen(false)
-    languageMenuRef.current?.querySelector('.al-language-trigger')?.focus()
+function reducedMotion() {
+  try {
+    return JSON.parse(window.localStorage.getItem('artico.preferences.v1'))?.reduceMotion === true
+  } catch {
+    return false
   }
+}
 
-  function scrollTo(ref) {
-    const target = ref.current
+export default function Landing() {
+  const { activeLanguage: language } = useLanguage()
+  const copy = landingPageCopy[language]
+  const [reduce] = useState(reducedMotion)
+  useEffect(() => {
+    document.title = copy.pageTitle
+  }, [copy.pageTitle])
+
+  function move(id) {
+    const target = document.getElementById(id)
+    const instant = reduce || window.matchMedia('(prefers-reduced-motion: reduce)').matches
     target.focus({ preventScroll: true })
-    target.scrollIntoView({
-      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
-      block: 'start',
-    })
+    target.scrollIntoView({ behavior: instant ? 'instant' : 'smooth', block: 'start' })
   }
 
   return (
-    <div className="aw-landing" data-language={language}>
-      <a className="al-skip" href="#al-content" onClick={(event) => { event.preventDefault(); scrollTo(mainRef) }}>{copy.skip}</a>
-      <header className="al-site-header">
-        <div className="al-site-header-inner">
-          <a className="al-header-logo artico-wordmark" href="#/landing"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            aria-label={copy.backToLanding}>
+    <div className="aw-landing" lang={language} data-language={language} data-motion={reduce ? 'reduced' : 'system'}>
+      <a className="al-skip" href="#al-content" onClick={e => { e.preventDefault(); move('al-content') }}>{copy.skip}</a>
+      <header className="al-masthead" id="al-top" tabIndex={-1}>
+        <div className="al-container">
+          <a className="al-header-logo artico-wordmark" href="#/landing" aria-label={copy.backToLanding} onClick={() => move('al-content')}>
             artico<span className="artico-wordmark-dot" aria-hidden="true">.</span>
           </a>
-          <nav className="al-header-nav" aria-label={copy.navigation}>
-            <button type="button" onClick={() => document.getElementById('al-why-title')?.scrollIntoView({ behavior: 'smooth' })}>{copy.whyLink}</button>
-            <button type="button" onClick={() => scrollTo(pathRef)}>{copy.journeyLink}</button>
+          <nav aria-label={copy.navigation}>
+            <button type="button" onClick={() => move('al-why')}>{copy.whyLink}</button>
+            <button type="button" onClick={() => move('al-journey')}>{copy.journeyLink}</button>
           </nav>
-          <div className="al-header-actions">
-            <div className="al-language-picker" ref={languageMenuRef}>
-              <button className="al-language-trigger" type="button"
-                aria-label={copy.languageTrigger}
-                aria-expanded={languageOpen} aria-controls="al-language-options"
-                onClick={() => setLanguageOpen((open) => !open)}>
-                <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                  <circle cx="12" cy="12" r="9" />
-                  <path d="M3 12h18M12 3c-2.6 2.5-3.9 5.5-3.9 9s1.3 6.5 3.9 9M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9" />
-                </svg>
-                <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"><path d="m3 6 5 5 5-5" /></svg>
-              </button>
-              {languageOpen && (
-                <div className="al-language-popover" id="al-language-options" role="group" aria-label={copy.selectLanguage}>
-                  <button type="button" lang="ja" aria-pressed={language === 'ja'}
-                    onClick={() => chooseLanguage('ja')}>
-                    <span className="al-language-flag" aria-hidden="true">🇯🇵</span>
-                    <span>日本語</span>
-                    {language === 'ja' && <span className="al-language-check" aria-hidden="true">✓</span>}
-                  </button>
-                  <button type="button" lang="en" aria-pressed={language === 'en'}
-                    onClick={() => chooseLanguage('en')}>
-                    <span className="al-language-flag" aria-hidden="true">🇺🇸</span>
-                    <span>English</span>
-                    {language === 'en' && <span className="al-language-check" aria-hidden="true">✓</span>}
-                  </button>
-                </div>
-              )}
-            </div>
-            <a className="al-header-start" href="#/home">{copy.start}</a>
-          </div>
+          <LanguageMenu language={language} copy={copy} />
+          <a className="al-cta" href="#/home">{copy.start}</a>
         </div>
       </header>
-      <main ref={mainRef} id="al-content" tabIndex={-1}>
-        <section className="al-splash" aria-labelledby="al-title">
-          <img
-            className="al-splash-art"
-            src={`${import.meta.env.BASE_URL}assets/landing/artico-mountain-journey.webp`}
-            width="1672"
-            height="941"
-            alt=""
-            aria-hidden="true"
-            fetchPriority="high"
-          />
-          <div className="al-splash-content">
-            <h1 className="al-splash-title" id="al-title" lang={language}>
-              <span>{copy.heroTitle[0]}</span>{' '}
-              <span>{copy.heroTitle[1]}</span>
-            </h1>
-            <p className="al-splash-description" lang={language}>{renderHeroDescription(copy.heroDescription, language)}</p>
-            <a className="al-splash-cta" href="#/home">{copy.start}</a>
-          </div>
-        </section>
-        <section className="al-why" lang={language} aria-labelledby="al-why-title">
-          <div className="al-why-inner">
-            <header className="al-why-heading">
-              <p className="al-why-overline">{copy.whyEyebrow}</p>
-              <h2 id="al-why-title">{language === 'en' && copy.whyTitle.endsWith('?')
-                ? <>{copy.whyTitle.slice(0, -1)}<span className="al-why-question-mark">?</span></>
-                : copy.whyTitle}</h2>
-              <span className="al-why-accent" aria-hidden="true" />
-            </header>
-            <div className="al-why-story">
-              {copy.whyParagraphs.map((paragraph, index) => (
-                <p key={index} className={paragraph.kind === 'lead' ? 'al-why-lead' : paragraph.kind === 'finish' ? 'al-why-finish' : undefined}>
-                  {paragraph.runs.map((run, runIndex) =>
-                    typeof run === 'string' ? run : <mark key={runIndex}>{run.mark}</mark>
-                  )}
-                </p>
-              ))}
+      <main id="al-content" tabIndex={-1}>
+        <section className="al-hero al-container">
+          <div className="al-hero-copy">
+            <h1><span>{copy.heroTitle[0]}</span> <span>{copy.heroTitle[1]}</span></h1>
+            <p>{copy.heroDescription}</p>
+            <div className="al-actions">
+              <a className="al-cta" href="#/home">{copy.start}<Glyph name="arrow" size={22} /></a>
+              <button type="button" onClick={() => move('al-journey')}>{copy.journeyLink}<Glyph name="chevron" size={17} /></button>
             </div>
           </div>
+          <Conversation copy={copy} />
         </section>
-        <section className="al-journey" ref={pathRef} tabIndex={-1} aria-labelledby="al-path-title">
-          <h2 id="al-path-title" className="al-sr-only">{copy.journeyTitle}</h2>
-          <div className="al-journey-inner">
-            <div className="al-journey-illustration">
-              <div className="al-route-scene" role="img" aria-label={copy.journeyAria}>
-                <svg className="al-route-lines al-route-lines-desktop" viewBox="0 0 780 640" aria-hidden="true" preserveAspectRatio="none">
-                  <path d="M140 474 C206 475 239 412 305 362 S408 295 470 256 S568 185 635 151"
-                    fill="none" stroke="#3e4945" strokeWidth="5" strokeLinecap="round" strokeDasharray="11 12" />
-                </svg>
-                <svg className="al-route-lines al-route-lines-mobile" viewBox="0 0 600 600" aria-hidden="true" preserveAspectRatio="none">
-                  <path d="M156 155 H445 C535 155 545 330 445 330 H155 V452 H445"
-                    fill="none" stroke="#3e4945" strokeWidth="5" strokeLinecap="round" strokeDasharray="10 12" />
-                </svg>
-                {['raw-mechanics', 'social-fluency', 'application', 'apex-communicator'].map((slug, index) => (
-                  <figure className={`al-route-stop al-route-stop-${index + 1}`} key={slug}>
-                    <img
-                      src={`${import.meta.env.BASE_URL}assets/landing/artico-${slug}.png`}
-                      alt=""
-                      loading="lazy"
-                      decoding="async"
-                      width="630"
-                      height="630"
-                    />
-                    <figcaption lang={language}>{copy.illustrationLabels[index]}</figcaption>
-                  </figure>
+
+        <section className="al-why" id="al-why" tabIndex={-1} aria-labelledby="al-why-title">
+          <div className="al-container">
+            <header>
+              <h2 id="al-why-title">{copy.whyTitle.map(line => <span key={line}>{line}</span>)}</h2>
+              <div className="al-booklet">
+                <Glyph name="book" size={21} /><strong>{copy.booklet}</strong>
+                {['en','ja'].map(id => (
+                  <a key={id} href={import.meta.env.BASE_URL + 'booklets/why-we-built-artico-' + id + '.pdf'}
+                    target="_blank" rel="noopener noreferrer" lang={id}>{id === 'en' ? 'English' : '日本語'} ↗</a>
                 ))}
               </div>
-            </div>
-            <div className="al-journey-cards">
-              {copy.stages.map((stage, index) => (
-                <div key={index} className={`al-journey-card${index === 3 ? ' al-journey-card-future' : ''}`}>
-                  <h3>{stage.title}</h3>
-                  <p className="al-journey-tagline">{stage.tagline}</p>
-                  <p>{stage.description}</p>
-                </div>
-              ))}
-            </div>
+            </header>
+            <ol>
+              {copy.principles.map(([title, detail]) => <li key={title}><h3>{title}</h3><p>{detail}</p></li>)}
+            </ol>
           </div>
         </section>
-        <section className="al-final-cta" aria-labelledby="al-closing-title">
-          <div className="al-final-cta-inner">
-            <h2 id="al-closing-title">{copy.closing}</h2>
-            <a href="#/home" className="al-final-cta-button">{copy.start}</a>
+        <section className="al-path al-container" id="al-journey" tabIndex={-1} aria-labelledby="al-path-title">
+          <h2 id="al-path-title">{copy.journeyTitle}</h2>
+          <div className="al-stages">
+            {copy.stages.map(([title, detail], i) => (
+              <a key={paths[i]} className={'al-stage al-' + paths[i]} href={'#/courses?' + paths[i]}>
+                <PathArtwork name={paths[i]} />
+                <span><Glyph name="arrow" size={22} /></span>
+                <div><h3>{title}</h3><p>{detail}</p></div>
+              </a>
+            ))}
+          </div>
+          <p>{copy.unsure} <a href="#/foundation/orientation/study">{copy.orientation} →</a></p>
+        </section>
+        <section className="al-final">
+          <div className="al-container">
+            <h2>{copy.closing}</h2>
+            <a className="al-cta" href="#/home">{copy.start}<Glyph name="arrow" size={22} /></a>
+            <p>{copy.saving}</p>
           </div>
         </section>
       </main>
-      <footer className="al-footer">
-        <div className="al-footer-main">
-          <div className="al-footer-brand">
-            <a className="al-footer-logo artico-wordmark" href="#/landing"
-              onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-              aria-label={copy.backToLanding}>artico<span className="artico-wordmark-dot" aria-hidden="true">.</span></a>
-            <p className="al-footer-tagline">{copy.footerTagline}</p>
-          </div>
-          <nav className="al-footer-directory" aria-label={copy.footerNavigation}>
-            <div className="al-footer-column">
-              <h3>{copy.footerAbout}</h3>
-              <a href="#al-why-title" onClick={(event) => { event.preventDefault(); document.getElementById('al-why-title')?.scrollIntoView({ behavior: 'smooth' }) }}>{copy.whyLink}</a>
-              <a href="#al-path-title" onClick={(event) => { event.preventDefault(); scrollTo(pathRef) }}>{copy.journeyLink}</a>
-            </div>
-            <div className="al-footer-column">
-              <h3>{copy.footerResources}</h3>
-              <a href="#/foundation/how-it-works/study">{copy.footerHowTo}</a>
-              <details className="al-footer-booklet">
-                <summary>{copy.footerBooklet}</summary>
-                <div className="al-footer-booklet-options">
-                  <a href={`${import.meta.env.BASE_URL}booklets/why-we-built-artico-en.pdf`} target="_blank" rel="noopener noreferrer" lang="en">English</a>
-                  <a href={`${import.meta.env.BASE_URL}booklets/why-we-built-artico-ja.pdf`} target="_blank" rel="noopener noreferrer" lang="ja">日本語</a>
-                </div>
-              </details>
-            </div>
-            <div className="al-footer-column">
-              <h3>{copy.footerSupport}</h3>
-              <button type="button" onClick={() => { setFeedbackOpen(true); setFeedbackStatus('') }}>{copy.footerFeedback}</button>
-            </div>
-          </nav>
-        </div>
-        <div className="al-footer-bottom">
-          <span>© {new Date().getFullYear()} Artico</span>
-        </div>
+      <footer className="al-footer al-container">
+        <a className="al-footer-logo artico-wordmark" href="#/landing" onClick={() => move('al-content')}
+          aria-label={copy.backToLanding}>artico<span className="artico-wordmark-dot" aria-hidden="true">.</span></a>
+        <nav aria-label={copy.footerNavigation}>
+          <button type="button" onClick={() => move('al-why')}>{copy.whyLink}</button>
+          <a href="#/foundation/how-it-works/study">{copy.footerHowTo}</a>
+          <Feedback copy={copy} />
+        </nav>
+        <small>© {new Date().getFullYear()} Artico</small>
       </footer>
-      {feedbackOpen && (
-        <div className="al-feedback-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) setFeedbackOpen(false) }}>
-          <section className="al-feedback-dialog" role="dialog" aria-modal="true" aria-labelledby="al-feedback-title" lang={language}>
-            <div className="al-feedback-head">
-              <h2 id="al-feedback-title">{copy.feedbackTitle}</h2>
-              <button className="al-feedback-close" type="button" aria-label={copy.feedbackClose}
-                onClick={() => setFeedbackOpen(false)}>×</button>
-            </div>
-            <p className="al-feedback-description">{copy.feedbackNote}</p>
-            <label htmlFor="al-feedback-message">{copy.feedbackPrompt}</label>
-            <textarea id="al-feedback-message" ref={feedbackInputRef} rows={5}
-              value={feedbackText} onChange={(event) => { setFeedbackText(event.target.value); setFeedbackStatus('') }}
-              placeholder={copy.feedbackPlaceholder} />
-            <button type="button" className="al-feedback-share" disabled={!feedbackText.trim()}
-              onClick={shareFeedback}>{copy.feedbackShare}</button>
-            {feedbackStatus && <p role="status" className="al-feedback-status">{feedbackStatus}</p>}
-          </section>
-        </div>
-      )}
     </div>
   )
 }

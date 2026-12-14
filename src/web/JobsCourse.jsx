@@ -1,4 +1,4 @@
-import { ApplicationCourseHeader, CourseLinks } from './ApplicationCourseHeader'
+import { ApplicationCourseHeader, CourseLinks, CourseOutline, CoursePlan } from './ApplicationCourseHeader'
 import { useEffect, useMemo, useState } from 'react'
 import { useLanguage } from './Language'
 import {
@@ -232,14 +232,49 @@ export default function JobsCourse({ learning, route }) {
             ].filter(Boolean).join(' · ')}
           />
 
-          <CourseLinks
-            title={isJa ? '仕事探しの準備' : 'Career workspaces'}
-            items={JOBS_WORKSPACES.map((workspace) => ({
-              href: jobsHash(workspace.id),
-              title: isJa ? workspace.jaTitle : workspace.title,
-              description: isJa ? workspace.jaSummary : workspace.summary,
-            }))}
-          />
+          <CoursePlan>
+            <CourseOutline
+              title={isJa ? 'カリキュラム' : 'Course outline'}
+              detail={isJa
+                ? `全${JOBS_STAGES.length}ステージ・${JOBS_LESSONS.length}レッスン`
+                : `${JOBS_STAGES.length} stages · ${JOBS_LESSONS.length} lessons`}
+              groups={JOBS_STAGES.map(stage => {
+                const lessons = getStageLessons(stage.id)
+                const complete = lessons.filter(lesson => state.completedLessons?.includes(lesson.id)).length
+                return {
+                  id: stage.id,
+                  title: isJa ? stage.jaTitle : stage.title,
+                  description: isJa ? stage.jaSummary : stage.summary,
+                  open: stage.id === nextCurriculumLesson.stageId,
+                  detail: complete
+                    ? (isJa ? `${complete}/${lessons.length}件完了` : `${complete}/${lessons.length} complete`)
+                    : (isJa ? `${lessons.length}課` : `${lessons.length} lessons`),
+                  items: lessons.map(lesson => ({
+                    number: String(lesson.number).padStart(2, '0'),
+                    title: isJa ? lesson.jaTitle : lesson.title,
+                    description: isJa ? lesson.jaSubtitle : lesson.subtitle,
+                    detail: [
+                      isJa ? `${lesson.estimatedMinutes}分` : `${lesson.estimatedMinutes} min`,
+                      state.completedLessons?.includes(lesson.id) && (isJa ? '完了' : 'Complete'),
+                    ].filter(Boolean).join(' · '),
+                    href: jobsHash('curriculum', { lesson: lesson.id, mode: 'study' }),
+                    secondary: {
+                      href: jobsHash('curriculum', { lesson: lesson.id, mode: 'practice' }),
+                      label: isJa ? '実践' : 'Practice',
+                    },
+                  })),
+                }
+              })}
+            />
+            <CourseLinks
+              title={isJa ? '仕事探しの準備' : 'Career workspaces'}
+              items={JOBS_WORKSPACES.filter(workspace => workspace.id !== 'curriculum').map(workspace => ({
+                href: jobsHash(workspace.id),
+                title: isJa ? workspace.jaTitle : workspace.title,
+                description: isJa ? workspace.jaSummary : workspace.summary,
+              }))}
+            />
+          </CoursePlan>
 
           <details className="ac-options">
             <summary>{isJa ? 'キャリアプロフィール設定 (任意)' : 'Career profile & role preferences'}</summary>

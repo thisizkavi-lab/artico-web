@@ -24,7 +24,8 @@ import { stopSpeech } from './lib/speech';
 import { markPracticed, markVisited, setLastLesson } from './lib/store';
 import { StudyLessonView } from './components/StudyLessonView';
 import { PracticeLessonView } from './components/PracticeLessonView';
-import { AlertIcon, CurriculumGlyph, GlyphSvg } from './components/Icons';
+import { AlertIcon, GlyphSvg } from './components/Icons';
+import PathArtwork from '../PathArtwork';
 import {
   TOTAL_SOCIAL_LESSONS,
   VOCABULARY_CHAPTER_ID,
@@ -216,7 +217,6 @@ function SocialFluencyLesson({
     <div className="ip-page sfv5-page" lang={supportLang}>
       <header className="ip-lesson-heading ip-lesson-heading-social">
         <div className="ip-heading-title">
-          <CurriculumGlyph unitRoman={lesson.unitRoman} size={30} />
           <div className="ip-heading-title-stack">
             <h1 lang="en">{lesson.title}</h1>
             {localizedLessonSubtitle && (
@@ -227,6 +227,7 @@ function SocialFluencyLesson({
           </div>
         </div>
         <p className="ip-lesson-goal">{resolveText(lesson.goal, supportLang)}</p>
+        <PathArtwork name="social" />
       </header>
 
       <div className="ip-mode-bar">

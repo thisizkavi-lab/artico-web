@@ -126,7 +126,7 @@ test('presentation course screens render across the full 20-lesson curriculum', 
 })
 
 
-test('The Other Half of English 31-page visual guide, Foundations, 13 chapters, and full reference archive render', { timeout: 45000 }, async () => {
+test('The Other Half of English guide, foundations, 13 study and practice chapters, and reference archive render', { timeout: 45000 }, async () => {
   const originalWindow = globalThis.window
   const storage = new Map([['artico.explanation-language.v1', 'en']])
   globalThis.window = { localStorage: { getItem: (key) => storage.get(key) ?? null, setItem: (key, val) => storage.set(key, val) } }
@@ -194,6 +194,38 @@ test('The Other Half of English 31-page visual guide, Foundations, 13 chapters, 
     assert.ok(adultRef.includes('107 listed entries'), 'adult-language reference lists all 107 source entries')
     assert.ok(adultRef.includes('type="search"'), 'adult-language reference exposes search filter')
 
+    const { OTHER_HALF_PRACTICE } = await vite.ssrLoadModule('/src/web/other-half/data/otherHalfScenesAndPractice.js')
+    const { guideSteps, guideLabel, topics, topicHint } = await vite.ssrLoadModule('/src/web/other-half/guide.js')
+    assert.equal(new Set(guideSteps.map(step => step.id)).size, 15, 'two introductory activities plus all thirteen topics')
+    assert.equal(guideSteps.length, 15)
+    const ids = new Set()
+    for (const item of topics) {
+      const study = renderOh(item.href)
+      const practice = renderOh(item.href + '/practice')
+      assert.ok(study.includes('href="' + item.href + '/practice"'), 'practice link for ' + item.id)
+      assert.ok(practice.includes('href="' + item.href + '"'), 'study link for ' + item.id)
+      assert.match(practice, /class="ohb-practice"/)
+      assert.match(practice, /1 \/ 4/)
+      assert.doesNotMatch(practice, /class="ohb-explanation"/, 'try the question before seeing feedback')
+      const qs = OTHER_HALF_PRACTICE[item.num].questions
+      assert.equal(qs.length, 4)
+      for (const q of qs) {
+        assert.equal(new Set(q.options).size, q.options.length)
+        assert.ok(q.options[q.correctIndex] && q.prompt.en && q.explanation.en && q.explanation.ja, q.id)
+        ids.add(q.id)
+      }
+    }
+    assert.equal(ids.size, 52, 'every scenario has its own answer state')
+    for (const lang of ['en','ja','ne','zh','ko']) {
+      storage.set('artico.explanation-language.v1', lang)
+      const guide = renderOh('#/other-half')
+      assert.ok(guide.includes(guideLabel(lang, 'question')), lang + ' opening prompt')
+      assert.ok(guide.includes(topicHint(lang, topics[4])), lang + ' topic purpose')
+      assert.ok(renderOh('#/other-half/04/practice').includes(guideLabel(lang, 'situations')), lang + ' practice navigation')
+    }
+    storage.set('artico.explanation-language.v1', 'en')
+    storage.set('artico.other-half.prefs.v2', JSON.stringify({ last: 'ch-04', mode: 'practice' }))
+    assert.match(renderOh('#/other-half'), /href="#\/other-half\/04\/practice" class="ohb-resume"/)
     // Verify inline expanded detail drawers & Words in this conversation when opened via saved prefs
     storage.set('artico.other-half.prefs.v2', JSON.stringify({
       visited: [],
@@ -242,8 +274,9 @@ test('Application directories preserve course access with minimal navigation', {
     for (let number = 1; number <= 13; number++) assert.ok(other.includes('href="#/other-half/' + String(number).padStart(2,'0') + '"'), 'chapter ' + number + ' remains accessible from course map')
     const chapter = await render('OtherHalfCourse', '#/other-half/01')
     assert.ok(chapter.includes('Words travel') && chapter.includes('ohb-pattern-box'), 'chapter renders pattern visual breakdown')
-    assert.ok(chapter.includes('ohb-rail'), 'reader includes quiet editorial sidebar navigation')
-    assert.ok(!chapter.includes('oh-sidebar'), 'reader uses the new quiet rail without legacy sidebar')
+    assert.ok(chapter.includes('ohb-reader-nav'), 'reader groups lesson controls in one toolbar')
+    assert.ok(chapter.includes('href="#/other-half?view=worlds"'), 'reader links back to topics')
+    assert.doesNotMatch(chapter, /ohb-rail|oh-sidebar/, 'reader keeps the existing Artico navigation without a second sidebar')
     assert.ok(!chapter.includes('oh-mobile-nav'), 'reader has no duplicate legacy mobile chapter list')
     const presentations = await render('PresentationCourse', '#/application/presentations')
     for (let number = 1; number <= 20; number++) assert.ok(presentations.includes('/presentations/' + String(number).padStart(2,'0') + '/study'), 'presentation lesson ' + number)

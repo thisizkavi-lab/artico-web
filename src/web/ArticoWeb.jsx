@@ -2,7 +2,8 @@ import { breadcrumbItems, savedApplicationCourse } from './breadcrumbPaths'
 import Breadcrumbs from './Breadcrumbs.jsx'
 import { LanguageSelector, useLanguage } from './Language'
 import { Component, lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { Button, Icon, IconButton, Modal } from './components'
+import { Button, Icon } from './components'
+import ProfileDialog, { usePreferences } from './ProfileDialog'
 import { foundationSteps } from './content'
 import { findSocialLessonMeta, resolveLocalized } from './social-fluency/catalog'
 import { loadLearning, parseRoute, STORAGE_KEY, toggleSaved, visit } from './learning'
@@ -137,6 +138,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const [learning, update] = useState(readLearning)
   const [storageAvailable, setStorageAvailable] = useState(true)
   const [modal, setModal] = useState(false)
+  const preferences = usePreferences()
   const [toast, setToast] = useState('')
   const contentRef = useRef(null)
   const learningRef = useRef(learning)
@@ -345,7 +347,8 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     screen = <Home />
   }
   return (
-    <div className={'aw-app is-english-pilot' + (isArticoIOS ? ' is-artico-ios' : '')} data-language={language} data-support-lang={activeLanguage}>
+    <div className={'aw-app is-english-pilot' + (isArticoIOS ? ' is-artico-ios' : '')} data-language={language} data-support-lang={activeLanguage}
+      data-theme={preferences.theme} data-motion={preferences.reduceMotion ? 'reduced' : 'system'}>
       <a
         className="aw-skip"
         href="#aw-content"
@@ -422,7 +425,10 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
         <header className="aw-topbar">
           <Breadcrumbs route={route} language={language} t={t} stageTitle={getLearningStage(route.path)?.title} foundationTitle={foundationTitle} />
           <LanguageSelector />
-          <IconButton name="user" label={t("Your guest profile")} onClick={() => setModal(true)} />
+          <button type="button" className={'aw-icon-button' + (preferences.initials ? ' ap-initials' : '')}
+            aria-label={t("Your profile")} aria-haspopup="dialog" onClick={() => setModal(true)}>
+            {preferences.initials || <Icon name="user" />}
+          </button>
         </header>
         <main
           ref={mainRef}
@@ -458,31 +464,8 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
         </div>
       )}
       {modal && (
-        <Modal title={t('Your profile')} onClose={() => setModal(false)}>
-          <div className="aw-profile-simple">
-            <div className="aw-profile-account">
-              <span className="aw-profile-avatar" aria-hidden="true"><Icon name="user" /></span>
-              <div>
-                <strong>{t('Guest')}</strong>
-                <p>{storageAvailable
-                  ? t('Your learning is saved on this device.')
-                  : t('Storage is unavailable. Progress may be lost when you close this tab.')}</p>
-              </div>
-            </div>
-            <hr className="aw-profile-divider" />
-            <LanguageSelector profile />
-            <hr className="aw-profile-divider" />
-            <section className="aw-profile-connect-section">
-              <h3>{t('Find a learning partner')}</h3>
-              <p>{t('Meet other learners on Artico Connect. A separate login is required.')}</p>
-              <a className="aw-profile-connect-link"
-                href="https://artico-connect.discourse.group/c/fina-a-learning-partner/5"
-                target="_blank" rel="noopener noreferrer">
-                <span>Artico Connect</span><span aria-hidden="true">↗</span>
-              </a>
-            </section>
-          </div>
-        </Modal>
+        <ProfileDialog preferences={preferences} storageAvailable={storageAvailable}
+          savedCount={learning.saved.length} onClose={() => setModal(false)} />
       )}
     </div>
   )

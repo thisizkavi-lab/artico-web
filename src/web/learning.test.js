@@ -14,6 +14,7 @@ import { getFoundationNavigation, getLearningStage, getLessonNavigation, learnin
 import { applicationTracks, applicationResponseKey } from './applicationTracks.js'
 import { publicChapterId, sourceChapterId, migrateLegacyLessonPath } from './chapterNumbers.js'
 import { landingPageCopy } from './landingCopy.js'
+import { LANGUAGE_KEY, SUPPORT_LANGUAGE_KEY } from './locale.js'
 
 test('the public URL always opens Landing before Home, without breaking direct lesson links', () => {
   const returning = visit(emptyLearning, '/lesson/02/practice/friend')
@@ -28,9 +29,6 @@ test('the public URL always opens Landing before Home, without breaking direct l
   assert.equal(shouldShowLanding('#/landing', returning), true)
   assert.equal(shouldShowLanding('#/landing/', emptyLearning), true)
   assert.equal(shouldShowLanding('', loadLearning({ getItem: () => '{bad json' })), true)
-  const landing = readFileSync(new URL('./Landing.jsx', import.meta.url), 'utf8')
-  assert.match(landing, /className="al-header-start" href="#\/home">\{copy\.start\}/)
-  assert.match(landing, /className="al-splash-cta" href="#\/home">\{copy\.start\}/)
   const app = readFileSync(new URL('./ArticoApp.jsx', import.meta.url), 'utf8')
   assert.match(app, /initialPath === '\/home'/)
   assert.match(app, /useState\(readInitialEntry\)/)
@@ -45,191 +43,71 @@ test('the lesson viewport contains positioned descendants and stops scrolling at
   assert.match(viewport, /overscroll-behavior-y:\s*none;/)
 })
 
-test('landing uses a full-height illustrated hero with a working blue entry and preserved philosophy', () => {
-  const landing = readFileSync(new URL('./Landing.jsx', import.meta.url), 'utf8')
-  const css = readFileSync(new URL('./landing.css', import.meta.url), 'utf8')
-  const index = readFileSync(new URL('../../index.html', import.meta.url), 'utf8')
-  const art = readFileSync(new URL('../../public/assets/landing/artico-mountain-journey.webp', import.meta.url))
-  assert.match(landing, /className="al-splash"/)
-  assert.match(landing, /assets\/landing\/artico-mountain-journey\.webp/)
-  assert.match(landing, /href="#\/home">\{copy\.start\}/)
-  assert.match(css, /\.al-splash\s*\{/)
-  assert.match(css, /min-height: 100svh/)
-  assert.match(css, /\.al-splash-cta\s*\{/)
-  assert.match(css, /background: #285bcc/)
-  assert.equal(art.subarray(0, 4).toString(), 'RIFF')
-  assert.equal(art.subarray(8, 12).toString(), 'WEBP')
-  assert.ok(art.length > 20000)
-  assert.doesNotMatch(landing, /landing-hero-background\.svg/)
-  const fonts = readFileSync(new URL('./fonts.css', import.meta.url), 'utf8')
-  assert.match(fonts, /font-family: 'Poppins'/)
-  assert.match(index, /rel="preload" href="%BASE_URL%fonts\/hanken-grotesk-latin\.woff2" as="font"/)
-  assert.doesNotMatch(index, /fonts\.googleapis\.com\/css/)
-  for (const [, path] of fonts.matchAll(/url\('\/(fonts\/[^']+\.woff2)'\)/g)) {
-    const file = readFileSync(new URL('../../public/' + path, import.meta.url))
-    assert.equal(file.toString('ascii', 0, 4), 'wOF2', path)
+test('Landing provides complete content and real lesson links in all five explanation languages', async t => {
+  const { load, render, createElement } = await learningRenderer(t)
+  const { default: Landing } = await load('Landing')
+  const { LanguageProvider } = await load('Language')
+  const previous = globalThis.window
+  const saved = new Map([['artico.preferences.v1', '{"reduceMotion":true}']])
+  globalThis.window = { localStorage: { getItem: key => saved.get(key) ?? null } }
+  t.after(() => {
+    if (previous === undefined) delete globalThis.window
+    else globalThis.window = previous
+  })
+  const languages = ['en','ja','zh','ko','ne']
+  const encode = text => text.replaceAll('&','&amp;').replaceAll("'",'&#x27;').replaceAll('"','&quot;')
+  for (const id of languages) {
+    const copy = landingPageCopy[id]
+    saved.set(LANGUAGE_KEY, id)
+    const html = render(LanguageProvider, null, createElement(Landing))
+    assert.ok(html.includes('class="aw-landing" lang="' + id + '"'))
+    assert.ok(html.includes('data-motion="reduced"'))
+    assert.equal(copy.principles.length, 3)
+    assert.equal(copy.stages.length, 3)
+    for (const key of Object.keys(landingPageCopy.en)) {
+      assert.ok(copy[key], id + ' is missing ' + key)
+      if (['pageTitle','unavailable','listen','stop','feedbackShared','feedbackCopied','feedbackCopyFailed'].includes(key)) continue
+      for (const text of [copy[key]].flat(2)) {
+        assert.ok(html.includes(encode(text)), id + ' missing visible copy for ' + key)
+      }
+    }
+    for (const lang of languages) {
+      assert.ok(html.includes('lang="' + lang + '" aria-pressed="' + (lang === id) + '"'))
+    }
+    for (const href of ['#/home','#/courses?foundation','#/courses?social','#/courses?application',
+      '#/lesson/01/study','#/foundation/orientation/study','#/foundation/how-it-works/study']) {
+      assert.ok(html.includes('href="' + href + '"'), href)
+    }
+    assert.equal((html.match(/href="#\/home"/g) ?? []).length, 3)
+    assert.match(html, /<dialog aria-labelledby="al-feedback-title"/)
+    assert.match(html, /aria-controls="al-languages"/)
+    assert.equal((html.match(/class="al-voice"/g) ?? []).length, 2)
+    assert.ok(html.includes(encode(copy.listen) + ' · Hey, how&#x27;s it going?'))
+    assert.ok(html.includes(encode(copy.listen) + ' · Good, thanks!'))
   }
-  assert.match(landing, /id="al-why-title">\{language ===/)
-  assert.match(landing, /className="al-why-question-mark">\?<\/span>/)
-  assert.match(css, /\.al-why-question-mark\s*\{/)
-  const source = landingPageCopy.en.whyParagraphs.flatMap(paragraph => paragraph.runs)
-  for (const phrase of ['real learning needs effort', 'flow', 'perfect middle', 'trained like a skill',
-    'sound, rhythm, movement', 'train expression', 'communication', 'universal interface',
-    'people feel it']) assert.ok(source.some(run => typeof run === 'string' ? run.includes(phrase) : run.mark.includes(phrase)), phrase)
-  assert.equal(source.filter(run => typeof run !== 'string').length, 9)
-  assert.match(landing, /<mark key=\{runIndex\}>\{run\.mark\}<\/mark>/)
 })
 
-test('landing drops the study/practice mockup and introduction footnote and has a working header', () => {
+test('The landing sample uses verified lesson audio, both booklets and motion preferences', () => {
   const landing = readFileSync(new URL('./Landing.jsx', import.meta.url), 'utf8')
   const css = readFileSync(new URL('./landing.css', import.meta.url), 'utf8')
-  const language = readFileSync(new URL('./Language.jsx', import.meta.url), 'utf8')
-  assert.match(landing, /className="al-site-header"/)
-  assert.match(landing, /className="al-header-logo artico-wordmark"/)
-  assert.match(landing, /href="#\/landing"/)
-  assert.match(landing, /className="al-language-picker"/)
-  assert.match(landing, /className="al-language-trigger"/)
-  assert.match(landing, /aria-expanded=\{languageOpen\}/)
-  assert.match(landing, /aria-controls="al-language-options"/)
-  assert.match(landing, /🇯🇵/)
-  assert.match(landing, /🇺🇸/)
-  assert.match(landing, /onClick=\{\(\) => chooseLanguage\('ja'\)\}/)
-  assert.match(landing, /onClick=\{\(\) => chooseLanguage\('en'\)\}/)
-  assert.match(landing, /document\.addEventListener\('pointerdown', closeOnOutside\)/)
-  assert.match(landing, /event\.key === 'Escape'/)
-  assert.match(language, /window\.localStorage\.setItem\(LANGUAGE_KEY, value\)/)
-  assert.match(landing, /className="al-header-start" href="#\/home">\{copy\.start\}/)
-  assert.match(css, /\.al-site-header\s*\{/)
-  assert.match(css, /\.al-language-popover button\[aria-pressed="true"\]/)
-  assert.doesNotMatch(landing, /className="al-method"|TWO MODES\. ONE CONTINUOUS LESSON\.|al-previews|className="al-conversation"|al-choices/)
-  assert.doesNotMatch(landing, /New here\? Begin with Orientation\.|Or choose the stage that fits you\.|al-journey-footnote/)
-  assert.doesNotMatch(landing, /Login|Sign Up|Sign in/)
-  assert.match(landing, /\{copy\.journeyLink\}<\/a>/)
-})
-
-test('landing journey maps active stages to real routes and identifies the aspirational destination', () => {
-  const landing = readFileSync(new URL('./Landing.jsx', import.meta.url), 'utf8')
-  const css = readFileSync(new URL('./landing.css', import.meta.url), 'utf8')
-  // Learning-stage descriptions are informational, never routing links.
-  assert.match(landing, /copy\.stages\.map\(\(stage, index\)/)
-  assert.equal(landingPageCopy.en.stages.length, 4)
-  assert.equal(landingPageCopy.ja.stages.length, 4)
-  assert.doesNotMatch(landing, /<a href="#\/(?:courses|application)"[^>]*className="al-journey-card"/)
-  assert.doesNotMatch(landing, /href="#\/courses\?foundation" className="al-journey-card"/)
-  assert.equal(landingPageCopy.en.journeyTitle, 'The Artico learning journey')
-  assert.match(landing, /\{copy\.journeyTitle\}/)
-  assert.match(landingPageCopy.en.stages[0].title, /Foundations \/ Raw mechanics/)
-  assert.match(landingPageCopy.en.stages[1].title, /Social Fluency/)
-  assert.match(landingPageCopy.en.stages[3].title, /Well-Versed Communicator/)
-  assert.equal(landingPageCopy.en.stages[3].note, undefined)
-  assert.equal(landingPageCopy.ja.stages[3].note, undefined)
-  assert.doesNotMatch(landing, /al-journey-vision/)
-  assert.match(landing, /className="al-journey-illustration"/)
-  assert.match(landing, /className="al-route-scene"/)
-  assert.match(landing, /className="al-route-lines al-route-lines-desktop"/)
-  assert.match(landing, /className="al-route-lines al-route-lines-mobile"/)
-  assert.match(landing, /copy.illustrationLabels\[index\]/)
-  for (let i = 0; i < 4; i++) assert.ok(landingPageCopy.ja.illustrationLabels[i].length > 0)
-  for (const name of ['raw-mechanics', 'social-fluency', 'application', 'apex-communicator']) {
-    const png = readFileSync(new URL('../../public/assets/landing/artico-' + name + '.png', import.meta.url))
-    assert.ok(png.length > 10000, name)
-    assert.equal(png.subarray(1, 4).toString(), 'PNG', name)
-    assert.ok(png.includes(Buffer.from('tRNS')), name + ' must preserve transparency')
+  const audioRoot = new URL('../../public/audio/artico-course/v1/', import.meta.url)
+  const { clips } = JSON.parse(readFileSync(new URL('index/lesson-001.json', audioRoot)))
+  for (const id of ['l1-st-1', 'l1-st-6']) {
+    const [line, path] = clips[id]
+    assert.ok(landing.includes(line))
+    assert.ok(landing.includes(path.slice('clips/'.length)))
+    assert.ok(readFileSync(new URL(path, audioRoot)).length > 1000)
   }
-  assert.match(css, /\.al-route-stop img[^]*?background: transparent/)
-  assert.match(css, /\.al-route-stop-4/)
-  assert.match(css, /\.al-journey-illustration svg\.al-route-lines/)
-  assert.match(css, /\.al-journey-cards/)
-  assert.match(css, /\.al-journey-card/)
-  assert.match(css, /@media \(max-width: 740px\)/)
-  assert.equal(landingPageCopy.en.closing, 'your English journey starts now...')
-  assert.match(landing, /\{copy\.closing\}/)
-  assert.match(landing, /className="al-final-cta-button">\{copy\.start\}/)
-  assert.match(css, /\.al-final-cta-button[^]*?background: #285bcc/)
-  assert.equal(landingPageCopy.en.footerTagline, 'english but better...')
-  assert.match(landing, /\{copy\.footerTagline\}/)
-  assert.match(landing, /© \{new Date\(\)\.getFullYear\(\)\} Artico/)
-  assert.doesNotMatch(landing, /Android|iOS|Terms of service|Artico, Inc\./)
-  assert.doesNotMatch(landing, /English for everyday life\./)
-  assert.doesNotMatch(landing, /al-footer-lang-wrap|al-footer-language/)
-})
-
-test('landing uses one-time motion with reduced-motion support and aligned route geometry', () => {
-  const css = readFileSync(new URL('./landing.css', import.meta.url), 'utf8')
-  assert.match(css, /@keyframes al-title-reveal/)
-  assert.match(css, /al-splash-title > span:nth-child\(2\)/)
-  assert.match(css, /@media \(prefers-reduced-motion: reduce\)/)
-  assert.match(css, /\.al-journey-card, \.al-journey-card:nth-child\(n\)/)
-  assert.match(css, /cursor: default/)
-  assert.match(css, /\.al-journey-illustration svg[^{]*\{[^}]*overflow: hidden/s)
-})
-
-test('English and Japanese landing copy translates every visible area with matching highlight structure', () => {
-  const landing = readFileSync(new URL('./Landing.jsx', import.meta.url), 'utf8')
-  const css = readFileSync(new URL('./landing.css', import.meta.url), 'utf8')
-  const needed = [
-    'pageTitle', 'skip', 'open', 'backToLanding', 'navigation', 'whyLink',
-    'journeyLink', 'selectLanguage', 'languageTrigger', 'start', 'heroTitle',
-    'heroDescription', 'whyEyebrow', 'whyTitle', 'journeyTitle', 'journeyAria',
-    'closing', 'footerTagline', 'footerNavigation', 'footerAbout',
-    'footerResources', 'footerSupport', 'footerHowTo', 'footerFeedback',
-    'feedbackTitle', 'feedbackClose', 'feedbackNote', 'feedbackPrompt',
-    'feedbackPlaceholder', 'feedbackShare', 'feedbackShared',
-    'feedbackCopied', 'feedbackCopyFailed',
-  ]
-  for (const key of needed) {
-    assert.ok(landingPageCopy.en[key], 'Missing English ' + key)
-    assert.ok(landingPageCopy.ja[key], 'Missing Japanese ' + key)
+  for (const lang of ['ja','en']) {
+    const book = readFileSync(new URL('../../public/booklets/why-we-built-artico-' + lang + '.pdf', import.meta.url))
+    assert.equal(book.subarray(0, 4).toString(), '%PDF')
   }
-  for (const locale of ['en', 'ja']) {
-    const page = landingPageCopy[locale]
-    assert.equal(page.heroTitle.length, 2)
-    assert.equal(page.whyParagraphs.length, 4)
-    assert.equal(page.illustrationLabels.length, 4)
-    assert.equal(page.stages.length, 4)
-    assert.ok(page.stages.every(stage => stage.title && stage.tagline && stage.description))
-    assert.ok(page.whyParagraphs.every(paragraph => paragraph.runs.length >= 3))
-    assert.equal(page.whyParagraphs.flatMap(paragraph => paragraph.runs).filter(run => typeof run !== 'string').length, 9)
-  }
-  assert.notEqual(landingPageCopy.en.heroTitle[0], landingPageCopy.ja.heroTitle[0])
-  assert.notEqual(landingPageCopy.en.whyTitle, landingPageCopy.ja.whyTitle)
-  assert.notEqual(landingPageCopy.en.closing, landingPageCopy.ja.closing)
-  assert.notEqual(landingPageCopy.en.start, landingPageCopy.ja.start)
-  for (const token of [
-    'copy.heroTitle[0]', 'copy.heroTitle[1]', 'copy.heroDescription',
-    'copy.whyParagraphs.map', 'copy.stages.map', 'copy.illustrationLabels[index]',
-    'copy.whyLink', 'copy.journeyLink', 'copy.closing', 'copy.footerTagline',
-    'copy.footerHowTo', 'copy.footerFeedback', 'copy.pageTitle',
-  ]) assert.ok(landing.includes(token), token)
-  assert.match(landing, /lang=\{language\}/)
-  assert.match(css, /\.aw-landing\[data-language="ja"\]/)
-  assert.match(css, /Noto Sans JP/)
-})
-
-test('language changes preserve the hero layout and the footer points to working destinations', () => {
-  const landing = readFileSync(new URL('./Landing.jsx', import.meta.url), 'utf8')
-  const css = readFileSync(new URL('./landing.css', import.meta.url), 'utf8')
-  assert.match(landing, /<h1 className="al-splash-title"/)
-  assert.match(landing, /<p className="al-splash-description"/)
-  assert.doesNotMatch(landing, /<h1 key=\{language\}|<p key=\{language\}/)
-  assert.match(css, /\.al-splash-title\s*\{\s*display: grid;/)
-  assert.match(css, /\.al-splash-title > span,\s*\.aw-landing\[data-language="ja"\] \.al-splash-title > span/)
-  assert.match(css, /\.al-splash-title > span[^{]*\{[^}]*display: block;/s)
-  assert.match(landing, /className="al-footer-logo artico-wordmark" href="#\/landing"/)
-  assert.match(landing, /onClick=\{\(\) => window\.scrollTo\(\{ top: 0, behavior: 'smooth' \}\)\}/)
-  assert.match(landing, /className="al-footer-directory"/)
-  assert.doesNotMatch(landing, /copy\.footerExplore|copy\.footerSocial|copy\.footerApplication|copy\.footerGithub|copy\.footerIssue/)
-  assert.match(landing, /href="#\/foundation\/how-it-works\/study">\{copy\.footerHowTo\}/)
-  assert.equal(parseRoute('#/foundation/how-it-works/study').id, 'how-it-works')
-  assert.match(landing, /setFeedbackOpen\(true\)/)
-  assert.match(landing, /role="dialog" aria-modal="true"/)
+  assert.match(css, /@media \(prefers-reduced-motion: no-preference\)/)
+  assert.match(css, /\[data-motion=system\][^{]*\{\s*animation:/)
+  assert.match(css, /\[data-motion=reduced\][^{]*\{\s*transition: none/)
+  assert.match(landing, /prefers-reduced-motion: reduce/)
   assert.match(landing, /navigator\.share/)
   assert.match(landing, /navigator\.clipboard\.writeText/)
-  for (const language of ['en', 'ja']) {
-    const copy = landingPageCopy[language]
-    assert.ok(copy.footerHowTo && copy.footerFeedback && copy.feedbackNote)
-    assert.match(copy.feedbackNote, language === 'ja' ? /直接送信はできません/ : /does not collect messages directly/)
-  }
 })
 
 test('the learning path crosses stage boundaries without skipping a foundation or trapping the last lesson', () => {
@@ -529,38 +407,125 @@ test('Academic and Ideas remain in Application; Humor is moved to Social Fluency
   assert.equal(sanitizeLearning({...emptyLearning,responses:{'application-humor-0':'My previous answer'}}).responses['application-humor-0'],'My previous answer')
 })
 
-test('Learn uses blue for selection and focus and Profile picks the top toggle support language', () => {
+async function learningRenderer(t) {
+  const { createServer } = await import('vite')
+  const { createElement } = await import('react')
+  const { renderToStaticMarkup } = await import('react-dom/server')
+  const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
+  t.after(() => vite.close())
+  return {
+    load: name => vite.ssrLoadModule('/src/web/' + name + '.jsx'),
+    render: (Component, props, child) => renderToStaticMarkup(createElement(Component, props, child)),
+    createElement,
+  }
+}
+
+test('Preferences reflect all five languages and the top toggle remembers the support language', async t => {
+  const { load, render, createElement } = await learningRenderer(t)
+  const { LanguageProvider, LanguageSelector } = await load('Language')
+  const previous = globalThis.window
+  const saved = new Map()
+  globalThis.window = { localStorage: { getItem: key => saved.get(key) ?? null } }
+  t.after(() => {
+    if (previous === undefined) delete globalThis.window
+    else globalThis.window = previous
+  })
+  const selector = profile => render(LanguageProvider, null, createElement(LanguageSelector, { profile }))
+  for (const active of ['en', 'ja', 'ne', 'zh', 'ko']) {
+    const support = active === 'en' ? 'ne' : active
+    saved.set(LANGUAGE_KEY, active)
+    saved.set(SUPPORT_LANGUAGE_KEY, support)
+    const choices = [...selector(true).matchAll(/<label lang="(\w+)"><input type="radio" name="language"([^>]*)>/g)]
+    assert.deepEqual(choices.map(([, lang]) => lang).sort(), ['en', 'ja', 'ko', 'ne', 'zh'])
+    assert.deepEqual(choices.filter(([, , attrs]) => attrs.includes('checked')).map(([, lang]) => lang), [active])
+    const toggle = selector(false)
+    assert.match(toggle, /role="group" aria-label="[^"]+"/)
+    const buttons = [...toggle.matchAll(/<button\b[^>]*lang="(\w+)"[^>]*aria-pressed="(\w+)"/g)]
+    assert.deepEqual(buttons.map(([, lang, pressed]) => [lang, pressed]), [
+      ['en', String(active === 'en')], [support, String(active !== 'en')],
+    ])
+  }
+})
+
+test('Profile keeps the learner’s shortcuts separate and handles malformed or unavailable storage', async t => {
+  const { load, render, createElement } = await learningRenderer(t)
+  const { default: ProfileDialog, usePreferences } = await load('ProfileDialog')
+  const previous = globalThis.window
+  t.after(() => {
+    if (previous === undefined) delete globalThis.window
+    else globalThis.window = previous
+  })
+  let settings
+  function Account() {
+    settings = usePreferences()
+    return createElement(ProfileDialog, { preferences: settings, storageAvailable: true, savedCount: 7 })
+  }
+  const stored = { theme: 'sage', reduceMotion: true, name: '  Test Learner  ' }
+  globalThis.window = { localStorage: { getItem: () => JSON.stringify(stored) } }
+  const account = render(Account)
+  assert.match(account, /<h2>Test Learner<\/h2>/)
+  assert.equal(settings.initials, 'TL')
+  assert.equal(settings.theme, 'sage')
+  assert.equal(settings.reduceMotion, true)
+  assert.match(account, /href="#\/progress"/)
+  assert.match(account, /href="#\/saved"/)
+  assert.match(account, /<small>7<\/small>/)
+  assert.match(account, /Preferences/)
+  assert.doesNotMatch(account, /type="radio"/)
+  for (const getItem of [
+    () => '{',
+    () => '{"theme":"constructor","name":[],"reduceMotion":"false"}',
+    () => { throw new Error('Storage is disabled') },
+  ]) {
+    globalThis.window = { localStorage: { getItem } }
+    assert.match(render(Account), /<h2>Guest<\/h2>/)
+    assert.equal(settings.theme, 'paper')
+    assert.equal(settings.reduceMotion, false)
+  }
+})
+
+test('Language choices update the active language and retain a visible keyboard focus', () => {
   const language = readFileSync(new URL('./Language.jsx', import.meta.url), 'utf8')
   const selectorStyle = readFileSync(new URL('./language.css', import.meta.url), 'utf8')
-  const shell = readFileSync(new URL('./english-shell.css', import.meta.url), 'utf8')
-  const path = readFileSync(new URL('./library-readable.css', import.meta.url), 'utf8')
-  const home = readFileSync(new URL('./home.css', import.meta.url), 'utf8')
-  const application = readFileSync(new URL('./application.css', import.meta.url), 'utf8')
-  const writing = readFileSync(new URL('./writing/writing.css', import.meta.url), 'utf8')
-  const vocab = readFileSync(new URL('./vocabulary.css', import.meta.url), 'utf8')
-  assert.match(language, /className="aw-language-toggle"/)
-  assert.match(language, /role="group"/)
-  assert.match(language, /aria-label=\{t\('Explanation language'\)\}/)
   assert.match(language, /setLanguage\('en'\)/)
   assert.match(language, /setLanguage\(supportOption\.id\)/)
   assert.match(language, /setSupportLanguage\(item\.id\)/)
-  assert.match(language, /supportLanguages\.map/)
-  assert.doesNotMatch(language, /<select/)
-  assert.match(shell, /--brand: #285bcc/)
   assert.match(selectorStyle, /\.aw-language-option\[aria-pressed="true"\]/)
-  assert.match(selectorStyle, /\.aw-language-thumb\s*\{[^}]*background:#315fca/s)
-  assert.match(selectorStyle, /\.aw-language-toggle\[data-active-side="support"\] \.aw-language-thumb\s*\{\s*transform:translateX\(100%\)/)
-  assert.match(selectorStyle, /\.aw-language-option\[aria-pressed="true"\]\s*\{\s*color:#fff/)
+  assert.match(selectorStyle, /\.aw-language-toggle\[data-active-side="support"\] \.aw-language-thumb\s*\{\s*transform:\s*translateX\(100%\)/)
   assert.match(selectorStyle, /\.aw-language-option:focus-visible/)
+})
+
+test('Home, Learn and English Tests share theme colors, rounded choices and keyboard focus', () => {
+  const shell = readFileSync(new URL('./english-shell.css', import.meta.url), 'utf8')
+  const path = readFileSync(new URL('./library-readable.css', import.meta.url), 'utf8')
+  const home = readFileSync(new URL('./home.css', import.meta.url), 'utf8')
+  const exams = readFileSync(new URL('./exam-directory.css', import.meta.url), 'utf8')
+  assert.match(shell, /--path-radius:\s*\d+px/)
+  assert.match(shell, /\.aw-language-thumb\s*\{[^}]*background:\s*var\(--brand\)/)
+  assert.match(shell, /\[data-motion=reduced\][^{]*\{[^}]*transition-duration:\s*0s/)
   assert.match(path, /\.rl-vertical-stage-button\[aria-current="page"\]/)
   assert.match(path, /\.rl-unit-bar/)
-  assert.match(path, /\.rl-vertical-lesson\.is-current[^\n]*\{ color:#285bcc; background:#eef3ff;/)
-  assert.match(path, /\.rl-picker:focus-within/)
-  assert.match(home, /\.ah-option:focus-visible \{ outline:3px solid #8bb0ef/)
+  const current = path.match(/\.rl-vertical-lesson\.is-current\s*\{([^}]+)\}/)?.[1]
+  assert.match(current, /color:\s*var\(--brand\)/)
+  assert.match(current, /background:\s*var\(--surface-strong\)/)
+  assert.match(path, /\.rl-unit-trigger:focus-visible/)
+  assert.match(home, /\.ah-option:focus-visible\s*\{[^}]*outline:[^;]*var\(--brand\)/)
+  assert.match(exams, /\.exam-option[^{]*:focus-visible/)
+  for (const css of [home, exams]) {
+    assert.match(css, /border-radius:[^;]*var\(--path-radius\)/)
+    assert.match(css, /grid-template-columns:\s*repeat\(2,\s*minmax\(0,\s*1fr\)\)/)
+    assert.match(css, /@media\s*\(max-width:[^)]+\)[\s\S]*?grid-template-columns:\s*1fr;/)
+  }
+})
+
+test('Application tasks, writing prompts and vocabulary retain their selected states', () => {
+  const application = readFileSync(new URL('./application.css', import.meta.url), 'utf8')
+  const writing = readFileSync(new URL('./writing/writing.css', import.meta.url), 'utf8')
+  const vocab = readFileSync(new URL('./vocabulary.css', import.meta.url), 'utf8')
   assert.match(application, /\.ap-exercise-tabs button\.is-selected/)
   assert.match(writing, /\.wr2-prompt-item\.is-selected/)
   assert.match(vocab, /background: #285bcc/)
-  for (const source of [path,home,application,writing,vocab]) {
+  for (const source of [application,writing,vocab]) {
     assert.doesNotMatch(source, /#(?:355d46|426d50|588157|83a78d|9cbc9f|aac8ad|dce5dc|edf4eb)\b/i)
   }
 })
@@ -574,9 +539,8 @@ test('Home keeps the main heading and cards without redundant introductory copy'
   assert.match(home, /className="ah-options"/)
 })
 
-test('Home cards are compact grayscale and Foundations displays as Level Zero', () => {
+test('Home and Learn use the Level Zero name and keep the foundation routes', () => {
   const home = readFileSync(new URL('./Home.jsx', import.meta.url), 'utf8')
-  const css = readFileSync(new URL('./home.css', import.meta.url), 'utf8')
   const progress = readFileSync(new URL('./Progress.jsx', import.meta.url), 'utf8')
   const locale = readFileSync(new URL('./locales/ja.js', import.meta.url), 'utf8')
   assert.match(home, /label:'Level Zero'/)
@@ -591,59 +555,49 @@ test('Home cards are compact grayscale and Foundations displays as Level Zero', 
   assert.equal(parseRoute('#/courses?foundation').page, 'courses')
   assert.match(locale, /"Level Zero": "レベルゼロ"/)
   // Progress no longer lists every opened Foundation or chapter.
-  assert.match(progress, /CONTINUE LEARNING/)
-  assert.match(progress, /My Space/)
-  assert.match(progress, /Self-assessment/)
+  assert.match(progress, /<PlanEditor/)
+  assert.match(progress, /<Reflection/)
+  assert.match(progress, /<Recall/)
+  assert.match(progress, /<Week/)
   assert.doesNotMatch(progress, /Chapters you have opened/)
-  assert.match(css, /grid-template-columns:70px minmax\(0,1fr\) auto/)
-  assert.match(css, /min-height:96px; box-sizing:border-box/)
-  assert.match(css, /width:64px; height:64px/)
-  assert.match(css, /border:1px solid #e0e0e0/)
-  assert.match(css, /color:#242424/)
-  assert.match(css, /background:#f5f5f5/)
-  assert.match(home, /<a className=\{'ah-option ah-option--' \+ point.id\} key=\{point.id\} href=\{point.href\}/)
-  assert.doesNotMatch(home, /className="ah-action"/)
-  assert.match(css, /\.ah-option:focus-visible/)
 })
 
-test('Level Zero shows a compact illustrated ABC mark without altering letter lesson icons', () => {
-  const icon = readFileSync(new URL('./CurriculumIcon.jsx', import.meta.url), 'utf8')
-  const home = readFileSync(new URL('./Home.jsx', import.meta.url), 'utf8')
-  const homeCSS = readFileSync(new URL('./home.css', import.meta.url), 'utf8')
-  const treeCSS = readFileSync(new URL('./library-readable.css', import.meta.url), 'utf8')
-  assert.match(home, /id:'foundation',[\s\S]*?icon:'levelZero'/)
-  assert.match(icon, /foundation: 'levelZero'/)
-  assert.match(icon, /letters: 'abc'/)
-  assert.match(icon, /name === 'levelZero'/)
-  assert.match(icon, /viewBox="0 0 90 58"/)
-  assert.match(icon, /fill="#f34955"/)
-  assert.match(icon, /fill="#42b9e3"/)
-  assert.match(icon, /fill="#ffcb30"/)
-  assert.match(icon, /fillRule="evenodd"/)
-  assert.match(icon, /aria-hidden="true"/)
-  assert.match(homeCSS, /\.ah-option--foundation \.curriculum-icon--level-zero/)
-  assert.match(treeCSS, /\.rl-vertical-stage-button > \.curriculum-icon--level-zero/)
-  assert.equal(getLearningStage('/foundation/letters/study')?.title, 'Level Zero')
-})
+test('Home and Learn reuse the same path art, with distinct illustrations for each course and exam', async t => {
+  const { load, render } = await learningRenderer(t)
+  const { default: Home } = await load('Home')
+  const { Courses } = await load('Library')
+  const { default: Exams } = await load('EnglishTestsDirectory')
+  const home = render(Home)
+  const learn = render(Courses, { route: parseRoute('#/courses?application'), learning: emptyLearning })
+  const exams = render(Exams)
 
-test('Social Fluency uses illustrated people and Home actions stay close', () => {
-  const icon = readFileSync(new URL('./CurriculumIcon.jsx', import.meta.url), 'utf8')
-  const home = readFileSync(new URL('./Home.jsx', import.meta.url), 'utf8')
-  const homeCSS = readFileSync(new URL('./home.css', import.meta.url), 'utf8')
-  const treeCSS = readFileSync(new URL('./library-readable.css', import.meta.url), 'utf8')
-  assert.match(icon, /social: 'socialDuo'/)
-  assert.match(icon, /name === 'socialDuo'/)
-  assert.match(icon, /viewBox="0 0 92 62"/)
-  assert.match(icon, /fill="#399fda"/)
-  assert.match(icon, /fill="#f2bd43"/)
-  assert.match(icon, /stroke="#ed735d"/)
-  assert.match(icon, /aria-hidden="true"/)
-  assert.match(home, /id:'social',[\s\S]*?icon:'socialDuo'/)
-  assert.match(homeCSS, /\.ah-page \{ width:min\(100%,830px\)/)
-  assert.match(homeCSS, /\.ah-option--social \.curriculum-icon--social-duo/)
-  assert.match(treeCSS, /\.rl-vertical-stage-button > \.curriculum-icon--social-duo/)
-  assert.match(homeCSS, /\.ah-option:focus-visible/)
-  assert.match(home, /href:'#\/courses\?social'/)
+  // Compare the artwork inside each usable link. Ignore the small arrow glyph.
+  function illustration(markup, href) {
+    const matches = [...markup.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)]
+      .filter(([, url]) => url === href)
+    assert.equal(matches.length, 1, href)
+    const body = matches[0][2]
+    assert.ok(body.replace(/<[^>]+>/g, '').trim(), href + ' needs a text label')
+    const svg = body.match(/<svg\b[^>]*focusable="false"[^>]*>[\s\S]*?<\/svg>/)?.[0]
+    assert.ok(svg, href + ' needs a decorative illustration')
+    assert.match(svg, /aria-hidden="true"/)
+    assert.match(svg, /<path\b/)
+    return svg
+  }
+
+  const paths = ['#/courses?foundation', '#/courses?social', '#/courses?application']
+  for (const href of paths) assert.equal(illustration(home, href), illustration(learn, href), href)
+  const artwork = [
+    ...['#/foundation/orientation/study', ...paths].map(href => illustration(home, href)),
+    ...applicationTracks.map(track => illustration(learn, '#/application/' + track.id)),
+    illustration(exams, '#/application/tests/ielts/home/study'),
+    illustration(exams, '#/application/tests/toeic/home'),
+  ]
+  assert.equal(new Set(artwork).size, artwork.length)
+  assert.match(home, /<h2 lang="ja">レベルゼロ<\/h2>/)
+  assert.match(home, /<h2 lang="ja">日常会話<\/h2>/)
+  assert.match(exams, /<h2 lang="en">IELTS<\/h2>/)
+  assert.match(exams, /<h2 lang="en">TOEIC Listening &amp; Reading<\/h2>/)
 })
 
 test('Learn shows every chapter in the current unit with one selector and no topic level', async () => {
@@ -667,8 +621,10 @@ test('Learn shows every chapter in the current unit with one selector and no top
         assert.equal(html.match(/aria-current="location"/g)?.length, 1)
         assert.match(html, /type="search"/)
         assert.match(html, /href="#\/courses\?application"/)
-        assert.doesNotMatch(html, /aria-expanded|rl-tree-node|rl-topic-/)
-        assert.equal(html.match(/<select\b/g)?.length, 1)
+        assert.doesNotMatch(html, /rl-tree-node|rl-topic-/)
+        assert.equal(html.match(/aria-haspopup="listbox"/g)?.length, 1)
+        assert.match(html, /aria-expanded="false"/)
+        assert.match(html, /href="#\/other-half"/)
       }
       all.push(...lessons.map(lesson => lesson.lessonNumber))
     }

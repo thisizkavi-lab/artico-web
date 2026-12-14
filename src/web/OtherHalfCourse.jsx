@@ -33,7 +33,7 @@ export default function OtherHalfCourse({ route }) {
   if (chapter) {
     const num = Number(chapter)
     if (num >= 1 && num <= 13) {
-      return <OhChapterBookView chapterNum={num} />
+      return <OhChapterBookView key={num + (route.mode || 'study')} chapterNum={num} mode={route.mode || 'study'} />
     }
   }
 

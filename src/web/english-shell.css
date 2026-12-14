@@ -2,8 +2,8 @@
 .aw-landing {
   --paper: #fbfaf7;
   --surface: #ffffff;
-  --ink: #263b3b;
-  --muted: #657273;
+  --ink: #212d3d;
+  --muted: #586474;
   --line: #e2e6e5;
   --brand: #285bcc;
   --surface-strong: #eaf0fc;
@@ -111,68 +111,102 @@
   .is-english-pilot .aw-mobile-nav a.is-active { background: var(--surface-strong); }
 }
 
-/* Guest profile: account status, existing language control and optional partner link. */
-.is-english-pilot .aw-profile-account {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+/* Shared navigation, course selectors and account settings. */
+.aw-app.is-english-pilot {
+  --path-pad: clamp(24px, 3.5vw, 50px);
+  --path-radius: 22px;
+  --path-gap: clamp(15px, 1.6vw, 22px);
+  --path-width: 1056px;
+  --path-ease: .22s cubic-bezier(.2,.72,.3,1);
+  --path-hairline: #e3e5e8;
+  --path-track: #eeefee;
+  --path-shadow: 0 2px 3px #24324c03, 0 4px 15px #24324c04;
+  --path-link: #244fae;
+  --path-blue: #eaf0fc;
+  --path-peach: #fcece1;
+  --path-mint: #e4f3ec;
+  --path-yellow: #fff3d6;
+  color: var(--ink);
 }
-.is-english-pilot .aw-profile-avatar {
-  width: 44px;
-  height: 44px;
-  flex: 0 0 44px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: #edf2f1;
+.aw-app.is-english-pilot[data-theme="mist"] {
+  --paper: #f1f5fb;
+  --line: #d7e1ef;
+  --path-track: #e0e7f1;
+  --path-blue: #dfe9ff;
+  --path-hairline: #dce4ef;
+  --surface-strong: #dfe8fb;
 }
-.is-english-pilot .aw-profile-account strong {
-  display: block;
-  font-size: 15px;
-  font-weight: 650;
+.aw-app.is-english-pilot[data-theme="sage"] {
+  --paper: #f0f6f1;
+  --line: #d7e4d9;
+  --ink: #233b36;
+  --muted: #4e655c;
+  --path-hairline: #dce7df;
+  --path-track: #e1ebe4;
+  --path-mint: #d7eee3;
+  --brand: #1b705e;
+  --path-link: #126151;
+  --surface-strong: #d6ece3;
 }
-.is-english-pilot .aw-profile-account p,
-.is-english-pilot .aw-profile-connect-section p {
-  font-size: 12px;
-  line-height: 1.7;
-  color: var(--muted);
-  margin: 3px 0 0;
+.is-english-pilot .aw-topbar .aw-language-thumb { background: var(--brand); }
+.is-english-pilot .aw-topbar .aw-language-toggle { background: var(--path-track); border-color: transparent; }
+.is-english-pilot .aw-topbar .aw-language-option:not([aria-pressed="true"]) { color: var(--muted); }
+.is-english-pilot .aw-topbar .aw-icon-button { color: var(--ink); border-radius: 50%; }
+.is-english-pilot :is(.aw-destinations a, .aw-topbar .aw-icon-button) {
+  transition: background-color var(--path-ease), color var(--path-ease);
 }
-.is-english-pilot .aw-profile-divider {
-  border: 0;
-  border-top: 1px solid var(--line);
-  margin: 22px 0;
+.is-english-pilot .aw-destinations a { border-radius: 14px; font-weight: 580; }
+.is-english-pilot .aw-destinations a:not(.is-active):hover,
+.is-english-pilot .aw-topbar .aw-icon-button:hover { background: var(--path-track); filter: none; }
+.is-english-pilot .aw-destinations .aw-icon { width: 21px; height: 21px; }
+.is-english-pilot .aw-breadcrumbs { color: var(--muted); }
+.is-english-pilot .aw-breadcrumbs [aria-current] { color: var(--ink); }
+.aw-app .path-heading h1 {
+  font: 790 clamp(31px, 3vw, 40px)/1.19 'Hanken Grotesk', sans-serif;
+  letter-spacing: -.039em;
+  text-wrap: balance;
+  color: var(--ink);
 }
-.is-english-pilot .aw-profile-simple .aw-language-profile { margin: 0; }
-.is-english-pilot .aw-profile-simple .aw-language-profile small {
-  font-size: 12px;
-  line-height: 1.7;
+.aw-app .path-heading h1:is(:lang(ne),:lang(ja),:lang(ko),:lang(zh)) {
+  font-family: inherit;
+  font-size: clamp(26px, 2.55vw, 34px);
+  letter-spacing: 0;
+  font-weight: 700;
+  line-height: 1.4;
 }
-.is-english-pilot .aw-profile-connect-section h3 {
-  font-size: 14px;
-  font-weight: 650;
-  margin: 0;
+.aw-app[data-support-lang=ne] :is(.path-heading,.ah-page,.rl-vertical-page,.ac-tests,.ap-settings) {
+  font-family: 'Hanken Grotesk', Mukta, 'Noto Sans Devanagari', sans-serif;
 }
-.is-english-pilot .aw-profile-connect-section p { margin-top: 9px; }
-.is-english-pilot .aw-profile-connect-link {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  margin-top: 13px;
-  padding: 13px 14px;
-  border: 1px solid #d9e3f0;
-  border-radius: 10px;
-  background: #fff;
-  color: var(--brand);
-  font-size: 14px;
-  font-weight: 650;
-  text-decoration: none;
+.aw-app :is(.ah-card-arrow, .exam-arrow) {
+  display: grid; place-items: center;
+  width: 38px; height: 38px;
+  border-radius: 50%; background: #ffffffc9; color: var(--ink);
+  transition: transform var(--path-ease), background-color var(--path-ease), color var(--path-ease);
 }
-.is-english-pilot .aw-profile-connect-link:hover { background: #f4f7fd; }
-.is-english-pilot .aw-profile-simple + .aw-button-outline {
-  margin-top: 24px;
-  background: #fff;
-  color: var(--brand);
-  border: 1px solid #d9e3f0;
+.aw-app :is(.ah-option, .exam-option):is(:hover,:focus-visible) :is(.ah-card-arrow,.exam-arrow) {
+  color: #fff; background: var(--brand); transform: translateX(2px);
+}
+.aw-app[data-motion=reduced] *, .aw-app[data-motion=reduced] *::before,
+.aw-app[data-motion=reduced] *::after {
+  transition-duration: 0s !important;
+  animation-duration: .01ms !important;
+  animation-iteration-count: 1 !important;
+  scroll-behavior: auto !important;
+}
+@media(max-width:600px) {
+  .aw-app.is-english-pilot { --path-pad: 18px; --path-radius: 18px; --path-gap: 12px; }
+  .aw-app .path-heading h1 { font-size: clamp(26px, 6.9vw, 32px); }
+  .aw-app .path-heading h1:is(:lang(ne),:lang(ja),:lang(ko),:lang(zh)) { font-size: 24px; }
+  .aw-app :is(.ah-card-arrow, .exam-arrow) { width: 31px; height: 31px; }
+  .aw-app :is(.ah-card-arrow, .exam-arrow) svg { width: 18px; }
+}
+.aw-app[data-motion=reduced] :is(.ah-option,.exam-option):hover,
+.aw-app[data-motion=reduced] :is(.ah-option,.exam-option):hover :is(.ah-card-arrow,.exam-arrow,svg) {
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .aw-app :is(.ah-option,.exam-option):hover,
+  .aw-app :is(.ah-option,.exam-option):hover :is(.ah-card-arrow,.exam-arrow,svg) {
+    transform: none; transition: none;
+  }
 }

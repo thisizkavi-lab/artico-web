@@ -1,0 +1,174 @@
+/* Connect the independent course readers to Artico's palette. Keep the
+   typography of each reading text, manuscript, slide and résumé intact. */
+.aw-app .jc2-page {
+  --j-ink: var(--ink);
+  --j-heading: var(--ink);
+  --j-muted: var(--muted);
+  --j-canvas: var(--paper);
+  --j-border: var(--path-hairline);
+  --j-accent: var(--brand);
+  --j-accent-hover: var(--path-link);
+  --j-accent-soft: var(--surface-strong);
+  --j-radius: var(--path-radius);
+  --j-radius-md: calc(var(--path-radius) - 5px);
+  --j-radius-sm: 11px;
+  --course-tint: var(--path-peach);
+}
+.aw-app .pr2-page {
+  --p-ink: var(--ink);
+  --p-heading: var(--ink);
+  --p-muted: var(--muted);
+  --p-border: var(--path-hairline);
+  --p-accent: var(--brand);
+  --p-brand: var(--brand);
+  --p-brand-hover: var(--path-link);
+  --p-brand-soft: var(--surface-strong);
+  --p-accent-soft: var(--surface-strong);
+  --p-radius: var(--path-radius);
+  --p-radius-sm: 12px;
+  --course-tint: var(--path-blue);
+}
+.aw-app .aw2-page {
+  --aw2-cream: var(--paper);
+  --aw2-border: var(--path-hairline);
+  --aw2-ink: var(--ink);
+  --aw2-muted: var(--muted);
+  --aw2-accent: var(--brand);
+  --aw2-accent-deep: var(--path-link);
+  --aw2-accent-soft: var(--surface-strong);
+  --aw2-radius: var(--path-radius);
+  --aw2-radius-sm: 12px;
+  --course-tint: var(--path-mint);
+}
+.aw-app .id2-page {
+  --id2-ground: var(--paper);
+  --id2-ink: var(--ink);
+  --id2-muted: var(--muted);
+  --id2-line: var(--path-hairline);
+  --id2-accent: var(--brand);
+  --id2-accent-solid: var(--brand);
+  --id2-accent-solid-hover: var(--path-link);
+  --id2-accent-hover: var(--path-link);
+  --id2-accent-soft: var(--surface-strong);
+  --id2-radius: var(--path-radius);
+  --id2-radius-sm: 12px;
+  --course-tint: var(--path-yellow);
+}
+.aw-app :is(.wr2-page,.wr2-studio) {
+  --wr2-paper: var(--paper);
+  --wr2-ink: var(--ink);
+  --wr2-heading: var(--ink);
+  --wr2-muted: var(--muted);
+  --wr2-border: var(--path-hairline);
+  --wr2-indigo: var(--brand);
+  --wr2-indigo-deep: var(--path-link);
+  --wr2-indigo-soft: var(--surface-strong);
+  --wr2-radius: var(--path-radius);
+  --wr2-radius-sm: 12px;
+  --course-tint: var(--path-peach);
+}
+.aw-app :is(.rd2-home,.rd2-shell) {
+  --rd2-ink: var(--ink);
+  --rd2-muted: var(--muted);
+  --rd2-brand: var(--brand);
+  --rd2-brand-hover: var(--path-link);
+  --rd2-brand-soft: var(--surface-strong);
+  --rd2-line: var(--path-hairline);
+  --course-tint: var(--path-mint);
+}
+@media screen {
+  .aw-app :is(.jc2-page,.pr2-page,.aw2-page,.id2-page,.wr2-page,.rd2-shell):not(.ac-home) {
+    padding-inline: var(--path-pad);
+    padding-top: clamp(18px,3vh,34px);
+  }
+
+  /* Every introduction uses its parent course's colour, including the
+     two writing curricula that live one level below the writing home. */
+  .aw-app :is(.jc2-view-head,.pr2-page-head,.pr2-lesson-head,.aw2-hero,
+      .id2-lesson-header,.wr2-lesson-header,.rd2-stage-header) {
+    padding: clamp(17px,2.45vw,28px);
+    border: 0;
+    border-radius: var(--path-radius);
+    background: var(--course-tint);
+    color: var(--ink);
+    overflow-wrap: anywhere;
+  }
+  .aw-app :is(.jc2-view-head,.pr2-page-head,.pr2-lesson-head,.aw2-hero,
+      .id2-lesson-header,.wr2-lesson-header,.rd2-stage-header) h1 {
+    color: var(--ink);
+    font-size: clamp(24px,2.5vw,34px);
+    font-weight: 750;
+    line-height: 1.23;
+    text-wrap: balance;
+  }
+  .aw-app :is(.jc2-view-head,.pr2-page-head,.pr2-lesson-head,.aw2-hero,
+      .id2-lesson-header,.wr2-lesson-header,.rd2-stage-header) h1:lang(ja) {
+    font-size: clamp(21px,2.1vw,30px);
+    letter-spacing: 0; line-height: 1.42;
+  }
+  .aw-app :is(.jc2-view-head,.pr2-page-head,.pr2-lesson-head,.aw2-hero,
+      .wr2-lesson-header,.rd2-stage-header) > p:last-child {
+    color: var(--muted); font-size: 15px; line-height: 1.55;
+    margin-bottom: 0; max-width: 75ch;
+  }
+  .aw-app :is(.pr2-page-head,.pr2-lesson-head) > .pr2-kicker,
+  .aw-app .jc2-view-head .jc2-eyebrow,
+  .aw-app .wr2-lesson-header .wr2-kicker {
+    color: var(--path-link); font-size: 13px;
+    text-transform: none; letter-spacing: normal; font-weight: 680; margin-bottom: 8px;
+  }
+
+  /* Mode selectors in study, practice and the tools share the same
+     interaction and focus states. Controls wrap for long Japanese labels. */
+  .aw-app :is(.jc2-segmented,.pr2-segmented,.aw2-segmented,.id2-mode-switch,.wr2-segmented),
+  .aw-app :is(.pr2-subnav,.id2-subnav,.rd2-shelf-nav,.jc2-tab-bar) {
+    display: flex; align-items: stretch; flex-wrap: wrap; gap: 4px;
+    width: fit-content; max-width: 100%; min-width: 0;
+    padding: 4px; border-radius: 16px; border: none; background: var(--path-track);
+  }
+  .aw-app .id2-subnav { margin-bottom: 0; }
+  .aw-app :is(.pr2-subnav,.rd2-shelf-nav) { margin-bottom: 20px; }
+  .aw-app :is(.jc2-segmented,.pr2-segmented,.aw2-segmented,.id2-mode-switch,.wr2-segmented,
+      .pr2-subnav,.id2-subnav,.rd2-shelf-nav,.jc2-tab-bar) > :is(a,button) {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 38px; padding: 7px 14px; margin: 0; border: none;
+    font-size: 14px; font-weight: 650; line-height: 1.38;
+    background: transparent; border-radius: 12px; color: var(--muted);
+    text-align: center; white-space: normal; max-width: 100%; overflow-wrap: anywhere;
+    transition: background-color var(--path-ease), color var(--path-ease), box-shadow var(--path-ease);
+  }
+  .aw-app :is(.jc2-segmented,.pr2-segmented,.aw2-segmented,.id2-mode-switch,.wr2-segmented,
+      .pr2-subnav,.id2-subnav,.rd2-shelf-nav,.jc2-tab-bar) > :is(a,button):is(.is-active,[aria-current=page]) {
+    background: var(--surface); color: var(--brand); box-shadow: 0 1px 4px #1d2e4017;
+  }
+  .aw-app :is(.pr2-subnav,.id2-subnav,.rd2-shelf-nav,.jc2-tab-bar) > :is(a,button) {
+    flex: 1 1 auto;
+  }
+  .aw-app :is(.jc2-segmented,.pr2-segmented,.aw2-segmented,.id2-mode-switch,.wr2-segmented,
+      .pr2-subnav,.id2-subnav,.rd2-shelf-nav,.jc2-tab-bar) > :is(a,button):hover:not(.is-active,:disabled) {
+    background: #ffffff8c; color: var(--path-link); filter: none;
+  }
+  .aw-app :is(.aw2-hero,.id2-lesson-header) :is(.aw2-segmented,.id2-mode-switch) {
+    background: #ffffff84;
+  }
+  .aw-app :is(.jc2-stage-block,.rd2-world-card,.rd2-book-card,
+      .jc2-studio-toolbar,.wr2-studio-bar,.aw2-workshop-bar,.id2-lab-studiobar) {
+    border-radius: var(--path-radius);
+  }
+  .aw-app .pr2-lesson-jumper > summary { border-radius: 14px; }
+  .aw-app .rd2-adv-list {
+    padding: 5px; background: var(--surface); border-radius: var(--path-radius);
+    border: 1px solid var(--path-hairline); box-shadow: var(--path-shadow);
+  }
+  .aw-app .rd2-adv-row { padding-inline: 15px; border-radius: calc(var(--path-radius) - 5px); }
+  .aw-app .rd2-adv-row:last-child { border-bottom: none; }
+  .aw-app .rd2-adv-row:hover { background: var(--paper); }
+}
+@media screen and (max-width: 760px) {
+  .aw-app :is(.jc2-segmented,.pr2-segmented,.aw2-segmented,.id2-mode-switch,.wr2-segmented,
+      .pr2-subnav,.id2-subnav,.rd2-shelf-nav,.jc2-tab-bar) > :is(a,button) {
+    min-height: 40px; padding-inline: 10px; font-size: 13px;
+  }
+  .aw-app :is(.jc2-view-head,.pr2-page-head,.pr2-lesson-head,.aw2-hero,
+      .id2-lesson-header,.wr2-lesson-header,.rd2-stage-header) h1 { font-size: 22px; }
+}

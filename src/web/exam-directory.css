@@ -1,0 +1,74 @@
+.is-english-pilot .ac-tests {
+  max-width: var(--path-width);
+  margin: auto;
+  padding: clamp(31px, 6.2vh, 76px) var(--path-pad) 42px;
+}
+.ac-tests .path-heading p {
+  margin-top: 10px;
+  font-size: clamp(16px,1.47vw,19px);
+  line-height: 1.5;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.exam-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: var(--path-gap);
+  margin-top: clamp(24px,4.2vh,40px);
+}
+.exam-option {
+  display: flex;
+  flex-direction: column;
+  padding: 9px;
+  border-radius: calc(var(--path-radius) + 5px);
+  background: var(--surface);
+  border: 1px solid var(--path-hairline);
+  box-shadow: var(--path-shadow);
+  text-decoration: none;
+  transition: box-shadow var(--path-ease), transform var(--path-ease), border-color var(--path-ease);
+}
+.exam-art {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.87;
+  border-radius: calc(var(--path-radius) - 3px);
+  background: var(--path-blue);
+}
+.exam-toeic .exam-art { background: var(--path-yellow); }
+.exam-art svg { width: 78%; transition: transform .32s ease; }
+.exam-caption { position: relative; padding: 20px 18px 18px; flex: 1; }
+.exam-caption h2 {
+  padding-right: 40px;
+  font: 765 clamp(20px,1.9vw,26px)/1.27 'Hanken Grotesk',sans-serif;
+  color: var(--ink);
+  letter-spacing: -.028em;
+  text-wrap: balance;
+}
+.exam-caption p {
+  font-size: clamp(15px,1.23vw,17px);
+  line-height: 1.5;
+  margin-top: 11px;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.exam-option .exam-arrow {
+  position: absolute; right: 11px; top: 16px;
+  background: var(--surface-strong);
+  color: var(--path-link);
+}
+.aw-app .exam-option:is(:hover,:focus-visible) {
+  filter: none;
+  border-color: color-mix(in srgb, var(--brand) 35%, white);
+  box-shadow: 0 8px 24px #182b4710;
+  transform: translateY(-2px);
+}
+.exam-option:hover .exam-art svg { transform: translateY(-3px) scale(1.02); }
+@media(max-width:700px) {
+  .is-english-pilot .ac-tests { padding-top: 24px; }
+  .exam-options { grid-template-columns: 1fr; margin-top: 20px; }
+  .exam-art { aspect-ratio: auto; height: clamp(123px,18vh,160px); }
+  .exam-art svg { width: auto; height: 88%; max-width: 80%; }
+  .exam-caption { padding: 14px 12px 10px; }
+  .exam-caption p { margin-top: 7px; font-size: 14px; }
+  .exam-option .exam-arrow { top: 11px; right: 8px; }
+}

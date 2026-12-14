@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { LessonData, PracticePhraseItem, SupportLang } from '../types/course';
 import { stopSpeech } from '../lib/speech';
+import { recordRecall } from '../../planner/schedule';
 import { useLearnerStore } from '../lib/store';
 import { PhrasePickerGrid } from './practice/PhrasePickerGrid';
 import { PracticeFocusSession } from './practice/PracticeFocusSession';
@@ -263,7 +264,10 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
           nextLesson={lesson.nextLesson}
           phraseRatings={phraseRatings}
           isPhraseSaved={isPhraseSaved}
-          onRatePhrase={setPhraseRating}
+          onRatePhrase={(id, rating) => {
+            setPhraseRating(id, rating);
+            recordRecall(id, rating);
+          }}
           onToggleSave={handleToggleSave}
           onExitToPicker={() => {
             stopSpeech();

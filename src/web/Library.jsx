@@ -2,7 +2,9 @@ import { useLanguage } from './Language'
 import { isArticoIOS } from './iosCourseHost'
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import { Button, Heading, Icon } from './components'
-import CurriculumIcon, { foundationIcon, stageIcon } from './CurriculumIcon'
+import PathArtwork from './PathArtwork'
+import TrackArtwork from './TrackArtwork'
+import CurriculumIcon, { foundationIcon } from './CurriculumIcon'
 import { introductionAliases } from '../course/introductions'
 import { getLearningStage, learningStages } from './pathway'
 import { foundationSteps, savedItems } from './content'
@@ -34,15 +36,15 @@ const OTHER_HALF_LABEL = {
   ko: '영어의 또 다른 절반',
 }
 
-const OPTIONAL_BADGE = {
-  en: 'Optional',
-  ja: '任意',
-  ne: 'ऐच्छिक',
-  zh: '选读',
-  ko: '선택',
+const GUIDE_HINT = {
+  en: 'Hear how tone, slang and context change what someone means.',
+  ja: '声の調子やスラング、場面から、言葉の裏にある意味を読み取ろう。',
+  zh: '从语气、俚语和语境中听懂话外之意。',
+  ko: '말투와 속어, 상황에 따라 의미가 어떻게 달라지는지 알아보세요.',
+  ne: 'बोल्ने शैली, बोलीचालीका शब्द र सन्दर्भले अर्थ कसरी बदल्छन् बुझ्नुहोस्।',
 }
 
-function CourseLesson({ href, number, iconName, title, fullTitle, active = false, recommended = false, optionalBadge = '' }) {
+function CourseLesson({ href, number, iconName, title, fullTitle, active = false, recommended = false }) {
   const { language, t } = useLanguage()
   return (
     <a className={'rl-vertical-lesson' + (active ? ' is-current' : '')} href={href}
@@ -52,7 +54,6 @@ function CourseLesson({ href, number, iconName, title, fullTitle, active = false
       <span className="rl-vertical-lesson-title">
         {title}
         {recommended && <small className="rl-lesson-recommended">{language === 'ja' ? 'おすすめ' : t('Recommended')}</small>}
-        {optionalBadge && <small className="rl-lesson-optional">{optionalBadge}</small>}
       </span>
       <span className="rl-vertical-arrow" aria-hidden="true" />
     </a>
@@ -130,7 +131,8 @@ export function Courses({ learning, route, onBrowseSocial }) {
   const social = !application && selectedStage === 'social'
 
   const showVocabulary = !compact && (!query || vocabularyMatches)
-  const showOtherHalf = !isArticoIOS && !query
+  const showOtherHalf = !isArticoIOS && (!query || Object.values(OTHER_HALF_LABEL).some(text =>
+    text.toLowerCase().includes(query)) || (GUIDE_HINT[socialLang] ?? GUIDE_HINT.en).toLowerCase().includes(query))
   const searchBox = (
     <label className="rl-vertical-search">
       <CurriculumIcon name="search" size={18} />
@@ -154,20 +156,20 @@ export function Courses({ learning, route, onBrowseSocial }) {
   return (
     <div className={'aw-page aw-library-page rl-vertical-page' + (compact ? ' rl-compact-map' : '')}>
       <div className="rl-map-header">
-        <Heading eyebrow={t('YOUR LEARNING PATH')} title={t('Choose your next step.')} />
+        <header className="path-heading"><h1 lang={activeLanguage}>{t('Choose your next step.')}</h1></header>
         {social && !compact && searchBox}
       </div>
       <nav className="rl-course-switch" aria-label={t('YOUR LEARNING PATH')}>
         {learnStages.map(stage => (
           <a key={stage.id} className="rl-vertical-stage-button" href={'#' + stage.overview}
             aria-current={!application && stage.id === selectedStage ? 'page' : undefined}>
-            <CurriculumIcon name={stageIcon(stage.id)} size={24} />
+            <PathArtwork name={stage.id} />
             {t(stage.title)}
           </a>
         ))}
         <a className="rl-vertical-stage-button rl-application-entry" href="#/courses?application"
           aria-current={application ? 'page' : undefined}>
-          <CurriculumIcon name="globe" size={23} />
+          <PathArtwork name="application" />
           {t('Application')}
         </a>
       </nav>
@@ -207,7 +209,7 @@ export function Courses({ learning, route, onBrowseSocial }) {
                     {lessonRows(unit.subunits.flatMap(group => group.lessons))}
                   </section>
                 ))}
-                {!visibleUnits.length && !vocabularyMatches && (
+                {!visibleUnits.length && !vocabularyMatches && !showOtherHalf && (
                   <p className="rl-vertical-empty" role="status">{t('No chapters match. Try a shorter search.')}</p>
                 )}
               </div>
@@ -222,10 +224,16 @@ export function Courses({ learning, route, onBrowseSocial }) {
                 {showVocabulary && <CourseLesson href={`#/lesson/${VOCABULARY_CHAPTER_ID}/study`}
                   number={VOCABULARY_CHAPTER_ID} iconName="book"
                   title={language === 'ja' ? '語彙 · 78テーマ' : 'Vocabulary · 78 topics'} />}
-                {showOtherHalf && <CourseLesson href="#/other-half"
-                  number="+" iconName="lightbulb"
-                  title={OTHER_HALF_LABEL[socialLang] ?? OTHER_HALF_LABEL.en}
-                  optionalBadge={OPTIONAL_BADGE[socialLang] ?? OPTIONAL_BADGE.en} />}
+                {showOtherHalf && (
+                  <a className="rl-vertical-lesson rl-guide-link" href="#/other-half">
+                    <TrackArtwork name="ideas" />
+                    <span className="rl-vertical-lesson-title">
+                      <strong>{OTHER_HALF_LABEL[socialLang] ?? OTHER_HALF_LABEL.en}</strong>
+                      <span>{GUIDE_HINT[socialLang] ?? GUIDE_HINT.en}</span>
+                    </span>
+                    <span className="rl-vertical-arrow" aria-hidden="true" />
+                  </a>
+                )}
               </div>
             )}
           </div>

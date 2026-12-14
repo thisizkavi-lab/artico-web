@@ -1,4 +1,4 @@
-import { ApplicationCourseHeader, CourseLinks, CourseOutline } from './ApplicationCourseHeader'
+import { ApplicationCourseHeader, CourseLinks, CourseOutline, CoursePlan } from './ApplicationCourseHeader'
 import { useEffect, useRef } from 'react'
 import { useLanguage } from './Language'
 import {
@@ -175,9 +175,8 @@ export default function PresentationCourse({ route, learning, update }) {
                 : `${completedCount} of ${PRESENTATION_LESSONS.length} lessons complete`),
             ].filter(Boolean).join(' · ')}
           />
-          <div className="ac-course-plan">
+          <CoursePlan>
             <CourseOutline
-              jump={{ id: "presentation-tools", label: isJa ? '発表の準備' : 'Presentation tools' }}
               title={isJa ? 'カリキュラム' : 'Course outline'}
               detail={isJa
                 ? `全${PRESENTATION_MODULES.length}モジュール・${PRESENTATION_LESSONS.length}レッスン`
@@ -215,7 +214,7 @@ export default function PresentationCourse({ route, learning, update }) {
               { href: ROOT + '/guide', title: isJa ? '動画と参考文献' : 'Video and source library',
                 description: isJa ? '発表例の動画と、その手法を支える研究を探します。' : 'Watch examples of delivery and explore the research behind them.' },
             ]} />
-          </div>
+          </CoursePlan>
           <details className="ac-options">
             <summary>{isJa ? '発表の学習目標' : 'My presentation goal'}</summary>
             <div className="pr2-field" style={{ marginBottom: 0 }}>

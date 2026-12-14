@@ -2,11 +2,8 @@ import { useLanguage } from './Language'
 import { useEffect, useRef, useState } from 'react'
 
 const icons = {
-  home: 'e1438.svg',
-  book: 'fe196.svg',
   audio: '2fd37.svg',
   cloud: '7d61f.svg',
-  user: '18916.svg',
   check: '62d9a.svg',
   next: '21b6f.svg',
   play: '716d1.svg',
@@ -15,10 +12,14 @@ const icons = {
 }
 export const asset = (file) => `${import.meta.env.BASE_URL}assets/figma/${file}`
 export function Icon({ name, className = '' }) {
-  if (name === 'user' || name === 'progress') return (
+  if (['user','progress','home','book'].includes(name)) return (
     <svg className={`aw-icon ${className}`} width="24" height="24" viewBox="0 0 24 24"
       fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      {name === 'user' ? <>
+      {name === 'home' ? (
+        <path d="m3 10 8-7a1.6 1.6 0 0 1 2 0l8 7v9.5a1.5 1.5 0 0 1-1.5 1.5H15v-8H9v8H4.5A1.5 1.5 0 0 1 3 19.5Z" />
+      ) : name === 'book' ? (
+        <path d="M12 6c-3-2.5-7-2.4-10-1v14c3-1.4 7-1.5 10 1 3-2.5 7-2.4 10-1V5c-3-1.4-7-1.5-10 1Zm0 0v14" />
+      ) : name === 'user' ? <>
         <circle cx="12" cy="12" r="9" />
         <circle cx="12" cy="9" r="2.7" />
         <path d="M6.8 19.2v-1.1a5.2 5.2 0 0 1 10.4 0v1.1" />

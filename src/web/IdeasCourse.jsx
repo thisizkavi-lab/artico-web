@@ -1,4 +1,4 @@
-import { ApplicationCourseHeader, CourseLinks, CourseOutline } from './ApplicationCourseHeader'
+import { ApplicationCourseHeader, CourseLinks, CourseOutline, CoursePlan } from './ApplicationCourseHeader'
 import { useMemo } from 'react'
 import { useLanguage } from './Language'
 import {
@@ -148,9 +148,8 @@ function IdeasHub({ defaultMode, store, ja }) {
         </section>
       )}
 
-      <div className="ac-course-plan">
+      <CoursePlan>
         <CourseOutline
-          jump={{ id: "ideas-tools", label: tx('Studios and references', '思考の練習と参考資料') }}
           title={tx('Course outline', 'カリキュラム')}
           detail={tx(
             `${IDEAS_PARTS.length} parts · ${IDEAS_LESSONS.length} lessons`,
@@ -178,6 +177,10 @@ function IdeasHub({ defaultMode, store, ja }) {
                   .filter(Boolean)
                   .join(' · '),
                 href: '#' + ideasPath(lesson.id, defaultMode),
+                secondary: {
+                  href: '#' + ideasPath(lesson.id, defaultMode === 'practice' ? 'study' : 'practice'),
+                  label: defaultMode === 'practice' ? tx('Study', '学習') : tx('Practice', '実践'),
+                },
               })),
           }))}
         />
@@ -218,7 +221,7 @@ function IdeasHub({ defaultMode, store, ja }) {
             },
           ]}
         />
-      </div>
+      </CoursePlan>
 
       <p
         className={`id2-save-status${store.status === 'unavailable' ? ' is-warning' : ''}`}

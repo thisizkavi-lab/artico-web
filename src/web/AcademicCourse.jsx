@@ -1,4 +1,4 @@
-import { ApplicationCourseHeader, CourseLinks, CourseOutline } from './ApplicationCourseHeader'
+import { ApplicationCourseHeader, CourseLinks, CourseOutline, CoursePlan } from './ApplicationCourseHeader'
 import { useEffect, useId } from 'react'
 import { scrollCourseTop } from './CourseNavigation'
 import { useLanguage } from './Language'
@@ -141,9 +141,8 @@ function CourseOverviewHub({ learning, update, invalidLessonRequested }) {
         </div>
       )}
 
-      <div className="ac-course-plan">
+      <CoursePlan>
         <CourseOutline
-          jump={{ id: "academic-tools", label: isJa ? '研究執筆のツール' : 'Writing and research tools' }}
           title={isJa ? 'カリキュラム' : 'Course outline'}
           detail={isJa
             ? `全${ACADEMIC_PARTS.length}部・${ACADEMIC_LESSONS.length}レッスン`
@@ -181,7 +180,7 @@ function CourseOverviewHub({ learning, update, invalidLessonRequested }) {
           { href: '#/application/academic/sources', title: isJa ? '論文と参考資料' : 'Papers and references',
             description: isJa ? '公開論文や大学講義、執筆・出版ガイドラインを参照します。' : 'Browse open papers, university lectures, and publishing guidelines.' },
         ]} />
-      </div>
+      </CoursePlan>
       <details className="ac-options">
         <summary>{isJa ? '執筆目標と進捗' : 'My writing goal and progress'}</summary>
         <div className="ac-goal">

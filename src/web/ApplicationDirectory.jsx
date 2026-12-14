@@ -1,6 +1,7 @@
 import { useLanguage } from './Language'
 import { applicationTracks } from './applicationTracks'
-import { CourseArtwork } from './ApplicationCourseHeader'
+import TrackArtwork from './TrackArtwork'
+import './application-course.css'
 
 const groups = [
   { id: 'work', title: 'Work & study' },
@@ -26,7 +27,7 @@ export default function ApplicationDirectory({ locked = false, embedded = false 
               {applicationTracks.filter(track => track.group === group.id).map(track => (
                 <li key={track.id}>
                   <Row className={embedded ? 'rl-vertical-lesson' : 'ac-directory-course'} href={locked ? undefined : '#/application/' + track.id}>
-                    <CourseArtwork trackId={track.id} />
+                    <TrackArtwork name={track.id} />
                     <span className={embedded ? 'rl-vertical-lesson-title' : 'ac-directory-copy'}>
                       <strong>{language === 'ja' ? track.ja : t(track.en)}</strong>
                       <span>{language === 'ja' ? track.jaSummary : t(track.enSummary)}</span>

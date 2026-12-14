@@ -1,4 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { useLanguage } from '../Language'
+import { UI_STRINGS } from '../social-fluency/lib/i18n'
+import Glyph from '../Glyph'
+import { guideLabel, guideSteps, topicGroups, topicHint, topics } from './guide'
 import { CONVERSATION_PRINCIPLES } from '../ConversationPrinciples'
 import { speak, stopSpeech } from '../social-fluency/lib/speech'
 import {
@@ -31,7 +35,6 @@ import {
   CHAPTER_BOOK_META,
   MOVE_CONNECTED_AWARENESS,
   MOVE_MINI_CHATS,
-  OH_SIDEBAR_NAV,
   OPENING_MOMENTS_DATA,
   ORIGINAL_REF_LIST,
   ORIGINAL_REF_SECTIONS,
@@ -49,7 +52,7 @@ import {
 const STORAGE_KEY = 'artico.other-half.prefs.v2'
 
 function readPrefs() {
-  if (typeof window === 'undefined' || !window.localStorage) {
+  if (typeof window === 'undefined') {
     return { visited: [], wordsOpen: false, openDetails: {} }
   }
   try {
@@ -57,6 +60,8 @@ function readPrefs() {
     if (!raw) return { visited: [], wordsOpen: false, openDetails: {} }
     const parsed = JSON.parse(raw)
     return {
+      last: parsed?.last,
+      mode: parsed?.mode,
       visited: Array.isArray(parsed?.visited) ? parsed.visited : [],
       wordsOpen: Boolean(parsed?.wordsOpen),
       openDetails: parsed?.openDetails && typeof parsed.openDetails === 'object' ? parsed.openDetails : {},
@@ -67,7 +72,7 @@ function readPrefs() {
 }
 
 function writePrefs(updater) {
-  if (typeof window === 'undefined' || !window.localStorage) return
+  if (typeof window === 'undefined') return
   try {
     const next = updater(readPrefs())
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(next))
@@ -125,7 +130,13 @@ function useOhSpeech() {
     step(0)
   }
 
-  return { speakingKey, playOne, playSequence }
+  const stop = () => {
+    queueAbortRef.current += 1
+    stopSpeech()
+    setSpeakingKey(null)
+  }
+
+  return { speakingKey, playOne, playSequence, stop }
 }
 
 function SpeakerGlyph({ active = false }) {
@@ -148,110 +159,73 @@ function SpeakerGlyph({ active = false }) {
   )
 }
 
-function OhShell({ activeId, currentLabel, children }) {
-  const [mobileOpen, setMobileOpen] = useState(false)
-  const [visited, setVisited] = useState(() => readPrefs().visited)
+function useGuide() {
+  const { activeLanguage } = useLanguage()
+  const lang = activeLanguage || 'en'
+  return { lang, label: key => guideLabel(lang, key), ui: UI_STRINGS[lang] || UI_STRINGS.en }
+}
+
+const chId = ch => 'ch-' + String(ch).padStart(2, '0')
+
+function OhShell({ activeId, children, mode }) {
+  const { lang, label, ui } = useGuide()
+  const index = guideSteps.findIndex(step => step.id === activeId)
+  const current = guideSteps[index]
+  const previous = guideSteps[index - 1]
+  const next = guideSteps[index + 1]
 
   useEffect(() => {
-    if (!activeId) return
-    writePrefs((prev) => {
-      if (prev.visited.includes(activeId)) return prev
-      const next = { ...prev, visited: [...prev.visited, activeId] }
-      setVisited(next.visited)
-      return next
-    })
-  }, [activeId])
-
-  useEffect(() => {
-    setMobileOpen(false)
-  }, [activeId])
-
-  useEffect(() => {
-    if (!mobileOpen) return undefined
-    const onKey = (e) => {
-      if (e.key === 'Escape') setMobileOpen(false)
-    }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [mobileOpen])
-
-  const renderLinks = (onSelect) => (
-    <ul className="ohb-rail-list">
-      {OH_SIDEBAR_NAV.map((item) => {
-        const isActive = activeId === item.id
-        const isVisited = !isActive && visited.includes(item.id)
-        return (
-          <li key={item.id}>
-            <a
-              href={item.href}
-              className={`ohb-rail-link${isActive ? ' is-active' : ''}`}
-              aria-current={isActive ? 'page' : undefined}
-              onClick={onSelect}
-            >
-              <span className="ohb-rail-marker" aria-hidden="true">
-                {item.kind === 'intro' ? item.marker : item.num}
-              </span>
-              <span className="ohb-rail-label">{item.title}</span>
-              {isVisited && <span className="ohb-rail-dot" aria-hidden="true" />}
-            </a>
-          </li>
-        )
-      })}
-    </ul>
-  )
+    if (!current) return
+    writePrefs(prev => ({
+      ...prev,
+      visited: prev.visited.includes(activeId) ? prev.visited : [...prev.visited, activeId],
+      last: activeId,
+      mode: mode || 'study',
+    }))
+  }, [current, activeId, mode])
 
   return (
-    <div className="ohb-workspace">
-      <aside className="ohb-rail" aria-label="The other half of English topics">
-        <a className="ohb-rail-title" href="#/other-half">
-          The other half of English
-        </a>
-        <nav className="ohb-rail-nav" aria-label="Course sections">
-          {renderLinks()}
-        </nav>
-        <div className="ohb-rail-foot">
-          <span>General American English</span>
-          <a
-            className={`ohb-rail-archive${activeId === 'reference' ? ' is-active' : ''}`}
-            href="#/other-half?view=reference"
-          >
-            Full source notes
+    <div className="ohb-workspace" lang={lang}>
+      {activeId !== 'start' && (
+        <nav className="ohb-reader-nav" aria-label={label('title')}>
+          <a className="ohb-back" href="#/other-half?view=worlds">
+            <Glyph name="back" size={18} /> {label('all')}
           </a>
-        </div>
-      </aside>
-
-      <div className="ohb-canvas">
-        <div className="ohb-mobile-bar">
-          <button
-            type="button"
-            className="ohb-mobile-toggle"
-            aria-expanded={mobileOpen}
-            onClick={() => setMobileOpen((v) => !v)}
-          >
-            <span className="ohb-mobile-toggle-title">
-              <strong>The other half of English</strong>
-              {currentLabel ? <span>{currentLabel}</span> : null}
-            </span>
-            <span className="ohb-mobile-toggle-action">
-              {mobileOpen ? 'Close ▴' : 'Topics ▾'}
-            </span>
-          </button>
-          {mobileOpen && (
-            <nav className="ohb-mobile-drawer" aria-label="Topic menu">
-              {renderLinks(() => setMobileOpen(false))}
-              <div className="ohb-mobile-drawer-foot">
-                <span>General American English</span>
-                <a href="#/other-half?view=reference" onClick={() => setMobileOpen(false)}>
-                  Full source notes
-                </a>
-              </div>
-            </nav>
+          {mode && (
+            <div className="ohb-modes">
+              <a href={current.href} aria-current={mode === 'study' ? 'page' : undefined}>
+                <Glyph name="book" size={17} />{ui.study}
+              </a>
+              <a href={current.href + '/practice'} aria-current={mode === 'practice' ? 'page' : undefined}>
+                <Glyph name="headphones" size={17} />{ui.practice}
+              </a>
+            </div>
           )}
-        </div>
-
-        <div className="ohb-canvas-inner">{children}</div>
-      </div>
+          {current && (
+            <div className="ohb-siblings">
+              {[previous, next].map((step, idx) => step && (
+                <a key={step.id} href={step.href} title={step.title}
+                  aria-label={step.num === 3 ? step.title + ' · 18+' : step.title}>
+                  <Glyph name={idx === 0 ? 'back' : 'arrow'} size={18} />
+                </a>
+              ))}
+            </div>
+          )}
+        </nav>
+      )}
+      {children}
     </div>
+  )
+}
+
+function NextStep({ activeId }) {
+  const { label } = useGuide()
+  const idx = guideSteps.findIndex(step => step.id === activeId)
+  const step = guideSteps[idx + 1]
+  return (
+    <a className="ohb-next-link" href={step?.href || '#/other-half?view=worlds'}>
+      {step ? step.title : label('all')}{step?.num === 3 && ' · 18+'} <Glyph name="arrow" size={19} />
+    </a>
   )
 }
 
@@ -263,7 +237,7 @@ function ChatThread({
   keyPrefix = 'chat',
 }) {
   return (
-    <div className={`ohb-chat-box${compact ? ' is-compact' : ''}`}>
+    <div lang="en" className={`ohb-chat-box${compact ? ' is-compact' : ''}`}>
       {turns.map((turn, idx) => {
         const lineKey = `${keyPrefix}-${idx}`
         const isSpeaking = speakingKey === lineKey || speakingKey === `${keyPrefix}-seq:${idx}`
@@ -474,282 +448,239 @@ function MoreExpressionsBlock({ phrases, speech, prefix }) {
    PAGE 01: Start Here & Choose What to Learn
    ========================================================================== */
 export function OhStartHereView({ focusIntro = false }) {
-  const [aboutOpen, setAboutOpen] = useState(Boolean(focusIntro))
+  const { label, lang } = useGuide()
+  const prefs = readPrefs()
+  const resume = guideSteps.find(step => step.id === prefs.last)
+  const [reply, setReply] = useState(null)
   const speech = useOhSpeech()
-  const lessonItems = OH_SIDEBAR_NAV.filter((item) => item.kind === 'lesson')
-
-  useEffect(() => {
-    if (focusIntro) setAboutOpen(true)
-  }, [focusIntro])
+  const opening = 'Is it just me, or is it freezing in here?'
+  const replies = ['I’m cold too.', 'Want me to close the window?']
 
   return (
-    <OhShell activeId="start" currentLabel="Start here">
-      <section className="ohb-start-hero" aria-labelledby="ohb-start-h1">
-        <div className="ohb-start-hero-copy">
-          <span className="ohb-kicker">REAL-WORLD ENGLISH</span>
-          <h1 id="ohb-start-h1">
-            The other half
-            <br />
-            of English<span className="ohb-dot">.</span>
-          </h1>
-          <p className="ohb-start-sub">
-            Understand the words. Read the room.
-            <br />
-            Find your own voice.
-          </p>
-          <a className="ohb-primary-btn" href="#/other-half?view=unspoken">
-            Start learning <span aria-hidden="true">→</span>
-          </a>
-        </div>
+    <OhShell activeId="start">
+      <header className="path-heading">
+        <h1>{label('title')}</h1>
+        <p>{label('lead')}</p>
+      </header>
 
-        <div className="ohb-start-hero-art">
-          <div className="ohb-scene-frame">
-            <OhSceneArt scene="start" />
+      <section className="ohb-demo" aria-labelledby="ohb-sample">
+        <div className="ohb-demo-art">
+          <OhSceneArt scene="start" />
+        </div>
+        <div className="ohb-demo-text">
+          <p>{label('window')}</p>
+          <button type="button" className="ohb-demo-line" lang="en"
+            aria-pressed={speech.speakingKey === 'demo'}
+            onClick={() => speech.playOne('demo', opening)}>
+            “{opening}” <SpeakerGlyph active={speech.speakingKey === 'demo'} />
+          </button>
+          <h2 id="ohb-sample">{label('question')}</h2>
+          <div className="ohb-replies">
+            {replies.map((line, i) => (
+              <button key={line} type="button" lang="en" aria-pressed={reply === i}
+                onClick={() => { setReply(i); speech.playOne('reply-' + i, line) }}>
+                {line}
+              </button>
+            ))}
           </div>
-          <div className="ohb-hero-bubbles">
-            <button
-              type="button"
-              className={`ohb-hero-bubble is-left${speech.speakingKey === 'hero-1' ? ' is-speaking' : ''}`}
-              onClick={() => speech.playOne('hero-1', 'Is it just me, or is it freezing in here?')}
-            >
-              <span>“Is it just me, or is it freezing in here?”</span>
-              <SpeakerGlyph active={speech.speakingKey === 'hero-1'} />
-            </button>
-            <button
-              type="button"
-              className={`ohb-hero-bubble is-right${speech.speakingKey === 'hero-2' ? ' is-speaking' : ''}`}
-              onClick={() => speech.playOne('hero-2', 'Want me to close the window?')}
-            >
-              <span>“Want me to close the window?”</span>
-              <SpeakerGlyph active={speech.speakingKey === 'hero-2'} />
-            </button>
-          </div>
+        </div>
+        <div role="status" className="ohb-response">
+          {reply !== null && label(reply === 0 ? 'literal' : 'reply')}
         </div>
       </section>
 
-      <hr className="ohb-rule" />
+      {resume && (
+        <a href={resume.href + (prefs.mode === 'practice' && resume.num ? '/practice' : '')} className="ohb-resume">
+          {label('continue')} <strong lang="en">{resume.title}</strong><Glyph name="arrow" size={18} />
+        </a>
+      )}
 
-      <section id="course-map" className="ohb-choose-sec" aria-labelledby="ohb-choose-h">
-        <h2 id="ohb-choose-h">Choose what to learn</h2>
-        <nav className="ohb-topic-grid" aria-label="Choose a topic">
-          {lessonItems.map((item) => (
-            <a key={item.id} className="ohb-topic-row" href={item.href}>
-              <span className="ohb-topic-num">{item.num}</span>
-              <span className="ohb-topic-copy">
-                <strong>{item.title}</strong>
-                <span>{item.subtitle}</span>
-              </span>
-              <span className="ohb-topic-chev" aria-hidden="true">›</span>
+      <section id="course-map" aria-labelledby="ohb-choose-h">
+        <h2 id="ohb-choose-h">{label('choose')}</h2>
+        <nav className="ohb-first-steps" aria-label={label('choose')}>
+          {guideSteps.slice(0, 2).map((step, i) => (
+            <a key={step.id} href={step.href}>
+              <span><Glyph name={i ? 'headphones' : 'book'} size={21} /></span>
+              <div><strong>{label(step.id)}</strong><small>{label(i ? 'moves' : 'moments')}</small></div>
+              <Glyph name="chevronRight" size={18} />
             </a>
           ))}
         </nav>
-
-        <p className="ohb-start-footnote">
-          Understand slang, humor, tone and culture without needing to imitate every expression.
-        </p>
-
-        <div id="deeper-reading" className="ohb-start-meta-links">
-          <button
-            type="button"
-            className="ohb-quiet-link-btn"
-            aria-expanded={aboutOpen}
-            onClick={() => setAboutOpen((v) => !v)}
-          >
-            About this guide {aboutOpen ? '−' : '+'}
-          </button>
-          <span aria-hidden="true">·</span>
-          <a className="ohb-quiet-link" href="#/other-half/introduction">
-            Introduction
-          </a>
-          <span aria-hidden="true">·</span>
-          <a className="ohb-quiet-link" href="#/lesson/146/study">
-            Lesson 146 · Vocabulary
-          </a>
-          <span aria-hidden="true">·</span>
-          <a className="ohb-quiet-link" href="#/other-half?view=reference">
-            Full source notes
-          </a>
-        </div>
-
-        {aboutOpen && (
-          <div className="ohb-about-panel">
-            <h3>Recognition, not imitation.</h3>
-            <p>
-              Grammar and vocabulary are only one half of English. The other half lives in timing, tone, subtext, culture, and real-world speech.
-            </p>
-            <p>
-              This guide explores General American English as people actually speak it. Its goal is recognition and confidence, never forcing you to copy slang, profanity, or regional quirks that do not fit your own voice.
-            </p>
-            <ol className="ohb-about-list">
-              <li><strong>Notice the cue:</strong> Spot the word, phrase, or vocal shift that caught your ear.</li>
-              <li><strong>Read the room:</strong> Check who is speaking, to whom, and how close they are.</li>
-              <li><strong>Decode the intent:</strong> See what the expression is doing beyond its dictionary words.</li>
-              <li><strong>Choose your voice:</strong> Adopt warm everyday phrases you like and leave high-risk slang for recognition only.</li>
-            </ol>
-          </div>
-        )}
+        {topicGroups.map(group => (
+          <section className="ohb-topic-section" key={group.name} aria-label={label(group.name)}>
+            <h3>{label(group.name)}</h3>
+            <div className="ohb-index">
+              {group.numbers.map(num => {
+                const item = topics.find(topic => topic.num === num)
+                return (
+                  <a key={item.id} href={item.href} className="ohb-topic-row">
+                    <span className="ohb-topic-num">{String(num).padStart(2, '0')}</span>
+                    <span className="ohb-topic-copy">
+                      <strong lang="en">{item.title}{num === 3 && ' · 18+'}</strong>
+                      <span>{topicHint(lang, item)}</span>
+                    </span>
+                    <Glyph name="chevronRight" size={18} />
+                  </a>
+                )
+              })}
+            </div>
+          </section>
+        ))}
       </section>
+
+      <section className="ohb-topic-section">
+        <h3>{label('reference')}</h3>
+        <div className="ohb-index">
+          <a className="ohb-topic-row" href="#/other-half?view=slang">{label('wordsBook')} <Glyph name="chevronRight" size={18} /></a>
+          <a className="ohb-topic-row" href="#/other-half?view=adult">{label('adultBook')} · 18+ <Glyph name="chevronRight" size={18} /></a>
+          <a className="ohb-topic-row" href="#/other-half?view=reference">{label('fullNotes')} <Glyph name="chevronRight" size={18} /></a>
+        </div>
+      </section>
+
+      <div id="deeper-reading" className="ohb-start-meta-links">
+        <a className="ohb-quiet-link" href="#/other-half/introduction">{label('about')}</a>
+        <a className="ohb-quiet-link" href="#/lesson/146/study">146 · {label('vocabulary')}</a>
+      </div>
+      {focusIntro && (
+        <section className="ohb-about-panel" lang="en">
+          <h3>Recognition, not imitation.</h3>
+          <p>These examples focus on American English. You can understand slang or a regional expression and still choose a different way to say it.</p>
+          <ol className="ohb-about-list">
+            <li>Listen for a word, a pause or a change in pitch.</li>
+            <li>Ask who is talking and what’s happening around them.</li>
+            <li>Think of two things they could mean. What would help you tell them apart?</li>
+            <li>Try a reply that feels natural to you. Ask if you’re unsure.</li>
+          </ol>
+        </section>
+      )}
     </OhShell>
   )
 }
 
-/* ==========================================================================
-   PAGE 02: What they say. What they mean.
-   ========================================================================== */
 export function OhFoundation01View() {
-  const speech = useOhSpeech()
-
+  const { label } = useGuide()
+  const [index, setIndex] = useState(0)
+  const [revealed, setRevealed] = useState(false)
+  const { speakingKey, playOne, stop } = useOhSpeech()
+  const moment = OPENING_MOMENTS_DATA[index]
+  const select = next => {
+    stop()
+    setIndex(next)
+    setRevealed(false)
+  }
   return (
-    <OhShell activeId="start" currentLabel="What they say. What they mean.">
+    <OhShell activeId="unspoken">
       <header className="ohb-lesson-head">
-        <span className="ohb-badge-sq" aria-hidden="true">↳</span>
         <div>
-          <h1>What they say. What they mean.</h1>
-          <p className="ohb-lesson-sub">The words are only part of the message.</p>
+          <h1 lang="en">What they say. What they mean.</h1>
+          <p className="ohb-lesson-sub">{label('moments')}</p>
         </div>
       </header>
-
-      <div className="ohb-moments-grid">
-        {OPENING_MOMENTS_DATA.map((m) => {
-          const speakKey = `moment-${m.num}`
-          const isSpeaking = speech.speakingKey === speakKey
-          const naturalClean = m.natural.replace(/^["“]|["”]$/g, '')
-          return (
-            <article key={m.num} className="ohb-moment-card">
-              <div className="ohb-moment-banner">
-                <OhSceneArt scene={m.scene} />
-              </div>
-              <h2>{m.title}</h2>
-              <div className="ohb-compare-pair">
-                <div className="ohb-compare-box is-literal">
-                  <span className="ohb-compare-label">Textbook literal</span>
-                  <p>{m.literal}</p>
-                </div>
-                <div className="ohb-compare-box is-natural">
-                  <div className="ohb-compare-head">
-                    <span className="ohb-compare-label">Natural American</span>
-                    <button
-                      type="button"
-                      className={`ohb-audio-btn${isSpeaking ? ' is-active' : ''}`}
-                      onClick={() => speech.playOne(speakKey, naturalClean)}
-                      aria-label={`Listen to natural American phrase for moment ${m.num}`}
-                    >
-                      <SpeakerGlyph active={isSpeaking} />
-                    </button>
-                  </div>
-                  <p>{m.natural}</p>
-                </div>
-              </div>
-              <p className="ohb-moment-why">{m.why}</p>
-              <p className="ohb-moment-how">{m.how}</p>
-            </article>
-          )
-        })}
-      </div>
-
+      <nav className="ohb-moment-picker" aria-label={label('moments')}>
+        {OPENING_MOMENTS_DATA.map((item, idx) => (
+          <button type="button" key={item.num} aria-pressed={index === idx} onClick={() => select(idx)}>
+            {label(['windowLabel', 'partyLabel', 'meetingLabel', 'dinnerLabel'][idx])}
+          </button>
+        ))}
+      </nav>
+      <article className="ohb-situation" key={moment.num}>
+        <div className="ohb-scene-frame"><OhSceneArt scene={moment.scene} /></div>
+        <div className="ohb-situation-copy">
+          <p lang="en">{moment.title}</p>
+          <button type="button" className="ohb-demo-line" lang="en" aria-pressed={speakingKey === moment.num}
+            onClick={() => playOne(moment.num, moment.natural.slice(1, -1))}>
+            {moment.natural}<SpeakerGlyph active={speakingKey === moment.num} />
+          </button>
+          <button type="button" className="ohb-reveal-btn" aria-expanded={revealed}
+            onClick={() => setRevealed(value => !value)}>
+            {label(revealed ? 'hide' : 'explain')} <Glyph name="chevron" size={18} />
+          </button>
+          {revealed && (
+            <div className="ohb-unspoken" lang="en">
+              <p><strong>{moment.literal}</strong></p>
+              <p>{moment.why}</p>
+              <p>{moment.how}</p>
+            </div>
+          )}
+        </div>
+      </article>
       <footer className="ohb-bottom-bar">
-        <span className="ohb-bottom-note">
-          A clue is not proof. If the meaning matters, ask.
-        </span>
-        <a className="ohb-next-link" href="#/other-half?view=habits">
-          Conversations <span aria-hidden="true">→</span>
-        </a>
+        <span className="ohb-bottom-note">{label('ask')}</span>
+        {index + 1 < OPENING_MOMENTS_DATA.length
+          ? <button className="ohb-next-link" type="button" onClick={() => select(index + 1)}>{label('next')} <Glyph name="arrow" /></button>
+          : <NextStep activeId="unspoken" />}
       </footer>
     </OhShell>
   )
 }
 
-/* ==========================================================================
-   PAGES 03-04: How conversations move
-   ========================================================================== */
 export function OhFoundation02View() {
-  const speech = useOhSpeech()
-
+  const { label, lang } = useGuide()
+  const { speakingKey, playOne, stop } = useOhSpeech()
+  const [open, setOpen] = useState(CONVERSATION_PRINCIPLES[0]?.number)
+  const text = field => field?.[lang] || field?.en
   return (
-    <OhShell activeId="habits" currentLabel="How conversations move">
+    <OhShell activeId="habits">
       <header className="ohb-lesson-head">
-        <span className="ohb-badge-sq" aria-hidden="true">↳</span>
         <div>
-          <h1>How conversations move</h1>
-          <p className="ohb-lesson-sub">Start, listen, share and leave naturally.</p>
+          <h1 lang="en">How conversations move</h1>
+          <p className="ohb-lesson-sub">{label('moves')}</p>
         </div>
       </header>
-
       <div className="ohb-moves-grid">
-        {CONVERSATION_PRINCIPLES.map((item) => {
+        {CONVERSATION_PRINCIPLES.map(item => {
           const miniChat = MOVE_MINI_CHATS[item.number] || []
           const connected = MOVE_CONNECTED_AWARENESS[item.number]
-          const moveNum = Number(item.number)
+          const expanded = open === item.number
           return (
-            <article key={item.id} id={`move-${item.number}`} className="oh-habit-card">
-              <h2 className="ohb-move-heading">
-                <span className="ohb-move-num">{moveNum}</span>
-                <span>{item.title.en}</span>
+            <article key={item.id} id={'move-' + item.number} className="oh-habit-card">
+              <h2>
+                <button type="button" className="ohb-move-heading" aria-expanded={expanded}
+                  onClick={event => {
+                    const target = event.currentTarget
+                    stop()
+                    setOpen(expanded ? '' : item.number)
+                    if (!expanded) requestAnimationFrame(() => target.scrollIntoView({ block: 'nearest' }))
+                  }}>
+                  <span className="ohb-topic-num">{item.number}</span>
+                  <span>{text(item.title)}</span>
+                  <Glyph name="chevron" />
+                </button>
               </h2>
-
-              {miniChat.length > 0 && (
-                <ChatThread
-                  compact
-                  turns={miniChat.map((t) => ({
-                    ...t,
-                    who: t.who.charAt(0) + t.who.slice(1).toLowerCase(),
-                  }))}
-                  speakingKey={speech.speakingKey}
-                  onSpeakTurn={speech.playOne}
-                  keyPrefix={`move-${item.number}`}
-                />
-              )}
-
-              <div className="ohb-leftbar-note">
-                <strong>Rule:</strong> {item.rule.en}
-              </div>
-
-              <p className="ohb-move-body">{item.body.en}</p>
-
-              <div className="ohb-reallife">
-                <span className="ohb-reallife-title">In real life:</span>
-                {item.examples.map((ex, i) => (
-                  <div key={i}>
-                    <p className="ohb-reallife-line">
-                      {ex.speaker}: “{ex.en}”
-                    </p>
-                    {ex.note?.en && (
-                      <p className="ohb-reallife-note">({ex.note.en})</p>
-                    )}
-                  </div>
-                ))}
-              </div>
-
-              <div className="ohb-leftbar-note is-keep">
-                <div>
-                  <strong>Keep in mind:</strong> {item.tip.en}
+              {expanded && (
+                <div className="ohb-move-panel">
+                  <strong>{text(item.rule)}</strong>
+                  {miniChat.length > 0 && (
+                    <ChatThread compact turns={miniChat.map(t => ({ ...t, who: t.who.charAt(0) + t.who.slice(1).toLowerCase() }))}
+                      speakingKey={speakingKey} onSpeakTurn={playOne} keyPrefix={'move-' + item.number} />
+                  )}
+                  <p>{text(item.body)}</p>
+                  <div className="ohb-leftbar-note">{text(item.tip)}</div>
+                  <details>
+                    <summary>{label('examples')}</summary>
+                    {item.examples.map((ex, i) => (
+                      <div key={i}>
+                        <p lang="en"><strong>{ex.speaker}</strong> “{ex.en}”</p>
+                        {text(ex.note) && <p className="ohb-muted-sm">{text(ex.note)}</p>}
+                      </div>
+                    ))}
+                    {connected && <p lang="en">{connected}</p>}
+                  </details>
                 </div>
-                {connected && (
-                  <div className="ohb-connected-note">
-                    <strong>Connected awareness:</strong> {connected}
-                  </div>
-                )}
-              </div>
+              )}
             </article>
           )
         })}
       </div>
-
       <footer className="ohb-bottom-bar">
-        <a className="ohb-quiet-link" href="#/lesson/146/study">
-          ← Lesson 146 · Vocabulary
-        </a>
-        <a className="ohb-next-link" href="#/other-half/01">
-          Start Topic 1 <span aria-hidden="true">→</span>
-        </a>
+        <a className="ohb-quiet-link" href="#/other-half?view=unspoken">← {label('unspoken')}</a>
+        <a className="ohb-quiet-link" href="#/lesson/146/study">146 · {label('vocabulary')}</a>
+        <NextStep activeId="habits" />
       </footer>
     </OhShell>
   )
 }
 
-/* ==========================================================================
-   Inline Expanded Detail Content (Pages 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30)
-   ========================================================================== */
 function ChapterInlineDetail({ ch, meta, phrases, speech, onCollapse, onBackToTop }) {
   const renderBody = () => {
     switch (ch) {
@@ -1415,7 +1346,7 @@ function ChapterInlineDetail({ ch, meta, phrases, speech, onCollapse, onBackToTo
         <div>
           <h2>{meta.detailTitle}</h2>
           <p className="ohb-detail-sub">
-            Optional · Open when you want more examples or detail.
+            Explore more examples from this topic.
           </p>
         </div>
         <button
@@ -1424,7 +1355,7 @@ function ChapterInlineDetail({ ch, meta, phrases, speech, onCollapse, onBackToTo
           onClick={onCollapse}
           aria-expanded="true"
         >
-          Expanded <span aria-hidden="true">−</span>
+          Close <span aria-hidden="true">−</span>
         </button>
       </div>
 
@@ -1449,7 +1380,79 @@ function ChapterInlineDetail({ ch, meta, phrases, speech, onCollapse, onBackToTo
 /* ==========================================================================
    PAGES 05-30: Lessons 1 through 13
    ========================================================================== */
-export function OhChapterBookView({ chapterNum }) {
+function SituationPractice({ chapter }) {
+  const { lang, label } = useGuide()
+  const { questions } = OTHER_HALF_PRACTICE[chapter]
+  const [index, setIndex] = useState(0)
+  const [answers, setAnswers] = useState({})
+  const heading = useRef(null)
+  const shouldFocus = useRef(false)
+  const question = questions[index]
+  const choice = answers[question.id]
+  const answered = choice !== undefined
+  const expected = question.correctIndex
+  // Keep the order stable while revisiting a situation without teaching an answer position.
+  const order = question.options.map((_, i, list) => (i + chapter + index) % list.length)
+  useEffect(() => {
+    if (!shouldFocus.current) return
+    shouldFocus.current = false
+    heading.current?.focus({ preventScroll: true })
+    heading.current?.scrollIntoView({ block: 'nearest' })
+  }, [index])
+  const go = i => {
+    shouldFocus.current = true
+    setIndex(i)
+  }
+  return (
+    <section className="ohb-practice" aria-label={label('situations')}>
+      <div className="ohb-question-top">
+        <strong>{label('situations')}</strong>
+        <span>{index + 1} / {questions.length}</span>
+      </div>
+      <h2 ref={heading} tabIndex={-1} lang="en" aria-live="polite">{question.prompt.en}</h2>
+      {lang === 'ja' && <p>{question.prompt.ja}</p>}
+      <div className="ohb-answers">
+        {order.map((id, i) => (
+          <button key={question.id + id} type="button" lang="en" aria-pressed={choice === id}
+            aria-disabled={answered} data-fit={answered && expected === id}
+            onClick={() => { if (!answered) setAnswers({ ...answers, [question.id]: id }) }}>
+            <span>{String.fromCharCode(65 + i)}</span>{question.options[id]}
+            {answered && expected === id && <Glyph name="check" />}
+          </button>
+        ))}
+      </div>
+      <div role="status">
+        {answered && (
+          <div className="ohb-explanation">
+            <strong>{label(choice === expected ? 'fit' : 'clue')}</strong>
+            {choice !== expected && <p lang="en">“{question.options[expected]}”</p>}
+            <p lang={lang === 'ja' ? 'ja' : 'en'}>{question.explanation[lang] || question.explanation.en}</p>
+          </div>
+        )}
+      </div>
+      <footer className="ohb-bottom-bar">
+        {index > 0 && (
+          <button type="button" className="ohb-back" onClick={() => go(index - 1)}>
+            <Glyph name="back" />{index} / {questions.length}
+          </button>
+        )}
+        {answered && index + 1 === questions.length && (
+          <button type="button" className="ohb-back" onClick={() => { setAnswers({}); go(0) }}>{label('again')}</button>
+        )}
+        {index + 1 < questions.length && (
+          <button type="button" className="ohb-next-link" disabled={!answered} onClick={() => go(index + 1)}>
+            {label('next')} <Glyph name="arrow" />
+          </button>
+        )}
+        {answered && index + 1 === questions.length && <NextStep activeId={chId(chapter)} />}
+      </footer>
+      <a className="ohb-quiet-link" href={topics.find(topic => topic.num === chapter).href}>{label('review')}</a>
+    </section>
+  )
+}
+
+export function OhChapterBookView({ chapterNum, mode = 'study' }) {
+  const { lang, label, ui } = useGuide()
   const ch = Number(chapterNum)
   const meta = CHAPTER_BOOK_META[ch] || CHAPTER_BOOK_META[1]
   const sceneObj = OTHER_HALF_SCENES[ch]?.[0]
@@ -1460,11 +1463,6 @@ export function OhChapterBookView({ chapterNum }) {
   const [wordsOpen, setWordsOpen] = useState(() => readPrefs().wordsOpen)
   const [answerOpen, setAnswerOpen] = useState(false)
   const [detailOpen, setDetailOpen] = useState(() => Boolean(readPrefs().openDetails?.[ch]))
-
-  useEffect(() => {
-    setAnswerOpen(false)
-    setDetailOpen(Boolean(readPrefs().openDetails?.[ch]))
-  }, [ch])
 
   const toggleWords = () => {
     setWordsOpen((prev) => {
@@ -1486,7 +1484,7 @@ export function OhChapterBookView({ chapterNum }) {
   }
 
   const scrollToLessonTop = () => {
-    topRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    topRef.current?.scrollIntoView({ block: 'start' })
   }
 
   const seqKey = `ch${ch}-chat-seq`
@@ -1494,13 +1492,13 @@ export function OhChapterBookView({ chapterNum }) {
     typeof speech.speakingKey === 'string' && speech.speakingKey.startsWith(`${seqKey}:`)
 
   return (
-    <OhShell activeId={`ch-${String(ch).padStart(2, '0')}`} currentLabel={`${ch} · ${meta.title}`}>
+    <OhShell activeId={chId(ch)} mode={mode}>
       <div ref={topRef} />
       <header className="ohb-lesson-head">
-        <span className="ohb-badge-sq">{ch}</span>
+        <span className="ohb-badge-sq">{String(ch).padStart(2, '0')}</span>
         <div>
-          <h1>{meta.title}</h1>
-          <p className="ohb-lesson-sub">{meta.tagline}</p>
+          <h1 lang="en">{meta.title}</h1>
+          <p className="ohb-lesson-sub" lang="en">{meta.question}</p>
         </div>
       </header>
 
@@ -1510,12 +1508,12 @@ export function OhChapterBookView({ chapterNum }) {
         </div>
       )}
 
-      <hr className="ohb-rule" />
-
+      {mode === 'practice' ? <SituationPractice chapter={ch} /> : (
+      <>
       {sceneObj && (
         <section className="ohb-scene-dialogue" aria-label="Conversation scene">
           <div className="ohb-scene-col">
-            <p className="ohb-scene-caption">{sceneObj.setting.en}</p>
+            <p className="ohb-scene-caption">{sceneObj.setting[lang] || sceneObj.setting.en}</p>
             <div className="ohb-scene-frame">
               <OhSceneArt scene={meta.sceneId} />
             </div>
@@ -1530,7 +1528,7 @@ export function OhChapterBookView({ chapterNum }) {
               }
             >
               <SpeakerGlyph active={isDialoguePlaying} />
-              <span>{isDialoguePlaying ? 'Stop dialogue' : 'Listen to conversation'}</span>
+              <span>{label(isDialoguePlaying ? 'stop' : 'listen')}</span>
             </button>
           </div>
 
@@ -1559,9 +1557,9 @@ export function OhChapterBookView({ chapterNum }) {
             aria-expanded={wordsOpen}
             onClick={toggleWords}
           >
-            <strong>Words in this conversation</strong>
+            <strong>{label('words')}</strong>
             <span className="ohb-words-toggle">
-              <span>{wordsOpen ? 'Optional · expanded view' : 'Optional · collapsed'}</span>
+              <span>{meta.wordsInConversation.length}</span>
               <span className="ohb-words-pm" aria-hidden="true">
                 {wordsOpen ? '−' : '+'}
               </span>
@@ -1614,7 +1612,7 @@ export function OhChapterBookView({ chapterNum }) {
 
       <section className="ohb-try-grid" aria-label="Try it">
         <div className="ohb-try-left">
-          <strong className="ohb-try-label">Try it</strong>
+          <strong className="ohb-try-label">{label('tryIt')}</strong>
           <p>{meta.yourTurn.prompt}</p>
         </div>
         <div className="ohb-try-right">
@@ -1624,7 +1622,7 @@ export function OhChapterBookView({ chapterNum }) {
             aria-expanded={answerOpen}
             onClick={() => setAnswerOpen((v) => !v)}
           >
-            {answerOpen ? 'Hide answer ▴' : 'Reveal answer ▾'}
+            {label(answerOpen ? 'hide' : 'reveal')} <Glyph name="chevron" size={18} />
           </button>
           {answerOpen && <p className="ohb-try-answer">{meta.yourTurn.answer}</p>}
         </div>
@@ -1643,8 +1641,8 @@ export function OhChapterBookView({ chapterNum }) {
           </span>
         </button>
 
-        <a className="ohb-next-link" href={meta.next.href}>
-          {meta.next.label} <span aria-hidden="true">→</span>
+        <a className="ohb-next-link" href={`#/other-half/${String(ch).padStart(2, '0')}/practice`}>
+          {ui.practice} <Glyph name="arrow" />
         </a>
       </div>
 
@@ -1658,6 +1656,8 @@ export function OhChapterBookView({ chapterNum }) {
           onBackToTop={scrollToLessonTop}
         />
       )}
+      </>
+      )}
     </OhShell>
   )
 }
@@ -1667,7 +1667,7 @@ export function OhChapterBookView({ chapterNum }) {
    ========================================================================== */
 export function OhSlangDictionaryView() {
   return (
-    <OhShell activeId="ch-02" currentLabel="Everyday slang dictionary">
+    <OhShell activeId="slang">
       <header className="ohb-lesson-head">
         <span className="ohb-badge-sq">2</span>
         <div>
@@ -1697,7 +1697,7 @@ export function OhSlangDictionaryView() {
 
 export function OhAdultReferenceView() {
   return (
-    <OhShell activeId="ch-03" currentLabel="Adult-language reference">
+    <OhShell activeId="adult">
       <header className="ohb-lesson-head">
         <span className="ohb-badge-sq">3</span>
         <div>
@@ -1730,7 +1730,7 @@ export function OhAdultReferenceView() {
 
 export function OhSourceArchiveHubView() {
   return (
-    <OhShell activeId="reference" currentLabel="Full source archive">
+    <OhShell activeId="reference">
       <header className="ohb-lesson-head">
         <span className="ohb-badge-sq" aria-hidden="true">↳</span>
         <div>
@@ -1783,7 +1783,7 @@ export function OhOriginalRefDetailView({ refId }) {
   const nextItem = idx >= 0 && idx < ORIGINAL_REF_LIST.length - 1 ? ORIGINAL_REF_LIST[idx + 1] : null
 
   return (
-    <OhShell activeId="reference" currentLabel={meta.title}>
+    <OhShell activeId="reference">
       <header className="ohb-lesson-head">
         <span className="ohb-badge-sq">{Number(meta.num)}</span>
         <div>

@@ -129,9 +129,27 @@ export function LanguageSelector({ profile = false }) {
   const supportOption = getSupportLanguageOption(supportLanguage)
   const isSupportActive = activeLanguage === supportLanguage
 
+  if (profile) return (
+    <fieldset className="ap-language">
+      <legend>{t('Explanation language')}</legend>
+      <div>
+        <label lang="en">
+          <input type="radio" name="language" checked={activeLanguage === 'en'} onChange={() => setLanguage('en')} />
+          English
+        </label>
+        {supportLanguages.map(item => (
+          <label key={item.id} lang={item.id}>
+            <input type="radio" name="language" checked={activeLanguage === item.id}
+              onChange={() => setSupportLanguage(item.id)} />
+            {item.label}
+          </label>
+        ))}
+      </div>
+      {!persistent && <small role="status">{t('Your language choice is saved for this visit only.')}</small>}
+    </fieldset>
+  )
   return (
-    <div className={`aw-language ${profile ? 'aw-language-profile' : ''}`}>
-      {profile && <span className="aw-language-label">{t('Explanation language')}</span>}
+    <div className="aw-language">
       <div
         className="aw-language-toggle"
         data-language={activeLanguage}
@@ -159,39 +177,6 @@ export function LanguageSelector({ profile = false }) {
           {supportOption.label}
         </button>
       </div>
-      {profile && (
-        <div className="aw-support-picker">
-          <span className="aw-support-picker-label">
-            {t('Your language in the top toggle')}
-          </span>
-          <div
-            className="aw-support-grid"
-            role="radiogroup"
-            aria-label={t('Choose your support language')}
-          >
-            {supportLanguages.map((item) => {
-              const selected = supportLanguage === item.id
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  role="radio"
-                  aria-checked={selected}
-                  className={`aw-support-choice${selected ? ' is-selected' : ''}`}
-                  onClick={() => setSupportLanguage(item.id)}
-                >
-                  <strong lang={item.id}>{item.label}</strong>
-                  <span>{t(item.english)}</span>
-                </button>
-              )
-            })}
-          </div>
-          <small>{t('Your choice appears next to EN in the top toggle. Orientation, Level Zero, and Social Fluency are available in five explanation languages.')}</small>
-        </div>
-      )}
-      {profile && !persistent && (
-        <small role="status">{t('Your language choice is saved for this visit only.')}</small>
-      )}
     </div>
   )
 }

@@ -1,18 +1,35 @@
-import { ApplicationCourseHeader, CourseLinks } from './ApplicationCourseHeader'
+import ExamArtwork from './ExamArtwork'
+import Glyph from './Glyph'
 import { useLanguage } from './Language'
 import { ieltsPath } from './ieltsNavigation'
+import './exam-directory.css'
 
 export default function EnglishTestsDirectory() {
-  const { t } = useLanguage()
+  const { t, activeLanguage } = useLanguage()
+  const exams = [
+    { id: 'ielts', href: '#' + ieltsPath('home', 'study'), title: 'IELTS',
+      description: t('Prepare for listening, reading, writing, and speaking in Academic or General Training.') },
+    { id: 'toeic', href: '#/application/tests/toeic/home', title: 'TOEIC Listening & Reading',
+      description: t('Practise listening and reading in workplace situations across the seven test parts.') },
+  ]
   return (
-    <div className="ac-home ac-tests">
-      <ApplicationCourseHeader trackId="tests" />
-      <CourseLinks title={t('Choose your exam')} items={[
-        { href: '#' + ieltsPath('home', 'study'), title: 'IELTS',
-          description: t('Prepare for listening, reading, writing, and speaking in Academic or General Training.') },
-        { href: '#/application/tests/toeic/home', title: 'TOEIC Listening & Reading',
-          description: t('Practise listening and reading in workplace situations across the seven test parts.') },
-      ]} />
+    <div className="ac-tests" lang={activeLanguage}>
+      <header className="path-heading">
+        <h1>{t('English Tests')}</h1>
+        <p>{t('Prepare for IELTS or TOEIC with guided practice and timed tests.')}</p>
+      </header>
+      <nav className="exam-options" aria-label={t('Choose your exam')}>
+        {exams.map(({ id, href, title, description }) => (
+          <a className={'exam-option exam-' + id} key={id} href={href}>
+            <div className="exam-art"><ExamArtwork exam={id} /></div>
+            <div className="exam-caption">
+              <h2 lang="en">{title}</h2>
+              <p>{description}</p>
+              <span className="exam-arrow"><Glyph name="arrow" size={22} /></span>
+            </div>
+          </a>
+        ))}
+      </nav>
     </div>
   )
 }

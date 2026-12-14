@@ -501,7 +501,7 @@ export const writingTask2Units = [
         type: 'annotatedSpecimen',
         kind: 'essay',
         title: 'Annotated Body Paragraph: Municipal Public Transport',
-        provenance: 'Original instructional specimen authored for Artico IELTS Study.',
+        provenance: 'Original instructional specimen authored for artico IELTS Study.',
         segments: [
           { id: '1', label: 'Topic Sentence', text: 'Expanding municipal bus networks allows lower-income workers to access employment opportunities across wider geographic areas.', note: 'Topic Sentence: Establishes a focused, supportable central claim immediately.' },
           { id: '2', label: 'Mechanism', text: 'Frequent and reliable services eliminate uncertainty regarding arrival schedules, making longer daily commutes viable for individuals without private automobiles.', note: 'Mechanism: Explains how schedule reliability alters practical commuting possibilities.' },

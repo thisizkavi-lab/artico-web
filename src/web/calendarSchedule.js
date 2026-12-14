@@ -69,7 +69,7 @@ export function googleCalendarScheduleUrl(input, plan, language = 'en', now = ne
   const study = Number.isFinite(plan?.studyMinutes) ? plan.studyMinutes : Math.round(minutes / 3)
   const practice = Number.isFinite(plan?.practiceMinutes) ? plan.practiceMinutes : minutes - study
   const isJapanese = language === 'ja'
-  const summary = isJapanese ? 'Artico — 英語の学習と練習' : 'Artico — English study & speaking practice'
+  const summary = isJapanese ? 'artico — 英語の学習と練習' : 'artico — English study & speaking practice'
   const details = isJapanese
     ? '学習 ' + study + ' 分 ＋ 声に出す練習 ' + practice + ' 分。\nArtico: https://thisizkavi-lab.github.io/artico-web/#/progress\n12週間の予定です。変更・削除はGoogleカレンダーで行ってください。'
     : 'Study ' + study + ' min + speaking practice ' + practice + ' min.\nArtico: https://thisizkavi-lab.github.io/artico-web/#/progress\n12-week routine. Change or remove recurring events in Google Calendar.'

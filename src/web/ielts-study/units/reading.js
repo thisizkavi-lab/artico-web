@@ -139,7 +139,7 @@ export const readingUnits = [
         type: 'annotatedSpecimen',
         kind: 'passage',
         title: 'Passage Mapping Specimen with Functional Margin Labels',
-        provenance: 'Original instructional specimen authored for Artico IELTS Study.',
+        provenance: 'Original instructional specimen authored for artico IELTS Study.',
         segments: [
           { id: '1', label: 'Problem Introduction', text: 'Paragraph A: For decades, municipal planners struggled with urban water drainage in coastal lowlands.', note: 'Margin label: "Introduces drainage problem"' },
           { id: '2', label: 'Conventional Method', text: 'Paragraph B: The conventional solution involved constructing concrete culverts to divert stormwater directly into estuaries.', note: 'Margin label: "Describes old method"' },
@@ -275,7 +275,7 @@ export const readingUnits = [
         type: 'annotatedSpecimen',
         kind: 'passage',
         title: 'The 1998 Museum Worked Specimen',
-        provenance: 'Original instructional specimen authored for Artico IELTS Study.',
+        provenance: 'Original instructional specimen authored for artico IELTS Study.',
         segments: [
           { id: '1', label: 'Passage Evidence', text: 'Passage: "The museum opened in 1998. It now receives about 50,000 visitors each year."', note: 'Source evidence establishes two facts: opening year (1998) and current annual attendance (about 50,000).' },
           { id: '2', label: 'Supported (True)', text: 'Statement 1: "The museum opened before 2000." → TRUE', note: 'Supported: 1998 is chronologically before 2000.' },
@@ -339,7 +339,7 @@ export const readingUnits = [
         type: 'annotatedSpecimen',
         kind: 'passage',
         title: 'Tracking Three Levels of Authorial Attribution',
-        provenance: 'Original instructional specimen authored for Artico IELTS Study.',
+        provenance: 'Original instructional specimen authored for artico IELTS Study.',
         segments: [
           { id: '1', label: 'Cited Third-Party View', text: '"Some critics argue that electric vehicle subsidies unfairly benefit wealthier households."', note: 'Attribution Level 1: Reports a cited third-party view ("Some critics argue"). Does not reflect the author stance.' },
           { id: '2', label: 'Author Rejection', text: '"However, this argument is unconvincing when long-term public health dividends are calculated."', note: 'Attribution Level 2: Author explicitly evaluates and rejects the cited view ("unconvincing").' },
@@ -720,7 +720,7 @@ export const readingUnits = [
         type: 'annotatedSpecimen',
         kind: 'prompt',
         title: 'Diagram Pointer Line Precision Specimen',
-        provenance: 'Original instructional specimen authored for Artico IELTS Study.',
+        provenance: 'Original instructional specimen authored for artico IELTS Study.',
         segments: [
           { id: '1', label: 'Apparatus Context', text: 'Diagram: Cross-section of a wave-power generator.', note: 'Whole apparatus: wave-power generator.' },
           { id: '2', label: 'Component Pointer 1', text: 'Pointer arrow 1 points directly to the rotating curved blades inside the chamber.', note: 'Correct label: "turbine" or "blades". Trap: writing "generator" labels the whole apparatus rather than the component.' },

@@ -78,7 +78,7 @@ function Meme({ data, ja }) {
     <p className="hm-meme-caption" lang="en">{data.caption}</p>
     <p className="hm-explain">{copy(data.insight,data.ja,ja)}</p>
     <a href={data.source} target="_blank" rel="noopener noreferrer">{copy('About the original format','元のミームについて',ja)}</a>
-    <small>{data.credit} · Original Artico teaching diagram, not a reproduction</small>
+    <small>{data.credit} · Original artico teaching diagram, not a reproduction</small>
   </article>
 }
 
@@ -136,7 +136,7 @@ function Study({ja,onPractice}) {
       <div className="hm-chat-grid">{chats.map(c=><Chat key={c.id} data={c} ja={ja}/>)}</div>
       <h3 className="hm-subheading">{copy('Read the logic, not just the meme','ミームの形ではなく意味を読む',ja)}</h3>
       <div className="hm-meme-grid">{memes.map(m=><Meme key={m.id} data={m} ja={ja}/>)}</div>
-      <p className="hm-note">{copy('Original Artico diagrams explain familiar meme patterns without copying copyrighted comic panels, Pokémon characters or stock photographs.','ここでは著作権のある漫画・キャラクター・写真をコピーせず、Artico独自の図で仕組みを説明しています。',ja)}</p>
+      <p className="hm-note">{copy('Original artico diagrams explain familiar meme patterns without copying copyrighted comic panels, Pokémon characters or stock photographs.','ここでは著作権のある漫画・キャラクター・写真をコピーせず、artico独自の図で仕組みを説明しています。',ja)}</p>
     </section>
     <section id="hm-watch" className="hm-section">
       <p className="hm-kicker">06 / REAL ENGLISH</p><h2>{copy('Watch the moment, not just the joke.','冗談だけでなく、場面を見る',ja)}</h2><p>{copy('First enjoy the clip. Then notice the relationship, expectation, surprise, pause or response. Entertainment is scripted to amuse an audience; do not treat every character as a role model.','まず動画を楽しんでから、人間関係、予想、意外な展開、間、反応を観察します。コメディの人物の態度を、そのまま日常でまねる必要はありません。',ja)}</p>
@@ -221,7 +221,7 @@ function Practice({ja,learning,update}) {
     </div>}
     {view==='open'&&<div className="hm-open"><p className="hm-kicker">MAKE IT YOURS</p><h2>{copy('Your words, your judgment.','自分の言葉で考えよう',ja)}</h2><p>{copy('Speak first if you like. Notes are optional. There is no automatic “funniness” score.','まず声に出しても構いません。メモは任意です。面白さの自動採点はありません。',ja)}</p>
       {writingPrompts.map((p,i)=><article className="hm-open-task" key={p.id}><span className="hm-index">0{i+1}</span><h3>{copy(p.title,p.ja,ja)}</h3><p>{copy(p.prompt,p.promptJa,ja)}</p><details><summary>{copy('See a possible example','例を見る',ja)}</summary><p lang="en">{p.example}</p></details><label htmlFor={'hm-write-'+i}>{copy('Your notes (optional)','あなたのメモ（任意）',ja)}</label><textarea id={'hm-write-'+i} rows={3} maxLength={1800} value={notes[i<2?'application-humor-'+i:'ch34-note-o'+(i+1)]||''} onChange={e=>saveNotes(i,e.target.value)} placeholder={copy('Try a response in your own words…','自分の言葉で書いてみましょう…',ja)} /></article>)}
-      <p className="hm-note">{copy('Notes are kept in your existing device-only Artico learning data. They are not sent for AI scoring.','メモは既存のArticoの端末内データとして保存されます。AI採点には送信されません。',ja)}</p>
+      <p className="hm-note">{copy('Notes are kept in your existing device-only artico learning data. They are not sent for AI scoring.','メモは既存のarticoの端末内データとして保存されます。AI採点には送信されません。',ja)}</p>
     </div>}
   </div>
 }

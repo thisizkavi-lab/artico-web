@@ -9,8 +9,8 @@ const startingPoints = [
     id:'orientation',
     label:'Orientation',
     ja:'はじめに',
-    description:'Get to know Artico.',
-    descriptionJa:'Articoの使い方を知る。',
+    description:'Get to know artico.',
+    descriptionJa:'articoの使い方を知る。',
     href:'#/foundation/orientation/study',
   },
   {

@@ -1762,8 +1762,8 @@ export const LESSONS_PART_B = [
     estimatedMinutes: 12,
     study: {
       coreInsight: {
-        en: 'Cognitive science on Retrieval Practice and Transfer-Appropriate Processing shows a hard truth: if you only practice while staring at STAR prompts, phrase banks, and color-coded hints, your brain encodes those visual crutches as part of the task. When you walk into a real interview room and the crutches vanish, performance drops sharply. That is why Artico separates Guided Study from the Independent Mock Interview Simulator, where all frameworks stay hidden during your response and open afterward through a 7-criterion review rubric.',
-        ja: '学習科学における検索練習 (Retrieval Practice) と転移適切処理の知見が示す通り、画面にSTARの枠や模範フレーズを出したまま練習を続けると、本番でそれらが消えた瞬間に頭が真っ白になります。そのためArticoでは、ガイド学習と独立した模擬面接シミュレーターを明確に分離し、回答中は一切のヒントを隠したうえで、終了後に7つの観察基準で誠実に振り返る設計を採用しています。',
+        en: 'Cognitive science on Retrieval Practice and Transfer-Appropriate Processing shows a hard truth: if you only practice while staring at STAR prompts, phrase banks, and color-coded hints, your brain encodes those visual crutches as part of the task. When you walk into a real interview room and the crutches vanish, performance drops sharply. That is why artico separates Guided Study from the Independent Mock Interview Simulator, where all frameworks stay hidden during your response and open afterward through a 7-criterion review rubric.',
+        ja: '学習科学における検索練習 (Retrieval Practice) と転移適切処理の知見が示す通り、画面にSTARの枠や模範フレーズを出したまま練習を続けると、本番でそれらが消えた瞬間に頭が真っ白になります。そのためarticoでは、ガイド学習と独立した模擬面接シミュレーターを明確に分離し、回答中は一切のヒントを隠したうえで、終了後に7つの観察基準で誠実に振り返る設計を採用しています。',
       },
       employerLens: {
         title: 'Why honest self-review beats fake automated "employability scores"',
@@ -1919,8 +1919,8 @@ export const LESSONS_PART_B = [
           },
         ],
         disclaimer: {
-          en: 'Epistemic Integrity Note: Neither Artico nor any automated hiring software can objectively score your personality, sincerity, cultural fit, or likelihood of being hired. Use this 7-criterion rubric strictly as a transparent self-reflection tool for observable communication habits, paired with real human feedback whenever possible.',
-          ja: '評価の透明性に関する注記: Articoを含め、いかなるソフトウェアやAIもあなたの人格・誠実さ・カルチャー適合・採用可能性を客観的に数値化することはできません。この7基準は、話し方の観察可能な習慣をご自身で振り返るための補助ツールとしてご活用ください。',
+          en: 'Epistemic Integrity Note: Neither artico nor any automated hiring software can objectively score your personality, sincerity, cultural fit, or likelihood of being hired. Use this 7-criterion rubric strictly as a transparent self-reflection tool for observable communication habits, paired with real human feedback whenever possible.',
+          ja: '評価の透明性に関する注記: articoを含め、いかなるソフトウェアやAIもあなたの人格・誠実さ・カルチャー適合・採用可能性を客観的に数値化することはできません。この7基準は、話し方の観察可能な習慣をご自身で振り返るための補助ツールとしてご活用ください。',
         },
       },
     },
@@ -1932,7 +1932,7 @@ export const LESSONS_PART_B = [
       jaPrompt:
         'ヒント非表示の模擬面接シミュレーターに進む前に、上の7基準から今回とくに意識して振り返りたい項目を「1つだけ」選び、下の欄に短い目標を1文で書いてから模擬面接を開始しましょう。',
       quickCheck: {
-        question: 'Why does Artico hide all STAR frameworks, sample phrasing, and tips while you are inside the Mock Interview Simulator?',
+        question: 'Why does artico hide all STAR frameworks, sample phrasing, and tips while you are inside the Mock Interview Simulator?',
         jaQuestion: '模擬面接シミュレーターの回答中にSTARの型や模範フレーズをすべて非表示にしている理由は何ですか？',
         options: [
           'To make the simulation feel stressful and punitive.',

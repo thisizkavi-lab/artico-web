@@ -90,7 +90,7 @@ export const PARTS_4_TO_6_LESSONS = [
           ],
         },
         {
-          heading: '2. Extracted Study Design & Table 2 Audit (Artico Verification Summary)',
+          heading: '2. Extracted Study Design & Table 2 Audit (artico Verification Summary)',
           spans: [
             {
               text: 'Unit of analysis: 3,734 graded exam items (2,006 regular questions; 1,728 retrieval practice questions) across 14 spaced summative exams in one Dutch medical curriculum (Radboud UMC, 2015-2020), with no non-RPQ control cohort. ',
@@ -105,7 +105,7 @@ export const PARTS_4_TO_6_LESSONS = [
           ],
         },
         {
-          heading: '3. Calibrated Critical Reader Takeaway (Artico Instructional Synthesis)',
+          heading: '3. Calibrated Critical Reader Takeaway (artico Instructional Synthesis)',
           spans: [
             {
               text: 'Longitudinal exam records from a Dutch medical curriculum are consistent with knowledge maintenance across repeated testing, ',

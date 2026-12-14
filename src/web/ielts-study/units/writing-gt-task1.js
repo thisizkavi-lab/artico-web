@@ -139,7 +139,7 @@ export const writingGtTask1Units = [
         type: 'annotatedSpecimen',
         kind: 'letter',
         title: 'Annotated Excerpt: Formal Complaint Letter',
-        provenance: 'Original instructional specimen authored for Artico IELTS Study.',
+        provenance: 'Original instructional specimen authored for artico IELTS Study.',
         segments: [
           { id: '1', label: 'Salutation', text: 'Dear Sir or Madam,', note: 'Salutation: Conventional opening for an unnamed formal corporate recipient.' },
           { id: '2', label: 'Immediate Purpose', text: 'I am writing to lodge a formal complaint regarding the substandard accommodation provided during my stay at the Grand Hotel on 14 October.', note: 'Immediate Purpose: States the core complaint, location, and date clearly.' },

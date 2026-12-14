@@ -149,9 +149,9 @@ export const foundationSteps = [
   },
   {
     id: 'how-it-works',
-    en: 'How Artico works',
+    en: 'How artico works',
     description: 'Understand Study, Practice, and your learning path.',
-    ja: 'Articoの使い方',
+    ja: 'articoの使い方',
   },
   {
     id: 'letters',

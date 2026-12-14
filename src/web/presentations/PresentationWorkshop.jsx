@@ -872,7 +872,7 @@ export function buildBlueprintMarkdown(learning, caseId) {
   ).length
 
   const lines = [
-    '# Artico Presentation Blueprint & Evaluation Summary',
+    '# artico Presentation Blueprint & Evaluation Summary',
     '',
     `- **Presentation Context:** ${ctx.label}`,
     `- **Blueprint Progress:** ${filledCount} / ${ALL_FIELDS.length} fields drafted`,
@@ -912,7 +912,7 @@ export function buildBlueprintMarkdown(learning, caseId) {
   }
 
   lines.push('---')
-  lines.push('Exported locally from Artico Presentation Workshop.')
+  lines.push('Exported locally from artico Presentation Workshop.')
   lines.push('')
   return lines.join('\n')
 }

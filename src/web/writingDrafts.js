@@ -571,7 +571,7 @@ export function importWritingBundle(storage, jsonString) {
   if (!parsed || parsed.schema !== 'artico.writing.portfolio.bundle') {
     return {
       ok: false,
-      error: 'Invalid backup file format. Expected an Artico Writing portfolio JSON bundle.',
+      error: 'Invalid backup file format. Expected an artico Writing portfolio JSON bundle.',
       importedDrafts: 0,
       importedSnapshots: 0,
       importedFreewrites: 0,
@@ -751,7 +751,7 @@ export function printHtmlDocument(title, bodyHtml) {
       return false
     }
 
-    const safeTitle = escapeHtml(title || 'Artico Writing')
+    const safeTitle = escapeHtml(title || 'artico Writing')
     const markup = `<!doctype html>
 <html lang="en">
 <head>

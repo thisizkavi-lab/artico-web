@@ -3,6 +3,7 @@
 1. **Repository context:**
    - The main checkout is `/Users/kavi/Documents/kyoto/artico-web`. Work in the active checkout and check its current branch rather than assuming a fixed branch name.
    - Updates to `main` automatically deploy to GitHub Pages.
+   - Spell the product name `artico` in all learner-facing copy and browser metadata. Use a lowercase `a` in the favicon.
 
 2. **Runtimes:**
    - **Python:** Always run `/Users/kavi/Documents/kyoto/.venv/bin/python3` (`resvg_py`, `Pillow`, `requests` installed; system `python3` lacks them).

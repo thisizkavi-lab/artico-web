@@ -8,7 +8,7 @@ function exportWeek(events, title) {
   const url = URL.createObjectURL(new Blob([calendarText(events,title)], {type:'text/calendar;charset=utf-8'}))
   const link = document.createElement('a')
   link.href = url
-  link.download = 'Artico-' + events[0].key + '.ics'
+  link.download = 'artico-' + events[0].key + '.ics'
   link.click()
   setTimeout(()=>URL.revokeObjectURL(url), 2000)
 }

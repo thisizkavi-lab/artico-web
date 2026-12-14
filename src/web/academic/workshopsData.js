@@ -283,7 +283,7 @@ export const WORKSHOPS = [
         title: 'First-Draft Assembly & 4-Pass Revision',
         jaTitle: '初稿統合と4パス推敲プロトコル',
         targetWords: '150-230 words',
-        goal: 'Apply Artico\'s 4-Pass Revision Protocol (Reverse Outline -> Cohesion -> Gopen-Swan/Sainani Clarity -> Numerical Integrity) to rescue a bloated, hype-laden trial excerpt.',
+        goal: 'Apply artico\'s 4-Pass Revision Protocol (Reverse Outline -> Cohesion -> Gopen-Swan/Sainani Clarity -> Numerical Integrity) to rescue a bloated, hype-laden trial excerpt.',
         prompt: 'Revise the flawed draft excerpt below across Passes 1-4: eliminate nominalizations, passive deadwood, AI excess vocabulary ("delves", "pivotal", "underscores"), ambiguous "% vs. pp" math, and spin, while preserving every verified simulated statistic accurately.\n\nFlawed Draft to Revise:\n"It is important to note that our pivotal study delves into the utilization of a groundbreaking light-timing intervention, which clearly proved a highly significant 4.8% improvement in sleep (p < 0.05) and demonstrated a promising downward trend in stress cortisol (-0.8 nmol/L) that underscores transformative endocrine recovery across all hospital nurses."',
         jaPrompt: '下記の問題ある初稿（名詞化・過剰なAI語彙・%とppの混同・スピン表現を含む）に対し、4パス推敲を適用して、正確で簡潔な学術英語へと全面改訂してください。',
         sourceBrief: {
@@ -740,10 +740,10 @@ export const WORKSHOPS = [
     jaTitle: '学部生リサーチライティングにおける構造化ピアチェックリスト対自由ピアフィードバック：非ランダム化2クラス比較研究',
     targetVenue: 'Simulated Target: Journal of Higher Education Writing & Applied Linguistics (STROBE / APA JARS-Quant)',
     reportingStandard: 'STROBE (22-item observational checklist) & APA JARS-Quant (nonrandomized designs)',
-    studySummary: 'Expanded simulated Riverbend College study (N = 80 across 2 intact undergraduate writing sections, 40 vs. 40, nonrandomized, taught by different instructors). Preserves Artico\'s classic Riverbend numbers (on-time submission 29/40 [72.5%] vs. 24/40 [60.0%], +12.5 percentage points, 95% CI: -8.0 to +33.0) while adding blinded argument-quality rubric scores (0-20 scale: 14.1 +/- 2.8 vs. 13.8 +/- 3.0; diff +0.3, 95% CI: -1.0 to +1.6) and baseline prior GPA imbalance (3.31 vs. 3.09).',
+    studySummary: 'Expanded simulated Riverbend College study (N = 80 across 2 intact undergraduate writing sections, 40 vs. 40, nonrandomized, taught by different instructors). Preserves artico\'s classic Riverbend numbers (on-time submission 29/40 [72.5%] vs. 24/40 [60.0%], +12.5 percentage points, 95% CI: -8.0 to +33.0) while adding blinded argument-quality rubric scores (0-20 scale: 14.1 +/- 2.8 vs. 13.8 +/- 3.0; diff +0.3, 95% CI: -1.0 to +1.6) and baseline prior GPA imbalance (3.31 vs. 3.09).',
     jaStudySummary: '既存の2クラス計80名（各40名、非ランダム化・担当教員別）を対象としたリバーベンド大学ライティング比較研究（学習用架空事例）。期限内提出率は72.5%（29/40）対60.0%（24/40）で+12.5ポイント差（95% CI: -8.0〜+33.0）だが、盲検採点による論証の質スコア（0〜20点）は14.1±2.8対13.8±3.0（差+0.3, 95% CI: -1.0〜+1.6）とほぼ差がなく、事前GPAの不均衡も交絡している。',
     backgroundNotes: [
-      'Continuity note: Expands Artico\'s original fictional Riverbend teaching case (29/40 vs. 24/40 submission rates) into a full graduate-level quasi-experimental manuscript workshop.',
+      'Continuity note: Expands artico\'s original fictional Riverbend teaching case (29/40 vs. 24/40 submission rates) into a full graduate-level quasi-experimental manuscript workshop.',
       'Structured peer-revision checklists are widely adopted in university writing courses to help novice writers verify thesis alignment, evidence, and citation mechanics before submission.',
       'Educational evaluations frequently rely on administrative compliance proxies (attendance, draft submission rates) without independently measuring blinded writing quality, risking construct conflation.',
       'Design reality (simulated): Intact course sections cannot be randomized at the student level, and each section was taught by a different instructor at a different time of day (09:00 vs. 14:00), creating classic observational confounding.',

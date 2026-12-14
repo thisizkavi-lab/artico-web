@@ -139,7 +139,7 @@ export function eventDates({ key, time, minutes }) {
 export function googleEvent(event, title) {
   const url = new URL('https://calendar.google.com/calendar/render')
   url.searchParams.set('action','TEMPLATE')
-  url.searchParams.set('text','Artico · ' + title)
+  url.searchParams.set('text','artico · ' + title)
   url.searchParams.set('dates', eventDates(event).join('/'))
   url.searchParams.set('ctz', Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC')
   return url.toString()
@@ -150,7 +150,7 @@ export function calendarText(events, title, now = new Date()) {
   for (const event of events) {
     const [start, end] = eventDates(event)
     lines.push('BEGIN:VEVENT', 'UID:artico-' + event.key + '@artico.local', 'DTSTAMP:' + stamp,
-      'DTSTART:' + start, 'DTEND:' + end, 'SUMMARY:Artico · ' + title, 'END:VEVENT')
+      'DTSTART:' + start, 'DTEND:' + end, 'SUMMARY:artico · ' + title, 'END:VEVENT')
   }
   return [...lines,'END:VCALENDAR',''].join('\r\n')
 }

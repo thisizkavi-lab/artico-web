@@ -264,8 +264,8 @@ const ReadingIcon = () => (
 
 function Logo({ onClick }) {
   return (
-    <button className="logo" type="button" onClick={onClick} aria-label="Artico home">
-      <span>artiCo</span>
+    <button className="logo" type="button" onClick={onClick} aria-label="artico home">
+      <span>artico</span>
       <small>english but better...</small>
     </button>
   )
@@ -280,7 +280,7 @@ function LandingHeader({ onStart, language, setLanguage, onLogin }) {
     <header className="landing-header">
       <Logo onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} />
       <nav aria-label="Main navigation">
-        <a href="#why">Why Artico</a>
+        <a href="#why">Why artico</a>
         <a href="#how">How it works</a>
       </nav>
       <div className="header-actions">
@@ -373,7 +373,7 @@ function LandingPage({ onStart }) {
 
         <section className="landing-feature" id="why">
           <div className="feature-copy feature-copy-centered">
-            <h2>why artiCo?</h2>
+            <h2>why artico?</h2>
             <p>this app doesn’t just teach you English. it shapes how you speak, think, and carry yourself — so that when you talk, people feel it.</p>
           </div>
           <ProductPreview type="why" />
@@ -381,7 +381,7 @@ function LandingPage({ onStart }) {
 
         <section className="landing-feature how-section" id="how">
           <div className="feature-copy">
-            <h2>How artiCo<br />works?</h2>
+            <h2>How artico<br />works?</h2>
             <p>you start from scratch — sounds, letters, tongue movement, and rhythm. the basics most people skip, but the real foundation of clear speech.</p>
             <p>from there, you move into social fluency: greetings, emotions, stories, and everyday talk. you stop memorizing and start connecting.</p>
           </div>
@@ -394,9 +394,9 @@ function LandingPage({ onStart }) {
         </section>
       </main>
       <footer className="landing-footer">
-        <div><Logo onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} /><p>© 2026 Artico</p></div>
+        <div><Logo onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} /><p>© 2026 artico</p></div>
         <div><strong>Explore</strong><a href="#how">How it works</a><button type="button" onClick={onStart}>Course</button><a href="#why">Philosophy</a></div>
-        <div><strong>About us</strong><span>About Artico</span><span>Contact</span></div>
+        <div><strong>About us</strong><span>About artico</span><span>Contact</span></div>
         <div><strong>Resources</strong><span>Learning guide</span><span>FAQs</span></div>
       </footer>
       {notice && <div className="toast" role="status">{notice}</div>}
@@ -686,11 +686,11 @@ function TheoryBookLesson({ onPrevious, previousLabel, onNext, activeSectionId, 
 }
 
 function Orientation({ onPrevious, previousLabel, onNext, activeSectionId }) {
-  return <TheoryBookLesson onPrevious={onPrevious} previousLabel={previousLabel} onNext={onNext} activeSectionId={activeSectionId} eyebrow="オリエンテーション · 01" title="言葉って、なぜ大切なのでしょうか？" ja="英語を学ぶ前に、言葉と人間、そしてあなた自身の理由を考えます。" sections={orientationSections} closingTitle="理解したら、次は学び方を選びます。" closingCopy="ここで覚えるのは答えではありません。あなたが英語を学ぶ理由と、これからの学び方の地図です。" footerLabel="Articoの仕組み" footerNote="急がず、全体の地図をつかみましょう。" />
+  return <TheoryBookLesson onPrevious={onPrevious} previousLabel={previousLabel} onNext={onNext} activeSectionId={activeSectionId} eyebrow="オリエンテーション · 01" title="言葉って、なぜ大切なのでしょうか？" ja="英語を学ぶ前に、言葉と人間、そしてあなた自身の理由を考えます。" sections={orientationSections} closingTitle="理解したら、次は学び方を選びます。" closingCopy="ここで覚えるのは答えではありません。あなたが英語を学ぶ理由と、これからの学び方の地図です。" footerLabel="articoの仕組み" footerNote="急がず、全体の地図をつかみましょう。" />
 }
 
 function HowArticoWorksLesson({ onPrevious, previousLabel, onNext, activeSectionId }) {
-  return <TheoryBookLesson onPrevious={onPrevious} previousLabel={previousLabel} onNext={onNext} activeSectionId={activeSectionId} eyebrow="ARTICO · 02" title="Articoの仕組み" ja="あなたの現在地に合わせて、LearnとPracticeをどう使うかを案内します。" sections={howItWorksSections} closingTitle="地図が見えたら、最初の一歩へ。" closingCopy="基礎を確認しながら、今日のあなたに必要な会話から始めましょう。Articoは、理解と練習を何度でも行き来できます。" footerLabel="26文字に出会う" footerNote="次は、英語の最小単位へ。" />
+  return <TheoryBookLesson onPrevious={onPrevious} previousLabel={previousLabel} onNext={onNext} activeSectionId={activeSectionId} eyebrow={<><span style={{ textTransform: "none" }}>artico</span> · 02</>} title="articoの仕組み" ja="あなたの現在地に合わせて、LearnとPracticeをどう使うかを案内します。" sections={howItWorksSections} closingTitle="地図が見えたら、最初の一歩へ。" closingCopy="基礎を確認しながら、今日のあなたに必要な会話から始めましょう。articoは、理解と練習を何度でも行き来できます。" footerLabel="26文字に出会う" footerNote="次は、英語の最小単位へ。" />
 }
 
 const emptyTheorySections = []

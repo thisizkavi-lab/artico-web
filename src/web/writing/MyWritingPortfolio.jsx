@@ -268,7 +268,7 @@ function buildPortfolioAnthologyMarkdown(pieces) {
   const draftedPieces = pieces.filter((p) => p.text.trim())
   const totalWords = draftedPieces.reduce((sum, p) => sum + p.words, 0)
   const lines = [
-    '# My Artico Writing Anthology',
+    '# My artico Writing Anthology',
     '',
     `- **Exported:** ${buildDateStamp()}`,
     `- **Total Pieces:** ${draftedPieces.length}`,
@@ -1301,7 +1301,7 @@ export function MyWritingPortfolio({ initialStream, initialDraftId, onNavigate }
               <p className="wr2-small">
                 {isJa
                   ? '保存済みのJSONファイルを読み込み、現在の端末へ統合します。'
-                  : 'Merge an earlier Artico Writing JSON backup into this browser.'}
+                  : 'Merge an earlier artico Writing JSON backup into this browser.'}
               </p>
             </div>
             <div>

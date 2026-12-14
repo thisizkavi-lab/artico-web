@@ -175,7 +175,7 @@ def brand(pdf, section, number=None):
     pdf.line(42, H-54, W-42, H-54)
     pdf.line(42, 49, W-42, 49)
     pdf.setFont("Lato", 8)
-    pdf.drawString(42, 37, "ARTICO / LEVEL ZERO / HANDWRITING")
+    pdf.drawString(42, 37, "artico / LEVEL ZERO / HANDWRITING")
     if number:
         pdf.drawRightString(W-42, 37, number)
     pdf.restoreState()
@@ -258,8 +258,8 @@ def overview_page(pdf, letters, mode, page):
 
 def create_pdf(path, kind, letters=None):
     pdf = canvas.Canvas(str(path), pagesize=A4, pageCompression=1)
-    pdf.setTitle("Artico | " + path.stem.replace("_", " "))
-    pdf.setAuthor("Artico")
+    pdf.setTitle("artico | " + path.stem.removeprefix("Artico_").replace("_", " "))
+    pdf.setAuthor("artico")
     pdf.setSubject("Four-line handwriting practice with dotted tracing letters")
     if kind == "letter":
         for letter in letters:

@@ -164,46 +164,46 @@ function resolveDocumentTitle(route, isJa) {
     const prompt = route?.prompt ? getPromptMeta(route.prompt) : null
     if (prompt) {
       return isJa
-        ? `${prompt.jaTitle || prompt.title} | ライティング・ラボ | Artico`
-        : `${prompt.title} | Writing Lab | Artico`
+        ? `${prompt.jaTitle || prompt.title} | ライティング・ラボ | artico`
+        : `${prompt.title} | Writing Lab | artico`
     }
-    return isJa ? 'ライティング・ラボ (259テーマ) | Artico' : 'Writing Lab (259 Prompts) | Artico'
+    return isJa ? 'ライティング・ラボ (259テーマ) | artico' : 'Writing Lab (259 Prompts) | artico'
   }
   if (section === 'expression') {
     const lesson = route?.lesson ? getExpressionLesson(route.lesson) : null
     if (lesson) {
       return isJa
-        ? `表現 ${lesson.id}: ${lesson.jaTitle || lesson.title} | Artico`
-        : `Expression ${lesson.id}: ${lesson.title} | Artico Writing`
+        ? `表現 ${lesson.id}: ${lesson.jaTitle || lesson.title} | artico`
+        : `Expression ${lesson.id}: ${lesson.title} | artico Writing`
     }
-    return isJa ? '表現の技法 (全15レッスン) | Artico' : 'The Art of Expression | Artico Writing'
+    return isJa ? '表現の技法 (全15レッスン) | artico' : 'The Art of Expression | artico Writing'
   }
   if (section === 'creative') {
     const lesson = route?.lesson ? getCreativeLesson(route.lesson) : null
     if (lesson) {
       return isJa
-        ? `創作 ${lesson.id}: ${lesson.jaTitle || lesson.title} | Artico`
-        : `Creative ${lesson.id}: ${lesson.title} | Artico Writing`
+        ? `創作 ${lesson.id}: ${lesson.jaTitle || lesson.title} | artico`
+        : `Creative ${lesson.id}: ${lesson.title} | artico Writing`
     }
     return isJa
-      ? '創作・ストーリーテリング (全20レッスン) | Artico'
-      : 'Creative Writing & Storytelling | Artico Writing'
+      ? '創作・ストーリーテリング (全20レッスン) | artico'
+      : 'Creative Writing & Storytelling | artico Writing'
   }
   if (section === 'workshops') {
     const ws = route?.project ? getCreativeWorkshop(route.project) : null
     if (ws) {
       return isJa
-        ? `${ws.jaTitle || ws.title} | Artico`
-        : `${ws.title} | Artico Writing Workshops`
+        ? `${ws.jaTitle || ws.title} | artico`
+        : `${ws.title} | artico Writing Workshops`
     }
     return isJa
-      ? '創作ワークショップ | Artico'
-      : 'Writing Workshops | Artico Writing'
+      ? '創作ワークショップ | artico'
+      : 'Writing Workshops | artico Writing'
   }
   if (section === 'portfolio') {
-    return isJa ? '自分の作品集 | Artico' : 'My Writing | Artico'
+    return isJa ? '自分の作品集 | artico' : 'My Writing | artico'
   }
-  return isJa ? 'ライティング | Artico' : 'Writing | Artico'
+  return isJa ? 'ライティング | artico' : 'Writing | artico'
 }
 
 function WritingHomeHub({ isJa }) {

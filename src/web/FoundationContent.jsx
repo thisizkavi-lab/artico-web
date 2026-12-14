@@ -95,7 +95,7 @@ const webHowItWorksSections = howItWorksSections.map((section) => {
         section.paragraphs[1],
       ],
       items: [
-        'オリエンテーション（はじめに） — 英語を学ぶ理由と、Articoの進め方を知ります。',
+        'オリエンテーション（はじめに） — 英語を学ぶ理由と、articoの進め方を知ります。',
         ...section.items,
       ],
     }
@@ -227,7 +227,7 @@ export function Orientation({ onPrevious, previousLabel, onNext, activeSectionId
       sections={orientationSections}
       closingTitle="理解したら、次は学び方を選びます。"
       closingCopy="ここで覚えるのは答えではありません。あなたが英語を学ぶ理由と、これからの学び方の地図です。"
-      footerLabel="How Artico works"
+      footerLabel="How artico works"
       footerNote="急がず、全体の地図をつかみましょう。"
     />
   )
@@ -241,11 +241,11 @@ export function HowArticoWorksLesson({ onPrevious, previousLabel, onNext, active
       onNext={onNext}
       activeSectionId={activeSectionId}
       eyebrow="ORIENTATION / LESSON 02"
-      title="How Artico works"
+      title="How artico works"
       ja="あなたの現在地に合わせて、StudyとPracticeをどう使うかを案内します。"
       sections={webHowItWorksSections}
       closingTitle="地図が見えたら、最初の一歩へ。"
-      closingCopy="基礎を確認しながら、今日のあなたに必要な会話から始めましょう。Articoは、理解と練習を何度でも行き来できます。"
+      closingCopy="基礎を確認しながら、今日のあなたに必要な会話から始めましょう。articoは、理解と練習を何度でも行き来できます。"
       footerLabel="Meet the 26 letters"
       footerNote="次は、英語の最小単位へ。"
     />

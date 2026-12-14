@@ -234,7 +234,7 @@ function sanitiseImportedResume(raw, fallbackDoc) {
   if (!hasAny) {
     return {
       ok: false,
-      errorEn: 'This JSON file does not contain recognized Artico resume fields.',
+      errorEn: 'This JSON file does not contain recognized artico resume fields.',
       errorJa: '認識可能なレジュメ項目がJSONファイルに含まれていません。',
     }
   }

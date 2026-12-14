@@ -532,7 +532,7 @@ export function formatIdeaAsMarkdown(entry, stagesMeta = []) {
   }
 
   lines.push('---')
-  lines.push('Exported from Artico Ideas & Expression (local device workbook).')
+  lines.push('Exported from artico Ideas & Expression (local device workbook).')
   return lines.join('\n')
 }
 
@@ -597,7 +597,7 @@ export function formatIdeaAsPlainText(entry, stagesMeta = []) {
     lines.push('')
   }
 
-  lines.push('Exported from Artico Ideas & Expression (local device workbook).')
+  lines.push('Exported from artico Ideas & Expression (local device workbook).')
   return lines.join('\n')
 }
 

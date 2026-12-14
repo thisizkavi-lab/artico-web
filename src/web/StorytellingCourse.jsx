@@ -168,7 +168,7 @@ function CourseOverview({ t, ja, responses }) {
   return <div className="aw-page st-page">
     <a className="ap-back" href="#/courses?application">← {t.back}</a>
     <header className="st-hero">
-      <p className="ap-eyebrow">ARTICO / APPLICATION</p>
+      <p className="ap-eyebrow">artico / APPLICATION</p>
       <h1>Storytelling</h1>
       <p>{t.subtitle}</p>
       <div className="st-actions"><a className="st-primary" href={'#'+pathFor('01')}>{t.start} <span aria-hidden="true">→</span></a>
@@ -431,7 +431,7 @@ function BookOverview({responses,ja}) {
   return <div className="aw-page st-book">
     <a href="#/courses?application" className="st-book-back">← {ja?'実践へ戻る':'Back to Application'}</a>
     <header className="st-book-cover">
-      <p className="st-book-kicker">ARTICO / APPLICATION / STORYTELLING</p>
+      <p className="st-book-kicker"><span style={{ textTransform: "none" }}>artico</span> / APPLICATION / STORYTELLING</p>
       <h1>Spoken storytelling<span>.</span></h1>
       <p className="st-book-lead">Know what happened. Know why it matters. <mark>Help another person understand it.</mark></p>
       <p className="st-book-sub">A practical course in finding, shaping, and telling stories aloud. For conversations, interviews, explanations, and presentations.</p>

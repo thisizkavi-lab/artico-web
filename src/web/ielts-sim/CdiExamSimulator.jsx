@@ -444,7 +444,7 @@ export default function CdiExamSimulator({ initialForm = 'academic', initialScop
             })}
           </div>
           <small className="cdi-caveat">
-            Original Artico simulation material. Indicative Listening and Reading band ranges follow published raw-mark tables and are not official test certificates.
+            Original artico simulation material. Indicative Listening and Reading band ranges follow published raw-mark tables and are not official test certificates.
           </small>
         </div>
       </section>
@@ -529,7 +529,7 @@ export default function CdiExamSimulator({ initialForm = 'academic', initialScop
             )}
           </div>
           <p className="cdi-caveat">
-            {(lBand || rBand)?.caveat || 'Original Artico simulation. Official Writing and Speaking bands are assessed by trained human IELTS examiners.'}
+            {(lBand || rBand)?.caveat || 'Original artico simulation. Official Writing and Speaking bands are assessed by trained human IELTS examiners.'}
           </p>
         </div>
 
@@ -757,7 +757,7 @@ export default function CdiExamSimulator({ initialForm = 'academic', initialScop
       <header className="cdi-topbar">
         <div className="cdi-top-left">
           <span className="cdi-candidate-tag">
-            Candidate: Artico Practice · {form.track === 'academic' ? 'Form 01 Academic' : 'Form 02 GT'}
+            Candidate: artico Practice · {form.track === 'academic' ? 'Form 01 Academic' : 'Form 02 GT'}
           </span>
           <span className="cdi-section-pill">
             {stage === 'listening'

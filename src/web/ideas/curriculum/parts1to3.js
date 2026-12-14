@@ -542,7 +542,7 @@ export const PARTS_1_TO_3_LESSONS = [
             prompt: 'Clinical trial statistician pausing four seconds before answering a press question: "This drug reduced hospitalization by 30% in relative terms, which in this low-risk age group meant dropping from 20 cases per 1,000 patients to 14. We do not yet have data past six months, and we cannot generalize this to patients over 75."',
             correctCategory: 'high-articulation-plain-style',
             explanation: 'Slow, plain, and free of ornament, yet every critical distinction (relative vs. absolute risk, baseline rate, time horizon, sample boundary) maps 1-to-1 into clear English.',
-            countermeasure: 'Artico benchmark: articulation first, eloquence second and only in service of fidelity.',
+            countermeasure: 'artico benchmark: articulation first, eloquence second and only in service of fidelity.',
           },
           {
             id: 'iq-05',
@@ -1362,7 +1362,7 @@ export const PARTS_1_TO_3_LESSONS = [
       },
       {
         title: 'Climb up and back down Hayakawa\'s Ladder of Abstraction',
-        body: 'S. I. Hayakawa (1949/1990, building on Alfred Korzybski, 1933) showed that thinkers suffer two symmetrical traps: Anecdote-Trapping (stuck forever at Rung 1 telling vivid stories without extracting a portable principle) and Abstraction-Trapping (floating permanently at Rung 5 in unfalsifiable fog like "synergy drives excellence"). Artico\'s Up-and-Down Stress Test anchors at Rung 1-2, climbs up to a tight Rung 3-4 causal principle, and then climbs back down onto a completely different concrete domain to verify whether the principle still explains bottlenecks there.',
+        body: 'S. I. Hayakawa (1949/1990, building on Alfred Korzybski, 1933) showed that thinkers suffer two symmetrical traps: Anecdote-Trapping (stuck forever at Rung 1 telling vivid stories without extracting a portable principle) and Abstraction-Trapping (floating permanently at Rung 5 in unfalsifiable fog like "synergy drives excellence"). artico\'s Up-and-Down Stress Test anchors at Rung 1-2, climbs up to a tight Rung 3-4 causal principle, and then climbs back down onto a completely different concrete domain to verify whether the principle still explains bottlenecks there.',
         scholarlyAnchor: 'S. I. Hayakawa (1949/1990); Alfred Korzybski (1933)',
         misconception: 'Believing that making a statement more abstract automatically makes it deeper, rather than realizing over-abstraction strips away falsifiable meaning.',
       },

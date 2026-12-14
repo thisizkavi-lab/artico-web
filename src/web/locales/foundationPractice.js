@@ -81,7 +81,7 @@ export default supportMessages([
   ['Listen to the examples, then repeat them aloud.', '先听例词，再大声跟读。', '예시를 듣고 소리 내어 따라 해요.', 'उदाहरण सुन्नुहोस्, अनि आवाज निकालेर दोहोर्‍याउनुहोस्।'],
   ['Blue speakers play the IPA sound. Click an example to hear the complete word.', '点击蓝色喇叭听音标的发音，点击例词听整个单词。', '파란색 스피커로 IPA 소리를 듣고, 예시를 눌러 단어 전체의 발음을 들어요.', 'नीलो स्पिकरबाट IPA ध्वनि सुन्नुहोस्। उदाहरण थिचेर पूरै शब्द सुन्नुहोस्।'],
   ['The r row represents the American /ɹ/ sound. Actual pronunciation can vary by accent; /ɑ/ and /ɔ/ are merged for many speakers.', 'r 这一行表示美式英语的 /ɹ/。实际发音随口音而异，许多说话者不区分 /ɑ/ 和 /ɔ/。', 'r 행은 미국 영어의 /ɹ/ 소리를 나타내요. 억양에 따라 발음이 다르고, /ɑ/와 /ɔ/를 구별하지 않는 사람도 많아요.', 'r को पङ्क्तिले अमेरिकी अंग्रेजीको /ɹ/ जनाउँछ। उच्चारण शैलीअनुसार ध्वनि फरक पर्छ। धेरै वक्ताले /ɑ/ र /ɔ/ लाई छुट्याउँदैनन्।'],
-  ['IPA audio comes from the supplied sound reference. Word examples use the Artico voice.', '音标发音来自参考录音，例词使用 artico 的朗读音频。', 'IPA 소리는 발음 참고 녹음이고, 예시 단어는 artico 음성으로 들을 수 있어요.', 'IPA ध्वनि उपलब्ध सन्दर्भ रेकर्डिङबाट लिइएको हो। उदाहरण शब्द artico को आवाजमा बज्छन्।'],
+  ['IPA audio comes from the supplied sound reference. Word examples use the artico voice.', '音标发音来自参考录音，例词使用 artico 的朗读音频。', 'IPA 소리는 발음 참고 녹음이고, 예시 단어는 artico 음성으로 들을 수 있어요.', 'IPA ध्वनि उपलब्ध सन्दर्भ रेकर्डिङबाट लिइएको हो। उदाहरण शब्द artico को आवाजमा बज्छन्।'],
   ['(stressed positions)', '（重读位置）', '(강세가 있는 자리)', '(बलाघात भएको स्थान)'],
   ['(unstressed positions)', '（非重读位置）', '(강세가 없는 자리)', '(बलाघात नभएको स्थान)'],
   ['Hear the word', '听单词', '단어 듣기', 'शब्द सुन्नुहोस्'],

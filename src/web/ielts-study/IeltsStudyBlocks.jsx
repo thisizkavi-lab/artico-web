@@ -604,7 +604,7 @@ export function MediaSlotBlock({ block }) {
             }}
           />
           <small className="ies-audio-caption">
-            Original Artico training audio · synthetic voices for skill analysis.
+            Original artico training audio · synthetic voices for skill analysis.
           </small>
         </div>
       )}

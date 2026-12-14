@@ -1,6 +1,5 @@
 export const landingPageCopy = {
   en: {
-    pause: 'Pause animations', play: 'Play animations',
     story: 'A traveller meets a friend by the sea and presents an idea at work.',
     practice: 'Listen to a line and say it along with the speaker. Try it again on your own, then take it into a conversation.',
     pageTitle: 'artico — One language. Many possibilities.',
@@ -24,7 +23,6 @@ export const landingPageCopy = {
     feedbackCopyFailed: 'Select your message and copy it manually.',
   },
   ja: {
-    pause: 'アニメーションを一時停止', play: 'アニメーションを再生',
     story: '旅先の海辺で友人と出会い、職場で自分のアイデアを発表する人。',
     practice: 'まずは耳で聞き、声に合わせて言ってみる。次は自分の力で。練習したひと言を、実際の会話で使ってみましょう。',
     pageTitle: 'artico — ひとつの言語。広がる世界。',
@@ -48,7 +46,6 @@ export const landingPageCopy = {
     feedbackCopyFailed: 'メッセージを選択して、手動でコピーしてください。',
   },
   zh: {
-    pause: '暂停动画', play: '播放动画',
     story: '旅行者在海边与朋友相遇，回到工作中分享自己的想法。',
     practice: '先听一句，跟着说。再试着自己说一遍，然后把这句话用到真实的交谈中。',
     pageTitle: 'artico — 一种语言，更多可能。',
@@ -72,7 +69,6 @@ export const landingPageCopy = {
     feedbackCopyFailed: '请选择并手动复制你的反馈。',
   },
   ko: {
-    pause: '애니메이션 일시 정지', play: '애니메이션 재생',
     story: '여행 중 바닷가에서 친구를 만나고 직장에서 아이디어를 발표하는 모습.',
     practice: '한 문장을 듣고 따라 말해 보세요. 혼자서도 말해 본 다음 실제 대화에서 써 보세요.',
     pageTitle: 'artico — 하나의 언어, 더 넓은 세상.',
@@ -96,7 +92,6 @@ export const landingPageCopy = {
     feedbackCopyFailed: '메시지를 선택해 직접 복사해 주세요.',
   },
   ne: {
-    pause: 'एनिमेसन रोक्नुहोस्', play: 'एनिमेसन चलाउनुहोस्',
     story: 'एक यात्रुले समुद्र किनारमा साथी भेट्छिन् र काममा आफ्नो विचार प्रस्तुत गर्छिन्।',
     practice: 'एउटा वाक्य सुन्नुहोस् र वक्तासँगै बोल्नुहोस्। फेरि आफैँले भन्नुहोस् र कुराकानीमा प्रयोग गरेर हेर्नुहोस्।',
     pageTitle: 'artico — एउटै भाषा, अनेक सम्भावना।',

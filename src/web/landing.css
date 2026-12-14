@@ -29,7 +29,7 @@
 .aw-landing .artico-wordmark { color: #24352e; font: bold 36px/1 Georgia, 'Times New Roman',serif; letter-spacing: -.055em; }
 .aw-landing nav > :is(a,button) { padding-block: 8px; transition: color var(--al-ease); }
 .aw-landing nav > :is(a,button):hover { color: var(--al-blue); }
-.al-language { position: relative; }
+.al-language { position: relative; margin-inline-start: auto; }
 .al-language .al-language-trigger, .al-language-popover button { display: flex; align-items: center; gap: 7px; min-height: 42px; }
 .al-language-trigger[aria-expanded=true] svg:last-child { transform: rotate(180deg); }
 .al-language-popover {
@@ -50,7 +50,7 @@
 .al-masthead .al-cta { font-size: 16px; padding: 10px 21px; min-height: 44px; }
 .al-cta:hover { box-shadow: 0 6px 16px #294fa324; background: #1748ae; }
 
-.aw-landing .al-motion,.al-to-top {
+.al-to-top {
   display: grid;
   place-items: center;
   width: 40px;
@@ -59,9 +59,7 @@
   border-radius: 50%;
   border: 1px solid #263f381e;
 }
-.aw-landing .al-motion { margin-left: auto; }
-.al-motion svg { stroke-width: 2.4; }
-.aw-landing .al-motion:hover,.al-to-top:hover { background: #243c3610; }
+.al-to-top:hover { background: #243c3610; }
 .al-header-logo { display: inline-flex; align-items: baseline; }
 .al-header-logo .artico-wordmark-dot { display: inline-block; transform-origin: 50% 90%; }
 .al-hero,.al-why {
@@ -181,7 +179,6 @@
   .al-masthead .al-cta { font-size: 14px; min-height: 39px; padding: 9px 13px; }
   .al-masthead .al-container { font-size: 14px; gap: 11px; }
   .aw-landing .artico-wordmark { font-size: 27px; }
-  .aw-landing .al-motion { width: 34px; height: 36px; border: none; }
   .al-language-trigger > svg:first-child { display: none; }
   .al-language .al-language-trigger { gap: 2px; }
   .al-hero-copy h1 { font-size: 10.55vw; }

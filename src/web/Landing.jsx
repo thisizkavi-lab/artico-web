@@ -128,14 +128,12 @@ export default function Landing() {
   const [reduce] = useState(reducedMotion)
   const [prefersStill, setPrefersStill] = useState(() =>
     globalThis.window?.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false)
-  const [manualPause, setManualPause] = useState(null)
-  const paused = manualPause ?? (reduce || prefersStill)
+  const paused = reduce || prefersStill
 
   useEffect(() => {
     const query = window.matchMedia('(prefers-reduced-motion: reduce)')
     function change() {
       setPrefersStill(query.matches)
-      setManualPause(null)
     }
     query.addEventListener('change', change)
     return () => query.removeEventListener('change', change)
@@ -159,10 +157,6 @@ export default function Landing() {
           <a className="al-header-logo artico-wordmark" href="#/landing" aria-label={copy.backToLanding} onClick={moveToTop}>
             <Wordmark/>
           </a>
-          <button className="al-motion" type="button" aria-label={paused ? copy.play : copy.pause}
-            title={paused ? copy.play : copy.pause} onClick={() => setManualPause(!paused)}>
-            <Glyph name={paused ? 'play' : 'pause'} size={18}/>
-          </button>
           <LanguageMenu language={language} copy={copy} />
           <a className="al-cta" href="#/home">{copy.start}</a>
         </div>

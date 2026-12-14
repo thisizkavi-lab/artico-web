@@ -67,7 +67,7 @@ test('Landing provides animated stories and direct course links in all five expl
     assert.equal(copy.stages.length, 3)
     for (const key of Object.keys(landingPageCopy.en)) {
       assert.ok(copy[key], id + ' is missing ' + key)
-      if (['pageTitle','pause','feedbackShared','feedbackCopied','feedbackCopyFailed'].includes(key)) continue
+      if (['pageTitle','feedbackShared','feedbackCopied','feedbackCopyFailed'].includes(key)) continue
       for (const text of [copy[key]].flat(2)) {
         assert.ok(html.includes(encode(text)), id + ' missing visible copy for ' + key)
       }
@@ -86,7 +86,7 @@ test('Landing provides animated stories and direct course links in all five expl
       assert.ok(html.includes('al-film-' + name + '" data-running="false"'), name)
     }
     assert.doesNotMatch(html, /al-voice|al-booklet|al-sample|al-actions|#\/lesson\/01\/study|#\/foundation\/orientation\/study/)
-    assert.match(html, /class="al-motion"/)
+    assert.doesNotMatch(html, /class="al-motion"/)
   }
 })
 

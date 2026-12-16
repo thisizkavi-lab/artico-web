@@ -11,7 +11,7 @@ svg[data-path][data-art-motion] {
 .rl-course-switch svg[data-path=social] { --pa-start: 1.35s; }
 .rl-course-switch svg[data-path=application] { --pa-start: 2.65s; }
 
-svg[data-path][data-art-motion] :is(g,path)[class] {
+svg[data-path][data-art-motion] :is(g,path,ellipse)[class] {
   animation-duration: var(--pa-loop);
   animation-delay: calc(var(--pa-start) + var(--pa-beat, 0s));
   animation-timing-function: ease-in-out;
@@ -21,13 +21,7 @@ svg[data-path][data-art-motion] :is(g,path)[class] {
 /* Orientation. The needle takes a bearing before the traveller reaches the pin. */
 [data-art-motion] .pa-needle { animation-name: pa-bearing; transform-origin: 0 0; }
 [data-art-motion] .pa-traveller { animation-name: pa-follow; }
-[data-art-motion] .pa-pin { animation-name: pa-arrive; transform-origin: 32px 44px; }
-[data-art-motion] .pa-spark {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation-name: pa-accent;
-}
-[data-path=orientation] .pa-spark { --pa-beat: 1.78s; }
+[data-art-motion] .pa-pin { animation-name: pa-arrive; transform-origin: 41px 49px; }
 @keyframes pa-bearing {
   0%, 35%, 100% { transform: rotate(0); }
   6% { transform: rotate(34deg); }
@@ -47,15 +41,9 @@ svg[data-path][data-art-motion] :is(g,path)[class] {
   28% { transform: scale(1.09,.89); }
   30% { transform: translateY(-2px); }
 }
-@keyframes pa-accent {
-  0%, 3%, 13%, 100% { transform: none; opacity: 1; }
-  5% { transform: scale(.45); opacity: 0; }
-  9% { transform: scale(1.24); opacity: 1; }
-}
-
 /* Level Zero. Lift each block from its base, then settle it on the next beat. */
 [data-art-motion] .pa-block {
-  transform-origin: 20px 43px;
+  transform-origin: 24px 55px;
   animation-name: pa-stack;
 }
 .pa-a { --lift: -8px; --lean: 6deg; }
@@ -69,6 +57,16 @@ svg[data-path][data-art-motion] :is(g,path)[class] {
   10.5% { transform: translateY(-1.5px); }
 }
 
+[data-art-motion] .pa-bird {
+  transform-origin: 0 12px;
+  animation-name: pa-nod;
+}
+@keyframes pa-nod {
+  0%, 13%, 23%, 100% { transform: none; }
+  17% { transform: rotate(-17deg); }
+  20% { transform: rotate(4deg); }
+}
+
 /* Social Fluency and Connect. A question, a blink, then a reply. */
 [data-art-motion] :is(.pa-say,.pa-reply) {
   transform-box: fill-box;
@@ -76,9 +74,13 @@ svg[data-path][data-art-motion] :is(g,path)[class] {
   animation-name: pa-speak;
 }
 .pa-say { --lean: 5deg; }
-.pa-reply { --lean: -6deg; --pa-beat: 1.16s; }
-[data-path=social] .pa-spark { --pa-beat: 1.19s; }
-[data-art-motion] .pa-blink { transform-origin: 44px 34px; animation-name: pa-blink; }
+.pa-reply { --lean: -6deg; }
+.pa-reply, .pa-response { --pa-beat: 1.16s; }
+[data-art-motion] .pa-blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation-name: pa-blink;
+}
 [data-art-motion] .pa-mouth {
   transform-box: fill-box;
   transform-origin: top center;
@@ -86,9 +88,9 @@ svg[data-path][data-art-motion] :is(g,path)[class] {
 }
 @keyframes pa-speak {
   0%, 18%, 100% { transform: none; }
-  5% { transform: translateY(-6px) rotate(var(--lean)) scale(1.04); }
+  5% { transform: translateY(-4px) rotate(var(--lean)) scale(1.04); }
   9% { transform: translateY(-2px); }
-  12% { transform: translateY(-4px) rotate(var(--lean)); }
+  12% { transform: translateY(-3px) rotate(var(--lean)); }
 }
 @keyframes pa-syllable {
   0%, 2%, 8%, 15%, 100% { opacity: 0; transform: scaleY(.65); }
@@ -101,20 +103,23 @@ svg[data-path][data-art-motion] :is(g,path)[class] {
 
 /* Application. The second strip of land arrives exactly where the first began. */
 [data-art-motion] .pa-world { animation-name: pa-spin; }
-[data-art-motion] .pa-plane { transform-origin: 99px 26px; animation-name: pa-sail; }
+[data-art-motion] .pa-plane { transform-origin: 119px 31px; animation-name: pa-sail; }
 [data-art-motion] .pa-trail { animation-name: pa-flight; }
 @keyframes pa-spin {
   0% { transform: none; }
-  53%, 100% { transform: translateX(-58px); }
+  53%, 100% { transform: translateX(-74px); }
 }
 @keyframes pa-sail {
   0%, 54%, 100% { transform: none; }
-  9% { transform: translate(-4px,7px) rotate(-12deg) scale(.94); }
-  23% { transform: translate(5px,-5px) rotate(8deg) scale(1.07); }
+  9% { transform: translate(1px,6px) rotate(-10deg) scale(.92); }
+  23% { transform: translate(2px,-5px) rotate(6deg) scale(1.05); }
   35% { transform: translate(1px,3px) rotate(-7deg); }
   45% { transform: translate(2px,-2px) rotate(2deg); }
 }
 @keyframes pa-flight {
   0% { stroke-dashoffset: 0; }
-  53%, 100% { stroke-dashoffset: -63; }
+  53%, 100% { stroke-dashoffset: -60; }
 }
+
+/* Keep the small course switch legible at 38–43 px. */
+.rl-course-switch [data-path] .pa-detail { display: none; }

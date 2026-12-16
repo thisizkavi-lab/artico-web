@@ -1,4 +1,4 @@
-import { useId, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { useLanguage } from './Language'
 import RecordedVocabularyButton from './RecordedVocabularyButton'
 import { lineFor, origin, routeStops } from './vocabularyNeighborhoodRoute'
@@ -39,16 +39,56 @@ function BusStop(){
     <StreetName x={58} y={26}>Bus stop</StreetName>
   </g>
 }
-function Traveler({route, moving, finish, id}) {
-  return <g className="vnd-person" data-neighborhood-walker data-motion-active={moving ? 'true':'false'}>
-    {moving && <animateMotion key={id} dur="2.2s" fill="freeze" path={route} />}
-    <g transform={moving ? undefined : 'translate('+finish.join(' ')+')'}>
-      <ellipse cx="0" cy="9" rx="10" ry="3" className="vnd-person-shadow" />
-      <circle cx="0" cy="-5" r="12" className="vnd-traveler-bg"/>
-      <g fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round">
-        <path d="M1-8-1-4 2-1m-3-3-3 4m2-6 2-2 3 1" />
-        <circle cx="1.8" cy="-10.5" r="1.3" fill="currentColor" stroke="none"/>
+function Traveler({route, moving, finish, facing, id, onReduced}){
+  const group=useRef(null), animation=useRef(null)
+  const [stepping,setStepping]=useState(moving)
+  useEffect(()=>{
+    if(!moving)return
+    const node=animation.current, svg=group.current?.ownerSVGElement
+    const app=svg?.closest('.aw-app')
+    const pref=window.matchMedia('(prefers-reduced-motion: reduce)')
+    const onPref=()=>{if(pref.matches||app?.dataset.motion==='reduced')onReduced()}
+    if(!node||!svg||!node.beginElement){onReduced();return}
+    if(pref.matches||app?.dataset.motion==='reduced'){onReduced();return}
+    const end=()=>setStepping(false)
+    const observe='IntersectionObserver' in window?
+       new IntersectionObserver(([entry])=>{
+         if(entry.isIntersecting&&!document.hidden)svg.unpauseAnimations?.()
+         else svg.pauseAnimations?.()
+       },{threshold:.04}):null
+    const control=()=>{
+      if(document.hidden)svg.pauseAnimations?.()
+      else if(!observe||group.current?.getBoundingClientRect().bottom>0&&group.current.getBoundingClientRect().top<innerHeight)svg.unpauseAnimations?.()
+    }
+    const mo=app&&'MutationObserver' in window ? new MutationObserver(onPref) : null
+    node.addEventListener('endEvent',end)
+    pref.addEventListener?.('change',onPref)
+    mo?.observe(app,{attributes:true,attributeFilter:['data-motion']})
+    document.addEventListener('visibilitychange',control)
+    observe?.observe(svg)
+    node.beginElement()
+    group.current?.querySelectorAll('[data-neighborhood-step]').forEach(el=>el.beginElement?.())
+    return ()=>{
+      node.removeEventListener('endEvent',end)
+      pref.removeEventListener?.('change',onPref)
+      document.removeEventListener('visibilitychange',control)
+      observe?.disconnect();mo?.disconnect();svg.unpauseAnimations?.()
+    }
+    // The route identity keys Traveler; the callback only freezes that specific run.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  },[moving,id])
+  return <g ref={group} className="vnd-person" data-neighborhood-walker data-motion-active={stepping&&moving?'true':'false'}>
+    {moving&&<animateMotion ref={animation} key={id} begin="indefinite" dur="2.7s" fill="freeze" path={route} rotate="auto"/>}
+    <g transform={moving?undefined:`translate(${finish.join(' ')}) rotate(${facing})`}>
+      <ellipse cx="1" cy="2" rx="14" ry="10" className="vnd-person-shadow"/>
+      <circle r="14" className="vnd-traveler-bg"/>
+      <g fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
+        <path d="M-7-3h-5">{moving&&<animate data-neighborhood-step="" attributeName="d" values="M-7-3h-5;M-6-3h1;M-7-3h-5" dur=".45s" begin="indefinite" repeatCount="6"/>}</path>
+        <path d="M-7 3h-5">{moving&&<animate data-neighborhood-step="" attributeName="d" values="M-6 3h1;M-7 3h-5;M-6 3h1" dur=".45s" begin="indefinite" repeatCount="6"/>}</path>
       </g>
+      <ellipse cx="-2" cy="0" rx="7" ry="5.6" fill="currentColor"/>
+      <circle cx="7" cy="0" r="4.4" fill="currentColor"/>
+      <path d="M8-2l3 2-3 2" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round"/>
     </g>
   </g>
 }
@@ -59,7 +99,9 @@ export default function VocabularyNeighborhoodStudy({ japanese = false }){
   const uid=useId().replace(/[^A-Za-z0-9]/g,'')
   const [state,set]=useState({key:'firstLeft',count:0,moving:false})
   const picked=routeStops[state.key], line=lineFor(picked.points)
-  const [endX,endY]=picked.points.at(-1)
+  const [endX,endY]=picked.points.at(-1), [prevX,prevY]=picked.points.at(-2)
+  const endFacing=180*Math.atan2(endY-prevY,endX-prevX)/Math.PI
+  function settle(id){set(old=>old.count===id?{...old,moving:false}:old)}
   function choose(key,event){
     const reduced=Boolean(event.currentTarget.closest('[data-motion=reduced]')) ||
       window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -92,7 +134,7 @@ export default function VocabularyNeighborhoodStudy({ japanese = false }){
         <circle cx={endX} cy={endY} r="7" className="vnd-arrival"/>
         <circle cx={origin[0]} cy={origin[1]} r="4" className="vnd-start"/>
         <StreetName x={260} y={314}>Start</StreetName>
-        <Traveler key={state.count} id={state.count} route={line} moving={state.moving} finish={state.count ? [endX,endY] : origin}/>
+        <Traveler key={state.count} id={state.count} route={line} moving={state.moving} finish={state.count ? [endX,endY] : origin} facing={state.count?endFacing:-90} onReduced={()=>settle(state.count)}/>
       </svg>
       <div className="vnd-side">
         <div className="vnd-choices" role="group" aria-label={lang[3]}>

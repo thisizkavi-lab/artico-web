@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Directions46Art,directions46Terms} from './Directions46Context'
+import {directions46Motion} from './directions46Motion.js'
 import {
   DirectionArrow,
   GroundShadow,
@@ -1932,6 +1935,8 @@ export const LESSON_VECTORS = {
       <rect x="26" y="18" width="252" height="156" rx="14" fill="none" stroke="#1e2f47" strokeWidth="2.4" />
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(directions46Terms.map(kind=>[kind,()=> <Directions46Art kind={kind}/>])),
+  ...Object.fromEntries(Object.entries(directions46Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

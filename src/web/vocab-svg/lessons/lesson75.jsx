@@ -1,3 +1,4 @@
+import {Urban75Context,urban75Terms} from './Urban75Context'
 import React from 'react'
 import {
   AnalogClockDial,
@@ -1833,5 +1834,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of urban75Terms) LESSON_VECTORS[term]=()=> <Urban75Context term={term}/>
 
 export default LESSON_VECTORS

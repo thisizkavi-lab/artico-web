@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Camping49Art,camping49Terms} from './Camping49Context'
+import {camping49Motion} from './camping49Motion'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -2312,6 +2315,8 @@ export const LESSON_VECTORS = {
       <DirectionArrow x1={242} y1={46} x2={208} y2={66} color="#ef4444" width={3.2} head={8} />
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(camping49Terms.map(kind=>[kind,()=> <Camping49Art kind={kind}/>])),
+  ...Object.fromEntries(Object.entries(camping49Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

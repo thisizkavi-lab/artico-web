@@ -1,4 +1,5 @@
 import React from 'react'
+import {Career39Art,career39Terms} from './Career39Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -1695,6 +1696,7 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(career39Terms.map(kind=>[kind,()=> <Career39Art kind={kind}/>])),
 }
 
 export default LESSON_VECTORS

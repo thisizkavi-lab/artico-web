@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import { chores11Context, chores11Motions } from './chores11Motion'
+import { houseworkScenes } from '../routine04/houseworkScenes'
 import {
   DirectionArrow,
   GroundShadow,
@@ -301,45 +304,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'clean up': () => (
-    <VocabSvgCanvas bg="#fefce8">
-      {/* Floor line */}
-      <rect x="0" y="138" width="304" height="54" fill="#fde68a" opacity="0.45" />
-      <line x1="20" y1="138" x2="284" y2="138" stroke="#d97706" strokeWidth="2" strokeLinecap="round" />
-      <GroundShadow cx={214} cy={162} rx={58} ry={8} />
-
-      {/*Scattered toys on the left being gathered */}
-      <rect x="42" y="128" width="18" height="18" rx="3" transform="rotate(-14 51 137)" fill="#f87171" {...ST_THIN} />
-      <circle cx="76" cy="144" r="9" fill="#60a5fa" {...ST_THIN} />
-
-      {/* Animated block & ball arcing neatly into the storage bin */}
-      <g className="vv-box vv-anim-bounce">
-        <rect x="108" y="68" width="22" height="22" rx="4" transform="rotate(18 119 79)" fill="#fbbf24" {...ST} />
-        <polygon points="154,54 166,74 142,74" fill="#34d399" {...ST} />
-      </g>
-      <path
-        d="M 68 116 Q 124 38 192 84"
-        fill="none"
-        stroke="#285bcc"
-        strokeWidth="3"
-        strokeDasharray="6 6"
-        strokeLinecap="round"
-      />
-      <DirectionArrow x1={174} y1={70} x2={196} y2={88} color="#285bcc" width={3.2} head={9} />
-
-      {/* Open storage toy/tidy box on the right */}
-      <polygon points="164,102 264,102 254,158 174,158" fill="#3b82f6" {...ST} />
-      <rect x="158" y="96" width="112" height="10" rx="5" fill="#60a5fa" {...ST} />
-      <rect x="200" y="122" width="28" height="10" rx="5" fill="#dbeafe" {...ST_THIN} />
-      {/* Neatly placed items inside box */}
-      <circle cx="192" cy="92" r="10" fill="#fb7185" {...ST_THIN} />
-      <rect x="210" y="80" width="20" height="18" rx="3" fill="#a78bfa" {...ST_THIN} />
-      <rect x="234" y="84" width="18" height="14" rx="3" fill="#fde047" {...ST_THIN} />
-
-      <StarFourPoint cx={268} cy={74} r={8} fill="#f59e0b" className="vv-anim-twinkle" />
-      <StarFourPoint cx={182} cy={62} r={5.5} fill="#38bdf8" className="vv-anim-twinkle-2" />
-    </VocabSvgCanvas>
-  ),
+  'clean up': (_uid,_term,still) => <RoutineCanvas still={true} scene={chores11Context['clean up']} />,
 
   dust: () => (
     <VocabSvgCanvas bg="#f8fafc">
@@ -423,85 +388,9 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  polish: () => (
-    <VocabSvgCanvas bg="#fffbeb">
-      <GroundShadow cx={152} cy={166} rx={114} ry={8} />
-      {/* Rich mahogany wooden tabletop in perspective */}
-      <polygon points="44,86 260,86 284,154 20,154" fill="#9a3412" {...ST} />
-      <polygon points="20,154 284,154 284,164 20,164" fill="#7c2d12" {...ST} />
-      {/* Mirror-gloss polished shine band on the wood */}
-      <polygon points="92,86 146,86 112,154 58,154" fill="#fed7aa" opacity="0.52" />
-      <polygon points="158,86 178,86 144,154 124,154" fill="#ffedd5" opacity="0.38" />
+  'polish': (_uid,_term,still) => <RoutineCanvas still={still} scene={chores11Motions['polish']} />,
 
-      {/* Open tin of golden wax polish on left */}
-      <ellipse cx="72" cy="116" rx="22" ry="9" fill="#d97706" {...ST} />
-      <path d="M 50 116 L 50 126 C 50 132 94 132 94 126 L 94 116" fill="#f59e0b" {...ST} />
-      <ellipse cx="72" cy="116" rx="17" ry="6" fill="#fef08a" stroke="#b45309" strokeWidth="1.4" />
-
-      {/* Soft buffing cloth rubbing circular shine */}
-      <g className="vv-box vv-anim-wave">
-        <path
-          d="M 146 112 C 154 96 198 96 210 112 C 218 122 204 134 180 132 C 154 134 140 122 146 112 Z"
-          fill="#fef08a"
-          {...ST}
-        />
-        <path d="M 160 112 Q 178 106 196 114" stroke="#eab308" strokeWidth="2" strokeLinecap="round" />
-        {/* Circular buffing motion arc */}
-        <path
-          d="M 134 120 A 48 16 0 1 1 220 122"
-          fill="none"
-          stroke="#fde68a"
-          strokeWidth="2.4"
-          strokeDasharray="5 5"
-          strokeLinecap="round"
-        />
-      </g>
-
-      <StarFourPoint cx={112} cy={104} r={10} fill="#ffffff" className="vv-anim-twinkle" />
-      <StarFourPoint cx={136} cy={130} r={7} fill="#fef08a" className="vv-anim-twinkle-2" />
-      <StarFourPoint cx={238} cy={106} r={8} fill="#ffffff" className="vv-anim-twinkle-3" />
-    </VocabSvgCanvas>
-  ),
-
-  'scrub the floor': () => (
-    <VocabSvgCanvas bg="#f0fdfa">
-      {/* Stone/tile floor */}
-      <polygon points="16,96 288,96 304,186 0,186" fill="#cbd5e1" stroke="#64748b" strokeWidth="2" />
-      <line x1="0" y1="138" x2="304" y2="138" stroke="#94a3b8" strokeWidth="1.8" />
-      <line x1="98" y1="96" x2="72" y2="186" stroke="#94a3b8" strokeWidth="1.8" />
-      <line x1="206" y1="96" x2="232" y2="186" stroke="#94a3b8" strokeWidth="1.8" />
-
-      {/* Stubborn dark dirt patch being scrubbed clean */}
-      <ellipse cx="92" cy="152" rx="26" ry="9" fill="#78350f" opacity="0.48" />
-      <circle cx="72" cy="148" r="6" fill="#78350f" opacity="0.4" />
-
-      {/* Vigorous soap suds pool */}
-      <ellipse cx="164" cy="146" rx="64" ry="22" fill="#e0f2fe" stroke="#38bdf8" strokeWidth="2" />
-      <circle cx="118" cy="142" r="11" fill="#ffffff" stroke="#7dd3fc" strokeWidth="1.6" />
-      <circle cx="136" cy="134" r="13" fill="#f0f9ff" stroke="#7dd3fc" strokeWidth="1.6" />
-      <circle cx="198" cy="136" r="12" fill="#ffffff" stroke="#7dd3fc" strokeWidth="1.6" />
-      <circle cx="216" cy="146" r="10" fill="#e0f2fe" stroke="#7dd3fc" strokeWidth="1.6" />
-
-      {/* Stiff scrub brush + gloved hand scrubbing back and forth */}
-      <g className="vv-box vv-anim-wave">
-        {/* Bristles */}
-        <rect x="132" y="126" width="66" height="14" rx="3" fill="#0d9488" {...ST} />
-        {[140, 148, 156, 164, 172, 180, 188].map((bx) => (
-          <line key={bx} x1={bx} y1="128" x2={bx} y2="139" stroke="#99f6e4" strokeWidth="1.8" />
-        ))}
-        {/* Wooden brush block */}
-        <path d="M 128 114 C 132 106 198 106 202 114 L 200 126 L 130 126 Z" fill="#d97706" {...ST} />
-        {/* Yellow rubber glove gripping top */}
-        <path d="M 148 92 C 164 88 184 92 192 108 L 146 108 Z" fill="#facc15" {...ST} />
-        <path d="M 176 62 L 198 96 L 174 102 L 156 72 Z" fill="#fde047" {...ST} />
-      </g>
-
-      {/* Vigorous water splash droplets */}
-      <WaterDrop cx={104} cy={112} scale={0.9} className="vv-box vv-anim-bounce" />
-      <WaterDrop cx={226} cy={114} scale={0.85} className="vv-box vv-anim-float" />
-      <SoapBubble cx={126} cy={96} r={6} className="vv-box vv-anim-float-delay" />
-    </VocabSvgCanvas>
-  ),
+  'scrub the floor': (_uid,_term,still) => <RoutineCanvas still={still} scene={chores11Motions['scrub the floor']} />,
 
   sweep: () => (
     <VocabSvgCanvas bg="#fefce8">
@@ -620,64 +509,9 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  vacuum: () => (
-    <VocabSvgCanvas bg="#f4f8fd">
-      <rect x="0" y="136" width="304" height="56" fill="#e2e8f0" />
-      <line x1="0" y1="136" x2="304" y2="136" stroke="#94a3b8" strokeWidth="2" />
-      <GroundShadow cx={128} cy={156} rx={78} ry={8} />
+  'vacuum': (_uid,_term,still) => <RoutineCanvas still={true} scene={chores11Context['vacuum']} />,
 
-      {/* Vacuum cleaner nozzle + angled wand actively sucking up crumbs */}
-      <line x1="48" y1="24" x2="112" y2="128" stroke="#64748b" strokeWidth="8" strokeLinecap="round" />
-      <line x1="48" y1="24" x2="112" y2="128" stroke="#cbd5e1" strokeWidth="3" strokeLinecap="round" />
-      <path d="M 80 128 L 166 128 C 174 128 178 136 178 146 L 74 146 C 74 136 76 128 80 128 Z" fill="#2563eb" {...ST} />
-      <rect x="72" y="144" width="108" height="8" rx="4" fill="#1e2f47" />
-      <circle cx="92" cy="144" r="7" fill="#475569" {...ST_THIN} />
-
-      {/* Animated suction air lines + crumbs pulled into intake */}
-      <g className="vv-box vv-anim-slide-left">
-        <path d="M 248 134 Q 214 138 186 142" fill="none" stroke="#38bdf8" strokeWidth="3" strokeLinecap="round" />
-        <path d="M 258 146 L 188 146" fill="none" stroke="#0284c7" strokeWidth="3" strokeLinecap="round" />
-        <path d="M 244 158 Q 214 154 186 150" fill="none" stroke="#38bdf8" strokeWidth="3" strokeLinecap="round" />
-        <circle cx="208" cy="140" r="3.2" fill="#78350f" />
-        <circle cx="226" cy="149" r="3.8" fill="#64748b" />
-        <circle cx="242" cy="142" r="2.8" fill="#92400e" />
-      </g>
-      <DirectionArrow x1={256} y1={116} x2={196} y2={126} color="#285bcc" width={3} head={8} />
-    </VocabSvgCanvas>
-  ),
-
-  'vacuum the carpet': () => (
-    <VocabSvgCanvas bg="#fff7ed">
-      {/* Hardwood room floor */}
-      <rect x="0" y="106" width="304" height="86" fill="#fed7aa" />
-      {/* Plush area carpet with fringes & woven border */}
-      <polygon points="42,114 262,114 282,174 22,174" fill="#fb7185" {...ST} />
-      <polygon points="52,120 252,120 268,168 36,168" fill="#fda4af" stroke="#e11d48" strokeWidth="1.6" />
-      {/* Carpet fringes on left & right */}
-      {[122, 134, 146, 158, 170].map((fy, i) => (
-        <g key={fy}>
-          <line x1={38 - i * 4} y1={fy} x2={26 - i * 4} y2={fy} stroke="#fef2f2" strokeWidth="2.4" strokeLinecap="round" />
-          <line x1={266 + i * 4} y1={fy} x2={278 + i * 4} y2={fy} stroke="#fef2f2" strokeWidth="2.4" strokeLinecap="round" />
-        </g>
-      ))}
-      {/* Clean vacuumed stripe tracks on left half of carpet */}
-      <polygon points="56,122 92,122 82,166 42,166" fill="#fecdd3" opacity="0.7" />
-      <polygon points="118,122 150,122 146,166 112,166" fill="#fecdd3" opacity="0.7" />
-
-      {/* Upright vacuum cleaner gliding across the carpet */}
-      <g className="vv-box vv-anim-wave">
-        <line x1="196" y1="24" x2="176" y2="128" stroke="#334155" strokeWidth="5" strokeLinecap="round" />
-        <path d="M 192 24 L 208 28" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" />
-        <rect x="172" y="56" width="22" height="54" rx="8" transform="rotate(10 183 83)" fill="#3b82f6" {...ST} />
-        <rect x="176" y="68" width="14" height="24" rx="4" transform="rotate(10 183 80)" fill="#bae6fd" {...ST_THIN} />
-        <rect x="144" y="128" width="58" height="16" rx="6" fill="#1d4ed8" {...ST} />
-        <circle cx="194" cy="140" r="7" fill="#1e2f47" />
-      </g>
-
-      <StarFourPoint cx={74} cy={138} r={7} fill="#ffffff" className="vv-anim-twinkle" />
-      <StarFourPoint cx={132} cy={146} r={6} fill="#fef08a" className="vv-anim-twinkle-2" />
-    </VocabSvgCanvas>
-  ),
+  'vacuum the carpet': (_uid,_term,still) => <RoutineCanvas still={true} scene={chores11Context['vacuum the carpet']} />,
 
   'wash the car': () => (
     <VocabSvgCanvas bg="#eff6ff">
@@ -726,38 +560,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'wipe down': () => (
-    <VocabSvgCanvas bg="#f0fdfa">
-      <GroundShadow cx={152} cy={166} rx={116} ry={7} />
-      {/* Kitchen counter surface & front apron */}
-      <polygon points="32,88 272,88 288,144 16,144" fill="#ffffff" {...ST} />
-      <rect x="16" y="144" width="272" height="16" rx="4" fill="#cbd5e1" {...ST} />
-
-      {/* Messy coffee ring & sauce spots on right side yet to be wiped */}
-      <ellipse cx="226" cy="116" rx="18" ry="8" fill="none" stroke="#92400e" strokeWidth="2.6" opacity="0.55" />
-      <circle cx="246" cy="126" r="5" fill="#b45309" opacity="0.45" />
-      <circle cx="204" cy="128" r="4" fill="#92400e" opacity="0.4" />
-
-      {/* Sparkling clean band on left side */}
-      <polygon points="56,88 106,88 86,144 36,144" fill="#ccfbf1" opacity="0.7" />
-      <StarFourPoint cx={68} cy={112} r={8} fill="#14b8a6" className="vv-anim-twinkle" />
-      <StarFourPoint cx={96} cy={128} r={6} fill="#fbbf24" className="vv-anim-twinkle-2" />
-
-      {/* Hand wiping horizontally with folded turquoise microfiber cloth */}
-      <g className="vv-box vv-anim-wave">
-        <path
-          d="M 118 118 L 184 118 L 192 134 L 112 134 Z"
-          fill="#2dd4bf"
-          {...ST}
-        />
-        <path d="M 124 125 L 180 125" stroke="#0f766e" strokeWidth="1.6" strokeDasharray="4 4" />
-        {/* Hand pressing down on cloth */}
-        <path d="M 136 102 C 148 96 168 98 174 118 L 132 118 Z" fill="#fbd3b4" {...ST} />
-        <path d="M 152 68 L 170 102 L 146 106 L 132 74 Z" fill="#3b82f6" {...ST} />
-      </g>
-      <DirectionArrow x1={122} y1={78} x2={196} y2={78} color="#0d9488" width={2.8} head={7} />
-    </VocabSvgCanvas>
-  ),
+  'wipe down': (_uid,_term,still) => <RoutineCanvas still={still} scene={chores11Motions['wipe down']} />,
 
   /* ========================================================================
      GROUP 1: Dishes, tables, and kitchen cleanup (8 terms)
@@ -934,159 +737,19 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'load the dishwasher': () => (
-    <VocabSvgCanvas bg="#eff6ff">
-      <GroundShadow cx={152} cy={174} rx={96} ry={7} />
-      {/* Dishwasher body & pulled-out bottom rack */}
-      <rect x="74" y="34" width="156" height="114" rx="8" fill="#cbd5e1" {...ST} />
-      <rect x="84" y="46" width="136" height="90" rx="4" fill="#475569" {...ST_THIN} />
-      {/* Folded-down open door + pulled-out wire basket */}
-      <polygon points="74,142 230,142 252,168 52,168" fill="#f8fafc" {...ST} />
-      <rect x="86" y="118" width="132" height="32" rx="4" fill="#e2e8f0" fillOpacity="0.65" {...ST} />
-      {/* Already slotted plates on left */}
-      <ellipse cx="104" cy="116" rx="5" ry="20" fill="#ffffff" {...ST_THIN} />
-      <ellipse cx="118" cy="116" rx="5" ry="20" fill="#dbeafe" {...ST_THIN} />
+  'load the dishwasher': (_uid,_term,still) => <RoutineCanvas still={still} scene={chores11Motions['load the dishwasher']} />,
 
-      {/* Plate & bowl sliding DOWNWARD into the dishwasher rack */}
-      <g className="vv-box vv-anim-slide-down">
-        <circle cx="160" cy="76" r="22" fill="#ffffff" {...ST} />
-        <circle cx="160" cy="76" r="13" fill="none" stroke="#93c5fd" strokeWidth="1.6" />
-        {/* Tiny sauce spot showing it is pre-wash */}
-        <circle cx="166" cy="72" r="3.5" fill="#ea580c" opacity="0.65" />
-      </g>
+  'set the table': (_uid,_term,still) => <RoutineCanvas still={still} scene={chores11Motions['set the table']} />,
 
-      {/* Bold downward/inward loading arrow */}
-      <DirectionArrow x1={202} y1={52} x2={188} y2={108} color="#285bcc" width={3.6} head={10} />
-    </VocabSvgCanvas>
-  ),
-
-  'set the table': () => (
-    <VocabSvgCanvas bg="#fefce8">
-      {/* Warm wooden tabletop */}
-      <rect x="20" y="20" width="264" height="152" rx="14" fill="#b47b4c" {...ST} />
-      {/* Woven dining placemat */}
-      <rect x="52" y="42" width="200" height="114" rx="12" fill="#fde68a" stroke="#d97706" strokeWidth="2.2" />
-
-      {/* Folded cloth napkin & fork on the left */}
-      <rect x="64" y="68" width="26" height="72" rx="4" fill="#fca5a5" {...ST_THIN} />
-      <line x1="77" y1="88" x2="77" y2="128" stroke="#475569" strokeWidth="3.2" strokeLinecap="round" />
-      <path d="M 72 74 L 72 86 Q 77 90 82 86 L 82 74 M 77 74 L 77 86" fill="none" stroke="#475569" strokeWidth="2" strokeLinecap="round" />
-
-      {/* Knife & soup spoon on the right */}
-      <line x1="208" y1="98" x2="208" y2="130" stroke="#475569" strokeWidth="3.2" strokeLinecap="round" />
-      <path d="M 205 72 C 211 72 212 84 211 98 L 205 98 Z" fill="#94a3b8" stroke="#475569" strokeWidth="1.6" />
-      <line x1="228" y1="94" x2="228" y2="130" stroke="#475569" strokeWidth="3.2" strokeLinecap="round" />
-      <ellipse cx="228" cy="82" rx="6.5" ry="10" fill="#cbd5e1" stroke="#475569" strokeWidth="1.8" />
-
-      {/* Sparkling water glass top-right */}
-      <circle cx="222" cy="54" r="12" fill="#bae6fd" {...ST_THIN} />
-      <circle cx="218" cy="50" r="3" fill="#ffffff" />
-
-      {/* Crisp dinner plate gently settling into center */}
-      <g className="vv-box vv-anim-slide-down">
-        <circle cx="144" cy="102" r="38" fill="#ffffff" {...ST} />
-        <circle cx="144" cy="102" r="25" fill="#eff6ff" stroke="#93c5fd" strokeWidth="1.8" />
-      </g>
-    </VocabSvgCanvas>
-  ),
-
-  'unload the dishwasher': () => (
-    <VocabSvgCanvas bg="#f0fdf4">
-      <GroundShadow cx={128} cy={172} rx={84} ry={7} />
-      {/* Open dishwasher on left-center */}
-      <rect x="44" y="48" width="136" height="102" rx="8" fill="#cbd5e1" {...ST} />
-      <rect x="54" y="58" width="116" height="80" rx="4" fill="#475569" {...ST_THIN} />
-      <polygon points="44,146 180,146 196,168 28,168" fill="#f8fafc" {...ST} />
-      <rect x="56" y="122" width="112" height="26" rx="4" fill="#e2e8f0" fillOpacity="0.65" {...ST} />
-      <ellipse cx="76" cy="120" rx="5" ry="18" fill="#ffffff" {...ST_THIN} />
-      <ellipse cx="92" cy="120" rx="5" ry="18" fill="#ffffff" {...ST_THIN} />
-
-      {/* Upper wall cupboard shelf at top-right */}
-      <rect x="206" y="20" width="76" height="68" rx="6" fill="#fef3c7" {...ST} />
-      <line x1="206" y1="56" x2="282" y2="56" stroke="#b47b4c" strokeWidth="2.4" />
-
-      {/* Sparkling clean plates lifting UP and OUT toward cupboard */}
-      <g className="vv-box vv-anim-slide-up">
-        <ellipse cx="152" cy="84" rx="28" ry="8" fill="#ffffff" {...ST} />
-        <ellipse cx="152" cy="76" rx="28" ry="8" fill="#dbeafe" {...ST} />
-        <ellipse cx="152" cy="68" rx="28" ry="8" fill="#ffffff" {...ST} />
-      </g>
-
-      <DirectionArrow x1={168} y1={108} x2={216} y2={66} color="#16a34a" width={3.6} head={10} />
-      <StarFourPoint cx={118} cy={52} r={8} fill="#fbbf24" className="vv-anim-twinkle" />
-      <StarFourPoint cx={188} cy={46} r={6.5} fill="#22c55e" className="vv-anim-twinkle-2" />
-    </VocabSvgCanvas>
-  ),
+  'unload the dishwasher': (_uid,_term,still) => <RoutineCanvas still={still} scene={chores11Motions['unload the dishwasher']} />,
 
   /* ========================================================================
      GROUP 2: Laundry and bedding (16 terms)
      ======================================================================== */
 
-  'change the sheets': () => (
-    <VocabSvgCanvas bg="#f5f3ff">
-      <GroundShadow cx={152} cy={166} rx={108} ry={8} />
-      {/* Bed frame & quilted bare mattress */}
-      <rect x="58" y="64" width="188" height="36" rx="6" fill="#85532c" {...ST} />
-      <rect x="52" y="92" width="200" height="58" rx="10" fill="#f8fafc" {...ST} />
-      <line x1="64" y1="148" x2="64" y2="166" stroke="#85532c" strokeWidth="6" strokeLinecap="round" />
-      <line x1="240" y1="148" x2="240" y2="166" stroke="#85532c" strokeWidth="6" strokeLinecap="round" />
-      {/* Mattress quilting dots */}
-      {[116, 144, 172].map((mx) => (
-        <circle key={mx} cx={mx} cy="116" r="2" fill="#cbd5e1" />
-      ))}
+  'change the sheets': (_uid,_term,still) => <RoutineCanvas still={still} scene={chores11Motions['change the sheets']} />,
 
-      {/* Rumpled old blue sheet being pulled off to the left */}
-      <g className="vv-box vv-anim-slide-left">
-        <path
-          d="M 30 98 C 48 82 88 86 106 104 C 96 132 76 154 44 152 C 26 142 22 118 30 98 Z"
-          fill="#93c5fd"
-          {...ST}
-        />
-        <path d="M 48 112 Q 66 124 84 114" stroke="#2563eb" strokeWidth="1.8" fill="none" />
-      </g>
-      <DirectionArrow x1={84} y1={52} x2={38} y2={52} color="#64748b" width={3} head={8} />
-
-      {/* Crisp fresh lavender/white clean sheet fitting onto the right side */}
-      <g className="vv-box vv-anim-slide-right">
-        <path
-          d="M 178 88 L 254 88 C 264 88 268 96 268 108 L 268 144 L 166 144 C 166 120 170 98 178 88 Z"
-          fill="#ddd6fe"
-          {...ST}
-        />
-      </g>
-      <DirectionArrow x1={212} y1={52} x2={256} y2={52} color="#7c3aed" width={3} head={8} />
-      <StarFourPoint cx={246} cy={74} r={7.5} fill="#fbbf24" className="vv-anim-twinkle" />
-    </VocabSvgCanvas>
-  ),
-
-  'do the ironing': () => (
-    <VocabSvgCanvas bg="#fdf4ff">
-      <GroundShadow cx={152} cy={170} rx={104} ry={8} />
-      {/* X-legs of ironing board */}
-      <line x1="86" y1="110" x2="196" y2="168" stroke="#64748b" strokeWidth="4.5" strokeLinecap="round" />
-      <line x1="196" y1="110" x2="86" y2="168" stroke="#64748b" strokeWidth="4.5" strokeLinecap="round" />
-
-      {/* Ironing board top + draped pink garment */}
-      <path d="M 46 108 C 46 98 62 96 82 96 L 234 96 L 234 112 L 62 112 C 50 112 46 110 46 108 Z" fill="#93c5fd" {...ST} />
-      <path d="M 96 94 L 194 94 L 188 128 L 102 128 Z" fill="#fbcfe8" {...ST_THIN} />
-
-      {/* Active hand pushing hot steam iron horizontally */}
-      <g className="vv-box vv-anim-wave">
-        <path d="M 122 94 L 168 94 L 168 78 C 152 74 134 78 122 94 Z" fill="#7c3aed" {...ST} />
-        <path d="M 134 78 L 134 68 L 164 68 L 164 78" fill="none" stroke="#1e2f47" strokeWidth="3.2" strokeLinejoin="round" />
-        <rect x="122" y="90" width="46" height="5" fill="#e2e8f0" {...ST_THIN} />
-        {/* Hand on iron grip */}
-        <circle cx="149" cy="67" r="7" fill="#fbd3b4" {...ST_THIN} />
-      </g>
-
-      {/* Rising steam puffs */}
-      <path d="M 108 86 Q 102 74 110 64" fill="none" stroke="#94a3b8" strokeWidth="2.4" strokeLinecap="round" className="vv-anim-steam" />
-      <path d="M 182 86 Q 188 74 180 64" fill="none" stroke="#94a3b8" strokeWidth="2.4" strokeLinecap="round" className="vv-anim-steam-2" />
-
-      {/* Small laundry basket waiting at bottom right */}
-      <polygon points="222,138 268,138 262,166 228,166" fill="#fde047" {...ST_THIN} />
-    </VocabSvgCanvas>
-  ),
+  'do the ironing': (_uid,_term,still) => <RoutineCanvas still={still} scene={houseworkScenes.iron} />,
 
   'do the laundry': () => (
     <VocabSvgCanvas bg="#eff6ff">
@@ -1117,40 +780,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'fold clothes': () => (
-    <VocabSvgCanvas bg="#f4f8fd">
-      <GroundShadow cx={152} cy={166} rx={114} ry={8} />
-      {/* T-shirt flat on left with sleeve folding inward along dashed crease */}
-      <path
-        d="M 62 56 L 84 48 L 116 48 L 138 56 L 154 78 L 138 88 L 128 74 L 128 148 L 72 148 L 72 74 L 62 88 L 46 78 Z"
-        fill="#60a5fa"
-        {...ST}
-      />
-      <path d="M 86 48 A 14 10 0 0 0 114 48" fill="#2563eb" {...ST_THIN} />
-      <line x1="84" y1="50" x2="84" y2="148" stroke="#1e40af" strokeWidth="1.8" strokeDasharray="4 4" />
-      <line x1="116" y1="50" x2="116" y2="148" stroke="#1e40af" strokeWidth="1.8" strokeDasharray="4 4" />
-
-      {/* Folding sleeve flap + curved arrow */}
-      <g className="vv-box vv-anim-wave">
-        <path d="M 84 56 L 106 66 L 102 92 L 84 88 Z" fill="#93c5fd" {...ST_THIN} />
-      </g>
-      <path d="M 54 64 Q 76 34 102 60" fill="none" stroke="#f59e0b" strokeWidth="3" strokeLinecap="round" />
-      <DirectionArrow x1={94} y1={52} x2={104} y2={62} color="#f59e0b" width={3} head={8} />
-
-      {/* Crisp stack of freshly folded clothes on the right */}
-      {[
-        { y: 132, fill: '#34d399' },
-        { y: 114, fill: '#fde047' },
-        { y: 96, fill: '#fb7185' },
-        { y: 78, fill: '#a78bfa' },
-      ].map((layer) => (
-        <g key={layer.y}>
-          <rect x="182" y={layer.y} width="76" height="18" rx="7" fill={layer.fill} {...ST} />
-          <line x1="196" y1={layer.y + 9} x2="244" y2={layer.y + 9} stroke="#ffffff" strokeWidth="2" strokeLinecap="round" opacity="0.6" />
-        </g>
-      ))}
-    </VocabSvgCanvas>
-  ),
+  'fold clothes': (_uid,_term,still) => <RoutineCanvas still={still} scene={chores11Motions['fold clothes']} />,
 
   'hang clothes': () => (
     <VocabSvgCanvas bg="#ecfeff">
@@ -1180,37 +810,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'iron a shirt': () => (
-    <VocabSvgCanvas bg="#f4f8fd">
-      <GroundShadow cx={152} cy={170} rx={112} ry={8} />
-      {/* Button-down dress shirt spread open across surface */}
-      <path
-        d="M 48 62 L 106 44 L 198 44 L 256 62 L 276 96 L 248 110 L 234 84 L 234 162 L 70 162 L 70 84 L 56 110 L 28 96 Z"
-        fill="#dbeafe"
-        {...ST}
-      />
-      {/* Crisp shirt collar & button placket */}
-      <polygon points="122,44 152,66 134,76 114,50" fill="#ffffff" {...ST} />
-      <polygon points="182,44 152,66 170,76 190,50" fill="#ffffff" {...ST} />
-      <line x1="152" y1="66" x2="152" y2="162" stroke="#93c5fd" strokeWidth="2" />
-      {[86, 108, 130, 150].map((by) => (
-        <circle key={by} cx="152" cy={by} r="2.4" fill="#2563eb" />
-      ))}
-
-      {/* Left half: jagged wrinkle creases */}
-      <path d="M 84 92 L 98 98 L 88 108 L 108 114" fill="none" stroke="#64748b" strokeWidth="2" strokeLinecap="round" />
-      <path d="M 86 130 L 106 124 L 98 140 L 120 138" fill="none" stroke="#64748b" strokeWidth="2" strokeLinecap="round" />
-
-      {/* Right half: pressed smooth + hot iron gliding across */}
-      <g className="vv-box vv-anim-slide-right">
-        <path d="M 166 118 L 222 118 L 222 98 C 202 92 180 98 166 118 Z" fill="#ef4444" {...ST} />
-        <path d="M 180 98 L 180 86 L 216 86 L 216 98" fill="none" stroke="#1e2f47" strokeWidth="3.4" strokeLinejoin="round" />
-        <rect x="166" y="114" width="56" height="5" fill="#f8fafc" {...ST_THIN} />
-      </g>
-      <path d="M 228 92 Q 236 78 228 66" fill="none" stroke="#94a3b8" strokeWidth="2.4" strokeLinecap="round" className="vv-anim-steam" />
-      <StarFourPoint cx={208} cy={142} r={7} fill="#ffffff" className="vv-anim-twinkle" />
-    </VocabSvgCanvas>
-  ),
+  'iron a shirt': (_uid,_term,still) => <RoutineCanvas still={still} scene={houseworkScenes.iron} />,
 
   ironing: () => (
     <VocabSvgCanvas bg="#fdf4ff">

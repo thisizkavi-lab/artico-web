@@ -105,3 +105,17 @@
   .vft-member strong { font-size:13px; }
   .vft-inspector { grid-template-columns:minmax(0,1fr); gap:6px; padding:9px 11px; }
 }
+
+.vft-note-context {
+  display:grid; min-width:0; align-items:center; column-gap:12px;
+  grid-template-columns:minmax(0,1fr); margin-bottom:8px;
+}
+.vft-note-context:has(.vft-inset) {
+  grid-template-columns:minmax(130px,230px) minmax(0,1fr);
+}
+.vft-inset { min-width:0; width:100%; max-height:115px; border-radius:8px; background:#ece2ce; }
+@container (max-width:470px) {
+  .vft-note-context:has(.vft-inset) { grid-template-columns:minmax(0,1fr); row-gap:6px; }
+  .vft-notes details .vft-terms { grid-template-columns:repeat(auto-fit,minmax(min(163px,100%),1fr)); }
+  .vft-inset { width:min(100%,230px); }
+}

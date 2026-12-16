@@ -2,6 +2,7 @@ import { useId, useRef, useState } from 'react'
 import { useLanguage } from './Language'
 import RecordedVocabularyButton from './RecordedVocabularyButton'
 import { familyConnections, familyCouples, familyFieldNotes, familyHouseholds, familyMembers, familyTerms } from './vocabularyFamilyTree'
+import { Family20Inset } from './vocab-svg/lessons/Family20Context'
 import './vocabulary-family-study.css'
 
 const languages = ['en','ja','ne','zh','ko']
@@ -26,12 +27,15 @@ const copy = {
   perspective:['Whose point of view?','誰から見た関係？','कसको दृष्टिकोण?','从谁的角度看？','누구를 기준으로?'],
   age:['Ages and birth groups','年齢や生まれ方','उमेर र सँगै जन्मिएका सन्तान','年龄与同胎', '나이와 다태 출생'],
   partnership:['Partner or spouse?','partner と spouse の違い','partner कि spouse?','伴侣还是配偶？','파트너와 배우자의 차이'],
+  inLaw:['Related by marriage','婚姻でつながる親族','विवाहबाट जोडिएका नाता','因婚姻产生的亲属关系','결혼으로 이어진 친척'],
+  people:['Age and people words','年齢と人を表すことば','उमेर र व्यक्ति जनाउने शब्द','年龄和人物称呼','나이와 사람을 나타내는 말'],
   note:['This fictional tree shows one family, not a template for every family.','これは架空の家族の一例です。家族のかたちはさまざまです。','यो काल्पनिक परिवार एउटा उदाहरण मात्र हो। सबै परिवारको बनोट एउटै हुँदैन।','这是一个虚构的家庭示例，家庭的样子各不相同。','이 가상의 가계도는 한 가지 예일 뿐이에요. 가족의 모습은 다양해요.'],
 }
 
 const known = Object.fromEntries(familyMembers.map(person=>[person.id,person]))
 const yRows = [30,126,222,320]
 const getY = person => yRows[person.row]
+const nodeLabel=person=>person.term==='stepmother'?'stepmother':familyTerms[person.term]?.[1]
 const width = 850, height = 355, center = 12
 const generations = yRows.map((_,row)=>familyMembers.filter(person=>person.row===row))
 
@@ -59,7 +63,7 @@ function FamilyLines({ active }) {
 }
 
 function FamilyNode({person, active, select, me, id, diagram=false}) {
-  const term=familyTerms[person.term]?.[1]
+  const term=nodeLabel(person)
   const aria=term ? person.name + ', ' + term : person.name+', '+me
   const coords={'--vft-x':person.x/width*100+'%', '--vft-y':getY(person)/height*100+'%'}
   return <button type="button" className="vft-member"
@@ -119,7 +123,7 @@ export default function VocabularyFamilyStudy() {
         <span>{t('choose')}</span>
         <select value={active} onChange={event=>setActive(event.target.value)}>
           {generations.map((generation,row)=><optgroup key={row} label={groupLabels[row]}>
-            {generation.map(member=><option key={member.id} value={member.id}>{member.name+' · '+(familyTerms[member.term]?.[1] || t('me'))}</option>)}
+            {generation.map(member=><option key={member.id} value={member.id}>{member.name+' · '+(nodeLabel(member) || t('me'))}</option>)}
           </optgroup>)}
         </select>
       </label>
@@ -161,7 +165,10 @@ export default function VocabularyFamilyStudy() {
       <h3 id={uid+'-notes'}>{t('context')}</h3>
       {familyFieldNotes.map(note=><details key={note.id}>
         <summary>{t(note.id)}</summary>
-        <p lang="en">{note.example}</p>
+        <div className="vft-note-context">
+          <Family20Inset kind={note.id}/>
+          <p lang="en">{note.example}</p>
+        </div>
         <Terms ids={note.terms} index={index} japanese={japanese} />
       </details>)}
       <p className="vft-footnote">{t('note')}</p>

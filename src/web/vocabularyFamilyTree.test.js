@@ -45,3 +45,12 @@ test('the family tree has clear relationship scope, no cycles or ambiguous paren
   assert.equal(people.get('lou').term,'son')
   assert.equal(people.get('ari').term,'partner')
 })
+
+test('all 41 source terms and the three British/US stepmother forms are reachable in the Study graph or its context notes',()=>{
+ const covered=new Set([...familyMembers,...familyFieldNotes].flatMap(row=>row.terms))
+ assert.deepEqual(new Set(Object.keys(familyTerms)),covered)
+ const byMarriage=familyFieldNotes.find(n=>n.id==='inLaw')
+ assert.ok(byMarriage?.terms.includes('brotherInLaw')&&byMarriage.terms.includes('sisterInLaw'))
+ assert.ok(byMarriage?.example.includes('To Ari')&&byMarriage.example.includes('To Mira'))
+ assert.deepEqual(familyTerms.stepmother[1].split(' / ').sort(),['stepmom','stepmother','stepmum'].sort())
+})

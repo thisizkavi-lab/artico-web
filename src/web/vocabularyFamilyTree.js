@@ -5,7 +5,7 @@ export const familyTerms = {
   parent: ['parent', 'parent', '親', 'अभिभावक', '父母之一', '부모 중 한 명'],
   father: ['father / dad (informal)', 'father / dad', '父・お父さん', 'बुबा', '父亲／爸爸', '아버지／아빠'],
   mother: ['mother / mom (informal US)', 'mother / mom', '母・お母さん', 'आमा', '母亲／妈妈', '어머니／엄마'],
-  stepmother: ['stepmom / stepmum (informal UK) / stepmother (neutral)', 'stepmother / stepmom', '継母', 'सौतेनी आमा', '继母', '새어머니'],
+  stepmother: ['stepmom / stepmum (informal UK) / stepmother (neutral)', 'stepmother / stepmom / stepmum', '継母', 'सौतेनी आमा', '继母', '새어머니'],
   children: ['child / children (plural)', 'child / children', '子ども（単数／複数）', 'सन्तान (एक / धेरै)', '孩子（单数／复数）', '자녀 (단수／복수)'],
   son: ['son', 'son', '息子', 'छोरा', '儿子', '아들'],
   daughter: ['daughter', 'daughter', '娘', 'छोरी', '女儿', '딸'],
@@ -93,4 +93,8 @@ export const familyFieldNotes = [
     example:'Mika and Lou are 13-year-old twins. Zoe is a toddler; Eli is a baby. Three children from the same birth are triplets.' },
   { id:'partner', terms:['partner','spouse','boyfriend','girlfriend'],
     example:'“Partner” doesn’t tell you someone’s gender or whether they’re married. A spouse is someone you’re married to.' },
+  { id:'inLaw', terms:['brotherInLaw','sisterInLaw'],
+    example:'Ari married Mira. To Ari, Mira’s brother Ravi is a brother-in-law. To Mira, Ravi’s wife Tess is a sister-in-law.' },
+  { id:'people', terms:['adults','boy','girl','male','female'],
+    example:'Mira is an adult. Mika is a girl and Lou is a boy. “Male” and “female” are also used in more formal descriptions, such as on forms.' },
 ]

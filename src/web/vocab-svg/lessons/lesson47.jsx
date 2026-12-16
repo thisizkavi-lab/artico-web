@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Lodging47Art,lodging47Terms} from './Lodging47Context'
+import {lodging47Motion} from './lodging47Motion.js'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -2780,6 +2783,8 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(lodging47Terms.map(kind=>[kind,()=> <Lodging47Art kind={kind}/>])),
+  ...Object.fromEntries(Object.entries(lodging47Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

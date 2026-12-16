@@ -1,3 +1,4 @@
+import {Store74Context,store74Terms} from './Store74Context'
 import React from 'react'
 import {
   CrescentMoon,
@@ -1848,5 +1849,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of store74Terms) LESSON_VECTORS[term]=()=> <Store74Context term={term}/>
 
 export default LESSON_VECTORS

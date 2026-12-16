@@ -194,7 +194,7 @@ function VocabCard({ entry, topic, lang, override }) {
   const ja=lang==='ja'
   const actionGloss=action?vocabularyStudyActionGloss(term,lang):null
   return <article className={'vlt-card vsc-card '+(hasArt?'vlt-image-card':'vlt-text-card')} data-study-term={term}>
-    {action ? <VocabularyActionCardArt term={term}/>
+    {action ? <VocabularyActionCardArt term={term} topic={topic}/>
       : visual && <span className="vlt-visual"><Visual visual={visual} japanese={ja}/></span>}
     <div className="vlt-card-copy">
       <strong className="vlt-term" lang="en">{term}</strong>

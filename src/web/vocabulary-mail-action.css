@@ -1,0 +1,11 @@
+.vmd{display:block;width:100%;min-width:0}
+.vmd .vv-svg{display:block;width:100%;height:auto;aspect-ratio:19/12}
+.vmd-example{margin-top:12px;padding-top:11px;border-top:1px solid var(--aw-hairline,#c8cec6)}
+.vmd-example .vv-svg{border-radius:10px}
+.vmd-caption p{margin:8px 0 0;font-size:.78rem;line-height:1.47}
+.vmd-caption button{margin-top:5px;min-height:44px;padding:4px 9px;font:inherit;font-size:.77rem;text-align:left;color:var(--aw-blue,#335e8a);border:0;background:none;cursor:pointer;border-radius:8px}
+.vmd-caption button:hover{text-decoration:underline}
+.vmd-caption button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media (max-width:440px){.vmd-example{max-width:380px;margin-inline:auto}}
+@media (prefers-reduced-motion:reduce){.vmd-caption button{display:none}}
+.aw-app[data-motion=reduced] .vmd-caption button{display:none}

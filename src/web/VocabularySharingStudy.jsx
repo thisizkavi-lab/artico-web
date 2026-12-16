@@ -1,6 +1,8 @@
 import { useId, useState } from 'react'
 import { useLanguage } from './Language'
 import RecordedVocabularyButton from './RecordedVocabularyButton'
+import VocabularyMailAction from './VocabularyMailAction'
+import { mailAction } from './vocabularyMailMotion'
 import { vocabularyStudyGloss } from './vocabularyStudyLocale'
 import { sharingExamples as example, sharingScenes } from './vocabularySharingScenes'
 import './vocabulary-sharing-study.css'
@@ -176,7 +178,9 @@ function AnnotationBoard({ scene, items, relatedItems, japanese, lang, Mock }) {
             </div>
           })}
         </div>
-        <p lang={japanese ? 'ja' : 'en'}>{copy(chosen.note,japanese ? 'ja' : 'en')}</p>
+        {scene==='email'&&mailAction(chosen.terms[0])
+          ? <VocabularyMailAction key={chosen.id} term={chosen.terms[0]} lang={lang} showControls />
+          : <p lang={japanese ? 'ja' : 'en'}>{copy(chosen.note,japanese ? 'ja' : 'en')}</p>}
       </div>
     </div>
   )

@@ -31,7 +31,7 @@ obj={1:'.vl-atlas',2:'.vl02-lesson',9:'.vhs',14:'.vba-atlas',20:'.vft-study'}
 # Existing authentic dialogues, lexical prompts and nonliteral idioms may be
 # text-first. Additions require a deliberate decision or a real illustration.
 text_led={
-  12:{'monkey wrench'},18:{'secretive','dishonest','arrogant','brave'},19:{'depressed','moods'},
+  18:{'secretive','dishonest','arrogant','brave'},19:{'depressed','moods'},
 }
 atlas_text_led={'country / countries','nationality / nationalities','city','hometown','state','ZIP code','Where are you from?',"I'm from ..."}
 js = """({mode,settled})=>{

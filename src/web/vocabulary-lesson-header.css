@@ -1,0 +1,83 @@
+/* A compact lesson masthead, not a second navigation bar. */
+.aw-app.is-english-pilot .vl-detail-page .vl-lesson-masthead {
+  max-width:none; display:grid; grid-template-columns:62px minmax(0,1fr); gap:13px; align-items:start;
+  padding-block:1px 9px;
+}
+.vl-lesson-stampbox {
+  position:relative; display:grid; place-items:center; width:62px; height:62px; flex:none;
+  border-radius:13px; border:1px solid var(--vocab-card-rule); background:var(--vocab-card-frame);
+}
+.vl-lesson-stampbox .vl-topic-stamp {
+  display:grid; place-items:center; margin:0; padding:0; border:0; background:transparent;
+  width:100%; height:100%; box-shadow:none; transform:none;
+}
+.vl-lesson-stampbox svg { display:block; width:48px; height:48px; }
+.vl-lesson-stampbox.has-return { color:var(--vocab-card-link); }
+.vl-lesson-stampbox.has-return:focus-visible { outline:2px solid var(--vocab-card-link); outline-offset:2px; }
+.vl-lesson-stamp-return {
+  position:absolute; inset:auto auto -3px -3px; display:grid; place-items:center;
+  width:22px; height:22px; border-radius:6px; background:var(--vocab-card-surface); border:1px solid var(--vocab-card-rule);
+}
+.vl-lesson-stamp-return svg { width:13px; height:13px; }
+.vl-lesson-identity { min-width:0; }
+.aw-app.is-english-pilot .vl-detail-page .vl-lesson-id {
+  margin:2px 0 0; color:var(--vocab-card-muted); font-size:11px; line-height:1.22; font-weight:680;
+}
+.aw-app.is-english-pilot .vl-detail-page .vl-lesson-identity .vl-detail-title-row {
+  display:flex; flex-wrap:nowrap; width:fit-content; max-width:100%; align-items:center; gap:2px;
+}
+.aw-app.is-english-pilot .vl-detail-page .vl-lesson-masthead h1 {
+  min-width:0; margin:0; color:var(--vocab-card-ink);
+  font-size:clamp(25px,4.2vw,37px); line-height:1.12; font-weight:640;
+  letter-spacing:-.021em; overflow-wrap:anywhere;
+}
+.aw-app.is-english-pilot .vl-detail-page .vl-lesson-masthead .vl-topic-audio {
+  width:44px; height:44px; min-width:44px; padding:11px; color:var(--vocab-card-muted);
+}
+.aw-app.is-english-pilot .vl-detail-page .vl-lesson-masthead .vl-topic-audio:is(:hover,.is-playing) { color:var(--vocab-card-link); }
+.aw-app.is-english-pilot .vl-detail-page .vl-lesson-masthead .vl-subtitle {
+  margin:0; color:var(--vocab-card-muted); font-size:13px; line-height:1.35;
+}
+@media(max-width:650px) {
+  .aw-app.is-english-pilot .vl-detail-page .vl-lesson-masthead {
+    grid-template-columns:50px minmax(0,1fr); column-gap:9px; padding-block-end:6px;
+  }
+  .vl-lesson-stampbox { width:50px; height:50px; border-radius:10px; }
+  .vl-lesson-stampbox svg { width:39px; height:39px; }
+  .vl-lesson-stamp-return svg { width:13px; height:13px; }
+  .aw-app.is-english-pilot .vl-detail-page .vl-lesson-masthead h1 { font-size:clamp(21px,6vw,30px); }
+  .aw-app.is-english-pilot .vl-detail-page .vl-lesson-masthead .vl-subtitle { font-size:12px; }
+  .aw-app.is-english-pilot .aw-breadcrumbs li:has(> a[href="#/lesson/146/study"]) {
+    max-width:none; flex:0 1 auto;
+  }
+  .aw-app.is-english-pilot .aw-breadcrumbs a[href="#/lesson/146/study"] {
+    align-content:center; min-height:44px; min-width:44px; display:inline-grid; padding-inline:2px; text-underline-offset:3px;
+  }
+}
+
+/* Quiet chapter paging: one divider, no oversized lesson boxes. */
+.aw-app.is-english-pilot .vl-detail-page .vl-lesson-pager {
+  display:flex; align-items:stretch; justify-content:space-between; gap:6px 18px;
+  min-width:0; padding-block-start:5px; border-top:1px solid var(--vocab-card-rule);
+}
+.vl-lesson-pager .vl-pager-link {
+  display:flex; align-items:center; gap:7px; min-width:0; max-width:min(100%,48%); min-height:48px;
+  padding:3px 1px; border-radius:5px; color:var(--vocab-card-link); text-decoration:none;
+}
+.vl-pager-link[data-direction=next] { margin-inline-start:auto; flex-direction:row-reverse; text-align:end; }
+.vl-pager-icon { flex:none; display:grid; place-items:center; width:21px; min-height:22px; align-self:center; }
+.vl-pager-link[data-direction=next] .vl-pager-icon svg { transform:rotate(180deg); }
+.vl-pager-copy { min-width:0; display:grid; gap:1px; }
+.vl-pager-copy small {
+  color:var(--vocab-card-muted); font-size:11px; line-height:1.25; font-weight:640;
+}
+.vl-pager-copy strong {
+  display:block; color:var(--vocab-card-ink); font-size:14px; line-height:1.35; font-weight:710; overflow-wrap:anywhere;
+}
+.vl-pager-link:hover strong { color:var(--vocab-card-link); text-decoration:underline; text-underline-offset:3px; }
+.vl-pager-link:focus-visible { outline:2px solid var(--vocab-card-link); outline-offset:2px; }
+@media(max-width:400px) {
+  .aw-app.is-english-pilot .vl-detail-page .vl-lesson-pager { display:grid; gap:2px; }
+  .vl-lesson-pager .vl-pager-link { max-width:100%; width:100%; padding-inline:2px; }
+  .vl-pager-link[data-direction=next] { margin:0; }
+}

@@ -112,7 +112,7 @@ export const numberGroups = [
     },
     items: makeItems([
       ['1 whole', 'whole / a whole', '全体の、丸ごとの'], ['full', 'full', '満杯の、容量いっぱいの'],
-      ['½', 'fractions / a fraction', '分数、分数の一部'], ['½', 'half / a half / one half', '半分、2分の1'],
+      ['¼, ⅔', 'fractions / a fraction', '分数、分数の一部'], ['½', 'half / a half / one half', '半分、2分の1'],
       ['⅓', 'a third / one third', '3分の1'], ['⅔', 'two thirds', '3分の2'],
       ['¼', 'quarter / a quarter / one quarter / one fourth', '4分の1'],
       ['¾', 'three quarters / three fourths', '4分の3'], ['1½', 'one and a half', '1と2分の1'],

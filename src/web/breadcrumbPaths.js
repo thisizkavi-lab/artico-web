@@ -171,7 +171,7 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', fo
       items.push({ label: ja ? `原文 ${num}` : `Reference ${num}`, href: `#/other-half?view=${route.section}` })
     }
   } else if (route.page === 'vocabulary') {
-    items = [learn, { label:ja ? '語彙' : 'Vocabulary', href:'#/lesson/146/study' }]
+    items = [learn, { label:t('Vocabulary'), href:'#/lesson/146/study' }]
     if (route.topic) items.push({ label:route.topic, href:'#' + route.path })
   } else if (route.page === 'foundation') {
     const orientation = ['orientation', 'how-it-works'].includes(route.id)

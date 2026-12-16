@@ -18,11 +18,13 @@ export function VocabularyAudioScope({ topic, children }) {
 }
 
 export default function RecordedVocabularyButton({
-  text, topic: explicitTopic, japanese = false, rate = 1, className = '',
+  text, topic: explicitTopic, fallbackTopic, japanese = false, rate = 1, className = '',
+  labels,
 }) {
   const scope = useContext(VocabularyTopic)
   const topic = explicitTopic ?? scope
   const group = vocabularyRecordingGroup(topic ?? 0)
+  const fallbackGroup = fallbackTopic && fallbackTopic !== topic ? vocabularyRecordingGroup(fallbackTopic) : null
   const id = `${group}:${text}`
   const [phase, setPhase] = useState('idle')
   const request = useRef(0)
@@ -34,18 +36,30 @@ export default function RecordedVocabularyButton({
     warm.current?.dispose?.()
     warm.current = null
   }
+  function primaryClip() {
+    return recordedClip(group, text)
+  }
+  async function findClip() {
+    let clip = primaryClip()
+    if (clip) return clip
+    await loadRecordingGroup(group)
+    clip = primaryClip()
+    if (clip || !fallbackGroup) return clip
+    await loadRecordingGroup(fallbackGroup)
+    return recordedClip(fallbackGroup, text)
+  }
 
   function prepare() {
     if (!topic || warm.current || !canWarmPronunciation()) return
     const intent = {}
     warm.current = intent
-    const buffer = () => {
+    const buffer = (clip) => {
       if (warm.current !== intent) return
-      const clip = recordedClip(group, text)
       if (clip) intent.dispose = prepareAudioURL(clip.url)
     }
-    if (recordedClip(group, text)) buffer()
-    else void loadRecordingGroup(group).then(buffer)
+    const cached = primaryClip()
+    if (cached) buffer(cached)
+    else void findClip().then(buffer)
   }
 
   useEffect(() => {
@@ -57,7 +71,7 @@ export default function RecordedVocabularyButton({
       cancel.current?.()
       cancel.current = null
     }
-  }, [id])
+  }, [id, fallbackGroup])
 
   function play(event) {
     event.stopPropagation()
@@ -73,12 +87,11 @@ export default function RecordedVocabularyButton({
     request.current = attempt
     stopSpeech()
     setPhase('loading')
-    const load = () => {
+    const load = (clip) => {
       if (request.current !== attempt || mostRecentRequest !== attempt) {
         if (request.current === attempt) setPhase('idle')
         return
       }
-      const clip = recordedClip(group, text)
       if (!clip) {
         setPhase('pending')
         return
@@ -101,15 +114,16 @@ export default function RecordedVocabularyButton({
         onError: stillCurrent(() => setPhase('error')),
       })
     }
-    if (recordedClip(group, text)) load()
-    else void loadRecordingGroup(group).then(load)
+    const cached = primaryClip()
+    if (cached) load(cached)
+    else void findClip().then(load)
   }
 
   const isPlaying = phase === 'playing'
   const isLoading = phase === 'loading'
   const title = isPlaying
-    ? (japanese ? '発音を一時停止する' : 'Pause pronunciation')
-    : (japanese ? 'アメリカ英語の発音を聞く' : 'Hear American English pronunciation')
+    ? (labels?.pause || (japanese ? '発音を一時停止する' : 'Pause pronunciation'))
+    : (labels?.play || (japanese ? 'アメリカ英語の発音を聞く' : 'Hear American English pronunciation'))
   return (
     <>
       <button
@@ -131,12 +145,12 @@ export default function RecordedVocabularyButton({
       </button>
       {phase === 'pending' && (
         <span className="artico-speak-status" role="status">
-          {japanese ? 'この発音音声は準備中です。' : 'This recording is being prepared.'}
+          {labels?.pending || (japanese ? 'この発音音声は準備中です。' : 'This recording is being prepared.')}
         </span>
       )}
       {phase === 'error' && (
         <span className="artico-speak-status is-error" role="status">
-          {japanese ? '音声を再生できませんでした。' : 'The recording could not play. Tap to retry.'}
+          {labels?.failed || (japanese ? '音声を再生できませんでした。' : 'The recording could not play. Tap to retry.')}
         </span>
       )}
     </>

@@ -142,6 +142,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const [toast, setToast] = useState('')
   const contentRef = useRef(null)
   const learningRef = useRef(learning)
+  const previousBookmarks = useRef(learning.saved)
   const scrollTimer = useRef(null)
   const prevRoutePathRef = useRef(route.path)
   learningRef.current = learning
@@ -157,13 +158,17 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       return { ...previous, saved, savedDetails }
     }), [])
   useEffect(() => {
+    const changedBookmarks = previousBookmarks.current !== learning.saved
+    previousBookmarks.current = learning.saved
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(learning))
       setStorageAvailable(true)
     } catch {
       setStorageAvailable(false)
+      if (changedBookmarks)
+        setToast(t("Browser storage is unavailable. Your progress will be lost when you close this tab."))
     }
-  }, [learning])
+  }, [learning, t])
   useLayoutEffect(() => {
     prepareRoute?.(route)
     if (scrollTimer.current) {
@@ -314,7 +319,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     screen = <Courses learning={learning} route={route} key={route.path}
       onBrowseSocial={isArticoIOS ? warmSocialFluency : undefined} />
   else if (route.page === 'vocabulary')
-    screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}><Vocabulary route={route} /></Suspense>
+    screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}><Vocabulary route={route} learning={learning} save={save} /></Suspense>
   else if (route.page === 'other-half')
     screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading your lesson…')}</div>}><OtherHalfCourse route={route} /></Suspense>
   else if (route.page === 'application')
@@ -348,6 +353,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   }
   return (
     <div className={'aw-app is-english-pilot' + (isArticoIOS ? ' is-artico-ios' : '')} data-language={language} data-support-lang={activeLanguage}
+      data-vocabulary-route={route.page === 'vocabulary' ? '' : undefined}
       data-theme={preferences.theme} data-motion={preferences.reduceMotion ? 'reduced' : 'system'}>
       <a
         className="aw-skip"

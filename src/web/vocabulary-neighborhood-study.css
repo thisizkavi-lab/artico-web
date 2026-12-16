@@ -1,0 +1,48 @@
+.vnd-neighborhood {
+  min-width: 0;
+  margin-block: 12px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  overflow: clip;
+}
+.vnd-neighborhood header { padding: 11px 12px 8px; }
+.vnd-neighborhood h4 { margin: 0; font-size: 17px; letter-spacing: -.025em; }
+.vnd-neighborhood header p { margin-top: 3px; }
+.vnd-neighborhood p { font-size: 12px; line-height: 1.5; color: var(--muted); }
+.vnd-layout { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(150px,1fr); align-items: center; }
+.vnd-map { display: block; width: 100%; height: auto; color: var(--ink); border-top: 1px solid var(--line); }
+.vnd-field { fill: var(--paper); }
+.vnd-road-edge { stroke: var(--line); }
+.vnd-road { stroke: color-mix(in srgb,var(--surface-strong) 79%,var(--ink)); }
+.vnd-divider { stroke: var(--surface); opacity: .88; }
+.vnd-park { fill: color-mix(in srgb,#388353 27%,var(--surface)); stroke: var(--line); }
+.vnd-trees { fill: color-mix(in srgb,#4da971 38%,var(--surface-strong)); stroke: #45815d; stroke-width: 1; }
+.vnd-park-path { stroke: var(--surface); }
+.vnd-library { fill: var(--surface); stroke: var(--line); stroke-width: 1.3; }
+.vnd-way-edge { stroke: var(--surface); }
+.vnd-way { stroke: var(--brand); }
+.vnd-arrival { fill: var(--surface); stroke: var(--brand); stroke-width: 3; }
+.vnd-start { fill: var(--brand); }
+.vnd-traveler-bg { fill: var(--surface); stroke: var(--brand); stroke-width: 2; }
+.vnd-person-shadow { fill: var(--ink); opacity: .13; }
+.vnd-street-name { fill: var(--ink); font: 640 16px system-ui,sans-serif; }
+.vnd-street-name.vnd-small { fill: var(--muted); font-size: 11px; }
+.vnd-side { padding: 10px 11px; min-width: 0; }
+.vnd-choices { display: flex; flex-wrap: wrap; gap: 4px; }
+.vnd-choices button {
+  min-height: 36px; padding: 4px 7px; text-align: start;
+  font: 620 12px/1.25 system-ui,sans-serif;
+  border: 1px solid var(--line); border-radius: 7px;
+  color: var(--ink); background: var(--surface);
+}
+.vnd-choices button[aria-pressed=true] { background: var(--surface-strong); border-color: var(--brand); }
+.vnd-detail { display: flex; align-items: center; justify-content: space-between; gap: 5px; margin-block: 9px 5px; padding-bottom: 5px; border-bottom: 1px solid var(--line); }
+.vnd-detail > button { position: static; flex-shrink: 0; }
+.vnd-hint { font-size: 11px !important; }
+@media(max-width:680px) {
+  .vnd-layout { grid-template-columns: minmax(0,1fr); }
+  .vnd-choices button { min-height: 40px; }
+  .vnd-street-name { font-size: 18px; }
+}

@@ -1,0 +1,68 @@
+/* Scoped palette for Vocabulary and its portalled controls. */
+.aw-app.is-english-pilot[data-vocabulary-route] {
+  --ui-canvas: var(--paper);
+  --ui-sheet: var(--surface);
+  --ui-raised: color-mix(in srgb, var(--surface) 66%, var(--path-track));
+  --ui-track: var(--path-track);
+  --ui-selected: var(--surface-strong);
+  --ui-rule: var(--path-hairline);
+  --ui-outline: color-mix(in srgb, var(--muted) 55%, var(--path-hairline));
+  --ui-copy: var(--ink);
+  --ui-muted: var(--muted);
+  --ui-link: var(--path-link);
+  --ui-action: var(--brand);
+  --ui-on-action: var(--on-brand,#fff);
+  --ui-good: #1d6952;
+  --ui-good-bg: var(--path-mint);
+  --ui-warn: #795313;
+  --ui-warn-bg: var(--path-yellow);
+  --ui-bad: #973e40;
+  --ui-bad-bg: #f9e3e2;
+}
+
+/* Vocabulary list and term chrome. The .vlt-visual image stage stays authored. */
+.aw-app.is-english-pilot .vl-page {
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .vl-page :is(h1,h2,h3,.vl-lesson-link strong,.vlt-term,.vlt-card-copy strong) {
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .vl-page :is(.vl-eyebrow,.vl-subtitle,.vl-section-label,.vl-page-heading p,.vl-heading p,.vlt-card-kicker,.vlt-meaning,.vlt-source-note,.vlt-mode-label,.vlt-hero-count,.vlt-group-count,.vl-step-card small,.vl-step-separator,.vlt-helper,.vl-lesson-link small) {
+  color: var(--ui-muted);
+}
+.aw-app.is-english-pilot .vl-page :is(.vl-back,.vl-footer a,.vlt-hero-count strong,.vl-goal a,.vlt-chip) {
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-hero,.vlt-card,.vl-step-card,.vl-lesson-link,.vl-search-input,.vlt-empty,.vlt-revisited,.vlt-recall-card,.vlt-study-note,.vlt-week-chart,.vlt-month-chart,.vlt-span-chart) {
+  background: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+  box-shadow: none;
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-hero-copy p,.vlt-hero-count,.vl-header > p) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .vl-page :is(.vl-lesson-link:hover,.vlt-card:hover,.vlt-recall-card.is-revealed,.vl-step-card:hover) {
+  background: var(--ui-raised);
+  border-color: var(--ui-outline);
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-modes,.vlt-group-count,.vl-count,.vl-lesson-number,.vlt-group-index) {
+  background: var(--ui-track);
+  color: var(--ui-muted);
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-modes,.vlt-filters,.vlt-filter-row) button {
+  background: var(--ui-sheet);
+  color: var(--ui-link);
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-modes,.vlt-filters,.vlt-filter-row) button:is([aria-pressed=true],.is-active) {
+  background: var(--ui-action);
+  color: var(--ui-on-action);
+  border-color: var(--ui-action);
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-week-chart,.vlt-month-chart,.vlt-span-chart) :is(table,th,td,.vlt-week-section-label) {
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-week-chart,.vlt-month-chart,.vlt-span-chart) :is(thead,.vlt-week-section-label) {
+  background: var(--ui-raised);
+  color: var(--ui-copy);
+}

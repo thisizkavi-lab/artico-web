@@ -1,0 +1,47 @@
+.vch {
+  margin:10px 0 15px; padding:9px;
+  background:var(--vocab-card-frame); border:1px solid var(--vocab-card-rule); border-radius:var(--vocab-card-radius);
+}
+.aw-app.is-english-pilot .vl-detail-page .vch h3 { font-size:15px; margin:0 0 6px; font-weight:720; }
+.vch-tabs {
+  display:flex; flex-wrap:wrap; gap:4px; margin-bottom:6px;
+}
+.vch :is(.vch-tabs button,.vch-move,.vch-next) {
+  min-height:44px; min-width:0; border:1px solid var(--vocab-card-rule); border-radius:7px;
+  padding:5px 8px; color:var(--vocab-card-ink); background:var(--vocab-card-surface);
+  cursor:pointer; text-align:start; font:inherit; font-size:12px; line-height:1.36; font-weight:680;
+}
+.vch-tabs button[aria-pressed=true],.vch-move { background:var(--vocab-card-active); color:var(--vocab-card-link); }
+.vch-move:disabled { cursor:default; opacity:.7; }
+.vch-stage { background:#faf8f3; border-radius:8px; overflow:hidden; }
+.vch-stage svg { display:block; width:100%; max-height:313px; }
+.vch-controls { display:flex; align-items:center; flex-wrap:wrap; gap:4px; margin-top:6px; }
+.vch-controls div { flex:1 1 170px; }
+.vch-controls p { margin:0; font-size:13px; line-height:1.38; }
+.vch-controls div span { font-size:11px; color:var(--vocab-card-muted); }
+.aw-app.is-english-pilot .vch-controls .artico-speak { width:44px; height:44px; color:var(--vocab-card-link); }
+.vch-handle { transform-origin:135px 82px; }
+.vch-handle[data-frame="1"] { transform:rotate(-10deg) translateX(8px); }
+.vch-handle[data-frame="2"] { transform:rotate(-3deg) translateX(-5px); }
+.vch-handle[data-frame="1"][data-task=mop] { transform:rotate(-5deg) translateX(14px); }
+.vch-handle[data-frame="2"][data-task=mop] { transform:rotate(-8deg) translateX(4px); }
+.vch-reach[data-frame="1"] { transform:translateX(17px) skewX(-7deg); }
+.vch-reach[data-frame="2"] { transform:translateX(4px); }
+.vch-mess[data-frame="1"] { transform:translateX(-15px) scaleX(.96); }
+.vch-mess[data-frame="2"] { transform:translateX(-38px) scaleX(.9); }
+.vch-splash[data-frame="2"],.vch-spots[data-frame="2"] { opacity:.04; }
+.vch-handle[data-playing=true] { animation:vch-sweep 1.5s ease-in-out both; }
+.vch-handle[data-playing=true][data-task=mop] { animation-name:vch-mop; }
+.vch-reach[data-playing=true] { animation:vch-wipe 1.5s ease-in-out both; }
+.vch-mess[data-playing=true] { animation:vch-crumbs 1.5s ease-out both; }
+.vch-splash[data-playing=true],.vch-spots[data-playing=true] { animation:vch-clear 1.5s ease-out both; }
+@keyframes vch-sweep { 0%{transform:none} 39%{transform:rotate(-11deg) translateX(8px)} 82%,100%{transform:rotate(-3deg) translateX(-5px)} }
+@keyframes vch-mop { 0%{transform:none} 33%{transform:rotate(-5deg) translateX(14px)} 64%{transform:rotate(-7deg) translateX(-3px)} 100%{transform:rotate(-8deg) translateX(4px)} }
+@keyframes vch-wipe { 0%{transform:none} 52%{transform:translateX(18px) skewX(-7deg)} 100%{transform:translateX(4px)} }
+@keyframes vch-crumbs { 0%,40%{transform:none} 70%,100%{transform:translateX(-38px) scaleX(.9)} }
+@keyframes vch-clear { 0%,39%{opacity:1} 75%,100%{opacity:.04} }
+@media(prefers-reduced-motion:reduce) {.vch [data-playing=true] { animation:none; }}
+.aw-app[data-motion=reduced] .vch [data-playing=true] { animation:none; }
+
+.vch-card-art { display:grid; place-items:center; width:100%; height:100%; }
+.vch-card-art svg { display:block; width:100%; height:100%; }

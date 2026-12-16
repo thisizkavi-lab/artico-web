@@ -1,0 +1,15 @@
+.kc-slice .kc-forearm { transform-origin: 157px 111px; }
+.kc-stir .kc-forearm { transform-origin: 158px 111px; }
+.kc-swirl { transform-origin: 207px 122px; }
+.vv-stage.is-in-view .kc-slice .kc-forearm { animation: artico-cook-slice 2.5s ease-in-out infinite; }
+.vv-stage.is-in-view .kc-new-slice { animation: artico-cook-new-slice 2.5s ease-in-out infinite; }
+.vv-stage.is-in-view .kc-stir .kc-forearm { animation: artico-cook-stir 1.8s ease-in-out infinite; }
+.vv-stage.is-in-view .kc-swirl { animation: artico-cook-swirl 1.8s ease-in-out infinite; }
+@keyframes artico-cook-slice { 0%,100% { transform: rotate(-5deg); } 38%,56% { transform: rotate(11deg); } 74% { transform: rotate(-1deg); } }
+@keyframes artico-cook-new-slice { 0%,32% { opacity: 0; transform: translateX(-12px); } 52%,94% { opacity: 1; transform: translateX(0); } }
+@keyframes artico-cook-stir { 0%,100% { transform: translateX(-4px) rotate(-7deg); } 27% { transform: translate(4px,-2px) rotate(2deg); } 54% { transform: translate(10px,1px) rotate(6deg); } 78% { transform: translate(4px,3px) rotate(2deg); } }
+@keyframes artico-cook-swirl { 0%,100% { transform: translateX(-2px) scaleX(.91); } 50% { transform: translateX(3px) scaleX(1.08); } }
+@media(prefers-reduced-motion:reduce) {
+  .vv-stage.is-in-view :is(.kc-forearm,.kc-new-slice,.kc-swirl) { animation: none !important; }
+}
+.aw-app[data-motion=reduced] .vv-stage.is-in-view :is(.kc-forearm,.kc-new-slice,.kc-swirl) { animation: none !important; }

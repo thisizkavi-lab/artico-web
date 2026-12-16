@@ -206,7 +206,7 @@ function Stage({term,playing,onDone}) {
   </svg>
 }
 
-export default function VocabularyBodyMotion({term, practice=false, japanese=false}) {
+export default function VocabularyBodyMotion({term, practice=false, japanese=false, still=false}) {
   const host=useRef(null)
   const started=useRef(false)
   const [playing,setPlaying]=useState(false)
@@ -214,7 +214,7 @@ export default function VocabularyBodyMotion({term, practice=false, japanese=fal
   const play=()=>{setCycle(n=>n+1);setPlaying(true)}
   useEffect(()=>{
     const node=host.current
-    if(!node || started.current || typeof IntersectionObserver==='undefined')return
+    if(still || !node || started.current || typeof IntersectionObserver==='undefined')return
     const observer=new IntersectionObserver(entries=>{
       if(entries.some(entry=>entry.isIntersecting && entry.intersectionRatio>=.35)){
         started.current=true
@@ -224,10 +224,10 @@ export default function VocabularyBodyMotion({term, practice=false, japanese=fal
     },{threshold:[.35]})
     observer.observe(node)
     return ()=>observer.disconnect()
-  },[])
+  },[still])
   return <span ref={host} className="bm-motion-frame">
     <Stage key={cycle} term={term} playing={playing} onDone={()=>setPlaying(false)}/>
-    {!practice && <button type="button" className="bm-replay" onClick={play}
+    {!still && !practice && <button type="button" className="bm-replay" onClick={play}
       aria-label={(japanese?'もう一度再生: ':'Replay animation: ')+term}
       title={japanese?'もう一度再生':'Replay animation'}>
       <span aria-hidden="true">↻</span>

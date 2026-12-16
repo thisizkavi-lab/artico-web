@@ -1,4 +1,5 @@
 import React from 'react'
+import './lesson59-chair-motion.css'
 import {
   DirectionArrow,
   GroundShadow,
@@ -25,6 +26,45 @@ function Limb({ d, color = '#fbd3b4', width = 9.2, border = 2.3 }) {
       <path d={d} stroke="#1e2f47" strokeWidth={width + border * 2} strokeLinecap="round" strokeLinejoin="round" fill="none" />
       <path d={d} stroke={color} strokeWidth={width} strokeLinecap="round" strokeLinejoin="round" fill="none" />
     </g>
+  )
+}
+
+// A single articulated figure shows the opposite verbs; feet and chair stay
+// anchored, while knees, hips, torso, head, and arm move together.
+function ChairAction({ rises = false }) {
+  const color = rises ? '#16a34a' : '#285bcc'
+  const pose = rises ? {
+    rear: 'M 168 105 L 168 128 L 166 154',
+    near: 'M 160 105 L 159 128 L 154 154',
+    torso: 'M 151 69 L 170 69 L 173 109 L 151 109 Z',
+    arm: 'M 154 75 L 147 91 L 148 108',
+  } : {
+    rear: 'M 195 117 L 169 123 L 166 154',
+    near: 'M 188 117 L 156 122 L 154 154',
+    torso: 'M 171 76 L 189 73 L 199 117 L 178 119 Z',
+    arm: 'M 177 81 L 163 99 L 150 104',
+  }
+  return (
+    <VocabSvgCanvas bg={rises ? '#f0fdf4' : '#f4f8fd'}>
+      <g className={rises ? 'vv59-action vv59-rise' : 'vv59-action vv59-sit'}>
+        <GroundShadow cx={167} cy={164} rx={66} ry={7} />
+        <FloorLine x1={63} x2={249} y={161} color={rises ? '#b6e4cc' : '#cbd5e1'} />
+        <path d="M 186 127 V 159 M 213 72 Q 217 71 217 78 V 159" stroke="#85532c" strokeWidth="5" fill="none" strokeLinecap="round" />
+        <path d="M 211 74 Q 221 68 229 74 L 228 94 Q 219 97 213 95 Z" fill="#e7b784" stroke="#6f442c" strokeWidth="2.1" strokeLinejoin="round" />
+        <rect x="179" y="120" width="43" height="8" rx="3.5" fill="#cf9a68" stroke="#6f442c" strokeWidth="2.2" />
+        <path d={rises ? 'M 107 119 C 103 106 103 91 108 76 M 99 83 L 108 74 L 114 86' : 'M 108 75 C 103 91 103 108 107 121 M 99 114 L 108 123 L 114 111'} stroke={color} strokeWidth="2.9" strokeOpacity=".75" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        <g className="vv59-rear-leg"><Limb d={pose.rear} color="#345284" width={8.5} border={1.8} /></g>
+        <Shoe cx={164} cy={156} dir={-1} color="#23477c" />
+        <g className="vv59-near-leg"><Limb d={pose.near} color="#496aa3" width={9.4} border={2} /></g>
+        <Shoe cx={151} cy={157} dir={-1} color={color} />
+        <path className="vv59-torso" d={pose.torso} fill={rises ? '#32a87a' : '#5088dc'} stroke="#1e2f47" strokeWidth="2.3" strokeLinejoin="round" />
+        <g className="vv59-arm"><Limb d={pose.arm} width={7.5} border={1.8} /></g>
+        <g className="vv59-head" transform={rises ? 'translate(160 53)' : 'translate(176 59)'}>
+          <path d="M -4 9 H 4 V 17 H -4 Z" fill="#dfa378" stroke="#1e2f47" strokeWidth="1.8" />
+          <HeadFront cx={0} cy={0} r={13.4} hair="#1e2f47" lookX={-1.8} />
+        </g>
+      </g>
+    </VocabSvgCanvas>
   )
 }
 
@@ -1031,7 +1071,9 @@ const GROUP_0_1_2 = {
   ),
 
   'sit down': () => (
-    <VocabSvgCanvas bg="#f4f8fd">
+    <>
+    <span className="vv59-study-only"><ChairAction /></span>
+    <span className="vv59-legacy-only"><VocabSvgCanvas bg="#f4f8fd">
       <GroundShadow cx={162} cy={165} rx={78} ry={8} />
       <FloorLine x1={38} x2={266} y={162} color="#cbd5e1" />
 
@@ -1059,11 +1101,14 @@ const GROUP_0_1_2 = {
         <path d="M 88 54 Q 88 104 128 118" stroke="#285bcc" strokeWidth="4" strokeLinecap="round" fill="none" />
         <path d="M 118 122 L 131 119 L 124 108" stroke="#285bcc" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
       </g>
-    </VocabSvgCanvas>
+    </VocabSvgCanvas></span>
+    </>
   ),
 
   'stand up': () => (
-    <VocabSvgCanvas bg="#f0fdf4">
+    <>
+    <span className="vv59-study-only"><ChairAction rises /></span>
+    <span className="vv59-legacy-only"><VocabSvgCanvas bg="#f0fdf4">
       <GroundShadow cx={156} cy={165} rx={82} ry={8} />
       <FloorLine x1={38} x2={266} y={162} color="#bbf7d0" />
 
@@ -1093,7 +1138,8 @@ const GROUP_0_1_2 = {
         <path d="M 134 114 Q 144 64 166 56" stroke="#16a34a" strokeWidth="4" strokeLinecap="round" fill="none" />
         <path d="M 156 52 L 169 55 L 162 67" stroke="#16a34a" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
       </g>
-    </VocabSvgCanvas>
+    </VocabSvgCanvas></span>
+    </>
   ),
 
   /* ========================================================================

@@ -8,6 +8,10 @@ import japaneseGroups from './vocabularyGroupJapanese.json'
 // historical dictionaries were not always sense-aware (e.g., "fall" and "light").
 const glossary = { ...aToM, ...nToZ, ...reviewed, ...common };
 const contextual = {
+ // In Lesson 20, step siblings share a family by marriage, not a parent.
+ '20:stepbrother':'親の再婚相手の息子',
+ '20:stepsister':'親の再婚相手の娘',
+ '20:partner':'パートナー・恋人',
  '3:morning / in the morning':'朝／午前に',
  '3:noon':'正午', '3:midday':'正午ごろ', '3:afternoon / in the afternoon':'午後／午後に',
  '3:evening / in the evening':'夕方・夜／夕方に',

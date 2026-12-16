@@ -104,7 +104,7 @@
   .vl02-vocab-table thead th:nth-child(2) { width: 65%; }
   .vl02-vocab-table.has-art thead th:first-child { width: 37%; }
   .vl02-vocab-table.has-art thead th:nth-child(2) { width: 63%; }
-  .vl02-vocab-table thead th:last-child,
+  .vl02-vocab-table thead .vl02-meaning-header,
   .vl02-vocab-table .vl02-ja-cell { display: none; }
   .vl02-vocab-table tbody td { padding: 10px; font-size: 12px; }
   .vl02-vocab-table .vl02-en-value { font-size: 12px; }
@@ -123,3 +123,23 @@
 @media (prefers-reduced-motion: reduce) {
   .vl02-recall-answer { transition: none; }
 }
+
+/* Match the shell theme, without tinting the numeric diagrams themselves. */
+.aw-app.is-english-pilot .vl-detail-page .vl02-table-wrap {
+  background:var(--vocab-card-surface);border-color:var(--vocab-card-rule);
+}
+.aw-app.is-english-pilot .vl-detail-page .vl02-vocab-table thead th,
+.aw-app.is-english-pilot .vl-detail-page .vl02-visual-key {
+  background:var(--vocab-card-frame);border-color:var(--vocab-card-rule);color:var(--vocab-card-ink);
+}
+.aw-app.is-english-pilot .vl-detail-page .vl02-vocab-table tbody td {
+  color:var(--vocab-card-ink);border-color:var(--vocab-card-rule);
+}
+.aw-app.is-english-pilot .vl-detail-page .vl02-vocab-table tbody tr:nth-child(even) {
+  background:var(--vocab-card-frame);
+}
+.aw-app.is-english-pilot .vl-detail-page .vl02-vocab-table tbody tr:not(:last-child),
+.aw-app.is-english-pilot .vl-detail-page .vl02-vocab-table tbody tr:not(:last-child)>* {border-color:var(--vocab-card-rule);}
+.aw-app.is-english-pilot .vl-detail-page .vl02-vocab-table .vl02-en-value {color:var(--vocab-card-ink);}
+.aw-app.is-english-pilot .vl-detail-page .vl02-vocab-table .vl02-cue-value {color:var(--vocab-card-link);}
+.aw-app.is-english-pilot .vl-detail-page .vl02-vocab-table :is(.vl02-ja-cell,.vl02-mobile-ja) {color:var(--vocab-card-muted);}

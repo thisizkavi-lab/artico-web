@@ -4,10 +4,14 @@ import catalog from './vocabularyCatalog.json'
 import { countries, placePhrases, placeWords } from './vocabularyLesson01'
 import { numberGroups } from './vocabularyLesson02'
 import { vocabularyJapanese } from './vocabularySupport'
+import { vocabularyStudyGloss } from './vocabularyStudyLocale'
+
+export { vocabularyStudyGloss }
 
 const topicByLesson = new Map(topics.map((t) => [t.sourceLesson, t]))
 
 let cachedIndex = null
+const cachedGlosses = new Map()
 
 function normalize(value) {
   return String(value || '')
@@ -24,7 +28,8 @@ export function buildVocabularySearchIndex() {
   const entries = []
   const seen = new Set()
 
-  const add = ({ term, ja = '', note = '', group = '', lesson, cue = '' }) => {
+  const add = ({ term, ja = '', note = '', group = '', lesson, cue = '', canonical = '' }) => {
+    if (typeof term !== 'string') return
     const cleanTerm = String(term || '').trim()
     if (!cleanTerm || !lesson) return
     const normTerm = normalize(cleanTerm)
@@ -45,6 +50,7 @@ export function buildVocabularySearchIndex() {
       lessonTopic: meta?.topic || '',
       lessonJa: meta?.ja || '',
       term: cleanTerm,
+      canonical: canonical || undefined,
       ja: cleanJa,
       note: cleanNote,
       group: cleanGroup,
@@ -111,12 +117,22 @@ export function buildVocabularySearchIndex() {
       }
     }
   }
+  // The body atlas adds these real, recorded distinctions to its word bank
+  // without replacing the original organized source.
+  for (const term of ['eyelid','pupil','iris']) add({ term, lesson: 14, group: 'The head and face' })
 
   // Backfill any remaining terms from vocabularyCatalog so all 4,200+ items are searchable
   for (const topic of catalog.topics || []) {
-    const allTerms = [...(topic.core || []), ...(topic.extra || []), ...(topic.variants || [])]
+    const allTerms = [...(topic.core || []), ...(topic.extra || [])]
     for (const term of allTerms) {
       add({ term, lesson: topic.sourceLesson })
+    }
+    for (const variant of topic.variants || []) {
+      if (typeof variant === 'string') {
+        add({ term: variant, lesson: topic.sourceLesson })
+      } else if (variant?.from) {
+        add({ term: variant.from, canonical: variant.to, note: variant.note, lesson: topic.sourceLesson })
+      }
     }
   }
 
@@ -124,16 +140,17 @@ export function buildVocabularySearchIndex() {
   return cachedIndex
 }
 
-function scoreEntry(entry, q, tokens) {
+function scoreEntry(entry, q, tokens, j) {
   let score = 0
   const t = entry._term
-  const j = entry._ja
   const c = entry._cue
 
   if (t === q || (j && j === q) || (c && c === q)) {
     return 1000
   }
-  if (t.startsWith(q) || (j && j.startsWith(q)) || (c && c.startsWith(q))) {
+  if (j && j.startsWith(q) && !/[\p{L}\p{M}\p{N}]/u.test(Array.from(j.slice(q.length))[0] || '')) {
+    score = 820
+  } else if (t.startsWith(q) || (j && j.startsWith(q)) || (c && c.startsWith(q))) {
     score = 800
   } else if (entry._termParts.some((part) => part === q)) {
     score = 720
@@ -160,20 +177,26 @@ function scoreEntry(entry, q, tokens) {
   // Prefer cleaner shorter terms and items with definitions/Japanese on ties
   score -= Math.min(40, t.length * 0.4)
   if (entry.note) score += 12
-  if (entry.ja) score += 8
+  if (j) score += 8
   return score
 }
 
-export function searchVocabularyWords(query, { limit = 60 } = {}) {
+export function searchVocabularyWords(query, { limit = 60, lang = 'en' } = {}) {
   const q = normalize(query)
   if (!q) return { items: [], total: 0 }
 
   const tokens = q.split(' ').filter(Boolean)
   const index = buildVocabularySearchIndex()
   const ranked = []
+  const selectedGloss = ['ne', 'zh', 'ko'].includes(lang)
+  if (selectedGloss && !cachedGlosses.has(lang)) {
+    cachedGlosses.set(lang,index.map(entry => normalize(vocabularyStudyGloss(entry.term,entry.lesson,lang))))
+  }
+  const glosses = selectedGloss && cachedGlosses.get(lang)
 
-  for (const entry of index) {
-    const s = scoreEntry(entry, q, tokens)
+  for (let i=0;i<index.length;i++) {
+    const entry = index[i]
+    const s = scoreEntry(entry, q, tokens, glosses ? glosses[i] : entry._ja)
     if (s > 0) ranked.push({ entry, score: s })
   }
 

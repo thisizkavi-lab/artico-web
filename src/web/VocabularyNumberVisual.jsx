@@ -26,7 +26,7 @@ function FractionDisc({ x, y = 24, r = 18, numerator, denominator }) {
         const start = -90 + (360 * i / denominator)
         const end = start + 360 / denominator
         return <path key={i} d={sector(x, y, r, start, end)}
-          fill={i < numerator ? ink : pale} stroke="#fff" strokeWidth="1.4" />
+          fill={i < numerator ? ink : pale} stroke="#fff" strokeWidth="1.4" data-fraction-section={i+1} data-section-shaded={i<numerator} />
       })}
     <circle cx={x} cy={y} r={r} fill="none" stroke={edge} strokeWidth="1.3" />
   </g>
@@ -50,7 +50,7 @@ function Dots({ count }) {
 function Fractions({ term }) {
   const diagrams = {
     'whole / a whole': { label: 'One complete, shaded circle', parts: [[64, 1, 1]] },
-    'fractions / a fraction': { label: 'A circle divided into two equal parts', parts: [[64, 1, 2]] },
+    'fractions / a fraction': { label: 'Two examples of fractions: one fourth and two thirds', parts: [[42, 1, 4], [86, 2, 3]] },
     'half / a half / one half': { label: 'One of two equal parts is shaded', parts: [[64, 1, 2]] },
     'a third / one third': { label: 'One of three equal parts is shaded', parts: [[64, 1, 3]] },
     'two thirds': { label: 'Two of three equal parts are shaded', parts: [[64, 2, 3]] },
@@ -62,7 +62,7 @@ function Fractions({ term }) {
   if (term === 'full') {
     return <svg className="vl02-number-svg" viewBox="0 0 128 48" role="img" aria-label="A container filled to the top">
       <rect x="45" y="5" width="38" height="38" rx="5" fill="#f7f9fc" />
-      <rect x="48" y="8" width="32" height="32" rx="2" fill={ink} opacity=".9" />
+      <path d="M46 6H82V40Q82 43 79 43H49Q46 43 46 40Z" fill={ink} opacity=".9"/>
       <path d="M45 5 V40 Q45 44 49 44 H79 Q83 44 83 40 V5"
         fill="none" stroke={edge} strokeWidth="2" strokeLinecap="round" />
     </svg>
@@ -90,10 +90,10 @@ function PercentGrid({ value }) {
       const fraction = Math.max(0, Math.min(1, value - i))
       const x = 38 + (i % 10) * 5.4
       const y = 0.4 + Math.floor(i / 10) * 4.65
-      return <g key={i}>
+      return <g key={i} data-percent-cell={i+1}>
         <rect x={x} y={y} width="4.4" height="3.7" rx=".55" fill={pale} />
         {fraction > 0 && <rect x={x} y={y} width={4.4 * fraction}
-          height="3.7" rx={fraction === 1 ? .55 : 0} fill={ink} />}
+          height="3.7" rx={fraction === 1 ? .55 : 0} fill={ink} data-filled-fraction={fraction} />}
       </g>
     })}
   </g>

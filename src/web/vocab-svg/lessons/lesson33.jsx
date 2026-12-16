@@ -1,4 +1,5 @@
 import React from 'react'
+import VocabularyKitchenAction from '../VocabularyKitchenAction'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -47,7 +48,7 @@ function GasFlame({ cx, cy, scale = 1 }) {
   )
 }
 
-export const LESSON_VECTORS = {
+const previousLessonVectors = {
   /* ========================================================================
      Group 0: Places and people
      ======================================================================== */
@@ -2073,4 +2074,11 @@ export const LESSON_VECTORS = {
   ),
 }
 
+// Keep the original catalog and its other illustrations. These two verbs use
+// the same visible actor so learners can compare slicing with stirring.
+export const LESSON_VECTORS = {
+  ...previousLessonVectors,
+  slice: () => <VocabularyKitchenAction action="slice" />,
+  stir: () => <VocabularyKitchenAction action="stir" />,
+}
 export default LESSON_VECTORS

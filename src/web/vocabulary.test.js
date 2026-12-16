@@ -6,6 +6,7 @@ import { getLessonNavigation } from './pathway.js'
 import { countries, placePhrases, placeWords, regions } from './vocabularyLesson01.js'
 import { numberGroups } from './vocabularyLesson02.js'
 import { vocabularySpokenText } from './vocabularySpokenText.js'
+import { vocabularyStudyObject, vocabularyStudyObjectCovers } from './vocabularyStudyGrouping.js'
 
 const source=JSON.parse(readFileSync(new URL('./vocabularyCatalog.json',import.meta.url),'utf8'))
 const topics=JSON.parse(readFileSync(new URL('./vocabularyTopics.json',import.meta.url),'utf8'))
@@ -81,7 +82,8 @@ test('Chapter 146 Vocabulary supports a directory and direct routes for all 78 l
   assert.match(ui,/topics\.map/)
   assert.doesNotMatch(ui,/This lesson is being prepared/)
   assert.match(ui,/<VocabularyTopicLesson key=\{topic\.sourceLesson\}/)
-  assert.match(ui,/topicHref\(next\.sourceLesson\)/)
+  assert.match(ui,/\[\[previous,'previous'\],\[next,'next'\]\]/)
+  assert.match(ui,/topicHref\(target\.sourceLesson\)/)
   assert.match(ui,/topic\.sourceLesson === 1/)
   assert.match(ui,/topic\.sourceLesson === 2/)
   assert.match(ui,/VocabularyCountriesLesson/)
@@ -172,9 +174,9 @@ test('Grouped source vocabulary covers every remaining lesson with the original 
   assert.ok(grouped.lessons.find(lesson=>lesson.sourceLesson===78).groups.some(group=>group.items.some(entry=>entry[0]==='genetic engineering')))
   const view=readFileSync(new URL('./VocabularyTopicLesson.jsx',import.meta.url),'utf8')
   const style=readFileSync(new URL('./vocabulary-topic.css',import.meta.url),'utf8')
-  assert.match(view,/vocabularyVisual\(term, lesson\)/)
-  assert.match(view,/aria-pressed=\{mode === 'study'\}/)
-  assert.match(view,/aria-pressed=\{mode === 'practice'\}/)
+  assert.match(view,/vocabularyVisual\(term,topic\)/)
+  assert.match(view,/data-study-term=\{term\}/)
+  assert.doesNotMatch(view,/VocabularyAdaptiveStudy|vlt-filters/)
   assert.match(style,/@media\(max-width:620px\)/)
 })
 
@@ -191,9 +193,9 @@ test('Lesson 03 groups weekdays and weekend with their written abbreviations', (
     ['Monday', 'Mon'], ['Tuesday', 'Tue'], ['Wednesday', 'Wed'],
     ['Thursday', 'Thu'], ['Friday', 'Fri'], ['Saturday', 'Sat'], ['Sunday', 'Sun'],
   ]) assert.ok(view.includes(`name: '${day}', short: '${short}'`))
-  assert.match(view, /topic\.sourceLesson === 3 && group\.index === 1/)
-  assert.match(view, /isDaysChart && mode === 'study'/)
-  assert.match(view, /WeekDaysChart japanese=\{japanese\}/)
+  assert.equal(vocabularyStudyObject(3,1),'week')
+  assert.ok(lesson.groups[1].items.every(([term])=>vocabularyStudyObjectCovers(3,1,term)))
+  assert.match(view, /WeekDaysChart lang=\{lang\}/)
   assert.match(view, /vlt-week-day-short/)
   const style = readFileSync(new URL('./vocabulary-topic.css', import.meta.url), 'utf8')
   assert.match(style, /vlt-week-section\.is-weekend/)
@@ -220,7 +222,8 @@ test('Lesson 03 displays twelve months with their written abbreviations but no d
   assert.match(chart, /<th scope="col">#<\/th>/)
   assert.match(chart, /<MonthsOfYearChart|function MonthsOfYearChart/)
   assert.doesNotMatch(chart, /daysInMonth|daysPerMonth|28\/29|31 days|30 days/)
-  assert.match(view, /isMonthsChart && mode === 'study'/)
+  assert.equal(vocabularyStudyObject(3,2),'months')
+  assert.ok(months.every(term=>vocabularyStudyObjectCovers(3,2,term)))
   const style = readFileSync(new URL('./vocabulary-topic.css', import.meta.url), 'utf8')
   assert.match(style, /vlt-month-table/)
   assert.match(style, /@media\(max-width:620px\)/)
@@ -237,41 +240,30 @@ test('Lesson 03 displays every original time span as a coherent equivalence tabl
     'century', 'millennium / millennia',
   ])
   const view = readFileSync(new URL('./VocabularyTopicLesson.jsx', import.meta.url), 'utf8')
-  const table = view.slice(view.indexOf('const timeSpanEquivalents'), view.indexOf('function Visual({visual})'))
+  const table = view.slice(view.indexOf('const timeSpanEquivalents'), view.indexOf('function Visual({visual,'))
   for (const term of terms) assert.ok(table.includes(term), 'Missing unit: ' + term)
   for (const equivalent of ['60 seconds', '60 minutes', '24 hours', '7 days',
     '14 days', '28–31 days', '12 months', '10 years', '100 years', '1,000 years',
   ]) assert.ok(table.includes(equivalent), 'Missing equivalence: ' + equivalent)
   assert.match(table, /items\.map\(\(\[term\]\)/)
   assert.match(table, /<th scope="row"/)
-  assert.match(view, /isTimeSpansTable && mode === 'study'/)
-  assert.match(view, /<TimeSpansTable items=\{cards\} japanese=\{japanese\}/)
+  assert.equal(vocabularyStudyObject(3,4),'time-spans')
+  assert.ok(terms.every(term=>vocabularyStudyObjectCovers(3,4,term)))
+  assert.match(view, /<TimeSpansTable items=\{group\.items\} lang=\{lang\}/)
   const style = readFileSync(new URL('./vocabulary-topic.css', import.meta.url), 'utf8')
   assert.match(style, /vlt-span-table/)
   assert.match(style, /@media\(max-width:620px\)/)
 })
 
 
-test('Lesson 03 uses an ordered frequency chart and keeps specific-interval cards',()=>{
+test('Lesson 03 frequency expressions remain separate Study cards in the authored order',()=>{
   const lesson=JSON.parse(readFileSync(new URL('./vocabularyOrganized.json',import.meta.url),'utf8'))
     .lessons.find(item=>item.sourceLesson===3)
   const terms=lesson.groups[5].items.map(([term])=>term)
-  const relative=['always','usually','often','sometimes','rarely / seldom','never']
-  assert.deepEqual(terms.slice(0,6),relative)
+  assert.deepEqual(terms.slice(0,6),['always','usually','often','sometimes','rarely / seldom','never'])
   assert.equal(terms.length,15)
-  const view=readFileSync(new URL('./VocabularyTopicLesson.jsx',import.meta.url),'utf8')
-  const chart=view.slice(view.indexOf('const relativeFrequency'),view.indexOf('function VocabCard('))
-  for(const term of relative) assert.ok(chart.includes("term:'"+term+"'"),'Missing frequency: '+term)
-  assert.match(chart,/From most frequent to least frequent/)
-  assert.match(chart,/not a percentage scale/)
-  assert.match(chart,/intervals\.map/)
-  assert.match(chart,/<VocabCard/)
-  assert.match(chart,/<span lang="en">\{level\.label\}<\/span>/)
-  assert.match(view,/isFrequencyScale && mode === 'study'/)
-  assert.match(view,/<FrequencyScale items=\{cards\} japanese=\{japanese\}/)
-  const style=readFileSync(new URL('./vocabulary-topic.css',import.meta.url),'utf8')
-  assert.match(style,/\.vlt-frequency-bars/)
-  assert.match(style,/@media\(max-width:620px\)/)
+  assert.equal(vocabularyStudyObject(3,5),null)
+  assert.ok(terms.every(term=>!vocabularyStudyObjectCovers(3,5,term)))
 })
 
 
@@ -307,6 +299,8 @@ test('Vocabulary uses recorded audio and keeps pronunciation labels intact', () 
   const button = readFileSync(new URL('./RecordedVocabularyButton.jsx', import.meta.url), 'utf8')
   assert.match(view, /VocabularyAudioScope/)
   assert.match(button, /recordedClip\(group, text\)/)
+  assert.match(button, /recordedClip\(fallbackGroup, text\)/)
+  assert.match(button, /\[id, fallbackGroup\]/)
   assert.match(button, /recordedSpeechPosition\(id\)/)
   assert.match(button, /This recording is being prepared/)
   assert.doesNotMatch(view, /VoiceSettings|KokoroSpeakButton|vocabularyVoiceMode/)
@@ -319,16 +313,16 @@ test('Route code preserves lazy app navigation', () => {
   assert.match(app, /Courses: lazy\(/)
 })
 
-test('Vocabulary topics and group headings have pronunciation controls', () => {
+test('Vocabulary topics and individual cards retain pronunciation controls', () => {
   const topicUi=readFileSync(new URL('./VocabularyTopicLesson.jsx',import.meta.url),'utf8')
   const overviewUi=readFileSync(new URL('./Vocabulary.jsx',import.meta.url),'utf8')
   const numbersUi=readFileSync(new URL('./VocabularyNumbersLesson.jsx',import.meta.url),'utf8')
   const countriesUi=readFileSync(new URL('./VocabularyCountriesLesson.jsx',import.meta.url),'utf8')
   const groupJapanese=JSON.parse(readFileSync(new URL('./vocabularyGroupJapanese.json',import.meta.url),'utf8'))
   assert.equal(groupJapanese['5'][0],'色')
-  assert.match(topicUi,/term !== 'colors'/)
-  assert.match(topicUi,/RecordedVocabularyButton text=\{group\.title\}/)
-  assert.match(topicUi,/lang="ja">色<\/p>/)
+  assert.match(topicUi,/term!=='colors'/)
+  assert.match(topicUi,/<StudyAudio term=\{term\} topic=\{topic\} lang=\{lang\}/)
+  assert.match(topicUi,/vocabularyStudyGroupTitle\(number,index,lang\)/)
   assert.match(overviewUi,/RecordedVocabularyButton text=\{topic\.topic\}/)
   assert.match(numbersUi,/RecordedVocabularyButton text=\{group\.en\}/)
   assert.match(countriesUi,/RecordedVocabularyButton text="Countries and nationalities"/)
@@ -349,7 +343,7 @@ test('Lesson 05 colors use reference-style SVG swatches only in the color group'
   assert.match(swatch, /<svg[\s\S]*viewBox="0 0 240 200"/)
   assert.doesNotMatch(swatch, /<text/)
   assert.match(topic, /<VocabularyColorSwatch color=\{visual\.color\} variant=\{visual\.variant\} \/>/)
-  assert.match(topic, /className="vlt-grid"/)
+  assert.match(topic, /className="vlt-grid vsc-grid"/)
   assert.match(support, /'5:yellow':'黄色'/)
   assert.match(style, /\.vlt-color-swatch\{display:block;width:100%;height:100%\}/)
 })
@@ -367,4 +361,86 @@ test('Vocabulary directory provides lazy full-library search across all 78 lesso
   assert.match(search, /export function filterVocabularyTopics/)
   assert.match(css, /\.vl-search-box/)
   assert.match(css, /\.vl-word-hit/)
+})
+
+test('Every authored Vocabulary topic has one original, distinguishable directory stamp', async () => {
+  const { vocabularyTopicStamps } = await import('./vocabularyTopicStamps.js')
+  const { vocabularyDirectoryCopy, vocabularyCount, vocabularyLessonNumber } = await import('./vocabularyDirectoryCopy.js')
+  const ids = topics.map(topic => topic.sourceLesson)
+  assert.deepEqual(Object.keys(vocabularyTopicStamps).map(Number), ids)
+  const stamps = ids.map(number => vocabularyTopicStamps[number])
+  assert.equal(new Set(stamps.map(icon => icon.name)).size, ids.length)
+  assert.equal(new Set(stamps.map(icon => JSON.stringify(icon.shapes))).size, ids.length)
+  for (const icon of stamps) {
+    assert.ok(icon.shapes.length >= 3 && icon.shapes.length <= 12, icon.name)
+    assert.ok(icon.shapes.every(([tag, attr]) => ['path','circle','rect','ellipse'].includes(tag) && !('href' in attr)))
+  }
+  const lesson9 = { en:'Lesson 9', ja:'レッスン9', ne:'पाठ ९', zh:'第9课', ko:'9과' }
+  for (const [lang, title] of Object.entries(lesson9)) {
+    assert.equal(vocabularyLessonNumber(9, lang), title)
+    assert.ok(vocabularyDirectoryCopy(lang).search)
+    assert.ok(vocabularyCount(78, vocabularyDirectoryCopy(lang).topics, lang))
+  }
+})
+
+test('Vocabulary 01’s world atlas covers the UN roster, marine features and all original country recordings', () => {
+  const data = JSON.parse(readFileSync(new URL('./vocabularyWorldMapData.json', import.meta.url), 'utf8'))
+  const recordings = JSON.parse(readFileSync(new URL('../../public/audio/artico-course/v1/index/vocab-01.json', import.meta.url), 'utf8'))
+  assert.equal(Object.values(data.countries).filter(x=>x.kind==='member').length,193)
+  assert.equal(Object.values(data.countries).filter(x=>x.kind==='observer').length,2)
+  assert.equal(Object.values(data.countries).filter(x=>['associated','other','territory'].includes(x.kind)).length,15)
+  assert.equal(Object.values(data.waters).filter(x=>x.kind==='ocean').length,5)
+  assert.equal(Object.keys(data.waters).length,39)
+  assert.equal(data.countries.va.kind,'observer')
+  assert.equal(data.countries.ps.kind,'observer')
+  assert.ok(data.countries.va.d && data.countries.va.offset)
+  assert.ok(data.countries.gi.pin.length===2 && !data.countries.gi.d)
+  const phrases = new Set()
+  for (const [key, place] of Object.entries({...data.countries,...data.waters})) {
+    assert.ok(place.name && place.kind && place.examples.length>0,key)
+    assert.ok(place.pin.every(Number.isFinite),key)
+    assert.ok(place.examples.every(sentence=>sentence.length>=16 && sentence.length<170),key)
+    place.examples.forEach(sentence=>phrases.add(sentence))
+  }
+  assert.ok(phrases.size>249)
+  assert.ok(data.waters['water-pacific'].pins.length>1)
+  assert.ok(data.waters['water-mediterranean'].d)
+  assert.ok(data.waters['water-southern'].d)
+  assert.match(data.land, /^M/)
+  assert.ok(data.land.length > 1000)
+  assert.ok(data.countries.sg.offset, 'Singapore must have an overview pin because its outline is tiny')
+  const pairs = new Set()
+  for (const item of countries) {
+    const geometry = data.countries[item.code]
+    assert.match(geometry.d, /^M/)
+    assert.ok(geometry.d.endsWith('Z'))
+    const [x,y] = geometry.pin
+    assert.ok(x > 0 && x < data.width && y > 0 && y < data.height, item.country)
+    const [left,top,right,bottom] = geometry.bounds
+    assert.ok(left < right && top < bottom, item.country)
+    const term = item.country + '. ' + item.nationality
+    assert.ok(recordings.clips[term], term)
+    const [, uri] = recordings.clips[term]
+    assert.ok(readFileSync(new URL('../../public/audio/artico-course/v1/' + uri, import.meta.url)).length > 1000)
+    assert.match(readFileSync(new URL('../../public/assets/vocabulary/flags/' + item.code + '.svg', import.meta.url), 'utf8'), /<svg/)
+    pairs.add(uri)
+  }
+  assert.equal(pairs.size, 34)
+})
+
+test('Atlas camera zoom does not drift away from the wheel anchor, and pan stays bounded', async () => {
+  const { atlasFit, atlasZoomAt, boundAtlasCamera, ATLAS_MAX_ZOOM } = await import('./useAtlasCamera.js')
+  const start = { k:2, x:-280, y:-85 }
+  const keep = atlasZoomAt(start,1.5,420,190)
+  assert.equal(keep.k,3)
+  assert.equal((420-keep.x)/keep.k,(420-start.x)/start.k)
+  assert.equal((190-keep.y)/keep.k,(190-start.y)/start.k)
+  const pinch = atlasZoomAt(start,2,310,240,280,194)
+  assert.equal((310-pinch.x)/pinch.k,(280-start.x)/start.k)
+  assert.equal((240-pinch.y)/pinch.k,(194-start.y)/start.k)
+  assert.deepEqual(boundAtlasCamera({k:0,x:97,y:-127},1000,510),{k:1,x:0,y:0})
+  assert.deepEqual(boundAtlasCamera({k:100,x:-99999,y:82},1000,510),
+    {k:ATLAS_MAX_ZOOM,x:1000*(1-ATLAS_MAX_ZOOM),y:0})
+  assert.ok(atlasFit({ bounds:[478,145,480,148],pin:[479,146] },1000,510).k>=20)
+  assert.ok(atlasFit({ kind:'ocean',pin:[125,350] },1000,510).k>1)
 })

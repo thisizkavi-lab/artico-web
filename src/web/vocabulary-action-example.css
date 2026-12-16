@@ -1,0 +1,24 @@
+.vae { margin:15px 0 13px; min-width:0; }
+.vae-frame { border-radius:10px; overflow:hidden; background:#f5f1e8; }
+.vae-frame svg { display:block; width:100%; max-height:244px; }
+.vae figcaption { margin-top:3px; }
+.vae-caption {
+  display:grid; grid-template-columns:minmax(0,1fr) 44px; align-items:center; min-height:53px;
+  border-bottom:1px solid var(--vocab-card-rule);
+  padding:4px 0 5px;
+}
+.vae-caption[data-selected=true] { border-inline-start:2px solid var(--vocab-card-link); padding-inline-start:8px; }
+.vae-caption p { font-size:13px; line-height:1.4; margin:1px 0 0; color:var(--vocab-card-muted); }
+.vae-term {
+  min-height:28px; border:0; border-radius:4px; padding:0; background:none; color:var(--vocab-card-ink);
+  font:inherit; font-size:16px; line-height:1.35; font-weight:720; text-align:start;
+}
+button.vae-term { cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
+button.vae-term[aria-pressed=true] { color:var(--vocab-card-link); }
+.vae-action {
+  min-height:44px; padding:0; color:var(--vocab-card-link); background:none; border:0; border-radius:3px;
+  font:inherit; font-size:13px; font-weight:700; cursor:pointer; margin-top:1px;
+}
+.aw-app.is-english-pilot .vae-audio { width:44px; height:44px; color:var(--vocab-card-link); }
+.vae :is(button,a):focus-visible { outline:2px solid var(--vocab-card-link); outline-offset:2px; }
+@media(max-width:580px) {.vae-term{min-height:39px;}}

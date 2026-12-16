@@ -17,6 +17,7 @@ import { vocabularyBodyIllustration } from './VocabularyBodyArt'
 import { vocabularyBodySprite } from './vocabularyBodySprite'
 import { vocabularyBodyMotion } from './VocabularyBodyMotion'
 import { hasLessonVectorModule } from './vocab-svg/registry'
+import { vocabularyArtworkKey, vocabularyIsTextFirstArt } from './vocabularyReviewedMedia'
 
 // Lesson 05 uses simple inline SVG swatches, matching the visual reference.
 const colorSwatches = {
@@ -40,10 +41,12 @@ const colorSwatches = {
 // or reviewed PNG illustrations.
 // Dedicated course illustrations take precedence over all legacy art.
 function artworkFor(term, chapter) {
+  if(chapter===11 && ['sweep the floor','mop the floor','wipe down'].includes(term)) return {type:'chore-action',term}
   const bodyMotion = vocabularyBodyMotion(term, chapter)
   if (bodyMotion) return bodyMotion
+  if (vocabularyIsTextFirstArt(term,chapter)) return null
   if (hasLessonVectorModule(chapter)) {
-    return { type: 'vector-svg', lesson: chapter, term }
+    return { type: 'vector-svg', lesson: chapter, term: vocabularyArtworkKey(term,chapter) }
   }
   if (vocabularyCourseTextOnly(term, chapter)) return null
   const course = vocabularyCourseArt(term, chapter)

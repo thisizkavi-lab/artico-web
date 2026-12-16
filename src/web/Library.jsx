@@ -1,4 +1,5 @@
 import { useLanguage } from './Language'
+import { parseVocabularyBookmark, vocabularyModeHref } from './vocabularyStudyMode'
 import { isArticoIOS } from './iosCourseHost'
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import { Button, Heading, Icon } from './components'
@@ -285,11 +286,16 @@ export function Saved({ learning, save }) {
       <p className="rl-intro">{t("A small collection of words you want to come back to.")}</p>
       {items.length ? (
         <div className="aw-saved-list">
-          {items.map((item) => (
-            <article key={item.id}>
+          {items.map((item) => {
+            const vocabulary = parseVocabularyBookmark(item.id)
+            return <article key={item.id}>
               <p lang="en">{item.en}</p>
               <div className="aw-actions">
-                {(item.chapter || introductionAliases[item.id]) && (
+                {vocabulary ? (
+                  <Button href={vocabularyModeHref(vocabulary.topic,'practice','review',vocabulary.word).slice(1)} variant="outline">
+                    {t('Practice')} · {t('Vocabulary')}
+                  </Button>
+                ) : (item.chapter || introductionAliases[item.id]) && (
                   <Button
                     href={`/lesson/${item.chapter ?? '02'}/practice?line=${introductionAliases[item.id] ?? item.id}`}
                     variant="outline"
@@ -300,7 +306,7 @@ export function Saved({ learning, save }) {
                 <Button variant="quiet" onClick={() => save(item.id)}> {t("Remove")} </Button>
               </div>
             </article>
-          ))}
+          })}
         </div>
       ) : (
         <div className="aw-empty">

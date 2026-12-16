@@ -175,6 +175,17 @@ const localized = (table, term, lang) => {
   return Object.hasOwn(table,key) && Object.hasOwn(noteLocale,lang) ? table[key][noteLocale[lang]] : null
 }
 
+const sceneNotes = {
+  'on time / late / early': [
+    'The appointment is at 9:00. Arriving at 8:55 is early, 9:00 is on time, and 9:05 is late.',
+    '約束は9:00。8:55に着くと早く、9:00なら時間どおり、9:05なら遅刻です。',
+    'भेट्ने समय 9:00 हो। 8:55 मा पुग्नु चाँडो, 9:00 मा पुग्नु समयमै, र 9:05 मा पुग्नु ढिलो हो।',
+    '约定的时间是 9:00。8:55 到是早到，9:00 到是准时，9:05 到是迟到。',
+    '약속은 9:00예요. 8:55에 도착하면 일찍, 9:00에 도착하면 제시간에, 9:05에 도착하면 늦은 거예요.',
+  ],
+}
+export const timeStudySceneNote = (term,lang) => localized(sceneNotes,term,lang)
+
 export const timeStudyNote = (term, lang) => localized(notes,term,lang)
 export const timeStudyDuration = (term, lang) => localized(durations,term,lang)
 export function timeStudyGloss(term,lang) {

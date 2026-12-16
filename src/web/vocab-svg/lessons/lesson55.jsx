@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Wild55Art,wild55Terms} from './Wild55Context'
+import {wild55Motion} from './wild55Motion'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -3103,6 +3106,8 @@ export const LESSON_VECTORS = {
       <circle cx="157" cy="31.5" r="1.8" fill={INK} />
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(wild55Terms.map(kind=>[kind,()=> <Wild55Art kind={kind}/>])),
+  ...Object.fromEntries(Object.entries(wild55Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

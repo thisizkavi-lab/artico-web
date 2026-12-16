@@ -1,3 +1,6 @@
+import {Gadget76Context,gadget76Terms} from './Gadget76Context'
+import {gadget76Motion} from './gadget76Motion.js'
+import RoutineCanvas from '../routine04/RoutineCanvas.jsx'
 import React from 'react'
 import {
   DirectionArrow,
@@ -1749,5 +1752,8 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of gadget76Terms) LESSON_VECTORS[term]=()=> <Gadget76Context term={term}/>
+for (const [term,scene] of Object.entries(gadget76Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

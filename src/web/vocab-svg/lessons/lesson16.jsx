@@ -1,4 +1,5 @@
 import React from 'react'
+import Accessories16Context from './Accessories16Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -2111,5 +2112,10 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for(const [term,kind] of Object.entries({
+  badge:'badge',brooch:'brooch',pin:'pin','blush / blusher (make-up)':'blush',
+  blush:'blush',blusher:'blush',eyeliner:'eyeliner',eyeshadow:'eyeshadow',foundation:'foundation',mascara:'mascara',
+})) LESSON_VECTORS[term]=()=> <Accessories16Context kind={kind}/>
 
 export default LESSON_VECTORS

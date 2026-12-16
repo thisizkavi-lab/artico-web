@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas.jsx'
+import {Tourism48Art,tourism48Terms} from './Tourism48Context'
+import {tourism48Motion} from './tourism48Motion'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -1551,6 +1554,8 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(tourism48Terms.map(kind=>[kind,()=> <Tourism48Art kind={kind}/>])),
+  ...Object.fromEntries(Object.entries(tourism48Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Idioms41Art,idioms41Terms} from './Idioms41Context'
+import {idioms41Motion} from './idioms41Motion.js'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -1601,6 +1604,8 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(idioms41Terms.map(kind=>[kind,()=> <Idioms41Art kind={kind}/>])),
+  ...Object.fromEntries(Object.entries(idioms41Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

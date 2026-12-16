@@ -87,7 +87,14 @@
   border:0;background:none;color:var(--vpr-muted);flex:none;
 }
 .vpr .vlt-visual img{width:100%;height:100%;object-fit:contain;max-height:100%;max-width:100%}
-.vpr .vpr-flag{width:min(80%,130px);height:100%;max-height:88px;object-fit:contain}
+.vpr .vpr-flag{
+  width:min(80%,130px);height:100%;max-height:88px;object-fit:contain;
+  /* Keep white fields visible without putting a rectangle around pennants. */
+  filter:drop-shadow(0 0 .75px #263d5d88) drop-shadow(0 2px 2px #2b426528);
+}
+.vpr [data-vocabulary-topic="1"] .vpr-group-choice .vpr-group-filter{
+  display:inline-flex;appearance:none;align-items:center;gap:7px;min-height:44px;
+}
 .vpr .vpr-numeric{color:var(--vpr-copy);font-variant-numeric:lining-nums;font-size:clamp(27px,5cqi,42px);font-weight:710;line-height:1.05}
 .vpr .prac-focus-counter,.vpr .vpr-no-matches{color:var(--vpr-muted)}
 .vpr.vpr-session{max-width:680px;width:100%;margin-inline:auto}
@@ -237,4 +244,10 @@
 }
 .vpr .vpr-country-reference{
   margin:3px 0 1px;color:var(--vpr-muted);font-size:13px;font-weight:630;line-height:1.35;overflow-wrap:anywhere
+}
+
+.vpr .vpr-country-text-cue {
+  color:var(--vpr-copy); font-size:clamp(15px,3cqi,20px); font-weight:650; line-height:1.45;
+  background:var(--vpr-media); border:1px solid var(--vpr-rule); border-radius:10px;
+  max-width:100%; margin:0 0 8px; padding:10px 14px; overflow-wrap:anywhere;
 }

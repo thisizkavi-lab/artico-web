@@ -12,6 +12,7 @@ import { vocabularyStudyPlan } from './vocabularyStudyInventory'
 import { VocabularyTermVisual } from './VocabularyTopicLesson'
 import { vocabularyVisual } from './vocabularyVisual'
 import { countryFlagClue, countryPracticeGroup, countryRegions, inCountryRegion } from './vocabularyCountryCue'
+import { placesContext } from './vocabularyCountryContext'
 import { practiceFold, restoreVocabularyPractice, vocabularyPracticeGroups, vocabularyPracticeStorageKey } from './vocabularyPracticeData'
 import { vocabularyBookmarkId, vocabularyModeHref, vocabularyWordToken } from './vocabularyStudyMode'
 import './social-fluency/components/practice/practice-clean.css'
@@ -80,7 +81,7 @@ function CueArt({ item, topic, japanese, focus = false }) {
   const homeScene = vocabularyPracticeHomeScene(topic, item.term)
   if (homeScene) return <VocabularyPracticeHomeArt scene={homeScene} />
   if (item.flag) return <img className="vpr-flag" decoding="async" alt={focus ? countryFlagClue(item.flag) : ''} lang="en"
-    src={`${import.meta.env.BASE_URL}assets/vocabulary/flags/${item.flag}.svg`} />
+    src={`${import.meta.env.BASE_URL}assets/vocabulary/course-flags-native/${item.flag}.svg`} />
   if (item.numericGroup && item.term==='decimal point') return <VocabularyDecimalCue cue={item.cue} className="vpr-numeric" />
   if (item.numericGroup && item.cue) return ['fractions', 'percent'].includes(item.numericGroup) && focus
     ? <VocabularyNumberVisual groupId={item.numericGroup} term={item.term} cue={item.cue} />
@@ -276,7 +277,8 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
     const artwork = hasArtwork(item, number)
     const meaning = localMeaning(item)
     const countryCue=item.countryRole ? label(item.countryRole+'Cue') : null
-    const recallCue=countryCue || (artwork || meaning ? label('cue') : label('listen'))
+    const countryTextCue=number===1 ? placesContext[item.term]?.hint : null
+    const recallCue=countryCue || (artwork || meaning || countryTextCue ? label('cue') : label('listen'))
     // A note in the source is contextual English, not a translated answer.
     // Don't give it as a hint before revealing the word.
     const englishNote = revealed && !item.countryPrompt && !meaning && item.note && !/^source[- ](?:form:|extraction|index)/i.test(item.note)
@@ -308,7 +310,8 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
           </div>}
           {item.countryPrompt && <p className="vpr-country-reference" lang="en" aria-hidden="true">{item.countryPrompt}</p>}
           <div className="prac-phrase-body vpr-answer">
-            {!artwork && !revealed && <p className="vpr-focus-meaning">{label('listen')}</p>}
+            {countryTextCue && <p className="vpr-country-text-cue" lang="en">{countryTextCue}</p>}
+            {!artwork && !countryTextCue && !revealed && <p className="vpr-focus-meaning">{label('listen')}</p>}
             <button className="vpr-word-target" type="button" aria-expanded={revealed} aria-controls="vpr-answer"
               aria-keyshortcuts="H" aria-label={label(revealed ? 'hide' : 'reveal')} onClick={toggleReveal}>
               <strong className="ip-focus-phrase prac-focus-phrase is-vocab-word" lang="en" aria-hidden={!revealed || undefined}>{item.term}</strong>
@@ -344,7 +347,7 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
 
   return (
     <div className="vpr prac-clean-root" lang={lang}>
-      <section className="prac-picker-card vpr-picker" aria-labelledby="vpr-title">
+      <section className="prac-picker-card vpr-picker" data-vocabulary-topic={number} aria-labelledby="vpr-title">
         <header className="prac-picker-header vpr-picker-header">
           <div className="prac-picker-title-wrap"><h2 id="vpr-title">{label('choose')}</h2></div>
           <button type="button" className="ip-primary prac-start-btn vpr-start" onClick={start} disabled={!state.selected.length}>

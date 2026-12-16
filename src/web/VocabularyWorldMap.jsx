@@ -181,7 +181,7 @@ export default function VocabularyWorldMap({ japanese }) {
             <aside ref={compass.card} className="vl-atlas-popup" aria-labelledby={selectionLabel}>
               <div className="vl-atlas-popup-heading">
                 {flag && <img className="vl-world-flag"
-                  src={import.meta.env.BASE_URL+'assets/vocabulary/atlas-flags/'+flag+'.svg'}
+                  src={import.meta.env.BASE_URL+'assets/vocabulary/'+(existing ? 'course-flags-native/' : 'atlas-flags/')+flag+'.svg'}
                   alt={selectedName+' · '+t('flag')} decoding="async" />}
                 <div className="vl-atlas-popup-title">
                   <small>{regionLabel}</small>

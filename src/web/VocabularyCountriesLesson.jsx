@@ -3,6 +3,9 @@ import { countries, placePhrases, placeWords, regions } from './vocabularyLesson
 import RecordedVocabularyButton from './RecordedVocabularyButton'
 import { useLanguage } from './Language'
 import VocabularyWorldMap from './VocabularyWorldMap'
+import { vocabularyStudyGloss } from './vocabularyStudyLocale'
+import { placesContext } from './vocabularyCountryContext'
+import { UI_STRINGS } from './social-fluency/lib/i18n'
 
 const modes = {
   en: ['Study', 'Practice', 'Vocabulary mode'],
@@ -42,7 +45,7 @@ function CountryCard({ item, revealed, onToggle, japanese }) {
         aria-expanded={revealed} aria-controls={`vl01-nationality-${item.code}`}
         aria-label={`${item.country}、${item.ja}。${description}`}>
         <span className="vl01-card-top">
-          <img className="vl01-flag" src={asset(`flags/${item.code}.svg`)} alt="" loading="lazy" />
+          <img className="vl01-flag" src={asset(`course-flags-native/${item.code}.svg`)} alt="" loading="lazy" />
           <span className="vl01-country-name">
             <strong lang="en">{item.country}</strong>
             <small lang="ja">{item.ja}</small>
@@ -82,16 +85,45 @@ export default function VocabularyCountriesLesson({ japanese, topicMode='study',
   )
 }
 
+const placeLabels={
+  en:'Places and origins',ja:'場所と出身地',ne:'ठाउँ र मूलथलो',zh:'地点与出身',ko:'장소와 출신지',
+}
+
+function CountryStudyTerm({ item,lang,dialogue=false }) {
+  const ui=UI_STRINGS[lang] || UI_STRINGS.en
+  const meaning=lang==='en'?null:vocabularyStudyGloss(item.en,1,lang) || (lang==='ja'?item.ja:null)
+  const example=placesContext[item.en].example
+  return <li className="vl01-study-term" data-country-study-term={item.en}>
+    <div>
+      <strong lang="en">{dialogue?example:item.en}</strong>
+      {dialogue && item.en!==example && <small lang="en">{item.en}</small>}
+      {meaning && <small lang={lang}>{meaning}</small>}
+      {!dialogue && <p lang="en">{example}</p>}
+    </div>
+    <RecordedVocabularyButton text={item.en} topic={1} japanese={lang==='ja'}
+      className="vl01-study-audio"
+      labels={{play:ui.hearWordLabel,pause:ui.stopAudio,pending:ui.audioUnavailable,failed:ui.audioUnavailable}} />
+  </li>
+}
+
 function CountryUseInContext({ lang }) {
   const [concept, conceptDescription, conversation, conversationDescription] = prompts[lang] || prompts.en
-  return <div className="vl01-context-sections">
-    <section className="vl01-context-item">
-      <h2>{concept}</h2><p>{conceptDescription}</p>
+  return <div className="vl01-context-sections" lang={lang}>
+    <section className="vl01-context-item" aria-labelledby="vl01-concept-title">
+      <h2 id="vl01-concept-title">{concept}</h2><p>{conceptDescription}</p>
       <p className="vl01-context-english" lang="en">“I’m from Japan.” <span aria-hidden="true">·</span> “I’m Japanese.”</p>
     </section>
-    <section className="vl01-context-item">
-      <h2>{conversation}</h2><p>{conversationDescription}</p>
-      <p className="vl01-context-english" lang="en">“Where are you from?” <span aria-hidden="true">·</span> “I’m from Kyoto.”</p>
+    <section className="vl01-context-item" aria-labelledby="vl01-places-title">
+      <h2 id="vl01-places-title">{placeLabels[lang] || placeLabels.en}</h2>
+      <ul className="vl01-study-terms" role="list">
+        {placeWords.map(item=><CountryStudyTerm key={item.en} item={item} lang={lang} />)}
+      </ul>
+    </section>
+    <section className="vl01-context-item" aria-labelledby="vl01-conversation-title">
+      <h2 id="vl01-conversation-title">{conversation}</h2><p>{conversationDescription}</p>
+      <ol className="vl01-study-terms vl01-study-dialogue" role="list">
+        {placePhrases.map(item=><CountryStudyTerm key={item.en} item={item} lang={lang} dialogue />)}
+      </ol>
     </section>
   </div>
 }

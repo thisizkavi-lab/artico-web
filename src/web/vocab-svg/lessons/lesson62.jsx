@@ -1,4 +1,5 @@
 import React from 'react'
+import {Equipment62Context,equipment62Terms} from './Equipment62Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -2550,5 +2551,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of equipment62Terms) LESSON_VECTORS[term]=()=> <Equipment62Context term={term}/>
 
 export default LESSON_VECTORS

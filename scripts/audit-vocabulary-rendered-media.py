@@ -31,10 +31,6 @@ obj={1:'.vl-atlas',2:'.vl02-lesson',9:'.vhs',14:'.vba-atlas',20:'.vft-study'}
 # Existing authentic dialogues, lexical prompts and nonliteral idioms may be
 # text-first. Additions require a deliberate decision or a real illustration.
 text_led={
-  8:{'be on the fence','on the fence','sit on the fence','cold feet','get cold feet',
-    'face the music','piece of cake','have a heart of gold','heart of gold','head over heels',
-    'pain in the neck','pulling your leg','hear something on the grapevine','hit the nail on the head',
-    'let the cat out of the bag','on the ball','take something with a pinch of salt','spill the beans'},
   12:{'monkey wrench'},18:{'secretive','dishonest','arrogant','brave'},19:{'depressed','moods'},
 }
 atlas_text_led={'country / countries','nationality / nationalities','city','hometown','state','ZIP code','Where are you from?',"I'm from ..."}

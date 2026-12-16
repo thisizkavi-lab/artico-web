@@ -24,14 +24,16 @@ export function vocabularyArtworkKey(term,topic) {
   return variants ? variants.join(' / ') : term
 }
 
-export function vocabularyIsLiteralIdiomArt(term,topic) {
-  return topic===8 && [
+const contextualIdioms = new Set([
     'be on the fence / on the fence / sit on the fence','cold feet / get cold feet',
     'have a heart of gold / heart of gold','let the cat out of the bag',
     'face the music','piece of cake','head over heels','pain in the neck',
     'pulling your leg','hear something on the grapevine','hit the nail on the head',
     'on the ball','take something with a pinch of salt','spill the beans',
-  ].includes(vocabularyArtworkKey(term,topic))
+ ])
+
+export function vocabularyHasContextualIdiomArt(term,topic) {
+ return topic===8 && contextualIdioms.has(vocabularyArtworkKey(term,topic))
 }
 
 export function vocabularyReviewedAudio(term,topic) {
@@ -52,5 +54,5 @@ const textFirst = {
   19:new Set(['depressed','moods']),
 }
 export function vocabularyIsTextFirstArt(term,topic) {
-  return vocabularyIsLiteralIdiomArt(term,topic) || Boolean(textFirst[topic]?.has(term))
+  return Boolean(textFirst[topic]?.has(term))
 }

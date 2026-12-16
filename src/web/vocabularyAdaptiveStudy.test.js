@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import first from './vocabularyStudyUnits01to20.js'
 import middle from './vocabularyStudyUnits21to49.js'
 import last from './vocabularyStudyUnits50to78.js'
-import { vocabularyArtworkKey,vocabularyIsLiteralIdiomArt,vocabularyReviewedAudio } from './vocabularyReviewedMedia.js'
+import { vocabularyArtworkKey,vocabularyHasContextualIdiomArt,vocabularyReviewedAudio } from './vocabularyReviewedMedia.js'
 
 const json = path=>JSON.parse(readFileSync(new URL(path,import.meta.url),'utf8'))
 const authored=json('./vocabularyOrganized.json')
@@ -56,7 +56,7 @@ test('the 27 restored playbacks are actual original media; no invented alias fil
   }
   assert.equal(corrected,27)
   assert.equal(vocabularyArtworkKey('have breakfast',4),'eat breakfast / have breakfast')
-  assert.equal(vocabularyIsLiteralIdiomArt('be on the fence',8),true)
-  assert.equal(vocabularyIsLiteralIdiomArt('let the cat out of the bag',8),true)
-  assert.equal(vocabularyIsLiteralIdiomArt('lend a hand',8),false)
+  assert.equal(vocabularyHasContextualIdiomArt('be on the fence',8),true)
+  assert.equal(vocabularyHasContextualIdiomArt('let the cat out of the bag',8),true)
+  assert.equal(vocabularyHasContextualIdiomArt('lend a hand',8),false)
 })

@@ -354,6 +354,7 @@
 
 .prac-focus-card,
 .ip-page .prac-focus-card {
+  container-type: inline-size;
   border-radius: 20px !important;
   border: 1px solid var(--ar-study-line, #dce5f0) !important;
   box-shadow: 0 8px 26px rgba(20, 34, 56, 0.05) !important;
@@ -430,6 +431,115 @@
 
 .prac-audio-row {
   margin-top: 2px;
+}
+
+/* Use the gap under the illustration. Changing cues must not move the phrase. */
+.prac-phrase-body {
+  position: relative;
+  display: flow-root;
+  width: 100%;
+}
+
+.prac-cue-slot {
+  position: absolute;
+  inset-inline: 0;
+  bottom: calc(100% - 4px);
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.prac-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 3px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: var(--ip-blue);
+  background: var(--ip-blue-soft);
+}
+
+.prac-cue-dot {
+  flex: 0 0 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .prac-cue-dot {
+    animation: prac-cue-pulse 1s ease-in-out infinite;
+  }
+}
+
+@keyframes prac-cue-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .4; transform: scale(.75); }
+}
+
+.prac-voice-controls {
+  display: inline-flex;
+  justify-content: center;
+  gap: inherit;
+}
+
+.ip-page .prac-voice-controls .ip-secondary {
+  min-width: 102px;
+  height: 40px;
+  min-height: 40px;
+  gap: 7px;
+  padding: 0 10px;
+  white-space: nowrap;
+}
+
+.prac-cue.is-repeat,
+.ip-page .prac-voice-controls .prac-my-voice:not(:disabled) {
+  color: #1e633f;
+  background: #edf8f2;
+  border-color: #8ac9a8;
+}
+
+.ip-page .prac-voice-controls .prac-my-voice:is(:hover, [aria-pressed='true']):enabled {
+  background: #ddf2e6;
+  border-color: #48a376;
+}
+
+.prac-cue.is-record,
+.ip-page .prac-voice-controls .prac-record[aria-pressed='true'] {
+  color: #a73531;
+  background: #fff5f3;
+  border-color: #df8b7b;
+}
+
+/* Keep the microphone on the same row before and after a take. */
+@container (550px <= width < 592px) {
+  .ip-page .ip-session-audio.ar-practice-controls.prac-audio-row {
+    column-gap: 6px;
+  }
+
+  .ip-page .prac-voice-controls .ip-secondary {
+    min-width: 89px;
+    padding-inline: 6px;
+    gap: 5px;
+  }
+}
+
+@container (width < 550px) {
+  .prac-voice-controls {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .ip-page .prac-voice-controls .ip-secondary {
+    padding-inline: 7px;
+    gap: 5px;
+    min-width: 92px;
+    font-size: 13px;
+  }
 }
 
 /* Integrated Compact Self-Rating Pills */

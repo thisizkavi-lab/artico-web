@@ -7,6 +7,7 @@ import type {
   SupportLang,
 } from '../../types/course';
 import { UI_STRINGS } from '../../lib/i18n';
+import { createPracticeVoice, emptyVoice } from '../../lib/practiceVoice';
 import {
   createPracticePlayback, idle, practiceRecordingText, preparePracticeRecording,
 } from '../../lib/practicePlayback';
@@ -111,6 +112,14 @@ const PlaybackSvg: React.FC<{ stop: boolean }> = ({ stop }) => (
   </svg>
 );
 
+const MicSvg = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    strokeWidth="1.9" strokeLinecap="round" aria-hidden="true">
+    <rect x="8.5" y="2" width="7" height="12" rx="3.5" />
+    <path d="M5 10.5a7 7 0 0 0 14 0M12 18v4M9 22h6" />
+  </svg>
+);
+
 const SpeedGaugeSvg: React.FC = () => (
   <svg
     width="15"
@@ -171,6 +180,7 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
   const [hidden, setHidden] = useState<boolean>(false);
   const [completed, setCompleted] = useState<boolean>(false);
   const [audio, setAudio] = useState(idle);
+  const [voice, setVoice] = useState(emptyVoice);
   const [speakingPause, setSpeakingPause] = useState(false);
 
   const [speechRate, setSpeechRate] = useState<number>(readInitialRate);
@@ -255,31 +265,46 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
     () => createPracticePlayback(`practice-${item?.id}`, targetSpoken, setAudio),
     [item?.id, targetSpoken]
   );
-  const stopAllAudio = player.stop;
+  const recorder = useMemo(() => createPracticeVoice(player.stop, setVoice), [player]);
+  const stopAllAudio = useCallback(() => {
+    player.stop();
+    recorder.clear();
+  }, [player, recorder]);
 
   useEffect(() => {
     player.configure(speechRate, speakingPause);
   }, [player, speechRate, speakingPause]);
 
   useEffect(() => {
-    if (completed || !targetSpoken) return;
+    if (completed) return;
     const stopWhenHidden = () => {
-      if (document.hidden) player.stop();
+      if (document.hidden) {
+        player.stop();
+        recorder.interrupt();
+      }
     };
     document.addEventListener('visibilitychange', stopWhenHidden);
-    window.addEventListener('pagehide', player.stop);
-    player.toggleListen(true);
+    window.addEventListener('pagehide', stopAllAudio);
+    if (targetSpoken) player.toggleListen(true);
     return () => {
       document.removeEventListener('visibilitychange', stopWhenHidden);
-      window.removeEventListener('pagehide', player.stop);
-      player.stop();
+      window.removeEventListener('pagehide', stopAllAudio);
+      stopAllAudio();
     };
-  }, [player, completed, targetSpoken]);
+  }, [player, recorder, completed, targetSpoken, stopAllAudio]);
 
   const nextItem = completed ? undefined : sessionItems[index + 1];
   useEffect(() => preparePracticeRecording(nextItem), [nextItem]);
 
-  const handleToggleListen = useCallback(() => player.toggleListen(), [player]);
+  const handleToggleListen = useCallback(() => {
+    recorder.interrupt();
+    player.toggleListen();
+  }, [recorder, player]);
+
+  const handleToggleLoop = () => {
+    recorder.interrupt();
+    player.toggleLoop();
+  };
 
   const toggleSpeedPopover = () => {
     if (!speedOpen && typeof window !== 'undefined') {
@@ -455,6 +480,15 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
   const saved = isPhraseSaved(item.id);
   const currentRating = phraseRatings[item.id];
   const progressPercent = Math.min(100, ((index + 1) / sessionItems.length) * 100);
+  const recording = voice.status === 'recordingVoice';
+  const requesting = voice.status === 'micRequest';
+  const playingVoice = voice.status === 'playingVoice';
+  const cue = voice.status !== 'idle' ? ui[voice.status]
+    : audio.yourTurn ? ui.repeatNow
+    : audio.mode === 'loop' ? ui.listeningLoop
+    : audio.mode === 'listen' ? ui.listeningNative : '';
+  const tone = playingVoice || audio.yourTurn ? 'repeat'
+    : voice.status === 'idle' || requesting ? 'listen' : 'record';
   const speedPct = `${((speechRate - 0.5) / 1.5) * 100}%`;
   const spotInfo = spotVisualById.get(item.id) ?? {
     scene: item.scene ?? 'hello-wave',
@@ -510,19 +544,29 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
           className="prac-focus-artwork"
         />
 
-        {/* Keep the line breaks and controls still while the learner recalls the phrase. */}
-        <h2
-          key={item.id}
-          id={phraseId}
-          className={`ip-focus-phrase prac-focus-phrase${
-            isVocabItem ? ' is-vocab-word' : ''
-          }`}
-          lang="en"
-          aria-hidden={hidden}
-          inert={hidden}
-        >
-          {targetText}
-        </h2>
+        {/* The cue stays legible when the learner hides the English. */}
+        <div className="prac-phrase-body">
+          <div className="prac-cue-slot" role="status" aria-atomic="true" lang={lang}>
+            {cue && (
+              <span className={`prac-cue is-${tone}`}>
+                <span className="prac-cue-dot" aria-hidden="true" />
+                {cue}
+              </span>
+            )}
+          </div>
+          <h2
+            key={item.id}
+            id={phraseId}
+            className={`ip-focus-phrase prac-focus-phrase${
+              isVocabItem ? ' is-vocab-word' : ''
+            }`}
+            lang="en"
+            aria-hidden={hidden}
+            inert={hidden}
+          >
+            {targetText}
+          </h2>
+        </div>
 
         {/* Essential Audio Controls */}
         <div className="ip-session-audio ar-practice-controls prac-audio-row">
@@ -537,7 +581,7 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
               audio.mode === 'loop' ? ' is-active' : ''
             }`}
             aria-pressed={audio.mode === 'loop'}
-            onClick={player.toggleLoop}
+            onClick={handleToggleLoop}
           >
             {audio.mode === 'loop' ? <PlaybackSvg stop /> : <LoopArrowsSvg />}
             <span>{audio.mode === 'loop' ? ui.stopLoop : ui.shadowLoop}</span>
@@ -628,6 +672,20 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
                   ))}
                 </div>
               </div>
+            )}
+          </div>
+          <div className="prac-voice-controls">
+            <button type="button" className="ip-secondary prac-record" aria-pressed={recording}
+              onClick={recorder.toggleRecord}>
+              {recording ? <PlaybackSvg stop /> : <MicSvg />}
+              {recording ? ui.stopRecording : requesting ? ui.cancelRecording : ui.recordVoice}
+            </button>
+            {voice.hasClip && (
+              <button type="button" className="ip-secondary prac-my-voice" aria-pressed={playingVoice}
+                disabled={recording || requesting} onClick={recorder.togglePlayback}>
+                <PlaybackSvg stop={playingVoice} />
+                {playingVoice ? ui.stopAudio : ui.playMyVoice}
+              </button>
             )}
           </div>
         </div>

@@ -127,6 +127,20 @@ export interface UIStrings {
   resetSpeed: string;
   shadowYourTurn: string;
   pauseForMe: string;
+  recordVoice: string;
+  stopRecording: string;
+  playMyVoice: string;
+  recordingVoice: string;
+  playingVoice: string;
+  listeningNative: string;
+  listeningLoop: string;
+  repeatNow: string;
+  micRequest: string;
+  micDenied: string;
+  micUnavailable: string;
+  voiceFailed: string;
+  recordingFailed: string;
+  cancelRecording: string;
   audioUnavailable: string;
   playReply: string;
   rateHowItFelt: string;
@@ -234,6 +248,20 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     resetSpeed: 'Reset',
     shadowYourTurn: 'Your turn',
     pauseForMe: 'Pause for me to speak',
+    recordVoice: 'Record',
+    stopRecording: 'Stop rec',
+    playMyVoice: 'My voice',
+    recordingVoice: 'Recording your voice…',
+    playingVoice: 'Playing your recording…',
+    listeningNative: 'Playing native audio…',
+    listeningLoop: 'Listen carefully…',
+    repeatNow: 'Repeat aloud now…',
+    micRequest: 'Allow microphone access…',
+    micDenied: 'Allow the microphone and try again.',
+    micUnavailable: 'Microphone unavailable.',
+    voiceFailed: 'Couldn’t play your recording.',
+    recordingFailed: 'Try recording again.',
+    cancelRecording: 'Cancel',
     audioUnavailable: 'Audio unavailable. Try Listen again.',
     playReply: 'Hear reply',
     rateHowItFelt: 'How easy was it to say?',
@@ -338,6 +366,20 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     resetSpeed: '戻す',
     shadowYourTurn: 'あなたの番',
     pauseForMe: '発話の間をあける',
+    recordVoice: '録音',
+    stopRecording: '録音停止',
+    playMyVoice: '自分の声',
+    recordingVoice: '録音中…',
+    playingVoice: '自分の声を再生中…',
+    listeningNative: 'お手本を再生中…',
+    listeningLoop: 'よく聞いてみましょう…',
+    repeatNow: '声に出してみましょう…',
+    micRequest: 'マイクの使用を許可してください…',
+    micDenied: 'マイクを許可して再度お試しください。',
+    micUnavailable: 'マイクを使用できません。',
+    voiceFailed: '録音を再生できません。',
+    recordingFailed: 'もう一度録音してください。',
+    cancelRecording: 'キャンセル',
     audioUnavailable: '音声を再生できません。もう一度「聞く」を押してください。',
     playReply: '返事も聞く',
     rateHowItFelt: '言ってみてどうでしたか？',
@@ -442,6 +484,20 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     resetSpeed: 'रिसेट',
     shadowYourTurn: 'तपाईंको पालो',
     pauseForMe: 'मलाई बोल्ने समय दिनुहोस्',
+    recordVoice: 'रेकर्ड',
+    stopRecording: 'रोक्नुहोस्',
+    playMyVoice: 'मेरो आवाज',
+    recordingVoice: 'आवाज रेकर्ड हुँदै छ…',
+    playingVoice: 'तपाईंको रेकर्डिङ बज्दै छ…',
+    listeningNative: 'नमुना अडियो बज्दै छ…',
+    listeningLoop: 'ध्यान दिएर सुन्नुहोस्…',
+    repeatNow: 'अब दोहोर्‍याउनुहोस्…',
+    micRequest: 'माइक प्रयोग गर्न अनुमति दिनुहोस्…',
+    micDenied: 'माइकको अनुमति दिएर फेरि प्रयास गर्नुहोस्।',
+    micUnavailable: 'माइक उपलब्ध छैन।',
+    voiceFailed: 'रेकर्डिङ बजाउन सकिएन।',
+    recordingFailed: 'फेरि रेकर्ड गर्नुहोस्।',
+    cancelRecording: 'रद्द गर्नुहोस्',
     audioUnavailable: 'अडियो उपलब्ध छैन। फेरि सुन्नुहोस्।',
     playReply: 'जवाफ सुन्नुहोस्',
     rateHowItFelt: 'बोल्दा कत्तिको सजिलो भयो?',
@@ -546,6 +602,20 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     resetSpeed: '重置',
     shadowYourTurn: '轮到你读',
     pauseForMe: '留出跟读时间',
+    recordVoice: '录音',
+    stopRecording: '停止录音',
+    playMyVoice: '我的录音',
+    recordingVoice: '正在录音…',
+    playingVoice: '正在播放你的录音…',
+    listeningNative: '正在播放示范音频…',
+    listeningLoop: '仔细听…',
+    repeatNow: '现在跟着读…',
+    micRequest: '请允许使用麦克风…',
+    micDenied: '请允许使用麦克风后重试。',
+    micUnavailable: '麦克风不可用。',
+    voiceFailed: '无法播放你的录音。',
+    recordingFailed: '请重新录音。',
+    cancelRecording: '取消',
     audioUnavailable: '音频无法播放，请再试一次。',
     playReply: '听对方回答',
     rateHowItFelt: '刚才说得顺口吗？',
@@ -650,6 +720,20 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     resetSpeed: '초기화',
     shadowYourTurn: '따라 말하기',
     pauseForMe: '따라 말할 시간 두기',
+    recordVoice: '녹음',
+    stopRecording: '녹음 중지',
+    playMyVoice: '내 목소리',
+    recordingVoice: '녹음 중…',
+    playingVoice: '내 목소리 재생 중…',
+    listeningNative: '예시 음성 재생 중…',
+    listeningLoop: '잘 들어 보세요…',
+    repeatNow: '소리 내어 따라 해 보세요…',
+    micRequest: '마이크 사용을 허용해 주세요…',
+    micDenied: '마이크 사용을 허용하고 다시 시도해 주세요.',
+    micUnavailable: '마이크를 사용할 수 없어요.',
+    voiceFailed: '녹음을 재생할 수 없어요.',
+    recordingFailed: '다시 녹음해 주세요.',
+    cancelRecording: '취소',
     audioUnavailable: '오디오를 재생할 수 없습니다. 다시 시도해 주세요.',
     playReply: '대답도 듣기',
     rateHowItFelt: '직접 말해 보니 어땠나요?',

@@ -336,3 +336,106 @@ test('practice and other recorded sequences preload one clip ahead and reuse the
   assert.equal(loaded[4].plays, 1, 'old recordings are evicted')
   stopSpeech()
 })
+
+test('practice voice owns the microphone and recording only for the current card', async t => {
+  const vite = await createServer({
+    appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error'
+  })
+  t.after(() => vite.close())
+  const { createPracticeVoice } = await vite.ssrLoadModule('/src/web/social-fluency/lib/practiceVoice.ts')
+
+  let state, recorder, audio, expire
+  const stops = t.mock.fn(), stopNative = t.mock.fn()
+  const stream = { getTracks: () => [{ stop: stops }, { stop: stops }] }
+  const mediaDevices = { getUserMedia: t.mock.fn(async () => stream) }
+  class Recorder {
+    state = 'inactive'
+    start() { this.state = 'recording'; recorder = this }
+    stop() { this.state = 'inactive' }
+    // The browser delivers these after stop(), possibly on a different card.
+    flush() {
+      this.ondataavailable?.({ data: new Blob(['voice'], { type: 'audio/webm' }) })
+      this.onstop?.()
+    }
+  }
+  class Clip {
+    constructor(src) { audio = this; this.src = src }
+    async play() { this.paused = false }
+    pause() { this.paused = true }
+    removeAttribute(key) { if (key === 'src') this.src = '' }
+  }
+  const globals = {
+    window: { setTimeout(fn) { expire = fn }, clearTimeout() { expire = undefined } },
+    navigator: { mediaDevices }, MediaRecorder: Recorder, Audio: Clip,
+  }
+  for (const [key, value] of Object.entries(globals)) {
+    const original = Object.getOwnPropertyDescriptor(globalThis, key)
+    Object.defineProperty(globalThis, key, { configurable: true, writable: true, value })
+    t.after(() => original ? Object.defineProperty(globalThis, key, original) : delete globalThis[key])
+  }
+  const blobs = [], revoked = []
+  t.mock.method(URL, 'createObjectURL', blob => 'blob:take-' + blobs.push(blob))
+  t.mock.method(URL, 'revokeObjectURL', url => revoked.push(url))
+  const voice = createPracticeVoice(stopNative, next => { state = next })
+
+  await voice.toggleRecord()
+  assert.equal(stopNative.mock.callCount(), 1)
+  assert.deepEqual(mediaDevices.getUserMedia.mock.calls[0].arguments, [{ audio: true }])
+  assert.equal(state.status, 'recordingVoice')
+  await voice.toggleRecord()
+  assert.equal(stops.mock.callCount(), 2, 'release every mic track before encoding finishes')
+  recorder.flush()
+  assert.equal(await blobs[0].text(), 'voice')
+  assert.deepEqual(state, { status: 'idle', hasClip: true })
+  voice.togglePlayback()
+  assert.equal(stopNative.mock.callCount(), 2)
+  assert.equal(audio.src, 'blob:take-1')
+  assert.equal(state.status, 'playingVoice')
+  audio.onended()
+  assert.deepEqual(state, { status: 'idle', hasClip: true })
+  voice.togglePlayback()
+  voice.interrupt()
+  assert.equal(audio.paused, true)
+  assert.equal(state.hasClip, true, 'switching back to Listen keeps the take')
+
+  await voice.toggleRecord()
+  await voice.toggleRecord()
+  voice.togglePlayback()
+  assert.equal(audio.paused, true, 'do not replay the old clip while encoding the replacement')
+  recorder.flush()
+  assert.deepEqual(revoked, ['blob:take-1'])
+  voice.togglePlayback()
+  assert.equal(audio.src, 'blob:take-2')
+  voice.clear()
+  assert.equal(audio.paused, true)
+  assert.deepEqual(revoked, ['blob:take-1', 'blob:take-2'])
+  assert.deepEqual(state, { status: 'idle', hasClip: false })
+
+  await voice.toggleRecord()
+  voice.clear()
+  assert.equal(recorder.state, 'inactive')
+  recorder.flush()
+  assert.equal(blobs.length, 2, 'leaving a card discards late recorder events')
+
+  let grant
+  mediaDevices.getUserMedia = () => new Promise(resolve => { grant = resolve })
+  const pending = voice.toggleRecord()
+  assert.equal(state.status, 'micRequest')
+  voice.clear()
+  const before = stops.mock.callCount()
+  grant(stream)
+  await pending
+  assert.equal(stops.mock.callCount(), before + 2, 'a stale permission grant never keeps the mic open')
+  assert.deepEqual(state, { status: 'idle', hasClip: false })
+
+  mediaDevices.getUserMedia = async () => { throw new DOMException('Denied', 'NotAllowedError') }
+  await voice.toggleRecord()
+  assert.equal(state.status, 'micDenied')
+  expire()
+  assert.equal(state.status, 'idle')
+  globalThis.MediaRecorder = undefined
+  await voice.toggleRecord()
+  assert.equal(state.status, 'micUnavailable')
+  voice.clear()
+  assert.equal(expire, undefined, 'leaving a card cancels its temporary message')
+})

@@ -1,4 +1,5 @@
 import React from 'react'
+import Personality18Context from './Personality18Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -1938,5 +1939,12 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for(const kind of [
+ 'approachable','unapproachable','secretive','outgoing','talkative',
+ 'honest','dishonest','confident','arrogant','polite','rude','mature','immature','sensitive','insensitive',
+ 'reasonable','unreasonable','patient','patient / patient (personality trait) (adjective)',
+ 'impatient','brave','nervous',
+]) LESSON_VECTORS[kind]=()=> <Personality18Context kind={kind}/>
 
 export default LESSON_VECTORS

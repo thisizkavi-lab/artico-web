@@ -23,7 +23,6 @@ test('sink aliases show identical physical water, compressed plunger and drain c
 })
 test('an illustrated wrench is no longer conflated with an intentional text-only entry',()=>{
  assert.equal(vocabularyIsTextFirstArt('monkey wrench',12),false)
- assert.equal(vocabularyIsTextFirstArt('secretive',18),true)
 })
 
 test('both drawing functions cover all active poses before opening browser rendering',()=>{

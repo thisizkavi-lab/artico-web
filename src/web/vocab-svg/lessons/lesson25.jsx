@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {language25Repeat} from './language25Motion'
+import Language25Context from './Language25Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -1455,5 +1458,13 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+LESSON_VECTORS.repeat=(_uid,_term,still)=> <RoutineCanvas scene={language25Repeat} still={still}/>
+
+for(const kind of [
+ 'accent','bilingual','fluent','fluent in (languages)','good ear for languages','have a good ear for languages',
+ 'lingua franca','native speaker','rusty','pick something up quickly','language barrier',
+ 'make yourself understood','mean','speak accurately','understand',
+]) LESSON_VECTORS[kind]=()=> <Language25Context kind={kind}/>
 
 export default LESSON_VECTORS

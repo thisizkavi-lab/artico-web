@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {actions59Motion} from './actions59Motion'
+import {Actions59Context,actions59Still} from './Actions59Context'
 import './lesson59-chair-motion.css'
 import {
   DirectionArrow,
@@ -2636,5 +2639,8 @@ export const LESSON_VECTORS = {
   ...GROUP_0_1_2,
   ...GROUP_3_4,
 }
+
+for (const term of actions59Still) LESSON_VECTORS[term]=()=> <Actions59Context term={term}/>
+for (const [term,scene] of Object.entries(actions59Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

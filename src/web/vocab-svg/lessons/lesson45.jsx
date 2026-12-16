@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Driving45Art,driving45Terms} from './Driving45Context'
+import {driving45Motion} from './driving45Motion.js'
 import {
   DirectionArrow,
   GroundShadow,
@@ -2211,6 +2214,8 @@ export const LESSON_VECTORS = {
       ))}
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(driving45Terms.map(kind=>[kind,()=> <Driving45Art kind={kind}/>])),
+  ...Object.fromEntries(Object.entries(driving45Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

@@ -13,11 +13,11 @@ const modes = {
 }
 
 const prompts = {
-  en: ['Country and nationality', 'A country name and the word for a person from that country can differ. Compare Japan and Japanese.', 'Where are you from?', 'Say “I’m from” before the country or city you call home.'],
-  ja: ['国名と国籍の言い方', '国名とその国の人を表す語が違うこともあります。Japan と Japanese を比べてみましょう。', '出身地について話す', '「I’m from」のあとに、出身の国や町の名前を続けます。'],
-  ne: ['देश र राष्ट्रियता', 'देशको नाम र त्यहाँका मानिसलाई जनाउने शब्द फरक हुन सक्छन्। Japan र Japanese तुलना गर्नुहोस्।', 'तपाईं कहाँबाट हुनुहुन्छ?', 'आफू आएको देश वा सहरको नामभन्दा अगाडि “I’m from” भन्नुहोस्।'],
-  zh: ['国家与国籍', '国名和表示该国人的词不一定相同。比较 Japan 和 Japanese。', '你是哪里人？', '介绍自己的家乡时，在国家或城市名前说 “I’m from”。'],
-  ko: ['나라와 국적', '나라 이름과 그 나라 사람을 뜻하는 말은 다를 수 있어요. Japan과 Japanese를 비교해 보세요.', '어디에서 왔어요?', '출신 국가나 도시 앞에 “I’m from”을 붙여 말해 보세요.'],
+  en: ['Country and nationality', 'Use the place name after “from.” To describe nationality, you can use a word like Japanese after “I’m.”', 'Where are you from?', 'Say “I’m from,” then name your country or city of origin.'],
+  ja: ['国名と国籍の言い方', 'from のあとには地名を置きます。国籍を言うときは I’m のあとに Japanese などを続けます。', '出身地について話す', '「I’m from」のあとに出身の国や町の名前を続けます。'],
+  ne: ['देश र राष्ट्रियता', '“from” पछि ठाउँको नाम राख्नुहोस्। राष्ट्रियता बताउँदा “I’m” पछि Japanese जस्तो शब्द राख्न सकिन्छ।', 'तपाईं कहाँबाट हुनुहुन्छ?', '“I’m from” पछि आफू आएको देश वा सहरको नाम भन्नुहोस्।'],
+  zh: ['国名与国籍', 'from 后面接地名。说国籍时，可以在 I’m 后面接 Japanese 这样的词。', '你是哪里人？', '介绍自己的出身地时，先说 “I’m from”，再接国家或城市的名称。'],
+  ko: ['나라 이름과 국적', 'from 뒤에는 지명을 붙여요. 국적을 말할 때는 I’m 뒤에 Japanese 같은 단어를 붙일 수 있어요.', '어디 출신이세요?', '“I’m from” 뒤에 출신 국가나 도시 이름을 붙여 말해 보세요.'],
 }
 
 function VocabularyMode({ practice, lang }) {
@@ -87,7 +87,7 @@ function CountryUseInContext({ lang }) {
   return <div className="vl01-context-sections">
     <section className="vl01-context-item">
       <h2>{concept}</h2><p>{conceptDescription}</p>
-      <p className="vl01-context-english" lang="en">Japan <span aria-hidden="true">→</span> Japanese</p>
+      <p className="vl01-context-english" lang="en">“I’m from Japan.” <span aria-hidden="true">·</span> “I’m Japanese.”</p>
     </section>
     <section className="vl01-context-item">
       <h2>{conversation}</h2><p>{conversationDescription}</p>

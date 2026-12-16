@@ -37,6 +37,8 @@ const copy = {
   change: ['Change words', '単語を選び直す', 'शब्द फेरि छान्नुहोस्', '重新选词', '단어 다시 선택'],
   reveal: ['Show word', '答えを見る', 'उत्तर हेर्नुहोस्', '显示单词', '정답 보기'],
   hide: ['Hide word', '答えを隠す', 'उत्तर लुकाउनुहोस्', '隐藏单词', '정답 숨기기'],
+  countryCue: ['Name the country', '国名を言う', 'देशको नाम भन्नुहोस्', '说出国名', '나라 이름 말하기'],
+  nationalityCue: ['Say the nationality', '国籍を英語で言う', 'राष्ट्रियता जनाउने शब्द भन्नुहोस्', '说出表示国籍的词', '국적을 영어로 말하기'],
   cue: ['Say the word', '英語で言ってみよう', 'शब्द भन्नुहोस्', '说出这个词', '단어 말하기'],
   listen: ['Listen, then say it back.', '音声を聞いて、まねして言ってみよう。', 'सुनेर फेरि भन्नुहोस्।', '听一听，再跟读。', '듣고 따라 말해 보세요.'],
   englishNote: ['English note', '英語での補足', 'अङ्ग्रेजीमा थप जानकारी', '英语注释', '영어 설명'],
@@ -212,8 +214,19 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
   }
 
   useEffect(() => {
-    if (review) heading.current?.focus({ preventScroll: true })
-  }, [review, item?.id, finished])
+    const node=heading.current
+    if(!review || !node) return
+    node.focus({preventScroll:true})
+    if(!item?.countryRole || finished) return
+    // Next can be at the bottom of a phone-sized card. Keep its new prompt
+    // in view instead of leaving it behind the sticky Study/Practice tabs.
+    const pane=node.closest('#aw-content')
+    const tabs=node.closest('.vl-detail-page')?.querySelector('.vl-mode-bar')
+    if(!pane || !tabs) return
+    const top=node.getBoundingClientRect().top
+    const clear=tabs.getBoundingClientRect().bottom+6
+    if(top<clear) pane.scrollTop-=clear-top
+  }, [review, item?.id, item?.countryRole, finished])
 
   function keys(event) {
     if (event.metaKey || event.ctrlKey || event.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(event.target.tagName) || event.target.isContentEditable) return
@@ -249,9 +262,11 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
   if (review && item) {
     const artwork = hasArtwork(item, number)
     const meaning = localMeaning(item)
+    const countryCue=item.countryRole ? label(item.countryRole+'Cue') : null
+    const recallCue=countryCue || (artwork || meaning ? label('cue') : label('listen'))
     // A note in the source is contextual English, not a translated answer.
     // Don't give it as a hint before revealing the word.
-    const englishNote = revealed && !meaning && item.note && !/^source[- ](?:form:|extraction|index)/i.test(item.note)
+    const englishNote = revealed && !item.countryPrompt && !meaning && item.note && !/^source[- ](?:form:|extraction|index)/i.test(item.note)
       ? item.note : null
     return (
       <section className="vpr vpr-session ip-session prac-focus-wrap" lang={lang} aria-label={ui.practice} onKeyDown={keys}>
@@ -263,7 +278,10 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
         <div className="ip-focus-card prac-focus-card vpr-recall" data-deck-term={item.term}
           data-home-art={vocabularyPracticeHomeScene(number, item.term) || undefined}>
           <div className="prac-focus-top-row">
-            <h2 className="vpr-session-cue vpr-screen-reader" ref={heading} tabIndex={-1}>{artwork || meaning ? label('cue') : label('listen')}</h2>
+            <h2 className={'vpr-session-cue '+(countryCue?'vpr-country-prompt':'vpr-screen-reader')}
+              ref={heading} tabIndex={-1}>{recallCue}
+              {item.countryPrompt && <span className="vpr-screen-reader" lang="en">: {item.countryPrompt}</span>}
+            </h2>
             <div className="vpr-focus-options">
               {meaning && revealed && <button className="vpr-meaning-toggle" type="button" aria-controls="vpr-meaning" aria-expanded={meaningShown}
                 onClick={() => setMeaningShown(shown => !shown)}>{label(meaningShown ? 'hideMeaning' : 'showMeaning')}</button>}
@@ -275,6 +293,7 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
           {artwork && <div className="prac-focus-artwork vpr-recall-art">
             <CueArt key={item.id} item={item} topic={number} japanese={japanese} focus />
           </div>}
+          {item.countryPrompt && <p className="vpr-country-reference" lang="en" aria-hidden="true">{item.countryPrompt}</p>}
           <div className="prac-phrase-body vpr-answer">
             {!artwork && !revealed && <p className="vpr-focus-meaning">{label('listen')}</p>}
             <button className="vpr-word-target" type="button" aria-expanded={revealed} aria-controls="vpr-answer"

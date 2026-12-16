@@ -170,8 +170,8 @@ export const numberGroups = [
       ja: '電話番号は一桁ずつ読むことがよくあります。たとえば555-0102は five five five, zero one zero two と読めます。−5のような0より小さい数は negative five または minus five と読めます。',
     },
     items: makeItems([
-      ['#', 'numbers / a number', '数字、数'], ['0–9', 'digit', '一桁の数字（0から9）'],
-      ['∑', 'amount', '量、金額'], ['$', 'price', '値段、価格'],
+      ['7', 'numbers / a number', '数字、数'], ['0–9', 'digit', '一桁の数字（0から9）'],
+      ['12 liters', 'amount', '量、金額'], ['$12', 'price', '値段、価格'],
       ['−5', 'negative / minus', '負の数、マイナス'], ['555-0102', 'phone number', '電話番号'],
       ['$19.99', 'nineteen dollars and ninety-nine cents / nineteen ninety-nine', '19ドル99セント'],
       ['1.2M', '1.2 million', '120万'], ['3.5B', '3.5 billion dollars', '35億ドル'],

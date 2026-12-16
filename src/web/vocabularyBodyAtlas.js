@@ -5,11 +5,11 @@ export const bodyTerms = [
   term('head','head','head',310,57,'Your head includes your face and the back of your skull.','head は顔と頭の後ろ側を含む「頭」全体です。'),
   term('face','face','head',307,114,'Your face is the front of your head.','face は頭の前側にある「顔」です。'),
   term('forehead','forehead','head',311,79,'The flat area above your eyebrows.','眉より上の「額」です。'),
-  term('eyes','eyes','head',330,101,'Use eye for one and eyes for both.','片目は eye、両目は eyes と言います。',['eye',312,376]),
+  term('eyes','eyes','head',330,101,'Use eye for one and eyes for both.','片目は eye、両目は eyes と言います。',['eye',430,383]),
   term('eyebrow','eyebrow','head',329,89,'The line of hair above each eye.','目の上にある毛の列、「眉」です。',['eye',259,274]),
   term('eyelashes','eyelashes','head',292,98,'The small hairs that grow along the edge of the eyelid.','まぶたの縁に生えている細い毛です。',['eye',407,324]),
-  term('eyelid','eyelid','head',332,98,'The skin that moves when you close your eye.','目を閉じるときに動く皮膚です。',['eye',214,331]),
-  term('pupil','pupil','head',331.5,101,'The dark opening at the centre of the eye.','目の中央にある黒い開口部です。',['eye',311,373]),
+  term('eyelid','eyelid','head',332,98,'The skin that moves when you close your eye.','目を閉じるときに動く皮膚です。',['eye',212,316]),
+  term('pupil','pupil','head',331.5,101,'The dark opening at the centre of the eye.','目の中央にある黒い開口部です。',['eye',310,373]),
   term('iris','iris','head',334,101,'The coloured ring around the pupil.','瞳孔の周りの色のついた環です。',['eye',351,400]),
   term('ear','ear','head',358,105,'One ear is on each side of your head.','耳は頭の両側に一つずつあります。'),
   term('nose','nose','head',310,112,'The nose is above the mouth and between the eyes.','鼻は口の上、両目の間にあります。'),
@@ -53,6 +53,14 @@ export const bodyCloseUps = [
   section('mouth',null,['mouth','lips','teeth']),
   section('foot',null,['ankle','foot','toe']),
 ]
+// Separate touch targets keep nearby anatomical targets exact. On the eye
+// plate the pupil and iris can be millimetres apart, but their tags are not.
+export const bodyCloseTags = Object.freeze({
+  eye: Object.freeze({eyebrow:[145,183], eyes:[474,190], eyelid:[124,350], eyelashes:[488,333], pupil:[140,527], iris:[485,530]}),
+  mouth: Object.freeze({mouth:[151,279], lips:[477,477], teeth:[149,527]}),
+  hand: Object.freeze({thumb:[121,379], wrist:[461,615], hand:[454,448], finger:[454,222]}),
+  foot: Object.freeze({ankle:[127,286], foot:[143,549], toe:[476,533]}),
+})
 export const bodyGroups = ['head','upper','lower']
 
 export function availableBodyTerms(groups) {

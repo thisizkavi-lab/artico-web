@@ -1,4 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
+import { useLanguage } from './Language'
+import VocabularyBodyPose from './VocabularyBodyPose'
+import { bodyActionPose, bodyActionTimeline } from './bodyMotion14Pose'
 import './vocabulary-body-motion.css'
 
 // One coherent character, with separately articulated eyelids, head, torso,
@@ -15,10 +18,10 @@ export function vocabularyBodyMotion(term, chapter) {
   return chapter === 14 && known.has(key) ? {type:'body-motion', term:key} : null
 }
 
-const ink = '#27272b'
-const skin = '#ffedc8'
-const sleeve = '#8bbbd6'
-const green = '#91be50'
+const ink = '#30383a'
+const skin = '#f0c39f'
+const sleeve = '#91b1bd'
+const green = '#829b79'
 const blush = '#e99792'
 const stroke = {stroke:ink, strokeWidth:4.2, strokeLinecap:'round', strokeLinejoin:'round'}
 
@@ -146,12 +149,12 @@ function Shrug() {
     </g>
   </g>
 }
-function Bow() {
+function Bow({tilt=0}) {
   return <g>
-    <path d="M143 135 L149 198 M177 135 L181 198" fill="none" stroke="#6d8ea8" strokeWidth="24" strokeLinecap="round"/>
+    <path d="M143 135 L149 186 M177 135 L181 186" fill="none" stroke="#6d8ea8" strokeWidth="24" strokeLinecap="round"/>
     <path d="M135 196 L163 196 M170 196 L196 196" stroke={ink} strokeWidth="8" strokeLinecap="round"/>
     <path d="M140 125 L179 125 L184 151 L136 151Z" fill="#617f9c" {...stroke}/>
-    <g className="bm-bow-upper">
+    <g className="bm-bow-upper" data-body-bow-tilt={tilt} style={{transformOrigin:'160px 140px',transform:`rotate(${tilt}deg)`}}>
       <path d="M139 141 Q127 109 135 84 L134 66 Q152 55 175 66 L182 111 L181 141Z"
         fill={sleeve} {...stroke}/>
       <path d="M139 91 L126 117 L129 154" fill="none" stroke={skin} strokeWidth="14" strokeLinecap="round"/>
@@ -191,46 +194,100 @@ function Sleep() {
   </g>
 }
 
-function Stage({term,playing,onDone}) {
-  const scene = term==='bow (gesture)' ? <Bow/> :
-    term==='clap' ? <Clap/> : term==='shrug' ? <Shrug/> :
-    term==='suck' ? <Drink/> : term==='snore' ? <Sleep/> : <Torso term={term}/>
+function Stage({term,playing,paused,onDone,time,measured}) {
+  const scene = measured
+    ? (term==='bow (gesture)' ? <Bow tilt={bodyActionPose(term,time).tilt}/> : <VocabularyBodyPose term={term} time={time}/>)
+    : term==='suck' ? <Drink/> : term==='snore' ? <Sleep/> : <Torso term={term}/>
   return <svg viewBox="0 0 320 212" preserveAspectRatio="xMidYMid meet"
-    className={'bm-scene'+(playing?' is-playing':'')} data-action={term}
+    className={'bm-scene'+(!measured&&playing?' is-playing':'')+(!measured&&paused?' is-paused':'')} data-action={term}
+    data-body-animated={playing||undefined} data-body-time={measured?time.toFixed(3):undefined}
     aria-hidden="true" focusable="false" onAnimationEnd={e=>{
-      if(e.animationName==='bm-complete')onDone()
+      if(!measured&&e.animationName==='bm-complete')onDone()
     }}>
-    <path d="M15 204 H305" fill="none" stroke="#edf0f2" strokeWidth="1.5"/>
+    <path d="M15 204 H305" fill="none" stroke="#e4e5dc" strokeWidth="1.5"/>
     {scene}
-    <rect className="bm-animation-clock" x="0" y="0" width="1" height="1" opacity="0" />
+    {!measured&&<rect className="bm-animation-clock" x="0" y="0" width="1" height="1" opacity="0"/>}
   </svg>
 }
 
-export default function VocabularyBodyMotion({term, practice=false, japanese=false, still=false}) {
+const words={
+ en:['Replay movement','Next still pose'],
+ ja:['動きをもう一度再生','次の静止ポーズ'],
+ ne:['चाल फेरि देखाउनुहोस्','अर्को स्थिर मुद्रा'],
+ zh:['重播动作','下一个静态姿势'],
+ ko:['동작 다시 보기','다음 멈춤 자세'],
+}
+export default function VocabularyBodyMotion({term, still=false}) {
+  const {activeLanguage}=useLanguage()
+  const [replayLabel,stepLabel]=words[activeLanguage]||words.en
+  const timeline=bodyActionTimeline[term]
   const host=useRef(null)
-  const started=useRef(false)
-  const [playing,setPlaying]=useState(false)
+  const used=useRef(false)
+  const time=useRef(0)
+  const [elapsed,setElapsed]=useState(0)
   const [cycle,setCycle]=useState(0)
-  const play=()=>{setCycle(n=>n+1);setPlaying(true)}
+  const [frame,setFrame]=useState(1)
+  const [playing,setPlaying]=useState(false)
+  const [visible,setVisible]=useState(false)
+  const [foreground,setForeground]=useState(true)
+  const [reduced,setReduced]=useState(false)
+
+  function replay(){
+    time.current=0
+    setElapsed(0)
+    setCycle(n=>n+1)
+    setPlaying(true)
+  }
   useEffect(()=>{
     const node=host.current
-    if(still || !node || started.current || typeof IntersectionObserver==='undefined')return
-    const observer=new IntersectionObserver(entries=>{
-      if(entries.some(entry=>entry.isIntersecting && entry.intersectionRatio>=.35)){
-        started.current=true
-        if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)play()
-        observer.disconnect()
-      }
-    },{threshold:[.35]})
-    observer.observe(node)
-    return ()=>observer.disconnect()
+    if(still||!node)return
+    const query=window.matchMedia('(prefers-reduced-motion: reduce)')
+    const app=node.closest('.aw-app')
+    const check=()=>setReduced(query.matches||app?.dataset.motion==='reduced')
+    const focus=()=>setForeground(!document.hidden)
+    const prefs=app&&'MutationObserver' in window?new MutationObserver(check):null
+    prefs?.observe(app,{attributes:true,attributeFilter:['data-motion']})
+    query.addEventListener?.('change',check)
+    document.addEventListener('visibilitychange',focus)
+    const viewport=typeof IntersectionObserver!=='undefined'?new IntersectionObserver(([entry])=>setVisible(entry.isIntersecting&&entry.intersectionRatio>=.28),{threshold:[.28]}):null
+    if(viewport)viewport.observe(node)
+    else setVisible(true)
+    check();focus()
+    return ()=>{
+      viewport?.disconnect();prefs?.disconnect()
+      query.removeEventListener?.('change',check)
+      document.removeEventListener('visibilitychange',focus)
+    }
   },[still])
-  return <span ref={host} className="bm-motion-frame">
-    <Stage key={cycle} term={term} playing={playing} onDone={()=>setPlaying(false)}/>
-    {!still && !practice && <button type="button" className="bm-replay" onClick={play}
-      aria-label={(japanese?'もう一度再生: ':'Replay animation: ')+term}
-      title={japanese?'もう一度再生':'Replay animation'}>
-      <span aria-hidden="true">↻</span>
+  useEffect(()=>{
+    if(still||reduced||!visible||!foreground||used.current)return
+    used.current=true
+    replay()
+  },[still,reduced,visible,foreground])
+  useEffect(()=>{
+    if(reduced)setPlaying(false)
+  },[reduced])
+  useEffect(()=>{
+    if(!timeline||!playing||!visible||!foreground||still||reduced)return
+    let id,last
+    function tick(stamp){
+      if(last!=null)time.current=Math.min(timeline.duration,time.current+Math.min(.055,(stamp-last)/1000))
+      last=stamp
+      setElapsed(time.current)
+      if(time.current>=timeline.duration)setPlaying(false)
+      else id=requestAnimationFrame(tick)
+    }
+    id=requestAnimationFrame(tick)
+    return ()=>cancelAnimationFrame(id)
+  },[timeline,playing,visible,foreground,still,reduced,cycle])
+  const measuredTime=timeline?(still||reduced?timeline.poses[frame]:playing||elapsed?elapsed:timeline.poses[1]):0
+  return <span ref={host} className="bm-motion-frame" data-body-reduced={reduced||undefined} data-body-visible={visible||undefined}>
+    <Stage key={cycle+':'+term} term={term} playing={playing&&!reduced}
+      paused={!visible||!foreground} time={measuredTime} measured={Boolean(timeline)} onDone={()=>setPlaying(false)}/>
+    {!still&&(!reduced||timeline)&&<button type="button" className="bm-replay"
+      onClick={reduced?()=>setFrame(n=>(n+1)%timeline.poses.length):replay}
+      aria-label={reduced?stepLabel:replayLabel} title={reduced?stepLabel:replayLabel}>
+      <span aria-hidden="true">{reduced?'›':'↻'}</span>
     </button>}
   </span>
 }

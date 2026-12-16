@@ -69,8 +69,8 @@
   justify-content: center;
   align-items: center;
   gap: 5px;
-  width: 34px;
-  height: 34px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   border: 1px solid var(--line);
   border-radius: 7px;
@@ -80,7 +80,7 @@
 .vba-tools button:hover:not(:disabled),.vba-tools button[aria-pressed=true] { background: var(--surface-strong); }
 .vba-tools .vba-touch {
   width: auto;
-  min-width: 34px;
+  min-width: 44px;
   max-width: 100%;
   padding-inline: 7px;
   font-size: 11px;
@@ -136,7 +136,8 @@
   paint-order: stroke;
   font: 630 24px/1.15 ui-sans-serif,system-ui,sans-serif;
 }
-.vba-map[data-zoom-band=close] .vba-marker-text { display: none; }
+.vba-map[data-zoom-band=close] .vba-hot:not([data-close-tag]) .vba-marker-text { display: none; }
+.vba-hot[data-close-tag] .vba-marker-text { font-size: 25px; }
 .vba-leader { opacity: .68; transition: none; pointer-events: none; }
 .vba-leader path {
   fill: none; stroke: var(--muted); stroke-width: 1.05;
@@ -230,7 +231,7 @@
   .vba-tools { padding: 6px 7px; gap: 4px; }
   .vba-tools button { min-height: 41px; min-width: 38px; }
   .vba-tools .vba-touch { min-width: 38px; }
-  .vba-closeups button,.vba-index-terms button,.vba-action-list button { min-height: 38px; }
+  .vba-closeups button,.vba-index-terms button,.vba-action-list button { min-height: 44px; }
   .vba-help { font-size: 10px; }
 }
 @media(prefers-reduced-motion:reduce) {

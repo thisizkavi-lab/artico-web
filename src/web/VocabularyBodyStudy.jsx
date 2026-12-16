@@ -4,7 +4,7 @@ import { useLanguage } from './Language'
 import { vocabularyStudyGloss } from './vocabularyStudyLocale'
 import useAtlasCamera from './useAtlasCamera'
 import VocabularyBodyFigure, { BodyPalette, BODY_HEIGHT, BODY_WIDTH } from './VocabularyBodyFigure'
-import { atlasCopy, availableBodyTerms, bodyAreas, bodyCloseUps, bodyGroups, displayBodyTerm } from './vocabularyBodyAtlas'
+import { atlasCopy, availableBodyTerms, bodyAreas, bodyCloseUps, bodyCloseTags, bodyGroups, displayBodyTerm } from './vocabularyBodyAtlas'
 import './vocabulary-body-atlas.css'
 
 const anatomyAreas = [...bodyAreas, ...bodyCloseUps]
@@ -109,8 +109,9 @@ function BodyAtlas({ groups, groupIndex = -1, japanese = false }) {
   const onPlate = inArea(mapped,areaId)
   const shown = areaId === 'overview' ? onPlate : (areaId==='upper'
     ? [...onPlate,...mapped.filter(word => word.zone==='hand' && word.id!=='wrist')] : onPlate)
-  const markers = [...new Set([...area.markers, ...(selected ? [selected.id] : [])])]
+  const markers = [...new Set([...area.markers,...Object.keys(bodyCloseTags[areaId]||{}), ...(selected ? [selected.id] : [])])]
     .map(id => byId.get(id)).filter(item => item && (areaId === 'overview' || inArea(mapped,areaId).some(word => word.id===item.id)))
+  const tagPositions=areaId==='overview'?overviewTags:(bodyCloseTags[areaId]||{})
   const currentHasDetail = selected?.close && selected.close[0] !== areaId
   const alt = areaId === 'overview' ? labels.overview : labels[areaId]
   const pickPin = (item, event) => {
@@ -122,14 +123,15 @@ function BodyAtlas({ groups, groupIndex = -1, japanese = false }) {
   const renderMarker = item => {
     const [x,y] = mapPoint(item,areaId)
     const active = selected?.id===item.id
-    const pin = areaId==='overview' ? overviewTags[item.id] : null
+    const pin = areaId==='overview' ? overviewTags[item.id] : bodyCloseTags[areaId]?.[item.id]
+    const isClose=Boolean(bodyCloseTags[areaId]&&pin)
     const [px,py] = pin || [x,y]
     const name = displayBodyTerm(item)
     return <g key={item.id} className="vba-hot" role="button" tabIndex={0}
       aria-label={name} aria-pressed={active} aria-controls={detailId} lang="en"
-      data-atlas-feature={item.id} data-atlas-point={x+','+y} data-body-map-term={item.word}
+      data-atlas-feature={item.id} data-close-tag={isClose||undefined} data-atlas-point={x+','+y} data-body-map-term={item.word}
       style={{'--vba-marker-x':px+'px','--vba-marker-y':py+'px'}} onKeyDown={event => pickPin(item,event)}>
-      <circle r={pin ? 26 : 20} className="vba-hit"/>
+      <circle r={isClose ? 52 : pin ? 26 : 20} className="vba-hit"/>
       {pin ? <>
         <circle r="6" className="vba-pin"/>
         <text y="-12" textAnchor={px < x ? 'end' : 'start'} x={px < x ? -1 : 1} className="vba-marker-text">{name}</text>
@@ -176,8 +178,8 @@ function BodyAtlas({ groups, groupIndex = -1, japanese = false }) {
             <rect width={BODY_WIDTH} height={BODY_HEIGHT} fill={'url(#'+prefix+'-grid)'} aria-hidden="true"/>
             <g className="vba-canvas" aria-hidden="true">
               <VocabularyBodyFigure prefix={prefix} plate={plateKind(areaId)}/>
-              {areaId === 'overview' && markers.filter(term => overviewTags[term.id]).map(term => {
-                const [x,y] = mapPoint(term,areaId), [end,ey] = overviewTags[term.id]
+              {markers.filter(term => tagPositions[term.id]).map(term => {
+                const [x,y] = mapPoint(term,areaId), [end,ey] = tagPositions[term.id]
                 return <g key={term.id} className={'vba-leader'+(term.id===current?' is-picked':'')}>
                   <path d={'M'+x+' '+y+' L'+(x+(end-x)*.4)+' '+ey+' H'+end}/>
                   <circle cx={x} cy={y} r="3.4" />

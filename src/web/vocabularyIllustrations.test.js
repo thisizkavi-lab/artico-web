@@ -274,7 +274,11 @@ test('Lesson 14 animates all actions using distinct motion rigs and accessible p
     'Moving actions must not be overridden by static artwork')
   assert.match(view,/visual\?\.type === 'body-motion'/)
   assert.match(view,/practice=\{practice\}/)
-  assert.match(motion,/!practice && <button/, 'Practice cards must not nest a button')
+  assert.match(motion,/!still&&\(!reduced\|\|timeline\)&&<button/, 'Picker art remains non-interactive')
+  const practice = load('VocabularyPractice.jsx')
+  assert.ok(practice.indexOf('japanese={japanese} focus />') < practice.indexOf('className="vpr-word-target"'),
+    'The focused preview is separate from the recall answer button')
+  assert.ok(!motion.includes("replayLabel+term"), 'The replay control never announces the practice answer')
   assert.match(motion,/IntersectionObserver/, 'Autoplay only after the picture is in view')
   assert.match(motion,/prefers-reduced-motion/, 'Respect reduced motion preferences')
   assert.match(css,/@media \(prefers-reduced-motion:reduce\)/)

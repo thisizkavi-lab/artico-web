@@ -1,13 +1,14 @@
 /* Artico motion studies • restrained, anatomically staged, one-shot loops.
    Frame stays sharp at every card size; the HTML replay button lives outside
-   SVG and is omitted inside Practice's reveal button (no nested buttons). */
+   SVG and is omitted inside the Practice picker; the focused-card control never names the unrevealed answer. */
 .bm-motion-frame{position:relative;display:block;width:100%;height:100%;background:#fff;overflow:hidden}
 .bm-scene{display:block;width:100%;height:100%;background:#fff}
 .vlt-image-card .vlt-visual:has(.bm-motion-frame){background:#fff}
 .bm-scene *{transform-box:view-box}
+.bm-scene.is-paused *{animation-play-state:paused!important}
 .bm-replay{
   position:absolute;right:7px;bottom:7px;z-index:1;
-  display:grid;place-items:center;width:29px;height:29px;
+  display:grid;place-items:center;width:44px;height:44px;
   border:1px solid #dce4ec;border-radius:50%;background:#ffffffed;
   box-shadow:0 1px 5px #233b5020;color:#395d7c;cursor:pointer;
   padding:0;font-size:21px;line-height:1;
@@ -163,5 +164,4 @@
 
 @media (prefers-reduced-motion:reduce) {
  .bm-scene *, .bm-scene *::before,.bm-scene *::after{animation:none!important}
- .bm-motion-frame .bm-replay{display:none}
 }

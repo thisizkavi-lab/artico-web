@@ -52,9 +52,10 @@
 .ap-shortcuts small { color: var(--muted); font-size: 15px; }
 .ap-settings .ap-connect { background: var(--path-blue); border-radius: 19px; padding: 18px; }
 .ap-connect h3 { font-size: 17px; font-weight: 700; }
-.ap-connect strong { display: block; font-size: 15px; margin-top: 12px; color: var(--path-link); }
+.ap-connect strong { display: flex; align-items: center; gap: 3px; font-size: 15px; margin-top: 12px; color: var(--path-link); }
+.ap-connect strong svg { flex: none; transform: rotate(-45deg); }
 .ap-connect:hover strong { text-decoration: underline; }
-.ap-connect svg { width: 96px; flex: none; }
+.ap-connect > svg { width: 96px; flex: none; }
 .ap-settings fieldset, .ap-settings legend { border: none; padding: 0; margin: 0; }
 .ap-settings legend, .ap-settings .ap-motion { font-weight: 700; font-size: 17px; }
 .ap-settings legend { margin-bottom: 12px; }
@@ -100,7 +101,7 @@
   .ap-tabs button { padding-inline: 10px; font-size: 14px; }
   .ap-avatar { width: 44px; height: 44px; }
   .ap-settings .ap-connect { padding: 15px; gap: 8px; }
-  .ap-connect svg { width: 66px; }
+  .ap-connect > svg { width: 66px; }
   .ap-language > div { grid-template-columns: repeat(3,1fr); }
   .ap-themes svg { right: 4px; bottom: auto; top: 5px; }
   .ap-sample { padding: 8px; height: 54px; }

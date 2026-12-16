@@ -28,10 +28,9 @@ export default function ApplicationDirectory({ locked = false, embedded = false 
                 <li key={track.id}>
                   <Row className={embedded ? 'rl-vertical-lesson' : 'ac-directory-course'} href={locked ? undefined : '#/application/' + track.id}>
                     <TrackArtwork name={track.id} />
-                    <span className={embedded ? 'rl-vertical-lesson-title' : 'ac-directory-copy'}>
-                      <strong>{language === 'ja' ? track.ja : t(track.en)}</strong>
-                      <span>{language === 'ja' ? track.jaSummary : t(track.enSummary)}</span>
-                    </span>
+                    <strong className={embedded ? 'rl-vertical-lesson-title' : 'ac-directory-copy'}>
+                      {language === 'ja' ? track.ja : t(track.en)}
+                    </strong>
                     {!locked && <span className={embedded ? 'rl-vertical-arrow' : 'ac-chevron'} aria-hidden="true" />}
                   </Row>
                 </li>

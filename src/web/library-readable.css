@@ -661,12 +661,9 @@
 .rl-application .ac-directory-head { margin-bottom: 18px; }
 .rl-application .rl-vertical-lesson { min-height: 72px; padding-block: 9px; }
 .track-art { display: block; width: 57px; flex: none; }
-.rl-application .rl-vertical-lesson-title { display: grid; gap: 3px; }
-.rl-application .rl-vertical-lesson-title strong { font-size: 17px; font-weight: 710; }
-.rl-application .rl-vertical-lesson-title > span { color: var(--muted); font-size: 14.5px; font-weight: 440; }
+.rl-application .rl-vertical-lesson-title { font-size: 17px; font-weight: 680; }
 @container (min-width: 880px) {
   .rl-application .ac-directory-groups { grid-template-columns: 1fr 1fr; gap: var(--path-gap); }
-  .rl-application .rl-vertical-lesson { min-height: 104px; }
 }
 @container (max-width: 625px) {
   .rl-map-header { flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
@@ -676,9 +673,9 @@
   .rl-course-switch { margin-bottom: 20px; gap: 2px; padding: 4px; }
   .rl-application .ac-directory-group h2 { font-size: 18px; }
   .rl-vertical-lesson, .rl-application .rl-vertical-lesson { padding: 12px 10px; gap: 10px; }
+  .rl-application .rl-vertical-lesson { min-height: 64px; }
   .rl-vertical-lesson-title { font-size: 15px; }
-  .rl-application .rl-vertical-lesson-title strong { font-size: 16px; }
-  .rl-application .rl-vertical-lesson-title > span { font-size: 14px; }
+  .rl-application .rl-vertical-lesson-title { font-size: 16px; }
   .track-art { width: 45px; }
 }
 @container (max-width: 375px) {

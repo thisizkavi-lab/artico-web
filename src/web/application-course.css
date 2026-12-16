@@ -83,20 +83,17 @@
   text-decoration: none;
 }
 div.ac-directory-course { grid-template-columns: clamp(65px, 8.6cqi, 86px) minmax(0, 1fr); }
-.ac-directory-copy, .ac-link-copy, .ac-lesson-copy {
+.ac-link-copy, .ac-lesson-copy {
   display: grid;
   gap: 4px;
   min-width: 0;
   overflow-wrap: anywhere;
 }
-.ac-directory-copy strong {
+.ac-directory-copy {
+  min-width: 0;
+  overflow-wrap: anywhere;
   color: var(--ac-ink);
   font: 680 clamp(16px, 1.9cqi, 19px)/1.25 var(--ac-text);
-}
-.ac-directory-copy > span {
-  color: var(--ac-body);
-  font-size: .94rem;
-  line-height: 1.45;
 }
 .ac-chevron {
   display: inline-block;

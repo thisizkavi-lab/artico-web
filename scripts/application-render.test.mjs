@@ -405,6 +405,8 @@ test('Application directories preserve course access with minimal navigation', {
     for (const track of applicationTracks) {
       const href = 'href="#/application/' + track.id + '"'
       assert.equal(learn.split(href).length, 2, track.id + ' has a single entry')
+      assert.ok(learn.includes(track.en.replaceAll('&','&amp;')), track.id + ' shows its topic')
+      assert.ok(!learn.includes(track.enSummary.replaceAll('&','&amp;')), track.id + ' omits its description')
       assert.ok(groups[track.group === 'work' ? 0 : 1].includes(href), track.id + ' is in its group')
       assert.ok(locked.includes(track.en.replaceAll('&','&amp;')), track.id + ' is visible in the iPhone preview')
     }

@@ -132,7 +132,7 @@ export interface UIStrings {
   playMyVoice: string;
   recordingVoice: string;
   playingVoice: string;
-  listeningNative: string;
+  playingAudio: string;
   listeningLoop: string;
   repeatNow: string;
   micRequest: string;
@@ -253,7 +253,7 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     playMyVoice: 'My voice',
     recordingVoice: 'Recording your voice…',
     playingVoice: 'Playing your recording…',
-    listeningNative: 'Playing native audio…',
+    playingAudio: 'Playing audio…',
     listeningLoop: 'Listen carefully…',
     repeatNow: 'Repeat aloud now…',
     micRequest: 'Allow microphone access…',
@@ -371,7 +371,7 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     playMyVoice: '自分の声',
     recordingVoice: '録音中…',
     playingVoice: '自分の声を再生中…',
-    listeningNative: 'お手本を再生中…',
+    playingAudio: '音声を再生中…',
     listeningLoop: 'よく聞いてみましょう…',
     repeatNow: '声に出してみましょう…',
     micRequest: 'マイクの使用を許可してください…',
@@ -489,7 +489,7 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     playMyVoice: 'मेरो आवाज',
     recordingVoice: 'आवाज रेकर्ड हुँदै छ…',
     playingVoice: 'तपाईंको रेकर्डिङ बज्दै छ…',
-    listeningNative: 'नमुना अडियो बज्दै छ…',
+    playingAudio: 'अडियो बज्दै छ…',
     listeningLoop: 'ध्यान दिएर सुन्नुहोस्…',
     repeatNow: 'अब दोहोर्‍याउनुहोस्…',
     micRequest: 'माइक प्रयोग गर्न अनुमति दिनुहोस्…',
@@ -607,7 +607,7 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     playMyVoice: '我的录音',
     recordingVoice: '正在录音…',
     playingVoice: '正在播放你的录音…',
-    listeningNative: '正在播放示范音频…',
+    playingAudio: '正在播放音频…',
     listeningLoop: '仔细听…',
     repeatNow: '现在跟着读…',
     micRequest: '请允许使用麦克风…',
@@ -725,7 +725,7 @@ export const UI_STRINGS: Record<SupportLang, UIStrings> = {
     playMyVoice: '내 목소리',
     recordingVoice: '녹음 중…',
     playingVoice: '내 목소리 재생 중…',
-    listeningNative: '예시 음성 재생 중…',
+    playingAudio: '음성 재생 중…',
     listeningLoop: '잘 들어 보세요…',
     repeatNow: '소리 내어 따라 해 보세요…',
     micRequest: '마이크 사용을 허용해 주세요…',

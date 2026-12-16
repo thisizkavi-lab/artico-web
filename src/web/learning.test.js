@@ -94,7 +94,9 @@ test('Landing respects motion preferences and stops off-screen animation', () =>
   const landing = readFileSync(new URL('./Landing.jsx', import.meta.url), 'utf8')
   const css = readFileSync(new URL('./landing.css', import.meta.url), 'utf8')
   const film = readFileSync(new URL('./landing/Film.jsx', import.meta.url), 'utf8')
-  assert.match(film, /new IntersectionObserver/)
+  const visibility = readFileSync(new URL('./useDrawingVisibility.js', import.meta.url), 'utf8')
+  assert.match(film, /useDrawingVisibility\(ref\)/)
+  assert.match(visibility, /new IntersectionObserver/)
   assert.match(film, /cancelAnimationFrame/)
   assert.match(css, /data-running=false.*animation-play-state: paused/)
   assert.match(css, /@media \(prefers-reduced-motion: no-preference\)/)
@@ -566,6 +568,11 @@ test('Home and Learn reuse the same path art, with distinct illustrations for ea
   const learn = render(Courses, { route: parseRoute('#/courses?application'), learning: emptyLearning })
   const exams = render(Exams)
 
+  // Before hydration every animated picture must already have a complete still.
+  for (const [markup, count] of [[home, 4], [learn, 3], [exams, 2]]) {
+    assert.equal((markup.match(/data-art-motion="paused"/g) ?? []).length, count)
+  }
+
   // Compare the artwork inside each usable link. Ignore the small arrow glyph.
   function illustration(markup, href) {
     const matches = [...markup.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)]
@@ -577,6 +584,13 @@ test('Home and Learn reuse the same path art, with distinct illustrations for ea
     assert.ok(svg, href + ' needs a decorative illustration')
     assert.match(svg, /aria-hidden="true"/)
     assert.match(svg, /<path\b/)
+    // React gives each globe its own clip ID. Verify its reference before
+    // comparing the shape across the two different render trees.
+    const clipId = svg.match(/<clipPath id="([^"]+)"/)?.[1]
+    if (clipId) {
+      assert.ok(svg.includes('clip-path="url(#' + clipId + ')"'))
+      return svg.replaceAll(clipId, 'globe-clip')
+    }
     return svg
   }
 

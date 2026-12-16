@@ -51,7 +51,7 @@ export default function Home() {
         {startingPoints.map(point => (
           <a className={'ah-option ah-option--' + point.id} key={point.id} href={point.href}>
             <span className="ah-illustration" aria-hidden="true">
-              <PathArtwork name={point.id} />
+              <PathArtwork animated name={point.id} />
             </span>
             <div className="ah-copy">
               <h2 lang={activeLanguage}>{ja ? point.ja : t(point.label)}</h2>

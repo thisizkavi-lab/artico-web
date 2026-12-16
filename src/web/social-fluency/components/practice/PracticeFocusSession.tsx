@@ -486,7 +486,7 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
   const cue = voice.status !== 'idle' ? ui[voice.status]
     : audio.yourTurn ? ui.repeatNow
     : audio.mode === 'loop' ? ui.listeningLoop
-    : audio.mode === 'listen' ? ui.listeningNative : '';
+    : audio.mode === 'listen' ? ui.playingAudio : '';
   const tone = playingVoice || audio.yourTurn ? 'repeat'
     : voice.status === 'idle' || requesting ? 'listen' : 'record';
   const speedPct = `${((speechRate - 0.5) / 1.5) * 100}%`;

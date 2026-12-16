@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import useDrawingVisibility from '../useDrawingVisibility'
 import { Journey } from './Journey'
 import { Study } from './Study'
 import { Social } from './Conversation'
@@ -31,26 +32,7 @@ function Drawing({ Scene, running }) {
 
 export default function Film({ name, paused, label }) {
   const ref = useRef(null)
-  const [visible, setVisible] = useState(false)
-  useEffect(() => {
-    const node = ref.current
-    let inFrame = !('IntersectionObserver' in window)
-    function check() {
-      setVisible(inFrame && !document.hidden)
-    }
-    const observer = inFrame ? null : new IntersectionObserver(([entry]) => {
-      inFrame = entry.isIntersecting
-      check()
-    })
-    check()
-    observer?.observe(node)
-    document.addEventListener('visibilitychange', check)
-    return () => {
-      observer?.disconnect()
-      document.removeEventListener('visibilitychange', check)
-    }
-  }, [])
-  const running = visible && !paused
+  const running = useDrawingVisibility(ref) && !paused
   const Scene = drawings[name]
   return <div className={'al-film al-film-' + name} ref={ref} data-running={running}
     role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : true}>

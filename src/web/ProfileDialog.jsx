@@ -92,9 +92,9 @@ function Profile({ preferences, storageAvailable, savedCount, onClose }) {
         <div>
           <h3>{t('Find a learning partner')}</h3>
           <p>{t('Meet other learners on artico Connect. A separate login is required.')}</p>
-          <strong>artico Connect <span aria-hidden="true">↗</span></strong>
+          <strong>artico Connect <Glyph name="arrow" size={18} /></strong>
         </div>
-        <PathArtwork name="social" />
+        <PathArtwork animated name="social" />
       </a>
     </>
   )

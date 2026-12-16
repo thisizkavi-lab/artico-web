@@ -163,13 +163,13 @@ export function Courses({ learning, route, onBrowseSocial }) {
         {learnStages.map(stage => (
           <a key={stage.id} className="rl-vertical-stage-button" href={'#' + stage.overview}
             aria-current={!application && stage.id === selectedStage ? 'page' : undefined}>
-            <PathArtwork name={stage.id} />
+            <PathArtwork animated name={stage.id} />
             {t(stage.title)}
           </a>
         ))}
         <a className="rl-vertical-stage-button rl-application-entry" href="#/courses?application"
           aria-current={application ? 'page' : undefined}>
-          <PathArtwork name="application" />
+          <PathArtwork animated name="application" />
           {t('Application')}
         </a>
       </nav>

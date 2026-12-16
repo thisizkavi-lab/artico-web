@@ -1,0 +1,5 @@
+svg[data-art-motion="paused"] * { animation-play-state: paused !important; }
+.aw-app[data-motion="reduced"] svg[data-art-motion] * { animation: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  svg[data-art-motion] * { animation: none !important; }
+}

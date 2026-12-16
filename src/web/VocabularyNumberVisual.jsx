@@ -1,4 +1,10 @@
 import React from 'react'
+import './vocabulary-decimal-cue.css'
+
+export function VocabularyDecimalCue({cue,className=''}) {
+  const [whole,fraction]=cue.split('.')
+  return <span className={'vl02-decimal-cue '+className}><span>{whole}</span><mark>.</mark><span>{fraction}</span></span>
+}
 
 // Pure SVG diagrams: all shapes stay sharp at any screen resolution.
 const ink = '#3265b8'

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { numberGroups, numberLessonNotes } from './vocabularyLesson02'
-import VocabularyNumberVisual from './VocabularyNumberVisual'
+import VocabularyNumberVisual, { VocabularyDecimalCue } from './VocabularyNumberVisual'
 import RecordedVocabularyButton from './RecordedVocabularyButton'
 import VocabularyGroupChooser from './VocabularyGroupChooser'
 import { useLanguage } from './Language'
@@ -59,7 +59,9 @@ function NumberTable({ group, japanese, lang, practice, revealed, onReveal }) {
                 <td className="vl02-cue-cell">
                   <span className={illustrated ? 'vl02-cue-with-art' : ''}>
                     {illustrated && <VocabularyNumberVisual groupId={group.id} term={item.term} cue={item.cue} />}
-                    <span className="vl02-cue-value">{item.cue}</span>
+                    {item.term==='decimal point'
+                      ? <VocabularyDecimalCue cue={item.cue} className="vl02-cue-value" />
+                      : <span className="vl02-cue-value">{item.cue}</span>}
                   </span>
                 </td>
                 <td>

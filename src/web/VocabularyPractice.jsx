@@ -5,7 +5,7 @@ import Glyph from './Glyph'
 import VocabularyGroupChooser from './VocabularyGroupChooser'
 import VocabularyPracticeHomeArt, { vocabularyPracticeHomeScene } from './VocabularyPracticeHomeArt'
 import RecordedVocabularyButton from './RecordedVocabularyButton'
-import VocabularyNumberVisual from './VocabularyNumberVisual'
+import VocabularyNumberVisual, { VocabularyDecimalCue } from './VocabularyNumberVisual'
 import VocabularyPracticeAudio from './VocabularyPracticeAudio'
 import { vocabularyStudyGloss, vocabularyStudyGroupTitle } from './vocabularyStudyLocale'
 import { vocabularyStudyPlan } from './vocabularyStudyInventory'
@@ -80,6 +80,7 @@ function CueArt({ item, topic, japanese, focus = false }) {
   if (homeScene) return <VocabularyPracticeHomeArt scene={homeScene} />
   if (item.flag) return <img className="vpr-flag" decoding="async" alt=""
     src={`${import.meta.env.BASE_URL}assets/vocabulary/flags/${item.flag}.svg`} />
+  if (item.numericGroup && item.term==='decimal point') return <VocabularyDecimalCue cue={item.cue} className="vpr-numeric" />
   if (item.numericGroup && item.cue) return ['fractions', 'percent'].includes(item.numericGroup) && focus
     ? <VocabularyNumberVisual groupId={item.numericGroup} term={item.term} cue={item.cue} />
     : <span className="vpr-numeric">{item.cue}</span>

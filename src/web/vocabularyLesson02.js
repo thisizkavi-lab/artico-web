@@ -133,7 +133,7 @@ export const numberGroups = [
       ja: '1.25は one point two five と読みます。nought point five はイギリス英語の言い方で、アメリカ英語の日常会話では zero point five が一般的です。',
     },
     items: makeItems([
-      ['0.0', 'decimals / a decimal', '小数、小数の'], ['.', 'decimal point', '小数点'],
+      ['0.0', 'decimals / a decimal', '小数、小数の'], ['3.5', 'decimal point', '小数点'],
       ['0.5', 'zero point five / point five', '0.5（ゼロ・ポイント・ファイブ）'],
       ['1.7', 'one point seven', '1.7（ワン・ポイント・セブン）'],
       ['1.25', 'one point two five', '1.25（ワン・ポイント・ツー・ファイブ）'],

@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Finance38Art,finance38StaticTerms} from './Finance38Context'
+import {finance38Transfer} from './finance38Transfer.js'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -2051,6 +2054,8 @@ export const LESSON_VECTORS = {
       })}
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(finance38StaticTerms.map(kind=>[kind,()=> <Finance38Art kind={kind}/>])),
+  'transfer money':(_uid,_term,still)=> <RoutineCanvas scene={finance38Transfer} still={still}/>,
 }
 
 export default LESSON_VECTORS

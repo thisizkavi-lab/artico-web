@@ -11,6 +11,7 @@ import { vocabularyStudyGloss, vocabularyStudyGroupTitle } from './vocabularyStu
 import { vocabularyStudyPlan } from './vocabularyStudyInventory'
 import { VocabularyTermVisual } from './VocabularyTopicLesson'
 import { vocabularyVisual } from './vocabularyVisual'
+import { countryFlagClue, countryPracticeGroup, countryRegions, inCountryRegion } from './vocabularyCountryCue'
 import { practiceFold, restoreVocabularyPractice, vocabularyPracticeGroups, vocabularyPracticeStorageKey } from './vocabularyPracticeData'
 import { vocabularyBookmarkId, vocabularyModeHref, vocabularyWordToken } from './vocabularyStudyMode'
 import './social-fluency/components/practice/practice-clean.css'
@@ -78,7 +79,7 @@ function hasArtwork(item, topic) {
 function CueArt({ item, topic, japanese, focus = false }) {
   const homeScene = vocabularyPracticeHomeScene(topic, item.term)
   if (homeScene) return <VocabularyPracticeHomeArt scene={homeScene} />
-  if (item.flag) return <img className="vpr-flag" decoding="async" alt=""
+  if (item.flag) return <img className="vpr-flag" decoding="async" alt={focus ? countryFlagClue(item.flag) : ''} lang="en"
     src={`${import.meta.env.BASE_URL}assets/vocabulary/flags/${item.flag}.svg`} />
   if (item.numericGroup && item.term==='decimal point') return <VocabularyDecimalCue cue={item.cue} className="vpr-numeric" />
   if (item.numericGroup && item.cue) return ['fractions', 'percent'].includes(item.numericGroup) && focus
@@ -132,6 +133,8 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
   const byId = useMemo(() => new Map(items.map(item => [item.id, item])), [items])
   const [state, setState] = useState(() => read(number, items))
   const [group, setGroup] = useState('all')
+  const [region, setRegion] = useState('all')
+  const {control:regionControl,options:regionOptions} = countryRegions(lang)
   const [scope, setScope] = useState('all')
   const [search, setSearch] = useState('')
   const [meaningShown, setMeaningShown] = useState(true)
@@ -162,12 +165,21 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
   const ratingText = [ui.needsWork, ui.practicing, ui.comfortable]
   const ratingCounts = Object.fromEntries(RATINGS.map(rating => [rating, items.filter(word => state.ratings[word.id] === rating).length]))
   const filtered = groups.map(g => ({ ...g, items: g.items.filter(word =>
-    (group === 'all' || group === g.id) &&
+    (group === 'all' || group === g.id) && inCountryRegion(word, number===1 ? region : 'all') &&
     (scope === 'all' || (scope === 'core' ? word.core : scope === 'saved' ? saved(word) : state.ratings[word.id] === scope)) &&
     (!query || practiceFold([word.term, localMeaning(word), word.cue, g.title, localGroup(g)].filter(Boolean).join(' ')).includes(query))
   ) })).filter(g => g.items.length)
   const shown = filtered.flatMap(g => g.items)
   const canSelectShown = shown.some(word => !selection.has(word.id))
+
+  function chooseGroup(next) {
+    if (number===1 && !countryPracticeGroup(next)) setRegion('all')
+    setGroup(next)
+  }
+  function chooseRegion(next) {
+    if (next!=='all' && !countryPracticeGroup(group)) setGroup('all')
+    setRegion(next)
+  }
 
   function write(next) {
     setState(next)
@@ -352,11 +364,14 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
               className={`prac-pill${scope === rating ? ' is-active' : ''}`} aria-pressed={scope === rating} onClick={() => setScope(rating)}>
               {ratingText[i]}<span>{fmt(ratingCounts[rating])}</span>
             </button>)}
-            {groups.length > 1 && <VocabularyGroupChooser value={group} onChange={setGroup} fmt={fmt}
+            {groups.length > 1 && <VocabularyGroupChooser value={group} onChange={chooseGroup} fmt={fmt}
               label={label('group')} searchLabel={label('groupSearch')} noResults={label('groupEmpty')} dismissLabel={label('dismiss')}
               groups={[{id:'all', title:label('all'), count:items.length}, ...groups.map(g=>({
                 id:g.id, title:localGroup(g), original:g.title, count:g.items.length,
               }))]} />}
+            {number===1 && <VocabularyGroupChooser value={region} onChange={chooseRegion}
+              className="vpr-country-region" label={regionControl[0]} dismissLabel={regionControl[1]}
+              groups={regionOptions} searchable={false} preferWidth={250} />}
           </div>
           <div className="prac-toolbar-right">
             <label className="prac-search vpr-search"><Glyph name="search" size={16} />
@@ -365,7 +380,7 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
             <div className="prac-quick-links">
               <button type="button" disabled={!canSelectShown}
                 onClick={() => updateSelection(new Set([...selection, ...shown.map(word => word.id)]))}>
-                {group === 'all' && scope === 'all' && !query ? ui.selectAll : label('shown')}
+                {group === 'all' && region === 'all' && scope === 'all' && !query ? ui.selectAll : label('shown')}
               </button>
               <button type="button" disabled={!selection.size} onClick={() => updateSelection(new Set())}>{ui.clearSelection}</button>
             </div>

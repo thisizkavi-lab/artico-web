@@ -1,6 +1,8 @@
 import React from 'react'
 import RoutineCanvas from '../routine04/RoutineCanvas'
 import { wakingScenes } from '../routine04/wakeScenes'
+import { dry } from '../routine04/dry'
+import { BrushHair, BrushTeeth, PutOnMakeup, Shave } from '../routine04/groomingStills'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -17,6 +19,7 @@ import {
    ========================================================================== */
 
 const INK = '#1e2f47'
+const dryScene = {id:'dry',draw:dry,duration:4,poster:.34}
 
 function SteamWisps({ x, y, spread = 14, color = '#94a3b8' }) {
   return (
@@ -135,11 +138,11 @@ export const LESSON_VECTORS = {
       <rect x="198" y="20" width="46" height="14" rx="6" fill="#285bcc" stroke={INK} strokeWidth="2" />
       {[56, 92, 128].map((ry, i) => (
         <g key={i}>
-          <CheckBadge cx={192} cy={ry} r={10} fill="#16a34a" className={i === 2 ? 'vv-anim-bounce' : ''} />
+          <CheckBadge cx={192} cy={ry} r={10} fill="#16a34a"  />
           <rect x="210" y={ry - 5} width="50" height="10" rx="5" fill="#dbeafe" />
         </g>
       ))}
-      <StarFourPoint cx={136} cy={40} r={9} fill="#fbbf24" className="vv-anim-twinkle" />
+      <StarFourPoint cx={136} cy={40} r={9} fill="#fbbf24" />
     </VocabSvgCanvas>
   ),
 
@@ -157,7 +160,7 @@ export const LESSON_VECTORS = {
       <rect x="93" y="62" width="22" height="48" rx="4" fill="#bbf7d0" stroke={INK} strokeWidth="1.8" />
 
       {/* Person buttoning / pulling on crisp blue shirt */}
-      <g className="vv-box vv-anim-float">
+      <g>
         {/* Trousers */}
         <rect x="180" y="128" width="18" height="36" rx="5" fill="#334155" stroke={INK} strokeWidth="2.2" />
         <rect x="204" y="128" width="18" height="36" rx="5" fill="#334155" stroke={INK} strokeWidth="2.2" />
@@ -172,9 +175,11 @@ export const LESSON_VECTORS = {
         {/* Sleeves */}
         <path d="M 170 78 L 148 104 L 160 114 L 176 94" fill="#60a5fa" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
         <path d="M 232 78 L 254 104 L 242 114 L 226 94" fill="#60a5fa" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
-        {/* Hands pulling collar/buttons together */}
-        <circle cx="192" cy="98" r="6.5" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
-        <circle cx="210" cy="98" r="6.5" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
+        {/* Bent forearms connect both sleeves to the fastening; no hovering hands. */}
+        <path d="M157 108Q167 123 192 100M244 108Q235 123 210 100" fill="none" stroke={INK} strokeWidth="10" strokeLinecap="round" />
+        <path d="M157 108Q167 123 192 100M244 108Q235 123 210 100" fill="none" stroke="#fbd3b4" strokeWidth="6" strokeLinecap="round" />
+        <circle cx="192" cy="98" r="5.5" fill="#fbd3b4" stroke={INK} strokeWidth="1.7" />
+        <circle cx="210" cy="98" r="5.5" fill="#fbd3b4" stroke={INK} strokeWidth="1.7" />
         {/* White collar & buttons */}
         <polygon points="188,74 201,90 178,86" fill="#ffffff" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
         <polygon points="214,74 201,90 224,86" fill="#ffffff" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
@@ -187,272 +192,19 @@ export const LESSON_VECTORS = {
         <circle cx="208" cy="50" r="2.2" fill={INK} />
         <path d="M 195 58 Q 201 63 207 58" stroke={INK} strokeWidth="2" strokeLinecap="round" fill="none" />
       </g>
-      <DirectionArrow x1={138} y1={94} x2={162} y2={94} color="#285bcc" width={3.2} head={7} className="vv-anim-slide-right" />
+      <DirectionArrow x1={138} y1={94} x2={162} y2={94} color="#285bcc" width={3.2} head={7} />
     </VocabSvgCanvas>
   ),
 
-  'brush your hair': () => (
-    <VocabSvgCanvas bg="#fef7ec">
-      <GroundShadow cx={140} cy={172} rx={84} ry={8} />
-      {/* Shoulders */}
-      <path d="M 76 168 C 80 132 184 132 188 168 Z" fill="#ec4899" stroke={INK} strokeWidth="2.4" />
-      {/* Flowing glossy chestnut hair back layer */}
-      <path
-        d="M 86 68 C 72 96 76 138 88 154 C 102 158 162 158 176 154 C 190 136 192 94 178 68 Z"
-        fill="#7c3f1c"
-        stroke={INK}
-        strokeWidth="2.4"
-        strokeLinejoin="round"
-      />
-      {/* Head & gentle smile */}
-      <circle cx="132" cy="82" r="30" fill="#fbd3b4" stroke={INK} strokeWidth="2.4" />
-      {/* Hair crown + shine arc */}
-      <path
-        d="M 100 76 C 100 42 166 42 168 78 C 154 62 118 60 100 76 Z"
-        fill="#92400e"
-        stroke={INK}
-        strokeWidth="2.4"
-        strokeLinejoin="round"
-      />
-      <path d="M 114 54 Q 134 46 152 56" stroke="#fde68a" strokeWidth="2.6" strokeLinecap="round" opacity="0.7" />
-      {/* Peaceful closed eyes & smile */}
-      <path d="M 116 82 Q 121 86 126 82" stroke={INK} strokeWidth="2.2" strokeLinecap="round" fill="none" />
-      <path d="M 138 82 Q 143 86 148 82" stroke={INK} strokeWidth="2.2" strokeLinecap="round" fill="none" />
-      <path d="M 125 94 Q 132 100 139 94" stroke={INK} strokeWidth="2.2" strokeLinecap="round" fill="none" />
+  'brush your hair': () => <BrushHair/>,
 
-      {/* Animated cushioned paddle hairbrush sweeping down right locks */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '228px 136px' }}>
-        {/* Brush bristles */}
-        <g stroke={INK} strokeWidth="2" strokeLinecap="round">
-          <line x1="176" y1="84" x2="190" y2="84" />
-          <line x1="176" y1="92" x2="190" y2="92" />
-          <line x1="176" y1="100" x2="190" y2="100" />
-          <line x1="176" y1="108" x2="190" y2="108" />
-        </g>
-        {/* Oval brush head & handle */}
-        <ellipse cx="204" cy="96" rx="16" ry="24" fill="#0d9488" stroke={INK} strokeWidth="2.4" />
-        <ellipse cx="201" cy="96" rx="9" ry="18" fill="#5eead4" />
-        <rect x="200" y="118" width="10" height="32" rx="5" transform="rotate(-18 205 134)" fill="#0f766e" stroke={INK} strokeWidth="2.2" />
-        <circle cx="212" cy="138" r="9" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-      </g>
+  'brush your teeth': () => <BrushTeeth/>,
 
-      <StarFourPoint cx={82} cy={52} r={9} fill="#fbbf24" className="vv-anim-twinkle" />
-      <StarFourPoint cx={182} cy={46} r={7} fill="#fbbf24" className="vv-anim-twinkle-2" />
-    </VocabSvgCanvas>
-  ),
+  'dry your hair': (_uid, _term, still) => <RoutineCanvas scene={dryScene} still={still}/>,
 
-  'brush your teeth': () => (
-    <VocabSvgCanvas bg="#f0fdfa">
-      <GroundShadow cx={152} cy={172} rx={94} ry={8} />
-      {/* Lower face / cheerful mouth close-up */}
-      <path
-        d="M 68 42 C 68 136 104 160 152 160 C 200 160 236 136 236 42 Z"
-        fill="#fbd3b4"
-        stroke={INK}
-        strokeWidth="2.6"
-      />
-      {/* Nose hint */}
-      <path d="M 144 58 Q 152 66 160 58" stroke="#d99b72" strokeWidth="2.6" strokeLinecap="round" fill="none" />
+  'put on make-up': () => <PutOnMakeup/>,
 
-      {/* Wide sparkling smile */}
-      <path
-        d="M 96 86 Q 152 78 208 86 Q 204 130 152 130 Q 100 130 96 86 Z"
-        fill="#fb7185"
-        stroke={INK}
-        strokeWidth="2.6"
-        strokeLinejoin="round"
-      />
-      {/* Upper & lower gleaming white teeth */}
-      <path
-        d="M 102 87 Q 152 81 202 87 L 198 116 Q 152 122 106 116 Z"
-        fill="#ffffff"
-        stroke={INK}
-        strokeWidth="2.2"
-        strokeLinejoin="round"
-      />
-      <line x1="104" y1="102" x2="200" y2="102" stroke="#cbd5e1" strokeWidth="2" />
-      {[122, 137, 152, 167, 182].map((tx) => (
-        <line key={tx} x1={tx} y1="85" x2={tx} y2="118" stroke="#cbd5e1" strokeWidth="1.8" />
-      ))}
-
-      {/* Minty foam bubbles */}
-      <GlossyBubbles
-        items={[
-          [116, 102, 8, 'vv-anim-float'],
-          [128, 110, 6, 'vv-anim-float-delay'],
-          [140, 96, 7, 'vv-anim-float'],
-        ]}
-      />
-
-      {/* Toothbrush scrubbing horizontally */}
-      <g className="vv-box vv-anim-wave">
-        {/* White bristles + aqua mint toothpaste */}
-        <rect x="142" y="88" width="36" height="12" rx="3" fill="#ffffff" stroke={INK} strokeWidth="2" />
-        <path d="M 146 88 Q 158 78 174 88" fill="#2dd4bf" stroke={INK} strokeWidth="1.8" />
-        {/* Toothbrush neck & handle */}
-        <rect x="140" y="100" width="136" height="11" rx="5.5" fill="#285bcc" stroke={INK} strokeWidth="2.4" />
-        <rect x="210" y="103" width="48" height="5" rx="2.5" fill="#93c5fd" />
-      </g>
-
-      <StarFourPoint cx={94} cy={70} r={9} fill="#fde047" className="vv-anim-twinkle" />
-      <StarFourPoint cx={216} cy={68} r={7} fill="#fde047" className="vv-anim-twinkle-2" />
-    </VocabSvgCanvas>
-  ),
-
-  'dry your hair': () => (
-    <VocabSvgCanvas bg="#f4f8fd">
-      <GroundShadow cx={152} cy={172} rx={96} ry={8} />
-      {/* Left: Sleek coral & navy blow-dryer */}
-      <g>
-        {/* Cord */}
-        <path d="M 64 148 Q 52 164 36 158" stroke={INK} strokeWidth="3" strokeLinecap="round" fill="none" />
-        {/* Angled handle */}
-        <rect
-          x="56"
-          y="96"
-          width="20"
-          height="54"
-          rx="8"
-          transform="rotate(14 66 123)"
-          fill="#334155"
-          stroke={INK}
-          strokeWidth="2.4"
-        />
-        <circle cx="71" cy="114" r="3.5" fill="#ef4444" />
-        {/* Barrel & concentrator nozzle */}
-        <path
-          d="M 42 64 C 42 50 106 52 118 58 L 118 90 C 106 96 42 98 42 84 Z"
-          fill="#ef4444"
-          stroke={INK}
-          strokeWidth="2.4"
-          strokeLinejoin="round"
-        />
-        <ellipse cx="44" cy="74" rx="6" ry="14" fill="#1e293b" stroke={INK} strokeWidth="2" />
-        <rect x="118" y="61" width="14" height="26" rx="4" fill="#1e293b" stroke={INK} strokeWidth="2.2" />
-        <path d="M 56 60 L 98 62" stroke="#fca5a5" strokeWidth="3" strokeLinecap="round" />
-      </g>
-
-      {/* Warm wavy airflow streams */}
-      <g className="vv-box vv-anim-slide-right">
-        <path d="M 140 64 Q 154 58 168 64 T 194 64" stroke="#f59e0b" strokeWidth="3" strokeLinecap="round" fill="none" />
-        <path d="M 142 76 Q 156 70 170 76 T 196 76" stroke="#fbbf24" strokeWidth="3" strokeLinecap="round" fill="none" />
-        <path d="M 140 88 Q 154 82 168 88 T 192 88" stroke="#f59e0b" strokeWidth="3" strokeLinecap="round" fill="none" />
-      </g>
-
-      {/* Right: Person with billowing hair */}
-      <path d="M 188 168 C 192 136 264 136 268 168 Z" fill="#38bdf8" stroke={INK} strokeWidth="2.4" />
-      <circle cx="224" cy="96" r="26" fill="#fbd3b4" stroke={INK} strokeWidth="2.4" />
-      {/* Animated wavy hair locks blowing right */}
-      <g className="vv-box vv-anim-wave">
-        <path
-          d="M 200 84 C 204 54 248 52 278 68 C 266 78 272 90 284 96 C 268 106 266 118 276 126 C 248 128 238 114 236 96 C 222 76 208 78 200 84 Z"
-          fill="#78350f"
-          stroke={INK}
-          strokeWidth="2.4"
-          strokeLinejoin="round"
-        />
-      </g>
-      <circle cx="215" cy="96" r="2.3" fill={INK} />
-      <path d="M 212 106 Q 218 111 224 106" stroke={INK} strokeWidth="2" strokeLinecap="round" fill="none" />
-    </VocabSvgCanvas>
-  ),
-
-  'put on make-up': () => (
-    <VocabSvgCanvas bg="#fdf2f8">
-      <GroundShadow cx={152} cy={172} rx={108} ry={8} />
-      {/* Lit Hollywood vanity mirror */}
-      <rect x="44" y="24" width="124" height="124" rx="18" fill="#ffffff" stroke={INK} strokeWidth="2.6" />
-      <rect x="58" y="38" width="96" height="96" rx="12" fill="#fce7f3" stroke="#f9a8d4" strokeWidth="2" />
-      {/* Warm vanity bulbs */}
-      {[51, 86, 126, 161].map((bx, i) => (
-        <circle
-          key={i}
-          cx={bx}
-          cy="31"
-          r="5"
-          fill="#fef08a"
-          stroke="#eab308"
-          strokeWidth="1.8"
-          className={i % 2 === 0 ? 'vv-box vv-anim-twinkle' : 'vv-box vv-anim-twinkle-2'}
-        />
-      ))}
-      {/* Face reflection with rosy blush & coral lips */}
-      <circle cx="106" cy="88" r="28" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-      <path d="M 78 82 C 80 54 132 54 134 82 C 122 68 90 68 78 82 Z" fill="#43302b" stroke={INK} strokeWidth="2" />
-      <path d="M 93 84 Q 98 80 103 84" stroke={INK} strokeWidth="2" strokeLinecap="round" fill="none" />
-      <path d="M 109 84 Q 114 80 119 84" stroke={INK} strokeWidth="2" strokeLinecap="round" fill="none" />
-      <circle cx="91" cy="94" r="5.5" fill="#fb7185" opacity="0.65" />
-      <circle cx="121" cy="94" r="5.5" fill="#fb7185" opacity="0.65" />
-      <ellipse cx="106" cy="102" rx="6" ry="3.2" fill="#e11d48" />
-
-      {/* Cosmetics on counter: open blush compact + ruby lipstick */}
-      <ellipse cx="212" cy="146" rx="28" ry="12" fill="#1e293b" stroke={INK} strokeWidth="2.2" />
-      <ellipse cx="212" cy="144" rx="20" ry="8" fill="#fb7185" />
-      <ellipse cx="212" cy="116" rx="26" ry="16" fill="#334155" stroke={INK} strokeWidth="2.2" />
-      <ellipse cx="212" cy="116" rx="20" ry="11" fill="#dbeafe" />
-
-      {/* Lipstick tube */}
-      <rect x="252" y="122" width="18" height="32" rx="3" fill="#1e293b" stroke={INK} strokeWidth="2.2" />
-      <rect x="252" y="114" width="18" height="10" fill="#fbbf24" stroke={INK} strokeWidth="2" />
-      <path d="M 255 114 L 255 98 L 267 104 L 267 114 Z" fill="#e11d48" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
-
-      {/* Fluffy makeup brush sweeping gently */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '190px 104px' }}>
-        <rect x="148" y="84" width="46" height="8" rx="4" transform="rotate(20 171 88)" fill="#1e293b" stroke={INK} strokeWidth="2" />
-        <path
-          d="M 148 80 C 132 70 128 88 144 92 Z"
-          fill="#f43f5e"
-          stroke={INK}
-          strokeWidth="2"
-          strokeLinejoin="round"
-        />
-      </g>
-    </VocabSvgCanvas>
-  ),
-
-  'shave': () => (
-    <VocabSvgCanvas bg="#f0f9ff">
-      <GroundShadow cx={152} cy={172} rx={90} ry={8} />
-      {/* Jawline & chin close-up */}
-      <path
-        d="M 80 34 C 80 128 110 158 152 158 C 194 158 224 128 224 34 Z"
-        fill="#fbd3b4"
-        stroke={INK}
-        strokeWidth="2.6"
-      />
-      {/* Smiling mouth */}
-      <path d="M 136 96 Q 152 106 168 96" stroke={INK} strokeWidth="2.4" strokeLinecap="round" fill="none" />
-      {/* Left cheek still covered in fluffy white shaving foam */}
-      <path
-        d="M 78 78 C 68 86 70 106 82 114 C 76 128 92 146 110 146 C 118 158 142 162 150 150 L 150 84 C 136 86 128 104 114 98 C 106 80 90 72 78 78 Z"
-        fill="#ffffff"
-        stroke={INK}
-        strokeWidth="2.2"
-        strokeLinejoin="round"
-      />
-      <path d="M 92 98 A 10 10 0 0 1 106 94" stroke="#cbd5e1" strokeWidth="2" strokeLinecap="round" fill="none" />
-
-      {/* Right cheek freshly shaved smooth strip + sliding razor */}
-      <rect x="164" y="72" width="32" height="58" rx="10" fill="#fde6d2" opacity="0.7" />
-      <g className="vv-box vv-anim-slide-down">
-        {/* Razor blade cartridge */}
-        <rect x="158" y="88" width="44" height="14" rx="4" fill="#38bdf8" stroke={INK} strokeWidth="2.2" />
-        <line x1="163" y1="93" x2="197" y2="93" stroke="#ffffff" strokeWidth="1.8" />
-        <line x1="163" y1="97" x2="197" y2="97" stroke="#ffffff" strokeWidth="1.8" />
-        {/* Ergonomic handle */}
-        <path
-          d="M 176 102 L 184 102 L 188 152 C 188 156 172 156 172 152 Z"
-          fill="#285bcc"
-          stroke={INK}
-          strokeWidth="2.2"
-          strokeLinejoin="round"
-        />
-      </g>
-
-      {/* Smooth cheek sparkle */}
-      <StarFourPoint cx={208} cy={72} r={8} fill="#fbbf24" className="vv-anim-twinkle" />
-    </VocabSvgCanvas>
-  ),
+  'shave': () => <Shave/>,
 
   'bath': () => (
     <VocabSvgCanvas bg="#f0fdfa">

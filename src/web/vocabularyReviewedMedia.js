@@ -47,7 +47,6 @@ export function vocabularyReviewedAudio(term,topic) {
 // These drawings are fine as metaphors but don't provide a reliable prompt
 // for the sense taught in an actual recall card.
 const textFirst = {
-  6:new Set(['brilliant','fantastic','horrible']),
   12:new Set(['monkey wrench']),
   18:new Set(['secretive','dishonest','arrogant','brave']),
   19:new Set(['depressed','moods']),

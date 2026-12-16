@@ -1,4 +1,5 @@
 import React from 'react'
+import { BrilliantIdea, FantasticConcert, HorribleSmell } from './opinionScenes'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -156,52 +157,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'brilliant': (uid) => (
-    <VocabSvgCanvas bg="#0f172a">
-      <defs>
-        <radialGradient id={`${uid}-shine`} cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#38bdf8" stopOpacity="0.55" />
-          <stop offset="100%" stopColor="#0f172a" stopOpacity="0" />
-        </radialGradient>
-      </defs>
-      <circle cx="152" cy="96" r="88" fill={`url(#${uid}-shine)`} />
-      {/* Radiant light beams */}
-      <g className="vv-pivot vv-anim-rays" style={{ transformOrigin: '152px 96px' }}>
-        {Array.from({ length: 12 }, (_, i) => {
-          const a = (i * Math.PI) / 6
-          const x1 = 152 + Math.cos(a) * 52
-          const y1 = 96 + Math.sin(a) * 52
-          const x2 = 152 + Math.cos(a) * (i % 2 === 0 ? 78 : 66)
-          const y2 = 96 + Math.sin(a) * (i % 2 === 0 ? 78 : 66)
-          return (
-            <line
-              key={i}
-              x1={x1.toFixed(1)}
-              y1={y1.toFixed(1)}
-              x2={x2.toFixed(1)}
-              y2={y2.toFixed(1)}
-              stroke={i % 2 === 0 ? '#fde047' : '#7dd3fc'}
-              strokeWidth="3"
-              strokeLinecap="round"
-            />
-          )
-        })}
-      </g>
-      {/* Precision-cut brilliant diamond */}
-      <g className="vv-box vv-anim-float">
-        <polygon points="112,56 192,56 216,84 152,154 88,84" fill="#bae6fd" stroke="#e0f2fe" strokeWidth="2.6" strokeLinejoin="round" />
-        <polygon points="112,56 192,56 176,84 128,84" fill="#e0f2fe" />
-        <polygon points="88,84 128,84 152,154" fill="#38bdf8" />
-        <polygon points="128,84 176,84 152,154" fill="#7dd3fc" />
-        <polygon points="176,84 216,84 152,154" fill="#0284c7" />
-        <polyline points="88,84 216,84" stroke="#ffffff" strokeWidth="2" />
-        <polyline points="112,56 128,84 152,154 176,84 192,56" stroke="#ffffff" strokeWidth="1.8" fill="none" />
-      </g>
-      <StarFourPoint cx={98} cy={46} r={10} fill="#ffffff" className="vv-anim-twinkle" />
-      <StarFourPoint cx={210} cy={52} r={11} fill="#fde047" className="vv-anim-twinkle-2" />
-      <StarFourPoint cx={152} cy={68} r={8} fill="#ffffff" className="vv-anim-twinkle-3" />
-    </VocabSvgCanvas>
-  ),
+  'brilliant': () => <BrilliantIdea/>,
 
   'delicious': () => (
     <VocabSvgCanvas bg="#fff7ed">
@@ -307,36 +263,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'fantastic': (uid) => (
-    <VocabSvgCanvas bg="#eef2ff">
-      <defs>
-        <linearGradient id={`${uid}-rb`} x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stopColor="#f43f5e" />
-          <stop offset="50%" stopColor="#fbbf24" />
-          <stop offset="100%" stopColor="#38bdf8" />
-        </linearGradient>
-      </defs>
-      {/* Sweeping rainbow arc */}
-      <path d="M 38 156 A 118 118 0 0 1 266 156" stroke={`url(#${uid}-rb)`} strokeWidth="14" strokeLinecap="round" fill="none" opacity="0.75" />
-      {/* Floating fairytale sky-island castle */}
-      <g className="vv-box vv-anim-float">
-        {/* Turrets & spires */}
-        <rect x="114" y="68" width="22" height="44" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" />
-        <polygon points="110,68 125,42 140,68" fill="#8b5cf6" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
-        <rect x="168" y="68" width="22" height="44" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" />
-        <polygon points="164,68 179,42 194,68" fill="#8b5cf6" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
-        <rect x="134" y="54" width="36" height="58" fill="#ede9fe" stroke="#1e2f47" strokeWidth="2.4" />
-        <polygon points="130,54 152,20 174,54" fill="#ec4899" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
-        <line x1="152" y1="20" x2="152" y2="10" stroke="#1e2f47" strokeWidth="2" />
-        <polygon points="152,10 166,15 152,20" fill="#fbbf24" />
-        <path d="M 144 112 L 144 92 A 8 8 0 0 1 160 92 L 160 112 Z" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2" />
-        {/* Fluffy sky-cloud base */}
-        <path d="M 94 118 Q 92 102 112 104 Q 124 94 144 102 Q 162 92 182 104 Q 208 100 208 118 Q 208 134 186 134 L 116 134 Q 94 134 94 118 Z" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.4" />
-      </g>
-      <StarFourPoint cx={74} cy={58} r={9} fill="#f59e0b" className="vv-anim-twinkle" />
-      <StarFourPoint cx={232} cy={54} r={9} fill="#ec4899" className="vv-anim-twinkle-2" />
-    </VocabSvgCanvas>
-  ),
+  'fantastic': () => <FantasticConcert/>,
 
   'fun': () => (
     <VocabSvgCanvas bg="#eff6ff">
@@ -1080,28 +1007,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'horrible': () => (
-    <VocabSvgCanvas bg="#1e1b4b">
-      <GroundShadow cx={152} cy={172} rx={72} ry={8} opacity={0.4} />
-      {/* Eerie purple lightning & cobweb corner */}
-      <path d="M 0 0 L 72 0 M 0 0 L 58 48 M 0 0 L 0 68 M 36 0 Q 32 22 26 22 Q 20 34 0 36" stroke="#64748b" strokeWidth="1.6" fill="none" />
-      <polyline points="236,16 218,48 232,48 214,82" stroke="#c084fc" strokeWidth="2.8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-      {/* Bubbling sinister cauldron oozing green slime */}
-      <circle cx="136" cy="76" r="8" fill="#a3e635" className="vv-anim-float" />
-      <circle cx="166" cy="68" r="11" fill="#84cc16" className="vv-anim-float-delay" />
-      <ellipse cx="152" cy="96" rx="50" ry="12" fill="#84cc16" stroke="#0f172a" strokeWidth="2.4" />
-      <path d="M 98 96 C 88 148 116 168 152 168 C 188 168 216 148 206 96 Z" fill="#334155" stroke="#0f172a" strokeWidth="2.6" />
-      <ellipse cx="152" cy="96" rx="54" ry="10" fill="none" stroke="#1e293b" strokeWidth="5" />
-      {/* Dripping slime over cauldron rim */}
-      <path d="M 122 102 L 122 124 A 5 5 0 0 0 132 124 L 132 104 Z" fill="#a3e635" />
-      <circle cx="127" cy="134" r="4.5" fill="#a3e635" className="vv-anim-drip" />
-      {/* Skull emblem on cauldron front */}
-      <circle cx="152" cy="132" r="13" fill="#e2e8f0" />
-      <rect x="146" y="140" width="12" height="8" rx="2" fill="#e2e8f0" />
-      <circle cx="147" cy="131" r="3" fill="#0f172a" />
-      <circle cx="157" cy="131" r="3" fill="#0f172a" />
-    </VocabSvgCanvas>
-  ),
+  'horrible': () => <HorribleSmell/>,
 
   'irritating': () => (
     <VocabSvgCanvas bg="#fff1f2">

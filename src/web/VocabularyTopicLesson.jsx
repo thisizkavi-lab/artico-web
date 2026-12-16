@@ -14,6 +14,7 @@ import { vocabularyReviewedAudio } from './vocabularyReviewedMedia'
 import { vocabularyStudyPlan } from './vocabularyStudyInventory'
 import { vocabularyStudyGloss, vocabularyStudyGroupTitle } from './vocabularyStudyLocale'
 import { timeStudyDuration, timeStudyNote } from './vocabularyTimeSupport'
+import { vocabularyOpinionNote } from './vocabularyOpinionSupport'
 import { vocabularyStudyAction, vocabularyStudyActionGloss, vocabularyStudyNote, vocabularyStudyObject, vocabularyStudyObjectCovers } from './vocabularyStudyGrouping'
 import './vocabulary-topic.css'
 import './vocabulary-study-cards.css'
@@ -185,7 +186,7 @@ export function VocabularyTermVisual({term,topic,practice,japanese,still}) {
 
 function VocabCard({ entry, topic, lang, override }) {
   const [term,sourceNote]=entry
-  const localizedNote=topic===3 ? timeStudyNote(term,lang) : null
+  const localizedNote=topic===3 ? timeStudyNote(term,lang) : topic===6 ? vocabularyOpinionNote(term,lang) : null
   const note=localizedNote || vocabularyStudyNote(sourceNote)
   const action=vocabularyStudyAction(topic,term)
   const visual=action?null:vocabularyVisual(term,topic)

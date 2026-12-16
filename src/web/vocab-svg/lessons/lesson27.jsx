@@ -1,4 +1,5 @@
 import React from 'react'
+import Law27Context, {law27IllustratedTerms} from './Law27Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -2396,6 +2397,7 @@ export const LESSON_VECTORS = {
       <rect x="20" y="88" width="264" height="8" fill="#334155" stroke="#1e2f47" strokeWidth="2" />
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(law27IllustratedTerms.map(kind => [kind, () => <Law27Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

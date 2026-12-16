@@ -4,6 +4,10 @@ import { wakingScenes } from '../routine04/wakeScenes'
 import { dry } from '../routine04/dry'
 import { cook } from '../routine04/cook'
 import { officeScenes } from '../routine04/workScenes'
+import { houseworkScenes } from '../routine04/houseworkScenes'
+import { walk } from '../routine04/walk'
+import VocabularyActionArtwork from '../../VocabularyActionArtwork'
+import { BuyGroceries, WashDishes, DoLaundry, TakingTrash, GoToBed } from '../routine04/routineOrdinary'
 import { BrushHair, BrushTeeth, PutOnMakeup, Shave } from '../routine04/groomingStills'
 import {
   AnalogClockDial,
@@ -23,6 +27,7 @@ import {
 const INK = '#1e2f47'
 const dryScene = {id:'dry',draw:dry,duration:4,poster:.34}
 const cookScene = {id:'cook',draw:cook,duration:3,poster:1.12}
+const walkScene = {id:'walk',draw:walk,duration:3.6,poster:.03}
 
 function SteamWisps({ x, y, spread = 14, color = '#94a3b8' }) {
   return (
@@ -1217,6 +1222,7 @@ export const LESSON_VECTORS = {
       <circle cx="145" cy="64" r="2.2" fill={INK} />
       <circle cx="159" cy="64" r="2.2" fill={INK} />
       <path d="M 147 72 Q 152 75 157 72" stroke={INK} strokeWidth="2" strokeLinecap="round" fill="none" />
+      <path d="M144 79h16v23h-16z" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
       <path d="M 118 134 C 122 92 182 92 186 134 Z" fill="#285bcc" stroke={INK} strokeWidth="2.4" />
 
       {/* Study desk */}
@@ -1231,7 +1237,9 @@ export const LESSON_VECTORS = {
       <rect x="60" y="110" width="38" height="12" rx="3" fill="#16a34a" stroke={INK} strokeWidth="2" />
 
       {/* Hand actively writing with yellow pencil */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '176px 118px' }}>
+      <path d="M178 109Q193 120 171 118" fill="none" stroke={INK} strokeWidth="12" strokeLinecap="round" />
+      <path d="M178 109Q193 120 171 118" fill="none" stroke="#fbd3b4" strokeWidth="7" strokeLinecap="round" />
+      <g>
         <circle cx="172" cy="118" r="7" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
         <line x1="158" y1="126" x2="184" y2="96" stroke="#facc15" strokeWidth="5.5" strokeLinecap="round" />
         <line x1="158" y1="126" x2="184" y2="96" stroke={INK} strokeWidth="1.8" strokeLinecap="round" />
@@ -1358,66 +1366,7 @@ export const LESSON_VECTORS = {
   /* ========================================================================
      Group 3: Home and errands (14 terms)
      ======================================================================== */
-  'buy groceries': () => (
-    <VocabSvgCanvas bg="#fef9ec">
-      <GroundShadow cx={152} cy={168} rx={96} ry={9} />
-      {/* Checkout counter belt */}
-      <rect x="34" y="152" width="236" height="14" rx="5" fill="#475569" stroke={INK} strokeWidth="2.4" />
-
-      {/* Tall kraft-paper grocery bag overflowing with fresh produce */}
-      <g>
-        {/* French baguette sticking out */}
-        <rect
-          x="104"
-          y="42"
-          width="22"
-          height="56"
-          rx="11"
-          transform="rotate(-14 115 70)"
-          fill="#f59e0b"
-          stroke={INK}
-          strokeWidth="2.2"
-        />
-        <line x1="106" y1="54" x2="116" y2="50" stroke="#b45309" strokeWidth="2" strokeLinecap="round" />
-        <line x1="109" y1="64" x2="119" y2="60" stroke="#b45309" strokeWidth="2" strokeLinecap="round" />
-
-        {/* Fresh leafy greens */}
-        <circle cx="144" cy="68" r="15" fill="#22c55e" stroke={INK} strokeWidth="2.2" />
-        <circle cx="158" cy="64" r="14" fill="#16a34a" stroke={INK} strokeWidth="2.2" />
-
-        {/* Blue milk carton */}
-        <rect x="162" y="54" width="26" height="38" rx="3" fill="#dbeafe" stroke={INK} strokeWidth="2.2" />
-        <polygon points="162,54 175,44 188,54" fill="#3b82f6" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
-
-        {/* Brown kraft paper grocery bag */}
-        <polygon
-          points="94,76 202,76 196,152 100,152"
-          fill="#d97706"
-          stroke={INK}
-          strokeWidth="2.6"
-          strokeLinejoin="round"
-        />
-        <polygon points="94,76 202,76 198,86 98,86" fill="#b45309" />
-        {/* Red apple & carrot peeking */}
-        <circle cx="132" cy="76" r="10" fill="#ef4444" stroke={INK} strokeWidth="2" />
-      </g>
-
-      {/* Price / payment receipt badge + item dropping in */}
-      <g className="vv-box vv-anim-bounce">
-        <circle cx="238" cy="96" r="21" fill="#16a34a" stroke={INK} strokeWidth="2.4" />
-        {/* Crisp geometric dollar-coin emblem */}
-        <path
-          d="M 243 89 C 236 86 232 91 238 95 C 245 99 240 105 233 102"
-          stroke="#ffffff"
-          strokeWidth="2.8"
-          strokeLinecap="round"
-          fill="none"
-        />
-        <line x1="238" y1="84" x2="238" y2="108" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" />
-      </g>
-      <DirectionArrow x1={64} y1={52} x2={88} y2={76} color="#285bcc" width={3.4} head={8} className="vv-anim-slide-down" />
-    </VocabSvgCanvas>
-  ),
+  'buy groceries': () => <BuyGroceries/>,
 
   'run errands': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -1462,43 +1411,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'clear the table': () => (
-    <VocabSvgCanvas bg="#fef7ec">
-      <GroundShadow cx={152} cy={172} rx={112} ry={8} />
-      {/* Clean wooden dining table surface */}
-      <polygon
-        points="38,144 266,144 244,116 60,116"
-        fill="#ca8a56"
-        stroke={INK}
-        strokeWidth="2.4"
-        strokeLinejoin="round"
-      />
-      <rect x="38" y="144" width="228" height="10" rx="4" fill="#85532c" stroke={INK} strokeWidth="2.4" />
-      <rect x="64" y="154" width="12" height="18" fill="#78350f" stroke={INK} strokeWidth="2" />
-      <rect x="228" y="154" width="12" height="18" fill="#78350f" stroke={INK} strokeWidth="2" />
-
-      {/* Sparkling clean table shine left behind */}
-      <StarFourPoint cx={96} cy={128} r={8} fill="#fef08a" className="vv-anim-twinkle" />
-      <StarFourPoint cx={208} cy={130} r={7} fill="#fef08a" className="vv-anim-twinkle-2" />
-
-      {/* Hands lifting stacked dinnerware UP off the table */}
-      <g className="vv-box vv-anim-float">
-        {/* Stacked plates + bowl + spoon on top */}
-        <ellipse cx="152" cy="96" rx="42" ry="10" fill="#ffffff" stroke={INK} strokeWidth="2.4" />
-        <ellipse cx="152" cy="88" rx="38" ry="9" fill="#dbeafe" stroke={INK} strokeWidth="2.2" />
-        <path d="M 128 70 L 176 70 C 174 84 164 88 152 88 C 140 88 130 84 128 70 Z" fill="#f59e0b" stroke={INK} strokeWidth="2.2" />
-        <line x1="160" y1="70" x2="176" y2="56" stroke="#64748b" strokeWidth="3.2" strokeLinecap="round" />
-        {/* Hands supporting stack on both sides */}
-        <path d="M 92 68 L 112 94" stroke="#fbd3b4" strokeWidth="11" strokeLinecap="round" />
-        <path d="M 92 68 L 112 94" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
-        <path d="M 212 68 L 192 94" stroke="#fbd3b4" strokeWidth="11" strokeLinecap="round" />
-        <path d="M 212 68 L 192 94" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
-      </g>
-
-      {/* Upward clearing arrow */}
-      <DirectionArrow x1={152} y1={128} x2={152} y2={106} color="#285bcc" width={3.6} head={8} className="vv-anim-slide-up" />
-    </VocabSvgCanvas>
-  ),
+  'clear the table': (_uid, _term, still) => <RoutineCanvas scene={houseworkScenes.clear} still={still}/>,
 
   'dishes': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -1536,56 +1449,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'do the dishes / wash the dishes': () => (
-    <VocabSvgCanvas bg="#ecfeff">
-      {/* Kitchen sink basin & arched chrome faucet */}
-      <rect x="34" y="118" width="236" height="48" rx="8" fill="#94a3b8" stroke={INK} strokeWidth="2.6" />
-      <rect x="46" y="118" width="212" height="36" rx="4" fill="#bae6fd" stroke={INK} strokeWidth="2" />
-
-      {/* Curved faucet + running water droplet */}
-      <path
-        d="M 82 118 L 82 48 A 22 22 0 0 1 126 48 L 126 60"
-        stroke="#64748b"
-        strokeWidth="7"
-        strokeLinecap="round"
-        fill="none"
-      />
-      <path
-        d="M 82 118 L 82 48 A 22 22 0 0 1 126 48 L 126 60"
-        stroke={INK}
-        strokeWidth="2.2"
-        strokeLinecap="round"
-        fill="none"
-      />
-      <line x1="126" y1="62" x2="126" y2="116" stroke="#38bdf8" strokeWidth="4" strokeDasharray="8 5" className="vv-anim-drip" />
-
-      {/* Round white plate held in soapy sink + yellow sponge scrubbing */}
-      <circle cx="174" cy="96" r="38" fill="#ffffff" stroke={INK} strokeWidth="2.6" />
-      <circle cx="174" cy="96" r="27" fill="none" stroke="#cbd5e1" strokeWidth="1.8" />
-
-      {/* Scrubbing yellow sponge with green pad */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '216px 86px' }}>
-        <rect x="164" y="78" width="36" height="24" rx="5" fill="#facc15" stroke={INK} strokeWidth="2.2" />
-        <rect x="164" y="78" width="36" height="7" rx="3" fill="#16a34a" stroke={INK} strokeWidth="1.8" />
-        <circle cx="204" cy="90" r="8.5" fill="#fb7185" stroke={INK} strokeWidth="2" />
-      </g>
-
-      {/* Fluffy white soap suds along sink rim + floating bubbles */}
-      <path
-        d="M 48 120 C 52 106 72 106 78 116 C 88 104 112 104 120 116 C 132 104 156 106 164 118 C 178 106 204 106 214 118 C 228 106 250 108 256 120 Z"
-        fill="#ffffff"
-        stroke={INK}
-        strokeWidth="2"
-      />
-      <GlossyBubbles
-        items={[
-          [144, 62, 7.5, 'vv-anim-float'],
-          [226, 56, 9, 'vv-anim-float-delay'],
-          [242, 76, 5.5, 'vv-anim-float'],
-        ]}
-      />
-    </VocabSvgCanvas>
-  ),
+  'do the dishes / wash the dishes': () => <WashDishes/>,
 
   'do the housework': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -1628,48 +1492,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'do the laundry': (uid) => (
-    <VocabSvgCanvas bg="#f0f9ff">
-      <GroundShadow cx={152} cy={170} rx={108} ry={8} />
-      {/* Modern front-loading washing machine */}
-      <rect x="64" y="24" width="114" height="142" rx="12" fill="#ffffff" stroke={INK} strokeWidth="2.6" />
-      <line x1="64" y1="54" x2="178" y2="54" stroke="#cbd5e1" strokeWidth="2.2" />
-      <rect x="76" y="34" width="34" height="12" rx="3" fill="#dbeafe" stroke={INK} strokeWidth="1.8" />
-      <circle cx="154" cy="40" r="7" fill="#285bcc" stroke={INK} strokeWidth="2" />
-
-      {/* Circular glass drum door */}
-      <circle cx="121" cy="110" r="40" fill="#e2e8f0" stroke={INK} strokeWidth="2.6" />
-      <defs>
-        <clipPath id={`${uid}-drum`}>
-          <circle cx="121" cy="110" r="31" />
-        </clipPath>
-      </defs>
-      <g clipPath={`url(#${uid}-drum)`}>
-        <circle cx="121" cy="110" r="31" fill="#bae6fd" />
-        {/* Spinning colorful clothes + soapy swirl */}
-        <g className="vv-pivot vv-anim-spin" style={{ transformOrigin: '121px 110px' }}>
-          <path d="M 90 110 Q 108 92 121 110 T 152 110 L 152 145 L 90 145 Z" fill="#38bdf8" />
-          <circle cx="110" cy="98" r="14" fill="#fb7185" stroke={INK} strokeWidth="1.8" />
-          <circle cx="134" cy="118" r="13" fill="#facc15" stroke={INK} strokeWidth="1.8" />
-          <circle cx="112" cy="124" r="11" fill="#4ade80" stroke={INK} strokeWidth="1.8" />
-        </g>
-      </g>
-      <circle cx="121" cy="110" r="31" fill="none" stroke={INK} strokeWidth="2.2" />
-
-      {/* Woven laundry basket with neatly folded towels on right */}
-      <rect x="198" y="102" width="60" height="10" rx="4" fill="#60a5fa" stroke={INK} strokeWidth="2" />
-      <rect x="196" y="112" width="64" height="10" rx="4" fill="#fca5a5" stroke={INK} strokeWidth="2" />
-      <polygon
-        points="190,122 266,122 258,166 198,166"
-        fill="#f59e0b"
-        stroke={INK}
-        strokeWidth="2.4"
-        strokeLinejoin="round"
-      />
-      <line x1="202" y1="136" x2="254" y2="136" stroke="#b45309" strokeWidth="2" />
-      <line x1="204" y1="150" x2="252" y2="150" stroke="#b45309" strokeWidth="2" />
-    </VocabSvgCanvas>
-  ),
+  'do the laundry': () => <DoLaundry/>,
 
   'housework': () => (
     <VocabSvgCanvas bg="#fef9ec">
@@ -1713,53 +1536,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'iron a shirt': () => (
-    <VocabSvgCanvas bg="#f4f8fd">
-      <GroundShadow cx={152} cy={172} rx={108} ry={7} />
-      {/* Scissor-leg ironing board */}
-      <line x1="88" y1="126" x2="196" y2="170" stroke="#64748b" strokeWidth="4.5" strokeLinecap="round" />
-      <line x1="196" y1="126" x2="88" y2="170" stroke="#64748b" strokeWidth="4.5" strokeLinecap="round" />
-      <path
-        d="M 38 118 C 38 108 62 106 84 106 L 256 106 C 264 106 268 112 268 118 C 268 124 264 126 256 126 L 56 126 C 44 126 38 123 38 118 Z"
-        fill="#dbeafe"
-        stroke={INK}
-        strokeWidth="2.4"
-      />
-
-      {/* Crisp blue collared shirt laid flat across ironing board */}
-      <path
-        d="M 86 98 L 222 98 L 234 118 L 218 122 L 210 114 L 210 132 L 96 132 L 96 114 L 84 122 L 72 114 Z"
-        fill="#60a5fa"
-        stroke={INK}
-        strokeWidth="2.2"
-        strokeLinejoin="round"
-      />
-      <polygon points="140,98 154,108 168,98" fill="#ffffff" stroke={INK} strokeWidth="1.8" />
-
-      {/* Steam iron gliding smoothly with rising steam puffs */}
-      <g className="vv-box vv-anim-wave">
-        <SteamWisps x={136} y={76} spread={20} color="#94a3b8" />
-        {/* Iron handle */}
-        <path
-          d="M 140 76 L 184 76 L 188 92"
-          stroke="#285bcc"
-          strokeWidth="7"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          fill="none"
-        />
-        {/* Streamlined iron body */}
-        <path
-          d="M 118 100 C 124 84 146 80 192 80 L 196 100 Z"
-          fill="#ffffff"
-          stroke={INK}
-          strokeWidth="2.4"
-          strokeLinejoin="round"
-        />
-        <line x1="118" y1="102" x2="196" y2="102" stroke="#64748b" strokeWidth="3.5" strokeLinecap="round" />
-      </g>
-    </VocabSvgCanvas>
-  ),
+  'iron a shirt': (_uid, _term, still) => <RoutineCanvas scene={houseworkScenes.iron} still={still}/>,
 
   'make the bed': () => (
     <VocabSvgCanvas bg="#fef9ec">
@@ -1794,212 +1571,14 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'take out the trash': () => (
-    <VocabSvgCanvas bg="#f4f8fd">
-      <rect x="0" y="152" width="304" height="40" fill="#e2e8f0" />
-      <line x1="0" y1="152" x2="304" y2="152" stroke={INK} strokeWidth="2.2" />
+  'take out the trash': () => <TakingTrash/>,
 
-      {/* Outdoor fluted steel/slate curbside trash bin with lifted lid on right */}
-      <g transform="rotate(24 236 62)">
-        <rect x="192" y="56" width="68" height="10" rx="5" fill="#64748b" stroke={INK} strokeWidth="2.2" />
-        <path d="M 216 56 L 216 48 L 236 48 L 236 56" stroke={INK} strokeWidth="2.4" fill="none" />
-      </g>
-      <polygon
-        points="186,78 254,78 246,152 194,152"
-        fill="#94a3b8"
-        stroke={INK}
-        strokeWidth="2.6"
-        strokeLinejoin="round"
-      />
-      {[204, 220, 236].map((fx) => (
-        <line key={fx} x1={fx} y1="88" x2={fx} y2="142" stroke="#475569" strokeWidth="2.4" strokeLinecap="round" />
-      ))}
+  'feed the cat': () => <VocabularyActionArtwork term="feed the cat" progress={.71}/>,
 
-      {/* Tied dark-slate trash bag lifted toward the bin */}
-      <g className="vv-box vv-anim-float">
-        {/* Hand gripping tied bag top */}
-        <circle cx="88" cy="54" r="8" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-        {/* Bunny-ear tie & red drawstring */}
-        <path d="M 76 68 L 84 54 L 88 64 L 94 54 L 100 68 Z" fill="#334155" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
-        <rect x="78" y="66" width="20" height="5" rx="2.5" fill="#ef4444" />
-        {/* Plump tied trash bag */}
-        <path
-          d="M 80 71 C 54 84 50 128 68 136 C 80 142 96 142 108 136 C 126 128 122 84 96 71 Z"
-          fill="#334155"
-          stroke={INK}
-          strokeWidth="2.4"
-        />
-        <path d="M 68 92 A 24 28 0 0 0 68 122" stroke="#64748b" strokeWidth="2.6" strokeLinecap="round" fill="none" />
-      </g>
+  'feed the dog': () => <VocabularyActionArtwork term="feed the dog" progress={.71}/>,
 
-      <DirectionArrow x1={128} y1={96} x2={174} y2={96} color="#285bcc" width={3.8} head={9} className="vv-anim-slide-right" />
-    </VocabSvgCanvas>
-  ),
+  'walk the dog': (_uid, _term, still) => <RoutineCanvas scene={walkScene} still={still}/>,
 
-  'feed the cat': () => (
-    <VocabSvgCanvas bg="#fffbeb">
-      <GroundShadow cx={152} cy={164} rx={104} ry={9} />
-      {/* Eager ginger tabby cat on left with swaying upright tail */}
-      <g>
-        {/* Swaying curved cat tail */}
-        <g className="vv-pivot vv-anim-pendulum" style={{ transformOrigin: '64px 138px' }}>
-          <path
-            d="M 64 138 C 40 132 38 92 54 86"
-            stroke="#f97316"
-            strokeWidth="9"
-            strokeLinecap="round"
-            fill="none"
-          />
-          <path
-            d="M 64 138 C 40 132 38 92 54 86"
-            stroke={INK}
-            strokeWidth="2.2"
-            strokeLinecap="round"
-            fill="none"
-          />
-        </g>
-        {/* Seated cat body */}
-        <ellipse cx="88" cy="128" rx="24" ry="28" fill="#fb923c" stroke={INK} strokeWidth="2.4" />
-        <ellipse cx="94" cy="132" rx="12" ry="18" fill="#ffedd5" />
-        {/* Cat head + pointed triangle ears + whiskers */}
-        <polygon points="74,78 70,56 88,68" fill="#fb923c" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
-        <polygon points="116,78 120,56 102,68" fill="#fb923c" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
-        <circle cx="95" cy="84" r="20" fill="#fb923c" stroke={INK} strokeWidth="2.4" />
-        <circle cx="89" cy="82" r="2.5" fill={INK} />
-        <circle cx="103" cy="82" r="2.5" fill={INK} />
-        <polygon points="94,88 99,88 96.5,92" fill="#fb7185" />
-        <line x1="72" y1="86" x2="83" y2="88" stroke={INK} strokeWidth="1.6" strokeLinecap="round" />
-        <line x1="72" y1="92" x2="83" y2="91" stroke={INK} strokeWidth="1.6" strokeLinecap="round" />
-        <line x1="109" y1="88" x2="120" y2="86" stroke={INK} strokeWidth="1.6" strokeLinecap="round" />
-        <line x1="109" y1="91" x2="120" y2="92" stroke={INK} strokeWidth="1.6" strokeLinecap="round" />
-      </g>
-
-      {/* Teal cat dish with fish emblem */}
-      <polygon
-        points="150,136 218,136 226,158 142,158"
-        fill="#0d9488"
-        stroke={INK}
-        strokeWidth="2.4"
-        strokeLinejoin="round"
-      />
-      <ellipse cx="184" cy="136" rx="34" ry="7" fill="#92400e" stroke={INK} strokeWidth="2" />
-      {/* Tiny white fish icon on bowl */}
-      <ellipse cx="182" cy="148" rx="8" ry="4" fill="#ffffff" />
-      <polygon points="190,148 196,144 196,152" fill="#ffffff" />
-
-      {/* Tilted cat-food box pouring kibble pellets */}
-      <g transform="rotate(-32 232 62)">
-        <rect x="208" y="36" width="44" height="54" rx="6" fill="#ec4899" stroke={INK} strokeWidth="2.4" />
-        <circle cx="230" cy="63" r="10" fill="#fce7f3" />
-      </g>
-      <g className="vv-anim-drip">
-        <circle cx="188" cy="92" r="3.8" fill="#78350f" />
-        <circle cx="180" cy="104" r="3.8" fill="#92400e" />
-        <circle cx="186" cy="116" r="3.8" fill="#78350f" />
-      </g>
-    </VocabSvgCanvas>
-  ),
-
-  'feed the dog': () => (
-    <VocabSvgCanvas bg="#fef7ec">
-      <GroundShadow cx={152} cy={164} rx={106} ry={9} />
-      {/* Happy golden puppy with wagging tail & floppy ears */}
-      <g>
-        {/* Fast-wagging tail */}
-        <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '60px 134px' }}>
-          <path d="M 60 134 Q 36 118 42 98" stroke="#d97706" strokeWidth="10" strokeLinecap="round" fill="none" />
-          <path d="M 60 134 Q 36 118 42 98" stroke={INK} strokeWidth="2.2" strokeLinecap="round" fill="none" />
-        </g>
-        {/* Dog body + red collar */}
-        <ellipse cx="88" cy="128" rx="26" ry="28" fill="#f59e0b" stroke={INK} strokeWidth="2.4" />
-        <rect x="74" y="96" width="32" height="8" rx="4" fill="#ef4444" stroke={INK} strokeWidth="2" />
-        <circle cx="94" cy="106" r="4" fill="#fbbf24" stroke={INK} strokeWidth="1.6" />
-        {/* Dog head, snout, happy pink tongue & floppy brown ear */}
-        <circle cx="92" cy="76" r="21" fill="#f59e0b" stroke={INK} strokeWidth="2.4" />
-        <ellipse cx="74" cy="80" rx="8" ry="16" transform="rotate(14 74 80)" fill="#92400e" stroke={INK} strokeWidth="2.2" />
-        <ellipse cx="108" cy="82" rx="11" ry="8" fill="#fef3c7" stroke={INK} strokeWidth="2" />
-        <circle cx="114" cy="79" r="3.8" fill={INK} />
-        <circle cx="96" cy="71" r="2.6" fill={INK} />
-        <path d="M 104 88 Q 108 98 112 88" fill="#fb7185" stroke={INK} strokeWidth="1.8" />
-      </g>
-
-      {/* Blue dog bowl with white bone emblem */}
-      <polygon
-        points="152,134 226,134 236,158 142,158"
-        fill="#285bcc"
-        stroke={INK}
-        strokeWidth="2.4"
-        strokeLinejoin="round"
-      />
-      <ellipse cx="189" cy="134" rx="37" ry="7.5" fill="#78350f" stroke={INK} strokeWidth="2" />
-      {/* Bone icon on front of bowl */}
-      <line x1="181" y1="147" x2="197" y2="147" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" />
-      <circle cx="180" cy="145" r="2.6" fill="#ffffff" />
-      <circle cx="180" cy="149" r="2.6" fill="#ffffff" />
-      <circle cx="198" cy="145" r="2.6" fill="#ffffff" />
-      <circle cx="198" cy="149" r="2.6" fill="#ffffff" />
-
-      {/* Scoop pouring crunchy dog kibble */}
-      <g transform="rotate(-25 232 64)">
-        <path d="M 202 52 L 244 52 L 238 80 L 208 80 Z" fill="#16a34a" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
-        <rect x="244" y="60" width="22" height="8" rx="4" fill="#15803d" stroke={INK} strokeWidth="2" />
-      </g>
-      <g className="vv-anim-drip">
-        <circle cx="192" cy="90" r="4.2" fill="#78350f" />
-        <circle cx="184" cy="102" r="4.2" fill="#92400e" />
-        <circle cx="190" cy="114" r="4.2" fill="#78350f" />
-      </g>
-    </VocabSvgCanvas>
-  ),
-
-  'walk the dog': () => (
-    <VocabSvgCanvas bg="#f0fdf4">
-      {/* Green park path & leafy tree */}
-      <rect x="0" y="148" width="304" height="44" fill="#dcfce7" />
-      <rect x="0" y="154" width="304" height="22" fill="#fde68a" stroke={INK} strokeWidth="2" />
-      {/* Park tree in background */}
-      <rect x="244" y="88" width="12" height="60" fill="#85532c" stroke={INK} strokeWidth="2" />
-      <circle cx="250" cy="68" r="28" fill="#4ade80" stroke={INK} strokeWidth="2.2" />
-      <circle cx="232" cy="78" r="18" fill="#22c55e" stroke={INK} strokeWidth="2" />
-
-      {/* Person & cheerful dog trotting together on red leash */}
-      <g className="vv-box vv-anim-float">
-        {/* Person walking on left */}
-        <circle cx="78" cy="62" r="15" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-        <path d="M 63 58 C 65 42 93 42 93 58 Z" fill="#43302b" stroke={INK} strokeWidth="2" />
-        <path d="M 66 80 L 90 80 L 92 120 L 64 120 Z" fill="#285bcc" stroke={INK} strokeWidth="2.2" />
-        <line x1="72" y1="120" x2="62" y2="152" stroke={INK} strokeWidth="5.5" strokeLinecap="round" />
-        <line x1="84" y1="120" x2="96" y2="150" stroke={INK} strokeWidth="5.5" strokeLinecap="round" />
-        <path d="M 88 92 L 108 104" stroke="#fbd3b4" strokeWidth="7" strokeLinecap="round" />
-
-        {/* Curved red dog leash */}
-        <path
-          d="M 108 104 Q 140 128 176 112"
-          stroke="#ef4444"
-          strokeWidth="3.2"
-          strokeLinecap="round"
-          fill="none"
-        />
-
-        {/* Happy trotting dog on right */}
-        <path d="M 154 122 Q 140 110 144 98" stroke="#d97706" strokeWidth="6" strokeLinecap="round" fill="none" />
-        <ellipse cx="176" cy="126" rx="22" ry="13" fill="#f59e0b" stroke={INK} strokeWidth="2.2" />
-        <circle cx="196" cy="110" r="13" fill="#f59e0b" stroke={INK} strokeWidth="2.2" />
-        <ellipse cx="188" cy="112" rx="5" ry="10" fill="#92400e" stroke={INK} strokeWidth="1.8" />
-        <circle cx="206" cy="109" r="2.8" fill={INK} />
-        <line x1="162" y1="138" x2="156" y2="154" stroke="#b45309" strokeWidth="4.5" strokeLinecap="round" />
-        <line x1="170" y1="138" x2="174" y2="154" stroke="#f59e0b" strokeWidth="4.5" strokeLinecap="round" />
-        <line x1="186" y1="138" x2="182" y2="154" stroke="#b45309" strokeWidth="4.5" strokeLinecap="round" />
-        <line x1="194" y1="138" x2="200" y2="152" stroke="#f59e0b" strokeWidth="4.5" strokeLinecap="round" />
-        {/* Red collar */}
-        <line x1="184" y1="114" x2="196" y2="122" stroke="#ef4444" strokeWidth="4.5" strokeLinecap="round" />
-      </g>
-    </VocabSvgCanvas>
-  ),
-
-  /* ========================================================================
-     Group 4: Free time, family, and bedtime (12 terms)
-     ======================================================================== */
   'café': () => (
     <VocabSvgCanvas bg="#fef9ec">
       {/* Sidewalk pavement */}
@@ -2382,39 +1961,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'go to bed': () => (
-    <VocabSvgCanvas bg="#0f1d3a">
-      {/* Night bedroom window with crescent moon & twinkling star */}
-      <rect x="200" y="20" width="74" height="62" rx="8" fill="#1e293b" stroke="#475569" strokeWidth="2.2" />
-      <CrescentMoon cx={234} cy={48} r={14} />
-      <StarFourPoint cx={258} cy={34} r={5.5} fill="#fef08a" className="vv-anim-twinkle" />
-
-      {/* Bed + peacefully sleeping person snuggled under warm blanket */}
-      <rect x="34" y="70" width="16" height="92" rx="6" fill="#78350f" stroke={INK} strokeWidth="2.4" />
-      <rect x="50" y="122" width="194" height="30" rx="6" fill="#1e293b" stroke={INK} strokeWidth="2.2" />
-      {/* Pillow */}
-      <rect x="56" y="96" width="58" height="26" rx="11" fill="#e2e8f0" stroke={INK} strokeWidth="2.2" />
-
-      {/* Peaceful sleeping head */}
-      <circle cx="94" cy="102" r="20" fill="#fbd3b4" stroke={INK} strokeWidth="2.4" />
-      <path d="M 74 98 C 74 78 114 78 114 98 C 104 88 84 88 74 98 Z" fill="#43302b" stroke={INK} strokeWidth="2" />
-      <path d="M 86 102 Q 91 106 96 102" stroke={INK} strokeWidth="2" strokeLinecap="round" fill="none" />
-      <path d="M 92 110 Q 98 113 102 110" stroke={INK} strokeWidth="2" strokeLinecap="round" fill="none" />
-
-      {/* Cozy indigo-purple blanket pulled snugly to chin */}
-      <path
-        d="M 98 110 C 138 102 204 106 244 114 L 244 148 L 50 148 L 50 122 L 98 122 Z"
-        fill="#6366f1"
-        stroke={INK}
-        strokeWidth="2.4"
-        strokeLinejoin="round"
-      />
-      <path d="M 96 110 L 114 110 L 114 148 L 96 148 Z" fill="#c7d2fe" stroke={INK} strokeWidth="2" />
-
-      {/* Floating geometric Z-paths (pure path strokes, zero <text>) */}
-      <SleepZzz x={122} y={66} color="#93c5fd" />
-    </VocabSvgCanvas>
-  ),
+  'go to bed': () => <GoToBed/>,
 
   'put the children to bed': () => (
     <VocabSvgCanvas bg="#172554">

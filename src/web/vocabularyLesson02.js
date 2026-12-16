@@ -174,7 +174,7 @@ export const numberGroups = [
       ['12 liters', 'amount', '量、金額'], ['$12', 'price', '値段、価格'],
       ['−5', 'negative / minus', '負の数、マイナス'], ['555-0102', 'phone number', '電話番号'],
       ['$19.99', 'nineteen dollars and ninety-nine cents / nineteen ninety-nine', '19ドル99セント'],
-      ['1.2M', '1.2 million', '120万'], ['3.5B', '3.5 billion dollars', '35億ドル'],
+      ['1.2M', '1.2 million', '120万'], ['$3.5B', '3.5 billion dollars', '35億ドル'],
     ]),
     example: {
       en: '“$19.99” is “nineteen dollars and ninety-nine cents,” or “nineteen ninety-nine” when the price is clear from context.',

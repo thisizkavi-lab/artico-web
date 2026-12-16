@@ -102,6 +102,12 @@ function PercentGrid({ value }) {
           height="3.7" rx={fraction === 1 ? .55 : 0} fill={ink} data-filled-fraction={fraction} />}
       </g>
     })}
+    {value>0 && value<1 && <g data-percent-cell-detail={value}>
+      <path d="M28 19h4l6-14" fill="none" stroke={edge} strokeDasharray="2 2" strokeWidth="1.2" />
+      <rect x="11" y="10" width="17" height="17" rx="2" fill={pale} />
+      <rect x="11" y="10" width={17*value} height="17" fill={ink} />
+      <rect x="11" y="10" width="17" height="17" rx="2" fill="none" stroke={edge} strokeWidth="1.2" />
+    </g>}
   </g>
 }
 
@@ -143,7 +149,7 @@ function Percentages({ cue }) {
   const value = Number.parseFloat(cue)
   if (!Number.isFinite(value)) return null
   return <svg className="vl02-number-svg" viewBox="0 0 128 48" role="img"
-    aria-label={cue + ': this portion of a one hundred-square grid is shaded'}>
+    aria-label={value===0.5 ? 'Half of one of 100 equal squares is shaded; the inset magnifies that cell.' : cue + ': this portion of a one hundred-square grid is shaded'}>
     <PercentGrid value={value} />
   </svg>
 }

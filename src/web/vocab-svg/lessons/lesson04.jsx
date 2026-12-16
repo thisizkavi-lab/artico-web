@@ -2,6 +2,7 @@ import React from 'react'
 import RoutineCanvas from '../routine04/RoutineCanvas'
 import { wakingScenes } from '../routine04/wakeScenes'
 import { dry } from '../routine04/dry'
+import { cook } from '../routine04/cook'
 import { BrushHair, BrushTeeth, PutOnMakeup, Shave } from '../routine04/groomingStills'
 import {
   AnalogClockDial,
@@ -20,6 +21,7 @@ import {
 
 const INK = '#1e2f47'
 const dryScene = {id:'dry',draw:dry,duration:4,poster:.34}
+const cookScene = {id:'cook',draw:cook,duration:3,poster:1.12}
 
 function SteamWisps({ x, y, spread = 14, color = '#94a3b8' }) {
   return (
@@ -680,11 +682,13 @@ export const LESSON_VECTORS = {
       <rect x="208" y="106" width="22" height="32" rx="4" fill="#fb923c" stroke={INK} strokeWidth="2.2" />
 
       {/* Hand lifting spoonful toward mouth */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '188px 118px' }}>
-        <path d="M 188 118 L 166 96" stroke="#fbd3b4" strokeWidth="9" strokeLinecap="round" />
-        <path d="M 188 118 L 166 96" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
-        <line x1="166" y1="96" x2="148" y2="88" stroke="#64748b" strokeWidth="2.8" strokeLinecap="round" />
-        <ellipse cx="145" cy="87" rx="6" ry="3.5" fill="#cbd5e1" stroke={INK} strokeWidth="1.8" />
+      <g>
+        <path d="M 188 112 Q 197 124 181 99 L 172 91" stroke={INK} strokeWidth="13" strokeLinecap="round" fill="none" />
+        <path d="M 188 112 Q 197 124 181 99 L 172 91" stroke="#fbd3b4" strokeWidth="8" strokeLinecap="round" fill="none" />
+        <line x1="172" y1="91" x2="160" y2="79" stroke="#64748b" strokeWidth="3.3" strokeLinecap="round" />
+        <ellipse cx="157" cy="77.5" rx="6" ry="3.5" fill="#cbd5e1" stroke={INK} strokeWidth="1.8" />
+        <path d="M153 77q4-5 8 0" fill="#c1844d" />
+        <circle cx="173" cy="92" r="4.6" fill="#fbd3b4" stroke={INK} strokeWidth="1.3" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -704,7 +708,9 @@ export const LESSON_VECTORS = {
       <path d="M 154 73 Q 162 80 170 73 Z" fill="#fb7185" stroke={INK} strokeWidth="1.8" />
 
       {/* Two hands lifting sandwich */}
-      <g className="vv-box vv-anim-float">
+      <path d="M127 117Q119 126 138 101M197 117Q205 126 186 101" fill="none" stroke={INK} strokeWidth="13" strokeLinecap="round" />
+      <path d="M127 117Q119 126 138 101M197 117Q205 126 186 101" fill="none" stroke="#fbd3b4" strokeWidth="8" strokeLinecap="round" />
+      <g transform="translate(0 -3)">
         <rect x="140" y="92" width="44" height="20" rx="6" fill="#f59e0b" stroke={INK} strokeWidth="2.2" />
         <line x1="142" y1="100" x2="182" y2="100" stroke="#22c55e" strokeWidth="4" strokeLinecap="round" />
         <line x1="144" y1="105" x2="180" y2="105" stroke="#ef4444" strokeWidth="3.5" strokeLinecap="round" />
@@ -739,12 +745,14 @@ export const LESSON_VECTORS = {
       <circle cx="183" cy="74" r="2.2" fill={INK} />
       <path d="M 170 83 Q 176 88 182 83" stroke={INK} strokeWidth="2" strokeLinecap="round" fill="none" />
 
-      {/* Hands using fork & knife */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '148px 124px' }}>
+      {/* Arms connect the dinner fork and knife to the seated learner. */}
+      <path d="M146 116Q135 131 148 124M207 116Q219 130 204 124" fill="none" stroke={INK} strokeWidth="11" strokeLinecap="round" />
+      <path d="M146 116Q135 131 148 124M207 116Q219 130 204 124" fill="none" stroke="#fbd3b4" strokeWidth="6.5" strokeLinecap="round" />
+      <g>
         <circle cx="148" cy="124" r="6.5" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
         <line x1="148" y1="124" x2="164" y2="134" stroke="#cbd5e1" strokeWidth="3" strokeLinecap="round" />
       </g>
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '204px 124px' }}>
+      <g>
         <circle cx="204" cy="124" r="6.5" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
         <line x1="204" y1="124" x2="188" y2="134" stroke="#cbd5e1" strokeWidth="3" strokeLinecap="round" />
       </g>
@@ -757,37 +765,18 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'make breakfast': () => (
-    <VocabSvgCanvas bg="#fffbeb">
-      <GroundShadow cx={136} cy={166} rx={92} ry={8} />
-      {/* Stovetop grate & live blue/orange flame */}
-      <rect x="52" y="146" width="152" height="16" rx="5" fill="#334155" stroke={INK} strokeWidth="2.4" />
-      <g className="vv-box vv-anim-flame">
-        <path d="M 104 146 Q 112 130 120 146 Q 128 128 136 146 Q 144 130 152 146 Z" fill="#38bdf8" />
-        <path d="M 112 146 Q 128 134 144 146 Z" fill="#fbbf24" />
-      </g>
-
-      {/* Cast-iron skillet */}
-      <path d="M 68 118 L 188 118 L 178 138 L 78 138 Z" fill="#1e293b" stroke={INK} strokeWidth="2.6" strokeLinejoin="round" />
-      <rect x="186" y="114" width="68" height="10" rx="5" transform="rotate(-6 186 119)" fill="#475569" stroke={INK} strokeWidth="2.4" />
-      <circle cx="248" cy="114" r="8" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-
-      {/* Bouncing sunny-side egg / golden pancake flipping in mid-air! */}
-      <g className="vv-box vv-anim-bounce">
-        <ellipse cx="128" cy="76" rx="34" ry="13" fill="#f59e0b" stroke={INK} strokeWidth="2.4" />
-        <ellipse cx="128" cy="73" rx="22" ry="8" fill="#ffffff" />
-        <circle cx="128" cy="72" r="7" fill="#ea580c" />
-      </g>
-
-      {/* Motion arc & rising breakfast steam */}
-      <path d="M 88 104 Q 82 78 96 60" stroke="#f59e0b" strokeWidth="2.4" strokeDasharray="4 4" strokeLinecap="round" fill="none" />
-      <SteamWisps x={128} y={52} spread={20} color="#fbbf24" />
-    </VocabSvgCanvas>
-  ),
+  'make breakfast': (_uid, _term, still) => <RoutineCanvas scene={cookScene} still={still}/>,
 
   'cook dinner': () => (
     <VocabSvgCanvas bg="#fef7ec">
       <GroundShadow cx={152} cy={168} rx={108} ry={8} />
+      <path d="M14 42h83v62H14z" fill="#607589" stroke={INK} strokeWidth="2" />
+      <CrescentMoon cx={45} cy={62} r={13} />
+      <path d="M128 142Q133 104 160 91L180 91Q211 107 213 142Z" fill="#507f72" stroke={INK} strokeWidth="2.4"/>
+      <path d="M151 143l8-48h19l15 48Z" fill="#eaba81" />
+      <circle cx="168" cy="64" r="24" fill="#f2bc93" stroke={INK} strokeWidth="2.3"/>
+      <path d="M143 63Q140 38 164 39Q189 38 191 62Q174 55 162 50Q154 61 143 63Z" fill="#5b3b42" stroke={INK} strokeWidth="2"/>
+      <path d="M152 66q5 4 9 0m8 3q5 4 9-1M155 77q6 5 12 1" fill="none" stroke={INK} strokeWidth="1.8" strokeLinecap="round"/>
       {/* Kitchen stovetop unit */}
       <rect x="38" y="144" width="228" height="22" rx="6" fill="#475569" stroke={INK} strokeWidth="2.4" />
       <circle cx="72" cy="155" r="4" fill="#ef4444" />
@@ -805,11 +794,11 @@ export const LESSON_VECTORS = {
       <ellipse cx="120" cy="89" rx="39" ry="6.5" fill="#ea580c" />
 
       {/* Wooden ladle stirring stew */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '124px 88px' }}>
-        <line x1="120" y1="88" x2="156" y2="38" stroke="#b47b4c" strokeWidth="5.5" strokeLinecap="round" />
-        <line x1="120" y1="88" x2="156" y2="38" stroke={INK} strokeWidth="2" strokeLinecap="round" />
-        <circle cx="156" cy="38" r="8" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-      </g>
+      <path d="M199 112Q174 129 157 104L139 77" fill="none" stroke={INK} strokeWidth="12" strokeLinecap="round" />
+      <path d="M199 112Q174 129 157 104L139 77" fill="none" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
+      <path d="M145 67l-25 23" fill="none" stroke={INK} strokeWidth="7" strokeLinecap="round" />
+      <path d="M145 67l-25 23" fill="none" stroke="#bd8d62" strokeWidth="4" strokeLinecap="round" />
+      <circle cx="137" cy="75" r="5.5" fill="#fbd3b4" stroke={INK} strokeWidth="1.8" />
 
       {/*Rich savory steam */}
       <SteamWisps x={106} y={72} spread={18} color="#94a3b8" />
@@ -835,14 +824,16 @@ export const LESSON_VECTORS = {
       <path d="M 138 86 Q 144 91 150 86" stroke={INK} strokeWidth="2.2" strokeLinecap="round" fill="none" />
 
       {/* Cozy ceramic mug raised gently toward lips */}
-      <g className="vv-box vv-anim-float">
+      <path d="M111 147Q130 134 144 120M179 145Q196 133 189 117" fill="none" stroke={INK} strokeWidth="12" strokeLinecap="round" />
+      <path d="M111 147Q130 134 144 120M179 145Q196 133 189 117" fill="none" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
+      <g transform="rotate(13 151 92)">
         <SteamWisps x={166} y={84} spread={12} color="#94a3b8" />
         <path d="M 182 98 C 194 98 194 118 182 118" stroke={INK} strokeWidth="5" strokeLinecap="round" fill="none" />
         <rect x="150" y="92" width="32" height="34" rx="7" fill="#f59e0b" stroke={INK} strokeWidth="2.4" />
         <ellipse cx="166" cy="94" rx="14" ry="4" fill="#78350f" />
         {/* Hands cradling mug */}
-        <circle cx="148" cy="112" r="7.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-        <circle cx="184" cy="112" r="7.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
+        <circle cx="144" cy="119" r="7.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
+        <circle cx="184" cy="109" r="7.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
       </g>
 
       {/* Small side table with teapot / carafe */}

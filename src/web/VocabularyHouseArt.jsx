@@ -167,7 +167,7 @@ function Cutaway({id}) {
       <path d="M463 345v-7q0-5 7-5v5" fill="none"/>
       <path d="M490 293h30m-25 2v28h16v-28" fill="#b17b68"/>
       <path d="M514 331h15v12q14 0 14 8t-8 10h-18v-15h-3Z" fill="#fbefdb"/>
-      <path d="M549 317v46m-13-47h25q-2 9-12 9-10 0-13-9zm9-3v-6q6-3 8 2" fill="#faf0de"/>
+      <path transform="translate(-9 0)" d="M549 317v46m-13-47h25q-2 9-12 9-10 0-13-9zm9-3v-6q6-3 8 2" fill="#faf0de"/>
     </g>
     <g stroke="#745848" strokeWidth="1.5">
       <path d="M565 277h35v92h-35z" fill="#a57858"/>
@@ -175,7 +175,7 @@ function Cutaway({id}) {
       <path d="M571 285v15m7-13v13m7-16v16m7-15v15m-21 7v18m9-17v17m7-14v14m-14 10v15m9-13v12m7-15v15" stroke="#e0bd89" strokeWidth="3"/>
       <path d="M609 323h55v6h-55zm5 6v39m45-39v39" fill="#a98461" />
       <path d="M626 320l11-5 10 3-11 4z" fill="#e9ebd2"/>
-      <path d="M648 340h24v9h-24zm18-23h8v27m-23 3v19m19-18v19" fill="#958671"/>
+      <path transform="translate(-5 0)" d="M648 340h24v9h-24zm18-23h8v27m-23 3v19m19-18v19" fill="#958671"/>
       <path d="M653 248v21m-10 7 5-9h11l6 9z" fill="#e0b16c"/>
     </g>
     <Rug x={188} y={470} w={119} h={21}/>
@@ -201,18 +201,16 @@ function Cutaway({id}) {
     <g stroke="#765f4b" strokeWidth="1.5">
       <path d="M493 411h35v74h-35z" fill="#88a49e"/>
       <path d="M493 441h35m-8-25v16m0 14v22" stroke="#496f67" />
-      <path d="M555 395h40v31h-40zM614 395h42v31h-42z" fill="#b99165"/>
-      <path d="M574 395v31m61-31v31m-83 0h45m15 0h46" stroke="#846649" />
+      <path d="M555 395h40v31h-40z" fill="#b99165"/><path d="M574 395v31m-22 0h45" stroke="#846649"/><path d="M614 395h42v31h-42z" fill="#95714f"/><path d="M616 416h37" stroke="#675644"/><path d="M618 407h12l-2 7h-7Zm14 3h12l-2 4h-8Zm-12 10h22v2h-22z" fill="#f6ebd4" stroke="#715d4c" strokeWidth=".8"/><path d="M647 396l16-4v34l-16-1z" fill="#b99165"/>
       <path d="M534 447h134v38H534Z" fill="#ba9572"/>
       <path d="M534 445h135v7H534Z" fill="#7b7970"/>
       <path d="M548 451h34v34h-34Z" fill="#a5b7ad"/>
       <path d="M551 454h26m7-2v31m26-30v32" stroke="#6b695e"/>
-      <path d="M640 447h33v38h-33z" fill="#767d77"/>
+      <g transform="translate(-24 0)"><path d="M640 447h33v38h-33z" fill="#767d77"/>
       <path d="M642 457h28m-23 4h17v16h-17zm-3-11h22" fill="#4f6763" stroke="#424f4f"/>
-      <circle cx="648" cy="450" r="2.2" fill="#bad0c3"/><circle cx="663" cy="450" r="2.2" fill="#bad0c3"/>
-      <path d="M592 445h28l-4 8h-18z" fill="#b6c9c0" stroke="#526f66"/>
-      <path d="M609 444v-7q-8-4-8 3" fill="none" stroke="#526f66"/>
-      <path d="M677 468h16l-2 20h-12zM675 467h20" fill="#87998b" stroke="#526a5c"/>
+      <circle cx="648" cy="450" r="2.2" fill="#bad0c3"/><circle cx="663" cy="450" r="2.2" fill="#bad0c3"/></g>
+      <g transform="translate(-7 0)"><path d="M592 445h28l-4 8h-18z" fill="#b6c9c0" stroke="#526f66"/><path d="M609 444v-7q-8-4-8 3" fill="none" stroke="#526f66"/></g>
+      <path transform="translate(-23 0)" d="M677 468h16l-2 20h-12zM675 467h20" fill="#87998b" stroke="#526a5c"/>
     </g>
     <g stroke="#706755" strokeWidth="1.6">
       <path d="M205 548h57v29h-57z" fill="#a1aaa0"/>
@@ -222,8 +220,8 @@ function Cutaway({id}) {
       <path d="M555 535h33v36h-33zm38 0h33v36h-33z" fill="#f0efdc"/>
       <circle cx="572" cy="556" r="10" fill="#829b97"/><circle cx="610" cy="556" r="10" fill="#829b97"/>
       <path d="M602 540h20m-59 0h20m-63-10h27v6h-27z" />
-      <path d="M648 552h31l-3 20h-24z" fill="#be9d6f"/>
-      <path d="M652 554l4 16m6-16 2 17m9-16-2 15m-19-14h24m-25 6h26m-24 6h21" stroke="#8c7558" strokeWidth="1"/>
+      <g transform="translate(-5 0)"><path d="M645 549h29l-2 25h-25Z" fill="#94a89a"/>
+      <path d="M643 549l4-6h25l4 6Z" fill="#c1cbb2"/><path d="M656 546v-4h8v4m-13 9 1 13m15-13-1 13" fill="none" stroke="#63786c" strokeWidth="1.3"/></g>
     </g>
     <path d="M137 243h551v7H137Zm0 140h551v7H137Zm0 112h551v8H137Zm0 94h551v7H137Z"
       fill="#a88366" stroke="#735a4b" strokeWidth="1.7"/>

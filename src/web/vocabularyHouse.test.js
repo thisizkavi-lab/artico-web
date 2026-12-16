@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, existsSync } from 'node:fs'
 import { parseRoute } from './learning.js'
-import { exterior, levels, rooms, locateHouseTerm, lessonHouseRecordingTopic } from './vocabularyHouseSpots.js'
+import { exterior, levels, rooms, houseBoundary, locateHouseTerm, lessonHouseRecordingTopic } from './vocabularyHouseSpots.js'
 import { hasVocabularyStudySplit, vocabularyModeHref, vocabularyReviewAudioTopic } from './vocabularyStudyMode.js'
 
 const load = relative => JSON.parse(readFileSync(new URL(relative,import.meta.url)))
@@ -58,4 +58,20 @@ test('all 78 topics have Practice deep links; only four have a special contextua
     assert.ok(previous>0 && previous<topic)
     assert.ok(clipIndex(previous)[term])
   }
+})
+
+test('house pointer leaders terminate on the visible thing, and boundary and fixtures are distinct', () => {
+  assert.deepEqual([exterior['balcony (building)'].tx,exterior['balcony (building)'].ty],[550,307])
+  assert.deepEqual([exterior.porch.tx,exterior.porch.ty],[350,454])
+  assert.deepEqual([exterior.garden.tx,exterior.garden.ty],[146,449])
+  const bath = rooms.bathroom.points.bath
+  const tub = rooms.bathroom.points.bathtub
+  assert.deepEqual([bath.tx,bath.ty],[tub.tx,tub.ty],'both names may refer to the same tub')
+  const roomTerms = Object.values(rooms).map(room=>room.room)
+  assert.deepEqual(Object.keys(houseBoundary.inside),[...roomTerms,'upstairs','downstairs'])
+  assert.ok(roomTerms.every(term=>houseBoundary.inside[term]?.includes('Z')))
+  for (const term of ['bath','bathtub','shower','sink (household fixture)','bin','dishwasher']) {
+    assert.equal(houseBoundary.inside[term],undefined)
+  }
+  assert.deepEqual(Object.keys(houseBoundary.outside),['house'])
 })

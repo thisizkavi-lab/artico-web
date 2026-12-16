@@ -4,7 +4,7 @@ import { vocabularyStudyGloss } from './vocabularyStudyLocale'
 import RecordedVocabularyButton from './RecordedVocabularyButton'
 import Glyph from './Glyph'
 import VocabularyHouseArt from './VocabularyHouseArt'
-import { entranceHouse, wholeHouse, exterior, levels, rooms, locateHouseTerm, lessonHouseRecordingTopic } from './vocabularyHouseSpots'
+import { entranceHouse, wholeHouse, exterior, levels, rooms, houseBoundary, locateHouseTerm, lessonHouseRecordingTopic } from './vocabularyHouseSpots'
 import './vocabulary-house-study.css'
 
 const locales = ['en','ja','ne','zh','ko']
@@ -53,6 +53,7 @@ export default function VocabularyHouseStudy({ groups, japanese, practiceHref })
       ? Object.keys(currentRoom.points).length ? currentRoom.points : { [currentRoom.room]:currentRoom.location }
       : { ...Object.fromEntries(Object.values(rooms).map(entry => [entry.room,entry.location])), ...levels }
   const pins = Object.entries(positions).filter(([term])=>all.has(term))
+  const boundary = houseBoundary[view][selected]
 
   function goToView(next) {
     setView(next)
@@ -97,6 +98,7 @@ export default function VocabularyHouseStudy({ groups, japanese, practiceHref })
             <div className="vhs-surface" style={{aspectRatio:`${box[2]} / ${box[3]}`}} data-view={view} data-room={room ?? undefined}>
               <VocabularyHouseArt view={view} box={box} />
               <svg className="vhs-leaders" aria-hidden="true" viewBox={box.join(' ')}>
+                {boundary && <path className="vhs-boundary" data-boundary={selected} d={boundary} />}
                 {pins.map(([term,{x,y,tx,ty}])=>x!==tx||y!==ty
                   ? <g key={term} data-selected={selected===term||undefined}><line x1={x} y1={y} x2={tx} y2={ty}/><circle cx={tx} cy={ty} r="2.4"/></g>
                   : null)}

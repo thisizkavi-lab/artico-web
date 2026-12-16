@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {studying24Motion} from './studying24Motion'
+import Studying24Context from './Studying24Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -1472,5 +1475,11 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for(const [term,scene] of Object.entries(studying24Motion))
+ LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still||term==='deadline'}/>
+
+for(const kind of ['fresher','freshman','semester','term','take a year off','take a year out','practice','pass with flying colors'])
+ LESSON_VECTORS[kind]=()=> <Studying24Context kind={kind}/>
 
 export default LESSON_VECTORS

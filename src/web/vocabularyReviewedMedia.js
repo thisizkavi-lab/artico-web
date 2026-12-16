@@ -46,11 +46,9 @@ export function vocabularyReviewedAudio(term,topic) {
   return null
 }
 
-// These drawings are fine as metaphors but don't provide a reliable prompt
-// for the sense taught in an actual recall card.
-const textFirst = {
-  19:new Set(['depressed','moods']),
-}
+// Reserve a text-first override only when a word cannot yet get a fair visual
+// prompt. The previous Personality and Feelings overrides now use reviewed art.
+const textFirst = {}
 export function vocabularyIsTextFirstArt(term,topic) {
   return Boolean(textFirst[topic]?.has(term))
 }

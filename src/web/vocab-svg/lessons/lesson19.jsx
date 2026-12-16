@@ -1,4 +1,5 @@
 import React from 'react'
+import Feelings19Context from './Feelings19Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -2119,5 +2120,10 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for(const kind of [
+ 'moods','feelings','angry','mad','furious','depressed','lonely','sad','disappointed','scared',
+ 'frightened','terrified','shocked','surprised','amazed','tired','exhausted',
+]) LESSON_VECTORS[kind]=()=> <Feelings19Context kind={kind}/>
 
 export default LESSON_VECTORS

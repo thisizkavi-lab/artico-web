@@ -82,7 +82,13 @@ function HomeCraft({term}){
   <path d="M173 94h46l-8 28h-29Z" fill={blue} {...line}/>
   <path d="M193 107l-15-36m17 33-1-51m3 47 18-36m-36 16 11-22" fill="none" stroke={dark} strokeWidth="2"/>
   <Petal x={179} y={73} shade={pink}/><Petal x={195} y={52} shade={blue}/><Petal x={214} y={63} shade={pink}/><Petal x={188} y={61} shade="#b2a179"/>
-  <path d="M160 92h13m51 3h7" stroke={ink} strokeWidth="1.2"/>
+  <g data-free58-part="stem-held-by-hand">
+   <path d="M132 54 145 71l30 32" fill="none" stroke={dark} strokeWidth="2.15" strokeLinecap="round"/>
+   <path d="M155 82q8-5 13-1-4 6-12 5" fill="#9aae8b"/>
+   <Petal x={132} y={54} shade={pink}/>
+   <circle cx="145" cy="71" r="3.6" fill={skin}/>
+   <path d="M144 68l4 3" stroke="#956e5d" strokeWidth="1.05" strokeLinecap="round"/>
+  </g>
  </>;
  if(term==='make models')return <><Interior/><Stool x={129} y={123} floor={151}/><Actor x={129} y={112} s={.83} pose="seat"/>
   <path d="M116 120h160v6H116Z" fill={wood} {...line}/>

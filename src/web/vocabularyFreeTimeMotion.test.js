@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import {readFileSync} from 'node:fs'
 import {pottery58Pose,knit58Pose,sewing58Pose,free58Motion} from './vocab-svg/lessons/free58Motion.js'
+const staticSource=readFileSync(new URL('./vocab-svg/lessons/Free58Context.jsx',import.meta.url),'utf8')
 const svg=readFileSync(new URL('./vocab-svg/lessons/lesson58.jsx',import.meta.url),'utf8')
 test('pottery starts unopened, wheel rotates under an unchanged base and the opposing hands move with the wall',()=>{
  const a=pottery58Pose(.25),b=pottery58Pose(1.48),c=pottery58Pose(3.69),d=pottery58Pose(4.7)
@@ -34,4 +35,8 @@ test('the needle enters, travels below the exact fabric plane and rises; thread 
 test('all three authored actions use the visibility and reduced-motion renderer',()=>{
  assert.deepEqual(Object.keys(free58Motion),['do pottery','knit','sew'])
  assert.match(svg,/<RoutineCanvas scene={scene} still={still}/)
+})
+
+test('the loose stem crosses the arranger’s actual hand before it joins the vase',()=>{
+ assert.match(staticSource,/data-free58-part="stem-held-by-hand"[\s\S]*M132 54 145 71[\s\S]*cx="145" cy="71"/)
 })

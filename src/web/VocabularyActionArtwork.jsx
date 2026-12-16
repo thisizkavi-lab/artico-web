@@ -13,7 +13,7 @@ function Head({profile=false}) {
     <path d={profile?'M13 39h1m-5 13 5-1':'M-6 39h1m11 0h1m-6 13q3 2 6 0'} {...joint} strokeWidth="1.6"/>
   </g>
 }
-function TailoredFigure({p}) {
+function TailoredFigure({p,style=false}) {
   const {neck,cuff,left,right,hem}=fittingPose(p)
   const sleevePath=`M-18 ${neck+2}Q-27 ${neck+5}-33 ${neck+18}L-${left+24} ${cuff}l12 4 10-${15+6*p}V${hem}h42V${cuff-13}l10 17 12-4L34 ${neck+17}Q28 ${neck+5}17 ${neck+2}L8 ${neck} 0 ${neck+10}-8 ${neck}Z`
   return <g {...line}>
@@ -25,31 +25,36 @@ function TailoredFigure({p}) {
       fill="none" strokeWidth="13"/>
     <path d={`M-21 78Q-37 88 -34 ${cuff-5}L-${left+17} ${cuff+2}M20 78Q39 90 35 ${cuff-4}L${right+17} ${cuff+2}`}
       fill="none" stroke={skin} strokeWidth="9"/>
-    <path d={sleevePath} fill={blue}/>
+    <path d={sleevePath} fill={style?"#627d6f":blue}/>
+    {style&&<path d="M-9 69q10 6 21-1l-5 13 6 29-12 6-5-24-8-7Z" fill="#ceaa72" stroke="#545f52" strokeWidth="1.5"/>}
     <path d={`M0 ${neck+10}v${hem-neck-13}M-17 ${hem-15}l9 4m16 0 9-4`}
       fill="none" stroke="#c0d0da" strokeWidth="1.6"/>
     <circle cx={-(left+17)} cy={cuff+3} r="5" fill={skin}/>
     <circle cx={right+17} cy={cuff+3} r="5" fill={skin}/>
   </g>
 }
-function Mirror({id,p}) {
+function Mirror({id,p,style}) {
   return <g {...line}>
     <defs><clipPath id={id}><rect x="208" y="24" width="75" height="142" rx="24"/></clipPath></defs>
     <rect x="203" y="19" width="85" height="153" rx="28" fill="#e7dbcb"/>
     <rect x="208" y="24" width="75" height="142" rx="24" fill="#dce8ea"/>
     <g clipPath={`url(#${id})`} opacity=".69" data-mirror-reflection="">
-      <g transform="translate(246,25) scale(-.74,.74)"><TailoredFigure p={p}/></g>
+      <g transform="translate(246,25) scale(-.74,.74)"><TailoredFigure p={p} style={style}/></g>
       <path d="m230 30-16 48m25-49-10 32" stroke="#fff" strokeWidth="2" opacity=".70"/>
     </g>
     <path d="M208 175h76m-64 1v7m53-7v7" fill="none"/>
   </g>
 }
-function Fitting({staticFit,p,id}) {
-  const amount=staticFit?1:p
+function Fitting({staticFit,p,id,style}) {
+  const amount=staticFit||style?1:p
   return <>
-    <Mirror id={id} p={amount}/>
+    <Mirror id={id} p={amount} style={style}/>
+    {style&&<g stroke="#746b58" strokeWidth="2" fill="none">
+      <path d="M24 19v136m15-133v33q0 7 7 7m0-5l-16 10h33l-16-10m-13 11-8 42 12 4 5-13 3 29h16l-2-33 6 13 10-5-10-36z" fill="#b49a78"/>
+      <path d="M193 39v19m-9-10h18m-29 16v11m-5-6h10" stroke="#a18452" strokeLinecap="round"/>
+    </g>}
     <ellipse cx="114" cy="185" rx="49" ry="5" fill="#d3c6b1"/>
-    <g transform="translate(113,0)" data-fitted-pose={amount>=1?'fitted':'adjusting'}><TailoredFigure p={amount}/></g>
+    <g transform="translate(113,0)" data-fitted-pose={amount>=1?'fitted':'adjusting'}><TailoredFigure p={amount} style={style}/></g>
     {staticFit&&<g stroke="#497c6e" strokeWidth="2.6" fill="none" strokeLinecap="round" strokeLinejoin="round">
       <path d="m155 119 24-12m-44 36 40 4" strokeDasharray="2.5 4.5"/>
       <circle cx="187" cy="128" r="14" fill="#eaf0e4"/>
@@ -104,6 +109,6 @@ export default function VocabularyActionArtwork({term,progress,playing}) {
     <rect width="320" height="200" fill={cream}/>
     <path d="M0 0h320v150H0z" fill="#f7f3e9"/>
     <path d="M0 150h320M0 156h320" fill="none" stroke="#c6b8a3" />
-    {feeding?<Feeding term={term} p={progress} />:<Fitting staticFit={term==='fit'} p={progress} id={id} />}
+    {feeding?<Feeding term={term} p={progress} />:<Fitting staticFit={term==='fit'} style={term==='suit (someone)'} p={progress} id={id} />}
   </svg>
 }

@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import { relationships21Motion } from './relationships21Motion'
+import Relationship21Still from './Relationship21Still'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -1428,5 +1431,14 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for(const [term,scene] of Object.entries(relationships21Motion))
+ LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
+
+for(const kind of [
+ 'bring someone up / bring up someone (alternate word order)','bring someone up','bring up someone',
+ 'click with someone','look up to someone','see eye to eye with someone','stick up for someone',
+ 'think the world of someone','break up','break up with someone','fall out with someone','put your foot down',
+]) LESSON_VECTORS[kind]=()=> <Relationship21Still kind={kind}/>
 
 export default LESSON_VECTORS

@@ -1,4 +1,5 @@
 import React from 'react'
+import {Places72Context,places72Terms} from './Places72Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -2489,5 +2490,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of places72Terms) LESSON_VECTORS[term]=()=> <Places72Context term={term}/>
 
 export default LESSON_VECTORS

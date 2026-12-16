@@ -1,4 +1,5 @@
 import React from 'react'
+import BabyToys22Context from './BabyToys22Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -2606,5 +2607,10 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for(const kind of [
+ 'bodysuit','onesie','babygro','romper suit','bottle','baby bottle','changing mat','changing table',
+ 'mobile','soft toy','stuffed animal',
+]) LESSON_VECTORS[kind]=()=> <BabyToys22Context kind={kind}/>
 
 export default LESSON_VECTORS

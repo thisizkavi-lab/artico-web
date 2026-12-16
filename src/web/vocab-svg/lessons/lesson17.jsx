@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import { appearance17Motion } from './appearance17Motion'
+import Appearance17Context from './Appearance17Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -2599,5 +2602,11 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for(const [term,scene] of Object.entries(appearance17Motion))
+  LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
+
+for(const kind of ['pale skin','average height','medium height','slim','middle-aged','old'])
+  LESSON_VECTORS[kind]=()=> <Appearance17Context kind={kind}/>
 
 export default LESSON_VECTORS

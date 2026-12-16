@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Animals54Art,animals54Terms} from './Animals54Context'
+import {animals54Motion} from './animals54Motion'
 import {
   DirectionArrow,
   GroundShadow,
@@ -3206,6 +3209,8 @@ export const LESSON_VECTORS = {
       <HeartBadge cx={152} cy={46} scale={0.95} className="vv-anim-heartbeat" />
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(animals54Terms.map(kind=>[kind,()=> <Animals54Art kind={kind}/>])),
+  ...Object.fromEntries(Object.entries(animals54Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

@@ -6,6 +6,7 @@ import { getLessonNavigation } from './pathway.js'
 import { countries, placePhrases, placeWords, regions } from './vocabularyLesson01.js'
 import { numberGroups } from './vocabularyLesson02.js'
 import { vocabularySpokenText } from './vocabularySpokenText.js'
+import { timeStudyDuration } from './vocabularyTimeSupport.js'
 import { vocabularyStudyObject, vocabularyStudyObjectCovers } from './vocabularyStudyGrouping.js'
 
 const source=JSON.parse(readFileSync(new URL('./vocabularyCatalog.json',import.meta.url),'utf8'))
@@ -212,7 +213,7 @@ test('Lesson 03 displays twelve months with their written abbreviations but no d
     'August', 'September', 'October', 'November', 'December',
   ])
   const view = readFileSync(new URL('./VocabularyTopicLesson.jsx', import.meta.url), 'utf8')
-  const chart = view.slice(view.indexOf('const yearMonths'), view.indexOf('const timeSpanEquivalents'))
+  const chart = view.slice(view.indexOf('const yearMonths'), view.indexOf('function TimeSpansTable'))
   for (const [name, short] of [
     ['January', 'Jan.'], ['February', 'Feb.'], ['March', 'Mar.'],
     ['April', 'Apr.'], ['May', 'May'], ['June', 'Jun.'],
@@ -240,11 +241,12 @@ test('Lesson 03 displays every original time span as a coherent equivalence tabl
     'century', 'millennium / millennia',
   ])
   const view = readFileSync(new URL('./VocabularyTopicLesson.jsx', import.meta.url), 'utf8')
-  const table = view.slice(view.indexOf('const timeSpanEquivalents'), view.indexOf('function Visual({visual,'))
-  for (const term of terms) assert.ok(table.includes(term), 'Missing unit: ' + term)
-  for (const equivalent of ['60 seconds', '60 minutes', '24 hours', '7 days',
-    '14 days', '28–31 days', '12 months', '10 years', '100 years', '1,000 years',
-  ]) assert.ok(table.includes(equivalent), 'Missing equivalence: ' + equivalent)
+  const table = view.slice(view.indexOf('function TimeSpansTable'), view.indexOf('function Visual({visual,'))
+  assert.deepEqual(terms.map(term=>timeStudyDuration(term,'en')),[
+    '1/60 of a minute','60 seconds','60 minutes','24 hours','7 days','14 days',
+    '28–31 days','12 months','10 years','100 years','1,000 years',
+  ])
+  assert.match(table,/timeStudyDuration\(term,lang\)/)
   assert.match(table, /items\.map\(\(\[term\]\)/)
   assert.match(table, /<th scope="row"/)
   assert.equal(vocabularyStudyObject(3,4),'time-spans')

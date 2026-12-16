@@ -13,6 +13,7 @@ import { vocabularyModeHref, vocabularyReviewAudioTopic } from './vocabularyStud
 import { vocabularyReviewedAudio } from './vocabularyReviewedMedia'
 import { vocabularyStudyPlan } from './vocabularyStudyInventory'
 import { vocabularyStudyGloss, vocabularyStudyGroupTitle } from './vocabularyStudyLocale'
+import { timeStudyDuration, timeStudyNote } from './vocabularyTimeSupport'
 import { vocabularyStudyAction, vocabularyStudyActionGloss, vocabularyStudyNote, vocabularyStudyObject, vocabularyStudyObjectCovers } from './vocabularyStudyGrouping'
 import './vocabulary-topic.css'
 import './vocabulary-study-cards.css'
@@ -140,20 +141,6 @@ function MonthsOfYearChart({ lang }) {
 }
 
 
-const timeSpanEquivalents = {
-  second: '1/60 of a minute',
-  minute: '60 seconds',
-  hour: '60 minutes',
-  day: '24 hours',
-  week: '7 days',
-  'two weeks / a fortnight': '14 days',
-  month: '28–31 days',
-  year: '12 months',
-  decade: '10 years',
-  century: '100 years',
-  'millennium / millennia': '1,000 years',
-}
-
 function TimeSpansTable({ items, lang }) {
   return <div className="vlt-span-chart" data-study-object="time-spans">
     <table className="vlt-span-table">
@@ -163,7 +150,7 @@ function TimeSpansTable({ items, lang }) {
           <StudyAudio term={term} topic={3} lang={lang}/>
           <Gloss term={term} topic={3} lang={lang}/>
         </th>
-        <td className="vlt-span-equivalent" lang="en">{timeSpanEquivalents[term]}</td>
+        <td className="vlt-span-equivalent" lang={lang}>{timeStudyDuration(term,lang)}</td>
       </tr>)}</tbody>
     </table>
     <p className="vlt-span-footnote" lang={lang}>{copy('spanNote',lang)}</p>
@@ -198,7 +185,8 @@ export function VocabularyTermVisual({term,topic,practice,japanese,still}) {
 
 function VocabCard({ entry, topic, lang, override }) {
   const [term,sourceNote]=entry
-  const note=vocabularyStudyNote(sourceNote)
+  const localizedNote=topic===3 ? timeStudyNote(term,lang) : null
+  const note=localizedNote || vocabularyStudyNote(sourceNote)
   const action=vocabularyStudyAction(topic,term)
   const visual=action?null:vocabularyVisual(term,topic)
   const hasArt=action||visual
@@ -211,7 +199,7 @@ function VocabCard({ entry, topic, lang, override }) {
       <strong className="vlt-term" lang="en">{term}</strong>
       {actionGloss?<span className="vlt-meaning" lang={lang}>{actionGloss}</span>
         : <Gloss term={term} topic={topic} lang={lang} override={override} element="span"/>}
-      {note && <span className="vlt-source-note" lang="en">{note}</span>}
+      {note && <span className="vlt-source-note" lang={localizedNote?lang:'en'}>{note}</span>}
     </div>
     <StudyAudio term={term} topic={topic} lang={lang}/>
   </article>

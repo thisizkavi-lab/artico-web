@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Birds56Art,birds56Terms} from './Birds56Context'
+import {birds56Motion} from './birds56Motion'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -2253,6 +2256,8 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(birds56Terms.map(kind=>[kind,()=> <Birds56Art kind={kind}/>])),
+  ...Object.fromEntries(Object.entries(birds56Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

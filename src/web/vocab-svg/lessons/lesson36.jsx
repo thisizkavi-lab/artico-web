@@ -1,4 +1,5 @@
 import React from 'react'
+import Industries36Context, {industries36Terms} from './Industries36Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -1726,6 +1727,7 @@ export const LESSON_VECTORS = {
       <text x="252" y="45" textAnchor="middle" fill="#92400e" fontSize="14" fontWeight="800">$</text>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(industries36Terms.map(kind => [kind, () => <Industries36Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

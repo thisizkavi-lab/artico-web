@@ -1,4 +1,5 @@
 import React from 'react'
+import {Beach50Art,beach50Terms} from './Beach50Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -1981,6 +1982,7 @@ export const LESSON_VECTORS = {
       />
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(beach50Terms.map(kind=>[kind,()=> <Beach50Art kind={kind}/>])),
 }
 
 export default LESSON_VECTORS

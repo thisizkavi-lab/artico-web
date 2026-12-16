@@ -1,4 +1,5 @@
 import React from 'react'
+import Jobs34Context, {jobs34IllustratedTerms} from './Jobs34Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -2462,6 +2463,7 @@ export const LESSON_VECTORS = {
       <rect x="28" y="146" width="248" height="20" rx="5" fill="#b45309" {...ST} />
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(jobs34IllustratedTerms.map(kind => [kind, () => <Jobs34Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

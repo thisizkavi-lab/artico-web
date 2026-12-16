@@ -1,5 +1,8 @@
 import React from 'react'
 import VocabularyKitchenAction from '../VocabularyKitchenAction'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {kitchen33Motion} from './kitchen33Motion'
+import Restaurant33Context, {restaurant33Terms} from './Restaurant33Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -2074,11 +2077,12 @@ const previousLessonVectors = {
   ),
 }
 
-// Keep the original catalog and its other illustrations. These two verbs use
-// the same visible actor so learners can compare slicing with stirring.
+// Preserve the original slice and the rest of the chapter. The eight required
+// cooking movements share one separately authored, contact-checked scene.
 export const LESSON_VECTORS = {
   ...previousLessonVectors,
   slice: () => <VocabularyKitchenAction action="slice" />,
-  stir: () => <VocabularyKitchenAction action="stir" />,
+  ...Object.fromEntries(Object.entries(kitchen33Motion).map(([term,scene]) => [term, (_uid, _term, still) => <RoutineCanvas scene={scene} still={still} />])),
+  ...Object.fromEntries(restaurant33Terms.map(kind => [kind, () => <Restaurant33Context kind={kind} />])),
 }
 export default LESSON_VECTORS

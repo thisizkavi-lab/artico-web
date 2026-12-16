@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import { moving13Motions } from './moving13Motions'
+import { MovingContext } from './moving13Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -433,46 +436,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  furnished: () => (
-    <VocabSvgCanvas bg="#fffbeb">
-      {/* 3D Perspective Room Shell */}
-      <polygon points="36,20 268,20 236,126 68,126" fill="#fef9c3" stroke={INK} strokeWidth="2.2" />
-      <polygon points="36,20 68,126 68,174 20,174 20,20" fill="#fde68a" stroke={INK} strokeWidth="2.2" />
-      <polygon points="268,20 236,126 236,174 284,174 284,20" fill="#fde68a" stroke={INK} strokeWidth="2.2" />
-      <polygon points="68,126 236,126 284,174 20,174" fill="#e7c697" stroke={INK} strokeWidth="2.2" />
-
-      {/* Woven living-room rug */}
-      <polygon points="88,142 216,142 234,166 70,166" fill="#dbeafe" stroke="#285bcc" strokeWidth="2" strokeLinejoin="round" />
-
-      {/* Wall picture & sunny window */}
-      <WindowPane x={86} y={40} w={38} h={40} lit={true} />
-      <rect x="156" y="42" width="44" height="32" rx="3" fill="#ffffff" stroke={INK} strokeWidth="2" />
-      <polygon points="162,68 174,54 184,64 190,58 196,68" fill="#4ade80" />
-      <circle cx="188" cy="50" r="4" fill="#fbbf24" />
-
-      {/* Floor lamp with warm glow */}
-      <circle cx="218" cy="76" r="18" fill="#fde047" opacity="0.5" className="vv-box vv-anim-rays" />
-      <line x1="218" y1="84" x2="218" y2="134" stroke={INK} strokeWidth="2.4" />
-      <ellipse cx="218" cy="134" rx="9" ry="3" fill="#475569" stroke={INK} strokeWidth="1.8" />
-      <polygon points="207,84 229,84 224,68 212,68" fill="#f59e0b" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
-
-      {/* Plush blue sofa + cushions */}
-      <rect x="98" y="96" width="96" height="26" rx="7" fill="#285bcc" stroke={INK} strokeWidth="2.3" />
-      <rect x="90" y="108" width="112" height="22" rx="6" fill="#3b82f6" stroke={INK} strokeWidth="2.3" />
-      <rect x="90" y="104" width="14" height="26" rx="5" fill="#1d4ed8" stroke={INK} strokeWidth="2.2" />
-      <rect x="188" y="104" width="14" height="26" rx="5" fill="#1d4ed8" stroke={INK} strokeWidth="2.2" />
-      <rect x="108" y="100" width="16" height="14" rx="4" fill="#fbbf24" stroke={INK} strokeWidth="1.8" />
-
-      {/* Coffee table + potted plant */}
-      <rect x="122" y="136" width="52" height="8" rx="3" fill="#92400e" stroke={INK} strokeWidth="2" />
-      <line x1="128" y1="144" x2="128" y2="156" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
-      <line x1="168" y1="144" x2="168" y2="156" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
-      <polygon points="143,136 153,136 151,126 145,126" fill="#ea580c" stroke={INK} strokeWidth="1.6" />
-      <circle cx="148" cy="122" r="6" fill="#16a34a" stroke={INK} strokeWidth="1.6" />
-
-      <CheckBadge cx={256} cy={42} r={14} />
-    </VocabSvgCanvas>
-  ),
+  'furnished': () => <MovingContext type='furnished' />,
 
   local: (uid) => (
     <VocabSvgCanvas bg="#e2e8f0">
@@ -802,45 +766,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  unfurnished: () => (
-    <VocabSvgCanvas bg="#f8fafc">
-      {/* Identical 3D Perspective Room Shell, completely bare & empty */}
-      <polygon points="36,20 268,20 236,126 68,126" fill="#f1f5f9" stroke={INK} strokeWidth="2.2" />
-      <polygon points="36,20 68,126 68,174 20,174 20,20" fill="#e2e8f0" stroke={INK} strokeWidth="2.2" />
-      <polygon points="268,20 236,126 236,174 284,174 284,20" fill="#e2e8f0" stroke={INK} strokeWidth="2.2" />
-      <polygon points="68,126 236,126 284,174 20,174" fill="#d6b892" stroke={INK} strokeWidth="2.2" />
-
-      {/* Bare plank lines on empty floor */}
-      {[96, 134, 170, 208].map((fx, idx) => (
-        <line key={idx} x1={fx} y1="126" x2={fx + (idx - 1.5) * 18} y2="174" stroke="#b08d63" strokeWidth="1.5" />
-      ))}
-
-      {/* Bare uncurtained window + single hanging bare bulb */}
-      <WindowPane x={132} y={44} w={40} h={42} lit={false} />
-      <line x1="152" y1="20" x2="152" y2="32" stroke={INK} strokeWidth="2" />
-      <circle cx="152" cy="36" r="4.5" fill="#fef08a" stroke={INK} strokeWidth="1.8" />
-
-      {/* Dashed ghost outline showing MISSING furniture */}
-      <rect
-        x="96"
-        y="102"
-        width="112"
-        height="34"
-        rx="7"
-        fill="#ffffff"
-        opacity="0.45"
-        stroke="#64748b"
-        strokeWidth="2.2"
-        strokeDasharray="6 5"
-      />
-
-      {/* Red 'empty / none' slash badge */}
-      <circle cx="254" cy="42" r="14" fill="#ef4444" stroke="#ffffff" strokeWidth="2.5" />
-      <circle cx="254" cy="42" r="14" fill="none" stroke={INK} strokeWidth="2" />
-      <line x1="248" y1="36" x2="260" y2="48" stroke="#ffffff" strokeWidth="2.8" strokeLinecap="round" />
-      <line x1="260" y1="36" x2="248" y2="48" stroke="#ffffff" strokeWidth="2.8" strokeLinecap="round" />
-    </VocabSvgCanvas>
-  ),
+  'unfurnished': () => <MovingContext type='unfurnished' />,
 
   /* ========================================================================
      GROUP 1: People and housing services (9 terms)
@@ -909,63 +835,9 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  landlord: () => (
-    <VocabSvgCanvas bg="#fffbeb">
-      <GroundShadow cx={152} cy={168} rx={104} ry={8} />
-      {/* Owned rental house on right */}
-      <rect x="164" y="74" width="102" height="88" rx="4" fill="#ffffff" stroke={INK} strokeWidth="2.4" />
-      <polygon points="154,76 215,34 276,76" fill="#285bcc" stroke={INK} strokeWidth="2.4" strokeLinejoin="round" />
-      <WindowPane x={178} y={88} w={26} h={24} lit={true} />
-      <WindowPane x={224} y={88} w={26} h={24} lit={true} />
-      <rect x="204" y="124" width="22" height="38" rx="2" fill="#b45309" stroke={INK} strokeWidth="2" />
+  'landlord': () => <MovingContext type='landlord' />,
 
-      {/* Focal highlight + owner figure on left holding master keyring */}
-      <circle cx="94" cy="112" r="50" fill="#fbbf24" opacity="0.22" />
-      <PersonBust cx={90} cy={126} scale={1.45} shirt="#1e2f47" hair="#475569" tie={true} />
-      {/* Owner crown badge above landlord */}
-      <polygon
-        points="76,58 82,46 90,54 98,46 104,58"
-        fill="#fbbf24"
-        stroke={INK}
-        strokeWidth="2"
-        strokeLinejoin="round"
-      />
-
-      {/* Jingling master key ring held in landlord's hand */}
-      <g className="vv-pivot vv-anim-pendulum" style={{ transformOrigin: '138px 114px' }}>
-        <circle cx="138" cy="122" r="9" fill="none" stroke="#eab308" strokeWidth="3" />
-        <line x1="138" y1="131" x2="138" y2="150" stroke="#eab308" strokeWidth="3.2" strokeLinecap="round" />
-        <line x1="138" y1="144" x2="144" y2="144" stroke="#eab308" strokeWidth="2.6" strokeLinecap="round" />
-        <line x1="138" y1="149" x2="145" y2="149" stroke="#eab308" strokeWidth="2.6" strokeLinecap="round" />
-        <line x1="132" y1="129" x2="124" y2="144" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
-      </g>
-    </VocabSvgCanvas>
-  ),
-
-  lodger: () => (
-    <VocabSvgCanvas bg="#f4f8fd">
-      <GroundShadow cx={152} cy={170} rx={104} ry={8} />
-      {/* Host family's main house with highlighted spare attic room */}
-      <polygon points="48,78 152,16 256,78" fill="#475569" stroke={INK} strokeWidth="2.4" strokeLinejoin="round" />
-      <rect x="64" y="78" width="176" height="88" fill="#f8fafc" stroke={INK} strokeWidth="2.4" />
-      <line x1="64" y1="118" x2="240" y2="118" stroke={INK} strokeWidth="2.4" />
-
-      {/* Highlighted upstairs spare room occupied by the lodger */}
-      <polygon points="94,76 152,32 210,76" fill="#fef08a" stroke="#f59e0b" strokeWidth="2.4" strokeLinejoin="round" />
-      <rect x="104" y="78" width="96" height="38" fill="#fef9c3" stroke="#f59e0b" strokeWidth="2.4" />
-      <rect x="112" y="98" width="36" height="16" rx="3" fill="#3b82f6" stroke={INK} strokeWidth="1.8" />
-      <PersonBust cx={168} cy={96} scale={0.78} shirt="#285bcc" />
-      <rect x="184" y="98" width="12" height="16" rx="2" fill="#ef4444" stroke={INK} strokeWidth="1.6" />
-      <DirectionArrow x1={258} y1={56} x2={212} y2={78} color="#ef4444" width={3.2} head={8} className="vv-box vv-anim-bounce" />
-
-      {/* Host family downstairs dining area */}
-      <PersonBust cx={98} cy={142} scale={0.78} shirt="#64748b" />
-      <PersonBust cx={132} cy={142} scale={0.78} shirt="#0d9488" />
-      <rect x="156" y="146" width="52" height="7" rx="2" fill="#b47b4c" stroke={INK} strokeWidth="1.8" />
-      <path d="M 174 146 A 8 8 0 0 1 190 146 Z" fill="#f97316" stroke={INK} strokeWidth="1.6" />
-      <GoldCoin cx={216} cy={104} r={9} />
-    </VocabSvgCanvas>
-  ),
+  'lodger': () => <MovingContext type='lodger' />,
 
   'real estate': () => (
     <VocabSvgCanvas bg="#eef6ff">
@@ -1022,32 +894,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  roomer: () => (
-    <VocabSvgCanvas bg="#f4f8fd">
-      {/* Hallway corridor with numbered room doors; Room 2 open showing solo rented bedroom */}
-      <rect x="20" y="24" width="264" height="144" rx="10" fill="#e2e8f0" stroke={INK} strokeWidth="2.4" />
-      <line x1="20" y1="146" x2="284" y2="146" stroke={INK} strokeWidth="2.2" />
-
-      {/* Closed Room 1 on left */}
-      <rect x="36" y="54" width="44" height="92" rx="3" fill="#cbd5e1" stroke={INK} strokeWidth="2" />
-      <text x="58" y="76" textAnchor="middle" fill={INK} fontSize="13" fontWeight="800">1</text>
-
-      {/* Highlighted single rented Room 2 (center-right) */}
-      <rect x="98" y="42" width="122" height="104" rx="4" fill="#fffbeb" stroke="#285bcc" strokeWidth="2.8" />
-      <rect x="108" y="114" width="56" height="28" rx="4" fill="#60a5fa" stroke={INK} strokeWidth="2" />
-      <rect x="110" y="108" width="18" height="9" rx="3" fill="#ffffff" stroke={INK} strokeWidth="1.6" />
-      <PersonBust cx={188} cy={120} scale={1.05} shirt="#285bcc" hair="#78350f" />
-      {/* Small travel duffel bag */}
-      <rect x="144" y="128" width="22" height="14" rx="5" fill="#f97316" stroke={INK} strokeWidth="1.8" />
-
-      {/* No-meals badge (room only, distinguishing 'roomer') */}
-      <g transform="translate(254 64)">
-        <circle cx="0" cy="0" r="18" fill="#ffffff" stroke={INK} strokeWidth="2" />
-        <circle cx="0" cy="0" r="10" fill="#f1f5f9" stroke="#94a3b8" strokeWidth="1.6" />
-        <line x1="-13" y1="-13" x2="13" y2="13" stroke="#ef4444" strokeWidth="2.8" strokeLinecap="round" />
-      </g>
-    </VocabSvgCanvas>
-  ),
+  'roomer': () => <MovingContext type='roomer' />,
 
   roommate: () => (
     <VocabSvgCanvas bg="#eef6ff">
@@ -1073,32 +920,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  tenant: () => (
-    <VocabSvgCanvas bg="#f4f8fd">
-      <GroundShadow cx={152} cy={168} rx={104} ry={8} />
-      {/* Rented house doorway framing the resident (tenant) */}
-      <polygon points="36,72 118,22 200,72" fill="#0d9488" stroke={INK} strokeWidth="2.4" strokeLinejoin="round" />
-      <rect x="52" y="72" width="132" height="94" fill="#ffffff" stroke={INK} strokeWidth="2.4" />
-      <rect x="84" y="88" width="68" height="78" fill="#fef9c3" stroke={INK} strokeWidth="2" />
-
-      {/* Focal highlight & bouncing arrow squarely on the TENANT */}
-      <g className="vv-box vv-anim-bounce">
-        <polygon points="118,62 110,48 126,48" fill="#ef4444" stroke={INK} strokeWidth="1.8" strokeLinejoin="round" />
-      </g>
-      <PersonBust cx={118} cy={132} scale={1.25} shirt="#285bcc" hair="#78350f" />
-
-      {/* Tenant holding lease document & paying monthly coin toward landlord's hand on right */}
-      <rect x="70" y="128" width="20" height="26" rx="2" fill="#ffffff" stroke={INK} strokeWidth="1.8" />
-      <line x1="74" y1="135" x2="86" y2="135" stroke="#64748b" strokeWidth="1.6" />
-      <line x1="74" y1="141" x2="86" y2="141" stroke="#64748b" strokeWidth="1.6" />
-
-      <g className="vv-box vv-anim-slide-right">
-        <GoldCoin cx={206} cy={118} r={12} />
-      </g>
-      <path d="M 284 114 L 242 114 C 234 114 234 126 242 126 L 284 126 Z" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-      <rect x="266" y="110" width="22" height="20" fill="#1e2f47" />
-    </VocabSvgCanvas>
-  ),
+  'tenant': () => <MovingContext type='tenant' />,
 
   /* ========================================================================
      GROUP 2: Renting and agreements (13 terms)
@@ -1137,51 +959,9 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  deposit: () => (
-    <VocabSvgCanvas bg="#eef6ff">
-      <GroundShadow cx={152} cy={170} rx={86} ry={8} />
-      {/* Sturdy slotted vault box receiving initial down-payment */}
-      <rect x="86" y="88" width="132" height="78" rx="12" fill="#285bcc" stroke={INK} strokeWidth="2.5" />
-      <rect x="96" y="98" width="112" height="58" rx="8" fill="#3b82f6" stroke={INK} strokeWidth="1.8" />
-      {/* Top coin deposit slot */}
-      <rect x="122" y="84" width="60" height="8" rx="4" fill="#0f172a" stroke={INK} strokeWidth="2" />
-      <circle cx="152" cy="127" r="16" fill="#dbeafe" stroke={INK} strokeWidth="2.2" />
-      <circle cx="152" cy="127" r="5" fill="#285bcc" />
+  'deposit': () => <MovingContext type='deposit' />,
 
-      {/* Coins dropping straight down into the deposit slot */}
-      <g className="vv-box vv-anim-slide-down">
-        <GoldCoin cx={152} cy={52} r={15} />
-        <GoldCoin cx={128} cy={32} r={11} />
-      </g>
-      <DirectionArrow x1={188} y1={32} x2={188} y2={74} color="#16a34a" width={3.2} head={8} />
-    </VocabSvgCanvas>
-  ),
-
-  'give notice': () => (
-    <VocabSvgCanvas bg="#fffbeb">
-      <GroundShadow cx={152} cy={168} rx={104} ry={8} />
-      {/* 30-day advance calendar on right */}
-      <rect x="154" y="34" width="114" height="122" rx="12" fill="#ffffff" stroke={INK} strokeWidth="2.4" />
-      <rect x="154" y="34" width="114" height="26" rx="12" fill="#285bcc" />
-      <rect x="154" y="48" width="114" height="12" fill="#285bcc" />
-      <text x="211" y="114" textAnchor="middle" fill={INK} fontSize="34" fontWeight="800">30</text>
-      <circle cx="211" cy="102" r="28" fill="none" stroke="#ef4444" strokeWidth="2.6" strokeDasharray="6 4" />
-
-      {/* Official signed notice envelope sliding forward + ringing notification bell */}
-      <g className="vv-box vv-anim-slide-right">
-        <rect x="34" y="76" width="96" height="64" rx="6" fill="#ffffff" stroke={INK} strokeWidth="2.4" />
-        <polyline points="34,78 82,112 130,78" fill="none" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
-        <circle cx="82" cy="110" r="9" fill="#ef4444" stroke={INK} strokeWidth="1.8" />
-        <text x="82" y="114" textAnchor="middle" fill="#ffffff" fontSize="12" fontWeight="800">!</text>
-      </g>
-
-      {/* Ringing alert bell above envelope */}
-      <g className="vv-pivot vv-anim-pendulum" style={{ transformOrigin: '82px 34px' }}>
-        <path d="M 68 58 C 68 42 74 36 82 36 C 90 36 96 42 96 58 L 101 63 L 63 63 Z" fill="#fbbf24" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
-        <circle cx="82" cy="66" r="4" fill="#d97706" stroke={INK} strokeWidth="1.8" />
-      </g>
-    </VocabSvgCanvas>
-  ),
+  'give notice': () => <MovingContext type='give notice' />,
 
   'including utilities': () => (
     <VocabSvgCanvas bg="#ecfdf5">
@@ -1288,38 +1068,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'reference (landlord)': () => (
-    <VocabSvgCanvas bg="#fffbeb">
-      <GroundShadow cx={152} cy={170} rx={84} ry={8} />
-      {/* Official landlord letter of recommendation */}
-      <rect x="76" y="20" width="152" height="150" rx="10" fill="#ffffff" stroke={INK} strokeWidth="2.5" />
-
-      {/* Landlord + House header badge */}
-      <circle cx="112" cy="54" r="18" fill="#dbeafe" stroke={INK} strokeWidth="2" />
-      <PersonBust cx={112} cy={60} scale={0.58} shirt="#1e2f47" tie={true} />
-      <polygon points="142,48 154,38 166,48" fill="#285bcc" stroke={INK} strokeWidth="1.6" />
-      <rect x="145" y="48" width="18" height="12" fill="#eff6ff" stroke={INK} strokeWidth="1.6" />
-
-      {/* 5 glowing gold rating stars */}
-      {[104, 128, 152, 176, 200].map((sx, idx) => (
-        <StarFourPoint
-          key={sx}
-          cx={sx}
-          cy={88}
-          r={8.5}
-          fill="#fbbf24"
-          className={idx === 2 ? 'vv-anim-twinkle' : ''}
-        />
-      ))}
-
-      {/* Positive recommendation lines + verified check seal */}
-      <line x1="96" y1="112" x2="206" y2="112" stroke="#94a3b8" strokeWidth="2.8" strokeLinecap="round" />
-      <line x1="96" y1="124" x2="196" y2="124" stroke="#cbd5e1" strokeWidth="2.8" strokeLinecap="round" />
-      <line x1="96" y1="136" x2="164" y2="136" stroke="#cbd5e1" strokeWidth="2.8" strokeLinecap="round" />
-
-      <CheckBadge cx={196} cy={144} r={15} />
-    </VocabSvgCanvas>
-  ),
+  'reference (landlord)': () => <MovingContext type='reference (landlord)' />,
 
   rent: () => (
     <VocabSvgCanvas bg="#eef6ff">
@@ -1399,30 +1148,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'tenancy agreement': () => (
-    <VocabSvgCanvas bg="#f4f8fd">
-      <GroundShadow cx={152} cy={172} rx={94} ry={8} />
-      {/* Two-party agreement sheet with landlord & tenant signature columns */}
-      <rect x="66" y="42" width="172" height="126" rx="10" fill="#ffffff" stroke={INK} strokeWidth="2.4" />
-      <line x1="152" y1="74" x2="152" y2="156" stroke="#e2e8f0" strokeWidth="2" />
-
-      {/* Ruled two-party clauses + twin checkmarks */}
-      <line x1="82" y1="92" x2="138" y2="92" stroke="#94a3b8" strokeWidth="2.4" strokeLinecap="round" />
-      <line x1="82" y1="106" x2="132" y2="106" stroke="#cbd5e1" strokeWidth="2.4" strokeLinecap="round" />
-      <line x1="166" y1="92" x2="222" y2="92" stroke="#94a3b8" strokeWidth="2.4" strokeLinecap="round" />
-      <line x1="166" y1="106" x2="216" y2="106" stroke="#cbd5e1" strokeWidth="2.4" strokeLinecap="round" />
-
-      <CheckBadge cx={110} cy={138} r={11} fill="#285bcc" />
-      <CheckBadge cx={194} cy={138} r={11} fill="#16a34a" />
-
-      {/* Warm mutual handshake badge at top center */}
-      <rect x="108" y="20" width="88" height="46" rx="23" fill="#fef3c7" stroke={INK} strokeWidth="2.3" />
-      <path d="M 114 43 L 138 43 L 152 35 L 166 43 L 190 43" stroke={INK} strokeWidth="6" strokeLinecap="round" fill="none" />
-      <path d="M 122 43 L 142 43 L 152 38 L 164 43 L 182 43" stroke="#fbd3b4" strokeWidth="4" strokeLinecap="round" fill="none" />
-      <rect x="110" y="36" width="14" height="14" rx="3" fill="#285bcc" stroke={INK} strokeWidth="1.8" />
-      <rect x="180" y="36" width="14" height="14" rx="3" fill="#16a34a" stroke={INK} strokeWidth="1.8" />
-    </VocabSvgCanvas>
-  ),
+  'tenancy agreement': () => <MovingContext type='tenancy agreement' />,
 
   utilities: () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -1476,30 +1202,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'view a house': () => (
-    <VocabSvgCanvas bg="#eef6ff">
-      <GroundShadow cx={152} cy={168} rx={108} ry={8} />
-      {/* Bright cutaway house on right being inspected */}
-      <polygon points="128,68 202,22 276,68" fill="#285bcc" stroke={INK} strokeWidth="2.4" strokeLinejoin="round" />
-      <rect x="142" y="68" width="120" height="96" fill="#ffffff" stroke={INK} strokeWidth="2.4" />
-      <WindowPane x={198} y={82} w={42} h={34} lit={true} />
-      <rect x="156" y="96" width="26" height="68" fill="#fef3c7" stroke={INK} strokeWidth="2" />
-
-      {/* Visitor on left holding magnifying lens & checklist */}
-      <PersonBust cx={70} cy={126} scale={1.35} shirt="#0d9488" hair="#1e2f47" />
-
-      {/* Dotted inspection sightlines scanning the house */}
-      <line x1="118" y1="92" x2="196" y2="54" stroke="#285bcc" strokeWidth="2" strokeDasharray="5 4" />
-      <line x1="118" y1="92" x2="214" y2="100" stroke="#285bcc" strokeWidth="2" strokeDasharray="5 4" />
-      <line x1="118" y1="92" x2="188" y2="148" stroke="#285bcc" strokeWidth="2" strokeDasharray="5 4" />
-
-      {/* Magnifying glass focusing on the home */}
-      <g className="vv-box vv-anim-float">
-        <circle cx="118" cy="92" r="18" fill="#bae6fd" opacity="0.65" stroke={INK} strokeWidth="2.8" />
-        <line x1="105" y1="105" x2="94" y2="118" stroke={INK} strokeWidth="4" strokeLinecap="round" />
-      </g>
-    </VocabSvgCanvas>
-  ),
+  'view a house': () => <MovingContext type='view a house' />,
 
   /* ========================================================================
      GROUP 3: Moving home (11 terms)
@@ -1599,43 +1302,9 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'move in': () => (
-    <VocabSvgCanvas bg="#ecfdf5">
-      <GroundShadow cx={152} cy={168} rx={112} ry={8} />
-      {/* Warm welcoming house on RIGHT with open glowing doorway */}
-      <polygon points="154,68 216,24 278,68" fill="#285bcc" stroke={INK} strokeWidth="2.4" strokeLinejoin="round" />
-      <rect x="168" y="68" width="96" height="98" fill="#ffffff" stroke={INK} strokeWidth="2.4" />
-      <WindowPane x={224} y={82} w={28} h={26} lit={true} />
-      {/* Open glowing doorway */}
-      <rect x="178" y="96" width="32" height="70" fill="#fde047" stroke={INK} strokeWidth="2.2" />
+  'move in': (_uid,_term,still) => <RoutineCanvas still={still} scene={moving13Motions['move in']} />,
 
-      {/* Person carrying cardboard box walking INTO the doorway */}
-      <g className="vv-box vv-anim-slide-right">
-        <PersonBust cx={78} cy={126} scale={1.2} shirt="#16a34a" hair="#1e2f47" />
-        <CardboardBox x={92} y={112} w={38} h={28} />
-        <DirectionArrow x1={138} y1={130} x2={188} y2={130} color="#16a34a" width={4} head={10} />
-      </g>
-    </VocabSvgCanvas>
-  ),
-
-  'move out': () => (
-    <VocabSvgCanvas bg="#fff7ed">
-      <GroundShadow cx={152} cy={168} rx={112} ry={8} />
-      {/* Unlit empty house on LEFT with dark vacated doorway */}
-      <polygon points="26,68 88,24 150,68" fill="#64748b" stroke={INK} strokeWidth="2.4" strokeLinejoin="round" />
-      <rect x="40" y="68" width="96" height="98" fill="#f1f5f9" stroke={INK} strokeWidth="2.4" />
-      <WindowPane x={52} y={82} w={28} h={26} lit={false} />
-      <rect x="94" y="96" width="32" height="70" fill="#334155" stroke={INK} strokeWidth="2.2" />
-
-      {/* Person carrying box & backpack walking AWAY / OUT OF the house */}
-      <g className="vv-box vv-anim-slide-right">
-        <DirectionArrow x1={116} y1={130} x2={168} y2={130} color="#ef4444" width={4} head={10} />
-        <rect x="184" y="114" width="14" height="24" rx="5" fill="#285bcc" stroke={INK} strokeWidth="2" />
-        <PersonBust cx={208} cy={126} scale={1.2} shirt="#f97316" hair="#78350f" />
-        <CardboardBox x={222} y={112} w={38} h={28} />
-      </g>
-    </VocabSvgCanvas>
-  ),
+  'move out': (_uid,_term,still) => <RoutineCanvas still={still} scene={moving13Motions['move out']} />,
 
   'move-in date': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -1749,28 +1418,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  pack: () => (
-    <VocabSvgCanvas bg="#fffbeb">
-      <GroundShadow cx={152} cy={170} rx={88} ry={8} />
-      {/* Household items descending DOWN INTO an open cardboard box */}
-      <g className="vv-box vv-anim-slide-down">
-        {/* Folded clothes + books + framed art going in */}
-        <rect x="108" y="32" width="34" height="14" rx="5" fill="#3b82f6" stroke={INK} strokeWidth="2" />
-        <rect x="112" y="46" width="34" height="12" rx="4" fill="#f43f5e" stroke={INK} strokeWidth="2" />
-        <rect x="154" y="28" width="32" height="36" rx="3" fill="#ffffff" stroke={INK} strokeWidth="2" />
-        <circle cx="170" cy="42" r="6" fill="#fbbf24" />
-      </g>
-
-      <DirectionArrow x1={74} y1={38} x2={74} y2={88} color="#285bcc" width={3.6} head={9} />
-
-      {/* Wide open moving box receiving items */}
-      <CardboardBox x={96} y={98} w={112} h={68} open={true} />
-
-      {/* Roll of packing tape waiting on right */}
-      <circle cx="242" cy="148" r="16" fill="#fde68a" stroke={INK} strokeWidth="2.2" />
-      <circle cx="242" cy="148" r="8" fill="#fffbeb" stroke={INK} strokeWidth="2" />
-    </VocabSvgCanvas>
-  ),
+  'pack': (_uid,_term,still) => <RoutineCanvas still={still} scene={moving13Motions['pack']} />,
 
   'removal van': () => (
     <VocabSvgCanvas bg="#eef6ff">
@@ -1807,30 +1455,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  unpack: () => (
-    <VocabSvgCanvas bg="#ecfdf5">
-      <GroundShadow cx={152} cy={170} rx={88} ry={8} />
-      {/* Wall shelf waiting at top right */}
-      <rect x="196" y="48" width="76" height="7" rx="3" fill="#b47b4c" stroke={INK} strokeWidth="2" />
-
-      {/* Opened cardboard box at bottom */}
-      <CardboardBox x={96} y={102} w={112} h={64} open={true} />
-      {/* Cut loose packing tape strip hanging off front */}
-      <path d="M 146 102 L 142 128 L 156 126 L 158 102 Z" fill="#fde68a" stroke={INK} strokeWidth="1.6" />
-
-      {/* Lamp & potted plant rising UP AND OUT of the box */}
-      <g className="vv-box vv-anim-slide-up">
-        <polygon points="114,62 138,62 132,42 120,42" fill="#fbbf24" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
-        <line x1="126" y1="62" x2="126" y2="82" stroke={INK} strokeWidth="2.4" />
-        <ellipse cx="126" cy="82" rx="10" ry="3.5" fill="#475569" stroke={INK} strokeWidth="1.8" />
-
-        <polygon points="162,82 182,82 185,64 159,64" fill="#ea580c" stroke={INK} strokeWidth="2" />
-        <Shrub cx={172} cy={52} r={12} />
-      </g>
-
-      <DirectionArrow x1={68} y1={94} x2={68} y2={38} color="#16a34a" width={3.6} head={9} />
-    </VocabSvgCanvas>
-  ),
+  'unpack': (_uid,_term,still) => <RoutineCanvas still={still} scene={moving13Motions['unpack']} />,
 }
 
 export default LESSON_VECTORS

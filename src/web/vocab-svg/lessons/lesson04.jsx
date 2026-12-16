@@ -3,6 +3,7 @@ import RoutineCanvas from '../routine04/RoutineCanvas'
 import { wakingScenes } from '../routine04/wakeScenes'
 import { dry } from '../routine04/dry'
 import { cook } from '../routine04/cook'
+import { officeScenes } from '../routine04/workScenes'
 import { BrushHair, BrushTeeth, PutOnMakeup, Shave } from '../routine04/groomingStills'
 import {
   AnalogClockDial,
@@ -848,54 +849,7 @@ export const LESSON_VECTORS = {
   /* ========================================================================
      Group 2: Work, school, and getting around (18 terms)
      ======================================================================== */
-  'arrive late': () => (
-    <VocabSvgCanvas bg="#fff1f2">
-      <GroundShadow cx={152} cy={170} rx={106} ry={8} />
-      {/* Office doorway on right */}
-      <rect x="206" y="34" width="66" height="134" rx="6" fill="#dbeafe" stroke={INK} strokeWidth="2.6" />
-      <rect x="214" y="42" width="50" height="126" fill="#eff6ff" stroke={INK} strokeWidth="2" />
-      <circle cx="222" cy="108" r="3.5" fill="#f59e0b" stroke={INK} strokeWidth="1.8" />
-
-      {/* Prominent red-sector clock showing 9:15 (past 9:00!) */}
-      <AnalogClockDial
-        cx={74}
-        cy={58}
-        r={34}
-        hourAngle={278}
-        minuteAngle={90}
-        rimColor="#ef4444"
-        sectorStart={0}
-        sectorEnd={90}
-        sectorFill="rgba(239, 68, 68, 0.28)"
-      />
-
-      {/* Breathless rushing worker with briefcase & speed lines */}
-      <g className="vv-box vv-anim-slide-right">
-        <line x1="88" y1="114" x2="112" y2="114" stroke="#ef4444" strokeWidth="2.6" strokeLinecap="round" />
-        <line x1="82" y1="128" x2="108" y2="128" stroke="#ef4444" strokeWidth="2.6" strokeLinecap="round" />
-        {/* Running legs */}
-        <path d="M 142 132 L 122 158" stroke="#1e293b" strokeWidth="9" strokeLinecap="round" />
-        <path d="M 154 132 L 178 156" stroke="#1e293b" strokeWidth="9" strokeLinecap="round" />
-        {/* Leaning torso */}
-        <path d="M 140 94 L 164 90 L 158 134 L 136 134 Z" fill="#285bcc" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
-        {/* Briefcase swinging back */}
-        <rect x="108" y="108" width="24" height="18" rx="3" transform="rotate(-18 120 117)" fill="#85532c" stroke={INK} strokeWidth="2.2" />
-        {/* Head + panicked expression */}
-        <circle cx="160" cy="72" r="16" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-        <path d="M 144 68 C 146 52 176 52 176 68 Z" fill="#43302b" stroke={INK} strokeWidth="2" />
-        <circle cx="166" cy="72" r="2.2" fill={INK} />
-        <circle cx="166" cy="80" r="3" fill="#ef4444" />
-        {/* Falling sweat drop */}
-        <path
-          d="M 142 58 C 145 63 145 67 142 68 C 139 67 139 63 142 58 Z"
-          fill="#38bdf8"
-          stroke="#0284c7"
-          strokeWidth="1.4"
-          className="vv-anim-drip"
-        />
-      </g>
-    </VocabSvgCanvas>
-  ),
+  'arrive late': (_uid, _term, still) => <RoutineCanvas scene={officeScenes.late} still={still}/>,
 
   'catch the bus': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -1136,95 +1090,11 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'start work': () => (
-    <VocabSvgCanvas bg="#f0fdf4">
-      <GroundShadow cx={152} cy={170} rx={112} ry={8} />
-      {/* 9:00 AM crisp green-rimmed clock */}
-      <AnalogClockDial cx={66} cy={58} r={30} hourAngle={270} minuteAngle={0} rimColor="#16a34a" />
+  'start work': (_uid, _term, still) => <RoutineCanvas scene={officeScenes.start} still={still}/>,
 
-      {/* Clean desk & freshly opened glowing laptop */}
-      <rect x="44" y="148" width="224" height="14" rx="6" fill="#b47b4c" stroke={INK} strokeWidth="2.4" />
-      {/* Open laptop screen */}
-      <rect x="122" y="62" width="118" height="78" rx="8" fill="#1e293b" stroke={INK} strokeWidth="2.6" />
-      <rect x="130" y="70" width="102" height="62" rx="4" fill="#dbeafe" />
-      {/* Green "Start / Play" emblem on glowing screen */}
-      <g className="vv-box vv-anim-heartbeat">
-        <circle cx="181" cy="101" r="19" fill="#16a34a" stroke={INK} strokeWidth="2.2" />
-        <polygon points="175,92 175,110 191,101" fill="#ffffff" />
-      </g>
-      {/* Laptop keyboard base */}
-      <polygon points="110,148 252,148 240,140 122,140" fill="#94a3b8" stroke={INK} strokeWidth="2.4" strokeLinejoin="round" />
+  'finish work': (_uid, _term, still) => <RoutineCanvas scene={officeScenes.finish} still={still}/>,
 
-      {/* Steaming morning coffee mug beside laptop */}
-      <rect x="74" y="120" width="22" height="28" rx="4" fill="#f59e0b" stroke={INK} strokeWidth="2.2" />
-      <SteamWisps x={85} y={114} spread={10} color="#94a3b8" />
-      <StarFourPoint cx={254} cy={52} r={9} fill="#22c55e" className="vv-anim-twinkle" />
-    </VocabSvgCanvas>
-  ),
-
-  'finish work': () => (
-    <VocabSvgCanvas bg="#fef9ec">
-      <GroundShadow cx={152} cy={170} rx={112} ry={8} />
-      {/* 5:00 PM clock */}
-      <AnalogClockDial cx={64} cy={56} r={28} hourAngle={150} minuteAngle={0} rimColor="#f59e0b" />
-
-      {/* Relieved worker stretching arms up behind tidy desk */}
-      <g className="vv-box vv-anim-float">
-        <path d="M 152 94 L 128 62" stroke="#3b82f6" strokeWidth="10" strokeLinecap="round" />
-        <path d="M 204 94 L 228 62" stroke="#3b82f6" strokeWidth="10" strokeLinecap="round" />
-        <circle cx="126" cy="59" r="6" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
-        <circle cx="230" cy="59" r="6" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
-        <path d="M 148 92 L 208 92 L 212 146 L 144 146 Z" fill="#3b82f6" stroke={INK} strokeWidth="2.4" />
-        <circle cx="178" cy="66" r="20" fill="#fbd3b4" stroke={INK} strokeWidth="2.4" />
-        <path d="M 158 62 C 158 44 198 44 198 62 C 188 52 168 52 158 62 Z" fill="#5c3d2e" stroke={INK} strokeWidth="2" />
-        <path d="M 168 66 Q 172 70 176 66" stroke={INK} strokeWidth="2" strokeLinecap="round" fill="none" />
-        <path d="M 180 66 Q 184 70 188 66" stroke={INK} strokeWidth="2" strokeLinecap="round" fill="none" />
-        <path d="M 171 75 Q 178 81 185 75" stroke={INK} strokeWidth="2" strokeLinecap="round" fill="none" />
-      </g>
-
-      {/* Desk with closed flat laptop + completed folders + checkmark */}
-      <rect x="40" y="146" width="228" height="14" rx="6" fill="#b47b4c" stroke={INK} strokeWidth="2.4" />
-      {/* Closed sleek laptop */}
-      <rect x="134" y="136" width="88" height="10" rx="4" fill="#64748b" stroke={INK} strokeWidth="2.2" />
-      {/* Stacked completed folders */}
-      <rect x="64" y="128" width="48" height="9" rx="2" fill="#fde68a" stroke={INK} strokeWidth="2" />
-      <rect x="68" y="137" width="48" height="9" rx="2" fill="#bae6fd" stroke={INK} strokeWidth="2" />
-      <CheckBadge cx={244} cy={106} r={16} fill="#16a34a" className="vv-anim-bounce" />
-    </VocabSvgCanvas>
-  ),
-
-  'leave work': () => (
-    <VocabSvgCanvas bg="#fff7ed">
-      <rect x="0" y="152" width="304" height="40" fill="#cbd5e1" />
-      <line x1="0" y1="152" x2="304" y2="152" stroke={INK} strokeWidth="2.2" />
-      {/* Warm sunset glow on horizon right */}
-      <circle cx="268" cy="54" r="22" fill="#fdba74" opacity="0.65" />
-
-      {/* Office building entrance on LEFT */}
-      <rect x="26" y="26" width="88" height="126" rx="6" fill="#93c5fd" stroke={INK} strokeWidth="2.6" />
-      <rect x="52" y="110" width="36" height="42" fill="#eff6ff" stroke={INK} strokeWidth="2.2" />
-      <line x1="70" y1="110" x2="70" y2="152" stroke={INK} strokeWidth="2" />
-      {[42, 66, 88].map((wy) => (
-        <g key={wy}>
-          <rect x="38" y={wy} width="24" height="12" rx="2" fill="#dbeafe" />
-          <rect x="78" y={wy} width="24" height="12" rx="2" fill="#dbeafe" />
-        </g>
-      ))}
-
-      {/* Arrow exiting OUT of office door */}
-      <DirectionArrow x1={122} y1={116} x2={176} y2={116} color="#f97316" width={3.8} head={9} className="vv-anim-slide-right" />
-
-      {/* Worker stepping happily away from office */}
-      <g className="vv-box vv-anim-float">
-        <circle cx="216" cy="74" r="14" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-        <path d="M 202 70 C 204 54 230 54 230 70 Z" fill="#43302b" stroke={INK} strokeWidth="2" />
-        <path d="M 204 90 L 228 90 L 230 126 L 202 126 Z" fill="#0d9488" stroke={INK} strokeWidth="2.2" />
-        <rect x="190" y="114" width="22" height="16" rx="3" fill="#85532c" stroke={INK} strokeWidth="2" />
-        <line x1="210" y1="126" x2="202" y2="150" stroke={INK} strokeWidth="5.5" strokeLinecap="round" />
-        <line x1="222" y1="126" x2="232" y2="148" stroke={INK} strokeWidth="5.5" strokeLinecap="round" />
-      </g>
-    </VocabSvgCanvas>
-  ),
+  'leave work': (_uid, _term, still) => <RoutineCanvas scene={officeScenes.leave} still={still}/>,
 
   'work from home': () => (
     <VocabSvgCanvas bg="#f4f8fd">

@@ -162,7 +162,7 @@ function Visual({visual, practice, japanese, still}) {
   if (visual?.type === 'chore-action') return <VocabularyChoreArtwork term={visual.term} />
   if (visual?.type === 'color-swatch') return <VocabularyColorSwatch color={visual.color} variant={visual.variant} />
   if (visual?.type === 'body-motion') return <VocabularyBodyMotion term={visual.term} practice={practice} japanese={japanese} still={still} />
-  if (visual?.type === 'vector-svg') return <VocabVectorArt lesson={visual.lesson} term={visual.term} />
+  if (visual?.type === 'vector-svg') return <VocabVectorArt lesson={visual.lesson} term={visual.term} still={still} />
   if (visual?.type === 'body-sprite') {
     const col = visual.index % 8
     const row = Math.floor(visual.index / 8)

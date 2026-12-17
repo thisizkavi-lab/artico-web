@@ -4,13 +4,13 @@
 .ac-modal-backdrop {
   position: fixed;
   inset: 0;
-  z-index: 950;
+  z-index: 1260;
   display: grid;
   place-items: center;
   padding: 20px;
-  background: rgba(15, 23, 38, 0.44);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background: rgba(16, 22, 34, 0.50);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
 }
 
 .ac-modal {
@@ -18,12 +18,12 @@
   width: min(404px, 100%);
   padding: 32px 28px 26px;
   border-radius: 22px;
-  background: var(--surface, #ffffff);
-  color: var(--ink, #141c2f);
-  border: 1px solid var(--path-hairline, rgba(20, 28, 47, 0.1));
+  background: #ffffff;
+  color: #141c2f;
+  border: 1px solid rgba(20, 28, 47, 0.10);
   box-shadow:
     0 4px 14px rgba(15, 23, 42, 0.08),
-    0 28px 64px -18px rgba(15, 23, 42, 0.28);
+    0 28px 64px -18px rgba(15, 23, 42, 0.30);
   animation: ac-gate-enter 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
@@ -118,13 +118,13 @@
 }
 
 .ac-email-btn {
-  border: 1px solid var(--path-hairline, rgba(20, 28, 47, 0.14));
-  background: var(--surface-strong, #f3f6fb);
-  color: var(--ink, #141c2f);
+  border: 1px solid rgba(20, 28, 47, 0.13);
+  background: #f3f5f9;
+  color: #161d2d;
 }
 
 .ac-email-btn:hover:not(:disabled) {
-  background: color-mix(in srgb, var(--path-link, #2350c4) 8%, var(--surface-strong, #f3f6fb));
+  background: #e9eef7;
   border-color: rgba(35, 80, 196, 0.28);
   transform: translateY(-1px);
 }

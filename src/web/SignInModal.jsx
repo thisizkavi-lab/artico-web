@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { useLanguage } from './Language'
 import { useAccount } from './account/AccountContext'
 import './course-access.css'
@@ -145,7 +146,12 @@ export default function SignInModal() {
     if (!res?.ok) setError(copy.invalidCreds)
   }
 
-  return (
+  const portalHost =
+    typeof document !== 'undefined'
+      ? document.querySelector('.aw-app') ?? document.body
+      : null
+
+  const modalNode = (
     <div
       className="ac-modal-backdrop"
       data-theme={activeTheme}
@@ -273,4 +279,6 @@ export default function SignInModal() {
       </div>
     </div>
   )
+
+  return portalHost ? createPortal(modalNode, portalHost) : modalNode
 }

@@ -1,0 +1,45 @@
+/* One reading surface: the same hierarchy from the first line to the source notes. */
+.oh-essay {
+  width: min(100%, 728px);
+  margin-inline: auto;
+  padding: clamp(24px, 7vw, 79px) clamp(20px, 5vw, 45px) clamp(47px, 9vw, 112px);
+  color: var(--ink, #202b2e);
+  line-height: 1.72;
+  box-sizing: border-box;
+}
+.aw-app .oh-essay :is(h1, h2, p) { margin: 0; }
+.aw-app .oh-essay h1 {
+  font: 670 clamp(37px, 6.2vw, 64px)/1.02 'Newsreader', Georgia, serif;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+  margin-bottom: 25px;
+  color: var(--ink, #202b2e);
+}
+.aw-app .oh-essay:not([lang=en]) h1 {
+  font: 720 clamp(31px, 5.3vw, 51px)/1.19 var(--app-font, system-ui);
+  letter-spacing: -.025em;
+}
+.aw-app .oh-essay p {
+  font-size: clamp(16px, 2.35vw, 19px);
+  line-height: 1.72;
+  margin-bottom: 16px;
+  overflow-wrap: anywhere;
+}
+.oh-essay q { quotes: '“' '”'; font-weight: 640; }
+.oh-essay > section { scroll-margin-block-start: 76px; }
+.aw-app .oh-essay section h2 {
+  font: 670 clamp(23px, 3.2vw, 30px)/1.26 'Newsreader', Georgia, serif;
+  letter-spacing: -.022em;
+  margin: 30px 0 10px;
+  color: var(--ink, #202b2e);
+}
+.aw-app .oh-essay:not([lang=en]) section h2 {
+  font: 720 clamp(19px, 3.1vw, 26px)/1.28 var(--app-font, system-ui);
+  letter-spacing: 0;
+}
+@media (max-width: 560px) {
+  .aw-app .oh-essay h1 { margin-bottom: 17px; }
+  .aw-app .oh-essay p { line-height: 1.62; margin-bottom: 13px; }
+  .aw-app .oh-essay section h2 { margin-top: 23px; }
+}
+

@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Meeting40Art,meeting40Terms} from './Meeting40Context'
+import {meeting40Motion} from './meeting40Motion.js'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -1664,6 +1667,8 @@ export const LESSON_VECTORS = {
       <StarFourPoint cx={264} cy={32} r={7} fill="#fbbf24" className="vv-anim-twinkle-2" />
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(meeting40Terms.map(kind=>[kind,()=> <Meeting40Art kind={kind}/>])),
+  ...Object.fromEntries(Object.entries(meeting40Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

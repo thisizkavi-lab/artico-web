@@ -112,7 +112,7 @@ export const numberGroups = [
     },
     items: makeItems([
       ['1 whole', 'whole / a whole', '全体の、丸ごとの'], ['full', 'full', '満杯の、容量いっぱいの'],
-      ['½', 'fractions / a fraction', '分数、分数の一部'], ['½', 'half / a half / one half', '半分、2分の1'],
+      ['¼, ⅔', 'fractions / a fraction', '分数、分数の一部'], ['½', 'half / a half / one half', '半分、2分の1'],
       ['⅓', 'a third / one third', '3分の1'], ['⅔', 'two thirds', '3分の2'],
       ['¼', 'quarter / a quarter / one quarter / one fourth', '4分の1'],
       ['¾', 'three quarters / three fourths', '4分の3'], ['1½', 'one and a half', '1と2分の1'],
@@ -133,7 +133,7 @@ export const numberGroups = [
       ja: '1.25は one point two five と読みます。nought point five はイギリス英語の言い方で、アメリカ英語の日常会話では zero point five が一般的です。',
     },
     items: makeItems([
-      ['0.0', 'decimals / a decimal', '小数、小数の'], ['.', 'decimal point', '小数点'],
+      ['0.0', 'decimals / a decimal', '小数、小数の'], ['3.5', 'decimal point', '小数点'],
       ['0.5', 'zero point five / point five', '0.5（ゼロ・ポイント・ファイブ）'],
       ['1.7', 'one point seven', '1.7（ワン・ポイント・セブン）'],
       ['1.25', 'one point two five', '1.25（ワン・ポイント・ツー・ファイブ）'],
@@ -170,11 +170,11 @@ export const numberGroups = [
       ja: '電話番号は一桁ずつ読むことがよくあります。たとえば555-0102は five five five, zero one zero two と読めます。−5のような0より小さい数は negative five または minus five と読めます。',
     },
     items: makeItems([
-      ['#', 'numbers / a number', '数字、数'], ['0–9', 'digit', '一桁の数字（0から9）'],
-      ['∑', 'amount', '量、金額'], ['$', 'price', '値段、価格'],
+      ['7', 'numbers / a number', '数字、数'], ['0–9', 'digit', '一桁の数字（0から9）'],
+      ['12 liters', 'amount', '量、金額'], ['$12', 'price', '値段、価格'],
       ['−5', 'negative / minus', '負の数、マイナス'], ['555-0102', 'phone number', '電話番号'],
       ['$19.99', 'nineteen dollars and ninety-nine cents / nineteen ninety-nine', '19ドル99セント'],
-      ['1.2M', '1.2 million', '120万'], ['3.5B', '3.5 billion dollars', '35億ドル'],
+      ['1.2M', '1.2 million', '120万'], ['$3.5B', '3.5 billion dollars', '35億ドル'],
     ]),
     example: {
       en: '“$19.99” is “nineteen dollars and ninety-nine cents,” or “nineteen ninety-nine” when the price is clear from context.',

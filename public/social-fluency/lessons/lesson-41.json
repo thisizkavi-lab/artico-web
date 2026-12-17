@@ -129,14 +129,14 @@
               "prompts": [
                 {
                   "id": "l41-st-ex-1",
-                  "en": "My grandfather passed away earlier this week.",
-                  "spokenText": "My grandfather passed away earlier this week.",
+                  "en": "My grandfather passed away earlier this week, so I'm heading home.",
+                  "spokenText": "My grandfather passed away earlier this week, so I'm heading home.",
                   "meaning": {
-                    "en": "Sharing or responding gently to news of a family loss",
-                    "ja": "今週のはじめに、祖父が亡くなったんだ。",
-                    "ne": "मेरो हजुरबुबा यही हप्ताको सुरुतिर बित्नुभयो।",
-                    "zh": "我爷爷这周前几天去世了。",
-                    "ko": "이번 주 초에 할아버지께서 돌아가셨어요."
+                    "en": "My grandfather passed away earlier this week, so I'm heading home.",
+                    "ja": "今週の頭に祖父が亡くなって、実家に帰るところなんだ。",
+                    "ne": "यही हप्ताको सुरुमा मेरो हजुरबुबा बित्नुभयो, त्यही भएर म घर जाँदै छु।",
+                    "zh": "这周早些时候我爷爷去世了，所以我得回趟老家。",
+                    "ko": "이번 주 초에 할아버지가 돌아가셔서 집에 내려가려고 해."
                   }
                 }
               ],
@@ -388,86 +388,87 @@
             "ko": "장면 01"
           },
           "setting": {
-            "en": "Wednesday evening at Jake's apartment. Jake is packing a bag before leaving town after sad family news, and his close friend Rohan stops by to support him.",
-            "ja": "水曜の夕方、ジェイクの部屋でのやりとりです。家族の悲報を受けて帰省の荷造りをしているジェイクのもとへ、親友のローハンが顔を出します。",
-            "ne": "बुधबार साँझ जेकको अपार्टमेन्ट। घरबाट दुःखको खबर आएपछि जेक घर फर्किन ब्याग प्याक गर्दै छन्, अनि उनका मिल्ने साथी रोहन साथ दिन आइपुग्छन्।",
-            "zh": "周三傍晚，在 Jake 的公寓里。家里传来亲人离世的消息，Jake 正收拾行李准备动身回家，好友 Rohan 特意过来陪陪他。",
-            "ko": "수요일 저녁 제이크의 집이에요. 갑작스러운 가족 부고로 고향에 내려갈 짐을 싸는 제이크 곁에 절친 로한이 들러 힘이 되어 주고 있어요."
+            "en": "Wednesday evening at Jake's apartment. Jake is packing a bag to leave town after sad family news when his close friend Rohan drops by.",
+            "ja": "水曜日の夜、ジェイクの部屋。家族の訃報を受けて帰省の荷造りをしているところに、親友のロハンが訪ねてくる。",
+            "ne": "बुधबार साँझ जेकको अपार्टमेन्टमा। परिवारमा दुःखद खबर आएपछि सहर बाहिर निस्कन जेक झोला मिलाउँदै गर्दा उनका मिल्ने साथी रोहन आइपुग्छन्।",
+            "zh": "周三晚上，在杰克公寓里。家里传来噩耗，杰克正收拾行李准备回乡，挚友罗汉过来看他。",
+            "ko": "수요일 저녁 제이크의 아파트. 가족의 비보를 듣고 떠날 짐을 싸던 제이크에게 절친 로한이 찾아온다."
           },
           "turns": [
             {
               "id": "l41-c1-t1",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Heading home tonight - my grandfather passed away yesterday.",
-              "spokenText": "Heading home tonight, my grandfather passed away yesterday.",
+              "en": "Hey, I'm heading home tonight. My grandfather passed away yesterday.",
+              "spokenText": "Hey, I'm heading home tonight. My grandfather passed away yesterday.",
               "highlights": [
-                "my grandfather passed away"
+                "My grandfather passed away"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Heading home tonight - my grandfather passed away yesterday.",
-                "ja": "今夜、実家に帰るんだ。昨日、祖父が亡くなって。",
-                "ne": "आज राति नै घर जान लागेको, मेरो हजुरबुबा हिजो बित्नुभयो।",
-                "zh": "我今晚就要赶回家，我爷爷昨天去世了。",
-                "ko": "오늘 밤에 본가 내려가. 어제 할아버지가 돌아가셨어."
+                "en": "Hey, I'm heading home tonight. My grandfather passed away yesterday.",
+                "ja": "あ、今夜実家に帰るんだ。昨日、祖父が亡くなって。",
+                "ne": "हाई, म आज राति घर जाँदै छु। हिजो मेरो हजुरबुबा बित्नुभयो।",
+                "zh": "嗯，我今晚回老家。我爷爷昨天去世了。",
+                "ko": "어, 나 오늘 밤에 본가 내려가. 어제 할아버지가 돌아가셨어."
               }
             },
             {
               "id": "l41-c1-t2",
               "who": "Rohan",
-              "avatar": "ben",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Oh Jake, I'm so sorry for your loss.",
-              "spokenText": "Oh Jake, I'm so sorry for your loss.",
+              "en": "Oh Jake, I'm so sorry for your loss. How are you doing?",
+              "spokenText": "Oh Jake, I'm so sorry for your loss. How are you doing?",
               "highlights": [
-                "I'm so sorry for your loss"
+                "I'm so sorry for your loss",
+                "How are you doing?"
               ],
+              "avatar": "ben",
               "meaning": {
-                "en": "Oh Jake, I'm so sorry for your loss.",
-                "ja": "ジェイク……そうだったんだ。本当につらいね。",
-                "ne": "ओहो जेक, सुनेर साह्रै दुःख लाग्यो।",
-                "zh": "唉，Jake，听到这个消息真的很难过，节哀。",
-                "ko": "어떡해, 제이크. 정말 안타깝다. 마음이 많이 아프겠다."
+                "en": "Oh Jake, I'm so sorry for your loss. How are you doing?",
+                "ja": "ジェイク……本当に残念だね、お悔やみ申し上げます。大丈夫そう？",
+                "ne": "ओहो जेक, सुनेर एकदमै दुःख लाग्यो। तिमीलाई कस्तो छ नि?",
+                "zh": "杰克，听到这消息我真难过，节哀。你还好吗？",
+                "ko": "아이구 제이크, 정말 유감이야. 마음 많이 힘들지, 좀 어때?"
               }
             },
             {
               "id": "l41-c1-t3",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "So grateful for you. Still processing, taking it one day at a time.",
-              "spokenText": "So grateful for you. Still processing, taking it one day at a time.",
+              "en": "Still processing it, just taking it one day at a time. Really grateful for you.",
+              "spokenText": "Still processing it, just taking it one day at a time. Really grateful for you.",
               "highlights": [
-                "grateful",
-                "taking it one day at a time"
+                "taking it one day at a time",
+                "grateful"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "So grateful for you. Still processing, taking it one day at a time.",
-                "ja": "本当にありがとう。まだ気持ちが追いつかなくて、一日一日なんとか過ごしてるよ。",
-                "ne": "तिमी आइदिएर मनमा ठुलो भर मिल्यो। अझै पत्याउनै गाह्रो भइराको छ, बिस्तारै एक-एक दिन गर्दै सम्हालिँदै छु।",
-                "zh": "有你真好。现在还有点没缓过来，只能一天天慢慢过。",
-                "ko": "네가 있어서 진짜 고마워. 아직 실감이 안 나는데, 하루하루 천천히 추스르고 있어."
+                "en": "Still processing it, just taking it one day at a time. Really grateful for you.",
+                "ja": "まだ実感が湧かなくて、一日一日やり過ごしてる感じ。ほんと、いてくれて助かるよ。",
+                "ne": "अझै विश्वासै लागिरहेको छैन, जे होस् दिन कटाउँदै छु। तिमी साथमा हुँदा धेरै आड मिल्यो।",
+                "zh": "脑子还有点转不过来，就一天天慢慢熬吧。真的特别感谢有你。",
+                "ko": "아직 실감이 잘 안 나, 그냥 하루하루 버티고 있어. 와줘서 진짜 고마워."
               }
             },
             {
               "id": "l41-c1-t4",
               "who": "Rohan",
-              "avatar": "ben",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Go pack - I'll water your plants and grab your mail.",
-              "spokenText": "Go pack, I'll water your plants and grab your mail.",
+              "en": "Of course. Finish packing, and I'll water your plants and grab your mail.",
+              "spokenText": "Of course. Finish packing, and I'll water your plants and grab your mail.",
               "highlights": [],
+              "avatar": "ben",
               "meaning": {
-                "en": "Go pack - I'll water your plants and grab your mail.",
-                "ja": "荷造りしてていいよ。植物に水をあげて、ポストの郵便物も取っておくから。",
-                "ne": "तिमी ढुक्कले प्याक गर, बोटबिरुवामा पानी हाल्ने अनि चिठीपत्र भित्र राख्दिने काम म गर्दिन्छु नि।",
-                "zh": "你去收拾东西吧，家里的花我来浇，信件我也帮你收。",
-                "ko": "가서 편하게 짐 싸. 화분 물 주고 우편물 챙기는 건 내가 할게."
+                "en": "Of course. Finish packing, and I'll water your plants and grab your mail.",
+                "ja": "もちろんだよ。荷造り続けて。水やりと郵便の取り込みは僕に任せて。",
+                "ne": "भैहाल्छ नि। तिमी प्याकिङ गर, म तिम्रा बिरुवामा पानी हालिदिन्छु अनि चिठीपत्र पनि समेटिदिन्छु।",
+                "zh": "别客气。你接着收拾，花草我来浇，信件我也帮你收。",
+                "ko": "당연하지. 마저 짐 싸, 화분 물 주는 거랑 우편물 챙기는 건 내가 해놓을게."
               }
             }
           ]
@@ -953,38 +954,40 @@
             {
               "id": "l41-c2-t3",
               "who": "Rohan",
-              "avatar": "ben",
               "side": "right",
               "speakerIndex": 1,
-              "en": "I'm dropping dinner by your door around 6 - happy to lend a hand.",
-              "spokenText": "I'm dropping dinner by your door around six, happy to lend a hand.",
+              "en": "I'm dropping dinner by your door around 6. No need to come out and chat.",
+              "spokenText": "I'm dropping dinner by your door around 6. No need to come out and chat.",
               "highlights": [
-                "I'm dropping dinner by your door around 6",
-                "lend a hand"
+                "I'm dropping dinner by your door around 6.",
+                "No need to come out and chat."
               ],
+              "avatar": "ben",
               "meaning": {
-                "en": "I'm dropping dinner by your door around 6 - happy to lend a hand.",
-                "ja": "6時ごろ、玄関先に夜ごはん置いておくね。少しでも力になりたくて。",
-                "ne": "म बेलुका ६ बजेतिर तिम्रो ढोकामै खाना राख्दिन्छु है, यति सघाउन पाउँदा मलाई पनि खुसी लाग्छ।",
-                "zh": "我大概 6 点把晚饭放你家门口，随时乐意搭把手。",
-                "ko": "6시쯤 집 문 앞에 저녁 두고 갈게. 조금이라도 힘 보태고 싶어서."
+                "en": "I'm dropping dinner by your door around 6. No need to come out and chat.",
+                "ja": "6時ごろドアの前に晩ご飯置いておくね。出てきて話したりしなくていいから。",
+                "ne": "म ६ बजेतिर तिम्रो ढोकाबाहिर बेलुकाको खाना राखिदिन्छु। बाहिर निस्केर कुरा गर्नुपर्दैन है।",
+                "zh": "我六点左右把晚饭放你门口。不用出来聊天了。",
+                "ko": "6시쯤 문 앞에 저녁 갖다 놓을게. 나와서 얘기 안 해도 돼."
               }
             },
             {
               "id": "l41-c2-t4",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "You're the best. Thank you so much for checking on me.",
-              "spokenText": "You're the best. Thank you so much for checking on me.",
-              "highlights": [],
+              "en": "You're the best. That helps so much, thank you!",
+              "spokenText": "You're the best. That helps so much, thank you!",
+              "highlights": [
+                "You're the best."
+              ],
+              "avatar": "dan",
               "meaning": {
-                "en": "You're the best. Thank you so much for checking on me.",
-                "ja": "本当に優しすぎるよ。気にかけて連絡してくれてありがとう。",
-                "ne": "तिमी जस्तो साथी कोही छैन। मेरो हालखबर सोधिदिएकोमा धेरै-धेरै धन्यवाद।",
-                "zh": "你太好了，真的很谢谢你来关心我。",
-                "ko": "역시 네가 최고야. 이렇게 안부 챙겨 줘서 정말 고마워."
+                "en": "You're the best. That helps so much, thank you!",
+                "ja": "ほんと最高だよ。すごく助かる、ありがとう！",
+                "ne": "तिमी त बेस्ट छौ। त्यसले त धेरै नै सजिलो हुन्छ, धन्यवाद!",
+                "zh": "你太好了。帮大忙了，谢谢你！",
+                "ko": "네가 최고다. 진짜 너무 큰 도움이 돼, 고마워!"
               }
             }
           ]
@@ -995,8 +998,8 @@
   "practicePhrases": [
     {
       "id": "l41-st-ex-1",
-      "en": "My grandfather passed away earlier this week.",
-      "spokenText": "My grandfather passed away earlier this week.",
+      "en": "My grandfather passed away earlier this week, so I'm heading home.",
+      "spokenText": "My grandfather passed away earlier this week, so I'm heading home.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "I'm so sorry for your loss - sending so much love to you and your family.",
@@ -1006,23 +1009,23 @@
       "sectionLabel": {
         "en": "Sincere Condolences",
         "ja": "心からのお悔やみ",
-        "ne": "दुःखमा न्यानो साथ",
-        "zh": "真诚慰问",
-        "ko": "진심 어린 위로"
+        "ne": "हार्दिक समवेदना",
+        "zh": "真诚哀悼与慰问",
+        "ko": "깊은 위로와 애도"
       },
       "contextCue": {
         "en": "Sharing or responding gently to news of a family loss - Warm, respectful, and comforting without prying for medical details.",
-        "ja": "家族の訃報を伝え、温かく受け止める（亡くなった詳しい経緯や病状を詮索せず、温かさと敬意を込めてそっと寄り添えます。相手が帰省するなら、道中を気遣うひと言を添えるのも自然です。）",
-        "ne": "घरमा कोही बितेको खबर सुनाउने र साथ दिने (नेपालीमा जस्तो तुरुन्तै \"के भएर बित्नुभयो?\" भनेर कारण नकोट्याउनुस्। यति छोटो र न्यानो शब्दले नै साथीको मन हल्का पार्छ।)",
-        "zh": "得知朋友亲人离世时温和回应（中文里常出于关心下意识追问“怎么突然走了、什么病”，但在英语里，刚得知噩耗时打听病因容易让人觉得越界。先稳稳表达难过和慰问，把分寸留足。）",
-        "ko": "가족 부고 소식을 조심스럽게 전하고 위로할 때 (여기서 “I'm so sorry”는 사과가 아니라 '정말 안타깝다'는 깊은 위로의 뜻이에요. 병명이나 경위를 캐묻지 않으면서도 따뜻하고 정중하게 마음을 전할 수 있어요.)"
+        "ja": "家族の訃報をやわらかく伝えられたときの温かいお悔やみ（原因を詮索したりせず、友人にも同僚にも温かく礼儀正しく寄り添える表現です。）",
+        "ne": "परिवारको सदस्य बितेको खबरमा नरम समवेदना प्रकट गर्दा (अनावश्यक प्रश्न नगरी साथी, रुममेट वा सहकर्मी जोसुकैलाई भन्न सुहाउने न्यानो समवेदना।)",
+        "zh": "对方委婉告知亲人离世时送上真诚哀悼（自然温暖、不追问隐私细节，对朋友、室友或同事都非常得体。）",
+        "ko": "가족의 부고를 들었을 때 진심 어린 위로 전하기 (세세한 사정을 캐묻지 않으면서도 누구에게나 따뜻하고 정중하게 건넬 수 있는 위로예요.)"
       },
       "meaning": {
-        "en": "Sharing or responding gently to news of a family loss",
-        "ja": "今週のはじめに、祖父が亡くなったんだ。",
-        "ne": "मेरो हजुरबुबा यही हप्ताको सुरुतिर बित्नुभयो।",
-        "zh": "我爷爷这周前几天去世了。",
-        "ko": "이번 주 초에 할아버지께서 돌아가셨어요."
+        "en": "My grandfather passed away earlier this week, so I'm heading home.",
+        "ja": "今週の頭に祖父が亡くなって、実家に帰るところなんだ。",
+        "ne": "यही हप्ताको सुरुमा मेरो हजुरबुबा बित्नुभयो, त्यही भएर म घर जाँदै छु।",
+        "zh": "这周早些时候我爷爷去世了，所以我得回趟老家。",
+        "ko": "이번 주 초에 할아버지가 돌아가셔서 집에 내려가려고 해."
       },
       "scene": "support-comfort",
       "seed": 41,

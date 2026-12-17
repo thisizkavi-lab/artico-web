@@ -515,14 +515,14 @@
                 },
                 {
                   "id": "l16-p-2",
-                  "en": "When's the project due date?",
-                  "spokenText": "When's the project due date?",
+                  "en": "What's the due date for the project?",
+                  "spokenText": "What's the due date for the project?",
                   "meaning": {
-                    "en": "Checking today's date, due dates & saying spoken dates",
-                    "ja": "プロジェクトの締切はいつですか？",
-                    "ne": "प्रोजेक्ट बुझाउने अन्तिम दिन कहिले हो?",
-                    "zh": "这个项目几号截止？",
-                    "ko": "프로젝트 마감일이 언제예요?"
+                    "en": "What's the due date for the project?",
+                    "ja": "このプロジェクトの締め切りっていつだっけ？",
+                    "ne": "यो प्रोजेक्ट बुझाउनुपर्ने अन्तिम मिति कहिले हो?",
+                    "zh": "这个项目的截止日期是哪天来着？",
+                    "ko": "그 프로젝트 마감일이 언제예요?"
                   }
                 }
               ],
@@ -632,14 +632,14 @@
                 },
                 {
                   "id": "l16-r-5",
-                  "en": "Good catch, we rescheduled it to July fourth.",
-                  "spokenText": "Good catch, we rescheduled it to July fourth.",
+                  "en": "July fourth. Sorry, I wrote the day first!",
+                  "spokenText": "July fourth. Sorry, I wrote the day first!",
                   "meaning": {
-                    "en": "Clearing up numeric dates like 04/07 & rescheduled plans",
-                    "ja": "よく気づいてくれましたね！7月4日に日程変更しました。",
-                    "ne": "धन्न ख्याल गर्नुभयो! त्यो चाहिँ हामीले जुलाई ४ मा सारेका छौँ।",
-                    "zh": "多亏你问了一句，我们改到7月4号了。",
-                    "ko": "잘 짚어 주셨어요, 7월 4일로 일정 변경했어요."
+                    "en": "July fourth. Sorry, I wrote the day first!",
+                    "ja": "7月4日だよ。ごめん、日を先に書いちゃった！",
+                    "ne": "जुलाई ४ हो। सरी, मैले दिन पहिला लेखेछु!",
+                    "zh": "7月4号。不好意思，我把日子写前面了！",
+                    "ko": "7월 4일이에요. 죄송해요, 날짜를 먼저 썼네요!"
                   }
                 }
               ],
@@ -825,40 +825,41 @@
             {
               "id": "l16-c1-t3",
               "who": "Emma",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Nice! Wait, what's today's date? Team lunch is tomorrow, right?",
-              "spokenText": "Nice! Wait, what's today's date? Team lunch is tomorrow, right?",
+              "en": "Got it. Wait, what's today's date? My calendar invite says team lunch is May sixth.",
+              "spokenText": "Got it. Wait, what's today's date? My calendar invite says team lunch is May sixth.",
               "highlights": [
-                "Wait, what's today's date?"
+                "Wait, what's today's date?",
+                "May sixth"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Nice! Wait, what's today's date? Team lunch is tomorrow, right?",
-                "ja": "いいですね！あ、そういえば今日って何日でしたっけ？チームランチは明日ですよね？",
-                "ne": "राम्रो रैछ! ए पख्नुस् त, आज कति तारेख हो? टिम लन्च भोलि हो, हैन?",
-                "zh": "挺好！诶，今天几号来着？团队午餐是明天对吧？",
-                "ko": "좋네요! 어, 잠깐만요, 오늘 며칠이에요? 내일 팀 점심 맞죠?"
+                "en": "Got it. Wait, what's today's date? My calendar invite says team lunch is May sixth.",
+                "ja": "了解。あれ、今日って何日だっけ？カレンダーの予定だと、チームランチは5月6日になってるんだけど。",
+                "ne": "बुझेँ। ए पख त, आज कति तारिख हो? मेरो क्यालेन्डर इन्भाइटमा त टिम लन्च मे ६ मा देखाइराखेको छ।",
+                "zh": "明白。等等，今天几号来着？我日历邀请上写着团队聚餐是5月6号。",
+                "ko": "알겠어요. 잠깐만요, 오늘 며칠이죠? 제 캘린더 초대장에는 팀 점심이 5월 6일로 되어 있는데."
               }
             },
             {
               "id": "l16-c1-t4",
               "who": "Wei",
-              "avatar": "sam",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Today's May fifth - yep, we do it every other Wednesday!",
-              "spokenText": "Today's May fifth, yep, we do it every other Wednesday!",
+              "en": "Today's May fifth, so yep - that's tomorrow. We do it every other Wednesday.",
+              "spokenText": "Today's May fifth, so yep - that's tomorrow. We do it every other Wednesday.",
               "highlights": [
-                "May fifth",
-                "every other"
+                "Today's May fifth",
+                "every other Wednesday"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Today's May fifth - yep, we do it every other Wednesday!",
-                "ja": "今日は5月5日です。はい、隔週の水曜日にやっているんです！",
-                "ne": "आज मे ५ तारेख हो। अँ, हामी एक हप्ता बिराएर बुधबार टिम लन्च गर्छौँ नि!",
-                "zh": "今天5月5号，没错，咱们隔周周三聚一次！",
-                "ko": "오늘 5월 5일이에요. 네, 맞아요, 격주 수요일마다 같이 먹어요!"
+                "en": "Today's May fifth, so yep - that's tomorrow. We do it every other Wednesday.",
+                "ja": "今日は5月5日だから、そう、明日だね。隔週の水曜日にやってるんだよ。",
+                "ne": "आज मे ५ हो, त्यसैले हो नि — भोलि नै हो। हामी यो हर दोस्रो बुधबार गर्छौँ।",
+                "zh": "今天5月5号，没错，就是明天。咱们隔周的周三都有这个。",
+                "ko": "오늘이 5월 5일이니까 맞아요, 내일이네요. 저희 격주 수요일마다 하거든요."
               }
             }
           ]
@@ -1055,21 +1056,21 @@
                 },
                 {
                   "id": "l16-r-12",
-                  "en": "Sorry, next week's Friday - the nineteenth!",
-                  "spokenText": "Sorry, next week's Friday, the nineteenth!",
+                  "en": "Sorry, Friday of next week, the nineteenth!",
+                  "spokenText": "Sorry, Friday of next week, the nineteenth!",
                   "tag": {
                     "en": "Week after",
-                    "ja": "その次の週",
-                    "ne": "त्यसपछिको हप्ता",
-                    "zh": "再下一周",
+                    "ja": "来週の金曜",
+                    "ne": "अर्को हप्ताको शुक्रबार",
+                    "zh": "下周五",
                     "ko": "다음 주 금요일"
                   },
                   "meaning": {
-                    "en": "Locking down \"this\" vs. \"next\" Friday",
-                    "ja": "ごめん、来週の金曜のほう！19日だよ。",
-                    "ne": "सरी है, अर्को हप्ताको शुक्रबार, १९ तारेख पो भन्न खोजेको!",
-                    "zh": "不好意思，我说的是下周那个周五，19号！",
-                    "ko": "죄송해요, 다음 주 금요일이요. 19일이에요!"
+                    "en": "Sorry, Friday of next week, the nineteenth!",
+                    "ja": "ごめん、来週の金曜、19日だよ！",
+                    "ne": "सरी, अर्को हप्ताको शुक्रबार, १९ तारिख पो हो त!",
+                    "zh": "不好意思，是下周五，19号！",
+                    "ko": "죄송해요, 다음 주 금요일, 19일이에요!"
                   }
                 }
               ],
@@ -1327,40 +1328,40 @@
             {
               "id": "l16-c2-t3",
               "who": "Emma",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Good catch! This coming Friday - Friday the twelfth, right?",
-              "spokenText": "Good catch! This coming Friday, Friday the twelfth, right?",
+              "en": "Oh, sorry! This coming Friday, the twelfth.",
+              "spokenText": "Oh, sorry! This coming Friday, the twelfth.",
               "highlights": [
-                "This coming Friday - Friday the twelfth, right?"
+                "This coming Friday, the twelfth"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Good catch! This coming Friday - Friday the twelfth, right?",
-                "ja": "確認ありがとうございます！今度の金曜、たしか12日ですよね？",
-                "ne": "धन्न सोध्यौ! यही आउने शुक्रबार, १२ तारेखको शुक्रबार हो नि, हैन?",
-                "zh": "还好你问了！就是马上要到的这个周五，12号那天对吧？",
-                "ko": "잘 짚어 주셨어요! 바로 돌아오는 금요일이요. 12일 금요일 맞죠?"
+                "en": "Oh, sorry! This coming Friday, the twelfth.",
+                "ja": "あ、ごめん！今週の金曜、12日だよ。",
+                "ne": "ए, सरी! यही आउने शुक्रबार, १२ तारिख हो।",
+                "zh": "哦，抱歉！就是这周五，12号。",
+                "ko": "아, 죄송해요! 이번 주 금요일, 12일이에요."
               }
             },
             {
               "id": "l16-c2-t4",
               "who": "Wei",
-              "avatar": "sam",
               "side": "right",
               "speakerIndex": 1,
-              "en": "I'm away for the long weekend, though my Wednesday is wide open!",
-              "spokenText": "I'm away for the long weekend, though my Wednesday is wide open!",
+              "en": "Ah, I'm away for the long weekend, but my Wednesday is wide open.",
+              "spokenText": "Ah, I'm away for the long weekend, but my Wednesday is wide open.",
               "highlights": [
                 "long weekend",
                 "my Wednesday is wide open"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "I'm away for the long weekend, though my Wednesday is wide open!",
-                "ja": "その3連休は出かけてしまうんです。でも、水曜日なら1日まるっと空いていますよ！",
-                "ne": "तीन दिने बिदा परेर म त बाहिर जाँदै छु, तर मेरो बुधबार चाहिँ पुरै खाली छ है!",
-                "zh": "那个3天小长假我出门不在，不过我周三全天都有空！",
-                "ko": "그때 연휴라 여기 없는데, 수요일은 완전히 비어 있어요!"
+                "en": "Ah, I'm away for the long weekend, but my Wednesday is wide open.",
+                "ja": "ああ、連休で出かけてるんだけど、水曜日はまるっと空いてるよ。",
+                "ne": "ए, म त लामो बिदामा बाहिर हुन्छु, तर मेरो बुधबार चाहिँ पूरै खाली छ है।",
+                "zh": "啊，小长假我不在，不过我周三全天都有空。",
+                "ko": "아, 연휴 때 어디 좀 나가 있어서요. 대신 수요일은 시간 완전 비어요."
               }
             }
           ]
@@ -1952,8 +1953,8 @@
     },
     {
       "id": "l16-p-2",
-      "en": "When's the project due date?",
-      "spokenText": "When's the project due date?",
+      "en": "What's the due date for the project?",
+      "spokenText": "What's the due date for the project?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Today's May fifth.",
@@ -1963,23 +1964,23 @@
       "sectionLabel": {
         "en": "Dates & Weekly Routines",
         "ja": "日付と毎週の予定",
-        "ne": "तारेख र हप्ताको रुटिन",
+        "ne": "मिति र साप्ताहिक तालिका",
         "zh": "日期与每周安排",
         "ko": "날짜와 주간 루틴"
       },
       "contextCue": {
         "en": "Checking today's date, due dates & saying spoken dates - Month comes first, followed by -st, -nd, -rd, or -th (say \"May fifth\", never \"May five\").",
-        "ja": "今日の日付や締切日を聞いて答える（アメリカ英語の日付は「月＋序数（-st / -nd / -rd / -th）」が基本です。日本語の感覚で数字のまま読まず、× \"May five\" ／ ○ \"May fifth\" のように必ず序数を使いましょう。）",
-        "ne": "आजको तारेख, डेडलाइन र मिति बोल्ने तरिका (नेपालीमा हामी सीधै ५ गते भन्छौँ, तर अङ्ग्रेजीमा महिना पहिले राखेर पछाडि \"-st\", \"-nd\", \"-rd\" वा \"-th\" जोड्नुपर्छ। त्यसैले \"May fifth\" भन्नुस्, \"May five\" चाहिँ कहिल्यै नभन्नुस्।)",
-        "zh": "问今天几号、截止日和口语报日期（中文习惯直接念“5月5号”，但英语用“月+日”报日期时，月份后面必须接序数词（-st、-nd、-rd 或 -th 结尾），要念“May fifth”，千万别说成“May five”。）",
-        "ko": "오늘 날짜·마감일 묻고 서수로 답하기 (한국어 '오월 오일'처럼 기수로 읽으면 어색해요. 영어 날짜는 보통 월을 먼저 말하고 날짜에 서수(-st, -nd, -rd, -th)를 붙여 읽어요 (May five가 아니라 \"May fifth\").)"
+        "ja": "今日の日付や期限日を聞き、月＋序数で自然に答える（月を先に言い、日にちには -st / -nd / -rd / -th をつけます（「May five」とは言いません）。）",
+        "ne": "आजको मिति वा अन्तिम मिति सोध्दा र महिना-गते बताउँदा (पहिले महिना अनि गतेमा -st / -nd / -rd / -th लगाउनुहोस् (\"May five\" कहिल्यै नभन्नुहोस्)।)",
+        "zh": "询问今天几号或截止日，并用口语日期自然回答（月份在前，后面的日期用 -st / -nd / -rd / -th（说“May fifth”，别说“May five”）。）",
+        "ko": "오늘 날짜·마감일 묻고 월+서수로 자연스럽게 답하기 (달 이름을 먼저 말하고 날짜에는 -st / -nd / -rd / -th를 붙여요 (\"May five\"라고 하지 않아요).)"
       },
       "meaning": {
-        "en": "Checking today's date, due dates & saying spoken dates",
-        "ja": "プロジェクトの締切はいつですか？",
-        "ne": "प्रोजेक्ट बुझाउने अन्तिम दिन कहिले हो?",
-        "zh": "这个项目几号截止？",
-        "ko": "프로젝트 마감일이 언제예요?"
+        "en": "What's the due date for the project?",
+        "ja": "このプロジェクトの締め切りっていつだっけ？",
+        "ne": "यो प्रोजेक्ट बुझाउनुपर्ने अन्तिम मिति कहिले हो?",
+        "zh": "这个项目的截止日期是哪天来着？",
+        "ko": "그 프로젝트 마감일이 언제예요?"
       },
       "scene": "thinking-choice",
       "seed": 30,
@@ -2146,30 +2147,30 @@
     },
     {
       "id": "l16-r-5",
-      "en": "Good catch, we rescheduled it to July fourth.",
-      "spokenText": "Good catch, we rescheduled it to July fourth.",
+      "en": "July fourth. Sorry, I wrote the day first!",
+      "spokenText": "July fourth. Sorry, I wrote the day first!",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Dates & Weekly Routines",
         "ja": "日付と毎週の予定",
-        "ne": "तारेख र हप्ताको रुटिन",
+        "ne": "मिति र साप्ताहिक तालिका",
         "zh": "日期与每周安排",
         "ko": "날짜와 주간 루틴"
       },
       "contextCue": {
         "en": "When someone says \"Do you mean April seventh or July fourth?\" (Naming the month aloud clears up month-first vs. day-first confusion right away.)",
-        "ja": "「Do you mean April seventh or July fourth?」と言われたときの返事（アメリカ式は「月/日」、イギリスやヨーロッパ式は「日/月」なので、数字だけだと取り違えがちです。月の名前を声に出して確認すると、その場で誤解が解けます。）",
-        "ne": "\"Do you mean April seventh or July fourth?\" भन्दा फर्काउने जवाफ (अङ्ग्रेजी मितिमा कतै दिन पहिले र अमेरिकातिर महिना पहिले लेखिने भएकाले अङ्कमा झुक्किन सकिन्छ। त्यसैले बोल्दा महिनाको नाम नै भनिदिनुस्, अलमल एकैछिनमा हट्छ।)",
-        "zh": "当对方说“Do you mean April seventh or July fourth?”时的回应（美式习惯写“月/日”，英式则是“日/月”，纯数字日期很容易看反。开口时直接把月份念出来，误会马上就能解开。）",
-        "ko": "\"Do you mean April seventh or July fourth?\"라고 말을 걸어왔을 때의 대답 (미국과 한국은 월/일 순서를 쓰지만 영국과 유럽은 일/월 순서를 써서 04/07이 완전히 다른 날이 될 수 있어요. 월 이름을 직접 말해 주면 오해가 바로 풀려요.)"
+        "ja": "「Do you mean April seventh or July fourth?」と言われたときの返事（月と日の順番が紛らわしいときは、月の名前を声に出して確認すると確実です。）",
+        "ne": "\"Do you mean April seventh or July fourth?\" भन्दा फर्काउने जवाफ (महिना र गतेको क्रममा अलमल हुँदा महिनाको नामै तोकेर सोध्नु सबैभन्दा भरपर्दो हुन्छ।)",
+        "zh": "当对方说“Do you mean April seventh or July fourth?”时的回应（数字日期容易混淆月日顺序，直接把月份名字说出来就能一秒核对清楚。）",
+        "ko": "\"Do you mean April seventh or July fourth?\"라고 말을 걸어왔을 때의 대답 (월·일 표기 순서가 헷갈릴 때는 달 이름을 직접 말해서 확인하면 착오가 없어요.)"
       },
       "meaning": {
-        "en": "Clearing up numeric dates like 04/07 & rescheduled plans",
-        "ja": "よく気づいてくれましたね！7月4日に日程変更しました。",
-        "ne": "धन्न ख्याल गर्नुभयो! त्यो चाहिँ हामीले जुलाई ४ मा सारेका छौँ।",
-        "zh": "多亏你问了一句，我们改到7月4号了。",
-        "ko": "잘 짚어 주셨어요, 7월 4일로 일정 변경했어요."
+        "en": "July fourth. Sorry, I wrote the day first!",
+        "ja": "7月4日だよ。ごめん、日を先に書いちゃった！",
+        "ne": "जुलाई ४ हो। सरी, मैले दिन पहिला लेखेछु!",
+        "zh": "7月4号。不好意思，我把日子写前面了！",
+        "ko": "7월 4일이에요. 죄송해요, 날짜를 먼저 썼네요!"
       },
       "scene": "thinking-choice",
       "seed": 36,
@@ -2503,30 +2504,30 @@
     },
     {
       "id": "l16-r-12",
-      "en": "Sorry, next week's Friday - the nineteenth!",
-      "spokenText": "Sorry, next week's Friday, the nineteenth!",
+      "en": "Sorry, Friday of next week, the nineteenth!",
+      "spokenText": "Sorry, Friday of next week, the nineteenth!",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "This vs. Next Friday",
-        "ja": "今週と来週の確認",
-        "ne": "This र Next शुक्रबार",
-        "zh": "这周五还是下周五",
-        "ko": "이번·다음 금요일 구분"
+        "ja": "今週・来週の確認",
+        "ne": "मिति अलमल टार्ने",
+        "zh": "确认这周与下周",
+        "ko": "이번 주·다음 주 확인"
       },
       "contextCue": {
         "en": "When someone says \"Do you mean this Friday, or next Friday?\" (\"Next Friday\" means the closest upcoming Friday to some speakers and next week's Friday to others. Pairing the day + date number (\"Friday the twelfth, right?\") makes mix-ups impossible.)",
-        "ja": "「Do you mean this Friday, or next Friday?」と言われたときの返事（\"Next Friday\" は直近の金曜と翌週の金曜の2通りに解釈されます。\"Friday the twelfth, right?\" のように日付の数字を添えて確認すれば、すれ違いを確実に防げます。）",
-        "ne": "\"Do you mean this Friday, or next Friday?\" भन्दा फर्काउने जवाफ (\"Next Friday\" भन्दा कोही यही नजिकको शुक्रबार बुझ्छन् त कोही अर्को हप्ताको। त्यसैले \"Friday the twelfth, right?\" जसरी बारसँगै तारेख तोकेर सोध्नुस्, झुक्किने ठाउँ नै रहँदैन।)",
-        "zh": "当对方说“Do you mean this Friday, or next Friday?”时的回应（“Next Friday”在母语者里也有两派理解：有人指最近的周五，有人指再下一周。与其争定义，不如直接补上具体几号确认一下，比如“Friday the twelfth, right?”，省得约岔。）",
-        "ko": "\"Do you mean this Friday, or next Friday?\"라고 말을 걸어왔을 때의 대답 (한국어의 '다음 금요일'처럼 영어 \"Next Friday\"도 사람마다 바로 다가오는 금요일을 뜻하기도 하고, 그다음 주 금요일을 뜻하기도 해요. 12일처럼 날짜 숫자를 함께 붙여 \"Friday the twelfth, right?\"라고 확인해 보세요.)"
+        "ja": "「Do you mean this Friday, or next Friday?」と言われたときの返事（「Next Friday」は人によって解釈が分かれるため、必ず曜日と日付の数字（\"Friday the twelfth, right?\"）をセットにして1週間のズレを防ぎましょう。）",
+        "ne": "\"Do you mean this Friday, or next Friday?\" भन्दा फर्काउने जवाफ (\"Next Friday\" लाई मान्छेपिच्छे फरक बुझिने भएकाले सधैँ बार र गतेको अंक (\"Friday the twelfth, right?\") जोडेर पक्का गर्दा सात दिनको गडबडी हुँदैन।)",
+        "zh": "当对方说“Do you mean this Friday, or next Friday?”时的回应（不同人对“next Friday”的理解可能差一周，把星期配上具体几号（\"Friday the twelfth, right?\"）就能彻底杜绝误会。）",
+        "ko": "\"Do you mean this Friday, or next Friday?\"라고 말을 걸어왔을 때의 대답 (\"Next Friday\"는 사람마다 다르게 쓸 수 있어 항상 요일과 날짜 숫자(\"Friday the twelfth, right?\")를 함께 말해야 일주일 착오를 막을 수 있어요.)"
       },
       "meaning": {
-        "en": "Locking down \"this\" vs. \"next\" Friday",
-        "ja": "ごめん、来週の金曜のほう！19日だよ。",
-        "ne": "सरी है, अर्को हप्ताको शुक्रबार, १९ तारेख पो भन्न खोजेको!",
-        "zh": "不好意思，我说的是下周那个周五，19号！",
-        "ko": "죄송해요, 다음 주 금요일이요. 19일이에요!"
+        "en": "Sorry, Friday of next week, the nineteenth!",
+        "ja": "ごめん、来週の金曜、19日だよ！",
+        "ne": "सरी, अर्को हप्ताको शुक्रबार, १९ तारिख पो हो त!",
+        "zh": "不好意思，是下周五，19号！",
+        "ko": "죄송해요, 다음 주 금요일, 19일이에요!"
       },
       "scene": "thinking-choice",
       "seed": 47,
@@ -2772,7 +2773,7 @@
         "Okay, see you on Friday!",
         "Next Friday has seven days.",
         "Friday is a weekday.",
-        "Do you mean this coming Friday - Friday the twelfth, right?"
+        "Do you mean this coming Friday, the twelfth?"
       ],
       "correctIndex": 3,
       "explanation": {

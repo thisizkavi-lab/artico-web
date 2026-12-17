@@ -1,4 +1,8 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import { clothes15Motion } from './clothes15Motion'
+import Clothes15Pattern from './Clothes15Pattern'
+import VocabularyActionArtwork from '../../VocabularyActionArtwork'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -1945,5 +1949,15 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const [term, scene] of Object.entries(clothes15Motion))
+  LESSON_VECTORS[term] = (_uid,_term,still) => <RoutineCanvas scene={scene} still={still} />
+
+for(const [name,type] of Object.entries({
+  'checked':'checked','checkered':'checked','checked / checkered':'checked',
+  'plain (adjective)':'plain','polka dot':'polka','spotted':'spotted','striped':'striped',
+})) LESSON_VECTORS[name]=()=> <Clothes15Pattern type={type} />
+for(const name of ['fit','suit (someone)'])
+  LESSON_VECTORS[name]=()=> <VocabularyActionArtwork term={name} progress={1} />
 
 export default LESSON_VECTORS

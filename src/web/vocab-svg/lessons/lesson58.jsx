@@ -1,4 +1,7 @@
 import React from 'react'
+import {Free58Context,free58Terms} from './Free58Context'
+import {free58Motion} from './free58Motion'
+import RoutineCanvas from '../routine04/RoutineCanvas'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -3186,4 +3189,6 @@ export const LESSON_VECTORS = {
   ),
 }
 
+for (const term of free58Terms) LESSON_VECTORS[term]=()=> <Free58Context term={term}/>
+for (const [term,scene] of Object.entries(free58Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 export default LESSON_VECTORS

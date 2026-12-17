@@ -172,8 +172,8 @@
                     "zh": "钥匙落在了屋里或车里，人被锁在门外进不去",
                     "ko": "집이나 차 안에 열쇠를 두고 나와 못 들어가게 된 상태"
                   },
-                  "example": "I got locked out without my keys in the hallway.",
-                  "exampleSpokenText": "I got locked out without my keys in the hallway.",
+                  "example": "I got locked out in the hallway without my keys.",
+                  "exampleSpokenText": "I got locked out in the hallway without my keys.",
                   "exampleUnderline": "locked out"
                 },
                 {
@@ -524,14 +524,14 @@
                 },
                 {
                   "id": "l59-r-5",
-                  "en": "I put a bucket under it - our plumber is 20 minutes out?",
-                  "spokenText": "I put a bucket under it, our plumber is twenty minutes out?",
+                  "en": "I put a bucket under it. How soon can a plumber get here?",
+                  "spokenText": "I put a bucket under it. How soon can a plumber get here?",
                   "meaning": {
-                    "en": "Turning the shut-off valve clockwise during the call",
-                    "ja": "下にバケツを置きました。水道業者さんは20分ほどで到着しますか？",
-                    "ne": "मैले तल बाल्टिन थापेको छु, अनि प्लम्बर २० मिनेटमा आइपुग्नुहुन्छ हैन?",
-                    "zh": "我拿桶在下面接着了，水管工大概20分钟到对吧？",
-                    "ko": "아래에 양동이 받쳐 뒀어요. 배관 기사님은 20분쯤 뒤에 오시는 거죠?"
+                    "en": "I put a bucket under it. How soon can a plumber get here?",
+                    "ja": "下にバケツを置いてあります。水道屋さんはどのくらいで来られますか？",
+                    "ne": "मैले त्यसको मुनि बाल्टिन राखेको छु। प्लम्बर कति छिटो आउन सक्नुहुन्छ होला?",
+                    "zh": "我在下面放了个水桶接水。水暖工最快什么时候能到？",
+                    "ko": "밑에 양동이 받쳐놨어요. 배관공은 얼마나 빨리 올 수 있을까요?"
                   }
                 }
               ],
@@ -589,21 +589,21 @@
                 },
                 {
                   "id": "l59-p-4",
-                  "en": "Totally fine on the lockout fee - I'm in the lobby with my ID, thank you!",
-                  "spokenText": "Totally fine on the lockout fee, I'm in the lobby with my I D, thank you!",
+                  "en": "Hi, I locked myself out of Unit 3B. Is there a lockout fee if someone lets me in?",
+                  "spokenText": "Hi, I locked myself out of Unit 3B. Is there a lockout fee if someone lets me in?",
                   "tag": {
                     "en": "Ready with ID",
-                    "ja": "身分証ありと伝える",
-                    "ne": "आइडी लिएर तयारीमा",
-                    "zh": "带好证件等开门",
-                    "ko": "신분증 준비 완료"
+                    "ja": "ID持参・同意",
+                    "ne": "आइडीसहित प्रतीक्षा",
+                    "zh": "带证等候",
+                    "ko": "신분증 지참"
                   },
                   "meaning": {
-                    "en": "Getting back inside when locked out",
-                    "ja": "解錠手数料は問題ありません。身分証を持ってロビーにいます。ありがとうございます！",
-                    "ne": "ढोका खोलेको चार्ज त ठिकै छ। म आइडी लिएर लबीमै छु, धन्यवाद हजुर!",
-                    "zh": "开锁费完全没问题，我拿着证件在大堂等，谢谢！",
-                    "ko": "문 여는 수수료 내는 건 괜찮아요. 신분증 가지고 로비에 나와 있어요, 감사해요!"
+                    "en": "Hi, I locked myself out of Unit 3B. Is there a lockout fee if someone lets me in?",
+                    "ja": "すみません、3B号室で鍵を中に置いたまま閉め出されちゃって。開けてもらうのに解錠料とかかかりますか？",
+                    "ne": "नमस्ते, म ३B को चाबी भित्रै थुनेर बाहिर निस्केँ के। कसैले आएर ढोका खोलिदिँदा लकआउट चार्ज लाग्छ र?",
+                    "zh": "您好，我把自己锁在3B门外了。叫人来帮忙开门要收开锁费吗？",
+                    "ko": "안녕하세요, 제가 3B호 문을 잠그고 나와버려서요. 문 열어주시면 출장비 같은 게 있나요?"
                   }
                 }
               ],
@@ -679,40 +679,40 @@
             {
               "id": "l59-c1-t2",
               "who": "Sabina",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Unit 204 - there's an active leak! Should I turn the shut-off valve?",
-              "spokenText": "Unit two-oh-four, there's an active leak! Should I turn the shut-off valve?",
+              "en": "Unit 204, there's an active leak under my kitchen sink. Should I turn the shut-off valve?",
+              "spokenText": "Unit 204, there's an active leak under my kitchen sink. Should I turn the shut-off valve?",
               "highlights": [
                 "active leak",
                 "shut-off valve"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Unit 204 - there's an active leak! Should I turn the shut-off valve?",
-                "ja": "204号室です。今まさに水漏れしています！止水栓を閉めたほうがいいですか？",
-                "ne": "युनिट २०४ बाट हो, यहाँ अहिले पानी लिक भइराको छ! म पानी बन्द गर्ने भल्भ घुमाइदिऊँ?",
-                "zh": "204室，屋里正在漏水！我要先关掉止水阀吗？",
-                "ko": "204호인데 지금 물이 계속 새고 있어요! 수도 잠금 밸브를 잠가야 할까요?"
+                "en": "Unit 204, there's an active leak under my kitchen sink. Should I turn the shut-off valve?",
+                "ja": "204号室なんですが、キッチンのシンクの下から今水漏れしていて。止水栓を閉めたほうがいいですか？",
+                "ne": "२०४ बाट बोलेको, मेरो भान्साको सिङ्क मुनिबाट पानी चुहिरहेको छ के। के मैले पानी बन्द गर्ने भल्भ घुमाएर बन्द गरूँ?",
+                "zh": "我是204的，厨房水槽底下一直在漏水。我要不要把总水阀关了？",
+                "ko": "204호인데요, 주방 싱크대 밑에서 지금 물이 계속 새고 있어요. 차단 밸브를 잠가야 할까요?"
               }
             },
             {
               "id": "l59-c1-t3",
               "who": "Dispatch",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Yes! Turn the silver shut-off valve under the sink clockwise.",
-              "spokenText": "Yes! Turn the silver shut-off valve under the sink clockwise.",
+              "en": "Yes, turn the silver shut-off valve under the sink clockwise all the way.",
+              "spokenText": "Yes, turn the silver shut-off valve under the sink clockwise all the way.",
               "highlights": [
-                "Turn the silver shut-off valve under the sink clockwise"
+                "turn the silver shut-off valve under the sink clockwise"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Yes! Turn the silver shut-off valve under the sink clockwise.",
-                "ja": "はい！シンクの下にある銀色の止水栓を時計回りに回してください。",
-                "ne": "हजुर! सिङ्कमुनिको सिल्भर रङको पानी बन्द गर्ने भल्भ घडीको सुई घुम्ने दिशामा घुमाउनुस्।",
-                "zh": "对！请您把水槽下面那个银色止水阀顺时针拧紧。",
-                "ko": "네! 싱크대 아래 은색 수도 잠금 밸브를 시계 방향으로 돌려 주세요."
+                "en": "Yes, turn the silver shut-off valve under the sink clockwise all the way.",
+                "ja": "はい、シンクの下にある銀色の止水栓を時計回りに止まるまで回してください。",
+                "ne": "हजुर, सिङ्क मुनि भएको चाँदी रङको भल्भलाई घडी घुम्ने दिशातिर पूरा घुमाएर बन्द गर्नुस्।",
+                "zh": "对，把水槽底下那个银色阀门顺时针拧到底。",
+                "ko": "네, 싱크대 아래에 있는 은색 밸브를 시계 방향으로 끝까지 돌려서 잠그세요."
               }
             },
             {
@@ -830,21 +830,21 @@
                 },
                 {
                   "id": "l59-p-6",
-                  "en": "Got it - I'll email over our written notice today.",
-                  "spokenText": "Got it, I'll email over our written notice today.",
+                  "en": "Hi, I just emailed our written notice for August 31st. Did you get it?",
+                  "spokenText": "Hi, I just emailed our written notice for August 31st. Did you get it?",
                   "tag": {
                     "en": "Confirming",
-                    "ja": "送付の確認",
+                    "ja": "期限確認後",
                     "ne": "पक्का गर्दा",
-                    "zh": "确认当天补发",
-                    "ko": "발송 확인"
+                    "zh": "当天补发",
+                    "ko": "확인 답장"
                   },
                   "meaning": {
-                    "en": "Sending formal written move-out notice on time",
-                    "ja": "わかりました。本日中に書面での退去通知をメールでお送りします。",
-                    "ne": "हजुर, बुझेँ। म आजै हाम्रो लिखित नोटिस इमेल गरिदिन्छु।",
-                    "zh": "明白了，我今天就把书面退租通知发邮件过去。",
-                    "ko": "알겠어요. 오늘 안으로 서면 퇴거 통보 이메일로 보내 드릴게요."
+                    "en": "Hi, I just emailed our written notice for August 31st. Did you get it?",
+                    "ja": "こんにちは、8月31日付の退去通知を先ほどメールで送りました。届いていますか？",
+                    "ne": "नमस्ते, मैले भर्खरै अगस्ट ३१ को लिखित सूचना इमेल गरेको छु। पाउनुभयो?",
+                    "zh": "您好，我刚把8月31日退租的书面通知发您邮箱了，收到了吗？",
+                    "ko": "안녕하세요, 방금 8월 31일 자 퇴실 통지서 이메일로 보냈는데 잘 받으셨나요?"
                   }
                 }
               ],
@@ -1082,86 +1082,98 @@
             "ko": "장면 02"
           },
           "setting": {
-            "en": "A few months later, Sabina and Jake wrap up their lease in Unit 204. After deep cleaning, Sabina meets the building manager for the final walkthrough.",
-            "ja": "数か月後、サビーナとジェイクは204号室の契約を終えることになりました。大掃除を済ませたサビーナは、最終立ち会い確認のため管理人と会います。",
-            "ne": "केही महिनापछि युनिट २०४ मा सबिना र जेकको लिज सकिन्छ। पूरै सफाइ सकेर सबिना अन्तिम जाँचका लागि बिल्डिङ म्यानेजरलाई भेट्छिन्।",
-            "zh": "几个月后，Sabina 和 Jake 结束了204室的租期。做完深度保洁后，Sabina 约了公寓经理一起做最终退房验收。",
-            "ko": "몇 달 뒤, 사비나와 제이크가 204호 임대 계약을 마무리해요. 대청소를 끝낸 사비나가 최종 퇴거 점검을 받으려고 건물 매니저를 만나요."
+            "en": "A few months later, Sabina wraps up her lease in Unit 204. After deep cleaning, she finishes the final walkthrough by the front door with the building manager.",
+            "ja": "数か月後、サビーナは204号室の契約を終える。大掃除を済ませ、玄関先で管理人と最終立ち会いチェックを終える。",
+            "ne": "केही महिनापछि सविनाले कोठा नम्बर २०४ को लिज सिध्याउँछिन्। राम्रोसँग सरसफाइ गरेपछि मूल ढोकानेर घरधनी/म्यानेजरसँग अन्तिम निरीक्षण सकाउँछिन्।",
+            "zh": "几个月后，萨宾娜结束了204室的租约。彻底打扫完后，她和楼管在门口做完最后的退房检查。",
+            "ko": "몇 달 후, 사비나가 204호 임대를 마무리한다. 대청소를 마친 뒤 현관 앞에서 건물 관리인과 최종 퇴실 점검을 끝낸다."
           },
           "turns": [
             {
               "id": "l59-c2-t1",
               "who": "Sabina",
-              "avatar": "maya",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Finished the deep clean! Can we do a quick final walkthrough?",
-              "spokenText": "Finished the deep clean! Can we do a quick final walkthrough?",
+              "en": "Thanks for doing the final walkthrough. Everything look okay after the deep clean?",
+              "spokenText": "Thanks for doing the final walkthrough. Everything look okay after the deep clean?",
               "highlights": [
-                "deep clean",
-                "final walkthrough"
+                "final walkthrough",
+                "deep clean"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Finished the deep clean! Can we do a quick final walkthrough?",
-                "ja": "大掃除が終わりました！軽く最終立ち会い確認をお願いできますか？",
-                "ne": "पूरै सफाइ सकियो! एकछिन सँगै कोठाको अन्तिम जाँच गर्न मिल्छ होला?",
-                "zh": "深度保洁做完了！现在方便一起快速走一遍最终退房验收吗？",
-                "ko": "대청소 다 끝냈어요! 지금 잠깐 최종 퇴거 점검 같이 하실 수 있을까요?"
+                "en": "Thanks for doing the final walkthrough. Everything look okay after the deep clean?",
+                "ja": "最終チェックありがとうございました。念入りに掃除したんですが、特に問題なさそうでしょうか？",
+                "ne": "अन्तिम चेकजाँच गरिदिनुभएकोमा धन्यवाद। पूरै सफा गरेपछि सब ठिकै देखिन्छ नि?",
+                "zh": "谢谢您过来做最后检查。我彻底打扫了一遍，看着都还行吧？",
+                "ko": "최종 점검해 주셔서 감사합니다. 대청소 다 했는데 다 괜찮아 보이나요?"
               }
             },
             {
               "id": "l59-c2-t2",
               "who": "Manager",
-              "avatar": "ben",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Of course! Kitchen looks spotless, just two tiny marks in the hall.",
-              "spokenText": "Of course! Kitchen looks spotless, just two tiny marks in the hall.",
+              "en": "Kitchen looks spotless. I just see two light marks in the hall.",
+              "spokenText": "Kitchen looks spotless. I just see two light marks in the hall.",
               "highlights": [],
+              "avatar": "ben",
               "meaning": {
-                "en": "Of course! Kitchen looks spotless, just two tiny marks in the hall.",
-                "ja": "もちろんです！キッチンはピカピカですね。廊下に小さな跡が2か所あるくらいです。",
-                "ne": "भइहाल्छ नि! भान्सा त चिटिक्क सफा छ, प्यासेजतिर मात्रै दुइटा साना दाग रहेछन्।",
-                "zh": "当然可以！厨房一尘不染，就是走廊有两处小痕迹。",
-                "ko": "물론이죠! 주방은 정말 깨끗한데, 복도에 작은 자국 두 군데만 보이네요."
+                "en": "Kitchen looks spotless. I just see two light marks in the hall.",
+                "ja": "キッチンはピカピカですね。廊下に薄い擦れ跡が2か所見えるくらいかな。",
+                "ne": "भान्सा त चिटिक्क छ। हलमा मात्रै हल्का दाग जस्तो दुई ठाउँमा देखियो।",
+                "zh": "厨房干净得一尘不染。就是走廊这儿有两个浅印子。",
+                "ko": "주방은 아주 깨끗하네요. 복도에 옅은 자국 두 군데만 좀 보이긴 해요."
               }
             },
             {
               "id": "l59-c2-t3",
               "who": "Sabina",
-              "avatar": "maya",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Those were normal wear and tear - here's my forwarding address!",
-              "spokenText": "Those were normal wear and tear, here's my forwarding address!",
+              "en": "Those are just normal wear and tear. I have our move-in photos too.",
+              "spokenText": "Those are just normal wear and tear. I have our move-in photos too.",
               "highlights": [
-                "normal wear and tear",
-                "forwarding address"
+                "normal wear and tear"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Those were normal wear and tear - here's my forwarding address!",
-                "ja": "その跡は通常の消耗の範囲かと思います。こちらが転送先の新住所です！",
-                "ne": "ती त बस्दा आफैँ हुने सामान्य दाग मात्रै हुन्। अनि मेरो नयाँ ठेगाना चाहिँ यही हो!",
-                "zh": "那些属于正常使用损耗，这是我的转寄地址！",
-                "ko": "그건 일반적인 생활 흔적이에요. 여기 제 새 주소예요!"
+                "en": "Those are just normal wear and tear. I have our move-in photos too.",
+                "ja": "それは普通の生活でつく程度の汚れですね。入居時の写真もありますよ。",
+                "ne": "ती त सामान्य बस्दाखेरि लाग्ने खालकै दाग हुन्। मसँग त सरेर आउँदाको फोटोहरू पनि छ नि।",
+                "zh": "那都是正常居住损耗。我这儿还有刚搬进来时拍的照片呢。",
+                "ko": "그건 그냥 일반적인 생활 흠집이에요. 입주할 때 찍어둔 사진도 있어요."
               }
             },
             {
               "id": "l59-c2-t4",
               "who": "Manager",
-              "avatar": "ben",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Totally fair! Your full deposit check goes out within two weeks.",
-              "spokenText": "Totally fair! Your full deposit check goes out within two weeks.",
-              "highlights": [],
+              "en": "No need, totally fair. Full deposit goes out within two weeks. Where should we send it?",
+              "spokenText": "No need, totally fair. Full deposit goes out within two weeks. Where should we send it?",
+              "highlights": [
+                "deposit"
+              ],
+              "avatar": "ben",
               "meaning": {
-                "en": "Totally fair! Your full deposit check goes out within two weeks.",
-                "ja": "たしかにそうですね！敷金は全額、2週間以内に小切手で発送しますね。",
-                "ne": "एकदम ठिक भन्नुभयो! दुई हप्ताभित्र हजुरको पूरा डिपोजिटको चेक निस्किन्छ।",
-                "zh": "有道理！您的全额押金支票会在2周内寄出。",
-                "ko": "맞는 말씀이에요! 보증금 전액은 수표로 2주 안에 발송해 드릴게요."
+                "en": "No need, totally fair. Full deposit goes out within two weeks. Where should we send it?",
+                "ja": "いや、大丈夫ですよ、十分きれいです。敷金は2週間以内に全額お返ししますね。どちらへお送りしましょう？",
+                "ne": "पर्दैन, ठिकै छ नि। पूरा धरौटी रकम दुई हप्ताभित्र पठाइदिन्छौँ। कता पठाउनुपर्ला?",
+                "zh": "不用看了，完全没问题。押金两周内全额退您，寄到哪儿？",
+                "ko": "아뇨, 괜찮습니다, 충분히 인정돼요. 보증금은 2주 안으로 전액 돌려드릴게요. 어디로 보내드리면 될까요?"
               }
+            },
+            {
+              "id": "l59-c2-t5",
+              "who": "Sabina",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Here's my forwarding address. Thanks so much!",
+              "spokenText": "Here's my forwarding address. Thanks so much!",
+              "highlights": [
+                "forwarding address"
+              ]
             }
           ]
         }
@@ -1255,16 +1267,16 @@
     },
     {
       "id": "l59-vp-3",
-      "en": "I got locked out without my keys in the hallway.",
-      "spokenText": "I got locked out without my keys in the hallway.",
+      "en": "I got locked out in the hallway without my keys.",
+      "spokenText": "I got locked out in the hallway without my keys.",
       "practiceKind": "vocab",
       "vocabWord": "locked out",
       "vocabWordSpoken": "locked out",
       "vocabShortGloss": {
-        "ja": "締め出された状態",
-        "ne": "चाबी भित्रै परेर थुनिनु",
-        "zh": "被反锁在门外",
-        "ko": "열쇠 두고 문 잠김"
+        "ja": "締め出された",
+        "ne": "बाहिरै थुनिएको",
+        "zh": "被锁门外",
+        "ko": "문이 잠겨 못 들어감"
       },
       "vocabMeaningEn": "stuck outside your apartment or car with the keys still inside",
       "vocabTopicSlug": "home-chores",
@@ -1272,10 +1284,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Emergency & Move-Out",
-        "ja": "緊急対応・退去ワード",
-        "ne": "इमर्जेन्सी र कोठा छोड्दा",
-        "zh": "应急与退房词",
-        "ko": "긴급 · 퇴거 어휘"
+        "ja": "緊急＆退去単語",
+        "ne": "आपत र छोड्ने शब्द",
+        "zh": "应急与退租词",
+        "ko": "긴급·퇴거 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: locked out",
@@ -1286,10 +1298,10 @@
       },
       "meaning": {
         "en": "stuck outside your apartment or car with the keys still inside",
-        "ja": "鍵を部屋や車の中に置いたまま外に出てしまい、入れなくなった状態を表します。",
-        "ne": "चाबी अपार्टमेन्ट वा गाडीभित्रै छुटेर आफू बाहिरै अड्किनु।",
-        "zh": "钥匙落在了屋里或车里，人被锁在门外进不去",
-        "ko": "집이나 차 안에 열쇠를 두고 나와 못 들어가게 된 상태"
+        "ja": "鍵を部屋や車の中に置いたままドアが閉まって入れなくなった状態",
+        "ne": "साँचो भित्रै छुटेर कोठा वा गाडीबाहिरै अड्किएको अवस्था",
+        "zh": "钥匙落在屋里或车里，人被关在门外进不去",
+        "ko": "열쇠를 안에 두고 나와 문이 잠겨 버려 들어가지 못하는 상태"
       },
       "scene": "home-repair",
       "seed": 61,
@@ -1774,30 +1786,30 @@
     },
     {
       "id": "l59-r-5",
-      "en": "I put a bucket under it - our plumber is 20 minutes out?",
-      "spokenText": "I put a bucket under it, our plumber is twenty minutes out?",
+      "en": "I put a bucket under it. How soon can a plumber get here?",
+      "spokenText": "I put a bucket under it. How soon can a plumber get here?",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Leaks, Gas & Lockouts",
-        "ja": "水漏れ・ガス・締め出し",
-        "ne": "लिक, ग्यास र ढोका लक हुँदा",
-        "zh": "漏水、燃气与反锁",
-        "ko": "누수 · 가스 · 문 잠김"
+        "ja": "緊急水漏れと締め出し",
+        "ne": "चुहावट र लकआउट",
+        "zh": "紧急漏水与锁门外",
+        "ko": "긴급 누수·문 잠김"
       },
       "contextCue": {
         "en": "When someone says \"Turn the silver shut-off valve under the sink clockwise all the way.\" (Righty-tighty (clockwise) closes shut-off valves under sinks and behind toilets.)",
-        "ja": "「Turn the silver shut-off valve under the sink clockwise all the way.」と言われたときの返事（シンク下やトイレの後ろにある止水栓は時計回りで閉まります。英語圏では「右回しで締まる」を意味する \"righty-tighty\" という覚え方が定番です。）",
-        "ne": "\"Turn the silver shut-off valve under the sink clockwise all the way.\" भन्दा फर्काउने जवाफ (अमेरिकामा भल्भ वा बिर्को कस्ने दिशा सम्झिन 'righty-tighty' भनिन्छ, जसको मतलब घडीको सुई घुम्ने दिशा (clockwise) हो। सिङ्कमुनि र ट्वाइलेटपछाडिका 'shut-off valve' दायाँतिर घुमाएर बन्द गर्नुस्।)",
-        "zh": "当对方说“Turn the silver shut-off valve under the sink clockwise all the way.”时的回应（英语里有个实用口诀叫“righty-tighty”（往右拧紧），水槽下方和马桶后面的止水阀一般都是“clockwise”（顺时针）关水。）",
-        "ko": "\"Turn the silver shut-off valve under the sink clockwise all the way.\"라고 말을 걸어왔을 때의 대답 (싱크대 아래나 변기 뒤 잠금 밸브는 영어권에서 “Righty-tighty”라고 외우듯 시계 방향(“clockwise”)으로 끝까지 돌려야 물이 멈춰요.)"
+        "ja": "「Turn the silver shut-off valve under the sink clockwise all the way.」と言われたときの返事（シンク下やトイレ裏の止水栓は、時計回り（clockwise）に回すと閉まります。）",
+        "ne": "\"Turn the silver shut-off valve under the sink clockwise all the way.\" भन्दा फर्काउने जवाफ (बेसिन वा ट्वाइलेटपछाडिको सट-अफ भल्भ घडीको सुई घुम्ने दिशामा घुमाउँदा बन्द हुन्छ।)",
+        "zh": "当对方说“Turn the silver shut-off valve under the sink clockwise all the way.”时的回应（水槽下方和马桶后面的止水阀都是顺时针（clockwise）拧紧关水。）",
+        "ko": "\"Turn the silver shut-off valve under the sink clockwise all the way.\"라고 말을 걸어왔을 때의 대답 (싱크대 밑이나 변기 뒤 지수 밸브는 시계 방향(clockwise)으로 돌려야 물이 잠겨요.)"
       },
       "meaning": {
-        "en": "Turning the shut-off valve clockwise during the call",
-        "ja": "下にバケツを置きました。水道業者さんは20分ほどで到着しますか？",
-        "ne": "मैले तल बाल्टिन थापेको छु, अनि प्लम्बर २० मिनेटमा आइपुग्नुहुन्छ हैन?",
-        "zh": "我拿桶在下面接着了，水管工大概20分钟到对吧？",
-        "ko": "아래에 양동이 받쳐 뒀어요. 배관 기사님은 20분쯤 뒤에 오시는 거죠?"
+        "en": "I put a bucket under it. How soon can a plumber get here?",
+        "ja": "下にバケツを置いてあります。水道屋さんはどのくらいで来られますか？",
+        "ne": "मैले त्यसको मुनि बाल्टिन राखेको छु। प्लम्बर कति छिटो आउन सक्नुहुन्छ होला?",
+        "zh": "我在下面放了个水桶接水。水暖工最快什么时候能到？",
+        "ko": "밑에 양동이 받쳐놨어요. 배관공은 얼마나 빨리 올 수 있을까요?"
       },
       "scene": "home-repair",
       "seed": 75,
@@ -2065,8 +2077,8 @@
     },
     {
       "id": "l59-p-6",
-      "en": "Got it - I'll email over our written notice today.",
-      "spokenText": "Got it, I'll email over our written notice today.",
+      "en": "Hi, I just emailed our written notice for August 31st. Did you get it?",
+      "spokenText": "Hi, I just emailed our written notice for August 31st. Did you get it?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Thanks for the written notice! Just make sure to do a deep clean before key drop.",
@@ -2075,24 +2087,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Move-Out & Deposit",
-        "ja": "退去通知と敷金返還",
-        "ne": "कोठा छोड्ने र डिपोजिट",
-        "zh": "退租与拿回押金",
-        "ko": "퇴거 통보 · 보증금"
+        "ja": "退去手続きと敷金返還",
+        "ne": "कोठा छोड्ने र धरौटी",
+        "zh": "退租终检与退押金",
+        "ko": "퇴거 점검·보증금 반환"
       },
       "contextCue": {
         "en": "Sending formal written move-out notice on time - Stating 'written notice' plus your exact move-out date prevents automatic renewal or steep month-to-month fees.",
-        "ja": "期限内に書面で退去通知を送る（管理人への口頭連絡だけでは正式な通知とみなされないのが一般的です。メールやポータルで \"written notice\" と明記し、正確な退去日をセットで残しておきましょう。）",
-        "ne": "समयमै कोठा छोड्ने लिखित नोटिस पठाउँदा (इमेलमा 'अर्को महिनातिर सर्छौँ' जस्तो हल्का कुरा नलेख्नुस्। बरु सिधा 'written notice' र कोठा छोड्ने ठ्याक्कै अन्तिम मिति लेख्नुस्, जसले गर्दा म्यादको रेकर्ड पक्का बस्छ।)",
-        "zh": "按期提交正式书面退租通知（邮件里别含糊说“差不多月底搬”，明确写上“written notice”和精确到日的搬出日期，才算有效留痕，能彻底避免被自动续租或加收高额月租。）",
-        "ko": "기한 안에 서면 퇴거 통보하기 (한국처럼 전화나 구두로만 '나갈게요' 해서는 효력이 없는 경우가 많아요. 이메일에 \"written notice\"라는 표현과 정확한 퇴거 날짜를 함께 적어 두어야 기록이 확실히 남아요.)"
+        "ja": "期限に合わせて書面（メール）で退去日を通知する（口頭の相談では無効になりやすいため、「書面での通知」と最終日を明記して自動更新を防ぎましょう。）",
+        "ne": "समयमै लिखित रूपमा घर छोड्ने सूचना पठाउँदा (मौखिक कुराले काम नगर्ने हुँदा 'written notice' र छोड्ने पक्का मिति लेखेर पठाउनुपर्छ।)",
+        "zh": "按期发送写明退租日期的书面通知（一定要写明“written notice”和具体退房日期，才能避免租约自动续期或按高价月租扣费。）",
+        "ko": "기한에 맞춰 공식 서면 퇴거 통보 보내기 (말로만 하는 것은 효력이 없는 경우가 많아 '서면 통보'와 정확한 퇴거일을 이메일로 남기는 게 필수예요.)"
       },
       "meaning": {
-        "en": "Sending formal written move-out notice on time",
-        "ja": "わかりました。本日中に書面での退去通知をメールでお送りします。",
-        "ne": "हजुर, बुझेँ। म आजै हाम्रो लिखित नोटिस इमेल गरिदिन्छु।",
-        "zh": "明白了，我今天就把书面退租通知发邮件过去。",
-        "ko": "알겠어요. 오늘 안으로 서면 퇴거 통보 이메일로 보내 드릴게요."
+        "en": "Hi, I just emailed our written notice for August 31st. Did you get it?",
+        "ja": "こんにちは、8月31日付の退去通知を先ほどメールで送りました。届いていますか？",
+        "ne": "नमस्ते, मैले भर्खरै अगस्ट ३१ को लिखित सूचना इमेल गरेको छु। पाउनुभयो?",
+        "zh": "您好，我刚把8月31日退租的书面通知发您邮箱了，收到了吗？",
+        "ko": "안녕하세요, 방금 8월 31일 자 퇴실 통지서 이메일로 보냈는데 잘 받으셨나요?"
       },
       "scene": "home-repair",
       "seed": 84,

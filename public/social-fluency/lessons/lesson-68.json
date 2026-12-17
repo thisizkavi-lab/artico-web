@@ -1076,40 +1076,40 @@
               "replies": [
                 {
                   "id": "l68-r-11",
-                  "en": "Could we do the generic if that's cheaper?",
-                  "spokenText": "Could we do the generic if that's cheaper?",
+                  "en": "Could we do the generic instead?",
+                  "spokenText": "Could we do the generic instead?",
                   "tag": {
                     "en": "Switch generic",
-                    "ja": "ジェネリックに変更",
+                    "ja": "変更希望",
                     "ne": "जेनेरिक लिने",
-                    "zh": "换成仿制药",
-                    "ko": "복제약으로 변경"
+                    "zh": "换通用名药",
+                    "ko": "제네릭 선택"
                   },
                   "meaning": {
-                    "en": "Checking copay & switching to a lower-cost generic",
-                    "ja": "安くなるなら、ジェネリックにしていただけますか？",
-                    "ne": "सस्तो पर्छ भने जेनेरिक नै लिन मिल्छ होला?",
-                    "zh": "如果便宜的话，能直接换成仿制药吗？",
-                    "ko": "더 저렴하다면 복제약으로 바꿀 수 있을까요?"
+                    "en": "Could we do the generic instead?",
+                    "ja": "代わりにジェネリック薬にできますか？",
+                    "ne": "त्यसको सट्टा जेनेरिक औषधि लिन मिल्छ होला?",
+                    "zh": "能换成仿制药吗？",
+                    "ko": "대신 제네릭(복제약)으로 받을 수 있을까요?"
                   }
                 },
                 {
                   "id": "l68-r-12",
-                  "en": "Is there a generic version covered right away?",
-                  "spokenText": "Is there a generic version covered right away?",
+                  "en": "Can we switch to the generic right away?",
+                  "spokenText": "Can we switch to the generic right away?",
                   "tag": {
                     "en": "Avoid delay",
-                    "ja": "すぐ保険が効く薬",
-                    "ne": "ढिलाइ नहोस्",
-                    "zh": "避开审批等待",
-                    "ko": "바로 적용되는 약"
+                    "ja": "すぐ受け取る",
+                    "ne": "तुरुन्तै कभर",
+                    "zh": "免审批直赔",
+                    "ko": "즉시 보험 적용"
                   },
                   "meaning": {
-                    "en": "Checking copay & switching to a lower-cost generic",
-                    "ja": "すぐに保険が適用されるジェネリックはありますか？",
-                    "ne": "इन्सुरेन्सले तुरुन्तै कभर गर्ने जेनेरिक औषधि छ कि?",
-                    "zh": "有没有医保现在就能直接报销的仿制药版本？",
-                    "ko": "보험이 바로 적용되는 복제약이 있을까요?"
+                    "en": "Can we switch to the generic right away?",
+                    "ja": "今すぐジェネリック薬に切り替えられますか？",
+                    "ne": "अहिले नै तुरुन्तै जेनेरिकमा बदल्न मिल्छ?",
+                    "zh": "现在就能直接换成仿制药吗？",
+                    "ko": "지금 바로 제네릭으로 바꿀 수 있나요?"
                   }
                 }
               ],
@@ -1186,14 +1186,14 @@
                 },
                 {
                   "id": "l68-r-14",
-                  "en": "You have two refills left before you'll need a doctor renewal.",
-                  "spokenText": "You have two refills left before you'll need a doctor renewal.",
+                  "en": "You have two refills left before your doctor needs to renew it.",
+                  "spokenText": "You have two refills left before your doctor needs to renew it.",
                   "meaning": {
-                    "en": "Checking food timing, missed doses & remaining refills",
-                    "ja": "リフィルはあと2回残っていますよ。それを使い切ったら、医師に処方箋を更新してもらう必要があります。",
-                    "ne": "हजुरको अझै दुईचोटि रिफिल बाँकी छ, त्यसपछि चाहिँ डाक्टरबाट फेरि रिन्यु गराउनुपर्छ।",
-                    "zh": "您还剩2次续药额度，用完以后就需要再找医生重新开方了。",
-                    "ko": "병원에서 새로 처방받기 전까지 리필이 두 번 남아 있어요."
+                    "en": "You have two refills left before your doctor needs to renew it.",
+                    "ja": "お医者さんに処方箋を更新してもらうまで、あと2回分リフィル（追加処方）が残っていますよ。",
+                    "ne": "डाक्टरले रिन्यु गर्नुपूर्व तपाईंको अझै दुई पटक रिफिल बाँकी छ है।",
+                    "zh": "在需要找医生续开处方之前，您还能再配两次药。",
+                    "ko": "의사 선생님께 처방전을 다시 받기 전까지 두 번 더 리필하실 수 있어요."
                   }
                 }
               ],
@@ -2416,8 +2416,8 @@
       "spokenText": "With your plan, the brand name copay is forty-eight dollars, or ten dollars for the generic.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Could we do the generic if that's cheaper?",
-        "spokenText": "Could we do the generic if that's cheaper?"
+        "en": "Could we do the generic instead?",
+        "spokenText": "Could we do the generic instead?"
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2447,30 +2447,30 @@
     },
     {
       "id": "l68-r-11",
-      "en": "Could we do the generic if that's cheaper?",
-      "spokenText": "Could we do the generic if that's cheaper?",
+      "en": "Could we do the generic instead?",
+      "spokenText": "Could we do the generic instead?",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Prescription Pickup",
-        "ja": "処方箋の受け取り",
-        "ne": "प्रेस्क्रिप्सन लिने",
-        "zh": "领取处方药",
-        "ko": "처방약 찾기"
+        "ja": "処方薬の受け取り",
+        "ne": "प्रेस्क्रिप्सन बुझ्ने",
+        "zh": "提取处方药",
+        "ko": "처방약 수령"
       },
       "contextCue": {
         "en": "When someone says \"With your plan, the brand-name copay is $48, or $10 for the generic.\" (Generics have the exact same active ingredient as brand-name drugs and skip pricey copays or insurance delays.)",
-        "ja": "「With your plan, the brand-name copay is $48, or $10 for the generic.」と言われたときの返事（ジェネリックは先発薬と有効成分が同じなので、こだわりがなければ切り替えるだけで自己負担額を大きく下げられます。保険会社の事前承認待ちで受け取りが遅れるのも避けやすいですよ。）",
-        "ne": "\"With your plan, the brand-name copay is $48, or $10 for the generic.\" भन्दा फर्काउने जवाफ (जेनेरिक औषधि सस्तो भए पनि कमसल हुँदैन, यसमा ब्रान्डेडकै जस्तो मुख्य औषधिको तत्त्व हुन्छ। साथै यसले महँगो कोपे र इन्सुरेन्स स्वीकृतिको ढिलाइ दुवैबाट जोगाउँछ।)",
-        "zh": "当对方说“With your plan, the brand-name copay is $48, or $10 for the generic.”时的回应（别被“仿制药”这个译名吓到，它的有效成分和原研品牌药完全一致，只是生产厂家不同。主动要求换仿制药，通常能省下一大截自付额，也能避开医保审批拖延。）",
-        "ko": "\"With your plan, the brand-name copay is $48, or $10 for the generic.\"라고 말을 걸어왔을 때의 대답 (복제약(generic)은 오리지널 약과 유효 성분이 똑같으면서도 본인부담금이 훨씬 낮고, 보험 승인 대기 없이 바로 받을 수 있는 경우가 많아요.)"
+        "ja": "「With your plan, the brand-name copay is $48, or $10 for the generic.」と言われたときの返事（ジェネリックは先発薬と同じ有効成分で、高額な自己負担や保険の承認待ちを回避できることが多いです。）",
+        "ne": "\"With your plan, the brand-name copay is $48, or $10 for the generic.\" भन्दा फर्काउने जवाफ (जेनेरिकमा ब्रान्डेडकै जस्तो मुख्य तत्व हुने भएकाले महँगो शुल्क र बीमा ढिलाइबाट जोगिन्छ।)",
+        "zh": "当对方说“With your plan, the brand-name copay is $48, or $10 for the generic.”时的回应（通用名仿制药有效成分与原研药一致，能立省高额自付并免去繁琐医保审批等待。）",
+        "ko": "\"With your plan, the brand-name copay is $48, or $10 for the generic.\"라고 말을 걸어왔을 때의 대답 (제네릭은 오리지널 약과 주성분이 같으면서 비싼 본인 부담금이나 보험 승인 대기를 피할 수 있어요.)"
       },
       "meaning": {
-        "en": "Checking copay & switching to a lower-cost generic",
-        "ja": "安くなるなら、ジェネリックにしていただけますか？",
-        "ne": "सस्तो पर्छ भने जेनेरिक नै लिन मिल्छ होला?",
-        "zh": "如果便宜的话，能直接换成仿制药吗？",
-        "ko": "더 저렴하다면 복제약으로 바꿀 수 있을까요?"
+        "en": "Could we do the generic instead?",
+        "ja": "代わりにジェネリック薬にできますか？",
+        "ne": "त्यसको सट्टा जेनेरिक औषधि लिन मिल्छ होला?",
+        "zh": "能换成仿制药吗？",
+        "ko": "대신 제네릭(복제약)으로 받을 수 있을까요?"
       },
       "scene": "pharmacy-wellness",
       "seed": 99,
@@ -2478,30 +2478,30 @@
     },
     {
       "id": "l68-r-12",
-      "en": "Is there a generic version covered right away?",
-      "spokenText": "Is there a generic version covered right away?",
+      "en": "Can we switch to the generic right away?",
+      "spokenText": "Can we switch to the generic right away?",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Prescription Pickup",
-        "ja": "処方箋の受け取り",
-        "ne": "प्रेस्क्रिप्सन लिने",
-        "zh": "领取处方药",
-        "ko": "처방약 찾기"
+        "ja": "処方薬の受け取り",
+        "ne": "प्रेस्क्रिप्सन बुझ्ने",
+        "zh": "提取处方药",
+        "ko": "처방약 수령"
       },
       "contextCue": {
         "en": "When someone says \"With your plan, the brand-name copay is $48, or $10 for the generic.\" (Generics have the exact same active ingredient as brand-name drugs and skip pricey copays or insurance delays.)",
-        "ja": "「With your plan, the brand-name copay is $48, or $10 for the generic.」と言われたときの返事（ジェネリックは先発薬と有効成分が同じなので、こだわりがなければ切り替えるだけで自己負担額を大きく下げられます。保険会社の事前承認待ちで受け取りが遅れるのも避けやすいですよ。）",
-        "ne": "\"With your plan, the brand-name copay is $48, or $10 for the generic.\" भन्दा फर्काउने जवाफ (जेनेरिक औषधि सस्तो भए पनि कमसल हुँदैन, यसमा ब्रान्डेडकै जस्तो मुख्य औषधिको तत्त्व हुन्छ। साथै यसले महँगो कोपे र इन्सुरेन्स स्वीकृतिको ढिलाइ दुवैबाट जोगाउँछ।)",
-        "zh": "当对方说“With your plan, the brand-name copay is $48, or $10 for the generic.”时的回应（别被“仿制药”这个译名吓到，它的有效成分和原研品牌药完全一致，只是生产厂家不同。主动要求换仿制药，通常能省下一大截自付额，也能避开医保审批拖延。）",
-        "ko": "\"With your plan, the brand-name copay is $48, or $10 for the generic.\"라고 말을 걸어왔을 때의 대답 (복제약(generic)은 오리지널 약과 유효 성분이 똑같으면서도 본인부담금이 훨씬 낮고, 보험 승인 대기 없이 바로 받을 수 있는 경우가 많아요.)"
+        "ja": "「With your plan, the brand-name copay is $48, or $10 for the generic.」と言われたときの返事（ジェネリックは先発薬と同じ有効成分で、高額な自己負担や保険の承認待ちを回避できることが多いです。）",
+        "ne": "\"With your plan, the brand-name copay is $48, or $10 for the generic.\" भन्दा फर्काउने जवाफ (जेनेरिकमा ब्रान्डेडकै जस्तो मुख्य तत्व हुने भएकाले महँगो शुल्क र बीमा ढिलाइबाट जोगिन्छ।)",
+        "zh": "当对方说“With your plan, the brand-name copay is $48, or $10 for the generic.”时的回应（通用名仿制药有效成分与原研药一致，能立省高额自付并免去繁琐医保审批等待。）",
+        "ko": "\"With your plan, the brand-name copay is $48, or $10 for the generic.\"라고 말을 걸어왔을 때의 대답 (제네릭은 오리지널 약과 주성분이 같으면서 비싼 본인 부담금이나 보험 승인 대기를 피할 수 있어요.)"
       },
       "meaning": {
-        "en": "Checking copay & switching to a lower-cost generic",
-        "ja": "すぐに保険が適用されるジェネリックはありますか？",
-        "ne": "इन्सुरेन्सले तुरुन्तै कभर गर्ने जेनेरिक औषधि छ कि?",
-        "zh": "有没有医保现在就能直接报销的仿制药版本？",
-        "ko": "보험이 바로 적용되는 복제약이 있을까요?"
+        "en": "Can we switch to the generic right away?",
+        "ja": "今すぐジェネリック薬に切り替えられますか？",
+        "ne": "अहिले नै तुरुन्तै जेनेरिकमा बदल्न मिल्छ?",
+        "zh": "现在就能直接换成仿制药吗？",
+        "ko": "지금 바로 제네릭으로 바꿀 수 있나요?"
       },
       "scene": "pharmacy-wellness",
       "seed": 100,
@@ -2672,30 +2672,30 @@
     },
     {
       "id": "l68-r-14",
-      "en": "You have two refills left before you'll need a doctor renewal.",
-      "spokenText": "You have two refills left before you'll need a doctor renewal.",
+      "en": "You have two refills left before your doctor needs to renew it.",
+      "spokenText": "You have two refills left before your doctor needs to renew it.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Prescription Pickup",
-        "ja": "処方箋の受け取り",
-        "ne": "प्रेस्क्रिप्सन लिने",
-        "zh": "领取处方药",
-        "ko": "처방약 찾기"
+        "ja": "処方薬の受け取り",
+        "ne": "प्रेस्क्रिप्सन बुझ्ने",
+        "zh": "提取处方药",
+        "ko": "처방약 수령"
       },
       "contextCue": {
         "en": "When someone says \"Should I take this with food, and what should I do if I miss a dose?\" (Asking the pharmacist these two questions upfront prevents stomach upset and surprises when your bottle runs low.)",
-        "ja": "「Should I take this with food, and what should I do if I miss a dose?」と言われたときの返事（受け取るタイミングで食事と一緒に飲むべきかとリフィル残数を聞いておくと、胃が荒れるのを防げるうえ、薬が切れる前に再受診が必要かどうかも把握できます。）",
-        "ne": "\"Should I take this with food, and what should I do if I miss a dose?\" भन्दा फर्काउने जवाफ (औषधि लिँदै गर्दा यी दुई कुरा पहिल्यै सोधिराख्नुस्, नत्र खाली पेटमा खाएर पेट गडबडिन सक्छ वा औषधि सकिने बेला अचानक डाक्टर खोज्नुपर्ने झन्झट पर्छ।)",
-        "zh": "当对方说“Should I take this with food, and what should I do if I miss a dose?”时的回应（取药时顺嘴把这两句问完，能避免空腹吃药伤胃，也能提前心里有数，不至于药吃光了才发现还得重新约医生。）",
-        "ko": "\"Should I take this with food, and what should I do if I miss a dose?\"라고 말을 걸어왔을 때의 대답 (식사와 함께 먹어야 하는지, 병원 재방문 없이 더 탈 수 있는 리필(refill)이 몇 번 남았는지 미리 확인해 두세요. 속 쓰림이나 약이 갑자기 똑 떨어지는 일을 막을 수 있어요.)"
+        "ja": "「Should I take this with food, and what should I do if I miss a dose?」と言われたときの返事（受け取り時に飲み方とリフィル残数を聞いておけば、胃のムカムカや薬切れの慌てを防げます。）",
+        "ne": "\"Should I take this with food, and what should I do if I miss a dose?\" भन्दा फर्काउने जवाफ (सुरुमै खाने तरिका र बाँकी रिफिल सोधिराख्दा पेट दुख्ने वा औषधि एक्कासि सकिने समस्या आउँदैन।)",
+        "zh": "当对方说“Should I take this with food, and what should I do if I miss a dose?”时的回应（取药时顺嘴问清随餐要求和剩余续配次数，既护胃又不会突然断药。）",
+        "ko": "\"Should I take this with food, and what should I do if I miss a dose?\"라고 말을 걸어왔을 때의 대답 (약을 받을 때 복용법과 남은 리필 횟수를 미리 확인하면 속 쓰림이나 약 떨어질 걱정을 덜 수 있어요.)"
       },
       "meaning": {
-        "en": "Checking food timing, missed doses & remaining refills",
-        "ja": "リフィルはあと2回残っていますよ。それを使い切ったら、医師に処方箋を更新してもらう必要があります。",
-        "ne": "हजुरको अझै दुईचोटि रिफिल बाँकी छ, त्यसपछि चाहिँ डाक्टरबाट फेरि रिन्यु गराउनुपर्छ।",
-        "zh": "您还剩2次续药额度，用完以后就需要再找医生重新开方了。",
-        "ko": "병원에서 새로 처방받기 전까지 리필이 두 번 남아 있어요."
+        "en": "You have two refills left before your doctor needs to renew it.",
+        "ja": "お医者さんに処方箋を更新してもらうまで、あと2回分リフィル（追加処方）が残っていますよ。",
+        "ne": "डाक्टरले रिन्यु गर्नुपूर्व तपाईंको अझै दुई पटक रिफिल बाँकी छ है।",
+        "zh": "在需要找医生续开处方之前，您还能再配两次药。",
+        "ko": "의사 선생님께 처방전을 다시 받기 전까지 두 번 더 리필하실 수 있어요."
       },
       "scene": "pharmacy-wellness",
       "seed": 106,

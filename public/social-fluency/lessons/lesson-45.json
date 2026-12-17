@@ -221,8 +221,8 @@
                     "zh": "可能引发过敏反应的食材，比如花生、乳制品、贝类海鲜或麸质",
                     "ko": "땅콩, 유제품, 갑각류, 글루텐처럼 알레르기 반응을 일으킬 수 있는 식재료예요."
                   },
-                  "example": "Let your server know about any food allergens upfront.",
-                  "exampleSpokenText": "Let your server know about any food allergens upfront.",
+                  "example": "They list all the major food allergens right on the menu.",
+                  "exampleSpokenText": "They list all the major food allergens right on the menu.",
                   "exampleUnderline": "allergens"
                 }
               ]
@@ -734,14 +734,14 @@
               "replies": [
                 {
                   "id": "l45-r-6",
-                  "en": "For my entree, I'll do the grilled salmon.",
-                  "spokenText": "For my entree, I'll do the grilled salmon.",
+                  "en": "I'll do the grilled salmon, please.",
+                  "spokenText": "I'll do the grilled salmon, please.",
                   "meaning": {
-                    "en": "Ordering your entree",
-                    "ja": "メインはグリルドサーモンにします。",
-                    "ne": "मुख्य खानामा चाहिँ म ग्रिल्ड स्याल्मन लिन्छु।",
-                    "zh": "主菜我要一份烤三文鱼。",
-                    "ko": "메인은 구운 연어로 할게요."
+                    "en": "I'll do the grilled salmon, please.",
+                    "ja": "サーモンのグリルをお願いします。",
+                    "ne": "म ग्रिल्ड साल्मन लिन्छु होला।",
+                    "zh": "我要烤三文鱼，谢谢。",
+                    "ko": "저는 그릴드 연어로 할게요."
                   }
                 },
                 {
@@ -832,40 +832,39 @@
             {
               "id": "l45-c1-t3",
               "who": "Server",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Great app choice! And what can I get for your entree?",
-              "spokenText": "Great app choice! And what can I get for your entree?",
+              "en": "Great choice! And what can I get you for your entree?",
+              "spokenText": "Great choice! And what can I get you for your entree?",
               "highlights": [
-                "app",
                 "entree"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Great app choice! And what can I get for your entree?",
-                "ja": "前菜、いいチョイスですね！ メイン料理は何になさいますか？",
-                "ne": "एकदम राम्रो स्टार्टर छान्नुभयो! अनि मुख्य खानामा चाहिँ हजुर के लिनुहुन्छ?",
-                "zh": "这开胃菜点得真不错！那您的主菜想吃点什么？",
-                "ko": "애피타이저 잘 고르셨어요! 메인 요리는 어떤 걸로 하시겠어요?"
+                "en": "Great choice! And what can I get you for your entree?",
+                "ja": "いいですね！それでメインのお料理は何になさいますか？",
+                "ne": "राम्रो छनोट! अनि मेन कोर्समा के लिनुहुन्छ नि?",
+                "zh": "很棒的选择！那主菜您想点什么？",
+                "ko": "좋은 선택이에요! 그리고 메인 요리는 뭘로 드릴까요?"
               }
             },
             {
               "id": "l45-c1-t4",
               "who": "Raju",
-              "avatar": "leo",
               "side": "right",
               "speakerIndex": 1,
-              "en": "For my entree, I'll do the grilled salmon, please!",
-              "spokenText": "For my entree, I'll do the grilled salmon, please!",
+              "en": "I'll do the grilled salmon, please.",
+              "spokenText": "I'll do the grilled salmon, please.",
               "highlights": [
-                "For my entree, I'll do the grilled salmon"
+                "I'll do the grilled salmon"
               ],
+              "avatar": "leo",
               "meaning": {
-                "en": "For my entree, I'll do the grilled salmon, please!",
-                "ja": "メインはグリルドサーモンにします！",
-                "ne": "मुख्य खानामा मलाई ग्रिल्ड स्याल्मन ल्याइदिनुस् न!",
-                "zh": "主菜我要一份烤三文鱼，谢谢！",
-                "ko": "메인은 구운 연어로 할게요!"
+                "en": "I'll do the grilled salmon, please.",
+                "ja": "サーモンのグリルをお願いします。",
+                "ne": "म ग्रिल्ड साल्मन लिन्छु होला।",
+                "zh": "我要烤三文鱼，谢谢。",
+                "ko": "저는 그릴드 연어로 할게요."
               }
             }
           ]
@@ -969,14 +968,14 @@
                 },
                 {
                   "id": "l45-r-9",
-                  "en": "Could I get the fries extra crispy, or substitute roasted veggies?",
-                  "spokenText": "Could I get the fries extra crispy, or substitute roasted veggies?",
+                  "en": "I'll do the fries, extra crispy, please.",
+                  "spokenText": "I'll do the fries, extra crispy, please.",
                   "meaning": {
-                    "en": "Choosing or swapping a side",
-                    "ja": "ポテトをカリカリに揚げてもらうか、ロースト野菜に替えることはできますか？",
-                    "ne": "फ्राइज अलि बढी कुरमुरे बनाइदिनुहुन्छ, कि त्यसको सट्टा रोस्ट गरेको तरकारी लिन मिल्छ?",
-                    "zh": "薯条能炸得更脆一点吗，或者可以换成烤蔬菜吗？",
-                    "ko": "감자튀김을 더 바삭하게 튀겨 주실 수 있나요, 아니면 구운 채소로 바꿀 수도 있을까요?"
+                    "en": "I'll do the fries, extra crispy, please.",
+                    "ja": "フライドポテトを、カリカリ強めでお願いします。",
+                    "ne": "मलाई फ्राइज दिनुहोस् न, अलि धेरै क्रिस्पी बनाइदिनुहोला है।",
+                    "zh": "我要薯条，麻烦炸得脆一点。",
+                    "ko": "감자튀김으로 주시고, 바짝 튀겨 주세요."
                   }
                 }
               ],
@@ -1001,14 +1000,14 @@
               "prompts": [
                 {
                   "id": "l45-p-8",
-                  "en": "Any food allergies or allergens I should let the kitchen know about?",
-                  "spokenText": "Any food allergies or allergens I should let the kitchen know about?",
+                  "en": "Any food allergies I should let the kitchen know about?",
+                  "spokenText": "Any food allergies I should let the kitchen know about?",
                   "meaning": {
-                    "en": "Answering an allergy check",
-                    "ja": "食物アレルギーや避けたい食材など、キッチンに伝えておくことはありますか？",
-                    "ne": "किचनमा भनिदिनुपर्ने कुनै फुड एलर्जी छ हजुरलाई?",
-                    "zh": "您有什么食物过敏，需要我提前交代给后厨的吗？",
-                    "ko": "혹시 주방에 미리 알려야 할 음식 알레르기나 못 드시는 재료 있으세요?"
+                    "en": "Any food allergies I should let the kitchen know about?",
+                    "ja": "キッチンに伝えておくべき食物アレルギーなどはありますか？",
+                    "ne": "किचनमा खबर गर्नुपर्ने कुनै खानाको एलर्जी छ कि?",
+                    "zh": "有没有需要我告诉后厨的食物过敏？",
+                    "ko": "주방에 미리 말씀드려야 할 음식 알레르기 있으신가요?"
                   }
                 }
               ],
@@ -1085,14 +1084,14 @@
               "replies": [
                 {
                   "id": "l45-r-12",
-                  "en": "Zero peanuts or sesame, and I'll double-check with the chef on making it dairy-free.",
-                  "spokenText": "Zero peanuts or sesame, and I'll double check with the chef on making it dairy-free.",
+                  "en": "Let me double-check with the chef for you, just to be safe.",
+                  "spokenText": "Let me double-check with the chef for you, just to be safe.",
                   "meaning": {
-                    "en": "Checking a sauce for hidden allergens",
-                    "ja": "ピーナッツもごまも一切入っていません。乳製品抜きにできるかは、シェフにしっかり確認してきますね。",
-                    "ne": "त्यसमा बदाम र तिल अलिकति पनि छैन, अनि दुधजन्य चिज नहाली बनाउन मिल्छ कि मिल्दैन म सेफसँग एकचोटि सोधेर पक्का गर्छु।",
-                    "zh": "里面绝对不含花生和芝麻；能不能做成无乳制品的，我再去跟厨师确认一下。",
-                    "ko": "땅콩이랑 참깨는 전혀 안 들어가고요, 유제품을 뺄 수 있는지는 셰프에게 한 번 더 확인해 볼게요."
+                    "en": "Let me double-check with the chef for you, just to be safe.",
+                    "ja": "念のためシェフにも確認してまいりますね。",
+                    "ne": "सुरक्षाको लागि म सेफसँग एकचोटि दोहोर्‍याएर सोधिहाल्छु है।",
+                    "zh": "保险起见，我帮您跟主厨再确认一下。",
+                    "ko": "혹시 모르니 셰프님께 한 번 더 확인해 보고 올게요."
                   }
                 }
               ],
@@ -1180,77 +1179,87 @@
           "turns": [
             {
               "id": "l45-c2-t1",
-              "who": "Raju",
-              "avatar": "leo",
+              "who": "Server",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Quick check - does that sauce have any peanuts or sesame in it?",
-              "spokenText": "Quick check, does that sauce have any peanuts or sesame in it?",
+              "en": "That comes with fries or a side salad. Any food allergies I should know about?",
+              "spokenText": "That comes with fries or a side salad. Any food allergies I should know about?",
               "highlights": [
-                "Quick check - does that sauce have any peanuts or sesame in it?"
+                "fries or a side salad"
               ],
+              "avatar": "leo",
               "meaning": {
-                "en": "Quick check - does that sauce have any peanuts or sesame in it?",
-                "ja": "念のため確認なのですが、そのソースにピーナッツやごまは入っていますか？",
-                "ne": "एकछिन सोधिहालूँ न, त्यो ससमा बदाम वा तिल मिसिएको छ कि?",
-                "zh": "麻烦确认一下，那款酱汁里有花生或芝麻吗？",
-                "ko": "하나만 여쭤볼게요, 그 소스에 땅콩이나 참깨가 들어가나요?"
+                "en": "That comes with fries or a side salad. Any food allergies I should know about?",
+                "ja": "そちらにはフライドポテトかサイドサラダが付きます。食べ物のアレルギーなどはありますか？",
+                "ne": "त्यसमा फ्राइज वा साइड सलाद आउँछ। कुनै खानेकुराको एलर्जी छ भने भन्नुहोस् है?",
+                "zh": "那道菜配薯条或者配菜沙拉。有什么食物过敏需要我注意的吗？",
+                "ko": "거기엔 감자튀김이나 사이드 샐러드가 같이 나와요. 혹시 음식 알레르기 있으신가요?"
               }
             },
             {
               "id": "l45-c2-t2",
-              "who": "Server",
-              "avatar": "alex",
+              "who": "Raju",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Zero peanuts or sesame! And it's completely dairy-free too.",
-              "spokenText": "Zero peanuts or sesame! And it's completely dairy-free too.",
+              "en": "I have a peanut allergy. Does the sauce on the salmon have peanuts or sesame?",
+              "spokenText": "I have a peanut allergy. Does the sauce on the salmon have peanuts or sesame?",
               "highlights": [
-                "dairy-free"
+                "I have a peanut allergy",
+                "peanuts or sesame"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Zero peanuts or sesame! And it's completely dairy-free too.",
-                "ja": "ピーナッツもごまも一切入っていませんよ！ 乳製品もまったく使っていないのでご安心ください。",
-                "ne": "बदाम र तिल अलिकति पनि छैन! अनि त्यसमा दुधजन्य चिज पनि केही छैन।",
-                "zh": "完全不含花生和芝麻！而且一点乳制品也没有。",
-                "ko": "땅콩이랑 참깨는 전혀 안 들어가요! 유제품도 아예 안 써서 안심하셔도 돼요."
+                "en": "I have a peanut allergy. Does the sauce on the salmon have peanuts or sesame?",
+                "ja": "ピーナッツアレルギーがあるんです。サーモンのソースにピーナッツかごまは入っていますか？",
+                "ne": "मलाई बदामको एलर्जी छ। साल्मनको ससमा बदाम वा तिल हालेको छ कि?",
+                "zh": "我对花生过敏。三文鱼上的酱汁里有花生或芝麻吗？",
+                "ko": "제가 땅콩 알레르기가 있어요. 연어 소스에 땅콩이나 참깨 들어가나요?"
               }
             },
             {
               "id": "l45-c2-t3",
-              "who": "Raju",
-              "avatar": "leo",
+              "who": "Server",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Awesome, I'll do that! Could I swap the fries for sweet potato fries?",
-              "spokenText": "Awesome, I'll do that! Could I swap the fries for sweet potato fries?",
-              "highlights": [
-                "Could I swap the fries for sweet potato fries?"
-              ],
+              "en": "No peanuts or sesame at all, and I'll note your allergy. Fries or salad?",
+              "spokenText": "No peanuts or sesame at all, and I'll note your allergy. Fries or salad?",
+              "highlights": [],
+              "avatar": "leo",
               "meaning": {
-                "en": "Awesome, I'll do that! Could I swap the fries for sweet potato fries?",
-                "ja": "よかったです、それにします！ 付け合わせのポテトをスイートポテトフライに変更できますか？",
-                "ne": "ए, एकदम राम्रो, त्यसो भए त्यही लिन्छु! अनि सादा फ्राइजलाई सखरखण्डको फ्राइजसँग साट्न मिल्छ?",
-                "zh": "太好了，那就点这个！能把配菜的薯条换成红薯条吗？",
-                "ko": "다행이네요, 그걸로 할게요! 감자튀김을 고구마튀김으로 바꿀 수 있을까요?"
+                "en": "No peanuts or sesame at all, and I'll note your allergy. Fries or salad?",
+                "ja": "ピーナッツもごまも一切使っていませんよ。アレルギーのこともメモしておきますね。ポテトとサラダ、どちらにしますか？",
+                "ne": "बदाम र तिल पटक्कै छैन, अनि म तपाईंको एलर्जीको कुरा नोट गरिहाल्छु। फ्राइज कि सलाद लिनुहुन्छ?",
+                "zh": "完全没有花生和芝麻，我也会把您的过敏情况记下来。要薯条还是沙拉？",
+                "ko": "땅콩이랑 참깨는 전혀 안 들어가고, 알레르기 있으신 것도 메모해 둘게요. 감자튀김으로 하실래요, 샐러드로 하실래요?"
               }
             },
             {
               "id": "l45-c2-t4",
-              "who": "Server",
-              "avatar": "alex",
+              "who": "Raju",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Sure thing! I'll mark the allergy on your ticket right now.",
-              "spokenText": "Sure thing! I'll mark the allergy on your ticket right now.",
-              "highlights": [],
+              "en": "Awesome, thanks! Could I swap the fries for sweet potato fries?",
+              "spokenText": "Awesome, thanks! Could I swap the fries for sweet potato fries?",
+              "highlights": [
+                "Could I swap the fries for sweet potato fries?"
+              ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Sure thing! I'll mark the allergy on your ticket right now.",
-                "ja": "もちろんです！ 伝票にもアレルギーについてしっかり記載しておきますね。",
-                "ne": "भइहाल्छ नि! म अहिले नै हजुरको अर्डर स्लिपमा एलर्जीको नोट लेखिदिन्छु।",
-                "zh": "没问题！我这就帮您在点菜单上把过敏信息标出来。",
-                "ko": "물론이죠! 주문서에 알레르기 표시 바로 넣어 둘게요."
+                "en": "Awesome, thanks! Could I swap the fries for sweet potato fries?",
+                "ja": "よかった、ありがとうございます！フライドポテトをスイートポテトフライに変更できますか？",
+                "ne": "गजब, धन्यवाद! फ्राइजको सट्टा स्वीट पोट्याटो फ्राइज लिन मिल्ला?",
+                "zh": "太好了，谢谢！能把薯条换成红薯条吗？",
+                "ko": "아, 다행이네요, 감사합니다! 감자튀김 대신 고구마튀김으로 바꿀 수 있나요?"
               }
+            },
+            {
+              "id": "l45-c2-t5",
+              "who": "Server",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Sure thing! I'll get that right in for you.",
+              "spokenText": "Sure thing! I'll get that right in for you.",
+              "highlights": []
             }
           ]
         }
@@ -1428,16 +1437,16 @@
     },
     {
       "id": "l45-vp-5",
-      "en": "Let your server know about any food allergens upfront.",
-      "spokenText": "Let your server know about any food allergens upfront.",
+      "en": "They list all the major food allergens right on the menu.",
+      "spokenText": "They list all the major food allergens right on the menu.",
       "practiceKind": "vocab",
       "vocabWord": "allergen",
       "vocabWordSpoken": "allergen",
       "vocabShortGloss": {
         "ja": "アレルゲン",
-        "ne": "एलर्जी गराउने चिज",
+        "ne": "एलर्जी तत्व",
         "zh": "过敏原",
-        "ko": "알레르기 유발 재료"
+        "ko": "알레르기 유발 성분"
       },
       "vocabMeaningEn": "an ingredient such as peanuts, dairy, shellfish, or gluten that can trigger an allergy",
       "vocabTopicSlug": "cafe-dining",
@@ -1445,10 +1454,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Menu & Custom Words",
-        "ja": "メニュー・カスタム語彙",
-        "ne": "मेनु र अर्डर शब्द",
-        "zh": "菜单与点单用词",
-        "ko": "메뉴와 주문 어휘"
+        "ja": "メニュー・注文単語",
+        "ne": "मेनु र कस्टम शब्द",
+        "zh": "菜单与定制词",
+        "ko": "메뉴·주문 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: allergen",
@@ -1459,10 +1468,10 @@
       },
       "meaning": {
         "en": "an ingredient such as peanuts, dairy, shellfish, or gluten that can trigger an allergy",
-        "ja": "ピーナッツ・乳製品・甲殻類・グルテンなど、アレルギー反応を引き起こす食材",
-        "ne": "खानामा हुने बदाम, दुधजन्य चिज, सिफुड वा ग्लुटेनजस्ता चिज, जसले कसैलाई एलर्जी गराउन सक्छ।",
-        "zh": "可能引发过敏反应的食材，比如花生、乳制品、贝类海鲜或麸质",
-        "ko": "땅콩, 유제품, 갑각류, 글루텐처럼 알레르기 반응을 일으킬 수 있는 식재료예요."
+        "ja": "ピーナッツ・乳製品・甲殻類・小麦などアレルギー反応を引き起こす食材",
+        "ne": "बदाम, दूध, सिफुड वा गहुँजस्तो एलर्जी गराउन सक्ने सामग्री",
+        "zh": "花生、乳制品、贝类或麸质等容易引起过敏的食材",
+        "ko": "땅콩, 유제품, 갑각류, 글루텐처럼 알레르기를 일으킬 수 있는 재료"
       },
       "scene": "restaurant-table",
       "seed": 49,
@@ -2195,8 +2204,8 @@
       "spokenText": "And what can I get for your entree?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "For my entree, I'll do the grilled salmon.",
-        "spokenText": "For my entree, I'll do the grilled salmon."
+        "en": "I'll do the grilled salmon, please.",
+        "spokenText": "I'll do the grilled salmon, please."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -2226,30 +2235,30 @@
     },
     {
       "id": "l45-r-6",
-      "en": "For my entree, I'll do the grilled salmon.",
-      "spokenText": "For my entree, I'll do the grilled salmon.",
+      "en": "I'll do the grilled salmon, please.",
+      "spokenText": "I'll do the grilled salmon, please.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Apps & Entrees",
         "ja": "前菜とメインの注文",
-        "ne": "स्टार्टर र मेन कोर्स",
-        "zh": "前菜与主菜",
-        "ko": "전채와 메인 주문"
+        "ne": "स्टार्टर र मेन खाना",
+        "zh": "前菜与主菜点单",
+        "ko": "전채·메인 주문"
       },
       "contextCue": {
         "en": "When someone says \"And what can I get for your entree?\" (On restaurant menus, entree means the main dish rather than an appetizer.)",
-        "ja": "「And what can I get for your entree?」と言われたときの返事（日本のフレンチでは「アントレ」が前菜を指しますが、北米のレストランで \"entree\" といえばしっかりした量のメイン料理のことです。前菜のつもりで頼むと量に驚くので注意しましょう。）",
-        "ne": "\"And what can I get for your entree?\" भन्दा फर्काउने जवाफ (नाम सुन्दा स्टार्टरजस्तो लागे पनि अमेरिकी मेनुमा \"entree\" भन्नाले पेट भरिने मुख्य खाना हो। अनि \"I'll do the...\" भनेको \"म यो लिन्छु\" भन्ने बोलचालको तरिका हो।)",
-        "zh": "当对方说“And what can I get for your entree?”时的回应（在北美菜单上，“entree”指的是整份主菜，而不是法语原义里的前菜；点餐时用“I'll do the...”也比教科书里的“I want...”客气得多。）",
-        "ko": "\"And what can I get for your entree?\"라고 말을 걸어왔을 때의 대답 (프랑스어 어원 때문에 헷갈리기 쉽지만, 미국 메뉴판에서 entree는 전채가 아니라 메인 요리예요. 우리말의 '~로 할게요'처럼 \"I'll do...\"를 쓰면 한결 편하게 주문할 수 있어요.)"
+        "ja": "「And what can I get for your entree?」と言われたときの返事（レストランのメニューでは entree が「メイン料理」を指します。）",
+        "ne": "\"And what can I get for your entree?\" भन्दा फर्काउने जवाफ (सिट-डाउन रेस्टुरेन्टको मेनुमा entree को अर्थ मुख्य खाना हो, स्टार्टर होइन।)",
+        "zh": "当对方说“And what can I get for your entree?”时的回应（在正餐菜单上 entree 指的是主菜而不是开胃小菜。）",
+        "ko": "\"And what can I get for your entree?\"라고 말을 걸어왔을 때의 대답 (식당 메뉴판에서 entree는 전채가 아니라 '메인 요리'를 뜻해요.)"
       },
       "meaning": {
-        "en": "Ordering your entree",
-        "ja": "メインはグリルドサーモンにします。",
-        "ne": "मुख्य खानामा चाहिँ म ग्रिल्ड स्याल्मन लिन्छु।",
-        "zh": "主菜我要一份烤三文鱼。",
-        "ko": "메인은 구운 연어로 할게요."
+        "en": "I'll do the grilled salmon, please.",
+        "ja": "サーモンのグリルをお願いします。",
+        "ne": "म ग्रिल्ड साल्मन लिन्छु होला।",
+        "zh": "我要烤三文鱼，谢谢。",
+        "ko": "저는 그릴드 연어로 할게요."
       },
       "scene": "restaurant-table",
       "seed": 71,
@@ -2385,30 +2394,30 @@
     },
     {
       "id": "l45-r-9",
-      "en": "Could I get the fries extra crispy, or substitute roasted veggies?",
-      "spokenText": "Could I get the fries extra crispy, or substitute roasted veggies?",
+      "en": "I'll do the fries, extra crispy, please.",
+      "spokenText": "I'll do the fries, extra crispy, please.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Side Swaps & Allergies",
-        "ja": "サイド変更とアレルギー確認",
+        "ja": "付け合わせ＆アレルギー",
         "ne": "साइड साट्ने र एलर्जी",
-        "zh": "换配菜与问过敏",
-        "ko": "사이드 변경과 알레르기"
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
       },
       "contextCue": {
         "en": "When someone says \"That comes with one side - fries or a side salad?\" (\"Dressing on the side\" keeps greens from getting soggy; swapping sides may cost $1-$2 extra.)",
-        "ja": "「That comes with one side - fries or a side salad?」と言われたときの返事（\"Dressing on the side\" と頼めば、野菜がしんなりせず好みの量だけかけられます。海外ではこうした細かい注文も一般的ですが、サイドの変更は1〜2ドルほど追加料金がかかることもあります。）",
-        "ne": "\"That comes with one side - fries or a side salad?\" भन्दा फर्काउने जवाफ (\"Dressing on the side\" भन्दा सलादको सस छुट्टै आउँछ र सलाद गिलो हुँदैन। अनि पहिले तोकिएको साइड डिस साटेर अर्को लिँदा कहिलेकाहीँ १-२ डलर थप लाग्न सक्छ।)",
-        "zh": "当对方说“That comes with one side - fries or a side salad?”时的回应（西餐沙拉酱经常给得很足，说一句“Dressing on the side”就能把酱单独盛出来，菜叶不容易被泡软，咸淡也能自己掌握；另外把默认配菜换成红薯条等升级款，通常要多加1到2美元。）",
-        "ko": "\"That comes with one side - fries or a side salad?\"라고 말을 걸어왔을 때의 대답 (미국식 샐러드는 드레싱을 듬뿍 뿌려 나오는 경우가 많아서, \"Dressing on the side\"라고 하면 눅눅해지지 않고 간도 직접 맞출 수 있어요. 기본 사이드를 바꿀 때는 1, 2달러 정도 추가 요금이 붙기도 해요.)"
+        "ja": "「That comes with one side - fries or a side salad?」と言われたときの返事（ドレッシング別添えなら葉物がしんなりしません。変更に1〜2ドル追加される場合は事前に教えてくれます。）",
+        "ne": "\"That comes with one side - fries or a side salad?\" भन्दा फर्काउने जवाफ (ड्रेसिङ छुट्टै माग्दा सलाद गिलो हुँदैन; साइड साट्दा १-२ डलर थप लाग्ने भए पहिले नै बताइदिन्छन्।)",
+        "zh": "当对方说“That comes with one side - fries or a side salad?”时的回应（沙拉酱单独装能防止蔬菜泡软；如果换配菜需加 1 到 2 美元，服务员会提前说明。）",
+        "ko": "\"That comes with one side - fries or a side salad?\"라고 말을 걸어왔을 때의 대답 (드레싱을 따로 받으면 샐러드가 눅눅해지지 않아요. 사이드 변경에 1~2달러 추가될 수 있어요.)"
       },
       "meaning": {
-        "en": "Choosing or swapping a side",
-        "ja": "ポテトをカリカリに揚げてもらうか、ロースト野菜に替えることはできますか？",
-        "ne": "फ्राइज अलि बढी कुरमुरे बनाइदिनुहुन्छ, कि त्यसको सट्टा रोस्ट गरेको तरकारी लिन मिल्छ?",
-        "zh": "薯条能炸得更脆一点吗，或者可以换成烤蔬菜吗？",
-        "ko": "감자튀김을 더 바삭하게 튀겨 주실 수 있나요, 아니면 구운 채소로 바꿀 수도 있을까요?"
+        "en": "I'll do the fries, extra crispy, please.",
+        "ja": "フライドポテトを、カリカリ強めでお願いします。",
+        "ne": "मलाई फ्राइज दिनुहोस् न, अलि धेरै क्रिस्पी बनाइदिनुहोला है।",
+        "zh": "我要薯条，麻烦炸得脆一点。",
+        "ko": "감자튀김으로 주시고, 바짝 튀겨 주세요."
       },
       "scene": "restaurant-table",
       "seed": 76,
@@ -2416,8 +2425,8 @@
     },
     {
       "id": "l45-p-8",
-      "en": "Any food allergies or allergens I should let the kitchen know about?",
-      "spokenText": "Any food allergies or allergens I should let the kitchen know about?",
+      "en": "Any food allergies I should let the kitchen know about?",
+      "spokenText": "Any food allergies I should let the kitchen know about?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "I have a peanut allergy, just to be safe.",
@@ -2426,24 +2435,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Side Swaps & Allergies",
-        "ja": "サイド変更とアレルギー確認",
+        "ja": "付け合わせ＆アレルギー",
         "ne": "साइड साट्ने र एलर्जी",
-        "zh": "换配菜与问过敏",
-        "ko": "사이드 변경과 알레르기"
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
       },
       "contextCue": {
         "en": "Answering an allergy check - Servers ask upfront so the kitchen can flag or clear your ticket right away.",
-        "ja": "アレルギー確認に答える（最初にアレルギーの有無を聞いてくれるのは、キッチンへ通す注文伝票にすぐ記載するためです。ない場合も \"no allergies\" と明るく伝えれば安心して進めてもらえます。）",
-        "ne": "स्टाफले फुड एलर्जीबारे सोध्दा जवाफ दिँदा (नेपालतिर यति कडाइ नदेखिए पनि विदेशका रेस्टुरेन्टमा किचनको अर्डर स्लिपमै तुरुन्त नोट लेख्न स्टाफले सुरुमै एलर्जी सोध्छन्।)",
-        "zh": "回应服务员的过敏原询问（欧美餐厅非常重视食物过敏，服务员下单前主动问一句，是方便后厨直接在点菜单上标红提醒，或者安心按常规流程出餐。）",
-        "ko": "직원의 알레르기 확인에 답하기 (직원이 주문 단계에서 알레르기를 먼저 묻는 건 주방 주문서에 바로 표시해 두기 위해서예요. 알레르기가 없어도 가볍게 \"no allergies\"라고 답해 주면 주문이 바로 넘어가요.)"
+        "ja": "アレルギー確認に「あり／なし」で答える（注文前に聞いてくれるのは、キッチンが伝票に注意書きを入れられるようにするためです。）",
+        "ne": "एलर्जी जाँच प्रश्नमा जवाफ दिँदा (सुरुमै सोध्दा किचेनले तपाईंको टिकटमा एलर्जी नोट लेख्न पाउँछ।)",
+        "zh": "回应过敏原例行询问（服务员提前确认是为了让后厨第一时间在菜单上做好过敏标记。）",
+        "ko": "알레르기 유무 질문에 답하기 (주문 전에 미리 물어봐야 주방에서 주문서에 알레르기 주의 표시를 남길 수 있어요.)"
       },
       "meaning": {
-        "en": "Answering an allergy check",
-        "ja": "食物アレルギーや避けたい食材など、キッチンに伝えておくことはありますか？",
-        "ne": "किचनमा भनिदिनुपर्ने कुनै फुड एलर्जी छ हजुरलाई?",
-        "zh": "您有什么食物过敏，需要我提前交代给后厨的吗？",
-        "ko": "혹시 주방에 미리 알려야 할 음식 알레르기나 못 드시는 재료 있으세요?"
+        "en": "Any food allergies I should let the kitchen know about?",
+        "ja": "キッチンに伝えておくべき食物アレルギーなどはありますか？",
+        "ne": "किचनमा खबर गर्नुपर्ने कुनै खानाको एलर्जी छ कि?",
+        "zh": "有没有需要我告诉后厨的食物过敏？",
+        "ko": "주방에 미리 말씀드려야 할 음식 알레르기 있으신가요?"
       },
       "scene": "restaurant-table",
       "seed": 77,
@@ -2517,8 +2526,8 @@
       "spokenText": "Quick check, does that sauce have any peanuts or sesame in it?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Zero peanuts or sesame, and I'll double-check with the chef on making it dairy-free.",
-        "spokenText": "Zero peanuts or sesame, and I'll double check with the chef on making it dairy-free."
+        "en": "Let me double-check with the chef for you, just to be safe.",
+        "spokenText": "Let me double-check with the chef for you, just to be safe."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2552,8 +2561,8 @@
       "spokenText": "Is it possible to make that dairy-free?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Zero peanuts or sesame, and I'll double-check with the chef on making it dairy-free.",
-        "spokenText": "Zero peanuts or sesame, and I'll double check with the chef on making it dairy-free."
+        "en": "Let me double-check with the chef for you, just to be safe.",
+        "spokenText": "Let me double-check with the chef for you, just to be safe."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2583,30 +2592,30 @@
     },
     {
       "id": "l45-r-12",
-      "en": "Zero peanuts or sesame, and I'll double-check with the chef on making it dairy-free.",
-      "spokenText": "Zero peanuts or sesame, and I'll double check with the chef on making it dairy-free.",
+      "en": "Let me double-check with the chef for you, just to be safe.",
+      "spokenText": "Let me double-check with the chef for you, just to be safe.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Side Swaps & Allergies",
-        "ja": "サイド変更とアレルギー確認",
+        "ja": "付け合わせ＆アレルギー",
         "ne": "साइड साट्ने र एलर्जी",
-        "zh": "换配菜与问过敏",
-        "ko": "사이드 변경과 알레르기"
+        "zh": "换配菜与防过敏",
+        "ko": "사이드 변경·알레르기"
       },
       "contextCue": {
         "en": "When someone says \"Quick check - does that sauce have any peanuts or sesame in it?\" (Asking calmly about specific ingredients prompts the server to double-check directly with the chef.)",
-        "ja": "「Quick check - does that sauce have any peanuts or sesame in it?」と言われたときの返事（ピーナッツや乳製品など具体的な食材名を挙げて落ち着いて尋ねると、店員さんもシェフに直接確認しやすくなります。遠慮せず \"Quick check\" と切り出して大丈夫です。）",
-        "ne": "\"Quick check - does that sauce have any peanuts or sesame in it?\" भन्दा फर्काउने जवाफ (शङ्का लागेको चिजको नाम ठ्याक्कै लिएर आरामले सोध्नुस्, स्टाफ आफैँ किचनमा गएर सेफसँग पक्का गरेर आउँछन्।)",
-        "zh": "当对方说“Quick check - does that sauce have any peanuts or sesame in it?”时的回应（直接点出具体忌口的食材，对方反而更好帮你跟后厨核实，在国外餐厅这样问很正常，完全不用觉得麻烦别人。）",
-        "ko": "\"Quick check - does that sauce have any peanuts or sesame in it?\"라고 말을 걸어왔을 때의 대답 (메뉴 설명에 안 적힌 소스에 견과류나 유제품이 숨어 있는 경우가 꽤 있어요. \"Quick check\"로 가볍게 운을 떼고 구체적인 재료를 물으면 직원이 셰프에게 직접 다시 확인해 줘요.)"
+        "ja": "「Quick check - does that sauce have any peanuts or sesame in it?」と言われたときの返事（具体的な食材名を挙げて聞くと、サーバーもシェフに直接確認してくれます。）",
+        "ne": "\"Quick check - does that sauce have any peanuts or sesame in it?\" भन्दा फर्काउने जवाफ (स्पष्ट र शान्त प्रश्न गर्दा सर्भरले सिधै सेफसँग बुझेर पक्का गरिदिन्छन्।)",
+        "zh": "当对方说“Quick check - does that sauce have any peanuts or sesame in it?”时的回应（具体温和地追问食材，服务员会直接去向主厨核实。）",
+        "ko": "\"Quick check - does that sauce have any peanuts or sesame in it?\"라고 말을 걸어왔을 때의 대답 (구체적으로 차분하게 물어보면 서버가 주방 셰프에게 직접 확인해 줘요.)"
       },
       "meaning": {
-        "en": "Checking a sauce for hidden allergens",
-        "ja": "ピーナッツもごまも一切入っていません。乳製品抜きにできるかは、シェフにしっかり確認してきますね。",
-        "ne": "त्यसमा बदाम र तिल अलिकति पनि छैन, अनि दुधजन्य चिज नहाली बनाउन मिल्छ कि मिल्दैन म सेफसँग एकचोटि सोधेर पक्का गर्छु।",
-        "zh": "里面绝对不含花生和芝麻；能不能做成无乳制品的，我再去跟厨师确认一下。",
-        "ko": "땅콩이랑 참깨는 전혀 안 들어가고요, 유제품을 뺄 수 있는지는 셰프에게 한 번 더 확인해 볼게요."
+        "en": "Let me double-check with the chef for you, just to be safe.",
+        "ja": "念のためシェフにも確認してまいりますね。",
+        "ne": "सुरक्षाको लागि म सेफसँग एकचोटि दोहोर्‍याएर सोधिहाल्छु है।",
+        "zh": "保险起见，我帮您跟主厨再确认一下。",
+        "ko": "혹시 모르니 셰프님께 한 번 더 확인해 보고 올게요."
       },
       "scene": "restaurant-table",
       "seed": 82,

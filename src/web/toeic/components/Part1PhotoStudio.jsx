@@ -1,6 +1,19 @@
-import { useState } from 'react'
-import ToeicAudioConsole from './ToeicAudioConsole'
+import { useMemo, useRef, useState } from 'react'
+import ToeicWaveformPlayer from './ToeicWaveformPlayer'
+import audioTimings from '../audioTimings.generated.json'
 import { localizeToeicTag } from '../tagLabels'
+
+function findSegments(src, overrideTimings) {
+  if (Array.isArray(overrideTimings) && overrideTimings.length) return overrideTimings
+  if (!src) return []
+  const normalized = String(src).replace(/^\/+/, '')
+  for (const record of Object.values(audioTimings)) {
+    if (record && record.out === normalized && Array.isArray(record.timings)) {
+      return record.timings
+    }
+  }
+  return []
+}
 
 export default function Part1PhotoStudio({
   questionNumber,
@@ -9,11 +22,14 @@ export default function Part1PhotoStudio({
   accents = ['US'],
   options = [],
   correctKey,
+  segmentTimings = null,
   mode = 'study',
   selectedKey = null,
   onSelect,
   showFeedback = false,
+  instantStudyReveal = false,
   singlePlay = false,
+  autoPlay = false,
   isFocused = false,
   onFocusItem,
   language = 'en',
@@ -21,57 +37,76 @@ export default function Part1PhotoStudio({
   onAudioEnded,
 }) {
   const ja = language === 'ja'
-  const [preScanOverride, setPreScanOverride] = useState(null)
+  const playerRef = useRef(null)
+  const [showCues, setShowCues] = useState(false)
   const [revealStatements, setRevealStatements] = useState(false)
 
-  const showPreScan = mode === 'study' && (preScanOverride !== null ? preScanOverride : showFeedback)
-  const reveal = showFeedback || (mode === 'study' && revealStatements)
+  const segments = useMemo(() => findSegments(audioSrc, segmentTimings), [audioSrc, segmentTimings])
+  const segBySpeaker = useMemo(() => {
+    const map = {}
+    for (const seg of segments) {
+      if (seg.speaker) map[seg.speaker] = seg
+    }
+    return map
+  }, [segments])
+
+  const feedbackLive = showFeedback || (instantStudyReveal && Boolean(selectedKey))
+  const reveal = feedbackLive || (mode === 'study' && revealStatements)
+  const isCorrectPick = Boolean(selectedKey) && selectedKey === correctKey
+  const correctOpt = options.find((o) => o.key === correctKey)
 
   return (
     <div
-      className={`tc-item-panel${isFocused ? ' is-focused' : ''}`}
+      className={mode === 'exam' ? 'tc-booklet-q' : 'tc-surface'}
+      style={isFocused && mode !== 'exam' ? { borderColor: 'var(--tc-blue)' } : undefined}
       onClick={() => onFocusItem?.()}
     >
-      <div className="tc-item-head">
-        <div className="tc-item-meta">
-          <strong>{questionNumber ? `Q${questionNumber}` : 'Part 1'}</strong>
-          <span>· {ja ? '写真描写' : 'Photographs'}</span>
-          {mode !== 'exam' && photo?.sceneType && (
-            <span>· {ja ? photo.jaSceneType || photo.sceneType : photo.sceneType}</span>
+      {mode !== 'exam' && (
+        <div className="tc-action-spread" style={{ marginBottom: 12 }}>
+          <div className="tc-pill-row">
+            <strong style={{ fontSize: '0.94rem', color: 'var(--tc-heading)' }}>
+              {questionNumber ? `Q${questionNumber}` : 'Part 1'}
+            </strong>
+            <span className="tc-tag">{ja ? '写真描写 (A-D)' : 'Photographs (A-D)'}</span>
+            {photo?.sceneType && (
+              <span className="tc-tag is-blue">{ja ? photo.jaSceneType || photo.sceneType : photo.sceneType}</span>
+            )}
+          </div>
+          {mode === 'study' && photo?.focusChecklist?.length > 0 && (
+            <button
+              type="button"
+              className="tc-btn tc-btn-sm"
+              aria-pressed={showCues}
+              onClick={(e) => {
+                e.stopPropagation()
+                setShowCues((prev) => !prev)
+              }}
+            >
+              {showCues ? (ja ? 'チェックポイントを隠す' : 'Hide photo cues') : (ja ? '写真チェックポイント' : 'Photo cues')}
+            </button>
           )}
         </div>
-        {mode === 'study' && photo?.focusChecklist?.length > 0 && (
-          <button
-            type="button"
-            className="tc-btn tc-btn-sm"
-            aria-pressed={showPreScan}
-            onClick={(e) => {
-              e.stopPropagation()
-              setPreScanOverride(!showPreScan)
-            }}
-          >
-            {showPreScan
-              ? (ja ? 'チェックポイントを隠す' : 'Hide photo cues')
-              : (ja ? '写真チェックポイント' : 'Photo cues')}
-          </button>
-        )}
-      </div>
+      )}
 
-      <div className="tc-stimulus-split">
+      <div className="tc-split-2">
         <div>
-          <figure className="tc-photo-figure">
+          {mode === 'exam' && questionNumber && (
+            <p className="tc-q-stem" style={{ marginBottom: 8 }}>{questionNumber}.</p>
+          )}
+          <figure style={{ margin: 0 }}>
             <div className="tc-photo-frame">
               <img src={photo.src} alt={photo.alt} loading="lazy" />
             </div>
+            {photo.credit && (
+              <figcaption className="tc-photo-credit">{photo.credit}</figcaption>
+            )}
           </figure>
-          {showPreScan && photo?.focusChecklist?.length > 0 && (
-            <div className="tc-inline-note">
-              <span className="tc-note-label">
-                {ja ? '音声前の1秒チェック' : '1-second photo check'}
-              </span>
-              <ul className="tc-clean-list">
+          {showCues && mode === 'study' && photo?.focusChecklist?.length > 0 && (
+            <div className="tc-coach" style={{ marginTop: 10 }}>
+              <span className="tc-coach-title">{ja ? '音声前の1秒チェック' : '1-second photo scan'}</span>
+              <ul style={{ margin: '6px 0 0', paddingLeft: 18, fontSize: '0.86rem' }}>
                 {(ja && photo.jaFocusChecklist ? photo.jaFocusChecklist : photo.focusChecklist).map((item) => (
-                  <li key={item}>{item}</li>
+                  <li key={item} style={{ marginBottom: 3 }}>{item}</li>
                 ))}
               </ul>
             </div>
@@ -79,32 +114,33 @@ export default function Part1PhotoStudio({
         </div>
 
         <div>
-          <ToeicAudioConsole
+          <ToeicWaveformPlayer
+            ref={playerRef}
             key={`${audioSrc}-${singlePlay}`}
             src={audioSrc}
-            title={ja ? '4つの音声描写 (A-D)' : 'Four spoken statements (A-D)'}
+            title={ja ? '4つの描写音声 (A-D)' : 'Four spoken statements (A-D)'}
             accents={accents}
             singlePlay={singlePlay}
-            allowTranscript={false}
+            autoPlay={autoPlay}
             language={language}
             onPlayStart={onPlayStart}
             onEnded={onAudioEnded}
           />
 
           {!reveal && (
-            <p className="tc-helper-text">
+            <p style={{ margin: '10px 0', fontSize: '0.84rem', color: 'var(--tc-dim)' }}>
               {ja
-                ? '選択肢の英文は印刷されません。音声を聞いて A〜D を選んでください。'
-                : 'Choices are spoken only. Listen and choose A, B, C, or D.'}
+                ? '選択肢は音声のみです。写真をよく見て最も正確に描写する文 (A-D) を選んでください。'
+                : 'Statements are spoken only. Look at the photograph and choose A, B, C, or D.'}
             </p>
           )}
 
-          <div className="tc-options" role="radiogroup" aria-label="Part 1 answer choices">
+          <div className="tc-booklet-choices" style={{ marginTop: 10 }} role="radiogroup" aria-label="Part 1 choices A-D">
             {options.map((opt) => {
               const isSelected = selectedKey === opt.key
-              const isCorrect = showFeedback && opt.key === correctKey
-              const isWrong = showFeedback && isSelected && opt.key !== correctKey
-              const cls = `tc-option${isSelected && !showFeedback ? ' is-selected' : ''}${isCorrect ? ' is-correct' : ''}${isWrong ? ' is-wrong' : ''}`
+              const isCorrect = feedbackLive && opt.key === correctKey
+              const isWrong = feedbackLive && isSelected && opt.key !== correctKey
+              const cls = `tc-choice-btn${!feedbackLive && isSelected ? ' is-selected' : ''}${isCorrect ? ' is-correct' : ''}${isWrong ? ' is-wrong' : ''}`
               return (
                 <button
                   key={opt.key}
@@ -112,32 +148,33 @@ export default function Part1PhotoStudio({
                   role="radio"
                   aria-checked={isSelected}
                   className={cls}
-                  onClick={() => onSelect?.(opt.key)}
+                  onClick={() => {
+                    if (feedbackLive && !singlePlay && segBySpeaker[opt.key]) {
+                      playerRef.current?.playSegment(segBySpeaker[opt.key].start, segBySpeaker[opt.key].end)
+                    } else if (!feedbackLive) {
+                      onSelect?.(opt.key)
+                    }
+                  }}
                 >
-                  <span className="tc-option-key">{opt.key}</span>
-                  <span className="tc-option-body">
+                  <span className="tc-choice-letter">({opt.key})</span>
+                  <span style={{ flex: 1 }}>
                     {reveal ? (
                       <>
-                        <span
-                          lang="en"
-                          className={opt.key === correctKey && showFeedback ? 'tc-option-text-strong' : undefined}
-                        >
-                          {opt.text}
-                        </span>
-                        {opt.aspectTag && (
-                          <span className="tc-option-meta">
+                        <span lang="en" style={{ fontWeight: isCorrect ? 700 : 450 }}>{opt.text}</span>
+                        {feedbackLive && opt.aspectTag && (
+                          <span className={`tc-tag${isCorrect ? ' is-green' : ' is-amber'}`} style={{ marginLeft: 8 }}>
                             {ja ? opt.jaAspectTag || localizeToeicTag(opt.aspectTag, true) : opt.aspectTag}
                           </span>
                         )}
-                        {showFeedback && (opt.explain || opt.jaExplain) && (
-                          <span className="tc-option-explain">
+                        {feedbackLive && (opt.explain || opt.jaExplain) && (
+                          <span className="tc-choice-explain">
                             {ja ? opt.jaExplain || opt.explain : opt.explain}
                           </span>
                         )}
                       </>
                     ) : (
-                      <span className="tc-option-placeholder">
-                        {ja ? `選択肢 (${opt.key})` : `Statement (${opt.key})`}
+                      <span style={{ color: 'var(--tc-dim)' }}>
+                        {ja ? `描写 (${opt.key})` : `Statement (${opt.key})`}
                       </span>
                     )}
                   </span>
@@ -146,17 +183,26 @@ export default function Part1PhotoStudio({
             })}
           </div>
 
-          {mode === 'study' && !showFeedback && (
-            <div className="tc-inline-note">
+          {mode === 'study' && !feedbackLive && (
+            <div style={{ marginTop: 10 }}>
               <button
                 type="button"
                 className="tc-btn tc-btn-sm"
                 onClick={() => setRevealStatements((prev) => !prev)}
               >
-                {revealStatements
-                  ? (ja ? '英文スクリプトを隠す' : 'Hide statements')
-                  : (ja ? '英文スクリプトを見る' : 'Show statements')}
+                {revealStatements ? (ja ? '英文を隠す' : 'Hide statements') : (ja ? '英文スクリプトを見る' : 'Show statements')}
               </button>
+            </div>
+          )}
+
+          {feedbackLive && correctOpt && (
+            <div className={`tc-coach${isCorrectPick ? ' is-ok' : ''}`}>
+              <span className="tc-coach-title">
+                {isCorrectPick
+                  ? (ja ? `正解 (${correctKey})` : `Correct (${correctKey})`)
+                  : (ja ? `正解は (${correctKey})` : `Correct answer: (${correctKey})`)}
+              </span>
+              <p>{ja ? correctOpt.jaExplain || correctOpt.explain : correctOpt.explain}</p>
             </div>
           )}
         </div>

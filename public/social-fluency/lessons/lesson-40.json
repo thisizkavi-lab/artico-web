@@ -151,8 +151,8 @@
                     "zh": "攒局办派对、在家招待来客的东道主。",
                     "ko": "파티나 모임을 열고 집으로 손님을 맞이하는 사람"
                   },
-                  "example": "Hey, I'm Sam! How do you know the host?",
-                  "exampleSpokenText": "Hey, I'm Sam! How do you know the host?",
+                  "example": "Make sure we thank the host before we head out.",
+                  "exampleSpokenText": "Make sure we thank the host before we head out.",
                   "exampleUnderline": "host"
                 },
                 {
@@ -542,14 +542,14 @@
               "prompts": [
                 {
                   "id": "l40-st-2",
-                  "en": "Hey, I'm Sam! How do you know the host?",
-                  "spokenText": "Hey, I'm Sam! How do you know the host?",
+                  "en": "Hey, I'm Sam! How do you know Maya?",
+                  "spokenText": "Hey, I'm Sam! How do you know Maya?",
                   "meaning": {
-                    "en": "Breaking the ice & answering how you know the host",
-                    "ja": "はじめまして、サムです！主催者とはどういうお知り合いですか？",
-                    "ne": "हाई, म चाहिँ स्याम हो! हजुरले होस्टलाई कसरी चिन्नुभएको?",
-                    "zh": "嗨，我叫 Sam！你是怎么认识主人的？",
-                    "ko": "안녕하세요, 샘이에요! 호스트랑은 어떻게 아시는 사이예요?"
+                    "en": "Hey, I'm Sam! How do you know Maya?",
+                    "ja": "あ、サムって言います！マヤとはどこで知り合ったんですか？",
+                    "ne": "हाई, म साम! मायालाई कसरी चिन्नुभएको नि?",
+                    "zh": "嗨，我是山姆！你是怎么认识玛雅的？",
+                    "ko": "안녕하세요, 저 샘이에요! 마야랑은 어떻게 아시는 거예요?"
                   }
                 }
               ],
@@ -828,77 +828,78 @@
             {
               "id": "l40-c1-t1",
               "who": "Sam",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Hey, I'm Sam! How do you know the host?",
-              "spokenText": "Hey, I'm Sam! How do you know the host?",
+              "en": "Hey, I'm Sam! Don't think we've met. How do you know Maya?",
+              "spokenText": "Hey, I'm Sam! Don't think we've met. How do you know Maya?",
               "highlights": [
-                "Hey, I'm Sam! How do you know the host?"
+                "Hey, I'm Sam!",
+                "How do you know Maya?"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Hey, I'm Sam! How do you know the host?",
-                "ja": "はじめまして、サムです！主催者とはどういうお知り合いですか？",
-                "ne": "हाई, म चाहिँ स्याम हो! हजुरले होस्टलाई कसरी चिन्नुभएको?",
-                "zh": "嗨，我叫 Sam！你是怎么认识主人的？",
-                "ko": "안녕하세요, 샘이에요! 호스트랑은 어떻게 아시는 사이예요?"
+                "en": "Hey, I'm Sam! Don't think we've met. How do you know Maya?",
+                "ja": "あ、サムです！お会いしたことないですよね。マヤとはどういうご関係で？",
+                "ne": "हाई, म साम! सायद हामी पहिले भेटेका छैनौँ होला। मायालाई कसरी चिन्नुभयो नि?",
+                "zh": "嗨，我是山姆！咱们好像没见过吧。你是怎么认识玛雅的？",
+                "ko": "안녕하세요, 샘이에요! 처음 뵙죠? 마야랑은 어떻게 아시는 사이예요?"
               }
             },
             {
               "id": "l40-c1-t2",
               "who": "Momo",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "I'm Momo - old college friends! Glad I sent my RSVP early.",
-              "spokenText": "I'm Momo, old college friends! Glad I sent my R S V P early.",
+              "en": "I'm Momo, we're old college friends! How about you?",
+              "spokenText": "I'm Momo, we're old college friends! How about you?",
               "highlights": [
-                "RSVP"
+                "How about you?"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "I'm Momo - old college friends! Glad I sent my RSVP early.",
-                "ja": "モモです、大学時代からの友達なんです！早めに出欠の返事をしておいてよかったです。",
-                "ne": "म चाहिँ मोमो हो, हामी कलेजदेखिका मिल्ने साथी हौँ! धन्न बेलैमा आउँछु भनेर पक्का गरिसकेकी थिएँ।",
-                "zh": "我叫 Momo，我俩是大学老友！还好我早早就回复确认要来了。",
-                "ko": "저는 모모예요, 대학 시절 친구예요! 일찍 참석 답장 보내길 잘했네요."
+                "en": "I'm Momo, we're old college friends! How about you?",
+                "ja": "モモです、大学時代からの友達なんです！そちらは？",
+                "ne": "म मोमो हुँ, हामी कलेज देखिका पुराना साथी हौँ! अनि तपाईं चाहिँ?",
+                "zh": "我是莫莫，我们是大学老同学！你呢？",
+                "ko": "저는 모모예요, 대학 시절부터 오랜 친구예요! 그쪽은요?"
               }
             },
             {
               "id": "l40-c1-t3",
               "who": "Sam",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Packed tonight! Since it's BYOB, help yourself to the cooler.",
-              "spokenText": "Packed tonight! Since it's B Y O B, help yourself to the cooler.",
+              "en": "We worked together! Grab a cider. It's BYOB, and I brought way too many.",
+              "spokenText": "We worked together! Grab a cider. It's BYOB, and I brought way too many.",
               "highlights": [
                 "BYOB"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Packed tonight! Since it's BYOB, help yourself to the cooler.",
-                "ja": "今夜はすごい人ですね！飲み物は各自持ち寄りなので、クーラーボックスから自由にどうぞ。",
-                "ne": "आज त खुब भिड छ नि! आ-आफ्नै ड्रिङ्क ल्याउने पार्टी हो, कुलरबाट हजुरलाई मन पर्ने आफैँ झिकेर लिनुस् न।",
-                "zh": "今晚人真多！这次酒水是自带的，冰桶里的饮料你随便拿。",
-                "ko": "오늘 사람 진짜 많죠! 각자 음료 챙겨 오는 파티니까 아이스박스에서 편하게 꺼내 드세요."
+                "en": "We worked together! Grab a cider. It's BYOB, and I brought way too many.",
+                "ja": "元職場の同僚なんです！シードルどうぞ。持ち寄り制だから多めに持ってきすぎちゃって。",
+                "ne": "हामीले सँगै काम गरेका थियौँ! एउटा साइडर लिनुस् न। आफैँले ड्रिङ्क ल्याउने पार्टी हो, मैले त अलि धेरै नै ल्याएछु।",
+                "zh": "我们之前一起共过事！拿罐苹果酒吧。这是自带酒水的局，我带得实在太多了。",
+                "ko": "예전에 같이 일했어요! 사이다 하나 드세요. 각자 술 챙겨 오는 거라 제가 너무 많이 가져왔거든요."
               }
             },
             {
               "id": "l40-c1-t4",
               "who": "Momo",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Sweet! Let's grab my plus-one before the birthday toast.",
-              "spokenText": "Sweet! Let's grab my plus one before the birthday toast.",
+              "en": "Oh, thank you! Looks like Maya's doing a quick toast. Let's head in!",
+              "spokenText": "Oh, thank you! Looks like Maya's doing a quick toast. Let's head in!",
               "highlights": [
-                "plus-one"
+                "toast"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Sweet! Let's grab my plus-one before the birthday toast.",
-                "ja": "いいですね！誕生日の乾杯の前に、連れてきた友達も呼びに行きましょう。",
-                "ne": "गज्जब! ल, बर्थडे टोस्ट सुरु हुनुअघि मसँग आएकी साथीलाई पनि यतै लिएर आऔँ न।",
-                "zh": "太棒了！趁生日祝酒还没开始，咱们去叫上我带来的朋友吧。",
-                "ko": "좋아요! 생일 건배하기 전에 저랑 같이 온 친구도 데리러 가요."
+                "en": "Oh, thank you! Looks like Maya's doing a quick toast. Let's head in!",
+                "ja": "わ、ありがとうございます！あ、マヤが乾杯の挨拶するみたいですよ。中に入りましょう！",
+                "ne": "ओहो, धन्यवाद! मायाले सानो टोस्ट गर्न लागेकी जस्तो छ। भित्र जाऔँ न!",
+                "zh": "哎呀，谢谢！看样子玛雅要祝酒了，咱们进去吧！",
+                "ko": "어머, 고마워요! 마야가 잠깐 건배사 하려나 봐요. 안으로 들어가요!"
               }
             }
           ]
@@ -1343,20 +1344,20 @@
             {
               "id": "l40-c2-t2",
               "who": "Momo",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "I'm honored you invited me! Should I bring anything?",
-              "spokenText": "I'm honored you invited me! Should I bring anything?",
+              "en": "Thanks so much for inviting us! Should I bring anything?",
+              "spokenText": "Thanks so much for inviting us! Should I bring anything?",
               "highlights": [
-                "I'm honored you invited me! Should I bring anything"
+                "Should I bring anything?"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "I'm honored you invited me! Should I bring anything?",
-                "ja": "呼んでくれて本当にうれしいよ、ありがとう！何か持って行ったほうがいい？",
-                "ne": "तिमीले बोलाएकोमा साह्रै खुसी लाग्यो! मैले केही लिएर आउनुपर्छ?",
-                "zh": "能收到你的邀请我太荣幸啦！我需要带点什么过去吗？",
-                "ko": "초대해 주셔서 정말 감사해요! 제가 뭐 챙겨 갈까요?"
+                "en": "Thanks so much for inviting us! Should I bring anything?",
+                "ja": "誘ってくれてほんとにありがとう！何か持っていくものある？",
+                "ne": "हामीलाई बोलाएकोमा धेरैधेरै धन्यवाद! मैले केही लिएर आउनु पर्छ र?",
+                "zh": "太感谢你叫上我们了！需要我带点什么吗？",
+                "ko": "초대해 줘서 진짜 고마워! 뭐 좀 가져갈까?"
               }
             },
             {
@@ -1381,20 +1382,18 @@
             {
               "id": "l40-c2-t4",
               "who": "Momo",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Yep, seeing my grandparents! Have an amazing break - happy holidays!",
-              "spokenText": "Yep, seeing my grandparents! Have an amazing break, happy holidays!",
-              "highlights": [
-                "Have an amazing break - happy holidays!"
-              ],
+              "en": "Yep, seeing my grandparents in December! Can't wait for Saturday!",
+              "spokenText": "Yep, seeing my grandparents in December! Can't wait for Saturday!",
+              "highlights": [],
+              "avatar": "emma",
               "meaning": {
-                "en": "Yep, seeing my grandparents! Have an amazing break - happy holidays!",
-                "ja": "うん、祖父母に会いに行くんだ！素敵な休みを過ごしてね、よいホリデーを！",
-                "ne": "अँ, हजुरबुबा-हजुरआमालाई भेट्न जाँदै छु! तिम्रो बिदा रमाइलो होस् है, ह्याप्पी होलिडेज!",
-                "zh": "嗯，回去看爷爷奶奶！先祝你假期开心，节日快乐！",
-                "ko": "네, 조부모님 뵈러 가요! 연휴 푹 잘 쉬시고 행복한 연말 보내세요!"
+                "en": "Yep, seeing my grandparents in December! Can't wait for Saturday!",
+                "ja": "うん、12月に祖父母に会いに行くんだ！土曜日めっちゃ楽しみ！",
+                "ne": "अँ, डिसेम्बरमा हजुरबुबा-हजुरआमालाई भेट्न जाँदै छु! शनिबार कहिले आउला जस्तो भइसक्यो!",
+                "zh": "对，十二月去看我爷爷奶奶！好期待周六啊！",
+                "ko": "응, 12월에 할머니 댁 가기로 했어! 토요일 너무 기대된다!"
               }
             }
           ]
@@ -1447,16 +1446,16 @@
     },
     {
       "id": "l40-vp-1",
-      "en": "Hey, I'm Sam! How do you know the host?",
-      "spokenText": "Hey, I'm Sam! How do you know the host?",
+      "en": "Make sure we thank the host before we head out.",
+      "spokenText": "Make sure we thank the host before we head out.",
       "practiceKind": "vocab",
       "vocabWord": "host",
       "vocabWordSpoken": "host",
       "vocabShortGloss": {
         "ja": "主催者・ホスト",
-        "ne": "पार्टी दिने मान्छे",
-        "zh": "派对主人",
-        "ko": "호스트, 주최자"
+        "ne": "आयोजक / होस्ट",
+        "zh": "主人 / 东道主",
+        "ko": "주최자 · 호스트"
       },
       "vocabMeaningEn": "the person throwing the party or welcoming guests into their home",
       "vocabTopicSlug": "parties-holidays",
@@ -1464,10 +1463,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Party & Holiday Words",
-        "ja": "パーティーとホリデー単語",
-        "ne": "पार्टी र चाडपर्वका शब्द",
-        "zh": "派对与节日词汇",
-        "ko": "파티·연말 어휘"
+        "ja": "パーティー・祝日単語",
+        "ne": "पार्टी र पर्व शब्द",
+        "zh": "派对与节日词",
+        "ko": "파티·명절 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: host",
@@ -1478,10 +1477,10 @@
       },
       "meaning": {
         "en": "the person throwing the party or welcoming guests into their home",
-        "ja": "パーティーを開いたり、自宅にゲストを招き入れたりする人",
-        "ne": "आफ्नो घरमा पार्टी राख्ने र पाहुनालाई स्वागत गर्ने मान्छे",
-        "zh": "攒局办派对、在家招待来客的东道主。",
-        "ko": "파티나 모임을 열고 집으로 손님을 맞이하는 사람"
+        "ja": "パーティーを企画してゲストを迎え入れる主催者",
+        "ne": "पार्टी आयोजना गर्ने वा घरमा पाहुनाको स्वागत गर्ने व्यक्ति",
+        "zh": "举办派对或在家招待宾客的主人",
+        "ko": "모임을 열거나 집에 손님을 초대해 맞이하는 사람"
       },
       "scene": "celebration-gift",
       "seed": 41,
@@ -2006,8 +2005,8 @@
     },
     {
       "id": "l40-st-2",
-      "en": "Hey, I'm Sam! How do you know the host?",
-      "spokenText": "Hey, I'm Sam! How do you know the host?",
+      "en": "Hey, I'm Sam! How do you know Maya?",
+      "spokenText": "Hey, I'm Sam! How do you know Maya?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "We worked together at her old job - how about you?",
@@ -2016,24 +2015,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "House Party Mingling",
-        "ja": "パーティーでの交流",
-        "ne": "हाउस पार्टीको गफगाफ",
-        "zh": "家庭派对社交",
-        "ko": "홈파티 스몰토크"
+        "ja": "パーティーでの歓談",
+        "ne": "पार्टीमा घुलमिल",
+        "zh": "派对破冰与祝酒",
+        "ko": "하우스 파티 어울리기"
       },
       "contextCue": {
         "en": "Breaking the ice & answering how you know the host - Adding \"How about you?\" turns a one-word icebreaker into easy conversation.",
-        "ja": "初対面の会話と主催者とのつながり（質問に答えただけで会話が止まってしまうのは、英語の雑談でよくあるつまずきです。最後に \"How about you?\" を添えて相手にパスを返すだけで、初対面でも自然に会話が続きます。）",
-        "ne": "गफ सुरु गर्दा र होस्टसँगको चिनजान बताउँदा (आफ्नो कुरा मात्र भनेर रोकिँदा गफ त्यहीँ अड्किन्छ, त्यसैले पछाडि \"How about you?\" थपिदिनुस्, कुराकानी आफैँ बग्छ।)",
-        "zh": "现场破冰，聊怎么认识主人（中文聊天里回答完一句可能等对方继续问，但在英语派对上光答完容易冷场。顺手补一句“How about you?”把话头抛回去，聊天就能有来有回地接下去。）",
-        "ko": "처음 만난 손님과 말 트기 (질문에 단답으로만 끝내면 대화가 금방 끊기기 쉬워요. 대답 끝에 \"How about you?\"를 바로 붙여 되물어 주면 어색한 정적 없이 이야기가 술술 이어져요.)"
+        "ja": "軽食テーブルで初対面の人に話しかける・ホストとの関係を答える（自分のつながりをひと言伝えたら、すぐ \"How about you?\" と返すのが会話をつなぐコツです。）",
+        "ne": "स्न्याक्स टेबलनेर नयाँ मान्छेसँग चिनजान गर्दा र होस्टबारे बताउँदा (आफ्नो परिचय दिएपछि \"How about you?\" जोड्दा कुराकानी स्वतः अगाडि बढ्छ।)",
+        "zh": "用破冰问题搭话并回答怎么认识主人（简单说完自己的渊源后加上一句 \"How about you?\"，闲聊立刻顺畅流动起来。）",
+        "ko": "스몰토크로 말문 트고 호스트와 아는 사이 설명하기 (짧게 관계를 말한 뒤 바로 \"How about you?\"를 붙이면 대화가 매끄럽게 이어져요.)"
       },
       "meaning": {
-        "en": "Breaking the ice & answering how you know the host",
-        "ja": "はじめまして、サムです！主催者とはどういうお知り合いですか？",
-        "ne": "हाई, म चाहिँ स्याम हो! हजुरले होस्टलाई कसरी चिन्नुभएको?",
-        "zh": "嗨，我叫 Sam！你是怎么认识主人的？",
-        "ko": "안녕하세요, 샘이에요! 호스트랑은 어떻게 아시는 사이예요?"
+        "en": "Hey, I'm Sam! How do you know Maya?",
+        "ja": "あ、サムって言います！マヤとはどこで知り合ったんですか？",
+        "ne": "हाई, म साम! मायालाई कसरी चिन्नुभएको नि?",
+        "zh": "嗨，我是山姆！你是怎么认识玛雅的？",
+        "ko": "안녕하세요, 저 샘이에요! 마야랑은 어떻게 아시는 거예요?"
       },
       "scene": "celebration-gift",
       "seed": 55,

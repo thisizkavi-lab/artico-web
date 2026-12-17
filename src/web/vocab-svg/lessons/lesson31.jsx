@@ -1,4 +1,5 @@
 import React from 'react'
+import Pantry31Context, {pantry31IllustratedTerms} from './Pantry31Context'
 import {
   GroundShadow,
   StarFourPoint,
@@ -2281,6 +2282,7 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(pantry31IllustratedTerms.map(kind => [kind, () => <Pantry31Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

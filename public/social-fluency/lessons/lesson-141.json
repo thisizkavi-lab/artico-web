@@ -148,21 +148,21 @@
                 },
                 {
                   "id": "l141-p-2",
-                  "en": "Hi there! Thanks for hopping on when you could.",
-                  "spokenText": "Hi there! Thanks for hopping on when you could.",
+                  "en": "Hi there, glad you could make it!",
+                  "spokenText": "Hi there, glad you could make it!",
                   "tag": {
                     "en": "Client call",
                     "ja": "クライアント会議",
                     "ne": "क्लाइन्ट कल",
                     "zh": "客户会议",
-                    "ko": "클라이언트 회의"
+                    "ko": "고객 미팅"
                   },
                   "meaning": {
-                    "en": "Joining a few minutes late: casual friend vs. client call",
-                    "ja": "こんにちは！お忙しい中ご参加ありがとうございます。",
-                    "ne": "हाई! भ्याउनासाथ कलमा जोडिनुभएकोमा हजुरलाई धन्यवाद।",
-                    "zh": "您好！谢谢您抽空上线。",
-                    "ko": "안녕하세요! 시간 내어 접속해 주셔서 감사합니다."
+                    "en": "Hi there, glad you could make it!",
+                    "ja": "こんにちは、お越しいただきありがとうございます！",
+                    "ne": "नमस्ते, आइपुग्नुभयो, खुसी लाग्यो!",
+                    "zh": "你好呀，很高兴你能来！",
+                    "ko": "안녕하세요, 와주셔서 감사해요!"
                   }
                 }
               ],
@@ -188,21 +188,21 @@
                 },
                 {
                   "id": "l141-r-2",
-                  "en": "Thanks so much for waiting - sorry for the quick delay.",
-                  "spokenText": "Thanks so much for waiting, sorry for the quick delay.",
+                  "en": "Thanks so much for waiting, sorry for the slight delay.",
+                  "spokenText": "Thanks so much for waiting, sorry for the slight delay.",
                   "tag": {
                     "en": "Client polish",
-                    "ja": "クライアント向け",
-                    "ne": "क्लाइन्ट टोन",
-                    "zh": "客户礼貌",
-                    "ko": "클라이언트 격식"
+                    "ja": "社外・丁寧",
+                    "ne": "शिष्ट बोली",
+                    "zh": "对客得体",
+                    "ko": "정중한 비즈니스"
                   },
                   "meaning": {
-                    "en": "Joining a few minutes late: casual friend vs. client call",
-                    "ja": "お待ちいただきありがとうございます。少し遅れてしまい申し訳ありません。",
-                    "ne": "पर्खिदिनुभएकोमा हजुरलाई धेरै धन्यवाद, अलि ढिला भयो, माफ गर्नुस् है।",
-                    "zh": "非常感谢您耐心等待，抱歉稍微耽误了一点时间。",
-                    "ko": "기다려 주셔서 정말 감사합니다. 조금 늦어져서 죄송합니다."
+                    "en": "Thanks so much for waiting, sorry for the slight delay.",
+                    "ja": "お待たせしてすみません、少し遅れてしまいました。",
+                    "ne": "पर्खिदिनुभएकोमा धेरै धन्यवाद, अलि ढिलो भयो माफ गर्नुहोला।",
+                    "zh": "久等了真不好意思，刚才稍微耽搁了一点。",
+                    "ko": "기다려주셔서 정말 감사해요, 조금 늦어서 죄송합니다."
                   }
                 }
               ],
@@ -465,54 +465,54 @@
               "prompts": [
                 {
                   "id": "l141-p-6",
-                  "en": "Man, just tell the client their timeline makes zero sense!",
-                  "spokenText": "Man, just tell the client their timeline makes zero sense!",
+                  "en": "Honestly, this timeline makes zero sense. What should we tell the client?",
+                  "spokenText": "Honestly, this timeline makes zero sense. What should we tell the client?",
                   "meaning": {
-                    "en": "Flagging a problem: private peer chat vs. client call",
-                    "ja": "もう、このスケジュールはさすがに無理だってクライアントに言っちゃいなよ！",
-                    "ne": "यार, क्लाइन्टलाई सिधै भनिदेऊ न, उनीहरूको टाइमलाइन त मिल्दै मिल्दैन!",
-                    "zh": "天哪，你就直接跟客户说，他们这排期完全不靠谱！",
-                    "ko": "아니, 클라이언트한테 일정이 말이 안 된다고 그냥 말해 버려요!"
+                    "en": "Honestly, this timeline makes zero sense. What should we tell the client?",
+                    "ja": "正直、このスケジュールまったく無理があるよね。クライアントにはなんて伝えようか？",
+                    "ne": "साँच्चै भन्नुपर्दा, यो समयतालिकाको त कुनै तुक नै छैन। क्लाइन्टलाई के भन्ने होला?",
+                    "zh": "老实说，这个时间表简直离谱。咱们该怎么跟客户说啊？",
+                    "ko": "솔직히 이 일정은 전혀 말이 안 돼요. 클라이언트한테 뭐라고 말씀드려야 할까요?"
                   }
                 }
               ],
               "replies": [
                 {
                   "id": "l141-r-5",
-                  "en": "Wait, this looks totally off - Friday won't happen.",
-                  "spokenText": "Wait, this looks totally off, Friday won't happen.",
+                  "en": "Yeah, it looks totally off. Friday just isn't happening.",
+                  "spokenText": "Yeah, it looks totally off. Friday just isn't happening.",
                   "tag": {
                     "en": "Peer candor",
-                    "ja": "同僚への本音",
-                    "ne": "साथीसँग सिधा कुरा",
-                    "zh": "同事直言",
-                    "ko": "동료끼리 솔직하게"
+                    "ja": "同僚との本音",
+                    "ne": "साथीसँग खुलस्त",
+                    "zh": "私下直说",
+                    "ko": "동료와 솔직히"
                   },
                   "meaning": {
-                    "en": "Flagging a problem: private peer chat vs. client call",
-                    "ja": "ちょっと待って、これ明らかにおかしいよ。金曜は無理だね。",
-                    "ne": "पख त, यो त पूरै गडबड देखिराछ, शुक्रबार त हुँदै हुँदैन।",
-                    "zh": "等等，这看着完全不对劲，周五肯定赶不上。",
-                    "ko": "잠깐, 이거 완전 이상한데요. 금요일은 절대 무리예요."
+                    "en": "Yeah, it looks totally off. Friday just isn't happening.",
+                    "ja": "うん、明らかにおかしいよね。金曜日はさすがに無理だよ。",
+                    "ne": "अँ, पूरै नमिलेको देखिन्छ। शुक्रबार त कत्ति पनि सम्भव छैन।",
+                    "zh": "是啊，看着完全不靠谱。周五肯定赶不出来。",
+                    "ko": "네, 완전히 어긋난 것 같아요. 금요일은 도저히 무리예요."
                   }
                 },
                 {
                   "id": "l141-r-6",
-                  "en": "One risk we might want to flag here is...",
-                  "spokenText": "One risk we might want to flag here is.",
+                  "en": "One risk we might want to flag here is the Friday timeline.",
+                  "spokenText": "One risk we might want to flag here is the Friday timeline.",
                   "tag": {
                     "en": "Client polish",
-                    "ja": "クライアント向け",
-                    "ne": "क्लाइन्ट टोन",
-                    "zh": "客户礼貌",
-                    "ko": "클라이언트 격식"
+                    "ja": "会議での指摘",
+                    "ne": "क्लाइन्ट अगाडि",
+                    "zh": "对客得体",
+                    "ko": "고객용 표현"
                   },
                   "meaning": {
-                    "en": "Flagging a problem: private peer chat vs. client call",
-                    "ja": "ここで一点、共有しておきたいリスクがありまして……",
-                    "ne": "यहाँ हामीले पहिले नै ध्यान दिनुपर्ने एउटा जोखिम चाहिँ...",
-                    "zh": "这边有个风险，我们可能需要先提一下……",
-                    "ko": "여기서 한 가지 짚고 넘어가야 할 리스크가 있습니다..."
+                    "en": "One risk we might want to flag here is the Friday timeline.",
+                    "ja": "ここで一つ懸念点として共有しておきたいのが、金曜日のスケジュールについてです。",
+                    "ne": "यहाँ हामीले औँल्याउनुपर्ने एउटा जोखिम चाहिँ शुक्रबारको समयसीमा हो।",
+                    "zh": "这边有一个风险我们需要提前沟通一下，就是周五的交付节点。",
+                    "ko": "여기서 저희가 미리 짚고 넘어가야 할 리스크 하나는 금요일 일정입니다."
                   }
                 }
               ],
@@ -593,37 +593,37 @@
             {
               "id": "l141-c1-t3",
               "who": "Jisoo",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Right?! On the call I'll say, \"One risk we might want to flag here is...\"",
-              "spokenText": "Right?! On the call I'll say, One risk we might want to flag here is...",
+              "en": "Good catch. I'll say, \"One risk we might want to flag here is the Friday timeline.\"",
+              "spokenText": "Good catch. I'll say, \"One risk we might want to flag here is the Friday timeline.\"",
               "highlights": [
                 "One risk we might want to flag here is"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Right?! On the call I'll say, \"One risk we might want to flag here is...\"",
-                "ja": "だよね！？会議では「ここで一点、共有しておきたいリスクがありまして……」って切り出すつもり。",
-                "ne": "त्यही त! कलमा म 'यहाँ हामीले पहिले नै ध्यान दिनुपर्ने एउटा जोखिम चाहिँ...' भनेर कुरा राख्छु।",
-                "zh": "可不是嘛！一会儿开会我就说：“这边有个风险，我们可能需要先提一下……”",
-                "ko": "그치?! 회의 들어가면 '여기서 하나 짚고 넘어가야 할 리스크가 있는데요...' 이렇게 말해야겠어."
+                "en": "Good catch. I'll say, \"One risk we might want to flag here is the Friday timeline.\"",
+                "ja": "いい指摘だね。「ここで一つ懸念点として共有しておきたいのが、金曜日のスケジュールについてです」って言ってみるよ。",
+                "ne": "राम्रो कुरा समात्यौ। म भन्छु, \"यहाँ हामीले औँल्याउनुपर्ने एउटा जोखिम चाहिँ शुक्रबारको समयसीमा हो।\"",
+                "zh": "提醒得好。那我就说：“这边有一个风险我们需要提前沟通一下，就是周五的交付节点。”",
+                "ko": "좋은 지적이에요. 그럼 \"여기서 저희가 미리 짚고 넘어가야 할 리스크 하나는 금요일 일정입니다.\"라고 말씀드릴게요."
               }
             },
             {
               "id": "l141-c1-t4",
               "who": "Emma",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Smooth! Oh, client's in the waiting room - let's let them in.",
-              "spokenText": "Smooth! Oh, client's in the waiting room, let's let them in.",
+              "en": "Yeah, much better. Oh, the client's in the waiting room. Let's let them in.",
+              "spokenText": "Yeah, much better. Oh, the client's in the waiting room. Let's let them in.",
               "highlights": [],
+              "avatar": "emma",
               "meaning": {
-                "en": "Smooth! Oh, client's in the waiting room - let's let them in.",
-                "ja": "うまいね！あ、クライアントが待機室に入ってる。通そう。",
-                "ne": "गजब आइडिया! ए, क्लाइन्ट वेटिङ रुममा आइसक्नुभएछ, ल भित्र लिऔँ है।",
-                "zh": "这说法真稳！哦，客户已经在等候室了，咱们放他们进来吧。",
-                "ko": "오, 깔끔한데! 어, 클라이언트 대기실에 들어왔네. 입장시키자."
+                "en": "Yeah, much better. Oh, the client's in the waiting room. Let's let them in.",
+                "ja": "うん、そのほうがずっといいね。あ、クライアントが待機室に入ってる。通そうか。",
+                "ne": "अँ, धेरै राम्रो भयो। ए, क्लाइन्ट वेटिङ रुममा हुनुहुन्छ। भित्र बोलाऔँ है।",
+                "zh": "嗯，这样听着好多了。哦，客户已经在等候室了，咱们放人进来吧。",
+                "ko": "네, 훨씬 낫네요. 어, 클라이언트 분 대기실에 계시네요. 입장시켜 드리죠."
               }
             }
           ]
@@ -848,21 +848,21 @@
                 },
                 {
                   "id": "l141-r-10",
-                  "en": "Good to know - appreciate it!",
-                  "spokenText": "Good to know, appreciate it!",
+                  "en": "Sounds good, thanks Nadia!",
+                  "spokenText": "Sounds good, thanks Nadia!",
                   "tag": {
                     "en": "Warm thanks",
-                    "ja": "温かくお礼",
-                    "ne": "खुलेर धन्यवाद",
-                    "zh": "温和致谢",
-                    "ko": "따뜻한 감사"
+                    "ja": "スマートなお礼",
+                    "ne": "न्यानो धन्यवाद",
+                    "zh": "温暖致谢",
+                    "ko": "가벼운 감사"
                   },
                   "meaning": {
-                    "en": "Dropping formal titles & matching a mentor's casual cue",
-                    "ja": "そう言っていただけて助かります、ありがとうございます！",
-                    "ne": "थाहा पाउँदा सजिलो भयो, धन्यवाद है!",
-                    "zh": "记下了，谢谢！",
-                    "ko": "알려 주셔서 감사해요, 한결 편하네요!"
+                    "en": "Sounds good, thanks Nadia!",
+                    "ja": "了解、ありがとうナディア！",
+                    "ne": "ठीक छ, धन्यवाद नादिया!",
+                    "zh": "没问题，谢谢纳迪亚！",
+                    "ko": "좋아요, 고마워요 나디아!"
                   }
                 }
               ],
@@ -1034,20 +1034,21 @@
             {
               "id": "l141-c2-t2",
               "who": "Jisoo",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "I'm not 100% sure off the top of my head - let me double-check!",
-              "spokenText": "I'm not one hundred percent sure off the top of my head, let me double-check!",
+              "en": "Hi Mr. Chen! I'm not 100% sure off the top of my head. Let me double-check.",
+              "spokenText": "Hi Mr. Chen! I'm not 100% sure off the top of my head. Let me double-check.",
               "highlights": [
-                "I'm not 100% sure off the top of my head - let me double-check"
+                "I'm not 100% sure off the top of my head",
+                "Let me double-check"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "I'm not 100% sure off the top of my head - let me double-check!",
-                "ja": "今すぐにははっきりわからないので、すぐ確認しますね！",
-                "ne": "अहिले ठ्याक्कै याद आएन, म एकचोटि फेरि चेक गरिदिन्छु हजुर!",
-                "zh": "我一时记不太准，马上帮您核实一下！",
-                "ko": "지금 당장은 100% 확실하지 않네요. 제가 다시 한번 확인해 볼게요!"
+                "en": "Hi Mr. Chen! I'm not 100% sure off the top of my head. Let me double-check.",
+                "ja": "チェンさん、こんにちは！今すぐパッとは100%確信が持てないので、念のため確認させてください。",
+                "ne": "नमस्ते मिस्टर चेन! अहिले ठ्याक्कै मलाई शतप्रतिशत याद भएन। म एकपटक फेरि जाँच गरिहाल्छु नि।",
+                "zh": "陈先生您好！我现在一下子没法百分之百确定，我再帮您核实一下。",
+                "ko": "안녕하세요, 첸 님! 지금 당장 정확하게 기억이 안 나서, 다시 한번 확인해 볼게요."
               }
             },
             {
@@ -1131,8 +1132,8 @@
     },
     {
       "id": "l141-p-2",
-      "en": "Hi there! Thanks for hopping on when you could.",
-      "spokenText": "Hi there! Thanks for hopping on when you could.",
+      "en": "Hi there, glad you could make it!",
+      "spokenText": "Hi there, glad you could make it!",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "My bad, running five behind! Order without me!",
@@ -1141,24 +1142,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Casual vs. Client",
-        "ja": "カジュアルと取引先",
-        "ne": "क्याजुअल र क्लाइन्ट",
-        "zh": "熟人与客户",
-        "ko": "동료 vs. 클라이언트"
+        "ja": "同僚向けと社外向け",
+        "ne": "सहज र शिष्ट बोली",
+        "zh": "同事闲聊与对客得体",
+        "ko": "편한 말투와 비즈니스 톤"
       },
       "contextCue": {
         "en": "Joining a few minutes late: casual friend vs. client call - Friends want speed; clients and interviewers appreciate gratitude first before a quick apology.",
-        "ja": "数分遅れて合流：友人か取引先か（日本語では「すみません、遅れました」と謝罪から入るのが定番ですが、英語のクライアント対応や面接では、まず待ってくれたことへの感謝を伝えてから短く謝るほうが落ち着いた印象になります。友人相手なら手短に伝えるだけで十分です。）",
-        "ne": "अलि ढिला पुग्दा: मिल्ने साथी र क्लाइन्ट कल (साथीलाई त छिट्टै खबर चाहिएको हुन्छ, त्यसैले छोटो सरी पुग्छ। क्लाइन्ट वा इन्टरभ्युमा चाहिँ पहिले पर्खिदिनुभएकोमा धन्यवाद दिएर छोटो माफी माग्नुस्।)",
-        "zh": "迟到几分钟：见好友和见客户（好友只关心你还有几分钟到，别啰嗦；但面对客户或面试官，中文习惯连声说“不好意思”，英语里更推荐先谢对方耐心等，再简短道个歉，听起来更稳重。）",
-        "ko": "몇 분 늦었을 때: 편한 사이 vs. 클라이언트 (한국어에서는 늦으면 무조건 '죄송해요'부터 꺼내기 쉽지만, 영어 업무 자리에서는 기다려 준 고마움을 먼저 전하고 짧게 사과하는 편이 훨씬 프로다워 보여요. 반대로 편한 사이에서는 핵심만 빠르게 알리면 충분해요.)"
+        "ja": "数分遅れて合流するとき（友達向けとクライアント向け）（友達には手短に状況を伝え、取引先や面接官にはまず「待ってくれたことへの感謝」を伝えます。）",
+        "ne": "केही मिनेट ढिला जोडिँदा: साथी र क्लाइन्टसँगको फरक बोली (साथीलाई छिटो खबर चाहिन्छ; क्लाइन्ट वा अन्तर्वार्ताकारलाई चाहिँ पहिले पर्खिदिएकोमा धन्यवाद दिनु राम्रो हुन्छ।)",
+        "zh": "晚到几分钟时：熟人随口打招呼与对客得体开场（对朋友讲求快言快语；对客户或面试官则先谢过对方的等待。）",
+        "ko": "몇 분 늦게 합류할 때: 편한 친구 vs. 고객 미팅 (친구에겐 빠르게 상황만 알리고, 고객이나 면접관에겐 기다려 준 데 대한 감사부터 먼저 전해요.)"
       },
       "meaning": {
-        "en": "Joining a few minutes late: casual friend vs. client call",
-        "ja": "こんにちは！お忙しい中ご参加ありがとうございます。",
-        "ne": "हाई! भ्याउनासाथ कलमा जोडिनुभएकोमा हजुरलाई धन्यवाद।",
-        "zh": "您好！谢谢您抽空上线。",
-        "ko": "안녕하세요! 시간 내어 접속해 주셔서 감사합니다."
+        "en": "Hi there, glad you could make it!",
+        "ja": "こんにちは、お越しいただきありがとうございます！",
+        "ne": "नमस्ते, आइपुग्नुभयो, खुसी लाग्यो!",
+        "zh": "你好呀，很高兴你能来！",
+        "ko": "안녕하세요, 와주셔서 감사해요!"
       },
       "scene": "group-intro-three",
       "seed": 142,
@@ -1197,30 +1198,30 @@
     },
     {
       "id": "l141-r-2",
-      "en": "Thanks so much for waiting - sorry for the quick delay.",
-      "spokenText": "Thanks so much for waiting, sorry for the quick delay.",
+      "en": "Thanks so much for waiting, sorry for the slight delay.",
+      "spokenText": "Thanks so much for waiting, sorry for the slight delay.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Casual vs. Client",
-        "ja": "カジュアルと取引先",
-        "ne": "क्याजुअल र क्लाइन्ट",
-        "zh": "熟人与客户",
-        "ko": "동료 vs. 클라이언트"
+        "ja": "同僚向けと社外向け",
+        "ne": "सहज र शिष्ट बोली",
+        "zh": "同事闲聊与对客得体",
+        "ko": "편한 말투와 비즈니스 톤"
       },
       "contextCue": {
         "en": "When someone says \"Yo, where are you at? Just grabbed us a table.\" (Friends want speed; clients and interviewers appreciate gratitude first before a quick apology.)",
-        "ja": "「Yo, where are you at? Just grabbed us a table.」と言われたときの返事（日本語では「すみません、遅れました」と謝罪から入るのが定番ですが、英語のクライアント対応や面接では、まず待ってくれたことへの感謝を伝えてから短く謝るほうが落ち着いた印象になります。友人相手なら手短に伝えるだけで十分です。）",
-        "ne": "\"Yo, where are you at? Just grabbed us a table.\" भन्दा फर्काउने जवाफ (साथीलाई त छिट्टै खबर चाहिएको हुन्छ, त्यसैले छोटो सरी पुग्छ। क्लाइन्ट वा इन्टरभ्युमा चाहिँ पहिले पर्खिदिनुभएकोमा धन्यवाद दिएर छोटो माफी माग्नुस्।)",
-        "zh": "当对方说“Yo, where are you at? Just grabbed us a table.”时的回应（好友只关心你还有几分钟到，别啰嗦；但面对客户或面试官，中文习惯连声说“不好意思”，英语里更推荐先谢对方耐心等，再简短道个歉，听起来更稳重。）",
-        "ko": "\"Yo, where are you at? Just grabbed us a table.\"라고 말을 걸어왔을 때의 대답 (한국어에서는 늦으면 무조건 '죄송해요'부터 꺼내기 쉽지만, 영어 업무 자리에서는 기다려 준 고마움을 먼저 전하고 짧게 사과하는 편이 훨씬 프로다워 보여요. 반대로 편한 사이에서는 핵심만 빠르게 알리면 충분해요.)"
+        "ja": "「Yo, where are you at? Just grabbed us a table.」と言われたときの返事（友達には手短に状況を伝え、取引先や面接官にはまず「待ってくれたことへの感謝」を伝えます。）",
+        "ne": "\"Yo, where are you at? Just grabbed us a table.\" भन्दा फर्काउने जवाफ (साथीलाई छिटो खबर चाहिन्छ; क्लाइन्ट वा अन्तर्वार्ताकारलाई चाहिँ पहिले पर्खिदिएकोमा धन्यवाद दिनु राम्रो हुन्छ।)",
+        "zh": "当对方说“Yo, where are you at? Just grabbed us a table.”时的回应（对朋友讲求快言快语；对客户或面试官则先谢过对方的等待。）",
+        "ko": "\"Yo, where are you at? Just grabbed us a table.\"라고 말을 걸어왔을 때의 대답 (친구에겐 빠르게 상황만 알리고, 고객이나 면접관에겐 기다려 준 데 대한 감사부터 먼저 전해요.)"
       },
       "meaning": {
-        "en": "Joining a few minutes late: casual friend vs. client call",
-        "ja": "お待ちいただきありがとうございます。少し遅れてしまい申し訳ありません。",
-        "ne": "पर्खिदिनुभएकोमा हजुरलाई धेरै धन्यवाद, अलि ढिला भयो, माफ गर्नुस् है।",
-        "zh": "非常感谢您耐心等待，抱歉稍微耽误了一点时间。",
-        "ko": "기다려 주셔서 정말 감사합니다. 조금 늦어져서 죄송합니다."
+        "en": "Thanks so much for waiting, sorry for the slight delay.",
+        "ja": "お待たせしてすみません、少し遅れてしまいました。",
+        "ne": "पर्खिदिनुभएकोमा धेरै धन्यवाद, अलि ढिलो भयो माफ गर्नुहोला।",
+        "zh": "久等了真不好意思，刚才稍微耽搁了一点。",
+        "ko": "기다려주셔서 정말 감사해요, 조금 늦어서 죄송합니다."
       },
       "scene": "group-intro-three",
       "seed": 144,
@@ -1492,34 +1493,34 @@
     },
     {
       "id": "l141-p-6",
-      "en": "Man, just tell the client their timeline makes zero sense!",
-      "spokenText": "Man, just tell the client their timeline makes zero sense!",
+      "en": "Honestly, this timeline makes zero sense. What should we tell the client?",
+      "spokenText": "Honestly, this timeline makes zero sense. What should we tell the client?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Wait, this looks totally off - Friday won't happen.",
-        "spokenText": "Wait, this looks totally off, Friday won't happen."
+        "en": "Yeah, it looks totally off. Friday just isn't happening.",
+        "spokenText": "Yeah, it looks totally off. Friday just isn't happening."
       },
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Casual vs. Client",
-        "ja": "カジュアルと取引先",
-        "ne": "क्याजुअल र क्लाइन्ट",
-        "zh": "熟人与客户",
-        "ko": "동료 vs. 클라이언트"
+        "ja": "同僚向けと社外向け",
+        "ne": "सहज र शिष्ट बोली",
+        "zh": "同事闲聊与对客得体",
+        "ko": "편한 말투와 비즈니스 톤"
       },
       "contextCue": {
         "en": "Flagging a problem: private peer chat vs. client call - \"One risk we might want to flag here is...\" keeps client or cross-team critiques calm and collaborative.",
-        "ja": "問題点の指摘：内輪かクライアントか（直接「無理です」と否定すると角が立ちますが、\"One risk we might want to flag here is...\" と「懸念点の共有」に言い換えるだけで、相手と一緒に解決する落ち着いた姿勢が伝わります。）",
-        "ne": "समस्या उठाउँदा: साथीको च्याट र क्लाइन्ट कल (सिधै 'तपाईंको प्लान मिल्दैन' भन्नुको साटो 'One risk we might want to flag here is...' भनेर 'हामी' को भाषामा कुरा राख्नुस्। यसले क्लाइन्ट वा अर्को टिमलाई आरोप नलगाई शालीन ढङ्गले समस्या राख्न सघाउँछ।)",
-        "zh": "指出问题：私下吐槽和客户会上（直接说排期“不合理”容易显得在顶撞客户，换成“One risk we might want to flag here is...”，用 we 把双方拉到同一边，一起排查隐患，态度平和又有说服力。）",
-        "ko": "문제 짚기: 친한 동료 vs. 클라이언트 (일정이 무리라고 직설적으로 말하면 자칫 불평처럼 들리기 쉬워요. \"One risk we might want to flag here is...\"로 운을 떼면 함께 해법을 찾는 차분한 협업 톤을 유지할 수 있어요.)"
+        "ja": "問題点や懸念を伝えるとき（同僚との本音 vs. 会議での丁寧表現）（「One risk we might want to flag here is...」なら、クライアントや他部署との会議でも協力的で落ち着いた印象を保てます。）",
+        "ne": "समस्या वा जोखिम देखाउँदा: साथीसँग र क्लाइन्ट कलमा (\"One risk we might want to flag here is...\" भन्दा क्लाइन्ट वा अर्को टिमसँग पनि आलोचना सहकार्यपूर्ण र शान्त सुनिन्छ।)",
+        "zh": "指出问题或风险：私下直白沟通与正式会议得体表述（说“One risk we might want to flag here is...”能把问题反馈保持平和，像一起找解决办法。）",
+        "ko": "문제나 리스크 짚어 내기: 동료와 속마음 vs. 고객 미팅 톤 (\"One risk we might want to flag here is...\"라고 하면 고객이나 타 부서와 얘기할 때도 차분하고 협력적인 느낌을 줘요.)"
       },
       "meaning": {
-        "en": "Flagging a problem: private peer chat vs. client call",
-        "ja": "もう、このスケジュールはさすがに無理だってクライアントに言っちゃいなよ！",
-        "ne": "यार, क्लाइन्टलाई सिधै भनिदेऊ न, उनीहरूको टाइमलाइन त मिल्दै मिल्दैन!",
-        "zh": "天哪，你就直接跟客户说，他们这排期完全不靠谱！",
-        "ko": "아니, 클라이언트한테 일정이 말이 안 된다고 그냥 말해 버려요!"
+        "en": "Honestly, this timeline makes zero sense. What should we tell the client?",
+        "ja": "正直、このスケジュールまったく無理があるよね。クライアントにはなんて伝えようか？",
+        "ne": "साँच्चै भन्नुपर्दा, यो समयतालिकाको त कुनै तुक नै छैन। क्लाइन्टलाई के भन्ने होला?",
+        "zh": "老实说，这个时间表简直离谱。咱们该怎么跟客户说啊？",
+        "ko": "솔직히 이 일정은 전혀 말이 안 돼요. 클라이언트한테 뭐라고 말씀드려야 할까요?"
       },
       "scene": "group-intro-three",
       "seed": 153,
@@ -1527,30 +1528,30 @@
     },
     {
       "id": "l141-r-5",
-      "en": "Wait, this looks totally off - Friday won't happen.",
-      "spokenText": "Wait, this looks totally off, Friday won't happen.",
+      "en": "Yeah, it looks totally off. Friday just isn't happening.",
+      "spokenText": "Yeah, it looks totally off. Friday just isn't happening.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Casual vs. Client",
-        "ja": "カジュアルと取引先",
-        "ne": "क्याजुअल र क्लाइन्ट",
-        "zh": "熟人与客户",
-        "ko": "동료 vs. 클라이언트"
+        "ja": "同僚向けと社外向け",
+        "ne": "सहज र शिष्ट बोली",
+        "zh": "同事闲聊与对客得体",
+        "ko": "편한 말투와 비즈니스 톤"
       },
       "contextCue": {
         "en": "When someone says \"Man, just tell the client their timeline makes zero sense!\" (\"One risk we might want to flag here is...\" keeps client or cross-team critiques calm and collaborative.)",
-        "ja": "「Man, just tell the client their timeline makes zero sense!」と言われたときの返事（直接「無理です」と否定すると角が立ちますが、\"One risk we might want to flag here is...\" と「懸念点の共有」に言い換えるだけで、相手と一緒に解決する落ち着いた姿勢が伝わります。）",
-        "ne": "\"Man, just tell the client their timeline makes zero sense!\" भन्दा फर्काउने जवाफ (सिधै 'तपाईंको प्लान मिल्दैन' भन्नुको साटो 'One risk we might want to flag here is...' भनेर 'हामी' को भाषामा कुरा राख्नुस्। यसले क्लाइन्ट वा अर्को टिमलाई आरोप नलगाई शालीन ढङ्गले समस्या राख्न सघाउँछ।)",
-        "zh": "当对方说“Man, just tell the client their timeline makes zero sense!”时的回应（直接说排期“不合理”容易显得在顶撞客户，换成“One risk we might want to flag here is...”，用 we 把双方拉到同一边，一起排查隐患，态度平和又有说服力。）",
-        "ko": "\"Man, just tell the client their timeline makes zero sense!\"라고 말을 걸어왔을 때의 대답 (일정이 무리라고 직설적으로 말하면 자칫 불평처럼 들리기 쉬워요. \"One risk we might want to flag here is...\"로 운을 떼면 함께 해법을 찾는 차분한 협업 톤을 유지할 수 있어요.)"
+        "ja": "「Man, just tell the client their timeline makes zero sense!」と言われたときの返事（「One risk we might want to flag here is...」なら、クライアントや他部署との会議でも協力的で落ち着いた印象を保てます。）",
+        "ne": "\"Man, just tell the client their timeline makes zero sense!\" भन्दा फर्काउने जवाफ (\"One risk we might want to flag here is...\" भन्दा क्लाइन्ट वा अर्को टिमसँग पनि आलोचना सहकार्यपूर्ण र शान्त सुनिन्छ।)",
+        "zh": "当对方说“Man, just tell the client their timeline makes zero sense!”时的回应（说“One risk we might want to flag here is...”能把问题反馈保持平和，像一起找解决办法。）",
+        "ko": "\"Man, just tell the client their timeline makes zero sense!\"라고 말을 걸어왔을 때의 대답 (\"One risk we might want to flag here is...\"라고 하면 고객이나 타 부서와 얘기할 때도 차분하고 협력적인 느낌을 줘요.)"
       },
       "meaning": {
-        "en": "Flagging a problem: private peer chat vs. client call",
-        "ja": "ちょっと待って、これ明らかにおかしいよ。金曜は無理だね。",
-        "ne": "पख त, यो त पूरै गडबड देखिराछ, शुक्रबार त हुँदै हुँदैन।",
-        "zh": "等等，这看着完全不对劲，周五肯定赶不上。",
-        "ko": "잠깐, 이거 완전 이상한데요. 금요일은 절대 무리예요."
+        "en": "Yeah, it looks totally off. Friday just isn't happening.",
+        "ja": "うん、明らかにおかしいよね。金曜日はさすがに無理だよ。",
+        "ne": "अँ, पूरै नमिलेको देखिन्छ। शुक्रबार त कत्ति पनि सम्भव छैन।",
+        "zh": "是啊，看着完全不靠谱。周五肯定赶不出来。",
+        "ko": "네, 완전히 어긋난 것 같아요. 금요일은 도저히 무리예요."
       },
       "scene": "group-intro-three",
       "seed": 154,
@@ -1558,30 +1559,30 @@
     },
     {
       "id": "l141-r-6",
-      "en": "One risk we might want to flag here is...",
-      "spokenText": "One risk we might want to flag here is.",
+      "en": "One risk we might want to flag here is the Friday timeline.",
+      "spokenText": "One risk we might want to flag here is the Friday timeline.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Casual vs. Client",
-        "ja": "カジュアルと取引先",
-        "ne": "क्याजुअल र क्लाइन्ट",
-        "zh": "熟人与客户",
-        "ko": "동료 vs. 클라이언트"
+        "ja": "同僚向けと社外向け",
+        "ne": "सहज र शिष्ट बोली",
+        "zh": "同事闲聊与对客得体",
+        "ko": "편한 말투와 비즈니스 톤"
       },
       "contextCue": {
         "en": "When someone says \"Man, just tell the client their timeline makes zero sense!\" (\"One risk we might want to flag here is...\" keeps client or cross-team critiques calm and collaborative.)",
-        "ja": "「Man, just tell the client their timeline makes zero sense!」と言われたときの返事（直接「無理です」と否定すると角が立ちますが、\"One risk we might want to flag here is...\" と「懸念点の共有」に言い換えるだけで、相手と一緒に解決する落ち着いた姿勢が伝わります。）",
-        "ne": "\"Man, just tell the client their timeline makes zero sense!\" भन्दा फर्काउने जवाफ (सिधै 'तपाईंको प्लान मिल्दैन' भन्नुको साटो 'One risk we might want to flag here is...' भनेर 'हामी' को भाषामा कुरा राख्नुस्। यसले क्लाइन्ट वा अर्को टिमलाई आरोप नलगाई शालीन ढङ्गले समस्या राख्न सघाउँछ।)",
-        "zh": "当对方说“Man, just tell the client their timeline makes zero sense!”时的回应（直接说排期“不合理”容易显得在顶撞客户，换成“One risk we might want to flag here is...”，用 we 把双方拉到同一边，一起排查隐患，态度平和又有说服力。）",
-        "ko": "\"Man, just tell the client their timeline makes zero sense!\"라고 말을 걸어왔을 때의 대답 (일정이 무리라고 직설적으로 말하면 자칫 불평처럼 들리기 쉬워요. \"One risk we might want to flag here is...\"로 운을 떼면 함께 해법을 찾는 차분한 협업 톤을 유지할 수 있어요.)"
+        "ja": "「Man, just tell the client their timeline makes zero sense!」と言われたときの返事（「One risk we might want to flag here is...」なら、クライアントや他部署との会議でも協力的で落ち着いた印象を保てます。）",
+        "ne": "\"Man, just tell the client their timeline makes zero sense!\" भन्दा फर्काउने जवाफ (\"One risk we might want to flag here is...\" भन्दा क्लाइन्ट वा अर्को टिमसँग पनि आलोचना सहकार्यपूर्ण र शान्त सुनिन्छ।)",
+        "zh": "当对方说“Man, just tell the client their timeline makes zero sense!”时的回应（说“One risk we might want to flag here is...”能把问题反馈保持平和，像一起找解决办法。）",
+        "ko": "\"Man, just tell the client their timeline makes zero sense!\"라고 말을 걸어왔을 때의 대답 (\"One risk we might want to flag here is...\"라고 하면 고객이나 타 부서와 얘기할 때도 차분하고 협력적인 느낌을 줘요.)"
       },
       "meaning": {
-        "en": "Flagging a problem: private peer chat vs. client call",
-        "ja": "ここで一点、共有しておきたいリスクがありまして……",
-        "ne": "यहाँ हामीले पहिले नै ध्यान दिनुपर्ने एउटा जोखिम चाहिँ...",
-        "zh": "这边有个风险，我们可能需要先提一下……",
-        "ko": "여기서 한 가지 짚고 넘어가야 할 리스크가 있습니다..."
+        "en": "One risk we might want to flag here is the Friday timeline.",
+        "ja": "ここで一つ懸念点として共有しておきたいのが、金曜日のスケジュールについてです。",
+        "ne": "यहाँ हामीले औँल्याउनुपर्ने एउटा जोखिम चाहिँ शुक्रबारको समयसीमा हो।",
+        "zh": "这边有一个风险我们需要提前沟通一下，就是周五的交付节点。",
+        "ko": "여기서 저희가 미리 짚고 넘어가야 할 리스크 하나는 금요일 일정입니다."
       },
       "scene": "group-intro-three",
       "seed": 155,
@@ -1787,30 +1788,30 @@
     },
     {
       "id": "l141-r-10",
-      "en": "Good to know - appreciate it!",
-      "spokenText": "Good to know, appreciate it!",
+      "en": "Sounds good, thanks Nadia!",
+      "spokenText": "Sounds good, thanks Nadia!",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Reading Tone Cues",
-        "ja": "相手のトーンを読む",
-        "ne": "टोन बुझ्ने",
+        "ja": "相手のトーンに合わせる",
+        "ne": "माहोलअनुसार जवाफ",
         "zh": "接住语气信号",
-        "ko": "말투 신호 읽기"
+        "ko": "상대 톤에 발맞추기"
       },
       "contextCue": {
         "en": "When someone says \"Please, no need for Mr. Chen - David is great!\" (Switching to their first name right away shows warmth and social ease without swinging too slangy.)",
-        "ja": "「Please, no need for Mr. Chen - David is great!」と言われたときの返事（日本語の感覚だと目上の人に敬称を外すのはためらいがちですが、英語では勧められたらすぐ下の名前で呼ぶのが好印象です。ただし急にスラング調にくずさず、温かさを保つのがコツです。）",
-        "ne": "\"Please, no need for Mr. Chen - David is great!\" भन्दा फर्काउने जवाफ (नेपाली बानीले सिनियरलाई सिधै नामले बोलाउन अलि अप्ठ्यारो लाग्न सक्छ, तर अङ्ग्रेजीमा उहाँहरूले नै फर्स्ट नेम लिनुस् भनेपछि तुरुन्तै नामले बोलाउनुस्। यसो गर्दा धेरै स्ल्याङ नबोलिकनै मिजासिलो र न्यानो सुनिन्छ।)",
-        "zh": "当对方说“Please, no need for Mr. Chen - David is great!”时的回应（中文职场习惯一直敬称“陈总”“陈老师”，但英语里前辈主动让你直呼名字时，如果还固守 Mr. 或 Ms. 反而显得见外；当场改口叫名字，同时保持礼貌语调，分寸感刚刚好。）",
-        "ko": "\"Please, no need for Mr. Chen - David is great!\"라고 말을 걸어왔을 때의 대답 (한국어 감각으로는 윗사람 이름을 바로 부르기 망설여지지만, 영어권에서 상대가 먼저 권했는데도 호칭을 고집하면 오히려 거리감이 생겨요. 바로 이름을 불러 주되 말투 자체는 과하게 가벼워지지 않게 유지해 보세요.)"
+        "ja": "「Please, no need for Mr. Chen - David is great!」と言われたときの返事（すぐに下の名前で呼び直すことで、馴れ馴れしくなりすぎず温かく空気を読めたことが伝わります。）",
+        "ne": "\"Please, no need for Mr. Chen - David is great!\" भन्दा फर्काउने जवाफ (तुरुन्तै नामले बोलाउँदा न त अति अनौपचारिक सुनिन्छ, न त कडा नै - न्यानो र सहज तालमेल झल्किन्छ।)",
+        "zh": "当对方说“Please, no need for Mr. Chen - David is great!”时的回应（顺势直呼对方名字，既接住了亲切好意，又保持着分寸与礼貌。）",
+        "ko": "\"Please, no need for Mr. Chen - David is great!\"라고 말을 걸어왔을 때의 대답 (바로 이름을 불러 드리면 너무 가볍지도 딱딱하지도 않게 따뜻한 센스를 보여줄 수 있어요.)"
       },
       "meaning": {
-        "en": "Dropping formal titles & matching a mentor's casual cue",
-        "ja": "そう言っていただけて助かります、ありがとうございます！",
-        "ne": "थाहा पाउँदा सजिलो भयो, धन्यवाद है!",
-        "zh": "记下了，谢谢！",
-        "ko": "알려 주셔서 감사해요, 한결 편하네요!"
+        "en": "Sounds good, thanks Nadia!",
+        "ja": "了解、ありがとうナディア！",
+        "ne": "ठीक छ, धन्यवाद नादिया!",
+        "zh": "没问题，谢谢纳迪亚！",
+        "ko": "좋아요, 고마워요 나디아!"
       },
       "scene": "group-intro-three",
       "seed": 162,
@@ -2017,7 +2018,7 @@
       "options": [
         "My bad guys, running behind!",
         "Pardon my unforgivable tardiness on this teleconference.",
-        "Thanks so much for waiting - sorry for the quick delay.",
+        "Thanks so much for waiting, sorry for the slight delay.",
         "Yo, my laptop totally froze!"
       ],
       "correctIndex": 2,

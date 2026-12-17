@@ -324,21 +324,21 @@
                 },
                 {
                   "id": "l121-r-6",
-                  "en": "Thanks! I've spoken English since school, actually.",
-                  "spokenText": "Thanks! I've spoken English since school, actually.",
+                  "en": "Thanks! I've spoken English since I was a kid, actually.",
+                  "spokenText": "Thanks! I've spoken English since I was a kid, actually.",
                   "tag": {
                     "en": "Longtime speaker",
-                    "ja": "長い英語歴を伝える",
-                    "ne": "पहिलेदेखि बोल्ने",
-                    "zh": "早就说惯了",
-                    "ko": "오랜 사용자"
+                    "ja": "学生時代から",
+                    "ne": "स्कुलदेखि नै",
+                    "zh": "早就会说",
+                    "ko": "오래 쓴 경우"
                   },
                   "meaning": {
-                    "en": "Fielding \"Your English is so good!\" lightly",
-                    "ja": "ありがとうございます！実は学生のころから英語を話しているんです。",
-                    "ne": "थ्याङ्क्स! खासमा स्कुल पढ्दादेखि नै अङ्ग्रेजी बोल्दै आएको छु।",
-                    "zh": "谢谢！其实我上学那会儿就开始说英语了。",
-                    "ko": "감사해요! 사실 학창 시절부터 영어를 써 왔어요."
+                    "en": "Thanks! I've spoken English since I was a kid, actually.",
+                    "ja": "ありがとうございます！実は子どもの頃から英語を話してたんです。",
+                    "ne": "धन्यवाद! खासमा मैले त सानैदेखि अङ्ग्रेजी बोल्दै आएको हो नि।",
+                    "zh": "谢谢！其实我从小就说英语啦。",
+                    "ko": "감사해요! 사실 어릴 때부터 영어를 썼거든요."
                   }
                 }
               ],
@@ -377,21 +377,21 @@
               "prompts": [
                 {
                   "id": "l121-p-5",
-                  "en": "Have you ever visited, or are you from around here?",
-                  "spokenText": "Have you ever visited, or are you from around here?",
+                  "en": "Have you ever visited? What about you, are you from around here?",
+                  "spokenText": "Have you ever visited? What about you, are you from around here?",
                   "tag": {
                     "en": "Flip the chat",
-                    "ja": "相手に聞き返す",
-                    "ne": "कुरा उता फर्काउने",
-                    "zh": "反问对方",
-                    "ko": "질문 돌려주기"
+                    "ja": "対等なパス",
+                    "ne": "बराबरीको प्रश्न",
+                    "zh": "顺势反问",
+                    "ko": "자연스런 역질문"
                   },
                   "meaning": {
-                    "en": "Turning the question back & wrapping up background talk",
-                    "ja": "向こうに行かれたことはありますか？それともこの辺りのご出身ですか？",
-                    "ne": "हजुर कहिल्यै उता घुम्न जानुभएको छ, कि यतैतिरको हुनुहुन्छ?",
-                    "zh": "你去过那边吗？对了，你本来就是这附近的人吗？",
-                    "ko": "혹시 가 보신 적 있어요, 아니면 이 근처 출신이세요?"
+                    "en": "Have you ever visited? What about you, are you from around here?",
+                    "ja": "行ったことありますか？そちらこそ、この辺りのご出身ですか？",
+                    "ne": "तपाईं कहिल्यै घुम्न जानुभएको छ? अनि तपाईं नि, यतैतिरको हो?",
+                    "zh": "你去过吗？那你呢，你是这附近的人吗？",
+                    "ko": "가보신 적 있어요? 그쪽은요, 여기 근처 출신이세요?"
                   }
                 },
                 {
@@ -486,58 +486,58 @@
             {
               "id": "l121-c1-t1",
               "who": "Alex",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Loved your point earlier! Where are you from originally?",
-              "spokenText": "Loved your point earlier! Where are you from originally?",
+              "en": "Hey, I'm Alex! Great turnout tonight. Where are you from originally?",
+              "spokenText": "Hey, I'm Alex! Great turnout tonight. Where are you from originally?",
               "highlights": [
                 "Where are you from originally?"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Loved your point earlier! Where are you from originally?",
-                "ja": "さっきのお話、すごくよかったです！もともとどちらのご出身ですか？",
-                "ne": "अघि हजुरले भन्नुभएको कुरा मलाई कस्तो मन पर्‍यो! अनि हजुर खासमा कहाँको हुनुहुन्छ?",
-                "zh": "刚才你那个观点说得真好！你原本是哪儿人呀？",
-                "ko": "아까 하신 말씀 정말 좋았어요! 원래 어디 출신이세요?"
+                "en": "Hey, I'm Alex! Great turnout tonight. Where are you from originally?",
+                "ja": "どうも、アレックスです！今夜はすごい人ですね。ご出身はどちらなんですか？",
+                "ne": "हाई, म एलेक्स! आज त राम्रै भिड छ नि। तपाईंको पुर्ख्यौली घर चाहिँ कता हो?",
+                "zh": "嗨，我叫亚历克斯！今晚来的人真不少啊。你老家是哪儿的？",
+                "ko": "안녕하세요, 저 알렉스예요! 오늘 사람 정말 많이 왔네요. 원래 고향이 어디세요?"
               }
             },
             {
               "id": "l121-c1-t2",
               "who": "Asha",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Grew up abroad, and Boston's home now! How about you?",
-              "spokenText": "Grew up abroad, and Boston's home now! How about you?",
+              "en": "Hi, I'm Asha. I grew up in Mumbai, and Boston's home now! How about you?",
+              "spokenText": "Hi, I'm Asha. I grew up in Mumbai, and Boston's home now! How about you?",
               "highlights": [
                 "Boston's home now!"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Grew up abroad, and Boston's home now! How about you?",
-                "ja": "海外で育ちましたが、今はボストンがホームなんです！ご出身はどちらですか？",
-                "ne": "विदेशमा हुर्किएँ, अनि अहिलेचाहिँ बोस्टन नै घर हो! हजुर नि?",
-                "zh": "我在国外长大的，现在波士顿就是我家啦！你呢？",
-                "ko": "어릴 땐 해외에서 자랐고, 지금은 보스턴이 집이에요! 어디서 오셨어요?"
+                "en": "Hi, I'm Asha. I grew up in Mumbai, and Boston's home now! How about you?",
+                "ja": "はじめまして、アーシャです。ムンバイで育って、今はボストンが地元なんです！あなたは？",
+                "ne": "नमस्ते, म आशा। म मुम्बईमा हुर्किएँ, अनि अहिले चाहिँ बोस्टन नै मेरो घर हो! तपाईंको नि?",
+                "zh": "你好，我是阿莎。我在孟买长大，现在住波士顿啦！你呢？",
+                "ko": "안녕하세요, 저는 아샤예요. 뭄바이에서 자랐고 지금은 보스턴에 정착해서 살아요! 그쪽은요?"
               }
             },
             {
               "id": "l121-c1-t3",
               "who": "Alex",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "From Denver! Wow, your English is so good!",
-              "spokenText": "From Denver! Wow, your English is so good!",
+              "en": "Denver, actually! I'd love to visit India sometime. Wow, your English is so good!",
+              "spokenText": "Denver, actually! I'd love to visit India sometime. Wow, your English is so good!",
               "highlights": [
                 "your English is so good!"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "From Denver! Wow, your English is so good!",
-                "ja": "デンバーです！それにしても、英語すごくお上手ですね！",
-                "ne": "म चाहिँ डेनभरबाट हो! वाउ, हजुरको अङ्ग्रेजी त कस्तो राम्रो रैछ!",
-                "zh": "我从丹佛来的！哇，你英语说得真好！",
-                "ko": "덴버에서 왔어요! 와, 영어 정말 잘하시네요!"
+                "en": "Denver, actually! I'd love to visit India sometime. Wow, your English is so good!",
+                "ja": "実はデンバーなんですよ！いつかインドにも行ってみたいです。ていうか、英語めちゃくちゃ上手ですね！",
+                "ne": "खासमा डेनभर हो! मलाई पनि कुनै दिन भारत घुम्न मन छ। वाउ, तपाईंको अङ्ग्रेजी त कस्तो राम्रो!",
+                "zh": "其实我是丹佛的！真希望以后有机会去印度玩。哇，你英语说得也太好了吧！",
+                "ko": "사실 저 덴버 출신이에요! 언젠가 인도에도 꼭 가보고 싶어요. 와, 근데 영어 진짜 잘하시네요!"
               }
             },
             {
@@ -741,21 +741,21 @@
               "replies": [
                 {
                   "id": "l121-r-12",
-                  "en": "Yeah, my parents kept it strict at dinner, and I'm so glad now.",
-                  "spokenText": "Yeah, my parents kept it strict at dinner, and I'm so glad now.",
+                  "en": "Yeah, my parents were pretty strict about it at dinner, and I'm so glad now.",
+                  "spokenText": "Yeah, my parents were pretty strict about it at dinner, and I'm so glad now.",
                   "tag": {
                     "en": "Grateful",
-                    "ja": "感謝を込めて",
-                    "ne": "अहिले खुसी लाग्ने",
-                    "zh": "庆幸坚持",
-                    "ko": "감사한 마음"
+                    "ja": "親に感謝",
+                    "ne": "आभारी",
+                    "zh": "心怀感激",
+                    "ko": "고마운 마음"
                   },
                   "meaning": {
-                    "en": "Speaking a family language at home & keeping it sharp",
-                    "ja": "うん、夕食のときは両親がそのルールに厳しくて、今はすごく感謝してるよ。",
-                    "ne": "अँ, आमाबुबाले बेलुकाको खाना खाँदा त घरकै भाषा बोल्नैपर्छ भन्नुहुन्थ्यो, अनि अहिले आएर कस्तो खुसी लाग्छ।",
-                    "zh": "嗯，我爸妈以前吃晚饭时要求特别严，现在我还挺庆幸的。",
-                    "ko": "네, 부모님이 저녁 먹을 땐 꼭 쓰게 하셨는데 지금은 정말 감사해요."
+                    "en": "Yeah, my parents were pretty strict about it at dinner, and I'm so glad now.",
+                    "ja": "ええ、うちは夕食のとき親が結構厳しくて。でも今はほんとに感謝してます。",
+                    "ne": "अँ, खाना खाने बेला आमाबुबा अलि कडै हुनुहुन्थ्यो यसमा, तर अहिले आएर चाहिँ एकदमै खुसी लाग्छ।",
+                    "zh": "对啊，以前吃晚饭的时候我爸妈管得可严了，不过现在还真挺感激他们的。",
+                    "ko": "네, 저녁 먹을 때 부모님이 꽤 엄격하셨는데 지금은 그게 너무 감사해요."
                   }
                 },
                 {
@@ -779,21 +779,21 @@
                 },
                 {
                   "id": "l121-r-14",
-                  "en": "I understand everything, though speaking takes me a warm-up minute.",
-                  "spokenText": "I understand everything, though speaking takes me a warm up minute.",
+                  "en": "I understand everything, though it takes me a minute to warm up when I speak.",
+                  "spokenText": "I understand everything, though it takes me a minute to warm up when I speak.",
                   "tag": {
                     "en": "Need warm-up",
-                    "ja": "慣らしが必要",
-                    "ne": "लय समाउन समय",
-                    "zh": "需要热身",
-                    "ko": "워밍업 필요"
+                    "ja": "聞くのは完璧",
+                    "ne": "बुझ्न सजिलो",
+                    "zh": "听懂但开口慢热",
+                    "ko": "듣기는 완벽"
                   },
                   "meaning": {
-                    "en": "Speaking a family language at home & keeping it sharp",
-                    "ja": "聞くのは全部わかるんだけど、話すほうは少しウォーミングアップがいるかな。",
-                    "ne": "बुझ्न त सबै बुझ्छु, तर बोल्न सुरु गर्दाचाहिँ लय समाउन एकछिन लाग्छ।",
-                    "zh": "听是全都能听懂，不过开口说得先热身一会儿。",
-                    "ko": "듣는 건 다 알아듣는데, 말할 땐 입이 풀릴 시간이 잠깐 필요해요."
+                    "en": "I understand everything, though it takes me a minute to warm up when I speak.",
+                    "ja": "言ってることは全部わかるんですけど、自分で話すとなるとエンジンがかかるまでちょっと時間がかかるんですよね。",
+                    "ne": "बुझ्न त सबै बुझ्छु, तर बोल्दा चाहिँ अलि बानी पर्न एकछिन समय लाग्छ।",
+                    "zh": "听倒是全能听懂，就是自己开口说之前得先热热身。",
+                    "ko": "다 알아듣긴 하는데, 막상 말하려면 입이 풀리는 데 좀 시간이 걸려요."
                   }
                 }
               ],
@@ -1051,39 +1051,39 @@
             {
               "id": "l121-c2-t3",
               "who": "Hannah",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Totally! Growing up between two cultures gives you the best of both worlds.",
-              "spokenText": "Totally! Growing up between two cultures gives you the best of both worlds.",
+              "en": "I'm jealous! I'd love to speak a second language, even with an accent.",
+              "spokenText": "I'm jealous! I'd love to speak a second language, even with an accent.",
               "highlights": [
-                "Growing up between two cultures gives you the best of both worlds."
+                "speak a second language"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Totally! Growing up between two cultures gives you the best of both worlds.",
-                "ja": "わかる！二つの文化のあいだで育つと、両方のいいとこ取りができるよね。",
-                "ne": "हो त नि! दुईवटा संस्कृतिबीच हुर्किँदा दुवैतिरका राम्रा कुरा आफ्नो बनाउन पाइन्छ।",
-                "zh": "真的！在两种文化之间长大，两边的好处都能享受到。",
-                "ko": "완전! 두 문화 사이에서 자라면 양쪽의 좋은 점을 다 누리는 거잖아."
+                "en": "I'm jealous! I'd love to speak a second language, even with an accent.",
+                "ja": "うらやましいなあ！なまりがあってもいいから、もう一言語話せるようになりたいですよ。",
+                "ne": "कस्तो ईर्ष्या लाग्यो! लबज फरक भए नि मलाई त दोस्रो भाषा बोल्न जान्न मन छ।",
+                "zh": "好羡慕啊！哪怕带点口音，我也好想会说一门外语。",
+                "ko": "부러워요! 억양이 좀 있더라도 저도 외국어 하나쯤은 해보고 싶어요."
               }
             },
             {
               "id": "l121-c2-t4",
               "who": "Asha",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Agreed - having an accent just means you speak more than one language.",
-              "spokenText": "Agreed, having an accent just means you speak more than one language.",
+              "en": "Go for it! Having an accent just means you speak more than one language.",
+              "spokenText": "Go for it! Having an accent just means you speak more than one language.",
               "highlights": [
-                "having an accent just means you speak more than one language."
+                "Having an accent just means you speak more than one language."
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Agreed - having an accent just means you speak more than one language.",
-                "ja": "ほんとそう。アクセントがあるってことは、複数の言語を話せるってことだしね。",
-                "ne": "ठ्याक्कै भन्यौ! एक्सेन्ट हुनु भनेको त तिमी एकभन्दा बढी भाषा बोल्छौ भन्ने मात्रै हो।",
-                "zh": "没错，有口音恰恰说明你会说不止一门语言。",
-                "ko": "맞아, 억양이 있다는 건 언어를 두 개 이상 한다는 뜻일 뿐이니까."
+                "en": "Go for it! Having an accent just means you speak more than one language.",
+                "ja": "ぜひやってみてくださいよ！なまりがあるってことは、それだけ複数の言語を話せるってことですから。",
+                "ne": "सिक्नुस् न त! लबज हुनु भनेको त तपाईंले एकभन्दा बढी भाषा बोल्नुहुन्छ भन्ने पो हो त।",
+                "zh": "那就学起来呀！有口音恰恰说明你会不止一门语言嘛。",
+                "ko": "도전해 보세요! 억양이 있다는 건 그만큼 할 줄 아는 언어가 하나 더 있다는 뜻이잖아요."
               }
             }
           ]
@@ -1389,30 +1389,30 @@
     },
     {
       "id": "l121-r-6",
-      "en": "Thanks! I've spoken English since school, actually.",
-      "spokenText": "Thanks! I've spoken English since school, actually.",
+      "en": "Thanks! I've spoken English since I was a kid, actually.",
+      "spokenText": "Thanks! I've spoken English since I was a kid, actually.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Poised Replies",
-        "ja": "落ち着いた返し方",
-        "ne": "ढुक्क जवाफ",
-        "zh": "从容接话",
-        "ko": "여유 있는 대처"
+        "ja": "出身地と褒め言葉への返答",
+        "ne": "सन्तुलित र सहज जवाफ",
+        "zh": "得体从容的回应",
+        "ko": "여유 있는 응대"
       },
       "contextCue": {
         "en": "When someone says \"Wow, your English is so good!\" (Accepts their goodwill warmly without shrinking yourself or over-explaining.)",
-        "ja": "「Wow, your English is so good!」と言われたときの返事（日本語だとつい「いえいえ、まだまだで」と謙遜しがちですが、英語ではまず \"Thanks!\" で好意を受け取り、事実をひと言添えるほうが大人同士の自然なやりとりになります。）",
-        "ne": "\"Wow, your English is so good!\" भन्दा फर्काउने जवाफ (नेपाली बानीजस्तो 'हैन, मलाई खासै आउँदैन' भनेर आफूलाई सानो नबनाउनुस्, अनि नरिसाउनुस् पनि। थ्याङ्क्स भन्दै हल्का जवाफ दिनुस्, कुरा आफैँ राम्रो मोडमा जान्छ।)",
-        "zh": "当对方说“Wow, your English is so good!”时的回应（中文里遇到夸奖常习惯客气一句“哪有哪有，我还差得远”，但在英语里这样自谦反而容易显得不够自信。笑着说声“Thanks!”，再轻描淡写带一句自己平时一直用英语，大方接住善意，不用放低姿态，也不用多解释。）",
-        "ko": "\"Wow, your English is so good!\"라고 말을 걸어왔을 때의 대답 (호의 자체는 \"Thanks!\"로 쿨하게 받고, 영어가 일상이라는 사실만 담백하게 덧붙여 보세요. 구구절절 해명하거나 굳이 겸손을 떨지 않아도 분위기가 기분 좋게 정리돼요.)"
+        "ja": "「Wow, your English is so good!」と言われたときの返事（恐縮して謙遜しすぎることなく、大人の対等な立ち位置を笑顔で自然に示せます。）",
+        "ne": "\"Wow, your English is so good!\" भन्दा फर्काउने जवाफ (धेरै संकोच नमानी अर्काको सद्भाव स्वीकार्दै बराबरीको आत्मविश्वास कायम राख्छ।)",
+        "zh": "当对方说“Wow, your English is so good!”时的回应（温和收下善意，同时自然表明英语本就是你的工作与生活日常，不必过度谦虚。）",
+        "ko": "\"Wow, your English is so good!\"라고 말을 걸어왔을 때의 대답 (과하게 몸을 낮추거나 길게 해명하지 않고도 대등한 어른의 여유를 보여줄 수 있어요.)"
       },
       "meaning": {
-        "en": "Fielding \"Your English is so good!\" lightly",
-        "ja": "ありがとうございます！実は学生のころから英語を話しているんです。",
-        "ne": "थ्याङ्क्स! खासमा स्कुल पढ्दादेखि नै अङ्ग्रेजी बोल्दै आएको छु।",
-        "zh": "谢谢！其实我上学那会儿就开始说英语了。",
-        "ko": "감사해요! 사실 학창 시절부터 영어를 써 왔어요."
+        "en": "Thanks! I've spoken English since I was a kid, actually.",
+        "ja": "ありがとうございます！実は子どもの頃から英語を話してたんです。",
+        "ne": "धन्यवाद! खासमा मैले त सानैदेखि अङ्ग्रेजी बोल्दै आएको हो नि।",
+        "zh": "谢谢！其实我从小就说英语啦。",
+        "ko": "감사해요! 사실 어릴 때부터 영어를 썼거든요."
       },
       "scene": "group-intro-three",
       "seed": 130,
@@ -1420,8 +1420,8 @@
     },
     {
       "id": "l121-p-5",
-      "en": "Have you ever visited, or are you from around here?",
-      "spokenText": "Have you ever visited, or are you from around here?",
+      "en": "Have you ever visited? What about you, are you from around here?",
+      "spokenText": "Have you ever visited? What about you, are you from around here?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "I've never been, actually - I grew up about an hour north of here.",
@@ -1430,24 +1430,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Poised Replies",
-        "ja": "落ち着いた返し方",
-        "ne": "ढुक्क जवाफ",
-        "zh": "从容接话",
-        "ko": "여유 있는 대처"
+        "ja": "出身地と褒め言葉への返答",
+        "ne": "सन्तुलित र सहज जवाफ",
+        "zh": "得体从容的回应",
+        "ko": "여유 있는 응대"
       },
       "contextCue": {
         "en": "Turning the question back & wrapping up background talk - Friendly pivot when you are done being interviewed about where you are from.",
-        "ja": "出身の話を切り上げて聞き返す（自分の経歴ばかり聞かれる流れを止めたいときに役立つ切り替えフレーズです。\"Anyway, that's the short version\" と軽く区切って相手の話へ移れば、角を立てずに流れを変えられます。）",
-        "ne": "प्रश्न उतै फर्काएर ब्याकग्राउन्डको गफ बिट मार्ने (आफ्नै देश र ब्याकग्राउन्डबारे इन्टरभ्यु दिएजस्तो लाग्न थाल्यो भने यी वाक्यले मीठो पाराले कुरा अर्कोतिर मोडिदिनुस्।)",
-        "zh": "把问题抛回去，体面结束背景盘问（聊老家聊到不想再被连环追问时，用“Anyway, that's the short version”轻轻画个句号，马上把注意力转到对方的生活经历上，不用生硬打断也能体面收场。）",
-        "ko": "배경 이야기 마무리하고 되묻기 (출신에 대한 질문이 길어져서 그만 마무리하고 싶을 때 쓰기 좋은 전환 멘트예요. \"Anyway, that's the short version\"처럼 짧게 끊고 상대 이야기를 물으면 기분 상하지 않게 화제가 넘어가요.)"
+        "ja": "相手にも質問を返し、出身地インタビューを切り上げる（出身地の質問攻めを気持ちよく切り上げ、相手へ会話のボールを返せます。）",
+        "ne": "उल्टै प्रश्न फर्काउने र पृष्ठभूमि केरकार टुङ्ग्याउने (कहाँबाट आएको भन्ने केरकार टुङ्ग्याएर मित्रवत् ढंगले अर्कोतिर कुरा मोड्ने तरिका।)",
+        "zh": "顺势反问对方并礼貌结束出身追问（不想再像接受采访一样被追问出身时，用这句轻松把聚光灯转回对方身上。）",
+        "ko": "상대에게 질문 돌려주고 출신 이야기 마무리하기 (출신지에 대한 일방적인 질문 세례를 기분 좋게 마무리하고 대화의 공을 상대에게 넘겨줘요.)"
       },
       "meaning": {
-        "en": "Turning the question back & wrapping up background talk",
-        "ja": "向こうに行かれたことはありますか？それともこの辺りのご出身ですか？",
-        "ne": "हजुर कहिल्यै उता घुम्न जानुभएको छ, कि यतैतिरको हुनुहुन्छ?",
-        "zh": "你去过那边吗？对了，你本来就是这附近的人吗？",
-        "ko": "혹시 가 보신 적 있어요, 아니면 이 근처 출신이세요?"
+        "en": "Have you ever visited? What about you, are you from around here?",
+        "ja": "行ったことありますか？そちらこそ、この辺りのご出身ですか？",
+        "ne": "तपाईं कहिल्यै घुम्न जानुभएको छ? अनि तपाईं नि, यतैतिरको हो?",
+        "zh": "你去过吗？那你呢，你是这附近的人吗？",
+        "ko": "가보신 적 있어요? 그쪽은요, 여기 근처 출신이세요?"
       },
       "scene": "group-intro-three",
       "seed": 131,
@@ -1684,8 +1684,8 @@
       "spokenText": "Did you grow up speaking your family's language at home?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Yeah, my parents kept it strict at dinner, and I'm so glad now.",
-        "spokenText": "Yeah, my parents kept it strict at dinner, and I'm so glad now."
+        "en": "Yeah, my parents were pretty strict about it at dinner, and I'm so glad now.",
+        "spokenText": "Yeah, my parents were pretty strict about it at dinner, and I'm so glad now."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1715,30 +1715,30 @@
     },
     {
       "id": "l121-r-12",
-      "en": "Yeah, my parents kept it strict at dinner, and I'm so glad now.",
-      "spokenText": "Yeah, my parents kept it strict at dinner, and I'm so glad now.",
+      "en": "Yeah, my parents were pretty strict about it at dinner, and I'm so glad now.",
+      "spokenText": "Yeah, my parents were pretty strict about it at dinner, and I'm so glad now.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Bilingual Life",
-        "ja": "二言語での暮らし",
-        "ne": "दुई भाषाको जीवन",
-        "zh": "双语日常",
+        "ja": "バイリンガルの日常",
+        "ne": "द्विभाषिक जीवन",
+        "zh": "双语与多元文化",
         "ko": "이중언어 일상"
       },
       "contextCue": {
         "en": "When someone says \"Did you grow up speaking your family's language at home?\" (Warm, zero-shame ways to bond over heritage languages whether fluent or a little rusty.)",
-        "ja": "「Did you grow up speaking your family's language at home?」と言われたときの返事（久しぶりに使うと少しなまってしまう感覚を \"rusty\" と気軽に表現できると、完璧じゃない語学力も気負わず話せます。流暢かどうかに関係なく、家族の言葉への愛着を温かく共有できる表現です。）",
-        "ne": "\"Did you grow up speaking your family's language at home?\" भन्दा फर्काउने जवाफ (घरको भाषा फरर आए पनि वा अलिअलि बानी हराएको भए पनि लाज नमान्नुस्। यस्तै अनुभव सुनाउँदा विदेशमा बसेका धेरै साथीहरूसँग तुरुन्तै कुरा मिल्छ।)",
-        "zh": "当对方说“Did you grow up speaking your family's language at home?”时的回应（英语里形容语言太久没说变生疏，常用“rusty”（像生锈一样），听起来轻松又贴切，不管母语说得流利还是偶尔卡顿，都能坦然跟人聊开。）",
-        "ko": "\"Did you grow up speaking your family's language at home?\"라고 말을 걸어왔을 때의 대답 (집에서 쓰던 언어가 유창하든 조금 서툴러졌든 민망해하지 않고 따뜻하게 공감대를 쌓는 표현이에요. 특히 \"takes me a warm-up minute\"처럼 말하면 완벽하지 않아도 여유가 느껴져요.)"
+        "ja": "「Did you grow up speaking your family's language at home?」と言われたときの返事（完璧に話せても少しなまっていても、気負わず家族の言葉について温かく語り合えます。）",
+        "ne": "\"Did you grow up speaking your family's language at home?\" भन्दा फर्काउने जवाफ (परिवारको भाषा फरर्र आओस् वा अलि अभ्यास छुटेको होस्, निसंकोच आत्मीय अनुभव साट्न मद्दत गर्छ।)",
+        "zh": "当对方说“Did you grow up speaking your family's language at home?”时的回应（不管家乡话是否流利，都能坦然自在地分享家庭语言记忆。）",
+        "ko": "\"Did you grow up speaking your family's language at home?\"라고 말을 걸어왔을 때의 대답 (가족 모국어가 유창하든 조금 서툴든 부끄러움 없이 따뜻하게 이야기를 나눌 수 있어요.)"
       },
       "meaning": {
-        "en": "Speaking a family language at home & keeping it sharp",
-        "ja": "うん、夕食のときは両親がそのルールに厳しくて、今はすごく感謝してるよ。",
-        "ne": "अँ, आमाबुबाले बेलुकाको खाना खाँदा त घरकै भाषा बोल्नैपर्छ भन्नुहुन्थ्यो, अनि अहिले आएर कस्तो खुसी लाग्छ।",
-        "zh": "嗯，我爸妈以前吃晚饭时要求特别严，现在我还挺庆幸的。",
-        "ko": "네, 부모님이 저녁 먹을 땐 꼭 쓰게 하셨는데 지금은 정말 감사해요."
+        "en": "Yeah, my parents were pretty strict about it at dinner, and I'm so glad now.",
+        "ja": "ええ、うちは夕食のとき親が結構厳しくて。でも今はほんとに感謝してます。",
+        "ne": "अँ, खाना खाने बेला आमाबुबा अलि कडै हुनुहुन्थ्यो यसमा, तर अहिले आएर चाहिँ एकदमै खुसी लाग्छ।",
+        "zh": "对啊，以前吃晚饭的时候我爸妈管得可严了，不过现在还真挺感激他们的。",
+        "ko": "네, 저녁 먹을 때 부모님이 꽤 엄격하셨는데 지금은 그게 너무 감사해요."
       },
       "scene": "group-intro-three",
       "seed": 140,
@@ -1777,30 +1777,30 @@
     },
     {
       "id": "l121-r-14",
-      "en": "I understand everything, though speaking takes me a warm-up minute.",
-      "spokenText": "I understand everything, though speaking takes me a warm up minute.",
+      "en": "I understand everything, though it takes me a minute to warm up when I speak.",
+      "spokenText": "I understand everything, though it takes me a minute to warm up when I speak.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Bilingual Life",
-        "ja": "二言語での暮らし",
-        "ne": "दुई भाषाको जीवन",
-        "zh": "双语日常",
+        "ja": "バイリンガルの日常",
+        "ne": "द्विभाषिक जीवन",
+        "zh": "双语与多元文化",
         "ko": "이중언어 일상"
       },
       "contextCue": {
         "en": "When someone says \"Did you grow up speaking your family's language at home?\" (Warm, zero-shame ways to bond over heritage languages whether fluent or a little rusty.)",
-        "ja": "「Did you grow up speaking your family's language at home?」と言われたときの返事（久しぶりに使うと少しなまってしまう感覚を \"rusty\" と気軽に表現できると、完璧じゃない語学力も気負わず話せます。流暢かどうかに関係なく、家族の言葉への愛着を温かく共有できる表現です。）",
-        "ne": "\"Did you grow up speaking your family's language at home?\" भन्दा फर्काउने जवाफ (घरको भाषा फरर आए पनि वा अलिअलि बानी हराएको भए पनि लाज नमान्नुस्। यस्तै अनुभव सुनाउँदा विदेशमा बसेका धेरै साथीहरूसँग तुरुन्तै कुरा मिल्छ।)",
-        "zh": "当对方说“Did you grow up speaking your family's language at home?”时的回应（英语里形容语言太久没说变生疏，常用“rusty”（像生锈一样），听起来轻松又贴切，不管母语说得流利还是偶尔卡顿，都能坦然跟人聊开。）",
-        "ko": "\"Did you grow up speaking your family's language at home?\"라고 말을 걸어왔을 때의 대답 (집에서 쓰던 언어가 유창하든 조금 서툴러졌든 민망해하지 않고 따뜻하게 공감대를 쌓는 표현이에요. 특히 \"takes me a warm-up minute\"처럼 말하면 완벽하지 않아도 여유가 느껴져요.)"
+        "ja": "「Did you grow up speaking your family's language at home?」と言われたときの返事（完璧に話せても少しなまっていても、気負わず家族の言葉について温かく語り合えます。）",
+        "ne": "\"Did you grow up speaking your family's language at home?\" भन्दा फर्काउने जवाफ (परिवारको भाषा फरर्र आओस् वा अलि अभ्यास छुटेको होस्, निसंकोच आत्मीय अनुभव साट्न मद्दत गर्छ।)",
+        "zh": "当对方说“Did you grow up speaking your family's language at home?”时的回应（不管家乡话是否流利，都能坦然自在地分享家庭语言记忆。）",
+        "ko": "\"Did you grow up speaking your family's language at home?\"라고 말을 걸어왔을 때의 대답 (가족 모국어가 유창하든 조금 서툴든 부끄러움 없이 따뜻하게 이야기를 나눌 수 있어요.)"
       },
       "meaning": {
-        "en": "Speaking a family language at home & keeping it sharp",
-        "ja": "聞くのは全部わかるんだけど、話すほうは少しウォーミングアップがいるかな。",
-        "ne": "बुझ्न त सबै बुझ्छु, तर बोल्न सुरु गर्दाचाहिँ लय समाउन एकछिन लाग्छ।",
-        "zh": "听是全都能听懂，不过开口说得先热身一会儿。",
-        "ko": "듣는 건 다 알아듣는데, 말할 땐 입이 풀릴 시간이 잠깐 필요해요."
+        "en": "I understand everything, though it takes me a minute to warm up when I speak.",
+        "ja": "言ってることは全部わかるんですけど、自分で話すとなるとエンジンがかかるまでちょっと時間がかかるんですよね。",
+        "ne": "बुझ्न त सबै बुझ्छु, तर बोल्दा चाहिँ अलि बानी पर्न एकछिन समय लाग्छ।",
+        "zh": "听倒是全能听懂，就是自己开口说之前得先热热身。",
+        "ko": "다 알아듣긴 하는데, 막상 말하려면 입이 풀리는 데 좀 시간이 걸려요."
       },
       "scene": "group-intro-three",
       "seed": 142,

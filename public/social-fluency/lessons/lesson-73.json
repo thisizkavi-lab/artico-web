@@ -580,14 +580,14 @@
                 },
                 {
                   "id": "l73-p-3",
-                  "en": "I just texted a verification code - can you confirm the last four digits of your phone too?",
-                  "spokenText": "I just texted a verification code, can you confirm the last four digits of your phone too?",
+                  "en": "I just texted a verification code. Could you confirm the last four digits of your card too?",
+                  "spokenText": "I just texted a verification code. Could you confirm the last four digits of your card too?",
                   "meaning": {
-                    "en": "Opening a support call & confirming security digits",
-                    "ja": "いま認証コードをSMSでお送りしました。あわせてお電話番号の下4桁も確認させていただけますか？",
-                    "ne": "मैले भर्खरै भेरिफिकेसन कोड म्यासेजमा पठाएँ, अनि हजुरको फोन नम्बरको अन्तिम चार अङ्क पनि कन्फर्म गरिदिनुहुन्छ?",
-                    "zh": "我刚给您发了一条验证码，麻烦您顺便确认一下手机号后4位可以吗？",
-                    "ko": "방금 인증 번호를 문자로 보내 드렸어요. 휴대폰 번호 끝 네 자리도 확인해 주실 수 있나요?"
+                    "en": "I just texted a verification code. Could you confirm the last four digits of your card too?",
+                    "ja": "今、確認コードをSMSでお送りしました。カード番号の下4桁も教えていただけますか？",
+                    "ne": "मैले भर्खरै भेरिफिकेसन कोड म्यासेजमा पठाएँ। तपाईंको कार्डको अन्तिम ४ अंक पनि भनिदिनुहुन्छ कि?",
+                    "zh": "我刚把验证码发到您手机上了。能再确认一下您卡号的后四位吗？",
+                    "ko": "방금 문자로 인증번호 보내드렸어요. 카드 번호 뒤 4자리도 확인해 주실 수 있을까요?"
                   }
                 }
               ],
@@ -685,14 +685,14 @@
               "prompts": [
                 {
                   "id": "l73-p-4",
-                  "en": "Could you spell that email address? Was that M as in Mary or N as in Nancy?",
-                  "spokenText": "Could you spell that email address? Was that M as in Mary or N as in Nancy?",
+                  "en": "Sorry, the line is a little fuzzy. Could you spell that out for me?",
+                  "spokenText": "Sorry, the line is a little fuzzy. Could you spell that out for me?",
                   "meaning": {
-                    "en": "Spelling names & emails clearly over audio",
-                    "ja": "メールアドレスのスペルを教えていただけますか？メアリーのMでしょうか、ナンシーのNでしょうか？",
-                    "ne": "त्यो इमेल एड्रेसको स्पेलिङ भनिदिनुहुन्छ? हजुरले Mary को M भन्नुभएको कि Nancy को N?",
-                    "zh": "麻烦您拼一下那个邮箱地址可以吗？刚才是Mary里的M，还是Nancy里的N？",
-                    "ko": "이메일 주소 철자를 불러 주시겠어요? Mary의 M인가요, Nancy의 N인가요?"
+                    "en": "Sorry, the line is a little fuzzy. Could you spell that out for me?",
+                    "ja": "すみません、電波が少し悪くて聞き取りにくいんですが、一文字ずつ綴りを教えていただけますか？",
+                    "ne": "माफ गर्नुहोला, लाइन अलि अस्पष्ट छ। अक्षर-अक्षर गरेर भनिदिनुहुन्छ कि?",
+                    "zh": "不好意思，信号有点杂音，能帮我拼写一下吗？",
+                    "ko": "죄송한데 통화가 좀 지직거리네요. 스펠링으로 한 글자씩 불러주시겠어요?"
                   }
                 }
               ],
@@ -842,21 +842,21 @@
                 },
                 {
                   "id": "l73-r-12",
-                  "en": "Could I get a reference number before we hang up?",
-                  "spokenText": "Could I get a reference number before we hang up?",
+                  "en": "Sure, and could I get a reference number before we hang up?",
+                  "spokenText": "Sure, and could I get a reference number before we hang up?",
                   "tag": {
                     "en": "Before hanging up",
                     "ja": "切る前に確認",
                     "ne": "फोन राख्नुअघि",
-                    "zh": "挂断前",
-                    "ko": "끊기 전 확인"
+                    "zh": "留存编号",
+                    "ko": "끊기 전 필수"
                   },
                   "meaning": {
-                    "en": "Handling hold time, callbacks & getting a reference number",
-                    "ja": "切る前に受付番号を教えていただけますか？",
-                    "ne": "फोन राख्नुअघि एउटा रिफरेन्स नम्बर पाउँछु होला?",
-                    "zh": "挂电话前，能给我一个查询编号吗？",
-                    "ko": "끊기 전에 접수 번호 받을 수 있을까요?"
+                    "en": "Sure, and could I get a reference number before we hang up?",
+                    "ja": "もちろんです。あと、電話を切る前に受付番号を教えていただけますか？",
+                    "ne": "हुन्छ, अनि फोन राख्नुअघि म एउटा रिफरेन्स नम्बर पनि लिन सक्छु?",
+                    "zh": "好的，挂电话前能给我一个受理编号吗？",
+                    "ko": "네, 그리고 끊기 전에 접수 번호도 하나 받을 수 있을까요?"
                   }
                 }
               ],
@@ -935,40 +935,40 @@
             {
               "id": "l73-c1-t3",
               "who": "Support Rep",
-              "avatar": "sara",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Happy to help! I just texted you a verification code.",
-              "spokenText": "Happy to help! I just texted you a verification code.",
+              "en": "Sure! What's the verification code I just texted, and could you spell the new email?",
+              "spokenText": "Sure! What's the verification code I just texted, and could you spell the new email?",
               "highlights": [
                 "verification code"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Happy to help! I just texted you a verification code.",
-                "ja": "かしこまりました。いま認証コードをSMSでお送りしました。",
-                "ne": "पक्कै सघाउँछु नि! मैले भर्खरै हजुरलाई भेरिफिकेसन कोड म्यासेजमा पठाएँ।",
-                "zh": "好的，马上帮您办理！我刚给您发了一条短信验证码。",
-                "ko": "네, 도와드릴게요! 방금 인증 번호를 문자로 보내 드렸어요."
+                "en": "Sure! What's the verification code I just texted, and could you spell the new email?",
+                "ja": "はい！今ショートメールで送った確認コードと、新しいメールアドレスのスペルを教えていただけますか？",
+                "ne": "हुन्छ! मैले भर्खरै म्यासेजमा पठाएको भेरिफिकेसन कोड के हो नि, अनि नयाँ इमेल अक्षर-अक्षर गरेर भनिदिनुहुन्छ कि?",
+                "zh": "好的！请问我刚发过去的验证码是多少？另外能拼写一下新邮箱吗？",
+                "ko": "네! 방금 문자로 보내드린 인증번호가 뭐죠? 그리고 새 이메일 주소 스펠링도 불러주시겠어요?"
               }
             },
             {
               "id": "l73-c1-t4",
               "who": "Momo",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "It's 8-4-1, 9-0-6. That's M as in Mary, O-M-O, at gmail dot com.",
-              "spokenText": "It's eight four one, nine zero six. That's M as in Mary, O M O, at gmail dot com.",
+              "en": "It's 8-4-1, 9-0-6. The email is M as in Mary, O-M-O, at gmail dot com.",
+              "spokenText": "It's 8-4-1, 9-0-6. The email is M as in Mary, O-M-O, at gmail dot com.",
               "highlights": [
                 "M as in Mary",
                 "at gmail dot com"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "It's 8-4-1, 9-0-6. That's M as in Mary, O-M-O, at gmail dot com.",
-                "ja": "8-4-1、9-0-6です。メールはメアリーのMにO-M-O、アットgmailドットコムです。",
-                "ne": "कोड 8-4-1, 9-0-6 हो। इमेल चाहिँ Mary को M, अनि O-M-O, at gmail dot com हो।",
-                "zh": "验证码是8-4-1，9-0-6。邮箱是Mary里的M，接着O-M-O，at gmail点com。",
-                "ko": "8-4-1, 9-0-6이에요. 이메일은 Mary의 M, O-M-O, 골뱅이 지메일 닷컴이에요."
+                "en": "It's 8-4-1, 9-0-6. The email is M as in Mary, O-M-O, at gmail dot com.",
+                "ja": "8-4-1、9-0-6です。メールアドレスはメアリー（Mary）のMに、O-M-O、アット、gmail ドット com です。",
+                "ne": "कोड ८-४-१, ९-०-६ हो। इमेल चाहिँ Mary को M, अनि O-M-O, एट जीमेल डट कम हो।",
+                "zh": "验证码是 8-4-1，9-0-6。邮箱是 Mary 的 M，然后 O-M-O，at gmail dot com。",
+                "ko": "8-4-1, 9-0-6이에요. 이메일은 Mary 할 때 M, O-M-O, 골뱅이 gmail 닷 com이에요."
               }
             }
           ]
@@ -1370,21 +1370,21 @@
               "replies": [
                 {
                   "id": "l73-r-21",
-                  "en": "Hi, this is Leo calling about Tuesday - please call 617-555-0148.",
-                  "spokenText": "Hi, this is Leo calling about Tuesday, please call six one seven, five five five, zero one four eight.",
+                  "en": "Hi, this is Leo calling about Tuesday. Please call me back at 617-555-0148.",
+                  "spokenText": "Hi, this is Leo calling about Tuesday. Please call me back at 617-555-0148.",
                   "tag": {
                     "en": "Name + topic",
-                    "ja": "名前と用件",
-                    "ne": "नाम र विषय",
-                    "zh": "报姓名和事由",
-                    "ko": "이름+용건"
+                    "ja": "名前・用件・番号",
+                    "ne": "मुख्य सन्देश",
+                    "zh": "正文留言",
+                    "ko": "이름·용건·번호"
                   },
                   "meaning": {
-                    "en": "Leaving a clean 20-second voicemail",
-                    "ja": "こんにちは、レオです。火曜日の件でお電話しました。617-555-0148まで折り返しいただけますか。",
-                    "ne": "हेलो, म लियो बोल्दै छु, मङ्गलबारको कुरा गर्न कल गरेको थिएँ। 617-555-0148 मा कल गरिदिनुस् न।",
-                    "zh": "您好，我是Leo，打电话是为了周二的事，麻烦回电617-555-0148。",
-                    "ko": "안녕하세요, 레오인데요. 화요일 일정 때문에 전화했어요. 617-555-0148로 연락 주세요."
+                    "en": "Hi, this is Leo calling about Tuesday. Please call me back at 617-555-0148.",
+                    "ja": "こんにちは、火曜日の件でお電話したレオです。折り返し 617-555-0148 までお電話いただけますか？",
+                    "ne": "नमस्ते, म लियो हुँ, मंगलबारको विषयमा फोन गरेको। कृपया मलाई ६१७-५५५-०१४८ मा कल ब्याक गर्नुहोला।",
+                    "zh": "你好，我是利奥，打电话来是想问一下周二的事。请回电到 617-555-0148。",
+                    "ko": "안녕하세요, 화요일 건으로 전화드린 레오입니다. 617-555-0148로 다시 전화 부탁드려요."
                   }
                 },
                 {
@@ -1436,83 +1436,82 @@
             "ko": "장면 02"
           },
           "setting": {
-            "en": "Two days later as Momo walks into a parking garage on her way to lunch with Hannah. The receptionist from Dr. Lin's office calls to confirm her Thursday appointment, and Momo handles choppy signal calmly.",
-            "ja": "2日後、ハンナとのランチに向かう途中で立体駐車場に入った場面です。リン先生のクリニックの受付から木曜日の予約確認の電話がかかってきて、モモが途切れがちな電波にも落ち着いて対応します。",
-            "ne": "दुई दिनपछि हानासँग लन्च खान जाँदै गर्दा मोमो पार्किङ ग्यारेजभित्र छिर्दै हुन्छिन्। त्यही बेला डा. लिनको क्लिनिकको रिसेप्सनिस्टले बिहीबारको अप्वइन्टमेन्ट कन्फर्म गर्न कल गर्छिन् र मोमोले काटिएको आवाज नआत्तिकन सम्हाल्छिन्।",
-            "zh": "两天后，Momo 正走进停车库，准备去和 Hannah 吃午饭。林医生诊所的前台打来电话确认周四的预约，碰上信号断断续续，Momo 淡定应对。",
-            "ko": "이틀 뒤, 해나와 점심을 먹으러 가며 주차장으로 들어서는 길이에요. 린 선생님 병원 접수 직원이 목요일 예약을 확인하려고 전화했는데, 모모가 끊기는 신호 속에서도 차분하게 응대해요."
+            "en": "Two days later as Momo walks into a parking garage while on the phone with Dr. Lin's office to confirm her Thursday appointment, the signal gets choppy and she handles it calmly.",
+            "ja": "2日後、モモは木曜日の予約を確認するためリン医師のクリニックと通話しながら立体駐車場に入っていきます。電波が途切れ途切れになりますが、落ち着いて対応します。",
+            "ne": "दुई दिनपछि, मोमो बिहीबारको अपोइन्टमेन्ट पक्का गर्न डा. लिनको क्लिनिकसँग फोनमा कुरा गर्दै पार्किङ ग्यारेजभित्र पस्छिन्। सिग्नल काटिन थाल्छ, तर उनी शान्त भएर कुरा सम्हाल्छिन्।",
+            "zh": "两天后，莫莫正和林医生的诊所通电话确认周四的预约，走进地下车库时信号开始断断续续，她冷静地处理了状况。",
+            "ko": "이틀 뒤, 모모가 목요일 예약을 확인하려고 린 선생님 병원과 통화하며 주차장으로 걸어 들어갑니다. 통화가 끊기기 시작하자 모모는 침착하게 대처합니다."
           },
           "turns": [
             {
               "id": "l73-c2-t1",
               "who": "Receptionist",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Hi Momo, calling from Dr. Lin's office about Thursday at two.",
-              "spokenText": "Hi Momo, calling from Doctor Lin's office about Thursday at two.",
+              "en": "Hi Momo, calling from Dr. Lin's office about Thursday at...",
+              "spokenText": "Hi Momo, calling from Dr. Lin's office about Thursday at...",
               "highlights": [],
+              "avatar": "alex",
               "meaning": {
-                "en": "Hi Momo, calling from Dr. Lin's office about Thursday at two.",
-                "ja": "モモさんでしょうか、リン先生のクリニックです。木曜の午後2時のご予約の件でお電話しました。",
-                "ne": "हेलो मोमोजी, डा. लिनको क्लिनिकबाट बिहीबार २ बजेको अप्वइन्टमेन्टको कुरा गर्न कल गरेकी थिएँ।",
-                "zh": "Momo您好，这里是林医生诊所，来电跟您确认周四2点的预约。",
-                "ko": "안녕하세요 모모 님, 린 선생님 병원인데요. 목요일 두 시 예약 확인차 전화드렸어요."
+                "en": "Hi Momo, calling from Dr. Lin's office about Thursday at...",
+                "ja": "モモさん、こんにちは。リン先生のクリニックですが、木曜日の……",
+                "ne": "हेलो मोमो, डा. लिनको क्लिनिकबाट बोलेको, बिहीबारको...",
+                "zh": "嗨莫莫，这里是林医生诊所，关于周四……",
+                "ko": "안녕하세요 모모 씨, 린 선생님 병원인데요, 목요일..."
               }
             },
             {
               "id": "l73-c2-t2",
               "who": "Momo",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Sorry, you're breaking up a little - could you repeat that?",
-              "spokenText": "Sorry, you're breaking up a little, could you repeat that?",
+              "en": "Sorry, you're breaking up a little. If we get cut off, my callback number is 312-555-0192.",
+              "spokenText": "Sorry, you're breaking up a little. If we get cut off, my callback number is 312-555-0192.",
               "highlights": [
-                "Sorry, you're breaking up a little"
+                "Sorry, you're breaking up a little",
+                "If we get cut off, my callback number is 312-555-0192"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Sorry, you're breaking up a little - could you repeat that?",
-                "ja": "すみません、少し声が途切れています。もう一度お願いできますか？",
-                "ne": "सरी, हजुरको आवाज अलि काटिएर आइराछ, एकचोटि दोहोर्‍याइदिनुहुन्छ?",
-                "zh": "不好意思，您那边声音有点断断续续的，能再说一遍吗？",
-                "ko": "죄송한데, 목소리가 좀 끊겨요. 다시 말씀해 주실 수 있나요?"
+                "en": "Sorry, you're breaking up a little. If we get cut off, my callback number is 312-555-0192.",
+                "ja": "すみません、少し音声が途切れています。もし切れてしまったら、折り返し先は 312-555-0192 です。",
+                "ne": "माफ गर्नुहोला, तपाईंको आवाज अलि काटिँदै छ। फोन काटियो भने मलाई ३१२-५५५-०१९२ मा कल ब्याक गर्नुहोला है।",
+                "zh": "不好意思，您那边声音有点断断续续的。要是电话断了，我的回拨号码是 312-555-0192。",
+                "ko": "죄송한데 목소리가 좀 끊겨서요. 혹시 전화 끊어지면 제 번호 312-555-0192로 다시 연락 주세요."
               }
             },
             {
               "id": "l73-c2-t3",
               "who": "Receptionist",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Sorry! Can you hear me now? Does Thursday at two work?",
-              "spokenText": "Sorry! Can you hear me now? Does Thursday at two work?",
+              "en": "Got it. Can you hear me now? Does Thursday at two work?",
+              "spokenText": "Got it. Can you hear me now? Does Thursday at two work?",
               "highlights": [],
+              "avatar": "alex",
               "meaning": {
-                "en": "Sorry! Can you hear me now? Does Thursday at two work?",
-                "ja": "失礼しました。いまは聞こえますか？木曜の午後2時でご都合いかがでしょうか？",
-                "ne": "सरी है! अहिले सुनिँदै छ? बिहीबार २ बजे हजुरलाई मिल्छ?",
-                "zh": "抱歉！现在能听清吗？周四2点您方便吗？",
-                "ko": "죄송해요! 지금은 잘 들리시나요? 목요일 두 시 괜찮으세요?"
+                "en": "Got it. Can you hear me now? Does Thursday at two work?",
+                "ja": "わかりました。今は聞こえますか？木曜日の2時で大丈夫ですか？",
+                "ne": "बुझेँ। अहिले मेरो आवाज सुनिएको छ? बिहीबार २ बजे मिल्छ त?",
+                "zh": "好的。现在能听清吗？周四两点方便吗？",
+                "ko": "알겠습니다. 지금 잘 들리세요? 목요일 2시 괜찮으실까요?"
               }
             },
             {
               "id": "l73-c2-t4",
               "who": "Momo",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Thursday works! If we get cut off, my callback number is 312-555-0192.",
-              "spokenText": "Thursday works! If we get cut off, my callback number is three one two, five five five, zero one nine two.",
-              "highlights": [
-                "If we get cut off, my callback number is 312-555-0192"
-              ],
+              "en": "Much clearer now! Yes, Thursday at two works great, thanks.",
+              "spokenText": "Much clearer now! Yes, Thursday at two works great, thanks.",
+              "highlights": [],
+              "avatar": "emma",
               "meaning": {
-                "en": "Thursday works! If we get cut off, my callback number is 312-555-0192.",
-                "ja": "木曜で大丈夫です！もし途中で切れてしまったら、折り返し先は312-555-0192です。",
-                "ne": "बिहीबार मिल्छ! कतै कल काटियो भने मेरो कलब्याक नम्बर 312-555-0192 हो।",
-                "zh": "周四可以！万一待会儿断线，请您回拨312-555-0192。",
-                "ko": "네, 목요일 괜찮아요! 혹시 끊기면 312-555-0192로 다시 전화 주세요."
+                "en": "Much clearer now! Yes, Thursday at two works great, thanks.",
+                "ja": "すごくクリアに聞こえます！はい、木曜日の2時でバッチリです、ありがとうございます。",
+                "ne": "अहिले त धेरै प्रस्ट छ! हजुर, बिहीबार २ बजे एकदम ठीक छ, धन्यवाद।",
+                "zh": "现在清楚多了！好的，周四两点完全没问题，谢谢。",
+                "ko": "이제 훨씬 잘 들려요! 네, 목요일 2시 아주 좋아요, 감사합니다."
               }
             }
           ]
@@ -2605,30 +2604,30 @@
     },
     {
       "id": "l73-r-12",
-      "en": "Could I get a reference number before we hang up?",
-      "spokenText": "Could I get a reference number before we hang up?",
+      "en": "Sure, and could I get a reference number before we hang up?",
+      "spokenText": "Sure, and could I get a reference number before we hang up?",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Support Calls & Spelling",
-        "ja": "サポート電話とスペル確認",
-        "ne": "सपोर्ट कल र स्पेलिङ",
+        "ja": "サポート電話とスペル",
+        "ne": "सपोर्ट कल र हिज्जे",
         "zh": "客服通话与拼读",
-        "ko": "고객센터 & 철자 확인"
+        "ko": "고객센터 통화와 철자"
       },
       "contextCue": {
         "en": "When someone says \"Mind if I place you on hold for a moment while I check?\" (Asking for a reference number before hanging up saves you from starting over if you need to call back.)",
-        "ja": "「Mind if I place you on hold for a moment while I check?」と言われたときの返事（電話を切る前に受付番号（\"reference number\"）を控えておけば、かけ直すことになっても最初から事情を説明し直さずに済みます。）",
-        "ne": "\"Mind if I place you on hold for a moment while I check?\" भन्दा फर्काउने जवाफ (फोन राख्नुअघि नै रिफरेन्स नम्बर मागेर टिपिराख्नुस्। पछि फेरि कल गर्नुपर्‍यो भने सुरुदेखि सबै कुरा दोहोर्‍याइरहनु पर्दैन।)",
-        "zh": "当对方说“Mind if I place you on hold for a moment while I check?”时的回应（挂电话前顺手要一个查询编号，万一后续还要再打回来跟进，报编号就能接着办，省得从头复述一遍。）",
-        "ko": "\"Mind if I place you on hold for a moment while I check?\"라고 말을 걸어왔을 때의 대답 (전화를 끊기 전에 접수 번호를 받아 두세요. 혹시 나중에 또 전화해야 해도 처음부터 사정을 다시 설명하지 않아도 돼요.)"
+        "ja": "「Mind if I place you on hold for a moment while I check?」と言われたときの返事（電話を切る前に受付番号を控えておくと、次にかけ直したとき最初から説明し直さずに済みます。）",
+        "ne": "\"Mind if I place you on hold for a moment while I check?\" भन्दा फर्काउने जवाफ (फोन राख्नुअघि रेफरेन्स नम्बर टिपिराख्दा अर्कोपटक फेरि सुरुदेखि बताउनु पर्दैन।)",
+        "zh": "当对方说“Mind if I place you on hold for a moment while I check?”时的回应（挂电话前记下受理编号，万一需要再次跟进就不用从头讲一遍。）",
+        "ko": "\"Mind if I place you on hold for a moment while I check?\"라고 말을 걸어왔을 때의 대답 (통화를 끝내기 전에 접수 번호를 받아 두면 다음에 다시 연락할 때 처음부터 설명할 필요가 없어요.)"
       },
       "meaning": {
-        "en": "Handling hold time, callbacks & getting a reference number",
-        "ja": "切る前に受付番号を教えていただけますか？",
-        "ne": "फोन राख्नुअघि एउटा रिफरेन्स नम्बर पाउँछु होला?",
-        "zh": "挂电话前，能给我一个查询编号吗？",
-        "ko": "끊기 전에 접수 번호 받을 수 있을까요?"
+        "en": "Sure, and could I get a reference number before we hang up?",
+        "ja": "もちろんです。あと、電話を切る前に受付番号を教えていただけますか？",
+        "ne": "हुन्छ, अनि फोन राख्नुअघि म एउटा रिफरेन्स नम्बर पनि लिन सक्छु?",
+        "zh": "好的，挂电话前能给我一个受理编号吗？",
+        "ko": "네, 그리고 끊기 전에 접수 번호도 하나 받을 수 있을까요?"
       },
       "scene": "phone-call",
       "seed": 103,
@@ -3028,8 +3027,8 @@
       "spokenText": "Please leave your name and number after the beep.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Hi, this is Leo calling about Tuesday - please call 617-555-0148.",
-        "spokenText": "Hi, this is Leo calling about Tuesday, please call six one seven, five five five, zero one four eight."
+        "en": "Hi, this is Leo calling about Tuesday. Please call me back at 617-555-0148.",
+        "spokenText": "Hi, this is Leo calling about Tuesday. Please call me back at 617-555-0148."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -3059,30 +3058,30 @@
     },
     {
       "id": "l73-r-21",
-      "en": "Hi, this is Leo calling about Tuesday - please call 617-555-0148.",
-      "spokenText": "Hi, this is Leo calling about Tuesday, please call six one seven, five five five, zero one four eight.",
+      "en": "Hi, this is Leo calling about Tuesday. Please call me back at 617-555-0148.",
+      "spokenText": "Hi, this is Leo calling about Tuesday. Please call me back at 617-555-0148.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Weak Signal & Voicemail",
         "ja": "電波不良と留守電",
         "ne": "कमजोर सिग्नल र भ्वाइसमेल",
-        "zh": "信号差与语音留言",
-        "ko": "신호 끊김 & 음성 메시지"
+        "zh": "信号断续与留言",
+        "ko": "수신 불량과 음성사서함"
       },
       "contextCue": {
         "en": "When someone says \"Please leave your name and number after the beep.\" (Repeating your callback digits slowly at the end saves people from replaying the message.)",
-        "ja": "「Please leave your name and number after the beep.」と言われたときの返事（留守電を残すときは、折り返し番号を最後にもう一度ゆっくり繰り返すのが定番です。忙しい担当者が録音を聞き直さずにメモできます。）",
-        "ne": "\"Please leave your name and number after the beep.\" भन्दा फर्काउने जवाफ (नेपालतिर फोन नउठ्दा म्यासेज वा मिस्ड कल छोडिन्छ, तर विदेशमा भ्वाइसमेलको चलन बढी हुन्छ। अन्त्यमा आफ्नो कलब्याक नम्बर बिस्तारै दुईचोटि भनिदिनुस्, यसो गर्दा सुन्ने मान्छेले म्यासेज फेरि रिप्ले गरेर नम्बर टिप्नुपर्दैन।)",
-        "zh": "当对方说“Please leave your name and number after the beep.”时的回应（国内日常习惯发微信，但国外诊所和机构依然很依赖语音信箱。结尾放慢语速把回拨号码再念一遍，对方记号码时就不用反复重播整条留言。）",
-        "ko": "\"Please leave your name and number after the beep.\"라고 말을 걸어왔을 때의 대답 (음성 메시지 끝부분에 콜백 번호를 천천히 한 번 더 말해 주세요. 상대방이 녹음을 다시 돌려 들으며 받아 적는 수고를 확 덜어 줘요.)"
+        "ja": "「Please leave your name and number after the beep.」と言われたときの返事（最後に番号をもう一度ゆっくり繰り返すと、相手が留守電を聞き直さずに済みます。）",
+        "ne": "\"Please leave your name and number after the beep.\" भन्दा फर्काउने जवाफ (अन्त्यमा नम्बर बिस्तारै दोहोर्‍याउँदा सुन्ने मान्छेले फेरि प्ले गर्नुपर्दैन।)",
+        "zh": "当对方说“Please leave your name and number after the beep.”时的回应（结尾慢速重复一遍电话号码，对方就不用倒回去重听整条留言。）",
+        "ko": "\"Please leave your name and number after the beep.\"라고 말을 걸어왔을 때의 대답 (끝에 전화번호를 천천히 한 번 더 말해 주면 상대가 다시 돌려 들을 필요가 없어요.)"
       },
       "meaning": {
-        "en": "Leaving a clean 20-second voicemail",
-        "ja": "こんにちは、レオです。火曜日の件でお電話しました。617-555-0148まで折り返しいただけますか。",
-        "ne": "हेलो, म लियो बोल्दै छु, मङ्गलबारको कुरा गर्न कल गरेको थिएँ। 617-555-0148 मा कल गरिदिनुस् न।",
-        "zh": "您好，我是Leo，打电话是为了周二的事，麻烦回电617-555-0148。",
-        "ko": "안녕하세요, 레오인데요. 화요일 일정 때문에 전화했어요. 617-555-0148로 연락 주세요."
+        "en": "Hi, this is Leo calling about Tuesday. Please call me back at 617-555-0148.",
+        "ja": "こんにちは、火曜日の件でお電話したレオです。折り返し 617-555-0148 までお電話いただけますか？",
+        "ne": "नमस्ते, म लियो हुँ, मंगलबारको विषयमा फोन गरेको। कृपया मलाई ६१७-५५५-०१४८ मा कल ब्याक गर्नुहोला।",
+        "zh": "你好，我是利奥，打电话来是想问一下周二的事。请回电到 617-555-0148。",
+        "ko": "안녕하세요, 화요일 건으로 전화드린 레오입니다. 617-555-0148로 다시 전화 부탁드려요."
       },
       "scene": "phone-call",
       "seed": 117,

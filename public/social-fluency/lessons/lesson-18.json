@@ -494,20 +494,20 @@
             {
               "id": "l18-c1-t4",
               "who": "Momo",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Sunday works great! Sounds good, I'm in!",
-              "spokenText": "Sunday works great! Sounds good, I'm in!",
+              "en": "Yeah, Sunday works way better - count me in.",
+              "spokenText": "Yeah, Sunday works way better - count me in.",
               "highlights": [
-                "Sounds good, I'm in!"
+                "count me in"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Sunday works great! Sounds good, I'm in!",
-                "ja": "日曜バッチリ！いいね、行くよ！",
-                "ne": "आइतबार त झन् मस्त मिल्छ! ल हुन्छ, म पनि आउँछु!",
-                "zh": "周日正好！听着不错，算我一个！",
-                "ko": "일요일 딱이지! 좋아, 나 갈래!"
+                "en": "Yeah, Sunday works way better - count me in.",
+                "ja": "うん、日曜のほうが全然いいよ。私も行く！",
+                "ne": "अँ, आइतबार नै धेरै सजिलो हुन्छ — म पनि आउँछु।",
+                "zh": "对，周日方便多了——算我一个。",
+                "ko": "네, 일요일이 훨씬 좋아요. 저도 낄게요!"
               }
             }
           ]
@@ -620,21 +620,21 @@
                 },
                 {
                   "id": "l18-r-9",
-                  "en": "Yep, still on! Hopping in a rideshare so I make it on time.",
-                  "spokenText": "Yep, still on! Hopping in a rideshare so I make it on time.",
+                  "en": "Yep, still on! Heading over now, see you soon.",
+                  "spokenText": "Yep, still on! Heading over now, see you soon.",
                   "tag": {
                     "en": "Heading over",
-                    "ja": "向かうところ",
-                    "ne": "निस्किन लाग्दा",
-                    "zh": "正在出发",
-                    "ko": "출발하는 중"
+                    "ja": "配車で向かう",
+                    "ne": "राइडसेयरमा आउँदै",
+                    "zh": "打车赶去",
+                    "ko": "택시로 이동"
                   },
                   "meaning": {
-                    "en": "Day-of check-in before meeting up",
-                    "ja": "うん、予定通り！間に合うようにタクシー呼んで向かうね。",
-                    "ne": "अँ, पक्का छ! समयमै पुगूँ भनेर राइड लिँदै छु।",
-                    "zh": "对，照旧！我这就打个车过去，保证准时到。",
-                    "ko": "응, 그대로야! 시간 맞추려고 지금 막 택시 탔어."
+                    "en": "Yep, still on! Heading over now, see you soon.",
+                    "ja": "うん、予定通りだよ！今向かってるところ、またあとでね。",
+                    "ne": "अँ, पक्का छ! अहिले आउँदै छु, एकछिनमा भेटौँला।",
+                    "zh": "对，照旧！我现在正过去呢，待会儿见。",
+                    "ko": "네, 그대로 진행해요! 지금 가고 있어요, 이따 봐요."
                   }
                 }
               ],
@@ -785,21 +785,21 @@
               "prompts": [
                 {
                   "id": "l18-p-8",
-                  "en": "My subway got delayed - ten minutes out!",
-                  "spokenText": "My subway got delayed, ten minutes out!",
+                  "en": "The subway's delayed, about ten minutes out!",
+                  "spokenText": "The subway's delayed, about ten minutes out!",
                   "tag": {
                     "en": "Subway",
-                    "ja": "地下鉄の遅延",
-                    "ne": "मेट्रो ट्रेन",
+                    "ja": "電車遅延",
+                    "ne": "सबवे ढिलाइ",
                     "zh": "地铁晚点",
                     "ko": "지하철 지연"
                   },
                   "meaning": {
-                    "en": "Updating fast when traffic or subway delays hold you up",
-                    "ja": "地下鉄が遅れちゃって、あと10分で着くよ！",
-                    "ne": "मेट्रो ट्रेन ढिला भयो, दस मिनेटमा आइपुग्छु है!",
-                    "zh": "我坐的地铁晚点了，大概还要 10 分钟到！",
-                    "ko": "지하철이 지연됐어, 10분이면 도착해!"
+                    "en": "The subway's delayed, about ten minutes out!",
+                    "ja": "地下鉄が遅れてて、あと10分くらいで着くよ！",
+                    "ne": "सबवे ढिलो भइरहेको छ, पुग्न अझै दस मिनेट जति लाग्छ!",
+                    "zh": "地铁晚点了，大概还有十分钟到！",
+                    "ko": "지하철이 연착돼서 도착까지 10분쯤 남았어요!"
                   }
                 },
                 {
@@ -877,11 +877,11 @@
             "ko": "장면 02"
           },
           "setting": {
-            "en": "Sunday evening, just before their rescheduled ramen dinner. Sam checks in on their 6 PM plan and grabs a table while Momo texts a quick update from a slow train.",
-            "ja": "予定をずらした日曜の夕方、ラーメンを食べに行く直前です。サムが18時の予定を確認して先に席を確保し、電車が遅れているモモが移動中にすぐ連絡を入れます。",
-            "ne": "आइतबार बेलुका, सारिएको रामेन डिनरभन्दा ठ्याक्कै अगाडि। स्यामले ६ बजेको प्लान पक्का गरेर टेबल लिन्छन् अनि मोमोले बिस्तारै गुडिरहेको ट्रेनबाटै छोटो अपडेट म्यासेज पठाउँछन्।",
-            "zh": "周日傍晚，改期后的拉面局快到点了。Sam 提前确认 6 点的约定并先去占好了座，Momo 则在走走停停的地铁上赶紧发消息报备晚点。",
-            "ko": "다시 잡은 라멘 약속을 앞둔 일요일 저녁이에요. 샘이 6시 약속을 확인하고 먼저 자리를 잡는 동안, 지연된 지하철에서 모모가 바로 연락을 보내요."
+            "en": "Sunday evening right before their 6 PM ramen dinner. Sam calls to check in on the way over while Momo is stuck on a delayed train.",
+            "ja": "日曜の夕方、午後6時のラーメンの約束の直前。店へ向かう途中のサムが、遅延した電車に足止めされているモモに連絡を入れる。",
+            "ne": "आइतबार साँझ ६ बजे रामेन खाने समय हुनुभन्दा ठीक अघि। बाटोमा आउँदै गर्दा सामले फोन गर्छन्, यता मोमो भने ढिलो भएको ट्रेनमा अड्किएकी छिन्।",
+            "zh": "周日傍晚，快到晚上六点约好一起吃拉面的时候。萨姆在去店里的路上打电话问情况，而莫莫正被困在晚点的地铁上。",
+            "ko": "일요일 저녁 6시 라멘 약속 직전. 가게로 가는 길에 샘이 안부를 확인하려고 전화를 걸고, 모모는 연착된 열차 안에 발이 묶여 있다."
           },
           "turns": [
             {
@@ -906,60 +906,60 @@
             {
               "id": "l18-c2-t2",
               "who": "Momo",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Yep, still on! So sorry, running 10 mins late!",
-              "spokenText": "Yep, still on! So sorry, running ten minutes late!",
+              "en": "Yep, still on! Sorry, my train's delayed, so I'm running about ten minutes late.",
+              "spokenText": "Yep, still on! Sorry, my train's delayed, so I'm running about ten minutes late.",
               "highlights": [
                 "Yep, still on!",
-                "So sorry, running 10 mins late!"
+                "running about ten minutes late"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Yep, still on! So sorry, running 10 mins late!",
-                "ja": "うん、予定通り！ほんとごめん、10分遅れそう！",
-                "ne": "अँ, पक्का छ! सरी है, दस मिनेटजति ढिला हुने भयो!",
-                "zh": "对，照旧！真不好意思，我要晚 10 分钟！",
-                "ko": "응, 그대로야! 진짜 미안, 10분쯤 늦을 것 같아!"
+                "en": "Yep, still on! Sorry, my train's delayed, so I'm running about ten minutes late.",
+                "ja": "うん、予定通りだよ！ごめん、電車が遅れてて、10分くらい遅れそう。",
+                "ne": "अँ, प्लान पक्का छ! सरी है, मेरो ट्रेन ढिलो भयो, त्यसैले म करिब दस मिनेट जति ढिलो हुँदैछु।",
+                "zh": "嗯，照旧！不好意思，我坐的车晚点了，大概得晚十分钟到。",
+                "ko": "네, 그대로 만나요! 죄송한데 열차가 연착돼서 10분 정도 늦을 것 같아요."
               }
             },
             {
               "id": "l18-c2-t3",
               "who": "Sam",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "No rush at all! All good, I grabbed us a table!",
-              "spokenText": "No rush at all! All good, I grabbed us a table!",
+              "en": "No rush at all! I'm almost there, so I'll grab us a table.",
+              "spokenText": "No rush at all! I'm almost there, so I'll grab us a table.",
               "highlights": [
                 "No rush at all!",
-                "All good, I grabbed us a table!"
+                "grab us a table"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "No rush at all! All good, I grabbed us a table!",
-                "ja": "全然急がなくて大丈夫だよ！先に席取っておいたから！",
-                "ne": "केही हतार छैन! टेन्सन नलेऊ, मैले टेबल लिइसकेँ है!",
-                "zh": "完全不着急！没事，我已经帮咱们占好座啦！",
-                "ko": "서두르지 마! 괜찮아, 내가 먼저 자리 잡아 놨어!"
+                "en": "No rush at all! I'm almost there, so I'll grab us a table.",
+                "ja": "全然急がなくていいよ！もうすぐ着くから、先に席取っとくね。",
+                "ne": "एकत्ति पनि हतार छैन! म झन्डै पुगिसकें, म हाम्रो लागि टेबल रोकिराख्छु नि।",
+                "zh": "一点都不急！我也快到了，先去占个桌。",
+                "ko": "천천히 오셔도 돼요! 저 거의 다 와서 먼저 자리 잡아 둘게요."
               }
             },
             {
               "id": "l18-c2-t4",
               "who": "Momo",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "You're the best! On my way! Five mins out.",
-              "spokenText": "You're the best! On my way! Five minutes out.",
+              "en": "You're the best! I'll text you when I'm five minutes out.",
+              "spokenText": "You're the best! I'll text you when I'm five minutes out.",
               "highlights": [
-                "On my way! Five mins out"
+                "five minutes out"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "You're the best! On my way! Five mins out.",
-                "ja": "ほんと最高、ありがとう！今向かってる、あと5分で着くよ。",
-                "ne": "तिमी त बेस्ट छौ! बाटोमै छु, पाँच मिनेटमा आइपुगेँ।",
-                "zh": "你太够意思了！在路上了，还有 5 分钟到。",
-                "ko": "역시 네가 최고야! 가는 중이야, 5분이면 도착해."
+                "en": "You're the best! I'll text you when I'm five minutes out.",
+                "ja": "ほんと最高！あと5分くらいで着くってときに連絡するね。",
+                "ne": "तिमी त कति राम्रो! पुग्न पाँच मिनेट बाँकी हुँदा म मेसेज गर्छु नि।",
+                "zh": "你太贴心了！还有五分钟到的时候我给你发消息。",
+                "ko": "역시 최고예요! 도착 5분 전에 문자할게요."
               }
             }
           ]
@@ -1393,30 +1393,30 @@
     },
     {
       "id": "l18-r-9",
-      "en": "Yep, still on! Hopping in a rideshare so I make it on time.",
-      "spokenText": "Yep, still on! Hopping in a rideshare so I make it on time.",
+      "en": "Yep, still on! Heading over now, see you soon.",
+      "spokenText": "Yep, still on! Heading over now, see you soon.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Confirming & Running Late",
         "ja": "当日確認と遅刻連絡",
-        "ne": "प्लान पक्का र ढिला हुँदा खबर",
-        "zh": "确认赴约与迟到报备",
-        "ko": "당일 확인과 늦을 때"
+        "ne": "पक्कापक्की र ढिलाइ खबर",
+        "zh": "当天确认与迟到报备",
+        "ko": "당일 확인과 지각 연락"
       },
       "contextCue": {
         "en": "When someone says \"Hey! Are we still on for six?\" (Sending \"Are we still on for...?\" a few hours ahead and echoing \"still on!\" gives instant clarity and builds excitement.)",
-        "ja": "「Hey! Are we still on for six?」と言われたときの返事（集合の数時間前に \"Are we still on for...?\" → \"still on!\" のひと往復をしておくと、日本語の「今日予定通り大丈夫？」「うん、予定通り！」のように安心できて、会う楽しみも高まります。）",
-        "ne": "\"Hey! Are we still on for six?\" भन्दा फर्काउने जवाफ (भेट्नुभन्दा केही घण्टाअगाडि \"Are we still on for...?\" भनेर सोध्दा उताबाट \"still on!\" जवाफ आयो भने प्लान पक्का भएको ढुक्क हुन्छ। नेपालीमा 'अझै छ नि?' भनेजस्तै अङ्ग्रेजीमा यहाँ 'on' ले प्लान कायम छ भन्ने अर्थ दिन्छ।)",
-        "zh": "当对方说“Hey! Are we still on for six?”时的回应（碰面前几小时发一句“Are we still on for...?”就像中文随口问“咱们还照旧吧”，不会显得催人；对方顺着回“still on!”，彼此心里立刻就踏实了。）",
-        "ko": "\"Hey! Are we still on for six?\"라고 말을 걸어왔을 때의 대답 (친구 약속은 딱딱한 “appointment”라고 하지 않고, “Are we still on for...?”처럼 가볍게 물어요. 만나기 몇 시간 전에 확인하고 “still on!”으로 받아 주면 서로 안심되고 기대감도 커져요.)"
+        "ja": "「Hey! Are we still on for six?」と言われたときの返事（集合の数時間前に「Are we still on for...?」と送り、「still on!」と返せばお互い安心して会えます。）",
+        "ne": "\"Hey! Are we still on for six?\" भन्दा फर्काउने जवाफ (भेट्नुअघि \"Are we still on for...?\" सोध्ने र \"still on!\" भनी फर्काउने बानीले दुवैलाई ढुक्क बनाउँछ।)",
+        "zh": "当对方说“Hey! Are we still on for six?”时的回应（提前几小时发“Are we still on for...?”并回一句“still on!”，清晰利落又充满期待感。）",
+        "ko": "\"Hey! Are we still on for six?\"라고 말을 걸어왔을 때의 대답 (만나기 몇 시간 전 \"Are we still on for...?\"라고 묻고 \"still on!\"으로 답하면 서로 안심돼요.)"
       },
       "meaning": {
-        "en": "Day-of check-in before meeting up",
-        "ja": "うん、予定通り！間に合うようにタクシー呼んで向かうね。",
-        "ne": "अँ, पक्का छ! समयमै पुगूँ भनेर राइड लिँदै छु।",
-        "zh": "对，照旧！我这就打个车过去，保证准时到。",
-        "ko": "응, 그대로야! 시간 맞추려고 지금 막 택시 탔어."
+        "en": "Yep, still on! Heading over now, see you soon.",
+        "ja": "うん、予定通りだよ！今向かってるところ、またあとでね。",
+        "ne": "अँ, पक्का छ! अहिले आउँदै छु, एकछिनमा भेटौँला।",
+        "zh": "对，照旧！我现在正过去呢，待会儿见。",
+        "ko": "네, 그대로 진행해요! 지금 가고 있어요, 이따 봐요."
       },
       "scene": "texting-email",
       "seed": 31,
@@ -1556,8 +1556,8 @@
     },
     {
       "id": "l18-p-8",
-      "en": "My subway got delayed - ten minutes out!",
-      "spokenText": "My subway got delayed, ten minutes out!",
+      "en": "The subway's delayed, about ten minutes out!",
+      "spokenText": "The subway's delayed, about ten minutes out!",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Thanks for the heads-up! No rush at all.",
@@ -1567,23 +1567,23 @@
       "sectionLabel": {
         "en": "Confirming & Running Late",
         "ja": "当日確認と遅刻連絡",
-        "ne": "प्लान पक्का र ढिला हुँदा खबर",
-        "zh": "确认赴约与迟到报备",
-        "ko": "당일 확인과 늦을 때"
+        "ne": "पक्कापक्की र ढिलाइ खबर",
+        "zh": "当天确认与迟到报备",
+        "ko": "당일 확인과 지각 연락"
       },
       "contextCue": {
         "en": "Updating fast when traffic or subway delays hold you up - Sending a quick heads-up while you're still in transit lets the other person relax or grab a seat first.",
-        "ja": "電車遅延や渋滞をすぐ共有する（移動中にわかった時点で早めにひと声かけておくと、相手も先に席を取ったり飲み物を頼んだりと気楽に待てます。返事の \"heads-up\" は「事前の知らせ」という意味で、連絡へのお礼に重宝します。）",
-        "ne": "ट्राफिक जाम वा ट्रेन ढिला हुँदा छिटो अपडेट दिने (बाटोमा हुँदाहुँदै छोटो खबर पठाइदिनुभयो भने साथी आत्तिँदैनन्, बरु आरामले सिट लिएर वा कफी अर्डर गरेर बस्न पाउँछन्। अङ्ग्रेजीमा यसरी पहिले नै जानकारी दिनुलाई 'heads-up' भनिन्छ।)",
-        "zh": "遇上堵车或地铁晚点时及时通气（还在路上就提前发个消息通气，比到了约定时间才道歉体贴得多，对方可以先找地方坐着歇会儿，不用站在店门口干等。）",
-        "ko": "지하철이나 차가 막힐 때 바로 알리기 (이동하는 길에 미리 알려 주면 상대도 초조해하지 않고 여유롭게 기다리거나 먼저 자리를 잡을 수 있어요.)"
+        "ja": "渋滞や地下鉄の遅れに巻き込まれたとすぐ知らせる（約束の時間を過ぎる前に移動中からひと報入れておけば、相手も先に席を取ったりして落ち着いて待てます。）",
+        "ne": "जाम वा सबवे ढिलाइले अड्किँदा बाटोबाटै तुरुन्त खबर दिँदा (पुग्ने समय बित्नुअगावै बाटोबाटै खबर पठाउँदा साथीले आरामले बसेर कुर्न पाउँछन्।)",
+        "zh": "遇到堵车或地铁晚点时提前发消息报备（在路上早早发个消息知会一声，朋友就能先找个位子坐下，也不用干着急。）",
+        "ko": "교통 체증이나 지하철 지연으로 늦을 때 미리 알리기 (약속 시각이 지나기 전에 이동 중 상황을 미리 알려 주면 기다리는 사람이 훨씬 편안해요.)"
       },
       "meaning": {
-        "en": "Updating fast when traffic or subway delays hold you up",
-        "ja": "地下鉄が遅れちゃって、あと10分で着くよ！",
-        "ne": "मेट्रो ट्रेन ढिला भयो, दस मिनेटमा आइपुग्छु है!",
-        "zh": "我坐的地铁晚点了，大概还要 10 分钟到！",
-        "ko": "지하철이 지연됐어, 10분이면 도착해!"
+        "en": "The subway's delayed, about ten minutes out!",
+        "ja": "地下鉄が遅れてて、あと10分くらいで着くよ！",
+        "ne": "सबवे ढिलो भइरहेको छ, पुग्न अझै दस मिनेट जति लाग्छ!",
+        "zh": "地铁晚点了，大概还有十分钟到！",
+        "ko": "지하철이 연착돼서 도착까지 10분쯤 남았어요!"
       },
       "scene": "texting-email",
       "seed": 36,

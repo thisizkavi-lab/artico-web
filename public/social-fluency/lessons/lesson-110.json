@@ -359,8 +359,8 @@
                     "zh": "选择听朗读版，还是读实体平装或精装书",
                     "ko": "귀로 듣는 오디오북과 직접 넘겨 보는 종이책 중 어느 쪽이 좋을지 비교할 때 쓰는 표현이에요."
                   },
-                  "example": "I'm torn on audiobook vs print for long novels.",
-                  "exampleSpokenText": "I'm torn on audiobook vs print for long novels.",
+                  "example": "I'm torn between audiobooks and print for long novels.",
+                  "exampleSpokenText": "I'm torn between audiobooks and print for long novels.",
                   "exampleUnderline": "audiobook vs print"
                 }
               ]
@@ -682,35 +682,35 @@
               "prompts": [
                 {
                   "id": "l110-p-6",
-                  "en": "My train commute is getting boring - have you heard any good podcasts lately?",
-                  "spokenText": "My train commute is getting boring, have you heard any good podcasts lately?",
+                  "en": "My train commute is getting boring - have you listened to any good podcasts lately?",
+                  "spokenText": "My train commute is getting boring - have you listened to any good podcasts lately?",
                   "meaning": {
-                    "en": "Swapping commute podcasts, hosts & 1.5x speed habits",
-                    "ja": "電車通勤が退屈になってきちゃって。最近面白いポッドキャスト聴いた？",
-                    "ne": "ट्रेनमा आउँदा-जाँदा त बोर लाग्न थाल्यो, आजकल कुनै राम्रो पडकास्ट सुनिराछौ?",
-                    "zh": "坐火车通勤越来越无聊了，你最近有没有听到什么好播客？",
-                    "ko": "요즘 지하철 출퇴근길이 너무 지루한데, 최근에 재밌게 들은 팟캐스트 있어?"
+                    "en": "My train commute is getting boring - have you listened to any good podcasts lately?",
+                    "ja": "電車通勤が退屈になってきてさ、最近おすすめのポッドキャスト何かある？",
+                    "ne": "ट्रेनको यात्रा आजकल बोरिङ हुन थाल्यो — तिमीले हालसालै कुनै राम्रो पोडकास्ट सुनेका छौ?",
+                    "zh": "每天坐地铁通勤好无聊啊——你最近有听什么好播客吗？",
+                    "ko": "지하철 출퇴근이 너무 지루해졌는데, 요즘 재밌는 팟캐스트 들은 거 있어요?"
                   }
                 }
               ],
               "replies": [
                 {
                   "id": "l110-r-7",
-                  "en": "Yes! The hosts have such good chemistry - let me text you the link to that episode.",
-                  "spokenText": "Yes! The hosts have such good chemistry, let me text you the link to that episode.",
+                  "en": "Yes! The hosts have such good chemistry. Let me text you a link to my favorite episode.",
+                  "spokenText": "Yes! The hosts have such good chemistry. Let me text you a link to my favorite episode.",
                   "tag": {
                     "en": "One great episode",
-                    "ja": "おすすめの1回を送る",
-                    "ne": "एउटा दामी एपिसोड",
-                    "zh": "先推一期精华",
-                    "ko": "레전드 에피소드 하나"
+                    "ja": "神回を1本シェア",
+                    "ne": "राम्रो एपिसोड",
+                    "zh": "推单期精选",
+                    "ko": "추천 에피소드"
                   },
                   "meaning": {
-                    "en": "Swapping commute podcasts, hosts & 1.5x speed habits",
-                    "ja": "あるよ！ホスト同士の掛け合いが最高なんだ。おすすめの回のリンク送るね。",
-                    "ne": "अँ, एउटा छ नि! होस्टहरूको तालमेल गज्जबको छ, पख है, त्यो एपिसोडको लिङ्क म्यासेजमा पठाइदिन्छु।",
-                    "zh": "有啊！里面的主播搭档特别有默契，我把那一期的链接发你。",
-                    "ko": "응! 진행자들 케미가 진짜 좋아, 그 에피소드 링크 문자로 보내 줄게."
+                    "en": "Yes! The hosts have such good chemistry. Let me text you a link to my favorite episode.",
+                    "ja": "あるよ！パーソナリティ同士の掛け合いが最高なんだ。一番好きな回のリンク送るね。",
+                    "ne": "छ नि! होस्टहरूको केमेस्ट्री गजबको छ। म तिमीलाई मेरो मनपर्ने एपिसोडको लिङ्क म्यासेज गरिदिन्छु है।",
+                    "zh": "有啊！两位主播特别有默契。我把我最喜欢那期的链接发给你。",
+                    "ko": "네! 진행자들 케미가 진짜 좋아요. 제가 제일 좋아하는 에피소드 링크 문자로 보내드릴게요."
                   }
                 },
                 {
@@ -975,21 +975,21 @@
                 },
                 {
                   "id": "l110-r-11",
-                  "en": "I go back and forth on audiobook vs print, depending on the book.",
-                  "spokenText": "I go back and forth on audiobook versus print, depending on the book.",
+                  "en": "I go back and forth between audiobooks and print, depending on the book.",
+                  "spokenText": "I go back and forth between audiobooks and print, depending on the book.",
                   "tag": {
                     "en": "Audio vs print",
-                    "ja": "音声と紙を使い分け",
-                    "ne": "अडियो कि कागजको किताब",
-                    "zh": "看书定方式",
-                    "ko": "오디오북 vs 종이책"
+                    "ja": "併用派",
+                    "ne": "दुवै रोज्ने",
+                    "zh": "看书听书切换",
+                    "ko": "둘 다 즐김"
                   },
                   "meaning": {
-                    "en": "Asking what you're reading & comparing audiobook vs. print",
-                    "ja": "本によって、オーディオブックと紙の本を使い分けてるよ。",
-                    "ne": "किताब हेरेर कहिले अडियोबुक सुन्छु, कहिले चाहिँ कागजकै किताब पढ्छु।",
-                    "zh": "有声书和纸质书我换着来，得看具体是什么书。",
-                    "ko": "나는 책에 따라 오디오북이랑 종이책을 왔다 갔다 해."
+                    "en": "I go back and forth between audiobooks and print, depending on the book.",
+                    "ja": "本によって、オーディオブックと紙の本を行ったり来たりしてる感じかな。",
+                    "ne": "म त किताब हेरेर कहिले अडियोबुक र कहिले छापिएको किताब दुवै पढ्ने गर्छु।",
+                    "zh": "我就是听书和看纸质书换着来，看具体是什么书吧。",
+                    "ko": "전 책에 따라 오디오북이랑 종이책을 왔다 갔다 하면서 봐요."
                   }
                 }
               ]
@@ -1244,20 +1244,20 @@
             {
               "id": "l110-c2-t4",
               "who": "Asha",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Haha, same! Try this one though - it's a total page-turner.",
-              "spokenText": "Haha, same! Try this one though, it's a total page-turner.",
+              "en": "Haha, same! I'll send you the title, though. It's a total page-turner.",
+              "spokenText": "Haha, same! I'll send you the title, though. It's a total page-turner.",
               "highlights": [
                 "page-turner"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Haha, same! Try this one though - it's a total page-turner.",
-                "ja": "あはは、わかる！でもこれ読んでみて、本当に手が止まらない面白さだから。",
-                "ne": "हाहा, मेरो पनि त्यही हाल हो! बरु यो किताब चाहिँ हेर न, हातबाट छोड्नै मन नलाग्ने खालको छ।",
-                "zh": "哈哈，我也一样！不过你真可以试试这本，翻开就根本停不下来。",
-                "ko": "하하, 나도 그래! 그래도 이 책은 꼭 읽어 봐, 진짜 술술 넘어가거든."
+                "en": "Haha, same! I'll send you the title, though. It's a total page-turner.",
+                "ja": "はは、私も同じ！でもタイトルだけは送っておくね。ページめくる手が止まらないやつだから。",
+                "ne": "हाहा, म पनि उस्तै हो! तर म नाम चाहिँ पठाइदिन्छु है। एकचोटि समातेपछि छोड्नै मन नलाग्ने खालको छ।",
+                "zh": "哈哈，我也是！不过书名我还是发你吧，真的让人一翻开就停不下来。",
+                "ko": "하하, 저도요! 그래도 제목은 보내줄게요. 진짜 술술 읽히는 책이에요."
               }
             }
           ]
@@ -1688,15 +1688,15 @@
     },
     {
       "id": "l110-vp-11",
-      "en": "I'm torn on audiobook vs print for long novels.",
-      "spokenText": "I'm torn on audiobook vs print for long novels.",
+      "en": "I'm torn between audiobooks and print for long novels.",
+      "spokenText": "I'm torn between audiobooks and print for long novels.",
       "practiceKind": "vocab",
       "vocabWord": "audiobook vs print",
       "vocabWordSpoken": "audiobook versus print",
       "vocabShortGloss": {
-        "ja": "音声か紙の本か",
+        "ja": "聴く派か紙の本派か",
         "ne": "अडियोबुक कि कागजको किताब",
-        "zh": "有声书还是纸质书",
+        "zh": "听书 vs 纸质书",
         "ko": "오디오북 vs 종이책"
       },
       "vocabMeaningEn": "choosing between listening to a narrated book or reading a physical paperback or hardcover",
@@ -1706,9 +1706,9 @@
       "sectionLabel": {
         "en": "Audio & Book Words",
         "ja": "音声・読書ワード",
-        "ne": "अडियो र किताबका शब्द",
-        "zh": "听播客与阅读词汇",
-        "ko": "오디오·독서 어휘"
+        "ne": "अडियो र किताब शब्द",
+        "zh": "音频与阅读词",
+        "ko": "오디오 · 독서 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: audiobook vs print",
@@ -1719,10 +1719,10 @@
       },
       "meaning": {
         "en": "choosing between listening to a narrated book or reading a physical paperback or hardcover",
-        "ja": "耳で聴くオーディオブックにするか、紙の本で読むかの選択",
-        "ne": "अडियोमा किताब सुन्ने कि हातमा कागजको किताब समातेर पढ्ने भन्ने छनोट",
-        "zh": "选择听朗读版，还是读实体平装或精装书",
-        "ko": "귀로 듣는 오디오북과 직접 넘겨 보는 종이책 중 어느 쪽이 좋을지 비교할 때 쓰는 표현이에요."
+        "ja": "音声で聴くオーディオブックを選ぶか、紙の書籍で読むかのスタイルの違い",
+        "ne": "सुन्ने अडियोबुक रोज्ने कि हातमा लिएर पढ्ने कागजको किताब भनी छनोट गर्दा",
+        "zh": "在“听有声书”和“读纸质书”之间做阅读方式选择",
+        "ko": "귀로 듣는 오디오북과 손으로 넘기는 종이책 중 선호하는 방식을 고르는 것"
       },
       "scene": "afternoon-park",
       "seed": 120,
@@ -2091,34 +2091,34 @@
     },
     {
       "id": "l110-p-6",
-      "en": "My train commute is getting boring - have you heard any good podcasts lately?",
-      "spokenText": "My train commute is getting boring, have you heard any good podcasts lately?",
+      "en": "My train commute is getting boring - have you listened to any good podcasts lately?",
+      "spokenText": "My train commute is getting boring - have you listened to any good podcasts lately?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Yes! The hosts have such good chemistry - let me text you the link to that episode.",
-        "spokenText": "Yes! The hosts have such good chemistry, let me text you the link to that episode."
+        "en": "Yes! The hosts have such good chemistry. Let me text you a link to my favorite episode.",
+        "spokenText": "Yes! The hosts have such good chemistry. Let me text you a link to my favorite episode."
       },
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Music & Podcasts",
         "ja": "音楽とポッドキャスト",
-        "ne": "म्युजिक र पडकास्ट",
+        "ne": "संगीत र पडकास्ट",
         "zh": "音乐与播客",
         "ko": "음악과 팟캐스트"
       },
       "contextCue": {
         "en": "Swapping commute podcasts, hosts & 1.5x speed habits - Recommending one standout episode feels way easier to try than pitching an entire four-hundred-episode show.",
-        "ja": "通勤ポッドキャストと倍速再生（何百回もある番組を丸ごと勧めるより、「まずこの回だけ聴いてみて」と1本に絞ってリンクを送るほうが相手も気軽に試せます。ちなみに「1.5倍速で」は \"at 1.5x speed\" とシンプルに言えます。）",
-        "ne": "बाटोमा सुन्ने पडकास्ट र छिटो स्पिडको गफ (चार सय एपिसोड भएको सिङ्गो पडकास्ट सिफारिस गर्नुभन्दा कुनै एउटा खास एपिसोडको लिङ्क पठाइदिनुस्, साथीलाई सुनेर हेर्न धेरै सजिलो लाग्छ।)",
-        "zh": "互推通勤播客和1.5倍速听法（直接丢给朋友一档400期的长播客，对方往往不知道从哪听起；不如先发一期最出彩的单集，对方点开听几乎没门槛。）",
-        "ko": "출퇴근길 팟캐스트와 배속 취향 나누기 (400편이나 쌓인 프로그램 전체를 권하면 듣는 쪽에서 엄두가 안 날 수 있어요. 가장 재밌었던 에피소드 딱 한 편을 콕 집어 보내 주면 상대도 가볍게 틀어 보기 좋아요.)"
+        "ja": "通勤にぴったりなポッドキャスト回や聴き方を教え合う（番組丸ごとより「この1回だけ聴いてみて」とリンクを送るほうが相手も気軽に試せます。）",
+        "ne": "यात्रामा सुन्ने पडकास्ट, होस्ट र १.५x गतिबारे कुरा साट्दा (पूरै शोभन्दा एउटा राम्रो एपिसोड पठाउँदा साथीलाई सुन्न सजिलो हुन्छ।)",
+        "zh": "互推通勤播客单集并聊主播风格与倍速习惯（比起推荐整档几百期的节目，发单期精选链接会让朋友毫无压力。）",
+        "ko": "출퇴근 팟캐스트 에피소드와 진행자·1.5배속 습관 나누기 (프로그램 전체보다 재미있는 에피소드 하나를 콕 집어 보내 주면 훨씬 부담 없어요.)"
       },
       "meaning": {
-        "en": "Swapping commute podcasts, hosts & 1.5x speed habits",
-        "ja": "電車通勤が退屈になってきちゃって。最近面白いポッドキャスト聴いた？",
-        "ne": "ट्रेनमा आउँदा-जाँदा त बोर लाग्न थाल्यो, आजकल कुनै राम्रो पडकास्ट सुनिराछौ?",
-        "zh": "坐火车通勤越来越无聊了，你最近有没有听到什么好播客？",
-        "ko": "요즘 지하철 출퇴근길이 너무 지루한데, 최근에 재밌게 들은 팟캐스트 있어?"
+        "en": "My train commute is getting boring - have you listened to any good podcasts lately?",
+        "ja": "電車通勤が退屈になってきてさ、最近おすすめのポッドキャスト何かある？",
+        "ne": "ट्रेनको यात्रा आजकल बोरिङ हुन थाल्यो — तिमीले हालसालै कुनै राम्रो पोडकास्ट सुनेका छौ?",
+        "zh": "每天坐地铁通勤好无聊啊——你最近有听什么好播客吗？",
+        "ko": "지하철 출퇴근이 너무 지루해졌는데, 요즘 재밌는 팟캐스트 들은 거 있어요?"
       },
       "scene": "afternoon-park",
       "seed": 132,
@@ -2347,30 +2347,30 @@
     },
     {
       "id": "l110-r-11",
-      "en": "I go back and forth on audiobook vs print, depending on the book.",
-      "spokenText": "I go back and forth on audiobook versus print, depending on the book.",
+      "en": "I go back and forth between audiobooks and print, depending on the book.",
+      "spokenText": "I go back and forth between audiobooks and print, depending on the book.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Audiobooks & Books",
-        "ja": "オーディオブックと本",
-        "ne": "अडियोबुक र किताब",
-        "zh": "有声书与书籍",
-        "ko": "오디오북과 책"
+        "ja": "読書とオーディオブック",
+        "ne": "किताब र अडियोबुक",
+        "zh": "读书与有声书",
+        "ko": "독서와 오디오북"
       },
       "contextCue": {
         "en": "When someone says \"Are you reading anything good right now?\" (Asking what you're reading & comparing audiobook vs. print)",
-        "ja": "「Are you reading anything good right now?」と言われたときの返事（最近の本や音声と紙の使い分け）",
-        "ne": "\"Are you reading anything good right now?\" भन्दा फर्काउने जवाफ (पढिरहेको किताब सोध्ने र अडियोबुकको तुलना गर्ने)",
-        "zh": "当对方说“Are you reading anything good right now?”时的回应（聊最近在看什么书和听书体验）",
-        "ko": "\"Are you reading anything good right now?\"라고 말을 걸어왔을 때의 대답 (요즘 읽는 책 묻고 오디오북 비교하기)"
+        "ja": "「Are you reading anything good right now?」と言われたときの返事（今読んでいる本や、聴く派か紙の本派かを聞き合う）",
+        "ne": "\"Are you reading anything good right now?\" भन्दा फर्काउने जवाफ (अहिले पढ्दै गरेको किताब र अडियोबुक बनाम कागजको किताबबारे गफ गर्दा)",
+        "zh": "当对方说“Are you reading anything good right now?”时的回应（互问最近在读什么书与听书还是读纸质书）",
+        "ko": "\"Are you reading anything good right now?\"라고 말을 걸어왔을 때의 대답 (요즘 읽는 책과 오디오북 vs 종이책 취향 나누기)"
       },
       "meaning": {
-        "en": "Asking what you're reading & comparing audiobook vs. print",
-        "ja": "本によって、オーディオブックと紙の本を使い分けてるよ。",
-        "ne": "किताब हेरेर कहिले अडियोबुक सुन्छु, कहिले चाहिँ कागजकै किताब पढ्छु।",
-        "zh": "有声书和纸质书我换着来，得看具体是什么书。",
-        "ko": "나는 책에 따라 오디오북이랑 종이책을 왔다 갔다 해."
+        "en": "I go back and forth between audiobooks and print, depending on the book.",
+        "ja": "本によって、オーディオブックと紙の本を行ったり来たりしてる感じかな。",
+        "ne": "म त किताब हेरेर कहिले अडियोबुक र कहिले छापिएको किताब दुवै पढ्ने गर्छु।",
+        "zh": "我就是听书和看纸质书换着来，看具体是什么书吧。",
+        "ko": "전 책에 따라 오디오북이랑 종이책을 왔다 갔다 하면서 봐요."
       },
       "scene": "afternoon-park",
       "seed": 140,
@@ -2700,7 +2700,7 @@
         "ko": "직장 동료가 \"My train commute is getting boring. Have you listened to any good podcasts lately?\"라고 물어요. 가볍게 듣기 좋은 에피소드 한 편을 추천하려면 어떻게 답할까요?"
       },
       "options": [
-        "Yes! Let me text you the link to that episode - it's super quick.",
+        "Yes! Let me text you a link to a great episode. It's super quick.",
         "You must listen to all four hundred episodes in chronological order.",
         "I keep buying books way faster than I actually read them.",
         "Podcasts are digital audio broadcasts on mobile phones."

@@ -13,7 +13,7 @@ const visual=load('vocabularyVisual.js')
 const dedup=load('vocabularyDedup.js')
 const japanese=load('vocabularySupport.js')
 
-test('all 78 vocabulary sources remain intact after non-destructive deduplication',()=>{
+test('all 78 vocabulary sources remain intact and Study preserves original visible rows',()=>{
   assert.equal(catalog.topics.length,78)
   assert.equal(source.lessons.length,76)
   assert.deepEqual(source.lessons.map(x=>x.sourceLesson),Array.from({length:76},(_,i)=>i+3))
@@ -22,9 +22,9 @@ test('all 78 vocabulary sources remain intact after non-destructive deduplicatio
   assert.ok(source.lessons.every(l=>l.groups.every(g=>g.items.length>0)))
   assert.ok(rawEntries.every(x=>x[0]&&typeof x[0]==='string'))
   assert.ok(!rawEntries.some(x=>x[0].includes('](https://')))
-  assert.match(view,/organizeVocabularyGroup\(group\.items/)
-  assert.match(view,/Previously learned/)
-  assert.match(view,/firstChapter/)
+  assert.match(view,/group\.items\.filter\(\(\[term\]\)=>!vocabularyStudyObjectCovers/)
+  assert.match(view,/cards\.map/)
+  assert.doesNotMatch(view,/Previously learned/)
   assert.match(dedup,/mergeLessonSynonyms/)
 })
 
@@ -174,8 +174,12 @@ test('Lesson 14 body vocabulary has intentional art for every previously unillus
   const words=lesson.groups.flatMap(g=>g.items.map(item=>item[0]))
   assert.equal(words.length,62,'Keep the editorial source corpus intact')
   assert.ok(words.includes('body, parts of'))
-  assert.match(view,/term !== 'body, parts of'/,'Do not show a category heading as a flashcard')
-  assert.match(view,/vlt-body-note/,'Explain whole-part relationships for head, hand and leg')
+  assert.match(view,/term\s*!==\s*'body, parts of'/,'Do not show a category heading as a flashcard')
+  const atlas=load('vocabularyBodyAtlas.js')
+  assert.match(view,/VocabularyBodyStudy/,'The Study surface uses the original body atlas')
+  assert.match(atlas,/face is the front of your head/)
+  assert.match(atlas,/part of your body below your wrist/)
+  assert.match(atlas,/goes from your hip towards your ankle/)
 
   const report=JSON.parse(readFileSync(new URL('../../reports/vocabulary-static-png-coverage.json',import.meta.url),'utf8'))
   const missing=report.entries_without_static_png['14']
@@ -204,7 +208,7 @@ test('Lesson 14 uses approved raster body art and keeps eye anatomy precise',()=
     assert.ok(sprite.includes(JSON.stringify(word)),'Missing curated asset mapping: '+word)
   assert.match(visual,/vocabularyBodySprite\(term, chapter\)/)
   assert.match(view,/visual\?\.type === 'body-sprite'/)
-  assert.match(view,/\['eyelid'\], \['pupil'\], \['iris'\]/)
+  assert.match(view,/\['eyelid'\],\s*\['pupil'\],\s*\['iris'\]/)
   assert.match(japanese,/'14:pupil':'瞳孔'/)
   assert.match(japanese,/'14:iris':'虹彩'/)
   const file=readFileSync(new URL('../../public/vocabulary-art/body-14-hd.webp',import.meta.url))
@@ -270,7 +274,11 @@ test('Lesson 14 animates all actions using distinct motion rigs and accessible p
     'Moving actions must not be overridden by static artwork')
   assert.match(view,/visual\?\.type === 'body-motion'/)
   assert.match(view,/practice=\{practice\}/)
-  assert.match(motion,/!practice && <button/, 'Practice cards must not nest a button')
+  assert.match(motion,/!still&&\(!reduced\|\|timeline\)&&<button/, 'Picker art remains non-interactive')
+  const practice = load('VocabularyPractice.jsx')
+  assert.ok(practice.indexOf('japanese={japanese} focus />') < practice.indexOf('className="vpr-word-target"'),
+    'The focused preview is separate from the recall answer button')
+  assert.ok(!motion.includes("replayLabel+term"), 'The replay control never announces the practice answer')
   assert.match(motion,/IntersectionObserver/, 'Autoplay only after the picture is in view')
   assert.match(motion,/prefers-reduced-motion/, 'Respect reduced motion preferences')
   assert.match(css,/@media \(prefers-reduced-motion:reduce\)/)
@@ -291,18 +299,17 @@ test('Chapter 98 has independent, bottom-right sound controls in every card layo
   const speech = load('RecordedVocabularyButton.jsx')
   const css = load('recorded-speech.css')
 
-  // A single renderer covers all 76 general vocabulary topics.
-  assert.match(view, /return practice && canPractice/)
-  assert.match(view, /className="vlt-recall-container"/)
-  assert.match(view, /<RecordedVocabularyButton text=\{term\} japanese=\{japanese\}/)
-  assert.match(view, /<article className=\{'vlt-card'/)
-  assert.match(css, /\.vlt-lesson \.vlt-recall-container > \.artico-speak/)
+  // General Study cards and the existing independent review route both use
+  // real indexed course audio. Neither duplicates the other's controls.
+  assert.match(view, /<StudyAudio term=\{term\} topic=\{topic\} lang=\{lang\}/)
+  assert.match(view, /<RecordedVocabularyButton text=\{original\?\.key\|\|term\}/)
+  assert.match(view, /<article className=\{'vlt-card vsc-card '/)
+  assert.match(load('VocabularyPractice.jsx'), /<VocabularyPracticeAudio/)
   assert.match(css, /bottom: 7px;\s*right: 7px;/)
-  // The same speaker is available on both sides of Study/Practice.
   assert.match(numbers, /<RecordedVocabularyButton text=\{item\.term\}/)
   assert.match(countries, /className="vl01-country-audio"/)
-  assert.match(countries, /<RecordedVocabularyButton text=\{word\.en\}/)
-  assert.match(countries, /<RecordedVocabularyButton text=\{phrase\.en\}/)
+  assert.match(countries, /\[placeWords,placePhrases\]\.map/)
+  assert.match(countries, /<RecordedVocabularyButton text=\{item\.en\}/)
   assert.match(speech, /audioUrl: clip.url/)
 })
 
@@ -317,8 +324,8 @@ test('Lesson 05 SVG swatches are image-only and use the standard vocabulary card
   assert.ok(!view.includes('isColorSwatch'))
   assert.ok(!view.includes('vlt-color-card'))
   assert.ok(!view.includes('vlt-color-grid'))
-  assert.ok(view.includes("const cardType = visual ? ' vlt-image-card' : ' vlt-text-card'"))
-  assert.ok(view.includes('{!answerHidden\n          ? <strong className="vlt-term" lang="en">{term}</strong>'))
+  assert.match(view,/hasArt\?'vlt-image-card':'vlt-text-card'/)
+  assert.match(view,/<strong className="vlt-term" lang="en">\{term\}/)
   assert.ok(!load('vocabulary-topic.css').includes('vlt-color-card'))
   assert.ok(!load('vocabulary-topic.css').includes('vlt-color-grid'))
 })

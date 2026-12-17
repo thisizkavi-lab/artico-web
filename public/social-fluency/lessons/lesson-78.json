@@ -740,58 +740,58 @@
             {
               "id": "l78-c1-t1",
               "who": "Sakura",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Hi! I did two years at community college and just transferred.",
-              "spokenText": "Hi! I did two years at community college and just transferred.",
+              "en": "Hi! I did two years at community college and just transferred into data science.",
+              "spokenText": "Hi! I did two years at community college and just transferred into data science.",
               "highlights": [
                 "I did two years at community college and just transferred"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Hi! I did two years at community college and just transferred.",
-                "ja": "こんにちは！コミュニティカレッジに2年通って、編入してきたばかりなんです。",
-                "ne": "नमस्ते! म चाहिँ दुई वर्ष कम्युनिटी कलेज पढेर भर्खर यहाँ ट्रान्सफर भएकी हुँ।",
-                "zh": "您好！我先在社区大学读了 2 年，刚转学过来。",
-                "ko": "안녕하세요! 커뮤니티 칼리지 2년 다니다가 이번에 편입했어요."
+                "en": "Hi! I did two years at community college and just transferred into data science.",
+                "ja": "こんにちは！コミュニティカレッジに2年通って、データサイエンス専攻に編入したばかりなんです。",
+                "ne": "नमस्ते! मैले कम्युनिटी कलेजमा दुई वर्ष पढेँ अनि भर्खर डेटा साइन्समा ट्रान्सफर भएको।",
+                "zh": "你好！我在社区大学读了两年，刚转进数据科学专业。",
+                "ko": "안녕하세요! 커뮤니티 칼리지에서 2년 다니고 방금 데이터 사이언스 전공으로 편입했어요."
               }
             },
             {
               "id": "l78-c1-t2",
               "who": "Advisor",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Welcome in! Stats 201 is a prereq, so grab that first.",
-              "spokenText": "Welcome in! Stats two oh one is a prereq, so grab that first.",
+              "en": "Welcome! For data science, Stats 201 is a prereq, so take that first.",
+              "spokenText": "Welcome! For data science, Stats 201 is a prereq, so take that first.",
               "highlights": [
                 "prereq"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Welcome in! Stats 201 is a prereq, so grab that first.",
-                "ja": "ようこそ！Stats 201が前提科目なので、まずそれを押さえましょう。",
-                "ne": "स्वागत छ! Stats 201 प्रि-रेक कोर्स हो, त्यसैले पहिला त्यही लिनुस् है।",
-                "zh": "欢迎转过来！Stats 201 是先修课，你得先把这门选上。",
-                "ko": "환영해요! Stats 201이 선수 과목이라서 그 수업부터 신청하세요."
+                "en": "Welcome! For data science, Stats 201 is a prereq, so take that first.",
+                "ja": "ようこそ！データサイエンスなら統計学201が前提科目なので、まずそれを履修してくださいね。",
+                "ne": "स्वागत छ! डेटा साइन्सको लागि स्ट्याट्स २०१ पूर्वआवश्यक विषय (prereq) हो, त्यसैले पहिला त्यो लिनुस् है।",
+                "zh": "欢迎！数据科学专业把统计201作为先修课，所以先修那门吧。",
+                "ko": "환영해요! 데이터 사이언스는 통계학 201이 선수 과목이라서 그거부터 들으셔야 해요."
               }
             },
             {
               "id": "l78-c1-t3",
               "who": "Sakura",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Gotcha! Does Data Ethics count toward my major requirements?",
-              "spokenText": "Gotcha! Does Data Ethics count toward my major requirements?",
+              "en": "Got it. Does Data Ethics count toward my major requirements? Can I take both?",
+              "spokenText": "Got it. Does Data Ethics count toward my major requirements? Can I take both?",
               "highlights": [
                 "count toward my major requirements"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Gotcha! Does Data Ethics count toward my major requirements?",
-                "ja": "わかりました！Data Ethicsは専攻の必要単位としてカウントされますか？",
-                "ne": "हस्, बुझेँ! अनि Data Ethics चाहिँ मेरो मेजरको अनिवार्य कोर्समा गनिन्छ?",
-                "zh": "明白！那 Data Ethics 能计入我的专业学分吗？",
-                "ko": "알겠어요! Data Ethics 수업도 전공 요건으로 인정되나요?"
+                "en": "Got it. Does Data Ethics count toward my major requirements? Can I take both?",
+                "ja": "わかりました。データ倫理は専攻の必修単位に入りますか？両方同時に取れますか？",
+                "ne": "बुझेँ। डेटा एथिक्स मेरो मेजरको अनिवार्य विषयमा गनिन्छ? म दुवै एकैचोटि लिन सक्छु?",
+                "zh": "明白了。那数据伦理这门课算专业学分要求吗？我可以两门一起选吗？",
+                "ko": "알겠습니다. 데이터 윤리는 전공 필수 학점으로 인정되나요? 두 과목 같이 들을 수 있을까요?"
               }
             },
             {
@@ -890,14 +890,14 @@
               "prompts": [
                 {
                   "id": "l78-p-6",
-                  "en": "Excuse me, is this the room for the lecture?",
-                  "spokenText": "Excuse me, is this the room for the lecture?",
+                  "en": "Excuse me, is this the room for Stats 201?",
+                  "spokenText": "Excuse me, is this the room for Stats 201?",
                   "meaning": {
-                    "en": "Checking the room & waitlist status on Day 1",
-                    "ja": "すみません、この講義の教室ってここで合っていますか？",
-                    "ne": "एक्सक्युज मी, लेक्चर हुने रुम यही हो?",
-                    "zh": "打扰一下，大课是在这间教室上吗？",
-                    "ko": "저기요, 이 강의 여기서 열리는 거 맞나요?"
+                    "en": "Excuse me, is this the room for Stats 201?",
+                    "ja": "すみません、ここは統計学201の教室ですか？",
+                    "ne": "एक्सक्युज मी, स्ट्याट्स २०१ (Stats 201) को कक्षा यही कोठामा हो?",
+                    "zh": "请问这里是统计201（Stats 201）的教室吗？",
+                    "ko": "저기요, 여기가 통계학 201 강의실 맞나요?"
                   }
                 },
                 {
@@ -916,14 +916,14 @@
               "replies": [
                 {
                   "id": "l78-r-8",
-                  "en": "Yep, right here! Hope an open seat drops during add/drop week.",
-                  "spokenText": "Yep, right here! Hope an open seat drops during add drop week.",
+                  "en": "Yep, right here! Hopefully a spot opens up during add/drop week.",
+                  "spokenText": "Yep, right here! Hopefully a spot opens up during add/drop week.",
                   "meaning": {
-                    "en": "Checking the room & waitlist status on Day 1",
-                    "ja": "はい、ここですよ！履修変更期間に空きが出るといいですね。",
-                    "ne": "हो, यहीँ हो! एड/ड्रप हप्तामा एउटा सिट खाली भइहालोस् है!",
+                    "en": "Yep, right here! Hopefully a spot opens up during add/drop week.",
+                    "ja": "うん、ここだよ！履修登録変更期間に空きが出るといいね。",
+                    "ne": "हो, यहीँ हो! एड/ड्रप हप्तामा सिट खाली होला नि त।",
                     "zh": "对，就是这儿！希望加退课周能空出名额来。",
-                    "ko": "네, 여기 맞아요! 수강 정정 기간에 빈자리가 꼭 났으면 좋겠네요."
+                    "ko": "응, 여기 맞아! 수강정정 기간에 자리 나면 좋겠다."
                   }
                 },
                 {
@@ -1012,14 +1012,14 @@
                 },
                 {
                   "id": "l78-r-11",
-                  "en": "Let's see if an open seat clears during add/drop.",
-                  "spokenText": "Let's see if an open seat clears during add drop.",
+                  "en": "Let's see if a spot opens up during add/drop.",
+                  "spokenText": "Let's see if a spot opens up during add/drop.",
                   "meaning": {
-                    "en": "Asking for an add code or permission code after lecture",
-                    "ja": "履修変更期間中に空きが出るか、少し様子を見ましょう。",
-                    "ne": "एड/ड्रपको बेला कुनै सिट खाली हुन्छ कि हेरौँला।",
-                    "zh": "咱们看看加退课期间能不能空出名额吧。",
-                    "ko": "수강 정정 기간에 빈자리가 나는지 한번 지켜봐요."
+                    "en": "Let's see if a spot opens up during add/drop.",
+                    "ja": "履修変更期間に空きが出るか様子を見てみよう。",
+                    "ne": "एड/ड्रप गर्ने बेला सिट खाली हुन्छ कि हेरौँ न।",
+                    "zh": "看看加退课期间会不会空出位置吧。",
+                    "ko": "수강정정 기간에 자리 나는지 한번 보자."
                   }
                 }
               ],
@@ -1091,21 +1091,21 @@
                 },
                 {
                   "id": "l78-r-13",
-                  "en": "Should I check back with you on Friday if spots open?",
-                  "spokenText": "Should I check back with you on Friday if spots open?",
+                  "en": "Sounds good, I'll be here Wednesday. Should I check back Friday too if spots open?",
+                  "spokenText": "Sounds good, I'll be here Wednesday. Should I check back Friday too if spots open?",
                   "tag": {
                     "en": "Follow up",
-                    "ja": "再確認の相談",
-                    "ne": "फलो-अप सोध्दै",
-                    "zh": "约定跟进",
-                    "ko": "후속 확인"
+                    "ja": "再確認",
+                    "ne": "फेरि सोध्दा",
+                    "zh": "确认跟进",
+                    "ko": "재확인"
                   },
                   "meaning": {
-                    "en": "Following up warmly & showing commitment while waitlisted",
-                    "ja": "枠が空いたか、金曜日にまた確認しに伺ったほうがいいでしょうか？",
-                    "ne": "सिट खाली भयो कि भनेर शुक्रबार फेरि हजुरलाई सोधौँ?",
-                    "zh": "要是后面空出名额了，我周五再找您确认一下可以吗？",
-                    "ko": "혹시 자리가 났는지 금요일에 다시 여쭤봐도 될까요?"
+                    "en": "Sounds good, I'll be here Wednesday. Should I check back Friday too if spots open?",
+                    "ja": "わかりました、水曜日にまた来ます。空きが出たか金曜日にも確認しに来たほうがいいですか？",
+                    "ne": "ठीक छ, म बुधबार आउँछु। सिट खाली भयो कि भनेर शुक्रबार पनि फेरि बुझ्न आऊँ त?",
+                    "zh": "好的，我周三过来。如果空出名额的话，我周五需要再来问问吗？",
+                    "ko": "알겠습니다, 수요일에 올게요. 자리 났는지 금요일에도 다시 확인해 볼까요?"
                   }
                 }
               ],
@@ -2081,34 +2081,34 @@
     },
     {
       "id": "l78-p-6",
-      "en": "Excuse me, is this the room for the lecture?",
-      "spokenText": "Excuse me, is this the room for the lecture?",
+      "en": "Excuse me, is this the room for Stats 201?",
+      "spokenText": "Excuse me, is this the room for Stats 201?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Yep, right here! Hope an open seat drops during add/drop week.",
-        "spokenText": "Yep, right here! Hope an open seat drops during add drop week."
+        "en": "Yep, right here! Hopefully a spot opens up during add/drop week.",
+        "spokenText": "Yep, right here! Hopefully a spot opens up during add/drop week."
       },
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Waitlists & Add Codes",
-        "ja": "キャンセル待ちと交渉",
+        "ja": "キャンセル待ちと許可番号",
         "ne": "वेटलिस्ट र एड कोड",
-        "zh": "候补与加课码",
-        "ko": "수강 대기와 추가 코드"
+        "zh": "候补名单与加课码",
+        "ko": "대기 명단과 허가 코드"
       },
       "contextCue": {
         "en": "Checking the room & waitlist status on Day 1 - Quick doorway checks save you from sitting through the wrong 9 AM lecture.",
-        "ja": "初日に教室とキャンセル待ちを確認（大きな講義室ほど間違えやすいので、入口でひと声かけて確認しておくと安心です。日本語の「すみません」を直訳して Sorry と言いがちですが、知らない人に呼びかけるときは \"Excuse me\" を使うのが自然です。）",
-        "ne": "पहिलो दिन रुम र वेटलिस्टको अवस्था बुझ्ने (ठूला युनिभर्सिटीमा उस्तै देखिने धेरै हल हुन्छन्, त्यसैले भित्र बस्नुअघि नै ढोकामा एकचोटि सोधिहाल्नुस्। यति सानो सोधपुछले बिहानै गलत लेक्चरमा बसेर समय खेर फाल्नबाट जोगाउँछ।)",
-        "zh": "开学第 1 天确认教室与候补情况（进门前先用“Excuse me”随口确认一下教室，免得大清早 9 点进错教室白听一节大课；开口问人时用“Excuse me”，别习惯性说成“Sorry”。）",
-        "ko": "첫날 강의실과 대기 상태 확인하기 (개강 첫날엔 낯선 건물에서 강의실을 헷갈리기 쉬워서, 들어가기 전에 \"Excuse me, is this the room for...?\"로 가볍게 확인하는 게 안전해요. 아침 9시 수업을 엉뚱한 강의실에서 듣는 일을 막아 줘요.)"
+        "ja": "初日に講義室が合っているか確認し、キャンセル待ちの状況を話す（座る前にドア付近で一言確認すれば、教室間違いで焦らずに済みます。）",
+        "ne": "पहिलो दिन लेक्चर कोठा र वेटलिस्टको अवस्था पक्का गर्दा (बस्नुअघि ढोकैमा छोटो सोधपुछ गर्दा गलत कक्षामा बस्ने झन्झट हुँदैन।)",
+        "zh": "开学第一天核对教室并聊起候补名额（进门落座前随口问一句，免得走错大教室听错课。）",
+        "ko": "개강 첫날 강의실 확인하고 대기 상황 말하기 (자리 잡기 전에 입구에서 짧게 물어보면 강의실을 잘못 찾는 실수를 막을 수 있어요.)"
       },
       "meaning": {
-        "en": "Checking the room & waitlist status on Day 1",
-        "ja": "すみません、この講義の教室ってここで合っていますか？",
-        "ne": "एक्सक्युज मी, लेक्चर हुने रुम यही हो?",
-        "zh": "打扰一下，大课是在这间教室上吗？",
-        "ko": "저기요, 이 강의 여기서 열리는 거 맞나요?"
+        "en": "Excuse me, is this the room for Stats 201?",
+        "ja": "すみません、ここは統計学201の教室ですか？",
+        "ne": "एक्सक्युज मी, स्ट्याट्स २०१ (Stats 201) को कक्षा यही कोठामा हो?",
+        "zh": "请问这里是统计201（Stats 201）的教室吗？",
+        "ko": "저기요, 여기가 통계학 201 강의실 맞나요?"
       },
       "scene": "classroom-campus",
       "seed": 101,
@@ -2120,8 +2120,8 @@
       "spokenText": "My schedule's solid, though I'm still on the waitlist for Stats two oh one.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Yep, right here! Hope an open seat drops during add/drop week.",
-        "spokenText": "Yep, right here! Hope an open seat drops during add drop week."
+        "en": "Yep, right here! Hopefully a spot opens up during add/drop week.",
+        "spokenText": "Yep, right here! Hopefully a spot opens up during add/drop week."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2151,30 +2151,30 @@
     },
     {
       "id": "l78-r-8",
-      "en": "Yep, right here! Hope an open seat drops during add/drop week.",
-      "spokenText": "Yep, right here! Hope an open seat drops during add drop week.",
+      "en": "Yep, right here! Hopefully a spot opens up during add/drop week.",
+      "spokenText": "Yep, right here! Hopefully a spot opens up during add/drop week.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Waitlists & Add Codes",
-        "ja": "キャンセル待ちと交渉",
+        "ja": "キャンセル待ちと許可番号",
         "ne": "वेटलिस्ट र एड कोड",
-        "zh": "候补与加课码",
-        "ko": "수강 대기와 추가 코드"
+        "zh": "候补名单与加课码",
+        "ko": "대기 명단과 허가 코드"
       },
       "contextCue": {
         "en": "When someone says \"Excuse me, is this the room for the lecture?\" (Quick doorway checks save you from sitting through the wrong 9 AM lecture.)",
-        "ja": "「Excuse me, is this the room for the lecture?」と言われたときの返事（大きな講義室ほど間違えやすいので、入口でひと声かけて確認しておくと安心です。日本語の「すみません」を直訳して Sorry と言いがちですが、知らない人に呼びかけるときは \"Excuse me\" を使うのが自然です。）",
-        "ne": "\"Excuse me, is this the room for the lecture?\" भन्दा फर्काउने जवाफ (ठूला युनिभर्सिटीमा उस्तै देखिने धेरै हल हुन्छन्, त्यसैले भित्र बस्नुअघि नै ढोकामा एकचोटि सोधिहाल्नुस्। यति सानो सोधपुछले बिहानै गलत लेक्चरमा बसेर समय खेर फाल्नबाट जोगाउँछ।)",
-        "zh": "当对方说“Excuse me, is this the room for the lecture?”时的回应（进门前先用“Excuse me”随口确认一下教室，免得大清早 9 点进错教室白听一节大课；开口问人时用“Excuse me”，别习惯性说成“Sorry”。）",
-        "ko": "\"Excuse me, is this the room for the lecture?\"라고 말을 걸어왔을 때의 대답 (개강 첫날엔 낯선 건물에서 강의실을 헷갈리기 쉬워서, 들어가기 전에 \"Excuse me, is this the room for...?\"로 가볍게 확인하는 게 안전해요. 아침 9시 수업을 엉뚱한 강의실에서 듣는 일을 막아 줘요.)"
+        "ja": "「Excuse me, is this the room for the lecture?」と言われたときの返事（座る前にドア付近で一言確認すれば、教室間違いで焦らずに済みます。）",
+        "ne": "\"Excuse me, is this the room for the lecture?\" भन्दा फर्काउने जवाफ (बस्नुअघि ढोकैमा छोटो सोधपुछ गर्दा गलत कक्षामा बस्ने झन्झट हुँदैन।)",
+        "zh": "当对方说“Excuse me, is this the room for the lecture?”时的回应（进门落座前随口问一句，免得走错大教室听错课。）",
+        "ko": "\"Excuse me, is this the room for the lecture?\"라고 말을 걸어왔을 때의 대답 (자리 잡기 전에 입구에서 짧게 물어보면 강의실을 잘못 찾는 실수를 막을 수 있어요.)"
       },
       "meaning": {
-        "en": "Checking the room & waitlist status on Day 1",
-        "ja": "はい、ここですよ！履修変更期間に空きが出るといいですね。",
-        "ne": "हो, यहीँ हो! एड/ड्रप हप्तामा एउटा सिट खाली भइहालोस् है!",
+        "en": "Yep, right here! Hopefully a spot opens up during add/drop week.",
+        "ja": "うん、ここだよ！履修登録変更期間に空きが出るといいね。",
+        "ne": "हो, यहीँ हो! एड/ड्रप हप्तामा सिट खाली होला नि त।",
         "zh": "对，就是这儿！希望加退课周能空出名额来。",
-        "ko": "네, 여기 맞아요! 수강 정정 기간에 빈자리가 꼭 났으면 좋겠네요."
+        "ko": "응, 여기 맞아! 수강정정 기간에 자리 나면 좋겠다."
       },
       "scene": "classroom-campus",
       "seed": 103,
@@ -2314,30 +2314,30 @@
     },
     {
       "id": "l78-r-11",
-      "en": "Let's see if an open seat clears during add/drop.",
-      "spokenText": "Let's see if an open seat clears during add drop.",
+      "en": "Let's see if a spot opens up during add/drop.",
+      "spokenText": "Let's see if a spot opens up during add/drop.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Waitlists & Add Codes",
-        "ja": "キャンセル待ちと交渉",
+        "ja": "キャンセル待ちと許可番号",
         "ne": "वेटलिस्ट र एड कोड",
-        "zh": "候补与加课码",
-        "ko": "수강 대기와 추가 코드"
+        "zh": "候补名单与加课码",
+        "ko": "대기 명단과 허가 코드"
       },
       "contextCue": {
         "en": "When someone says \"I'm third on the waitlist - any chance of an add code?\" (Giving your exact waitlist spot makes it easy for the professor to gauge your odds.)",
-        "ja": "「I'm third on the waitlist - any chance of an add code?」と言われたときの返事（\"any chance of...?\" は「可能性はありますか？」と控えめに打診できる表現なので、目上の教授にも角が立ちません。キャンセル待ちの正確な順位も添えると、教授が入れる見込みを判断しやすくなります。）",
-        "ne": "\"I'm third on the waitlist - any chance of an add code?\" भन्दा फर्काउने जवाफ (खाली सिट मिलाइदिनुस् भनेर मात्र होइन, वेटलिस्टको ठ्याक्कै कति नम्बरमा हुनुहुन्छ त्यो सुरुमै बताउनुस्। त्यसो गर्दा तपाईंको पालो आउने सम्भावना कति छ भनेर प्रोफेसरलाई अनुमान लगाउन सजिलो हुन्छ।)",
-        "zh": "当对方说“I'm third on the waitlist - any chance of an add code?”时的回应（开口就先报出自己具体的候补顺位，方便教授立刻判断你有多大希望补录，同时用“any chance of...”委婉试探，听着不会像在硬要名额。）",
-        "ko": "\"I'm third on the waitlist - any chance of an add code?\"라고 말을 걸어왔을 때의 대답 (“Can you give me...?”처럼 직접 요구하기보다 “any chance of...?”로 부드럽게 여쭤보는 게 정중해요. 내 정확한 대기 순번을 먼저 밝히면 교수님도 들어갈 가능성을 바로 가늠하기 쉬워요.)"
+        "ja": "「I'm third on the waitlist - any chance of an add code?」と言われたときの返事（キャンセル待ち何番目かを添えると、先生が入れる見込みをすぐ判断できます。）",
+        "ne": "\"I'm third on the waitlist - any chance of an add code?\" भन्दा फर्काउने जवाफ (आफू वेटलिस्टको कति नम्बरमा छौँ भनी बताउँदा प्रोफेसरलाई सिट अनुमान गर्न सजिलो हुन्छ।)",
+        "zh": "当对方说“I'm third on the waitlist - any chance of an add code?”时的回应（报出具体的候补排位，方便教授快速判断补录机会。）",
+        "ko": "\"I'm third on the waitlist - any chance of an add code?\"라고 말을 걸어왔을 때의 대답 (대기 몇 번인지 바로 말씀드리면 교수님이 추가 등록 가능성을 바로 가늠해 주셔요.)"
       },
       "meaning": {
-        "en": "Asking for an add code or permission code after lecture",
-        "ja": "履修変更期間中に空きが出るか、少し様子を見ましょう。",
-        "ne": "एड/ड्रपको बेला कुनै सिट खाली हुन्छ कि हेरौँला।",
-        "zh": "咱们看看加退课期间能不能空出名额吧。",
-        "ko": "수강 정정 기간에 빈자리가 나는지 한번 지켜봐요."
+        "en": "Let's see if a spot opens up during add/drop.",
+        "ja": "履修変更期間に空きが出るか様子を見てみよう。",
+        "ne": "एड/ड्रप गर्ने बेला सिट खाली हुन्छ कि हेरौँ न।",
+        "zh": "看看加退课期间会不会空出位置吧。",
+        "ko": "수강정정 기간에 자리 나는지 한번 보자."
       },
       "scene": "classroom-campus",
       "seed": 108,
@@ -2411,30 +2411,30 @@
     },
     {
       "id": "l78-r-13",
-      "en": "Should I check back with you on Friday if spots open?",
-      "spokenText": "Should I check back with you on Friday if spots open?",
+      "en": "Sounds good, I'll be here Wednesday. Should I check back Friday too if spots open?",
+      "spokenText": "Sounds good, I'll be here Wednesday. Should I check back Friday too if spots open?",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Waitlists & Add Codes",
-        "ja": "キャンセル待ちと交渉",
+        "ja": "キャンセル待ちと許可番号",
         "ne": "वेटलिस्ट र एड कोड",
-        "zh": "候补与加课码",
-        "ko": "수강 대기와 추가 코드"
+        "zh": "候补名单与加课码",
+        "ko": "대기 명단과 허가 코드"
       },
       "contextCue": {
         "en": "When someone says \"Come back Wednesday so I know you're still interested.\" (Showing up reliably on Day 1 and Day 2 puts you first in line when seats open.)",
-        "ja": "「Come back Wednesday so I know you're still interested.」と言われたときの返事（初回だけでなく2回目の授業にもきちんと出席して課題を進めている学生は、空きが出たときに優先して登録してもらえます。\"Will do\" は「承知しました」の軽い口語版として、先生への返事にも自然に使えます。）",
-        "ne": "\"Come back Wednesday so I know you're still interested.\" भन्दा फर्काउने जवाफ (भर्ना नहुँदै पनि पहिलो र दोस्रो दिन नछुटाई क्लासमा जाँदा प्रोफेसरले तपाईं साँच्चै पढ्न चाहनुहुन्छ भन्ने बुझ्छन्। पछि सिट खाली हुनासाथ त्यस्ता विद्यार्थीलाई नै पहिलो प्राथमिकता मिल्छ।)",
-        "zh": "当对方说“Come back Wednesday so I know you're still interested.”时的回应（前两节课准时到场露面，再顺带说明自己会先把阅读进度跟上，一有空位教授通常会优先把名额放给你。）",
-        "ko": "\"Come back Wednesday so I know you're still interested.\"라고 말을 걸어왔을 때의 대답 (대기 상태라도 첫째 날과 둘째 날 수업에 꾸준히 출석하면 빈자리가 났을 때 가장 먼저 기회를 얻어요. \"keep up with the readings\"처럼 과제를 놓치지 않겠다는 한마디가 신뢰를 확 높여 줘요.)"
+        "ja": "「Come back Wednesday so I know you're still interested.」と言われたときの返事（初週の授業に続けて顔を出しておくと、空きが出た際に優先して許可コードをもらいやすくなります。）",
+        "ne": "\"Come back Wednesday so I know you're still interested.\" भन्दा फर्काउने जवाफ (सुरुका कक्षाहरूमा नियमित उपस्थित भई विनम्र संवाद गर्दा सिट खाली हुनासाथ प्राथमिकता पाइन्छ।)",
+        "zh": "当对方说“Come back Wednesday so I know you're still interested.”时的回应（第一周坚持到课并礼貌跟进，一旦有人退课，教授最愿意优先给你加课码。）",
+        "ko": "\"Come back Wednesday so I know you're still interested.\"라고 말을 걸어왔을 때의 대답 (첫 주 수업에 빠짐없이 출석하며 예의 바르게 확인하면 여석이 날 때 가장 먼저 배정받기 좋아요.)"
       },
       "meaning": {
-        "en": "Following up warmly & showing commitment while waitlisted",
-        "ja": "枠が空いたか、金曜日にまた確認しに伺ったほうがいいでしょうか？",
-        "ne": "सिट खाली भयो कि भनेर शुक्रबार फेरि हजुरलाई सोधौँ?",
-        "zh": "要是后面空出名额了，我周五再找您确认一下可以吗？",
-        "ko": "혹시 자리가 났는지 금요일에 다시 여쭤봐도 될까요?"
+        "en": "Sounds good, I'll be here Wednesday. Should I check back Friday too if spots open?",
+        "ja": "わかりました、水曜日にまた来ます。空きが出たか金曜日にも確認しに来たほうがいいですか？",
+        "ne": "ठीक छ, म बुधबार आउँछु। सिट खाली भयो कि भनेर शुक्रबार पनि फेरि बुझ्न आऊँ त?",
+        "zh": "好的，我周三过来。如果空出名额的话，我周五需要再来问问吗？",
+        "ko": "알겠습니다, 수요일에 올게요. 자리 났는지 금요일에도 다시 확인해 볼까요?"
       },
       "scene": "classroom-campus",
       "seed": 111,

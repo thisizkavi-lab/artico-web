@@ -449,14 +449,14 @@
               "prompts": [
                 {
                   "id": "l84-p-1",
-                  "en": "Hi Maya! Is now still a good time for our recruiter screen?",
-                  "spokenText": "Hi Maya! Is now still a good time for our recruiter screen?",
+                  "en": "Hi Maya! Is now still a good time for our call?",
+                  "spokenText": "Hi Maya! Is now still a good time for our call?",
                   "meaning": {
-                    "en": "Opening \"Tell me about yourself\" (Present + Past + Why Here)",
-                    "ja": "マヤさん、こんにちは！初回面談のお電話、今でも大丈夫でしょうか？",
-                    "ne": "हाई माया! अहिले हाम्रो रिक्रुटर कलको लागि हजुरलाई समय मिल्छ नि?",
-                    "zh": "Maya 您好！我们约的初筛电话，现在还方便聊吗？",
-                    "ko": "안녕하세요, 마야 님! 지금 리크루터 전화 면접 진행해도 괜찮을까요?"
+                    "en": "Hi Maya! Is now still a good time for our call?",
+                    "ja": "マヤさん、こんにちは！今のお時間でお電話大丈夫ですか？",
+                    "ne": "हाई माया! अहिले कलको लागि समय ठिकै छ नि, है?",
+                    "zh": "嗨玛雅！现在通电话还方便吗？",
+                    "ko": "안녕하세요 마야! 지금 통화하셔도 괜찮으신가요?"
                   }
                 },
                 {
@@ -652,21 +652,21 @@
               "prompts": [
                 {
                   "id": "l84-p-4",
-                  "en": "My one-page resume matches the mobile growth metrics in your post - glad it came through ATS cleanly!",
-                  "spokenText": "My one page resume matches the mobile growth metrics in your post, glad it came through A T S cleanly!",
+                  "en": "I saw mobile growth was a big focus in the job post, which lines up closely with my background.",
+                  "spokenText": "I saw mobile growth was a big focus in the job post, which lines up closely with my background.",
                   "tag": {
                     "en": "Resume + ATS",
-                    "ja": "履歴書・ATS",
-                    "ne": "रिज्युमे र ATS",
-                    "zh": "简历与 ATS",
-                    "ko": "이력서 + ATS"
+                    "ja": "書類の一致",
+                    "ne": "रेजुमे र एटीएस",
+                    "zh": "简历契合",
+                    "ko": "이력서 · ATS"
                   },
                   "meaning": {
-                    "en": "Mentioning your one-page resume & ATS alignment",
-                    "ja": "1ページのレジュメには募集要項のモバイルの成長指標に合う実績をまとめており、ATSでもきれいに読み取られて安心しました！",
-                    "ne": "मेरो एक पानाको रिज्युमेमा हजुरहरूको विज्ञापनअनुसारकै मोबाइल ग्रोथका नतिजा छन्, ATS बाट सफासँग आइपुगेकोमा खुसी लाग्यो!",
-                    "zh": "我的单页简历正好对得上岗位要求里的移动端增长指标，很高兴 ATS 系统解析得很清晰！",
-                    "ko": "공고에 나온 모바일 성장 지표에 맞춰 1장 이력서를 정리했는데, ATS를 깔끔하게 통과했다니 다행이에요!"
+                    "en": "I saw mobile growth was a big focus in the job post, which lines up closely with my background.",
+                    "ja": "求人票でモバイルグロースに力を入れているのを拝見して、まさに自分の経歴と重なるなと思いました。",
+                    "ne": "जब पोस्टमा मोबाइल ग्रोथलाई ठूलो फोकस बनाइएको रहेछ, जुन मेरो अनुभवसँग ठ्याक्कै मिल्छ।",
+                    "zh": "我看到职位描述里特别强调移动端增长，这和我之前的经验非常契合。",
+                    "ko": "채용 공고에서 모바일 그로스 쪽에 비중을 크게 두신 걸 봤는데, 제 경력이랑 딱 맞더라고요."
                   }
                 }
               ],
@@ -723,20 +723,20 @@
             {
               "id": "l84-c1-t1",
               "who": "Recruiter",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Thanks for hopping on this recruiter screen! Tell me about yourself.",
-              "spokenText": "Thanks for hopping on this recruiter screen! Tell me about yourself.",
+              "en": "Hi Momo, thanks for taking the time today! Tell me a little about yourself.",
+              "spokenText": "Hi Momo, thanks for taking the time today! Tell me a little about yourself.",
               "highlights": [
-                "recruiter screen"
+                "Tell me a little about yourself."
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Thanks for hopping on this recruiter screen! Tell me about yourself.",
-                "ja": "本日は初回面談にお時間をいただきありがとうございます！まずは簡単に自己紹介をお願いできますか？",
-                "ne": "यो रिक्रुटर कलमा जोडिनुभएकोमा धन्यवाद! ल, हजुरको बारेमा बताइदिनुस् न।",
-                "zh": "谢谢您抽空聊这通初筛电话！麻烦先简单介绍一下自己吧。",
-                "ko": "리크루터 전화 면접에 시간 내 주셔서 감사해요! 먼저 본인 소개를 간단히 부탁드릴게요."
+                "en": "Hi Momo, thanks for taking the time today! Tell me a little about yourself.",
+                "ja": "モモさん、本日はお時間いただきありがとうございます！まずは簡単に自己紹介をお願いできますか？",
+                "ne": "हाई मोमो, आज समय दिनुभएकोमा धन्यवाद! आफ्नो बारेमा अलि भन्नुहोस् न।",
+                "zh": "嗨Momo，谢谢你今天抽空来聊！先简单介绍一下你自己吧。",
+                "ko": "안녕하세요 모모님, 오늘 시간 내주셔서 감사해요! 간단하게 자기소개 좀 부탁드릴게요."
               }
             },
             {
@@ -976,35 +976,35 @@
                 },
                 {
                   "id": "l84-p-7",
-                  "en": "My availability window is open Tuesday and Thursday afternoons for the next round.",
-                  "spokenText": "My availability window is open Tuesday and Thursday afternoons for the next round.",
+                  "en": "I'm free Tuesday and Thursday afternoons for the next round.",
+                  "spokenText": "I'm free Tuesday and Thursday afternoons for the next round.",
                   "tag": {
                     "en": "Scheduling",
-                    "ja": "日程候補を伝える",
-                    "ne": "समय मिलाउँदा",
-                    "zh": "约面时间",
-                    "ko": "면접 일정 공유"
+                    "ja": "面接可能時間",
+                    "ne": "खाली समय",
+                    "zh": "给时间窗口",
+                    "ko": "가능 시간대"
                   },
                   "meaning": {
-                    "en": "Checking the hiring pipeline & sharing your availability window",
-                    "ja": "次の面接でしたら、火曜と木曜の午後が空いております。",
-                    "ne": "अर्को राउन्डको लागि म मङ्गलबार र बिहीबार दिउँसो खाली छु।",
+                    "en": "I'm free Tuesday and Thursday afternoons for the next round.",
+                    "ja": "次の面接は、火曜と木曜の午後が空いています。",
+                    "ne": "अर्को राउन्डको लागि म मंगलबार र बिहीबार दिउँसो खाली छु।",
                     "zh": "下一轮面试的话，我周二和周四下午都有空。",
-                    "ko": "다음 면접은 화요일과 목요일 오후 시간대가 비어 있어요."
+                    "ko": "다음 면접은 화요일이랑 목요일 오후에 시간 됩니다."
                   }
                 }
               ],
               "replies": [
                 {
                   "id": "l84-r-9",
-                  "en": "Next is a technical round, then the final round, verbal offer, and background check.",
-                  "spokenText": "Next is a technical round, then the final round, verbal offer, and background check.",
+                  "en": "Next is a technical round with the team, then a final round with the hiring manager.",
+                  "spokenText": "Next is a technical round with the team, then a final round with the hiring manager.",
                   "meaning": {
-                    "en": "Checking the hiring pipeline & sharing your availability window",
-                    "ja": "次は技術面接で、そのあと最終面接、口頭オファー、経歴確認という流れになります。",
-                    "ne": "यसपछि टेक्निकल राउन्ड, अनि फाइनल राउन्ड, मौखिक अफर र ब्याकग्राउन्ड जाँच हुन्छ।",
-                    "zh": "接下来是一轮专业技能面，然后是终面、口头录用通知和背调。",
-                    "ko": "다음은 실무 면접이고, 그 뒤로 최종 면접, 구두 오퍼, 경력 조회 순서로 진행돼요."
+                    "en": "Next is a technical round with the team, then a final round with the hiring manager.",
+                    "ja": "次はチームとの技術面接で、そのあと採用責任者との最終面接になります。",
+                    "ne": "अब टिमसँग टेक्निकल राउन्ड हुन्छ, अनि त्यसपछि हायरिङ म्यानेजरसँग फाइनल राउन्ड।",
+                    "zh": "接下来是跟团队的技术面，然后是跟招聘经理的终面。",
+                    "ko": "다음은 팀과 보는 기술 면접이고, 그다음엔 채용 매니저님과 최종 면접입니다."
                   }
                 },
                 {
@@ -1088,40 +1088,40 @@
                 },
                 {
                   "id": "l84-st-6",
-                  "en": "That lines up really well on my end - excited for the next steps!",
-                  "spokenText": "That lines up really well on my end, excited for the next steps!",
+                  "en": "Two weeks' notice works on my end, and I'm really excited for the next steps!",
+                  "spokenText": "Two weeks' notice works on my end, and I'm really excited for the next steps!",
                   "tag": {
                     "en": "Warm close",
                     "ja": "前向きな締め",
-                    "ne": "न्यानो समापन",
+                    "ne": "उत्साहित समापन",
                     "zh": "热情收尾",
-                    "ko": "밝게 마무리"
+                    "ko": "긍정적 마무리"
                   },
                   "meaning": {
-                    "en": "Sharing start-date notice & wrapping up warmly",
-                    "ja": "こちらとしても希望にぴったり合っていますので、次のステップがとても楽しみです！",
-                    "ne": "मेरो तर्फबाट सबै कुरा मज्जाले मिल्यो, अर्को चरणको लागि एकदमै उत्साहित छु!",
-                    "zh": "这跟我这边的节奏正好对得上，很期待后续流程！",
-                    "ko": "제 상황과도 정말 잘 맞네요. 다음 단계가 기대돼요!"
+                    "en": "Two weeks' notice works on my end, and I'm really excited for the next steps!",
+                    "ja": "引継ぎ期間は2週間で大丈夫です。次のステップ、すごく楽しみです！",
+                    "ne": "मेरो तर्फबाट दुई हप्ताको नोटिस ठिकै छ, अनि अर्को चरणको लागि म निकै उत्साहित छु!",
+                    "zh": "我这边提前两周离职没问题，很期待接下来的流程！",
+                    "ko": "저는 2주 전 통보로 문제없고, 다음 단계가 정말 기대되네요!"
                   }
                 },
                 {
                   "id": "l84-r-13",
-                  "en": "I'll send a quick thank-you email with my portfolio link right after we hang up.",
-                  "spokenText": "I'll send a quick thank you email with my portfolio link right after we hang up.",
+                  "en": "I'll follow up by email with my portfolio link right after we hang up.",
+                  "spokenText": "I'll follow up by email with my portfolio link right after we hang up.",
                   "tag": {
                     "en": "Thank-you email",
                     "ja": "お礼メール",
                     "ne": "धन्यवाद इमेल",
-                    "zh": "面试感谢信",
-                    "ko": "감사 메일 예고"
+                    "zh": "面后感谢信",
+                    "ko": "감사 메일"
                   },
                   "meaning": {
-                    "en": "Sharing start-date notice & wrapping up warmly",
-                    "ja": "このお電話のあと、ポートフォリオのリンクを添えて簡単なお礼メールをお送りします。",
-                    "ne": "कल राख्नेबित्तिकै म हजुरलाई आफ्नो पोर्टफोलियो लिङ्कसहित छोटो धन्यवाद इमेल पठाइहाल्छु।",
-                    "zh": "挂了电话我就给您发一封简短的感谢邮件，附上我的作品集链接。",
-                    "ko": "통화 마치자마자 포트폴리오 링크를 담은 짧은 감사 메일을 보내 드릴게요."
+                    "en": "I'll follow up by email with my portfolio link right after we hang up.",
+                    "ja": "この電話を切ったら、すぐポートフォリオのリンクをメールでお送りしますね。",
+                    "ne": "फोन राख्नेबित्तिकै म मेरो पोर्टफोलियोको लिङ्क इमेल गरिहाल्छु है।",
+                    "zh": "挂了电话我就把作品集链接发到您邮箱。",
+                    "ko": "전화 끊자마자 포트폴리오 링크 이메일로 바로 보내드릴게요."
                   }
                 }
               ],
@@ -1203,20 +1203,20 @@
             {
               "id": "l84-c2-t3",
               "who": "Recruiter",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Sure! It's $85K to $95K plus bonus, then a technical round next.",
-              "spokenText": "Sure! It's eighty five to ninety five thousand plus bonus, then a technical round next.",
+              "en": "Sure! It's $85K to $95K plus bonus. If that works, next up is a technical round.",
+              "spokenText": "Sure! It's $85K to $95K plus bonus. If that works, next up is a technical round.",
               "highlights": [
                 "technical round"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Sure! It's $85K to $95K plus bonus, then a technical round next.",
-                "ja": "もちろんです！基本給8万5,000〜9万5,000ドルに賞与が加わる想定で、次は技術面接になります。",
-                "ne": "हुन्छ नि! वार्षिक ८५ देखि ९५ हजार डलर अनि बोनस छ, यसपछि चाहिँ टेक्निकल राउन्ड हुन्छ।",
-                "zh": "当然可以！基础年薪在 8.5 万到 9.5 万美元，另加奖金，下一轮是专业技能面。",
-                "ko": "물론이에요! 기본급 8만 5천~9만 5천 달러에 보너스 별도이고, 다음은 실무 면접으로 이어져요."
+                "en": "Sure! It's $85K to $95K plus bonus. If that works, next up is a technical round.",
+                "ja": "もちろんです！年収8万5千から9万5千ドルにボーナス別ですね。問題なければ、次は技術面接に進みます。",
+                "ne": "पक्कै नि! तलब ८५ हजारदेखि ९५ हजार डलर अनि बोनस छुट्टै छ। त्यति मिल्छ भने अबको पालो टेक्निकल राउन्ड हो।",
+                "zh": "没问题！薪资范围是8万5到9万5千美元，外加奖金。如果觉得合适，下一轮就是技术面。",
+                "ko": "물론이죠! 연봉 8만 5천에서 9만 5천 달러에 보너스 별도예요. 괜찮으시면 다음은 기술 면접입니다."
               }
             },
             {
@@ -1708,8 +1708,8 @@
     },
     {
       "id": "l84-p-1",
-      "en": "Hi Maya! Is now still a good time for our recruiter screen?",
-      "spokenText": "Hi Maya! Is now still a good time for our recruiter screen?",
+      "en": "Hi Maya! Is now still a good time for our call?",
+      "spokenText": "Hi Maya! Is now still a good time for our call?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Yes, now works great - thanks for calling!",
@@ -1719,23 +1719,23 @@
       "sectionLabel": {
         "en": "60-Second Pitch",
         "ja": "60秒の自己紹介",
-        "ne": "६० सेकेन्डको परिचय",
-        "zh": "60 秒开场白",
-        "ko": "1분 자기소개"
+        "ne": "६० सेकेन्ड परिचय",
+        "zh": "一分钟自我介绍",
+        "ko": "60초 자기소개"
       },
       "contextCue": {
         "en": "Opening \"Tell me about yourself\" (Present + Past + Why Here) - Skip childhood history or reading your one-page resume chronologically; connect Present, Past, and Why Here in under a minute.",
-        "ja": "「現在・過去・志望理由」の60秒自己紹介（日本の自己紹介のように新卒から時系列でたどる必要はありません。「今の仕事」「直近の実績」「応募理由」の3点を1分以内にまとめるのが英語面談の基本です。）",
-        "ne": "\"Tell me about yourself\" को छरितो परिचय (नेपाली बानीमा बाल्यकाल, घरठेगाना वा रिज्युमेको सुरुदेखि सुनाउने चलन हुन्छ, तर अङ्ग्रेजी इन्टरभ्युमा त्यसो नगर्नुस्। एक मिनेटभित्रै अहिलेको काम, अघिल्लो अनुभव र यो कम्पनीमा किन चासो छ भन्ने तीन कुरा मात्रै जोड्नुस्।)",
-        "zh": "60 秒自我介绍：现状、过往与求职动机（中文面试常习惯从毕业开始按时间顺序往下讲，英文初筛更看重先讲当下：别铺陈成长史，也别照着单页简历逐行念，1 分钟内按“现在做什么、过去拿过什么成绩、为什么来这家”这 3 步串起来就行。）",
-        "ko": "1분 자기소개 (현재·이전 성과·지원 이유) (한국 면접의 성장 과정처럼 어릴 적 이야기나 이력서를 시간순으로 줄줄 읊는 건 금물이에요. '지금 하는 일 → 이전 성과 → 여기 지원한 이유' 순서로 1분 안에 핵심만 이어 말하면 인상이 확 달라져요.)"
+        "ja": "電話の冒頭と「自己紹介をお願いします」への60秒回答（生い立ちやレジュメの古い順の朗読は避け、「現在→過去の実績→なぜ御社か」を1分以内でつなぐのが定番です。）",
+        "ne": "फोन उठाउँदै र \"आफ्नो बारेमा बताउनुस्\" को ६०-सेकेन्ड जवाफ दिँदा (पुरानो इतिहास वा पूरै रेजुमे पढ्नुको सट्टा एक मिनेटभित्रै 'अहिले, पहिले र किन यहाँ' जोड्नु प्रभावकारी हुन्छ।)",
+        "zh": "接起电话并用“现在 + 过去 + 为什么选这里”做好一分钟自我介绍（别从童年讲起或按时间背简历，不到一分钟串起“现在、过去代表作和为什么选这里”最抓人。）",
+        "ko": "전화 인사 및 '자기소개 부탁드려요'에 3단 구성으로 답하기 (어린 시절 이야기나 이력서 연대순 낭독 대신 1분 안에 '현재·과거 성과·지원 이유'를 연결하는 게 핵심이에요.)"
       },
       "meaning": {
-        "en": "Opening \"Tell me about yourself\" (Present + Past + Why Here)",
-        "ja": "マヤさん、こんにちは！初回面談のお電話、今でも大丈夫でしょうか？",
-        "ne": "हाई माया! अहिले हाम्रो रिक्रुटर कलको लागि हजुरलाई समय मिल्छ नि?",
-        "zh": "Maya 您好！我们约的初筛电话，现在还方便聊吗？",
-        "ko": "안녕하세요, 마야 님! 지금 리크루터 전화 면접 진행해도 괜찮을까요?"
+        "en": "Hi Maya! Is now still a good time for our call?",
+        "ja": "マヤさん、こんにちは！今のお時間でお電話大丈夫ですか？",
+        "ne": "हाई माया! अहिले कलको लागि समय ठिकै छ नि, है?",
+        "zh": "嗨玛雅！现在通电话还方便吗？",
+        "ko": "안녕하세요 마야! 지금 통화하셔도 괜찮으신가요?"
       },
       "scene": "job-interview",
       "seed": 95,
@@ -2197,8 +2197,8 @@
       "spokenText": "What does the interview process look like from here, and what's your target timeline?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Next is a technical round, then the final round, verbal offer, and background check.",
-        "spokenText": "Next is a technical round, then the final round, verbal offer, and background check."
+        "en": "Next is a technical round with the team, then a final round with the hiring manager.",
+        "spokenText": "Next is a technical round with the team, then a final round with the hiring manager."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2228,34 +2228,34 @@
     },
     {
       "id": "l84-p-7",
-      "en": "My availability window is open Tuesday and Thursday afternoons for the next round.",
-      "spokenText": "My availability window is open Tuesday and Thursday afternoons for the next round.",
+      "en": "I'm free Tuesday and Thursday afternoons for the next round.",
+      "spokenText": "I'm free Tuesday and Thursday afternoons for the next round.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Next is a technical round, then the final round, verbal offer, and background check.",
-        "spokenText": "Next is a technical round, then the final round, verbal offer, and background check."
+        "en": "Next is a technical round with the team, then a final round with the hiring manager.",
+        "spokenText": "Next is a technical round with the team, then a final round with the hiring manager."
       },
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Salary & Next Steps",
-        "ja": "年収と今後の流れ",
+        "ja": "条件と次の選考",
         "ne": "तलब र अर्को चरण",
-        "zh": "谈薪与后续",
-        "ko": "연봉·다음 단계"
+        "zh": "薪资与后续流程",
+        "ko": "연봉과 다음 절차"
       },
       "contextCue": {
         "en": "Checking the hiring pipeline & sharing your availability window - Asking about next steps shows serious interest, and sharing a clear availability window speeds up scheduling.",
-        "ja": "選考ステップの確認と日程候補の共有（この先の流れやスケジュールを自分から尋ねると志望度の高さが伝わります。空き時間の候補を先にまとめて出しておくと、日程調整も滞りなく進みます。）",
-        "ne": "बाँकी चरण बुझ्दा र खाली समय दिँदा (आफैँ अगाडि बढेर बाँकी चरण सोध्दा तपाईं यो रोलप्रति साँच्चै गम्भीर देखिनुहुन्छ। साथै खाली हुने बार र समय प्रस्टै भनिदिनुभयो भने अर्को राउन्ड छिट्टै पक्का हुन्छ।)",
-        "zh": "问清后续流程并报出空闲时段（主动问清后续轮次和周期，能让招聘方看到你很看重这次机会；直接给出 2 到 3 个具体时段，比说一句“我随时都有空”更容易快速敲定下一轮。）",
-        "ko": "채용 절차 묻고 면접 가능 시간 공유하기 (남은 절차를 먼저 물어보면 이 포지션에 진심이라는 인상을 줄 수 있어요. 일정도 막연히 '아무 때나 괜찮아요'라고 하기보다 가능한 요일과 시간대를 콕 집어 주면 다음 면접이 훨씬 빠르게 잡혀요.)"
+        "ja": "今後の選考ステップを確認し、面接可能な時間帯を伝える（選考フローやスケジュールを聞くことで本気度が伝わり、可能な時間帯を具体的に出しておくと次回の調整が一気に進みます。）",
+        "ne": "आगामी भर्ना चरण बुझ्दै आफ्नो खाली समय तालिका बताउँदा (आगामी प्रक्रिया सोध्दा गम्भीर रुचि देखिन्छ र खाली समय स्पष्ट पठाउँदा तालिका छिटो मिल्छ।)",
+        "zh": "询问后续各轮流程，并共享你的可约时间窗口（询问后续流程能体现诚意，主动给出清晰的空闲时段也让招聘官一步把面试约好。）",
+        "ko": "향후 채용 단계 확인하고 면접 가능 시간대 공유하기 (남은 절차를 물어보면 진지한 관심이 전해지고, 가능한 시간대를 콕 짚어 주면 일정 조율이 빨라져요.)"
       },
       "meaning": {
-        "en": "Checking the hiring pipeline & sharing your availability window",
-        "ja": "次の面接でしたら、火曜と木曜の午後が空いております。",
-        "ne": "अर्को राउन्डको लागि म मङ्गलबार र बिहीबार दिउँसो खाली छु।",
+        "en": "I'm free Tuesday and Thursday afternoons for the next round.",
+        "ja": "次の面接は、火曜と木曜の午後が空いています。",
+        "ne": "अर्को राउन्डको लागि म मंगलबार र बिहीबार दिउँसो खाली छु।",
         "zh": "下一轮面试的话，我周二和周四下午都有空。",
-        "ko": "다음 면접은 화요일과 목요일 오후 시간대가 비어 있어요."
+        "ko": "다음 면접은 화요일이랑 목요일 오후에 시간 됩니다."
       },
       "scene": "job-interview",
       "seed": 111,
@@ -2263,30 +2263,30 @@
     },
     {
       "id": "l84-r-9",
-      "en": "Next is a technical round, then the final round, verbal offer, and background check.",
-      "spokenText": "Next is a technical round, then the final round, verbal offer, and background check.",
+      "en": "Next is a technical round with the team, then a final round with the hiring manager.",
+      "spokenText": "Next is a technical round with the team, then a final round with the hiring manager.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Salary & Next Steps",
-        "ja": "年収と今後の流れ",
+        "ja": "条件と次の選考",
         "ne": "तलब र अर्को चरण",
-        "zh": "谈薪与后续",
-        "ko": "연봉·다음 단계"
+        "zh": "薪资与后续流程",
+        "ko": "연봉과 다음 절차"
       },
       "contextCue": {
         "en": "When someone says \"What does the interview process look like from here, and what's your target timeline?\" (Asking about next steps shows serious interest, and sharing a clear availability window speeds up scheduling.)",
-        "ja": "「What does the interview process look like from here, and what's your target timeline?」と言われたときの返事（この先の流れやスケジュールを自分から尋ねると志望度の高さが伝わります。空き時間の候補を先にまとめて出しておくと、日程調整も滞りなく進みます。）",
-        "ne": "\"What does the interview process look like from here, and what's your target timeline?\" भन्दा फर्काउने जवाफ (आफैँ अगाडि बढेर बाँकी चरण सोध्दा तपाईं यो रोलप्रति साँच्चै गम्भीर देखिनुहुन्छ। साथै खाली हुने बार र समय प्रस्टै भनिदिनुभयो भने अर्को राउन्ड छिट्टै पक्का हुन्छ।)",
-        "zh": "当对方说“What does the interview process look like from here, and what's your target timeline?”时的回应（主动问清后续轮次和周期，能让招聘方看到你很看重这次机会；直接给出 2 到 3 个具体时段，比说一句“我随时都有空”更容易快速敲定下一轮。）",
-        "ko": "\"What does the interview process look like from here, and what's your target timeline?\"라고 말을 걸어왔을 때의 대답 (남은 절차를 먼저 물어보면 이 포지션에 진심이라는 인상을 줄 수 있어요. 일정도 막연히 '아무 때나 괜찮아요'라고 하기보다 가능한 요일과 시간대를 콕 집어 주면 다음 면접이 훨씬 빠르게 잡혀요.)"
+        "ja": "「What does the interview process look like from here, and what's your target timeline?」と言われたときの返事（選考フローやスケジュールを聞くことで本気度が伝わり、可能な時間帯を具体的に出しておくと次回の調整が一気に進みます。）",
+        "ne": "\"What does the interview process look like from here, and what's your target timeline?\" भन्दा फर्काउने जवाफ (आगामी प्रक्रिया सोध्दा गम्भीर रुचि देखिन्छ र खाली समय स्पष्ट पठाउँदा तालिका छिटो मिल्छ।)",
+        "zh": "当对方说“What does the interview process look like from here, and what's your target timeline?”时的回应（询问后续流程能体现诚意，主动给出清晰的空闲时段也让招聘官一步把面试约好。）",
+        "ko": "\"What does the interview process look like from here, and what's your target timeline?\"라고 말을 걸어왔을 때의 대답 (남은 절차를 물어보면 진지한 관심이 전해지고, 가능한 시간대를 콕 짚어 주면 일정 조율이 빨라져요.)"
       },
       "meaning": {
-        "en": "Checking the hiring pipeline & sharing your availability window",
-        "ja": "次は技術面接で、そのあと最終面接、口頭オファー、経歴確認という流れになります。",
-        "ne": "यसपछि टेक्निकल राउन्ड, अनि फाइनल राउन्ड, मौखिक अफर र ब्याकग्राउन्ड जाँच हुन्छ।",
-        "zh": "接下来是一轮专业技能面，然后是终面、口头录用通知和背调。",
-        "ko": "다음은 실무 면접이고, 그 뒤로 최종 면접, 구두 오퍼, 경력 조회 순서로 진행돼요."
+        "en": "Next is a technical round with the team, then a final round with the hiring manager.",
+        "ja": "次はチームとの技術面接で、そのあと採用責任者との最終面接になります。",
+        "ne": "अब टिमसँग टेक्निकल राउन्ड हुन्छ, अनि त्यसपछि हायरिङ म्यानेजरसँग फाइनल राउन्ड।",
+        "zh": "接下来是跟团队的技术面，然后是跟招聘经理的终面。",
+        "ko": "다음은 팀과 보는 기술 면접이고, 그다음엔 채용 매니저님과 최종 면접입니다."
       },
       "scene": "job-interview",
       "seed": 112,
@@ -2391,30 +2391,30 @@
     },
     {
       "id": "l84-st-6",
-      "en": "That lines up really well on my end - excited for the next steps!",
-      "spokenText": "That lines up really well on my end, excited for the next steps!",
+      "en": "Two weeks' notice works on my end, and I'm really excited for the next steps!",
+      "spokenText": "Two weeks' notice works on my end, and I'm really excited for the next steps!",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Salary & Next Steps",
-        "ja": "年収と今後の流れ",
+        "ja": "条件と次の選考",
         "ne": "तलब र अर्को चरण",
-        "zh": "谈薪与后续",
-        "ko": "연봉·다음 단계"
+        "zh": "薪资与后续流程",
+        "ko": "연봉과 다음 절차"
       },
       "contextCue": {
         "en": "When someone says \"If everything moves smoothly, how soon could you start?\" (Tying your start date to two weeks after a finalized offer protects your current role, and a brief thank-you email keeps momentum high.)",
-        "ja": "「If everything moves smoothly, how soon could you start?」と言われたときの返事（入社時期は特定の日付ではなく「内定確定から2週間後」のように条件付きで伝えると、現職への退職交渉も安全に進められます。電話後に短いお礼メールを送れば好印象を保てます。）",
-        "ne": "\"If everything moves smoothly, how soon could you start?\" भन्दा फर्काउने जवाफ (अहिलेको जागिर सुरक्षित राख्न सुरु गर्ने मिति सधैँ 'लिखित अफर पक्का भएपछिको दुई हप्ता' सँग जोडेर भन्नुस्। कलपछि छोटो धन्यवाद इमेल पठाउँदा रिक्रुटरको नजरमा तपाईंको राम्रो छाप रहिरहन्छ।)",
-        "zh": "当对方说“If everything moves smoothly, how soon could you start?”时的回应（海外职场常规离职交接期是 2 周，把入职时间定在正式敲定 offer 的 2 周后，能避免流程生变时丢了现有工作；挂电话后再发封简短的感谢信，也能延续好印象。）",
-        "ko": "\"If everything moves smoothly, how soon could you start?\"라고 말을 걸어왔을 때의 대답 (입사 가능일을 '지금부터 2주 뒤'가 아니라 오퍼가 최종 확정된 뒤 2주로 말해야 현재 직장을 안전하게 지킬 수 있어요. 통화 후 짧은 감사 메일까지 챙기면 좋은 인상이 다음 단계까지 쭉 이어져요.)"
+        "ja": "「If everything moves smoothly, how soon could you start?」と言われたときの返事（「内定確定から2週間後」と伝えておくことで現職への配慮も示せ、面接後の短いお礼メールで丁寧さと熱意が伝わります。）",
+        "ne": "\"If everything moves smoothly, how soon could you start?\" भन्दा फर्काउने जवाफ (अफर पक्का भएपछि दुई हप्ताको समय माग्दा व्यावसायिक मर्यादा झल्किन्छ र धन्यवाद इमेलले सकारात्मक छाप छोड्छ।)",
+        "zh": "当对方说“If everything moves smoothly, how soon could you start?”时的回应（约定在正式签约两周后入职既稳妥又有职业操守，面后发一封简短感谢信也能延续好感。）",
+        "ko": "\"If everything moves smoothly, how soon could you start?\"라고 말을 걸어왔을 때의 대답 (최종 확정 후 2주 뒤 출근이라고 말씀드리면 현 직장에 대한 배려도 보여 주고, 감사 메일로 좋은 인상을 굳힐 수 있어요.)"
       },
       "meaning": {
-        "en": "Sharing start-date notice & wrapping up warmly",
-        "ja": "こちらとしても希望にぴったり合っていますので、次のステップがとても楽しみです！",
-        "ne": "मेरो तर्फबाट सबै कुरा मज्जाले मिल्यो, अर्को चरणको लागि एकदमै उत्साहित छु!",
-        "zh": "这跟我这边的节奏正好对得上，很期待后续流程！",
-        "ko": "제 상황과도 정말 잘 맞네요. 다음 단계가 기대돼요!"
+        "en": "Two weeks' notice works on my end, and I'm really excited for the next steps!",
+        "ja": "引継ぎ期間は2週間で大丈夫です。次のステップ、すごく楽しみです！",
+        "ne": "मेरो तर्फबाट दुई हप्ताको नोटिस ठिकै छ, अनि अर्को चरणको लागि म निकै उत्साहित छु!",
+        "zh": "我这边提前两周离职没问题，很期待接下来的流程！",
+        "ko": "저는 2주 전 통보로 문제없고, 다음 단계가 정말 기대되네요!"
       },
       "scene": "job-interview",
       "seed": 116,
@@ -2422,30 +2422,30 @@
     },
     {
       "id": "l84-r-13",
-      "en": "I'll send a quick thank-you email with my portfolio link right after we hang up.",
-      "spokenText": "I'll send a quick thank you email with my portfolio link right after we hang up.",
+      "en": "I'll follow up by email with my portfolio link right after we hang up.",
+      "spokenText": "I'll follow up by email with my portfolio link right after we hang up.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Salary & Next Steps",
-        "ja": "年収と今後の流れ",
+        "ja": "条件と次の選考",
         "ne": "तलब र अर्को चरण",
-        "zh": "谈薪与后续",
-        "ko": "연봉·다음 단계"
+        "zh": "薪资与后续流程",
+        "ko": "연봉과 다음 절차"
       },
       "contextCue": {
         "en": "When someone says \"If everything moves smoothly, how soon could you start?\" (Tying your start date to two weeks after a finalized offer protects your current role, and a brief thank-you email keeps momentum high.)",
-        "ja": "「If everything moves smoothly, how soon could you start?」と言われたときの返事（入社時期は特定の日付ではなく「内定確定から2週間後」のように条件付きで伝えると、現職への退職交渉も安全に進められます。電話後に短いお礼メールを送れば好印象を保てます。）",
-        "ne": "\"If everything moves smoothly, how soon could you start?\" भन्दा फर्काउने जवाफ (अहिलेको जागिर सुरक्षित राख्न सुरु गर्ने मिति सधैँ 'लिखित अफर पक्का भएपछिको दुई हप्ता' सँग जोडेर भन्नुस्। कलपछि छोटो धन्यवाद इमेल पठाउँदा रिक्रुटरको नजरमा तपाईंको राम्रो छाप रहिरहन्छ।)",
-        "zh": "当对方说“If everything moves smoothly, how soon could you start?”时的回应（海外职场常规离职交接期是 2 周，把入职时间定在正式敲定 offer 的 2 周后，能避免流程生变时丢了现有工作；挂电话后再发封简短的感谢信，也能延续好印象。）",
-        "ko": "\"If everything moves smoothly, how soon could you start?\"라고 말을 걸어왔을 때의 대답 (입사 가능일을 '지금부터 2주 뒤'가 아니라 오퍼가 최종 확정된 뒤 2주로 말해야 현재 직장을 안전하게 지킬 수 있어요. 통화 후 짧은 감사 메일까지 챙기면 좋은 인상이 다음 단계까지 쭉 이어져요.)"
+        "ja": "「If everything moves smoothly, how soon could you start?」と言われたときの返事（「内定確定から2週間後」と伝えておくことで現職への配慮も示せ、面接後の短いお礼メールで丁寧さと熱意が伝わります。）",
+        "ne": "\"If everything moves smoothly, how soon could you start?\" भन्दा फर्काउने जवाफ (अफर पक्का भएपछि दुई हप्ताको समय माग्दा व्यावसायिक मर्यादा झल्किन्छ र धन्यवाद इमेलले सकारात्मक छाप छोड्छ।)",
+        "zh": "当对方说“If everything moves smoothly, how soon could you start?”时的回应（约定在正式签约两周后入职既稳妥又有职业操守，面后发一封简短感谢信也能延续好感。）",
+        "ko": "\"If everything moves smoothly, how soon could you start?\"라고 말을 걸어왔을 때의 대답 (최종 확정 후 2주 뒤 출근이라고 말씀드리면 현 직장에 대한 배려도 보여 주고, 감사 메일로 좋은 인상을 굳힐 수 있어요.)"
       },
       "meaning": {
-        "en": "Sharing start-date notice & wrapping up warmly",
-        "ja": "このお電話のあと、ポートフォリオのリンクを添えて簡単なお礼メールをお送りします。",
-        "ne": "कल राख्नेबित्तिकै म हजुरलाई आफ्नो पोर्टफोलियो लिङ्कसहित छोटो धन्यवाद इमेल पठाइहाल्छु।",
-        "zh": "挂了电话我就给您发一封简短的感谢邮件，附上我的作品集链接。",
-        "ko": "통화 마치자마자 포트폴리오 링크를 담은 짧은 감사 메일을 보내 드릴게요."
+        "en": "I'll follow up by email with my portfolio link right after we hang up.",
+        "ja": "この電話を切ったら、すぐポートフォリオのリンクをメールでお送りしますね。",
+        "ne": "फोन राख्नेबित्तिकै म मेरो पोर्टफोलियोको लिङ्क इमेल गरिहाल्छु है।",
+        "zh": "挂了电话我就把作品集链接发到您邮箱。",
+        "ko": "전화 끊자마자 포트폴리오 링크 이메일로 바로 보내드릴게요."
       },
       "scene": "job-interview",
       "seed": 117,

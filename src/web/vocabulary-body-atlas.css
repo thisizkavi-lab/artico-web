@@ -1,0 +1,239 @@
+.vba-atlas,.vba-actions {
+  --vba-canvas: color-mix(in srgb,var(--surface) 69%,var(--paper));
+  --vba-stroke: color-mix(in srgb,var(--line) 90%,var(--ink));
+  --vba-grid: color-mix(in srgb,var(--ink) 13%,transparent);
+  --vba-point: var(--brand);
+  --vba-ground: color-mix(in srgb,var(--ink) 13%,transparent);
+  margin-block: 18px 26px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: var(--surface);
+  color: var(--ink);
+  overflow: clip;
+  min-width: 0;
+}
+.vba-atlas :is(button,select),.vba-actions :is(button,select) { font: inherit; color: inherit; }
+.vba-atlas button svg,.vba-actions button svg { flex: none; }
+.vba-atlas button:focus-visible,.vba-actions :is(button,select):focus-visible,.vba-map:focus-visible {
+  outline: 2px solid var(--brand) !important;
+  outline-offset: -3px !important;
+}
+.vba-heading,.vba-actions-heading { padding: 17px 20px 12px; }
+.vba-heading h3,.vba-actions-heading h4 { font-size: clamp(18px,2.55vw,27px); font-weight: 690; letter-spacing: -.035em; }
+.vba-heading p,.vba-actions-heading p { margin-block-start: 4px; color: var(--muted); font-size: 13px; line-height: 1.48; }
+.vba-areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 0 20px 11px;
+  border-bottom: 1px solid var(--line);
+}
+.vba-areas button,.vba-actions-tabs button {
+  min-height: 36px;
+  padding: 4px 11px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 620;
+}
+.vba-areas button[aria-pressed=true],.vba-actions-tabs button[aria-pressed=true] {
+  color: var(--ink);
+  background: var(--surface-strong);
+  border-color: var(--line);
+}
+.vba-layout {
+  display: grid;
+  grid-template-columns: minmax(0,1.36fr) minmax(15.5rem,1fr);
+  align-items: start;
+  min-width: 0;
+}
+.vba-stage { border-inline-end: 1px solid var(--line); background: var(--vba-canvas); min-width: 0; }
+.vba-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.vba-adjust {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.vba-tools button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--surface);
+}
+.vba-tools button:disabled { opacity: .53; }
+.vba-tools button:hover:not(:disabled),.vba-tools button[aria-pressed=true] { background: var(--surface-strong); }
+.vba-tools .vba-touch {
+  width: auto;
+  min-width: 44px;
+  max-width: 100%;
+  padding-inline: 7px;
+  font-size: 11px;
+  font-weight: 610;
+  overflow-wrap: anywhere;
+}
+.vba-touch svg { width: 16px; height: 16px; }
+.vba-multiple {
+  color: var(--muted);
+  text-align: center;
+  min-width: 32px;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.vba-diagram { display: grid; place-items: center; }
+.vba-map {
+  display: block;
+  width: min(100%,505px,max(292px,calc((100dvh - 450px) * .8158)));
+  height: auto;
+  aspect-ratio: 620/760;
+  overflow: hidden;
+  cursor: grab;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: pan-y;
+  --atlas-x:0px;
+  --atlas-y:0px;
+  --atlas-k:1;
+}
+.vba-map[data-touch-pan=yes] { touch-action: none; }
+.vba-map[data-dragging=yes] { cursor: grabbing; }
+.vba-canvas { transform-origin: 0 0; transform: translate(var(--atlas-x),var(--atlas-y)) scale(var(--atlas-k)); }
+.vba-grid-dot { fill: var(--vba-grid); }
+.vba-ground { fill: var(--vba-ground); }
+.vba-hot {
+  transform-origin: 0 0;
+  transform: translate(calc(var(--atlas-x) + var(--atlas-k) * var(--vba-marker-x)),
+    calc(var(--atlas-y) + var(--atlas-k) * var(--vba-marker-y)));
+  outline: 0;
+  cursor: pointer;
+}
+.vba-hit { fill: transparent; }
+.vba-pin { fill: var(--surface); stroke: var(--vba-point); stroke-width: 2.5; }
+.vba-hot :is(.vba-pin,.vba-hit) { vector-effect: non-scaling-stroke; }
+.vba-hot:is([aria-pressed=true],:hover,:focus-visible) .vba-pin {
+  fill: var(--vba-point); stroke: var(--surface); stroke-width: 2;
+}
+.vba-hot:focus-visible .vba-hit { fill: none; stroke: var(--vba-point); stroke-width: 2; stroke-dasharray: 2 4; }
+.vba-marker-text {
+  fill: var(--ink);
+  stroke: var(--vba-canvas);
+  stroke-width: 2.7px;
+  paint-order: stroke;
+  font: 630 24px/1.15 ui-sans-serif,system-ui,sans-serif;
+}
+.vba-map[data-zoom-band=close] .vba-hot:not([data-close-tag]) .vba-marker-text { display: none; }
+.vba-hot[data-close-tag] .vba-marker-text { font-size: 25px; }
+.vba-leader { opacity: .68; transition: none; pointer-events: none; }
+.vba-leader path {
+  fill: none; stroke: var(--muted); stroke-width: 1.05;
+  vector-effect: non-scaling-stroke;
+}
+.vba-leader circle { fill: var(--vba-point); stroke: var(--surface); stroke-width: 1; }
+.vba-leader.is-picked { opacity: 1; }
+.vba-leader.is-picked path { stroke: var(--vba-point); stroke-width: 1.85; }
+.vba-help { padding: 8px 11px 10px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; line-height: 1.45; }
+.vba-guide { padding: 13px; display: grid; gap: 12px; min-width: 0; }
+.vba-detail {
+  border: 1px solid var(--vba-stroke); border-radius: 10px;
+  background: var(--vba-canvas); padding: 11px; min-width: 0;
+}
+.vba-word-header { display: flex; align-items: center; justify-content: space-between; gap: 7px; }
+.vba-word-copy { min-width: 0; }
+.vba-word-copy h4 { margin: 0; overflow-wrap: anywhere; font-weight: 690; font-size: 23px; line-height: 1.14; letter-spacing: -.025em; }
+.vba-word-copy > span { display: block; margin-block-start: 3px; color: var(--muted); font-size: 13px; }
+.vba-detail p { margin-block-start: 7px; color: var(--muted); font-size: 12px; line-height: 1.48; }
+.vba-audio { position: static !important; align-self: center; flex: none; }
+.vba-closer {
+  display: inline-flex;
+  align-items: center;
+  text-align: start;
+  gap: 3px;
+  min-height: 34px;
+  margin-block-start: 5px;
+  padding: 4px 5px 4px 0;
+  border: 0;
+  background: none;
+  font-size: 11px !important;
+  font-weight: 640 !important;
+  cursor: pointer;
+}
+.vba-closer svg,.vba-closeups svg { width: 13px; height: 13px; }
+.vba-key h4,.vba-extra h4 {
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 650;
+  color: var(--muted);
+  margin: 0 0 6px;
+}
+.vba-index-terms { display: flex; flex-wrap: wrap; gap: 4px; }
+.vba-index-terms button,.vba-closeups button {
+  min-height: 33px;
+  padding: 4px 7px;
+  text-align: start;
+  font-size: 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.vba-index-terms button[aria-pressed=true],.vba-closeups button[aria-pressed=true],
+.vba-index-terms button:hover,.vba-closeups button:hover {
+  background: var(--surface-strong);
+  border-color: var(--vba-stroke);
+}
+.vba-closeups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+.vba-closeups button { display: inline-flex; align-items: center; gap: 4px; }
+.vba-extra ul { list-style: none; margin: 0; padding: 0; }
+.vba-extra li { display: flex; align-items: center; justify-content: space-between; gap: 6px; min-height: 40px; border-top: 1px solid var(--line); font-size: 12px; }
+.vba-extra li > span { display: grid; }
+
+.vba-actions-tabs { display: flex; flex-wrap: wrap; gap: 4px; padding: 0 20px 11px; border-bottom: 1px solid var(--line); }
+.vba-action-layout { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(13rem,1fr); min-width: 0; }
+.vba-motion-wrap { display: flex; flex-direction: column; align-items: stretch; min-width: 0; border-inline-end: 1px solid var(--line); background: var(--vba-canvas); }
+.vba-motion-stage { display: grid; place-items: center; min-height: 190px; overflow: hidden; }
+.vba-motion-stage > * { max-width: 100%; }
+.vba-motion-stage .vlt-visual { width: 100%; height: auto; min-height: 190px; place-items: center; background: var(--vba-canvas); }
+.vba-motion-wrap .vba-detail { border: 0; border-top: 1px solid var(--line); }
+.vba-action-list { display: flex; flex-wrap: wrap; align-content: start; gap: 5px; list-style: none; margin: 0; padding: 12px; }
+.vba-action-list li { max-width: 100%; }
+.vba-action-list button { font-size: 12px; min-height: 35px; padding: 5px 8px; border-radius: 7px; border: 1px solid var(--line); text-align: start; background: var(--surface); }
+.vba-action-list button[aria-pressed=true] { background: var(--surface-strong); border-color: var(--vba-stroke); }
+.vba-motion-empty { color: var(--muted); font-size: 12px; padding: 18px; text-align: center; }
+
+@media(max-width:720px) {
+  .vba-layout,.vba-action-layout { grid-template-columns: minmax(0,1fr); }
+  .vba-stage,.vba-motion-wrap { border-inline-end: 0; border-bottom: 1px solid var(--line); }
+  .vba-heading,.vba-actions-heading { padding: 12px 12px 9px; }
+  .vba-areas,.vba-actions-tabs { padding: 0 10px 8px; }
+  .vba-areas button,.vba-actions-tabs button { min-height: 34px; padding-inline: 8px; font-size: 11px; }
+  .vba-guide { gap: 10px; padding: 10px; }
+  .vba-map { width: min(100%,400px); }
+  .vba-tools { padding: 6px 7px; gap: 4px; }
+  .vba-tools button { min-height: 41px; min-width: 38px; }
+  .vba-tools .vba-touch { min-width: 38px; }
+  .vba-closeups button,.vba-index-terms button,.vba-action-list button { min-height: 44px; }
+  .vba-help { font-size: 10px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .vba-atlas *,.vba-actions * { transition-duration: 0s !important; }
+}

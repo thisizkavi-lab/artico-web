@@ -489,21 +489,21 @@
               "replies": [
                 {
                   "id": "l53-r-1",
-                  "en": "Do you guys take Apple Pay, or is there a card minimum?",
-                  "spokenText": "Do you guys take Apple Pay, or is there a card minimum?",
+                  "en": "Do you guys take Apple Pay? And is there a card minimum?",
+                  "spokenText": "Do you guys take Apple Pay? And is there a card minimum?",
                   "tag": {
                     "en": "Tap / Minimum",
-                    "ja": "タッチ・最低利用額",
-                    "ne": "ट्याप / न्यूनतम सीमा",
-                    "zh": "轻触支付 / 门槛",
-                    "ko": "태그 / 최소 금액"
+                    "ja": "タッチ・最低額",
+                    "ne": "ट्याप र न्यूनतम",
+                    "zh": "感应与门槛",
+                    "ko": "탭 · 최소 금액"
                   },
                   "meaning": {
-                    "en": "Checking payment options, chip, or card minimums",
-                    "ja": "Apple Payは使えますか？あと、カードの最低利用額はありますか？",
-                    "ne": "हजुरहरूकोमा Apple Pay चल्छ कि कार्डको न्यूनतम सीमा छ?",
-                    "zh": "你们支持 Apple Pay 吗，还是有刷卡最低消费？",
-                    "ko": "애플페이 되나요, 아니면 카드 최소 결제 금액이 있나요?"
+                    "en": "Do you guys take Apple Pay? And is there a card minimum?",
+                    "ja": "Apple Payは使えますか？あと、カード払いに最低金額ってありますか？",
+                    "ne": "तपाईंहरूकहाँ एप्पल पे चल्छ? अनि कार्ड चलाउन न्यूनतम रकम केही छ कि?",
+                    "zh": "你们支持Apple Pay吗？刷卡有最低消费限制吗？",
+                    "ko": "여기 애플페이 되나요? 그리고 카드 결제 최소 금액이 따로 있나요?"
                   }
                 },
                 {
@@ -527,21 +527,21 @@
                 },
                 {
                   "id": "l53-r-3",
-                  "en": "Venmo works! Do you have a QR code I can scan?",
-                  "spokenText": "Venmo works! Do you have a QR code I can scan?",
+                  "en": "Can I pay with Venmo? Do you have a QR code I can scan?",
+                  "spokenText": "Can I pay with Venmo? Do you have a QR code I can scan?",
                   "tag": {
                     "en": "Market booth",
-                    "ja": "マーケットのブース",
-                    "ne": "बजारको स्टल",
+                    "ja": "屋台・ブース",
+                    "ne": "स्टलमा",
                     "zh": "市集摊位",
                     "ko": "마켓 부스"
                   },
                   "meaning": {
-                    "en": "Checking payment options, chip, or card minimums",
-                    "ja": "Venmoでも大丈夫です！スキャンできるQRコードはありますか？",
-                    "ne": "Venmo पनि चल्छ मलाई! स्क्यान गर्ने QR कोड छ हजुरसँग?",
-                    "zh": "用 Venmo 可以！你们有收款码能扫吗？",
-                    "ko": "벤모도 좋아요! 스캔할 QR 코드가 있나요?"
+                    "en": "Can I pay with Venmo? Do you have a QR code I can scan?",
+                    "ja": "Venmoで払ってもいいですか？スキャンできるQRコードはありますか？",
+                    "ne": "भेन्मोबाट तिर्न मिल्छ? स्क्यान गर्ने क्यूआर कोड छ कि?",
+                    "zh": "我可以用Venmo付款吗？有二维码可以扫吗？",
+                    "ko": "벤모로 결제해도 되나요? 스캔할 QR 코드 있으세요?"
                   }
                 }
               ],
@@ -678,14 +678,14 @@
               "replies": [
                 {
                   "id": "l53-r-6",
-                  "en": "Makes sense, tapping right now!",
-                  "spokenText": "Makes sense, tapping right now!",
+                  "en": "Got it, thanks! I'll tap right there.",
+                  "spokenText": "Got it, thanks! I'll tap right there.",
                   "meaning": {
-                    "en": "Tapping right away & asking for a receipt",
-                    "ja": "あ、わかりました！今タッチしますね！",
-                    "ne": "ए बुझेँ, ल ट्याप गरेँ है!",
-                    "zh": "好，懂了，我这就碰一下！",
-                    "ko": "아, 알겠어요. 지금 바로 태그할게요!"
+                    "en": "Got it, thanks! I'll tap right there.",
+                    "ja": "わかりました、ありがとうございます！そこにタッチしますね。",
+                    "ne": "ल बुझेँ, धन्यवाद! म त्यहीँ ट्याप गर्छु।",
+                    "zh": "好的，谢谢！我直接刷这儿。",
+                    "ko": "알겠어요, 감사합니다! 저기다 바로 대면 되죠."
                   }
                 },
                 {
@@ -778,60 +778,59 @@
             {
               "id": "l53-c1-t2",
               "who": "Jisoo",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Gotcha! Do you guys take Apple Pay, or is there a card minimum?",
-              "spokenText": "Gotcha! Do you guys take Apple Pay, or is there a card minimum?",
+              "en": "Sounds good. Do you take Apple Pay, and is there a card minimum?",
+              "spokenText": "Sounds good. Do you take Apple Pay, and is there a card minimum?",
               "highlights": [
-                "Do you guys take Apple Pay",
-                "is there a card minimum?"
+                "Do you take Apple Pay",
+                "card minimum"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Gotcha! Do you guys take Apple Pay, or is there a card minimum?",
-                "ja": "わかりました！Apple Payは使えますか？あと、カードの最低利用額はありますか？",
-                "ne": "ए ल! हजुरहरूकोमा Apple Pay चल्छ कि कार्डको न्यूनतम सीमा छ?",
-                "zh": "好的！你们这边支持 Apple Pay 吗，还是有刷卡最低消费？",
-                "ko": "아, 알겠어요! 애플페이 되나요, 아니면 카드 최소 금액이 있나요?"
+                "en": "Sounds good. Do you take Apple Pay, and is there a card minimum?",
+                "ja": "いいですね。Apple Payは使えますか？あと、カードの最低利用額ってありますか？",
+                "ne": "ठिक छ। एप्पल पे चल्छ नि है, अनि कार्डको न्यूनतम रकम केही छ?",
+                "zh": "好的。你们支持Apple Pay吗？刷卡有最低金额要求吗？",
+                "ko": "좋아요. 애플페이 되나요? 그리고 카드 최소 결제 금액이 있나요?"
               }
             },
             {
               "id": "l53-c1-t3",
               "who": "Vendor",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "No minimum! Just use tap-to-pay right on top.",
-              "spokenText": "No minimum! Just use tap to pay right on top.",
+              "en": "Yep, Apple Pay works and no minimum. Just tap right on top.",
+              "spokenText": "Yep, Apple Pay works and no minimum. Just tap right on top.",
               "highlights": [
-                "tap-to-pay"
+                "tap right on top"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "No minimum! Just use tap-to-pay right on top.",
-                "ja": "最低利用額はないですよ！そのまま端末の上でタッチ決済してください。",
-                "ne": "त्यस्तो सीमा केही छैन! मेसिनको माथिपट्टि नै ट्याप गरिदिनुस् न।",
-                "zh": "没有最低消费！您直接在机器上面碰一下付款就行。",
-                "ko": "최소 금액 없어요! 바로 위쪽에 대고 태그해 주세요."
+                "en": "Yep, Apple Pay works and no minimum. Just tap right on top.",
+                "ja": "はい、Apple Pay使えますし最低額もないですよ。そのまま上にタッチしてください。",
+                "ne": "अँ, एप्पल पे चल्छ अनि न्यूनतम रकम पनि छैन। ठ्याक्कै माथि ट्याप गर्नुहोला।",
+                "zh": "可以，支持Apple Pay，也没有最低消费。直接往上面一贴就行。",
+                "ko": "네, 애플페이 되고 최소 금액도 없어요. 바로 위쪽에 태그하시면 돼요."
               }
             },
             {
               "id": "l53-c1-t4",
               "who": "Jisoo",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Makes sense, tapping right now! Could I get a receipt?",
-              "spokenText": "Makes sense, tapping right now! Could I get a receipt?",
+              "en": "Awesome, thanks. Could I get a receipt too?",
+              "spokenText": "Awesome, thanks. Could I get a receipt too?",
               "highlights": [
-                "Makes sense, tapping right now!",
                 "receipt"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Makes sense, tapping right now! Could I get a receipt?",
-                "ja": "あ、そうなんですね、今タッチしますね！レシートをもらえますか？",
-                "ne": "ए बुझेँ, ल ट्याप गरेँ है! एउटा रसिद पनि दिनुहुन्छ कि?",
-                "zh": "好，懂了，我这就碰一下！能给我一张小票吗？",
-                "ko": "아, 그렇군요! 지금 태그할게요. 영수증도 하나 받을 수 있나요?"
+                "en": "Awesome, thanks. Could I get a receipt too?",
+                "ja": "ありがとうございます。レシートももらえますか？",
+                "ne": "गजब, धन्यवाद। रसिद पनि पाउन मिल्ला?",
+                "zh": "太好了，谢谢。能再给我一张小票吗？",
+                "ko": "감사합니다. 영수증도 하나 주실 수 있나요?"
               }
             }
           ]
@@ -1023,14 +1022,14 @@
               "replies": [
                 {
                   "id": "l53-r-11",
-                  "en": "It's @sam-parker, and my last four digits are 4819.",
-                  "spokenText": "It's sam parker, and my last four digits are four eight one nine.",
+                  "en": "The last four digits are 4819.",
+                  "spokenText": "The last four digits are 4819.",
                   "meaning": {
-                    "en": "Verifying a friend's Venmo or Zelle account",
-                    "ja": "IDは @sam-parker で、下4桁は4819だよ。",
-                    "ne": "मेरो ह्यान्डल @sam-parker, अनि अन्तिम चार अङ्क चाहिँ 4819 हो।",
-                    "zh": "账号是 @sam-parker，我手机号后 4 位是 4819。",
-                    "ko": "아이디는 @sam-parker고, 뒷자리는 4819야."
+                    "en": "The last four digits are 4819.",
+                    "ja": "下4桁は4819です。",
+                    "ne": "अन्तिमका चार अंक ४८१९ हुन्।",
+                    "zh": "后四位是4819。",
+                    "ko": "뒷자리 네 자리는 4819예요."
                   }
                 },
                 {
@@ -1100,21 +1099,21 @@
                 },
                 {
                   "id": "l53-p-10",
-                  "en": "Hey! No rush at all, just bumped the Venmo from Saturday whenever you get a chance.",
-                  "spokenText": "Hey! No rush at all, just bumped the Venmo from Saturday whenever you get a chance.",
+                  "en": "Hey, no rush at all! Just a quick reminder on the Venmo from Saturday whenever you get a chance.",
+                  "spokenText": "Hey, no rush at all! Just a quick reminder on the Venmo from Saturday whenever you get a chance.",
                   "tag": {
                     "en": "Gentle nudge",
-                    "ja": "やんわり催促",
-                    "ne": "नरम पारामा सम्झाउँदा",
+                    "ja": "軽い催促",
+                    "ne": "हल्का सम्झाइ",
                     "zh": "温和提醒",
-                    "ko": "가벼운 리마인드"
+                    "ko": "부담 없는 알림"
                   },
                   "meaning": {
-                    "en": "Rounding with tax & tip, paying back, or nudging a friend",
-                    "ja": "あ、全然急がないんだけど、土曜日のVenmoもう一回通知飛ばしたから、時間あるときによろしくね！",
-                    "ne": "ए सुन न! हतार त पटक्कै छैन, शनिबारको Venmo फेरि सम्झाइदिएको छु, भ्याएको बेला हेर है।",
-                    "zh": "嘿，一点不急，我刚在 Venmo 上又提醒了一下周六那笔账，你有空再付就行。",
-                    "ko": "아, 전혀 급한 건 아닌데 토요일 벤모 요청 알림 다시 띄워 뒀으니까 시간 될 때 확인해 줘."
+                    "en": "Hey, no rush at all! Just a quick reminder on the Venmo from Saturday whenever you get a chance.",
+                    "ja": "お疲れさま、全然急ぎじゃないんだけど！土曜日の分のVenmo、時間あるときによろしくね。",
+                    "ne": "ए, हतार केही छैन है! फुर्सद हुँदा शनिबारको भेन्मोको कुरा हल्का याद दिलाइराखेको मात्र।",
+                    "zh": "嗨，一点都不急哈！就是稍微提醒一下周六那笔Venmo转账，你什么时候方便转我就行。",
+                    "ko": "야, 전혀 안 급해! 그냥 시간 될 때 토요일에 쓴 거 벤모로 보내주는 것만 살짝 리마인드하려고."
                   }
                 }
               ],
@@ -1209,21 +1208,21 @@
             {
               "id": "l53-c2-t1",
               "who": "Emma",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "I can put my card down if you guys want to Venmo me.",
-              "spokenText": "I can put my card down if you guys want to Venmo me.",
+              "en": "I can put my card down if you want to just Venmo me.",
+              "spokenText": "I can put my card down if you want to just Venmo me.",
               "highlights": [
                 "I can put my card down",
                 "Venmo"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "I can put my card down if you guys want to Venmo me.",
-                "ja": "Venmoで送ってくれるなら、まとめてカードで払っておくよ。",
-                "ne": "तिमीहरू मलाई Venmo गर्छौ भने अहिले मेरै कार्डबाट तिरिदिन्छु नि।",
-                "zh": "我先刷卡结账吧，你们用 Venmo 转我就行。",
-                "ko": "벤모로 보내 줄 거면 내가 카드로 한 번에 계산할게."
+                "en": "I can put my card down if you want to just Venmo me.",
+                "ja": "私がカードでまとめて払っておくから、あとでVenmoで送ってくれてもいいよ。",
+                "ne": "म मेरो कार्डले तिर्दिन्छु नि, तपाईं मलाई भेन्मो गरिदिनुभए हुन्छ।",
+                "zh": "要不我先刷卡付了，你直接用Venmo转给我就行。",
+                "ko": "원하시면 제가 제 카드로 먼저 계산하고 나중에 벤모로 보내주셔도 돼요."
               }
             },
             {
@@ -1248,41 +1247,50 @@
             {
               "id": "l53-c2-t3",
               "who": "Emma",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "It's @emma-reed, and my last four digits are 4819.",
-              "spokenText": "It's emma reed, and my last four digits are four eight one nine.",
+              "en": "It's @emma-reed, and if it asks, the last four digits are 4819.",
+              "spokenText": "It's @emma-reed, and if it asks, the last four digits are 4819.",
               "highlights": [
                 "last four digits"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "It's @emma-reed, and my last four digits are 4819.",
-                "ja": "IDは @emma-reed で、下4桁は4819だよ。",
-                "ne": "@emma-reed हो, अनि मेरो फोनको अन्तिम चार अङ्क चाहिँ 4819।",
-                "zh": "是 @emma-reed，我手机号后 4 位是 4819。",
-                "ko": "@emma-reed고, 휴대폰 뒷자리는 4819야."
+                "en": "It's @emma-reed, and if it asks, the last four digits are 4819.",
+                "ja": "@emma-reed だよ。もし確認が出たら、下4桁は4819ね。",
+                "ne": "@emma-reed हो, अनि सोध्यो भने अन्तिमको चार अंक ४८१९ हो है।",
+                "zh": "账号是 @emma-reed，如果提示验证的话，后四位是4819。",
+                "ko": "계정은 @emma-reed이고요, 혹시 물어보면 뒷자리 네 자리는 4819예요."
               }
             },
             {
               "id": "l53-c2-t4",
               "who": "Jisoo",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "With tax and tip, call it $28 even? Just sent!",
-              "spokenText": "With tax and tip, call it twenty-eight dollars even? Just sent!",
+              "en": "Got it. With tax and tip, call it $28 even?",
+              "spokenText": "Got it. With tax and tip, call it $28 even?",
               "highlights": [
                 "tax and tip",
                 "call it $28 even?"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "With tax and tip, call it $28 even? Just sent!",
-                "ja": "税とチップ込みで、28ドルちょうどでいいかな？今送ったよ！",
-                "ne": "ट्याक्स र टिप जोडेर सिधै $28 पारौँ है? ल पठाइदिएँ!",
-                "zh": "算上税和小费，凑个整 28 美元行吗？刚转过去了！",
-                "ko": "세금이랑 팁 합쳐서 딱 28달러로 하면 되지? 방금 보냈어!"
+                "en": "Got it. With tax and tip, call it $28 even?",
+                "ja": "了解。税金とチップ込みで、ちょうど28ドルってことにしようか？",
+                "ne": "ल बुझेँ। ट्याक्स र टिप सबै जोडेर ठ्याक्कै २८ डलर भनौँ त?",
+                "zh": "收到。加上税和小费，就算整28美元吧？",
+                "ko": "알겠어요. 세금이랑 팁 다 합쳐서 딱 28달러로 할까요?"
               }
+            },
+            {
+              "id": "l53-c2-t5",
+              "who": "Emma",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Yeah, $28 sounds right. Thanks!",
+              "spokenText": "Yeah, $28 sounds right. Thanks!",
+              "highlights": []
             }
           ]
         }
@@ -1800,8 +1808,8 @@
       "spokenText": "Your total is eighteen forty. Cash or card?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Do you guys take Apple Pay, or is there a card minimum?",
-        "spokenText": "Do you guys take Apple Pay, or is there a card minimum?"
+        "en": "Do you guys take Apple Pay? And is there a card minimum?",
+        "spokenText": "Do you guys take Apple Pay? And is there a card minimum?"
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1835,8 +1843,8 @@
       "spokenText": "Tap isn't working on this reader, so insert the chip.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Do you guys take Apple Pay, or is there a card minimum?",
-        "spokenText": "Do you guys take Apple Pay, or is there a card minimum?"
+        "en": "Do you guys take Apple Pay? And is there a card minimum?",
+        "spokenText": "Do you guys take Apple Pay? And is there a card minimum?"
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1866,30 +1874,30 @@
     },
     {
       "id": "l53-r-1",
-      "en": "Do you guys take Apple Pay, or is there a card minimum?",
-      "spokenText": "Do you guys take Apple Pay, or is there a card minimum?",
+      "en": "Do you guys take Apple Pay? And is there a card minimum?",
+      "spokenText": "Do you guys take Apple Pay? And is there a card minimum?",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Tap-to-Pay & Tax",
-        "ja": "タッチ決済と税金",
-        "ne": "ट्याप-टु-पे र ट्याक्स",
-        "zh": "轻触支付与消费税",
-        "ko": "태그 결제와 판매세"
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
       },
       "contextCue": {
         "en": "When someone says \"Your total is $18.40. Cash or card?\" (Corner shops often set a $5 or $10 card minimum, while pop-up booths usually display a printed Venmo QR code.)",
-        "ja": "「Your total is $18.40. Cash or card?」と言われたときの返事（小さな個人商店では5ドルや10ドルのカード最低利用額が設定されていることがよくあります。一方で、ポップアップやマーケットの出店ブースでは、印刷したVenmoのQRコードを見えるところに置いているのが一般的です。）",
-        "ne": "\"Your total is $18.40. Cash or card?\" भन्दा फर्काउने जवाफ (साना पसलमा कार्ड चलाउन प्रायः $5 वा $10 को न्यूनतम सीमा हुन्छ। सडक बजारका स्टलमा चाहिँ नेपालमा QR स्ट्यान्ड राखेजस्तै Venmo को प्रिन्ट गरेको QR कोड टेबलमै राखेको हुन्छ, स्क्यान गर्न मिल्छ कि भनेर सोधिहाल्नुस्।)",
-        "zh": "当对方说“Your total is $18.40. Cash or card?”时的回应（街角小店常设 5 美元或 10 美元的刷卡最低消费，而周末市集和快闪摊位大多会把 Venmo 二维码打印出来摆在桌上，跟国内扫码付款差不多。）",
-        "ko": "\"Your total is $18.40. Cash or card?\"라고 말을 걸어왔을 때의 대답 (소액도 카드로 결제하는 한국과 달리, 미국 동네 가게는 5달러나 10달러 카드 최소 금액을 두는 곳이 많아요. 주말 마켓이나 팝업 부스는 보통 테이블에 Venmo QR 코드를 세워 두고 바로 스캔하게 해요.)"
+        "ja": "「Your total is $18.40. Cash or card?」と言われたときの返事（小さなお店は5ドル・10ドル以上のカード最低額を設けていることが多く、市場の屋台ではVenmoのQRコード決済が定番です。）",
+        "ne": "\"Your total is $18.40. Cash or card?\" भन्दा फर्काउने जवाफ (साना पसलमा प्रायः ५ वा १० डलरको कार्ड न्यूनतम हुन्छ भने बजारका स्टलमा Venmo QR कोड राखिएको हुन्छ।)",
+        "zh": "当对方说“Your total is $18.40. Cash or card?”时的回应（街角小店常设5或10美元的刷卡门槛，而市集摊位大多直接摆出Venmo收款码。）",
+        "ko": "\"Your total is $18.40. Cash or card?\"라고 말을 걸어왔을 때의 대답 (동네 작은 가게는 5~10달러 카드 최소 금액이 있는 편이고, 마켓 부스에는 보통 Venmo QR 코드가 놓여 있어요.)"
       },
       "meaning": {
-        "en": "Checking payment options, chip, or card minimums",
-        "ja": "Apple Payは使えますか？あと、カードの最低利用額はありますか？",
-        "ne": "हजुरहरूकोमा Apple Pay चल्छ कि कार्डको न्यूनतम सीमा छ?",
-        "zh": "你们支持 Apple Pay 吗，还是有刷卡最低消费？",
-        "ko": "애플페이 되나요, 아니면 카드 최소 결제 금액이 있나요?"
+        "en": "Do you guys take Apple Pay? And is there a card minimum?",
+        "ja": "Apple Payは使えますか？あと、カード払いに最低金額ってありますか？",
+        "ne": "तपाईंहरूकहाँ एप्पल पे चल्छ? अनि कार्ड चलाउन न्यूनतम रकम केही छ कि?",
+        "zh": "你们支持Apple Pay吗？刷卡有最低消费限制吗？",
+        "ko": "여기 애플페이 되나요? 그리고 카드 결제 최소 금액이 따로 있나요?"
       },
       "scene": "bank-post-desk",
       "seed": 67,
@@ -1928,30 +1936,30 @@
     },
     {
       "id": "l53-r-3",
-      "en": "Venmo works! Do you have a QR code I can scan?",
-      "spokenText": "Venmo works! Do you have a QR code I can scan?",
+      "en": "Can I pay with Venmo? Do you have a QR code I can scan?",
+      "spokenText": "Can I pay with Venmo? Do you have a QR code I can scan?",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Tap-to-Pay & Tax",
-        "ja": "タッチ決済と税金",
-        "ne": "ट्याप-टु-पे र ट्याक्स",
-        "zh": "轻触支付与消费税",
-        "ko": "태그 결제와 판매세"
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
       },
       "contextCue": {
         "en": "When someone says \"Your total is $18.40. Cash or card?\" (Corner shops often set a $5 or $10 card minimum, while pop-up booths usually display a printed Venmo QR code.)",
-        "ja": "「Your total is $18.40. Cash or card?」と言われたときの返事（小さな個人商店では5ドルや10ドルのカード最低利用額が設定されていることがよくあります。一方で、ポップアップやマーケットの出店ブースでは、印刷したVenmoのQRコードを見えるところに置いているのが一般的です。）",
-        "ne": "\"Your total is $18.40. Cash or card?\" भन्दा फर्काउने जवाफ (साना पसलमा कार्ड चलाउन प्रायः $5 वा $10 को न्यूनतम सीमा हुन्छ। सडक बजारका स्टलमा चाहिँ नेपालमा QR स्ट्यान्ड राखेजस्तै Venmo को प्रिन्ट गरेको QR कोड टेबलमै राखेको हुन्छ, स्क्यान गर्न मिल्छ कि भनेर सोधिहाल्नुस्।)",
-        "zh": "当对方说“Your total is $18.40. Cash or card?”时的回应（街角小店常设 5 美元或 10 美元的刷卡最低消费，而周末市集和快闪摊位大多会把 Venmo 二维码打印出来摆在桌上，跟国内扫码付款差不多。）",
-        "ko": "\"Your total is $18.40. Cash or card?\"라고 말을 걸어왔을 때의 대답 (소액도 카드로 결제하는 한국과 달리, 미국 동네 가게는 5달러나 10달러 카드 최소 금액을 두는 곳이 많아요. 주말 마켓이나 팝업 부스는 보통 테이블에 Venmo QR 코드를 세워 두고 바로 스캔하게 해요.)"
+        "ja": "「Your total is $18.40. Cash or card?」と言われたときの返事（小さなお店は5ドル・10ドル以上のカード最低額を設けていることが多く、市場の屋台ではVenmoのQRコード決済が定番です。）",
+        "ne": "\"Your total is $18.40. Cash or card?\" भन्दा फर्काउने जवाफ (साना पसलमा प्रायः ५ वा १० डलरको कार्ड न्यूनतम हुन्छ भने बजारका स्टलमा Venmo QR कोड राखिएको हुन्छ।)",
+        "zh": "当对方说“Your total is $18.40. Cash or card?”时的回应（街角小店常设5或10美元的刷卡门槛，而市集摊位大多直接摆出Venmo收款码。）",
+        "ko": "\"Your total is $18.40. Cash or card?\"라고 말을 걸어왔을 때의 대답 (동네 작은 가게는 5~10달러 카드 최소 금액이 있는 편이고, 마켓 부스에는 보통 Venmo QR 코드가 놓여 있어요.)"
       },
       "meaning": {
-        "en": "Checking payment options, chip, or card minimums",
-        "ja": "Venmoでも大丈夫です！スキャンできるQRコードはありますか？",
-        "ne": "Venmo पनि चल्छ मलाई! स्क्यान गर्ने QR कोड छ हजुरसँग?",
-        "zh": "用 Venmo 可以！你们有收款码能扫吗？",
-        "ko": "벤모도 좋아요! 스캔할 QR 코드가 있나요?"
+        "en": "Can I pay with Venmo? Do you have a QR code I can scan?",
+        "ja": "Venmoで払ってもいいですか？スキャンできるQRコードはありますか？",
+        "ne": "भेन्मोबाट तिर्न मिल्छ? स्क्यान गर्ने क्यूआर कोड छ कि?",
+        "zh": "我可以用Venmo付款吗？有二维码可以扫吗？",
+        "ko": "벤모로 결제해도 되나요? 스캔할 QR 코드 있으세요?"
       },
       "scene": "bank-post-desk",
       "seed": 69,
@@ -2095,8 +2103,8 @@
       "spokenText": "Go ahead and use tap to pay right on top!",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Makes sense, tapping right now!",
-        "spokenText": "Makes sense, tapping right now!"
+        "en": "Got it, thanks! I'll tap right there.",
+        "spokenText": "Got it, thanks! I'll tap right there."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -2126,30 +2134,30 @@
     },
     {
       "id": "l53-r-6",
-      "en": "Makes sense, tapping right now!",
-      "spokenText": "Makes sense, tapping right now!",
+      "en": "Got it, thanks! I'll tap right there.",
+      "spokenText": "Got it, thanks! I'll tap right there.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Tap-to-Pay & Tax",
-        "ja": "タッチ決済と税金",
-        "ne": "ट्याप-टु-पे र ट्याक्स",
-        "zh": "轻触支付与消费税",
-        "ko": "태그 결제와 판매세"
+        "ja": "タッチ決済と売上税",
+        "ne": "ट्याप-टु-पे र कर",
+        "zh": "感应支付与消费税",
+        "ko": "탭 결제와 소비세"
       },
       "contextCue": {
         "en": "When someone says \"Go ahead and use tap-to-pay right on top!\" (Tapping right away & asking for a receipt)",
-        "ja": "「Go ahead and use tap-to-pay right on top!」と言われたときの返事（すぐタッチ決済してレシートをもらう）",
-        "ne": "\"Go ahead and use tap-to-pay right on top!\" भन्दा फर्काउने जवाफ (तुरुन्तै ट्याप गरेर रसिद माग्दा)",
-        "zh": "当对方说“Go ahead and use tap-to-pay right on top!”时的回应（直接轻触付款并要小票）",
-        "ko": "\"Go ahead and use tap-to-pay right on top!\"라고 말을 걸어왔을 때의 대답 (바로 태그 결제하고 영수증 요청)"
+        "ja": "「Go ahead and use tap-to-pay right on top!」と言われたときの返事（金額に納得してタッチ決済し、レシートをもらう）",
+        "ne": "\"Go ahead and use tap-to-pay right on top!\" भन्दा फर्काउने जवाफ (बिल बुझेर ट्याप गर्दा र रसिद माग्दा)",
+        "zh": "当对方说“Go ahead and use tap-to-pay right on top!”时的回应（确认金额后感应支付并索要小票）",
+        "ko": "\"Go ahead and use tap-to-pay right on top!\"라고 말을 걸어왔을 때의 대답 (금액 확인 후 바로 탭 결제하고 영수증 챙기기)"
       },
       "meaning": {
-        "en": "Tapping right away & asking for a receipt",
-        "ja": "あ、わかりました！今タッチしますね！",
-        "ne": "ए बुझेँ, ल ट्याप गरेँ है!",
-        "zh": "好，懂了，我这就碰一下！",
-        "ko": "아, 알겠어요. 지금 바로 태그할게요!"
+        "en": "Got it, thanks! I'll tap right there.",
+        "ja": "わかりました、ありがとうございます！そこにタッチしますね。",
+        "ne": "ल बुझेँ, धन्यवाद! म त्यहीँ ट्याप गर्छु।",
+        "zh": "好的，谢谢！我直接刷这儿。",
+        "ko": "알겠어요, 감사합니다! 저기다 바로 대면 되죠."
       },
       "scene": "bank-post-desk",
       "seed": 75,
@@ -2355,8 +2363,8 @@
       "spokenText": "What are the last four digits of your phone number?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "It's @sam-parker, and my last four digits are 4819.",
-        "spokenText": "It's sam parker, and my last four digits are four eight one nine."
+        "en": "The last four digits are 4819.",
+        "spokenText": "The last four digits are 4819."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2386,30 +2394,30 @@
     },
     {
       "id": "l53-r-11",
-      "en": "It's @sam-parker, and my last four digits are 4819.",
-      "spokenText": "It's sam parker, and my last four digits are four eight one nine.",
+      "en": "The last four digits are 4819.",
+      "spokenText": "The last four digits are 4819.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Splitting on Venmo",
-        "ja": "Venmoで割り勘",
+        "ja": "Venmoでの割り勘",
         "ne": "Venmo मा बिल बाँड्ने",
-        "zh": "用 Venmo 分账",
-        "ko": "Venmo 정산하기"
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
       },
       "contextCue": {
         "en": "When someone says \"What are the last four digits of your phone number?\" (Venmo asks for the recipient's last four phone digits to prevent sending money to the wrong person.)",
-        "ja": "「What are the last four digits of your phone number?」と言われたときの返事（Venmoでは初回の誤送金を防ぐため、相手の電話番号の下4桁を入力して本人確認をする仕組みがあります。日本の送金アプリにはない手順なので、あらかじめ知っておくと戸惑わずにすみます。）",
-        "ne": "\"What are the last four digits of your phone number?\" भन्दा फर्काउने जवाफ (पहिलोपटक कसैलाई Venmo मा पैसा पठाउँदा झुक्किएर उस्तै नाम भएको अर्को मान्छेलाई नजाओस् भनेर एपले फोनको अन्तिम चार अङ्क सोध्छ। त्यसैले साथीसँग यो नम्बर सोध्नु एकदम सामान्य सुरक्षा जाँच हो, धक नमान्नुस्।)",
-        "zh": "当对方说“What are the last four digits of your phone number?”时的回应（首次在 Venmo 给对方转账时，系统通常会让你填对方手机号的后 4 位来核验，防止重名转错人。）",
-        "ko": "\"What are the last four digits of your phone number?\"라고 말을 걸어왔을 때의 대답 (Venmo는 엉뚱한 사람에게 잘못 송금하는 일을 막으려고 처음 보내는 상대의 휴대폰 번호 끝 네 자리를 확인하게 되어 있어요. 한국 은행 앱의 예금주명 확인처럼 본인 확인 단계라고 생각하면 돼요.)"
+        "ja": "「What are the last four digits of your phone number?」と言われたときの返事（Venmoでは誤送金を防ぐため、相手の電話番号の下4桁を入力して本人確認をすることがよくあります。）",
+        "ne": "\"What are the last four digits of your phone number?\" भन्दा फर्काउने जवाफ (गलत मान्छेलाई पैसा नजाओस् भनेर Venmo ले प्रापकको फोनको अन्तिम चार अंक सोध्छ।)",
+        "zh": "当对方说“What are the last four digits of your phone number?”时的回应（为避免转错同名同姓的人，Venmo常会让输入对方手机号后四位来核实。）",
+        "ko": "\"What are the last four digits of your phone number?\"라고 말을 걸어왔을 때의 대답 (Venmo에서는 잘못 송금하는 걸 막기 위해 상대방 전화번호 뒷자리 네 개를 확인하곤 해요.)"
       },
       "meaning": {
-        "en": "Verifying a friend's Venmo or Zelle account",
-        "ja": "IDは @sam-parker で、下4桁は4819だよ。",
-        "ne": "मेरो ह्यान्डल @sam-parker, अनि अन्तिम चार अङ्क चाहिँ 4819 हो।",
-        "zh": "账号是 @sam-parker，我手机号后 4 位是 4819。",
-        "ko": "아이디는 @sam-parker고, 뒷자리는 4819야."
+        "en": "The last four digits are 4819.",
+        "ja": "下4桁は4819です。",
+        "ne": "अन्तिमका चार अंक ४८१९ हुन्।",
+        "zh": "后四位是4819。",
+        "ko": "뒷자리 네 자리는 4819예요."
       },
       "scene": "bank-post-desk",
       "seed": 83,
@@ -2483,8 +2491,8 @@
     },
     {
       "id": "l53-p-10",
-      "en": "Hey! No rush at all, just bumped the Venmo from Saturday whenever you get a chance.",
-      "spokenText": "Hey! No rush at all, just bumped the Venmo from Saturday whenever you get a chance.",
+      "en": "Hey, no rush at all! Just a quick reminder on the Venmo from Saturday whenever you get a chance.",
+      "spokenText": "Hey, no rush at all! Just a quick reminder on the Venmo from Saturday whenever you get a chance.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Just sent it over! Thanks for putting your card down.",
@@ -2493,24 +2501,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Splitting on Venmo",
-        "ja": "Venmoで割り勘",
+        "ja": "Venmoでの割り勘",
         "ne": "Venmo मा बिल बाँड्ने",
-        "zh": "用 Venmo 分账",
-        "ko": "Venmo 정산하기"
+        "zh": "用Venmo分账",
+        "ko": "Venmo 더치페이"
       },
       "contextCue": {
         "en": "Rounding with tax & tip, paying back, or nudging a friend - Don't forget to include tax and tip when you pay friends back - rounding up to an even dollar keeps friend math fast.",
-        "ja": "税とチップ込みの精算とやんわり催促（友人へ食事代を返すときは、メニューの金額だけでなく税とチップまで含めて計算するのがマナーです。端数はきりのいいドル額に切り上げると、お互いに計算の手間が省けて後味もすっきりします。）",
-        "ne": "ट्याक्स र टिप मिलाउँदा वा सम्झाउँदा (साथीलाई पैसा फर्काउँदा मेनुको दाम मात्र नपठाई ट्याक्स र टिप पनि जोड्न नबिर्सिनुस्। जस्तै $27.40 आयो भने $28 जति गोलो अङ्क बनाएर पठाउँदा हिसाब छिटो र सजिलै मिल्छ।)",
-        "zh": "算上税费凑整、还钱与礼貌提醒（给朋友转饭钱时千万别只按菜单原价算，把消费税和小费都加上，再向上凑个整数美元，省得几毛几分折腾半天。）",
-        "ko": "세금·팁 올림 정산과 가벼운 리마인드 (친구에게 밥값을 보낼 때는 세금과 팁까지 꼭 포함하고, 센트 단위로 나누기보다 \"call it $28 even?\"처럼 달러 단위로 살짝 올림하면 정산이 훨씬 빨라요. 토스처럼 1원 단위 정산에 익숙한 한국인에게는 이런 넉넉한 올림 감각이 은근히 중요해요.)"
+        "ja": "税・チップ込みでキリのいい額にする / 支払い報告・軽いリマインド（立て替えてもらった分を返すときは税金とチップも忘れずに。端数を切り上げてキリのいい金額にするとスマートです。）",
+        "ne": "कर-टिप्स जोडेर पठाउँदा र बिर्सेको साथीलाई हल्का सम्झाउँदा (साथीलाई पैसा फिर्ता पठाउँदा कर र टिप्स नबिर्सनुहोला - गोलो अंक (जस्तै \"$28 even\") मा पठाउँदा छिटो र सहज हुन्छ।)",
+        "zh": "算入税和小费凑整转账，或温和提醒忘了付的朋友（给朋友转还饭钱时别漏算税和小费，凑个整美元数既利落又大方。）",
+        "ko": "세금·팁 포함해 정산 완료 알리기 & 가볍게 리마인드하기 (정산할 때 세금과 팁을 꼭 포함하세요. 센트를 올려 딱 떨어지는 달러로 보내면 계산이 빨라져요.)"
       },
       "meaning": {
-        "en": "Rounding with tax & tip, paying back, or nudging a friend",
-        "ja": "あ、全然急がないんだけど、土曜日のVenmoもう一回通知飛ばしたから、時間あるときによろしくね！",
-        "ne": "ए सुन न! हतार त पटक्कै छैन, शनिबारको Venmo फेरि सम्झाइदिएको छु, भ्याएको बेला हेर है।",
-        "zh": "嘿，一点不急，我刚在 Venmo 上又提醒了一下周六那笔账，你有空再付就行。",
-        "ko": "아, 전혀 급한 건 아닌데 토요일 벤모 요청 알림 다시 띄워 뒀으니까 시간 될 때 확인해 줘."
+        "en": "Hey, no rush at all! Just a quick reminder on the Venmo from Saturday whenever you get a chance.",
+        "ja": "お疲れさま、全然急ぎじゃないんだけど！土曜日の分のVenmo、時間あるときによろしくね。",
+        "ne": "ए, हतार केही छैन है! फुर्सद हुँदा शनिबारको भेन्मोको कुरा हल्का याद दिलाइराखेको मात्र।",
+        "zh": "嗨，一点都不急哈！就是稍微提醒一下周六那笔Venmo转账，你什么时候方便转我就行。",
+        "ko": "야, 전혀 안 급해! 그냥 시간 될 때 토요일에 쓴 거 벤모로 보내주는 것만 살짝 리마인드하려고."
       },
       "scene": "bank-post-desk",
       "seed": 86,
@@ -2696,7 +2704,7 @@
         "Menu price is $21, so I am sending $21.00.",
         "Tax and tip belong to the cardholder.",
         "Do you guys take Apple Pay?",
-        "Don't forget to include tax and tip - call it $28 even?"
+        "With tax and tip, call it $28 even?"
       ],
       "correctIndex": 3,
       "explanation": {

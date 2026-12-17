@@ -1,4 +1,5 @@
 import React from 'react'
+import {Health68Context,health68Terms} from './Health68Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -2275,5 +2276,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of health68Terms) LESSON_VECTORS[term]=()=> <Health68Context term={term}/>
 
 export default LESSON_VECTORS

@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import { appearance17Motion } from './appearance17Motion'
+import Appearance17Context from './Appearance17Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -1862,8 +1865,8 @@ export const LESSON_VECTORS = {
     <VocabSvgCanvas bg="#f4f8fd">
       <PortraitBase
         cx={108}
-        skin="#cfa173"
-        skinShade="#b58657"
+        skin="#b8956c"
+        skinShade="#927053"
         shirt="#0f766e"
         shirtTrim="#ccfbf1"
         eyeColor="#3b2314"
@@ -1876,12 +1879,6 @@ export const LESSON_VECTORS = {
           />
         }
       />
-      {/* Small olive leaf & olive fruit visual cue beside the active middle-warm olive swatch */}
-      <g>
-        <path d="M 176 132 Q 190 120 206 126" stroke="#4d7c0f" strokeWidth="2.4" strokeLinecap="round" />
-        <ellipse cx="186" cy="121" rx="8" ry="4" transform="rotate(-28 186 121)" fill="#65a30d" stroke="#365314" strokeWidth="1.6" />
-        <ellipse cx="198" cy="131" rx="5.5" ry="7" fill="#84cc16" stroke="#365314" strokeWidth="1.8" />
-      </g>
       <SkinToneSpectrum activeIdx={2} />
       <DirectionArrow x1={214} y1={95} x2={150} y2={92} color="#285bcc" width={3} head={7} />
     </VocabSvgCanvas>
@@ -2605,5 +2602,11 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for(const [term,scene] of Object.entries(appearance17Motion))
+  LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
+
+for(const kind of ['pale skin','average height','medium height','slim','middle-aged','old'])
+  LESSON_VECTORS[kind]=()=> <Appearance17Context kind={kind}/>
 
 export default LESSON_VECTORS

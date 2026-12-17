@@ -6,7 +6,7 @@ import {
 } from './registry'
 import './vocab-vector.css'
 
-export default function VocabVectorArt({ lesson, term }) {
+export default function VocabVectorArt({ lesson, term, still = false }) {
   const stageRef = useRef(null)
   const reactId = useId()
   const uid = `vv-${lesson}-${reactId.replace(/[^a-zA-Z0-9]/g, '')}`
@@ -60,7 +60,7 @@ export default function VocabVectorArt({ lesson, term }) {
       className={`vv-stage${inView ? ' is-in-view' : ''}`}
       aria-hidden="true"
     >
-      {holder.fn ? holder.fn(uid, term) : null}
+      {holder.fn ? holder.fn(uid, term, still) : null}
     </span>
   )
 }

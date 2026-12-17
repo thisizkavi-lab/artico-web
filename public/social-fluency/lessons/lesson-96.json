@@ -214,8 +214,8 @@
                     "zh": "从上一页切到下一页，或把发言权交给下一位主讲人时的口头衔接",
                     "ko": "한 슬라이드나 발표자에서 다음으로 깔끔하게 넘어가는 연결 멘트예요."
                   },
-                  "example": "That's a smooth transition over to our summer timeline.",
-                  "exampleSpokenText": "That's a smooth transition over to our summer timeline.",
+                  "example": "That's a great transition into our summer timeline.",
+                  "exampleSpokenText": "That's a great transition into our summer timeline.",
                   "exampleUnderline": "transition"
                 },
                 {
@@ -529,21 +529,21 @@
                 },
                 {
                   "id": "l96-r-2",
-                  "en": "Yeah, go for it!",
-                  "spokenText": "Yeah, go for it!",
+                  "en": "Sounds good, thanks for walking us through this.",
+                  "spokenText": "Sounds good, thanks for walking us through this.",
                   "tag": {
                     "en": "Welcome it",
                     "ja": "快く受ける",
-                    "ne": "स्वागत गर्ने",
-                    "zh": "大方接话",
-                    "ko": "반갑게 수락"
+                    "ne": "स्वागत",
+                    "zh": "欢迎提问",
+                    "ko": "반갑게 받기"
                   },
                   "meaning": {
-                    "en": "Opening conversationally & welcoming mid-slide questions",
-                    "ja": "はい、もちろんです！どうぞ。",
-                    "ne": "हजुर, सोध्नुस् न!",
-                    "zh": "没问题，你问吧！",
-                    "ko": "네, 편하게 말씀해 주세요!"
+                    "en": "Sounds good, thanks for walking us through this.",
+                    "ja": "いいね、分かりやすく説明してくれてありがとう。",
+                    "ne": "ल ठिक छ, यो सबै बुझाइदिनुभएकोमा धन्यवाद।",
+                    "zh": "挺好的，谢谢你带我们过一遍。",
+                    "ko": "좋네요, 차근차근 설명해 줘서 고마워요."
                   }
                 }
               ],
@@ -582,14 +582,14 @@
               "prompts": [
                 {
                   "id": "l96-p-3",
-                  "en": "Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...",
-                  "spokenText": "Moving on to the next slide, if you follow my cursor on this chart, here's what stood out.",
+                  "en": "On this next slide, follow my cursor and you'll see signups doubled.",
+                  "spokenText": "On this next slide, follow my cursor and you'll see signups doubled.",
                   "meaning": {
-                    "en": "Pointing at charts, adjusting pacing & spotlighting takeaways",
-                    "ja": "次のスライドに移ります。このグラフのカーソルを見ていただくと、特に目立ったのがこちらです…",
-                    "ne": "अब अर्को स्लाइडमा जाऔँ। यो चार्टमा मेरो कर्सर जता जान्छ त्यता हेर्नुस् त, यहाँ खास के देखियो भने...",
-                    "zh": "我们看下一页，大家跟着我的光标看这张图，最值得关注的是这里……",
-                    "ko": "다음 슬라이드로 넘어갈게요. 이 차트에서 제 커서를 따라 보시면 눈에 띄는 부분이 있는데요..."
+                    "en": "On this next slide, follow my cursor and you'll see signups doubled.",
+                    "ja": "次のスライドだけど、カーソルを追ってもらうと登録数が倍になってるのが分かるよ。",
+                    "ne": "यो अर्को स्लाइडमा मेरो कर्सर जता जान्छ हेर्नुस् त, साइन-अप दोब्बर भएको देख्नुहुनेछ।",
+                    "zh": "看下一页幻灯片，跟着我的鼠标看，你会发现注册量翻了一倍。",
+                    "ko": "다음 슬라이드에서 제 커서 따라오시면 가입자가 두 배로 늘어난 게 보일 거예요."
                   }
                 },
                 {
@@ -608,26 +608,26 @@
               "replies": [
                 {
                   "id": "l96-r-3",
-                  "en": "Wow, love seeing that on the chart!",
-                  "spokenText": "Wow, love seeing that on the chart!",
+                  "en": "Oh nice, that jump really stands out.",
+                  "spokenText": "Oh nice, that jump really stands out.",
                   "meaning": {
-                    "en": "Pointing at charts, adjusting pacing & spotlighting takeaways",
-                    "ja": "すごい、グラフにもしっかり出ていてうれしいですね！",
-                    "ne": "आहा, चार्टमा यो देख्दा त गज्जब लाग्यो!",
-                    "zh": "哇，图上这结果真亮眼！",
-                    "ko": "와, 차트로 직접 보니까 정말 좋네요!"
+                    "en": "Oh nice, that jump really stands out.",
+                    "ja": "おお、すごい！この伸び方かなり目立つね。",
+                    "ne": "ओहो गज्जब, त्यो उछाल त प्रस्टै देखिन्छ नि।",
+                    "zh": "哇不错啊，这个涨幅太明显了。",
+                    "ko": "오 좋네요, 껑충 뛴 게 확 눈에 띄네요."
                   }
                 },
                 {
                   "id": "l96-r-4",
-                  "en": "Feel free to skip ahead if we need to keep pacing tight.",
-                  "spokenText": "Feel free to skip ahead if we need to keep pacing tight.",
+                  "en": "Feel free to skip ahead if we're short on time.",
+                  "spokenText": "Feel free to skip ahead if we're short on time.",
                   "meaning": {
-                    "en": "Pointing at charts, adjusting pacing & spotlighting takeaways",
-                    "ja": "時間を巻く必要があれば、途中を飛ばして先へ進んでいただいて大丈夫ですよ。",
-                    "ne": "समय बचाउनुपर्‍यो भने हजुर बिचका स्लाइड छाडेर अगाडि जानुभए पनि हुन्छ है।",
-                    "zh": "要是节奏得抓紧点，你可以直接往后跳。",
-                    "ko": "시간이 빠듯하면 중간은 건너뛰고 넘어가셔도 돼요."
+                    "en": "Feel free to skip ahead if we're short on time.",
+                    "ja": "時間がなかったら、遠慮なく先に飛ばしていいよ。",
+                    "ne": "समय कम छ भने अगाडि स्किप गर्दा पनि हुन्छ है।",
+                    "zh": "如果时间不够，尽管往后跳没关系。",
+                    "ko": "시간 부족하면 편하게 다음으로 넘어가셔도 돼요."
                   }
                 }
               ],
@@ -692,14 +692,14 @@
                 },
                 {
                   "id": "l96-r-6",
-                  "en": "Great transition - let's look at the summer rollout.",
-                  "spokenText": "Great transition, let's look at the summer rollout.",
+                  "en": "Thanks! Let's take a look at the summer rollout.",
+                  "spokenText": "Thanks! Let's take a look at the summer rollout.",
                   "meaning": {
-                    "en": "Making a smooth transition to a co-presenter",
-                    "ja": "スムーズな引き継ぎありがとうございます！それでは夏の展開を見ていきましょう。",
-                    "ne": "धेरै राम्रोसँग जोडिदिनुभयो, अब समरमा लन्च गर्ने योजना हेरौँ।",
-                    "zh": "衔接得真顺，我们来看看暑期的上线计划。",
-                    "ko": "흐름이 딱 이어지네요. 바로 여름 출시 일정 같이 볼게요."
+                    "en": "Thanks! Let's take a look at the summer rollout.",
+                    "ja": "ありがとう！じゃあ夏の展開スケジュールを見ていこう。",
+                    "ne": "धन्यवाद! ल अब समर रोलआउटतिर हेरौँ।",
+                    "zh": "谢谢！我们来看看夏季上线计划吧。",
+                    "ko": "고마워요! 그럼 여름 출시 계획 한번 볼까요?"
                   }
                 }
               ],
@@ -732,30 +732,30 @@
             "ko": "장면 01"
           },
           "setting": {
-            "en": "Friday morning in the main conference room. Rohan kicks off his Q2 results presentation while his teammate Jake follows along on the chart and chimes in on slide three.",
-            "ja": "金曜の朝、メイン会議室での報告会です。ロハンが第2四半期の結果を説明し始めると、同僚のジェイクがグラフを追いながらスライド3で質問を投げかけます。",
-            "ne": "शुक्रबार बिहान अफिसको मुख्य मिटिङ रुम। रोहन आफ्नो Q2 नतिजाको प्रेजेन्टेसन सुरु गर्छन्, अनि उनका सहकर्मी जेक चार्ट हेर्दै तेस्रो स्लाइडमा एउटा प्रश्न सोध्छन्।",
-            "zh": "周五上午的主会议室里，Rohan 正在带团队过 Q2 业绩数据，同事 Jake 跟着看图表，并在第 3 页插话提了个问题。",
-            "ko": "금요일 오전 대회의실이에요. 로한 님이 2분기 실적 발표를 시작하자, 팀 동료 제이크 님이 차트를 함께 보다가 3번 슬라이드에서 질문을 꺼내요."
+            "en": "Friday morning in the main conference room. Rohan is walking teammates through his Q2 results deck when Jake chimes in with a question on slide three.",
+            "ja": "金曜の朝、メイン会議室にて。ローハンが第2四半期の結果資料をチームに説明していると、3枚目のスライドでジェイクが質問を挟む。",
+            "ne": "शुक्रबार बिहान मुख्य कन्फरेन्स रुममा। रोहनले टिमका साथीहरूलाई दोस्रो त्रैमासिक (Q2) को नतिजा देखाउँदै गर्दा तेस्रो स्लाइडमा जेकले बीचैमा प्रश्न सोध्छन्।",
+            "zh": "周五上午，主会议室里。Rohan正带着团队过第二季度业绩PPT，讲到第三页时Jake插话问了个问题。",
+            "ko": "금요일 오전, 대회의실. 로한이 팀원들에게 2분기 실적 발표 자료를 설명하던 중, 세 번째 슬라이드에서 제이크가 질문을 던진다."
           },
           "turns": [
             {
               "id": "l96-c1-t1",
               "who": "Rohan",
-              "avatar": "ben",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Today I'll walk you through our Q2 results - jump in anytime!",
-              "spokenText": "Today I'll walk you through our Q2 results, jump in anytime!",
+              "en": "If you follow my cursor on this chart, you can see signups jumped in May.",
+              "spokenText": "If you follow my cursor on this chart, you can see signups jumped in May.",
               "highlights": [
-                "Today I'll walk you through our Q2 results"
+                "follow my cursor"
               ],
+              "avatar": "ben",
               "meaning": {
-                "en": "Today I'll walk you through our Q2 results - jump in anytime!",
-                "ja": "今日は第2四半期の結果をご説明します。気になる点があれば、いつでも質問してくださいね！",
-                "ne": "आज म हजुरहरूलाई हाम्रो Q2 को नतिजा एकएक गर्दै बुझाउँछु। बिचमै केही सोध्नुपरे ढुक्क भएर सोधिहाल्नुस् है!",
-                "zh": "今天我带大家过一遍 Q2 的数据，有问题随时插话！",
-                "ko": "오늘은 2분기 실적을 차근차근 설명해 드릴게요. 중간에 언제든 질문해 주세요!"
+                "en": "If you follow my cursor on this chart, you can see signups jumped in May.",
+                "ja": "このグラフで私のカーソルを追ってもらうと、5月に登録数がグッと伸びたのが分かると思います。",
+                "ne": "यो चार्टमा मेरो कर्सरलाई फलो गर्नुभयो भने मे महिनामा साइन-अप एक्कासि बढेको देख्न सक्नुहुन्छ।",
+                "zh": "跟着我的鼠标看这张图表，能看出五月份注册量猛涨了一波。",
+                "ko": "이 차트에서 제 커서를 따라오시면 5월에 가입자가 확 늘어난 걸 보실 수 있어요."
               }
             },
             {
@@ -799,20 +799,18 @@
             {
               "id": "l96-c1-t4",
               "who": "Jake",
-              "avatar": "dan",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Wow, love seeing that. Can't wait to review the full deck!",
-              "spokenText": "Wow, love seeing that. Can't wait to review the full deck!",
-              "highlights": [
-                "deck"
-              ],
+              "en": "Oh nice, good to see referrals paying off.",
+              "spokenText": "Oh nice, good to see referrals paying off.",
+              "highlights": [],
+              "avatar": "dan",
               "meaning": {
-                "en": "Wow, love seeing that. Can't wait to review the full deck!",
-                "ja": "すごい、それはうれしい結果ですね！スライド全体をじっくり見るのが楽しみです。",
-                "ne": "आहा, यो देख्दा त गज्जब लाग्यो। अब पूरा स्लाइड डेक कहिले हेरूँजस्तो भइसक्यो!",
-                "zh": "哇，这数据看着真提气，真想赶紧细看整份 PPT！",
-                "ko": "와, 정말 반가운 지표네요. 전체 발표 자료도 얼른 살펴보고 싶어요!"
+                "en": "Oh nice, good to see referrals paying off.",
+                "ja": "おお、いいね。紹介施策がちゃんと結果出てるんだね。",
+                "ne": "ओहो गज्जब, रिफरलले काम गरेको देख्दा खुसी लाग्यो।",
+                "zh": "哇太棒了，看到推荐机制见效真好。",
+                "ko": "오 좋네요, 추천 유입이 제대로 효과를 내고 있군요."
               }
             }
           ]
@@ -904,14 +902,14 @@
                 },
                 {
                   "id": "l96-p-7",
-                  "en": "To sum up with a quick recap, I'd love your feedback before we decide.",
-                  "spokenText": "To sum up with a quick recap, I'd love your feedback before we decide.",
+                  "en": "That's a quick recap of the plan. I'd love your feedback before we decide.",
+                  "spokenText": "That's a quick recap of the plan. I'd love your feedback before we decide.",
                   "meaning": {
-                    "en": "Recapping, inviting questions & flipping back a slide",
-                    "ja": "要点を手短に振り返ると以上です。最終決定の前に、ぜひ皆さんのご意見を伺いたいです。",
-                    "ne": "छोटकरीमा सार भन्नुपर्दा यही हो, निर्णय लिनुअघि हजुरहरूको फिडब्याक सुन्न पाए धेरै राम्रो हुन्थ्यो।",
-                    "zh": "简单回顾一下收个尾，正式拍板前很想听听大家的想法。",
-                    "ko": "짧게 핵심만 정리하고 마칠게요. 최종 결정 전에 다들 의견 들려주시면 좋겠어요."
+                    "en": "That's a quick recap of the plan. I'd love your feedback before we decide.",
+                    "ja": "計画のざっくりしたまとめはこんな感じ。決める前にみんなのフィードバックが欲しいな。",
+                    "ne": "योजनाको छोटकरी सार यही हो। निर्णय गर्नुअघि तपाईंहरूको सुझाव सुन्न मन छ।",
+                    "zh": "计划大致就是这样。定下来之前很想听听大家的反馈。",
+                    "ko": "계획 요약은 대충 이렇고요. 결정하기 전에 의견 좀 듣고 싶어요."
                   }
                 }
               ],
@@ -930,14 +928,14 @@
                 },
                 {
                   "id": "l96-r-8",
-                  "en": "Of course - right here?",
-                  "spokenText": "Of course, right here?",
+                  "en": "Thanks for the recap. One quick question on the timeline.",
+                  "spokenText": "Thanks for the recap. One quick question on the timeline.",
                   "meaning": {
-                    "en": "Recapping, inviting questions & flipping back a slide",
-                    "ja": "もちろんです！こちらで合っていますか？",
-                    "ne": "हुन्छ नि, यही स्लाइड हो?",
-                    "zh": "当然没问题，是这一页吗？",
-                    "ko": "물론이에요. 여기 말씀하시는 건가요?"
+                    "en": "Thanks for the recap. One quick question on the timeline.",
+                    "ja": "まとめありがとう。スケジュールについて1つだけ手短に質問いい？",
+                    "ne": "सार संक्षेपको लागि धन्यवाद। टाइमलाइनबारे एउटा सानो प्रश्न थियो।",
+                    "zh": "谢谢总结。关于时间表我快速问个问题。",
+                    "ko": "요약 고마워요. 일정 관련해서 짧은 질문 하나만요."
                   }
                 }
               ],
@@ -1195,39 +1193,39 @@
             {
               "id": "l96-c2-t3",
               "who": "Rohan",
-              "avatar": "ben",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Good question - let me pull the exact numbers right after this.",
-              "spokenText": "Good question, let me pull the exact numbers right after this.",
+              "en": "Sure, right here. Good question. Let me pull the exact numbers right after this.",
+              "spokenText": "Sure, right here. Good question. Let me pull the exact numbers right after this.",
               "highlights": [
-                "Good question - let me pull the exact numbers right after this."
+                "Good question. Let me pull the exact numbers right after this."
               ],
+              "avatar": "ben",
               "meaning": {
-                "en": "Good question - let me pull the exact numbers right after this.",
-                "ja": "いいご質問ですね。このあとすぐに正確な数字を確認してお伝えします。",
-                "ne": "राम्रो प्रश्न सोध्नुभयो। यो सकिनेबित्तिकै म ठ्याक्कै नम्बर निकालेर हजुरलाई पठाउँछु।",
-                "zh": "好问题，散会后我马上把准确数据拉出来发给您。",
-                "ko": "좋은 질문이에요. 미팅 끝나자마자 정확한 수치를 뽑아 확인해 드릴게요."
+                "en": "Sure, right here. Good question. Let me pull the exact numbers right after this.",
+                "ja": "いいよ、ここだね。いい質問。詳しい数字はこのあとすぐ引っ張ってくるね。",
+                "ne": "हुन्छ, ठ्याक्कै यहाँ। राम्रो प्रश्न सोध्यौ। म यो सकेपछि ठ्याक्कै नम्बर निकालेर हेर्छु है।",
+                "zh": "好，就这儿。问得好，一会儿散会我马上去拉具体数字。",
+                "ko": "네, 바로 여기요. 좋은 질문이에요. 끝나자마자 정확한 수치 뽑아볼게요."
               }
             },
             {
               "id": "l96-c2-t4",
               "who": "Client Lead",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Appreciate that, and thanks for sharing the deck!",
-              "spokenText": "Appreciate that, and thanks for sharing the deck!",
+              "en": "Appreciate that. Mind sharing the slide deck after this?",
+              "spokenText": "Appreciate that. Mind sharing the slide deck after this?",
               "highlights": [
-                "deck"
+                "slide deck"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Appreciate that, and thanks for sharing the deck!",
-                "ja": "ありがとうございます。スライドの共有も助かります！",
-                "ne": "हस, त्यो सुनेर ढुक्क भयो, अनि स्लाइड डेक सेयर गरिदिनुभएकोमा धेरै धन्यवाद!",
-                "zh": "太感谢了，也谢谢你分享这份 PPT！",
-                "ko": "확인해 주시면 정말 좋겠어요. 발표 자료 공유도 감사해요!"
+                "en": "Appreciate that. Mind sharing the slide deck after this?",
+                "ja": "助かる。あとでこのスライド資料シェアしてもらえる？",
+                "ne": "धन्यवाद है। यो सकेपछि स्लाइड डेक सेयर गर्न मिल्छ?",
+                "zh": "多谢。会后能把这份PPT发我一下吗？",
+                "ko": "감사해요. 끝나고 발표 자료 좀 공유해 주실 수 있어요?"
               }
             }
           ]
@@ -1406,16 +1404,16 @@
     },
     {
       "id": "l96-vp-5",
-      "en": "That's a smooth transition over to our summer timeline.",
-      "spokenText": "That's a smooth transition over to our summer timeline.",
+      "en": "That's a great transition into our summer timeline.",
+      "spokenText": "That's a great transition into our summer timeline.",
       "practiceKind": "vocab",
       "vocabWord": "transition",
       "vocabWordSpoken": "transition",
       "vocabShortGloss": {
-        "ja": "つなぎ・話題の切り替え",
-        "ne": "स्लाइड वा पालो जोड्ने वाक्य",
-        "zh": "衔接过渡",
-        "ko": "화제 전환, 순서 전환"
+        "ja": "話題の切り替え",
+        "ne": "अर्को खण्डमा प्रवेश",
+        "zh": "过渡衔接",
+        "ko": "전환 · 넘기기"
       },
       "vocabMeaningEn": "a smooth spoken bridge moving from one slide or speaker to the next",
       "vocabTopicSlug": "campus-work",
@@ -1423,10 +1421,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Deck & Q&A Words",
-        "ja": "スライド・Q&A語彙",
+        "ja": "プレゼン・Q&A単語",
         "ne": "डेक र Q&A शब्द",
-        "zh": "演示问答词汇",
-        "ko": "발표와 Q&A 어휘"
+        "zh": "演示与问答词",
+        "ko": "발표·Q&A 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: transition",
@@ -1437,10 +1435,10 @@
       },
       "meaning": {
         "en": "a smooth spoken bridge moving from one slide or speaker to the next",
-        "ja": "次のスライドや次の発表者へ自然に流れをつなぐひと言",
-        "ne": "एउटा स्लाइड वा बोल्ने मान्छेबाट अर्कोमा सर्दा कुराकानी नटुट्ने गरी भनिने जोड्ने वाक्य।",
-        "zh": "从上一页切到下一页，或把发言权交给下一位主讲人时的口头衔接",
-        "ko": "한 슬라이드나 발표자에서 다음으로 깔끔하게 넘어가는 연결 멘트예요."
+        "ja": "スライドや担当者が切り替わるときに、前の話と次を滑らかにつなぐ一言",
+        "ne": "एउटा स्लाइड वा प्रस्तोताबाट अर्कोमा सहजै सर्ने क्रम",
+        "zh": "从上一页幻灯片或上一位主讲人顺畅衔接过渡到下一部分",
+        "ko": "한 슬라이드나 발표자에서 다음 순서로 매끄럽게 넘어가는 연결"
       },
       "scene": "meeting-board",
       "seed": 100,
@@ -1916,30 +1914,30 @@
     },
     {
       "id": "l96-r-2",
-      "en": "Yeah, go for it!",
-      "spokenText": "Yeah, go for it!",
+      "en": "Sounds good, thanks for walking us through this.",
+      "spokenText": "Sounds good, thanks for walking us through this.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Walking Through Slides",
-        "ja": "スライドの進め方",
-        "ne": "स्लाइड बुझाउने",
-        "zh": "逐页讲 PPT",
-        "ko": "슬라이드 설명하기"
+        "ja": "スライド説明と要点",
+        "ne": "स्लाइड र मुख्य बुँदा",
+        "zh": "讲解幻灯片与重点",
+        "ko": "슬라이드 발표와 핵심"
       },
       "contextCue": {
         "en": "When someone says \"Thanks everyone for making time - today I'll walk you through our Q2 results.\" (Call your presentation file \"slides\" or \"the deck\" and your subject \"today's topic\" (avoiding textbook phrases like \"my material\" or \"today's theme\").)",
-        "ja": "「Thanks everyone for making time - today I'll walk you through our Q2 results.」と言われたときの返事（日本語の「資料」「今日のテーマ」を直訳した my material や today's theme は教科書っぽく響きます。実際の職場では、資料は slides / the deck、話題は today's topic と呼ぶのが自然です。）",
-        "ne": "\"Thanks everyone for making time - today I'll walk you through our Q2 results.\" भन्दा फर्काउने जवाफ (\"my material\" वा \"today's theme\" जस्ता किताबी वाक्यांश नभन्नुस्। बरु अफिसमा प्रेजेन्टेसन फाइललाई \"slides\" वा \"the deck\" अनि विषयलाई \"today's topic\" भन्नुस्।)",
-        "zh": "当对方说“Thanks everyone for making time - today I'll walk you through our Q2 results.”时的回应（中文汇报常说“资料”或“主题”，但英文办公里别直译成“my material”或“today's theme”。指代 PPT 直接说“slides”或“the deck”，说今天讲什么内容用“today's topic”更贴近真实职场用法。）",
-        "ko": "\"Thanks everyone for making time - today I'll walk you through our Q2 results.\"라고 말을 걸어왔을 때의 대답 (한국어 '발표 자료'나 '오늘의 주제'를 그대로 옮긴 “my material”, “today's theme”은 어색하게 들려요. 실무에서는 발표 파일을 “slides”나 “the deck”으로, 발표 주제는 “today's topic”으로 말해 보세요.)"
+        "ja": "「Thanks everyone for making time - today I'll walk you through our Q2 results.」と言われたときの返事（資料は **slides** や **deck**、内容は **today's topic** と呼ぶのが自然です（直訳の \"my material\" や \"today's theme\" は避けましょう）。）",
+        "ne": "\"Thanks everyone for making time - today I'll walk you through our Q2 results.\" भन्दा फर्काउने जवाफ (प्रस्तुति फाइललाई \"slides\" वा \"deck\" र विषयलाई \"today's topic\" भन्नुहोस् (\"my material\" जस्तो अस्वाभाविक शब्द प्रयोग नगर्नुहोस्)।)",
+        "zh": "当对方说“Thanks everyone for making time - today I'll walk you through our Q2 results.”时的回应（把演示文件叫做“slides”或“deck”，主题叫做“today's topic”，比直译的“my material”地道得多。）",
+        "ko": "\"Thanks everyone for making time - today I'll walk you through our Q2 results.\"라고 말을 걸어왔을 때의 대답 (발표 자료는 'slides'나 'deck', 발표 주제는 'today's topic'이라고 부르는 것이 직장에서 훨씬 자연스러워요.)"
       },
       "meaning": {
-        "en": "Opening conversationally & welcoming mid-slide questions",
-        "ja": "はい、もちろんです！どうぞ。",
-        "ne": "हजुर, सोध्नुस् न!",
-        "zh": "没问题，你问吧！",
-        "ko": "네, 편하게 말씀해 주세요!"
+        "en": "Sounds good, thanks for walking us through this.",
+        "ja": "いいね、分かりやすく説明してくれてありがとう。",
+        "ne": "ल ठिक छ, यो सबै बुझाइदिनुभएकोमा धन्यवाद।",
+        "zh": "挺好的，谢谢你带我们过一遍。",
+        "ko": "좋네요, 차근차근 설명해 줘서 고마워요."
       },
       "scene": "meeting-board",
       "seed": 113,
@@ -1947,34 +1945,34 @@
     },
     {
       "id": "l96-p-3",
-      "en": "Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...",
-      "spokenText": "Moving on to the next slide, if you follow my cursor on this chart, here's what stood out.",
+      "en": "On this next slide, follow my cursor and you'll see signups doubled.",
+      "spokenText": "On this next slide, follow my cursor and you'll see signups doubled.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Wow, love seeing that on the chart!",
-        "spokenText": "Wow, love seeing that on the chart!"
+        "en": "Oh nice, that jump really stands out.",
+        "spokenText": "Oh nice, that jump really stands out."
       },
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Walking Through Slides",
-        "ja": "スライドの進め方",
-        "ne": "स्लाइड बुझाउने",
-        "zh": "逐页讲 PPT",
-        "ko": "슬라이드 설명하기"
+        "ja": "スライド説明と要点",
+        "ne": "स्लाइड र मुख्य बुँदा",
+        "zh": "讲解幻灯片与重点",
+        "ko": "슬라이드 발표와 핵심"
       },
       "contextCue": {
         "en": "Pointing at charts, adjusting pacing & spotlighting takeaways - Instead of reading every bullet point word for word, guide eyes with your cursor or laser pointer and state the big takeaway.",
-        "ja": "グラフを指し、要点とペースを整える（箇条書きを一字一句読み上げると聞き手が飽きてしまうので、カーソルやポインターで視線を誘導しながら「一番のポイントはこれです」と核心だけ言葉にするのがコツです。）",
-        "ne": "चार्ट देखाउने, गति मिलाउने र मुख्य कुरा औँल्याउने (स्लाइडको हरेक बुलेट पोइन्ट अक्षरअक्षर नपढ्नुस्, त्यो सुन्न झ्याउ लाग्छ। बरु कर्सर वा लेजर पोइन्टरले चार्टको खास ठाउँ देखाउँदै मुख्य सार भनिदिनुस्।)",
-        "zh": "引导看图表、控节奏、点出结论（与其照着每条要点逐字念，不如用光标或激光笔引导听众看重点位置，直接把核心结论点出来。）",
-        "ko": "차트 짚고 속도 조절하며 핵심 강조하기 (슬라이드의 문장을 토씨 하나 안 빼고 다 읽기보다, 커서나 레이저 포인터로 시선을 잡아 준 뒤 핵심 한 줄만 분명하게 짚어 주세요.)"
+        "ja": "グラフのポイントを指し示し、ペース調整や最大の結論を伝える（箇条書きを丸読みする代わりに、ポインターやカーソルでグラフの注目点を示し、結論を一言で伝えましょう。）",
+        "ne": "चार्ट देखाउँदै गति मिलाउँदा र मुख्य निष्कर्ष प्रस्ट पार्दा (सबै बुँदा कण्ठस्थ पढ्नुको सट्टा कर्सर वा पोइन्टरले चार्टको खास भाग देखाएर मुख्य सार भन्नुहोस्।)",
+        "zh": "指明图表重点、调整节奏并点出核心结论（不要逐字照念条目，用鼠标光标或激光笔指着图表直接说出核心结论。）",
+        "ko": "차트 핵심 짚어 주기, 속도 조절 및 주요 시사점 강조하기 (불릿 포인트를 그대로 읽지 말고 커서나 포인터로 차트를 짚으며 핵심 시사점 한 가지를 말하세요.)"
       },
       "meaning": {
-        "en": "Pointing at charts, adjusting pacing & spotlighting takeaways",
-        "ja": "次のスライドに移ります。このグラフのカーソルを見ていただくと、特に目立ったのがこちらです…",
-        "ne": "अब अर्को स्लाइडमा जाऔँ। यो चार्टमा मेरो कर्सर जता जान्छ त्यता हेर्नुस् त, यहाँ खास के देखियो भने...",
-        "zh": "我们看下一页，大家跟着我的光标看这张图，最值得关注的是这里……",
-        "ko": "다음 슬라이드로 넘어갈게요. 이 차트에서 제 커서를 따라 보시면 눈에 띄는 부분이 있는데요..."
+        "en": "On this next slide, follow my cursor and you'll see signups doubled.",
+        "ja": "次のスライドだけど、カーソルを追ってもらうと登録数が倍になってるのが分かるよ。",
+        "ne": "यो अर्को स्लाइडमा मेरो कर्सर जता जान्छ हेर्नुस् त, साइन-अप दोब्बर भएको देख्नुहुनेछ।",
+        "zh": "看下一页幻灯片，跟着我的鼠标看，你会发现注册量翻了一倍。",
+        "ko": "다음 슬라이드에서 제 커서 따라오시면 가입자가 두 배로 늘어난 게 보일 거예요."
       },
       "scene": "meeting-board",
       "seed": 114,
@@ -1986,8 +1984,8 @@
       "spokenText": "The big takeaway here is.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Wow, love seeing that on the chart!",
-        "spokenText": "Wow, love seeing that on the chart!"
+        "en": "Oh nice, that jump really stands out.",
+        "spokenText": "Oh nice, that jump really stands out."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -2017,30 +2015,30 @@
     },
     {
       "id": "l96-r-3",
-      "en": "Wow, love seeing that on the chart!",
-      "spokenText": "Wow, love seeing that on the chart!",
+      "en": "Oh nice, that jump really stands out.",
+      "spokenText": "Oh nice, that jump really stands out.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Walking Through Slides",
-        "ja": "スライドの進め方",
-        "ne": "स्लाइड बुझाउने",
-        "zh": "逐页讲 PPT",
-        "ko": "슬라이드 설명하기"
+        "ja": "スライド説明と要点",
+        "ne": "स्लाइड र मुख्य बुँदा",
+        "zh": "讲解幻灯片与重点",
+        "ko": "슬라이드 발표와 핵심"
       },
       "contextCue": {
         "en": "When someone says \"Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...\" (Instead of reading every bullet point word for word, guide eyes with your cursor or laser pointer and state the big takeaway.)",
-        "ja": "「Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...」と言われたときの返事（箇条書きを一字一句読み上げると聞き手が飽きてしまうので、カーソルやポインターで視線を誘導しながら「一番のポイントはこれです」と核心だけ言葉にするのがコツです。）",
-        "ne": "\"Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...\" भन्दा फर्काउने जवाफ (स्लाइडको हरेक बुलेट पोइन्ट अक्षरअक्षर नपढ्नुस्, त्यो सुन्न झ्याउ लाग्छ। बरु कर्सर वा लेजर पोइन्टरले चार्टको खास ठाउँ देखाउँदै मुख्य सार भनिदिनुस्।)",
-        "zh": "当对方说“Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...”时的回应（与其照着每条要点逐字念，不如用光标或激光笔引导听众看重点位置，直接把核心结论点出来。）",
-        "ko": "\"Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...\"라고 말을 걸어왔을 때의 대답 (슬라이드의 문장을 토씨 하나 안 빼고 다 읽기보다, 커서나 레이저 포인터로 시선을 잡아 준 뒤 핵심 한 줄만 분명하게 짚어 주세요.)"
+        "ja": "「Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...」と言われたときの返事（箇条書きを丸読みする代わりに、ポインターやカーソルでグラフの注目点を示し、結論を一言で伝えましょう。）",
+        "ne": "\"Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...\" भन्दा फर्काउने जवाफ (सबै बुँदा कण्ठस्थ पढ्नुको सट्टा कर्सर वा पोइन्टरले चार्टको खास भाग देखाएर मुख्य सार भन्नुहोस्।)",
+        "zh": "当对方说“Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...”时的回应（不要逐字照念条目，用鼠标光标或激光笔指着图表直接说出核心结论。）",
+        "ko": "\"Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...\"라고 말을 걸어왔을 때의 대답 (불릿 포인트를 그대로 읽지 말고 커서나 포인터로 차트를 짚으며 핵심 시사점 한 가지를 말하세요.)"
       },
       "meaning": {
-        "en": "Pointing at charts, adjusting pacing & spotlighting takeaways",
-        "ja": "すごい、グラフにもしっかり出ていてうれしいですね！",
-        "ne": "आहा, चार्टमा यो देख्दा त गज्जब लाग्यो!",
-        "zh": "哇，图上这结果真亮眼！",
-        "ko": "와, 차트로 직접 보니까 정말 좋네요!"
+        "en": "Oh nice, that jump really stands out.",
+        "ja": "おお、すごい！この伸び方かなり目立つね。",
+        "ne": "ओहो गज्जब, त्यो उछाल त प्रस्टै देखिन्छ नि।",
+        "zh": "哇不错啊，这个涨幅太明显了。",
+        "ko": "오 좋네요, 껑충 뛴 게 확 눈에 띄네요."
       },
       "scene": "meeting-board",
       "seed": 116,
@@ -2048,30 +2046,30 @@
     },
     {
       "id": "l96-r-4",
-      "en": "Feel free to skip ahead if we need to keep pacing tight.",
-      "spokenText": "Feel free to skip ahead if we need to keep pacing tight.",
+      "en": "Feel free to skip ahead if we're short on time.",
+      "spokenText": "Feel free to skip ahead if we're short on time.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Walking Through Slides",
-        "ja": "スライドの進め方",
-        "ne": "स्लाइड बुझाउने",
-        "zh": "逐页讲 PPT",
-        "ko": "슬라이드 설명하기"
+        "ja": "スライド説明と要点",
+        "ne": "स्लाइड र मुख्य बुँदा",
+        "zh": "讲解幻灯片与重点",
+        "ko": "슬라이드 발표와 핵심"
       },
       "contextCue": {
         "en": "When someone says \"Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...\" (Instead of reading every bullet point word for word, guide eyes with your cursor or laser pointer and state the big takeaway.)",
-        "ja": "「Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...」と言われたときの返事（箇条書きを一字一句読み上げると聞き手が飽きてしまうので、カーソルやポインターで視線を誘導しながら「一番のポイントはこれです」と核心だけ言葉にするのがコツです。）",
-        "ne": "\"Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...\" भन्दा फर्काउने जवाफ (स्लाइडको हरेक बुलेट पोइन्ट अक्षरअक्षर नपढ्नुस्, त्यो सुन्न झ्याउ लाग्छ। बरु कर्सर वा लेजर पोइन्टरले चार्टको खास ठाउँ देखाउँदै मुख्य सार भनिदिनुस्।)",
-        "zh": "当对方说“Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...”时的回应（与其照着每条要点逐字念，不如用光标或激光笔引导听众看重点位置，直接把核心结论点出来。）",
-        "ko": "\"Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...\"라고 말을 걸어왔을 때의 대답 (슬라이드의 문장을 토씨 하나 안 빼고 다 읽기보다, 커서나 레이저 포인터로 시선을 잡아 준 뒤 핵심 한 줄만 분명하게 짚어 주세요.)"
+        "ja": "「Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...」と言われたときの返事（箇条書きを丸読みする代わりに、ポインターやカーソルでグラフの注目点を示し、結論を一言で伝えましょう。）",
+        "ne": "\"Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...\" भन्दा फर्काउने जवाफ (सबै बुँदा कण्ठस्थ पढ्नुको सट्टा कर्सर वा पोइन्टरले चार्टको खास भाग देखाएर मुख्य सार भन्नुहोस्।)",
+        "zh": "当对方说“Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...”时的回应（不要逐字照念条目，用鼠标光标或激光笔指着图表直接说出核心结论。）",
+        "ko": "\"Moving on to the next slide, if you follow my cursor on this chart, here's what stood out...\"라고 말을 걸어왔을 때의 대답 (불릿 포인트를 그대로 읽지 말고 커서나 포인터로 차트를 짚으며 핵심 시사점 한 가지를 말하세요.)"
       },
       "meaning": {
-        "en": "Pointing at charts, adjusting pacing & spotlighting takeaways",
-        "ja": "時間を巻く必要があれば、途中を飛ばして先へ進んでいただいて大丈夫ですよ。",
-        "ne": "समय बचाउनुपर्‍यो भने हजुर बिचका स्लाइड छाडेर अगाडि जानुभए पनि हुन्छ है।",
-        "zh": "要是节奏得抓紧点，你可以直接往后跳。",
-        "ko": "시간이 빠듯하면 중간은 건너뛰고 넘어가셔도 돼요."
+        "en": "Feel free to skip ahead if we're short on time.",
+        "ja": "時間がなかったら、遠慮なく先に飛ばしていいよ。",
+        "ne": "समय कम छ भने अगाडि स्किप गर्दा पनि हुन्छ है।",
+        "zh": "如果时间不够，尽管往后跳没关系。",
+        "ko": "시간 부족하면 편하게 다음으로 넘어가셔도 돼요."
       },
       "scene": "meeting-board",
       "seed": 117,
@@ -2145,30 +2143,30 @@
     },
     {
       "id": "l96-r-6",
-      "en": "Great transition - let's look at the summer rollout.",
-      "spokenText": "Great transition, let's look at the summer rollout.",
+      "en": "Thanks! Let's take a look at the summer rollout.",
+      "spokenText": "Thanks! Let's take a look at the summer rollout.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Walking Through Slides",
-        "ja": "スライドの進め方",
-        "ne": "स्लाइड बुझाउने",
-        "zh": "逐页讲 PPT",
-        "ko": "슬라이드 설명하기"
+        "ja": "スライド説明と要点",
+        "ne": "स्लाइड र मुख्य बुँदा",
+        "zh": "讲解幻灯片与重点",
+        "ko": "슬라이드 발표와 핵심"
       },
       "contextCue": {
         "en": "When someone says \"I'll pass it over to Sam to cover the timeline.\" (A two-way hand-off makes team transitions feel effortless for listeners.)",
-        "ja": "「I'll pass it over to Sam to cover the timeline.」と言われたときの返事（渡す側が次の担当と話題を伝え、受ける側もひと言お礼を添えて入ることで、チーム全体のまとまりが伝わり、聞き手も違和感なく次の話に入れます。）",
-        "ne": "\"I'll pass it over to Sam to cover the timeline.\" भन्दा फर्काउने जवाफ (पहिलो मान्छेले नाम लिएर पालो दिने र अर्कोले छोटो थ्याङ्क्स भन्दै कुरा जोड्ने गर्दा सुन्ने मान्छेलाई टिमको तालमेल मिलेको महसुस हुन्छ।)",
-        "zh": "当对方说“I'll pass it over to Sam to cover the timeline.”时的回应（前一位点明名字和接下来的主题，下一位接话回应一句再往下讲，这样一递一接，听众跟着切换思路毫不费劲。）",
-        "ko": "\"I'll pass it over to Sam to cover the timeline.\"라고 말을 걸어왔을 때의 대답 (앞 발표자가 이름과 담당 파트를 짚어 넘기고 다음 발표자가 짧게 받아 주면, 팀 발표의 흐름이 끊기지 않고 청중도 편하게 따라와요.)"
+        "ja": "「I'll pass it over to Sam to cover the timeline.」と言われたときの返事（渡す側と受ける側の定型フレーズを揃えると、共同プレゼンのつながりがとても滑らかになります。）",
+        "ne": "\"I'll pass it over to Sam to cover the timeline.\" भन्दा फर्काउने जवाफ (दुईतर्फी पालो हस्तान्तरणले टिमको प्रस्तुतिलाई श्रोताका लागि एकदम सहज बनाउँछ।)",
+        "zh": "当对方说“I'll pass it over to Sam to cover the timeline.”时的回应（一递一接干净利落，团队联合汇报就会浑然一体。）",
+        "ko": "\"I'll pass it over to Sam to cover the timeline.\"라고 말을 걸어왔을 때의 대답 (넘기는 말과 이어받는 말을 맞춰 두면 팀 발표 흐름이 물 흐르듯 자연스러워져요.)"
       },
       "meaning": {
-        "en": "Making a smooth transition to a co-presenter",
-        "ja": "スムーズな引き継ぎありがとうございます！それでは夏の展開を見ていきましょう。",
-        "ne": "धेरै राम्रोसँग जोडिदिनुभयो, अब समरमा लन्च गर्ने योजना हेरौँ।",
-        "zh": "衔接得真顺，我们来看看暑期的上线计划。",
-        "ko": "흐름이 딱 이어지네요. 바로 여름 출시 일정 같이 볼게요."
+        "en": "Thanks! Let's take a look at the summer rollout.",
+        "ja": "ありがとう！じゃあ夏の展開スケジュールを見ていこう。",
+        "ne": "धन्यवाद! ल अब समर रोलआउटतिर हेरौँ।",
+        "zh": "谢谢！我们来看看夏季上线计划吧。",
+        "ko": "고마워요! 그럼 여름 출시 계획 한번 볼까요?"
       },
       "scene": "meeting-board",
       "seed": 120,
@@ -2211,8 +2209,8 @@
     },
     {
       "id": "l96-p-7",
-      "en": "To sum up with a quick recap, I'd love your feedback before we decide.",
-      "spokenText": "To sum up with a quick recap, I'd love your feedback before we decide.",
+      "en": "That's a quick recap of the plan. I'd love your feedback before we decide.",
+      "spokenText": "That's a quick recap of the plan. I'd love your feedback before we decide.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Could you go back one slide real quick?",
@@ -2221,24 +2219,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Handling Tough Q&A",
-        "ja": "手ごわいQ&A対応",
-        "ne": "गाह्रो Q&A सम्हाल्ने",
-        "zh": "应对棘手问答",
-        "ko": "까다로운 Q&A 대처"
+        "ja": "質疑応答への対応",
+        "ne": "कठिन प्रश्नोत्तर",
+        "zh": "应对棘手提问",
+        "ko": "질의응답 대처하기"
       },
       "contextCue": {
         "en": "Recapping, inviting questions & flipping back a slide - \"What questions do you have?\" invites real discussion much better than a flat \"Any questions?\"",
-        "ja": "締めの振り返りとスライドを戻すやりとり（学校英語の定番 Any questions? は「なければ終わろう」と受け取られがちですが、\"What questions do you have?\" と聞くと「質問があって当然」という安心感が生まれ、議論が弾みやすくなります。）",
-        "ne": "सार सुनाउने, प्रश्न माग्ने र अघिल्लो स्लाइड देखाउने (नेपालीको \"केही प्रश्न छ?\" जस्तै सिधै \"Any questions?\" भन्दा प्रायः कोठा सुनसान हुन्छ। बरु \"What questions do you have?\" सोध्नुस्, यसले प्रश्न सोध्नु सामान्य कुरा हो भन्ने भाव दिन्छ र छलफल खुल्छ।)",
-        "zh": "收尾回顾、引导提问并回翻页面（汇报结尾很多人习惯脱口问一句“Any questions?”，听起来像在暗示“没问题就散会”，很容易冷场。换成“What questions do you have?”默认大家有话想问，更能引出真实讨论。）",
-        "ko": "요약 후 질문 받고 슬라이드 되돌리기 ('질문 있으세요?'를 그대로 옮긴 “Any questions?”는 오히려 회의실을 조용하게 만들기 쉬워요. 질문이 있다는 전제로 묻는 “What questions do you have?” 쪽이 대화를 훨씬 잘 이끌어 내요.)"
+        "ja": "要点をまとめて質問を促し、前のスライドに戻って確認する（「質問ありますか？（Any questions?）」よりも「どんな質問がありますか？（What questions do you have?）」の方が質問が出やすくなります。）",
+        "ne": "मुख्य सारांश टुंग्याएर प्रश्न लिन र अघिल्लो स्लाइडमा फर्किन (\"Any questions?\" भन्नुभन्दा \"What questions do you have?\" भन्दा छलफल सहजै खुल्छ।)",
+        "zh": "收尾总结、引导提问并应请求翻回上一页（用“大家有什么问题？”比干巴巴的一句“有问题吗？”更容易引出真实讨论。）",
+        "ko": "요약으로 마무리하며 질문 받고 이전 슬라이드 확인하기 ('Any questions?'보다 'What questions do you have?'라고 물어야 실제 질문이 훨씬 잘 나와요.)"
       },
       "meaning": {
-        "en": "Recapping, inviting questions & flipping back a slide",
-        "ja": "要点を手短に振り返ると以上です。最終決定の前に、ぜひ皆さんのご意見を伺いたいです。",
-        "ne": "छोटकरीमा सार भन्नुपर्दा यही हो, निर्णय लिनुअघि हजुरहरूको फिडब्याक सुन्न पाए धेरै राम्रो हुन्थ्यो।",
-        "zh": "简单回顾一下收个尾，正式拍板前很想听听大家的想法。",
-        "ko": "짧게 핵심만 정리하고 마칠게요. 최종 결정 전에 다들 의견 들려주시면 좋겠어요."
+        "en": "That's a quick recap of the plan. I'd love your feedback before we decide.",
+        "ja": "計画のざっくりしたまとめはこんな感じ。決める前にみんなのフィードバックが欲しいな。",
+        "ne": "योजनाको छोटकरी सार यही हो। निर्णय गर्नुअघि तपाईंहरूको सुझाव सुन्न मन छ।",
+        "zh": "计划大致就是这样。定下来之前很想听听大家的反馈。",
+        "ko": "계획 요약은 대충 이렇고요. 결정하기 전에 의견 좀 듣고 싶어요."
       },
       "scene": "meeting-board",
       "seed": 122,
@@ -2277,30 +2275,30 @@
     },
     {
       "id": "l96-r-8",
-      "en": "Of course - right here?",
-      "spokenText": "Of course, right here?",
+      "en": "Thanks for the recap. One quick question on the timeline.",
+      "spokenText": "Thanks for the recap. One quick question on the timeline.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Handling Tough Q&A",
-        "ja": "手ごわいQ&A対応",
-        "ne": "गाह्रो Q&A सम्हाल्ने",
-        "zh": "应对棘手问答",
-        "ko": "까다로운 Q&A 대처"
+        "ja": "質疑応答への対応",
+        "ne": "कठिन प्रश्नोत्तर",
+        "zh": "应对棘手提问",
+        "ko": "질의응답 대처하기"
       },
       "contextCue": {
         "en": "When someone says \"That's the high-level overview - what questions do you have?\" (\"What questions do you have?\" invites real discussion much better than a flat \"Any questions?\")",
-        "ja": "「That's the high-level overview - what questions do you have?」と言われたときの返事（学校英語の定番 Any questions? は「なければ終わろう」と受け取られがちですが、\"What questions do you have?\" と聞くと「質問があって当然」という安心感が生まれ、議論が弾みやすくなります。）",
-        "ne": "\"That's the high-level overview - what questions do you have?\" भन्दा फर्काउने जवाफ (नेपालीको \"केही प्रश्न छ?\" जस्तै सिधै \"Any questions?\" भन्दा प्रायः कोठा सुनसान हुन्छ। बरु \"What questions do you have?\" सोध्नुस्, यसले प्रश्न सोध्नु सामान्य कुरा हो भन्ने भाव दिन्छ र छलफल खुल्छ।)",
-        "zh": "当对方说“That's the high-level overview - what questions do you have?”时的回应（汇报结尾很多人习惯脱口问一句“Any questions?”，听起来像在暗示“没问题就散会”，很容易冷场。换成“What questions do you have?”默认大家有话想问，更能引出真实讨论。）",
-        "ko": "\"That's the high-level overview - what questions do you have?\"라고 말을 걸어왔을 때의 대답 ('질문 있으세요?'를 그대로 옮긴 “Any questions?”는 오히려 회의실을 조용하게 만들기 쉬워요. 질문이 있다는 전제로 묻는 “What questions do you have?” 쪽이 대화를 훨씬 잘 이끌어 내요.)"
+        "ja": "「That's the high-level overview - what questions do you have?」と言われたときの返事（「質問ありますか？（Any questions?）」よりも「どんな質問がありますか？（What questions do you have?）」の方が質問が出やすくなります。）",
+        "ne": "\"That's the high-level overview - what questions do you have?\" भन्दा फर्काउने जवाफ (\"Any questions?\" भन्नुभन्दा \"What questions do you have?\" भन्दा छलफल सहजै खुल्छ।)",
+        "zh": "当对方说“That's the high-level overview - what questions do you have?”时的回应（用“大家有什么问题？”比干巴巴的一句“有问题吗？”更容易引出真实讨论。）",
+        "ko": "\"That's the high-level overview - what questions do you have?\"라고 말을 걸어왔을 때의 대답 ('Any questions?'보다 'What questions do you have?'라고 물어야 실제 질문이 훨씬 잘 나와요.)"
       },
       "meaning": {
-        "en": "Recapping, inviting questions & flipping back a slide",
-        "ja": "もちろんです！こちらで合っていますか？",
-        "ne": "हुन्छ नि, यही स्लाइड हो?",
-        "zh": "当然没问题，是这一页吗？",
-        "ko": "물론이에요. 여기 말씀하시는 건가요?"
+        "en": "Thanks for the recap. One quick question on the timeline.",
+        "ja": "まとめありがとう。スケジュールについて1つだけ手短に質問いい？",
+        "ne": "सार संक्षेपको लागि धन्यवाद। टाइमलाइनबारे एउटा सानो प्रश्न थियो।",
+        "zh": "谢谢总结。关于时间表我快速问个问题。",
+        "ko": "요약 고마워요. 일정 관련해서 짧은 질문 하나만요."
       },
       "scene": "meeting-board",
       "seed": 124,

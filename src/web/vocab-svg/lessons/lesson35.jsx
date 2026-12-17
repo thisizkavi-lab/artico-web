@@ -1,4 +1,5 @@
 import React from 'react'
+import Work35Context, {work35Terms} from './Work35Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -2443,6 +2444,7 @@ export const LESSON_VECTORS = {
       <line x1="234" y1="106" x2="242" y2="106" stroke="#92400e" strokeWidth="2.2" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(work35Terms.map(kind => [kind, () => <Work35Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

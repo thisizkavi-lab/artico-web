@@ -1,4 +1,5 @@
 import React from 'react'
+import {Nutrition70Context,nutrition70Terms} from './Nutrition70Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -1808,5 +1809,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of nutrition70Terms) LESSON_VECTORS[term]=()=> <Nutrition70Context term={term}/>
 
 export default LESSON_VECTORS

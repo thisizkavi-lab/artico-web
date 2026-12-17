@@ -365,23 +365,23 @@
                 },
                 {
                   "id": "l75-vp-12",
-                  "en": "unauthorized link",
-                  "spokenText": "unauthorized link",
+                  "en": "suspicious link",
+                  "spokenText": "suspicious link",
                   "shortGloss": {
-                    "ja": "非公式・不審なリンク",
-                    "ne": "नक्कली वेब लिङ्क",
-                    "zh": "非官方链接",
-                    "ko": "출처 불명 링크"
+                    "ja": "不審なリンク",
+                    "ne": "अनाधिकृत लिंक",
+                    "zh": "可疑非法链接",
+                    "ko": "비공식 링크"
                   },
                   "meaning": {
-                    "en": "an untrusted or fake web link not sent from an official company domain",
-                    "ja": "企業の正規ドメインから送られたものではない、信頼できない偽のURL",
-                    "ne": "कम्पनीको अफिसियल वेबसाइटको नभएको शङ्कास्पद वा नक्कली लिङ्क",
-                    "zh": "并非来自机构官方域名、来源不明的假网页链接",
-                    "ko": "공식 도메인이 아닌 신뢰할 수 없는 가짜 웹 링크"
+                    "en": "suspicious link",
+                    "ja": "不審なリンク",
+                    "ne": "शंकास्पद लिङ्क",
+                    "zh": "可疑链接",
+                    "ko": "수상한 링크"
                   },
-                  "example": "Delete texts with an unauthorized link right away.",
-                  "exampleSpokenText": "Delete texts with an unauthorized link right away.",
+                  "example": "Delete texts with a suspicious link right away.",
+                  "exampleSpokenText": "Delete texts with a suspicious link right away.",
                   "exampleUnderline": "unauthorized link"
                 },
                 {
@@ -524,14 +524,14 @@
               "replies": [
                 {
                   "id": "l75-r-1",
-                  "en": "Let me check Lost and Found! What does it look like, and where were you sitting?",
-                  "spokenText": "Let me check Lost and Found! What does it look like, and where were you sitting?",
+                  "en": "Let me check Lost and Found! What do they look like, and which table were you at?",
+                  "spokenText": "Let me check Lost and Found! What do they look like, and which table were you at?",
                   "meaning": {
-                    "en": "Calling a cafe or gym about a missing item",
-                    "ja": "忘れ物が届いていないか確認しますね！どのような特徴のもので、どのあたりのお席にいらっしゃいましたか？",
-                    "ne": "म लस्ट एन्ड फाउन्डमा हेरिदिन्छु नि! कस्तो खालको छ, अनि हजुर कतातिर बस्नुभएको थियो?",
-                    "zh": "我帮您查一下失物招领处！东西长什么样，您刚才坐在哪儿？",
-                    "ko": "분실물 보관함 바로 확인해 볼게요! 어떻게 생겼고, 어디쯤 앉으셨어요?"
+                    "en": "Let me check Lost and Found! What do they look like, and which table were you at?",
+                    "ja": "忘れ物ボックスを確認しますね！どんな見た目で、どのテーブルに座っていましたか？",
+                    "ne": "लस्ट एन्ड फाउन्डमा हेर्छु नि! ती कस्ता देखिन्छन्, अनि तपाईं कुन टेबलमा हुनुहुन्थ्यो?",
+                    "zh": "我去失物招领处看看！它们长什么样，您刚才坐在哪一桌？",
+                    "ko": "분실물 보관함 확인해 볼게요! 어떻게 생겼고 어느 테이블에 계셨어요?"
                   }
                 },
                 {
@@ -582,14 +582,14 @@
               "prompts": [
                 {
                   "id": "l75-p-3",
-                  "en": "What does the missing item look like, and where were you sitting?",
-                  "spokenText": "What does the missing item look like, and where were you sitting?",
+                  "en": "What does it look like, and roughly where were you sitting?",
+                  "spokenText": "What does it look like, and roughly where were you sitting?",
                   "meaning": {
-                    "en": "Describing the item & leaving callback info",
-                    "ja": "落とし物はどのような特徴のもので、どのあたりのお席でしたか？",
-                    "ne": "हराएको सामान कस्तो खालको छ, अनि हजुर कतातिर बस्नुभएको थियो?",
-                    "zh": "您丢的东西长什么样，刚才坐在哪个位置？",
-                    "ko": "두고 가신 물건이 어떻게 생겼고, 어느 자리에 앉으셨어요?"
+                    "en": "What does it look like, and roughly where were you sitting?",
+                    "ja": "どんな見た目ですか？あと、だいたいどの辺りに座っていましたか？",
+                    "ne": "त्यो कस्तो देखिन्छ, अनि तपाईं अन्दाजी कतातिर बस्नुभएको थियो?",
+                    "zh": "它长什么样，您大概坐在哪个位置？",
+                    "ko": "어떻게 생겼고, 대충 어느 쪽에 앉아 계셨어요?"
                   }
                 }
               ],
@@ -1031,21 +1031,21 @@
                 },
                 {
                   "id": "l75-r-10",
-                  "en": "Take me off your list.",
-                  "spokenText": "Take me off your list.",
+                  "en": "I'm not sharing any codes. Goodbye.",
+                  "spokenText": "I'm not sharing any codes. Goodbye.",
                   "tag": {
                     "en": "Spam call",
-                    "ja": "迷惑電話を断る",
-                    "ne": "स्पाम कल",
-                    "zh": "应对骚扰",
-                    "ko": "스팸 차단"
+                    "ja": "勧誘・迷惑電話",
+                    "ne": "लिस्टबाट हटाउने",
+                    "zh": "删号挂断",
+                    "ko": "목록 삭제 요청"
                   },
                   "meaning": {
-                    "en": "Shutting down scam calls & 2FA code requests",
-                    "ja": "連絡先リストから外してください。",
-                    "ne": "मेरो नम्बर हजुरहरूको लिस्टबाट हटाइदिनुस्।",
-                    "zh": "把我的号码从你们名单里删掉。",
-                    "ko": "발신 목록에서 제 번호 빼 주세요."
+                    "en": "I'm not sharing any codes. Goodbye.",
+                    "ja": "コードを教えるつもりはありません。失礼します。",
+                    "ne": "म कुनै पनि कोड दिन्नँ। नमस्ते।",
+                    "zh": "我不会提供任何验证码的。再见。",
+                    "ko": "어떤 번호도 알려드릴 수 없습니다. 끊겠습니다."
                   }
                 }
               ],
@@ -1103,21 +1103,21 @@
                 },
                 {
                   "id": "l75-p-9",
-                  "en": "Don't tap that clickbait or unauthorized link - let's report it.",
-                  "spokenText": "Don't tap that clickbait or unauthorized link, let's report it.",
+                  "en": "Don't tap that suspicious link. Delete and report it.",
+                  "spokenText": "Don't tap that suspicious link. Delete and report it.",
                   "tag": {
                     "en": "Warn + report",
-                    "ja": "注意して通報",
-                    "ne": "सचेत + रिपोर्ट",
-                    "zh": "提醒并举报",
-                    "ko": "경고 + 신고"
+                    "ja": "警告と通報",
+                    "ne": "चेतावनी र रिपोर्ट",
+                    "zh": "提醒举报",
+                    "ko": "경고·신고"
                   },
                   "meaning": {
-                    "en": "Calling out phishing texts, clickbait & unauthorized links",
-                    "ja": "そういう釣りリンクや公式じゃないURLはタップしないで、通報しておこう。",
-                    "ne": "त्यो क्लिकबेट वा नक्कली लिङ्कमा नथिच है, बरु यसलाई रिपोर्ट गरौँ।",
-                    "zh": "别点那种标题党或者来路不明的链接，赶紧举报了吧。",
-                    "ko": "저런 낚시성 제목이나 출처 모르는 링크는 누르지 말고 신고하자."
+                    "en": "Don't tap that suspicious link. Delete and report it.",
+                    "ja": "その怪しいリンクは押さないで。削除して通報しよう。",
+                    "ne": "त्यो शंकास्पद लिङ्क नथिच्नुस्। डिलिट गरेर रिपोर्ट गर्नुस्।",
+                    "zh": "别点那个可疑链接，直接删掉并举报。",
+                    "ko": "그 수상한 링크 누르지 마세요. 삭제하고 신고하세요."
                   }
                 }
               ],
@@ -1136,14 +1136,14 @@
                 },
                 {
                   "id": "l75-r-12",
-                  "en": "Whoa, yeah - definitely a scam call. Blocking that number now.",
-                  "spokenText": "Whoa, yeah, definitely a scam call. Blocking that number now.",
+                  "en": "Whoa, yeah, definitely a phishing text. Blocking that number now.",
+                  "spokenText": "Whoa, yeah, definitely a phishing text. Blocking that number now.",
                   "meaning": {
-                    "en": "Calling out phishing texts, clickbait & unauthorized links",
-                    "ja": "うわ、本当だ。完全に詐欺電話だね。今すぐこの番号をブロックするよ。",
-                    "ne": "ओहो, हो त नि, पक्का स्क्याम कल रहेछ। त्यो नम्बर अहिले नै ब्लक गर्छु।",
-                    "zh": "天哪，还真是诈骗电话，我现在就把这号码拉黑。",
-                    "ko": "어, 맞네. 완전 사기 전화다. 이 번호 지금 바로 차단할게."
+                    "en": "Whoa, yeah, definitely a phishing text. Blocking that number now.",
+                    "ja": "うわ、ほんとだ、完全にフィッシングSMSだね。今すぐその番号ブロックするよ。",
+                    "ne": "ओहो, हो त नि, पक्कै पनि फिसिङ म्यासेज हो। अहिले नै त्यो नम्बर ब्लक गर्छु।",
+                    "zh": "哇，对，绝对是钓鱼短信。我现在就把那个号码拉黑。",
+                    "ko": "헐, 맞네, 딱 피싱 문자네. 지금 바로 그 번호 차단할게."
                   }
                 }
               ],
@@ -1358,18 +1358,18 @@
             {
               "id": "l75-c2-t1",
               "who": "Emma",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Whoa, a bank caller just asked for my texted security code.",
-              "spokenText": "Whoa, a bank caller just asked for my texted security code.",
+              "en": "Whoa, someone from my bank is asking for the security code they just texted me.",
+              "spokenText": "Whoa, someone from my bank is asking for the security code they just texted me.",
               "highlights": [],
+              "avatar": "emma",
               "meaning": {
-                "en": "Whoa, a bank caller just asked for my texted security code.",
-                "ja": "ちょっと待って、銀行を名乗る人から電話がきて、SMSの認証コードを聞かれたんだけど。",
-                "ne": "ओहो, बैंकबाट भन्दै कसैले मलाई भर्खर म्यासेजमा आएको सेक्युरिटी कोड पो माग्यो।",
-                "zh": "天哪，电话里自称银行的人刚问我要短信验证码。",
-                "ko": "어? 방금 은행이라고 전화 왔는데, 문자로 온 보안 코드를 불러 달래."
+                "en": "Whoa, someone from my bank is asking for the security code they just texted me.",
+                "ja": "えっ、銀行の人だって名乗る相手から、今SMSで届いたセキュリティコードを教えてって言われてるんだけど。",
+                "ne": "ओहो, मेरो बैंकबाटै हो भन्दै कसैले भर्खरै म्यासेजमा आएको सेक्युरिटी कोड माग्दै छ नि।",
+                "zh": "哎，有个自称银行的人找我要刚才短信发给我的安全验证码。",
+                "ko": "어, 내 은행 직원이라는 사람이 방금 문자로 온 보안 코드를 알려달라는데."
               }
             },
             {
@@ -1899,16 +1899,16 @@
     },
     {
       "id": "l75-vp-12",
-      "en": "Delete texts with an unauthorized link right away.",
-      "spokenText": "Delete texts with an unauthorized link right away.",
+      "en": "Delete texts with a suspicious link right away.",
+      "spokenText": "Delete texts with a suspicious link right away.",
       "practiceKind": "vocab",
-      "vocabWord": "unauthorized link",
-      "vocabWordSpoken": "unauthorized link",
+      "vocabWord": "suspicious link",
+      "vocabWordSpoken": "suspicious link",
       "vocabShortGloss": {
-        "ja": "非公式・不審なリンク",
-        "ne": "नक्कली वेब लिङ्क",
-        "zh": "非官方链接",
-        "ko": "출처 불명 링크"
+        "ja": "不審なリンク",
+        "ne": "अनाधिकृत लिंक",
+        "zh": "可疑非法链接",
+        "ko": "비공식 링크"
       },
       "vocabMeaningEn": "an untrusted or fake web link not sent from an official company domain",
       "vocabTopicSlug": "pharmacy-safety",
@@ -1916,10 +1916,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Lost Items & Scams",
-        "ja": "落とし物と詐欺対策",
-        "ne": "हराएको सामान र स्क्याम",
-        "zh": "失物与防骗词汇",
-        "ko": "분실물과 사기 예방"
+        "ja": "忘れ物・詐欺対策",
+        "ne": "हराएका सामान र ठगी",
+        "zh": "失物与防诈词",
+        "ko": "분실물·스캠 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: unauthorized link",
@@ -1930,10 +1930,10 @@
       },
       "meaning": {
         "en": "an untrusted or fake web link not sent from an official company domain",
-        "ja": "企業の正規ドメインから送られたものではない、信頼できない偽のURL",
-        "ne": "कम्पनीको अफिसियल वेबसाइटको नभएको शङ्कास्पद वा नक्कली लिङ्क",
-        "zh": "并非来自机构官方域名、来源不明的假网页链接",
-        "ko": "공식 도메인이 아닌 신뢰할 수 없는 가짜 웹 링크"
+        "ja": "公式ドメインではない怪しいURL・未承認の偽リンク",
+        "ne": "आधिकारिक वेबसाइटको नभई शंकास्पद र नक्कली वेब लिंक",
+        "zh": "非官方域名发来、未经授权的可疑网页链接",
+        "ko": "공식 사이트 주소가 아닌 출처 불명의 수상한 링크"
       },
       "scene": "phone-call",
       "seed": 86,
@@ -1987,8 +1987,8 @@
       "spokenText": "Hi! I think I left my AirPods on the patio earlier.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Let me check Lost and Found! What does it look like, and where were you sitting?",
-        "spokenText": "Let me check Lost and Found! What does it look like, and where were you sitting?"
+        "en": "Let me check Lost and Found! What do they look like, and which table were you at?",
+        "spokenText": "Let me check Lost and Found! What do they look like, and which table were you at?"
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -2022,8 +2022,8 @@
       "spokenText": "Has anyone turned them in to Lost and Found?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Let me check Lost and Found! What does it look like, and where were you sitting?",
-        "spokenText": "Let me check Lost and Found! What does it look like, and where were you sitting?"
+        "en": "Let me check Lost and Found! What do they look like, and which table were you at?",
+        "spokenText": "Let me check Lost and Found! What do they look like, and which table were you at?"
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -2146,8 +2146,8 @@
     },
     {
       "id": "l75-p-3",
-      "en": "What does the missing item look like, and where were you sitting?",
-      "spokenText": "What does the missing item look like, and where were you sitting?",
+      "en": "What does it look like, and roughly where were you sitting?",
+      "spokenText": "What does it look like, and roughly where were you sitting?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "It's a black leather cardholder - we were at the corner booth.",
@@ -2156,24 +2156,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Lost & Stolen Items",
-        "ja": "落とし物・盗難",
-        "ne": "हराएको र चोरीको सामान",
-        "zh": "失物与报案",
-        "ko": "분실물·도난 신고"
+        "ja": "忘れ物と盗難届",
+        "ne": "छुटेका र चोरिएका सामान",
+        "zh": "失物与被盗报案",
+        "ko": "분실물과 도난 신고"
       },
       "contextCue": {
         "en": "Describing the item & leaving callback info - Color, material, and where you sat make your item unmistakable if staff find it later.",
-        "ja": "特徴を伝え、連絡先を残す（色と素材に加えて「角のボックス席」のような目印を添えると、後から見つかったときにも他人の物と取り違えられにくくなります。その場でなければ、\"in case it turns up\" で連絡先を残しておくのが確実です。）",
-        "ne": "सामानको विवरण बताउँदा र नम्बर छोड्दा (सामानको रङ, केबाट बनेको हो र कुन टेबलतिर बस्नुभएको थियो भन्ने खुलाइदिनुस्। पछि स्टाफले भेट्टाउँदा पनि तपाईंको सामान हो भनेर ठ्याक्कै चिनिन्छ।)",
-        "zh": "描述失物特征并留下联系方式（描述时把颜色、材质和物品名称一起报出来，再加上具体座位，就算店员晚点才收拾到，也能一眼确认是你的。留电话时用“in case it turns up”，比“if you find it”听起来更委婉、不给店员施压。）",
-        "ko": "물건 특징 설명하고 연락처 남기기 (색상과 소재, 앉았던 자리를 함께 알려 주면 직원이 나중에 발견해도 바로 주인을 알아볼 수 있어요. \"in case it turns up\"은 '혹시라도 나오면'이라는 뜻으로 연락처를 남길 때 아주 유용해요.)"
+        "ja": "持ち物の特徴を伝え、見つかったとき用の連絡先を残す（色や素材と座っていた席を添えておくと、後で見つかったときにすぐ連絡をもらえます。）",
+        "ne": "सामानको हुलिया बताउने र भेटिएमा खबर गर्न नम्बर छोड्ने (रङ, बनावट र बसेको ठाउँ बताउँदा पछि भेटिए पनि स्टाफले सजिलै चिन्न सक्छन्।)",
+        "zh": "描述遗失物品外观并留下联系电话（说清颜色材质和当时坐的位置，哪怕打烊清扫时找到也能立刻对上号。）",
+        "ko": "분실물 생김새를 설명하고 연락처 남겨 두기 (색상·재질과 앉았던 자리를 알려 두면 나중에 나왔을 때도 바로 연락받기 쉬워요.)"
       },
       "meaning": {
-        "en": "Describing the item & leaving callback info",
-        "ja": "落とし物はどのような特徴のもので、どのあたりのお席でしたか？",
-        "ne": "हराएको सामान कस्तो खालको छ, अनि हजुर कतातिर बस्नुभएको थियो?",
-        "zh": "您丢的东西长什么样，刚才坐在哪个位置？",
-        "ko": "두고 가신 물건이 어떻게 생겼고, 어느 자리에 앉으셨어요?"
+        "en": "What does it look like, and roughly where were you sitting?",
+        "ja": "どんな見た目ですか？あと、だいたいどの辺りに座っていましたか？",
+        "ne": "त्यो कस्तो देखिन्छ, अनि तपाईं अन्दाजी कतातिर बस्नुभएको थियो?",
+        "zh": "它长什么样，您大概坐在哪个位置？",
+        "ko": "어떻게 생겼고, 대충 어느 쪽에 앉아 계셨어요?"
       },
       "scene": "phone-call",
       "seed": 93,
@@ -2600,30 +2600,30 @@
     },
     {
       "id": "l75-r-10",
-      "en": "Take me off your list.",
-      "spokenText": "Take me off your list.",
+      "en": "I'm not sharing any codes. Goodbye.",
+      "spokenText": "I'm not sharing any codes. Goodbye.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Scams & Card Freeze",
-        "ja": "詐欺対策とカード停止",
-        "ne": "स्क्याम र कार्ड फ्रिज",
-        "zh": "防骗与锁卡",
-        "ko": "피싱 차단·카드 정지"
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
       },
       "contextCue": {
         "en": "When someone says \"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\" (Real banks never call unexpectedly asking for a texted 2FA code. Hang up and dial the number on the back of your card.)",
-        "ja": "「This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.」と言われたときの返事（日本語の感覚だと相手を遮って電話を切るのをためらいがちですが、本物の銀行が突然電話して2段階認証コードを聞き出すことはありません。議論せず \"No thanks\" で切って、カード裏面の公式番号へかけ直しましょう。）",
-        "ne": "\"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\" भन्दा फर्काउने जवाफ (सक्कली बैंकले कहिल्यै अचानक फोन गरेर म्यासेजमा आएको 2FA वा ओटीपी कोड माग्दैन। 'No thanks, I'm going to hang up' भनेर फोन काट्नु असभ्य मानिँदैन; ढुक्कले काटेर कार्डपछाडिको अफिसियल नम्बरमा आफैँ कल गर्नुस्।)",
-        "zh": "当对方说“This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.”时的回应（正规银行绝不会主动来电索要 2FA 短信验证码。别不好意思直接挂电话，扔一句“I'm going to hang up and call my bank directly.”，再照着银行卡背面的官方号码打回去核实，干脆又稳妥。）",
-        "ko": "\"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\"라고 말을 걸어왔을 때의 대답 (진짜 은행은 먼저 전화를 걸어 문자로 온 2단계 인증번호를 절대 묻지 않아요. 예의 차리느라 길게 대답하지 말고 바로 끊은 뒤 카드 뒷면 번호로 직접 걸어 확인하세요.)"
+        "ja": "「This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.」と言われたときの返事（本物の銀行が突然電話してきてSMS認証コードを求めることは絶対にありません。切ってカード裏面の番号へかけ直しましょう。）",
+        "ne": "\"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\" भन्दा फर्काउने जवाफ (सक्कली बैंकले कहिल्यै अचानक फोन गरेर २FA कोड माग्दैन। फोन काटेर कार्डपछाडिको नम्बरमा आफैँ कल गर्नुहोस्।)",
+        "zh": "当对方说“This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.”时的回应（真正的银行绝不会突然来电索要短信验证码。直接挂断并自己拨打银行卡背面的电话最安全。）",
+        "ko": "\"This is Fraud Prevention - read me the 2FA code we just texted or your account freezes.\"라고 말을 걸어왔을 때의 대답 (진짜 은행은 절대 먼저 전화해 2FA 인증번호를 묻지 않아요. 끊고 카드 뒷면 공식 번호로 직접 거세요.)"
       },
       "meaning": {
-        "en": "Shutting down scam calls & 2FA code requests",
-        "ja": "連絡先リストから外してください。",
-        "ne": "मेरो नम्बर हजुरहरूको लिस्टबाट हटाइदिनुस्।",
-        "zh": "把我的号码从你们名单里删掉。",
-        "ko": "발신 목록에서 제 번호 빼 주세요."
+        "en": "I'm not sharing any codes. Goodbye.",
+        "ja": "コードを教えるつもりはありません。失礼します。",
+        "ne": "म कुनै पनि कोड दिन्नँ। नमस्ते।",
+        "zh": "我不会提供任何验证码的。再见。",
+        "ko": "어떤 번호도 알려드릴 수 없습니다. 끊겠습니다."
       },
       "scene": "phone-call",
       "seed": 107,
@@ -2666,8 +2666,8 @@
     },
     {
       "id": "l75-p-9",
-      "en": "Don't tap that clickbait or unauthorized link - let's report it.",
-      "spokenText": "Don't tap that clickbait or unauthorized link, let's report it.",
+      "en": "Don't tap that suspicious link. Delete and report it.",
+      "spokenText": "Don't tap that suspicious link. Delete and report it.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Good catch! Let me delete and report it right now.",
@@ -2676,24 +2676,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Scams & Card Freeze",
-        "ja": "詐欺対策とカード停止",
-        "ne": "स्क्याम र कार्ड फ्रिज",
-        "zh": "防骗与锁卡",
-        "ko": "피싱 차단·카드 정지"
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
       },
       "contextCue": {
         "en": "Calling out phishing texts, clickbait & unauthorized links - Fake toll, package, and tax texts create fake urgency so you tap an unauthorized link before checking the URL.",
-        "ja": "詐欺SMSや不審なリンクを見抜く（未払いの通行料や不在通知、税金の督促を装うSMSは、URLを確認する余裕を奪ってリンクを踏ませるのが定番の手口です。違和感があれば開かずに削除・通報するのが鉄則です。）",
-        "ne": "फिसिङ म्यासेज, क्लिकबेट र नक्कली लिङ्क चिन्दा (सडकको टोल शुल्क, पार्सल वा कर तिर्न बाँकी छ भन्दै आउने नक्कली म्यासेजले हतार देखाएर URL नहेरी लिङ्क थिच्न उक्साउँछन्। कुनै पनि लिङ्कमा थिच्नुअघि पठाउने नम्बर र वेबसाइटको नाम राम्ररी चेक गर्नुस्।)",
-        "zh": "识破钓鱼短信、标题党与假链接（假冒高速缴费、快递滞留或退税的短信，最爱用“马上过期”“立即罚款”制造焦虑，专门骗你在核实网址前手滑点开“unauthorized link”。）",
-        "ko": "친구랑 피싱 문자·수상한 링크 거르기 (택배·통행료·세금 미납 문자는 급한 마음을 부추겨 주소를 확인하기도 전에 링크를 누르게 만들어요. 참고로 한국에서 말하는 보이스피싱은 영어에서 \"scam call\", 가짜 링크 문자는 phishing이라고 부르면 현지에서도 바로 통해요.)"
+        "ja": "偽SMSや釣りリンクを見抜いてブロック・通報する（偽の配送通知や料金請求SMSは「今すぐ確認」と焦らせて不審なリンクを押させようとします。）",
+        "ne": "फिसिङ, क्लिकबेट र अनाधिकृत लिंक चिनेर रिपोर्ट गर्दा (नक्कली पार्सल, टोल वा कर म्यासेजले हतार देखाएर अनाधिकृत लिंक थिच्न लगाउन खोज्छन्।)",
+        "zh": "识破钓鱼短信、诱骗标题与可疑链接并举报（假冒快递、高速费或税务的短信往往制造紧迫感，诱使你没看清网址就误点。）",
+        "ko": "피싱 문자·낚시 링크 걸러내고 신고하기 (가짜 택배·통행료·세금 문자는 급한 척하며 확인 없이 비공식 링크를 누르게 유도해요.)"
       },
       "meaning": {
-        "en": "Calling out phishing texts, clickbait & unauthorized links",
-        "ja": "そういう釣りリンクや公式じゃないURLはタップしないで、通報しておこう。",
-        "ne": "त्यो क्लिकबेट वा नक्कली लिङ्कमा नथिच है, बरु यसलाई रिपोर्ट गरौँ।",
-        "zh": "别点那种标题党或者来路不明的链接，赶紧举报了吧。",
-        "ko": "저런 낚시성 제목이나 출처 모르는 링크는 누르지 말고 신고하자."
+        "en": "Don't tap that suspicious link. Delete and report it.",
+        "ja": "その怪しいリンクは押さないで。削除して通報しよう。",
+        "ne": "त्यो शंकास्पद लिङ्क नथिच्नुस्। डिलिट गरेर रिपोर्ट गर्नुस्।",
+        "zh": "别点那个可疑链接，直接删掉并举报。",
+        "ko": "그 수상한 링크 누르지 마세요. 삭제하고 신고하세요."
       },
       "scene": "phone-call",
       "seed": 109,
@@ -2732,30 +2732,30 @@
     },
     {
       "id": "l75-r-12",
-      "en": "Whoa, yeah - definitely a scam call. Blocking that number now.",
-      "spokenText": "Whoa, yeah, definitely a scam call. Blocking that number now.",
+      "en": "Whoa, yeah, definitely a phishing text. Blocking that number now.",
+      "spokenText": "Whoa, yeah, definitely a phishing text. Blocking that number now.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Scams & Card Freeze",
-        "ja": "詐欺対策とカード停止",
-        "ne": "स्क्याम र कार्ड फ्रिज",
-        "zh": "防骗与锁卡",
-        "ko": "피싱 차단·카드 정지"
+        "ja": "詐欺対策とカード凍結",
+        "ne": "ठगी सुरक्षा र कार्ड लक",
+        "zh": "防诈与锁卡",
+        "ko": "스캠 차단과 카드 정지"
       },
       "contextCue": {
         "en": "When someone says \"Look at that weird link - this text is definitely a phishing scam.\" (Fake toll, package, and tax texts create fake urgency so you tap an unauthorized link before checking the URL.)",
-        "ja": "「Look at that weird link - this text is definitely a phishing scam.」と言われたときの返事（未払いの通行料や不在通知、税金の督促を装うSMSは、URLを確認する余裕を奪ってリンクを踏ませるのが定番の手口です。違和感があれば開かずに削除・通報するのが鉄則です。）",
-        "ne": "\"Look at that weird link - this text is definitely a phishing scam.\" भन्दा फर्काउने जवाफ (सडकको टोल शुल्क, पार्सल वा कर तिर्न बाँकी छ भन्दै आउने नक्कली म्यासेजले हतार देखाएर URL नहेरी लिङ्क थिच्न उक्साउँछन्। कुनै पनि लिङ्कमा थिच्नुअघि पठाउने नम्बर र वेबसाइटको नाम राम्ररी चेक गर्नुस्।)",
-        "zh": "当对方说“Look at that weird link - this text is definitely a phishing scam.”时的回应（假冒高速缴费、快递滞留或退税的短信，最爱用“马上过期”“立即罚款”制造焦虑，专门骗你在核实网址前手滑点开“unauthorized link”。）",
-        "ko": "\"Look at that weird link - this text is definitely a phishing scam.\"라고 말을 걸어왔을 때의 대답 (택배·통행료·세금 미납 문자는 급한 마음을 부추겨 주소를 확인하기도 전에 링크를 누르게 만들어요. 참고로 한국에서 말하는 보이스피싱은 영어에서 \"scam call\", 가짜 링크 문자는 phishing이라고 부르면 현지에서도 바로 통해요.)"
+        "ja": "「Look at that weird link - this text is definitely a phishing scam.」と言われたときの返事（偽の配送通知や料金請求SMSは「今すぐ確認」と焦らせて不審なリンクを押させようとします。）",
+        "ne": "\"Look at that weird link - this text is definitely a phishing scam.\" भन्दा फर्काउने जवाफ (नक्कली पार्सल, टोल वा कर म्यासेजले हतार देखाएर अनाधिकृत लिंक थिच्न लगाउन खोज्छन्।)",
+        "zh": "当对方说“Look at that weird link - this text is definitely a phishing scam.”时的回应（假冒快递、高速费或税务的短信往往制造紧迫感，诱使你没看清网址就误点。）",
+        "ko": "\"Look at that weird link - this text is definitely a phishing scam.\"라고 말을 걸어왔을 때의 대답 (가짜 택배·통행료·세금 문자는 급한 척하며 확인 없이 비공식 링크를 누르게 유도해요.)"
       },
       "meaning": {
-        "en": "Calling out phishing texts, clickbait & unauthorized links",
-        "ja": "うわ、本当だ。完全に詐欺電話だね。今すぐこの番号をブロックするよ。",
-        "ne": "ओहो, हो त नि, पक्का स्क्याम कल रहेछ। त्यो नम्बर अहिले नै ब्लक गर्छु।",
-        "zh": "天哪，还真是诈骗电话，我现在就把这号码拉黑。",
-        "ko": "어, 맞네. 완전 사기 전화다. 이 번호 지금 바로 차단할게."
+        "en": "Whoa, yeah, definitely a phishing text. Blocking that number now.",
+        "ja": "うわ、ほんとだ、完全にフィッシングSMSだね。今すぐその番号ブロックするよ。",
+        "ne": "ओहो, हो त नि, पक्कै पनि फिसिङ म्यासेज हो। अहिले नै त्यो नम्बर ब्लक गर्छु।",
+        "zh": "哇，对，绝对是钓鱼短信。我现在就把那个号码拉黑。",
+        "ko": "헐, 맞네, 딱 피싱 문자네. 지금 바로 그 번호 차단할게."
       },
       "scene": "phone-call",
       "seed": 111,

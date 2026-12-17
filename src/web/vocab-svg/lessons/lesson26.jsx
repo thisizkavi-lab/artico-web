@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {beliefs26Motion} from './beliefs26Motion'
+import Beliefs26Context from './Beliefs26Context'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -1768,5 +1771,14 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for(const [term,scene] of Object.entries(beliefs26Motion))
+ LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
+
+for(const kind of [
+ 'belief / beliefs (plural)','believe in something','set of beliefs','unshakable belief','good omen','bad omen',
+ 'beginner’s luck',"beginner's luck",'pure luck','stroke of luck','fact','opinion','evidence','reason','drop a hint',
+ 'gossip','rumor','lie','start a rumor','tattletale','tell a white lie','telltale',
+]) LESSON_VECTORS[kind]=()=> <Beliefs26Context kind={kind}/>
 
 export default LESSON_VECTORS

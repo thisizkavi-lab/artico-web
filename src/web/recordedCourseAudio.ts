@@ -1,16 +1,32 @@
+import type { VoiceGender } from './voicePreference';
+import {
+  getProtoRecordedClip,
+  isPragmaticProtoEnabled,
+  loadPragmaticProtoAudio,
+} from './social-fluency/lib/pragmaticPrototype';
+
 type ClipEntry = [transcript: string, asset: string, seconds: number];
+
+export interface SceneEntry {
+  id?: string;
+  ambienceId?: string;
+  [key: string]: unknown;
+}
 
 interface RecordingGroup {
   schema: 1;
   complete: boolean;
   clips: Record<string, ClipEntry>;
-  scenes?: Record<string, { ambienceId?: string }>;
+  scenes?: Record<string, SceneEntry>;
 }
 
 export interface RecordedClip {
   url: string;
   seconds: number;
+  fallbackUrl?: string;
 }
+
+const SAFE_AMBIENCE_ID = /^[a-z0-9][a-z0-9_-]{0,63}$/;
 
 const base = `${import.meta.env?.BASE_URL ?? '/'}audio/artico-course/v1/`;
 const groups = new Map<string, RecordingGroup>();
@@ -30,6 +46,9 @@ export function groupForSocialRecording(recordingId: string): string | null {
 }
 
 export function loadRecordingGroup(group: string): Promise<RecordingGroup | null> {
+  if (isPragmaticProtoEnabled()) {
+    void loadPragmaticProtoAudio();
+  }
   const current = groups.get(group);
   if (current?.complete) return Promise.resolve(current);
   const pending = loadingGroups.get(group);
@@ -54,15 +73,41 @@ export function isRecordingGroupComplete(group: string): boolean {
   return groups.get(group)?.complete === true;
 }
 
-export function recordedClip(group: string, key: string, transcript?: string): RecordedClip | null {
-  const entry = groups.get(group)?.clips[key];
-  if (!Array.isArray(entry) || (transcript !== undefined && transcript !== entry[0])) return null;
-  const [, asset, seconds] = entry;
-  if (!/^clips\/[a-f0-9]{2}\/[a-f0-9]{24}-[a-f0-9]{12}\.mp3$/.test(asset)) return null;
-  return { url: base + asset, seconds };
-}
+export function recordedClip(
+  group: string,
+  key: string,
+  transcript?: string,
+  voiceGender?: VoiceGender
+): RecordedClip | null {
+  const protoOverride = getProtoRecordedClip(key, transcript);
+  if (protoOverride) return protoOverride;
+  const clips = groups.get(group)?.clips;
+  if (!clips) return null;
 
-const SAFE_AMBIENCE_ID = /^[a-z0-9][a-z0-9_-]{0,63}$/;
+  const lookup = (clipKey: string): RecordedClip | null => {
+    const entry = clips[clipKey];
+    if (!Array.isArray(entry) || (transcript !== undefined && transcript !== entry[0])) return null;
+    const [, asset, seconds] = entry;
+    if (typeof asset !== 'string' || !Number.isFinite(seconds) || seconds <= 0) return null;
+    if (!/^clips\/[a-f0-9]{2}\/[a-f0-9]{24}-[a-f0-9]{12}\.mp3$/.test(asset)) return null;
+    return { url: base + asset, seconds };
+  };
+
+  const original = lookup(key);
+  // Only teaching clips have variants. Timed conversations and emails retain
+  // their cast recordings even if a preference is accidentally passed in.
+  if (!voiceGender || /^l\d+-c\d+-/.test(key)) return original;
+  // Vocabulary callers use the word as the key and do not pass a transcript.
+  // A mislabelled variant must never substitute a different word or sentence.
+  if (transcript === undefined && (!original || clips[key]?.[0] !== clips[`${key}__${voiceGender}`]?.[0])) {
+    return original;
+  }
+  const selected = lookup(`${key}__${voiceGender}`);
+  if (!selected) return original;
+  return original && selected.url !== original.url
+    ? { ...selected, fallbackUrl: original.url }
+    : selected;
+}
 
 export function recordedSceneAmbienceId(group: string, sceneId: string): string | null {
   const raw = groups.get(group)?.scenes?.[sceneId]?.ambienceId;

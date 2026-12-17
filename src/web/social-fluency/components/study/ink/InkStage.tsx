@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { isPragmaticProtoEnabled } from '../../../lib/pragmaticPrototype';
 import { getLiveSpeechSync } from '../../../lib/speech';
 import type { ActorScreenAnchor3D, Stage3DWorldProps } from '../stage3d/Stage3DWorld';
 import LittlePrinceStage from '../little-prince/LittlePrinceStage';
@@ -10,21 +11,15 @@ type Props = Stage3DWorldProps & {
   stagingId: StagingId;
   seated?: boolean;
 };
-type AlignedTrack = Track & { words?: { word: string }[] };
-type Pack = { turns: Record<string, AlignedTrack> };
-// The published recordings alternate the same two actors in the opposite
-// order in four scenes. Choose the matching opening pose and camera rather
-// than triggering a choreographed gesture for the other script.
-const publishedFirstSpeakerIsReversed = new Set([
-  'l4-conv-1', 'l42-conv-2', 'l45-conv-2', 'l52-conv-2',
-]);
-const spokenKey = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '');
-function hasIdenticalSpeech(line: AlignedTrack | undefined, text: string) {
-  return Boolean(line?.words?.length && spokenKey(line.words.map(word => word.word).join(' ')) === spokenKey(text));
-}
+type Pack = { turns: Record<string, Track> };
 
 async function timing(blockId: string, signal: AbortSignal): Promise<Pack> {
   const prefix = import.meta.env?.BASE_URL ?? '/';
+  if (isPragmaticProtoEnabled()) {
+    const protoUrl = `${prefix}ink-stage/timings-proto/${blockId}.json?v=pass2`;
+    const protoRes = await fetch(protoUrl, { signal });
+    if (protoRes.ok) return protoRes.json();
+  }
   const localUrl = `${prefix}ink-stage/timings/${blockId}.json`;
   const primary = await fetch(localUrl, { signal });
   if (primary.ok) return primary.json();
@@ -79,21 +74,14 @@ export default function InkStage(props: Props) {
         const id = p.activeTurnKey.split(':').pop()!;
         const line = pack.turns[id];
         if (id !== lastTurn) { lastTurn = id; t = 0; }
-        const matchesRecording = hasIdenticalSpeech(line, p.activeSpokenText);
-        const live = getLiveSpeechSync(!matchesRecording);
+        const live = getLiveSpeechSync(false);
         const active = p.isSpeechActive && live.isSpeaking && live.recordingId === id;
         if (active) {
           t = live.currentTimeSec ?? (p.turnProgressRef?.current ?? 0) * (line?.durationSec ?? 3.2);
         }
         const turnNum = Number(id.match(/(\d+)$/)?.[1] ?? id.slice(-1));
-        const reversed = publishedFirstSpeakerIsReversed.has(stagingId);
-        const directedTurn = reversed ? (turnNum % 2 ? turnNum + 1 : turnNum - 1) : turnNum;
-        const beat = evaluateStaging(stagingId, directedTurn, reversed ? 0 : t, motion.matches);
-        // Existing published audio can differ from an editorial reference
-        // alignment; use the actual speech envelope rather than a wrong track.
-        const speakerViseme = matchesRecording
-          ? mouthAt(line, t, active)
-          : !active || (live.energy ?? 0) < 0.12 ? 'sil' : (live.energy ?? 0) > 0.42 ? 'aa' : 'E';
+        const beat = evaluateStaging(stagingId, turnNum, t, motion.matches);
+        const speakerViseme = mouthAt(line, t, active);
         const listenerViseme = active && beat.listenerViseme ? beat.listenerViseme : 'sil';
         const allActors = [...p.leftActors, ...p.rightActors];
         const activeActor = allActors.find(a => a.isCurrentSpeaker);

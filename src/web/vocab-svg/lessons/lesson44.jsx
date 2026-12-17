@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Travel44Art,travel44StaticTerms} from './Travel44Context'
+import {travel44Motion} from './travel44Motion.js'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -2257,6 +2260,8 @@ export const LESSON_VECTORS = {
       <path d="M 169 63 Q 173 66 176 63" fill="none" stroke={INK} strokeWidth="1.7" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(travel44StaticTerms.map(kind=>[kind,()=> <Travel44Art kind={kind}/>])),
+  ...Object.fromEntries(Object.entries(travel44Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

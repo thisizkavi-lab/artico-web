@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {table32Motion} from './table32Motion'
+import Table32Context, {table32IllustratedTerms} from './Table32Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -1951,6 +1954,8 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(Object.entries(table32Motion).map(([term, scene]) => [term, (_uid, _term, still) => <RoutineCanvas scene={scene} still={still} />])),
+  ...Object.fromEntries(table32IllustratedTerms.map(kind => [kind, () => <Table32Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

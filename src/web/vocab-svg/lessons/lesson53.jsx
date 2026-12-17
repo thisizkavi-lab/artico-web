@@ -1,4 +1,5 @@
 import React from 'react'
+import {Environment53Art,environment53Terms} from './Environment53Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -1594,6 +1595,7 @@ export const LESSON_VECTORS = {
       <text x="241" y="137" textAnchor="middle" fill="#991b1b" fontSize="15" fontWeight="800">0</text>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(environment53Terms.map(kind=>[kind,()=> <Environment53Art kind={kind}/>])),
 }
 
 export default LESSON_VECTORS

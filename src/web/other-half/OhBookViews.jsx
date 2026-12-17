@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { useLanguage } from '../Language'
 import { UI_STRINGS } from '../social-fluency/lib/i18n'
 import Glyph from '../Glyph'
+import { ToneScene, jumpToGuide } from './OhGuideOrientation'
 import { guideLabel, guideSteps, topicGroups, topicHint, topics } from './guide'
 import { CONVERSATION_PRINCIPLES } from '../ConversationPrinciples'
 import { speak, stopSpeech } from '../social-fluency/lib/speech'
@@ -456,13 +457,42 @@ export function OhStartHereView({ focusIntro = false }) {
   const opening = 'Is it just me, or is it freezing in here?'
   const replies = ['I’m cold too.', 'Want me to close the window?']
 
-  return (
-    <OhShell activeId="start">
+  if (focusIntro) return (
+    <OhShell activeId="about">
       <header className="path-heading">
-        <h1>{label('title')}</h1>
+        <h1>{label('about')}</h1>
         <p>{label('lead')}</p>
       </header>
+      <section className="ohb-about-panel" lang="en">
+        <h2>Recognition, not imitation.</h2>
+        <p>These examples focus on American English. You can understand slang or a regional expression and still choose a different way to say it.</p>
+        <ol className="ohb-about-list">
+          <li>Listen for a word, a pause or a change in pitch.</li>
+          <li>Ask who is talking and what’s happening around them.</li>
+          <li>Think of two things they could mean. What would help you tell them apart?</li>
+          <li>Try a reply that feels natural to you. Ask if you’re unsure.</li>
+        </ol>
+      </section>
+    </OhShell>
+  )
 
+  return (
+    <OhShell activeId="start">
+      <div className="ohb-guide-hero">
+        <header className="path-heading ohb-guide-header">
+          <p className="ohb-guide-kicker">{label('optional')}</p>
+          <h1>{label('title')}</h1>
+          <p>{label('lead')}</p>
+          <div className="ohb-guide-actions">
+            <a href={guideSteps[0].href}>{label('startTopic')} <Glyph name="arrow" size={18} /></a>
+            <button type="button" onClick={() => jumpToGuide('course-map')}>{label('browse')} <Glyph name="chevron" size={17} /></button>
+          </div>
+        </header>
+        <ToneScene label={label} />
+      </div>
+
+      <details className="ohb-guide-reply">
+        <summary>{label('tryReply')} <Glyph name="chevron" size={18} /></summary>
       <section className="ohb-demo" aria-labelledby="ohb-sample">
         <div className="ohb-demo-art">
           <OhSceneArt scene="start" />
@@ -488,6 +518,7 @@ export function OhStartHereView({ focusIntro = false }) {
           {reply !== null && label(reply === 0 ? 'literal' : 'reply')}
         </div>
       </section>
+      </details>
 
       {resume && (
         <a href={resume.href + (prefs.mode === 'practice' && resume.num ? '/practice' : '')} className="ohb-resume">
@@ -495,9 +526,13 @@ export function OhStartHereView({ focusIntro = false }) {
         </a>
       )}
 
-      <section id="course-map" aria-labelledby="ohb-choose-h">
+      <section id="course-map" tabIndex={-1} aria-labelledby="ohb-choose-h">
         <h2 id="ohb-choose-h">{label('choose')}</h2>
-        <nav className="ohb-first-steps" aria-label={label('choose')}>
+        <div className="ohb-course-start">
+          <h3>{label('startHere')}</h3>
+          <p>{label('startOptional')}</p>
+        </div>
+        <nav className="ohb-first-steps" aria-label={label('startHere')}>
           {guideSteps.slice(0, 2).map((step, i) => (
             <a key={step.id} href={step.href}>
               <span><Glyph name={i ? 'headphones' : 'book'} size={21} /></span>
@@ -506,26 +541,28 @@ export function OhStartHereView({ focusIntro = false }) {
             </a>
           ))}
         </nav>
-        {topicGroups.map(group => (
-          <section className="ohb-topic-section" key={group.name} aria-label={label(group.name)}>
-            <h3>{label(group.name)}</h3>
-            <div className="ohb-index">
-              {group.numbers.map(num => {
-                const item = topics.find(topic => topic.num === num)
-                return (
-                  <a key={item.id} href={item.href} className="ohb-topic-row">
-                    <span className="ohb-topic-num">{String(num).padStart(2, '0')}</span>
-                    <span className="ohb-topic-copy">
-                      <strong lang="en">{item.title}{num === 3 && ' · 18+'}</strong>
-                      <span>{topicHint(lang, item)}</span>
-                    </span>
-                    <Glyph name="chevronRight" size={18} />
-                  </a>
-                )
-              })}
-            </div>
-          </section>
-        ))}
+        <div className="ohb-guide-groups">
+          {topicGroups.map(group => (
+            <section className="ohb-topic-section" key={group.name} data-topic-group={group.name} aria-label={label(group.name)}>
+              <h3>{label(group.name)}</h3>
+              <div className="ohb-index">
+                {group.numbers.map(num => {
+                  const item = topics.find(topic => topic.num === num)
+                  return (
+                    <a key={item.id} href={item.href} className="ohb-topic-row">
+                      <span className="ohb-topic-num" aria-hidden="true">{String(num).padStart(2, '0')}</span>
+                      <span className="ohb-topic-copy">
+                        <strong lang="en">{item.title}{num === 3 && ' · 18+'}</strong>
+                        <span>{topicHint(lang, item)}</span>
+                      </span>
+                      <Glyph name="chevronRight" size={17} />
+                    </a>
+                  )
+                })}
+              </div>
+            </section>
+          ))}
+        </div>
       </section>
 
       <section className="ohb-topic-section">
@@ -541,18 +578,6 @@ export function OhStartHereView({ focusIntro = false }) {
         <a className="ohb-quiet-link" href="#/other-half/introduction">{label('about')}</a>
         <a className="ohb-quiet-link" href="#/lesson/146/study">146 · {label('vocabulary')}</a>
       </div>
-      {focusIntro && (
-        <section className="ohb-about-panel" lang="en">
-          <h3>Recognition, not imitation.</h3>
-          <p>These examples focus on American English. You can understand slang or a regional expression and still choose a different way to say it.</p>
-          <ol className="ohb-about-list">
-            <li>Listen for a word, a pause or a change in pitch.</li>
-            <li>Ask who is talking and what’s happening around them.</li>
-            <li>Think of two things they could mean. What would help you tell them apart?</li>
-            <li>Try a reply that feels natural to you. Ask if you’re unsure.</li>
-          </ol>
-        </section>
-      )}
     </OhShell>
   )
 }
@@ -1455,6 +1480,8 @@ export function OhChapterBookView({ chapterNum, mode = 'study' }) {
   const { lang, label, ui } = useGuide()
   const ch = Number(chapterNum)
   const meta = CHAPTER_BOOK_META[ch] || CHAPTER_BOOK_META[1]
+  const topic = topics.find(item => item.num === ch)
+  const target = part => `ohb-ch-${ch}-${part}`
   const sceneObj = OTHER_HALF_SCENES[ch]?.[0]
   const phrases = OTHER_HALF_PRACTICE[ch]?.phrases || []
   const speech = useOhSpeech()
@@ -1499,6 +1526,7 @@ export function OhChapterBookView({ chapterNum, mode = 'study' }) {
         <div>
           <h1 lang="en">{meta.title}</h1>
           <p className="ohb-lesson-sub" lang="en">{meta.question}</p>
+          {topic && lang !== 'en' && <p className="ohb-lesson-purpose">{topicHint(lang, topic)}</p>}
         </div>
       </header>
 
@@ -1510,8 +1538,19 @@ export function OhChapterBookView({ chapterNum, mode = 'study' }) {
 
       {mode === 'practice' ? <SituationPractice chapter={ch} /> : (
       <>
+      <nav className="ohb-chapter-index" aria-label={label('inLesson')}>
+        <strong>{label('inLesson')}</strong>
+        {(sceneObj ? [['scene', 'sceneJump']] : []).concat([
+          ['pattern', 'patternJump'], ['try', 'tryJump'], ['detail', 'detailJump']
+        ]).map(([part, key]) => (
+          <button type="button" key={part} aria-controls={target(part)} onClick={() => {
+            if (part === 'detail' && !detailOpen) toggleDetail()
+            jumpToGuide(target(part))
+          }}>{label(key)}</button>
+        ))}
+      </nav>
       {sceneObj && (
-        <section className="ohb-scene-dialogue" aria-label="Conversation scene">
+        <section id={target('scene')} tabIndex={-1} className="ohb-scene-dialogue" aria-label={label('sceneJump')}>
           <div className="ohb-scene-col">
             <p className="ohb-scene-caption">{sceneObj.setting[lang] || sceneObj.setting.en}</p>
             <div className="ohb-scene-frame">
@@ -1595,7 +1634,7 @@ export function OhChapterBookView({ chapterNum, mode = 'study' }) {
 
       <hr className="ohb-rule" />
 
-      <section className="ohb-pattern-band" aria-labelledby={`ohb-pat-${ch}`}>
+      <section id={target('pattern')} tabIndex={-1} className="ohb-pattern-band" aria-labelledby={`ohb-pat-${ch}`}>
         <div className="ohb-pattern-copy">
           <h2 id={`ohb-pat-${ch}`}>{meta.patternHeading}</h2>
           <p>{meta.patternLead}</p>
@@ -1610,7 +1649,7 @@ export function OhChapterBookView({ chapterNum, mode = 'study' }) {
 
       <hr className="ohb-rule" />
 
-      <section className="ohb-try-grid" aria-label="Try it">
+      <section id={target('try')} tabIndex={-1} className="ohb-try-grid" aria-label={label('tryJump')}>
         <div className="ohb-try-left">
           <strong className="ohb-try-label">{label('tryIt')}</strong>
           <p>{meta.yourTurn.prompt}</p>
@@ -1628,7 +1667,7 @@ export function OhChapterBookView({ chapterNum, mode = 'study' }) {
         </div>
       </section>
 
-      <div className="ohb-bottom-bar">
+      <div id={target('detail')} tabIndex={-1} className="ohb-bottom-bar">
         <button
           type="button"
           className="ohb-detail-trigger"

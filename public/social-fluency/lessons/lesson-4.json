@@ -169,14 +169,14 @@
               "replies": [
                 {
                   "id": "l4-st-4",
-                  "en": "Oh yeah, let me say that again.",
-                  "spokenText": "Oh yeah, let me say that again.",
+                  "en": "Sure, I was just saying...",
+                  "spokenText": "Sure, I was just saying...",
                   "meaning": {
-                    "en": "Politely asking someone to repeat in noise",
-                    "ja": "あ、もちろんです。もう一度言いますね。",
-                    "ne": "ए हुन्छ, म फेरि भनिदिन्छु नि।",
-                    "zh": "哦好的，我再说一遍。",
-                    "ko": "아 네, 다시 말씀드릴게요."
+                    "en": "Sure, I was just saying...",
+                    "ja": "ああ、ええと、今言おうとしてたのは…",
+                    "ne": "अँ, म के भन्दै थिएँ भने...",
+                    "zh": "嗯，我刚才想说的是……",
+                    "ko": "네, 제가 하려던 말은..."
                   }
                 },
                 {
@@ -472,21 +472,21 @@
               "prompts": [
                 {
                   "id": "l4-st-11b",
-                  "en": "Could you text me the street address and ZIP code?",
-                  "spokenText": "Could you text me the street address and ZIP code?",
+                  "en": "Could you text me the full address with the ZIP code?",
+                  "spokenText": "Could you text me the full address with the ZIP code?",
                   "tag": {
                     "en": "Address / ZIP",
                     "ja": "住所・郵便番号",
-                    "ne": "ठेगाना / ZIP",
-                    "zh": "地址与邮编",
+                    "ne": "ठेगाना र पिन",
+                    "zh": "地址邮编",
                     "ko": "주소·우편번호"
                   },
                   "meaning": {
-                    "en": "Asking someone to text an address or ZIP code",
-                    "ja": "住所と郵便番号をメッセージで送ってもらえますか？",
-                    "ne": "मलाई पूरा ठेगाना र पोस्टल कोड (ZIP code) म्यासेज गरिदिनुहुन्छ?",
-                    "zh": "你能把具体地址和邮编发短信给我吗？",
-                    "ko": "도로명 주소랑 우편번호를 문자로 보내 주실 수 있어요?"
+                    "en": "Could you text me the full address with the ZIP code?",
+                    "ja": "郵便番号入りの正確な住所、メッセージで送ってもらえる？",
+                    "ne": "पिन कोडसहितको पूरा ठेगाना मलाई म्यासेज पठाइदिन सक्नुहुन्छ?",
+                    "zh": "你能把带邮编的完整地址发短信给我吗？",
+                    "ko": "우편번호까지 포함된 전체 주소 문자로 좀 보내주실래요?"
                   }
                 }
               ],
@@ -594,14 +594,14 @@
                 },
                 {
                   "id": "l4-st-17b",
-                  "en": "If it drops, just leave me a voicemail.",
-                  "spokenText": "If it drops, just leave me a voicemail.",
+                  "en": "If it drops, just text me.",
+                  "spokenText": "If it drops, just text me.",
                   "meaning": {
-                    "en": "When a phone or video call glitches",
-                    "ja": "もし切れたら、留守電に入れておいてください。",
-                    "ne": "कल काटियो भने मलाई भ्वाइसमेल (अडियो म्यासेज) छोडिदिनुस् है।",
-                    "zh": "要是断线了，直接给我语音留言就行。",
-                    "ko": "통화가 끊기면 음성 메시지 남겨 주세요."
+                    "en": "If it drops, just text me.",
+                    "ja": "通話が切れたら、メッセージして。",
+                    "ne": "कल काटियो भने मलाई म्यासेज गर है।",
+                    "zh": "要是断了，直接给我发消息就行。",
+                    "ko": "혹시 끊기면 그냥 문자 주세요."
                   }
                 }
               ]
@@ -627,89 +627,85 @@
             "ko": "장면 01"
           },
           "setting": {
-            "en": "Lunchtime at a noisy cafe. Jake tells Sabina where their dinner is tonight, and she double-checks the street name over the espresso machine.",
-            "ja": "ランチタイムのにぎやかなカフェでの一幕です。ジェイクが今夜のディナーの場所を伝えますが、エスプレッソマシンの音が大きく、サビナが通りの名前とスペルを聞き直します。",
-            "ne": "दिउँसो खाजा खाने बेला हल्लाखल्ला भएको क्याफेमा। जेकले सबिनालाई आज बेलुका डिनर खाने ठाउँको ठेगाना भन्छन्, अनि कफी मेसिनको आवाजबीच सबिना सडकको नाम पक्का गर्छिन्।",
-            "zh": "午饭时间，咖啡馆里特别吵。Jake 告诉 Sabina 今晚聚餐的地址，Sabina 在咖啡机的噪音里又跟他核对了一遍街名。",
-            "ko": "점심시간의 시끄러운 카페예요. 제이크가 오늘 저녁 먹을 식당 위치를 알려 주자, 친구 사비나가 에스프레소 머신 소음 속에서 거리 이름을 다시 확인해요."
+            "en": "Lunchtime at a noisy cafe. As they grab their coffees to go, Jake gives Sabina the address for tonight's dinner over the loud espresso machine.",
+            "ja": "昼どきの騒がしいカフェ。テイクアウトのコーヒーを受け取りながら、ジェイクはエスプレッソマシンの音越しに今夜のディナーの住所をサビナに伝える。",
+            "ne": "दिउँसोको हल्लाखल्ला भएको क्याफे। टेकअवे कफी लिँदै गर्दा, एस्प्रेसो मेसिनको चर्को आवाजबीच जेकले सबिनालाई आज बेलुकाको डिनरको ठेगाना दिन्छन्।",
+            "zh": "午间嘈杂的咖啡馆里。拿上外带咖啡时，杰克顶着意式咖啡机的轰鸣声，把今晚聚餐的地址告诉萨比娜。",
+            "ko": "점심시간, 시끄러운 카페. 테이크아웃 커피를 챙기며 제이크가 시끄러운 에스프레소 머신 소리 너머로 사비나에게 오늘 저녁 식사 장소 주소를 알려준다."
           },
           "turns": [
             {
               "id": "l4-c1-t1",
-              "who": "Sabina",
-              "avatar": "maya",
+              "who": "Jake",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Wait, what was that? Sorry, I didn't catch that last part.",
-              "spokenText": "Wait, what was that? Sorry, I didn't catch that last part.",
-              "highlights": [
-                "Wait, what was that?",
-                "Sorry, I didn't catch that last part."
-              ],
+              "en": "Let's meet there at six. It's at 42 Norris Street, next to the bakery.",
+              "spokenText": "Let's meet there at six. It's at 42 Norris Street, next to the bakery.",
+              "highlights": [],
+              "avatar": "maya",
               "meaning": {
-                "en": "Wait, what was that? Sorry, I didn't catch that last part.",
-                "ja": "ちょっと待って、今なんて言った？ごめん、最後のところ聞き取れなかった。",
-                "ne": "ए पख, के भन्यौ रे? सरी, मैले अन्तिमतिरको कुरा राम्ररी सुनिनँ।",
-                "zh": "等等，你刚说什么？不好意思，最后那部分我没听清。",
-                "ko": "어, 방금 뭐라고 했어? 미안, 마지막 부분을 못 들었어."
+                "en": "Let's meet there at six. It's at 42 Norris Street, next to the bakery.",
+                "ja": "6時に現地集合で。ノリス通り42番地、パン屋さんの隣だよ。",
+                "ne": "६ बजे त्यहीँ भेटौँ है। ४२ नोरिस स्ट्रीटमा छ, बेकरीको छेउमा।",
+                "zh": "我们六点在那儿见。地址是诺里斯街42号，面包店旁边。",
+                "ko": "거기서 6시에 만나요. 노리스 거리 42번지, 빵집 옆이에요."
               }
             },
             {
               "id": "l4-c1-t2",
-              "who": "Jake",
-              "avatar": "dan",
+              "who": "Sabina",
               "side": "left",
               "speakerIndex": 0,
-              "en": "The street address is 42 Norris Street, next to the bakery!",
-              "spokenText": "The street address is forty-two Norris Street, next to the bakery!",
+              "en": "Sorry, say that again? Is that M as in Mary, or N as in Nancy?",
+              "spokenText": "Sorry, say that again? Is that M as in Mary, or N as in Nancy?",
               "highlights": [
-                "street address"
+                "Sorry, say that again?",
+                "Is that M as in Mary, or N as in Nancy?"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "The street address is 42 Norris Street, next to the bakery!",
-                "ja": "住所はノリス通り42番地、パン屋さんの隣だよ！",
-                "ne": "ठेगाना चाहिँ 42 Norris Street हो, ठ्याक्कै बेकरीको छेउमा!",
-                "zh": "地址是 Norris 街 42 号，就在面包店旁边！",
-                "ko": "주소는 노리스 스트리트 42번지야, 빵집 바로 옆!"
+                "en": "Sorry, say that again? Is that M as in Mary, or N as in Nancy?",
+                "ja": "ごめん、もう一回言って？メアリーのM、それともナンシーのN？",
+                "ne": "सरी, फेरि भन त? Mary को M हो कि Nancy को N हो?",
+                "zh": "抱歉，能再说一遍吗？是 Mary 的 M，还是 Nancy 的 N？",
+                "ko": "죄송한데 다시 한 번만요? Mary 할 때 M이에요, 아니면 Nancy 할 때 N이에요?"
               }
             },
             {
               "id": "l4-c1-t3",
-              "who": "Sabina",
-              "avatar": "maya",
+              "who": "Jake",
               "side": "right",
               "speakerIndex": 1,
-              "en": "How do you spell that? Is that M as in Mary, or N as in Nancy?",
-              "spokenText": "How do you spell that? Is that M as in Mary, or N as in Nancy?",
+              "en": "Norris! N as in Nancy, N-O-R-R-I-S. I'll text it right over.",
+              "spokenText": "Norris! N as in Nancy, N-O-R-R-I-S. I'll text it right over.",
               "highlights": [
-                "How do you spell that?",
-                "Is that M as in Mary, or N as in Nancy?"
+                "N as in Nancy",
+                "I'll text it right over."
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "How do you spell that? Is that M as in Mary, or N as in Nancy?",
-                "ja": "スペルってどう書くの？MaryのM？それともNancyのN？",
-                "ne": "त्यसको स्पेलिङ के हो? Mary को M हो कि Nancy को N?",
-                "zh": "那个街名怎么拼？是 Mary 的 M，还是 Nancy 的 N？",
-                "ko": "철자가 어떻게 돼? Mary 할 때 M이야, Nancy 할 때 N이야?"
+                "en": "Norris! N as in Nancy, N-O-R-R-I-S. I'll text it right over.",
+                "ja": "ノリス！ナンシーのNで、N-O-R-R-I-S。すぐメッセージで送るね。",
+                "ne": "नोरिस! Nancy को N, N-O-R-R-I-S। म अहिल्यै म्यासेज पठाइहाल्छु।",
+                "zh": "是 Norris！Nancy 的 N，N-O-R-R-I-S。我马上发给你。",
+                "ko": "노리스요! Nancy의 N, N-O-R-R-I-S예요. 바로 문자로 보내드릴게요."
               }
             },
             {
               "id": "l4-c1-t4",
-              "who": "Jake",
-              "avatar": "dan",
+              "who": "Sabina",
               "side": "left",
               "speakerIndex": 0,
-              "en": "N as in Nancy - N-O-R-R-I-S. See you at six!",
-              "spokenText": "N as in Nancy, N O R R I S. See you at six!",
-              "highlights": [
-                "N as in Nancy"
-              ],
+              "en": "Awesome, thanks! See you at six.",
+              "spokenText": "Awesome, thanks! See you at six.",
+              "highlights": [],
+              "avatar": "dan",
               "meaning": {
-                "en": "N as in Nancy - N-O-R-R-I-S. See you at six!",
-                "ja": "NancyのNで、N、O、R、R、I、Sだよ。じゃあ6時にね！",
-                "ne": "Nancy को N हो, N-O-R-R-I-S। छ बजे भेटौँला नि!",
-                "zh": "是 Nancy 的 N，N-O-R-R-I-S。6 点见！",
-                "ko": "Nancy 할 때 N이야, N-O-R-R-I-S. 여섯 시에 봐!"
+                "en": "Awesome, thanks! See you at six.",
+                "ja": "助かる、ありがとう！じゃあ6時にね。",
+                "ne": "ल गज्जब, थ्याङ्क्स! ६ बजे भेटौँला।",
+                "zh": "太好了，谢啦！六点见。",
+                "ko": "좋아요, 고마워요! 6시에 봐요."
               }
             }
           ]
@@ -892,14 +888,14 @@
                 },
                 {
                   "id": "l4-st-23",
-                  "en": "Could you give me an example?",
-                  "spokenText": "Could you give me an example?",
+                  "en": "So you're saying...?",
+                  "spokenText": "So you're saying...?",
                   "meaning": {
-                    "en": "Double-checking that you understood right",
-                    "ja": "ひとつ例を教えてもらえますか？",
-                    "ne": "एउटा उदाहरण दिन सक्नुहुन्छ कि?",
-                    "zh": "你能给我举个例子吗？",
-                    "ko": "예를 하나 들어 주실 수 있어요?"
+                    "en": "So you're saying...?",
+                    "ja": "つまり、こういうこと…？",
+                    "ne": "भन्नाले तपाईंको कुरा...?",
+                    "zh": "所以你的意思是……？",
+                    "ko": "그러니까 말씀은...?"
                   }
                 }
               ],
@@ -995,14 +991,14 @@
                 },
                 {
                   "id": "l4-st-29",
-                  "en": "Oh, got it - thanks!",
-                  "spokenText": "Oh, got it, thanks!",
+                  "en": "Are you thinking of...?",
+                  "spokenText": "Are you thinking of...?",
                   "meaning": {
-                    "en": "When a word slips your mind mid-sentence",
-                    "ja": "あ、それそれ！ありがとう！",
-                    "ne": "ए अँ, बुझेँ, थ्याङ्क्स ल!",
-                    "zh": "哦，明白了，谢啦！",
-                    "ko": "아, 알겠어요, 고마워요!"
+                    "en": "Are you thinking of...?",
+                    "ja": "もしかして、思い浮かべてるのって…？",
+                    "ne": "तपाईंले भन्न खोज्नुभएको कतै...?",
+                    "zh": "你想的该不会是……？",
+                    "ko": "혹시 생각하시는 게...?"
                   }
                 }
               ]
@@ -1103,18 +1099,18 @@
             {
               "id": "l4-c2-t1",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "If it rains tomorrow, let's just play it by ear.",
-              "spokenText": "If it rains tomorrow, let's just play it by ear.",
+              "en": "So we're on for ten tomorrow. If it rains, let's just play it by ear.",
+              "spokenText": "So we're on for ten tomorrow. If it rains, let's just play it by ear.",
               "highlights": [],
+              "avatar": "dan",
               "meaning": {
-                "en": "If it rains tomorrow, let's just play it by ear.",
-                "ja": "もし明日雨だったら、成り行きにまかせようよ。",
-                "ne": "भोलि पानी पर्‍यो भने चाहिँ, त्यतिबेलै हेरेर मिलाऔँला ल।",
-                "zh": "要是明天下雨，我们就到时候看情况吧。",
-                "ko": "내일 비 오면 그냥 그때 상황 봐서 정하자."
+                "en": "So we're on for ten tomorrow. If it rains, let's just play it by ear.",
+                "ja": "じゃあ明日は10時ってことで。雨だったら、その時の状況で決めよう。",
+                "ne": "ल त भोलि १० बजे पक्का है। पानी पर्‍यो भने चाहिँ त्यतिबेलै अवस्था हेरेर गरौँला।",
+                "zh": "那咱们就定明天十点了。要是下雨的话，到时候再看情况吧。",
+                "ko": "그럼 내일 10시에 보는 거죠. 비 오면 그때 상황 봐서 정해요."
               }
             },
             {
@@ -1140,40 +1136,40 @@
             {
               "id": "l4-c2-t3",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Oh, it just means we decide tomorrow instead of locking plans now!",
-              "spokenText": "Oh, it just means we decide tomorrow instead of locking plans now!",
+              "en": "Oh, it just means we decide tomorrow morning instead of locking in plans tonight.",
+              "spokenText": "Oh, it just means we decide tomorrow morning instead of locking in plans tonight.",
               "highlights": [
                 "Oh, it just means"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Oh, it just means we decide tomorrow instead of locking plans now!",
-                "ja": "あ、今は予定を固めずに、明日になってから決めようってことだよ！",
-                "ne": "ए, यसको अर्थ खासमा अहिले नै प्लान पक्का नगरी भोलि नै डिसाइड गरौँ भन्न खोजेको नि!",
-                "zh": "哦，意思就是明天再定，不用现在就把计划定死！",
-                "ko": "아, 그냥 지금 못 박지 말고 내일 보고 정하자는 뜻이야!"
+                "en": "Oh, it just means we decide tomorrow morning instead of locking in plans tonight.",
+                "ja": "ああ、今夜のうちにガチガチに決めないで、明日の朝に様子を見て決めようってこと。",
+                "ne": "ए, यसको मतलब आज राति नै फिक्स नगरी भोलि बिहान हेरेर निर्णय गर्ने भनेको हो।",
+                "zh": "哦，就是今晚先不定死，明早看情况再决定的意思。",
+                "ko": "아, 오늘 밤에 딱 못 박지 말고 내일 아침에 상황 보고 정하자는 뜻이에요."
               }
             },
             {
               "id": "l4-c2-t4",
               "who": "Sabina",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Oh, got it - thanks! Just to double-check, do you mean text at ten?",
-              "spokenText": "Oh, got it, thanks! Just to double-check, do you mean text at ten?",
+              "en": "Oh, got it, thanks! Just to double-check, do you mean we'll text before ten?",
+              "spokenText": "Oh, got it, thanks! Just to double-check, do you mean we'll text before ten?",
               "highlights": [
-                "Oh, got it - thanks!",
+                "Oh, got it, thanks!",
                 "Just to double-check, do you mean"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Oh, got it - thanks! Just to double-check, do you mean text at ten?",
-                "ja": "なるほど、ありがとう！念のため確認だけど、10時に連絡するってことで合ってる？",
-                "ne": "ए बुझेँ, थ्याङ्क्स! एकचोटि पक्का गर्न मात्र सोधेको, तिमीले दस बजे म्यासेज गरौँ भन्न खोजेको हो?",
-                "zh": "哦，明白了，谢谢！我再确认一下，你是说明天 10 点发消息联系吗？",
-                "ko": "아, 알겠어, 고마워! 혹시 몰라서 확인하는데, 열 시에 문자하자는 뜻이지?"
+                "en": "Oh, got it, thanks! Just to double-check, do you mean we'll text before ten?",
+                "ja": "ああ、そういうことね、ありがとう！念のため確認だけど、10時前にメッセージでやり取りするってこと？",
+                "ne": "ए, बुझेँ, धन्यवाद! एकचोटि कन्फर्म गर्नको लागि, १० बजेभन्दा अगाडि म्यासेज गर्छौँ भन्न खोजेको हो?",
+                "zh": "哦，明白了，谢谢！再确认一下，你的意思是我们十点前发消息沟通，对吧？",
+                "ko": "아, 이해했어요, 고마워요! 혹시 몰라서 확인하는 건데, 10시 전에 연락하자는 말씀이시죠?"
               }
             }
           ]
@@ -1188,8 +1184,8 @@
       "spokenText": "Sorry, I didn't catch that.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Oh yeah, let me say that again.",
-        "spokenText": "Oh yeah, let me say that again."
+        "en": "Sure, I was just saying...",
+        "spokenText": "Sure, I was just saying..."
       },
       "sectionNumber": "01",
       "sectionLabel": {
@@ -1223,8 +1219,8 @@
       "spokenText": "Could you say that one more time?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Oh yeah, let me say that again.",
-        "spokenText": "Oh yeah, let me say that again."
+        "en": "Sure, I was just saying...",
+        "spokenText": "Sure, I was just saying..."
       },
       "sectionNumber": "01",
       "sectionLabel": {
@@ -1254,30 +1250,30 @@
     },
     {
       "id": "l4-st-4",
-      "en": "Oh yeah, let me say that again.",
-      "spokenText": "Oh yeah, let me say that again.",
+      "en": "Sure, I was just saying...",
+      "spokenText": "Sure, I was just saying...",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Catching Fast Speech",
-        "ja": "早口・雑音の聞き返し",
-        "ne": "छिटो बोली बुझ्दा",
-        "zh": "听漏与拼写",
-        "ko": "빠른 말 되묻기"
+        "ja": "聞き返しとスペル",
+        "ne": "फेरि सोध्ने र हिज्जे",
+        "zh": "追问与确认拼写",
+        "ko": "다시 묻기와 철자"
       },
       "contextCue": {
         "en": "When someone says \"Sorry, I didn't catch that.\" (Politely asking someone to repeat in noise)",
-        "ja": "「Sorry, I didn't catch that.」と言われたときの返事（雑音の中で丁寧に聞き返す）",
-        "ne": "\"Sorry, I didn't catch that.\" भन्दा फर्काउने जवाफ (हल्लामा आदरसाथ फेरि भनिदिन अनुरोध गर्दा)",
-        "zh": "当对方说“Sorry, I didn't catch that.”时的回应（环境吵时礼貌请对方再说一遍）",
-        "ko": "\"Sorry, I didn't catch that.\"라고 말을 걸어왔을 때의 대답 (시끄러울 때 정중하게 다시 묻기)"
+        "ja": "「Sorry, I didn't catch that.」と言われたときの返事（雑音で聞き取れず、丁寧にもう一度言ってもらう）",
+        "ne": "\"Sorry, I didn't catch that.\" भन्दा फर्काउने जवाफ (हल्लामा नसुनिँदा शिष्टतापूर्वक फेरि भन्न लगाउँदा)",
+        "zh": "当对方说“Sorry, I didn't catch that.”时的回应（环境嘈杂没听清时礼貌请对方重说）",
+        "ko": "\"Sorry, I didn't catch that.\"라고 말을 걸어왔을 때의 대답 (소음 때문에 놓쳐서 정중하게 다시 부탁하기)"
       },
       "meaning": {
-        "en": "Politely asking someone to repeat in noise",
-        "ja": "あ、もちろんです。もう一度言いますね。",
-        "ne": "ए हुन्छ, म फेरि भनिदिन्छु नि।",
-        "zh": "哦好的，我再说一遍。",
-        "ko": "아 네, 다시 말씀드릴게요."
+        "en": "Sure, I was just saying...",
+        "ja": "ああ、ええと、今言おうとしてたのは…",
+        "ne": "अँ, म के भन्दै थिएँ भने...",
+        "zh": "嗯，我刚才想说的是……",
+        "ko": "네, 제가 하려던 말은..."
       },
       "scene": "pardon-lean-in",
       "seed": 6,
@@ -1712,8 +1708,8 @@
     },
     {
       "id": "l4-st-11b",
-      "en": "Could you text me the street address and ZIP code?",
-      "spokenText": "Could you text me the street address and ZIP code?",
+      "en": "Could you text me the full address with the ZIP code?",
+      "spokenText": "Could you text me the full address with the ZIP code?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Sure, I'll text it right over.",
@@ -1722,24 +1718,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Catching Fast Speech",
-        "ja": "早口・雑音の聞き返し",
-        "ne": "छिटो बोली बुझ्दा",
-        "zh": "听漏与拼写",
-        "ko": "빠른 말 되묻기"
+        "ja": "聞き返しとスペル",
+        "ne": "फेरि सोध्ने र हिज्जे",
+        "zh": "追问与确认拼写",
+        "ko": "다시 묻기와 철자"
       },
       "contextCue": {
         "en": "Asking someone to text an address or ZIP code",
-        "ja": "住所や郵便番号を送ってもらう",
-        "ne": "ठेगाना र पोस्टल कोड (ZIP code) म्यासेजमा माग्दा",
-        "zh": "请对方把地址和邮编发到手机上",
-        "ko": "주소나 우편번호를 문자로 부탁할 때"
+        "ja": "住所や郵便番号をテキストで送ってもらう",
+        "ne": "ठेगाना वा जिप कोड म्यासेज पठाइदिन भन्दा",
+        "zh": "请对方把地址或邮编发消息过来",
+        "ko": "주소나 우편번호를 문자로 보내 달라고 하기"
       },
       "meaning": {
-        "en": "Asking someone to text an address or ZIP code",
-        "ja": "住所と郵便番号をメッセージで送ってもらえますか？",
-        "ne": "मलाई पूरा ठेगाना र पोस्टल कोड (ZIP code) म्यासेज गरिदिनुहुन्छ?",
-        "zh": "你能把具体地址和邮编发短信给我吗？",
-        "ko": "도로명 주소랑 우편번호를 문자로 보내 주실 수 있어요?"
+        "en": "Could you text me the full address with the ZIP code?",
+        "ja": "郵便番号入りの正確な住所、メッセージで送ってもらえる？",
+        "ne": "पिन कोडसहितको पूरा ठेगाना मलाई म्यासेज पठाइदिन सक्नुहुन्छ?",
+        "zh": "你能把带邮编的完整地址发短信给我吗？",
+        "ko": "우편번호까지 포함된 전체 주소 문자로 좀 보내주실래요?"
       },
       "scene": "pardon-lean-in",
       "seed": 20,
@@ -1941,30 +1937,30 @@
     },
     {
       "id": "l4-st-17b",
-      "en": "If it drops, just leave me a voicemail.",
-      "spokenText": "If it drops, just leave me a voicemail.",
+      "en": "If it drops, just text me.",
+      "spokenText": "If it drops, just text me.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Catching Fast Speech",
-        "ja": "早口・雑音の聞き返し",
-        "ne": "छिटो बोली बुझ्दा",
-        "zh": "听漏与拼写",
-        "ko": "빠른 말 되묻기"
+        "ja": "聞き返しとスペル",
+        "ne": "फेरि सोध्ने र हिज्जे",
+        "zh": "追问与确认拼写",
+        "ko": "다시 묻기와 철자"
       },
       "contextCue": {
         "en": "When someone says \"Sorry, you're cutting out a bit.\" (When a phone or video call glitches)",
-        "ja": "「Sorry, you're cutting out a bit.」と言われたときの返事（通話やビデオ会議で通信が乱れたとき）",
-        "ne": "\"Sorry, you're cutting out a bit.\" भन्दा फर्काउने जवाफ (फोन वा भिडियो कल अड्किँदा वा आवाज काटिँदा)",
-        "zh": "当对方说“Sorry, you're cutting out a bit.”时的回应（语音或视频通话卡顿、断线时）",
-        "ko": "\"Sorry, you're cutting out a bit.\"라고 말을 걸어왔을 때의 대답 (전화나 화상 통화가 끊기거나 멈출 때)"
+        "ja": "「Sorry, you're cutting out a bit.」と言われたときの返事（電話やビデオ通話の音声が乱れたとき）",
+        "ne": "\"Sorry, you're cutting out a bit.\" भन्दा फर्काउने जवाफ (फोन वा भिडियो कल अड्किँदा)",
+        "zh": "当对方说“Sorry, you're cutting out a bit.”时的回应（通话卡顿或声音断断续续时）",
+        "ko": "\"Sorry, you're cutting out a bit.\"라고 말을 걸어왔을 때의 대답 (통화나 화상 회의 소리가 끊길 때)"
       },
       "meaning": {
-        "en": "When a phone or video call glitches",
-        "ja": "もし切れたら、留守電に入れておいてください。",
-        "ne": "कल काटियो भने मलाई भ्वाइसमेल (अडियो म्यासेज) छोडिदिनुस् है।",
-        "zh": "要是断线了，直接给我语音留言就行。",
-        "ko": "통화가 끊기면 음성 메시지 남겨 주세요."
+        "en": "If it drops, just text me.",
+        "ja": "通話が切れたら、メッセージして。",
+        "ne": "कल काटियो भने मलाई म्यासेज गर है।",
+        "zh": "要是断了，直接给我发消息就行。",
+        "ko": "혹시 끊기면 그냥 문자 주세요."
       },
       "scene": "pardon-lean-in",
       "seed": 27,
@@ -2139,8 +2135,8 @@
     },
     {
       "id": "l4-st-23",
-      "en": "Could you give me an example?",
-      "spokenText": "Could you give me an example?",
+      "en": "So you're saying...?",
+      "spokenText": "So you're saying...?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Yeah, exactly!",
@@ -2149,24 +2145,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Clarifying Meaning",
-        "ja": "意味の確認",
-        "ne": "अर्थ प्रस्ट पार्दा",
-        "zh": "确认意思",
-        "ko": "표현·뜻 확인하기"
+        "ja": "意味と手順の確認",
+        "ne": "अर्थ स्पष्ट पार्ने",
+        "zh": "确认意思与步骤",
+        "ko": "의미와 순서 확인"
       },
       "contextCue": {
         "en": "Double-checking that you understood right",
-        "ja": "自分の理解が合っているか確認する",
-        "ne": "आफूले ठिक बुझेँ कि बुझिनँ पक्का गर्दा",
-        "zh": "复述确认自己有没有理解对",
-        "ko": "맞게 이해했는지 한 번 더 확인하기"
+        "ja": "自分の理解が合っているか念のため確認する",
+        "ne": "आफूले बुझेको कुरा ठिक छ कि छैन पक्का गर्दा",
+        "zh": "再次确认自己没理解错",
+        "ko": "내가 제대로 이해했는지 확인하기"
       },
       "meaning": {
-        "en": "Double-checking that you understood right",
-        "ja": "ひとつ例を教えてもらえますか？",
-        "ne": "एउटा उदाहरण दिन सक्नुहुन्छ कि?",
-        "zh": "你能给我举个例子吗？",
-        "ko": "예를 하나 들어 주실 수 있어요?"
+        "en": "So you're saying...?",
+        "ja": "つまり、こういうこと…？",
+        "ne": "भन्नाले तपाईंको कुरा...?",
+        "zh": "所以你的意思是……？",
+        "ko": "그러니까 말씀은...?"
       },
       "scene": "pardon-lean-in",
       "seed": 33,
@@ -2337,30 +2333,30 @@
     },
     {
       "id": "l4-st-29",
-      "en": "Oh, got it - thanks!",
-      "spokenText": "Oh, got it, thanks!",
+      "en": "Are you thinking of...?",
+      "spokenText": "Are you thinking of...?",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Clarifying Meaning",
-        "ja": "意味の確認",
-        "ne": "अर्थ प्रस्ट पार्दा",
-        "zh": "确认意思",
-        "ko": "표현·뜻 확인하기"
+        "ja": "意味と手順の確認",
+        "ne": "अर्थ स्पष्ट पार्ने",
+        "zh": "确认意思与步骤",
+        "ko": "의미와 순서 확인"
       },
       "contextCue": {
         "en": "When someone says \"I'm blanking on the word - what do you call that thing for...?\" (When a word slips your mind mid-sentence)",
-        "ja": "「I'm blanking on the word - what do you call that thing for...?」と言われたときの返事（話の途中で言葉をど忘れしたとき）",
-        "ne": "\"I'm blanking on the word - what do you call that thing for...?\" भन्दा फर्काउने जवाफ (बोल्दाबोल्दै ठ्याक्कै शब्द दिमागबाट उड्दा)",
-        "zh": "当对方说“I'm blanking on the word - what do you call that thing for...?”时的回应（说到一半突然忘词怎么救场）",
-        "ko": "\"I'm blanking on the word - what do you call that thing for...?\"라고 말을 걸어왔을 때의 대답 (말하다가 단어가 깜빡 생각 안 날 때)"
+        "ja": "「I'm blanking on the word - what do you call that thing for...?」と言われたときの返事（言いたい単語がパッと出てこないとき）",
+        "ne": "\"I'm blanking on the word - what do you call that thing for...?\" भन्दा फर्काउने जवाफ (बोल्दाबोल्दै शब्द बिर्सिँदा)",
+        "zh": "当对方说“I'm blanking on the word - what do you call that thing for...?”时的回应（说到一半突然忘词怎么办）",
+        "ko": "\"I'm blanking on the word - what do you call that thing for...?\"라고 말을 걸어왔을 때의 대답 (말하다가 단어가 갑자기 안 떠오를 때)"
       },
       "meaning": {
-        "en": "When a word slips your mind mid-sentence",
-        "ja": "あ、それそれ！ありがとう！",
-        "ne": "ए अँ, बुझेँ, थ्याङ्क्स ल!",
-        "zh": "哦，明白了，谢啦！",
-        "ko": "아, 알겠어요, 고마워요!"
+        "en": "Are you thinking of...?",
+        "ja": "もしかして、思い浮かべてるのって…？",
+        "ne": "तपाईंले भन्न खोज्नुभएको कतै...?",
+        "zh": "你想的该不会是……？",
+        "ko": "혹시 생각하시는 게...?"
       },
       "scene": "pardon-lean-in",
       "seed": 39,

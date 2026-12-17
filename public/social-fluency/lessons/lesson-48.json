@@ -247,8 +247,8 @@
                     "zh": "门店眼下已经卖光，暂时没有库存",
                     "ko": "지금 매장에 남은 수량이 없어 일시적으로 살 수 없는 상태"
                   },
-                  "example": "Sorry, that medium size is out of stock right now.",
-                  "exampleSpokenText": "Sorry, that medium size is out of stock right now.",
+                  "example": "Sorry, the medium is out of stock right now.",
+                  "exampleSpokenText": "Sorry, the medium is out of stock right now.",
                   "exampleUnderline": "out of stock"
                 },
                 {
@@ -517,42 +517,42 @@
                 },
                 {
                   "id": "l48-p-3",
-                  "en": "I'm not sure what it's called, it's that rubber thing that stops a sink drain - do you carry something for hanging frames without nails?",
-                  "spokenText": "I'm not sure what it's called, it's that rubber thing that stops a sink drain, do you carry something for hanging frames without nails?",
+                  "en": "I'm not sure what it's called, it's that rubber thing that stops a sink drain.",
+                  "spokenText": "I'm not sure what it's called, it's that rubber thing that stops a sink drain.",
                   "tag": {
                     "en": "Describe function",
-                    "ja": "役割で説明する",
-                    "ne": "कामबाट बुझाउँदा",
-                    "zh": "描述用途",
-                    "ko": "기능으로 설명"
+                    "ja": "用途で説明",
+                    "ne": "काम बताउने",
+                    "zh": "按用途描述",
+                    "ko": "용도로 설명"
                   },
                   "meaning": {
-                    "en": "Finding aisles, endcaps & describing items you can't name",
-                    "ja": "何て呼ぶかわからないんですが、シンクの排水口をふさぐゴム製のあれなんです。それと、くぎを使わずに額縁を掛けられるものは置いていますか？",
-                    "ne": "के भन्छ रे ठ्याक्कै नाम आएन, त्यो बेसिनको पानी थुन्ने रबरको चिज के। अनि हजुरहरूकोमा किला नठोकी फ्रेम झुन्ड्याउने खालको सामान पाइन्छ?",
-                    "zh": "我不太确定它叫什么，就是堵住洗手池排水口的那个橡胶东西。对了，你们这儿有不用钉子就能挂画框的东西吗？",
-                    "ko": "이름을 잘 모르겠는데, 싱크대 배수구 막는 고무로 된 그거요. 혹시 못 안 박고 액자 거는 것도 파나요?"
+                    "en": "I'm not sure what it's called, it's that rubber thing that stops a sink drain.",
+                    "ja": "名前がわからないんですけど、シンクの排水口を塞ぐゴムのやつです。",
+                    "ne": "त्यसको नाम के हो त मलाई थाहा भएन, सिंकको नाली थुन्ने त्यो रबरको चिज नि।",
+                    "zh": "我不太清楚那叫什么，就是堵水槽下水口的那个橡胶塞子。",
+                    "ko": "이름이 뭔지 잘 모르겠는데, 싱크대 배수구 막는 그 고무로 된 거요."
                   }
                 }
               ],
               "replies": [
                 {
                   "id": "l48-r-4",
-                  "en": "End of aisle 9, right on the endcap across from the surge protectors and the clearance rack!",
-                  "spokenText": "End of aisle nine, right on the endcap across from the surge protectors and the clearance rack!",
+                  "en": "End of aisle 9, right on the endcap across from the surge protectors.",
+                  "spokenText": "End of aisle 9, right on the endcap across from the surge protectors.",
                   "tag": {
                     "en": "Staff directions",
-                    "ja": "店員さんの案内",
-                    "ne": "स्टाफको जवाफ",
+                    "ja": "案内してもらう",
+                    "ne": "ठाउँ बताउँदा",
                     "zh": "店员指路",
-                    "ko": "직원 위치 안내"
+                    "ko": "위치 안내"
                   },
                   "meaning": {
-                    "en": "Finding aisles, endcaps & describing items you can't name",
-                    "ja": "9番通路の突き当たりです。雷ガード付き電源タップと在庫処分ラックの向かいにあるエンド棚に置いてありますよ！",
-                    "ne": "लाइन 9 को छेउकै डिस्प्ले स्ट्यान्डमा छ हजुर, सर्ज प्रोटेक्टर र क्लियरेन्स र्‍याकको ठ्याक्कै पारिपट्टि!",
-                    "zh": "就在 9 号通道尽头，防浪涌插线板和清仓特价架对面的端头货架上！",
-                    "ko": "9번 통로 끝쪽 진열대에 있어요. 멀티탭이랑 할인 매대 바로 맞은편이에요!"
+                    "en": "End of aisle 9, right on the endcap across from the surge protectors.",
+                    "ja": "9番通路の突き当たり、電源タップの向かい側のエンド棚に並んでいますよ。",
+                    "ne": "९ नम्बर आइलको छेउमा, सर्ज प्रोटेक्टरहरूको ठ्याक्कै पारिपट्टिको एन्डक्यापमा छ।",
+                    "zh": "在9号通道尽头，防雷插线板正对面的端架上。",
+                    "ko": "9번 통로 끝쪽에, 멀티탭 맞은편 끝 진열대에 바로 있어요."
                   }
                 },
                 {
@@ -610,21 +610,21 @@
               "prompts": [
                 {
                   "id": "l48-p-4",
-                  "en": "It says online you have two in stock - could you scan this barcode to check?",
-                  "spokenText": "It says online you have two in stock, could you scan this barcode to check?",
+                  "en": "It says online you have two in stock. Could you scan the shelf tag to check?",
+                  "spokenText": "It says online you have two in stock. Could you scan the shelf tag to check?",
                   "tag": {
                     "en": "Stockroom check",
-                    "ja": "バック在庫を確認",
-                    "ne": "स्टक चेक गर्न",
-                    "zh": "查后仓库存",
-                    "ko": "창고 재고 조회"
+                    "ja": "在庫スキャン",
+                    "ne": "स्टक जाँच",
+                    "zh": "扫码查库存",
+                    "ko": "바코드 재고 확인"
                   },
                   "meaning": {
-                    "en": "Comparing products & scanning barcodes for stock or backorders",
-                    "ja": "サイト上だと在庫が2点あるみたいなんですが、このバーコードをスキャンして確認してもらえますか？",
-                    "ne": "अनलाइनमा त यहाँ दुइटा स्टकमा छ भनेर देखाइराको छ, हजुरले यो बारकोड स्क्यान गरेर एकचोटि हेरिदिनुहुन्छ?",
-                    "zh": "网上显示你们店里还有 2 件现货，能麻烦您扫一下这个条形码查查吗？",
-                    "ko": "온라인에는 이 매장에 재고가 2개 있다고 나오는데, 이 바코드 스캔해서 확인해 주실 수 있어요?"
+                    "en": "It says online you have two in stock. Could you scan the shelf tag to check?",
+                    "ja": "オンラインでは在庫が2点って出ているんですが、棚のタグをスキャンして確認してもらえますか？",
+                    "ne": "अनलाइनमा त दुईवटा स्टकमा छ भन्छ। सेल्फको ट्याग स्क्यान गरेर हेरिदिन मिल्छ?",
+                    "zh": "网上显示你们还有两个库存。能扫一下货架标签帮我查查吗？",
+                    "ko": "온라인에는 재고가 두 개 있다고 뜨던데, 진열대 태그 스캔해서 한번 확인해 주실 수 있나요?"
                   }
                 },
                 {
@@ -650,14 +650,14 @@
               "replies": [
                 {
                   "id": "l48-r-6",
-                  "en": "Looks like it's out of stock on the floor, or on backorder until Friday.",
-                  "spokenText": "Looks like it's out of stock on the floor, or on backorder until Friday.",
+                  "en": "Looks like we're out of stock right now, and it's on backorder until Friday.",
+                  "spokenText": "Looks like we're out of stock right now, and it's on backorder until Friday.",
                   "meaning": {
-                    "en": "Comparing products & scanning barcodes for stock or backorders",
-                    "ja": "売り場の在庫は切れているか、金曜まで入荷待ちになっているみたいですね。",
-                    "ne": "अहिले सेल्फमा त स्टक सकिएजस्तो छ हजुर, कि त शुक्रबारसम्म ब्याकअर्डरमा छ।",
-                    "zh": "看样子卖场货架上已经缺货了，要么就是正在等补货，得周五才到店。",
-                    "ko": "매장 진열대에는 재고가 없거나 금요일까지 재입고 대기 상태인 것 같아요."
+                    "en": "Looks like we're out of stock right now, and it's on backorder until Friday.",
+                    "ja": "ああ、今は在庫切れみたいで、次の入荷が金曜日になりますね。",
+                    "ne": "अहिले त स्टक सकिएजस्तो छ, अनि शुक्रबारसम्म ब्याकअर्डरमा छ।",
+                    "zh": "看来我们现在确实没货了，得等周五才能补到货。",
+                    "ko": "지금 재고가 다 빠진 것 같고, 금요일까지는 입고 대기 중이에요."
                   }
                 }
               ],
@@ -1136,30 +1136,31 @@
             "ko": "장면 02"
           },
           "setting": {
-            "en": "An hour later, after leaving the store. Sabina messages a local seller about a used desk lamp for her setup, agrees on a porch pickup, and pulls up outside with Jake.",
-            "ja": "お店を出てから1時間後の場面です。サビーナはデスク用の中古ランプについて地元の出品者とメッセージでやりとりし、玄関先ピックアップの約束をしてジェイクと一緒に家の前へ車で到着します。",
-            "ne": "स्टोरबाट निस्किएको एक घण्टापछि। सबिनाले आफ्नो डेस्कको लागि सेकेन्ड ह्यान्ड ल्याम्प बेच्ने लोकल सेलरलाई म्यासेज गर्छिन्, बरन्डाबाट पिकअप गर्ने कुरा मिलाउँछिन् अनि जेकसँग गाडीमा घरअगाडि पुग्छिन्।",
-            "zh": "1 小时后，离开家居店。Sabina 给一位同城卖家发消息问一盏二手台灯，谈妥门廊自提后，和 Jake 一起把车停到了卖家门口。",
-            "ko": "한 시간쯤 지나 매장에서 나온 뒤예요. 사비나가 책상 정리에 쓸 중고 스탠드를 사려고 동네 판매자에게 문자를 보내 현관 비대면 픽업을 정한 뒤, 제이크와 함께 집 앞에 도착해요."
+            "en": "An hour later, after leaving the store. Sabina messages a local seller about a used desk lamp for her setup to agree on a price, pickup time, and payment.",
+            "ja": "店を出てから1時間後。サビーナはデスク周りに使う中古のデスクライトについて、価格や受け取り時間、支払い方法を決めるため地元の出品者にメッセージを送る。",
+            "ne": "पसलबाट निस्केको एक घण्टापछि। सबिनाले आफ्नो डेस्क सेटअपको लागि पुरानो डेस्क ल्याम्पको मूल्य, लिन जाने समय र भुक्तानीबारे कुरा मिलाउन स्थानीय विक्रेतालाई म्यासेज गर्छिन्।",
+            "zh": "离开商店一小时后。萨比娜给同城卖家发消息，想买一盏二手台灯来布置桌面，并商量好价格、取货时间和付款方式。",
+            "ko": "가게를 나온 지 한 시간 뒤. 사비나는 책상 세팅에 쓸 중고 스탠드 가격과 픽업 시간, 결제 방식을 맞추기 위해 동네 판매자에게 메시지를 보낸다."
           },
           "turns": [
             {
               "id": "l48-c2-t1",
               "who": "Sabina",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Hey! Is this desk lamp still available? Would you take $30 tonight?",
-              "spokenText": "Hey! Is this desk lamp still available? Would you take thirty dollars tonight?",
+              "en": "Hey! Is this desk lamp still available? Would you take $30 if I pick it up tonight?",
+              "spokenText": "Hey! Is this desk lamp still available? Would you take $30 if I pick it up tonight?",
               "highlights": [
-                "Is this desk lamp still available?"
+                "Is this desk lamp still available?",
+                "Would you take $30 if I pick it up tonight?"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Hey! Is this desk lamp still available? Would you take $30 tonight?",
-                "ja": "こんにちは！こちらのデスクランプはまだありますか？今夜取りに行けるんですが、30ドルでお願いできますか？",
-                "ne": "हेलो! यो डेस्क ल्याम्प अझै छ? आज बेलुका नै लिएँ भने $30 मा दिनुहुन्छ?",
-                "zh": "嗨！这盏台灯还在吗？今晚拿走的话，30 美元行吗？",
-                "ko": "안녕하세요! 이 책상 스탠드 아직 남아 있나요? 오늘 저녁에 가지러 가면 30달러에 가능할까요?"
+                "en": "Hey! Is this desk lamp still available? Would you take $30 if I pick it up tonight?",
+                "ja": "はじめまして！このデスクライト、まだありますか？今夜取りに行けたら30ドルで譲ってもらえますか？",
+                "ne": "हेलो! यो डेस्क ल्याम्प अझै उपलब्ध छ? आज बेलुका नै लिन आएँ भने ३० डलरमा दिनुहुन्छ?",
+                "zh": "嗨！这盏台灯还在吗？如果我今晚来取的话，30美元可以吗？",
+                "ko": "안녕하세요! 이 책상 스탠드 아직 판매 중인가요? 오늘 밤에 바로 가지러 가면 30달러에 가능할까요?"
               }
             },
             {
@@ -1184,38 +1185,40 @@
             {
               "id": "l48-c2-t3",
               "who": "Sabina",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Porch pickup works great! Just pulled up out front in the gray Honda.",
-              "spokenText": "Porch pickup works great! Just pulled up out front in the gray Honda.",
+              "en": "Porch pickup works great! Could we swing by around 5:30, and is Venmo okay?",
+              "spokenText": "Porch pickup works great! Could we swing by around 5:30, and is Venmo okay?",
               "highlights": [
-                "Porch pickup works great",
-                "Just pulled up out front"
+                "Porch pickup works great!",
+                "swing by around 5:30"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Porch pickup works great! Just pulled up out front in the gray Honda.",
-                "ja": "玄関先ピックアップで助かります！今、グレーのホンダでお宅の前に着きました。",
-                "ne": "बरन्डाबाटै पिकअप गर्न मज्जाले मिल्छ! खरानी रङको होन्डामा घरअगाडि भर्खर आइपुगेँ।",
-                "zh": "门廊自提没问题！我刚开着灰色本田停到门口了。",
-                "ko": "현관 비대면 픽업 너무 좋아요! 방금 회색 혼다 타고 집 앞에 도착했어요."
+                "en": "Porch pickup works great! Could we swing by around 5:30, and is Venmo okay?",
+                "ja": "玄関先での受け渡し、助かります！5時半ごろに伺ってもいいですか？あとVenmoで大丈夫ですか？",
+                "ne": "पोर्च पिकअप एकदम ठिक छ! हामी साढे ५ बजेतिर आउन मिल्ला, अनि भेन्मो चल्छ नि है?",
+                "zh": "放门口自取太好了！我们大概5点半左右过去取行吗，用Venmo付款可以吗？",
+                "ko": "문 앞 픽업 너무 좋죠! 5시 반쯤 들러도 될까요? 그리고 벤모로 보내드려도 괜찮나요?"
               }
             },
             {
               "id": "l48-c2-t4",
               "who": "Seller",
-              "avatar": "leo",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Awesome, set it right out on the porch bench for you!",
-              "spokenText": "Awesome, set it right out on the porch bench for you!",
-              "highlights": [],
+              "en": "5:30 is perfect, and Venmo works. Just text when you pull up out front!",
+              "spokenText": "5:30 is perfect, and Venmo works. Just text when you pull up out front!",
+              "highlights": [
+                "pull up out front"
+              ],
+              "avatar": "leo",
               "meaning": {
-                "en": "Awesome, set it right out on the porch bench for you!",
-                "ja": "ありがとうございます！玄関ポーチのベンチに置いておきましたよ！",
-                "ne": "ल राम्रो, हजुरको लागि बाहिर बरन्डाको बेन्चमै राखिदिएको छु है!",
-                "zh": "太好了，已经帮你放在门廊长椅上了！",
-                "ko": "좋아요, 현관 벤치 위에 꺼내 뒀어요!"
+                "en": "5:30 is perfect, and Venmo works. Just text when you pull up out front!",
+                "ja": "5時半で完璧です、VenmoもOKですよ。家の前に着いたらメッセージくださいね！",
+                "ne": "साढे ५ एकदम ठिक छ, अनि भेन्मो पनि चल्छ। घरअगाडि आइपुगेपछि टेक्स्ट गर्नुहोला है!",
+                "zh": "5点半完全没问题，Venmo也行。到门口了发个消息就好！",
+                "ko": "5시 반 딱 좋고요, 벤모도 괜찮아요. 집 앞에 도착하시면 문자 주세요!"
               }
             }
           ]
@@ -1436,15 +1439,15 @@
     },
     {
       "id": "l48-vp-6",
-      "en": "Sorry, that medium size is out of stock right now.",
-      "spokenText": "Sorry, that medium size is out of stock right now.",
+      "en": "Sorry, the medium is out of stock right now.",
+      "spokenText": "Sorry, the medium is out of stock right now.",
       "practiceKind": "vocab",
       "vocabWord": "out of stock",
       "vocabWordSpoken": "out of stock",
       "vocabShortGloss": {
         "ja": "在庫切れ",
-        "ne": "अहिले स्टक सकिएको",
-        "zh": "暂时缺货",
+        "ne": "स्टक सकिएको",
+        "zh": "缺货/售罄",
         "ko": "품절"
       },
       "vocabMeaningEn": "temporarily sold out with none left in the store right now",
@@ -1453,10 +1456,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Layout & Stock Words",
-        "ja": "売り場・在庫の単語",
-        "ne": "स्टोर र स्टकका शब्द",
-        "zh": "卖场与库存词",
-        "ko": "매장 구조 & 재고 어휘"
+        "ja": "売り場・在庫単語",
+        "ne": "स्टक र पसल शब्द",
+        "zh": "货架与库存词",
+        "ko": "매장·재고 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: out of stock",
@@ -1467,10 +1470,10 @@
       },
       "meaning": {
         "en": "temporarily sold out with none left in the store right now",
-        "ja": "一時的に売り切れていて、今のところ店舗に在庫がない状態です。",
-        "ne": "अहिलेलाई स्टोरमा त्यो सामान पूरै बिकेर एउटा पनि बाँकी नभएको अवस्था",
-        "zh": "门店眼下已经卖光，暂时没有库存",
-        "ko": "지금 매장에 남은 수량이 없어 일시적으로 살 수 없는 상태"
+        "ja": "お店に在庫が残っていない品切れ状態",
+        "ne": "अहिले पसलमा पूरै सकिएको अवस्था",
+        "zh": "店里暂时卖光没有存货了",
+        "ko": "매장에 남은 물건이 없어 일시 품절된 상태"
       },
       "scene": "grocery-checkout",
       "seed": 53,
@@ -1864,30 +1867,30 @@
     },
     {
       "id": "l48-r-4",
-      "en": "End of aisle 9, right on the endcap across from the surge protectors and the clearance rack!",
-      "spokenText": "End of aisle nine, right on the endcap across from the surge protectors and the clearance rack!",
+      "en": "End of aisle 9, right on the endcap across from the surge protectors.",
+      "spokenText": "End of aisle 9, right on the endcap across from the surge protectors.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Browsing & Finding Aisles",
-        "ja": "声かけ対応と売り場探し",
-        "ne": "घुम्ने र सामान खोज्ने",
-        "zh": "自逛与找通道",
-        "ko": "매장 둘러보기 & 통로 찾기"
+        "ja": "店内散策＆売り場確認",
+        "ne": "सामान हेर्ने र आइल खोज्ने",
+        "zh": "逛店与找货架",
+        "ko": "매장 구경·통로 찾기"
       },
       "contextCue": {
         "en": "When someone says \"Excuse me, what aisle are the trash bags in? And which section would command strips be in?\" (Describing function (\"that thing that stops a sink drain\") works every time when you don't know the exact hardware name.)",
-        "ja": "「Excuse me, what aisle are the trash bags in? And which section would command strips be in?」と言われたときの返事（日用品の正確な英単語が出てこなくても、\"that thing that stops a sink drain\" のように役割で説明すればしっかり通じます。学校英語のように完璧な単語を探して黙り込むより、用途を伝えるほうがずっと早く目的のものにたどり着けます。）",
-        "ne": "\"Excuse me, what aisle are the trash bags in? And which section would command strips be in?\" भन्दा फर्काउने जवाफ (हार्डवेयर वा घरायसी चिजको ठ्याक्कै अङ्ग्रेजी नाम आएन भनेर नअड्किनुस्। \"that thing that stops a sink drain\" भनेर त्यसको काम सुनाइदिनुभयो भने स्टाफले तुरुन्तै बुझिहाल्छन्।)",
-        "zh": "当对方说“Excuse me, what aisle are the trash bags in? And which section would command strips be in?”时的回应（叫不出五金或日用品的英文全名时，不用先低头查词典，直接按用途说成“that thing that stops a sink drain”，店员一听就秒懂。在北美开口叫住店员用“Excuse me”最自然，不用一紧张就说成“Sorry”。）",
-        "ko": "\"Excuse me, what aisle are the trash bags in? And which section would command strips be in?\"라고 말을 걸어왔을 때의 대답 (한국어로도 헷갈리는 생활용품 이름을 영어로 떠올리려다 말문이 막힐 필요 없어요. \"that thing that stops a sink drain\"처럼 '그 ~하는 거' 식으로 기능만 풀어서 말해도 직원이 바로 알아들어요.)"
+        "ja": "「Excuse me, what aisle are the trash bags in? And which section would command strips be in?」と言われたときの返事（正確な商品名がわからなくても「〜するためのあれ（that thing that...）」と働きを説明すれば店員さんに必ず通じます。）",
+        "ne": "\"Excuse me, what aisle are the trash bags in? And which section would command strips be in?\" भन्दा फर्काउने जवाफ (सामानको नाम नआउँदा \"यसो गर्ने त्यो चिज\" (that thing that...) भन्दा स्टाफले तुरुन्तै बुझिहाल्छन्।)",
+        "zh": "当对方说“Excuse me, what aisle are the trash bags in? And which section would command strips be in?”时的回应（不知道专业名称时，直接用 \"that thing that...\" 描述它能用来干嘛，店员每次都能秒懂。）",
+        "ko": "\"Excuse me, what aisle are the trash bags in? And which section would command strips be in?\"라고 말을 걸어왔을 때의 대답 (정확한 영어 이름을 모를 땐 \"~하는 데 쓰는 그거(that thing that...)\"처럼 기능을 설명하면 직원이 바로 알아들어요.)"
       },
       "meaning": {
-        "en": "Finding aisles, endcaps & describing items you can't name",
-        "ja": "9番通路の突き当たりです。雷ガード付き電源タップと在庫処分ラックの向かいにあるエンド棚に置いてありますよ！",
-        "ne": "लाइन 9 को छेउकै डिस्प्ले स्ट्यान्डमा छ हजुर, सर्ज प्रोटेक्टर र क्लियरेन्स र्‍याकको ठ्याक्कै पारिपट्टि!",
-        "zh": "就在 9 号通道尽头，防浪涌插线板和清仓特价架对面的端头货架上！",
-        "ko": "9번 통로 끝쪽 진열대에 있어요. 멀티탭이랑 할인 매대 바로 맞은편이에요!"
+        "en": "End of aisle 9, right on the endcap across from the surge protectors.",
+        "ja": "9番通路の突き当たり、電源タップの向かい側のエンド棚に並んでいますよ。",
+        "ne": "९ नम्बर आइलको छेउमा, सर्ज प्रोटेक्टरहरूको ठ्याक्कै पारिपट्टिको एन्डक्यापमा छ।",
+        "zh": "在9号通道尽头，防雷插线板正对面的端架上。",
+        "ko": "9번 통로 끝쪽에, 멀티탭 맞은편 끝 진열대에 바로 있어요."
       },
       "scene": "grocery-checkout",
       "seed": 65,
@@ -1996,8 +1999,8 @@
       "spokenText": "Quick question, what's the difference between these two?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Looks like it's out of stock on the floor, or on backorder until Friday.",
-        "spokenText": "Looks like it's out of stock on the floor, or on backorder until Friday."
+        "en": "Looks like we're out of stock right now, and it's on backorder until Friday.",
+        "spokenText": "Looks like we're out of stock right now, and it's on backorder until Friday."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -2027,30 +2030,30 @@
     },
     {
       "id": "l48-r-6",
-      "en": "Looks like it's out of stock on the floor, or on backorder until Friday.",
-      "spokenText": "Looks like it's out of stock on the floor, or on backorder until Friday.",
+      "en": "Looks like we're out of stock right now, and it's on backorder until Friday.",
+      "spokenText": "Looks like we're out of stock right now, and it's on backorder until Friday.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Browsing & Finding Aisles",
-        "ja": "声かけ対応と売り場探し",
-        "ne": "घुम्ने र सामान खोज्ने",
-        "zh": "自逛与找通道",
-        "ko": "매장 둘러보기 & 통로 찾기"
+        "ja": "店内散策＆売り場確認",
+        "ne": "सामान हेर्ने र आइल खोज्ने",
+        "zh": "逛店与找货架",
+        "ko": "매장 구경·통로 찾기"
       },
       "contextCue": {
         "en": "When someone says \"It says online you have two in stock - could you scan this barcode to check?\" (Mentioning online stock prompts an associate to scan the barcode for stockroom inventory or backorder dates right away.)",
-        "ja": "「It says online you have two in stock - could you scan this barcode to check?」と言われたときの返事（棚が空っぽでも、オンラインの在庫表示をひと言添えると、店員さんがバーコードをスキャンしてバックヤード在庫や入荷予定日をすぐ調べてくれます。遠慮して諦める前に、気軽に聞いてみるのがおすすめです。）",
-        "ne": "\"It says online you have two in stock - could you scan this barcode to check?\" भन्दा फर्काउने जवाफ (सेल्फ खाली देखिनेबित्तिकै नफर्किनुस्। अनलाइनमा स्टक देखायो भनिदिनुभयो भने स्टाफले तुरुन्तै बारकोड स्क्यान गरेर भित्र गोदाममा बाँकी छ कि पछि कहिले आउँछ भनेर हेरिदिन्छन्।)",
-        "zh": "当对方说“It says online you have two in stock - could you scan this barcode to check?”时的回应（直接报出官网显示的库存数，店员马上就会掏出扫码枪核对后仓余量或下次补货日期，比只问一句“还有没有货”效率高得多。）",
-        "ko": "\"It says online you have two in stock - could you scan this barcode to check?\"라고 말을 걸어왔을 때의 대답 (진열대가 비어 있더라도 웹사이트 재고를 먼저 언급해 보세요. 직원이 바로 바코드를 찍어 뒤쪽 창고 수량이나 재입고 날짜까지 확인해 줘요.)"
+        "ja": "「It says online you have two in stock - could you scan this barcode to check?」と言われたときの返事（ネットの在庫数や棚のバーコードを伝えると、店員がハンディ端末でバックヤードの在庫や次回入荷日（backorder）をすぐ調べてくれます。）",
+        "ne": "\"It says online you have two in stock - could you scan this barcode to check?\" भन्दा फर्काउने जवाफ (अनलाइनको स्टक देखाउँदा स्टाफले तुरुन्तै बारकोड स्क्यान गरेर गोदाम र आउने मिति चेक गरिदिन्छन्।)",
+        "zh": "当对方说“It says online you have two in stock - could you scan this barcode to check?”时的回应（提到线上显示有货并指出货架条码，店员就会立刻扫码核对仓库存货或下次到货时间。）",
+        "ko": "\"It says online you have two in stock - could you scan this barcode to check?\"라고 말을 걸어왔을 때의 대답 (온라인 재고 수를 말하고 바코드를 보여 주면 직원이 단말기로 창고 재고나 입고 예정일을 바로 확인해 줘요.)"
       },
       "meaning": {
-        "en": "Comparing products & scanning barcodes for stock or backorders",
-        "ja": "売り場の在庫は切れているか、金曜まで入荷待ちになっているみたいですね。",
-        "ne": "अहिले सेल्फमा त स्टक सकिएजस्तो छ हजुर, कि त शुक्रबारसम्म ब्याकअर्डरमा छ।",
-        "zh": "看样子卖场货架上已经缺货了，要么就是正在等补货，得周五才到店。",
-        "ko": "매장 진열대에는 재고가 없거나 금요일까지 재입고 대기 상태인 것 같아요."
+        "en": "Looks like we're out of stock right now, and it's on backorder until Friday.",
+        "ja": "ああ、今は在庫切れみたいで、次の入荷が金曜日になりますね。",
+        "ne": "अहिले त स्टक सकिएजस्तो छ, अनि शुक्रबारसम्म ब्याकअर्डरमा छ।",
+        "zh": "看来我们现在确实没货了，得等周五才能补到货。",
+        "ko": "지금 재고가 다 빠진 것 같고, 금요일까지는 입고 대기 중이에요."
       },
       "scene": "grocery-checkout",
       "seed": 70,
@@ -2500,7 +2503,7 @@
       "options": [
         "Your website lied to me about surge protectors.",
         "Just looking right now, thanks!",
-        "It says online you have two in stock - could you check if you still carry this?",
+        "It says online you have two in stock. Could you check if you have any in the back?",
         "Do you carry something for hanging frames without nails?"
       ],
       "correctIndex": 2,

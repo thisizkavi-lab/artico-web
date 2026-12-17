@@ -1,4 +1,5 @@
 import React from 'react'
+import {JobSearch42Art,jobSearch42Terms} from './JobSearch42Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -2113,6 +2114,7 @@ export const LESSON_VECTORS = {
       <CheckBadge cx={242} cy={82} r={9} fill="#16a34a" />
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(jobSearch42Terms.map(kind=>[kind,()=> <JobSearch42Art kind={kind}/>])),
 }
 
 export default LESSON_VECTORS

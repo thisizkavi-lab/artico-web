@@ -15,6 +15,7 @@ export default function Part5SentenceParser({
   selectedKey = null,
   onSelect,
   showFeedback = false,
+  instantStudyReveal = false,
   isFocused = false,
   onFocusItem,
   language = 'en',
@@ -22,47 +23,56 @@ export default function Part5SentenceParser({
   const ja = language === 'ja'
   const [skeletonOverride, setSkeletonOverride] = useState(null)
 
-  const canToggleSkeleton = chunks.length > 0 && mode !== 'exam' && (showFeedback || mode === 'study')
-  const showSkeleton = canToggleSkeleton && (skeletonOverride !== null ? skeletonOverride : showFeedback)
+  const feedbackLive = showFeedback || (instantStudyReveal && Boolean(selectedKey))
+  const canToggleSkeleton = chunks.length > 0 && mode !== 'exam' && (feedbackLive || mode === 'study')
+  const showSkeleton = canToggleSkeleton && (skeletonOverride !== null ? skeletonOverride : feedbackLive)
+  const isCorrectPick = Boolean(selectedKey) && selectedKey === correctKey
+  const correctOpt = options.find((o) => o.key === correctKey)
 
   return (
     <div
-      className={`tc-item-panel${isFocused ? ' is-focused' : ''}`}
+      className={mode === 'exam' ? `tc-booklet-q${isFocused ? ' is-focused' : ''}` : 'tc-surface'}
+      style={isFocused && mode !== 'exam' ? { borderColor: 'var(--tc-blue)' } : undefined}
       onClick={() => onFocusItem?.()}
     >
-      <div className="tc-item-head">
-        <div className="tc-item-meta">
-          <strong>{questionNumber ? `Q${questionNumber}` : 'Part 5'}</strong>
-          <span>· {ja ? '短文穴埋め' : 'Incomplete Sentences'}</span>
-          {showFeedback && skillTag && (
-            <span>· {ja ? jaSkillTag || skillTag : skillTag}</span>
+      {mode !== 'exam' && (
+        <div className="tc-action-spread" style={{ marginBottom: 10 }}>
+          <div className="tc-pill-row">
+            <strong style={{ fontSize: '0.94rem', color: 'var(--tc-heading)' }}>
+              {questionNumber ? `Q${questionNumber}` : 'Part 5'}
+            </strong>
+            <span className="tc-tag">{ja ? '短文穴埋め' : 'Incomplete Sentences'}</span>
+            {feedbackLive && skillTag && (
+              <span className="tc-tag is-blue">{ja ? jaSkillTag || skillTag : skillTag}</span>
+            )}
+          </div>
+          {canToggleSkeleton && (
+            <button
+              type="button"
+              className="tc-btn tc-btn-sm"
+              aria-pressed={showSkeleton}
+              onClick={(e) => {
+                e.stopPropagation()
+                setSkeletonOverride(!showSkeleton)
+              }}
+            >
+              {showSkeleton
+                ? (ja ? '文の構造を隠す' : 'Hide structure')
+                : (ja ? '文の構造を見る' : 'Clause structure')}
+            </button>
           )}
         </div>
-        {canToggleSkeleton && (
-          <button
-            type="button"
-            className="tc-btn tc-btn-sm"
-            aria-pressed={showSkeleton}
-            onClick={(e) => {
-              e.stopPropagation()
-              setSkeletonOverride(!showSkeleton)
-            }}
-          >
-            {showSkeleton
-              ? (ja ? '文の構造を隠す' : 'Hide structure')
-              : (ja ? '文の構造を見る' : 'Sentence structure')}
-          </button>
-        )}
-      </div>
+      )}
 
-      <p className="tc-sentence-prompt" lang="en">
+      <p className={mode === 'exam' ? 'tc-q-stem' : 'tc-p5-sentence'} lang="en">
+        {mode === 'exam' && questionNumber ? `${questionNumber}. ` : ''}
         {sentence}
       </p>
 
       {showSkeleton && (
         <div className="tc-clause-strip" aria-label={ja ? '文の構造' : 'Sentence structure'}>
           {chunks.map((chunk, idx) => (
-            <div key={`${chunk.text}-${idx}`} className={`tc-clause-chunk role-${chunk.role || 'modifier'}`}>
+            <div key={`${chunk.text}-${idx}`} className="tc-clause-chunk">
               <span className="tc-clause-role">
                 {ja ? chunk.jaLabel || chunk.label : chunk.label}
               </span>
@@ -72,12 +82,12 @@ export default function Part5SentenceParser({
         </div>
       )}
 
-      <div className="tc-options" role="radiogroup" aria-label="Part 5 options">
+      <div className="tc-booklet-choices" role="radiogroup" aria-label={`Part 5 Q${questionNumber || ''} choices`}>
         {options.map((opt) => {
           const isSelected = selectedKey === opt.key
-          const isCorrect = showFeedback && opt.key === correctKey
-          const isWrong = showFeedback && isSelected && opt.key !== correctKey
-          const cls = `tc-option${isSelected && !showFeedback ? ' is-selected' : ''}${isCorrect ? ' is-correct' : ''}${isWrong ? ' is-wrong' : ''}`
+          const isCorrect = feedbackLive && opt.key === correctKey
+          const isWrong = feedbackLive && isSelected && opt.key !== correctKey
+          const cls = `tc-choice-btn${!feedbackLive && isSelected ? ' is-selected' : ''}${isCorrect ? ' is-correct' : ''}${isWrong ? ' is-wrong' : ''}`
           return (
             <button
               key={opt.key}
@@ -85,18 +95,18 @@ export default function Part5SentenceParser({
               role="radio"
               aria-checked={isSelected}
               className={cls}
-              onClick={() => onSelect?.(opt.key)}
+              onClick={() => !feedbackLive && onSelect?.(opt.key)}
             >
-              <span className="tc-option-key">{opt.key}</span>
-              <span className="tc-option-body">
-                <span lang="en" className="tc-option-text-strong">{opt.text}</span>
-                {showFeedback && opt.tag && (
-                  <span className="tc-option-meta">
+              <span className="tc-choice-letter">({opt.key})</span>
+              <span style={{ flex: 1 }}>
+                <span lang="en" style={{ fontWeight: isCorrect ? 700 : 500 }}>{opt.text}</span>
+                {feedbackLive && opt.tag && (
+                  <span className={`tc-tag${isCorrect ? ' is-green' : ' is-amber'}`} style={{ marginLeft: 8 }}>
                     {ja ? opt.jaTag || localizeToeicTag(opt.tag, true) : opt.tag}
                   </span>
                 )}
-                {showFeedback && (opt.explain || opt.jaExplain) && (
-                  <span className="tc-option-explain">
+                {feedbackLive && (opt.explain || opt.jaExplain) && (
+                  <span className="tc-choice-explain">
                     {ja ? opt.jaExplain || opt.explain : opt.explain}
                   </span>
                 )}
@@ -106,12 +116,16 @@ export default function Part5SentenceParser({
         })}
       </div>
 
-      {showFeedback && (l1Trap || jaL1Trap) && (
-        <div className="tc-inline-note">
-          <span className="tc-note-label">
-            {ja ? 'つまずきやすい点' : 'Common Trap'}
+      {feedbackLive && (l1Trap || jaL1Trap || correctOpt) && mode !== 'exam' && (
+        <div className={`tc-coach${isCorrectPick ? ' is-ok' : ''}`}>
+          <span className="tc-coach-title">
+            {isCorrectPick
+              ? (ja ? `正解 (${correctKey})` : `Correct (${correctKey})`)
+              : (ja ? `正解は (${correctKey})` : `Correct answer: (${correctKey})`)}
           </span>
-          <p className="tc-note-copy">{ja ? jaL1Trap || l1Trap : l1Trap}</p>
+          {(l1Trap || jaL1Trap) && (
+            <p>{ja ? jaL1Trap || l1Trap : l1Trap}</p>
+          )}
         </div>
       )}
     </div>

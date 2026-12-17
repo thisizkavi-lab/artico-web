@@ -336,7 +336,7 @@ function AccountPanel({ preferences, onClose, storageAvailable, orientationAnswe
         </a>
         <a href="https://artico-connect.discourse.group/c/fina-a-learning-partner/5"
           target="_blank" rel="noopener noreferrer">
-          <Icon name="user" /><span>{t('Find a learning partner')}</span><Glyph name="arrow" />
+          <Icon name="user" /><span>{t('Practice with other learners')}</span><Glyph name="arrow" />
         </a>
       </div>
     </div>

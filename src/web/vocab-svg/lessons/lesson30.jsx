@@ -1,4 +1,5 @@
 import React from 'react'
+import Vegetables30Context, {vegetables30IllustratedTerms} from './Vegetables30Context'
 import {
   GroundShadow,
   ST,
@@ -1750,6 +1751,7 @@ export const LESSON_VECTORS = {
   mushrooms: (uid) => MushroomsIllustration(uid),
   peas: (uid) => PeasIllustration(uid),
   vegetables: (uid) => VegetablesIllustration(uid),
+  ...Object.fromEntries(vegetables30IllustratedTerms.map(kind => [kind, () => <Vegetables30Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

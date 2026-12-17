@@ -1,3 +1,6 @@
+import {Science78Context,science78Terms} from './Science78Context'
+import {science78Motion} from './science78Motion.js'
+import RoutineCanvas from '../routine04/RoutineCanvas.jsx'
 import React from 'react'
 import {
   DirectionArrow,
@@ -2250,5 +2253,8 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of science78Terms) LESSON_VECTORS[term]=()=> <Science78Context term={term}/>
+for (const [term,scene] of Object.entries(science78Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

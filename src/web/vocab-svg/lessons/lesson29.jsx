@@ -1,4 +1,5 @@
 import React from 'react'
+import Fruit29Context, {fruit29IllustratedTerms} from './Fruit29Context'
 import {
   GroundShadow,
   StarFourPoint,
@@ -2161,6 +2162,7 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(fruit29IllustratedTerms.map(kind => [kind, () => <Fruit29Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

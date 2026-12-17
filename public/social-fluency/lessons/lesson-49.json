@@ -489,14 +489,14 @@
               "prompts": [
                 {
                   "id": "l49-p-1",
-                  "en": "Hi! What can I slice for you at the deli counter today?",
-                  "spokenText": "Hi! What can I slice for you at the deli counter today?",
+                  "en": "Hi! What can I slice for you today?",
+                  "spokenText": "Hi! What can I slice for you today?",
                   "meaning": {
-                    "en": "Ordering sliced meat or cheese by the pound",
-                    "ja": "こんにちは！今日は何をお切りしましょうか？",
-                    "ne": "हाई! आज डेली काउन्टरबाट के काटिदिऊँ हजुरलाई?",
-                    "zh": "您好！今天熟食柜台这边想切点什么？",
-                    "ko": "안녕하세요! 오늘 델리에서 어떤 걸 썰어 드릴까요?"
+                    "en": "Hi! What can I slice for you today?",
+                    "ja": "いらっしゃいませ！今日は何をスライスしましょうか？",
+                    "ne": "नमस्ते! आज तपाईंको लागि के स्लाइस गरिदिऊँ?",
+                    "zh": "嗨！今天想让我帮您切点什么？",
+                    "ko": "안녕하세요! 오늘 어떤 걸로 썰어 드릴까요?"
                   }
                 }
               ],
@@ -685,21 +685,21 @@
                 },
                 {
                   "id": "l49-p-4",
-                  "en": "Do you guys carry oat creamer, or are you out? Also, this carton is leaking - could I grab another one?",
-                  "spokenText": "Do you guys carry oat creamer, or are you out? Also, this carton is leaking, could I grab another one?",
+                  "en": "Do you guys carry oat creamer, or are you out right now?",
+                  "spokenText": "Do you guys carry oat creamer, or are you out right now?",
                   "tag": {
                     "en": "Stock + swap",
-                    "ja": "在庫確認と交換",
-                    "ne": "स्टक सोध्ने र साट्ने",
-                    "zh": "问库存加换货",
-                    "ko": "재고 확인·교환"
+                    "ja": "在庫確認・交換",
+                    "ne": "स्टक र साटफेर",
+                    "zh": "问库存/换盒",
+                    "ko": "재고·교환"
                   },
                   "meaning": {
-                    "en": "Finding aisles & swapping a leaking item",
-                    "ja": "オーツクリーマーの取り扱いはありますか？売り切れでしょうか？あと、このパックが液漏れしているので別のものに替えてもいいですか？",
-                    "ne": "हजुरहरूकहाँ ओट क्रिमर पाइन्छ कि सकिएको हो? अनि यो प्याक अलि चुहिएछ, अर्को साटेर लिन मिल्छ?",
-                    "zh": "请问你们这儿有燕麦奶精吗，还是卖完了？另外这盒有点漏了，我能换一盒新的吗？",
-                    "ko": "오트 크리머도 파나요, 아니면 품절인가요? 그리고 이 팩이 새고 있는데 새 걸로 바꿔 와도 될까요?"
+                    "en": "Do you guys carry oat creamer, or are you out right now?",
+                    "ja": "オーツミルクのクリーマーって置いていますか？それとも今切らしていますか？",
+                    "ne": "तपाईंहरूकहाँ ओट क्रिमर पाइन्छ कि अहिले सकिएको छ?",
+                    "zh": "你们这儿有燕麦奶精吗，还是现在断货了？",
+                    "ko": "여기 오트 크리머도 파나요, 아니면 지금 다 떨어졌나요?"
                   }
                 }
               ],
@@ -718,14 +718,14 @@
                 },
                 {
                   "id": "l49-r-7",
-                  "en": "Oat creamer is in the dairy aisle past the bakery - and yeah, grab a fresh carton!",
-                  "spokenText": "Oat creamer is in the dairy aisle past the bakery, and yeah, grab a fresh carton!",
+                  "en": "Oat creamer is in the dairy aisle right past the bakery.",
+                  "spokenText": "Oat creamer is in the dairy aisle right past the bakery.",
                   "meaning": {
-                    "en": "Finding aisles & swapping a leaking item",
-                    "ja": "オーツクリーマーはベーカリーの先の乳製品コーナーにあります。新しいパックを取ってきていただいて大丈夫ですよ！",
-                    "ne": "ओट क्रिमर बेकरी कटेपछि डेरीको लाइनमा छ, अनि मज्जाले अर्को फ्रेस प्याक लिनुस् न!",
-                    "zh": "燕麦奶精在乳制品区，过了烘焙区就是；漏了的话您直接换一盒新的就行！",
-                    "ko": "오트 크리머는 베이커리 지나서 유제품 코너에 있어요. 그리고 물론이죠, 새 걸로 바꿔 가져가세요!"
+                    "en": "Oat creamer is in the dairy aisle right past the bakery.",
+                    "ja": "オーツクリーマーは、ベーカリーを過ぎてすぐの乳製品コーナーにありますよ。",
+                    "ne": "ओट क्रिमर बेकरी कट्नेबित्तिकै डेरी आइलमा छ।",
+                    "zh": "燕麦奶精在面包区刚过去一点的乳制品区。",
+                    "ko": "오트 크리머는 베이커리 지나자마자 유제품 코너에 있어요."
                   }
                 }
               ],
@@ -982,21 +982,21 @@
                 },
                 {
                   "id": "l49-r-10",
-                  "en": "Not today, that's okay!",
-                  "spokenText": "Not today, that's okay!",
+                  "en": "No, I don't, thanks!",
+                  "spokenText": "No, I don't, thanks!",
                   "tag": {
                     "en": "Skip rewards",
-                    "ja": "今回はスキップ",
-                    "ne": "मेम्बर नम्बर नदिने",
-                    "zh": "不用会员",
-                    "ko": "멤버십 건너뛰기"
+                    "ja": "会員なし",
+                    "ne": "नम्बर छैन",
+                    "zh": "跳过会员",
+                    "ko": "적립 건너뛰기"
                   },
                   "meaning": {
-                    "en": "Cashier greeting & rewards number prompt (steps 1-2)",
-                    "ja": "今日はなしで大丈夫です！",
-                    "ne": "अहिलेलाई छैन, यत्तिकै ठीक छ!",
-                    "zh": "今天不用了，没关系！",
-                    "ko": "오늘은 괜찮아요, 그냥 넘어갈게요!"
+                    "en": "No, I don't, thanks!",
+                    "ja": "いえ、持っていないんです。ありがとうございます！",
+                    "ne": "अहँ, मसँग छैन, धन्यवाद!",
+                    "zh": "没有，我没有，谢谢！",
+                    "ko": "아니요, 없어요, 감사합니다!"
                   }
                 }
               ]
@@ -1073,21 +1073,21 @@
                 },
                 {
                   "id": "l49-r-12",
-                  "en": "Yeah, two bags please - I don't mind the bag fee.",
-                  "spokenText": "Yeah, two bags please, I don't mind the bag fee.",
+                  "en": "Yeah, two bags please.",
+                  "spokenText": "Yeah, two bags please.",
                   "tag": {
                     "en": "Buy bags",
-                    "ja": "レジ袋を買う",
-                    "ne": "झोला किन्ने",
+                    "ja": "袋をもらう",
+                    "ne": "झोला लिने",
                     "zh": "买购物袋",
                     "ko": "봉투 구매"
                   },
                   "meaning": {
-                    "en": "Bags, cash back & receipt (steps 3-5)",
-                    "ja": "はい、2枚お願いします。袋代はかかっても大丈夫です。",
-                    "ne": "हजुर, दुइटा झोला दिनुस् न, झोलाको शुल्क लागे नि केही फरक पर्दैन।",
-                    "zh": "要，麻烦给两个袋子，收袋子钱没关系。",
-                    "ko": "네, 봉투 두 장 주세요. 봉투값 나와도 괜찮아요."
+                    "en": "Yeah, two bags please.",
+                    "ja": "はい、袋を2枚お願いします。",
+                    "ne": "अँ, दुईवटा झोला दिनुस् न।",
+                    "zh": "嗯，麻烦给我两个袋子。",
+                    "ko": "네, 봉투 두 장 주세요."
                   }
                 },
                 {
@@ -1171,14 +1171,14 @@
               "replies": [
                 {
                   "id": "l49-r-14",
-                  "en": "Good catch, fixed that promo! No problem at all.",
-                  "spokenText": "Good catch, fixed that promo! No problem at all.",
+                  "en": "No problem at all, let me take care of that for you!",
+                  "spokenText": "No problem at all, let me take care of that for you!",
                   "meaning": {
-                    "en": "Flagging a missed sale price or putting an item back",
-                    "ja": "よく気づいてくださいましたね、セール価格に直しました！全然大丈夫ですよ。",
-                    "ne": "बेलैमा याद गर्नुभयो, सेलको मूल्य मिलाइदिएँ! केही फरक पर्दैन हजुर।",
-                    "zh": "多亏您提醒，促销价帮您改好啦！完全没问题。",
-                    "ko": "잘 보셨네요, 할인가 바로 적용했어요! 전혀 문제없어요."
+                    "en": "No problem at all, let me take care of that for you!",
+                    "ja": "全然大丈夫ですよ、すぐ対応しますね！",
+                    "ne": "केही समस्या छैन, म अहिले नै मिलाइदिन्छु है!",
+                    "zh": "完全没问题，我这就帮您处理好！",
+                    "ko": "전혀 문제없어요, 제가 바로 처리해 드릴게요!"
                   }
                 }
               ],
@@ -1305,20 +1305,21 @@
             {
               "id": "l49-c2-t2",
               "who": "Cashier",
-              "avatar": "sara",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Good catch, fixed that promo! Did you need any bags today?",
-              "spokenText": "Good catch, fixed that promo! Did you need any bags today?",
+              "en": "Good catch, fixed that promo! Need any bags today, or any cash back?",
+              "spokenText": "Good catch, fixed that promo! Need any bags today, or any cash back?",
               "highlights": [
-                "Good catch, fixed that promo!"
+                "Good catch, fixed that promo!",
+                "cash back"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Good catch, fixed that promo! Did you need any bags today?",
-                "ja": "よく気づいてくださいましたね、セール価格に直しました！今日はレジ袋をご利用ですか？",
-                "ne": "बेलैमा याद गर्नुभयो, सेलको मूल्य मिलाइदिएँ! आज झोला चाहिन्छ हजुरलाई?",
-                "zh": "多亏您提醒，促销价帮您改好啦！您今天需要购物袋吗？",
-                "ko": "잘 보셨네요, 할인가 바로 적용했어요! 오늘 봉투 필요하세요?"
+                "en": "Good catch, fixed that promo! Need any bags today, or any cash back?",
+                "ja": "気づいてくれて助かりました、割引直しましたよ！今日、袋は必要ですか？あとキャッシュバックは要りますか？",
+                "ne": "राम्ररी याद गर्नुभयो, मैले त्यो प्रोमो मिलाइदिएँ! आज झोला चाहिन्छ, कि क्यासब्याक लिने हो?",
+                "zh": "您眼神真好，已经把优惠调好啦！今天需要购物袋吗，或者需要取现吗？",
+                "ko": "잘 짚어주셨네요, 할인 적용해 드렸어요! 오늘 봉투 필요하세요, 아니면 캐시백 받으실 건가요?"
               }
             },
             {
@@ -1913,8 +1914,8 @@
     },
     {
       "id": "l49-p-1",
-      "en": "Hi! What can I slice for you at the deli counter today?",
-      "spokenText": "Hi! What can I slice for you at the deli counter today?",
+      "en": "Hi! What can I slice for you today?",
+      "spokenText": "Hi! What can I slice for you today?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Could I get half a pound of the roasted turkey, sliced thin?",
@@ -1923,24 +1924,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Deli & Specialty Items",
-        "ja": "デリ注文と売り場探し",
-        "ne": "डेली र सामान खोज्ने",
-        "zh": "熟食与找食材",
-        "ko": "델리 주문·상품 찾기"
+        "ja": "デリカ計量＆食材探し",
+        "ne": "डेली तौल र सामग्री खोज",
+        "zh": "熟食称重与找食材",
+        "ko": "델리 계량·식재료 찾기"
       },
       "contextCue": {
         "en": "Ordering sliced meat or cheese by the pound - Deli weights use fractional pound chunks: a quarter pound (~115g), half a pound (~225g), or a pound (~450g).",
-        "ja": "デリで重さを指定して注文する（デリの量り売りは、日本の「100g」感覚ではなくポンドの分数で頼むのが定番です。1/4ポンド（約115g）、半ポンド（約225g）、1ポンド（約450g）の3つを覚えておくと迷いません。）",
-        "ne": "पाउन्डका हिसाबले मासु वा चिज अर्डर गर्दा (नेपालमा जस्तो ग्राममा नभई डेली काउन्टरमा पाउन्डको हिसाबले अर्डर गरिन्छ: \"a quarter pound\" (करिब ११५ ग्राम), \"half a pound\" (करिब २२५ ग्राम), वा \"a pound\" (करिब ४५० ग्राम)।)",
-        "zh": "在熟食柜台按磅买肉或奶酪（美国熟食柜台习惯按磅的分数来卖，平时习惯按“斤、两”估算的话，点单记住四分之一磅（约 115 克）、半磅（约 225 克）或 1 磅（约 450 克）就行，直接报克数店员反而会愣住。）",
-        "ko": "델리에서 파운드 단위로 주문할 때 (한국처럼 100g 단위가 아니라 파운드 분수로 주문해요. 혼자 먹을 땐 4분의 1파운드(약 115g), 며칠 치 샌드위치용은 반 파운드(약 225g), 넉넉히 살 땐 1파운드(약 450g)가 딱 맞아요.)"
+        "ja": "デリカカウンターで重さ（ポンド）と薄さを指定する（デリカでは 1/4ポンド（約115g）、1/2ポンド（約225g）、1ポンド（約450g）の区切りで頼むのが定番です。）",
+        "ne": "डेली काउन्टरमा तौल र पातलो-बाक्लो तोकेर अर्डर गर्दा (डेलीमा प्रायः चौथाइ पाउन्ड (करिब ११५g), आधा पाउन्ड (करिब २२५g) वा एक पाउन्ड (करिब ४५०g) मा मगाइन्छ।)",
+        "zh": "在熟食柜台按磅和厚薄点单（熟食柜台习惯按分数磅点单：四分之一磅（约115克）、半磅（约225克）或一磅（约450克）。）",
+        "ko": "델리 카운터에서 파운드 무게와 두께 주문하기 (델리에서는 쿼터 파운드(약 115g), 하프 파운드(약 225g), 1파운드(약 450g) 단위로 주문해요.)"
       },
       "meaning": {
-        "en": "Ordering sliced meat or cheese by the pound",
-        "ja": "こんにちは！今日は何をお切りしましょうか？",
-        "ne": "हाई! आज डेली काउन्टरबाट के काटिदिऊँ हजुरलाई?",
-        "zh": "您好！今天熟食柜台这边想切点什么？",
-        "ko": "안녕하세요! 오늘 델리에서 어떤 걸 썰어 드릴까요?"
+        "en": "Hi! What can I slice for you today?",
+        "ja": "いらっしゃいませ！今日は何をスライスしましょうか？",
+        "ne": "नमस्ते! आज तपाईंको लागि के स्लाइस गरिदिऊँ?",
+        "zh": "嗨！今天想让我帮您切点什么？",
+        "ko": "안녕하세요! 오늘 어떤 걸로 썰어 드릴까요?"
       },
       "scene": "grocery-checkout",
       "seed": 62,
@@ -2464,30 +2465,30 @@
     },
     {
       "id": "l49-r-10",
-      "en": "Not today, that's okay!",
-      "spokenText": "Not today, that's okay!",
+      "en": "No, I don't, thanks!",
+      "spokenText": "No, I don't, thanks!",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Register & Self-Checkout",
-        "ja": "レジとセルフレジ",
-        "ne": "बिल र सेल्फ चेकआउट",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
         "zh": "收银台与自助结账",
-        "ko": "계산대·셀프 계산"
+        "ko": "계산대·셀프 체크아웃"
       },
       "contextCue": {
         "en": "When someone says \"Did you find everything okay today?\" (Cashier greeting & rewards number prompt (steps 1-2))",
-        "ja": "「Did you find everything okay today?」と言われたときの返事（挨拶と会員番号の確認（手順1・2））",
-        "ne": "\"Did you find everything okay today?\" भन्दा फर्काउने जवाफ (क्यासियरको सुरुवाती प्रश्न र मेम्बर नम्बर (चरण १ र २))",
-        "zh": "当对方说“Did you find everything okay today?”时的回应（收银员寒暄与报会员号（第 1、2 步））",
-        "ko": "\"Did you find everything okay today?\"라고 말을 걸어왔을 때의 대답 (계산대 인사와 멤버십 번호 (1~2단계))"
+        "ja": "「Did you find everything okay today?」と言われたときの返事（レジでの挨拶と会員番号の確認に答える（ステップ1〜2））",
+        "ne": "\"Did you find everything okay today?\" भन्दा फर्काउने जवाफ (काउन्टरको अभिवादन र फोन नम्बरको प्रश्नमा जवाफ दिँदा)",
+        "zh": "当对方说“Did you find everything okay today?”时的回应（回应收银员开场问候与会员手机号提问（第1-2步））",
+        "ko": "\"Did you find everything okay today?\"라고 말을 걸어왔을 때의 대답 (계산대 첫인사 및 적립 번호 질문에 답하기 (1~2단계))"
       },
       "meaning": {
-        "en": "Cashier greeting & rewards number prompt (steps 1-2)",
-        "ja": "今日はなしで大丈夫です！",
-        "ne": "अहिलेलाई छैन, यत्तिकै ठीक छ!",
-        "zh": "今天不用了，没关系！",
-        "ko": "오늘은 괜찮아요, 그냥 넘어갈게요!"
+        "en": "No, I don't, thanks!",
+        "ja": "いえ、持っていないんです。ありがとうございます！",
+        "ne": "अहँ, मसँग छैन, धन्यवाद!",
+        "zh": "没有，我没有，谢谢！",
+        "ko": "아니요, 없어요, 감사합니다!"
       },
       "scene": "grocery-checkout",
       "seed": 79,
@@ -2596,30 +2597,30 @@
     },
     {
       "id": "l49-r-12",
-      "en": "Yeah, two bags please - I don't mind the bag fee.",
-      "spokenText": "Yeah, two bags please, I don't mind the bag fee.",
+      "en": "Yeah, two bags please.",
+      "spokenText": "Yeah, two bags please.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Register & Self-Checkout",
-        "ja": "レジとセルフレジ",
-        "ne": "बिल र सेल्फ चेकआउट",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
         "zh": "收银台与自助结账",
-        "ko": "계산대·셀프 계산"
+        "ko": "계산대·셀프 체크아웃"
       },
       "contextCue": {
         "en": "When someone says \"Did you need any bags today? Any cash back?\" (At grocery registers, \"cash back\" means withdrawing extra bills from your debit card - not a discount.)",
-        "ja": "「Did you need any bags today? Any cash back?」と言われたときの返事（日本語の「キャッシュバック＝割引や還元」とは違い、スーパーのレジで聞かれる \"cash back\" はデビットカード払いと同時に現金を引き出す仕組みのことです。不要なら短く断ればOKです。）",
-        "ne": "\"Did you need any bags today? Any cash back?\" भन्दा फर्काउने जवाफ (नेपालमा डिजिटल वालेटको डिस्काउन्टलाई क्यासब्याक भनिन्छ, तर यहाँको बिल काउन्टरमा \"cash back\" भनेको छुट होइन। यसको अर्थ बिल तिर्ने बेलैमा आफ्नै डेबिट कार्डबाट थप नगद झिक्नु हो, त्यसैले नगद नचाहिए सिधै नाइँ भन्नुस्।)",
-        "zh": "当对方说“Did you need any bags today? Any cash back?”时的回应（这很容易踩坑：国内习惯把“cash back”理解成返现优惠，但在国外超市刷借记卡时，它其实是指顺便从卡里多扣钱换现金，并不是打折。）",
-        "ko": "\"Did you need any bags today? Any cash back?\"라고 말을 걸어왔을 때의 대답 (한국의 카드 적립이나 할인과 달리, 미국 마트 계산대에서 “cash back”은 체크카드로 결제하면서 계좌의 현금을 같이 뽑을지 묻는 말이에요. 현금이 따로 필요 없다면 가볍게 안 한다고 답하면 돼요.)"
+        "ja": "「Did you need any bags today? Any cash back?」と言われたときの返事（スーパーのレジの cash back はポイント還元ではなく、デビット口座から現金を引き出すサービスのことです。）",
+        "ne": "\"Did you need any bags today? Any cash back?\" भन्दा फर्काउने जवाफ (सुपरमार्केट रजिस्टरमा \"cash back\" भन्नाले छुट नभई डेबिट कार्डबाट नगद झिक्ने सुविधा हो।)",
+        "zh": "当对方说“Did you need any bags today? Any cash back?”时的回应（超市收银台的 cash back 指刷借记卡顺便取现，而不是打折返现。）",
+        "ko": "\"Did you need any bags today? Any cash back?\"라고 말을 걸어왔을 때의 대답 (마트 계산대의 cash back은 할인 적립이 아니라 체크카드로 현금을 인출하는 기능이에요.)"
       },
       "meaning": {
-        "en": "Bags, cash back & receipt (steps 3-5)",
-        "ja": "はい、2枚お願いします。袋代はかかっても大丈夫です。",
-        "ne": "हजुर, दुइटा झोला दिनुस् न, झोलाको शुल्क लागे नि केही फरक पर्दैन।",
-        "zh": "要，麻烦给两个袋子，收袋子钱没关系。",
-        "ko": "네, 봉투 두 장 주세요. 봉투값 나와도 괜찮아요."
+        "en": "Yeah, two bags please.",
+        "ja": "はい、袋を2枚お願いします。",
+        "ne": "अँ, दुईवटा झोला दिनुस् न।",
+        "zh": "嗯，麻烦给我两个袋子。",
+        "ko": "네, 봉투 두 장 주세요."
       },
       "scene": "grocery-checkout",
       "seed": 83,
@@ -2662,8 +2663,8 @@
       "spokenText": "Oh wait, I think the tag on the shelf said two for six dollars?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Good catch, fixed that promo! No problem at all.",
-        "spokenText": "Good catch, fixed that promo! No problem at all."
+        "en": "No problem at all, let me take care of that for you!",
+        "spokenText": "No problem at all, let me take care of that for you!"
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2697,8 +2698,8 @@
       "spokenText": "Actually, sorry, I'm gonna hold off on this one.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Good catch, fixed that promo! No problem at all.",
-        "spokenText": "Good catch, fixed that promo! No problem at all."
+        "en": "No problem at all, let me take care of that for you!",
+        "spokenText": "No problem at all, let me take care of that for you!"
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2728,30 +2729,30 @@
     },
     {
       "id": "l49-r-14",
-      "en": "Good catch, fixed that promo! No problem at all.",
-      "spokenText": "Good catch, fixed that promo! No problem at all.",
+      "en": "No problem at all, let me take care of that for you!",
+      "spokenText": "No problem at all, let me take care of that for you!",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Register & Self-Checkout",
-        "ja": "レジとセルフレジ",
-        "ne": "बिल र सेल्फ चेकआउट",
+        "ja": "レジ会計＆セルフレジ",
+        "ne": "काउन्टर र सेल्फ-चेकआउट",
         "zh": "收银台与自助结账",
-        "ko": "계산대·셀프 계산"
+        "ko": "계산대·셀프 체크아웃"
       },
       "contextCue": {
         "en": "When someone says \"Oh wait - I think the tag on the shelf said two for $6?\" (Softening with \"Oh wait - I think...\" lets the cashier fix the price smoothly with zero tension.)",
-        "ja": "「Oh wait - I think the tag on the shelf said two for $6?」と言われたときの返事（値段ミスを指摘するときも、冒頭に \"Oh wait - I think...\" とクッションを置くと角が立ちません。「勘違いだったらすみません」くらいのやわらかいトーンで伝えると、レジでも気持ちよく直してもらえます。）",
-        "ne": "\"Oh wait - I think the tag on the shelf said two for $6?\" भन्दा फर्काउने जवाफ (सिधै गल्ती देखाउनुको सट्टा \"Oh wait - I think...\" बाट कुरा सुरु गर्नुस्। यसरी अलि नरम शैलीमा भन्दा क्यासियरले पनि झिँजो नमानी खुसीसाथ मूल्य मिलाइदिन्छन्।)",
-        "zh": "当对方说“Oh wait - I think the tag on the shelf said two for $6?”时的回应（发现价格扫贵了别急着硬邦邦地说算错了，先用“Oh wait - I think...”缓一拍，听起来像随口核对一下，收银员会很爽快地帮你改价，完全不伤和气。）",
-        "ko": "\"Oh wait - I think the tag on the shelf said two for $6?\"라고 말을 걸어왔을 때의 대답 (직접 '잘못 찍으셨어요'라고 따지기보다 “Oh wait - I think...”처럼 한 템포 부드럽게 말을 꺼내 보세요. 분위기가 어색해지지 않고 직원도 흔쾌히 할인가를 확인해 바로 수정해 줘요.)"
+        "ja": "「Oh wait - I think the tag on the shelf said two for $6?」と言われたときの返事（\"Oh wait - I think...\" と柔らかく切り出すと、気まずくならずにセール価格へ直してもらえます。）",
+        "ne": "\"Oh wait - I think the tag on the shelf said two for $6?\" भन्दा फर्काउने जवाफ (\"Oh wait - I think...\" भनेर नरम स्वरमा भन्दा क्यासियरले सहजै अफर मूल्य मिलाइदिन्छन्।)",
+        "zh": "当对方说“Oh wait - I think the tag on the shelf said two for $6?”时的回应（用“Oh wait - I think...”温和提醒，收银员会很乐意核对改价，气氛一点不尴尬。）",
+        "ko": "\"Oh wait - I think the tag on the shelf said two for $6?\"라고 말을 걸어왔을 때의 대답 (\"Oh wait - I think...\"로 부드럽게 말하면 계산원도 기분 좋게 바로 가격을 수정해 줘요.)"
       },
       "meaning": {
-        "en": "Flagging a missed sale price or putting an item back",
-        "ja": "よく気づいてくださいましたね、セール価格に直しました！全然大丈夫ですよ。",
-        "ne": "बेलैमा याद गर्नुभयो, सेलको मूल्य मिलाइदिएँ! केही फरक पर्दैन हजुर।",
-        "zh": "多亏您提醒，促销价帮您改好啦！完全没问题。",
-        "ko": "잘 보셨네요, 할인가 바로 적용했어요! 전혀 문제없어요."
+        "en": "No problem at all, let me take care of that for you!",
+        "ja": "全然大丈夫ですよ、すぐ対応しますね！",
+        "ne": "केही समस्या छैन, म अहिले नै मिलाइदिन्छु है!",
+        "zh": "完全没问题，我这就帮您处理好！",
+        "ko": "전혀 문제없어요, 제가 바로 처리해 드릴게요!"
       },
       "scene": "grocery-checkout",
       "seed": 87,

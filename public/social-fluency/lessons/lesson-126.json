@@ -227,14 +227,14 @@
               "prompts": [
                 {
                   "id": "l126-p-3",
-                  "en": "We don't have to talk about it if it's fresh.",
-                  "spokenText": "We don't have to talk about it if it's fresh.",
+                  "en": "We don't have to talk about it if it's still fresh.",
+                  "spokenText": "We don't have to talk about it if it's still fresh.",
                   "meaning": {
-                    "en": "Checking comfort mid-conversation around fresh news",
-                    "ja": "まだ起きたばかりなら、無理に話さなくてもいいからね。",
-                    "ne": "यो अझै ताजै छ भने कुरा नगर्दा नि हुन्छ है।",
-                    "zh": "要是这事刚发生没多久，咱们先不聊也行。",
-                    "ko": "아직 얼마 안 돼서 힘들면 그 얘긴 안 해도 돼."
+                    "en": "We don't have to talk about it if it's still fresh.",
+                    "ja": "まだ生々しくて話しづらいなら、無理に話さなくていいよ。",
+                    "ne": "घाउ अझै ताजै छ भने यसबारे कुरा नगरे नि हुन्छ है।",
+                    "zh": "要是心里还过不去的话，咱们不聊这个也行。",
+                    "ko": "아직 마음 추스르기 힘들면 굳이 얘기 안 해도 돼요."
                   }
                 },
                 {
@@ -265,14 +265,14 @@
                 },
                 {
                   "id": "l126-r-4",
-                  "en": "Yeah, totally fine! I'm doing way better now.",
-                  "spokenText": "Yeah, totally fine! I'm doing way better now.",
+                  "en": "Oh, I don't mind talking about it. I'm doing way better now.",
+                  "spokenText": "Oh, I don't mind talking about it. I'm doing way better now.",
                   "meaning": {
-                    "en": "Checking comfort mid-conversation around fresh news",
-                    "ja": "うん、全然大丈夫だよ！今はもうだいぶ落ち着いたから。",
-                    "ne": "अँ, केही फरक पर्दैन! अहिले त म पहिलेभन्दा धेरै ठिक भइसकेँ।",
-                    "zh": "没事，完全可以聊！我现在状态好多了。",
-                    "ko": "응, 완전 괜찮아! 이제 훨씬 나아졌어."
+                    "en": "Oh, I don't mind talking about it. I'm doing way better now.",
+                    "ja": "ああ、全然話して大丈夫だよ。今はもうだいぶ落ち着いたから。",
+                    "ne": "ए, मलाई कुरा गर्न केही फरक पर्दैन। म अहिले पहिलेभन्दा धेरै ठीक छु।",
+                    "zh": "没事儿，聊聊也无妨，我现在好多了。",
+                    "ko": "아, 얘기해도 괜찮아요. 지금은 훨씬 나아졌거든요."
                   }
                 }
               ],
@@ -525,20 +525,20 @@
             {
               "id": "l126-c1-t3",
               "who": "Emma",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Ooh exciting! We don't have to talk about it if it's fresh.",
-              "spokenText": "Ooh exciting! We don't have to talk about it if it's fresh.",
+              "en": "Say no more! Excited to hear whenever you're ready.",
+              "spokenText": "Say no more! Excited to hear whenever you're ready.",
               "highlights": [
-                "We don't have to talk about it if it's fresh"
+                "Say no more! Excited to hear whenever you're ready."
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Ooh exciting! We don't have to talk about it if it's fresh.",
-                "ja": "わあ、楽しみ！まだ進みはじめたばかりなら、無理に話さなくていいからね。",
-                "ne": "ओहो, क्या रमाइलो! भर्खरैको हो भने अहिले त्यसबारे कुरा नगर्दा नि हुन्छ।",
-                "zh": "哇，听着真不错！要是刚有点眉目还不方便讲，咱们先不聊也没事。",
-                "ko": "우와, 기대된다! 아직 얼마 안 된 거면 굳이 얘기 안 해도 돼."
+                "en": "Say no more! Excited to hear whenever you're ready.",
+                "ja": "了解、それ以上は聞かない！話せるようになったら聞かせてね、楽しみにしてる！",
+                "ne": "ल, बुझिहालेँ! जहिले भन्न मन लाग्छ त्यतिबेला सुन्न एकदमै उत्सुक छु।",
+                "zh": "懂了懂了，不多问！等你准备好随时跟我说啊，我可期待了。",
+                "ko": "말 안 해도 알아요! 언제든 얘기할 준비 되면 들려주세요, 기대하고 있을게요."
               }
             },
             {
@@ -668,21 +668,21 @@
                 },
                 {
                   "id": "l126-r-10",
-                  "en": "Let's just say it wasn't cheap - having a roommate helps!",
-                  "spokenText": "Let's just say it wasn't cheap, having a roommate helps!",
+                  "en": "Let's just say it's not cheap, so having a roommate helps!",
+                  "spokenText": "Let's just say it's not cheap, so having a roommate helps!",
                   "tag": {
                     "en": "Skip figures",
-                    "ja": "数字はぼかす",
-                    "ne": "अङ्क नखुलाई",
-                    "zh": "不报数字",
-                    "ko": "숫자 피하기"
+                    "ja": "数字を伏せる",
+                    "ne": "अंक नखोली",
+                    "zh": "略过数字",
+                    "ko": "숫자 생략"
                   },
                   "meaning": {
-                    "en": "Answering the vibe & skipping exact rent or money figures",
-                    "ja": "安くはないってことにしておいてください！ルームメイトがいるので助かってます。",
-                    "ne": "सस्तो चाहिँ पक्कै परेन भनम् न, रुममेट भएर धेरै सजिलो भएको छ!",
-                    "zh": "这么说吧，确实不便宜，还好有室友一起分摊！",
-                    "ko": "싸진 않다고만 해 둘게요. 그래도 룸메이트 덕분에 좀 나아요!"
+                    "en": "Let's just say it's not cheap, so having a roommate helps!",
+                    "ja": "まあ安くはないとだけ言っておくよ。だからルームメイトがいると助かるんだよね！",
+                    "ne": "यति भनौँ न, सस्तो चाहिँ पक्कै छैन, त्यसैले रुममेट हुँदा अलि सजिलो हुन्छ!",
+                    "zh": "这么说吧，确实不便宜，所以有个室友分摊一下挺省心的！",
+                    "ko": "한마디로 싸진 않죠, 그래서 룸메이트가 있는 게 확실히 도움이 돼요!"
                   }
                 }
               ],
@@ -785,21 +785,21 @@
                 },
                 {
                   "id": "l126-r-13",
-                  "en": "We just wanted different things - anyway, how's your week?",
-                  "spokenText": "We just wanted different things, anyway, how's your week?",
+                  "en": "It just didn't work out. Anyway, how's your week?",
+                  "spokenText": "It just didn't work out. Anyway, how's your week?",
                   "tag": {
                     "en": "Close + pivot",
-                    "ja": "締めて話題転換",
-                    "ne": "छोटोमा टुङ्ग्याउने",
-                    "zh": "收尾转场",
-                    "ko": "정리 후 화제 전환"
+                    "ja": "一言＋転換",
+                    "ne": "टुंग्याएर मोड्ने",
+                    "zh": "收住并转场",
+                    "ko": "마무리 + 전환"
                   },
                   "meaning": {
-                    "en": "Breezing past big life questions, breakups, or old drama",
-                    "ja": "お互い求めるものが違ったんですよね。そういえば、今週はどんな感じですか？",
-                    "ne": "हाम्रो चाहना नै अलि फरक पर्‍यो। जे होस्, हजुरको यो हप्ता कस्तो चलिराको छ नि?",
-                    "zh": "我们就是想要的东西不一样。不说这个了，你这周过得怎么样？",
-                    "ko": "서로 원하는 방향이 좀 달랐어요. 그나저나 이번 주는 어땠어요?"
+                    "en": "It just didn't work out. Anyway, how's your week?",
+                    "ja": "まあ、ご縁がなかったってことで。それはそうと、今週はどう？",
+                    "ne": "यस्तै भयो, कुरा मिलेन भनौँ न। खैर, तपाईंको यो हप्ता कस्तो बितिरहेको छ नि?",
+                    "zh": "就是没成呗。不说这个了，你这周怎么样？",
+                    "ko": "그냥 잘 안 풀렸어요. 그나저나 이번 주 어떻게 보내고 있어요?"
                   }
                 }
               ],
@@ -852,40 +852,40 @@
               "replies": [
                 {
                   "id": "l126-r-14",
-                  "en": "Just pacing myself tonight - got an early morning tomorrow.",
-                  "spokenText": "Just pacing myself tonight, got an early morning tomorrow.",
+                  "en": "Just taking it easy tonight, got an early morning tomorrow.",
+                  "spokenText": "Just taking it easy tonight, got an early morning tomorrow.",
                   "tag": {
                     "en": "Early start",
                     "ja": "明日が早い",
                     "ne": "बिहानै काम",
                     "zh": "明早有事",
-                    "ko": "내일 이른 일정"
+                    "ko": "아침 일정"
                   },
                   "meaning": {
-                    "en": "Breezy reply when skipping alcohol at a party",
-                    "ja": "今夜はちょっと控えめにしてるんだ。明日朝が早いからね。",
-                    "ne": "आज चाहिँ अलि सम्हालेरै बसेको, भोलि बिहानै उठ्नु छ नि त।",
-                    "zh": "今晚先悠着点，明天得早起呢。",
-                    "ko": "오늘은 속도 조절 좀 하려고. 내일 아침에 일찍 나가야 해."
+                    "en": "Just taking it easy tonight, got an early morning tomorrow.",
+                    "ja": "今夜はゆっくりするよ。明日、朝早いんだ。",
+                    "ne": "आज राति चाहिँ आराम गर्ने विचार छ, भोलि बिहानै उठ्नु छ नि।",
+                    "zh": "今晚就歇歇啦，明天一早还得起呢。",
+                    "ko": "오늘 밤은 그냥 편하게 쉬려고요, 내일 아침 일찍 나가야 해서요."
                   }
                 },
                 {
                   "id": "l126-r-15",
-                  "en": "Taking a night off tonight - this mocktail is great!",
-                  "spokenText": "Taking a night off tonight, this mocktail is great!",
+                  "en": "Taking tonight off. This mocktail is great!",
+                  "spokenText": "Taking tonight off. This mocktail is great!",
                   "tag": {
                     "en": "Night off",
-                    "ja": "今日は休肝日",
-                    "ne": "आज ब्रेक",
-                    "zh": "今晚歇一晚",
-                    "ko": "하루 쉬어가기"
+                    "ja": "休肝日",
+                    "ne": "आज छुट्टी",
+                    "zh": "今晚歇歇",
+                    "ko": "술 쉬는 날"
                   },
                   "meaning": {
-                    "en": "Breezy reply when skipping alcohol at a party",
-                    "ja": "今夜は休肝日にしてるんだ！このノンアルカクテル、すごくおいしいよ！",
-                    "ne": "आज साँझ चाहिँ ब्रेक लिएको छु, यो मकटेल नै क्या मिठो रहेछ!",
-                    "zh": "今晚歇一晚不喝了，这杯无酒精特调真好喝！",
-                    "ko": "오늘 하루는 쉬어 가려고! 이 논알코올 칵테일 진짜 맛있어."
+                    "en": "Taking tonight off. This mocktail is great!",
+                    "ja": "今夜はノンアルでまったり。このモクテル、めちゃくちゃおいしい！",
+                    "ne": "आज चाहिँ यत्तिकै रमाइलो गर्दै छु। यो मकटेल त कस्तो मीठो रहेछ!",
+                    "zh": "今晚不喝啦。这杯无酒精鸡尾酒真不错！",
+                    "ko": "오늘은 술 좀 쉬려고요. 이 논알코올 칵테일 진짜 맛있네요!"
                   }
                 }
               ],
@@ -1225,8 +1225,8 @@
     },
     {
       "id": "l126-p-3",
-      "en": "We don't have to talk about it if it's fresh.",
-      "spokenText": "We don't have to talk about it if it's fresh.",
+      "en": "We don't have to talk about it if it's still fresh.",
+      "spokenText": "We don't have to talk about it if it's still fresh.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Thanks for checking - maybe another night, honestly.",
@@ -1235,24 +1235,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Low-Pressure Questions",
-        "ja": "気遣いのある聞き方",
-        "ne": "दबाबबिना प्रश्न सोध्ने",
-        "zh": "留余地聊私事",
-        "ko": "편하게 묻는 질문"
+        "ja": "気遣いのある質問と境界線",
+        "ne": "सहज प्रश्न र गोपनीयता",
+        "zh": "无压力提问与保密",
+        "ko": "배려 있는 질문과 프라이버시"
       },
       "contextCue": {
         "en": "Checking comfort mid-conversation around fresh news - Shows emotional awareness around recent breakups or job news.",
-        "ja": "話しづらい話題か途中で確認する（失恋や退職の直後など、まだ気持ちの整理がついていない相手への思いやりが伝わります。\"fresh\" は「起きたばかりで生々しい」というニュアンスです。）",
-        "ne": "हालसालैको घटनाबारे कुरा गर्दा साथीको मुड बुझ्दा (ब्रेकअप वा जागिर छुटेको ताजा खबर सुन्दा सिधै कारण खोतल्नुको साटो पहिले 'Is it cool if I ask...?' भनेर सोध्नुस्। यसो गर्दा तपाईंले साथीको मन बुझ्नुभएको देखिन्छ।)",
-        "zh": "聊到刚发生的变故时先探探口风（这里的“fresh”不是“新鲜”，而是指分手或离职刚发生不久、情绪还很敏感；先确认一句，分寸感马上就出来了。）",
-        "ko": "최근 일 얘기해도 될지 먼저 확인하기 (여기서 \"fresh\"는 '신선하다'가 아니라 이별이나 퇴사 직후처럼 '아직 얼마 안 돼서 마음이 아프거나 말하기 조심스러울 때'를 뜻해요. 대화를 이어 가기 전에 상대의 기분을 한 번 짚어 주는 세심한 표현이에요.)"
+        "ja": "会話の途中で相手の気持ちや話せる余裕を確かめる（最近の破局や転職など、まだ生々しい話題への配慮が伝わります。）",
+        "ne": "ताजा प्रसंगमा कुराकानी बीचमै सहजता बुझ्दा (भर्खरैको ब्रेकअप वा जागिरको खबरजस्ता संवेदनशील विषयमा समवेदना देखाउँछ।)",
+        "zh": "聊到近期敏感变化时先确认对方是否方便（面对刚分手或刚换工作这类敏感近况，能体现你的分寸感。）",
+        "ko": "대화 도중 민감한 최근 일에 대해 상대 의향 살피기 (최근 이별이나 이직 소식처럼 아직 민감할 수 있는 주제를 배려할 때 좋아요.)"
       },
       "meaning": {
-        "en": "Checking comfort mid-conversation around fresh news",
-        "ja": "まだ起きたばかりなら、無理に話さなくてもいいからね。",
-        "ne": "यो अझै ताजै छ भने कुरा नगर्दा नि हुन्छ है।",
-        "zh": "要是这事刚发生没多久，咱们先不聊也行。",
-        "ko": "아직 얼마 안 돼서 힘들면 그 얘긴 안 해도 돼."
+        "en": "We don't have to talk about it if it's still fresh.",
+        "ja": "まだ生々しくて話しづらいなら、無理に話さなくていいよ。",
+        "ne": "घाउ अझै ताजै छ भने यसबारे कुरा नगरे नि हुन्छ है।",
+        "zh": "要是心里还过不去的话，咱们不聊这个也行。",
+        "ko": "아직 마음 추스르기 힘들면 굳이 얘기 안 해도 돼요."
       },
       "scene": "listening-nod",
       "seed": 130,
@@ -1326,30 +1326,30 @@
     },
     {
       "id": "l126-r-4",
-      "en": "Yeah, totally fine! I'm doing way better now.",
-      "spokenText": "Yeah, totally fine! I'm doing way better now.",
+      "en": "Oh, I don't mind talking about it. I'm doing way better now.",
+      "spokenText": "Oh, I don't mind talking about it. I'm doing way better now.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Low-Pressure Questions",
-        "ja": "気遣いのある聞き方",
-        "ne": "दबाबबिना प्रश्न सोध्ने",
-        "zh": "留余地聊私事",
-        "ko": "편하게 묻는 질문"
+        "ja": "気遣いのある質問と境界線",
+        "ne": "सहज प्रश्न र गोपनीयता",
+        "zh": "无压力提问与保密",
+        "ko": "배려 있는 질문과 프라이버시"
       },
       "contextCue": {
         "en": "When someone says \"We don't have to talk about it if it's fresh.\" (Shows emotional awareness around recent breakups or job news.)",
-        "ja": "「We don't have to talk about it if it's fresh.」と言われたときの返事（失恋や退職の直後など、まだ気持ちの整理がついていない相手への思いやりが伝わります。\"fresh\" は「起きたばかりで生々しい」というニュアンスです。）",
-        "ne": "\"We don't have to talk about it if it's fresh.\" भन्दा फर्काउने जवाफ (ब्रेकअप वा जागिर छुटेको ताजा खबर सुन्दा सिधै कारण खोतल्नुको साटो पहिले 'Is it cool if I ask...?' भनेर सोध्नुस्। यसो गर्दा तपाईंले साथीको मन बुझ्नुभएको देखिन्छ।)",
-        "zh": "当对方说“We don't have to talk about it if it's fresh.”时的回应（这里的“fresh”不是“新鲜”，而是指分手或离职刚发生不久、情绪还很敏感；先确认一句，分寸感马上就出来了。）",
-        "ko": "\"We don't have to talk about it if it's fresh.\"라고 말을 걸어왔을 때의 대답 (여기서 \"fresh\"는 '신선하다'가 아니라 이별이나 퇴사 직후처럼 '아직 얼마 안 돼서 마음이 아프거나 말하기 조심스러울 때'를 뜻해요. 대화를 이어 가기 전에 상대의 기분을 한 번 짚어 주는 세심한 표현이에요.)"
+        "ja": "「We don't have to talk about it if it's fresh.」と言われたときの返事（最近の破局や転職など、まだ生々しい話題への配慮が伝わります。）",
+        "ne": "\"We don't have to talk about it if it's fresh.\" भन्दा फर्काउने जवाफ (भर्खरैको ब्रेकअप वा जागिरको खबरजस्ता संवेदनशील विषयमा समवेदना देखाउँछ।)",
+        "zh": "当对方说“We don't have to talk about it if it's fresh.”时的回应（面对刚分手或刚换工作这类敏感近况，能体现你的分寸感。）",
+        "ko": "\"We don't have to talk about it if it's fresh.\"라고 말을 걸어왔을 때의 대답 (최근 이별이나 이직 소식처럼 아직 민감할 수 있는 주제를 배려할 때 좋아요.)"
       },
       "meaning": {
-        "en": "Checking comfort mid-conversation around fresh news",
-        "ja": "うん、全然大丈夫だよ！今はもうだいぶ落ち着いたから。",
-        "ne": "अँ, केही फरक पर्दैन! अहिले त म पहिलेभन्दा धेरै ठिक भइसकेँ।",
-        "zh": "没事，完全可以聊！我现在状态好多了。",
-        "ko": "응, 완전 괜찮아! 이제 훨씬 나아졌어."
+        "en": "Oh, I don't mind talking about it. I'm doing way better now.",
+        "ja": "ああ、全然話して大丈夫だよ。今はもうだいぶ落ち着いたから。",
+        "ne": "ए, मलाई कुरा गर्न केही फरक पर्दैन। म अहिले पहिलेभन्दा धेरै ठीक छु।",
+        "zh": "没事儿，聊聊也无妨，我现在好多了。",
+        "ko": "아, 얘기해도 괜찮아요. 지금은 훨씬 나아졌거든요."
       },
       "scene": "listening-nod",
       "seed": 133,
@@ -1617,30 +1617,30 @@
     },
     {
       "id": "l126-r-10",
-      "en": "Let's just say it wasn't cheap - having a roommate helps!",
-      "spokenText": "Let's just say it wasn't cheap, having a roommate helps!",
+      "en": "Let's just say it's not cheap, so having a roommate helps!",
+      "spokenText": "Let's just say it's not cheap, so having a roommate helps!",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Breezy Deflections",
-        "ja": "軽やかなかわし方",
-        "ne": "हाँसेरै प्रश्न टार्ने",
-        "zh": "笑着挡回八卦",
-        "ko": "가볍게 받아넘기기"
+        "ja": "さらっとかわす一言",
+        "ne": "सहज टार्ने कला",
+        "zh": "轻松化解提问",
+        "ko": "산뜻하게 질문 넘기기"
       },
       "contextCue": {
         "en": "When someone says \"Great light in here! How much is your rent, if you don't mind?\" (Satisfies curiosity about rent or pay with warmth and humor while skipping exact figures.)",
-        "ja": "「Great light in here! How much is your rent, if you don't mind?」と言われたときの返事（金額をそのまま言いたくないときは、具体的な数字ではなく「高い・安い」の感覚だけをユーモア混じりに返すと、相手の好奇心を受け止めつつ線を引けます。）",
-        "ne": "\"Great light in here! How much is your rent, if you don't mind?\" भन्दा फर्काउने जवाफ (नेपालमा कोठाभाडा वा तलब सोध्नु सामान्य मानिए पनि अङ्ग्रेजीमा ठ्याक्कै अङ्क भन्न मन नलाग्दा सिधै 'भन्दिनँ' नभन्नुस्। 'More than I'd like' जस्तो हल्का ठट्टाले कुरा पनि मिठो रहन्छ अनि अङ्क पनि खुलाउनुपर्दैन।)",
-        "zh": "当对方说“Great light in here! How much is your rent, if you don't mind?”时的回应（英语里被问到钱时，用“More than I'd like”或“Let's just say...”给个模糊感受就行，大家一听就会心一笑，不会继续追着要数字。）",
-        "ko": "\"Great light in here! How much is your rent, if you don't mind?\"라고 말을 걸어왔을 때의 대답 (한국어에서는 '그냥 적당히 내요'라고 얼버무리기 쉬운데, 영어에서는 \"More than I'd like, honestly!\"처럼 유머를 살짝 섞어 넘겨요. 정확한 금액은 피하면서도 상대가 민망해하지 않게 만드는 요령이에요.)"
+        "ja": "「Great light in here! How much is your rent, if you don't mind?」と言われたときの返事（家賃や給与の具体的な金額を伏せたまま、ユーモアで相手の好奇心を満たせます。）",
+        "ne": "\"Great light in here! How much is your rent, if you don't mind?\" भन्दा फर्काउने जवाफ (भाडा वा तलबको ठ्याक्कै अंक नखुलाई हल्का ठट्टासहित अर्को मान्छेको जिज्ञासा शान्त पार्छ।)",
+        "zh": "当对方说“Great light in here! How much is your rent, if you don't mind?”时的回应（既幽默地回应了对方的好奇，又自然避开了房租或薪水的具体金额。）",
+        "ko": "\"Great light in here! How much is your rent, if you don't mind?\"라고 말을 걸어왔을 때의 대답 (집세나 연봉의 구체적인 액수를 밝히지 않고도 유쾌하게 넘길 수 있어요.)"
       },
       "meaning": {
-        "en": "Answering the vibe & skipping exact rent or money figures",
-        "ja": "安くはないってことにしておいてください！ルームメイトがいるので助かってます。",
-        "ne": "सस्तो चाहिँ पक्कै परेन भनम् न, रुममेट भएर धेरै सजिलो भएको छ!",
-        "zh": "这么说吧，确实不便宜，还好有室友一起分摊！",
-        "ko": "싸진 않다고만 해 둘게요. 그래도 룸메이트 덕분에 좀 나아요!"
+        "en": "Let's just say it's not cheap, so having a roommate helps!",
+        "ja": "まあ安くはないとだけ言っておくよ。だからルームメイトがいると助かるんだよね！",
+        "ne": "यति भनौँ न, सस्तो चाहिँ पक्कै छैन, त्यसैले रुममेट हुँदा अलि सजिलो हुन्छ!",
+        "zh": "这么说吧，确实不便宜，所以有个室友分摊一下挺省心的！",
+        "ko": "한마디로 싸진 않죠, 그래서 룸메이트가 있는 게 확실히 도움이 돼요!"
       },
       "scene": "listening-nod",
       "seed": 142,
@@ -1780,30 +1780,30 @@
     },
     {
       "id": "l126-r-13",
-      "en": "We just wanted different things - anyway, how's your week?",
-      "spokenText": "We just wanted different things, anyway, how's your week?",
+      "en": "It just didn't work out. Anyway, how's your week?",
+      "spokenText": "It just didn't work out. Anyway, how's your week?",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Breezy Deflections",
-        "ja": "軽やかなかわし方",
-        "ne": "हाँसेरै प्रश्न टार्ने",
-        "zh": "笑着挡回八卦",
-        "ko": "가볍게 받아넘기기"
+        "ja": "さらっとかわす一言",
+        "ne": "सहज टार्ने कला",
+        "zh": "轻松化解提问",
+        "ko": "산뜻하게 질문 넘기기"
       },
       "contextCue": {
         "en": "When someone says \"Are you staying here long-term or moving back eventually?\" (Closes the topic with a smile and zero gossip hooks instead of stiff silence.)",
-        "ja": "「Are you staying here long-term or moving back eventually?」と言われたときの返事（元恋人や以前のトラブルを聞かれても、細かい経緯には触れず一文で区切るのがコツです。余計な詮索の余地を残さずに話を終えられます。）",
-        "ne": "\"Are you staying here long-term or moving back eventually?\" भन्दा फर्काउने जवाफ (पुरानो झगडा वा भविष्यको योजनामा थप प्रश्न नआओस् भन्नका लागि लामो स्पष्टीकरण नदिनुस्। 'a whole long story for another day' जस्तो एक लाइनमै कुरा टुङ्ग्याएर हाँस्नुभयो भने गफ पनि चिसिँदैन अनि अरूले थप खोतल्ने मौका पनि पाउँदैनन्।)",
-        "zh": "当对方说“Are you staying here long-term or moving back eventually?”时的回应（关键是别透露任何细节，像“We just wanted different things”这样一句定调，立刻接“anyway”换话题，对方就没有顺着追问的空间。）",
-        "ko": "\"Are you staying here long-term or moving back eventually?\"라고 말을 걸어왔을 때의 대답 (\"I don't want to talk about it\"처럼 딱 잘라 말하면 자칫 분위기가 얼어붙어요. 대신 구체적인 사연은 빼고 한 줄로 깔끔하게 정리해 주면, 추가 질문이 이어질 여지를 남기지 않고 웃으며 넘어갈 수 있어요.)"
+        "ja": "「Are you staying here long-term or moving back eventually?」と言われたときの返事（気まずい沈黙を作らず、誰の悪口も言わない一言で笑顔のまま話題を閉じられます。）",
+        "ne": "\"Are you staying here long-term or moving back eventually?\" भन्दा फर्काउने जवाफ (कसैको आलोचना वा असहज मौनताबिना नै मुस्कानसहित विषय टुंग्याउँछ।)",
+        "zh": "当对方说“Are you staying here long-term or moving back eventually?”时的回应（不留八卦话头也没有冷场沉默，体面笑着就把话题收住。）",
+        "ko": "\"Are you staying here long-term or moving back eventually?\"라고 말을 걸어왔을 때의 대답 (뒷말 나올 여지나 어색한 침묵 없이 웃으면서 자연스럽게 주제를 닫을 수 있어요.)"
       },
       "meaning": {
-        "en": "Breezing past big life questions, breakups, or old drama",
-        "ja": "お互い求めるものが違ったんですよね。そういえば、今週はどんな感じですか？",
-        "ne": "हाम्रो चाहना नै अलि फरक पर्‍यो। जे होस्, हजुरको यो हप्ता कस्तो चलिराको छ नि?",
-        "zh": "我们就是想要的东西不一样。不说这个了，你这周过得怎么样？",
-        "ko": "서로 원하는 방향이 좀 달랐어요. 그나저나 이번 주는 어땠어요?"
+        "en": "It just didn't work out. Anyway, how's your week?",
+        "ja": "まあ、ご縁がなかったってことで。それはそうと、今週はどう？",
+        "ne": "यस्तै भयो, कुरा मिलेन भनौँ न। खैर, तपाईंको यो हप्ता कस्तो बितिरहेको छ नि?",
+        "zh": "就是没成呗。不说这个了，你这周怎么样？",
+        "ko": "그냥 잘 안 풀렸어요. 그나저나 이번 주 어떻게 보내고 있어요?"
       },
       "scene": "listening-nod",
       "seed": 147,
@@ -1815,8 +1815,8 @@
       "spokenText": "Wait, why aren't you drinking tonight?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Just pacing myself tonight - got an early morning tomorrow.",
-        "spokenText": "Just pacing myself tonight, got an early morning tomorrow."
+        "en": "Just taking it easy tonight, got an early morning tomorrow.",
+        "spokenText": "Just taking it easy tonight, got an early morning tomorrow."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1846,30 +1846,30 @@
     },
     {
       "id": "l126-r-14",
-      "en": "Just pacing myself tonight - got an early morning tomorrow.",
-      "spokenText": "Just pacing myself tonight, got an early morning tomorrow.",
+      "en": "Just taking it easy tonight, got an early morning tomorrow.",
+      "spokenText": "Just taking it easy tonight, got an early morning tomorrow.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Breezy Deflections",
-        "ja": "軽やかなかわし方",
-        "ne": "हाँसेरै प्रश्न टार्ने",
-        "zh": "笑着挡回八卦",
-        "ko": "가볍게 받아넘기기"
+        "ja": "さらっとかわす一言",
+        "ne": "सहज टार्ने कला",
+        "zh": "轻松化解提问",
+        "ko": "산뜻하게 질문 넘기기"
       },
       "contextCue": {
         "en": "When someone says \"Wait, why aren't you drinking tonight?\" (Keeps things upbeat at bars or parties with zero need to explain personal reasons.)",
-        "ja": "「Wait, why aren't you drinking tonight?」と言われたときの返事（「すみません、今日はちょっと」と謝る必要はありません。\"Taking a night off\" のように軽く伝え、飲んでいるドリンクを楽しむ姿を見せれば場も白けません。）",
-        "ne": "\"Wait, why aren't you drinking tonight?\" भन्दा फर्काउने जवाफ (पार्टी वा बारमा किन नपिएको भनेर सोध्दा स्वास्थ्य वा पर्सनल कारण बेलिविस्तार लाउनैपर्दैन। 'Just pacing myself tonight' भन्नाले 'आज अलि विचार गरेर हल्का नै राखेको' भन्ने बुझिन्छ, जसले मुड रमाइलै राख्छ।)",
-        "zh": "当对方说“Wait, why aren't you drinking tonight?”时的回应（在国外酒吧或派对上不喝酒，完全不用像国内酒局那样交代身体或吃药原因；顺嘴夸一句手里的无酒精特调，气氛不冷，对方也不会继续劝酒。）",
-        "ko": "\"Wait, why aren't you drinking tonight?\"라고 말을 걸어왔을 때의 대답 (건강이나 개인 사정을 구구절절 설명하지 않아도 \"pacing myself\"('속도 조절 중') 한마디면 충분해요. 손에 든 음료 칭찬을 살짝 덧붙이면 파티 분위기도 그대로 살릴 수 있어요.)"
+        "ja": "「Wait, why aren't you drinking tonight?」と言われたときの返事（健康や個人的な事情を詳しく説明しなくても、明るい一言で自然に納得してもらえます。）",
+        "ne": "\"Wait, why aren't you drinking tonight?\" भन्दा फर्काउने जवाफ (निजी कारण खोतल्नै नपरी पार्टीको माहोल रमाइलो राख्दै कुरा टुंग्याउँछ।)",
+        "zh": "当对方说“Wait, why aren't you drinking tonight?”时的回应（无需解释任何私人原因，用轻松自然的一句话就能让聚会气氛继续愉快。）",
+        "ko": "\"Wait, why aren't you drinking tonight?\"라고 말을 걸어왔을 때의 대답 (개인적인 이유를 구구절절 설명할 필요 없이 산뜻한 한마디로 넘어갈 수 있어요.)"
       },
       "meaning": {
-        "en": "Breezy reply when skipping alcohol at a party",
-        "ja": "今夜はちょっと控えめにしてるんだ。明日朝が早いからね。",
-        "ne": "आज चाहिँ अलि सम्हालेरै बसेको, भोलि बिहानै उठ्नु छ नि त।",
-        "zh": "今晚先悠着点，明天得早起呢。",
-        "ko": "오늘은 속도 조절 좀 하려고. 내일 아침에 일찍 나가야 해."
+        "en": "Just taking it easy tonight, got an early morning tomorrow.",
+        "ja": "今夜はゆっくりするよ。明日、朝早いんだ。",
+        "ne": "आज राति चाहिँ आराम गर्ने विचार छ, भोलि बिहानै उठ्नु छ नि।",
+        "zh": "今晚就歇歇啦，明天一早还得起呢。",
+        "ko": "오늘 밤은 그냥 편하게 쉬려고요, 내일 아침 일찍 나가야 해서요."
       },
       "scene": "listening-nod",
       "seed": 149,
@@ -1877,30 +1877,30 @@
     },
     {
       "id": "l126-r-15",
-      "en": "Taking a night off tonight - this mocktail is great!",
-      "spokenText": "Taking a night off tonight, this mocktail is great!",
+      "en": "Taking tonight off. This mocktail is great!",
+      "spokenText": "Taking tonight off. This mocktail is great!",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Breezy Deflections",
-        "ja": "軽やかなかわし方",
-        "ne": "हाँसेरै प्रश्न टार्ने",
-        "zh": "笑着挡回八卦",
-        "ko": "가볍게 받아넘기기"
+        "ja": "さらっとかわす一言",
+        "ne": "सहज टार्ने कला",
+        "zh": "轻松化解提问",
+        "ko": "산뜻하게 질문 넘기기"
       },
       "contextCue": {
         "en": "When someone says \"Wait, why aren't you drinking tonight?\" (Keeps things upbeat at bars or parties with zero need to explain personal reasons.)",
-        "ja": "「Wait, why aren't you drinking tonight?」と言われたときの返事（「すみません、今日はちょっと」と謝る必要はありません。\"Taking a night off\" のように軽く伝え、飲んでいるドリンクを楽しむ姿を見せれば場も白けません。）",
-        "ne": "\"Wait, why aren't you drinking tonight?\" भन्दा फर्काउने जवाफ (पार्टी वा बारमा किन नपिएको भनेर सोध्दा स्वास्थ्य वा पर्सनल कारण बेलिविस्तार लाउनैपर्दैन। 'Just pacing myself tonight' भन्नाले 'आज अलि विचार गरेर हल्का नै राखेको' भन्ने बुझिन्छ, जसले मुड रमाइलै राख्छ।)",
-        "zh": "当对方说“Wait, why aren't you drinking tonight?”时的回应（在国外酒吧或派对上不喝酒，完全不用像国内酒局那样交代身体或吃药原因；顺嘴夸一句手里的无酒精特调，气氛不冷，对方也不会继续劝酒。）",
-        "ko": "\"Wait, why aren't you drinking tonight?\"라고 말을 걸어왔을 때의 대답 (건강이나 개인 사정을 구구절절 설명하지 않아도 \"pacing myself\"('속도 조절 중') 한마디면 충분해요. 손에 든 음료 칭찬을 살짝 덧붙이면 파티 분위기도 그대로 살릴 수 있어요.)"
+        "ja": "「Wait, why aren't you drinking tonight?」と言われたときの返事（健康や個人的な事情を詳しく説明しなくても、明るい一言で自然に納得してもらえます。）",
+        "ne": "\"Wait, why aren't you drinking tonight?\" भन्दा फर्काउने जवाफ (निजी कारण खोतल्नै नपरी पार्टीको माहोल रमाइलो राख्दै कुरा टुंग्याउँछ।)",
+        "zh": "当对方说“Wait, why aren't you drinking tonight?”时的回应（无需解释任何私人原因，用轻松自然的一句话就能让聚会气氛继续愉快。）",
+        "ko": "\"Wait, why aren't you drinking tonight?\"라고 말을 걸어왔을 때의 대답 (개인적인 이유를 구구절절 설명할 필요 없이 산뜻한 한마디로 넘어갈 수 있어요.)"
       },
       "meaning": {
-        "en": "Breezy reply when skipping alcohol at a party",
-        "ja": "今夜は休肝日にしてるんだ！このノンアルカクテル、すごくおいしいよ！",
-        "ne": "आज साँझ चाहिँ ब्रेक लिएको छु, यो मकटेल नै क्या मिठो रहेछ!",
-        "zh": "今晚歇一晚不喝了，这杯无酒精特调真好喝！",
-        "ko": "오늘 하루는 쉬어 가려고! 이 논알코올 칵테일 진짜 맛있어."
+        "en": "Taking tonight off. This mocktail is great!",
+        "ja": "今夜はノンアルでまったり。このモクテル、めちゃくちゃおいしい！",
+        "ne": "आज चाहिँ यत्तिकै रमाइलो गर्दै छु। यो मकटेल त कस्तो मीठो रहेछ!",
+        "zh": "今晚不喝啦。这杯无酒精鸡尾酒真不错！",
+        "ko": "오늘은 술 좀 쉬려고요. 이 논알코올 칵테일 진짜 맛있네요!"
       },
       "scene": "listening-nod",
       "seed": 150,
@@ -2123,7 +2123,7 @@
       },
       "options": [
         "Give me every detail about who caused the breakup.",
-        "We don't have to talk about it if it's fresh.",
+        "We don't have to talk about it if it's still fresh.",
         "Why didn't you tell me all the reasons right away?",
         "You have to explain the whole fight right now."
       ],

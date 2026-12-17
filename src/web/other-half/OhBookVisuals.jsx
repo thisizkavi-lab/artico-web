@@ -667,6 +667,46 @@ function PottedLeafPlant({ x = 84, y = 186, scale = 1 }) {
   )
 }
 
+export function OhToneSwitchArt({ setback, animated }) {
+  const palette = setback
+    ? { room:'#e6e8f4', border:'#6b6782', light:'#f0edf8', ground:'#d6d9ea', mark:'#9c5146' }
+    : { room:'#e6efe7', border:'#5a7467', light:'#fbf5df', ground:'#d4e4d9', mark:'#2c7963' }
+  return (
+    <svg viewBox="0 0 474 206" className="ohb-tone-art" data-animate={animated || undefined}
+      aria-hidden="true" focusable="false">
+      <rect width="474" height="206" fill={palette.room} />
+      <path d="M0 154q99-6 208 5t266-5v52H0Z" fill={palette.ground}/>
+      <rect x="58" y="30" width="97" height="89" rx="2" fill={palette.light} stroke={palette.border} strokeWidth="2" />
+      <path d="M59 79h95m-48-48v86M49 120h117" fill="none" stroke={palette.border} strokeWidth="2" strokeLinecap="round" />
+      <path d="M64 73q10-24 22 0l3-10q7-8 13 10m11 3q14-26 24-6l9-9" fill="none"
+        stroke={palette.border} opacity=".45" strokeWidth="1.6" />
+      <path d="M237 0v28m-20 19 6-17q14-5 27 0l8 17Z" fill="#e9ad55" stroke="#735642" strokeWidth="1.7"/>
+      <path d="M223 47q14 8 32 0" fill="none" stroke="#735642" strokeWidth="1.7"/>
+      <circle cx="394" cy="45" r="17" fill="#f9f2e4" stroke={palette.border} strokeWidth="1.6" />
+      <path d="M394 35v11l7 3" stroke={palette.border} strokeWidth="2" fill="none" strokeLinecap="round"/>
+      <g className="ohb-tone-person">
+        <EditorialActor who="maya" x={135} y={115} facing="right" mood={setback ? 'unsure' : 'warm'} gesture="chat" scale={1.2} />
+      </g>
+      <g className="ohb-tone-reaction" style={{transformOrigin:'337px 126px'}}>
+        <EditorialActor who="leo" x={345} y={117} facing="left" mood={setback ? 'unsure' : 'laugh'}
+          gesture={setback ? 'chat' : 'point'} scale={1.22} />
+      </g>
+      <path d="M178 157h120l-6 5H183Zm14 5h5l-2 30h-6Zm86 0h5l4 30h-6Z" fill="#7b654e" />
+      <path d="M194 152h25l-3 8h-16z" fill="#faf0db"/>
+      <path d="M258 152h25l-3 8h-16z" fill="#faf0db"/>
+      <g className="ohb-tone-ticket">
+        <path d="M211 85l53-5 2 12q-10 4 2 10l1 11-54 6-1-11q9-5-1-10Z"
+          fill="#fff8e8" stroke={palette.border} strokeWidth="1.8" strokeLinejoin="round" />
+        <path d="M222 94l10-1m-9 7 11-1m-11 7 11-1" stroke={palette.border} strokeWidth="1.3" strokeLinecap="round"/>
+        <path d={setback ? 'M246 92l10 10m-1-12-8 13' : 'M243 99l5 4 9-11'} fill="none"
+          stroke={palette.mark} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"/>
+      </g>
+      <path className="ohb-tone-trace" pathLength="1" d={setback ? 'M329 64q17 2 31 0l10 1' : 'M326 73q17-2 29-15l12-8'}
+        fill="none" stroke={palette.mark} strokeWidth="2.8" strokeLinecap="round" />
+    </svg>
+  )
+}
+
 export function OhSceneArt({ scene = 'start' }) {
   switch (scene) {
     /* Open breezy window in conference room: Maya chilly, colleague offering to shut window */

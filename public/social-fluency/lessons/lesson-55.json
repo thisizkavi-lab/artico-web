@@ -440,21 +440,21 @@
                 },
                 {
                   "id": "l55-p-2",
-                  "en": "I canceled last month, so there's a $19.99 billing error I'd like refunded.",
-                  "spokenText": "I canceled last month, so there's a nineteen ninety-nine billing error I'd like refunded.",
+                  "en": "I canceled last month, so there's a $19.99 charge I'd like refunded.",
+                  "spokenText": "I canceled last month, so there's a $19.99 charge I'd like refunded.",
                   "tag": {
                     "en": "After canceling",
-                    "ja": "解約後の請求",
-                    "ne": "क्यान्सल गरिसकेपछि",
-                    "zh": "取消后仍扣费",
+                    "ja": "解約後の誤請求",
+                    "ne": "रद्दपछिको बिल",
+                    "zh": "退订后扣费",
                     "ko": "해지 후 청구"
                   },
                   "meaning": {
-                    "en": "Flagging a duplicate charge or billing error",
-                    "ja": "先月解約したのですが、19.99ドルの請求ミスがあり、返金をお願いしたいです。",
-                    "ne": "मैले अघिल्लो महिना नै क्यान्सल गरिसकेको थिएँ, तैपनि बिलिङ गल्तीले १९.९९ डलर काटिएछ। त्यो रिफन्ड गरिदिनुस् न।",
-                    "zh": "我上个月已经取消订阅了，账单上还是误扣了 19.99 美元，想麻烦退一下。",
-                    "ko": "지난달에 해지했는데 19.99달러가 잘못 청구돼서 환불받고 싶어요."
+                    "en": "I canceled last month, so there's a $19.99 charge I'd like refunded.",
+                    "ja": "先月解約したはずなんですが、19.99ドルの請求が来ているので返金してほしいんです。",
+                    "ne": "मैले अघिल्लो महिना नै क्यान्सिल गरेको थिएँ, त्यसैले यो १९.९९ डलरको चार्ज फिर्ता होस् भन्ने चाहन्छु।",
+                    "zh": "我上个月就取消了，所以有笔19.99美元的扣款我想申请退款。",
+                    "ko": "제가 지난달에 해지했는데 19.99달러가 청구돼서 환불받고 싶어요."
                   }
                 }
               ],
@@ -605,14 +605,14 @@
               "prompts": [
                 {
                   "id": "l55-p-4",
-                  "en": "All set! I just refunded that duplicate charge back to your card.",
-                  "spokenText": "All set! I just refunded that duplicate charge back to your card.",
+                  "en": "All set! I just refunded that duplicate charge back to your account.",
+                  "spokenText": "All set! I just refunded that duplicate charge back to your account.",
                   "meaning": {
-                    "en": "Checking refund timing & asking to waive an overdraft fee",
-                    "ja": "手続きが完了しました。二重請求の分をカードへ返金いたしました。",
-                    "ne": "भयो है! मैले त्यो दोहोरो चार्ज भर्खरै हजुरको कार्डमा रिफन्ड गरिदिएँ।",
-                    "zh": "处理好了！我刚把那笔重复扣款原路退回您的卡里了。",
-                    "ko": "다 처리됐어요! 중복 결제된 금액 바로 카드로 환불해 드렸어요."
+                    "en": "All set! I just refunded that duplicate charge back to your account.",
+                    "ja": "完了しました！重複して引き落とされた分を、ただいまお客様の口座へ返金いたしました。",
+                    "ne": "काम भयो है! त्यो दोहोरो चार्ज मैले भर्खरै तपाईंको खातामा फिर्ता पठाइदिएँ।",
+                    "zh": "搞定了！我刚把那笔重复扣款退回您的账户了。",
+                    "ko": "처리 완료됐습니다! 중복 결제된 금액 방금 계좌로 환불해 드렸어요."
                   }
                 }
               ],
@@ -872,14 +872,14 @@
               "replies": [
                 {
                   "id": "l55-r-7",
-                  "en": "I see that transaction now. Let's block that card right away and check recent swipes.",
-                  "spokenText": "I see that transaction now. Let's block that card right away and check recent swipes.",
+                  "en": "I see that transaction now. Let's check the details and get a dispute started for you.",
+                  "spokenText": "I see that transaction now. Let's check the details and get a dispute started for you.",
                   "meaning": {
-                    "en": "Reporting an unauthorized charge or filing a dispute",
-                    "ja": "該当の取引を確認いたしました。すぐにそのカードを停止し、直近の利用履歴もご一緒に確認いたします。",
-                    "ne": "ल, त्यो कारोबार देखियो हजुर। अहिले तुरुन्तै त्यो कार्ड ब्लक गरौँ अनि पछिल्ला खर्चहरू पनि हेरौँ।",
-                    "zh": "我看到这笔交易了。我们马上帮您锁掉这张卡，再一起核对一下最近的刷卡记录。",
-                    "ko": "지금 그 거래 내역이 보이네요. 바로 카드부터 정지하고 최근 결제 건을 확인해 볼게요."
+                    "en": "I see that transaction now. Let's check the details and get a dispute started for you.",
+                    "ja": "はい、その取引履歴が確認できました。詳細を確認して、異議申し立ての手続きを始めましょう。",
+                    "ne": "अँ, मैले त्यो कारोबार देखेँ। विवरण हेरेर तपाईंको लागि डिस्प्युट प्रक्रिया सुरु गरौँ है।",
+                    "zh": "我看到那笔交易了。我们核对一下细节，这就帮您发起争议申诉。",
+                    "ko": "네, 해당 거래 내역 지금 확인됐어요. 세부 내용 확인하고 이의 제기 바로 진행해 드릴게요."
                   }
                 }
               ],
@@ -944,14 +944,14 @@
                 },
                 {
                   "id": "l55-r-9",
-                  "en": "I don't recognize this charge at all.",
-                  "spokenText": "I don't recognize this charge at all.",
+                  "en": "I don't recognize any of those charges.",
+                  "spokenText": "I don't recognize any of those charges.",
                   "meaning": {
-                    "en": "Sorting real purchases from fraud on a security call",
-                    "ja": "この請求にはまったく身に覚えがありません。",
-                    "ne": "यो चार्ज त म पटक्कै चिन्दिनँ।",
-                    "zh": "这笔扣款我一点印象都没有。",
-                    "ko": "이 결제는 전혀 모르는 내역이에요."
+                    "en": "I don't recognize any of those charges.",
+                    "ja": "その請求はどれも身に覚えがないんです。",
+                    "ne": "तीमध्ये कुनै पनि चार्ज मलाई चिनेको जस्तो लागेन।",
+                    "zh": "这几笔扣款我一笔都不认识。",
+                    "ko": "그 결제 내역들 다 제가 쓴 기억이 전혀 없어요."
                   }
                 }
               ],
@@ -1681,8 +1681,8 @@
     },
     {
       "id": "l55-p-2",
-      "en": "I canceled last month, so there's a $19.99 billing error I'd like refunded.",
-      "spokenText": "I canceled last month, so there's a nineteen ninety-nine billing error I'd like refunded.",
+      "en": "I canceled last month, so there's a $19.99 charge I'd like refunded.",
+      "spokenText": "I canceled last month, so there's a $19.99 charge I'd like refunded.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Let me check! Is the second one still pending, or posted?",
@@ -1692,23 +1692,23 @@
       "sectionLabel": {
         "en": "Double Charges",
         "ja": "二重請求の解決",
-        "ne": "दोहोरो चार्ज",
+        "ne": "दोहोरो बिल सच्याउने",
         "zh": "处理重复扣款",
-        "ko": "이중 결제 환불"
+        "ko": "중복 결제 해결"
       },
       "contextCue": {
         "en": "Flagging a duplicate charge or billing error - Starting with \"It looks like...\" keeps the tone calm and makes managers eager to help.",
-        "ja": "二重請求や請求ミスを伝える（日本語の「二重請求されています」をそのまま英語にすると責めているように響きがちです。\"It looks like...\"（「〜になっているようです」）から始めると角が立たず、店員さんも快く対応してくれます。）",
-        "ne": "दोहोरो चार्ज वा बिलको गल्ती देखाउँदा (सिधै 'तपाईंहरूले दुईचोटि काट्नुभयो' भन्दा अङ्ग्रेजीमा दोष लगाएजस्तो सुनिन्छ। त्यसैले \"It looks like...\" बाट कुरा थाल्नुस्, स्वर शान्त सुनिन्छ अनि म्यानेजर पनि सजिलै सहयोग गर्न तयार हुन्छन्।)",
-        "zh": "指出重复扣款或账单扣错（中文里直接说“你们多扣了我一次钱”听着很正常，但如果按中文直译成英语说“You charged me twice”，容易像在兴师问罪。用“It looks like...”开头更像一起核对账单，店长通常更乐意马上帮你处理。）",
-        "ko": "이중 결제나 청구 오류 알리기 ('두 번 결제하셨어요'처럼 직접 따지기보다 \"It looks like...\"으로 운을 떼면 직원이 방어적이 되지 않고 훨씬 빠르게 도와줘요.)"
+        "ja": "お店に二重請求や解約後の請求ミスを伝えて返金してもらう（\"It looks like...\"（〜みたいなんです）と柔らかく切り出すと、店員も気持ちよくすぐ確認してくれます。）",
+        "ne": "पसल वा कम्पनीलाई दोहोरो बिल वा बिलिङ गल्तीबारे बताउँदा (\"It looks like...\" बाट सुरु गर्दा कुराकानी शान्त रहन्छ र म्यानेजरले तुरुन्त सहयोग गर्छन्।)",
+        "zh": "向商家礼貌指出重复扣款或账单错误（用 \"It looks like...\" 温和开场，经理通常会非常爽快地核对并退款。）",
+        "ko": "매장에 중복 결제·청구 오류 알리고 환불 요청하기 (\"It looks like...\"처럼 부드럽게 말하면 매니저도 부담 없이 바로 확인해 줘요.)"
       },
       "meaning": {
-        "en": "Flagging a duplicate charge or billing error",
-        "ja": "先月解約したのですが、19.99ドルの請求ミスがあり、返金をお願いしたいです。",
-        "ne": "मैले अघिल्लो महिना नै क्यान्सल गरिसकेको थिएँ, तैपनि बिलिङ गल्तीले १९.९९ डलर काटिएछ। त्यो रिफन्ड गरिदिनुस् न।",
-        "zh": "我上个月已经取消订阅了，账单上还是误扣了 19.99 美元，想麻烦退一下。",
-        "ko": "지난달에 해지했는데 19.99달러가 잘못 청구돼서 환불받고 싶어요."
+        "en": "I canceled last month, so there's a $19.99 charge I'd like refunded.",
+        "ja": "先月解約したはずなんですが、19.99ドルの請求が来ているので返金してほしいんです。",
+        "ne": "मैले अघिल्लो महिना नै क्यान्सिल गरेको थिएँ, त्यसैले यो १९.९९ डलरको चार्ज फिर्ता होस् भन्ने चाहन्छु।",
+        "zh": "我上个月就取消了，所以有笔19.99美元的扣款我想申请退款。",
+        "ko": "제가 지난달에 해지했는데 19.99달러가 청구돼서 환불받고 싶어요."
       },
       "scene": "phone-call",
       "seed": 66,
@@ -1906,8 +1906,8 @@
     },
     {
       "id": "l55-p-4",
-      "en": "All set! I just refunded that duplicate charge back to your card.",
-      "spokenText": "All set! I just refunded that duplicate charge back to your card.",
+      "en": "All set! I just refunded that duplicate charge back to your account.",
+      "spokenText": "All set! I just refunded that duplicate charge back to your account.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Thanks so much! Roughly how many business days until the refund shows up?",
@@ -1917,23 +1917,23 @@
       "sectionLabel": {
         "en": "Double Charges",
         "ja": "二重請求の解決",
-        "ne": "दोहोरो चार्ज",
+        "ne": "दोहोरो बिल सच्याउने",
         "zh": "处理重复扣款",
-        "ko": "이중 결제 환불"
+        "ko": "중복 결제 해결"
       },
       "contextCue": {
         "en": "Checking refund timing & asking to waive an overdraft fee - Card refunds take 3-5 business days. If a duplicate charge triggers your first overdraft fee, banks often waive it when you ask politely.",
-        "ja": "返金時期の確認と手数料免除のお願い（カード返金の反映には3〜5営業日ほどかかります。日本の口座と違い、アメリカの銀行では残高不足で手数料が発生することがありますが、初めてなら丁寧に頼むと免除してもらえるケースが多いです。）",
-        "ne": "रिफन्डको समय बुझ्दा र जरिवाना मिनाहा माग्दा (कार्डको रिफन्ड खातामा आउन ३ देखि ५ कामका दिन लाग्छ। अनि दोहोरो चार्जले पहिलोचोटि ओभरड्राफ्ट फी लागेको छ भने नहिचकिचाई सोध्नुस्, राम्ररी अनुरोध गर्दा बैंकले धेरैजसो मिनाहा गरिदिन्छन्।)",
-        "zh": "问退款到账时间并申请免透支费（银行卡退款通常要 3 到 5 个工作日才会出现在账单上。如果是重复扣款导致你第一次被收透支费，好好跟银行商量并加上“just this once”，客服往往愿意破例免掉。）",
-        "ko": "환불 시점 확인과 수수료 면제 요청 (카드 환불은 보통 3~5영업일 정도 걸려요. 미국 계좌는 잔액이 마이너스가 되면 초과 인출 수수료가 붙는데, 처음이거나 이중 결제 때문이라면 정중하게 요청했을 때 면제해 주는 경우가 많아요.)"
+        "ja": "返金が反映される日数を確認し、残高不足手数料の免除をお願いする（カードの返金には3〜5営業日かかります。誤請求で初めて残高不足手数料がついた場合、銀行に頼むと免除してもらえることが多いです。）",
+        "ne": "रिफन्ड आउने समय सोध्दा र ओभरड्राफ्ट शुल्क माफ गर्न अनुरोध गर्दा (कार्ड रिफन्ड आउन ३-५ कार्यदिन लाग्छ। गल्तीले पहिलो ओभरड्राफ्ट शुल्क लागेमा बैंकलाई विनम्र अनुरोध गर्दा प्रायः माफ गरिदिन्छन्।)",
+        "zh": "询问退款到账天数，或请银行免除透支手续费（刷卡退款需3到5个工作日。如果因扣错款导致首次透支费，礼貌向银行申请通常可以减免。）",
+        "ko": "환불 반영 기간 묻기 · 초과 인출 수수료 면제 요청하기 (카드 환불은 3~5영업일 걸려요. 오류 때문에 처음 초과 인출 수수료가 나왔다면 정중히 요청해 면제받을 수 있어요.)"
       },
       "meaning": {
-        "en": "Checking refund timing & asking to waive an overdraft fee",
-        "ja": "手続きが完了しました。二重請求の分をカードへ返金いたしました。",
-        "ne": "भयो है! मैले त्यो दोहोरो चार्ज भर्खरै हजुरको कार्डमा रिफन्ड गरिदिएँ।",
-        "zh": "处理好了！我刚把那笔重复扣款原路退回您的卡里了。",
-        "ko": "다 처리됐어요! 중복 결제된 금액 바로 카드로 환불해 드렸어요."
+        "en": "All set! I just refunded that duplicate charge back to your account.",
+        "ja": "完了しました！重複して引き落とされた分を、ただいまお客様の口座へ返金いたしました。",
+        "ne": "काम भयो है! त्यो दोहोरो चार्ज मैले भर्खरै तपाईंको खातामा फिर्ता पठाइदिएँ।",
+        "zh": "搞定了！我刚把那笔重复扣款退回您的账户了。",
+        "ko": "처리 완료됐습니다! 중복 결제된 금액 방금 계좌로 환불해 드렸어요."
       },
       "scene": "phone-call",
       "seed": 73,
@@ -2007,8 +2007,8 @@
       "spokenText": "Hi, I see an unauthorized charge for two hundred forty dollars on my card that I didn't make.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "I see that transaction now. Let's block that card right away and check recent swipes.",
-        "spokenText": "I see that transaction now. Let's block that card right away and check recent swipes."
+        "en": "I see that transaction now. Let's check the details and get a dispute started for you.",
+        "spokenText": "I see that transaction now. Let's check the details and get a dispute started for you."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2042,8 +2042,8 @@
       "spokenText": "The seller wouldn't refund me, so I'd like to dispute a charge.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "I see that transaction now. Let's block that card right away and check recent swipes.",
-        "spokenText": "I see that transaction now. Let's block that card right away and check recent swipes."
+        "en": "I see that transaction now. Let's check the details and get a dispute started for you.",
+        "spokenText": "I see that transaction now. Let's check the details and get a dispute started for you."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2073,30 +2073,30 @@
     },
     {
       "id": "l55-r-7",
-      "en": "I see that transaction now. Let's block that card right away and check recent swipes.",
-      "spokenText": "I see that transaction now. Let's block that card right away and check recent swipes.",
+      "en": "I see that transaction now. Let's check the details and get a dispute started for you.",
+      "spokenText": "I see that transaction now. Let's check the details and get a dispute started for you.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Fraud & Chargebacks",
-        "ja": "不正利用と異議申し立て",
-        "ne": "फ्रड र चार्जब्याक",
-        "zh": "盗刷与拒付申诉",
-        "ko": "부정 결제·이의 제기"
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
       },
       "contextCue": {
         "en": "When someone says \"Hi, I see an unauthorized charge for $240 on my card that I didn't make.\" (Say \"unauthorized charge\" for fraud to trigger zero-liability protection; use \"dispute a charge\" when a seller won't refund a bad order.)",
-        "ja": "「Hi, I see an unauthorized charge for $240 on my card that I didn't make.」と言われたときの返事（日本語ではどちらも「取り消してほしい」と言いたくなりますが、不正請求と異議申し立て（\"unauthorized charge\" / \"dispute a charge\"）は使い分けが大切です。身に覚えのない不正利用は前者として申告すると不正利用補償（自己負担ゼロ）の対象になり、お店が返金に応じない場合は後者で手続きを進めます。）",
-        "ne": "\"Hi, I see an unauthorized charge for $240 on my card that I didn't make.\" भन्दा फर्काउने जवाफ (कसैले झुक्याएर वा चोरेर कार्ड चलाएको हो भने \"unauthorized charge\" भन्नुस्, यसले ग्राहकलाई घाटा नलाग्ने सुरक्षा (zero-liability) तुरुन्तै सुरु गर्छ। तर सामान बिग्रिएर वा नआएर पसलले रिफन्ड नदिएको बेला चाहिँ \"dispute a charge\" प्रयोग गर्नुस्।)",
-        "zh": "当对方说“Hi, I see an unauthorized charge for $240 on my card that I didn't make.”时的回应（中文里常笼统说“这笔钱有问题”，但银行客服对两类情况走不同流程：卡被盗刷一定要说“unauthorized charge”，能直接触发零责任保护并换卡；商家货不对板或不肯退款，则说“dispute a charge”发起拒付。）",
-        "ko": "\"Hi, I see an unauthorized charge for $240 on my card that I didn't make.\"라고 말을 걸어왔을 때의 대답 (우리말로는 둘 다 '결제 취소'라고 하기 쉽지만, 영어에서는 카드 도용과 판매자 환불 거부를 각각 \"unauthorized charge\" / \"dispute a charge\"로 구분해요. 카드 도용은 앞의 표현으로 신고해야 부정 사용 면책 보호가 바로 적용돼요.)"
+        "ja": "「Hi, I see an unauthorized charge for $240 on my card that I didn't make.」と言われたときの返事（不正利用には補償制度が動く正確な用語 \"unauthorized charge\" を使い、お店が返金しないときは \"dispute a charge\" と言います。）",
+        "ne": "\"Hi, I see an unauthorized charge for $240 on my card that I didn't make.\" भन्दा फर्काउने जवाफ (फ्रडका लागि \"unauthorized charge\" र पसलेले पैसा फिर्ता नदिँदा \"dispute a charge\" भन्ने गरिन्छ।)",
+        "zh": "当对方说“Hi, I see an unauthorized charge for $240 on my card that I didn't make.”时的回应（盗刷用标准术语 unauthorized charge；商家不肯退款或未发货时用 dispute a charge。）",
+        "ko": "\"Hi, I see an unauthorized charge for $240 on my card that I didn't make.\"라고 말을 걸어왔을 때의 대답 (도용 피해는 \"unauthorized charge\", 가맹점 환불 거부는 \"dispute a charge\"라고 구분해 말하세요.)"
       },
       "meaning": {
-        "en": "Reporting an unauthorized charge or filing a dispute",
-        "ja": "該当の取引を確認いたしました。すぐにそのカードを停止し、直近の利用履歴もご一緒に確認いたします。",
-        "ne": "ल, त्यो कारोबार देखियो हजुर। अहिले तुरुन्तै त्यो कार्ड ब्लक गरौँ अनि पछिल्ला खर्चहरू पनि हेरौँ।",
-        "zh": "我看到这笔交易了。我们马上帮您锁掉这张卡，再一起核对一下最近的刷卡记录。",
-        "ko": "지금 그 거래 내역이 보이네요. 바로 카드부터 정지하고 최근 결제 건을 확인해 볼게요."
+        "en": "I see that transaction now. Let's check the details and get a dispute started for you.",
+        "ja": "はい、その取引履歴が確認できました。詳細を確認して、異議申し立ての手続きを始めましょう。",
+        "ne": "अँ, मैले त्यो कारोबार देखेँ। विवरण हेरेर तपाईंको लागि डिस्प्युट प्रक्रिया सुरु गरौँ है।",
+        "zh": "我看到那笔交易了。我们核对一下细节，这就帮您发起争议申诉。",
+        "ko": "네, 해당 거래 내역 지금 확인됐어요. 세부 내용 확인하고 이의 제기 바로 진행해 드릴게요."
       },
       "scene": "phone-call",
       "seed": 78,
@@ -2170,30 +2170,30 @@
     },
     {
       "id": "l55-r-9",
-      "en": "I don't recognize this charge at all.",
-      "spokenText": "I don't recognize this charge at all.",
+      "en": "I don't recognize any of those charges.",
+      "spokenText": "I don't recognize any of those charges.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Fraud & Chargebacks",
-        "ja": "不正利用と異議申し立て",
-        "ne": "फ्रड र चार्जब्याक",
-        "zh": "盗刷与拒付申诉",
-        "ko": "부정 결제·이의 제기"
+        "ja": "不正利用と異議申立",
+        "ne": "फ्रड र उजुरी",
+        "zh": "盗刷与争议申诉",
+        "ko": "부정 결제·차지백"
       },
       "contextCue": {
         "en": "When someone says \"Let's check your last three charges - do you recognize them?\" (If a suspicious fraud text or call reaches you, hang up and dial the number printed on the back of your card.)",
-        "ja": "「Let's check your last three charges - do you recognize them?」と言われたときの返事（不審な不正利用アラートのSMSが届いたり電話がかかってきたりしたときは、リンクは開かず電話もいったん切って、カード裏面の公式番号にかけ直すと安全です。）",
-        "ne": "\"Let's check your last three charges - do you recognize them?\" भन्दा फर्काउने जवाफ (शङ्कास्पद फ्रड म्यासेजमा जवाफ नदिनुस् र त्यस्तो फोन आयो भने कुरा नलम्ब्याई राखिदिनुस्। बरु ढुक्क हुन आफ्नै कार्डको पछाडि लेखिएको आधिकारिक नम्बरमा सिधै कल गर्नुस्।)",
-        "zh": "当对方说“Let's check your last three charges - do you recognize them?”时的回应（接到可疑的“盗刷提醒”电话或短信时，别按对方指示操作，更别在来电里报卡号和验证码。直接挂断，自己拨打银行卡背面印着的官方客服电话核实最稳妥。）",
-        "ko": "\"Let's check your last three charges - do you recognize them?\"라고 말을 걸어왔을 때의 대답 (출처가 의심스러운 부정 사용 문자나 전화가 오면 그 자리에서 정보를 알려 주지 말고 바로 끊으세요. 안전하게 실물 카드 뒷면에 적힌 공식 번호로 직접 전화해 확인하는 게 가장 확실해요.)"
+        "ja": "「Let's check your last three charges - do you recognize them?」と言われたときの返事（不審な電話やSMSが届いたときは、一度切ってカード裏面の公式番号に自分でかけ直すと安全です。）",
+        "ne": "\"Let's check your last three charges - do you recognize them?\" भन्दा फर्काउने जवाफ (शंकास्पद कल आएमा फोन काटेर कार्डको पछाडि लेखिएको नम्बरमा आफैं कल गर्नु सुरक्षित हुन्छ।)",
+        "zh": "当对方说“Let's check your last three charges - do you recognize them?”时的回应（接到可疑防盗刷来电时先挂断，自己拨打卡片背面的官方客服电话最安全。）",
+        "ko": "\"Let's check your last three charges - do you recognize them?\"라고 말을 걸어왔을 때의 대답 (의심스러운 사기 알림 전화를 받으면 끊고 카드 뒷면에 적힌 번호로 직접 거는 게 안전해요.)"
       },
       "meaning": {
-        "en": "Sorting real purchases from fraud on a security call",
-        "ja": "この請求にはまったく身に覚えがありません。",
-        "ne": "यो चार्ज त म पटक्कै चिन्दिनँ।",
-        "zh": "这笔扣款我一点印象都没有。",
-        "ko": "이 결제는 전혀 모르는 내역이에요."
+        "en": "I don't recognize any of those charges.",
+        "ja": "その請求はどれも身に覚えがないんです。",
+        "ne": "तीमध्ये कुनै पनि चार्ज मलाई चिनेको जस्तो लागेन।",
+        "zh": "这几笔扣款我一笔都不认识。",
+        "ko": "그 결제 내역들 다 제가 쓴 기억이 전혀 없어요."
       },
       "scene": "phone-call",
       "seed": 81,

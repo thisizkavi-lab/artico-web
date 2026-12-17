@@ -1,4 +1,5 @@
 import React from 'react'
+import Education23Context from './Education23Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -708,8 +709,8 @@ export const LESSON_VECTORS = {
       {/* Medical textbook */}
       <rect x="36" y="40" width="96" height="120" rx="8" fill="#ffffff" {...ST} />
       <rect x="36" y="40" width="18" height="120" rx="4" fill="#0d9488" {...ST} />
-      <circle cx="92" cy="90" r="22" fill="#fee2e2" stroke="#dc2626" strokeWidth="2" />
-      <path d="M 88 78 L 96 78 L 96 86 L 104 86 L 104 94 L 96 94 L 96 102 L 88 102 L 88 94 L 80 94 L 80 86 L 88 86 Z" fill="#dc2626" />
+      <circle cx="92" cy="90" r="22" fill="#d9ebe1" stroke="#5f8a79" strokeWidth="2" />
+      <path d="M77 90h7l4-9 5 18 5-12 4 3h6" fill="none" stroke="#406b62" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
       <line x1="68" y1="128" x2="116" y2="128" stroke="#94a3b8" strokeWidth="2.5" strokeLinecap="round" />
       <line x1="74" y1="138" x2="110" y2="138" stroke="#cbd5e1" strokeWidth="2.5" strokeLinecap="round" />
       {/* Clinical ECG & pulsing heart monitor */}
@@ -2067,5 +2068,11 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for(const kind of [
+ 'course','major','degree','degree / degree (qualification) (same sense)','diploma','qualification',
+ 'fail','pass','pass (succeed)','grade','resit','essay','thesis','exercise book','textbook',
+ 'exam','sit an exam','study a subject','studying','review','revise',
+]) LESSON_VECTORS[kind]=()=> <Education23Context kind={kind}/>
 
 export default LESSON_VECTORS

@@ -713,14 +713,14 @@
               "replies": [
                 {
                   "id": "l43-r-6",
-                  "en": "Easy! Here you go, meet you at the register.",
-                  "spokenText": "Easy! Here you go, meet you at the register.",
+                  "en": "Sure thing! Here you go, I'll meet you at the register.",
+                  "spokenText": "Sure thing! Here you go, I'll meet you at the register.",
                   "meaning": {
-                    "en": "Keeping sauce or dressing in a cup",
-                    "ja": "もちろんです！はい、どうぞ。お会計はレジでお待ちしていますね。",
-                    "ne": "भइहाल्छ नि! ल लिनुस् हजुर, बिल तिर्ने काउन्टरतिर आउनुस् है।",
-                    "zh": "没问题！给您装好了，一会儿收银台见。",
-                    "ko": "네, 그럼요! 여기 챙겨 드렸어요. 계산대에서 뵐게요."
+                    "en": "Sure thing! Here you go, I'll meet you at the register.",
+                    "ja": "かしこまりました！どうぞ、レジの方でお待ちしてますね。",
+                    "ne": "भैहाल्छ नि! ल लिनुहोस्, म काउन्टरमा भेट्छु है।",
+                    "zh": "没问题！给您，我到收银台那儿等您。",
+                    "ko": "네, 여기 있습니다! 계산대에서 뵐게요."
                   }
                 }
               ],
@@ -823,18 +823,20 @@
             {
               "id": "l43-c1-t4",
               "who": "Counter Staff",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Easy! Ranch is in the cup - meet you at the register.",
-              "spokenText": "Easy! Ranch is in the cup, meet you at the register.",
-              "highlights": [],
+              "en": "Sure thing! Here's your ranch on the side. I'll meet you at the register.",
+              "spokenText": "Sure thing! Here's your ranch on the side. I'll meet you at the register.",
+              "highlights": [
+                "on the side"
+              ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Easy! Ranch is in the cup - meet you at the register.",
-                "ja": "かしこまりました！ランチドレッシングは別カップに入れました。では、レジでお待ちしていますね。",
-                "ne": "भइहाल्छ नि! र्‍यान्च कपमा हालिदिएँ, अब बिल तिर्ने काउन्टरतिर आउनुस् है।",
-                "zh": "好嘞！田园酱给您装小盒了，一会儿收银台见。",
-                "ko": "네, 그럼요! 랜치는 컵에 따로 담아 드렸어요. 계산대에서 뵐게요."
+                "en": "Sure thing! Here's your ranch on the side. I'll meet you at the register.",
+                "ja": "もちろんです！ランチドレッシング別添えでお持ちしました。レジでお待ちしてますね。",
+                "ne": "भैहाल्छ नि! यो लिनुहोस् छुट्टै र्‍यान्च सस। म काउन्टरमा भेट्छु है।",
+                "zh": "没问题！这是另外给您的田园酱。收银台见。",
+                "ko": "물론이죠! 랜치 소스 따로 챙겨 드렸어요. 계산대에서 뵐게요."
               }
             }
           ]
@@ -1054,14 +1056,14 @@
               "replies": [
                 {
                   "id": "l43-r-11",
-                  "en": "My bad! Let me toss those right in for you.",
-                  "spokenText": "My bad! Let me toss those right in for you.",
+                  "en": "Oh, my bad! Let me fix that for you right away.",
+                  "spokenText": "Oh, my bad! Let me fix that for you right away.",
                   "meaning": {
-                    "en": "Flagging a missing side or wrong bag nicely",
-                    "ja": "あっ、すみません！今すぐお入れしますね。",
-                    "ne": "ओहो, सरी है, मेरै गल्ती! म अहिल्यै हालिदिहाल्छु।",
-                    "zh": "真不好意思，是我漏放了！我马上给您装进去。",
-                    "ko": "아, 죄송해요! 지금 바로 챙겨 넣어 드릴게요."
+                    "en": "Oh, my bad! Let me fix that for you right away.",
+                    "ja": "あ、すみません！すぐにお取り替えしますね。",
+                    "ne": "ओहो, माफ गर्नुहोला! म तुरुन्तै मिलाइदिन्छु है।",
+                    "zh": "哎呀，不好意思！我马上帮您处理。",
+                    "ko": "어머, 죄송합니다! 바로 확인해서 다시 드릴게요."
                   }
                 }
               ],
@@ -1104,58 +1106,59 @@
             {
               "id": "l43-c2-t1",
               "who": "Mei",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Hey! I didn't see it on the pickup shelf - order for Mei?",
-              "spokenText": "Hey! I didn't see it on the pickup shelf, order for Mei?",
+              "en": "Hey, sorry to bug you. I didn't see my order on the pickup shelf. Under Mei?",
+              "spokenText": "Hey, sorry to bug you. I didn't see my order on the pickup shelf. Under Mei?",
               "highlights": [
-                "I didn't see it on the pickup shelf"
+                "Hey, sorry to bug you",
+                "pickup shelf"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Hey! I didn't see it on the pickup shelf - order for Mei?",
-                "ja": "すみません！受け取り棚に見当たらなかったんですが、メイで注文した分はできていますか？",
-                "ne": "नमस्ते! पिकअप र्‍याकमा त देखिनँ, मेईको नामको अर्डर तयार भयो होला?",
-                "zh": "你好！我在自取餐架上没看到，请问有 Mei 的单吗？",
-                "ko": "안녕하세요! 픽업 선반에 안 보이던데, 메이 이름으로 된 주문 있을까요?"
+                "en": "Hey, sorry to bug you. I didn't see my order on the pickup shelf. Under Mei?",
+                "ja": "すみません、ちょっとお伺いしたいんですが、受け取り棚に私の注文が見当たらなくて。メイという名前です。",
+                "ne": "ए, डिस्टर्ब गरेकोमा माफ गर्नुहोला है। पिकअप शेल्फमा मेरो अर्डर देखिनँ। मेईको नाममा थियो?",
+                "zh": "不好意思打扰一下，我在取餐架上没看到我的单。名字是梅？",
+                "ko": "저기, 바쁘신데 죄송해요. 픽업 선반에 제 주문이 안 보여서요. 메이 이름으로 주문했는데요."
               }
             },
             {
               "id": "l43-c2-t2",
               "who": "Cashier",
-              "avatar": "sara",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Just finished bagging it! Do you need utensils in there?",
-              "spokenText": "Just finished bagging it! Do you need utensils in there?",
+              "en": "Just finished bagging it, here you go! Do you need utensils?",
+              "spokenText": "Just finished bagging it, here you go! Do you need utensils?",
               "highlights": [
                 "utensils"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Just finished bagging it! Do you need utensils in there?",
-                "ja": "今ちょうど袋詰めが終わったところです！カトラリーはお付けしますか？",
-                "ne": "भर्खरै प्याक गरिसकेँ! झोलामा काँटा-चम्चा चाहिन्छ हजुरलाई?",
-                "zh": "刚给您打包好！袋子里需要放餐具吗？",
-                "ko": "방금 막 봉투에 담았어요! 일회용 포크랑 스푼도 넣어 드릴까요?"
+                "en": "Just finished bagging it, here you go! Do you need utensils?",
+                "ja": "ちょうど今袋に詰め終わりました、どうぞ！カトラリーはお付けしますか？",
+                "ne": "भर्खरै झोलामा हालेर भ्याएँ, ल लिनुहोस्! चम्चा-काँटा चाहिन्छ र?",
+                "zh": "刚装好袋，给您！需要餐具吗？",
+                "ko": "방금 다 챙겨 담았어요, 여기 있습니다! 수저나 포크 필요하세요?"
               }
             },
             {
               "id": "l43-c2-t3",
               "who": "Mei",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "All set! Hey, sorry to bug you - my bag is missing the chips.",
-              "spokenText": "All set! Hey, sorry to bug you, my bag is missing the chips.",
+              "en": "I'm good, thanks! Oh wait, I think my bag is missing the chips.",
+              "spokenText": "I'm good, thanks! Oh wait, I think my bag is missing the chips.",
               "highlights": [
-                "Hey, sorry to bug you"
+                "my bag is missing the chips"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "All set! Hey, sorry to bug you - my bag is missing the chips.",
-                "ja": "大丈夫です！あ、お忙しいところすみません。袋にチップスが入っていないみたいなんです。",
-                "ne": "पर्दैन हजुर, ठीक छ! अनि सरी, अलि डिस्टर्ब गरेँ है, मेरो झोलामा चिप्स छुटेछ।",
-                "zh": "不用了，谢谢！对了，不好意思打扰一下，我袋子里少了薯片。",
-                "ko": "아니요, 괜찮아요! 아, 바쁘신데 죄송한데 봉투에 칩스가 빠진 것 같아요."
+                "en": "I'm good, thanks! Oh wait, I think my bag is missing the chips.",
+                "ja": "大丈夫です、ありがとうございます！あ、ちょっと待って、袋にチップスが入ってないみたいです。",
+                "ne": "पर्दैन, धन्यवाद! ए पख त, मेरो ब्यागमा चिप्स छुटेको जस्तो छ नि।",
+                "zh": "不用了，谢谢！哎等下，我袋子里好像少了薯片。",
+                "ko": "괜찮아요, 감사합니다! 어 잠깐만요, 봉투에 칩이 빠진 것 같은데요."
               }
             },
             {
@@ -2084,8 +2087,8 @@
       "spokenText": "Could I get the spicy ranch on the side?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Easy! Here you go, meet you at the register.",
-        "spokenText": "Easy! Here you go, meet you at the register."
+        "en": "Sure thing! Here you go, I'll meet you at the register.",
+        "spokenText": "Sure thing! Here you go, I'll meet you at the register."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -2115,30 +2118,30 @@
     },
     {
       "id": "l43-r-6",
-      "en": "Easy! Here you go, meet you at the register.",
-      "spokenText": "Easy! Here you go, meet you at the register.",
+      "en": "Sure thing! Here you go, I'll meet you at the register.",
+      "spokenText": "Sure thing! Here you go, I'll meet you at the register.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Customizing a Bowl",
         "ja": "ボウルのカスタム注文",
-        "ne": "बाउल अर्डर गर्ने",
-        "zh": "柜台自选配餐",
-        "ko": "볼 커스텀 주문"
+        "ne": "बाउल कस्टमाइज गर्ने",
+        "zh": "定制碗餐配料",
+        "ko": "볼 메뉴 커스텀"
       },
       "contextCue": {
         "en": "When someone says \"Could I get the spicy ranch on the side?\" (Keeps salads crisp and lets you control spice levels yourself.)",
-        "ja": "「Could I get the spicy ranch on the side?」と言われたときの返事（別添えにしておくとサラダがしんなりせず、辛さや味の濃さも自分の好みで調整できます。）",
-        "ne": "\"Could I get the spicy ranch on the side?\" भन्दा फर्काउने जवाफ (सस अलग्गै माग्दा सलाद गिलो हुँदैन र आफूलाई कति पिरो चाहिन्छ त्यहीअनुसार हाल्न मिल्छ। अनि काउन्टरबाट 'Easy!' भन्ने जवाफ आयो भने 'सजिलो छ' होइन, 'भइहाल्छ नि' भनेको हो।)",
-        "zh": "当对方说“Could I get the spicy ranch on the side?”时的回应（点单时跟店员说酱汁“on the side”，蔬菜不容易泡蔫，辣度也能自己掌握，比硬把“放外面”直译成英文地道得多。）",
-        "ko": "\"Could I get the spicy ranch on the side?\"라고 말을 걸어왔을 때의 대답 (\"on the side\"로 따로 받아 두면 포장해서 가져가도 샐러드가 눅눅해지지 않아요. 맵거나 짠 소스 양도 입맛에 맞게 직접 조절할 수 있어요.)"
+        "ja": "「Could I get the spicy ranch on the side?」と言われたときの返事（サラダがしんなりせず、辛さも自分の好みに合わせて調整できます。）",
+        "ne": "\"Could I get the spicy ranch on the side?\" भन्दा फर्काउने जवाफ (सलाद गिलो हुँदैन र पिरोको मात्रा पनि आफैं मिलाउन सजिलो हुन्छ।)",
+        "zh": "当对方说“Could I get the spicy ranch on the side?”时的回应（既能保持蔬菜爽脆不泡软，也能自己控制辣度。）",
+        "ko": "\"Could I get the spicy ranch on the side?\"라고 말을 걸어왔을 때의 대답 (샐러드가 눅눅해지는 걸 막고 매운맛도 직접 조절할 수 있어요.)"
       },
       "meaning": {
-        "en": "Keeping sauce or dressing in a cup",
-        "ja": "もちろんです！はい、どうぞ。お会計はレジでお待ちしていますね。",
-        "ne": "भइहाल्छ नि! ल लिनुस् हजुर, बिल तिर्ने काउन्टरतिर आउनुस् है।",
-        "zh": "没问题！给您装好了，一会儿收银台见。",
-        "ko": "네, 그럼요! 여기 챙겨 드렸어요. 계산대에서 뵐게요."
+        "en": "Sure thing! Here you go, I'll meet you at the register.",
+        "ja": "かしこまりました！どうぞ、レジの方でお待ちしてますね。",
+        "ne": "भैहाल्छ नि! ल लिनुहोस्, म काउन्टरमा भेट्छु है।",
+        "zh": "没问题！给您，我到收银台那儿等您。",
+        "ko": "네, 여기 있습니다! 계산대에서 뵐게요."
       },
       "scene": "cafe-counter",
       "seed": 67,
@@ -2379,8 +2382,8 @@
       "spokenText": "Hey, sorry to bug you, I think my bag is missing the chips.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "My bad! Let me toss those right in for you.",
-        "spokenText": "My bad! Let me toss those right in for you."
+        "en": "Oh, my bad! Let me fix that for you right away.",
+        "spokenText": "Oh, my bad! Let me fix that for you right away."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2414,8 +2417,8 @@
       "spokenText": "Looks like we got the wrong bag by mistake.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "My bad! Let me toss those right in for you.",
-        "spokenText": "My bad! Let me toss those right in for you."
+        "en": "Oh, my bad! Let me fix that for you right away.",
+        "spokenText": "Oh, my bad! Let me fix that for you right away."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2445,30 +2448,30 @@
     },
     {
       "id": "l43-r-11",
-      "en": "My bad! Let me toss those right in for you.",
-      "spokenText": "My bad! Let me toss those right in for you.",
+      "en": "Oh, my bad! Let me fix that for you right away.",
+      "spokenText": "Oh, my bad! Let me fix that for you right away.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Takeout & Delivery",
-        "ja": "受け取り＆デリバリー",
-        "ne": "टेकअवे र डेलिभरी",
-        "zh": "自取与外卖沟通",
-        "ko": "픽업 & 배달"
+        "ja": "受取・配達・入れ忘れ",
+        "ne": "टेकआउट र डेलिभरी",
+        "zh": "自提与外卖核对",
+        "ko": "포장 픽업·배달"
       },
       "contextCue": {
         "en": "When someone says \"Hey, sorry to bug you - I think my bag is missing the chips.\" (\"Hey, sorry to bug you -\" keeps it friendly so staff fix mix-ups fast.)",
-        "ja": "「Hey, sorry to bug you - I think my bag is missing the chips.」と言われたときの返事（日本語の「お忙しいところすみません」にあたる \"Hey, sorry to bug you -\" を添えるだけで角が立たず、店員さんも気持ちよくすぐ対応してくれます。）",
-        "ne": "\"Hey, sorry to bug you - I think my bag is missing the chips.\" भन्दा फर्काउने जवाफ (सीधै 'तपाईंले बिर्सनुभयो' भन्नुको साटो \"Hey, sorry to bug you -\" बाट कुरा थाल्दा कसैलाई दोष लगाएजस्तो सुनिँदैन। स्टाफले पनि मुस्कुराएर तुरुन्तै सच्याइदिन्छन्।)",
-        "zh": "当对方说“Hey, sorry to bug you - I think my bag is missing the chips.”时的回应（直接说“你忘了放……”在英语里听着像在指责人。先用“Hey, sorry to bug you -”垫一句客气话，语气软下来，店员反而会更快帮你补齐。）",
-        "ko": "\"Hey, sorry to bug you - I think my bag is missing the chips.\"라고 말을 걸어왔을 때의 대답 (\"Hey, sorry to bug you -\"처럼 가볍게 운을 떼고 직원을 탓하는 대신 봉투를 주어로 말하면, 서로 얼굴 붉히지 않고 훨씬 빠르게 해결할 수 있어요.)"
+        "ja": "「Hey, sorry to bug you - I think my bag is missing the chips.」と言われたときの返事（\"Hey, sorry to bug you\" を最初に添えると、店員さんも快くすぐ対応してくれます。）",
+        "ne": "\"Hey, sorry to bug you - I think my bag is missing the chips.\" भन्दा फर्काउने जवाफ (सुरुमा \"Hey, sorry to bug you\" भन्दा स्टाफले खुसीसाथ तुरुन्तै मिलाइदिन्छन्।)",
+        "zh": "当对方说“Hey, sorry to bug you - I think my bag is missing the chips.”时的回应（开头加上 “Hey, sorry to bug you” 很温和，店员都会马上热情帮你补齐。）",
+        "ko": "\"Hey, sorry to bug you - I think my bag is missing the chips.\"라고 말을 걸어왔을 때의 대답 (앞에 \"Hey, sorry to bug you\"를 붙이면 바쁜 직원도 기분 좋게 바로 챙겨 줘요.)"
       },
       "meaning": {
-        "en": "Flagging a missing side or wrong bag nicely",
-        "ja": "あっ、すみません！今すぐお入れしますね。",
-        "ne": "ओहो, सरी है, मेरै गल्ती! म अहिल्यै हालिदिहाल्छु।",
-        "zh": "真不好意思，是我漏放了！我马上给您装进去。",
-        "ko": "아, 죄송해요! 지금 바로 챙겨 넣어 드릴게요."
+        "en": "Oh, my bad! Let me fix that for you right away.",
+        "ja": "あ、すみません！すぐにお取り替えしますね。",
+        "ne": "ओहो, माफ गर्नुहोला! म तुरुन्तै मिलाइदिन्छु है।",
+        "zh": "哎呀，不好意思！我马上帮您处理。",
+        "ko": "어머, 죄송합니다! 바로 확인해서 다시 드릴게요."
       },
       "scene": "cafe-counter",
       "seed": 77,
@@ -2534,7 +2537,7 @@
         "ko": "앱에서 리오 이름으로 포장 주문을 넣고 매장에 들어왔는데 픽업 선반이 비어 있어요. 이때 계산대 직원이 \"Hi there! Are you picking up?\"라고 물으면 어떻게 답할까요?"
       },
       "options": [
-        "Yeah, mobile pickup for Leo! I didn't see it on the pickup shelf - order for Leo?",
+        "Yeah, mobile pickup for Leo. I didn't see it on the pickup shelf yet.",
         "Yes, why is the pickup shelf empty for me?",
         "Contactless drop-off for Leo, please.",
         "I am taking out Leo from the mobile phone."

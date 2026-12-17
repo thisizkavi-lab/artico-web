@@ -705,21 +705,21 @@
                 },
                 {
                   "id": "l64-r-5",
-                  "en": "Standard lane: shoes off, and watch the 3.4 oz liquid limit.",
-                  "spokenText": "Standard lane: shoes off, and watch the three point four ounce liquid limit.",
+                  "en": "Shoes off in the standard lane, and take your liquids out into the bin. Everything has to be under 3.4 oz.",
+                  "spokenText": "Shoes off in the standard lane, and take your liquids out into the bin. Everything has to be under 3.4 oz.",
                   "tag": {
                     "en": "Regular lane",
                     "ja": "通常レーン",
                     "ne": "सामान्य लाइन",
                     "zh": "普通通道",
-                    "ko": "일반 레인"
+                    "ko": "일반 검색대"
                   },
                   "meaning": {
-                    "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line",
-                    "ja": "通常レーンは靴を脱いでください。液体類は1容器3.4オンス（約100mL）以内にお願いします。",
-                    "ne": "सामान्य लाइनमा जुत्ता खोल्नुस्, अनि झोल सामान ३.४ औँसभन्दा बढी नहोस् है।",
-                    "zh": "普通通道要脱鞋，另外注意单瓶液体别超过 3.4 盎司。",
-                    "ko": "일반 레인이에요. 신발은 벗으시고, 액체류 3.4온스 제한 확인해 주세요."
+                    "en": "Shoes off in the standard lane, and take your liquids out into the bin. Everything has to be under 3.4 oz.",
+                    "ja": "通常レーンでは靴を脱いで、液体類はトレイに出してください。すべて100ミリリットル以下じゃないとダメですよ。",
+                    "ne": "सामान्य लाइनमा जुत्ता खोल्नुपर्छ, अनि झोल कुराहरू झिकेर ट्रेमा राख्नुस् है। सबै ३.४ आउन्सभन्दा कम हुनुपर्छ।",
+                    "zh": "普通安检通道要脱鞋，液体拿出来放进筐里，每瓶不能超过3.4盎司（100毫升）。",
+                    "ko": "일반 검색대에서는 신발 벗으시고 액체류는 꺼내서 바구니에 담으세요. 전부 3.4온스 이하여야 합니다."
                   }
                 }
               ],
@@ -824,30 +824,31 @@
             "ko": "장면 01"
           },
           "setting": {
-            "en": "Early morning at the airport check-in counter. Jisoo is flying to Chicago with one suitcase to check and her backpack as a personal item.",
-            "ja": "早朝の空港チェックインカウンターでの一幕です。シカゴ行きの便に乗るジスが、スーツケース1つを預け、リュックを身の回り品として機内に持ち込む手続きをしています。",
-            "ne": "बिहानै एयरपोर्टको चेक-इन काउन्टरमा। जिशु एउटा बुझाउने सुटकेस र आफैँसँग राख्ने ब्याकप्याक लिएर सिकागोको फ्लाइट लिन आएकी छिन्।",
-            "zh": "一大早在机场值机柜台，Jisoo 准备飞芝加哥，带了一个要托运的行李箱和一个随身双肩包。",
-            "ko": "이른 아침 공항 체크인 카운터예요. 지수는 위탁할 캐리어 하나와 개인 휴대품인 백팩을 들고 시카고행 비행기에 체크인하고 있어요."
+            "en": "Early morning at the airport check-in counter. Jisoo is flying to Boston with a layover in Chicago, checking one suitcase and keeping her backpack as a personal item.",
+            "ja": "早朝の空港チェックインカウンター。ジスはシカゴ経由でボストンへ向かうところで、スーツケースを1つ預け、バックパックは機内持ち込みにする。",
+            "ne": "बिहान सबेरै एयरपोर्टको चेक-इन काउन्टरमा। जिसु सिकागो हुँदै बोस्टन उड्दै छिन्; एउटा सुटकेस चेक-इन गर्दै छिन् र ब्याकप्याकचाहिँ साथमै लैजाँदै छिन्।",
+            "zh": "清晨的机场值机柜台。智秀要飞波士顿，在芝加哥转机，她托运一个行李箱，把双肩包当作随身个人物品。",
+            "ko": "이른 아침 공항 체크인 카운터. 지수는 시카고를 경유해 보스턴으로 가는 길이며, 수하물 가방 하나를 부치고 백팩은 개인 소지품으로 챙긴다."
           },
           "turns": [
             {
               "id": "l64-c1-t1",
               "who": "Jisoo",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Hi! Checking in for the flight to Chicago - here's my ID.",
-              "spokenText": "Hi! Checking in for the flight to Chicago, here's my I D.",
+              "en": "Hi! Checking in for my flight to Boston through Chicago. Here's my ID.",
+              "spokenText": "Hi! Checking in for my flight to Boston through Chicago. Here's my ID.",
               "highlights": [
-                "Checking in for the flight to Chicago - here's my ID."
+                "Checking in for my flight to Boston through Chicago.",
+                "Here's my ID."
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Hi! Checking in for the flight to Chicago - here's my ID.",
-                "ja": "こんにちは！シカゴ行きの便のチェックインをお願いします。こちらが身分証です。",
-                "ne": "नमस्ते! सिकागो जाने फ्लाइटको चेक-इन गर्नु थियो, यो लिनुस् मेरो आइडी।",
-                "zh": "您好，办去芝加哥航班的值机，这是我的证件。",
-                "ko": "안녕하세요! 시카고행 비행기 체크인하려고요. 여기 신분증이에요."
+                "en": "Hi! Checking in for my flight to Boston through Chicago. Here's my ID.",
+                "ja": "おはようございます！シカゴ経由のボストン便でチェックインをお願いします。身分証はこちらです。",
+                "ne": "नमस्ते! सिकागो हुँदै बोस्टन जाने फ्लाइटको चेक-इन गर्न आएको। मेरो आइडी यहीँ छ।",
+                "zh": "你好！我办去波士顿、在芝加哥转机的航班值机。这是我的证件。",
+                "ko": "안녕하세요! 시카고 경유 보스턴행 항공편 체크인하려고요. 여기 신분증입니다."
               }
             },
             {
@@ -1188,14 +1189,14 @@
               "prompts": [
                 {
                   "id": "l64-p-12",
-                  "en": "No pressure at all - would you swap for 16C aisle?",
-                  "spokenText": "No pressure at all, would you swap for sixteen C aisle?",
+                  "en": "No pressure at all, would you swap for 16C? It's an aisle.",
+                  "spokenText": "No pressure at all, would you swap for 16C? It's an aisle.",
                   "meaning": {
-                    "en": "Offering a fair like-for-like seat swap",
-                    "ja": "本当に無理なさらなくて大丈夫なのですが、16Cの通路側の席と替わっていただくことはできますか？",
-                    "ne": "हजुरलाई केही कर छैन है, 16C को बाटोछेउको सिटसँग साट्न मिल्ला कि?",
-                    "zh": "完全不勉强，我的是 16C 过道座，方便跟你换一下吗？",
-                    "ko": "전혀 부담 갖지 마시고요, 혹시 16C 복도석이랑 바꿔 주실 수 있을까요?"
+                    "en": "No pressure at all, would you swap for 16C? It's an aisle.",
+                    "ja": "無理にとは言いませんが、16Cの通路側と席を替わってもらえたりしませんか？",
+                    "ne": "दबाब त केही छैन है, तर १६C को छेउको सिटसँग साट्न मिल्छ कि भनेर सोधेको?",
+                    "zh": "完全看您方便啊，您愿意和我换一下16C吗？那是靠过道的。",
+                    "ko": "부담 가지실 필요는 전혀 없고요, 혹시 16C 복도 쪽 자리랑 바꾸실 생각 있으세요?"
                   }
                 }
               ],
@@ -1274,14 +1275,14 @@
               "replies": [
                 {
                   "id": "l64-r-14",
-                  "en": "Sure thing! Watch your tray table.",
-                  "spokenText": "Sure thing! Watch your tray table.",
+                  "en": "Sure thing, I'll set it right on your tray table.",
+                  "spokenText": "Sure thing, I'll set it right on your tray table.",
                   "meaning": {
-                    "en": "Ordering from the drink cart onboard",
-                    "ja": "かしこまりました！テーブルにお置きしますので、お手元にお気をつけください。",
-                    "ne": "हस्, भइहाल्छ! अगाडिको टेबल अलि सम्हाल्नुस् है।",
-                    "zh": "好的！小心您的小桌板。",
-                    "ko": "네, 바로 드릴게요! 좌석 테이블 조심하세요."
+                    "en": "Sure thing, I'll set it right on your tray table.",
+                    "ja": "はい、テーブルの上に置いておきますね。",
+                    "ne": "हुन्छ नि, यहीं तपाईंको ट्रे टेबलमा राखिदिन्छु है।",
+                    "zh": "没问题，我给您放小桌板上。",
+                    "ko": "그럼요, 바로 테이블 위에 올려드릴게요."
                   }
                 }
               ],
@@ -1410,20 +1411,20 @@
             {
               "id": "l64-c2-t2",
               "who": "Sam",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Go right ahead! Hey, would you trade for my middle seat?",
-              "spokenText": "Go right ahead! Hey, would you trade for my middle seat?",
+              "en": "Go right ahead! Hey, my friend's across the aisle. Would you trade for my middle seat?",
+              "spokenText": "Go right ahead! Hey, my friend's across the aisle. Would you trade for my middle seat?",
               "highlights": [
                 "middle"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Go right ahead! Hey, would you trade for my middle seat?",
-                "ja": "どうぞ、全然大丈夫ですよ！あの、もしよろしければ私の真ん中の席と替わっていただけませんか？",
-                "ne": "राख्नुस् न! अनि सुन्नुस् न, मेरो बीचको सिटसँग हजुरको सिट साट्नुहुन्छ कि?",
-                "zh": "放吧，没问题！对了，能拿我的中间座跟你换一下吗？",
-                "ko": "네, 편하게 넣으세요! 참, 혹시 제 가운데 자리랑 바꿔 주실 수 있을까요?"
+                "en": "Go right ahead! Hey, my friend's across the aisle. Would you trade for my middle seat?",
+                "ja": "どうぞどうぞ！あの、通路の反対側に友達がいるんですけど、よかったら真ん中の席と替わってもらえませんか？",
+                "ne": "ल जानुस् न! अनि, मेरो साथी बाटो पारिपट्टिको सिटमा छ के। मेरो बीचको सिटसँग साट्न मिल्छ?",
+                "zh": "您请进！对了，我朋友在过道对面，您介意和我换一下中间这个座吗？",
+                "ko": "네, 들어가세요! 저기, 제 친구가 통로 건너편에 있는데 혹시 제 가운데 자리랑 바꾸실래요?"
               }
             },
             {
@@ -1448,18 +1449,18 @@
             {
               "id": "l64-c2-t4",
               "who": "Sam",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Totally fair, no worries at all! Have a good flight.",
-              "spokenText": "Totally fair, no worries at all! Have a good flight.",
+              "en": "Totally fair, no worries! Let me slide in so you can sit down.",
+              "spokenText": "Totally fair, no worries! Let me slide in so you can sit down.",
               "highlights": [],
+              "avatar": "sam",
               "meaning": {
-                "en": "Totally fair, no worries at all! Have a good flight.",
-                "ja": "そうですよね、全然気にしないでくださいね！では、良いフライトを。",
-                "ne": "ए, त्यो त एकदम ठीक हो नि, केही फरक पर्दैन! हजुरको यात्रा राम्रो होस्।",
-                "zh": "完全理解，没事没事！祝你旅途愉快。",
-                "ko": "아, 충분히 이해해요. 전혀 신경 쓰지 마세요! 편한 비행 되세요."
+                "en": "Totally fair, no worries! Let me slide in so you can sit down.",
+                "ja": "あ、全然いいですよ、お気になさらず！どうぞ座れるように中に入りますね。",
+                "ne": "कुनै कुरा छैन, ठिकै छ नि! तपाईं बस्न मिल्ने गरी म भित्र सरिदिन्छु है।",
+                "zh": "完全理解，没事儿！我往里挪一下，您快坐吧。",
+                "ko": "당연하죠, 전혀 신경 쓰지 마세요! 앉으실 수 있게 안으로 들어갈게요."
               }
             }
           ]
@@ -2297,30 +2298,30 @@
     },
     {
       "id": "l64-r-5",
-      "en": "Standard lane: shoes off, and watch the 3.4 oz liquid limit.",
-      "spokenText": "Standard lane: shoes off, and watch the three point four ounce liquid limit.",
+      "en": "Shoes off in the standard lane, and take your liquids out into the bin. Everything has to be under 3.4 oz.",
+      "spokenText": "Shoes off in the standard lane, and take your liquids out into the bin. Everything has to be under 3.4 oz.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Check-In & TSA",
-        "ja": "チェックイン・保安検査",
-        "ne": "चेक-इन र सुरक्षा जाँच",
-        "zh": "值机与安检",
+        "ja": "チェックインと保安検査",
+        "ne": "चेक-इन र TSA जाँच",
+        "zh": "值机托运与安检",
         "ko": "체크인과 보안검색"
       },
       "contextCue": {
         "en": "When someone says \"Do shoes stay on, or come off?\" (Scanner equipment varies by airport and lane; a 3-second check prevents bin reruns.)",
-        "ja": "「Do shoes stay on, or come off?」と言われたときの返事（日本の国内線と違い、アメリカの保安検査は空港やレーン、検査機器によって靴を脱ぐか、パソコンを出すかが細かく変わります。並ぶ直前にひと声確認しておくと、荷物の再検査を防げます。）",
-        "ne": "\"Do shoes stay on, or come off?\" भन्दा फर्काउने जवाफ (एयरपोर्ट र लाइनपिच्छे स्क्यानर मेसिन फरक हुने भएकाले नियम एउटै हुँदैन। लाइनमै तीन सेकेन्ड लगाएर सोधिदिनुस्, ब्याग फेरि स्क्यान गर्नुपर्ने झन्झट टर्छ।)",
-        "zh": "当对方说“Do shoes stay on, or come off?”时的回应（不像国内安检标准基本统一，美国不同机场甚至相邻通道的扫描仪都不一样，花 3 秒直接问清，省得包被退回重检。）",
-        "ko": "\"Do shoes stay on, or come off?\"라고 말을 걸어왔을 때의 대답 (공항이나 레인마다 엑스레이 장비가 달라서 규정이 수시로 바뀌어요. 줄 서 있을 때 잠깐만 먼저 물어봐도 바구니를 다시 검색대에 넣는 번거로움을 피할 수 있어요.)"
+        "ja": "「Do shoes stay on, or come off?」と言われたときの返事（空港やレーンによってスキャナーが違うため、3秒で確認すればトレイの再検査を防げます。）",
+        "ne": "\"Do shoes stay on, or come off?\" भन्दा फर्काउने जवाफ (एयरपोर्टपिच्छे मेसिन फरक हुने हुँदा तीन सेकेन्ड सोध्दा सामान दोहोर्‍याएर जाँच्नुपर्दैन।)",
+        "zh": "当对方说“Do shoes stay on, or come off?”时的回应（不同机场和通道的安检仪要求不同，花三秒问一句能避免箱包被退回重过。）",
+        "ko": "\"Do shoes stay on, or come off?\"라고 말을 걸어왔을 때의 대답 (공항과 줄마다 검색 장비가 달라서 3초만 물어보면 바구니 재검사를 피할 수 있어요.)"
       },
       "meaning": {
-        "en": "Clarifying TSA lane, TSA PreCheck & liquid rules mid-line",
-        "ja": "通常レーンは靴を脱いでください。液体類は1容器3.4オンス（約100mL）以内にお願いします。",
-        "ne": "सामान्य लाइनमा जुत्ता खोल्नुस्, अनि झोल सामान ३.४ औँसभन्दा बढी नहोस् है।",
-        "zh": "普通通道要脱鞋，另外注意单瓶液体别超过 3.4 盎司。",
-        "ko": "일반 레인이에요. 신발은 벗으시고, 액체류 3.4온스 제한 확인해 주세요."
+        "en": "Shoes off in the standard lane, and take your liquids out into the bin. Everything has to be under 3.4 oz.",
+        "ja": "通常レーンでは靴を脱いで、液体類はトレイに出してください。すべて100ミリリットル以下じゃないとダメですよ。",
+        "ne": "सामान्य लाइनमा जुत्ता खोल्नुपर्छ, अनि झोल कुराहरू झिकेर ट्रेमा राख्नुस् है। सबै ३.४ आउन्सभन्दा कम हुनुपर्छ।",
+        "zh": "普通安检通道要脱鞋，液体拿出来放进筐里，每瓶不能超过3.4盎司（100毫升）。",
+        "ko": "일반 검색대에서는 신발 벗으시고 액체류는 꺼내서 바구니에 담으세요. 전부 3.4온스 이하여야 합니다."
       },
       "scene": "airport-hotel",
       "seed": 86,
@@ -2689,8 +2690,8 @@
     },
     {
       "id": "l64-p-12",
-      "en": "No pressure at all - would you swap for 16C aisle?",
-      "spokenText": "No pressure at all, would you swap for sixteen C aisle?",
+      "en": "No pressure at all, would you swap for 16C? It's an aisle.",
+      "spokenText": "No pressure at all, would you swap for 16C? It's an aisle.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Oh sure, aisle for aisle works great!",
@@ -2699,24 +2700,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Onboard Etiquette",
-        "ja": "機内マナー",
-        "ne": "प्लेनभित्रको व्यवहार",
-        "zh": "机舱礼仪",
-        "ko": "기내 에티켓"
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
       },
       "contextCue": {
         "en": "Offering a fair like-for-like seat swap - Only offer an equal or better seat (aisle for aisle, window for window), and always add \"no pressure at all.\"",
-        "ja": "同等条件の席替えを丁寧に相談する（自分から席替えを切り出すときは、必ず同等以上の席を提示したうえで \"no pressure at all.\" と添えるのが鉄則です。断る余地を先に渡すことで、気持ちよくやりとりできます。）",
-        "ne": "बराबर सिट दिएर सिट साट्न सोध्ने (बराबर वा राम्रो सिट प्रस्ताव गर्दै सुरुमै \"no pressure at all.\" थप्नुस्। यसो गर्दा अर्को यात्रुलाई नाइँ भन्न मन लाग्दा पनि अप्ठ्यारो पर्दैन र कुरा सहज रहन्छ।)",
-        "zh": "礼貌提出同等级换座（欧美航司很多人提前花钱选座，提平级换座对方也完全可能婉拒，想瞬间卸下对方防备、避免尴尬，开口前先补一句“no pressure at all.”）",
-        "ko": "같은 조건의 좌석 교환 제안하기 (가운데 자리를 내밀며 복도석을 달라고 하는 건 실례예요. 같거나 더 좋은 자리를 제안하고 \"no pressure at all.\"을 붙이면 상대도 편하게 답할 수 있어요.)"
+        "ja": "同条件の座席と交換してもらえるかプレッシャーをかけずに尋ねる（通路側同士・窓側同士など同等以上の席を提示し、\"no pressure at all\"（無理にとは言いませんが）を添えるのがマナーです。）",
+        "ne": "बराबरीको सिट साट्न कर नगरी सोध्दा (उस्तै वा अझ राम्रो सिट मात्र अफर गर्नुस् र \"no pressure at all\" भनी थप्नुस्।)",
+        "zh": "毫无压力地提出同等条件的换座请求（只提议同等或更好的座位（过道换过道、靠窗换靠窗），并加上“no pressure at all”。）",
+        "ko": "부담 없이 동등한 조건의 좌석 교환 제안하기 (통로석 대 통로석처럼 동등하거나 더 나은 좌석만 제안하고 \"no pressure at all\"을 덧붙여 주세요.)"
       },
       "meaning": {
-        "en": "Offering a fair like-for-like seat swap",
-        "ja": "本当に無理なさらなくて大丈夫なのですが、16Cの通路側の席と替わっていただくことはできますか？",
-        "ne": "हजुरलाई केही कर छैन है, 16C को बाटोछेउको सिटसँग साट्न मिल्ला कि?",
-        "zh": "完全不勉强，我的是 16C 过道座，方便跟你换一下吗？",
-        "ko": "전혀 부담 갖지 마시고요, 혹시 16C 복도석이랑 바꿔 주실 수 있을까요?"
+        "en": "No pressure at all, would you swap for 16C? It's an aisle.",
+        "ja": "無理にとは言いませんが、16Cの通路側と席を替わってもらえたりしませんか？",
+        "ne": "दबाब त केही छैन है, तर १६C को छेउको सिटसँग साट्न मिल्छ कि भनेर सोधेको?",
+        "zh": "完全看您方便啊，您愿意和我换一下16C吗？那是靠过道的。",
+        "ko": "부담 가지실 필요는 전혀 없고요, 혹시 16C 복도 쪽 자리랑 바꾸실 생각 있으세요?"
       },
       "scene": "airport-hotel",
       "seed": 98,
@@ -2790,8 +2791,8 @@
       "spokenText": "Could I just do a sparkling water, no ice?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Sure thing! Watch your tray table.",
-        "spokenText": "Sure thing! Watch your tray table."
+        "en": "Sure thing, I'll set it right on your tray table.",
+        "spokenText": "Sure thing, I'll set it right on your tray table."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2821,30 +2822,30 @@
     },
     {
       "id": "l64-r-14",
-      "en": "Sure thing! Watch your tray table.",
-      "spokenText": "Sure thing! Watch your tray table.",
+      "en": "Sure thing, I'll set it right on your tray table.",
+      "spokenText": "Sure thing, I'll set it right on your tray table.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Onboard Etiquette",
-        "ja": "機内マナー",
-        "ne": "प्लेनभित्रको व्यवहार",
-        "zh": "机舱礼仪",
-        "ko": "기내 에티켓"
+        "ja": "機内の座席と棚のマナー",
+        "ne": "जहाजभित्रको शिष्टाचार",
+        "zh": "机舱座位与礼仪",
+        "ko": "기내 좌석과 에티켓"
       },
       "contextCue": {
         "en": "When someone says \"Could I just do a sparkling water, no ice?\" (\"Could I just do...\" is the go-to polite phrasing when the cart pauses at your row; add \"no ice\" if you prefer it straight.)",
-        "ja": "「Could I just do a sparkling water, no ice?」と言われたときの返事（機内のドリンク注文では、日本語の「〜にします」に近い \"Could I just do...\" が定番です。学校で習う I would like... より軽やかで、氷がいらないときは末尾に \"no ice\" を添えるだけで伝わります。）",
-        "ne": "\"Could I just do a sparkling water, no ice?\" भन्दा फर्काउने जवाफ (अङ्ग्रेजीमा अर्डर गर्दा \"Could I just do...\" को अर्थ 'गर्नु' होइन, 'मलाई यो दिनुस् न' भन्ने नरम तरिका हो। बरफ नराखी पिउन मन छ भने पछाडि \"no ice\" थपिदिनुस्।)",
-        "zh": "当对方说“Could I just do a sparkling water, no ice?”时的回应（机舱点饮品别生硬说“I want...”，用“Could I just do...”客气得多；美国航司默认给满杯冰块，不喝冰的记得顺嘴补一句“no ice”。）",
-        "ko": "\"Could I just do a sparkling water, no ice?\"라고 말을 걸어왔을 때의 대답 (음료 카트 앞에서 \"Could I just do...\", \"no ice\"만 기억해 두세요. 우리말 '~로 할게요', '얼음 빼고요'처럼 가볍고 정중하게 주문할 수 있어요.)"
+        "ja": "「Could I just do a sparkling water, no ice?」と言われたときの返事（ドリンクカートが来たら \"Could I just do...\" が自然な頼み方です。氷なしなら \"no ice\" を添えましょう。）",
+        "ne": "\"Could I just do a sparkling water, no ice?\" भन्दा फर्काउने जवाफ (ड्रिङ्क कार्ट आउँदा \"Could I just do...\" भनी मगाउनु सहज हुन्छ; आइस नचाहिने भए \"no ice\" थप्नुहोस्।)",
+        "zh": "当对方说“Could I just do a sparkling water, no ice?”时的回应（饮料车停在旁边时用“Could I just do...”点单最自然，不要冰直接加“no ice”。）",
+        "ko": "\"Could I just do a sparkling water, no ice?\"라고 말을 걸어왔을 때의 대답 (음료 카트가 오면 \"Could I just do...\"로 가볍게 주문하고 얼음을 빼려면 \"no ice\"를 붙이면 돼요.)"
       },
       "meaning": {
-        "en": "Ordering from the drink cart onboard",
-        "ja": "かしこまりました！テーブルにお置きしますので、お手元にお気をつけください。",
-        "ne": "हस्, भइहाल्छ! अगाडिको टेबल अलि सम्हाल्नुस् है।",
-        "zh": "好的！小心您的小桌板。",
-        "ko": "네, 바로 드릴게요! 좌석 테이블 조심하세요."
+        "en": "Sure thing, I'll set it right on your tray table.",
+        "ja": "はい、テーブルの上に置いておきますね。",
+        "ne": "हुन्छ नि, यहीं तपाईंको ट्रे टेबलमा राखिदिन्छु है।",
+        "zh": "没问题，我给您放小桌板上。",
+        "ko": "그럼요, 바로 테이블 위에 올려드릴게요."
       },
       "scene": "airport-hotel",
       "seed": 102,

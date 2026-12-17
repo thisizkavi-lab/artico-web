@@ -148,21 +148,21 @@
                 },
                 {
                   "id": "l1-st-2",
-                  "en": "Hey there!",
-                  "spokenText": "Hey there!",
+                  "en": "Hey, how are things?",
+                  "spokenText": "Hey, how are things?",
                   "tag": {
                     "en": "Quick hello",
-                    "ja": "軽いひと言",
-                    "ne": "छोटो हाई",
-                    "zh": "快速招呼",
+                    "ja": "さっと挨拶",
+                    "ne": "छोटो नमस्ते",
+                    "zh": "轻快招呼",
                     "ko": "가벼운 인사"
                   },
                   "meaning": {
-                    "en": "Quick casual hellos in the hall or elevator",
-                    "ja": "あ、こんにちは！",
-                    "ne": "ए, हाई!",
-                    "zh": "嗨，你好呀！",
-                    "ko": "어, 안녕하세요!"
+                    "en": "Hey, how are things?",
+                    "ja": "ねえ、最近どう？",
+                    "ne": "अरे, के छ खबर?",
+                    "zh": "嗨，最近怎么样？",
+                    "ko": "어, 요즘 어떻게 지내요?"
                   }
                 }
               ],
@@ -595,11 +595,11 @@
             "ko": "장면 01"
           },
           "setting": {
-            "en": "Morning in the apartment lobby. Sakura steps into the elevator on her way out for coffee and trades a quick hello with her neighbor.",
-            "ja": "朝のマンションのロビー。コーヒーを買いに出かけるサクラがエレベーターに乗り、ご近所さんと軽く挨拶を交わします。",
-            "ne": "बिहान अपार्टमेन्टको लबी। कफी लिन बाहिर निस्कने क्रममा साकुरा लिफ्टभित्र पस्छिन् र छिमेकीसँग छोटो हाई हेल्लो गर्छिन्।",
-            "zh": "早晨的公寓大堂。Sakura 准备出门买咖啡，刚进电梯就和邻居打了个招呼。",
-            "ko": "아침 시간, 아파트 로비예요. 사쿠라가 커피를 사러 나가려고 엘리베이터에 타면서 이웃과 가볍게 인사를 나눠요."
+            "en": "Morning in Sakura's apartment building. She steps into the elevator heading down to the lobby for coffee and trades a quick hello with her neighbor.",
+            "ja": "さくらのマンションの朝。コーヒーを買いにロビーへ降りるエレベーターで、ご近所さんと軽く挨拶を交わす。",
+            "ne": "साकुराको अपार्टमेन्टमा बिहानको समय। कफी लिन लबीतिर झर्ने लिफ्टमा चढ्दा उनी छिमेकीसँग छोटो हाई-हेलो गर्छिन्।",
+            "zh": "樱公寓楼里的早晨。她乘电梯下到大堂买咖啡，顺便和邻居简单打了个招呼。",
+            "ko": "사쿠라 아파트의 아침. 커피를 사러 로비로 내려가는 엘리베이터에서 이웃과 가볍게 인사를 나눈다."
           },
           "turns": [
             {
@@ -664,12 +664,12 @@
             {
               "id": "l1-c1-t4",
               "who": "Sakura",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
               "en": "Ah, hope it goes quick. Have a good one!",
               "spokenText": "Ah, hope it goes quick. Have a good one!",
               "highlights": [],
+              "avatar": "sara",
               "meaning": {
                 "en": "Ah, hope it goes quick. Have a good one!",
                 "ja": "ああ、早く終わるといいですね。では、よい一日を！",
@@ -833,21 +833,21 @@
                 },
                 {
                   "id": "l1-st-p6",
-                  "en": "Same old, same old!",
-                  "spokenText": "Same old, same old!",
+                  "en": "Nothing much, just hanging out.",
+                  "spokenText": "Nothing much, just hanging out.",
                   "tag": {
                     "en": "Peer slang",
-                    "ja": "友だち表現",
-                    "ne": "साथीभाइको बोली",
-                    "zh": "朋友口语",
-                    "ko": "친한 사이 말투"
+                    "ja": "気心の知れた仲",
+                    "ne": "मिल्ने साथी",
+                    "zh": "熟人常用",
+                    "ko": "편한 표현"
                   },
                   "meaning": {
-                    "en": "Checking in casually with a friend",
-                    "ja": "相変わらずだよ！",
-                    "ne": "उही पुरानै ताल हो!",
-                    "zh": "还是老样子！",
-                    "ko": "늘 똑같지 뭐!"
+                    "en": "Nothing much, just hanging out.",
+                    "ja": "別に何も、ちょっとゆっくりしてるだけ。",
+                    "ne": "खासै केही छैन, यत्तिकै बसिराखेको।",
+                    "zh": "没啥事儿，就随便待着。",
+                    "ko": "별일 없어요, 그냥 쉬고 있어요."
                   }
                 }
               ],
@@ -1153,41 +1153,41 @@
             {
               "id": "l1-c2-t3",
               "who": "Emma",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "I've been good, just super busy! What's up?",
-              "spokenText": "I've been good, just super busy! What's up?",
+              "en": "I've been good, just super busy! How about you?",
+              "spokenText": "I've been good, just super busy! How about you?",
               "highlights": [
                 "I've been good, just super busy!",
-                "What's up?"
+                "How about you?"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "I've been good, just super busy! What's up?",
-                "ja": "元気にしてたよ、ただすごく忙しくて！今なにしてるの？",
-                "ne": "राम्रै चलिराछ, व्यस्त चाहिँ एकदमै छु! अनि के छ खास?",
-                "zh": "挺好的，就是特别忙！你忙啥呢？",
-                "ko": "잘 지냈지, 요즘 엄청 바빴어! 별일 없어?"
+                "en": "I've been good, just super busy! How about you?",
+                "ja": "元気にしてますよ、めちゃくちゃ忙しいだけです！そっちはどうですか？",
+                "ne": "म त ठिकै छु, खालि एकदमै व्यस्त! अनि तिम्रो नि?",
+                "zh": "我挺好的，就是忙飞了！你呢？",
+                "ko": "잘 지냈어요, 요즘 엄청 바쁘긴 하지만요! 그쪽은 어때요?"
               }
             },
             {
               "id": "l1-c2-t4",
               "who": "Sakura",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Not much, just grabbing coffee. So good to see you!",
-              "spokenText": "Not much, just grabbing coffee. So good to see you!",
+              "en": "Pretty good! Just grabbing coffee. So good to see you!",
+              "spokenText": "Pretty good! Just grabbing coffee. So good to see you!",
               "highlights": [
-                "Not much, just grabbing coffee.",
+                "Pretty good!",
                 "So good to see you!"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Not much, just grabbing coffee. So good to see you!",
-                "ja": "特に何も、コーヒー買いに来ただけ。会えてすごくうれしい！",
-                "ne": "खासै केही छैन, कफी लिन आएको। तिमीलाई भेटेर कस्तो खुसी लाग्यो!",
-                "zh": "没啥，就来买杯咖啡。见到你真高兴！",
-                "ko": "별일 없어, 그냥 커피 사러 왔어. 보니까 너무 반갑다!"
+                "en": "Pretty good! Just grabbing coffee. So good to see you!",
+                "ja": "ぼちぼちですよ！ちょっとコーヒーを買いに。会えてよかったです！",
+                "ne": "राम्रै छ! यसो कफी लिन आएको। तिमीलाई भेटेर सारै खुसी लाग्यो!",
+                "zh": "挺好的！出来买杯咖啡。见到你真开心！",
+                "ko": "좋아요! 잠깐 커피 좀 사러 나왔어요. 만나서 진짜 반가워요!"
               }
             }
           ]
@@ -1233,8 +1233,8 @@
     },
     {
       "id": "l1-st-2",
-      "en": "Hey there!",
-      "spokenText": "Hey there!",
+      "en": "Hey, how are things?",
+      "spokenText": "Hey, how are things?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Good, thanks!",
@@ -1243,24 +1243,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Everyday Check-Ins",
-        "ja": "日常の挨拶",
+        "ja": "毎日の軽い挨拶",
         "ne": "दैनिक हालखबर",
         "zh": "日常问候",
-        "ko": "일상 안부 인사"
+        "ko": "가벼운 일상 인사"
       },
       "contextCue": {
         "en": "Quick casual hellos in the hall or elevator - These work like \"Hi!\", not requests for a full life update - one upbeat line plus \"How about you?\" keeps things moving.",
-        "ja": "廊下やエレベーターでの気軽な挨拶（近況を詳しく聞いているわけではなく、実質は Hi! に近い挨拶です。明るいひと言に \"How about you?\" を添えるだけで、やりとりが自然につながります。）",
-        "ne": "लबी वा लिफ्टमा झट्ट हुने हाई हेल्लो (खासमा यी वाक्य सुन्दा प्रश्नजस्तो लागे पनि अर्थ चाहिँ \"Hi!\" जस्तै हो, लामो हालखबर सुनाउनुपर्दैन। छोटो हँसिलो जवाफ दिएर \"How about you?\" थपिदिनुस्, कुरा मजाले अगाडि बढ्छ।)",
-        "zh": "在走廊或电梯里随口打招呼（这类问候其实就跟“Hi!”差不多，像中文里碰面随口问句“最近咋样”，并不是真让你汇报近况。简单回一句状态，再补上“How about you?”把话接下去就行。）",
-        "ko": "복도나 엘리베이터에서 가벼운 인사 (진짜 근황을 묻기보다 “Hi!”처럼 가볍게 건네는 인사말에 가까워요. 교과서식 대답 대신 짧은 긍정 한마디에 “How about you?”만 덧붙여도 충분해요.)"
+        "ja": "廊下やエレベーターでの気楽な第一声と返し（深い近況を聞く質問ではなく軽い挨拶なので、短く返して \"How about you?\" と返すのが自然です。）",
+        "ne": "करिडोर वा लिफ्टमा सहज अभिवादन र जवाफ (यी लामो हालखबर सोध्ने प्रश्न नभई हल्का अभिवादन हुन् - छोटो जवाफ दिएर \"How about you?\" फर्काउनु पर्याप्त हुन्छ।)",
+        "zh": "走廊或电梯里的随口问候与回应（这类问候更像一句热情的打招呼，简短回应再顺口反问一句“How about you?”最自然。）",
+        "ko": "복도나 엘리베이터에서 나누는 가벼운 인사 (깊은 근황을 묻기보다 가벼운 인사예요. 짧게 답하고 \"How about you?\"로 되묻는 게 가장 자연스러워요.)"
       },
       "meaning": {
-        "en": "Quick casual hellos in the hall or elevator",
-        "ja": "あ、こんにちは！",
-        "ne": "ए, हाई!",
-        "zh": "嗨，你好呀！",
-        "ko": "어, 안녕하세요!"
+        "en": "Hey, how are things?",
+        "ja": "ねえ、最近どう？",
+        "ne": "अरे, के छ खबर?",
+        "zh": "嗨，最近怎么样？",
+        "ko": "어, 요즘 어떻게 지내요?"
       },
       "scene": "hello-wave",
       "seed": 2,
@@ -1920,30 +1920,30 @@
     },
     {
       "id": "l1-st-p6",
-      "en": "Same old, same old!",
-      "spokenText": "Same old, same old!",
+      "en": "Nothing much, just hanging out.",
+      "spokenText": "Nothing much, just hanging out.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Peers & Reunions",
-        "ja": "友だち・再会",
-        "ne": "साथी र जम्काभेट",
-        "zh": "熟人与偶遇",
-        "ko": "친구와 오랜만의 인사"
+        "ja": "友達と再会の挨拶",
+        "ne": "साथी र पुनर्मिलन",
+        "zh": "朋友与重逢",
+        "ko": "친구 인사와 재회"
       },
       "contextCue": {
         "en": "When someone says \"What's up?\" (\"What's up?\" means \"What's going on right now?\", so reply with \"Not much\" or \"Hey!\" instead of \"Good.\")",
-        "ja": "「What's up?」と言われたときの返事（\"What's up?\" は「今どうしてる？」（What's going on right now?）に近い聞き方なので、Good. と答えると少しかみ合いません。Not much や、軽く Hey! と返すのが自然です。）",
-        "ne": "\"What's up?\" भन्दा फर्काउने जवाफ (नेपालीमा हामी कस्तो छ भनेर सोधेजस्तै ठानेर झुक्किन्छौँ, तर खासमा \"What's up?\" को अर्थ \"What's going on right now?\" अर्थात् अहिले के चल्दै छ भन्ने हो। त्यही भएर जवाफमा \"Good.\" नदिई \"Not much\" वा \"Hey!\" भन्नुस्।)",
-        "zh": "当对方说“What's up?”时的回应（“What's up?”的本意其实是“What's going on right now?”，相当于问你眼下正忙啥或有啥新鲜事，并不是问状态好不好。所以别按习惯回成“Good.”，直接说“Not much”或回一句“Hey!”就对了。）",
-        "ko": "\"What's up?\"라고 말을 걸어왔을 때의 대답 (“What's up?”은 기분이나 상태를 묻는 말이 아니라 '지금 뭐 해?'에 해당하는 “What's going on right now?”에 가까워요. 그래서 한국인이 습관처럼 말하는 “Good.” 대신 “Not much”나 “Hey!”로 받아치는 게 맞아요.)"
+        "ja": "「What's up?」と言われたときの返事（\"What's up?\" は「今何してる？何かあった？」という挨拶なので、\"Good.\" ではなく \"Not much\" や \"Hey!\" で受けるのが自然です。）",
+        "ne": "\"What's up?\" भन्दा फर्काउने जवाफ (\"What's up?\" ले \"अहिले के हुँदै छ?\" भन्ने अर्थ दिने भएकाले \"Good.\" को सट्टा \"Not much\" वा \"Hey!\" ले जवाफ दिनु स्वाभाविक हुन्छ।)",
+        "zh": "当对方说“What's up?”时的回应（“What's up?”相当于“在忙啥呢”，回答时用“Not much”或“Hey!”，别用“Good.”。）",
+        "ko": "\"What's up?\"라고 말을 걸어왔을 때의 대답 (\"What's up?\"은 \"지금 뭐 해? 무슨 일 있어?\" 같은 인사라서 \"Good.\" 대신 \"Not much\"나 \"Hey!\"로 답해야 자연스러워요.)"
       },
       "meaning": {
-        "en": "Checking in casually with a friend",
-        "ja": "相変わらずだよ！",
-        "ne": "उही पुरानै ताल हो!",
-        "zh": "还是老样子！",
-        "ko": "늘 똑같지 뭐!"
+        "en": "Nothing much, just hanging out.",
+        "ja": "別に何も、ちょっとゆっくりしてるだけ。",
+        "ne": "खासै केही छैन, यत्तिकै बसिराखेको।",
+        "zh": "没啥事儿，就随便待着。",
+        "ko": "별일 없어요, 그냥 쉬고 있어요."
       },
       "scene": "hello-wave",
       "seed": 23,

@@ -151,8 +151,8 @@
                     "zh": "一周里部分时间去公司坐班、其余时间居家办公的模式。",
                     "ko": "한 주 동안 재택근무와 사무실 출근을 섞어서 일하는 방식"
                   },
-                  "example": "Hybrid Tuesdays and Thursdays are when everyone's in.",
-                  "exampleSpokenText": "Hybrid Tuesdays and Thursdays are when everyone's in.",
+                  "example": "We're hybrid, so Tuesdays and Thursdays are when everyone's in.",
+                  "exampleSpokenText": "We're hybrid, so Tuesdays and Thursdays are when everyone's in.",
                   "exampleUnderline": "Hybrid"
                 },
                 {
@@ -526,14 +526,14 @@
               "prompts": [
                 {
                   "id": "l118-p-1",
-                  "en": "Do you like WFH days, or get restless at home?",
-                  "spokenText": "Do you like W F H days, or get restless at home?",
+                  "en": "Do you like working from home, or do you get restless?",
+                  "spokenText": "Do you like working from home, or do you get restless?",
                   "meaning": {
-                    "en": "Weighing WFH vs. office energy & commuting",
-                    "ja": "在宅の日って好き？それとも家にこもってると息が詰まる？",
-                    "ne": "तिमीलाई घरबाटै काम गर्ने दिन मन पर्छ कि घरमै बसिराख्दा छटपटी लाग्छ?",
-                    "zh": "你喜欢居家办公的日子，还是在家待久了会觉得闷得慌？",
-                    "ko": "재택하는 날 좋아해, 아니면 집에만 있으면 좀 답답해?"
+                    "en": "Do you like working from home, or do you get restless?",
+                    "ja": "リモートワークって好き？それとも家だと落ち着かなくなる？",
+                    "ne": "तिमीलाई घरबाट काम गर्न मन पर्छ कि भित्रै बस्दा छटपटी हुन्छ?",
+                    "zh": "你喜欢居家办公吗，还是待在家里会觉得憋得慌？",
+                    "ko": "재택근무하는 거 좋아요, 아니면 좀 답답해지는 편이에요?"
                   }
                 }
               ],
@@ -645,21 +645,21 @@
               "replies": [
                 {
                   "id": "l118-r-1",
-                  "en": "Yeah! Having that flexibility beats being a commuter five days a week.",
-                  "spokenText": "Yeah! Having that flexibility beats being a commuter five days a week.",
+                  "en": "Yeah! Having that flexibility beats commuting five days a week.",
+                  "spokenText": "Yeah! Having that flexibility beats commuting five days a week.",
                   "tag": {
                     "en": "Flexibility",
-                    "ja": "柔軟さが魅力",
-                    "ne": "समयको लचकता",
-                    "zh": "胜在弹性",
-                    "ko": "근무 유연성"
+                    "ja": "柔軟さ",
+                    "ne": "लचकता",
+                    "zh": "喜欢灵活",
+                    "ko": "유연한 근무"
                   },
                   "meaning": {
-                    "en": "Talking about co-working spots & schedule flexibility",
-                    "ja": "あるよ！そういう柔軟な働き方ができるのって、週5で通勤するよりずっといいよね。",
-                    "ne": "हजुर, गर्छु नि! हप्तामा पाँचै दिन अफिस धाइराख्नुभन्दा त्यस्तो फ्लेक्सिबिलिटी हुनु कता हो कता राम्रो लाग्छ।",
-                    "zh": "试过呀！工作能有这份弹性，可比一周5天当通勤族强多了。",
-                    "ko": "네! 그렇게 유연하게 일할 수 있는 게 주 5일 출퇴근하는 것보다 훨씬 나아요."
+                    "en": "Yeah! Having that flexibility beats commuting five days a week.",
+                    "ja": "うん！週5で通勤するより、その融通が利く方が断然いいよ。",
+                    "ne": "अँ नि! हप्तामा पाँच दिन धाउनुभन्दा त त्यो लचिलोपन नै कता हो कता राम्रो नि।",
+                    "zh": "喜欢啊！能这样自由安排，比一周通勤五天强多了。",
+                    "ko": "네! 주 5일 출퇴근하는 것보다 그렇게 유연하게 일하는 게 훨씬 낫죠."
                   }
                 },
                 {
@@ -759,20 +759,20 @@
             {
               "id": "l118-c1-t3",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Nice! Do you like WFH days, or get restless?",
-              "spokenText": "Nice! Do you like W F H days, or get restless?",
+              "en": "Nice! Do you like working from home, or do you get restless?",
+              "spokenText": "Nice! Do you like working from home, or do you get restless?",
               "highlights": [
-                "WFH"
+                "working from home"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Nice! Do you like WFH days, or get restless?",
-                "ja": "いいね！在宅の日って好き？それともずっと家だと息が詰まる？",
-                "ne": "ए, राम्रो नि! तिमीलाई घरबाटै काम गर्ने दिन मन पर्छ कि उकुसमुकुस लाग्छ?",
-                "zh": "挺不错啊！你喜欢居家办公，还是待在家里会坐不住？",
-                "ko": "좋네! 재택하는 날이 좋아, 아니면 좀 답답해?"
+                "en": "Nice! Do you like working from home, or do you get restless?",
+                "ja": "いいね！在宅勤務は好き？それとも家だとそわそわしちゃう？",
+                "ne": "बढिया! अनि घरबाट काम गर्न रमाइलो लाग्छ कि छटपटी हुन्छ?",
+                "zh": "不错啊！那你喜欢居家办公吗，还是待家里会觉得坐不住？",
+                "ko": "좋네요! 재택근무하는 거 어때요, 괜찮아요 아니면 좀 갑갑해요?"
               }
             },
             {
@@ -1133,21 +1133,21 @@
                 },
                 {
                   "id": "l118-r-3",
-                  "en": "Protecting your work-life balance isn't quiet quitting - it keeps you sharp.",
-                  "spokenText": "Protecting your work life balance isn't quiet quitting, it keeps you sharp.",
+                  "en": "Pretty good, actually. My manager really respects work-life balance.",
+                  "spokenText": "Pretty good, actually. My manager really respects work-life balance.",
                   "tag": {
                     "en": "Balance",
-                    "ja": "バランス重視",
+                    "ja": "健全な境界",
                     "ne": "सन्तुलन",
-                    "zh": "高效平衡",
-                    "ko": "워라밸"
+                    "zh": "工作平衡",
+                    "ko": "건강한 균형"
                   },
                   "meaning": {
-                    "en": "Talking about hustle culture, burnout & evening boundaries",
-                    "ja": "ワークライフバランスを守るのは「静かな退職」じゃなくて、いいパフォーマンスを保つためなんだよね。",
-                    "ne": "आफ्नो वर्क-लाइफ ब्यालेन्स जोगाउनु क्वाइट क्विटिङ होइन, बरु यसले दिमाग फ्रेस राख्छ।",
-                    "zh": "守住工作和生活的平衡可不是消极摸鱼，而是为了保持清醒高效。",
-                    "ko": "워라밸을 지키는 건 조용한 퇴사가 아니라, 오히려 일할 때 집중력을 유지하는 방법이야."
+                    "en": "Pretty good, actually. My manager really respects work-life balance.",
+                    "ja": "実はけっこういい感じ。上司がワークライフバランスをちゃんと尊重してくれるんだ。",
+                    "ne": "साँच्चै राम्रै छ। मेरो म्यानेजरले वर्क-लाइफ ब्यालेन्सको राम्रै कदर गर्नुहुन्छ।",
+                    "zh": "其实还挺好的。我老板挺注重工作与生活平衡的。",
+                    "ko": "사실 꽤 괜찮아요. 매니저가 워라밸을 진짜 잘 지켜줘요."
                   }
                 }
               ],
@@ -1209,57 +1209,57 @@
             {
               "id": "l118-c2-t2",
               "who": "Rohan",
-              "avatar": "ben",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Looking around - our landlord hit us with a steep rent hike.",
-              "spokenText": "Looking around, our landlord hit us with a steep rent hike.",
+              "en": "Looking around. Our landlord hit us with a steep rent hike, so I might move closer to work.",
+              "spokenText": "Looking around. Our landlord hit us with a steep rent hike, so I might move closer to work.",
               "highlights": [
-                "our landlord hit us with a steep rent hike."
+                "Our landlord hit us with a steep rent hike"
               ],
+              "avatar": "ben",
               "meaning": {
-                "en": "Looking around - our landlord hit us with a steep rent hike.",
-                "ja": "探してるよ。大家さんに家賃を大幅に上げられちゃってさ。",
-                "ne": "अन्तै हेर्दै छु, हाम्रो घरबेटीले एक्कासि भाडा ह्वात्तै बढाइदिए।",
-                "zh": "准备另找了，房东突然猛涨了一大截房租。",
-                "ko": "다른 데 알아보고 있어. 집주인이 월세를 확 올려 버렸거든."
+                "en": "Looking around. Our landlord hit us with a steep rent hike, so I might move closer to work.",
+                "ja": "ちょっと探してるとこ。大家さんに家賃をどんと上げられたから、会社の近くに引っ越そうかなって。",
+                "ne": "हेर्दैछु। घरबेटीले भाडा ह्वात्तै बढाइदिए, त्यही भएर अफिस नजिकै सर्छु कि सोच्दैछु।",
+                "zh": "在看了。房东猛涨了一波房租，我可能干脆搬到离公司近点的地方。",
+                "ko": "알아보고 있어요. 집주인이 월세를 확 올려서 그냥 회사 근처로 이사할까 싶어요."
               }
             },
             {
               "id": "l118-c2-t3",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Ugh, brutal! How are the hours on your new team?",
-              "spokenText": "Ugh, brutal! How are the hours on your new team?",
+              "en": "Ugh, brutal. At least you'd cut your commute. How are the hours on your new team?",
+              "spokenText": "Ugh, brutal. At least you'd cut your commute. How are the hours on your new team?",
               "highlights": [],
+              "avatar": "dan",
               "meaning": {
-                "en": "Ugh, brutal! How are the hours on your new team?",
-                "ja": "うわ、それはきついね！新しいチームの勤務時間ってどう？",
-                "ne": "ओहो, साह्रै झुर भयो नि! अनि तिम्रो नयाँ टिममा कामको समय चाहिँ कस्तो छ?",
-                "zh": "天哪，太狠了！那你新团队的工作时间怎么样？",
-                "ko": "어휴, 진짜 너무하다! 새 팀 근무 시간은 어때?"
+                "en": "Ugh, brutal. At least you'd cut your commute. How are the hours on your new team?",
+                "ja": "うわ、きついなあ。でも通勤時間は短くなるね。新しいチームの勤務時間とかどう？",
+                "ne": "अह, साह्रै गाह्रो पो भएछ। कम्तीमा आउने-जाने समय त घट्छ नि। अनि नयाँ टिममा कामको समय कस्तो छ त?",
+                "zh": "哎呀，太狠了。不过至少能少跑点通勤路。你新团队的作息怎么样？",
+                "ko": "아휴, 너무하네요. 그래도 출퇴근 시간은 줄겠네요. 새 팀 근무 시간은 어때요?"
               }
             },
             {
               "id": "l118-c2-t4",
               "who": "Rohan",
-              "avatar": "ben",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Great! Nobody buys into hustle culture, so I log off at five.",
-              "spokenText": "Great! Nobody buys into hustle culture, so I log off at five.",
+              "en": "Pretty good, actually. Nobody buys into hustle culture, so I usually log off at five.",
+              "spokenText": "Pretty good, actually. Nobody buys into hustle culture, so I usually log off at five.",
               "highlights": [
                 "hustle culture",
                 "log off at five"
               ],
+              "avatar": "ben",
               "meaning": {
-                "en": "Great! Nobody buys into hustle culture, so I log off at five.",
-                "ja": "すごくいいよ！がむしゃらに働くのを美化する雰囲気がないから、5時にはログオフしてる。",
-                "ne": "मज्जै छ! त्यहाँ दिनरात खट्नैपर्छ भन्ने कोही छैन, त्यसैले म पाँच बजे नै काम बन्द गर्छु।",
-                "zh": "挺好的！没人吃拼命加班那套，所以我5点就准时下线。",
-                "ko": "완전 좋아! 다들 밤낮없이 일만 하는 분위기를 안 좋아해서 5시면 딱 로그오프해."
+                "en": "Pretty good, actually. Nobody buys into hustle culture, so I usually log off at five.",
+                "ja": "わりと良いよ。ガツガツ残業する雰囲気もなくて、普段は5時に上がれるし。",
+                "ne": "साँच्चै राम्रै छ। यहाँ कोही पनि ओभरटाइम गर्ने दौडधुपमा लाग्दैनन्, त्यही भएर म प्रायः पाँच बजे नै लग-अफ गर्छु।",
+                "zh": "其实挺不错的。大家都不搞内卷加班那套，我一般五点就下班了。",
+                "ko": "사실 꽤 괜찮아요. 다들 야근하면서 무리하는 분위기가 아니라서 보통 5시면 퇴근해요."
               }
             }
           ]
@@ -1312,14 +1312,14 @@
     },
     {
       "id": "l118-vc-1",
-      "en": "Hybrid Tuesdays and Thursdays are when everyone's in.",
-      "spokenText": "Hybrid Tuesdays and Thursdays are when everyone's in.",
+      "en": "We're hybrid, so Tuesdays and Thursdays are when everyone's in.",
+      "spokenText": "We're hybrid, so Tuesdays and Thursdays are when everyone's in.",
       "practiceKind": "vocab",
       "vocabWord": "hybrid",
       "vocabWordSpoken": "hybrid",
       "vocabShortGloss": {
         "ja": "ハイブリッド勤務",
-        "ne": "घर र अफिस दुवैबाट काम",
+        "ne": "हाइब्रिड काम",
         "zh": "混合办公",
         "ko": "하이브리드 근무"
       },
@@ -1329,10 +1329,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Work & Balance Words",
-        "ja": "働き方と生活の語彙",
-        "ne": "काम र ब्यालेन्सका शब्द",
-        "zh": "办公与职场词汇",
-        "ko": "근무·워라밸 어휘"
+        "ja": "働き方・バランス単語",
+        "ne": "काम र सन्तुलन शब्द",
+        "zh": "办公与平衡词",
+        "ko": "근무·워라밸 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: hybrid",
@@ -1343,10 +1343,10 @@
       },
       "meaning": {
         "en": "splitting the workweek between home and an office",
-        "ja": "1週間のうち出社と在宅勤務を組み合わせて働くスタイル",
-        "ne": "हप्ताका केही दिन अफिसमा र केही दिन घरबाटै मिलाएर काम गर्ने व्यवस्था",
-        "zh": "一周里部分时间去公司坐班、其余时间居家办公的模式。",
-        "ko": "한 주 동안 재택근무와 사무실 출근을 섞어서 일하는 방식"
+        "ja": "ハイブリッド勤務（週の何日かはオフィス、残りは在宅で働くスタイル）",
+        "ne": "हाइब्रिड (हप्ताका केही दिन घर र केही दिन अफिसबाट काम गर्ने तरिका)",
+        "zh": "混合办公（一周内分几天居家、几天去公司坐班）",
+        "ko": "하이브리드 근무 (일주일 중 며칠은 재택, 며칠은 사무실 출근으로 나누어 일하는 방식)"
       },
       "scene": "video-call",
       "seed": 119,
@@ -1818,8 +1818,8 @@
     },
     {
       "id": "l118-p-1",
-      "en": "Do you like WFH days, or get restless at home?",
-      "spokenText": "Do you like W F H days, or get restless at home?",
+      "en": "Do you like working from home, or do you get restless?",
+      "spokenText": "Do you like working from home, or do you get restless?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Honestly, hybrid is the sweet spot for me.",
@@ -1828,24 +1828,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "WFH vs. Hybrid",
-        "ja": "在宅とハイブリッド",
-        "ne": "WFH कि हाइब्रिड",
+        "ja": "在宅とハイブリッド勤務",
+        "ne": "घरबाट काम र हाइब्रिड",
         "zh": "居家与混合办公",
-        "ko": "재택 vs 하이브리드"
+        "ko": "재택과 하이브리드"
       },
       "contextCue": {
         "en": "Weighing WFH vs. office energy & commuting - Acknowledging both convenience and human connection lands warmly with office regulars and remote workers alike.",
-        "ja": "在宅と出社のメリットを比べる（通勤がない手軽さだけでなく「人と直接会う良さ」にもひと言添えると、毎日出社している相手にも在宅派にも感じよく伝わります。）",
-        "ne": "घरबाट काम कि अफिसको माहोल दाँज्दा (अफिसमै काम गर्ने मान्छेसँग गफ गर्दा घरबाटै काम गर्न पाउनुको मात्र तारिफ गर्‍यो भने अलि रुखो सुनिन सक्छ। सुविधा र मान्छे भेट्नुको रमाइलो दुवै पक्ष जोडेर बोल्दा कुरा धेरै न्यानो र सन्तुलित लाग्छ।)",
-        "zh": "聊居家省通勤与去公司的利弊（一边夸省通勤，一边提想念见人，这样两头都照顾到，对面不管是天天坐班还是全远程，听着都很舒服，不会觉得你在拉踩哪种办公方式。）",
-        "ko": "재택과 출근의 장단점 비교하기 (편리함만 내세우면 자칫 사람 만나는 걸 싫어하는 것처럼 들릴 수 있어요. 출퇴근 부담이 줄어든 장점과 대면 소통의 즐거움을 함께 인정하면, 출근파와 재택파 모두에게 따뜻하게 들려요.)"
+        "ja": "在宅の快適さと通勤の大変さ・人との交流を比べる（便利さと人とのつながりの両方に触れると、出社派にも在宅派にも共感されやすいです。）",
+        "ne": "घरबाट काम, आउजाउ र अफिसको माहोल तौलँदा (सुविधा र मानवीय भेटघाट दुवै पक्ष समेट्दा जोसँग पनि कुराकानी सहजै मिल्छ।)",
+        "zh": "权衡居家省通勤与去办公室见人的乐趣（同时肯定省通勤的方便与面对面交流的温度，无论对方是坐班还是远程都爱听。）",
+        "ko": "재택의 편리함과 출퇴근·대면 소통 비교하기 (편리함과 사람 만나는 즐거움을 모두 짚어 주면 재택파든 출근파든 모두 공감해요.)"
       },
       "meaning": {
-        "en": "Weighing WFH vs. office energy & commuting",
-        "ja": "在宅の日って好き？それとも家にこもってると息が詰まる？",
-        "ne": "तिमीलाई घरबाटै काम गर्ने दिन मन पर्छ कि घरमै बसिराख्दा छटपटी लाग्छ?",
-        "zh": "你喜欢居家办公的日子，还是在家待久了会觉得闷得慌？",
-        "ko": "재택하는 날 좋아해, 아니면 집에만 있으면 좀 답답해?"
+        "en": "Do you like working from home, or do you get restless?",
+        "ja": "リモートワークって好き？それとも家だと落ち着かなくなる？",
+        "ne": "तिमीलाई घरबाट काम गर्न मन पर्छ कि भित्रै बस्दा छटपटी हुन्छ?",
+        "zh": "你喜欢居家办公吗，还是待在家里会觉得憋得慌？",
+        "ko": "재택근무하는 거 좋아요, 아니면 좀 답답해지는 편이에요?"
       },
       "scene": "video-call",
       "seed": 132,
@@ -1950,8 +1950,8 @@
       "spokenText": "Ever work from a co working spot to break up the week?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Yeah! Having that flexibility beats being a commuter five days a week.",
-        "spokenText": "Yeah! Having that flexibility beats being a commuter five days a week."
+        "en": "Yeah! Having that flexibility beats commuting five days a week.",
+        "spokenText": "Yeah! Having that flexibility beats commuting five days a week."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1981,30 +1981,30 @@
     },
     {
       "id": "l118-r-1",
-      "en": "Yeah! Having that flexibility beats being a commuter five days a week.",
-      "spokenText": "Yeah! Having that flexibility beats being a commuter five days a week.",
+      "en": "Yeah! Having that flexibility beats commuting five days a week.",
+      "spokenText": "Yeah! Having that flexibility beats commuting five days a week.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "WFH vs. Hybrid",
-        "ja": "在宅とハイブリッド",
-        "ne": "WFH कि हाइब्रिड",
+        "ja": "在宅とハイブリッド勤務",
+        "ne": "घरबाट काम र हाइब्रिड",
         "zh": "居家与混合办公",
-        "ko": "재택 vs 하이브리드"
+        "ko": "재택과 하이브리드"
       },
       "contextCue": {
         "en": "When someone says \"Ever work from a co-working spot to break up the week?\" (Talking about co-working spots & schedule flexibility)",
-        "ja": "「Ever work from a co-working spot to break up the week?」と言われたときの返事（コワーキングや柔軟な働き方を話す）",
-        "ne": "\"Ever work from a co-working spot to break up the week?\" भन्दा फर्काउने जवाफ (को-वर्किङ ठाउँ र समयको लचकताबारे बोल्दा)",
-        "zh": "当对方说“Ever work from a co-working spot to break up the week?”时的回应（聊共享办公空间与时间弹性）",
-        "ko": "\"Ever work from a co-working spot to break up the week?\"라고 말을 걸어왔을 때의 대답 (공유 오피스와 유연한 근무 이야기)"
+        "ja": "「Ever work from a co-working spot to break up the week?」と言われたときの返事（コワーキングスペースの活用や柔軟な働き方を話す）",
+        "ne": "\"Ever work from a co-working spot to break up the week?\" भन्दा फर्काउने जवाफ (साझा कार्यस्थल र कामको लचकता बारे कुरा गर्दा)",
+        "zh": "当对方说“Ever work from a co-working spot to break up the week?”时的回应（聊共享办公空间与时间灵活度）",
+        "ko": "\"Ever work from a co-working spot to break up the week?\"라고 말을 걸어왔을 때의 대답 (공유 오피스와 유연 근무 이야기하기)"
       },
       "meaning": {
-        "en": "Talking about co-working spots & schedule flexibility",
-        "ja": "あるよ！そういう柔軟な働き方ができるのって、週5で通勤するよりずっといいよね。",
-        "ne": "हजुर, गर्छु नि! हप्तामा पाँचै दिन अफिस धाइराख्नुभन्दा त्यस्तो फ्लेक्सिबिलिटी हुनु कता हो कता राम्रो लाग्छ।",
-        "zh": "试过呀！工作能有这份弹性，可比一周5天当通勤族强多了。",
-        "ko": "네! 그렇게 유연하게 일할 수 있는 게 주 5일 출퇴근하는 것보다 훨씬 나아요."
+        "en": "Yeah! Having that flexibility beats commuting five days a week.",
+        "ja": "うん！週5で通勤するより、その融通が利く方が断然いいよ。",
+        "ne": "अँ नि! हप्तामा पाँच दिन धाउनुभन्दा त त्यो लचिलोपन नै कता हो कता राम्रो नि।",
+        "zh": "喜欢啊！能这样自由安排，比一周通勤五天强多了。",
+        "ko": "네! 주 5일 출퇴근하는 것보다 그렇게 유연하게 일하는 게 훨씬 낫죠."
       },
       "scene": "video-call",
       "seed": 137,
@@ -2396,30 +2396,30 @@
     },
     {
       "id": "l118-r-3",
-      "en": "Protecting your work-life balance isn't quiet quitting - it keeps you sharp.",
-      "spokenText": "Protecting your work life balance isn't quiet quitting, it keeps you sharp.",
+      "en": "Pretty good, actually. My manager really respects work-life balance.",
+      "spokenText": "Pretty good, actually. My manager really respects work-life balance.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Rent & Work-Life Balance",
-        "ja": "家賃と働き方の線引き",
-        "ne": "भाडा र वर्क-लाइफ ब्यालेन्स",
-        "zh": "租房与职场边界",
-        "ko": "월세와 워라밸"
+        "ja": "家賃更新とワークライフ",
+        "ne": "घरभाडा र वर्क-लाइफ",
+        "zh": "房租与职场边界",
+        "ko": "집세와 워라밸"
       },
       "contextCue": {
         "en": "When someone says \"How are the hours on your new team? Avoiding burnout?\" (Expresses healthy boundaries with calm confidence, never sounding lazy.)",
-        "ja": "「How are the hours on your new team? Avoiding burnout?」と言われたときの返事（定時で切り上げる話をすると「サボっていると思われないか」と気になりがちですが、仕事の質を保つための習慣として落ち着いて伝えれば、前向きな姿勢として受け止められます。）",
-        "ne": "\"How are the hours on your new team? Avoiding burnout?\" भन्दा फर्काउने जवाफ (नेपालतिर साँझ अबेरसम्म अफिसको म्यासेज हेर्नेलाई मिहिनेती मान्ने चलन भए पनि अङ्ग्रेजीमा ५ बजे काम बन्द गर्ने कुरा शान्त र ढुक्क पारामा राख्दा अल्छी होइन, बरु जिम्मेवार र स्मार्ट सुनिन्छ।)",
-        "zh": "当对方说“How are the hours on your new team? Avoiding burnout?”时的回应（聊准点下班时，别用解释或心虚的语气。把下线休息和“keeps you sharp”（保持好状态）挂钩，听起来干练自律，完全不会让人觉得你在偷懒。）",
-        "ko": "\"How are the hours on your new team? Avoiding burnout?\"라고 말을 걸어왔을 때의 대답 (정시 퇴근을 말할 때 자칫 의욕이 없어 보일까 걱정하기 쉬운데, 업무 집중력을 지키기 위한 기준이라고 말하면 게으르게 들리지 않고 차분하게 선을 그을 수 있어요.)"
+        "ja": "「How are the hours on your new team? Avoiding burnout?」と言われたときの返事（無責任に聞こえることなく、仕事と私生活の健全な線引きを落ち着いた自信で伝えられます。）",
+        "ne": "\"How are the hours on your new team? Avoiding burnout?\" भन्दा फर्काउने जवाफ (अल्छी नदेखिएर काम र निजी जीवनको स्वस्थ सन्तुलन आत्मविश्वासका साथ बताउन सघाउँछ।)",
+        "zh": "当对方说“How are the hours on your new team? Avoiding burnout?”时的回应（从容自信地表达健康的下班边界，接地气又不显散漫。）",
+        "ko": "\"How are the hours on your new team? Avoiding burnout?\"라고 말을 걸어왔을 때의 대답 (불성실해 보이지 않으면서도 건강한 워라밸 기준을 차분하고 당당하게 보여 줘요.)"
       },
       "meaning": {
-        "en": "Talking about hustle culture, burnout & evening boundaries",
-        "ja": "ワークライフバランスを守るのは「静かな退職」じゃなくて、いいパフォーマンスを保つためなんだよね。",
-        "ne": "आफ्नो वर्क-लाइफ ब्यालेन्स जोगाउनु क्वाइट क्विटिङ होइन, बरु यसले दिमाग फ्रेस राख्छ।",
-        "zh": "守住工作和生活的平衡可不是消极摸鱼，而是为了保持清醒高效。",
-        "ko": "워라밸을 지키는 건 조용한 퇴사가 아니라, 오히려 일할 때 집중력을 유지하는 방법이야."
+        "en": "Pretty good, actually. My manager really respects work-life balance.",
+        "ja": "実はけっこういい感じ。上司がワークライフバランスをちゃんと尊重してくれるんだ。",
+        "ne": "साँच्चै राम्रै छ। मेरो म्यानेजरले वर्क-लाइफ ब्यालेन्सको राम्रै कदर गर्नुहुन्छ।",
+        "zh": "其实还挺好的。我老板挺注重工作与生活平衡的。",
+        "ko": "사실 꽤 괜찮아요. 매니저가 워라밸을 진짜 잘 지켜줘요."
       },
       "scene": "video-call",
       "seed": 150,

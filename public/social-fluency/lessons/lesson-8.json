@@ -377,14 +377,14 @@
               "prompts": [
                 {
                   "id": "l8-p-5",
-                  "en": "Thanks so much for saving me a seat!",
-                  "spokenText": "Thanks so much for saving me a seat!",
+                  "en": "Thanks so much for showing me how that works!",
+                  "spokenText": "Thanks so much for showing me how that works!",
                   "meaning": {
-                    "en": "Saying you were glad to help out",
-                    "ja": "席を取っておいてくれて、本当にありがとうございます！",
-                    "ne": "मेरो लागि सिट राखिदिनुभएकोमा धेरै धन्यवाद है!",
-                    "zh": "太谢谢你帮我占座了！",
-                    "ko": "자리 맡아 주셔서 정말 고마워요!"
+                    "en": "Thanks so much for showing me how that works!",
+                    "ja": "やり方教えてくれて、本当にありがとう！",
+                    "ne": "त्यो कसरी चल्छ भनेर देखाइदिनुभएकोमा धेरै धन्यवाद!",
+                    "zh": "太感谢你教我怎么弄这个了！",
+                    "ko": "그거 어떻게 하는지 알려주셔서 진짜 고마워요!"
                   }
                 },
                 {
@@ -518,20 +518,20 @@
             {
               "id": "l8-c1-t3",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Happy to help! Knew we had calls all afternoon.",
-              "spokenText": "Happy to help! Knew we had calls all afternoon.",
+              "en": "Of course! Knew we had calls all afternoon.",
+              "spokenText": "Of course! Knew we had calls all afternoon.",
               "highlights": [
-                "Happy to help!"
+                "Of course!"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Happy to help! Knew we had calls all afternoon.",
-                "ja": "お役に立ててうれしいです！午後はずっとミーティングってわかってましたから。",
-                "ne": "भइहाल्छ नि, सघाउन पाउँदा खुसी लाग्यो! दिउँसोभरि हाम्रो कल नै कल छ भन्ने थाहा थियो नि त।",
-                "zh": "能帮上忙就好！想到咱俩一下午都要开电话会。",
-                "ko": "도움이 돼서 기뻐요! 우리 오후 내내 통화 일정 있는 거 알고 있었거든요."
+                "en": "Of course! Knew we had calls all afternoon.",
+                "ja": "もちろん！午後はずっと通話続きだって知ってたからね。",
+                "ne": "अँ त नि! दिउँसोभरि कल नै कल छ भन्ने थाहा थियो नि।",
+                "zh": "那当然！我知道咱们整个下午都要连轴开会。",
+                "ko": "당연하죠! 오후 내내 회의 전화 있는 거 알고 있었거든요."
               }
             },
             {
@@ -649,21 +649,21 @@
                 },
                 {
                   "id": "l8-p-8",
-                  "en": "That color looks great on you!",
-                  "spokenText": "That color looks great on you!",
+                  "en": "That sweater looks great on you!",
+                  "spokenText": "That sweater looks great on you!",
                   "tag": {
                     "en": "Flattering",
-                    "ja": "似合うと伝える",
-                    "ne": "सुहाएको बताउन",
-                    "zh": "夸很衬人",
-                    "ko": "어울림 칭찬"
+                    "ja": "似合ってる",
+                    "ne": "सुहाएको",
+                    "zh": "很衬你",
+                    "ko": "잘 어울림"
                   },
                   "meaning": {
-                    "en": "Giving an ice-breaker style compliment & asking where they got it",
-                    "ja": "その色、すごく似合ってますね！",
-                    "ne": "यो रङ त तिमीलाई कस्तो सुहाएको छ!",
-                    "zh": "这个颜色特别衬你！",
-                    "ko": "그 색깔 진짜 잘 어울려요!"
+                    "en": "That sweater looks great on you!",
+                    "ja": "そのセーター、すごく似合ってますね！",
+                    "ne": "त्यो स्वेटर तिमीलाई कस्तो राम्रो सुहाएको!",
+                    "zh": "这件毛衣你穿着真好看！",
+                    "ko": "그 스웨터 진짜 잘 어울려요!"
                   }
                 }
               ],
@@ -1376,8 +1376,8 @@
     },
     {
       "id": "l8-p-5",
-      "en": "Thanks so much for saving me a seat!",
-      "spokenText": "Thanks so much for saving me a seat!",
+      "en": "Thanks so much for showing me how that works!",
+      "spokenText": "Thanks so much for showing me how that works!",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Happy to help!",
@@ -1386,24 +1386,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Specific Gratitude",
-        "ja": "具体的な感謝",
-        "ne": "खास धन्यवाद",
-        "zh": "具体道谢",
-        "ko": "구체적인 감사"
+        "ja": "具体的なお礼と返事",
+        "ne": "तोकिएर धन्यवाद",
+        "zh": "具体道谢与回应",
+        "ko": "구체적인 감사와 답"
       },
       "contextCue": {
         "en": "Saying you were glad to help out - Friendly, upbeat reply at work or with neighbors when someone thanks you for a favor.",
-        "ja": "喜んで手伝ったと伝えるとき（職場やご近所さんとのやりとりで「全然負担じゃないですよ」と明るく伝えたいときに重宝します。お礼を言った側も気兼ねせずに済む、感じのいい返し方です。）",
-        "ne": "सघाउन पाउँदा खुसी लागेको जनाउन (अफिसमा कसैको पालो सम्हालिदिएपछि वा छिमेकीलाई सघाएपछि धन्यवाद आउँदा यसरी हँसिलो जवाफ फर्काउनुस्, सम्बन्ध झन् न्यानो बन्छ।)",
-        "zh": "对方道谢时，爽快表示乐意帮忙（职场里或跟邻居打交道时，比起冷冰冰地说“不用谢”，爽快说一句很乐意帮忙，会让对方觉得你特别好相处。）",
-        "ko": "기꺼이 도왔다고 밝게 답하기 ('아니에요'라고 손사래 치는 대신 도움이 돼서 기쁘다고 답하면 분위기가 훨씬 밝아져요. 직장 동료나 이웃에게 호의를 베풀었을 때 쓰기 딱 좋은 표현이에요.)"
+        "ja": "「お役に立ててよかった！」と明るく返す（職場やご近所でお礼を言われたとき、とても好印象に残る爽やかな一言です。）",
+        "ne": "सहयोग गर्न पाउँदा खुसी लागेको बताउँदा (अफिस वा छरछिमेकमा कसैले धन्यवाद दिँदा फर्काइने एकदमै मिजासिलो जवाफ हो।)",
+        "zh": "别人道谢时热情表示很乐意帮忙（在职场或邻里间收到道谢时，比客套话更亲切阳光的回应。）",
+        "ko": "기꺼이 도왔다는 마음을 따뜻하게 전하기 (직장이나 일상에서 고맙다는 말을 들었을 때 산뜻하게 답하기 좋은 표현이에요.)"
       },
       "meaning": {
-        "en": "Saying you were glad to help out",
-        "ja": "席を取っておいてくれて、本当にありがとうございます！",
-        "ne": "मेरो लागि सिट राखिदिनुभएकोमा धेरै धन्यवाद है!",
-        "zh": "太谢谢你帮我占座了！",
-        "ko": "자리 맡아 주셔서 정말 고마워요!"
+        "en": "Thanks so much for showing me how that works!",
+        "ja": "やり方教えてくれて、本当にありがとう！",
+        "ne": "त्यो कसरी चल्छ भनेर देखाइदिनुभएकोमा धेरै धन्यवाद!",
+        "zh": "太感谢你教我怎么弄这个了！",
+        "ko": "그거 어떻게 하는지 알려주셔서 진짜 고마워요!"
       },
       "scene": "thank-you-cup",
       "seed": 18,
@@ -1543,8 +1543,8 @@
     },
     {
       "id": "l8-p-8",
-      "en": "That color looks great on you!",
-      "spokenText": "That color looks great on you!",
+      "en": "That sweater looks great on you!",
+      "spokenText": "That sweater looks great on you!",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Aw, thanks! I got it at a thrift shop.",
@@ -1553,24 +1553,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Everyday Compliments",
-        "ja": "日常の褒め言葉",
-        "ne": "दैनिक तारिफ",
-        "zh": "日常夸奖",
-        "ko": "일상 칭찬"
+        "ja": "褒め言葉と受け取り方",
+        "ne": "प्रशंसा र स्वीकार",
+        "zh": "日常夸赞与回应",
+        "ko": "칭찬하기와 받기"
       },
       "contextCue": {
         "en": "Giving an ice-breaker style compliment & asking where they got it - Asking \"Where'd you get it?\" turns a one-second compliment into a friendly chat - and people love sharing a good thrift or sale find.",
-        "ja": "ファッションを褒めて会話を広げる（褒めたあとに \"Where'd you get it?\" と続けるだけで、一言で終わらず自然な雑談に広がります。古着屋やセールの掘り出し物トークは、英語圏でも盛り上がりやすい鉄板ネタです。）",
-        "ne": "स्टाइलको तारिफ गरेर गफ सुरु गर्ने तरिका (तारिफसँगै \"Where'd you get it?\" सोधिदिनुस्, एकछिनको कुरा पनि रमाइलो गफमा बदलिन्छ। अझ थ्रिफ्ट पसल (छानिएका सेकेन्ड ह्यान्ड लुगा पाइने पसल) वा सेलमा राम्रो सामान भेटेको अनुभव त मान्छेहरू खुसीसाथ सुनाउँछन्।)",
-        "zh": "夸穿搭开场，并追问在哪儿买的（夸完顺便问一句“Where'd you get it?”，随口一句夸奖就能变成有来有回的闲聊；大家其实都很乐意分享自己打折入手或淘到的好东西。）",
-        "ko": "스타일 칭찬하고 어디서 샀는지 묻기 (칭찬 뒤에 “Where'd you get it?”을 붙이면 짧은 인사가 곧바로 즐거운 수다로 이어져요. 세일이나 빈티지 숍에서 잘 산 아이템을 자랑하는 건 누구나 좋아하는 주제거든요.)"
+        "ja": "服装を褒めて会話を広げ、買った場所を楽しく添える（「どこで買ったの？」を添えるだけで会話が自然に弾み、古着屋やセールの話題で一気に親近感がわきます。）",
+        "ne": "पहिरनको प्रशंसा गरेर गफ सुरु गर्दा र किनेको ठाउँ बताउँदा (\"कहाँ किन्नुभएको?\" थप्दा छोटो तारिफ सहज गफमा बदलिन्छ र थ्रिफ्ट वा सेलको रमाइलो विवरणले आत्मीयता बढाउँछ।)",
+        "zh": "夸赞穿搭破冰并追问出处、分享淘货经历（夸完顺口问一句出处，最能让一句赞美自然延伸成轻松闲聊，大家也很乐意分享淘到的好物。）",
+        "ko": "스타일을 칭찬하며 대화 열고 산 곳 가볍게 나누기 (어디서 샀는지 가볍게 묻고 빈티지 샵이나 세일 득템 이야기를 보태면 금방 가까워져요.)"
       },
       "meaning": {
-        "en": "Giving an ice-breaker style compliment & asking where they got it",
-        "ja": "その色、すごく似合ってますね！",
-        "ne": "यो रङ त तिमीलाई कस्तो सुहाएको छ!",
-        "zh": "这个颜色特别衬你！",
-        "ko": "그 색깔 진짜 잘 어울려요!"
+        "en": "That sweater looks great on you!",
+        "ja": "そのセーター、すごく似合ってますね！",
+        "ne": "त्यो स्वेटर तिमीलाई कस्तो राम्रो सुहाएको!",
+        "zh": "这件毛衣你穿着真好看！",
+        "ko": "그 스웨터 진짜 잘 어울려요!"
       },
       "scene": "thank-you-cup",
       "seed": 23,

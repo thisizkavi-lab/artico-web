@@ -1,0 +1,112 @@
+/* Quiet vocabulary cards. Theme is chrome; color in a flag, object or scene
+   still teaches something. Shared tokens also support purpose-built Study. */
+.vl-detail-page {
+  --vocab-card-surface:var(--ui-sheet,var(--surface));
+  --vocab-card-frame:color-mix(in srgb,var(--ui-copy,var(--ink)) 5%,var(--vocab-card-surface));
+  --vocab-card-ink:var(--ui-copy,var(--ink));
+  --vocab-card-muted:var(--ui-muted,var(--muted));
+  --vocab-card-rule:var(--ui-rule,var(--path-hairline));
+  --vocab-card-link:var(--ui-link,var(--path-link));
+  --vocab-card-active:var(--ui-selected,var(--surface-strong));
+  --vocab-card-radius:13px;
+  --vocab-frame-radius:8px;
+  --vocab-frame-ratio:16/10;
+  --vocab-card-gap:10px;
+}
+
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid {
+  gap:var(--vocab-card-gap); align-items:stretch;
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid :is(.vlt-card.vlt-image-card,.vlt-card.vlt-text-card) {
+  display:flex; flex-direction:column; align-items:stretch; min-width:0; min-height:110px; height:100%;
+  gap:10px; padding:9px; border:1px solid var(--vocab-card-rule);
+  border-radius:var(--vocab-card-radius); background:var(--vocab-card-surface); color:var(--vocab-card-ink);
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-image-card .vlt-visual {
+  display:grid; place-items:center; width:100%; height:auto; min-width:0; flex:none;
+  aspect-ratio:var(--vocab-frame-ratio); border:0; border-radius:var(--vocab-frame-radius);
+  overflow:hidden; background:var(--vocab-card-frame); color:var(--vocab-card-link);
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-visual .vlt-png {
+  width:100%; height:100%; object-fit:contain; object-position:center;
+  background:transparent;
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-visual .vlt-library-png { padding:6%; }
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-visual .vlt-color {
+  width:48%; height:auto; max-width:96px; aspect-ratio:1.36;
+  border:1px solid color-mix(in srgb,var(--vocab-card-ink) 20%,transparent);
+  border-radius:8px; box-shadow:none;
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-card-copy {
+  align-self:stretch; justify-content:flex-start; gap:3px;
+  padding:1px 35px 4px 3px; min-height:52px;
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-text-card .vlt-card-copy { padding-top:8px; }
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-term {
+  color:var(--vocab-card-ink); font-size:14px; line-height:1.34; font-weight:710;
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid :is(.vlt-meaning,.vlt-source-note) {
+  color:var(--vocab-card-muted); font-size:12px; line-height:1.4;
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-source-note {
+  display:block; overflow:visible; font-size:11px; overflow-wrap:anywhere;
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-card button.artico-speak,
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-recall-container > button.artico-speak {
+  padding:10px; width:44px; height:44px; color:var(--vocab-card-muted);
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-card button.artico-speak:is(:hover,:focus-visible,.is-playing),
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-recall-container > button.artico-speak:is(:hover,:focus-visible,.is-playing) {
+  color:var(--vocab-card-link);
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-recall-card:is(:hover,.is-revealed) {
+  background:var(--vocab-card-active); border-color:var(--vocab-card-link);
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-hero {
+  background:var(--vocab-card-surface); border-color:var(--vocab-card-rule);
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-hero-preview {
+  transform:none; border:1px solid var(--vocab-card-rule); box-shadow:none; border-radius:8px;
+  background:var(--vocab-card-frame);
+}
+.aw-app.is-english-pilot .vl-detail-page .vlt-hero-preview-1 { display:none; }
+.aw-app.is-english-pilot .vl-detail-page .vlt-group-index { background:var(--vocab-card-frame); color:var(--vocab-card-muted); }
+@media(max-width:620px) {
+  .vl-detail-page { --vocab-card-gap:8px; }
+  .aw-app.is-english-pilot .vl-detail-page .vlt-grid :is(.vlt-card.vlt-image-card,.vlt-card.vlt-text-card) {
+    padding:7px; gap:7px;
+  }
+  .aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-card-copy { padding-inline-end:34px; }
+  .aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-term { font-size:13px; }
+  .aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-meaning { font-size:11px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .vl-detail-page .vlt-card { transition:none; }
+}
+@media(max-width:380px) {
+  .aw-app.is-english-pilot .vl-detail-page .vlt-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .aw-app.is-english-pilot .vl-detail-page .vlt-grid .vlt-card-copy {
+    padding:1px 2px 31px;
+  }
+}
+/* Number labels keep their geometry and instructional color; chrome stays
+   on the same neutral system as other vocabulary study topics. */
+.aw-app.is-english-pilot .vl-detail-page .vl02-hero {
+  background:var(--vocab-card-surface); border-color:var(--vocab-card-rule);
+}
+.aw-app.is-english-pilot .vl-detail-page .vl02-hero-visual {
+  display:grid; align-content:center; gap:4px; isolation:isolate;
+}
+.aw-app.is-english-pilot .vl-detail-page :is(.vl02-visual-dot,.vl02-visual-orbit) { display:none; }
+.aw-app.is-english-pilot .vl-detail-page .vl02-visual-example {
+  position:static; transform:none; display:flex; align-items:baseline; gap:7px; box-shadow:none;
+  min-width:0; background:var(--vocab-card-frame); border-color:var(--vocab-card-rule); color:var(--vocab-card-ink);
+}
+.aw-app.is-english-pilot .vl-detail-page :is(.vl02-visual-cue,.vl02-visual-word) {
+  color:var(--vocab-card-ink); font-size:14px; line-height:1.3;
+}
+@media(max-width:460px) {
+  .aw-app.is-english-pilot .vl-detail-page .vl02-hero-visual { display:none; }
+}

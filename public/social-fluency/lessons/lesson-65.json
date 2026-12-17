@@ -387,8 +387,8 @@
                     "zh": "贴在前挡风玻璃上的电子缴费装置，可自动扣缴高速通行费，但通常按天收租赁费",
                     "ko": "고속도로 통행료를 자동 결제해 주는 단말기로, 보통 일일 대여료가 따로 붙는 유료 옵션"
                   },
-                  "example": "I'll pass on the toll pass since we're staying local.",
-                  "exampleSpokenText": "I'll pass on the toll pass since we're staying local.",
+                  "example": "I'll skip the toll pass since we're staying local.",
+                  "exampleSpokenText": "I'll skip the toll pass since we're staying local.",
                   "exampleUnderline": "toll pass"
                 },
                 {
@@ -1039,14 +1039,14 @@
               "prompts": [
                 {
                   "id": "l65-p-6",
-                  "en": "Hi! Picking up a reservation at the counter under Mei Lin.",
-                  "spokenText": "Hi! Picking up a reservation at the counter under Mei Lin.",
+                  "en": "Hi! Picking up a reservation under Mei Lin.",
+                  "spokenText": "Hi! Picking up a reservation under Mei Lin.",
                   "meaning": {
-                    "en": "Checking in at the rental counter with ID & card",
-                    "ja": "こんにちは。メイ・リンの名前で予約している車を受け取りに来ました。",
-                    "ne": "नमस्ते! मेई लिनको नाममा बुक भएको गाडी लिन आएकी हुँ।",
-                    "zh": "您好！我来办柜台取车，预订人名字是 Mei Lin。",
-                    "ko": "안녕하세요! 메이 린 이름으로 예약한 차 픽업하러 왔어요."
+                    "en": "Hi! Picking up a reservation under Mei Lin.",
+                    "ja": "こんにちは！メイ・リンの名前で予約している車を受け取りに来ました。",
+                    "ne": "नमस्ते! मेइ लिनको नाममा भएको बुकिङको गाडी लिन आएको।",
+                    "zh": "你好！我来取车，预订的名字是Mei Lin。",
+                    "ko": "안녕하세요! 메이 린 이름으로 예약한 차량 픽업하러 왔어요."
                   }
                 },
                 {
@@ -1175,21 +1175,21 @@
                 },
                 {
                   "id": "l65-r-16",
-                  "en": "I'll pass on the toll pass today.",
-                  "spokenText": "I'll pass on the toll pass today.",
+                  "en": "I'll skip the toll pass today, thanks.",
+                  "spokenText": "I'll skip the toll pass today, thanks.",
                   "tag": {
                     "en": "Skip tolls",
-                    "ja": "通行パスを断る",
+                    "ja": "パス見送り",
                     "ne": "टोल पास नलिने",
-                    "zh": "不要过路卡",
-                    "ko": "톨 패스 생략"
+                    "zh": "拒办通行卡",
+                    "ko": "톨패스 거절"
                   },
                   "meaning": {
-                    "en": "Declining upgrades, CDW coverage & toll passes",
-                    "ja": "有料道路パスは今回はやめておきます。",
-                    "ne": "आजलाई टोल पास पर्दैन।",
-                    "zh": "过路费通行卡我这次就不要了。",
-                    "ko": "유료도로 패스는 이번엔 안 쓸게요."
+                    "en": "I'll skip the toll pass today, thanks.",
+                    "ja": "今日はETCパスは付けなくて大丈夫です、ありがとうございます。",
+                    "ne": "आज म टोल पास लिन्नँ होला, धन्यवाद।",
+                    "zh": "我今天不用加高速通行卡了，谢谢。",
+                    "ko": "오늘은 톨게이트 패스는 빼고 할게요, 감사합니다."
                   }
                 }
               ],
@@ -1280,21 +1280,21 @@
                 },
                 {
                   "id": "l65-r-19",
-                  "en": "Do I return it to this exact garage?",
-                  "spokenText": "Do I return it to this exact garage?",
+                  "en": "No thanks, I'll fill it up myself. Do I return it to this same garage?",
+                  "spokenText": "No thanks, I'll fill it up myself. Do I return it to this same garage?",
                   "tag": {
                     "en": "Return spot",
-                    "ja": "返却場所の確認",
+                    "ja": "返却場所",
                     "ne": "फर्काउने ठाउँ",
-                    "zh": "确认还车点",
+                    "zh": "还车地点",
                     "ko": "반납 위치"
                   },
                   "meaning": {
-                    "en": "Skipping prepaid gas & confirming return rules",
-                    "ja": "返却するときも、この駐車場に戻せばいいですか？",
-                    "ne": "गाडी यही ग्यारेजमा ल्याएर बुझाउनुपर्ने हो?",
-                    "zh": "还车的时候也是开回这个车库吗？",
-                    "ko": "반납할 때도 지금 이 주차장으로 그대로 오면 되나요?"
+                    "en": "No thanks, I'll fill it up myself. Do I return it to this same garage?",
+                    "ja": "いえ、ガソリンは自分で満タンにして返します。返却はこの同じ駐車場でいいですか？",
+                    "ne": "पर्दैन धन्यवाद, तेल म आफैँ भरेर ल्याउँछु। गाडी फिर्ता गर्दा यही ग्यारेजमा ल्याउने हो?",
+                    "zh": "不用了谢谢，我自己加满油还。还车也是还到这个车库吗？",
+                    "ko": "아니요, 기름은 제가 직접 채워서 반납할게요. 반납할 때도 여기 같은 주차장으로 오면 되나요?"
                   }
                 }
               ],
@@ -1942,15 +1942,15 @@
     },
     {
       "id": "l65-vp-8",
-      "en": "I'll pass on the toll pass since we're staying local.",
-      "spokenText": "I'll pass on the toll pass since we're staying local.",
+      "en": "I'll skip the toll pass since we're staying local.",
+      "spokenText": "I'll skip the toll pass since we're staying local.",
       "practiceKind": "vocab",
       "vocabWord": "toll pass",
       "vocabWordSpoken": "toll pass",
       "vocabShortGloss": {
         "ja": "有料道路パス",
-        "ne": "हाइवे टोल डिभाइस",
-        "zh": "高速过路费通行卡",
+        "ne": "टोल पास",
+        "zh": "高速通行卡",
         "ko": "유료도로 패스"
       },
       "vocabMeaningEn": "windshield transponder that bills highway tolls automatically, often with a daily rental fee",
@@ -1959,10 +1959,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Customs & Rental Words",
-        "ja": "入国・レンタカー用語",
-        "ne": "कस्टम्स र रेन्टल शब्द",
-        "zh": "海关与租车词汇",
-        "ko": "입국·렌터카 단어"
+        "ja": "入国・レンタカー単語",
+        "ne": "भन्सार र कार शब्द",
+        "zh": "通关与租车词汇",
+        "ko": "통관·렌터카 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: toll pass",
@@ -1973,10 +1973,10 @@
       },
       "meaning": {
         "en": "windshield transponder that bills highway tolls automatically, often with a daily rental fee",
-        "ja": "高速道路の通行料を自動精算できる車載器（日額の利用料がかかることが多い）",
-        "ne": "हाइवेको सडक कर (टोल) आफैँ काटिने गरी गाडीको अगाडिको सिसामा राखिने सानो डिभाइस, जसमा धेरैजसो दैनिक छुट्टै शुल्क पनि जोडिन्छ।",
-        "zh": "贴在前挡风玻璃上的电子缴费装置，可自动扣缴高速通行费，但通常按天收租赁费",
-        "ko": "고속도로 통행료를 자동 결제해 주는 단말기로, 보통 일일 대여료가 따로 붙는 유료 옵션"
+        "ja": "高速道路の料金所を自動決済する車載器（レンタカー会社の日額手数料がかかることが多い）",
+        "ne": "राजमार्गको टोल स्वतः तिर्ने गाडीको पास (दैनिक शुल्क लाग्न सक्छ)",
+        "zh": "贴在挡风玻璃上自动扣取高速路费的电子标签（租车公司常按天收服务费）",
+        "ko": "고속도로 통행료를 자동 결제하는 단말기 (일일 이용료가 별도로 붙는 경우가 많음)"
       },
       "scene": "airport-hotel",
       "seed": 76,
@@ -2542,8 +2542,8 @@
     },
     {
       "id": "l65-p-6",
-      "en": "Hi! Picking up a reservation at the counter under Mei Lin.",
-      "spokenText": "Hi! Picking up a reservation at the counter under Mei Lin.",
+      "en": "Hi! Picking up a reservation under Mei Lin.",
+      "spokenText": "Hi! Picking up a reservation under Mei Lin.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Got you! You reserved a compact - want a free upgrade to an SUV or stick with the compact?",
@@ -2552,24 +2552,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Rental Car Pickup",
-        "ja": "レンタカー受取",
-        "ne": "रेन्टल कार पिकअप",
-        "zh": "机场柜台取车",
-        "ko": "렌터카 픽업"
+        "ja": "レンタカーの受付",
+        "ne": "रेन्टल कार काउन्टर",
+        "zh": "租车柜台取车",
+        "ko": "렌터카 차량 인수"
       },
       "contextCue": {
         "en": "Checking in at the rental counter with ID & card - Rental desks require a physical driver's license and matching credit card for the security hold.",
-        "ja": "免許証とカードで予約受付をする（アメリカの窓口では、運転免許証と予約者本人名義のクレジットカードの実物が必須です。受付時の200ドル前後の決済通知は追加料金ではなく、返却後に戻る仮押さえ（デポジット）なので慌てなくて大丈夫です。）",
-        "ne": "लाइसेन्स र कार्ड देखाएर रेन्टल काउन्टरमा चेक-इन गर्ने (अमेरिकी रेन्टल काउन्टरमा फोनको फोटोले काम चल्दैन, सक्कली ड्राइभिङ लाइसेन्स र त्यही नामको क्रेडिट कार्ड साथमै बोक्नुस्। त्यो २०० डलर खर्च काटिने होइन, गाडी फर्काएपछि आफैँ फुकुवा हुन्छ।)",
-        "zh": "出示驾照与信用卡办理取车（租车柜台必须核验实体驾照和同一人名下的实体信用卡来做预授权押金，只存手机照片或只带借记卡往往取不了车。）",
-        "ko": "신분증과 카드로 렌터카 체크인하기 (미국 렌터카 카운터에서는 실물 운전면허증과 예약자 본인 명의의 실물 신용카드가 꼭 필요해요. 결제 알림이 뜨는 보증금은 실제 청구가 아니라 반납 후 풀리는 가승인이니 놀라지 마세요.)"
+        "ja": "レンタカーのカウンターで免許証とカードを出して受付する（レンタカー窓口では実物の運転免許証と本人名義のクレジットカードが必要です。）",
+        "ne": "रेन्टल कार काउन्टरमा लाइसेन्स र कार्ड दिएर चेक-इन गर्दा (रेन्टल डेस्कमा सक्कली ड्राइभिङ लाइसेन्स र बुकिङ गर्दाकै क्रेडिट कार्ड चाहिन्छ।)",
+        "zh": "在租车柜台出示驾照和信用卡办理取车（取车柜台需要核验实体驾照和预订时使用的本人信用卡来刷预授权。）",
+        "ko": "렌터카 카운터에서 면허증과 카드로 접수하기 (렌터카 데스크에서는 실물 운전면허증과 예약자 본인의 신용카드가 필요해요.)"
       },
       "meaning": {
-        "en": "Checking in at the rental counter with ID & card",
-        "ja": "こんにちは。メイ・リンの名前で予約している車を受け取りに来ました。",
-        "ne": "नमस्ते! मेई लिनको नाममा बुक भएको गाडी लिन आएकी हुँ।",
-        "zh": "您好！我来办柜台取车，预订人名字是 Mei Lin。",
-        "ko": "안녕하세요! 메이 린 이름으로 예약한 차 픽업하러 왔어요."
+        "en": "Hi! Picking up a reservation under Mei Lin.",
+        "ja": "こんにちは！メイ・リンの名前で予約している車を受け取りに来ました。",
+        "ne": "नमस्ते! मेइ लिनको नाममा भएको बुकिङको गाडी लिन आएको।",
+        "zh": "你好！我来取车，预订的名字是Mei Lin。",
+        "ko": "안녕하세요! 메이 린 이름으로 예약한 차량 픽업하러 왔어요."
       },
       "scene": "airport-hotel",
       "seed": 94,
@@ -2802,30 +2802,30 @@
     },
     {
       "id": "l65-r-16",
-      "en": "I'll pass on the toll pass today.",
-      "spokenText": "I'll pass on the toll pass today.",
+      "en": "I'll skip the toll pass today, thanks.",
+      "spokenText": "I'll skip the toll pass today, thanks.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Rental Car Pickup",
-        "ja": "レンタカー受取",
-        "ne": "रेन्टल कार पिकअप",
-        "zh": "机场柜台取车",
-        "ko": "렌터카 픽업"
+        "ja": "レンタカーの受付",
+        "ne": "रेन्टल कार काउन्टर",
+        "zh": "租车柜台取车",
+        "ko": "렌터카 차량 인수"
       },
       "contextCue": {
         "en": "When someone says \"Want to upgrade to a bigger SUV or add our collision damage waiver and toll pass?\" (A calm, zero-hesitation pass avoids $30-$50 a day in counter add-ons you don't need.)",
-        "ja": "「Want to upgrade to a bigger SUV or add our collision damage waiver and toll pass?」と言われたときの返事（遠慮して曖昧に濁すと勧誘が長引き、不要なオプションで1日30〜50ドルも上乗せされがちです。アメリカの窓口では笑顔で迷わず \"I'll pass\" と断っても失礼にならないので、きっぱり伝えましょう。）",
-        "ne": "\"Want to upgrade to a bigger SUV or add our collision damage waiver and toll pass?\" भन्दा फर्काउने जवाफ (काउन्टरमा सिधै नाइँ भन्दा नराम्रो मान्लान् कि भनेर संकोच नमान्नुस्, एजेन्टहरू यस्तो जवाफमा बानी परेका हुन्छन्। ढुक्कले एकैचोटि नाइँ भन्दा दिनको ३० देखि ५० डलरसम्मको नचाहिने खर्च जोगिन्छ।)",
-        "zh": "当对方说“Want to upgrade to a bigger SUV or add our collision damage waiver and toll pass?”时的回应（柜员笑眯眯推销时别不好意思拒绝，在美国租车柜台干脆说不用完全不算没礼貌，语气稳一点，每天能直接省下 30 到 50 美元的冤枉钱。）",
-        "ko": "\"Want to upgrade to a bigger SUV or add our collision damage waiver and toll pass?\"라고 말을 걸어왔을 때의 대답 (미국 카운터 직원은 추가 옵션을 아주 빠르게 권하기 때문에, 미안해하며 망설이면 하루 30~50달러가 순식간에 붙어요. \"I'll pass on...\"처럼 가볍게 웃으며 바로 거절해도 전혀 무례하지 않아요.)"
+        "ja": "「Want to upgrade to a bigger SUV or add our collision damage waiver and toll pass?」と言われたときの返事（窓口で勧められる1日30〜50ドルの不要なオプションを、迷わず感じよく断れます。）",
+        "ne": "\"Want to upgrade to a bigger SUV or add our collision damage waiver and toll pass?\" भन्दा फर्काउने जवाफ (दिनको ३०-५० डलर पर्ने अतिरिक्त अफरलाई बिनाहिचकिचाहट नम्रतापूर्वक छोड्न सकिन्छ।)",
+        "zh": "当对方说“Want to upgrade to a bigger SUV or add our collision damage waiver and toll pass?”时的回应（温和果断地婉拒每天几十美元的柜台加购项，不留推销空间。）",
+        "ko": "\"Want to upgrade to a bigger SUV or add our collision damage waiver and toll pass?\"라고 말을 걸어왔을 때의 대답 (창구에서 권하는 하루 30~50달러대 추가 옵션을 망설임 없이 정중하게 거절할 수 있어요.)"
       },
       "meaning": {
-        "en": "Declining upgrades, CDW coverage & toll passes",
-        "ja": "有料道路パスは今回はやめておきます。",
-        "ne": "आजलाई टोल पास पर्दैन।",
-        "zh": "过路费通行卡我这次就不要了。",
-        "ko": "유료도로 패스는 이번엔 안 쓸게요."
+        "en": "I'll skip the toll pass today, thanks.",
+        "ja": "今日はETCパスは付けなくて大丈夫です、ありがとうございます。",
+        "ne": "आज म टोल पास लिन्नँ होला, धन्यवाद।",
+        "zh": "我今天不用加高速通行卡了，谢谢。",
+        "ko": "오늘은 톨게이트 패스는 빼고 할게요, 감사합니다."
       },
       "scene": "airport-hotel",
       "seed": 102,
@@ -2930,30 +2930,30 @@
     },
     {
       "id": "l65-r-19",
-      "en": "Do I return it to this exact garage?",
-      "spokenText": "Do I return it to this exact garage?",
+      "en": "No thanks, I'll fill it up myself. Do I return it to this same garage?",
+      "spokenText": "No thanks, I'll fill it up myself. Do I return it to this same garage?",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Rental Car Pickup",
-        "ja": "レンタカー受取",
-        "ne": "रेन्टल कार पिकअप",
-        "zh": "机场柜台取车",
-        "ko": "렌터카 픽업"
+        "ja": "レンタカーの受付",
+        "ne": "रेन्टल कार काउन्टर",
+        "zh": "租车柜台取车",
+        "ko": "렌터카 차량 인수"
       },
       "contextCue": {
         "en": "When someone says \"Want to prepay a tank of gas so you don't have to stop on your way back?\" (Locking down fuel rules and the exact return lane before signing the tablet prevents surprise charges.)",
-        "ja": "「Want to prepay a tank of gas so you don't have to stop on your way back?」と言われたときの返事（日本の感覚だと満タン返しが当たり前でも、アメリカの窓口では前払い給油が初期設定になっている場合があります。タブレットにサインする前に給油条件と返却レーンを確認しておくと、後から思わぬ請求を防げます。）",
-        "ne": "\"Want to prepay a tank of gas so you don't have to stop on your way back?\" भन्दा फर्काउने जवाफ (अमेरिकी अङ्ग्रेजीमा \"gas\" भन्नाले खाना पकाउने ग्यास होइन, गाडीको पेट्रोल बुझिन्छ। काउन्टरको ट्याब्लेटमा सही गर्नुअघि नै पेट्रोलको नियम र गाडी फर्काउने सही लेन सोधेर पक्का गर्नुस्, पछि नसोचेको बिल आउँदैन।)",
-        "zh": "当对方说“Want to prepay a tank of gas so you don't have to stop on your way back?”时的回应（在电子屏上签字前，先问清燃油政策和还车入口在哪条车道，避免还车后账单突然多出高额加油费或额外费用。）",
-        "ko": "\"Want to prepay a tank of gas so you don't have to stop on your way back?\"라고 말을 걸어왔을 때의 대답 (태블릿에 서명하기 전에 주유 방식과 정확한 반납 구역을 미리 확인해 두면 반납 후 예상치 못한 추가 요금을 막을 수 있어요. 선불 주유는 기름이 남아도 환불되지 않아 직접 채워 반납하는 편이 보통 훨씬 저렴해요.)"
+        "ja": "「Want to prepay a tank of gas so you don't have to stop on your way back?」と言われたときの返事（タブレットにサインする前に給油条件と返却場所を確かめておくと、後の追加請求を防げます。）",
+        "ne": "\"Want to prepay a tank of gas so you don't have to stop on your way back?\" भन्दा फर्काउने जवाफ (ट्याब्लेटमा सही गर्नुअघि इन्धन र फर्काउने ठाउँ पक्का गर्दा पछि अनावश्यक शुल्क लाग्दैन।)",
+        "zh": "当对方说“Want to prepay a tank of gas so you don't have to stop on your way back?”时的回应（在平板签字前把油量要求和还车地点问清，省去后续扣费争议。）",
+        "ko": "\"Want to prepay a tank of gas so you don't have to stop on your way back?\"라고 말을 걸어왔을 때의 대답 (태블릿에 서명하기 전에 연료 규정과 반납 장소를 짚어 두면 추가 요금 걱정이 없어요.)"
       },
       "meaning": {
-        "en": "Skipping prepaid gas & confirming return rules",
-        "ja": "返却するときも、この駐車場に戻せばいいですか？",
-        "ne": "गाडी यही ग्यारेजमा ल्याएर बुझाउनुपर्ने हो?",
-        "zh": "还车的时候也是开回这个车库吗？",
-        "ko": "반납할 때도 지금 이 주차장으로 그대로 오면 되나요?"
+        "en": "No thanks, I'll fill it up myself. Do I return it to this same garage?",
+        "ja": "いえ、ガソリンは自分で満タンにして返します。返却はこの同じ駐車場でいいですか？",
+        "ne": "पर्दैन धन्यवाद, तेल म आफैँ भरेर ल्याउँछु। गाडी फिर्ता गर्दा यही ग्यारेजमा ल्याउने हो?",
+        "zh": "不用了谢谢，我自己加满油还。还车也是还到这个车库吗？",
+        "ko": "아니요, 기름은 제가 직접 채워서 반납할게요. 반납할 때도 여기 같은 주차장으로 오면 되나요?"
       },
       "scene": "airport-hotel",
       "seed": 106,

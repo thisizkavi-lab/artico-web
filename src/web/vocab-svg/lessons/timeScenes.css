@@ -1,0 +1,64 @@
+/* All animated geometry stays inside the component's 304:192 artboard.
+   The visible interval only moves in one direction; the reset is hidden. */
+.vv-time-horizon--rise .vv-time-sun{animation:vv-time-rise 6s ease-in-out infinite}
+.vv-time-horizon--set .vv-time-sun{animation:vv-time-set 6s ease-in-out infinite}
+.vv-time-sky{opacity:.42;animation:vv-time-sky 6s ease-in-out infinite}
+.vv-time-horizon--rise .vv-time-reflection{animation:vv-time-glint-in 6s ease-in-out infinite}
+.vv-time-horizon--set .vv-time-reflection{animation:vv-time-glint 6s ease-in-out infinite}
+@keyframes vv-time-rise{
+  0%,10%,100%{transform:translateY(32px);opacity:0}
+  16%{transform:translateY(30px);opacity:1}
+  64%,79%{transform:translateY(-32px);opacity:1}
+  87%{transform:translateY(-32px);opacity:0}
+  97%{transform:translateY(32px);opacity:0}
+}
+@keyframes vv-time-set{
+  0%,100%{transform:translateY(-32px);opacity:0}
+  11%,19%{transform:translateY(-32px);opacity:1}
+  70%,84%{transform:translateY(33px);opacity:1}
+  92%{transform:translateY(33px);opacity:0}
+  97%{transform:translateY(-32px);opacity:0}
+}
+@keyframes vv-time-sky{
+  0%,11%,100%{opacity:0}
+  68%,83%{opacity:1}
+}
+@keyframes vv-time-glint-in{
+  0%,24%,100%{opacity:.07}
+  55%,79%{opacity:.74}
+  90%{opacity:.07}
+}
+@keyframes vv-time-glint{
+  0%,16%,100%{opacity:.72}
+  68%,88%{opacity:.08}
+}
+.vv-time-arrival-arm{transform-origin:35px 75px}
+.vv-time-arrival-arm--0{animation:vv-time-arrive-early 6s ease-in-out infinite}
+.vv-time-arrival-arm--1{animation:vv-time-arrive-on 6s ease-in-out infinite}
+.vv-time-arrival-arm--2{animation:vv-time-arrive-late 6s ease-in-out infinite}
+.vv-time-bell{animation:vv-time-arrival-bell 6s ease-in-out infinite}
+@keyframes vv-time-arrive-early{
+  0%,6%,96%,100%{transform:rotate(28deg)}
+  14%,22%{transform:rotate(0)}
+  32%,89%{transform:rotate(26deg)}
+}
+@keyframes vv-time-arrive-on{
+  0%,29%,96%,100%{transform:rotate(28deg)}
+  38%,47%{transform:rotate(0)}
+  57%,89%{transform:rotate(26deg)}
+}
+@keyframes vv-time-arrive-late{
+  0%,52%,96%,100%{transform:rotate(28deg)}
+  62%,72%{transform:rotate(0)}
+  82%,89%{transform:rotate(26deg)}
+}
+@keyframes vv-time-arrival-bell{
+  0%,28%,58%,100%{opacity:.23}
+  38%,46%{opacity:1}
+}
+/* No movement in the picker or when either app or system asks for still artwork. */
+.vpr .prac-art-wrap [data-time-scene] *,
+.aw-app[data-motion="reduced"] [data-time-scene] *{animation:none!important}
+@media(prefers-reduced-motion:reduce){
+  [data-time-scene] *{animation:none!important}
+}

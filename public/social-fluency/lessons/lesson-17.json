@@ -286,8 +286,8 @@
               "replies": [
                 {
                   "id": "l17-r-4",
-                  "en": "Thursday morning works - let me put it on my calendar.",
-                  "spokenText": "Thursday morning works, let me put it on my calendar.",
+                  "en": "Thursday morning is open for me. Does that work?",
+                  "spokenText": "Thursday morning is open for me. Does that work?",
                   "tag": {
                     "en": "Weekday",
                     "ja": "平日",
@@ -296,11 +296,11 @@
                     "ko": "평일"
                   },
                   "meaning": {
-                    "en": "Turning \"sometime\" into real days on the calendar",
-                    "ja": "木曜の午前中なら大丈夫です。カレンダーに入れておきますね。",
-                    "ne": "बिहीबार बिहान मिल्छ, म अहिले नै क्यालेन्डरमा टिपिहाल्छु है।",
-                    "zh": "周四上午行，我这就记到日程里。",
-                    "ko": "목요일 오전 괜찮아요. 바로 캘린더에 적어 둘게요."
+                    "en": "Thursday morning is open for me. Does that work?",
+                    "ja": "木曜の午前中なら空いてるけど、どうかな？",
+                    "ne": "मलाई बिहीबार बिहान समय मिल्छ। तिमीलाई ठिक हुन्छ?",
+                    "zh": "我周四上午有空，你看行吗？",
+                    "ko": "저는 목요일 오전이 괜찮은데, 시간 되세요?"
                   }
                 },
                 {
@@ -377,21 +377,21 @@
                 },
                 {
                   "id": "l17-p-6",
-                  "en": "Let's swap cell phone numbers before we go!",
-                  "spokenText": "Let's swap cell phone numbers before we go!",
+                  "en": "Let's swap numbers before we go!",
+                  "spokenText": "Let's swap numbers before we go!",
                   "tag": {
                     "en": "Friendly",
-                    "ja": "フレンドリー",
-                    "ne": "मिलनसार",
-                    "zh": "热情提议",
-                    "ko": "친근하게"
+                    "ja": "気さくに",
+                    "ne": "मित्रवत्",
+                    "zh": "友好互换",
+                    "ko": "다정하게"
                   },
                   "meaning": {
-                    "en": "Swapping phone numbers & texting your name right away",
-                    "ja": "帰る前に携帯の番号を交換しましょう！",
-                    "ne": "जानुअघि फोन नम्बर साटौँ न!",
-                    "zh": "走之前咱们互换个手机号吧！",
-                    "ko": "헤어지기 전에 핸드폰 번호 교환해요!"
+                    "en": "Let's swap numbers before we go!",
+                    "ja": "帰る前に電話番号交換しようよ！",
+                    "ne": "जानुअघि फोन नम्बर साटौँ है!",
+                    "zh": "走之前咱们交换一下手机号吧！",
+                    "ko": "가기 전에 번호 교환해요!"
                   }
                 }
               ],
@@ -513,41 +513,51 @@
             {
               "id": "l17-c1-t3",
               "who": "Minho",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Thursday morning works! Let me get your number before I head out.",
-              "spokenText": "Thursday morning works! Let me get your number before I head out.",
+              "en": "I'm free Thursday morning, if that works. Let me get your number before I head out.",
+              "spokenText": "I'm free Thursday morning, if that works. Let me get your number before I head out.",
               "highlights": [
                 "Let me get your number before I head out"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Thursday morning works! Let me get your number before I head out.",
-                "ja": "木曜の午前中なら空いてます！帰る前に電話番号を教えてもらえますか？",
-                "ne": "बिहीबार बिहान मिल्छ! निस्किनुअघि हजुरको नम्बर लिऊँ है।",
-                "zh": "周四上午行！走之前我存一下你手机号吧。",
-                "ko": "목요일 오전이 괜찮아요! 가기 전에 번호 좀 받아도 될까요?"
+                "en": "I'm free Thursday morning, if that works. Let me get your number before I head out.",
+                "ja": "木曜の午前中なら空いてるよ、都合よければ。出る前に番号教えてもらえる？",
+                "ne": "तिमीलाई मिल्छ भने बिहीबार बिहान म फ्री छु है। निस्कनुअघि तिम्रो नम्बर लिइहालूँ।",
+                "zh": "要是方便的话，我周四上午有空。走之前留个你号码吧。",
+                "ko": "괜찮으시면 저 목요일 오전 비어요. 나가기 전에 번호 좀 알려주세요."
               }
             },
             {
               "id": "l17-c1-t4",
               "who": "Sam",
-              "avatar": "sam",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Yeah, for sure! Just texted you my name so you have it!",
-              "spokenText": "Yeah, for sure! Just texted you my name so you have it!",
+              "en": "Yeah, for sure! Thursday works great. Here, I'll type it in.",
+              "spokenText": "Yeah, for sure! Thursday works great. Here, I'll type it in.",
               "highlights": [
-                "Yeah, for sure!",
-                "Just texted you my name so you have it!"
+                "Yeah, for sure!"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Yeah, for sure! Just texted you my name so you have it!",
-                "ja": "はい、もちろんです！誰かわかるように、今名前を送っておきましたよ！",
-                "ne": "अँ, भइहाल्छ नि! हजुरसँग पनि मेरो नम्बर होस् भनेर भर्खरै नाम म्यासेज गरिदिएँ है!",
-                "zh": "好啊，没问题！刚给你发了条短信，写了我的名字，方便你存！",
-                "ko": "네, 물론이죠! 저장하실 수 있게 방금 제 이름 문자로 보냈어요!"
+                "en": "Yeah, for sure! Thursday works great. Here, I'll type it in.",
+                "ja": "うん、もちろん！木曜日バッチリだよ。はい、入力するね。",
+                "ne": "अँ, पक्का! बिहीबार एकदमै ठिक छ। ल, म टाइप गरिदिन्छु।",
+                "zh": "行，没问题！周四挺好的。来，我输进去。",
+                "ko": "네, 당연하죠! 목요일 딱 좋아요. 여기 제가 찍어드릴게요."
               }
+            },
+            {
+              "id": "l17-c1-t5",
+              "who": "Minho",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Got it! Just texted you my name so you have it.",
+              "spokenText": "Got it! Just texted you my name so you have it.",
+              "highlights": [
+                "Just texted you my name so you have it"
+              ]
             }
           ]
         }
@@ -659,21 +669,21 @@
                 },
                 {
                   "id": "l17-r-9",
-                  "en": "Sounds fun! Can you text me the link?",
-                  "spokenText": "Sounds fun! Can you text me the link?",
+                  "en": "Sounds fun! Can you text me the details?",
+                  "spokenText": "Sounds fun! Can you text me the details?",
                   "tag": {
                     "en": "Ask details",
-                    "ja": "詳細を聞く",
-                    "ne": "डिटेल माग्दा",
-                    "zh": "要具体链接",
-                    "ko": "정보 묻기"
+                    "ja": "場所を聞く",
+                    "ne": "विवरण माग्ने",
+                    "zh": "要地址链接",
+                    "ko": "장소 링크 요청"
                   },
                   "meaning": {
-                    "en": "Inviting someone to a casual group hangout",
-                    "ja": "いいですね！リンクを送ってもらえますか？",
-                    "ne": "रमाइलो हुने रहेछ! मलाई लिङ्क म्यासेज गरिदिनुहुन्छ?",
-                    "zh": "听起来不错！能把链接短信发我吗？",
-                    "ko": "재밌겠네요! 링크 문자로 보내 주실 수 있어요?"
+                    "en": "Sounds fun! Can you text me the details?",
+                    "ja": "楽しそう！詳細メッセージで送ってもらえる？",
+                    "ne": "रमाइलो सुनिन्छ त! मलाई त्यसको विवरण म्यासेज गरिदिन सक्छौ?",
+                    "zh": "听着挺好玩的！能把具体信息发给我吗？",
+                    "ko": "재밌겠네요! 자세한 내용 문자로 좀 보내주실 수 있어요?"
                   }
                 },
                 {
@@ -857,21 +867,21 @@
               "replies": [
                 {
                   "id": "l17-r-13",
-                  "en": "Both! Here, let me put my handle in.",
-                  "spokenText": "Both! Here, let me put my handle in.",
+                  "en": "Yeah, I'm on Instagram! Here, let me put my handle in.",
+                  "spokenText": "Yeah, I'm on Instagram! Here, let me put my handle in.",
                   "tag": {
                     "en": "Instagram",
-                    "ja": "インスタ",
-                    "ne": "इन्स्टाग्राम",
-                    "zh": "加 IG",
-                    "ko": "인스타그램"
+                    "ja": "IDを入力",
+                    "ne": "ह्यान्डल टाइप",
+                    "zh": "输账号名",
+                    "ko": "아이디 입력"
                   },
                   "meaning": {
-                    "en": "Swapping Instagram handles or texting",
-                    "ja": "両方使ってますよ！ちょっと貸してください、アカウント打ちますね。",
-                    "ne": "दुवैमा छु! ल, म आफैँ युजरनेम टाइप गरिदिन्छु है।",
-                    "zh": "我都用！来，我直接把账号输进去。",
-                    "ko": "둘 다 써요! 여기, 제 아이디 직접 입력해 드릴게요."
+                    "en": "Yeah, I'm on Instagram! Here, let me put my handle in.",
+                    "ja": "うん、インスタやってるよ！ほら、アカウント入力するね。",
+                    "ne": "अँ, म इन्स्टाग्राममा छु नि! ल, म मेरो ह्यान्डल राखिदिन्छु।",
+                    "zh": "有啊，我玩 Instagram！来，我把账号输进去。",
+                    "ko": "네, 인스타 해요! 여기 제 아이디 입력해 드릴게요."
                   }
                 },
                 {
@@ -971,40 +981,40 @@
             {
               "id": "l17-c2-t3",
               "who": "Sam",
-              "avatar": "sam",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Of course, bring her along! Are you on Instagram, or is texting easier?",
-              "spokenText": "Of course, bring her along! Are you on Instagram, or is texting easier?",
+              "en": "Of course, bring her along! I'll text you the spot - oh, are you on Instagram too?",
+              "spokenText": "Of course, bring her along! I'll text you the spot - oh, are you on Instagram too?",
               "highlights": [
                 "Of course, bring her along!",
-                "Are you on Instagram, or is texting easier?"
+                "are you on Instagram"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Of course, bring her along! Are you on Instagram, or is texting easier?",
-                "ja": "もちろんです、ぜひ連れてきてください！インスタってやってますか？それともメッセージのほうがやりやすいですか？",
-                "ne": "मज्जाले, उहाँलाई पनि सँगै ल्याउनुस् न! हजुर इन्स्टाग्राम चलाउनुहुन्छ कि म्यासेज नै सजिलो हुन्छ?",
-                "zh": "当然可以，带她一起来吧！你用 Instagram 吗，还是发短信更方便？",
-                "ko": "물론이죠, 같이 오세요! 인스타그램 하세요, 아니면 문자가 더 편하세요?"
+                "en": "Of course, bring her along! I'll text you the spot - oh, are you on Instagram too?",
+                "ja": "もちろん、連れておいでよ！お店の場所はメッセージで送るね——あ、インスタもやってる？",
+                "ne": "अँ त नि, उसलाई पनि लिएर आऊ न! म तिमीलाई ठाउँ म्यासेज पठाइदिन्छु — ए, तिमी इन्स्टाग्राममा पनि छौ र?",
+                "zh": "当然可以，带她一起来呀！我把地方发给你——对了，你也玩 Instagram 吗？",
+                "ko": "당연하죠, 같이 데려와요! 장소는 문자로 보내드릴게요. 아, 혹시 인스타도 하세요?"
               }
             },
             {
               "id": "l17-c2-t4",
               "who": "Minho",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Both! Here, let me put my handle in.",
-              "spokenText": "Both! Here, let me put my handle in.",
+              "en": "Yeah, I'm on there. Here, let me put my handle in.",
+              "spokenText": "Yeah, I'm on there. Here, let me put my handle in.",
               "highlights": [
-                "Both! Here, let me put my handle in."
+                "Here, let me put my handle in."
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Both! Here, let me put my handle in.",
-                "ja": "両方使ってますよ！ちょっと貸してください、アカウント打ちますね。",
-                "ne": "दुवैमा छु! ल, म आफैँ युजरनेम टाइप गरिदिन्छु है।",
-                "zh": "我都用！来，我直接把账号输进去。",
-                "ko": "둘 다 써요! 여기, 제 아이디 직접 입력해 드릴게요."
+                "en": "Yeah, I'm on there. Here, let me put my handle in.",
+                "ja": "うん、やってるよ。はい、アカウント入力するね。",
+                "ne": "अँ, छु नि। ल, म मेरो ह्यान्डल राखिदिन्छु।",
+                "zh": "玩啊，有的。来，我把账号输进去。",
+                "ko": "네, 저도 해요. 여기 제 아이디 입력해 드릴게요."
               }
             }
           ]
@@ -1182,8 +1192,8 @@
       "spokenText": "What does your week look like?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Thursday morning works - let me put it on my calendar.",
-        "spokenText": "Thursday morning works, let me put it on my calendar."
+        "en": "Thursday morning is open for me. Does that work?",
+        "spokenText": "Thursday morning is open for me. Does that work?"
       },
       "sectionNumber": "01",
       "sectionLabel": {
@@ -1217,8 +1227,8 @@
       "spokenText": "Are you around Saturday or Sunday?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Thursday morning works - let me put it on my calendar.",
-        "spokenText": "Thursday morning works, let me put it on my calendar."
+        "en": "Thursday morning is open for me. Does that work?",
+        "spokenText": "Thursday morning is open for me. Does that work?"
       },
       "sectionNumber": "01",
       "sectionLabel": {
@@ -1248,30 +1258,30 @@
     },
     {
       "id": "l17-r-4",
-      "en": "Thursday morning works - let me put it on my calendar.",
-      "spokenText": "Thursday morning works, let me put it on my calendar.",
+      "en": "Thursday morning is open for me. Does that work?",
+      "spokenText": "Thursday morning is open for me. Does that work?",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Coffee Invite & Number Swap",
-        "ja": "コーヒーの誘いと番号交換",
-        "ne": "कफी प्लान र नम्बर साट्ने",
-        "zh": "约咖啡与换号码",
-        "ko": "커피 약속 & 번호 교환"
+        "ja": "コーヒーの誘いと連絡先",
+        "ne": "कफी निम्तो र नम्बर",
+        "zh": "约咖啡与留号码",
+        "ko": "커피 약속과 번호 교환"
       },
       "contextCue": {
         "en": "When someone says \"What does your week look like?\" (Asking for open days moves the plan onto the calendar without sounding pushy.)",
-        "ja": "「What does your week look like?」と言われたときの返事（ざっくり空き具合を聞くと、押しつけがましくなく日程を決められます。時間が決まったら \"Let's do two.\" と短く言い切るのがネイティブらしい自然な締め方です。）",
-        "ne": "\"What does your week look like?\" भन्दा फर्काउने जवाफ (सीधै 'मङ्गलबार भेटौँ' भन्दा दबाब परेजस्तो सुनिन सक्छ, बरु खाली दिन सोध्दा अर्को मान्छेलाई छान्न सजिलो हुन्छ। अङ्ग्रेजीमा समय तोक्दा \"Let's do two\" भन्नुको मतलब 'दुई बजे भेटौँ' हो है।)",
-        "zh": "当对方说“What does your week look like?”时的回应（先宽泛问对方哪天有空，再顺着对方报出的空档敲定时间，比直接追问“周四行不行”更不让人为难，也能稳稳落进日程里。）",
-        "ko": "\"What does your week look like?\"라고 말을 걸어왔을 때의 대답 (“When can we meet?”처럼 단도직입적으로 묻기보다 주중이나 주말 일정을 슬쩍 물으면 강요하는 느낌 없이 날짜를 잡을 수 있어요. 시간을 정할 때는 “Let's do two.”처럼 '두 시로 해요'라고 간단히 말해 보세요.)"
+        "ja": "「What does your week look like?」と言われたときの返事（あいている曜日を聞き合うだけで、押しつけがましくなく自然に予定が固まります。）",
+        "ne": "\"What does your week look like?\" भन्दा फर्काउने जवाफ (फुर्सदको बार सोध्दा करकाप नगरी सहजै मिति पक्का हुन्छ।)",
+        "zh": "当对方说“What does your week look like?”时的回应（顺口问哪天方便，不显强求又能把约会稳稳落进日程。）",
+        "ko": "\"What does your week look like?\"라고 말을 걸어왔을 때의 대답 (가능한 요일을 물으면 부담 주지 않고 자연스럽게 약속이 잡혀요.)"
       },
       "meaning": {
-        "en": "Turning \"sometime\" into real days on the calendar",
-        "ja": "木曜の午前中なら大丈夫です。カレンダーに入れておきますね。",
-        "ne": "बिहीबार बिहान मिल्छ, म अहिले नै क्यालेन्डरमा टिपिहाल्छु है।",
-        "zh": "周四上午行，我这就记到日程里。",
-        "ko": "목요일 오전 괜찮아요. 바로 캘린더에 적어 둘게요."
+        "en": "Thursday morning is open for me. Does that work?",
+        "ja": "木曜の午前中なら空いてるけど、どうかな？",
+        "ne": "मलाई बिहीबार बिहान समय मिल्छ। तिमीलाई ठिक हुन्छ?",
+        "zh": "我周四上午有空，你看行吗？",
+        "ko": "저는 목요일 오전이 괜찮은데, 시간 되세요?"
       },
       "scene": "cafe-counter",
       "seed": 24,
@@ -1345,8 +1355,8 @@
     },
     {
       "id": "l17-p-6",
-      "en": "Let's swap cell phone numbers before we go!",
-      "spokenText": "Let's swap cell phone numbers before we go!",
+      "en": "Let's swap numbers before we go!",
+      "spokenText": "Let's swap numbers before we go!",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Yeah, for sure! Ready?",
@@ -1355,24 +1365,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Coffee Invite & Number Swap",
-        "ja": "コーヒーの誘いと番号交換",
-        "ne": "कफी प्लान र नम्बर साट्ने",
-        "zh": "约咖啡与换号码",
-        "ko": "커피 약속 & 번호 교환"
+        "ja": "コーヒーの誘いと連絡先",
+        "ne": "कफी निम्तो र नम्बर",
+        "zh": "约咖啡与留号码",
+        "ko": "커피 약속과 번호 교환"
       },
       "contextCue": {
         "en": "Swapping phone numbers & texting your name right away - Asking right as you leave keeps things upbeat, and texting your name right away prevents the \"Wait, whose number is this?\" moment later.",
-        "ja": "電話番号を交換して名前を送る（帰り際に聞くと自然な流れで交換できます。LINEと違いSMSは名前が自動で出ないので、すぐ名乗っておくと後から \"Wait, whose number is this?\" と迷わずにすみます。）",
-        "ne": "फोन नम्बर साट्दा र नाम म्यासेज गर्दा (ठ्याक्कै छुट्टिने बेलामा नम्बर माग्दा माहोल रमाइलै रहन्छ र अप्ठ्यारो पनि लाग्दैन। नम्बर लिनासाथ आफ्नो नाम म्यासेज गरिदिनुस्, नत्र पछि \"Wait, whose number is this?\" भन्दै अलमलिनुपर्ने हुन्छ।)",
-        "zh": "临走互留手机号并立刻报名字（准备散场时开口要号码节奏最干脆；不像扫微信自带头像和昵称，换完手机号顺手发条短信报上名字，就能避免事后对着陌生号码纳闷“Wait, whose number is this?”。）",
-        "ko": "번호 교환하고 바로 이름 남기기 (헤어지기 직전에 가볍게 번호를 물으면 분위기가 어색해지지 않아요. 카톡 프로필이 뜨는 한국과 달리 문자 위주인 영어권에서는 바로 이름을 보내 둬야 나중에 “Wait, whose number is this?” 하며 헷갈릴 일이 없어요.)"
+        "ja": "帰る前に番号を交換し、その場で自分の名前を送っておく（別れ際にさらっと聞き、すぐ自分の名前を1通送っておけば、「あれ、これ誰の番号？」となりません。）",
+        "ne": "निस्कनुअघि नम्बर साटेर तुरुन्तै आफ्नो नाम म्यासेज पठाउँदा (निस्कने बेला हल्का पारामा नम्बर लिएर तुरुन्तै नाम पठाउँदा पछि कसको नम्बर हो भनी अलमल हुँदैन।)",
+        "zh": "临走前互留手机号并立刻发短信备注名字（临走时顺口一问最轻松自然，存完号立刻把名字发过去就不会事后搞混是谁。）",
+        "ko": "헤어지기 전 번호를 교환하고 바로 내 이름 문자 보내기 (일어날 때 가볍게 묻고 바로 내 이름을 문자로 보내 두면 나중에 누구 번호인지 헷갈릴 일이 없어요.)"
       },
       "meaning": {
-        "en": "Swapping phone numbers & texting your name right away",
-        "ja": "帰る前に携帯の番号を交換しましょう！",
-        "ne": "जानुअघि फोन नम्बर साटौँ न!",
-        "zh": "走之前咱们互换个手机号吧！",
-        "ko": "헤어지기 전에 핸드폰 번호 교환해요!"
+        "en": "Let's swap numbers before we go!",
+        "ja": "帰る前に電話番号交換しようよ！",
+        "ne": "जानुअघि फोन नम्बर साटौँ है!",
+        "zh": "走之前咱们交换一下手机号吧！",
+        "ko": "가기 전에 번호 교환해요!"
       },
       "scene": "cafe-counter",
       "seed": 27,
@@ -1508,30 +1518,30 @@
     },
     {
       "id": "l17-r-9",
-      "en": "Sounds fun! Can you text me the link?",
-      "spokenText": "Sounds fun! Can you text me the link?",
+      "en": "Sounds fun! Can you text me the details?",
+      "spokenText": "Sounds fun! Can you text me the details?",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Group Hang & Socials",
-        "ja": "グループ飲みとSNS交換",
-        "ne": "ग्रुप भेट र इन्स्टाग्राम",
-        "zh": "多人局与换社交号",
-        "ko": "모임 초대 & SNS 교환"
+        "ja": "グループ誘いとSNS交換",
+        "ne": "समूह भेट र इन्स्टा",
+        "zh": "小聚邀约与互换社交账号",
+        "ko": "모임 초대와 SNS 교환"
       },
       "contextCue": {
         "en": "When someone says \"A few of us are grabbing drinks Friday if you want to join - no pressure!\" (Adding \"no pressure!\" makes new people feel welcome while giving them an easy out if they are busy.)",
-        "ja": "「A few of us are grabbing drinks Friday if you want to join - no pressure!」と言われたときの返事（日本語の「無理しなくていいよ」にあたる \"no pressure!\" を添えると、忙しいときも断りやすく、知り合ったばかりの相手にも歓迎の気持ちが伝わります。）",
-        "ne": "\"A few of us are grabbing drinks Friday if you want to join - no pressure!\" भन्दा फर्काउने जवाफ (अन्त्यमा \"no pressure!\" थप्दा नआए नि हुन्छ भनेजस्तो रुखो सुनिँदैन, बरु व्यस्त भए धक नमानी 'नाइँ' भन्न मिल्ने बाटो खुल्छ। त्यसैले नयाँ मान्छेलाई ग्रुप भेटमा बोलाउँदा यो एकदम काम लाग्छ।)",
-        "zh": "当对方说“A few of us are grabbing drinks Friday if you want to join - no pressure!”时的回应（句尾带一句“no pressure!”，类似中文里的“方便就来，忙就算啦”，能让刚认识的人感受到诚意，有事推辞时也不会觉得尴尬。）",
-        "ko": "\"A few of us are grabbing drinks Friday if you want to join - no pressure!\"라고 말을 걸어왔을 때의 대답 (초대 끝에 “no pressure!”를 슬쩍 붙여 주면 '부담 갖지 마세요, 안 와도 괜찮아요'라는 따뜻한 배려가 전해져요. 상대가 바쁘거나 피곤할 때도 미안해하지 않고 편하게 거절할 수 있어요.)"
+        "ja": "「A few of us are grabbing drinks Friday if you want to join - no pressure!」と言われたときの返事（「no pressure（無理しないでね）」を添えると、歓迎の気持ちが伝わりつつ相手も断りやすくなります。）",
+        "ne": "\"A few of us are grabbing drinks Friday if you want to join - no pressure!\" भन्दा फर्काउने जवाफ (\"no pressure!\" थप्दा नयाँ साथीलाई स्वागतको अनुभव हुन्छ र व्यस्त भए अस्वीकार गर्न पनि सहज हुन्छ।)",
+        "zh": "当对方说“A few of us are grabbing drinks Friday if you want to join - no pressure!”时的回应（加上“no pressure!”既让人觉得受邀很开心，万一没空也不会感到尴尬。）",
+        "ko": "\"A few of us are grabbing drinks Friday if you want to join - no pressure!\"라고 말을 걸어왔을 때의 대답 (\"no pressure!\"를 덧붙이면 환영하는 느낌과 함께 바쁠 때 거절할 여유도 줄 수 있어요.)"
       },
       "meaning": {
-        "en": "Inviting someone to a casual group hangout",
-        "ja": "いいですね！リンクを送ってもらえますか？",
-        "ne": "रमाइलो हुने रहेछ! मलाई लिङ्क म्यासेज गरिदिनुहुन्छ?",
-        "zh": "听起来不错！能把链接短信发我吗？",
-        "ko": "재밌겠네요! 링크 문자로 보내 주실 수 있어요?"
+        "en": "Sounds fun! Can you text me the details?",
+        "ja": "楽しそう！詳細メッセージで送ってもらえる？",
+        "ne": "रमाइलो सुनिन्छ त! मलाई त्यसको विवरण म्यासेज गरिदिन सक्छौ?",
+        "zh": "听着挺好玩的！能把具体信息发给我吗？",
+        "ko": "재밌겠네요! 자세한 내용 문자로 좀 보내주실 수 있어요?"
       },
       "scene": "cafe-counter",
       "seed": 32,
@@ -1671,8 +1681,8 @@
       "spokenText": "Are you on Instagram, or is texting easier?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Both! Here, let me put my handle in.",
-        "spokenText": "Both! Here, let me put my handle in."
+        "en": "Yeah, I'm on Instagram! Here, let me put my handle in.",
+        "spokenText": "Yeah, I'm on Instagram! Here, let me put my handle in."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1706,8 +1716,8 @@
       "spokenText": "Are you on I G? Let me get your number too!",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Both! Here, let me put my handle in.",
-        "spokenText": "Both! Here, let me put my handle in."
+        "en": "Yeah, I'm on Instagram! Here, let me put my handle in.",
+        "spokenText": "Yeah, I'm on Instagram! Here, let me put my handle in."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1737,30 +1747,30 @@
     },
     {
       "id": "l17-r-13",
-      "en": "Both! Here, let me put my handle in.",
-      "spokenText": "Both! Here, let me put my handle in.",
+      "en": "Yeah, I'm on Instagram! Here, let me put my handle in.",
+      "spokenText": "Yeah, I'm on Instagram! Here, let me put my handle in.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Group Hang & Socials",
-        "ja": "グループ飲みとSNS交換",
-        "ne": "ग्रुप भेट र इन्स्टाग्राम",
-        "zh": "多人局与换社交号",
-        "ko": "모임 초대 & SNS 교환"
+        "ja": "グループ誘いとSNS交換",
+        "ne": "समूह भेट र इन्स्टा",
+        "zh": "小聚邀约与互换社交账号",
+        "ko": "모임 초대와 SNS 교환"
       },
       "contextCue": {
         "en": "When someone says \"Are you on Instagram, or is texting easier?\" (\"Handle\" is the everyday word for an Instagram username, and handing your phone over to type it avoids spelling mix-ups in noisy spots.)",
-        "ja": "「Are you on Instagram, or is texting easier?」と言われたときの返事（\"Handle\" は日本語で言うインスタの「ID」や「アカウント名」にあたる日常語です。にぎやかな場所ではスマホを渡して直接打ってもらうと、スペルの聞き間違いを防げます。）",
-        "ne": "\"Are you on Instagram, or is texting easier?\" भन्दा फर्काउने जवाफ (बोलचालमा इन्स्टाग्रामको युजरनेमलाई \"Handle\" भनिन्छ, ढोकाको ह्यान्डल सम्झेर नझुक्किनुस् नि! हल्लाखल्ला हुने क्याफे वा बारमा स्पेलिङ गल्ती नहोस् भनेर फोन हातैमा दिएर टाइप गराउनु सबैभन्दा सजिलो हुन्छ।)",
-        "zh": "当对方说“Are you on Instagram, or is texting easier?”时的回应（这里的“Handle”不是“把手”，而是英语里对社交媒体用户名的日常叫法。在嘈杂的咖啡馆或酒吧，直接把手机递过去让对方自己输入，省得拼错字母。）",
-        "ko": "\"Are you on Instagram, or is texting easier?\"라고 말을 걸어왔을 때의 대답 (“Handle”은 한국에서 흔히 말하는 '인스타 아이디'에 해당하는 일상 영어 표현이에요. 시끄러운 카페나 바에서는 철자를 말로 불러 주다 틀리기 쉬우니, 아예 휴대폰을 건네서 직접 입력하게 하는 편이 훨씬 깔끔해요.)"
+        "ja": "「Are you on Instagram, or is texting easier?」と言われたときの返事（SNSのアカウント名は日常会話で \"handle\" と呼びます。スマホを渡して直接打ってもらうと騒がしい場所でもスペルミスしません。）",
+        "ne": "\"Are you on Instagram, or is texting easier?\" भन्दा फर्काउने जवाफ (इन्स्टा युजरनेमलाई बोलीचालीमा \"handle\" भनिन्छ, र फोन दिएर टाइप गर्न लगाउँदा हल्लामा हिज्जे बिग्रिँदैन।)",
+        "zh": "当对方说“Are you on Instagram, or is texting easier?”时的回应（社交账号名口语里常叫“handle”，在热闹场合直接把手机递过去输进去能省去拼写麻烦。）",
+        "ko": "\"Are you on Instagram, or is texting easier?\"라고 말을 걸어왔을 때의 대답 (인스타 아이디를 일상에서 \"handle\"이라고 부르며, 시끄러운 곳에서는 휴대폰을 건네 직접 입력하게 하면 철자가 틀리지 않아요.)"
       },
       "meaning": {
-        "en": "Swapping Instagram handles or texting",
-        "ja": "両方使ってますよ！ちょっと貸してください、アカウント打ちますね。",
-        "ne": "दुवैमा छु! ल, म आफैँ युजरनेम टाइप गरिदिन्छु है।",
-        "zh": "我都用！来，我直接把账号输进去。",
-        "ko": "둘 다 써요! 여기, 제 아이디 직접 입력해 드릴게요."
+        "en": "Yeah, I'm on Instagram! Here, let me put my handle in.",
+        "ja": "うん、インスタやってるよ！ほら、アカウント入力するね。",
+        "ne": "अँ, म इन्स्टाग्राममा छु नि! ल, म मेरो ह्यान्डल राखिदिन्छु।",
+        "zh": "有啊，我玩 Instagram！来，我把账号输进去。",
+        "ko": "네, 인스타 해요! 여기 제 아이디 입력해 드릴게요."
       },
       "scene": "cafe-counter",
       "seed": 39,
@@ -1882,7 +1892,7 @@
       },
       "options": [
         "Send me an official email message.",
-        "Both! Here, let me put my handle in.",
+        "Yeah, I'm on Instagram! Here, let me put my handle in.",
         "I decline digital communication.",
         "Write a letter to my apartment."
       ],

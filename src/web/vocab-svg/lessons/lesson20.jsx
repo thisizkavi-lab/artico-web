@@ -1,4 +1,5 @@
 import React from 'react'
+import Family20Context from './Family20Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -1785,5 +1786,8 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for(const kind of ['twins','triplets','brother-in-law','sister-in-law','partner','spouse','male','female'])
+ LESSON_VECTORS[kind]=()=> <Family20Context kind={kind}/>
 
 export default LESSON_VECTORS

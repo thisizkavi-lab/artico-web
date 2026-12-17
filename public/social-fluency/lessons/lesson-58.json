@@ -151,8 +151,8 @@
                     "zh": "墙上用来调节暖气和空调温度的旋钮或电子面板",
                     "ko": "벽에 달린 냉난방 온도 조절 다이얼이나 디지털 화면이에요."
                   },
-                  "example": "Check the thermostat - it's set to 70, yet blowing warm air.",
-                  "exampleSpokenText": "Check the thermostat, it's set to 70, yet blowing warm air.",
+                  "example": "The thermostat is set to 70, but the AC is blowing warm air.",
+                  "exampleSpokenText": "The thermostat is set to 70, but the AC is blowing warm air.",
                   "exampleUnderline": "thermostat"
                 },
                 {
@@ -512,21 +512,21 @@
               "prompts": [
                 {
                   "id": "l58-p-3",
-                  "en": "Our fridge stopped cooling completely, so food is spoiling - could a technician look today?",
-                  "spokenText": "Our fridge stopped cooling completely, so food is spoiling, could a technician look today?",
+                  "en": "Our fridge stopped cooling completely, so food is spoiling. Could a technician take a look today?",
+                  "spokenText": "Our fridge stopped cooling completely, so food is spoiling. Could a technician take a look today?",
                   "tag": {
                     "en": "Urgent",
-                    "ja": "緊急",
-                    "ne": "जरुरी",
-                    "zh": "紧急报修",
-                    "ko": "긴급 요청"
+                    "ja": "当日対応希望",
+                    "ne": "अर्जेन्ट",
+                    "zh": "加急当天看",
+                    "ko": "당일 긴급"
                   },
                   "meaning": {
-                    "en": "Flagging an urgent fridge breakdown",
-                    "ja": "冷蔵庫がまったく冷えなくなって食材が傷みそうなんです。今日中に修理担当者に見てもらえますか？",
-                    "ne": "हाम्रो फ्रिजले पटक्कै चिसो पार्न छोड्यो, खानेकुरा सबै बिग्रिन लाग्यो। आजै टेक्निसियनले हेरिदिनुहुन्छ कि?",
-                    "zh": "我家冰箱完全不制冷了，里面的食物都要坏了，今天能安排师傅来看看吗？",
-                    "ko": "냉장고 냉기가 완전히 안 나와서 음식이 상하고 있어요. 혹시 오늘 기사님이 와서 봐주실 수 있을까요?"
+                    "en": "Our fridge stopped cooling completely, so food is spoiling. Could a technician take a look today?",
+                    "ja": "冷蔵庫がまったく冷えなくなって、中の食べ物が傷んできてるんです。今日中に修理の人に見てもらえませんか？",
+                    "ne": "हाम्रो फ्रिज त चिसो हुनै छोड्यो, खानेकुरा सबै बिग्रिन लागिसक्यो। आजै कोही टेक्निसियन आएर हेरिदिन मिल्छ होला?",
+                    "zh": "我们家冰箱彻底不制冷了，东西都要坏了。今天能派师傅过来看看吗？",
+                    "ko": "냉장고가 아예 안 시원해져서 음식이 다 상하고 있어요. 오늘 기사님이 와서 좀 봐주실 수 있을까요?"
                   }
                 }
               ],
@@ -643,21 +643,21 @@
                 },
                 {
                   "id": "l58-r-5",
-                  "en": "Not an emergency at all, just wanted to flag the squeaky hinge before the weekend!",
-                  "spokenText": "Not an emergency at all, just wanted to flag the squeaky hinge before the weekend!",
+                  "en": "That repair window works, and permission to enter is fine. No rush on that squeaky hinge!",
+                  "spokenText": "That repair window works, and permission to enter is fine. No rush on that squeaky hinge!",
                   "tag": {
                     "en": "Non-urgent",
-                    "ja": "急ぎではない場合",
-                    "ne": "हतार छैन",
-                    "zh": "非紧急报修",
-                    "ko": "급하지 않은 건"
+                    "ja": "急がない修理",
+                    "ne": "हतार नभएको",
+                    "zh": "不着急",
+                    "ko": "여유 있는 수리"
                   },
                   "meaning": {
-                    "en": "Confirming portal videos, entry permission & repair windows",
-                    "ja": "まったく急ぎではないのですが、週末前に蝶番のきしみだけお伝えしておきたくて。",
-                    "ne": "त्यस्तो इमर्जेन्सी चाहिँ होइन, विकेन्डअघि नै यो च्याँच्याँ गर्ने कब्जाको कुरा टिपाइराखौँ भनेर मात्र हो!",
-                    "zh": "完全不着急，就是想在周末前先提一下，那个门轴老是吱呀响！",
-                    "ko": "전혀 급한 건 아닌데, 주말 전에 문 경첩 삐걱거리는 것만 미리 알려두려고요!"
+                    "en": "That repair window works, and permission to enter is fine. No rush on that squeaky hinge!",
+                    "ja": "その時間帯で大丈夫です。不在時の入室も許可しますね。あと、ドアのきしみは急ぎじゃないのでいつでも構いませんよ！",
+                    "ne": "त्यो मर्मतको समय ठिक छ, अनि कोठामा छिर्न अनुमति पनि छ। त्यो कराउने कब्जाको लागिचाहिँ हतार छैन है!",
+                    "zh": "那个维修时间段没问题，也同意进门维修。门轴吱嘎响那个不着急！",
+                    "ko": "그 수리 시간대 괜찮고요, 부재 시 출입도 동의합니다. 삐걱거리는 경첩은 급한 거 아니니 천천히 하셔도 돼요!"
                   }
                 }
               ],
@@ -708,14 +708,14 @@
                 },
                 {
                   "id": "l58-p-6",
-                  "en": "Can you send quick notice before the technician stops by?",
-                  "spokenText": "Can you send quick notice before the technician stops by?",
+                  "en": "Could you give me a little notice before the technician stops by?",
+                  "spokenText": "Could you give me a little notice before the technician stops by?",
                   "meaning": {
-                    "en": "Following up politely on a quiet ticket or notice",
-                    "ja": "修理担当者が来る前に、ひと声ご連絡いただけますか？",
-                    "ne": "टेक्निसियन आउनुअघि मलाई सानो म्यासेज वा खबर पठाइदिन मिल्छ?",
-                    "zh": "维修师傅过来之前，能麻烦您提前发个消息提醒一下吗？",
-                    "ko": "기사님 오시기 전에 미리 짧게 연락 주실 수 있을까요?"
+                    "en": "Could you give me a little notice before the technician stops by?",
+                    "ja": "修理の方が来る前に、少し事前に連絡してもらえますか？",
+                    "ne": "टेक्निसियन आउनुअघि एकछिन अगाडि खबर गरिदिन मिल्छ होला?",
+                    "zh": "师傅过来前能提前通知我一声吗？",
+                    "ko": "기사님 오시기 전에 미리 조금만 연락 주실 수 있나요?"
                   }
                 }
               ],
@@ -772,21 +772,21 @@
             {
               "id": "l58-c1-t1",
               "who": "Kenji",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Hi! Our fridge stopped cooling completely - could a technician look today?",
-              "spokenText": "Hi! Our fridge stopped cooling completely, could a technician look today?",
+              "en": "Hi! Our fridge in 4B stopped cooling completely. Could a technician take a look today?",
+              "spokenText": "Hi! Our fridge in 4B stopped cooling completely. Could a technician take a look today?",
               "highlights": [
-                "Our fridge stopped cooling completely",
+                "stopped cooling completely",
                 "technician"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Hi! Our fridge stopped cooling completely - could a technician look today?",
-                "ja": "すみません、うちの冷蔵庫がまったく冷えなくなってしまって。今日中に修理担当者に見てもらえますか？",
-                "ne": "हेल्लो! हाम्रो फ्रिजले पटक्कै चिसो पार्न छोड्यो, आजै टेक्निसियनले हेरिदिनुहुन्छ कि?",
-                "zh": "您好！我家冰箱彻底不制冷了，今天能安排师傅来看看吗？",
-                "ko": "안녕하세요! 냉장고 냉기가 완전히 안 나오는데, 혹시 오늘 기사님이 와서 봐주실 수 있을까요?"
+                "en": "Hi! Our fridge in 4B stopped cooling completely. Could a technician take a look today?",
+                "ja": "すみません、4Bの冷蔵庫がまったく冷えなくなっちゃって。今日中にどなたか見に来てもらえませんか？",
+                "ne": "नमस्ते! हाम्रो ४B को फ्रिज त चिसो हुनै छोड्यो। आजै एकचोटि टेक्निसियनले हेरिदिन मिल्छ होला?",
+                "zh": "您好！我们4B的冰箱完全不制冷了。今天能请师傅来看看吗？",
+                "ko": "안녕하세요, 4B호인데 냉장고가 아예 안 돌아가서요. 오늘 기사님이 한번 봐주실 수 있을까요?"
               }
             },
             {
@@ -1296,40 +1296,38 @@
             {
               "id": "l58-c2-t1",
               "who": "Tech",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Afternoon! Fridge looks good - now here to take a look at the sink.",
-              "spokenText": "Afternoon! Fridge looks good, now here to take a look at the sink.",
-              "highlights": [
-                "take a look at the sink"
-              ],
+              "en": "Hey! Just finished up the fridge, and it's cooling fine again.",
+              "spokenText": "Hey! Just finished up the fridge, and it's cooling fine again.",
+              "highlights": [],
+              "avatar": "dan",
               "meaning": {
-                "en": "Afternoon! Fridge looks good - now here to take a look at the sink.",
-                "ja": "こんにちは！冷蔵庫はもう大丈夫ですよ。次はシンクを見ますね。",
-                "ne": "नमस्ते! (दिउँसोको) फ्रिज ठीक भइसक्यो, अब सिङ्क हेरिदिन्छु।",
-                "zh": "下午好！冰箱没问题了，现在帮您看看水槽。",
-                "ko": "안녕하세요! 냉장고는 잘 고쳐졌고, 이제 싱크대 한번 볼게요."
+                "en": "Hey! Just finished up the fridge, and it's cooling fine again.",
+                "ja": "こんにちは！冷蔵庫のほう直りましたよ、またちゃんと冷えるようになってます。",
+                "ne": "नमस्ते! फ्रिज त बनिसक्यो है, अब फेरि राम्ररी चिसो हुन थाल्यो।",
+                "zh": "你好！冰箱修好了，现在又正常制冷了。",
+                "ko": "안녕하세요! 냉장고 수리 끝났어요, 이제 다시 시원하게 잘 나와요."
               }
             },
             {
               "id": "l58-c2-t2",
               "who": "Kenji",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Come on in! The kitchen sink has a clogged drain and it's backing up.",
-              "spokenText": "Come on in! The kitchen sink has a clogged drain and it's backing up.",
+              "en": "Thanks! While you're here, we have a clogged drain in the kitchen sink.",
+              "spokenText": "Thanks! While you're here, we have a clogged drain in the kitchen sink.",
               "highlights": [
-                "Come on in!",
+                "While you're here",
                 "clogged drain"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Come on in! The kitchen sink has a clogged drain and it's backing up.",
-                "ja": "どうぞお入りください！キッチンの排水口が詰まっていて、水が逆流してくるんです。",
-                "ne": "आउनुस् न! किचेनको सिङ्क जाम भएको छ, अनि पानी उल्टै माथि जमिराको छ।",
-                "zh": "快请进！厨房水槽下水道堵了，水一直在往外反。",
-                "ko": "들어오세요! 주방 싱크대 배수구가 막혀서 물이 역류해요."
+                "en": "Thanks! While you're here, we have a clogged drain in the kitchen sink.",
+                "ja": "ありがとうございます！ついでにすみません、キッチンのシンクの排水口も詰まってまして。",
+                "ne": "धन्यवाद! अनि तपाईं आउनुभएकै बेला भान्साको सिङ्कको नाली पनि थुनिएको छ के।",
+                "zh": "谢谢！顺便说一下，厨房水槽的下水道也堵了。",
+                "ko": "감사합니다! 온 김에 그런데 주방 싱크대 배수구도 막혀 있어서요."
               }
             },
             {
@@ -1419,16 +1417,16 @@
     },
     {
       "id": "l58-vp-2",
-      "en": "Check the thermostat - it's set to 70, yet blowing warm air.",
-      "spokenText": "Check the thermostat, it's set to 70, yet blowing warm air.",
+      "en": "The thermostat is set to 70, but the AC is blowing warm air.",
+      "spokenText": "The thermostat is set to 70, but the AC is blowing warm air.",
       "practiceKind": "vocab",
       "vocabWord": "thermostat",
       "vocabWordSpoken": "thermostat",
       "vocabShortGloss": {
-        "ja": "温度調節器（サーモスタット）",
-        "ne": "तापक्रम मिलाउने मिटर",
+        "ja": "温度調節器",
+        "ne": "थर्मोस्ट्याट",
         "zh": "温控器",
-        "ko": "온도 조절기"
+        "ko": "온도조절기"
       },
       "vocabMeaningEn": "the wall dial or digital screen that controls heating and AC",
       "vocabTopicSlug": "home-chores",
@@ -1436,10 +1434,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Maintenance Words",
-        "ja": "修理・メンテナンス語彙",
+        "ja": "修理＆アクセス単語",
         "ne": "मर्मतका शब्द",
-        "zh": "报修高频词",
-        "ko": "수리 필수 표현"
+        "zh": "报修核心词",
+        "ko": "수리·출입 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: thermostat",
@@ -1450,10 +1448,10 @@
       },
       "meaning": {
         "en": "the wall dial or digital screen that controls heating and AC",
-        "ja": "冷暖房の温度を調整する、壁付けのダイヤルやデジタル画面",
-        "ne": "भित्तामा हुने डायल वा डिजिटल स्क्रिन, जसबाट घरको एसी र हिटरको तापक्रम मिलाइन्छ।",
-        "zh": "墙上用来调节暖气和空调温度的旋钮或电子面板",
-        "ko": "벽에 달린 냉난방 온도 조절 다이얼이나 디지털 화면이에요."
+        "ja": "冷暖房のオン・オフや設定温度を調整する壁の操作パネル",
+        "ne": "कोठाको तातो र चिसो मिलाउने भित्ताको नियन्त्रक",
+        "zh": "墙上用来调节暖气和空调温度的控制面板",
+        "ko": "냉난방 온도를 맞추는 벽면 온도조절기"
       },
       "scene": "home-repair",
       "seed": 59,
@@ -1991,8 +1989,8 @@
     },
     {
       "id": "l58-p-3",
-      "en": "Our fridge stopped cooling completely, so food is spoiling - could a technician look today?",
-      "spokenText": "Our fridge stopped cooling completely, so food is spoiling, could a technician look today?",
+      "en": "Our fridge stopped cooling completely, so food is spoiling. Could a technician take a look today?",
+      "spokenText": "Our fridge stopped cooling completely, so food is spoiling. Could a technician take a look today?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Got it, flagging that urgent - a technician will head up this afternoon.",
@@ -2002,23 +2000,23 @@
       "sectionLabel": {
         "en": "Maintenance Tickets",
         "ja": "修理依頼と入室許可",
-        "ne": "मर्मतको टिकट",
-        "zh": "线上报修",
-        "ko": "수리 요청 접수"
+        "ne": "मर्मत टिकट र अनुमति",
+        "zh": "报修单与入内许可",
+        "ko": "수리 접수·출입 허가"
       },
       "contextCue": {
         "en": "Flagging an urgent fridge breakdown - Spell out the urgency ('so food is spoiling') so the office prioritizes your ticket for same-day service.",
-        "ja": "冷蔵庫の故障を急ぎで伝える（ただ「壊れた」と伝えるだけでなく、\"so food is spoiling\"（食材が傷んでしまう）のように具体的な困りごとを添えると、当日対応の優先度を上げてもらいやすくなります。）",
-        "ne": "फ्रिज चिसो नभएको जरुरी समस्या टिपाउँदा ('so food is spoiling' जस्तो असर पनि सँगै खुलाउनुभयो भने अफिसले तपाईंको टिकटलाई जरुरी मानेर त्यही दिन टेक्निसियन पठाउँछ। खाली 'fridge is broken' मात्र भन्दा पालो ढिलो आउन सक्छ।)",
-        "zh": "报修冰箱不制冷的紧急情况（别只说一句“冰箱坏了”，补上“so food is spoiling”（食物快坏了）点明后果，物业才会把你的工单调到当天优先处理。）",
-        "ko": "냉장고 고장 긴급 수리 요청하기 (“so food is spoiling”처럼 당장 곤란한 이유를 덧붙여야 관리실에서 긴급 건으로 올려 당일 방문을 잡아줘요.)"
+        "ja": "冷蔵庫が冷えない緊急トラブルを伝える（「食材が傷みそう」のように急ぐ理由をひとこと添えると、当日対応の優先枠に入れてもらいやすくなります。）",
+        "ne": "अर्जेन्ट फ्रिज बिग्रिएको खबर गर्दा ('खानेकुरा बिग्रिन लाग्यो' जस्तो जरुरी कारण खुलाउँदा सोही दिन मर्मत पाउने सम्भावना बढ्छ।)",
+        "zh": "加急报修彻底不制冷的冰箱（直接说明紧急后果（比如食物快坏了），物业才会给你安排当天加急上门。）",
+        "ko": "냉장고 고장 긴급 수리 요청하기 ('음식이 상하고 있다'처럼 급한 이유를 분명히 말해야 당일 우선 수리로 배정돼요.)"
       },
       "meaning": {
-        "en": "Flagging an urgent fridge breakdown",
-        "ja": "冷蔵庫がまったく冷えなくなって食材が傷みそうなんです。今日中に修理担当者に見てもらえますか？",
-        "ne": "हाम्रो फ्रिजले पटक्कै चिसो पार्न छोड्यो, खानेकुरा सबै बिग्रिन लाग्यो। आजै टेक्निसियनले हेरिदिनुहुन्छ कि?",
-        "zh": "我家冰箱完全不制冷了，里面的食物都要坏了，今天能安排师傅来看看吗？",
-        "ko": "냉장고 냉기가 완전히 안 나와서 음식이 상하고 있어요. 혹시 오늘 기사님이 와서 봐주실 수 있을까요?"
+        "en": "Our fridge stopped cooling completely, so food is spoiling. Could a technician take a look today?",
+        "ja": "冷蔵庫がまったく冷えなくなって、中の食べ物が傷んできてるんです。今日中に修理の人に見てもらえませんか？",
+        "ne": "हाम्रो फ्रिज त चिसो हुनै छोड्यो, खानेकुरा सबै बिग्रिन लागिसक्यो। आजै कोही टेक्निसियन आएर हेरिदिन मिल्छ होला?",
+        "zh": "我们家冰箱彻底不制冷了，东西都要坏了。今天能派师傅过来看看吗？",
+        "ko": "냉장고가 아예 안 시원해져서 음식이 다 상하고 있어요. 오늘 기사님이 와서 좀 봐주실 수 있을까요?"
       },
       "scene": "home-repair",
       "seed": 74,
@@ -2216,30 +2214,30 @@
     },
     {
       "id": "l58-r-5",
-      "en": "Not an emergency at all, just wanted to flag the squeaky hinge before the weekend!",
-      "spokenText": "Not an emergency at all, just wanted to flag the squeaky hinge before the weekend!",
+      "en": "That repair window works, and permission to enter is fine. No rush on that squeaky hinge!",
+      "spokenText": "That repair window works, and permission to enter is fine. No rush on that squeaky hinge!",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Maintenance Tickets",
         "ja": "修理依頼と入室許可",
-        "ne": "मर्मतको टिकट",
-        "zh": "线上报修",
-        "ko": "수리 요청 접수"
+        "ne": "मर्मत टिकट र अनुमति",
+        "zh": "报修单与入内许可",
+        "ko": "수리 접수·출입 허가"
       },
       "contextCue": {
         "en": "When someone says \"Does maintenance have permission to enter if you're out, and does this repair window work?\" (Attaching a 10-second video and stating 'no pets' plus 'spare key' lets staff fix things while you're at work.)",
-        "ja": "「Does maintenance have permission to enter if you're out, and does this repair window work?」と言われたときの返事（10秒ほどの症状動画に加え、ペットなし・合鍵使用可を意味する \"no pets\" / \"spare key\" を伝えておくと、仕事中でも立ち会いなしで修理を進めてもらえます。）",
-        "ne": "\"Does maintenance have permission to enter if you're out, and does this repair window work?\" भन्दा फर्काउने जवाफ (१० सेकेन्डको भिडियो हालेर 'no pets' र 'spare key' चलाउन मिल्ने कुरा भनिदिनुभयो भने तपाईं अफिसमै हुँदा काम बन्छ। अमेरिकामा घरको कुकुर वा बिरालो भाग्ला भनेर स्टाफले पाल्तु जनावर छ कि छैन पक्का नगरी भित्र छिर्दैनन्।)",
-        "zh": "当对方说“Does maintenance have permission to enter if you're out, and does this repair window work?”时的回应（随单附一段 10 秒故障视频，再顺嘴交代一句“no pets”（没宠物，师傅不用担心猫狗跑出门）并确认可用“spare key”，物业就能直接进门修好。）",
-        "ko": "\"Does maintenance have permission to enter if you're out, and does this repair window work?\"라고 말을 걸어왔을 때의 대답 (10초짜리 짧은 영상을 첨부하고 “no pets”와 “spare key” 사용 가능 여부를 먼저 밝혀두면, 회사에 있는 동안에도 수리가 알아서 끝나요.)"
+        "ja": "「Does maintenance have permission to enter if you're out, and does this repair window work?」と言われたときの返事（10秒の動画やペットの有無・スペアキーの使用可否を添えると、仕事中でもスムーズに直してもらえます。）",
+        "ne": "\"Does maintenance have permission to enter if you're out, and does this repair window work?\" भन्दा फर्काउने जवाफ (छोटो भिडियो र घरपालुवा जनावर नभएको जानकारी दिँदा तपाईं काममै हुँदा पनि मर्मत सकिन्छ।)",
+        "zh": "当对方说“Does maintenance have permission to enter if you're out, and does this repair window work?”时的回应（附上短视频并说明没养宠物和可用备用钥匙，就算不在家师傅也能当天帮你修好。）",
+        "ko": "\"Does maintenance have permission to enter if you're out, and does this repair window work?\"라고 말을 걸어왔을 때의 대답 (짧은 영상과 반려동물 유무, 여분 열쇠 사용 여부를 알리면 출근한 사이에도 깔끔하게 수리돼요.)"
       },
       "meaning": {
-        "en": "Confirming portal videos, entry permission & repair windows",
-        "ja": "まったく急ぎではないのですが、週末前に蝶番のきしみだけお伝えしておきたくて。",
-        "ne": "त्यस्तो इमर्जेन्सी चाहिँ होइन, विकेन्डअघि नै यो च्याँच्याँ गर्ने कब्जाको कुरा टिपाइराखौँ भनेर मात्र हो!",
-        "zh": "完全不着急，就是想在周末前先提一下，那个门轴老是吱呀响！",
-        "ko": "전혀 급한 건 아닌데, 주말 전에 문 경첩 삐걱거리는 것만 미리 알려두려고요!"
+        "en": "That repair window works, and permission to enter is fine. No rush on that squeaky hinge!",
+        "ja": "その時間帯で大丈夫です。不在時の入室も許可しますね。あと、ドアのきしみは急ぎじゃないのでいつでも構いませんよ！",
+        "ne": "त्यो मर्मतको समय ठिक छ, अनि कोठामा छिर्न अनुमति पनि छ। त्यो कराउने कब्जाको लागिचाहिँ हतार छैन है!",
+        "zh": "那个维修时间段没问题，也同意进门维修。门轴吱嘎响那个不着急！",
+        "ko": "그 수리 시간대 괜찮고요, 부재 시 출입도 동의합니다. 삐걱거리는 경첩은 급한 거 아니니 천천히 하셔도 돼요!"
       },
       "scene": "home-repair",
       "seed": 81,
@@ -2313,8 +2311,8 @@
     },
     {
       "id": "l58-p-6",
-      "en": "Can you send quick notice before the technician stops by?",
-      "spokenText": "Can you send quick notice before the technician stops by?",
+      "en": "Could you give me a little notice before the technician stops by?",
+      "spokenText": "Could you give me a little notice before the technician stops by?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Sorry for the wait! We have you down for tomorrow's morning repair window, and we'll send notice tonight.",
@@ -2324,23 +2322,23 @@
       "sectionLabel": {
         "en": "Maintenance Tickets",
         "ja": "修理依頼と入室許可",
-        "ne": "मर्मतको टिकट",
-        "zh": "线上报修",
-        "ko": "수리 요청 접수"
+        "ne": "मर्मत टिकट र अनुमति",
+        "zh": "报修单与入内许可",
+        "ko": "수리 접수·출입 허가"
       },
       "contextCue": {
         "en": "Following up politely on a quiet ticket or notice - 'Rough ETA' (estimated arrival time) is a friendly nudge without sounding impatient.",
-        "ja": "返事がない依頼の進捗を丁寧に確認する（\"rough ETA\"（おおよその到着予定）は、せっかちな印象を与えずに進捗を尋ねられる便利な表現です。角を立てずに「いつ頃になりそうですか？」と聞く日本語の感覚に近く使えます。）",
-        "ne": "जवाफ नआएको टिकट वा पूर्वखबरबारे सोधखोज गर्दा ('rough ETA' (अनुमानित आउने समय) भनेर सोध्दा हतारिएजस्तो वा रिसाएजस्तो नसुनिई मज्जाले फलोअप हुन्छ। 'Why hasn't anyone come?' भन्नुको साटो 'Just following up' भन्दा कुरा मीठो र सहज सुनिन्छ।)",
-        "zh": "礼貌催问报修进度与上门提醒（催进度时直接问“到底什么时候来”容易显得急躁，问一句“rough ETA”（大致的预计到达时间），口气温和，也能把工单重新提上日程。）",
-        "ko": "진행 상황과 사전 연락 정중히 묻기 ('언제 오세요?'라고 직설적으로 묻기보다 “rough ETA”(대략적인 예상 시각)라고 하면 재촉하는 느낌 없이 가볍게 일정을 확인할 수 있어요.)"
+        "ja": "返事がない修理依頼や事前連絡を丁寧に見直す（'rough ETA'（おおよその到着予定）を使うと、きつい印象を与えずに予定を聞けます。）",
+        "ne": "खबर नआएको मर्मत टिकट र पूर्वसूचनाबारे सोध्दा ('rough ETA' सोध्दा झर्को नमानी प्राविधिक आउने अनुमानित समय थाहा पाउन सकिन्छ।)",
+        "zh": "礼貌跟进没动静的报修单并确认提前通知（问一句 rough ETA（大致预计时间），语气温和又有效。）",
+        "ko": "소식 없는 수리 접수 건과 사전 통지 정중히 확인하기 ('rough ETA'(대략적인 예정 시간)라고 물으면 재촉하는 느낌 없이 일정을 확인할 수 있어요.)"
       },
       "meaning": {
-        "en": "Following up politely on a quiet ticket or notice",
-        "ja": "修理担当者が来る前に、ひと声ご連絡いただけますか？",
-        "ne": "टेक्निसियन आउनुअघि मलाई सानो म्यासेज वा खबर पठाइदिन मिल्छ?",
-        "zh": "维修师傅过来之前，能麻烦您提前发个消息提醒一下吗？",
-        "ko": "기사님 오시기 전에 미리 짧게 연락 주실 수 있을까요?"
+        "en": "Could you give me a little notice before the technician stops by?",
+        "ja": "修理の方が来る前に、少し事前に連絡してもらえますか？",
+        "ne": "टेक्निसियन आउनुअघि एकछिन अगाडि खबर गरिदिन मिल्छ होला?",
+        "zh": "师傅过来前能提前通知我一声吗？",
+        "ko": "기사님 오시기 전에 미리 조금만 연락 주실 수 있나요?"
       },
       "scene": "home-repair",
       "seed": 84,

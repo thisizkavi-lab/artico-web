@@ -1,6 +1,3 @@
-import { chapterLabels, socialChapterTitle, socialUnitTitle, topicLabels, unitLabels } from './social-fluency/navigationLabels.js'
-import { choices as orientationChoices, roles as orientationRoles } from './orientationProfile.js'
-import { avatarOptions, effectiveProfileAvatar, learningProfiles, normalizeAvatar, normalizeHandle, suggestedLearningRole } from './profileIdentity.js'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
@@ -18,6 +15,9 @@ import { applicationTracks, applicationResponseKey } from './applicationTracks.j
 import { publicChapterId, sourceChapterId, migrateLegacyLessonPath } from './chapterNumbers.js'
 import { landingPageCopy } from './landingCopy.js'
 import { LANGUAGE_KEY, SUPPORT_LANGUAGE_KEY, languages } from './locale.js'
+import { avatarOptions, effectiveProfileAvatar, learningProfiles, normalizeAvatar, normalizeHandle, suggestedLearningRole } from './profileIdentity.js'
+import { choices as orientationChoices, roles as orientationRoles } from './orientationProfile.js'
+import { chapterLabels, socialChapterTitle, socialUnitTitle, topicLabels, unitLabels } from './social-fluency/navigationLabels.js'
 
 test('the public root opens Landing, and explicit Home and lesson deep links survive reload', () => {
   const returning = visit(emptyLearning, '/lesson/02/practice/friend')
@@ -381,7 +381,7 @@ test('Application exercises use learner notes, not fake scores or unlocks',()=>{
   assert.doesNotMatch(ui, /locked|unlock|CEFR score|AI score/i)
 })
 
-test('The Other Half of English integrates Conversation Principles right after Vocabulary in Social Fluency', () => {
+test('The Other Half of English integrates Conversation Principles in Social Fluency', () => {
   assert.equal(applicationTracks.some(track=>track.id==='smalltalk'), false)
   assert.equal(applicationTracks.some(track=>track.id==='other-half'), false)
   assert.deepEqual(parseRoute('#/other-half'), { path:'/other-half', page:'other-half' })
@@ -514,6 +514,32 @@ test('Account keeps language, voice and appearance together and handles malforme
     assert.equal(settings.voiceGender, 'female')
     assert.equal(settings.reduceMotion, false)
   }
+})
+
+test('profile avatars are preset IDs and local handles are optional and normalizable', () => {
+  assert.equal(new Set(avatarOptions.map(([id]) => id)).size, avatarOptions.length)
+  assert.equal(normalizeAvatar('alex'), 'alex')
+  assert.equal(normalizeAvatar('https://example.com/avatar.png'), '')
+  assert.equal(normalizeHandle('  @Kavi_24  '), 'kavi_24')
+  assert.equal(normalizeHandle('  '), '')
+  assert.equal(normalizeHandle('username123456789012'), 'username123456789012')
+  for (const candidate of ['ka', '@', 'kavi 24', 'kavi.example', 'नेपाल', 'a'.repeat(21), ['kavi']]) {
+    assert.equal(normalizeHandle(candidate), null)
+  }
+})
+
+test('account learning profiles reuse Orientation goals, preserve avatar overrides, and accept an existing Orientation result', () => {
+  assert.deepEqual(learningProfiles.map(profile => profile.id), Object.keys(orientationRoles))
+  for (const { id, weights } of orientationChoices.goal) {
+    const role = suggestedLearningRole(JSON.stringify({ v: 1, goal: id }))
+    assert.equal(role, Object.keys(weights)[0])
+    assert.ok(avatarOptions.some(([avatar]) => avatar && avatar === effectiveProfileAvatar('', role)))
+    assert.equal(effectiveProfileAvatar('dan', role), 'dan')
+  }
+  const answers = { v: 1, context: ['ideas'], goal: 'exchange', voice: 'curious', friction: 'words', roleOverride: 'storyteller' }
+  assert.equal(suggestedLearningRole(JSON.stringify(answers)), 'storyteller')
+  assert.equal(suggestedLearningRole('not-json'), '')
+  assert.equal(effectiveProfileAvatar('', 'constructor'), '')
 })
 
 test('Language choices update the active language and retain a visible keyboard focus', () => {
@@ -652,6 +678,34 @@ test('Home and Learn keep distinct illustrations for the guide, courses and exam
   assert.match(directory, /<h2 lang="ja">日常会話<\/h2>/)
   assert.match(exams, /<h2 lang="en">IELTS<\/h2>/)
   assert.match(exams, /<h2 lang="en">TOEIC Listening &amp; Reading<\/h2>/)
+})
+
+test('All Social Fluency display names are concise and localized, including zero-padded chapter IDs', () => {
+  const scripts = { en: /[a-zA-Z]/, ja: /[ぁ-んァ-ヶ一-龯]/, ne: /[ऀ-ॿ]/, zh: /[一-龯]/, ko: /[가-힣]/ }
+  const catalog = JSON.parse(readFileSync(new URL('./social-fluency/catalog.json', import.meta.url)))
+  const lessons = catalog.units.flatMap(unit => unit.subunits.flatMap(group => group.lessons))
+  assert.equal(lessons.length, 145)
+  assert.equal(Object.keys(chapterLabels).length, lessons.length)
+  for (const { id: lang } of languages) {
+    const unique = new Set()
+    for (const lesson of lessons) {
+      const id = String(lesson.lessonNumber).padStart(2, '0')
+      const label = chapterLabels[lesson.lessonNumber][lang]
+      assert.match(label, scripts[lang], lang + ' chapter ' + id)
+      assert.equal(socialChapterTitle(id, lang), label)
+      assert.notEqual(label, lesson.localizedTitle[lang])
+      assert.ok(label.length <= 24 && label === label.trim() && !label.includes('…'), label)
+      unique.add(label)
+    }
+    assert.equal(unique.size, lessons.length, 'Repeated chapter name in ' + lang)
+    for (const unit of catalog.units) {
+      assert.match(unitLabels[unit.roman][lang], scripts[lang])
+      assert.equal(socialUnitTitle(unit.roman, lang), unitLabels[unit.roman][lang])
+      for (const group of unit.subunits) {
+        assert.match(topicLabels[unit.roman + '.' + group.letter][lang], scripts[lang])
+      }
+    }
+  }
 })
 
 test('Social Fluency puts Vocabulary beside search and shows short, numbered chapters without a topic level', async () => {
@@ -802,32 +856,207 @@ test('storytelling has five coherent units and fifteen distinct lessons', async 
   }
 })
 
-test('All Social Fluency display names are concise and localized, including zero-padded chapter IDs', () => {
-  const scripts = { en: /[a-zA-Z]/, ja: /[ぁ-んァ-ヶ一-龯]/, ne: /[ऀ-ॿ]/, zh: /[一-龯]/, ko: /[가-힣]/ }
-  const catalog = JSON.parse(readFileSync(new URL('./social-fluency/catalog.json', import.meta.url)))
-  const lessons = catalog.units.flatMap(unit => unit.subunits.flatMap(group => group.lessons))
-  assert.equal(lessons.length, 145)
-  assert.equal(Object.keys(chapterLabels).length, lessons.length)
-  for (const { id: lang } of languages) {
-    const unique = new Set()
-    for (const lesson of lessons) {
-      const id = String(lesson.lessonNumber).padStart(2, '0')
-      const label = chapterLabels[lesson.lessonNumber][lang]
-      assert.match(label, scripts[lang], lang + ' chapter ' + id)
-      assert.equal(socialChapterTitle(id, lang), label)
-      assert.notEqual(label, lesson.localizedTitle[lang])
-      assert.ok(label.length <= 24 && label === label.trim() && !label.includes('…'), label)
-      unique.add(label)
+test('Home preserves the exact learning activity while the learner visits guidance, settings and directories', async t => {
+  const { load, render } = await learningRenderer(t)
+  const { default: Home } = await load('Home')
+  for (const path of ['/lesson/03/practice?line=l3-st-1', '/foundation/letters/study',
+    '/application/presentations/08/practice', '/lesson/146/study/03']) {
+    const learned = visit(emptyLearning, path)
+    for (const other of ['/home', '/foundation/orientation/study', '/foundation/how-it-works/practice',
+      '/progress?review', '/saved', '/courses', '/courses?application', '/account']) {
+      assert.equal(visit(learned, other).last, path, other)
     }
-    assert.equal(unique.size, lessons.length, 'Repeated chapter name in ' + lang)
-    for (const unit of catalog.units) {
-      assert.match(unitLabels[unit.roman][lang], scripts[lang])
-      assert.equal(socialUnitTitle(unit.roman, lang), unitLabels[unit.roman][lang])
-      for (const group of unit.subunits) {
-        assert.match(topicLabels[unit.roman + '.' + group.letter][lang], scripts[lang])
-      }
-    }
+    const restored = sanitizeLearning(JSON.parse(JSON.stringify(learned)))
+    assert.equal(restored.last, path)
+    const home = render(Home, { learning: restored })
+    assert.ok(home.includes('href="#' + path + '"'), path)
+    assert.match(home, /Continue learning/)
+    assert.doesNotMatch(home, /Take the tour/)
+    assert.match(home, /class="ah-row" href="#\/foundation\/orientation\/study"/)
+    assert.match(home, /<strong>Orientation<\/strong><span>How artico works<\/span>/)
   }
+  assert.equal(sanitizeLearning({ ...emptyLearning, last: 'https://external.test' }).last, null)
+  const fresh = render(Home, { learning: emptyLearning })
+  assert.doesNotMatch(fresh, /#\/progress\?review/)
+  for (const track of ['foundation', 'social', 'application'])
+    assert.ok(fresh.includes('href="#/courses?' + track + '"'))
+  assert.match(fresh, /<h2>Orientation<\/h2>/)
+  const continuing = render(Home, { learning: visit(emptyLearning, '/foundation/how-it-works/study') })
+  assert.match(continuing, /class="ah-row" href="#\/foundation\/how-it-works\/study"/)
+  assert.match(continuing, /<strong>Orientation<\/strong><span>Continue the tour<\/span>/)
+})
+
+test('Practice and quiz bookmarks restore only the matching activity, not unrelated or corrupt state', async t => {
+  const original = globalThis.window
+  const storage = new Map()
+  globalThis.window = { localStorage: {
+    getItem: key => storage.get(key), setItem: (key,value) => storage.set(key,value), removeItem: key => storage.delete(key),
+  } }
+  t.after(() => { if (original === undefined) delete globalThis.window; else globalThis.window = original })
+  const { rememberPractice, rememberQuiz, quizPlace, resumePath } = await import('./social-fluency/lib/resume.js')
+  rememberPractice(2, null, 'l2-st-9')
+  assert.equal(resumePath('/lesson/02/practice'), '/lesson/02/practice?line=l2-st-9')
+  assert.equal(resumePath('/lesson/02/practice?line=l2-st-1'), '/lesson/02/practice?line=l2-st-1')
+  assert.equal(resumePath('/lesson/01/practice'), '/lesson/01/practice')
+  const questions = ['q1', 'q2'].map(id => ({id,options:['a','b','c']}))
+  rememberQuiz(2, questions, 1, {0:2}, false)
+  assert.deepEqual(quizPlace(2, questions), {currentIndex:1, answers:{0:2}})
+  assert.equal(quizPlace(2, [...questions].reverse()), null)
+  assert.equal(quizPlace(1, questions), null)
+  rememberQuiz(2, questions, 1, {0:99}, false)
+  assert.equal(quizPlace(2, questions), null)
+  rememberQuiz(2, questions, 1, {0:1,1:2}, true)
+  assert.equal(quizPlace(2, questions), null)
+  storage.set('artico.social.resume.v1.practice', '{bad')
+  assert.equal(resumePath('/lesson/02/practice'), '/lesson/02/practice')
+})
+
+test('Study voice selects only a verified transcript, with fallback and unchanged dialogue cast', async t => {
+  const { createServer } = await import('vite')
+  const vite = await createServer({ appType:'custom', server:{middlewareMode:true,hmr:false}, logLevel:'error' })
+  const previousFetch = globalThis.fetch
+  t.after(async () => { globalThis.fetch = previousFetch; await vite.close() })
+  const { loadRecordingGroup, recordedClip } = await vite.ssrLoadModule('/src/web/recordedCourseAudio.ts')
+  const clip = letter => 'clips/aa/' + letter.repeat(24) + '-' + letter.repeat(12) + '.mp3'
+  const original = ['Good, thanks!',clip('a'),1.2]
+  const alt = ['Good, thanks!',clip('b'),1.3]
+  const invalid = ['Not the same sentence.',clip('c'),1.4]
+  globalThis.fetch = async () => ({ ok:true, json:async () => ({ schema:1, complete:true, clips:{
+    'l1-st-6': original, 'l1-st-6__male': alt, 'l1-st-6__female':invalid,
+    'l1-c1-t2':original, 'l1-c1-t2__male':alt, 'l1-st-8':original,
+  }}) })
+  const group = 'lesson-001'
+  await loadRecordingGroup(group)
+  const resolve = (key, gender) => recordedClip(group,key,original[0],gender)
+  const selected = resolve('l1-st-6','male')
+  assert.ok(selected.url.endsWith(alt[1]))
+  assert.ok(selected.fallbackUrl.endsWith(original[1]))
+  assert.ok(recordedClip(group,'l1-st-6',undefined,'female').url.endsWith(original[1]))
+  assert.ok(recordedClip(group,'l1-st-6',undefined,'male').url.endsWith(alt[1]))
+  assert.ok(resolve('l1-st-6','female').url.endsWith(original[1]))
+  assert.ok(resolve('l1-st-8','male').url.endsWith(original[1]))
+  assert.ok(resolve('l1-c1-t2','male').url.endsWith(original[1]))
+  assert.equal(recordedClip(group,'l1-st-6','Different text','male'),null)
+})
+
+test('Home recommends actual due reviews, planned lessons, or a distinct practice task', async () => {
+  const { activityKey, currentHomePlan, homeStudyAction, previouslyOpened } = await import('./homeOverview.js')
+  const { dayKey, initialPlan, shift } = await import('./planner/schedule.js')
+  const today = dayKey()
+  const plan = { ...initialPlan({}, today), level: 1, target: 'explore', done: { 2: today, 3: today, 4: today },
+    slots: Array(7).fill({ time: '18:15', minutes: 20 }) }
+  const overview = currentHomePlan(plan, today)
+  assert.equal(overview.lesson, 42)
+  assert.equal(overview.upcoming.key, today)
+  assert.equal(overview.isToday, true)
+  assert.equal(currentHomePlan({ ...plan, exceptions: { [today]: null } }, today).upcoming.key, shift(today, 1))
+  const describe = path => {
+    if (!path || path.includes('/orientation/')) return null
+    const route = parseRoute('#' + path)
+    return { key: activityKey(route), route, href: '#' + path }
+  }
+  const featured = describe('/lesson/41/study')
+  const samePractice = describe('/lesson/41/practice')
+  assert.deepEqual(homeStudyAction({ due: ['l1-phrase'], plan: overview, featured }),
+    { kind: 'review', href: '#/progress?review', count: 1 })
+  assert.deepEqual(homeStudyAction({ due: [], plan: overview, featured }),
+    { kind: 'plan', href: '#/lesson/42/study', lesson: 42 })
+  assert.equal(homeStudyAction({ due: [], plan: overview, featured: describe('/lesson/42/study') }).href, '#/lesson/42/practice')
+  assert.deepEqual(homeStudyAction({ due: [], featured }), { kind: 'practice', href: samePractice.href, lesson: 41 })
+  assert.deepEqual(homeStudyAction({ due: [], featured: samePractice }), { kind: 'vocabulary', href: '#/lesson/146/study' })
+  assert.equal(homeStudyAction({ due: [], practicedLesson: 145 }).href, '#/lesson/145/practice')
+  assert.equal(homeStudyAction({ due: [] }).href, '#/lesson/01/practice')
+  const words = previouslyOpened({ lastPractice: '/lesson/01/practice', positions: {
+    '/lesson/01/study': 10, '/lesson/41/practice': 4, '/lesson/42/study': 52,
+    '/foundation/orientation/study': 40, '/foundation/letters/study': 35, '/lesson/02/study': 92,
+  } }, describe, featured, '#/lesson/42/study')
+  assert.deepEqual(words.map(x => x.href), ['#/lesson/01/practice', '#/lesson/02/study', '#/foundation/letters/study'])
+})
+
+test('Home puts real daily study first, then localized tools and compact shortcuts without duplicate activity', async (t) => {
+  const { load, render, createElement } = await learningRenderer(t)
+  const { default: Home } = await load('Home')
+  const { LanguageProvider } = await load('Language')
+  const { homeCopy } = await import('./homeOverview.js')
+  const storage = new Map()
+  globalThis.window = { localStorage: { getItem: key => storage.get(key) ?? null } }
+  const model = { ...emptyLearning, last: '/lesson/41/study', lastPractice: '/lesson/01/practice',
+    positions: { '/lesson/01/study': 115, '/lesson/42/study': 220, '/lesson/41/practice': 1 } }
+  const qualify = html => [...html.matchAll(/href="([^"]+)"/g)].map(m => m[1])
+  for (const lang of ['en','ja','ne','zh','ko']) {
+    storage.set(LANGUAGE_KEY, lang)
+    const copy = homeCopy(lang)
+    const fresh = render(LanguageProvider, null, createElement(Home))
+    const returning = render(LanguageProvider, null, createElement(Home, { learning: model }))
+    for (const html of [fresh, returning]) {
+      assert.match(html, /id="ah-today-title"/)
+      assert.match(html, /data-study-next="practice"/)
+      assert.match(html, /class="ah-course-links"/)
+      for (const key of ['explore','sayOne','toolkit']) assert.ok(html.includes(copy[key]), lang + ':' + key)
+      const links = qualify(html)
+      for (const href of ['#/courses?foundation', '#/courses?social', '#/courses?application']) assert.equal(links.filter(link => link === href).length, 1)
+      assert.equal(new Set(links).size, links.length, lang + ' has redundant links')
+    }
+    assert.doesNotMatch(fresh, /id="ah-previous-title"|#\/progress\?review/)
+    assert.doesNotMatch(returning, /id="ah-previous-title"|ah-history/)
+    assert.ok(returning.includes(socialChapterTitle(41, lang)))
+    for (const href of ['#/lesson/41/study','#/lesson/41/practice','#/lesson/146/study','#/progress'])
+      assert.ok(qualify(returning).includes(href), lang + ':' + href)
+    assert.ok(!qualify(returning).includes('#/lesson/01/study'))
+    assert.ok(!qualify(returning).includes('#/lesson/01/practice'))
+    assert.ok(!qualify(returning).includes('#/lesson/42/study'))
+  }
+})
+
+test('Home greetings follow local time at morning, midday, evening and overnight boundaries', async () => {
+  const { greetingPeriod, homeGreeting } = await import('./homeGreeting.js')
+  assert.deepEqual([0,4,5,11,12,17,18,22,23,-1,NaN].map(greetingPeriod),
+    ['neutral','neutral','morning','morning','afternoon','afternoon','evening','evening','neutral','neutral','neutral'])
+  const speak = input => Object.values(homeGreeting(input)).join('')
+  const names = { en: 'Amara', ja: '玲奈', ne: 'कवी', zh: '小文', ko: '유진' }
+  const local = {
+    en: ['Good morning, Amara.', 'Good afternoon, Amara.', 'Good evening, Amara.', 'Welcome back, Amara.'],
+    ja: ['玲奈さん、おはようございます', '玲奈さん、こんにちは', '玲奈さん、こんばんは', '玲奈さん、おかえりなさい'],
+    ne: ['शुभ प्रभात, कवी।', 'नमस्कार, कवी।', 'शुभ साँझ, कवी।', 'फेरि स्वागत छ, कवी।'],
+    zh: ['早上好，小文', '下午好，小文', '晚上好，小文', '欢迎回来，小文'],
+    ko: ['유진님, 좋은 아침이에요.', '유진님, 안녕하세요.', '유진님, 좋은 저녁이에요.', '유진님, 다시 오신 걸 환영해요.'],
+  }
+  for (const [lang, name] of Object.entries(names)) {
+    for (const [i, period] of ['morning','afternoon','evening','neutral'].entries())
+      assert.equal(speak({ lang, name, period, firstVisit:false }), local[lang][i])
+    assert.equal(speak({ lang, name, period:'afternoon', firstVisit:true }), local[lang][1])
+    assert.equal(speak({ lang, name, period:'morning', afterBreak:true }), local[lang][3])
+  }
+  assert.equal(speak({ lang:'en', period:'evening', firstVisit:true }), 'Welcome to artico.')
+  assert.equal(speak({ lang:'en', name:'Amara', period:'neutral', firstVisit:true }), 'Welcome to artico, Amara.')
+  assert.equal(speak({ lang:'en', period:'neutral', firstVisit:false }), 'Welcome back.')
+  assert.equal(speak({ lang:'en', period:'morning', firstVisit:false }), 'Good morning.')
+  for (const name of ['Guest','  ＧＵＥＳＴ ', 'ゲスト', 'अतिथि', '访客', '게스트'])
+    assert.equal(speak({ lang:'en', name, period:'evening' }), 'Good evening.')
+  assert.equal(speak({ lang:'ko', name:'유진님', period:'morning' }), local.ko[0])
+  assert.equal(speak({ lang:'ja', name:'玲奈さん', period:'morning' }), local.ja[0])
+  assert.equal(homeGreeting({ lang:'en', name:'  माया  देउबा🇳🇵  ❤️  ', period:'morning' }).name, 'माया  देउबा🇳🇵  ❤️')
+  assert.equal(homeGreeting({ lang:'en', name:'A\u202eB\u0000C', period:'morning' }).name, 'AB C')
+  assert.equal(homeGreeting({ lang:'en', name: 'A'.repeat(31) + '🙂', period:'morning' }).name, 'A'.repeat(31))
+})
+
+test('Home’s welcome back stays stable on the first day after a break without a time-of-day shuffle', async () => {
+  const { homeClock, homeVisit } = await import('./homeGreeting.js')
+  const same = { day:'2026-12-16', afterBreak:false }
+  assert.equal(homeVisit(same, '2026-12-16'), same)
+  assert.deepEqual(homeVisit(null, '2026-12-16'), same)
+  assert.deepEqual(homeVisit({ day:'2026-12-17', afterBreak:true }, '2026-12-16'), same)
+  assert.deepEqual(homeVisit({ day:'2026-12-13', afterBreak:false }, '2026-12-16'), { ...same, afterBreak:true })
+  assert.deepEqual(homeVisit({ day:'2026-12-14', afterBreak:false }, '2026-12-16'), same)
+  assert.deepEqual(homeVisit({ day:'invalid', afterBreak:'true' }, '2026-12-16'), same)
+  const before = homeClock(new Date(2026,11,16,11,59), { visit:{ ...same, afterBreak:true } })
+  assert.equal(homeClock(new Date(2026,11,16,11,59,45), before), before)
+  const noon = homeClock(new Date(2026,11,16,12), before)
+  assert.equal(noon.period, 'afternoon')
+  assert.equal(noon.visit, before.visit)
+  const tomorrow = homeClock(new Date(2026,11,17,0), noon)
+  assert.equal(tomorrow.period, 'neutral')
+  assert.deepEqual(tomorrow.visit, { day:'2026-12-17', afterBreak:false })
 })
 
 test('Only the Social Fluency picker exposes localized Parts 1–5 while the Roman curriculum keys stay intact', async () => {

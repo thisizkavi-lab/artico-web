@@ -821,86 +821,86 @@
             "ko": "장면 01"
           },
           "setting": {
-            "en": "Friday evening at a neighborhood restaurant. Sam meets Minho for a belated birthday dinner and shares big engagement news before celebrating Minho's promotion.",
-            "ja": "金曜の夜、近所のレストランでのひと幕です。遅ればせながらの誕生日ディナーで集まったサムとミンホ。サムが婚約のサプライズ報告をして、さらにミンホの昇進もお祝いします。",
-            "ne": "शुक्रबार बेलुका टोलकै एउटा रेस्टुरेन्टमा। स्याम ढिला भएको बर्थडे डिनरका लागि मिन्होलाई भेट्छन्, आफ्नो इन्गेजमेन्टको खबर सुनाउँछन् अनि मिन्होको प्रमोसन पनि मनाउँछन्।",
-            "zh": "周五傍晚，附近一家小馆子里。Sam 约 Minho 补吃生日饭，先分享了自己订婚的喜讯，接着又祝贺 Minho 升职。",
-            "ko": "금요일 저녁, 동네 식당에서 민호와 샘이 만났어요. 샘이 민호의 생일을 뒤늦게 챙겨 주러 나온 자리에서 깜짝 약혼 소식을 전하고, 민호의 승진까지 함께 축하해요."
+            "en": "Friday evening at a neighborhood restaurant. Sam meets Minho to celebrate his belated birthday and promotion, and Minho spots a ring on Sam's hand.",
+            "ja": "金曜日の夜、近所のレストランにて。遅れた誕生日と昇進のお祝いにサムがミンホと会うと、ミンホがサムの指の指輪に気づく。",
+            "ne": "शुक्रबार साँझ टोलकै एउटा रेस्टुरेन्टमा। ढिलो भएको जन्मदिन र बढुवाको खुसियाली मनाउन साम मिन्होलाई भेट्छन्, र मिन्होले सामको हातमा औँठी देख्छन्।",
+            "zh": "周五晚上，在街区一家餐厅里。山姆和民浩见面补祝生日和升职，民浩注意到了山姆手上的戒指。",
+            "ko": "금요일 저녁 동네 식당. 샘은 늦은 생일과 승진을 축하하려고 민호를 만나고, 민호는 샘의 손에 끼워진 반지를 발견한다."
           },
           "turns": [
             {
               "id": "l39-c1-t1",
               "who": "Sam",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Happy belated birthday! Plus look - we got engaged!",
-              "spokenText": "Happy belated birthday! Plus look, we got engaged!",
+              "en": "Happy belated birthday! And huge congrats on the promotion, too.",
+              "spokenText": "Happy belated birthday! And huge congrats on the promotion, too.",
               "highlights": [
                 "Happy belated birthday!",
-                "engaged"
+                "huge congrats on the promotion"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Happy belated birthday! Plus look - we got engaged!",
-                "ja": "遅くなっちゃったけど、お誕生日おめでとう！それから見て、婚約したんだ！",
-                "ne": "अलि ढिला भए नि ह्याप्पी बर्थडे! अनि हेर त, हाम्रो इन्गेजमेन्ट भयो!",
-                "zh": "迟来的生日快乐！对了快看，我们订婚啦！",
-                "ko": "늦었지만 생일 축하해! 그리고 이거 봐, 우리 약혼했어!"
+                "en": "Happy belated birthday! And huge congrats on the promotion, too.",
+                "ja": "遅くなったけどお誕生日おめでとう！それと昇進も本当におめでとう！",
+                "ne": "ढिलो भए पनि जन्मदिनको शुभकामना! अनि बढुवाको पनि धेरैधेरै बधाई छ है।",
+                "zh": "迟来的生日快乐！还有，升职也太恭喜你啦！",
+                "ko": "늦었지만 생일 축하해! 그리고 승진도 진짜 너무 축하해!"
               }
             },
             {
               "id": "l39-c1-t2",
               "who": "Minho",
-              "avatar": "dan",
               "side": "right",
               "speakerIndex": 1,
-              "en": "No way! Congrats, I'm so happy for you guys!",
-              "spokenText": "No way! Congrats, I'm so happy for you guys!",
+              "en": "Aw, thank you! Wait... is that a ring? Did you guys get engaged?!",
+              "spokenText": "Aw, thank you! Wait... is that a ring? Did you guys get engaged?!",
               "highlights": [
-                "No way! Congrats, I'm so happy for you guys!"
+                "engaged"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "No way! Congrats, I'm so happy for you guys!",
-                "ja": "うそでしょ！おめでとう、本当にうれしいよ！",
-                "ne": "ए साँच्चै?! धेरै बधाई छ है, तिमीहरू दुवैका लागि एकदम खुसी लाग्यो!",
-                "zh": "真的假的！恭喜恭喜，真替你们高兴！",
-                "ko": "말도 안 돼! 축하해, 너희 둘 소식에 내가 다 너무 기뻐!"
+                "en": "Aw, thank you! Wait... is that a ring? Did you guys get engaged?!",
+                "ja": "わあ、ありがとう！……え、ちょっと待って、それ指輪？もしかして婚約したの？！",
+                "ne": "अरे, थ्याङ्क्स! पख... त्यो औँठी हो? तिमीहरूले इन्गेजमेन्ट गर्‍यौ कि क्या हो?!",
+                "zh": "哇，谢谢！等等……那是戒指吗？你们订婚啦？！",
+                "ko": "아유, 고마워! 어… 잠깐만, 그거 반지야? 너희 약혼한 거야?!"
               }
             },
             {
               "id": "l39-c1-t3",
               "who": "Sam",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Thank you! And huge congrats on the promotion too!",
-              "spokenText": "Thank you! And huge congrats on the promotion too!",
-              "highlights": [
-                "huge congrats on the promotion"
-              ],
+              "en": "Haha, yes! Last weekend. I was trying not to steal your thunder!",
+              "spokenText": "Haha, yes! Last weekend. I was trying not to steal your thunder!",
+              "highlights": [],
+              "avatar": "sam",
               "meaning": {
-                "en": "Thank you! And huge congrats on the promotion too!",
-                "ja": "ありがとう！そっちも昇進、本当におめでとう！",
-                "ne": "थ्याङ्क्स! अनि तिम्रो प्रमोसनको पनि धेरैधेरै बधाई छ ल!",
-                "zh": "谢谢！也恭喜你升职啊，太棒了！",
-                "ko": "고마워! 그리고 너 승진한 것도 진심으로 축하해!"
+                "en": "Haha, yes! Last weekend. I was trying not to steal your thunder!",
+                "ja": "はは、そうなの！先週末にね。君のお祝いの邪魔しちゃ悪いなと思って！",
+                "ne": "हाहा, हो नि! अघिल्लो विकेन्डमा। तिम्रो खुसीमा मेरो कुराले छाया नपारोस् भनेर चुप लागेको नि!",
+                "zh": "哈哈，对啊！上周末刚订的。本来不想抢你风头的！",
+                "ko": "하하, 응! 지난 주말에. 오늘 주인공 자리 뺏기 싫어서 조용히 있으려고 했지!"
               }
             },
             {
               "id": "l39-c1-t4",
               "who": "Minho",
-              "avatar": "dan",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Thanks! Dinner's on me tonight to celebrate.",
-              "spokenText": "Thanks! Dinner's on me tonight to celebrate.",
-              "highlights": [],
+              "en": "No way! Congrats, I'm so happy for you guys! Dinner's on me tonight.",
+              "spokenText": "No way! Congrats, I'm so happy for you guys! Dinner's on me tonight.",
+              "highlights": [
+                "No way! Congrats, I'm so happy for you guys!"
+              ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Thanks! Dinner's on me tonight to celebrate.",
-                "ja": "ありがとう！お祝いだから、今夜のディナーはおごるよ。",
-                "ne": "थ्याङ्क्स! यो खुसीमा आजको डिनर चाहिँ मेरो तर्फबाट है।",
-                "zh": "谢啦！今晚这顿我请，好好庆祝一下。",
-                "ko": "고마워! 기념으로 오늘 저녁은 내가 쏠게."
+                "en": "No way! Congrats, I'm so happy for you guys! Dinner's on me tonight.",
+                "ja": "うそ、マジで？！おめでとう、こっちまで嬉しくなるよ！今夜のご飯は僕のおごりね。",
+                "ne": "साँच्चै हो र?! बधाई छ, तिमीहरूका लागि म एकदमै खुसी छु! आजको डिनर मेरो तर्फबाट।",
+                "zh": "不是吧！恭喜恭喜，真为你们开心！今晚这顿我请。",
+                "ko": "대박! 축하해, 진짜 너무 잘됐다! 오늘 저녁은 내가 쏠게."
               }
             }
           ]
@@ -1078,14 +1078,14 @@
               "prompts": [
                 {
                   "id": "l39-p-3",
-                  "en": "Can I open this gift bag right now?",
-                  "spokenText": "Can I open this gift bag right now?",
+                  "en": "Aw, thank you! Can I open it right now?",
+                  "spokenText": "Aw, thank you! Can I open it right now?",
                   "meaning": {
-                    "en": "Encouraging someone to open a gift right away",
-                    "ja": "このギフトバッグ、今開けてもいい？",
-                    "ne": "यो गिफ्ट ब्याग अहिले नै खोलूँ?",
-                    "zh": "我现在就能打开这个礼品袋吗？",
-                    "ko": "이 쇼핑백 지금 바로 열어 봐도 될까요?"
+                    "en": "Aw, thank you! Can I open it right now?",
+                    "ja": "わあ、ありがとう！今すぐ開けてもいい？",
+                    "ne": "ओहो, थ्याङ्क्स है! अहिले नै खोली हेरूँ?",
+                    "zh": "哇，谢谢你！我现在就能拆开看吗？",
+                    "ko": "우와, 고마워! 지금 바로 열어봐도 돼?"
                   }
                 }
               ],
@@ -2521,8 +2521,8 @@
     },
     {
       "id": "l39-p-3",
-      "en": "Can I open this gift bag right now?",
-      "spokenText": "Can I open this gift bag right now?",
+      "en": "Aw, thank you! Can I open it right now?",
+      "spokenText": "Aw, thank you! Can I open it right now?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Of course, go right ahead - hope you like it!",
@@ -2532,23 +2532,23 @@
       "sectionLabel": {
         "en": "Gifts & Card Notes",
         "ja": "プレゼントとカード",
-        "ne": "गिफ्ट र कार्ड नोट",
-        "zh": "送礼与写贺卡",
-        "ko": "선물과 카드 메시지"
+        "ne": "उपहार र कार्ड सन्देश",
+        "zh": "送礼与贺卡祝福",
+        "ko": "선물 전달과 카드 메시지"
       },
       "contextCue": {
         "en": "Encouraging someone to open a gift right away",
-        "ja": "プレゼントをその場で開けてもらう",
-        "ne": "गिफ्ट तुरुन्तै खोल्न साथीलाई हौस्याउँदा",
-        "zh": "让对方当面直接拆开礼物",
-        "ko": "선물을 지금 열어 보라고 권하기"
+        "ja": "「今開けてもいい？」に笑顔でOKする",
+        "ne": "अहिल्यै खोलौँ भन्दा खुसीसाथ अनुमति दिँदा",
+        "zh": "笑着鼓励对方当场拆开礼物",
+        "ko": "지금 열어 봐도 되냐고 물을 때 기분 좋게 답하기"
       },
       "meaning": {
-        "en": "Encouraging someone to open a gift right away",
-        "ja": "このギフトバッグ、今開けてもいい？",
-        "ne": "यो गिफ्ट ब्याग अहिले नै खोलूँ?",
-        "zh": "我现在就能打开这个礼品袋吗？",
-        "ko": "이 쇼핑백 지금 바로 열어 봐도 될까요?"
+        "en": "Aw, thank you! Can I open it right now?",
+        "ja": "わあ、ありがとう！今すぐ開けてもいい？",
+        "ne": "ओहो, थ्याङ्क्स है! अहिले नै खोली हेरूँ?",
+        "zh": "哇，谢谢你！我现在就能拆开看吗？",
+        "ko": "우와, 고마워! 지금 바로 열어봐도 돼?"
       },
       "scene": "celebration-gift",
       "seed": 71,

@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Soccer61Context,soccer61Terms} from './Soccer61Context'
+import {soccer61Motion} from './soccer61Motion'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -2134,5 +2137,8 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of soccer61Terms) LESSON_VECTORS[term]=()=> <Soccer61Context term={term}/>
+for (const [term,scene] of Object.entries(soccer61Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

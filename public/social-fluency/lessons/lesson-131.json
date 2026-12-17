@@ -188,21 +188,21 @@
                 },
                 {
                   "id": "l131-st-ex-4",
-                  "en": "Ooh, don't leave me hanging - what did they say?",
-                  "spokenText": "Ooh, don't leave me hanging, what did they say?",
+                  "en": "Ooh, don't leave me hanging! Tell me!",
+                  "spokenText": "Ooh, don't leave me hanging! Tell me!",
                   "tag": {
                     "en": "Hooked",
-                    "ja": "続きをせかす",
-                    "ne": "सुन्न हतारिएको",
-                    "zh": "急着追问",
-                    "ko": "완전 몰입"
+                    "ja": "焦らさないで",
+                    "ne": "कौतूहल",
+                    "zh": "别吊胃口",
+                    "ko": "궁금 폭발"
                   },
                   "meaning": {
-                    "en": "Beat 1: The 3-second hook & listener green light",
-                    "ja": "ちょっと焦らさないでよ、なんて言われたの？",
-                    "ne": "ओहो, सस्पेन्समा नराख न, उसले के भन्यो?",
-                    "zh": "哎呀，别卖关子了，那人说什么了？",
-                    "ko": "오, 뜸 들이지 말고 빨리요! 뭐라고 했는데요?"
+                    "en": "Ooh, don't leave me hanging! Tell me!",
+                    "ja": "えー、そこで止めないでよ！教えてってば！",
+                    "ne": "ओहो, बीचैमा नअड्काऊ न! भन न भन!",
+                    "zh": "哎呀，别吊我胃口啊！快说快说！",
+                    "ko": "아, 거기서 끊지 말고 빨리 말해줘요!"
                   }
                 }
               ],
@@ -241,14 +241,14 @@
               "prompts": [
                 {
                   "id": "l131-p-1",
-                  "en": "Wait, why are you smiling at your phone?",
-                  "spokenText": "Wait, why are you smiling at your phone?",
+                  "en": "Wait, what happened at the coffee shop?",
+                  "spokenText": "Wait, what happened at the coffee shop?",
                   "meaning": {
-                    "en": "Beat 2: Setting a live scene in spoken present tense",
-                    "ja": "あれ、なんでスマホ見てニヤニヤしてるの？",
-                    "ne": "ए, फोन हेरेर किन एक्लै मुसुमुसु हाँसिराछौ?",
-                    "zh": "诶，你对着手机乐什么呢？",
-                    "ko": "잠깐만요, 휴대폰 보면서 왜 그렇게 웃으세요?"
+                    "en": "Wait, what happened at the coffee shop?",
+                    "ja": "ちょっと待って、カフェで何があったの？",
+                    "ne": "पख, कफी सपमा के भयो र?",
+                    "zh": "等等，咖啡店里到底出啥事了？",
+                    "ko": "잠깐만요, 커피숍에서 무슨 일 있었는데요?"
                   }
                 },
                 {
@@ -305,21 +305,21 @@
                 },
                 {
                   "id": "l131-st-ex-1",
-                  "en": "And in my head I'm like, wait, is this real?",
-                  "spokenText": "And in my head I'm like, wait, is this real?",
+                  "en": "So I'm standing there like, wait, is this real?",
+                  "spokenText": "So I'm standing there like, wait, is this real?",
                   "tag": {
                     "en": "Inner thought",
                     "ja": "心の声",
-                    "ne": "मनको कुरा",
-                    "zh": "内心戏",
-                    "ko": "속마음 중계"
+                    "ne": "मनको सोच",
+                    "zh": "内心OS",
+                    "ko": "속마음 재현"
                   },
                   "meaning": {
-                    "en": "Beat 2: Setting a live scene in spoken present tense",
-                    "ja": "そしたら頭の中で「え、これ現実？」って思ってさ。",
-                    "ne": "अनि म मनमनै भनिराछु, हैन, यो साँच्चै हो र?",
-                    "zh": "我心里就在想，等等，这是真的吗？",
-                    "ko": "속으로 '잠깐, 이거 진짜인가?' 싶더라고요."
+                    "en": "So I'm standing there like, wait, is this real?",
+                    "ja": "で、私そこに突っ立ったまま「え、これ現実？」って感じになってさ。",
+                    "ne": "अनि म त त्यहाँ उभिएर ‘पख, यो साँच्चै हो र?’ भनेर हेरेको हेर्‍यै भएँ।",
+                    "zh": "我当时就站在那儿傻眼了，心想：不是吧，来真的啊？",
+                    "ko": "그래서 내가 거기 서서 '잠깐만, 이거 실화야?' 이러고 있었잖아요."
                   }
                 }
               ],
@@ -486,74 +486,75 @@
             {
               "id": "l131-c1-t1",
               "who": "Mei",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Okay, so get this - wildest subway commute just now!",
-              "spokenText": "Okay, so get this, wildest subway commute just now!",
+              "en": "Okay, so get this. The weirdest thing just happened on the train.",
+              "spokenText": "Okay, so get this. The weirdest thing just happened on the train.",
               "highlights": [
                 "Okay, so get this"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Okay, so get this - wildest subway commute just now!",
-                "ja": "ちょっと聞いてください、今朝の地下鉄でとんでもないことがあったんです！",
-                "ne": "ल सुन त, भर्खर सबवे ट्रेनमा आउँदा कस्तो अचम्मको कुरा भयो!",
-                "zh": "诶，跟你说个绝的，刚才坐地铁简直离谱！",
-                "ko": "있잖아요, 이것 좀 들어보세요! 방금 출근길 지하철에서 역대급 일이 있었어요!"
+                "en": "Okay, so get this. The weirdest thing just happened on the train.",
+                "ja": "ねえ聞いてよ。さっき電車でめちゃくちゃ変なことが起きたの。",
+                "ne": "ल सुन्नुस् त। अघि ट्रेनमा एउटा कस्तो अचम्मको घटना भयो नि।",
+                "zh": "哎，跟你说个事儿。刚才地铁上发生了件巨离谱的事。",
+                "ko": "저기요, 이거 좀 들어봐요. 방금 지하철에서 진짜 황당한 일이 있었어요."
               }
             },
             {
               "id": "l131-c1-t2",
               "who": "Sam",
-              "avatar": "sam",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Haha wait, what happened at the station?",
-              "spokenText": "Haha wait, what happened at the station?",
-              "highlights": [],
+              "en": "Wait, tell me everything! What happened?",
+              "spokenText": "Wait, tell me everything! What happened?",
+              "highlights": [
+                "Wait, tell me everything"
+              ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Haha wait, what happened at the station?",
-                "ja": "あはは、待ってください、駅で何があったんですか？",
-                "ne": "हाहा भन त, स्टेसनमा के भयो र?",
-                "zh": "哈哈快说，地铁站发生什么了？",
-                "ko": "하하 아니, 역에서 무슨 일 있었는데요?"
+                "en": "Wait, tell me everything! What happened?",
+                "ja": "え、なにそれ全部教えて！どうしたの？",
+                "ne": "पख, सबै भन्नुस् त! के भयो र?",
+                "zh": "快快快，细说！怎么了？",
+                "ko": "어머, 다 말해봐요! 무슨 일 있었는데요?"
               }
             },
             {
               "id": "l131-c1-t3",
               "who": "Mei",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "So I walk in, right, and all of a sudden a pug steals a bagel!",
-              "spokenText": "So I walk in, right, and all of a sudden a pug steals a bagel!",
+              "en": "So I'm standing there, right, and all of a sudden a pug grabs this guy's bagel!",
+              "spokenText": "So I'm standing there, right, and all of a sudden a pug grabs this guy's bagel!",
               "highlights": [
-                "So I walk in, right, and",
                 "all of a sudden"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "So I walk in, right, and all of a sudden a pug steals a bagel!",
-                "ja": "それで駅に入ったんですよ、そしたら急にパグがベーグルを奪っていったんです！",
-                "ne": "अनि म भित्र पस्छु नि, एक्कासि एउटा पग कुकुरले त बेगल ब्रेड नै खोसेर भाग्यो!",
-                "zh": "我刚走进去，你知道吧，突然一只巴哥犬直接叼走了一个贝果！",
-                "ko": "제가 안으로 딱 들어가잖아요, 그런데 갑자기 퍼그 한 마리가 베이글을 훔쳐 가는 거예요!"
+                "en": "So I'm standing there, right, and all of a sudden a pug grabs this guy's bagel!",
+                "ja": "で、私が立ってたじゃない、そしたら急にパグが隣の男の人のベーグルをパクッと奪ったの！",
+                "ne": "म त्यहाँ उभिरहेकी थिएँ नि, अनि एक्कासी एउटा पग कुकुरले एकजना दाइको बेगल झ्याप्पै खोस्यो!",
+                "zh": "我就站在那儿嘛，结果突然蹿出只巴哥犬，一口把旁边一大哥的贝果给叼走了！",
+                "ko": "내가 거기 서 있었는데, 갑자기 퍼그 한 마리가 어떤 남자분 베이글을 낚아챈 거예요!"
               }
             },
             {
               "id": "l131-c1-t4",
               "who": "Sam",
-              "avatar": "sam",
               "side": "right",
               "speakerIndex": 1,
-              "en": "A whole bagel?! Best Monday morning story ever!",
-              "spokenText": "A whole bagel?! Best Monday morning story ever!",
+              "en": "No way! A whole bagel? Did the guy just let him keep it?",
+              "spokenText": "No way! A whole bagel? Did the guy just let him keep it?",
               "highlights": [],
+              "avatar": "sam",
               "meaning": {
-                "en": "A whole bagel?! Best Monday morning story ever!",
-                "ja": "丸ごと1個ですか！？月曜の朝から最高のエピソードですね！",
-                "ne": "सिङ्गै बेगल?! सोमबार बिहानको अहिलेसम्मकै रमाइलो स्टोरी भयो नि!",
-                "zh": "一整个贝果？！这绝对是周一早上听过最好笑的事！",
-                "ko": "베이글을 통째로요?! 지금까지 들은 월요일 아침 얘기 중에 최고네요!"
+                "en": "No way! A whole bagel? Did the guy just let him keep it?",
+                "ja": "うそでしょ！丸ごと一個？で、その人そのままあげちゃったの？",
+                "ne": "होइन होला! पूरै बेगल? अनि त्यो मान्छेले त्यसै लैजान दियो त?",
+                "zh": "不是吧！一整个贝果？那大哥就这么让它叼走了？",
+                "ko": "설마! 베이글 통째로요? 그분이 그냥 강아지 갖다 먹으라고 뒀어요?"
               }
             }
           ]
@@ -633,14 +634,14 @@
               "prompts": [
                 {
                   "id": "l131-p-5",
-                  "en": "Wait, did you ever find your missing package?",
-                  "spokenText": "Wait, did you ever find your missing package?",
+                  "en": "Wait, so what ended up happening with the package?",
+                  "spokenText": "Wait, so what ended up happening with the package?",
                   "meaning": {
-                    "en": "Skipping slow details & snapping back after a tangent",
-                    "ja": "あれ、届かなかった荷物って結局見つかったの？",
-                    "ne": "ए साँच्ची, त्यो हराएको प्याकेज पछि भेट्यौ त?",
-                    "zh": "对了，你丢的那个快递后来找到了吗？",
-                    "ko": "참, 그 사라진 택배는 결국 찾으셨어요?"
+                    "en": "Wait, so what ended up happening with the package?",
+                    "ja": "で、結局その荷物どうなったの？",
+                    "ne": "पख, अनि आखिर त्यो पार्सल के भयो त?",
+                    "zh": "等等，那包裹后来到底怎么着了？",
+                    "ko": "잠깐, 그래서 그 택배는 결국 어떻게 됐어요?"
                   }
                 },
                 {
@@ -762,35 +763,35 @@
                 },
                 {
                   "id": "l131-p-8",
-                  "en": "Wait, who did it actually turn out to be?",
-                  "spokenText": "Wait, who did it actually turn out to be?",
+                  "en": "Wait, so what was actually going on?",
+                  "spokenText": "Wait, so what was actually going on?",
                   "meaning": {
-                    "en": "Beat 4: Building focus & delivering the surprise twist",
-                    "ja": "待って、結局だれだったの？",
-                    "ne": "हैन, खासमा त्यो मान्छे को पो रैछ त?",
-                    "zh": "等等，那人到底是谁啊？",
-                    "ko": "잠깐만요, 그래서 알고 보니 누구였는데요?"
+                    "en": "Wait, so what was actually going on?",
+                    "ja": "ちょっと待って、結局ほんとは何が起きてたの？",
+                    "ne": "पख, अनि खासमा त्यहाँ भइरहेको चाहिँ के थियो?",
+                    "zh": "等等，那到底是怎么一回事啊？",
+                    "ko": "잠깐만요, 그래서 진짜 무슨 상황이었던 거예요?"
                   }
                 }
               ],
               "replies": [
                 {
                   "id": "l131-st-ex-6",
-                  "en": "Anyway, the best part is what happened right after!",
-                  "spokenText": "Anyway, the best part is what happened right after!",
+                  "en": "Okay, the best part is what happened right after!",
+                  "spokenText": "Okay, the best part is what happened right after!",
                   "tag": {
                     "en": "Focus reset",
-                    "ja": "注目を引き戻す",
-                    "ne": "ध्यान फर्काउने",
-                    "zh": "重点来了",
-                    "ko": "집중 환기"
+                    "ja": "注目を戻す",
+                    "ne": "मुख्य आकर्षण",
+                    "zh": "预告高潮",
+                    "ko": "하이라이트 예고"
                   },
                   "meaning": {
-                    "en": "Beat 4: Building focus & delivering the surprise twist",
-                    "ja": "とにかく、いちばん面白いのはその直後なんだよ！",
-                    "ne": "जे होस्, सबैभन्दा रमाइलो कुरा त ठ्याक्कै त्यसपछि पो भयो!",
-                    "zh": "先不管那个，紧接着发生的事才叫绝！",
-                    "ko": "어쨌든 진짜 하이라이트는 바로 그다음이에요!"
+                    "en": "Okay, the best part is what happened right after!",
+                    "ja": "でね、一番すごいのがその直後に起きたことなんだよ！",
+                    "ne": "ल सुन्नुस्, सबैभन्दा गजबको कुरा त ठ्याक्कै त्यसपछि पो भयो नि!",
+                    "zh": "重点来了，最绝的是紧接着发生的事！",
+                    "ko": "자, 진짜 하이라이트는 바로 그 다음에 일어난 일이에요!"
                   }
                 },
                 {
@@ -986,37 +987,37 @@
             {
               "id": "l131-c2-t2",
               "who": "Mei",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Long story short, I asked a guy in an orange vest.",
-              "spokenText": "Long story short, I asked a guy in an orange vest.",
+              "en": "Long story short, eventually. I asked this guy in an orange vest for help.",
+              "spokenText": "Long story short, eventually. I asked this guy in an orange vest for help.",
               "highlights": [
                 "Long story short"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Long story short, I asked a guy in an orange vest.",
-                "ja": "かいつまんで話すと、オレンジのベストを着た人に声をかけたんです。",
-                "ne": "लामो कुरा छोटोमा भन्दा, मैले सुन्तला रङको भेस्ट लगाएको एकजना मान्छेलाई सोधेँ।",
-                "zh": "长话短说，我找了个穿橙色马甲的人问了一下。",
-                "ko": "짧게 말하면요, 주황색 조끼 입은 분한테 물어봤거든요."
+                "en": "Long story short, eventually. I asked this guy in an orange vest for help.",
+                "ja": "まあ長くなるから端折ると、なんとかね。オレンジのベスト着た係の人に助けてもらったんだ。",
+                "ne": "छोटकरीमा भन्नुपर्दा, बल्लतल्ल भयो। सुन्तला रङको भेस्ट लगाएको एकजना दाइसँग मद्दत मागेँ नि।",
+                "zh": "长话短说吧，最后总算弄妥了。我找了个穿橙色马甲的工作人员帮忙。",
+                "ko": "짧게 말하자면, 결국 찾긴 했어요. 주황색 조끼 입은 분한테 도와달라고 했거든요."
               }
             },
             {
               "id": "l131-c2-t3",
               "who": "Sam",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Nice! Did he walk you to the right aisle?",
-              "spokenText": "Nice! Did he walk you to the right aisle?",
+              "en": "Wait, did he help you find it?",
+              "spokenText": "Wait, did he help you find it?",
               "highlights": [],
+              "avatar": "sam",
               "meaning": {
-                "en": "Nice! Did he walk you to the right aisle?",
-                "ja": "いいですね！ちゃんと売り場まで案内してくれましたか？",
-                "ne": "ए राम्रो नि! अनि उसले तिमीलाई ठ्याक्कै सामान भएको सेक्सनतिर लगिदियो त?",
-                "zh": "不错啊！他带你找到那排货架了吗？",
-                "ko": "잘됐네요! 찾는 코너까지 직접 안내해 주셨어요?"
+                "en": "Wait, did he help you find it?",
+                "ja": "え、その人が見つけるの手伝ってくれたの？",
+                "ne": "पख, अनि उहाँले खोज्न सघाउनुभयो त?",
+                "zh": "那他帮你找到了吗？",
+                "ko": "어, 그분이 찾는 거 도와주셨어요?"
               }
             },
             {
@@ -1148,30 +1149,30 @@
     },
     {
       "id": "l131-st-ex-4",
-      "en": "Ooh, don't leave me hanging - what did they say?",
-      "spokenText": "Ooh, don't leave me hanging, what did they say?",
+      "en": "Ooh, don't leave me hanging! Tell me!",
+      "spokenText": "Ooh, don't leave me hanging! Tell me!",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Hook & Live Scene",
-        "ja": "つかみと場面づくり",
+        "ja": "つかみと場面描写",
         "ne": "सुरुवात र जीवन्त दृश्य",
-        "zh": "开场与现场感",
-        "ko": "도입과 현장감"
+        "zh": "开场钩子与铺垫",
+        "ko": "도입 훅과 현장감"
       },
       "contextCue": {
         "en": "When someone says \"Okay, so get this...\" (A quick hook signals a fun 30-second story is coming, and an eager reply gives the speaker instant energy to launch right in.)",
-        "ja": "「Okay, so get this...」と言われたときの返事（「ちょっと聞いて」のように短い前置きを挟むと、今から面白い話が始まると伝わります。聞き手も前のめりに返すことで、相手が話し出しやすくなります。）",
-        "ne": "\"Okay, so get this...\" भन्दा फर्काउने जवाफ (सुरुमै यस्तो छरितो वाक्यले ध्यान तान्नुस्, अनि अगाडिको मान्छेले उत्सुक जवाफ फर्काउनेबित्तिकै तपाईंलाई कुरा अगाडि बढाउन मज्जाको जोस आउँछ।)",
-        "zh": "当对方说“Okay, so get this...”时的回应（先抛一句短引子，相当于提前预告“接下来有好玩的”，等对方一追问，气氛热起来再开讲，比自己闷头直接说效果好得多。）",
-        "ko": "\"Okay, so get this...\"라고 말을 걸어왔을 때의 대답 (처음부터 시간과 장소를 길게 설명하기보다 짧은 한마디로 '재미있는 얘기 시작해요' 하고 신호를 먼저 주세요. 듣는 쪽에서도 반갑게 맞장구쳐 주면 말하는 사람도 신나서 바로 본론으로 들어갈 수 있어요.)"
+        "ja": "「Okay, so get this...」と言われたときの返事（短い「つかみ」で面白い話が始まる合図を出し、聞き手がノリよく返すことで話し手も一気に乗りやすくなります。）",
+        "ne": "\"Okay, so get this...\" भन्दा फर्काउने जवाफ (छोटो सुरुवातले रमाइलो किस्सा आउँदै छ भन्ने संकेत दिन्छ, अनि सुन्नेको चासोले सुनाउनेको जोस दोब्बर पार्छ।)",
+        "zh": "当对方说“Okay, so get this...”时的回应（三秒钩子发出精彩故事信号，听众一句热情催更瞬间把气氛点满。）",
+        "ko": "\"Okay, so get this...\"라고 말을 걸어왔을 때의 대답 (짧은 도입으로 재밌는 썰을 예고하고 듣는 사람이 반짝이며 반응해 주면 이야기가 탄력을 받아요.)"
       },
       "meaning": {
-        "en": "Beat 1: The 3-second hook & listener green light",
-        "ja": "ちょっと焦らさないでよ、なんて言われたの？",
-        "ne": "ओहो, सस्पेन्समा नराख न, उसले के भन्यो?",
-        "zh": "哎呀，别卖关子了，那人说什么了？",
-        "ko": "오, 뜸 들이지 말고 빨리요! 뭐라고 했는데요?"
+        "en": "Ooh, don't leave me hanging! Tell me!",
+        "ja": "えー、そこで止めないでよ！教えてってば！",
+        "ne": "ओहो, बीचैमा नअड्काऊ न! भन न भन!",
+        "zh": "哎呀，别吊我胃口啊！快说快说！",
+        "ko": "아, 거기서 끊지 말고 빨리 말해줘요!"
       },
       "scene": "group-gathering",
       "seed": 134,
@@ -1179,8 +1180,8 @@
     },
     {
       "id": "l131-p-1",
-      "en": "Wait, why are you smiling at your phone?",
-      "spokenText": "Wait, why are you smiling at your phone?",
+      "en": "Wait, what happened at the coffee shop?",
+      "spokenText": "Wait, what happened at the coffee shop?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "So I'm standing in line, minding my own business...",
@@ -1189,24 +1190,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Hook & Live Scene",
-        "ja": "つかみと場面づくり",
+        "ja": "つかみと場面描写",
         "ne": "सुरुवात र जीवन्त दृश्य",
-        "zh": "开场与现场感",
-        "ko": "도입과 현장감"
+        "zh": "开场钩子与铺垫",
+        "ko": "도입 훅과 현장감"
       },
       "contextCue": {
         "en": "Beat 2: Setting a live scene in spoken present tense - Spoken present tense and casual \"I'm like\" inner thoughts pull listeners straight into the moment.",
-        "ja": "ステップ2：現在形でその場の臨場感を出す（心の声を表すとき、教科書的な表現ではなく \"I'm like\" を使うと、日本語の「〜って思ってさ」のような軽さが出ます。現在形の描写と組み合わせると、聞き手もその場に居合わせた気分になります。）",
-        "ne": "चरण २: वर्तमान कालमा दृश्य आँखाअघि उतार्ने (बोलचालमा I'm like को अर्थ मन पराउनु होइन, 'मैले मनमनै सोचेँ' वा 'मैले यसो भनेँ' भन्ने हुन्छ। यस्तो वाक्यले सुन्ने मान्छेलाई ठ्याक्कै तपाईंको ठाउँमा उभिएझैँ महसुस गराउँछ।)",
-        "zh": "第2步：用现在时铺开现场（讲到当时的心理活动，别一板一眼地说“I thought”，直接用口语化的“I'm like”引出内心戏，听起来更像在重放现场。）",
-        "ko": "2박자: 현재시제로 장면 생생하게 열기 (현재시제로 장면을 그리다가 속마음을 전할 때도 \"I'm like\"를 쓰면 우리말의 '속으로 이랬다니까요'처럼 생생한 느낌이 살아나요. 듣는 사람도 바로 그 순간에 함께 있는 것처럼 몰입하게 돼요.)"
+        "ja": "ステップ2：現在形と心の声で目の前の場面を描く（会話の現在形と I'm like を使った心の声で、聞き手をその場の空気に引き込めます。）",
+        "ne": "दोस्रो चरण - वर्तमान काल र मनको सोचले जीवन्त दृश्य उतार्दा (बोल्दा वर्तमान काल र मनको कुरा उतार्ने शैलीले सुन्नेलाई घटनास्थलमै पुगेजस्तो बनाउँछ।)",
+        "zh": "节拍2：用现在时与内心OS把画面演活（口语现在时配上 I'm like 还原内心OS，三十秒小故事立刻鲜活有画面。）",
+        "ko": "2단계: 생생한 현재시제와 속마음으로 현장 펼치기 (구어체 현재시제와 I'm like 속마음 표현이 어우러지면 현장감이 살아나요.)"
       },
       "meaning": {
-        "en": "Beat 2: Setting a live scene in spoken present tense",
-        "ja": "あれ、なんでスマホ見てニヤニヤしてるの？",
-        "ne": "ए, फोन हेरेर किन एक्लै मुसुमुसु हाँसिराछौ?",
-        "zh": "诶，你对着手机乐什么呢？",
-        "ko": "잠깐만요, 휴대폰 보면서 왜 그렇게 웃으세요?"
+        "en": "Wait, what happened at the coffee shop?",
+        "ja": "ちょっと待って、カフェで何があったの？",
+        "ne": "पख, कफी सपमा के भयो र?",
+        "zh": "等等，咖啡店里到底出啥事了？",
+        "ko": "잠깐만요, 커피숍에서 무슨 일 있었는데요?"
       },
       "scene": "group-gathering",
       "seed": 135,
@@ -1311,30 +1312,30 @@
     },
     {
       "id": "l131-st-ex-1",
-      "en": "And in my head I'm like, wait, is this real?",
-      "spokenText": "And in my head I'm like, wait, is this real?",
+      "en": "So I'm standing there like, wait, is this real?",
+      "spokenText": "So I'm standing there like, wait, is this real?",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Hook & Live Scene",
-        "ja": "つかみと場面づくり",
+        "ja": "つかみと場面描写",
         "ne": "सुरुवात र जीवन्त दृश्य",
-        "zh": "开场与现场感",
-        "ko": "도입과 현장감"
+        "zh": "开场钩子与铺垫",
+        "ko": "도입 훅과 현장감"
       },
       "contextCue": {
         "en": "When someone says \"Wait, why are you smiling at your phone?\" (Spoken present tense and casual \"I'm like\" inner thoughts pull listeners straight into the moment.)",
-        "ja": "「Wait, why are you smiling at your phone?」と言われたときの返事（心の声を表すとき、教科書的な表現ではなく \"I'm like\" を使うと、日本語の「〜って思ってさ」のような軽さが出ます。現在形の描写と組み合わせると、聞き手もその場に居合わせた気分になります。）",
-        "ne": "\"Wait, why are you smiling at your phone?\" भन्दा फर्काउने जवाफ (बोलचालमा I'm like को अर्थ मन पराउनु होइन, 'मैले मनमनै सोचेँ' वा 'मैले यसो भनेँ' भन्ने हुन्छ। यस्तो वाक्यले सुन्ने मान्छेलाई ठ्याक्कै तपाईंको ठाउँमा उभिएझैँ महसुस गराउँछ।)",
-        "zh": "当对方说“Wait, why are you smiling at your phone?”时的回应（讲到当时的心理活动，别一板一眼地说“I thought”，直接用口语化的“I'm like”引出内心戏，听起来更像在重放现场。）",
-        "ko": "\"Wait, why are you smiling at your phone?\"라고 말을 걸어왔을 때의 대답 (현재시제로 장면을 그리다가 속마음을 전할 때도 \"I'm like\"를 쓰면 우리말의 '속으로 이랬다니까요'처럼 생생한 느낌이 살아나요. 듣는 사람도 바로 그 순간에 함께 있는 것처럼 몰입하게 돼요.)"
+        "ja": "「Wait, why are you smiling at your phone?」と言われたときの返事（会話の現在形と I'm like を使った心の声で、聞き手をその場の空気に引き込めます。）",
+        "ne": "\"Wait, why are you smiling at your phone?\" भन्दा फर्काउने जवाफ (बोल्दा वर्तमान काल र मनको कुरा उतार्ने शैलीले सुन्नेलाई घटनास्थलमै पुगेजस्तो बनाउँछ।)",
+        "zh": "当对方说“Wait, why are you smiling at your phone?”时的回应（口语现在时配上 I'm like 还原内心OS，三十秒小故事立刻鲜活有画面。）",
+        "ko": "\"Wait, why are you smiling at your phone?\"라고 말을 걸어왔을 때의 대답 (구어체 현재시제와 I'm like 속마음 표현이 어우러지면 현장감이 살아나요.)"
       },
       "meaning": {
-        "en": "Beat 2: Setting a live scene in spoken present tense",
-        "ja": "そしたら頭の中で「え、これ現実？」って思ってさ。",
-        "ne": "अनि म मनमनै भनिराछु, हैन, यो साँच्चै हो र?",
-        "zh": "我心里就在想，等等，这是真的吗？",
-        "ko": "속으로 '잠깐, 이거 진짜인가?' 싶더라고요."
+        "en": "So I'm standing there like, wait, is this real?",
+        "ja": "で、私そこに突っ立ったまま「え、これ現実？」って感じになってさ。",
+        "ne": "अनि म त त्यहाँ उभिएर ‘पख, यो साँच्चै हो र?’ भनेर हेरेको हेर्‍यै भएँ।",
+        "zh": "我当时就站在那儿傻眼了，心想：不是吧，来真的啊？",
+        "ko": "그래서 내가 거기 서서 '잠깐만, 이거 실화야?' 이러고 있었잖아요."
       },
       "scene": "group-gathering",
       "seed": 139,
@@ -1505,8 +1506,8 @@
     },
     {
       "id": "l131-p-5",
-      "en": "Wait, did you ever find your missing package?",
-      "spokenText": "Wait, did you ever find your missing package?",
+      "en": "Wait, so what ended up happening with the package?",
+      "spokenText": "Wait, so what ended up happening with the package?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Long story short...",
@@ -1515,24 +1516,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Twist & Clean Landing",
-        "ja": "オチと締め方",
-        "ne": "ट्विस्ट र चटक्क अन्त्य",
-        "zh": "反转与收尾",
-        "ko": "반전과 마무리"
+        "ja": "反転とすっきりした締め",
+        "ne": "मोड र सफा अन्त्य",
+        "zh": "反转揭秘与收尾",
+        "ko": "반전과 깔끔한 마무리"
       },
       "contextCue": {
         "en": "Skipping slow details & snapping back after a tangent - Rescues you immediately if you feel yourself rambling or drifting onto a side tangent.",
-        "ja": "途中の省略と脱線からの立て直し（話が長くなりそうなときや脱線してしまったとき、一瞬で本筋に戻してくれる便利な合図です。経緯を全部きちんと説明しなくても、要点だけ届ければ十分伝わります。）",
-        "ne": "लामो कुरा छोट्याउने र कुरा अन्तै मोडिँदा फर्किने (बोल्दाबोल्दै अलि लामो भयो वा अर्कैतिर बरालिन थालेजस्तो लाग्यो भने यी वाक्यांशले तुरुन्तै तपाईंलाई मुख्य कुरामा फर्काउँछन्।)",
-        "zh": "跳过啰嗦细节，跑偏后拉回正题（一旦觉得自己在记流水账，或者一不小心聊岔了，这几句就是现成的“快进键”，随时帮你把节奏拽回来。）",
-        "ko": "군더더기 줄이고 본론으로 돌아오기 (영어로 얘기하다 보면 앞뒤 사정을 다 설명하려다 말이 길어지기 쉬워요. 이야기가 딴길로 새거나 늘어질 것 같을 때 이 표현들로 바로 핵심으로 돌아오면 흐름이 다시 살아나요.)"
+        "ja": "途中経過をショートカットし、脱線から本筋へ戻す（「話が長くなってきたかも」「脱線したかも」と感じた瞬間にすぐ本筋へ立て直せます。）",
+        "ne": "लामो विवरण काटेर छोट्याउने र बहकिएको कुरा मुख्य प्रसंगमा फर्काउँदा (आफ्नो गफ लम्बिन वा बहकिन थाल्यो जस्तो लाग्नेबित्तिकै कथालाई तुरुन्तै ट्र्याकमा ल्याउँछ।)",
+        "zh": "跳过拖沓细节，或聊跑偏后利落拉回主线（一旦感觉自己快讲啰嗦或跑偏了，用这几句就能立刻拉回主线。）",
+        "ko": "지루한 과정은 건너뛰고 샛길로 샜다가 본론으로 돌아오기 (얘기가 길어지거나 샛길로 샜다 싶을 때 바로 핵심으로 복귀할 수 있어요.)"
       },
       "meaning": {
-        "en": "Skipping slow details & snapping back after a tangent",
-        "ja": "あれ、届かなかった荷物って結局見つかったの？",
-        "ne": "ए साँच्ची, त्यो हराएको प्याकेज पछि भेट्यौ त?",
-        "zh": "对了，你丢的那个快递后来找到了吗？",
-        "ko": "참, 그 사라진 택배는 결국 찾으셨어요?"
+        "en": "Wait, so what ended up happening with the package?",
+        "ja": "で、結局その荷物どうなったの？",
+        "ne": "पख, अनि आखिर त्यो पार्सल के भयो त?",
+        "zh": "等等，那包裹后来到底怎么着了？",
+        "ko": "잠깐, 그래서 그 택배는 결국 어떻게 됐어요?"
       },
       "scene": "group-gathering",
       "seed": 145,
@@ -1672,8 +1673,8 @@
       "spokenText": "No way, and then what happened?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Anyway, the best part is what happened right after!",
-        "spokenText": "Anyway, the best part is what happened right after!"
+        "en": "Okay, the best part is what happened right after!",
+        "spokenText": "Okay, the best part is what happened right after!"
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1703,34 +1704,34 @@
     },
     {
       "id": "l131-p-8",
-      "en": "Wait, who did it actually turn out to be?",
-      "spokenText": "Wait, who did it actually turn out to be?",
+      "en": "Wait, so what was actually going on?",
+      "spokenText": "Wait, so what was actually going on?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Anyway, the best part is what happened right after!",
-        "spokenText": "Anyway, the best part is what happened right after!"
+        "en": "Okay, the best part is what happened right after!",
+        "spokenText": "Okay, the best part is what happened right after!"
       },
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Twist & Clean Landing",
-        "ja": "オチと締め方",
-        "ne": "ट्विस्ट र चटक्क अन्त्य",
-        "zh": "反转与收尾",
-        "ko": "반전과 마무리"
+        "ja": "反転とすっきりした締め",
+        "ne": "मोड र सफा अन्त्य",
+        "zh": "反转揭秘与收尾",
+        "ko": "반전과 깔끔한 마무리"
       },
       "contextCue": {
         "en": "Beat 4: Building focus & delivering the surprise twist - Resets listener focus right before you drop the punchline in two punchy words.",
-        "ja": "ステップ4：注意を集めてオチを明かす（オチの直前で聞き手の注目をもう一度集め、短いひとことで意外な真相を明かせます。長い説明で種明かしをするより、キレよく笑いを誘えます。）",
-        "ne": "चरण ४: ध्यान फर्काएर अचम्मको ट्विस्ट खोल्ने (नेपालीमा हामी 'पछि पो थाहा भयो' भनेर कुरा खोल्छौँ, अङ्ग्रेजीमा चाहिँ Turns out... जस्ता दुई शब्दमै त्यो ट्विस्ट दिन मिल्छ। मुख्य भाग सुनाउनुअघि सुन्नेको ध्यान तान्न यी वाक्यांश खुब काम लाग्छन्।)",
-        "zh": "第4步：拉回注意力，抖出反转（讲到关键处先把大家的注意力拢回来，再用两三个词干脆地挑明真相，反差感一下就出来了。）",
-        "ko": "4박자: 시선 모으고 반전 터뜨리기 (길게 문장을 꾸밀 필요 없이 \"Turns out...\" 같은 짧은 두 단어만 툭 던져도 반전이 훨씬 강하게 꽂혀요. 직전에 한 번 시선을 모아 주면 듣는 사람도 핵심 장면에 딱 집중하게 돼요.)"
+        "ja": "ステップ4：注目を集め直して意外な真相を明かす（「一番すごいのはその直後！」と注目を戻してから、短い一言でスパッと驚きの真相を届けられます。）",
+        "ne": "चौथो चरण - ध्यान केन्द्रित गरी रमाइलो रहस्य खोल्दा (अन्तिम मोड सुनाउनुअघि सबैको ध्यान खिचेर दुई शब्दमै छक्क पार्ने वास्तविकता खोल्छ।)",
+        "zh": "节拍4：拉满关注并干脆揭晓意外反转（先把大家的注意力重新聚拢过来，再用短短两三个词干脆抖出反转包袱。）",
+        "ko": "4단계: 집중력 끌어모아 뜻밖의 반전 공개하기 (반전을 터뜨리기 직전에 집중력을 끌어모은 뒤, 짧고 경쾌한 말로 진실을 시원하게 터뜨려 줘요.)"
       },
       "meaning": {
-        "en": "Beat 4: Building focus & delivering the surprise twist",
-        "ja": "待って、結局だれだったの？",
-        "ne": "हैन, खासमा त्यो मान्छे को पो रैछ त?",
-        "zh": "等等，那人到底是谁啊？",
-        "ko": "잠깐만요, 그래서 알고 보니 누구였는데요?"
+        "en": "Wait, so what was actually going on?",
+        "ja": "ちょっと待って、結局ほんとは何が起きてたの？",
+        "ne": "पख, अनि खासमा त्यहाँ भइरहेको चाहिँ के थियो?",
+        "zh": "等等，那到底是怎么一回事啊？",
+        "ko": "잠깐만요, 그래서 진짜 무슨 상황이었던 거예요?"
       },
       "scene": "group-gathering",
       "seed": 151,
@@ -1738,30 +1739,30 @@
     },
     {
       "id": "l131-st-ex-6",
-      "en": "Anyway, the best part is what happened right after!",
-      "spokenText": "Anyway, the best part is what happened right after!",
+      "en": "Okay, the best part is what happened right after!",
+      "spokenText": "Okay, the best part is what happened right after!",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Twist & Clean Landing",
-        "ja": "オチと締め方",
-        "ne": "ट्विस्ट र चटक्क अन्त्य",
-        "zh": "反转与收尾",
-        "ko": "반전과 마무리"
+        "ja": "反転とすっきりした締め",
+        "ne": "मोड र सफा अन्त्य",
+        "zh": "反转揭秘与收尾",
+        "ko": "반전과 깔끔한 마무리"
       },
       "contextCue": {
         "en": "When someone says \"No way - and then what happened?\" (Resets listener focus right before you drop the punchline in two punchy words.)",
-        "ja": "「No way - and then what happened?」と言われたときの返事（オチの直前で聞き手の注目をもう一度集め、短いひとことで意外な真相を明かせます。長い説明で種明かしをするより、キレよく笑いを誘えます。）",
-        "ne": "\"No way - and then what happened?\" भन्दा फर्काउने जवाफ (नेपालीमा हामी 'पछि पो थाहा भयो' भनेर कुरा खोल्छौँ, अङ्ग्रेजीमा चाहिँ Turns out... जस्ता दुई शब्दमै त्यो ट्विस्ट दिन मिल्छ। मुख्य भाग सुनाउनुअघि सुन्नेको ध्यान तान्न यी वाक्यांश खुब काम लाग्छन्।)",
-        "zh": "当对方说“No way - and then what happened?”时的回应（讲到关键处先把大家的注意力拢回来，再用两三个词干脆地挑明真相，反差感一下就出来了。）",
-        "ko": "\"No way - and then what happened?\"라고 말을 걸어왔을 때의 대답 (길게 문장을 꾸밀 필요 없이 \"Turns out...\" 같은 짧은 두 단어만 툭 던져도 반전이 훨씬 강하게 꽂혀요. 직전에 한 번 시선을 모아 주면 듣는 사람도 핵심 장면에 딱 집중하게 돼요.)"
+        "ja": "「No way - and then what happened?」と言われたときの返事（「一番すごいのはその直後！」と注目を戻してから、短い一言でスパッと驚きの真相を届けられます。）",
+        "ne": "\"No way - and then what happened?\" भन्दा फर्काउने जवाफ (अन्तिम मोड सुनाउनुअघि सबैको ध्यान खिचेर दुई शब्दमै छक्क पार्ने वास्तविकता खोल्छ।)",
+        "zh": "当对方说“No way - and then what happened?”时的回应（先把大家的注意力重新聚拢过来，再用短短两三个词干脆抖出反转包袱。）",
+        "ko": "\"No way - and then what happened?\"라고 말을 걸어왔을 때의 대답 (반전을 터뜨리기 직전에 집중력을 끌어모은 뒤, 짧고 경쾌한 말로 진실을 시원하게 터뜨려 줘요.)"
       },
       "meaning": {
-        "en": "Beat 4: Building focus & delivering the surprise twist",
-        "ja": "とにかく、いちばん面白いのはその直後なんだよ！",
-        "ne": "जे होस्, सबैभन्दा रमाइलो कुरा त ठ्याक्कै त्यसपछि पो भयो!",
-        "zh": "先不管那个，紧接着发生的事才叫绝！",
-        "ko": "어쨌든 진짜 하이라이트는 바로 그다음이에요!"
+        "en": "Okay, the best part is what happened right after!",
+        "ja": "でね、一番すごいのがその直後に起きたことなんだよ！",
+        "ne": "ल सुन्नुस्, सबैभन्दा गजबको कुरा त ठ्याक्कै त्यसपछि पो भयो नि!",
+        "zh": "重点来了，最绝的是紧接着发生的事！",
+        "ko": "자, 진짜 하이라이트는 바로 그 다음에 일어난 일이에요!"
       },
       "scene": "group-gathering",
       "seed": 152,

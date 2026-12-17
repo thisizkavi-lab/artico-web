@@ -179,8 +179,8 @@
                     "zh": "中文里常直接说“PM2.5”或“空气质量”，英语里不管是天气软件还是日常聊天，几乎都用缩写“AQI”，口语直接按字母读“A-Q-I”。",
                     "ko": "한국에서는 '미세먼지 수치'라고 많이 말하지만, 영어권 날씨 앱과 일상 대화에서는 거의 항상 \"AQI\"로 줄여 알파벳 그대로 '에이큐아이'라고 읽어요."
                   },
-                  "example": "The air quality index is rough today, so we moved soccer indoors.",
-                  "exampleSpokenText": "The air quality index is rough today, so we moved soccer indoors.",
+                  "example": "The AQI is rough today, so we moved soccer indoors.",
+                  "exampleSpokenText": "The AQI is rough today, so we moved soccer indoors.",
                   "exampleUnderline": "air quality index"
                 },
                 {
@@ -547,14 +547,14 @@
                 },
                 {
                   "id": "l108-r-3",
-                  "en": "We're all safe and staying indoors till the smoke clears.",
-                  "spokenText": "We're all safe and staying indoors till the smoke clears.",
+                  "en": "We're all safe and staying indoors till the storm passes.",
+                  "spokenText": "We're all safe and staying indoors till the storm passes.",
                   "meaning": {
-                    "en": "Reassuring people who text during wild weather",
-                    "ja": "みんな無事だよ。煙が晴れるまで家の中にいるね。",
-                    "ne": "हामी सबै सुरक्षित छौँ, धुवाँ नहटेसम्म घरभित्रै बसिराछौँ।",
-                    "zh": "我们都平平安安的，这会儿先待在屋里，等烟雾散了再出门。",
-                    "ko": "다들 무사하고, 연기 걷힐 때까지 집 안에만 있을 거야."
+                    "en": "We're all safe and staying indoors till the storm passes.",
+                    "ja": "みんな無事だよ。嵐が過ぎるまで家の中で待機してる。",
+                    "ne": "हामी सबै सुरक्षित छौँ, आँधी नथामिएसम्म घरभित्रै बसिरहेका छौँ।",
+                    "zh": "我们都平安，暴风雨过去之前就老实待在屋里。",
+                    "ko": "우리 다 무사해요. 폭풍이 지나갈 때까지 집 안에 있으려고요."
                   }
                 }
               ],
@@ -782,11 +782,11 @@
             "ko": "장면 01"
           },
           "setting": {
-            "en": "Saturday morning under hazy summer skies. Before walking over to Jisoo's apartment to cook lunch together, Emma messages Jisoo about the wildfire smoke and asks how her family is handling the heatwave back home.",
-            "ja": "夏のかすんだ空が広がる土曜日の朝です。ジスの部屋へ歩いて行って一緒にランチを作る前に、エマが山火事の煙について連絡し、実家の方の熱波を家族がどう乗り切っているか尋ねています。",
-            "ne": "गर्मीयामको धुम्म परेको शनिबार बिहान। सँगै खाना पकाएर खान जिसुको अपार्टमेन्टमा जानुअघि एमा डढेलोको धुवाँबारे म्यासेज गर्छिन् अनि जिसुको घरतिरको चर्को गर्मीमा परिवारको हालखबर सोध्छिन्।",
-            "zh": "周六早上，夏天的天空灰蒙蒙的。Emma 打算去 Jisoo 公寓一起做午饭，出门前先发消息问她外面是不是山火烟雾，也顺便问问她老家的家人这阵子遇上热浪怎么样。",
-            "ko": "하늘이 뿌연 토요일 아침이에요. 같이 점심을 해 먹으려고 지수 집으로 가기 전, 엠마가 산불 연기 상황을 묻고 지수 고향의 폭염 소식에 가족 안부도 함께 챙겨요."
+            "en": "Saturday morning under hazy summer skies. Before heading over to Jisoo's apartment to cook lunch together, Emma calls Jisoo about the wildfire smoke and asks how her family is handling the heatwave back home.",
+            "ja": "霞んだ夏の空が広がる土曜の朝。ジスの部屋で一緒にお昼を作る前、エマは山火事の煙についてジスに電話し、実家の家族がこの猛暑をどう乗り切っているか尋ねる。",
+            "ne": "धुम्मिएको गर्मीयामको शनिबार बिहान। सँगै लन्च पकाउन जिसूको अपार्टमेन्टमा जानुअघि, एम्माले डढेलोको धुवाँबारे जिसूलाई फोन गर्छिन् र देशमा रहेको परिवारले गर्मीको लहर कसरी झेलिरहेको छ भनेर सोध्छिन्।",
+            "zh": "周六早晨，夏日的天空灰蒙蒙的。艾玛去智秀公寓一起做午饭前，给智秀打了个电话聊起山火烟雾，并问她老家的家人怎么应对那波热浪。",
+            "ko": "뿌연 여름 하늘이 드리운 토요일 아침. 지수 집으로 함께 점심을 만들어 먹으러 가기 전, 엠마가 산불 연기에 대해 지수에게 전화를 걸어 고향 가족들이 폭염을 어떻게 견디고 있는지 묻는다."
           },
           "turns": [
             {
@@ -830,37 +830,40 @@
             {
               "id": "l108-c1-t3",
               "who": "Emma",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Smart. Also, saw the heatwave back home - hope your family's staying cool!",
-              "spokenText": "Smart. Also, saw the heatwave back home, hope your family's staying cool!",
+              "en": "Good call. Oh, I saw the heatwave back home. Hope your family's staying cool!",
+              "spokenText": "Good call. Oh, I saw the heatwave back home. Hope your family's staying cool!",
               "highlights": [
-                "saw the heatwave back home - hope your family's staying cool!"
+                "I saw the heatwave back home",
+                "Hope your family's staying cool!"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Smart. Also, saw the heatwave back home - hope your family's staying cool!",
-                "ja": "それが正解だね。あと、実家の方の熱波、ニュースで見たよ。家族のみんな、涼しく過ごせてるといいな！",
-                "ne": "ठीक गर्‍यौ। अनि तिम्रो घरतिर चर्को गर्मी चलेको खबर देखेँ, परिवारका सबैजना शीतलमै होलान् है!",
-                "zh": "挺明智的。对了，看到你老家那边遇上热浪了，希望家里人都待在凉快地方！",
-                "ko": "잘 생각했어. 참, 너희 고향 쪽 폭염 뉴스 봤는데 가족분들 시원하게 잘 계시면 좋겠다!"
+                "en": "Good call. Oh, I saw the heatwave back home. Hope your family's staying cool!",
+                "ja": "いい判断だね。あ、実家の方の猛暑ニュース見たよ。ご家族、涼しく過ごせてるといいけど！",
+                "ne": "राम्रो गर्‍यौ। ए, मैले तिम्रो देशतिरको तातो हावाको खबर देखेको थिएँ। तिम्रो परिवार शीतलमै बसेका होलान् भन्ने आशा छ!",
+                "zh": "这主意对。对了，我看到你们老家那边热浪的新闻了，希望你家人待得凉快点！",
+                "ko": "잘했네요. 아, 고향 쪽 폭염 뉴스 봤어요. 가족분들 시원하게 지내고 계시면 좋겠네요!"
               }
             },
             {
               "id": "l108-c1-t4",
               "who": "Jisoo",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Thanks for checking in! They stayed inside with AC all weekend.",
-              "spokenText": "Thanks for checking in! They stayed inside with A C all weekend.",
-              "highlights": [],
+              "en": "Thanks for checking in! They're staying inside with the AC on all weekend.",
+              "spokenText": "Thanks for checking in! They're staying inside with the AC on all weekend.",
+              "highlights": [
+                "Thanks for checking in!"
+              ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Thanks for checking in! They stayed inside with AC all weekend.",
-                "ja": "気にかけてくれてありがとう！週末はずっとエアコンの効いた家の中にいたみたいだよ。",
-                "ne": "सोधेकोमा थ्याङ्क्स ल! विकेन्डभरि एसी चलाएर घरभित्रै बसेका रहेछन्।",
-                "zh": "谢谢惦记！他们一整个周末都待在屋里吹空调呢。",
-                "ko": "챙겨 줘서 고마워! 주말 내내 에어컨 틀고 집에만 계셨대."
+                "en": "Thanks for checking in! They're staying inside with the AC on all weekend.",
+                "ja": "気にかけてくれてありがとう！週末はずっとエアコンつけて家の中にいるみたい。",
+                "ne": "सोधेकोमा धन्यवाद! उनीहरू विकेन्डभरि एसी चलाएर घरभित्रै बसिरहेका छन्।",
+                "zh": "谢谢关心！他们整个周末都开着空调待在屋里呢。",
+                "ko": "신경 써줘서 고마워요! 주말 내내 에어컨 켜고 집 안에만 계신대요."
               }
             }
           ]
@@ -1213,11 +1216,11 @@
             "ko": "장면 02"
           },
           "setting": {
-            "en": "Later that Saturday afternoon in Jisoo's kitchen after cooking lunch together. Emma helps tidy up food scraps before heading out to Trader Joe's in Jisoo's EV.",
-            "ja": "土曜日の午後、ジスの家で一緒にランチを作ったあとのキッチンです。ジスのEVでトレーダージョーズへ買い物に出かける前、エマが生ごみの片づけを手伝っています。",
-            "ne": "त्यही शनिबार दिउँसो जिसुको भान्सामा सँगै खाना पकाएर खाइसकेपछिको समय। जिसुको ईभी (EV) मा Trader Joe's ग्रोसरी पसल जानुअघि एमा भान्साका छोक्रा-बोक्रा सफा गर्न सघाउँदै छिन्।",
-            "zh": "周六下午，两人在 Jisoo 家吃完一起做的午饭。准备坐 Jisoo 的电车去 Trader Joe's 超市前，Emma 顺手帮忙收拾厨房里的厨余垃圾。",
-            "ko": "같은 토요일 오후, 함께 점심을 해 먹고 난 지수네 주방이에요. 지수의 전기차를 타고 트레이더 조에 장을 보러 가기 전, 엠마가 음식물 쓰레기 정리를 도와줘요."
+            "en": "Later that Saturday afternoon in Jisoo's kitchen after cooking lunch together. Emma helps tidy up food scraps before heading out to Trader Joe's.",
+            "ja": "その日の土曜の午後、ジスのキッチンで一緒にお昼を食べ終えたあと。トレーダー・ジョーズへ出かける前に、エマが生ゴミの片付けを手伝う。",
+            "ne": "त्यही शनिबार दिउँसो सँगै लन्च पकाएपछि जिसूको भान्सामा। ट्रेडर जोज जानुअघि एम्माले जुठो र फोहोर मिलाउन सघाउँछिन्।",
+            "zh": "那天周六下午晚些时候，一起做完午饭后在智秀的厨房里。去 Trader Joe's 之前，艾玛帮忙收拾厨余垃圾。",
+            "ko": "그날 토요일 오후, 지수의 부엌에서 함께 점심을 만들어 먹은 뒤. 트레이더 조에 나가기 전에 엠마가 음식물 쓰레기 치우는 걸 돕는다."
           },
           "turns": [
             {
@@ -1242,56 +1245,54 @@
             {
               "id": "l108-c2-t2",
               "who": "Jisoo",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Green bin on the counter! Ready to ride to Trader Joe's?",
-              "spokenText": "Green bin on the counter! Ready to ride to Trader Joe's?",
+              "en": "Green bin on the counter! Ready to head to Trader Joe's?",
+              "spokenText": "Green bin on the counter! Ready to head to Trader Joe's?",
               "highlights": [],
+              "avatar": "sara",
               "meaning": {
-                "en": "Green bin on the counter! Ready to ride to Trader Joe's?",
-                "ja": "カウンターの緑のボックスだよ！トレーダージョーズ行く準備できた？",
-                "ne": "काउन्टरको हरियो बिनमा हालिदेऊ! Trader Joe's जान रेडी भयौ?",
-                "zh": "放台面上那个绿色小桶就行！准备好坐我车去 Trader Joe's 了吗？",
-                "ko": "조리대 위 초록색 통에 넣어 줘! 트레이더 조 갈 준비됐어?"
+                "en": "Green bin on the counter! Ready to head to Trader Joe's?",
+                "ja": "カウンターの上の緑のゴミ箱だよ！トレーダー・ジョーズ行く準備できた？",
+                "ne": "काउन्टरमा भएको हरियो डस्टबिनमा! ट्रेडर जोज जान तयार भयौ?",
+                "zh": "台面上那个绿垃圾桶！准备好去 Trader Joe's 了吗？",
+                "ko": "조리대 위에 있는 초록색 통이요! 트레이더 조 갈 준비됐어요?"
               }
             },
             {
               "id": "l108-c2-t3",
               "who": "Emma",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Yep! Is it tough finding EV chargers around your apartment?",
-              "spokenText": "Yep! Is it tough finding E V chargers around your apartment?",
-              "highlights": [
-                "Is it tough finding EV chargers around your apartment?"
-              ],
+              "en": "Almost! Do you have bags in the car?",
+              "spokenText": "Almost! Do you have bags in the car?",
+              "highlights": [],
+              "avatar": "emma",
               "meaning": {
-                "en": "Yep! Is it tough finding EV chargers around your apartment?",
-                "ja": "うん！マンションの周りでEVの充電スポット見つけるのって大変？",
-                "ne": "अँ! अनि तिम्रो अपार्टमेन्ट वरपर ईभी चार्जर भेट्न गाह्रो हुन्छ?",
-                "zh": "准备好了！对了，你公寓附近找电车充电桩难不难？",
-                "ko": "응! 참, 너희 아파트 근처에서 전기차 충전기 찾기 안 힘들어?"
+                "en": "Almost! Do you have bags in the car?",
+                "ja": "もうちょっと！車にエコバッグ積んでる？",
+                "ne": "लगभग भइसक्यो! गाडीमा झोलाहरू राखेका छौ?",
+                "zh": "差不多了！你车里有袋子吗？",
+                "ko": "거의 다 됐어요! 차에 장바구니 있어요?"
               }
             },
             {
               "id": "l108-c2-t4",
               "who": "Jisoo",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Super easy! Though I always forget my reusable bags in the trunk!",
-              "spokenText": "Super easy! Though I always forget my reusable bags in the trunk!",
+              "en": "Yeah, remind me to grab them. I always forget my reusable bags in the trunk!",
+              "spokenText": "Yeah, remind me to grab them. I always forget my reusable bags in the trunk!",
               "highlights": [
                 "I always forget my reusable bags in the trunk!"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Super easy! Though I always forget my reusable bags in the trunk!",
-                "ja": "めっちゃ簡単だよ！ただ、エコバッグをいつもトランクに忘れちゃうんだよね！",
-                "ne": "एकदमै सजिलो छ! तर म चाहिँ आफ्नै सपिङ झोला सधैँ गाडीको डिक्कीमै बिर्सिन्छु!",
-                "zh": "超好找的！就是我老把环保袋忘在后备箱里！",
-                "ko": "엄청 쉬워! 근데 나 맨날 장바구니를 트렁크에 두고 내려!"
+                "en": "Yeah, remind me to grab them. I always forget my reusable bags in the trunk!",
+                "ja": "うん、忘れずに取るよう言ってね。いつもトランクにエコバッグ置きっぱなしにしちゃうんだよね！",
+                "ne": "अँ छ, झिक्न सम्झाइदेऊ है। म त सधैँ डिकीमै पुनः प्रयोग गर्ने झोला बिर्सिदिन्छु!",
+                "zh": "有啊，记得提醒我拿。我老把环保袋忘在后备箱里！",
+                "ko": "네, 챙기라고 꼭 말해줘요. 난 맨날 트렁크에 에코백 두고 까먹어요!"
               }
             }
           ]
@@ -1386,14 +1387,14 @@
     },
     {
       "id": "l108-vc-1",
-      "en": "The air quality index is rough today, so we moved soccer indoors.",
-      "spokenText": "The air quality index is rough today, so we moved soccer indoors.",
+      "en": "The AQI is rough today, so we moved soccer indoors.",
+      "spokenText": "The AQI is rough today, so we moved soccer indoors.",
       "practiceKind": "vocab",
       "vocabWord": "air quality index",
       "vocabWordSpoken": "air quality index",
       "vocabShortGloss": {
-        "ja": "大気質指数（AQI）",
-        "ne": "हावाको अवस्था (AQI)",
+        "ja": "大気質指数",
+        "ne": "हावाको गुणस्तर",
         "zh": "空气质量指数",
         "ko": "대기질 지수"
       },
@@ -1403,10 +1404,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Weather & Eco Words",
-        "ja": "天気とエコの単語",
-        "ne": "मौसम र इको शब्दहरू",
-        "zh": "天气与环保词",
-        "ko": "날씨와 친환경 단어"
+        "ja": "気象・エコ単語",
+        "ne": "मौसम र इको शब्द",
+        "zh": "气象与环保词",
+        "ko": "기상·친환경 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: air quality index",
@@ -1417,10 +1418,10 @@
       },
       "meaning": {
         "en": "the daily measure showing how clean or smoky the outdoor air is",
-        "ja": "日々の屋外の空気がどれくらいきれいか、煙などで汚れているかを示す数値",
-        "ne": "बाहिरको हावा कति सफा छ वा धुवाँले कति बिग्रिएको छ भनेर देखाउने दैनिक मापन",
-        "zh": "衡量当天室外空气干净还是浑浊的日常指标",
-        "ko": "바깥 공기가 얼마나 맑거나 탁한지 매일 숫자로 보여 주는 지표"
+        "ja": "外の空気がどれだけきれいか、または煙っているかを示す毎日の指標",
+        "ne": "बाहिरको हावा कति सफा वा प्रदूषित छ भनेर देखाउने दैनिक मापन",
+        "zh": "显示当天室外空气干净或烟霾污染程度的指数",
+        "ko": "바깥 공기가 얼마나 깨끗하거나 나쁜지 나타내는 일일 대기질 지표"
       },
       "scene": "weather-elements",
       "seed": 110,
@@ -1931,30 +1932,30 @@
     },
     {
       "id": "l108-r-3",
-      "en": "We're all safe and staying indoors till the smoke clears.",
-      "spokenText": "We're all safe and staying indoors till the smoke clears.",
+      "en": "We're all safe and staying indoors till the storm passes.",
+      "spokenText": "We're all safe and staying indoors till the storm passes.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Wild Weather & Check-Ins",
-        "ja": "異常気象と安否確認",
-        "ne": "खराब मौसम र हालखबर",
-        "zh": "极端天气问候",
-        "ko": "이상 기상 안부"
+        "ja": "異常気象と安否の気遣い",
+        "ne": "मौसम समाचार र हालखबर",
+        "zh": "极端天气与问候",
+        "ko": "이상기후와 안부 인사"
       },
       "contextCue": {
         "en": "When someone says \"Just checking in after seeing the storm alerts - are you guys doing okay?\" (Mentioning a brief outage followed right away by \"we're all safe now\" keeps worried friends calm.)",
-        "ja": "「Just checking in after seeing the storm alerts - are you guys doing okay?」と言われたときの返事（停電などちょっとした出来事を伝えても、すぐあとに \"we're all safe now\" と続けることで、心配している相手をほっと安心させられます。）",
-        "ne": "\"Just checking in after seeing the storm alerts - are you guys doing okay?\" भन्दा फर्काउने जवाफ (एकछिन बत्ती गएको जस्तो सानो समस्या बताएपछि तुरुन्तै \"we're all safe now\" थपिदिनुस्। त्यसो गर्दा चिन्ता लिएका साथीको मन ढुक्क हुन्छ।)",
-        "zh": "当对方说“Just checking in after seeing the storm alerts - are you guys doing okay?”时的回应（如果只提“昨晚停电了”，远方的朋友反而容易跟着揪心。顺嘴说完小插曲后，马上接一句“we're all safe now”把重点拉回平安无事，对方立马就能踏实下来。）",
-        "ko": "\"Just checking in after seeing the storm alerts - are you guys doing okay?\"라고 말을 걸어왔을 때의 대답 (정전이나 연기 같은 피해 소식만 먼저 꺼내면 상대가 더 놀라기 쉬워요. 잠깐 정전됐다고 알린 직후 \"we're all safe now\"를 바로 붙여 주면 걱정하던 친구를 단번에 안심시킬 수 있어요.)"
+        "ja": "「Just checking in after seeing the storm alerts - are you guys doing okay?」と言われたときの返事（停電などの状況を伝えつつ、すぐ \"we're all safe now\" と添えると心配した相手もほっとできます。）",
+        "ne": "\"Just checking in after seeing the storm alerts - are you guys doing okay?\" भन्दा फर्काउने जवाफ (बत्ती गएको जस्तो सानो समस्या बताउँदा पनि तुरुन्तै \"we're all safe now\" थप्दा साथीहरू ढुक्क हुन्छन्।)",
+        "zh": "当对方说“Just checking in after seeing the storm alerts - are you guys doing okay?”时的回应（提及短暂断电后立刻接一句 \"we're all safe now\"，能让牵挂你的朋友马上安心。）",
+        "ko": "\"Just checking in after seeing the storm alerts - are you guys doing okay?\"라고 말을 걸어왔을 때의 대답 (잠깐 정전이 있었다고 말하더라도 바로 \"we're all safe now\"를 붙여 주면 걱정을 덜어 줄 수 있어요.)"
       },
       "meaning": {
-        "en": "Reassuring people who text during wild weather",
-        "ja": "みんな無事だよ。煙が晴れるまで家の中にいるね。",
-        "ne": "हामी सबै सुरक्षित छौँ, धुवाँ नहटेसम्म घरभित्रै बसिराछौँ।",
-        "zh": "我们都平平安安的，这会儿先待在屋里，等烟雾散了再出门。",
-        "ko": "다들 무사하고, 연기 걷힐 때까지 집 안에만 있을 거야."
+        "en": "We're all safe and staying indoors till the storm passes.",
+        "ja": "みんな無事だよ。嵐が過ぎるまで家の中で待機してる。",
+        "ne": "हामी सबै सुरक्षित छौँ, आँधी नथामिएसम्म घरभित्रै बसिरहेका छौँ।",
+        "zh": "我们都平安，暴风雨过去之前就老实待在屋里。",
+        "ko": "우리 다 무사해요. 폭풍이 지나갈 때까지 집 안에 있으려고요."
       },
       "scene": "weather-elements",
       "seed": 124,

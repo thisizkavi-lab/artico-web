@@ -519,14 +519,14 @@
               "prompts": [
                 {
                   "id": "l115-p-1",
-                  "en": "Do you ever let a chatbot write personal messages or research stats?",
-                  "spokenText": "Do you ever let a chatbot write personal messages or research stats?",
+                  "en": "Do you ever use AI for personal messages or looking up facts?",
+                  "spokenText": "Do you ever use AI for personal messages or looking up facts?",
                   "meaning": {
-                    "en": "Naming personal boundaries & verifying facts",
-                    "ja": "チャットボットに個人的なメッセージを書かせたり、データや統計を調べさせたりすることもありますか？",
-                    "ne": "हजुर कहिल्यै निजी म्यासेज लेख्न वा डेटा खोज्न च्याटबटलाई लगाउनुहुन्छ?",
-                    "zh": "你会让聊天机器人帮你写私人消息，或者查数据资料吗？",
-                    "ko": "사적인 메시지 쓰거나 통계 자료 찾을 때도 챗봇한테 맡겨 보셨어요?"
+                    "en": "Do you ever use AI for personal messages or looking up facts?",
+                    "ja": "私用のメッセージ書いたり、調べ物したりするのにAI使うことある？",
+                    "ne": "व्यक्तिगत म्यासेज लेख्न वा तथ्यहरू खोज्न कहिल्यै एआई प्रयोग गर्छौ?",
+                    "zh": "你平时会用 AI 写私人消息或者查资料吗？",
+                    "ko": "개인적인 메시지 쓰거나 사실 확인할 때 AI 써본 적 있어요?"
                   }
                 }
               ],
@@ -645,26 +645,26 @@
               "replies": [
                 {
                   "id": "l115-r-1",
-                  "en": "Right? One weird prompt and it sounds totally robotic.",
-                  "spokenText": "Right? One weird prompt and it sounds totally robotic.",
+                  "en": "Right? You can spot AI stuff a mile away.",
+                  "spokenText": "Right? You can spot AI stuff a mile away.",
                   "meaning": {
-                    "en": "Spotting bot replies & AI-generated images online",
-                    "ja": "わかる！プロンプトがちょっと変だと、一気にロボットっぽい文章になるよね。",
-                    "ne": "हो नि! अलिकति नमिल्दो प्रम्प्ट दियो कि पूरै मेसिनले बोलेको जस्तो सुनिन्छ।",
-                    "zh": "可不是嘛，提示词稍微写得怪一点，整段话就满满的机器味。",
-                    "ko": "그치? 프롬프트 하나만 이상해도 완전 로봇 말투 되잖아."
+                    "en": "Right? You can spot AI stuff a mile away.",
+                    "ja": "だよね？AIが書いたやつって一発でわかるよね。",
+                    "ne": "हो नि? एआईले लेखेको कुरा त टाढैबाट चिनिन्छ नि।",
+                    "zh": "对吧？AI 写的东西一眼就能看出来。",
+                    "ko": "맞죠? AI가 쓴 건 딱 보면 바로 티가 나요."
                   }
                 },
                 {
                   "id": "l115-r-2",
-                  "en": "Totally, even autocomplete sounds more natural sometimes.",
-                  "spokenText": "Totally, even autocomplete sounds more natural sometimes.",
+                  "en": "Totally, something always feels slightly off.",
+                  "spokenText": "Totally, something always feels slightly off.",
                   "meaning": {
-                    "en": "Spotting bot replies & AI-generated images online",
-                    "ja": "ほんとそれ、たまに予測変換のほうがまだ自然に感じるくらいだよ。",
-                    "ne": "सही हो, कहिलेकाहीँ त अटोकम्प्लिट नै त्योभन्दा मान्छेले लेखेजस्तो सुनिन्छ।",
-                    "zh": "确实，有时候连自动补全接出来的话都比它像人话。",
-                    "ko": "맞아, 가끔은 자동 완성이 더 사람 말 같을 때도 있어."
+                    "en": "Totally, something always feels slightly off.",
+                    "ja": "ほんとそれ、なんか微妙に違和感があるんだよね。",
+                    "ne": "एकदम हो, सधैँ कता-कता अलिकति अस्वाभाविक जस्तो लाग्छ।",
+                    "zh": "太对了，总觉得哪里怪怪的。",
+                    "ko": "맞아요, 항상 뭔가 살짝 어색한 느낌이 있어요."
                   }
                 }
               ]
@@ -810,39 +810,39 @@
             {
               "id": "l115-c1-t3",
               "who": "Wei",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Same! Though you have to verify facts every single time.",
-              "spokenText": "Same! Though you have to verify facts every single time.",
+              "en": "Same, though you still have to verify the facts. Ever let it write messages for you?",
+              "spokenText": "Same, though you still have to verify the facts. Ever let it write messages for you?",
               "highlights": [
-                "you have to verify facts"
+                "verify the facts"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Same! Though you have to verify facts every single time.",
-                "ja": "同じです！ただ、毎回しっかり事実確認はしないとダメですよね。",
-                "ne": "मेरो पनि त्यही हो! तर हरेक चोटि तथ्य चाहिँ आफैँ जाँच्नैपर्छ।",
-                "zh": "我也是！不过每次里面的事实都得自己核实一遍。",
-                "ko": "저도요! 그래도 매번 사실 확인은 꼭 해야 하더라고요."
+                "en": "Same, though you still have to verify the facts. Ever let it write messages for you?",
+                "ja": "私も同じ、まあ事実確認はしなきゃだけどね。メッセージ代わりに書かせたことはある？",
+                "ne": "म पनि त्यही हो, तर तथ्यहरू चाहिँ आफैँ जाँच्नैपर्छ। कहिल्यै एआईलाई म्यासेज लेख्न लगाएको छौ?",
+                "zh": "我也一样，不过查到的东西还是得核实一下。你有没有让它帮写过消息？",
+                "ko": "저도요, 그래도 팩트는 직접 확인해야죠. 혹시 메시지 대신 써달라고 해본 적 있어요?"
               }
             },
             {
               "id": "l115-c1-t4",
               "who": "Emma",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Totally, and personal texts are where I draw the line.",
-              "spokenText": "Totally, and personal texts are where I draw the line.",
+              "en": "Nah, personal texts are where I draw the line.",
+              "spokenText": "Nah, personal texts are where I draw the line.",
               "highlights": [
                 "draw the line"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Totally, and personal texts are where I draw the line.",
-                "ja": "本当そうですよね。あと、プライベートなメッセージには使わないように線引きしています。",
-                "ne": "हो नि, अनि निजी म्यासेजमा चाहिँ म कहिल्यै AI चलाउँदिनँ।",
-                "zh": "确实，而且私人消息这块就是我划的界限。",
-                "ko": "맞아요, 그리고 사적인 문자만큼은 저도 선을 그어요."
+                "en": "Nah, personal texts are where I draw the line.",
+                "ja": "いや、私用のLINEとかはさすがに自分で書くかな。",
+                "ne": "अहँ, व्यक्तिगत म्यासेज चाहिँ म आफैँ लेख्छु, त्यसमा त एआई चलाउँदिनँ।",
+                "zh": "那倒没有，私人消息我还是自己写的，这是底线。",
+                "ko": "아뇨, 개인적인 연락까지는 선을 긋고 싶더라고요."
               }
             }
           ]
@@ -1120,14 +1120,14 @@
               "prompts": [
                 {
                   "id": "l115-st-ex-6",
-                  "en": "Do you share your live phone location with friends?",
-                  "spokenText": "Do you share your live phone location with friends?",
+                  "en": "Do you share your location with friends?",
+                  "spokenText": "Do you share your location with friends?",
                   "meaning": {
-                    "en": "Talking about sharing live phone location with close people",
-                    "ja": "友達とスマホの位置情報って共有してる？",
-                    "ne": "तिमी साथीहरूसँग आफ्नो फोनको लाइभ लोकेसन सेयर गर्छौ?",
-                    "zh": "你会跟朋友共享手机实时定位吗？",
-                    "ko": "너 친구들이랑 폰 실시간 위치 공유해?"
+                    "en": "Do you share your location with friends?",
+                    "ja": "友達と位置情報って共有してる？",
+                    "ne": "तिमी साथीहरूसँग आफ्नो लोकेसन सेयर गर्छौ?",
+                    "zh": "你会跟朋友共享定位吗？",
+                    "ko": "친구들이랑 위치 공유해요?"
                   }
                 }
               ],
@@ -1292,39 +1292,39 @@
             {
               "id": "l115-c2-t3",
               "who": "Wei",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Yep, one camping chat and now my algorithm is all tents!",
-              "spokenText": "Yep, one camping chat and now my algorithm is all tents!",
+              "en": "Yep - we just talked about camping and my algorithm is already pushing tent ads.",
+              "spokenText": "Yep - we just talked about camping and my algorithm is already pushing tent ads.",
               "highlights": [
                 "algorithm"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Yep, one camping chat and now my algorithm is all tents!",
-                "ja": "そうなんです、キャンプの話をしただけで、おすすめ欄がテントだらけになりました！",
-                "ne": "अँ त, एकचोटि क्याम्पिङको कुरा के गरेको थिएँ, अब त मेरो अल्गोरिदमले टेन्ट नै टेन्ट देखाउन थाल्यो!",
-                "zh": "可不是嘛，刚聊了会儿露营，现在算法推给我的全是帐篷！",
-                "ko": "네, 캠핑 얘기 딱 한 번 했는데 지금 알고리즘이 온통 텐트예요!"
+                "en": "Yep - we just talked about camping and my algorithm is already pushing tent ads.",
+                "ja": "うん、さっきキャンプの話したばっかりなのに、もうアルゴリズムがテントの広告流してきてるし。",
+                "ne": "हो नि — हामीले भर्खरै क्याम्पिङको कुरा गरेका थियौँ, मेरो एल्गोरिदमले त टेन्टको विज्ञापन देखाउन थालिसक्यो।",
+                "zh": "是啊——咱俩刚聊完露营，我的算法就已经开始推帐篷广告了。",
+                "ko": "그러니까요, 방금 캠핑 얘기했는데 알고리즘이 벌써 텐트 광고를 띄우더라고요."
               }
             },
             {
               "id": "l115-c2-t4",
               "who": "Emma",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Wild! I turned off tracking on almost all my apps.",
-              "spokenText": "Wild! I turned off tracking on almost all my apps.",
+              "en": "Creepy, right? That's why I turned off tracking on almost all my apps.",
+              "spokenText": "Creepy, right? That's why I turned off tracking on almost all my apps.",
               "highlights": [
                 "I turned off tracking on almost all my apps."
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Wild! I turned off tracking on almost all my apps.",
-                "ja": "うわ、びっくりですね！私、ほとんどのアプリでトラッキングをオフにしてますよ。",
-                "ne": "अचम्मै छ नि! मैले त लगभग सबै एपमा ट्र्याकिङ बन्द गरिदिएँ।",
-                "zh": "太夸张了！我几乎把手机上所有应用的追踪都关了。",
-                "ko": "대박이네요! 저는 거의 모든 앱에서 추적 기능을 꺼 뒀어요."
+                "en": "Creepy, right? That's why I turned off tracking on almost all my apps.",
+                "ja": "ゾッとするよね？だからほとんどのアプリでトラッキングオフにしてるんだ。",
+                "ne": "कस्तो डरलाग्दो है? त्यही भएर त मैले लगभग सबै एपमा ट्र्याकिङ अफ गरिदिएको नि।",
+                "zh": "挺吓人的吧？所以我把几乎所有 App 的跟踪权限都关了。",
+                "ko": "소름 돋죠? 그래서 전 거의 모든 앱에서 추적 기능을 꺼버렸어요."
               }
             }
           ]
@@ -1883,8 +1883,8 @@
     },
     {
       "id": "l115-p-1",
-      "en": "Do you ever let a chatbot write personal messages or research stats?",
-      "spokenText": "Do you ever let a chatbot write personal messages or research stats?",
+      "en": "Do you ever use AI for personal messages or looking up facts?",
+      "spokenText": "Do you ever use AI for personal messages or looking up facts?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "That's where I draw the line - personal messages should stay human.",
@@ -1895,22 +1895,22 @@
         "en": "AI Uses & Limits",
         "ja": "AI活用と線引き",
         "ne": "AI प्रयोग र सीमा",
-        "zh": "AI 用法与界限",
-        "ko": "AI 활용과 기준"
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
       },
       "contextCue": {
         "en": "Naming personal boundaries & verifying facts - \"Draw the line\" expresses a personal boundary clearly without sounding judgmental.",
-        "ja": "AIに任せない線引きと事実確認を伝える（\"Draw the line\" は「ここから先はNGと自分なりに線を引く」という意味の定番表現です。相手のやり方を否定せず、自分のマイルールとして角を立てずに伝えられるのが便利です。）",
-        "ne": "व्यक्तिगत सीमा राख्ने र तथ्य जाँच्ने कुरा गर्ने (\"Draw the line\" को शाब्दिक अर्थ धर्को तान्नु होइन, बरु 'म यहाँभन्दा अगाडि जान्नँ' भनेर आफ्नो नियम तोक्नु हो। अर्कालाई उपदेश नदिई आफ्नै सीमा प्रस्ट पार्न यो वाक्यांश चलाउनुस्।)",
-        "zh": "说清个人界限和核实事实（“Draw the line”专门用来亮出自己的个人界限，语气干脆又不显得在指责别人；注意别按中文“底线”直译成“bottom line”，后者在英语里通常指“核心要点”或财报里的“净利润”。）",
-        "ko": "AI 사용 기준과 팩트 체크 말하기 (한국어에서 '선을 긋다'는 상대에게 차갑게 들릴 때가 있지만, 영어 \"Draw the line\"은 상대를 지적하지 않고 '여기까진 내 기준이야'라고 담백하게 밝힐 때 써요.)"
+        "ja": "どこに線を引くか伝え、ハルシネーション対策の事実確認をすすめる（\"draw the line\" を使うと、相手を否定せずに自分のこだわりや基準を自然に伝えられます。）",
+        "ne": "आफ्नो व्यक्तिगत सीमा तोक्ने र तथ्य जाँच्न सम्झाउँदा (\"draw the line\" ले अर्कोको आलोचना नगरी आफ्नो स्पष्ट सीमा देखाउँछ।)",
+        "zh": "说明个人底线并提醒自己核实事实（用 \"draw the line\" 表达个人底线，清晰有力又不会像在说教。）",
+        "ko": "개인적 기준선 말하고 사실 확인 강조하기 (\"draw the line\"은 상대 선택을 비난하지 않으면서 내 기준만 분명히 말할 때 좋아요.)"
       },
       "meaning": {
-        "en": "Naming personal boundaries & verifying facts",
-        "ja": "チャットボットに個人的なメッセージを書かせたり、データや統計を調べさせたりすることもありますか？",
-        "ne": "हजुर कहिल्यै निजी म्यासेज लेख्न वा डेटा खोज्न च्याटबटलाई लगाउनुहुन्छ?",
-        "zh": "你会让聊天机器人帮你写私人消息，或者查数据资料吗？",
-        "ko": "사적인 메시지 쓰거나 통계 자료 찾을 때도 챗봇한테 맡겨 보셨어요?"
+        "en": "Do you ever use AI for personal messages or looking up facts?",
+        "ja": "私用のメッセージ書いたり、調べ物したりするのにAI使うことある？",
+        "ne": "व्यक्तिगत म्यासेज लेख्न वा तथ्यहरू खोज्न कहिल्यै एआई प्रयोग गर्छौ?",
+        "zh": "你平时会用 AI 写私人消息或者查资料吗？",
+        "ko": "개인적인 메시지 쓰거나 사실 확인할 때 AI 써본 적 있어요?"
       },
       "scene": "office-desk",
       "seed": 129,
@@ -1984,8 +1984,8 @@
       "spokenText": "You can tell right away when a reply was written by a bot.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Right? One weird prompt and it sounds totally robotic.",
-        "spokenText": "Right? One weird prompt and it sounds totally robotic."
+        "en": "Right? You can spot AI stuff a mile away.",
+        "spokenText": "Right? You can spot AI stuff a mile away."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -2019,8 +2019,8 @@
       "spokenText": "Half those polished photos on my feed look A I generated.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Right? One weird prompt and it sounds totally robotic.",
-        "spokenText": "Right? One weird prompt and it sounds totally robotic."
+        "en": "Right? You can spot AI stuff a mile away.",
+        "spokenText": "Right? You can spot AI stuff a mile away."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -2050,30 +2050,30 @@
     },
     {
       "id": "l115-r-1",
-      "en": "Right? One weird prompt and it sounds totally robotic.",
-      "spokenText": "Right? One weird prompt and it sounds totally robotic.",
+      "en": "Right? You can spot AI stuff a mile away.",
+      "spokenText": "Right? You can spot AI stuff a mile away.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "AI Uses & Limits",
         "ja": "AI活用と線引き",
         "ne": "AI प्रयोग र सीमा",
-        "zh": "AI 用法与界限",
-        "ko": "AI 활용과 기준"
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
       },
       "contextCue": {
         "en": "When someone says \"You can tell right away when a reply was written by a bot.\" (Spotting bot replies & AI-generated images online)",
-        "ja": "「You can tell right away when a reply was written by a bot.」と言われたときの返事（ボット返信やAI生成画像を見抜いて話す）",
-        "ne": "\"You can tell right away when a reply was written by a bot.\" भन्दा फर्काउने जवाफ (अनलाइनमा बटको रिप्लाई र AI फोटो चिन्ने)",
-        "zh": "当对方说“You can tell right away when a reply was written by a bot.”时的回应（识破网上的机器人回复和 AI 图）",
-        "ko": "\"You can tell right away when a reply was written by a bot.\"라고 말을 걸어왔을 때의 대답 (봇 답장과 AI 이미지 알아채기)"
+        "ja": "「You can tell right away when a reply was written by a bot.」と言われたときの返事（ボットの返信やAI生成画像を見抜いて話す）",
+        "ne": "\"You can tell right away when a reply was written by a bot.\" भन्दा फर्काउने जवाफ (बटको रिप्लाई वा AI फोटो चिनेर कुरा गर्दा)",
+        "zh": "当对方说“You can tell right away when a reply was written by a bot.”时的回应（识别机器人回复与网上的 AI 假图）",
+        "ko": "\"You can tell right away when a reply was written by a bot.\"라고 말을 걸어왔을 때의 대답 (봇 답글과 AI 생성 이미지 알아채고 말하기)"
       },
       "meaning": {
-        "en": "Spotting bot replies & AI-generated images online",
-        "ja": "わかる！プロンプトがちょっと変だと、一気にロボットっぽい文章になるよね。",
-        "ne": "हो नि! अलिकति नमिल्दो प्रम्प्ट दियो कि पूरै मेसिनले बोलेको जस्तो सुनिन्छ।",
-        "zh": "可不是嘛，提示词稍微写得怪一点，整段话就满满的机器味。",
-        "ko": "그치? 프롬프트 하나만 이상해도 완전 로봇 말투 되잖아."
+        "en": "Right? You can spot AI stuff a mile away.",
+        "ja": "だよね？AIが書いたやつって一発でわかるよね。",
+        "ne": "हो नि? एआईले लेखेको कुरा त टाढैबाट चिनिन्छ नि।",
+        "zh": "对吧？AI 写的东西一眼就能看出来。",
+        "ko": "맞죠? AI가 쓴 건 딱 보면 바로 티가 나요."
       },
       "scene": "office-desk",
       "seed": 134,
@@ -2081,30 +2081,30 @@
     },
     {
       "id": "l115-r-2",
-      "en": "Totally, even autocomplete sounds more natural sometimes.",
-      "spokenText": "Totally, even autocomplete sounds more natural sometimes.",
+      "en": "Totally, something always feels slightly off.",
+      "spokenText": "Totally, something always feels slightly off.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "AI Uses & Limits",
         "ja": "AI活用と線引き",
         "ne": "AI प्रयोग र सीमा",
-        "zh": "AI 用法与界限",
-        "ko": "AI 활용과 기준"
+        "zh": "AI 用法与底线",
+        "ko": "AI 활용과 기준선"
       },
       "contextCue": {
         "en": "When someone says \"You can tell right away when a reply was written by a bot.\" (Spotting bot replies & AI-generated images online)",
-        "ja": "「You can tell right away when a reply was written by a bot.」と言われたときの返事（ボット返信やAI生成画像を見抜いて話す）",
-        "ne": "\"You can tell right away when a reply was written by a bot.\" भन्दा फर्काउने जवाफ (अनलाइनमा बटको रिप्लाई र AI फोटो चिन्ने)",
-        "zh": "当对方说“You can tell right away when a reply was written by a bot.”时的回应（识破网上的机器人回复和 AI 图）",
-        "ko": "\"You can tell right away when a reply was written by a bot.\"라고 말을 걸어왔을 때의 대답 (봇 답장과 AI 이미지 알아채기)"
+        "ja": "「You can tell right away when a reply was written by a bot.」と言われたときの返事（ボットの返信やAI生成画像を見抜いて話す）",
+        "ne": "\"You can tell right away when a reply was written by a bot.\" भन्दा फर्काउने जवाफ (बटको रिप्लाई वा AI फोटो चिनेर कुरा गर्दा)",
+        "zh": "当对方说“You can tell right away when a reply was written by a bot.”时的回应（识别机器人回复与网上的 AI 假图）",
+        "ko": "\"You can tell right away when a reply was written by a bot.\"라고 말을 걸어왔을 때의 대답 (봇 답글과 AI 생성 이미지 알아채고 말하기)"
       },
       "meaning": {
-        "en": "Spotting bot replies & AI-generated images online",
-        "ja": "ほんとそれ、たまに予測変換のほうがまだ自然に感じるくらいだよ。",
-        "ne": "सही हो, कहिलेकाहीँ त अटोकम्प्लिट नै त्योभन्दा मान्छेले लेखेजस्तो सुनिन्छ।",
-        "zh": "确实，有时候连自动补全接出来的话都比它像人话。",
-        "ko": "맞아, 가끔은 자동 완성이 더 사람 말 같을 때도 있어."
+        "en": "Totally, something always feels slightly off.",
+        "ja": "ほんとそれ、なんか微妙に違和感があるんだよね。",
+        "ne": "एकदम हो, सधैँ कता-कता अलिकति अस्वाभाविक जस्तो लाग्छ।",
+        "zh": "太对了，总觉得哪里怪怪的。",
+        "ko": "맞아요, 항상 뭔가 살짝 어색한 느낌이 있어요."
       },
       "scene": "office-desk",
       "seed": 135,
@@ -2438,8 +2438,8 @@
     },
     {
       "id": "l115-st-ex-6",
-      "en": "Do you share your live phone location with friends?",
-      "spokenText": "Do you share your live phone location with friends?",
+      "en": "Do you share your location with friends?",
+      "spokenText": "Do you share your location with friends?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Just with my roommate and sister when I'm heading home late.",
@@ -2448,24 +2448,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Algorithms & Privacy",
-        "ja": "アルゴリズムとプライバシー",
-        "ne": "अल्गोरिदम र प्राइभेसी",
-        "zh": "算法与隐私",
-        "ko": "알고리즘과 개인정보"
+        "ja": "アルゴリズムと広告",
+        "ne": "एल्गोरिदम र गोपनीयता",
+        "zh": "算法与隐私设置",
+        "ko": "알고리즘과 프라이버시"
       },
       "contextCue": {
         "en": "Talking about sharing live phone location with close people",
-        "ja": "位置情報の共有範囲について話す",
-        "ne": "नजिकका मान्छेसँग लाइभ लोकेसन सेयर गर्नेबारे",
-        "zh": "聊跟亲友共享实时定位",
-        "ko": "실시간 위치 공유 기준 말하기"
+        "ja": "リアルタイムの位置情報を誰と共有しているか話す",
+        "ne": "नजिकका साथी वा परिवारसँग लाइभ लोकेसन सेयर गर्ने कुरा गर्दा",
+        "zh": "聊聊跟亲友共享手机实时位置的习惯",
+        "ko": "실시간 위치 공유를 누구와 해 두는지 이야기하기"
       },
       "meaning": {
-        "en": "Talking about sharing live phone location with close people",
-        "ja": "友達とスマホの位置情報って共有してる？",
-        "ne": "तिमी साथीहरूसँग आफ्नो फोनको लाइभ लोकेसन सेयर गर्छौ?",
-        "zh": "你会跟朋友共享手机实时定位吗？",
-        "ko": "너 친구들이랑 폰 실시간 위치 공유해?"
+        "en": "Do you share your location with friends?",
+        "ja": "友達と位置情報って共有してる？",
+        "ne": "तिमी साथीहरूसँग आफ्नो लोकेसन सेयर गर्छौ?",
+        "zh": "你会跟朋友共享定位吗？",
+        "ko": "친구들이랑 위치 공유해요?"
       },
       "scene": "office-desk",
       "seed": 146,

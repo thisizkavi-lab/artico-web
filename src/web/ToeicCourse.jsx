@@ -1,363 +1,516 @@
-import { useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { useLanguage } from './Language'
+import { TOEIC_PARTS, TOEIC_SECTIONS, toeicHash, toeicPartByNumber, toeicSectionById } from './toeic/toeicNavigation'
 import {
-  TOEIC_PARTS,
-  TOEIC_SECTIONS,
-  toeicHash,
-  toeicSectionById,
-} from './toeic/toeicNavigation'
-import {
-  formatMmSs,
+  clearActiveMockCheckpoint,
+  getDueMistakes,
   loadToeicState,
+  recordItemOutcomes,
+  recordLastVisited,
   recordPracticeResult,
+  saveActiveMockCheckpoint,
+  saveDiagnosticResult,
   saveMockCompletion,
   saveToeicState,
+  skipDiagnostic,
+  toggleBookmark,
   toggleLessonComplete,
 } from './toeic/toeicState'
-import ToeicHome from './toeic/ToeicHome'
+import {
+  checkToeicAccess,
+  getActiveToeicAccountId,
+  setActiveToeicAccountId,
+} from './toeic/entitlement'
+import {
+  getAllMockCatalog,
+  getAllPracticeCatalog,
+  loadMockLauncherPayload,
+  loadPracticeTaskPayload,
+} from './toeic/bankLoader'
+import { getStudyLessonById, getStudyLessons } from './toeic/study/index'
+import { getPracticeTaskById } from './toeic/practice/index'
+import { getMockLauncherById } from './toeic/mocks/index'
 import ToeicOverview from './toeic/ToeicOverview'
 import ToeicStudyLessonView from './toeic/ToeicStudyLessonView'
 import ToeicPracticeRunner from './toeic/ToeicPracticeRunner'
 import ToeicMockEngine from './toeic/ToeicMockEngine'
-import { getStudyLessonById, getStudyLessons } from './toeic/study/index'
-import { getPracticeTaskById, getPracticeTasks } from './toeic/practice/index'
-import { getMockLauncherById, TOEIC_MOCK_LAUNCHERS } from './toeic/mocks/index'
+import ToeicReviewHub from './toeic/ToeicReviewHub'
+import ToeicEtsFooter from './toeic/components/ToeicEtsFooter'
+import ToeicIcon from './toeic/components/ToeicIcons'
 import './toeic/toeic.css'
 
-function countTaskItems(task) {
-  if (task.kind === 'part1' || task.kind === 'part2' || task.kind === 'part5') {
-    return task.items?.length || 0
-  }
-  if (task.kind === 'part6') return task.blanks?.length || 0
-  return task.questions?.length || 0
+const HERO_SKILLS = {
+  1: ['An action or a finished arrangement?', '動作中か、完了した状態か？'],
+  2: ['When a question is the answer', '質問で返す自然な応答'],
+  3: ['Following two or three speakers', '会話の流れと最終決定'],
+  4: ['Catching mid-talk updates', 'アナウンスの変更点をつかむ'],
+  5: ['Reading the whole sentence frame', '文全体の骨格で品詞を決める'],
+  6: ['Clues before and after the gap', '空欄の前後のつながりを読む'],
+  7: ['Connecting clues across documents', '複数文書の手がかりを照合する'],
 }
 
-function formatLessonPartMeta(lesson, ja) {
-  if (lesson.part === 0) return ja ? '基礎スキル' : 'Core Skills'
-  return `Part ${lesson.part}`
-}
-
-function formatMockMode(mode, ja) {
-  if (mode === 'listening') return ja ? 'リスニング' : 'Listening'
-  if (mode === 'reading') return ja ? 'リーディング' : 'Reading'
-  return ja ? '全200問' : 'Full Exam'
-}
-
-function SkillSectionView({ section, route, state, onToggleLesson, onRecordPractice, language }) {
+function AccessGateNotice({ access, language, onBackHref }) {
   const ja = language === 'ja'
-  const activeMode = route.mode === 'practice' || route.task ? 'practice' : 'study'
-  const allSectionLessons = getStudyLessons(section)
-  const allSectionTasks = getPracticeTasks(section)
-
-  const candidateLesson = route.lesson ? getStudyLessonById(route.lesson) : null
-  const openLesson =
-    candidateLesson && allSectionLessons.some((item) => item.id === candidateLesson.id)
-      ? candidateLesson
-      : null
-
-  if (openLesson && activeMode === 'study') {
-    const idx = allSectionLessons.findIndex((item) => item.id === openLesson.id)
-    const nextLesson = idx >= 0 ? allSectionLessons[idx + 1] ?? null : null
-    return (
-      <ToeicStudyLessonView
-        key={openLesson.id}
-        lesson={openLesson}
-        section={section}
-        isCompleted={state.completedLessons.includes(openLesson.id)}
-        onToggleComplete={onToggleLesson}
-        nextLesson={nextLesson}
-        language={language}
-      />
-    )
-  }
-
-  const candidateTask = route.task ? getPracticeTaskById(route.task) : null
-  const openTask =
-    candidateTask && allSectionTasks.some((item) => item.id === candidateTask.id)
-      ? candidateTask
-      : null
-
-  if (openTask && activeMode === 'practice') {
-    return (
-      <ToeicPracticeRunner
-        key={openTask.id}
-        task={openTask}
-        previousRecord={state.practiceHistory[openTask.id]}
-        onRecordResult={onRecordPractice}
-        language={language}
-      />
-    )
-  }
-
-  const sectionParts = TOEIC_PARTS.filter((p) => p.section === section)
-  const hasFoundations = activeMode === 'study' && allSectionLessons.some((l) => l.part === 0)
-  const validPart =
-    route.part !== undefined &&
-    ((route.part === 0 && hasFoundations) || sectionParts.some((p) => p.number === route.part))
-      ? route.part
-      : null
-
-  const selectedPartMeta = validPart && validPart > 0
-    ? sectionParts.find((p) => p.number === validPart)
-    : null
-  const lessons = getStudyLessons(section, validPart)
-  const tasks = getPracticeTasks(section, validPart)
-
   return (
-    <div>
-      <header className="tc-page-head">
-        <div className="tc-page-head-row">
-          <div>
-            <p className="tc-page-meta">
-              {section === 'listening'
-                ? (ja ? 'Parts 1-4 · 100問 · 約45分 · 米英加豪4か国発音' : 'Parts 1-4 · 100 questions · ~45 minutes · US, UK, CA & AU voices')
-                : (ja ? 'Parts 5-7 · 100問 · 75分 · 短文・長文穴埋め・複数文書読解' : 'Parts 5-7 · 100 questions · 75 minutes · Sentences, texts & passages')}
-            </p>
-            <h1>
-              {section === 'listening'
-                ? (ja ? 'リスニング (Listening)' : 'Listening')
-                : (ja ? 'リーディング (Reading)' : 'Reading')}
-            </h1>
-          </div>
-
-          <nav className="tc-segmented" aria-label={ja ? '学習・演習の切り替え' : 'Switch Study or Practice'}>
-            <a
-              href={toeicHash(section, { mode: 'study' })}
-              className={activeMode === 'study' ? 'is-active' : ''}
-              aria-current={activeMode === 'study' ? 'page' : undefined}
-            >
-              {ja ? '学習' : 'Study'}
-            </a>
-            <a
-              href={toeicHash(section, { mode: 'practice' })}
-              className={activeMode === 'practice' ? 'is-active' : ''}
-              aria-current={activeMode === 'practice' ? 'page' : undefined}
-            >
-              {ja ? '演習' : 'Practice'}
-            </a>
-          </nav>
-        </div>
-      </header>
-
-      {/* Interactive Part Filter Strip with full Part names */}
-      <div className="tc-filter-bar">
-        <nav className="tc-filter-row" aria-label={ja ? 'パートで絞り込み' : 'Filter by Part'}>
-          <a
-            href={toeicHash(section, { mode: activeMode })}
-            className={`tc-part-tab${validPart === null ? ' is-active' : ''}`}
-          >
-            {ja ? '全パート' : 'All Parts'}
+    <div className="callout late">
+      <h3>{ja ? '有料プラン対象コンテンツ' : 'Included in the full course'}</h3>
+      <p>{ja ? access.jaMessage : access.message}</p>
+      <div className="studyFoot">
+        <a className="action" href={toeicHash('listening', { mode: 'study', lesson: 'l2-indirect-responses' })}>
+          <span>{ja ? '無料サンプル (Part 2)' : 'Try Part 2 sample'}</span>
+          <ToeicIcon name="arrow-right" />
+        </a>
+        {onBackHref && (
+          <a className="bare" href={onBackHref}>
+            <span>{ja ? '戻る' : 'Back'}</span>
           </a>
-          {hasFoundations && (
-            <a
-              href={toeicHash(section, { mode: activeMode, part: 0 })}
-              className={`tc-part-tab${validPart === 0 ? ' is-active' : ''}`}
-            >
-              {ja ? '基礎スキル' : 'Core Skills'}
-            </a>
-          )}
-          {sectionParts.map((part) => (
-            <a
-              key={part.number}
-              href={toeicHash(section, { mode: activeMode, part: part.number })}
-              className={`tc-part-tab${validPart === part.number ? ' is-active' : ''}`}
-            >
-              Part {part.number}: {part.name}
-            </a>
-          ))}
-        </nav>
-
-        {selectedPartMeta && (
-          <p className="tc-part-brief">
-            {selectedPartMeta.range} ({selectedPartMeta.count} {ja ? '問' : 'questions'}) ·{' '}
-            {ja ? selectedPartMeta.jaSummary : selectedPartMeta.summary}
-          </p>
         )}
       </div>
-
-      {/* Scannable Badge-Free Lesson / Practice Rows */}
-      {activeMode === 'study' ? (
-        <ul className="tc-row-list" aria-label={ja ? '学習レッスン一覧' : 'Study lessons'}>
-          {lessons.map((lesson, index) => {
-            const done = state.completedLessons.includes(lesson.id)
-            return (
-              <li key={lesson.id}>
-                <a
-                  className="tc-row-item"
-                  href={toeicHash(section, { mode: 'study', lesson: lesson.id })}
-                >
-                  <span className="tc-row-num">{String(index + 1).padStart(2, '0')}</span>
-                  <span className="tc-row-main">
-                    <strong className="tc-row-title">
-                      {ja ? lesson.jaTitle || lesson.title : lesson.title}
-                    </strong>
-                    <span className="tc-row-summary">
-                      {ja ? lesson.jaSummary || lesson.summary : lesson.summary}
-                    </span>
-                    <span className="tc-row-sub">
-                      {formatLessonPartMeta(lesson, ja)} · ~{lesson.minutes} {ja ? '分' : 'min'}
-                    </span>
-                  </span>
-                  <span className="tc-row-end">
-                    {done && <span className="tc-row-done">{ja ? '完了' : 'Done'}</span>}
-                    <span className="tc-row-arrow" aria-hidden="true">→</span>
-                  </span>
-                </a>
-              </li>
-            )
-          })}
-        </ul>
-      ) : (
-        <ul className="tc-row-list" aria-label={ja ? '演習セット一覧' : 'Practice sets'}>
-          {tasks.map((task, index) => {
-            const rec = state.practiceHistory[task.id]
-            const count = countTaskItems(task)
-            return (
-              <li key={task.id}>
-                <a
-                  className="tc-row-item"
-                  href={toeicHash(section, { mode: 'practice', task: task.id })}
-                >
-                  <span className="tc-row-num">{String(index + 1).padStart(2, '0')}</span>
-                  <span className="tc-row-main">
-                    <strong className="tc-row-title">
-                      {ja ? task.jaTitle || task.title : task.title}
-                    </strong>
-                    <span className="tc-row-summary">
-                      {ja ? task.jaSummary || task.summary : task.summary}
-                    </span>
-                    <span className="tc-row-sub">
-                      Part {task.part} · {count} {ja ? '問' : 'questions'} ·{' '}
-                      {ja ? `目安 ${formatMmSs(task.targetSeconds)}` : `${formatMmSs(task.targetSeconds)} pace`}
-                    </span>
-                  </span>
-                  <span className="tc-row-end">
-                    {rec ? (
-                      <span className="tc-row-done">
-                        {ja ? `最高 ${rec.bestCorrect}/${rec.total}` : `${rec.bestCorrect}/${rec.total} best`}
-                      </span>
-                    ) : (
-                      <span>{ja ? '開始' : 'Start'}</span>
-                    )}
-                    <span className="tc-row-arrow" aria-hidden="true">→</span>
-                  </span>
-                </a>
-              </li>
-            )
-          })}
-        </ul>
-      )}
     </div>
   )
 }
 
-function MocksHubView({ route, state, onCompleteMock, language }) {
+function ToeicHome({ state, language }) {
   const ja = language === 'ja'
-  const activeLauncher = route.form ? getMockLauncherById(route.form) : null
+  const [homeMode, setHomeMode] = useState('study')
+  const completedSet = useMemo(() => new Set(state.completedLessons), [state.completedLessons])
+  const allPractice = useMemo(() => getAllPracticeCatalog(), [])
 
-  if (activeLauncher) {
-    return (
-      <ToeicMockEngine
-        key={activeLauncher.id}
-        form={activeLauncher.form}
-        mode={activeLauncher.mode}
-        onComplete={onCompleteMock}
-        onExit={() => {
-          window.location.hash = toeicHash('mocks')
-        }}
-        language={language}
-      />
-    )
+  const resumePart =
+    state.lastVisited?.part && state.lastVisited.part >= 1 && state.lastVisited.part <= 7
+      ? state.lastVisited.part
+      : 2
+  const resumeMeta = toeicPartByNumber(resumePart)
+  const resumeHeroTitle =
+    homeMode === 'study'
+      ? (ja ? HERO_SKILLS[resumePart][1] : HERO_SKILLS[resumePart][0])
+      : (ja ? resumeMeta.jaName : resumeMeta.name)
+
+  const renderSection = (title, parts, iconName) => (
+    <section>
+      <h2>
+        <ToeicIcon name={iconName} />
+        <span>{title}</span>
+      </h2>
+      {parts.map((p) => {
+        const partLessons = getStudyLessons(p.section, p.number)
+        const partPractice = allPractice.filter((t) => t.part === p.number)
+        const done =
+          homeMode === 'study'
+            ? partLessons.length > 0 && partLessons.every((l) => completedSet.has(l.id))
+            : partPractice.length > 0 && partPractice.some((t) => Boolean(state.practiceHistory[t.id]))
+
+        return (
+          <a
+            key={p.number}
+            href={toeicHash(p.section, { mode: homeMode, part: p.number })}
+            className={`partRow${p.number === resumePart ? ' here' : ''}`}
+          >
+            <span className="number">{String(p.number).padStart(2, '0')}</span>
+            <span>{ja ? p.jaName : p.name}</span>
+            {done && <ToeicIcon name="check" className="done" />}
+            <ToeicIcon name="chevron-right" />
+          </a>
+        )
+      })}
+    </section>
+  )
+
+  return (
+    <div>
+      {/* Exact Course-overview.jpg header */}
+      <div className="split homeTitle">
+        <h1>TOEIC Listening &amp; Reading</h1>
+        <a href={toeicHash('overview')} className="bare">
+          <ToeicIcon name="book-open" />
+          <span>{ja ? 'テストガイド' : 'Test guide'}</span>
+        </a>
+      </div>
+
+      {/* Exact Course-overview.jpg ice-blue hero with Office-conversation.svg */}
+      <section className="hero">
+        <div className="intro">
+          <div className="line">
+            <ToeicIcon name={resumePart < 5 ? 'headphones' : 'book-open'} />
+            <span>{resumePart < 5 ? 'Listening' : 'Reading'}</span>
+            <i />
+            <span>Part {resumePart}</span>
+          </div>
+          <h2>{resumeHeroTitle}</h2>
+          <a href={toeicHash(resumeMeta.section, { mode: homeMode, part: resumePart })} className="action">
+            <span>
+              {homeMode === 'study'
+                ? (ja ? 'レッスンを続ける' : 'Continue lesson')
+                : (ja ? '練習を始める' : 'Start practice')}
+            </span>
+            <ToeicIcon name="arrow-right" />
+          </a>
+        </div>
+        <figure aria-hidden="true">
+          <img src="assets/toeic/office-conversation.svg" alt="" />
+        </figure>
+      </section>
+
+      {/* Exact Course-overview.jpg mode strip */}
+      <div className="modes homeModes">
+        <nav className="tabs" aria-label="Lesson mode">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={homeMode === 'study'}
+            onClick={() => setHomeMode('study')}
+          >
+            <ToeicIcon name="book-open" />
+            <span>Study</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={homeMode === 'practice'}
+            onClick={() => setHomeMode('practice')}
+          >
+            <ToeicIcon name="headphones" />
+            <span>Practice</span>
+          </button>
+        </nav>
+
+        <a href={toeicHash('mocks')} className="bare">
+          <ToeicIcon name="clock-3" />
+          <span>{ja ? '模擬試験' : 'Mock tests'}</span>
+          <ToeicIcon name="chevron-right" />
+        </a>
+      </div>
+
+      {/* Exact Course-overview.jpg clean 2-column 7-part directory */}
+      <div className="parts">
+        {renderSection('Listening', TOEIC_PARTS.filter((p) => p.section === 'listening'), 'headphones')}
+        {renderSection('Reading', TOEIC_PARTS.filter((p) => p.section === 'reading'), 'book-open')}
+      </div>
+    </div>
+  )
+}
+
+function SkillSectionView({
+  section,
+  route,
+  state,
+  accountId,
+  onToggleLesson,
+  onToggleBookmark,
+  onRecordPractice,
+  language,
+}) {
+  const ja = language === 'ja'
+  const activeMode = route.mode === 'practice' || route.task ? 'practice' : 'study'
+  const selectedPart = route.part ?? null
+
+  // Resolve target task when entering a part in Practice mode directly (just like the prototype!)
+  const targetTaskId = useMemo(() => {
+    if (route.task) return route.task
+    if (activeMode === 'practice' && selectedPart && selectedPart >= 1) {
+      const partTasks = getAllPracticeCatalog(section, selectedPart)
+      return partTasks[0]?.id || null
+    }
+    return null
+  }, [activeMode, route.task, section, selectedPart])
+
+  const [loadedTask, setLoadedTask] = useState(() => (targetTaskId ? getPracticeTaskById(targetTaskId) : null))
+  const [loadingTask, setLoadingTask] = useState(false)
+
+  useEffect(() => {
+    let cancelled = false
+    if (!targetTaskId) {
+      setLoadedTask(null)
+      return undefined
+    }
+    const syncFound = getPracticeTaskById(targetTaskId)
+    if (syncFound) {
+      setLoadedTask(syncFound)
+      return undefined
+    }
+    setLoadingTask(true)
+    loadPracticeTaskPayload(targetTaskId)
+      .then((res) => {
+        if (!cancelled) {
+          setLoadedTask(res)
+          setLoadingTask(false)
+        }
+      })
+      .catch(() => {
+        if (!cancelled) setLoadingTask(false)
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [targetTaskId])
+
+  // Direct Study Lesson (when ?lesson= or ?part= is given)
+  if (activeMode === 'study' && (route.lesson || selectedPart !== null)) {
+    const partLessons = selectedPart !== null ? getStudyLessons(section, selectedPart) : []
+    const lesson = route.lesson ? getStudyLessonById(route.lesson) : partLessons[0]
+    if (lesson) {
+      const access = checkToeicAccess('lesson', lesson.id, accountId)
+      if (!access.allowed) {
+        return <AccessGateNotice access={access} language={language} onBackHref={toeicHash('home')} />
+      }
+      const samePartLessons = getStudyLessons(section, lesson.part)
+      const allSecLessons = getStudyLessons(section)
+      const idx = allSecLessons.findIndex((item) => item.id === lesson.id)
+      const nextLesson = idx >= 0 && idx < allSecLessons.length - 1 ? allSecLessons[idx + 1] : null
+      return (
+        <ToeicStudyLessonView
+          key={lesson.id}
+          lesson={lesson}
+          section={section}
+          partLessons={samePartLessons}
+          isCompleted={state.completedLessons.includes(lesson.id)}
+          isBookmarked={state.bookmarks.includes(lesson.id)}
+          onToggleComplete={onToggleLesson}
+          onToggleBookmark={onToggleBookmark}
+          nextLesson={nextLesson}
+          language={language}
+        />
+      )
+    }
+  }
+
+  // Direct Practice Booklet (when ?task= or ?part= is given)
+  if (activeMode === 'practice' && targetTaskId) {
+    const access = checkToeicAccess('practice', targetTaskId, accountId)
+    if (!access.allowed) {
+      return <AccessGateNotice access={access} language={language} onBackHref={toeicHash('home')} />
+    }
+    if (loadingTask) {
+      return <p className="mute late">{ja ? '読み込み中...' : 'Loading practice set...'}</p>
+    }
+    if (loadedTask) {
+      const partTasks = getAllPracticeCatalog(section, loadedTask.part)
+      const pos = partTasks.findIndex((c) => c.id === loadedTask.id)
+      const nextTask = pos >= 0 && pos < partTasks.length - 1 ? partTasks[pos + 1] : null
+      return (
+        <ToeicPracticeRunner
+          key={loadedTask.id}
+          task={loadedTask}
+          partTasks={partTasks}
+          onRecordResult={onRecordPractice}
+          nextTask={nextTask}
+          language={language}
+        />
+      )
+    }
+  }
+
+  // Section overview fallback (when visiting /listening or /reading directly with no ?part=)
+  const sectionParts = TOEIC_PARTS.filter((p) => p.section === section)
+  const sectionMeta = toeicSectionById(section)
+  return (
+    <div>
+      <a href={toeicHash('home')} className="back">
+        <ToeicIcon name="chevron-left" />
+        <span>TOEIC</span>
+      </a>
+      <h1 className="late">{sectionMeta.title}</h1>
+      <p className="mute sm" style={{ marginTop: 6 }}>{ja ? sectionMeta.jaSummary : sectionMeta.summary}</p>
+      <div className="modes homeModes">
+        <nav className="tabs" aria-label="Lesson mode">
+          <a href={toeicHash(section, { mode: 'study' })} aria-current={activeMode === 'study' ? 'page' : undefined}>
+            <ToeicIcon name="book-open" />
+            <span>Study</span>
+          </a>
+          <a href={toeicHash(section, { mode: 'practice' })} aria-current={activeMode === 'practice' ? 'page' : undefined}>
+            <ToeicIcon name="headphones" />
+            <span>Practice</span>
+          </a>
+        </nav>
+      </div>
+      <div style={{ marginTop: 18 }}>
+        {sectionParts.map((p) => (
+          <a
+            key={p.number}
+            href={toeicHash(section, { mode: activeMode, part: p.number })}
+            className="partRow"
+          >
+            <span className="number">{String(p.number).padStart(2, '0')}</span>
+            <span>Part {p.number}: {p.name}</span>
+            <ToeicIcon name="chevron-right" />
+          </a>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function MocksHubView({
+  route,
+  state,
+  accountId,
+  onSaveCheckpoint,
+  onClearCheckpoint,
+  onCompleteMock,
+  onCompleteDiagnostic,
+  onSkipDiagnostic,
+  language,
+}) {
+  const ja = language === 'ja'
+  const catalog = useMemo(() => getAllMockCatalog(), [])
+  const dueCount = useMemo(() => getDueMistakes(state).length, [state])
+  const [loadedLauncher, setLoadedLauncher] = useState(() => (route.form ? getMockLauncherById(route.form) : null))
+  const [loadingForm, setLoadingForm] = useState(false)
+
+  useEffect(() => {
+    let cancelled = false
+    if (!route.form) {
+      setLoadedLauncher(null)
+      return undefined
+    }
+    const syncFound = getMockLauncherById(route.form)
+    if (syncFound) {
+      setLoadedLauncher(syncFound)
+      return undefined
+    }
+    setLoadingForm(true)
+    loadMockLauncherPayload(route.form)
+      .then((res) => {
+        if (!cancelled) {
+          setLoadedLauncher(res)
+          setLoadingForm(false)
+        }
+      })
+      .catch(() => {
+        if (!cancelled) setLoadingForm(false)
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [route.form])
+
+  if (route.form) {
+    const access = checkToeicAccess('mock', route.form, accountId)
+    if (!access.allowed) {
+      return <AccessGateNotice access={access} language={language} onBackHref={toeicHash('mocks')} />
+    }
+    if (loadingForm) return <p className="mute late">{ja ? '読み込み中...' : 'Loading exam form...'}</p>
+    if (loadedLauncher) {
+      const parentFormId = loadedLauncher.parentFormId || loadedLauncher.form.id
+      const isDiag = loadedLauncher.mode === 'diagnostic'
+      return (
+        <ToeicMockEngine
+          key={loadedLauncher.id}
+          form={loadedLauncher.form}
+          launcherId={loadedLauncher.id}
+          mode={loadedLauncher.mode}
+          exposedInfo={state.exposedForms[parentFormId] || null}
+          savedCheckpoint={state.activeMock}
+          onSaveCheckpoint={onSaveCheckpoint}
+          onClearCheckpoint={onClearCheckpoint}
+          onComplete={(report, outcomes) => {
+            if (isDiag) onCompleteDiagnostic(report, outcomes)
+            else onCompleteMock(report, outcomes)
+          }}
+          onSkipDiagnostic={
+            isDiag
+              ? () => {
+                  onSkipDiagnostic()
+                  window.location.hash = toeicHash('home')
+                }
+              : null
+          }
+          onExit={() => {
+            window.location.hash = toeicHash('mocks')
+          }}
+          language={language}
+        />
+      )
+    }
   }
 
   return (
     <div>
-      <header className="tc-page-head">
-        <p className="tc-page-meta">
-          {ja
-            ? 'Form 01 · 1回再生リスニング · 75分リーディング · 書き込み禁止ルール対応'
-            : 'Form 01 · Single-play Listening · 75-minute Reading · No booklet marking'}
-        </p>
-        <h1>Mock Tests</h1>
-        <p className="tc-page-lead">
-          {ja
-            ? '日本の公開テストと同じ条件（リスニング100問の1回再生、リーディング100問の75分制限、問題用紙への書き込み禁止、Part 2の3択マークシート）で受験できます。全200問の通し受験またはセクション別模試を選択してください。'
-            : 'Practice under Japan public test conditions: 100 single-play Listening questions, 100 Reading questions in 75 minutes, no highlighting during the test, and a right-hand OMR bubble rail.'}
-        </p>
-      </header>
+      <a href={toeicHash('home')} className="back">
+        <ToeicIcon name="chevron-left" />
+        <span>TOEIC</span>
+      </a>
 
-      <section className="tc-section-first" aria-label={ja ? '模試の選択' : 'Available mock exams'}>
-        <div className="tc-hairline-cols-3">
-          {TOEIC_MOCK_LAUNCHERS.map((launcher) => (
-            <div key={launcher.id} className="tc-launcher-card">
-              <span className="tc-launcher-meta">
-                {ja ? launcher.jaBadge || launcher.badge : launcher.badge}
-              </span>
-              <h2 className="tc-launcher-title">
-                {ja ? launcher.jaTitle : launcher.title}
-              </h2>
-              <p className="tc-launcher-summary">
-                {ja ? launcher.jaSummary : launcher.summary}
-              </p>
-              <div className="tc-launcher-foot">
-                <a
-                  className={`tc-btn tc-btn-block${launcher.mode === 'full' ? ' tc-btn-primary' : ''}`}
-                  href={toeicHash('mocks', { form: launcher.id })}
-                >
-                  {ja ? '模試を開始 →' : 'Start Mock Exam →'}
-                </a>
+      <div className="split late">
+        <h1>Mock Tests</h1>
+        <a href={toeicHash('home', { task: 'review' })} className="bare">
+          <span>{ja ? `間違いノート (${dueCount})` : `Review (${dueCount})`}</span>
+          <ToeicIcon name="chevron-right" />
+        </a>
+      </div>
+
+      <p className="late">
+        {ja
+          ? '日本の公開テストと同じ条件で受験します。結果は素点（正答数とパート別内訳）で表示されます。'
+          : 'Practice under Japan public paper test conditions. Each recording plays once and results report exact raw counts.'}
+      </p>
+
+      {/* Exact Prototype .testList hairline list */}
+      <section className="testList">
+        {catalog.map((launcher) => {
+          const isPrimary = launcher.mode === 'full' || launcher.mode === 'diagnostic'
+          return (
+            <div key={launcher.id} className="split testLine">
+              <div>
+                <h2>{ja ? launcher.jaTitle : launcher.title}</h2>
+                <p className="mute sm">{ja ? launcher.jaSummary : launcher.summary}</p>
               </div>
+              <a
+                href={toeicHash('mocks', { form: launcher.id })}
+                className={`action${isPrimary ? '' : ' ghost'}`}
+              >
+                <span>{ja ? '開始' : 'Start'}</span>
+                <ToeicIcon name="arrow-right" />
+              </a>
             </div>
-          ))}
-        </div>
+          )
+        })}
       </section>
 
-      {state.mockAttempts.length > 0 && (
-        <section className="tc-section">
-          <div className="tc-section-head">
-            <h2 className="tc-section-title">
-              {ja ? '最近の模試記録' : 'Recent Mock Attempts'}
-            </h2>
-          </div>
-          <div className="tc-table-wrap">
-            <table className="tc-table">
-              <thead>
-                <tr>
-                  <th>{ja ? '形式' : 'Exam'}</th>
-                  <th>{ja ? '正答数' : 'Raw Score'}</th>
-                  <th>{ja ? '参考スコア帯' : 'Estimated Score Range'}</th>
-                  <th>{ja ? '受験日' : 'Date'}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {state.mockAttempts.slice(0, 8).map((item) => (
-                  <tr key={item.id}>
-                    <td>
-                      <strong>{ja && item.jaFormTitle ? item.jaFormTitle : item.formTitle}</strong>{' '}
-                      ({formatMockMode(item.mode, ja)})
-                    </td>
-                    <td>
-                      {item.totalL > 0 ? `L ${item.rawL}/${item.totalL}` : ''}
-                      {item.totalL > 0 && item.totalR > 0 ? ' · ' : ''}
-                      {item.totalR > 0 ? `R ${item.rawR}/${item.totalR}` : ''}
-                    </td>
-                    <td>
-                      {item.mode === 'full'
-                        ? `${item.totalLow}-${item.totalHigh}`
-                        : item.lBand
-                          ? `L ${item.lBand.low}-${item.lBand.high} (${item.lBand.cefr})`
-                          : item.rBand
-                            ? `R ${item.rBand.low}-${item.rBand.high} (${item.rBand.cefr})`
-                            : '-'}
-                    </td>
-                    <td>{item.completedAt ? item.completedAt.slice(0, 10) : '-'}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
+      {state.activeMock && (
+        <a href={toeicHash('mocks', { form: state.activeMock.launcherId || state.activeMock.formId })} className="bare">
+          <span>{ja ? '途中の模試を再開する' : 'Resume current test'}</span>
+          <ToeicIcon name="arrow-right" />
+        </a>
       )}
+
+      {state.mockAttempts.length > 0 && (
+        <details className="fold">
+          <summary>
+            <span>{ja ? `過去の模試記録 (${state.mockAttempts.length})` : `Past attempts (${state.mockAttempts.length})`}</span>
+            <ToeicIcon name="chevron-down" />
+          </summary>
+          <div>
+            {state.mockAttempts.slice(0, 12).map((item) => (
+              <div key={item.id} className="choice-line">
+                <div>
+                  <strong>{ja && item.jaFormTitle ? item.jaFormTitle : item.formTitle}</strong>
+                  <p className="mute sm">
+                    {item.totalL > 0 ? `L ${item.rawL}/${item.totalL}` : ''}
+                    {item.totalL > 0 && item.totalR > 0 ? ' · ' : ''}
+                    {item.totalR > 0 ? `R ${item.rawR}/${item.totalR}` : ''}
+                    {' · '}
+                    {item.completedAt ? item.completedAt.slice(0, 10) : ''}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </details>
+      )}
+
+      <div className="late callout">
+        <h3>{ja ? '模試について' : 'During the test'}</h3>
+        <p>
+          {ja
+            ? '各リスニング音声は1回のみ再生されます。リーディングでは問題用紙への書き込みを無効化し、制限時間終了で自動的に提出されます。'
+            : 'Each recording plays once with no pause or replay. Reading runs on a single deadline clock across Parts 5-7 and submits automatically when time expires.'}
+        </p>
+        <a href={toeicHash('overview')} className="bare">
+          <ToeicIcon name="book-open" />
+          <span>{ja ? 'テストガイド' : 'Test guide'}</span>
+        </a>
+      </div>
     </div>
   )
 }
@@ -365,38 +518,56 @@ function MocksHubView({ route, state, onCompleteMock, language }) {
 export default function ToeicCourse({ route }) {
   const { language } = useLanguage()
   const ja = language === 'ja'
-  const [state, setState] = useState(() => loadToeicState())
+  const [accountId, setAccountId] = useState(() => getActiveToeicAccountId())
+  const [state, setState] = useState(() => loadToeicState(getActiveToeicAccountId()))
 
-  const area = TOEIC_SECTIONS.some((item) => item.id === route.area) ? route.area : 'home'
+  const area = route.area === 'home' || TOEIC_SECTIONS.some((item) => item.id === route.area) ? route.area : 'home'
   const sectionMeta = toeicSectionById(area)
-  const isWideMock = area === 'mocks' && Boolean(route.form && getMockLauncherById(route.form))
 
-  const handleToggleLesson = (lessonId) => {
-    setState((prev) => {
-      const next = toggleLessonComplete(prev, lessonId)
-      saveToeicState(next)
-      return next
-    })
+  const updateState = useCallback(
+    (updater) => {
+      setState((prev) => {
+        const next = updater(prev)
+        saveToeicState(next, accountId)
+        return next
+      })
+    },
+    [accountId],
+  )
+
+  const handleSwitchAccount = (nextId) => {
+    setActiveToeicAccountId(nextId)
+    setAccountId(nextId)
+    setState(loadToeicState(nextId))
   }
 
-  const handleRecordPractice = (payload) => {
-    setState((prev) => {
-      const next = recordPracticeResult(prev, payload)
-      saveToeicState(next)
-      return next
-    })
-  }
+  useEffect(() => {
+    if (area === 'listening' || area === 'reading') {
+      updateState((prev) =>
+        recordLastVisited(prev, {
+          area,
+          part: route.part ?? null,
+          mode: route.mode || (route.task ? 'practice' : 'study'),
+          lessonId: route.lesson || null,
+          taskId: route.task || null,
+        }),
+      )
+    }
+  }, [area, route.lesson, route.mode, route.part, route.task, updateState])
 
-  const handleCompleteMock = (report) => {
-    setState((prev) => {
-      const next = saveMockCompletion(prev, report)
-      saveToeicState(next)
-      return next
-    })
-  }
+  const handleSaveCheckpoint = useCallback((cp) => updateState((prev) => saveActiveMockCheckpoint(prev, cp)), [updateState])
+  const handleClearCheckpoint = useCallback(() => updateState((prev) => clearActiveMockCheckpoint(prev)), [updateState])
+  const handleCompleteMock = useCallback((report, outcomes) => updateState((prev) => saveMockCompletion(prev, report, outcomes)), [updateState])
+  const handleCompleteDiagnostic = useCallback(
+    (report, outcomes) => updateState((prev) => saveDiagnosticResult(prev, { ...report, outcomes })),
+    [updateState],
+  )
+  const handleSkipDiagnostic = useCallback(() => updateState((prev) => skipDiagnostic(prev)), [updateState])
+
+  const showReviewHub = area === 'home' && route.task === 'review'
 
   return (
-    <div className={`aw-page tc-page${area === 'home' ? ' cn-index' : ''}${isWideMock ? ' tc-page-wide' : ''}`} lang={ja ? 'ja' : 'en'}>
+    <div className="aw-page tc-page" lang={ja ? 'ja' : 'en'}>
       {area !== 'home' && (
         <nav className="cn-sr-only" aria-label="TOEIC course breadcrumb">
           <a href="#/application/tests">English Tests</a>
@@ -405,27 +576,58 @@ export default function ToeicCourse({ route }) {
         </nav>
       )}
 
-      {area === 'home' && <ToeicHome state={state} language={language} />}
+      {showReviewHub && (
+        <ToeicReviewHub
+          state={state}
+          language={language}
+          onMarkReviewed={(item) =>
+            updateState((prev) =>
+              recordItemOutcomes(prev, [
+                { itemId: item.itemId, part: item.part, section: item.section, skill: item.skill, ok: true },
+              ]),
+            )
+          }
+        />
+      )}
+
+      {area === 'home' && !showReviewHub && <ToeicHome state={state} language={language} />}
+
       {area === 'overview' && <ToeicOverview language={language} />}
+
       {(area === 'listening' || area === 'reading') && (
         <SkillSectionView
           key={area}
           section={area}
           route={route}
           state={state}
-          onToggleLesson={handleToggleLesson}
-          onRecordPractice={handleRecordPractice}
+          accountId={accountId}
+          onToggleLesson={(lessonId) => updateState((prev) => toggleLessonComplete(prev, lessonId))}
+          onToggleBookmark={(id) => updateState((prev) => toggleBookmark(prev, id))}
+          onRecordPractice={(payload) => updateState((prev) => recordPracticeResult(prev, payload))}
           language={language}
         />
       )}
+
       {area === 'mocks' && (
         <MocksHubView
           route={route}
           state={state}
+          accountId={accountId}
+          onSaveCheckpoint={handleSaveCheckpoint}
+          onClearCheckpoint={handleClearCheckpoint}
           onCompleteMock={handleCompleteMock}
+          onCompleteDiagnostic={handleCompleteDiagnostic}
+          onSkipDiagnostic={handleSkipDiagnostic}
           language={language}
         />
       )}
+
+      <ToeicEtsFooter
+        language={language}
+        showAccountTools={area === 'overview'}
+        accountId={accountId}
+        onSwitchAccount={handleSwitchAccount}
+      />
     </div>
   )
 }

@@ -17,7 +17,7 @@ function renderSegmentText(segment, activeBlankNumber, answers, blankMap, onSele
         onClick={() => onSelectBlank(segment.blank)}
         aria-label={`Blank ${segment.blank}`}
       >
-        [{segment.blank}]{chosen ? ` ${chosen}` : ''}
+        {segment.blank}.{chosen ? ` (${chosen})` : ' -------'}
         {showFeedback && meta ? (chosen === meta.correctKey ? ' ✓' : ' ✗') : ''}
       </button>
     )
@@ -65,11 +65,11 @@ export default function Part6CohesionDesk({
   if (!doc || !activeBlank) return null
 
   return (
-    <div className={`tc-stimulus-split${zeroMarkExam ? ' tc-zero-mark' : ''}`}>
-      <div className="tc-doc">
-        <div className="tc-doc-header">
-          <div className="tc-doc-header-row">
-            <span className="tc-doc-type-tag">{doc.docType || 'PART 6 · WORKPLACE TEXT'}</span>
+    <div className={`tc-split-2${zeroMarkExam ? ' tc-zero-mark' : ''}`}>
+      <article className="tc-paper-doc">
+        <div className="tc-paper-doc-head">
+          <div className="tc-action-spread">
+            <span className="tc-paper-doc-tag">{doc.docType || 'PART 6 · WORKPLACE TEXT'}</span>
             {!zeroMarkExam && activeBlank.isInsertion && (mode === 'study' || showFeedback) && (
               <button
                 type="button"
@@ -83,11 +83,11 @@ export default function Part6CohesionDesk({
               </button>
             )}
           </div>
-          <h3 className="tc-doc-title" lang="en">{doc.title}</h3>
+          <h3 className="tc-paper-doc-title" lang="en">{doc.title}</h3>
           {doc.meta && (
-            <dl className="tc-doc-meta">
+            <dl className="tc-paper-meta">
               {doc.meta.map(([label, val]) => (
-                <div key={label} className="tc-doc-meta-pair">
+                <div key={label} className="tc-paper-meta-row">
                   <dt lang="en">{label}:</dt>
                   <dd lang="en">{val}</dd>
                 </div>
@@ -95,7 +95,7 @@ export default function Part6CohesionDesk({
             </dl>
           )}
         </div>
-        <div className="tc-doc-body" lang="en">
+        <div className="tc-paper-body" lang="en">
           {doc.paragraphs.map((para, pIdx) => (
             <p key={pIdx}>
               {para.map((seg, sIdx) => (
@@ -106,53 +106,49 @@ export default function Part6CohesionDesk({
             </p>
           ))}
           {allowCohesionHighlight && (
-            <div className="tc-cohesion-legend">
-              <span><span className="tc-cohesion-back">{ja ? '直前文の手がかり' : 'Link to previous sentence'}</span></span>
-              <span><span className="tc-cohesion-forward">{ja ? '直後文の手がかり' : 'Link to next sentence'}</span></span>
+            <div className="tc-pill-row" style={{ marginTop: 12, fontSize: '0.78rem' }}>
+              <span className="tc-cohesion-back">{ja ? '直前文の手がかり' : 'Link to previous sentence'}</span>
+              <span className="tc-cohesion-forward">{ja ? '直後文の手がかり' : 'Link to next sentence'}</span>
             </div>
           )}
         </div>
-      </div>
+      </article>
 
-      <div className="tc-item-panel">
-        <div className="tc-filter-bar">
-          <div className="tc-filter-row" role="group" aria-label="Part 6 blanks">
-            {blanks.map((blank) => {
-              const chosen = answers[blank.number]
-              const feedbackMark = showFeedback ? (chosen === blank.correctKey ? ' ✓' : ' ✗') : ''
-              return (
-                <button
-                  key={blank.number}
-                  type="button"
-                  aria-pressed={activeBlank.number === blank.number}
-                  className={`tc-part-tab${activeBlank.number === blank.number ? ' is-active' : ''}`}
-                  onClick={() => selectBlank(blank.number)}
-                >
-                  Q{blank.number}
-                  {blank.isInsertion ? (ja ? ' (文挿入)' : ' (Sentence)') : ''}
-                  {chosen ? ` · ${chosen}` : ''}
-                  {feedbackMark}
-                </button>
-              )
-            })}
-          </div>
+      <div className="tc-surface">
+        <div className="tc-pill-row" style={{ marginBottom: 14 }} role="group" aria-label="Part 6 blanks">
+          {blanks.map((blank) => {
+            const chosen = answers[blank.number]
+            const mark = showFeedback ? (chosen === blank.correctKey ? ' ✓' : ' ✗') : ''
+            return (
+              <button
+                key={blank.number}
+                type="button"
+                aria-pressed={activeBlank.number === blank.number}
+                className={`tc-pill${activeBlank.number === blank.number ? ' is-active' : ''}`}
+                onClick={() => selectBlank(blank.number)}
+              >
+                Q{blank.number}
+                {blank.isInsertion ? (ja ? ' 文挿入' : ' Sentence') : ''}
+                {chosen ? ` · ${chosen}` : ''}
+                {mark}
+              </button>
+            )
+          })}
         </div>
 
-        <div className="tc-item-head">
-          <div className="tc-item-meta">
-            <strong>Q{activeBlank.number}</strong>
-            {activeBlank.isInsertion && (
-              <span>· {ja ? '文挿入問題' : 'Sentence insertion'}</span>
-            )}
-          </div>
+        <div className="tc-pill-row" style={{ marginBottom: 10 }}>
+          <strong>Q{activeBlank.number}</strong>
+          {activeBlank.isInsertion && (
+            <span className="tc-tag is-blue">{ja ? '一文挿入問題' : 'Sentence insertion'}</span>
+          )}
         </div>
 
-        <div className="tc-options" role="radiogroup" aria-label={`Blank ${activeBlank.number} options`}>
+        <div className="tc-booklet-choices" role="radiogroup" aria-label={`Blank ${activeBlank.number} options`}>
           {activeBlank.options.map((opt) => {
             const isSelected = answers[activeBlank.number] === opt.key
             const isCorrect = showFeedback && opt.key === activeBlank.correctKey
             const isWrong = showFeedback && isSelected && opt.key !== activeBlank.correctKey
-            const cls = `tc-option${isSelected && !showFeedback ? ' is-selected' : ''}${isCorrect ? ' is-correct' : ''}${isWrong ? ' is-wrong' : ''}`
+            const cls = `tc-choice-btn${!showFeedback && isSelected ? ' is-selected' : ''}${isCorrect ? ' is-correct' : ''}${isWrong ? ' is-wrong' : ''}`
             return (
               <button
                 key={opt.key}
@@ -163,11 +159,11 @@ export default function Part6CohesionDesk({
                 className={cls}
                 onClick={() => !showFeedback && onSelect?.(activeBlank.number, opt.key)}
               >
-                <span className="tc-option-key">{opt.key}</span>
-                <span className="tc-option-body">
-                  <span lang="en">{opt.text}</span>
+                <span className="tc-choice-letter">({opt.key})</span>
+                <span style={{ flex: 1 }}>
+                  <span lang="en" style={{ fontWeight: isCorrect ? 700 : 450 }}>{opt.text}</span>
                   {showFeedback && (opt.explain || opt.jaExplain) && (
-                    <span className="tc-option-explain">
+                    <span className="tc-choice-explain">
                       {ja ? opt.jaExplain || opt.explain : opt.explain}
                     </span>
                   )}
@@ -178,13 +174,9 @@ export default function Part6CohesionDesk({
         </div>
 
         {showFeedback && (activeBlank.cohesionNote || activeBlank.jaCohesionNote) && (
-          <div className="tc-inline-note">
-            <span className="tc-note-label">
-              {ja ? '文脈のポイント' : 'Context Note'}
-            </span>
-            <p className="tc-note-copy">
-              {ja ? activeBlank.jaCohesionNote || activeBlank.cohesionNote : activeBlank.cohesionNote}
-            </p>
+          <div className="tc-coach is-ok">
+            <span className="tc-coach-title">{ja ? '文脈のつながり' : 'Context note'}</span>
+            <p>{ja ? activeBlank.jaCohesionNote || activeBlank.cohesionNote : activeBlank.cohesionNote}</p>
           </div>
         )}
       </div>

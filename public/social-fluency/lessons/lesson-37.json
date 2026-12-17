@@ -130,8 +130,8 @@
                     "zh": "桌上摆着的一整副纸牌，或摸牌用的那一叠牌",
                     "ko": "게임 테이블 위에 놓인 트럼프나 보드게임 카드 한 묶음 전체"
                   },
-                  "example": "Draw two cards from the middle deck.",
-                  "exampleSpokenText": "Draw two cards from the middle deck.",
+                  "example": "Draw two cards from the deck.",
+                  "exampleSpokenText": "Draw two cards from the deck.",
                   "exampleUnderline": "deck"
                 },
                 {
@@ -214,8 +214,8 @@
                     "zh": "轮到你出牌、摸牌或掷骰子的这一回合",
                     "ko": "다음 사람에게 넘기기 전에 카드를 뽑거나 주사위를 굴릴 자기 순서"
                   },
-                  "example": "Hold on, it's your turn!",
-                  "exampleSpokenText": "Hold on, it's your turn!",
+                  "example": "Hey, it's your turn!",
+                  "exampleSpokenText": "Hey, it's your turn!",
                   "exampleUnderline": "turn"
                 }
               ]
@@ -473,21 +473,21 @@
                 },
                 {
                   "id": "l37-r-2",
-                  "en": "Knicks all day! Grab chips before this goes to overtime.",
-                  "spokenText": "Knicks all day! Grab chips before this goes to overtime.",
+                  "en": "Knicks all day! Looks like this one might go to overtime.",
+                  "spokenText": "Knicks all day! Looks like this one might go to overtime.",
                   "tag": {
                     "en": "Die-hard fan",
-                    "ja": "熱烈ファン",
-                    "ne": "पक्का फ्यान",
-                    "zh": "铁杆球迷",
-                    "ko": "열혈 팬"
+                    "ja": "推しチーム",
+                    "ne": "कट्टर समर्थक",
+                    "zh": "力挺到底",
+                    "ko": "열혈 응원"
                   },
                   "meaning": {
-                    "en": "Checking the score & asking who friends are rooting for",
-                    "ja": "もちろんニックス一択！延長戦に入る前にチップス取っておきなよ。",
-                    "ne": "निक्स नै त हो नि! म्याच ओभरटाइममा जानुअघि चिप्स लिइहाल न।",
-                    "zh": "必须尼克斯队！趁还没打进加时赛，快拿点薯片。",
-                    "ko": "무조건 닉스지! 연장전 가기 전에 과자 챙겨 와."
+                    "en": "Knicks all day! Looks like this one might go to overtime.",
+                    "ja": "そりゃニックス一択でしょ！これ延長戦いきそうだね。",
+                    "ne": "जहिले पनि निक्स नै हो नि! यो खेल त ओभरटाइम जाला जस्तो छ।",
+                    "zh": "必须支持尼克斯！看这架势怕是要打加时了。",
+                    "ko": "무조건 닉스지! 이거 연장전까지 갈 것 같은데."
                   }
                 }
               ],
@@ -778,20 +778,18 @@
             {
               "id": "l37-c1-t4",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Knicks all day! Grab chips before this goes to overtime.",
-              "spokenText": "Knicks all day! Grab chips before this goes to overtime.",
-              "highlights": [
-                "overtime"
-              ],
+              "en": "Knicks all day! Grab some chips before the second half starts.",
+              "spokenText": "Knicks all day! Grab some chips before the second half starts.",
+              "highlights": [],
+              "avatar": "dan",
               "meaning": {
-                "en": "Knicks all day! Grab chips before this goes to overtime.",
-                "ja": "もちろんニックス一択！延長戦に入る前にチップス取っておきなよ。",
-                "ne": "निक्स नै त हो नि! म्याच ओभरटाइममा जानुअघि चिप्स लिइहाल न।",
-                "zh": "必须尼克斯队！趁还没打进加时赛，快拿点薯片。",
-                "ko": "무조건 닉스지! 연장전 가기 전에 과자 챙겨 와."
+                "en": "Knicks all day! Grab some chips before the second half starts.",
+                "ja": "そりゃニックスでしょ！後半始まる前にポテチ取っておいでよ。",
+                "ne": "जहिले पनि निक्स नै हो नि! सेकेन्ड हाफ सुरु हुनुअघि अलि चिप्स लेऊ न।",
+                "zh": "必须尼克斯！下半场开始前快抓点薯片。",
+                "ko": "무조건 닉스지! 후반전 시작하기 전에 칩 좀 집어 와."
               }
             }
           ]
@@ -969,14 +967,14 @@
               "prompts": [
                 {
                   "id": "l37-st-5",
-                  "en": "Wait, do I draw a card first, or go clockwise?",
-                  "spokenText": "Wait, do I draw a card first, or go clockwise?",
+                  "en": "Wait, do I draw a card first? And do we go clockwise?",
+                  "spokenText": "Wait, do I draw a card first? And do we go clockwise?",
                   "meaning": {
-                    "en": "Checking rules mid-turn & rolling the dice",
-                    "ja": "ちょっと待って、先にカードを1枚引くんだっけ？それとも時計回りに進むの？",
-                    "ne": "पर्ख है, पहिले तास तान्ने हो कि क्लकवाइज पालो जाने हो?",
-                    "zh": "等等，我是先摸一张牌，还是按顺时针走？",
-                    "ko": "잠깐, 카드 먼저 뽑는 거야, 아니면 시계 방향으로 도는 거야?"
+                    "en": "Wait, do I draw a card first? And do we go clockwise?",
+                    "ja": "ちょっと待って、まずカードを1枚引くんだっけ？あと時計回り？",
+                    "ne": "पख, पहिला मैले तास थुत्ने हो? अनि घडीको सुई जस्तै घुम्ने हो नि?",
+                    "zh": "等等，是我先抽牌吗？顺时针出牌对吧？",
+                    "ko": "잠깐, 내가 먼저 카드 한 장 뽑는 건가? 그리고 시계 방향으로 도는 거지?"
                   }
                 },
                 {
@@ -1046,14 +1044,14 @@
               "prompts": [
                 {
                   "id": "l37-st-ex-5",
-                  "en": "Hold on, it's your turn!",
-                  "spokenText": "Hold on, it's your turn!",
+                  "en": "Hey, it's your turn!",
+                  "spokenText": "Hey, it's your turn!",
                   "meaning": {
-                    "en": "Nudging someone when it's their turn",
-                    "ja": "ちょっと待って、今そっちの番だよ！",
-                    "ne": "ए पर्ख त, तिम्रो पालो आयो नि!",
-                    "zh": "哎，等一下，该你了！",
-                    "ko": "어, 잠깐! 네 차례야!"
+                    "en": "Hey, it's your turn!",
+                    "ja": "ねえ、あなたの番だよ！",
+                    "ne": "ए, तिम्रो पालो हो नि!",
+                    "zh": "喂，到你了！",
+                    "ko": "야, 네 차례야!"
                   }
                 }
               ],
@@ -1125,21 +1123,21 @@
                 },
                 {
                   "id": "l37-st-7",
-                  "en": "Good game - demand a rematch!",
-                  "spokenText": "Good game, demand a rematch!",
+                  "en": "Good game! I demand a rematch!",
+                  "spokenText": "Good game! I demand a rematch!",
                   "tag": {
                     "en": "Playful",
                     "ja": "リベンジ宣言",
-                    "ne": "जिस्कँदै",
-                    "zh": "嘴硬约战",
-                    "ko": "장난스런 도전"
+                    "ne": "बदलाको खेल",
+                    "zh": "要求再战",
+                    "ko": "재대결 요청"
                   },
                   "meaning": {
-                    "en": "Trading playful win/loss banter & rematch lines",
-                    "ja": "いい勝負だったけど、リベンジさせてよ！",
-                    "ne": "मजा आयो, तर मलाई त रिम्याच चाहिन्छ है!",
-                    "zh": "打得不错，必须再来一局复仇赛！",
-                    "ko": "잘했어, 근데 나 재대결 신청한다!"
+                    "en": "Good game! I demand a rematch!",
+                    "ja": "いい勝負だった！再戦希望！",
+                    "ne": "दामी खेल भयो! मलाई अर्को एकचोटि रिम्याच चाहियो!",
+                    "zh": "打得漂亮！我要再来一局！",
+                    "ko": "좋은 승부였어! 다시 한 판 붙자!"
                   }
                 }
               ],
@@ -1212,88 +1210,89 @@
             "ko": "장면 02"
           },
           "setting": {
-            "en": "After the final buzzer, Jake brings out a card game at the coffee table. Sabina has never played before, so they start with a fast practice round.",
-            "ja": "バスケ中継が終了したあと、ジェイクがローテーブルにカードゲームを出してきます。サビーナは初挑戦なので、まずはお試しで1ラウンド遊んでみます。",
-            "ne": "म्याच सकिनेबित्तिकै जेकले कफी टेबलमा कार्ड गेम निकाल्छन्। सबिनाले यो गेम पहिले कहिल्यै नखेलेकाले दुवैजना एउटा छोटो प्र्याक्टिस राउन्ड सुरु गर्छन्।",
-            "zh": "终场哨响，比赛结束，Jake 拿出一副卡牌桌游摆上茶几。Sabina 之前从没玩过，两人决定先速开一局试玩。",
-            "ko": "경기 종료 버저가 울린 뒤, 제이크가 거실 테이블로 카드 게임을 꺼내 와요. 사비나는 처음 해 보는 게임이라 일단 빠르게 연습 한 판부터 시작해요."
+            "en": "After the final buzzer, Jake teaches Sabina a card game at the coffee table. At the end of their quick practice round, Sabina lays down her final card.",
+            "ja": "試合終了のブザーが鳴ったあと、ジェイクがコーヒーテーブルでサビナにカードゲームを教える。短い練習ラウンドの最後、サビナが最後の1枚を出す。",
+            "ne": "खेल सकिएको बजर बजेपछि, जेकले कफी टेबलमा सबिनालाई तासको खेल सिकाउँछन्। छोटो अभ्यास राउन्डको अन्त्यमा, सबिनाले आफ्नो अन्तिम पत्ती झार्छिन्।",
+            "zh": "终场哨响后，杰克在茶几旁教萨比娜玩纸牌游戏。简短的练习局收尾时，萨比娜打出了最后一张牌。",
+            "ko": "경기 종료 부저가 울린 뒤, 제이크가 커피 테이블에서 사비나에게 카드 게임을 가르쳐 준다. 짧은 연습 판 막바지에 사비나가 마지막 카드를 내려놓는다."
           },
           "turns": [
             {
               "id": "l37-c2-t1",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Let me shuffle the deck! Ever played this game?",
-              "spokenText": "Let me shuffle the deck! Ever played this game?",
+              "en": "Wait, is that your last card? Did you just win our practice round?",
+              "spokenText": "Wait, is that your last card? Did you just win our practice round?",
               "highlights": [
-                "shuffle"
+                "practice round"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Let me shuffle the deck! Ever played this game?",
-                "ja": "カード切るね！このゲームやったことある？",
-                "ne": "म तास फिट्छु है! तिमीले यो गेम पहिले कहिल्यै खेलेको छौ?",
-                "zh": "我来洗牌！这个游戏你玩过吗？",
-                "ko": "내가 카드 섞을게! 이 게임 해 본 적 있어?"
+                "en": "Wait, is that your last card? Did you just win our practice round?",
+                "ja": "え、それ最後の1枚？まさか練習ラウンド勝っちゃったの？",
+                "ne": "पख, त्यो तिम्रो अन्तिम पत्ती हो? तिमीले अभ्यास राउन्डमै जित्यौ कि क्या हो?",
+                "zh": "等一下，那是你最后一张牌？练习局你就这么赢了？",
+                "ko": "잠깐, 그거 네 마지막 카드야? 방금 연습 판에서 이긴 거야?"
               }
             },
             {
               "id": "l37-c2-t2",
               "who": "Sabina",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Never! Let's just do a practice round first.",
-              "spokenText": "Never! Let's just do a practice round first.",
+              "en": "Haha, pure beginner's luck! Told you I learn faster by playing.",
+              "spokenText": "Haha, pure beginner's luck! Told you I learn faster by playing.",
               "highlights": [
-                "Let's just do a practice round"
+                "pure beginner's luck"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Never! Let's just do a practice round first.",
-                "ja": "初めて！まずは練習で1回やってみようよ。",
-                "ne": "अहँ, कहिल्यै खेलेको छैन! बरु पहिले एउटा प्र्याक्टिस राउन्ड खेलौँ न।",
-                "zh": "从没玩过！咱们先来一局试玩吧。",
-                "ko": "한 번도 없어! 일단 연습 게임부터 한 판 돌려 보자."
+                "en": "Haha, pure beginner's luck! Told you I learn faster by playing.",
+                "ja": "はは、完全にビギナーズラックだよ！やりながら覚える方が早いって言ったでしょ。",
+                "ne": "हाहा, पूरै बिगिनर्स लक हो! खेल्दै गएपछि छिटो सिक्छु भनेको थिएँ नि।",
+                "zh": "哈哈，纯属新手光环！我都说了我边玩学得更快。",
+                "ko": "하하, 완전 초심자의 행운이지! 직접 해보면서 배우는 게 더 빠르다고 했잖아."
               }
             },
             {
               "id": "l37-c2-t3",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Wait, you already won?! Good game - demand a rematch!",
-              "spokenText": "Wait, you already won?! Good game, demand a rematch!",
+              "en": "Good game, though practice doesn't count. I demand a rematch!",
+              "spokenText": "Good game, though practice doesn't count. I demand a rematch!",
               "highlights": [
-                "Good game - demand a rematch!"
+                "Good game",
+                "I demand a rematch!"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Wait, you already won?! Good game - demand a rematch!",
-                "ja": "え、もう勝ったの！？いい勝負だったけど、リベンジさせてよ！",
-                "ne": "पर्ख त, तिमीले त अहिल्यै जितिसक्यौ?! गजब खेल्यौ, तर मलाई त रिम्याच चाहिन्छ है!",
-                "zh": "等等，你这就赢了？！打得不错，必须再来一局复仇赛！",
-                "ko": "잠깐, 벌써 네가 이겼다고?! 잘했어, 근데 나 재대결 신청한다!"
+                "en": "Good game, though practice doesn't count. I demand a rematch!",
+                "ja": "ナイスゲーム、でも練習はノーカンだからね。再戦だ！",
+                "ne": "राम्रो खेल्यौ, तर अभ्यास राउन्ड गनिँदैन है। म त अर्को एक बाजी खेल्छु खेल्छु!",
+                "zh": "玩得不错，不过练习局不算数。我要挑战再来一盘！",
+                "ko": "잘하네, 근데 연습 판은 무효야. 다시 한 판 하자!"
               }
             },
             {
               "id": "l37-c2-t4",
               "who": "Sabina",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Haha, pure beginner's luck! Best two out of three?",
-              "spokenText": "Haha, pure beginner's luck! Best two out of three?",
+              "en": "You're on! Shuffle the deck. Best two out of three?",
+              "spokenText": "You're on! Shuffle the deck. Best two out of three?",
               "highlights": [
-                "pure beginner's luck",
+                "Shuffle",
                 "Best two out of three"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Haha, pure beginner's luck! Best two out of three?",
-                "ja": "はは、完全にビギナーズラックだよ！3本勝負にする？",
-                "ne": "हाहा, यो त खाली पहिलो चोटिको भाग्य हो! तीनमा दुई खेल्ने हो त?",
-                "zh": "哈哈，纯属新手运气好！三局两胜怎么样？",
-                "ko": "하하, 완전 초심자의 행운이야! 삼판 양승 갈래?"
+                "en": "You're on! Shuffle the deck. Best two out of three?",
+                "ja": "望むところ！シャッフルして。3本勝負にする？",
+                "ne": "ल आऊ न त! तास फिट त। तीनमा दुई जित्ने खेल्ने हो?",
+                "zh": "来就来！洗牌吧。三局两胜？",
+                "ko": "좋아, 받아주지! 카드 섞어. 삼세판 갈까?"
               }
             }
           ]
@@ -1304,16 +1303,16 @@
   "practicePhrases": [
     {
       "id": "l37-vc-5",
-      "en": "Draw two cards from the middle deck.",
-      "spokenText": "Draw two cards from the middle deck.",
+      "en": "Draw two cards from the deck.",
+      "spokenText": "Draw two cards from the deck.",
       "practiceKind": "vocab",
       "vocabWord": "deck",
       "vocabWordSpoken": "deck",
       "vocabShortGloss": {
-        "ja": "山札・カード一組",
+        "ja": "カードの山",
         "ne": "तासको गड्डी",
-        "zh": "一副牌；牌堆",
-        "ko": "카드 한 벌"
+        "zh": "一副牌/牌堆",
+        "ko": "카드 더미"
       },
       "vocabMeaningEn": "a complete pack or stack of playing cards on the table",
       "vocabTopicSlug": "hobbies-events",
@@ -1321,10 +1320,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Games & Sports Words",
-        "ja": "観戦・ゲーム用語",
-        "ne": "गेम र खेलकुदका शब्द",
-        "zh": "看球与桌游词",
-        "ko": "게임과 스포츠 어휘"
+        "ja": "ゲーム・観戦単語",
+        "ne": "खेल र स्कोर शब्द",
+        "zh": "桌游与观赛词",
+        "ko": "게임·관람 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: deck",
@@ -1335,10 +1334,10 @@
       },
       "meaning": {
         "en": "a complete pack or stack of playing cards on the table",
-        "ja": "テーブルに積んである山札や、1セットそろったカード一式のこと",
-        "ne": "टेबलमा राखिएको तास वा कार्डको पूरै गड्डी।",
-        "zh": "桌上摆着的一整副纸牌，或摸牌用的那一叠牌",
-        "ko": "게임 테이블 위에 놓인 트럼프나 보드게임 카드 한 묶음 전체"
+        "ja": "トランプやカードゲーム1組の束・山札",
+        "ne": "तास वा कार्डको पूरा सेट वा थुप्रो",
+        "zh": "桌上的一整副牌或抽牌堆",
+        "ko": "테이블 위에 놓인 카드 한 벌이나 뽑는 카드 더미"
       },
       "scene": "group-gathering",
       "seed": 37,
@@ -1472,15 +1471,15 @@
     },
     {
       "id": "l37-vp-5",
-      "en": "Hold on, it's your turn!",
-      "spokenText": "Hold on, it's your turn!",
+      "en": "Hey, it's your turn!",
+      "spokenText": "Hey, it's your turn!",
       "practiceKind": "vocab",
       "vocabWord": "turn",
       "vocabWordSpoken": "turn",
       "vocabShortGloss": {
-        "ja": "順番・自分の番",
-        "ne": "खेल्ने पालो",
-        "zh": "轮次；轮到某人",
+        "ja": "順番・手番",
+        "ne": "आफ्नो पालो",
+        "zh": "轮次/回合",
         "ko": "차례"
       },
       "vocabMeaningEn": "your chance to play, draw, or roll before passing to the next person",
@@ -1489,10 +1488,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Games & Sports Words",
-        "ja": "観戦・ゲーム用語",
-        "ne": "गेम र खेलकुदका शब्द",
-        "zh": "看球与桌游词",
-        "ko": "게임과 스포츠 어휘"
+        "ja": "ゲーム・観戦単語",
+        "ne": "खेल र स्कोर शब्द",
+        "zh": "桌游与观赛词",
+        "ko": "게임·관람 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: turn",
@@ -1503,10 +1502,10 @@
       },
       "meaning": {
         "en": "your chance to play, draw, or roll before passing to the next person",
-        "ja": "次の人に回す前に、カードを引いたりサイコロを振ったりする手番のこと",
-        "ne": "तास तान्ने, डाइस हान्ने वा चाल चल्ने तपाईंको पालो।",
-        "zh": "轮到你出牌、摸牌或掷骰子的这一回合",
-        "ko": "다음 사람에게 넘기기 전에 카드를 뽑거나 주사위를 굴릴 자기 순서"
+        "ja": "自分の手番・順番（次の人へ回るまでのプレイ機会）",
+        "ne": "अर्को खेलाडीको पालो आउनुअघि आफूले खेल्ने मौका",
+        "zh": "轮到某位玩家出牌、摸牌或掷骰子的回合",
+        "ko": "다음 사람에게 넘어가기 전 내가 플레이할 수 있는 차례"
       },
       "scene": "group-gathering",
       "seed": 41,
@@ -1825,30 +1824,30 @@
     },
     {
       "id": "l37-r-2",
-      "en": "Knicks all day! Grab chips before this goes to overtime.",
-      "spokenText": "Knicks all day! Grab chips before this goes to overtime.",
+      "en": "Knicks all day! Looks like this one might go to overtime.",
+      "spokenText": "Knicks all day! Looks like this one might go to overtime.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Watching Sports Together",
-        "ja": "スポーツ観戦",
-        "ne": "सँगै म्याच हेर्दा",
+        "ja": "みんなでスポーツ観戦",
+        "ne": "सँगै खेल हेर्दा",
         "zh": "一起看球赛",
-        "ko": "함께 경기 보기"
+        "ko": "함께 스포츠 관람하기"
       },
       "contextCue": {
         "en": "When someone says \"Wait, what's the score right now - who's winning?\" (\"Who are you rooting for?\" is the #1 natural way to ask which team someone wants to win.)",
-        "ja": "「Wait, what's the score right now - who's winning?」と言われたときの返事（\"Who are you rooting for?\" はスポーツ観戦で最初にかけるひと言にぴったりの定番表現です。細かいルールがわからなくても、これを聞くだけで会話に入りやすくなります。）",
-        "ne": "\"Wait, what's the score right now - who's winning?\" भन्दा फर्काउने जवाफ (नेपाली बानीले Which team do you support? भन्न मन लागे पनि साथीभाइबीच कसले जितोस् भन्ने चाहना छ भनेर सोध्दा \"Who are you rooting for?\" झनै स्वाभाविक सुनिन्छ।)",
-        "zh": "当对方说“Wait, what's the score right now - who's winning?”时的回应（不管问支持哪支球队还是哪位选手，直接用“Who are you rooting for?”就行，英文口语里习惯直接用“Who”，不用特意换成“Which team”。）",
-        "ko": "\"Wait, what's the score right now - who's winning?\"라고 말을 걸어왔을 때의 대답 (\"Who are you rooting for?\"는 경기를 잘 몰라도 자리에 앉자마자 대화를 열기 딱 좋은 한마디예요.)"
+        "ja": "「Wait, what's the score right now - who's winning?」と言われたときの返事（\"Which team do you support?\" よりも、\"Who are you rooting for?\" が圧倒的に自然な定番です。）",
+        "ne": "\"Wait, what's the score right now - who's winning?\" भन्दा फर्काउने जवाफ (\"Which team do you support?\" भन्दा दैनिक बोलीचालीमा \"Who are you rooting for?\" धेरै प्रचलित छ।)",
+        "zh": "当对方说“Wait, what's the score right now - who's winning?”时的回应（比生硬的 \"Which team do you support?\" 地道得多，球迷日常都这样问。）",
+        "ko": "\"Wait, what's the score right now - who's winning?\"라고 말을 걸어왔을 때의 대답 (\"Which team do you support?\"보다 일상에서 훨씬 많이 쓰는 친근한 표현이에요.)"
       },
       "meaning": {
-        "en": "Checking the score & asking who friends are rooting for",
-        "ja": "もちろんニックス一択！延長戦に入る前にチップス取っておきなよ。",
-        "ne": "निक्स नै त हो नि! म्याच ओभरटाइममा जानुअघि चिप्स लिइहाल न।",
-        "zh": "必须尼克斯队！趁还没打进加时赛，快拿点薯片。",
-        "ko": "무조건 닉스지! 연장전 가기 전에 과자 챙겨 와."
+        "en": "Knicks all day! Looks like this one might go to overtime.",
+        "ja": "そりゃニックス一択でしょ！これ延長戦いきそうだね。",
+        "ne": "जहिले पनि निक्स नै हो नि! यो खेल त ओभरटाइम जाला जस्तो छ।",
+        "zh": "必须支持尼克斯！看这架势怕是要打加时了。",
+        "ko": "무조건 닉스지! 이거 연장전까지 갈 것 같은데."
       },
       "scene": "group-gathering",
       "seed": 50,
@@ -2217,8 +2216,8 @@
     },
     {
       "id": "l37-st-5",
-      "en": "Wait, do I draw a card first, or go clockwise?",
-      "spokenText": "Wait, do I draw a card first, or go clockwise?",
+      "en": "Wait, do I draw a card first? And do we go clockwise?",
+      "spokenText": "Wait, do I draw a card first? And do we go clockwise?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Roll the dice first, then draw one card!",
@@ -2227,24 +2226,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Tabletop Game Night",
-        "ja": "ボード＆カードゲーム",
-        "ne": "तास र बोर्ड गेम",
-        "zh": "桌游牌局夜",
-        "ko": "보드게임 나이트"
+        "ja": "カード・ボードゲーム",
+        "ne": "गेम नाइट रमाइलो",
+        "zh": "桌游纸牌之夜",
+        "ko": "카드·보드게임 나이트"
       },
       "contextCue": {
         "en": "Checking rules mid-turn & rolling the dice",
-        "ja": "手番中のルール確認とサイコロ",
-        "ne": "बिचमै नियम सोध्दा र डाइस हान्दा",
-        "zh": "玩到一半确认规则和掷骰顺序",
-        "ko": "차례 중간에 규칙 확인하기"
+        "ja": "自分の番の途中で引く順番やサイコロを確認する",
+        "ne": "खेलको बीचमा आफ्नो चाल र पासाबारे सोध्दा",
+        "zh": "出牌或掷骰子中途快速确认规则顺序",
+        "ko": "내 차례 도중 카드·주사위 순서 확인하기"
       },
       "meaning": {
-        "en": "Checking rules mid-turn & rolling the dice",
-        "ja": "ちょっと待って、先にカードを1枚引くんだっけ？それとも時計回りに進むの？",
-        "ne": "पर्ख है, पहिले तास तान्ने हो कि क्लकवाइज पालो जाने हो?",
-        "zh": "等等，我是先摸一张牌，还是按顺时针走？",
-        "ko": "잠깐, 카드 먼저 뽑는 거야, 아니면 시계 방향으로 도는 거야?"
+        "en": "Wait, do I draw a card first? And do we go clockwise?",
+        "ja": "ちょっと待って、まずカードを1枚引くんだっけ？あと時計回り？",
+        "ne": "पख, पहिला मैले तास थुत्ने हो? अनि घडीको सुई जस्तै घुम्ने हो नि?",
+        "zh": "等等，是我先抽牌吗？顺时针出牌对吧？",
+        "ko": "잠깐, 내가 먼저 카드 한 장 뽑는 건가? 그리고 시계 방향으로 도는 거지?"
       },
       "scene": "group-gathering",
       "seed": 62,
@@ -2349,8 +2348,8 @@
     },
     {
       "id": "l37-st-ex-5",
-      "en": "Hold on, it's your turn!",
-      "spokenText": "Hold on, it's your turn!",
+      "en": "Hey, it's your turn!",
+      "spokenText": "Hey, it's your turn!",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Oh my bad! Give me five seconds.",
@@ -2359,24 +2358,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Tabletop Game Night",
-        "ja": "ボード＆カードゲーム",
-        "ne": "तास र बोर्ड गेम",
-        "zh": "桌游牌局夜",
-        "ko": "보드게임 나이트"
+        "ja": "カード・ボードゲーム",
+        "ne": "गेम नाइट रमाइलो",
+        "zh": "桌游纸牌之夜",
+        "ko": "카드·보드게임 나이트"
       },
       "contextCue": {
         "en": "Nudging someone when it's their turn - Happens constantly when everyone is talking and snacking mid-game.",
-        "ja": "自分の番をうっかり忘れたとき（おしゃべりやお菓子に気を取られて自分の番を忘れるのはゲーム会あるあるです。\"Oh my bad!\" は「あ、うっかりしてた！」くらいの軽い謝り方で、堅苦しくならずにすぐ手番へ戻れます。）",
-        "ne": "गफिँदा कसैको खेल्ने पालो सम्झाउँदा (खाजा खाँदै गफिँदा पालो बिर्सनु सामान्य कुरा हो। त्यस्तो बेला गल्ती स्विकार्न ठूलो माफी नमागी छोटकरीमा my bad भनिदिनुस्, कुरा हल्का रहन्छ।)",
-        "zh": "走神忘了出牌，被牌友提醒接茬（大家边吃零食边聊天，打牌走神太常见了。这时不用一本正经说“I'm so sorry”，一句“Oh my bad!”就像中文里的“哎呀我的锅”，听着随和又干脆。）",
-        "ko": "자기 차례 놓친 친구 챙겨 주기 (수다 떨고 간식 먹다 보면 자기 차례를 놓치는 일이 자주 생겨요. 이때 무겁게 사과하기보다 \"Oh my bad!\"로 가볍게 넘기면 분위기가 편해요.)"
+        "ja": "おしゃべりに夢中な人に手番を知らせてさっと返す（ゲームナイトでおしゃべりに花が咲いたときに毎回出てくるやりとりです。）",
+        "ne": "गफमा भुलिरहेको बेला पालो आयो भनी सम्झाउँदा (रमाइलो गफ र खाजाबीच खेलमा पालो बिर्सिँदा बारम्बार बोलिने सहज जोडी।)",
+        "zh": "提醒聊嗨的朋友轮到他出牌并迅速接话（桌游局大家边吃边聊忘记出牌时最常听到的自然对话。）",
+        "ko": "수다 떨다 차례를 놓쳤을 때 알려 주고 재치 있게 답하기 (게임 도중 간식 먹으며 수다 떨다 보면 매번 나오는 단골 대화예요.)"
       },
       "meaning": {
-        "en": "Nudging someone when it's their turn",
-        "ja": "ちょっと待って、今そっちの番だよ！",
-        "ne": "ए पर्ख त, तिम्रो पालो आयो नि!",
-        "zh": "哎，等一下，该你了！",
-        "ko": "어, 잠깐! 네 차례야!"
+        "en": "Hey, it's your turn!",
+        "ja": "ねえ、あなたの番だよ！",
+        "ne": "ए, तिम्रो पालो हो नि!",
+        "zh": "喂，到你了！",
+        "ko": "야, 네 차례야!"
       },
       "scene": "group-gathering",
       "seed": 66,
@@ -2450,8 +2449,8 @@
     },
     {
       "id": "l37-st-7",
-      "en": "Good game - demand a rematch!",
-      "spokenText": "Good game, demand a rematch!",
+      "en": "Good game! I demand a rematch!",
+      "spokenText": "Good game! I demand a rematch!",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Pure beginner's luck!",
@@ -2460,24 +2459,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Tabletop Game Night",
-        "ja": "ボード＆カードゲーム",
-        "ne": "तास र बोर्ड गेम",
-        "zh": "桌游牌局夜",
-        "ko": "보드게임 나이트"
+        "ja": "カード・ボードゲーム",
+        "ne": "गेम नाइट रमाइलो",
+        "zh": "桌游纸牌之夜",
+        "ko": "카드·보드게임 나이트"
       },
       "contextCue": {
         "en": "Trading playful win/loss banter & rematch lines - \"Run it back\" and \"best two out of three\" are classic friendly rematch lines.",
-        "ja": "勝敗トークとリベンジの掛け合い（\"Run it back\" は「もう1戦やろう」、\"best two out of three\" は日本語の「3本勝負（2本先取）」にあたる定番フレーズです。ノリよく言い合えるようになると、ゲーム会がもっと盛り上がります。）",
-        "ne": "राउन्ड सकेपछि जिस्कँदै रिम्याच माग्दा (फेरि अर्को राउन्ड खेल्ने प्रस्तावलाई \"Run it back\" भनिन्छ, अनि हाम्रो 'तीनमा दुई' भन्ने चलनलाई अङ्ग्रेजीमा \"best two out of three\" भन्नुस्।)",
-        "zh": "一局打完互相调侃，约下一把（“Run it back”不是“跑回去”，在牌局和电竞里就是“再来一把”；配上一句“best two out of three”（三局两胜），刚好顺着把下一局接上。）",
-        "ko": "승패 농담과 재대결 신청하기 (\"Run it back\", \"best two out of three\"는 각각 '방금 판 바로 한 판 더!'와 '삼판 양승'을 뜻하는 단골 재대결 표현이에요.)"
+        "ja": "勝ったとき・負けたときの軽い掛け合いと再戦のお誘い（run it back（もう1戦やる）と best two out of three（3本勝負）は鉄板コンビです。）",
+        "ne": "जित-हारको रमाइलो ठट्टा र फेरि खेल्ने प्रस्ताव (फेरि खेल्न run it back र तीनमध्ये दुई जित्ने खेललाई best two out of three भनिन्छ।)",
+        "zh": "输赢后的轻松玩笑与再战一局邀约（run it back（再来一把）搭配 best two out of three（三局两胜）地道又起劲。）",
+        "ko": "승패 후 유쾌한 입담과 삼세판 재대결 제안 (다시 한 판 붙자는 run it back과 삼세판을 뜻하는 best two out of three를 함께 써 보세요.)"
       },
       "meaning": {
-        "en": "Trading playful win/loss banter & rematch lines",
-        "ja": "いい勝負だったけど、リベンジさせてよ！",
-        "ne": "मजा आयो, तर मलाई त रिम्याच चाहिन्छ है!",
-        "zh": "打得不错，必须再来一局复仇赛！",
-        "ko": "잘했어, 근데 나 재대결 신청한다!"
+        "en": "Good game! I demand a rematch!",
+        "ja": "いい勝負だった！再戦希望！",
+        "ne": "दामी खेल भयो! मलाई अर्को एकचोटि रिम्याच चाहियो!",
+        "zh": "打得漂亮！我要再来一局！",
+        "ko": "좋은 승부였어! 다시 한 판 붙자!"
       },
       "scene": "group-gathering",
       "seed": 69,

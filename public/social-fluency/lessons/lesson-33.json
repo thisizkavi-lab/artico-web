@@ -289,8 +289,8 @@
                     "zh": "扭伤、撞到或被蚊虫叮咬后鼓起来、比平时大一圈的状态",
                     "ko": "삐거나 부딪히거나 벌레에 물린 뒤 평소보다 볼록하게 부어오른 상태"
                   },
-                  "example": "My ankle looks a little swollen after that trip.",
-                  "exampleSpokenText": "My ankle looks a little swollen after that trip.",
+                  "example": "My ankle looks a little swollen after I twisted it.",
+                  "exampleSpokenText": "My ankle looks a little swollen after I twisted it.",
                   "exampleUnderline": "swollen"
                 },
                 {
@@ -1191,21 +1191,21 @@
                 },
                 {
                   "id": "l33-r-14",
-                  "en": "A tiny bit swollen, honestly - I'll grab an ice pack at home.",
-                  "spokenText": "A tiny bit swollen, honestly, I'll grab an ice pack at home.",
+                  "en": "Yeah, a little bit. I'll put an ice pack on it when I get home.",
+                  "spokenText": "Yeah, a little bit. I'll put an ice pack on it when I get home.",
                   "tag": {
                     "en": "Needs ice",
-                    "ja": "家で冷やす",
-                    "ne": "आइस चाहिन्छ",
+                    "ja": "冷やせば平気",
+                    "ne": "आइस राख्ने",
                     "zh": "回家冰敷",
-                    "ko": "냉찜질 필요할 때"
+                    "ko": "냉찜질 필요"
                   },
                   "meaning": {
-                    "en": "Checking on someone who tripped & brushing off a minor bump",
-                    "ja": "正直、ちょっとだけ腫れてるかも。家に帰ったら保冷剤で冷やすよ。",
-                    "ne": "खासमा अलिकति सुन्निएको छ, घर पुगेर आइस प्याकले सेक्छु।",
-                    "zh": "说实话稍微有点肿，回家拿个冰袋敷一下就行。",
-                    "ko": "솔직히 살짝 부은 것 같아. 집에 가서 냉찜질팩 좀 대야겠어."
+                    "en": "Yeah, a little bit. I'll put an ice pack on it when I get home.",
+                    "ja": "うん、ちょっとね。帰ったら氷で冷やすよ。",
+                    "ne": "अँ, अलिअलि। घर पुगेपछि आइस प्याकले सेक्छु नि।",
+                    "zh": "嗯，有一点。回家我拿冰袋敷一下。",
+                    "ko": "응, 조금. 집에 가서 얼음찜질 좀 해야겠어."
                   }
                 }
               ],
@@ -1327,58 +1327,59 @@
             {
               "id": "l33-c2-t2",
               "who": "Asha",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "I'm fine! Just bumped my shin - might leave a bruise.",
-              "spokenText": "I'm fine! Just bumped my shin, might leave a bruise.",
+              "en": "No, I'm fine! I'm just walking funny because these new boots gave me a blister.",
+              "spokenText": "No, I'm fine! I'm just walking funny because these new boots gave me a blister.",
               "highlights": [
-                "bruise"
+                "these new boots gave me a blister"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "I'm fine! Just bumped my shin - might leave a bruise.",
-                "ja": "平気だよ！すねをちょっとぶつけただけ。あざになるかもだけど。",
-                "ne": "ठिकै छु! नलीखुट्टा मात्र ठोक्कियो, अलि नीलडाम बस्ला जस्तो छ।",
-                "zh": "没事！就小腿前面磕了一下，可能会留块淤青。",
-                "ko": "괜찮아! 정강이만 살짝 부딪혔는데 멍이 좀 들 수도 있겠다."
+                "en": "No, I'm fine! I'm just walking funny because these new boots gave me a blister.",
+                "ja": "いや、大丈夫！新しいブーツで靴擦れできちゃって、変な歩き方してるだけ。",
+                "ne": "हैन, ठिक छु! यो नयाँ बुटले गर्दा फोका उठेर मात्र अलि अनौठो हिँडेको नि।",
+                "zh": "没事，我挺好的！就是新靴子磨出水泡了，走起路来怪怪的。",
+                "ko": "아니, 괜찮아! 새 부츠 때문에 물집이 잡혀서 좀 이상하게 걷는 것뿐이야."
               }
             },
             {
               "id": "l33-c2-t3",
               "who": "Hannah",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Phew! Want to grab that bench? I have Band-Aids too.",
-              "spokenText": "Phew! Want to grab that bench? I have Band-Aids too.",
+              "en": "Oof, why didn't you say something? Let's grab that bench, I have Band-Aids in my bag.",
+              "spokenText": "Oof, why didn't you say something? Let's grab that bench, I have Band-Aids in my bag.",
               "highlights": [
-                "grab that bench"
+                "grab that bench",
+                "Band-Aids"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Phew! Want to grab that bench? I have Band-Aids too.",
-                "ja": "よかった！あのベンチでちょっと休む？絆創膏も持ってるよ。",
-                "ne": "धन्न! एकछिन त्यो बेन्चमा बस्ने? मसँग ब्यान्डेड पनि छ है।",
-                "zh": "那就好！要去那张长椅坐会儿吗？我还带了创可贴。",
-                "ko": "다행이다! 저 벤치에 좀 앉을까? 나 밴드도 있어."
+                "en": "Oof, why didn't you say something? Let's grab that bench, I have Band-Aids in my bag.",
+                "ja": "うわ、なんで早く言わなかったの？あのベンチ座ろう、バッグに絆創膏あるから。",
+                "ne": "ओहो, अनि किन नभनेको नि? त्यो बेन्चमा बसौँ त, मेरो ब्यागमा ब्यान्ड-एड छ।",
+                "zh": "哎呀，你怎么不早说？咱们去那边长椅坐着吧，我包里有创可贴。",
+                "ko": "아이구, 진작 말하지 그랬어? 저 벤치에 좀 앉자, 가방에 밴드 있어."
               }
             },
             {
               "id": "l33-c2-t4",
               "who": "Asha",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Yes please, these new boots gave me a blister anyway.",
-              "spokenText": "Yes please, these new boots gave me a blister anyway.",
+              "en": "Seriously? You're a lifesaver. My heel is killing me.",
+              "spokenText": "Seriously? You're a lifesaver. My heel is killing me.",
               "highlights": [
-                "these new boots gave me a blister"
+                "killing me"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Yes please, these new boots gave me a blister anyway.",
-                "ja": "助かる、ちょうど新しいブーツで靴ずれしちゃってたんだよね。",
-                "ne": "बसौँ न त, यो नयाँ बुटले खुट्टामा पानी फोका पनि उठाइसक्यो।",
-                "zh": "太需要了，反正这双新靴子已经把脚磨出水泡了。",
-                "ko": "응, 그러자, 고마워! 안 그래도 새 부츠 때문에 물집이 잡혔거든."
+                "en": "Seriously? You're a lifesaver. My heel is killing me.",
+                "ja": "ほんとに？マジで神！かかとが痛くてたまらないんだよね。",
+                "ne": "साँच्चै हो? तिमी त भगवान् नै हौ नि। मेरो कुर्कुच्चा त दुखेर खपिनसक्नु भा'छ।",
+                "zh": "真的吗？你真是救星啊。我脚后跟疼死了。",
+                "ko": "진짜? 완전 구세주다. 뒤꿈치가 아파 죽겠어."
               }
             }
           ]
@@ -1683,16 +1684,16 @@
     },
     {
       "id": "l33-vp-8",
-      "en": "My ankle looks a little swollen after that trip.",
-      "spokenText": "My ankle looks a little swollen after that trip.",
+      "en": "My ankle looks a little swollen after I twisted it.",
+      "spokenText": "My ankle looks a little swollen after I twisted it.",
       "practiceKind": "vocab",
       "vocabWord": "swollen",
       "vocabWordSpoken": "swollen",
       "vocabShortGloss": {
         "ja": "腫れた・むくんだ",
         "ne": "सुन्निएको",
-        "zh": "肿了",
-        "ko": "부은, 퉁퉁 부은"
+        "zh": "肿起来的",
+        "ko": "부은"
       },
       "vocabMeaningEn": "puffed up larger than normal after a sprain, bump, or bug bite",
       "vocabTopicSlug": "body-health",
@@ -1700,10 +1701,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Aches & Care Words",
-        "ja": "体の不調とケアの語彙",
-        "ne": "दुखाइ र स्याहारका शब्द",
-        "zh": "酸痛与护理词汇",
-        "ko": "통증 & 처치 단어"
+        "ja": "痛み・ケア単語",
+        "ne": "दुखाइ र हेरचाह",
+        "zh": "酸痛与护理词",
+        "ko": "통증·처치 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: swollen",
@@ -1714,10 +1715,10 @@
       },
       "meaning": {
         "en": "puffed up larger than normal after a sprain, bump, or bug bite",
-        "ja": "捻挫や打ち身、虫刺されなどで普段より大きく膨らんでいる状態",
-        "ne": "मर्किँदा, ठोक्किँदा वा कीराले टोकेर छाला सामान्यभन्दा अलि फुलेर आउनु।",
-        "zh": "扭伤、撞到或被蚊虫叮咬后鼓起来、比平时大一圈的状态",
-        "ko": "삐거나 부딪히거나 벌레에 물린 뒤 평소보다 볼록하게 부어오른 상태"
+        "ja": "ねんざや打撲、虫刺されなどで普段よりぷっくり腫れている状態",
+        "ne": "मर्किएर, ठोक्किएर वा किराले टोकेर सामान्यभन्दा फुलेको अवस्था",
+        "zh": "扭伤、磕碰或被虫咬后肿胀变大的样子",
+        "ko": "접질리거나 부딪힌 뒤 평소보다 부어오른 상태"
       },
       "scene": "gym-outdoors",
       "seed": 40,
@@ -2616,30 +2617,30 @@
     },
     {
       "id": "l33-r-14",
-      "en": "A tiny bit swollen, honestly - I'll grab an ice pack at home.",
-      "spokenText": "A tiny bit swollen, honestly, I'll grab an ice pack at home.",
+      "en": "Yeah, a little bit. I'll put an ice pack on it when I get home.",
+      "spokenText": "Yeah, a little bit. I'll put an ice pack on it when I get home.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Blisters & Minor Bumps",
-        "ja": "靴ずれと打ち身",
-        "ne": "पानी फोका र सानो ठोक्काइ",
-        "zh": "磨泡与小磕碰",
-        "ko": "물집 & 가벼운 타박상"
+        "ja": "靴擦れとちょっとした衝突",
+        "ne": "फोका र साना ठक्कर",
+        "zh": "水泡与小磕碰",
+        "ko": "물집과 가벼운 타박상"
       },
       "contextCue": {
         "en": "When someone says \"Whoa, are you okay? Did you twist your ankle?\" (\"Stubbed my toe\" is the exact phrase for hitting your toe on furniture.)",
-        "ja": "「Whoa, are you okay? Did you twist your ankle?」と言われたときの返事（椅子やテーブルの脚に足の指をうっかりぶつけたときの定番表現が \"Stubbed my toe\" です。英語では hit よりもこのフレーズが圧倒的に自然です。）",
-        "ne": "\"Whoa, are you okay? Did you twist your ankle?\" भन्दा फर्काउने जवाफ (कुर्सी, टेबल वा ढोकामा खुट्टाको औँला ठोक्किँदा अङ्ग्रेजीमा \"hit my toe\" भन्दा \"Stubbed my toe\" भन्नु ठ्याक्कै मिल्छ।)",
-        "zh": "当对方说“Whoa, are you okay? Did you twist your ankle?”时的回应（走路脚趾不小心踢到桌腿、椅脚，英语里有专属说法“Stubbed my toe”，不用费劲拿“hit”去凑。）",
-        "ko": "\"Whoa, are you okay? Did you twist your ankle?\"라고 말을 걸어왔을 때의 대답 (가구 모서리에 '발가락을 찧었다'고 할 때는 어색하게 직역하지 말고, 딱 그 상황을 가리키는 \"Stubbed my toe\"를 쓰면 돼요.)"
+        "ja": "「Whoa, are you okay? Did you twist your ankle?」と言われたときの返事（家具や段差に足の指をぶつけたときは \"stubbed my toe\" がぴったりの表現です。）",
+        "ne": "\"Whoa, are you okay? Did you twist your ankle?\" भन्दा फर्काउने जवाफ (फर्निचर वा कुनामा खुट्टाको औँला ठोक्किँदा ठीक यही \"stubbed my toe\" वाक्यांश चल्छ।)",
+        "zh": "当对方说“Whoa, are you okay? Did you twist your ankle?”时的回应（脚趾撞到椅子腿或桌角时，英语里最精准的说法就是 “stubbed my toe”。）",
+        "ko": "\"Whoa, are you okay? Did you twist your ankle?\"라고 말을 걸어왔을 때의 대답 (의자나 문턱에 발가락을 찧었을 때 딱 맞는 표현이 바로 \"stubbed my toe\"예요.)"
       },
       "meaning": {
-        "en": "Checking on someone who tripped & brushing off a minor bump",
-        "ja": "正直、ちょっとだけ腫れてるかも。家に帰ったら保冷剤で冷やすよ。",
-        "ne": "खासमा अलिकति सुन्निएको छ, घर पुगेर आइस प्याकले सेक्छु।",
-        "zh": "说实话稍微有点肿，回家拿个冰袋敷一下就行。",
-        "ko": "솔직히 살짝 부은 것 같아. 집에 가서 냉찜질팩 좀 대야겠어."
+        "en": "Yeah, a little bit. I'll put an ice pack on it when I get home.",
+        "ja": "うん、ちょっとね。帰ったら氷で冷やすよ。",
+        "ne": "अँ, अलिअलि। घर पुगेपछि आइस प्याकले सेक्छु नि।",
+        "zh": "嗯，有一点。回家我拿冰袋敷一下。",
+        "ko": "응, 조금. 집에 가서 얼음찜질 좀 해야겠어."
       },
       "scene": "gym-outdoors",
       "seed": 68,

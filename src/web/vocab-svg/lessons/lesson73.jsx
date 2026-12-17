@@ -1,3 +1,6 @@
+import {Shopping73Context,shopping73Terms} from './Shopping73Context'
+import {shopping73Motion} from './shopping73Motion.js'
+import RoutineCanvas from '../routine04/RoutineCanvas.jsx'
 import React from 'react'
 import {
   DirectionArrow,
@@ -2340,5 +2343,8 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of shopping73Terms) LESSON_VECTORS[term]=()=> <Shopping73Context term={term}/>
+for (const [term,scene] of Object.entries(shopping73Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

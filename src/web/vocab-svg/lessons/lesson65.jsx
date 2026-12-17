@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Theater65Context,theater65Terms} from './Theater65Context'
+import {theater65Motion} from './theater65Motion'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -2681,5 +2684,8 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of theater65Terms) LESSON_VECTORS[term]=()=> <Theater65Context term={term}/>
+for (const [term,scene] of Object.entries(theater65Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Lodging47Art,lodging47Terms} from './Lodging47Context'
+import {lodging47Motion} from './lodging47Motion.js'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -1960,41 +1963,24 @@ export const LESSON_VECTORS = {
   ),
 
   'direct flight': () => (
-    <VocabSvgCanvas bg="#eef6ff">
-      {/* Subtle curved map grid */}
-      <ellipse cx="152" cy="112" rx="126" ry="52" fill="#dbeafe" stroke="#93c5fd" strokeWidth="1.8" />
-      <path d="M 38 112 H 266 M 152 60 V 164" stroke="#bfdbfe" strokeWidth="1.5" />
-
-      {/* Origin Pin (Left) & Destination Pin (Right) */}
-      <circle cx="48" cy="96" r="11" fill="#285bcc" stroke={INK} strokeWidth="2.2" />
-      <circle cx="48" cy="96" r="4" fill="#ffffff" />
-
-      <circle cx="256" cy="96" r="11" fill="#16a34a" stroke={INK} strokeWidth="2.2" />
-      <circle cx="256" cy="96" r="4" fill="#ffffff" />
-
-      {/* ONE uninterrupted straight non-stop flight line */}
-      <line x1="60" y1="96" x2="244" y2="96" stroke="#285bcc" strokeWidth="4.2" strokeLinecap="round" />
-
-      {/* Jet plane cruising non-stop straight along the direct line */}
-      <g className="vv-box vv-anim-slide-right">
-        <path
-          d="M 130 96 L 152 92 L 166 74 H 174 L 166 92 L 184 94 Q 190 96 184 98 L 166 100 L 174 118 H 166 L 152 100 L 130 96 Z"
-          fill="#ffffff"
-          stroke={INK}
-          strokeWidth="2.1"
-          strokeLinejoin="round"
-        />
+    <VocabSvgCanvas bg="#f2f5f3">
+      {/* Direct can stop along the way; only nonstop guarantees zero intermediate stops. */}
+      <g fill={INK} fontFamily="system-ui,sans-serif">
+        <text x="29" y="37" fontSize="19" fontWeight="700">Direct flight</text>
+        <text x="29" y="103" fontSize="19" fontWeight="700">Nonstop flight</text>
       </g>
-
-      {/* Ghosted multi-stop layover route below crossed out */}
-      <path d="M 54 108 L 122 142 L 188 142 L 250 108" fill="none" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 4" />
-      <CrossBadge cx={122} cy={142} r={9} />
-      <CrossBadge cx={188} cy={142} r={9} />
-
-      {/* "0" stops green badge at top */}
-      <rect x="124" y="22" width="56" height="28" rx="14" fill="#16a34a" stroke={INK} strokeWidth="2.1" />
-      <text x="142" y="41" textAnchor="middle" fill="#ffffff" fontSize="14" fontWeight="800">0</text>
-      <path d="M 156 36 L 161 41 L 170 31" fill="none" stroke="#ffffff" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M37 62H267" stroke="#24746b" strokeWidth="3.1" strokeLinecap="round"/>
+      <path d="M37 127Q151 94 267 127" fill="none" stroke="#6c7978" strokeWidth="2.5"/>
+      {[37,267].map(x=><g key={x}>
+        <circle cx={x} cy="62" r="7" fill="#24746b" stroke="#e5efe9" strokeWidth="2"/>
+        <circle cx={x} cy="127" r="6" fill="#6c7978" stroke="#fff" strokeWidth="2"/>
+      </g>)}
+      <circle cx="151" cy="62" r="6" fill="#f5e1af" stroke="#24746b" strokeWidth="2" strokeDasharray="2 1"/>
+      <path d="M151 71v6" stroke="#69877e" strokeWidth="1.2"/>
+      <g fill="#435653" fontFamily="system-ui,sans-serif" textAnchor="middle" fontSize="16" fontWeight="680">
+        <text x="151" y="88">may stop</text>
+        <text x="151" y="147">no stops</text>
+      </g>
     </VocabSvgCanvas>
   ),
 
@@ -2797,6 +2783,8 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(lodging47Terms.map(kind=>[kind,()=> <Lodging47Art kind={kind}/>])),
+  ...Object.fromEntries(Object.entries(lodging47Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

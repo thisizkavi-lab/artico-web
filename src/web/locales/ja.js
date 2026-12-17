@@ -76,7 +76,7 @@ export default {
   "Guest": "ゲスト",
   "Your learning is saved on this device.": "学習内容は、この端末に保存されます。",
   "Storage is unavailable. Progress may be lost when you close this tab.": "保存できません。ブラウザを閉じると学習記録が失われる場合があります。",
-  "Find a learning partner": "学習パートナーを探す",
+  "Practice with other learners": "学習仲間と練習する",
   "Meet other learners on artico Connect. A separate login is required.": "artico Connectで学習パートナーを探せます。別のログインが必要です。",
   "Your choice appears next to EN in the top toggle. Orientation, Level Zero, and Social Fluency are available in five explanation languages.": "選んだ言語が上部の切り替えボタンでENの隣に表示されます。はじめに、レベルゼロ、日常のやりとりでは5つの解説言語を選べます。",
   "Choose your practice set.": "練習する表現を選びましょう。",

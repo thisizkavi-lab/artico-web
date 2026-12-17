@@ -1,4 +1,5 @@
 import React from 'react'
+import {Sea57Context,sea57Terms} from './Sea57Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -2916,5 +2917,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of sea57Terms) LESSON_VECTORS[term]=(uid)=><Sea57Context term={term} uid={uid}/>
 
 export default LESSON_VECTORS

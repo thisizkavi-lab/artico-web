@@ -141,14 +141,14 @@
                 },
                 {
                   "id": "l111-p-2",
-                  "en": "Was seeing it in IMAX worth it?",
-                  "spokenText": "Was seeing it in IMAX worth it?",
+                  "en": "Was it worth watching?",
+                  "spokenText": "Was it worth watching?",
                   "meaning": {
-                    "en": "Asking if a hyped movie or show delivered",
-                    "ja": "IMAXで観る価値あった？",
-                    "ne": "IMAX मा हेरेको पैसा असुल भयो त?",
-                    "zh": "看 IMAX 值回票价吗？",
-                    "ko": "아이맥스로 볼 만했어?"
+                    "en": "Was it worth watching?",
+                    "ja": "見る価値あった？",
+                    "ne": "हेर्न लायक थियो त?",
+                    "zh": "值得看吗？",
+                    "ko": "볼 만했어요?"
                   }
                 }
               ],
@@ -496,20 +496,21 @@
             {
               "id": "l111-c1-t4",
               "who": "Sakura",
-              "avatar": "sara",
               "side": "right",
               "speakerIndex": 1,
-              "en": "It dragged a little in the middle, then stuck the landing!",
-              "spokenText": "It dragged a little in the middle, then stuck the landing!",
+              "en": "Oh, totally worth it. It dragged a little in the middle, then stuck the landing.",
+              "spokenText": "Oh, totally worth it. It dragged a little in the middle, then stuck the landing.",
               "highlights": [
+                "totally worth it",
                 "It dragged a little in the middle, then stuck the landing"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "It dragged a little in the middle, then stuck the landing!",
-                "ja": "中盤ちょっと間延びしたけど、ラストの締め方が最高だったよ！",
-                "ne": "बिचतिर अलि तन्किएजस्तो त लाग्यो, तर अन्त्यचाहिँ गजबै जम्यो नि!",
-                "zh": "中间是稍微拖沓了一点，但结局收得特别稳！",
-                "ko": "중반에 살짝 늘어지긴 했는데 결말이 진짜 깔끔하게 떨어졌어!"
+                "en": "Oh, totally worth it. It dragged a little in the middle, then stuck the landing.",
+                "ja": "いや、見る価値ありまくり。中盤ちょっとだれたけど、ラストが見事に決まったよ。",
+                "ne": "अँ, पूरा हेर्न लायक छ। बीचतिर अलि तन्काएको जस्तो लागे पनि अन्त्य चाहिँ गजबले मिलायो।",
+                "zh": "哦，绝对值。中间稍微有点拖沓，但结尾收得太漂亮了。",
+                "ko": "아, 무조건 볼 만하죠. 중간에 살짝 늘어지긴 했는데 마무리를 진짜 깔끔하게 잘 지었어요."
               }
             }
           ]
@@ -589,14 +590,14 @@
               "prompts": [
                 {
                   "id": "l111-p-6",
-                  "en": "Did you finish that sci-fi show, or was the plot too confusing?",
-                  "spokenText": "Did you finish that sci-fi show, or was the plot too confusing?",
+                  "en": "Did you end up finishing that sci-fi show? How was it?",
+                  "spokenText": "Did you end up finishing that sci-fi show? How was it?",
                   "meaning": {
-                    "en": "Giving balanced feedback on a slow middle or weak ending",
-                    "ja": "あのSFドラマ最後まで観た？それとも話がわかりにくすぎた？",
-                    "ne": "त्यो साइ-फाई सिरिज पूरै हेरेर भ्यायौ, कि कथा बुझ्नै गाह्रो लाग्यो?",
-                    "zh": "那部科幻剧你追完了吗，还是剧情太绕了？",
-                    "ko": "그 SF 드라마 끝까지 다 봤어, 아니면 줄거리가 너무 헷갈렸어?"
+                    "en": "Did you end up finishing that sci-fi show? How was it?",
+                    "ja": "あのSFドラマ、結局最後まで見た？どうだった？",
+                    "ne": "अनि त्यो साइ-फाई शो पूरा हेरेर सिध्यायौ त? कस्तो लाग्यो?",
+                    "zh": "那部科幻剧你最后看完了吗？怎么样？",
+                    "ko": "그 SF 드라마 결국 끝까지 봤어요? 어땠어요?"
                   }
                 }
               ],
@@ -689,21 +690,21 @@
               "replies": [
                 {
                   "id": "l111-r-11",
-                  "en": "I thought it was kind of overrated, honestly - the trailer looked great, though the movie felt mediocre.",
-                  "spokenText": "I thought it was kind of overrated, honestly, the trailer looked great, though the movie felt mediocre.",
+                  "en": "Yeah, I thought it was overrated too. The trailer looked great, but the movie fell flat.",
+                  "spokenText": "Yeah, I thought it was overrated too. The trailer looked great, but the movie fell flat.",
                   "tag": {
                     "en": "Overrated",
-                    "ja": "評判ほどではない",
-                    "ne": "बढी चर्चा गरिएको",
-                    "zh": "有点过誉",
+                    "ja": "期待外れ",
+                    "ne": "सामान्य मात्र",
+                    "zh": "言过其实",
                     "ko": "과대평가"
                   },
                   "meaning": {
-                    "en": "Saying a hyped movie felt overrated or mediocre",
-                    "ja": "正直、ちょっと過大評価だと思ったよ。予告編はすごく良さそうだったのに、本編はなんだか普通だったかな。",
-                    "ne": "खासमा मलाई नि अलि चाहिनेभन्दा बढी नै चर्चा भएजस्तो लाग्यो। ट्रेलर हेर्दा त दामी लागेको थियो, तर फिल्मचाहिँ ठिकै मात्र रहेछ।",
-                    "zh": "说实话我也觉得有点过誉，预告片剪得特别精彩，正片其实挺平庸的。",
-                    "ko": "솔직히 나도 좀 거품 같았어, 예고편은 엄청 좋았는데 본편은 그냥 평범하더라."
+                    "en": "Yeah, I thought it was overrated too. The trailer looked great, but the movie fell flat.",
+                    "ja": "うん、私も過大評価だと思った。予告編はすごく良さそうだったのに、本編はいまいちだったな。",
+                    "ne": "अँ, मलाई पनि अलि धेरै नै हाइप गरेको जस्तो लाग्यो। ट्रेलर त गजबको थियो, तर फिल्म चाहिँ खासै जमेन।",
+                    "zh": "是啊，我也觉得过誉了。预告片看着特厉害，正片拍得平平无奇。",
+                    "ko": "네, 저도 거품이 좀 있다고 생각했어요. 예고편은 엄청 좋았는데 본편이 밋밋하더라고요."
                   }
                 },
                 {
@@ -1052,8 +1053,8 @@
     },
     {
       "id": "l111-p-2",
-      "en": "Was seeing it in IMAX worth it?",
-      "spokenText": "Was seeing it in IMAX worth it?",
+      "en": "Was it worth watching?",
+      "spokenText": "Was it worth watching?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Honestly, yeah - it totally blew me away.",
@@ -1062,24 +1063,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Hyping Up & Pacing",
-        "ja": "絶賛＆テンポの表現",
-        "ne": "तारिफ र कथाको गति",
-        "zh": "安利好片与聊节奏",
-        "ko": "작품 극찬 & 전개 속도"
+        "ja": "絶賛トークと展開のテンポ",
+        "ne": "प्रशंसा र कथाको गति",
+        "zh": "夸赞佳作与节奏",
+        "ko": "작품 극찬과 전개 속도"
       },
       "contextCue": {
         "en": "Asking if a hyped movie or show delivered - Naming why it was worth it (the cast, plot twists, or big screen) sounds way more natural than just saying \"It was good.\"",
-        "ja": "話題作が評判どおりだったか聞く（英語の感想トークでは、ただ \"It was good.\" で終わらせず、キャストの相性や後半の展開など「何が刺さったか」を一言足すと会話が一気に弾みます。）",
-        "ne": "धेरै हल्ला चलेको फिल्म कस्तो लाग्यो सोध्दा (खाली \"It was good.\" मात्र भन्नुको साटो कलाकारको तालमेल, कथाको मोड, वा ठूलो पर्दाको मजा तोकेर भन्नुस्। कारण खुलाउँदा तपाईंले साँच्चै ध्यान दिएर हेरेको जस्तो सुनिन्छ।)",
-        "zh": "打听热门片子到底对不对得起热度（只回一句“It was good.”在英语里听起来偏平淡、像客套话；随口点出具体亮点（比如反转、演员火花或大银幕效果），夸起来才真挚有感染力。）",
-        "ko": "화제작이 기대만큼 재밌었는지 물을 때 (그냥 \"It was good.\"으로 끝내기보다 배우 케미나 반전, 아이맥스 화면처럼 좋았던 포인트를 하나 콕 집어 주면 감상이 훨씬 생생해져요. 우리말 '돈값 했다'나 '볼 만했다'처럼 구체적인 만족감을 더해 주는 게 핵심이에요.)"
+        "ja": "話題作が前評判どおりだったか感想を聞き合う（ただ「良かった」ではなく、キャストの相性や後半の展開など「何が刺さったか」を一言添えると自然な熱量が伝わります。）",
+        "ne": "चर्चित फिल्म वा शो अपेक्षाअनुसार रह्यो कि रहेन भनी सोध्दा र जवाफ दिँदा ('राम्रो थियो' मात्र नभनी कलाकार वा कथाको मोड किन मन पर्‍यो बताउँदा तारिफ अझ स्वाभाविक सुनिन्छ।)",
+        "zh": "询问与回应热门作品是否名副其实、值回票价（比起只说“很好看”，顺口夸一句演员默契、剧情反转或大银幕效果会生动得多。）",
+        "ko": "기대작이 소문만큼 재밌었는지 묻고 극찬하기 (그냥 좋았다고 하기보다 출연진 케미나 후반부 반전처럼 좋았던 포인트를 짚어 주면 훨씬 생생해요.)"
       },
       "meaning": {
-        "en": "Asking if a hyped movie or show delivered",
-        "ja": "IMAXで観る価値あった？",
-        "ne": "IMAX मा हेरेको पैसा असुल भयो त?",
-        "zh": "看 IMAX 值回票价吗？",
-        "ko": "아이맥스로 볼 만했어?"
+        "en": "Was it worth watching?",
+        "ja": "見る価値あった？",
+        "ne": "हेर्न लायक थियो त?",
+        "zh": "值得看吗？",
+        "ko": "볼 만했어요?"
       },
       "scene": "opinion-table-chat",
       "seed": 112,
@@ -1471,8 +1472,8 @@
     },
     {
       "id": "l111-p-6",
-      "en": "Did you finish that sci-fi show, or was the plot too confusing?",
-      "spokenText": "Did you finish that sci-fi show, or was the plot too confusing?",
+      "en": "Did you end up finishing that sci-fi show? How was it?",
+      "spokenText": "Did you end up finishing that sci-fi show? How was it?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Great acting, weak ending - season three had a really disappointing finale.",
@@ -1481,24 +1482,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Saying \"Not My Thing\"",
-        "ja": "合わなかったときの返し",
-        "ne": "\"मेरो टाइपको होइन\" भन्ने",
-        "zh": "委婉说“不太对胃口”",
-        "ko": "\"Not my thing\" 말하기"
+        "ja": "角を立てない感想の伝え方",
+        "ne": "विनम्र भई फरक मत राख्ने",
+        "zh": "委婉表达不对胃口",
+        "ko": "부드럽게 취향 차이 말하기"
       },
       "contextCue": {
         "en": "Giving balanced feedback on a slow middle or weak ending - Balancing one positive (great acting or cast) with a specific flaw (slow middle or weak ending) sounds thoughtful rather than harsh.",
-        "ja": "惜しい点をバランスよく伝える（いきなり否定から入らず、まず演技やキャストなど良かった点を1つ挙げてから惜しかった部分を伝えると、ただの批判ではなく説得力のある感想になります。）",
-        "ne": "बिचको सुस्त भाग वा फितलो अन्त्यबारे सन्तुलित कुरा गर्दा (पहिले राम्रो पक्ष (जस्तै एक्टिङ वा कलाकार) को तारिफ गरेर अनि मात्र सुस्त भाग वा फितलो अन्त्य औँल्याउनुस्। यसरी भन्दा गुनासो पोखेजस्तो नसुनिई सोचविचार गरेर बोलेको जस्तो लाग्छ।)",
-        "zh": "客观吐槽中段拖沓或烂尾（先肯定一个优点（比如演技或阵容），再具体指出哪里没跟上，听起来是有理有据的讨论，不会像在刻意泼冷水。）",
-        "ko": "아쉬운 전개나 결말을 균형 있게 말할 때 (연기나 캐스팅 같은 장점을 먼저 하나 짚고 아쉬웠던 부분을 구체적으로 덧붙이면, 무조건 혹평하는 느낌 없이 훨씬 성숙한 감상평이 돼요.)"
+        "ja": "演技は良かったけど中盤や結末が惜しかったと伝える（「演技は良かった」と良い点に触れつつ「中盤が長い・結末が弱い」と具体的に伝えると、ただの酷評にならず説得力が出ます。）",
+        "ne": "बीचको भाग सुस्त वा अन्त्य कमजोर लाग्दा सन्तुलित समीक्षा दिँदा (अभिनयको तारिफ गर्दै कहाँ कमजोर भयो बताउँदा समीक्षा सन्तुलित र भद्र सुनिन्छ।)",
+        "zh": "客观评价中段太慢或结尾拉胯的作品（先肯定演技或阵容，再具体指出中段拖沓或结局无力，听起来客观又不显刻薄。）",
+        "ko": "중반부 전개나 결말이 아쉬웠을 때 균형 있게 평하기 (연기나 출연진의 장점을 먼저 짚고 중반부나 결말의 아쉬운 점을 말하면 훨씬 객관적으로 들려요.)"
       },
       "meaning": {
-        "en": "Giving balanced feedback on a slow middle or weak ending",
-        "ja": "あのSFドラマ最後まで観た？それとも話がわかりにくすぎた？",
-        "ne": "त्यो साइ-फाई सिरिज पूरै हेरेर भ्यायौ, कि कथा बुझ्नै गाह्रो लाग्यो?",
-        "zh": "那部科幻剧你追完了吗，还是剧情太绕了？",
-        "ko": "그 SF 드라마 끝까지 다 봤어, 아니면 줄거리가 너무 헷갈렸어?"
+        "en": "Did you end up finishing that sci-fi show? How was it?",
+        "ja": "あのSFドラマ、結局最後まで見た？どうだった？",
+        "ne": "अनि त्यो साइ-फाई शो पूरा हेरेर सिध्यायौ त? कस्तो लाग्यो?",
+        "zh": "那部科幻剧你最后看完了吗？怎么样？",
+        "ko": "그 SF 드라마 결국 끝까지 봤어요? 어땠어요?"
       },
       "scene": "opinion-table-chat",
       "seed": 125,
@@ -1603,8 +1604,8 @@
       "spokenText": "Am I crazy, or was that movie kind of overrated?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "I thought it was kind of overrated, honestly - the trailer looked great, though the movie felt mediocre.",
-        "spokenText": "I thought it was kind of overrated, honestly, the trailer looked great, though the movie felt mediocre."
+        "en": "Yeah, I thought it was overrated too. The trailer looked great, but the movie fell flat.",
+        "spokenText": "Yeah, I thought it was overrated too. The trailer looked great, but the movie fell flat."
       },
       "sectionNumber": "02",
       "sectionLabel": {

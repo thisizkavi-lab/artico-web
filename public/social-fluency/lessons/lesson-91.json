@@ -227,14 +227,14 @@
               "prompts": [
                 {
                   "id": "l91-p-3",
-                  "en": "Excuse me, I've been at pickup fifteen minutes for my panini.",
-                  "spokenText": "Excuse me, I've been at pickup fifteen minutes for my panini.",
+                  "en": "Excuse me, I've been waiting fifteen minutes for my panini.",
+                  "spokenText": "Excuse me, I've been waiting fifteen minutes for my panini.",
                   "meaning": {
-                    "en": "Jumping right on a waiting customer's order",
-                    "ja": "すみません、パニーニの受け取りで15分ほど待っているんですが。",
-                    "ne": "एक्सक्युज मी, पिकअपमा मेरो प्यानिनी कुरेको पन्ध्र मिनेट भइसक्यो।",
-                    "zh": "不好意思，我在这边取餐台等帕尼尼已经等了15分钟了。",
-                    "ko": "저기요, 픽업대에서 파니니 15분째 기다리고 있어요."
+                    "en": "Excuse me, I've been waiting fifteen minutes for my panini.",
+                    "ja": "すみません、パニーニをもう15分も待ってるんですが。",
+                    "ne": "एक्सक्युज मी, मैले मेरो पानिनी कुरेको पन्ध्र मिनेट भइसक्यो।",
+                    "zh": "不好意思，我的帕尼尼已经等了十五分钟了。",
+                    "ko": "저기요, 제 파니니 15분째 기다리고 있는데요."
                   }
                 }
               ],
@@ -260,21 +260,21 @@
                 },
                 {
                   "id": "l91-r-4",
-                  "en": "Let me check the ticket queue and grab that for you.",
-                  "spokenText": "Let me check the ticket queue and grab that for you.",
+                  "en": "Let me check the order screen and grab that for you.",
+                  "spokenText": "Let me check the order screen and grab that for you.",
                   "tag": {
                     "en": "Look it up",
-                    "ja": "順番を確認",
-                    "ne": "अर्डर खोज्ने",
-                    "zh": "核对出餐单",
-                    "ko": "주문서 확인"
+                    "ja": "注文状況を見る",
+                    "ne": "अर्डर सूची हेर्ने",
+                    "zh": "核对队列",
+                    "ko": "순서 확인"
                   },
                   "meaning": {
-                    "en": "Jumping right on a waiting customer's order",
-                    "ja": "注文の順番を確認して、すぐお持ちしますね。",
-                    "ne": "म किचनको अर्डर लिस्ट हेरेर हजुरको प्यानिनी ल्याइदिहाल्छु।",
-                    "zh": "我这就去看看后厨的出餐单，帮您把餐拿过来。",
-                    "ko": "대기 중인 주문서 확인하고 바로 챙겨 드릴게요."
+                    "en": "Let me check the order screen and grab that for you.",
+                    "ja": "注文画面を確認して、すぐお持ちしますね。",
+                    "ne": "म अर्डर स्क्रिन हेरेर तुरुन्तै ल्याइदिन्छु है।",
+                    "zh": "我看下点单屏幕，马上帮您拿过来。",
+                    "ko": "주문 화면 확인해 보고 바로 가져다드릴게요."
                   }
                 }
               ],
@@ -346,21 +346,21 @@
                 },
                 {
                   "id": "l91-r-6",
-                  "en": "All good - here it is! Thanks for bearing with us during the rush!",
-                  "spokenText": "All good, here it is! Thanks for bearing with us during the rush!",
+                  "en": "All good, here's your order! Thanks for bearing with us during the rush.",
+                  "spokenText": "All good, here's your order! Thanks for bearing with us during the rush.",
                   "tag": {
                     "en": "Smooth handover",
-                    "ja": "気持ちよく手渡す",
-                    "ne": "अर्डर दिँदै",
-                    "zh": "利落递餐",
+                    "ja": "商品お渡し",
+                    "ne": "अर्डर थमाउँदा",
+                    "zh": "暖心递餐",
                     "ko": "기분 좋은 전달"
                   },
                   "meaning": {
-                    "en": "Accepting a frustrated customer's apology warmly",
-                    "ja": "お気になさらず！こちらお待たせしました。混み合っている中、お待ちいただきありがとうございます！",
-                    "ne": "केही छैन, लिनुस् न हजुरको अर्डर! यस्तो भीडभाडमा पनि बुझेर कुरिदिनुभएकोमा धन्यवाद!",
-                    "zh": "没事没事，您的餐好啦！高峰期人多，谢谢您耐心体谅！",
-                    "ko": "정말 괜찮아요, 여기 나왔어요! 바쁜 시간대에 양해해 주셔서 감사해요!"
+                    "en": "All good, here's your order! Thanks for bearing with us during the rush.",
+                    "ja": "お待たせしました、こちらご注文のお品です！混み合っている中、お待ちいただきありがとうございます。",
+                    "ne": "ल, यो हजुरको अर्डर! भीडभाडको बेला धैर्य गरिदिनुभएकोमा धन्यवाद।",
+                    "zh": "好了，您的餐点齐了！高峰期久等了，谢谢您的理解。",
+                    "ko": "나왔습니다, 주문하신 메뉴 여기 있어요! 바쁜 시간대에 기다려 주셔서 감사합니다."
                   }
                 }
               ],
@@ -403,20 +403,20 @@
             {
               "id": "l91-c1-t1",
               "who": "Customer",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Excuse me, I've been at pickup fifteen minutes for my panini.",
-              "spokenText": "Excuse me, I've been at pickup fifteen minutes for my panini.",
+              "en": "Excuse me, I've been waiting fifteen minutes for my panini.",
+              "spokenText": "Excuse me, I've been waiting fifteen minutes for my panini.",
               "highlights": [
-                "pickup"
+                "waiting fifteen minutes"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Excuse me, I've been at pickup fifteen minutes for my panini.",
-                "ja": "すみません、パニーニの受け取りで15分ほど待っているんですが。",
-                "ne": "एक्सक्युज मी, पिकअपमा मेरो प्यानिनी कुरेको पन्ध्र मिनेट भइसक्यो।",
-                "zh": "不好意思，我在这边取餐台等帕尼尼已经等了15分钟了。",
-                "ko": "저기요, 픽업대에서 파니니 15분째 기다리고 있어요."
+                "en": "Excuse me, I've been waiting fifteen minutes for my panini.",
+                "ja": "すみません、パニーニをもう15分も待ってるんですが。",
+                "ne": "एक्सक्युज मी, मैले मेरो पानिनी कुरेको पन्ध्र मिनेट भइसक्यो।",
+                "zh": "不好意思，我的帕尼尼已经等了十五分钟了。",
+                "ko": "저기요, 제 파니니 15분째 기다리고 있는데요."
               }
             },
             {
@@ -460,20 +460,20 @@
             {
               "id": "l91-c1-t4",
               "who": "Kenji",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "All good - here it is! Thanks for bearing with us during the rush!",
-              "spokenText": "All good, here it is! Thanks for bearing with us during the rush!",
+              "en": "All good, I see it right here! Thanks for bearing with us during the rush.",
+              "spokenText": "All good, I see it right here! Thanks for bearing with us during the rush.",
               "highlights": [
-                "Thanks for bearing with us during the rush!"
+                "Thanks for bearing with us during the rush."
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "All good - here it is! Thanks for bearing with us during the rush!",
-                "ja": "お気になさらず！こちらお待たせしました。混み合っている中、お待ちいただきありがとうございます！",
-                "ne": "केही छैन, लिनुस् न हजुरको अर्डर! यस्तो भीडभाडमा पनि बुझेर कुरिदिनुभएकोमा धन्यवाद!",
-                "zh": "没事没事，您的餐好啦！高峰期人多，谢谢您耐心体谅！",
-                "ko": "정말 괜찮아요, 여기 나왔어요! 바쁜 시간대에 양해해 주셔서 감사해요!"
+                "en": "All good, I see it right here! Thanks for bearing with us during the rush.",
+                "ja": "大丈夫です、ちょうど今ここに出てますよ！混み合う時間にお待ちいただきありがとうございます。",
+                "ne": "ठिक छ, यहीँ नै रहेछ! भीडभाडको बेला धैर्य गरिदिनुभएकोमा धन्यवाद।",
+                "zh": "没问题，我这就看到了！高峰期让您久等了，多谢体谅。",
+                "ko": "아, 여기 바로 나와 있네요! 바쁜 시간대에 기다려 주셔서 감사합니다."
               }
             }
           ]
@@ -658,14 +658,14 @@
               "prompts": [
                 {
                   "id": "l91-p-6",
-                  "en": "Can't you just make an exception this once and refund or waive it?",
-                  "spokenText": "Can't you just make an exception this once and refund or waive it?",
+                  "en": "Can't you just make an exception this once?",
+                  "spokenText": "Can't you just make an exception this once?",
                   "meaning": {
-                    "en": "Pivoting from policy limits to what you can do right now",
-                    "ja": "今回だけ例外として、返金か手数料の免除をしてもらえませんか？",
-                    "ne": "यो एकचोटिलाई मात्रै भए पनि रिफन्ड गरिदिन वा त्यो शुल्क हटाइदिन मिल्दैन र?",
-                    "zh": "你就不能通融这一次，直接给我退款或者把这笔费用免了吗？",
-                    "ko": "이번 한 번만 예외로 환불하거나 수수료를 면제해 주시면 안 될까요?"
+                    "en": "Can't you just make an exception this once?",
+                    "ja": "今回だけなんとか特別にお願いできませんか？",
+                    "ne": "यो एकचोटिको लागि मात्र अपवाद बनाइदिन मिल्दैन र?",
+                    "zh": "就这一次，不能通融一下吗？",
+                    "ko": "이번 한 번만 예외로 해주시면 안 될까요?"
                   }
                 }
               ],
@@ -710,21 +710,21 @@
                 },
                 {
                   "id": "l91-r-12",
-                  "en": "No worries if you lost the receipt - I can do a free exchange today.",
-                  "spokenText": "No worries if you lost the receipt, I can do a free exchange today.",
+                  "en": "I can't refund it without a receipt, but I can do a free exchange today.",
+                  "spokenText": "I can't refund it without a receipt, but I can do a free exchange today.",
                   "tag": {
                     "en": "No receipt",
-                    "ja": "レシート紛失時",
-                    "ne": "रिसिट हराउँदा",
+                    "ja": "レシートなし交換",
+                    "ne": "बिल बिना साट्ने",
                     "zh": "无小票换货",
                     "ko": "영수증 없을 때"
                   },
                   "meaning": {
-                    "en": "Pivoting from policy limits to what you can do right now",
-                    "ja": "レシートをなくされていても大丈夫ですよ。本日、無料で交換できます。",
-                    "ne": "रिसिट हराएको भए पनि चिन्ता नलिनुस्, म आजै फ्रीमा साटिदिन सक्छु।",
-                    "zh": "小票丢了也没关系，我今天就能直接帮您免费换货。",
-                    "ko": "영수증을 잃어버리셨어도 걱정 마세요, 오늘 바로 무료로 교환해 드릴 수 있어요."
+                    "en": "I can't refund it without a receipt, but I can do a free exchange today.",
+                    "ja": "レシートがないと返金はできないんですが、本日中の無料交換なら対応できますよ。",
+                    "ne": "रसिदबिना पैसा फिर्ता गर्न त मिल्दैन, तर आजको आजै नि:शुल्क साटिदिन चाहिँ सक्छु।",
+                    "zh": "没有小票没法退款，不过今天可以给您免费换一份。",
+                    "ko": "영수증 없이는 환불이 어려운데, 오늘 무료 교환은 해드릴 수 있어요."
                   }
                 }
               ],
@@ -823,28 +823,28 @@
               "prompts": [
                 {
                   "id": "l91-p-9",
-                  "en": "I can send a free exchange to arrive first thing tomorrow morning.",
-                  "spokenText": "I can send a free exchange to arrive first thing tomorrow morning.",
+                  "en": "I can send a free replacement to arrive first thing tomorrow morning.",
+                  "spokenText": "I can send a free replacement to arrive first thing tomorrow morning.",
                   "meaning": {
-                    "en": "Confirming morning delivery on a free exchange",
-                    "ja": "明日の朝一番に届くよう、無料で交換品をお送りできます。",
-                    "ne": "म भोलि बिहान सबेरै पुग्ने गरी फ्रीमा अर्को सामान पठाइदिन सक्छु।",
-                    "zh": "我可以安排免费换货，明天一早就给您送到。",
-                    "ko": "내일 아침 제일 먼저 받아 보실 수 있게 무료 교환품을 보내 드릴 수 있어요."
+                    "en": "I can send a free replacement to arrive first thing tomorrow morning.",
+                    "ja": "明日の朝イチで届くように、無料で代わりの品をお送りできますよ。",
+                    "ne": "भोलि बिहानै सबभन्दा पहिले आइपुग्ने गरी म नि:शुल्क अर्को पठाइदिन सक्छु।",
+                    "zh": "我可以给您免费补发一份，明天一早就送到。",
+                    "ko": "내일 아침 일찍 도착하도록 무료로 새 제품을 보내드릴 수 있어요."
                   }
                 }
               ],
               "replies": [
                 {
                   "id": "l91-r-13",
-                  "en": "A free exchange by morning would save our event - thank you!",
-                  "spokenText": "A free exchange by morning would save our event, thank you!",
+                  "en": "A free replacement by morning would save our event, thank you!",
+                  "spokenText": "A free replacement by morning would save our event, thank you!",
                   "meaning": {
-                    "en": "Confirming morning delivery on a free exchange",
-                    "ja": "朝までに無料で交換していただければ、イベントに間に合って本当に助かります。ありがとうございます！",
-                    "ne": "बिहानसम्ममा फ्रीमा अर्को बक्स आइपुग्यो भने त हाम्रो इभेन्ट जोगिन्छ, धेरै धन्यवाद!",
-                    "zh": "明早能免费换新送到，那真是救了我们这场活动，太感谢你了！",
-                    "ko": "내일 아침까지 무료로 교환해 주시면 행사는 살릴 수 있어요, 정말 감사해요!"
+                    "en": "A free replacement by morning would save our event, thank you!",
+                    "ja": "朝までに無料で代わりのものを届けてもらえたら、イベントが本当に助かります、ありがとうございます！",
+                    "ne": "बिहानसम्म नि:शुल्क अर्को पठाइदिनुभयो भने त हाम्रो कार्यक्रम नै जोगिन्छ, धन्यवाद!",
+                    "zh": "明天早上前能免费补发过来真是救了我们活动的急，太谢谢了！",
+                    "ko": "아침까지 무료로 다시 보내주시면 저희 행사 진짜 살리는 거예요, 감사합니다!"
                   }
                 }
               ],
@@ -966,59 +966,59 @@
             {
               "id": "l91-c2-t2",
               "who": "Kenji",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "I completely get why that's frustrating! I can rush a free replacement.",
-              "spokenText": "I completely get why that's frustrating! I can rush a free replacement.",
+              "en": "I completely get why that's frustrating. I can rush a free replacement by tomorrow morning.",
+              "spokenText": "I completely get why that's frustrating. I can rush a free replacement by tomorrow morning.",
               "highlights": [
                 "I completely get why that's frustrating",
                 "I can rush a free replacement"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "I completely get why that's frustrating! I can rush a free replacement.",
-                "ja": "ご不満に思われるお気持ち、よくわかります。無料で代替品を至急手配できます。",
-                "ne": "हजुरलाई कति झिँझो लाग्यो होला, म राम्ररी बुझ्छु! म तुरुन्तै फ्रीमा अर्को बक्स पठाइदिन सक्छु।",
-                "zh": "我完全理解您为什么这么恼火！我可以马上给您免费加急补发一份。",
-                "ko": "얼마나 답답하실지 충분히 이해해요! 무료 교환품을 빠른 배송으로 보내 드릴 수 있어요."
+                "en": "I completely get why that's frustrating. I can rush a free replacement by tomorrow morning.",
+                "ja": "それは本当にイライラしますよね、お気持ちよくわかります。明日の朝までに急ぎで無料の代替品を手配しますね。",
+                "ne": "त्यो कति दिक्कलाग्दो हुन्छ म राम्ररी बुझ्छु। म भोलि बिहानसम्म हतारमै नि:शुल्क अर्को पठाइदिन सक्छु।",
+                "zh": "我完全理解您为什么着急生气。我可以加急给您免费补发一份，明天早上前送到。",
+                "ko": "속상하신 마음 충분히 이해해요. 내일 아침까지 급히 무료로 새 제품을 보내드릴게요."
               }
             },
             {
               "id": "l91-c2-t3",
               "who": "Client",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "A free exchange by morning would save our event - thank you!",
-              "spokenText": "A free exchange by morning would save our event, thank you!",
+              "en": "A free replacement by morning would save our event, thank you!",
+              "spokenText": "A free replacement by morning would save our event, thank you!",
               "highlights": [
-                "free exchange"
+                "free replacement"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "A free exchange by morning would save our event - thank you!",
-                "ja": "朝までに無料で交換していただければ、イベントに間に合って本当に助かります。ありがとうございます！",
-                "ne": "बिहानसम्ममा फ्रीमा अर्को बक्स आइपुग्यो भने त हाम्रो इभेन्ट जोगिन्छ, धेरै धन्यवाद!",
-                "zh": "要是明早能免费换新送到，那真是救了我们这场活动，太感谢你了！",
-                "ko": "내일 아침까지 무료로 교환해 주시면 행사는 살릴 수 있어요, 정말 감사해요!"
+                "en": "A free replacement by morning would save our event, thank you!",
+                "ja": "朝までに無料で代わりのものを届けてもらえたら、イベントが本当に助かります、ありがとうございます！",
+                "ne": "बिहानसम्म नि:शुल्क अर्को पठाइदिनुभयो भने त हाम्रो कार्यक्रम नै जोगिन्छ, धन्यवाद!",
+                "zh": "明天早上前能免费补发过来真是救了我们活动的急，太谢谢了！",
+                "ko": "아침까지 무료로 다시 보내주시면 저희 행사 진짜 살리는 거예요, 감사합니다!"
               }
             },
             {
               "id": "l91-c2-t4",
               "who": "Kenji",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Done! Is there anything else I can help sort out today?",
-              "spokenText": "Done! Is there anything else I can help sort out today?",
+              "en": "I'm setting that up now. Is there anything else I can help sort out today?",
+              "spokenText": "I'm setting that up now. Is there anything else I can help sort out today?",
               "highlights": [
-                "is there anything else I can help sort out today?"
+                "Is there anything else I can help sort out today?"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Done! Is there anything else I can help sort out today?",
-                "ja": "手配できました！本日、ほかに何かご用件はありますか？",
-                "ne": "पक्का भयो! आज हजुरलाई अरू केही सघाउनुपर्ने छ कि?",
-                "zh": "已经安排妥当了！今天还有其他需要我帮您处理的吗？",
-                "ko": "처리해 드렸어요! 오늘 더 도와드릴 일은 없을까요?"
+                "en": "I'm setting that up now. Is there anything else I can help sort out today?",
+                "ja": "今すぐ手配しますね。ほかに本日お手伝いできることはありますか？",
+                "ne": "म अहिले नै त्यो मिलाइहाल्छु। आज अरू केही सहयोग गर्नुपर्ने छ कि?",
+                "zh": "我现在就给您安排。今天还有什么别的能帮您解决的吗？",
+                "ko": "지금 바로 처리해 드릴게요. 오늘 다른 도와드릴 사항은 없으실까요?"
               }
             }
           ]
@@ -1161,8 +1161,8 @@
     },
     {
       "id": "l91-p-3",
-      "en": "Excuse me, I've been at pickup fifteen minutes for my panini.",
-      "spokenText": "Excuse me, I've been at pickup fifteen minutes for my panini.",
+      "en": "Excuse me, I've been waiting fifteen minutes for my panini.",
+      "spokenText": "Excuse me, I've been waiting fifteen minutes for my panini.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Thanks for flagging me down - let me check your order right now!",
@@ -1171,24 +1171,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Gratitude in a Rush",
-        "ja": "混雑時の感謝",
-        "ne": "भीडभाडमा धन्यवाद",
-        "zh": "高峰期善用道谢",
-        "ko": "피크 타임 감사 응대"
+        "ja": "混雑時の感謝フレーズ",
+        "ne": "भीडमा न्यानो सेवा",
+        "zh": "高峰期温暖接待",
+        "ko": "러시 타임 감사 응대"
       },
       "contextCue": {
         "en": "Jumping right on a waiting customer's order - Fast action paired with warm thanks defuses counter tension in five seconds.",
-        "ja": "待っている注文をすぐ確認する（まず「お声がけいただきありがとうございます」と温かく感謝し、その場で動き出す姿勢を見せるのがポイントです。言い訳を挟まず確認に入ることで、イライラしていたお客さまも安心して待てます。）",
-        "ne": "कुरिरहेका कस्टमरको अर्डर तुरुन्तै चेक गर्ने (कस्टमरले बोलाउँदा बहाना बनाउनुको साटो धन्यवाद दिएर तुरुन्तै किचनको अर्डर लिस्ट (ticket queue) हेरिहाल्नुस्। यति छिटो चासो देखायो भने काउन्टरको तनाव छिनभरमै मत्थर हुन्छ।)",
-        "zh": "立刻帮久等的顾客查单（顾客等急了来催单，别先解释“单子太多”，先谢对方及时提醒，同时立刻动手去查，吧台上的火气瞬间就能消一大半。）",
-        "ko": "기다린 손님 주문 바로 확인하기 (알려 줘서 고맙다고 먼저 받아 주고 곧장 움직여 주면, 오래 기다려 예민해진 손님도 금세 마음을 놓아요. 변명보다 행동이 먼저라는 신호를 주는 게 핵심이에요.)"
+        "ja": "声をかけてくれたお客さまに礼を言い、その場で確認する（「教えていただきありがとうございます＋今すぐ見ます」で空気が一気に和らぎます。）",
+        "ne": "कुर्दै गरेका ग्राहकले बोलाउँदा धन्यवाद दिँदै तुरुन्तै अर्डर हेर्दा (धन्यवादसहित तुरुन्तै काम थाल्दा ग्राहकको रिस पाँच सेकेन्डमै शान्त हुन्छ।)",
+        "zh": "感谢客人提醒并立刻去查订单进度（一句感谢加上立刻行动，五秒内就能抚平客人的焦躁。）",
+        "ko": "기다리던 손님이 불러주었을 때 감사 인사 후 즉시 주문 확인하기 (고맙다는 말과 함께 바로 움직이면 손님의 초조함이 금세 누그러져요.)"
       },
       "meaning": {
-        "en": "Jumping right on a waiting customer's order",
-        "ja": "すみません、パニーニの受け取りで15分ほど待っているんですが。",
-        "ne": "एक्सक्युज मी, पिकअपमा मेरो प्यानिनी कुरेको पन्ध्र मिनेट भइसक्यो।",
-        "zh": "不好意思，我在这边取餐台等帕尼尼已经等了15分钟了。",
-        "ko": "저기요, 픽업대에서 파니니 15분째 기다리고 있어요."
+        "en": "Excuse me, I've been waiting fifteen minutes for my panini.",
+        "ja": "すみません、パニーニをもう15分も待ってるんですが。",
+        "ne": "एक्सक्युज मी, मैले मेरो पानिनी कुरेको पन्ध्र मिनेट भइसक्यो।",
+        "zh": "不好意思，我的帕尼尼已经等了十五分钟了。",
+        "ko": "저기요, 제 파니니 15분째 기다리고 있는데요."
       },
       "scene": "thank-you-cup",
       "seed": 95,
@@ -1227,30 +1227,30 @@
     },
     {
       "id": "l91-r-4",
-      "en": "Let me check the ticket queue and grab that for you.",
-      "spokenText": "Let me check the ticket queue and grab that for you.",
+      "en": "Let me check the order screen and grab that for you.",
+      "spokenText": "Let me check the order screen and grab that for you.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Gratitude in a Rush",
-        "ja": "混雑時の感謝",
-        "ne": "भीडभाडमा धन्यवाद",
-        "zh": "高峰期善用道谢",
-        "ko": "피크 타임 감사 응대"
+        "ja": "混雑時の感謝フレーズ",
+        "ne": "भीडमा न्यानो सेवा",
+        "zh": "高峰期温暖接待",
+        "ko": "러시 타임 감사 응대"
       },
       "contextCue": {
         "en": "When someone says \"Excuse me, I've been at pickup fifteen minutes for my panini.\" (Fast action paired with warm thanks defuses counter tension in five seconds.)",
-        "ja": "「Excuse me, I've been at pickup fifteen minutes for my panini.」と言われたときの返事（まず「お声がけいただきありがとうございます」と温かく感謝し、その場で動き出す姿勢を見せるのがポイントです。言い訳を挟まず確認に入ることで、イライラしていたお客さまも安心して待てます。）",
-        "ne": "\"Excuse me, I've been at pickup fifteen minutes for my panini.\" भन्दा फर्काउने जवाफ (कस्टमरले बोलाउँदा बहाना बनाउनुको साटो धन्यवाद दिएर तुरुन्तै किचनको अर्डर लिस्ट (ticket queue) हेरिहाल्नुस्। यति छिटो चासो देखायो भने काउन्टरको तनाव छिनभरमै मत्थर हुन्छ।)",
-        "zh": "当对方说“Excuse me, I've been at pickup fifteen minutes for my panini.”时的回应（顾客等急了来催单，别先解释“单子太多”，先谢对方及时提醒，同时立刻动手去查，吧台上的火气瞬间就能消一大半。）",
-        "ko": "\"Excuse me, I've been at pickup fifteen minutes for my panini.\"라고 말을 걸어왔을 때의 대답 (알려 줘서 고맙다고 먼저 받아 주고 곧장 움직여 주면, 오래 기다려 예민해진 손님도 금세 마음을 놓아요. 변명보다 행동이 먼저라는 신호를 주는 게 핵심이에요.)"
+        "ja": "「Excuse me, I've been at pickup fifteen minutes for my panini.」と言われたときの返事（「教えていただきありがとうございます＋今すぐ見ます」で空気が一気に和らぎます。）",
+        "ne": "\"Excuse me, I've been at pickup fifteen minutes for my panini.\" भन्दा फर्काउने जवाफ (धन्यवादसहित तुरुन्तै काम थाल्दा ग्राहकको रिस पाँच सेकेन्डमै शान्त हुन्छ।)",
+        "zh": "当对方说“Excuse me, I've been at pickup fifteen minutes for my panini.”时的回应（一句感谢加上立刻行动，五秒内就能抚平客人的焦躁。）",
+        "ko": "\"Excuse me, I've been at pickup fifteen minutes for my panini.\"라고 말을 걸어왔을 때의 대답 (고맙다는 말과 함께 바로 움직이면 손님의 초조함이 금세 누그러져요.)"
       },
       "meaning": {
-        "en": "Jumping right on a waiting customer's order",
-        "ja": "注文の順番を確認して、すぐお持ちしますね。",
-        "ne": "म किचनको अर्डर लिस्ट हेरेर हजुरको प्यानिनी ल्याइदिहाल्छु।",
-        "zh": "我这就去看看后厨的出餐单，帮您把餐拿过来。",
-        "ko": "대기 중인 주문서 확인하고 바로 챙겨 드릴게요."
+        "en": "Let me check the order screen and grab that for you.",
+        "ja": "注文画面を確認して、すぐお持ちしますね。",
+        "ne": "म अर्डर स्क्रिन हेरेर तुरुन्तै ल्याइदिन्छु है।",
+        "zh": "我看下点单屏幕，马上帮您拿过来。",
+        "ko": "주문 화면 확인해 보고 바로 가져다드릴게요."
       },
       "scene": "thank-you-cup",
       "seed": 97,
@@ -1324,30 +1324,30 @@
     },
     {
       "id": "l91-r-6",
-      "en": "All good - here it is! Thanks for bearing with us during the rush!",
-      "spokenText": "All good, here it is! Thanks for bearing with us during the rush!",
+      "en": "All good, here's your order! Thanks for bearing with us during the rush.",
+      "spokenText": "All good, here's your order! Thanks for bearing with us during the rush.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Gratitude in a Rush",
-        "ja": "混雑時の感謝",
-        "ne": "भीडभाडमा धन्यवाद",
-        "zh": "高峰期善用道谢",
-        "ko": "피크 타임 감사 응대"
+        "ja": "混雑時の感謝フレーズ",
+        "ne": "भीडमा न्यानो सेवा",
+        "zh": "高峰期温暖接待",
+        "ko": "러시 타임 감사 응대"
       },
       "contextCue": {
         "en": "When someone says \"Sorry if I sounded a bit impatient - it's just been a long day.\" (Zero awkwardness - accept their olive branch warmly and focus right back on helping.)",
-        "ja": "「Sorry if I sounded a bit impatient - it's just been a long day.」と言われたときの返事（\"You're totally fine\" / \"All good\" は、日本語の「とんでもないです、お気になさらず」に近い温かな返しです。気まずさを残さず相手の謝罪を受け止め、そのまま次の対応へ気持ちよく戻れます。）",
-        "ne": "\"Sorry if I sounded a bit impatient - it's just been a long day.\" भन्दा फर्काउने जवाफ (कस्टमरले आफैँ नरम भएर सरी भन्दा असजिलो माहोल नबनाई 'केही छैन' भनेर तुरुन्तै कुरा सल्ट्याउनुस्। अनि अघिको कुरा बिर्सेर फेरि सहयोगमै ध्यान फर्काउनुस्।)",
-        "zh": "当对方说“Sorry if I sounded a bit impatient - it's just been a long day.”时的回应（对方主动示好道歉时，不用尴尬，也不用多客套；用“You're totally fine”或“All good”爽快接住，意思是“真没事”，顺着就把重心拉回出餐和服务上。）",
-        "ko": "\"Sorry if I sounded a bit impatient - it's just been a long day.\"라고 말을 걸어왔을 때의 대답 (손님이 먼저 미안해할 때 머쓱하게 넘기지 말고 \"You're totally fine\" / \"All good\"처럼 가볍게 받아 주세요. 영어에서 이 표현들은 '전혀 신경 쓰지 마세요'라는 따뜻한 신호라, 어색함 없이 곧장 다음 응대로 넘어갈 수 있어요.)"
+        "ja": "「Sorry if I sounded a bit impatient - it's just been a long day.」と言われたときの返事（気まずさを残さず「全然大丈夫ですよ！」と受け止めると、一気にファンになってくれます。）",
+        "ne": "\"Sorry if I sounded a bit impatient - it's just been a long day.\" भन्दा फर्काउने जवाफ (कुनै असहजता नराखी \"केही छैन, म बुझ्छु\" भन्दा ग्राहक तुरुन्त खुसी हुन्छन्।)",
+        "zh": "当对方说“Sorry if I sounded a bit impatient - it's just been a long day.”时的回应（大方化解尴尬并立刻回到解决问题上，最能赢得客人的好感。）",
+        "ko": "\"Sorry if I sounded a bit impatient - it's just been a long day.\"라고 말을 걸어왔을 때의 대답 (민망해하지 않도록 환하게 받아주며 해결에 집중하면 고객의 마음이 활짝 열려요.)"
       },
       "meaning": {
-        "en": "Accepting a frustrated customer's apology warmly",
-        "ja": "お気になさらず！こちらお待たせしました。混み合っている中、お待ちいただきありがとうございます！",
-        "ne": "केही छैन, लिनुस् न हजुरको अर्डर! यस्तो भीडभाडमा पनि बुझेर कुरिदिनुभएकोमा धन्यवाद!",
-        "zh": "没事没事，您的餐好啦！高峰期人多，谢谢您耐心体谅！",
-        "ko": "정말 괜찮아요, 여기 나왔어요! 바쁜 시간대에 양해해 주셔서 감사해요!"
+        "en": "All good, here's your order! Thanks for bearing with us during the rush.",
+        "ja": "お待たせしました、こちらご注文のお品です！混み合っている中、お待ちいただきありがとうございます。",
+        "ne": "ल, यो हजुरको अर्डर! भीडभाडको बेला धैर्य गरिदिनुभएकोमा धन्यवाद।",
+        "zh": "好了，您的餐点齐了！高峰期久等了，谢谢您的理解。",
+        "ko": "나왔습니다, 주문하신 메뉴 여기 있어요! 바쁜 시간대에 기다려 주셔서 감사합니다."
       },
       "scene": "thank-you-cup",
       "seed": 100,
@@ -1483,8 +1483,8 @@
     },
     {
       "id": "l91-p-6",
-      "en": "Can't you just make an exception this once and refund or waive it?",
-      "spokenText": "Can't you just make an exception this once and refund or waive it?",
+      "en": "Can't you just make an exception this once?",
+      "spokenText": "Can't you just make an exception this once?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "I can't refund opened items, though I can rush a free replacement!",
@@ -1493,24 +1493,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Calm De-Escalation",
-        "ja": "不満を和らげる対応",
-        "ne": "शान्त भएर सम्हाल्ने",
-        "zh": "冷静化解不满",
-        "ko": "불만 진정과 대안"
+        "ja": "不満のクールダウン",
+        "ne": "आक्रोश शान्त पार्ने",
+        "zh": "平息客户不满",
+        "ko": "불만 고객 진정시키기"
       },
       "contextCue": {
         "en": "Pivoting from policy limits to what you can do right now - Never stop at \"Sorry, that's policy.\" Pivoting right to tangible value (a swap, credit, or rush replacement) moves upset callers toward a fix.",
-        "ja": "規定の壁から代替案へ切り替える（\"Sorry, that's policy.\" のように規定だけを盾に断ると、相手の不満はかえって強まります。すぐ交換やクレジット付与など具体的な代替案へ切り替えると、解決に向けて話を進めやすくなります。）",
-        "ne": "नियमको सीमाबाट अहिल्यै गर्न सकिने विकल्पतिर मोड्ने (\"Sorry, that's policy.\" मात्रै भनेर कुरा नटुङ्ग्याउनुस्, किनकि त्यति मात्रै सुन्दा कस्टमरलाई वास्ता नगरेजस्तो लाग्छ। बरु साटिदिने, अर्को अर्डरमा घट्ने अकाउन्ट क्रेडिट दिने वा छिटो नयाँ सामान पठाउनेजस्ता ठोस विकल्प तुरुन्तै अघि सार्नुस्।)",
-        "zh": "受规定限制时转向当下能办的事（千万别把话说死在“Sorry, that's policy.”这种官腔上。用“though”紧跟着抛出换货、抵扣金或加急补发这类实在补偿，才能把客户从对抗拉回解决问题。）",
-        "ko": "규정 한계에서 가능한 대안 제시하기 (\"Sorry, that's policy.\"처럼 규정만 내세우고 말을 끊으면 고객은 벽에 막힌 기분이 들어요. 안 되는 부분을 짧게 짚고 곧바로 교환이나 크레딧, 빠른 재배송 같은 실질적인 대안을 이어 주면 대화가 해결 쪽으로 굴러가요.)"
+        "ja": "規定上できないことから「交換・クレジット・無償対応」へ切り替える（「規定ですので」で止めず、交換・クレジットなど今すぐ出せるメリットを即提示すると納得感が高まります。）",
+        "ne": "नियमले नमिल्ने कुराबाट सट्टा सामान, क्रेडिट वा तत्काल समाधानतिर मोड्दा (\"नियम यस्तै छ\" भनेर रोकिनुको सट्टा सट्टा सामान वा क्रेडिटजस्तो ठोस उपाय दिँदा ग्राहक सन्तुष्ट हुन्छन्।)",
+        "zh": "从规定限制转向换货、账户抵扣等眼下能做的方案（千万别停在“规定如此”；紧接着拿出免费换货或抵扣金等实打实的补救，就能把对话推向解决。）",
+        "ko": "규정상 불가한 부분에서 교환·크레딧 등 가능한 대안으로 전환하기 ('규정이라 안 됩니다'에서 멈추지 말고 무료 교환이나 크레딧처럼 당장 드릴 수 있는 혜택을 바로 제시하세요.)"
       },
       "meaning": {
-        "en": "Pivoting from policy limits to what you can do right now",
-        "ja": "今回だけ例外として、返金か手数料の免除をしてもらえませんか？",
-        "ne": "यो एकचोटिलाई मात्रै भए पनि रिफन्ड गरिदिन वा त्यो शुल्क हटाइदिन मिल्दैन र?",
-        "zh": "你就不能通融这一次，直接给我退款或者把这笔费用免了吗？",
-        "ko": "이번 한 번만 예외로 환불하거나 수수료를 면제해 주시면 안 될까요?"
+        "en": "Can't you just make an exception this once?",
+        "ja": "今回だけなんとか特別にお願いできませんか？",
+        "ne": "यो एकचोटिको लागि मात्र अपवाद बनाइदिन मिल्दैन र?",
+        "zh": "就这一次，不能通融一下吗？",
+        "ko": "이번 한 번만 예외로 해주시면 안 될까요?"
       },
       "scene": "thank-you-cup",
       "seed": 105,
@@ -1580,30 +1580,30 @@
     },
     {
       "id": "l91-r-12",
-      "en": "No worries if you lost the receipt - I can do a free exchange today.",
-      "spokenText": "No worries if you lost the receipt, I can do a free exchange today.",
+      "en": "I can't refund it without a receipt, but I can do a free exchange today.",
+      "spokenText": "I can't refund it without a receipt, but I can do a free exchange today.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Calm De-Escalation",
-        "ja": "不満を和らげる対応",
-        "ne": "शान्त भएर सम्हाल्ने",
-        "zh": "冷静化解不满",
-        "ko": "불만 진정과 대안"
+        "ja": "不満のクールダウン",
+        "ne": "आक्रोश शान्त पार्ने",
+        "zh": "平息客户不满",
+        "ko": "불만 고객 진정시키기"
       },
       "contextCue": {
         "en": "When someone says \"Can't you just make an exception this once and refund or waive it?\" (Never stop at \"Sorry, that's policy.\" Pivoting right to tangible value (a swap, credit, or rush replacement) moves upset callers toward a fix.)",
-        "ja": "「Can't you just make an exception this once and refund or waive it?」と言われたときの返事（\"Sorry, that's policy.\" のように規定だけを盾に断ると、相手の不満はかえって強まります。すぐ交換やクレジット付与など具体的な代替案へ切り替えると、解決に向けて話を進めやすくなります。）",
-        "ne": "\"Can't you just make an exception this once and refund or waive it?\" भन्दा फर्काउने जवाफ (\"Sorry, that's policy.\" मात्रै भनेर कुरा नटुङ्ग्याउनुस्, किनकि त्यति मात्रै सुन्दा कस्टमरलाई वास्ता नगरेजस्तो लाग्छ। बरु साटिदिने, अर्को अर्डरमा घट्ने अकाउन्ट क्रेडिट दिने वा छिटो नयाँ सामान पठाउनेजस्ता ठोस विकल्प तुरुन्तै अघि सार्नुस्।)",
-        "zh": "当对方说“Can't you just make an exception this once and refund or waive it?”时的回应（千万别把话说死在“Sorry, that's policy.”这种官腔上。用“though”紧跟着抛出换货、抵扣金或加急补发这类实在补偿，才能把客户从对抗拉回解决问题。）",
-        "ko": "\"Can't you just make an exception this once and refund or waive it?\"라고 말을 걸어왔을 때의 대답 (\"Sorry, that's policy.\"처럼 규정만 내세우고 말을 끊으면 고객은 벽에 막힌 기분이 들어요. 안 되는 부분을 짧게 짚고 곧바로 교환이나 크레딧, 빠른 재배송 같은 실질적인 대안을 이어 주면 대화가 해결 쪽으로 굴러가요.)"
+        "ja": "「Can't you just make an exception this once and refund or waive it?」と言われたときの返事（「規定ですので」で止めず、交換・クレジットなど今すぐ出せるメリットを即提示すると納得感が高まります。）",
+        "ne": "\"Can't you just make an exception this once and refund or waive it?\" भन्दा फर्काउने जवाफ (\"नियम यस्तै छ\" भनेर रोकिनुको सट्टा सट्टा सामान वा क्रेडिटजस्तो ठोस उपाय दिँदा ग्राहक सन्तुष्ट हुन्छन्।)",
+        "zh": "当对方说“Can't you just make an exception this once and refund or waive it?”时的回应（千万别停在“规定如此”；紧接着拿出免费换货或抵扣金等实打实的补救，就能把对话推向解决。）",
+        "ko": "\"Can't you just make an exception this once and refund or waive it?\"라고 말을 걸어왔을 때의 대답 ('규정이라 안 됩니다'에서 멈추지 말고 무료 교환이나 크레딧처럼 당장 드릴 수 있는 혜택을 바로 제시하세요.)"
       },
       "meaning": {
-        "en": "Pivoting from policy limits to what you can do right now",
-        "ja": "レシートをなくされていても大丈夫ですよ。本日、無料で交換できます。",
-        "ne": "रिसिट हराएको भए पनि चिन्ता नलिनुस्, म आजै फ्रीमा साटिदिन सक्छु।",
-        "zh": "小票丢了也没关系，我今天就能直接帮您免费换货。",
-        "ko": "영수증을 잃어버리셨어도 걱정 마세요, 오늘 바로 무료로 교환해 드릴 수 있어요."
+        "en": "I can't refund it without a receipt, but I can do a free exchange today.",
+        "ja": "レシートがないと返金はできないんですが、本日中の無料交換なら対応できますよ。",
+        "ne": "रसिदबिना पैसा फिर्ता गर्न त मिल्दैन, तर आजको आजै नि:शुल्क साटिदिन चाहिँ सक्छु।",
+        "zh": "没有小票没法退款，不过今天可以给您免费换一份。",
+        "ko": "영수증 없이는 환불이 어려운데, 오늘 무료 교환은 해드릴 수 있어요."
       },
       "scene": "thank-you-cup",
       "seed": 108,
@@ -1677,34 +1677,34 @@
     },
     {
       "id": "l91-p-9",
-      "en": "I can send a free exchange to arrive first thing tomorrow morning.",
-      "spokenText": "I can send a free exchange to arrive first thing tomorrow morning.",
+      "en": "I can send a free replacement to arrive first thing tomorrow morning.",
+      "spokenText": "I can send a free replacement to arrive first thing tomorrow morning.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "A free exchange by morning would save our event - thank you!",
-        "spokenText": "A free exchange by morning would save our event, thank you!"
+        "en": "A free replacement by morning would save our event, thank you!",
+        "spokenText": "A free replacement by morning would save our event, thank you!"
       },
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Calm De-Escalation",
-        "ja": "不満を和らげる対応",
-        "ne": "शान्त भएर सम्हाल्ने",
-        "zh": "冷静化解不满",
-        "ko": "불만 진정과 대안"
+        "ja": "不満のクールダウン",
+        "ne": "आक्रोश शान्त पार्ने",
+        "zh": "平息客户不满",
+        "ko": "불만 고객 진정시키기"
       },
       "contextCue": {
         "en": "Confirming morning delivery on a free exchange - Giving a concrete morning arrival window relieves a client's event anxiety right away.",
-        "ja": "翌朝到着の無料交換を約束する（「なるべく早く」と曖昧に答えるのではなく、\"first thing tomorrow morning\" のように具体的な到着目安を示すと、イベントを控えた相手の不安がすぐ和らぎます。）",
-        "ne": "फ्री एक्सचेन्ज भोलि बिहानै पुग्ने पक्का गर्ने ('छिट्टै पठाइदिन्छु' भनेर गोलमटोल भन्नुभन्दा 'भोलि बिहानै पुग्छ' भनेर ठ्याक्कै समय तोकिदिनुस्। स्पष्ट समय पाएपछि इभेन्ट बिग्रिने हो कि भन्ने क्लाइन्टको चिन्ता तुरुन्तै हट्छ।)",
-        "zh": "敲定次日一早免费换货（不要只笼统说“尽快补发”，给出“明天一早送到”这样明确的时间点，急着办活动的客户心里马上就能踏实下来。）",
-        "ko": "다음 날 아침 교환 배송 확답하기 ('최대한 빨리 보내 드릴게요'처럼 막연한 말보다 \"first thing tomorrow morning\"처럼 구체적인 도착 시점을 못 박아 주면, 행사를 앞둔 고객의 불안이 단번에 가라앉아요.)"
+        "ja": "翌朝着の無償交換便を提案して安心させる（「明日の朝イチに届く」と具体的な時間帯を示すと、クライアントの不安が一気に晴れます。）",
+        "ne": "भोलि बिहानै निःशुल्क सट्टा सामान पठाउने पक्का गर्दा (भोलि बिहानै आइपुग्छ भनी ठोस समय दिँदा क्लाइन्टको चिन्ता तुरुन्तै कम हुन्छ।)",
+        "zh": "确认明早加急免费换货送达（给出明确的“明早一早送到”时间段，能瞬间打消客户的活动燃眉之急。）",
+        "ko": "다음 날 오전 무료 교환 배송 안내하기 ('내일 아침 일찍 도착한다'처럼 구체적인 시점을 알려주면 고객의 불안이 금세 가라앉아요.)"
       },
       "meaning": {
-        "en": "Confirming morning delivery on a free exchange",
-        "ja": "明日の朝一番に届くよう、無料で交換品をお送りできます。",
-        "ne": "म भोलि बिहान सबेरै पुग्ने गरी फ्रीमा अर्को सामान पठाइदिन सक्छु।",
-        "zh": "我可以安排免费换货，明天一早就给您送到。",
-        "ko": "내일 아침 제일 먼저 받아 보실 수 있게 무료 교환품을 보내 드릴 수 있어요."
+        "en": "I can send a free replacement to arrive first thing tomorrow morning.",
+        "ja": "明日の朝イチで届くように、無料で代わりの品をお送りできますよ。",
+        "ne": "भोलि बिहानै सबभन्दा पहिले आइपुग्ने गरी म नि:शुल्क अर्को पठाइदिन सक्छु।",
+        "zh": "我可以给您免费补发一份，明天一早就送到。",
+        "ko": "내일 아침 일찍 도착하도록 무료로 새 제품을 보내드릴 수 있어요."
       },
       "scene": "thank-you-cup",
       "seed": 111,
@@ -1712,30 +1712,30 @@
     },
     {
       "id": "l91-r-13",
-      "en": "A free exchange by morning would save our event - thank you!",
-      "spokenText": "A free exchange by morning would save our event, thank you!",
+      "en": "A free replacement by morning would save our event, thank you!",
+      "spokenText": "A free replacement by morning would save our event, thank you!",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Calm De-Escalation",
-        "ja": "不満を和らげる対応",
-        "ne": "शान्त भएर सम्हाल्ने",
-        "zh": "冷静化解不满",
-        "ko": "불만 진정과 대안"
+        "ja": "不満のクールダウン",
+        "ne": "आक्रोश शान्त पार्ने",
+        "zh": "平息客户不满",
+        "ko": "불만 고객 진정시키기"
       },
       "contextCue": {
         "en": "When someone says \"I can send a free exchange to arrive first thing tomorrow morning.\" (Giving a concrete morning arrival window relieves a client's event anxiety right away.)",
-        "ja": "「I can send a free exchange to arrive first thing tomorrow morning.」と言われたときの返事（「なるべく早く」と曖昧に答えるのではなく、\"first thing tomorrow morning\" のように具体的な到着目安を示すと、イベントを控えた相手の不安がすぐ和らぎます。）",
-        "ne": "\"I can send a free exchange to arrive first thing tomorrow morning.\" भन्दा फर्काउने जवाफ ('छिट्टै पठाइदिन्छु' भनेर गोलमटोल भन्नुभन्दा 'भोलि बिहानै पुग्छ' भनेर ठ्याक्कै समय तोकिदिनुस्। स्पष्ट समय पाएपछि इभेन्ट बिग्रिने हो कि भन्ने क्लाइन्टको चिन्ता तुरुन्तै हट्छ।)",
-        "zh": "当对方说“I can send a free exchange to arrive first thing tomorrow morning.”时的回应（不要只笼统说“尽快补发”，给出“明天一早送到”这样明确的时间点，急着办活动的客户心里马上就能踏实下来。）",
-        "ko": "\"I can send a free exchange to arrive first thing tomorrow morning.\"라고 말을 걸어왔을 때의 대답 ('최대한 빨리 보내 드릴게요'처럼 막연한 말보다 \"first thing tomorrow morning\"처럼 구체적인 도착 시점을 못 박아 주면, 행사를 앞둔 고객의 불안이 단번에 가라앉아요.)"
+        "ja": "「I can send a free exchange to arrive first thing tomorrow morning.」と言われたときの返事（「明日の朝イチに届く」と具体的な時間帯を示すと、クライアントの不安が一気に晴れます。）",
+        "ne": "\"I can send a free exchange to arrive first thing tomorrow morning.\" भन्दा फर्काउने जवाफ (भोलि बिहानै आइपुग्छ भनी ठोस समय दिँदा क्लाइन्टको चिन्ता तुरुन्तै कम हुन्छ।)",
+        "zh": "当对方说“I can send a free exchange to arrive first thing tomorrow morning.”时的回应（给出明确的“明早一早送到”时间段，能瞬间打消客户的活动燃眉之急。）",
+        "ko": "\"I can send a free exchange to arrive first thing tomorrow morning.\"라고 말을 걸어왔을 때의 대답 ('내일 아침 일찍 도착한다'처럼 구체적인 시점을 알려주면 고객의 불안이 금세 가라앉아요.)"
       },
       "meaning": {
-        "en": "Confirming morning delivery on a free exchange",
-        "ja": "朝までに無料で交換していただければ、イベントに間に合って本当に助かります。ありがとうございます！",
-        "ne": "बिहानसम्ममा फ्रीमा अर्को बक्स आइपुग्यो भने त हाम्रो इभेन्ट जोगिन्छ, धेरै धन्यवाद!",
-        "zh": "明早能免费换新送到，那真是救了我们这场活动，太感谢你了！",
-        "ko": "내일 아침까지 무료로 교환해 주시면 행사는 살릴 수 있어요, 정말 감사해요!"
+        "en": "A free replacement by morning would save our event, thank you!",
+        "ja": "朝までに無料で代わりのものを届けてもらえたら、イベントが本当に助かります、ありがとうございます！",
+        "ne": "बिहानसम्म नि:शुल्क अर्को पठाइदिनुभयो भने त हाम्रो कार्यक्रम नै जोगिन्छ, धन्यवाद!",
+        "zh": "明天早上前能免费补发过来真是救了我们活动的急，太谢谢了！",
+        "ko": "아침까지 무료로 다시 보내주시면 저희 행사 진짜 살리는 거예요, 감사합니다!"
       },
       "scene": "thank-you-cup",
       "seed": 112,

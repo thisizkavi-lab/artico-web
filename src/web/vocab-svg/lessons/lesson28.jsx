@@ -1,4 +1,5 @@
 import React from 'react'
+import Food28Context, {food28IllustratedTerms} from './Food28Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -2275,6 +2276,7 @@ export const LESSON_VECTORS = {
       <line x1="186" y1="64" x2="268" y2="46" stroke="#b45309" strokeWidth="3.5" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(food28IllustratedTerms.map(kind => [kind, () => <Food28Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

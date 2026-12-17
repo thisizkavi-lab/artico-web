@@ -1,0 +1,80 @@
+.aw-app.is-english-pilot .vl-detail-page .vsc-study {margin-top:16px;}
+.vsc-study:lang(zh),.vl-detail-page .vlt-lesson [lang="zh"] {
+  font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
+}
+.aw-app.is-english-pilot .vl-detail-page .vsc-group {
+  padding:19px 0 23px;border-color:var(--vocab-card-rule)
+}
+.aw-app.is-english-pilot .vl-detail-page .vsc-group:nth-child(1) {padding-top:4px;}
+.vsc-group>h2 {
+  margin:0 0 11px;color:var(--vocab-card-ink);font-size:clamp(16px,1.9vw,20px);
+  font-weight:760;line-height:1.35;overflow-wrap:anywhere;
+}
+.vsc-group>[data-study-object]+.vsc-grid {margin-top:11px;}
+.aw-app.is-english-pilot .vl-detail-page .vsc-grid .vlt-card {position:relative;}
+.aw-app.is-english-pilot .vl-detail-page .vsc-grid .vlt-card-copy {
+  flex:1;padding:3px 3px 37px;min-height:44px;
+}
+.aw-app.is-english-pilot .vl-detail-page .vsc-grid .vlt-meaning {font-size:13px;}
+.aw-app.is-english-pilot .vl-detail-page .vsc-grid .vlt-source-note {font-size:12px;}
+.aw-app.is-english-pilot .vl-detail-page .vsc-grid .vlt-card .artico-speak {
+  position:absolute;inset:auto 1px 1px auto;width:44px;height:44px;
+}
+.vsc-grid [role="status"] {overflow-wrap:anywhere;}
+.vsc-grid .vlt-action-visual>svg {width:100%;height:100%;display:block}
+/* Keep replay and pronunciation together below the art. At 320px an
+   overlaid control used to cover a third of the drawing. */
+.aw-app.is-english-pilot .vl-detail-page .vsc-card .vlt-action-button {
+  position:absolute;z-index:1;inset:auto 46px 1px auto;
+  display:grid;place-items:center;width:44px;height:44px;padding:0;
+  border:0;border-radius:50%;background:transparent;color:var(--vocab-card-link);
+  cursor:pointer;
+}
+.aw-app.is-english-pilot .vl-detail-page .vsc-card .vlt-action-button:is(:hover,:focus-visible) {
+  background:var(--vocab-card-active);
+}
+.aw-app.is-english-pilot .vl-detail-page .vsc-card .vlt-action-button:focus-visible {
+  outline:2px solid var(--vocab-card-link);outline-offset:-3px;
+}
+.vsc-card .vlt-action-button:disabled {opacity:.6;cursor:default}
+.vsc-card .vlt-action-button svg {width:20px;height:20px;}
+@media(max-width:620px) {
+  .aw-app.is-english-pilot .vl-detail-page .vsc-grid .vlt-meaning,
+  .aw-app.is-english-pilot .vl-detail-page .vsc-grid .vlt-source-note {font-size:12px;}
+  .aw-app.is-english-pilot .vl-detail-page .vsc-group {padding-block:15px 17px;}
+}
+/* Actual tables remain tables. Clear, theme-appropriate text rather than
+   labels sitting on a fixed white worksheet in Ink. */
+.aw-app.is-english-pilot .vl-detail-page .vsc-study :is(.vlt-month-table,.vlt-span-table) {
+  border-collapse:collapse;border-spacing:0;background:var(--vocab-card-surface);
+}
+.aw-app.is-english-pilot .vl-detail-page .vsc-study :is(.vlt-month-table,.vlt-span-table) thead th,
+.aw-app.is-english-pilot .vl-detail-page .vsc-study .vlt-week-section .vlt-week-section-label {
+  background:var(--vocab-card-frame);color:var(--vocab-card-ink);
+}
+.aw-app.is-english-pilot .vl-detail-page .vsc-study :is(.vlt-month-table,.vlt-span-table) tbody tr>*,
+.aw-app.is-english-pilot .vl-detail-page .vsc-study .vlt-week-section .vlt-week-days li {
+  border-bottom:1px solid var(--vocab-card-rule);background:var(--vocab-card-surface);
+}
+.aw-app.is-english-pilot .vl-detail-page .vsc-study .vlt-week-section+.vlt-week-section {
+  border-top:1px solid var(--vocab-card-rule);
+}
+.aw-app.is-english-pilot .vl-detail-page .vsc-study :is(.vlt-week-chart,.vlt-month-chart,.vlt-span-chart)
+  :is(.vlt-week-day-short,.vlt-month-number,.vlt-month-abbreviation abbr,.vlt-span-equivalent,strong) {
+  color:var(--vocab-card-ink);
+}
+.aw-app.is-english-pilot .vl-detail-page .vsc-study .vlt-week-section .vlt-week-day-short {
+  border-color:var(--vocab-card-rule);background:var(--vocab-card-frame);
+}
+.aw-app.is-english-pilot .vl-detail-page .vsc-study :is(.vlt-week-chart-footnote,.vlt-month-chart-footnote,.vlt-span-footnote),
+.aw-app.is-english-pilot .vl-detail-page .vsc-study :is(.vlt-week-chart,.vlt-month-chart,.vlt-span-chart) .vlt-meaning {
+  color:var(--vocab-card-muted);border-color:var(--vocab-card-rule);font-size:12px;
+}
+
+/* Preserve the existing Time Study's original-clip touch targets. */
+.aw-app.is-english-pilot .vl-detail-page .vsc-study .vlt-week-section-label {
+  flex-direction:row;align-items:center;justify-content:space-between;gap:5px;
+}
+.aw-app.is-english-pilot .vl-detail-page .vsc-study .vlt-week-section-label .artico-speak {
+  width:44px;height:44px;flex:0 0 44px;
+}

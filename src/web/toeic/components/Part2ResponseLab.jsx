@@ -1,6 +1,19 @@
-import { useState } from 'react'
-import ToeicAudioConsole from './ToeicAudioConsole'
+import { useMemo, useRef, useState } from 'react'
+import ToeicWaveformPlayer from './ToeicWaveformPlayer'
+import audioTimings from '../audioTimings.generated.json'
 import { localizeToeicTag } from '../tagLabels'
+
+function findSegments(src, overrideTimings) {
+  if (Array.isArray(overrideTimings) && overrideTimings.length) return overrideTimings
+  if (!src) return []
+  const normalized = String(src).replace(/^\/+/, '')
+  for (const record of Object.values(audioTimings)) {
+    if (record && record.out === normalized && Array.isArray(record.timings)) {
+      return record.timings
+    }
+  }
+  return []
+}
 
 export default function Part2ResponseLab({
   questionNumber,
@@ -13,11 +26,14 @@ export default function Part2ResponseLab({
   jaIndirectPattern,
   options = [],
   correctKey,
+  segmentTimings = null,
   mode = 'study',
   selectedKey = null,
   onSelect,
   showFeedback = false,
+  instantStudyReveal = false,
   singlePlay = false,
+  autoPlay = false,
   isFocused = false,
   onFocusItem,
   language = 'en',
@@ -25,26 +41,95 @@ export default function Part2ResponseLab({
   onAudioEnded,
 }) {
   const ja = language === 'ja'
+  const playerRef = useRef(null)
   const [peekText, setPeekText] = useState(false)
-  const reveal = showFeedback || (mode === 'study' && peekText)
+  const [activeSeg, setActiveSeg] = useState(null)
+
+  const segments = useMemo(() => findSegments(audioSrc, segmentTimings), [audioSrc, segmentTimings])
+  const segBySpeaker = useMemo(() => {
+    const map = {}
+    for (const seg of segments) {
+      if (seg.speaker) map[seg.speaker] = seg
+    }
+    return map
+  }, [segments])
+
+  const hasAnswered = Boolean(selectedKey)
+  const feedbackLive = showFeedback || (instantStudyReveal && hasAnswered)
+  const reveal = feedbackLive || (mode === 'study' && peekText)
+  const isCorrectPick = hasAnswered && selectedKey === correctKey
+  const chosenOpt = options.find((o) => o.key === selectedKey)
+  const correctOpt = options.find((o) => o.key === correctKey)
+
+  const replaySpeaker = (speakerKey) => {
+    const seg = segBySpeaker[speakerKey]
+    if (!seg || singlePlay) return
+    setActiveSeg(speakerKey)
+    playerRef.current?.playSegment(seg.start, seg.end)
+  }
+
+  const handleTimeUpdate = (sec) => {
+    const found = segments.find((s) => sec >= s.start && sec <= s.end)
+    setActiveSeg(found ? found.speaker : null)
+  }
+
+  // Authentic paper-booklet rendering for active Practice / Mock exam
+  if (mode === 'exam') {
+    return (
+      <div className="tc-booklet-q" onClick={() => onFocusItem?.()}>
+        <ToeicWaveformPlayer
+          ref={playerRef}
+          key={`${audioSrc}-${singlePlay}`}
+          src={audioSrc}
+          title={questionNumber ? `Question ${questionNumber}` : 'Part 2'}
+          accents={accents}
+          singlePlay={singlePlay}
+          autoPlay={autoPlay}
+          language={language}
+          onPlayStart={onPlayStart}
+          onEnded={onAudioEnded}
+        />
+        <p className="tc-q-stem" lang="en">
+          {questionNumber ? `${questionNumber}. ` : ''}Mark your answer on your answer sheet.
+        </p>
+        <div className="tc-pill-row" role="radiogroup" aria-label={`Question ${questionNumber || ''} choices A-C`}>
+          {['A', 'B', 'C'].map((letter) => (
+            <button
+              key={letter}
+              type="button"
+              role="radio"
+              aria-checked={selectedKey === letter}
+              className={`tc-btn tc-btn-sm${selectedKey === letter ? ' tc-btn-primary' : ''}`}
+              onClick={() => onSelect?.(letter)}
+            >
+              ({letter})
+            </button>
+          ))}
+        </div>
+      </div>
+    )
+  }
 
   return (
     <div
-      className={`tc-item-panel${isFocused ? ' is-focused' : ''}`}
+      className={`tc-surface${isFocused ? ' is-focused' : ''}`}
+      style={isFocused ? { borderColor: 'var(--tc-blue)' } : undefined}
       onClick={() => onFocusItem?.()}
     >
-      <div className="tc-item-head">
-        <div className="tc-item-meta">
-          <strong>{questionNumber ? `Q${questionNumber}` : 'Part 2'}</strong>
-          <span>· {ja ? '応答問題 (3択 A-C)' : 'Question-Response (A-C)'}</span>
+      <div className="tc-action-spread" style={{ marginBottom: 12 }}>
+        <div className="tc-pill-row">
+          <strong style={{ fontSize: '0.94rem', color: 'var(--tc-heading)' }}>
+            {questionNumber ? `Q${questionNumber}` : 'Part 2'}
+          </strong>
+          <span className="tc-tag">{ja ? '応答問題 (A-C)' : 'Question-Response (A-C)'}</span>
           {reveal && promptCategory && (
-            <span>· {ja ? jaPromptCategory || promptCategory : promptCategory}</span>
+            <span className="tc-tag is-blue">{ja ? jaPromptCategory || promptCategory : promptCategory}</span>
           )}
           {reveal && indirectPattern && (
-            <span>· {ja ? jaIndirectPattern || indirectPattern : indirectPattern}</span>
+            <span className="tc-tag">{ja ? jaIndirectPattern || indirectPattern : indirectPattern}</span>
           )}
         </div>
-        {mode === 'study' && !showFeedback && (
+        {mode === 'study' && !feedbackLive && (
           <button
             type="button"
             className="tc-btn tc-btn-sm"
@@ -53,83 +138,178 @@ export default function Part2ResponseLab({
               setPeekText((prev) => !prev)
             }}
           >
-            {peekText
-              ? (ja ? 'スクリプトを隠す' : 'Hide script')
-              : (ja ? 'スクリプトを見る' : 'Show script')}
+            {peekText ? (ja ? 'スクリプトを隠す' : 'Hide script') : (ja ? 'スクリプトを見る' : 'Show script')}
           </button>
         )}
       </div>
 
-      <ToeicAudioConsole
+      <ToeicWaveformPlayer
+        ref={playerRef}
         key={`${audioSrc}-${singlePlay}`}
         src={audioSrc}
-        title={ja ? '質問・発言 + 3つの応答 (A, B, C)' : 'Spoken prompt + 3 responses (A, B, C)'}
+        title={ja ? '質問・発言 + 3つの応答 (A, B, C)' : 'Spoken question + 3 replies (A, B, C)'}
         accents={accents}
         singlePlay={singlePlay}
-        allowTranscript={false}
+        autoPlay={autoPlay}
         language={language}
         onPlayStart={onPlayStart}
         onEnded={onAudioEnded}
+        onTimeUpdate={handleTimeUpdate}
       />
 
-      {reveal ? (
-        <p className="tc-q-prompt" lang="en">
-          {promptText}
-        </p>
-      ) : (
-        <p className="tc-helper-text">
-          {ja
-            ? '質問文も選択肢(A-C)も音声のみです。文頭の疑問詞・主語と自然な返答に集中して選んでください。'
-            : 'Neither the question nor the three replies (A-C) are printed. Focus on the opening words and pick the most natural reply.'}
-        </p>
-      )}
+      {/* Audio-only talkmark before reveal, clickable speech bubble after reveal */}
+      <div className="tc-exchange">
+        {reveal ? (
+          <button
+            type="button"
+            className={`tc-bubble-btn${activeSeg === 'Prompt' ? ' is-playing' : ''}`}
+            onClick={() => replaySpeaker('Prompt')}
+            title={ja ? 'クリックして質問音声を再生' : 'Click to replay prompt line'}
+          >
+            <span className="tc-bubble-key">Q</span>
+            <div>
+              <div style={{ fontSize: '0.76rem', fontWeight: 700, color: 'var(--tc-dim)', marginBottom: 2 }}>
+                {ja ? '質問・発言（クリックで再生）' : 'Spoken prompt (click to replay)'}
+              </div>
+              <div lang="en" style={{ fontWeight: 620, fontSize: '0.97rem' }}>{promptText}</div>
+            </div>
+          </button>
+        ) : (
+          <div className="tc-surface-paper" style={{ padding: '11px 14px', borderRadius: 10, border: '1px solid var(--tc-hairline)' }}>
+            <div className="tc-talk-bar" aria-hidden="true">
+              <span className="tc-bubble-key">Q</span>
+              <span className="tc-talk-stripe" style={{ width: '58%' }} />
+              <span className="tc-talk-stripe" style={{ width: '18%' }} />
+            </div>
+            <p style={{ margin: '6px 0 0', fontSize: '0.83rem', color: 'var(--tc-dim)' }}>
+              {ja
+                ? '本番と同じく英文は隠れています。音声を聞いて最も自然な応答 (A-C) を選んでください。'
+                : 'Audio only, just like test day. Listen once and pick the most natural reply (A-C).'}
+            </p>
+          </div>
+        )}
 
-      <div className="tc-options" role="radiogroup" aria-label="Part 2 response options">
-        {options.slice(0, 3).map((opt) => {
-          const isSelected = selectedKey === opt.key
-          const isCorrect = showFeedback && opt.key === correctKey
-          const isWrong = showFeedback && isSelected && opt.key !== correctKey
-          const cls = `tc-option${isSelected && !showFeedback ? ' is-selected' : ''}${isCorrect ? ' is-correct' : ''}${isWrong ? ' is-wrong' : ''}`
-          return (
-            <button
-              key={opt.key}
-              type="button"
-              role="radio"
-              aria-checked={isSelected}
-              className={cls}
-              onClick={() => onSelect?.(opt.key)}
-            >
-              <span className="tc-option-key">{opt.key}</span>
-              <span className="tc-option-body">
-                {reveal ? (
-                  <>
-                    <span
-                      lang="en"
-                      className={opt.key === correctKey && showFeedback ? 'tc-option-text-strong' : undefined}
-                    >
-                      {opt.text}
-                    </span>
-                    {opt.trapTag && showFeedback && (
-                      <span className="tc-option-meta">
-                        {ja ? opt.jaTrapTag || localizeToeicTag(opt.trapTag, true) : opt.trapTag}
+        <div className="tc-stack" style={{ gap: 8 }} role="radiogroup" aria-label="Part 2 choices A-C">
+          {options.slice(0, 3).map((opt) => {
+            const isSelected = selectedKey === opt.key
+            const isCorrect = feedbackLive && opt.key === correctKey
+            const isWrong = feedbackLive && isSelected && opt.key !== correctKey
+            const isPlayingLine = activeSeg === opt.key
+            const cls = [
+              'tc-bubble-btn',
+              isPlayingLine ? 'is-playing' : '',
+              isCorrect ? 'is-correct' : '',
+              isWrong ? 'is-wrong' : '',
+            ].filter(Boolean).join(' ')
+
+            return (
+              <button
+                key={opt.key}
+                type="button"
+                role="radio"
+                aria-checked={isSelected}
+                className={cls}
+                style={!feedbackLive && isSelected ? { borderColor: 'var(--tc-blue)', background: 'var(--tc-ice)' } : undefined}
+                onClick={() => {
+                  if (feedbackLive && !singlePlay && segBySpeaker[opt.key]) {
+                    replaySpeaker(opt.key)
+                  } else if (!feedbackLive) {
+                    onSelect?.(opt.key)
+                  }
+                }}
+              >
+                <span className="tc-bubble-key">{opt.key}</span>
+                <div style={{ flex: 1 }}>
+                  {reveal ? (
+                    <>
+                      <div lang="en" style={{ fontWeight: isCorrect ? 700 : 540, fontSize: '0.95rem' }}>
+                        {opt.text}
+                      </div>
+                      {feedbackLive && opt.trapTag && (
+                        <div style={{ marginTop: 4 }}>
+                          <span className={`tc-tag${isCorrect ? ' is-green' : ' is-amber'}`}>
+                            {ja ? opt.jaTrapTag || localizeToeicTag(opt.trapTag, true) : opt.trapTag}
+                          </span>
+                        </div>
+                      )}
+                    </>
+                  ) : (
+                    <div className="tc-talk-bar">
+                      <span style={{ fontSize: '0.88rem', fontWeight: 620, color: 'var(--tc-ink)' }}>
+                        {ja ? `応答 (${opt.key})` : `Reply (${opt.key})`}
                       </span>
-                    )}
-                    {showFeedback && (opt.explain || opt.jaExplain) && (
-                      <span className="tc-option-explain">
-                        {ja ? opt.jaExplain || opt.explain : opt.explain}
-                      </span>
-                    )}
-                  </>
-                ) : (
-                  <span className="tc-option-placeholder">
-                    {ja ? `応答 (${opt.key})` : `Response (${opt.key})`}
+                      <span className="tc-talk-stripe" style={{ width: opt.key === 'B' ? '44%' : opt.key === 'C' ? '34%' : '50%' }} />
+                    </div>
+                  )}
+                </div>
+                {feedbackLive && !singlePlay && segBySpeaker[opt.key] && (
+                  <span style={{ fontSize: '0.78rem', color: 'var(--tc-blue)', fontWeight: 680 }}>
+                    {ja ? '再生' : 'Play'}
                   </span>
                 )}
-              </span>
-            </button>
-          )
-        })}
+              </button>
+            )
+          })}
+        </div>
       </div>
+
+      {/* Prototype-faithful coach verdict banner + auto-expanded comparison on miss */}
+      {feedbackLive && correctOpt && (
+        <>
+          <div className={`tc-coach${isCorrectPick ? ' is-ok' : ''}`}>
+            <div className="tc-coach-head">
+              <span className="tc-coach-title">
+                {isCorrectPick
+                  ? (ja ? `正解 (${correctKey}) · なぜこれが自然か` : `Correct (${correctKey}) · Why this works`)
+                  : hasAnswered
+                    ? (ja ? `選択 ${selectedKey} / 正解 ${correctKey}` : `You chose ${selectedKey} · Correct answer ${correctKey}`)
+                    : (ja ? `正解 (${correctKey})` : `Correct answer (${correctKey})`)}
+              </span>
+            </div>
+            <p>
+              {ja ? correctOpt.jaExplain || correctOpt.explain : correctOpt.explain}
+            </p>
+            {!isCorrectPick && chosenOpt && (chosenOpt.explain || chosenOpt.jaExplain) && (
+              <p style={{ marginTop: 8, paddingTop: 8, borderTop: '1px solid rgba(147, 81, 34, 0.2)' }}>
+                <strong>{ja ? `${selectedKey} が誤りの理由:` : `Why ${selectedKey} fails:`}</strong>{' '}
+                {ja ? chosenOpt.jaExplain || chosenOpt.explain : chosenOpt.explain}
+              </p>
+            )}
+          </div>
+
+          <details className="tc-fold" open={!isCorrectPick}>
+            <summary>
+              {ja ? '3つの応答をすべて比較する' : 'Compare all three replies'}
+            </summary>
+            <div className="tc-fold-body">
+              <div className="tc-stack" style={{ gap: 10 }}>
+                {options.slice(0, 3).map((opt) => (
+                  <div key={opt.key} style={{ paddingBottom: 8, borderBottom: '1px solid var(--tc-hairline)' }}>
+                    <div className="tc-action-spread">
+                      <strong lang="en" style={{ fontSize: '0.92rem' }}>
+                        ({opt.key}) {opt.text}
+                      </strong>
+                      {!singlePlay && segBySpeaker[opt.key] && (
+                        <button
+                          type="button"
+                          className="tc-text-link"
+                          style={{ fontSize: '0.8rem' }}
+                          onClick={() => replaySpeaker(opt.key)}
+                        >
+                          {ja ? 'この文を再生' : 'Replay line'}
+                        </button>
+                      )}
+                    </div>
+                    <p style={{ margin: '4px 0 0', fontSize: '0.86rem', color: 'var(--tc-body)', lineHeight: 1.5 }}>
+                      {ja ? opt.jaExplain || opt.explain : opt.explain}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </details>
+        </>
+      )}
     </div>
   )
 }

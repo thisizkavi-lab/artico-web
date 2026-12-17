@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { isReviewRecordingHeld } from '../reviewRecordings'
+import ToeicReviewAudioNotice from './ToeicReviewAudioNotice'
 import { formatMmSs } from '../toeicState'
 import audioTimings from '../audioTimings.generated.json'
 
@@ -129,6 +131,8 @@ export default function ToeicAudioConsole({
       setPlaying(true)
     }
   }
+
+  if (isReviewRecordingHeld(src)) return <ToeicReviewAudioNotice language={language} />
 
   const playDisabled = singlePlay && (playing || finishedOnce)
   const metaParts = []

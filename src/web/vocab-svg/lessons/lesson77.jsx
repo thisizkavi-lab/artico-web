@@ -1,3 +1,4 @@
+import {Future77Context,future77Terms} from './Future77Context'
 import React from 'react'
 import {
   AnalogClockDial,
@@ -1934,5 +1935,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of future77Terms) LESSON_VECTORS[term]=()=> <Future77Context term={term}/>
 
 export default LESSON_VECTORS

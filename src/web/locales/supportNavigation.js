@@ -146,7 +146,7 @@ export default supportMessages([
   ['Guest', '访客', '게스트', 'अतिथि'],
   ['Your learning is saved on this device.', '学习记录保存在此设备上。', '학습 기록은 이 기기에 저장돼요.', 'तपाईंको सिकाइ विवरण यही यन्त्रमा सुरक्षित हुन्छ।'],
   ['Storage is unavailable. Progress may be lost when you close this tab.', '当前无法保存。关闭标签页后，学习进度可能会丢失。', '저장할 수 없어요. 탭을 닫으면 학습 기록이 사라질 수 있어요.', 'भण्डारण उपलब्ध छैन। यो ट्याब बन्द गर्दा प्रगति हराउन सक्छ।'],
-  ['Find a learning partner', '寻找学习伙伴', '학습 파트너 찾기', 'सिकाइ साथी खोज्नुहोस्'],
+  ['Practice with other learners', '和其他学习者一起练习', '다른 학습자와 함께 연습하기', 'अरू सिक्नेहरूसँग अभ्यास गरौँ'],
   ['Meet other learners on artico Connect. A separate login is required.', '在 artico Connect 认识其他学习者。需要单独登录。', 'artico Connect에서 다른 학습자를 만나 보세요. 별도로 로그인해야 해요.', 'artico Connect मा अरू सिक्नेहरूसँग भेट्नुहोस्। बेग्लै लगइन चाहिन्छ।'],
   ['Close', '关闭', '닫기', 'बन्द गर्नुहोस्'],
   ['Skip to content', '跳转至正文', '본문으로 건너뛰기', 'मुख्य सामग्रीमा जानुहोस्'],

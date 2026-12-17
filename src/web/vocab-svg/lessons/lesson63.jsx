@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Books63Context,books63Terms} from './Books63Context'
+import {books63Motion} from './books63Motion'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -2409,5 +2412,8 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of books63Terms) LESSON_VECTORS[term]=()=> <Books63Context term={term}/>
+for (const [term,scene] of Object.entries(books63Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

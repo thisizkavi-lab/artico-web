@@ -629,21 +629,21 @@
               "prompts": [
                 {
                   "id": "l100-p-5",
-                  "en": "Before I book this, is the client lunch reimbursable?",
-                  "spokenText": "Before I book this, is the client lunch reimbursable?",
+                  "en": "Before I pay for it, is the client lunch reimbursable?",
+                  "spokenText": "Before I pay for it, is the client lunch reimbursable?",
                   "tag": {
                     "en": "Expense check",
-                    "ja": "経費の対象か確認",
-                    "ne": "खर्च बुझ्न",
-                    "zh": "确认能否报销",
-                    "ko": "경비 처리 확인"
+                    "ja": "経費の可否",
+                    "ne": "खर्च सोधपुछ",
+                    "zh": "确认报销",
+                    "ko": "경비 확인"
                   },
                   "meaning": {
-                    "en": "Checking reimbursable expenses & per diem upfront",
-                    "ja": "予約する前に確認したいのですが、クライアントとのランチは経費精算できますか？",
-                    "ne": "यो बुक गर्नुअघि सोधिहालूँ, क्लाइन्टसँगको लन्च खर्च कम्पनीले फिर्ता गर्छ?",
-                    "zh": "预订前我想先确认一下，这顿客户午餐能报销吗？",
-                    "ko": "예약하기 전에 여쭤보는데요, 고객사 점심 식대도 경비 처리될까요?"
+                    "en": "Before I pay for it, is the client lunch reimbursable?",
+                    "ja": "払う前に確認なんだけど、クライアントとのランチって経費で落ちる？",
+                    "ne": "तिर्नुअघि सोधिहालूँ, क्लाइन्टसँगको लन्चको पैसा रिइम्बर्स (फिर्ता) हुन्छ नि है?",
+                    "zh": "付款前先问一句，请客户吃午饭能报销吗？",
+                    "ko": "결제하기 전에 확인차 여쭤보는데, 클라이언트 점심 식대는 경비 처리되나요?"
                   }
                 },
                 {
@@ -669,14 +669,14 @@
               "replies": [
                 {
                   "id": "l100-r-6",
-                  "en": "Yep, client lunch is reimbursable - and you get a $60 meal per diem on the trip.",
-                  "spokenText": "Yep, client lunch is reimbursable, and you get a sixty dollar meal per diem on the trip.",
+                  "en": "Yep, client lunch is reimbursable. Just upload the itemized receipt afterward.",
+                  "spokenText": "Yep, client lunch is reimbursable. Just upload the itemized receipt afterward.",
                   "meaning": {
-                    "en": "Checking reimbursable expenses & per diem upfront",
-                    "ja": "はい、クライアントとのランチは経費になりますよ。出張中の食事代も1日60ドルの日当が出ます。",
-                    "ne": "अँ, क्लाइन्ट लन्चको खर्च फिर्ता मिल्छ, अनि ट्रिपमा खानाको लागि हजुरले दिनको ६० डलर भत्ता पनि पाउनुहुन्छ।",
-                    "zh": "可以，客户午餐能报销，另外出差期间你每天还有60美元的餐补额度。",
-                    "ko": "네, 고객사 점심은 경비 처리돼요. 그리고 출장 식비는 하루 60달러 일비로 지원돼요."
+                    "en": "Yep, client lunch is reimbursable. Just upload the itemized receipt afterward.",
+                    "ja": "うん、クライアントとのランチは経費精算できるよ。あとで明細付きの領収書をアップしといて。",
+                    "ne": "अँ, क्लाइन्ट लन्चको खर्च फिर्ता हुन्छ। पछि बिलको डिटेल रसिद अपलोड गरिदिनु नि।",
+                    "zh": "可以，客户午餐能报销。吃完记得把明细小票传上来就行。",
+                    "ko": "네, 클라이언트 식대는 경비 처리돼요. 나중에 세부 내역 나온 영수증만 올려주세요."
                   }
                 },
                 {
@@ -829,39 +829,39 @@
             {
               "id": "l100-c1-t2",
               "who": "Manager",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Good catch! Those four overtime hours will hit Tuesday's deposit.",
-              "spokenText": "Good catch! Those four overtime hours will hit Tuesday's deposit.",
+              "en": "Good catch! I'll check with payroll so your overtime hits Tuesday's deposit.",
+              "spokenText": "Good catch! I'll check with payroll so your overtime hits Tuesday's deposit.",
               "highlights": [
                 "overtime"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Good catch! Those four overtime hours will hit Tuesday's deposit.",
-                "ja": "よく気づきましたね！その残業4時間分は火曜の口座振込に反映されますよ。",
-                "ne": "हजुरले राम्रो ध्यान दिनुभो! त्यो चार घण्टाको ओभरटाइम मंगलबारको पेमेन्टमा आउँछ।",
-                "zh": "幸好你查出来了！那4小时加班费会跟着周二的打款一起到账。",
-                "ko": "잘 챙겨 보셨네요! 그 초과근무 4시간은 화요일 입금에 반영될 거예요."
+                "en": "Good catch! I'll check with payroll so your overtime hits Tuesday's deposit.",
+                "ja": "よく気づいたね！火曜の振込にちゃんと残業代が入るよう給与担当に確認しとくよ。",
+                "ne": "राम्रो ध्यान दियौ! तिम्रो ओभरटाइम मंगलबारको तलबमा आउने गरी म पेरोलमा बुझिदिन्छु।",
+                "zh": "幸好你发现了！我去跟薪酬组核对一下，确保你的加班费周二一起打过去。",
+                "ko": "잘 짚어줬어요! 화요일 입금에 초과근무 수당이 제대로 들어가도록 급여팀에 확인해 볼게요."
               }
             },
             {
               "id": "l100-c1-t3",
               "who": "Sakura",
-              "avatar": "sara",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Thanks! Also, before I book this, is the client lunch reimbursable?",
-              "spokenText": "Thanks! Also, before I book this, is the client lunch reimbursable?",
+              "en": "Thanks! Also, before I pay for it, is the client lunch reimbursable?",
+              "spokenText": "Thanks! Also, before I pay for it, is the client lunch reimbursable?",
               "highlights": [
-                "before I book this, is the client lunch reimbursable?"
+                "is the client lunch reimbursable?"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Thanks! Also, before I book this, is the client lunch reimbursable?",
-                "ja": "ありがとうございます！あと、予約する前に確認したいのですが、クライアントとのランチは経費精算できますか？",
-                "ne": "धन्यवाद हजुर! अनि यो बुक गर्नुअघि एउटा कुरा, क्लाइन्टसँगको लन्च खर्च कम्पनीले फिर्ता गर्छ?",
-                "zh": "谢谢！另外预订前想问一下，这顿客户午餐能报销吗？",
-                "ko": "감사해요! 그리고 예약 전에 여쭤보는데요, 고객사 점심 식대도 경비 처리될까요?"
+                "en": "Thanks! Also, before I pay for it, is the client lunch reimbursable?",
+                "ja": "ありがとう！あと払う前に確認なんだけど、クライアントとのランチって経費で落ちる？",
+                "ne": "धन्यवाद! अनि, तिर्नुअघि एउटा कुरा, क्लाइन्टसँगको लन्चको पैसा रिइम्बर्स हुन्छ नि है?",
+                "zh": "谢谢！另外付款前问一句，请客户吃午饭能报销吗？",
+                "ko": "감사해요! 그리고 결제하기 전에 여쭤보는데, 클라이언트 점심 식대도 경비 처리되나요?"
               }
             },
             {
@@ -961,14 +961,14 @@
               "prompts": [
                 {
                   "id": "l100-p-8",
-                  "en": "Could we spend ten minutes on my scope and comp next week?",
-                  "spokenText": "Could we spend ten minutes on my scope and comp next week?",
+                  "en": "Could we spend ten minutes talking about my scope and compensation next week?",
+                  "spokenText": "Could we spend ten minutes talking about my scope and compensation next week?",
                   "meaning": {
-                    "en": "Giving your manager a heads-up first",
-                    "ja": "来週、私の担当範囲と報酬について10分ほどお時間いただけますか？",
-                    "ne": "अर्को हप्ता मेरो कामको जिम्मेवारी र तलबबारे हजुरसँग १० मिनेट कुरा गर्न मिल्छ?",
-                    "zh": "下周我们能抽10分钟聊聊我目前的职责范围和薪酬吗？",
-                    "ko": "다음 주에 제 업무 범위랑 보상 이야기를 10분 정도 나눌 수 있을까요?"
+                    "en": "Could we spend ten minutes talking about my scope and compensation next week?",
+                    "ja": "来週、私の業務範囲と報酬について10分ほどお話しできますか？",
+                    "ne": "अर्को हप्ता मेरो कामको दायरा र तलबबारे १० मिनेट कुरा गर्न मिल्छ होला?",
+                    "zh": "下周能抽十分钟聊聊我的职责范围和薪资吗？",
+                    "ko": "다음 주에 제 업무 범위랑 보상 관련해서 10분 정도 얘기 나눌 수 있을까요?"
                   }
                 }
               ],
@@ -1021,21 +1021,21 @@
               "prompts": [
                 {
                   "id": "l100-p-9",
-                  "en": "My scope has grown to leading onboarding, which boosted renewals by 15%.",
-                  "spokenText": "My scope has grown to leading onboarding, which boosted renewals by fifteen percent.",
+                  "en": "My scope has grown to include leading onboarding, which boosted renewals by 15%.",
+                  "spokenText": "My scope has grown to include leading onboarding, which boosted renewals by 15%.",
                   "tag": {
                     "en": "Impact first",
-                    "ja": "まず成果を伝える",
-                    "ne": "पहिले नतिजा",
-                    "zh": "先亮成果",
-                    "ko": "성과 먼저 제시"
+                    "ja": "成果を先に出す",
+                    "ne": "प्रभाव पहिले",
+                    "zh": "先讲业绩",
+                    "ko": "성과 먼저"
                   },
                   "meaning": {
-                    "en": "Tying your base pay ask to expanded scope & wins",
-                    "ja": "担当範囲が広がってオンボーディングを主導するようになり、契約更新率が15%上がりました。",
-                    "ne": "मेरो जिम्मेवारी अहिले अनबोर्डिङको नेतृत्व गर्नेसम्म पुगेको छ, अनि त्यसले गर्दा रिन्युअल १५% ले बढेको छ।",
-                    "zh": "我现在的职责已经扩展到牵头新客户导入，把续约率拉高了15%。",
-                    "ko": "온보딩 총괄까지 업무 범위가 넓어졌고, 그 결과 재계약률이 15% 올랐어요."
+                    "en": "My scope has grown to include leading onboarding, which boosted renewals by 15%.",
+                    "ja": "業務範囲が広がってオンボーディングのリードも任されるようになって、それで更新率が15%上がったんです。",
+                    "ne": "मेरो कामको दायरा बढेर अनबोर्डिङ लिड गर्नेसम्म पुगेको छ, जसले गर्दा रिन्युअल १५% ले बढ्यो।",
+                    "zh": "我现在的职责扩大到负责引导新客户上手了，这一块让续约率提升了15%。",
+                    "ko": "제 업무 범위가 온보딩 리드까지 넓어졌는데, 덕분에 갱신율이 15%나 올랐어요."
                   }
                 },
                 {
@@ -1061,26 +1061,26 @@
               "replies": [
                 {
                   "id": "l100-r-9",
-                  "en": "Huge impact! Let me take that base pay request to finance.",
-                  "spokenText": "Huge impact! Let me take that base pay request to finance.",
+                  "en": "Huge impact! Let's walk through what fits in the pay band.",
+                  "spokenText": "Huge impact! Let's walk through what fits in the pay band.",
                   "meaning": {
-                    "en": "Tying your base pay ask to expanded scope & wins",
-                    "ja": "本当に大きな成果ですね！その基本給の件、財務に掛け合ってみますね。",
-                    "ne": "एकदमै राम्रो नतिजा हो यो! म हजुरको मूल तलब बढाउने प्रस्ताव फाइनान्समा लगिदिन्छु।",
-                    "zh": "这个成果非常亮眼！我拿着这个调薪方案去和财务沟通一下。",
-                    "ko": "성과가 정말 크네요! 이 기본급 조정 요청은 제가 재무팀에 올릴게요."
+                    "en": "Huge impact! Let's walk through what fits in the pay band.",
+                    "ja": "すごい成果だね！給与バンドの中でどこに収まるか一緒に見ていこう。",
+                    "ne": "गज्जबको प्रभाव छ नि! पे ब्यान्ड (तलबको दायरा) भित्र के मिल्छ सँगै हेरौँला नि।",
+                    "zh": "贡献太大了！我们来看看薪酬区间里怎么匹配比较合适。",
+                    "ko": "임팩트가 엄청나네요! 연봉 밴드 내에서 가능한 선을 같이 살펴보죠."
                   }
                 },
                 {
                   "id": "l100-r-9b",
-                  "en": "Those results are strong - let's walk through what fits in the band.",
-                  "spokenText": "Those results are strong, let's walk through what fits in the band.",
+                  "en": "That makes sense given your scope. Let me take that base pay request to finance.",
+                  "spokenText": "That makes sense given your scope. Let me take that base pay request to finance.",
                   "meaning": {
-                    "en": "Tying your base pay ask to expanded scope & wins",
-                    "ja": "素晴らしい結果ですね。給与レンジの中でどこまで調整できるか一緒に確認しましょう。",
-                    "ne": "नतिजा एकदम दमदार छ, हाम्रो तलबको दायराभित्र के मिल्छ सँगै हेरौँला।",
-                    "zh": "这些数据很有说服力，我们一起看看薪资带宽里能给到什么幅度。",
-                    "ko": "결과가 확실히 좋네요. 현재 연봉 구간 안에서 어디까지 가능한지 같이 살펴봐요."
+                    "en": "That makes sense given your scope. Let me take that base pay request to finance.",
+                    "ja": "今の業務範囲を考えると納得だね。その基本給の相談、経理に持っていくよ。",
+                    "ne": "तिम्रो कामको दायरा हेर्दा त्यो जायज छ। म त्यो बेसिक पे बढाउने अनुरोध फाइनान्समा लैजान्छु।",
+                    "zh": "结合你现在的职责来看很合理。我把这个底薪调整申请报给财务。",
+                    "ko": "지금 업무 범위를 보면 충분히 말이 되네요. 기본급 인상 요청은 재무팀에 전달해 볼게요."
                   }
                 }
               ],
@@ -1348,37 +1348,37 @@
             {
               "id": "l100-c2-t1",
               "who": "Sakura",
-              "avatar": "sara",
               "side": "left",
               "speakerIndex": 0,
-              "en": "My scope has grown to leading onboarding, which boosted renewals by 15%.",
-              "spokenText": "My scope has grown to leading onboarding, which boosted renewals by fifteen percent.",
+              "en": "My scope has grown to include leading onboarding, which boosted renewals by 15%.",
+              "spokenText": "My scope has grown to include leading onboarding, which boosted renewals by 15%.",
               "highlights": [
-                "My scope has grown to leading onboarding, which boosted renewals by 15%."
+                "My scope has grown to include leading onboarding, which boosted renewals by 15%."
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "My scope has grown to leading onboarding, which boosted renewals by 15%.",
-                "ja": "担当範囲が広がってオンボーディングを主導するようになり、契約更新率が15%上がりました。",
-                "ne": "मेरो जिम्मेवारी अहिले अनबोर्डिङको नेतृत्व गर्नेसम्म पुगेको छ, अनि त्यसले गर्दा रिन्युअल १५% ले बढेको छ।",
-                "zh": "我现在的职责已经扩展到牵头新客户导入，把续约率拉高了15%。",
-                "ko": "온보딩 총괄까지 업무 범위가 넓어졌고, 그 결과 재계약률이 15% 올랐어요."
+                "en": "My scope has grown to include leading onboarding, which boosted renewals by 15%.",
+                "ja": "業務範囲が広がってオンボーディングのリードも任されるようになって、それで更新率が15%上がったんです。",
+                "ne": "मेरो कामको दायरा बढेर अनबोर्डिङ लिड गर्नेसम्म पुगेको छ, जसले गर्दा रिन्युअल १५% ले बढ्यो।",
+                "zh": "我现在的职责扩大到负责引导新客户上手了，这一块让续约率提升了15%。",
+                "ko": "제 업무 범위가 온보딩 리드까지 넓어졌는데, 덕분에 갱신율이 15%나 올랐어요."
               }
             },
             {
               "id": "l100-c2-t2",
               "who": "Manager",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Huge impact this half! What salary number were you thinking?",
-              "spokenText": "Huge impact this half! What salary number were you thinking?",
+              "en": "You've made a huge impact. Did you have a number in mind?",
+              "spokenText": "You've made a huge impact. Did you have a number in mind?",
               "highlights": [],
+              "avatar": "alex",
               "meaning": {
-                "en": "Huge impact this half! What salary number were you thinking?",
-                "ja": "今期は本当に大きな成果ですね！希望の金額はどのくらいを考えていますか？",
-                "ne": "यो छ महिनामा एकदमै ठूलो नतिजा दिनुभयो! हजुरले कति तलब सोच्नुभएको थियो?",
-                "zh": "这半年的产出太亮眼了！你心里的目标薪资大概是多少？",
-                "ko": "이번 반기 성과가 정말 크네요! 혹시 생각해 두신 연봉 수준이 있나요?"
+                "en": "You've made a huge impact. Did you have a number in mind?",
+                "ja": "本当に大きな貢献をしてくれてるよね。希望の金額とかイメージある？",
+                "ne": "तिमीले साँच्चै ठुलो योगदान दिएका छौ। मनमा कुनै रकम सोचेको छौ कि?",
+                "zh": "你带来的影响确实很大。你自己心里有大概的数吗？",
+                "ko": "정말 큰 기여를 했죠. 혹시 염두에 둔 금액이 있나요?"
               }
             },
             {
@@ -1403,20 +1403,18 @@
             {
               "id": "l100-c2-t4",
               "who": "Manager",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Well earned - let me take that base pay request to finance today!",
-              "spokenText": "Well earned, let me take that base pay request to finance today!",
-              "highlights": [
-                "base pay"
-              ],
+              "en": "You've earned it. Let me take this request to finance today.",
+              "spokenText": "You've earned it. Let me take this request to finance today.",
+              "highlights": [],
+              "avatar": "alex",
               "meaning": {
-                "en": "Well earned - let me take that base pay request to finance today!",
-                "ja": "それに見合う働きぶりですからね！その基本給の件、今日中に財務へ掛け合ってみますね。",
-                "ne": "यो हजुरले काम गरेरै कमाउनुभएको हो, म आजै मूल तलब बढाउने त्यो प्रस्ताव फाइनान्समा लगिदिन्छु!",
-                "zh": "你完全应得的，我今天就拿着这个调薪申请去找财务沟通！",
-                "ko": "충분히 받으실 만해요. 이 기본급 조정 요청은 오늘 바로 재무팀에 올릴게요!"
+                "en": "You've earned it. Let me take this request to finance today.",
+                "ja": "十分それに値するよ。今日中にこの申請を経理に回すね。",
+                "ne": "तिमी यसको हकदार छौ। म यो अनुरोध आजै फाइनान्समा लैजान्छु।",
+                "zh": "你完全值得。我今天就拿这个申请去找财务。",
+                "ko": "충분히 받을 자격 있어요. 오늘 바로 재무팀에 이 요청 올릴게요."
               }
             }
           ]
@@ -2142,34 +2140,34 @@
     },
     {
       "id": "l100-p-5",
-      "en": "Before I book this, is the client lunch reimbursable?",
-      "spokenText": "Before I book this, is the client lunch reimbursable?",
+      "en": "Before I pay for it, is the client lunch reimbursable?",
+      "spokenText": "Before I pay for it, is the client lunch reimbursable?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Yep, client lunch is reimbursable - and you get a $60 meal per diem on the trip.",
-        "spokenText": "Yep, client lunch is reimbursable, and you get a sixty dollar meal per diem on the trip."
+        "en": "Yep, client lunch is reimbursable. Just upload the itemized receipt afterward.",
+        "spokenText": "Yep, client lunch is reimbursable. Just upload the itemized receipt afterward."
       },
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Pay Stubs & Expenses",
-        "ja": "給与明細と経費",
-        "ne": "पे स्लिप र खर्च",
-        "zh": "工资条与报销",
-        "ko": "급여·경비 확인"
+        "ja": "給与明細と経費確認",
+        "ne": "तलब विवरण र खर्च",
+        "zh": "工资单与报销确认",
+        "ko": "급여 명세서와 경비"
       },
       "contextCue": {
         "en": "Checking reimbursable expenses & per diem upfront - Checking expense rules before paying out of pocket keeps you from getting stuck with an unapproved bill.",
-        "ja": "経費や出張日当を事前に確認する（自分で立て替えたあとに「対象外だった」とわかると大変です。支払いや予約の前にひと言確認しておけば、後から自費負担になるリスクを防げます。）",
-        "ne": "खर्च फिर्ता र दैनिक भत्ता पहिल्यै बुझ्ने (आफ्नै खल्तीबाट पैसा तिर्नुअघि नै खर्चको नियम सोध्नुस्। पछि अप्रुभ नभएर आफैँले बिल व्यहोर्नुपर्ने झन्झटबाट बच्न सकिन्छ।)",
-        "zh": "花钱前确认报销范围与出差餐补（自己掏钱前多问一句报销口径，能避免事后发现不在审批范围内、只能自己兜底的尴尬。）",
-        "ko": "경비 처리·출장 일비 미리 확인하기 (\"Before I book this...\"처럼 결제 전에 먼저 물어보면 미승인 비용을 사비로 떠안는 일을 막을 수 있어요. 정액 일비(per diem)인지 실비 영수증 정산인지도 출발 전에 짚어 두세요.)"
+        "ja": "経費精算や日当のルールを支出前に確認する（立て替える前に「経費になるか・日当か」を確認しておけば、あとで自腹になるトラブルを防げます。）",
+        "ne": "खर्च र दैनिक भत्ताबारे पैसा खर्च गर्नुअघि बुझ्दा (आफ्नै खल्तीबाट तिर्नुअघि नै खर्च नियम बुझ्दा पछि बिल अस्वीकृत हुने झन्झट हुँदैन।)",
+        "zh": "花钱前提前确认客户餐费报销与每日津贴（垫付之前先问清报销还是走津贴，能避免事后报不下来自己贴钱。）",
+        "ko": "지출 전 경비 환급 및 출장 일비 기준 확인하기 (사비로 먼저 결제하기 전에 환급·일비 기준을 물어보면 나중에 곤란해질 일을 막을 수 있어요.)"
       },
       "meaning": {
-        "en": "Checking reimbursable expenses & per diem upfront",
-        "ja": "予約する前に確認したいのですが、クライアントとのランチは経費精算できますか？",
-        "ne": "यो बुक गर्नुअघि सोधिहालूँ, क्लाइन्टसँगको लन्च खर्च कम्पनीले फिर्ता गर्छ?",
-        "zh": "预订前我想先确认一下，这顿客户午餐能报销吗？",
-        "ko": "예약하기 전에 여쭤보는데요, 고객사 점심 식대도 경비 처리될까요?"
+        "en": "Before I pay for it, is the client lunch reimbursable?",
+        "ja": "払う前に確認なんだけど、クライアントとのランチって経費で落ちる？",
+        "ne": "तिर्नुअघि सोधिहालूँ, क्लाइन्टसँगको लन्चको पैसा रिइम्बर्स (फिर्ता) हुन्छ नि है?",
+        "zh": "付款前先问一句，请客户吃午饭能报销吗？",
+        "ko": "결제하기 전에 확인차 여쭤보는데, 클라이언트 점심 식대는 경비 처리되나요?"
       },
       "scene": "office-desk",
       "seed": 119,
@@ -2181,8 +2179,8 @@
       "spokenText": "Does this trip use a daily per diem or itemized receipts?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Yep, client lunch is reimbursable - and you get a $60 meal per diem on the trip.",
-        "spokenText": "Yep, client lunch is reimbursable, and you get a sixty dollar meal per diem on the trip."
+        "en": "Yep, client lunch is reimbursable. Just upload the itemized receipt afterward.",
+        "spokenText": "Yep, client lunch is reimbursable. Just upload the itemized receipt afterward."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -2402,8 +2400,8 @@
     },
     {
       "id": "l100-p-8",
-      "en": "Could we spend ten minutes on my scope and comp next week?",
-      "spokenText": "Could we spend ten minutes on my scope and comp next week?",
+      "en": "Could we spend ten minutes talking about my scope and compensation next week?",
+      "spokenText": "Could we spend ten minutes talking about my scope and compensation next week?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Of course! Let's put ten minutes on Tuesday's 1-on-1.",
@@ -2412,24 +2410,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Asking for a Raise",
-        "ja": "昇給の相談",
-        "ne": "तलब वृद्धि माग्ने",
-        "zh": "开口谈加薪",
-        "ko": "연봉 인상 제안"
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
       },
       "contextCue": {
         "en": "Giving your manager a heads-up first - Lets your boss check budget bands beforehand instead of feeling ambushed mid-meeting.",
-        "ja": "昇給の相談を事前に予告する（ミーティング中に突然切り出すと上司もその場で判断できません。事前にテーマを共有しておけば、上司も給与レンジや予算を確認したうえで話に臨めます。）",
-        "ne": "म्यानेजरलाई पहिल्यै समय र विषय बताउने (मिटिङको बीचैमा एक्कासि तलबको कुरा झिक्दा म्यानेजर अक्क न बक्क पर्न सक्छन्। पहिल्यै विषय बताइदिनुभयो भने बजेटको दायरा हेरेर तयारीसाथ आउने समय मिल्छ।)",
-        "zh": "谈薪前先给主管打个招呼（提前打招呼能让主管先去查一下薪资带宽和预算，避免开会开到一半被突然问住，只能仓促敷衍。）",
-        "ko": "연봉 미팅 안건 미리 귀띔하기 (회의 중간에 불쑥 연봉 이야기를 꺼내면 매니저도 당황해서 방어적으로 반응하기 쉬워요. 미리 안건을 공유해 두면 매니저가 예산 범위와 직급별 연봉 구간을 확인하고 준비된 상태로 들어올 수 있어요.)"
+        "ja": "次回の1on1で報酬の話をしたいと事前に伝えておく（事前に伝えておけば上司も給与レンジを下調べでき、落ち着いて聞いてもらえます。）",
+        "ne": "अर्को भेटमा पारिश्रमिकबारे कुरा गर्ने अग्रिम जानकारी दिँदा (पहिले नै जानकारी दिँदा म्यानेजरले आकस्मिक दबाब महसुस नगरी बजेट हेरेर तयारी गर्न पाउँछन्।)",
+        "zh": "提前预告下次一对一想聊职责与薪资（提前打招呼能让主管先去摸清预算空间，避免当场措手不及。）",
+        "ko": "다음 미팅 때 처우 이야기를 나누고 싶다고 미리 귀띔하기 (미리 언질을 주면 매니저가 당황하지 않고 예산 범위를 사전에 확인해 올 수 있어요.)"
       },
       "meaning": {
-        "en": "Giving your manager a heads-up first",
-        "ja": "来週、私の担当範囲と報酬について10分ほどお時間いただけますか？",
-        "ne": "अर्को हप्ता मेरो कामको जिम्मेवारी र तलबबारे हजुरसँग १० मिनेट कुरा गर्न मिल्छ?",
-        "zh": "下周我们能抽10分钟聊聊我目前的职责范围和薪酬吗？",
-        "ko": "다음 주에 제 업무 범위랑 보상 이야기를 10분 정도 나눌 수 있을까요?"
+        "en": "Could we spend ten minutes talking about my scope and compensation next week?",
+        "ja": "来週、私の業務範囲と報酬について10分ほどお話しできますか？",
+        "ne": "अर्को हप्ता मेरो कामको दायरा र तलबबारे १० मिनेट कुरा गर्न मिल्छ होला?",
+        "zh": "下周能抽十分钟聊聊我的职责范围和薪资吗？",
+        "ko": "다음 주에 제 업무 범위랑 보상 관련해서 10분 정도 얘기 나눌 수 있을까요?"
       },
       "scene": "office-desk",
       "seed": 127,
@@ -2468,34 +2466,34 @@
     },
     {
       "id": "l100-p-9",
-      "en": "My scope has grown to leading onboarding, which boosted renewals by 15%.",
-      "spokenText": "My scope has grown to leading onboarding, which boosted renewals by fifteen percent.",
+      "en": "My scope has grown to include leading onboarding, which boosted renewals by 15%.",
+      "spokenText": "My scope has grown to include leading onboarding, which boosted renewals by 15%.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Huge impact! Let me take that base pay request to finance.",
-        "spokenText": "Huge impact! Let me take that base pay request to finance."
+        "en": "Huge impact! Let's walk through what fits in the pay band.",
+        "spokenText": "Huge impact! Let's walk through what fits in the pay band."
       },
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Asking for a Raise",
-        "ja": "昇給の相談",
-        "ne": "तलब वृद्धि माग्ने",
-        "zh": "开口谈加薪",
-        "ko": "연봉 인상 제안"
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
       },
       "contextCue": {
         "en": "Tying your base pay ask to expanded scope & wins - Build a raise request around expanded scope and measurable wins rather than personal living costs - managers need business impact for finance approval.",
-        "ja": "業務拡大と成果から希望額を伝える（「家賃や生活費が上がった」といった個人的な事情ではなく、増えた業務と数字で示せる成果を軸に伝えるのが鉄則です。上司が財務や人事に承認を取り付けるための根拠になります。）",
-        "ne": "बढेको जिम्मेवारी र नतिजासहित तलब माग्ने (नेपालतिर धेरैले कोठाभाडा वा महँगी बढ्यो भनेर तलब बढाउन भन्छन्, तर अङ्ग्रेजी अफिस संस्कृतिमा निजी खर्च होइन, बढेको काम र ठोस नतिजा देखाउनुस्। फाइनान्सबाट पास गराउन म्यानेजरलाई त्यही आधार चाहिन्छ।)",
-        "zh": "用职责扩展和业绩结果提出目标薪资（谈加薪千万别拿“房租涨了”“生活费变高”当理由，主管去向财务报批时，真正能帮他立住脚的只有你的职责增量和可量化的业务产出。）",
-        "ko": "넓어진 역할·성과로 희망 기본급 말하기 (물가나 생활비 같은 개인 사정은 재무팀 승인 근거가 되지 못해요. 영어권에서는 \"I'd love to bring my base pay to...\"처럼 구체적인 숫자를 말하기 전에, 넓어진 역할과 수치로 증명되는 성과를 먼저 깔아 주는 게 핵심이에요.)"
+        "ja": "広がった役割と数字の成果をもとに希望の基本給を伝える（昇給の相談は個人の生活費ではなく、必ず「広がった責任範囲と数字の成果」を軸に組み立てましょう。財務の承認にはビジネス上の根拠が必要です。）",
+        "ne": "बढेको जिम्मेवारी र नतिजाका आधारमा आधारभूत तलब प्रस्ताव गर्दा (व्यक्तिगत खर्चभन्दा पनि बढेको जिम्मेवारी र मापनयोग्य नतिजालाई आधार बनाउनुहोस् - फाइनान्स स्वीकृतिका लागि व्यावसायिक कारण चाहिन्छ।)",
+        "zh": "结合扩大的职责与量化业绩提出目标底薪（谈加薪务必围绕职责扩展和量化业绩，而不是房租等个人开销，主管需要业务依据才能让财务批预算。）",
+        "ko": "확대된 업무 범위와 성과를 근거로 희망 기본급 제안하기 (연봉 인상 요청은 개인 생활비가 아니라 확대된 책임과 수치 성과를 중심으로 구성하세요. 재무팀 승인을 받으려면 비즈니스 근거가 필요해요.)"
       },
       "meaning": {
-        "en": "Tying your base pay ask to expanded scope & wins",
-        "ja": "担当範囲が広がってオンボーディングを主導するようになり、契約更新率が15%上がりました。",
-        "ne": "मेरो जिम्मेवारी अहिले अनबोर्डिङको नेतृत्व गर्नेसम्म पुगेको छ, अनि त्यसले गर्दा रिन्युअल १५% ले बढेको छ।",
-        "zh": "我现在的职责已经扩展到牵头新客户导入，把续约率拉高了15%。",
-        "ko": "온보딩 총괄까지 업무 범위가 넓어졌고, 그 결과 재계약률이 15% 올랐어요."
+        "en": "My scope has grown to include leading onboarding, which boosted renewals by 15%.",
+        "ja": "業務範囲が広がってオンボーディングのリードも任されるようになって、それで更新率が15%上がったんです。",
+        "ne": "मेरो कामको दायरा बढेर अनबोर्डिङ लिड गर्नेसम्म पुगेको छ, जसले गर्दा रिन्युअल १५% ले बढ्यो।",
+        "zh": "我现在的职责扩大到负责引导新客户上手了，这一块让续约率提升了15%。",
+        "ko": "제 업무 범위가 온보딩 리드까지 넓어졌는데, 덕분에 갱신율이 15%나 올랐어요."
       },
       "scene": "office-desk",
       "seed": 129,
@@ -2507,8 +2505,8 @@
       "spokenText": "Based on my expanded scope, I'd love to bring my base pay to seventy-eight thousand dollars.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Huge impact! Let me take that base pay request to finance.",
-        "spokenText": "Huge impact! Let me take that base pay request to finance."
+        "en": "Huge impact! Let's walk through what fits in the pay band.",
+        "spokenText": "Huge impact! Let's walk through what fits in the pay band."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2538,30 +2536,30 @@
     },
     {
       "id": "l100-r-9",
-      "en": "Huge impact! Let me take that base pay request to finance.",
-      "spokenText": "Huge impact! Let me take that base pay request to finance.",
+      "en": "Huge impact! Let's walk through what fits in the pay band.",
+      "spokenText": "Huge impact! Let's walk through what fits in the pay band.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Asking for a Raise",
-        "ja": "昇給の相談",
-        "ne": "तलब वृद्धि माग्ने",
-        "zh": "开口谈加薪",
-        "ko": "연봉 인상 제안"
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
       },
       "contextCue": {
         "en": "When someone says \"My scope has grown to leading onboarding, which boosted renewals by 15%.\" (Build a raise request around expanded scope and measurable wins rather than personal living costs - managers need business impact for finance approval.)",
-        "ja": "「My scope has grown to leading onboarding, which boosted renewals by 15%.」と言われたときの返事（「家賃や生活費が上がった」といった個人的な事情ではなく、増えた業務と数字で示せる成果を軸に伝えるのが鉄則です。上司が財務や人事に承認を取り付けるための根拠になります。）",
-        "ne": "\"My scope has grown to leading onboarding, which boosted renewals by 15%.\" भन्दा फर्काउने जवाफ (नेपालतिर धेरैले कोठाभाडा वा महँगी बढ्यो भनेर तलब बढाउन भन्छन्, तर अङ्ग्रेजी अफिस संस्कृतिमा निजी खर्च होइन, बढेको काम र ठोस नतिजा देखाउनुस्। फाइनान्सबाट पास गराउन म्यानेजरलाई त्यही आधार चाहिन्छ।)",
-        "zh": "当对方说“My scope has grown to leading onboarding, which boosted renewals by 15%.”时的回应（谈加薪千万别拿“房租涨了”“生活费变高”当理由，主管去向财务报批时，真正能帮他立住脚的只有你的职责增量和可量化的业务产出。）",
-        "ko": "\"My scope has grown to leading onboarding, which boosted renewals by 15%.\"라고 말을 걸어왔을 때의 대답 (물가나 생활비 같은 개인 사정은 재무팀 승인 근거가 되지 못해요. 영어권에서는 \"I'd love to bring my base pay to...\"처럼 구체적인 숫자를 말하기 전에, 넓어진 역할과 수치로 증명되는 성과를 먼저 깔아 주는 게 핵심이에요.)"
+        "ja": "「My scope has grown to leading onboarding, which boosted renewals by 15%.」と言われたときの返事（昇給の相談は個人の生活費ではなく、必ず「広がった責任範囲と数字の成果」を軸に組み立てましょう。財務の承認にはビジネス上の根拠が必要です。）",
+        "ne": "\"My scope has grown to leading onboarding, which boosted renewals by 15%.\" भन्दा फर्काउने जवाफ (व्यक्तिगत खर्चभन्दा पनि बढेको जिम्मेवारी र मापनयोग्य नतिजालाई आधार बनाउनुहोस् - फाइनान्स स्वीकृतिका लागि व्यावसायिक कारण चाहिन्छ।)",
+        "zh": "当对方说“My scope has grown to leading onboarding, which boosted renewals by 15%.”时的回应（谈加薪务必围绕职责扩展和量化业绩，而不是房租等个人开销，主管需要业务依据才能让财务批预算。）",
+        "ko": "\"My scope has grown to leading onboarding, which boosted renewals by 15%.\"라고 말을 걸어왔을 때의 대답 (연봉 인상 요청은 개인 생활비가 아니라 확대된 책임과 수치 성과를 중심으로 구성하세요. 재무팀 승인을 받으려면 비즈니스 근거가 필요해요.)"
       },
       "meaning": {
-        "en": "Tying your base pay ask to expanded scope & wins",
-        "ja": "本当に大きな成果ですね！その基本給の件、財務に掛け合ってみますね。",
-        "ne": "एकदमै राम्रो नतिजा हो यो! म हजुरको मूल तलब बढाउने प्रस्ताव फाइनान्समा लगिदिन्छु।",
-        "zh": "这个成果非常亮眼！我拿着这个调薪方案去和财务沟通一下。",
-        "ko": "성과가 정말 크네요! 이 기본급 조정 요청은 제가 재무팀에 올릴게요."
+        "en": "Huge impact! Let's walk through what fits in the pay band.",
+        "ja": "すごい成果だね！給与バンドの中でどこに収まるか一緒に見ていこう。",
+        "ne": "गज्जबको प्रभाव छ नि! पे ब्यान्ड (तलबको दायरा) भित्र के मिल्छ सँगै हेरौँला नि।",
+        "zh": "贡献太大了！我们来看看薪酬区间里怎么匹配比较合适。",
+        "ko": "임팩트가 엄청나네요! 연봉 밴드 내에서 가능한 선을 같이 살펴보죠."
       },
       "scene": "office-desk",
       "seed": 131,
@@ -2569,30 +2567,30 @@
     },
     {
       "id": "l100-r-9b",
-      "en": "Those results are strong - let's walk through what fits in the band.",
-      "spokenText": "Those results are strong, let's walk through what fits in the band.",
+      "en": "That makes sense given your scope. Let me take that base pay request to finance.",
+      "spokenText": "That makes sense given your scope. Let me take that base pay request to finance.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Asking for a Raise",
-        "ja": "昇給の相談",
-        "ne": "तलब वृद्धि माग्ने",
-        "zh": "开口谈加薪",
-        "ko": "연봉 인상 제안"
+        "ja": "昇給の相談・交渉",
+        "ne": "तलब वृद्धिको प्रस्ताव",
+        "zh": "自信谈加薪",
+        "ko": "연봉 인상 요청하기"
       },
       "contextCue": {
         "en": "When someone says \"My scope has grown to leading onboarding, which boosted renewals by 15%.\" (Build a raise request around expanded scope and measurable wins rather than personal living costs - managers need business impact for finance approval.)",
-        "ja": "「My scope has grown to leading onboarding, which boosted renewals by 15%.」と言われたときの返事（「家賃や生活費が上がった」といった個人的な事情ではなく、増えた業務と数字で示せる成果を軸に伝えるのが鉄則です。上司が財務や人事に承認を取り付けるための根拠になります。）",
-        "ne": "\"My scope has grown to leading onboarding, which boosted renewals by 15%.\" भन्दा फर्काउने जवाफ (नेपालतिर धेरैले कोठाभाडा वा महँगी बढ्यो भनेर तलब बढाउन भन्छन्, तर अङ्ग्रेजी अफिस संस्कृतिमा निजी खर्च होइन, बढेको काम र ठोस नतिजा देखाउनुस्। फाइनान्सबाट पास गराउन म्यानेजरलाई त्यही आधार चाहिन्छ।)",
-        "zh": "当对方说“My scope has grown to leading onboarding, which boosted renewals by 15%.”时的回应（谈加薪千万别拿“房租涨了”“生活费变高”当理由，主管去向财务报批时，真正能帮他立住脚的只有你的职责增量和可量化的业务产出。）",
-        "ko": "\"My scope has grown to leading onboarding, which boosted renewals by 15%.\"라고 말을 걸어왔을 때의 대답 (물가나 생활비 같은 개인 사정은 재무팀 승인 근거가 되지 못해요. 영어권에서는 \"I'd love to bring my base pay to...\"처럼 구체적인 숫자를 말하기 전에, 넓어진 역할과 수치로 증명되는 성과를 먼저 깔아 주는 게 핵심이에요.)"
+        "ja": "「My scope has grown to leading onboarding, which boosted renewals by 15%.」と言われたときの返事（昇給の相談は個人の生活費ではなく、必ず「広がった責任範囲と数字の成果」を軸に組み立てましょう。財務の承認にはビジネス上の根拠が必要です。）",
+        "ne": "\"My scope has grown to leading onboarding, which boosted renewals by 15%.\" भन्दा फर्काउने जवाफ (व्यक्तिगत खर्चभन्दा पनि बढेको जिम्मेवारी र मापनयोग्य नतिजालाई आधार बनाउनुहोस् - फाइनान्स स्वीकृतिका लागि व्यावसायिक कारण चाहिन्छ।)",
+        "zh": "当对方说“My scope has grown to leading onboarding, which boosted renewals by 15%.”时的回应（谈加薪务必围绕职责扩展和量化业绩，而不是房租等个人开销，主管需要业务依据才能让财务批预算。）",
+        "ko": "\"My scope has grown to leading onboarding, which boosted renewals by 15%.\"라고 말을 걸어왔을 때의 대답 (연봉 인상 요청은 개인 생활비가 아니라 확대된 책임과 수치 성과를 중심으로 구성하세요. 재무팀 승인을 받으려면 비즈니스 근거가 필요해요.)"
       },
       "meaning": {
-        "en": "Tying your base pay ask to expanded scope & wins",
-        "ja": "素晴らしい結果ですね。給与レンジの中でどこまで調整できるか一緒に確認しましょう。",
-        "ne": "नतिजा एकदम दमदार छ, हाम्रो तलबको दायराभित्र के मिल्छ सँगै हेरौँला।",
-        "zh": "这些数据很有说服力，我们一起看看薪资带宽里能给到什么幅度。",
-        "ko": "결과가 확실히 좋네요. 현재 연봉 구간 안에서 어디까지 가능한지 같이 살펴봐요."
+        "en": "That makes sense given your scope. Let me take that base pay request to finance.",
+        "ja": "今の業務範囲を考えると納得だね。その基本給の相談、経理に持っていくよ。",
+        "ne": "तिम्रो कामको दायरा हेर्दा त्यो जायज छ। म त्यो बेसिक पे बढाउने अनुरोध फाइनान्समा लैजान्छु।",
+        "zh": "结合你现在的职责来看很合理。我把这个底薪调整申请报给财务。",
+        "ko": "지금 업무 범위를 보면 충분히 말이 되네요. 기본급 인상 요청은 재무팀에 전달해 볼게요."
       },
       "scene": "office-desk",
       "seed": 132,

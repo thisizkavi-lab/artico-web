@@ -373,8 +373,8 @@
                     "zh": "指门店后方的库房，店员常去那里找备用尺码或未拆封的新品",
                     "ko": "여분 사이즈나 새 재고를 보관해 두는 매장 뒤쪽 창고를 뜻해요."
                   },
-                  "example": "Let me see if we have an unopened pair in the back.",
-                  "exampleSpokenText": "Let me see if we have an unopened pair in the back.",
+                  "example": "Let me see if we have your size in the back.",
+                  "exampleSpokenText": "Let me see if we have your size in the back.",
                   "exampleUnderline": "in the back"
                 },
                 {
@@ -503,14 +503,14 @@
               "replies": [
                 {
                   "id": "l50-r-1",
-                  "en": "Just four today - awesome, thank you!",
-                  "spokenText": "Just four today, awesome, thank you!",
+                  "en": "Just four today, thanks!",
+                  "spokenText": "Just four today, thanks!",
                   "meaning": {
-                    "en": "Unlocking a fitting room & counting items",
-                    "ja": "4点だけです。ありがとうございます、助かります！",
-                    "ne": "चार वटा मात्रै हो। हस्, थ्याङ्क यु है!",
-                    "zh": "就试 4 件。太好了，谢谢！",
-                    "ko": "오늘은 네 벌이에요. 정말 감사해요!"
+                    "en": "Just four today, thanks!",
+                    "ja": "今日は4点だけです、ありがとうございます！",
+                    "ne": "आज जम्मा चारवटा मात्र हो, धन्यवाद!",
+                    "zh": "今天就四件，谢谢！",
+                    "ko": "오늘은 네 벌만요, 감사합니다!"
                   }
                 },
                 {
@@ -711,14 +711,14 @@
               "replies": [
                 {
                   "id": "l50-r-7",
-                  "en": "Pants are true to size, jackets run snug. Want me to grab a large?",
-                  "spokenText": "Pants are true to size, jackets run snug. Want me to grab a large?",
+                  "en": "No problem! Want me to grab another size for you?",
+                  "spokenText": "No problem! Want me to grab another size for you?",
                   "meaning": {
-                    "en": "Sizing up, sizing down & picking the better fit",
-                    "ja": "パンツは標準的なサイズ感ですが、ジャケットはタイトめの作りなんです。Lサイズをお持ちしましょうか？",
-                    "ne": "प्यान्ट त साइजअनुसारै मिल्छ, ज्याकेट चाहिँ अलि कसिलो आउँछ। हजुरलाई लार्ज ल्याइदिऊँ?",
-                    "zh": "我们家裤子尺码标准，外套版型偏紧。需要我帮您拿件 L 码吗？",
-                    "ko": "바지는 정사이즈인데 재킷은 좀 타이트하게 나와요. 라지 사이즈 가져다드릴까요?"
+                    "en": "No problem! Want me to grab another size for you?",
+                    "ja": "大丈夫ですよ！別のサイズを持ってきましょうか？",
+                    "ne": "केही छैन! अर्को साइज ल्याइदिऊँ कि?",
+                    "zh": "没关系！要我帮您换个尺码拿过来吗？",
+                    "ko": "괜찮아요! 다른 사이즈로 가져다드릴까요?"
                   }
                 },
                 {
@@ -819,40 +819,39 @@
             {
               "id": "l50-c1-t3",
               "who": "Attendant",
-              "avatar": "sara",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Pants are true to size, jackets run snug. Want a large?",
-              "spokenText": "Pants are true to size, jackets run snug. Want a large?",
+              "en": "Yeah, their jackets run a little snug. Want me to grab a large?",
+              "spokenText": "Yeah, their jackets run a little snug. Want me to grab a large?",
               "highlights": [
-                "true to size",
                 "snug"
               ],
+              "avatar": "sara",
               "meaning": {
-                "en": "Pants are true to size, jackets run snug. Want a large?",
-                "ja": "パンツは標準的なサイズ感ですが、ジャケットは少しタイトめなんです。Lサイズをお持ちしましょうか？",
-                "ne": "प्यान्ट त साइजअनुसारै मिल्छ, ज्याकेट चाहिँ अलि कसिलो आउँछ। हजुरलाई लार्ज ल्याइदिऊँ?",
-                "zh": "我们家裤子尺码很准，外套版型偏紧一点。要给您拿件 L 码吗？",
-                "ko": "바지는 정사이즈인데 재킷은 좀 타이트하게 나와요. 라지로 드릴까요?"
+                "en": "Yeah, their jackets run a little snug. Want me to grab a large?",
+                "ja": "そうなんですよ、そこのジャケットはちょっと小さめなんですよね。Lサイズ持ってきましょうか？",
+                "ne": "अँ, उनीहरूको ज्याकेट अलि कसिलो नै हुन्छ। लार्ज साइज ल्याइदिऊँ?",
+                "zh": "对，他们家的夹克是有点偏修身。要我拿件L码给你试试吗？",
+                "ko": "맞아요, 거기 자켓이 좀 타이트하게 나와요. 라지 사이즈로 가져다드릴까요?"
               }
             },
             {
               "id": "l50-c1-t4",
               "who": "Minho",
-              "avatar": "dan",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Yes please! I think I need to size up to a large.",
-              "spokenText": "Yes please! I think I need to size up to a large.",
+              "en": "Yes please, I think I need to size up.",
+              "spokenText": "Yes please, I think I need to size up.",
               "highlights": [
-                "size up to a large"
+                "size up"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Yes please! I think I need to size up to a large.",
-                "ja": "はい、お願いします！やっぱりLサイズに上げたほうがよさそうです。",
-                "ne": "हुन्छ, ल्याइदिनुस् न! मलाई लार्ज साइज नै चाहिन्छ जस्तो छ।",
-                "zh": "麻烦您了！我觉得确实得换大一码试 L 码。",
-                "ko": "네, 부탁드려요! 라지로 한 치수 올려야 할 것 같아요."
+                "en": "Yes please, I think I need to size up.",
+                "ja": "はい、お願いします。ワンサイズ上げた方がよさそうです。",
+                "ne": "अँ प्लिज, एक साइज ठूलो नै चाहिन्छ जस्तो छ।",
+                "zh": "好的麻烦了，我觉得我得换大一码。",
+                "ko": "네 부탁해요, 한 사이즈 올려야 될 것 같아요."
               }
             }
           ]
@@ -972,14 +971,14 @@
               "replies": [
                 {
                   "id": "l50-r-9",
-                  "en": "Let me check in the back for you - yep, one pair left!",
-                  "spokenText": "Let me check in the back for you, yep, one pair left!",
+                  "en": "Let me check our system... yep, looks like we have one left in the back!",
+                  "spokenText": "Let me check our system... yep, looks like we have one left in the back!",
                   "meaning": {
-                    "en": "Requesting another size, color, or shoe half-size",
-                    "ja": "バックヤードの在庫を確認しますね。あ、最後の1足が残っていました！",
-                    "ne": "पछाडि स्टकमा हेरिदिन्छु है हजुर। अँ, एक जोर बाँकी रैछ!",
-                    "zh": "我帮您去仓库查一下。有货，正好还剩最后一双！",
-                    "ko": "창고에 있는지 확인해 볼게요. 네, 딱 한 켤레 남았어요!"
+                    "en": "Let me check our system... yep, looks like we have one left in the back!",
+                    "ja": "システムで見てみますね……あ、はい、バックヤードに1点だけ残ってるみたいです！",
+                    "ne": "म सिस्टममा हेर्छु है... अँ, पछाडि गोदाममा एउटा बाँकी रहेछ!",
+                    "zh": "我查一下系统……嗯，后台好像还剩一件！",
+                    "ko": "시스템으로 한번 확인해 볼게요... 네, 창고에 딱 하나 남아 있는 것 같네요!"
                   }
                 },
                 {
@@ -1037,14 +1036,14 @@
               "prompts": [
                 {
                   "id": "l50-p-8",
-                  "en": "How do those feel on your feet?",
-                  "spokenText": "How do those feel on your feet?",
+                  "en": "How do those feel?",
+                  "spokenText": "How do those feel?",
                   "meaning": {
-                    "en": "Explaining narrow shoe fit or deciding to pass",
-                    "ja": "履き心地はいかがですか？",
-                    "ne": "खुट्टामा लगाउँदा कस्तो लाग्यो हजुरलाई?",
-                    "zh": "您上脚感觉怎么样？",
-                    "ko": "신어 보시니까 어떠세요?"
+                    "en": "How do those feel?",
+                    "ja": "サイズ感とかどうですか？",
+                    "ne": "लगाउँदा कस्तो लाग्यो त?",
+                    "zh": "穿着感觉怎么样？",
+                    "ko": "착용감은 좀 어때요?"
                   }
                 }
               ],
@@ -1128,40 +1127,40 @@
               "prompts": [
                 {
                   "id": "l50-p-9",
-                  "en": "These didn't quite work out - where should I put the go-backs?",
-                  "spokenText": "These didn't quite work out, where should I put the go backs?",
+                  "en": "These didn't quite work out. Where should I leave them?",
+                  "spokenText": "These didn't quite work out. Where should I leave them?",
                   "meaning": {
-                    "en": "Handing back go-backs, hangers & missing price tags",
-                    "ja": "こちらはちょっと合わなくて。戻す服はどこに置けばいいですか？",
-                    "ne": "यी चाहिँ खासै मिलेनन्, नलिने लुगा कता राखूँ हजुर?",
-                    "zh": "这几件不太合适，不买的衣服应该放哪儿？",
-                    "ko": "이 옷들은 저한테 좀 안 맞아서요. 안 살 옷은 어디에 두면 될까요?"
+                    "en": "These didn't quite work out. Where should I leave them?",
+                    "ja": "こちらはちょっと合いませんでした。どこに置いておけばいいですか？",
+                    "ne": "यिनीहरू अलि मिलेनन्। कहाँ राखिदिऊँ?",
+                    "zh": "这几件不太合适。我放哪儿比较好？",
+                    "ko": "이건 좀 안 맞네요. 어디다 두면 될까요?"
                   }
                 },
                 {
                   "id": "l50-p-10",
-                  "en": "Also, this shirt is missing a tag - should I leave these on the hanger?",
-                  "spokenText": "Also, this shirt is missing a tag, should I leave these on the hanger?",
+                  "en": "Should I leave these on the hangers?",
+                  "spokenText": "Should I leave these on the hangers?",
                   "meaning": {
-                    "en": "Handing back go-backs, hangers & missing price tags",
-                    "ja": "あと、このシャツに値札が付いていませんでした。服はハンガーに掛けたままでいいですか？",
-                    "ne": "अनि यो सर्टमा ट्याग रैनछ, यी लुगा ह्याङ्गरमै छोडिदिऊँ?",
-                    "zh": "另外这件衬衫掉了吊牌，这些衣服需要挂在衣架上吗？",
-                    "ko": "그리고 이 셔츠는 가격표가 없던데요. 옷걸이에 걸어 두고 가면 되나요?"
+                    "en": "Should I leave these on the hangers?",
+                    "ja": "これ、ハンガーにかけたままにしておいた方がいいですか？",
+                    "ne": "यिनीहरूलाई ह्याङ्गरमै झुन्ड्याएर राखिदिऊँ?",
+                    "zh": "这些就挂在衣架上留着吗？",
+                    "ko": "이거 옷걸이에 그냥 걸어둘까요?"
                   }
                 }
               ],
               "replies": [
                 {
                   "id": "l50-r-14",
-                  "en": "Hang any go-backs right here on the hanger rack, and I'll check the tag!",
-                  "spokenText": "Hang any go backs right here on the hanger rack, and I'll check the tag!",
+                  "en": "Just leave them on the hangers and put any go-backs right on that rack.",
+                  "spokenText": "Just leave them on the hangers and put any go-backs right on that rack.",
                   "meaning": {
-                    "en": "Handing back go-backs, hangers & missing price tags",
-                    "ja": "お戻しのお品はそのままこちらのラックに掛けておいてください。タグの件も確認しておきますね！",
-                    "ne": "नलिने लुगा यतै ह्याङ्गर र्‍याकमा झुन्ड्याइदिनुस् न, म ट्याग हेरिहाल्छु!",
-                    "zh": "不买的衣服您直接挂在这个衣架杆上就行，吊牌我来查一下！",
-                    "ko": "안 사실 옷은 여기 행거에 걸어 두시면 돼요. 가격표는 제가 확인해 볼게요!"
+                    "en": "Just leave them on the hangers and put any go-backs right on that rack.",
+                    "ja": "ハンガーにかけたままで大丈夫ですので、戻すものはあちらのラックにお願いします。",
+                    "ne": "ह्याङ्गरमै राखिदिनुस् अनि नलैजाने जति त्यही र्‍याकमा राखिदिनुहोला।",
+                    "zh": "就挂在衣架上就行，不买的直接放那个架子上就好。",
+                    "ko": "옷걸이에 그대로 걸어두시고, 안 가져가실 건 바로 저 행거에 걸어두시면 돼요."
                   }
                 }
               ],
@@ -1194,11 +1193,11 @@
             "ko": "장면 02"
           },
           "setting": {
-            "en": "Fifteen minutes later in the shoe section of the same store. Carrying his large jacket, Minho walks over with Sam to try a pair of sneakers and return his go-backs.",
-            "ja": "15分後、同じお店の靴売り場です。Lサイズのジャケットを抱えたミンホは、サムと一緒にスニーカーを試着しに来て、買わないことにした服を返します。",
-            "ne": "पन्ध्र मिनेटपछि त्यही पसलको जुत्ता सेक्सनमा। आफ्नो लार्ज ज्याकेट बोकेर मिन्हो स्यामसँग स्निकर्स ट्राई गर्न अनि नलिने लुगा फिर्ता दिन आउँछन्।",
-            "zh": "15 分钟后，同一家店的鞋区。Minho 拿着选好的 L 码外套，和 Sam 走过来想试一双运动鞋，顺便把刚才试完不买的衣服还给店员。",
-            "ko": "15분 뒤 같은 매장의 신발 코너예요. 라지 사이즈 재킷을 챙긴 민호가 샘과 함께 운동화도 신어 보고 안 살 옷도 돌려주려고 직원에게 다가가고 있어요."
+            "en": "Fifteen minutes later in the shoe section of the same store. Carrying his large jacket, Minho walks over with Sam to try a pair of sneakers and drop off the clothes that did not fit.",
+            "ja": "15分後、同じ店の靴売り場にて。Lサイズのジャケットを抱えたミンホは、サムと一緒にスニーカーを試着し、合わなかった服を返しに歩いてくる。",
+            "ne": "पन्ध्र मिनेटपछि त्यही पसलको जुत्ता सेक्सनमा। लार्ज साइजको ज्याकेट बोकेर मिन्हो स्यामसँग स्नीकर्स ट्राइ गर्न र नमिलेका लुगाहरू छोड्न आउँछ।",
+            "zh": "十五分钟后，在同一家店的鞋区。民浩拿着L码的夹克，和山姆一起走过来试穿一双运动鞋，顺便把不合身的衣服放回原处。",
+            "ko": "15분 뒤 같은 매장 신발 코너. 라지 사이즈 자켓을 든 민호가 운동화를 신어보고 안 맞던 옷들도 반납하려고 샘과 함께 걸어온다."
           },
           "turns": [
             {
@@ -1223,39 +1222,39 @@
             {
               "id": "l50-c2-t2",
               "who": "Associate",
-              "avatar": "leo",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Let me check in the back - yep, one pair left!",
-              "spokenText": "Let me check in the back, yep, one pair left!",
+              "en": "Let me check the system... yep, one pair left in the back!",
+              "spokenText": "Let me check the system... yep, one pair left in the back!",
               "highlights": [
                 "in the back"
               ],
+              "avatar": "leo",
               "meaning": {
-                "en": "Let me check in the back - yep, one pair left!",
-                "ja": "バックヤードの在庫を確認しますね。あ、ちょうど1足だけ残っていました！",
-                "ne": "पछाडि स्टकमा हेरिदिन्छु है हजुर। अँ, एक जोर बाँकी रैछ!",
-                "zh": "我帮您去仓库看一下。有货，正好还剩最后一双！",
-                "ko": "창고에 있는지 확인해 볼게요. 네, 딱 한 켤레 남았어요!"
+                "en": "Let me check the system... yep, one pair left in the back!",
+                "ja": "システムを確認しますね……あ、はい、バックヤードに1足だけ残ってます！",
+                "ne": "म सिस्टममा हेर्छु है... अँ, पछाडि एक जोर बाँकी रहेछ!",
+                "zh": "我查一下系统……嗯，后台还剩最后一双！",
+                "ko": "시스템 한번 확인해 볼게요... 네, 창고에 딱 한 켤레 남아 있네요!"
               }
             },
             {
               "id": "l50-c2-t3",
               "who": "Minho",
-              "avatar": "dan",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Awesome! Also, these didn't quite work out - where should I put the go-backs?",
-              "spokenText": "Awesome! Also, these didn't quite work out, where should I put the go backs?",
+              "en": "Awesome, thanks! Also, these didn't quite work out. Where should I leave them?",
+              "spokenText": "Awesome, thanks! Also, these didn't quite work out. Where should I leave them?",
               "highlights": [
-                "these didn't quite work out - where should I put the go-backs?"
+                "these didn't quite work out"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Awesome! Also, these didn't quite work out - where should I put the go-backs?",
-                "ja": "よかったです！あと、こちらはちょっと合わなくて。戻す服はどこに置けばいいですか？",
-                "ne": "ए, गजब भयो! अनि यी चाहिँ खासै मिलेनन्, नलिने लुगा कता राखूँ?",
-                "zh": "太好了！另外这几件刚才试着不太合适，不买的衣服应该放哪儿？",
-                "ko": "좋아요! 아, 그리고 이 옷들은 저한테 좀 안 맞아서요. 안 살 옷은 어디에 두면 될까요?"
+                "en": "Awesome, thanks! Also, these didn't quite work out. Where should I leave them?",
+                "ja": "やった、ありがとうございます！あと、これらはちょっと合わなくて。どこに置いておけばいいですか？",
+                "ne": "गजब, धन्यवाद! अनि यिनीहरू चाहिँ अलि मिलेनन्। कहाँ राखिदिऊँ?",
+                "zh": "太好了，谢谢！对了，这几件不太合适。我放哪儿比较好？",
+                "ko": "오, 감사합니다! 그리고 이것들은 좀 안 맞아서요. 어디에 두면 될까요?"
               }
             },
             {
@@ -1705,16 +1704,16 @@
     },
     {
       "id": "l50-vc-4",
-      "en": "Let me see if we have an unopened pair in the back.",
-      "spokenText": "Let me see if we have an unopened pair in the back.",
+      "en": "Let me see if we have your size in the back.",
+      "spokenText": "Let me see if we have your size in the back.",
       "practiceKind": "vocab",
       "vocabWord": "in the back",
       "vocabWordSpoken": "in the back",
       "vocabShortGloss": {
-        "ja": "バックヤード・奥の在庫",
-        "ne": "पछाडिको स्टकमा",
-        "zh": "在仓库里",
-        "ko": "매장 뒤 창고에"
+        "ja": "奥の在庫室に",
+        "ne": "भित्र गोदाममा",
+        "zh": "在后面仓库",
+        "ko": "안쪽 창고에"
       },
       "vocabMeaningEn": "inside the store's back stockroom, where extra sizes are kept",
       "vocabTopicSlug": "shopping-errands",
@@ -1722,10 +1721,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Fit & Store Words",
-        "ja": "サイズ感と試着室の語彙",
-        "ne": "फिट र पसलका शब्द",
-        "zh": "尺码与试衣词汇",
-        "ko": "핏과 매장 표현"
+        "ja": "サイズ・試着単語",
+        "ne": "साइज र फिटिङ शब्द",
+        "zh": "尺码与试衣词",
+        "ko": "핏·피팅룸 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: in the back",
@@ -1736,10 +1735,10 @@
       },
       "meaning": {
         "en": "inside the store's back stockroom, where extra sizes are kept",
-        "ja": "売り場に出ていない予備のサイズなどを保管している、店舗奥のストックルーム",
-        "ne": "पसलको पछाडिपट्टिको गोदाम वा स्टक रुममा, जहाँ एक्स्ट्रा साइज राखिन्छ",
-        "zh": "指门店后方的库房，店员常去那里找备用尺码或未拆封的新品",
-        "ko": "여분 사이즈나 새 재고를 보관해 두는 매장 뒤쪽 창고를 뜻해요."
+        "ja": "店頭に出ていないサイズを保管している店舗奥の在庫室",
+        "ne": "बाहिर नराखिएको स्टक राखिने पसलपछाडिको गोदाम",
+        "zh": "店面后方存放备用尺码的仓库",
+        "ko": "매장에 진열되지 않은 사이즈를 보관하는 안쪽 창고"
       },
       "scene": "thinking-choice",
       "seed": 60,
@@ -1793,8 +1792,8 @@
       "spokenText": "How many items are you trying on today?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Just four today - awesome, thank you!",
-        "spokenText": "Just four today, awesome, thank you!"
+        "en": "Just four today, thanks!",
+        "spokenText": "Just four today, thanks!"
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1828,8 +1827,8 @@
       "spokenText": "Grab the third room on the left, what size were you looking for?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Just four today - awesome, thank you!",
-        "spokenText": "Just four today, awesome, thank you!"
+        "en": "Just four today, thanks!",
+        "spokenText": "Just four today, thanks!"
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1859,30 +1858,30 @@
     },
     {
       "id": "l50-r-1",
-      "en": "Just four today - awesome, thank you!",
-      "spokenText": "Just four today, awesome, thank you!",
+      "en": "Just four today, thanks!",
+      "spokenText": "Just four today, thanks!",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Fitting Rooms & Sizing",
-        "ja": "試着室とサイズ調整",
+        "ja": "試着室＆サイズ感",
         "ne": "फिटिङ रुम र साइज",
-        "zh": "试衣间与换码",
-        "ko": "피팅룸과 사이즈"
+        "zh": "试衣间与尺码偏瘦偏大",
+        "ko": "피팅룸·사이즈감"
       },
       "contextCue": {
         "en": "When someone says \"How many items are you trying on today?\" (Most stores lock fitting rooms until an attendant counts your hangers and unlocks one.)",
-        "ja": "「How many items are you trying on today?」と言われたときの返事（北米のお店では防犯のため試着室に鍵がかかっていることが多く、スタッフがハンガーの点数を確認してから開けてくれます。日本の感覚でそのまま入ろうとせず、まずは近くにいるスタッフに声をかけるのが基本です。）",
-        "ne": "\"How many items are you trying on today?\" भन्दा फर्काउने जवाफ (नेपालमा जस्तो सीधै भित्र पस्न मिल्दैन, विदेशका धेरैजसो पसलमा फिटिङ रुममा ताल्चा लगाइएको हुन्छ। स्टाफले तपाईंको लुगा गनेर ढोका खोलिदिएपछि मात्रै भित्र जानुस्।)",
-        "zh": "当对方说“How many items are you trying on today?”时的回应（北美很多服装店的试衣间平时都是锁着的，不像国内商场那样能直接推门进去，得先让店员清点衣架数量再帮忙开门。）",
-        "ko": "\"How many items are you trying on today?\"라고 말을 걸어왔을 때의 대답 (한국 매장과 달리 미국에서는 보통 피팅룸 문이 잠겨 있어서, 직원이 가져간 옷 개수를 세고 문을 열어 줘야 들어갈 수 있어요.)"
+        "ja": "「How many items are you trying on today?」と言われたときの返事（多くのお店では防犯のため試着室に鍵がかかっており、店員が点数を確認して開けてくれます。）",
+        "ne": "\"How many items are you trying on today?\" भन्दा फर्काउने जवाफ (प्रायः पसलमा ह्याङ्गरको संख्या गनेर स्टाफले फिटिङ रुम खोलिदिन्छन्।)",
+        "zh": "当对方说“How many items are you trying on today?”时的回应（大多数服装店试衣间平时锁着，店员清点件数后会帮你开门。）",
+        "ko": "\"How many items are you trying on today?\"라고 말을 걸어왔을 때의 대답 (대부분의 매장은 직원이 옷 개수를 세고 피팅룸 문을 열어 주는 방식이에요.)"
       },
       "meaning": {
-        "en": "Unlocking a fitting room & counting items",
-        "ja": "4点だけです。ありがとうございます、助かります！",
-        "ne": "चार वटा मात्रै हो। हस्, थ्याङ्क यु है!",
-        "zh": "就试 4 件。太好了，谢谢！",
-        "ko": "오늘은 네 벌이에요. 정말 감사해요!"
+        "en": "Just four today, thanks!",
+        "ja": "今日は4点だけです、ありがとうございます！",
+        "ne": "आज जम्मा चारवटा मात्र हो, धन्यवाद!",
+        "zh": "今天就四件，谢谢！",
+        "ko": "오늘은 네 벌만요, 감사합니다!"
       },
       "scene": "thinking-choice",
       "seed": 64,
@@ -2084,8 +2083,8 @@
       "spokenText": "I think I need to size up to a large, the medium feels snug.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Pants are true to size, jackets run snug. Want me to grab a large?",
-        "spokenText": "Pants are true to size, jackets run snug. Want me to grab a large?"
+        "en": "No problem! Want me to grab another size for you?",
+        "spokenText": "No problem! Want me to grab another size for you?"
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -2119,8 +2118,8 @@
       "spokenText": "I'm gonna size down in these jeans, they're too loose.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Pants are true to size, jackets run snug. Want me to grab a large?",
-        "spokenText": "Pants are true to size, jackets run snug. Want me to grab a large?"
+        "en": "No problem! Want me to grab another size for you?",
+        "spokenText": "No problem! Want me to grab another size for you?"
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -2150,30 +2149,30 @@
     },
     {
       "id": "l50-r-7",
-      "en": "Pants are true to size, jackets run snug. Want me to grab a large?",
-      "spokenText": "Pants are true to size, jackets run snug. Want me to grab a large?",
+      "en": "No problem! Want me to grab another size for you?",
+      "spokenText": "No problem! Want me to grab another size for you?",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Fitting Rooms & Sizing",
-        "ja": "試着室とサイズ調整",
+        "ja": "試着室＆サイズ感",
         "ne": "फिटिङ रुम र साइज",
-        "zh": "试衣间与换码",
-        "ko": "피팅룸과 사이즈"
+        "zh": "试衣间与尺码偏瘦偏大",
+        "ko": "피팅룸·사이즈감"
       },
       "contextCue": {
         "en": "When someone says \"I think I need to size up to a large - the medium feels snug.\" (\"Pants\" always means outer trousers (not underwear), and \"one-size\" replaces \"free size.\")",
-        "ja": "「I think I need to size up to a large - the medium feels snug.」と言われたときの返事（アメリカ英語で \"Pants\" は下着ではなくズボンのことを指します。また、日本でよく聞く「フリーサイズ」は和製英語なので、英語では free size ではなく \"one-size\" を使いましょう。）",
-        "ne": "\"I think I need to size up to a large - the medium feels snug.\" भन्दा फर्काउने जवाफ (अमेरिकी अङ्ग्रेजीमा \"Pants\" भन्नाले सधैँ बाहिर लगाउने प्यान्ट नै बुझिन्छ, भित्री लुगा होइन। अनि नेपालमा चल्ने \"free size\" को साटो त्यहाँ \"one-size\" भन्ने चलन छ।)",
-        "zh": "当对方说“I think I need to size up to a large - the medium feels snug.”时的回应（美式英语里“Pants”永远指外穿的长裤，不是内裤；另外国内常见的“均码”别说成“free size”，英语门店里用的是“one-size”。）",
-        "ko": "\"I think I need to size up to a large - the medium feels snug.\"라고 말을 걸어왔을 때의 대답 (미국 영어에서 Pants는 속옷이 아니라 겉에 입는 바지를 뜻해요. 한국에서 자주 쓰는 '프리사이즈'도 영어에서는 free size가 아니라 \"one-size\"라고 말해요.)"
+        "ja": "「I think I need to size up to a large - the medium feels snug.」と言われたときの返事（外に履くズボンは常に pants（下着は underwear）、フリーサイズは one-size と言います。）",
+        "ne": "\"I think I need to size up to a large - the medium feels snug.\" भन्दा फर्काउने जवाफ (बाहिर लगाउने पाइन्टलाई pants भनिन्छ र 'free size' को सट्टा one-size प्रयोग गरिन्छ।)",
+        "zh": "当对方说“I think I need to size up to a large - the medium feels snug.”时的回应（pants 指外穿长裤（内裤叫 underwear），“均码”用 one-size，不要说 free size。）",
+        "ko": "\"I think I need to size up to a large - the medium feels snug.\"라고 말을 걸어왔을 때의 대답 (pants는 항상 겉에 입는 바지를 뜻하고, '프리 사이즈'는 one-size라고 말해요.)"
       },
       "meaning": {
-        "en": "Sizing up, sizing down & picking the better fit",
-        "ja": "パンツは標準的なサイズ感ですが、ジャケットはタイトめの作りなんです。Lサイズをお持ちしましょうか？",
-        "ne": "प्यान्ट त साइजअनुसारै मिल्छ, ज्याकेट चाहिँ अलि कसिलो आउँछ। हजुरलाई लार्ज ल्याइदिऊँ?",
-        "zh": "我们家裤子尺码标准，外套版型偏紧。需要我帮您拿件 L 码吗？",
-        "ko": "바지는 정사이즈인데 재킷은 좀 타이트하게 나와요. 라지 사이즈 가져다드릴까요?"
+        "en": "No problem! Want me to grab another size for you?",
+        "ja": "大丈夫ですよ！別のサイズを持ってきましょうか？",
+        "ne": "केही छैन! अर्को साइज ल्याइदिऊँ कि?",
+        "zh": "没关系！要我帮您换个尺码拿过来吗？",
+        "ko": "괜찮아요! 다른 사이즈로 가져다드릴까요?"
       },
       "scene": "thinking-choice",
       "seed": 73,
@@ -2216,8 +2215,8 @@
       "spokenText": "Could I try these sneakers in an eight and a half?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Let me check in the back for you - yep, one pair left!",
-        "spokenText": "Let me check in the back for you, yep, one pair left!"
+        "en": "Let me check our system... yep, looks like we have one left in the back!",
+        "spokenText": "Let me check our system... yep, looks like we have one left in the back!"
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2251,8 +2250,8 @@
       "spokenText": "Do you happen to have this shirt in a medium, or in blue or black?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Let me check in the back for you - yep, one pair left!",
-        "spokenText": "Let me check in the back for you, yep, one pair left!"
+        "en": "Let me check our system... yep, looks like we have one left in the back!",
+        "spokenText": "Let me check our system... yep, looks like we have one left in the back!"
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2282,30 +2281,30 @@
     },
     {
       "id": "l50-r-9",
-      "en": "Let me check in the back for you - yep, one pair left!",
-      "spokenText": "Let me check in the back for you, yep, one pair left!",
+      "en": "Let me check our system... yep, looks like we have one left in the back!",
+      "spokenText": "Let me check our system... yep, looks like we have one left in the back!",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Half-Sizes & Go-Backs",
-        "ja": "ハーフサイズと服の返却",
-        "ne": "आधा साइज र फिर्ता लुगा",
-        "zh": "半码与归还衣物",
-        "ko": "반 사이즈와 옷 반납"
+        "ja": "靴のサイズ＆返却ラック",
+        "ne": "हाफ-साइज र गो-ब्याक्स",
+        "zh": "半码试鞋与退挂衣物",
+        "ko": "반 사이즈·고백스 반납"
       },
       "contextCue": {
         "en": "When someone says \"Could I try these sneakers in an eight and a half?\" (Shoe half-sizes like 8.5 are spoken \"eight and a half\" - never \"eight point five.\")",
-        "ja": "「Could I try these sneakers in an eight and a half?」と言われたときの返事（日本では「26.5（てんご）」と小数点で読みますが、英語で 8.5 のような靴のハーフサイズを言うときは eight point five ではなく \"eight and a half\" と読み上げるのが定番です。）",
-        "ne": "\"Could I try these sneakers in an eight and a half?\" भन्दा फर्काउने जवाफ (नेपालमा दशमलव पढ्ने बानीले ८.५ लाई \"eight point five\" भन्न मन लाग्छ, तर जुत्ता पसलमा सधैँ \"eight and a half\" भन्नुस्।)",
-        "zh": "当对方说“Could I try these sneakers in an eight and a half?”时的回应（用英语报鞋子的半码时，比如 8.5 码，要说成“eight and a half”，千万别按小数点读成“eight point five”。）",
-        "ko": "\"Could I try these sneakers in an eight and a half?\"라고 말을 걸어왔을 때의 대답 (8.5 같은 신발 반 사이즈는 소수점처럼 eight point five라고 읽지 않고, 꼭 \"eight and a half\"라고 말해요.)"
+        "ja": "「Could I try these sneakers in an eight and a half?」と言われたときの返事（靴の 8.5 は eight point five ではなく eight and a half と発音します。）",
+        "ne": "\"Could I try these sneakers in an eight and a half?\" भन्दा फर्काउने जवाफ (जुत्ताको ८.५ साइजलाई \"eight point five\" नभई \"eight and a half\" भनिन्छ।)",
+        "zh": "当对方说“Could I try these sneakers in an eight and a half?”时的回应（鞋码 8.5 口语读作“eight and a half”，不说“eight point five”。）",
+        "ko": "\"Could I try these sneakers in an eight and a half?\"라고 말을 걸어왔을 때의 대답 (신발 8.5 사이즈는 \"eight point five\"가 아니라 \"eight and a half\"로 읽어요.)"
       },
       "meaning": {
-        "en": "Requesting another size, color, or shoe half-size",
-        "ja": "バックヤードの在庫を確認しますね。あ、最後の1足が残っていました！",
-        "ne": "पछाडि स्टकमा हेरिदिन्छु है हजुर। अँ, एक जोर बाँकी रैछ!",
-        "zh": "我帮您去仓库查一下。有货，正好还剩最后一双！",
-        "ko": "창고에 있는지 확인해 볼게요. 네, 딱 한 켤레 남았어요!"
+        "en": "Let me check our system... yep, looks like we have one left in the back!",
+        "ja": "システムで見てみますね……あ、はい、バックヤードに1点だけ残ってるみたいです！",
+        "ne": "म सिस्टममा हेर्छु है... अँ, पछाडि गोदाममा एउटा बाँकी रहेछ!",
+        "zh": "我查一下系统……嗯，后台好像还剩一件！",
+        "ko": "시스템으로 한번 확인해 볼게요... 네, 창고에 딱 하나 남아 있는 것 같네요!"
       },
       "scene": "thinking-choice",
       "seed": 77,
@@ -2344,8 +2343,8 @@
     },
     {
       "id": "l50-p-8",
-      "en": "How do those feel on your feet?",
-      "spokenText": "How do those feel on your feet?",
+      "en": "How do those feel?",
+      "spokenText": "How do those feel?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "The length is good, but these shoes feel a little narrow.",
@@ -2354,24 +2353,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Half-Sizes & Go-Backs",
-        "ja": "ハーフサイズと服の返却",
-        "ne": "आधा साइज र फिर्ता लुगा",
-        "zh": "半码与归还衣物",
-        "ko": "반 사이즈와 옷 반납"
+        "ja": "靴のサイズ＆返却ラック",
+        "ne": "हाफ-साइज र गो-ब्याक्स",
+        "zh": "半码试鞋与退挂衣物",
+        "ko": "반 사이즈·고백스 반납"
       },
       "contextCue": {
         "en": "Explaining narrow shoe fit or deciding to pass",
-        "ja": "靴の幅が狭いとき・見送るときの返し",
-        "ne": "जुत्ता साँघुरो भएको बताउने वा नकिन्ने भन्ने",
-        "zh": "说明鞋子偏窄或礼貌表示先不买",
-        "ko": "발볼이 좁을 때 말하기와 구매 보류하기"
+        "ja": "靴幅が狭いときや、いったん見送るときの返し",
+        "ne": "जुत्ता साँघुरो लाग्दा वा सोचेर पछि किन्छु भन्दा",
+        "zh": "说明鞋子偏窄或礼貌决定暂不购买",
+        "ko": "발볼이 좁다고 말하거나 정중히 보류하기"
       },
       "meaning": {
-        "en": "Explaining narrow shoe fit or deciding to pass",
-        "ja": "履き心地はいかがですか？",
-        "ne": "खुट्टामा लगाउँदा कस्तो लाग्यो हजुरलाई?",
-        "zh": "您上脚感觉怎么样？",
-        "ko": "신어 보시니까 어떠세요?"
+        "en": "How do those feel?",
+        "ja": "サイズ感とかどうですか？",
+        "ne": "लगाउँदा कस्तो लाग्यो त?",
+        "zh": "穿着感觉怎么样？",
+        "ko": "착용감은 좀 어때요?"
       },
       "scene": "thinking-choice",
       "seed": 79,
@@ -2472,34 +2471,34 @@
     },
     {
       "id": "l50-p-9",
-      "en": "These didn't quite work out - where should I put the go-backs?",
-      "spokenText": "These didn't quite work out, where should I put the go backs?",
+      "en": "These didn't quite work out. Where should I leave them?",
+      "spokenText": "These didn't quite work out. Where should I leave them?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Hang any go-backs right here on the hanger rack, and I'll check the tag!",
-        "spokenText": "Hang any go backs right here on the hanger rack, and I'll check the tag!"
+        "en": "Just leave them on the hangers and put any go-backs right on that rack.",
+        "spokenText": "Just leave them on the hangers and put any go-backs right on that rack."
       },
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Half-Sizes & Go-Backs",
-        "ja": "ハーフサイズと服の返却",
-        "ne": "आधा साइज र फिर्ता लुगा",
-        "zh": "半码与归还衣物",
-        "ko": "반 사이즈와 옷 반납"
+        "ja": "靴のサイズ＆返却ラック",
+        "ne": "हाफ-साइज र गो-ब्याक्स",
+        "zh": "半码试鞋与退挂衣物",
+        "ko": "반 사이즈·고백스 반납"
       },
       "contextCue": {
         "en": "Handing back go-backs, hangers & missing price tags - Staff never expect you to buy everything you try on - returning go-backs with a smile is completely normal.",
-        "ja": "買わない服・ハンガー・タグなしを返す（せっかく出してもらったのに買わないと申し訳ない気持ちになりますが、海外のスタッフは試着した服を全部買う前提で接客していません。「すみません」と謝るより、笑顔でお礼を言って返すほうが自然です。）",
-        "ne": "फिर्ता लुगा, ह्याङ्गर र छुटेको ट्यागबारे सोध्ने (ट्राई गरेको सबै लुगा किन्नैपर्छ भन्ने स्टाफले कहिल्यै सोचेका हुँदैनन्। नमिलेको लुगा हाँसेर फिर्ता दिनु पसलमा एकदमै नर्मल कुरा हो, त्यसैले अलिकति पनि संकोच नमान्नुस्।)",
-        "zh": "归还不买的衣物、问衣架与掉吊牌（店员压根不会指望你试的每件都买下来，不合适就笑着把不买的衣服还给他们，在当地门店里再平常不过了。）",
-        "ko": "안 살 옷 반납과 옷걸이, 가격표 문의 (입어 본 옷을 안 산다고 미안해할 필요 전혀 없어요. 직원들도 당연히 여기니, 웃으면서 가볍게 감사 인사를 건네고 \"go-backs\"를 돌려주면 돼요.)"
+        "ja": "買わない服の返却ラックやハンガー・値札なしの確認（試着した服を全部買う必要はありません。\"These didn't quite work out\" と笑顔で戻すのが普通です。）",
+        "ne": "गो-ब्याक्स, ह्याङ्गर र ट्याग छुटेको सामानबारे सोध्दा (ट्राई गरेको जति सबै किन्नैपर्छ भन्ने हुँदैन - मुस्कानसाथ गो-ब्याक्स फर्काउनु एकदम सामान्य हो।)",
+        "zh": "询问退挂位置、衣架处理与缺少价签的商品（试穿后不买完全正常，礼貌微笑把衣服挂回返还架就好。）",
+        "ko": "고백스 반납, 옷걸이 정리 & 가격표 없을 때 묻기 (입어 본 옷을 다 살 필요는 없어요. 웃으면서 고백스 거치대에 걸어 두면 지극히 자연스러워요.)"
       },
       "meaning": {
-        "en": "Handing back go-backs, hangers & missing price tags",
-        "ja": "こちらはちょっと合わなくて。戻す服はどこに置けばいいですか？",
-        "ne": "यी चाहिँ खासै मिलेनन्, नलिने लुगा कता राखूँ हजुर?",
-        "zh": "这几件不太合适，不买的衣服应该放哪儿？",
-        "ko": "이 옷들은 저한테 좀 안 맞아서요. 안 살 옷은 어디에 두면 될까요?"
+        "en": "These didn't quite work out. Where should I leave them?",
+        "ja": "こちらはちょっと合いませんでした。どこに置いておけばいいですか？",
+        "ne": "यिनीहरू अलि मिलेनन्। कहाँ राखिदिऊँ?",
+        "zh": "这几件不太合适。我放哪儿比较好？",
+        "ko": "이건 좀 안 맞네요. 어디다 두면 될까요?"
       },
       "scene": "thinking-choice",
       "seed": 83,
@@ -2507,34 +2506,34 @@
     },
     {
       "id": "l50-p-10",
-      "en": "Also, this shirt is missing a tag - should I leave these on the hanger?",
-      "spokenText": "Also, this shirt is missing a tag, should I leave these on the hanger?",
+      "en": "Should I leave these on the hangers?",
+      "spokenText": "Should I leave these on the hangers?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Hang any go-backs right here on the hanger rack, and I'll check the tag!",
-        "spokenText": "Hang any go backs right here on the hanger rack, and I'll check the tag!"
+        "en": "Just leave them on the hangers and put any go-backs right on that rack.",
+        "spokenText": "Just leave them on the hangers and put any go-backs right on that rack."
       },
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Half-Sizes & Go-Backs",
-        "ja": "ハーフサイズと服の返却",
-        "ne": "आधा साइज र फिर्ता लुगा",
-        "zh": "半码与归还衣物",
-        "ko": "반 사이즈와 옷 반납"
+        "ja": "靴のサイズ＆返却ラック",
+        "ne": "हाफ-साइज र गो-ब्याक्स",
+        "zh": "半码试鞋与退挂衣物",
+        "ko": "반 사이즈·고백스 반납"
       },
       "contextCue": {
         "en": "Handing back go-backs, hangers & missing price tags - Staff never expect you to buy everything you try on - returning go-backs with a smile is completely normal.",
-        "ja": "買わない服・ハンガー・タグなしを返す（せっかく出してもらったのに買わないと申し訳ない気持ちになりますが、海外のスタッフは試着した服を全部買う前提で接客していません。「すみません」と謝るより、笑顔でお礼を言って返すほうが自然です。）",
-        "ne": "फिर्ता लुगा, ह्याङ्गर र छुटेको ट्यागबारे सोध्ने (ट्राई गरेको सबै लुगा किन्नैपर्छ भन्ने स्टाफले कहिल्यै सोचेका हुँदैनन्। नमिलेको लुगा हाँसेर फिर्ता दिनु पसलमा एकदमै नर्मल कुरा हो, त्यसैले अलिकति पनि संकोच नमान्नुस्।)",
-        "zh": "归还不买的衣物、问衣架与掉吊牌（店员压根不会指望你试的每件都买下来，不合适就笑着把不买的衣服还给他们，在当地门店里再平常不过了。）",
-        "ko": "안 살 옷 반납과 옷걸이, 가격표 문의 (입어 본 옷을 안 산다고 미안해할 필요 전혀 없어요. 직원들도 당연히 여기니, 웃으면서 가볍게 감사 인사를 건네고 \"go-backs\"를 돌려주면 돼요.)"
+        "ja": "買わない服の返却ラックやハンガー・値札なしの確認（試着した服を全部買う必要はありません。\"These didn't quite work out\" と笑顔で戻すのが普通です。）",
+        "ne": "गो-ब्याक्स, ह्याङ्गर र ट्याग छुटेको सामानबारे सोध्दा (ट्राई गरेको जति सबै किन्नैपर्छ भन्ने हुँदैन - मुस्कानसाथ गो-ब्याक्स फर्काउनु एकदम सामान्य हो।)",
+        "zh": "询问退挂位置、衣架处理与缺少价签的商品（试穿后不买完全正常，礼貌微笑把衣服挂回返还架就好。）",
+        "ko": "고백스 반납, 옷걸이 정리 & 가격표 없을 때 묻기 (입어 본 옷을 다 살 필요는 없어요. 웃으면서 고백스 거치대에 걸어 두면 지극히 자연스러워요.)"
       },
       "meaning": {
-        "en": "Handing back go-backs, hangers & missing price tags",
-        "ja": "あと、このシャツに値札が付いていませんでした。服はハンガーに掛けたままでいいですか？",
-        "ne": "अनि यो सर्टमा ट्याग रैनछ, यी लुगा ह्याङ्गरमै छोडिदिऊँ?",
-        "zh": "另外这件衬衫掉了吊牌，这些衣服需要挂在衣架上吗？",
-        "ko": "그리고 이 셔츠는 가격표가 없던데요. 옷걸이에 걸어 두고 가면 되나요?"
+        "en": "Should I leave these on the hangers?",
+        "ja": "これ、ハンガーにかけたままにしておいた方がいいですか？",
+        "ne": "यिनीहरूलाई ह्याङ्गरमै झुन्ड्याएर राखिदिऊँ?",
+        "zh": "这些就挂在衣架上留着吗？",
+        "ko": "이거 옷걸이에 그냥 걸어둘까요?"
       },
       "scene": "thinking-choice",
       "seed": 84,
@@ -2542,30 +2541,30 @@
     },
     {
       "id": "l50-r-14",
-      "en": "Hang any go-backs right here on the hanger rack, and I'll check the tag!",
-      "spokenText": "Hang any go backs right here on the hanger rack, and I'll check the tag!",
+      "en": "Just leave them on the hangers and put any go-backs right on that rack.",
+      "spokenText": "Just leave them on the hangers and put any go-backs right on that rack.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Half-Sizes & Go-Backs",
-        "ja": "ハーフサイズと服の返却",
-        "ne": "आधा साइज र फिर्ता लुगा",
-        "zh": "半码与归还衣物",
-        "ko": "반 사이즈와 옷 반납"
+        "ja": "靴のサイズ＆返却ラック",
+        "ne": "हाफ-साइज र गो-ब्याक्स",
+        "zh": "半码试鞋与退挂衣物",
+        "ko": "반 사이즈·고백스 반납"
       },
       "contextCue": {
         "en": "When someone says \"These didn't quite work out - where should I put the go-backs?\" (Staff never expect you to buy everything you try on - returning go-backs with a smile is completely normal.)",
-        "ja": "「These didn't quite work out - where should I put the go-backs?」と言われたときの返事（せっかく出してもらったのに買わないと申し訳ない気持ちになりますが、海外のスタッフは試着した服を全部買う前提で接客していません。「すみません」と謝るより、笑顔でお礼を言って返すほうが自然です。）",
-        "ne": "\"These didn't quite work out - where should I put the go-backs?\" भन्दा फर्काउने जवाफ (ट्राई गरेको सबै लुगा किन्नैपर्छ भन्ने स्टाफले कहिल्यै सोचेका हुँदैनन्। नमिलेको लुगा हाँसेर फिर्ता दिनु पसलमा एकदमै नर्मल कुरा हो, त्यसैले अलिकति पनि संकोच नमान्नुस्।)",
-        "zh": "当对方说“These didn't quite work out - where should I put the go-backs?”时的回应（店员压根不会指望你试的每件都买下来，不合适就笑着把不买的衣服还给他们，在当地门店里再平常不过了。）",
-        "ko": "\"These didn't quite work out - where should I put the go-backs?\"라고 말을 걸어왔을 때의 대답 (입어 본 옷을 안 산다고 미안해할 필요 전혀 없어요. 직원들도 당연히 여기니, 웃으면서 가볍게 감사 인사를 건네고 \"go-backs\"를 돌려주면 돼요.)"
+        "ja": "「These didn't quite work out - where should I put the go-backs?」と言われたときの返事（試着した服を全部買う必要はありません。\"These didn't quite work out\" と笑顔で戻すのが普通です。）",
+        "ne": "\"These didn't quite work out - where should I put the go-backs?\" भन्दा फर्काउने जवाफ (ट्राई गरेको जति सबै किन्नैपर्छ भन्ने हुँदैन - मुस्कानसाथ गो-ब्याक्स फर्काउनु एकदम सामान्य हो।)",
+        "zh": "当对方说“These didn't quite work out - where should I put the go-backs?”时的回应（试穿后不买完全正常，礼貌微笑把衣服挂回返还架就好。）",
+        "ko": "\"These didn't quite work out - where should I put the go-backs?\"라고 말을 걸어왔을 때의 대답 (입어 본 옷을 다 살 필요는 없어요. 웃으면서 고백스 거치대에 걸어 두면 지극히 자연스러워요.)"
       },
       "meaning": {
-        "en": "Handing back go-backs, hangers & missing price tags",
-        "ja": "お戻しのお品はそのままこちらのラックに掛けておいてください。タグの件も確認しておきますね！",
-        "ne": "नलिने लुगा यतै ह्याङ्गर र्‍याकमा झुन्ड्याइदिनुस् न, म ट्याग हेरिहाल्छु!",
-        "zh": "不买的衣服您直接挂在这个衣架杆上就行，吊牌我来查一下！",
-        "ko": "안 사실 옷은 여기 행거에 걸어 두시면 돼요. 가격표는 제가 확인해 볼게요!"
+        "en": "Just leave them on the hangers and put any go-backs right on that rack.",
+        "ja": "ハンガーにかけたままで大丈夫ですので、戻すものはあちらのラックにお願いします。",
+        "ne": "ह्याङ्गरमै राखिदिनुस् अनि नलैजाने जति त्यही र्‍याकमा राखिदिनुहोला।",
+        "zh": "就挂在衣架上就行，不买的直接放那个架子上就好。",
+        "ko": "옷걸이에 그대로 걸어두시고, 안 가져가실 건 바로 저 행거에 걸어두시면 돼요."
       },
       "scene": "thinking-choice",
       "seed": 85,

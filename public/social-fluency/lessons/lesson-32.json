@@ -308,8 +308,8 @@
                     "zh": "精力彻底耗光，急需好好休息。",
                     "ko": "기운이 완전히 빠져서 휴식이 꼭 필요한 상태예요."
                   },
-                  "example": "I'm completely exhausted after tossing all night.",
-                  "exampleSpokenText": "I'm completely exhausted after tossing all night.",
+                  "example": "I'm completely exhausted after tossing and turning all night.",
+                  "exampleSpokenText": "I'm completely exhausted after tossing and turning all night.",
                   "exampleUnderline": "exhausted"
                 },
                 {
@@ -982,14 +982,14 @@
                 },
                 {
                   "id": "l32-p-5",
-                  "en": "Craving anything specific, or just feeling snacky?",
-                  "spokenText": "Craving anything specific, or just feeling snacky?",
+                  "en": "Want to grab food soon, or wait a little longer?",
+                  "spokenText": "Want to grab food soon, or wait a little longer?",
                   "meaning": {
-                    "en": "Checking if someone wants food & answering with zero pressure",
-                    "ja": "何か食べたいものある？それとも軽くつまみたい感じ？",
-                    "ne": "खास केही खाने तलतल लागिराछ कि हल्का खाजा मात्रै खाने मुडमा छौ?",
-                    "zh": "有特别想吃的吗，还是就有点嘴馋想垫两口？",
-                    "ko": "딱 먹고 싶은 거 있어, 아니면 그냥 입만 좀 심심해?"
+                    "en": "Want to grab food soon, or wait a little longer?",
+                    "ja": "そろそろご飯にする？それとももうちょっと待つ？",
+                    "ne": "एकछिनमा खाने कुरा मगाउने कि अलि बेर कुर्ने?",
+                    "zh": "要快点点吃的吗，还是再等会儿？",
+                    "ko": "이제 뭐 좀 먹을래, 아니면 조금 더 있다 먹을까?"
                   }
                 }
               ],
@@ -1251,69 +1251,69 @@
             "ko": "장면 02"
           },
           "setting": {
-            "en": "A few hours later after wrapping up work. Mei and Sam stop by a neighborhood spot for an early dinner, grab a table, and Sam steps to the restroom while Mei orders waters.",
-            "ja": "数時間後、仕事を終えたメイとサムは近所のお店で早めの夕食をとることにします。席に着き、サムがお手洗いへ行くあいだにメイがお水を頼む場面です。",
-            "ne": "केही घण्टापछि अफिसको काम सकेर। मेई र साम नजिकैको एउटा रेस्टुरेन्टमा बेलुकीको खाना खान पस्छन्, टेबलमा बसेपछि साम एकछिन रेस्टरुम जान्छन् र मेई पानी अर्डर गर्छिन्।",
-            "zh": "几小时后忙完下班。Mei 和 Sam 找了家附近的小馆子早早吃顿晚饭，刚落座，Sam 去趟洗手间，Mei 先帮两人要水。",
-            "ko": "몇 시간 뒤 퇴근한 메이랑 샘이 이른 저녁을 먹으러 동네 식당에 들렀어요. 자리를 잡자마자 샘은 화장실에 다녀오고, 메이는 물을 주문해요."
+            "en": "After wrapping up work, Mei and Sam stop by a casual neighborhood spot. They claim a table, decide to order food, and Sam steps to the restroom while Mei grabs waters.",
+            "ja": "仕事終わり、メイとサムは近所のカジュアルなお店へ。席を確保して食事を頼むことにし、メイがお水を取ってくる間にサムはトイレへ向かう。",
+            "ne": "काम सकेपछि मेई र साम टोलकै एउटा सामान्य रेस्टुरेन्टमा पस्छन्। दुवैले एउटा टेबल रोज्छन्, खाना अर्डर गर्ने निधो गर्छन्, अनि मेई पानी लिन जाँदा साम बाथरुम जान्छन्।",
+            "zh": "下班后，梅和山姆去了家附近的休闲小馆。两人占好位子决定点餐，山姆去洗手间，梅去拿水。",
+            "ko": "일을 마친 메이와 샘은 동네의 캐주얼한 식당에 들른다. 자리를 잡고 음식을 시키기로 한 뒤, 메이가 물을 챙기는 동안 샘은 화장실에 다녀온다."
           },
           "turns": [
             {
               "id": "l32-c2-t1",
               "who": "Sam",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Are you getting hungry, or good for a bit?",
-              "spokenText": "Are you getting hungry, or good for a bit?",
+              "en": "Let's grab this table. Are you getting hungry, or good for a bit?",
+              "spokenText": "Let's grab this table. Are you getting hungry, or good for a bit?",
               "highlights": [
                 "Are you getting hungry, or good for a bit?"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Are you getting hungry, or good for a bit?",
-                "ja": "そろそろお腹すいてきましたか？それともまだ大丈夫ですか？",
-                "ne": "हजुरलाई भोक लाग्न थाल्यो कि अलि बेर चल्छ?",
-                "zh": "你有点饿了吗，还是还能再等会儿？",
-                "ko": "슬슬 배고파요, 아니면 조금 더 있다 먹어도 괜찮아요?"
+                "en": "Let's grab this table. Are you getting hungry, or good for a bit?",
+                "ja": "ここの席にしよう。お腹すいてきた？まだ平気？",
+                "ne": "यही टेबलमा बसौँ। तिमीलाई भोक लागिसक्यो कि अलि बेर चल्छ?",
+                "zh": "咱们就坐这桌吧。你饿了吗，还是还能再扛会儿？",
+                "ko": "여기 자리 잡자. 배고파, 아니면 좀 괜찮아?"
               }
             },
             {
               "id": "l32-c2-t2",
               "who": "Mei",
-              "avatar": "emma",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Honestly, I could eat whenever - I'm starving!",
-              "spokenText": "Honestly, I could eat whenever, I'm starving!",
+              "en": "I could definitely eat. I barely had lunch, so I'm starving!",
+              "spokenText": "I could definitely eat. I barely had lunch, so I'm starving!",
               "highlights": [
-                "Honestly, I could eat whenever",
+                "I could definitely eat",
                 "I'm starving"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Honestly, I could eat whenever - I'm starving!",
-                "ja": "正直、いつでも食べられます！もうお腹ペコペコなんです。",
-                "ne": "साँच्चै भन्दा जहिले खाए नि हुन्छ, मलाई त साह्रै भोक लागिसक्यो!",
-                "zh": "说实话，我什么时候吃都行，我都快饿扁了！",
-                "ko": "솔직히 저는 아무 때나 먹어도 좋아요. 배고파 죽겠어요!"
+                "en": "I could definitely eat. I barely had lunch, so I'm starving!",
+                "ja": "もう全然食べられる。お昼ほとんど食べてないから、お腹ペコペコ！",
+                "ne": "म त खान सक्छु मज्जाले। दिउँसो खासै केही खाइनँ, भोकले त मरिसकेँ!",
+                "zh": "肯定能吃啊。中午几乎没怎么吃，饿死我了！",
+                "ko": "당연히 먹을 수 있지. 점심을 거의 못 먹어서 배고파 죽겠어!"
               }
             },
             {
               "id": "l32-c2-t3",
               "who": "Sam",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Let's sit here! Excuse me one sec, I'm gonna run to the restroom.",
-              "spokenText": "Let's sit here! Excuse me one sec, I'm gonna run to the restroom.",
+              "en": "Same! Excuse me one sec, I'm gonna run to the restroom real quick.",
+              "spokenText": "Same! Excuse me one sec, I'm gonna run to the restroom real quick.",
               "highlights": [
-                "I'm gonna run to the restroom"
+                "Excuse me one sec, I'm gonna run to the restroom real quick."
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Let's sit here! Excuse me one sec, I'm gonna run to the restroom.",
-                "ja": "ここに座りましょう！ちょっとすみません、先にお手洗いに行ってきますね。",
-                "ne": "यहीँ बसौँ न! एकैछिन है, म रेस्टरुम गएर आइहाल्छु।",
-                "zh": "咱们坐这儿吧！稍等我一下，我去趟洗手间。",
-                "ko": "여기 앉아요! 잠깐만 실례할게요. 화장실 좀 다녀올게요."
+                "en": "Same! Excuse me one sec, I'm gonna run to the restroom real quick.",
+                "ja": "私も！ちょっとごめん、さっとトイレ行ってくるね。",
+                "ne": "म पनि त्यस्तै छु! एकछिन है, म छिट्टै बाथरुम गएर आउँछु।",
+                "zh": "我也是！等我一下，我快去快回趟洗手间。",
+                "ko": "나도! 잠깐만, 나 화장실 얼른 다녀올게."
               }
             },
             {
@@ -1637,15 +1637,15 @@
     },
     {
       "id": "l32-vp-8",
-      "en": "I'm completely exhausted after tossing all night.",
-      "spokenText": "I'm completely exhausted after tossing all night.",
+      "en": "I'm completely exhausted after tossing and turning all night.",
+      "spokenText": "I'm completely exhausted after tossing and turning all night.",
       "practiceKind": "vocab",
       "vocabWord": "exhausted",
       "vocabWordSpoken": "exhausted",
       "vocabShortGloss": {
-        "ja": "くたくた",
-        "ne": "थाकेर लखतरान",
-        "zh": "精疲力尽的；累坏了",
+        "ja": "へとへと・疲れ果てた",
+        "ne": "साह्रै थाकेको",
+        "zh": "筋疲力尽",
         "ko": "기진맥진한"
       },
       "vocabMeaningEn": "completely drained of energy and needing rest",
@@ -1654,10 +1654,10 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Energy & Hunger Words",
-        "ja": "空腹と疲れの単語",
-        "ne": "भोक र इनर्जीका शब्द",
-        "zh": "饥饿与精力词汇",
-        "ko": "체력·배고픔 단어"
+        "ja": "空腹・エネルギー単語",
+        "ne": "भोक र ऊर्जा शब्द",
+        "zh": "饥渴与精力词",
+        "ko": "배고픔·에너지 단어"
       },
       "contextCue": {
         "en": "Menu & Key Word: exhausted",
@@ -1668,10 +1668,10 @@
       },
       "meaning": {
         "en": "completely drained of energy and needing rest",
-        "ja": "体力がすっかり底をついて、とにかく休みたいほど疲れ切った状態です。",
-        "ne": "शरीरको सारा तागत सकिएर एकदमै आराम चाहिएको अवस्था।",
-        "zh": "精力彻底耗光，急需好好休息。",
-        "ko": "기운이 완전히 빠져서 휴식이 꼭 필요한 상태예요."
+        "ja": "体力が完全に切れて、ゆっくり休みが必要なほど疲れた状態",
+        "ne": "ऊर्जा पूरै सकिएर आराम चाहिएको अवस्था",
+        "zh": "体力或精力彻底耗尽、急需休息的状态",
+        "ko": "기력이 완전히 바닥나 푹 쉬어야 할 만큼 지친 상태"
       },
       "scene": "home-living",
       "seed": 39,
@@ -2298,8 +2298,8 @@
     },
     {
       "id": "l32-p-5",
-      "en": "Craving anything specific, or just feeling snacky?",
-      "spokenText": "Craving anything specific, or just feeling snacky?",
+      "en": "Want to grab food soon, or wait a little longer?",
+      "spokenText": "Want to grab food soon, or wait a little longer?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Honestly, I could eat whenever!",
@@ -2308,24 +2308,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Hunger & Restroom Breaks",
-        "ja": "空腹とトイレ休憩",
-        "ne": "भोक र रेस्टरुम ब्रेक",
-        "zh": "吃喝与去洗手间",
-        "ko": "배고픔과 화장실"
+        "ja": "空腹とお手洗い休憩",
+        "ne": "भोक र रेस्टरूम ब्रेक",
+        "zh": "饥渴与去洗手间",
+        "ko": "배고픔과 화장실 자리 비움"
       },
       "contextCue": {
         "en": "Checking if someone wants food & answering with zero pressure - \"I could eat\" and \"I could eat whenever\" let you say yes to food without sounding pushy.",
-        "ja": "お腹のすき具合を気軽に聞き合う（\"I could eat\", \"I could eat whenever\" は、日本語の「そろそろ食べてもいいかも」「いつでも大丈夫だよ」に近い表現です。直接的に「お腹すいた」と言うより押しつけ感がなく、相手のペースに合わせやすい返し方ですよ。）",
-        "ne": "भोक लाग्यो कि सोध्दा र दबाबबिना जवाफ दिँदा (शाब्दिक रूपमा सुन्दा हिच्किचाएजस्तो लागे पनि \"I could eat\" र \"I could eat whenever\" को अर्थ 'मलाई नि भोक लागेको छ, खाऔँ' नै हुन्छ। यसरी भन्दा हतार गरेको वा कर लगाएको जस्तो नलागी मिलाएर 'हुन्छ' भन्न मिल्छ।)",
-        "zh": "问饿不饿，以及不给压力的答复（中文里大家怕显得在催别人吃饭，有时会客气说“我还好”，结果反而耽误开饭。用“I could eat”或“I could eat whenever”就像说“我现在吃也完全行”，痛快答应的同时不给对方压力。）",
-        "ko": "배고픈지 묻고 편하게 답하기 (밥 먹자고 먼저 재촉하기 애매할 때 “I could eat”이나 “I could eat whenever”라고 답하면 상대에게 부담을 주지 않으면서도 편하게 찬성할 수 있어요.)"
+        "ja": "お腹が空いたか聞き合い、気楽に答える（小腹〜ペコペコ）（\"I could eat\" や \"I could eat whenever\" なら、相手を急かさずに「うん、食べよう」と自然に伝えられます。）",
+        "ne": "भोक वा खाजा खाने मन छ कि सोध्दा सहज र लचिलो जवाफ दिँदा (\"I could eat\" र \"I could eat whenever\" ले अरूलाई हतार नलगाई सहजै भोक लागेको बताउँछ।)",
+        "zh": "自然询问对方饿不饿、想吃什么并随和回应（“I could eat” 和 “I could eat whenever” 既表达了想吃，又完全不会给同伴催促的压力。）",
+        "ko": "배고프거나 간식 당기는지 묻고 부담 없이 답하기 (\"I could eat\"과 \"I could eat whenever\"는 재촉하지 않고 편하게 먹자는 뜻을 전하는 단골 표현이에요.)"
       },
       "meaning": {
-        "en": "Checking if someone wants food & answering with zero pressure",
-        "ja": "何か食べたいものある？それとも軽くつまみたい感じ？",
-        "ne": "खास केही खाने तलतल लागिराछ कि हल्का खाजा मात्रै खाने मुडमा छौ?",
-        "zh": "有特别想吃的吗，还是就有点嘴馋想垫两口？",
-        "ko": "딱 먹고 싶은 거 있어, 아니면 그냥 입만 좀 심심해?"
+        "en": "Want to grab food soon, or wait a little longer?",
+        "ja": "そろそろご飯にする？それとももうちょっと待つ？",
+        "ne": "एकछिनमा खाने कुरा मगाउने कि अलि बेर कुर्ने?",
+        "zh": "要快点点吃的吗，还是再等会儿？",
+        "ko": "이제 뭐 좀 먹을래, 아니면 조금 더 있다 먹을까?"
       },
       "scene": "home-living",
       "seed": 58,

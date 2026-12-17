@@ -531,14 +531,14 @@
               "prompts": [
                 {
                   "id": "l44-p-3",
-                  "en": "It's a 15-minute waitlist - inside or out on the patio?",
-                  "spokenText": "It's a fifteen minute waitlist, inside or out on the patio?",
+                  "en": "It's about a 15-minute wait right now. Inside or out on the patio?",
+                  "spokenText": "It's about a 15-minute wait right now. Inside or out on the patio?",
                   "meaning": {
-                    "en": "Joining a text waitlist & picking your seating area",
-                    "ja": "ただいま15分ほどお待ちいただきます。店内とテラス席、どちらがよろしいですか？",
-                    "ne": "वेटलिस्टमा १५ मिनेटजति कुर्नुपर्छ, भित्र बस्नुहुन्छ कि बाहिर खुला ठाउँतिर?",
-                    "zh": "现在等位大概15分钟，您想坐室内还是户外露台？",
-                    "ko": "지금 15분 정도 웨이팅 있어요. 실내로 하실래요, 야외 테라스로 하실래요?"
+                    "en": "It's about a 15-minute wait right now. Inside or out on the patio?",
+                    "ja": "今15分ほどお待ちいただきますが、店内とテラス席、どちらがよろしいですか？",
+                    "ne": "अहिले करिब १५ मिनेट जति कुर्नुपर्छ होला। भित्र बस्नुहुन्छ कि बाहिर आँगनतिर?",
+                    "zh": "现在大概要等15分钟左右。您想坐里面还是外面露台？",
+                    "ko": "지금 한 15분 정도 대기하셔야 해요. 실내랑 야외 테라스 중에 어디가 좋으세요?"
                   }
                 },
                 {
@@ -758,22 +758,21 @@
             {
               "id": "l44-c1-t2",
               "who": "Host",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "It's a 15-minute waitlist, inside or on the patio? Bar seating is open now.",
-              "spokenText": "It's a fifteen minute waitlist, inside or on the patio? Bar seating is open now.",
+              "en": "It's about a 15-minute wait, inside or patio. Bar seating is open right now.",
+              "spokenText": "It's about a 15-minute wait, inside or patio. Bar seating is open right now.",
               "highlights": [
-                "waitlist",
                 "patio",
                 "Bar seating"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "It's a 15-minute waitlist, inside or on the patio? Bar seating is open now.",
-                "ja": "ただいま15分ほどお待ちいただいています。店内とテラス席、どちらがよろしいですか？バーカウンター席ならすぐご案内できますよ。",
-                "ne": "वेटलिस्टमा १५ मिनेटजति कुर्नुपर्छ, भित्र बस्नुहुन्छ कि बाहिरतिर? बार काउन्टरको सिट चाहिँ अहिले नै खाली छ।",
-                "zh": "现在等位大概15分钟，您想坐室内还是户外露台？吧台座这边现在就有空位。",
-                "ko": "지금 15분 정도 웨이팅 있는데, 실내로 하실래요, 야외 테라스로 하실래요? 바 좌석은 지금 바로 가능해요."
+                "en": "It's about a 15-minute wait, inside or patio. Bar seating is open right now.",
+                "ja": "店内でもテラスでも15分ほどお待ちいただきます。カウンター席でしたらすぐご案内できますよ。",
+                "ne": "भित्र वा बाहिर आँगनतिर करिब १५ मिनेट कुर्नुपर्छ। बारको सिट चाहिँ अहिले नै खाली छ नि।",
+                "zh": "里面和露台都大概要等15分钟。吧台现在有空位。",
+                "ko": "실내나 테라스 모두 15분 정도 대기하셔야 하고요. 바 자리는 지금 바로 가능해요."
               }
             },
             {
@@ -799,18 +798,20 @@
             {
               "id": "l44-c1-t4",
               "who": "Host",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Yep, we'll text your phone as soon as it opens up!",
-              "spokenText": "Yep, we'll text your phone as soon as it opens up!",
-              "highlights": [],
+              "en": "Yep, I'll put you on the waitlist and text you when it's ready!",
+              "spokenText": "Yep, I'll put you on the waitlist and text you when it's ready!",
+              "highlights": [
+                "waitlist"
+              ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Yep, we'll text your phone as soon as it opens up!",
-                "ja": "はい、お席が空き次第、すぐSMSでお知らせしますね！",
-                "ne": "हुन्छ नि, खाली हुनेबित्तिकै हजुरको फोनमा म्यासेज पठाइदिन्छौँ!",
-                "zh": "会的，一有空桌我们马上发短信通知您！",
-                "ko": "네, 자리 나자마자 휴대폰으로 바로 문자 드릴게요!"
+                "en": "Yep, I'll put you on the waitlist and text you when it's ready!",
+                "ja": "はい、順番待ちにお名前入れておきますね。準備ができたらSMSでお知らせします！",
+                "ne": "हस, म तपाईंको नाम वेटलिस्टमा राखिदिन्छु अनि तयार भएपछि मेसेज गर्छु है!",
+                "zh": "好的，我把您加到等位名单里，有位了发短信通知您！",
+                "ko": "네, 웨이팅 걸어드리고 자리 나면 문자 드릴게요!"
               }
             }
           ]
@@ -1989,8 +1990,8 @@
     },
     {
       "id": "l44-p-3",
-      "en": "It's a 15-minute waitlist - inside or out on the patio?",
-      "spokenText": "It's a fifteen minute waitlist, inside or out on the patio?",
+      "en": "It's about a 15-minute wait right now. Inside or out on the patio?",
+      "spokenText": "It's about a 15-minute wait right now. Inside or out on the patio?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Out on the patio would be great! Do you text when it's ready?",
@@ -1999,24 +2000,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Walk-Ins & Waitlists",
-        "ja": "予約なし・順番待ち",
-        "ne": "वाक-इन र वेटलिस्ट",
-        "zh": "直接到店与等位",
-        "ko": "워크인과 웨이팅"
+        "ja": "予約なし入店・順番待ち",
+        "ne": "वक-इन र वेटलिस्ट",
+        "zh": "直接进店与等位",
+        "ko": "워크인 & 웨이팅"
       },
       "contextCue": {
         "en": "Joining a text waitlist & picking your seating area - Indoor and patio wait times often differ, and bar seating or high-tops frequently seat walk-ins with zero wait.",
-        "ja": "順番待ち登録と席エリアの選択（店内とテラス席では待ち時間が異なることがよくあります。早く座りたいときは、待ち時間ゼロで案内されやすいバーカウンター席やハイテーブル席を選ぶのも手です。）",
-        "ne": "वेटलिस्टमा नाम टिपाउने र बस्ने ठाउँ रोज्ने (भित्र र बाहिरको कुर्ने समय फरक पर्न सक्छ। छिट्टै बस्न मन भए बार काउन्टर वा अग्लो टेबल रोज्नुस्, त्यहाँ प्रायः नकुरीकनै सिट पाइन्छ।)",
-        "zh": "登记短信等位并挑座位区域（室内和户外露台的等位时间经常不一样；不想干等的话，吧台座和高脚桌常常能让直接到店的客人不用等位就立刻入座。）",
-        "ko": "문자 웨이팅 등록하고 좌석 고르기 (실내와 야외 테라스는 대기 시간이 따로 돌아가는 경우가 많아요. 오래 기다리기 싫을 때 바 좌석이나 하이톱을 고르면 대기 없이 바로 앉을 수도 있어요.)"
+        "ja": "席のエリア（テラス・バー席・ハイテーブル）を選び、SMS待ちに入る（店内とテラスで待ち時間が変わることが多く、バー席やハイテーブルなら並ばずすぐ座れることもよくあります。）",
+        "ne": "बस्ने ठाउँ छान्दै मेसेज वेटलिस्टमा नाम टिपाउँदा (भित्र र प्याटिओको पालो फरक पर्न सक्छ, अनि बार सिट वा हाई-टपमा प्रायः नकुरी बस्न पाइन्छ।)",
+        "zh": "选择座位区域并登记短信等位（室内和露台等位速度常不一样，而吧台或高脚桌往往不用等就能直接坐下。）",
+        "ko": "좌석 구역 고르고 문자 웨이팅 걸기 (실내와 테라스는 대기 시간이 다를 때가 많고, 바 좌석이나 하이 테이블은 대기 없이 바로 앉을 수 있는 경우가 많아요.)"
       },
       "meaning": {
-        "en": "Joining a text waitlist & picking your seating area",
-        "ja": "ただいま15分ほどお待ちいただきます。店内とテラス席、どちらがよろしいですか？",
-        "ne": "वेटलिस्टमा १५ मिनेटजति कुर्नुपर्छ, भित्र बस्नुहुन्छ कि बाहिर खुला ठाउँतिर?",
-        "zh": "现在等位大概15分钟，您想坐室内还是户外露台？",
-        "ko": "지금 15분 정도 웨이팅 있어요. 실내로 하실래요, 야외 테라스로 하실래요?"
+        "en": "It's about a 15-minute wait right now. Inside or out on the patio?",
+        "ja": "今15分ほどお待ちいただきますが、店内とテラス席、どちらがよろしいですか？",
+        "ne": "अहिले करिब १५ मिनेट जति कुर्नुपर्छ होला। भित्र बस्नुहुन्छ कि बाहिर आँगनतिर?",
+        "zh": "现在大概要等15分钟左右。您想坐里面还是外面露台？",
+        "ko": "지금 한 15분 정도 대기하셔야 해요. 실내랑 야외 테라스 중에 어디가 좋으세요?"
       },
       "scene": "restaurant-table",
       "seed": 59,

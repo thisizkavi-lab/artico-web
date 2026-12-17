@@ -281,21 +281,21 @@
               "replies": [
                 {
                   "id": "l10-r-15",
-                  "en": "No rush at all! Good seeing you.",
-                  "spokenText": "No rush at all! Good seeing you.",
+                  "en": "Oh, no worries! Good seeing you.",
+                  "spokenText": "Oh, no worries! Good seeing you.",
                   "tag": {
                     "en": "Warm",
-                    "ja": "温かく",
+                    "ja": "温かい返し",
                     "ne": "न्यानो",
-                    "zh": "热情客气",
-                    "ko": "따뜻하게"
+                    "zh": "热情回应",
+                    "ko": "따뜻한 답"
                   },
                   "meaning": {
-                    "en": "Respecting the other person's time as you wrap up",
-                    "ja": "いえ、全然大丈夫ですよ！お会いできてよかったです。",
-                    "ne": "हैन हैन, केही हतार छैन! भेटेर रमाइलो लाग्यो हजुरलाई।",
-                    "zh": "没事儿，一点不赶！见到你真开心。",
-                    "ko": "아니에요, 괜찮아요! 만나서 반가웠어요."
+                    "en": "Oh, no worries! Good seeing you.",
+                    "ja": "ああ、全然大丈夫！会えてよかったよ。",
+                    "ne": "ए, केही छैन! भेटेर खुसी लाग्यो।",
+                    "zh": "哦，没事儿！很高兴见到你。",
+                    "ko": "아, 괜찮아요! 반가웠어요."
                   }
                 },
                 {
@@ -943,21 +943,21 @@
               "prompts": [
                 {
                   "id": "l10-p-11",
-                  "en": "Get home safe! Text me when you're home!",
-                  "spokenText": "Get home safe! Text me when you're home!",
+                  "en": "Get home safe!",
+                  "spokenText": "Get home safe!",
                   "tag": {
                     "en": "Night hangout",
-                    "ja": "夜の集まりのあとに",
-                    "ne": "रातिको भेटघाट",
-                    "zh": "晚间聚会",
-                    "ko": "저녁 모임 후"
+                    "ja": "夜の別れ際",
+                    "ne": "रातिको बिदाइ",
+                    "zh": "夜晚散场",
+                    "ko": "밤 모임 후"
                   },
                   "meaning": {
-                    "en": "Caring late-night send-offs & replying with \"Will do!\"",
-                    "ja": "気をつけて帰ってね！着いたら連絡してね！",
-                    "ne": "राम्ररी घर जाऊ है! पुगेपछि म्यासेज गर नि!",
-                    "zh": "路上注意安全！到家给我发个消息！",
-                    "ko": "조심히 들어가! 집에 도착하면 연락해!"
+                    "en": "Get home safe!",
+                    "ja": "気をつけて帰ってね！",
+                    "ne": "सुरक्षित घर पुग है!",
+                    "zh": "路上小心，平安到家！",
+                    "ko": "조심히 들어가세요!"
                   }
                 },
                 {
@@ -1110,41 +1110,41 @@
             {
               "id": "l10-c2-t3",
               "who": "Mei",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Will do! Talk to you soon. Have a good weekend!",
-              "spokenText": "Will do! Talk to you soon. Have a good weekend!",
+              "en": "Will do! Have a good weekend!",
+              "spokenText": "Will do! Have a good weekend!",
               "highlights": [
-                "Will do! Talk to you soon.",
+                "Will do!",
                 "Have a good weekend!"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Will do! Talk to you soon. Have a good weekend!",
-                "ja": "うん、連絡するね！またすぐ話そう。いい週末を！",
-                "ne": "ल पक्का! छिट्टै कुरा गरौँला। तिम्रो विकएन्ड रमाइलो बितोस्!",
-                "zh": "一定！回头聊，周末愉快！",
-                "ko": "응, 꼭 할게! 곧 또 연락하자. 주말 잘 보내!"
+                "en": "Will do! Have a good weekend!",
+                "ja": "そうするね！よい週末を！",
+                "ne": "हुन्छ नि! विकेन्ड रमाइलो होस् है!",
+                "zh": "好嘞！周末愉快！",
+                "ko": "네, 그럴게요! 주말 잘 보내세요!"
               }
             },
             {
               "id": "l10-c2-t4",
               "who": "Sam",
-              "avatar": "sam",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Good night! Catch you later!",
-              "spokenText": "Good night! Catch you later!",
+              "en": "Thanks, you too! Good night!",
+              "spokenText": "Thanks, you too! Good night!",
               "highlights": [
-                "Good night!",
-                "Catch you later!"
+                "Thanks, you too!",
+                "Good night!"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Good night! Catch you later!",
-                "ja": "おやすみ！またね！",
-                "ne": "गुड नाइट! पछि भेटौँला है!",
-                "zh": "晚安！回头见！",
-                "ko": "잘 자! 나중에 또 보자!"
+                "en": "Thanks, you too! Good night!",
+                "ja": "ありがとう、そっちもね！おやすみ！",
+                "ne": "धन्यवाद, तिमीलाई पनि! गुड नाइट!",
+                "zh": "谢谢，你也是！晚安！",
+                "ko": "고마워요, 그쪽도요! 좋은 밤 되세요!"
               }
             }
           ]
@@ -1291,8 +1291,8 @@
       "spokenText": "I'll let you get back to your day.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "No rush at all! Good seeing you.",
-        "spokenText": "No rush at all! Good seeing you."
+        "en": "Oh, no worries! Good seeing you.",
+        "spokenText": "Oh, no worries! Good seeing you."
       },
       "sectionNumber": "01",
       "sectionLabel": {
@@ -1326,8 +1326,8 @@
       "spokenText": "Anyway, I won't keep you!",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "No rush at all! Good seeing you.",
-        "spokenText": "No rush at all! Good seeing you."
+        "en": "Oh, no worries! Good seeing you.",
+        "spokenText": "Oh, no worries! Good seeing you."
       },
       "sectionNumber": "01",
       "sectionLabel": {
@@ -1357,30 +1357,30 @@
     },
     {
       "id": "l10-r-15",
-      "en": "No rush at all! Good seeing you.",
-      "spokenText": "No rush at all! Good seeing you.",
+      "en": "Oh, no worries! Good seeing you.",
+      "spokenText": "Oh, no worries! Good seeing you.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Daytime Sign-Offs",
-        "ja": "日中の別れ際",
-        "ne": "दिउँसो छुट्टिँदा",
+        "ja": "日中の切り上げ方",
+        "ne": "दिउँसोको बिदाइ",
         "zh": "白天日常道别",
         "ko": "낮 시간 작별 인사"
       },
       "contextCue": {
         "en": "When someone says \"I'll let you get back to your day.\" (Framing your exit around their schedule (\"I won't keep you!\" or \"I'll let you get back to your day\") makes ending a chat feel warm and considerate.)",
-        "ja": "「I'll let you get back to your day.」と言われたときの返事（「自分が忙しいから」ではなく、\"I won't keep you!\" / \"I'll let you get back to your day\" のように相手の予定を気遣う言い方にすると、日本語の「お引き止めしてすみません」に近い温かさが伝わります。）",
-        "ne": "\"I'll let you get back to your day.\" भन्दा फर्काउने जवाफ (आफू हतारमा छु भन्नुभन्दा अर्को मान्छेको समयको ख्याल राखेर \"I won't keep you!\" वा \"I'll let you get back to your day\" भन्दा धेरै मिठो सुनिन्छ। यो नेपालीमा \"ल, हजुरलाई धेरै अलमल्याउँदिनँ है\" भनेजस्तै हो।)",
-        "zh": "当对方说“I'll let you get back to your day.”时的回应（像中文常说“不打扰你忙了”一样，用“I won't keep you!”或“I'll let you get back to your day”把离开的理由落在体谅对方身上，比反复解释自己多忙更有分寸。）",
-        "ko": "\"I'll let you get back to your day.\"라고 말을 걸어왔을 때의 대답 (먼저 자리를 뜰 때 미안해하거나 긴 변명을 붙일 필요 없어요. “I won't keep you!”나 “I'll let you get back to your day”처럼 상대 일정을 먼저 챙겨 주면 훨씬 다정하고 매너 있게 들려요.)"
+        "ja": "「I'll let you get back to your day.」と言われたときの返事（\"I won't keep you!\" や \"I'll let you get back to your day.\" のように相手の予定を立てる言い方にすると、別れ際がとても丁寧で温かくなります。）",
+        "ne": "\"I'll let you get back to your day.\" भन्दा फर्काउने जवाफ (\"I won't keep you!\" वा \"I'll let you get back to your day\" भनेर अर्कोको समयलाई सम्मान गर्दा बिदाइ निकै न्यानो र शालीन बन्छ।)",
+        "zh": "当对方说“I'll let you get back to your day.”时的回应（站在对方的日程上收尾（如“I won't keep you!”或“I'll let you get back to your day”），能让告别听起来格外体贴温暖。）",
+        "ko": "\"I'll let you get back to your day.\"라고 말을 걸어왔을 때의 대답 (\"I won't keep you!\"나 \"I'll let you get back to your day\"처럼 상대 일정을 배려하며 마무리하면 훨씬 다정하게 들려요.)"
       },
       "meaning": {
-        "en": "Respecting the other person's time as you wrap up",
-        "ja": "いえ、全然大丈夫ですよ！お会いできてよかったです。",
-        "ne": "हैन हैन, केही हतार छैन! भेटेर रमाइलो लाग्यो हजुरलाई।",
-        "zh": "没事儿，一点不赶！见到你真开心。",
-        "ko": "아니에요, 괜찮아요! 만나서 반가웠어요."
+        "en": "Oh, no worries! Good seeing you.",
+        "ja": "ああ、全然大丈夫！会えてよかったよ。",
+        "ne": "ए, केही छैन! भेटेर खुसी लाग्यो।",
+        "zh": "哦，没事儿！很高兴见到你。",
+        "ko": "아, 괜찮아요! 반가웠어요."
       },
       "scene": "goodbye-doorway-wave",
       "seed": 16,
@@ -1943,8 +1943,8 @@
     },
     {
       "id": "l10-p-11",
-      "en": "Get home safe! Text me when you're home!",
-      "spokenText": "Get home safe! Text me when you're home!",
+      "en": "Get home safe!",
+      "spokenText": "Get home safe!",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Will do! Talk to you soon.",
@@ -1953,24 +1953,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Friends & Night Out",
-        "ja": "友人・夜の別れ",
-        "ne": "साथी र रातिको बाइ",
-        "zh": "好友与晚间道别",
-        "ko": "친구와 저녁 모임"
+        "ja": "友達・夜の別れ際",
+        "ne": "साथी र रातिको बिदाइ",
+        "zh": "朋友与夜晚道别",
+        "ko": "친구·밤 모임 인사"
       },
       "contextCue": {
         "en": "Caring late-night send-offs & replying with \"Will do!\" - \"Will do!\" is the crispest natural way to say \"I'll definitely do that!\". Also remember \"Good night!\" is strictly a goodbye, never \"Hello\".",
-        "ja": "夜の見送りと \"Will do!\" の返し（\"Will do!\" は I'll definitely do that! を短くした「うん、そうするね！」の定番表現です。また、\"Good night!\" は「こんばんは」のような Hello 代わりには使えず、別れ際専用なので注意しましょう。）",
-        "ne": "राति ख्याल राख्दै बाइ गर्दा र \"Will do!\" फर्काउँदा (\"I'll definitely do that!\" भन्नुको सबैभन्दा छरितो र बोलचालको रूप \"Will do!\" हो, ठ्याक्कै नेपालीमा \"ल पक्का!\" भनेजस्तै। अनि एउटा कुरा याद राख्नुस्: राति भेट हुँदा \"Hello\" को सट्टा कहिल्यै \"Good night!\" नभन्नुस्, यो छुट्टिँदा मात्रै भनिन्छ।)",
-        "zh": "晚间嘱咐与用“Will do!”答应（“Will do!”相当于利落答应“一定照办”（“I'll definitely do that!”），比生硬地说“I will do it”轻快得多。还要记住，“Good night!”只用于晚上道别，晚上刚见面打招呼千万别拿它当“Hello”。）",
-        "ko": "늦은 밤 친구 배웅과 “Will do!” 답하기 (“Will do!”는 '응, 꼭 그럴게!'라는 뜻의 “I'll definitely do that!”을 가장 깔끔하게 줄인 말이에요. 또 “Good night!”은 밤에 만나서 건네는 “Hello”가 아니라, 오직 헤어질 때만 쓰는 작별 인사라는 점도 꼭 기억해 두세요.)"
+        "ja": "夜の集まりの帰りに道中を気遣う・「了解！」の返事（\"Will do!\" は「了解、そうするね！」と返す一番テンポのいい一言です。なお \"Good night!\" は別れ際専用で、会ったときの挨拶には使いません。）",
+        "ne": "रातिको भेटघाटपछि सुरक्षित पुग्न भनिने र \"Will do!\" जवाफ (\"Will do!\" भन्नाले \"पक्कै गर्छु!\" भन्ने बुझिन्छ, र \"Good night!\" छुट्टिने बेला मात्र भनिन्छ, भेट्दा कहिल्यै भनिँदैन।)",
+        "zh": "夜晚散场叮嘱平安到家与爽快回“Will do!”（“Will do!”就是最利落地道的“好嘞，一定照办！”。另外注意“Good night!”只能用于道别，见面打招呼绝对不用。）",
+        "ko": "밤늦은 귀가 챙겨 주기와 \"Will do!\"로 답하기 (\"Will do!\"는 \"알겠어, 꼭 그럴게!\"를 가장 경쾌하게 줄여 말하는 표현이고, \"Good night!\"은 헤어질 때만 쓰는 인사예요.)"
       },
       "meaning": {
-        "en": "Caring late-night send-offs & replying with \"Will do!\"",
-        "ja": "気をつけて帰ってね！着いたら連絡してね！",
-        "ne": "राम्ररी घर जाऊ है! पुगेपछि म्यासेज गर नि!",
-        "zh": "路上注意安全！到家给我发个消息！",
-        "ko": "조심히 들어가! 집에 도착하면 연락해!"
+        "en": "Get home safe!",
+        "ja": "気をつけて帰ってね！",
+        "ne": "सुरक्षित घर पुग है!",
+        "zh": "路上小心，平安到家！",
+        "ko": "조심히 들어가세요!"
       },
       "scene": "goodbye-doorway-wave",
       "seed": 34,

@@ -155,21 +155,21 @@
               "replies": [
                 {
                   "id": "l22-r-1",
-                  "en": "Not you at all, I promise - today was just a lot.",
-                  "spokenText": "Not you at all, I promise, today was just a lot.",
+                  "en": "Everything's fine, it's not you at all. Today was just a lot.",
+                  "spokenText": "Everything's fine, it's not you at all. Today was just a lot.",
                   "tag": {
                     "en": "Reassure first",
-                    "ja": "まず安心させる",
-                    "ne": "पहिले ढुक्क बनाउने",
-                    "zh": "先安抚",
+                    "ja": "安心させる",
+                    "ne": "ढुक्क पार्दै",
+                    "zh": "先打消顾虑",
                     "ko": "먼저 안심시키기"
                   },
                   "meaning": {
-                    "en": "Reassuring someone you're just tired & asking for space",
-                    "ja": "本当にそっちのせいじゃないから安心して。今日はいろいろあって大変だっただけ。",
-                    "ne": "तिमीले गर्दा हुँदै होइन, साँच्चै! आज दिनभरि अलि धेरै नै धपेडी भयो।",
-                    "zh": "真不是因为你，我保证，就是今天事儿太多了。",
-                    "ko": "너 때문 절대 아니야, 진짜로. 그냥 오늘 하루가 너무 벅찼어."
+                    "en": "Everything's fine, it's not you at all. Today was just a lot.",
+                    "ja": "大丈夫だよ、あなたのせいじゃ全然ないから。今日はちょっと色々ありすぎてさ。",
+                    "ne": "सब ठीक छ, तिम्रो गल्ती एकत्ति पनि होइन। आज दिनभरि नै अलि धेरै तनाव भयो।",
+                    "zh": "没事的，真不是你的问题。今天事儿实在太多了。",
+                    "ko": "다 괜찮아요, 정말 신경 쓰지 마세요. 그냥 오늘 일이 너무 많아서 그랬어요."
                   }
                 },
                 {
@@ -494,20 +494,21 @@
             {
               "id": "l22-c1-t1",
               "who": "Hannah",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Hey, you seem a little off today. Everything okay?",
-              "spokenText": "Hey, you seem a little off today. Everything okay?",
+              "en": "Hey, you seem a little off today. Did I do something, or are you just stressed?",
+              "spokenText": "Hey, you seem a little off today. Did I do something, or are you just stressed?",
               "highlights": [
-                "you seem a little off today"
+                "you seem a little off today",
+                "Did I do something, or are you just stressed?"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Hey, you seem a little off today. Everything okay?",
-                "ja": "今日ちょっと元気なさそうだけど、大丈夫？",
-                "ne": "आज तिम्रो मुड अलि अफ जस्तो छ नि। सब ठिक त छ?",
-                "zh": "哎，你今天看着状态不太对，没事吧？",
-                "ko": "어, 오늘 좀 기운 없어 보이네. 괜찮아?"
+                "en": "Hey, you seem a little off today. Did I do something, or are you just stressed?",
+                "ja": "ねえ、今日なんか元気なくない？私なんかした？それともストレス溜まってるだけ？",
+                "ne": "है, आज तिमी अलि अर्कै देखिएका छौ नि। मैले केही गरें कि, कि तिमी यत्तिकै तनावमा छौ?",
+                "zh": "喂，你今天看着状态不太对啊。是我哪儿惹到你了，还是你纯粹压力太大？",
+                "ko": "저기, 오늘 기분이 좀 안 좋아 보여요. 혹시 제가 뭘 잘못했나요, 아니면 그냥 스트레스 받아서 그래요?"
               }
             },
             {
@@ -551,21 +552,21 @@
             {
               "id": "l22-c1-t4",
               "who": "Asha",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "I'm not mad, just drained - I need an hour to decompress.",
-              "spokenText": "I'm not mad, just drained. I need an hour to decompress.",
+              "en": "Honestly, I'm just drained. Mind if I take an hour to decompress first?",
+              "spokenText": "Honestly, I'm just drained. Mind if I take an hour to decompress first?",
               "highlights": [
-                "I'm not mad, just drained",
+                "drained",
                 "decompress"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "I'm not mad, just drained - I need an hour to decompress.",
-                "ja": "怒ってないよ、ただエネルギー切れなだけ。1時間だけ一人でゆっくりしたいんだ。",
-                "ne": "म रिसाएकी होइन, पुरै थाकेँ के। एक घण्टा एक्लै बसेर अलि फ्रेस हुनुपर्‍यो।",
-                "zh": "我没生气，就是彻底没电了，想自己缓 1 小时。",
-                "ko": "화난 건 아니고 기력이 다 빠졌어. 한 시간만 혼자 좀 쉬어야겠어."
+                "en": "Honestly, I'm just drained. Mind if I take an hour to decompress first?",
+                "ja": "正直、もうぐったりでさ。先に1時間くらいゆっくり休んでからでもいい？",
+                "ne": "साँच्चै भन्नुपर्दा, म त पूरै थकित छु। पहिला एक घण्टा जति अलिकति आराम गरूँ कि?",
+                "zh": "说实话，我整个人都被掏空了。介意我先花一个小时缓一缓吗？",
+                "ko": "솔직히 기운이 하나도 없어요. 먼저 한 시간 정도만 쉬면서 머리 좀 식히고 와도 될까요?"
               }
             }
           ]
@@ -873,14 +874,14 @@
                 },
                 {
                   "id": "l22-p-10",
-                  "en": "Are we good?",
-                  "spokenText": "Are we good?",
+                  "en": "Sorry about earlier, are we good?",
+                  "spokenText": "Sorry about earlier, are we good?",
                   "meaning": {
-                    "en": "Accepting an apology & confirming you're good",
-                    "ja": "もう大丈夫？",
-                    "ne": "हाम्रो बीचमा सब ठिक छ नि?",
-                    "zh": "咱们没事了吧？",
-                    "ko": "우리 이제 괜찮은 거지?"
+                    "en": "Sorry about earlier, are we good?",
+                    "ja": "さっきはごめんね、もう大丈夫？",
+                    "ne": "अघिको लागि सरी है, अब सब ठीक छ नि?",
+                    "zh": "刚才真不好意思，我们没事了吧？",
+                    "ko": "아까 일은 미안해요, 우리 이제 괜찮은 거죠?"
                   }
                 }
               ],
@@ -939,11 +940,11 @@
             "ko": "장면 02"
           },
           "setting": {
-            "en": "An hour later, after resting in her room, Asha comes back to the kitchen feeling refreshed. She apologizes to Hannah for snapping earlier and clears up a chore mix-up.",
-            "ja": "1時間後、自分の部屋で休んで落ち着いたアーシャがキッチンに戻ってきます。さっききつく当たってしまったことをハンナに謝り、掃除の予定の行き違いを解きます。",
-            "ne": "एक घण्टापछि आफ्नो कोठामा आराम गरेर आशा अलि फ्रेस हुँदै किचनमा फर्किन्छिन्। उनी हानासँग अघि झर्केर बोलेकोमा सरी भन्छिन् र घर सफा गर्ने दिनबारे भएको अलमल सुल्झाउँछिन्।",
-            "zh": "1 小时后，Asha 在房间休息了一会儿，精神好了很多。她回到厨房，为刚才发脾气向 Hannah 道歉，顺便把哪天打扫卫生的误会说开了。",
-            "ko": "한 시간 뒤, 방에서 쉬고 기운을 차린 아샤가 다시 부엌으로 나와요. 아까 퉁명스럽게 말한 걸 한나에게 사과하고, 집안일 일정이 엇갈렸던 것도 말끔히 풀어요."
+            "en": "An hour later, after resting in her room, Asha comes back to the kitchen feeling refreshed. She apologizes to Hannah for snapping over text earlier and clears up a chore mix-up.",
+            "ja": "1時間後、部屋で休んですっきりしたアシャがキッチンに戻ってくる。さっきメッセージでつっけんどんな返しをしてしまったことをハンナに謝り、家事当番のすれ違いを解き明かす。",
+            "ne": "एक घण्टापछि, कोठामा आराम गरेर फ्रेस भएकी आशा भान्सामा फर्किन्छिन्। उनले अघि मेसेजमा रिसाएर बोलेकोमा हन्नासँग माफी माग्छिन् र घरायसी कामको गडबडी सुल्झाउँछिन्।",
+            "zh": "一个小时后，阿莎在房间里休息完精神多了，回到厨房。她为刚才发消息时语气太冲向汉娜道歉，并把家务分工的误会说清楚。",
+            "ko": "한 시간 뒤, 방에서 쉬고 한결 개운해진 아샤가 부엌으로 돌아온다. 아까 문자로 까칠하게 답한 것을 해나에게 사과하고, 집안일 순서에 대한 오해를 푼다."
           },
           "turns": [
             {
@@ -988,20 +989,20 @@
             {
               "id": "l22-c2-t3",
               "who": "Asha",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Think we got our wires crossed - I thought cleaning was tonight.",
-              "spokenText": "Think we got our wires crossed. I thought cleaning was tonight.",
+              "en": "I think we got our wires crossed. I thought cleaning was tonight, so does Saturday work?",
+              "spokenText": "I think we got our wires crossed. I thought cleaning was tonight, so does Saturday work?",
               "highlights": [
                 "we got our wires crossed"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Think we got our wires crossed - I thought cleaning was tonight.",
-                "ja": "お互いちょっと行き違いがあったみたい。掃除は今夜かと思ってたんだ。",
-                "ne": "हामीबीच अलि कुरा अल्मलियो जस्तो छ। मैले त घर सफा गर्ने आज बेलुका होला भन्ने सोचेकी थिएँ।",
-                "zh": "咱们好像理解岔了，我以为是今晚打扫卫生呢。",
-                "ko": "우리 일정이 좀 엇갈렸나 봐. 난 청소가 오늘 저녁인 줄 알았거든."
+                "en": "I think we got our wires crossed. I thought cleaning was tonight, so does Saturday work?",
+                "ja": "多分お互い勘違いしてたんだと思う。私、掃除は今夜だと思ってたんだよね。じゃあ土曜でもいい？",
+                "ne": "सायद हामीबीच कुरा अलिकति बाझिएछ। मैले त सरसफाइ आज राति होला भन्ठानेको, अनि शनिबार गर्दा हुन्छ?",
+                "zh": "我觉得咱俩可能理解岔了。我以为是今晚打扫，那周六行吗？",
+                "ko": "우리가 서로 엇갈리게 이해한 것 같아요. 저는 청소가 오늘 밤인 줄 알았는데, 그럼 토요일은 어때요?"
               }
             },
             {
@@ -1035,8 +1036,8 @@
       "spokenText": "Hey, you seem a little quiet tonight, everything okay?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Not you at all, I promise - today was just a lot.",
-        "spokenText": "Not you at all, I promise, today was just a lot."
+        "en": "Everything's fine, it's not you at all. Today was just a lot.",
+        "spokenText": "Everything's fine, it's not you at all. Today was just a lot."
       },
       "sectionNumber": "01",
       "sectionLabel": {
@@ -1070,8 +1071,8 @@
       "spokenText": "Did I do something, or are you just stressed?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Not you at all, I promise - today was just a lot.",
-        "spokenText": "Not you at all, I promise, today was just a lot."
+        "en": "Everything's fine, it's not you at all. Today was just a lot.",
+        "spokenText": "Everything's fine, it's not you at all. Today was just a lot."
       },
       "sectionNumber": "01",
       "sectionLabel": {
@@ -1101,30 +1102,30 @@
     },
     {
       "id": "l22-r-1",
-      "en": "Not you at all, I promise - today was just a lot.",
-      "spokenText": "Not you at all, I promise, today was just a lot.",
+      "en": "Everything's fine, it's not you at all. Today was just a lot.",
+      "spokenText": "Everything's fine, it's not you at all. Today was just a lot.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Moods & Solo Space",
-        "ja": "気遣いと一人の時間",
-        "ne": "मुड र आफ्नो स्पेस",
-        "zh": "关心情绪与独处",
-        "ko": "안부와 혼자 쉴 시간"
+        "ja": "気分の気遣いとひとり時間",
+        "ne": "मूड र एकान्त समय",
+        "zh": "情绪关怀与独处空间",
+        "ko": "기분 살피기와 혼자만의 시간"
       },
       "contextCue": {
         "en": "When someone says \"Hey, you seem a little quiet tonight - everything okay?\" (Silence after a long day is easily misread as anger - leading with \"I'm not mad\" protects both your peace and the relationship.)",
-        "ja": "「Hey, you seem a little quiet tonight - everything okay?」と言われたときの返事（疲れて黙り込むと、相手には怒っているように見えがちです。最初に \"I'm not mad\" と伝えてから一人の時間をお願いすると、冷たい印象を与えずに自分の休む時間も守れます。）",
-        "ne": "\"Hey, you seem a little quiet tonight - everything okay?\" भन्दा फर्काउने जवाफ (थाकेर चुप लाग्दा अरूलाई रिस उठेको जस्तो लाग्न सक्छ, अनि सीधै एक्लै बस्छु भन्दा रूखो पनि सुनिन्छ। त्यसैले सुरुमै \"I'm not mad\" भनिदिनुस्, अनि ढुक्कले आफ्नो रिचार्ज टाइम माग्नुस्।)",
-        "zh": "当对方说“Hey, you seem a little quiet tonight - everything okay?”时的回应（忙了一整天回家不说话，很容易被误以为在生闷气。先直接说一句“I'm not mad”让对方安心，再提想静一静，自己能好好缓一缓，也不让对方瞎猜。）",
-        "ko": "\"Hey, you seem a little quiet tonight - everything okay?\"라고 말을 걸어왔을 때의 대답 (피곤해서 말이 없을 때 그냥 조용히만 있으면 상대가 '나한테 화났나?' 하고 오해하기 쉬워요. \"I'm not mad\"처럼 화난 게 아니라고 먼저 안심시켜 주면 내 휴식과 관계 둘 다 지킬 수 있어요.)"
+        "ja": "「Hey, you seem a little quiet tonight - everything okay?」と言われたときの返事（疲れた後の無言は怒っていると誤解されがちです。先に「怒ってないよ」と添えれば自分の休息も相手との関係も守れます。）",
+        "ne": "\"Hey, you seem a little quiet tonight - everything okay?\" भन्दा फर्काउने जवाफ (लामो थकाइपछिको मौनतालाई रिस ठानिन सक्छ; पहिले 'रिसाएको होइन' भन्दा आराम र सम्बन्ध दुवै जोगिन्छ।)",
+        "zh": "当对方说“Hey, you seem a little quiet tonight - everything okay?”时的回应（累了一天沉默容易被误会成生气，先说“I'm not mad”再要独处时间，既能好好休息又不伤感情。）",
+        "ko": "\"Hey, you seem a little quiet tonight - everything okay?\"라고 말을 걸어왔을 때의 대답 (지쳐서 말이 없을 때 화난 걸로 오해받기 쉬워요. \"I'm not mad\"로 먼저 안심시키면 휴식과 관계 둘 다 지킬 수 있어요.)"
       },
       "meaning": {
-        "en": "Reassuring someone you're just tired & asking for space",
-        "ja": "本当にそっちのせいじゃないから安心して。今日はいろいろあって大変だっただけ。",
-        "ne": "तिमीले गर्दा हुँदै होइन, साँच्चै! आज दिनभरि अलि धेरै नै धपेडी भयो।",
-        "zh": "真不是因为你，我保证，就是今天事儿太多了。",
-        "ko": "너 때문 절대 아니야, 진짜로. 그냥 오늘 하루가 너무 벅찼어."
+        "en": "Everything's fine, it's not you at all. Today was just a lot.",
+        "ja": "大丈夫だよ、あなたのせいじゃ全然ないから。今日はちょっと色々ありすぎてさ。",
+        "ne": "सब ठीक छ, तिम्रो गल्ती एकत्ति पनि होइन। आज दिनभरि नै अलि धेरै तनाव भयो।",
+        "zh": "没事的，真不是你的问题。今天事儿实在太多了。",
+        "ko": "다 괜찮아요, 정말 신경 쓰지 마세요. 그냥 오늘 일이 너무 많아서 그랬어요."
       },
       "scene": "support-comfort",
       "seed": 24,
@@ -1811,8 +1812,8 @@
     },
     {
       "id": "l22-p-10",
-      "en": "Are we good?",
-      "spokenText": "Are we good?",
+      "en": "Sorry about earlier, are we good?",
+      "spokenText": "Sorry about earlier, are we good?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Appreciate you saying that - we're good.",
@@ -1821,24 +1822,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Clearing Up & Making Up",
-        "ja": "行き違い解消と仲直り",
-        "ne": "अलमल सुल्झाउने र मिल्ने",
-        "zh": "解开误会与和好",
+        "ja": "誤解の解消と仲直り",
+        "ne": "भ्रम निवारण र मेलमिलाप",
+        "zh": "解开误会与和解",
         "ko": "오해 풀기와 화해"
       },
       "contextCue": {
         "en": "Accepting an apology & confirming you're good - Saying clearly that \"we're totally good\" closes out tension warmly so nobody overthinks afterward.",
-        "ja": "謝罪を受け入れて「もう大丈夫」と伝える（\"we're totally good\" の good は「良い」ではなく「もう問題ない・気にしてない」という意味です。こうはっきり伝えておくと、相手もあとから気に病まずに済みます。）",
-        "ne": "सरी स्वीकार्ने र अब सब ठिक छ भन्ने (यहाँ \"we're totally good\" को अर्थ 'हामी असल छौँ' होइन, बरु 'अब मनमा केही चित्त दुखाइ छैन' भन्ने हो। यसरी प्रस्ट भनिदिनुस्, अर्को मान्छेले पछि धेरै सोचेर बस्नुपर्दैन।)",
-        "zh": "接受道歉并确认翻篇（这里的“we're totally good”不是夸“我们不错”，而是明确告诉对方“这事彻底翻篇了”。相比干巴巴的“It's fine”，这样回能让人真正放下心来，事后不胡思乱想。）",
-        "ko": "사과를 받아 주고 화해 확인하기 (\"we're totally good\"은 '우리 좋다'가 아니라 '이제 다 풀렸어, 전혀 문제 없어'라는 화해 확인 표현이에요. 이렇게 분명히 말해 주면 상대가 뒤끝 있을까 봐 혼자 눈치 보지 않아도 돼요.)"
+        "ja": "謝罪を受け止め、「もう大丈夫」と仲直りを確かめる（\"we're totally good\" とはっきり伝えることで、気まずさを後に引かせずスッキリ仲直りを終えられます。）",
+        "ne": "माफी स्वीकार्दै मनमुटाव सकिएको पक्का गर्दा (\"We're totally good\" भनेर स्पष्ट पार्दा सानो तिक्तता त्यहीँ टुंगिन्छ र कसैले पछि सोचिराख्नु पर्दैन।)",
+        "zh": "接过对方道歉并暖心确认和好如初（清楚说出“we're totally good”，能干脆暖心地翻篇，不留半点尴尬。）",
+        "ko": "사과를 받아 주고 다 풀렸다고 확인하기 (\"We're totally good\"라고 분명히 말해 주면 뒤끝이나 어색함 없이 깔끔하게 화해가 마무리돼요.)"
       },
       "meaning": {
-        "en": "Accepting an apology & confirming you're good",
-        "ja": "もう大丈夫？",
-        "ne": "हाम्रो बीचमा सब ठिक छ नि?",
-        "zh": "咱们没事了吧？",
-        "ko": "우리 이제 괜찮은 거지?"
+        "en": "Sorry about earlier, are we good?",
+        "ja": "さっきはごめんね、もう大丈夫？",
+        "ne": "अघिको लागि सरी है, अब सब ठीक छ नि?",
+        "zh": "刚才真不好意思，我们没事了吧？",
+        "ko": "아까 일은 미안해요, 우리 이제 괜찮은 거죠?"
       },
       "scene": "support-comfort",
       "seed": 46,

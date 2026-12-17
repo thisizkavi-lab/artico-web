@@ -1,4 +1,8 @@
 import React from 'react'
+import VocabularyKitchenAction from '../VocabularyKitchenAction'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {kitchen33Motion} from './kitchen33Motion'
+import Restaurant33Context, {restaurant33Terms} from './Restaurant33Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -47,7 +51,7 @@ function GasFlame({ cx, cy, scale = 1 }) {
   )
 }
 
-export const LESSON_VECTORS = {
+const previousLessonVectors = {
   /* ========================================================================
      Group 0: Places and people
      ======================================================================== */
@@ -2073,4 +2077,12 @@ export const LESSON_VECTORS = {
   ),
 }
 
+// Preserve the original slice and the rest of the chapter. The eight required
+// cooking movements share one separately authored, contact-checked scene.
+export const LESSON_VECTORS = {
+  ...previousLessonVectors,
+  slice: () => <VocabularyKitchenAction action="slice" />,
+  ...Object.fromEntries(Object.entries(kitchen33Motion).map(([term,scene]) => [term, (_uid, _term, still) => <RoutineCanvas scene={scene} still={still} />])),
+  ...Object.fromEntries(restaurant33Terms.map(kind => [kind, () => <Restaurant33Context kind={kind} />])),
+}
 export default LESSON_VECTORS

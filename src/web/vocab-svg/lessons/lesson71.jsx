@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Fitness71Context,fitness71Terms} from './Fitness71Context'
+import {fitness71Motion} from './fitness71Motion'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -2266,5 +2269,8 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of fitness71Terms) LESSON_VECTORS[term]=()=> <Fitness71Context term={term}/>
+for (const [term,scene] of Object.entries(fitness71Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

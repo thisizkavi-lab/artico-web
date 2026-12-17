@@ -295,20 +295,20 @@
                 },
                 {
                   "id": "l63-vp-9",
-                  "en": "battery dead",
-                  "spokenText": "battery dead",
+                  "en": "dead battery",
+                  "spokenText": "dead battery",
                   "shortGloss": {
                     "ja": "バッテリー上がり",
-                    "ne": "ब्याट्री पूरै डाउन हुनु",
-                    "zh": "电瓶亏电",
+                    "ne": "ब्याट्री डेड",
+                    "zh": "电瓶没电",
                     "ko": "배터리 방전"
                   },
                   "meaning": {
-                    "en": "when a car battery has no charge left so the engine will not start",
-                    "ja": "車のバッテリーが完全に切れて、エンジンがかからない状態を指します。",
-                    "ne": "गाडीको ब्याट्रीमा चार्ज पटक्कै बाँकी नरहेर इन्जिन स्टार्ट नहुने अवस्था",
-                    "zh": "车载电瓶电量耗光，拧钥匙或按启动键也打不着火。",
-                    "ko": "차량 배터리가 완전히 닳아서 시동이 걸리지 않는 상태예요."
+                    "en": "dead battery",
+                    "ja": "バッテリー上がり",
+                    "ne": "डाउन भएको ब्याट्री / मरेको ब्याट्री",
+                    "zh": "电瓶亏电 / 没电的电瓶",
+                    "ko": "배터리 방전"
                   },
                   "example": "Left my headlights on, and now my battery's dead.",
                   "exampleSpokenText": "Left my headlights on, and now my battery's dead.",
@@ -475,35 +475,35 @@
                 },
                 {
                   "id": "l63-p-2",
-                  "en": "Could I put $35 on pump 4, please? Just regular unleaded.",
-                  "spokenText": "Could I put thirty-five dollars on pump four, please? Just regular unleaded.",
+                  "en": "Could I put $35 on pump 4, please?",
+                  "spokenText": "Could I put $35 on pump 4, please?",
                   "tag": {
                     "en": "Amount + grade",
                     "ja": "金額と油種",
-                    "ne": "रकम र इन्धन",
-                    "zh": "报金额和油号",
-                    "ko": "금액과 유종"
+                    "ne": "रकम र पेट्रोल",
+                    "zh": "金额和标号",
+                    "ko": "금액·유종"
                   },
                   "meaning": {
-                    "en": "Prepaying inside by pump number when your card fails outside",
-                    "ja": "4番に35ドル分お願いします。レギュラーで大丈夫です。",
-                    "ne": "पम्प ४ मा ३५ डलरको प्रिपे गरिदिनुस् न। साधारण पेट्रोल नै हो।",
-                    "zh": "麻烦给4号油枪预付35美元，加普通无铅汽油就行。",
-                    "ko": "4번 주유기에 35달러만 넣어 주실 수 있을까요? 일반 휘발유로요."
+                    "en": "Could I put $35 on pump 4, please?",
+                    "ja": "すみません、4番ポンプに35ドル分入れたいんですが。",
+                    "ne": "सुन्नुस् न, पम्प नम्बर ४ मा ३५ डलरको तेल हालिदिन मिल्छ?",
+                    "zh": "麻烦帮我在4号油泵加35块钱的油好吗？",
+                    "ko": "저기, 4번 주유기에 35달러만 넣어주시겠어요?"
                   }
                 }
               ],
               "replies": [
                 {
                   "id": "l63-r-1",
-                  "en": "Happens all the time! You're set on pump 4 - any unused money refunds automatically.",
-                  "spokenText": "Happens all the time! You're set on pump four, any unused money refunds automatically.",
+                  "en": "Happens all the time! You're set on pump 4, and whatever you don't use goes right back on your card.",
+                  "spokenText": "Happens all the time! You're set on pump 4, and whatever you don't use goes right back on your card.",
                   "meaning": {
-                    "en": "Prepaying inside by pump number when your card fails outside",
-                    "ja": "よくあることですよ！4番をセットしました。満タンになって余った分は自動で返金されますからね。",
-                    "ne": "यस्तो त भइराख्छ नि! हजुरको पम्प ४ चालु भइसक्यो, बाँकी पैसा आफैँ कार्डमा फिर्ता आउँछ।",
-                    "zh": "常有的事！4号油枪给您开通好了，没加满的话，多出来的钱会自动原路退回。",
-                    "ko": "그런 일 아주 많아요! 4번 주유기 열어 드렸고요, 다 안 들어가고 남은 금액은 자동으로 환불돼요."
+                    "en": "Happens all the time! You're set on pump 4, and whatever you don't use goes right back on your card.",
+                    "ja": "よくあることですよ！4番ポンプ設定しましたのでどうぞ。余った分はそのままカードに返金されますからね。",
+                    "ne": "यस्तो भइहाल्छ नि! पम्प ४ मा मिलाइदिएको छु, अनि बचेको पैसा सिधै तपाईंको कार्डमा फिर्ता आउँछ।",
+                    "zh": "这事常有！4号泵开好了，加不满剩下的钱会自动退回您卡里。",
+                    "ko": "다들 자주 그래요! 4번 주유기 설정해 드렸고요, 남는 금액은 카드로 바로 환불됩니다."
                   }
                 }
               ],
@@ -561,21 +561,21 @@
                 },
                 {
                   "id": "l63-p-4",
-                  "en": "Is that supercharger open, or is the EV charger app-only?",
-                  "spokenText": "Is that supercharger open, or is the E V charger app only?",
+                  "en": "Is that EV charger open, or is it app-only?",
+                  "spokenText": "Is that EV charger open, or is it app-only?",
                   "tag": {
                     "en": "EV charging",
-                    "ja": "EV充電の確認",
-                    "ne": "इभी चार्जिङ",
-                    "zh": "问充电桩",
+                    "ja": "EV充電確認",
+                    "ne": "ईभी चार्जिङ",
+                    "zh": "充电确认",
                     "ko": "전기차 충전"
                   },
                   "meaning": {
-                    "en": "Asking for a pump receipt or checking an open EV charger",
-                    "ja": "あの急速充電器って今使えますか？それともEV充電はアプリ専用ですか？",
-                    "ne": "त्यो सुपरचार्जर खाली छ? अनि यो इभी चार्जर एपबाट मात्र चल्छ कि?",
-                    "zh": "那边那个超充桩空着吗？这里的充电桩只能用 App 启动吗？",
-                    "ko": "저 초급속 충전기 지금 쓸 수 있나요, 아니면 앱 전용인가요?"
+                    "en": "Is that EV charger open, or is it app-only?",
+                    "ja": "あのEV充電器って今使えます？それともアプリ専用ですか？",
+                    "ne": "त्यो EV चार्जर खाली छ, कि एपबाट मात्र चल्ने हो?",
+                    "zh": "那个新能源充电桩现在能用吗，还是只能用App？",
+                    "ko": "저 전기차 충전기 지금 쓸 수 있나요, 아니면 앱 전용인가요?"
                   }
                 }
               ],
@@ -810,40 +810,39 @@
             {
               "id": "l63-c1-t3",
               "who": "Rohan",
-              "avatar": "ben",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Could I put $35 on pump 4, please? Just regular unleaded.",
-              "spokenText": "Could I put thirty-five dollars on pump four, please? Just regular unleaded.",
+              "en": "Could I put $35 on pump 4, please? What if it fills up early?",
+              "spokenText": "Could I put $35 on pump 4, please? What if it fills up early?",
               "highlights": [
-                "Could I put $35 on pump 4, please?",
-                "regular unleaded"
+                "Could I put $35 on pump 4, please?"
               ],
+              "avatar": "ben",
               "meaning": {
-                "en": "Could I put $35 on pump 4, please? Just regular unleaded.",
-                "ja": "4番に35ドル分お願いします。レギュラーで大丈夫です。",
-                "ne": "पम्प ४ मा ३५ डलरको राखिदिनुस् न। साधारण पेट्रोल नै हो।",
-                "zh": "麻烦给4号油枪付35美元，加普通无铅汽油就行。",
-                "ko": "4번 주유기에 35달러만 넣어 주실 수 있을까요? 일반 휘발유로요."
+                "en": "Could I put $35 on pump 4, please? What if it fills up early?",
+                "ja": "すみません、4番ポンプに35ドル分入れたいんですが。もし途中で満タンになったらどうなります？",
+                "ne": "पम्प नम्बर ४ मा ३५ डलरको हालिदिनुस् न, है? त्योभन्दा अगाडि नै ट्याङ्की भरियो भने के हुन्छ नि?",
+                "zh": "麻烦在4号泵加35块钱的油。要是没到35就加满了怎么办？",
+                "ko": "4번 주유기에 35달러만 넣어주시겠어요? 혹시 그전에 가득 차면 어떻게 되나요?"
               }
             },
             {
               "id": "l63-c1-t4",
               "who": "Cashier",
-              "avatar": "alex",
               "side": "left",
               "speakerIndex": 0,
-              "en": "All set! Watch that curb out front - today is street sweeping.",
-              "spokenText": "All set! Watch that curb out front, today is street sweeping.",
+              "en": "You're all set on pump 4. Whatever you don't use goes right back on your card.",
+              "spokenText": "You're all set on pump 4. Whatever you don't use goes right back on your card.",
               "highlights": [
-                "street sweeping"
+                "pump 4"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "All set! Watch that curb out front - today is street sweeping.",
-                "ja": "はい、セットしました！お店の前は今日、道路清掃の日なので、路上駐車には気をつけてくださいね。",
-                "ne": "भयो, रेडी छ! बाहिर अगाडिको सडकछेउमा चाहिँ ख्याल गर्नुस् है, आज सडक सफाइको दिन हो।",
-                "zh": "弄好啦！外面路边您可别停，今天正好扫街。",
-                "ko": "다 됐어요! 앞쪽 도로변 주차는 조심하세요. 오늘 도로 청소 날이거든요."
+                "en": "You're all set on pump 4. Whatever you don't use goes right back on your card.",
+                "ja": "4番ポンプ、もう入れて大丈夫ですよ。使わなかった分はそのままカードに戻りますからね。",
+                "ne": "पम्प ४ मा मिलाइदिएको छु। प्रयोग नभएको पैसा सिधै तपाईंको कार्डमा फिर्ता जान्छ।",
+                "zh": "4号泵给您设好了。没加完的钱会自动退回您卡里。",
+                "ko": "4번 주유기 다 됐어요. 안 쓰신 금액은 카드로 바로 환불 처리됩니다."
               }
             }
           ]
@@ -1167,28 +1166,28 @@
               "prompts": [
                 {
                   "id": "l63-p-14",
-                  "en": "Could you call me with a written estimate before doing any work? Roughly when will it be ready?",
-                  "spokenText": "Could you call me with a written estimate before doing any work? Roughly when will it be ready?",
+                  "en": "Could you send me a written estimate before doing any work? Roughly when will it be ready?",
+                  "spokenText": "Could you send me a written estimate before doing any work? Roughly when will it be ready?",
                   "meaning": {
-                    "en": "Requesting a written estimate & pickup time upfront",
-                    "ja": "作業を始める前に、書面の見積もりを出してお電話いただけますか？だいたいいつ頃終わりそうでしょうか？",
-                    "ne": "कुनै काम सुरु गर्नुअघि लिखित एस्टिमेट निकालेर मलाई फोन गरिदिनुहुन्छ? अनि गाडी अन्दाजी कति बेलासम्म रेडी होला?",
-                    "zh": "动手修之前，能先给我打电话确认一下书面报价吗？大概什么时候能取车？",
-                    "ko": "수리에 들어가기 전에 먼저 연락해서 서면 견적서부터 안내해 주실 수 있을까요? 대략 언제쯤 끝날까요?"
+                    "en": "Could you send me a written estimate before doing any work? Roughly when will it be ready?",
+                    "ja": "作業に入る前に、書面の見積もりを送ってもらえますか？だいたいいつ頃できそうですか？",
+                    "ne": "काम सुरु गर्नुअघि लिखित इस्टिमेट पठाइदिन मिल्छ? लगभग कहिलेसम्म तयार हुन्छ होला?",
+                    "zh": "动手修之前能先发一份书面报价单吗？大概什么时候能好？",
+                    "ko": "작업 들어가기 전에 견적서부터 서면으로 보내주실 수 있나요? 대충 언제쯤 나올까요?"
                   }
                 }
               ],
               "replies": [
                 {
                   "id": "l63-r-9",
-                  "en": "Of course - we'll finish the inspection and call with your written estimate before touching anything.",
-                  "spokenText": "Of course, we'll finish the inspection and call with your written estimate before touching anything.",
+                  "en": "Of course, we'll finish the inspection and send over a written estimate before touching anything.",
+                  "spokenText": "Of course, we'll finish the inspection and send over a written estimate before touching anything.",
                   "meaning": {
-                    "en": "Requesting a written estimate & pickup time upfront",
-                    "ja": "もちろんです。点検が終わったら、作業に取りかかる前に書面の見積もりをご用意してお電話しますね。",
-                    "ne": "हुन्छ नि, हामी पहिला जाँच सकाएर अरू केही नछोई लिखित एस्टिमेट निकालेर हजुरलाई फोन गर्छौँ।",
-                    "zh": "没问题，检测完我们会先给您打电话确认书面报价，未经您同意绝不动手修。",
-                    "ko": "물론이죠. 점검이 끝나면 손대기 전에 서면 견적서 먼저 안내해 드릴게요."
+                    "en": "Of course, we'll finish the inspection and send over a written estimate before touching anything.",
+                    "ja": "もちろんです。点検が終わったら、手をつける前に書面の見積もりをお送りしますね。",
+                    "ne": "अवश्य, चेकजाँच सकाएर केही छुनुअघि नै लिखित इस्टिमेट पठाइदिन्छौँ।",
+                    "zh": "没问题，检查完之后动工前我们会先发一份书面报价给您。",
+                    "ko": "물론이죠, 점검 마치면 손대기 전에 먼저 서면 견적서 보내드릴게요."
                   }
                 }
               ],
@@ -1227,14 +1226,14 @@
               "prompts": [
                 {
                   "id": "l63-p-15",
-                  "en": "Calling with your written estimate - your front brakes need replacing, plus we suggest a $65 cabin filter.",
-                  "spokenText": "Calling with your written estimate, your front brakes need replacing, plus we suggest a sixty-five dollar cabin filter.",
+                  "en": "I just emailed your written estimate. Your front brakes need replacing, plus we recommend a $65 cabin filter.",
+                  "spokenText": "I just emailed your written estimate. Your front brakes need replacing, plus we recommend a $65 cabin filter.",
                   "meaning": {
-                    "en": "Checking parts and labor & declining non-urgent add-on repairs",
-                    "ja": "書面の見積もりができたのでお電話しました。フロントブレーキの交換が必要で、あわせて65ドルのエアコンフィルター交換もおすすめしています。",
-                    "ne": "हजुरको लिखित एस्टिमेट दिन फोन गरेको। अगाडिको ब्रेक फेर्नुपर्ने देखियो, अनि ६५ डलरमा क्याबिन फिल्टर पनि फेर्दा राम्रो हुन्छ।",
-                    "zh": "给您回电话确认一下书面报价，您的前刹车得换了，另外我们建议顺便换个65美元的空调滤芯。",
-                    "ko": "서면 견적서 안내드리려고 연락했어요. 앞 브레이크를 교체해야 하고, 65달러짜리 에어컨 필터 교체도 같이 추천드려요."
+                    "en": "I just emailed your written estimate. Your front brakes need replacing, plus we recommend a $65 cabin filter.",
+                    "ja": "先ほど書面の見積もりをメールでお送りしました。フロントブレーキの交換が必要なのと、あと65ドルのエアコンフィルター交換もおすすめしています。",
+                    "ne": "मैले भर्खरै तपाईंलाई लिखित इस्टिमेट इमेल गरिदिएँ। अगाडिको ब्रेक फेर्नुपर्ने छ, अनि ६५ डलरको क्याबिन फिल्टर पनि फेर्न सल्लाह दिन्छौँ।",
+                    "zh": "我刚把书面报价发您邮箱了。前刹车需要换，另外我们还建议换个65块钱的空调滤芯。",
+                    "ko": "방금 이메일로 견적서 보내드렸습니다. 앞 브레이크 교체가 필요하고, 65달러짜리 캐빈 필터도 같이 교체하시는 걸 권장해 드려요."
                   }
                 }
               ],
@@ -1343,20 +1342,20 @@
             {
               "id": "l63-c2-t1",
               "who": "Advisor",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Calling with your written estimate! Your front brake pads need replacing.",
-              "spokenText": "Calling with your written estimate! Your front brake pads need replacing.",
+              "en": "Hi Rohan, I just emailed your written estimate. Your front brake pads need replacing.",
+              "spokenText": "Hi Rohan, I just emailed your written estimate. Your front brake pads need replacing.",
               "highlights": [
                 "written estimate"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Calling with your written estimate! Your front brake pads need replacing.",
-                "ja": "書面の見積もりができたのでお電話しました！フロントのブレーキパッドの交換が必要です。",
-                "ne": "हजुरको लिखित एस्टिमेट दिन फोन गरेको! अगाडिको ब्रेक प्याड फेर्नुपर्ने भयो।",
-                "zh": "给您打电话确认一下书面报价，您的前刹车片需要更换了。",
-                "ko": "서면 견적서 나와서 연락드렸어요! 앞 브레이크 패드를 교체해야 해요."
+                "en": "Hi Rohan, I just emailed your written estimate. Your front brake pads need replacing.",
+                "ja": "ローハンさん、先ほど見積書をメールでお送りしました。フロントのブレーキパッドの交換が必要ですね。",
+                "ne": "नमस्ते रोहन, मैले भर्खरै लिखित इस्टिमेट इमेल गरिदिएँ। अगाडिको ब्रेक प्याड फेर्नुपर्ने देखियो।",
+                "zh": "罗汉，我刚把报价单发您邮箱了。您这车前刹车片得换了。",
+                "ko": "로한 님, 방금 이메일로 견적서 보내드렸어요. 앞 브레이크 패드를 교체해야 할 것 같습니다."
               }
             },
             {
@@ -1761,8 +1760,8 @@
       "en": "Left my headlights on, and now my battery's dead.",
       "spokenText": "Left my headlights on, and now my battery's dead.",
       "practiceKind": "vocab",
-      "vocabWord": "battery dead",
-      "vocabWordSpoken": "battery dead",
+      "vocabWord": "dead battery",
+      "vocabWordSpoken": "dead battery",
       "vocabShortGloss": {
         "ja": "バッテリー上がり",
         "ne": "ब्याट्री पूरै डाउन हुनु",
@@ -1930,8 +1929,8 @@
       "spokenText": "Hey, pump four isn't taking my ZIP code. Can I prepay inside?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Happens all the time! You're set on pump 4 - any unused money refunds automatically.",
-        "spokenText": "Happens all the time! You're set on pump four, any unused money refunds automatically."
+        "en": "Happens all the time! You're set on pump 4, and whatever you don't use goes right back on your card.",
+        "spokenText": "Happens all the time! You're set on pump 4, and whatever you don't use goes right back on your card."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1961,34 +1960,34 @@
     },
     {
       "id": "l63-p-2",
-      "en": "Could I put $35 on pump 4, please? Just regular unleaded.",
-      "spokenText": "Could I put thirty-five dollars on pump four, please? Just regular unleaded.",
+      "en": "Could I put $35 on pump 4, please?",
+      "spokenText": "Could I put $35 on pump 4, please?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Happens all the time! You're set on pump 4 - any unused money refunds automatically.",
-        "spokenText": "Happens all the time! You're set on pump four, any unused money refunds automatically."
+        "en": "Happens all the time! You're set on pump 4, and whatever you don't use goes right back on your card.",
+        "spokenText": "Happens all the time! You're set on pump 4, and whatever you don't use goes right back on your card."
       },
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Gas, EV & Parking",
-        "ja": "給油・EV充電・駐車",
-        "ne": "ग्यास, इभी र पार्किङ",
-        "zh": "加油、充电与停车",
-        "ko": "주유·충전·주차"
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
       },
       "contextCue": {
         "en": "Prepaying inside by pump number when your card fails outside - Remember your pump number before walking inside, and don't worry about guessing exact gallons: unused dollars refund automatically if your tank clicks full early.",
-        "ja": "給油機でカードが通らず店内で前払いする（店内に入る前に給油機の番号を覚えておきましょう。日本の「満タン」と違って金額指定で前払いしますが、途中で満タンになれば余った分は自動返金されるので、少し多めに伝えても安心です。）",
-        "ne": "बाहिर कार्ड नचल्दा भित्र पम्प नम्बर भनेर प्रिपे गर्ने (भित्र छिर्नुअघि आफ्नो पम्प नम्बर याद राख्नुस्। ट्याङ्की कतिमा भरिएला भनेर हिसाब गरिरहनु पर्दैन, अगाडि नै भरियो भने बाँकी पैसा आफैँ कार्डमा रिफन्ड हुन्छ।)",
-        "zh": "油枪刷卡失败，进店报油枪号预付（进店前先记好油枪号，金额不用抠太准，也不用费劲换算加仑和升。油箱提前跳枪加满的话，多付的部分会自动退回卡里。）",
-        "ko": "카드 결제 오류로 매장 안에서 선결제할 때 (들어가기 전에 주유기 번호부터 외워 두는 게 핵심이에요. 탱크 용량을 갤런 단위로 정확히 계산할 필요 없이 넉넉히 걸어 두면, 다 찼을 때 남은 금액은 자동으로 환불돼요.)"
+        "ja": "屋外の給油機で郵便番号が通らず、店内でポンプ番号を伝えて前払いする（店に入る前にポンプ番号を覚えておき、金額は多めでも大丈夫です。満タンになって余った分は自動でカードへ返金されます。）",
+        "ne": "पम्पमा ZIP कोड नचल्दा पसलभित्र पम्प नम्बर भनी प्रिपेड तिर्दा (पसलभित्र पस्नुअघि पम्प नम्बर हेरेर जानुस्; ट्याङ्की छिटै भरिएमा बाँकी रकम कार्डमै आफैँ फिर्ता हुन्छ।)",
+        "zh": "加油机刷卡报错时进店按油枪号预付油费（进店前记好油枪编号就行；就算充多了也不用担心，油箱提前加满时差额会自动退回卡里。）",
+        "ko": "단말기 오류 시 매장 안에서 주유기 번호로 선결제하기 (매장에 들어가기 전 주유기 번호만 기억해 두세요. 중간에 가득 차서 남은 금액은 카드로 자동 환불됩니다.)"
       },
       "meaning": {
-        "en": "Prepaying inside by pump number when your card fails outside",
-        "ja": "4番に35ドル分お願いします。レギュラーで大丈夫です。",
-        "ne": "पम्प ४ मा ३५ डलरको प्रिपे गरिदिनुस् न। साधारण पेट्रोल नै हो।",
-        "zh": "麻烦给4号油枪预付35美元，加普通无铅汽油就行。",
-        "ko": "4번 주유기에 35달러만 넣어 주실 수 있을까요? 일반 휘발유로요."
+        "en": "Could I put $35 on pump 4, please?",
+        "ja": "すみません、4番ポンプに35ドル分入れたいんですが。",
+        "ne": "सुन्नुस् न, पम्प नम्बर ४ मा ३५ डलरको तेल हालिदिन मिल्छ?",
+        "zh": "麻烦帮我在4号油泵加35块钱的油好吗？",
+        "ko": "저기, 4번 주유기에 35달러만 넣어주시겠어요?"
       },
       "scene": "directions-map",
       "seed": 76,
@@ -1996,30 +1995,30 @@
     },
     {
       "id": "l63-r-1",
-      "en": "Happens all the time! You're set on pump 4 - any unused money refunds automatically.",
-      "spokenText": "Happens all the time! You're set on pump four, any unused money refunds automatically.",
+      "en": "Happens all the time! You're set on pump 4, and whatever you don't use goes right back on your card.",
+      "spokenText": "Happens all the time! You're set on pump 4, and whatever you don't use goes right back on your card.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Gas, EV & Parking",
-        "ja": "給油・EV充電・駐車",
-        "ne": "ग्यास, इभी र पार्किङ",
-        "zh": "加油、充电与停车",
-        "ko": "주유·충전·주차"
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
       },
       "contextCue": {
         "en": "When someone says \"Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?\" (Remember your pump number before walking inside, and don't worry about guessing exact gallons: unused dollars refund automatically if your tank clicks full early.)",
-        "ja": "「Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?」と言われたときの返事（店内に入る前に給油機の番号を覚えておきましょう。日本の「満タン」と違って金額指定で前払いしますが、途中で満タンになれば余った分は自動返金されるので、少し多めに伝えても安心です。）",
-        "ne": "\"Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?\" भन्दा फर्काउने जवाफ (भित्र छिर्नुअघि आफ्नो पम्प नम्बर याद राख्नुस्। ट्याङ्की कतिमा भरिएला भनेर हिसाब गरिरहनु पर्दैन, अगाडि नै भरियो भने बाँकी पैसा आफैँ कार्डमा रिफन्ड हुन्छ।)",
-        "zh": "当对方说“Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?”时的回应（进店前先记好油枪号，金额不用抠太准，也不用费劲换算加仑和升。油箱提前跳枪加满的话，多付的部分会自动退回卡里。）",
-        "ko": "\"Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?\"라고 말을 걸어왔을 때의 대답 (들어가기 전에 주유기 번호부터 외워 두는 게 핵심이에요. 탱크 용량을 갤런 단위로 정확히 계산할 필요 없이 넉넉히 걸어 두면, 다 찼을 때 남은 금액은 자동으로 환불돼요.)"
+        "ja": "「Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?」と言われたときの返事（店に入る前にポンプ番号を覚えておき、金額は多めでも大丈夫です。満タンになって余った分は自動でカードへ返金されます。）",
+        "ne": "\"Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?\" भन्दा फर्काउने जवाफ (पसलभित्र पस्नुअघि पम्प नम्बर हेरेर जानुस्; ट्याङ्की छिटै भरिएमा बाँकी रकम कार्डमै आफैँ फिर्ता हुन्छ।)",
+        "zh": "当对方说“Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?”时的回应（进店前记好油枪编号就行；就算充多了也不用担心，油箱提前加满时差额会自动退回卡里。）",
+        "ko": "\"Hey, pump 4 isn't taking my ZIP code. Can I prepay inside?\"라고 말을 걸어왔을 때의 대답 (매장에 들어가기 전 주유기 번호만 기억해 두세요. 중간에 가득 차서 남은 금액은 카드로 자동 환불됩니다.)"
       },
       "meaning": {
-        "en": "Prepaying inside by pump number when your card fails outside",
-        "ja": "よくあることですよ！4番をセットしました。満タンになって余った分は自動で返金されますからね。",
-        "ne": "यस्तो त भइराख्छ नि! हजुरको पम्प ४ चालु भइसक्यो, बाँकी पैसा आफैँ कार्डमा फिर्ता आउँछ।",
-        "zh": "常有的事！4号油枪给您开通好了，没加满的话，多出来的钱会自动原路退回。",
-        "ko": "그런 일 아주 많아요! 4번 주유기 열어 드렸고요, 다 안 들어가고 남은 금액은 자동으로 환불돼요."
+        "en": "Happens all the time! You're set on pump 4, and whatever you don't use goes right back on your card.",
+        "ja": "よくあることですよ！4番ポンプ設定しましたのでどうぞ。余った分はそのままカードに返金されますからね。",
+        "ne": "यस्तो भइहाल्छ नि! पम्प ४ मा मिलाइदिएको छु, अनि बचेको पैसा सिधै तपाईंको कार्डमा फिर्ता आउँछ।",
+        "zh": "这事常有！4号泵开好了，加不满剩下的钱会自动退回您卡里。",
+        "ko": "다들 자주 그래요! 4번 주유기 설정해 드렸고요, 남는 금액은 카드로 바로 환불됩니다."
       },
       "scene": "directions-map",
       "seed": 77,
@@ -2062,8 +2061,8 @@
     },
     {
       "id": "l63-p-4",
-      "en": "Is that supercharger open, or is the EV charger app-only?",
-      "spokenText": "Is that supercharger open, or is the E V charger app only?",
+      "en": "Is that EV charger open, or is it app-only?",
+      "spokenText": "Is that EV charger open, or is it app-only?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Here you go! Outdoor pump printers run out of paper all the time.",
@@ -2072,24 +2071,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Gas, EV & Parking",
-        "ja": "給油・EV充電・駐車",
-        "ne": "ग्यास, इभी र पार्किङ",
-        "zh": "加油、充电与停车",
-        "ko": "주유·충전·주차"
+        "ja": "給油・EV・路上駐車",
+        "ne": "ग्यास, ईभी र पार्किङ",
+        "zh": "加油充电与停车",
+        "ko": "주유·충전·노상 주차"
       },
       "contextCue": {
         "en": "Asking for a pump receipt or checking an open EV charger",
-        "ja": "レシートをもらう・EV充電器の空きを聞く",
-        "ne": "पम्पको रसिद माग्ने वा खाली इभी चार्जर सोध्ने",
-        "zh": "补打加油小票或问空余充电桩",
-        "ko": "주유 영수증 요청·전기차 충전기 확인"
+        "ja": "レシートをレジでもらう、またはEV充電器・急速充電器の空きを尋ねる",
+        "ne": "पम्पको बिल माग्दा वा खाली ईभी चार्जर र सुपरचार्जरबारे सोध्दा",
+        "zh": "在柜台补打加油小票或询问空闲充电桩",
+        "ko": "주유 영수증 요청 및 빈 전기차 충전기 확인하기"
       },
       "meaning": {
-        "en": "Asking for a pump receipt or checking an open EV charger",
-        "ja": "あの急速充電器って今使えますか？それともEV充電はアプリ専用ですか？",
-        "ne": "त्यो सुपरचार्जर खाली छ? अनि यो इभी चार्जर एपबाट मात्र चल्छ कि?",
-        "zh": "那边那个超充桩空着吗？这里的充电桩只能用 App 启动吗？",
-        "ko": "저 초급속 충전기 지금 쓸 수 있나요, 아니면 앱 전용인가요?"
+        "en": "Is that EV charger open, or is it app-only?",
+        "ja": "あのEV充電器って今使えます？それともアプリ専用ですか？",
+        "ne": "त्यो EV चार्जर खाली छ, कि एपबाट मात्र चल्ने हो?",
+        "zh": "那个新能源充电桩现在能用吗，还是只能用App？",
+        "ko": "저 전기차 충전기 지금 쓸 수 있나요, 아니면 앱 전용인가요?"
       },
       "scene": "directions-map",
       "seed": 79,
@@ -2788,30 +2787,30 @@
     },
     {
       "id": "l63-r-9",
-      "en": "Of course - we'll finish the inspection and call with your written estimate before touching anything.",
-      "spokenText": "Of course, we'll finish the inspection and call with your written estimate before touching anything.",
+      "en": "Of course, we'll finish the inspection and send over a written estimate before touching anything.",
+      "spokenText": "Of course, we'll finish the inspection and send over a written estimate before touching anything.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Breakdowns & Auto Shop",
-        "ja": "路上トラブル・整備工場",
-        "ne": "गाडी बिग्रिँदा र वर्कसप",
-        "zh": "路边求助与修车",
-        "ko": "고장·정비소 견적"
+        "ja": "故障対応と修理見積もり",
+        "ne": "गाडी मर्मत र इस्टिमेट",
+        "zh": "道路救援与修车报价",
+        "ko": "고장 대처와 수리 견적"
       },
       "contextCue": {
         "en": "When someone says \"Could you call me with a written estimate before doing any work? Roughly when will it be ready?\" (Requesting a written estimate upfront protects you from unauthorized repairs before they turn a wrench.)",
-        "ja": "「Could you call me with a written estimate before doing any work? Roughly when will it be ready?」と言われたときの返事（車を預ける段階で「作業前に書面の見積もりを出して連絡してほしい」と伝えておくと、同意していない修理を勝手に進められる心配がなく安心です。）",
-        "ne": "\"Could you call me with a written estimate before doing any work? Roughly when will it be ready?\" भन्दा फर्काउने जवाफ (काम थाल्नुअघि नै लिखित एस्टिमेट मागेर राख्नुस्। यसो गर्दा तपाईंको सहमतिबिना नसोधीकनै महँगो मर्मत सुरु हुने जोखिम टर्छ।)",
-        "zh": "当对方说“Could you call me with a written estimate before doing any work? Roughly when will it be ready?”时的回应（把“先给书面报价再动工”提前说在前面，在国外修车店完全是常规操作，不会显得挑刺，也能避免取车时冒出没商量过的收费项。）",
-        "ko": "\"Could you call me with a written estimate before doing any work? Roughly when will it be ready?\"라고 말을 걸어왔을 때의 대답 (수리 전에 서면 견적서를 요청하는 건 미국 정비소에서 아주 당연한 절차예요. 내 동의 없이 임의로 작업이 진행되는 걸 확실히 막아 줘요.)"
+        "ja": "「Could you call me with a written estimate before doing any work? Roughly when will it be ready?」と言われたときの返事（作業を始める前に書面見積もりをお願いしておくと、勝手な追加整備や高額請求を防げます。）",
+        "ne": "\"Could you call me with a written estimate before doing any work? Roughly when will it be ready?\" भन्दा फर्काउने जवाफ (काम थाल्नुअघि नै लिखित इस्टिमेट माग्दा अनावश्यक खर्च लाग्नबाट बचिन्छ।)",
+        "zh": "当对方说“Could you call me with a written estimate before doing any work? Roughly when will it be ready?”时的回应（动手修之前要求先给书面报价，能有效防止出现未经同意的费用。）",
+        "ko": "\"Could you call me with a written estimate before doing any work? Roughly when will it be ready?\"라고 말을 걸어왔을 때의 대답 (승인 전에 서면 견적부터 받으면 원치 않는 추가 수리비 청구를 막을 수 있어요.)"
       },
       "meaning": {
-        "en": "Requesting a written estimate & pickup time upfront",
-        "ja": "もちろんです。点検が終わったら、作業に取りかかる前に書面の見積もりをご用意してお電話しますね。",
-        "ne": "हुन्छ नि, हामी पहिला जाँच सकाएर अरू केही नछोई लिखित एस्टिमेट निकालेर हजुरलाई फोन गर्छौँ।",
-        "zh": "没问题，检测完我们会先给您打电话确认书面报价，未经您同意绝不动手修。",
-        "ko": "물론이죠. 점검이 끝나면 손대기 전에 서면 견적서 먼저 안내해 드릴게요."
+        "en": "Of course, we'll finish the inspection and send over a written estimate before touching anything.",
+        "ja": "もちろんです。点検が終わったら、手をつける前に書面の見積もりをお送りしますね。",
+        "ne": "अवश्य, चेकजाँच सकाएर केही छुनुअघि नै लिखित इस्टिमेट पठाइदिन्छौँ।",
+        "zh": "没问题，检查完之后动工前我们会先发一份书面报价给您。",
+        "ko": "물론이죠, 점검 마치면 손대기 전에 먼저 서면 견적서 보내드릴게요."
       },
       "scene": "directions-map",
       "seed": 101,

@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Music64Context,music64Terms} from './Music64Context'
+import {music64Motion} from './music64Motion'
 import {
   DirectionArrow,
   GroundShadow,
@@ -2792,5 +2795,8 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of music64Terms) LESSON_VECTORS[term]=()=> <Music64Context term={term}/>
+for (const [term,scene] of Object.entries(music64Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

@@ -1,5 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { createServer } from 'vite'
@@ -67,14 +68,14 @@ test('English Tests, IELTS directory, and individual skill pages render', { time
       assert.ok(markup.includes(expected), area + ': TOEIC skeleton missing')
       if (area !== 'home') assert.ok(markup.includes('English Tests'), area + ': breadcrumb missing')
       if (area === 'home') {
-        assert.match(markup, /<fieldset[^>]*>/)
-        assert.equal((markup.match(/class="tch-part"/g) || []).length, 7)
+        assert.match(markup, /<nav[^>]+aria-label="Lesson mode"/)
+        assert.equal((markup.match(/class="partRow(?: here)?"/g) || []).length, 7)
         for (let part = 1; part <= 7; part++) {
           const section = part < 5 ? 'listening' : 'reading'
           assert.ok(markup.includes(`href="#/application/tests/toeic/${section}?mode=study&amp;part=${part}"`))
         }
         assert.match(markup, /href="#\/application\/tests\/toeic\/mocks"/)
-        assert.doesNotMatch(markup, /diagnostic-30|mock-form-0[23]|entitlement/i)
+        assert.match(markup, /assets\/toeic\/office-conversation\.svg/)
       }
     }
   } finally {
@@ -147,11 +148,15 @@ test('The Other Half of English guide, foundations, 13 study and practice chapte
     const { LanguageProvider } = await vite.ssrLoadModule('/src/web/Language.jsx')
     const renderOh = (hash) => renderToStaticMarkup(createElement(LanguageProvider, null, createElement(OtherHalfCourse, { route: parseRoute(hash) })))
     for (const [hash, expected] of [
-      ['#/other-half', 'Choose what to learn'],
+      ['#/other-half', 'What the words leave out'],
       ['#/other-half?view=unspoken', 'What they say. What they mean.'],
       ['#/other-half?view=habits', 'Read the moment first'],
       ['#/principles', 'Close clearly and kindly'],
-      ['#/other-half?view=worlds', 'Choose what to learn'],
+      ['#/other-half?view=worlds', 'What the words leave out'],
+      ['#/other-half?view=opening', 'Choose what to learn'],
+      ['#/other-half/learn/01', 'What the words leave out'],
+      ['#/other-half/learn/02?step=predict', 'When you’re not quite sure'],
+      ['#/other-half/learn/06?step=transfer', 'When you’re not quite sure'],
       ['#/other-half/01', 'Where slang comes from'],
       ['#/other-half/02', 'Everyday slang'],
       ['#/other-half/03', 'Adult language'],
@@ -194,9 +199,21 @@ test('The Other Half of English guide, foundations, 13 study and practice chapte
     const habits = renderOh('#/other-half?view=habits')
     const introduction = renderOh('#/other-half/introduction')
     assert.ok(introduction.includes('Recognition, not imitation.'), 'course introduction remains accessible')
-    assert.ok(overview.includes('other-half/introduction'), 'guide links to deeper reading')
-    assert.equal((habits.match(/class="oh-habit-card"/g) || []).length, 8, 'all eight integrated conversation principles render cleanly')
-    assert.ok(overview.includes('href="#/other-half/01"') && overview.includes('href="#/other-half/13"'), 'all 13 chapters reachable from Course Map')
+    const archivedOpening = renderOh('#/other-half?view=opening')
+    assert.match(archivedOpening, /class="ohb-tone-demo" data-scene="good-news"/)
+    assert.match(overview, /<article class="oh-essay" lang="en"/)
+    assert.match(overview, /<h1[^>]*>The Other Half of English<\/h1>.*?<q lang="en">It’s cold in here\.<\/q>/s)
+    assert.doesNotMatch(overview, /ohp-|ohb-tone-demo|<details|<form|<button|Learning path|Vocabulary|Continue learning|Reference library/)
+    assert.doesNotMatch(overview, /other-half-sources|Grice-1975\.pdf|Grounding in Communication|<footer/)
+    for (const line of ['Can you send that over?', 'No rush', 'I’m down.', 'Can you let me know by eight?', 'Want me to close it?']) {
+      assert.ok(overview.includes(`<q lang="en">${line}</q>`), line)
+    }
+    const notes = readFileSync(new URL('../src/web/other-half/essay-editorial-notes.md', import.meta.url), 'utf8')
+    assert.ok(notes.includes('Grice-1975.pdf') && notes.includes('Grounding in Communication'), 'provenance is retained outside the reader-facing article')
+    assert.equal(renderOh('#/other-half?view=worlds'), overview, 'old map links fall back to the same reading')
+    assert.equal(renderOh('#/other-half/learn/04?step=transfer'), overview, 'replaced guided-path links keep a readable destination without controls')
+    assert.doesNotMatch(introduction, /class="ohb-tone-demo"/, 'the history and rationale still have their bookmarked page')
+    assert.equal((habits.match(/class="oh-habit-card"/g) || []).length, 8, 'all eight original conversation principles still render')
     const slangDict = renderOh('#/other-half?view=slang')
     assert.ok(slangDict.includes('182 listed entries'), 'slang dictionary lists all 182 source entries')
     assert.ok(slangDict.includes('type="search"'), 'slang dictionary exposes search filter')
@@ -212,6 +229,8 @@ test('The Other Half of English guide, foundations, 13 study and practice chapte
     for (const item of topics) {
       const study = renderOh(item.href)
       const practice = renderOh(item.href + '/practice')
+      assert.match(study, /class="ohb-chapter-index"/, item.id + ': accessible study landmarks')
+      assert.doesNotMatch(practice, /class="ohb-chapter-index"/, item.id + ': practice stays focused on the questions')
       assert.ok(study.includes('href="' + item.href + '/practice"'), 'practice link for ' + item.id)
       assert.ok(practice.includes('href="' + item.href + '"'), 'study link for ' + item.id)
       assert.match(practice, /class="ohb-practice"/)
@@ -226,16 +245,26 @@ test('The Other Half of English guide, foundations, 13 study and practice chapte
       }
     }
     assert.equal(ids.size, 52, 'every scenario has its own answer state')
+    const { otherHalfEssay } = await vite.ssrLoadModule('/src/web/other-half/otherHalfEssayText.js')
     for (const lang of ['en','ja','ne','zh','ko']) {
       storage.set('artico.explanation-language.v1', lang)
-      const guide = renderOh('#/other-half')
-      assert.ok(guide.includes(guideLabel(lang, 'question')), lang + ' opening prompt')
-      assert.ok(guide.includes(topicHint(lang, topics[4])), lang + ' topic purpose')
-      assert.ok(renderOh('#/other-half/04/practice').includes(guideLabel(lang, 'situations')), lang + ' practice navigation')
+      const essay = renderOh('#/other-half')
+      const prose = otherHalfEssay[lang]
+      assert.ok(essay.includes(prose.title) && essay.includes(prose.context) && essay.includes(prose.uncertainty), lang + ' localized title and essay')
+      assert.match(essay, /<q lang="en">Can you let me know by eight\?<\/q>/, lang + ' original English dialogue')
+      assert.ok(essay.includes('<q lang="en">Want me to close it?</q>'), lang + ' reads to the final window callback')
+      assert.doesNotMatch(essay, /<footer|oh-essay-sources/, lang + ' closes with prose, not an interface block')
+      assert.ok(renderOh('#/other-half?view=opening').includes(guideLabel(lang, 'question')), lang + ' archived opening prompt')
+      assert.ok(renderOh('#/other-half/04/practice').includes(guideLabel(lang, 'situations')), lang + ' historic practice navigation')
     }
     storage.set('artico.explanation-language.v1', 'en')
-    storage.set('artico.other-half.prefs.v2', JSON.stringify({ last: 'ch-04', mode: 'practice' }))
-    assert.match(renderOh('#/other-half'), /href="#\/other-half\/04\/practice" class="ohb-resume"/)
+    const oldBook = JSON.stringify({ last: 'ch-04', mode: 'practice' })
+    const oldPath = JSON.stringify({ last: { id: '02', stage: 'transfer' }, marks: {}, finished: ['01'] })
+    storage.set('artico.other-half.prefs.v2', oldBook)
+    storage.set('artico.other-half.path.v1', oldPath)
+    assert.equal(renderOh('#/other-half'), overview, 'existing progress never adds controls to the essay')
+    assert.equal(storage.get('artico.other-half.prefs.v2'), oldBook)
+    assert.equal(storage.get('artico.other-half.path.v1'), oldPath)
     // Verify inline expanded detail drawers & Words in this conversation when opened via saved prefs
     storage.set('artico.other-half.prefs.v2', JSON.stringify({
       visited: [],
@@ -279,9 +308,9 @@ test('Application directories preserve course access with minimal navigation', {
       assert.ok(html.includes('/overview/study'), 'Everything about IELTS remains accessible from Hub')
     }
     const other = await render('OtherHalfCourse', '#/other-half')
-    assert.ok(!other.includes('oh-cover'), 'no cover on the unified guide')
-    assert.ok(other.includes('href="#/lesson/146/study"'), 'links back to Lesson 146 Vocabulary')
-    for (let number = 1; number <= 13; number++) assert.ok(other.includes('href="#/other-half/' + String(number).padStart(2,'0') + '"'), 'chapter ' + number + ' remains accessible from course map')
+    assert.match(other, /class="oh-essay"/)
+    assert.doesNotMatch(other, /oh-cover|ohp-outline|href="#\/lesson\/146\/study"/, 'article has no cover, course path, or second vocabulary entry')
+    assert.doesNotMatch(other, /id="other-half-sources"|class="oh-essay-sources"/, 'the essay ends with prose')
     const chapter = await render('OtherHalfCourse', '#/other-half/01')
     assert.ok(chapter.includes('Words travel') && chapter.includes('ohb-pattern-box'), 'chapter renders pattern visual breakdown')
     assert.ok(chapter.includes('ohb-reader-nav'), 'reader groups lesson controls in one toolbar')

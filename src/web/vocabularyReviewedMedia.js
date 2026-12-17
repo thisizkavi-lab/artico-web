@@ -1,0 +1,54 @@
+// Exact original audio keys for legacy entries whose visible term was split or
+// normalized after recording. The audio retains the original lexical variants.
+const families = {
+  4: [
+    ['eat breakfast','have breakfast'],
+    ['eat lunch','have lunch'],
+    ['eat dinner','have dinner'],
+    ['do the dishes','wash the dishes'],
+    ['drink tea or coffee','have tea or coffee'],
+    ['check your emails','check email'],
+  ],
+  8: [
+    ['be on the fence','on the fence','sit on the fence'],
+    ['cold feet','get cold feet'],
+    ['have a heart of gold','heart of gold'],
+  ],
+}
+const exactAliases = {
+  3:Object.fromEntries(['Always','Usually','Often','Sometimes','Rarely / seldom','Never'].map(key=>[key.toLowerCase(),key])),
+}
+
+export function vocabularyArtworkKey(term,topic) {
+  const variants=families[topic]?.find(group=>group.includes(term))
+  return variants ? variants.join(' / ') : term
+}
+
+const contextualIdioms = new Set([
+    'be on the fence / on the fence / sit on the fence','cold feet / get cold feet',
+    'have a heart of gold / heart of gold','let the cat out of the bag',
+    'face the music','piece of cake','head over heels','pain in the neck',
+    'pulling your leg','hear something on the grapevine','hit the nail on the head',
+    'on the ball','take something with a pinch of salt','spill the beans',
+ ])
+
+export function vocabularyHasContextualIdiomArt(term,topic) {
+ return topic===8 && contextualIdioms.has(vocabularyArtworkKey(term,topic))
+}
+
+export function vocabularyReviewedAudio(term,topic) {
+  const key=vocabularyArtworkKey(term,topic)
+  if(key!==term) return { key,topic }
+  const recorded=exactAliases[topic]?.[term]
+  if(recorded) return {key:recorded,topic}
+  if(topic===11 && term==='do the dishes') return {key:'do the dishes / wash the dishes',topic:4}
+  if(topic===73 && term==='percentages') return {key:'percentages / percentage / percent',topic:2}
+  return null
+}
+
+// Reserve a text-first override only when a word cannot yet get a fair visual
+// prompt. The previous Personality and Feelings overrides now use reviewed art.
+const textFirst = {}
+export function vocabularyIsTextFirstArt(term,topic) {
+  return Boolean(textFirst[topic]?.has(term))
+}

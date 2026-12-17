@@ -258,14 +258,14 @@
                 },
                 {
                   "id": "l3-st-p5",
-                  "en": "Guess who walked right into the coffee shop after that?",
-                  "spokenText": "Guess who walked right into the coffee shop after that?",
+                  "en": "They actually upgraded our hotel room for free!",
+                  "spokenText": "They actually upgraded our hotel room for free!",
                   "meaning": {
-                    "en": "Reacting to good news or a surprise twist",
-                    "ja": "そのあとカフェに誰が入ってきたと思う？",
-                    "ne": "त्यसपछि कफी सपमा को छिर्‍यो होला, भन त?",
-                    "zh": "你猜后来谁正好走进那家咖啡店了？",
-                    "ko": "그다음에 카페에 누가 들어왔는지 맞혀 봐!"
+                    "en": "They actually upgraded our hotel room for free!",
+                    "ja": "なんと、ホテルの部屋を無料でアップグレードしてくれたんですよ！",
+                    "ne": "झन् त्यहाँ त हाम्रो होटेलको कोठा सित्तैमा अपग्रेड गरिदिए नि!",
+                    "zh": "他们居然免费帮我们升级了酒店房间！",
+                    "ko": "글쎄 호텔 방을 무료로 업그레이드해 줬지 뭐예요!"
                   }
                 }
               ],
@@ -363,14 +363,14 @@
               "prompts": [
                 {
                   "id": "l3-st-p6",
-                  "en": "My alarm broke and I missed my bus in the rain.",
-                  "spokenText": "My alarm broke and I missed my bus in the rain.",
+                  "en": "My alarm didn't go off and I missed my bus in the rain.",
+                  "spokenText": "My alarm didn't go off and I missed my bus in the rain.",
                   "meaning": {
-                    "en": "Showing quick empathy for bad luck",
-                    "ja": "目覚ましが壊れて、雨の中バスに乗り遅れちゃったんだ。",
-                    "ne": "मेरो अलार्म बिग्रिएछ, अनि झरीमा बस पनि छुट्यो।",
-                    "zh": "我闹钟坏了，下雨天还没赶上公交。",
-                    "ko": "알람이 고장 나서 비 오는데 버스까지 놓쳤어요."
+                    "en": "My alarm didn't go off and I missed my bus in the rain.",
+                    "ja": "目覚ましが鳴らなくて、雨の中バスに乗り遅れちゃった。",
+                    "ne": "मेरो अलार्म नै बजेन, अनि पानीमा बस पनि छुट्यो।",
+                    "zh": "我闹钟没响，结果下雨天还错过了公交。",
+                    "ko": "알람이 안 울려서 비 오는 날 버스까지 놓쳤잖아요."
                   }
                 },
                 {
@@ -582,18 +582,18 @@
             {
               "id": "l3-c1-t1",
               "who": "Hannah",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "My alarm broke and I missed my bus in the rain.",
-              "spokenText": "My alarm broke and I missed my bus in the rain.",
+              "en": "My alarm didn't go off, and I missed my bus in the rain.",
+              "spokenText": "My alarm didn't go off, and I missed my bus in the rain.",
               "highlights": [],
+              "avatar": "emma",
               "meaning": {
-                "en": "My alarm broke and I missed my bus in the rain.",
-                "ja": "目覚ましが壊れて、雨の中バスに乗り遅れちゃったんです。",
-                "ne": "मेरो अलार्म बिग्रिएछ, अनि झरीमा बस पनि छुट्यो।",
-                "zh": "我闹钟坏了，下雨天还没赶上公交。",
-                "ko": "알람이 고장 나서 비 오는데 버스까지 놓쳤어요."
+                "en": "My alarm didn't go off, and I missed my bus in the rain.",
+                "ja": "目覚ましが鳴らなくて、雨の中バスに乗り遅れちゃってさ。",
+                "ne": "मेरो अलार्म नै बजेन, अनि पानी पर्दापर्दै बस पनि छुट्यो नि।",
+                "zh": "我闹钟没响，冒着雨还错过了公交。",
+                "ko": "알람이 안 울려서 비 오는데 버스까지 놓쳤어요."
               }
             },
             {
@@ -618,38 +618,39 @@
             {
               "id": "l3-c1-t3",
               "who": "Hannah",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Nope, my neighbor drove past and gave me a ride! Am I rambling?",
-              "spokenText": "Nope, my neighbor drove past and gave me a ride! Am I rambling?",
-              "highlights": [],
+              "en": "Nope, my neighbor gave me a ride, and the craziest thing happened... wait, am I rambling?",
+              "spokenText": "Nope, my neighbor gave me a ride, and the craziest thing happened... wait, am I rambling?",
+              "highlights": [
+                "wait, am I rambling?"
+              ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Nope, my neighbor drove past and gave me a ride! Am I rambling?",
-                "ja": "いえ、それが近所の人が車で通りかかって乗せてくれたんですよ！あ、私ばかり話しすぎですかね？",
-                "ne": "अहँ, पुगिनँ नि! मेरो छिमेकी गाडीमा जाँदै हुनुहुँदो रहेछ, लिफ्ट दिनुभयो। मैले अलि धेरै पो लम्ब्याएँ कि क्या हो?",
-                "zh": "没迟到，正好邻居开车路过捎了我一程！哎，我是不是太啰嗦了？",
-                "ko": "아니요, 이웃분이 차로 지나가다가 태워 주셨어요! 어, 저 너무 길게 얘기하고 있나요?"
+                "en": "Nope, my neighbor gave me a ride, and the craziest thing happened... wait, am I rambling?",
+                "ja": "いや、ご近所さんが乗せてくれてさ、それでめっちゃすごいことが起きて…あ、ごめん、話しすぎかな？",
+                "ne": "अहँ, छिमेकीले लिफ्ट दिनुभयो, अनि अचम्मैको कुरा भयो नि... ए पख, म धेरै गफ त चुटिराखेको छैन?",
+                "zh": "没，邻居顺路载了我一程，结果发生了一件超离谱的事……等等，我是不是太啰嗦了？",
+                "ko": "아니요, 이웃분이 태워 주셨는데, 진짜 말도 안 되는 일이 생겨서... 어, 잠깐만요, 저 지금 말이 너무 길죠?"
               }
             },
             {
               "id": "l3-c1-t4",
               "who": "Kenji",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Not at all! What happened next? Love that!",
-              "spokenText": "Not at all! What happened next? Love that!",
+              "en": "Not at all! What happened next?",
+              "spokenText": "Not at all! What happened next?",
               "highlights": [
-                "Not at all! What happened next?",
-                "Love that!"
+                "Not at all! What happened next?"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Not at all! What happened next? Love that!",
-                "ja": "ぜんぜん大丈夫ですよ！それでどうなったんですか？そういうの最高ですね！",
-                "ne": "अहँ, पटक्कै होइन! अनि के भयो भन्नुस् त? क्या दामी!",
-                "zh": "完全没有！后来怎么了？这也太赞了吧！",
-                "ko": "전혀요! 그래서 어떻게 됐어요? 진짜 잘됐네요!"
+                "en": "Not at all! What happened next?",
+                "ja": "全然！それで、どうなったの？",
+                "ne": "अहँ, पटक्कै छैन! अनि त्यसपछि के भयो त?",
+                "zh": "一点也不！后来怎么了？",
+                "ko": "전혀요! 그래서 그다음엔 어떻게 됐어요?"
               }
             }
           ]
@@ -1038,11 +1039,11 @@
             "ko": "장면 02"
           },
           "setting": {
-            "en": "At lunchtime, Hannah steps outside the office with Kenji and a coworker and asks Kenji to pick a quick spot nearby.",
-            "ja": "昼休み、ハンナがケンジや別の同僚とオフィスの外に出て、近場でさっと入れるお店をケンジに尋ねます。",
-            "ne": "लन्चको बेला हाना, केन्जी र अर्को एक सहकर्मी अफिसबाहिर निस्कन्छन्। हाना केन्जीलाई नजिकैको छिटो र राम्रो ठाउँ छान्न भन्छिन्।",
-            "zh": "午休时间，Hannah 跟 Kenji 还有另一位同事一起走出写字楼，让 Kenji 挑一家附近吃得快的馆子。",
-            "ko": "점심시간에 해나가 동료들과 사무실 밖으로 나오며 켄지에게 근처 맛집을 골라 달라고 해요."
+            "en": "At lunchtime, Hannah steps outside the office with Kenji and asks him to pick a taco spot nearby.",
+            "ja": "昼休み、ハンナは健二と一緒にオフィスを出て、近くのタコス屋さんを選んでと頼む。",
+            "ne": "खाजा खाने बेलामा हान्ना केन्जीसँग अफिसबाट बाहिर निस्किन्छिन् र नजिकैको कुनै ट्याको पसल रोज्न भन्छिन्।",
+            "zh": "午休时间，汉娜和健二走出办公室，让他挑一家附近的塔可店。",
+            "ko": "점심시간, 해나가 겐지와 사무실 밖으로 나오며 근처 타코 맛집을 골라달라고 한다."
           },
           "turns": [
             {
@@ -1085,20 +1086,18 @@
             {
               "id": "l3-c2-t3",
               "who": "Hannah",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Take your time! We're starving.",
-              "spokenText": "Take your time! We're starving.",
-              "highlights": [
-                "Take your time!"
-              ],
+              "en": "Fair enough! What if we want somewhere close by?",
+              "spokenText": "Fair enough! What if we want somewhere close by?",
+              "highlights": [],
+              "avatar": "emma",
               "meaning": {
-                "en": "Take your time! We're starving.",
-                "ja": "ゆっくりで大丈夫ですよ！めちゃくちゃお腹すいてますけどね。",
-                "ne": "हतार छैन, आरामले सोच्नुस् न! तर हामीलाई भोक चाहिँ बेसरी लागिसक्यो है।",
-                "zh": "别急，慢慢想！我们都快饿晕了。",
-                "ko": "천천히 생각해도 돼요! 저희 엄청 배고파요."
+                "en": "Fair enough! What if we want somewhere close by?",
+                "ja": "なるほどね！でも、近くで済ませたいとしたらどうする？",
+                "ne": "ठिकै छ त! तर नजिकै कतै जाने हो भने के गर्ने नि?",
+                "zh": "有道理！那要是想找个近点的地方呢？",
+                "ko": "그 말도 맞네요! 그럼 가까운 데로 가려면 어디가 좋을까요?"
               }
             },
             {
@@ -1326,8 +1325,8 @@
     },
     {
       "id": "l3-st-p5",
-      "en": "Guess who walked right into the coffee shop after that?",
-      "spokenText": "Guess who walked right into the coffee shop after that?",
+      "en": "They actually upgraded our hotel room for free!",
+      "spokenText": "They actually upgraded our hotel room for free!",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Oh nice!",
@@ -1336,24 +1335,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Listener Reactions",
-        "ja": "聞き手のリアクション",
-        "ne": "सुन्दाका रिएक्सन",
-        "zh": "接话回应",
-        "ko": "맞장구와 리액션"
+        "ja": "相づちリアクション",
+        "ne": "सुन्ने प्रतिक्रिया",
+        "zh": "倾听回应",
+        "ko": "맞장구 리액션"
       },
       "contextCue": {
         "en": "Reacting to good news or a surprise twist - \"Oh nice!\" and \"Love that!\" cheer on good news, while \"No way!\" matches excited surprise when a story takes a turn.",
-        "ja": "うれしい報告や意外な展開に反応する（\"Oh nice!\" / \"Love that!\" / \"No way!\" のように短いひと言で反応を返すと、会話が一気に弾みます。はじめの2つはうれしい知らせを一緒に喜ぶ表現、3つめは直訳だと否定に見えますが「うそ、ほんとに！？」とワクワクして驚くときの定番です。）",
-        "ne": "खुसीको खबर वा अचम्मको कुरा सुन्दा (खुसीको खबरमा \"Oh nice!\" र \"Love that!\" ले हौसला थप्छ। यहाँ \"No way!\" को अर्थ 'हुँदैन' होइन, बरु अचम्म परेर 'ए साँच्ची!' भनेजस्तो हो।)",
-        "zh": "听到好消息或意外反转时的反应（听到好消息用“Oh nice!”和“Love that!”就能热烈捧场；故事出现反转时，一句“No way!”相当于中文里的“真的假的”，不是在说“没门”，而是兴奋地表达惊讶。）",
-        "ko": "친구의 좋은 소식이나 반전에 리액션하기 (“Oh nice!”와 “Love that!”은 좋은 소식을 진심으로 반겨 줄 때 딱 좋아요. “No way!”를 밝은 억양으로 쓰면 거절이 아니라 '진짜?! 말도 안 돼!'처럼 반전에 크게 놀라는 리액션이 돼요.)"
+        "ja": "嬉しい話や驚きの展開にテンポよく反応する（嬉しい報告には \"Oh nice!\" や \"Love that!\"、予想外の展開には \"No way!\" とテンポよく返すのが自然です。）",
+        "ne": "राम्रो खबर वा अचम्मको मोडमा प्रतिक्रिया दिँदा (राम्रो खबरमा \"Oh nice!\" वा \"Love that!\" र रोचक मोडमा \"No way!\" ले उत्साह थप्छ।)",
+        "zh": "对好消息或意外转折给出鲜活回应（听到好事用“Oh nice!”或“Love that!”捧场，遇到惊喜转折用“No way!”最地道。）",
+        "ko": "좋은 소식이나 뜻밖의 전개에 반응하기 (좋은 소식에는 \"Oh nice!\"나 \"Love that!\", 놀라운 반전에는 \"No way!\"로 리액션해 보세요.)"
       },
       "meaning": {
-        "en": "Reacting to good news or a surprise twist",
-        "ja": "そのあとカフェに誰が入ってきたと思う？",
-        "ne": "त्यसपछि कफी सपमा को छिर्‍यो होला, भन त?",
-        "zh": "你猜后来谁正好走进那家咖啡店了？",
-        "ko": "그다음에 카페에 누가 들어왔는지 맞혀 봐!"
+        "en": "They actually upgraded our hotel room for free!",
+        "ja": "なんと、ホテルの部屋を無料でアップグレードしてくれたんですよ！",
+        "ne": "झन् त्यहाँ त हाम्रो होटेलको कोठा सित्तैमा अपग्रेड गरिदिए नि!",
+        "zh": "他们居然免费帮我们升级了酒店房间！",
+        "ko": "글쎄 호텔 방을 무료로 업그레이드해 줬지 뭐예요!"
       },
       "scene": "listening-nod",
       "seed": 9,
@@ -1454,8 +1453,8 @@
     },
     {
       "id": "l3-st-p6",
-      "en": "My alarm broke and I missed my bus in the rain.",
-      "spokenText": "My alarm broke and I missed my bus in the rain.",
+      "en": "My alarm didn't go off and I missed my bus in the rain.",
+      "spokenText": "My alarm didn't go off and I missed my bus in the rain.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Ugh, that's rough.",
@@ -1464,24 +1463,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Listener Reactions",
-        "ja": "聞き手のリアクション",
-        "ne": "सुन्दाका रिएक्सन",
-        "zh": "接话回应",
-        "ko": "맞장구와 리액션"
+        "ja": "相づちリアクション",
+        "ne": "सुन्ने प्रतिक्रिया",
+        "zh": "倾听回应",
+        "ko": "맞장구 리액션"
       },
       "contextCue": {
         "en": "Showing quick empathy for bad luck - Validate the annoying moment right away without lecturing or rushing to fix it.",
-        "ja": "ついてない出来事にすぐ寄り添う（解決策やアドバイスより先に、相手の「嫌だった気持ち」をそのまま受け止めるのがポイントです。ここでの \"I'm sorry.\" は謝罪ではなく、「それは大変だったね」という寄り添いの言葉として使います。）",
-        "ne": "अर्काको नराम्रो वा झ्याउ घटना सुन्दा (यस्तो बेला तुरुन्त सल्लाह वा अर्ती दिनुभन्दा पहिले उनीहरूको झन्झट बुझिदिनुस्। अङ्ग्रेजीमा \"I'm sorry\" गल्ती हुँदा मात्र होइन, अरूलाई नराम्रो पर्दा साथ देखाउन पनि बोलिन्छ।)",
-        "zh": "对方遇到倒霉事，先共情安慰（对方吐槽倒霉事时，先接住情绪，别急着给建议或说教。顺便提醒，这里的“I'm sorry”不是在认错，而是表示同情和关心。）",
-        "ko": "동료의 안 좋은 일에 바로 공감하기 (해결책을 바로 꺼내거나 훈수 두기 전에, 짜증 나고 힘든 마음을 먼저 알아주는 게 핵심이에요. 이때 “I'm sorry”는 '죄송해요'가 아니라 '아이고, 안됐네요'처럼 안타까움을 전하는 공감 표현이에요.)"
+        "ja": "ツイてない話にさっと寄り添う（アドバイスや説教を急がず、まず「それは大変だったね」と気持ちに寄り添える一言です。）",
+        "ne": "नराम्रो वा झन्झटिलो अनुभवमा सहानुभूति दिँदा (तुरुन्तै सल्लाह दिनुअघि पहिले अर्कोको दिक्दारीलाई बुझिदिने सहज प्रतिक्रिया।)",
+        "zh": "对倒霉经历快速表达同理心（别急着给建议或说教，先接住对方的郁闷情绪最贴心。）",
+        "ko": "속상하거나 힘든 일에 공감해 주기 (조언이나 해결책을 바로 꺼내기 전에 먼저 속상한 마음을 다독여 주세요.)"
       },
       "meaning": {
-        "en": "Showing quick empathy for bad luck",
-        "ja": "目覚ましが壊れて、雨の中バスに乗り遅れちゃったんだ。",
-        "ne": "मेरो अलार्म बिग्रिएछ, अनि झरीमा बस पनि छुट्यो।",
-        "zh": "我闹钟坏了，下雨天还没赶上公交。",
-        "ko": "알람이 고장 나서 비 오는데 버스까지 놓쳤어요."
+        "en": "My alarm didn't go off and I missed my bus in the rain.",
+        "ja": "目覚ましが鳴らなくて、雨の中バスに乗り遅れちゃった。",
+        "ne": "मेरो अलार्म नै बजेन, अनि पानीमा बस पनि छुट्यो।",
+        "zh": "我闹钟没响，结果下雨天还错过了公交。",
+        "ko": "알람이 안 울려서 비 오는 날 버스까지 놓쳤잖아요."
       },
       "scene": "listening-nod",
       "seed": 13,

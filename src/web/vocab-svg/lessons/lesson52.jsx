@@ -1,4 +1,5 @@
 import React from 'react'
+import {Geography52Art,geography52Terms} from './Geography52Context'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -1860,6 +1861,7 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(geography52Terms.map(kind=>[kind,()=> <Geography52Art kind={kind}/>])),
 }
 
 export default LESSON_VECTORS

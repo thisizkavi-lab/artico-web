@@ -1,4 +1,5 @@
 import React from 'react'
+import {Equipment62Context,equipment62Terms} from './Equipment62Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -502,7 +503,7 @@ export const LESSON_VECTORS = {
       <path d="M 64 144 Q 104 118 128 110" stroke="#93c5fd" strokeWidth="2.4" strokeDasharray="5 5" strokeLinecap="round" fill="none" />
 
       <g className="vv-box vv-anim-float">
-        <g transform="rotate(-38 156 96)">
+        <g transform="translate(156 97) rotate(-38)">
           {/* Feathered skirt */}
           {[
             [-30, -48],
@@ -2550,5 +2551,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of equipment62Terms) LESSON_VECTORS[term]=()=> <Equipment62Context term={term}/>
 
 export default LESSON_VECTORS

@@ -1,0 +1,57 @@
+/* The same body mechanics play in opposite directions. A static, accurate end
+   pose remains for reduced motion and engines without interpolated SVG paths. */
+@supports (d: path("M 0 0 L 1 1")) {
+  .vv-stage.is-in-view .vv59-action :is(.vv59-rear-leg path, .vv59-near-leg path, .vv59-torso, .vv59-arm path, .vv59-head) {
+    animation-duration: 2.15s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+    animation-direction: var(--vv59-direction, normal);
+  }
+  .vv59-rise { --vv59-direction: reverse; }
+  .vv59-rear-leg path { animation-name: vv59-rear-leg; }
+  .vv59-near-leg path { animation-name: vv59-near-leg; }
+  .vv59-torso { animation-name: vv59-torso; }
+  .vv59-arm path { animation-name: vv59-arm; }
+  .vv59-head { animation-name: vv59-head; transform-box: view-box; transform-origin: top left; }
+}
+@keyframes vv59-rear-leg {
+  0%,22% { d:path("M 168 105 L 168 128 L 166 154"); }
+  43% { d:path("M 171 110 L 167 129 L 166 154"); }
+  63% { d:path("M 185 115 L 166 123 L 166 154"); }
+  79%,100% { d:path("M 195 117 L 169 123 L 166 154"); }
+}
+@keyframes vv59-near-leg {
+  0%,22% { d:path("M 160 105 L 159 128 L 154 154"); }
+  43% { d:path("M 164 112 L 152 127 L 154 154"); }
+  63% { d:path("M 179 116 L 154 122 L 154 154"); }
+  79%,100% { d:path("M 188 117 L 156 122 L 154 154"); }
+}
+@keyframes vv59-torso {
+  0%,22% { d:path("M 151 69 L 170 69 L 173 109 L 151 109 Z"); }
+  43% { d:path("M 138 77 L 156 72 L 174 115 L 155 117 Z"); }
+  63% { d:path("M 153 81 L 173 75 L 191 118 L 169 120 Z"); }
+  79%,100% { d:path("M 171 76 L 189 73 L 199 117 L 178 119 Z"); }
+}
+@keyframes vv59-arm {
+  0%,22% { d:path("M 154 75 L 147 91 L 148 108"); }
+  43% { d:path("M 144 79 L 130 93 L 114 89"); }
+  63% { d:path("M 158 85 L 143 98 L 128 95"); }
+  79%,100% { d:path("M 177 81 L 163 99 L 150 104"); }
+}
+@keyframes vv59-head {
+  0%,22% { transform: translate(160px,53px) rotate(0); }
+  43% { transform: translate(141px,62px) rotate(-20deg); }
+  63% { transform: translate(159px,64px) rotate(-14deg); }
+  79%,100% { transform: translate(176px,59px) rotate(-5deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vv-stage.is-in-view .vv59-action * { animation: none !important; }
+}
+.aw-app[data-motion=reduced] .vv-stage.is-in-view .vv59-action * { animation:none!important; }
+
+/* This is a Study illustration change; the original recall-card art remains
+   available on existing Practice layouts and other users of these terms. */
+.vv59-study-only { display:none; }
+.vv59-legacy-only, .vas-study .vv59-study-only { display:block; width:100%; height:100%; }
+.vas-study .vv59-legacy-only { display:none; }

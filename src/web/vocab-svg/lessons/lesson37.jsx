@@ -1,4 +1,5 @@
 import React from 'react'
+import {Office37Art,office37Terms} from './Office37Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -1734,6 +1735,7 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(office37Terms.map(kind=>[kind,()=> <Office37Art kind={kind}/>])),
 }
 
 export default LESSON_VECTORS

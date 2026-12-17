@@ -1,6 +1,36 @@
 import { useState } from 'react'
 import { countries, placePhrases, placeWords, regions } from './vocabularyLesson01'
 import RecordedVocabularyButton from './RecordedVocabularyButton'
+import { useLanguage } from './Language'
+import VocabularyWorldMap from './VocabularyWorldMap'
+import { vocabularyStudyGloss } from './vocabularyStudyLocale'
+import { placesContext } from './vocabularyCountryContext'
+import { UI_STRINGS } from './social-fluency/lib/i18n'
+
+const modes = {
+  en: ['Study', 'Practice', 'Vocabulary mode'],
+  ja: ['学ぶ', '練習', '語彙の学習モード'],
+  ne: ['अध्ययन', 'अभ्यास', 'शब्दावली सिक्ने तरिका'],
+  zh: ['学习', '练习', '词汇学习模式'],
+  ko: ['학습', '연습', '어휘 학습 모드'],
+}
+
+const prompts = {
+  en: ['Country and nationality', 'Use the place name after “from.” To describe nationality, you can use a word like Japanese after “I’m.”', 'Where are you from?', 'Say “I’m from,” then name your country or city of origin.'],
+  ja: ['国名と国籍の言い方', 'from のあとには地名を置きます。国籍を言うときは I’m のあとに Japanese などを続けます。', '出身地について話す', '「I’m from」のあとに出身の国や町の名前を続けます。'],
+  ne: ['देश र राष्ट्रियता', '“from” पछि ठाउँको नाम राख्नुहोस्। राष्ट्रियता बताउँदा “I’m” पछि Japanese जस्तो शब्द राख्न सकिन्छ।', 'तपाईं कहाँबाट हुनुहुन्छ?', '“I’m from” पछि आफू आएको देश वा सहरको नाम भन्नुहोस्।'],
+  zh: ['国名与国籍', 'from 后面接地名。说国籍时，可以在 I’m 后面接 Japanese 这样的词。', '你是哪里人？', '介绍自己的出身地时，先说 “I’m from”，再接国家或城市的名称。'],
+  ko: ['나라 이름과 국적', 'from 뒤에는 지명을 붙여요. 국적을 말할 때는 I’m 뒤에 Japanese 같은 단어를 붙일 수 있어요.', '어디 출신이세요?', '“I’m from” 뒤에 출신 국가나 도시 이름을 붙여 말해 보세요.'],
+}
+
+function VocabularyMode({ practice, lang }) {
+  const [studyLabel, practiceLabel, groupLabel] = modes[lang] || modes.en
+  const href = '#/lesson/146/study/01'
+  return <nav className="vl01-mode" aria-label={groupLabel}>
+    <a href={href} aria-current={!practice ? 'page' : undefined}>{studyLabel}</a>
+    <a href={href+'?mode=practice'} aria-current={practice ? 'page' : undefined}>{practiceLabel}</a>
+  </nav>
+}
 
 const asset = (path) => `${import.meta.env.BASE_URL}assets/vocabulary/${path}`
 
@@ -15,7 +45,7 @@ function CountryCard({ item, revealed, onToggle, japanese }) {
         aria-expanded={revealed} aria-controls={`vl01-nationality-${item.code}`}
         aria-label={`${item.country}、${item.ja}。${description}`}>
         <span className="vl01-card-top">
-          <img className="vl01-flag" src={asset(`flags/${item.code}.svg`)} alt="" loading="lazy" />
+          <img className="vl01-flag" src={asset(`course-flags-native/${item.code}.svg`)} alt="" loading="lazy" />
           <span className="vl01-country-name">
             <strong lang="en">{item.country}</strong>
             <small lang="ja">{item.ja}</small>
@@ -39,9 +69,77 @@ function CountryCard({ item, revealed, onToggle, japanese }) {
   )
 }
 
-export default function VocabularyCountriesLesson({ japanese }) {
+export default function VocabularyCountriesLesson({ japanese, topicMode='study', showMode=true }) {
+  const { activeLanguage: lang } = useLanguage()
+  const practice = topicMode === 'practice'
+  return (
+    <div className="vl01-lesson" data-topic-mode={practice ? 'practice' : 'study'}>
+      {showMode && <VocabularyMode practice={practice} lang={lang} />}
+      {practice ? <CountryPractice japanese={japanese} /> : (
+        <>
+          <VocabularyWorldMap japanese={japanese} />
+          <CountryUseInContext lang={lang} />
+        </>
+      )}
+    </div>
+  )
+}
+
+const placeLabels={
+  en:'Places and origins',ja:'場所と出身地',ne:'ठाउँ र मूलथलो',zh:'地点与出身',ko:'장소와 출신지',
+}
+
+function CountryStudyTerm({ item,lang,dialogue=false }) {
+  const ui=UI_STRINGS[lang] || UI_STRINGS.en
+  const meaning=lang==='en'?null:vocabularyStudyGloss(item.en,1,lang) || (lang==='ja'?item.ja:null)
+  const example=placesContext[item.en].example
+  return <li className="vl01-study-term" data-country-study-term={item.en}>
+    <div>
+      <strong lang="en">{dialogue?example:item.en}</strong>
+      {dialogue && item.en!==example && <small lang="en">{item.en}</small>}
+      {meaning && <small lang={lang}>{meaning}</small>}
+      {!dialogue && <p lang="en">{example}</p>}
+    </div>
+    <RecordedVocabularyButton text={item.en} topic={1} japanese={lang==='ja'}
+      className="vl01-study-audio"
+      labels={{play:ui.hearWordLabel,pause:ui.stopAudio,pending:ui.audioUnavailable,failed:ui.audioUnavailable}} />
+  </li>
+}
+
+function CountryUseInContext({ lang }) {
+  const [concept, conceptDescription, conversation, conversationDescription] = prompts[lang] || prompts.en
+  return <div className="vl01-context-sections" lang={lang}>
+    <section className="vl01-context-item" aria-labelledby="vl01-concept-title">
+      <h2 id="vl01-concept-title">{concept}</h2><p>{conceptDescription}</p>
+      <p className="vl01-context-english" lang="en">“I’m from Japan.” <span aria-hidden="true">·</span> “I’m Japanese.”</p>
+    </section>
+    <section className="vl01-context-item" aria-labelledby="vl01-places-title">
+      <h2 id="vl01-places-title">{placeLabels[lang] || placeLabels.en}</h2>
+      <ul className="vl01-study-terms" role="list">
+        {placeWords.map(item=><CountryStudyTerm key={item.en} item={item} lang={lang} />)}
+      </ul>
+    </section>
+    <section className="vl01-context-item" aria-labelledby="vl01-conversation-title">
+      <h2 id="vl01-conversation-title">{conversation}</h2><p>{conversationDescription}</p>
+      <ol className="vl01-study-terms vl01-study-dialogue" role="list">
+        {placePhrases.map(item=><CountryStudyTerm key={item.en} item={item} lang={lang} dialogue />)}
+      </ol>
+    </section>
+  </div>
+}
+
+function CountryPractice({ japanese }) {
   const [region, setRegion] = useState('all')
-  const [hiddenCountries, setHiddenCountries] = useState(() => new Set())
+  const [hiddenCountries, setHiddenCountries] = useState(() => new Set(countries.map(item=>item.code)))
+  const [revealedTerms, setRevealedTerms] = useState(() => new Set())
+  function toggleTerm(term) {
+    setRevealedTerms(previous=>{
+      const next = new Set(previous)
+      if (next.has(term)) next.delete(term)
+      else next.add(term)
+      return next
+    })
+  }
   const visible = region === 'all' ? countries : countries.filter((item) => item.regions.includes(region))
   const someHidden = hiddenCountries.size > 0
 
@@ -59,36 +157,7 @@ export default function VocabularyCountriesLesson({ japanese }) {
   }
 
   return (
-    <div className="vl01-lesson">
-      <section className="vl01-hero" aria-labelledby="vl01-hero-title">
-        <div className="vl01-hero-copy">
-          <p className="vl01-kicker">EXPLORE THE WORLD <span aria-hidden="true">✦</span></p>
-          <h2 id="vl01-hero-title">{japanese ? '世界の国々を、ことばで旅しよう。' : 'Explore the world, one word at a time.'}</h2>
-          <p>{japanese
-            ? '国の名前と、その国の人を表す言い方を、国旗と一緒に学びましょう。'
-            : 'Learn country names and the words for people from those countries, alongside their flags.'}</p>
-          <div className="vl01-hero-meta"><strong>{countries.length}</strong> {japanese ? 'の国と国籍' : 'countries and nationalities'} <span aria-hidden="true">•</span> {japanese ? '地域別に探せます' : 'explore by region'}</div>
-        </div>
-        <div className="vl01-map" aria-hidden="true">
-          <img src={asset('world-land.svg')} alt="" />
-          <span className="vl01-map-label vl01-map-americas">AMERICAS</span>
-          <span className="vl01-map-label vl01-map-europe">EUROPE</span>
-          <span className="vl01-map-label vl01-map-africa">AFRICA</span>
-          <span className="vl01-map-label vl01-map-asia">ASIA</span>
-          <span className="vl01-map-label vl01-map-oceania">OCEANIA</span>
-        </div>
-      </section>
-
-      <aside className="vl01-note" aria-label={japanese ? '学習のポイント' : 'Learning note'}>
-        <span className="vl01-note-icon" aria-hidden="true">✦</span>
-        <div>
-          <strong>{japanese ? '国名と国籍の言い方' : 'Country and nationality'}</strong>
-          <p>{japanese
-            ? '国名と、その国の人を表す語は異なることがあります。国籍・民族・言語は、必ずしも同じではありません。'
-            : 'A country name and the word for a person from that country can differ. Nationality, ethnicity, and language are not always the same.'}</p>
-        </div>
-        <div className="vl01-note-example"><span>COUNTRY <span aria-hidden="true">→</span> NATIONALITY</span><strong>Japan <span aria-hidden="true">→</span> Japanese</strong><small lang="ja">日本 → 日本人</small></div>
-      </aside>
+    <>
 
       <section className="vl01-countries" aria-labelledby="vl01-countries-heading">
         <div className="vl01-section-heading">
@@ -133,13 +202,18 @@ export default function VocabularyCountriesLesson({ japanese }) {
             <p>{japanese ? '場所や出身を伝えるときに使う言葉です。' : 'Words and phrases for talking about places and where you are from.'}</p>
           </div>
         </div>
-        <dl className="vl01-word-grid">
-          {placeWords.map((word) => <div key={word.en}><dt lang="en">{word.en}</dt><dd lang="ja">{word.ja}</dd><RecordedVocabularyButton text={word.en} japanese={japanese} /></div>)}
-        </dl>
-        <div className="vl01-phrase-grid">
-          {placePhrases.map((phrase) => <div key={phrase.en}><strong lang="en">{phrase.en}</strong><p lang="ja">{phrase.ja}</p><RecordedVocabularyButton text={phrase.en} japanese={japanese} /></div>)}
-        </div>
+        {[placeWords,placePhrases].map((entries,index)=><ul key={index} className={index ? 'vl01-phrase-grid' : 'vl01-word-grid'}>
+          {entries.map(item=><li key={item.en} className="vl01-place-recall">
+            <button type="button" className="vl01-place-reveal" aria-expanded={revealedTerms.has(item.en)}
+              onClick={()=>toggleTerm(item.en)}>
+              <span lang="ja">{item.ja}</span>
+              {revealedTerms.has(item.en) ? <strong lang="en">{item.en}</strong>
+                : <small>{japanese ? 'タップして確認' : 'Tap to reveal'}</small>}
+            </button>
+            <RecordedVocabularyButton text={item.en} japanese={japanese} />
+          </li>)}
+        </ul>)}
       </section>
-    </div>
+    </>
   )
 }

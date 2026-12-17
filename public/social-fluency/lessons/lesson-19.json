@@ -536,21 +536,21 @@
                 },
                 {
                   "id": "l19-r-2",
-                  "en": "Yeah, an older sister - I'm the youngest.",
-                  "spokenText": "Yeah, an older sister, I'm the youngest.",
+                  "en": "Yeah, two older sisters, so I'm the youngest.",
+                  "spokenText": "Yeah, two older sisters, so I'm the youngest.",
                   "tag": {
                     "en": "Youngest",
                     "ja": "末っ子",
-                    "ne": "कान्छो / कान्छी",
-                    "zh": "家里老小",
+                    "ne": "कान्छो/कान्छी",
+                    "zh": "老小",
                     "ko": "막내"
                   },
                   "meaning": {
-                    "en": "Asking if someone has siblings & sharing birth order",
-                    "ja": "うん、お姉ちゃんがいて末っ子なんだ。",
-                    "ne": "अँ, एक जना दिदी हुनुहुन्छ, म चाहिँ सबैभन्दा सानो हो।",
-                    "zh": "有，我有个姐姐，我是家里最小的。",
-                    "ko": "응, 언니가 하나 있어. 내가 막내야."
+                    "en": "Yeah, two older sisters, so I'm the youngest.",
+                    "ja": "うん、姉が2人いるから、私が末っ子なんだ。",
+                    "ne": "अँ, दुई जना दिदी हुनुहुन्छ, म चाहिँ सबैभन्दा सानो हुँ।",
+                    "zh": "对，我有两个姐姐，我是家里最小的。",
+                    "ko": "네, 위에 누나가 둘이라 제가 막내예요."
                   }
                 },
                 {
@@ -727,21 +727,21 @@
                 },
                 {
                   "id": "l19-r-7",
-                  "en": "We look nothing alike.",
-                  "spokenText": "We look nothing alike.",
+                  "en": "Honestly, neither of my parents. We're total opposites.",
+                  "spokenText": "Honestly, neither of my parents. We're total opposites.",
                   "tag": {
                     "en": "Opposites",
-                    "ja": "正反対",
-                    "ne": "पूरै फरक",
-                    "zh": "完全不像",
-                    "ko": "안 닮은 편"
+                    "ja": "似ていない",
+                    "ne": "फरक देखिने",
+                    "zh": "长得不像",
+                    "ko": "전혀 안 닮음"
                   },
                   "meaning": {
-                    "en": "Saying who you take after in looks or personality",
-                    "ja": "うちは見た目、全然似てないんだよね。",
-                    "ne": "हाम्रो अनुहार त पटक्कै मिल्दैन।",
-                    "zh": "我们长得一点儿都不像。",
-                    "ko": "우린 하나도 안 닮았어."
+                    "en": "Honestly, neither of my parents. We're total opposites.",
+                    "ja": "正直、両親のどっちにも似てないんだよね。性格が真逆でさ。",
+                    "ne": "साँच्चै भन्नुपर्दा, म आमाबुबा कसैसँग पनि मिल्दिनँ। हाम्रो स्वभाव पूरै उल्टो छ।",
+                    "zh": "说实话，我爸妈我一个都不像，我们性格完全相反。",
+                    "ko": "솔직히 부모님 두 분 다 안 닮았어요. 완전 정반대예요."
                   }
                 }
               ],
@@ -1208,59 +1208,71 @@
             {
               "id": "l19-c2-t2",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Two roommates! My roommates are basically my chosen family out here.",
-              "spokenText": "Two roommates! My roommates are basically my chosen family out here.",
+              "en": "Two roommates. They're basically my chosen family out here.",
+              "spokenText": "Two roommates. They're basically my chosen family out here.",
               "highlights": [
-                "My roommates are basically my chosen family out here"
+                "chosen family"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Two roommates! My roommates are basically my chosen family out here.",
-                "ja": "ルームメイトが2人いるよ！こっちではもう家族同然なんだ。",
-                "ne": "दुई जना रुममेट छन्! यहाँ त उनीहरू नै मेरो परिवारजस्तै हुन् भनम्।",
-                "zh": "跟两个室友一起住！在这边，他们基本上就是我的家人。",
-                "ko": "두 명 있어! 여기선 룸메들이 거의 내 가족이나 다름없어."
+                "en": "Two roommates. They're basically my chosen family out here.",
+                "ja": "ルームメイトが2人いるよ。こっちではほんと、自分で選んだ家族みたいな存在なんだ。",
+                "ne": "दुई जना रुममेट छन्। यतातिर त उनीहरू नै मेरो आफ्नै परिवार जस्ता भएका छन्।",
+                "zh": "两个室友。在这边，他们基本上就是我自己的家人了。",
+                "ko": "룸메이트 둘이랑 같이 살아요. 여기서는 거의 제가 선택한 가족이나 다름없어요."
               }
             },
             {
               "id": "l19-c2-t3",
               "who": "Rohan",
-              "avatar": "ben",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Love that! Are your parents still back home?",
-              "spokenText": "Love that! Are your parents still back home?",
+              "en": "That's really nice. Are your parents still back home?",
+              "spokenText": "That's really nice. Are your parents still back home?",
               "highlights": [
                 "Are your parents still back home"
               ],
+              "avatar": "ben",
               "meaning": {
-                "en": "Love that! Are your parents still back home?",
-                "ja": "それいいね！ご両親はまだ地元にいるの？",
-                "ne": "कस्तो राम्रो! अनि तिम्रो आमाबुबा अझै उता घरतिरै हुनुहुन्छ?",
-                "zh": "真好！你爸妈还在老家吗？",
-                "ko": "진짜 좋다! 부모님은 아직 고향에 계셔?"
+                "en": "That's really nice. Are your parents still back home?",
+                "ja": "いいね、それ。ご両親はまだ地元のほうに？",
+                "ne": "त्यो त कति राम्रो। तिम्रो आमाबुबा अझै उतै घरतिरै हुनुहुन्छ?",
+                "zh": "那真不错。你爸妈还在老家吗？",
+                "ko": "그거 참 좋네요. 부모님은 아직 고향에 계세요?"
               }
             },
             {
               "id": "l19-c2-t4",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "My mom is! With my dad, honestly, it's a little complicated, so we don't talk much.",
-              "spokenText": "My mom is! With my dad, honestly, it's a little complicated, so we don't talk much.",
+              "en": "My mom is. With my dad, honestly, it's a little complicated, so we don't talk much.",
+              "spokenText": "My mom is. With my dad, honestly, it's a little complicated, so we don't talk much.",
               "highlights": [
                 "honestly, it's a little complicated, so we don't talk much"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "My mom is! With my dad, honestly, it's a little complicated, so we don't talk much.",
-                "ja": "お母さんはね！お父さんとは正直ちょっと複雑で、あまり連絡は取ってないんだ。",
-                "ne": "मम्मी उतै हुनुहुन्छ! बुबासँग चाहिँ साँच्चै भन्दा कुरा अलि जटिल छ, त्यही भएर हाम्रो खासै बोलचाल हुँदैन।",
-                "zh": "我妈还在老家！至于我爸，说实话关系有点复杂，所以我们平时联系不多。",
-                "ko": "엄마는 고향에 계셔! 아빠랑은 솔직히 사이가 좀 복잡해서 연락을 잘 안 해."
+                "en": "My mom is. With my dad, honestly, it's a little complicated, so we don't talk much.",
+                "ja": "母はね。父とは、正直ちょっと複雑で……あんまり連絡取ってないんだ。",
+                "ne": "ममी हुनुहुन्छ। बुबासँग चाहिँ साँच्चै भन्नुपर्दा अलिकति जटिल छ, त्यही भएर खासै कुरा हुँदैन।",
+                "zh": "我妈还在。我爸的话，说实话情况有点复杂，所以我们不太联系。",
+                "ko": "엄마는 거기 계세요. 아빠랑은 솔직히 좀 복잡해서 연락을 잘 안 해요."
               }
+            },
+            {
+              "id": "l19-c2-t5",
+              "who": "Rohan",
+              "side": "left",
+              "speakerIndex": 0,
+              "en": "Totally get that. Family stuff can be tough. Glad you have great roommates here.",
+              "spokenText": "Totally get that. Family stuff can be tough. Glad you have great roommates here.",
+              "highlights": [
+                "Totally get that",
+                "Family stuff can be tough"
+              ]
             }
           ]
         }
@@ -1917,30 +1929,30 @@
     },
     {
       "id": "l19-r-2",
-      "en": "Yeah, an older sister - I'm the youngest.",
-      "spokenText": "Yeah, an older sister, I'm the youngest.",
+      "en": "Yeah, two older sisters, so I'm the youngest.",
+      "spokenText": "Yeah, two older sisters, so I'm the youngest.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Siblings & Family Bonds",
-        "ja": "きょうだい・家族の仲",
-        "ne": "दाजुभाइ दिदीबहिनी र परिवार",
+        "ja": "きょうだいと家族の絆",
+        "ne": "दाजुभाइ-दिदीबहिनी र नाता",
         "zh": "兄弟姐妹与亲情",
-        "ko": "형제자매와 가족 이야기"
+        "ko": "형제자매와 가족애"
       },
       "contextCue": {
         "en": "When someone says \"Do you have any brothers or sisters?\" (\"Brothers or sisters\" sounds warmer in chat than \"siblings\" - and you can also say \"I'm the middle kid\" if you're in between.)",
-        "ja": "「Do you have any brothers or sisters?」と言われたときの返事（日本語では「きょうだい」とひとことで言えますが、英語の雑談では siblings よりも \"Brothers or sisters\" の方が温かい響きになります。真ん中っ子なら I'm the middle kid と言えばOKです。）",
-        "ne": "\"Do you have any brothers or sisters?\" भन्दा फर्काउने जवाफ (गफगाफमा \"siblings\" भन्दा \"Brothers or sisters\" भन्नु अलि न्यानो सुनिन्छ। अनि तपाईं माइँलो वा बीचको सन्तान हुनुहुन्छ भने \"I'm the middle kid\" भन्न सक्नुहुन्छ।)",
-        "zh": "当对方说“Do you have any brothers or sisters?”时的回应（日常聊天用“Brothers or sisters”比偏书面的“siblings”更有亲近感；如果你在家里排中间，直接说“I'm the middle kid”就行。）",
-        "ko": "\"Do you have any brothers or sisters?\"라고 말을 걸어왔을 때의 대답 (한국어로 '형제자매'를 떠올려 “siblings”를 쓰기 쉽지만, 일상 대화에서는 “Brothers or sisters”가 훨씬 다정하게 들려요. 중간에 낀 둘째라면 “I'm the middle kid”라고 말하면 딱 맞아요.)"
+        "ja": "「Do you have any brothers or sisters?」と言われたときの返事（日常会話では \"siblings\" より \"brothers or sisters\" のほうが温かく自然です。真ん中なら \"I'm the middle kid\" も使えます。）",
+        "ne": "\"Do you have any brothers or sisters?\" भन्दा फर्काउने जवाफ (दैनिक गफमा \"siblings\" भन्दा \"brothers or sisters\" न्यानो सुनिन्छ; बीचको सन्तान भए \"I'm the middle kid\" भन्न सकिन्छ।)",
+        "zh": "当对方说“Do you have any brothers or sisters?”时的回应（日常聊天说“brothers or sisters”比“siblings”更亲切；如果排行中间，可以说“I'm the middle kid”。）",
+        "ko": "\"Do you have any brothers or sisters?\"라고 말을 걸어왔을 때의 대답 (일상 대화에서는 'siblings'보다 'brothers or sisters'가 더 따뜻해요. 가운데라면 \"I'm the middle kid\"라고 해 보세요.)"
       },
       "meaning": {
-        "en": "Asking if someone has siblings & sharing birth order",
-        "ja": "うん、お姉ちゃんがいて末っ子なんだ。",
-        "ne": "अँ, एक जना दिदी हुनुहुन्छ, म चाहिँ सबैभन्दा सानो हो।",
-        "zh": "有，我有个姐姐，我是家里最小的。",
-        "ko": "응, 언니가 하나 있어. 내가 막내야."
+        "en": "Yeah, two older sisters, so I'm the youngest.",
+        "ja": "うん、姉が2人いるから、私が末っ子なんだ。",
+        "ne": "अँ, दुई जना दिदी हुनुहुन्छ, म चाहिँ सबैभन्दा सानो हुँ।",
+        "zh": "对，我有两个姐姐，我是家里最小的。",
+        "ko": "네, 위에 누나가 둘이라 제가 막내예요."
       },
       "scene": "group-gathering",
       "seed": 35,
@@ -2142,30 +2154,30 @@
     },
     {
       "id": "l19-r-7",
-      "en": "We look nothing alike.",
-      "spokenText": "We look nothing alike.",
+      "en": "Honestly, neither of my parents. We're total opposites.",
+      "spokenText": "Honestly, neither of my parents. We're total opposites.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Siblings & Family Bonds",
-        "ja": "きょうだい・家族の仲",
-        "ne": "दाजुभाइ दिदीबहिनी र परिवार",
+        "ja": "きょうだいと家族の絆",
+        "ne": "दाजुभाइ-दिदीबहिनी र नाता",
         "zh": "兄弟姐妹与亲情",
-        "ko": "형제자매와 가족 이야기"
+        "ko": "형제자매와 가족애"
       },
       "contextCue": {
         "en": "When someone says \"Who do you take after more in your family?\" (\"Take after\" covers personality, habits, or looks naturally.)",
-        "ja": "「Who do you take after more in your family?」と言われたときの返事（「似ている」と言うと look like を思い浮かべがちですが、\"Take after\" なら見た目だけでなく性格やクセまで自然にまとめて表せます。）",
-        "ne": "\"Who do you take after more in your family?\" भन्दा फर्काउने जवाफ (नेपालीमा 'मम्मीतिर गएको' वा 'बुबासँग बानी मिल्छ' भनेजस्तै अङ्ग्रेजीमा अनुहार, बानी र स्वभाव सबैका लागि \"Take after\" चलाइन्छ।)",
-        "zh": "当对方说“Who do you take after more in your family?”时的回应（中文说“随爸妈”可以指长相、脾气或生活习惯，英语里一个“Take after”就能全包，但只用来形容晚辈像长辈。）",
-        "ko": "\"Who do you take after more in your family?\"라고 말을 걸어왔을 때의 대답 (“Look like”가 주로 겉모습에 쓰인다면, “Take after”는 외모뿐 아니라 성격이나 습관까지 가족을 닮았을 때 두루 써요.)"
+        "ja": "「Who do you take after more in your family?」と言われたときの返事（\"take after\" は性格・癖・見た目のどれが似ているときにも使えます。）",
+        "ne": "\"Who do you take after more in your family?\" भन्दा फर्काउने जवाफ (\"Take after\" ले स्वभाव, बानी वा अनुहार सबै खालको समानता जनाउँछ।)",
+        "zh": "当对方说“Who do you take after more in your family?”时的回应（“Take after”无论指性格、习惯还是长相随谁都很自然。）",
+        "ko": "\"Who do you take after more in your family?\"라고 말을 걸어왔을 때의 대답 (\"Take after\"는 성격, 습관, 외모가 닮았을 때 두루 자연스럽게 써요.)"
       },
       "meaning": {
-        "en": "Saying who you take after in looks or personality",
-        "ja": "うちは見た目、全然似てないんだよね。",
-        "ne": "हाम्रो अनुहार त पटक्कै मिल्दैन।",
-        "zh": "我们长得一点儿都不像。",
-        "ko": "우린 하나도 안 닮았어."
+        "en": "Honestly, neither of my parents. We're total opposites.",
+        "ja": "正直、両親のどっちにも似てないんだよね。性格が真逆でさ。",
+        "ne": "साँच्चै भन्नुपर्दा, म आमाबुबा कसैसँग पनि मिल्दिनँ। हाम्रो स्वभाव पूरै उल्टो छ।",
+        "zh": "说实话，我爸妈我一个都不像，我们性格完全相反。",
+        "ko": "솔직히 부모님 두 분 다 안 닮았어요. 완전 정반대예요."
       },
       "scene": "group-gathering",
       "seed": 42,

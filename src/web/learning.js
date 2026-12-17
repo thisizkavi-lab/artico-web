@@ -1,5 +1,6 @@
 import { sanitizePracticeSets } from './phrasePractice.js'
 import { migrateLegacyLessonPath } from './chapterNumbers.js'
+import { parseVocabularyBookmark, vocabularyModeHref, vocabularyPracticeWordToken } from './vocabularyStudyMode.js'
 
 export const STORAGE_KEY = 'artico.web.learning.v1'
 const RENUMBER_MARKER = 'artico.web.chapter34-inserted.v1'
@@ -19,7 +20,7 @@ export const emptyLearning = {
 }
 const SOCIAL_LESSON_ID = '(?:0?[1-9]|[1-9]\\d|1[0-3]\\d|14[0-5])'
 const validView = new RegExp(
-  `^(?:\\/lesson\\/${SOCIAL_LESSON_ID}\\/(?:study|practice|reader|words|phrases)(?:\\/(?:first|friend))?(?:\\?(?:phrase=phrase-(?:friend|coworker)|line=[a-zA-Z0-9_-]{1,80}))?|\\/other-half(?:\\/(?:(?:0[1-9]|1[0-3])(?:\\/(?:study|practice))?|introduction))?(?:\\?view=(?:unspoken|habits|worlds))?|\\/foundation\\/(?:orientation|how-it-works|letters|hear|write|sounds|tongue-intro|lr)(?:\\/(?:study|practice|chunks|whole))?|\\/application\\/storytelling\\/(?:0[1-9]|1\\d|2[0-8])\\/(?:study|practice)|\\/application\\/smalltalk\\/(?:0[1-9]|1[0-2])\\/(?:study|practice)|\\/application\\/reading\\/(?:(?:elementary|intermediate|advanced)(?:\\/[a-z0-9-]{1,70})?|saved|(?:home|short|stories|everyday|media|ideas|literature|saved)\\/(?:study|practice)(?:\\?text=[a-z0-9-]{1,70})?)|\\/application\\/ideas\\/(?:home|0[1-8])\\/(?:study|practice)(?:\\?task=0[1-8]-[a-z])?|\\/application\\/presentations\\/(?:0[1-9]|1\\d|20)\\/(?:study|practice)|\\/application\\/presentations\\/(?:blueprint|cases|guide|registry)|\\/application\\/academic(?:\\/lesson\\/(?:0[1-9]|[12]\\d|3[0-2])\\/(?:study|practice)|\\/(?:language|workshops|sources)(?:\\?[a-z0-9=&_-]{1,120})?)?|\\/application\\/writing(?:\\/(?:lab|workshops|portfolio)(?:\\?[a-zA-Z0-9=&_-]{1,140})?|\\/expression(?:\\/(?:0[1-9]|1[0-5])(?:\\/(?:study|practice))?)?|\\/creative(?:\\/(?:0[1-9]|1\\d|20)(?:\\/(?:study|practice))?)?)?|\\/application\\/other-half(?:\\/(?:(?:0[1-9]|1[0-3])(?:\\/(?:study|practice))?|introduction))?)$`,
+  `^(?:\\/lesson\\/${SOCIAL_LESSON_ID}\\/(?:study|practice|reader|words|phrases)(?:\\/(?:first|friend))?(?:\\?(?:phrase=phrase-(?:friend|coworker)|line=[a-zA-Z0-9_-]{1,80}))?|\\/other-half\\/learn\\/0[1-6](?:\\?step=(?:predict|transfer))?|\\/other-half(?:\\/(?:(?:0[1-9]|1[0-3])(?:\\/(?:study|practice))?|introduction))?(?:\\?view=(?:unspoken|habits|worlds|opening|slang|adult|reference|ref-(?:0[1-9]|1[1-3])))?|\\/foundation\\/(?:orientation|how-it-works|letters|hear|write|sounds|tongue-intro|lr)(?:\\/(?:study|practice|chunks|whole))?|\\/application\\/storytelling\\/(?:0[1-9]|1\\d|2[0-8])\\/(?:study|practice)|\\/application\\/smalltalk\\/(?:0[1-9]|1[0-2])\\/(?:study|practice)|\\/application\\/reading\\/(?:(?:elementary|intermediate|advanced)(?:\\/[a-z0-9-]{1,70})?|saved|(?:home|short|stories|everyday|media|ideas|literature|saved)\\/(?:study|practice)(?:\\?text=[a-z0-9-]{1,70})?)|\\/application\\/ideas\\/(?:home|0[1-8])\\/(?:study|practice)(?:\\?task=0[1-8]-[a-z])?|\\/application\\/presentations\\/(?:0[1-9]|1\\d|20)\\/(?:study|practice)|\\/application\\/presentations\\/(?:blueprint|cases|guide|registry)|\\/application\\/academic(?:\\/lesson\\/(?:0[1-9]|[12]\\d|3[0-2])\\/(?:study|practice)|\\/(?:language|workshops|sources)(?:\\?[a-z0-9=&_-]{1,120})?)?|\\/application\\/writing(?:\\/(?:lab|workshops|portfolio)(?:\\?[a-zA-Z0-9=&_-]{1,140})?|\\/expression(?:\\/(?:0[1-9]|1[0-5])(?:\\/(?:study|practice))?)?|\\/creative(?:\\/(?:0[1-9]|1\\d|20)(?:\\/(?:study|practice))?)?)?|\\/application\\/other-half(?:\\/(?:(?:0[1-9]|1[0-3])(?:\\/(?:study|practice))?|introduction))?)$`,
 )
 const normalizeLrPath = (path) => typeof path === 'string' && path.startsWith('/foundation/lr/')
   ? (path.endsWith('/study') ? '/foundation/tongue-intro/study' : '/foundation/tongue-intro/practice') : path
@@ -44,21 +45,26 @@ export function sanitizeLearning(input) {
         value < (/^chapter-/.test(key) ? 500 : 3),
     ),
   )
-  const saved = Array.isArray(input.saved)
-    ? [...new Set(input.saved.filter((value) => typeof value === 'string').slice(0, 200))]
-    : []
+  // The same library holds both Social phrases and Vocabulary words. The
+  // browser quota is the real limit; never drop valid selections on reload.
+  const savedKeys = new Set(Array.isArray(input.saved)
+    ? input.saved.filter((value) => typeof value === 'string')
+    : [])
+  const saved = [...savedKeys]
   const savedDetails = Object.fromEntries(
     Object.entries(input.savedDetails ?? {})
       .filter(
         ([key, item]) =>
-          saved.includes(key) &&
+          savedKeys.has(key) &&
           /^(?:ch\d{2}-(?:line\d+|v\d+|b\d+|p\d+)|[a-zA-Z0-9_-]{1,80})$/.test(key) &&
           item &&
           typeof item.en === 'string' &&
           item.en.length < 5000 &&
           typeof item.ja === 'string' &&
           item.ja.length < 2000 &&
-          /^(?:0?[1-9]|[1-9]\d|1[0-3]\d|14[0-5])$/.test(String(item.chapter ?? '')),
+          (key.startsWith('vocab-')
+            ? String(item.chapter).padStart(2,'0') === parseVocabularyBookmark(key)?.topic
+            : /^(?:0?[1-9]|[1-9]\d|1[0-3]\d|14[0-5])$/.test(String(item.chapter ?? ''))),
       )
       .map(([id, item]) => [id, { id, en: item.en, ja: item.ja, chapter: String(item.chapter) }]),
   )
@@ -76,7 +82,7 @@ export function sanitizeLearning(input) {
   )
   return {
     version: 1,
-    last: typeof input.last === 'string' && validView.test(input.last) ? normalizeLrPath(input.last) : null,
+    last: isResumePath(input.last) ? normalizeLrPath(input.last) : null,
     lastPractice:
       typeof input.lastPractice === 'string' &&
       validView.test(input.lastPractice) &&
@@ -115,8 +121,13 @@ export function loadLearning(storage) {
       ),
     }
     const cleaned = sanitizeLearning(migrated)
-    storage.setItem(STORAGE_KEY, JSON.stringify(cleaned))
-    storage.setItem(RENUMBER_MARKER, '1')
+    try {
+      storage.setItem(STORAGE_KEY, JSON.stringify(cleaned))
+      storage.setItem(RENUMBER_MARKER, '1')
+    } catch {
+      // A blocked migration write must not hide readable saved learning.
+      // The still-missing marker lets the browser retry when storage recovers.
+    }
     return cleaned
   } catch {
     return { ...emptyLearning }
@@ -158,17 +169,32 @@ export function parseRoute(hash) {
     const topic = /^(?:0?[1-9]|[1-6]\d|7[0-8])$/.test(requestedTopic ?? '')
       ? String(Number(requestedTopic)).padStart(2, '0')
       : null
+    const query = new URLSearchParams(path.split('?')[1] ?? '')
+    const practiceMode = topic && query.get('mode') === 'practice'
+    const topicPhase = practiceMode && query.get('phase') === 'review' ? 'review' : null
+    const topicWord = topicPhase ? vocabularyPracticeWordToken(query.get('word')) : null
     return {
-      path: topic ? `/lesson/146/study/${topic}` : '/lesson/146/study',
+      path: topic ? vocabularyModeHref(topic, practiceMode ? 'practice' : 'study', topicPhase, topicWord).slice(1) : '/lesson/146/study',
       page: 'vocabulary',
       id: '146',
       ...(topic ? { topic } : {}),
+      ...(practiceMode ? { topicMode: 'practice' } : {}),
+      ...(topicPhase ? { topicPhase } : {}),
+      ...(topicWord ? { topicWord } : {}),
     }
   }
   if (page === 'principles' || page === 'conversation-principles') {
     return { path: '/other-half?view=habits', page: 'other-half', section: 'habits' }
   }
   if (page === 'other-half') {
+    if (id === 'learn' && /^0[1-6]$/.test(view ?? '') && segments.length === 3) {
+      const step = new URLSearchParams(path.split('?')[1] ?? '').get('step')
+      const pathStage = step === 'predict' || step === 'transfer' ? step : 'example'
+      return {
+        path: `/other-half/learn/${view}${pathStage === 'example' ? '' : `?step=${pathStage}`}`,
+        page: 'other-half', pathLesson: view, pathStage,
+      }
+    }
     const chapter = /^(?:0[1-9]|1[0-3]|introduction)$/.test(id ?? '') ? id : null
     const mode = chapter && chapter !== 'introduction' && (view === 'study' || view === 'practice') ? view : null
     if (segments.length > (mode ? 3 : chapter ? 2 : 1) || (id && !chapter) || (view && !mode)) {
@@ -177,7 +203,7 @@ export function parseRoute(hash) {
     const input = new URLSearchParams(path.split('?')[1] ?? '')
     const rawView = input.get('view') ?? ''
     const validView =
-      ['unspoken', 'habits', 'worlds', 'slang', 'adult', 'reference'].includes(rawView) ||
+      ['unspoken', 'habits', 'worlds', 'opening', 'slang', 'adult', 'reference'].includes(rawView) ||
       /^ref-(?:0[1-9]|1[1-3])$/.test(rawView)
     const section = !chapter && validView ? rawView : null
     const qs = section ? `?view=${section}` : ''
@@ -589,9 +615,21 @@ export function parseRoute(hash) {
 
 export const isGuidePath = path => /^\/foundation\/(orientation|how-it-works)(\/|$)/.test(path ?? '')
 
+// Some newer workspaces have their own canonical, validated paths. A directory
+// visit must never displace the exercise that a learner wants to continue.
+function isResumePath(path) {
+  if (typeof path !== 'string') return false
+  if (validView.test(path)) return true
+  if (path.length > 300 || !/^\/(lesson\/146\/study|application\/(interviews|tests|ideas|reading|writing|academic|presentations)\/)/.test(path)) return false
+  const route = parseRoute('#' + path)
+  return route.path === path && (route.page === 'vocabulary' ||
+    (route.page === 'application' && !!(route.lesson || route.task || route.text || route.unit || route.set || route.form ||
+    (route.section && route.section !== 'home') || (route.area && route.area !== 'home'))))
+}
+
 export function visit(learning, path) {
   if (isGuidePath(path) && learning.last && !isGuidePath(learning.last)) return learning
-  return validView.test(path)
+  return isResumePath(path)
     ? { ...learning, last: path, lastPractice: isPractice(path) ? path : learning.lastPractice }
     : learning
 }

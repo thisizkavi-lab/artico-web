@@ -615,21 +615,21 @@
               "prompts": [
                 {
                   "id": "l36-st-ex-1",
-                  "en": "How many sets do you have left with those dumbbells?",
-                  "spokenText": "How many sets do you have left with those dumbbells?",
+                  "en": "How many sets do you have left on this machine?",
+                  "spokenText": "How many sets do you have left on this machine?",
                   "tag": {
                     "en": "Check wait",
-                    "ja": "待ち時間を確認",
-                    "ne": "पालो बुझ्दा",
-                    "zh": "问还要多久",
-                    "ko": "대기 확인"
+                    "ja": "残りセット数",
+                    "ne": "कति बाँकी छ",
+                    "zh": "问剩几组",
+                    "ko": "남은 세트"
                   },
                   "meaning": {
-                    "en": "Checking remaining sets & asking to work in",
-                    "ja": "そのダンベル、あと何セットくらい残っていますか？",
-                    "ne": "हजुरको त्यो डम्बेलको अझै कति सेट बाँकी छ?",
-                    "zh": "那对哑铃你大概还剩几组？",
-                    "ko": "혹시 그 덤벨 몇 세트 남으셨어요?"
+                    "en": "How many sets do you have left on this machine?",
+                    "ja": "このマシン、あと何セットくらい残ってますか？",
+                    "ne": "यो मेसिनमा तपाईंको अझै कति सेट बाँकी छ?",
+                    "zh": "这个器械你还有几组啊？",
+                    "ko": "이 기구 몇 세트 정도 남으셨어요?"
                   }
                 },
                 {
@@ -855,40 +855,39 @@
             {
               "id": "l36-c1-t2",
               "who": "Gymgoer",
-              "avatar": "sam",
               "side": "left",
               "speakerIndex": 0,
-              "en": "I have two sets left with these dumbbells.",
-              "spokenText": "I have two sets left with these dumbbells.",
+              "en": "Yeah, sorry, I've got two quick sets left on here.",
+              "spokenText": "Yeah, sorry, I've got two quick sets left on here.",
               "highlights": [
-                "sets",
-                "dumbbells"
+                "sets"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "I have two sets left with these dumbbells.",
-                "ja": "あ、このダンベルであと2セット残っているんです。",
-                "ne": "मेरो यो डम्बेलको अझै दुई सेट बाँकी छ।",
-                "zh": "我用这对哑铃还剩 2 组。",
-                "ko": "이 덤벨로 두 세트 남았어요."
+                "en": "Yeah, sorry, I've got two quick sets left on here.",
+                "ja": "あ、すみません、あと2セットだけすぐ終わらせますね。",
+                "ne": "ए, सरी है, मेरो यहाँ छिटोछिटो दुई सेट मात्र बाँकी छ।",
+                "zh": "嗯，不好意思，我这儿还有两组，很快就好。",
+                "ko": "아, 죄송해요, 두 세트만 얼른 하고 끝낼게요."
               }
             },
             {
               "id": "l36-c1-t3",
               "who": "Kenji",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Cool! Do you mind if I work in with you?",
-              "spokenText": "Cool! Do you mind if I work in with you?",
+              "en": "No worries. Do you mind if I work in with you while you rest?",
+              "spokenText": "No worries. Do you mind if I work in with you while you rest?",
               "highlights": [
-                "Do you mind if I work in with you"
+                "Do you mind if I work in with you while you rest?"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Cool! Do you mind if I work in with you?",
-                "ja": "そうなんですね！よかったら合間に交代で使わせてもらってもいいですか？",
-                "ne": "ए, ठिक छ! म पनि हजुरसँग पालैपालो गरूँ कि?",
-                "zh": "行，那你介意咱俩轮着用吗？",
-                "ko": "아, 그렇군요! 혹시 쉬실 때 번갈아 써도 될까요?"
+                "en": "No worries. Do you mind if I work in with you while you rest?",
+                "ja": "全然大丈夫ですよ。休憩してる間に交互に使ってもいいですか？",
+                "ne": "केही छैन। तपाईंले रेस्ट गर्दाको बिचमा मैले पालैपालो गर्दा फरक पर्छ र?",
+                "zh": "没事没事。你组间休息的时候，我能跟你搭着用吗？",
+                "ko": "괜찮아요. 쉬시는 동안 번갈아 가면서 써도 될까요?"
               }
             },
             {
@@ -1006,14 +1005,14 @@
               "replies": [
                 {
                   "id": "l36-r-7",
-                  "en": "Locker room's past the front desk, and mats are by the back wall!",
-                  "spokenText": "Locker room's past the front desk, and mats are by the back wall!",
+                  "en": "You're all checked in! Locker room's down the hall on the right, and mats are by the back wall.",
+                  "spokenText": "You're all checked in! Locker room's down the hall on the right, and mats are by the back wall.",
                   "meaning": {
-                    "en": "Checking into a fitness class at the front desk",
-                    "ja": "更衣室はフロントのすぐ先です。マットは奥の壁際にありますよ！",
-                    "ne": "लकर रुम फ्रन्ट डेस्क कटेपछि उतै छ, अनि म्याटहरू पछाडिको भित्तातिर छन्!",
-                    "zh": "更衣室过了前台就是，健身垫都在后墙那边，您直接去拿就行！",
-                    "ko": "탈의실은 데스크 바로 지나면 있고, 매트는 뒤쪽 벽 쪽에 준비돼 있어요!"
+                    "en": "You're all checked in! Locker room's down the hall on the right, and mats are by the back wall.",
+                    "ja": "チェックイン完了です！ロッカールームはこの廊下の突き当たり右側で、マットは奥の壁際にあります。",
+                    "ne": "तपाईंको चेक-इन भइसक्यो! लकर रुम यही हलवे हुँदै जाँदा दायाँतिर छ, अनि म्याटहरू पछाडिको भित्तातिर छन्।",
+                    "zh": "已经帮您签到好了！更衣室在走廊右手边，垫子靠里面的墙放着。",
+                    "ko": "체크인 다 되셨어요! 라커룸은 복도 따라 오른쪽에 있고, 매트는 뒤쪽 벽 쪽에 있어요."
                   }
                 },
                 {
@@ -1439,78 +1438,77 @@
             {
               "id": "l36-c2-t1",
               "who": "Kenji",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Hey guys, need one more, or are you full?",
-              "spokenText": "Hey guys, need one more, or are you full?",
+              "en": "Hey Hannah! Need one more, or are you guys full?",
+              "spokenText": "Hey Hannah! Need one more, or are you guys full?",
               "highlights": [
-                "Hey guys, need one more, or are you full?"
+                "Need one more, or are you guys full?"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Hey guys, need one more, or are you full?",
-                "ja": "みんな、あと1人入れる？それとももういっぱい？",
-                "ne": "ए, तिमीहरूलाई अर्को एक जना चाहिन्छ कि मान्छे पुगिसक्यो?",
-                "zh": "嗨，你们还缺 1 个人吗，还是人已经齐了？",
-                "ko": "안녕하세요, 한 명 더 필요하세요, 아니면 인원 다 찼나요?"
+                "en": "Hey Hannah! Need one more, or are you guys full?",
+                "ja": "おーいハンナ！あと1人いる？それとももういっぱい？",
+                "ne": "हे हन्ना! अर्को एकजना चाहिन्छ कि तिमीहरूको टिम फुल भइसक्यो?",
+                "zh": "嗨，汉娜！还缺人不，还是你们人齐了？",
+                "ko": "어이 해나! 한 명 더 필요해, 아니면 인원 다 찼어?"
               }
             },
             {
               "id": "l36-c2-t2",
               "who": "Hannah",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Jump right in! We run a chill pickup game every Tuesday.",
-              "spokenText": "Jump right in! We run a chill pickup game every Tuesday.",
+              "en": "Perfect timing! I'm gonna sit this next game out. Want to jump in?",
+              "spokenText": "Perfect timing! I'm gonna sit this next game out. Want to jump in?",
               "highlights": [
-                "pickup game"
+                "I'm gonna sit this next game out"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Jump right in! We run a chill pickup game every Tuesday.",
-                "ja": "すぐ入って！毎週火曜日にゆるくピックアップゲームやってるんだよ。",
-                "ne": "आऊ न, खेलिहाल! हामी हरेक मङ्गलबार यत्तिकै रमाइलो गर्न पिकअप गेम खेल्छौँ।",
-                "zh": "快进来一起打！我们每周二都组休闲野球局。",
-                "ko": "바로 들어오세요! 매주 화요일에 가볍게 픽업 게임 하고 있어요."
+                "en": "Perfect timing! I'm gonna sit this next game out. Want to jump in?",
+                "ja": "ナイスタイミング！私、次の試合休むつもりだったんだ。代わりに入る？",
+                "ne": "पर्फेक्ट टाइमिङ! म अर्को गेम बस्ने सोच्दै थिएँ। खेल्ने हो?",
+                "zh": "来得太巧了！下一局我正好想歇会儿。要上吗？",
+                "ko": "타이밍 딱이네! 나 다음 판은 좀 쉬려고 했거든. 들어올래?"
               }
             },
             {
               "id": "l36-c2-t3",
               "who": "Kenji",
-              "avatar": "alex",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Yeah, I'm down! Quick question - where are the lockers?",
-              "spokenText": "Yeah, I'm down! Quick question, where are the lockers?",
+              "en": "Yeah, I'm down! Let me just drop my bag by the wall.",
+              "spokenText": "Yeah, I'm down! Let me just drop my bag by the wall.",
               "highlights": [
-                "Yeah, I'm down!",
-                "where are the lockers"
+                "Yeah, I'm down!"
               ],
+              "avatar": "alex",
               "meaning": {
-                "en": "Yeah, I'm down! Quick question - where are the lockers?",
-                "ja": "いいね、参加する！ちょっと聞いていい？ロッカーってどこにある？",
-                "ne": "अँ, म त रेडी छु! अनि एउटा सानो कुरा, लकर कता छ नि?",
-                "zh": "行啊，算我一个！顺便问一下，储物柜在哪边？",
-                "ko": "좋아요, 저도 낄게요! 잠깐만요, 락커는 어디 있나요?"
+                "en": "Yeah, I'm down! Let me just drop my bag by the wall.",
+                "ja": "うん、入る！ちょっとバッグだけ壁際に置いてくるね。",
+                "ne": "अँ, खेल्छु नि! म भित्तातिर ब्याग मात्र राखेर आउँछु है।",
+                "zh": "行啊，算我一个！我把包放墙边就来。",
+                "ko": "응, 좋지! 벽 쪽에 가방만 내려놓고 올게."
               }
             },
             {
               "id": "l36-c2-t4",
               "who": "Hannah",
-              "avatar": "emma",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Past the front desk! Hop in - I'm gonna sit this next game out.",
-              "spokenText": "Past the front desk! Hop in, I'm gonna sit this next game out.",
+              "en": "No rush at all. It's a super chill pickup game, so hop in whenever.",
+              "spokenText": "No rush at all. It's a super chill pickup game, so hop in whenever.",
               "highlights": [
-                "I'm gonna sit this next game out"
+                "pickup game"
               ],
+              "avatar": "emma",
               "meaning": {
-                "en": "Past the front desk! Hop in - I'm gonna sit this next game out.",
-                "ja": "フロントの奥だよ！入っちゃって。私、次のゲームは1回休むから。",
-                "ne": "फ्रन्ट डेस्क कटेपछि उतै छ! तिमी खेल है, म चाहिँ यो अर्को गेम बाहिर बसेर आराम गर्छु।",
-                "zh": "过了前台就是！你直接上场吧，下局我先歇会儿。",
-                "ko": "데스크 바로 지나면 있어요! 바로 코트에 들어오세요, 저는 다음 판만 쉴게요."
+                "en": "No rush at all. It's a super chill pickup game, so hop in whenever.",
+                "ja": "全然急がなくていいよ。ゆるーいピックアップゲームだから、いつでも入って。",
+                "ne": "हतार नै छैन। एकदमै चिल पिकअप गेम हो, जहिले मन लाग्छ छिरे हुन्छ।",
+                "zh": "不急不急。就是随便打着玩的局，随时上场就行。",
+                "ko": "전혀 안 급해. 엄청 편하게 뛰는 게임이니까 준비되면 들어와."
               }
             }
           ]
@@ -2199,8 +2197,8 @@
     },
     {
       "id": "l36-st-ex-1",
-      "en": "How many sets do you have left with those dumbbells?",
-      "spokenText": "How many sets do you have left with those dumbbells?",
+      "en": "How many sets do you have left on this machine?",
+      "spokenText": "How many sets do you have left on this machine?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Just two quick sets - want to work in?",
@@ -2209,24 +2207,24 @@
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Gym Floor Etiquette",
-        "ja": "ジムフロアのマナー",
-        "ne": "जिम फ्लोरको चलन",
-        "zh": "力量区沟通",
-        "ko": "헬스장 에티켓"
+        "ja": "ジム器具のシェア",
+        "ne": "जिममा सामान बाँडफाँड",
+        "zh": "力量区器械共用",
+        "ko": "웨이트 기구 공유"
       },
       "contextCue": {
         "en": "Checking remaining sets & asking to work in - \"Work in\" is the #1 gym phrase for taking turns on a machine between sets.",
-        "ja": "残りセット数の確認と交代利用のお願い（日本語から「一緒に使う」と訳したくなりますが、セット間の交代利用は \"Work in\" が定番です。Do you mind...? と聞かれたら Not at all! と否定形で快諾するのも大事なポイントです。）",
-        "ne": "बाँकी सेट सोध्दा र बिचमा पालो माग्दा (यहाँ \"Work in\" को अर्थ काम गर्नु होइन, सेटको बिचमा मेसिन पालैपालो चलाउनु हो। जिममा यो वाक्यांश सबैभन्दा धेरै चल्छ, त्यसैले ढुक्कले प्रयोग गर्नुस्।)",
-        "zh": "问还剩几组并商量轮换着练（“Work in”往往配合“How many sets left?”一起用：先问清组数，如果对方主动回一句“want to work in?”，直接接茬就行，别忘了帮对方把插销调回原来的重量。）",
-        "ko": "남은 세트 묻고 번갈아 쓰기 (한국어로는 '같이 써도 될까요?'라고 하지만 영어 헬스장에서는 \"Work in\"이 정석이에요. Do you mind...?에 Not at all이라고 답하면 거절이 아니라 '전혀 상관없으니 쓰세요'라는 반가운 승낙이에요.)"
+        "ja": "残りセット数を聞き、休憩中に交代で使わせてもらう（「work in」は、セット間の休憩中にマシンを交互に使うことを表すジム必須表現です。）",
+        "ne": "कति सेट बाँकी छ सोधेर आरामको बीचमा पालो मिलाउँदा (\"Work in\" जिममा सेटको बीचमा पालैपालो एउटै मेसिन चलाउन माग्ने १ नम्बरको वाक्यांश हो।)",
+        "zh": "询问还剩几组并礼貌请求插组轮流练（“work in” 是健身房头号高频词，表示在对方组间休息时插组轮流用器械。）",
+        "ko": "남은 세트 수를 묻고 쉬는 동안 번갈아 쓰기 부탁하기 (\"work in\"은 세트 사이 휴식 시간에 기구를 번갈아 쓰자고 할 때 쓰는 헬스장 필수 표현이에요.)"
       },
       "meaning": {
-        "en": "Checking remaining sets & asking to work in",
-        "ja": "そのダンベル、あと何セットくらい残っていますか？",
-        "ne": "हजुरको त्यो डम्बेलको अझै कति सेट बाँकी छ?",
-        "zh": "那对哑铃你大概还剩几组？",
-        "ko": "혹시 그 덤벨 몇 세트 남으셨어요?"
+        "en": "How many sets do you have left on this machine?",
+        "ja": "このマシン、あと何セットくらい残ってますか？",
+        "ne": "यो मेसिनमा तपाईंको अझै कति सेट बाँकी छ?",
+        "zh": "这个器械你还有几组啊？",
+        "ko": "이 기구 몇 세트 정도 남으셨어요?"
       },
       "scene": "gym-outdoors",
       "seed": 53,
@@ -2560,30 +2558,30 @@
     },
     {
       "id": "l36-r-7",
-      "en": "Locker room's past the front desk, and mats are by the back wall!",
-      "spokenText": "Locker room's past the front desk, and mats are by the back wall!",
+      "en": "You're all checked in! Locker room's down the hall on the right, and mats are by the back wall.",
+      "spokenText": "You're all checked in! Locker room's down the hall on the right, and mats are by the back wall.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Classes & Pickup Sports",
-        "ja": "クラスとグループスポーツ",
+        "ja": "クラス受付と飛び入り試合",
         "ne": "क्लास र पिकअप खेल",
-        "zh": "团课与野球局",
-        "ko": "클래스·픽업 스포츠"
+        "zh": "团课签到与野球局",
+        "ko": "클래스와 픽업 경기"
       },
       "contextCue": {
         "en": "When someone says \"Hi! Checking in for the 6 PM Pilates class - Leo Chen. Where are the lockers?\" (Class time + your name + locker check gets you settled in one smooth breath.)",
-        "ja": "「Hi! Checking in for the 6 PM Pilates class - Leo Chen. Where are the lockers?」と言われたときの返事（「時間＋名前」を伝えつつロッカーの場所までまとめて確認すると、受付が一度で済んで落ち着いて準備に入れます。）",
-        "ne": "\"Hi! Checking in for the 6 PM Pilates class - Leo Chen. Where are the lockers?\" भन्दा फर्काउने जवाफ (क्लासको समय र आफ्नो नाम बताएर लकर कता छ भनेर एकैचोटि सोधिहाल्नुस्। यति भन्नुभयो भने फ्रन्ट डेस्कमै सबै काम छिट्टै मिल्छ।)",
-        "zh": "当对方说“Hi! Checking in for the 6 PM Pilates class - Leo Chen. Where are the lockers?”时的回应（签到时按“课程时间、姓名、找储物柜”的顺序一口气说清，不用跟前台来回确认好几轮，马上就能换衣服进教室。）",
-        "ko": "\"Hi! Checking in for the 6 PM Pilates class - Leo Chen. Where are the lockers?\"라고 말을 걸어왔을 때의 대답 (수업 시간, 이름, 락커 위치를 한 번에 말하면 데스크에서 바로 안내받고 빠르게 준비할 수 있어요.)"
+        "ja": "「Hi! Checking in for the 6 PM Pilates class - Leo Chen. Where are the lockers?」と言われたときの返事（「開始時間＋自分の名前＋ロッカーの場所」を一息で伝えるスマートな受付フレーズです。）",
+        "ne": "\"Hi! Checking in for the 6 PM Pilates class - Leo Chen. Where are the lockers?\" भन्दा फर्काउने जवाफ (क्लासको समय, आफ्नो नाम र लकर सोध्ने सफा र छरितो तरिका हो।)",
+        "zh": "当对方说“Hi! Checking in for the 6 PM Pilates class - Leo Chen. Where are the lockers?”时的回应（课程时间 + 姓名 + 顺便问更衣室，一口气完成干净利落的签到。）",
+        "ko": "\"Hi! Checking in for the 6 PM Pilates class - Leo Chen. Where are the lockers?\"라고 말을 걸어왔을 때의 대답 (수업 시간, 이름, 사물함 위치를 한 번에 물어보면 깔끔하게 체크인할 수 있어요.)"
       },
       "meaning": {
-        "en": "Checking into a fitness class at the front desk",
-        "ja": "更衣室はフロントのすぐ先です。マットは奥の壁際にありますよ！",
-        "ne": "लकर रुम फ्रन्ट डेस्क कटेपछि उतै छ, अनि म्याटहरू पछाडिको भित्तातिर छन्!",
-        "zh": "更衣室过了前台就是，健身垫都在后墙那边，您直接去拿就行！",
-        "ko": "탈의실은 데스크 바로 지나면 있고, 매트는 뒤쪽 벽 쪽에 준비돼 있어요!"
+        "en": "You're all checked in! Locker room's down the hall on the right, and mats are by the back wall.",
+        "ja": "チェックイン完了です！ロッカールームはこの廊下の突き当たり右側で、マットは奥の壁際にあります。",
+        "ne": "तपाईंको चेक-इन भइसक्यो! लकर रुम यही हलवे हुँदै जाँदा दायाँतिर छ, अनि म्याटहरू पछाडिको भित्तातिर छन्।",
+        "zh": "已经帮您签到好了！更衣室在走廊右手边，垫子靠里面的墙放着。",
+        "ko": "체크인 다 되셨어요! 라커룸은 복도 따라 오른쪽에 있고, 매트는 뒤쪽 벽 쪽에 있어요."
       },
       "scene": "gym-outdoors",
       "seed": 64,

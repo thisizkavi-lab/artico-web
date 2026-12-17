@@ -1,0 +1,124 @@
+/* Chapter 146's index is a shelf, not 78 competing feature cards. Illustrations
+   do the scanning work while thin edges and generous hit targets are quiet. */
+.aw-app.is-english-pilot .vl-catalog {
+  padding-top: clamp(24px, 4.5vh, 52px);
+  --vl-ink: var(--ui-copy, var(--ink));
+  --vl-muted: var(--ui-muted, var(--muted));
+  --vl-sheet: var(--ui-sheet, var(--surface));
+  --vl-raised: var(--ui-raised, var(--surface-strong));
+  --vl-line: var(--ui-rule, var(--path-hairline));
+  --vl-action: var(--ui-link, var(--path-link));
+  container-type: inline-size;
+}
+.vl-catalog .vl-back {
+  margin-bottom: 14px; min-height: 30px; color: var(--vl-action);
+}
+.aw-app.is-english-pilot .vl-catalog .vl-heading h1 {
+  font: inherit; font-size: clamp(32px, 4.1vw, 44px); line-height: 1.13;
+  font-weight: 770; letter-spacing: -.036em; color: var(--vl-ink);
+}
+.aw-app.is-english-pilot .vl-catalog:not(:lang(en)) .vl-heading h1 { letter-spacing: 0; }
+.aw-app.is-english-pilot .vl-catalog .vl-heading p {
+  margin: 6px 0 0; color: var(--vl-muted); font-size: 15px; line-height: 1.5;
+}
+.vl-catalog .vl-directory { margin-top: clamp(20px, 3.7cqi, 34px); }
+.vl-catalog .vl-directory-heading {
+  display: grid; grid-template-columns: auto minmax(0,1fr) auto;
+  align-items: center; padding: 0 0 13px;
+  border-color: var(--vl-line); gap: 10px 12px;
+}
+.vl-catalog .vl-directory-heading h2 { margin: 0; font-size: 20px; color: var(--vl-ink); }
+.vl-catalog .vl-directory-tools { flex-basis: 300px; }
+.aw-app.is-english-pilot .vl-catalog .vl-search-input {
+  height: 42px; border-radius: 12px; background: var(--vl-sheet);
+  border-color: var(--vl-line); color: var(--vl-ink);
+}
+.aw-app.is-english-pilot .vl-catalog .vl-search-input::placeholder { color: var(--vl-muted); opacity: 1; }
+.aw-app.is-english-pilot .vl-catalog .vl-search-input:focus {
+  border-color: var(--vl-action); box-shadow: 0 0 0 2px var(--vl-action);
+}
+.vl-catalog :is(.vl-search-icon, .vl-search-clear, .vl-search-kbd) { color: var(--vl-muted); }
+.vl-catalog .vl-search-kbd { border-color: var(--vl-line); background: var(--vl-raised); }
+.vl-catalog .vl-search-clear:hover { background: var(--vl-raised); color: var(--vl-action); }
+.aw-app.is-english-pilot .vl-catalog .vl-count { color: var(--vl-muted); background: var(--vl-raised); }
+.vl-catalog .vl-directory .vl-lesson-list {
+  grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 12px; row-gap: 8px; margin-top: 13px;
+}
+.vl-catalog .vl-lesson-item {
+  display: grid; grid-template-columns: minmax(0,1fr) 48px; align-items: center;
+  background: var(--vl-sheet); border: 1px solid var(--vl-line); border-radius: 13px;
+}
+.aw-app.is-english-pilot .vl-catalog .vl-lesson-item .vl-lesson-link {
+  grid-template-columns: 48px minmax(0,1fr) 15px;
+  gap: 10px; align-self: stretch; min-height: 68px; min-width: 0;
+  padding: 7px 6px 7px 8px; border-radius: 12px 0 0 12px;
+  border: 0; background: transparent;
+}
+.aw-app.is-english-pilot .vl-catalog .vl-lesson-item:is(:hover,:focus-within) { border-color: var(--vl-action); }
+.aw-app.is-english-pilot .vl-catalog .vl-lesson-item .vl-lesson-link:is(:hover,:focus-visible) { background: var(--vl-raised); }
+.vl-catalog .vl-topic-stamp {
+  width: 48px; height: 48px; border-radius: 10px;
+  background: var(--vl-stamp-paper,#e4effd); border: 1px solid color-mix(in srgb,var(--vl-ink) 10%,transparent);
+  transform: none; transition: none;
+}
+.vl-catalog .vl-topic-stamp > svg { display: block; width: 42px; height: 42px; }
+.vl-topic-stamp[data-tone=mint] { --vl-stamp-paper: #e0efe4; }
+.vl-topic-stamp[data-tone=amber] { --vl-stamp-paper: #f8eccf; }
+.vl-topic-stamp[data-tone=rose] { --vl-stamp-paper: #f8e6dc; }
+.vl-topic-stamp[data-tone=lilac] { --vl-stamp-paper: #ede7f9; }
+.aw-app[data-theme=ink] .vl-topic-stamp[data-tone=sky] { --vl-stamp-paper: #435d7e; }
+.aw-app[data-theme=ink] .vl-topic-stamp[data-tone=mint] { --vl-stamp-paper: #46635c; }
+.aw-app[data-theme=ink] .vl-topic-stamp[data-tone=amber] { --vl-stamp-paper: #635342; }
+.aw-app[data-theme=ink] .vl-topic-stamp[data-tone=rose] { --vl-stamp-paper: #694c48; }
+.aw-app[data-theme=ink] .vl-topic-stamp[data-tone=lilac] { --vl-stamp-paper: #534c70; }
+.vl-catalog :is(.vl-lesson-link:hover,.vl-lesson-link:focus-visible) .vl-topic-stamp { transform: none; }
+.vl-catalog .vl-lesson-titles { gap: 3px; }
+.aw-app.is-english-pilot .vl-catalog .vl-lesson-titles strong { color: var(--vl-ink); font-size: 15px; line-height: 1.28; }
+.aw-app.is-english-pilot .vl-catalog .vl-lesson-titles small {
+  display: flex; align-items: baseline; gap: 6px; color: var(--vl-muted); line-height: 1.4;
+}
+.vl-topic-number {
+  flex: none; font-size: 11px; font-weight: 650; font-variant-numeric: tabular-nums;
+  padding-inline-end: 6px; border-inline-end: 1px solid var(--vl-line);
+}
+.vl-topic-chevron { display: grid; place-items: center; color: var(--vl-muted); }
+.vl-catalog .vl-lesson-link:is(:hover,:focus-visible) .vl-topic-chevron { color: var(--vl-action); }
+.aw-app.is-english-pilot .vl-catalog .vl-lesson-item > .vl-directory-audio {
+  position: static; inset: auto; transform: none; justify-self: center;
+  width: 44px; height: 44px; color: var(--vl-muted); border-radius: 9px;
+}
+.aw-app.is-english-pilot .vl-catalog .vl-lesson-item > .vl-directory-audio:is(:hover,:focus-visible,.is-playing) {
+  color: var(--vl-action); background: var(--vl-raised);
+}
+.aw-app.is-english-pilot .vl-catalog .vl-lesson-item > .vl-directory-audio svg { width: 18px; height: 18px; }
+.aw-app.is-english-pilot .vl-catalog :is(.vl-lesson-link,.vl-directory-audio):focus-visible {
+  outline: 2px solid var(--vl-action); outline-offset: -2px;
+}
+.vl-catalog .vl-search-results { gap: 21px; margin-top: 14px; }
+.vl-catalog .vl-search-group-head :is(h3,span) { color: var(--vl-muted); }
+.vl-catalog .vl-search-group-head h3 { font-size: 13px; text-transform: none; letter-spacing: 0; }
+.vl-catalog .vl-search-group .vl-lesson-list { margin-top: 0; }
+.vl-catalog :is(.vl-search-empty,.vl-word-hit-link,.vl-word-hit-note,.vl-word-hit-ja,.vl-word-hit-lesson small) { color: var(--vl-muted); }
+.vl-catalog .vl-word-hit-link strong { color: var(--vl-ink); }
+.vl-catalog .vl-word-hit-lesson span { color: var(--vl-action); }
+.vl-catalog .vl-word-hit:is(:hover,:focus-within) { background: var(--vl-raised); }
+.vl-catalog :is(.vl-search-reset,.vl-search-more,.artico-speak-status) {
+  background: var(--vl-sheet); border-color: var(--vl-line); color: var(--vl-action);
+}
+.vl-catalog :is(.vl-search-reset,.vl-search-more):hover { background: var(--vl-raised); }
+@container (max-width: 615px) {
+  .vl-catalog .vl-directory .vl-lesson-list { grid-template-columns: minmax(0,1fr); gap: 6px; }
+  .vl-catalog .vl-directory-heading { grid-template-columns: minmax(0,1fr) auto; }
+  .vl-catalog .vl-directory-title { grid-area: 1 / 1; }
+  .vl-catalog .vl-count { grid-area: 1 / 2; text-align: end; }
+  .vl-catalog .vl-directory-tools { grid-area: 2 / 1 / auto / -1; }
+  .aw-app.is-english-pilot .vl-catalog .vl-search-input { font-size: 16px; }
+  .vl-catalog .vl-search-box { flex: 1; }
+  .vl-catalog .vl-lesson-item { grid-template-columns: minmax(0,1fr) 46px; }
+  .aw-app.is-english-pilot .vl-catalog .vl-lesson-item .vl-lesson-link {
+    min-height: 62px; grid-template-columns: 43px minmax(0,1fr) 13px; gap: 8px;
+  }
+  .vl-catalog .vl-topic-stamp { width: 43px; height: 43px; }
+  .vl-catalog .vl-topic-stamp > svg { width: 38px; height: 38px; }
+}
+@media (hover:none) { .vl-catalog .vl-search-kbd { display: none; } }

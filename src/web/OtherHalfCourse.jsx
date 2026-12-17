@@ -1,5 +1,5 @@
-import { useEffect } from 'react'
 import { CONVERSATION_PRINCIPLES } from './ConversationPrinciples'
+import OtherHalfEssay from './other-half/OtherHalfEssay'
 import {
   OhAdultReferenceView,
   OhChapterBookView,
@@ -11,21 +11,13 @@ import {
   OhStartHereView,
 } from './other-half/OhBookViews'
 import './other-half/oh-book.css'
+import './other-half/oh-guide.css'
 
 export default function OtherHalfCourse({ route }) {
   const chapter = route?.chapter || null
   const section = route?.section || null
 
-  useEffect(() => {
-    if (chapter === 'introduction') {
-      const el = document.getElementById('deeper-reading')
-      if (el) el.scrollIntoView({ behavior: 'auto', block: 'start' })
-    } else if (section === 'worlds') {
-      const el = document.getElementById('course-map')
-      if (el) el.scrollIntoView({ behavior: 'auto', block: 'start' })
-    }
-  }, [chapter, section])
-
+  if (route?.pathLesson) return <OtherHalfEssay route={route} />
   if (chapter === 'introduction') {
     return <OhStartHereView focusIntro />
   }
@@ -61,5 +53,7 @@ export default function OtherHalfCourse({ route }) {
     return <OhOriginalRefDetailView refId={section} />
   }
 
-  return <OhStartHereView />
+  if (section === 'opening') return <OhStartHereView />
+
+  return <OtherHalfEssay route={route} />
 }

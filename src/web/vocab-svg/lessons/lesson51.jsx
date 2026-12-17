@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Weather51Art,weather51Terms} from './Weather51Context'
+import {thunder51Scene} from './weather51Thunder'
 import {
   DirectionArrow,
   GroundShadow,
@@ -2364,6 +2367,8 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
+  ...Object.fromEntries(weather51Terms.map(kind=>[kind,()=> <Weather51Art kind={kind}/>])),
+  thunder: (_uid,_term,still)=> <RoutineCanvas scene={thunder51Scene} still={still}/>,
 }
 
 export default LESSON_VECTORS

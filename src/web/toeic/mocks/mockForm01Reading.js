@@ -1624,7 +1624,7 @@ export const MOCK01_READING = {
             { key: 'A', text: 'A specialty coffee roastery', explain: 'Wrong: Locally roasted coffee is only an included membership perk, not the business advertised.', jaExplain: '誤り: コーヒーは会員特典の一つにすぎません。' },
             { key: 'B', text: 'A shared professional workspace', explain: 'Correct: Advertises Alder & Pine Co-Working Studio with monthly dedicated desks and call booths.', jaExplain: '正解: 月額デスクや会議室を備えたコワーキングスペースの開業広告です。' },
             { key: 'C', text: 'An office furniture showroom', explain: 'Wrong: Desks are rented as monthly workspaces, not sold as retail furniture.', jaExplain: '誤り: 家具販売店ではなく月額利用スペースです。' },
-            { key: 'D', text: 'A bicycle repair workshop', explain: 'Wrong: Only secure bicycle storage is mentioned as an amenity.', jaExplain: '誤り: 駐輪設備があるのみで修理店ではありません。' },
+            { key: 'D', text: 'A bicycle repair workshop', explain: 'Wrong: Secure bicycle storage is listed only as a building amenity for co-working members, not as a repair shop.', jaExplain: '誤り: 安全な駐輪設備はコワーキング会員向けの付帯設備として挙げられているだけで、自転車修理店の広告ではありません。' },
           ],
         },
         {
@@ -1638,7 +1638,7 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
             { key: 'A', text: 'By booking a Wednesday tour online in advance', explain: 'Wrong: Wednesday tours require no advance appointment and do not qualify for the discount.', jaExplain: '誤り: 水曜見学は予約不要で割引条件ではありません。' },
-            { key: 'B', text: 'By referring another independent professional', explain: 'Wrong: No referral bonus is mentioned anywhere in the advertisement.', jaExplain: '誤り: 紹介特典の記載はありません。' },
+            { key: 'B', text: 'By referring another independent professional', explain: 'Wrong: The 50-percent first-month discount requires signing a six-month desk agreement by May 31, not referring another member.', jaExplain: '誤り: 初月50%オフの条件は5月31日までの6か月デスク契約の締結であり、紹介制度ではありません。' },
             { key: 'C', text: 'By reserving the 12-seat presentation room for four hours', explain: 'Wrong: Presentation room hours are a bonus perk, not a qualifying purchase.', jaExplain: '誤り: プレゼン室4時間は特典であり条件ではありません。' },
             { key: 'D', text: 'By signing a six-month membership before June 1', explain: 'Correct: Paraphrases "Sign a six-month desk agreement by May 31" ("before June 1").', jaExplain: '正解: 「5月31日まで(6月1日より前)に6か月契約を締結する」の正確な言い換えです。' },
           ],
@@ -1681,9 +1681,9 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
             { key: 'A', text: 'Their drive-control components are being upgraded.', explain: 'Correct: Paraphrases "scheduled motor controller upgrades".', jaExplain: '正解: motor controller upgrades（モーター制御装置の更新）の言い換えです。' },
-            { key: 'B', text: 'The underground garage is being repaved.', explain: 'Wrong: Underground garage access is still open via Service Lift C; no paving is mentioned.', jaExplain: '誤り: 地下駐車場の舗装工事は記載されていません。' },
+            { key: 'B', text: 'The underground garage is being repaved.', explain: 'Wrong: West Bank Elevators 1 and 2 are out of service for scheduled motor controller upgrades, while underground garage access stays open via Service Lift C.', jaExplain: '誤り: 停止理由はモーター制御装置の計画更新であり、地下駐車場は Service Lift C で通常通り利用できます。' },
             { key: 'C', text: 'Emergency repairs are needed after a power outage.', explain: 'Wrong: The work is explicitly "scheduled" modernization, not an outage repair.', jaExplain: '誤り: 停電による緊急修理ではなく計画的な改修です。' },
-            { key: 'D', text: 'The main lobby concierge desk is being relocated.', explain: 'Wrong: The concierge desk remains operational in the main lobby.', jaExplain: '誤り: コンシェルジュデスク移転の記載はありません。' },
+            { key: 'D', text: 'The main lobby concierge desk is being relocated.', explain: 'Wrong: The notice states that tenants needing step-free access should still check in at the Main Lobby Concierge Desk, and the outage is solely for elevator motor upgrades.', jaExplain: '誤り: メインロビーのコンシェルジュデスクは通常通り稼働しており、停止理由はエレベーター制御装置の更新です。' },
           ],
         },
         {
@@ -1696,10 +1696,10 @@ export const MOCK01_READING = {
           jaSkillTag: '利用制限の詳細読み取り',
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
-            { key: 'A', text: 'It will be shut down until July 18.', explain: 'Wrong: It remains operational during the upgrade.', jaExplain: '誤り: 稼働は継続します。' },
-            { key: 'B', text: 'It provides escorted rides from the concierge desk.', explain: 'Wrong: That describes Service Lift C, not Freight Elevator B.', jaExplain: '誤り: コンシェルジュ案内の対象は Service Lift C です。' },
+            { key: 'A', text: 'It will be shut down until July 18.', explain: 'Wrong: Only West Bank Elevators 1 and 2 shut down from July 15 to 17; Freight Elevator B remains operational for scheduled courier deliveries.', jaExplain: '誤り: 停止するのは西側1・2号機のみで、貨物用エレベーターBは予約宅配搬入向けに稼働を継続します。' },
+            { key: 'B', text: 'It provides escorted rides from the concierge desk.', explain: 'Wrong: Escorted step-free rides from the Main Lobby Concierge Desk are provided on Service Lift C, not on Freight Elevator B.', jaExplain: '誤り: ロビーのコンシェルジュ案内による同乗移動は Service Lift C の対応であり、貨物用エレベーターBではありません。' },
             { key: 'C', text: 'It is reserved solely for arranged deliveries.', explain: 'Correct: Directly paraphrases "exclusively for scheduled courier deliveries and cannot be used for general passenger traffic".', jaExplain: '正解: 予約済みの宅配搬入専用であり一般乗客は不可という記述と一致します。' },
-            { key: 'D', text: 'It serves only Floors 1 through 5.', explain: 'Wrong: No floor restriction of Floors 1 to 5 is stated for Freight Elevator B.', jaExplain: '誤り: 1〜5階限定という記載はありません。' },
+            { key: 'D', text: 'It serves only Floors 1 through 5.', explain: 'Wrong: The notice lists Floors 2 through 10 as the affected range and limits Freight Elevator B by use (scheduled couriers only), not to Floors 1 through 5.', jaExplain: '誤り: 案内にある対象階は2〜10階で、貨物用エレベーターBの制限は階数ではなく「予約宅配搬入専用」という用途制限です。' },
           ],
         },
       ],
@@ -1744,7 +1744,7 @@ export const MOCK01_READING = {
             { key: 'A', text: 'Mr. Watanabe paid extra for custom gift boxes.', explain: 'Wrong: The upgrade was provided at no additional cost, not paid for by Mr. Watanabe.', jaExplain: '誤り: 追加料金なしの無償アップグレードです。' },
             { key: 'B', text: 'Standard cardboard cartons were out of stock.', explain: 'Wrong: Cardboard cartons were avoided due to past moisture damage, not a stock shortage.', jaExplain: '誤り: 在庫切れではなく湿気被害防止が理由です。' },
             { key: 'C', text: 'Earlier winter deliveries suffered water-related damage.', explain: 'Correct: Paraphrases "winter air-freight shipments last season experienced minor moisture damage".', jaExplain: '正解: 昨冬の空輸便で湿気被害が発生したため防水木箱へ変更したと一致します。' },
-            { key: 'D', text: 'Pacific Air Cargo banned porcelain inside paper cartons.', explain: 'Wrong: No airline ban is mentioned; the packing team chose the upgrade.', jaExplain: '誤り: 航空会社の禁止措置とは書かれていません。' },
+            { key: 'D', text: 'Pacific Air Cargo banned porcelain inside paper cartons.', explain: 'Wrong: Cobalt Ceramics\' own packing team voluntarily upgraded to waterproof crates because of last winter\'s moisture damage, not because of a carrier ban.', jaExplain: '誤り: 昨冬の湿気被害を受けて自社梱包チームが自主的に防水木箱へ変更したものであり、航空会社の規制ではありません。' },
           ],
         },
         {
@@ -1758,8 +1758,8 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
             { key: 'A', text: 'Submit photo evidence by e-mail within two days', explain: 'Correct: Directly paraphrases "e-mail photographs within 48 hours".', jaExplain: '正解: 48時間(=2日)以内に写真をメール送付するという依頼と一致します。' },
-            { key: 'B', text: 'Return the waterproof crates to the airport warehouse', explain: 'Wrong: No return of crates is requested.', jaExplain: '誤り: 木箱の返送は求められていません。' },
-            { key: 'C', text: 'File a freight insurance claim with Pacific Air Cargo', explain: 'Wrong: Cobalt Ceramics will send replacements directly once photos are e-mailed.', jaExplain: '誤り: 航空会社への保険請求は指示されていません。' },
+            { key: 'B', text: 'Return the waterproof crates to the airport warehouse', explain: 'Wrong: Ms. Haddad asks Mr. Watanabe to inspect the seals and e-mail photographs of any chipped pieces within 48 hours so replacements can ship Monday, rather than returning crates.', jaExplain: '誤り: 木箱の返送ではなく、破損品があれば48時間以内に写真をメール送付すれば月曜便で代替品を送る手順です。' },
+            { key: 'C', text: 'File a freight insurance claim with Pacific Air Cargo', explain: 'Wrong: Rather than filing a claim with the carrier, Mr. Watanabe should e-mail photos directly to Cobalt Ceramics so they can dispatch replacements on Monday.', jaExplain: '誤り: 航空会社へ保険請求するのではなく、コバルト社へ写真を送れば月曜の便で代替品が発送されます。' },
             { key: 'D', text: 'Call Ms. Haddad before Friday, November 8', explain: 'Wrong: Inspection happens upon arrival on November 8, and reporting is via e-mail.', jaExplain: '誤り: 11月8日到着後に確認してメール連絡する手順です。' },
           ],
         },
@@ -1822,9 +1822,9 @@ export const MOCK01_READING = {
           jaSkillTag: 'チャット内の遅延原因把握',
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
-            { key: 'A', text: 'The glassblower\'s crates have not reached the loading bay.', explain: 'Wrong: Maya states at 9:42 A.M. that the crates just arrived.', jaExplain: '誤り: 木箱は9:42にすでに到着済みです。' },
-            { key: 'B', text: 'Replacement track bulbs have not been delivered.', explain: 'Wrong: The issue is flickering dimmer switches, not missing bulbs.', jaExplain: '誤り: 電球不足ではなく調光スイッチの交換作業です。' },
-            { key: 'C', text: 'The centerpiece pedestal is being moved to the textile room.', explain: 'Wrong: The pedestal stays in Gallery B; only wall placards relate to the textile room.', jaExplain: '誤り: 台座の移動は述べられていません。' },
+            { key: 'A', text: 'The glassblower\'s crates have not reached the loading bay.', explain: 'Wrong: In her opening 9:42 A.M. message, Maya explicitly tells Kenji that the glassblower\'s crates just arrived at the loading bay.', jaExplain: '誤り: 9:42の最初のメッセージで、ガラス作家の木箱はすでに搬入口に到着したとマヤが報告しています。' },
+            { key: 'B', text: 'Replacement track bulbs have not been delivered.', explain: 'Wrong: Kenji explains at 9:45 A.M. that the electrician is busy replacing two flickering dimmer switches in Gallery A, not waiting on track bulbs.', jaExplain: '誤り: 原因は電球の未着ではなく、電気技師がギャラリーAで点滅する調光スイッチ2個を交換中のためです。' },
+            { key: 'C', text: 'The centerpiece pedestal is being moved to the textile room.', explain: 'Wrong: The centerpiece pedestal remains in Gallery B; the textile room only needs reprinted wall placards after a birth-year typo.', jaExplain: '誤り: 中央台座はギャラリーBのままで、織物室に関わるのは生年の誤植があった解説パネルの再印刷だけです。' },
             { key: 'D', text: 'An electrician is still replacing faulty switches in another gallery.', explain: 'Correct: Paraphrases "swap out two flickering dimmer switches first... wrapping up in Gallery A".', jaExplain: '正解: 電気技師がギャラリーAで点滅する調光スイッチを交換中だからです。' },
           ],
         },
@@ -1840,7 +1840,7 @@ export const MOCK01_READING = {
           options: [
             { key: 'A', text: 'He wants Ms. Chen to join him for lunch.', explain: 'Wrong: He is responding to the pickup problem, and Maya replies she will stay with the crates.', jaExplain: '誤り: ランチへの誘いではなく、マヤは搬入口に残ると返答しています。' },
             { key: 'B', text: 'He is offering to pick up the corrected wall placards.', explain: 'Correct: Because he will already be right near the print shop at lunch, he volunteers to collect the reprints; Maya immediately thanks him.', jaExplain: '正解: 印刷所のすぐ近くで昼食を買うついでに、再印刷された解説パネルを取りに行くと申し出ています。' },
-            { key: 'C', text: 'He thinks the print shop should pay for lunch.', explain: 'Wrong: No reimbursement or complaint about lunch costs is implied.', jaExplain: '誤り: 印刷所への費用請求の意図はありません。' },
+            { key: 'C', text: 'He thinks the print shop should pay for lunch.', explain: 'Wrong: He mentions grabbing a sandwich down the block simply to show he will already be right next to the print shop and can pick up the placards.', jaExplain: '誤り: 印刷所のすぐ近くで昼食を買うついでに引き取れると伝えているだけで、昼食代を請求する意図はありません。' },
             { key: 'D', text: 'He cannot return to the museum before 1:30 P.M.', explain: 'Wrong: 1:30 P.M. is when the reprints will be ready; he is volunteering to help, not excusing an absence.', jaExplain: '誤り: 戻れない言い訳ではなく、引き取りを引き受ける返答です。' },
           ],
         },
@@ -1856,8 +1856,8 @@ export const MOCK01_READING = {
           options: [
             { key: 'A', text: 'Supervise the delivered artwork and arrange Gallery B lighting', explain: 'Correct: Matches staying with the glassblower\'s crates and coordinating the spotlight setup.', jaExplain: '正解: 搬入された木箱を見守りつつ、ギャラリーBの照明調整を段取りすると述べています。' },
             { key: 'B', text: 'Drive the museum van to the print shop', explain: 'Wrong: Mr. Sato will pick up the placards; the print shop\'s van is the one under repair.', jaExplain: '誤り: 引き取りは佐藤さんが行います。' },
-            { key: 'C', text: 'Proofread the artist biography for a second time', explain: 'Wrong: The typo has already been caught and sent for reprinting.', jaExplain: '誤り: 誤植はすでに発見され再印刷待ちです。' },
-            { key: 'D', text: 'Install new dimmer switches in Gallery A', explain: 'Wrong: The electrician is handling the dimmer switches.', jaExplain: '誤り: スイッチ交換は電気技師の担当です。' },
+            { key: 'C', text: 'Proofread the artist biography for a second time', explain: 'Wrong: The birth-year typo was already caught by the print shop and sent for reprinting by 1:30 P.M.; Maya says she will stay with the crates.', jaExplain: '誤り: 生年の誤植はすでに判明して13:30完成予定で再印刷中であり、マヤは搬入口で木箱に付き添います。' },
+            { key: 'D', text: 'Install new dimmer switches in Gallery A', explain: 'Wrong: An electrician is already replacing the flickering dimmer switches in Gallery A while Maya coordinates the Gallery B spotlight setup afterward.', jaExplain: '誤り: ギャラリーAの調光スイッチ交換は電気技師が担当中で、マヤは完了後にギャラリーBの照明調整を段取りします。' },
           ],
         },
       ],
@@ -1897,9 +1897,9 @@ export const MOCK01_READING = {
           jaSkillTag: 'NOT問題（対象外項目の特定）',
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
-            { key: 'A', text: 'An external computer display', explain: 'Eligible: Paraphrases "external monitors".', jaExplain: '対象内: external monitors の言い換えです。' },
-            { key: 'B', text: 'A noise-canceling headset', explain: 'Eligible: Explicitly listed in paragraph 2.', jaExplain: '対象内: 第2段落に明記されています。' },
-            { key: 'C', text: 'A task light for a home desk', explain: 'Eligible: Paraphrases "desk lamps".', jaExplain: '対象内: desk lamps の言い換えです。' },
+            { key: 'A', text: 'An external computer display', explain: 'Eligible (Eliminate): Paragraph 2 explicitly includes "external monitors" in the list of approved workspace hardware.', jaExplain: '対象内(除外): 第2段落の補助対象リストに external monitors（外付けモニター）が明記されています。' },
+            { key: 'B', text: 'A noise-canceling headset', explain: 'Eligible (Eliminate): Paragraph 2 explicitly names "noise-canceling headsets" among the hardware items covered by the $600 stipend.', jaExplain: '対象内(除外): 第2段落で600ドル補助の対象機器として noise-canceling headsets が明記されています。' },
+            { key: 'C', text: 'A task light for a home desk', explain: 'Eligible (Eliminate): Paragraph 2 explicitly lists "desk lamps" as approved workspace hardware eligible for reimbursement.', jaExplain: '対象内(除外): 第2段落で desk lamps（デスクライト）が経費精算の対象品目として明記されています。' },
             { key: 'D', text: 'Monthly home broadband charges', explain: 'Correct (NOT eligible): Paraphrases "residential Internet service bills... are not eligible".', jaExplain: '正解(対象外): 自宅のインターネット回線費用(residential Internet service bills)は対象外と明記。' },
           ],
         },
@@ -1916,7 +1916,7 @@ export const MOCK01_READING = {
             { key: 'A', text: 'Probationary hires may now apply during their first month.', explain: 'Wrong: Employees still must complete their 90-day probationary period.', jaExplain: '誤り: 90日間の試用期間終了が条件のままです。' },
             { key: 'B', text: 'Lower-priced purchases no longer require advance manager sign-off.', explain: 'Correct: Paraphrases "no longer need written pre-approval from their department manager for single items priced under $250".', jaExplain: '正解: 250ドル未満の単体購入について部門長の事前承認が不要になりました。' },
             { key: 'C', text: 'Receipts may now be submitted up to 90 days after buying an item.', explain: 'Wrong: Receipts must be uploaded within 30 days (90 days is the probation period).', jaExplain: '誤り: 領収書提出期限は30日以内です（90日は試用期間）。' },
-            { key: 'D', text: 'The $600 allowance can now be claimed every calendar year.', explain: 'Wrong: The stipend is up to $600 every TWO calendar years.', jaExplain: '誤り: 2暦年ごとに最大600ドルです。' },
+            { key: 'D', text: 'The $600 allowance can now be claimed every calendar year.', explain: 'Wrong: Paragraph 1 states eligible employees may claim up to $600 every TWO calendar years, not every single calendar year.', jaExplain: '誤り: 第1段落では最大600ドルの支給枠は「2暦年ごと(every two calendar years)」であり、毎年ではありません。' },
           ],
         },
         {
@@ -1929,7 +1929,7 @@ export const MOCK01_READING = {
           jaSkillTag: '条件ルールの1段階適用推論',
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
-            { key: 'A', text: 'Order the chair directly through the HR Benefits Portal', explain: 'Wrong: The portal is for uploading itemized receipts after purchase.', jaExplain: '誤り: ポータルは購入後の領収書アップロード用です。' },
+            { key: 'A', text: 'Order the chair directly through the HR Benefits Portal', explain: 'Wrong: The HR Benefits Portal is used after purchase to upload itemized receipts within 30 days; before buying a $340 chair, staff need a signed IT Compatibility Form.', jaExplain: '誤り: HRポータルは購入後30日以内に領収書を提出する窓口であり、250ドル以上の事前手順はIT互換性申請書の取得です。' },
             { key: 'B', text: 'Wait until two full years have passed since their hire date', explain: 'Wrong: Only the 90-day probationary period is required for initial eligibility.', jaExplain: '誤り: 必要なのは90日の試用期間完了です。' },
             { key: 'C', text: 'Obtain a signed IT Compatibility Form in advance', explain: 'Correct: Since $340 is $250 or more, the rule requires a signed IT Compatibility Form before purchase.', jaExplain: '正解: 340ドルは250ドル以上に該当するため、購入前に署名済みIT互換性申請書が必要です。' },
             { key: 'D', text: 'Pay the full amount above $250 out of pocket', explain: 'Wrong: Eligible employees can claim up to $600, so $340 is well within the stipend.', jaExplain: '誤り: 上限は600ドルなので340ドルは全額補助枠内です。' },
@@ -1975,7 +1975,7 @@ export const MOCK01_READING = {
             { key: 'A', text: 'He travels regularly by air for business.', explain: 'Correct: He is a management consultant flying between three Canadian cities nearly every week.', jaExplain: '正解: ほぼ毎週カナダの3都市間を飛行機移動する経営コンサルタントと述べています。' },
             { key: 'B', text: 'He develops audio software for Solstice.', explain: 'Wrong: He is a verified customer who contacted Solstice support for help.', jaExplain: '誤り: 開発者ではなく一般購入者としてサポートに問い合わせています。' },
             { key: 'C', text: 'He rarely conducts video calls outside his office.', explain: 'Wrong: He praises the microphones for filtering out airport lounge chatter during client calls.', jaExplain: '誤り: 空港ラウンジから顧客とのビデオ通話を行っています。' },
-            { key: 'D', text: 'He plans to return the headphones for a refund.', explain: 'Wrong: He gives 4 stars and calls the S-9 "an easy recommendation".', jaExplain: '誤り: 返品ではなく星4つで高く推奨しています。' },
+            { key: 'D', text: 'He plans to return the headphones for a refund.', explain: 'Wrong: He awards the S-9 four out of five stars, resolved the app glitch via laptop, and closes by calling them "an easy recommendation".', jaExplain: '誤り: アプリ不具合もPC経由で解決済みで、星4つを付けて「自信を持って勧められる(an easy recommendation)」と高評価しています。' },
           ],
         },
         {
@@ -1989,7 +1989,7 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
             { key: 'A', text: 'grasps', explain: 'Trap: Physical hand-gripping sense of "hold" does not fit battery life.', jaExplain: '罠: 「手で握る」という基本訳でバッテリー持続の文脈に不適です。' },
-            { key: 'B', text: 'schedules', explain: 'Wrong: Event sense ("hold a meeting") does not fit a battery charge.', jaExplain: '誤り: 会議などを「開催する」意味は不適です。' },
+            { key: 'B', text: 'schedules', explain: 'Wrong: The event-planning sense ("hold a conference") cannot describe how long a single USB-C battery charge endures across three flights.', jaExplain: '誤り: 会議などを「開催・予定する」という意味は、1回の充電が3往復フライトもつ文脈に合いません。' },
             { key: 'C', text: 'lasts', explain: 'Correct: "A single charge holds through three flights" means the battery power endures/lasts.', jaExplain: '正解: 1回の充電が3往復「持つ・持続する (lasts)」という文脈意味が正解です。' },
             { key: 'D', text: 'contains', explain: 'Wrong: Container sense ("holds two liters") clashes with "through three round-trip flights".', jaExplain: '誤り: 「収容する」は through three flights と繋がりません。' },
           ],
@@ -2006,7 +2006,7 @@ export const MOCK01_READING = {
           options: [
             { key: 'A', text: 'The carrying case was too bulky for his briefcase.', explain: 'Wrong: He notes the collapsible case "slips neatly into a slim briefcase".', jaExplain: '誤り: スリムなブリーフケースにすっきり収まると高評価しています。' },
             { key: 'B', text: 'The ear cushions grew uncomfortable on long flights.', explain: 'Wrong: He says the cushions "stay comfortable even during five-hour flights".', jaExplain: '誤り: 5時間フライトでも快適と述べています。' },
-            { key: 'C', text: 'Customer support failed to answer his inquiry.', explain: 'Wrong: Support helped him download a manual patch via laptop.', jaExplain: '誤り: サポート経由で手動パッチを入手して解決しています。' },
+            { key: 'C', text: 'Customer support failed to answer his inquiry.', explain: 'Wrong: He explicitly notes that he contacted Solstice support and downloaded a manual patch via laptop to resolve the update issue.', jaExplain: '誤り: Solsticeサポートへ連絡してPC経由の手動パッチを入手し問題を解決しており、無回答ではありません。' },
             { key: 'D', text: 'He experienced freezing problems when updating firmware in the app.', explain: 'Correct: Directly paraphrases "the firmware update utility froze twice on my tablet".', jaExplain: '正解: アプリ内のファームウェア更新機能が2度フリーズした点が唯一の減点理由です。' },
           ],
         },
@@ -2057,10 +2057,10 @@ export const MOCK01_READING = {
           jaSkillTag: '表データの頻度照合',
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
-            { key: 'A', text: 'Turf mowing and sidewalk edging', explain: 'Wrong: Scheduled weekly on Fridays (four times a month).', jaExplain: '誤り: 毎週金曜（週1回）の作業です。' },
+            { key: 'A', text: 'Turf mowing and sidewalk edging', explain: 'Wrong: Row 1 of the schedule table lists Turf Mowing & Sidewalk Edging as Weekly (Fridays), which runs four times a month rather than twice.', jaExplain: '誤り: 表1行目の芝刈りと歩道縁刈りは毎週金曜(Weekly)の週1回作業であり、月2回ではありません。' },
             { key: 'B', text: 'Trimming bushes and refreshing mulch', explain: 'Correct: Paraphrases "Shrub Pruning & Mulch Refresh", scheduled "Biweekly (1st & 3rd Tues)".', jaExplain: '正解: 第1・第3火曜（月2回）と記載された低木剪定・マルチ補充です。' },
-            { key: 'C', text: 'Checking irrigation lines for leaks', explain: 'Wrong: Scheduled once monthly on the 1st Monday.', jaExplain: '誤り: 毎月第1月曜（月1回）です。' },
-            { key: 'D', text: 'Servicing the courtyard fountain filter', explain: 'Wrong: Scheduled once monthly on the last Friday.', jaExplain: '誤り: 毎月末金曜（月1回）です。' },
+            { key: 'C', text: 'Checking irrigation lines for leaks', explain: 'Wrong: Row 3 schedules Irrigation Pressure & Leak Inspection once monthly on the 1st Monday rather than twice per month.', jaExplain: '誤り: 表3行目の散水設備点検は毎月第1月曜(Monthly)の月1回であり、月2回ではありません。' },
+            { key: 'D', text: 'Servicing the courtyard fountain filter', explain: 'Wrong: Row 4 schedules Courtyard Fountain Filter Servicing once monthly on the last Friday rather than twice per month.', jaExplain: '誤り: 表4行目の中庭噴水フィルター点検は毎月末金曜(Monthly)の月1回であり、月2回ではありません。' },
           ],
         },
         {
@@ -2074,9 +2074,9 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
             { key: 'A', text: 'Midday noise restrictions near an outpatient clinic', explain: 'Included: Bullet 1 bans gas equipment from 11:30 A.M. to 1:30 P.M. near the East Wing clinic.', jaExplain: '記載あり: 箇条書き1の静音時間ルール。' },
-            { key: 'B', text: 'A designated parking lot for contractor vehicles', explain: 'Included: Bullet 2 assigns Rear Service Lot D with security passes.', jaExplain: '記載あり: 箇条書き2の Rear Service Lot D 駐車指定。' },
-            { key: 'C', text: 'A fee rebate for visits canceled due to rain', explain: 'Correct (NOT included): Rain-out sessions are rescheduled to Saturday; no fee rebate is mentioned.', jaExplain: '正解(記載なし): 雨天時は土曜朝への振替規定のみで、返金・割引の記載はありません。' },
-            { key: 'D', text: 'A weekend backup slot for rainy Fridays', explain: 'Included: Bullet 3 shifts rained-out mowing to Saturday at 7:30 A.M.', jaExplain: '記載あり: 箇条書き3の土曜7:30振替ルール。' },
+            { key: 'B', text: 'A designated parking lot for contractor vehicles', explain: 'Included (Eliminate): Bullet 2 requires all crew trucks to park in Rear Service Lot D and display temporary contractor passes.', jaExplain: '記載あり(除外): 箇条書き2で作業車両の駐車場所を Rear Service Lot D と指定し、仮パス掲示を求めています。' },
+            { key: 'C', text: 'A fee rebate for visits canceled due to rain', explain: 'Correct (NOT included): Bullet 3 handles rainy Fridays solely by shifting mowing to Saturday at 7:30 A.M.; unlike quiet zones, Lot D parking, and weekend backups, no fee rebate exists.', jaExplain: '正解(記載なし): 静音時間・D駐車場・土曜振替の3項目は明記されていますが、雨天時の料金返金や割引規定はありません。' },
+            { key: 'D', text: 'A weekend backup slot for rainy Fridays', explain: 'Included (Eliminate): Bullet 3 automatically shifts rain-out Friday mowing sessions to Saturday mornings at 7:30 A.M.', jaExplain: '記載あり(除外): 箇条書き3で雨天中止となった金曜の芝刈りを土曜朝7:30へ自動振替する規定があります。' },
           ],
         },
         {
@@ -2090,9 +2090,9 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
             { key: 'A', text: 'The crew will mow the lawn early on Saturday.', explain: 'Correct: Without notice by Thursday 3:00 P.M., the default backup shifts mowing to Saturday at 7:30 A.M.', jaExplain: '正解: 木曜15時までに連絡がなければ自動的に土曜朝7:30へ振り替えられます。' },
-            { key: 'B', text: 'The mowing visit is skipped until the next Friday.', explain: 'Wrong: It shifts to Saturday morning rather than skipping a week.', jaExplain: '誤り: 翌週へスキップではなく土曜朝に振替実施されます。' },
+            { key: 'B', text: 'The mowing visit is skipped until the next Friday.', explain: 'Wrong: Under Bullet 3, rain-out Friday mowing automatically moves to Saturday morning at 7:30 A.M. instead of skipping a full week.', jaExplain: '誤り: 箇条書き3の規定では翌週金曜まで見送るのではなく、翌日の土曜朝7:30に自動振替されます。' },
             { key: 'C', text: 'The crew switches immediately to indoor fountain repair.', explain: 'Wrong: Fountain servicing is a separate monthly task on the last Friday.', jaExplain: '誤り: 噴水作業への切り替えは規定されていません。' },
-            { key: 'D', text: 'Dr. Ross must pick up new passes on Friday afternoon.', explain: 'Wrong: No extra pass rule is tied to weather rescheduling.', jaExplain: '誤り: パス再発行の記載はありません。' },
+            { key: 'D', text: 'Dr. Ross must pick up new passes on Friday afternoon.', explain: 'Wrong: Building Security issues temporary contractor passes for crew trucks in Lot D; Weather Policy requires only Thursday notice if the client wants to opt out of Saturday.', jaExplain: '誤り: 仮パスは警備室が作業車向けに発行するもので、雨天振替に関してロス博士が金曜にパスを受け取る規定はありません。' },
           ],
         },
       ],
@@ -2166,7 +2166,7 @@ export const MOCK01_READING = {
           jaSkillTag: '送信時刻からの開始時刻算出',
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
-            { key: 'A', text: 'At 8:10 A.M.', explain: 'Wrong: 8:10 A.M. is when Ms. Patel sends the first message.', jaExplain: '誤り: 8:10はメッセージ送信時刻です。' },
+            { key: 'A', text: 'At 8:10 A.M.', explain: 'Wrong: 8:10 A.M. is the timestamp of Nadia Patel\'s first message, in which she states that registration opens in 50 minutes (9:00 A.M.).', jaExplain: '誤り: 8:10はパテル氏の最初のメッセージ送信時刻であり、受付開始はその50分後の9:00です。' },
             { key: 'B', text: 'At 8:25 A.M.', explain: 'Wrong: 8:25 A.M. is when Mr. Morales expects to finish fixing Channel 3.', jaExplain: '誤り: 8:25はマイク調整完了予定時刻です。' },
             { key: 'C', text: 'At 8:50 A.M.', explain: 'Trap: Misreads "in 50 minutes" as ":50" instead of adding 50 minutes to 8:10 A.M.', jaExplain: '罠: 8:10の「50分後」を8:50と読み違える定番トラップ。' },
             { key: 'D', text: 'At 9:00 A.M.', explain: 'Correct: 8:10 A.M. plus 50 minutes equals 9:00 A.M. (also echoed by Ms. Patel\'s "before 9:00").', jaExplain: '正解: 8:10の50分後は9:00 A.M.であり、8:16の before 9:00 とも一致します。' },
@@ -2198,7 +2198,7 @@ export const MOCK01_READING = {
           jaSkillTag: '配送遅延の直接原因確認',
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
-            { key: 'A', text: 'Their kitchen ran out of soy and oat milk.', explain: 'Wrong: The caterer simply forgot to pack them; no kitchen shortage is mentioned.', jaExplain: '誤り: 積み忘れであり在庫切れとは書かれていません。' },
+            { key: 'A', text: 'Their kitchen ran out of soy and oat milk.', explain: 'Wrong: Tessa states at 8:14 A.M. that the caterer simply forgot the requested carafes, and downtown bridge traffic prevents a driver from arriving before 9:45 A.M.', jaExplain: '誤り: 8:14の報告どおりケータリング業者の積み忘れであり、配送が遅れる直接原因は橋の交通渋滞です。' },
             { key: 'B', text: 'Heavy traffic near a bridge is slowing down their driver.', explain: 'Correct: Directly paraphrases "earliest driver could reach us is 9:45 because of downtown bridge traffic".', jaExplain: '正解: 中心部の橋の渋滞により最速でも9:45到着になるためです。' },
             { key: 'C', text: 'The hotel loading dock is closed until 9:45 A.M.', explain: 'Wrong: Coffee and pastries already arrived on time; traffic causes the delay.', jaExplain: '誤り: 搬入口閉鎖ではなく交通渋滞が原因です。' },
             { key: 'D', text: 'They did not receive the attendees\' dietary RSVPs.', explain: 'Wrong: Tessa notes the caterer forgot what they had already requested.', jaExplain: '誤り: 注文済みの品をケータリング業者が忘れたのが発端です。' },
@@ -2243,7 +2243,7 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
             { key: 'A', text: 'A firm converting unused commercial rooftops into local produce farms', explain: 'Correct: Summarizes Kestrel Urban Farms\' rooftop hydroponic greenhouse model across Greater Boston.', jaExplain: '正解: 商業施設の未使用屋上を水耕栽培ハウスへ転用する企業の取り組みを紹介する記事です。' },
-            { key: 'B', text: 'A municipal law requiring solar panels on Boston shopping plazas', explain: 'Wrong: No solar mandate or Boston law is discussed.', jaExplain: '誤り: 太陽光パネルの設置義務化の話ではありません。' },
+            { key: 'B', text: 'A municipal law requiring solar panels on Boston shopping plazas', explain: 'Wrong: The article profiles Kestrel Urban Farms leasing shopping-plaza roofs for hydroponic vegetable greenhouses, not a Boston solar-panel mandate.', jaExplain: '誤り: 記事は商業施設の屋上を借りて水耕栽培温室を営む企業の紹介であり、太陽光パネル設置義務化の条例ではありません。' },
             { key: 'C', text: 'A shortage of delivery drivers affecting regional grocery chains', explain: 'Wrong: Kestrel delivers produce smoothly by electric cargo van within four hours.', jaExplain: '誤り: 配送員不足ではなく4時間以内の電気バン配送が述べられています。' },
             { key: 'D', text: 'A university dining hall redesigning its student cafeteria menus', explain: 'Wrong: A university dining network contract is only one brief detail in paragraph 4.', jaExplain: '誤り: 大学食堂との契約は第4段落の1要素にすぎません。' },
           ],
@@ -2260,7 +2260,7 @@ export const MOCK01_READING = {
           options: [
             { key: 'A', text: 'Substantially reduced water consumption', explain: 'Mentioned: Paragraph 2 states Kestrel uses roughly 85 percent less water.', jaExplain: '本文あり: 第2段落で水使用量を約85%削減と明記。' },
             { key: 'B', text: 'Longer-lasting freshness for harvested greens', explain: 'Mentioned: Paragraph 2 notes crops retain crisp texture far longer due to short transit.', jaExplain: '本文あり: 短距離配送でシャキシャキした鮮度が長持ちすると明記。' },
-            { key: 'C', text: 'Lower retail prices than conventional supermarket vegetables', explain: 'Correct (NOT mentioned): Retail pricing is never compared or mentioned anywhere in the article.', jaExplain: '正解(記載なし): 店頭販売価格の安さについては一切言及されていません。' },
+            { key: 'C', text: 'Lower retail prices than conventional supermarket vegetables', explain: 'Correct (NOT mentioned): The article highlights 85% water savings, longer freshness, and lower landlord AC bills, but never compares retail vegetable prices.', jaExplain: '正解(記載なし): 節水85%・鮮度維持・冷房費削減の3点は本文で詳述されていますが、店頭販売価格の比較だけは記載がありません。' },
             { key: 'D', text: 'Reduced summer cooling costs for participating landlords', explain: 'Mentioned: Paragraph 3 notes the greenhouses lowered top-floor summer air-conditioning bills.', jaExplain: '本文あり: 第3段落で最上階の夏季冷房費削減が明記。' },
           ],
         },
@@ -2334,7 +2334,7 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
             { key: 'A', text: 'To report the closure of a congested highway border crossing', explain: 'Wrong: Highway congestion is only cited as a comparison advantage for the marine route.', jaExplain: '誤り: 高速道路国境の閉鎖ではなく、渋滞回避の代替手段として言及しています。' },
-            { key: 'B', text: 'To recruit maritime engineers for the Port of Seattle', explain: 'Wrong: No hiring or recruitment is announced.', jaExplain: '誤り: 人材募集の告知ではありません。' },
+            { key: 'B', text: 'To recruit maritime engineers for the Port of Seattle', explain: 'Wrong: The press release announces the June 16 launch of the electric cargo vessel MV Cascadia and invites commercial shippers to book space, rather than hiring staff.', jaExplain: '誤り: 電動貨物船 MV Cascadia の就航と荷主向け予約開始を知らせるリリースであり、エンジニア採用の告知ではありません。' },
             { key: 'C', text: 'To advertise passenger ferry tickets to Victoria Harbor', explain: 'Wrong: The MV Cascadia is a commercial cargo vessel hauling freight containers, not passengers.', jaExplain: '誤り: 旅客フェリーではなく貨物コンテナ専用船の発表です。' },
             { key: 'D', text: 'To announce the launch of an electric cargo shipping service', explain: 'Correct: Introduces the June 16 commercial debut of the all-electric MV Cascadia route.', jaExplain: '正解: 全電動沿岸貨物船 MV Cascadia のシアトル〜ビクトリア間就航発表です。' },
           ],
@@ -2349,10 +2349,10 @@ export const MOCK01_READING = {
           jaSkillTag: 'NOT問題（輸送対象品目の消去）',
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
-            { key: 'A', text: 'Construction lumber', explain: 'Correct (NOT mentioned): Timber/lumber never appears in the press release.', jaExplain: '正解(記載なし): 建築用木材は本文に一切記載がありません。' },
-            { key: 'B', text: 'Fresh seafood', explain: 'Mentioned: Explicitly named in paragraph 2.', jaExplain: '本文あり: 第2段落に fresh seafood と明記。' },
-            { key: 'C', text: 'Medical supplies', explain: 'Mentioned: Explicitly named in paragraph 2.', jaExplain: '本文あり: 第2段落に medical supplies と明記。' },
-            { key: 'D', text: 'Precision electronics', explain: 'Mentioned: Explicitly named in paragraph 2.', jaExplain: '本文あり: 第2段落に precision electronics と明記。' },
+            { key: 'A', text: 'Construction lumber', explain: 'Correct (NOT mentioned): Paragraph 2 specifically lists fresh seafood, medical supplies, and precision electronics as target cargo, omitting construction lumber.', jaExplain: '正解(記載なし): 第2段落で挙げられている輸送品目は生鮮魚介類・医療品・精密電子機器の3種で、建築用木材だけは含まれていません。' },
+            { key: 'B', text: 'Fresh seafood', explain: 'Mentioned (Eliminate): Paragraph 2 explicitly cites exporters of "fresh seafood" among the shippers served by the MV Cascadia route.', jaExplain: '本文あり(除外): 第2段落で輸送対象として fresh seafood（生鮮魚介類）が明記されています。' },
+            { key: 'C', text: 'Medical supplies', explain: 'Mentioned (Eliminate): Paragraph 2 explicitly lists "medical supplies" as one of the three cargo categories using the electric corridor.', jaExplain: '本文あり(除外): 第2段落で電動貨物航路の利用品目として medical supplies（医療品）が明記されています。' },
+            { key: 'D', text: 'Precision electronics', explain: 'Mentioned (Eliminate): Paragraph 2 explicitly names "precision electronics" alongside seafood and medical supplies as target freight.', jaExplain: '本文あり(除外): 第2段落で対象貨物として precision electronics（精密電子機器）が明記されています。' },
           ],
         },
         {
@@ -2365,7 +2365,7 @@ export const MOCK01_READING = {
           jaSkillTag: '追加投資の条件読み取り',
           remedialLessonId: 'r7-chat-and-insertion',
           options: [
-            { key: 'A', text: 'Whether battery recharge times drop below 30 minutes', explain: 'Wrong: Recharge time is already 45 minutes; no 30-minute threshold is mentioned.', jaExplain: '誤り: 充電時間短縮の条件は記載されていません。' },
+            { key: 'A', text: 'Whether battery recharge times drop below 30 minutes', explain: 'Wrong: Paragraph 2 states the batteries already recharge in 45 minutes, while Paragraph 4 ties sister-vessel orders solely to exceeding 75% booking capacity.', jaExplain: '誤り: 充電時間はすでに45分と記述されており、姉妹船2隻の追加発注条件は予約率75%超えであって充電時間短縮ではありません。' },
             { key: 'B', text: 'Whether customs pre-clearance expands to weekend sailings', explain: 'Wrong: Voyages operate weekdays; expansion depends on booking capacity.', jaExplain: '誤り: 週末通関拡大は条件ではありません。' },
             { key: 'C', text: 'Whether rate schedules are finalized before May 12', explain: 'Wrong: May 12 is simply when shippers may start requesting rate schedules.', jaExplain: '誤り: 5月12日は料金表の請求開始日にすぎません。' },
             { key: 'D', text: 'Whether early cargo bookings surpass three-quarters of capacity', explain: 'Correct: Paraphrases "if initial cargo bookings exceed 75 percent capacity during the first two quarters".', jaExplain: '正解: 最初の2四半期で予約率が積載容量の75%(=4分の3)を超えるかどうかが条件です。' },
@@ -2452,9 +2452,9 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
             { key: 'A', text: 'A printed workshop handout', explain: 'Wrong: Footer note states all workshop handouts are distributed digitally.', jaExplain: '誤り: 資料はすべてデジタル配布です。' },
-            { key: 'B', text: 'A corporate credit card', explain: 'Wrong: No credit card is required for badge pickup.', jaExplain: '誤り: 法人カードの提示要件はありません。' },
+            { key: 'B', text: 'A corporate credit card', explain: 'Wrong: The schedule\'s Badge Pickup row requires only a Photo ID; Ms. Lindholm mentions her corporate card in Doc 2 solely for receiving a fee refund.', jaExplain: '誤り: スケジュール表のバッジ受取条件は写真付き身分証のみで、法人カードは文書2の差額返金先として触れられているだけです。' },
             { key: 'C', text: 'Photographic identification', explain: 'Correct: Paraphrases "Photo ID required" in the Badge Pickup row.', jaExplain: '正解: バッジ受取欄の Photo ID required（写真付き身分証明書）の言い換えです。' },
-            { key: 'D', text: 'An airline boarding pass', explain: 'Wrong: Boarding passes are never mentioned as a symposium requirement.', jaExplain: '誤り: 航空券は不要です。' },
+            { key: 'D', text: 'An airline boarding pass', explain: 'Wrong: The Badge Pickup row specifies "Photo ID required", whereas Doc 2 brings up Ms. Lindholm\'s flight only to explain her delayed morning arrival.', jaExplain: '誤り: バッジ受取に必要なのは写真付き身分証のみであり、航空便の話は文書2の到着遅延の理由にすぎません。' },
           ],
         },
         {
@@ -2468,8 +2468,8 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
             { key: 'A', text: 'A personal laptop computer', explain: 'Correct: Notes column for Workshop C explicitly states "laptop required".', jaExplain: '正解: Workshop C の備考欄に laptop required（ノートPC必携）と明記されています。' },
-            { key: 'B', text: 'Prior completion of Workshop A', explain: 'Wrong: No prerequisite workshop is listed.', jaExplain: '誤り: Workshop A の事前受講要件はありません。' },
-            { key: 'C', text: 'A $45 printed manual', explain: 'Wrong: Workshop C\'s materials fee is $35, and handouts are digital.', jaExplain: '誤り: Workshop C の教材費は35ドルで資料もデジタル配布です。' },
+            { key: 'B', text: 'Prior completion of Workshop A', explain: 'Wrong: The Notes column for Workshop C specifies only a $35 materials fee and a laptop; participants can transfer directly into it without taking Workshop A.', jaExplain: '誤り: Workshop C の備考にある要件は35ドルの教材費とノートPC持参のみで、Workshop A の事前受講は必要ありません。' },
+            { key: 'C', text: 'A $45 printed manual', explain: 'Wrong: Workshop C\'s materials fee is $35 (not $45, which applies to Workshops A and B), and the footer note states all workshop handouts are distributed digitally.', jaExplain: '誤り: Workshop C の教材費は35ドル(45ドルはA・B)であり、脚注にも全ワークショップ資料はデジタル配布と明記されています。' },
             { key: 'D', text: 'Enrollment in a 30-seat morning limit', explain: 'Wrong: The 30-seat limit is listed for Workshops A and B, not Workshop C.', jaExplain: '誤り: 定員30名表記は Workshop A・B のみです。' },
           ],
         },
@@ -2483,9 +2483,9 @@ export const MOCK01_READING = {
           jaSkillTag: 'メールの変更理由確認',
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
-            { key: 'A', text: 'The timber engineering session reached its 30-seat maximum.', explain: 'Wrong: She already held a paid seat in Workshop A.', jaExplain: '誤り: すでに席を予約・支払い済みでした。' },
+            { key: 'A', text: 'The timber engineering session reached its 30-seat maximum.', explain: 'Wrong: Ms. Lindholm already enrolled and paid for the 11:00 A.M. timber workshop last month; she is canceling only because her flight was rescheduled.', jaExplain: '誤り: 先月すでに11時の木材工学講座の席を予約・支払い済みであり、変更理由は満席ではなく航空便の遅延です。' },
             { key: 'B', text: 'Her company asked her to speak at the afternoon panel.', explain: 'Wrong: She plans to attend the panel as an audience member, not speak.', jaExplain: '誤り: 午後のパネルには聴講者として参加予定です。' },
-            { key: 'C', text: 'She forgot to bring her laptop for the morning class.', explain: 'Wrong: She confirms she is traveling with her laptop.', jaExplain: '誤り: ノートPCは持参すると書いています。' },
+            { key: 'C', text: 'She forgot to bring her laptop for the morning class.', explain: 'Wrong: In paragraph 3 she explicitly confirms she will be traveling with her laptop, and a laptop is required for Workshop C rather than Workshop A.', jaExplain: '誤り: 第3段落でノートPCを持参すると明記しており、そもそもPC必携は午後の Workshop C です。' },
             { key: 'D', text: 'A flight schedule change will delay her arrival in San Diego.', explain: 'Correct: Her rescheduled Seattle flight lands at 10:30 A.M., making her too late for the 11:00 A.M. session.', jaExplain: '正解: 航空会社による便変更でサンディエゴ到着が10:30になり11:00の回に間に合わないためです。' },
           ],
         },
@@ -2499,10 +2499,10 @@ export const MOCK01_READING = {
           jaSkillTag: '2文書照合（希望セッション→担当講師）',
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
-            { key: 'A', text: 'Marcus Henriksson', explain: 'Trap: He leads Workshop A (Mass-Timber), which she is CANCELING.', jaExplain: '罠: 彼女がキャンセルする Workshop A の講師です。' },
+            { key: 'A', text: 'Marcus Henriksson', explain: 'Trap: Doc 1 lists Marcus Henriksson as lead speaker for Workshop A (Mass-Timber), which is the morning session Ms. Lindholm is canceling.', jaExplain: '罠: 文書1で Marcus Henriksson は彼女がキャンセルする午前の Workshop A (木材工学) の講師として記載されています。' },
             { key: 'B', text: 'Victor Ramirez', explain: 'Correct (2-Doc Link!): Doc 2 requests "the late-afternoon zoning workshop" → Doc 1 maps Transit-Oriented Zoning Clinics (Workshop C, 3:45 P.M.) to Victor Ramirez.', jaExplain: '正解(2文書照合): 文書2の「夕方遅めのゾーニング講座」→文書1の Workshop C の講師 Victor Ramirez が一致します。' },
             { key: 'C', text: 'Dr. Mei-Ling Zhou', explain: 'Wrong: She leads Workshop B (Passive Solar Facade Modeling) at 11:00 A.M.', jaExplain: '誤り: 11:00開始の Workshop B の講師です。' },
-            { key: 'D', text: 'Prof. Elena Delgado', explain: 'Wrong: She gives the 9:30 A.M. keynote that Ms. Lindholm will miss.', jaExplain: '誤り: 彼女が聞き逃す9:30の基調講演の登壇者です。' },
+            { key: 'D', text: 'Prof. Elena Delgado', explain: 'Wrong: Doc 1 lists Prof. Elena Delgado as the 9:30 A.M. keynote speaker, which Ms. Lindholm says she will miss due to her 10:30 A.M. landing.', jaExplain: '誤り: 文書1では9:30の基調講演の登壇者であり、10:30到着のリンホルム氏は聞き逃すと書いています。' },
           ],
         },
         {
@@ -2594,8 +2594,8 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
             { key: 'A', text: 'By requesting a temporary loaner projector', explain: 'Wrong: Loaner eligibility depends on owning a Pro-Series model and does not waive shipping.', jaExplain: '誤り: 代替機特典はProシリーズ対象であり送料免除の条件ではありません。' },
-            { key: 'B', text: 'By delivering the projector directly to Cascade Office Tech', explain: 'Wrong: No drop-off shipping waiver is described on the Web page.', jaExplain: '誤り: 代理店持ち込みによる免除記載はありません。' },
-            { key: 'C', text: 'By purchasing an extended accessory warranty', explain: 'Wrong: No extended accessory warranty is offered.', jaExplain: '誤り: 延長保証プランの記載はありません。' },
+            { key: 'B', text: 'By delivering the projector directly to Cascade Office Tech', explain: 'Wrong: Bullet 4 states the $25 RMA shipping fee is waived solely by registering the serial number online within 30 days of purchase; Cascade Office Tech is just the retailer in Doc 2.', jaExplain: '誤り: 箇条書き4では送料25ドル免除の条件は購入30日以内のオンライン登録のみであり、販売代理店への持ち込み免除はありません。' },
+            { key: 'C', text: 'By purchasing an extended accessory warranty', explain: 'Wrong: Doc 1 lists only the 24-month core warranty and 6-month accessory warranty, tying the $25 shipping waiver exclusively to 30-day online serial registration.', jaExplain: '誤り: 文書1にあるのは24か月本体保証と6か月付属品保証のみで、送料免除の条件は30日以内のシリアル登録です。' },
             { key: 'D', text: 'By registering the serial number online within 30 days of buying the unit', explain: 'Correct: Directly matches the shipping waiver rule in bullet 4.', jaExplain: '正解: 購入から30日以内にオンラインでシリアル番号登録を行うと25ドルが免除されます。' },
           ],
         },
@@ -2611,8 +2611,8 @@ export const MOCK01_READING = {
           options: [
             { key: 'A', text: 'His 24-month warranty expires at the end of June.', explain: 'Wrong: Purchased April 10 of last year (14 months ago), so 10 months of core coverage remain.', jaExplain: '誤り: 昨年4月購入から14か月経過であり、24か月保証はまだ10か月残っています。' },
             { key: 'B', text: 'He has upcoming training workshops to conduct next week.', explain: 'Correct: Directly paraphrases "scheduled to lead three regional workplace-safety workshops next week".', jaExplain: '正解: 翌週に3件の職場安全ワークショップの登壇予定があるためです。' },
-            { key: 'C', text: 'Cascade Office Tech is closing its regional branch.', explain: 'Wrong: No branch closure is mentioned.', jaExplain: '誤り: 代理店閉鎖の記載はありません。' },
-            { key: 'D', text: 'He plans to travel overseas with the projector tomorrow.', explain: 'Wrong: No overseas travel tomorrow is stated.', jaExplain: '誤り: 翌日の海外出張とは書かれていません。' },
+            { key: 'C', text: 'Cascade Office Tech is closing its regional branch.', explain: 'Wrong: Doc 2 mentions Cascade Office Tech solely as the authorized regional distributor where the unit was bought last April; Mr. Okafor needs fast repair for next week\'s workshops.', jaExplain: '誤り: Cascade Office Tech は昨年4月の購入元代理店として触れられているだけで、急ぐ理由は翌週の研修会3件です。' },
+            { key: 'D', text: 'He plans to travel overseas with the projector tomorrow.', explain: 'Wrong: Paragraph 3 states he is scheduled to lead three regional workplace-safety workshops next week, rather than departing overseas tomorrow.', jaExplain: '誤り: 第3段落にある予定は「翌週の地域職場安全ワークショップ3件」であり、翌日の海外渡航ではありません。' },
           ],
         },
         {
@@ -2626,9 +2626,9 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
             { key: 'A', text: 'The internal cooling fan', explain: 'Covered: Cooling fans fall under the 24-Month Core Hardware Warranty, and only 14 months have elapsed (April last year to June this year).', jaExplain: '保証対象: 冷却ファンは24か月保証であり、経過14か月のため対象内です。' },
-            { key: 'B', text: 'The main circuit board', explain: 'Wrong: Covered for 24 months and not reported broken.', jaExplain: '誤り: 24か月保証対象かつ故障報告もありません。' },
+            { key: 'B', text: 'The main circuit board', explain: 'Wrong: Doc 1 covers main circuit boards under the 24-Month Core Hardware Warranty (still valid at 14 months), and Doc 2 reports faults only in the cooling fan and remote.', jaExplain: '誤り: メイン基板は24か月保証の対象内(現在14か月経過)であり、そもそも文書2で故障報告されているのはファンとリモコンだけです。' },
             { key: 'C', text: 'The infrared remote control', explain: 'Correct (2-Doc Synthesis!): Remote controls are covered for only 6 months (Doc 1), whereas 14 months have passed between April 10 of last year and June 19 (Doc 2).', jaExplain: '正解(2文書照合): 赤外線リモコンは6か月保証(文書1)ですが、昨年4月10日から今年6月19日まで14か月経過(文書2)しているため保証切れです。' },
-            { key: 'D', text: 'The LED light module', explain: 'Wrong: Covered for 24 months and not malfunctioning.', jaExplain: '誤り: 24か月保証対象かつ不具合報告もありません。' },
+            { key: 'D', text: 'The LED light module', explain: 'Wrong: Doc 1 covers LED light modules for 24 months (active through month 24), and Mr. Okafor reports malfunctions only with the cooling fan and infrared remote.', jaExplain: '誤り: LED発光モジュールは24か月保証の対象内であり、文書2で不具合が出ているのは冷却ファンと赤外線リモコンのみです。' },
           ],
         },
         {
@@ -2733,8 +2733,8 @@ export const MOCK01_READING = {
           options: [
             { key: 'A', text: '$285', explain: 'Trap: $285 is the bulk price for 5+ units of VO-205, but Silverline ordered only 4 units.', jaExplain: '罠: $285は同一品番5台以上の割引単価ですが、VO-205は4台注文のため対象外です。' },
             { key: 'B', text: '$320', explain: 'Correct (Doc 1 + Doc 2): Doc 2 orders 4 units of VO-205 (below the 5-unit same-SKU threshold in Doc 1), so the standard $320 unit rate applies.', jaExplain: '正解(文書1+2照合): VO-205の注文数は4台(5台未満)のため、標準単価の$320が適用されます。' },
-            { key: 'C', text: '$490', explain: 'Wrong: $490 is the bulk unit price for VO-110 standing desks.', jaExplain: '誤り: $490はスタンディングデスク(VO-110)の割引単価です。' },
-            { key: 'D', text: '$540', explain: 'Wrong: $540 is the standard unit price for VO-110 standing desks.', jaExplain: '誤り: $540はVO-110の標準単価です。' },
+            { key: 'C', text: '$490', explain: 'Wrong: Doc 1 lists $490 as the bulk unit price (5+ units) for VO-110 Adjustable Standing Desks, not for VO-205 Breathable Mesh Task Chairs.', jaExplain: '誤り: 文書1で$490はスタンディングデスク(VO-110)の5台以上割引単価であり、タスクチェア(VO-205)の単価ではありません。' },
+            { key: 'D', text: '$540', explain: 'Wrong: Doc 1 lists $540 as the standard unit price for VO-110 Adjustable Standing Desks rather than VO-205 Breathable Mesh Task Chairs ($320).', jaExplain: '誤り: 文書1で$540はスタンディングデスク(VO-110)の標準単価であり、椅子(VO-205)の標準単価は$320です。' },
           ],
         },
         {
@@ -2748,8 +2748,8 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
             { key: 'A', text: 'She scheduled a textile-mill pickup for March 24.', explain: 'Wrong: March 24 is when Vanguard expects panels at its regional depot.', jaExplain: '誤り: 3月24日は販売側の倉庫入荷予定日です。' },
-            { key: 'B', text: 'She paid a $140 regional freight surcharge in advance.', explain: 'Wrong: Her order exceeds $4,000, so freight is waived.', jaExplain: '誤り: 4,000ドル以上のため送料は無料です。' },
-            { key: 'C', text: 'She canceled the five Walnut Trim acoustic panels.', explain: 'Wrong: Mr. Gallagher is waiting for her decision by March 14.', jaExplain: '誤り: キャンセルするかは3月14日までに返答する段階です。' },
+            { key: 'B', text: 'She paid a $140 regional freight surcharge in advance.', explain: 'Wrong: Doc 1 waives the $140 flat freight rate on orders of $4,000 or more, and PO-8841 totals $4,695, so no freight charge applies.', jaExplain: '誤り: 文書1の規定により商品小計$4,000以上は送料$140が免除され、PO-8841は$4,695のため送料支払い自体が不要です。' },
+            { key: 'C', text: 'She canceled the five Walnut Trim acoustic panels.', explain: 'Wrong: In Doc 3 (March 12), Mr. Gallagher asks Ms. Brooks to reply by March 14 with her choice to keep or cancel the five panels, so she has not canceled them yet.', jaExplain: '誤り: 文書3でギャラガー氏が3月14日までに分納維持かキャンセルかの返答を待っている段階であり、まだキャンセルしていません。' },
             { key: 'D', text: 'She reserved a freight elevator at Harbor Tower.', explain: 'Correct: Explicitly stated in the Doc 2 Delivery Instructions note.', jaExplain: '正解: 文書2の配送指示に貨物用エレベーター予約済みと明記されています。' },
           ],
         },
@@ -2780,9 +2780,9 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
             { key: 'A', text: 'Acoustic Desk Divider Panels', explain: 'Correct: Doc 3 identifies VO-340 (Walnut Trim acoustic panels) as delayed until March 26 → Doc 1 lists VO-340 as Acoustic Desk Divider Panel.', jaExplain: '正解: 文書3で3月26日分納とされた VO-340 は文書1の Acoustic Desk Divider Panel です。' },
-            { key: 'B', text: 'Adjustable Standing Desks', explain: 'Wrong: All six VO-110 standing desks will arrive on time on March 18.', jaExplain: '誤り: デスク6台は3月18日に予定通り到着します。' },
-            { key: 'C', text: 'Breathable Mesh Task Chairs', explain: 'Wrong: All four VO-205 chairs will arrive on time on March 18.', jaExplain: '誤り: 椅子4脚は3月18日に予定通り到着します。' },
-            { key: 'D', text: 'Locking Mobile File Pedestals', explain: 'Wrong: VO-412 pedestals were never ordered on PO-8841.', jaExplain: '誤り: VO-412 は発注書に含まれていません。' },
+            { key: 'B', text: 'Adjustable Standing Desks', explain: 'Wrong: Doc 3 confirms all six Natural Oak standing desks (VO-110) passed warehouse inspection and will arrive on schedule on March 18.', jaExplain: '誤り: 文書3でナチュラルオークのデスク6台(VO-110)は検品通過済みで、3月18日に予定通り到着すると確認されています。' },
+            { key: 'C', text: 'Breathable Mesh Task Chairs', explain: 'Wrong: Doc 3 confirms all four Charcoal Gray task chairs (VO-205) passed inspection and are scheduled for on-time delivery on March 18.', jaExplain: '誤り: 文書3でチャコールグレーの椅子4脚(VO-205)も検品済みで、3月18日に予定通り納品されます。' },
+            { key: 'D', text: 'Locking Mobile File Pedestals', explain: 'Wrong: Although VO-412 pedestals appear in Doc 1\'s catalog, Silverline Publishing ordered only VO-110, VO-205, and VO-340 on PO-8841.', jaExplain: '誤り: VO-412は文書1のカタログ掲載品ですが、文書2の発注書(PO-8841)には含まれていません。' },
           ],
         },
         {
@@ -2879,7 +2879,7 @@ export const MOCK01_READING = {
           jaSkillTag: '求人要件×履歴書資格の給与帯照合',
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
-            { key: 'A', text: 'He holds a master\'s degree in environmental science.', explain: 'Wrong: He holds a B.S. in Industrial Engineering.', jaExplain: '誤り: 学歴は産業工学の学士号(B.S.)です。' },
+            { key: 'A', text: 'He holds a master\'s degree in environmental science.', explain: 'Wrong: Doc 2 lists a Bachelor of Science (B.S.) in Industrial Engineering from the University of Illinois, and Doc 1 ties the upper pay band to CSA/LEED AP certification.', jaExplain: '誤り: 文書2の学歴はイリノイ大学の産業工学学士号(B.S.)であり、文書1の上位給与帯条件も修士号ではなくCSA/LEED AP資格です。' },
             { key: 'B', text: 'He is fluent in both Spanish and French.', explain: 'Wrong: He speaks English and Spanish (not French), and language fluency alone does not qualify for the upper pay band.', jaExplain: '誤り: フランス語は話さず、上位給与帯の条件はCSA/LEED AP資格です。' },
             { key: 'C', text: 'He holds an active Certified Sustainability Auditor credential.', explain: 'Correct (Doc 1 + Doc 2): Doc 1 states an active CSA or LEED AP qualifies for the $86,000-$92,000 band, and Doc 2 lists his active CSA credential through 2027.', jaExplain: '正解(文書1+2照合): 文書1の上位給与条件(有効なCSAまたはLEED AP資格)を、文書2の有効なCSA資格(2027年まで有効)が満たしています。' },
             { key: 'D', text: 'He worked at Lakefront Bottling Co. for more than four years.', explain: 'Wrong: He worked there only two years (2018-2020), and experience alone sets base eligibility.', jaExplain: '誤り: Lakefront Bottling在籍は2年間であり、上位給与の要件でもありません。' },
@@ -2911,7 +2911,7 @@ export const MOCK01_READING = {
           jaSkillTag: '2文書照合（候補者の空き枠×面接日時）',
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
-            { key: 'A', text: 'Dr. Vance only conducts interviews on Thursdays.', explain: 'Wrong: No such restriction on Dr. Vance\'s calendar is mentioned.', jaExplain: '誤り: ヴァンス部長が木曜限定という記述はありません。' },
+            { key: 'A', text: 'Dr. Vance only conducts interviews on Thursdays.', explain: 'Wrong: Doc 3 mentions no Thursday-only rule for Dr. Vance; Thursday at 10:00 A.M. aligns directly with Mr. Mendoza\'s Doc 2 availability (Mon/Wed/Thu mornings before noon).', jaExplain: '誤り: ヴァンス部長の木曜限定ルールは書かれておらず、木曜午前10時は文書2にある候補者の対応可能枠(月・水・木の正午前)と一致します。' },
             { key: 'B', text: 'It matches one of the candidate\'s listed open time slots.', explain: 'Correct (Doc 2 + Doc 3): Doc 2 specifies availability on Monday, Wednesday, and Thursday mornings before noon; Doc 3 books Thursday at 10:00 A.M.', jaExplain: '正解(文書2+3照合): 文書2で「月・水・木の午前中対応可」と記載された枠に合わせて木曜10:00に設定されています。' },
             { key: 'C', text: 'Conference Room 4B is closed every Tuesday.', explain: 'Wrong: Tuesday afternoons were unavailable for Mr. Mendoza due to his safety committee call, not room closure.', jaExplain: '誤り: 火曜午後に都合が悪いのは候補者側であり会議室閉鎖ではありません。' },
             { key: 'D', text: 'Applications submitted after May 12 are interviewed on May 22.', explain: 'Wrong: Mr. Mendoza submitted his application on May 10, before the May 12 deadline.', jaExplain: '誤り: 彼は締切(5/12)前の5月10日に応募済みです。' },
@@ -2927,9 +2927,9 @@ export const MOCK01_READING = {
           jaSkillTag: '面接メールの禁止・除外指示確認',
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
-            { key: 'A', text: 'Details about his CSA certification renewal date', explain: 'Wrong: No restriction on mentioning his certification is stated.', jaExplain: '誤り: 資格更新日の除外指示はありません。' },
-            { key: 'B', text: 'References to ISO 14001 compliance procedures', explain: 'Wrong: An ISO 14001 supplier audit is the core topic requested.', jaExplain: '誤り: ISO 14001監査こそが発表の本題です。' },
-            { key: 'C', text: 'Examples of packaging waste reduction', explain: 'Wrong: Waste reduction outcomes are relevant and never prohibited.', jaExplain: '誤り: 廃棄物削減事例の除外は求められていません。' },
+            { key: 'A', text: 'Details about his CSA certification renewal date', explain: 'Wrong: Doc 3 asks him solely to remove confidential client figures from his slides, while praising his active sustainability auditing certification.', jaExplain: '誤り: 文書3で除外を求められているのは機密の顧客数値データのみであり、CSA資格の有効期限に触れることは禁止されていません。' },
+            { key: 'B', text: 'References to ISO 14001 compliance procedures', explain: 'Wrong: Doc 3 explicitly requests a 10-minute walkthrough of an ISO 14001 supplier audit he personally led, making compliance procedures the core topic.', jaExplain: '誤り: 文書3で本人が主導した ISO 14001 サプライヤー監査の10分間説明が求められており、発表の主題そのものです。' },
+            { key: 'C', text: 'Examples of packaging waste reduction', explain: 'Wrong: Doc 3 restricts only confidential client figures; his 19-percent corrugated cardboard waste reduction from Doc 2 is relevant audit experience.', jaExplain: '誤り: 削除指示の対象は機密の顧客数値データだけで、文書2にある段ボール廃棄19%削減のような監査成果は除外指定されていません。' },
             { key: 'D', text: 'Proprietary numerical data belonging to past clients', explain: 'Correct: Paraphrases "remove any confidential client figures before sharing slides".', jaExplain: '正解: 機密の顧客数値データ(confidential client figures)をスライドから削除するよう指示されています。' },
           ],
         },
@@ -2943,10 +2943,10 @@ export const MOCK01_READING = {
           jaSkillTag: '文書3による勤務条件の上書き変更把握',
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
-            { key: 'A', text: 'New hires may work completely remotely during their first three months.', explain: 'Wrong: They must spend MORE time on-site (4 days), not work remotely.', jaExplain: '誤り: フルリモートではなく出社日数が1日増えます。' },
+            { key: 'A', text: 'New hires may work completely remotely during their first three months.', explain: 'Wrong: Doc 3 increases on-site attendance from 3 days to 4 days per week during the initial 90-day onboarding period rather than allowing full remote work.', jaExplain: '誤り: 文書3の7月以降の方針では入社後90日間は週3日から週4日出社へ増えるため、フルリモートとは正反対です。' },
             { key: 'B', text: 'New hires must attend the Chicago office one additional day per week for 90 days.', explain: 'Correct (Doc 1 + Doc 3): Doc 1 states 3 days on-site; Doc 3 updates new hires to 4 days per week on-site (one extra day) for their first 90 days.', jaExplain: '正解(文書1+3照合): 求人票は週3日出社ですが、文書3により入社後90日間は週4日(+1日)出社に変更されます。' },
             { key: 'C', text: 'All Environmental Operations staff must work five days on-site permanently.', explain: 'Wrong: It is 4 days (not 5) and lasts only for the initial 90-day onboarding period.', jaExplain: '誤り: 恒久的週5日ではなく最初の90日間のみ週4日です。' },
-            { key: 'D', text: 'New hires must relocate to a Latin American paperboard mill in July.', explain: 'Wrong: Mill visits are part of the role, not a permanent relocation.', jaExplain: '誤り: 中南米への移住要件はありません。' },
+            { key: 'D', text: 'New hires must relocate to a Latin American paperboard mill in July.', explain: 'Wrong: Doc 1 lists Chicago Headquarters as the work site with international mill site visits; Doc 3 changes only the weekly on-site days during onboarding.', jaExplain: '誤り: 勤務地はシカゴ本社で中南米工場は視察出張先であり、文書3の変更点は入社後90日間の出社日数(週4日)だけです。' },
           ],
         },
       ],
@@ -3026,8 +3026,8 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
             { key: 'A', text: 'The entire invoice including delivery and setup', explain: 'Wrong: Footer note explicitly excludes delivery from the 10% discount.', jaExplain: '誤り: 配送料は割引対象外と明記されています。' },
-            { key: 'B', text: 'Only the Gluten-Free & Vegan Supplement', explain: 'Wrong: Add-ons are explicitly excluded from the 10% discount.', jaExplain: '誤り: 追加オプション(add-ons)は割引対象外です。' },
-            { key: 'C', text: 'The Linen & Porcelain Tableware flat fee', explain: 'Wrong: Tableware is an add-on excluded from the 10% discount.', jaExplain: '誤り: 食器・リネンも追加オプションのため対象外です。' },
+            { key: 'B', text: 'Only the Gluten-Free & Vegan Supplement', explain: 'Wrong: Doc 1\'s footer explicitly states that the 10% corporate group discount applies to the base meal package subtotal and "does not apply to add-ons or delivery".', jaExplain: '誤り: 文書1の脚注に10%割引は基本食事パッケージ小計のみ適用され、追加オプション(add-ons)は対象外と明記されています。' },
+            { key: 'C', text: 'The Linen & Porcelain Tableware flat fee', explain: 'Wrong: Linen & Porcelain Tableware is listed as an Add-On, and Doc 1\'s footer excludes all add-ons and delivery fees from the 10% group discount.', jaExplain: '誤り: 食器・リネン($150定額)はメニュー表でAdd-On扱いであり、脚注により10%団体割引の対象外です。' },
             { key: 'D', text: 'The base meal package subtotal only', explain: 'Correct: Directly matches "10% off the base meal package subtotal (discount does not apply to add-ons or delivery)".', jaExplain: '正解: 基本食事パッケージの小計のみが10%割引の対象です。' },
           ],
         },
@@ -3042,9 +3042,9 @@ export const MOCK01_READING = {
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
             { key: 'A', text: 'The hotel venue already includes dishes and table linens.', explain: 'Correct: Paraphrases "Belvedere Hotel already supplies ceramic plates and pressed linens as part of our room rental".', jaExplain: '正解: 会場のベルヴェデーレ・ホテルが室料込みで食器とリネンを提供するためです。' },
-            { key: 'B', text: 'Her guests preferred disposable plates for an informal buffet.', explain: 'Wrong: They used ceramic plates provided by the hotel.', jaExplain: '誤り: 使い捨てではなくホテル備え付けの陶器プレートを使用しました。' },
-            { key: 'C', text: 'The add-on was unavailable for groups larger than 40 guests.', explain: 'Wrong: No guest-count restriction exists on the tableware add-on.', jaExplain: '誤り: 人数制限の記載はありません。' },
-            { key: 'D', text: 'She wanted to keep the order below a budget cap.', explain: 'Wrong: Budget constraints are never cited as her reason.', jaExplain: '誤り: 予算上限ではなく会場設備との重複が理由です。' },
+            { key: 'B', text: 'Her guests preferred disposable plates for an informal buffet.', explain: 'Wrong: Doc 2 explains that the Belvedere Hotel already supplies ceramic plates and pressed linens as part of the room rental, not disposable tableware.', jaExplain: '誤り: 文書2では使い捨て容器ではなく、会場のベルヴェデーレ・ホテルが室料込みで陶器プレートとリネンを提供すると述べています。' },
+            { key: 'C', text: 'The add-on was unavailable for groups larger than 40 guests.', explain: 'Wrong: In Doc 1, 40 guests is the threshold for the 10% corporate meal discount; Ms. Dubois declined tableware only because the Belvedere Hotel includes it.', jaExplain: '誤り: 40名以上は10%団体割引の基準であり、食器オプションを辞退したのは会場ホテルの室料に食器とリネンが含まれるためです。' },
+            { key: 'D', text: 'She wanted to keep the order below a budget cap.', explain: 'Wrong: Ms. Dubois gives a single clear reason in Doc 2: avoiding duplication because the Belvedere Hotel already provides ceramic plates and pressed linens.', jaExplain: '誤り: 予算上限のためではなく、会場のホテルが室料込みで食器とリネンを用意してくれるため重複を避けたのが理由です。' },
           ],
         },
         {
@@ -3057,8 +3057,8 @@ export const MOCK01_READING = {
           jaSkillTag: '時系列の変更イベント確認',
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
-            { key: 'A', text: 'The initial catering invoice was issued with an error.', explain: 'Wrong: The initial invoice was issued on September 25.', jaExplain: '誤り: 初回請求書の発行日は9月25日です。' },
-            { key: 'B', text: 'Ten more guests requested allergen-free vegan entrees.', explain: 'Wrong: Special-diet requests stayed unchanged at 10.', jaExplain: '誤り: 特別食の人数は10名のまま変わりませんでした。' },
+            { key: 'A', text: 'The initial catering invoice was issued with an error.', explain: 'Wrong: Paragraph 3 of Doc 3 dates the initial billing mistake to September 25, the day after the luncheon, whereas September 21 was the headcount increase.', jaExplain: '誤り: 文書3第3段落によると割引漏れ請求書の発行日は開催翌日の9月25日であり、9月21日は5名の追加確定日です。' },
+            { key: 'B', text: 'Ten more guests requested allergen-free vegan entrees.', explain: 'Wrong: Paragraph 1 of Doc 3 explicitly notes that while total guests rose from 45 to 50 on September 21, special-diet requests stayed unchanged at 10.', jaExplain: '誤り: 文書3第1段落に9月21日に総人数は45名から50名へ増えた一方、特別食は10名のまま変化なしと明記されています。' },
             { key: 'C', text: 'Five extra attendees were added to the luncheon guest list.', explain: 'Correct: Directly paraphrases "five additional clients confirmed attendance, bringing our final headcount from 45 to 50 guests".', jaExplain: '正解: 9月21日に5名の追加参加が確定し、計50名になりました。' },
             { key: 'D', text: 'Horizon Financial Advisory changed its venue to the Belvedere Hotel.', explain: 'Wrong: The Belvedere Hotel was already the booked venue on September 8.', jaExplain: '誤り: 9月8日時点ですでにベルヴェデーレ・ホテルに確定していました。' },
           ],
@@ -3089,9 +3089,9 @@ export const MOCK01_READING = {
           jaSkillTag: 'トラブル解決対応の確認',
           remedialLessonId: 'r7-double-triple-synthesis',
           options: [
-            { key: 'A', text: 'He waived the $100 delivery and setup fee as an apology.', explain: 'Wrong: He sent a corrected invoice applying the missed 10% group discount; no delivery waiver is mentioned.', jaExplain: '誤り: 配送料免除ではなく10%割引を反映した修正請求書を送付しました。' },
-            { key: 'B', text: 'He offered free tableware for next autumn\'s luncheon.', explain: 'Wrong: No future tableware voucher is mentioned.', jaExplain: '誤り: 次回特典の記載はありません。' },
-            { key: 'C', text: 'He asked Ms. Dubois to pay the original amount and await a rebate.', explain: 'Wrong: He promptly issued a corrected invoice before payment.', jaExplain: '誤り: 一旦支払って後日返金ではなく即座に請求書を修正再発行しました。' },
+            { key: 'A', text: 'He waived the $100 delivery and setup fee as an apology.', explain: 'Wrong: Doc 3 states that Daniel Cho apologized and e-mailed a corrected final invoice applying the missed 10% group discount, keeping the $100 delivery fee intact.', jaExplain: '誤り: 文書3でダニエル・チョー氏が対応したのは、抜けていた10%団体割引を反映した修正請求書の再送であり配送料免除ではありません。' },
+            { key: 'B', text: 'He offered free tableware for next autumn\'s luncheon.', explain: 'Wrong: Although Ms. Dubois writes she will book them again next autumn, Daniel Cho resolved the billing issue simply by e-mailing a corrected invoice within an hour.', jaExplain: '誤り: 来秋も依頼したいと書いたのはデュボア氏の感想であり、チョー氏の対応は1時間以内の修正請求書メール送付のみです。' },
+            { key: 'C', text: 'He asked Ms. Dubois to pay the original amount and await a rebate.', explain: 'Wrong: Rather than collecting the overcharged balance first, Daniel Cho apologized immediately and e-mailed a corrected final invoice within an hour of her call.', jaExplain: '誤り: 誤請求額を先に支払わせて後日返金するのではなく、電話から1時間以内に修正済み最終請求書をメール送付しました。' },
             { key: 'D', text: 'He promptly sent an updated invoice reflecting the group discount.', explain: 'Correct: Directly paraphrases "apologized right away and e-mailed a corrected final invoice within an hour".', jaExplain: '正解: 電話から1時間以内に団体割引を反映した修正請求書をメール送付しました。' },
           ],
         },

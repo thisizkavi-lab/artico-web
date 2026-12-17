@@ -468,42 +468,42 @@
                 },
                 {
                   "id": "l61-p-2",
-                  "en": "Is this the inbound platform, and does it run express or stop everywhere?",
-                  "spokenText": "Is this the inbound platform, and does it run express or stop everywhere?",
+                  "en": "Is this train going inbound? Does it run express or local?",
+                  "spokenText": "Is this train going inbound? Does it run express or local?",
                   "tag": {
                     "en": "Inbound / express",
-                    "ja": "方面・急行か各停か",
+                    "ja": "方面と急行",
                     "ne": "दिशा र एक्सप्रेस",
                     "zh": "方向与快慢车",
-                    "ko": "도심행 · 급행 확인"
+                    "ko": "방면·급행"
                   },
                   "meaning": {
-                    "en": "Confirming train direction & express vs. local before doors close",
-                    "ja": "ここは都心行きのホームですか？それと、急行ですか、各駅停車ですか？",
-                    "ne": "यो सहरतिर जाने प्लेटफर्म हो? अनि यो एक्सप्रेस हो कि सबै स्टपमा रोकिन्छ?",
-                    "zh": "这边是进城方向的站台吗？这趟是快车还是站站停？",
-                    "ko": "여기 도심 방면 승강장 맞나요? 급행이에요, 아니면 모든 역에 다 서요?"
+                    "en": "Is this train going inbound? Does it run express or local?",
+                    "ja": "この電車って都心行きですか？急行と各駅停車のどっちですか？",
+                    "ne": "यो ट्रेन भित्र सहरतिर जाने हो? एक्सप्रेस हो कि लोकल चल्छ?",
+                    "zh": "这班车是进城方向的吗？是快车还是站站停的慢车？",
+                    "ko": "이 열차 시내 방면으로 가나요? 급행이에요, 완행이에요?"
                   }
                 }
               ],
               "replies": [
                 {
                   "id": "l61-r-1",
-                  "en": "Yep, inbound local - stops at every station downtown!",
-                  "spokenText": "Yep, inbound local, stops at every station downtown!",
+                  "en": "Yep, inbound local. Makes every stop on the way downtown.",
+                  "spokenText": "Yep, inbound local. Makes every stop on the way downtown.",
                   "tag": {
                     "en": "Right train",
-                    "ja": "合っているとき",
-                    "ne": "ठिक ट्रेन हो",
-                    "zh": "没坐错车",
-                    "ko": "맞는 열차일 때"
+                    "ja": "このまま乗る",
+                    "ne": "सही ट्रेन",
+                    "zh": "搭对了",
+                    "ko": "맞는 열차"
                   },
                   "meaning": {
-                    "en": "Confirming train direction & express vs. local before doors close",
-                    "ja": "はい、都心行きの各駅停車ですよ。ダウンタウン方面のすべての駅に止まります！",
-                    "ne": "हो, सहरतिर जाने लोकल नै हो, डाउनटाउनको सबै स्टेशनमा रोकिन्छ!",
-                    "zh": "对，进城慢车，去市中心沿途每站都停！",
-                    "ko": "네, 도심 방면 일반 열차예요. 시내까지 모든 역에 다 서요!"
+                    "en": "Yep, inbound local. Makes every stop on the way downtown.",
+                    "ja": "はい、都心行きの各駅停車ですよ。ダウンタウンまで全部の駅に止まります。",
+                    "ne": "हजुर, भित्र जाने लोकल हो। डाउनटाउन पुगुन्जेल हरेक स्टेसनमा रोक्छ।",
+                    "zh": "对，进城慢车，去市中心沿途每站都停。",
+                    "ko": "네, 시내행 완행이에요. 다운타운까지 모든 역에 다 서요."
                   }
                 },
                 {
@@ -527,21 +527,21 @@
                 },
                 {
                   "id": "l61-r-3",
-                  "en": "Doors are closing - let's just catch the next one.",
-                  "spokenText": "Doors are closing, let's just catch the next one.",
+                  "en": "Doors are closing, you'll have to catch the next one.",
+                  "spokenText": "Doors are closing, you'll have to catch the next one.",
                   "tag": {
                     "en": "Skip closing door",
-                    "ja": "次の電車にする",
-                    "ne": "अर्को ट्रेन कुर्न",
+                    "ja": "見送る",
+                    "ne": "अर्को पर्खने",
                     "zh": "等下一趟",
-                    "ko": "다음 열차 타기"
+                    "ko": "다음 차 타기"
                   },
                   "meaning": {
-                    "en": "Confirming train direction & express vs. local before doors close",
-                    "ja": "ドアが閉まりそうですよ。次の電車にしましょう。",
-                    "ne": "ढोका बन्द हुन लाग्यो, बरु अर्कोमै जाऔँ।",
-                    "zh": "门要关了，咱们直接等下一趟吧。",
-                    "ko": "문 닫히네요, 그냥 다음 열차 타요."
+                    "en": "Doors are closing, you'll have to catch the next one.",
+                    "ja": "ドアが閉まりますよ、次の電車にしたほうがいいですね。",
+                    "ne": "ढोका बन्द हुँदै छ है, अब अर्कै ट्रेन पर्खनुपर्ने भयो।",
+                    "zh": "车门要关了，您得等下一班了。",
+                    "ko": "문 닫히고 있어요, 다음 거 타셔야겠네요."
                   }
                 }
               ],
@@ -716,14 +716,14 @@
                 },
                 {
                   "id": "l61-r-7",
-                  "en": "Buses take exact fare in cash, or you can load a pass at the station kiosk.",
-                  "spokenText": "Buses take exact fare in cash, or you can load a pass at the station kiosk.",
+                  "en": "No rush. If it won't read, you can pay exact fare or buy a pass at the kiosk.",
+                  "spokenText": "No rush. If it won't read, you can pay exact fare or buy a pass at the kiosk.",
                   "meaning": {
-                    "en": "Tapping on, checking exact fare, passes & free transfers",
-                    "ja": "バスは現金だとお釣りが出ないのでぴったりの金額が必要ですが、駅の券売機でパスをチャージすることもできますよ。",
-                    "ne": "बसमा नगद तिर्दा ठ्याक्कै भाडा चाहिन्छ, नत्र हजुरले स्टेशनको मेसिनबाट पास लोड गर्न सक्नुहुन्छ।",
-                    "zh": "公交付现金不找零，得自备足额零钱；你也可以在车站自助机上充一张通票。",
-                    "ko": "버스는 현금을 딱 맞춰 내야 해요. 아니면 역 무인 발매기에서 패스를 충전할 수도 있어요."
+                    "en": "No rush. If it won't read, you can pay exact fare or buy a pass at the kiosk.",
+                    "ja": "急がなくて大丈夫ですよ。読み取れないときは、現金でぴったり払うか券売機でパスも買えますから。",
+                    "ne": "हतार नगर्नुस् न। कार्ड रिड गरेन भने ठ्याक्कै भाडा तिर्न वा किओस्कबाट पास किन्न पनि मिल्छ।",
+                    "zh": "不着急。要是刷不上，您可以投正好的零钱，或者去自助机买张通票。",
+                    "ko": "천천히 하셔도 돼요. 인식이 안 되면 잔돈 맞춰서 내시거나 키오스크에서 패스를 사셔도 됩니다."
                   }
                 }
               ],
@@ -1101,14 +1101,14 @@
               "prompts": [
                 {
                   "id": "l61-p-10",
-                  "en": "Did the speaker say signal delays? Have you been waiting long?",
-                  "spokenText": "Did the speaker say signal delays? Have you been waiting long?",
+                  "en": "Did they say signal delays? Have you been waiting long?",
+                  "spokenText": "Did they say signal delays? Have you been waiting long?",
                   "meaning": {
-                    "en": "Checking muffled announcements, delays & shuttle buses",
-                    "ja": "今の放送、信号トラブルで遅延って言っていましたか？もう結構待っていますか？",
-                    "ne": "स्पीकरमा सिग्नल डिले भन्यो कि क्या हो? हजुरले कुर्नुभएको धेरै बेर भयो?",
-                    "zh": "刚才广播是说信号延误吗？你等很久了吗？",
-                    "ko": "방금 방송에서 신호 지연이라고 했나요? 오래 기다리셨어요?"
+                    "en": "Did they say signal delays? Have you been waiting long?",
+                    "ja": "今の放送、信号トラブルによる遅れって言いました？もう結構待ってます？",
+                    "ne": "सिग्नल बिग्रिएर ढिला हुन्छ भन्यो कि के हो? तपाईं कुर्नुभएको धेरै बेर भयो?",
+                    "zh": "刚才广播是说信号故障延误了吗？您等很久了吗？",
+                    "ko": "방금 신호 장애로 지연된다고 했나요? 기다리신 지 오래되셨어요?"
                   }
                 }
               ],
@@ -1192,14 +1192,14 @@
               "replies": [
                 {
                   "id": "l61-r-14",
-                  "en": "Smart move! Follow the signs upstairs for the rideshare zone.",
-                  "spokenText": "Smart move! Follow the signs upstairs for the rideshare zone.",
+                  "en": "Head upstairs to the street. Rideshares pick up right on the main corner.",
+                  "spokenText": "Head upstairs to the street. Rideshares pick up right on the main corner.",
                   "meaning": {
-                    "en": "Pivoting to an Uber & finding the rideshare pickup corner",
-                    "ja": "いい判断ですね！上の階に上がって、配車乗り場の案内に従って行ってみてください。",
-                    "ne": "ठिक गर्नुभयो! माथि उक्लेर राइडशेयर जोनको साइन हेर्दै जानुस्।",
-                    "zh": "挺明智的！你上楼跟着指示牌走，就能看到网约车上车区。",
-                    "ko": "좋은 생각이에요! 위로 올라가서 호출 차량 승차 구역 표지판을 따라가세요."
+                    "en": "Head upstairs to the street. Rideshares pick up right on the main corner.",
+                    "ja": "階段で地上に上がってください。配車アプリはすぐそこの大通りの角で拾えますよ。",
+                    "ne": "माथि सडकतिर निस्कनुस् न। राइडसेयर गाडीहरू ठ्याक्कै त्यही मुख्य कुनाबाटै चढ्छन्।",
+                    "zh": "上楼到街面上去吧。网约车就在主路口拐角那儿接人。",
+                    "ko": "위층 거리로 올라가 보세요. 차량 호출은 바로 큰길 모퉁이에서 타실 수 있어요."
                   }
                 }
               ]
@@ -1242,39 +1242,40 @@
             {
               "id": "l61-c2-t1",
               "who": "Minho",
-              "avatar": "dan",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Did the speaker say signal delays? Have you been waiting long?",
-              "spokenText": "Did the speaker say signal delays? Have you been waiting long?",
+              "en": "Did they say signal delays? Have you been waiting long?",
+              "spokenText": "Did they say signal delays? Have you been waiting long?",
               "highlights": [
+                "signal delays",
                 "Have you been waiting long?"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Did the speaker say signal delays? Have you been waiting long?",
-                "ja": "今の放送、信号トラブルで遅延って言っていましたか？もう結構待っていますか？",
-                "ne": "स्पीकरमा सिग्नल डिले भन्यो कि क्या हो? हजुरले कुर्नुभएको धेरै बेर भयो?",
-                "zh": "刚才广播是说信号延误吗？你等很久了吗？",
-                "ko": "방금 방송에서 신호 지연이라고 했나요? 오래 기다리셨어요?"
+                "en": "Did they say signal delays? Have you been waiting long?",
+                "ja": "今の放送、信号トラブルによる遅れって言いました？もう結構待ってます？",
+                "ne": "सिग्नल बिग्रिएर ढिला हुन्छ भन्यो कि के हो? तपाईं कुर्नुभएको धेरै बेर भयो?",
+                "zh": "刚才广播是说信号故障延误了吗？您等很久了吗？",
+                "ko": "방금 신호 장애로 지연된다고 했나요? 기다리신 지 오래되셨어요?"
               }
             },
             {
               "id": "l61-c2-t2",
               "who": "Rider",
-              "avatar": "ben",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Almost twenty minutes, and they ran a shuttle bus yesterday too.",
-              "spokenText": "Almost twenty minutes, and they ran a shuttle bus yesterday too.",
+              "en": "Yeah, signal delays. Almost twenty minutes now, and they ran shuttle buses yesterday too.",
+              "spokenText": "Yeah, signal delays. Almost twenty minutes now, and they ran shuttle buses yesterday too.",
               "highlights": [
-                "shuttle bus"
+                "shuttle buses"
               ],
+              "avatar": "ben",
               "meaning": {
-                "en": "Almost twenty minutes, and they ran a shuttle bus yesterday too.",
-                "ja": "もう20分近くです。昨日も代行バスが出ていましたよ。",
-                "ne": "झन्डै बीस मिनेट भइसक्यो, हिजो पनि सटल बस चलाएका थिए।",
-                "zh": "等了快20分钟了，昨天也是临时改跑了接驳巴士。",
-                "ko": "거의 20분째예요. 어제도 셔틀버스를 운행했어요."
+                "en": "Yeah, signal delays. Almost twenty minutes now, and they ran shuttle buses yesterday too.",
+                "ja": "ええ、信号トラブルですって。もう20分近く待ってますよ。昨日も代行バスが出てたんですよね。",
+                "ne": "अँ, सिग्नल ढिलाइ अरे। झन्डै बीस मिनेट भइसक्यो कुर्न थालेको, हिजो पनि सटल बस चलाएको थियो नि।",
+                "zh": "对，信号故障。都快二十分钟了，昨天也改开接驳巴士了。",
+                "ko": "네, 신호 장애래요. 지금 거의 20분째 기다리고 있는데 어제도 셔틀버스로 대체 운행했었거든요."
               }
             },
             {
@@ -1299,20 +1300,20 @@
             {
               "id": "l61-c2-t4",
               "who": "Rider",
-              "avatar": "ben",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Smart move! Follow the signs upstairs for the rideshare zone.",
-              "spokenText": "Smart move! Follow the signs upstairs for the rideshare zone.",
+              "en": "Good call. Head upstairs to the street. Rideshares pick up right on the corner.",
+              "spokenText": "Good call. Head upstairs to the street. Rideshares pick up right on the corner.",
               "highlights": [
-                "rideshare"
+                "Rideshares"
               ],
+              "avatar": "ben",
               "meaning": {
-                "en": "Smart move! Follow the signs upstairs for the rideshare zone.",
-                "ja": "いい判断ですね！上の階に上がって、配車乗り場の案内に従って行ってみてください。",
-                "ne": "ठिक गर्नुभयो! माथि उक्लेर राइडशेयर जोनको साइन हेर्दै जानुस्।",
-                "zh": "挺明智的！你上楼跟着指示牌走，就能找到网约车上车区。",
-                "ko": "좋은 생각이에요! 위로 올라가서 호출 차량 승차 구역 표지판을 따라가세요."
+                "en": "Good call. Head upstairs to the street. Rideshares pick up right on the corner.",
+                "ja": "それがいいですね。階段で地上に上がってください。配車アプリはすぐそこの角で拾えますよ。",
+                "ne": "सही हो। माथि सडकमै जानुस् न। राइडसेयर ठ्याक्कै त्यही कुनामा लिन आउँछ।",
+                "zh": "好主意。上楼到街面上去吧，网约车就在拐角那儿上车。",
+                "ko": "좋은 생각이네요. 위층 거리로 올라가세요. 차량 호출은 바로 코너에서 탑승해요."
               }
             }
           ]
@@ -1789,8 +1790,8 @@
       "spokenText": "Hey, does this train go downtown?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Yep, inbound local - stops at every station downtown!",
-        "spokenText": "Yep, inbound local, stops at every station downtown!"
+        "en": "Yep, inbound local. Makes every stop on the way downtown.",
+        "spokenText": "Yep, inbound local. Makes every stop on the way downtown."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1820,34 +1821,34 @@
     },
     {
       "id": "l61-p-2",
-      "en": "Is this the inbound platform, and does it run express or stop everywhere?",
-      "spokenText": "Is this the inbound platform, and does it run express or stop everywhere?",
+      "en": "Is this train going inbound? Does it run express or local?",
+      "spokenText": "Is this train going inbound? Does it run express or local?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Yep, inbound local - stops at every station downtown!",
-        "spokenText": "Yep, inbound local, stops at every station downtown!"
+        "en": "Yep, inbound local. Makes every stop on the way downtown.",
+        "spokenText": "Yep, inbound local. Makes every stop on the way downtown."
       },
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Platforms & Transfers",
-        "ja": "ホームと乗り継ぎ",
+        "ja": "乗り場・運賃・乗り換え",
         "ne": "प्लेटफर्म र ट्रान्सफर",
-        "zh": "站台与换乘",
-        "ko": "승강장과 환승"
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
       },
       "contextCue": {
         "en": "Confirming train direction & express vs. local before doors close - Express and local subways often share the exact same track, so a quick 3-second check before doors shut saves ten stops of backtracking.",
-        "ja": "ドアが閉まる前に方面と急行・各停を確認する（海外の地下鉄では急行と各駅停車が同じ線路・同じホームを使うことも珍しくありません。ドアが閉まる前の3秒で確認しておけば、何駅も乗り過ごして引き返す失敗を防げます。）",
-        "ne": "ढोका लाग्नुअघि ट्रेनको दिशा अनि लोकल कि एक्सप्रेस हो सोध्दा (विदेशका सबवेमा एक्सप्रेस र लोकल ट्रेन प्रायः एउटै लिकमा आउँछन्, त्यसैले ढोका लाग्नुअघि दुई-तीन सेकेन्डमै सोधिहाल्नुस्। नत्र आफ्नो स्टप कटाएर दस स्टप पर पुगेपछि फेरि फर्किनुपर्ने झन्झट पर्छ।)",
-        "zh": "关门前确认方向和快慢车（国内地铁大多每站都停，但欧美不少城市的快车（“express”）和慢车（“local”）会共用同一条轨道；关门前花3秒确认一下，省得被甩站坐过头。）",
-        "ko": "문 닫히기 전 방향과 급행 확인 (급행과 일반 열차가 같은 선로로 들어오는 경우가 많아요. 문이 닫히기 전에 급행(express)인지 일반(local)인지 3초만 확인해도 목적지를 지나쳐 되돌아가는 일을 막을 수 있어요.)"
+        "ja": "乗車前にホームで行き先と急行・各駅停車を確かめる（同じ線路に急行と各駅停車が交互に来ることが多いため、ドアが閉まる前に3秒で確認すれば乗り過ごしを防げます。）",
+        "ne": "ढोका बन्द हुनुअघि ट्रेनको दिशा र एक्सप्रेस हो कि लोकल पक्का गर्दा (एउटै लिकमा एक्सप्रेस र लोकल दुवै आउन सक्ने भएकाले ढोका लाग्नुअघि ३ सेकेन्ड सोध्दा बाटो भुल्नबाट जोगिन्छ।)",
+        "zh": "在关门前核实列车方向与快慢车停靠（同一条轨道经常交替停靠快车和慢车，关门前花三秒问一句就能避免坐过十几站。）",
+        "ko": "문이 닫히기 전에 열차 방향과 급행·완행 여부 확인하기 (같은 선로에 급행과 완행이 함께 들어오는 경우가 많아 문 닫히기 전 3초만 확인하면 크게 돌아갈 일을 막을 수 있어요.)"
       },
       "meaning": {
-        "en": "Confirming train direction & express vs. local before doors close",
-        "ja": "ここは都心行きのホームですか？それと、急行ですか、各駅停車ですか？",
-        "ne": "यो सहरतिर जाने प्लेटफर्म हो? अनि यो एक्सप्रेस हो कि सबै स्टपमा रोकिन्छ?",
-        "zh": "这边是进城方向的站台吗？这趟是快车还是站站停？",
-        "ko": "여기 도심 방면 승강장 맞나요? 급행이에요, 아니면 모든 역에 다 서요?"
+        "en": "Is this train going inbound? Does it run express or local?",
+        "ja": "この電車って都心行きですか？急行と各駅停車のどっちですか？",
+        "ne": "यो ट्रेन भित्र सहरतिर जाने हो? एक्सप्रेस हो कि लोकल चल्छ?",
+        "zh": "这班车是进城方向的吗？是快车还是站站停的慢车？",
+        "ko": "이 열차 시내 방면으로 가나요? 급행이에요, 완행이에요?"
       },
       "scene": "transit-train",
       "seed": 73,
@@ -1855,30 +1856,30 @@
     },
     {
       "id": "l61-r-1",
-      "en": "Yep, inbound local - stops at every station downtown!",
-      "spokenText": "Yep, inbound local, stops at every station downtown!",
+      "en": "Yep, inbound local. Makes every stop on the way downtown.",
+      "spokenText": "Yep, inbound local. Makes every stop on the way downtown.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Platforms & Transfers",
-        "ja": "ホームと乗り継ぎ",
+        "ja": "乗り場・運賃・乗り換え",
         "ne": "प्लेटफर्म र ट्रान्सफर",
-        "zh": "站台与换乘",
-        "ko": "승강장과 환승"
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
       },
       "contextCue": {
         "en": "When someone says \"Hey, does this train go downtown?\" (Express and local subways often share the exact same track, so a quick 3-second check before doors shut saves ten stops of backtracking.)",
-        "ja": "「Hey, does this train go downtown?」と言われたときの返事（海外の地下鉄では急行と各駅停車が同じ線路・同じホームを使うことも珍しくありません。ドアが閉まる前の3秒で確認しておけば、何駅も乗り過ごして引き返す失敗を防げます。）",
-        "ne": "\"Hey, does this train go downtown?\" भन्दा फर्काउने जवाफ (विदेशका सबवेमा एक्सप्रेस र लोकल ट्रेन प्रायः एउटै लिकमा आउँछन्, त्यसैले ढोका लाग्नुअघि दुई-तीन सेकेन्डमै सोधिहाल्नुस्। नत्र आफ्नो स्टप कटाएर दस स्टप पर पुगेपछि फेरि फर्किनुपर्ने झन्झट पर्छ।)",
-        "zh": "当对方说“Hey, does this train go downtown?”时的回应（国内地铁大多每站都停，但欧美不少城市的快车（“express”）和慢车（“local”）会共用同一条轨道；关门前花3秒确认一下，省得被甩站坐过头。）",
-        "ko": "\"Hey, does this train go downtown?\"라고 말을 걸어왔을 때의 대답 (급행과 일반 열차가 같은 선로로 들어오는 경우가 많아요. 문이 닫히기 전에 급행(express)인지 일반(local)인지 3초만 확인해도 목적지를 지나쳐 되돌아가는 일을 막을 수 있어요.)"
+        "ja": "「Hey, does this train go downtown?」と言われたときの返事（同じ線路に急行と各駅停車が交互に来ることが多いため、ドアが閉まる前に3秒で確認すれば乗り過ごしを防げます。）",
+        "ne": "\"Hey, does this train go downtown?\" भन्दा फर्काउने जवाफ (एउटै लिकमा एक्सप्रेस र लोकल दुवै आउन सक्ने भएकाले ढोका लाग्नुअघि ३ सेकेन्ड सोध्दा बाटो भुल्नबाट जोगिन्छ।)",
+        "zh": "当对方说“Hey, does this train go downtown?”时的回应（同一条轨道经常交替停靠快车和慢车，关门前花三秒问一句就能避免坐过十几站。）",
+        "ko": "\"Hey, does this train go downtown?\"라고 말을 걸어왔을 때의 대답 (같은 선로에 급행과 완행이 함께 들어오는 경우가 많아 문 닫히기 전 3초만 확인하면 크게 돌아갈 일을 막을 수 있어요.)"
       },
       "meaning": {
-        "en": "Confirming train direction & express vs. local before doors close",
-        "ja": "はい、都心行きの各駅停車ですよ。ダウンタウン方面のすべての駅に止まります！",
-        "ne": "हो, सहरतिर जाने लोकल नै हो, डाउनटाउनको सबै स्टेशनमा रोकिन्छ!",
-        "zh": "对，进城慢车，去市中心沿途每站都停！",
-        "ko": "네, 도심 방면 일반 열차예요. 시내까지 모든 역에 다 서요!"
+        "en": "Yep, inbound local. Makes every stop on the way downtown.",
+        "ja": "はい、都心行きの各駅停車ですよ。ダウンタウンまで全部の駅に止まります。",
+        "ne": "हजुर, भित्र जाने लोकल हो। डाउनटाउन पुगुन्जेल हरेक स्टेसनमा रोक्छ।",
+        "zh": "对，进城慢车，去市中心沿途每站都停。",
+        "ko": "네, 시내행 완행이에요. 다운타운까지 모든 역에 다 서요."
       },
       "scene": "transit-train",
       "seed": 74,
@@ -1917,30 +1918,30 @@
     },
     {
       "id": "l61-r-3",
-      "en": "Doors are closing - let's just catch the next one.",
-      "spokenText": "Doors are closing, let's just catch the next one.",
+      "en": "Doors are closing, you'll have to catch the next one.",
+      "spokenText": "Doors are closing, you'll have to catch the next one.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Platforms & Transfers",
-        "ja": "ホームと乗り継ぎ",
+        "ja": "乗り場・運賃・乗り換え",
         "ne": "प्लेटफर्म र ट्रान्सफर",
-        "zh": "站台与换乘",
-        "ko": "승강장과 환승"
+        "zh": "站台方向与换乘",
+        "ko": "승강장 · 요금 · 환승"
       },
       "contextCue": {
         "en": "When someone says \"Hey, does this train go downtown?\" (Express and local subways often share the exact same track, so a quick 3-second check before doors shut saves ten stops of backtracking.)",
-        "ja": "「Hey, does this train go downtown?」と言われたときの返事（海外の地下鉄では急行と各駅停車が同じ線路・同じホームを使うことも珍しくありません。ドアが閉まる前の3秒で確認しておけば、何駅も乗り過ごして引き返す失敗を防げます。）",
-        "ne": "\"Hey, does this train go downtown?\" भन्दा फर्काउने जवाफ (विदेशका सबवेमा एक्सप्रेस र लोकल ट्रेन प्रायः एउटै लिकमा आउँछन्, त्यसैले ढोका लाग्नुअघि दुई-तीन सेकेन्डमै सोधिहाल्नुस्। नत्र आफ्नो स्टप कटाएर दस स्टप पर पुगेपछि फेरि फर्किनुपर्ने झन्झट पर्छ।)",
-        "zh": "当对方说“Hey, does this train go downtown?”时的回应（国内地铁大多每站都停，但欧美不少城市的快车（“express”）和慢车（“local”）会共用同一条轨道；关门前花3秒确认一下，省得被甩站坐过头。）",
-        "ko": "\"Hey, does this train go downtown?\"라고 말을 걸어왔을 때의 대답 (급행과 일반 열차가 같은 선로로 들어오는 경우가 많아요. 문이 닫히기 전에 급행(express)인지 일반(local)인지 3초만 확인해도 목적지를 지나쳐 되돌아가는 일을 막을 수 있어요.)"
+        "ja": "「Hey, does this train go downtown?」と言われたときの返事（同じ線路に急行と各駅停車が交互に来ることが多いため、ドアが閉まる前に3秒で確認すれば乗り過ごしを防げます。）",
+        "ne": "\"Hey, does this train go downtown?\" भन्दा फर्काउने जवाफ (एउटै लिकमा एक्सप्रेस र लोकल दुवै आउन सक्ने भएकाले ढोका लाग्नुअघि ३ सेकेन्ड सोध्दा बाटो भुल्नबाट जोगिन्छ।)",
+        "zh": "当对方说“Hey, does this train go downtown?”时的回应（同一条轨道经常交替停靠快车和慢车，关门前花三秒问一句就能避免坐过十几站。）",
+        "ko": "\"Hey, does this train go downtown?\"라고 말을 걸어왔을 때의 대답 (같은 선로에 급행과 완행이 함께 들어오는 경우가 많아 문 닫히기 전 3초만 확인하면 크게 돌아갈 일을 막을 수 있어요.)"
       },
       "meaning": {
-        "en": "Confirming train direction & express vs. local before doors close",
-        "ja": "ドアが閉まりそうですよ。次の電車にしましょう。",
-        "ne": "ढोका बन्द हुन लाग्यो, बरु अर्कोमै जाऔँ।",
-        "zh": "门要关了，咱们直接等下一趟吧。",
-        "ko": "문 닫히네요, 그냥 다음 열차 타요."
+        "en": "Doors are closing, you'll have to catch the next one.",
+        "ja": "ドアが閉まりますよ、次の電車にしたほうがいいですね。",
+        "ne": "ढोका बन्द हुँदै छ है, अब अर्कै ट्रेन पर्खनुपर्ने भयो।",
+        "zh": "车门要关了，您得等下一班了。",
+        "ko": "문 닫히고 있어요, 다음 거 타셔야겠네요."
       },
       "scene": "transit-train",
       "seed": 76,
@@ -2472,8 +2473,8 @@
     },
     {
       "id": "l61-p-10",
-      "en": "Did the speaker say signal delays? Have you been waiting long?",
-      "spokenText": "Did the speaker say signal delays? Have you been waiting long?",
+      "en": "Did they say signal delays? Have you been waiting long?",
+      "spokenText": "Did they say signal delays? Have you been waiting long?",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "I think they said signal delays ahead - almost twenty minutes now.",
@@ -2482,24 +2483,24 @@
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Exits & Delays",
-        "ja": "降車と遅延対応",
-        "ne": "ओर्लिँदा र डिले",
-        "zh": "下车与延误",
-        "ko": "하차와 지연"
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
       },
       "contextCue": {
         "en": "Checking muffled announcements, delays & shuttle buses",
-        "ja": "聞き取りにくい放送と遅延・代行バスの確認",
-        "ne": "नबुझिएको अनाउन्समेन्ट, डिले र सटल बसबारे बुझ्दा",
-        "zh": "听不清广播时打听延误与接驳车",
-        "ko": "지연 안내 방송과 셔틀버스 확인"
+        "ja": "聞き取りづらい放送や遅延・代行シャトルバスの状況を聞く",
+        "ne": "अस्पष्ट घोषणा, ढिलाइ र सटल बसबारे छेउका यात्रुसँग बुझ्दा",
+        "zh": "核对听不清的延误广播与替代接驳巴士",
+        "ko": "안 들린 안내방송, 지연 상황 및 대체 셔틀버스 확인하기"
       },
       "meaning": {
-        "en": "Checking muffled announcements, delays & shuttle buses",
-        "ja": "今の放送、信号トラブルで遅延って言っていましたか？もう結構待っていますか？",
-        "ne": "स्पीकरमा सिग्नल डिले भन्यो कि क्या हो? हजुरले कुर्नुभएको धेरै बेर भयो?",
-        "zh": "刚才广播是说信号延误吗？你等很久了吗？",
-        "ko": "방금 방송에서 신호 지연이라고 했나요? 오래 기다리셨어요?"
+        "en": "Did they say signal delays? Have you been waiting long?",
+        "ja": "今の放送、信号トラブルによる遅れって言いました？もう結構待ってます？",
+        "ne": "सिग्नल बिग्रिएर ढिला हुन्छ भन्यो कि के हो? तपाईं कुर्नुभएको धेरै बेर भयो?",
+        "zh": "刚才广播是说信号故障延误了吗？您等很久了吗？",
+        "ko": "방금 신호 장애로 지연된다고 했나요? 기다리신 지 오래되셨어요?"
       },
       "scene": "transit-train",
       "seed": 93,
@@ -2573,8 +2574,8 @@
       "spokenText": "Ugh, looks like this line is backed up, I might just grab an Uber.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Smart move! Follow the signs upstairs for the rideshare zone.",
-        "spokenText": "Smart move! Follow the signs upstairs for the rideshare zone."
+        "en": "Head upstairs to the street. Rideshares pick up right on the main corner.",
+        "spokenText": "Head upstairs to the street. Rideshares pick up right on the main corner."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2608,8 +2609,8 @@
       "spokenText": "I can't find the rideshare pickup area, which corner?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Smart move! Follow the signs upstairs for the rideshare zone.",
-        "spokenText": "Smart move! Follow the signs upstairs for the rideshare zone."
+        "en": "Head upstairs to the street. Rideshares pick up right on the main corner.",
+        "spokenText": "Head upstairs to the street. Rideshares pick up right on the main corner."
       },
       "sectionNumber": "03",
       "sectionLabel": {
@@ -2639,30 +2640,30 @@
     },
     {
       "id": "l61-r-14",
-      "en": "Smart move! Follow the signs upstairs for the rideshare zone.",
-      "spokenText": "Smart move! Follow the signs upstairs for the rideshare zone.",
+      "en": "Head upstairs to the street. Rideshares pick up right on the main corner.",
+      "spokenText": "Head upstairs to the street. Rideshares pick up right on the main corner.",
       "practiceKind": "phrase",
       "sectionNumber": "03",
       "sectionLabel": {
         "en": "Exits & Delays",
-        "ja": "降車と遅延対応",
-        "ne": "ओर्लिँदा र डिले",
-        "zh": "下车与延误",
-        "ko": "하차와 지연"
+        "ja": "降車の声かけと遅延",
+        "ne": "ओर्लने र ढिलाइ",
+        "zh": "下车借过与延误应对",
+        "ko": "하차 양해·지연 대처"
       },
       "contextCue": {
         "en": "When someone says \"Ugh, looks like this line is backed up - I might just grab an Uber.\" (Pivoting to an Uber & finding the rideshare pickup corner)",
-        "ja": "「Ugh, looks like this line is backed up - I might just grab an Uber.」と言われたときの返事（Uberへ切り替えて配車乗り場を探す）",
-        "ne": "\"Ugh, looks like this line is backed up - I might just grab an Uber.\" भन्दा फर्काउने जवाफ (उबर बोलाउँदा र राइडशेयर पिकअप ठाउँ खोज्दा)",
-        "zh": "当对方说“Ugh, looks like this line is backed up - I might just grab an Uber.”时的回应（改打 Uber 并找网约车上车点）",
-        "ko": "\"Ugh, looks like this line is backed up - I might just grab an Uber.\"라고 말을 걸어왔을 때의 대답 (우버로 갈아타고 탑승 구역 찾기)"
+        "ja": "「Ugh, looks like this line is backed up - I might just grab an Uber.」と言われたときの返事（遅延時にUberへ切り替え、配車アプリの乗り場を確認する）",
+        "ne": "\"Ugh, looks like this line is backed up - I might just grab an Uber.\" भन्दा फर्काउने जवाफ (ढिलाइ हुँदा Uber रोज्ने र राइडसेयर चढ्ने कुना पत्ता लगाउने)",
+        "zh": "当对方说“Ugh, looks like this line is backed up - I might just grab an Uber.”时的回应（线路拥堵时改叫网约车并确认上车街角）",
+        "ko": "\"Ugh, looks like this line is backed up - I might just grab an Uber.\"라고 말을 걸어왔을 때의 대답 (연착 시 우버로 갈아타고 픽업 구역 찾기)"
       },
       "meaning": {
-        "en": "Pivoting to an Uber & finding the rideshare pickup corner",
-        "ja": "いい判断ですね！上の階に上がって、配車乗り場の案内に従って行ってみてください。",
-        "ne": "ठिक गर्नुभयो! माथि उक्लेर राइडशेयर जोनको साइन हेर्दै जानुस्।",
-        "zh": "挺明智的！你上楼跟着指示牌走，就能看到网约车上车区。",
-        "ko": "좋은 생각이에요! 위로 올라가서 호출 차량 승차 구역 표지판을 따라가세요."
+        "en": "Head upstairs to the street. Rideshares pick up right on the main corner.",
+        "ja": "階段で地上に上がってください。配車アプリはすぐそこの大通りの角で拾えますよ。",
+        "ne": "माथि सडकतिर निस्कनुस् न। राइडसेयर गाडीहरू ठ्याक्कै त्यही मुख्य कुनाबाटै चढ्छन्।",
+        "zh": "上楼到街面上去吧。网约车就在主路口拐角那儿接人。",
+        "ko": "위층 거리로 올라가 보세요. 차량 호출은 바로 큰길 모퉁이에서 타실 수 있어요."
       },
       "scene": "transit-train",
       "seed": 98,

@@ -129,14 +129,14 @@
               "prompts": [
                 {
                   "id": "l92-p-1",
-                  "en": "Hey Sabina, the deck link in your follow-up says access locked.",
-                  "spokenText": "Hey Sabina, the deck link in your follow-up says access locked.",
+                  "en": "Hey Sabina, the deck link in your follow-up says I need access.",
+                  "spokenText": "Hey Sabina, the deck link in your follow-up says I need access.",
                   "meaning": {
-                    "en": "Fixing a small slip-up right away",
-                    "ja": "サビーナさん、さっきのメッセージにあったスライド資料、アクセス制限がかかっているみたいです。",
-                    "ne": "सबिना, हजुरले फलोअपमा पठाउनुभएको स्लाइडको लिङ्क त लक देखाइराको छ नि।",
-                    "zh": "嘿 Sabina，你刚才那条跟进消息里的 PPT 链接显示没权限打开。",
-                    "ko": "사비나 님, 아까 보내 주신 팔로업 메시지의 발표 자료 링크가 잠겨 있어요."
+                    "en": "Hey Sabina, the deck link in your follow-up says I need access.",
+                    "ja": "サビーナ、さっき送ってくれた資料のリンク、アクセス権が必要って出てるよ。",
+                    "ne": "हे सबिना, तिम्रो फलो-अपमा भएको स्लाइडको लिङ्कले एक्सेस चाहिन्छ भन्छ त।",
+                    "zh": "嗨萨比娜，你跟进邮件里发的演示文稿链接显示需要申请权限。",
+                    "ko": "사비나, 아까 보내준 자료 링크 들어가 보니까 권한이 필요하다고 뜨네요."
                   }
                 },
                 {
@@ -174,21 +174,21 @@
                 },
                 {
                   "id": "l92-r-2",
-                  "en": "My catch - I sent the wrong link earlier, here's the updated one!",
-                  "spokenText": "My catch, I sent the wrong link earlier, here's the updated one!",
+                  "en": "Good catch, my bad! I sent the wrong file earlier, here's the updated one.",
+                  "spokenText": "Good catch, my bad! I sent the wrong file earlier, here's the updated one.",
                   "tag": {
                     "en": "Wrong link",
                     "ja": "リンク差し替え",
-                    "ne": "गलत लिङ्क",
-                    "zh": "发错链接",
-                    "ko": "링크 오발송"
+                    "ne": "लिंक सच्याउने",
+                    "zh": "换发新链接",
+                    "ko": "링크 교체"
                   },
                   "meaning": {
-                    "en": "Fixing a small slip-up right away",
-                    "ja": "すみません、さっき別のリンクを送ってしまいました！こちらが最新版です。",
-                    "ne": "मेरो गल्ती भयो है, अघि अर्कै लिङ्क गएछ, यो चाहिँ अपडेट गरेको लिङ्क हो!",
-                    "zh": "是我的疏忽，刚才链接发错了，这个是最新的！",
-                    "ko": "아, 제 실수예요! 아까 잘못된 링크를 보냈네요, 최신 링크 여기 있어요!"
+                    "en": "Good catch, my bad! I sent the wrong file earlier, here's the updated one.",
+                    "ja": "指摘ありがとう、ごめん！さっき違うファイル送っちゃってて、こっちが最新版だよ。",
+                    "ne": "राम्रो समात्यौ, मेरो गल्ती भयो! अघि अर्कै फाइल पठाएछु, ल यो अपडेट गरेको चाहिँ यहाँ छ।",
+                    "zh": "幸好你提醒，我的锅！刚才发错文件了，这是更新后的版本。",
+                    "ko": "잘 짚어주셨어요, 제 실수네요! 아까 잘못된 파일을 보냈더라고요, 여기 수정된 버전이에요."
                   }
                 }
               ],
@@ -241,59 +241,59 @@
               "replies": [
                 {
                   "id": "l92-r-3",
-                  "en": "That was on me - I paused the send and locked test mode.",
-                  "spokenText": "That was on me, I paused the send and locked test mode.",
+                  "en": "That was on me. I paused the send and turned test mode back on.",
+                  "spokenText": "That was on me. I paused the send and turned test mode back on.",
                   "tag": {
                     "en": "Own + contain",
-                    "ja": "認める・応急処置",
-                    "ne": "स्विकारेर रोक्दा",
-                    "zh": "认领+止损",
-                    "ko": "인정 + 즉시 조치"
+                    "ja": "責任＋停止",
+                    "ne": "जिम्मा + रोकथाम",
+                    "zh": "认领并止损",
+                    "ko": "인정 + 중지"
                   },
                   "meaning": {
-                    "en": "Owning a bigger error (Own It + Fix + Prevention)",
-                    "ja": "すみません、私のミスです。配信を一時停止して、テストモードにロックしました。",
-                    "ne": "त्यो मेरै गल्ती भयो। मैले इमेल जान तुरुन्तै रोकेर टेस्ट मोडमै लक गरिसकेँ।",
-                    "zh": "这是我的责任，我已经暂停发送，并锁定了测试模式。",
-                    "ko": "제 실수예요. 바로 발송 멈추고 테스트 모드로 잠가 뒀어요."
+                    "en": "That was on me. I paused the send and turned test mode back on.",
+                    "ja": "完全に私のミスです。配信を一時停止して、テストモードに戻しました。",
+                    "ne": "त्यो मेरै गल्ती थियो। मैले पठाउने काम रोकेर टेस्ट मोड फेरि अन गरेँ।",
+                    "zh": "这是我的失误，我已经暂停发送，把测试模式重新打开了。",
+                    "ko": "제 실수였습니다. 발송 중지하고 테스트 모드로 다시 돌려놨어요."
                   }
                 },
                 {
                   "id": "l92-r-4",
-                  "en": "Going forward, I'll test every link in an incognito tab first.",
-                  "spokenText": "Going forward, I'll test every link in an incognito tab first.",
+                  "en": "Going forward, I'll double-check the recipient list before hitting send.",
+                  "spokenText": "Going forward, I'll double-check the recipient list before hitting send.",
                   "tag": {
                     "en": "Prevention",
-                    "ja": "再発防止",
-                    "ne": "अबको सावधानी",
-                    "zh": "预防措施",
+                    "ja": "再発防止策",
+                    "ne": "आगामी सतर्कता",
+                    "zh": "后续防错",
                     "ko": "재발 방지"
                   },
                   "meaning": {
-                    "en": "Owning a bigger error (Own It + Fix + Prevention)",
-                    "ja": "今後は、先にシークレットタブですべてのリンクを確認するようにします。",
-                    "ne": "अबदेखि हरेक लिङ्क पहिले प्राइभेट (इन्कोग्निटो) ट्याबमा टेस्ट गरेर मात्रै पठाउँछु।",
-                    "zh": "以后每条链接我都会先用无痕窗口测一遍。",
-                    "ko": "앞으로는 모든 링크를 시크릿 창에서 먼저 테스트해 볼게요."
+                    "en": "Going forward, I'll double-check the recipient list before hitting send.",
+                    "ja": "今後は送信ボタンを押す前に、宛先リストを二重チェックするようにします。",
+                    "ne": "अबदेखि सेन्ड थिच्नुअघि प्राप्तकर्ताको लिस्ट दोहोर्‍याएर जाँच्नेछु।",
+                    "zh": "以后点发送前，我一定会再三核对收件人名单。",
+                    "ko": "앞으로는 전송 누르기 전에 수신자 목록을 두 번씩 꼭 확인할게요."
                   }
                 },
                 {
                   "id": "l92-r-5",
-                  "en": "That was on me - I updated the permissions, and going forward I'll double-check every task.",
-                  "spokenText": "That was on me, I updated the permissions, and going forward I'll double-check every task.",
+                  "en": "That was on me. I paused the send, and going forward I'll double-check the list before sending.",
+                  "spokenText": "That was on me. I paused the send, and going forward I'll double-check the list before sending.",
                   "tag": {
                     "en": "Full 3-beat",
-                    "ja": "3段階フル対応",
-                    "ne": "पूरा तीनै बुँदा",
-                    "zh": "完整 3 步",
-                    "ko": "3단계 완성"
+                    "ja": "3点セット",
+                    "ne": "तीन-बुँदे जवाफ",
+                    "zh": "完整三步法",
+                    "ko": "3단 완성형"
                   },
                   "meaning": {
-                    "en": "Owning a bigger error (Own It + Fix + Prevention)",
-                    "ja": "すみません、私のミスです。権限は更新しました。今後はすべての作業を二重チェックします。",
-                    "ne": "त्यो मेरै गल्ती भयो। मैले पर्मिसन अपडेट गरिसकेँ, अनि अबदेखि हरेक काम दोहोर्‍याएर चेक गर्छु।",
-                    "zh": "这是我的责任，权限我已经改好了，以后每项任务我都会再核对一遍。",
-                    "ko": "제 실수예요. 권한은 바로 수정했고, 앞으로는 모든 작업을 두 번씩 확인할게요."
+                    "en": "That was on me. I paused the send, and going forward I'll double-check the list before sending.",
+                    "ja": "私のミスです。配信は止めておいたし、今後は送る前にリストをしっかり見直すようにします。",
+                    "ne": "त्यो मेरै गल्ती थियो। मैले पठाउन रोकिदिएँ, र अबदेखि पठाउनुअघि लिस्ट दोहोर्‍याएर हेर्नेछु।",
+                    "zh": "这是我的问题。我已经暂停发送了，以后发之前也会仔细核对名单的。",
+                    "ko": "제 불찰이에요. 발송은 멈춰 뒀고, 앞으로는 보내기 전에 목록을 꼭 다시 확인하겠습니다."
                   }
                 }
               ],
@@ -346,14 +346,14 @@
               "replies": [
                 {
                   "id": "l92-r-6",
-                  "en": "No stress at all, easy fix - thanks for catching it fast!",
-                  "spokenText": "No stress at all, easy fix, thanks for catching it fast!",
+                  "en": "No stress at all, easy fix. Thanks for fixing it so fast!",
+                  "spokenText": "No stress at all, easy fix. Thanks for fixing it so fast!",
                   "meaning": {
-                    "en": "Reassuring a coworker who owns an error",
-                    "ja": "全然気にしないでください、簡単に直せることですし。すぐ対応してくれてありがとうございます！",
-                    "ne": "केही टेन्सन नलिनुस् न, सानो कुरा त हो। छिट्टै मिलाइदिनुभएकोमा थ्याङ्क्स है!",
-                    "zh": "完全别放在心上，小问题一改就好，谢谢你处理得这么快！",
-                    "ko": "전혀 신경 쓰지 마세요, 금방 고치는 건데요! 빨리 처리해 주셔서 감사해요!"
+                    "en": "No stress at all, easy fix. Thanks for fixing it so fast!",
+                    "ja": "全然気にしないで、すぐ直せることだし。こんなに早く対応してくれてありがとう！",
+                    "ne": "केही चिन्ता नलिनुस्, सजिलै मिल्ने कुरा हो। यति छिटो मिलाइदिनुभएकोमा धन्यवाद!",
+                    "zh": "没事没事，很好解决的。谢谢你这么快就搞定了！",
+                    "ko": "전혀 신경 쓰지 마세요, 금방 고치는 건데요 뭐. 이렇게 빨리 해결해 줘서 고마워요!"
                   }
                 },
                 {
@@ -408,20 +408,21 @@
             {
               "id": "l92-c1-t1",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Hey Sabina, the deck link in your follow-up says access locked.",
-              "spokenText": "Hey Sabina, the deck link in your follow-up says access locked.",
+              "en": "Hey Sabina, the deck link in your follow-up says I need access.",
+              "spokenText": "Hey Sabina, the deck link in your follow-up says I need access.",
               "highlights": [
-                "follow-up"
+                "follow-up",
+                "says I need access"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Hey Sabina, the deck link in your follow-up says access locked.",
-                "ja": "サビーナさん、さっきのメッセージにあったスライド資料、アクセス制限がかかっているみたいです。",
-                "ne": "सबिना, हजुरले फलोअपमा पठाउनुभएको स्लाइडको लिङ्क त लक देखाइराको छ नि।",
-                "zh": "嘿 Sabina，你刚才那条跟进消息里的 PPT 链接显示没权限打开。",
-                "ko": "사비나 님, 아까 보내 주신 팔로업 메시지의 발표 자료 링크가 잠겨 있어요."
+                "en": "Hey Sabina, the deck link in your follow-up says I need access.",
+                "ja": "サビーナ、さっき送ってくれた資料のリンク、アクセス権が必要って出てるよ。",
+                "ne": "हे सबिना, तिम्रो फलो-अपमा भएको स्लाइडको लिङ्कले एक्सेस चाहिन्छ भन्छ त।",
+                "zh": "嗨萨比娜，你跟进邮件里发的演示文稿链接显示需要申请权限。",
+                "ko": "사비나, 아까 보내준 자료 링크 들어가 보니까 권한이 필요하다고 뜨네요."
               }
             },
             {
@@ -446,40 +447,39 @@
             {
               "id": "l92-c1-t3",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "No stress at all, easy fix - thanks for catching it fast!",
-              "spokenText": "No stress at all, easy fix, thanks for catching it fast!",
+              "en": "No stress at all, easy fix. Thanks for fixing it so fast!",
+              "spokenText": "No stress at all, easy fix. Thanks for fixing it so fast!",
               "highlights": [
-                "No stress at all, easy fix - thanks for catching it fast!"
+                "No stress at all, easy fix. Thanks for fixing it so fast!"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "No stress at all, easy fix - thanks for catching it fast!",
-                "ja": "全然気にしないでください、簡単に直せることですし。すぐ対応してくれてありがとうございます！",
-                "ne": "केही टेन्सन नलिनुस् न, सानो कुरा त हो। छिट्टै मिलाइदिनुभएकोमा थ्याङ्क्स है!",
-                "zh": "完全别放在心上，小问题一改就好，谢谢你处理得这么快！",
-                "ko": "전혀 신경 쓰지 마세요, 금방 고치는 건데요! 빨리 처리해 주셔서 감사해요!"
+                "en": "No stress at all, easy fix. Thanks for fixing it so fast!",
+                "ja": "全然気にしないで、すぐ直せることだし。こんなに早く対応してくれてありがとう！",
+                "ne": "केही चिन्ता नलिनुस्, सजिलै मिल्ने कुरा हो। यति छिटो मिलाइदिनुभएकोमा धन्यवाद!",
+                "zh": "没事没事，很好解决的。谢谢你这么快就搞定了！",
+                "ko": "전혀 신경 쓰지 마세요, 금방 고치는 건데요 뭐. 이렇게 빨리 해결해 줘서 고마워요!"
               }
             },
             {
               "id": "l92-c1-t4",
               "who": "Sabina",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "That was on me - going forward, I'll test links first!",
-              "spokenText": "That was on me, going forward, I'll test links first!",
+              "en": "Of course! Going forward, I'll double-check the permissions before sending.",
+              "spokenText": "Of course! Going forward, I'll double-check the permissions before sending.",
               "highlights": [
-                "That was on me",
-                "going forward"
+                "Going forward"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "That was on me - going forward, I'll test links first!",
-                "ja": "完全に私のミスでした。今後は送る前にリンクを確認するようにしますね！",
-                "ne": "त्यो मेरै गल्ती भयो। अबदेखि चाहिँ लिङ्क पहिले नै टेस्ट गर्छु!",
-                "zh": "确实是我的疏忽，以后我发之前一定先把链接测一遍！",
-                "ko": "제 실수였어요. 앞으로는 링크를 먼저 확인해 보고 보낼게요!"
+                "en": "Of course! Going forward, I'll double-check the permissions before sending.",
+                "ja": "もちろん！これからは送る前に権限をちゃんと確認するね。",
+                "ne": "पक्कै! अबदेखि पठाउनुअघि म पर्मिसन दोहोर्‍याएर चेक गर्छु।",
+                "zh": "当然！以后我发之前会再三确认一下权限的。",
+                "ko": "물론이죠! 앞으로는 보내기 전에 권한을 꼭 다시 확인할게요."
               }
             }
           ]
@@ -592,21 +592,21 @@
                 },
                 {
                   "id": "l92-r-9",
-                  "en": "Pretty smooth! Table 4 needs checks, and we're low on oat milk.",
-                  "spokenText": "Pretty smooth! Table four needs checks, and we're low on oat milk.",
+                  "en": "Pretty smooth! Table 4 needs their check, and we're low on oat milk.",
+                  "spokenText": "Pretty smooth! Table 4 needs their check, and we're low on oat milk.",
                   "tag": {
                     "en": "Cafe / floor",
                     "ja": "カフェ・ホール",
-                    "ne": "क्याफे वा फ्लोर",
-                    "zh": "咖啡店 / 外场",
-                    "ko": "카페 / 홀"
+                    "ne": "क्याफे / फ्लोर",
+                    "zh": "咖啡馆交接",
+                    "ko": "카페 · 홀"
                   },
                   "meaning": {
-                    "en": "Giving a 30-second shift hand-off",
-                    "ja": "今のところ順調ですよ！4番テーブルがお会計待ちなのと、オーツミルクが残り少ないです。",
-                    "ne": "सबै राम्रै चलिराछ! टेबल ४ को बिल दिन बाँकी छ, अनि ओट मिल्क नि सकिन लाग्यो।",
-                    "zh": "挺顺的！4 号桌要结账了，另外燕麦奶快见底了。",
-                    "ko": "대체로 순조로워요! 4번 테이블 계산 도와드려야 하고, 오트 밀크가 얼마 안 남았어요."
+                    "en": "Pretty smooth! Table 4 needs their check, and we're low on oat milk.",
+                    "ja": "かなり順調だよ！4番テーブルがお会計待ってて、あとオーツミルクがもうすぐ切れそう。",
+                    "ne": "राम्रै चलिरहेको छ! टेबल ४ लाई बिल चाहिएको छ, अनि ओट मिल्क पनि सकिन लाग्यो।",
+                    "zh": "挺顺的！4号桌要结账，另外燕麦奶快没了。",
+                    "ko": "꽤 순조로워요! 4번 테이블 계산서 달라고 하셨고, 오트 밀크가 얼마 안 남았어요."
                   }
                 },
                 {
@@ -664,14 +664,14 @@
               "prompts": [
                 {
                   "id": "l92-p-6",
-                  "en": "Copy is approved, banners await notes, and links are in the hand-off doc.",
-                  "spokenText": "Copy is approved, banners await notes, and links are in the hand-off doc.",
+                  "en": "Copy is approved, we're waiting on banner notes, and the links are in the hand-off doc.",
+                  "spokenText": "Copy is approved, we're waiting on banner notes, and the links are in the hand-off doc.",
                   "meaning": {
-                    "en": "Summarizing project status & action items cleanly",
-                    "ja": "原稿は承認済みで、バナーは修正コメント待ちです。必要なリンクは引き継ぎ資料にまとめてあります。",
-                    "ne": "टेक्स्ट एप्रुभ भइसक्यो, ब्यानरको फिडब्याक आउन बाँकी छ, अनि सबै लिङ्क ह्यान्डओभर डकुमेन्टमै राखिदिएको छु।",
-                    "zh": "文案已经定稿，横幅图还在等修改意见，相关链接全放在交接文档里了。",
-                    "ko": "카피는 승인 났고 배너는 피드백 대기 중이에요. 관련 링크는 전부 인수인계 문서에 넣어 뒀어요."
+                    "en": "Copy is approved, we're waiting on banner notes, and the links are in the hand-off doc.",
+                    "ja": "コピーは承認済みで、今バナーの修正コメント待ち、リンクは引き継ぎ資料にまとめてあります。",
+                    "ne": "कपी स्वीकृत भयो, ब्यानरको नोट्स कुर्दै छौँ, अनि लिङ्कहरू ह्यान्ड-अफ डकमा छन्।",
+                    "zh": "文案已经过审，现在等横幅的修改意见，相关链接都在交接文档里了。",
+                    "ko": "카피는 승인됐고, 배너 피드백 기다리는 중이고, 링크는 인수인계 문서에 다 넣어뒀어요."
                   }
                 },
                 {
@@ -690,14 +690,14 @@
               "replies": [
                 {
                   "id": "l92-r-11",
-                  "en": "Super clear - glad we're on the same page! I'll watch for banner notes.",
-                  "spokenText": "Super clear, glad we're on the same page! I'll watch for banner notes.",
+                  "en": "Super clear, thanks! I'll keep an eye out for the banner notes.",
+                  "spokenText": "Super clear, thanks! I'll keep an eye out for the banner notes.",
                   "meaning": {
-                    "en": "Summarizing project status & action items cleanly",
-                    "ja": "すごくわかりやすいです、認識がそろって安心しました！バナーの修正コメント、ちゃんとチェックしておきますね。",
-                    "ne": "एकदम क्लियर छ, अब दुवैजनालाई सबै प्रस्ट भयो! ब्यानरको फिडब्याक चाहिँ म हेर्दै गर्छु है।",
-                    "zh": "特别清楚，咱们信息都对齐了！横幅图的反馈我来盯着。",
-                    "ko": "완전 깔끔해요, 서로 진행 상황 잘 맞춰 둬서 다행이에요! 배너 피드백 오는지 지켜볼게요."
+                    "en": "Super clear, thanks! I'll keep an eye out for the banner notes.",
+                    "ja": "めっちゃわかりやすい、ありがとう！バナーのコメントが来たら見ておくね。",
+                    "ne": "एकदमै स्पष्ट छ, धन्यवाद! ब्यानरको नोट्स आउँछ कि भनेर नजर राख्छु है।",
+                    "zh": "非常清楚，谢谢！我留意着横幅那边的反馈。",
+                    "ko": "완전 깔끔하네요, 고마워요! 배너 피드백 오는지 잘 챙겨볼게요."
                   }
                 },
                 {
@@ -884,39 +884,39 @@
             {
               "id": "l92-c2-t1",
               "who": "Sabina",
-              "avatar": "maya",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Copy is approved, banners await notes, and links are in the hand-off doc.",
-              "spokenText": "Copy is approved, banners await notes, and links are in the hand-off doc.",
+              "en": "Copy is approved, we're waiting on banner notes, and the links are in the hand-off doc.",
+              "spokenText": "Copy is approved, we're waiting on banner notes, and the links are in the hand-off doc.",
               "highlights": [
-                "Copy is approved, banners await notes, and links are in the hand-off doc."
+                "hand-off doc"
               ],
+              "avatar": "maya",
               "meaning": {
-                "en": "Copy is approved, banners await notes, and links are in the hand-off doc.",
-                "ja": "原稿は承認済みで、バナーは修正コメント待ちです。必要なリンクは引き継ぎ資料にまとめてあります。",
-                "ne": "टेक्स्ट एप्रुभ भइसक्यो, ब्यानरको फिडब्याक आउन बाँकी छ, अनि सबै लिङ्क ह्यान्डओभर डकुमेन्टमै राखिदिएको छु।",
-                "zh": "文案已经定稿，横幅图还在等修改意见，相关链接全放在交接文档里了。",
-                "ko": "카피는 승인 났고 배너는 피드백 대기 중이에요. 관련 링크는 전부 인수인계 문서에 넣어 뒀어요."
+                "en": "Copy is approved, we're waiting on banner notes, and the links are in the hand-off doc.",
+                "ja": "コピーは承認済みで、バナーのコメント待ち。リンクは引き継ぎドキュメントに入れてあるよ。",
+                "ne": "कपी अप्रुभ भइसक्यो, ब्यानरको नोट्स आउन बाँकी छ, अनि लिङ्कहरू चाहिँ ह्यान्ड-अफ डकमा छन्।",
+                "zh": "文案已经过审了，现在等横幅的修改意见，链接都在交接文档里。",
+                "ko": "카피는 승인됐고, 배너 코멘트 기다리는 중이에요. 링크는 인수인계 문서에 있어요."
               }
             },
             {
               "id": "l92-c2-t2",
               "who": "Jake",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Super clear - glad we're on the same page! I'll watch for banner notes.",
-              "spokenText": "Super clear, glad we're on the same page! I'll watch for banner notes.",
+              "en": "Super clear, thanks! I'll keep an eye out for the banner notes.",
+              "spokenText": "Super clear, thanks! I'll keep an eye out for the banner notes.",
               "highlights": [
-                "on the same page"
+                "Super clear"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Super clear - glad we're on the same page! I'll watch for banner notes.",
-                "ja": "すごくわかりやすいです、認識がそろって安心しました！バナーの修正コメント、ちゃんとチェックしておきますね。",
-                "ne": "एकदम क्लियर छ, अब दुवैजनालाई सबै प्रस्ट भयो! ब्यानरको फिडब्याक चाहिँ म हेर्दै गर्छु है।",
-                "zh": "特别清楚，咱们信息都对齐了！横幅图的反馈我来盯着。",
-                "ko": "완전 깔끔해요, 서로 진행 상황 잘 맞춰 둬서 다행이에요! 배너 피드백 오는지 지켜볼게요."
+                "en": "Super clear, thanks! I'll keep an eye out for the banner notes.",
+                "ja": "すごく分かりやすい、ありがとう！バナーのコメント来たらすぐ見とくね。",
+                "ne": "एकदम प्रस्ट छ, धन्यवाद! ब्यानरको नोट्स आउनासाथ म हेरिहाल्छु।",
+                "zh": "太清楚了，谢谢！我会留意横幅那边的反馈的。",
+                "ko": "완전 깔끔하네요, 고마워요! 배너 코멘트 오는지 잘 살펴볼게요."
               }
             },
             {
@@ -965,8 +965,8 @@
   "practicePhrases": [
     {
       "id": "l92-p-1",
-      "en": "Hey Sabina, the deck link in your follow-up says access locked.",
-      "spokenText": "Hey Sabina, the deck link in your follow-up says access locked.",
+      "en": "Hey Sabina, the deck link in your follow-up says I need access.",
+      "spokenText": "Hey Sabina, the deck link in your follow-up says I need access.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Ah, good catch - my bad! Just fixed the permissions.",
@@ -975,24 +975,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Owning Mistakes",
-        "ja": "ミスへの対応",
-        "ne": "गल्ती स्विकार्ने",
-        "zh": "坦然认错",
-        "ko": "실수 인정하기"
+        "ja": "ミスの潔いリカバリー",
+        "ne": "गल्ती स्वीकार र सुधार",
+        "zh": "坦然认错与补救",
+        "ko": "실수 인정과 수습"
       },
       "contextCue": {
         "en": "Fixing a small slip-up right away - A breezy \"good catch - my bad!\" plus the instant fix is sized right for tiny everyday mix-ups.",
-        "ja": "小さなミスをその場で直す（小さなミスに日本語感覚で重く謝りすぎると、かえって相手を恐縮させてしまいます。日常のうっかりミスは、軽く \"good catch - my bad!\" と認めてすぐ直すくらいがちょうどいい温度感です。）",
-        "ne": "सानो गल्ती थाहा पाउनासाथ तुरुन्तै मिलाउँदा (यहाँ \"good catch - my bad!\" को अर्थ \"बेलैमा देखाइदिनुभयो, मेरो गल्ती भयो\" हो। सानो लिङ्क वा फाइलको गडबडीमा धेरै माफी मागिरहनुभन्दा हल्कासँग यति भनेर तुरुन्तै समाधान दिनुस्।)",
-        "zh": "小疏漏当场认领并马上改好（面对忘开权限这类小疏漏，没必要套用沉重的正式道歉；轻快说一句 \"good catch - my bad!\" 再马上把问题改好，在英文职场里分寸刚刚好。）",
-        "ko": "사소한 실수 바로 고치기 (한국어에서는 작은 착오에도 '죄송합니다'를 거듭 말하기 쉽지만, 영어권 직장에서는 가볍게 \"good catch - my bad!\"라고 인정하고 해결 사실만 덧붙이면 충분해요.)"
+        "ja": "ちょっとしたうっかりミスをその場ですぐ直す（日常のちょっとした取り違えには、重くならず軽やかに認めてすぐ直すのが一番スマートです。）",
+        "ne": "सानो भुललाई तुरुन्तै सच्याउँदा (दैनिक साना गल्तीमा \"ठीक पत्ता लगाउनुभयो - मेरो गल्ती!\" भन्दै तुरुन्तै सच्याउँदा सहज सुनिन्छ।)",
+        "zh": "当场快速修正小疏忽（面对日常小差错，轻松一句“幸亏你提醒，我的锅！”加上立刻修好最自然得体。）",
+        "ko": "사소한 실수를 그 자리에서 바로잡기 (일상의 사소한 착오에는 무겁지 않게 인정하고 바로 고치는 태도가 가장 산뜻해요.)"
       },
       "meaning": {
-        "en": "Fixing a small slip-up right away",
-        "ja": "サビーナさん、さっきのメッセージにあったスライド資料、アクセス制限がかかっているみたいです。",
-        "ne": "सबिना, हजुरले फलोअपमा पठाउनुभएको स्लाइडको लिङ्क त लक देखाइराको छ नि।",
-        "zh": "嘿 Sabina，你刚才那条跟进消息里的 PPT 链接显示没权限打开。",
-        "ko": "사비나 님, 아까 보내 주신 팔로업 메시지의 발표 자료 링크가 잠겨 있어요."
+        "en": "Hey Sabina, the deck link in your follow-up says I need access.",
+        "ja": "サビーナ、さっき送ってくれた資料のリンク、アクセス権が必要って出てるよ。",
+        "ne": "हे सबिना, तिम्रो फलो-अपमा भएको स्लाइडको लिङ्कले एक्सेस चाहिन्छ भन्छ त।",
+        "zh": "嗨萨比娜，你跟进邮件里发的演示文稿链接显示需要申请权限。",
+        "ko": "사비나, 아까 보내준 자료 링크 들어가 보니까 권한이 필요하다고 뜨네요."
       },
       "scene": "office-desk",
       "seed": 92,
@@ -1066,30 +1066,30 @@
     },
     {
       "id": "l92-r-2",
-      "en": "My catch - I sent the wrong link earlier, here's the updated one!",
-      "spokenText": "My catch, I sent the wrong link earlier, here's the updated one!",
+      "en": "Good catch, my bad! I sent the wrong file earlier, here's the updated one.",
+      "spokenText": "Good catch, my bad! I sent the wrong file earlier, here's the updated one.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Owning Mistakes",
-        "ja": "ミスへの対応",
-        "ne": "गल्ती स्विकार्ने",
-        "zh": "坦然认错",
-        "ko": "실수 인정하기"
+        "ja": "ミスの潔いリカバリー",
+        "ne": "गल्ती स्वीकार र सुधार",
+        "zh": "坦然认错与补救",
+        "ko": "실수 인정과 수습"
       },
       "contextCue": {
         "en": "When someone says \"Hey Sabina, the deck link in your follow-up says access locked.\" (A breezy \"good catch - my bad!\" plus the instant fix is sized right for tiny everyday mix-ups.)",
-        "ja": "「Hey Sabina, the deck link in your follow-up says access locked.」と言われたときの返事（小さなミスに日本語感覚で重く謝りすぎると、かえって相手を恐縮させてしまいます。日常のうっかりミスは、軽く \"good catch - my bad!\" と認めてすぐ直すくらいがちょうどいい温度感です。）",
-        "ne": "\"Hey Sabina, the deck link in your follow-up says access locked.\" भन्दा फर्काउने जवाफ (यहाँ \"good catch - my bad!\" को अर्थ \"बेलैमा देखाइदिनुभयो, मेरो गल्ती भयो\" हो। सानो लिङ्क वा फाइलको गडबडीमा धेरै माफी मागिरहनुभन्दा हल्कासँग यति भनेर तुरुन्तै समाधान दिनुस्।)",
-        "zh": "当对方说“Hey Sabina, the deck link in your follow-up says access locked.”时的回应（面对忘开权限这类小疏漏，没必要套用沉重的正式道歉；轻快说一句 \"good catch - my bad!\" 再马上把问题改好，在英文职场里分寸刚刚好。）",
-        "ko": "\"Hey Sabina, the deck link in your follow-up says access locked.\"라고 말을 걸어왔을 때의 대답 (한국어에서는 작은 착오에도 '죄송합니다'를 거듭 말하기 쉽지만, 영어권 직장에서는 가볍게 \"good catch - my bad!\"라고 인정하고 해결 사실만 덧붙이면 충분해요.)"
+        "ja": "「Hey Sabina, the deck link in your follow-up says access locked.」と言われたときの返事（日常のちょっとした取り違えには、重くならず軽やかに認めてすぐ直すのが一番スマートです。）",
+        "ne": "\"Hey Sabina, the deck link in your follow-up says access locked.\" भन्दा फर्काउने जवाफ (दैनिक साना गल्तीमा \"ठीक पत्ता लगाउनुभयो - मेरो गल्ती!\" भन्दै तुरुन्तै सच्याउँदा सहज सुनिन्छ।)",
+        "zh": "当对方说“Hey Sabina, the deck link in your follow-up says access locked.”时的回应（面对日常小差错，轻松一句“幸亏你提醒，我的锅！”加上立刻修好最自然得体。）",
+        "ko": "\"Hey Sabina, the deck link in your follow-up says access locked.\"라고 말을 걸어왔을 때의 대답 (일상의 사소한 착오에는 무겁지 않게 인정하고 바로 고치는 태도가 가장 산뜻해요.)"
       },
       "meaning": {
-        "en": "Fixing a small slip-up right away",
-        "ja": "すみません、さっき別のリンクを送ってしまいました！こちらが最新版です。",
-        "ne": "मेरो गल्ती भयो है, अघि अर्कै लिङ्क गएछ, यो चाहिँ अपडेट गरेको लिङ्क हो!",
-        "zh": "是我的疏忽，刚才链接发错了，这个是最新的！",
-        "ko": "아, 제 실수예요! 아까 잘못된 링크를 보냈네요, 최신 링크 여기 있어요!"
+        "en": "Good catch, my bad! I sent the wrong file earlier, here's the updated one.",
+        "ja": "指摘ありがとう、ごめん！さっき違うファイル送っちゃってて、こっちが最新版だよ。",
+        "ne": "राम्रो समात्यौ, मेरो गल्ती भयो! अघि अर्कै फाइल पठाएछु, ल यो अपडेट गरेको चाहिँ यहाँ छ।",
+        "zh": "幸好你提醒，我的锅！刚才发错文件了，这是更新后的版本。",
+        "ko": "잘 짚어주셨어요, 제 실수네요! 아까 잘못된 파일을 보냈더라고요, 여기 수정된 버전이에요."
       },
       "scene": "office-desk",
       "seed": 95,
@@ -1101,8 +1101,8 @@
       "spokenText": "Wait, why did the test email go out to the live list?",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "That was on me - I paused the send and locked test mode.",
-        "spokenText": "That was on me, I paused the send and locked test mode."
+        "en": "That was on me. I paused the send and turned test mode back on.",
+        "spokenText": "That was on me. I paused the send and turned test mode back on."
       },
       "sectionNumber": "01",
       "sectionLabel": {
@@ -1132,30 +1132,30 @@
     },
     {
       "id": "l92-r-3",
-      "en": "That was on me - I paused the send and locked test mode.",
-      "spokenText": "That was on me, I paused the send and locked test mode.",
+      "en": "That was on me. I paused the send and turned test mode back on.",
+      "spokenText": "That was on me. I paused the send and turned test mode back on.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Owning Mistakes",
-        "ja": "ミスへの対応",
-        "ne": "गल्ती स्विकार्ने",
-        "zh": "坦然认错",
-        "ko": "실수 인정하기"
+        "ja": "ミスの潔いリカバリー",
+        "ne": "गल्ती स्वीकार र सुधार",
+        "zh": "坦然认错与补救",
+        "ko": "실수 인정과 수습"
       },
       "contextCue": {
         "en": "When someone says \"Wait, why did the test email go out to the live list?\" (Long stories explaining why sound defensive. A crisp three-beat reply (\"That was on me -> immediate fix -> going forward, I'll...\") rebuilds trust immediately.)",
-        "ja": "「Wait, why did the test email go out to the live list?」と言われたときの返事（原因を長々と説明すると英語では言い訳っぽく聞こえがちです。\"That was on me -> immediate fix -> going forward, I'll...\" の3拍子で端的に伝えるほうが、信頼をすぐ取り戻せます。）",
-        "ne": "\"Wait, why did the test email go out to the live list?\" भन्दा फर्काउने जवाफ (म्यानेजर वा टिम लिडसँग ठूलो गल्तीमा \"my bad\" अलि हल्का सुनिन्छ, अनि किन गल्ती भयो भनेर लामो कथा सुनाउँदा उल्टै बहाना जस्तो लाग्छ। बरु \"That was on me -> immediate fix -> going forward, I'll...\" को यो तीन चरणमा छोटो जवाफ दिनुस्।)",
-        "zh": "当对方说“Wait, why did the test email go out to the live list?”时的回应（一上来长篇大论解释“当时为什么会这样”，在英文职场里很像辩解甩锅；直接套用 3 步公式 \"That was on me -> immediate fix -> going forward, I'll...\"，能最快把信任拉回来。）",
-        "ko": "\"Wait, why did the test email go out to the live list?\"라고 말을 걸어왔을 때의 대답 (실수한 배경을 길게 설명하면 한국어에서는 성실한 해명 같아도 영어에서는 변명처럼 들리기 쉬워요. \"That was on me -> immediate fix -> going forward, I'll...\" 순서로 짧게 정리해야 신뢰를 가장 빨리 회복해요.)"
+        "ja": "「Wait, why did the test email go out to the live list?」と言われたときの返事（「なぜミスしたか」を長々話すと言い訳に聞こえます。「認める・修正済み・今後はこう防ぐ」の3段階で即座に信頼が戻ります。）",
+        "ne": "\"Wait, why did the test email go out to the live list?\" भन्दा फर्काउने जवाफ (लामो कारण सुनाउँदा बहाना जस्तो सुनिन्छ; 'मेरो गल्ती -> सच्याएँ -> अबदेखि रोक्छु' को तीन-बुँदे शैलीले तुरुन्त विश्वास जित्छ।)",
+        "zh": "当对方说“Wait, why did the test email go out to the live list?”时的回应（长篇解释原因容易像辩解；用“认领、补救、今后如何防错”三步干脆回应最能立刻赢回信任。）",
+        "ko": "\"Wait, why did the test email go out to the live list?\"라고 말을 걸어왔을 때의 대답 (이유를 길게 늘어놓으면 변명처럼 들려요. '인정 -> 해결 -> 앞으로의 예방책' 3단으로 답하면 신뢰가 바로 회복돼요.)"
       },
       "meaning": {
-        "en": "Owning a bigger error (Own It + Fix + Prevention)",
-        "ja": "すみません、私のミスです。配信を一時停止して、テストモードにロックしました。",
-        "ne": "त्यो मेरै गल्ती भयो। मैले इमेल जान तुरुन्तै रोकेर टेस्ट मोडमै लक गरिसकेँ।",
-        "zh": "这是我的责任，我已经暂停发送，并锁定了测试模式。",
-        "ko": "제 실수예요. 바로 발송 멈추고 테스트 모드로 잠가 뒀어요."
+        "en": "That was on me. I paused the send and turned test mode back on.",
+        "ja": "完全に私のミスです。配信を一時停止して、テストモードに戻しました。",
+        "ne": "त्यो मेरै गल्ती थियो। मैले पठाउने काम रोकेर टेस्ट मोड फेरि अन गरेँ।",
+        "zh": "这是我的失误，我已经暂停发送，把测试模式重新打开了。",
+        "ko": "제 실수였습니다. 발송 중지하고 테스트 모드로 다시 돌려놨어요."
       },
       "scene": "office-desk",
       "seed": 97,
@@ -1163,30 +1163,30 @@
     },
     {
       "id": "l92-r-4",
-      "en": "Going forward, I'll test every link in an incognito tab first.",
-      "spokenText": "Going forward, I'll test every link in an incognito tab first.",
+      "en": "Going forward, I'll double-check the recipient list before hitting send.",
+      "spokenText": "Going forward, I'll double-check the recipient list before hitting send.",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Owning Mistakes",
-        "ja": "ミスへの対応",
-        "ne": "गल्ती स्विकार्ने",
-        "zh": "坦然认错",
-        "ko": "실수 인정하기"
+        "ja": "ミスの潔いリカバリー",
+        "ne": "गल्ती स्वीकार र सुधार",
+        "zh": "坦然认错与补救",
+        "ko": "실수 인정과 수습"
       },
       "contextCue": {
         "en": "When someone says \"Wait, why did the test email go out to the live list?\" (Long stories explaining why sound defensive. A crisp three-beat reply (\"That was on me -> immediate fix -> going forward, I'll...\") rebuilds trust immediately.)",
-        "ja": "「Wait, why did the test email go out to the live list?」と言われたときの返事（原因を長々と説明すると英語では言い訳っぽく聞こえがちです。\"That was on me -> immediate fix -> going forward, I'll...\" の3拍子で端的に伝えるほうが、信頼をすぐ取り戻せます。）",
-        "ne": "\"Wait, why did the test email go out to the live list?\" भन्दा फर्काउने जवाफ (म्यानेजर वा टिम लिडसँग ठूलो गल्तीमा \"my bad\" अलि हल्का सुनिन्छ, अनि किन गल्ती भयो भनेर लामो कथा सुनाउँदा उल्टै बहाना जस्तो लाग्छ। बरु \"That was on me -> immediate fix -> going forward, I'll...\" को यो तीन चरणमा छोटो जवाफ दिनुस्।)",
-        "zh": "当对方说“Wait, why did the test email go out to the live list?”时的回应（一上来长篇大论解释“当时为什么会这样”，在英文职场里很像辩解甩锅；直接套用 3 步公式 \"That was on me -> immediate fix -> going forward, I'll...\"，能最快把信任拉回来。）",
-        "ko": "\"Wait, why did the test email go out to the live list?\"라고 말을 걸어왔을 때의 대답 (실수한 배경을 길게 설명하면 한국어에서는 성실한 해명 같아도 영어에서는 변명처럼 들리기 쉬워요. \"That was on me -> immediate fix -> going forward, I'll...\" 순서로 짧게 정리해야 신뢰를 가장 빨리 회복해요.)"
+        "ja": "「Wait, why did the test email go out to the live list?」と言われたときの返事（「なぜミスしたか」を長々話すと言い訳に聞こえます。「認める・修正済み・今後はこう防ぐ」の3段階で即座に信頼が戻ります。）",
+        "ne": "\"Wait, why did the test email go out to the live list?\" भन्दा फर्काउने जवाफ (लामो कारण सुनाउँदा बहाना जस्तो सुनिन्छ; 'मेरो गल्ती -> सच्याएँ -> अबदेखि रोक्छु' को तीन-बुँदे शैलीले तुरुन्त विश्वास जित्छ।)",
+        "zh": "当对方说“Wait, why did the test email go out to the live list?”时的回应（长篇解释原因容易像辩解；用“认领、补救、今后如何防错”三步干脆回应最能立刻赢回信任。）",
+        "ko": "\"Wait, why did the test email go out to the live list?\"라고 말을 걸어왔을 때의 대답 (이유를 길게 늘어놓으면 변명처럼 들려요. '인정 -> 해결 -> 앞으로의 예방책' 3단으로 답하면 신뢰가 바로 회복돼요.)"
       },
       "meaning": {
-        "en": "Owning a bigger error (Own It + Fix + Prevention)",
-        "ja": "今後は、先にシークレットタブですべてのリンクを確認するようにします。",
-        "ne": "अबदेखि हरेक लिङ्क पहिले प्राइभेट (इन्कोग्निटो) ट्याबमा टेस्ट गरेर मात्रै पठाउँछु।",
-        "zh": "以后每条链接我都会先用无痕窗口测一遍。",
-        "ko": "앞으로는 모든 링크를 시크릿 창에서 먼저 테스트해 볼게요."
+        "en": "Going forward, I'll double-check the recipient list before hitting send.",
+        "ja": "今後は送信ボタンを押す前に、宛先リストを二重チェックするようにします。",
+        "ne": "अबदेखि सेन्ड थिच्नुअघि प्राप्तकर्ताको लिस्ट दोहोर्‍याएर जाँच्नेछु।",
+        "zh": "以后点发送前，我一定会再三核对收件人名单。",
+        "ko": "앞으로는 전송 누르기 전에 수신자 목록을 두 번씩 꼭 확인할게요."
       },
       "scene": "office-desk",
       "seed": 98,
@@ -1287,30 +1287,30 @@
     },
     {
       "id": "l92-r-6",
-      "en": "No stress at all, easy fix - thanks for catching it fast!",
-      "spokenText": "No stress at all, easy fix, thanks for catching it fast!",
+      "en": "No stress at all, easy fix. Thanks for fixing it so fast!",
+      "spokenText": "No stress at all, easy fix. Thanks for fixing it so fast!",
       "practiceKind": "phrase",
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Owning Mistakes",
-        "ja": "ミスへの対応",
-        "ne": "गल्ती स्विकार्ने",
-        "zh": "坦然认错",
-        "ko": "실수 인정하기"
+        "ja": "ミスの潔いリカバリー",
+        "ne": "गल्ती स्वीकार र सुधार",
+        "zh": "坦然认错与补救",
+        "ko": "실수 인정과 수습"
       },
       "contextCue": {
         "en": "When someone says \"Ah, good catch - my bad! Just fixed the permissions.\" (Warm reassurance keeps team culture safe so teammates own small errors openly instead of hiding them.)",
-        "ja": "「Ah, good catch - my bad! Just fixed the permissions.」と言われたときの返事（\"No stress at all\" のように温かく受け止めて感謝をひとこと添えると、職場の空気がやわらぎます。こう返してもらえると、同僚も小さなミスを隠さずすぐ共有しやすくなります。）",
-        "ne": "\"Ah, good catch - my bad! Just fixed the permissions.\" भन्दा फर्काउने जवाफ (कसैले आफ्नो गल्ती तुरुन्तै सुधारेको बेला \"No stress at all\" वा \"All good\" जस्ता हल्का र सहज जवाफ दिनुस्। यसो गर्दा टिममा डर हुँदैन, अनि अरूले पनि सानो गल्ती लुकाउनुको साटो खुलस्त भन्न थाल्छन्।)",
-        "zh": "当对方说“Ah, good catch - my bad! Just fixed the permissions.”时的回应（对方认错并改好后，别只冷冰冰回个“好的”；用一句温和的安抚接住，大家以后出了小差错才敢第一时间说出来，不会藏着掖着。）",
-        "ko": "\"Ah, good catch - my bad! Just fixed the permissions.\"라고 말을 걸어왔을 때의 대답 (동료가 실수를 빠르게 고쳤을 때 '확인했어요'로만 끝내기보다 따뜻하게 한마디 건네 보세요. 작은 실수를 숨기지 않고 솔직하게 공유하는 건강한 팀 분위기를 만드는 데 큰 힘이 돼요.)"
+        "ja": "「Ah, good catch - my bad! Just fixed the permissions.」と言われたときの返事（「全然気にしないで！」と温かく返すと、ミスを隠さず共有できる安全なチーム文化が作れます。）",
+        "ne": "\"Ah, good catch - my bad! Just fixed the permissions.\" भन्दा फर्काउने जवाफ (\"कत्ति तनाव नलेऊ\" भन्दा टिमको माहोल सुरक्षित रहन्छ र कसैले गल्ती लुकाउँदैनन्।)",
+        "zh": "当对方说“Ah, good catch - my bad! Just fixed the permissions.”时的回应（温和宽慰能让团队氛围保持安全包容，大家以后也敢及时认领问题。）",
+        "ko": "\"Ah, good catch - my bad! Just fixed the permissions.\"라고 말을 걸어왔을 때의 대답 (따뜻하게 받아주면 실수를 숨기지 않고 빠르게 공유하는 건강한 팀 문화가 유지돼요.)"
       },
       "meaning": {
-        "en": "Reassuring a coworker who owns an error",
-        "ja": "全然気にしないでください、簡単に直せることですし。すぐ対応してくれてありがとうございます！",
-        "ne": "केही टेन्सन नलिनुस् न, सानो कुरा त हो। छिट्टै मिलाइदिनुभएकोमा थ्याङ्क्स है!",
-        "zh": "完全别放在心上，小问题一改就好，谢谢你处理得这么快！",
-        "ko": "전혀 신경 쓰지 마세요, 금방 고치는 건데요! 빨리 처리해 주셔서 감사해요!"
+        "en": "No stress at all, easy fix. Thanks for fixing it so fast!",
+        "ja": "全然気にしないで、すぐ直せることだし。こんなに早く対応してくれてありがとう！",
+        "ne": "केही चिन्ता नलिनुस्, सजिलै मिल्ने कुरा हो। यति छिटो मिलाइदिनुभएकोमा धन्यवाद!",
+        "zh": "没事没事，很好解决的。谢谢你这么快就搞定了！",
+        "ko": "전혀 신경 쓰지 마세요, 금방 고치는 건데요 뭐. 이렇게 빨리 해결해 줘서 고마워요!"
       },
       "scene": "office-desk",
       "seed": 102,
@@ -1415,30 +1415,30 @@
     },
     {
       "id": "l92-r-9",
-      "en": "Pretty smooth! Table 4 needs checks, and we're low on oat milk.",
-      "spokenText": "Pretty smooth! Table four needs checks, and we're low on oat milk.",
+      "en": "Pretty smooth! Table 4 needs their check, and we're low on oat milk.",
+      "spokenText": "Pretty smooth! Table 4 needs their check, and we're low on oat milk.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Clean Hand-Offs",
-        "ja": "業務の引き継ぎ",
-        "ne": "काम बुझाउने",
-        "zh": "清晰交接",
+        "ja": "すっきりした引き継ぎ",
+        "ne": "सफा ह्यान्ड-अफ",
+        "zh": "利落工作交接",
         "ko": "깔끔한 인수인계"
       },
       "contextCue": {
         "en": "When someone says \"Hey, I'm clocking in now - anything I should know before you head out?\" (Covering Done + Open + Watch For in one breath keeps the incoming shift from getting blindsided.)",
-        "ja": "「Hey, I'm clocking in now - anything I should know before you head out?」と言われたときの返事（「完了したこと・残っている作業・気をつけること」の3点を一気に共有すると、次の担当者が現場で慌てずに済みます。「あとはお願いします」だけで終わらせないのが英語流です。）",
-        "ne": "\"Hey, I'm clocking in now - anything I should know before you head out?\" भन्दा फर्काउने जवाफ (शिफ्ट बुझाउँदा \"के सकियो + के बाँकी छ + केमा ध्यान दिने\" भन्ने तीन कुरा एकैपटकमा भन्दिनुस्। यहाँ \"clocking in\" भन्नाले शिफ्ट सुरु गर्नु हो, अनि \"register\" ले काउन्टरको बिलिङ मेसिन बुझाउँछ।)",
-        "zh": "当对方说“Hey, I'm clocking in now - anything I should know before you head out?”时的回应（交班别只扔一句“一切正常”，按“已完成、待处理、要留意”的顺序一次交代完，接班的人心里有底，才不会措手不及。）",
-        "ko": "\"Hey, I'm clocking in now - anything I should know before you head out?\"라고 말을 걸어왔을 때의 대답 (교대 직전에는 '별일 없어요'라고 뭉뚱그리기보다, 끝낸 일과 남은 주문, 말썽인 기기처럼 당장 신경 써야 할 부분부터 알려 주세요. 딱 30초 브리핑만으로도 다음 근무자가 매장에서 당황할 일을 막을 수 있어요.)"
+        "ja": "「Hey, I'm clocking in now - anything I should know before you head out?」と言われたときの返事（「完了・進行中・注意点（機器の不調など）」をひと息で伝えると、次の担当者が慌てずに済みます。）",
+        "ne": "\"Hey, I'm clocking in now - anything I should know before you head out?\" भन्दा फर्काउने जवाफ (\"सकिएको काम + बाँकी काम + ध्यान दिनुपर्ने कुरा\" एकै सासमा बताउँदा आउने साथीलाई सजिलो हुन्छ।)",
+        "zh": "当对方说“Hey, I'm clocking in now - anything I should know before you head out?”时的回应（一口气交代“已完成 + 待处理 + 留意点”，能让接班同事立刻无缝上手。）",
+        "ko": "\"Hey, I'm clocking in now - anything I should know before you head out?\"라고 말을 걸어왔을 때의 대답 ('완료 + 대기 + 주의사항'을 한 호흡에 전하면 다음 근무자가 당황하지 않아요.)"
       },
       "meaning": {
-        "en": "Giving a 30-second shift hand-off",
-        "ja": "今のところ順調ですよ！4番テーブルがお会計待ちなのと、オーツミルクが残り少ないです。",
-        "ne": "सबै राम्रै चलिराछ! टेबल ४ को बिल दिन बाँकी छ, अनि ओट मिल्क नि सकिन लाग्यो।",
-        "zh": "挺顺的！4 号桌要结账了，另外燕麦奶快见底了。",
-        "ko": "대체로 순조로워요! 4번 테이블 계산 도와드려야 하고, 오트 밀크가 얼마 안 남았어요."
+        "en": "Pretty smooth! Table 4 needs their check, and we're low on oat milk.",
+        "ja": "かなり順調だよ！4番テーブルがお会計待ってて、あとオーツミルクがもうすぐ切れそう。",
+        "ne": "राम्रै चलिरहेको छ! टेबल ४ लाई बिल चाहिएको छ, अनि ओट मिल्क पनि सकिन लाग्यो।",
+        "zh": "挺顺的！4号桌要结账，另外燕麦奶快没了。",
+        "ko": "꽤 순조로워요! 4번 테이블 계산서 달라고 하셨고, 오트 밀크가 얼마 안 남았어요."
       },
       "scene": "office-desk",
       "seed": 106,
@@ -1477,34 +1477,34 @@
     },
     {
       "id": "l92-p-6",
-      "en": "Copy is approved, banners await notes, and links are in the hand-off doc.",
-      "spokenText": "Copy is approved, banners await notes, and links are in the hand-off doc.",
+      "en": "Copy is approved, we're waiting on banner notes, and the links are in the hand-off doc.",
+      "spokenText": "Copy is approved, we're waiting on banner notes, and the links are in the hand-off doc.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Super clear - glad we're on the same page! I'll watch for banner notes.",
-        "spokenText": "Super clear, glad we're on the same page! I'll watch for banner notes."
+        "en": "Super clear, thanks! I'll keep an eye out for the banner notes.",
+        "spokenText": "Super clear, thanks! I'll keep an eye out for the banner notes."
       },
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Clean Hand-Offs",
-        "ja": "業務の引き継ぎ",
-        "ne": "काम बुझाउने",
-        "zh": "清晰交接",
+        "ja": "すっきりした引き継ぎ",
+        "ne": "सफा ह्यान्ड-अफ",
+        "zh": "利落工作交接",
         "ko": "깔끔한 인수인계"
       },
       "contextCue": {
         "en": "Summarizing project status & action items cleanly - Putting all links and open action items in one hand-off doc stops teammates from digging through chat history.",
-        "ja": "案件の進捗と残タスクをまとめる（リンクや未完了タスクを1つの資料に集約しておくと、同僚がチャット履歴をさかのぼる手間が省けます。\"on the same page\" は「お互いの認識をそろえる」ときの定番表現です。）",
-        "ne": "प्रोजेक्टको अवस्था र बाँकी काम छोटकरीमा बुझाउँदा (सबै लिङ्क र बाँकी काम एउटै ह्यान्डओभर डकुमेन्टमा राख्दा सहकर्मीले पुरानो च्याट खोज्दै हैरान हुनुपर्दैन। अनि अङ्ग्रेजीमा \"on the same page\" भन्नाले दुवैजनाको बुझाइ एउटै र प्रस्ट हुनु भन्ने अर्थ लाग्छ।)",
-        "zh": "简明梳理项目进度与待办事项（英文里 \"on the same page\" 指的是“信息对齐、步调一致”；把链接和待办集中写进同一份交接文档，就能省去同事回头翻聊天记录的麻烦。）",
-        "ko": "프로젝트 현황과 할 일 요약하기 (관련 링크와 남은 할 일을 문서 한 곳에 모아 두면 동료가 메신저 대화창을 뒤적일 필요가 없어요. 여기서 \"on the same page\"는 '서로 상황을 똑같이 이해하고 있다'는 뜻으로 협업할 때 정말 자주 쓰여요.)"
+        "ja": "案件のステータス・アクションアイテム・資料リンクを一言でまとめる（関連リンクと残タスクを引き継ぎ資料1つに集約しておくと、同僚が過去ログを探す手間が省けます。）",
+        "ne": "प्रोजेक्टको हालको अवस्था, बाँकी काम र लिंकहरू एकै वाक्यमा बुझाउँदा (सबै लिंक र बाँकी काम एउटै डकमा राखिदिँदा साथीले पुराना म्यासेज खोतल्नुपर्दैन।)",
+        "zh": "一句话概括项目最新进展、待办事项与交接文档位置（把所有链接和待办汇总进一份交接文档，同事就不用到处翻聊天记录了。）",
+        "ko": "프로젝트 진행 현황, 실행 과제, 링크 위치를 한 문장으로 인수인계하기 (모든 링크와 남은 과제를 인수인계 문서 하나에 모아두면 동료가 채팅창을 뒤질 필요가 없어요.)"
       },
       "meaning": {
-        "en": "Summarizing project status & action items cleanly",
-        "ja": "原稿は承認済みで、バナーは修正コメント待ちです。必要なリンクは引き継ぎ資料にまとめてあります。",
-        "ne": "टेक्स्ट एप्रुभ भइसक्यो, ब्यानरको फिडब्याक आउन बाँकी छ, अनि सबै लिङ्क ह्यान्डओभर डकुमेन्टमै राखिदिएको छु।",
-        "zh": "文案已经定稿，横幅图还在等修改意见，相关链接全放在交接文档里了。",
-        "ko": "카피는 승인 났고 배너는 피드백 대기 중이에요. 관련 링크는 전부 인수인계 문서에 넣어 뒀어요."
+        "en": "Copy is approved, we're waiting on banner notes, and the links are in the hand-off doc.",
+        "ja": "コピーは承認済みで、今バナーの修正コメント待ち、リンクは引き継ぎ資料にまとめてあります。",
+        "ne": "कपी स्वीकृत भयो, ब्यानरको नोट्स कुर्दै छौँ, अनि लिङ्कहरू ह्यान्ड-अफ डकमा छन्।",
+        "zh": "文案已经过审，现在等横幅的修改意见，相关链接都在交接文档里了。",
+        "ko": "카피는 승인됐고, 배너 피드백 기다리는 중이고, 링크는 인수인계 문서에 다 넣어뒀어요."
       },
       "scene": "office-desk",
       "seed": 108,
@@ -1516,8 +1516,8 @@
       "spokenText": "Every open action item is in the doc so we stay on the same page.",
       "practiceKind": "phrase",
       "coupledReply": {
-        "en": "Super clear - glad we're on the same page! I'll watch for banner notes.",
-        "spokenText": "Super clear, glad we're on the same page! I'll watch for banner notes."
+        "en": "Super clear, thanks! I'll keep an eye out for the banner notes.",
+        "spokenText": "Super clear, thanks! I'll keep an eye out for the banner notes."
       },
       "sectionNumber": "02",
       "sectionLabel": {
@@ -1547,30 +1547,30 @@
     },
     {
       "id": "l92-r-11",
-      "en": "Super clear - glad we're on the same page! I'll watch for banner notes.",
-      "spokenText": "Super clear, glad we're on the same page! I'll watch for banner notes.",
+      "en": "Super clear, thanks! I'll keep an eye out for the banner notes.",
+      "spokenText": "Super clear, thanks! I'll keep an eye out for the banner notes.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Clean Hand-Offs",
-        "ja": "業務の引き継ぎ",
-        "ne": "काम बुझाउने",
-        "zh": "清晰交接",
+        "ja": "すっきりした引き継ぎ",
+        "ne": "सफा ह्यान्ड-अफ",
+        "zh": "利落工作交接",
         "ko": "깔끔한 인수인계"
       },
       "contextCue": {
         "en": "When someone says \"Copy is approved, banners await notes, and links are in the hand-off doc.\" (Putting all links and open action items in one hand-off doc stops teammates from digging through chat history.)",
-        "ja": "「Copy is approved, banners await notes, and links are in the hand-off doc.」と言われたときの返事（リンクや未完了タスクを1つの資料に集約しておくと、同僚がチャット履歴をさかのぼる手間が省けます。\"on the same page\" は「お互いの認識をそろえる」ときの定番表現です。）",
-        "ne": "\"Copy is approved, banners await notes, and links are in the hand-off doc.\" भन्दा फर्काउने जवाफ (सबै लिङ्क र बाँकी काम एउटै ह्यान्डओभर डकुमेन्टमा राख्दा सहकर्मीले पुरानो च्याट खोज्दै हैरान हुनुपर्दैन। अनि अङ्ग्रेजीमा \"on the same page\" भन्नाले दुवैजनाको बुझाइ एउटै र प्रस्ट हुनु भन्ने अर्थ लाग्छ।)",
-        "zh": "当对方说“Copy is approved, banners await notes, and links are in the hand-off doc.”时的回应（英文里 \"on the same page\" 指的是“信息对齐、步调一致”；把链接和待办集中写进同一份交接文档，就能省去同事回头翻聊天记录的麻烦。）",
-        "ko": "\"Copy is approved, banners await notes, and links are in the hand-off doc.\"라고 말을 걸어왔을 때의 대답 (관련 링크와 남은 할 일을 문서 한 곳에 모아 두면 동료가 메신저 대화창을 뒤적일 필요가 없어요. 여기서 \"on the same page\"는 '서로 상황을 똑같이 이해하고 있다'는 뜻으로 협업할 때 정말 자주 쓰여요.)"
+        "ja": "「Copy is approved, banners await notes, and links are in the hand-off doc.」と言われたときの返事（関連リンクと残タスクを引き継ぎ資料1つに集約しておくと、同僚が過去ログを探す手間が省けます。）",
+        "ne": "\"Copy is approved, banners await notes, and links are in the hand-off doc.\" भन्दा फर्काउने जवाफ (सबै लिंक र बाँकी काम एउटै डकमा राखिदिँदा साथीले पुराना म्यासेज खोतल्नुपर्दैन।)",
+        "zh": "当对方说“Copy is approved, banners await notes, and links are in the hand-off doc.”时的回应（把所有链接和待办汇总进一份交接文档，同事就不用到处翻聊天记录了。）",
+        "ko": "\"Copy is approved, banners await notes, and links are in the hand-off doc.\"라고 말을 걸어왔을 때의 대답 (모든 링크와 남은 과제를 인수인계 문서 하나에 모아두면 동료가 채팅창을 뒤질 필요가 없어요.)"
       },
       "meaning": {
-        "en": "Summarizing project status & action items cleanly",
-        "ja": "すごくわかりやすいです、認識がそろって安心しました！バナーの修正コメント、ちゃんとチェックしておきますね。",
-        "ne": "एकदम क्लियर छ, अब दुवैजनालाई सबै प्रस्ट भयो! ब्यानरको फिडब्याक चाहिँ म हेर्दै गर्छु है।",
-        "zh": "特别清楚，咱们信息都对齐了！横幅图的反馈我来盯着。",
-        "ko": "완전 깔끔해요, 서로 진행 상황 잘 맞춰 둬서 다행이에요! 배너 피드백 오는지 지켜볼게요."
+        "en": "Super clear, thanks! I'll keep an eye out for the banner notes.",
+        "ja": "めっちゃわかりやすい、ありがとう！バナーのコメントが来たら見ておくね。",
+        "ne": "एकदमै स्पष्ट छ, धन्यवाद! ब्यानरको नोट्स आउँछ कि भनेर नजर राख्छु है।",
+        "zh": "非常清楚，谢谢！我留意着横幅那边的反馈。",
+        "ko": "완전 깔끔하네요, 고마워요! 배너 피드백 오는지 잘 챙겨볼게요."
       },
       "scene": "office-desk",
       "seed": 110,
@@ -1782,7 +1782,7 @@
         "ko": "동료가 \"Hey, I think the file you attached is last month's version?\"라고 메시지를 보냈어요. 사소한 실수를 가볍게 인정하고 바로 수정본을 건네려면 어떻게 답할까요?"
       },
       "options": [
-        "Ah, good catch - my bad! I sent the wrong link, here's the updated one.",
+        "Ah, good catch, my bad! I attached the wrong file, here's the updated one.",
         "No, you must have clicked the wrong thing on your computer.",
         "I am the worst employee in history, please forgive me forever.",
         "Ignore the message and hope they find the file themselves."
@@ -1857,7 +1857,7 @@
         "Make sure you never do that again.",
         "That wasted two whole minutes of my morning.",
         "I am reporting this to HR.",
-        "No stress at all, easy fix - thanks for catching it fast!"
+        "No stress at all, easy fix. Thanks for fixing it so fast!"
       ],
       "correctIndex": 3,
       "explanation": {

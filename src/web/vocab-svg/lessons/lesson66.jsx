@@ -1,4 +1,7 @@
 import React from 'react'
+import RoutineCanvas from '../routine04/RoutineCanvas'
+import {Television66Context,television66Terms} from './Television66Context'
+import {television66Motion} from './television66Motion'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -2690,5 +2693,8 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of television66Terms) LESSON_VECTORS[term]=()=> <Television66Context term={term}/>
+for (const [term,scene] of Object.entries(television66Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

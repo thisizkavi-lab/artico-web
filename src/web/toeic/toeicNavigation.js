@@ -3,39 +3,33 @@ export const TOEIC_BASE = '/application/tests/toeic'
 export const TOEIC_SECTIONS = [
   {
     id: 'overview',
-    title: 'Everything about TOEIC',
-    jaTitle: 'TOEIC L&R の全体像',
-    icon: 'compass',
-    tone: 'blue',
-    summary: '7-part format, 75-minute Reading pacing, score bands, Public vs. IP Online formats, and Japan test-day rules.',
-    jaSummary: '7パート構成、リーディング75分の時間配分、目標スコア目安、公開テストとIPオンラインの違い、当日の注意点。',
+    title: 'Test Guide',
+    jaTitle: 'テストガイド',
+    shortTitle: 'Test Guide',
   },
   {
     id: 'listening',
     title: 'Listening',
-    jaTitle: 'リスニング (Parts 1-4)',
-    icon: 'ear',
-    tone: 'blue',
-    summary: 'Parts 1-4 · 100 questions in ~45 minutes across US, UK, Canadian, and Australian workplace voices.',
-    jaSummary: 'Part 1-4 (100問・約45分) · 4か国発音・音声変化・間接応答・図表問題・話者の意図を実戦形式で練習。',
+    jaTitle: 'リスニング',
+    shortTitle: 'Listening',
+    summary: 'Parts 1-4 · 100 questions · ~45 min · US, UK, CA & AU accents',
+    jaSummary: 'Part 1-4 · 100問 · 約45分 · 米・英・加・豪の4アクセント',
   },
   {
     id: 'reading',
     title: 'Reading',
-    jaTitle: 'リーディング (Parts 5-7)',
-    icon: 'book',
-    tone: 'blue',
-    summary: 'Parts 5-7 · 100 questions in 75 minutes covering fast grammar, text completion, and workplace passages.',
-    jaSummary: 'Part 5-7 (100問・75分) · 短文穴埋め・文挿入・ビジネスメールやチャットなど複数文書の読解と時間配分。',
+    jaTitle: 'リーディング',
+    shortTitle: 'Reading',
+    summary: 'Parts 5-7 · 100 questions · 75 min · Grammar, cohesion & multi-document synthesis',
+    jaSummary: 'Part 5-7 · 100問 · 75分 · 文法・文脈・複数文書の照合',
   },
   {
     id: 'mocks',
     title: 'Mock Tests',
-    jaTitle: '模擬試験 (Mock Tests)',
-    icon: 'clock',
-    tone: 'blue',
-    summary: 'Full 200-question exam and 100-question section mocks with single-play audio and a digital OMR sheet.',
-    jaSummary: '日本の公開テスト（1回再生・書き込み禁止・マークシート）に準拠した200問フル模試とセクション別模試。',
+    jaTitle: '模擬試験',
+    shortTitle: 'Mocks',
+    summary: 'Unseen 200-question full tests and section tests with strict single-play audio and 75-minute Reading clock',
+    jaSummary: '未見の200問フル模試とセクション別模試（1回再生音声・75分タイマー）',
   },
 ]
 
@@ -44,13 +38,13 @@ export const TOEIC_PARTS = [
     number: 1,
     section: 'listening',
     name: 'Photographs',
-    jaName: '写真描写問題',
+    jaName: '写真描写',
     count: 6,
     range: 'Q1-Q6',
     options: 4,
     audioOnly: true,
-    summary: 'Hear four spoken statements about a workplace or everyday photo and choose the one that matches what you see.',
-    jaSummary: '写真を見て音声で流れる4つの描写から最も正確な1文を選びます。動作中か状態かの見極めが鍵です。',
+    summary: 'View one photograph and choose the single spoken statement that accurately describes what is visible.',
+    jaSummary: '1枚の写真を見て、写っている動作や状態を正確に述べる英文を音声のみ4択から選びます。',
   },
   {
     number: 2,
@@ -61,8 +55,8 @@ export const TOEIC_PARTS = [
     range: 'Q7-Q31',
     options: 3,
     audioOnly: true,
-    summary: 'Hear one spoken question or statement and pick the most natural reply from three audio choices (A-C).',
-    jaSummary: '質問や発言を聞き、3つの音声選択肢(A-C)から自然な返答を選びます。間接的な返答と似た音のひっかけに注意します。',
+    summary: 'Hear one question or statement and three replies (A-C) with nothing printed in the booklet.',
+    jaSummary: '問題用紙に英文は一切印刷されません。1つの質問・発言と3つの応答(A-C)を音声のみで聞き取ります。',
   },
   {
     number: 3,
@@ -73,8 +67,8 @@ export const TOEIC_PARTS = [
     range: 'Q32-Q70',
     options: 4,
     audioOnly: false,
-    summary: 'Listen to 13 two- or three-speaker workplace conversations (3 questions each), including graphic and intention questions.',
-    jaSummary: '2-3名の職場会話13セット(各3問)。設問の先読みペース、話者の意図、図表との照合がポイントになります。',
+    summary: '13 workplace conversations with 2 or 3 speakers, 3 questions each, including graphics and speaker intent.',
+    jaSummary: '2〜3人の職場会話13セット(各3問)。話者の意図を問う設問や図表照合を含みます。',
   },
   {
     number: 4,
@@ -85,32 +79,32 @@ export const TOEIC_PARTS = [
     range: 'Q71-Q100',
     options: 4,
     audioOnly: false,
-    summary: 'Listen to 10 single-speaker workplace talks (voicemails, announcements, updates, tours) with 3 questions each.',
-    jaSummary: '留守電・案内放送・社内連絡など10セット(各3問)。冒頭の状況把握と後半の予定変更、図表の照合を練習します。',
+    summary: '10 single-speaker announcements, voicemails, tours, and briefings with 3 questions each.',
+    jaSummary: '留守電・案内放送・社内報告など1人の話し手による10セット(各3問)を聞き取ります。',
   },
   {
     number: 5,
     section: 'reading',
     name: 'Incomplete Sentences',
-    jaName: '短文穴埋め問題',
+    jaName: '短文穴埋め',
     count: 30,
     range: 'Q101-Q130',
     options: 4,
     audioOnly: false,
-    summary: 'Complete 30 workplace sentences testing word forms, verb grammar, connectors, and business vocabulary at ~20 seconds per item.',
-    jaSummary: '30問の短文穴埋め。品詞・動詞の形・接続詞と前置詞の使い分け・ビジネス語彙を1問約20秒のペースで解きます。',
+    summary: '30 single-sentence blanks testing clause structure, word forms, tense, connectors, and workplace vocabulary.',
+    jaSummary: '文構造・品詞・時制・接続詞・ビジネス語彙を問う30問。1問20秒前後で正確に処理します。',
   },
   {
     number: 6,
     section: 'reading',
     name: 'Text Completion',
-    jaName: '長文穴埋め問題',
+    jaName: '長文穴埋め',
     count: 16,
     range: 'Q131-Q146',
     options: 4,
     audioOnly: false,
-    summary: 'Complete 4 short workplace notices or emails (4 blanks each), including one full-sentence insertion per text.',
-    jaSummary: '4文書×4空所。各文書に1問含まれる「文挿入問題」では、空所の前後の文との自然なつながりを確認します。',
+    summary: '4 workplace texts with 4 blanks each, including full-sentence insertion tied to surrounding context.',
+    jaSummary: '4つのビジネス文書(各4空所)。前後の文脈と代名詞でつなぐ文挿入問題を含みます。',
   },
   {
     number: 7,
@@ -121,28 +115,46 @@ export const TOEIC_PARTS = [
     range: 'Q147-Q200',
     options: 4,
     audioOnly: false,
-    summary: 'Read 10 single passages (29 Qs), 2 double-passage sets (10 Qs), and 3 triple-passage sets (15 Qs) across emails, chats, notices, and schedules.',
-    jaSummary: 'シングル10文書(29問)・ダブル2組(10問)・トリプル3組(15問)。チャット問題・文挿入・複数文書の情報照合を解きます。',
+    summary: '10 single texts (29 Qs) and 5 linked double/triple sets (25 Qs), including text chains and sentence placement.',
+    jaSummary: 'シングル文書10題(29問)と複数文書5セット(25問)。チャット意図や文挿入、複数文書の照合を問います。',
   },
 ]
 
+export function toeicPartByNumber(partNum) {
+  return TOEIC_PARTS.find((part) => part.number === Number(partNum)) || TOEIC_PARTS[0]
+}
+
+export function toeicSectionById(id) {
+  if (id === 'home') {
+    return {
+      id: 'home',
+      title: 'TOEIC Listening & Reading',
+      jaTitle: 'TOEIC Listening & Reading',
+      shortTitle: 'TOEIC L&R',
+    }
+  }
+  return TOEIC_SECTIONS.find((section) => section.id === id) || TOEIC_SECTIONS[0]
+}
+
 export function toeicPath(area = 'home', params = {}) {
-  const safeArea = /^(?:home|overview|listening|reading|mocks)$/.test(area) ? area : 'home'
+  const safeArea = area === 'home' || TOEIC_SECTIONS.some((s) => s.id === area) ? area : 'home'
   const query = new URLSearchParams()
   if ((safeArea === 'listening' || safeArea === 'reading') && (params.mode === 'study' || params.mode === 'practice')) {
     query.set('mode', params.mode)
   }
-  if (
-    params.part !== undefined &&
-    params.part !== null &&
-    ((safeArea === 'listening' && /^[0-4]$/.test(String(params.part))) ||
-      (safeArea === 'reading' && /^(?:0|[5-7])$/.test(String(params.part))))
-  ) {
-    query.set('part', String(params.part))
+  if (params.part !== undefined && params.part !== null && params.part !== '') {
+    const partNum = Number(params.part)
+    if (
+      (safeArea === 'listening' && Number.isInteger(partNum) && partNum >= 0 && partNum <= 4) ||
+      (safeArea === 'reading' && Number.isInteger(partNum) && (partNum === 0 || (partNum >= 5 && partNum <= 7)))
+    ) {
+      query.set('part', String(partNum))
+    }
   }
   for (const key of ['lesson', 'task', 'form']) {
-    if (params[key] && /^[a-z0-9-]{1,64}$/.test(String(params[key]))) {
-      query.set(key, String(params[key]))
+    const val = params[key]
+    if (typeof val === 'string' && /^[a-z0-9-]{1,64}$/.test(val)) {
+      query.set(key, val)
     }
   }
   return `${TOEIC_BASE}/${safeArea}${query.size ? `?${query}` : ''}`
@@ -150,12 +162,4 @@ export function toeicPath(area = 'home', params = {}) {
 
 export function toeicHash(area = 'home', params = {}) {
   return `#${toeicPath(area, params)}`
-}
-
-export function toeicSectionById(area) {
-  return TOEIC_SECTIONS.find((item) => item.id === area) ?? null
-}
-
-export function toeicPartByNumber(partNumber) {
-  return TOEIC_PARTS.find((item) => item.number === Number(partNumber)) ?? null
 }

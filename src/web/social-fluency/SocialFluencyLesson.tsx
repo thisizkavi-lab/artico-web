@@ -25,6 +25,7 @@ import { stopSpeech } from './lib/speech';
 import { markPracticed, markVisited, setLastLesson } from './lib/store';
 import { StudyLessonView } from './components/StudyLessonView';
 import { PracticeLessonView } from './components/PracticeLessonView';
+import { PragmaticPrototypeBar } from './components/PragmaticPrototypeBar';
 import { AlertIcon, GlyphSvg } from './components/Icons';
 import LessonModeSwitch, { lessonModeLabel } from '../LessonModeSwitch';
 import PathArtwork from '../PathArtwork';
@@ -210,6 +211,10 @@ function SocialFluencyLesson({
 
   return (
     <div className="ip-page sfv5-page" lang={supportLang} key={`lesson-${lesson.lessonNumber}-${reloadNonce}`}>
+      <PragmaticPrototypeBar
+        lessonNumber={lesson.lessonNumber}
+        onModeChanged={() => setReloadNonce((n) => n + 1)}
+      />
       <header className="ip-lesson-heading ip-lesson-heading-social">
         <div className="ip-heading-title">
           <div className="ip-heading-title-stack">

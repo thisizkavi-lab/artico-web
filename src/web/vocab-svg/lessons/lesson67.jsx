@@ -1,4 +1,5 @@
 import React from 'react'
+import {Fame67Context,fame67Terms} from './Fame67Context'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -1780,5 +1781,7 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
+
+for (const term of fame67Terms) LESSON_VECTORS[term]=()=> <Fame67Context term={term}/>
 
 export default LESSON_VECTORS

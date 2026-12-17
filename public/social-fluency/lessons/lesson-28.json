@@ -227,14 +227,14 @@
               "prompts": [
                 {
                   "id": "l28-p-3",
-                  "en": "Bathroom's just down the hall on the left, and throw your coat on the chair.",
-                  "spokenText": "Bathroom's just down the hall on the left, and throw your coat on the chair.",
+                  "en": "You can toss your coat on the chair, and the bathroom's just down the hall on the left.",
+                  "spokenText": "You can toss your coat on the chair, and the bathroom's just down the hall on the left.",
                   "meaning": {
-                    "en": "Showing where coats, the bathroom & the living room are",
-                    "ja": "トイレはこの廊下を進んだ左側ね。コートはその椅子に置いちゃっていいよ。",
-                    "ne": "बाथरुम यता प्यासेजको देब्रेतिर छ, अनि कोट चाहिँ कुर्सीमै राख्देऊ न।",
-                    "zh": "洗手间顺着走廊过去就在左手边，外套直接放椅子上就行。",
-                    "ko": "화장실은 복도 따라가면 바로 왼쪽에 있고, 외투는 의자에 툭 걸쳐 둬."
+                    "en": "You can toss your coat on the chair, and the bathroom's just down the hall on the left.",
+                    "ja": "コートはその椅子にぽいっと置いといていいよ。トイレは廊下をまっすぐ行って左側ね。",
+                    "ne": "कोट त्यही कुर्सीमा राखिदिए हुन्छ, अनि बाथरुम चाहिँ यही करिडोर हुँदै अलि अगाडि देब्रेपट्टि छ।",
+                    "zh": "外套随便搭椅子上就行，洗手间顺着走廊过去左手边就是。",
+                    "ko": "외투는 저 의자에 편하게 올려 두시고, 화장실은 복도 따라 가다 보면 왼쪽에 있어요."
                   }
                 },
                 {
@@ -461,11 +461,11 @@
             "ko": "장면 01"
           },
           "setting": {
-            "en": "Friday evening at Minho's apartment door. Sam comes over for takeout and a movie night, and Minho welcomes him in, checks shoes, shares the Wi-Fi, and shows him where to drop his coat.",
-            "ja": "金曜の夜、ミンホの部屋の玄関先です。デリバリーと映画ナイトのために遊びに来たサムをミンホが迎え入れ、靴のルールやWi-Fi、コートの置き場所を案内します。",
-            "ne": "शुक्रबार साँझ मिन्होको अपार्टमेन्टको ढोकामा। खाना अर्डर गरेर सँगै मुभी हेर्न स्याम आइपुग्छ, अनि मिन्हो उसलाई भित्र बोलाउँदै जुत्ता, वाइफाई र कोट राख्ने कुरा मिलाउँछ।",
-            "zh": "周五傍晚，Minho 的公寓门口。Sam 过来一起吃外卖、看电影，Minho 热情招呼他进屋，提醒脱鞋、分享 Wi-Fi，顺便指了放外套的地方。",
-            "ko": "금요일 저녁 민호네 집 현관 앞이에요. 배달 음식을 시켜 영화를 보기로 한 샘이 도착하자, 민호가 반갑게 맞이하며 신발 벗기와 와이파이, 외투 둘 곳을 챙겨 줘요."
+            "en": "Friday evening at Minho's apartment door. Sam comes over for takeout and a movie night, and Minho welcomes him in, checks shoes, shows him where to drop his coat, and offers a drink.",
+            "ja": "金曜の夜、ミンホの部屋の玄関先。テイクアウトの食事と映画ナイトのためにサムがやって来る。ミンホはサムを迎え入れ、靴の脱ぎ方を確認し、コートの置き場所を案内して飲み物を勧める。",
+            "ne": "शुक्रबार साँझ मिन्होको अपार्टमेन्टको ढोकामा। टेकआउट खाना र मुभी नाइटका लागि साम आउँछन्, र मिन्होले उनलाई स्वागत गर्छन्, जुत्ता राख्ने ठाउँ देखाउँछन्, कोट राख्ने ठाउँ बताउँछन् र पिउन केही सोध्छन्।",
+            "zh": "周五晚上，敏镐公寓门口。萨姆过来一起吃外卖看电影，敏镐热情迎他进门，招呼他换鞋、放外套，并问他想喝点什么。",
+            "ko": "금요일 저녁 민호의 아파트 현관 앞. 배달 음식을 먹으며 영화를 보기 위해 샘이 놀러 오고, 민호는 샘을 맞이하며 신발 정리와 외투 놓을 곳을 안내하고 마실 것을 권한다."
           },
           "turns": [
             {
@@ -491,58 +491,60 @@
             {
               "id": "l28-c1-t2",
               "who": "Sam",
-              "avatar": "sam",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Of course! Could I hop on your Wi-Fi real quick too?",
-              "spokenText": "Of course! Could I hop on your Wi-Fi real quick too?",
+              "en": "Not at all! Thanks for having me. Where can I put my coat?",
+              "spokenText": "Not at all! Thanks for having me. Where can I put my coat?",
               "highlights": [
-                "Could I hop on your Wi-Fi real quick"
+                "Thanks for having me"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Of course! Could I hop on your Wi-Fi real quick too?",
-                "ja": "もちろん！あと、ちょっとWi-Fiもつないでもいい？",
-                "ne": "खोलिहाल्छु नि! अनि तिम्रो वाइफाई पनि एकछिन कनेक्ट गर्न मिल्छ?",
-                "zh": "当然没问题！对了，能连一下你家 Wi-Fi 吗？",
-                "ko": "당연하지! 와이파이도 잠깐 연결해도 돼?"
+                "en": "Not at all! Thanks for having me. Where can I put my coat?",
+                "ja": "全然！お邪魔します、呼んでくれてありがとう。コートどこに置けばいい？",
+                "ne": "एकत्ति पनि होइन! बोलाएकोमा धन्यवाद है। कोट कता राखूँ?",
+                "zh": "没事儿！谢谢招待。外套放哪儿合适？",
+                "ko": "아니에요, 초대해 줘서 고마워요! 외투는 어디에 두면 될까요?"
               }
             },
             {
               "id": "l28-c1-t3",
               "who": "Minho",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "Yeah, I'll text the password! Throw your coat on the chair.",
-              "spokenText": "Yeah, I'll text the password! Throw your coat on the chair.",
+              "en": "Just throw your coat on that chair. Can I grab you water, sparkling water, or anything?",
+              "spokenText": "Just throw your coat on that chair. Can I grab you water, sparkling water, or anything?",
               "highlights": [
-                "Throw your coat on the chair"
+                "throw your coat on that chair",
+                "Can I grab you water, sparkling water, or anything?"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "Yeah, I'll text the password! Throw your coat on the chair.",
-                "ja": "うん、パスワード送るね！コートはその椅子に置いちゃって。",
-                "ne": "मिल्छ नि, पासवर्ड म्यासेज गर्दिन्छु! कोट चाहिँ कुर्सीमै राख्देऊ न।",
-                "zh": "行啊，密码我发你手机！外套直接放椅子上就行。",
-                "ko": "응, 비번 문자로 보내 줄게! 외투는 의자에 툭 걸쳐 둬."
+                "en": "Just throw your coat on that chair. Can I grab you water, sparkling water, or anything?",
+                "ja": "コートはその椅子にぽんと置いといて。お水とか炭酸水とか、何か飲む？",
+                "ne": "कोट त्यही कुर्सीमा राखिदेऊ न। पानी, स्पार्कलिङ वाटर वा अरू केही ल्याइदिऊँ?",
+                "zh": "外套直接搭那把椅子上就行。喝点水、气泡水，还是别的什么？",
+                "ko": "외투는 저 의자에 그냥 올려 두세요. 물이나 탄산수 같은 거 뭐 좀 드릴까요?"
               }
             },
             {
               "id": "l28-c1-t4",
               "who": "Sam",
-              "avatar": "sam",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Awesome! Your living room looks super cozy.",
-              "spokenText": "Awesome! Your living room looks super cozy.",
+              "en": "Sparkling water sounds great, thanks! Your living room looks super cozy.",
+              "spokenText": "Sparkling water sounds great, thanks! Your living room looks super cozy.",
               "highlights": [
+                "Sparkling water sounds great, thanks",
                 "living room"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Awesome! Your living room looks super cozy.",
-                "ja": "助かる！リビング、めちゃくちゃ居心地よさそうだね。",
-                "ne": "ओहो! तिम्रो लिभिङ रुम त कस्तो चिटिक्क, आनन्दको रैछ!",
-                "zh": "好嘞！你家客厅看着真舒服。",
-                "ko": "좋아! 거실 진짜 아늑하다."
+                "en": "Sparkling water sounds great, thanks! Your living room looks super cozy.",
+                "ja": "炭酸水もらおうかな、ありがとう！リビング、めちゃくちゃ居心地よさそうだね。",
+                "ne": "स्पार्कलिङ वाटर नै ठीक छ, धन्यवाद! तिम्रो बैठक कोठा त कति न्यानो र आरामदायी देखिएको।",
+                "zh": "来杯气泡水吧，谢谢！你这客厅看着真温馨。",
+                "ko": "탄산수 주시면 좋죠, 고마워요! 거실이 정말 아늑하고 좋네요."
               }
             }
           ]
@@ -765,21 +767,21 @@
                 },
                 {
                   "id": "l28-r-12",
-                  "en": "Do you mind if we put subtitles on? I catch way more that way.",
-                  "spokenText": "Do you mind if we put subtitles on? I catch way more that way.",
+                  "en": "I'm up for anything! Do you mind if we put subtitles on? I catch way more that way.",
+                  "spokenText": "I'm up for anything! Do you mind if we put subtitles on? I catch way more that way.",
                   "tag": {
                     "en": "Subtitles",
-                    "ja": "字幕をお願いする",
-                    "ne": "सबटाइटल माग्दा",
-                    "zh": "开个字幕",
-                    "ko": "자막 요청"
+                    "ja": "字幕オン",
+                    "ne": "सबटाइटल",
+                    "zh": "开字幕",
+                    "ko": "자막 켜기"
                   },
                   "meaning": {
-                    "en": "Picking what to stream & asking for subtitles",
-                    "ja": "字幕つけてもいい？そっちのほうがずっと聞き取りやすいんだよね。",
-                    "ne": "सबटाइटल अन गर्दा तिमीलाई केही अप्ठ्यारो त हुँदैन नि? त्यसरी म अझ राम्ररी बुझ्छु के।",
-                    "zh": "介意把字幕打开吗？那样我能多听懂不少。",
-                    "ko": "우리 자막 켜고 봐도 괜찮아? 그래야 대사가 훨씬 잘 들어오더라고."
+                    "en": "I'm up for anything! Do you mind if we put subtitles on? I catch way more that way.",
+                    "ja": "なんでもいいよ！字幕つけてもいい？そのほうがずっとよく分かるんだよね。",
+                    "ne": "म त जे भए नि हेर्छु! सबटाइटल राख्दा हुन्छ? त्यसो गर्दा म धेरै कुरा बुझ्छु।",
+                    "zh": "我看什么都行！介意开着字幕吗？有字幕我能看懂更多。",
+                    "ko": "저는 아무거나 다 좋아요! 혹시 자막 켜고 봐도 될까요? 자막이 있으면 훨씬 잘 이해되더라고요."
                   }
                 }
               ],
@@ -894,39 +896,39 @@
             {
               "id": "l28-c2-t1",
               "who": "Minho",
-              "avatar": "dan",
               "side": "left",
               "speakerIndex": 0,
-              "en": "That comedy was hilarious! Glad we put subtitles on.",
-              "spokenText": "That comedy was hilarious! Glad we put subtitles on.",
+              "en": "That movie was hilarious! Glad we put subtitles on.",
+              "spokenText": "That movie was hilarious! Glad we put subtitles on.",
               "highlights": [
                 "put subtitles on"
               ],
+              "avatar": "dan",
               "meaning": {
-                "en": "That comedy was hilarious! Glad we put subtitles on.",
-                "ja": "あのコメディ、めちゃくちゃ笑ったね！字幕つけてよかったよ。",
-                "ne": "त्यो कमेडी त हाँस्दाहाँस्दै पेट दुख्ने खालको थियो नि! सबटाइटल अन गरेर राम्रै गर्‍यौँ।",
-                "zh": "那部喜剧笑死我了！幸好咱们把字幕打开了。",
-                "ko": "방금 본 코미디 진짜 웃겼어! 자막 켜고 보길 잘했다."
+                "en": "That movie was hilarious! Glad we put subtitles on.",
+                "ja": "あの映画めっちゃ面白かったね！字幕つけて正解だったよ。",
+                "ne": "त्यो फिल्म त कति हँसाउने थियो! सबटाइटल राखेको एकदम ठीक भएछ।",
+                "zh": "那部电影太逗了！幸亏咱们开了字幕。",
+                "ko": "그 영화 진짜 웃겼어요! 자막 켜고 보길 잘했네요."
               }
             },
             {
               "id": "l28-c2-t2",
               "who": "Sam",
-              "avatar": "sam",
               "side": "right",
               "speakerIndex": 1,
-              "en": "So cozy! I should probably head out before it gets too late.",
-              "spokenText": "So cozy! I should probably head out before it gets too late.",
+              "en": "Same, I loved it! I should probably head out before it gets too late.",
+              "spokenText": "Same, I loved it! I should probably head out before it gets too late.",
               "highlights": [
                 "I should probably head out before it gets too late"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "So cozy! I should probably head out before it gets too late.",
-                "ja": "ほんと居心地よかった！あんまり遅くなる前に、そろそろ帰るね。",
-                "ne": "कस्तो रमाइलो भयो! अब धेरै अबेर नहुँदै म लाग्नुपर्ला है।",
-                "zh": "今晚待得真舒服！趁还不算太晚，我差不多得回去了。",
-                "ko": "오늘 완전 아늑하고 좋았어! 너무 늦기 전에 이제 슬슬 가 봐야겠다."
+                "en": "Same, I loved it! I should probably head out before it gets too late.",
+                "ja": "ほんと、最高だった！そろそろ遅くなる前に帰らなきゃな。",
+                "ne": "मलाई पनि एकदम मन पर्‍यो! अब धेरै अबेर हुनुअघि नै म निस्कनुपर्ला।",
+                "zh": "我也超喜欢！不过趁天还不太晚，我也该回去了。",
+                "ko": "저도 진짜 재밌게 봤어요! 근데 너무 늦기 전에 이제 슬슬 가 봐야겠어요."
               }
             },
             {
@@ -951,21 +953,21 @@
             {
               "id": "l28-c2-t4",
               "who": "Sam",
-              "avatar": "sam",
               "side": "right",
               "speakerIndex": 1,
-              "en": "Aw, thank you! Next Friday let's play board games on my couch.",
-              "spokenText": "Aw, thank you! Next Friday let's play board games on my couch.",
+              "en": "Aw, thanks! Next Friday, come over to my place for pizza and board games.",
+              "spokenText": "Aw, thanks! Next Friday, come over to my place for pizza and board games.",
               "highlights": [
-                "board games",
-                "couch"
+                "come over to my place",
+                "board games"
               ],
+              "avatar": "sam",
               "meaning": {
-                "en": "Aw, thank you! Next Friday let's play board games on my couch.",
-                "ja": "ほんと？ありがとう！次の金曜はうちでボードゲームしようよ。",
-                "ne": "ओहो, थ्याङ्क्स! अर्को शुक्रबार चाहिँ मेरोमा आएर सोफामा बोर्ड गेम खेलौँला ल।",
-                "zh": "谢啦！下周五来我家窝沙发玩桌游吧。",
-                "ko": "아, 고마워! 다음 주 금요일엔 우리 집 소파에서 보드게임 하자."
+                "en": "Aw, thanks! Next Friday, come over to my place for pizza and board games.",
+                "ja": "わあ、ありがとう！来週の金曜はうちにおいでよ、ピザ食べながらボードゲームしよう。",
+                "ne": "अरे, धन्यवाद! अर्को शुक्रबार मेरोमा आऊ न, पिज्जा खाँदै बोर्ड गेम खेलौंला।",
+                "zh": "哎呀谢谢！下周五来我家吧，咱们吃披萨玩桌游。",
+                "ko": "어머, 고마워요! 다음 주 금요일엔 우리 집으로 와요, 피자 먹으면서 보드게임 해요."
               }
             }
           ]
@@ -1108,8 +1110,8 @@
     },
     {
       "id": "l28-p-3",
-      "en": "Bathroom's just down the hall on the left, and throw your coat on the chair.",
-      "spokenText": "Bathroom's just down the hall on the left, and throw your coat on the chair.",
+      "en": "You can toss your coat on the chair, and the bathroom's just down the hall on the left.",
+      "spokenText": "You can toss your coat on the chair, and the bathroom's just down the hall on the left.",
       "practiceKind": "phrase",
       "coupledReply": {
         "en": "Awesome! Your living room looks super cozy.",
@@ -1118,24 +1120,24 @@
       "sectionNumber": "01",
       "sectionLabel": {
         "en": "Doorway Welcome",
-        "ja": "玄関での出迎え",
-        "ne": "ढोकामै स्वागत",
-        "zh": "门口迎客",
-        "ko": "현관 맞이"
+        "ja": "玄関でのお出迎え",
+        "ne": "ढोकामा न्यानो स्वागत",
+        "zh": "进门热情招待",
+        "ko": "현관 맞이하기"
       },
       "contextCue": {
         "en": "Showing where coats, the bathroom & the living room are - Pointing out the bathroom right away saves guests from having to ask awkwardly ten minutes later.",
-        "ja": "コート置き場とトイレ・リビングを案内する（到着してすぐにトイレの場所を伝えておくと、ゲストが後から「トイレどこ？」と聞きづらくなるのを防げます。\"throw your coat on the chair\" は「放り投げる」ではなく「気軽にポンと置いておいて」というカジュアルな響きです。）",
-        "ne": "कोट, बाथरुम र लिभिङ रुमको ठाउँ देखाउने (सुरुमै बाथरुम देखाइदिनुभयो भने साथीलाई पछि अप्ठ्यारो मानेर सोध्नुपर्दैन। अनि यहाँ 'throw your coat' को अर्थ फ्याँक्नु होइन, आरामले राख्नु भन्ने हलुका शैली हो।)",
-        "zh": "指明放外套、洗手间和客厅位置（朋友刚进门就顺嘴提一句洗手间在哪，省得对方过 10 分钟想去却不好意思开口问。另外，说“throw your coat on the chair”听着更随意亲近，比中规中矩的“put your coat on the chair”少几分拘谨。）",
-        "ko": "외투 둘 곳과 화장실, 거실 안내 (도착하자마자 화장실 위치를 먼저 알려 주면 나중에 친구가 어색하게 물어볼 필요가 없어요. 여기서 \"throw\"는 던진다는 뜻이 아니라 '편하게 툭 걸쳐 두라'는 가벼운 표현이에요.)"
+        "ja": "コート置き場・トイレ・リビングを先に案内する（トイレやコート置き場を最初に伝えておくと、10分後にゲストが遠慮して聞きづらくなるのを防げます。）",
+        "ne": "कोट राख्ने ठाउँ, बाथरुम र बैठक कोठा देखाउँदा (सुरुमै बाथरुम देखाइदिँदा पाहुनाले पछि अप्ठ्यारो मान्दै सोध्नु पर्दैन।)",
+        "zh": "主动指引放外套、洗手间和客厅位置（进门顺便指一下洗手间，省得客人过会儿还得不好意思地开口问。）",
+        "ko": "외투 둘 곳, 화장실, 거실 먼저 안내하기 (화장실 위치를 먼저 알려 주면 손님이 나중에 어색하게 물어볼 필요가 없어요.)"
       },
       "meaning": {
-        "en": "Showing where coats, the bathroom & the living room are",
-        "ja": "トイレはこの廊下を進んだ左側ね。コートはその椅子に置いちゃっていいよ。",
-        "ne": "बाथरुम यता प्यासेजको देब्रेतिर छ, अनि कोट चाहिँ कुर्सीमै राख्देऊ न।",
-        "zh": "洗手间顺着走廊过去就在左手边，外套直接放椅子上就行。",
-        "ko": "화장실은 복도 따라가면 바로 왼쪽에 있고, 외투는 의자에 툭 걸쳐 둬."
+        "en": "You can toss your coat on the chair, and the bathroom's just down the hall on the left.",
+        "ja": "コートはその椅子にぽいっと置いといていいよ。トイレは廊下をまっすぐ行って左側ね。",
+        "ne": "कोट त्यही कुर्सीमा राखिदिए हुन्छ, अनि बाथरुम चाहिँ यही करिडोर हुँदै अलि अगाडि देब्रेपट्टि छ।",
+        "zh": "外套随便搭椅子上就行，洗手间顺着走廊过去左手边就是。",
+        "ko": "외투는 저 의자에 편하게 올려 두시고, 화장실은 복도 따라 가다 보면 왼쪽에 있어요."
       },
       "scene": "group-gathering",
       "seed": 32,
@@ -1702,30 +1704,30 @@
     },
     {
       "id": "l28-r-12",
-      "en": "Do you mind if we put subtitles on? I catch way more that way.",
-      "spokenText": "Do you mind if we put subtitles on? I catch way more that way.",
+      "en": "I'm up for anything! Do you mind if we put subtitles on? I catch way more that way.",
+      "spokenText": "I'm up for anything! Do you mind if we put subtitles on? I catch way more that way.",
       "practiceKind": "phrase",
       "sectionNumber": "02",
       "sectionLabel": {
         "en": "Couch Night & Send-Off",
-        "ja": "映画ナイトと見送り",
-        "ne": "मुभी नाइट र बिदाइ",
-        "zh": "宅家看片与送客",
-        "ko": "집콕 영화와 배웅"
+        "ja": "ソファ鑑賞とお見送り",
+        "ne": "सोफा साँझ र बिदाइ",
+        "zh": "宅家追剧与送别",
+        "ko": "집콕 감상과 배웅"
       },
       "contextCue": {
         "en": "When someone says \"What are you in the mood to watch - funny or a thriller?\" (Offering two vibe choices ('funny or a thriller') beats endless scrolling, and asking to put subtitles on is super common.)",
-        "ja": "「What are you in the mood to watch - funny or a thriller?」と言われたときの返事（\"funny or a thriller\" のように大まかなジャンルを2択にすると、一覧を延々とスクロールせずに決まります。英語圏でも字幕付きで観る人はとても多いので、遠慮せず \"put subtitles on\" と頼んで大丈夫です。）",
-        "ne": "\"What are you in the mood to watch - funny or a thriller?\" भन्दा फर्काउने जवाफ ('funny or a thriller' भनेर दुइटा मुडको विकल्प दिँदा घण्टौँ स्क्रोल गर्ने झन्झट बच्छ। अनि सबटाइटल माग्न कत्ति पनि नहिचकिचाउनुस् ल, अङ्ग्रेजी नै मातृभाषा भएका मान्छेले पनि आजकल सबटाइटल राखेर हेर्छन्।)",
-        "zh": "当对方说“What are you in the mood to watch - funny or a thriller?”时的回应（直接抛出 2 种风格二选一（比如“funny or a thriller”），比两个人对着片单翻半小时高效得多。想看字幕也别不好意思提，现在很多英语母语者追剧也习惯开字幕，大方说“put subtitles on”完全没压力。）",
-        "ko": "\"What are you in the mood to watch - funny or a thriller?\"라고 말을 걸어왔을 때의 대답 (\"funny or a thriller\"처럼 분위기를 두 가지로 좁혀 물으면 '뭐 볼지' 고르다 시간 다 가는 일을 막을 수 있어요. 요즘은 원어민도 자막을 켜고 보는 경우가 흔해서 자막을 켜자고 부탁해도 전혀 어색하지 않아요.)"
+        "ja": "「What are you in the mood to watch - funny or a thriller?」と言われたときの返事（「笑える系かスリラー系」と2択で聞くと探す手間が省けます。最近は若い世代でも字幕つきで観るのがごく普通です。）",
+        "ne": "\"What are you in the mood to watch - funny or a thriller?\" भन्दा फर्काउने जवाफ ('कमेडी कि थ्रिलर?' भनी दुई विकल्प दिँदा छान्न छिटो हुन्छ, र सबटाइटल राखेर हेर्नु अहिले एकदम सामान्य छ।)",
+        "zh": "当对方说“What are you in the mood to watch - funny or a thriller?”时的回应（直接给出两种氛围二选一比刷菜单省事得多，而且现在大家追剧开字幕非常普遍自然。）",
+        "ko": "\"What are you in the mood to watch - funny or a thriller?\"라고 말을 걸어왔을 때의 대답 (두 가지 분위기로 좁혀 물으면 고르기가 훨씬 빠르고, 자막을 켜고 보는 것도 아주 자연스러운 부탁이에요.)"
       },
       "meaning": {
-        "en": "Picking what to stream & asking for subtitles",
-        "ja": "字幕つけてもいい？そっちのほうがずっと聞き取りやすいんだよね。",
-        "ne": "सबटाइटल अन गर्दा तिमीलाई केही अप्ठ्यारो त हुँदैन नि? त्यसरी म अझ राम्ररी बुझ्छु के।",
-        "zh": "介意把字幕打开吗？那样我能多听懂不少。",
-        "ko": "우리 자막 켜고 봐도 괜찮아? 그래야 대사가 훨씬 잘 들어오더라고."
+        "en": "I'm up for anything! Do you mind if we put subtitles on? I catch way more that way.",
+        "ja": "なんでもいいよ！字幕つけてもいい？そのほうがずっとよく分かるんだよね。",
+        "ne": "म त जे भए नि हेर्छु! सबटाइटल राख्दा हुन्छ? त्यसो गर्दा म धेरै कुरा बुझ्छु।",
+        "zh": "我看什么都行！介意开着字幕吗？有字幕我能看懂更多。",
+        "ko": "저는 아무거나 다 좋아요! 혹시 자막 켜고 봐도 될까요? 자막이 있으면 훨씬 잘 이해되더라고요."
       },
       "scene": "group-gathering",
       "seed": 50,

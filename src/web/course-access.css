@@ -346,15 +346,22 @@
 }
 
 /* In-place locked lesson gate — matches Artico's Home & Learn cards */
-.ac-gate-stage {
+.aw-viewport:has(> div > .ac-gate-stage) > div {
   min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.ac-gate-stage {
+  flex: 1 0 auto;
+  min-height: calc(100dvh - 60px);
   width: 100%;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 32px 20px 48px;
+  padding: 28px 20px 56px;
 }
 
 .ac-gate-wrap {
@@ -874,14 +881,21 @@
   line-height: 1.55;
 }
 
+@media (max-width: 760px) {
+  .ac-gate-stage {
+    min-height: calc(100dvh - 124px);
+    padding: 24px 16px 36px;
+  }
+}
+
 @media (max-width: 520px) {
   .ac-modal {
     padding: 24px 20px 20px;
     border-radius: var(--path-radius, 18px);
   }
   .ac-gate-stage {
-    min-height: 100%;
-    padding: 20px 16px 36px;
+    min-height: calc(100dvh - 114px);
+    padding: 20px 16px 32px;
   }
   .ac-gate-sheet {
     padding: 28px 20px 26px;

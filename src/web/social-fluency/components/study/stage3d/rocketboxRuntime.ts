@@ -1,0 +1,512 @@
+/**
+ * Shared Three.js runtime for Microsoft Rocketbox avatars (`lod=full`, 175 blendshapes, MIT)
+ * converted via `ch-bas/rocketbox-threejs` (`v0.1.4`, MIT).
+ *
+ * Powers both:
+ *  - Step 1: Rehearsal Studio peer-practice classroom (`rehearsalClassroom3d.ts`)
+ *  - Step 2: Chapter 01 interactive 3D environments (`rocketboxScenes.ts`)
+ */
+import * as THREE from 'three';
+import { GLTFLoader, type GLTF } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import {
+  buildVisemeTimeline,
+  OCULUS_VISEME_KEYS,
+  sampleVisemeWeights,
+  type OculusViseme,
+  type VisemeTimeline,
+} from './lipsyncEn';
+import { mouthAt, type Track } from '../ink/direction';
+
+export type RocketboxGender = 'female' | 'male';
+
+/** Exact Rocketbox `full` morph names for all 15 Oculus lip-sync visemes. */
+export const ROCKETBOX_VISEME_MAP: Record<OculusViseme, string> = {
+  sil: 'AA_VI_00_Sil',
+  PP: 'AA_VI_01_PP',
+  FF: 'AA_VI_02_FF',
+  TH: 'AA_VI_03_TH',
+  DD: 'AA_VI_04_DD',
+  kk: 'AA_VI_05_KK',
+  CH: 'AA_VI_06_CH',
+  SS: 'AA_VI_07_SS',
+  nn: 'AA_VI_08_nn',
+  RR: 'AA_VI_09_RR',
+  aa: 'AA_VI_10_aa',
+  E: 'AA_VI_11_E',
+  I: 'AA_VI_12_I',
+  O: 'AA_VI_13_O',
+  U: 'AA_VI_14_U',
+};
+
+export interface MorphBinding {
+  mesh: THREE.Mesh;
+  index: number;
+}
+
+export interface RocketboxActor {
+  avatarId: string;
+  gender: RocketboxGender;
+  root: THREE.Group;
+  scene: THREE.Object3D;
+  mixer: THREE.AnimationMixer;
+  clips: Map<string, THREE.AnimationClip>;
+  actions: Map<string, THREE.AnimationAction>;
+  activeClip: string | null;
+  bones: Map<string, THREE.Object3D>;
+  morphs: Map<string, MorphBinding[]>;
+  smoothedMorphs: Record<string, number>;
+  headHeight: number;
+  eyeHeight: number;
+  crossfadeTo: (clipName: string, fadeSec?: number, loop?: boolean, startTime?: number) => void;
+  setMorph: (name: string, value: number) => void;
+  update: (dt: number) => void;
+  dispose: () => void;
+}
+
+const BUFFER_CACHE = new Map<string, Promise<ArrayBuffer>>();
+const ANIM_GLTF_CACHE = new Map<RocketboxGender, Promise<THREE.AnimationClip[]>>();
+
+/** Matches Rocketbox's bone naming regardless of spaces/underscores/prefixes. */
+export function boneKey(name: string): string {
+  return name
+    .replace(/^.*[|:]/, '')
+    .trim()
+    .toLowerCase()
+    .replace(/[\s_-]+/g, ' ');
+}
+
+function resolveAssetUrl(relPath: string): string {
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/?$/, '/');
+  return `${base}${relPath.replace(/^\/+/, '')}`;
+}
+
+function createMeshoptLoader(): GLTFLoader {
+  const loader = new GLTFLoader();
+  loader.setMeshoptDecoder(MeshoptDecoder);
+  return loader;
+}
+
+function fetchBuffer(relPath: string): Promise<ArrayBuffer> {
+  const cached = BUFFER_CACHE.get(relPath);
+  if (cached) return cached.then((b) => b.slice(0));
+  const url = resolveAssetUrl(relPath);
+  const req = fetch(url).then((res) => {
+    if (!res.ok) throw new Error(`Failed to fetch ${url} (${res.status})`);
+    return res.arrayBuffer();
+  });
+  BUFFER_CACHE.set(relPath, req);
+  return req.then((b) => b.slice(0));
+}
+
+function parseGltfBuffer(buf: ArrayBuffer): Promise<GLTF> {
+  const loader = createMeshoptLoader();
+  return new Promise((resolve, reject) => {
+    loader.parse(buf, '', resolve, reject);
+  });
+}
+
+export function loadRocketboxClips(gender: RocketboxGender): Promise<THREE.AnimationClip[]> {
+  const existing = ANIM_GLTF_CACHE.get(gender);
+  if (existing) return existing;
+  const relPath = `models/rocketbox/rocketbox-anims-${gender}.glb`;
+  const pending = fetchBuffer(relPath)
+    .then((buf) => parseGltfBuffer(buf))
+    .then((gltf) => gltf.animations || []);
+  ANIM_GLTF_CACHE.set(gender, pending);
+  return pending;
+}
+
+const PELVIS_KEY = boneKey('Bip01 Pelvis');
+
+/**
+ * Retargets a clip's track node names onto an avatar's exact loaded bone names
+ * via `boneKey`, and removes horizontal XY drift from pelvis translation so
+ * walks and standing gestures remain anchored to the actor's world-space root.
+ */
+function bindClipToAvatar(
+  source: THREE.AnimationClip,
+  bonesByKey: Map<string, THREE.Object3D>,
+  pelvisUpAxis: THREE.Vector3,
+  inPlace: boolean
+): THREE.AnimationClip {
+  const tracks: THREE.KeyframeTrack[] = [];
+
+  for (const track of source.tracks) {
+    const parsed = THREE.PropertyBinding.parseTrackName(track.name);
+    const key = boneKey(parsed.nodeName);
+    const targetNode = bonesByKey.get(key);
+    if (!targetNode) continue;
+
+    const reboundName = `${targetNode.name}.${parsed.propertyName}`;
+    if (inPlace && parsed.propertyName === 'position' && key === PELVIS_KEY && track.values.length >= 3) {
+      const cloned = track.clone();
+      cloned.name = reboundName;
+      const vals = cloned.values;
+      const x0 = vals[0] ?? 0;
+      const y0 = vals[1] ?? 0;
+      const z0 = vals[2] ?? 0;
+      for (let i = 0; i + 2 < vals.length; i += 3) {
+        const dx = (vals[i] ?? 0) - x0;
+        const dy = (vals[i + 1] ?? 0) - y0;
+        const dz = (vals[i + 2] ?? 0) - z0;
+        const rise = dx * pelvisUpAxis.x + dy * pelvisUpAxis.y + dz * pelvisUpAxis.z;
+        vals[i] = x0 + rise * pelvisUpAxis.x;
+        vals[i + 1] = y0 + rise * pelvisUpAxis.y;
+        vals[i + 2] = z0 + rise * pelvisUpAxis.z;
+      }
+      tracks.push(cloned);
+    } else if (reboundName !== track.name) {
+      const cloned = track.clone();
+      cloned.name = reboundName;
+      tracks.push(cloned);
+    } else {
+      tracks.push(track);
+    }
+  }
+
+  return new THREE.AnimationClip(source.name, source.duration, tracks, source.blendMode);
+}
+
+/**
+ * Loads a Rocketbox `full` avatar + its matching skeleton's 25 mocap clips,
+ * sets up hair alphaTest & natural studio material roughness, and prepares
+ * all 175 blendshapes for instant lip-sync & facial acting.
+ */
+export async function loadRocketboxActor(
+  avatarId: string,
+  gender: RocketboxGender
+): Promise<RocketboxActor> {
+  const [avatarBuf, rawClips] = await Promise.all([
+    fetchBuffer(`models/rocketbox/${avatarId}.full.glb`),
+    loadRocketboxClips(gender),
+  ]);
+
+  const gltf = await parseGltfBuffer(avatarBuf);
+  const scene = gltf.scene;
+  const root = new THREE.Group();
+  root.name = `Rocketbox_${avatarId}`;
+  root.add(scene);
+
+  const bones = new Map<string, THREE.Object3D>();
+  const morphs = new Map<string, MorphBinding[]>();
+
+  scene.traverse((obj) => {
+    if (obj.name) {
+      const k = boneKey(obj.name);
+      if (!bones.has(k)) bones.set(k, obj);
+    }
+    const mesh = obj as THREE.Mesh;
+    if (!mesh.isMesh) return;
+    mesh.castShadow = true;
+    mesh.receiveShadow = true;
+    if ((mesh as THREE.SkinnedMesh).isSkinnedMesh) {
+      mesh.frustumCulled = false;
+    }
+
+    const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+    const hasTransparent = mats.some((m) => m && m.transparent);
+    if (hasTransparent) {
+      mesh.renderOrder = 1;
+    }
+    for (const m of mats) {
+      if (!m) continue;
+      if (m.transparent) {
+        m.alphaTest = 0.02;
+        m.needsUpdate = true;
+      }
+      // Gently tame excessive glossy sheen on skin/fabric under warm studio lighting
+      if (m instanceof THREE.MeshStandardMaterial) {
+        if (m.roughness < 0.42 && !m.transparent) {
+          m.roughness = Math.max(m.roughness, 0.56);
+        }
+        m.envMapIntensity = 0.58;
+      }
+    }
+
+    if (mesh.morphTargetDictionary && mesh.morphTargetInfluences) {
+      for (const [mName, idx] of Object.entries(mesh.morphTargetDictionary)) {
+        const list = morphs.get(mName) ?? [];
+        list.push({ mesh, index: idx });
+        morphs.set(mName, list);
+      }
+    }
+  });
+
+  // Compute pelvis parent-space up axis for accurate in-place horizontal stripping
+  root.updateMatrixWorld(true);
+  const pelvis = bones.get(PELVIS_KEY);
+  const pelvisUpAxis = new THREE.Vector3(0, 1, 0);
+  if (pelvis?.parent) {
+    const pq = new THREE.Quaternion();
+    pelvis.parent.getWorldQuaternion(pq);
+    pelvisUpAxis.applyQuaternion(pq.invert()).normalize();
+  }
+
+  // Measure real eye & head height in meters for accurate camera framing
+  const headBone = bones.get(boneKey('Bip01 Head'));
+  const leftEye = bones.get(boneKey('Bip01 LEye'));
+  const wp = new THREE.Vector3();
+  const eyeHeight = leftEye
+    ? leftEye.getWorldPosition(wp).y
+    : headBone
+      ? headBone.getWorldPosition(wp).y + 0.08
+      : gender === 'female'
+        ? 1.56
+        : 1.65;
+  const headHeight = headBone ? headBone.getWorldPosition(wp).y : eyeHeight - 0.08;
+
+  const mixer = new THREE.AnimationMixer(scene);
+  const clips = new Map<string, THREE.AnimationClip>();
+  const actions = new Map<string, THREE.AnimationAction>();
+
+  for (const raw of rawClips) {
+    // Strip horizontal root drift for walks and gestures so world-space staging stays exact
+    const inPlace = ['walk', 'stroll', 'walk_start', 'walk_stop', 'talk', 'listen', 'wave', 'idle', 'idle_breathe', 'idle_look_around', 'work_table', 'drink'].includes(raw.name);
+    const bound = bindClipToAvatar(raw, bones, pelvisUpAxis, inPlace);
+    clips.set(raw.name, bound);
+  }
+
+  const actor: RocketboxActor = {
+    avatarId,
+    gender,
+    root,
+    scene,
+    mixer,
+    clips,
+    actions,
+    activeClip: null,
+    bones,
+    morphs,
+    smoothedMorphs: {},
+    headHeight,
+    eyeHeight,
+
+    setMorph(name: string, value: number) {
+      const bindings = morphs.get(name);
+      if (!bindings) return;
+      const clamped = Math.max(0, Math.min(1, value));
+      for (const b of bindings) {
+        if (b.mesh.morphTargetInfluences) {
+          b.mesh.morphTargetInfluences[b.index] = clamped;
+        }
+      }
+    },
+
+    crossfadeTo(clipName: string, fadeSec = 0.35, loop = true, startTime?: number) {
+      const clip = clips.get(clipName) ?? clips.get('idle_breathe') ?? clips.get('idle');
+      if (!clip) return;
+      const resolvedName = clip.name;
+      if (actor.activeClip === resolvedName && startTime === undefined) return;
+
+      let next = actions.get(resolvedName);
+      if (!next) {
+        next = mixer.clipAction(clip);
+        actions.set(resolvedName, next);
+      }
+
+      const prev = actor.activeClip ? actions.get(actor.activeClip) : undefined;
+      next.enabled = true;
+      next.setLoop(loop ? THREE.LoopRepeat : THREE.LoopOnce, loop ? Infinity : 1);
+      next.clampWhenFinished = !loop;
+
+      if (startTime !== undefined) {
+        next.reset();
+        next.time = startTime % Math.max(0.1, clip.duration);
+      } else if (!next.isRunning()) {
+        next.reset();
+      }
+
+      if (prev && prev !== next && fadeSec > 0) {
+        next.setEffectiveWeight(1);
+        next.play();
+        prev.crossFadeTo(next, fadeSec, false);
+      } else {
+        for (const [k, a] of actions.entries()) {
+          if (k !== resolvedName) a.stop();
+        }
+        next.setEffectiveWeight(1);
+        next.play();
+      }
+      actor.activeClip = resolvedName;
+    },
+
+    update(dt: number) {
+      mixer.update(dt);
+    },
+
+    dispose() {
+      mixer.stopAllAction();
+      mixer.uncacheRoot(scene);
+      scene.traverse((obj) => {
+        const mesh = obj as THREE.Mesh;
+        if (!mesh.isMesh) return;
+        mesh.geometry?.dispose();
+        const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+        for (const m of mats) {
+          if (!m) continue;
+          const std = m as THREE.MeshStandardMaterial;
+          std.map?.dispose();
+          std.normalMap?.dispose();
+          std.roughnessMap?.dispose();
+          std.metalnessMap?.dispose();
+          m.dispose();
+        }
+      });
+    },
+  };
+
+  return actor;
+}
+
+/** Smoothly damp a named Rocketbox blendshape toward `target`. */
+function dampMorph(
+  actor: RocketboxActor,
+  morphName: string,
+  target: number,
+  lambda: number,
+  dt: number
+): void {
+  const prev = actor.smoothedMorphs[morphName] ?? 0;
+  const next = THREE.MathUtils.lerp(prev, target, 1 - Math.exp(-lambda * dt));
+  actor.smoothedMorphs[morphName] = next;
+  actor.setMorph(morphName, next);
+}
+
+const VISEME_SCRATCH: Record<OculusViseme, number> = {
+  sil: 0,
+  PP: 0,
+  FF: 0,
+  TH: 0,
+  DD: 0,
+  kk: 0,
+  CH: 0,
+  SS: 0,
+  nn: 0,
+  RR: 0,
+  aa: 0,
+  E: 0,
+  I: 0,
+  O: 0,
+  U: 0,
+};
+
+export interface FacePerformanceInput {
+  speaking: boolean;
+  spokenText: string;
+  tAudio: number;
+  audioDuration: number;
+  track?: Track;
+  elapsed: number;
+  warmth?: number; // 0..1 smile warmth (default 0.35)
+  browExpressive?: number; // 0..1 eyebrow lift (default 0.25)
+  reducedMotion?: boolean;
+  seedOffset?: number;
+}
+
+const TIMELINE_CACHE = new Map<string, VisemeTimeline>();
+
+function getVisemeTimeline(text: string): VisemeTimeline {
+  let cached = TIMELINE_CACHE.get(text);
+  if (!cached) {
+    cached = buildVisemeTimeline(text);
+    if (TIMELINE_CACHE.size > 160) TIMELINE_CACHE.clear();
+    TIMELINE_CACHE.set(text, cached);
+  }
+  return cached;
+}
+
+/**
+ * Drives all 15 Oculus visemes (`AA_VI_*`) + ARKit jaw/lips/smile/brows/blinks (`AK_*`)
+ * on any Rocketbox `full` avatar from our recorded audio + forced-aligned timings.
+ */
+export function updateRocketboxFace(
+  actor: RocketboxActor,
+  input: FacePerformanceInput,
+  dt: number
+): void {
+  const {
+    speaking,
+    spokenText,
+    tAudio,
+    audioDuration,
+    track,
+    elapsed,
+    warmth = 0.36,
+    browExpressive = 0.24,
+    reducedMotion = false,
+    seedOffset = 0,
+  } = input;
+
+  // 1) Oculus 15-viseme + ARKit jaw lip-sync
+  let jawTarget = 0;
+  let funnelTarget = 0;
+  let puckerTarget = 0;
+
+  for (const k of OCULUS_VISEME_KEYS) VISEME_SCRATCH[k] = 0;
+
+  if (speaking && spokenText.trim()) {
+    const timeline = getVisemeTimeline(spokenText);
+    const dur = audioDuration > 0.12 ? audioDuration : timeline.estimatedDurationSec;
+    const u = Math.max(0, Math.min(1, tAudio / Math.max(0.2, dur)));
+
+    let gate = 1.0;
+    if (track && tAudio >= 0) {
+      const m = mouthAt(track, tAudio);
+      gate = m === 'closed' ? 0.12 : m === 'small' ? 0.62 : m === 'wide' ? 1.15 : 0.96;
+    }
+
+    const rawJaw = sampleVisemeWeights(timeline, u, VISEME_SCRATCH);
+    for (const k of OCULUS_VISEME_KEYS) {
+      VISEME_SCRATCH[k] = Math.min(0.92, VISEME_SCRATCH[k] * gate * 0.96);
+    }
+    jawTarget = Math.min(0.58, rawJaw * gate * 0.85);
+    funnelTarget = Math.min(0.52, (VISEME_SCRATCH.O * 0.6 + VISEME_SCRATCH.CH * 0.45) * 0.8);
+    puckerTarget = Math.min(0.55, (VISEME_SCRATCH.U * 0.72 + VISEME_SCRATCH.RR * 0.35) * 0.85);
+  }
+
+  for (const k of OCULUS_VISEME_KEYS) {
+    const rbName = ROCKETBOX_VISEME_MAP[k];
+    const target = k === 'sil' ? 0 : VISEME_SCRATCH[k];
+    dampMorph(actor, rbName, target, speaking ? 24 : 15, dt);
+  }
+
+  dampMorph(actor, 'AK_25_JawOpen', jawTarget, speaking ? 22 : 14, dt);
+  dampMorph(actor, 'AK_32_MouthFunnel', funnelTarget, 20, dt);
+  dampMorph(actor, 'AK_38_MouthPucker', puckerTarget, 20, dt);
+
+  // 2) Natural asynchronous human blinking (every ~3.6s with occasional subtle double-blink)
+  const blinkCycle = (elapsed + seedOffset * 1.37) % 3.85;
+  let blink = 0;
+  if (!reducedMotion) {
+    if (blinkCycle > 3.52 && blinkCycle < 3.69) {
+      blink = Math.sin(((blinkCycle - 3.52) / 0.17) * Math.PI);
+    } else if (Math.floor((elapsed + seedOffset) / 3.85) % 4 === 0 && blinkCycle > 3.71 && blinkCycle < 3.84) {
+      blink = Math.sin(((blinkCycle - 3.71) / 0.13) * Math.PI) * 0.82;
+    }
+  }
+  dampMorph(actor, 'AK_09_EyeBlinkLeft', blink, 42, dt);
+  dampMorph(actor, 'AK_10_EyeBlinkRight', blink, 42, dt);
+
+  // 3) Warm approachable smile + subtle cheek squint (softens while mouth is wide open)
+  const openDamp = Math.max(0.28, 1 - jawTarget * 1.15);
+  const smileBase = (speaking ? warmth * 0.62 : warmth * 0.86) * openDamp;
+  const smileBreath = reducedMotion ? 0 : Math.sin(elapsed * 0.85 + seedOffset) * 0.04;
+  const smile = Math.max(0, Math.min(0.65, smileBase + smileBreath));
+  dampMorph(actor, 'AK_44_MouthSmileLeft', smile, 6, dt);
+  dampMorph(actor, 'AK_45_MouthSmileRight', smile, 6, dt);
+  dampMorph(actor, 'AK_07_CheekSquintLeft', smile * 0.48, 6, dt);
+  dampMorph(actor, 'AK_08_CheekSquintRight', smile * 0.48, 6, dt);
+
+  // 4) Natural conversational eyebrows (subtle emphasis when speaking or asking a question)
+  const isQuestion = speaking && spokenText.includes('?');
+  const phraseBeat = reducedMotion
+    ? 0
+    : speaking
+      ? Math.max(0, Math.sin(tAudio * 3.1 + 0.6)) * 0.24
+      : Math.max(0, Math.sin(elapsed * 0.62 + seedOffset)) * 0.06;
+  const browUp = Math.min(0.45, (isQuestion ? 0.24 : 0.05) + browExpressive * 0.22 + phraseBeat);
+  dampMorph(actor, 'AK_03_BrowInnerUp', browUp * 0.85, 7, dt);
+  dampMorph(actor, 'AK_04_BrowOuterUpLeft', browUp * 0.72, 7, dt);
+  dampMorph(actor, 'AK_05_BrowOuterUpRight', browUp * 0.72, 7, dt);
+}

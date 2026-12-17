@@ -49,7 +49,7 @@ const RehearsalStage3D: React.FC<RehearsalStage3DProps> = ({
   };
 
   const castMap = useMemo(() => assignSceneClassmates(scene), [scene]);
-  const classmateId = castMap[partner.who] ?? 'liam';
+  const classmateId = castMap[partner.who] ?? 'Male_Adult_04';
   const mood = useMemo(() => detectClassroomMood(scene), [scene]);
 
   const [ready, setReady] = useState(false);

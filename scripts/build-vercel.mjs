@@ -93,8 +93,9 @@ const ALLOWED_PUBLIC_DIRS = [
   'audio/tongue-twisters',
   // Shared ambient beds (subtle background noise, no speech)
   'audio/artico-course/v1/ambience',
-  // Rehearsal Studio sculpted 3D half-body classmates (CC0 Pixar-style classroom partners)
+  // Rehearsal Studio & 3D Prototype avatars (MIT Microsoft Rocketbox full + shared mocap clips)
   'models/rehearsal',
+  'models/rocketbox',
   // Vocabulary visual artwork (text/audio for Ch. 05-78 are server-gated; Ch. 01-04 are free)
   'vocabulary-ai',
   'vocabulary-art',

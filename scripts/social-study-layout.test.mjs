@@ -263,8 +263,10 @@ test('email and form examples show complete supplied content and explanatory par
       for (const text of ['Name', 'Email address', 'Course choice', 'Submit', 'Registration received. A confirmation will be sent.']) assert.ok(visibleText(form).includes(text))
       assert.equal(/<form|<input|<button/.test(form), false, 'the supplied example cannot send personal information')
       const home = render(createElement(Home))
-      assert.equal((home.match(/class="ah-option ah-option--/g) ?? []).length, 4)
-      assert.equal(home.includes('ah-action'), false)
+      assert.match(home, /class="ah-feature ah-option--orientation"/)
+      assert.match(home, /class="ah-today"/)
+      assert.match(home, /class="ah-course-links"/)
+      assert.match(home, /href="#\/lesson\/146\/study"/)
       for (const href of ['#/foundation/orientation/study', '#/courses?foundation', '#/courses?social', '#/courses?application']) assert.ok(home.includes(`href="${href}"`))
     }
   } finally {

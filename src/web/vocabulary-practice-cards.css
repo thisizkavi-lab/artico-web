@@ -251,3 +251,9 @@
   background:var(--vpr-media); border:1px solid var(--vpr-rule); border-radius:10px;
   max-width:100%; margin:0 0 8px; padding:10px 14px; overflow-wrap:anywhere;
 }
+
+/* Explanation text is available when choosing terms; it does not reveal a
+   hidden answer in the recall card. Keep English as the primary study term. */
+.vpr .vpr-picker-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}
+.vpr .vpr-picker-meaning{color:var(--vpr-muted,var(--vpr-copy));font-size:.76rem;line-height:1.35;overflow-wrap:anywhere}
+@media(max-width:390px){.vpr .vpr-picker-copy{gap:2px}.vpr .vpr-picker-meaning{font-size:.71rem}}

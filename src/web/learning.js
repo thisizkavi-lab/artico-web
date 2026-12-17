@@ -149,6 +149,7 @@ export function parseRoute(hash) {
     return { path: '/home', page: 'home' }
   }
   if (path === 'course' || path === '/course') return { path: '/courses', page: 'courses' }
+  if (path === '/account') return { path, page: 'account' }
   if (path === '/courses?orientation') return { path: '/home', page: 'home' }
   const segments = path.split('?')[0].split('/').filter(Boolean)
   const [page, id, view, scene] = segments
@@ -613,7 +614,10 @@ function isResumePath(path) {
   return route.page === 'vocabulary' && route.path === path
 }
 
+export const isGuidePath = path => /^\/foundation\/(orientation|how-it-works)(\/|$)/.test(path ?? '')
+
 export function visit(learning, path) {
+  if (isGuidePath(path) && learning.last && !isGuidePath(learning.last)) return learning
   return isResumePath(path)
     ? { ...learning, last: path, lastPractice: isPractice(path) ? path : learning.lastPractice }
     : learning

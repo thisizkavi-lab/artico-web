@@ -109,3 +109,10 @@
 .is-english-pilot .aw-topbar .aw-icon-button.ap-initials {
   color: var(--path-link); font-size: 15px; font-weight: 700; background: var(--surface-strong);
 }
+
+/* The phone settings route uses the same controls as the desktop dialog. */
+.ap-page.ap-settings { position: static; width: min(100%, 560px); margin: 20px auto; max-height: none; }
+.ap-page.ap-settings .ap-panel { box-sizing: border-box; }
+.ap-settings [data-swatch="ink"] .ap-sample { background:#263242; color:#dce9f9; }
+.ap-settings [data-swatch="sand"] .ap-sample { background:#f3e4cd; color:#6c461e; }
+.ap-settings [data-swatch="lilac"] .ap-sample { background:#ece2f5; color:#574472; }

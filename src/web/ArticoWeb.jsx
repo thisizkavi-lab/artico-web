@@ -3,7 +3,7 @@ import Breadcrumbs from './Breadcrumbs.jsx'
 import { LanguageSelector, useLanguage } from './Language'
 import { Component, lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Button, Icon } from './components'
-import ProfileDialog, { usePreferences } from './ProfileDialog'
+import ProfileDialog, { Account, usePreferences } from './ProfileDialog'
 import { foundationSteps } from './content'
 import { findSocialLessonMeta, resolveLocalized } from './social-fluency/catalog'
 import { loadLearning, parseRoute, STORAGE_KEY, toggleSaved, visit } from './learning'
@@ -36,6 +36,8 @@ const destinations = [
   { id: 'courses', label: 'Learn', icon: 'book' },
   { id: 'progress', label: 'Progress', icon: 'progress' },
 ]
+
+const mobileDestinations = [destinations[0], destinations[1], { id: 'account', label: 'Account', icon: 'user' }]
 
 function warmSocialFluency() {
   void loadSocialFluency().catch(() => {
@@ -314,7 +316,8 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const currentFoundation = foundationSteps.find((step) => step.id === route.id)
   const foundationTitle = currentFoundation && (language === 'ja' ? currentFoundation.ja : t(currentFoundation.en))
   let screen
-  if (route.page === 'home') screen = <Home />
+  if (route.page === 'home') screen = <Home learning={learning} name={preferences.name} />
+  else if (route.page === 'account' && !isArticoIOS) screen = <Account preferences={preferences} />
   else if (route.page === 'courses')
     screen = <Courses learning={learning} route={route} key={route.path}
       onBrowseSocial={isArticoIOS ? warmSocialFluency : undefined} />
@@ -329,7 +332,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       </Suspense>
     )
   else if (route.page === 'practice') screen = <PracticeLibrary learning={learning} />
-  else if (route.page === 'progress') screen = <Progress learning={learning} update={update} />
+  else if (route.page === 'progress') screen = <Progress key={route.path} learning={learning} update={update} reviewDue={route.path === '/progress?review'} />
   else if (route.page === 'saved')
     screen = <Saved learning={learning} save={save} notify={notify} />
   else if (route.page === 'foundation')
@@ -349,7 +352,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       </Suspense>
     )
   } else {
-    screen = <Home />
+    screen = <Home learning={learning} name={preferences.name} />
   }
   return (
     <div className={'aw-app is-english-pilot' + (isArticoIOS ? ' is-artico-ios' : '')} data-language={language} data-support-lang={activeLanguage}
@@ -431,7 +434,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
         <header className="aw-topbar">
           <Breadcrumbs route={route} language={language} t={t} stageTitle={getLearningStage(route.path)?.title} foundationTitle={foundationTitle} />
           <LanguageSelector />
-          <button type="button" className={'aw-icon-button' + (preferences.initials ? ' ap-initials' : '')}
+          <button type="button" className={'aw-icon-button aw-account-opener' + (preferences.initials ? ' ap-initials' : '')}
             aria-label={t("Your profile")} aria-haspopup="dialog" onClick={() => setModal(true)}>
             {preferences.initials || <Icon name="user" />}
           </button>
@@ -441,6 +444,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
           id="aw-content"
           tabIndex={-1}
           className="aw-viewport"
+          data-study-sheet={['foundation','lesson','vocabulary','application','other-half'].includes(route.page) ? '' : undefined}
           onScroll={recordScroll}
         >
           <div ref={contentRef}>
@@ -448,7 +452,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
           </div>
         </main>
         {!host && <nav className="aw-mobile-nav" aria-label={t("Mobile navigation")}>
-          {destinations.map((destination) => (
+          {mobileDestinations.map((destination) => (
             <a
               key={destination.id}
               href={`#/${destination.id}`}

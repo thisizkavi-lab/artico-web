@@ -9,6 +9,18 @@
       content="artico — One language. Many possibilities. ひとつの言語、たくさんの可能性。場面で理解して、声に出して練習する。登録なしで始められる英語学習。"
     />
     <title>artico — One language. Many possibilities.</title>
+    <script>
+      (() => {
+        const path = location.hash.slice(1).split('?')[0].replace(/\/$/, '')
+        if (!path || path === '/landing') return
+        let theme = 'paper'
+        try {
+          const stored = JSON.parse(localStorage.getItem('artico.preferences.v1'))?.theme
+          if (['paper', 'mist', 'sage', 'ink', 'sand', 'lilac'].includes(stored)) theme = stored
+        } catch { /* Use Paper when device preferences can't be read. */ }
+        document.documentElement.dataset.articoBoot = theme
+      })()
+    </script>
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg?v=2" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

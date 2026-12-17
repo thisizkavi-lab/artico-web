@@ -180,7 +180,7 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', fo
     items.push({ label:foundationTitle || route.id, href:'#' + route.path })
   } else if (route.path === '/courses?application') items = [learn, application]
   else if (route.page === 'saved') items = [{ label:t('Progress'), href:'#/progress' }, { label:t('Saved phrases'), href:'#/saved' }]
-  else items = [{ label:t({ home:'Home', courses:'Learn', progress:'Progress', practice:'Practice' }[route.page] || 'Learn'), href:'#' + route.path }]
+  else items = [{ label:t({ home:'Home', account:'Account', courses:'Learn', progress:'Progress', practice:'Practice' }[route.page] || 'Learn'), href:'#' + route.path }]
   return items.map((item, index) => index === items.length - 1 ? { label:item.label } : item)
 }
 

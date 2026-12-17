@@ -31,16 +31,23 @@ test('all 195 country cards fit exactly their own locally packaged flag and neve
   for (const [code, place] of Object.entries(geometry.waters)) assert.equal(atlasFlagCode(code, place.kind), '')
 })
 
-test('device voice stays offline, English and clear regardless of explanation language', () => {
-  const minimal = { name:'Local Standard', lang:'en-US', localService:true }
-  const good = { name:'Daniel (Enhanced)', lang:'en_GB', localService:true }
-  const novel = { name:'Bad News (Natural)', lang:'en-US', localService:true, default:true }
-  const remote = { name:'American (Natural)', lang:'en-US', localService:false, default:true }
-  const unknown = { name:'Locale unclear', lang:'en-US' }
-  const wrongLanguage = { name:'Kyoko (Premium)', lang:'ja-JP', localService:true }
-  assert.equal(chooseAtlasVoice([remote, wrongLanguage, novel, minimal, good, unknown]), good)
-  assert.equal(chooseAtlasVoice([wrongLanguage, novel, remote, unknown]), null)
-  assert.equal(chooseAtlasVoice([minimal]), minimal)
-  assert.equal(chooseAtlasVoice(undefined), null)
-  assert.equal(atlasSpokenName(geometry.waters['water-sea-japan']), 'Sea of Japan. East Sea')
+test('Atlas speech uses only confirmed female US English local voices, not male, another accent, or network',()=>{
+  const standard={name:'Samantha',lang:'en-US',localService:true,default:true}
+  const natural={name:'Voice 4',voiceURI:'com.apple.siri.natural.Nora',lang:'en-US',localService:true}
+  const enhanced={name:'Ava (Enhanced)',lang:'en_US',localService:true}
+  const blocked=[
+    {name:'Daniel (Enhanced)',lang:'en-GB',localService:true},
+    {name:'Serena (Enhanced)',lang:'en-GB',localService:true},
+    {name:'Alex (Enhanced)',lang:'en-US',localService:true},
+    {name:'Unknown voice',lang:'en-US',localService:true},
+    {name:'Nora (Natural Female)',lang:'en-US',localService:false},
+    {name:'Bad News (Natural Female)',lang:'en-US',localService:true},
+    {name:'Samantha (Male)',lang:'en-US',localService:true},
+  ]
+  assert.equal(chooseAtlasVoice([...blocked, standard]),standard)
+  assert.equal(chooseAtlasVoice([...blocked, standard, natural]),natural)
+  assert.equal(chooseAtlasVoice([standard, enhanced]),enhanced)
+  assert.equal(chooseAtlasVoice(blocked),null)
+  assert.equal(chooseAtlasVoice(undefined),null)
+  assert.equal(atlasSpokenName(geometry.waters['water-sea-japan']),'Sea of Japan. East Sea')
 })

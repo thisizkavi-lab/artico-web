@@ -227,7 +227,7 @@ function VocabularyIndex({ japanese }) {
                 </div>
                 <ul className="vl-word-hits">
                   {wordResults.items.map((hit) => {
-                    const gloss=lang==='en' ? hit.ja : searchMod?.vocabularyStudyGloss?.(hit.term,hit.lesson,lang)
+                    const gloss=searchMod?.vocabularySearchGloss?.(hit,lang)
                     return (
                       <li key={hit.id} className="vl-word-hit">
                         <a className="vl-word-hit-link" href={topicHref(hit.lesson)}>

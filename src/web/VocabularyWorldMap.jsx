@@ -6,6 +6,7 @@ import RecordedVocabularyButton from './RecordedVocabularyButton'
 import VocabularyAtlasSpeak, { useAtlasSpeech } from './VocabularyAtlasSpeak'
 import { atlasFlagCode, atlasSpokenName } from './vocabularyAtlasMedia'
 import { vocabularyStudyGloss } from './vocabularyStudyLocale'
+import { oceanExampleGloss, oceanNepaliNames } from './vocabularyOceanGlosses'
 import useAtlasCamera, { ATLAS_MAX_ZOOM } from './useAtlasCamera'
 import VocabularyGroupChooser from './VocabularyGroupChooser'
 import './vocabulary-world-map.css'
@@ -57,7 +58,7 @@ const localeText = {
   stopAudio: ['Stop audio','音声を止める','आवाज रोक्नुहोस्','停止播放','재생 중지'],
   deviceAudio: ['Device voice','端末の音声','उपकरणको आवाज','设备语音','기기 음성'],
   recordingAudio: ['Course recording','コースの録音','पाठ्यक्रमको रेकर्डिङ','课程录音','코스 녹음'],
-  unavailableAudio: ['No offline English voice in this browser.','このブラウザーではオフライン英語音声を利用できません。','यस ब्राउजरमा इन्टरनेटबिना चल्ने अंग्रेजी आवाज छैन।','此浏览器没有离线英语语音。','이 브라우저에는 오프라인 영어 음성이 없어요.'],
+  unavailableAudio: ['No offline female US English voice is available in this browser.','このブラウザーでは米国英語の女性音声をオフラインで利用できません。','यस ब्राउजरमा इन्टरनेटबिना चल्ने अमेरिकी अंग्रेजीको महिला आवाज छैन।','此浏览器没有可离线使用的美式英语女声。','이 브라우저에서는 오프라인 미국 영어 여성 음성을 사용할 수 없어요.'],
   failedAudio: ['Couldn’t play the device voice. Tap to retry.','端末の音声を再生できませんでした。もう一度お試しください。','उपकरणको आवाज बजेन। फेरि प्रयास गर्नुहोस्।','无法播放设备语音，请重试。','기기 음성을 재생하지 못했어요. 다시 눌러 보세요.'],
   phrases: ['In everyday English','日常英語の例','दैनिक अंग्रेजीमा','日常英语','일상 영어 표현'],
   boundaries: ['Simplified geography, not a sovereignty or navigation reference.','学習用の地図です。主権や航行の参照資料ではありません。','सिकाइका लागि सरल नक्सा। सार्वभौमिकता वा मार्गनिर्देशनको आधिकारिक स्रोत होइन।','简化地理图，不作为主权或航行参考。','학습용 간략 지도입니다. 주권이나 항해의 참고 지도가 아닙니다.'],
@@ -66,6 +67,7 @@ const localeText = {
 
 function cleanName(id, place, lang) {
   if (lang==='en') return place.name
+  if (lang==='ne' && oceanNepaliNames[id]) return oceanNepaliNames[id]
   if (id==='tw') return { ja:'台湾', zh:'台湾',ko:'대만',ne:'ताइवान' }[lang] ?? place.name
   if (lang==='ja' && recorded[id]) return recorded[id].ja
   if (lang==='ne' && id.length===2 && id!=='xk') {
@@ -207,7 +209,11 @@ export default function VocabularyWorldMap({ japanese }) {
               <div className="vl-atlas-language">
                 <div>
                   <h4>{t('phrases')}</h4>
-                  {place.examples.map(example=><p key={example} lang="en">{example}</p>)}
+                  {place.examples.map(example=>{
+                    const support=oceanExampleGloss(example,lang)
+                    return <p key={example}><span lang="en">{example}</span>
+                      {support && <small className="vl-atlas-example-meaning" lang={lang}>{support}</small>}</p>
+                  })}
                 </div>
                 <VocabularyAtlasSpeak playing={speech.playing==='examples'}
                   label={t(speech.playing==='examples' ? 'stopAudio' : 'listenExamples')+' · '+t('deviceAudio')}

@@ -1,0 +1,1291 @@
+{
+  "puppets": {
+    "sam": {
+      "id": "sam",
+      "num": "01",
+      "name": "Sam",
+      "group": "Core Local Friends",
+      "facing": "left",
+      "base": "puppets/sam/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/sam/sam_m_eh.webp",
+          "x": 263,
+          "y": 263,
+          "w": 105,
+          "h": 95
+        },
+        "ah": {
+          "file": "puppets/sam/sam_m_ah.webp",
+          "x": 263,
+          "y": 263,
+          "w": 105,
+          "h": 95
+        },
+        "oh": {
+          "file": "puppets/sam/sam_m_oh.webp",
+          "x": 263,
+          "y": 263,
+          "w": 105,
+          "h": 95
+        },
+        "fv": {
+          "file": "puppets/sam/sam_m_fv.webp",
+          "x": 263,
+          "y": 263,
+          "w": 105,
+          "h": 95
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/sam/sam_e_closed.webp",
+          "x": 253,
+          "y": 176,
+          "w": 136,
+          "h": 80
+        }
+      },
+      "gesture": "puppets/sam/gesture.webp"
+    },
+    "emma": {
+      "id": "emma",
+      "num": "02",
+      "name": "Emma",
+      "group": "Core Local Friends",
+      "facing": "right",
+      "base": "puppets/emma/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/emma/emma_m_eh.webp",
+          "x": 362,
+          "y": 248,
+          "w": 98,
+          "h": 98
+        },
+        "ah": {
+          "file": "puppets/emma/emma_m_ah.webp",
+          "x": 362,
+          "y": 248,
+          "w": 98,
+          "h": 98
+        },
+        "oh": {
+          "file": "puppets/emma/emma_m_oh.webp",
+          "x": 362,
+          "y": 248,
+          "w": 98,
+          "h": 98
+        },
+        "fv": {
+          "file": "puppets/emma/emma_m_fv.webp",
+          "x": 362,
+          "y": 248,
+          "w": 98,
+          "h": 98
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/emma/emma_e_closed.webp",
+          "x": 325,
+          "y": 168,
+          "w": 137,
+          "h": 80
+        }
+      },
+      "gesture": "puppets/emma/gesture.webp",
+      "full": {
+        "w": 720,
+        "h": 1024,
+        "facing": "right",
+        "crownY": 48,
+        "footY": 976,
+        "base": "puppets/emma/full/base.webp",
+        "gesture": "puppets/emma/full/gesture.webp",
+        "mouth": {
+          "closed": null,
+          "eh": {
+            "file": "puppets/emma/full/m_eh.webp",
+            "x": 346,
+            "y": 186,
+            "w": 96,
+            "h": 84
+          },
+          "ah": {
+            "file": "puppets/emma/full/m_ah.webp",
+            "x": 346,
+            "y": 186,
+            "w": 96,
+            "h": 84
+          },
+          "oh": {
+            "file": "puppets/emma/full/m_oh.webp",
+            "x": 346,
+            "y": 186,
+            "w": 96,
+            "h": 84
+          },
+          "fv": {
+            "file": "puppets/emma/full/m_fv.webp",
+            "x": 346,
+            "y": 186,
+            "w": 96,
+            "h": 84
+          }
+        },
+        "eye": {
+          "open": null,
+          "closed": {
+            "file": "puppets/emma/full/e_closed.webp",
+            "x": 334,
+            "y": 129,
+            "w": 120,
+            "h": 50
+          }
+        }
+      }
+    },
+    "hannah": {
+      "id": "hannah",
+      "num": "03",
+      "name": "Hannah",
+      "group": "Core Local Friends",
+      "facing": "left",
+      "base": "puppets/hannah/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/hannah/hannah_m_eh.webp",
+          "x": 282,
+          "y": 238,
+          "w": 100,
+          "h": 89
+        },
+        "ah": {
+          "file": "puppets/hannah/hannah_m_ah.webp",
+          "x": 282,
+          "y": 238,
+          "w": 100,
+          "h": 89
+        },
+        "oh": {
+          "file": "puppets/hannah/hannah_m_oh.webp",
+          "x": 282,
+          "y": 238,
+          "w": 100,
+          "h": 89
+        },
+        "fv": {
+          "file": "puppets/hannah/hannah_m_fv.webp",
+          "x": 282,
+          "y": 238,
+          "w": 100,
+          "h": 89
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/hannah/hannah_e_closed.webp",
+          "x": 267,
+          "y": 172,
+          "w": 142,
+          "h": 58
+        }
+      },
+      "gesture": "puppets/hannah/gesture.webp"
+    },
+    "jake": {
+      "id": "jake",
+      "num": "04",
+      "name": "Jake",
+      "group": "Core Local Friends",
+      "facing": "right",
+      "base": "puppets/jake/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/jake/jake_m_eh.webp",
+          "x": 350,
+          "y": 258,
+          "w": 111,
+          "h": 101
+        },
+        "ah": {
+          "file": "puppets/jake/jake_m_ah.webp",
+          "x": 350,
+          "y": 258,
+          "w": 111,
+          "h": 101
+        },
+        "oh": {
+          "file": "puppets/jake/jake_m_oh.webp",
+          "x": 350,
+          "y": 258,
+          "w": 111,
+          "h": 101
+        },
+        "fv": {
+          "file": "puppets/jake/jake_m_fv.webp",
+          "x": 350,
+          "y": 258,
+          "w": 111,
+          "h": 101
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/jake/jake_e_closed.webp",
+          "x": 336,
+          "y": 170,
+          "w": 136,
+          "h": 78
+        }
+      },
+      "gesture": "puppets/jake/gesture.webp"
+    },
+    "sakura": {
+      "id": "sakura",
+      "num": "05",
+      "name": "Sakura",
+      "group": "Japan Learners",
+      "facing": "right",
+      "base": "puppets/sakura/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/sakura/sakura_m_eh.webp",
+          "x": 367,
+          "y": 240,
+          "w": 97,
+          "h": 95
+        },
+        "ah": {
+          "file": "puppets/sakura/sakura_m_ah.webp",
+          "x": 367,
+          "y": 240,
+          "w": 97,
+          "h": 95
+        },
+        "oh": {
+          "file": "puppets/sakura/sakura_m_oh.webp",
+          "x": 367,
+          "y": 240,
+          "w": 97,
+          "h": 95
+        },
+        "fv": {
+          "file": "puppets/sakura/sakura_m_fv.webp",
+          "x": 367,
+          "y": 240,
+          "w": 97,
+          "h": 95
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/sakura/sakura_e_closed.webp",
+          "x": 339,
+          "y": 171,
+          "w": 140,
+          "h": 60
+        }
+      },
+      "gesture": "puppets/sakura/gesture.webp",
+      "full": {
+        "w": 720,
+        "h": 1024,
+        "facing": "right",
+        "crownY": 48,
+        "footY": 976,
+        "base": "puppets/sakura/full/base.webp",
+        "gesture": "puppets/sakura/full/gesture.webp",
+        "mouth": {
+          "closed": null,
+          "eh": {
+            "file": "puppets/sakura/full/m_eh.webp",
+            "x": 348,
+            "y": 184,
+            "w": 96,
+            "h": 84
+          },
+          "ah": {
+            "file": "puppets/sakura/full/m_ah.webp",
+            "x": 348,
+            "y": 184,
+            "w": 96,
+            "h": 84
+          },
+          "oh": {
+            "file": "puppets/sakura/full/m_oh.webp",
+            "x": 348,
+            "y": 184,
+            "w": 96,
+            "h": 84
+          },
+          "fv": {
+            "file": "puppets/sakura/full/m_fv.webp",
+            "x": 348,
+            "y": 184,
+            "w": 96,
+            "h": 84
+          }
+        },
+        "eye": {
+          "open": null,
+          "closed": {
+            "file": "puppets/sakura/full/e_closed.webp",
+            "x": 340,
+            "y": 130,
+            "w": 116,
+            "h": 46
+          }
+        }
+      }
+    },
+    "kenji": {
+      "id": "kenji",
+      "num": "06",
+      "name": "Kenji",
+      "group": "Japan Learners",
+      "facing": "left",
+      "base": "puppets/kenji/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/kenji/kenji_m_eh.webp",
+          "x": 260,
+          "y": 276,
+          "w": 107,
+          "h": 81
+        },
+        "ah": {
+          "file": "puppets/kenji/kenji_m_ah.webp",
+          "x": 260,
+          "y": 276,
+          "w": 107,
+          "h": 81
+        },
+        "oh": {
+          "file": "puppets/kenji/kenji_m_oh.webp",
+          "x": 260,
+          "y": 276,
+          "w": 107,
+          "h": 81
+        },
+        "fv": {
+          "file": "puppets/kenji/kenji_m_fv.webp",
+          "x": 260,
+          "y": 276,
+          "w": 107,
+          "h": 81
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/kenji/kenji_e_closed.webp",
+          "x": 242,
+          "y": 191,
+          "w": 149,
+          "h": 59
+        }
+      },
+      "gesture": "puppets/kenji/gesture.webp"
+    },
+    "momo": {
+      "id": "momo",
+      "num": "07",
+      "name": "Momo",
+      "group": "Japan Learners",
+      "facing": "right",
+      "base": "puppets/momo/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/momo/momo_m_eh.webp",
+          "x": 363,
+          "y": 287,
+          "w": 110,
+          "h": 77
+        },
+        "ah": {
+          "file": "puppets/momo/momo_m_ah.webp",
+          "x": 363,
+          "y": 287,
+          "w": 110,
+          "h": 77
+        },
+        "oh": {
+          "file": "puppets/momo/momo_m_oh.webp",
+          "x": 363,
+          "y": 287,
+          "w": 110,
+          "h": 77
+        },
+        "fv": {
+          "file": "puppets/momo/momo_m_fv.webp",
+          "x": 363,
+          "y": 287,
+          "w": 110,
+          "h": 77
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/momo/momo_e_closed.webp",
+          "x": 316,
+          "y": 198,
+          "w": 159,
+          "h": 65
+        }
+      },
+      "gesture": "puppets/momo/gesture.webp"
+    },
+    "raju": {
+      "id": "raju",
+      "num": "08",
+      "name": "Raju",
+      "group": "Nepal & South Asia",
+      "facing": "left",
+      "base": "puppets/raju/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/raju/raju_m_eh.webp",
+          "x": 284,
+          "y": 225,
+          "w": 90,
+          "h": 83
+        },
+        "ah": {
+          "file": "puppets/raju/raju_m_ah.webp",
+          "x": 284,
+          "y": 225,
+          "w": 90,
+          "h": 83
+        },
+        "oh": {
+          "file": "puppets/raju/raju_m_oh.webp",
+          "x": 284,
+          "y": 225,
+          "w": 90,
+          "h": 83
+        },
+        "fv": {
+          "file": "puppets/raju/raju_m_fv.webp",
+          "x": 284,
+          "y": 225,
+          "w": 90,
+          "h": 83
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/raju/raju_e_closed.webp",
+          "x": 268,
+          "y": 140,
+          "w": 127,
+          "h": 101
+        }
+      },
+      "gesture": "puppets/raju/gesture.webp"
+    },
+    "asha": {
+      "id": "asha",
+      "num": "09",
+      "name": "Asha",
+      "group": "Nepal & South Asia",
+      "facing": "right",
+      "base": "puppets/asha/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/asha/asha_m_eh.webp",
+          "x": 350,
+          "y": 271,
+          "w": 111,
+          "h": 90
+        },
+        "ah": {
+          "file": "puppets/asha/asha_m_ah.webp",
+          "x": 350,
+          "y": 271,
+          "w": 111,
+          "h": 90
+        },
+        "oh": {
+          "file": "puppets/asha/asha_m_oh.webp",
+          "x": 350,
+          "y": 271,
+          "w": 111,
+          "h": 90
+        },
+        "fv": {
+          "file": "puppets/asha/asha_m_fv.webp",
+          "x": 350,
+          "y": 271,
+          "w": 111,
+          "h": 90
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/asha/asha_e_closed.webp",
+          "x": 318,
+          "y": 179,
+          "w": 167,
+          "h": 88
+        }
+      },
+      "gesture": "puppets/asha/gesture.webp"
+    },
+    "sabina": {
+      "id": "sabina",
+      "num": "10",
+      "name": "Sabina",
+      "group": "Nepal & South Asia",
+      "facing": "left",
+      "base": "puppets/sabina/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/sabina/sabina_m_eh.webp",
+          "x": 261,
+          "y": 267,
+          "w": 109,
+          "h": 92
+        },
+        "ah": {
+          "file": "puppets/sabina/sabina_m_ah.webp",
+          "x": 261,
+          "y": 267,
+          "w": 109,
+          "h": 92
+        },
+        "oh": {
+          "file": "puppets/sabina/sabina_m_oh.webp",
+          "x": 261,
+          "y": 267,
+          "w": 109,
+          "h": 92
+        },
+        "fv": {
+          "file": "puppets/sabina/sabina_m_fv.webp",
+          "x": 261,
+          "y": 267,
+          "w": 109,
+          "h": 92
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/sabina/sabina_e_closed.webp",
+          "x": 247,
+          "y": 184,
+          "w": 155,
+          "h": 65
+        }
+      },
+      "gesture": "puppets/sabina/gesture.webp"
+    },
+    "rohan": {
+      "id": "rohan",
+      "num": "11",
+      "name": "Rohan",
+      "group": "Nepal & South Asia",
+      "facing": "right",
+      "base": "puppets/rohan/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/rohan/rohan_m_eh.webp",
+          "x": 355,
+          "y": 281,
+          "w": 127,
+          "h": 87
+        },
+        "ah": {
+          "file": "puppets/rohan/rohan_m_ah.webp",
+          "x": 355,
+          "y": 281,
+          "w": 127,
+          "h": 87
+        },
+        "oh": {
+          "file": "puppets/rohan/rohan_m_oh.webp",
+          "x": 355,
+          "y": 281,
+          "w": 127,
+          "h": 87
+        },
+        "fv": {
+          "file": "puppets/rohan/rohan_m_fv.webp",
+          "x": 355,
+          "y": 281,
+          "w": 127,
+          "h": 87
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/rohan/rohan_e_closed.webp",
+          "x": 336,
+          "y": 179,
+          "w": 153,
+          "h": 87
+        }
+      },
+      "gesture": "puppets/rohan/gesture.webp"
+    },
+    "mei": {
+      "id": "mei",
+      "num": "12",
+      "name": "Mei",
+      "group": "China Learners",
+      "facing": "right",
+      "base": "puppets/mei/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/mei/mei_m_eh.webp",
+          "x": 337,
+          "y": 238,
+          "w": 105,
+          "h": 94
+        },
+        "ah": {
+          "file": "puppets/mei/mei_m_ah.webp",
+          "x": 337,
+          "y": 238,
+          "w": 105,
+          "h": 94
+        },
+        "oh": {
+          "file": "puppets/mei/mei_m_oh.webp",
+          "x": 337,
+          "y": 238,
+          "w": 105,
+          "h": 94
+        },
+        "fv": {
+          "file": "puppets/mei/mei_m_fv.webp",
+          "x": 337,
+          "y": 238,
+          "w": 105,
+          "h": 94
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/mei/mei_e_closed.webp",
+          "x": 308,
+          "y": 170,
+          "w": 150,
+          "h": 60
+        }
+      },
+      "gesture": "puppets/mei/gesture.webp"
+    },
+    "wei": {
+      "id": "wei",
+      "num": "13",
+      "name": "Wei",
+      "group": "China Learners",
+      "facing": "right",
+      "base": "puppets/wei/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/wei/wei_m_eh.webp",
+          "x": 350,
+          "y": 249,
+          "w": 100,
+          "h": 92
+        },
+        "ah": {
+          "file": "puppets/wei/wei_m_ah.webp",
+          "x": 350,
+          "y": 249,
+          "w": 100,
+          "h": 92
+        },
+        "oh": {
+          "file": "puppets/wei/wei_m_oh.webp",
+          "x": 350,
+          "y": 249,
+          "w": 100,
+          "h": 92
+        },
+        "fv": {
+          "file": "puppets/wei/wei_m_fv.webp",
+          "x": 350,
+          "y": 249,
+          "w": 100,
+          "h": 92
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/wei/wei_e_closed.webp",
+          "x": 330,
+          "y": 175,
+          "w": 135,
+          "h": 59
+        }
+      },
+      "gesture": "puppets/wei/gesture.webp"
+    },
+    "minho": {
+      "id": "minho",
+      "num": "14",
+      "name": "Minho",
+      "group": "Korea Learners",
+      "facing": "left",
+      "base": "puppets/minho/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/minho/minho_m_eh.webp",
+          "x": 266,
+          "y": 256,
+          "w": 108,
+          "h": 96
+        },
+        "ah": {
+          "file": "puppets/minho/minho_m_ah.webp",
+          "x": 266,
+          "y": 256,
+          "w": 108,
+          "h": 96
+        },
+        "oh": {
+          "file": "puppets/minho/minho_m_oh.webp",
+          "x": 266,
+          "y": 256,
+          "w": 108,
+          "h": 96
+        },
+        "fv": {
+          "file": "puppets/minho/minho_m_fv.webp",
+          "x": 266,
+          "y": 256,
+          "w": 108,
+          "h": 96
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/minho/minho_e_closed.webp",
+          "x": 252,
+          "y": 185,
+          "w": 146,
+          "h": 59
+        }
+      },
+      "gesture": "puppets/minho/gesture.webp"
+    },
+    "jisoo": {
+      "id": "jisoo",
+      "num": "15",
+      "name": "Jisoo",
+      "group": "Korea Learners",
+      "facing": "right",
+      "base": "puppets/jisoo/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/jisoo/jisoo_m_eh.webp",
+          "x": 358,
+          "y": 225,
+          "w": 93,
+          "h": 81
+        },
+        "ah": {
+          "file": "puppets/jisoo/jisoo_m_ah.webp",
+          "x": 358,
+          "y": 225,
+          "w": 93,
+          "h": 81
+        },
+        "oh": {
+          "file": "puppets/jisoo/jisoo_m_oh.webp",
+          "x": 358,
+          "y": 225,
+          "w": 93,
+          "h": 81
+        },
+        "fv": {
+          "file": "puppets/jisoo/jisoo_m_fv.webp",
+          "x": 358,
+          "y": 225,
+          "w": 93,
+          "h": 81
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/jisoo/jisoo_e_closed.webp",
+          "x": 330,
+          "y": 157,
+          "w": 132,
+          "h": 58
+        }
+      },
+      "gesture": "puppets/jisoo/gesture.webp"
+    },
+    "ielts_examiner": {
+      "id": "ielts_examiner",
+      "num": "16",
+      "name": "IELTS Examiner",
+      "group": "IELTS Speaking Studio",
+      "facing": "left",
+      "base": "puppets/ielts_examiner/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/ielts_examiner/ielts_examiner_m_eh.webp",
+          "x": 268,
+          "y": 257,
+          "w": 101,
+          "h": 98
+        },
+        "ah": {
+          "file": "puppets/ielts_examiner/ielts_examiner_m_ah.webp",
+          "x": 268,
+          "y": 257,
+          "w": 101,
+          "h": 98
+        },
+        "oh": {
+          "file": "puppets/ielts_examiner/ielts_examiner_m_oh.webp",
+          "x": 268,
+          "y": 257,
+          "w": 101,
+          "h": 98
+        },
+        "fv": {
+          "file": "puppets/ielts_examiner/ielts_examiner_m_fv.webp",
+          "x": 268,
+          "y": 257,
+          "w": 101,
+          "h": 98
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/ielts_examiner/ielts_examiner_e_closed.webp",
+          "x": 245,
+          "y": 179,
+          "w": 191,
+          "h": 71
+        }
+      },
+      "gesture": "puppets/ielts_examiner/gesture.webp"
+    },
+    "ielts_luke": {
+      "id": "ielts_luke",
+      "num": "17",
+      "name": "Luke (IELTS)",
+      "group": "IELTS Speaking Studio",
+      "facing": "right",
+      "base": "puppets/ielts_luke/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/ielts_luke/ielts_luke_m_eh.webp",
+          "x": 355,
+          "y": 280,
+          "w": 114,
+          "h": 82
+        },
+        "ah": {
+          "file": "puppets/ielts_luke/ielts_luke_m_ah.webp",
+          "x": 355,
+          "y": 280,
+          "w": 114,
+          "h": 82
+        },
+        "oh": {
+          "file": "puppets/ielts_luke/ielts_luke_m_oh.webp",
+          "x": 355,
+          "y": 280,
+          "w": 114,
+          "h": 82
+        },
+        "fv": {
+          "file": "puppets/ielts_luke/ielts_luke_m_fv.webp",
+          "x": 355,
+          "y": 280,
+          "w": 114,
+          "h": 82
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/ielts_luke/ielts_luke_e_closed.webp",
+          "x": 336,
+          "y": 197,
+          "w": 146,
+          "h": 59
+        }
+      },
+      "gesture": "puppets/ielts_luke/gesture.webp"
+    },
+    "npc_staff": {
+      "id": "npc_staff",
+      "num": "18",
+      "name": "Cafe / Shop Staff",
+      "group": "Role NPCs",
+      "facing": "left",
+      "base": "puppets/npc_staff/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/npc_staff/npc_staff_m_eh.webp",
+          "x": 253,
+          "y": 259,
+          "w": 106,
+          "h": 98
+        },
+        "ah": {
+          "file": "puppets/npc_staff/npc_staff_m_ah.webp",
+          "x": 253,
+          "y": 259,
+          "w": 106,
+          "h": 98
+        },
+        "oh": {
+          "file": "puppets/npc_staff/npc_staff_m_oh.webp",
+          "x": 253,
+          "y": 259,
+          "w": 106,
+          "h": 98
+        },
+        "fv": {
+          "file": "puppets/npc_staff/npc_staff_m_fv.webp",
+          "x": 253,
+          "y": 259,
+          "w": 106,
+          "h": 98
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/npc_staff/npc_staff_e_closed.webp",
+          "x": 236,
+          "y": 186,
+          "w": 149,
+          "h": 60
+        }
+      },
+      "gesture": "puppets/npc_staff/gesture.webp"
+    },
+    "npc_senior": {
+      "id": "npc_senior",
+      "num": "19",
+      "name": "Senior Manager",
+      "group": "Role NPCs",
+      "facing": "right",
+      "base": "puppets/npc_senior/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/npc_senior/npc_senior_m_eh.webp",
+          "x": 337,
+          "y": 304,
+          "w": 151,
+          "h": 71
+        },
+        "ah": {
+          "file": "puppets/npc_senior/npc_senior_m_ah.webp",
+          "x": 337,
+          "y": 304,
+          "w": 151,
+          "h": 71
+        },
+        "oh": {
+          "file": "puppets/npc_senior/npc_senior_m_oh.webp",
+          "x": 337,
+          "y": 304,
+          "w": 151,
+          "h": 71
+        },
+        "fv": {
+          "file": "puppets/npc_senior/npc_senior_m_fv.webp",
+          "x": 337,
+          "y": 304,
+          "w": 151,
+          "h": 71
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/npc_senior/npc_senior_e_closed.webp",
+          "x": 328,
+          "y": 197,
+          "w": 165,
+          "h": 84
+        }
+      },
+      "gesture": "puppets/npc_senior/gesture.webp",
+      "full": {
+        "w": 720,
+        "h": 1024,
+        "facing": "right",
+        "crownY": 48,
+        "footY": 976,
+        "base": "puppets/npc_senior/full/base.webp",
+        "gesture": "puppets/npc_senior/full/gesture.webp",
+        "mouth": {
+          "closed": null,
+          "eh": {
+            "file": "puppets/npc_senior/full/m_eh.webp",
+            "x": 348,
+            "y": 182,
+            "w": 96,
+            "h": 84
+          },
+          "ah": {
+            "file": "puppets/npc_senior/full/m_ah.webp",
+            "x": 348,
+            "y": 182,
+            "w": 96,
+            "h": 84
+          },
+          "oh": {
+            "file": "puppets/npc_senior/full/m_oh.webp",
+            "x": 348,
+            "y": 182,
+            "w": 96,
+            "h": 84
+          },
+          "fv": {
+            "file": "puppets/npc_senior/full/m_fv.webp",
+            "x": 348,
+            "y": 182,
+            "w": 96,
+            "h": 84
+          }
+        },
+        "eye": {
+          "open": null,
+          "closed": {
+            "file": "puppets/npc_senior/full/e_closed.webp",
+            "x": 368,
+            "y": 134,
+            "w": 88,
+            "h": 32
+          }
+        },
+        "hands": {
+          "rest": {
+            "x": 280,
+            "y": 616,
+            "gripOverlay": {
+              "file": "puppets/npc_senior/full/grip_fingers.webp",
+              "x": 246,
+              "y": 568,
+              "w": 68,
+              "h": 78
+            }
+          }
+        }
+      }
+    },
+    "npc_clinician": {
+      "id": "npc_clinician",
+      "num": "20",
+      "name": "Clinician / Doctor",
+      "group": "Role NPCs",
+      "facing": "left",
+      "base": "puppets/npc_clinician/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/npc_clinician/npc_clinician_m_eh.webp",
+          "x": 263,
+          "y": 294,
+          "w": 104,
+          "h": 71
+        },
+        "ah": {
+          "file": "puppets/npc_clinician/npc_clinician_m_ah.webp",
+          "x": 263,
+          "y": 294,
+          "w": 104,
+          "h": 71
+        },
+        "oh": {
+          "file": "puppets/npc_clinician/npc_clinician_m_oh.webp",
+          "x": 263,
+          "y": 294,
+          "w": 104,
+          "h": 71
+        },
+        "fv": {
+          "file": "puppets/npc_clinician/npc_clinician_m_fv.webp",
+          "x": 263,
+          "y": 294,
+          "w": 104,
+          "h": 71
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/npc_clinician/npc_clinician_e_closed.webp",
+          "x": 252,
+          "y": 203,
+          "w": 144,
+          "h": 77
+        }
+      },
+      "gesture": "puppets/npc_clinician/gesture.webp"
+    },
+    "npc_agent": {
+      "id": "npc_agent",
+      "num": "21",
+      "name": "Desk / Transit Agent",
+      "group": "Role NPCs",
+      "facing": "right",
+      "base": "puppets/npc_agent/base.webp",
+      "mouth": {
+        "closed": null,
+        "eh": {
+          "file": "puppets/npc_agent/npc_agent_m_eh.webp",
+          "x": 333,
+          "y": 260,
+          "w": 123,
+          "h": 102
+        },
+        "ah": {
+          "file": "puppets/npc_agent/npc_agent_m_ah.webp",
+          "x": 333,
+          "y": 260,
+          "w": 123,
+          "h": 102
+        },
+        "oh": {
+          "file": "puppets/npc_agent/npc_agent_m_oh.webp",
+          "x": 333,
+          "y": 260,
+          "w": 123,
+          "h": 102
+        },
+        "fv": {
+          "file": "puppets/npc_agent/npc_agent_m_fv.webp",
+          "x": 333,
+          "y": 260,
+          "w": 123,
+          "h": 102
+        }
+      },
+      "eye": {
+        "open": null,
+        "closed": {
+          "file": "puppets/npc_agent/npc_agent_e_closed.webp",
+          "x": 320,
+          "y": 168,
+          "w": 147,
+          "h": 82
+        }
+      },
+      "gesture": "puppets/npc_agent/gesture.webp"
+    }
+  },
+  "sets": {
+    "cafe": {
+      "bg": "sets/cafe_bg.webp",
+      "fg": "sets/cafe_fg.webp"
+    },
+    "pub": {
+      "bg": "sets/pub_bg.webp",
+      "fg": "sets/pub_fg.webp"
+    },
+    "restaurant": {
+      "bg": "sets/restaurant_bg.webp",
+      "fg": "sets/restaurant_fg.webp"
+    },
+    "park": {
+      "bg": "sets/park_bg.webp",
+      "fg": null
+    },
+    "office": {
+      "bg": "sets/office_bg.webp",
+      "fg": "sets/office_fg.webp"
+    },
+    "home": {
+      "bg": "sets/home_bg.webp",
+      "fg": "sets/home_fg.webp"
+    },
+    "kitchen": {
+      "bg": "sets/kitchen_bg.webp",
+      "fg": "sets/kitchen_fg.webp"
+    },
+    "street": {
+      "bg": "sets/street_bg.webp",
+      "fg": null
+    },
+    "clinic": {
+      "bg": "sets/clinic_bg.webp",
+      "fg": "sets/clinic_fg.webp"
+    },
+    "grocery": {
+      "bg": "sets/grocery_bg.webp",
+      "fg": "sets/grocery_fg.webp"
+    },
+    "transit": {
+      "bg": "sets/transit_bg.webp",
+      "fg": "sets/transit_fg.webp"
+    },
+    "lobby": {
+      "bg": "sets/lobby_bg.webp",
+      "fg": null
+    },
+    "cafe_counter": {
+      "bg": "sets/cafe_counter_bg.webp",
+      "fg": null
+    },
+    "home_entry": {
+      "bg": "sets/home_entry_bg.webp",
+      "fg": null
+    },
+    "office_hall": {
+      "bg": "sets/office_hall_bg.webp",
+      "fg": null
+    }
+  },
+  "props": {
+    "briefcase": {
+      "file": "props/briefcase.webp",
+      "w": 664,
+      "h": 602,
+      "gripX": 332,
+      "gripY": 28,
+      "kitHeight": 172,
+      "layer": "front",
+      "hand": "rest"
+    }
+  }
+}

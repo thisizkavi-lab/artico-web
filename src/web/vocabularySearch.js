@@ -5,6 +5,7 @@ import { countries, placePhrases, placeWords } from './vocabularyLesson01'
 import { numberGroups } from './vocabularyLesson02'
 import { vocabularyJapanese } from './vocabularySupport'
 import { vocabularyStudyGloss } from './vocabularyStudyLocale'
+import { vocabularyStudyPlan } from './vocabularyStudyInventory'
 
 export { vocabularyStudyGloss }
 
@@ -181,6 +182,18 @@ function scoreEntry(entry, q, tokens, j) {
   return score
 }
 
+export function vocabularySearchGloss(entry, activeLanguage) {
+  const lang = activeLanguage === 'en' ? 'ja' : activeLanguage
+  const ja = lang === 'ja' ? vocabularyStudyPlan(entry.lesson)?.jaGloss : null
+  const exact = vocabularyStudyGloss(entry.term, entry.lesson, lang, ja?.[entry.term])
+  if (exact) return exact
+  if (entry.canonical) {
+    const canonical = vocabularyStudyGloss(entry.canonical, entry.lesson, lang, ja?.[entry.canonical])
+    if (canonical) return canonical
+  }
+  return lang === 'ja' ? entry.ja || null : null
+}
+
 export function searchVocabularyWords(query, { limit = 60, lang = 'en' } = {}) {
   const q = normalize(query)
   if (!q) return { items: [], total: 0 }
@@ -188,9 +201,9 @@ export function searchVocabularyWords(query, { limit = 60, lang = 'en' } = {}) {
   const tokens = q.split(' ').filter(Boolean)
   const index = buildVocabularySearchIndex()
   const ranked = []
-  const selectedGloss = ['ne', 'zh', 'ko'].includes(lang)
+  const selectedGloss = ['en', 'ja', 'ne', 'zh', 'ko'].includes(lang)
   if (selectedGloss && !cachedGlosses.has(lang)) {
-    cachedGlosses.set(lang,index.map(entry => normalize(vocabularyStudyGloss(entry.term,entry.lesson,lang))))
+    cachedGlosses.set(lang,index.map(entry => normalize(vocabularySearchGloss(entry,lang))))
   }
   const glosses = selectedGloss && cachedGlosses.get(lang)
 

@@ -1,0 +1,730 @@
+/*
+ * Course UI theme contract. The --ui-* aliases are resolved on the app shell:
+ * old workspaces may shadow --ink, --paper and --line without changing them.
+ * Theme the page, lesson cards, controls and authored text, not image pixels,
+ * film colors, 3D lighting, or the color and material of illustrated objects.
+ */
+.aw-app.is-english-pilot {
+  --ui-canvas: var(--paper);
+  --ui-sheet: var(--surface);
+  --ui-raised: color-mix(in srgb, var(--surface) 66%, var(--path-track));
+  --ui-track: var(--path-track);
+  --ui-selected: var(--surface-strong);
+  --ui-rule: var(--path-hairline);
+  --ui-outline: color-mix(in srgb, var(--muted) 55%, var(--path-hairline));
+  --ui-copy: var(--ink);
+  --ui-muted: var(--muted);
+  --ui-link: var(--path-link);
+  --ui-action: var(--brand);
+  --ui-on-action: var(--on-brand);
+  --ui-good: #1d6952;
+  --ui-good-bg: var(--path-mint);
+  --ui-warn: #795313;
+  --ui-warn-bg: var(--path-yellow);
+  --ui-bad: #973e40;
+  --ui-bad-bg: #f9e3e2;
+}
+
+.aw-app.is-english-pilot[data-theme="ink"] {
+  --ui-good: #b4ecda;
+  --ui-warn: #f6d99f;
+  --ui-bad: #ffc0ba;
+  --ui-bad-bg: #472e37;
+}
+
+.aw-app.is-english-pilot .aw-viewport {
+  background-color: var(--ui-canvas);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .aw-topbar {
+  background-color: var(--ui-canvas);
+  color: var(--ui-copy);
+}
+
+/* Foundation and the Social Fluency lesson frame. */
+.aw-app.is-english-pilot .ip-page {
+  --ip-blue: var(--ui-link);
+  --ip-blue-soft: var(--ui-selected);
+  --ip-border: var(--ui-rule);
+  --ip-muted: var(--ui-muted);
+  --ip-white: var(--ui-sheet);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .ip-page :is(.ip-mode-bar,.ip-mobile-nav,.ip-lesson-nav) {
+  background-color: var(--ui-canvas);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .ip-page :is(.ip-mode-switch,.ip-practice-modes,.ip-toggle) {
+  background-color: var(--ui-track);
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot :is(.ip-mode-switch,.ip-practice-modes) > :is(a,button) {
+  color: var(--ui-muted);
+}
+.aw-app.is-english-pilot :is(.ip-mode-switch,.ip-practice-modes) > :is([aria-current],[aria-pressed="true"],.is-active) {
+  background: var(--ui-sheet);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot :is(.ip-mode-bar,.ip-lesson-navigation,.ln-page,.ip-lesson-heading,.ip-section,.ip-reading) :is(.ip-prose,.ip-title-ja,.ip-mode-detail) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .ip-page :is(.rf-letter-check-card,.rf-letter-check-choice,.rf-review-card,.rf-writing-sheet,.ip-section-nav > nav,.ip-phrase,.ip-select-card) {
+  background-color: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .ip-page :is(.ip-select-card.is-selected,.rf-letter-check-choice[aria-pressed="true"],.rf-alphabet button[data-paired]) {
+  background-color: var(--ui-selected);
+  border-color: var(--ui-outline);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .ip-page :is(.ip-primary,.ip-secondary,.ip-complete-card,.ip-starter) {
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .ip-page .ip-secondary {
+  background-color: var(--ui-sheet);
+  color: var(--ui-link);
+}
+
+.aw-app.is-english-pilot .sfv5-page :is(.ar-page,.ar-shared-study) {
+  --ar-ink: var(--ui-copy);
+  --ar-muted: var(--ui-muted);
+  --ar-blue: var(--ui-link);
+  --ar-border: var(--ui-rule);
+  color: var(--ui-copy);
+  background-color: var(--ui-canvas);
+}
+.aw-app.is-english-pilot .sfv5-page :is(.ar-section,.ip-section,.ar-f14-board) {
+  --ar-study-surface: color-mix(in srgb, var(--ar-section-accent, #5c7fbe) 8%, var(--ui-sheet));
+  --ar-study-raised: color-mix(in srgb, var(--ar-section-accent, #5c7fbe) 13%, var(--ui-sheet));
+  --ar-study-line: color-mix(in srgb, var(--ar-section-accent, #5c7fbe) 16%, var(--ui-rule));
+  --study-paper: var(--ar-study-surface);
+}
+.aw-app.is-english-pilot .sfv5-page .ar-page > .ar-section,
+.aw-app.is-english-pilot .sfv5-page .ar-shared-study > .ar-section {
+  background: color-mix(in srgb, var(--ar-section-accent, #5c7fbe) 7%, var(--ui-canvas));
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .sfv5-page :is(.ar-section-heading h2>span,.reference-link,.ar-target-en) { color: var(--ui-link); }
+.aw-app.is-english-pilot .sfv5-page :is(.ar-study-translation,.ar-spatial-or,.ar-meaning,.ar-translation,.ar-spatial-hint) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .sfv5-page .ar-spatial-group { background-color: var(--ui-sheet); border-color: var(--ui-rule); }
+.aw-app.is-english-pilot .sfv5-page .ar-spatial-group.is-band-b { background-color: var(--ui-raised); }
+.aw-app.is-english-pilot .sfv5-page :is(.ar-spatial-pill.is-them,.ar-spatial-pill.is-alt,.ar-vocab-prep-pill,.ar-vocab-prep-detail) {
+  background-color: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .sfv5-page :is(.ar-spatial-pill.is-you.is-alt,.ar-spatial-pill.is-selected,.ar-vocab-prep-pill.is-selected) {
+  background-color: var(--ui-selected);
+  border-color: var(--ui-outline);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot #l42-vocab-prep { --cm-cream: var(--ui-warn-bg); }
+.aw-app.is-english-pilot .sfv5-page :is(.ar-page,.ar-shared-study).ar-compact-study-notes :is(.ar-c03-chat-outgoing .ar-c03-chat-bubble,.ar-line.ar-right .ar-dialogue-bubble,.ar-phrase-example-row.is-outgoing .ar-phrase-example-bubble,.ip-turn.is-outgoing .ip-phrase, .ar-study-table thead,.ar-ch02-table thead) {
+  background-color: var(--ar-study-raised);
+}
+.aw-app.is-english-pilot .sfv5-page :is(.prac-picker-card,.prac-quiz-card,.prac-search,.prac-phrase-tile,.prac-quiz-option,.prac-pill,.prac-record-button) {
+  background-color: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .sfv5-page :is(.prac-phrase-tile.is-selected,.prac-pill.is-active,.prac-quiz-option.is-selected) {
+  background-color: var(--ui-selected);
+  border-color: var(--ui-outline);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .sfv5-page :is(.prac-scenario-banner,.prac-tile-media) {
+  background-color: var(--ui-raised);
+  color: var(--ui-copy);
+}
+
+/* Reference and exam components have independent historic palette names. */
+.aw-app.is-english-pilot :is(.ie-page,.ac-tests,.ie2-root,.ie2-ref) {
+  --ie-ink: var(--ui-copy);
+  --ie-heading: var(--ui-copy);
+  --ie-body: var(--ui-copy);
+  --ie-muted: var(--ui-muted);
+  --ie-line: var(--ui-rule);
+  --ie-line-soft: var(--ui-rule);
+  --ie-surface: var(--ui-sheet);
+  --ie-paper: var(--ui-canvas);
+  --ie-subtle: var(--ui-raised);
+  --ie-hover: var(--ui-raised);
+  --ie-accent: var(--ui-link);
+  --ie-accent-hover: var(--ui-link);
+  --ie-tint: var(--ui-selected);
+  --ie-tint-border: var(--ui-outline);
+  --ie-danger: var(--ui-bad);
+  --ie-danger-bg: var(--ui-bad-bg);
+  --ie-danger-border: var(--ui-outline);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot :is(.ie2-root,.ie2-ref,.ie2-ref-bar,.ie2-ref-main) {
+  background-color: var(--ui-canvas);
+}
+.aw-app.is-english-pilot .aw-ielts-rail-link { color: var(--ui-muted); }
+.aw-app.is-english-pilot .aw-ielts-rail-link:is(:hover,.is-current) {
+  color: var(--ui-link);
+  background: var(--ui-selected);
+}
+.aw-app.is-english-pilot .ie2-ref :is(.switch,.ref-tabs) {
+  background-color: var(--ui-track);
+  color: var(--ui-muted);
+}
+.aw-app.is-english-pilot .ie2-ref :is(.switch,.ref-tabs) > :is([aria-current],[aria-pressed="true"],.active) {
+  background-color: var(--ui-sheet);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot :is(.ie2-ref,.part-study) :is(.sheet,.part-example-card,.part-example-picker,.part-callout,.secondary,.lesson-nav,.exam-workspace) {
+  background-color: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .part-study :is(.audio-frame,.part-example-reason) { background-color: var(--ui-selected); color: var(--ui-copy); }
+.aw-app.is-english-pilot .part-study :is(.listen-explanation,.part-note,.note) { background-color: var(--ui-warn-bg); color: var(--ui-warn); }
+.aw-app.is-english-pilot .part-study .ink-rejected { background-color: var(--ui-bad-bg); color: var(--ui-bad); }
+.aw-app.is-english-pilot .part-study .ink-cue { background-color: var(--ui-warn-bg); color: var(--ui-warn); }
+.aw-app.is-english-pilot .part-study .ink-answer { background-color: var(--ui-good-bg); color: var(--ui-good); }
+
+.aw-app.is-english-pilot .tc-page {
+  --ink: var(--ui-copy);
+  --dim: var(--ui-muted);
+  --paper: var(--ui-canvas);
+  --blue: var(--ui-link);
+  --dark: var(--ui-link);
+  --ice: var(--ui-selected);
+  --line: var(--ui-rule);
+  --green: var(--ui-good);
+  --mint: var(--ui-good-bg);
+  --amber: var(--ui-warn);
+  --cream: var(--ui-warn-bg);
+}
+.aw-app.is-english-pilot .tc-page :is(.booklet,.sheet,.popup,.lesson-card,.exam-card,.choice-card,.tile,.oval,.passage,.reviewItem) {
+  background-color: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .tc-page :is(.tabs,.filterTabs,.miniTabs) {
+  background-color: var(--ui-track);
+  color: var(--ui-muted);
+}
+.aw-app.is-english-pilot .tc-page :is(.tabs,.filterTabs,.miniTabs) > :is([aria-current],[aria-pressed="true"],.active,.selected) {
+  background-color: var(--ui-sheet);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .tc-page .popup :is(.selected,[aria-current]) { background-color: var(--ui-selected); color: var(--ui-link); }
+
+.aw-app.is-english-pilot :is(.ohb-workspace,.ohb-page) {
+  --ohb-mint-soft: var(--ui-raised);
+  --ohb-peach-ink: var(--ui-warn);
+  --ohb-blush: var(--ui-bad-bg);
+  --ohb-blush-ink: var(--ui-bad);
+  --ohb-bar: color-mix(in srgb, var(--ui-action) 38%, var(--ui-track));
+}
+.aw-app.is-english-pilot :is(.ohp,.ohb-workspace) :is(.ohp-primary,.ohb-next-link) {
+  background: var(--ui-action);
+  color: var(--ui-on-action);
+}
+.aw-app.is-english-pilot .ohb-workspace :is(.ohb-words-box,.ohb-words-head,.ohb-listen-all-btn) {
+  background: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+}
+
+/* Strongly scoped adapters for the older IELTS "reference" workspace. */
+.aw-app.is-english-pilot :is(.aw-viewport:has(.ie2-ref),.aw-main:has(.ie2-ref) .aw-topbar,.ie2-root:has(.ie2-ref)) {
+  background: var(--ui-canvas) !important;
+  border-color: var(--ui-rule) !important;
+}
+.aw-app.is-english-pilot .ie2-ref {
+  --ink: var(--ui-copy);
+  --muted: var(--ui-muted);
+  --line: var(--ui-rule);
+  --blue: var(--ui-link);
+  --dark: var(--ui-link);
+  --pale: var(--ui-selected);
+  --tint: var(--ui-selected);
+  --paper: var(--ui-sheet);
+  --canvas: var(--ui-canvas);
+  --green: var(--ui-good);
+  --amber: var(--ui-warn);
+  --red: var(--ui-bad);
+}
+.aw-app.is-english-pilot .ie2-ref :is(.primary,.play-circle,.reading-progress button[aria-current=step],.sheet-row[aria-pressed=true] .slot-number,.listen-choices button[aria-pressed=true] span,.sp-clip span,.ov-nav a[aria-current] span,.letter-track button:is(:hover,.sounding)) {
+  background-color: var(--ui-action);
+  color: var(--ui-on-action);
+}
+.aw-app.is-english-pilot .tc-page :is(.action:not(:disabled),.play,.bubble.reply) {
+  background-color: var(--ui-action);
+  color: var(--ui-on-action);
+}
+.aw-app.is-english-pilot .tc-page .bubble.reply::after { border-top-color: var(--ui-action); }
+.aw-app.is-english-pilot .tc-page .bubble:not(.reply)::after { border-top-color: var(--ui-sheet); }
+.aw-app.is-english-pilot .tc-page :is(.bubble:not(.reply),.modePiece,.optionGrid,.table,.lessonCard,.promptCard) { background-color: var(--ui-sheet); color: var(--ui-copy); }
+.aw-app.is-english-pilot .tc-page .action:disabled {
+  background-color: var(--ui-track);
+  color: var(--ui-muted);
+}
+.aw-app.is-english-pilot .tc-page .oval[aria-pressed=true]:not(.good,.bad) {
+  border-color: var(--ui-action);
+  background: var(--ui-action);
+  color: var(--ui-on-action);
+}
+.aw-app.is-english-pilot .tc-page :is(.oval.good,.choice-line.good .tag) { background: var(--ui-good-bg); border-color: var(--ui-good); color: var(--ui-good); }
+.aw-app.is-english-pilot .tc-page .oval.bad { background: var(--ui-bad-bg); border-color: var(--ui-bad); color: var(--ui-bad); }
+
+/* Application classrooms: map the original roles rather than coloring their diagrams. */
+.aw-app.is-english-pilot .aw2-page {
+  --aw2-paper: var(--ui-sheet);
+  --aw2-cream: var(--ui-canvas);
+  --aw2-warm: var(--ui-raised);
+  --aw2-canvas: var(--ui-canvas);
+  --aw2-border: var(--ui-rule);
+  --aw2-hairline: var(--ui-rule);
+  --aw2-border-strong: var(--ui-outline);
+  --aw2-ink: var(--ui-copy);
+  --aw2-ink-soft: var(--ui-muted);
+  --aw2-muted: var(--ui-muted);
+  --aw2-accent: var(--ui-action);
+  --aw2-accent-deep: var(--ui-link);
+  --aw2-accent-soft: var(--ui-selected);
+  --aw2-accent-border: var(--ui-outline);
+  --aw2-sage: var(--ui-good);
+  --aw2-sage-soft: var(--ui-good-bg);
+  --aw2-sage-border: var(--ui-rule);
+  --aw2-rose: var(--ui-bad);
+  --aw2-rose-soft: var(--ui-bad-bg);
+  --aw2-rose-border: var(--ui-rule);
+  --aw2-amber: var(--ui-warn);
+  --aw2-amber-soft: var(--ui-warn-bg);
+  --aw2-amber-border: var(--ui-rule);
+  --aw2-plum: var(--ui-link);
+  --aw2-plum-soft: var(--ui-selected);
+  --aw2-plum-border: var(--ui-rule);
+  --aw2-teal: var(--ui-good);
+  --aw2-teal-soft: var(--ui-good-bg);
+  --aw2-teal-border: var(--ui-rule);
+}
+.aw-app.is-english-pilot :is(.rd2-shell,.rd2-home,.rd2-popover) {
+  --rd2-ink: var(--ui-copy);
+  --rd2-ink-strong: var(--ui-copy);
+  --rd2-body: var(--ui-copy);
+  --rd2-muted: var(--ui-muted);
+  --rd2-subtle: var(--ui-muted);
+  --rd2-line: var(--ui-rule);
+  --rd2-line-soft: var(--ui-rule);
+  --rd2-surface: var(--ui-sheet);
+  --rd2-paper: var(--ui-canvas);
+  --rd2-hover: var(--ui-raised);
+  --rd2-brand: var(--ui-action);
+  --rd2-brand-hover: var(--ui-link);
+  --rd2-brand-soft: var(--ui-selected);
+  --rd2-brand-border: var(--ui-outline);
+}
+.aw-app.is-english-pilot .jc2-page {
+  --j-ink: var(--ui-copy);
+  --j-heading: var(--ui-copy);
+  --j-ink-soft: var(--ui-muted);
+  --j-muted: var(--ui-muted);
+  --j-subtle: var(--ui-muted);
+  --j-paper: var(--ui-sheet);
+  --j-canvas: var(--ui-canvas);
+  --j-surface-alt: var(--ui-raised);
+  --j-hover: var(--ui-raised);
+  --j-border: var(--ui-rule);
+  --j-hairline: var(--ui-rule);
+  --j-border-strong: var(--ui-outline);
+  --j-accent: var(--ui-action);
+  --j-accent-hover: var(--ui-link);
+  --j-accent-deep: var(--ui-link);
+  --j-accent-soft: var(--ui-selected);
+  --j-accent-border: var(--ui-outline);
+  --j-danger: var(--ui-bad);
+  --j-danger-soft: var(--ui-bad-bg);
+  --j-danger-border: var(--ui-outline);
+}
+.aw-app.is-english-pilot :is(.ip-page,.sfv5-page,.vl-page,.tc-page,.ie2-ref,.ohb-workspace,.ohp) :focus-visible {
+  outline-color: var(--ui-action);
+}
+
+/* Menus, lesson navigation, worksheet controls and section copy. */
+.aw-app.is-english-pilot .ip-page :is(.ip-contents nav,.ip-contents[open] summary,.ip-chapter-popover,.ip-chapter-menu,.ip-lesson-menu,.ip-section-popover) {
+  background: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .ip-page .ip-contents :is(button,a):hover { color: var(--ui-link); background: var(--ui-selected); }
+.aw-app.is-english-pilot .ip-page :is(.ip-contents button span,.ip-kicker span) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .ip-page :is(.ip-primary,.ip-primary:hover,.ip-primary:focus-visible):not(:disabled,[aria-disabled="true"]) {
+  background-color: var(--ui-action);
+  color: var(--ui-on-action);
+}
+.aw-app.is-english-pilot .ip-page .ip-primary:is(:disabled,[aria-disabled="true"]) {
+  background: var(--ui-track);
+  color: var(--ui-muted);
+}
+.aw-app.is-english-pilot .ip-page .ip-primary .ip-button-count {
+  color: inherit;
+  background-color: color-mix(in srgb, currentColor 9%, transparent);
+}
+.aw-app.is-english-pilot .ip-page .rf-alphabet-panel {
+  background: var(--ui-sheet);
+  color: var(--ui-copy);
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .ip-page :is(.rf-alphabet-panel,.rf-letter-check-card) :is(h2,h3) { color: var(--ui-copy); }
+.aw-app.is-english-pilot .ip-page :is(.rf-letter-check-choice,.rf-alphabet button):hover {
+  background-color: var(--ui-selected);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .ip-page .youtube-lesson-player { background: var(--ui-sheet); border-color: var(--ui-rule); }
+.aw-app.is-english-pilot .ip-page .youtube-lesson-player :is(small,p,figcaption) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .ip-page :is(.hw-animator,.hw-animator-stage) { background: var(--ui-sheet); border-color: var(--ui-rule); }
+.aw-app.is-english-pilot .ip-page .hw-animator-forms { background: var(--ui-track); }
+.aw-app.is-english-pilot .ip-page :is(.hw-animator-forms button[aria-pressed=true],.hw-animator-letters button[aria-pressed=true]) {
+  background: var(--ui-selected);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .ip-page .hw-animator-stroke { stroke: var(--ui-copy); }
+.aw-app.is-english-pilot .ip-page .hw-animator-ghost { stroke: var(--ui-outline); }
+.aw-app.is-english-pilot .ip-page :is(.hw-animator-guide-outer,.hw-animator-guide-middle) { stroke: var(--ui-outline); }
+.aw-app.is-english-pilot .ip-page .hw-animator-origin { fill: var(--ui-action); }
+.aw-app.is-english-pilot .rf-profile :is(.rf-profile-eyebrow,.rf-profile-count,.rf-profile-instruction,.rf-profile-skip) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .rf-profile :is(.rf-profile-option,.rf-persona-intro,.rf-persona-why) { border-color: var(--ui-rule); color: var(--ui-copy); }
+.aw-app.is-english-pilot .rf-profile .rf-profile-option.is-selected {
+  background: var(--ui-selected);
+  border-color: var(--ui-outline);
+  color: var(--ui-link);
+}
+
+.aw-app.is-english-pilot .sfv5-page :is(.ar-section-heading h2,.ar-spatial-title,.ar-conversation-heading h3,.prac-picker-card h2,.prac-quiz-card h2,.prac-tile-phrase,.prac-scenario-prompt,.prac-quiz-option-text) {
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .sfv5-page :is(.ar-section-heading p,.pia-eyebrow,.prac-quiz-count,.ar-spatial-meaning,.ar-spatial-context) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .sfv5-page :is(.prac-search input,.prac-controls button,.prac-picker-card .prac-text-button) { color: var(--ui-link); }
+.aw-app.is-english-pilot .sfv5-page .prac-picker-card button.prac-clear-btn { color: var(--ui-link); }
+.aw-app.is-english-pilot .sfv5-page :is(.prac-quiz-option.is-correct,.prac-quiz-feedback.is-correct) {
+  color: var(--ui-good);
+  background-color: var(--ui-good-bg);
+}
+.aw-app.is-english-pilot .sfv5-page :is(.prac-quiz-option.is-wrong,.prac-quiz-feedback.is-wrong) {
+  color: var(--ui-bad);
+  background-color: var(--ui-bad-bg);
+}
+
+/* Vocabulary list and term chrome. The .vlt-visual image stage stays authored. */
+.aw-app.is-english-pilot .vl-page {
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .vl-page :is(h1,h2,h3,.vl-lesson-link strong,.vlt-term,.vlt-card-copy strong) {
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .vl-page :is(.vl-eyebrow,.vl-subtitle,.vl-section-label,.vl-page-heading p,.vl-heading p,.vlt-card-kicker,.vlt-meaning,.vlt-source-note,.vlt-mode-label,.vlt-hero-count,.vlt-group-count,.vl-step-card small,.vl-step-separator,.vlt-helper,.vl-lesson-link small) {
+  color: var(--ui-muted);
+}
+.aw-app.is-english-pilot .vl-page :is(.vl-back,.vl-footer a,.vlt-hero-count strong,.vl-goal a,.vlt-chip) {
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-hero,.vlt-card,.vl-step-card,.vl-lesson-link,.vl-search-input,.vlt-empty,.vlt-revisited,.vlt-recall-card,.vlt-study-note,.vlt-week-chart,.vlt-month-chart,.vlt-span-chart) {
+  background: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+  box-shadow: none;
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-hero-copy p,.vlt-hero-count,.vl-header > p) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .vl-page :is(.vl-lesson-link:hover,.vlt-card:hover,.vlt-recall-card.is-revealed,.vl-step-card:hover) {
+  background: var(--ui-raised);
+  border-color: var(--ui-outline);
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-modes,.vlt-group-count,.vl-count,.vl-lesson-number,.vlt-group-index) {
+  background: var(--ui-track);
+  color: var(--ui-muted);
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-modes,.vlt-filters,.vlt-filter-row) button {
+  background: var(--ui-sheet);
+  color: var(--ui-link);
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-modes,.vlt-filters,.vlt-filter-row) button:is([aria-pressed=true],.is-active) {
+  background: var(--ui-action);
+  color: var(--ui-on-action);
+  border-color: var(--ui-action);
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-week-chart,.vlt-month-chart,.vlt-span-chart) :is(table,th,td,.vlt-week-section-label) {
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .vl-page :is(.vlt-week-chart,.vlt-month-chart,.vlt-span-chart) :is(thead,.vlt-week-section-label) {
+  background: var(--ui-raised);
+  color: var(--ui-copy);
+}
+
+/* Keeping surrounding UI themed must not recolor the work samples. */
+.aw-app.is-english-pilot .ie2-ref :is(.ie2-hub-card,.paper-tools,.jump-menu,.notebook-panel,.paper-panel,.answer-panel) {
+  background-color: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .ie2-ref .ie2-hub-card.tile:is(.listening,.reading,.writing,.speaking) { background: var(--skill-tint, var(--ui-selected)); }
+.aw-app.is-english-pilot .ie2-ref .ie2-hub-card.listening { --skill-tint: var(--ui-selected); }
+.aw-app.is-english-pilot .ie2-ref .ie2-hub-card.reading { --skill-tint: var(--ui-good-bg); }
+.aw-app.is-english-pilot .ie2-ref .ie2-hub-card.writing { --skill-tint: var(--ui-warn-bg); }
+.aw-app.is-english-pilot .ie2-ref .ie2-hub-card.speaking { --skill-tint: var(--ui-bad-bg); }
+.aw-app.is-english-pilot .ie2-ref :is(.ie2-hub-card strong,.ie2-hub-card h2,.paper-tools span) { color: var(--ui-copy); }
+.aw-app.is-english-pilot .ie2-ref :is(.ie2-hub-card .meta,.lesson-explanation p,.speaker-label,.listen-stamp,.audio-frame small,.audio-frame span,.part-short-examples>header>p) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .ie2-ref :is(.eyebrow,.clip-play,.jump>button,.text-link) { color: var(--ui-link); }
+.aw-app.is-english-pilot .ie2-ref :is(.note,.listen-explanation) :is(button,a,strong) { color: var(--ui-warn); }
+.aw-app.is-english-pilot .ie2-ref :is(.sheet-row[aria-pressed=true],.reading-progress button[aria-pressed=true],.paper-row.selected) {
+  background-color: var(--ui-selected);
+  border-color: var(--ui-rule);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot :is(.ie2-ref,.tc-page,.rd2-shell) :is(input:not([type=checkbox],[type=radio],[type=range]),textarea,select) {
+  background-color: var(--ui-sheet);
+  border-color: var(--ui-outline);
+  color: var(--ui-copy);
+  accent-color: var(--ui-action);
+}
+.aw-app.is-english-pilot .ie2-ref :is(.audio-frame,.paper-tools,.part-worked) { border-color: var(--ui-rule); }
+.aw-app.is-english-pilot .tc-page :is(.hero,.taskHero,.heroCard,.explain,.number) { background-color: var(--ui-raised); color: var(--ui-copy); }
+.aw-app.is-english-pilot .tc-page .tabs :is(a,button) span { color: inherit; }
+.aw-app.is-english-pilot .tc-page .tabs :is(a,button):not([aria-current],.active,.selected) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .tc-page .hero :is(p,span,small), .aw-app.is-english-pilot .tc-page .number { color: var(--ui-muted); }
+.aw-app.is-english-pilot .ohb-workspace :is(.ohb-modes,.ohb-moment-picker) {
+  background: var(--ui-track);
+}
+.aw-app.is-english-pilot .ohb-workspace :is(.ohb-modes a[aria-current],.ohb-moment-picker button[aria-pressed=true]) {
+  background: var(--ui-sheet);
+  color: var(--ui-link);
+}
+
+.aw-app.is-english-pilot .rd2-shell .rd2-book-card {
+  background: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  box-shadow: none;
+}
+.aw-app.is-english-pilot :is(.rd2-shell,.rd2-home) .rd2-pill {
+  background: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-muted);
+}
+.aw-app.is-english-pilot :is(.rd2-shell,.rd2-home) .rd2-pill:is(:hover,[aria-pressed=true],.is-active) {
+  background: var(--ui-selected);
+  border-color: var(--ui-outline);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot :is(.aw2-page,.jc2-page,.rd2-shell,.rd2-home) :is(.ac-primary,.jc2-primary,.rd2-primary) {
+  background-color: var(--ui-action);
+  color: var(--ui-on-action);
+}
+.aw-app.is-english-pilot :is(.aw2-page,.jc2-page,.rd2-shell,.rd2-home) :is(.ac-deck,.ac-detail) { color: var(--ui-muted); }
+
+/* Keep quiet controls, selected answers and their nested labels legible. */
+.aw-app.is-english-pilot .sfv5-page :is(.ar-page,.ar-shared-study) .ar-section > p { color: var(--ui-muted); }
+.aw-app.is-english-pilot .sfv5-page :is(.ar-page,.ar-shared-study) :is(.ar-spatial-title,.pia-topic-title) { color: var(--ui-copy); }
+.aw-app.is-english-pilot .sfv5-page :is(.ar-page,.ar-shared-study) .pia-eyebrow { color: var(--ui-muted); }
+.aw-app.is-english-pilot .sfv5-page .prac-picker-card .prac-quick-links button:enabled { color: var(--ui-link); }
+.aw-app.is-english-pilot .sfv5-page .prac-picker-card .prac-quick-links button:disabled { color: var(--ui-muted); }
+.aw-app.is-english-pilot .ip-page .ip-prose { color: var(--ui-muted); }
+.aw-app.is-english-pilot .ip-page :is(.ipa-reference .ipa-table,.ipa-practice) .ipa-context-note { color: var(--ui-muted); }
+.aw-app.is-english-pilot .ip-page .ip-reading .ip-section h2 > span { color: var(--ui-link); }
+.aw-app.is-english-pilot .vl-page .vl-bottom-nav a,
+.aw-app.is-english-pilot .vl-page :is(.vlt-revisited summary,.vl-step-card strong) { color: var(--ui-link); }
+.aw-app.is-english-pilot .vl-page .vl-step-card small { color: var(--ui-muted); }
+.aw-app.is-english-pilot .ie2-ref :is(.notebook-btn,.script-actions button) { color: var(--ui-link); }
+.aw-app.is-english-pilot .ie2-ref :is(.ie2-ref-cat-strip,.reading-progress,.letter-track) > button {
+  background: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .ie2-ref :is(.ie2-ref-cat-strip,.reading-progress,.letter-track) > button:is([aria-pressed=true],.selected,.sounding,:hover) {
+  background: var(--ui-selected);
+  border-color: var(--ui-outline);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .ie2-ref .ie2-ref-cat-strip button :is(span,small) { color: inherit; }
+.aw-app.is-english-pilot .tc-page .hero .action span { color: inherit; }
+.aw-app.is-english-pilot .tc-page .homeModes button {
+  background: var(--ui-sheet);
+  color: var(--ui-muted);
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .tc-page .homeModes button:is(:hover,[aria-pressed=true],.active) {
+  background: var(--ui-selected);
+  color: var(--ui-link);
+  border-color: var(--ui-outline);
+}
+
+/* Independent Application palettes retain their semantic states and artwork. */
+.aw-app.is-english-pilot .pr2-page {
+  --p-ink: var(--ui-copy);
+  --p-heading: var(--ui-copy);
+  --p-body: var(--ui-copy);
+  --p-ink-soft: var(--ui-muted);
+  --p-muted: var(--ui-muted);
+  --p-paper: var(--ui-sheet);
+  --p-canvas: var(--ui-canvas);
+  --p-subtle: var(--ui-raised);
+  --p-border: var(--ui-rule);
+  --p-hairline: var(--ui-rule);
+  --p-brand: var(--ui-action);
+  --p-brand-hover: var(--ui-action);
+  --p-brand-deep: var(--ui-link);
+  --p-brand-soft: var(--ui-selected);
+  --p-brand-border: var(--ui-outline);
+  --p-accent: var(--ui-link);
+  --p-accent-deep: var(--ui-copy);
+  --p-accent-soft: var(--ui-selected);
+  --p-accent-border: var(--ui-outline);
+  --p-neg: var(--ui-bad);
+  --p-neg-soft: var(--ui-bad-bg);
+  --p-neg-border: var(--ui-outline);
+}
+.aw-app.is-english-pilot :is(.id2-page,.id2-video-card) {
+  --id2-ground: var(--ui-canvas);
+  --id2-surface: var(--ui-sheet);
+  --id2-subtle: var(--ui-raised);
+  --id2-hover: var(--ui-raised);
+  --id2-line: var(--ui-rule);
+  --id2-line-hair: var(--ui-rule);
+  --id2-line-strong: var(--ui-outline);
+  --id2-ink: var(--ui-copy);
+  --id2-prose: var(--ui-copy);
+  --id2-muted: var(--ui-muted);
+  --id2-accent: var(--ui-link);
+  --id2-accent-hover: var(--ui-link);
+  --id2-accent-solid: var(--ui-action);
+  --id2-accent-solid-hover: var(--ui-action);
+  --id2-accent-soft: var(--ui-selected);
+  --id2-accent-border: var(--ui-outline);
+  --id2-sage: var(--ui-good);
+  --id2-sage-soft: var(--ui-good-bg);
+  --id2-sage-border: var(--ui-outline);
+  --id2-crimson: var(--ui-bad);
+  --id2-crimson-soft: var(--ui-bad-bg);
+  --id2-crimson-border: var(--ui-outline);
+  --id2-slate: var(--ui-muted);
+  --id2-slate-soft: var(--ui-track);
+  --id2-slate-border: var(--ui-rule);
+}
+.aw-app.is-english-pilot :is(.wr2-studio,.wr2-page,.wr2-video-card) {
+  --wr2-paper: var(--ui-canvas);
+  --wr2-card: var(--ui-sheet);
+  --wr2-sheet: var(--ui-sheet);
+  --wr2-subtle: var(--ui-raised);
+  --wr2-hover: var(--ui-raised);
+  --wr2-border: var(--ui-rule);
+  --wr2-line-soft: var(--ui-rule);
+  --wr2-border-strong: var(--ui-outline);
+  --wr2-ink: var(--ui-copy);
+  --wr2-heading: var(--ui-copy);
+  --wr2-prose: var(--ui-copy);
+  --wr2-muted: var(--ui-muted);
+  --wr2-indigo: var(--ui-link);
+  --wr2-indigo-deep: var(--ui-link);
+  --wr2-indigo-soft: var(--ui-selected);
+  --wr2-indigo-border: var(--ui-outline);
+  --wr2-danger: var(--ui-bad);
+  --wr2-danger-soft: var(--ui-bad-bg);
+  --wr2-danger-border: var(--ui-outline);
+  --wr2-diff-add-bg: var(--ui-good-bg);
+  --wr2-diff-add-ink: var(--ui-good);
+  --wr2-diff-del-bg: var(--ui-bad-bg);
+  --wr2-diff-del-ink: var(--ui-bad);
+}
+.aw-app.is-english-pilot :is(.pr2-page,.id2-page,.id2-video-card,.wr2-studio,.wr2-page,.wr2-video-card) :is(.pr2-btn-primary,.id2-btn-primary,.id2-video-btn-primary,.wr2-btn-primary,.wr2-chapter-btn.is-active) {
+  background: var(--ui-action);
+  border-color: var(--ui-action);
+  color: var(--ui-on-action);
+}
+.aw-app.is-english-pilot :is(.pr2-page,.id2-page,.id2-video-card,.wr2-studio,.wr2-page,.wr2-video-card) :is(.pr2-btn-primary,.id2-btn-primary,.id2-video-btn-primary,.wr2-btn-primary):hover:not(:disabled) {
+  background: color-mix(in srgb, var(--ui-action) 87%, var(--ui-copy));
+}
+.aw-app.is-english-pilot .wr2-page .wr2-manuscript-sample {
+  background: var(--ui-sheet);
+  color: var(--ui-copy);
+}
+
+/* Older high-priority rules assumed every study surface was white. */
+.aw-app.is-english-pilot .sfv5-page .ar-page .ar-section .ar-section-heading p {
+  color: var(--ui-muted) !important;
+}
+.aw-app.is-english-pilot .sfv5-page .ar-spatial-title { color: var(--ui-copy) !important; }
+.aw-app.is-english-pilot .sfv5-page .ar-page .pia-clean-header {
+  background: var(--ui-sheet) !important;
+  border-bottom-color: var(--ui-rule) !important;
+}
+@media (max-width: 600px) {
+  .aw-app.is-english-pilot .sfv5-page :is(.sfv5-phone-adjacent,.ip-contents summary) {
+    background: var(--ui-sheet);
+    color: var(--ui-link);
+  }
+  .aw-app.is-english-pilot .sfv5-page .ip-contents[open] summary { background: var(--ui-selected); }
+  .aw-app.is-english-pilot .sfv5-page .sfv5-phone-adjacent > span { color: var(--ui-muted); }
+}
+.aw-app.is-english-pilot .ip-page .ip-section-heading > span { color: var(--ui-link); }
+.aw-app.is-english-pilot .ip-page .ipa-reference :is(.ipa-table-scroll,.ipa-table) {
+  background: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .ip-page .ipa-reference .ipa-table thead th {
+  background: var(--ui-raised);
+  color: var(--ui-muted);
+}
+.aw-app.is-english-pilot .ip-page .ipa-reference {
+  --ipa-line: var(--ui-rule);
+  --ipa-heading: var(--ui-copy);
+  --ipa-blue: var(--ui-link);
+}
+.aw-app.is-english-pilot .vl-page .vlt-review-list a {
+  color: var(--ui-link);
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .vl-page .vlt-review-list small { color: var(--ui-muted); }
+.aw-app.is-english-pilot .ie2-ref .number-strip button {
+  background: var(--ui-sheet);
+  border-color: var(--ui-outline);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .ie2-ref .number-strip button:is(.answered,[aria-current],:hover) {
+  background: var(--ui-selected);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .ie2-ref .number-strip button.correct { background: var(--ui-good-bg); color: var(--ui-good); }
+.aw-app.is-english-pilot .ie2-ref .number-strip button.incorrect { background: var(--ui-bad-bg); color: var(--ui-bad); }
+.aw-app.is-english-pilot .ie2-ref .part-example-picker button:is(:hover,[aria-pressed=true]) {
+  background: var(--ui-selected);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .tc-page .homeTitle .bare { color: var(--ui-link); }
+.aw-app.is-english-pilot .ohb-workspace .ohb-siblings a {
+  background: var(--ui-sheet);
+  color: var(--ui-link);
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .ohb-workspace .ohb-siblings a:hover { background: var(--ui-selected); }
+.aw-app.is-english-pilot .ac-home .ac-actions .ac-primary { color: var(--ui-on-action); }
+.aw-app.is-english-pilot .ac-home :is(.ac-deck,.ac-actions .ac-detail) { color: var(--ui-muted); }
+.aw-app.is-english-pilot :is(.wr2-studio,.wr2-page) :is(.wr2-mobile-rail-bar,.wr2-mobile-action-bar) {
+  background: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+}
+
+.aw-app.is-english-pilot .ip-page .ipa-reference { --ipa-green: var(--ui-good); }
+.aw-app.is-english-pilot .ip-page .ipa-reference :is(.ipa-play,.ipa-example):hover,
+.aw-app.is-english-pilot .ip-page .ipa-reference [data-audio="loading"] { background: var(--ui-raised); }
+.aw-app.is-english-pilot .ip-page .ipa-reference :is(.ipa-play,.ipa-example)[data-audio="playing"] { background: var(--ui-selected); }
+.aw-app.is-english-pilot .ip-page .ipa-reference [data-audio="error"] { background: var(--ui-bad-bg); }
+.aw-app.is-english-pilot .sfv5-page .ar-page .pia-topic-subtext { color: var(--ui-muted); }
+.aw-app.is-english-pilot .sfv5-page .ar-page .pia-ambience-toggle {
+  background: var(--ui-sheet) !important;
+  border-color: var(--ui-rule) !important;
+  color: var(--ui-muted) !important;
+}
+.aw-app.is-english-pilot .sfv5-page .ar-page .pia-ambience-toggle:is(.is-on,:hover) {
+  background: var(--ui-selected) !important;
+  border-color: var(--ui-outline) !important;
+  color: var(--ui-link) !important;
+}
+.aw-app.is-english-pilot .ie2-ref .audio-frame input[type=range] { background: var(--ui-sheet); }

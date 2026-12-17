@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { useLanguage } from './Language'
 import { UI_STRINGS } from './social-fluency/lib/i18n'
 import Glyph from './Glyph'
@@ -90,7 +90,8 @@ function CueArt({ item, topic, japanese, focus = false }) {
   return <VocabularyTermVisual term={item.term} topic={topic} japanese={japanese} practice={focus} still={!focus} />
 }
 
-function PickerTile({ item, topic, japanese, ui, checked, rating, onChange, eager }) {
+function PickerTile({ item, topic, japanese, ui, checked, rating, onChange, eager, meaning, lang }) {
+  const meaningId = useId()
   const [frame, near] = useViewportArt(eager)
   const image = hasArtwork(item, topic)
   const ratingText = [ui.needsWork, ui.practicing, ui.comfortable][RATINGS.indexOf(rating)]
@@ -104,10 +105,11 @@ function PickerTile({ item, topic, japanese, ui, checked, rating, onChange, eage
       </div>
       <label className="vpr-card-hit">
         <input type="checkbox" checked={checked} onChange={onChange}
-          aria-label={ratingText ? `${item.term} · ${ratingText}` : item.term} />
+          aria-label={ratingText ? `${item.term} · ${ratingText}` : item.term} aria-describedby={meaning ? meaningId : undefined} />
       </label>
       <div className="prac-tile-body">
-        <span className="prac-tile-phrase" lang="en">{item.term}</span>
+        <span className="vpr-picker-copy"><span className="prac-tile-phrase" lang="en">{item.term}</span>
+          {meaning && <span id={meaningId} className="vpr-picker-meaning" lang={lang}>{meaning}</span>}</span>
         <div className="vpr-tile-audio"><StoredAudio item={item} topic={topic} japanese={japanese} ui={ui} /></div>
       </div>
     </li>
@@ -161,7 +163,7 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
   const localGroup = group => group.titles?.[lang]
     || vocabularyStudyGroupTitle(number, group.id, lang) || (japanese && group.ja ? group.ja : group.title)
   const japaneseCorrections = lang === 'ja' ? vocabularyStudyPlan(number)?.jaGloss : null
-  const localMeaning = word => japaneseCorrections?.[word.term] || vocabularyStudyGloss(word.term, number, lang)
+  const localMeaning = word => vocabularyStudyGloss(word.term, number, lang, japaneseCorrections?.[word.term])
     || word.meanings?.[lang] || (japanese ? word.ja : null)
   const ratingText = [ui.needsWork, ui.practicing, ui.comfortable]
   const ratingCounts = Object.fromEntries(RATINGS.map(rating => [rating, items.filter(word => state.ratings[word.id] === rating).length]))
@@ -209,7 +211,7 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
     else if (retry.length) write({...state,deck:retry.slice(),index:0,revealed:null,finished:false})
   }
   function toggleSave() {
-    if (item) onSave?.({id:bookmarkFor(item), en:item.term, ja:item.ja || '', chapter:String(number).padStart(2,'0')})
+    if (item) onSave?.({id:bookmarkFor(item), en:item.term, ja:vocabularyStudyGloss(item.term,number,'ja',vocabularyStudyPlan(number)?.jaGloss?.[item.term]) || item.ja || '', chapter:String(number).padStart(2,'0')})
   }
   function rate(value) {
     if (!item || !revealed) return
@@ -394,7 +396,7 @@ export default function VocabularyPractice({ topic, phase, bookmarkWord, japanes
           <section className="vpr-group" key={g.id} aria-labelledby={groups.length > 1 ? `vpr-heading-${g.id}` : undefined}>
             {groups.length > 1 && <h3 id={`vpr-heading-${g.id}`}>{localGroup(g)}</h3>}
             <ul className="prac-visual-grid">{g.items.map((word, index) => (
-              <PickerTile key={word.id} item={word} topic={number} japanese={japanese} ui={ui} eager={i < 3 && index < 6}
+              <PickerTile key={word.id} item={word} topic={number} japanese={japanese} ui={ui} eager={i < 3 && index < 6} meaning={lang==='en'?null:localMeaning(word)} lang={lang}
                 checked={selection.has(word.id)} rating={state.ratings[word.id]} onChange={() => selectWord(word.id)} />
             ))}</ul>
           </section>

@@ -6,7 +6,7 @@ import { LanguageSelector, useLanguage } from './Language'
 import './profile-dialog.css'
 
 const key = 'artico.preferences.v1'
-const themes = { paper: 'Paper', mist: 'Mist', sage: 'Sage' }
+const themes = { paper: 'Paper', mist: 'Mist', sage: 'Sage', ink: 'Ink', sand: 'Sand', lilac: 'Lilac' }
 const defaultSettings = { name: '', theme: 'paper', reduceMotion: false }
 
 function readPreferences() {
@@ -126,10 +126,22 @@ function Preferences({ theme, reduceMotion, change }) {
   )
 }
 
+// Keep the existing personal dialog and expose its established language,
+// theme and reduced-motion settings on mobile.
+export function Account({ preferences }) {
+  const { t } = useLanguage()
+  return <section className="ap-settings ap-page" aria-labelledby="artico-settings-title">
+    <div className="ap-panel">
+      <header><h1 id="artico-settings-title">{t('Account')}</h1></header>
+      <Preferences {...preferences} />
+    </div>
+  </section>
+}
+
 export default function ProfileDialog({ preferences, onClose, ...profileProps }) {
   const { t } = useLanguage()
   const dialog = useRef(null)
-  const [personal, setPersonal] = useState(true)
+  const [personal, setPersonal] = useState(false)
   useEffect(() => {
     const element = dialog.current
     const opener = document.activeElement

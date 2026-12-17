@@ -70,7 +70,7 @@ function StudyAudio({term,topic,lang,...props}) {
 
 function Gloss({term,topic,lang,override,element:Tag='small'}) {
   if (lang==='en') return null
-  const meaning=lang==='ja' && override?.[term] || vocabularyStudyGloss(term,topic,lang)
+  const meaning=vocabularyStudyGloss(term,topic,lang,override?.[term])
   return meaning?<Tag lang={lang} className="vlt-meaning">{meaning}</Tag>:null
 }
 

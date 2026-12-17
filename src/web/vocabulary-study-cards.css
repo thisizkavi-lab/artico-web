@@ -71,6 +71,7 @@
   color:var(--vocab-card-muted);border-color:var(--vocab-card-rule);font-size:12px;
 }
 
+/* Preserve the existing Time Study's original-clip touch targets. */
 .aw-app.is-english-pilot .vl-detail-page .vsc-study .vlt-week-section-label {
   flex-direction:row;align-items:center;justify-content:space-between;gap:5px;
 }

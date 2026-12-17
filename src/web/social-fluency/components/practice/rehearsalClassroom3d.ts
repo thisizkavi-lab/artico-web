@@ -22,6 +22,7 @@ import {
   boneKey,
   loadRocketboxActor,
   updateRocketboxFace,
+  type BonePoseSnapshot,
   type RocketboxActor,
 } from '../study/stage3d/rocketboxRuntime';
 import { CLASSMATES, type ClassmateId, type ClassroomMood } from './rehearsalCast';
@@ -47,7 +48,7 @@ interface MoodRig {
 }
 
 const SEATED_EYE_TARGET_Y = 1.26;
-const DESK_TOP_Y = 0.735;
+const DESK_TOP_Y = 0.720;
 
 const AXIS_PITCH = new THREE.Vector3(1, 0, 0);
 const AXIS_YAW = new THREE.Vector3(0, 1, 0);
@@ -88,7 +89,8 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
   keyLight.shadow.camera.right = 1.3;
   keyLight.shadow.camera.top = 1.3;
   keyLight.shadow.camera.bottom = -1.3;
-  keyLight.shadow.bias = -0.0004;
+  keyLight.shadow.bias = -0.0005;
+  keyLight.shadow.normalBias = 0.022;
   keyLight.shadow.radius = 3.5;
   scene.add(keyLight);
 
@@ -407,15 +409,32 @@ export class RehearsalClassroomController {
 
   private activeId: ClassmateId | null = null;
   private activeActor: RocketboxActor | null = null;
-  private actorCache = new Map<ClassmateId, RocketboxActor>();
+  private activeSeatedPose: BonePoseSnapshot[] | null = null;
+  private actorCache = new Map<ClassmateId, { actor: RocketboxActor; seatedPose: BonePoseSnapshot[] }>();
   private loadingId: ClassmateId | null = null;
   private disposed = false;
 
   private lastTimeSec = performance.now() / 1000;
   private elapsedSec = 0;
+  private speakClockSec = 0;
+  private wasSpeaking = false;
   private speakBlend = 0;
   private greetBlend = 0;
   private readonly eyeTargetPos = new THREE.Vector3();
+
+  // Critically damped joint angles so hands, head, and torso NEVER flicker or snap
+  private curLean = 0;
+  private curHeadPitch = 0;
+  private curHeadYaw = 0;
+  private curHeadRoll = 0;
+  private curRUpperPitch = 0;
+  private curRUpperRoll = 0;
+  private curRForearmPitch = 0;
+  private curRForearmYaw = 0;
+  private curRForearmRoll = 0;
+  private curRHandRoll = 0;
+  private curLForearmPitch = 0;
+  private curLForearmYaw = 0;
 
   constructor(canvas: HTMLCanvasElement) {
     this.renderer = new THREE.WebGLRenderer({
@@ -490,30 +509,34 @@ export class RehearsalClassroomController {
     if (this.activeId === id && this.activeActor) return;
     this.loadingId = id;
 
-    let actor = this.actorCache.get(id);
-    if (!actor) {
+    let entry = this.actorCache.get(id);
+    if (!entry) {
       const meta = CLASSMATES[id] ?? CLASSMATES.Male_Adult_04;
-      actor = await loadRocketboxActor(meta.id, meta.gender);
+      const actor = await loadRocketboxActor(meta.id, meta.gender);
       if (this.disposed) {
         actor.dispose();
         return;
       }
-      // Seat classmate dead-center in the wooden classroom chair facing straight toward the learner
+      // Sample the cleanest hands-clasped-at-table seated pose from `sit_table_idle` once,
+      // then snapshot it so raw 30fps optical-mocap micro-jitter never causes body shaking!
       actor.root.position.set(0, 0, -0.06);
       actor.root.rotation.y = 0;
       actor.crossfadeTo('sit_table_idle', 0, true, 1.2);
       actor.update(0.016);
       actor.root.updateMatrixWorld(true);
 
-      // Gently level seated eye height across male & female cast without lowering hands into the table
+      const seatedPose = actor.capturePoseSnapshot();
+
+      // Gently level seated eye height across male & female cast while keeping hands cleanly above desk
       const leftEye = actor.bones.get(boneKey('Bip01 LEye')) ?? actor.bones.get(boneKey('Bip01 Head'));
       if (leftEye) {
         const wp = new THREE.Vector3();
         leftEye.getWorldPosition(wp);
-        const yOffset = THREE.MathUtils.clamp(SEATED_EYE_TARGET_Y - wp.y, -0.045, 0.035);
+        const yOffset = THREE.MathUtils.clamp(SEATED_EYE_TARGET_Y - wp.y, -0.035, 0.04);
         actor.root.position.y = yOffset;
       }
-      this.actorCache.set(id, actor);
+      entry = { actor, seatedPose };
+      this.actorCache.set(id, entry);
     }
 
     if (this.disposed || this.loadingId !== id) return;
@@ -521,10 +544,25 @@ export class RehearsalClassroomController {
       this.actorContainer.remove(this.activeActor.root);
     }
     this.activeId = id;
-    this.activeActor = actor;
+    this.activeActor = entry.actor;
+    this.activeSeatedPose = entry.seatedPose;
+    this.speakClockSec = 0;
+    this.wasSpeaking = false;
     this.speakBlend = 0;
     this.greetBlend = 0;
-    this.actorContainer.add(actor.root);
+    this.curLean = 0;
+    this.curHeadPitch = 0;
+    this.curHeadYaw = 0;
+    this.curHeadRoll = 0;
+    this.curRUpperPitch = 0;
+    this.curRUpperRoll = 0;
+    this.curRForearmPitch = 0;
+    this.curRForearmYaw = 0;
+    this.curRForearmRoll = 0;
+    this.curRHandRoll = 0;
+    this.curLForearmPitch = 0;
+    this.curLForearmYaw = 0;
+    this.actorContainer.add(entry.actor.root);
   }
 
   public render(input: RehearsalFrameInput): void {
@@ -536,82 +574,107 @@ export class RehearsalClassroomController {
     this.elapsedSec += dt;
 
     const actor = this.activeActor;
-    if (actor) {
-      // 1) Keep full-body `sit_table_idle` mocap running continuously so posture, chair seating,
-      //    and tabletop elbow contact stay 100% grounded (never stares at ceiling or clips desk!)
-      if (actor.activeClip !== 'sit_table_idle') {
-        actor.crossfadeTo('sit_table_idle', 0.25, true, 1.2);
-      }
-      // Run slow, natural breathing & subtle seated weight shift
-      actor.update(input.reducedMotion ? dt * 0.22 : dt * 0.68);
+    const seatedPose = this.activeSeatedPose;
+    if (actor && seatedPose) {
+      // 1) Restore rock-steady seated pose snapshot (0% raw mocap tremor, 0% desk clipping!)
+      actor.restorePoseSnapshot(seatedPose);
 
-      // 2) Smoothly blend expressive seated tabletop conversation acting in actor root space
+      // 2) Maintain a silky-smooth monotonic speaking clock (never stutters or snaps on audioEl.currentTime!)
+      if (input.speaking) {
+        if (!this.wasSpeaking) {
+          this.speakClockSec = 0;
+        }
+        this.speakClockSec += dt;
+      }
+      this.wasSpeaking = input.speaking;
+
       const targetSpeak = input.speaking ? 1 : 0;
       const isGreeting =
         input.speaking &&
         !input.reducedMotion &&
         isGreetingTurn(input.spokenText, input.turnIndex) &&
-        input.tAudio < 1.95;
+        this.speakClockSec < 1.65;
       const targetGreet = isGreeting ? 1 : 0;
 
-      const blendAlpha = input.reducedMotion ? 1 : 1 - Math.exp(-6.2 * dt);
-      this.speakBlend = THREE.MathUtils.lerp(this.speakBlend, targetSpeak, blendAlpha);
-      this.greetBlend = THREE.MathUtils.lerp(this.greetBlend, targetGreet, 1 - Math.exp(-7.5 * dt));
+      const motionScale = input.reducedMotion ? 0.2 : 1.0;
+      const kBlend = input.reducedMotion ? 1 : 1 - Math.exp(-4.8 * dt);
+      const kJoint = input.reducedMotion ? 1 : 1 - Math.exp(-5.4 * dt);
+      const kHead = input.reducedMotion ? 1 : 1 - Math.exp(-5.0 * dt);
+
+      this.speakBlend = THREE.MathUtils.lerp(this.speakBlend, targetSpeak, kBlend);
+      this.greetBlend = THREE.MathUtils.lerp(this.greetBlend, targetGreet, kBlend);
 
       const t = this.elapsedSec;
-      const tSpeak = input.tAudio;
-      const motionScale = input.reducedMotion ? 0.25 : 1.0;
+      const ts = this.speakClockSec;
       const isQuestion = input.speaking && input.spokenText.includes('?');
 
-      // Subtle warm forward conversational lean when speaking
-      const leanForward = (0.040 * this.speakBlend + Math.sin(t * 1.1) * 0.006) * motionScale;
-      applyActorSpaceBoneRotation(actor, 'Bip01 Spine2', AXIS_PITCH, leanForward);
+      // Ultra-smooth C-infinity human breathing (0.23 Hz chest rise) + warm forward lean when speaking
+      const breath = Math.sin(t * 1.45) * 0.008 * motionScale;
+      const goalLean = (0.036 * this.speakBlend + breath) * motionScale;
+      this.curLean = THREE.MathUtils.lerp(this.curLean, goalLean, kJoint);
+      applyActorSpaceBoneRotation(actor, 'Bip01 Spine1', AXIS_PITCH, breath * 0.55);
+      applyActorSpaceBoneRotation(actor, 'Bip01 Spine2', AXIS_PITCH, this.curLean);
 
-      // 3) True eye-level head orientation toward the learner (+0.07m eye lift eliminates any downward look!)
+      // 3) True eye-level head orientation directly toward the learner (rock-steady, zero shake!)
       this.eyeTargetPos.set(this.camera.position.x, this.camera.position.y + 0.07, this.camera.position.z);
-      aimActorHeadAtTarget(actor, this.eyeTargetPos, 0.40, 0.96);
+      aimActorHeadAtTarget(actor, this.eyeTargetPos, 0.40, 1.0);
 
-      // Subtle conversational head nods & friendly tilts layered gently on top of direct eye contact
-      const speakNod = Math.sin(tSpeak * 3.4 + 0.3) * 0.036 + (isQuestion ? -0.022 : 0.0);
-      const listenNod = Math.pow(Math.max(0, Math.sin(t * 1.35)), 8) * 0.028;
-      const headPitch = (speakNod * this.speakBlend + listenNod * (1 - this.speakBlend)) * motionScale;
-      const headYaw = (Math.sin(tSpeak * 1.6 + input.turnIndex) * 0.038 * this.speakBlend) * motionScale;
-      const headRoll = ((isQuestion ? 0.050 : Math.sin(tSpeak * 1.3 + 0.8) * 0.030) * this.speakBlend) * motionScale;
+      // Smoothly damped conversational head nods & gentle friendly tilt
+      const speakNod = Math.sin(ts * 2.4 + 0.2) * 0.032 + (isQuestion ? -0.020 : 0.0);
+      const listenNod = Math.pow(Math.max(0, Math.sin(t * 1.05)), 10) * 0.026;
+      const goalHeadPitch = (speakNod * this.speakBlend + listenNod * (1 - this.speakBlend)) * motionScale;
+      const goalHeadYaw = Math.sin(ts * 1.15 + input.turnIndex) * 0.032 * this.speakBlend * motionScale;
+      const goalHeadRoll =
+        (isQuestion ? 0.044 : Math.sin(ts * 0.95 + 0.7) * 0.024) * this.speakBlend * motionScale;
 
-      applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_PITCH, headPitch);
-      applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_YAW, headYaw);
-      applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_ROLL, headRoll);
+      this.curHeadPitch = THREE.MathUtils.lerp(this.curHeadPitch, goalHeadPitch, kHead);
+      this.curHeadYaw = THREE.MathUtils.lerp(this.curHeadYaw, goalHeadYaw, kHead);
+      this.curHeadRoll = THREE.MathUtils.lerp(this.curHeadRoll, goalHeadRoll, kHead);
 
-      // 4) Lock both eyeballs straight onto the learner's eye line (vestibulo-ocular eye contact!)
+      applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_PITCH, this.curHeadPitch);
+      applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_YAW, this.curHeadYaw);
+      applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_ROLL, this.curHeadRoll);
+
+      // 4) Lock both eyeballs straight onto the learner's eye line
       aimActorEyesAtTarget(actor, this.eyeTargetPos, 1.0);
 
-      // Tabletop hand gestures: ALWAYS lift UPWARD away from the desk (`-AXIS_PITCH`) so hands never clip the table!
-      const gestureBeatR = Math.max(0, Math.sin(tSpeak * 2.8 + 0.4));
-      const gestureBeatL = Math.max(0, Math.sin(tSpeak * 2.3 + 2.2));
-      const talkLiftR = (0.14 + gestureBeatR * 0.22) * this.speakBlend * (1 - this.greetBlend) * motionScale;
-      const talkLiftL = (0.08 + gestureBeatL * 0.16) * this.speakBlend * motionScale;
+      // 5) Calm, graceful, critically-damped seated tabletop hand gestures (zero flicker, zero snapping!)
+      const talkBlend = this.speakBlend * (1 - this.greetBlend) * motionScale;
+      const greet = this.greetBlend * motionScale;
 
-      if (talkLiftR > 0.005) {
-        applyActorSpaceBoneRotation(actor, 'Bip01 R Forearm', AXIS_PITCH, -talkLiftR);
-        applyActorSpaceBoneRotation(actor, 'Bip01 R Forearm', AXIS_YAW, -talkLiftR * 0.38);
-        applyActorSpaceBoneRotation(actor, 'Bip01 R Hand', AXIS_ROLL, -talkLiftR * 0.25);
-      }
-      if (talkLiftL > 0.005) {
-        applyActorSpaceBoneRotation(actor, 'Bip01 L Forearm', AXIS_PITCH, -talkLiftL);
-        applyActorSpaceBoneRotation(actor, 'Bip01 L Forearm', AXIS_YAW, talkLiftL * 0.34);
-      }
+      const phraseWaveR = 0.5 + 0.5 * Math.sin(ts * 1.75 - 0.5);
+      const phraseWaveL = 0.5 + 0.5 * Math.sin(ts * 1.35 + 1.4);
+      const gentleGreetSway = Math.sin(ts * 3.2) * 0.09 * greet;
 
-      // Polite seated chest-height greeting wave (stays comfortably inside frame, left hand stays on table)
-      if (this.greetBlend > 0.01) {
-        const waveOsc = Math.sin(tSpeak * 8.2) * 0.16 * this.greetBlend;
-        applyActorSpaceBoneRotation(actor, 'Bip01 R UpperArm', AXIS_PITCH, -0.34 * this.greetBlend);
-        applyActorSpaceBoneRotation(actor, 'Bip01 R UpperArm', AXIS_ROLL, -0.20 * this.greetBlend);
-        applyActorSpaceBoneRotation(actor, 'Bip01 R Forearm', AXIS_PITCH, -0.44 * this.greetBlend);
-        applyActorSpaceBoneRotation(actor, 'Bip01 R Forearm', AXIS_ROLL, waveOsc * 0.65);
-        applyActorSpaceBoneRotation(actor, 'Bip01 R Hand', AXIS_ROLL, waveOsc);
-      }
+      const goalRUpperPitch = -0.22 * greet;
+      const goalRUpperRoll = -0.14 * greet;
+      const goalRForearmPitch = -(0.09 + phraseWaveR * 0.14) * talkBlend - 0.34 * greet;
+      const goalRForearmYaw = -(0.05 + phraseWaveR * 0.07) * talkBlend;
+      const goalRForearmRoll = gentleGreetSway * 0.55;
+      const goalRHandRoll = -(0.04 + phraseWaveR * 0.05) * talkBlend + gentleGreetSway;
 
-      // 5) Full 15-Oculus-viseme + ARKit facial animation synced to our Gemini TTS audio
+      const goalLForearmPitch = -(0.05 + phraseWaveL * 0.10) * this.speakBlend * motionScale;
+      const goalLForearmYaw = (0.04 + phraseWaveL * 0.06) * this.speakBlend * motionScale;
+
+      this.curRUpperPitch = THREE.MathUtils.lerp(this.curRUpperPitch, goalRUpperPitch, kJoint);
+      this.curRUpperRoll = THREE.MathUtils.lerp(this.curRUpperRoll, goalRUpperRoll, kJoint);
+      this.curRForearmPitch = THREE.MathUtils.lerp(this.curRForearmPitch, goalRForearmPitch, kJoint);
+      this.curRForearmYaw = THREE.MathUtils.lerp(this.curRForearmYaw, goalRForearmYaw, kJoint);
+      this.curRForearmRoll = THREE.MathUtils.lerp(this.curRForearmRoll, goalRForearmRoll, kJoint);
+      this.curRHandRoll = THREE.MathUtils.lerp(this.curRHandRoll, goalRHandRoll, kJoint);
+      this.curLForearmPitch = THREE.MathUtils.lerp(this.curLForearmPitch, goalLForearmPitch, kJoint);
+      this.curLForearmYaw = THREE.MathUtils.lerp(this.curLForearmYaw, goalLForearmYaw, kJoint);
+
+      applyActorSpaceBoneRotation(actor, 'Bip01 R UpperArm', AXIS_PITCH, this.curRUpperPitch);
+      applyActorSpaceBoneRotation(actor, 'Bip01 R UpperArm', AXIS_ROLL, this.curRUpperRoll);
+      applyActorSpaceBoneRotation(actor, 'Bip01 R Forearm', AXIS_PITCH, this.curRForearmPitch);
+      applyActorSpaceBoneRotation(actor, 'Bip01 R Forearm', AXIS_YAW, this.curRForearmYaw);
+      applyActorSpaceBoneRotation(actor, 'Bip01 R Forearm', AXIS_ROLL, this.curRForearmRoll);
+      applyActorSpaceBoneRotation(actor, 'Bip01 R Hand', AXIS_ROLL, this.curRHandRoll);
+      applyActorSpaceBoneRotation(actor, 'Bip01 L Forearm', AXIS_PITCH, this.curLForearmPitch);
+      applyActorSpaceBoneRotation(actor, 'Bip01 L Forearm', AXIS_YAW, this.curLForearmYaw);
+
+      // 6) Full 15-Oculus-viseme + ARKit facial animation synced to our Gemini TTS audio
       updateRocketboxFace(
         actor,
         {
@@ -634,8 +697,8 @@ export class RehearsalClassroomController {
 
   public dispose(): void {
     this.disposed = true;
-    for (const actor of this.actorCache.values()) {
-      actor.dispose();
+    for (const entry of this.actorCache.values()) {
+      entry.actor.dispose();
     }
     this.actorCache.clear();
     this.envRT.dispose();

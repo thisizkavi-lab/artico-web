@@ -44,6 +44,12 @@ export interface MorphBinding {
   index: number;
 }
 
+export interface BonePoseSnapshot {
+  bone: THREE.Object3D;
+  position: THREE.Vector3;
+  quaternion: THREE.Quaternion;
+}
+
 export interface RocketboxActor {
   avatarId: string;
   gender: RocketboxGender;
@@ -72,6 +78,10 @@ export interface RocketboxActor {
    * so the classmate stays comfortably seated at the study table while gesturing.
    */
   crossfadeSeatedUpper: (clipName: string, fadeSec?: number, loop?: boolean, startTime?: number) => void;
+  /** Captures a clean, jitter-free snapshot of all bone transforms at the current animation pose. */
+  capturePoseSnapshot: () => BonePoseSnapshot[];
+  /** Restores a previously captured bone pose snapshot instantaneously before additive motion. */
+  restorePoseSnapshot: (snapshot: BonePoseSnapshot[]) => void;
   setMorph: (name: string, value: number) => void;
   update: (dt: number) => void;
   dispose: () => void;
@@ -474,6 +484,25 @@ export async function loadRocketboxActor(
         next.play();
       }
       activeUpperKey = resolvedKey;
+    },
+
+    capturePoseSnapshot(): BonePoseSnapshot[] {
+      const snap: BonePoseSnapshot[] = [];
+      for (const bone of bones.values()) {
+        snap.push({
+          bone,
+          position: bone.position.clone(),
+          quaternion: bone.quaternion.clone(),
+        });
+      }
+      return snap;
+    },
+
+    restorePoseSnapshot(snapshot: BonePoseSnapshot[]) {
+      for (const item of snapshot) {
+        item.bone.position.copy(item.position);
+        item.bone.quaternion.copy(item.quaternion);
+      }
     },
 
     update(dt: number) {

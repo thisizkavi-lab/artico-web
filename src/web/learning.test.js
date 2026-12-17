@@ -16,7 +16,7 @@ import { publicChapterId, sourceChapterId, migrateLegacyLessonPath } from './cha
 import { landingPageCopy } from './landingCopy.js'
 import { LANGUAGE_KEY, SUPPORT_LANGUAGE_KEY } from './locale.js'
 
-test('the public URL always opens Landing before Home, without breaking direct lesson links', () => {
+test('the public root opens Landing while direct Home and lesson links are preserved', () => {
   const returning = visit(emptyLearning, '/lesson/02/practice/friend')
   for (const hash of ['', '#', '#/', '#/?ref=shared']) {
     assert.equal(shouldShowLanding(hash, emptyLearning), true)
@@ -30,9 +30,8 @@ test('the public URL always opens Landing before Home, without breaking direct l
   assert.equal(shouldShowLanding('#/landing/', emptyLearning), true)
   assert.equal(shouldShowLanding('', loadLearning({ getItem: () => '{bad json' })), true)
   const app = readFileSync(new URL('./ArticoApp.jsx', import.meta.url), 'utf8')
-  assert.match(app, /initialPath === '\/home'/)
-  assert.match(app, /useState\(readInitialEntry\)/)
-  assert.match(app, /window\.history\.replaceState\(/)
+  assert.match(app, /useState\(readEntry\)/)
+  assert.doesNotMatch(app, /readInitialEntry|window\.history\.replaceState\(/)
 })
 
 test('the lesson viewport contains positioned descendants and stops scrolling at its edges', () => {
@@ -297,7 +296,7 @@ test('Home is restored while lesson, Learn and Progress routes keep working', ()
   assert.equal(visit(continued, '/home').last, continued.last)
 })
 
-test('Home has four functional starting points, including Application', () => {
+test('Home opens Orientation, today’s work and three compact course shortcuts', () => {
   const shell = readFileSync(new URL('./ArticoWeb.jsx', import.meta.url), 'utf8')
   const home = readFileSync(new URL('./Home.jsx', import.meta.url), 'utf8')
   const progress = readFileSync(new URL('./Progress.jsx', import.meta.url), 'utf8')
@@ -310,9 +309,12 @@ test('Home has four functional starting points, including Application', () => {
   assert.match(shell, /href="#\/home" aria-label=\{t\("Home"\)\}/)
   assert.match(progress, /aw-progress-resume/)
   assert.match(landing, /al-footer-logo artico-wordmark" href="#\/landing"/)
-  assert.equal((home.match(/id:'(?:orientation|foundation|social|application)'/g) ?? []).length, 4)
-  for(const href of ['#/foundation/orientation/study', '#/courses?foundation', '#/courses?social', '#/courses?application'])
-    assert.ok(home.includes("href:'" + href + "'"), href)
+  assert.match(home, /orientationHref = '#\/foundation\/orientation\/study'/)
+  for (const [stage, title] of [['foundation','Level Zero'],['social','Social Fluency'],['application','Application']])
+    assert.ok(home.includes("['" + stage + "', '" + title + "']"), stage)
+  assert.match(home, /<Today action=/)
+  assert.equal(parseRoute('#/account').page, 'account')
+  assert.match(shell, /mobileDestinations[\s\S]*?id: 'account'/)
   assert.doesNotMatch(home, /Unlock|lock-icon|disabled button/i)
 })
 
@@ -444,7 +446,7 @@ test('Preferences reflect all five languages and the top toggle remembers the su
   }
 })
 
-test('Profile keeps the learner’s shortcuts separate and handles malformed or unavailable storage', async t => {
+test('Account preserves established preferences and handles malformed or unavailable storage', async t => {
   const { load, render, createElement } = await learningRenderer(t)
   const { default: ProfileDialog, usePreferences } = await load('ProfileDialog')
   const previous = globalThis.window
@@ -460,22 +462,22 @@ test('Profile keeps the learner’s shortcuts separate and handles malformed or 
   const stored = { theme: 'sage', reduceMotion: true, name: '  Test Learner  ' }
   globalThis.window = { localStorage: { getItem: () => JSON.stringify(stored) } }
   const account = render(Account)
-  assert.match(account, /<h2>Test Learner<\/h2>/)
+  assert.equal(settings.name, 'Test Learner')
   assert.equal(settings.initials, 'TL')
   assert.equal(settings.theme, 'sage')
   assert.equal(settings.reduceMotion, true)
-  assert.match(account, /href="#\/progress"/)
-  assert.match(account, /href="#\/saved"/)
-  assert.match(account, /<small>7<\/small>/)
   assert.match(account, /Preferences/)
-  assert.doesNotMatch(account, /type="radio"/)
+  assert.match(account, /type="radio"/)
+  for (const theme of ['paper','mist','sage','ink','sand','lilac'])
+    assert.ok(account.includes('data-swatch="' + theme + '"'), theme)
   for (const getItem of [
     () => '{',
     () => '{"theme":"constructor","name":[],"reduceMotion":"false"}',
     () => { throw new Error('Storage is disabled') },
   ]) {
     globalThis.window = { localStorage: { getItem } }
-    assert.match(render(Account), /<h2>Guest<\/h2>/)
+    render(Account)
+    assert.equal(settings.name, '')
     assert.equal(settings.theme, 'paper')
     assert.equal(settings.reduceMotion, false)
   }
@@ -506,9 +508,11 @@ test('Home, Learn and English Tests share theme colors, rounded choices and keyb
   assert.match(current, /color:\s*var\(--brand\)/)
   assert.match(current, /background:\s*var\(--surface-strong\)/)
   assert.match(path, /\.rl-unit-trigger:focus-visible/)
-  assert.match(home, /\.ah-option:focus-visible\s*\{[^}]*outline:[^;]*var\(--brand\)/)
+  assert.match(home, /:is\(\.ah-feature, \.ah-row\):focus-visible\s*\{[^}]*outline:[^;]*var\(--brand\)/)
   assert.match(exams, /\.exam-option[^{]*:focus-visible/)
-  for (const css of [home, exams]) {
+  assert.match(home, /\.ah-dashboard\s*\{\s*display:\s*grid;/)
+  assert.match(home, /@container[^{]*\{[\s\S]*?\.ah-dashboard\s*\{[^}]*grid-template-columns:\s*minmax/)
+  for (const css of [exams]) {
     assert.match(css, /border-radius:[^;]*var\(--path-radius\)/)
     assert.match(css, /grid-template-columns:\s*repeat\(2,\s*minmax\(0,\s*1fr\)\)/)
     assert.match(css, /@media\s*\(max-width:[^)]+\)[\s\S]*?grid-template-columns:\s*1fr;/)
@@ -533,17 +537,15 @@ test('Home keeps the main heading and cards without redundant introductory copy'
   assert.doesNotMatch(home, /ARTICO · YOUR STARTING POINT/)
   assert.doesNotMatch(home, /Choose the path that fits you today\./)
   assert.doesNotMatch(home, /今の自分に合うところから始めましょう。/)
-  assert.match(home, /className="ah-options"/)
+  assert.match(home, /className="ah-dashboard"/)
 })
 
 test('Home and Learn use the Level Zero name and keep the foundation routes', () => {
   const home = readFileSync(new URL('./Home.jsx', import.meta.url), 'utf8')
   const progress = readFileSync(new URL('./Progress.jsx', import.meta.url), 'utf8')
   const locale = readFileSync(new URL('./locales/ja.js', import.meta.url), 'utf8')
-  assert.match(home, /label:'Level Zero'/)
-  assert.match(home, /ja:'レベルゼロ'/)
-  assert.match(home, /href:'#\/courses\?foundation'/)
-  assert.doesNotMatch(home, /label:'Foundations'/)
+  assert.match(home, /\['foundation', 'Level Zero'\]/)
+  assert.doesNotMatch(home, /\['foundation', 'Foundations'\]/)
   assert.equal(learningStages[1].id, 'foundation')
   assert.equal(learningStages[1].title, 'Level Zero')
   assert.equal(learningStages[1].ja, 'レベルゼロ')
@@ -559,7 +561,7 @@ test('Home and Learn use the Level Zero name and keep the foundation routes', ()
   assert.doesNotMatch(progress, /Chapters you have opened/)
 })
 
-test('Home and Learn reuse the same path art, with distinct illustrations for each course and exam', async t => {
+test('Home illustrates Orientation while Learn and Exams retain distinct course illustrations', async t => {
   const { load, render } = await learningRenderer(t)
   const { default: Home } = await load('Home')
   const { Courses } = await load('Library')
@@ -569,7 +571,7 @@ test('Home and Learn reuse the same path art, with distinct illustrations for ea
   const exams = render(Exams)
 
   // Before hydration every animated picture must already have a complete still.
-  for (const [markup, count] of [[home, 4], [learn, 3], [exams, 2]]) {
+  for (const [markup, count] of [[home, 1], [learn, 3], [exams, 2]]) {
     assert.equal((markup.match(/data-art-motion="paused"/g) ?? []).length, count)
   }
 
@@ -595,16 +597,16 @@ test('Home and Learn reuse the same path art, with distinct illustrations for ea
   }
 
   const paths = ['#/courses?foundation', '#/courses?social', '#/courses?application']
-  for (const href of paths) assert.equal(illustration(home, href), illustration(learn, href), href)
+  for (const href of paths) assert.ok(home.includes('href="' + href + '"'), href)
   const artwork = [
-    ...['#/foundation/orientation/study', ...paths].map(href => illustration(home, href)),
+    illustration(home, '#/foundation/orientation/study'),
+    ...paths.map(href => illustration(learn, href)),
     ...applicationTracks.map(track => illustration(learn, '#/application/' + track.id)),
     illustration(exams, '#/application/tests/ielts/home/study'),
     illustration(exams, '#/application/tests/toeic/home'),
   ]
   assert.equal(new Set(artwork).size, artwork.length)
-  assert.match(home, /<h2 lang="ja">レベルゼロ<\/h2>/)
-  assert.match(home, /<h2 lang="ja">日常会話<\/h2>/)
+  assert.match(home, /class="ah-course-links"/)
   assert.match(exams, /<h2 lang="en">IELTS<\/h2>/)
   assert.match(exams, /<h2 lang="en">TOEIC Listening &amp; Reading<\/h2>/)
 })

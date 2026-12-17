@@ -6,7 +6,7 @@
   --lwt-scrim: rgba(15, 23, 38, 0.50);
   --lwt-ring: rgba(65, 118, 224, 0.92);
   --lwt-ring-soft: rgba(65, 118, 224, 0.24);
-  --lwt-card-bg: rgba(255, 255, 255, 0.96);
+  --lwt-card-bg: var(--ui-sheet, #ffffff);
   --lwt-card-border: rgba(34, 59, 59, 0.14);
   --lwt-card-shadow: 0 22px 54px rgba(15, 23, 38, 0.24), 0 4px 14px rgba(15, 23, 38, 0.10);
   --lwt-ink: var(--ui-copy, #18232d);
@@ -27,8 +27,8 @@
   --lwt-scrim: rgba(7, 10, 16, 0.66);
   --lwt-ring: rgba(130, 174, 255, 0.92);
   --lwt-ring-soft: rgba(130, 174, 255, 0.24);
-  --lwt-card-bg: rgba(28, 33, 42, 0.97);
-  --lwt-card-border: rgba(255, 255, 255, 0.14);
+  --lwt-card-bg: #1d232d;
+  --lwt-card-border: rgba(255, 255, 255, 0.15);
   --lwt-card-shadow: 0 24px 58px rgba(0, 0, 0, 0.56);
   --lwt-ink: #edf1f7;
   --lwt-muted: #a6b2c2;
@@ -40,7 +40,7 @@
 }
 
 .aw-app:is([data-theme="sand"], [data-theme="mist"], [data-theme="sage"], [data-theme="lilac"]) .lwt-layer {
-  --lwt-card-bg: color-mix(in srgb, var(--ui-sheet, #ffffff) 96%, white);
+  --lwt-card-bg: var(--ui-sheet, #ffffff);
 }
 
 /* Transparent click-shield prevents stray taps while keeping page transparently readable */

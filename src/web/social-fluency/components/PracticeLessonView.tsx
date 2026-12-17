@@ -30,19 +30,6 @@ function buildInitialSessionState(
   storedIds: string[] | undefined
 ): { active: boolean; phraseIds: string[]; startIndex: number } {
   const phrases = lesson.practicePhrases;
-
-  const spokenScenes = useMemo(
-    () =>
-      lesson.sections
-        .flatMap((sec) => sec.blocks)
-        .filter(
-          (block): block is Extract<typeof block, { kind: 'conversation' }> =>
-            block.kind === 'conversation' &&
-            block.mode === 'spoken' &&
-            block.turns.length > 0
-        ),
-    [lesson]
-  );
   const validIds = new Set(phrases.map((p) => p.id));
   const starterFallback = getCoreStarterIds(phrases);
 

@@ -406,9 +406,16 @@ function RehearsalPartnerStage({
 }) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const stagingId = Object.prototype.hasOwnProperty.call(STAGINGS, scene.id) ? scene.id : null;
-  const [artReady, setArtReady] = useState<boolean>(() => Boolean(stagingId && getCachedArtForStaging(stagingId)));
-  const artRef = useRef<Record<string, HTMLImageElement> | null>(stagingId ? getCachedArtForStaging(stagingId) : null);
+  const [loadedArt, setLoadedArt] = useState<{
+    id: string;
+    art: Record<string, HTMLImageElement>;
+  } | null>(() => {
+    const cached = stagingId ? getCachedArtForStaging(stagingId) : null;
+    return stagingId && cached ? { id: stagingId, art: cached } : null;
+  });
   const packRef = useRef<{ turns: Record<string, Track> }>({ turns: {} });
+  const activeArt = stagingId && loadedArt?.id === stagingId ? loadedArt.art : null;
+  const artReady = Boolean(activeArt);
 
   useEffect(() => {
     stageCanvasRef.current = canvasRef.current;
@@ -419,25 +426,22 @@ function RehearsalPartnerStage({
 
   useEffect(() => {
     if (!stagingId) {
-      artRef.current = null;
-      setArtReady(false);
+      setLoadedArt(null);
       return;
     }
     let cancelled = false;
     const cached = getCachedArtForStaging(stagingId);
     if (cached) {
-      artRef.current = cached;
-      setArtReady(true);
+      setLoadedArt({ id: stagingId, art: cached });
     } else {
-      setArtReady(false);
+      setLoadedArt(null);
       void loadArtForStaging(stagingId)
         .then((loaded) => {
           if (cancelled) return;
-          artRef.current = loaded;
-          setArtReady(true);
+          setLoadedArt({ id: stagingId, art: loaded });
         })
         .catch(() => {
-          if (!cancelled) setArtReady(false);
+          if (!cancelled) setLoadedArt(null);
         });
     }
     void preloadTiming(stagingId)
@@ -454,7 +458,7 @@ function RehearsalPartnerStage({
 
   useEffect(() => {
     const el = canvasRef.current;
-    if (!el || !stagingId || !artReady || !artRef.current) return;
+    if (!el || !stagingId || !activeArt) return;
     const ctx = el.getContext('2d', { alpha: false });
     if (!ctx) return;
 
@@ -493,9 +497,7 @@ function RehearsalPartnerStage({
         : 'sil';
       const boil = speaking && !reduced ? Math.floor(nowSec * 8) % 3 : 0;
 
-      if (artRef.current) {
-        paintRehearsalPartner(ctx, artRef.current, cssW, cssH, stagingId, partner.who, effectiveBeat, speaking, viseme, boil, split);
-      }
+      paintRehearsalPartner(ctx, activeArt, cssW, cssH, stagingId, partner.who, effectiveBeat, speaking, viseme, boil, split);
     };
 
     renderFrame();
@@ -519,7 +521,7 @@ function RehearsalPartnerStage({
       window.clearInterval(interval);
       ro.disconnect();
     };
-  }, [artReady, audioRef, partner.who, speaking, split, stagingId, turnId, turnIndex]);
+  }, [activeArt, audioRef, partner.who, speaking, split, stagingId, turnId, turnIndex]);
 
   return (
     <figure

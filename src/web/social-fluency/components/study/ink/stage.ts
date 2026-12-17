@@ -1624,7 +1624,8 @@ export function paintRehearsalPartner(
   }
 
   // 3. Draw character centered in waist/chest-up medium portrait (consistent crown top across all cast)
-  if (pose && art) {
+  const allAtlasesReady = Boolean(spec?.atlases?.every((key) => Boolean(art[key])));
+  if (pose && art && allAtlasesReady) {
     const charH = Math.min(h * (split ? 1.44 : 1.56), w * (split ? 2.25 : 1.42));
     const crownY = h * (split ? 0.13 : 0.10);
     const footY = crownY + charH;

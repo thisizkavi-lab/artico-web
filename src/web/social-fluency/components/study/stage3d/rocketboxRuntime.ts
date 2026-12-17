@@ -58,6 +58,13 @@ export interface RocketboxActor {
   smoothedMorphs: Record<string, number>;
   headHeight: number;
   eyeHeight: number;
+  /** Bind-pose world quaternions (relative to actor root) for exact camera eye-contact aiming */
+  bindWorldQuats: {
+    neck?: THREE.Quaternion;
+    head?: THREE.Quaternion;
+    leftEye?: THREE.Quaternion;
+    rightEye?: THREE.Quaternion;
+  };
   crossfadeTo: (clipName: string, fadeSec?: number, loop?: boolean, startTime?: number) => void;
   /**
    * Layered seated playback: locks hips/legs to `sit_table_idle` while smoothly
@@ -284,9 +291,24 @@ export async function loadRocketboxActor(
     pelvisUpAxis.applyQuaternion(pq.invert()).normalize();
   }
 
-  // Measure real eye & head height in meters for accurate camera framing
+  // Measure real eye & head height + bind-pose world orientations in T-pose (facing +Z, up +Y)
+  const neckBone = bones.get(boneKey('Bip01 Neck'));
   const headBone = bones.get(boneKey('Bip01 Head'));
   const leftEye = bones.get(boneKey('Bip01 LEye'));
+  const rightEye = bones.get(boneKey('Bip01 REye'));
+  const captureBindWorldQuat = (bone?: THREE.Object3D): THREE.Quaternion | undefined => {
+    if (!bone) return undefined;
+    const q = new THREE.Quaternion();
+    bone.getWorldQuaternion(q);
+    return q;
+  };
+  const bindWorldQuats = {
+    neck: captureBindWorldQuat(neckBone),
+    head: captureBindWorldQuat(headBone),
+    leftEye: captureBindWorldQuat(leftEye),
+    rightEye: captureBindWorldQuat(rightEye),
+  };
+
   const wp = new THREE.Vector3();
   const eyeHeight = leftEye
     ? leftEye.getWorldPosition(wp).y
@@ -341,6 +363,7 @@ export async function loadRocketboxActor(
     smoothedMorphs: {},
     headHeight,
     eyeHeight,
+    bindWorldQuats,
 
     setMorph(name: string, value: number) {
       const bindings = morphs.get(name);
@@ -486,6 +509,77 @@ const _tmpParentQ = new THREE.Quaternion();
 const _tmpBoneQ = new THREE.Quaternion();
 const _tmpDeltaQ = new THREE.Quaternion();
 const _tmpWorldAxis = new THREE.Vector3();
+const _aimPos = new THREE.Vector3();
+const _aimFwd = new THREE.Vector3();
+const _aimRight = new THREE.Vector3();
+const _aimUp = new THREE.Vector3();
+const _aimMat = new THREE.Matrix4();
+const _aimBasisQ = new THREE.Quaternion();
+const _aimTargetWorldQ = new THREE.Quaternion();
+const _aimCurWorldQ = new THREE.Quaternion();
+const _WORLD_UP = new THREE.Vector3(0, 1, 0);
+
+function slerpBoneTowardTarget(
+  actor: RocketboxActor,
+  bone: THREE.Object3D | undefined,
+  bindWorldQ: THREE.Quaternion | undefined,
+  targetWorldPos: THREE.Vector3,
+  weight: number
+): void {
+  if (!bone?.parent || !bindWorldQ || weight <= 0) return;
+  actor.root.updateMatrixWorld(true);
+  bone.getWorldPosition(_aimPos);
+  _aimFwd.copy(targetWorldPos).sub(_aimPos);
+  if (_aimFwd.lengthSq() < 1e-6) return;
+  _aimFwd.normalize();
+
+  _aimRight.crossVectors(_WORLD_UP, _aimFwd);
+  if (_aimRight.lengthSq() < 1e-6) _aimRight.set(1, 0, 0);
+  else _aimRight.normalize();
+  _aimUp.crossVectors(_aimFwd, _aimRight).normalize();
+
+  _aimMat.makeBasis(_aimRight, _aimUp, _aimFwd);
+  _aimBasisQ.setFromRotationMatrix(_aimMat);
+
+  // Target bone world orientation maps bind +Z -> _aimFwd and bind +Y -> _aimUp
+  _aimTargetWorldQ.copy(_aimBasisQ).multiply(bindWorldQ);
+  bone.getWorldQuaternion(_aimCurWorldQ);
+  if (weight < 0.999) {
+    _aimCurWorldQ.slerp(_aimTargetWorldQ, weight);
+  } else {
+    _aimCurWorldQ.copy(_aimTargetWorldQ);
+  }
+
+  bone.parent.getWorldQuaternion(_tmpParentQ);
+  bone.quaternion.copy(_tmpParentQ.invert().multiply(_aimCurWorldQ));
+}
+
+/**
+ * Corrects mocap downward/sideways head drift so the classmate looks straight at
+ * the learner's eye level (`targetWorldPos`), keeping the head naturally level.
+ */
+export function aimActorHeadAtTarget(
+  actor: RocketboxActor,
+  targetWorldPos: THREE.Vector3,
+  neckWeight = 0.36,
+  headWeight = 0.92
+): void {
+  slerpBoneTowardTarget(actor, actor.bones.get(boneKey('Bip01 Neck')), actor.bindWorldQuats.neck, targetWorldPos, neckWeight);
+  slerpBoneTowardTarget(actor, actor.bones.get(boneKey('Bip01 Head')), actor.bindWorldQuats.head, targetWorldPos, headWeight);
+}
+
+/**
+ * Locks both eyeballs (`Bip01 LEye` & `Bip01 REye`) directly onto the learner's eye
+ * (`targetWorldPos`) after head nods/tilts so genuine eye contact never breaks.
+ */
+export function aimActorEyesAtTarget(
+  actor: RocketboxActor,
+  targetWorldPos: THREE.Vector3,
+  eyeWeight = 1.0
+): void {
+  slerpBoneTowardTarget(actor, actor.bones.get(boneKey('Bip01 LEye')), actor.bindWorldQuats.leftEye, targetWorldPos, eyeWeight);
+  slerpBoneTowardTarget(actor, actor.bones.get(boneKey('Bip01 REye')), actor.bindWorldQuats.rightEye, targetWorldPos, eyeWeight);
+}
 
 /**
  * Applies an additive rotation to a Rocketbox bone around an axis expressed in the
@@ -613,11 +707,11 @@ export function updateRocketboxFace(
 
     const rawJaw = sampleVisemeWeights(timeline, u, VISEME_SCRATCH);
     for (const k of OCULUS_VISEME_KEYS) {
-      VISEME_SCRATCH[k] = Math.min(0.92, VISEME_SCRATCH[k] * gate * 0.96);
+      VISEME_SCRATCH[k] = Math.min(0.74, VISEME_SCRATCH[k] * gate * 0.78);
     }
-    jawTarget = Math.min(0.58, rawJaw * gate * 0.85);
-    funnelTarget = Math.min(0.52, (VISEME_SCRATCH.O * 0.6 + VISEME_SCRATCH.CH * 0.45) * 0.8);
-    puckerTarget = Math.min(0.55, (VISEME_SCRATCH.U * 0.72 + VISEME_SCRATCH.RR * 0.35) * 0.85);
+    jawTarget = Math.min(0.36, rawJaw * gate * 0.56);
+    funnelTarget = Math.min(0.42, (VISEME_SCRATCH.O * 0.6 + VISEME_SCRATCH.CH * 0.45) * 0.72);
+    puckerTarget = Math.min(0.44, (VISEME_SCRATCH.U * 0.72 + VISEME_SCRATCH.RR * 0.35) * 0.75);
   }
 
   for (const k of OCULUS_VISEME_KEYS) {
@@ -630,7 +724,7 @@ export function updateRocketboxFace(
   dampMorph(actor, 'AK_32_MouthFunnel', funnelTarget, 20, dt);
   dampMorph(actor, 'AK_38_MouthPucker', puckerTarget, 20, dt);
 
-  // 2) Natural asynchronous human blinking + relaxed resting upper-lid softness (prevents wide-eyed stare)
+  // 2) Bright, attentive eyes with natural asynchronous blinking (no droopy lids that read as looking down!)
   const blinkCycle = (elapsed + seedOffset * 1.37) % 3.85;
   let blink = 0;
   if (!reducedMotion) {
@@ -640,36 +734,44 @@ export function updateRocketboxFace(
       blink = Math.sin(((blinkCycle - 3.71) / 0.13) * Math.PI) * 0.82;
     }
   }
-  const restLid = speaking ? 0.10 : 0.15;
+  const restLid = 0.035;
   const lidValue = Math.max(restLid, blink);
   dampMorph(actor, 'AK_09_EyeBlinkLeft', lidValue, 38, dt);
   dampMorph(actor, 'AK_10_EyeBlinkRight', lidValue, 38, dt);
-  dampMorph(actor, 'AK_17_EyeWideLeft', 0, 12, dt);
-  dampMorph(actor, 'AK_18_EyeWideRight', 0, 12, dt);
+  dampMorph(actor, 'AK_21_EyeWideLeft', 0, 12, dt);
+  dampMorph(actor, 'AK_22_EyeWideRight', 0, 12, dt);
+  // Keep directional eye-look morphs neutral so bone eye-contact stays dead center
+  dampMorph(actor, 'AK_11_EyeLookDownLeft', 0, 14, dt);
+  dampMorph(actor, 'AK_12_EyeLookDownRight', 0, 14, dt);
+  dampMorph(actor, 'AK_17_EyeLookUpLeft', 0, 14, dt);
+  dampMorph(actor, 'AK_18_EyeLookUpRight', 0, 14, dt);
 
-  // 3) Warm approachable Duchenne smile + soft eye/cheek crinkle (relaxes when mouth opens wide)
-  const openDamp = Math.max(0.32, 1 - jawTarget * 1.1);
-  const smileBase = (speaking ? warmth * 0.72 : warmth * 0.96) * openDamp;
-  const smileBreath = reducedMotion ? 0 : Math.sin(elapsed * 0.85 + seedOffset) * 0.035;
-  const smile = Math.max(0, Math.min(0.66, smileBase + smileBreath));
+  // 3) Subtle, genuine warm Duchenne smile (AK smile + dimples + HB gentle smile + true AK_19/20 eye squint)
+  const openDamp = Math.max(0.30, 1 - jawTarget * 1.45);
+  const smileBase = (speaking ? warmth * 0.72 : warmth * 1.06) * openDamp;
+  const smileBreath = reducedMotion ? 0 : Math.sin(elapsed * 0.85 + seedOffset) * 0.025;
+  const smile = Math.max(0, Math.min(0.62, smileBase + smileBreath));
   dampMorph(actor, 'AK_44_MouthSmileLeft', smile, 6, dt);
   dampMorph(actor, 'AK_45_MouthSmileRight', smile, 6, dt);
-  dampMorph(actor, 'AK_07_CheekSquintLeft', smile * 0.52, 6, dt);
-  dampMorph(actor, 'AK_08_CheekSquintRight', smile * 0.52, 6, dt);
-  dampMorph(actor, 'AK_15_EyeSquintLeft', smile * 0.42, 6, dt);
-  dampMorph(actor, 'AK_16_EyeSquintRight', smile * 0.42, 6, dt);
+  dampMorph(actor, 'HB_07_MouthSmile', smile * 0.56, 6, dt);
+  dampMorph(actor, 'AK_28_MouthDimpleLeft', smile * 0.34, 6, dt);
+  dampMorph(actor, 'AK_29_MouthDimpleRight', smile * 0.34, 6, dt);
+  dampMorph(actor, 'AK_07_CheekSquintLeft', smile * 0.45, 6, dt);
+  dampMorph(actor, 'AK_08_CheekSquintRight', smile * 0.45, 6, dt);
+  dampMorph(actor, 'AK_19_EyeSquintLeft', smile * 0.36, 6, dt);
+  dampMorph(actor, 'AK_20_EyeSquintRight', smile * 0.36, 6, dt);
 
-  // 4) Relaxed eyebrows when idle; gentle conversational lift only when speaking or asking a question
+  // 4) Relaxed natural eyebrows (gentle lift only on conversational emphasis / questions, never surprised)
   const isQuestion = speaking && spokenText.includes('?');
   const phraseBeat = reducedMotion
     ? 0
     : speaking
-      ? Math.max(0, Math.sin(tAudio * 3.1 + 0.6)) * 0.18
-      : Math.max(0, Math.sin(elapsed * 0.55 + seedOffset)) * 0.025;
+      ? Math.max(0, Math.sin(tAudio * 3.1 + 0.6)) * 0.11
+      : Math.max(0, Math.sin(elapsed * 0.55 + seedOffset)) * 0.015;
   const browUp = speaking
-    ? Math.min(0.36, (isQuestion ? 0.20 : 0.03) + browExpressive * 0.16 + phraseBeat)
-    : Math.min(0.06, phraseBeat);
-  dampMorph(actor, 'AK_03_BrowInnerUp', browUp * 0.82, 7, dt);
-  dampMorph(actor, 'AK_04_BrowOuterUpLeft', browUp * 0.68, 7, dt);
-  dampMorph(actor, 'AK_05_BrowOuterUpRight', browUp * 0.68, 7, dt);
+    ? Math.min(0.22, (isQuestion ? 0.13 : 0.015) + browExpressive * 0.10 + phraseBeat)
+    : Math.min(0.03, phraseBeat);
+  dampMorph(actor, 'AK_03_BrowInnerUp', browUp * 0.75, 7, dt);
+  dampMorph(actor, 'AK_04_BrowOuterUpLeft', browUp * 0.65, 7, dt);
+  dampMorph(actor, 'AK_05_BrowOuterUpRight', browUp * 0.65, 7, dt);
 }

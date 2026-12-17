@@ -16,6 +16,8 @@ import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import type { Track } from '../study/ink/direction';
 import {
+  aimActorEyesAtTarget,
+  aimActorHeadAtTarget,
   applyActorSpaceBoneRotation,
   boneKey,
   loadRocketboxActor,
@@ -437,9 +439,9 @@ export class RehearsalClassroomController {
     this.scene.environment = this.envRT.texture;
     this.scene.environmentIntensity = 0.64;
 
-    this.camera = new THREE.PerspectiveCamera(36, 16 / 10, 0.1, 18);
-    this.camera.position.set(0.05, 1.30, 1.62);
-    this.camera.lookAt(0, 0.99, 0.12);
+    this.camera = new THREE.PerspectiveCamera(35, 16 / 10, 0.1, 18);
+    this.camera.position.set(0, 1.26, 1.60);
+    this.camera.lookAt(0, 1.03, 0.10);
 
     this.envRig = buildClassroomEnvironment(this.scene);
     this.scene.add(this.actorContainer);
@@ -466,19 +468,19 @@ export class RehearsalClassroomController {
     const aspect = w / h;
     this.camera.aspect = aspect;
 
-    // Classroom study-table framing: shows seated classmate, chair backrest, oak table, open book & mug clearly!
+    // Seated eye-level classroom framing: centered directly across the oak study table for natural eye contact!
     if (isNarrowSplit || aspect < 1.15) {
-      this.camera.fov = 40;
-      this.camera.position.set(0.03, 1.32, 1.80);
-      this.camera.lookAt(0, 0.99, 0.12);
+      this.camera.fov = 39;
+      this.camera.position.set(0, 1.26, 1.76);
+      this.camera.lookAt(0, 1.02, 0.10);
     } else if (aspect < 1.42) {
-      this.camera.fov = 38;
-      this.camera.position.set(0.04, 1.31, 1.68);
-      this.camera.lookAt(0, 0.99, 0.12);
+      this.camera.fov = 37;
+      this.camera.position.set(0, 1.26, 1.66);
+      this.camera.lookAt(0, 1.03, 0.10);
     } else {
-      this.camera.fov = 36;
-      this.camera.position.set(0.05, 1.30, 1.62);
-      this.camera.lookAt(0, 0.99, 0.12);
+      this.camera.fov = 35;
+      this.camera.position.set(0, 1.26, 1.60);
+      this.camera.lookAt(0, 1.03, 0.10);
     }
     this.camera.updateProjectionMatrix();
   }
@@ -495,10 +497,9 @@ export class RehearsalClassroomController {
         actor.dispose();
         return;
       }
-      // Seat classmate cleanly in the wooden classroom chair behind the oak study table
-      // Use full-body `sit_table_idle` so elbows & hands rest naturally on the table with zero spine mismatch
+      // Seat classmate dead-center in the wooden classroom chair facing straight toward the learner
       actor.root.position.set(0, 0, -0.06);
-      actor.root.rotation.y = 0.05;
+      actor.root.rotation.y = 0;
       actor.crossfadeTo('sit_table_idle', 0, true, 1.2);
       actor.update(0.016);
       actor.root.updateMatrixWorld(true);
@@ -562,20 +563,25 @@ export class RehearsalClassroomController {
       const isQuestion = input.speaking && input.spokenText.includes('?');
 
       // Subtle warm forward conversational lean when speaking
-      const leanForward = (0.045 * this.speakBlend + Math.sin(t * 1.1) * 0.008) * motionScale;
+      const leanForward = (0.040 * this.speakBlend + Math.sin(t * 1.1) * 0.006) * motionScale;
       applyActorSpaceBoneRotation(actor, 'Bip01 Spine2', AXIS_PITCH, leanForward);
 
-      // Natural conversational head nods, slight question tilt & warm attentive listening nods
-      const speakNod = Math.sin(tSpeak * 3.4 + 0.3) * 0.055 + (isQuestion ? -0.025 : 0.015);
-      const listenNod = Math.pow(Math.max(0, Math.sin(t * 1.45)), 6) * 0.055;
-      const headPitch = (speakNod * this.speakBlend + listenNod * (1 - this.speakBlend)) * motionScale;
-      const headYaw = (Math.sin(tSpeak * 1.7 + input.turnIndex) * 0.065 * this.speakBlend + Math.sin(t * 0.55) * 0.025) * motionScale;
-      const headRoll = ((isQuestion ? 0.065 : Math.sin(tSpeak * 1.3 + 0.8) * 0.042) * this.speakBlend) * motionScale;
+      // 3) True eye-level head orientation toward the learner (eliminates mocap downward/sideways gaze!)
+      aimActorHeadAtTarget(actor, this.camera.position, 0.38, 0.94);
 
-      applyActorSpaceBoneRotation(actor, 'Bip01 Neck', AXIS_PITCH, headPitch * 0.42);
-      applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_PITCH, headPitch * 0.58);
+      // Subtle conversational head nods & friendly tilts layered gently on top of direct eye contact
+      const speakNod = Math.sin(tSpeak * 3.4 + 0.3) * 0.038 + (isQuestion ? -0.022 : 0.0);
+      const listenNod = Math.pow(Math.max(0, Math.sin(t * 1.35)), 8) * 0.032;
+      const headPitch = (speakNod * this.speakBlend + listenNod * (1 - this.speakBlend)) * motionScale;
+      const headYaw = (Math.sin(tSpeak * 1.6 + input.turnIndex) * 0.040 * this.speakBlend) * motionScale;
+      const headRoll = ((isQuestion ? 0.052 : Math.sin(tSpeak * 1.3 + 0.8) * 0.032) * this.speakBlend) * motionScale;
+
+      applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_PITCH, headPitch);
       applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_YAW, headYaw);
       applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_ROLL, headRoll);
+
+      // 4) Lock both eyeballs straight onto the camera lens (vestibulo-ocular eye contact!)
+      aimActorEyesAtTarget(actor, this.camera.position, 1.0);
 
       // Tabletop hand gestures: ALWAYS lift UPWARD away from the desk (`-AXIS_PITCH`) so hands never clip the table!
       const gestureBeatR = Math.max(0, Math.sin(tSpeak * 2.8 + 0.4));
@@ -603,7 +609,7 @@ export class RehearsalClassroomController {
         applyActorSpaceBoneRotation(actor, 'Bip01 R Hand', AXIS_ROLL, waveOsc);
       }
 
-      // 3) Full 15-Oculus-viseme + ARKit facial animation synced to our Gemini TTS audio
+      // 5) Full 15-Oculus-viseme + ARKit facial animation synced to our Gemini TTS audio
       updateRocketboxFace(
         actor,
         {
@@ -613,8 +619,8 @@ export class RehearsalClassroomController {
           audioDuration: input.audioDuration,
           track: input.track,
           elapsed: this.elapsedSec,
-          warmth: input.speaking ? 0.42 : 0.50,
-          browExpressive: input.speaking ? 0.30 : 0.08,
+          warmth: input.speaking ? 0.44 : 0.54,
+          browExpressive: input.speaking ? 0.24 : 0.05,
           reducedMotion: input.reducedMotion,
         },
         dt

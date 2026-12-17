@@ -15,6 +15,9 @@ import {
 } from './social-fluency/catalog'
 import { chapterLabels, socialChapterTitle, socialPartAliases, socialPartLabel, socialUnitTitle, topicLabels, unitLabels } from './social-fluency/navigationLabels'
 import SocialMap from './social-fluency/SocialMap'
+import { useAccount } from './account/AccountContext'
+import { isFreeSocialChapter } from './account/accessPolicy'
+import { CourseLock } from './CourseAccessGate'
 import './library-readable.css'
 import CourseDirectory from './CourseDirectory'
 
@@ -42,10 +45,10 @@ const GUIDE_HINT = {
   ne: 'बोल्ने शैली, बोलीचालीका शब्द र सन्दर्भले अर्थ कसरी बदल्छन् बुझ्नुहोस्।',
 }
 
-function CourseLesson({ href, number, iconName, title, active = false, recommended = false }) {
+function CourseLesson({ href, number, iconName, title, active = false, recommended = false, locked = false }) {
   const { language, t } = useLanguage()
   return (
-    <a className={'rl-vertical-lesson' + (active ? ' is-current' : '')} href={href}
+    <a className={'rl-vertical-lesson' + (active ? ' is-current' : '') + (locked ? ' is-locked' : '')} href={href}
       aria-current={active ? 'location' : undefined}>
       <span className="rl-vertical-lesson-number">{number}</span>
       {iconName && <CurriculumIcon name={iconName} size={19} />}
@@ -53,7 +56,7 @@ function CourseLesson({ href, number, iconName, title, active = false, recommend
         {title}
         {recommended && <small className="rl-lesson-recommended">{language === 'ja' ? 'おすすめ' : t('Recommended')}</small>}
       </span>
-      <span className="rl-vertical-arrow" aria-hidden="true" />
+      {locked ? <CourseLock /> : <span className="rl-vertical-arrow" aria-hidden="true" />}
     </a>
   )
 }
@@ -74,6 +77,7 @@ export function Courses({ route, ...props }) {
 
 function CourseMap({ learning, course, onBrowseSocial }) {
   const { t, language, activeLanguage } = useLanguage()
+  const { enabled: accountsEnabled, canStudySocial } = useAccount()
   const application = course.id === 'application'
   const social = course.id === 'social'
 
@@ -147,7 +151,8 @@ function CourseMap({ learning, course, onBrowseSocial }) {
         href={'#/lesson/' + lesson.id + '/study'}
         number={lesson.id}
         title={socialChapterTitle(lesson.lessonNumber, socialLang)}
-        active={lesson.lessonNumber === currentLessonNum} />
+        active={lesson.lessonNumber === currentLessonNum}
+        locked={accountsEnabled && !canStudySocial && !isFreeSocialChapter(lesson.lessonNumber)} />
     ))
   }
 

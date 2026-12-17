@@ -1,6 +1,7 @@
 import { useMemo, useSyncExternalStore } from 'react';
 import { TOTAL_LESSONS, type PhraseRating, type SupportLang } from '../types/course';
 import { isSupportLang } from './i18n';
+import { learnerStorage } from '../../account/learnerStorage';
 
 export const STORAGE_KEY = 'artico-web-en:v5';
 const LEGACY_V3_STORAGE_KEY = 'artico-web-en:v3';
@@ -108,11 +109,12 @@ function sanitizeSelectedByLesson(raw: unknown): Record<number, string[]> {
 export function loadLearnerState(): LearnerStoreState {
   if (typeof window === 'undefined') return DEFAULT_STATE;
   try {
-    const v5Raw = window.localStorage.getItem(STORAGE_KEY);
+    const store = learnerStorage(window.localStorage);
+    const v5Raw = store.getItem(STORAGE_KEY);
     if (!v5Raw) {
       const legacyRaw =
-        window.localStorage.getItem(LEGACY_V3_STORAGE_KEY) ??
-        window.localStorage.getItem(LEGACY_STORAGE_KEY);
+        store.getItem(LEGACY_V3_STORAGE_KEY) ??
+        store.getItem(LEGACY_STORAGE_KEY);
       if (!legacyRaw) return DEFAULT_STATE;
       const legacyParsed = JSON.parse(legacyRaw) as Partial<LearnerStoreState>;
       return {
@@ -150,11 +152,16 @@ export function loadLearnerState(): LearnerStoreState {
 let currentState: LearnerStoreState = loadLearnerState();
 const listeners = new Set<() => void>();
 
+export function reloadLearnerState(): void {
+  currentState = loadLearnerState();
+  listeners.forEach((listener) => listener());
+}
+
 function persistAndNotify(next: LearnerStoreState): void {
   currentState = next;
   if (typeof window !== 'undefined') {
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+      learnerStorage(window.localStorage).setItem(STORAGE_KEY, JSON.stringify(next));
     } catch {
       /* ignore storage quota errors */
     }

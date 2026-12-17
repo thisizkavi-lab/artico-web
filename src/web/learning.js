@@ -566,6 +566,9 @@ export function parseRoute(hash) {
       return { path:'/application/' + id, page:'application', id }
     return { path:'/courses?application', page:'courses' }
   }
+  if (page === 'invite' && id && /^[A-Za-z0-9_-]{16,128}$/.test(id)) {
+    return { path: `/invite/${id}`, page: 'invite', token: id }
+  }
   if (page === 'account') return { path: '/account', page: 'account' }
   if (page === 'home') return { path: '/home', page: 'home' }
   if (['courses', 'practice', 'progress', 'saved'].includes(page)) return { path, page }

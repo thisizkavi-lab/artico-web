@@ -1,5 +1,6 @@
 import { TONGUE_TWISTERS_DONE_KEY } from './learning.js'
 import { socialChapterTitle } from './social-fluency/navigationLabels.js'
+import { learnerStorage } from './account/learnerStorage.js'
 
 export const LEVEL_ZERO_COMPLETED_ROUTE = '/courses?completed=level-zero'
 const SOCIAL_STORE_KEY = 'artico-web-en:v5'
@@ -61,7 +62,7 @@ export function levelZeroDoneBadge(language) {
   return DONE_BADGE_COPY[language] ?? DONE_BADGE_COPY.en
 }
 
-export function readSocialStoreSnapshot(storage = typeof window !== 'undefined' ? window.localStorage : null) {
+export function readSocialStoreSnapshot(storage = typeof window !== 'undefined' ? learnerStorage(window.localStorage) : null) {
   if (!storage) return null
   try {
     const raw = storage.getItem(SOCIAL_STORE_KEY)

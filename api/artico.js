@@ -1,0 +1,347 @@
+import {
+  clearOAuthCookie,
+  clearSessionCookie,
+  createPkcePair,
+  ensureFreshSession,
+  isSecureOrigin,
+  readOAuthFlow,
+  sanitizeReturnHash,
+  setOAuthCookie,
+  setSessionCookie,
+} from './_lib/session.js'
+
+function getEnv() {
+  const supabaseUrl = (process.env.ARTICO_SUPABASE_URL || '').replace(/\/$/, '')
+  const publishableKey = process.env.ARTICO_SUPABASE_PUBLISHABLE_KEY || ''
+  const internalSecret = process.env.ARTICO_INTERNAL_SECRET || ''
+  const sessionSecret = process.env.ARTICO_SESSION_SECRET || ''
+  const stripeKey = process.env.STRIPE_SECRET_KEY || ''
+  return {
+    ARTICO_SUPABASE_URL: supabaseUrl,
+    ARTICO_SUPABASE_PUBLISHABLE_KEY: publishableKey,
+    ARTICO_INTERNAL_SECRET: internalSecret,
+    ARTICO_SESSION_SECRET: sessionSecret,
+    STRIPE_SECRET_KEY: stripeKey,
+    EDGE_BASE: `${supabaseUrl}/functions/v1/artico-api`,
+  }
+}
+
+function resolveOrigin(request) {
+  const url = new URL(request.url)
+  const host = request.headers.get('x-forwarded-host') || request.headers.get('host') || url.host
+  const proto = request.headers.get('x-forwarded-proto') || url.protocol.replace(':', '')
+  return `${proto}://${host}`
+}
+
+function resolveSubpath(request) {
+  const url = new URL(request.url)
+  const rewritten = url.searchParams.get('__path')
+  if (rewritten !== null) {
+    const clean = rewritten.replace(/^\/+/, '')
+    return clean ? '/' + clean : '/'
+  }
+  const stripped = url.pathname.replace(/^\/api\/artico(?=\/|$)/, '')
+  return stripped || '/'
+}
+
+function jsonResponse(status, body, extraHeaders) {
+  const headers = new Headers({
+    'Content-Type': 'application/json; charset=utf-8',
+    'Cache-Control': 'private, no-store',
+    'X-Content-Type-Options': 'nosniff',
+    'Referrer-Policy': 'no-referrer',
+  })
+  if (extraHeaders) {
+    for (const [k, v] of extraHeaders.entries()) headers.append(k, v)
+  }
+  return new Response(JSON.stringify(body), { status, headers })
+}
+
+function buildEdgeHeaders(env, accessToken, extra = {}) {
+  const headers = new Headers({
+    'x-artico-internal-secret': env.ARTICO_INTERNAL_SECRET,
+    ...extra,
+  })
+  if (accessToken) headers.set('Authorization', `Bearer ${accessToken}`)
+  if (env.STRIPE_SECRET_KEY) headers.set('x-artico-stripe-key', env.STRIPE_SECRET_KEY)
+  return headers
+}
+
+async function handleRequest(request) {
+  try {
+    const env = getEnv()
+    if (!env.ARTICO_SUPABASE_URL || !env.ARTICO_SUPABASE_PUBLISHABLE_KEY || !env.ARTICO_SESSION_SECRET) {
+      return jsonResponse(503, { error: 'accounts_not_configured' })
+    }
+
+    const secure = isSecureOrigin(request)
+    const origin = resolveOrigin(request)
+    const subpath = resolveSubpath(request)
+    const method = request.method.toUpperCase()
+    const url = new URL(request.url)
+
+    // 1. Health check
+    if (method === 'GET' && subpath === '/health') {
+      const upstream = await fetch(`${env.EDGE_BASE}/health`, { headers: buildEdgeHeaders(env, null) })
+      const data = await upstream.json().catch(() => ({ ok: false }))
+      return jsonResponse(upstream.status, { ...data, bff: true })
+    }
+
+    // 2. Start Google OAuth (PKCE S256 in stateless encrypted cookie)
+    if (method === 'POST' && subpath === '/auth/google') {
+      const body = await request.json().catch(() => ({}))
+      const returnTo = sanitizeReturnHash(body?.returnTo, '#/home')
+      const { verifier, challenge } = createPkcePair()
+      const redirectTo = `${origin}/api/artico/auth/callback`
+      const authUrl = new URL(`${env.ARTICO_SUPABASE_URL}/auth/v1/authorize`)
+      authUrl.searchParams.set('provider', 'google')
+      authUrl.searchParams.set('redirect_to', redirectTo)
+      authUrl.searchParams.set('code_challenge', challenge)
+      authUrl.searchParams.set('code_challenge_method', 's256')
+      authUrl.searchParams.set('prompt', 'select_account')
+
+      const headers = new Headers()
+      setOAuthCookie(headers, { verifier, returnTo }, env.ARTICO_SESSION_SECRET, secure)
+      return jsonResponse(200, { url: authUrl.toString() }, headers)
+    }
+
+    // 3. Google OAuth Callback (returns to EXACT chosen lesson on success OR cancel!)
+    if (method === 'GET' && subpath === '/auth/callback') {
+      const flow = readOAuthFlow(request, env.ARTICO_SESSION_SECRET)
+      const returnTo = sanitizeReturnHash(flow?.returnTo, '#/home')
+      const code = url.searchParams.get('code')
+      const errParam = url.searchParams.get('error')
+      const headers = new Headers()
+      clearOAuthCookie(headers, secure)
+
+      let outcome = 'cancel'
+      if (!errParam && code && flow?.verifier) {
+        outcome = 'error'
+        try {
+          const tokenRes = await fetch(`${env.ARTICO_SUPABASE_URL}/auth/v1/token?grant_type=pkce`, {
+            method: 'POST',
+            headers: {
+              apikey: env.ARTICO_SUPABASE_PUBLISHABLE_KEY,
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({ auth_code: code, code_verifier: flow.verifier }),
+          })
+          const tokenData = await tokenRes.json().catch(() => null)
+          if (tokenRes.ok && tokenData?.access_token) {
+            setSessionCookie(headers, tokenData, env.ARTICO_SESSION_SECRET, secure)
+            outcome = 'success'
+          }
+        } catch (err) {
+          console.error('[artico-bff] OAuth PKCE exchange failed:', err instanceof Error ? err.message : err)
+        }
+      } else if (errParam && errParam !== 'access_denied') {
+        outcome = 'error'
+      }
+
+      headers.set('Location', `${origin}/?signin=${outcome}${returnTo}`)
+      headers.set('Cache-Control', 'private, no-store')
+      return new Response(null, { status: 303, headers })
+    }
+
+    // 4. Email + Password Login (for invited learners returning without Google)
+    if (method === 'POST' && subpath === '/auth/email-login') {
+      const body = await request.json().catch(() => ({}))
+      const upstream = await fetch(`${env.EDGE_BASE}/auth/email-login`, {
+        method: 'POST',
+        headers: buildEdgeHeaders(env, null, { 'Content-Type': 'application/json' }),
+        body: JSON.stringify({ email: body?.email, password: body?.password }),
+      })
+      const data = await upstream.json().catch(() => ({ error: 'login_failed' }))
+      if (!upstream.ok || !data?.access_token) {
+        return jsonResponse(upstream.status || 401, { error: data?.error || 'invalid_credentials' })
+      }
+      const headers = new Headers()
+      setSessionCookie(headers, data, env.ARTICO_SESSION_SECRET, secure)
+      return jsonResponse(200, { ok: true }, headers)
+    }
+
+    // 5. Logout
+    if (method === 'POST' && subpath === '/auth/logout') {
+      const { session } = await ensureFreshSession(request, env)
+      if (session?.access_token) {
+        await fetch(`${env.ARTICO_SUPABASE_URL}/auth/v1/logout`, {
+          method: 'POST',
+          headers: {
+            apikey: env.ARTICO_SUPABASE_PUBLISHABLE_KEY,
+            Authorization: `Bearer ${session.access_token}`,
+          },
+        }).catch(() => {})
+      }
+      const headers = new Headers()
+      clearSessionCookie(headers, secure)
+      clearOAuthCookie(headers, secure)
+      return new Response(null, { status: 204, headers })
+    }
+
+    // 6. Single-use Instagram Beta Invite Endpoints
+    if (method === 'GET' && subpath === '/invites/preview') {
+      const token = url.searchParams.get('token') || ''
+      const upstream = await fetch(`${env.EDGE_BASE}/invites/preview?token=${encodeURIComponent(token)}`, {
+        headers: buildEdgeHeaders(env, null),
+      })
+      return jsonResponse(upstream.status, await upstream.json().catch(() => ({ valid: false })))
+    }
+
+    if (method === 'POST' && subpath === '/invites/start') {
+      const body = await request.json().catch(() => ({}))
+      const upstream = await fetch(`${env.EDGE_BASE}/invites/start`, {
+        method: 'POST',
+        headers: buildEdgeHeaders(env, null, { 'Content-Type': 'application/json' }),
+        body: JSON.stringify({ token: body?.token, email: body?.email }),
+      })
+      return jsonResponse(upstream.status, await upstream.json().catch(() => ({ error: 'invite_start_failed' })))
+    }
+
+    if (method === 'POST' && subpath === '/invites/complete') {
+      const body = await request.json().catch(() => ({}))
+      const upstream = await fetch(`${env.EDGE_BASE}/invites/complete`, {
+        method: 'POST',
+        headers: buildEdgeHeaders(env, null, { 'Content-Type': 'application/json' }),
+        body: JSON.stringify({
+          token: body?.token,
+          email: body?.email,
+          code: body?.code,
+          password: body?.password,
+        }),
+      })
+      const data = await upstream.json().catch(() => ({ error: 'invite_complete_failed' }))
+      if (!upstream.ok) return jsonResponse(upstream.status, { error: data?.error || 'invite_complete_failed' })
+      const headers = new Headers()
+      if (data.access_token) setSessionCookie(headers, data, env.ARTICO_SESSION_SECRET, secure)
+      return jsonResponse(200, { ok: true, grantedCourses: data.grantedCourses }, headers)
+    }
+
+    if (method === 'POST' && subpath === '/invites/create') {
+      const adminSecret = request.headers.get('x-artico-admin-secret') || ''
+      const body = await request.text()
+      const upstream = await fetch(`${env.EDGE_BASE}/invites/create`, {
+        method: 'POST',
+        headers: buildEdgeHeaders(env, null, {
+          'Content-Type': 'application/json',
+          'x-artico-admin-secret': adminSecret,
+        }),
+        body,
+      })
+      return jsonResponse(upstream.status, await upstream.json().catch(() => ({ error: 'invite_create_failed' })))
+    }
+
+    // All remaining routes inspect the encrypted HttpOnly session cookie (auto-refreshing if needed)
+    const { session, refreshed, clear } = await ensureFreshSession(request, env)
+    const cookieHeaders = new Headers()
+    if (refreshed && session) setSessionCookie(cookieHeaders, session, env.ARTICO_SESSION_SECRET, secure)
+    if (clear) clearSessionCookie(cookieHeaders, secure)
+
+    // 7. Current identity & entitlements
+    if (method === 'GET' && subpath === '/me') {
+      const upstream = await fetch(`${env.EDGE_BASE}/me`, {
+        headers: buildEdgeHeaders(env, session?.access_token || null),
+      })
+      const data = await upstream.json().catch(() => ({ user: null, entitlements: [] }))
+      return jsonResponse(upstream.status, data, cookieHeaders)
+    }
+
+    // 8. Cloud Learner Progress Sync
+    if (subpath === '/progress' && (method === 'GET' || method === 'PUT')) {
+      if (!session?.access_token) return jsonResponse(401, { error: 'unauthorized' }, cookieHeaders)
+      const upstream = await fetch(`${env.EDGE_BASE}/progress`, {
+        method,
+        headers: buildEdgeHeaders(env, session.access_token, method === 'PUT' ? { 'Content-Type': 'application/json' } : {}),
+        body: method === 'PUT' ? await request.text() : undefined,
+      })
+      const data = await upstream.json().catch(() => ({ error: 'progress_error' }))
+      return jsonResponse(upstream.status, data, cookieHeaders)
+    }
+
+    // 9. Stripe Sandbox Checkout Create / Return / Cancel
+    if (method === 'POST' && subpath === '/checkout/create') {
+      if (!session?.access_token) return jsonResponse(401, { error: 'unauthorized' }, cookieHeaders)
+      const body = await request.json().catch(() => ({}))
+      const returnTo = sanitizeReturnHash(body?.returnTo, '#/lesson/02/study')
+      const upstream = await fetch(`${env.EDGE_BASE}/checkout/create`, {
+        method: 'POST',
+        headers: buildEdgeHeaders(env, session.access_token, { 'Content-Type': 'application/json' }),
+        body: JSON.stringify({ courseId: body?.courseId || 'social-fluency', returnTo, origin }),
+      })
+      const data = await upstream.json().catch(() => ({ error: 'checkout_failed' }))
+      return jsonResponse(upstream.status, data, cookieHeaders)
+    }
+
+    if (method === 'GET' && subpath === '/checkout/return') {
+      const sessionId = url.searchParams.get('session_id') || ''
+      const headers = new Headers(cookieHeaders)
+      if (!session?.access_token || !sessionId) {
+        headers.set('Location', `${origin}/?checkout=error#/courses?social`)
+        return new Response(null, { status: 303, headers })
+      }
+      const upstream = await fetch(`${env.EDGE_BASE}/checkout/verify`, {
+        method: 'POST',
+        headers: buildEdgeHeaders(env, session.access_token, { 'Content-Type': 'application/json' }),
+        body: JSON.stringify({ sessionId }),
+      })
+      const data = await upstream.json().catch(() => ({ status: 'error', returnTo: '#/courses?social' }))
+      const returnTo = sanitizeReturnHash(data?.returnTo, '#/courses?social')
+      const statusTag = upstream.ok ? (data?.status || 'pending') : 'error'
+      headers.set('Location', `${origin}/?checkout=${encodeURIComponent(statusTag)}${returnTo}`)
+      headers.set('Cache-Control', 'private, no-store')
+      return new Response(null, { status: 303, headers })
+    }
+
+    if (method === 'GET' && subpath === '/checkout/cancel') {
+      const orderId = url.searchParams.get('order_id') || ''
+      const headers = new Headers(cookieHeaders)
+      let returnTo = '#/courses?social'
+      if (session?.access_token && orderId) {
+        const upstream = await fetch(`${env.EDGE_BASE}/checkout/cancel`, {
+          method: 'POST',
+          headers: buildEdgeHeaders(env, session.access_token, { 'Content-Type': 'application/json' }),
+          body: JSON.stringify({ orderId }),
+        })
+        const data = await upstream.json().catch(() => null)
+        if (data?.returnTo) returnTo = sanitizeReturnHash(data.returnTo, '#/courses?social')
+      }
+      headers.set('Location', `${origin}/?checkout=cancel${returnTo}`)
+      headers.set('Cache-Control', 'private, no-store')
+      return new Response(null, { status: 303, headers })
+    }
+
+    // 10. Server-Gated Paid Content & Media
+    if (method === 'GET' && (subpath.startsWith('/content/') || subpath.startsWith('/media/'))) {
+      if (!session?.access_token) return jsonResponse(401, { error: 'sign_in_required' }, cookieHeaders)
+      const upstream = await fetch(`${env.EDGE_BASE}${subpath}`, {
+        headers: buildEdgeHeaders(env, session.access_token),
+        redirect: 'manual',
+      })
+      const resHeaders = new Headers(cookieHeaders)
+      for (const h of ['content-type', 'content-length', 'cache-control', 'location', 'x-content-type-options']) {
+        const val = upstream.headers.get(h)
+        if (val) resHeaders.set(h, val)
+      }
+      if (upstream.status >= 300 && upstream.status < 400 && resHeaders.has('location')) {
+        return new Response(null, { status: upstream.status, headers: resHeaders })
+      }
+      return new Response(upstream.body, { status: upstream.status, headers: resHeaders })
+    }
+
+    return jsonResponse(404, { error: 'not_found' }, cookieHeaders)
+  } catch (err) {
+    console.error('[artico-bff] Unhandled error:', err instanceof Error ? err.message : err)
+    return jsonResponse(500, { error: 'internal_error' })
+  }
+}
+
+export async function GET(request) {
+  return handleRequest(request)
+}
+
+export async function POST(request) {
+  return handleRequest(request)
+}
+
+export async function PUT(request) {
+  return handleRequest(request)
+}

@@ -3,6 +3,7 @@ import Glyph from './Glyph'
 import { useLanguage } from './Language'
 import { languages } from './locale'
 import { landingPageCopy } from './landingCopy'
+import { useAccount } from './account/AccountContext'
 import Film from './landing/Film'
 import './landing.css'
 
@@ -124,11 +125,19 @@ function Flight() {
 
 export default function Landing() {
   const { activeLanguage: language } = useLanguage()
+  const { enabled, user, openSignInModal } = useAccount()
   const copy = landingPageCopy[language]
   const [reduce] = useState(reducedMotion)
   const [prefersStill, setPrefersStill] = useState(() =>
     globalThis.window?.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false)
   const paused = reduce || prefersStill
+
+  function handleStartClick(event) {
+    if (enabled && !user) {
+      event.preventDefault()
+      openSignInModal('#/home', { showTour: true })
+    }
+  }
 
   useEffect(() => {
     const query = window.matchMedia('(prefers-reduced-motion: reduce)')
@@ -158,7 +167,7 @@ export default function Landing() {
             <Wordmark/>
           </a>
           <LanguageMenu language={language} copy={copy} />
-          <a className="al-cta" href="#/home">{copy.start}</a>
+          <a className="al-cta" href="#/home" onClick={handleStartClick}>{copy.start}</a>
         </div>
       </header>
       <main id="al-content" tabIndex={-1}>
@@ -166,7 +175,7 @@ export default function Landing() {
           <div className="al-hero-copy">
             <h1><span>{copy.heroTitle[0]}</span> <span>{copy.heroTitle[1]}</span></h1>
             <p>{copy.heroDescription}</p>
-            <a className="al-cta" href="#/home">{copy.start}<Glyph name="arrow" size={22}/></a>
+            <a className="al-cta" href="#/home" onClick={handleStartClick}>{copy.start}<Glyph name="arrow" size={22}/></a>
           </div>
           <Film name="journey" label={copy.story} paused={paused}/>
         </section>
@@ -195,7 +204,7 @@ export default function Landing() {
         <section className="al-final al-container">
           <Flight/>
           <h2>{copy.closing}</h2>
-          <a className="al-cta" href="#/home">{copy.start}<Glyph name="arrow" size={22}/></a>
+          <a className="al-cta" href="#/home" onClick={handleStartClick}>{copy.start}<Glyph name="arrow" size={22}/></a>
         </section>
       </main>
       <footer className="al-footer al-container">

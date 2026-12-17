@@ -11,6 +11,11 @@ import { foundationSteps } from './content'
 import { findSocialLessonMeta } from './social-fluency/catalog'
 import { socialChapterTitle } from './social-fluency/navigationLabels'
 import { loadLearning, parseRoute, STORAGE_KEY, toggleSaved, visit } from './learning'
+import { useAccount } from './account/AccountContext'
+import { learnerStorage } from './account/learnerStorage'
+import { isFreeSocialChapter, isFreeVocabularyTopic, requiredCourseForRoute } from './account/accessPolicy'
+import CourseAccessGate from './CourseAccessGate'
+import { vocabularyTopicTitle } from './vocabularyTopicTitles'
 import {
   loadApplication, loadFoundation, loadHome, loadLibrary, loadOtherHalf,
   loadProgress, loadSocialFluency, loadVocabulary,
@@ -52,7 +57,7 @@ function warmSocialFluency() {
 
 function readLearning() {
   try {
-    return loadLearning(window.localStorage)
+    return loadLearning(learnerStorage(window.localStorage))
   } catch {
     return loadLearning({ getItem: () => null })
   }
@@ -128,6 +133,7 @@ class LearningBoundary extends Component {
 export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const { Home, Courses, Progress, PracticeLibrary, Saved } = screens
   const { t, language, activeLanguage } = useLanguage()
+  const { enabled: accountsEnabled, canStudySocial, canStudyApplication } = useAccount()
   const mainRef = useRef(null)
   const pendingScroll = useRef(null)
   const vocabularyPositions = useRef({})
@@ -170,7 +176,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     const changedBookmarks = previousBookmarks.current !== learning.saved
     previousBookmarks.current = learning.saved
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(learning))
+      learnerStorage(window.localStorage).setItem(STORAGE_KEY, JSON.stringify(learning))
       setStorageAvailable(true)
     } catch {
       setStorageAvailable(false)
@@ -178,28 +184,31 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
         setToast(t("Browser storage is unavailable. Your progress will be lost when you close this tab."))
     }
   }, [learning, t])
+  const requiredCourse = accountsEnabled ? requiredCourseForRoute(route) : null
+  const routeLocked = Boolean(
+    requiredCourse &&
+      (requiredCourse === 'social-fluency' ? !canStudySocial : !canStudyApplication),
+  )
   useLayoutEffect(() => {
-    prepareRoute?.(route)
+    if (!routeLocked) prepareRoute?.(route)
     if (scrollTimer.current) {
       clearTimeout(scrollTimer.current)
       scrollTimer.current = null
     }
     const outgoing = pendingScroll.current
     pendingScroll.current = null
-    update((previous) =>
-      visit(
-        outgoing
-          ? {
-              ...previous,
-              positions: {
-                ...previous.positions,
-                [outgoing.path]: outgoing.top,
-              },
-            }
-          : previous,
-        route.path,
-      ),
-    )
+    update((previous) => {
+      const withScroll = outgoing
+        ? {
+            ...previous,
+            positions: {
+              ...previous.positions,
+              [outgoing.path]: outgoing.top,
+            },
+          }
+        : previous
+      return routeLocked ? withScroll : visit(withScroll, route.path)
+    })
     const viewport = mainRef.current
     const prevBase = prevRoutePathRef.current.split('?')[0]
     const nextBase = route.path.split('?')[0]
@@ -323,11 +332,34 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   else if (route.page === 'courses')
     screen = <Courses learning={learning} route={route} key={route.path}
       onBrowseSocial={isArticoIOS ? warmSocialFluency : undefined} />
-  else if (route.page === 'vocabulary')
-    screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}><Vocabulary route={route} learning={learning} save={save} /></Suspense>
-  else if (route.page === 'other-half')
-    screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading your lesson…')}</div>}><OtherHalfCourse route={route} /></Suspense>
-  else if (route.page === 'application')
+  else if (route.page === 'vocabulary') {
+    const topicNum = route.topic ? Number(route.topic) : null
+    if (accountsEnabled && topicNum && !isFreeVocabularyTopic(topicNum) && !canStudySocial) {
+      const topicTitle = vocabularyTopicTitle(topicNum, activeLanguage) || `Vocabulary Topic ${route.topic}`
+      screen = (
+        <CourseAccessGate
+          courseId="social-fluency"
+          eyebrow={`Vocabulary · Lesson ${route.topic}`}
+          title={topicTitle}
+          returnTo={'#' + route.path}
+          outlineHref="#/lesson/146/study"
+          freeHref="#/lesson/146/study/01"
+        />
+      )
+    } else {
+      screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}><Vocabulary route={route} learning={learning} save={save} /></Suspense>
+    }
+  } else if (route.page === 'other-half') {
+    if (accountsEnabled) {
+      screen = (
+        <Suspense fallback={<div className="aw-page" role="status">{t('Loading your lesson…')}</div>}>
+          <Application route={{ ...route, page: 'application', id: 'other-half' }} learning={learning} update={update} />
+        </Suspense>
+      )
+    } else {
+      screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading your lesson…')}</div>}><OtherHalfCourse route={route} /></Suspense>
+    }
+  } else if (route.page === 'application')
     screen = (
       <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}>
         <Application route={route} learning={learning} update={update} />
@@ -340,19 +372,33 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   else if (route.page === 'foundation')
     screen = <Foundation key={route.path} route={route} learning={learning} update={update} />
   else if (route.page === 'lesson') {
-    screen = (
-      <Suspense
-        fallback={
-          <div className="aw-page" role="status"> {t("Loading the chapter…")} </div>
-        }
-      >
-        <SocialFluencyLesson
-          key={`${route.id}-${route.view}`}
-          route={route}
-          save={save}
+    if (accountsEnabled && !isFreeSocialChapter(route.lessonNumber) && !canStudySocial) {
+      const chapTitle = socialChapterTitle(route.lessonNumber, activeLanguage || language) || `Chapter ${route.id}`
+      screen = (
+        <CourseAccessGate
+          courseId="social-fluency"
+          eyebrow={`Social Fluency · Chapter ${route.id}`}
+          title={chapTitle}
+          returnTo={'#' + route.path}
+          outlineHref="#/courses?social"
+          freeHref="#/lesson/01/study"
         />
-      </Suspense>
-    )
+      )
+    } else {
+      screen = (
+        <Suspense
+          fallback={
+            <div className="aw-page" role="status"> {t("Loading the chapter…")} </div>
+          }
+        >
+          <SocialFluencyLesson
+            key={`${route.id}-${route.view}`}
+            route={route}
+            save={save}
+          />
+        </Suspense>
+      )
+    }
   } else {
     screen = <Home learning={learning} name={preferences.name} />
   }

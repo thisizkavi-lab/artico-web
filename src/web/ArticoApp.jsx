@@ -2,24 +2,41 @@ import { lazy, Suspense, useEffect, useLayoutEffect, useState } from 'react'
 import { useLanguage } from './Language'
 import { parseRoute, shouldShowLanding } from './learning'
 import { isArticoIOS } from './iosCourseHost'
+import { useAccount } from './account/AccountContext'
+import { isProtectedMode, requiredCourseForRoute } from './account/accessPolicy'
 import Landing from './Landing'
+import SignInModal from './SignInModal'
+import InvitePage from './InvitePage'
 import { prepareFirstScreen, prepareLesson } from './prepareRoute'
 import './english-shell.css'
 
 const loadLearningApp = () => import('./ArticoWeb')
 const LearningApp = lazy(loadLearningApp)
 
+function parseInviteToken(hash) {
+  const clean = String(hash || '').replace(/^#/, '').split('?')[0]
+  const m = /^\/invite\/([A-Za-z0-9_-]{16,128})\/?$/.exec(clean)
+  return m ? m[1] : null
+}
+
 // An explicit app URL always opens that screen, including after a reload.
 if (typeof window !== 'undefined') {
   const { hash } = window.location
-  if (!shouldShowLanding(hash)) {
+  if (!shouldShowLanding(hash) && !parseInviteToken(hash)) {
     void loadLearningApp().catch(() => {})
-    prepareFirstScreen(parseRoute(hash))
+    const route = parseRoute(hash)
+    if (!isProtectedMode() || !requiredCourseForRoute(route)) {
+      prepareFirstScreen(route)
+    }
   }
 }
 
 function readEntry() {
-  return { landing: !isArticoIOS && shouldShowLanding(window.location.hash) }
+  const inviteToken = parseInviteToken(window.location.hash)
+  return {
+    inviteToken,
+    landing: !inviteToken && !isArticoIOS && shouldShowLanding(window.location.hash),
+  }
 }
 
 function readLoadingTheme() {
@@ -29,12 +46,19 @@ function readLoadingTheme() {
 
 export default function ArticoApp() {
   const [entry, setEntry] = useState(readEntry)
+  const { enabled, canStudySocial, canStudyApplication } = useAccount()
   const { t } = useLanguage()
+
   useEffect(() => {
     const change = () => {
       const next = readEntry()
-      if (entry.landing === next.landing) return
-      if (!next.landing) prepareFirstScreen(parseRoute(window.location.hash))
+      if (entry.landing === next.landing && entry.inviteToken === next.inviteToken) return
+      if (!next.landing && !next.inviteToken) {
+        const route = parseRoute(window.location.hash)
+        const req = enabled ? requiredCourseForRoute(route) : null
+        const allowed = !req || (req === 'social-fluency' ? canStudySocial : canStudyApplication)
+        if (allowed) prepareFirstScreen(route)
+      }
       setEntry(next)
     }
     window.addEventListener('hashchange', change)
@@ -43,17 +67,37 @@ export default function ArticoApp() {
       window.removeEventListener('hashchange', change)
       window.removeEventListener('popstate', change)
     }
-  }, [entry.landing])
+  }, [entry.landing, entry.inviteToken, enabled, canStudySocial, canStudyApplication])
+
   useLayoutEffect(() => {
-    // The boot marker only colors the document before React's first render.
     delete document.documentElement.dataset.articoBoot
-    // The landing page uses document scrolling; lessons keep their own viewport.
     window.scrollTo({ top: 0, behavior: 'instant' })
-  }, [entry.landing])
-  if (entry.landing) return <Landing />
+  }, [entry.landing, entry.inviteToken])
+
+  if (entry.inviteToken) {
+    return (
+      <>
+        <InvitePage token={entry.inviteToken} />
+        <SignInModal />
+      </>
+    )
+  }
+
+  if (entry.landing) {
+    return (
+      <>
+        <Landing />
+        <SignInModal />
+      </>
+    )
+  }
+
   return (
-    <Suspense fallback={<div className="aw-app is-english-pilot al-loading" data-theme={readLoadingTheme()} role="status">{t('Loading your lesson…')}</div>}>
-      <LearningApp prepareRoute={prepareLesson} />
-    </Suspense>
+    <>
+      <Suspense fallback={<div className="aw-app is-english-pilot al-loading" data-theme={readLoadingTheme()} role="status">{t('Loading your lesson…')}</div>}>
+        <LearningApp prepareRoute={prepareLesson} />
+      </Suspense>
+      <SignInModal />
+    </>
   )
 }

@@ -6,6 +6,7 @@ import LittlePrinceStage from '../little-prince/LittlePrinceStage';
 import StudioShotPackStage from '../little-prince/StudioShotPackStage';
 import { evaluateStaging, mouthAt, STAGINGS, type StagingId, type Track } from './direction';
 import { loadArtForStaging, paint } from './stage';
+import { isFreeInkBlock, isProtectedMode } from '../../../../account/accessPolicy.js';
 
 type Props = Stage3DWorldProps & {
   stagingId: StagingId;
@@ -14,6 +15,14 @@ type Props = Stage3DWorldProps & {
 type Pack = { turns: Record<string, Track> };
 
 async function timing(blockId: string, signal: AbortSignal): Promise<Pack> {
+  if (isProtectedMode() && !isFreeInkBlock(blockId)) {
+    const gated = await fetch(`/api/artico/content/ink-timing/${encodeURIComponent(blockId)}`, {
+      signal,
+      credentials: 'same-origin',
+    });
+    if (gated.ok) return gated.json();
+    throw new Error('Missing timing for ' + blockId);
+  }
   const prefix = import.meta.env?.BASE_URL ?? '/';
   if (isPragmaticProtoEnabled()) {
     const protoUrl = `${prefix}ink-stage/timings-proto/${blockId}.json?v=pass2`;

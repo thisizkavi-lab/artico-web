@@ -4,6 +4,7 @@ import {
   isPragmaticProtoEnabled,
   loadPragmaticProtoAudio,
 } from './social-fluency/lib/pragmaticPrototype';
+import { isProtectedMode, isPublicAudioGroup } from './account/accessPolicy.js';
 
 type ClipEntry = [transcript: string, asset: string, seconds: number];
 
@@ -54,7 +55,12 @@ export function loadRecordingGroup(group: string): Promise<RecordingGroup | null
   const pending = loadingGroups.get(group);
   if (pending) return pending;
 
-  const request = fetch(`${base}index/${group}.json`)
+  const isPrivateGroup = isProtectedMode() && !isPublicAudioGroup(group);
+  const indexUrl = isPrivateGroup
+    ? `/api/artico/content/audio-index/${encodeURIComponent(group)}`
+    : `${base}index/${group}.json`;
+
+  const request = fetch(indexUrl, isPrivateGroup ? { credentials: 'same-origin' } : undefined)
     .then(async (response) => response.ok ? await response.json() : null)
     .then((value: RecordingGroup | null) => {
       if (value?.schema === 1 && value.clips && typeof value.clips === 'object') {
@@ -84,13 +90,17 @@ export function recordedClip(
   const clips = groups.get(group)?.clips;
   if (!clips) return null;
 
+  const isPrivateGroup = isProtectedMode() && !isPublicAudioGroup(group);
+  const clipUrl = (asset: string) =>
+    isPrivateGroup ? `/api/artico/media/clip/${encodeURIComponent(group)}/${asset}` : base + asset;
+
   const lookup = (clipKey: string): RecordedClip | null => {
     const entry = clips[clipKey];
     if (!Array.isArray(entry) || (transcript !== undefined && transcript !== entry[0])) return null;
     const [, asset, seconds] = entry;
     if (typeof asset !== 'string' || !Number.isFinite(seconds) || seconds <= 0) return null;
     if (!/^clips\/[a-f0-9]{2}\/[a-f0-9]{24}-[a-f0-9]{12}\.mp3$/.test(asset)) return null;
-    return { url: base + asset, seconds };
+    return { url: clipUrl(asset), seconds };
   };
 
   const original = lookup(key);

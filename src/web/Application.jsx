@@ -2,6 +2,8 @@ import { lazy, Suspense, useState } from 'react'
 import { useLanguage } from './Language'
 import { applicationTrack, applicationResponseKey } from './applicationTracks'
 import EnglishTestsDirectory from './EnglishTestsDirectory'
+import ProtectedApplicationCourse from './ProtectedApplicationCourse'
+import { isProtectedMode } from './account/accessPolicy'
 import './application.css'
 
 const OtherHalfCourse = lazy(() => import('./OtherHalfCourse'))
@@ -79,6 +81,9 @@ function TrackExercise({ track, language, learning, update }) {
 
 export default function Application({ route, learning, update }) {
   const { language } = useLanguage()
+  if (isProtectedMode()) {
+    return <ProtectedApplicationCourse route={route} />
+  }
   if (route.id === 'other-half') return <Suspense fallback={<div className="aw-page" role="status">Opening The Other Half of English…</div>}><OtherHalfCourse route={route}/></Suspense>
   if (route.id === 'tests' && route.exam === 'toeic') return <Suspense fallback={<div className="aw-page" role="status">Loading TOEIC…</div>}><ToeicCourse route={route}/></Suspense>
   if (route.id === 'tests' && !route.exam) return <EnglishTestsDirectory />

@@ -7,6 +7,8 @@ import { FloatingClockSettings } from './floating-clock/FloatingClock'
 import { isArticoIOS } from './iosCourseHost'
 import { PersonAvatar } from './social-fluency/components/PersonAvatar'
 import { avatarOptions, effectiveProfileAvatar, learningProfiles, learningPortraits, nameLimit, normalizeAvatar, normalizeHandle, normalizeLearningRole, normalizeName, profileInitials, suggestedLearningRole } from './profileIdentity'
+import { useAccount } from './account/AccountContext'
+import { learnerStorage } from './account/learnerStorage'
 import './profile-dialog.css'
 
 const key = 'artico.preferences.v1'
@@ -16,7 +18,7 @@ const defaultSettings = { name: '', avatar: '', handle: '', learningRole: '', th
 
 function readPreferences() {
   try {
-    const saved = JSON.parse(window.localStorage.getItem(key))
+    const saved = JSON.parse(learnerStorage(window.localStorage).getItem(key))
     return {
       theme: typeof saved?.theme === 'string' && Object.hasOwn(themes, saved.theme) ? saved.theme : 'paper',
       name: normalizeName(saved?.name),
@@ -57,7 +59,7 @@ export function usePreferences() {
     setValues(next)
     let saved = false
     try {
-      window.localStorage.setItem(key, JSON.stringify(next))
+      learnerStorage(window.localStorage).setItem(key, JSON.stringify(next))
       saved = true
     } catch { /* Keep settings in memory for this visit. */ }
     setPersistent(saved)
@@ -315,6 +317,7 @@ function Preferences({ theme, reduceMotion, voiceGender = 'female', change }) {
 
 function AccountPanel({ preferences, onClose, storageAvailable, orientationAnswers }) {
   const { t } = useLanguage()
+  const { enabled: accountsEnabled, user, canStudySocial, canStudyApplication, socialFluencyStatus, openSignInModal, signOut, busy } = useAccount()
   return (
     <div className="ap-panel">
       <header>
@@ -326,6 +329,42 @@ function AccountPanel({ preferences, onClose, storageAvailable, orientationAnswe
         </button>}
       </header>
       <Profile preferences={preferences} orientationAnswers={orientationAnswers} />
+      {accountsEnabled && (
+        <section className="ac-gate-card" style={{ marginTop: 12, padding: 14 }} aria-label="Account session">
+          {user ? (
+            <>
+              <div style={{ display: 'grid', gap: 3 }}>
+                <strong style={{ fontSize: 14 }}>{user.name || user.email}</strong>
+                {user.email && <small className="ac-sandbox">{user.email}</small>}
+                <small className="ac-sandbox">
+                  {canStudySocial
+                    ? (socialFluencyStatus === 'beta' ? 'Social Fluency · Approved beta access' : 'Social Fluency · Unlocked')
+                    : 'Social Fluency · Free Chapter 01 (locked beyond Ch. 01)'}
+                  {canStudyApplication ? ' · Application Layer unlocked' : ''}
+                </small>
+              </div>
+              <button type="button" className="ac-secondary-btn" disabled={busy} onClick={() => signOut()}>
+                Sign out
+              </button>
+            </>
+          ) : (
+            <>
+              <small className="ac-sandbox">Browsing as a guest. Sign in to save progress across devices or unlock full courses.</small>
+              <button
+                type="button"
+                className="ac-primary-btn"
+                disabled={busy}
+                onClick={() => {
+                  onClose?.()
+                  openSignInModal(window.location.hash || '#/home', { showTour: false })
+                }}
+              >
+                Sign in
+              </button>
+            </>
+          )}
+        </section>
+      )}
       {storageAvailable === false && <small role="status">{t('Storage is unavailable. Progress may be lost when you close this tab.')}</small>}
       <Preferences {...preferences} />
       {!isArticoIOS && <FloatingClockSettings />}

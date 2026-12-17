@@ -12,6 +12,9 @@ import VocabularyTopicStamp from './VocabularyTopicStamp'
 import { vocabularyTopicTitle } from './vocabularyTopicTitles'
 import { vocabularyDirectoryCopy, vocabularyCount, vocabularyLessonNumber } from './vocabularyDirectoryCopy'
 import RecordedVocabularyButton, { VocabularyAudioScope } from './RecordedVocabularyButton'
+import { useAccount } from './account/AccountContext'
+import { isFreeVocabularyTopic } from './account/accessPolicy'
+import { CourseLock } from './CourseAccessGate'
 import './vocabulary.css'
 import './vocabulary-directory.css'
 import './vocabulary-card-system.css'
@@ -30,8 +33,10 @@ const vocabularyIndex = '#/lesson/146/study'
 const topicHref = (number) => `${vocabularyIndex}/${String(number).padStart(2, '0')}`
 
 function LessonLink({ topic, japanese, lang }) {
+  const { enabled: accountsEnabled, canStudySocial } = useAccount()
   const localized=vocabularyTopicTitle(topic.sourceLesson,lang)
   const visible=localized || topic.topic
+  const locked = accountsEnabled && !canStudySocial && !isFreeVocabularyTopic(topic.sourceLesson)
   return (
     <li className="vl-lesson-item">
       <a className="vl-lesson-link" href={topicHref(topic.sourceLesson)}
@@ -44,9 +49,9 @@ function LessonLink({ topic, japanese, lang }) {
             <span lang={lang === 'en' ? 'ja' : 'en'}>{lang === 'en' ? topic.ja : topic.topic}</span>
           </small>
         </span>
-        <span className="vl-topic-chevron"><Glyph name="chevronRight" size={17} /></span>
+        <span className="vl-topic-chevron">{locked ? <CourseLock /> : <Glyph name="chevronRight" size={17} />}</span>
       </a>
-      <RecordedVocabularyButton text={topic.topic} topic={topic.sourceLesson} japanese={japanese} className="vl-directory-audio" />
+      {!locked && <RecordedVocabularyButton text={topic.topic} topic={topic.sourceLesson} japanese={japanese} className="vl-directory-audio" />}
     </li>
   )
 }
@@ -84,6 +89,7 @@ function quickFilterTopics(query,lang) {
 
 function VocabularyIndex({ japanese }) {
   const { activeLanguage: lang, t } = useLanguage()
+  const { enabled: accountsEnabled, canStudySocial } = useAccount()
   const copy = vocabularyDirectoryCopy(lang)
   const [query, setQuery] = useState('')
   const [searchMod, setSearchMod] = useState(null)
@@ -228,6 +234,7 @@ function VocabularyIndex({ japanese }) {
                   {wordResults.items.map((hit) => {
                     const gloss=searchMod?.vocabularySearchGloss?.(hit,lang)
                     const audio=searchMod?.vocabularySearchAudio?.(hit)
+                    const hitLocked = accountsEnabled && !canStudySocial && !isFreeVocabularyTopic(hit.lesson)
                     return (
                       <li key={hit.id} className="vl-word-hit">
                         <a className="vl-word-hit-link" href={topicHref(hit.lesson)}>
@@ -242,13 +249,17 @@ function VocabularyIndex({ japanese }) {
                           </span>
                           <span className="vl-lesson-arrow" aria-hidden="true">→</span>
                         </a>
-                        <RecordedVocabularyButton
-                          text={audio?.key || hit.term}
-                          topic={hit.lesson}
-                          fallbackTopic={audio?.fallbackTopic}
-                          japanese={japanese}
-                          className="vl-search-audio"
-                        />
+                        {hitLocked ? (
+                          <span className="vl-search-audio" aria-hidden="true"><CourseLock /></span>
+                        ) : (
+                          <RecordedVocabularyButton
+                            text={audio?.key || hit.term}
+                            topic={hit.lesson}
+                            fallbackTopic={audio?.fallbackTopic}
+                            japanese={japanese}
+                            className="vl-search-audio"
+                          />
+                        )}
                       </li>
                     )
                   })}

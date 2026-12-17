@@ -12,6 +12,7 @@ import {
   applyPragmaticPrototypeToLesson,
   isPragmaticProtoEnabled,
 } from './pragmaticPrototype';
+import { isFreeSocialChapter, isProtectedMode } from '../../account/accessPolicy.js';
 
 let manifestCache: ManifestData | null = null;
 let manifestPromise: Promise<ManifestData> | null = null;
@@ -146,8 +147,12 @@ export async function loadLessonData(lessonNumber: number): Promise<LessonData> 
   const existing = lessonInflight.get(cacheKey);
   if (existing) return existing;
 
+  const lessonUrl = isProtectedMode() && !isFreeSocialChapter(lessonNumber)
+    ? `/api/artico/content/sf/lesson/${lessonNumber}`
+    : buildDataUrl(`lessons/lesson-${lessonNumber}.json`);
+
   const req = fetchJsonWithRetry<LessonData>(
-    buildDataUrl(`lessons/lesson-${lessonNumber}.json`),
+    lessonUrl,
     `Lesson ${lessonNumber}`,
     isValidLessonData
   )

@@ -1,62 +1,76 @@
-/* Shared study annotations for Social Fluency Chapters 01–96.
-   Keep the different chapter layouts, colors, and primary expressions intact. */
-.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study, .ar-page) :is(
-  .ar-note, .ar-shelf-note, .ip-note, .ar-teaching-note, .ar-reference-note, .ar-phrase-note,
-  .ar-study-note, .ar-ch06-note, .ar-c03-idea, .ar-c03-lesson-tip
-) {
+/* Supplemental reading in Social Fluency Study. A quiet annotation belongs
+   to the lesson surface, not to the warning palette or the phrase buttons. */
+.aw-app[data-theme="ink"] .sfv5-page { --ar-note-strength: 75%; }
+.aw-app:is([data-theme="sand"],[data-theme="lilac"]) .sfv5-page { --ar-note-strength: 87%; }
+.sfv5-page.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study,.ar-page) {
+  --ar-note-quiet: color-mix(in srgb, var(--ui-muted, #586474) var(--ar-note-strength, 94%), var(--ui-canvas, #fbfaf7));
+  --ar-note-keyline: color-mix(in srgb, var(--ui-rule, #e3e5e8) 76%, var(--ui-muted, #586474));
+  --ar-note-leading: 1.57;
+}
+/* Section-wide notes sit on the darker section tint, rather than inside a
+   phrase group's lighter sheet. Keep the smaller type legible on both. */
+.aw-app:is([data-theme="mist"],[data-theme="sand"],[data-theme="lilac"]) .sfv5-page .ar-clusters-wrap > .ar-spatial-note {
+  --ar-note-quiet: color-mix(in srgb, var(--ui-muted, #586474) 96%, var(--ui-canvas, #fbfaf7));
+}
+.sfv5-page.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study,.ar-page) :is(
+  .ar-spatial-note, .ar-note, .ar-shelf-note, .ip-note, .ar-teaching-note,
+  .ar-reference-note, .ar-phrase-note, .ar-study-note, .ar-ch06-note,
+  .ar-c03-idea, .ar-c03-lesson-tip, .ar-f14-subnote
+):not(:where([role="alert"],.is-warning,.is-error,[data-severity])) {
   min-height: 0;
-  padding: 6px 9px;
-  border-radius: 8px;
-  font-size: 10px;
-  font-weight: 400;
-  line-height: 1.5;
-  color: #89877d;
+  padding: .25rem .65rem;
+  border: 0;
+  border-inline-start: 1px solid var(--ar-note-keyline);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--ar-note-quiet);
+  font-size: .75rem;
+  font-weight: 430;
+  line-height: var(--ar-note-leading);
 }
-.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study, .ar-page) :is(
-  .ar-note, .ar-shelf-note, .ip-note, .ar-teaching-note, .ar-reference-note, .ar-phrase-note,
-  .ar-study-note, .ar-ch06-note, .ar-c03-idea, .ar-c03-lesson-tip
-) :is(p, .ip-prose, .ar-note-copy, .ar-teaching-note-copy) {
+.sfv5-page.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study,.ar-page) :is(
+  .ar-spatial-note, .ar-note, .ar-shelf-note, .ip-note, .ar-teaching-note,
+  .ar-reference-note, .ar-phrase-note, .ar-study-note, .ar-ch06-note,
+  .ar-c03-idea, .ar-c03-lesson-tip
+):not(:where([role="alert"],.is-warning,.is-error,[data-severity])) > :is(p,.ip-prose,.ar-note-copy,.ar-teaching-note-copy) {
   margin: 0;
-  font-size: 10px;
-  font-weight: 400;
-  line-height: 1.5;
   color: inherit;
-}
-.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study, .ar-page) :is(
-  .ar-note, .ar-shelf-note, .ip-note, .ar-teaching-note, .ar-reference-note, .ar-phrase-note,
-  .ar-study-note, .ar-ch06-note, .ar-c03-idea, .ar-c03-lesson-tip
-) :is(p, .ip-prose, .ar-note-copy, .ar-teaching-note-copy) strong {
   font-size: inherit;
-  font-weight: 700;
-  color: #626b72;
+  line-height: inherit;
+  font-weight: inherit;
 }
-.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study, .ar-page) :is(
-  .ar-note-label, .ar-teaching-note-title, .ar-reference-note-label,
-  .ar-phrase-note-label, .ar-study-note-label, .ar-ch06-note-label
-),
-.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study, .ar-page) :is(
-  .ar-note, .ar-c03-idea, .ar-c03-lesson-tip
-) > strong:first-child {
-  display: block;
-  margin: 0 0 2px;
-  font-size: 9px;
-  font-weight: 500;
-  line-height: 1.3;
-  letter-spacing: 0;
-  text-transform: none;
-  color: #969183;
-}
-/* Chapter 03 already uses small in-card annotations: shrink those as well. */
-.ip-page .ar-compact-study-notes.ar-shared-study .ar-c03-card .ar-c03-idea {
-  padding: 4px 7px;
-}
-/* Supporting notes keep their existing placement. */
-.ip-page .ar-compact-study-notes:is(.ar-shared-study, .ar-page) :is(
-  .ar-ch02-branch-note, .ar-ch02-table-note, .ar-f14-subnote
+.sfv5-page.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study,.ar-page) :is(
+  .ar-spatial-note-prefix, .ar-note-label, .ar-teaching-note-title, .ar-reference-note-label,
+  .ar-phrase-note-label, .ar-study-note-label, .ar-ch06-note-label,
+  .ar-note > strong:first-child, .ar-c03-idea > strong:first-child, .ar-c03-lesson-tip > strong:first-child
 ) {
-  font-size: 10px;
-  line-height: 1.5;
+  color: var(--ar-note-quiet);
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: 620;
+  letter-spacing: .01em;
+  text-transform: none;
 }
-.ip-page .ar-compact-study-notes.ar-shared-study .ar-f14-subnote {
-  padding: 6px 9px;
+.sfv5-page.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study,.ar-page) :is(
+  .ar-note-copy, .ar-teaching-note-copy, .ar-spatial-note > span:not(.ar-spatial-note-prefix),
+  .ar-reference-note p, .ar-ch06-note p, .ar-c03-idea p, .ar-c03-lesson-tip p
+) strong {
+  color: var(--ui-copy, #212d3d);
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: 680;
 }
+/* Inline coaching stays in place without independently drawing a box. */
+.sfv5-page.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study,.ar-page) :is(
+  .ar-ch02-table-note, .ar-ch02-branch-note, .ar-qa-tip, .ar-exchange-tip, .ar-vocab-prep-detail-note
+):not(:where([role="alert"],.is-warning,.is-error,[data-severity])) {
+  color: var(--ar-note-quiet);
+  font-size: .75rem;
+  line-height: var(--ar-note-leading);
+}
+.sfv5-page.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study,.ar-page) :is(
+  .ar-ch02-table-note strong, .ar-vocab-prep-detail-note-label
+) { color: inherit; }
+/* The line to say is the reading target, not the explanatory aside. */
+.sfv5-page.ip-page .ip-reading.ar-compact-study-notes .ar-spatial-text { font-weight: 640; }

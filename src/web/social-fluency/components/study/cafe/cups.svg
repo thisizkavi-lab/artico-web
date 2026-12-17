@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 144" fill="none" stroke="#1E2A3B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="100" cy="127" rx="72" ry="7" fill="#EAE3D5" stroke="none"/>
+  <defs>
+    <g id="cup">
+      <path d="M-27-84h54l-7 78c-1 8-39 8-40 0Z" fill="#FFF9ED"/>
+      <path d="M15-83 11-3l7-3 7-77" fill="#E6D8C2" stroke="none"/>
+      <path d="M-26-61q26 6 52 0l-3 36q-23 6-46 0Z" fill="currentColor"/>
+      <path d="M-14-53v19" stroke="#FFF" opacity=".45" stroke-width="4"/>
+      <path d="M-28-85l3-9h50l3 9Z" fill="#304352"/>
+      <rect x="-31" y="-87" width="62" height="7" rx="3" fill="#4B6578"/>
+      <path d="M-21-90h18" stroke="#698298"/>
+    </g>
+  </defs>
+  <style>.size { color: #A2AEBD; opacity: .48 } .size:target { color: #3B8C6E; opacity: 1 }</style>
+  <g id="large" class="size"><use href="#cup" transform="translate(157 122) scale(1.03 1.13)"/></g>
+  <g id="medium" class="size"><use href="#cup" transform="translate(97 124) scale(.93 .92)"/></g>
+  <g id="small" class="size"><use href="#cup" transform="translate(44 125) scale(.84 .69)"/></g>
+</svg>

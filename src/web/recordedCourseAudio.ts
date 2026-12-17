@@ -4,6 +4,7 @@ interface RecordingGroup {
   schema: 1;
   complete: boolean;
   clips: Record<string, ClipEntry>;
+  scenes?: Record<string, { ambienceId?: string }>;
 }
 
 export interface RecordedClip {
@@ -59,4 +60,18 @@ export function recordedClip(group: string, key: string, transcript?: string): R
   const [, asset, seconds] = entry;
   if (!/^clips\/[a-f0-9]{2}\/[a-f0-9]{24}-[a-f0-9]{12}\.mp3$/.test(asset)) return null;
   return { url: base + asset, seconds };
+}
+
+const SAFE_AMBIENCE_ID = /^[a-z0-9][a-z0-9_-]{0,63}$/;
+
+export function recordedSceneAmbienceId(group: string, sceneId: string): string | null {
+  const raw = groups.get(group)?.scenes?.[sceneId]?.ambienceId;
+  if (typeof raw !== 'string') return null;
+  const trimmed = raw.trim();
+  return SAFE_AMBIENCE_ID.test(trimmed) ? trimmed : null;
+}
+
+export function recordedSceneAmbienceUrl(group: string, sceneId: string): string | null {
+  const ambienceId = recordedSceneAmbienceId(group, sceneId);
+  return ambienceId ? `${base}ambience/${ambienceId}.mp3` : null;
 }

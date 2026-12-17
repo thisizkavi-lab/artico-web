@@ -220,3 +220,6 @@ export default function Miniatures({ name }) {
     </svg>
   )
 }
+
+// The Application directory presents these scenes separately, not as a montage.
+export { Exams, Interview, Talk, Writing, Pen }

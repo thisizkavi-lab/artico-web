@@ -2,8 +2,9 @@ import { applicationTrack } from './applicationTracks'
 import { ieltsArea, ieltsPath } from './ieltsNavigation'
 import { parseRoute } from './learning'
 import { findSocialLessonMeta } from './social-fluency/catalog'
+import { socialChapterTitle } from './social-fluency/navigationLabels'
 
-export function breadcrumbItems(route, { t = value => value, language = 'en', foundationTitle, stageTitle } = {}) {
+export function breadcrumbItems(route, { t = value => value, language = 'en', activeLanguage = language, foundationTitle, stageTitle } = {}) {
   const ja = language === 'ja'
   const learn = { label:t('Learn'), href:'#/courses' }
   const application = { label:ja ? '実践' : t('Application'), href:'#/courses?application' }
@@ -141,18 +142,16 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', fo
     }
   } else if (route.page === 'lesson') {
     const meta = findSocialLessonMeta(route.id)
-    items = meta
-      ? [
-          { label: 'Learn', href: '#/courses' },
-          { label: 'Social Fluency', href: '#/courses?social' },
-          { label: `${meta.unitRoman} · ${meta.subunitLetter} · Lesson ${meta.lessonNumber}`, href: '#' + route.path },
-        ]
-      : [learn, { label: 'Social Fluency', href: '#/courses?social' }, { label: route.id, href: '#' + route.path }]
+    items = [
+      learn,
+      { label: t('Social Fluency'), href: '#/courses?social' },
+      { label: meta ? `${meta.id} · ${socialChapterTitle(meta.id, activeLanguage)}` : route.id },
+    ]
   } else if (route.page === 'other-half' || route.page === 'principles') {
     items = [
       learn,
       { label: ja ? '日常のやりとり' : 'Social Fluency', href: '#/courses?social' },
-      { label: ja ? '英語のもう半分' : 'The Other Half of English', href: '#/other-half' },
+      { label: ja ? '英語のもう半分' : t('The Other Half of English'), href: '#/other-half' },
     ]
     if (route.chapter) {
       const label = route.chapter === 'introduction'
@@ -171,7 +170,7 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', fo
       items.push({ label: ja ? `原文 ${num}` : `Reference ${num}`, href: `#/other-half?view=${route.section}` })
     }
   } else if (route.page === 'vocabulary') {
-    items = [learn, { label:ja ? '語彙' : 'Vocabulary', href:'#/lesson/146/study' }]
+    items = [learn, { label:t('Vocabulary'), href:'#/lesson/146/study' }]
     if (route.topic) items.push({ label:route.topic, href:'#' + route.path })
   } else if (route.page === 'foundation') {
     const orientation = ['orientation', 'how-it-works'].includes(route.id)
@@ -179,7 +178,11 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', fo
     if (!orientation) items.push({ label:t(stageTitle || 'Level Zero'), href:'#/courses?foundation' })
     items.push({ label:foundationTitle || route.id, href:'#' + route.path })
   } else if (route.path === '/courses?application') items = [learn, application]
-  else if (route.page === 'saved') items = [{ label:t('Progress'), href:'#/progress' }, { label:t('Saved phrases'), href:'#/saved' }]
+  else if (route.page === 'courses' && ['/courses?social', '/courses?foundation'].includes(route.path))
+    items = [learn, { label:t(route.path === '/courses?social' ? 'Social Fluency' : 'Level Zero') }]
+  else if (route.page === 'account') items = [{label:t('Account')}]
+  else if (route.page === 'saved' || route.page === 'progress')
+    items = [{ label:t('Home'), href:'#/home' }, { label:t(route.page === 'saved' ? 'Saved phrases' : route.path === '/progress?review' ? 'Review' : 'Progress') }]
   else items = [{ label:t({ home:'Home', courses:'Learn', progress:'Progress', practice:'Practice' }[route.page] || 'Learn'), href:'#' + route.path }]
   return items.map((item, index) => index === items.length - 1 ? { label:item.label } : item)
 }

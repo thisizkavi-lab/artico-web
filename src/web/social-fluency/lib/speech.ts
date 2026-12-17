@@ -4,13 +4,17 @@ import {
   loadRecordingGroup,
   recordedClip,
 } from '../../recordedCourseAudio';
+import type { VoiceGender } from '../../voicePreference';
 
 export interface SpeakOptions {
   speakerIndex?: number;
   slot?: number;
+  voiceGender?: VoiceGender;
   slow?: boolean;
   rate?: number;
   audioUrl?: string;
+  /** Same transcript in the original release, if a new voice file cannot be loaded. */
+  fallbackUrl?: string;
   recordingId?: string;
   /** Only a speaking 3D character needs a waveform for lip sync. */
   analyse?: boolean;
@@ -30,6 +34,7 @@ export type SequenceStepInput =
       text: string;
       speakerIndex?: number;
       slot?: number;
+      voiceGender?: VoiceGender;
       slow?: boolean;
       rate?: number;
       recordingId?: string;
@@ -82,11 +87,11 @@ const NOVELTY_VOICES = [
 ];
 
 const SLOT_PREFERENCES: readonly (readonly string[])[] = [
-  ['samantha', 'ava', 'aria', 'jenny', 'emma', 'allison', 'google us english'],
-  ['evan', 'andrew', 'guy', 'davis', 'nathan', 'alex', 'tom', 'aaron'],
-  ['allison', 'zoe', 'nicky', 'susan', 'michelle', 'ava', 'samantha'],
-  ['tom', 'nathan', 'brian', 'christopher', 'aaron', 'fred', 'alex'],
-  ['zoe', 'susan', 'jenny', 'eric', 'roger', 'emma', 'allison'],
+  ['samantha', 'ava', 'aria', 'jenny', 'emma', 'allison', 'flo', 'shelley', 'google us english'],
+  ['evan', 'andrew', 'guy', 'davis', 'nathan', 'alex', 'tom', 'aaron', 'reed', 'eddy', 'daniel'],
+  ['allison', 'zoe', 'nicky', 'susan', 'michelle', 'ava', 'samantha', 'karen'],
+  ['tom', 'nathan', 'brian', 'christopher', 'aaron', 'fred', 'alex', 'reed'],
+  ['zoe', 'susan', 'jenny', 'eric', 'roger', 'emma', 'allison', 'flo'],
 ];
 
 const SLOT_PITCHES: readonly number[] = [1.0, 0.93, 1.05, 0.88, 1.02];
@@ -97,16 +102,39 @@ export interface LiveSpeechSyncSnapshot {
   isSpeaking: boolean;
   /** Exact linear [0..1] progress within the active clip/utterance, or null */
   progress: number | null;
-  /** Real-time [0..1] voice waveform energy when Web Audio analyser is active, or null */
+  /** Speech-trimmed [0..1] progress mapped across actual voiced bounds [voiceStartSec .. voiceEndSec] */
+  speechProgress?: number | null;
+  /** Real-time [0..1] voice waveform syllable energy, or null */
   energy: number | null;
+  /** True when a sharp consonant/word-boundary dip occurs inside the current 12fps step */
+  consonantDip?: boolean;
+  /** Real-time [0..1] high-frequency sibilant/fricative ratio ('s', 'f', 'th'), or null */
+  fricative?: number | null;
   recordingId?: string;
+  /** Exact recorded audio playback head in seconds, when an HTMLAudioElement is active */
+  currentTimeSec?: number;
+  /** Active HTMLAudioElement playbackRate (e.g. 1.0 normal, 0.78 slow mode) */
+  playbackRate?: number;
+}
+
+export interface DecodedClipEnvelope {
+  norm: Float32Array;
+  zcr: Float32Array;
+  valley: Float32Array;
+  binHz: number;
+  voiceStartSec: number;
+  voiceEndSec: number;
 }
 
 let profiles: SpeakerProfile[] = [];
 let activeToken = 0;
 let activeTimer: number | null = null;
 let activeAudio: HTMLAudioElement | null = null;
+let activeAudioUrl: string | undefined;
 let activeAudioPlaying = false;
+const decodedEnvelopes = new Map<string, DecodedClipEnvelope>();
+const pendingEnvelopeUrls = new Set<string>();
+const MAX_ENVELOPES = 40;
 // Keep a small window of recent recordings for pause, replay, and Back.
 // Upcoming clips have their own slots so repeating a line never evicts the next one.
 const recentAudio = new Map<string, HTMLAudioElement>();
@@ -212,6 +240,154 @@ function sampleAnalyserEnergy(): number | null {
   }
 }
 
+export function ensureDecodedEnvelope(url: string): void {
+  if (
+    !url ||
+    typeof window === 'undefined' ||
+    typeof fetch === 'undefined' ||
+    decodedEnvelopes.has(url) ||
+    pendingEnvelopeUrls.has(url)
+  ) {
+    return;
+  }
+  const OffCtx =
+    window.OfflineAudioContext ||
+    (window as unknown as { webkitOfflineAudioContext?: typeof OfflineAudioContext })
+      .webkitOfflineAudioContext;
+  if (!OffCtx) return;
+
+  pendingEnvelopeUrls.add(url);
+  void fetch(url)
+    .then((res) => (res.ok ? res.arrayBuffer() : Promise.reject()))
+    .then((buf) => {
+      const ctx = new OffCtx(1, 1, 22050);
+      return ctx.decodeAudioData(buf);
+    })
+    .then((audioBuf) => {
+      const sr = audioBuf.sampleRate || 22050;
+      const pcm = audioBuf.getChannelData(0);
+      const binHz = 48;
+      const hop = Math.max(64, Math.floor(sr / binHz));
+      const n = Math.max(1, Math.floor(pcm.length / hop));
+      const rms = new Float32Array(n);
+      const zcr = new Float32Array(n);
+      const voicedList: number[] = [];
+
+      for (let i = 0; i < n; i++) {
+        const start = i * hop;
+        const end = start + hop;
+        let sumSq = 0;
+        let crossings = 0;
+        let prevNeg = pcm[start]! < 0;
+        for (let j = start; j < end; j++) {
+          const s = pcm[j]!;
+          sumSq += s * s;
+          const neg = s < 0;
+          if (neg !== prevNeg) {
+            crossings++;
+            prevNeg = neg;
+          }
+        }
+        const r = Math.sqrt(sumSq / hop);
+        rms[i] = r;
+        if (r > 0.008) voicedList.push(r);
+        const zcRate = crossings / hop;
+        zcr[i] = Math.max(0, Math.min(1, (zcRate - 0.09) / 0.28));
+      }
+
+      voicedList.sort((a, b) => a - b);
+      const p92 =
+        voicedList.length > 4
+          ? voicedList[Math.min(voicedList.length - 1, Math.floor(voicedList.length * 0.92))]!
+          : 0.08;
+      const gate = Math.max(0.007, p92 * 0.08);
+      const denom = Math.max(0.02, p92 - gate);
+
+      const norm = new Float32Array(n);
+      let firstActive = -1;
+      let lastActive = -1;
+      for (let i = 0; i < n; i++) {
+        const v = Math.max(0, Math.min(1, (rms[i]! - gate) / denom));
+        norm[i] = v;
+        if (v > 0.085) {
+          if (firstActive < 0) firstActive = i;
+          lastActive = i;
+        }
+      }
+
+      const valley = new Float32Array(n);
+      for (let i = 0; i < n; i++) {
+        let nearPeak = 0.12;
+        const k0 = Math.max(0, i - 4);
+        const k1 = Math.min(n - 1, i + 4);
+        for (let k = k0; k <= k1; k++) {
+          if (norm[k]! > nearPeak) nearPeak = norm[k]!;
+        }
+        valley[i] = norm[i]! / nearPeak;
+      }
+
+      if (decodedEnvelopes.size >= MAX_ENVELOPES) {
+        const oldest = decodedEnvelopes.keys().next().value;
+        if (oldest) decodedEnvelopes.delete(oldest);
+      }
+      decodedEnvelopes.set(url, {
+        norm,
+        zcr,
+        valley,
+        binHz,
+        voiceStartSec: firstActive >= 0 ? firstActive / binHz : 0,
+        voiceEndSec: lastActive >= 0 ? (lastActive + 1) / binHz : n / binHz,
+      });
+    })
+    .catch(() => {})
+    .finally(() => {
+      pendingEnvelopeUrls.delete(url);
+    });
+}
+
+export function sampleDecodedEnvelopeAt(
+  url: string | undefined,
+  timeSec: number
+): {
+  energy: number;
+  consonantDip: boolean;
+  fricative: number;
+  speechProgress: number;
+} | null {
+  if (!url) return null;
+  const env = decodedEnvelopes.get(url);
+  if (!env) return null;
+  const n = env.norm.length;
+  const b0 = Math.max(0, Math.min(n - 1, Math.floor((timeSec - 0.015) * env.binHz)));
+  const b1 = Math.max(b0 + 1, Math.min(n, Math.floor((timeSec + 0.045) * env.binHz) + 1));
+  let maxE = 0;
+  let minE = 1;
+  let minV = 1;
+  let maxZ = 0;
+  for (let i = b0; i < b1; i++) {
+    const e = env.norm[i]!;
+    const v = env.valley[i]!;
+    const z = env.zcr[i]!;
+    if (e > maxE) maxE = e;
+    if (e < minE) minE = e;
+    if (v < minV) minV = v;
+    if (z > maxZ) maxZ = z;
+  }
+  const energy = maxE;
+  const consonantDip = minV < 0.38 && minE < 0.16;
+  const span = Math.max(0.12, env.voiceEndSec - env.voiceStartSec);
+  const speechProgress = Math.max(
+    0,
+    Math.min(1, (timeSec - env.voiceStartSec) / span)
+  );
+  return {
+    energy,
+    consonantDip,
+    fricative: maxZ,
+    speechProgress,
+  };
+}
+
 /**
  * Zero-lag 60fps speech synchronization snapshot read directly inside
  * requestAnimationFrame loops (both Stage3DWorld lip-sync and PhrasesInActionPlayer).
@@ -229,12 +405,36 @@ export function getLiveSpeechSync(includeEnergy = true): LiveSpeechSyncSnapshot 
       isPlayingNow && Number.isFinite(dur) && dur > 0.05
         ? Math.min(1, Math.max(0, cur / dur))
         : null;
+
+    if (isPlayingNow && includeEnergy) {
+      const envSample = sampleDecodedEnvelopeAt(
+        activeAudioUrl || activeAudio.currentSrc || activeAudio.src,
+        cur
+      );
+      if (envSample) {
+        return {
+          isSpeaking: true,
+          progress,
+          speechProgress: envSample.speechProgress,
+          energy: envSample.energy,
+          consonantDip: envSample.consonantDip,
+          fricative: envSample.fricative,
+          recordingId: activeRecordingId,
+          currentTimeSec: cur,
+          playbackRate: activeAudio.playbackRate || 1,
+        };
+      }
+    }
+
     const energy = isPlayingNow && includeEnergy ? sampleAnalyserEnergy() : null;
     return {
       isSpeaking: isPlayingNow,
       progress,
+      speechProgress: progress,
       energy,
       recordingId: activeRecordingId,
+      currentTimeSec: Number.isFinite(cur) ? cur : 0,
+      playbackRate: activeAudio.playbackRate || 1,
     };
   }
 
@@ -408,6 +608,7 @@ function recordingElement(url: string): HTMLAudioElement {
 /** Claim one shared, cancelable warm recording. Taking it for playback
  * transfers ownership, so a hover ending or a component unmount cannot stop it. */
 export function prepareAudioURL(url: string): () => void {
+  ensureDecodedEnvelope(url);
   const recent = recentAudio.get(url);
   if (!url || (recent && !recent.error)) return () => {};
   let slot = preparedAudio.get(url);
@@ -428,14 +629,18 @@ export function prepareAudioURL(url: string): () => void {
   };
 }
 
-export function prepareRecordedSpeech(id: string, text: string): () => void {
+export function prepareRecordedSpeech(
+  id: string,
+  text: string,
+  voiceGender?: VoiceGender
+): () => void {
   const group = groupForSocialRecording(id);
   if (!group) return () => {};
   let cancelled = false;
   let release: (() => void) | undefined;
   void loadRecordingGroup(group).then(() => {
     if (cancelled || activeRecordingId === id) return;
-    const clip = recordedClip(group, id, normalizeSpokenText(text));
+    const clip = recordedClip(group, id, normalizeSpokenText(text), voiceGender);
     if (clip) release = prepareAudioURL(clip.url);
   }).catch(() => {});
 
@@ -513,6 +718,8 @@ function playRecording(url: string, token: number, opts: SpeakOptions, retry = t
     return;
   }
   activeAudio = audio;
+  activeAudioUrl = url;
+  ensureDecodedEnvelope(url);
   activeAudioPlaying = false;
   activeRecordingId = opts.recordingId;
   activeCancel = opts.onCancel;
@@ -551,18 +758,25 @@ function playRecording(url: string, token: number, opts: SpeakOptions, retry = t
   audio.onended = () => {
     if (activeAudio === audio) finish();
   };
-  audio.onerror = () => {
+  const unavailable = () => {
     if (activeToken !== token || activeAudio !== audio) return;
-    // Retry a dropped network request once, never a blocked gesture or a line
-    // that has already been heard in part.
-    if (retry && !startedNotified && audio.error?.code === 2) {
+    // Never restart a line after the learner has heard part of it. The base
+    // file is safe only when the resolver verified the same transcript.
+    if (!startedNotified && opts.fallbackUrl && opts.fallbackUrl !== url) {
+      detachRecording(audio);
+      playRecording(opts.fallbackUrl, token, { ...opts, fallbackUrl: undefined, startAt: 0 });
+    } else if (retry && !startedNotified && audio.error?.code === 2) {
       detachRecording(audio);
       playRecording(url, token, opts, false);
     } else finish(true);
   };
+  audio.onerror = () => audio.error?.code === 1 ? finish(true) : unavailable();
   if (opts.analyse) tryAttachAudioAnalyser(audio);
   try {
-    void audio.play().catch(() => finish(true));
+    void audio.play().catch((error) => {
+      if (error?.name === 'NotSupportedError') unavailable();
+      else finish(true);
+    });
   } catch {
     finish(true);
   }
@@ -588,13 +802,13 @@ function playWithRecording(
   const play = () => {
     if (activeToken !== token) return;
     activeCancel = undefined;
-    const clip = recordedClip(group, id, text);
-    if (clip) playRecording(clip.url, token, opts);
-    else if (isRecordingGroupComplete(group)) {
+    const clip = recordedClip(group, id, text, opts.voiceGender);
+    if (clip) playRecording(clip.url, token, { ...opts, fallbackUrl: clip.fallbackUrl });
+    else if (isRecordingGroupComplete(group) && !opts.voiceGender && !isSpeechSupported()) {
       (opts.onError ?? opts.onEnd)?.();
     } else playDevice();
   };
-  if (recordedClip(group, id, text)) play();
+  if (recordedClip(group, id, text, opts.voiceGender)) play();
   else {
     // A different control may take the audio channel while the index is
     // still downloading. Let the interrupted control return to idle too.
@@ -607,7 +821,12 @@ export function speak(text: string, opts: SpeakOptions = {}): () => void {
   stopSpeech();
   const myToken = activeToken;
   const cleaned = normalizeSpokenText(text);
-  const slot = opts.speakerIndex ?? opts.slot ?? 0;
+  const slot =
+    opts.voiceGender === 'male'
+      ? 1
+      : opts.voiceGender === 'female'
+        ? 0
+        : (opts.speakerIndex ?? opts.slot ?? 0);
   const slow = opts.slow ?? false;
   const rate = opts.rate;
   const cancelMine = () => {
@@ -751,7 +970,12 @@ export function speakSequence(
 
     const stepDelayAfter = normalized.pauseAfterMs ?? gapMs;
 
-    const slot = normalized.speakerIndex ?? normalized.slot ?? 0;
+    const slot =
+      normalized.voiceGender === 'male'
+        ? 1
+        : normalized.voiceGender === 'female'
+          ? 0
+          : (normalized.speakerIndex ?? normalized.slot ?? 0);
     const stepSlow = normalized.slow ?? defaultSlow;
     const stepRate = normalized.rate ?? defaultRate;
 
@@ -775,6 +999,7 @@ export function speakSequence(
     releaseSequenceClip = undefined;
     playWithRecording(cleaned, myToken, {
       recordingId: normalized.recordingId,
+      voiceGender: normalized.voiceGender,
       startAt: normalized.startAt,
       onProgress: (seconds, duration) => opts?.onProgress?.(idx, seconds, duration),
       rate: stepRate,
@@ -796,7 +1021,7 @@ export function speakSequence(
     const next = items[idx + 1];
     if (activeToken === myToken && typeof next === 'object' &&
         next.recordingId && !next.muteAndPauseMs) {
-      releaseSequenceClip = prepareRecordedSpeech(next.recordingId, next.text);
+      releaseSequenceClip = prepareRecordedSpeech(next.recordingId, next.text, next.voiceGender);
     }
   };
 

@@ -1,7 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import type { SituationalQuestion, SupportLang } from '../../types/course';
-import { resolveText, UI_STRINGS } from '../../lib/i18n';
+import { quizPlace, rememberQuiz } from '../../lib/resume.js';
+import { resolveText } from '../../lib/i18n';
+import { useLessonWording } from '../../lib/socialWording';
 import { speak } from '../../lib/speech';
+import { resolveRoleVoiceGender } from '../../../voicePreference';
 import { SpotArtwork } from '../SpotArtwork';
 import { resolveQuizPromptVisual } from './practiceVisuals';
 
@@ -86,16 +89,15 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
   lessonNumber = 1,
   onPracticed,
 }) => {
-  const ui = UI_STRINGS[lang];
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [answersByIdx, setAnswersByIdx] = useState<Record<number, number>>({});
+  const ui = useLessonWording(lang);
+  const [place] = useState(() => quizPlace(lessonNumber, questions));
+  const [currentIndex, setCurrentIndex] = useState<number>(place?.currentIndex ?? 0);
+  const [answersByIdx, setAnswersByIdx] = useState<Record<number, number>>(place?.answers ?? {});
   const [finished, setFinished] = useState(false);
 
   useEffect(() => {
-    setCurrentIndex(0);
-    setAnswersByIdx({});
-    setFinished(false);
-  }, [lessonNumber, questions]);
+    rememberQuiz(lessonNumber, questions, currentIndex, answersByIdx, finished);
+  }, [lessonNumber, questions, currentIndex, answersByIdx, finished]);
 
   if (questions.length === 0) {
     return null;
@@ -120,7 +122,12 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
     setAnswersByIdx((prev) => ({ ...prev, [currentIndex]: optionIndex }));
     const targetOption = currentQuestion.options[currentQuestion.correctIndex];
     if (targetOption) {
-      speak(targetOption, { recordingId: `quiz-${currentQuestion.id}`, speakerIndex: 0 });
+      const vg = resolveRoleVoiceGender('you');
+      speak(targetOption, {
+        recordingId: `quiz-${currentQuestion.id}`,
+        voiceGender: vg,
+        speakerIndex: vg === 'male' ? 1 : 0,
+      });
     }
   };
 
@@ -262,7 +269,14 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
                 <button
                   type="button"
                   className="prac-quiz-listen-btn"
-                  onClick={() => speak(rightOption, { recordingId: `quiz-${currentQuestion.id}`, speakerIndex: 0 })}
+                  onClick={() => {
+                    const vg = resolveRoleVoiceGender('you');
+                    speak(rightOption, {
+                      recordingId: `quiz-${currentQuestion.id}`,
+                      voiceGender: vg,
+                      speakerIndex: vg === 'male' ? 1 : 0,
+                    });
+                  }}
                 >
                   <SpeakerMiniSvg />
                   <span>{ui.listen}</span>

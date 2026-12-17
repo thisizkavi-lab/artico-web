@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 144" fill="none" stroke="#1E2A3B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="100" cy="127" rx="72" ry="7" fill="#EAE3D5" stroke="none"/>
+  <path d="M27 110V28h125q23 0 23 33v49Z" fill="#DBEEF5"/>
+  <path d="M31 32h119v73H31Z" fill="#F1F8F9" stroke="none"/>
+  <defs>
+    <g id="roll">
+      <path d="M-17 0q-1-19 17-19T17 0Z" fill="#E99B49"/>
+      <path d="M-11-10q8 0 9 6m-2-12q7 0 10 8" stroke="#FFF0C6" stroke-width="3"/>
+    </g>
+    <g id="cake">
+      <path d="M-10-13h20L7 0H-7Z" fill="#CE7356" stroke-width="2"/>
+      <path d="M-12-12q-4-10 6-10 6-11 12 0 9 1 6 10Z" fill="#FFEFCA" stroke-width="2"/>
+      <circle cy="-26" r="3" fill="#CE3D4E" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <use href="#roll" x="58" y="61"/><use href="#roll" x="97" y="61"/><use href="#roll" x="136" y="61"/>
+  <use href="#cake" x="53" y="101"/><use href="#cake" x="84" y="101"/><use href="#cake" x="115" y="101"/><use href="#cake" x="146" y="101"/>
+  <path d="M27 61h148v5H27zm0 40h148v5H27Z" fill="#D3A472"/>
+  <path d="m42 57 20-23m-19 33 29-33m60 57 24-28" stroke="white" stroke-width="4" opacity=".62"/>
+  <path d="M25 107h152v16H25Z" fill="#A86C3A"/>
+  <path d="M23 104h156v7H23Z" fill="#EDBB76"/>
+</svg>

@@ -1,5 +1,5 @@
 import { asDate, routeFor, pad } from './schedule'
-import { findSocialLessonMeta, resolveLocalized } from '../social-fluency/catalog'
+import { socialChapterTitle as lessonTitle } from '../social-fluency/navigationLabels'
 import Glyph from '../Glyph'
 
 export const scenarios = {
@@ -15,10 +15,7 @@ export const spanTime = (minutes,w) => {
   const rest = minutes % 60
   return Math.floor(minutes/60) + ' ' + w.hour + (rest ? ' ' + rest + ' ' + w.minutes : '')
 }
-export const lessonTitle = (id,lang) => {
-  const lesson = findSocialLessonMeta(id)
-  return (resolveLocalized(lesson?.localizedTitle,lang) || lesson?.title || '').replaceAll('*','')
-}
+export { lessonTitle }
 
 export function LinkBack({w,action}) {
   return <button className="pl-link" type="button" onClick={action}><Glyph name="back"/>{w.back}</button>

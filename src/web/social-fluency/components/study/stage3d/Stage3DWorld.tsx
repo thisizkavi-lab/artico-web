@@ -38,6 +38,12 @@ export interface ActorScreenAnchor3D {
   headTopYPct: number;
   /** Horizontal foot/body center in [0..100]% of stage container width */
   footXPct: number;
+  /** Optional safe horizontal bubble position [0..100]% to clear tall standing faces */
+  bubbleXPct?: number;
+  /** Optional safe bubble bottom inset [0..100]% from bottom of stage container */
+  bubbleBottomPct?: number;
+  /** Optional horizontal tail position [12..88]% within bubble when shifted beside a tall face */
+  bubbleTailXPct?: number;
 }
 
 export interface Stage3DWorldProps {
@@ -58,6 +64,7 @@ export interface Stage3DWorldProps {
   prepPhase?: 'ready' | 'preparing' | 'prepared' | 'speaking' | 'finished';
   onActorAnchors?: (anchors: Record<string, ActorScreenAnchor3D>) => void;
   onReadyChange?: (ready: boolean) => void;
+  onLoadError?: () => void;
 }
 
 interface ManagedActorRuntime {

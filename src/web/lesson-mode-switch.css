@@ -1,0 +1,27 @@
+/* The shared Social Fluency mode switch, usable without the Social lesson frame. */
+.aw-app.is-english-pilot .lesson-mode-switch{
+  display:inline-flex;gap:3px;padding:4px;max-width:100%;background:var(--ui-track,var(--path-track));
+  border-radius:17px;width:max-content;
+}
+.aw-app.is-english-pilot .lesson-mode-switch>a{
+  display:flex;align-items:center;justify-content:center;gap:9px;min-height:42px;padding:9px 20px;
+  color:var(--ui-muted,var(--muted));border-radius:13px;font-size:14px;font-weight:650;text-decoration:none;
+  transition:color var(--path-ease,150ms ease),background var(--path-ease,150ms ease);
+}
+.aw-app.is-english-pilot .lesson-mode-switch>a[aria-current]{
+  background:var(--ui-sheet,var(--surface));color:var(--ui-link,var(--brand));box-shadow:0 1px 4px #223b3b15;
+}
+.aw-app.is-english-pilot .lesson-mode-switch>a:hover{color:var(--ui-link,var(--brand))}
+.aw-app.is-english-pilot .lesson-mode-switch>a:focus-visible{outline:2px solid var(--ui-link,var(--brand));outline-offset:2px}
+.vl-mode-bar{
+  position:sticky;top:0;z-index:12;display:flex;align-items:center;justify-content:space-between;
+  min-height:67px;gap:10px;margin:0 0 14px;border-bottom:1px solid var(--ui-rule,var(--path-hairline));
+  background:var(--ui-canvas,var(--paper));
+}
+@media (max-width:600px){
+  .aw-app.is-english-pilot .lesson-mode-switch{gap:2px;padding:3px}
+  .aw-app.is-english-pilot .lesson-mode-switch>a{flex:1;min-height:44px;min-width:83px;padding:4px 8px;text-align:center}
+  .aw-app.is-english-pilot .lesson-mode-switch>a svg{display:none}
+  .vl-mode-bar{min-height:61px}
+}
+@media(prefers-reduced-motion:reduce){.aw-app.is-english-pilot .lesson-mode-switch>a{transition:none}}

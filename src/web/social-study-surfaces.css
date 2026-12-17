@@ -1,5 +1,5 @@
 /* One section-tint family for study surfaces across all Social Fluency layouts.
-   Notes retain their yellow treatment; active controls keep their own states. */
+   Supplemental notes and active controls own their respective treatments. */
 .ip-page :is(.ar-page, .ar-shared-study) :is(.ar-section, .ip-section, .ar-f14-board) {
   --ar-study-surface: color-mix(in srgb, var(--ar-section-top, #edf3fe) 66%, white);
   --ar-study-raised: color-mix(in srgb, var(--ar-section-top, #edf3fe) 38%, white);

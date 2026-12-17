@@ -1,32 +1,21 @@
 import { useLanguage } from './Language'
 import { isArticoIOS } from './iosCourseHost'
-import { useEffect, useState, useSyncExternalStore } from 'react'
+import { useEffect, useState } from 'react'
 import { Button, Heading, Icon } from './components'
-import PathArtwork from './PathArtwork'
 import TrackArtwork from './TrackArtwork'
 import CurriculumIcon, { foundationIcon } from './CurriculumIcon'
 import { introductionAliases } from '../course/introductions'
-import { getLearningStage, learningStages } from './pathway'
+import { learningStages } from './pathway'
 import { foundationSteps, savedItems } from './content'
 import ApplicationDirectory from './ApplicationDirectory'
 import {
   VOCABULARY_CHAPTER_ID,
-  resolveLocalized,
   socialUnits,
 } from './social-fluency/catalog'
-import { chapterLabels, navigationLabel, topicLabels, unitLabels } from './social-fluency/navigationLabels'
+import { chapterLabels, socialChapterTitle, socialPartAliases, socialPartLabel, socialUnitTitle, topicLabels, unitLabels } from './social-fluency/navigationLabels'
 import SocialMap from './social-fluency/SocialMap'
 import './library-readable.css'
-
-const compactMapQuery = '(max-width: 600px)'
-const isCompactMap = () => window.matchMedia(compactMapQuery).matches
-const isDesktopMapOnServer = () => false
-
-function subscribeToMapWidth(onChange) {
-  const media = window.matchMedia(compactMapQuery)
-  media.addEventListener('change', onChange)
-  return () => media.removeEventListener('change', onChange)
-}
+import CourseDirectory from './CourseDirectory'
 
 const OTHER_HALF_LABEL = {
   en: 'The Other Half of English',
@@ -34,6 +23,14 @@ const OTHER_HALF_LABEL = {
   ne: 'अंग्रेजीको अर्को पाटो',
   zh: '英语的另一半',
   ko: '영어의 또 다른 절반',
+}
+
+const VOCABULARY_HINT = {
+  en: 'Browse 78 topics with recorded audio.',
+  ja: '音声付きの78テーマ。',
+  ne: 'रेकर्ड गरिएको अडियोसहितका ७८ विषय हेर्नुहोस्।',
+  zh: '浏览带有录音的 78 个主题。',
+  ko: '녹음이 있는 78개 주제를 둘러보세요.',
 }
 
 const GUIDE_HINT = {
@@ -44,11 +41,11 @@ const GUIDE_HINT = {
   ne: 'बोल्ने शैली, बोलीचालीका शब्द र सन्दर्भले अर्थ कसरी बदल्छन् बुझ्नुहोस्।',
 }
 
-function CourseLesson({ href, number, iconName, title, fullTitle, active = false, recommended = false }) {
+function CourseLesson({ href, number, iconName, title, active = false, recommended = false }) {
   const { language, t } = useLanguage()
   return (
     <a className={'rl-vertical-lesson' + (active ? ' is-current' : '')} href={href}
-      title={fullTitle} aria-current={active ? 'location' : undefined}>
+      aria-current={active ? 'location' : undefined}>
       <span className="rl-vertical-lesson-number">{number}</span>
       {iconName && <CurriculumIcon name={iconName} size={19} />}
       <span className="rl-vertical-lesson-title">
@@ -60,14 +57,22 @@ function CourseLesson({ href, number, iconName, title, fullTitle, active = false
   )
 }
 
-export function Courses({ learning, route, onBrowseSocial }) {
+const foundation = learningStages.find(stage => stage.id === 'foundation')
+const courseDetails = new Map([
+  [foundation.overview, { id: foundation.id, title: foundation.title }],
+  ['/courses?social', { id: 'social', title: 'Social Fluency' }],
+  ['/courses?application', { id: 'application', title: 'Application' }],
+])
+
+export function Courses({ route, ...props }) {
+  const course = courseDetails.get(route.path)
+  return course ? <CourseMap {...props} course={course} /> : <CourseDirectory />
+}
+
+function CourseMap({ learning, course, onBrowseSocial }) {
   const { t, language, activeLanguage } = useLanguage()
-  const compact = useSyncExternalStore(subscribeToMapWidth, isCompactMap, isDesktopMapOnServer)
-  const learnStages = learningStages.filter(stage => stage.id !== 'orientation')
-  const requestedStage = learnStages.find(stage => route.path.includes('?' + stage.id))?.id
-  const application = route.path === '/courses?application'
-  const selectedStage = requestedStage ??
-    (getLearningStage(learning.last)?.id === 'social' ? 'social' : 'foundation')
+  const application = course.id === 'application'
+  const social = course.id === 'social'
 
   const currentLessonMatch = learning.last?.match(/\/lesson\/(\d+)/)
   const currentLessonNum = currentLessonMatch ? Number(currentLessonMatch[1]) : null
@@ -79,19 +84,23 @@ export function Courses({ learning, route, onBrowseSocial }) {
   const [selectedUnit, setSelectedUnit] = useState(socialUnits[resolvedInitialUnit]?.roman ?? 'I')
   const [search, setSearch] = useState('')
   useEffect(() => {
-    if (!application && selectedStage === 'social') onBrowseSocial?.()
-  }, [application, selectedStage, onBrowseSocial])
+    if (social) onBrowseSocial?.()
+  }, [social, onBrowseSocial])
   const query = search.trim().toLowerCase()
   const chapterNumberQuery = /^\d+$/.test(query) ? Number(query) : null
-  const vocabularyMatches = Boolean(query) &&
-    (chapterNumberQuery === Number(VOCABULARY_CHAPTER_ID) || 'vocabulary 語彙'.includes(query))
+  const vocabularyTitle = t('Vocabulary')
+  const vocabularyMatches = Boolean(query) && (
+    chapterNumberQuery === Number(VOCABULARY_CHAPTER_ID) ||
+    ['vocabulary', '語彙', vocabularyTitle].some(label => label.toLowerCase().includes(query))
+  )
 
   const visibleUnits = query ? socialUnits.map((unit) => {
     const unitSearchable = [
       unit.roman,
+      ...socialPartAliases(unit.roman),
       unit.title,
       ...Object.values(unit.localizedTitle ?? {}),
-      ...(unitLabels[unit.roman] ?? []),
+      ...Object.values(unitLabels[unit.roman] ?? {}),
     ].filter(Boolean).join(' ').toLowerCase()
     const unitMatches = Boolean(query) && unitSearchable.includes(query)
 
@@ -101,7 +110,7 @@ export function Courses({ learning, route, onBrowseSocial }) {
         `${unit.roman}.${subunit.letter}`,
         subunit.title,
         ...Object.values(subunit.localizedTitle ?? {}),
-        ...(topicLabels[`${unit.roman}.${subunit.letter}`] ?? []),
+        ...Object.values(topicLabels[`${unit.roman}.${subunit.letter}`] ?? {}),
       ].filter(Boolean).join(' ').toLowerCase()
       const subMatches = Boolean(query) && subSearchable.includes(query)
 
@@ -114,7 +123,7 @@ export function Courses({ learning, route, onBrowseSocial }) {
           lesson.title,
           ...Object.values(lesson.localizedTitle ?? {}),
           ...(typeof lesson.goal === 'string' ? [lesson.goal] : Object.values(lesson.goal ?? {})),
-          ...(chapterLabels[lesson.lessonNumber] ?? []),
+          ...Object.values(chapterLabels[lesson.lessonNumber] ?? {}),
         ].filter(Boolean).join(' ').toLowerCase()
         return searchable.includes(query)
       })
@@ -126,53 +135,39 @@ export function Courses({ learning, route, onBrowseSocial }) {
   }).filter((unit) => unit.subunits.length > 0) : socialUnits
 
   const socialLang = activeLanguage || language
-  const titleOf = (item) => resolveLocalized(item.localizedTitle, socialLang) || item.title
-  const foundation = learnStages.find(stage => stage.id === 'foundation')
-  const social = !application && selectedStage === 'social'
-
-  const showVocabulary = !compact && (!query || vocabularyMatches)
   const showOtherHalf = !isArticoIOS && (!query || Object.values(OTHER_HALF_LABEL).some(text =>
     text.toLowerCase().includes(query)) || (GUIDE_HINT[socialLang] ?? GUIDE_HINT.en).toLowerCase().includes(query))
-  const searchBox = (
-    <label className="rl-vertical-search">
-      <CurriculumIcon name="search" size={18} />
-      <input type="search" value={search}
-        onChange={(event) => setSearch(event.target.value)}
-        placeholder={t('Find a chapter')} aria-label={t('Find a chapter')} />
-    </label>
-  )
 
   function lessonRows(lessons) {
     return lessons.map(lesson => (
       <CourseLesson key={lesson.id}
         href={'#/lesson/' + lesson.id + '/study'}
         number={lesson.id}
-        title={compact ? navigationLabel(chapterLabels[lesson.lessonNumber], socialLang, titleOf(lesson)) : titleOf(lesson)}
-        fullTitle={compact ? titleOf(lesson) : undefined}
+        title={socialChapterTitle(lesson.lessonNumber, socialLang)}
         active={lesson.lessonNumber === currentLessonNum} />
     ))
   }
 
   return (
-    <div className={'aw-page aw-library-page rl-vertical-page' + (compact ? ' rl-compact-map' : '')}>
+    <div className="aw-page aw-library-page rl-vertical-page">
       <div className="rl-map-header">
-        <header className="path-heading"><h1 lang={activeLanguage}>{t('Choose your next step.')}</h1></header>
-        {social && !compact && searchBox}
+        <header className="path-heading"><h1 lang={activeLanguage}>{t(course.title)}</h1></header>
+        {social && (
+          <div className="rl-social-find">
+            <label className="rl-vertical-search">
+              <CurriculumIcon name="search" size={18} />
+              <input type="search" value={search}
+                onChange={(event) => setSearch(event.target.value)}
+                placeholder={t('Find a chapter')} aria-label={t('Find a chapter')} />
+            </label>
+            <a className={'rl-social-vocabulary' + (vocabularyMatches ? ' is-match' : '')}
+              href={`#/lesson/${VOCABULARY_CHAPTER_ID}/study`} title={VOCABULARY_HINT[socialLang] ?? VOCABULARY_HINT.en}>
+              <CurriculumIcon name="book" size={17} />
+              {vocabularyTitle}
+            </a>
+          </div>
+        )}
       </div>
-      <nav className="rl-course-switch" aria-label={t('YOUR LEARNING PATH')}>
-        {learnStages.map(stage => (
-          <a key={stage.id} className="rl-vertical-stage-button" href={'#' + stage.overview}
-            aria-current={!application && stage.id === selectedStage ? 'page' : undefined}>
-            <PathArtwork animated name={stage.id} />
-            {t(stage.title)}
-          </a>
-        ))}
-        <a className="rl-vertical-stage-button rl-application-entry" href="#/courses?application"
-          aria-current={application ? 'page' : undefined}>
-          <PathArtwork animated name="application" />
-          {t('Application')}
-        </a>
-      </nav>
 
       <div id="rl-course-content">
         {application ? <ApplicationDirectory embedded locked={isArticoIOS} /> : !social ? (
@@ -191,21 +186,11 @@ export function Courses({ learning, route, onBrowseSocial }) {
           </div>
         ) : (
           <div className="rl-vertical-social">
-            {compact && (
-              <div className="rl-social-find">
-                {searchBox}
-                <a className={'rl-phone-vocabulary' + (vocabularyMatches ? ' is-match' : '')}
-                  href={`#/lesson/${VOCABULARY_CHAPTER_ID}/study`}>
-                  <CurriculumIcon name="book" size={16} />
-                  {language === 'ja' ? '語彙' : 'Vocabulary'}
-                </a>
-              </div>
-            )}
             {query ? (
               <div className="rl-chapter-results">
                 {visibleUnits.map(unit => (
                   <section key={unit.roman}>
-                    <h2><span>{unit.roman}</span> {titleOf(unit)}</h2>
+                    <h2><span>{socialPartLabel(unit.roman, socialLang)}</span> {socialUnitTitle(unit.roman, socialLang)}</h2>
                     {lessonRows(unit.subunits.flatMap(group => group.lessons))}
                   </section>
                 ))}
@@ -214,26 +199,21 @@ export function Courses({ learning, route, onBrowseSocial }) {
                 )}
               </div>
             ) : (
-              <SocialMap compact={compact} socialLang={socialLang}
+              <SocialMap socialLang={socialLang}
                 selectedUnit={selectedUnit}
                 onUnitChange={setSelectedUnit} lessonRows={lessonRows} />
             )}
 
-            {(showVocabulary || showOtherHalf) && (
+            {showOtherHalf && (
               <div className="rl-course-extras">
-                {showVocabulary && <CourseLesson href={`#/lesson/${VOCABULARY_CHAPTER_ID}/study`}
-                  number={VOCABULARY_CHAPTER_ID} iconName="book"
-                  title={language === 'ja' ? '語彙 · 78テーマ' : 'Vocabulary · 78 topics'} />}
-                {showOtherHalf && (
-                  <a className="rl-vertical-lesson rl-guide-link" href="#/other-half">
-                    <TrackArtwork name="ideas" />
-                    <span className="rl-vertical-lesson-title">
-                      <strong>{OTHER_HALF_LABEL[socialLang] ?? OTHER_HALF_LABEL.en}</strong>
-                      <span>{GUIDE_HINT[socialLang] ?? GUIDE_HINT.en}</span>
-                    </span>
-                    <span className="rl-vertical-arrow" aria-hidden="true" />
-                  </a>
-                )}
+                <a className="rl-vertical-lesson rl-guide-link" href="#/other-half">
+                  <TrackArtwork name="ideas" />
+                  <span className="rl-vertical-lesson-title">
+                    <strong>{OTHER_HALF_LABEL[socialLang] ?? OTHER_HALF_LABEL.en}</strong>
+                    <span>{GUIDE_HINT[socialLang] ?? GUIDE_HINT.en}</span>
+                  </span>
+                  <span className="rl-vertical-arrow" aria-hidden="true" />
+                </a>
               </div>
             )}
           </div>

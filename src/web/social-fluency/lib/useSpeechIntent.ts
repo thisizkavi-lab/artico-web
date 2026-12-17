@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { canWarmPronunciation, pronunciationIntent } from '../../pronunciationAudio';
+import type { VoiceGender } from '../../voicePreference';
 import { prepareRecordedSpeech } from './speech';
 
 // Share one speculative request across a group of controls. Playback takes
@@ -11,14 +12,15 @@ export function useSpeechIntent() {
     pending.current = null;
   }, []);
 
-  return (id: string, text?: string) => {
+  return (id: string, text?: string, voiceGender?: VoiceGender) => {
+    const cacheKey = voiceGender ? `${id}__${voiceGender}` : id;
     const prepare = () => {
-      if (!text || !canWarmPronunciation() || pending.current?.id === id) return;
+      if (!text || !canWarmPronunciation() || pending.current?.id === cacheKey) return;
       pending.current?.release();
-      pending.current = { id, release: prepareRecordedSpeech(id, text) };
+      pending.current = { id: cacheKey, release: prepareRecordedSpeech(id, text, voiceGender) };
     };
     const release = () => {
-      if (pending.current?.id !== id) return;
+      if (pending.current?.id !== cacheKey) return;
       pending.current.release();
       pending.current = null;
     };

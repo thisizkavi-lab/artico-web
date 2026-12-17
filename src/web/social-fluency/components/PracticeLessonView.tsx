@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { LessonData, PracticePhraseItem, SupportLang } from '../types/course';
+import { rememberPractice } from '../lib/resume.js';
 import { stopSpeech } from '../lib/speech';
 import { recordRecall } from '../../planner/schedule';
 import { useLearnerStore } from '../lib/store';
@@ -152,6 +153,16 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
     setSessionRunKey((k) => k + 1);
   }, [lesson, initialLineId, practiceSelectedByLesson]);
 
+  useEffect(() => {
+    if (!sessionActive) rememberPractice(lesson.lessonNumber, initialLineId, null);
+  }, [lesson.lessonNumber, initialLineId, sessionActive]);
+
+  useEffect(() => {
+    if (initialLineId) {
+      document.getElementById('ip-practice-start')?.scrollIntoView({ behavior: 'instant', block: 'start' });
+    }
+  }, [initialLineId]);
+
   const handlePracticed = useCallback(
     (lessonNum: number) => {
       markPracticed(lessonNum);
@@ -260,6 +271,7 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
           lang={lang}
           sessionItems={sessionItems}
           initialIndex={sessionStartIndex}
+          sourceLineId={initialLineId}
           needsWorkCount={needsWorkIdsInLesson.length}
           nextLesson={lesson.nextLesson}
           phraseRatings={phraseRatings}

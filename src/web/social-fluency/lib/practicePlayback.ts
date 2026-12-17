@@ -1,4 +1,5 @@
 import type { PracticePhraseItem } from '../types/course';
+import { resolveRoleVoiceGender } from '../../voicePreference';
 import { prepareRecordedSpeech, speak, type SpeakOptions } from './speech';
 
 export function practiceRecordingText(item: PracticePhraseItem): string {
@@ -9,7 +10,12 @@ export function practiceRecordingText(item: PracticePhraseItem): string {
 
 export function preparePracticeRecording(item?: PracticePhraseItem) {
   if (!item || typeof document === 'undefined' || document.hidden) return;
-  const release = prepareRecordedSpeech(`practice-${item.id}`, practiceRecordingText(item));
+  const voiceGender = resolveRoleVoiceGender('you');
+  const release = prepareRecordedSpeech(
+    `practice-${item.id}`,
+    practiceRecordingText(item),
+    voiceGender
+  );
   // React cleans up the previous card's effect before starting the next one.
   // Give the incoming card a chance to take its buffered clip in this same turn.
   return () => queueMicrotask(release);
@@ -27,10 +33,13 @@ export const idle: PracticeAudioState = { mode: 'idle', count: 0, yourTurn: fals
 // Just a breath between repetitions. Speaking practice gets a full turn on request.
 const QUICK_GAP_MS = 240;
 
+type ExplicitClip = Pick<SpeakOptions, 'audioUrl' | 'fallbackUrl'> & { audioUrl: string };
+
 export function createPracticePlayback(
   recordingId: string,
   text: string,
-  update: (state: PracticeAudioState) => void
+  update: (state: PracticeAudioState) => void,
+  resolveClip?: () => ExplicitClip | undefined | Promise<ExplicitClip | undefined>,
 ) {
   const replay: NonNullable<SpeakOptions['replay']> = {};
   let state = idle;
@@ -75,31 +84,52 @@ export function createPracticePlayback(
     const run = ++generation;
     let startedAt = performance.now();
     publish({ mode, count, yourTurn: false });
-    cancel = speak(text, {
-      recordingId, replay, rate,
-      onStart: () => {
-        startedAt = performance.now();
-        // A new speed may have been selected while the recording index was loading.
-        if (replay.element && replay.element.playbackRate !== rate) replay.element.playbackRate = rate;
-      },
-      onEnd: () => {
-        if (run !== generation) return;
-        if (state.mode !== 'loop') {
-          publish(idle);
-          return;
-        }
-        endedAt = performance.now();
-        spokenMs = endedAt - startedAt;
-        scheduleRepeat();
-      },
-      onCancel: () => {
-        if (run === generation) publish(idle);
-      },
-      onError: () => {
-        // A blocked auto-play should simply leave Listen available to the learner.
-        if (run === generation) publish({ ...idle, failed: !auto || state.mode === 'loop' });
-      },
-    });
+    const fail = () => {
+      // A blocked auto-play should simply leave Listen available to the learner.
+      if (run === generation) publish({ ...idle, failed: !auto || state.mode === 'loop' });
+    };
+    const begin = (clip?: ExplicitClip) => {
+      if (run !== generation) return;
+      if (resolveClip && !clip) return fail();
+      cancel = speak(text, {
+        recordingId,
+        ...clip,
+        voiceGender: resolveRoleVoiceGender('you'),
+        replay,
+        rate,
+        onStart: () => {
+          startedAt = performance.now();
+          // A new speed may have been selected while the recording index was loading.
+          if (replay.element && replay.element.playbackRate !== rate) replay.element.playbackRate = rate;
+        },
+        onEnd: () => {
+          if (run !== generation) return;
+          if (state.mode !== 'loop') {
+            publish(idle);
+            return;
+          }
+          endedAt = performance.now();
+          spokenMs = endedAt - startedAt;
+          scheduleRepeat();
+        },
+        onCancel: () => {
+          if (run === generation) publish(idle);
+        },
+        onError: fail,
+      });
+    };
+    if (!resolveClip) { begin(); return; }
+    // The vocabulary bank may resolve a deliberately identical recording from
+    // an earlier topic. Preserve user gesture with a synchronous cache hit, and
+    // never substitute TTS/unrelated speech for a requested explicit clip.
+    try {
+      const result = resolveClip();
+      if (result && 'then' in result) void result.then(begin, fail);
+      else begin(result);
+    } catch {
+      fail();
+    }
+
   }
 
   function configure(speed: number, pause: boolean) {

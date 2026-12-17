@@ -6,9 +6,10 @@ import type {
   StudySection,
   SupportLang,
 } from '../../types/course';
-import { UI_STRINGS } from '../../lib/i18n';
+import { useLessonWording } from '../../lib/socialWording';
 import { speak } from '../../lib/speech';
 import { useSpeechIntent } from '../../lib/useSpeechIntent';
+import { resolveRoleVoiceGender } from '../../../voicePreference';
 import { practiceRecordingText, preparePracticeRecording } from '../../lib/practicePlayback';
 import {
   buildPracticeVocabSceneMap,
@@ -122,7 +123,7 @@ export const PhrasePickerGrid: React.FC<PhrasePickerGridProps> = ({
   onClearSelection,
   onStartSession,
 }) => {
-  const ui = UI_STRINGS[lang];
+  const ui = useLessonWording(lang);
   const warm = useSpeechIntent();
   const [scope, setScope] = useState<ScopeFilter>('essential');
   const [searchQuery, setSearchQuery] = useState('');
@@ -445,10 +446,15 @@ export const PhrasePickerGrid: React.FC<PhrasePickerGridProps> = ({
                   <button
                     type="button"
                     className="prac-tile-audio"
-                    {...warm(`practice-${item.id}`, audioText)}
+                    {...warm(`practice-${item.id}`, audioText, resolveRoleVoiceGender('you'))}
                     onClick={(e) => {
                       e.stopPropagation();
-                      speak(audioText, { recordingId: `practice-${item.id}`, speakerIndex: 0 });
+                      const vg = resolveRoleVoiceGender('you');
+                      speak(audioText, {
+                        recordingId: `practice-${item.id}`,
+                        voiceGender: vg,
+                        speakerIndex: vg === 'male' ? 1 : 0,
+                      });
                     }}
                     title={audioLabel}
                     aria-label={`${audioLabel}: ${primaryText}`}

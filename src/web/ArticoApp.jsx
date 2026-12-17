@@ -9,10 +9,10 @@ import './english-shell.css'
 const loadLearningApp = () => import('./ArticoWeb')
 const LearningApp = lazy(loadLearningApp)
 
-// Skip the landing page, including the special fresh-visit /home redirect.
+// An explicit app URL always opens that screen, including after a reload.
 if (typeof window !== 'undefined') {
   const { hash } = window.location
-  if (!shouldShowLanding(hash) && hash.slice(1).split('?')[0].replace(/\/$/, '') !== '/home') {
+  if (!shouldShowLanding(hash)) {
     void loadLearningApp().catch(() => {})
     prepareFirstScreen(parseRoute(hash))
   }
@@ -22,22 +22,13 @@ function readEntry() {
   return { landing: !isArticoIOS && shouldShowLanding(window.location.hash) }
 }
 
-// A bookmarked Home URL should still introduce the public landing page on a
-// fresh visit. In-app navigation to #/home remains unchanged.
-function readInitialEntry() {
-  const initialPath = window.location.hash.slice(1).split('?')[0].replace(/\/$/, '')
-  if (!isArticoIOS && initialPath === '/home') {
-    window.history.replaceState(
-      window.history.state,
-      '',
-      `${window.location.pathname}${window.location.search}#/landing`,
-    )
-  }
-  return readEntry()
+function readLoadingTheme() {
+  try { return JSON.parse(window.localStorage.getItem('artico.preferences.v1'))?.theme || 'paper' }
+  catch { return 'paper' }
 }
 
 export default function ArticoApp() {
-  const [entry, setEntry] = useState(readInitialEntry)
+  const [entry, setEntry] = useState(readEntry)
   const { t } = useLanguage()
   useEffect(() => {
     const change = () => {
@@ -54,12 +45,14 @@ export default function ArticoApp() {
     }
   }, [entry.landing])
   useLayoutEffect(() => {
+    // The boot marker only colors the document before React's first render.
+    delete document.documentElement.dataset.articoBoot
     // The landing page uses document scrolling; lessons keep their own viewport.
     window.scrollTo({ top: 0, behavior: 'instant' })
   }, [entry.landing])
   if (entry.landing) return <Landing />
   return (
-    <Suspense fallback={<div className="aw-landing al-loading" role="status">{t('Loading your lesson…')}</div>}>
+    <Suspense fallback={<div className="aw-app is-english-pilot al-loading" data-theme={readLoadingTheme()} role="status">{t('Loading your lesson…')}</div>}>
       <LearningApp prepareRoute={prepareLesson} />
     </Suspense>
   )

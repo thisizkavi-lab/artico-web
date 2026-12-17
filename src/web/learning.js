@@ -538,6 +538,7 @@ export function parseRoute(hash) {
       return { path:'/application/' + id, page:'application', id }
     return { path:'/courses?application', page:'courses' }
   }
+  if (page === 'account') return { path: '/account', page: 'account' }
   if (page === 'home') return { path: '/home', page: 'home' }
   if (['courses', 'practice', 'progress', 'saved'].includes(page)) return { path, page }
   if (
@@ -586,7 +587,10 @@ export function parseRoute(hash) {
   return { path: '/home', page: 'home' }
 }
 
+export const isGuidePath = path => /^\/foundation\/(orientation|how-it-works)(\/|$)/.test(path ?? '')
+
 export function visit(learning, path) {
+  if (isGuidePath(path) && learning.last && !isGuidePath(learning.last)) return learning
   return validView.test(path)
     ? { ...learning, last: path, lastPractice: isPractice(path) ? path : learning.lastPractice }
     : learning

@@ -8,8 +8,6 @@ svg[data-path][data-art-motion] {
 .ah-options svg[data-path=foundation] { --pa-start: .8s; }
 .ah-options svg[data-path=social] { --pa-start: 1.75s; }
 .ah-options svg[data-path=application] { --pa-start: 2.7s; }
-.rl-course-switch svg[data-path=social] { --pa-start: 1.35s; }
-.rl-course-switch svg[data-path=application] { --pa-start: 2.65s; }
 
 svg[data-path][data-art-motion] :is(g,path,ellipse)[class] {
   animation-duration: var(--pa-loop);
@@ -120,6 +118,3 @@ svg[data-path][data-art-motion] :is(g,path,ellipse)[class] {
   0% { stroke-dashoffset: 0; }
   53%, 100% { stroke-dashoffset: -60; }
 }
-
-/* Keep the small course switch legible at 38–43 px. */
-.rl-course-switch [data-path] .pa-detail { display: none; }

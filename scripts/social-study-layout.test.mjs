@@ -248,6 +248,7 @@ test('email and form examples show complete supplied content and explanatory par
     const { StudyEmail, StudyForm } = await vite.ssrLoadModule('/src/web/StudyDocuments.jsx')
     const { LanguageProvider } = await vite.ssrLoadModule('/src/web/Language.jsx')
     const { default: Home } = await vite.ssrLoadModule('/src/web/Home.jsx')
+    const { default: Directory } = await vite.ssrLoadModule('/src/web/CourseDirectory.jsx')
     const render = (element) => renderToStaticMarkup(createElement(LanguageProvider, null, element))
     for (language of ['en', 'ja']) {
       const chapter = JSON.parse(readFileSync(new URL(`../src/course/${language === 'ja' ? 'locales/ja/' : ''}lessons/93.json`, import.meta.url)))
@@ -263,9 +264,12 @@ test('email and form examples show complete supplied content and explanatory par
       for (const text of ['Name', 'Email address', 'Course choice', 'Submit', 'Registration received. A confirmation will be sent.']) assert.ok(visibleText(form).includes(text))
       assert.equal(/<form|<input|<button/.test(form), false, 'the supplied example cannot send personal information')
       const home = render(createElement(Home))
-      assert.equal((home.match(/class="ah-option ah-option--/g) ?? []).length, 4)
-      assert.equal(home.includes('ah-action'), false)
-      for (const href of ['#/foundation/orientation/study', '#/courses?foundation', '#/courses?social', '#/courses?application']) assert.ok(home.includes(`href="${href}"`))
+      const courses = render(createElement(Directory))
+      assert.equal((home.match(/class="ah-feature ah-option--/g) ?? []).length, 1)
+      assert.equal((courses.match(/class="ah-option ah-option--/g) ?? []).length, 3)
+      assert.ok(home.includes('ah-action') && home.includes('href="#/foundation/orientation/study"'))
+      assert.doesNotMatch(courses, /href="#\/foundation\/orientation\/study"/)
+      for (const href of ['#/courses?foundation', '#/courses?social', '#/courses?application']) assert.ok(courses.includes(`href="${href}"`))
     }
   } finally {
     await vite.close()

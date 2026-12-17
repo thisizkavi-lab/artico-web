@@ -1,0 +1,197 @@
+/* The café is a menu, not a collection of separate flash cards. Its word
+   slip occupies the same DOM position on wide and compact study sheets. */
+#l42-vocab-prep {
+  container: cafe / inline-size;
+  --cm-line: color-mix(in srgb, var(--ink) 13%, transparent);
+  --cm-accent: var(--path-link, #244fae);
+  --cm-cream: color-mix(in srgb, var(--surface) 45%, #f7ead5);
+  margin-block-start: 13px;
+  color: var(--ink);
+}
+#l42-vocab-prep .cm-sheet {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(236px, 34%, 316px);
+  grid-template-rows: repeat(var(--cm-rows), auto);
+  column-gap: clamp(16px, 3cqi, 32px);
+  align-items: center;
+  padding: clamp(13px, 2.5cqi, 24px);
+  background: var(--surface);
+  border: 1px solid var(--cm-line);
+  border-radius: 18px;
+}
+#l42-vocab-prep .cm-row,
+#l42-vocab-prep .cm-headings {
+  grid-column: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 3cqi, 28px);
+}
+#l42-vocab-prep .cm-headings {
+  margin: 18px 0 3px;
+}
+#l42-vocab-prep .cm-headings:first-child { margin-top: 0; }
+#l42-vocab-prep .cm-headings h4 {
+  display: flex;
+  align-items: end;
+  margin: 0;
+  padding: 0 3px 7px;
+  font: 750 clamp(15px, 2cqi, 18px)/1.3 var(--ar-font-multi);
+  letter-spacing: -.02em;
+  color: var(--ink);
+  border-bottom: 1.5px solid color-mix(in srgb, var(--ink) 45%, transparent);
+}
+#l42-vocab-prep .cm-headings h4:only-child { grid-column: 1 / -1; }
+#l42-vocab-prep button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font: inherit;
+  line-height: 1.3;
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  border-radius: 6px;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+#l42-vocab-prep button svg { flex: none; color: var(--cm-accent); }
+#l42-vocab-prep .cm-term {
+  justify-content: space-between;
+  min-height: 39px;
+  padding: 6px 7px;
+  font-size: 15px;
+  font-weight: 550;
+  scroll-margin-block: 8px;
+}
+#l42-vocab-prep .cm-term > span { min-width: 0; }
+#l42-vocab-prep .cm-term small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+#l42-vocab-prep .cm-term svg { color: var(--muted); opacity: .72; }
+#l42-vocab-prep .cm-term[aria-pressed=true] {
+  color: var(--cm-accent);
+  background: var(--surface-strong);
+  font-weight: 750;
+  box-shadow: inset 3px 0 currentColor;
+  padding-inline-start: 10px;
+}
+#l42-vocab-prep .cm-term[aria-pressed=true] svg { color: inherit; opacity: 1; }
+#l42-vocab-prep .cm-side {
+  grid-column: 2;
+  grid-row: 1 / -1;
+  align-self: start;
+  position: sticky;
+  top: 82px;
+  display: grid;
+  gap: 13px;
+  padding: clamp(15px, 2.2cqi, 24px);
+  border-radius: 12px;
+  background: var(--cm-cream);
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+  color: var(--ink);
+}
+#l42-vocab-prep .cm-side.is-empty { text-align: center; }
+#l42-vocab-prep .cm-art {
+  display: block;
+  margin: auto;
+  width: 80%;
+  max-width: 195px;
+  aspect-ratio: 200 / 144;
+  object-fit: contain;
+}
+#l42-vocab-prep .cm-meaning { font-size: 15px; line-height: 1.45; }
+#l42-vocab-prep .cm-repeat {
+  font-size: clamp(20px, 2.8cqi, 26px);
+  line-height: 1.2;
+  letter-spacing: -.02em;
+  min-height: 42px;
+}
+#l42-vocab-prep .cm-repeat strong { font-weight: 780; }
+#l42-vocab-prep .cm-close {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  color: var(--muted);
+  font-size: 22px;
+  line-height: 1;
+}
+#l42-vocab-prep .cm-sentence {
+  justify-content: space-between;
+  width: 100%;
+  min-height: 48px;
+  padding: 13px 0 2px;
+  border-radius: 0;
+  border-top: 1px dashed color-mix(in srgb, var(--ink) 32%, transparent);
+}
+#l42-vocab-prep .cm-sentence span {
+  font: 500 clamp(17px, 2.2cqi, 21px)/1.45 Georgia, 'Times New Roman', serif;
+}
+#l42-vocab-prep .cm-sentence u {
+  color: var(--cm-accent);
+  text-decoration-color: currentColor;
+  text-underline-offset: 3px;
+}
+#l42-vocab-prep .cm-note { font-size: 14px; }
+#l42-vocab-prep button[data-playing=true] svg {
+  color: var(--cm-accent);
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 50%;
+  opacity: 1;
+}
+#l42-vocab-prep button:focus-visible,
+#l42-vocab-prep .cm-term.is-focused-line { outline: 2px solid var(--cm-accent); outline-offset: 1px; }
+@media (hover: hover) {
+  #l42-vocab-prep button:hover { color: var(--cm-accent); }
+  #l42-vocab-prep .cm-term:hover { background: var(--surface-strong); }
+  #l42-vocab-prep .cm-term:hover svg { color: inherit; opacity: 1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .aw-app:not([data-motion="reduced"]) #l42-vocab-prep button { transition: color .14s, background-color .14s; }
+}
+@media (pointer: coarse) {
+  #l42-vocab-prep .cm-term, #l42-vocab-prep .cm-repeat { min-height: 44px; }
+  #l42-vocab-prep .cm-close { height: 44px; width: 44px; }
+}
+@container cafe (max-width: 656px) {
+  #l42-vocab-prep .cm-sheet { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+  #l42-vocab-prep .cm-side {
+    grid-area: auto / 1;
+    position: relative;
+    top: auto;
+    grid-template-columns: minmax(64px, 26%) minmax(0, 1fr);
+    align-items: center;
+    gap: 9px;
+    padding: 12px;
+    margin-block: 4px 9px;
+  }
+  #l42-vocab-prep .cm-side.is-empty { display: none; }
+  #l42-vocab-prep .cm-term { min-height: 44px; padding-inline: 4px; font-size: 14px; gap: 4px; }
+  #l42-vocab-prep .cm-headings h4 { font-size: 14px; }
+  #l42-vocab-prep .cm-art { width: 100%; max-width: 110px; }
+  #l42-vocab-prep .cm-meaning { font-size: 14px; }
+  #l42-vocab-prep .cm-repeat { margin-right: 27px; min-height: 34px; max-width: calc(100% - 27px); font-size: 17px; }
+  #l42-vocab-prep .cm-close { top: 0; right: 0; }
+  #l42-vocab-prep .cm-sentence, #l42-vocab-prep .cm-note { grid-column: 1 / -1; }
+  #l42-vocab-prep .cm-sentence { padding-top: 9px; }
+}
+@container cafe (max-width: 310px) {
+  #l42-vocab-prep .cm-sheet { padding: 10px; }
+  #l42-vocab-prep .cm-row, #l42-vocab-prep .cm-headings { gap: 9px; }
+  #l42-vocab-prep .cm-term { padding-inline: 3px; }
+  #l42-vocab-prep .cm-term svg { width: 13px; }
+  #l42-vocab-prep .cm-side { grid-template-columns: 49px minmax(0, 1fr); }
+}

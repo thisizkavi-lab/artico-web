@@ -390,10 +390,8 @@ test('Application directories preserve course access with minimal navigation', {
     assert.deepEqual(entry, { path:'/courses?application', page:'courses' }, 'the old Application entry opens Learn')
     const learn = renderToStaticMarkup(createElement(LanguageProvider, null,
       createElement(Courses, { route:entry, learning:{ last:null } })))
-    assert.match(learn, /Choose your next step\./)
-    assert.match(learn, /href="#\/courses\?application" aria-current="page"/)
-    assert.match(learn, /href="#\/courses\?social"/)
-    assert.match(learn, /href="#\/courses\?foundation"/)
+    assert.match(learn, /<h1 lang="en">Application<\/h1>/)
+    assert.doesNotMatch(learn, /href="#\/courses\?(?:foundation|social|application)"|href="#\/lesson\/|href="#\/foundation\//)
     const groups = [...learn.matchAll(/<section\b[^>]*>[\s\S]*?<\/section>/g)].map(match => match[0])
     assert.equal(groups.length, 2)
     assert.match(groups[0], /Work &amp; study/)
@@ -453,12 +451,22 @@ test('breadcrumbs link to real parents across course and lesson routes', { timeo
       ['#/lesson/06/study', ['#/courses', '#/courses?social']],
       ['#/principles', ['#/courses', '#/courses?social']],
       ['#/foundation/letters/study', ['#/courses', '#/courses?foundation']],
-      ['#/saved', ['#/progress']],
+      ['#/saved', ['#/home']],
+      ['#/progress', ['#/home']],
+      ['#/progress?review', ['#/home']],
+      ['#/foundation/orientation/study', ['#/home']],
+      ['#/account', []],
+      ['#/courses?social', ['#/courses']],
+      ['#/courses?foundation', ['#/courses']],
+      ['#/courses?application', ['#/courses']],
     ]) {
       const items = breadcrumbItems(parseRoute(hash))
       assert.deepEqual(items.slice(0,-1).map(item => item.href), parents, hash)
       assert.equal(items.at(-1).href, undefined, 'current location is not a redundant link')
-      for (const parent of parents) assert.notEqual(parseRoute(parent).page, 'home', 'parent must not fall back to Home')
+      for (const parent of parents) {
+        if (parent === '#/home') assert.equal(parseRoute(parent).path, '/home')
+        else assert.notEqual(parseRoute(parent).page, 'home', 'parent must not fall back to Home')
+      }
     }
     const ja = breadcrumbItems(parseRoute('#/other-half/01'), { language:'ja' })
     assert.equal(ja[1].label, '日常のやりとり')

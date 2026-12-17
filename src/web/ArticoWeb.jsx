@@ -3,16 +3,20 @@ import Breadcrumbs from './Breadcrumbs.jsx'
 import { LanguageSelector, useLanguage } from './Language'
 import { Component, lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Button, Icon } from './components'
-import ProfileDialog, { usePreferences } from './ProfileDialog'
+import ProfileDialog, { Account, ProfilePortrait, usePreferences } from './ProfileDialog'
+import FloatingClock from './floating-clock/FloatingClock'
+import { ORIENTATION_RESPONSE_KEY } from './orientationProfile'
+import { effectiveProfileAvatar } from './profileIdentity'
 import { foundationSteps } from './content'
-import { findSocialLessonMeta, resolveLocalized } from './social-fluency/catalog'
+import { findSocialLessonMeta } from './social-fluency/catalog'
+import { socialChapterTitle } from './social-fluency/navigationLabels'
 import { loadLearning, parseRoute, STORAGE_KEY, toggleSaved, visit } from './learning'
 import {
   loadApplication, loadFoundation, loadHome, loadLibrary, loadOtherHalf,
   loadProgress, loadSocialFluency, loadVocabulary,
 } from './screenLoaders'
 import './english-shell.css'
-import { getLearningStage, learningStages } from './pathway'
+import { getLearningStage } from './pathway'
 import { isStaleAssetFailure, shouldRefreshStaleAssets } from './routeRecovery.js'
 import { isArticoIOS, nativeNavigation } from './iosCourseHost'
 
@@ -34,7 +38,10 @@ const SocialFluencyLesson = lazy(loadSocialFluency)
 const destinations = [
   { id: 'home', label: 'Home', icon: 'home' },
   { id: 'courses', label: 'Learn', icon: 'book' },
-  { id: 'progress', label: 'Progress', icon: 'progress' },
+]
+const mobileDestinations = [
+  ...destinations,
+  { id: 'account', label: 'Account', icon: 'user' },
 ]
 
 function warmSocialFluency() {
@@ -139,9 +146,12 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const [storageAvailable, setStorageAvailable] = useState(true)
   const [modal, setModal] = useState(false)
   const preferences = usePreferences()
+  const profileAvatar = effectiveProfileAvatar(preferences.avatar, preferences.learningRole)
+  const orientationAnswers = learning.responses?.[ORIENTATION_RESPONSE_KEY]
   const [toast, setToast] = useState('')
   const contentRef = useRef(null)
   const learningRef = useRef(learning)
+  const previousBookmarks = useRef(learning.saved)
   const scrollTimer = useRef(null)
   const prevRoutePathRef = useRef(route.path)
   learningRef.current = learning
@@ -157,13 +167,17 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       return { ...previous, saved, savedDetails }
     }), [])
   useEffect(() => {
+    const changedBookmarks = previousBookmarks.current !== learning.saved
+    previousBookmarks.current = learning.saved
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(learning))
       setStorageAvailable(true)
     } catch {
       setStorageAvailable(false)
+      if (changedBookmarks)
+        setToast(t("Browser storage is unavailable. Your progress will be lost when you close this tab."))
     }
-  }, [learning])
+  }, [learning, t])
   useLayoutEffect(() => {
     prepareRoute?.(route)
     if (scrollTimer.current) {
@@ -248,14 +262,9 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       document.title = `${base} · artico`
       return
     }
-    const chapter = findSocialLessonMeta(route.id)
     const foundation = foundationSteps.find((step) => step.id === route.id)
-    const pageName = { home: 'Home', courses: 'Courses', practice: 'Practice', progress: 'Your progress', saved: 'Saved phrases' }[route.page]
-    const chapterTitle = chapter
-      ? (activeLanguage && activeLanguage !== 'en'
-        ? (resolveLocalized(chapter.localizedTitle, activeLanguage) || chapter.title)
-        : chapter.title)
-      : null
+    const pageName = { home: 'Home', account: 'Account', courses: 'Learn', practice: 'Practice', progress: 'Your progress', saved: 'Saved phrases' }[route.page]
+    const chapterTitle = route.page === 'lesson' ? socialChapterTitle(route.id, activeLanguage) : null
     const foundationTitle = foundation && (language === 'ja' ? foundation.ja : t(foundation.en))
     document.title = `${chapterTitle ?? foundationTitle ?? t(pageName ?? 'Courses')} · artico`
   }, [route.path, language, activeLanguage, t])
@@ -280,15 +289,13 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       180,
     )
   }
-  const activeNav = route.page === 'vocabulary' || route.page === 'other-half' ? 'courses' : route.page === 'application'
-    ? 'courses'
-    : route.page === 'foundation' && ['orientation', 'how-it-works'].includes(route.id)
+  const guide = route.page === 'foundation' && ['orientation', 'how-it-works'].includes(route.id)
+  const activeNav = guide || ['home', 'progress', 'saved'].includes(route.page)
     ? 'home'
-    : ['lesson', 'foundation'].includes(route.page)
-      ? 'courses'
-      : ['saved', 'practice'].includes(route.page)
-        ? 'progress'
-        : route.page
+    : route.page === 'account' ? 'account' : 'courses'
+  // The phone tab owns settings at narrow widths. Close an open desktop
+  // overlay when navigating back, following a link or changing devices.
+  useEffect(() => setModal(false), [route.path])
   const host = nativeNavigation()
   useEffect(() => {
     host?.postMessage({
@@ -296,12 +303,13 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       path: route.path,
       home: t('Home'),
       courses: t('Learn'),
-      progress: t('Progress'),
+      account: t('Account'),
+      theme: preferences.theme,
     })
-  }, [activeNav, host, route.path, t])
+  }, [activeNav, host, route.path, t, preferences.theme])
   const chapterId = learning.last?.match(/^\/lesson\/(\d+)/)?.[1]
   const lastChapter = findSocialLessonMeta(chapterId)
-  const lastStage = getLearningStage(learning.last) ?? learningStages[0]
+  const lastStage = getLearningStage(learning.last)
   const savedCourse = isArticoIOS ? null : savedApplicationCourse(learning.last, { language, t })
   const lastFoundation = foundationSteps.find((step) =>
     learning.last?.startsWith(`/foundation/${step.id}/`),
@@ -309,12 +317,14 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const currentFoundation = foundationSteps.find((step) => step.id === route.id)
   const foundationTitle = currentFoundation && (language === 'ja' ? currentFoundation.ja : t(currentFoundation.en))
   let screen
-  if (route.page === 'home') screen = <Home />
+  if (route.page === 'home') screen = <Home learning={learning} name={preferences.name} />
+  else if (route.page === 'account')
+    screen = <Account preferences={preferences} storageAvailable={storageAvailable} orientationAnswers={orientationAnswers} />
   else if (route.page === 'courses')
     screen = <Courses learning={learning} route={route} key={route.path}
       onBrowseSocial={isArticoIOS ? warmSocialFluency : undefined} />
   else if (route.page === 'vocabulary')
-    screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}><Vocabulary route={route} /></Suspense>
+    screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}><Vocabulary route={route} learning={learning} save={save} /></Suspense>
   else if (route.page === 'other-half')
     screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading your lesson…')}</div>}><OtherHalfCourse route={route} /></Suspense>
   else if (route.page === 'application')
@@ -324,7 +334,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       </Suspense>
     )
   else if (route.page === 'practice') screen = <PracticeLibrary learning={learning} />
-  else if (route.page === 'progress') screen = <Progress learning={learning} update={update} />
+  else if (route.page === 'progress') screen = <Progress key={route.path} learning={learning} update={update} reviewDue={route.path === '/progress?review'} />
   else if (route.page === 'saved')
     screen = <Saved learning={learning} save={save} notify={notify} />
   else if (route.page === 'foundation')
@@ -344,7 +354,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       </Suspense>
     )
   } else {
-    screen = <Home />
+    screen = <Home learning={learning} name={preferences.name} />
   }
   return (
     <div className={'aw-app is-english-pilot' + (isArticoIOS ? ' is-artico-ios' : '')} data-language={language} data-support-lang={activeLanguage}
@@ -374,7 +384,6 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
             </a>
           ))}
         </nav>
-        <div className="aw-divider" />
         {route.exam === 'ielts' ? (
           <nav className="aw-ielts-rail" aria-label="IELTS course navigation">
             <p className="aw-my-course">IELTS COURSE</p>
@@ -404,10 +413,11 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
               )
             })}
           </nav>
-        ) : (
+        ) : route.page !== 'courses' && (savedCourse || (lastStage && lastStage.id !== 'orientation')) && (
           <>
+            <div className="aw-divider" />
             <p className="aw-my-course">{t("MY COURSE")}</p>
-            <a className="aw-course-name" href={savedCourse?.href ?? `#${lastStage.id === 'orientation' ? '/home' : lastStage.overview}`}>
+            <a className="aw-course-name" href={savedCourse?.href ?? '#' + lastStage.overview}>
               {savedCourse?.title ?? t(lastStage.title)}
             </a>
             <p className="aw-course-status">
@@ -423,18 +433,19 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       </aside>
       <div className="aw-main">
         <header className="aw-topbar">
-          <Breadcrumbs route={route} language={language} t={t} stageTitle={getLearningStage(route.path)?.title} foundationTitle={foundationTitle} />
+          <Breadcrumbs route={route} language={language} activeLanguage={activeLanguage} t={t} stageTitle={getLearningStage(route.path)?.title} foundationTitle={foundationTitle} />
           <LanguageSelector />
-          <button type="button" className={'aw-icon-button' + (preferences.initials ? ' ap-initials' : '')}
-            aria-label={t("Your profile")} aria-haspopup="dialog" onClick={() => setModal(true)}>
-            {preferences.initials || <Icon name="user" />}
-          </button>
+          {!isArticoIOS && route.page !== 'account' && <button type="button" className={'aw-icon-button aw-account-opener' + (preferences.initials && !profileAvatar ? ' ap-initials' : '')}
+            aria-label={t("Account")} aria-haspopup="dialog" onClick={() => setModal(true)}>
+            {profileAvatar ? <ProfilePortrait avatar={profileAvatar} size={29} /> : preferences.initials || <Icon name="user" />}
+          </button>}
         </header>
         <main
           ref={mainRef}
           id="aw-content"
           tabIndex={-1}
           className="aw-viewport"
+          data-study-sheet={['foundation', 'lesson', 'vocabulary', 'application', 'other-half'].includes(route.page) ? '' : undefined}
           onScroll={recordScroll}
         >
           <div ref={contentRef}>
@@ -442,7 +453,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
           </div>
         </main>
         {!host && <nav className="aw-mobile-nav" aria-label={t("Mobile navigation")}>
-          {destinations.map((destination) => (
+          {mobileDestinations.map((destination) => (
             <a
               key={destination.id}
               href={`#/${destination.id}`}
@@ -463,9 +474,10 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
           </button>
         </div>
       )}
+      {!isArticoIOS && <FloatingClock />}
       {modal && (
-        <ProfileDialog preferences={preferences} storageAvailable={storageAvailable}
-          savedCount={learning.saved.length} onClose={() => setModal(false)} />
+        <ProfileDialog preferences={preferences} storageAvailable={storageAvailable} orientationAnswers={orientationAnswers}
+          onClose={() => setModal(false)} />
       )}
     </div>
   )

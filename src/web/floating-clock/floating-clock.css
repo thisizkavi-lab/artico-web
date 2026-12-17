@@ -1,0 +1,319 @@
+/* The widget inherits the same surfaces and contrast roles as the Artico shell. */
+.fc-widget {
+  position: fixed;
+  z-index: 36;
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  max-width: min(288px, var(--fc-max-w, calc(100vw - 16px)));
+  max-height: var(--fc-max-h, calc(100dvh - 16px));
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 3px 6px color-mix(in srgb, var(--ink) 6%, transparent), 0 11px 32px color-mix(in srgb, var(--ink) 9%, transparent);
+  font-family: inherit;
+}
+.fc-widget[data-clock-dragging] { user-select: none; }
+.fc-widget :is(button, input) { font: inherit; }
+.fc-widget button { color: inherit; }
+.fc-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.fc-strip {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  justify-content: space-between;
+  flex: 0 0 auto;
+  min-width: 0;
+  width: 100%;
+  padding: 3px 4px 3px 2px;
+}
+.fc-strip-actions {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin-inline-start: 4px;
+  flex: none;
+}
+.fc-widget .fc-icon-btn, .fc-widget .fc-dot {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 34px;
+  border: 0;
+  border-radius: 9px;
+  padding: 0;
+  background: transparent;
+  color: var(--muted);
+}
+.fc-widget .fc-icon-btn:hover, .fc-widget .fc-icon-btn[aria-expanded="true"],
+.fc-widget .fc-icon-btn[aria-pressed="true"],
+.fc-widget .fc-icon-btn:focus-visible {
+  background: var(--surface-strong);
+  color: var(--ink);
+}
+.fc-widget :is(button, input):focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: -2px;
+}
+.aw-app .fc-widget .fc-grip {
+  touch-action: none;
+  cursor: grab;
+}
+.aw-app .fc-widget[data-clock-dragging] .fc-grip { cursor: grabbing; }
+.fc-widget .fc-timer-toggle {
+  display: inline-flex;
+  gap: 4px;
+  min-width: 32px;
+  width: auto;
+  padding-inline: 7px;
+  white-space: nowrap;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 680;
+  font-variant-numeric: tabular-nums;
+}
+.fc-digital {
+  display: inline-block;
+  white-space: nowrap;
+  font-size: 16px;
+  font-weight: 680;
+  line-height: 1.1;
+  letter-spacing: -.035em;
+  font-variant-numeric: tabular-nums;
+}
+.fc-analogue, .fc-analogue svg {
+  display: block;
+  width: 36px;
+  height: 36px;
+}
+.fc-analogue .fc-dial { fill: var(--paper); stroke: var(--line); stroke-width: 1; }
+.fc-analogue .fc-tick { fill: none; stroke: var(--muted); stroke-width: .8; stroke-linecap: round; }
+.fc-analogue .fc-tick-major { stroke: var(--ink); stroke-width: 1.1; }
+.fc-analogue .fc-hour, .fc-analogue .fc-minute { fill: none; stroke-linecap: round; }
+.fc-analogue .fc-hour { stroke: var(--ink); stroke-width: 2.4; }
+.fc-analogue .fc-minute { stroke: var(--brand); stroke-width: 1.85; }
+.fc-analogue .fc-pin { fill: var(--ink); }
+.fc-widget:has(.fc-timer-panel) { width: min(278px, var(--fc-max-w, calc(100vw - 16px))); }
+.fc-is-folded {
+  border-radius: 999px;
+  box-shadow: 0 4px 18px color-mix(in srgb, var(--ink) 12%, transparent);
+}
+.fc-dot-row { display: flex; gap: 1px; align-items: center; }
+.fc-widget .fc-dot {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+}
+.fc-dot-glyph {
+  display: grid;
+  place-items: center;
+  width: 31px;
+  height: 31px;
+  border-radius: 999px;
+  background: var(--surface-strong);
+  color: var(--ink);
+}
+.fc-widget[data-clock-state="complete"] .fc-dot-glyph {
+  background: var(--ink);
+  color: var(--surface);
+}
+.fc-dot-message, .fc-widget .fc-inline-done {
+  padding: 0 12px 0 0;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 650;
+}
+.fc-widget .fc-inline-done { padding: 2px 12px 8px; text-align: end; }
+.fc-timer-panel {
+  display: grid;
+  min-height: 0;
+  min-width: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  align-items: start;
+  gap: 9px;
+  padding: 8px 12px 10px;
+  border-top: 1px solid var(--line);
+}
+.fc-timer-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 660;
+}
+.fc-countdown {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  font-size: 39px;
+  line-height: 1;
+  font-weight: 650;
+  letter-spacing: -.07em;
+  text-align: center;
+  margin: -5px 0 0;
+}
+.fc-widget :is(.fc-finished,.fc-paused) {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+}
+.fc-widget .fc-finished {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: var(--ink);
+}
+.fc-progress {
+  height: 2px;
+  overflow: hidden;
+  background: var(--line);
+  border-radius: 99px;
+}
+.fc-progress > div { background: var(--brand); height: 100%; border-radius: 99px; }
+.fc-widget .fc-durations {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.fc-durations > div:not(.fc-custom-fields) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+.fc-widget :is(.fc-durations, .fc-timer-actions) button {
+  padding: 4px 5px;
+  min-height: 32px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 620;
+  line-height: 1.18;
+}
+.fc-widget .fc-durations button[aria-pressed="true"] {
+  border-color: var(--brand);
+  background: var(--surface-strong);
+}
+.fc-widget .fc-durations .fc-custom-toggle {
+  grid-column: 1 / -1;
+  border: 0;
+  color: var(--muted);
+  min-height: 27px;
+}
+.fc-custom-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.fc-custom-fields label {
+  display: grid;
+  gap: 2px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.fc-custom-fields input {
+  width: 100%;
+  min-width: 0;
+  height: 34px;
+  padding: 5px 7px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 16px;
+}
+.fc-custom-fields p {
+  grid-column: 1 / -1;
+  color: var(--ink);
+  font-size: 11px;
+}
+.fc-timer-actions { display: flex; gap: 5px; }
+.fc-widget .fc-timer-actions button { flex: 1; min-height: 36px; }
+.fc-widget .fc-timer-actions .fc-primary {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--surface);
+}
+.fc-widget .fc-tab-only { color: var(--muted); font-size: 10px; line-height: 1.4; }
+.ap-settings .fc-settings {
+  display: grid;
+  padding: 0;
+  margin: 0;
+  gap: 8px;
+  border: 0;
+  min-width: 0;
+}
+.ap-settings .fc-settings > legend {
+  color: var(--ap-ink, var(--ink));
+  padding: 0;
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 670;
+}
+.ap-settings .fc-settings > p {
+  color: var(--ap-muted, var(--muted));
+  font-size: 12px;
+  line-height: 1.5;
+}
+.ap-settings .fc-setting-line {
+  min-height: 43px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 5px 6px 1px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.ap-settings .fc-setting-line svg { color: var(--ap-muted, var(--muted)); flex: none; }
+.ap-settings .fc-setting-line span { flex: 1; min-width: 0; }
+.ap-settings .fc-settings input {
+  margin: 0;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--ap-accent, var(--brand));
+  opacity: 1;
+  position: static;
+  flex: none;
+}
+.ap-settings .fc-face-setting { border: 0; margin: 0; padding: 0; min-width: 0; }
+.ap-settings .fc-face-setting > legend { font-size: 12px; color: var(--ap-muted, var(--muted)); padding: 0 0 5px; }
+.ap-settings .fc-face-setting > div { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.ap-settings .fc-face-setting label {
+  display: flex;
+  min-height: 37px;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 7px;
+  border: 1px solid var(--ap-line, var(--line));
+  border-radius: 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+@media (pointer: coarse) {
+  .fc-widget .fc-icon-btn { min-width: 42px; min-height: 44px; }
+  .fc-widget .fc-timer-toggle { min-width: 42px; }
+  .fc-widget :is(.fc-durations,.fc-timer-actions) button { min-height: 40px; }
+}
+@media (max-width: 340px) {
+  .fc-widget .fc-icon-btn { min-width: 34px; }
+  .fc-widget .fc-timer-toggle { min-width: 34px; }
+  .fc-digital { font-size: 14px; }
+}

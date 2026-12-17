@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 144" fill="none" stroke="#1E2A3B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="100" cy="127" rx="72" ry="7" fill="#EAE3D5" stroke="none"/>
+  <defs>
+    <path id="bottle" d="M76 24v12c0 11-15 15-15 32v47c0 15 64 15 64 0V68c0-17-15-21-15-32V24Z"/>
+    <clipPath id="clip"><use href="#bottle"/></clipPath>
+  </defs>
+  <use href="#bottle" fill="#DCECFB"/>
+  <g clip-path="url(#clip)" stroke="none">
+    <path d="M63 59q21 6 61 0v55q-28 14-61 0Z" fill="#FFFDF5"/>
+    <path d="M104 29q-1 21 8 31v58l-17 10h33V29" fill="#ABC7D8" opacity=".55"/>
+    <path d="M66 71q26 7 53 0v32q-26 7-53 0Z" fill="#5479AC"/>
+    <path d="M91 78q-8 10-8 14a9 9 0 0 0 18 0q0-4-10-14Z" fill="#F3F6FA"/>
+    <path d="M76 50c-8 10-8 13-8 44" stroke="#FFF" stroke-width="5" opacity=".8"/>
+  </g>
+  <use href="#bottle"/>
+  <rect x="72" y="16" width="42" height="11" rx="4" fill="#5479AC"/>
+  <path d="M76 20h22" stroke="#8EB0DE" stroke-width="2"/>
+  <path d="M114 72q17-7 35 0l-3 47q-14 10-29 0Z" fill="#DCECFB"/>
+  <path d="M117 84q11 6 29 0l-2 32q-10 6-25 0Z" fill="#FFFCF0" stroke="none"/>
+  <ellipse cx="131.5" cy="72" rx="17.5" ry="4.5" fill="#F3FBFF" stroke-width="1.8"/>
+  <path d="m121 81 1 26" stroke="#FFF" stroke-width="3"/>
+  <style>.source { display:none } .source:target { display:inline }</style>
+  <g id="oat" class="source" stroke-width="2">
+    <path d="M62 127Q37 91 38 49 M53 121 33 93m12 9-19-18m22 24-2-30" stroke="#965D28"/>
+    <g fill="#F2C14E">
+      <path d="M38 60Q26 49 38 37q9 15 0 23Zm2 13Q26 76 24 57q18 6 16 16Zm1 13Q26 90 20 71q15 0 21 15Z"/>
+      <path d="M41 72q-1-14 14-20 2 17-14 20Zm2 14q0-13 14-16 0 14-14 16Zm6 18q-1-11 10-16 0 12-10 16Z"/>
+    </g>
+  </g>
+  <g id="almond" class="source" fill="#C88446" stroke-width="2">
+    <path d="M41 96q-6 27 11 28c14-3 8-22-11-28Zm47 30c-16-18-34-14-31-2 2 10 21 5 31 2Z"/>
+    <path d="m45 102 7 17m12 2 14 3" stroke="#965D28"/>
+  </g>
+</svg>

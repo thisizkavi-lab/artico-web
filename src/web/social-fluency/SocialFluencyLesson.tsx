@@ -6,9 +6,9 @@ import '../phrase-study-context.css';
 import '../introductions.css';
 import '../learning-flow.css';
 import '../lesson-navigation.css';
-import '../social-study-notes.css';
 import '../social-study-surfaces.css';
 import './social-fluency-v5.css';
+import '../social-study-notes.css';
 
 import { useLanguage } from '../Language';
 import { loadRecordingGroup, socialRecordingGroup } from '../recordedCourseAudio';
@@ -18,14 +18,17 @@ import {
   fetchLesson,
   getCachedLesson,
 } from './lib/data';
-import { isSupportLang, resolveText, UI_STRINGS } from './lib/i18n';
+import { isSupportLang, resolveText } from './lib/i18n';
+import { useLessonWording, SocialWordingProvider } from './lib/socialWording';
 import { lessonPracticeHref, lessonStudyHref } from './lib/route';
 import { stopSpeech } from './lib/speech';
 import { markPracticed, markVisited, setLastLesson } from './lib/store';
 import { StudyLessonView } from './components/StudyLessonView';
 import { PracticeLessonView } from './components/PracticeLessonView';
 import { AlertIcon, GlyphSvg } from './components/Icons';
+import LessonModeSwitch, { lessonModeLabel } from '../LessonModeSwitch';
 import PathArtwork from '../PathArtwork';
+import { socialChapterTitle } from './navigationLabels';
 import {
   TOTAL_SOCIAL_LESSONS,
   VOCABULARY_CHAPTER_ID,
@@ -62,11 +65,11 @@ function SocialFluencyLesson({
   route,
   save,
 }: SocialFluencyLessonProps) {
-  const { activeLanguage } = useLanguage();
+  const { activeLanguage, t } = useLanguage();
   const supportLang: SupportLang = isSupportLang(activeLanguage)
     ? activeLanguage
     : 'en';
-  const ui = UI_STRINGS[supportLang];
+  const ui = useLessonWording(supportLang);
 
   const lessonNumber = Number.parseInt(route.id, 10);
   const mode = route.view === 'practice' ? 'practice' : 'study';
@@ -196,34 +199,21 @@ function SocialFluencyLesson({
   }
 
   const lesson = activeLesson;
-  const localizedLessonSubtitle =
-    supportLang !== 'en' && lesson.localizedTitle
-      ? resolveText(lesson.localizedTitle, supportLang)
-      : '';
-  const prevLocTitle =
-    supportLang !== 'en' && lesson.prevLesson?.localizedTitle
-      ? resolveText(lesson.prevLesson.localizedTitle, supportLang)
-      : '';
-  const nextLocTitle =
-    supportLang !== 'en' && lesson.nextLesson?.localizedTitle
-      ? resolveText(lesson.nextLesson.localizedTitle, supportLang)
-      : '';
+  const prevTitle = lesson.prevLesson && socialChapterTitle(lesson.prevLesson.lessonNumber, supportLang);
+  const nextTitle = lesson.nextLesson
+    ? socialChapterTitle(lesson.nextLesson.lessonNumber, supportLang)
+    : VOCAB_LINK_TITLE[supportLang];
   const lessonHref = mode === 'practice' ? lessonPracticeHref : lessonStudyHref;
   const nextHref = lesson.nextLesson
     ? lessonHref(lesson.nextLesson.lessonNumber)
     : `#/lesson/${VOCABULARY_CHAPTER_ID}/study`;
 
   return (
-    <div className="ip-page sfv5-page" lang={supportLang}>
+    <div className="ip-page sfv5-page" lang={supportLang} key={`lesson-${lesson.lessonNumber}-${reloadNonce}`}>
       <header className="ip-lesson-heading ip-lesson-heading-social">
         <div className="ip-heading-title">
           <div className="ip-heading-title-stack">
-            <h1 lang="en">{lesson.title}</h1>
-            {localizedLessonSubtitle && (
-              <p className="ip-lesson-localized-title" lang={supportLang}>
-                {localizedLessonSubtitle}
-              </p>
-            )}
+            <h1 lang={supportLang}>{socialChapterTitle(lesson.lessonNumber, supportLang)}</h1>
           </div>
         </div>
         <p className="ip-lesson-goal">{resolveText(lesson.goal, supportLang)}</p>
@@ -231,34 +221,21 @@ function SocialFluencyLesson({
       </header>
 
       <div className="ip-mode-bar">
-        <nav className="ip-mode-switch" aria-label="Lesson mode">
-          <a
-            href={lessonStudyHref(lesson.lessonNumber)}
-            aria-current={mode === 'study' ? 'page' : undefined}
-          >
-            <GlyphSvg name="book" size={18} />
-            <span>{ui.study}</span>
-          </a>
-          <a
-            href={lessonPracticeHref(lesson.lessonNumber)}
-            aria-current={mode === 'practice' ? 'page' : undefined}
-          >
-            <GlyphSvg name="headphones" size={18} />
-            <span>{ui.practice}</span>
-          </a>
-        </nav>
+        <LessonModeSwitch studyHref={lessonStudyHref(lesson.lessonNumber)}
+          practiceHref={lessonPracticeHref(lesson.lessonNumber)} mode={mode}
+          study={ui.study} practice={ui.practice} label={lessonModeLabel(supportLang)} />
 
         <nav className="sfv5-phone-adjacent" aria-label={supportLang === 'ja' ? 'レッスンの切り替え' : 'Browse lessons'}>
           {lesson.prevLesson ? (
             <a href={lessonHref(lesson.prevLesson.lessonNumber)} rel="prev"
-              aria-label={ui.prevLesson} title={prevLocTitle || lesson.prevLesson.title}>
+              aria-label={ui.prevLesson} title={prevTitle}>
               <GlyphSvg name="chevron-left" size={22} />
             </a>
           ) : (
             <span aria-hidden="true"><GlyphSvg name="chevron-left" size={22} /></span>
           )}
           <a href={nextHref} rel="next" aria-label={ui.nextLesson}
-            title={nextLocTitle || lesson.nextLesson?.title || VOCAB_LINK_TITLE[supportLang]}>
+            title={nextTitle}>
             <GlyphSvg name="chevron-right" size={22} />
           </a>
         </nav>
@@ -340,15 +317,9 @@ function SocialFluencyLesson({
               <GlyphSvg name="chevron-left" size={18} />
               <span>
                 <span>{ui.prevLesson}</span>
-                <strong lang="en">
-                  Lesson {lesson.prevLesson.lessonNumber} ·{' '}
-                  {lesson.prevLesson.title}
+                <strong lang={supportLang}>
+                  {t('Lesson {id}', { id: lesson.prevLesson.lessonNumber })} · {prevTitle}
                 </strong>
-                {prevLocTitle && (
-                  <small className="ln-nav-localized" lang={supportLang}>
-                    {prevLocTitle}
-                  </small>
-                )}
               </span>
             </a>
           ) : (
@@ -368,15 +339,9 @@ function SocialFluencyLesson({
             >
               <span>
                 <span>{ui.nextLesson}</span>
-                <strong lang="en">
-                  Lesson {lesson.nextLesson.lessonNumber} ·{' '}
-                  {lesson.nextLesson.title}
+                <strong lang={supportLang}>
+                  {t('Lesson {id}', { id: lesson.nextLesson.lessonNumber })} · {nextTitle}
                 </strong>
-                {nextLocTitle && (
-                  <small className="ln-nav-localized" lang={supportLang}>
-                    {nextLocTitle}
-                  </small>
-                )}
               </span>
               <GlyphSvg name="chevron-right" size={18} />
             </a>
@@ -385,8 +350,7 @@ function SocialFluencyLesson({
               <span>
                 <span>{ui.nextLesson}</span>
                 <strong>
-                  Chapter {VOCABULARY_CHAPTER_ID} ·{' '}
-                  {VOCAB_LINK_TITLE[supportLang]}
+                  {t('Chapter {id}', { id: VOCABULARY_CHAPTER_ID })} · {nextTitle}
                 </strong>
               </span>
               <GlyphSvg name="chevron-right" size={18} />
@@ -399,4 +363,6 @@ function SocialFluencyLesson({
 }
 
 // Saving a scroll position in the shell must not re-render every study block.
-export default React.memo(SocialFluencyLesson);
+export default React.memo(function SocialFluencyWithWording(props: React.ComponentProps<typeof SocialFluencyLesson>) {
+  return <SocialWordingProvider><SocialFluencyLesson {...props} /></SocialWordingProvider>;
+});

@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import type {
   AdjacentLessonLink,
   PhraseRating,
@@ -6,7 +6,9 @@ import type {
   SpotSceneKey,
   SupportLang,
 } from '../../types/course';
-import { UI_STRINGS } from '../../lib/i18n';
+import { rememberPractice } from '../../lib/resume.js';
+import PracticeSpeedControl, { clampPracticeRate } from './PracticeSpeedControl';
+import { useLessonWording } from '../../lib/socialWording';
 import { createPracticeVoice, emptyVoice } from '../../lib/practiceVoice';
 import {
   createPracticePlayback, idle, practiceRecordingText, preparePracticeRecording,
@@ -22,6 +24,7 @@ export interface PracticeFocusSessionProps {
   lang: SupportLang;
   sessionItems: PracticePhraseItem[];
   initialIndex?: number;
+  sourceLineId?: string | null;
   needsWorkCount: number;
   nextLesson: AdjacentLessonLink | null;
   nextLessonHref?: string;
@@ -36,20 +39,13 @@ export interface PracticeFocusSessionProps {
 }
 
 const SPEED_STORAGE_KEY = 'artico-practice-speed:v1';
-const SPEED_PRESETS: readonly number[] = [0.75, 1.0, 1.25, 1.5];
-
-function clampRate(value: number): number {
-  if (!Number.isFinite(value)) return 1.0;
-  return Math.round(Math.min(2.0, Math.max(0.5, value)) * 100) / 100;
-}
-
 function readInitialRate(): number {
   if (typeof window === 'undefined') return 1.0;
   try {
     const raw = window.localStorage.getItem(SPEED_STORAGE_KEY);
     if (!raw) return 1.0;
     const parsed = Number(raw);
-    return Number.isFinite(parsed) ? clampRate(parsed) : 1.0;
+    return Number.isFinite(parsed) ? clampPracticeRate(parsed) : 1.0;
   } catch {
     return 1.0;
   }
@@ -120,45 +116,12 @@ const MicSvg = () => (
   </svg>
 );
 
-const SpeedGaugeSvg: React.FC = () => (
-  <svg
-    width="15"
-    height="15"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.9"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    aria-hidden="true"
-  >
-    <path d="M12 14l4-4" />
-    <path d="M3.34 17a10 10 0 1 1 17.32 0" />
-  </svg>
-);
-
-const ChevronSmallSvg: React.FC = () => (
-  <svg
-    className="ar-speed-chevron"
-    width="12"
-    height="12"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="2.2"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    aria-hidden="true"
-  >
-    <path d="m6 9 6 6 6-6" />
-  </svg>
-);
-
 export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
   lessonNumber,
   lang,
   sessionItems,
   initialIndex = 0,
+  sourceLineId,
   needsWorkCount,
   nextLesson,
   nextLessonHref,
@@ -171,7 +134,7 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
   onPracticeNeedsWork,
   onPracticed,
 }) => {
-  const ui = UI_STRINGS[lang];
+  const ui = useLessonWording(lang);
   const safeInitialIndex =
     initialIndex >= 0 && initialIndex < sessionItems.length ? initialIndex : 0;
 
@@ -185,11 +148,6 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
 
   const [speechRate, setSpeechRate] = useState<number>(readInitialRate);
   const [speedOpen, setSpeedOpen] = useState<boolean>(false);
-  const [speedPlacement, setSpeedPlacement] = useState<'up' | 'down'>('up');
-
-  const speedWrapRef = useRef<HTMLDivElement | null>(null);
-  const speedTriggerRef = useRef<HTMLButtonElement | null>(null);
-
   const vocabSceneMap = useMemo(
     () => buildPracticeVocabSceneMap(sessionItems),
     [sessionItems]
@@ -217,34 +175,6 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
   }, [speechRate]);
 
   useEffect(() => {
-    if (!speedOpen || typeof window === 'undefined') return;
-
-    const handlePointerDown = (e: PointerEvent) => {
-      if (
-        speedWrapRef.current &&
-        e.target instanceof Node &&
-        !speedWrapRef.current.contains(e.target)
-      ) {
-        setSpeedOpen(false);
-      }
-    };
-
-    const handleEscape = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        setSpeedOpen(false);
-        speedTriggerRef.current?.focus();
-      }
-    };
-
-    window.addEventListener('pointerdown', handlePointerDown);
-    window.addEventListener('keydown', handleEscape);
-    return () => {
-      window.removeEventListener('pointerdown', handlePointerDown);
-      window.removeEventListener('keydown', handleEscape);
-    };
-  }, [speedOpen]);
-
-  useEffect(() => {
     const clamped =
       initialIndex >= 0 && initialIndex < sessionItems.length ? initialIndex : 0;
     setIndex(clamped);
@@ -253,6 +183,10 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
   }, [lessonNumber, initialIndex, sessionItems]);
 
   const item = sessionItems[index] ?? sessionItems[0];
+  useEffect(() => {
+    rememberPractice(lessonNumber, sourceLineId, completed ? null : item?.id);
+  }, [lessonNumber, sourceLineId, completed, item?.id]);
+
   const isVocabItem = item?.practiceKind === 'vocab';
   const targetText = item
     ? isVocabItem
@@ -304,24 +238,6 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
   const handleToggleLoop = () => {
     recorder.interrupt();
     player.toggleLoop();
-  };
-
-  const toggleSpeedPopover = () => {
-    if (!speedOpen && typeof window !== 'undefined') {
-      const rect = speedTriggerRef.current?.getBoundingClientRect();
-      if (rect) {
-        const spaceAbove = rect.top;
-        const spaceBelow = window.innerHeight - rect.bottom;
-        // On phones the fixed navigation can cover a menu near the bottom.
-        const preferBelow = window.innerWidth > 600 && spaceBelow >= 165;
-        setSpeedPlacement(preferBelow || spaceBelow >= spaceAbove ? 'down' : 'up');
-      }
-    }
-    setSpeedOpen((open) => !open);
-  };
-
-  const nudgeRate = (delta: number) => {
-    setSpeechRate((prev) => clampRate(prev + delta));
   };
 
   const handlePrev = useCallback(() => {
@@ -489,7 +405,6 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
     : audio.mode === 'listen' ? ui.playingAudio : '';
   const tone = playingVoice || audio.yourTurn ? 'repeat'
     : voice.status === 'idle' || requesting ? 'listen' : 'record';
-  const speedPct = `${((speechRate - 0.5) / 1.5) * 100}%`;
   const spotInfo = spotVisualById.get(item.id) ?? {
     scene: item.scene ?? 'hello-wave',
     seed: item.seed ?? lessonNumber * 31,
@@ -587,93 +502,8 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
             <span>{audio.mode === 'loop' ? ui.stopLoop : ui.shadowLoop}</span>
           </button>
 
-          <div className="ar-speed-control" ref={speedWrapRef}>
-            <button
-              ref={speedTriggerRef}
-              type="button"
-              className={`ip-secondary ar-speed-trigger${speedOpen ? ' is-open' : ''}${
-                speechRate !== 1 ? ' is-custom' : ''
-              }`}
-              aria-expanded={speedOpen}
-              aria-haspopup="dialog"
-              aria-label={`${ui.speedLabel}: ${speechRate.toFixed(2)}×`}
-              onClick={toggleSpeedPopover}
-            >
-              <SpeedGaugeSvg />
-              <span className="ar-speed-value">{speechRate.toFixed(2)}×</span>
-              <ChevronSmallSvg />
-            </button>
-
-            {speedOpen && (
-              <div
-                className={`ar-speed-popover is-pop-${speedPlacement}`}
-                role="dialog"
-                aria-label={ui.speedLabel}
-              >
-                <div className="ar-speed-head">
-                  <span className="ar-speed-title">{ui.speedLabel}</span>
-                  <strong className="ar-speed-readout">
-                    {speechRate.toFixed(2)}×
-                  </strong>
-                  <button
-                    type="button"
-                    className="ar-speed-reset"
-                    disabled={speechRate === 1}
-                    onClick={() => setSpeechRate(1.0)}
-                  >
-                    {ui.resetSpeed}
-                  </button>
-                </div>
-
-                <div className="ar-speed-slider-row">
-                  <button
-                    type="button"
-                    className="ar-speed-step"
-                    aria-label="Decrease speed by 0.01"
-                    disabled={speechRate <= 0.5}
-                    onClick={() => nudgeRate(-0.01)}
-                  >
-                    &minus;
-                  </button>
-                  <input
-                    type="range"
-                    className="ar-speed-range"
-                    min={0.5}
-                    max={2.0}
-                    step={0.01}
-                    value={speechRate}
-                    aria-label={ui.speedLabel}
-                    style={{ '--speed-pct': speedPct } as React.CSSProperties}
-                    onChange={(e) => setSpeechRate(clampRate(Number(e.target.value)))}
-                  />
-                  <button
-                    type="button"
-                    className="ar-speed-step"
-                    aria-label="Increase speed by 0.01"
-                    disabled={speechRate >= 2.0}
-                    onClick={() => nudgeRate(0.01)}
-                  >
-                    +
-                  </button>
-                </div>
-
-                <div className="ar-speed-presets">
-                  {SPEED_PRESETS.map((preset) => (
-                    <button
-                      key={preset}
-                      type="button"
-                      className={`ar-speed-chip${
-                        Math.abs(speechRate - preset) < 0.001 ? ' is-selected' : ''
-                      }`}
-                      onClick={() => setSpeechRate(preset)}
-                    >
-                      {preset.toFixed(2)}×
-                    </button>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
+          <PracticeSpeedControl ui={ui} rate={speechRate} setRate={setSpeechRate}
+            open={speedOpen} onOpenChange={setSpeedOpen} />
           <div className="prac-voice-controls">
             <button type="button" className="ip-secondary prac-record" aria-pressed={recording}
               onClick={recorder.toggleRecord}>

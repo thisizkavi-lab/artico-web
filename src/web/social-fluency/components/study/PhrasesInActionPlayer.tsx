@@ -7,12 +7,12 @@ import React, {
   useState,
 } from 'react';
 import type {
-  AvatarKey,
   ConversationCardBlock,
   LessonData,
   SupportLang,
 } from '../../types/course';
-import { resolveText, UI_STRINGS } from '../../lib/i18n';
+import { resolveText } from '../../lib/i18n';
+import { useLessonWording } from '../../lib/socialWording';
 import {
   getLiveSpeechSync,
   isRecordedSpeechStarting,
@@ -22,16 +22,33 @@ import {
   stopSpeech,
 } from '../../lib/speech';
 import { useSpeechIntent } from '../../lib/useSpeechIntent';
+import {
+  preloadSceneAmbience,
+  startSceneAmbience,
+  stopSceneAmbience,
+  useSceneAmbienceEnabled,
+} from '../../lib/sceneAmbience';
+import {
+  groupForSocialRecording,
+  loadRecordingGroup,
+  recordedSceneAmbienceUrl,
+} from '../../../recordedCourseAudio';
 import { PlayOrSpeakerSvg, renderRichInline } from './StudyBlocks';
 import { resolveBackdropTheme, type CharacterPose } from './StageCharacters';
-import type { ActorScreenAnchor3D } from './stage3d/Stage3DWorld';
+import type { ActorScreenAnchor3D, Stage3DWorldProps } from './stage3d/Stage3DWorld';
 import { isArticoIOS } from '../../../iosCourseHost';
 import './phrases-in-action-player.css';
+import './conversation-captions.css';
 import { isTextMessageScene } from './stage3d/sceneMedium';
+import { conversationStageActors } from './conversationStageActors';
 
-// Keep the dialogue and audio controls usable even if the 3D chunk fails.
-const LazyStage3DWorld = React.lazy(() =>
-  import('./stage3d/Stage3DWorld').catch(() => ({ default: () => null }))
+// Keep the dialogue and audio controls usable even if the stage chunk fails.
+const MissingStage = ({ onLoadError }: Stage3DWorldProps) => {
+  useEffect(() => { onLoadError?.(); }, [onLoadError]);
+  return null;
+};
+const LazyLittlePrinceStage = React.lazy(() =>
+  import('./little-prince/HybridLittlePrinceStage').catch(() => ({ default: MissingStage }))
 );
 
 export interface PhrasesInActionPlayerProps {
@@ -46,13 +63,19 @@ export interface PhrasesInActionPlayerProps {
 
 type PlaybackStatus = 'idle' | 'playing' | 'paused' | 'completed';
 
-interface StageActor {
-  key: string;
-  who: string;
-  avatar?: AvatarKey;
-  speakerIndex: number;
-  side: 'left' | 'right';
-}
+const captionLabels = {
+  en: ['Replay line', 'Previous line', 'Next line', 'Conversation lines', 'Full transcript', 'The scene image could not load. The dialogue is below.', 'Loading scene', 'Conversation messages', 'Pause', 'Continue', 'Audio could not play. You can still read this line.'],
+  ja: ['もう一度聞く', '前のセリフ', '次のセリフ', '会話のセリフ', '会話の全文', '場面の画像を表示できません。セリフは下にあります。', '場面を読み込み中', 'メッセージの会話', '一時停止', '再開', '音声を再生できませんでした。セリフは読めます。'],
+  ne: ['फेरि सुन्नुहोस्', 'अघिल्लो भनाइ', 'अर्को भनाइ', 'कुराकानीका भनाइहरू', 'पूरा कुराकानी', 'दृश्यको चित्र खुलेन। कुराकानी तल छ।', 'दृश्य लोड हुँदै छ', 'सन्देशको कुराकानी', 'रोक्नुहोस्', 'जारी राख्नुहोस्', 'अडियो बजेन। यो भनाइ अझै पढ्न सकिन्छ।'],
+  zh: ['重听这句', '上一句', '下一句', '对话句子', '完整对话', '场景图片未能加载。对话在下方。', '正在加载场景', '对话消息', '暂停', '继续', '音频无法播放。仍可阅读这句话。'],
+  ko: ['다시 듣기', '이전 대사', '다음 대사', '대화 대사', '전체 대화', '장면 이미지를 불러오지 못했어요. 대사는 아래에 있습니다.', '장면 불러오는 중', '대화 메시지', '일시 정지', '계속 듣기', '소리를 재생하지 못했어요. 대사는 읽을 수 있습니다.'],
+} satisfies Record<SupportLang, readonly string[]>;
+
+const ReplayLineSvg: React.FC = () => (
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+    <path d="M3.5 6a5 5 0 1 1 .1 4.3M3.5 6V2.7M3.5 6h3.3" stroke="currentColor" strokeWidth="1.45" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
 
 const PLAY_RING_RADIUS = 20;
 const PLAY_RING_CIRCUMFERENCE = 2 * Math.PI * PLAY_RING_RADIUS;
@@ -67,6 +90,23 @@ const PauseBarsSvg: React.FC = () => (
   >
     <rect x="6" y="5" width="4.2" height="14" rx="1.4" />
     <rect x="13.8" y="5" width="4.2" height="14" rx="1.4" />
+  </svg>
+);
+
+const AmbienceWaveSvg: React.FC<{ active: boolean }> = ({ active }) => (
+  <svg
+    width="14"
+    height="14"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.9"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+  >
+    <path d="M2 12h2.5l2-5 3 10 3-8 2.5 5 2-2H22" />
+    {!active && <path d="M4 4 20 20" />}
   </svg>
 );
 
@@ -122,13 +162,18 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   totalExamples = 1,
   showInActionBadge = false,
 }) => {
-  const ui = UI_STRINGS[lang];
+  const ui = useLessonWording(lang);
   const warm = useSpeechIntent();
   const turns = block.turns;
+  const [replayLabel, previousLabel, nextLabel, linesLabel, transcriptLabel, unavailableLabel,
+    loadingLabel, messagesLabel, pauseLabel, continueLabel, audioUnavailableLabel] = captionLabels[lang];
 
   const [status, setStatus] = useState<PlaybackStatus>('idle');
-  const [currentTurnIdx, setCurrentTurnIdx] = useState<number>(0);
+  // Deep links have a real caption target from the first render, before the stage loads.
+  const initialLineIndex = () => Math.max(0, turns.findIndex((turn) => turn.id === highlightedLineId));
+  const [currentTurnIdx, setCurrentTurnIdx] = useState(initialLineIndex);
   const [isSpeechActive, setIsSpeechActive] = useState<boolean>(false);
+  const [audioUnavailable, setAudioUnavailable] = useState(false);
   const [sentenceIndex, setSentenceIndex] = useState(0);
   const liveTurnRef = useRef(0);
   const syncBarRef = useRef<HTMLSpanElement>(null);
@@ -136,16 +181,57 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   const ringRef = useRef<SVGCircleElement>(null);
   const [mount3DStage, setMount3DStage] = useState(false);
   const [stageReady, setStageReady] = useState(false);
+  const [stageUnavailable, setStageUnavailable] = useState(false);
+  const handleStageReady = useCallback((ready: boolean) => {
+    setStageReady(ready);
+    if (ready) setStageUnavailable(false);
+  }, []);
+  const handleStageError = useCallback(() => {
+    setStageReady(false);
+    setStageUnavailable(true);
+  }, []);
   const [actorAnchors, setActorAnchors] = useState<
     Record<string, ActorScreenAnchor3D>
   >({});
   const sceneWorldRef = useRef<HTMLDivElement>(null);
   const textMessage = isTextMessageScene(block.id);
   const use3DStage = !textMessage && mount3DStage && stageReady;
+  const [ambienceEnabled, setAmbienceEnabled] = useSceneAmbienceEnabled();
+  const recordingGroup = useMemo(() => groupForSocialRecording(block.id), [block.id]);
+  const [ambienceUrl, setAmbienceUrl] = useState<string | null>(() =>
+    !textMessage && recordingGroup ? recordedSceneAmbienceUrl(recordingGroup, block.id) : null
+  );
+  const ambienceUrlRef = useRef<string | null>(ambienceUrl);
+  ambienceUrlRef.current = ambienceUrl;
+
+  useEffect(() => {
+    if (textMessage || !recordingGroup) {
+      setAmbienceUrl(null);
+      return;
+    }
+    let cancelled = false;
+    const cached = recordedSceneAmbienceUrl(recordingGroup, block.id);
+    setAmbienceUrl(cached);
+    if (!cached) {
+      void loadRecordingGroup(recordingGroup).then(() => {
+        if (cancelled) return;
+        setAmbienceUrl(recordedSceneAmbienceUrl(recordingGroup, block.id));
+      });
+    }
+    return () => {
+      cancelled = true;
+    };
+  }, [block.id, recordingGroup, textMessage]);
+
+  useEffect(() => {
+    if (ambienceUrl && ambienceEnabled) {
+      preloadSceneAmbience(ambienceUrl);
+    }
+  }, [ambienceUrl, ambienceEnabled]);
 
   // Load only each conversation's opening line with the lesson. As soon as
   // playback starts, its slot can be used to buffer the next speaker.
-  const [warmTurnIdx, setWarmTurnIdx] = useState(0);
+  const [warmTurnIdx, setWarmTurnIdx] = useState(initialLineIndex);
   const warmTurn = turns[warmTurnIdx] ?? turns[0];
   useEffect(() => {
     if (warmTurn) return prepareRecordedSpeech(warmTurn.id, warmTurn.spokenText);
@@ -153,8 +239,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
   useEffect(() => {
     const scene = sceneWorldRef.current;
-    // Only the shared renderer should create a WebGL context.
-    if (textMessage || !scene || typeof window.WebGL2RenderingContext === 'undefined') return;
+    if (textMessage || !scene) return;
     if (typeof IntersectionObserver === 'undefined') {
       setMount3DStage(true);
       return;
@@ -246,6 +331,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       playSessionRef.current += 1;
       clearTimers();
       stopSpeech();
+      stopSceneAmbience();
     };
   }, [clearTimers]);
 
@@ -254,9 +340,11 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     playSessionRef.current += 1;
     clearTimers();
     stopSpeech();
+    stopSceneAmbience();
     setIsSpeechActive(false);
     resetTurn();
     setStatus('idle');
+    setAudioUnavailable(false);
     setCurrentTurnIdx(0);
     setWarmTurnIdx(0);
     resumeAtRef.current = 0;
@@ -273,33 +361,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     }
   }, [highlightedLineId, turns]);
 
-  // Group characters on left & right sides of the environment
-  const { leftActors, rightActors } = useMemo(() => {
-    const map = new Map<string, StageActor>();
-    turns.forEach((t) => {
-      const k = `${t.speakerIndex}:${t.who}`;
-      if (!map.has(k) && map.size < 3) {
-        map.set(k, {
-          key: k,
-          who: t.who,
-          avatar: t.avatar,
-          speakerIndex: t.speakerIndex,
-          side: t.side,
-        });
-      }
-    });
-    const all = Array.from(map.values());
-    const left = all.filter((a) => a.side === 'left');
-    const right = all.filter((a) => a.side === 'right');
-    if (left.length === 0 && right.length >= 2) {
-      const moved = right.shift()!;
-      left.push({ ...moved, side: 'left' });
-    } else if (right.length === 0 && left.length >= 2) {
-      const moved = left.pop()!;
-      right.push({ ...moved, side: 'right' });
-    }
-    return { leftActors: left, rightActors: right };
-  }, [turns]);
+  const { leftActors, rightActors } = useMemo(() => conversationStageActors(turns), [turns]);
 
   /**
    * The progress controls follow the audio clock after playback begins.
@@ -377,6 +439,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
       const turn = turns[turnIdx];
       if (!turn) return;
+      setAudioUnavailable(false);
 
       const finish = () => {
         if (playSessionRef.current !== token) return;
@@ -395,7 +458,11 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
           startLiveSyncLoop(turnIdx, token, false);
         },
         onEnd: finish,
-        onError: finish,
+        onError: () => {
+          if (playSessionRef.current !== token) return;
+          setAudioUnavailable(true);
+          finish();
+        },
         onCancel: finish,
       });
     },
@@ -411,6 +478,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       resetTurn();
 
       if (startIdx >= turns.length) {
+        stopSceneAmbience();
         setStatus('completed');
         paintRing(0);
         return;
@@ -424,6 +492,9 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
       setCurrentTurnIdx(startIdx);
       setStatus('playing');
+      if (ambienceUrlRef.current) {
+        startSceneAmbience(ambienceUrlRef.current);
+      }
 
       const sessionToken = playSessionRef.current + 1;
       playSessionRef.current = sessionToken;
@@ -446,6 +517,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
             runFromTurn(startIdx + 1);
           }, 220);
         } else {
+          stopSceneAmbience();
           paintRing(1);
           setStatus('completed');
           if (typeof window !== 'undefined') {
@@ -464,17 +536,23 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
         speakerIndex: turn.speakerIndex,
         onStart: () => {
           if (playSessionRef.current !== sessionToken) return;
+          setAudioUnavailable(false);
           setIsSpeechActive(true);
           setWarmTurnIdx((startIdx + 1) % turns.length);
           startLiveSyncLoop(startIdx, sessionToken, true);
         },
         onEnd: handleTurnFinished,
-        onError: handleTurnFinished,
+        onError: () => {
+          if (playSessionRef.current !== sessionToken) return;
+          setAudioUnavailable(true);
+          handleTurnFinished();
+        },
         onCancel: () => {
           // Another player took the shared audio channel. Stop animating
           // this speaker and make their interrupted turn ready to retry.
           if (playSessionRef.current !== sessionToken) return;
           clearTimers();
+          stopSceneAmbience();
           setStatus('paused');
           setWarmTurnIdx(startIdx);
           setIsSpeechActive(false);
@@ -497,6 +575,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     playSessionRef.current += 1;
     clearTimers();
     stopSpeech();
+    stopSceneAmbience();
     setIsSpeechActive(false);
     resetTurn();
     setStatus('paused');
@@ -513,6 +592,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       runFromTurn(currentTurnIdx, resumeAt);
       return;
     }
+    setAudioUnavailable(false);
     paintRing(0.01);
     runFromTurn(0);
   }, [status, pausePlayback, currentTurnIdx, runFromTurn, paintRing]);
@@ -523,6 +603,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       playSessionRef.current += 1;
       clearTimers();
       stopSpeech();
+      stopSceneAmbience();
       resumeAtRef.current = 0;
       setCurrentTurnIdx(targetIdx);
       const nextProgress = turnRanges[targetIdx]?.start ?? 0;
@@ -608,13 +689,12 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   );
 
   const activeTurn = turns[currentTurnIdx] ?? turns[0]!;
-  const isBubblePointingRight = activeTurn?.side === 'right';
   const activeTurnMeaning =
     lang !== 'en' && activeTurn?.meaning
       ? resolveText(activeTurn.meaning, lang)
       : '';
 
-  const getActorPose = (actor: StageActor): CharacterPose => {
+  const getActorPose = (actor: { who: string }): CharacterPose => {
     const isCurrentSpeaker = activeTurn?.who === actor.who;
     if (!isCurrentSpeaker) return 'idle';
     const lowerEn = (activeTurn?.en ?? '').toLowerCase();
@@ -651,37 +731,6 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     [rightActors, activeTurn]
   );
 
-  // Resolve exact 3D-projected screen anchor for active speaker's chat bubble & tail
-  const activeStageActor = useMemo(
-    () =>
-      [...leftActors, ...rightActors].find((a) => a.who === activeTurn?.who),
-    [leftActors, rightActors, activeTurn]
-  );
-
-  const bubbleStyle = useMemo(() => {
-    if (!use3DStage) return undefined;
-    const anchor = activeStageActor
-      ? actorAnchors[activeStageActor.key]
-      : undefined;
-    const rawHeadX = anchor?.headXPct ?? (isBubblePointingRight ? 61.5 : 38.5);
-    const rawHeadTopY = anchor?.headTopYPct ?? 27.5;
-    // In asymmetric standing+seated scenes, clear the tallest head on stage so a
-    // seated speaker's wide bubble never overlaps a standing partner's face.
-    const allHeadTops = Object.values(actorAnchors).map((a) => a.headTopYPct);
-    const tallestHeadTopY =
-      allHeadTops.length > 0 ? Math.min(...allHeadTops) : rawHeadTopY;
-    const effectiveHeadTopY = Math.min(rawHeadTopY, tallestHeadTopY + 1.2);
-
-    // Sub-pixel invariant tail formula: left = headX%, translateX(-bias%), tail left = bias%
-    const clampedX = Math.max(18, Math.min(82, rawHeadX));
-    const bottomPct = Math.max(61, Math.min(79, 100 - effectiveHeadTopY + 3.5));
-
-    return {
-      '--pia-bubble-x': `${clampedX}%`,
-      '--pia-bubble-bottom': `${bottomPct}%`,
-    } as React.CSSProperties;
-  }, [use3DStage, activeStageActor, actorAnchors, isBubblePointingRight]);
-
   // Sentence-level active spoken focus when a turn spans multiple sentences
   const bubbleSentences = useMemo(
     () => splitSentencesForBubble(activeTurn?.en ?? ''),
@@ -690,11 +739,90 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
   const activeSentenceIdx = isSpeechActive && bubbleSentences.length > 1 ? sentenceIndex : -1;
 
-  const playBtnTitle = isPlaying
-    ? 'Pause'
-    : status === 'paused'
-      ? 'Continue'
-      : ui.playAll;
+  const playBtnTitle = isPlaying ? pauseLabel : status === 'paused' ? continueLabel : ui.playAll;
+
+  const lineStepper = turns.length > 1 && (
+    <div
+      className="pia-floating-stepper"
+      role="group"
+      aria-label={linesLabel}
+      lang={lang}
+    >
+      <button
+        type="button"
+        className="pia-step-arrow"
+        disabled={currentTurnIdx === 0}
+        onClick={() => handleStepToTurn(currentTurnIdx - 1)}
+        aria-label={previousLabel}
+      >
+        <svg
+          width="14"
+          height="14"
+          viewBox="0 0 16 16"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M10 3.5 5.5 8 10 12.5"
+            stroke="currentColor"
+            strokeWidth="1.9"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      </button>
+      <span className="pia-step-count">
+        {currentTurnIdx + 1} / {turns.length}
+      </span>
+      <button
+        type="button"
+        className="pia-step-arrow"
+        disabled={currentTurnIdx >= turns.length - 1}
+        onClick={() => handleStepToTurn(currentTurnIdx + 1)}
+        aria-label={nextLabel}
+      >
+        <svg
+          width="14"
+          height="14"
+          viewBox="0 0 16 16"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M6 3.5 10.5 8 6 12.5"
+            stroke="currentColor"
+            strokeWidth="1.9"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      </button>
+    </div>
+  );
+
+  const captionId = `pia-caption-${block.id}`;
+  const captionDescription = `${captionId}-en${activeTurnMeaning ? ` ${captionId}-meaning` : ''}`;
+  const renderTranscript = (messages = false) => (
+    <div className={`pia-dialogue${messages ? ' pia-message-thread' : ''}`}
+      aria-label={messages ? messagesLabel : undefined}>
+      {turns.map((turn, index) => {
+        const current = turn === activeTurn;
+        return (
+          <button key={turn.id} type="button" className="pia-dialogue-turn"
+            {...warm(turn.id, turn.spokenText)}
+            data-side={messages ? turn.side : undefined}
+            aria-current={current ? 'true' : undefined}
+            onClick={current ? handleReplayCurrentLine : () => handleStepToTurn(index)}>
+            <span className="pia-dialogue-speaker" lang="en">{turn.who}</span>
+            <span className="pia-bubble-lines" lang="en">
+              <span>{current ? renderSubtleHighlights(turn.en, turn.highlights) : turn.en}</span>
+            </span>
+            <PlayOrSpeakerSvg />
+          </button>
+        );
+      })}
+    </div>
+  );
 
   return (
     <article
@@ -703,6 +831,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       onKeyDown={handleCardKeyDown}
       data-example-variant={showExampleBadge ? exampleVariant : undefined}
       className="ar-v3-conversation pia-player"
+      data-cinema-caption={textMessage ? 'messages' : 'scene'}
       aria-label={titleText}
     >
       {/* Hidden deep-link anchors so StudyLessonView line scrolling always resolves */}
@@ -730,62 +859,24 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
         </div>
 
         <div className="pia-controls">
-          {turns.length > 1 && (
-            <div
-              className="pia-floating-stepper"
-              role="group"
-              aria-label="Conversation lines"
+          {!textMessage && ambienceUrl && (
+            <button
+              type="button"
+              className={`pia-ambience-toggle${ambienceEnabled ? ' is-on' : ''}`}
+              aria-pressed={ambienceEnabled}
+              aria-label={lang === 'ja' ? 'シーン環境音' : 'Scene ambience'}
+              title={
+                lang === 'ja'
+                  ? `シーン環境音: ${ambienceEnabled ? 'オン' : 'オフ'}`
+                  : `Scene ambience: ${ambienceEnabled ? 'On' : 'Off'}`
+              }
+              onClick={() => setAmbienceEnabled(!ambienceEnabled)}
             >
-              <button
-                type="button"
-                className="pia-step-arrow"
-                disabled={currentTurnIdx === 0}
-                onClick={() => handleStepToTurn(currentTurnIdx - 1)}
-                aria-label="Previous line"
-              >
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M10 3.5 5.5 8 10 12.5"
-                    stroke="currentColor"
-                    strokeWidth="1.9"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-              </button>
-              <span className="pia-step-count">
-                {currentTurnIdx + 1} / {turns.length}
+              <AmbienceWaveSvg active={ambienceEnabled} />
+              <span className="pia-ambience-label">
+                {lang === 'ja' ? '環境音' : 'Ambience'}
               </span>
-              <button
-                type="button"
-                className="pia-step-arrow"
-                disabled={currentTurnIdx >= turns.length - 1}
-                onClick={() => handleStepToTurn(currentTurnIdx + 1)}
-                aria-label="Next line"
-              >
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M6 3.5 10.5 8 6 12.5"
-                    stroke="currentColor"
-                    strokeWidth="1.9"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-              </button>
-            </div>
+            </button>
           )}
           <button
             type="button"
@@ -822,15 +913,15 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
         </div>
       </div>
 
-      {/* Keep the player's footprint and its audio clock stable while WebGL starts. */}
+      {/* Reserve the frame while the original scene renderer loads. The caption never remounts. */}
       <div
         ref={sceneWorldRef}
-        className={`pia-scene-world${textMessage ? ' is-text-message' : use3DStage ? ' is-stage-3d' : ' is-stage-pending'}`}
+        className={`pia-scene-world${textMessage ? ' is-text-message' : stageUnavailable ? ' is-stage-unavailable' : use3DStage ? ' is-stage-3d' : ' is-stage-pending'}`}
         data-backdrop-theme={backdropTheme}
       >
         {!textMessage && mount3DStage && (
           <Suspense fallback={null}>
-            <LazyStage3DWorld
+            <LazyLittlePrinceStage
               blockId={block.id}
               backdropTheme={backdropTheme}
               titleText={sceneTitleEn}
@@ -842,7 +933,8 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
               isSpeechActive={isSpeechActive}
               turnProgressRef={liveTurnRef}
               onActorAnchors={setActorAnchors}
-              onReadyChange={setStageReady}
+              onReadyChange={handleStageReady}
+              onLoadError={handleStageError}
             />
           </Suspense>
         )}
@@ -852,9 +944,13 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
             {actors.map((actor) => {
               const isCurrent = activeTurn?.who === actor.who;
               const anchor = actorAnchors[actor.key];
-              const x = anchor && (side
-                ? Math.max(63, Math.min(85, anchor.footXPct + 1.8))
-                : Math.min(37, Math.max(15, anchor.footXPct - 1.8)));
+              const x = anchor && (actors.length > 1
+                ? (side
+                    ? Math.max(46, Math.min(88, anchor.footXPct))
+                    : Math.min(54, Math.max(12, anchor.footXPct)))
+                : (side
+                    ? Math.max(63, Math.min(85, anchor.footXPct + 1.8))
+                    : Math.min(37, Math.max(15, anchor.footXPct - 1.8))));
               return (
                 <button
                   key={actor.key}
@@ -876,102 +972,70 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
           </div>
         ))}
 
-        {/* A playable transcript is the entire experience on devices without WebGL. */}
-        {!use3DStage && (
-          <div className={`pia-dialogue${textMessage ? ' pia-message-thread' : ''}`}>
-            {turns.map((turn, index) => {
-              const current = turn === activeTurn;
-              return (
-                <button
-                  key={turn.id}
-                  id={current ? `line-${turn.id}` : undefined}
-                  type="button"
-                  className="pia-dialogue-turn"
-                  {...warm(turn.id, turn.spokenText)}
-                  data-side={textMessage ? turn.side : undefined}
-                  aria-current={current ? 'true' : undefined}
-                  onClick={current ? handleReplayCurrentLine : () => handleStepToTurn(index)}
-                >
-                  <span className="pia-dialogue-speaker" lang="en">{turn.who}</span>
-                  <span className="pia-bubble-lines">
-                    <span lang="en">{current ? renderSubtleHighlights(turn.en, turn.highlights) : turn.en}</span>
-                    {current && activeTurnMeaning && (
-                      <span className="pia-bubble-translation" lang={lang}>{activeTurnMeaning}</span>
-                    )}
-                  </span>
-                  {current && isSpeechActive ? (
-                    <span className="pia-voice-wave" aria-hidden="true"><i /><i /><i /></span>
-                  ) : <PlayOrSpeakerSvg />}
-                </button>
-              );
-            })}
+        {textMessage ? renderTranscript(true) : stageUnavailable ? (
+          <p className="pia-scene-notice" role="status">{unavailableLabel}</p>
+        ) : !use3DStage ? (
+          <div className="pia-scene-placeholder" role="img" aria-label={loadingLabel}>
+            <svg viewBox="0 0 24 24" width="25" height="25" fill="none" aria-hidden="true">
+              <rect x="2.75" y="4.5" width="18.5" height="15" rx="2" stroke="currentColor" strokeWidth="1.3" />
+              <path d="m5.5 16 4.8-4.5 3.6 3 2.4-2.1 2.2 2.3" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
           </div>
-        )}
-
-        {/* 3D-Head-Anchored Speech Bubble with Live Voice Sync */}
-        {use3DStage && activeTurn && (
-          <div className="pia-stage-bubble-zone" style={bubbleStyle}>
-            <button
-              key={activeTurn.id || currentTurnIdx}
-              id={`line-${activeTurn.id}`}
-              type="button"
-              className={`pia-stage-bubble${
-                isSpeechActive ? ' is-speaking-now' : ''
-              }${highlightedLineId === activeTurn.id ? ' is-focused-line' : ''}`}
-              onClick={handleReplayCurrentLine}
-              aria-label={`${activeTurn.who}: ${activeTurn.en}`}
-            >
-              <svg className="pia-bubble-tail" viewBox="0 0 24 14" aria-hidden="true">
-                <polygon points="3,0 21,0 12,13" className="pia-tail-fill" />
-                <polyline points="3.5,0.5 12,13 20.5,0.5" className="pia-tail-stroke" />
-              </svg>
-
-              <span className="pia-bubble-body-row">
-                <span className="pia-bubble-lines" lang="en">
-                  {bubbleSentences.map((sentence, sIdx) => {
-                    const isDimmed =
-                      activeSentenceIdx >= 0 && activeSentenceIdx !== sIdx;
-                    return (
-                      <span
-                        key={sIdx}
-                        className={`pia-bubble-sentence${
-                          isDimmed ? ' is-sentence-muted' : ''
-                        }`}
-                      >
-                        {renderSubtleHighlights(sentence, activeTurn.highlights)}
-                      </span>
-                    );
-                  })}
-                </span>
-
-                {isSpeechActive && (
-                  <span className="pia-voice-wave" aria-hidden="true">
-                    <i />
-                    <i />
-                    <i />
-                  </span>
-                )}
-              </span>
-
-              {activeTurnMeaning && (
-                <span className="pia-bubble-translation">
-                  {activeTurnMeaning}
-                </span>
-              )}
-
-              {isSpeechActive && (
-                <span
-                  ref={syncBarRef}
-                  className="pia-bubble-sync-bar"
-                  style={{ transform: 'scaleX(0.04)' }}
-                  aria-hidden="true"
-                />
-              )}
-            </button>
-          </div>
-        )}
+        ) : null}
       </div>
 
+      {activeTurn && (
+        <div className="pia-caption-dock">
+          <button
+            id={`line-${activeTurn.id}`}
+            type="button"
+            className={`pia-cinema-caption${isSpeechActive ? ' is-speaking-now' : ''}${highlightedLineId === activeTurn.id ? ' is-focused-line' : ''}`}
+            data-speaker-side={activeTurn.side}
+            aria-labelledby={`${captionId}-replay ${captionId}-speaker`}
+            aria-describedby={captionDescription}
+            {...warm(activeTurn.id, activeTurn.spokenText)}
+            onClick={handleReplayCurrentLine}
+          >
+            <span className="pia-caption-speaker" id={`${captionId}-speaker`} lang="en">{activeTurn.who}</span>
+            <span className="pia-caption-replay" id={`${captionId}-replay`} lang={lang}>
+              <ReplayLineSvg /><span className="pia-caption-replay-copy">{replayLabel}</span>
+            </span>
+            <span className="pia-caption-english" id={`${captionId}-en`} lang="en">
+              {bubbleSentences.map((sentence, index) => (
+                <React.Fragment key={index}>
+                  {index > 0 && ' '}
+                  <span className={index === activeSentenceIdx ? 'is-current-sentence' : undefined}>
+                    {renderSubtleHighlights(sentence, activeTurn.highlights)}
+                  </span>
+                </React.Fragment>
+              ))}
+            </span>
+            {activeTurnMeaning && (
+              <span className="pia-caption-meaning" id={`${captionId}-meaning`} lang={lang}>
+                {activeTurnMeaning}
+              </span>
+            )}
+            {isSpeechActive && (
+              <span ref={syncBarRef} className="pia-caption-progress"
+                style={{ transform: 'scaleX(0.04)' }} aria-hidden="true" />
+            )}
+          </button>
+          {lineStepper}
+        </div>
+      )}
+
+      {audioUnavailable && <p className="pia-caption-audio-notice" role="status">{audioUnavailableLabel}</p>}
+      {!textMessage && (
+        <details className="pia-caption-transcript">
+          <summary>
+            <span>{transcriptLabel}</span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="m4 6 4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+            </svg>
+          </summary>
+          {renderTranscript()}
+        </details>
+      )}
       {noteText && (
         <p className="pia-clean-note">
           <strong>{ui.noteLabel}:</strong> {renderRichInline(noteText)}

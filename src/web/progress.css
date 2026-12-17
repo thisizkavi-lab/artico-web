@@ -27,7 +27,7 @@
   border-radius: 14px; padding: 11px 18px; font-size: 15px; line-height: 1.4; font-weight: 680;
   text-align: center; min-height: 44px;
 }
-.pl-page .pl-primary { background: var(--brand); color: white; border-radius: 24px; padding-inline: 24px; }
+.pl-page .pl-primary { background: var(--brand); color: var(--on-brand); border-radius: 24px; padding-inline: 24px; }
 .pl-page .pl-primary:not(:disabled):hover { background: var(--path-link); }
 .pl-page .pl-secondary { border: 1px solid var(--path-hairline); background: var(--surface); color: var(--path-link); }
 .pl-page .pl-secondary:is(:hover,[aria-pressed=true]) { background: var(--surface-strong); border-color: var(--brand); }
@@ -45,7 +45,7 @@
   background: var(--path-track); width: 24px; height: 24px; flex: none;
 }
 .pl-steps button[aria-current] { color: var(--brand); border-color: var(--brand); }
-.pl-steps button[aria-current] span { color: #fff; background: var(--brand); }
+.pl-steps button[aria-current] span { color: var(--on-brand); background: var(--brand); }
 .pl-page .pl-box,.pl-preview,.pl-question,.pl-today {
   margin-top: 18px; min-width: 0;
   padding: clamp(20px,2.4vw,28px); background: var(--surface); border: 1px solid var(--path-hairline);

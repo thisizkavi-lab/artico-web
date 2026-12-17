@@ -7,6 +7,8 @@ import { ORIENTATION_RESPONSE_KEY, parseOrientationAnswers } from './orientation
 import { PLAN_RESPONSE_KEY, readStudyPlan } from './studyPlan'
 import { CALENDAR_RESPONSE_KEY, readCalendarSchedule } from './calendarSchedule'
 import { CHECKIN_RESPONSE_KEY, checkinOptions, parseCheckins, saveCheckin } from './progressCheckin'
+import { resumePath } from './social-fluency/lib/resume.js'
+import { isGuidePath } from './learning'
 import { useLearnerStore } from './social-fluency/lib/store'
 import {
   PLAN_KEY, dayKey, duePhrases, endOfPlan, estimate, initialPlan, pad, readPlan,
@@ -110,7 +112,18 @@ function Dashboard({learning,update,plan,save,edit,w,lang,today,review}) {
   </>
 }
 
-export default function Progress({learning,update}) {
+function HomeReview({learning, today, lang, t, w}) {
+  const practice = useLearnerStore()
+  // Keep the queue stable while rating a phrase changes its next due date.
+  const [ids] = useState(() => duePhrases(readReviews(), practice, learning.saved, today).slice(0, 10))
+  const finish = () => { window.location.hash = '/home' }
+  return <div className="pl-page" lang={lang}>
+    {ids.length ? <Recall {...{ids,today,lang,t,finish}} w={{ ...w, back: t('Home'), plan: t('Home') }} />
+      : <a className="pl-link" href="#/home"><Glyph name="back"/>{t('Home')}</a>}
+  </div>
+}
+
+export default function Progress({learning,update,reviewDue}) {
   const {language,activeLanguage:lang,t} = useLanguage()
   const w = words(lang)
   const [today,setToday] = useState(dayKey)
@@ -122,6 +135,7 @@ export default function Progress({learning,update}) {
     window.addEventListener('focus',tick)
     return ()=>{clearInterval(interval);window.removeEventListener('focus',tick)}
   },[])
+  if (reviewDue) return <HomeReview {...{learning,today,lang,t,w}} />
   const responses = learning.responses ?? {}
   const plan = readPlan(responses[PLAN_KEY])
   const routine = readStudyPlan(responses[PLAN_RESPONSE_KEY])
@@ -144,7 +158,7 @@ export default function Progress({learning,update}) {
       : <Dashboard {...{learning,update,plan,save,w,lang,today}} edit={()=>{setEditing(true);top()}}
           review={data=>{setRound(data);top()}}/>}
     {!round && <div className="pl-links">
-      {learning.last && resume && <a className="aw-progress-resume" href={'#'+learning.last}>
+      {learning.last && !isGuidePath(learning.last) && resume && <a className="aw-progress-resume" href={'#'+resumePath(learning.last)}>
         <Glyph name="play"/>{resume}<Glyph name="chevronRight"/></a>}
       <a href="#/saved"><Glyph name="save"/>{t('Saved phrases')} · {learning.saved.length}<Glyph name="chevronRight"/></a>
       <a href="#/foundation/orientation/practice"><Glyph name="book"/>{w.self}<Glyph name="chevronRight"/></a>

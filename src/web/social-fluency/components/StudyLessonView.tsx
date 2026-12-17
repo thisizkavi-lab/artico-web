@@ -5,9 +5,12 @@ import type {
   StudyBlock,
   SupportLang,
 } from '../types/course';
-import { resolveText, UI_STRINGS } from '../lib/i18n';
+import { resolveText } from '../lib/i18n';
+import { useLessonWording } from '../lib/socialWording';
+import { studyPlace, trackStudy } from '../lib/resume.js';
 import { stopSpeech } from '../lib/speech';
 import { SpotArtwork } from './SpotArtwork';
+import { CoffeeShopMenu } from './study/cafe/CoffeeShopMenu';
 import {
   ConversationCard,
   GuideCalloutCard,
@@ -262,14 +265,21 @@ export const StudyLessonView: React.FC<StudyLessonViewProps> = ({
   focusedLineId,
   onVisited,
 }) => {
-  const ui = UI_STRINGS[lang];
+  const ui = useLessonWording(lang);
   const onVisitedRef = useRef(onVisited);
   onVisitedRef.current = onVisited;
 
+  const studyRoot = useRef<HTMLDivElement>(null);
+  const [place] = useState(() => focusedLineId ? null : studyPlace(lesson.lessonNumber));
   const resolvedLineId = useMemo(
-    () => resolveStudyLineId(lesson, focusedLineId),
-    [lesson, focusedLineId]
+    () => resolveStudyLineId(lesson, focusedLineId || place?.line),
+    [lesson, focusedLineId, place]
   );
+  React.useLayoutEffect(() => {
+    if (studyRoot.current) {
+      return trackStudy(studyRoot.current, lesson.lessonNumber, focusedLineId, place);
+    }
+  }, [lesson.lessonNumber, focusedLineId, place]);
 
   const [highlightedLineId, setHighlightedLineId] = useState<string | null>(
     resolvedLineId
@@ -291,7 +301,7 @@ export const StudyLessonView: React.FC<StudyLessonViewProps> = ({
 
     setHighlightedLineId(resolvedLineId);
 
-    const frameId = window.requestAnimationFrame(() => {
+    const frameId = focusedLineId && window.requestAnimationFrame(() => {
       const directEl = document.getElementById(`line-${resolvedLineId}`);
       if (directEl) {
         directEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -309,13 +319,13 @@ export const StudyLessonView: React.FC<StudyLessonViewProps> = ({
     }, 4500);
 
     return () => {
-      window.cancelAnimationFrame(frameId);
+      if (frameId) window.cancelAnimationFrame(frameId);
       window.clearTimeout(clearTimer);
     };
-  }, [lesson, resolvedLineId]);
+  }, [lesson, resolvedLineId, focusedLineId]);
 
   return (
-    <div className="ip-reading ar-page ar-compact-study-notes">
+    <div ref={studyRoot} className="ip-reading ar-page ar-compact-study-notes">
       <SectionZeroSurface sectionZero={lesson.sectionZero} lang={lang} />
 
       {lesson.sections.map((sec, idx) => {
@@ -435,9 +445,10 @@ export const StudyLessonView: React.FC<StudyLessonViewProps> = ({
                         hideTitle={singleBlock}
                       />
                     );
-                  case 'vocab-prep':
+                  case 'vocab-prep': {
+                    const Prep = block.id === 'l42-vocab-prep' ? CoffeeShopMenu : VocabPrepCard;
                     return (
-                      <VocabPrepCard
+                      <Prep
                         key={block.id}
                         block={block}
                         lang={lang}
@@ -445,6 +456,7 @@ export const StudyLessonView: React.FC<StudyLessonViewProps> = ({
                         hideTitle={singleBlock || hideSubheading}
                       />
                     );
+                  }
                   case 'conversation': {
                     const currentIdx = convCounter;
                     convCounter += 1;

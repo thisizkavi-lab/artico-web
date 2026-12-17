@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 144" fill="none" stroke="#1E2A3B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="100" cy="127" rx="72" ry="7" fill="#EAE3D5" stroke="none"/>
+  <defs>
+    <path id="bag" d="M72 32h77l12 86-80 5-19-10Z"/>
+    <clipPath id="clip"><use href="#bag"/></clipPath>
+  </defs>
+  <path d="M91 39c0-38 30-38 30 0" stroke-width="6"/>
+  <path d="M91 39c0-38 30-38 30 0" stroke="#C88446" stroke-width="2.6"/>
+  <use href="#bag" fill="#E2B579"/>
+  <g clip-path="url(#clip)" stroke="none">
+    <path d="m72 31 13 91-28-5Z" fill="#AE743E"/>
+    <path d="M72 31h74l-67 79Z" fill="#EEC28B"/>
+    <path d="m76 35 12 86" stroke="#FFF0C6" stroke-width="3"/>
+  </g>
+  <use href="#bag"/>
+  <path d="M106 42c-4-42 26-42 26-1" stroke-width="6"/>
+  <path d="M106 42c-4-42 26-42 26-1" stroke="#D19959" stroke-width="2.5"/>
+  <g transform="translate(63,126)">
+    <path d="M-26-73h52l-7 68c-1 7-37 7-38 0Z" fill="#FFF9ED"/>
+    <path d="m14-72-4 69 7-3 7-66" fill="#E6D8C2" stroke="none"/>
+    <path d="M-25-56q25 6 50 0l-4 33q-21 6-42 0Z" fill="#3B8C6E"/>
+    <path d="M-12-48v14" stroke="#95D2B7" stroke-width="4"/>
+    <path d="M-28-73l3-9h50l3 9Z" fill="#304352"/>
+    <rect x="-31" y="-75" width="62" height="7" rx="3" fill="#4B6578"/>
+  </g>
+</svg>

@@ -1,0 +1,179 @@
+/* Two shelves of course covers. The art is kept on colored paper even in Ink. */
+.ag-gallery {
+  display: grid;
+  gap: clamp(24px, 3.5cqi, 36px);
+}
+.ag-group > h2 {
+  margin: 0 0 12px 2px;
+  color: var(--ink);
+  font: inherit;
+  font-size: clamp(18px, 2.25cqi, 21px);
+  font-weight: 690;
+  line-height: 1.3;
+}
+.ag-group ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: clamp(12px, 1.65cqi, 18px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ag-expression ul { grid-template-columns: repeat(3, minmax(0,1fr)); }
+.ag-cover {
+  display: grid;
+  height: 100%;
+  grid-template-columns: minmax(0,1fr) auto;
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  gap: 15px 6px;
+  padding: 7px 7px 18px;
+  border-radius: var(--path-radius);
+  color: var(--ink);
+  border: 1px solid var(--path-hairline);
+  background: var(--surface);
+  box-shadow: var(--path-shadow);
+  text-decoration: none;
+}
+.ag-cover h3 {
+  padding-left: clamp(6px, 1cqi, 12px);
+  font: inherit;
+  font-size: clamp(17px, 2.23cqi, 22px);
+  font-weight: 740;
+  line-height: 1.23;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.ag-cover h3:lang(en) { letter-spacing: -.024em; }
+.ag-cover > svg { margin: 2px 6px 0 0; color: var(--path-link); }
+.ag-art {
+  grid-column: 1/-1;
+  display: grid; place-items: center;
+  width: 100%; height: clamp(124px, 16cqi, 164px);
+  border-radius: calc(var(--path-radius) - 7px);
+  background: var(--ag-stock);
+}
+.ag-cover[data-course=tests] { --ag-stock: #b7d4ff; --ag-start: 0s; }
+.ag-cover[data-course=interviews] { --ag-stock: #ffd49d; --ag-start: .38s; }
+.ag-cover[data-course=presentations] { --ag-stock: #b5e6d3; --ag-start: .76s; }
+.ag-cover[data-course=academic] { --ag-stock: #dad0fc; --ag-start: 1.14s; }
+.ag-cover[data-course=writing] { --ag-stock: #ffbda9; --ag-start: 1.52s; }
+.ag-cover[data-course=reading] { --ag-stock: #ffe09a; --ag-start: 1.9s; }
+.ag-cover[data-course=ideas] { --ag-stock: #b0dce9; --ag-start: 2.28s; }
+.ag-scene { display: block; width: 100%; height: 100%; min-height: 0; }
+.aw-app .ag-cover:is(:hover,:focus-visible) {
+  filter: none;
+  color: var(--path-link);
+  border-color: var(--path-link);
+}
+.ag-cover:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+@container (min-width: 725px) and (max-width: 790px) {
+  .ag-cover > svg { width: 18px; margin-right: 3px; }
+  .ag-cover h3 { padding-left: 4px; }
+}
+@container (min-width: 565px) and (max-width: 724px) {
+  .ag-work ul { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@container (max-width: 564px) {
+  .ag-group ul { grid-template-columns: minmax(0,1fr); gap: 11px; }
+  .ag-cover {
+    grid-template-columns: minmax(0,37%) minmax(0,1fr) auto;
+    grid-template-rows: auto; align-items: center;
+    gap: clamp(8px, 3.5cqi, 18px);
+    padding: 6px;
+  }
+  .ag-art { grid-column: auto; height: clamp(82px, 25cqi, 111px); }
+  .ag-cover > svg { width: 19px; margin: 0 5px 0 0; }
+  .ag-cover h3 { padding-left: 0; font-size: clamp(16px, 5cqi, 20px); }
+}
+
+/* Landing uses a montage. Here, each scene stays visible and has one short
+   action. MotionSvg pauses offscreen and obeys both motion preferences. */
+.ag-scene :is(g,path)[class] {
+  animation: none; opacity: 1; stroke-dashoffset: 0;
+}
+.ag-scene [pathLength] { stroke-dasharray: 1 1.02; }
+.ag-scene .am-pen { transform-origin: 214px 136px; }
+.ag-cover[data-course=tests] .am-pen { transform: translate(25px,-26px) rotate(6deg); }
+.ag-cover[data-course=writing] .am-pen { transform: translate(28px,-19px) rotate(4deg); }
+@media (prefers-reduced-motion: no-preference) {
+  .ag-cover { transition: border-color var(--path-ease), color var(--path-ease); }
+  .aw-app:not([data-motion=reduced]) .ag-cover > svg { transition: transform var(--path-ease); }
+  .aw-app:not([data-motion=reduced]) .ag-cover:is(:hover,:focus-visible) > svg { transform: translateX(3px); }
+  .ag-scene :is(g,path)[class] {
+    animation: var(--ag-motion, none) 1.42s var(--ag-start) ease-in-out both;
+  }
+  .ag-scene .am-mark { --ag-motion: ag-check; }
+  [data-course=tests] .am-pen { --ag-motion: ag-pencil; }
+  .ag-scene .am-question { --ag-motion: ag-ask; transform-origin: 97px 63px; }
+  .ag-scene .am-answer { --ag-motion: ag-answer; transform-origin: 261px 63px; }
+  .ag-scene .am-bars { --ag-motion: ag-bars; transform-origin: 173px 116px; }
+  .ag-scene .am-trend { --ag-motion: ag-trend; }
+  .ag-scene .ag-lens { --ag-motion: ag-inspect; }
+  [data-course=writing] .am-pen { --ag-motion: ag-write; }
+  .ag-scene .am-last-line { --ag-motion: ag-line; }
+  .ag-scene .ag-reader { --ag-motion: ag-read; transform-origin: 0 86px; }
+  .ag-scene .ag-flight { --ag-motion: ag-flight; }
+  .ag-scene .ag-rays { --ag-motion: ag-rays; transform-origin: 178px 80px; }
+  .ag-scene .ag-light { --ag-motion: ag-glow; }
+}
+@keyframes ag-pencil {
+  0%, 16% { transform: translate(-4px,-10px); }
+  28% { transform: translate(1px,-3px); }
+  48% { transform: translate(21px,-25px); }
+  70%,100% { transform: translate(25px,-26px) rotate(6deg); }
+}
+@keyframes ag-check {
+  0%,16% { stroke-dashoffset: 1.01; }
+  28% { stroke-dashoffset: .74; }
+  48%,100% { stroke-dashoffset: 0; }
+}
+@keyframes ag-ask {
+  0% { opacity: 0; transform: scale(.4); }
+  27%,85% { opacity: 1; transform: scale(1.1); }
+}
+@keyframes ag-answer {
+  0%,43% { opacity: 0; transform: scale(.4); }
+  72% { opacity: 1; transform: scale(1.18); }
+}
+@keyframes ag-bars {
+  from { transform: scaleY(.12); }
+  43%,100% { transform: scaleY(1); }
+}
+@keyframes ag-trend {
+  0%,36% { stroke-dashoffset: 1.01; }
+  90%,100% { stroke-dashoffset: 0; }
+}
+@keyframes ag-inspect {
+  0% { transform: translate(-18px,5px); }
+  35% { transform: translate(-8px,-12px); }
+  72% { transform: translate(12px,-7px); }
+}
+@keyframes ag-write {
+  0%,15% { transform: translate(-17px,-12px); }
+  32% { transform: translate(-7px,-15px) rotate(-2deg); }
+  47% { transform: translate(6px,-12px); }
+  69% { transform: translate(20px,-17px) rotate(-2deg); }
+  85%,100% { transform: translate(28px,-19px) rotate(4deg); }
+}
+@keyframes ag-line {
+  0%,15% { stroke-dashoffset: 1.01; }
+  69%,100% { stroke-dashoffset: 0; }
+}
+@keyframes ag-read {
+  35% { transform: rotate(5deg); }
+  73% { transform: rotate(-4deg); }
+}
+@keyframes ag-flight {
+  0% { transform: translate(-28px,35px) scale(.9); opacity: 0; }
+  55% { opacity: 1; }
+}
+@keyframes ag-rays {
+  0%,20% { opacity: 0; transform: scale(.7); }
+  45% { opacity: 1; transform: scale(1.04); }
+  65% { transform: scale(.9); }
+}
+@keyframes ag-glow {
+  0%,20% { filter: brightness(.9); }
+  44% { filter: brightness(1.25); }
+}

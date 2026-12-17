@@ -1,8 +1,8 @@
 import { useLanguage } from './Language'
-import { chapterById, foundationSteps } from './content'
+import { foundationSteps } from './content'
 import { parseRoute } from './learning'
 import { getLessonNavigation } from './pathway'
-import { findSocialLessonMeta } from './social-fluency/catalog'
+import { socialChapterTitle } from './social-fluency/navigationLabels'
 import Glyph from './Glyph'
 import './lesson-navigation.css'
 
@@ -14,9 +14,8 @@ export default function LessonFooter({ route, practice, practicePath }) {
   function destinationTitle(path) {
     const destination = parseRoute(`#${path}`)
     if (destination.page === 'lesson') {
-      const chapter = chapterById[destination.id]
-      const title = language === 'ja' ? chapter.ja : findSocialLessonMeta(destination.id)?.localizedTitle?.[activeLanguage] || chapter.title
-      return `${t('Chapter {id}', { id: chapter.id })} · ${title}`
+      const title = socialChapterTitle(destination.id, activeLanguage)
+      return `${t('Chapter {id}', { id: destination.id })} · ${title}`
     }
     if (destination.page === 'foundation') {
       const lesson = foundationSteps.find((step) => step.id === destination.id)

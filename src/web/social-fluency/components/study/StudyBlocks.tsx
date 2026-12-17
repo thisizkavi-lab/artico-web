@@ -16,9 +16,15 @@ import type {
   VocabPrepBlock,
   VocabPrepItem,
 } from '../../types/course';
-import { resolveText, UI_STRINGS } from '../../lib/i18n';
+import { resolveText } from '../../lib/i18n';
+import { useLessonWording } from '../../lib/socialWording';
 import { recordedSpeechPosition, speak, speakSequence, stopSpeech } from '../../lib/speech';
 import { useSpeechIntent } from '../../lib/useSpeechIntent';
+import {
+  resolveRoleVoiceGender,
+  useLearnerVoiceGender,
+  type VoiceGender,
+} from '../../../voicePreference';
 import { groupForSocialRecording, recordedClip } from '../../../recordedCourseAudio';
 import { PersonAvatar } from '../PersonAvatar';
 import { SpotArtwork } from '../SpotArtwork';
@@ -204,7 +210,7 @@ export const SectionZeroSurface: React.FC<SectionZeroProps> = ({
   sectionZero,
   lang,
 }) => {
-  const ui = UI_STRINGS[lang];
+  const ui = useLessonWording(lang);
   const framing = sectionZero.sceneFraming ?? 'spot';
   const hasScene = Boolean(sectionZero.scene);
   const headingText =
@@ -275,7 +281,7 @@ export const PhraseShelfCard: React.FC<PhraseShelfProps> = ({
   highlightedLineId,
   hideTitle = false,
 }) => {
-  const ui = UI_STRINGS[lang];
+  const ui = useLessonWording(lang);
   const initialIdx = focusedLineId
     ? Math.max(
         0,
@@ -469,7 +475,7 @@ export const QAPairsCard: React.FC<QAPairsProps> = ({
   hideTitle = false,
   embedded = false,
 }) => {
-  const ui = UI_STRINGS[lang];
+  const ui = useLessonWording(lang);
   const [playingPairId, setPlayingPairId] = useState<string | null>(null);
   const [playingSide, setPlayingSide] = useState<'q' | 'r' | null>(null);
 
@@ -761,7 +767,7 @@ export const GuideCalloutCard: React.FC<GuideCalloutProps> = ({
   lang,
   highlightedLineId,
 }) => {
-  const ui = UI_STRINGS[lang];
+  const ui = useLessonWording(lang);
   const framing = block.sceneFraming ?? 'spot';
 
   return (
@@ -873,7 +879,7 @@ export const InteractiveFlowCard: React.FC<InteractiveFlowProps> = ({
   focusedLineId,
   highlightedLineId,
 }) => {
-  const ui = UI_STRINGS[lang];
+  const ui = useLessonWording(lang);
   const allOpeners = block.promptSide.groups.flatMap((g) => g.items);
   const allAnswers = block.replySide.answerGroups.flatMap((g) => g.items);
   const followUps = block.replySide.followUps;
@@ -1231,7 +1237,7 @@ export const SituationTableCard: React.FC<SituationTableProps> = ({
   hideTitle = false,
   embedded = false,
 }) => {
-  const ui = UI_STRINGS[lang];
+  const ui = useLessonWording(lang);
   const tableTitle = resolveText(block.title, lang);
 
   return (
@@ -1353,14 +1359,15 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
   spatialVariant,
 }) => {
   const warm = useSpeechIntent();
-  const ui = UI_STRINGS[lang];
+  const [learnerVoiceGender] = useLearnerVoiceGender();
+  const ui = useLessonWording(lang);
   const [playingLineId, setPlayingLineId] = useState<string | null>(null);
   const pausedLine = useRef<{ id: string; position: number } | null>(null);
 
   useEffect(() => {
     setPlayingLineId(null);
     pausedLine.current = null;
-  }, [block.id]);
+  }, [block.id, learnerVoiceGender]);
 
   const titleText = resolveText(block.title, lang);
   const noteText = block.note ? resolveText(block.note, lang).trim() : '';
@@ -1368,7 +1375,8 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
   const playSingleClusterLine = (
     lineId: string,
     spokenText: string,
-    speakerIndex: number
+    speakerIndex: number,
+    voiceGender: VoiceGender
   ) => {
     if (playingLineId === lineId) {
       pausedLine.current = { id: lineId, position: recordedSpeechPosition(lineId) };
@@ -1381,6 +1389,7 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
     setPlayingLineId(lineId);
     speak(spokenText, {
       recordingId: lineId,
+      voiceGender,
       startAt,
       speakerIndex,
       onCancel: () => {
@@ -1410,17 +1419,21 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
             const isYouFirst = cluster.promptSpeaker === 'you';
             const bandClass = cIdx % 2 === 0 ? 'is-band-a' : 'is-band-b';
 
+            const partnerGender = resolveRoleVoiceGender('partner', learnerVoiceGender);
+            const youGender = resolveRoleVoiceGender('you', learnerVoiceGender);
             const themTurn = {
               side: 'left' as const,
-              avatar: 'sara' as const,
-              speakerIdx: 0,
+              avatar: (partnerGender === 'male' ? 'leo' : 'sara') as 'leo' | 'sara',
+              speakerIdx: partnerGender === 'male' ? 1 : 0,
+              voiceGender: partnerGender,
               isYou: false,
               lines: isYouFirst ? cluster.replies : cluster.prompts,
             };
             const youTurn = {
               side: 'right' as const,
-              avatar: 'leo' as const,
-              speakerIdx: 1,
+              avatar: (youGender === 'male' ? 'leo' : 'sara') as 'leo' | 'sara',
+              speakerIdx: youGender === 'male' ? 1 : 0,
+              voiceGender: youGender,
               isYou: true,
               lines: isYouFirst ? cluster.prompts : cluster.replies,
             };
@@ -1483,13 +1496,14 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
                                     } ${lIdx === 0 ? 'is-primary' : 'is-alt'}${
                                       isLinePlaying ? ' is-playing' : ''
                                     }${isTarget ? ' is-focused-line' : ''}`}
-                                    {...warm(line.id, line.spokenText)}
+                                    {...warm(line.id, line.spokenText, turn.voiceGender)}
                                     aria-label={`${ui.listen}: ${line.en}`}
                                     onClick={() =>
                                       playSingleClusterLine(
                                         line.id,
                                         line.spokenText,
-                                        turn.speakerIdx
+                                        turn.speakerIdx,
+                                        turn.voiceGender
                                       )
                                     }
                                   >
@@ -1577,8 +1591,16 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
           const promptTone =
             cluster.promptSpeaker === 'you' ? 'is-you' : 'is-them';
           const replyTone = promptTone === 'is-you' ? 'is-them' : 'is-you';
-          const promptSpeakerIdx = promptTone === 'is-you' ? 1 : 0;
-          const replySpeakerIdx = replyTone === 'is-you' ? 1 : 0;
+          const promptVoiceGender = resolveRoleVoiceGender(
+            promptTone === 'is-you' ? 'you' : 'partner',
+            learnerVoiceGender
+          );
+          const replyVoiceGender = resolveRoleVoiceGender(
+            replyTone === 'is-you' ? 'you' : 'partner',
+            learnerVoiceGender
+          );
+          const promptSpeakerIdx = promptVoiceGender === 'male' ? 1 : 0;
+          const replySpeakerIdx = replyVoiceGender === 'male' ? 1 : 0;
 
           const renderBubblePill = (
             line: {
@@ -1589,7 +1611,8 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
               meaning?: PhraseClustersBlock['title'];
             },
             tone: 'is-you' | 'is-them',
-            speakerIdx: number
+            speakerIdx: number,
+            voiceGender: VoiceGender
           ) => {
             const isLinePlaying = playingLineId === line.id;
             const isTarget = highlightedLineId === line.id;
@@ -1607,10 +1630,10 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
                   className={`ar-imsg-pill ${tone}${
                     isLinePlaying ? ' is-playing' : ''
                   }${isTarget ? ' is-focused-line' : ''}`}
-                  {...warm(line.id, line.spokenText)}
+                  {...warm(line.id, line.spokenText, voiceGender)}
                   aria-label={`${ui.listen}: ${line.en}`}
                   onClick={() =>
-                    playSingleClusterLine(line.id, line.spokenText, speakerIdx)
+                    playSingleClusterLine(line.id, line.spokenText, speakerIdx, voiceGender)
                   }
                 >
                   <span lang="en" className="ar-imsg-text">
@@ -1637,7 +1660,7 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
               {cluster.prompts.length > 0 && (
                 <div className="ar-exchange-pills is-prompts">
                   {cluster.prompts.map((line) =>
-                    renderBubblePill(line, promptTone, promptSpeakerIdx)
+                    renderBubblePill(line, promptTone, promptSpeakerIdx, promptVoiceGender)
                   )}
                 </div>
               )}
@@ -1660,7 +1683,7 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
                 </span>
                 <div className="ar-exchange-pills is-replies">
                   {cluster.replies.map((line) =>
-                    renderBubblePill(line, replyTone, replySpeakerIdx)
+                    renderBubblePill(line, replyTone, replySpeakerIdx, replyVoiceGender)
                   )}
                 </div>
               </div>
@@ -1732,7 +1755,8 @@ export const VocabCardsCard: React.FC<VocabCardsProps> = ({
   hideTitle = false,
 }) => {
   const warm = useSpeechIntent();
-  const ui = UI_STRINGS[lang];
+  const [voiceGender] = useLearnerVoiceGender();
+  const ui = useLessonWording(lang);
   const cardTitle = resolveText(block.title, lang);
   const noteText = block.note ? resolveText(block.note, lang).trim() : '';
 
@@ -1771,7 +1795,7 @@ export const VocabCardsCard: React.FC<VocabCardsProps> = ({
     setActiveAudioKey(key);
     speak(item.spokenText, {
       recordingId: `${item.id}-word`,
-      speakerIndex: 0,
+      voiceGender,
       onEnd: () => {
         setActiveAudioKey((prev) => (prev === key ? null : prev));
       },
@@ -1784,7 +1808,7 @@ export const VocabCardsCard: React.FC<VocabCardsProps> = ({
     setActiveAudioKey(key);
     speak(item.exampleSpokenText || item.example, {
       recordingId: `${item.id}-example`,
-      speakerIndex: 0,
+      voiceGender,
       onEnd: () => {
         setActiveAudioKey((prev) => (prev === key ? null : prev));
       },
@@ -1807,7 +1831,7 @@ export const VocabCardsCard: React.FC<VocabCardsProps> = ({
         <button
           type="button"
           className={`ar-vocab-word-main-btn${isSpeakingWord ? ' is-playing' : ''}`}
-          {...warm(item.id + '-word', item.spokenText)}
+          {...warm(item.id + '-word', item.spokenText, voiceGender)}
           onClick={() => playWord(item)}
           aria-label={`${ui.hearWordLabel}: ${item.en}`}
         >
@@ -1839,7 +1863,7 @@ export const VocabCardsCard: React.FC<VocabCardsProps> = ({
           <button
             type="button"
             className={`ar-vocab-example-btn${isSpeakingEx ? ' is-playing' : ''}`}
-            {...warm(item.id + '-example', item.exampleSpokenText || item.example)}
+            {...warm(item.id + '-example', item.exampleSpokenText || item.example, voiceGender)}
             onClick={() => playExample(item)}
             aria-label={`${ui.hearSentenceLabel}: ${item.example}`}
           >
@@ -1937,7 +1961,8 @@ export const VocabPrepCard: React.FC<VocabPrepProps> = ({
   hideTitle = false,
 }) => {
   const warm = useSpeechIntent();
-  const ui = UI_STRINGS[lang];
+  const [voiceGender] = useLearnerVoiceGender();
+  const ui = useLessonWording(lang);
   const titleText = resolveText(block.title, lang);
   const noteText = block.note ? resolveText(block.note, lang).trim() : '';
 
@@ -1985,7 +2010,7 @@ export const VocabPrepCard: React.FC<VocabPrepProps> = ({
     setActiveAudioKey(key);
     speak(item.spokenText, {
       recordingId: `${item.id}-word`,
-      speakerIndex: 0,
+      voiceGender,
       onEnd: () => {
         setActiveAudioKey((prev) => (prev === key ? null : prev));
       },
@@ -1997,7 +2022,7 @@ export const VocabPrepCard: React.FC<VocabPrepProps> = ({
     setActiveAudioKey(key);
     speak(item.exampleSpokenText || item.example, {
       recordingId: `${item.id}-example`,
-      speakerIndex: 0,
+      voiceGender,
       onEnd: () => {
         setActiveAudioKey((prev) => (prev === key ? null : prev));
       },
@@ -2042,7 +2067,7 @@ export const VocabPrepCard: React.FC<VocabPrepProps> = ({
                     }${isPlayingWord ? ' is-playing' : ''}${
                       isFocused ? ' is-focused-line' : ''
                     }`}
-                    {...warm(item.id + '-word', item.spokenText)}
+                    {...warm(item.id + '-word', item.spokenText, voiceGender)}
                     onClick={() => playWord(item)}
                   >
                     <span lang="en" className="ar-vocab-prep-en">
@@ -2080,7 +2105,7 @@ export const VocabPrepCard: React.FC<VocabPrepProps> = ({
                   activeAudioKey === `word:${selectedItem.id}` ? ' is-playing' : ''
                 }`}
                 aria-label={`${ui.hearWordLabel}: ${selectedItem.en}`}
-                {...warm(selectedItem.id + '-word', selectedItem.spokenText)}
+                {...warm(selectedItem.id + '-word', selectedItem.spokenText, voiceGender)}
                 onClick={() => playWord(selectedItem)}
               >
                 <strong lang="en">{selectedItem.en}</strong>
@@ -2097,7 +2122,7 @@ export const VocabPrepCard: React.FC<VocabPrepProps> = ({
                 activeAudioKey === `ex:${selectedItem.id}` ? ' is-playing' : ''
               }`}
               aria-label={`${ui.hearSentenceLabel}: ${selectedItem.example}`}
-              {...warm(selectedItem.id + '-example', selectedItem.exampleSpokenText || selectedItem.example)}
+              {...warm(selectedItem.id + '-example', selectedItem.exampleSpokenText || selectedItem.example, voiceGender)}
               onClick={() => playExample(selectedItem)}
             >
               <span lang="en">
@@ -2185,7 +2210,7 @@ export const ConversationCard: React.FC<ConversationCardProps> = ({
       />
     );
   }
-  const ui = UI_STRINGS[lang];
+  const ui = useLessonWording(lang);
   const [playingIdx, setPlayingIdx] = useState<number | null>(null);
   const [playProgress, setPlayProgress] = useState<number>(0);
   const rafRef = useRef<number | null>(null);

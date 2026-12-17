@@ -1,3 +1,6 @@
+import { chapterLabels, socialChapterTitle, socialUnitTitle, topicLabels, unitLabels } from './social-fluency/navigationLabels.js'
+import { choices as orientationChoices, roles as orientationRoles } from './orientationProfile.js'
+import { avatarOptions, effectiveProfileAvatar, learningProfiles, normalizeAvatar, normalizeHandle, suggestedLearningRole } from './profileIdentity.js'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
@@ -14,9 +17,9 @@ import { getFoundationNavigation, getLearningStage, getLessonNavigation, learnin
 import { applicationTracks, applicationResponseKey } from './applicationTracks.js'
 import { publicChapterId, sourceChapterId, migrateLegacyLessonPath } from './chapterNumbers.js'
 import { landingPageCopy } from './landingCopy.js'
-import { LANGUAGE_KEY, SUPPORT_LANGUAGE_KEY } from './locale.js'
+import { LANGUAGE_KEY, SUPPORT_LANGUAGE_KEY, languages } from './locale.js'
 
-test('the public URL always opens Landing before Home, without breaking direct lesson links', () => {
+test('the public root opens Landing, and explicit Home and lesson deep links survive reload', () => {
   const returning = visit(emptyLearning, '/lesson/02/practice/friend')
   for (const hash of ['', '#', '#/', '#/?ref=shared']) {
     assert.equal(shouldShowLanding(hash, emptyLearning), true)
@@ -30,9 +33,9 @@ test('the public URL always opens Landing before Home, without breaking direct l
   assert.equal(shouldShowLanding('#/landing/', emptyLearning), true)
   assert.equal(shouldShowLanding('', loadLearning({ getItem: () => '{bad json' })), true)
   const app = readFileSync(new URL('./ArticoApp.jsx', import.meta.url), 'utf8')
-  assert.match(app, /initialPath === '\/home'/)
-  assert.match(app, /useState\(readInitialEntry\)/)
-  assert.match(app, /window\.history\.replaceState\(/)
+  assert.match(app, /useState\(readEntry\)/)
+  assert.doesNotMatch(app, /window\.history\.replaceState\(/)
+  assert.match(app, /shouldShowLanding\(window\.location\.hash\)/)
 })
 
 test('the lesson viewport contains positioned descendants and stops scrolling at its edges', () => {
@@ -297,22 +300,28 @@ test('Home is restored while lesson, Learn and Progress routes keep working', ()
   assert.equal(visit(continued, '/home').last, continued.last)
 })
 
-test('Home has four functional starting points, including Application', () => {
+test('Home gives first-time guidance, Learn owns the three courses, and Account is a mobile tab', () => {
   const shell = readFileSync(new URL('./ArticoWeb.jsx', import.meta.url), 'utf8')
   const home = readFileSync(new URL('./Home.jsx', import.meta.url), 'utf8')
   const progress = readFileSync(new URL('./Progress.jsx', import.meta.url), 'utf8')
   const landing = readFileSync(new URL('./Landing.jsx', import.meta.url), 'utf8')
   assert.match(shell, /id: 'home', label: 'Home'/)
   assert.match(shell, /id: 'courses', label: 'Learn'/)
-  assert.match(shell, /id: 'progress', label: 'Progress'/)
+  assert.doesNotMatch(shell, /id: 'progress', label: 'Progress'/)
+  assert.match(shell, /id: 'account', label: 'Account'/)
+  assert.equal(parseRoute('#/account').page, 'account')
+  assert.equal(parseRoute('#/progress?review').path, '/progress?review')
   assert.match(shell, /route.page === 'application'/)
   assert.match(shell, /<Application route=\{route\}/)
   assert.match(shell, /href="#\/home" aria-label=\{t\("Home"\)\}/)
   assert.match(progress, /aw-progress-resume/)
   assert.match(landing, /al-footer-logo artico-wordmark" href="#\/landing"/)
-  assert.equal((home.match(/id:'(?:orientation|foundation|social|application)'/g) ?? []).length, 4)
-  for(const href of ['#/foundation/orientation/study', '#/courses?foundation', '#/courses?social', '#/courses?application'])
-    assert.ok(home.includes("href:'" + href + "'"), href)
+  const courses = readFileSync(new URL('./CourseDirectory.jsx', import.meta.url), 'utf8')
+  assert.equal((courses.match(/id:'(?:foundation|social|application)'/g) ?? []).length, 3)
+  assert.doesNotMatch(courses, /orientation/)
+  assert.match(home, /#\/foundation\/orientation\/study/)
+  for(const href of ['#/courses?foundation', '#/courses?social', '#/courses?application'])
+    assert.ok(courses.includes("href:'" + href + "'"), href)
   assert.doesNotMatch(home, /Unlock|lock-icon|disabled button/i)
 })
 
@@ -321,8 +330,8 @@ test('Learn keeps Foundations and 145-lesson Social Fluency and links to the App
   const v5Catalog = JSON.parse(readFileSync(new URL('./social-fluency/catalog.json', import.meta.url), 'utf8'))
   assert.equal(v5Catalog.totalLessons, 145)
   assert.equal(v5Catalog.units.length, 5)
-  assert.match(library, /learningStages\.filter\(stage => stage\.id !== 'orientation'\)/)
-  assert.match(library, /href="#\/courses\?application"/)
+  assert.match(library, /learningStages\.find\(stage => stage\.id === 'foundation'\)/)
+  assert.doesNotMatch(library, /rl-course-switch|rl-vertical-stage-button/)
   assert.match(library, /href=\{'#\/foundation\/' \+ id \+ '\/study'\}/)
   assert.match(library, /href=\{'#\/lesson\/' \+ lesson\.id \+ '\/study'\}/)
   assert.doesNotMatch(library, /Apex Communicator|Unlock|Coming later/)
@@ -444,7 +453,7 @@ test('Preferences reflect all five languages and the top toggle remembers the su
   }
 })
 
-test('Profile keeps the learner’s shortcuts separate and handles malformed or unavailable storage', async t => {
+test('Account keeps language, voice and appearance together and handles malformed or unavailable storage', async t => {
   const { load, render, createElement } = await learningRenderer(t)
   const { default: ProfileDialog, usePreferences } = await load('ProfileDialog')
   const previous = globalThis.window
@@ -457,26 +466,52 @@ test('Profile keeps the learner’s shortcuts separate and handles malformed or 
     settings = usePreferences()
     return createElement(ProfileDialog, { preferences: settings, storageAvailable: true, savedCount: 7 })
   }
-  const stored = { theme: 'sage', reduceMotion: true, name: '  Test Learner  ' }
+  const stored = { theme: 'sage', reduceMotion: true, name: '  Test Learner  ', voiceGender: 'male' }
   globalThis.window = { localStorage: { getItem: () => JSON.stringify(stored) } }
   const account = render(Account)
   assert.match(account, /<h2>Test Learner<\/h2>/)
+  assert.doesNotMatch(account, /ap-progress-storage|Progress saved in this browser|Storage is unavailable/)
   assert.equal(settings.initials, 'TL')
+  assert.equal(settings.avatar, '')
+  assert.equal(settings.handle, '')
   assert.equal(settings.theme, 'sage')
   assert.equal(settings.reduceMotion, true)
-  assert.match(account, /href="#\/progress"/)
-  assert.match(account, /href="#\/saved"/)
-  assert.match(account, /<small>7<\/small>/)
-  assert.match(account, /Preferences/)
-  assert.doesNotMatch(account, /type="radio"/)
+  assert.equal(settings.voiceGender, 'male')
+  assert.doesNotMatch(account, /href="#\/(progress|saved)"/)
+  assert.match(account, /href="#\/foundation\/orientation\/study"/)
+  assert.match(account, /Study voice/)
+  assert.match(account, /Explanation language/)
+  assert.equal((account.match(/name="voiceGender"/g) ?? []).length, 2)
+  assert.equal((account.match(/name="language"/g) ?? []).length, 5)
+  assert.equal((account.match(/name="theme"/g) ?? []).length, 6)
+  for (const id of ['paper', 'mist', 'sage', 'ink', 'sand', 'lilac']) {
+    globalThis.window = { localStorage: { getItem: () => JSON.stringify({ theme:id }) } }
+    assert.match(render(Account), new RegExp('data-swatch="' + id + '"><input[^>]* checked=""'))
+    assert.equal(settings.theme, id)
+  }
+  assert.doesNotMatch(account, /study-voice-note|Conversation voices stay the same/)
+  globalThis.window = { localStorage: { getItem: () => JSON.stringify({ name: 'x'.repeat(31) + '😀' }) } }
+  render(Account)
+  assert.equal(settings.name, 'x'.repeat(31))
+  assert.match(render(ProfileDialog, { preferences: settings, storageAvailable: false }), /Storage is unavailable/)
+  globalThis.window = { localStorage: { getItem: () => JSON.stringify({ name: 'Kavi', avatar: 'maya', handle: '@KAVI_24', learningRole: 'explorer' }) } }
+  const withIdentity = render(Account)
+  assert.equal(settings.avatar, 'maya')
+  assert.equal(settings.handle, 'kavi_24')
+  assert.match(withIdentity, /ar-person-avatar-maya/)
+  assert.match(withIdentity, /@kavi_24/)
+  assert.match(withIdentity, /初めての場所でも話す/)
   for (const getItem of [
     () => '{',
-    () => '{"theme":"constructor","name":[],"reduceMotion":"false"}',
+    () => '{"theme":"constructor","name":[],"avatar":"constructor","handle":"@sub.domain","reduceMotion":"false"}',
     () => { throw new Error('Storage is disabled') },
   ]) {
     globalThis.window = { localStorage: { getItem } }
     assert.match(render(Account), /<h2>Guest<\/h2>/)
     assert.equal(settings.theme, 'paper')
+    assert.equal(settings.avatar, '')
+    assert.equal(settings.handle, '')
+    assert.equal(settings.voiceGender, 'female')
     assert.equal(settings.reduceMotion, false)
   }
 })
@@ -500,7 +535,7 @@ test('Home, Learn and English Tests share theme colors, rounded choices and keyb
   assert.match(shell, /--path-radius:\s*\d+px/)
   assert.match(shell, /\.aw-language-thumb\s*\{[^}]*background:\s*var\(--brand\)/)
   assert.match(shell, /\[data-motion=reduced\][^{]*\{[^}]*transition-duration:\s*0s/)
-  assert.match(path, /\.rl-vertical-stage-button\[aria-current="page"\]/)
+  assert.doesNotMatch(path, /\.rl-course-switch|\.rl-vertical-stage-button/)
   assert.match(path, /\.rl-unit-bar/)
   const current = path.match(/\.rl-vertical-lesson\.is-current\s*\{([^}]+)\}/)?.[1]
   assert.match(current, /color:\s*var\(--brand\)/)
@@ -510,7 +545,8 @@ test('Home, Learn and English Tests share theme colors, rounded choices and keyb
   assert.match(exams, /\.exam-option[^{]*:focus-visible/)
   for (const css of [home, exams]) {
     assert.match(css, /border-radius:[^;]*var\(--path-radius\)/)
-    assert.match(css, /grid-template-columns:\s*repeat\(2,\s*minmax\(0,\s*1fr\)\)/)
+    const columns = css.match(/grid-template-columns:\s*repeat\((\d+),\s*minmax\(0,\s*1fr\)\)/)
+    assert.equal(Number(columns?.[1]), css === home ? 3 : 2)
     assert.match(css, /@media\s*\(max-width:[^)]+\)[\s\S]*?grid-template-columns:\s*1fr;/)
   }
 })
@@ -533,11 +569,12 @@ test('Home keeps the main heading and cards without redundant introductory copy'
   assert.doesNotMatch(home, /ARTICO · YOUR STARTING POINT/)
   assert.doesNotMatch(home, /Choose the path that fits you today\./)
   assert.doesNotMatch(home, /今の自分に合うところから始めましょう。/)
-  assert.match(home, /className="ah-options"/)
+  assert.match(home, /className="ah-rows"/)
+  assert.doesNotMatch(home, /className="ah-options"/)
 })
 
-test('Home and Learn use the Level Zero name and keep the foundation routes', () => {
-  const home = readFileSync(new URL('./Home.jsx', import.meta.url), 'utf8')
+test('Learn uses the Level Zero name and keeps all foundation routes', () => {
+  const home = readFileSync(new URL('./CourseDirectory.jsx', import.meta.url), 'utf8')
   const progress = readFileSync(new URL('./Progress.jsx', import.meta.url), 'utf8')
   const locale = readFileSync(new URL('./locales/ja.js', import.meta.url), 'utf8')
   assert.match(home, /label:'Level Zero'/)
@@ -559,17 +596,24 @@ test('Home and Learn use the Level Zero name and keep the foundation routes', ()
   assert.doesNotMatch(progress, /Chapters you have opened/)
 })
 
-test('Home and Learn reuse the same path art, with distinct illustrations for each course and exam', async t => {
+test('Home and Learn keep distinct illustrations for the guide, courses and exams', async t => {
   const { load, render } = await learningRenderer(t)
   const { default: Home } = await load('Home')
   const { Courses } = await load('Library')
   const { default: Exams } = await load('EnglishTestsDirectory')
+  const { default: ApplicationDirectory } = await load('ApplicationDirectory')
   const home = render(Home)
-  const learn = render(Courses, { route: parseRoute('#/courses?application'), learning: emptyLearning })
+  const directory = render(Courses, { route: parseRoute('#/courses'), learning: emptyLearning })
+  const application = render(Courses, { route: parseRoute('#/courses?application'), learning: emptyLearning })
   const exams = render(Exams)
+  const locked = render(ApplicationDirectory, { embedded: true, locked: true })
+  assert.doesNotMatch(locked, /href="#\/application\/|class="ag-cover"/)
+  assert.match(locked, /These courses are available on the web/)
+  assert.equal((application.match(/class="ag-cover"/g) ?? []).length, applicationTracks.length)
+  assert.equal((application.match(/<h3>/g) ?? []).length, applicationTracks.length)
 
   // Before hydration every animated picture must already have a complete still.
-  for (const [markup, count] of [[home, 4], [learn, 3], [exams, 2]]) {
+  for (const [markup, count] of [[home, 1], [directory, 3], [application, applicationTracks.length], [exams, 2]]) {
     assert.equal((markup.match(/data-art-motion="paused"/g) ?? []).length, count)
   }
 
@@ -595,21 +639,22 @@ test('Home and Learn reuse the same path art, with distinct illustrations for ea
   }
 
   const paths = ['#/courses?foundation', '#/courses?social', '#/courses?application']
-  for (const href of paths) assert.equal(illustration(home, href), illustration(learn, href), href)
+  assert.doesNotMatch(application, /href="#\/courses\?(?:foundation|social|application)"/)
   const artwork = [
-    ...['#/foundation/orientation/study', ...paths].map(href => illustration(home, href)),
-    ...applicationTracks.map(track => illustration(learn, '#/application/' + track.id)),
+    illustration(home, '#/foundation/orientation/study'),
+    ...paths.map(href => illustration(directory, href)),
+    ...applicationTracks.map(track => illustration(application, '#/application/' + track.id)),
     illustration(exams, '#/application/tests/ielts/home/study'),
     illustration(exams, '#/application/tests/toeic/home'),
   ]
   assert.equal(new Set(artwork).size, artwork.length)
-  assert.match(home, /<h2 lang="ja">レベルゼロ<\/h2>/)
-  assert.match(home, /<h2 lang="ja">日常会話<\/h2>/)
+  assert.match(directory, /<h2 lang="ja">レベルゼロ<\/h2>/)
+  assert.match(directory, /<h2 lang="ja">日常会話<\/h2>/)
   assert.match(exams, /<h2 lang="en">IELTS<\/h2>/)
   assert.match(exams, /<h2 lang="en">TOEIC Listening &amp; Reading<\/h2>/)
 })
 
-test('Learn shows every chapter in the current unit with one selector and no topic level', async () => {
+test('Social Fluency puts Vocabulary beside search and shows short, numbered chapters without a topic level', async () => {
   const { createServer } = await import('vite')
   const { createElement } = await import('react')
   const { renderToStaticMarkup } = await import('react-dom/server')
@@ -617,7 +662,7 @@ test('Learn shows every chapter in the current unit with one selector and no top
   try {
     const { Courses } = await vite.ssrLoadModule('/src/web/Library.jsx')
     const { socialUnits } = await vite.ssrLoadModule('/src/web/social-fluency/catalog.js')
-    const render = (last, path = '/courses') =>
+    const render = (last, path = '/courses?social') =>
       renderToStaticMarkup(createElement(Courses, { learning: { ...emptyLearning, last }, route: { path } }))
     const all = []
     for (const unit of socialUnits) {
@@ -625,11 +670,18 @@ test('Learn shows every chapter in the current unit with one selector and no top
       for (const last of [lessons[0], lessons.at(-1)]) {
         const html = render(`/lesson/${last.lessonNumber}/practice`)
         const links = Array.from(html.matchAll(/href="#\/lesson\/(\d+)\/study"/g), match => match[1])
-        assert.deepEqual(links, [...lessons.map(lesson => lesson.id), '146'])
+        assert.deepEqual(links, ['146', ...lessons.map(lesson => lesson.id)])
+        assert.match(html, /class="rl-social-find".*?type="search".*?href="#\/lesson\/146\/study".*?<\/a><\/div>/)
+        const lang = html.match(/<h1 lang="(\w+)">/)[1]
+        assert.ok(html.includes('>' + renderToStaticMarkup(unitLabels[unit.roman][lang]) + '</strong>'))
+        const displayed = Array.from(html.matchAll(/class="rl-vertical-lesson-title">([^<]+)</g), match => match[1])
+        assert.deepEqual(displayed, lessons.map(lesson => renderToStaticMarkup(chapterLabels[lesson.lessonNumber][lang])))
+        assert.doesNotMatch(html, /<a class="rl-vertical-lesson[^>]+ title=/)
         assert.match(html, new RegExp(`href="#/lesson/${last.id}/study" aria-current="location"`))
         assert.equal(html.match(/aria-current="location"/g)?.length, 1)
         assert.match(html, /type="search"/)
-        assert.match(html, /href="#\/courses\?application"/)
+        assert.match(html, /<h1 lang="\w+">Social Fluency<\/h1>/)
+        assert.doesNotMatch(html, /href="#\/courses\?(?:foundation|social|application)"|href="#\/foundation\//)
         assert.doesNotMatch(html, /rl-tree-node|rl-topic-/)
         assert.equal(html.match(/aria-haspopup="listbox"/g)?.length, 1)
         assert.match(html, /aria-expanded="false"/)
@@ -640,7 +692,8 @@ test('Learn shows every chapter in the current unit with one selector and no top
     assert.deepEqual(all, Array.from({ length: 145 }, (_, i) => i + 1))
     const foundation = render('/lesson/06/study', '/courses?foundation')
     assert.equal(foundation.match(/href="#\/foundation\//g)?.length, 4)
-    assert.doesNotMatch(foundation, /type="search"|href="#\/lesson\//)
+    assert.match(foundation, /<h1 lang="\w+">Level Zero<\/h1>/)
+    assert.doesNotMatch(foundation, /type="search"|href="#\/lesson\/|href="#\/application\/|href="#\/courses\?/)
     assert.match(render(null, '/courses?social'), /href="#\/lesson\/01\/study"/)
   } finally {
     await vite.close()
@@ -747,4 +800,50 @@ test('storytelling has five coherent units and fifteen distinct lessons', async 
     for(const property of ['title','jaTitle','story','sceneJa','principle','principleJa','task','taskJa'])
       assert.ok(lesson[property].length > (['story','principle','task'].includes(property) ? 15 : 1),lesson.id+' missing '+property)
   }
+})
+
+test('All Social Fluency display names are concise and localized, including zero-padded chapter IDs', () => {
+  const scripts = { en: /[a-zA-Z]/, ja: /[ぁ-んァ-ヶ一-龯]/, ne: /[ऀ-ॿ]/, zh: /[一-龯]/, ko: /[가-힣]/ }
+  const catalog = JSON.parse(readFileSync(new URL('./social-fluency/catalog.json', import.meta.url)))
+  const lessons = catalog.units.flatMap(unit => unit.subunits.flatMap(group => group.lessons))
+  assert.equal(lessons.length, 145)
+  assert.equal(Object.keys(chapterLabels).length, lessons.length)
+  for (const { id: lang } of languages) {
+    const unique = new Set()
+    for (const lesson of lessons) {
+      const id = String(lesson.lessonNumber).padStart(2, '0')
+      const label = chapterLabels[lesson.lessonNumber][lang]
+      assert.match(label, scripts[lang], lang + ' chapter ' + id)
+      assert.equal(socialChapterTitle(id, lang), label)
+      assert.notEqual(label, lesson.localizedTitle[lang])
+      assert.ok(label.length <= 24 && label === label.trim() && !label.includes('…'), label)
+      unique.add(label)
+    }
+    assert.equal(unique.size, lessons.length, 'Repeated chapter name in ' + lang)
+    for (const unit of catalog.units) {
+      assert.match(unitLabels[unit.roman][lang], scripts[lang])
+      assert.equal(socialUnitTitle(unit.roman, lang), unitLabels[unit.roman][lang])
+      for (const group of unit.subunits) {
+        assert.match(topicLabels[unit.roman + '.' + group.letter][lang], scripts[lang])
+      }
+    }
+  }
+})
+
+test('Only the Social Fluency picker exposes localized Parts 1–5 while the Roman curriculum keys stay intact', async () => {
+  const { partIds, socialPartAliases, socialPartLabel, socialPartsName } = await import('./social-fluency/navigationLabels.js')
+  assert.deepEqual(partIds, ['I','II','III','IV','V'])
+  const names = { en:'Part 5', ja:'第5部', ne:'भाग ५', zh:'第5部分', ko:'파트 5' }
+  for (const [lang, last] of Object.entries(names)) {
+    assert.equal(socialPartLabel('V', lang), last)
+    assert.ok(socialPartsName[lang])
+    assert.equal(new Set(partIds.map(id => socialPartLabel(id, lang))).size, 5)
+    assert.ok(partIds.every(id => socialPartAliases(id).includes(socialPartLabel(id, lang))))
+  }
+  assert.equal(socialPartLabel('V', 'constructor'), 'Part 5')
+  assert.equal(socialPartLabel('VI'), '')
+  assert.deepEqual(socialPartAliases('VI'), [])
+  const catalog = JSON.parse(readFileSync(new URL('./social-fluency/catalog.json', import.meta.url), 'utf8'))
+  assert.deepEqual(catalog.units.map(unit => [unit.roman, unit.lessonStart, unit.lessonEnd]),
+    [['I',1,41],['II',42,77],['III',78,103],['IV',104,123],['V',124,145]])
 })

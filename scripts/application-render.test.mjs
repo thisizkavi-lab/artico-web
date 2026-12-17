@@ -66,6 +66,16 @@ test('English Tests, IELTS directory, and individual skill pages render', { time
       const markup = renderToStaticMarkup(createElement(ToeicCourse, { route }))
       assert.ok(markup.includes(expected), area + ': TOEIC skeleton missing')
       if (area !== 'home') assert.ok(markup.includes('English Tests'), area + ': breadcrumb missing')
+      if (area === 'home') {
+        assert.match(markup, /<fieldset[^>]*>/)
+        assert.equal((markup.match(/class="tch-part"/g) || []).length, 7)
+        for (let part = 1; part <= 7; part++) {
+          const section = part < 5 ? 'listening' : 'reading'
+          assert.ok(markup.includes(`href="#/application/tests/toeic/${section}?mode=study&amp;part=${part}"`))
+        }
+        assert.match(markup, /href="#\/application\/tests\/toeic\/mocks"/)
+        assert.doesNotMatch(markup, /diagnostic-30|mock-form-0[23]|entitlement/i)
+      }
     }
   } finally {
     await vite?.close()

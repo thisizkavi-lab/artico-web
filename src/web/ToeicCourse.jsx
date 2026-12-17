@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import { CourseDirectory } from './CourseNavigation'
 import { useLanguage } from './Language'
 import {
   TOEIC_PARTS,
@@ -15,12 +14,13 @@ import {
   saveToeicState,
   toggleLessonComplete,
 } from './toeic/toeicState'
+import ToeicHome from './toeic/ToeicHome'
 import ToeicOverview from './toeic/ToeicOverview'
 import ToeicStudyLessonView from './toeic/ToeicStudyLessonView'
 import ToeicPracticeRunner from './toeic/ToeicPracticeRunner'
 import ToeicMockEngine from './toeic/ToeicMockEngine'
-import { ALL_TOEIC_STUDY_LESSONS, getStudyLessonById, getStudyLessons } from './toeic/study/index'
-import { ALL_TOEIC_PRACTICE_TASKS, getPracticeTaskById, getPracticeTasks } from './toeic/practice/index'
+import { getStudyLessonById, getStudyLessons } from './toeic/study/index'
+import { getPracticeTaskById, getPracticeTasks } from './toeic/practice/index'
 import { getMockLauncherById, TOEIC_MOCK_LAUNCHERS } from './toeic/mocks/index'
 import './toeic/toeic.css'
 
@@ -41,63 +41,6 @@ function formatMockMode(mode, ja) {
   if (mode === 'listening') return ja ? 'リスニング' : 'Listening'
   if (mode === 'reading') return ja ? 'リーディング' : 'Reading'
   return ja ? '全200問' : 'Full Exam'
-}
-
-function ToeicHome({ state, language }) {
-  const ja = language === 'ja'
-  const completedCount = state.completedLessons.length
-  const practicedCount = Object.keys(state.practiceHistory).length
-  const mockCount = state.mockAttempts.length
-  const hasStarted = completedCount > 0 || practicedCount > 0 || mockCount > 0
-
-  const progressSegments = []
-  if (completedCount > 0) {
-    progressSegments.push(
-      ja
-        ? `学習レッスン ${completedCount}/${ALL_TOEIC_STUDY_LESSONS.length} 完了`
-        : `${completedCount}/${ALL_TOEIC_STUDY_LESSONS.length} lessons completed`,
-    )
-  }
-  if (practicedCount > 0) {
-    progressSegments.push(
-      ja
-        ? `演習セット ${practicedCount}/${ALL_TOEIC_PRACTICE_TASKS.length} 記録`
-        : `${practicedCount}/${ALL_TOEIC_PRACTICE_TASKS.length} practice sets completed`,
-    )
-  }
-  if (mockCount > 0) {
-    progressSegments.push(
-      ja ? `模試 ${mockCount} 回受験` : `${mockCount} mock ${mockCount === 1 ? 'attempt' : 'attempts'}`,
-    )
-  }
-
-  return (
-    <>
-      <header className="tc-masthead">
-        <h1>TOEIC Listening &amp; Reading</h1>
-        <p className="tc-masthead-sub">
-          {ja
-            ? '全200問 · 120分 · 職場と日常の実践リスニング＆リーディング'
-            : '200 questions · 120 minutes · Workplace Listening & Reading'}
-        </p>
-        {hasStarted && (
-          <p className="tc-progress-line">{progressSegments.join(' · ')}</p>
-        )}
-      </header>
-
-      <CourseDirectory
-        label="TOEIC course sections"
-        items={TOEIC_SECTIONS.map((section) => ({
-          id: section.id,
-          title: ja ? section.jaTitle : section.title,
-          icon: section.icon,
-          tone: 'blue',
-          summary: ja ? section.jaSummary : section.summary,
-          href: toeicHash(section.id),
-        }))}
-      />
-    </>
-  )
 }
 
 function SkillSectionView({ section, route, state, onToggleLesson, onRecordPractice, language }) {

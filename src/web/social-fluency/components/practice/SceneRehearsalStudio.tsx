@@ -497,7 +497,8 @@ function RehearsalPartnerStage({
         : 'sil';
       const boil = speaking && !reduced ? Math.floor(nowSec * 8) % 3 : 0;
 
-      paintRehearsalPartner(ctx, activeArt, cssW, cssH, stagingId, partner.who, effectiveBeat, speaking, viseme, boil, split);
+      const isNarrowHalf = split && cssW / Math.max(1, cssH) < 1.15;
+      paintRehearsalPartner(ctx, activeArt, cssW, cssH, stagingId, partner.who, effectiveBeat, speaking, viseme, boil, isNarrowHalf);
     };
 
     renderFrame();
@@ -923,9 +924,12 @@ function useRehearsalRecorder(
 
         let drawComposite: (() => void) | null = null;
         if (withVideo) {
+          const stackedMobile = typeof window !== 'undefined' && window.matchMedia('(max-width: 680px)').matches;
+          const outW = stackedMobile ? 540 : VIDEO_W;
+          const outH = stackedMobile ? 680 : VIDEO_H;
           const canvas = document.createElement('canvas');
-          canvas.width = VIDEO_W;
-          canvas.height = VIDEO_H;
+          canvas.width = outW;
+          canvas.height = outH;
           const c2d = canvas.getContext('2d', { alpha: false });
           if (!c2d) throw new Error('no-2d');
           drawComposite = () => {
@@ -933,30 +937,52 @@ function useRehearsalRecorder(
             const cam = cameraVideoRef.current;
             const cur = metaRef.current;
             c2d.fillStyle = '#192939';
-            c2d.fillRect(0, 0, VIDEO_W, VIDEO_H);
+            c2d.fillRect(0, 0, outW, outH);
             if (!cur.camera || !cam || cam.readyState < 2) {
               if (partnerCanvas && partnerCanvas.width > 0) {
-                c2d.drawImage(partnerCanvas, 0, 0, VIDEO_W, VIDEO_H);
+                c2d.drawImage(partnerCanvas, 0, 0, outW, outH);
               }
-              drawCanvasPill(c2d, cur.partnerName, 22, VIDEO_H - 58);
-            } else {
+              drawCanvasPill(c2d, cur.partnerName, 20, outH - 54);
+            } else if (stackedMobile) {
+              const halfH = Math.floor((outH - 2) / 2);
+              // Top: practice partner
               if (partnerCanvas && partnerCanvas.width > 0) {
-                c2d.drawImage(partnerCanvas, 0, 0, VIDEO_W / 2, VIDEO_H);
+                c2d.drawImage(partnerCanvas, 0, 0, outW, halfH);
               }
-              const s = Math.max(VIDEO_W / 2 / cam.videoWidth, VIDEO_H / cam.videoHeight);
+              // Bottom: learner webcam (mirrored)
+              const s = Math.max(outW / cam.videoWidth, halfH / cam.videoHeight);
               if (Number.isFinite(s)) {
-                const sw = VIDEO_W / 2 / s;
-                const sh = VIDEO_H / s;
+                const sw = outW / s;
+                const sh = halfH / s;
                 c2d.save();
-                c2d.translate(VIDEO_W, 0);
+                c2d.translate(outW, halfH + 2);
                 c2d.scale(-1, 1);
-                c2d.drawImage(cam, (cam.videoWidth - sw) / 2, (cam.videoHeight - sh) * 0.44, sw, sh, 0, 0, VIDEO_W / 2, VIDEO_H);
+                c2d.drawImage(cam, (cam.videoWidth - sw) / 2, (cam.videoHeight - sh) * 0.44, sw, sh, 0, 0, outW, halfH);
                 c2d.restore();
               }
               c2d.fillStyle = '#172b38';
-              c2d.fillRect(VIDEO_W / 2 - 1, 0, 2, VIDEO_H);
-              drawCanvasPill(c2d, cur.partnerName, 22, VIDEO_H - 58);
-              drawCanvasPill(c2d, RECORD_UI[cur.lang].mine, VIDEO_W / 2 + 22, VIDEO_H - 58);
+              c2d.fillRect(0, halfH, outW, 2);
+              drawCanvasPill(c2d, cur.partnerName, 18, halfH - 46);
+              drawCanvasPill(c2d, RECORD_UI[cur.lang].mine, 18, outH - 46);
+            } else {
+              // Desktop side-by-side: Left = partner, Right = learner webcam
+              if (partnerCanvas && partnerCanvas.width > 0) {
+                c2d.drawImage(partnerCanvas, 0, 0, outW / 2, outH);
+              }
+              const s = Math.max(outW / 2 / cam.videoWidth, outH / cam.videoHeight);
+              if (Number.isFinite(s)) {
+                const sw = outW / 2 / s;
+                const sh = outH / s;
+                c2d.save();
+                c2d.translate(outW, 0);
+                c2d.scale(-1, 1);
+                c2d.drawImage(cam, (cam.videoWidth - sw) / 2, (cam.videoHeight - sh) * 0.44, sw, sh, 0, 0, outW / 2, outH);
+                c2d.restore();
+              }
+              c2d.fillStyle = '#172b38';
+              c2d.fillRect(outW / 2 - 1, 0, 2, outH);
+              drawCanvasPill(c2d, cur.partnerName, 22, outH - 58);
+              drawCanvasPill(c2d, RECORD_UI[cur.lang].mine, outW / 2 + 22, outH - 58);
             }
           };
           drawComposite();

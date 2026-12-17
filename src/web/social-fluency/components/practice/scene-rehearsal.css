@@ -826,7 +826,21 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .sr .sr-picture[data-split="true"] {
-    border-radius: 11px;
+    aspect-ratio: auto;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    gap: 2px;
+    border-radius: 12px;
+  }
+  .sr .sr-picture[data-split="true"] .sr-stage,
+  .sr .sr-picture[data-split="true"] .sr-self-panel {
+    aspect-ratio: 16 / 10;
+    height: auto;
+  }
+  .sr.prac-picker-card[data-studio="true"] .sr-picture[data-split="true"] .sr-stage,
+  .sr.prac-picker-card[data-studio="true"] .sr-picture[data-split="true"] .sr-self-panel {
+    aspect-ratio: 16 / 10;
+    max-height: 31dvh;
   }
   .sr.prac-picker-card[data-studio="true"] {
     width: calc(100% - 16px);

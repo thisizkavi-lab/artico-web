@@ -93,6 +93,8 @@ const ALLOWED_PUBLIC_DIRS = [
   'audio/tongue-twisters',
   // Shared ambient beds (subtle background noise, no speech)
   'audio/artico-course/v1/ambience',
+  // Rehearsal Studio sculpted 3D half-body classmates (CC0 Pixar-style classroom partners)
+  'models/rehearsal',
   // Vocabulary visual artwork (text/audio for Ch. 05-78 are server-gated; Ch. 01-04 are free)
   'vocabulary-ai',
   'vocabulary-art',
@@ -206,6 +208,10 @@ const MUST_EXIST = [
   'audio/toeic/study/study-p1-lab-dial.m4a',
   'assets/reading/stories/lion-and-mouse/p01.png',
   'assets/reading/stories/lion-and-mouse/p10.png',
+  'models/rehearsal/hana.glb',
+  'models/rehearsal/clara.glb',
+  'models/rehearsal/ken.glb',
+  'models/rehearsal/liam.glb',
 ]
 for (const rel of MUST_EXIST) {
   if (!fs.existsSync(path.join(DIST_DIR, rel))) {
@@ -229,7 +235,8 @@ const MUST_NOT_EXIST = [
   'assets/reading/stories/omusubi-kororin/p02.png',
   'assets/reading/stories/three-little-pigs/p02.png',
   'assets/toeic/part1/p1-study-03.svg',
-  'models',
+  'models/studio',
+  'models/ielts-studio',
   'little-prince',
   'little-prince-studio',
   'ted-cast-sheets',
@@ -241,10 +248,10 @@ for (const rel of MUST_NOT_EXIST) {
   }
 }
 
-// Verify ZERO paid IELTS simulated test chunks (t04..t25), Three.js studio, or TOEIC bank chunks were bundled
+// Verify ZERO paid IELTS simulated test chunks (t04..t25), IELTS SpeakingStudio3D, or TOEIC bank chunks were bundled
 const assetFiles = fs.readdirSync(path.join(DIST_DIR, 'assets'))
 for (const fn of assetFiles) {
-  if (/^(?:t\d\d-(?:shared|ac|gt)|audioTimingsSim25|SpeakingStudio3D|three|expansionPractice|mockForm|diagnosticForm|form0[1-3])/i.test(fn)) {
+  if (/^(?:t\d\d-(?:shared|ac|gt)|audioTimingsSim25|SpeakingStudio3D|expansionPractice|mockForm|diagnosticForm|form0[1-3])/i.test(fn)) {
     throw new Error(`SECURITY LEAK DETECTED: locked exam/bank chunk dist/assets/${fn} was bundled!`)
   }
 }

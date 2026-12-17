@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import React, { Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { ConversationCardBlock, ConversationTurn, SupportLang } from '../../types/course';
 import { resolveText } from '../../lib/i18n';
 import { stopSpeech } from '../../lib/speech';
@@ -7,19 +7,9 @@ import {
   recordedClip,
   socialRecordingGroup,
 } from '../../../recordedCourseAudio';
-import {
-  evaluateStaging,
-  mouthAt,
-  STAGINGS,
-  type Track,
-} from '../study/ink/direction';
-import {
-  getCachedArtForStaging,
-  loadArtForStaging,
-  paintRehearsalPartner,
-} from '../study/ink/stage';
-import { preloadTiming } from '../study/ink/InkStage';
 import './scene-rehearsal.css';
+
+const LazyRehearsalStage3D = React.lazy(() => import('./RehearsalStage3D'));
 
 export interface SceneRehearsalStudioProps {
   lessonNumber: number;
@@ -381,19 +371,12 @@ function RoleAvatar({ person }: { person: ConversationTurn }) {
 }
 
 /**
- * Live TED-Ed / InkStage partner canvas with lip-sync visemes and blinking.
+ * Live 3D Language-Institute Classroom Rehearsal Stage (lazy-loaded Three.js WebGL).
+ * Renders one of the 4 sculpted Pixar-style half-body classmates facing directly
+ * at the learner across a warm sunlit classroom study desk with synchronized
+ * lip-sync, expressive hand gestures, and attentive listening reactions.
  */
-function RehearsalPartnerStage({
-  scene,
-  partner,
-  turnIndex,
-  turnId,
-  lang,
-  speaking,
-  split,
-  audioRef,
-  stageCanvasRef,
-}: {
+function RehearsalPartnerStage(props: {
   scene: ConversationCardBlock;
   partner: ConversationTurn;
   turnIndex: number;
@@ -404,142 +387,25 @@ function RehearsalPartnerStage({
   audioRef: React.RefObject<HTMLAudioElement | null>;
   stageCanvasRef: React.MutableRefObject<HTMLCanvasElement | null>;
 }) {
-  const canvasRef = useRef<HTMLCanvasElement | null>(null);
-  const stagingId = Object.prototype.hasOwnProperty.call(STAGINGS, scene.id) ? scene.id : null;
-  const [loadedArt, setLoadedArt] = useState<{
-    id: string;
-    art: Record<string, HTMLImageElement>;
-  } | null>(() => {
-    const cached = stagingId ? getCachedArtForStaging(stagingId) : null;
-    return stagingId && cached ? { id: stagingId, art: cached } : null;
-  });
-  const packRef = useRef<{ turns: Record<string, Track> }>({ turns: {} });
-  const activeArt = stagingId && loadedArt?.id === stagingId ? loadedArt.art : null;
-  const artReady = Boolean(activeArt);
-
-  useEffect(() => {
-    stageCanvasRef.current = canvasRef.current;
-    return () => {
-      if (stageCanvasRef.current === canvasRef.current) stageCanvasRef.current = null;
-    };
-  }, [stageCanvasRef]);
-
-  useEffect(() => {
-    if (!stagingId) {
-      setLoadedArt(null);
-      return;
-    }
-    let cancelled = false;
-    const cached = getCachedArtForStaging(stagingId);
-    if (cached) {
-      setLoadedArt({ id: stagingId, art: cached });
-    } else {
-      setLoadedArt(null);
-      void loadArtForStaging(stagingId)
-        .then((loaded) => {
-          if (cancelled) return;
-          setLoadedArt({ id: stagingId, art: loaded });
-        })
-        .catch(() => {
-          if (!cancelled) setLoadedArt(null);
-        });
-    }
-    void preloadTiming(stagingId)
-      .then((pack) => {
-        if (!cancelled) packRef.current = pack;
-      })
-      .catch(() => {
-        /* fallback animated visemes remain active */
-      });
-    return () => {
-      cancelled = true;
-    };
-  }, [stagingId]);
-
-  useEffect(() => {
-    const el = canvasRef.current;
-    if (!el || !stagingId || !activeArt) return;
-    const ctx = el.getContext('2d', { alpha: false });
-    if (!ctx) return;
-
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const fallbackVisemes = ['AA', 'EE', 'OH', 'DD', 'sil', 'AA', 'FF'];
-    let raf = 0;
-
-    const renderFrame = () => {
-      const rect = el.getBoundingClientRect();
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      const cssW = Math.max(240, Math.round(rect.width || 640));
-      const cssH = Math.max(160, Math.round(rect.height || 360));
-      const targetW = Math.round(cssW * dpr);
-      const targetH = Math.round(cssH * dpr);
-      if (el.width !== targetW || el.height !== targetH) {
-        el.width = targetW;
-        el.height = targetH;
-      }
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-      const tAudio = speaking && audioRef.current ? audioRef.current.currentTime : 0;
-      const turnNum = Math.max(1, turnIndex + 1);
-      // When waiting for the learner's turn, hold the partner's calm attentive base pose instead of freezing mid-entrance.
-      const beat = evaluateStaging(stagingId, turnNum, tAudio, reduced || !speaking);
-      const nowSec = performance.now() / 1000;
-      const idleBlink = !reduced && !speaking && (nowSec % 3.8) < 0.14;
-      const effectiveBeat = idleBlink
-        ? { ...beat, eyesL: 'blink' as const, eyesR: 'blink' as const, eyesM: beat.eyesM ? ('blink' as const) : undefined }
-        : beat;
-
-      const track = turnId ? packRef.current.turns[turnId] : undefined;
-      const viseme = speaking
-        ? track
-          ? mouthAt(track, tAudio, true)
-          : fallbackVisemes[Math.floor(nowSec * 9) % fallbackVisemes.length]!
-        : 'sil';
-      const boil = speaking && !reduced ? Math.floor(nowSec * 8) % 3 : 0;
-
-      const isNarrowHalf = split && cssW / Math.max(1, cssH) < 1.15;
-      paintRehearsalPartner(ctx, activeArt, cssW, cssH, stagingId, partner.who, effectiveBeat, speaking, viseme, boil, isNarrowHalf);
-    };
-
-    renderFrame();
-    const tick = () => {
-      renderFrame();
-      raf = requestAnimationFrame(tick);
-    };
-    // Animate continuously while speaking or for periodic natural blinks
-    const interval = window.setInterval(() => {
-      if (!speaking) renderFrame();
-    }, 180);
-    if (speaking && !reduced) {
-      raf = requestAnimationFrame(tick);
-    }
-
-    const ro = new ResizeObserver(() => renderFrame());
-    ro.observe(el);
-
-    return () => {
-      cancelAnimationFrame(raf);
-      window.clearInterval(interval);
-      ro.disconnect();
-    };
-  }, [activeArt, audioRef, partner.who, speaking, split, stagingId, turnId, turnIndex]);
-
   return (
-    <figure
-      className={`sr-stage${speaking ? ' speaking' : ''}`}
-      role="img"
-      aria-label={`${resolveText(scene.title, lang)} · ${partner.who}`}
+    <Suspense
+      fallback={
+        <figure
+          className={`sr-stage sr-stage-3d${props.speaking ? ' speaking' : ''}`}
+          role="img"
+          aria-label={`${resolveText(props.scene.title, props.lang)} · ${props.partner.who}`}
+        >
+          <div className="sr-stage-fallback" aria-hidden="true">
+            <span>{props.partner.who}</span>
+          </div>
+          <figcaption className="sr-partner" lang="en">
+            {props.partner.who}
+          </figcaption>
+        </figure>
+      }
     >
-      <canvas ref={canvasRef} className="sr-stage-canvas" />
-      {(!stagingId || !artReady) && (
-        <div className="sr-stage-fallback" aria-hidden="true">
-          <span>{partner.who}</span>
-        </div>
-      )}
-      <figcaption className="sr-partner" lang="en">
-        {partner.who}
-      </figcaption>
-    </figure>
+      <LazyRehearsalStage3D {...props} />
+    </Suspense>
   );
 }
 

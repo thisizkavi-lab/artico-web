@@ -14,6 +14,12 @@ import { homeClock, homeGreeting, readGreetingClock, saveGreetingDay } from './h
 import PathArtwork from './PathArtwork'
 import HomeDeskArtwork from './HomeDeskArtwork'
 import Glyph from './Glyph'
+import {
+  SELF_ASSESSMENT_KEY,
+  localizedTrack,
+  parseSelfAssessment,
+  selfAssessmentCopy,
+} from './selfAssessmentModel'
 import './home.css'
 
 const orientationHref = '#/foundation/orientation/study'
@@ -59,7 +65,7 @@ function DeskLink({ href, icon, art, title, detail, count, primary = false }) {
   </a>
 }
 
-function Today({ today, action, nextReview, plan, planOverview, lang, copy, t, w }) {
+function Today({ today, action, nextReview, plan, planOverview, assessment, lang, copy, t, w }) {
   const { upcoming, lesson, isToday } = planOverview ?? {}
   const planTime = upcoming
     ? [isToday ? w.day : prettyDate(upcoming.key, lang), upcoming.time, spanTime(upcoming.minutes, w)].join(' · ')
@@ -70,6 +76,10 @@ function Today({ today, action, nextReview, plan, planOverview, lang, copy, t, w
     : planTime
   const todayDate = new Intl.DateTimeFormat(lang, { weekday: 'short', month: 'short', day: 'numeric' }).format(asDate(today))
   const detail = action.lesson ? lessonTitle(action.lesson, lang) : copy.topics
+  const assessmentCopy = selfAssessmentCopy(lang)
+  const assessmentDetail = assessment
+    ? `${localizedTrack(assessment.trackId, lang).name} · ${prettyDate(assessment.date, lang)}`
+    : assessmentCopy.homeSubtitle
   return <section className="ah-today" aria-labelledby="ah-today-title" data-study-next={action.kind}>
     <div className="ah-today-head">
       <h2 id="ah-today-title">{w.day}</h2><time dateTime={today}>{todayDate}</time>
@@ -81,6 +91,8 @@ function Today({ today, action, nextReview, plan, planOverview, lang, copy, t, w
           detail={detail} />}
     <DeskLink href="#/progress" icon="calendar"
       title={plan ? t('Study plan and progress') : t('Make a study plan')} detail={planDetail} />
+    <DeskLink href="#/self-assessment" icon="reflect"
+      title={assessmentCopy.pageTitle} detail={assessmentDetail} />
     {action.kind !== 'review' && nextReview && <p className="ah-next-review">
       <Glyph name="check" size={15} />{w.later} <time dateTime={nextReview}>{prettyDate(nextReview, lang)}</time>
     </p>}
@@ -129,6 +141,7 @@ export default function Home({ learning = emptyLearning, name = '' }) {
   const nextReview = due.length ? null : Object.values(reviews).map(record => record.due).sort()[0]
   const plan = readPlan(learning.responses?.[PLAN_KEY])
   const planOverview = currentHomePlan(plan, today)
+  const assessment = parseSelfAssessment(learning.responses?.[SELF_ASSESSMENT_KEY])
   const describe = (path) => lastActivity(path, lang, language, t)
   const last = describe(learning.last)
   const guide = isGuidePath(learning.last)
@@ -161,7 +174,7 @@ export default function Home({ learning = emptyLearning, name = '' }) {
           </div>
           <span className="ah-art" aria-hidden="true"><PathArtwork animated name={card.art} /></span>
         </a>
-        <Today action={todayAction} {...{ today, nextReview, plan, planOverview, lang, copy, t, w }} />
+        <Today action={todayAction} {...{ today, nextReview, plan, planOverview, assessment, lang, copy, t, w }} />
       </div>
       <div className="ah-shelf">
         {showTools && <section aria-labelledby="ah-tools-title">

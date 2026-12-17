@@ -2,7 +2,7 @@ import { loadRecordingGroup, socialRecordingGroup } from './recordedCourseAudio'
 import { loadLessonData } from './social-fluency/lib/data'
 import {
   loadApplication, loadFoundation, loadHome, loadLibrary, loadOtherHalf,
-  loadProgress, loadSocialFluency, loadVocabulary,
+  loadProgress, loadSelfAssessment, loadSocialFluency, loadVocabulary,
 } from './screenLoaders'
 
 const screens = {
@@ -11,6 +11,7 @@ const screens = {
   practice: loadLibrary,
   home: loadHome,
   progress: loadProgress,
+  'self-assessment': loadSelfAssessment,
   foundation: loadFoundation,
   lesson: loadSocialFluency,
   vocabulary: loadVocabulary,

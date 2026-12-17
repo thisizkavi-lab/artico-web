@@ -49,6 +49,11 @@ export default function Glyph({ name, size = 20 }) {
       <rect x="3" y="5" width="18" height="16" rx="3" />
       <path d="M7 3v4m10-4v4M3 10h18m-13 5 2.5 2.5 5-5" />
     </>,
+    reflect: <>
+      <rect x="4" y="4" width="16" height="17" rx="3" />
+      <path d="M9 4.5V3.5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 3.5v1" />
+      <path d="m8.5 12 2.2 2.2L15.5 9.4M8.5 17h7" />
+    </>,
     save: <path d="M6 3h12v18l-6-4-6 4Z" />,
   }
   return (

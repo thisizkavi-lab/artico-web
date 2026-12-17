@@ -19,8 +19,9 @@ import CourseAccessGate from './CourseAccessGate'
 import { vocabularyTopicTitle } from './vocabularyTopicTitles'
 import {
   loadApplication, loadFoundation, loadHome, loadLibrary, loadOtherHalf,
-  loadProgress, loadSocialFluency, loadVocabulary,
+  loadProgress, loadSelfAssessment, loadSocialFluency, loadVocabulary,
 } from './screenLoaders'
+import { selfAssessmentCopy } from './selfAssessmentModel'
 import './english-shell.css'
 import { getLearningStage } from './pathway'
 import { isStaleAssetFailure, shouldRefreshStaleAssets } from './routeRecovery.js'
@@ -32,6 +33,7 @@ const webScreens = import.meta.env.MODE === 'ios' ? null : {
   Home: lazy(loadHome),
   Courses: lazy(() => loadLibrary().then(mod => ({ default: mod.Courses }))),
   Progress: lazy(loadProgress),
+  SelfAssessment: lazy(loadSelfAssessment),
   PracticeLibrary: lazy(() => loadLibrary().then(mod => ({ default: mod.PracticeLibrary }))),
   Saved: lazy(() => loadLibrary().then(mod => ({ default: mod.Saved }))),
 }
@@ -132,7 +134,7 @@ class LearningBoundary extends Component {
 }
 
 export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
-  const { Home, Courses, Progress, PracticeLibrary, Saved } = screens
+  const { Home, Courses, Progress, SelfAssessment, PracticeLibrary, Saved } = screens
   const { t, language, activeLanguage } = useLanguage()
   const { enabled: accountsEnabled, user, canStudySocial, canStudyApplication, notice: accountNotice } = useAccount()
   const mainRef = useRef(null)
@@ -285,6 +287,10 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       document.title = `${base} · artico`
       return
     }
+    if (route.page === 'self-assessment') {
+      document.title = `${selfAssessmentCopy(activeLanguage).pageTitle} · artico`
+      return
+    }
     const foundation = foundationSteps.find((step) => step.id === route.id)
     const pageName = { home: 'Home', account: 'Account', courses: 'Learn', practice: 'Practice', progress: 'Your progress', saved: 'Saved phrases' }[route.page]
     const chapterTitle = route.page === 'lesson' ? socialChapterTitle(route.id, activeLanguage) : null
@@ -313,7 +319,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     )
   }
   const guide = route.page === 'foundation' && ['orientation', 'how-it-works'].includes(route.id)
-  const activeNav = guide || ['home', 'progress', 'saved'].includes(route.page)
+  const activeNav = guide || ['home', 'progress', 'self-assessment', 'saved'].includes(route.page)
     ? 'home'
     : route.page === 'account' ? 'account' : 'courses'
   // The phone tab owns settings at narrow widths. Close an open desktop
@@ -381,6 +387,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     )
   else if (route.page === 'practice') screen = <PracticeLibrary learning={learning} />
   else if (route.page === 'progress') screen = <Progress key={route.path} learning={learning} update={update} reviewDue={route.path === '/progress?review'} />
+  else if (route.page === 'self-assessment') screen = <SelfAssessment learning={learning} update={update} />
   else if (route.page === 'saved')
     screen = <Saved learning={learning} save={save} notify={notify} />
   else if (route.page === 'foundation')

@@ -74,7 +74,7 @@ export function sanitizeLearning(input) {
       .filter(
         ([id, value]) =>
           id === TONGUE_TWISTERS_DONE_KEY ? value === '1' :
-          /^(?:ch(?:0[1-9]|[1-8]\d|9[0-7])-b\d+-\d+|progress-learning-plan|progress-self-check|progress-calendar-schedule|foundation-(?:orientation(?:-profile)?|how-it-works(?:-plan)?|letters|hear|write|sounds|tongue-intro)|application-(?:tests|smalltalk|interviews|presentations|academic|storytelling|humor|writing|reading|ideas)-[0-2]|application-academic-(?:location|goal|done-(?:0[1-6]\.\d{2}|0[1-9]|[12]\d|3[0-2])|workshop-[a-z0-9-]{2,64})|application-storytelling-(?:(?:note|retry|choice|done)-(?:0[1-9]|1\d|2[0-8])|location)|application-smalltalk-(?:note|reflection|done)-(?:0[1-9]|1[0-2])|ch34-note-o[34]|application-jobs-(?:(?:note|done)-[1-8]\.\d{1,2}|location|role)|application-presentations-(?:(?:note|done)-(?:0[1-9]|1\d|20)|rubric-(?:science|lab|defense|business|product|teaching|proposal|toast|custom)-[1-8]|half-life-(?:60|30|15|8|brainstorm)|context|course-goal|blueprint-(?:science|lab|defense|business|product|teaching|proposal|toast|custom)-(?:occasion|audience|audienceNeeds|constraints|goal|message|soWhat|evidence|limits|structure|narrative|vignette|opening|body|ending|title|visuals|dataCheck|language|delivery|rehearsal|feedback|questions|fallback|review|revision|acknowledgements)|blueprint-(?:science|business|product|teaching|proposal|toast|custom)-(?:type|purpose|background|explanation|contingency)))$/.test(
+          /^(?:ch(?:0[1-9]|[1-8]\d|9[0-7])-b\d+-\d+|home-self-assessment|progress-learning-plan|progress-self-check|progress-calendar-schedule|foundation-(?:orientation(?:-profile)?|how-it-works(?:-plan)?|letters|hear|write|sounds|tongue-intro)|application-(?:tests|smalltalk|interviews|presentations|academic|storytelling|humor|writing|reading|ideas)-[0-2]|application-academic-(?:location|goal|done-(?:0[1-6]\.\d{2}|0[1-9]|[12]\d|3[0-2])|workshop-[a-z0-9-]{2,64})|application-storytelling-(?:(?:note|retry|choice|done)-(?:0[1-9]|1\d|2[0-8])|location)|application-smalltalk-(?:note|reflection|done)-(?:0[1-9]|1[0-2])|ch34-note-o[34]|application-jobs-(?:(?:note|done)-[1-8]\.\d{1,2}|location|role)|application-presentations-(?:(?:note|done)-(?:0[1-9]|1\d|20)|rubric-(?:science|lab|defense|business|product|teaching|proposal|toast|custom)-[1-8]|half-life-(?:60|30|15|8|brainstorm)|context|course-goal|blueprint-(?:science|lab|defense|business|product|teaching|proposal|toast|custom)-(?:occasion|audience|audienceNeeds|constraints|goal|message|soWhat|evidence|limits|structure|narrative|vignette|opening|body|ending|title|visuals|dataCheck|language|delivery|rehearsal|feedback|questions|fallback|review|revision|acknowledgements)|blueprint-(?:science|business|product|teaching|proposal|toast|custom)-(?:type|purpose|background|explanation|contingency)))$/.test(
             id,
           ) &&
           typeof value === 'string' &&
@@ -571,6 +571,7 @@ export function parseRoute(hash) {
   }
   if (page === 'account') return { path: '/account', page: 'account' }
   if (page === 'home') return { path: '/home', page: 'home' }
+  if (page === 'self-assessment') return { path: '/self-assessment', page: 'self-assessment' }
   if (['courses', 'practice', 'progress', 'saved'].includes(page)) return { path, page }
   if (
     page === 'lesson' &&

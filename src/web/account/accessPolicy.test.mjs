@@ -48,7 +48,7 @@ test('Audio groups & InkStage blocks only mark free scope as public', () => {
 })
 
 test('Tour & catalog routes stay publicly browsable without bouncing to landing', () => {
-  for (const page of ['home', 'courses', 'foundation', 'progress', 'saved', 'practice', 'account', 'invite']) {
+  for (const page of ['home', 'courses', 'foundation', 'progress', 'self-assessment', 'saved', 'practice', 'account', 'invite']) {
     assert.equal(requiredCourseForRoute({ page }), null)
   }
 })

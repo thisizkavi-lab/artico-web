@@ -41,7 +41,7 @@ export function isFreeInkBlock(blockId) {
  */
 export function requiredCourseForRoute(route) {
   if (!route) return null
-  if (['home', 'courses', 'progress', 'saved', 'practice', 'account', 'foundation', 'invite'].includes(route.page)) {
+  if (['home', 'courses', 'progress', 'self-assessment', 'saved', 'practice', 'account', 'foundation', 'invite'].includes(route.page)) {
     return null
   }
   if (route.page === 'lesson') {

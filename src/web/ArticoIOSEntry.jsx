@@ -1,11 +1,12 @@
 import ArticoWeb from './ArticoWeb'
 import Home from './Home'
 import Progress from './Progress'
+import SelfAssessment from './SelfAssessment'
 import { Courses, PracticeLibrary, Saved } from './Library'
 import { loadRecordingGroup, socialRecordingGroup } from './recordedCourseAudio'
 import { loadLessonData } from './social-fluency/lib/data'
 
-const screens = { Home, Courses, Progress, PracticeLibrary, Saved }
+const screens = { Home, Courses, Progress, SelfAssessment, PracticeLibrary, Saved }
 
 function prepareRoute(route) {
   if (route.page !== 'lesson') return

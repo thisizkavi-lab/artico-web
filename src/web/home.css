@@ -113,6 +113,7 @@
 .ah-symbol, .ah-count { display: grid; place-items: center; background: var(--surface-strong); color: var(--path-link); }
 .ah-symbol { width: 40px; height: 40px; border-radius: 12px; flex: none; }
 .ah-symbol--compass { background: var(--path-mint); color: var(--path-mint-ink, #286355); }
+.ah-symbol--reflect { background: var(--path-mint); color: var(--path-mint-ink, #286355); }
 .ah-symbol--calendar { background: var(--path-yellow); color: var(--path-yellow-ink, #81601e); }
 .ah-symbol--repeat { background: var(--path-peach); color: var(--path-peach-ink, #943e2f); }
 .ah-count { min-width: 28px; min-height: 28px; padding: 2px 8px; border-radius: 20px; font-size: 14px; font-weight: 650; }

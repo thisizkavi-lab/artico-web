@@ -3,6 +3,7 @@ import { ieltsArea, ieltsPath } from './ieltsNavigation'
 import { parseRoute } from './learning'
 import { findSocialLessonMeta } from './social-fluency/catalog'
 import { socialChapterTitle } from './social-fluency/navigationLabels'
+import { selfAssessmentCopy } from './selfAssessmentModel'
 
 export function breadcrumbItems(route, { t = value => value, language = 'en', activeLanguage = language, foundationTitle, stageTitle } = {}) {
   const ja = language === 'ja'
@@ -181,6 +182,8 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', ac
   else if (route.page === 'courses' && ['/courses?social', '/courses?foundation'].includes(route.path))
     items = [learn, { label:t(route.path === '/courses?social' ? 'Social Fluency' : 'Level Zero') }]
   else if (route.page === 'account') items = [{label:t('Account')}]
+  else if (route.page === 'self-assessment')
+    items = [{ label:t('Home'), href:'#/home' }, { label:selfAssessmentCopy(activeLanguage).pageTitle }]
   else if (route.page === 'saved' || route.page === 'progress')
     items = [{ label:t('Home'), href:'#/home' }, { label:t(route.page === 'saved' ? 'Saved phrases' : route.path === '/progress?review' ? 'Review' : 'Progress') }]
   else items = [{ label:t({ home:'Home', courses:'Learn', progress:'Progress', practice:'Practice' }[route.page] || 'Learn'), href:'#' + route.path }]

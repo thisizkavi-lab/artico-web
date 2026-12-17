@@ -8,15 +8,15 @@ const root=new URL('../../public/audio/artico-course/v1/',import.meta.url)
 const {clips}=JSON.parse(await readFile(new URL('index/vocab-38.json',root),'utf8'))
 const art=[...source.match(/^const recorded=\[([\s\S]*?)\]/m)[1].matchAll(/'([^']+)'/g)].map(m=>m[1])
 
-test('24 exact still artworks and the transfer scene keep original configured audio without supplying a different PIN',async()=>{
+test('24 exact still artworks, the transfer scene, and dedicated PIN keep recorded audio',async()=>{
  assert.equal(new Set(art).size,24)
  assert.match(registry,/Object\.fromEntries\(finance38StaticTerms\.map/)
  assert.match(registry,/'transfer money':\(_uid,_term,still\)=> <RoutineCanvas scene=\{finance38Transfer\} still=\{still\}\/>/)
- for(const term of [...art,'transfer money']){
-  assert.ok(registry.includes(`'${term}':`),term)
+ for(const term of [...art,'transfer money','PIN']){
+  if(term!=='PIN') assert.ok(registry.includes(`'${term}':`),term)
   assert.ok((await readFile(new URL(clips[term][1],root))).length>1000,term)
  }
- assert.ok(!clips.PIN)
+ assert.ok(clips.PIN__female && clips.PIN__male)
 })
 test('One equal transfer is posted to both accounts simultaneously, without a transient change in their combined total',()=>{
  const initial=transfer38Pose(.38),flying=transfer38Pose(1.58),settled=transfer38Pose(finance38Transfer.poster)

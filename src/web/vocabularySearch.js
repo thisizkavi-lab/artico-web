@@ -6,8 +6,27 @@ import { numberGroups } from './vocabularyLesson02'
 import { vocabularyJapanese } from './vocabularySupport'
 import { vocabularyStudyGloss } from './vocabularyStudyLocale'
 import { vocabularyStudyPlan } from './vocabularyStudyInventory'
+import { vocabularyFirstOccurrence } from './vocabularyDedup'
+import { vocabularyReviewAudioTopic } from './vocabularyStudyMode'
+import { vocabularyReviewedAudio } from './vocabularyReviewedMedia'
 
 export { vocabularyStudyGloss }
+
+export function vocabularySearchAudio(entry) {
+  const topic = entry?.lesson
+  const term = entry?.term
+  if (!topic || !term) return { key: term || '', fallbackTopic: undefined }
+  const original = vocabularyReviewedAudio(term, topic)
+  const prior = topic === 38 && term === 'PIN' ? undefined : vocabularyFirstOccurrence(term, topic)?.chapter
+  const fallback =
+    (original?.topic !== topic && original?.topic) ||
+    vocabularyReviewAudioTopic(topic, term) ||
+    (prior < topic ? prior : undefined)
+  return {
+    key: original?.key || term,
+    fallbackTopic: fallback,
+  }
+}
 
 const topicByLesson = new Map(topics.map((t) => [t.sourceLesson, t]))
 

@@ -258,7 +258,7 @@
   filter:drop-shadow(0 0 1px #172c495f) drop-shadow(0 1px 1px #172c491f);
 }
 .vl-atlas .vl-atlas-language {
-  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:start; gap:5px;
+  position:relative; display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:start; gap:5px;
 }
 .vl-atlas-audio-source { margin-top:1px; }
 .vl-atlas-audio-status {

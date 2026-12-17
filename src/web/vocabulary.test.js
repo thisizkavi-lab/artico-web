@@ -446,3 +446,52 @@ test('Atlas camera zoom does not drift away from the wheel anchor, and pan stays
   assert.ok(atlasFit({ bounds:[478,145,480,148],pin:[479,146] },1000,510).k>=20)
   assert.ok(atlasFit({ kind:'ocean',pin:[125,350] },1000,510).k>1)
 })
+
+test('World Atlas and Vocabulary Search route all playback through RecordedVocabularyButton without browser TTS', () => {
+  const worldMap = readFileSync(new URL('./VocabularyWorldMap.jsx', import.meta.url), 'utf8')
+  const searchUi = readFileSync(new URL('./Vocabulary.jsx', import.meta.url), 'utf8')
+  const searchLib = readFileSync(new URL('./vocabularySearch.js', import.meta.url), 'utf8')
+  assert.doesNotMatch(worldMap, /VocabularyAtlasSpeak|useAtlasSpeech|speechSynthesis/)
+  assert.match(worldMap, /<RecordedVocabularyButton[\s\S]*atlasSpokenName\(place\)/)
+  assert.match(worldMap, /<RecordedVocabularyButton[\s\S]*place\.examples\.join\(' '\)/)
+  assert.match(searchLib, /export function vocabularySearchAudio/)
+  assert.match(searchUi, /vocabularySearchAudio/)
+  assert.match(searchUi, /fallbackTopic=\{audio\?\.fallbackTopic\}/)
+})
+
+test('All 78 Vocabulary indexes provide dual-voice female and male clips including PIN and all World Atlas entries', async () => {
+  const { atlasSpokenName } = await import('./vocabularyAtlasMedia.js')
+  const atlasData = JSON.parse(readFileSync(new URL('./vocabularyWorldMapData.json', import.meta.url), 'utf8'))
+  const recordedByCode = Object.fromEntries(countries.map(c => [c.code, c]))
+  const audioBase = new URL('../../public/audio/artico-course/v1/', import.meta.url)
+
+  for (let t = 1; t <= 78; t++) {
+    const pad = String(t).padStart(2, '0')
+    const idx = JSON.parse(readFileSync(new URL(`index/vocab-${pad}.json`, audioBase), 'utf8'))
+    const clips = idx.clips || {}
+    const baseKeys = Object.keys(clips).filter(k => !k.endsWith('__female') && !k.endsWith('__male'))
+    assert.ok(baseKeys.length > 0, `vocab-${pad} has clips`)
+    for (const key of baseKeys) {
+      const base = clips[key]
+      const fem = clips[`${key}__female`]
+      const mal = clips[`${key}__male`]
+      assert.ok(fem && mal, `vocab-${pad}:${key} missing dual-voice pair`)
+      assert.equal(base[0], fem[0], `vocab-${pad}:${key} female transcript mismatch`)
+      assert.equal(base[0], mal[0], `vocab-${pad}:${key} male transcript mismatch`)
+      assert.ok(readFileSync(new URL(fem[1], audioBase)).length > 1000, `vocab-${pad}:${key} female clip too small`)
+      assert.ok(readFileSync(new URL(mal[1], audioBase)).length > 1000, `vocab-${pad}:${key} male clip too small`)
+    }
+    if (t === 38) {
+      assert.ok(clips['PIN'] && clips['PIN__female'] && clips['PIN__male'], 'vocab-38 includes dual-voice PIN')
+    }
+    if (t === 1) {
+      for (const [code, place] of [...Object.entries(atlasData.countries), ...Object.entries(atlasData.waters)]) {
+        const ex = recordedByCode[code]
+        const nameKey = ex ? `${ex.country}. ${ex.nationality}` : atlasSpokenName(place)
+        assert.ok(clips[nameKey] && clips[`${nameKey}__male`], `vocab-01 missing atlas name: ${nameKey}`)
+        const exKey = (place.examples || []).join(' ').trim()
+        assert.ok(clips[exKey] && clips[`${exKey}__male`], `vocab-01 missing atlas examples for ${code}`)
+      }
+    }
+  }
+})

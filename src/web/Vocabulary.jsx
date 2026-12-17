@@ -227,6 +227,7 @@ function VocabularyIndex({ japanese }) {
                 <ul className="vl-word-hits">
                   {wordResults.items.map((hit) => {
                     const gloss=searchMod?.vocabularySearchGloss?.(hit,lang)
+                    const audio=searchMod?.vocabularySearchAudio?.(hit)
                     return (
                       <li key={hit.id} className="vl-word-hit">
                         <a className="vl-word-hit-link" href={topicHref(hit.lesson)}>
@@ -242,8 +243,9 @@ function VocabularyIndex({ japanese }) {
                           <span className="vl-lesson-arrow" aria-hidden="true">→</span>
                         </a>
                         <RecordedVocabularyButton
-                          text={hit.term}
+                          text={audio?.key || hit.term}
                           topic={hit.lesson}
+                          fallbackTopic={audio?.fallbackTopic}
                           japanese={japanese}
                           className="vl-search-audio"
                         />

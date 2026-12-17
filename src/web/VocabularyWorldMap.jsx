@@ -3,7 +3,7 @@ import { useLanguage } from './Language'
 import { countries } from './vocabularyLesson01'
 import geometry from './vocabularyWorldMapData.json'
 import RecordedVocabularyButton from './RecordedVocabularyButton'
-import VocabularyAtlasSpeak, { useAtlasSpeech } from './VocabularyAtlasSpeak'
+import { stopSpeech } from './social-fluency/lib/speech'
 import { atlasFlagCode, atlasSpokenName } from './vocabularyAtlasMedia'
 import { vocabularyStudyGloss } from './vocabularyStudyLocale'
 import { oceanExampleGloss, oceanNepaliNames } from './vocabularyOceanGlosses'
@@ -109,7 +109,6 @@ export default function VocabularyWorldMap({ japanese }) {
   const t=(key)=>localeText[key][i]
   const id = useId()
   const [active,setActive] = useState(null)
-  const speech = useAtlasSpeech()
   const current=active?.id ?? ''
   const place=index[current]
   const existing=recorded[current]
@@ -122,7 +121,7 @@ export default function VocabularyWorldMap({ japanese }) {
       })).sort((a,b)=>a.title.localeCompare(b.title,lang)))]
   },[lang,i])
   const close = () => {
-    speech.stop()
+    stopSpeech()
     setActive(null)
   }
   function choose(key,point) {
@@ -133,15 +132,14 @@ export default function VocabularyWorldMap({ japanese }) {
       return
     }
     const at=point || item.pin
-    if (key !== current) speech.stop()
+    if (key !== current) stopSpeech()
     setActive({ id:key,point:at })
     compass.focus(item,at)
   }
   const compass = useAtlasCamera({ width,height,select:choose,dismiss:close,anchor:active?.point })
   const mount = useCallback(node => {
     compass.root.current = node
-    speech.section.current = node
-  }, [compass.root, speech.section])
+  }, [compass.root])
   const flag = atlasFlagCode(current, place?.kind)
   const selectedName = place && cleanName(current, place, lang)
   const nationality = existing && vocabularyStudyGloss(existing.nationality,1,lang)
@@ -198,13 +196,16 @@ export default function VocabularyWorldMap({ japanese }) {
                   {originalPlace && <p className="vl-atlas-context" lang="en">{originalPlace}</p>}
                   {existing && <><span>{t('nationality')}</span> <strong lang="en">{existing.nationality}</strong>
                     {nationality && <small lang={lang}>{nationality}</small>}</>}
-                  <small className="vl-atlas-audio-source">{t(existing ? 'recordingAudio' : 'deviceAudio')}</small>
+                  <small className="vl-atlas-audio-source">{t('recordingAudio')}</small>
                 </div>
-                {existing ? <RecordedVocabularyButton key={current} text={existing.country+'. '+existing.nationality}
-                    japanese={japanese} className="vl-world-audio vl-world-recorded-audio" />
-                  : <VocabularyAtlasSpeak playing={speech.playing==='name'}
-                    label={t(speech.playing==='name' ? 'stopAudio' : 'listenName')+': '+place.name}
-                    onClick={()=>speech.toggle('name', atlasSpokenName(place))} />}
+                <RecordedVocabularyButton
+                  key={current + ':name'}
+                  text={existing ? existing.country + '. ' + existing.nationality : atlasSpokenName(place)}
+                  topic={1}
+                  japanese={japanese}
+                  labels={{ play: t('listenName'), pause: t('stopAudio') }}
+                  className="vl-world-audio vl-world-recorded-audio"
+                />
               </div>
               <div className="vl-atlas-language">
                 <div>
@@ -215,11 +216,17 @@ export default function VocabularyWorldMap({ japanese }) {
                       {support && <small className="vl-atlas-example-meaning" lang={lang}>{support}</small>}</p>
                   })}
                 </div>
-                <VocabularyAtlasSpeak playing={speech.playing==='examples'}
-                  label={t(speech.playing==='examples' ? 'stopAudio' : 'listenExamples')+' · '+t('deviceAudio')}
-                  onClick={()=>speech.toggle('examples', place.examples.join(' '))} />
+                {place.examples?.length > 0 && (
+                  <RecordedVocabularyButton
+                    key={current + ':examples'}
+                    text={place.examples.join(' ')}
+                    topic={1}
+                    japanese={japanese}
+                    labels={{ play: t('listenExamples'), pause: t('stopAudio') }}
+                    className="vl-world-audio vl-world-recorded-audio"
+                  />
+                )}
               </div>
-              {speech.message && <p className="vl-atlas-audio-status" role="status">{t(speech.message)}</p>}
             </aside>
           )}
         </div>

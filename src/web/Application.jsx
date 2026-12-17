@@ -2,9 +2,12 @@ import { lazy, Suspense, useState } from 'react'
 import { useLanguage } from './Language'
 import { applicationTrack, applicationResponseKey } from './applicationTracks'
 import EnglishTestsDirectory from './EnglishTestsDirectory'
-import ProtectedApplicationCourse from './ProtectedApplicationCourse'
-import { isProtectedMode } from './account/accessPolicy'
+import CourseAccessGate from './CourseAccessGate'
+import { useAccount } from './account/AccountContext'
+import { getApplicationGate, isProtectedMode } from './account/accessPolicy'
+import outlines from './publicCourseOutlines.json'
 import './application.css'
+import './course-access.css'
 
 const OtherHalfCourse = lazy(() => import('./OtherHalfCourse'))
 const IeltsCourse = lazy(() => import('./IeltsCourse'))
@@ -79,12 +82,70 @@ function TrackExercise({ track, language, learning, update }) {
   )
 }
 
+function ApplicationBetaNotice({ classified, ja }) {
+  const { outline } = classified
+  return (
+    <section className="aw-page ac-lesson">
+      <header className="aw-heading">
+        <p className="aw-eyebrow">{outline.title} · Application Layer Beta</p>
+        <h1>{classified.lessonTitle || outline.title}</h1>
+      </header>
+      <div className="ac-gate-card">
+        <h2>{ja ? 'Application Layer ベータアクセスが有効です' : 'Application Layer beta access is active'}</h2>
+        <p>
+          {ja
+            ? 'このアカウントには Application Layer へのアクセス権が付与されています。有料パートの教材データは公開ビルドから分離されており、サーバー配信の準備が整い次第そのまま利用できます。'
+            : 'Your account holds an active Application Layer entitlement. Paid Application exam and lesson banks are kept out of public static files on this preview while Social Fluency checkout and playback are verified.'}
+        </p>
+      </div>
+      <div className="ac-gate-actions" style={{ marginTop: 18 }}>
+        <a className="ac-back-to-course" href={classified.outlineHref}>
+          ← {ja ? 'コース概要に戻る' : 'Back to course hub'}
+        </a>
+        {classified.freeHref && (
+          <a className="ac-back-to-course" href={classified.freeHref}>
+            {ja ? '無料レッスンを開く' : 'Open free sample'} →
+          </a>
+        )}
+      </div>
+    </section>
+  )
+}
+
 export default function Application({ route, learning, update }) {
   const { language } = useLanguage()
+  const { canStudyApplication } = useAccount()
+
   if (isProtectedMode()) {
-    return <ProtectedApplicationCourse route={route} />
+    const gate = getApplicationGate(route, outlines)
+    if (gate) {
+      if (canStudyApplication) {
+        return <ApplicationBetaNotice classified={gate} ja={language === 'ja'} />
+      }
+      return (
+        <CourseAccessGate
+          courseId="application"
+          eyebrow={`${gate.outline.title} · Application Layer`}
+          title={gate.lessonTitle || gate.outline.title}
+          returnTo={'#' + (route.path || '')}
+          outlineHref={gate.outlineHref}
+          freeHref={gate.freeHref}
+        />
+      )
+    }
   }
-  if (route.id === 'other-half') return <Suspense fallback={<div className="aw-page" role="status">Opening The Other Half of English…</div>}><OtherHalfCourse route={route}/></Suspense>
+
+  if (route.id === 'other-half') {
+    // On protected preview, map legacy /introduction directly onto the canonical OtherHalfEssay
+    const safeRoute = isProtectedMode() && route.chapter === 'introduction'
+      ? { ...route, chapter: null }
+      : route
+    return (
+      <Suspense fallback={<div className="aw-page" role="status">Opening The Other Half of English…</div>}>
+        <OtherHalfCourse route={safeRoute} />
+      </Suspense>
+    )
+  }
   if (route.id === 'tests' && route.exam === 'toeic') return <Suspense fallback={<div className="aw-page" role="status">Loading TOEIC…</div>}><ToeicCourse route={route}/></Suspense>
   if (route.id === 'tests' && !route.exam) return <EnglishTestsDirectory />
   if (route.id === 'tests') return <Suspense fallback={<div className="aw-page" role="status">Loading English Tests…</div>}><IeltsCourse route={route}/></Suspense>

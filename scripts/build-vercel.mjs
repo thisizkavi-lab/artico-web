@@ -2,19 +2,19 @@
 /**
  * Protected Vercel production/preview build for Artico.
  *
- * 1. Compiles course manifests and locales (Node-only; skips Python cairosvg steps whose
- *    outputs are already committed in public/).
- * 2. Builds the Vite SPA with VITE_ARTICO_ACCOUNTS=1 and ARTICO_VERCEL_PROTECTED=1,
- *    serving from base '/' and replacing locked Application Layer course bundles with
- *    ProtectedApplicationCourse (public outlines + free Lesson 1 previews + server gate).
+ * 1. Generates zero-leak protected metadata + Free Lesson 1 stubs directly from origin/main
+ *    so all 9 Application courses render the exact canonical GitHub Pages UI without bundling
+ *    paid lessons (Lesson 2+), paid exam/mock banks, answer keys, or locked texts.
+ * 2. Builds the Vite SPA with VITE_ARTICO_ACCOUNTS=1 and ARTICO_VERCEL_PROTECTED=1.
  * 3. Selectively copies ONLY explicitly free and shared runtime public assets into dist/:
- *    - Free audio: Orientation / Level Zero, Social Fluency Ch. 01 (Greetings), Vocabulary Ch. 01–04
+ *    - Free audio: Orientation / Level Zero, Social Fluency Ch. 01 (Greetings), Vocabulary Ch. 01–04,
+ *      and the 2 audio clips for TOEIC Free Part 1 Lesson 1.
  *    - Free lesson JSON: Social Fluency manifest.json + lesson-1.json
  *    - Free InkStage timings: l1-* only
- *    - Shared artwork: icons, fonts, InkStage sprites/rooms, vocabulary illustrations, course art
+ *    - Shared artwork + TOEIC hub hero/L1 photos + Reading shelf covers (p01.png) & Free Story 1 (lion-and-mouse)
  *    - EXCLUDES 100% of paid lessons (Ch. 02–145), paid search-index, paid audio indexes & MP3s
- *      (lesson-002..145, vocab-05..78, ielts, toeic, everyday), paid InkStage timings (l2..l145),
- *      paid reading/toeic artwork, and unused prototype directories.
+ *      (lesson-002..145, vocab-05..78, ielts, paid toeic, everyday), paid InkStage timings (l2..l145),
+ *      paid reading story pages & memes, and unused prototype directories.
  * 4. Runs strict build-time leak & file-count assertions; fails the build on any leak.
  */
 import fs from 'node:fs'
@@ -36,7 +36,10 @@ function runStep(cmd, args, extraEnv = {}) {
   }
 }
 
-console.log('[build-vercel] 1/3 Building protected Vite bundle…')
+console.log('[build-vercel] 1/4 Generating zero-leak course stubs from canonical source…')
+runStep(process.execPath, [path.join(REPO_ROOT, 'scripts/generate-protected-stubs.mjs')])
+
+console.log('[build-vercel] 2/4 Building protected Vite bundle…')
 const viteBin = path.join(REPO_ROOT, 'node_modules/.bin/vite')
 runStep(viteBin, ['build'], {
   VERCEL: '1',
@@ -44,7 +47,7 @@ runStep(viteBin, ['build'], {
   ARTICO_VERCEL_PROTECTED: '1',
 })
 
-console.log('[build-vercel] 2/3 Copying whitelisted free & shared assets into dist/…')
+console.log('[build-vercel] 3/4 Copying whitelisted free & shared assets into dist/…')
 
 function copyFile(src, dest) {
   fs.mkdirSync(path.dirname(dest), { recursive: true })
@@ -71,7 +74,7 @@ for (const rootFile of ['favicon.svg', 'landing-hero-background.svg']) {
   if (fs.existsSync(src)) copyFile(src, path.join(DIST_DIR, rootFile))
 }
 
-// Shared UI & course artwork (EXCLUDING paid reading & toeic asset trees)
+// Shared UI & course artwork (EXCLUDING paid reading pages/memes & paid toeic asset trees)
 const ALLOWED_PUBLIC_DIRS = [
   'fonts',
   'assets/alphabet',
@@ -103,6 +106,37 @@ const ALLOWED_PUBLIC_DIRS = [
 
 for (const relDir of ALLOWED_PUBLIC_DIRS) {
   copyTree(path.join(PUBLIC_DIR, relDir), path.join(DIST_DIR, relDir))
+}
+
+// TOEIC Hub hero SVG + Free Part 1 Lesson 1 (l1-photo-aspect) assets ONLY
+const FREE_TOEIC_FILES = [
+  'assets/toeic/office-conversation.svg',
+  'assets/toeic/part1/p1-study-01.jpg',
+  'assets/toeic/part1/p1-study-02.svg',
+  'audio/toeic/study/study-p1-lab-dial.m4a',
+  'audio/toeic/study/study-p1-empty-hall.m4a',
+]
+for (const rel of FREE_TOEIC_FILES) {
+  const src = path.join(PUBLIC_DIR, rel)
+  if (!fs.existsSync(src)) throw new Error(`Missing free TOEIC file: ${src}`)
+  copyFile(src, path.join(DIST_DIR, rel))
+}
+
+// Reading: shelf cover thumbnails (stories/*/p01.png) + ALL pages of Free Story 1 (lion-and-mouse) ONLY
+const readingStoriesSrc = path.join(PUBLIC_DIR, 'assets/reading/stories')
+const readingStoriesDest = path.join(DIST_DIR, 'assets/reading/stories')
+if (fs.existsSync(readingStoriesSrc)) {
+  for (const storyDir of fs.readdirSync(readingStoriesSrc, { withFileTypes: true })) {
+    if (!storyDir.isDirectory()) continue
+    const srcStory = path.join(readingStoriesSrc, storyDir.name)
+    const destStory = path.join(readingStoriesDest, storyDir.name)
+    if (storyDir.name === 'lion-and-mouse') {
+      copyTree(srcStory, destStory)
+    } else {
+      const cover = path.join(srcStory, 'p01.png')
+      if (fs.existsSync(cover)) copyFile(cover, path.join(destStory, 'p01.png'))
+    }
+  }
 }
 
 // Free Level Zero root wav files in public/audio/*.wav
@@ -156,7 +190,7 @@ for (const relClip of freeClipRelPaths) {
   copyFile(clipSrc, path.join(audioV1Dest, relClip))
 }
 
-console.log('[build-vercel] 3/3 Running security leak & bundle assertions…')
+console.log('[build-vercel] 4/4 Running security leak & bundle assertions…')
 
 const MUST_EXIST = [
   'index.html',
@@ -167,6 +201,11 @@ const MUST_EXIST = [
   'audio/artico-course/v1/index/vocab-02.json',
   'audio/artico-course/v1/index/vocab-03.json',
   'audio/artico-course/v1/index/vocab-04.json',
+  'assets/toeic/office-conversation.svg',
+  'assets/toeic/part1/p1-study-01.jpg',
+  'audio/toeic/study/study-p1-lab-dial.m4a',
+  'assets/reading/stories/lion-and-mouse/p01.png',
+  'assets/reading/stories/lion-and-mouse/p10.png',
 ]
 for (const rel of MUST_EXIST) {
   if (!fs.existsSync(path.join(DIST_DIR, rel))) {
@@ -181,11 +220,15 @@ const MUST_NOT_EXIST = [
   'social-fluency-prototype',
   'audio/everyday',
   'audio/ielts',
-  'audio/toeic',
+  'audio/toeic/mocks',
+  'audio/toeic/practice',
+  'audio/toeic/study/study-p2-deflection.m4a',
   'audio/artico-course/v1/index/lesson-002.json',
   'audio/artico-course/v1/index/vocab-05.json',
-  'assets/reading',
-  'assets/toeic',
+  'assets/reading/memes',
+  'assets/reading/stories/omusubi-kororin/p02.png',
+  'assets/reading/stories/three-little-pigs/p02.png',
+  'assets/toeic/part1/p1-study-03.svg',
   'models',
   'little-prince',
   'little-prince-studio',
@@ -198,23 +241,28 @@ for (const rel of MUST_NOT_EXIST) {
   }
 }
 
-// Verify ZERO locked Application Layer course chunks were emitted into dist/assets/
-const FORBIDDEN_CHUNK_PREFIXES = [
-  'IeltsCourse',
-  'ToeicCourse',
-  'ReadingCourse',
-  'OtherHalfCourse',
-  'IdeasCourse',
-  'JobsCourse',
-  'PresentationCourse',
-  'AcademicCourse',
-  'WritingStudio',
-]
+// Verify ZERO paid IELTS simulated test chunks (t04..t25), Three.js studio, or TOEIC bank chunks were bundled
 const assetFiles = fs.readdirSync(path.join(DIST_DIR, 'assets'))
 for (const fn of assetFiles) {
-  for (const prefix of FORBIDDEN_CHUNK_PREFIXES) {
-    if (fn.startsWith(prefix + '-') || fn === prefix + '.js') {
-      throw new Error(`SECURITY LEAK DETECTED: locked course chunk dist/assets/${fn} was bundled!`)
+  if (/^(?:t\d\d-(?:shared|ac|gt)|audioTimingsSim25|SpeakingStudio3D|three|expansionPractice|mockForm|diagnosticForm|form0[1-3])/i.test(fn)) {
+    throw new Error(`SECURITY LEAK DETECTED: locked exam/bank chunk dist/assets/${fn} was bundled!`)
+  }
+}
+
+// Verify ZERO paid IELTS/TOEIC/Reading answer keys or locked content strings leaked into JS chunks
+const FORBIDDEN_SNIPPETS = [
+  'The Economics of Repair', // sim-04 academic reading passage
+  'Westside Pottery', // paid IELTS listening transcript
+  'study-p2-deflection.m4a', // paid TOEIC Part 2 study audio
+  'study-p3-harbor-hotel.m4a', // paid TOEIC Part 3 study audio
+  'mock-form-01-q', // paid TOEIC mock item ids
+]
+for (const fn of assetFiles) {
+  if (!fn.endsWith('.js')) continue
+  const body = fs.readFileSync(path.join(DIST_DIR, 'assets', fn), 'utf8')
+  for (const snippet of FORBIDDEN_SNIPPETS) {
+    if (body.includes(snippet)) {
+      throw new Error(`SECURITY LEAK DETECTED: forbidden paid content "${snippet}" found in dist/assets/${fn}`)
     }
   }
 }
@@ -249,6 +297,5 @@ if (fileCount > 14000) {
 }
 
 console.log(
-  `[build-vercel] OK! dist/ ready: ${fileCount} files, ${(totalBytes / 1048576).toFixed(1)} MiB, ` +
-    `${freeClipRelPaths.size} free MP3 clips, ${timingFiles.length} free InkStage timings, 0 leaked paid files.`,
+  `[build-vercel] OK: ${fileCount} files (${(totalBytes / 1024 / 1024).toFixed(1)} MiB), 0 leaks detected.`,
 )

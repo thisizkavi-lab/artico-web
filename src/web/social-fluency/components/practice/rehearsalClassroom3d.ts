@@ -66,11 +66,11 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
   moods: Record<ClassroomMood, MoodRig>;
 } {
   // Warm 3-point daylight portrait lighting tuned for realistic Rocketbox PBR skin & fabric
-  const hemiLight = new THREE.HemisphereLight(0xfff7ec, 0xcab69b, 0.82);
+  const hemiLight = new THREE.HemisphereLight(0xfff8ee, 0xd4c2aa, 0.96);
   scene.add(hemiLight);
 
-  const keyLight = new THREE.DirectionalLight(0xfff2df, 1.95);
-  keyLight.position.set(-1.3, 2.3, 2.05);
+  const keyLight = new THREE.DirectionalLight(0xfff3e2, 2.05);
+  keyLight.position.set(-1.1, 2.25, 2.25);
   keyLight.castShadow = true;
   keyLight.shadow.mapSize.set(1024, 1024);
   keyLight.shadow.camera.near = 0.4;
@@ -83,11 +83,11 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
   keyLight.shadow.radius = 3.5;
   scene.add(keyLight);
 
-  const fillLight = new THREE.DirectionalLight(0xdde9fa, 0.72);
-  fillLight.position.set(1.65, 1.65, 1.55);
+  const fillLight = new THREE.DirectionalLight(0xeef3fc, 0.92);
+  fillLight.position.set(1.4, 1.55, 1.95);
   scene.add(fillLight);
 
-  const rimLight = new THREE.DirectionalLight(0xffe6c2, 0.88);
+  const rimLight = new THREE.DirectionalLight(0xffe6c2, 0.92);
   rimLight.position.set(0.6, 2.15, -1.2);
   scene.add(rimLight);
 
@@ -364,7 +364,7 @@ export class RehearsalClassroomController {
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    this.renderer.toneMappingExposure = 1.04;
+    this.renderer.toneMappingExposure = 1.09;
     this.renderer.shadowMap.enabled = true;
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
@@ -374,11 +374,11 @@ export class RehearsalClassroomController {
     this.pmrem = new THREE.PMREMGenerator(this.renderer);
     this.envRT = this.pmrem.fromScene(new RoomEnvironment(), 0.04);
     this.scene.environment = this.envRT.texture;
-    this.scene.environmentIntensity = 0.52;
+    this.scene.environmentIntensity = 0.64;
 
-    this.camera = new THREE.PerspectiveCamera(34, 16 / 10, 0.1, 18);
-    this.camera.position.set(0, 1.34, 1.56);
-    this.camera.lookAt(0, 1.16, 0.04);
+    this.camera = new THREE.PerspectiveCamera(33, 16 / 10, 0.1, 18);
+    this.camera.position.set(0, 1.37, 1.32);
+    this.camera.lookAt(0, 1.22, 0.04);
 
     this.envRig = buildClassroomEnvironment(this.scene);
     this.scene.add(this.actorContainer);
@@ -405,19 +405,19 @@ export class RehearsalClassroomController {
     const aspect = w / h;
     this.camera.aspect = aspect;
 
-    // Warm waist-up portrait framing: eyes at upper third, full mocap hand gestures & desk props clear!
+    // Flattering chest-up video-call framing: expressive face & hand gestures clear above study desk!
     if (isNarrowSplit || aspect < 1.15) {
-      this.camera.fov = 38;
-      this.camera.position.set(0, 1.33, 1.72);
-      this.camera.lookAt(0, 1.14, 0.06);
-    } else if (aspect < 1.42) {
       this.camera.fov = 36;
-      this.camera.position.set(0, 1.34, 1.62);
-      this.camera.lookAt(0, 1.15, 0.06);
+      this.camera.position.set(0, 1.36, 1.48);
+      this.camera.lookAt(0, 1.20, 0.05);
+    } else if (aspect < 1.42) {
+      this.camera.fov = 34;
+      this.camera.position.set(0, 1.37, 1.38);
+      this.camera.lookAt(0, 1.21, 0.05);
     } else {
-      this.camera.fov = 35;
-      this.camera.position.set(0, 1.34, 1.54);
-      this.camera.lookAt(0, 1.16, 0.06);
+      this.camera.fov = 33;
+      this.camera.position.set(0, 1.37, 1.30);
+      this.camera.lookAt(0, 1.22, 0.05);
     }
     this.camera.updateProjectionMatrix();
   }
@@ -495,8 +495,8 @@ export class RehearsalClassroomController {
           audioDuration: input.audioDuration,
           track: input.track,
           elapsed: this.elapsedSec,
-          warmth: input.speaking ? 0.36 : 0.44,
-          browExpressive: input.speaking ? 0.35 : 0.16,
+          warmth: input.speaking ? 0.42 : 0.50,
+          browExpressive: input.speaking ? 0.30 : 0.08,
           reducedMotion: input.reducedMotion,
         },
         dt

@@ -120,9 +120,19 @@ export function loadRocketboxClips(gender: RocketboxGender): Promise<THREE.Anima
 const PELVIS_KEY = boneKey('Bip01 Pelvis');
 
 /**
+ * Strip prerecorded mocap jaw/lip/tongue/eye bone tracks so our audio-synced
+ * 15-viseme + ARKit facial blendshapes and natural gaze stay 100% crisp and uncontested.
+ */
+function isProceduralFaceBoneKey(key: string): boolean {
+  return /\b(mjaw|jaw|lupperlip|rupperlip|upperlip|lmouthbottom|rmouthbottom|mouthbottom|mtongue|tongue|leye|reye)\b/.test(
+    key
+  );
+}
+
+/**
  * Retargets a clip's track node names onto an avatar's exact loaded bone names
- * via `boneKey`, and removes horizontal XY drift from pelvis translation so
- * walks and standing gestures remain anchored to the actor's world-space root.
+ * via `boneKey`, strips prerecorded facial-bone noise, and removes horizontal XY drift
+ * from pelvis translation so walks and standing gestures remain anchored to the actor's root.
  */
 function bindClipToAvatar(
   source: THREE.AnimationClip,
@@ -135,6 +145,7 @@ function bindClipToAvatar(
   for (const track of source.tracks) {
     const parsed = THREE.PropertyBinding.parseTrackName(track.name);
     const key = boneKey(parsed.nodeName);
+    if (isProceduralFaceBoneKey(key)) continue;
     const targetNode = bonesByKey.get(key);
     if (!targetNode) continue;
 
@@ -220,7 +231,7 @@ export async function loadRocketboxActor(
         if (m.roughness < 0.42 && !m.transparent) {
           m.roughness = Math.max(m.roughness, 0.56);
         }
-        m.envMapIntensity = 0.58;
+        m.envMapIntensity = 0.72;
       }
     }
 
@@ -475,7 +486,7 @@ export function updateRocketboxFace(
   dampMorph(actor, 'AK_32_MouthFunnel', funnelTarget, 20, dt);
   dampMorph(actor, 'AK_38_MouthPucker', puckerTarget, 20, dt);
 
-  // 2) Natural asynchronous human blinking (every ~3.6s with occasional subtle double-blink)
+  // 2) Natural asynchronous human blinking + relaxed resting upper-lid softness (prevents wide-eyed stare)
   const blinkCycle = (elapsed + seedOffset * 1.37) % 3.85;
   let blink = 0;
   if (!reducedMotion) {
@@ -485,28 +496,36 @@ export function updateRocketboxFace(
       blink = Math.sin(((blinkCycle - 3.71) / 0.13) * Math.PI) * 0.82;
     }
   }
-  dampMorph(actor, 'AK_09_EyeBlinkLeft', blink, 42, dt);
-  dampMorph(actor, 'AK_10_EyeBlinkRight', blink, 42, dt);
+  const restLid = speaking ? 0.10 : 0.15;
+  const lidValue = Math.max(restLid, blink);
+  dampMorph(actor, 'AK_09_EyeBlinkLeft', lidValue, 38, dt);
+  dampMorph(actor, 'AK_10_EyeBlinkRight', lidValue, 38, dt);
+  dampMorph(actor, 'AK_17_EyeWideLeft', 0, 12, dt);
+  dampMorph(actor, 'AK_18_EyeWideRight', 0, 12, dt);
 
-  // 3) Warm approachable smile + subtle cheek squint (softens while mouth is wide open)
-  const openDamp = Math.max(0.28, 1 - jawTarget * 1.15);
-  const smileBase = (speaking ? warmth * 0.62 : warmth * 0.86) * openDamp;
-  const smileBreath = reducedMotion ? 0 : Math.sin(elapsed * 0.85 + seedOffset) * 0.04;
-  const smile = Math.max(0, Math.min(0.65, smileBase + smileBreath));
+  // 3) Warm approachable Duchenne smile + soft eye/cheek crinkle (relaxes when mouth opens wide)
+  const openDamp = Math.max(0.32, 1 - jawTarget * 1.1);
+  const smileBase = (speaking ? warmth * 0.72 : warmth * 0.96) * openDamp;
+  const smileBreath = reducedMotion ? 0 : Math.sin(elapsed * 0.85 + seedOffset) * 0.035;
+  const smile = Math.max(0, Math.min(0.66, smileBase + smileBreath));
   dampMorph(actor, 'AK_44_MouthSmileLeft', smile, 6, dt);
   dampMorph(actor, 'AK_45_MouthSmileRight', smile, 6, dt);
-  dampMorph(actor, 'AK_07_CheekSquintLeft', smile * 0.48, 6, dt);
-  dampMorph(actor, 'AK_08_CheekSquintRight', smile * 0.48, 6, dt);
+  dampMorph(actor, 'AK_07_CheekSquintLeft', smile * 0.52, 6, dt);
+  dampMorph(actor, 'AK_08_CheekSquintRight', smile * 0.52, 6, dt);
+  dampMorph(actor, 'AK_15_EyeSquintLeft', smile * 0.42, 6, dt);
+  dampMorph(actor, 'AK_16_EyeSquintRight', smile * 0.42, 6, dt);
 
-  // 4) Natural conversational eyebrows (subtle emphasis when speaking or asking a question)
+  // 4) Relaxed eyebrows when idle; gentle conversational lift only when speaking or asking a question
   const isQuestion = speaking && spokenText.includes('?');
   const phraseBeat = reducedMotion
     ? 0
     : speaking
-      ? Math.max(0, Math.sin(tAudio * 3.1 + 0.6)) * 0.24
-      : Math.max(0, Math.sin(elapsed * 0.62 + seedOffset)) * 0.06;
-  const browUp = Math.min(0.45, (isQuestion ? 0.24 : 0.05) + browExpressive * 0.22 + phraseBeat);
-  dampMorph(actor, 'AK_03_BrowInnerUp', browUp * 0.85, 7, dt);
-  dampMorph(actor, 'AK_04_BrowOuterUpLeft', browUp * 0.72, 7, dt);
-  dampMorph(actor, 'AK_05_BrowOuterUpRight', browUp * 0.72, 7, dt);
+      ? Math.max(0, Math.sin(tAudio * 3.1 + 0.6)) * 0.18
+      : Math.max(0, Math.sin(elapsed * 0.55 + seedOffset)) * 0.025;
+  const browUp = speaking
+    ? Math.min(0.36, (isQuestion ? 0.20 : 0.03) + browExpressive * 0.16 + phraseBeat)
+    : Math.min(0.06, phraseBeat);
+  dampMorph(actor, 'AK_03_BrowInnerUp', browUp * 0.82, 7, dt);
+  dampMorph(actor, 'AK_04_BrowOuterUpLeft', browUp * 0.68, 7, dt);
+  dampMorph(actor, 'AK_05_BrowOuterUpRight', browUp * 0.68, 7, dt);
 }

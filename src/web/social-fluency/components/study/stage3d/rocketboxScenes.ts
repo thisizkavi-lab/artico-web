@@ -469,24 +469,24 @@ export class RocketboxStoryController {
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    this.renderer.toneMappingExposure = 1.05;
+    this.renderer.toneMappingExposure = 1.15;
     this.renderer.shadowMap.enabled = true;
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
     this.scene = new THREE.Scene();
-    this.scene.background = new THREE.Color(sceneId === 'l1-conv-1' ? 0xe4dcd0 : 0xede2d0);
+    this.scene.background = new THREE.Color(sceneId === 'l1-conv-1' ? 0xe8e0d4 : 0xf1e6d5);
 
     this.pmrem = new THREE.PMREMGenerator(this.renderer);
     this.envRT = this.pmrem.fromScene(new RoomEnvironment(), 0.04);
     this.scene.environment = this.envRT.texture;
-    this.scene.environmentIntensity = 0.56;
+    this.scene.environmentIntensity = 0.72;
 
-    // Warm cinematic lighting tuned for realistic Rocketbox materials
-    const hemi = new THREE.HemisphereLight(0xfff6e8, 0xc4b199, 0.85);
+    // Warm daylight studio lighting tuned so Rocketbox faces and outfits read brightly & clearly
+    const hemi = new THREE.HemisphereLight(0xfff9f0, 0xd4c3ab, 1.08);
     this.scene.add(hemi);
 
-    const key = new THREE.DirectionalLight(0xfff0d8, 1.9);
-    key.position.set(-2.2, 3.4, 2.6);
+    const key = new THREE.DirectionalLight(0xfff3df, 2.05);
+    key.position.set(-1.8, 3.3, 3.0);
     key.castShadow = true;
     key.shadow.mapSize.set(1024, 1024);
     key.shadow.camera.near = 0.5;
@@ -498,8 +498,8 @@ export class RocketboxStoryController {
     key.shadow.bias = -0.0005;
     this.scene.add(key);
 
-    const fill = new THREE.DirectionalLight(0xd9e8fc, 0.65);
-    fill.position.set(2.4, 2.2, 2.2);
+    const fill = new THREE.DirectionalLight(0xedf4ff, 1.02);
+    fill.position.set(1.6, 2.1, 2.9);
     this.scene.add(fill);
 
     this.camera = new THREE.PerspectiveCamera(36, 16 / 9, 0.1, 25);
@@ -560,8 +560,10 @@ export class RocketboxStoryController {
     const w = Math.max(2, Math.floor(cssW));
     const h = Math.max(2, Math.floor(cssH));
     this.renderer.setSize(w, h, false);
-    this.camera.aspect = w / h;
-    this.camera.fov = w / h < 1.15 ? 43 : 36;
+    const aspect = w / h;
+    this.camera.aspect = aspect;
+    // Widen horizontal framing gracefully in narrower side-by-side panes so doors & both actors fit cleanly
+    this.camera.fov = aspect < 1.05 ? 48 : aspect < 1.32 ? 44 : 36;
     this.camera.updateProjectionMatrix();
   }
 
@@ -688,8 +690,8 @@ export class RocketboxStoryController {
             desiredLeftClip = 'wave';
           }
         }
-        this.camGoalPos.set(0.05, 1.52, 2.86);
-        this.camGoalTarget.set(-0.08, 1.24, -0.15);
+        this.camGoalPos.set(-0.08, 1.50, 3.12);
+        this.camGoalTarget.set(-0.22, 1.24, -0.22);
       } else if (turn === 1) {
         targetDoor = 0.06;
         left.root.position.set(-0.52, 0, 0.12);

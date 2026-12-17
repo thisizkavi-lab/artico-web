@@ -226,7 +226,7 @@ export default function CourseAccessGate({
                       disabled={busy}
                       onClick={() => buySocialFluency(target)}
                     >
-                      {copy.buySocial} · {formattedPrice}
+                      {copy.buySocial}
                     </button>
                   ) : (
                     <p className="ac-notice" role="status">{copy.checkoutSetupPending}</p>

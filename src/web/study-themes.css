@@ -122,19 +122,30 @@
 .aw-app.is-english-pilot .sfv5-page :is(.ar-page,.ar-shared-study).ar-compact-study-notes :is(.ar-c03-chat-outgoing .ar-c03-chat-bubble,.ar-line.ar-right .ar-dialogue-bubble,.ar-phrase-example-row.is-outgoing .ar-phrase-example-bubble,.ip-turn.is-outgoing .ip-phrase, .ar-study-table thead,.ar-ch02-table thead) {
   background-color: var(--ar-study-raised);
 }
-.aw-app.is-english-pilot .sfv5-page :is(.prac-picker-card,.prac-quiz-card,.prac-search,.prac-phrase-tile,.prac-quiz-option,.prac-pill,.prac-record-button) {
+.aw-app.is-english-pilot .sfv5-page :is(.prac-picker-card,.prac-quiz-card,.prac-search,.prac-phrase-tile,.prac-quiz-option-row,.prac-pill,.prac-record-button) {
   background-color: var(--ui-sheet);
   border-color: var(--ui-rule);
   color: var(--ui-copy);
 }
-.aw-app.is-english-pilot .sfv5-page :is(.prac-phrase-tile.is-selected,.prac-pill.is-active,.prac-quiz-option.is-selected) {
+.aw-app.is-english-pilot .sfv5-page .prac-quiz-option {
+  background-color: transparent;
+  border-color: transparent;
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .sfv5-page :is(.prac-phrase-tile.is-selected,.prac-pill.is-active,.prac-quiz-option-row.is-inspected) {
   background-color: var(--ui-selected);
   border-color: var(--ui-outline);
   color: var(--ui-link);
 }
-.aw-app.is-english-pilot .sfv5-page :is(.prac-scenario-banner,.prac-tile-media) {
+.aw-app.is-english-pilot .sfv5-page :is(.prac-scenario-banner,.prac-tile-media,.prac-quiz-feedback) {
   background-color: var(--ui-raised);
+  border-color: var(--ui-rule);
   color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .sfv5-page .prac-quiz-opt-audio {
+  background-color: var(--ui-raised);
+  border-color: var(--ui-rule);
+  color: var(--ui-link);
 }
 
 /* Reference and exam components have independent historic palette names. */
@@ -396,17 +407,17 @@
   color: var(--ui-link);
 }
 
-.aw-app.is-english-pilot .sfv5-page :is(.ar-section-heading h2,.ar-spatial-title,.ar-conversation-heading h3,.prac-picker-card h2,.prac-quiz-card h2,.prac-tile-phrase,.prac-scenario-prompt,.prac-quiz-option-text) {
+.aw-app.is-english-pilot .sfv5-page :is(.ar-section-heading h2,.ar-spatial-title,.ar-conversation-heading h3,.prac-picker-card h2,.prac-quiz-card h2,.prac-tile-phrase,.prac-scenario-prompt,.prac-quiz-option-text,.prac-quiz-feedback-block p) {
   color: var(--ui-copy);
 }
-.aw-app.is-english-pilot .sfv5-page :is(.ar-section-heading p,.pia-eyebrow,.prac-quiz-count,.ar-spatial-meaning,.ar-spatial-context) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .sfv5-page :is(.ar-section-heading p,.pia-eyebrow,.prac-quiz-count,.prac-quiz-inspect-hint,.ar-spatial-meaning,.ar-spatial-context) { color: var(--ui-muted); }
 .aw-app.is-english-pilot .sfv5-page :is(.prac-search input,.prac-controls button,.prac-picker-card .prac-text-button) { color: var(--ui-link); }
 .aw-app.is-english-pilot .sfv5-page .prac-picker-card button.prac-clear-btn { color: var(--ui-link); }
-.aw-app.is-english-pilot .sfv5-page :is(.prac-quiz-option.is-correct,.prac-quiz-feedback.is-correct) {
+.aw-app.is-english-pilot .sfv5-page :is(.prac-quiz-option-row.is-correct,.prac-quiz-feedback.is-correct) {
   color: var(--ui-good);
   background-color: var(--ui-good-bg);
 }
-.aw-app.is-english-pilot .sfv5-page :is(.prac-quiz-option.is-wrong,.prac-quiz-feedback.is-wrong) {
+.aw-app.is-english-pilot .sfv5-page :is(.prac-quiz-option-row.is-incorrect,.prac-quiz-option-row.is-wrong,.prac-quiz-feedback.is-wrong) {
   color: var(--ui-bad);
   background-color: var(--ui-bad-bg);
 }

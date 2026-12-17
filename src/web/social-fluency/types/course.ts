@@ -355,6 +355,8 @@ export interface SituationalQuestion {
   options: string[];
   correctIndex: number;
   explanation: LText;
+  /** Optional per-option explanations (parallel to options[]) explaining why each choice works or feels off. */
+  optionExplanations?: LText[];
 }
 
 export interface AdjacentLessonLink {

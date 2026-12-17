@@ -337,15 +337,22 @@ Deno.serve(async (req: Request) => {
     // 1. Health check
     if (method === "GET" && route === "/health") {
       let stripeConfigured = false;
+      let stripeStatus = "missing";
+      const rawCandidate = (Deno.env.get("STRIPE_SECRET_KEY") || cfg.STRIPE_SECRET_KEY || req.headers.get("x-artico-stripe-key") || "").trim();
       try {
         stripeConfigured = Boolean(resolveStripeKey(req, cfg));
+        stripeStatus = stripeConfigured ? "ok" : "missing";
       } catch {
         stripeConfigured = false;
+        if (rawCandidate.startsWith("pk_")) stripeStatus = "publishable_key_not_secret";
+        else if (rawCandidate.startsWith("sk_live_") || rawCandidate.startsWith("rk_live_")) stripeStatus = "live_key_rejected_on_sandbox";
+        else if (rawCandidate) stripeStatus = "unexpected_key_format";
       }
       return json(200, {
         ok: true,
         sandboxOnly: cfg.ARTICO_SANDBOX_ONLY !== "0",
         stripeConfigured,
+        stripeStatus,
         priceId: cfg.ARTICO_SOCIAL_FLUENCY_PRICE_ID,
         amountJpy: Number(cfg.ARTICO_SOCIAL_FLUENCY_AMOUNT_JPY || "11800"),
       });
@@ -551,9 +558,10 @@ Deno.serve(async (req: Request) => {
     if (method === "POST" && route === "/invites/create") {
       if (!isAdminAuthorized(req, cfg)) return json(403, { error: "admin_unauthorized" });
       const body = await req.json().catch(() => ({}));
-      const label = String(body?.label || "").slice(0, 120);
+      const label = String(body?.label || body?.note || "").slice(0, 120);
       const allowedCourses = new Set([SOCIAL_COURSE, APPLICATION_COURSE]);
-      const rawCourses = Array.isArray(body?.courses) && body.courses.length > 0 ? body.courses : [SOCIAL_COURSE];
+      const rawInput = Array.isArray(body?.courses) ? body.courses : body?.grantCourses;
+      const rawCourses = Array.isArray(rawInput) && rawInput.length > 0 ? rawInput : [SOCIAL_COURSE];
       const grantedCourses = rawCourses.filter((c: unknown) => typeof c === "string" && allowedCourses.has(c));
       if (grantedCourses.length === 0) return json(400, { error: "invalid_courses" });
       const days = Math.min(90, Math.max(1, Number(body?.expiresInDays || 14)));

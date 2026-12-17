@@ -418,11 +418,15 @@
   color: var(--ui-muted, #5d677b);
 }
 
-.ob-skip-home {
+.ob-done-body .ob-actions {
+  justify-content: center;
+}
+
+.ob-card .ob-skip-home {
   appearance: none;
   display: inline-block;
-  margin-top: 12px;
-  padding: 6px 10px;
+  margin-top: 10px;
+  padding: 6px 12px;
   border: 0;
   border-radius: 8px;
   background: transparent;
@@ -433,9 +437,15 @@
   transition: color 0.14s ease, background-color 0.14s ease;
 }
 
-.ob-skip-home:hover {
+.ob-card .ob-skip-home:hover {
   color: var(--ui-copy, #141c2f);
   background: var(--ui-raised, rgba(20, 28, 47, 0.04));
+}
+
+.aw-app[data-theme="ink"] .ob-primary,
+.aw-app[data-theme="ink"] .ob-voice-pill.is-playing {
+  background: #4b7ff0;
+  color: #ffffff;
 }
 
 .aw-app[data-theme="ink"] .ob-done-badge {

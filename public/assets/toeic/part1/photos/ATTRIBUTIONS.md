@@ -1,6 +1,6 @@
 # TOEIC Part 1 photo credits
 
-These 20 photographs are included under their individual terms, not the application’s source code license. Source pages credit the original creators and link to license terms. Copies are provided in the lesson’s display format.
+Reference credits for the 20 draft-form photographs. The production build does not serve these photographs or the draft questions. Source pages credit the original creators and link to the individual terms to check before enabling the forms.
 
 - `p1-diag-01.jpg` — Photo: wocintechchat.com (CC BY 2.0, Wikimedia Commons). [Source and license](https://commons.wikimedia.org/wiki/File:Wocintech_(microsoft)_-_15.jpg).
 - `p1-diag-02.jpg` — Photo: Breather breather (CC0, Wikimedia Commons). [Source and license](https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg).

@@ -17,13 +17,10 @@ import {
   toggleLessonComplete,
 } from './toeic/toeicState'
 import {
-  checkToeicAccess,
-  getActiveToeicAccountId,
-  setActiveToeicAccountId,
-} from './toeic/entitlement'
-import {
   getAllMockCatalog,
   getAllPracticeCatalog,
+  isDraftPractice,
+  isDraftMock,
   loadMockLauncherPayload,
   loadPracticeTaskPayload,
 } from './toeic/bankLoader'
@@ -49,15 +46,15 @@ const HERO_SKILLS = {
   7: ['Connecting clues across documents', '複数文書の手がかりを照合する'],
 }
 
-function AccessGateNotice({ access, language, onBackHref }) {
+function DraftNotice({ language, onBackHref }) {
   const ja = language === 'ja'
   return (
     <div className="callout late">
-      <h3>{ja ? '有料プラン対象コンテンツ' : 'Included in the full course'}</h3>
-      <p>{ja ? access.jaMessage : access.message}</p>
+      <h2>{ja ? 'この教材は準備中です' : 'Not available yet'}</h2>
+      <p>{ja ? '公開に向けて確認中です。すでに公開されている問題は引き続き利用できます。' : 'This material is still being prepared. The existing Study and Practice sets and Mock Form 01 are available.'}</p>
       <div className="studyFoot">
         <a className="action" href={toeicHash('listening', { mode: 'study', lesson: 'l2-indirect-responses' })}>
-          <span>{ja ? '無料サンプル (Part 2)' : 'Try Part 2 sample'}</span>
+          <span>{ja ? 'Part 2 を学習する' : 'Study Part 2'}</span>
           <ToeicIcon name="arrow-right" />
         </a>
         {onBackHref && (
@@ -194,7 +191,6 @@ function SkillSectionView({
   section,
   route,
   state,
-  accountId,
   onToggleLesson,
   onToggleBookmark,
   onRecordPractice,
@@ -209,7 +205,7 @@ function SkillSectionView({
     if (route.task) return route.task
     if (activeMode === 'practice' && selectedPart && selectedPart >= 1) {
       const partTasks = getAllPracticeCatalog(section, selectedPart)
-      return partTasks[0]?.id || null
+      return partTasks.find(task => !isDraftPractice(task.id))?.id || null
     }
     return null
   }, [activeMode, route.task, section, selectedPart])
@@ -219,7 +215,7 @@ function SkillSectionView({
 
   useEffect(() => {
     let cancelled = false
-    if (!targetTaskId) {
+    if (!targetTaskId || isDraftPractice(targetTaskId)) {
       setLoadedTask(null)
       return undefined
     }
@@ -249,10 +245,6 @@ function SkillSectionView({
     const partLessons = selectedPart !== null ? getStudyLessons(section, selectedPart) : []
     const lesson = route.lesson ? getStudyLessonById(route.lesson) : partLessons[0]
     if (lesson) {
-      const access = checkToeicAccess('lesson', lesson.id, accountId)
-      if (!access.allowed) {
-        return <AccessGateNotice access={access} language={language} onBackHref={toeicHash('home')} />
-      }
       const samePartLessons = getStudyLessons(section, lesson.part)
       const allSecLessons = getStudyLessons(section)
       const idx = allSecLessons.findIndex((item) => item.id === lesson.id)
@@ -276,15 +268,14 @@ function SkillSectionView({
 
   // Direct Practice Booklet (when ?task= or ?part= is given)
   if (activeMode === 'practice' && targetTaskId) {
-    const access = checkToeicAccess('practice', targetTaskId, accountId)
-    if (!access.allowed) {
-      return <AccessGateNotice access={access} language={language} onBackHref={toeicHash('home')} />
+    if (isDraftPractice(targetTaskId)) {
+      return <DraftNotice language={language} onBackHref={toeicHash(section, { mode: 'practice', part: selectedPart })} />
     }
     if (loadingTask) {
       return <p className="mute late">{ja ? '読み込み中...' : 'Loading practice set...'}</p>
     }
     if (loadedTask) {
-      const partTasks = getAllPracticeCatalog(section, loadedTask.part)
+      const partTasks = getAllPracticeCatalog(section, loadedTask.part).filter(task => !isDraftPractice(task.id))
       const pos = partTasks.findIndex((c) => c.id === loadedTask.id)
       const nextTask = pos >= 0 && pos < partTasks.length - 1 ? partTasks[pos + 1] : null
       return (
@@ -343,7 +334,6 @@ function SkillSectionView({
 function MocksHubView({
   route,
   state,
-  accountId,
   onSaveCheckpoint,
   onClearCheckpoint,
   onCompleteMock,
@@ -359,7 +349,7 @@ function MocksHubView({
 
   useEffect(() => {
     let cancelled = false
-    if (!route.form) {
+    if (!route.form || isDraftMock(route.form)) {
       setLoadedLauncher(null)
       return undefined
     }
@@ -385,9 +375,8 @@ function MocksHubView({
   }, [route.form])
 
   if (route.form) {
-    const access = checkToeicAccess('mock', route.form, accountId)
-    if (!access.allowed) {
-      return <AccessGateNotice access={access} language={language} onBackHref={toeicHash('mocks')} />
+    if (isDraftMock(route.form)) {
+      return <DraftNotice language={language} onBackHref={toeicHash('mocks')} />
     }
     if (loadingForm) return <p className="mute late">{ja ? '読み込み中...' : 'Loading exam form...'}</p>
     if (loadedLauncher) {
@@ -448,7 +437,8 @@ function MocksHubView({
       {/* Exact Prototype .testList hairline list */}
       <section className="testList">
         {catalog.map((launcher) => {
-          const isPrimary = launcher.mode === 'full' || launcher.mode === 'diagnostic'
+          const pending = isDraftMock(launcher.id)
+          const isPrimary = !pending && launcher.mode === 'full'
           return (
             <div key={launcher.id} className="split testLine">
               <div>
@@ -459,7 +449,7 @@ function MocksHubView({
                 href={toeicHash('mocks', { form: launcher.id })}
                 className={`action${isPrimary ? '' : ' ghost'}`}
               >
-                <span>{ja ? '開始' : 'Start'}</span>
+                <span>{pending ? (ja ? '準備中' : 'Not available yet') : (ja ? '開始' : 'Start')}</span>
                 <ToeicIcon name="arrow-right" />
               </a>
             </div>
@@ -467,7 +457,7 @@ function MocksHubView({
         })}
       </section>
 
-      {state.activeMock && (
+      {state.activeMock && !isDraftMock(state.activeMock.launcherId || state.activeMock.formId) && (
         <a href={toeicHash('mocks', { form: state.activeMock.launcherId || state.activeMock.formId })} className="bare">
           <span>{ja ? '途中の模試を再開する' : 'Resume current test'}</span>
           <ToeicIcon name="arrow-right" />
@@ -518,8 +508,7 @@ function MocksHubView({
 export default function ToeicCourse({ route }) {
   const { language } = useLanguage()
   const ja = language === 'ja'
-  const [accountId, setAccountId] = useState(() => getActiveToeicAccountId())
-  const [state, setState] = useState(() => loadToeicState(getActiveToeicAccountId()))
+  const [state, setState] = useState(loadToeicState)
 
   const area = route.area === 'home' || TOEIC_SECTIONS.some((item) => item.id === route.area) ? route.area : 'home'
   const sectionMeta = toeicSectionById(area)
@@ -528,18 +517,12 @@ export default function ToeicCourse({ route }) {
     (updater) => {
       setState((prev) => {
         const next = updater(prev)
-        saveToeicState(next, accountId)
+        saveToeicState(next)
         return next
       })
     },
-    [accountId],
+    [],
   )
-
-  const handleSwitchAccount = (nextId) => {
-    setActiveToeicAccountId(nextId)
-    setAccountId(nextId)
-    setState(loadToeicState(nextId))
-  }
 
   useEffect(() => {
     if (area === 'listening' || area === 'reading') {
@@ -600,7 +583,6 @@ export default function ToeicCourse({ route }) {
           section={area}
           route={route}
           state={state}
-          accountId={accountId}
           onToggleLesson={(lessonId) => updateState((prev) => toggleLessonComplete(prev, lessonId))}
           onToggleBookmark={(id) => updateState((prev) => toggleBookmark(prev, id))}
           onRecordPractice={(payload) => updateState((prev) => recordPracticeResult(prev, payload))}
@@ -612,7 +594,6 @@ export default function ToeicCourse({ route }) {
         <MocksHubView
           route={route}
           state={state}
-          accountId={accountId}
           onSaveCheckpoint={handleSaveCheckpoint}
           onClearCheckpoint={handleClearCheckpoint}
           onCompleteMock={handleCompleteMock}
@@ -622,12 +603,7 @@ export default function ToeicCourse({ route }) {
         />
       )}
 
-      <ToeicEtsFooter
-        language={language}
-        showAccountTools={area === 'overview'}
-        accountId={accountId}
-        onSwitchAccount={handleSwitchAccount}
-      />
+      <ToeicEtsFooter />
     </div>
   )
 }

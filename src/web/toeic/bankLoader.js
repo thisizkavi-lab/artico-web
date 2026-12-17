@@ -257,40 +257,14 @@ const NEW_MOCK_CATALOG = [
   },
 ]
 
+// Draft catalog metadata stays visible; its question/answer modules are
+// deliberately not imported by the production bundle.
 const EXTRA_PRACTICE_CATALOG = [...PILOT_PRACTICE_CATALOG, ...EXPANSION_1_CATALOG]
-const EXTRA_PRACTICE_LOADERS = new Map([
-  ...PILOT_PRACTICE_CATALOG.map((meta) => [meta.id, () => import('./banks/pilotPractice.js')]),
-  ...EXPANSION_1_CATALOG.map((meta) => [meta.id, () => import('./banks/expansionPractice1.js')]),
-])
+const PRACTICE_DRAFT_IDS = new Set(EXTRA_PRACTICE_CATALOG.map(({ id }) => id))
+const MOCK_DRAFT_IDS = new Set(NEW_MOCK_CATALOG.map(({ id }) => id))
 
-const EXTRA_MOCK_CATALOG = [...NEW_MOCK_CATALOG]
-const EXTRA_MOCK_LOADERS = new Map([
-  ['diagnostic-30', () => import('./banks/diagnostic30.js')],
-  ['mock-form-02', () => import('./banks/mockForm02.js')],
-  ['mock-form-02-listening', () => import('./banks/mockForm02.js')],
-  ['mock-form-02-reading', () => import('./banks/mockForm02.js')],
-  ['mock-form-03', () => import('./banks/mockForm03.js')],
-  ['mock-form-03-listening', () => import('./banks/mockForm03.js')],
-  ['mock-form-03-reading', () => import('./banks/mockForm03.js')],
-])
-
-export function registerPracticeCollection(entries, loader) {
-  for (const meta of entries) {
-    if (!EXTRA_PRACTICE_CATALOG.some((x) => x.id === meta.id)) {
-      EXTRA_PRACTICE_CATALOG.push(meta)
-    }
-    EXTRA_PRACTICE_LOADERS.set(meta.id, loader)
-  }
-}
-
-export function registerMockForm(launchers, loader) {
-  for (const meta of launchers) {
-    if (!EXTRA_MOCK_CATALOG.some((x) => x.id === meta.id)) {
-      EXTRA_MOCK_CATALOG.push(meta)
-    }
-    EXTRA_MOCK_LOADERS.set(meta.id, loader)
-  }
-}
+export const isDraftPractice = id => PRACTICE_DRAFT_IDS.has(id)
+export const isDraftMock = id => MOCK_DRAFT_IDS.has(id)
 
 export function getAllPracticeCatalog(section = null, part = null) {
   const combined = [
@@ -336,33 +310,17 @@ export function getAllMockCatalog() {
     jaSummary: l.jaSummary,
     tier: 'legacy',
   }))
-  return [...EXTRA_MOCK_CATALOG, ...legacy]
+  return [...NEW_MOCK_CATALOG, ...legacy]
 }
 
 export async function loadPracticeTaskPayload(taskId) {
-  const loader = EXTRA_PRACTICE_LOADERS.get(taskId)
-  if (loader) {
-    const mod = await loader()
-    const list = mod.TASKS || mod.default || []
-    return list.find((t) => t.id === taskId) || null
-  }
   return getPracticeTaskById(taskId) || null
 }
 
 export async function loadMockLauncherPayload(launcherId) {
-  const loader = EXTRA_MOCK_LOADERS.get(launcherId)
-  if (loader) {
-    const mod = await loader()
-    const form = mod.FORM || mod.default
-    const meta = EXTRA_MOCK_CATALOG.find((m) => m.id === launcherId)
-    if (!form || !meta) return null
-    return { ...meta, form }
-  }
   return LEGACY_MOCK_LAUNCHERS.find((l) => l.id === launcherId) || null
 }
 
-// Allowlist sanitizer: strips answer keys, rationales, and hidden scripts for
-// client-side attempt payloads before grading.
 export function stripSolutionsForAttempt(item) {
   if (!item || typeof item !== 'object') return item
   const cleanOptions = Array.isArray(item.options)

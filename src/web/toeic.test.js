@@ -15,14 +15,16 @@ import {
   sanitiseToeicState,
   saveActiveMockCheckpoint,
   saveMockCompletion,
-  storageKeyForAccount,
+  loadToeicState,
+  saveToeicState,
   toggleLessonComplete,
 } from './toeic/toeicState.js'
-import { checkToeicAccess } from './toeic/entitlement.js'
 import { isReviewRecordingHeld } from './toeic/reviewRecordings.js'
 import {
   getAllMockCatalog,
   getAllPracticeCatalog,
+  isDraftMock,
+  isDraftPractice,
   loadMockLauncherPayload,
   loadPracticeTaskPayload,
   stripSolutionsForAttempt,
@@ -55,6 +57,15 @@ function assertPublicAsset(relPath, context) {
   assert.ok(relPath && typeof relPath === 'string', `${context}: missing asset path`)
   const normalized = relPath.replace(/^\/+/, '')
   assert.ok(existsSync(new URL(normalized, PUBLIC_DIR)), `${context}: missing public file ${normalized}`)
+}
+
+function assertDraftPhotoHeld(photo) {
+  const path = photo?.src || ''
+  assert.match(path, /^assets\/toeic\/part1\/photos\/p1-(diag|exp|f02|f03|pilot)-\d+\.jpg$/)
+  assert.ok(!existsSync(new URL(path, PUBLIC_DIR)), `draft photo must not ship: ${path}`)
+  assert.ok(photo.credit && photo.alt)
+  const credits = readFileSync(new URL('assets/toeic/part1/photos/ATTRIBUTIONS.md', PUBLIC_DIR), 'utf8')
+  assert.ok(credits.includes(path.split('/').at(-1)), `missing draft source credit: ${path}`)
 }
 
 function assertAudioSynced(relPath, expectedTurns, context) {
@@ -365,10 +376,24 @@ test('Full-Length 200-Q Mock Exam Form 01 matches exact post-2016 ETS blueprint 
   }
 })
 
-test('TOEIC isolated state, spaced review, exposure tracking, entitlement tiers, zero leaked keys, and zero em dashes', () => {
+test('TOEIC local state, spaced review, exposure tracking, zero leaked keys, and zero em dashes', () => {
   assert.equal(TOEIC_STORAGE_KEY, 'artico.toeic.workbook.v1')
-  assert.equal(storageKeyForAccount('entitled'), 'artico.toeic.workbook.v1')
-  assert.notEqual(storageKeyForAccount('account-b'), storageKeyForAccount('entitled'))
+  const original = globalThis.window
+  const store = new Map([
+    [TOEIC_STORAGE_KEY, JSON.stringify({ completedLessons: ['l1-photo-aspect'] })],
+    ['artico.toeic.account.v1', 'account-b'],
+    [`${TOEIC_STORAGE_KEY}:account-b`, JSON.stringify({ completedLessons: ['not-production-progress'] })],
+  ])
+  globalThis.window = { localStorage: { getItem: key => store.get(key), setItem: (key, value) => store.set(key, value) } }
+  try {
+    assert.deepEqual(loadToeicState().completedLessons, ['l1-photo-aspect'])
+    saveToeicState({ ...loadToeicState(), completedLessons: ['l1-photo-aspect', 'r5-clause-skeleton'] })
+    assert.deepEqual(loadToeicState().completedLessons, ['l1-photo-aspect', 'r5-clause-skeleton'])
+    assert.match(store.get(`${TOEIC_STORAGE_KEY}:account-b`), /not-production-progress/)
+  } finally {
+    if (original === undefined) delete globalThis.window
+    else globalThis.window = original
+  }
 
   // Safely migrates v1 state without dropping history and strips legacy fabricated scaled bands
   const migrated = sanitiseToeicState({
@@ -429,11 +454,11 @@ test('TOEIC isolated state, spaced review, exposure tracking, entitlement tiers,
   assert.equal(sanitiseToeicState(null).completedLessons.length, 0)
 
   // Entitlement tier boundaries (guest free preview vs entitled vs expired)
-  assert.equal(checkToeicAccess('mock', 'diagnostic-30', 'guest').allowed, true)
-  assert.equal(checkToeicAccess('mock', 'mock-form-01', 'guest').allowed, false)
-  assert.equal(checkToeicAccess('mock', 'mock-form-01', 'entitled').allowed, true)
-  assert.equal(checkToeicAccess('mock', 'mock-form-01', 'expired').allowed, false)
-  assert.equal(checkToeicAccess('overview', 'guide', 'expired').allowed, true)
+  assert.ok(isDraftMock('diagnostic-30'))
+  assert.ok(isDraftMock('mock-form-03-reading'))
+  assert.ok(!isDraftMock('mock-form-01'))
+  assert.ok(isDraftPractice('prac-p2-pilot-01'))
+  assert.ok(!isDraftPractice('prac-p2-set1'))
 
   // Allowlist attempt sanitizer never leaks keys, rationales, or hints
   const stripped = stripSolutionsForAttempt({
@@ -488,7 +513,7 @@ function verifyFullUnseenMockForm(form, label) {
 
   for (const q of listening.part1) {
     seenNumbers.push(q.number)
-    assertPublicAsset(q.photo.src, `${label} Q${q.number}`)
+    assertDraftPhotoHeld(q.photo)
     assert.ok(q.photo.src.endsWith('.jpg'), `${label} Q${q.number}: Part 1 must use real JPEG photograph`)
     assertAudioSynced(q.audioSrc, undefined, `${label} Q${q.number}`)
     listeningDurationSec += TIMING_BY_OUT.get(q.audioSrc.replace(/^\/+/, '')).duration
@@ -617,7 +642,7 @@ test('New unseen 574-item bank (Diagnostic 30, Pilot 40, Expansion 104, Mock For
   assert.equal(DIAGNOSTIC_30.reading.part6.length, 1)
   assert.equal(DIAGNOSTIC_30.reading.part7.reduce((a, s) => a + s.questions.length, 0), 9)
   for (const q of DIAGNOSTIC_30.listening.part1) {
-    assertPublicAsset(q.photo.src, `Diag30 ${q.id}`)
+    assertDraftPhotoHeld(q.photo)
     assertAudioSynced(q.audioSrc, undefined, `Diag30 ${q.id}`)
   }
   for (const q of DIAGNOSTIC_30.listening.part2) {
@@ -638,7 +663,7 @@ test('New unseen 574-item bank (Diagnostic 30, Pilot 40, Expansion 104, Mock For
     if (task.kind === 'part1') {
       newPracticeItemCount += task.items.length
       for (const q of task.items) {
-        assertPublicAsset(q.photo.src, `${task.id}/${q.id}`)
+        assertDraftPhotoHeld(q.photo)
         assertAudioSynced(q.audioSrc, undefined, `${task.id}/${q.id}`)
       }
     } else if (task.kind === 'part2') {
@@ -671,15 +696,24 @@ test('New unseen 574-item bank (Diagnostic 30, Pilot 40, Expansion 104, Mock For
   verifyFullUnseenMockForm(MOCK_FORM_02, 'MockForm02')
   verifyFullUnseenMockForm(MOCK_FORM_03, 'MockForm03')
 
-  // 4. Verify lazy catalog loaders return every new practice set & mock form
+  // 4. Display draft catalog metadata without exposing draft question or answer payloads
   const practiceCatalog = getAllPracticeCatalog()
   assert.equal(practiceCatalog.length, 22 + 11 + 26)
   const sampleExpTask = await loadPracticeTaskPayload('prac-p7-exp-t01')
-  assert.equal(sampleExpTask?.questions?.length, 5)
+  assert.equal(sampleExpTask, null)
+  assert.ok((await loadPracticeTaskPayload('prac-p2-set1'))?.items?.length)
   const mockCatalog = getAllMockCatalog()
   assert.equal(mockCatalog.length, 10)
   const form03Payload = await loadMockLauncherPayload('mock-form-03')
-  assert.equal(form03Payload?.form?.id, 'mock-form-03')
+  assert.equal(form03Payload, null)
+  for (const item of mockCatalog) {
+    const published = await loadMockLauncherPayload(item.id)
+    assert.equal(!published, isDraftMock(item.id), item.id)
+  }
+  for (const task of practiceCatalog) {
+    const published = await loadPracticeTaskPayload(task.id)
+    assert.equal(!published, isDraftPractice(task.id), task.id)
+  }
 
   // 5. Verify zero duplicate item IDs or family slugs across all 574 unseen items
   const allIds = new Set()

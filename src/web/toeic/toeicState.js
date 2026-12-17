@@ -3,16 +3,9 @@
 // and resilient mock-exam recovery for Artico TOEIC L&R.
 // Retires unvalidated scaled-score predictions in favor of honest raw counts.
 
-import { getActiveToeicAccountId } from './entitlement.js'
-
 export const TOEIC_STORAGE_KEY = 'artico.toeic.workbook.v1'
 export const SPACED_INTERVAL_DAYS = [1, 3, 7, 14]
 const DAY_MS = 24 * 60 * 60 * 1000
-
-export function storageKeyForAccount(accountId = getActiveToeicAccountId()) {
-  if (!accountId || accountId === 'entitled') return TOEIC_STORAGE_KEY
-  return `${TOEIC_STORAGE_KEY}:${accountId}`
-}
 
 export function emptyToeicState() {
   return {
@@ -212,10 +205,10 @@ export function sanitiseToeicState(raw) {
   }
 }
 
-export function loadToeicState(accountId = getActiveToeicAccountId()) {
+export function loadToeicState() {
   try {
     if (typeof window === 'undefined' || !window.localStorage) return emptyToeicState()
-    const key = storageKeyForAccount(accountId)
+    const key = TOEIC_STORAGE_KEY
     const text = window.localStorage.getItem(key)
     if (!text) return emptyToeicState()
     return sanitiseToeicState(JSON.parse(text))
@@ -224,10 +217,10 @@ export function loadToeicState(accountId = getActiveToeicAccountId()) {
   }
 }
 
-export function saveToeicState(state, accountId = getActiveToeicAccountId()) {
+export function saveToeicState(state) {
   try {
     if (typeof window === 'undefined' || !window.localStorage) return
-    const key = storageKeyForAccount(accountId)
+    const key = TOEIC_STORAGE_KEY
     window.localStorage.setItem(key, JSON.stringify(sanitiseToeicState(state)))
   } catch {
     // Ignore storage quota or private-mode errors

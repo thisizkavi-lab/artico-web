@@ -6,84 +6,93 @@ import './course-access.css'
 const MODAL_COPY = {
   en: {
     titleLanding: 'Start learning with artico',
-    titleGate: 'Sign in to continue',
-    subLanding: 'Sign in to sync your progress across devices, or take a guided tour first.',
-    subGate: 'You will return right to the lesson you chose.',
+    titleGate: 'Sign up to continue',
+    subLanding: 'Save your progress across devices, or take a guided tour first.',
+    subGate: 'Choose how you’d like to continue. You’ll return right to this lesson.',
     google: 'Continue with Google',
     emailBtn: 'Continue with email',
-    emailHint: 'for invited learners',
+    or: 'or',
     tour: 'Take a tour first',
     emailLabel: 'Email',
     passwordLabel: 'Password',
-    signInEmail: 'Sign in',
-    back: 'Back to sign-in options',
-    invalidCreds: 'Incorrect email or password. Invited learners can use the link sent to them first.',
+    signInEmail: 'Continue',
+    back: 'Back to options',
+    invalidCreds: 'Incorrect email or password. Please check and try again.',
     close: 'Close sign-in window',
   },
   ja: {
     titleLanding: 'artico で学び始める',
-    titleGate: 'サインインして続ける',
+    titleGate: 'サインアップして続ける',
     subLanding: '進捗を保存して学習を始めるか、まずはツアーで体験できます。',
-    subGate: '選んだレッスンにそのまま戻ります。',
+    subGate: '続ける方法を選んでください。完了後、このレッスンに戻ります。',
     google: 'Google で続ける',
     emailBtn: 'メールで続ける',
-    emailHint: '招待された学習者向け',
+    or: 'または',
     tour: 'まずはツアーを見る',
     emailLabel: 'メールアドレス',
     passwordLabel: 'パスワード',
-    signInEmail: 'サインイン',
-    back: '他のサインイン方法に戻る',
+    signInEmail: '続ける',
+    back: '他の方法に戻る',
     invalidCreds: 'メールアドレスまたはパスワードが正しくありません。',
     close: '閉じる',
   },
   ne: {
     titleLanding: 'artico बाट सिक्न सुरु गर्नुहोस्',
-    titleGate: 'जारी राख्न साइन इन गर्नुहोस्',
-    subLanding: 'प्रगति सुरक्षित गर्न साइन इन गर्नुहोस्, वा पहिले टुर हेर्नुहोस्।',
-    subGate: 'साइन इनपछि तपाईं यही पाठमा फर्कनुहुनेछ।',
+    titleGate: 'जारी राख्न साइन अप गर्नुहोस्',
+    subLanding: 'प्रगति सुरक्षित गर्न सुरु गर्नुहोस्, वा पहिले टुर हेर्नुहोस्।',
+    subGate: 'जारी राख्ने तरिका छान्नुहोस्। तपाईं यही पाठमा फर्कनुहुनेछ।',
     google: 'Google मार्फत जारी राख्नुहोस्',
     emailBtn: 'इमेल मार्फत जारी राख्नुहोस्',
-    emailHint: 'निमन्त्रणा पाएका सिकारुका लागि',
+    or: 'वा',
     tour: 'पहिले टुर हेर्नुहोस्',
     emailLabel: 'इमेल',
     passwordLabel: 'पासवर्ड',
-    signInEmail: 'साइन इन',
-    back: 'साइन इन विकल्पमा फर्कनुहोस्',
-    invalidCreds: 'इमेल वा पासवर्ड मिलेन।',
+    signInEmail: 'जारी राख्नुहोस्',
+    back: 'विकल्पमा फर्कनुहोस्',
+    invalidCreds: 'इमेल वा पासवर्ड मिलेन। कृपया फेरि जाँच गर्नुहोस्।',
     close: 'बन्द गर्नुहोस्',
   },
   zh: {
     titleLanding: '开始使用 artico 学习',
-    titleGate: '登录以继续',
+    titleGate: '注册以继续',
     subLanding: '登录以跨设备同步进度，或先体验课程导览。',
-    subGate: '登录后将直接返回您选择的课程。',
+    subGate: '选择继续方式，完成后将直接返回本课。',
     google: '使用 Google 继续',
     emailBtn: '使用邮箱继续',
-    emailHint: '受邀学员专用',
+    or: '或',
     tour: '先体验导览',
     emailLabel: '邮箱',
     passwordLabel: '密码',
-    signInEmail: '登录',
-    back: '返回其他登录方式',
-    invalidCreds: '邮箱或密码不正确。',
+    signInEmail: '继续',
+    back: '返回其他方式',
+    invalidCreds: '邮箱或密码不正确，请重试。',
     close: '关闭',
   },
   ko: {
     titleLanding: 'artico와 함께 학습 시작하기',
-    titleGate: '계속하려면 로그인하세요',
-    subLanding: '로그인하여 학습 진도를 저장하거나 먼저 둘러보기를 시작하세요.',
-    subGate: '로그인 후 선택한 레슨으로 바로 돌아갑니다.',
+    titleGate: '가입하고 계속하기',
+    subLanding: '학습 진도를 저장하거나 먼저 둘러보기를 시작하세요.',
+    subGate: '계속할 방법을 선택하세요. 완료 후 이 레슨으로 바로 돌아옵니다.',
     google: 'Google로 계속하기',
     emailBtn: '이메일로 계속하기',
-    emailHint: '초대받은 학습자용',
+    or: '또는',
     tour: '먼저 둘러보기',
     emailLabel: '이메일',
     passwordLabel: '비밀번호',
-    signInEmail: '로그인',
-    back: '로그인 옵션으로 돌아가기',
+    signInEmail: '계속하기',
+    back: '다른 방법으로 돌아가기',
     invalidCreds: '이메일 또는 비밀번호가 올바르지 않습니다.',
     close: '닫기',
   },
+}
+
+function MailIcon() {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="3" y="5" width="18" height="14" rx="2.5" />
+      <path d="m4 7 8 6 8-6" />
+    </svg>
+  )
 }
 
 export function GoogleLogo() {
@@ -124,6 +133,11 @@ export default function SignInModal() {
 
   if (!modal) return null
 
+  const activeTheme =
+    (typeof document !== 'undefined' &&
+      document.querySelector('.aw-app')?.getAttribute('data-theme')) ||
+    'paper'
+
   async function submitEmail(e) {
     e.preventDefault()
     setError('')
@@ -134,6 +148,7 @@ export default function SignInModal() {
   return (
     <div
       className="ac-modal-backdrop"
+      data-theme={activeTheme}
       role="presentation"
       onClick={(e) => {
         if (e.target === e.currentTarget) closeSignInModal()
@@ -153,18 +168,22 @@ export default function SignInModal() {
           aria-label={copy.close}
           onClick={closeSignInModal}
         >
-          ×
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
+          </svg>
         </button>
 
-        <p className="ac-modal-wordmark">
-          artico<span className="artico-wordmark-dot" aria-hidden="true">.</span>
-        </p>
-        <h2 id="ac-signin-title" className="ac-modal-title">
-          {modal.showTour ? copy.titleLanding : copy.titleGate}
-        </h2>
-        <p className="ac-modal-sub">
-          {modal.showTour ? copy.subLanding : copy.subGate}
-        </p>
+        <div className="ac-modal-head">
+          <p className="ac-modal-wordmark">
+            artico<span className="artico-wordmark-dot" aria-hidden="true">.</span>
+          </p>
+          <h2 id="ac-signin-title" className="ac-modal-title">
+            {modal.showTour ? copy.titleLanding : copy.titleGate}
+          </h2>
+          <p className="ac-modal-sub">
+            {modal.showTour ? copy.subLanding : copy.subGate}
+          </p>
+        </div>
 
         {!emailMode ? (
           <div className="ac-stack">
@@ -180,26 +199,31 @@ export default function SignInModal() {
 
             <button
               type="button"
-              className="ac-secondary-btn"
+              className="ac-email-btn"
               disabled={busy}
               onClick={() => {
                 setError('')
                 setEmailMode(true)
               }}
             >
+              <MailIcon />
               <span>{copy.emailBtn}</span>
-              <small>({copy.emailHint})</small>
             </button>
 
             {modal.showTour && (
-              <button
-                type="button"
-                className="ac-tour-btn"
-                disabled={busy}
-                onClick={startTour}
-              >
-                {copy.tour}
-              </button>
+              <>
+                <div className="ac-or-divider" aria-hidden="true">
+                  <span>{copy.or}</span>
+                </div>
+                <button
+                  type="button"
+                  className="ac-tour-btn"
+                  disabled={busy}
+                  onClick={startTour}
+                >
+                  {copy.tour}
+                </button>
+              </>
             )}
           </div>
         ) : (
@@ -240,7 +264,7 @@ export default function SignInModal() {
                 setEmailMode(false)
               }}
             >
-              {copy.back}
+              ← {copy.back}
             </button>
           </form>
         )}

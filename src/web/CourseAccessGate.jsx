@@ -1,15 +1,12 @@
 import { useLanguage } from './Language'
 import { useAccount } from './account/AccountContext'
-import { GoogleLogo } from './SignInModal'
 import './course-access.css'
 
 const GATE_COPY = {
   en: {
     locked: 'Locked lesson',
-    signInPrompt: 'Sign in to check your access. You’ll return right to this lesson afterward.',
-    signInGoogle: 'Continue with Google',
-    signInEmail: 'Continue with email',
-    signInEmailHint: 'invited learners',
+    signInPrompt: 'Create an account or sign in to check your access. You’ll return right to this lesson afterward.',
+    signUpContinue: 'Sign up to continue',
     socialOfferTitle: 'Unlock Social Fluency',
     socialOfferBody: 'One-time access to all 145 Social Fluency chapters, studio audio, animated scenes, and 78 Vocabulary lessons.',
     socialSeparateNote: 'Application Layer courses are separate.',
@@ -27,10 +24,8 @@ const GATE_COPY = {
   },
   ja: {
     locked: 'ロックされたレッスン',
-    signInPrompt: 'アクセス権限を確認するにはサインインしてください。完了後、このレッスンに戻ります。',
-    signInGoogle: 'Google で続ける',
-    signInEmail: 'メールで続ける',
-    signInEmailHint: '招待された学習者向け',
+    signInPrompt: 'アカウントを作成またはサインインしてアクセス権限を確認します。完了後、このレッスンに戻ります。',
+    signUpContinue: 'サインアップして続ける',
     socialOfferTitle: 'Social Fluency を解放',
     socialOfferBody: '買い切りで全145章・スタジオ音声・アニメーション・全78語彙レッスンが利用できます。',
     socialSeparateNote: '実践コース（Application Layer）は別コースです。',
@@ -48,10 +43,8 @@ const GATE_COPY = {
   },
   ne: {
     locked: 'बन्द पाठ',
-    signInPrompt: 'पहुँच जाँच्न साइन इन गर्नुहोस्। साइन इनपछि तपाईं यही पाठमा फर्कनुहुनेछ।',
-    signInGoogle: 'Google मार्फत जारी राख्नुहोस्',
-    signInEmail: 'इमेल मार्फत जारी राख्नुहोस्',
-    signInEmailHint: 'निमन्त्रणा पाएका लागि',
+    signInPrompt: 'पहुँच जाँच्न खाता खोल्नुहोस् वा साइन इन गर्नुहोस्। त्यसपछि तपाईं यही पाठमा फर्कनुहुनेछ।',
+    signUpContinue: 'जारी राख्न साइन अप गर्नुहोस्',
     socialOfferTitle: 'Social Fluency खोल्नुहोस्',
     socialOfferBody: 'एकपटकको भुक्तानीले सबै १४५ अध्याय र ७८ शब्दभण्डार पाठ खुल्छन्।',
     socialSeparateNote: 'Application Layer अलग पाठ्यक्रम हो।',
@@ -69,10 +62,8 @@ const GATE_COPY = {
   },
   zh: {
     locked: '已锁定课程',
-    signInPrompt: '请登录以检查您的课程权限，登录后将直接返回本课。',
-    signInGoogle: '使用 Google 继续',
-    signInEmail: '使用邮箱继续',
-    signInEmailHint: '受邀学员',
+    signInPrompt: '注册或登录以检查您的课程权限，完成后将直接返回本课。',
+    signUpContinue: '注册以继续',
     socialOfferTitle: '解锁 Social Fluency',
     socialOfferBody: '一次性购买即可解锁全部 145 章日常对话、工作室音频与 78 节词汇课。',
     socialSeparateNote: 'Application Layer 为独立课程。',
@@ -90,10 +81,8 @@ const GATE_COPY = {
   },
   ko: {
     locked: '잠긴 레슨',
-    signInPrompt: '이용 권한을 확인하려면 로그인하세요. 로그인 후 이 레슨으로 바로 돌아옵니다.',
-    signInGoogle: 'Google로 계속하기',
-    signInEmail: '이메일로 계속하기',
-    signInEmailHint: '초대받은 학습자',
+    signInPrompt: '계정을 만들거나 로그인하여 이용 권한을 확인하세요. 완료 후 이 레슨으로 바로 돌아옵니다.',
+    signUpContinue: '가입하고 계속하기',
     socialOfferTitle: 'Social Fluency 잠금 해제',
     socialOfferBody: '일회성 결제로 145개 챕터 전체와 스튜디오 음성, 78개 어휘 레슨이 열립니다.',
     socialSeparateNote: 'Application Layer는 별도 과정입니다.',
@@ -149,7 +138,6 @@ export default function CourseAccessGate({
     canStudySocial,
     offer,
     openSignInModal,
-    signInWithGoogle,
     buySocialFluency,
     refresh,
   } = useAccount()
@@ -187,21 +175,12 @@ export default function CourseAccessGate({
                 <div className="ac-gate-btn-stack">
                   <button
                     type="button"
-                    className="ac-google ac-gate-btn"
-                    disabled={busy}
-                    onClick={() => signInWithGoogle(target)}
-                  >
-                    <GoogleLogo />
-                    <span>{copy.signInGoogle}</span>
-                  </button>
-                  <button
-                    type="button"
-                    className="ac-gate-ghost-btn"
+                    className="ac-primary-btn ac-gate-btn ac-gate-cta"
                     disabled={busy}
                     onClick={() => openSignInModal(target, { showTour: false })}
                   >
-                    <span>{copy.signInEmail}</span>
-                    <small>{copy.signInEmailHint}</small>
+                    <span>{copy.signUpContinue}</span>
+                    <span className="ac-btn-arrow" aria-hidden="true">→</span>
                   </button>
                 </div>
               </>

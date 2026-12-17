@@ -7,37 +7,40 @@
   z-index: 950;
   display: grid;
   place-items: center;
-  padding: 18px;
-  background: rgba(18, 24, 38, 0.46);
-  backdrop-filter: blur(5px);
+  padding: 20px;
+  background: rgba(15, 23, 38, 0.44);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
 .ac-modal {
   position: relative;
-  width: min(410px, 100%);
-  padding: 26px 24px 22px;
-  border-radius: 18px;
-  background: var(--surface, #fffdf9);
+  width: min(404px, 100%);
+  padding: 32px 28px 26px;
+  border-radius: 22px;
+  background: var(--surface, #ffffff);
   color: var(--ink, #141c2f);
-  border: 1px solid var(--path-hairline, rgba(20, 28, 47, 0.12));
-  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.24);
+  border: 1px solid var(--path-hairline, rgba(20, 28, 47, 0.1));
+  box-shadow:
+    0 4px 14px rgba(15, 23, 42, 0.08),
+    0 28px 64px -18px rgba(15, 23, 42, 0.28);
+  animation: ac-gate-enter 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .ac-modal-close {
   position: absolute;
-  top: 14px;
-  right: 14px;
+  top: 16px;
+  right: 16px;
   width: 34px;
   height: 34px;
   border-radius: 999px;
   border: 1px solid transparent;
   background: transparent;
   color: var(--muted, #5d677b);
-  font-size: 22px;
-  line-height: 1;
   cursor: pointer;
   display: grid;
   place-items: center;
+  transition: background-color 140ms ease, color 140ms ease;
 }
 
 .ac-modal-close:hover,
@@ -46,26 +49,35 @@
   color: var(--ink, #141c2f);
 }
 
+.ac-modal-head {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
 .ac-modal .ac-modal-wordmark {
   font-family: var(--font-display, 'Newsreader', Georgia, serif);
   font-size: 22px;
   font-weight: 600;
   letter-spacing: -0.02em;
-  margin: 0 0 6px;
+  margin: 0 0 10px;
+  color: var(--ink, #141c2f);
 }
 
 .ac-modal .ac-modal-title {
-  margin: 0 0 6px;
-  font-size: 21px;
-  line-height: 1.25;
-  font-weight: 700;
+  margin: 0 0 8px;
+  font-family: var(--font-display, 'Newsreader', Georgia, serif);
+  font-size: 25px;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.02em;
   color: var(--ink, #141c2f);
 }
 
 .ac-modal .ac-modal-sub {
-  margin: 0 0 18px;
+  margin: 0 auto;
+  max-width: 32ch;
   font-size: 14px;
-  line-height: 1.5;
+  line-height: 1.55;
   color: var(--muted, #5d677b);
 }
 
@@ -74,7 +86,8 @@
   gap: 10px;
 }
 
-.ac-google {
+.ac-google,
+.ac-email-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -83,24 +96,61 @@
   min-height: 46px;
   padding: 10px 16px;
   border-radius: 12px;
+  font: inherit;
+  font-size: 14.75px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 140ms ease, background-color 140ms ease, border-color 140ms ease;
+}
+
+.ac-google {
   border: 1px solid var(--path-hairline, rgba(20, 28, 47, 0.16));
   background: #ffffff;
   color: #161d2d;
-  font: inherit;
-  font-size: 15px;
-  font-weight: 650;
-  cursor: pointer;
-  transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
 }
 
 .ac-google:hover:not(:disabled) {
   background: #f8fafc;
+  border-color: rgba(20, 28, 47, 0.24);
   box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+  transform: translateY(-1px);
 }
 
-.ac-google:disabled {
+.ac-email-btn {
+  border: 1px solid var(--path-hairline, rgba(20, 28, 47, 0.14));
+  background: var(--surface-strong, #f3f6fb);
+  color: var(--ink, #141c2f);
+}
+
+.ac-email-btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--path-link, #2350c4) 8%, var(--surface-strong, #f3f6fb));
+  border-color: rgba(35, 80, 196, 0.28);
+  transform: translateY(-1px);
+}
+
+.ac-google:disabled,
+.ac-email-btn:disabled {
   opacity: 0.6;
   cursor: default;
+}
+
+.ac-or-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 4px 0 0;
+  color: var(--muted, #667085);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.ac-or-divider::before,
+.ac-or-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--path-hairline, rgba(20, 28, 47, 0.1));
 }
 
 .ac-secondary-btn {
@@ -183,6 +233,12 @@
   box-sizing: border-box;
 }
 
+.ac-field input:focus-visible {
+  outline: none;
+  border-color: #2350c4;
+  box-shadow: 0 0 0 3px rgba(35, 80, 196, 0.16);
+}
+
 .ac-primary-btn {
   display: inline-flex;
   align-items: center;
@@ -198,10 +254,22 @@
   font-size: 15px;
   font-weight: 650;
   cursor: pointer;
+  transition: background-color 140ms ease, transform 120ms ease, box-shadow 140ms ease;
 }
 
 .ac-primary-btn:hover:not(:disabled) {
   background: #1c42a8;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -10px rgba(35, 80, 196, 0.55);
+}
+
+.ac-btn-arrow {
+  display: inline-block;
+  transition: transform 140ms ease;
+}
+
+.ac-gate-cta:hover:not(:disabled) .ac-btn-arrow {
+  transform: translateX(2.5px);
 }
 
 .ac-primary-btn:disabled {
@@ -497,6 +565,61 @@
 }
 
 /* Dark theme ("Ink") refinements */
+.ac-modal-backdrop[data-theme="ink"] {
+  background: rgba(5, 8, 14, 0.66);
+}
+
+.ac-modal-backdrop[data-theme="ink"] .ac-modal {
+  background: #191f2a;
+  color: #eef2f8;
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 28px 64px -16px rgba(0, 0, 0, 0.65);
+}
+
+.ac-modal-backdrop[data-theme="ink"] .ac-modal-wordmark,
+.ac-modal-backdrop[data-theme="ink"] .ac-modal-title,
+.ac-modal-backdrop[data-theme="ink"] .ac-field label {
+  color: #eef2f8;
+}
+
+.ac-modal-backdrop[data-theme="ink"] .ac-modal-sub,
+.ac-modal-backdrop[data-theme="ink"] .ac-modal-close,
+.ac-modal-backdrop[data-theme="ink"] .ac-or-divider {
+  color: #9ba8bc;
+}
+
+.ac-modal-backdrop[data-theme="ink"] .ac-email-btn {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #eef2f8;
+}
+
+.ac-modal-backdrop[data-theme="ink"] .ac-email-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(139, 180, 255, 0.36);
+}
+
+.ac-modal-backdrop[data-theme="ink"] .ac-field input {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #eef2f8;
+}
+
+.ac-modal-backdrop[data-theme="ink"] .ac-tour-btn {
+  color: #8bb4ff;
+}
+
+.ac-modal-backdrop[data-theme="ink"] .ac-primary-btn,
+[data-theme="ink"] .ac-gate-sheet .ac-primary-btn {
+  background: #4b7ff0;
+  color: #ffffff;
+}
+
+.ac-modal-backdrop[data-theme="ink"] .ac-primary-btn:hover:not(:disabled),
+[data-theme="ink"] .ac-gate-sheet .ac-primary-btn:hover:not(:disabled) {
+  background: #3d70e0;
+}
+
 [data-theme="ink"] .ac-gate-sheet {
   box-shadow: 0 22px 48px -24px rgba(0, 0, 0, 0.55);
 }

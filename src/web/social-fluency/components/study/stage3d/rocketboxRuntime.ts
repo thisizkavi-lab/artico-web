@@ -481,6 +481,39 @@ export async function loadRocketboxActor(
   return actor;
 }
 
+const _tmpRootQ = new THREE.Quaternion();
+const _tmpParentQ = new THREE.Quaternion();
+const _tmpBoneQ = new THREE.Quaternion();
+const _tmpDeltaQ = new THREE.Quaternion();
+const _tmpWorldAxis = new THREE.Vector3();
+
+/**
+ * Applies an additive rotation to a Rocketbox bone around an axis expressed in the
+ * actor's own root space (`+X` = pitch forward/nod down, `+Y` = yaw left, `+Z` = roll),
+ * independent of 3ds Max Biped (`Bip01`) local bone-axis conventions.
+ */
+export function applyActorSpaceBoneRotation(
+  actor: RocketboxActor,
+  bipBoneName: string,
+  rootSpaceAxis: THREE.Vector3,
+  angleRad: number
+): void {
+  if (Math.abs(angleRad) < 1e-4) return;
+  const bone = actor.bones.get(boneKey(bipBoneName));
+  if (!bone?.parent) return;
+
+  actor.root.updateMatrixWorld(true);
+  actor.root.getWorldQuaternion(_tmpRootQ);
+  bone.parent.getWorldQuaternion(_tmpParentQ);
+  bone.getWorldQuaternion(_tmpBoneQ);
+
+  _tmpWorldAxis.copy(rootSpaceAxis).applyQuaternion(_tmpRootQ).normalize();
+  _tmpDeltaQ.setFromAxisAngle(_tmpWorldAxis, angleRad);
+
+  // localNext = parentWorld^-1 * deltaWorld * boneWorld
+  bone.quaternion.copy(_tmpParentQ.invert().multiply(_tmpDeltaQ).multiply(_tmpBoneQ));
+}
+
 /** Smoothly damp a named Rocketbox blendshape toward `target`. */
 function dampMorph(
   actor: RocketboxActor,

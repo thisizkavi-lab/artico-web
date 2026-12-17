@@ -16,6 +16,7 @@ import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import type { Track } from '../study/ink/direction';
 import {
+  applyActorSpaceBoneRotation,
   boneKey,
   loadRocketboxActor,
   updateRocketboxFace,
@@ -45,6 +46,10 @@ interface MoodRig {
 
 const SEATED_EYE_TARGET_Y = 1.26;
 const DESK_TOP_Y = 0.735;
+
+const AXIS_PITCH = new THREE.Vector3(1, 0, 0);
+const AXIS_YAW = new THREE.Vector3(0, 1, 0);
+const AXIS_ROLL = new THREE.Vector3(0, 0, 1);
 
 function makeMat(color: number, roughness = 0.82, metalness = 0.0): THREE.MeshStandardMaterial {
   return new THREE.MeshStandardMaterial({ color, roughness, metalness });
@@ -406,7 +411,8 @@ export class RehearsalClassroomController {
 
   private lastTimeSec = performance.now() / 1000;
   private elapsedSec = 0;
-  private lastModeKey = '';
+  private speakBlend = 0;
+  private greetBlend = 0;
 
   constructor(canvas: HTMLCanvasElement) {
     this.renderer = new THREE.WebGLRenderer({
@@ -490,13 +496,14 @@ export class RehearsalClassroomController {
         return;
       }
       // Seat classmate cleanly in the wooden classroom chair behind the oak study table
+      // Use full-body `sit_table_idle` so elbows & hands rest naturally on the table with zero spine mismatch
       actor.root.position.set(0, 0, -0.06);
       actor.root.rotation.y = 0.05;
-      actor.crossfadeSeatedUpper('sit_table_idle', 0, true, 1.2);
+      actor.crossfadeTo('sit_table_idle', 0, true, 1.2);
       actor.update(0.016);
       actor.root.updateMatrixWorld(true);
 
-      // Gently level seated eye height across male & female cast without lifting hands below table top
+      // Gently level seated eye height across male & female cast without lowering hands into the table
       const leftEye = actor.bones.get(boneKey('Bip01 LEye')) ?? actor.bones.get(boneKey('Bip01 Head'));
       if (leftEye) {
         const wp = new THREE.Vector3();
@@ -513,7 +520,8 @@ export class RehearsalClassroomController {
     }
     this.activeId = id;
     this.activeActor = actor;
-    this.lastModeKey = '';
+    this.speakBlend = 0;
+    this.greetBlend = 0;
     this.actorContainer.add(actor.root);
   }
 
@@ -527,36 +535,75 @@ export class RehearsalClassroomController {
 
     const actor = this.activeActor;
     if (actor) {
-      // 1) Layered seated mocap: lower body stays seated in chair; upper body transitions naturally
-      const greetWave =
+      // 1) Keep full-body `sit_table_idle` mocap running continuously so posture, chair seating,
+      //    and tabletop elbow contact stay 100% grounded (never stares at ceiling or clips desk!)
+      if (actor.activeClip !== 'sit_table_idle') {
+        actor.crossfadeTo('sit_table_idle', 0.25, true, 1.2);
+      }
+      // Run slow, natural breathing & subtle seated weight shift
+      actor.update(input.reducedMotion ? dt * 0.22 : dt * 0.68);
+
+      // 2) Smoothly blend expressive seated tabletop conversation acting in actor root space
+      const targetSpeak = input.speaking ? 1 : 0;
+      const isGreeting =
         input.speaking &&
         !input.reducedMotion &&
         isGreetingTurn(input.spokenText, input.turnIndex) &&
-        input.tAudio < 2.25;
+        input.tAudio < 1.95;
+      const targetGreet = isGreeting ? 1 : 0;
 
-      const desiredUpper = input.reducedMotion
-        ? 'sit_table_idle'
-        : greetWave
-          ? 'wave'
-          : input.speaking
-            ? 'talk'
-            : 'sit_table_idle';
+      const blendAlpha = input.reducedMotion ? 1 : 1 - Math.exp(-6.2 * dt);
+      this.speakBlend = THREE.MathUtils.lerp(this.speakBlend, targetSpeak, blendAlpha);
+      this.greetBlend = THREE.MathUtils.lerp(this.greetBlend, targetGreet, 1 - Math.exp(-7.5 * dt));
 
-      const modeKey = `${this.activeId}:seated:${desiredUpper}:${input.speaking ? input.turnIndex : 'idle'}`;
-      if (modeKey !== this.lastModeKey) {
-        this.lastModeKey = modeKey;
-        const offset =
-          desiredUpper === 'talk'
-            ? ((input.turnIndex * 4.7) % 18)
-            : desiredUpper === 'sit_table_idle'
-              ? 1.2
-              : 0;
-        actor.crossfadeSeatedUpper(desiredUpper, 0.34, desiredUpper !== 'wave', desiredUpper === 'wave' ? 0 : offset);
+      const t = this.elapsedSec;
+      const tSpeak = input.tAudio;
+      const motionScale = input.reducedMotion ? 0.25 : 1.0;
+      const isQuestion = input.speaking && input.spokenText.includes('?');
+
+      // Subtle warm forward conversational lean when speaking
+      const leanForward = (0.045 * this.speakBlend + Math.sin(t * 1.1) * 0.008) * motionScale;
+      applyActorSpaceBoneRotation(actor, 'Bip01 Spine2', AXIS_PITCH, leanForward);
+
+      // Natural conversational head nods, slight question tilt & warm attentive listening nods
+      const speakNod = Math.sin(tSpeak * 3.4 + 0.3) * 0.055 + (isQuestion ? -0.025 : 0.015);
+      const listenNod = Math.pow(Math.max(0, Math.sin(t * 1.45)), 6) * 0.055;
+      const headPitch = (speakNod * this.speakBlend + listenNod * (1 - this.speakBlend)) * motionScale;
+      const headYaw = (Math.sin(tSpeak * 1.7 + input.turnIndex) * 0.065 * this.speakBlend + Math.sin(t * 0.55) * 0.025) * motionScale;
+      const headRoll = ((isQuestion ? 0.065 : Math.sin(tSpeak * 1.3 + 0.8) * 0.042) * this.speakBlend) * motionScale;
+
+      applyActorSpaceBoneRotation(actor, 'Bip01 Neck', AXIS_PITCH, headPitch * 0.42);
+      applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_PITCH, headPitch * 0.58);
+      applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_YAW, headYaw);
+      applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_ROLL, headRoll);
+
+      // Tabletop hand gestures: ALWAYS lift UPWARD away from the desk (`-AXIS_PITCH`) so hands never clip the table!
+      const gestureBeatR = Math.max(0, Math.sin(tSpeak * 2.8 + 0.4));
+      const gestureBeatL = Math.max(0, Math.sin(tSpeak * 2.3 + 2.2));
+      const talkLiftR = (0.14 + gestureBeatR * 0.22) * this.speakBlend * (1 - this.greetBlend) * motionScale;
+      const talkLiftL = (0.08 + gestureBeatL * 0.16) * this.speakBlend * motionScale;
+
+      if (talkLiftR > 0.005) {
+        applyActorSpaceBoneRotation(actor, 'Bip01 R Forearm', AXIS_PITCH, -talkLiftR);
+        applyActorSpaceBoneRotation(actor, 'Bip01 R Forearm', AXIS_YAW, -talkLiftR * 0.38);
+        applyActorSpaceBoneRotation(actor, 'Bip01 R Hand', AXIS_ROLL, -talkLiftR * 0.25);
+      }
+      if (talkLiftL > 0.005) {
+        applyActorSpaceBoneRotation(actor, 'Bip01 L Forearm', AXIS_PITCH, -talkLiftL);
+        applyActorSpaceBoneRotation(actor, 'Bip01 L Forearm', AXIS_YAW, talkLiftL * 0.34);
       }
 
-      actor.update(input.reducedMotion ? dt * 0.25 : dt);
+      // Polite seated chest-height greeting wave (stays comfortably inside frame, left hand stays on table)
+      if (this.greetBlend > 0.01) {
+        const waveOsc = Math.sin(tSpeak * 8.2) * 0.16 * this.greetBlend;
+        applyActorSpaceBoneRotation(actor, 'Bip01 R UpperArm', AXIS_PITCH, -0.34 * this.greetBlend);
+        applyActorSpaceBoneRotation(actor, 'Bip01 R UpperArm', AXIS_ROLL, -0.20 * this.greetBlend);
+        applyActorSpaceBoneRotation(actor, 'Bip01 R Forearm', AXIS_PITCH, -0.44 * this.greetBlend);
+        applyActorSpaceBoneRotation(actor, 'Bip01 R Forearm', AXIS_ROLL, waveOsc * 0.65);
+        applyActorSpaceBoneRotation(actor, 'Bip01 R Hand', AXIS_ROLL, waveOsc);
+      }
 
-      // 2) Full 15-Oculus-viseme + ARKit facial animation synced to our Gemini TTS audio
+      // 3) Full 15-Oculus-viseme + ARKit facial animation synced to our Gemini TTS audio
       updateRocketboxFace(
         actor,
         {

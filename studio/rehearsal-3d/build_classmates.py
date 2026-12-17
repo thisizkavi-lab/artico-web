@@ -892,12 +892,12 @@ def build_continuous_sculpted_hair_shell(name, style, lm, col):
                     py = cy - (ry + pad) * sin_a * math.cos(theta)
 
             elif style == "clara_waves":
-                # Lush warm chestnut shoulder-skimming Pixar waves with full crown & soft framing wave!
-                face_t = smoothstep(0.44, 0.94, abs_t)
+                # Lush warm chestnut shoulder-skimming Pixar waves clearing mock-neck collar cleanly!
+                face_t = smoothstep(0.42, 0.90, abs_t)
                 back_t = smoothstep(1.30, 2.50, abs_t)
                 z_end_front = eye_z + 0.056
-                z_end_side = max(sh_z + 0.016, jaw_z - 0.068)
-                z_end_back = max(sh_z - 0.006, jaw_z - 0.088)
+                z_end_side = max(sh_z + 0.046, jaw_z - 0.044)
+                z_end_back = max(sh_z + 0.004, jaw_z - 0.082)
                 z_end = z_end_front * (1.0 - face_t) + (z_end_side * (1.0 - back_t) + z_end_back * back_t) * face_t
                 z_top = zmax + 0.022
 
@@ -912,11 +912,11 @@ def build_continuous_sculpted_hair_shell(name, style, lm, col):
                         sin_a = 1.0
                     below_t = smoothstep(cz + 0.015, z_end, pz) * face_t
                     s_wave = 0.012 * math.sin(below_t * math.pi * 1.6) * face_t
-                    flare = 0.014 * (below_t ** 1.1) - 0.010 * (below_t ** 2.8)
+                    flare = 0.018 * (below_t ** 1.1) - 0.006 * (below_t ** 2.8)
                     front_flush = (1.0 - face_t) * (-0.007 * (v ** 1.6))
-                    pad = 0.019 + flare + s_wave + front_flush + part_dip + groove * 1.15
+                    pad = 0.020 + flare + s_wave + front_flush + part_dip + groove * 1.15
                     px = (rx + pad) * sin_a * math.sin(theta)
-                    py = cy - (ry + pad) * sin_a * math.cos(theta) + 0.022 * (below_t ** 1.4) * face_t
+                    py = cy - (ry + pad) * sin_a * math.cos(theta) + 0.018 * (below_t ** 1.4) * face_t
 
             elif style == "ken_comma":
                 side_t = smoothstep(0.56, 1.10, abs_t)
@@ -998,7 +998,44 @@ def build_sculpted_pixar_hair(body_obj, rig_obj, name, cfg, lm):
     fh_y = lm["forehead"].y
 
     shell = build_continuous_sculpted_hair_shell(name, style, lm, col)
-    parts = [shell]
+
+    # Fitted smooth dark hair-color scalp under-cap (+4.5mm off cranium) so ZERO bald skin
+    # sliver can EVER peek through temples, hair parts, or curved bangs from any angle!
+    undercap = body_obj.copy()
+    undercap.data = body_obj.data.copy()
+    undercap.name = f"{name}_hair_undercap"
+    col.objects.link(undercap)
+    undercap.modifiers.clear()
+    if undercap.data.shape_keys:
+        undercap.shape_key_clear()
+    set_active(undercap)
+    u_bm = bmesh.new()
+    u_bm.from_mesh(undercap.data)
+    b_vg = undercap.vertex_groups["body"].index if "body" in undercap.vertex_groups else -1
+    e_vg = undercap.vertex_groups["ears"].index if "ears" in undercap.vertex_groups else -1
+    u_def = u_bm.verts.layers.deform.active
+    keep_u = set()
+    for v in u_bm.verts:
+        d = v[u_def] if u_def else {}
+        if b_vg >= 0 and d.get(b_vg, 0.0) < 0.5:
+            continue
+        if e_vg >= 0 and d.get(e_vg, 0.0) > 0.25:
+            continue
+        p = v.co
+        t_back = smoothstep(fh_y + 0.005, lm["head_ymax"] - 0.02, p.y)
+        z_cut = (eye_z + 0.044) * (1.0 - t_back) + (lm["chin"].z + 0.036) * t_back
+        if p.z >= z_cut:
+            keep_u.add(v)
+    bmesh.ops.delete(u_bm, geom=[v for v in u_bm.verts if v not in keep_u], context="VERTS")
+    keep_largest_island(u_bm)
+    u_bm.normal_update()
+    for v in u_bm.verts:
+        v.co += v.normal * 0.0055
+    bmesh.ops.smooth_vert(u_bm, verts=u_bm.verts[:], factor=0.5, use_axis_x=True, use_axis_y=True, use_axis_z=True)
+    u_bm.to_mesh(undercap.data)
+    u_bm.free()
+
+    parts = [shell, undercap]
 
     if style == "hana_bob":
         bangs = [
@@ -1105,7 +1142,7 @@ def build_sculpted_pixar_hair(body_obj, rig_obj, name, cfg, lm):
         for i, (pts, ws, ts) in enumerate(waves):
             parts.append(make_flat_lock_mesh(f"{name}_quiff_{i}", pts, ws, ts, hc, col))
 
-    for lo in parts[1:]:
+    for lo in parts[2:]:
         set_active(lo)
         sub = lo.modifiers.new("Subsurf", "SUBSURF")
         sub.levels = 1
@@ -1387,23 +1424,22 @@ def build_classroom_wardrobe(body_obj, rig_obj, name, cfg, lm):
             break
         bmesh.ops.delete(bm, geom=spurs, context="VERTS")
 
-    # Gently soften chest nipple peak (only +0.0035 inward!) + smooth front knitwear drape!
+    # Smooth chest knitwear drape (flatten anatomy peaks slightly & smooth chest cleanly -> ZERO bumps/dots!)
     bm.normal_update()
     for v in bm.verts:
         d = v[deform] if deform else {}
-        if any(d.get(ni, 0.0) > 0.05 for ni in nipple_vgs):
-            v.co.y += 0.0035
-    inflate = 0.0105 if style == "mockneck_sweater" else 0.0095
+        if any(d.get(ni, 0.0) > 0.02 for ni in nipple_vgs):
+            v.co.y += 0.0045
+    inflate = 0.0110 if style == "mockneck_sweater" else 0.0100
     for v in bm.verts:
-        extra = 0.0065 if abs(v.co.x) < 0.145 and v.co.z < lm["sh_l"].z - 0.015 else 0.0
+        extra = 0.0075 if abs(v.co.x) < 0.145 and v.co.z < lm["sh_l"].z - 0.015 else 0.0
         v.co += v.normal * (inflate + extra)
 
     interior = [v for v in bm.verts if not v.is_boundary]
     boundary = [v for v in bm.verts if v.is_boundary]
-    # Smooth ONLY front chest & waist (preserving full crisp shoulder caps!)
-    chest_int = [v for v in interior if abs(v.co.x) < 0.13 and v.co.z < lm["sh_l"].z - 0.02]
-    for _ in range(16):
-        bmesh.ops.smooth_vert(bm, verts=chest_int, factor=0.55, use_axis_x=True, use_axis_y=True, use_axis_z=True)
+    chest_int = [v for v in interior if abs(v.co.x) < 0.15 and v.co.z < lm["sh_l"].z - 0.015]
+    for _ in range(24):
+        bmesh.ops.smooth_vert(bm, verts=chest_int, factor=0.60, use_axis_x=True, use_axis_y=True, use_axis_z=True)
     for _ in range(4):
         bmesh.ops.smooth_vert(bm, verts=interior, factor=0.40, use_axis_x=True, use_axis_y=True, use_axis_z=True)
     for _ in range(4):
@@ -1444,15 +1480,15 @@ def build_classroom_wardrobe(body_obj, rig_obj, name, cfg, lm):
             )
         )
     elif style == "crew_over_tee":
-        # Clean cozy ribbed sweater crew neckband + crisp white inner tee rim peeking neatly above!
+        # Sleek tailored knit crew neckband + slim crisp inner tee rim peeking neatly above!
         extras.append(
             build_ribbed_ring(
                 f"{name}_crewband",
-                Vector((0.0, cy_neck - 0.004, neck_z - 0.006)),
-                r_in=r_n + 0.002,
-                r_out=r_n + 0.022,
-                height=0.028,
-                rot_mat=Euler((math.radians(16), 0, 0), "XYZ").to_matrix(),
+                Vector((0.0, cy_neck - 0.004, neck_z - 0.008)),
+                r_in=r_n + 0.001,
+                r_out=r_n + 0.015,
+                height=0.022,
+                rot_mat=Euler((math.radians(15), 0, 0), "XYZ").to_matrix(),
                 mat=mat_cuff,
                 bone_name="spine01",
                 rig_obj=rig_obj,
@@ -1462,10 +1498,10 @@ def build_classroom_wardrobe(body_obj, rig_obj, name, cfg, lm):
         extras.append(
             build_ribbed_ring(
                 f"{name}_teerim",
-                Vector((0.0, cy_neck - 0.002, neck_z + 0.008)),
+                Vector((0.0, cy_neck - 0.002, neck_z + 0.005)),
                 r_in=r_n - 0.002,
-                r_out=r_n + 0.011,
-                height=0.022,
+                r_out=r_n + 0.007,
+                height=0.015,
                 rot_mat=Euler((math.radians(12), 0, 0), "XYZ").to_matrix(),
                 mat=mat_sec,
                 bone_name="spine01",

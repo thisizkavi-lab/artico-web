@@ -777,7 +777,7 @@
   z-index: 5000;
   box-sizing: border-box;
   overscroll-behavior: contain;
-  width: min(100% - 40px, 1020px);
+  width: min(100% - 40px, 900px);
   max-width: none;
   height: fit-content;
   max-height: calc(100dvh - 38px);
@@ -785,9 +785,11 @@
   background: var(--sr-sheet);
   align-content: start;
   margin: auto;
-  padding: 20px clamp(18px, 3vw, 34px);
+  padding: 20px clamp(18px, 3vw, 32px);
   position: fixed;
   inset: 0;
+  left: 0;
+  right: 0;
   overflow: auto;
   box-shadow: 0 22px 90px rgba(20, 33, 57, 0.3);
 }
@@ -797,7 +799,9 @@
 }
 
 .sr.prac-picker-card[data-studio="true"] .sr-body {
+  width: 100%;
   max-width: min(820px, max(470px, 177.778dvh - 515px));
+  margin-inline: auto;
 }
 
 .sr :is(button, summary):focus-visible {
@@ -813,7 +817,12 @@
 @media (max-width: 680px) {
   .sr-header {
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 8px 10px;
+  }
+  .sr .sr-studio-toggle {
+    padding: 5px 10px;
+    font-size: 12.5px;
+    min-height: 32px;
   }
   .sr-work {
     grid-template-columns: minmax(0, 1fr);

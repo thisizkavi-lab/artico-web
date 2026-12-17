@@ -69,8 +69,12 @@ interface MoodRig {
 }
 
 const EYE_TARGET_Y = 1.34;
-const DESK_TOP_Y = 0.78;
+const DESK_TOP_Y = 0.88;
 const MODEL_BUFFER_CACHE = new Map<ClassmateId, Promise<ArrayBuffer>>();
+
+function lookupBone(bones: Record<string, THREE.Bone>, name: string): THREE.Bone | undefined {
+  return bones[name] ?? bones[name.replace(/\./g, '')] ?? bones[name.replace(/\./g, '_')];
+}
 
 const _vA = new THREE.Vector3();
 const _vB = new THREE.Vector3();
@@ -149,9 +153,9 @@ function solveArmIK(
   fingerCurl: number
 ): void {
   const sgn = side === 'L' ? 1 : -1;
-  const upper = actor.bones[`upperarm01.${side}`];
-  const fore = actor.bones[`lowerarm01.${side}`];
-  const wrist = actor.bones[`wrist.${side}`];
+  const upper = lookupBone(actor.bones, `upperarm01.${side}`);
+  const fore = lookupBone(actor.bones, `lowerarm01.${side}`);
+  const wrist = lookupBone(actor.bones, `wrist.${side}`);
   if (!upper || !fore || !wrist) return;
 
   const shoulderPos = worldPos(upper, new THREE.Vector3());
@@ -184,7 +188,7 @@ function solveArmIK(
   aimBoneAt(fore, wrist, clampedWrist);
 
   // Subtle natural forearm pronation/supination & wrist pitch/wave!
-  const lowerTwist = actor.bones[`lowerarm02.${side}`];
+  const lowerTwist = lookupBone(actor.bones, `lowerarm02.${side}`);
   if (lowerTwist) {
     // Turn palm softly open/upward when explaining or waving!
     _qB.setFromAxisAngle(_vD.set(0, 1, 0), sgn * (0.25 - palmUp * 0.85));
@@ -202,7 +206,7 @@ function solveArmIK(
     const isThumb = f === 1;
     const spreadCurl = isThumb ? fingerCurl * 0.42 : fingerCurl * (0.85 + (f - 2) * 0.12);
     for (let seg = 1; seg <= 3; seg++) {
-      const fb = actor.bones[`finger${f}-${seg}.${side}`];
+      const fb = lookupBone(actor.bones, `finger${f}-${seg}.${side}`);
       if (!fb) continue;
       const segWeight = seg === 1 ? 0.85 : seg === 2 ? 1.05 : 0.70;
       const angle = spreadCurl * segWeight;
@@ -390,24 +394,29 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
   });
   room.add(boardGroup);
 
-  // Subtle classmate chair backrest softly visible behind shoulders
-  const chairBack = makeRoundedBox(0.46, 0.44, 0.045, oakDarkMat);
-  chairBack.position.set(0, 0.94, -0.22);
+  // Sleek low wooden classroom chair backrest (sits neatly behind mid-back, never towering over head!)
+  const chairBack = makeRoundedBox(0.38, 0.24, 0.036, oakDarkMat);
+  chairBack.position.set(0, 0.99, -0.22);
   room.add(chairBack);
+  for (const sx of [-0.15, 0.15]) {
+    const post = makeRoundedBox(0.028, 0.34, 0.028, oakDarkMat);
+    post.position.set(sx, 0.86, -0.22);
+    room.add(post);
+  }
 
-  // 3) Matte warm oak study desk right in front of the classmate (hides lower body cleanly!)
-  const desk = makeRoundedBox(2.2, 0.055, 0.64, oakMat);
-  desk.position.set(0, DESK_TOP_Y - 0.0275, 0.42);
+  // 3) Matte warm oak study desk right in front of the classmate (clearly visible in lower foreground!)
+  const desk = makeRoundedBox(2.2, 0.050, 0.64, oakMat);
+  desk.position.set(0, DESK_TOP_Y - 0.025, 0.44);
   room.add(desk);
 
   const deskApron = makeRoundedBox(2.1, 0.38, 0.56, oakDarkMat);
-  deskApron.position.set(0, DESK_TOP_Y - 0.24, 0.42);
+  deskApron.position.set(0, DESK_TOP_Y - 0.24, 0.44);
   room.add(deskApron);
 
-  // Shared anchor on EVERY classroom desk: open Artico English textbook + wooden pen (viewer-right)
+  // Shared anchor on EVERY classroom desk: open Artico English textbook + pen (viewer-right foreground!)
   const textbook = new THREE.Group();
-  textbook.position.set(0.24, DESK_TOP_Y, 0.31);
-  textbook.rotation.y = -0.14;
+  textbook.position.set(0.25, DESK_TOP_Y, 0.34);
+  textbook.rotation.y = -0.16;
   const cover = makeRoundedBox(0.26, 0.010, 0.19, makeMat(0x2e4a6d, 0.80));
   cover.position.y = 0.005;
   textbook.add(cover);
@@ -616,20 +625,20 @@ export class RehearsalClassroomController {
     this.renderer.setSize(w, h, false);
     const aspect = w / h;
     this.camera.aspect = aspect;
-    // Responsive portrait lens framing: keeps head + expressive hands + study desk balanced across
-    // wide studio, desktop narrow split-half, and mobile top-half!
+    // Balanced cinematic classroom portrait framing: ~14% headroom, expressive eyes at upper third,
+    // both gesturing hands + oak study desk + textbook & contextual desk props clearly visible!
     if (isNarrowSplit || aspect < 1.15) {
-      this.camera.fov = 38;
-      this.camera.position.set(0, 1.31, 1.40);
-      this.camera.lookAt(0, 1.12, 0);
+      this.camera.fov = 39;
+      this.camera.position.set(0, 1.24, 1.54);
+      this.camera.lookAt(0, 1.07, 0.05);
     } else if (aspect < 1.42) {
-      this.camera.fov = 36;
-      this.camera.position.set(0, 1.32, 1.30);
-      this.camera.lookAt(0, 1.13, 0);
+      this.camera.fov = 37;
+      this.camera.position.set(0, 1.25, 1.44);
+      this.camera.lookAt(0, 1.08, 0.05);
     } else {
-      this.camera.fov = 34;
-      this.camera.position.set(0, 1.32, 1.22);
-      this.camera.lookAt(0, 1.14, 0);
+      this.camera.fov = 36;
+      this.camera.position.set(0, 1.25, 1.38);
+      this.camera.lookAt(0, 1.09, 0.05);
     }
     this.camera.updateProjectionMatrix();
   }
@@ -701,23 +710,27 @@ export class RehearsalClassroomController {
     root.updateMatrixWorld(true);
 
     // Align EVERY classmate's eye horizon to exact EYE_TARGET_Y (1.34m) & seat cleanly behind oak desk!
-    const eyeL = bones['eye.L'];
-    const eyeR = bones['eye.R'];
+    // NOTE: GLTFLoader sanitizes Blender dots (`eye.L` -> `eyeL`), so always use lookupBone!
+    const eyeL = lookupBone(bones, 'eye.L');
+    const eyeR = lookupBone(bones, 'eye.R');
+    const headB = lookupBone(bones, 'head');
     const rawEyeY =
       eyeL && eyeR
         ? (worldPos(eyeL, _vA).y + worldPos(eyeR, _vB).y) * 0.5
-        : 1.54;
+        : headB
+        ? worldPos(headB, _vA).y + 0.055
+        : 1.50;
     gltfScene.position.set(0, EYE_TARGET_Y - rawEyeY, -0.02);
     root.updateMatrixWorld(true);
 
-    const shL = bones['upperarm01.L'];
-    const shR = bones['upperarm01.R'];
+    const shL = lookupBone(bones, 'upperarm01.L');
+    const shR = lookupBone(bones, 'upperarm01.R');
     const shoulderWorldY = shL ? worldPos(shL, _vA).y : 1.12;
     const shoulderHalfW =
       shL && shR ? Math.abs(worldPos(shL, _vA).x - worldPos(shR, _vB).x) * 0.5 : 0.16;
 
-    const restL = new THREE.Vector3(shoulderHalfW + 0.04, DESK_TOP_Y + 0.045, 0.25);
-    const restR = new THREE.Vector3(-(shoulderHalfW + 0.04), DESK_TOP_Y + 0.045, 0.25);
+    const restL = new THREE.Vector3(shoulderHalfW + 0.015, DESK_TOP_Y + 0.032, 0.26);
+    const restR = new THREE.Vector3(-(shoulderHalfW + 0.015), DESK_TOP_Y + 0.032, 0.26);
 
     const actor: LoadedClassmate = {
       id,
@@ -940,7 +953,7 @@ export class RehearsalClassroomController {
       const eyeYaw = Math.sin(nowSec * 0.73) * 0.018 - headYaw * 0.38;
       const eyePitch = Math.sin(nowSec * 0.51 + 1.2) * 0.012 - headPitch * 0.32;
       for (const en of ['eye.L', 'eye.R'] as const) {
-        const eb = actor.bones[en];
+        const eb = lookupBone(actor.bones, en);
         if (!eb) continue;
         _qB.setFromEuler(new THREE.Euler(eyePitch, eyeYaw, 0));
         eb.quaternion.multiply(_qB);
@@ -951,8 +964,8 @@ export class RehearsalClassroomController {
 
     // 5) Two-bone world-space arm IK + expressive hand gestures!
     const hw = actor.shoulderHalfW;
-    const goalL = new THREE.Vector3(hw + 0.035, DESK_TOP_Y + 0.048, 0.25);
-    const goalR = new THREE.Vector3(-(hw + 0.035), DESK_TOP_Y + 0.048, 0.25);
+    const goalL = new THREE.Vector3(hw + 0.015, DESK_TOP_Y + 0.032, 0.26);
+    const goalR = new THREE.Vector3(-(hw + 0.015), DESK_TOP_Y + 0.032, 0.26);
     let goalCurlL = 0.28;
     let goalCurlR = 0.28;
     let goalPalmL = 0.14;
@@ -961,48 +974,48 @@ export class RehearsalClassroomController {
 
     if (speaking && !reducedMotion) {
       const e = actor.armState.speakEnergy;
-      if (intent.isGreeting && tAudio < 1.25) {
+      if (intent.isGreeting && tAudio < 1.35) {
         // Friendly warm classroom greeting wave with classmate's right hand (viewer's left!)
-        const waveBlend = THREE.MathUtils.smoothstep(tAudio, 0.02, 0.22) * (1 - THREE.MathUtils.smoothstep(tAudio, 0.92, 1.25));
-        goalR.set(-(hw + 0.11), 1.15 + Math.sin(tAudio * 6.5) * 0.018, 0.24);
-        goalR.lerp(new THREE.Vector3(-(hw + 0.04), DESK_TOP_Y + 0.08, 0.27), 1 - waveBlend);
-        goalCurlR = THREE.MathUtils.lerp(0.24, 0.06, waveBlend);
+        const waveBlend = THREE.MathUtils.smoothstep(tAudio, 0.02, 0.20) * (1 - THREE.MathUtils.smoothstep(tAudio, 0.98, 1.35));
+        goalR.set(-(hw + 0.09), 1.19 + Math.sin(tAudio * 6.5) * 0.016, 0.26);
+        goalR.lerp(new THREE.Vector3(-(hw + 0.02), DESK_TOP_Y + 0.065, 0.28), 1 - waveBlend);
+        goalCurlR = THREE.MathUtils.lerp(0.24, 0.05, waveBlend);
         goalPalmR = THREE.MathUtils.lerp(0.25, 0.95, waveBlend);
-        waveZ_R = Math.sin(tAudio * 9.5) * 0.22 * waveBlend;
-        // Left hand lifts softly in supportive rest
-        goalL.set(hw + 0.03, DESK_TOP_Y + 0.075, 0.28);
+        waveZ_R = Math.sin(tAudio * 9.5) * 0.24 * waveBlend;
+        // Left hand lifts softly in supportive conversational rest
+        goalL.set(hw + 0.015, DESK_TOP_Y + 0.055, 0.28);
         goalCurlL = 0.22;
         goalPalmL = 0.35;
       } else if (intent.isEmpathy) {
         // Warm softening/empathetic gesture: right hand near upper chest / open gentle palm
         const lift = 0.45 + 0.55 * e;
-        goalR.set(-0.08, DESK_TOP_Y + 0.19 + Math.sin(tAudio * 2.8) * 0.02 * lift, 0.26);
-        goalL.set(hw + 0.04, DESK_TOP_Y + 0.09 + Math.cos(tAudio * 2.3) * 0.018 * lift, 0.28);
+        goalR.set(-0.08, DESK_TOP_Y + 0.16 + Math.sin(tAudio * 2.8) * 0.02 * lift, 0.27);
+        goalL.set(hw + 0.02, DESK_TOP_Y + 0.075 + Math.cos(tAudio * 2.3) * 0.018 * lift, 0.28);
         goalCurlR = 0.16;
         goalCurlL = 0.22;
         goalPalmR = 0.65;
         goalPalmL = 0.45;
       } else {
-        // Natural conversational open-palm speaking beats alternating smoothly between hands!
+        // Natural conversational open-palm speaking beats clearly visible above the oak desk!
         const phase = tAudio * 2.7 + turnIndex * 1.4;
         const rBeat = 0.5 + 0.5 * Math.sin(phase);
         const lBeat = 0.5 + 0.5 * Math.sin(phase + 2.4);
-        const amp = 0.35 + 0.65 * e;
+        const amp = 0.40 + 0.60 * e;
 
         goalR.set(
-          -(hw + 0.04 + rBeat * 0.055 * amp),
-          DESK_TOP_Y + 0.105 + rBeat * 0.085 * amp,
-          0.28 + rBeat * 0.055 * amp
+          -(hw + 0.02 + rBeat * 0.045 * amp),
+          DESK_TOP_Y + 0.085 + rBeat * 0.090 * amp,
+          0.29 + rBeat * 0.050 * amp
         );
         goalL.set(
-          hw + 0.035 + lBeat * 0.05 * amp,
-          DESK_TOP_Y + 0.09 + lBeat * 0.075 * amp,
-          0.27 + lBeat * 0.05 * amp
+          hw + 0.02 + lBeat * 0.040 * amp,
+          DESK_TOP_Y + 0.075 + lBeat * 0.078 * amp,
+          0.28 + lBeat * 0.045 * amp
         );
         goalCurlR = 0.14 + (1 - rBeat) * 0.12;
         goalCurlL = 0.16 + (1 - lBeat) * 0.12;
-        goalPalmR = 0.58 + rBeat * 0.32;
-        goalPalmL = 0.48 + lBeat * 0.32;
+        goalPalmR = 0.60 + rBeat * 0.32;
+        goalPalmL = 0.50 + lBeat * 0.32;
       }
     } else if (!reducedMotion) {
       // Subtle calm desk rest micro-motion while listening to learner

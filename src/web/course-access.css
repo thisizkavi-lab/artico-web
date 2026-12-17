@@ -234,56 +234,280 @@
   color: var(--muted, #667085);
 }
 
-/* In-place locked lesson gate */
-.ac-lesson {
-  max-width: 680px;
-}
-
-.ac-gate-card {
-  margin-top: 18px;
-  padding: 24px 22px;
-  border-radius: 16px;
-  border: 1px solid var(--path-hairline, rgba(20, 28, 47, 0.12));
-  background: var(--surface, #fffdf9);
+/* In-place locked lesson gate — calm, centered editorial sheet matching Artico's stationery aesthetic */
+.ac-gate-stage {
+  min-height: calc(100dvh - 150px);
+  width: 100%;
+  box-sizing: border-box;
   display: grid;
-  gap: 14px;
+  align-content: center;
+  justify-items: center;
+  padding: 28px 20px 64px;
 }
 
-.ac-gate-badge {
+.ac-gate-wrap {
+  width: min(440px, 100%);
+  animation: ac-gate-enter 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes ac-gate-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+[data-motion="reduced"] .ac-gate-wrap {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ac-gate-wrap {
+    animation: none;
+  }
+}
+
+.ac-gate-sheet {
+  padding: 36px 32px 30px;
+  border-radius: 22px;
+  border: 1px solid var(--path-hairline, rgba(20, 28, 47, 0.1));
+  background: var(--surface, #ffffff);
+  box-shadow:
+    0 1px 2px rgba(20, 28, 47, 0.03),
+    0 20px 44px -24px rgba(20, 28, 47, 0.14);
+  text-align: center;
+}
+
+.ac-gate-head {
+  display: grid;
+  justify-items: center;
+}
+
+.ac-gate-emblem {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: var(--surface-strong, #eef2fa);
+  color: var(--muted, #586474);
+  display: grid;
+  place-items: center;
+}
+
+.ac-gate-emblem .ac-lock {
+  color: inherit;
+}
+
+.ac-gate-eyebrow {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--muted, #586474);
+}
+
+.ac-gate-title {
+  margin: 0;
+  font-family: var(--font-display, 'Newsreader', Georgia, serif);
+  font-size: clamp(24px, 3vw, 28px);
+  font-weight: 500;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  color: var(--ink, #141c2f);
+}
+
+.ac-gate-divider {
+  border: 0;
+  height: 1px;
+  margin: 22px 0 20px;
+  background: var(--path-hairline, rgba(20, 28, 47, 0.1));
+  opacity: 0.85;
+}
+
+.ac-gate-body {
+  display: grid;
+  justify-items: center;
+}
+
+.ac-gate-subhead {
+  margin: 0 0 8px;
+  font-size: 15.5px;
+  font-weight: 620;
+  line-height: 1.35;
+  color: var(--ink, #141c2f);
+}
+
+.ac-gate-copy {
+  margin: 0 auto 20px;
+  max-width: 34ch;
+  font-size: 14px;
+  line-height: 1.62;
+  color: var(--muted, #586474);
+}
+
+.ac-gate-btn-stack {
+  display: grid;
+  gap: 10px;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.ac-gate-btn {
+  min-height: 44px;
+  border-radius: 11px;
+  font-size: 14.5px;
+  font-weight: 560;
+}
+
+.ac-gate-ghost-btn {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  width: fit-content;
-  padding: 5px 11px;
-  border-radius: 999px;
-  background: var(--surface-strong, rgba(20, 28, 47, 0.06));
-  color: var(--muted, #5d677b);
-  font-size: 12px;
-  font-weight: 650;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 14px;
+  border-radius: 11px;
+  border: 1px solid var(--path-hairline, rgba(20, 28, 47, 0.14));
+  background: transparent;
+  color: var(--ink, #141c2f);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 540;
+  cursor: pointer;
+  transition: background 140ms ease, border-color 140ms ease, transform 140ms ease;
+}
+
+.ac-gate-ghost-btn small {
+  font-size: 12.5px;
+  font-weight: 450;
+  color: var(--muted, #586474);
+}
+
+.ac-gate-ghost-btn:hover:not(:disabled) {
+  background: var(--surface-strong, rgba(20, 28, 47, 0.04));
+  border-color: rgba(35, 80, 196, 0.28);
+}
+
+.ac-gate-ghost-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.ac-gate-text-btn {
+  border: 0;
+  background: transparent;
+  padding: 6px 10px;
+  margin-top: 2px;
+  color: var(--muted, #586474);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 520;
+  cursor: pointer;
+  transition: color 140ms ease;
+}
+
+.ac-gate-text-btn:hover:not(:disabled) {
+  color: var(--ink, #141c2f);
+  text-decoration: underline;
+}
+
+.ac-gate-offer-box {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto 18px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--surface-strong, #eef2fa);
+  display: grid;
+  gap: 4px;
+  justify-items: center;
 }
 
 .ac-gate-price {
-  display: flex;
+  display: inline-flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 8px;
+  justify-content: center;
+  gap: 7px;
 }
 
 .ac-gate-price strong {
-  font-size: 26px;
-  font-weight: 750;
+  font-size: 24px;
+  font-weight: 680;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
   color: var(--ink, #141c2f);
 }
 
 .ac-gate-price span {
-  font-size: 13px;
-  color: var(--muted, #5d677b);
+  font-size: 12.5px;
+  color: var(--muted, #586474);
 }
 
 .ac-sandbox {
   margin: 0;
-  font-size: 13px;
-  color: var(--muted, #5d677b);
+  font-size: 12px;
+  color: var(--muted, #586474);
+}
+
+.ac-gate-footer {
+  margin-top: 16px;
+  padding: 0 6px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+}
+
+.ac-gate-foot-muted,
+.ac-gate-foot-accent {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13.5px;
+  text-decoration: none;
+  transition: color 140ms ease, opacity 140ms ease;
+}
+
+.ac-gate-foot-muted {
+  color: var(--muted, #586474);
+  font-weight: 500;
+}
+
+.ac-gate-foot-muted:hover {
+  color: var(--ink, #141c2f);
+}
+
+.ac-gate-foot-accent {
+  color: var(--path-link, #2350c4);
+  font-weight: 560;
+}
+
+.ac-gate-foot-accent:hover {
+  text-decoration: underline;
+}
+
+/* Dark theme ("Ink") refinements */
+[data-theme="ink"] .ac-gate-sheet {
+  box-shadow: 0 22px 48px -24px rgba(0, 0, 0, 0.55);
+}
+
+[data-theme="ink"] .ac-gate-btn.ac-google {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: transparent;
+  color: #141c2f;
+}
+
+[data-theme="ink"] .ac-gate-foot-accent {
+  color: #8bb4ff;
 }
 
 .ac-gate-actions {
@@ -443,8 +667,17 @@
   .ac-modal {
     padding: 22px 18px 18px;
   }
-  .ac-gate-card {
-    padding: 18px 16px;
+  .ac-gate-stage {
+    min-height: calc(100dvh - 180px);
+    padding: 20px 14px 48px;
+  }
+  .ac-gate-sheet {
+    padding: 28px 20px 24px;
+    border-radius: 18px;
+  }
+  .ac-gate-footer {
+    justify-content: center;
+    gap: 10px 22px;
   }
 }
 

@@ -85,28 +85,37 @@ function TrackExercise({ track, language, learning, update }) {
 function ApplicationBetaNotice({ classified, ja }) {
   const { outline } = classified
   return (
-    <section className="aw-page ac-lesson">
-      <header className="aw-heading">
-        <p className="aw-eyebrow">{outline.title} · Application Layer Beta</p>
-        <h1>{classified.lessonTitle || outline.title}</h1>
-      </header>
-      <div className="ac-gate-card">
-        <h2>{ja ? 'Application Layer ベータアクセスが有効です' : 'Application Layer beta access is active'}</h2>
-        <p>
-          {ja
-            ? 'このアカウントには Application Layer へのアクセス権が付与されています。有料パートの教材データは公開ビルドから分離されており、サーバー配信の準備が整い次第そのまま利用できます。'
-            : 'Your account holds an active Application Layer entitlement. Paid Application exam and lesson banks are kept out of public static files on this preview while Social Fluency checkout and playback are verified.'}
-        </p>
-      </div>
-      <div className="ac-gate-actions" style={{ marginTop: 18 }}>
-        <a className="ac-back-to-course" href={classified.outlineHref}>
-          ← {ja ? 'コース概要に戻る' : 'Back to course hub'}
-        </a>
-        {classified.freeHref && (
-          <a className="ac-back-to-course" href={classified.freeHref}>
-            {ja ? '無料レッスンを開く' : 'Open free sample'} →
+    <section className="ac-gate-stage">
+      <div className="ac-gate-wrap">
+        <div className="ac-gate-sheet">
+          <header className="ac-gate-head">
+            <p className="ac-gate-eyebrow">{outline.title} · Application Layer Beta</p>
+            <h1 className="ac-gate-title">{classified.lessonTitle || outline.title}</h1>
+          </header>
+          <hr className="ac-gate-divider" />
+          <div className="ac-gate-body">
+            <h2 className="ac-gate-subhead">
+              {ja ? 'Application Layer ベータアクセスが有効です' : 'Application Layer beta access is active'}
+            </h2>
+            <p className="ac-gate-copy">
+              {ja
+                ? 'このアカウントには Application Layer へのアクセス権が付与されています。有料パートの教材データは公開ビルドから分離されており、サーバー配信の準備が整い次第そのまま利用できます。'
+                : 'Your account holds an active Application Layer entitlement. Paid Application exam and lesson banks are kept out of public static files on this preview while Social Fluency checkout and playback are verified.'}
+            </p>
+          </div>
+        </div>
+        <nav className="ac-gate-footer">
+          <a className="ac-gate-foot-muted" href={classified.outlineHref}>
+            <span aria-hidden="true">←</span>
+            <span>{ja ? 'コース概要' : 'Course hub'}</span>
           </a>
-        )}
+          {classified.freeHref && (
+            <a className="ac-gate-foot-accent" href={classified.freeHref}>
+              <span>{ja ? '無料レッスンを開く' : 'Open free sample'}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          )}
+        </nav>
       </div>
     </section>
   )

@@ -49,7 +49,7 @@ export interface SocialFluencyLessonProps {
 const VOCAB_LINK_TITLE: Record<SupportLang, string> = {
   en: 'Vocabulary · 78 topics',
   ja: '語彙 · 78テーマ',
-  ne: 'शब्दावली · ७८ विषय',
+  ne: 'शब्दकोश · ७८ विषय',
   zh: '词汇 · 78个主题',
   ko: '어휘 · 78개 주제',
 };

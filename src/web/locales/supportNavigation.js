@@ -155,7 +155,7 @@ export default supportMessages([
   ['This page could not be loaded.', '无法加载此页面。', '이 페이지를 불러오지 못했어요.', 'यो पृष्ठ लोड हुन सकेन।'],
   ['Try again', '重试', '다시 시도', 'फेरि प्रयास गर्नुहोस्'],
   ['Find a chapter', '查找章节', '챕터 찾기', 'अध्याय खोज्नुहोस्'],
-  ['Vocabulary', '词汇', '어휘', 'शब्दावली'],
+  ['Vocabulary', '词汇', '어휘', 'शब्दकोश'],
   ['Topic', '主题', '주제', 'विषय'],
   ['Units', '单元', '단원', 'एकाइहरू'],
   ['Unit {unit}', '第 {unit} 单元', '{unit} 단원', 'एकाइ {unit}'],

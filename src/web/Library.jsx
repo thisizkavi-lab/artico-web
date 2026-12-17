@@ -29,7 +29,7 @@ const OTHER_HALF_LABEL = {
 const VOCABULARY_HINT = {
   en: 'Browse 78 topics with recorded audio.',
   ja: '音声付きの78テーマ。',
-  ne: 'रेकर्ड गरिएको अडियोसहितका ७८ विषय हेर्नुहोस्।',
+  ne: 'रेकर्ड गरिएको अडियोसहितका ७८ विषय हेर्नुस्।',
   zh: '浏览带有录音的 78 个主题。',
   ko: '녹음이 있는 78개 주제를 둘러보세요.',
 }

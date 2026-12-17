@@ -6,8 +6,8 @@ import { numberGroups } from './vocabularyLesson02'
 import { vocabularyIntroGloss } from './vocabularyIntroGlosses'
 import { vocabularyCoreGloss } from './vocabularyCoreGlosses'
 import { timeStudyGloss } from './vocabularyTimeSupport'
-import { vocabularyEditorialGloss } from './vocabularyEditorialGloss'
-export { vocabularyEditorialGloss } from './vocabularyEditorialGloss'
+import { vocabularyEditorialGloss, vocabularyEditorialNote } from './vocabularyEditorialGloss'
+export { vocabularyEditorialGloss, vocabularyEditorialNote } from './vocabularyEditorialGloss'
 
 const organizedById = new Map(organized.lessons.map(topic => [topic.sourceLesson, topic]))
 const supportIndex = { ne: 0, zh: 1, ko: 2 }
@@ -34,8 +34,8 @@ export function vocabularyStudyGroupTitle(topic, index, lang) {
   if (lang === 'en') return custom?.[group]?.[0] ?? organizedById.get(topic)?.groups[group]?.title ?? null
   if (lang === 'ja') {
     return custom?.[group]?.[1]
-      || vocabularyGroupJapanese(topic,group)
       || japaneseGroups[topic]?.[group]
+      || vocabularyGroupJapanese(topic,group)
       || null
   }
   return vocabularyStudyGroupLabels[topic]?.[group]?.[supportIndex[lang]] ?? null

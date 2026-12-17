@@ -10,7 +10,7 @@ import { UI_STRINGS } from './social-fluency/lib/i18n'
 const modes = {
   en: ['Study', 'Practice', 'Vocabulary mode'],
   ja: ['学ぶ', '練習', '語彙の学習モード'],
-  ne: ['अध्ययन', 'अभ्यास', 'शब्दावली सिक्ने तरिका'],
+  ne: ['अध्ययन', 'अभ्यास', 'शब्दकोश सिक्ने तरिका'],
   zh: ['学习', '练习', '词汇学习模式'],
   ko: ['학습', '연습', '어휘 학습 모드'],
 }
@@ -18,7 +18,7 @@ const modes = {
 const prompts = {
   en: ['Country and nationality', 'Use the place name after “from.” To describe nationality, you can use a word like Japanese after “I’m.”', 'Where are you from?', 'Say “I’m from,” then name your country or city of origin.'],
   ja: ['国名と国籍の言い方', 'from のあとには地名を置きます。国籍を言うときは I’m のあとに Japanese などを続けます。', '出身地について話す', '「I’m from」のあとに出身の国や町の名前を続けます。'],
-  ne: ['देश र राष्ट्रियता', '“from” पछि ठाउँको नाम राख्नुहोस्। राष्ट्रियता बताउँदा “I’m” पछि Japanese जस्तो शब्द राख्न सकिन्छ।', 'तपाईं कहाँबाट हुनुहुन्छ?', '“I’m from” पछि आफू आएको देश वा सहरको नाम भन्नुहोस्।'],
+  ne: ['देश र राष्ट्रियता', '“from” पछि ठाउँको नाम राख्नुस्। राष्ट्रियता बताउँदा “I’m” पछि Nepali वा Japanese जस्तो शब्द राख्न सकिन्छ।', 'तपाईं कहाँबाट हुनुहुन्छ?', '“I’m from” पछि आफू आएको देश वा सहरको नाम भन्नुस्।'],
   zh: ['国名与国籍', 'from 后面接地名。说国籍时，可以在 I’m 后面接 Japanese 这样的词。', '你是哪里人？', '介绍自己的出身地时，先说 “I’m from”，再接国家或城市的名称。'],
   ko: ['나라 이름과 국적', 'from 뒤에는 지명을 붙여요. 국적을 말할 때는 I’m 뒤에 Japanese 같은 단어를 붙일 수 있어요.', '어디 출신이세요?', '“I’m from” 뒤에 출신 국가나 도시 이름을 붙여 말해 보세요.'],
 }

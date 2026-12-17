@@ -15,18 +15,18 @@ const labels={
   meaning:['Meaning','意味','अर्थ','含义','뜻'],
   title:['Numbers you use every day.','数字を、日常で使う英語に。','दैनिक जीवनका सङ्ख्याहरू','日常使用的数字','매일 쓰는 숫자'],
   count:['number words and expressions','の表現','सङ्ख्यासम्बन्धी शब्द र अभिव्यक्ति','个数字词语和表达','개의 숫자 단어와 표현'],
-  theme:['Study numbers by theme','テーマ別に数字を学ぶ','विषयअनुसार सङ्ख्या सिक्नुहोस्','按主题学习数字','주제별로 숫자 배우기'],
-  choose:['Choose a number theme','数字のテーマを選択','सङ्ख्याको विषय छान्नुहोस्','选择数字主题','숫자 주제 선택'],
-  close:['Close number themes','数字のテーマを閉じる','सङ्ख्याको विषयसूची बन्द गर्नुहोस्','关闭数字主题','숫자 주제 닫기'],
+  theme:['Study numbers by theme','テーマ別に数字を学ぶ','विषयअनुसार संख्या सिक्नुस्','按主题学习数字','주제별로 숫자 배우기'],
+  choose:['Choose a number theme','数字のテーマを選択','संख्याको विषय छान्नुस्','选择数字主题','숫자 주제 선택'],
+  close:['Close number themes','数字のテーマを閉じる','संख्याको विषयसूची बन्द गर्नुस्','关闭数字主题','숫자 주제 닫기'],
   all:['All themes','すべて','सबै विषय','所有主题','모든 주제'],
-  sense:['Numbers','数字','सङ्ख्या','数字','숫자'],
-  lead:['From counting and prices to fractions, percentages, and large figures.','数えるところから、値段・分数・割合・大きな数まで。','गन्ने र मूल्य भन्ने कुरादेखि भिन्न, प्रतिशत र ठूला सङ्ख्यासम्म।','从数数与价格到分数、百分比和大数。','수 세기와 가격부터 분수, 백분율, 큰 수까지 익혀 보세요.'],
+  sense:['Numbers','数字','संख्या','数字','숫자'],
+  lead:['From counting and prices to fractions, percentages, and large figures.','数えるところから、値段・分数・割合・大きな数まで。','गन्ती र भाउदेखि भाग, प्रतिशत र ठुला संख्यासम्म।','从数数与价格到分数、百分比和大数。','수 세기와 가격부터 분수, 백분율, 큰 수까지 익혀 보세요.'],
   themes:['8 themes','8つのテーマ','८ विषय','8 个主题','8개 주제'],
-  context:['Read numbers in context','場面に合わせて数字を読む','सन्दर्भअनुसार सङ्ख्या पढ्नुहोस्','结合语境读数字','상황에 맞게 숫자 읽기'],
-  contextHelp:[numberLessonNotes.en,numberLessonNotes.ja,'लेखिएको सङ्ख्यालाई त्यसको बोलाइसँग जोड्नुहोस्। त्यसपछि गन्न, तुलना गर्न र अनुमान गर्न सजिलो हुन्छ।','把数字的写法和读法联系起来，再练习计数、比较和估算。','숫자의 표기와 읽는 법을 연결해서 세기, 비교하기, 어림하기에 써 보세요.'],
-  figureToWord:['Figure → spoken English','数字 → 英語','सङ्ख्या → बोलिने अंग्रेजी','数字 → 英语读法','숫자 → 영어 읽기'],
-  digits:['Read each digit after the decimal point.','小数点の後は一桁ずつ読む','दशमलवपछि प्रत्येक अङ्क छुट्टाछुट्टै पढ्नुहोस्।','小数点后逐位读。','소수점 뒤는 한 자리씩 읽어요.'],
-  selectHelp:['Choose a theme to focus on the expressions you need.','テーマを選んで、必要な表現に集中できます。','चाहिएको अभिव्यक्ति भेट्न विषय छान्नुहोस्।','选择一个主题，专注于你需要的表达。','필요한 표현에 집중하려면 주제를 골라요.'],
+  context:['Read numbers in context','場面に合わせて数字を読む','प्रसंगअनुसार संख्या पढ्नुस्','结合语境读数字','상황에 맞게 숫자 읽기'],
+  contextHelp:[numberLessonNotes.en,numberLessonNotes.ja,'लेखिएको संख्यालाई त्यसको बोलाइसँग जोड्नुस्। त्यसपछि गन्न, तुलना गर्न र अन्दाज गर्न सजिलो हुन्छ।','把数字的写法和读法联系起来，再练习计数、比较和估算。','숫자의 표기와 읽는 법을 연결해서 세기, 비교하기, 어림하기에 써 보세요.'],
+  figureToWord:['Figure → spoken English','数字 → 英語','अङ्क → बोलिने अङ्ग्रेजी','数字 → 英语读法','숫자 → 영어 읽기'],
+  digits:['Read each digit after the decimal point.','小数点の後は一桁ずつ読む','दशमलवपछाडिको हरेक अङ्क छुट्टाछुट्टै पढ्नुस्।','小数点后逐位读。','소수점 뒤는 한 자리씩 읽어요.'],
+  selectHelp:['Choose a theme to focus on the expressions you need.','テーマを選んで、必要な表現に集中できます。','चाहिएको अभिव्यक्ति भेट्न विषय छान्नुस्।','选择一个主题，专注于你需要的表达。','필요한 표현에 집중하려면 주제를 골라요.'],
   usage:['Usage note','使い方のポイント','प्रयोगको तरिका','用法提示','쓰는 법'],
   example:['Reading example','読み方の例','पढ्ने उदाहरण','读法示例','읽기 예'],
   fraction:['Blue shows the portion being described; pale shows the rest.','青い部分が表している量です。薄い部分は残りです。','नीलो भागले भनिएको मात्रा देखाउँछ। फिक्का भाग बाँकी मात्रा हो।','蓝色是所说的部分，浅色是剩下的部分。','파란색은 말하는 부분, 옅은색은 나머지예요.'],
@@ -53,7 +53,7 @@ function NumberTable({ group, japanese, lang, practice, revealed, onReveal }) {
           {group.items.map((item, index) => {
             const id = group.id + '-' + index
             const visible = revealed.has(id)
-            const gloss=lang==='ja' ? item.ja : vocabularyStudyGloss(item.term,2,lang)
+            const gloss=vocabularyStudyGloss(item.term,2,lang) || (lang==='ja' ? item.ja : null)
             return (
               <tr key={id}>
                 <td className="vl02-cue-cell">

@@ -27,7 +27,7 @@ const allActions={
 }
 
 function meaning(term,plan,topic,lang) {
-  return (lang==='ja' ? plan.jaGloss?.[term] : null) || vocabularyStudyGloss(term,topic,lang)
+  return vocabularyStudyGloss(term,topic,lang,plan.jaGloss?.[term])
 }
 function Audio({term,topic,lang}) {
   const clip=vocabularyReviewedAudio(term,topic)

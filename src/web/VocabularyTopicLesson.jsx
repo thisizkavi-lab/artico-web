@@ -12,7 +12,7 @@ import { vocabularyFirstOccurrence } from './vocabularyDedup'
 import { vocabularyModeHref, vocabularyReviewAudioTopic } from './vocabularyStudyMode'
 import { vocabularyReviewedAudio } from './vocabularyReviewedMedia'
 import { vocabularyStudyPlan } from './vocabularyStudyInventory'
-import { vocabularyStudyGloss, vocabularyStudyGroupTitle } from './vocabularyStudyLocale'
+import { vocabularyEditorialNote, vocabularyStudyGloss, vocabularyStudyGroupTitle } from './vocabularyStudyLocale'
 import { timeStudyDuration, timeStudyNote, timeStudySceneNote } from './vocabularyTimeSupport'
 import { vocabularyOpinionNote } from './vocabularyOpinionSupport'
 import { vocabularyStudyAction, vocabularyStudyActionGloss, vocabularyStudyNote, vocabularyStudyObject, vocabularyStudyObjectCovers } from './vocabularyStudyGrouping'
@@ -37,7 +37,7 @@ const calendarLabels={
   weekNote:[
     'Calendars use these short forms. Say the full names when you speak. Tues. and Thurs. are also common.',
     'カレンダーでは略語を使います。話すときは正式名を使います。Tues. や Thurs. もよく見かけます。',
-    'पात्रोमा छोटकरी रूप लेखिन्छ। बोल्दा पूरा नाम भन्नुहोस्। Tues. र Thurs. पनि प्रचलित छन्।',
+    'पात्रोमा छोटकरी रूप लेखिन्छ। बोल्दा पूरा नाम भन्नुस्। Tues. र Thurs. पनि प्रचलित छन्।',
     '日历上常用缩写，口语中用全称。Tues. 和 Thurs. 也很常见。',
     '달력에는 줄임말을 쓰지만 말할 때는 전체 이름을 쓰세요. Tues.와 Thurs.도 흔해요.',
   ],
@@ -186,8 +186,8 @@ export function VocabularyTermVisual({term,topic,practice,japanese,still}) {
 
 function VocabCard({ entry, topic, lang, override }) {
   const [term,sourceNote]=entry
-  const localizedNote=topic===3 ? timeStudySceneNote(term,lang) || timeStudyNote(term,lang) : topic===6 ? vocabularyOpinionNote(term,lang) : null
-  const note=localizedNote || vocabularyStudyNote(sourceNote)
+  const localizedNote=(topic===3 ? timeStudySceneNote(term,lang) || timeStudyNote(term,lang) : topic===6 ? vocabularyOpinionNote(term,lang) : null) || vocabularyEditorialNote(term,topic,lang)
+  const note=localizedNote || (lang==='en' ? vocabularyStudyNote(sourceNote) : null)
   const action=vocabularyStudyAction(topic,term)
   const visual=action?null:vocabularyVisual(term,topic)
   const hasArt=action||visual

@@ -13,7 +13,7 @@ const vite = await createServer({
 })
 after(() => vite.close())
 
-const { vocabularyStudyGloss: gloss, vocabularyStudyGroupTitle: groupTitle, vocabularyTopicTitle: title }
+const { vocabularyEditorialNote: editorialNote, vocabularyStudyGloss: gloss, vocabularyStudyGroupTitle: groupTitle, vocabularyTopicTitle: title }
   = await vite.ssrLoadModule('/src/web/vocabularyStudyLocale.js')
 const { vocabularyPracticeGroups: practice } = await vite.ssrLoadModule('/src/web/vocabularyPracticeData.js')
 const { buildVocabularySearchIndex: buildSearch, searchVocabularyWords: search }
@@ -45,14 +45,14 @@ test('countries and numbers share localized meanings without changing English re
     for (const [lang] of locales.slice(1)) assert.ok(gloss(word.term,n,lang),word.term+':'+lang)
   }
   assert.equal(gloss('Czech Republic / Czechia',1,'ko'),'체코')
-  assert.equal(gloss('Czech',1,'ko'),'체코 사람')
+  assert.equal(gloss('Czech',1,'ko'),'체코인')
   assert.equal(gloss('二',2,'ne'),null)
   assert.equal(gloss('second',2,'zh'),'第二')
   assert.equal(gloss('second',3,'zh'),'秒')
   assert.equal(gloss('brown',5,'ko'),'갈색')
   assert.equal(gloss('pupil',14,'ko'),'동공')
-  assert.equal(gloss('stepbrother',20,'ne'),'आमा वा बुबाको नयाँ जीवनसाथीको छोरा')
-  assert.equal(gloss('freeze',78,'zh'),'冻结／使冻结')
+  assert.equal(gloss('stepbrother',20,'ne'),'सौतेनी दाजु वा भाइ')
+  assert.equal(gloss('freeze',78,'zh'),'结冰')
   assert.equal(gloss('hypothesis',78,'ko'),'가설')
   assert.equal(gloss('second',3,'invalid'),null)
   assert.equal(gloss('not a course word',99,'ne'),null)
@@ -100,4 +100,34 @@ test('reviewed glossary fixes use exact lesson senses in both displayed and sear
     assert.ok(gloss('fantastic',6,language))
     assert.ok(gloss('get cold feet',8,language))
   }
+})
+
+test('CASV multilingual vocabulary has zero blanks, zero CC0 dictionary artifacts, and exact lesson polysemy across all four languages', () => {
+  for (const [lang] of locales.slice(1)) {
+    for (let n = 3; n <= 78; n++) {
+      for (const group of practice(n)) {
+        for (const word of group.items) {
+          const m = gloss(word.term, n, lang)
+          assert.ok(m && m.trim(), `${lang} L${n} ${word.term}: blank gloss`)
+          assert.ok(!/^\s*[（(]/.test(m), `${lang} L${n} ${word.term}: leading CC0 parens => ${m}`)
+          assert.ok(!/[;；—]/.test(m), `${lang} L${n} ${word.term}: banned semicolon/em-dash => ${m}`)
+          if (lang === 'ja' || lang === 'zh') {
+            assert.ok(!m.includes(','), `${lang} L${n} ${word.term}: ASCII comma => ${m}`)
+          }
+        }
+      }
+    }
+    // Context-anchored polysemy across all 4 languages
+    assert.notEqual(gloss('leg', 14, lang), gloss('leg', 28, lang), `${lang}: L14 body leg != L28 food leg`)
+    assert.notEqual(gloss('date', 3, lang), gloss('date', 29, lang), `${lang}: L3 date != L29 fruit date`)
+    assert.notEqual(gloss('date', 21, lang), gloss('date', 29, lang), `${lang}: L21 romantic date != L29 fruit date`)
+    assert.notEqual(gloss('nuts', 12, lang), gloss('nuts', 29, lang), `${lang}: L12 hardware nuts != L29 food nuts`)
+    assert.notEqual(gloss('coach', 44, lang), gloss('coach', 60, lang), `${lang}: L44 transport coach != L60 sports coach`)
+    assert.ok(editorialNote("o'clock", 3, lang), `${lang}: expected localized editorial note for L3 o'clock`)
+  }
+  assert.match(gloss('gym', 58, 'ja'), /ジム/)
+  assert.doesNotMatch(gloss('homework', 23, 'ja'), /学庭学習/)
+  assert.doesNotMatch(gloss('ticket', 44, 'ja'), /入道券/)
+  assert.doesNotMatch(gloss('dinner', 32, 'ja'), /正餐/)
+  assert.match(gloss('one hundred thousand / a hundred thousand', 2, 'ne'), /लाख/)
 })

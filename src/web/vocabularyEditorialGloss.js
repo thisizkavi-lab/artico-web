@@ -13,3 +13,11 @@ export function vocabularyEditorialGloss(term, topic, lang) {
   const data = terms[term]
   return Object.hasOwn(data, lang) ? data[lang] : null
 }
+
+export function vocabularyEditorialNote(term, topic, lang) {
+  if (!supports.has(lang)) return null
+  const terms = topics[topic]
+  if (!terms || !Object.hasOwn(terms, term)) return null
+  const notes = terms[term]?._n
+  return notes && Object.hasOwn(notes, lang) ? notes[lang] : null
+}

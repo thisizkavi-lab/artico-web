@@ -415,6 +415,7 @@ export class RehearsalClassroomController {
   private elapsedSec = 0;
   private speakBlend = 0;
   private greetBlend = 0;
+  private readonly eyeTargetPos = new THREE.Vector3();
 
   constructor(canvas: HTMLCanvasElement) {
     this.renderer = new THREE.WebGLRenderer({
@@ -566,22 +567,23 @@ export class RehearsalClassroomController {
       const leanForward = (0.040 * this.speakBlend + Math.sin(t * 1.1) * 0.006) * motionScale;
       applyActorSpaceBoneRotation(actor, 'Bip01 Spine2', AXIS_PITCH, leanForward);
 
-      // 3) True eye-level head orientation toward the learner (eliminates mocap downward/sideways gaze!)
-      aimActorHeadAtTarget(actor, this.camera.position, 0.38, 0.94);
+      // 3) True eye-level head orientation toward the learner (+0.07m eye lift eliminates any downward look!)
+      this.eyeTargetPos.set(this.camera.position.x, this.camera.position.y + 0.07, this.camera.position.z);
+      aimActorHeadAtTarget(actor, this.eyeTargetPos, 0.40, 0.96);
 
       // Subtle conversational head nods & friendly tilts layered gently on top of direct eye contact
-      const speakNod = Math.sin(tSpeak * 3.4 + 0.3) * 0.038 + (isQuestion ? -0.022 : 0.0);
-      const listenNod = Math.pow(Math.max(0, Math.sin(t * 1.35)), 8) * 0.032;
+      const speakNod = Math.sin(tSpeak * 3.4 + 0.3) * 0.036 + (isQuestion ? -0.022 : 0.0);
+      const listenNod = Math.pow(Math.max(0, Math.sin(t * 1.35)), 8) * 0.028;
       const headPitch = (speakNod * this.speakBlend + listenNod * (1 - this.speakBlend)) * motionScale;
-      const headYaw = (Math.sin(tSpeak * 1.6 + input.turnIndex) * 0.040 * this.speakBlend) * motionScale;
-      const headRoll = ((isQuestion ? 0.052 : Math.sin(tSpeak * 1.3 + 0.8) * 0.032) * this.speakBlend) * motionScale;
+      const headYaw = (Math.sin(tSpeak * 1.6 + input.turnIndex) * 0.038 * this.speakBlend) * motionScale;
+      const headRoll = ((isQuestion ? 0.050 : Math.sin(tSpeak * 1.3 + 0.8) * 0.030) * this.speakBlend) * motionScale;
 
       applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_PITCH, headPitch);
       applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_YAW, headYaw);
       applyActorSpaceBoneRotation(actor, 'Bip01 Head', AXIS_ROLL, headRoll);
 
-      // 4) Lock both eyeballs straight onto the camera lens (vestibulo-ocular eye contact!)
-      aimActorEyesAtTarget(actor, this.camera.position, 1.0);
+      // 4) Lock both eyeballs straight onto the learner's eye line (vestibulo-ocular eye contact!)
+      aimActorEyesAtTarget(actor, this.eyeTargetPos, 1.0);
 
       // Tabletop hand gestures: ALWAYS lift UPWARD away from the desk (`-AXIS_PITCH`) so hands never clip the table!
       const gestureBeatR = Math.max(0, Math.sin(tSpeak * 2.8 + 0.4));

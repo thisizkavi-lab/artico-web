@@ -724,7 +724,7 @@ export function updateRocketboxFace(
   dampMorph(actor, 'AK_32_MouthFunnel', funnelTarget, 20, dt);
   dampMorph(actor, 'AK_38_MouthPucker', puckerTarget, 20, dt);
 
-  // 2) Bright, attentive eyes with natural asynchronous blinking (no droopy lids that read as looking down!)
+  // 2) Bright, attentive direct eye contact with natural asynchronous blinking (no droopy lids!)
   const blinkCycle = (elapsed + seedOffset * 1.37) % 3.85;
   let blink = 0;
   if (!reducedMotion) {
@@ -734,32 +734,32 @@ export function updateRocketboxFace(
       blink = Math.sin(((blinkCycle - 3.71) / 0.13) * Math.PI) * 0.82;
     }
   }
-  const restLid = 0.035;
-  const lidValue = Math.max(restLid, blink);
-  dampMorph(actor, 'AK_09_EyeBlinkLeft', lidValue, 38, dt);
-  dampMorph(actor, 'AK_10_EyeBlinkRight', lidValue, 38, dt);
+  dampMorph(actor, 'AK_09_EyeBlinkLeft', blink, 40, dt);
+  dampMorph(actor, 'AK_10_EyeBlinkRight', blink, 40, dt);
   dampMorph(actor, 'AK_21_EyeWideLeft', 0, 12, dt);
   dampMorph(actor, 'AK_22_EyeWideRight', 0, 12, dt);
-  // Keep directional eye-look morphs neutral so bone eye-contact stays dead center
+  // Subtle upward iris centering counters Rocketbox's slight downward rest gaze so eye contact feels locked-in
   dampMorph(actor, 'AK_11_EyeLookDownLeft', 0, 14, dt);
   dampMorph(actor, 'AK_12_EyeLookDownRight', 0, 14, dt);
-  dampMorph(actor, 'AK_17_EyeLookUpLeft', 0, 14, dt);
-  dampMorph(actor, 'AK_18_EyeLookUpRight', 0, 14, dt);
+  dampMorph(actor, 'AK_17_EyeLookUpLeft', 0.14, 10, dt);
+  dampMorph(actor, 'AK_18_EyeLookUpRight', 0.14, 10, dt);
 
-  // 3) Subtle, genuine warm Duchenne smile (AK smile + dimples + HB gentle smile + true AK_19/20 eye squint)
-  const openDamp = Math.max(0.30, 1 - jawTarget * 1.45);
-  const smileBase = (speaking ? warmth * 0.72 : warmth * 1.06) * openDamp;
+  // 3) Clear, subtle, genuine warm smile (uses AK + SR + HB smile blendshapes for unmistakable friendly warmth)
+  const openDamp = Math.max(0.28, 1 - jawTarget * 1.55);
+  const smileBase = (speaking ? warmth * 0.78 : warmth * 1.38) * openDamp;
   const smileBreath = reducedMotion ? 0 : Math.sin(elapsed * 0.85 + seedOffset) * 0.025;
-  const smile = Math.max(0, Math.min(0.62, smileBase + smileBreath));
+  const smile = Math.max(0, Math.min(0.82, smileBase + smileBreath));
   dampMorph(actor, 'AK_44_MouthSmileLeft', smile, 6, dt);
   dampMorph(actor, 'AK_45_MouthSmileRight', smile, 6, dt);
-  dampMorph(actor, 'HB_07_MouthSmile', smile * 0.56, 6, dt);
-  dampMorph(actor, 'AK_28_MouthDimpleLeft', smile * 0.34, 6, dt);
-  dampMorph(actor, 'AK_29_MouthDimpleRight', smile * 0.34, 6, dt);
-  dampMorph(actor, 'AK_07_CheekSquintLeft', smile * 0.45, 6, dt);
-  dampMorph(actor, 'AK_08_CheekSquintRight', smile * 0.45, 6, dt);
-  dampMorph(actor, 'AK_19_EyeSquintLeft', smile * 0.36, 6, dt);
-  dampMorph(actor, 'AK_20_EyeSquintRight', smile * 0.36, 6, dt);
+  dampMorph(actor, 'SR_34_Mouth_Smile_Left', smile * 0.56, 6, dt);
+  dampMorph(actor, 'SR_35_Mouth_Smile_Right', smile * 0.56, 6, dt);
+  dampMorph(actor, 'HB_07_MouthSmile', smile * 0.48, 6, dt);
+  dampMorph(actor, 'AK_28_MouthDimpleLeft', smile * 0.30, 6, dt);
+  dampMorph(actor, 'AK_29_MouthDimpleRight', smile * 0.30, 6, dt);
+  dampMorph(actor, 'AK_07_CheekSquintLeft', smile * 0.36, 6, dt);
+  dampMorph(actor, 'AK_08_CheekSquintRight', smile * 0.36, 6, dt);
+  dampMorph(actor, 'AK_19_EyeSquintLeft', smile * 0.14, 6, dt);
+  dampMorph(actor, 'AK_20_EyeSquintRight', smile * 0.14, 6, dt);
 
   // 4) Relaxed natural eyebrows (gentle lift only on conversational emphasis / questions, never surprised)
   const isQuestion = speaking && spokenText.includes('?');

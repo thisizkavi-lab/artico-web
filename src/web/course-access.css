@@ -447,3 +447,32 @@
     padding: 18px 16px;
   }
 }
+
+/* Keep IELTS left sidebar rail stacked cleanly when IeltsCourse CSS is excluded in protected mode */
+.aw-ielts-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.aw-ielts-rail-link {
+  display: block;
+  padding: 6px 10px;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.35;
+  color: #5b697a;
+  text-decoration: none;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.aw-ielts-rail-link:hover {
+  background: rgba(40, 91, 192, 0.06);
+  color: #182230;
+}
+
+.aw-ielts-rail-link.is-current {
+  background: #edf3ff;
+  color: #285bc0;
+  font-weight: 600;
+}

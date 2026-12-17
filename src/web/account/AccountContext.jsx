@@ -147,6 +147,11 @@ export async function initializeAccount() {
     else noticeKey = 'signin_error'
   }
 
+  if (typeof document !== 'undefined') {
+    const ents = Array.isArray(data.entitlements) ? data.entitlements : []
+    document.documentElement.dataset.articoSocialAccess =
+      Boolean(data.user) && ents.includes('social-fluency') ? 'open' : 'locked'
+  }
   let storage = null
   try { storage = window.localStorage } catch { /* private mode */ }
   selectLearner(data.user?.id || null, storage)
@@ -283,6 +288,13 @@ function ConnectedAccountProvider({ initial, children }) {
   const ents = Array.isArray(state.entitlements) ? state.entitlements : []
   const canStudySocial = Boolean(state.user) && ents.includes('social-fluency')
   const canStudyApplication = Boolean(state.user) && ents.includes('application')
+
+  useEffect(() => {
+    if (typeof document !== 'undefined') {
+      document.documentElement.dataset.articoSocialAccess = canStudySocial ? 'open' : 'locked'
+    }
+  }, [canStudySocial])
+
   const noticeMap = NOTICES[activeLanguage] ?? NOTICES.en
 
   const value = {

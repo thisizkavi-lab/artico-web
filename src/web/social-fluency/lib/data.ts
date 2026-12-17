@@ -177,6 +177,14 @@ export async function loadLessonData(lessonNumber: number): Promise<LessonData> 
 
 export function prefetchLesson(lessonNumber: number, totalLessons = TOTAL_LESSONS): void {
   if (lessonNumber < 1 || lessonNumber > totalLessons) return;
+  if (
+    isProtectedMode() &&
+    !isFreeSocialChapter(lessonNumber) &&
+    typeof document !== 'undefined' &&
+    document.documentElement?.dataset?.articoSocialAccess !== 'open'
+  ) {
+    return;
+  }
   const cacheKey = lessonCacheKey(lessonNumber);
   if (lessonCache.has(cacheKey) || lessonInflight.has(cacheKey) || queuedLessons.has(cacheKey)) return;
 

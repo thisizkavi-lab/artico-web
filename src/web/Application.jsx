@@ -3,6 +3,7 @@ import { useLanguage } from './Language'
 import { applicationTrack, applicationResponseKey } from './applicationTracks'
 import EnglishTestsDirectory from './EnglishTestsDirectory'
 import CourseAccessGate from './CourseAccessGate'
+import Glyph from './Glyph'
 import { useAccount } from './account/AccountContext'
 import { getApplicationGate, isProtectedMode } from './account/accessPolicy'
 import outlines from './publicCourseOutlines.json'
@@ -106,13 +107,13 @@ function ApplicationBetaNotice({ classified, ja }) {
         </div>
         <nav className="ac-gate-footer">
           <a className="ac-gate-foot-muted" href={classified.outlineHref}>
-            <span aria-hidden="true">←</span>
+            <Glyph name="back" size={15} />
             <span>{ja ? 'コース概要' : 'Course hub'}</span>
           </a>
           {classified.freeHref && (
             <a className="ac-gate-foot-accent" href={classified.freeHref}>
               <span>{ja ? '無料レッスンを開く' : 'Open free sample'}</span>
-              <span aria-hidden="true">→</span>
+              <Glyph name="arrow" size={15} />
             </a>
           )}
         </nav>

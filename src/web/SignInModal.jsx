@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useLanguage } from './Language'
 import { useAccount } from './account/AccountContext'
+import Glyph from './Glyph'
 import './course-access.css'
 
 const MODAL_COPY = {
@@ -270,7 +271,8 @@ export default function SignInModal() {
                 setEmailMode(false)
               }}
             >
-              ← {copy.back}
+              <Glyph name="back" size={15} />
+              <span>{copy.back}</span>
             </button>
           </form>
         )}

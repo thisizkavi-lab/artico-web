@@ -1,6 +1,7 @@
 import { useLanguage } from './Language'
 import { useAccount } from './account/AccountContext'
 import PathArtwork from './PathArtwork'
+import Glyph from './Glyph'
 import './course-access.css'
 
 const GATE_COPY = {
@@ -136,22 +137,8 @@ export function CourseLock({ label, size = 16 }) {
       strokeLinecap="round"
       strokeLinejoin="round"
     >
-      <path d="M7 10V7a5 5 0 0 1 10 0v3M12 14.5v2" />
-      <rect x="4.5" y="10" width="15" height="11" rx="3" />
-    </svg>
-  )
-}
-
-function SubtleCheck() {
-  return (
-    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-      <path
-        d="M3.2 8.4 6.4 11.5 12.8 4.8"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
+      <path d="M7.5 10.5V7.5a4.5 4.5 0 0 1 9 0v3M12 14.5v2.2" />
+      <rect x="4.5" y="10.5" width="15" height="10.5" rx="3" />
     </svg>
   )
 }
@@ -197,7 +184,7 @@ export default function CourseAccessGate({
               </div>
             ) : (
               <div className="ac-gate-emblem" aria-hidden="true">
-                <CourseLock label={copy.locked} size={18} />
+                <CourseLock label={copy.locked} size={22} />
               </div>
             )}
             <p className="ac-gate-eyebrow">
@@ -220,7 +207,7 @@ export default function CourseAccessGate({
                     onClick={() => openSignInModal(target, { showTour: false })}
                   >
                     <span>{copy.signUpContinue}</span>
-                    <span className="ac-btn-arrow" aria-hidden="true">→</span>
+                    <Glyph name="arrow" size={18} />
                   </button>
                 </div>
               </>
@@ -233,7 +220,7 @@ export default function CourseAccessGate({
                   {copy.socialPoints.map((point) => (
                     <li key={point}>
                       <span className="ac-offer-point-icon" aria-hidden="true">
-                        <SubtleCheck />
+                        <Glyph name="check" size={13} />
                       </span>
                       <span>{point}</span>
                     </li>
@@ -257,7 +244,7 @@ export default function CourseAccessGate({
                       onClick={() => buySocialFluency(target)}
                     >
                       <span>{copy.buySocial}</span>
-                      <span className="ac-btn-arrow" aria-hidden="true">→</span>
+                      <Glyph name="arrow" size={18} />
                     </button>
                   ) : (
                     <p className="ac-notice" role="status">{copy.checkoutUnavailable}</p>
@@ -277,12 +264,12 @@ export default function CourseAccessGate({
 
         <nav className="ac-gate-footer" aria-label={copy.backOutline}>
           <a className="ac-gate-foot-muted" href={outlineHref}>
-            <span aria-hidden="true">←</span>
+            <Glyph name="back" size={15} />
             <span>{copy.backOutline}</span>
           </a>
           <a className="ac-gate-foot-accent" href={freeHref}>
             <span>{isSocial ? copy.tryFreeChapter : copy.tryFreeLesson}</span>
-            <span aria-hidden="true">→</span>
+            <Glyph name="arrow" size={15} />
           </a>
         </nav>
       </div>

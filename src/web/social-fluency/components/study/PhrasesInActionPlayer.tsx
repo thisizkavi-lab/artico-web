@@ -434,6 +434,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       const token = playSessionRef.current;
       clearTimers();
       stopSpeech();
+      stopSceneAmbience();
       setIsSpeechActive(false);
       resetTurn();
 

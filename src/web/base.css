@@ -131,3 +131,44 @@ a:focus-visible {
   .theory-audio-controls { margin-left: 52px; }
   .theory-audio-controls small { font-size: 8px; }
 }
+
+/* Keep the alphabet lesson stable before the video has loaded. */
+.rf-alphabet-video {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: white;
+}
+.rf-alphabet-video-frame {
+  aspect-ratio: 16 / 9;
+  background: #fff8eb;
+}
+.rf-alphabet-video video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.rf-alphabet-video figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 5px 12px;
+  padding: 12px 16px;
+}
+.rf-alphabet-video figcaption strong {
+  font-size: 14px;
+  color: #243c34;
+}
+.rf-alphabet-video figcaption span {
+  color: #53665a;
+  font-size: 12px;
+}
+.rf-alphabet-video-fallback {
+  display: grid;
+  gap: 8px;
+}

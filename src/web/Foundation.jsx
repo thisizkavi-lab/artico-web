@@ -8,6 +8,7 @@ import { foundationReading, twisterGuidance } from '../course/foundations-en'
 import { alphabet, tongueGroups, allTwisters } from '../data'
 import { getFoundationNavigation } from './pathway'
 import { TheoryAudioSample, YouTubeLessonPlayer } from './FoundationContent'
+import { AlphabetSongPlayer } from './AlphabetSongPlayer'
 import { Glyph } from './LessonExperience'
 import LessonFooter from './LessonFooter'
 import CurriculumIcon, { foundationIcon } from './CurriculumIcon'
@@ -301,12 +302,16 @@ function AlphabetLessonStudy({ model }) {
         <h2>{tryIt.title}</h2>
         {tryIt.paragraphs?.slice(0, 1).map((paragraph, index) => <p className="ip-prose" key={index}>{highlightReadingKeywords(paragraph)}</p>)}
         {intro && <SourceContent block={intro} examples={false} />}
-        <YouTubeLessonPlayer
-          videoId={video[0]}
-          title={video[1]}
-          credit={video[2]}
-          startAt={video[3]}
-          autoplay={false}
+        <AlphabetSongPlayer
+          fallback={
+            <YouTubeLessonPlayer
+              videoId={video[0]}
+              title={video[1]}
+              credit={video[2]}
+              startAt={video[3]}
+              autoplay={false}
+            />
+          }
         />
         <ol className="rf-alphabet-three-steps">
           {japaneseSteps

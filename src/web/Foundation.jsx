@@ -7,6 +7,9 @@ import { Fragment, useRef, useState } from 'react'
 import { foundationReading, twisterGuidance } from '../course/foundations-en'
 import { alphabet, tongueGroups, allTwisters } from '../data'
 import { getFoundationNavigation } from './pathway'
+import { markTongueTwistersDone, TONGUE_TWISTERS_DONE_KEY } from './learning'
+import { isArticoIOS } from './iosCourseHost'
+import { LEVEL_ZERO_COMPLETED_ROUTE, tongueCompletionCopy } from './levelZeroCompletion'
 import { TheoryAudioSample, YouTubeLessonPlayer } from './FoundationContent'
 import { AlphabetSongPlayer } from './AlphabetSongPlayer'
 import { Glyph } from './LessonExperience'
@@ -30,7 +33,7 @@ const scrollTo = (id) =>
     block: 'start',
     behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
   })
-export function FoundationShell({ route, title, subtitle, sections = [], children, practicePath }) {
+export function FoundationShell({ route, title, subtitle, sections = [], children, practicePath, completion }) {
   const { t, language } = useFoundationLanguage()
   const navigation = getFoundationNavigation(route.id)
   const practice = route.view !== 'study'
@@ -80,7 +83,7 @@ export function FoundationShell({ route, title, subtitle, sections = [], childre
         )}
       </div>
       {children}
-      <LessonFooter route={route} practice={practice} practicePath={practicePath} />
+      <LessonFooter route={route} practice={practice} practicePath={practicePath} completion={completion} />
     </div>
   )
 }
@@ -403,12 +406,20 @@ function foundationModel(id, language, t) {
 export default function Foundation({ route, learning, update }) {
   const { t, language } = useFoundationLanguage()
   const model = foundationModel(route.id, language, t)
+  const copy = tongueCompletionCopy(language)
+  const completion = route.id === 'tongue-intro' && !isArticoIOS ? {
+    ...copy,
+    done: learning.responses[TONGUE_TWISTERS_DONE_KEY] === '1',
+    redirectTo: `#${LEVEL_ZERO_COMPLETED_ROUTE}`,
+    onComplete: () => update(markTongueTwistersDone),
+  } : null
   return (
     <FoundationShell
       route={route}
       title={model.title}
       subtitle={model.subtitle}
       sections={model.sections}
+      completion={completion}
     >
       {route.view === 'study' ? (
         route.id === 'tongue-intro' ? <TongueTwisterStudy /> :

@@ -11,6 +11,7 @@ import './social-fluency-v5.css';
 import '../social-study-notes.css';
 
 import { useLanguage } from '../Language';
+import { isArticoIOS } from '../iosCourseHost';
 import { loadRecordingGroup, socialRecordingGroup } from '../recordedCourseAudio';
 import type { LessonData, SupportLang } from './types/course';
 import {
@@ -20,7 +21,7 @@ import {
 } from './lib/data';
 import { isSupportLang, resolveText } from './lib/i18n';
 import { useLessonWording, SocialWordingProvider } from './lib/socialWording';
-import { lessonPracticeHref, lessonStudyHref } from './lib/route';
+import { directoryHref, lessonPracticeHref, lessonStudyHref } from './lib/route';
 import { stopSpeech } from './lib/speech';
 import { markPracticed, markVisited, setLastLesson } from './lib/store';
 import { StudyLessonView } from './components/StudyLessonView';
@@ -60,6 +61,14 @@ const LEVEL_ZERO_PREV_TITLE: Record<SupportLang, string> = {
   ne: 'Level Zero · Tongue Twisters',
   zh: 'Level Zero · 绕口令',
   ko: 'Level Zero · 혀 꼬이는 문장',
+};
+
+const BACK_TO_SOCIAL: Record<SupportLang, [string, string]> = {
+  en: ['Back to course', 'Social Fluency'],
+  ja: ['コースに戻る', '日常のやりとり'],
+  ne: ['कोर्समा फर्कनुहोस्', 'दैनिक कुराकानी'],
+  zh: ['返回课程', '日常会话'],
+  ko: ['코스로 돌아가기', '일상 회화'],
 };
 
 function SocialFluencyLesson({
@@ -328,11 +337,11 @@ function SocialFluencyLesson({
               </span>
             </a>
           ) : (
-            <a href="#/foundation/tongue-intro/study" rel="prev">
+            <a href={isArticoIOS ? '#/foundation/tongue-intro/study' : directoryHref()} rel="prev">
               <GlyphSvg name="chevron-left" size={18} />
               <span>
-                <span>{ui.prevLesson}</span>
-                <strong>{LEVEL_ZERO_PREV_TITLE[supportLang]}</strong>
+                <span>{isArticoIOS ? ui.prevLesson : BACK_TO_SOCIAL[supportLang][0]}</span>
+                <strong>{isArticoIOS ? LEVEL_ZERO_PREV_TITLE[supportLang] : BACK_TO_SOCIAL[supportLang][1]}</strong>
               </span>
             </a>
           )}

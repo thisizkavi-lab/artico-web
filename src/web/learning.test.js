@@ -4,12 +4,19 @@ import { readFileSync, readdirSync } from 'node:fs'
 import {
   emptyLearning,
   loadLearning,
+  markTongueTwistersDone,
   parseRoute,
   sanitizeLearning,
   shouldShowLanding,
   toggleSaved,
+  TONGUE_TWISTERS_DONE_KEY,
   visit,
 } from './learning.js'
+import {
+  LEVEL_ZERO_COMPLETED_ROUTE,
+  resolveLevelZeroLearnPrompt,
+  socialResumeState,
+} from './levelZeroCompletion.js'
 import { getFoundationNavigation, getLearningStage, getLessonNavigation, learningStages } from './pathway.js'
 import { applicationTracks, applicationResponseKey } from './applicationTracks.js'
 import { publicChapterId, sourceChapterId, migrateLegacyLessonPath } from './chapterNumbers.js'
@@ -110,13 +117,14 @@ test('Landing respects motion preferences and stops off-screen animation', () =>
   assert.match(landing, /navigator\.clipboard\.writeText/)
 })
 
-test('the learning path crosses stage boundaries without skipping a foundation or trapping the last lesson', () => {
+test('the foundation path preserves the sequence and stops at Tongue Twisters on web', () => {
   const steps = learningStages.flatMap((stage) => stage.lessonIds)
   assert.equal(new Set(steps).size, steps.length)
   assert.equal(getFoundationNavigation('orientation').previous, '/home')
   assert.equal(getFoundationNavigation('how-it-works').next, '/foundation/letters/study')
   assert.equal(getFoundationNavigation('letters').previous, '/foundation/how-it-works/study')
-  assert.equal(getFoundationNavigation('tongue-intro').next, '/lesson/01/study')
+  assert.equal(getFoundationNavigation('tongue-intro').next, null)
+  assert.equal(getFoundationNavigation('tongue-intro', { continueToSocial: true }).next, '/lesson/01/study')
   steps.slice(0, -1).forEach((id, index) => {
     const next = getFoundationNavigation(id).next
     assert.equal(parseRoute(`#${next}`).id, steps[index + 1])
@@ -140,7 +148,7 @@ test('new guests start at Orientation and returning guests keep their actual stu
   assert.equal(parseRoute(`#${learningStages[0].start}`).id, 'orientation')
 })
 
-test('all 151 lessons have a reversible path from Orientation through Lesson 145 in both modes', () => {
+test('foundation and social retain separate paths and correct links in both modes', () => {
   const routes = [
     ...learningStages.flatMap((stage) => stage.lessonIds).map((id) => `/foundation/${id}/study`),
     ...Array.from({ length: 145 }, (_, i) => `/lesson/${i + 1 < 10 ? String(i + 1).padStart(2, '0') : String(i + 1)}/study`),
@@ -150,14 +158,16 @@ test('all 151 lessons have a reversible path from Orientation through Lesson 145
   routes.forEach((path, index) => {
     const route = parseRoute(`#${path}`)
     const navigation = getLessonNavigation(route)
-    assert.equal(navigation.previous, routes[index - 1] ?? '/home', path)
-    assert.equal(navigation.next, routes[index + 1] ?? '/lesson/146/study', path)
+    const previous = route.page === 'lesson' && route.id === '01' ? '/courses?social' : routes[index - 1] ?? '/home'
+    const next = route.id === 'tongue-intro' ? null : routes[index + 1] ?? '/lesson/146/study'
+    assert.equal(navigation.previous, previous, path)
+    assert.equal(navigation.next, next, path)
     const practice = parseRoute(`#${navigation.practice}`)
     assert.equal(practice.id, route.id)
     assert.equal(practice.page, route.page)
     assert.notEqual(practice.view, 'study')
     assert.deepEqual(getLessonNavigation(practice), navigation)
-    if (index < routes.length - 1) {
+    if (navigation.next && index < routes.length - 1) {
       assert.equal(getLessonNavigation(parseRoute(`#${navigation.next}`)).previous, path)
     }
   })
@@ -168,6 +178,53 @@ test('all 151 lessons have a reversible path from Orientation through Lesson 145
   assert.equal(getLessonNavigation({ page: 'lesson', id: '0' }), null)
   assert.equal(getLessonNavigation({ page: 'foundation', id: 'unknown' }), null)
   assert.equal(getLessonNavigation({ page: 'home' }), null)
+  assert.equal(getLessonNavigation(parseRoute('#/lesson/01/study'), { continueToSocial: true }).previous, '/foundation/tongue-intro/study')
+})
+
+test('marking Tongue Twisters done survives reload and conditionally prompts Social Fluency on Learn', () => {
+  const learning = visit({
+    ...emptyLearning,
+    responses: { 'foundation-orientation': 'I want to speak English' },
+    saved: ['keep-me'],
+  }, '/foundation/tongue-intro/practice')
+  const completed = markTongueTwistersDone(learning)
+  assert.equal(completed.last, learning.last)
+  assert.equal(completed.lastPractice, learning.lastPractice)
+  assert.strictEqual(markTongueTwistersDone(completed), completed)
+  const restored = loadLearning({ getItem: () => JSON.stringify(completed) })
+  assert.deepEqual(restored.responses, { ...learning.responses, [TONGUE_TWISTERS_DONE_KEY]: '1' })
+
+  assert.equal(resolveLevelZeroLearnPrompt({ routePath: '/courses', learning: restored, language: 'en' }), null)
+  assert.equal(resolveLevelZeroLearnPrompt({ routePath: LEVEL_ZERO_COMPLETED_ROUTE, learning, language: 'en' }), null)
+
+  const freshPrompt = resolveLevelZeroLearnPrompt({
+    routePath: LEVEL_ZERO_COMPLETED_ROUTE,
+    learning: restored,
+    language: 'en',
+  })
+  assert.equal(freshPrompt.status, 'not-started')
+  assert.equal(freshPrompt.primaryHref, '#/lesson/01/study')
+
+  const midSocial = { ...restored, positions: { '/lesson/14/study': 120 } }
+  const resumePrompt = resolveLevelZeroLearnPrompt({
+    routePath: LEVEL_ZERO_COMPLETED_ROUTE,
+    learning: midSocial,
+    socialStore: { lastLesson: 14, visitedLessons: [1, 14], practicedLessons: [1] },
+    language: 'en',
+  })
+  assert.equal(resumePrompt.status, 'in-progress')
+  assert.equal(resumePrompt.primaryHref, '#/lesson/14/study')
+
+  const all145 = Array.from({ length: 145 }, (_, i) => i + 1)
+  assert.equal(socialResumeState(restored, { practicedLessons: all145 }).status, 'completed')
+  const donePrompt = resolveLevelZeroLearnPrompt({
+    routePath: LEVEL_ZERO_COMPLETED_ROUTE,
+    learning: restored,
+    socialStore: { practicedLessons: all145, visitedLessons: all145, lastLesson: 145 },
+    language: 'ja',
+  })
+  assert.equal(donePrompt.status, 'completed')
+  assert.equal(donePrompt.primaryHref, '#/courses?application')
 })
 
 test('guest progress survives a storage round trip with the selected phrase and reading position', () => {

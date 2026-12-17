@@ -1,14 +1,33 @@
+import { useEffect, useRef, useState } from 'react'
 import { useLanguage } from './Language'
 import { foundationSteps } from './content'
 import { parseRoute } from './learning'
 import { getLessonNavigation } from './pathway'
 import { socialChapterTitle } from './social-fluency/navigationLabels'
+import { isArticoIOS } from './iosCourseHost'
+import { playCompletionChime, prefersReducedMotion } from './completionFeedback'
 import Glyph from './Glyph'
 import './lesson-navigation.css'
 
-export default function LessonFooter({ route, practice, practicePath }) {
+const SPARK_OFFSETS = [
+  ['-22px', '-24px', '#22a56b', '0ms'],
+  ['22px', '-24px', '#3b6de0', '35ms'],
+  ['-32px', '-4px', '#eab308', '55ms'],
+  ['32px', '-4px', '#f27252', '70ms'],
+  ['-18px', '22px', '#3b6de0', '85ms'],
+  ['18px', '22px', '#22a56b', '100ms'],
+]
+
+export default function LessonFooter({ route, practice, practicePath, completion }) {
   const { t, language, activeLanguage } = useLanguage()
-  const navigation = getLessonNavigation(route)
+  const navigation = getLessonNavigation(route, { continueToSocial: isArticoIOS })
+  const [celebrating, setCelebrating] = useState(false)
+  const redirectTimer = useRef(null)
+
+  useEffect(() => () => {
+    if (redirectTimer.current) clearTimeout(redirectTimer.current)
+  }, [])
+
   if (!navigation) return null
 
   function destinationTitle(path) {
@@ -21,7 +40,21 @@ export default function LessonFooter({ route, practice, practicePath }) {
       const lesson = foundationSteps.find((step) => step.id === destination.id)
       return language === 'ja' ? lesson.ja : t(lesson.en)
     }
+    if (destination.path === '/courses?social') return t('Social Fluency')
     return t(destination.page === 'progress' ? 'Your progress' : 'Orientation')
+  }
+
+  function handleMarkDone() {
+    if (!completion || celebrating) return
+    playCompletionChime()
+    setCelebrating(true)
+    completion.onComplete?.()
+    if (completion.redirectTo && typeof window !== 'undefined') {
+      const delayMs = prefersReducedMotion() ? 180 : 920
+      redirectTimer.current = window.setTimeout(() => {
+        window.location.hash = completion.redirectTo
+      }, delayMs)
+    }
   }
 
   return (
@@ -40,6 +73,66 @@ export default function LessonFooter({ route, practice, practicePath }) {
       <nav className="ln-navigation" aria-label={t('Lesson navigation')}>
         {['previous', 'next'].map((direction) => {
           const path = navigation[direction]
+          if (!path) {
+            if (!completion || direction !== 'next') return null
+            const showCompletedState = completion.done && !celebrating
+            return (
+              <div key="complete" className="ln-completion">
+                {showCompletedState ? (
+                  <div className="ln-completion-finished">
+                    <span className="ln-done-status" role="status">
+                      <span className="ln-done-check is-static" aria-hidden="true">
+                        <svg viewBox="0 0 20 20" width="16" height="16" fill="none">
+                          <path d="M4.5 10.5L8.2 14.2L15.6 6.4" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" />
+                        </svg>
+                      </span>
+                      <span>{completion.completedLabel}</span>
+                    </span>
+                    <a className="ln-learn-link" href="#/courses">
+                      <span>{completion.backToLearnLabel}</span>
+                      <Glyph name="arrow" size={16} />
+                    </a>
+                  </div>
+                ) : (
+                  <button
+                    type="button"
+                    className={`ln-done-btn${celebrating ? ' is-celebrating' : ''}`}
+                    onClick={handleMarkDone}
+                    disabled={celebrating}
+                    aria-live="polite"
+                  >
+                    <span className="ln-done-badge" aria-hidden="true">
+                      {celebrating && <span className="ln-done-ring" />}
+                      {celebrating && (
+                        <span className="ln-done-sparks">
+                          {SPARK_OFFSETS.map(([tx, ty, color, delay], idx) => (
+                            <span
+                              key={idx}
+                              className="ln-done-spark"
+                              style={{ '--tx': tx, '--ty': ty, '--spark-color': color, '--spark-delay': delay }}
+                            />
+                          ))}
+                        </span>
+                      )}
+                      <svg className="ln-done-check" viewBox="0 0 20 20" width="17" height="17" fill="none">
+                        <path
+                          className="ln-done-check-path"
+                          d="M4.5 10.5L8.2 14.2L15.6 6.4"
+                          stroke="currentColor"
+                          strokeWidth="2.4"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
+                      </svg>
+                    </span>
+                    <span className="ln-done-text" role={celebrating ? 'status' : undefined}>
+                      {celebrating ? completion.celebratingLabel : completion.label}
+                    </span>
+                  </button>
+                )}
+              </div>
+            )
+          }
           const title = destinationTitle(path)
           const back = direction === 'previous'
           const label = back

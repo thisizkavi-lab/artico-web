@@ -49,7 +49,7 @@ export function getLearningStage(path) {
   return learningStages.find((stage) => stage.lessonIds.includes(id === 'lr' ? 'tongue-intro' : id))
 }
 
-export function getFoundationNavigation(id) {
+export function getFoundationNavigation(id, { continueToSocial = false } = {}) {
   const stage = getLearningStage(`/foundation/${id}/study`)
   if (!stage) return null
   const steps = learningStages.flatMap((item) => item.lessonIds)
@@ -61,13 +61,15 @@ export function getFoundationNavigation(id) {
     next:
       position < steps.length - 1
         ? `/foundation/${steps[position + 1]}/study`
-        : learningStages[2].start,
+        : continueToSocial
+          ? learningStages[2].start
+          : null,
   }
 }
 
-export function getLessonNavigation({ page, id }) {
+export function getLessonNavigation({ page, id }, { continueToSocial = false } = {}) {
   if (page === 'foundation') {
-    const navigation = getFoundationNavigation(id)
+    const navigation = getFoundationNavigation(id, { continueToSocial })
     if (!navigation) return null
     return {
       previous: navigation.previous,
@@ -82,7 +84,7 @@ export function getLessonNavigation({ page, id }) {
   const foundationIds = learningStages.flatMap((stage) => stage.lessonIds)
   return {
     previous: chapter === 1
-      ? `/foundation/${foundationIds.at(-1)}/study`
+      ? (continueToSocial ? `/foundation/${foundationIds.at(-1)}/study` : '/courses?social')
       : chapterPath(chapter - 1),
     next: chapter === 145 ? '/lesson/146/study' : chapterPath(chapter + 1),
     practice: `/lesson/${chapter < 10 ? String(chapter).padStart(2, '0') : String(chapter)}/practice`,

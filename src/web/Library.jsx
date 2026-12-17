@@ -67,7 +67,9 @@ const courseDetails = new Map([
 
 export function Courses({ route, ...props }) {
   const course = courseDetails.get(route.path)
-  return course ? <CourseMap {...props} course={course} /> : <CourseDirectory />
+  return course
+    ? <CourseMap {...props} course={course} />
+    : <CourseDirectory learning={props.learning} route={route} />
 }
 
 function CourseMap({ learning, course, onBrowseSocial }) {

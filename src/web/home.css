@@ -243,3 +243,149 @@
 .aw-app[data-theme=ink] .ah-desk-art { --ah-art-paper: #435d7e; }
 .aw-app[data-theme=ink] .ah-desk-art[data-desk-art=orientation] { --ah-art-paper: #46635c; }
 .aw-app[data-theme=ink] .ah-desk-art[data-desk-art=saved] { --ah-art-paper: #534c70; }
+
+/* Post-Level-Zero conditional prompt on Learn */
+.ah-complete-prompt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 24px;
+  padding: clamp(18px, 2.4vw, 24px) clamp(18px, 2.8vw, 28px);
+  border-radius: var(--path-radius);
+  border: 1px solid color-mix(in srgb, #179658 26%, var(--path-hairline));
+  background: color-mix(in srgb, #179658 7%, var(--surface, #ffffff));
+  animation: ah-prompt-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.aw-app[data-theme=ink] .ah-complete-prompt {
+  border-color: color-mix(in srgb, #34d399 28%, var(--path-hairline));
+  background: color-mix(in srgb, #34d399 10%, var(--surface));
+}
+.ah-complete-prompt-copy {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+.ah-complete-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px 4px 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, #179658 15%, var(--surface, #ffffff));
+  color: #0f6e40;
+  font-size: 12.5px;
+  font-weight: 680;
+  line-height: 1.2;
+}
+.aw-app[data-theme=ink] .ah-complete-badge {
+  background: color-mix(in srgb, #34d399 18%, var(--surface));
+  color: #6ee7b7;
+}
+.ah-complete-badge-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #179658;
+  color: #ffffff;
+}
+.ah-complete-prompt-copy h2 {
+  margin: 10px 0 4px;
+  font-size: clamp(19px, 1.85vw, 23px);
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  font-weight: 740;
+}
+.ah-complete-prompt-copy p {
+  margin: 0;
+  max-width: 56ch;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--path-illustrated-copy, var(--ui-muted, #465467));
+}
+.ah-complete-prompt-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.ah-complete-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--brand, #1e4ed8);
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 650;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--brand, #1e4ed8) 26%, transparent);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+.ah-complete-primary:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+  box-shadow: 0 5px 14px color-mix(in srgb, var(--brand, #1e4ed8) 34%, transparent);
+}
+.ah-complete-primary:focus-visible {
+  outline: 3px solid var(--brand, #1e4ed8);
+  outline-offset: 3px;
+}
+.ah-complete-dismiss {
+  min-height: 44px;
+  padding: 9px 16px;
+  border: 1px solid color-mix(in srgb, var(--ink) 16%, transparent);
+  border-radius: 999px;
+  background: var(--surface, #ffffff);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 560;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+.ah-complete-dismiss:hover {
+  background: color-mix(in srgb, var(--ink) 5%, var(--surface, #ffffff));
+  border-color: color-mix(in srgb, var(--ink) 28%, transparent);
+}
+.ah-complete-dismiss:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+.ah-copy-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+}
+.ah-option-done {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: color-mix(in srgb, #179658 15%, #ffffff);
+  color: #137a49;
+  font-size: 12px;
+  font-weight: 680;
+  line-height: 1.25;
+}
+.aw-app[data-theme=ink] .ah-option-done {
+  background: color-mix(in srgb, #34d399 20%, var(--surface));
+  color: #6ee7b7;
+}
+@keyframes ah-prompt-in {
+  0% { opacity: 0.72; transform: translateY(-5px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ah-complete-prompt { animation: none; }
+}
+.aw-app[data-motion='reduced'] .ah-complete-prompt { animation: none; }

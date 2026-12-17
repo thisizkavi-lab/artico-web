@@ -41,10 +41,21 @@
   width: var(--ap-portrait-dim, var(--ap-avatar-size));
   height: var(--ap-portrait-dim, var(--ap-avatar-size));
   border-radius: 50%;
+  overflow: hidden;
   font-size: 18px;
   font-weight: 750;
   color: var(--path-link);
   background: var(--surface-strong);
+}
+.ap-portrait-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 50%;
+}
+.ap-portrait.has-photo {
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 38, 0.12);
 }
 .ap-portrait > svg:not(.ar-person-avatar) { width: 45%; height: 45%; }
 .ap-portrait > .ar-person-avatar {
@@ -343,6 +354,59 @@
 }
 .is-english-pilot .aw-topbar .aw-icon-button.ap-initials {
   color: var(--path-link); font-size: 15px; font-weight: 700; background: var(--surface-strong);
+}
+.is-english-pilot .aw-topbar .aw-icon-button.aw-account-opener.has-portrait .ap-portrait {
+  box-shadow: 0 0 0 1.5px var(--path-hairline);
+}
+.is-english-pilot .aw-topbar .aw-icon-button.aw-account-opener.has-portrait:hover .ap-portrait {
+  box-shadow: 0 0 0 2px var(--brand);
+}
+.is-english-pilot .aw-mobile-nav a .ap-portrait {
+  border: 1.5px solid transparent;
+  font-size: 10px;
+}
+.is-english-pilot .aw-mobile-nav a.is-active .ap-portrait {
+  border-color: var(--brand);
+}
+.ap-photo-upload-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.ap-settings .ap-photo-upload-btn,
+.ap-settings .ap-photo-remove-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 640;
+  line-height: 1.3;
+  transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+}
+.ap-settings .ap-photo-upload-btn {
+  border: 1px solid var(--path-hairline);
+  background: var(--surface);
+  color: var(--path-link);
+}
+.ap-settings .ap-photo-upload-btn:hover,
+.ap-settings .ap-photo-upload-btn.is-active {
+  border-color: var(--brand);
+  background: var(--surface-strong);
+}
+.ap-settings .ap-photo-remove-btn {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+}
+.ap-settings .ap-photo-remove-btn:hover {
+  color: var(--ink);
+  background: var(--surface);
 }
 .ap-panel > header h1 { margin: 0; font-size: 26px; font-weight: 760; letter-spacing: -.03em; }
 .ap-shortcuts a:last-child svg:last-child { transform: rotate(-45deg); }

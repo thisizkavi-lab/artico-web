@@ -22,7 +22,7 @@ import { applicationTracks, applicationResponseKey } from './applicationTracks.j
 import { publicChapterId, sourceChapterId, migrateLegacyLessonPath } from './chapterNumbers.js'
 import { landingPageCopy } from './landingCopy.js'
 import { LANGUAGE_KEY, SUPPORT_LANGUAGE_KEY, languages } from './locale.js'
-import { avatarOptions, effectiveProfileAvatar, learningProfiles, normalizeAvatar, normalizeHandle, suggestedLearningRole } from './profileIdentity.js'
+import { avatarOptions, effectiveProfileAvatar, learningProfiles, normalizeAvatar, normalizeCustomPhoto, normalizeExternalPhotoUrl, normalizeHandle, resolveAccountPortrait, suggestedLearningRole } from './profileIdentity.js'
 import { choices as orientationChoices, roles as orientationRoles } from './orientationProfile.js'
 import { chapterLabels, socialChapterTitle, socialUnitTitle, topicLabels, unitLabels } from './social-fluency/navigationLabels.js'
 
@@ -583,6 +583,44 @@ test('profile avatars are preset IDs and local handles are optional and normaliz
   for (const candidate of ['ka', '@', 'kavi 24', 'kavi.example', 'नेपाल', 'a'.repeat(21), ['kavi']]) {
     assert.equal(normalizeHandle(candidate), null)
   }
+})
+
+test('conditional account portrait prioritizes custom photo, preset avatar, Google photo, learning role, initials, and icon fallback', () => {
+  const google = 'https://lh3.googleusercontent.com/a/test-photo=s96-c'
+  const custom = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/'
+
+  // Pure guest -> default icon
+  assert.equal(resolveAccountPortrait({}).kind, 'icon')
+
+  // Google sign-in without avatar override -> Google photo
+  const fromGoogle = resolveAccountPortrait({ googlePhoto: google, accountName: 'Kavisony' })
+  assert.equal(fromGoogle.kind, 'photo')
+  assert.equal(fromGoogle.source, 'google')
+  assert.equal(fromGoogle.photoUrl, google)
+
+  // Explicit preset avatar overrides Google photo
+  const fromPreset = resolveAccountPortrait({ avatar: 'maya', googlePhoto: google, learningRole: 'explorer' })
+  assert.equal(fromPreset.kind, 'avatar')
+  assert.equal(fromPreset.source, 'preset')
+  assert.equal(fromPreset.avatar, 'maya')
+
+  // Custom uploaded photo overrides Google photo when no preset selected
+  const fromCustom = resolveAccountPortrait({ customPhoto: custom, googlePhoto: google })
+  assert.equal(fromCustom.kind, 'photo')
+  assert.equal(fromCustom.source, 'custom')
+  assert.equal(fromCustom.photoUrl, custom)
+
+  // Learning role portrait used when no Google photo or override
+  const fromRole = resolveAccountPortrait({ learningRole: 'explorer' })
+  assert.equal(fromRole.kind, 'avatar')
+  assert.equal(fromRole.source, 'role')
+  assert.equal(fromRole.avatar, 'alex')
+
+  // Security guards reject unsafe photo URLs and SVG data URIs
+  assert.equal(normalizeExternalPhotoUrl('http://insecure.example/a.jpg'), '')
+  assert.equal(normalizeExternalPhotoUrl('javascript:alert(1)'), '')
+  assert.equal(normalizeCustomPhoto('data:image/svg+xml;base64,PHN2Zz4='), '')
+  assert.equal(normalizeCustomPhoto(custom), custom)
 })
 
 test('account learning profiles reuse Orientation goals, preserve avatar overrides, and accept an existing Orientation result', () => {

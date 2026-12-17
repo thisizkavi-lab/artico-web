@@ -6,7 +6,21 @@ import { LanguageSelector, useLanguage } from './Language'
 import { FloatingClockSettings } from './floating-clock/FloatingClock'
 import { isArticoIOS } from './iosCourseHost'
 import { PersonAvatar } from './social-fluency/components/PersonAvatar'
-import { avatarOptions, effectiveProfileAvatar, learningProfiles, learningPortraits, nameLimit, normalizeAvatar, normalizeHandle, normalizeLearningRole, normalizeName, profileInitials, suggestedLearningRole } from './profileIdentity'
+import {
+  avatarOptions,
+  learningProfiles,
+  learningPortraits,
+  nameLimit,
+  normalizeAvatar,
+  normalizeCustomPhoto,
+  normalizeExternalPhotoUrl,
+  normalizeHandle,
+  normalizeLearningRole,
+  normalizeName,
+  profileInitials,
+  resolveAccountPortrait,
+  suggestedLearningRole,
+} from './profileIdentity'
 import { useAccount } from './account/AccountContext'
 import { learnerStorage } from './account/learnerStorage'
 import './profile-dialog.css'
@@ -14,7 +28,91 @@ import './profile-dialog.css'
 const key = 'artico.preferences.v1'
 const themes = { paper: 'Paper', mist: 'Mist', sage: 'Sage', ink: 'Ink', sand: 'Sand', lilac: 'Lilac' }
 const voices = { female: 'Female', male: 'Male' }
-const defaultSettings = { name: '', avatar: '', handle: '', learningRole: '', theme: 'paper', reduceMotion: false, voiceGender: 'female', onboardingDone: false }
+const defaultSettings = { name: '', avatar: '', customPhoto: '', handle: '', learningRole: '', theme: 'paper', reduceMotion: false, voiceGender: 'female', onboardingDone: false }
+
+const PHOTO_UI_COPY = {
+  en: {
+    googlePhoto: 'Google photo',
+    uploadPhoto: 'Upload photo',
+    changePhoto: 'Change photo',
+    removePhoto: 'Remove',
+    customPhotoActive: 'Custom photo',
+    photoError: 'Could not read that image. Try a PNG, JPG, or WebP photo.',
+  },
+  ja: {
+    googlePhoto: 'Googleプロフィール写真',
+    uploadPhoto: '写真をアップロード',
+    changePhoto: '写真を変更',
+    removePhoto: '削除',
+    customPhotoActive: 'カスタム写真',
+    photoError: '画像を読み込めませんでした。PNG・JPG・WebPをお試しください。',
+  },
+  ne: {
+    googlePhoto: 'Google फोटो',
+    uploadPhoto: 'फोटो अपलोड गर्नुहोस्',
+    changePhoto: 'फोटो फेर्नुहोस्',
+    removePhoto: 'हटाउनुहोस्',
+    customPhotoActive: 'आफ्नै फोटो',
+    photoError: 'त्यो तस्बिर पढ्न सकिएन। PNG, JPG वा WebP प्रयास गर्नुहोस्।',
+  },
+  zh: {
+    googlePhoto: 'Google 头像',
+    uploadPhoto: '上传照片',
+    changePhoto: '更换照片',
+    removePhoto: '移除',
+    customPhotoActive: '自定义照片',
+    photoError: '无法读取该图片，请尝试 PNG、JPG 或 WebP 格式。',
+  },
+  ko: {
+    googlePhoto: 'Google 프로필 사진',
+    uploadPhoto: '사진 업로드',
+    changePhoto: '사진 변경',
+    removePhoto: '제거',
+    customPhotoActive: '내 사진',
+    photoError: '이미지를 불러올 수 없어요. PNG, JPG 또는 WebP 사진을 선택해 주세요.',
+  },
+}
+
+function resizePhotoFileToDataUrl(file) {
+  return new Promise((resolve, reject) => {
+    if (!file || typeof file.type !== 'string' || !file.type.startsWith('image/')) {
+      reject(new Error('invalid_image'))
+      return
+    }
+    const url = URL.createObjectURL(file)
+    const img = new Image()
+    img.onload = () => {
+      try {
+        const size = 160
+        const side = Math.min(img.naturalWidth || img.width, img.naturalHeight || img.height)
+        const sx = Math.max(0, ((img.naturalWidth || img.width) - side) / 2)
+        const sy = Math.max(0, ((img.naturalHeight || img.height) - side) / 2)
+        const canvas = document.createElement('canvas')
+        canvas.width = size
+        canvas.height = size
+        const ctx = canvas.getContext('2d')
+        if (!ctx) throw new Error('canvas_unavailable')
+        ctx.imageSmoothingEnabled = true
+        ctx.imageSmoothingQuality = 'high'
+        ctx.drawImage(img, sx, sy, side, side, 0, 0, size, size)
+        let dataUrl = canvas.toDataURL('image/jpeg', 0.84)
+        if (dataUrl.length > 85_000) dataUrl = canvas.toDataURL('image/jpeg', 0.68)
+        const clean = normalizeCustomPhoto(dataUrl)
+        if (!clean) throw new Error('photo_too_large')
+        resolve(clean)
+      } catch (err) {
+        reject(err)
+      } finally {
+        URL.revokeObjectURL(url)
+      }
+    }
+    img.onerror = () => {
+      URL.revokeObjectURL(url)
+      reject(new Error('image_load_failed'))
+    }
+    img.src = url
+  })
+}
 
 function readPreferences() {
   try {
@@ -23,6 +121,7 @@ function readPreferences() {
       theme: typeof saved?.theme === 'string' && Object.hasOwn(themes, saved.theme) ? saved.theme : 'paper',
       name: normalizeName(saved?.name),
       avatar: normalizeAvatar(saved?.avatar),
+      customPhoto: normalizeCustomPhoto(saved?.customPhoto),
       handle: normalizeHandle(saved?.handle) ?? '',
       learningRole: normalizeLearningRole(saved?.learningRole),
       reduceMotion: saved?.reduceMotion === true,
@@ -70,10 +169,24 @@ export function usePreferences() {
   return { ...values, change, persistent, initials }
 }
 
-export function ProfilePortrait({ avatar, initials, size = 54 }) {
+export function ProfilePortrait({ avatar, photoUrl = '', initials, size = 54 }) {
+  const [photoBroken, setPhotoBroken] = useState(false)
+  useEffect(() => {
+    setPhotoBroken(false)
+  }, [photoUrl])
+  const showPhoto = Boolean(photoUrl && !photoBroken)
   return (
-    <span className="ap-portrait" style={{ '--ap-avatar-size': size + 'px' }} aria-hidden="true">
-      {avatar ? <PersonAvatar avatar={avatar} size={size} /> : initials || (
+    <span className={'ap-portrait' + (showPhoto ? ' has-photo' : '')} style={{ '--ap-avatar-size': size + 'px' }} aria-hidden="true">
+      {showPhoto ? (
+        <img
+          className="ap-portrait-photo"
+          src={photoUrl}
+          alt=""
+          referrerPolicy="no-referrer"
+          decoding="async"
+          onError={() => setPhotoBroken(true)}
+        />
+      ) : avatar ? <PersonAvatar avatar={avatar} size={size} /> : initials || (
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7"
           strokeLinecap="round" strokeLinejoin="round">
           <circle cx="12" cy="8" r="3.3" /><path d="M5 19v-1a7 7 0 0 1 14 0v1" />
@@ -144,21 +257,35 @@ function LearningProfilePicker({ value, suggestion, onChange, roleLabel }) {
 
 function Profile({ preferences, orientationAnswers }) {
   const { t, activeLanguage } = useLanguage()
-  const { name, handle, avatar, learningRole = '', change, initials } = preferences
+  const { user } = useAccount()
+  const { name, handle, avatar, customPhoto = '', learningRole = '', change } = preferences
   const [draft, setDraft] = useState(null)
   const [invalid, setInvalid] = useState(false)
+  const [photoError, setPhotoError] = useState('')
   const inputId = useId()
   const nameInput = useRef(null)
   const handleInput = useRef(null)
   const avatarInputs = useRef(null)
+  const photoInput = useRef(null)
   const editButton = useRef(null)
   const avatarButton = useRef(null)
   const entry = useRef(null)
   const editing = Boolean(draft)
+  const photoCopy = PHOTO_UI_COPY[activeLanguage] || PHOTO_UI_COPY.en
+  const googlePhoto = normalizeExternalPhotoUrl(user?.avatar)
+  const accountName = normalizeName(user?.name)
   const handleError = t('Enter 3–20 letters (A–Z), numbers or underscores.')
   const shownHandle = draft ? normalizeHandle(draft.handle) : handle
   const shownRole = draft ? draft.learningRole : learningRole
-  const shownAvatar = effectiveProfileAvatar(draft ? draft.avatar : avatar, shownRole)
+  const shownName = (draft ? normalizeName(draft.name) : name) || accountName
+  const shownPortrait = resolveAccountPortrait({
+    avatar: draft ? draft.avatar : avatar,
+    customPhoto: draft ? draft.customPhoto : customPhoto,
+    learningRole: shownRole,
+    googlePhoto,
+    name: draft ? draft.name : name,
+    accountName,
+  })
   const suggestion = suggestedLearningRole(orientationAnswers)
   const roleLabel = profile => activeLanguage === 'ja' ? profile.ja : t(profile.en)
   const roleProfile = learningProfiles.find(profile => profile.id === shownRole)
@@ -166,8 +293,9 @@ function Profile({ preferences, orientationAnswers }) {
   useEffect(() => {
     if (!entry.current) return
     if (editing) {
-      if (entry.current === 'avatar') avatarInputs.current?.querySelector('input:checked')?.focus()
-      else {
+      if (entry.current === 'avatar') {
+        ;(avatarInputs.current?.querySelector('input:checked') || avatarInputs.current?.querySelector('input'))?.focus()
+      } else {
         nameInput.current?.focus()
         nameInput.current?.select()
       }
@@ -180,24 +308,52 @@ function Profile({ preferences, orientationAnswers }) {
   function startEditing(from) {
     entry.current = from
     setInvalid(false)
-    setDraft({ name, handle, avatar, learningRole })
+    setPhotoError('')
+    setDraft({ name, handle, avatar, customPhoto, learningRole })
   }
 
   function finishEditing() {
+    setPhotoError('')
     setDraft(null)
+  }
+
+  async function handlePhotoSelected(event) {
+    const file = event.target.files?.[0]
+    event.target.value = ''
+    if (!file) return
+    setPhotoError('')
+    try {
+      const dataUrl = await resizePhotoFileToDataUrl(file)
+      setDraft(prev => prev ? { ...prev, avatar: '', customPhoto: dataUrl } : prev)
+    } catch {
+      setPhotoError(photoCopy.photoError)
+    }
   }
 
   function submit(event) {
     event.preventDefault()
     const nextName = normalizeName(draft.name)
     const nextHandle = normalizeHandle(draft.handle)
+    const nextCustomPhoto = draft.avatar ? '' : normalizeCustomPhoto(draft.customPhoto)
     if (nextHandle === null) {
       setInvalid(true)
       handleInput.current?.focus()
       return
     }
-    if (nextName !== name || nextHandle !== handle || draft.avatar !== avatar || draft.learningRole !== learningRole) {
-      change({ name: nextName, handle: nextHandle, avatar: draft.avatar, learningRole: draft.learningRole })
+    if (
+      nextName !== name ||
+      nextHandle !== handle ||
+      draft.avatar !== avatar ||
+      nextCustomPhoto !== customPhoto ||
+      draft.learningRole !== learningRole
+    ) {
+      change({
+        name: nextName,
+        handle: nextHandle,
+        avatar: draft.avatar,
+        customPhoto: nextCustomPhoto,
+        learningRole: draft.learningRole,
+      })
     }
     finishEditing()
   }
@@ -206,19 +362,19 @@ function Profile({ preferences, orientationAnswers }) {
     <section className="ap-account" aria-label={t('Your profile')}>
       <div className="ap-name">
         {draft ? (
-          <ProfilePortrait avatar={shownAvatar} initials={profileInitials(normalizeName(draft.name))} />
+          <ProfilePortrait photoUrl={shownPortrait.photoUrl} avatar={shownPortrait.avatar} initials={shownPortrait.initials} />
         ) : (
           <button className="ap-avatar-opener" ref={avatarButton} type="button" aria-label={t('Change avatar')}
             onClick={() => startEditing('avatar')}>
-            <ProfilePortrait avatar={shownAvatar} initials={initials} />
+            <ProfilePortrait photoUrl={shownPortrait.photoUrl} avatar={shownPortrait.avatar} initials={shownPortrait.initials} />
             <span className="ap-avatar-pencil"><Pencil /></span>
           </button>
         )}
         <div className="ap-name-copy" id={inputId + '-name'}>
-          <h2>{(draft ? normalizeName(draft.name) : name) || t('Guest')}</h2>
+          <h2>{shownName || t('Guest')}</h2>
           {shownHandle && <p className="ap-handle" dir="ltr">@{shownHandle}</p>}
           {roleProfile && <p className="ap-role-label">{roleLabel(roleProfile)}</p>}
-          {!shownHandle && !roleProfile && <p>{t('Local profile')}</p>}
+          {!shownHandle && !roleProfile && <p>{user?.email || t('Local profile')}</p>}
         </div>
         {!draft && <button className="ap-edit-profile" type="button" ref={editButton}
           aria-label={t('Edit profile')} aria-describedby={inputId + '-name'} onClick={() => startEditing('profile')}>
@@ -237,7 +393,7 @@ function Profile({ preferences, orientationAnswers }) {
               <label className="ap-account-label" htmlFor={inputId}>{t('Display name')}</label>
               <input ref={nameInput} id={inputId} name="displayName" autoComplete="nickname"
                 maxLength={nameLimit} value={draft.name} onChange={event => setDraft({ ...draft, name: event.target.value })}
-                placeholder={t('Guest')} spellCheck={false} dir="auto" />
+                placeholder={accountName || t('Guest')} spellCheck={false} dir="auto" />
             </div>
             <div>
               <label className="ap-account-label" htmlFor={inputId + '-handle'}>{t('Handle (optional)')}</label>
@@ -256,17 +412,66 @@ function Profile({ preferences, orientationAnswers }) {
           <fieldset className="ap-avatars">
             <legend>{t('Choose an avatar')}</legend>
             <div ref={avatarInputs}>
-              {avatarOptions.map(([id, title]) => (
-                <label key={id} data-avatar={id || 'default'} title={t(!id && shownRole ? 'Match learning profile' : title)}>
-                  <input type="radio" name={inputId + '-avatar'} checked={draft.avatar === id}
-                    onChange={() => setDraft({ ...draft, avatar: id })} />
-                  <ProfilePortrait avatar={id}
-                    initials={!id && shownRole ? '' : profileInitials(normalizeName(draft.name))} size={38} />
-                  <span className="ap-sr-only">{t(!id && shownRole ? 'Match learning profile' : title)}</span>
-                  {draft.avatar === id && <span className="ap-avatar-check" aria-hidden="true"><Glyph name="check" size={12} /></span>}
-                </label>
-              ))}
+              {avatarOptions.map(([id, title]) => {
+                const isDefaultTile = !id
+                const isSelected = !draft.customPhoto && draft.avatar === id
+                const defaultTitle = googlePhoto
+                  ? photoCopy.googlePhoto
+                  : t(shownRole ? 'Match learning profile' : title)
+                const tileTitle = isDefaultTile ? defaultTitle : t(title)
+                return (
+                  <label key={id} data-avatar={id || 'default'} title={tileTitle}>
+                    <input type="radio" name={inputId + '-avatar'} checked={isSelected}
+                      onChange={() => {
+                        setPhotoError('')
+                        setDraft({ ...draft, avatar: id, customPhoto: '' })
+                      }} />
+                    <ProfilePortrait
+                      avatar={id}
+                      photoUrl={isDefaultTile ? googlePhoto : ''}
+                      initials={isDefaultTile && (shownRole || googlePhoto) ? '' : profileInitials(normalizeName(draft.name) || accountName)}
+                      size={38}
+                    />
+                    <span className="ap-sr-only">{tileTitle}</span>
+                    {isSelected && <span className="ap-avatar-check" aria-hidden="true"><Glyph name="check" size={12} /></span>}
+                  </label>
+                )
+              })}
             </div>
+            <div className="ap-photo-upload-row">
+              <input
+                ref={photoInput}
+                type="file"
+                accept="image/png,image/jpeg,image/webp"
+                hidden
+                onChange={handlePhotoSelected}
+              />
+              <button
+                type="button"
+                className={'ap-photo-upload-btn' + (draft.customPhoto ? ' is-active' : '')}
+                onClick={() => photoInput.current?.click()}
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="17 8 12 3 7 8" />
+                  <line x1="12" y1="3" x2="12" y2="15" />
+                </svg>
+                <span>{draft.customPhoto ? photoCopy.changePhoto : photoCopy.uploadPhoto}</span>
+              </button>
+              {draft.customPhoto && (
+                <button
+                  type="button"
+                  className="ap-photo-remove-btn"
+                  onClick={() => {
+                    setPhotoError('')
+                    setDraft({ ...draft, customPhoto: '' })
+                  }}
+                >
+                  {photoCopy.removePhoto}
+                </button>
+              )}
+            </div>
+            {photoError && <p className="ap-handle-error" role="alert">{photoError}</p>}
           </fieldset>
           <div className="ap-name-actions">
             <button type="button" onClick={finishEditing}>{t('Cancel')}</button>

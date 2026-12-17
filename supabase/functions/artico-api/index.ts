@@ -490,7 +490,7 @@ Deno.serve(async (req: Request) => {
           id: user.id,
           email: user.email ?? "",
           name: profileRes.data?.display_name || user.user_metadata?.full_name || user.user_metadata?.name || "",
-          avatar: profileRes.data?.avatar_url || user.user_metadata?.avatar_url || "",
+          avatar: profileRes.data?.avatar_url || user.user_metadata?.avatar_url || user.user_metadata?.picture || "",
           provider: profileRes.data?.auth_method || user.app_metadata?.provider || "email",
         },
         entitlements: ents.map((e) => e.course_id),

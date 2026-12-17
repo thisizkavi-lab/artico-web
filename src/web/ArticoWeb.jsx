@@ -7,7 +7,7 @@ import ProfileDialog, { Account, ProfilePortrait, usePreferences } from './Profi
 import OnboardingModal from './OnboardingModal'
 import FloatingClock from './floating-clock/FloatingClock'
 import { ORIENTATION_RESPONSE_KEY } from './orientationProfile'
-import { effectiveProfileAvatar } from './profileIdentity'
+import { resolveAccountPortrait } from './profileIdentity'
 import { foundationSteps } from './content'
 import { findSocialLessonMeta } from './social-fluency/catalog'
 import { socialChapterTitle } from './social-fluency/navigationLabels'
@@ -134,7 +134,7 @@ class LearningBoundary extends Component {
 export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const { Home, Courses, Progress, PracticeLibrary, Saved } = screens
   const { t, language, activeLanguage } = useLanguage()
-  const { enabled: accountsEnabled, canStudySocial, canStudyApplication, notice: accountNotice } = useAccount()
+  const { enabled: accountsEnabled, user, canStudySocial, canStudyApplication, notice: accountNotice } = useAccount()
   const mainRef = useRef(null)
   const pendingScroll = useRef(null)
   const vocabularyPositions = useRef({})
@@ -153,7 +153,15 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const [storageAvailable, setStorageAvailable] = useState(true)
   const [modal, setModal] = useState(false)
   const preferences = usePreferences()
-  const profileAvatar = effectiveProfileAvatar(preferences.avatar, preferences.learningRole)
+  const accountPortrait = resolveAccountPortrait({
+    avatar: preferences.avatar,
+    customPhoto: preferences.customPhoto,
+    learningRole: preferences.learningRole,
+    googlePhoto: user?.avatar,
+    name: preferences.name,
+    accountName: user?.name,
+  })
+  const hasTopPortrait = Boolean(accountPortrait.photoUrl || accountPortrait.avatar)
   const orientationAnswers = learning.responses?.[ORIENTATION_RESPONSE_KEY]
   const [toast, setToast] = useState('')
   const contentRef = useRef(null)
@@ -482,9 +490,19 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
         <header className="aw-topbar">
           <Breadcrumbs route={route} language={language} activeLanguage={activeLanguage} t={t} stageTitle={getLearningStage(route.path)?.title} foundationTitle={foundationTitle} />
           <LanguageSelector />
-          {!isArticoIOS && route.page !== 'account' && <button type="button" className={'aw-icon-button aw-account-opener' + (preferences.initials && !profileAvatar ? ' ap-initials' : '')}
+          {!isArticoIOS && route.page !== 'account' && <button type="button" className={
+            'aw-icon-button aw-account-opener' +
+            (hasTopPortrait ? ' has-portrait' : accountPortrait.initials ? ' ap-initials' : '')
+          }
             aria-label={t("Account")} aria-haspopup="dialog" onClick={() => setModal(true)}>
-            {profileAvatar ? <ProfilePortrait avatar={profileAvatar} size={29} /> : preferences.initials || <Icon name="user" />}
+            {hasTopPortrait ? (
+              <ProfilePortrait
+                photoUrl={accountPortrait.photoUrl}
+                avatar={accountPortrait.avatar}
+                initials={accountPortrait.initials}
+                size={32}
+              />
+            ) : accountPortrait.initials || <Icon name="user" />}
           </button>}
         </header>
         <main
@@ -507,7 +525,16 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
               className={activeNav === destination.id ? 'is-active' : ''}
               aria-current={activeNav === destination.id ? 'page' : undefined}
             >
-              <Icon name={destination.icon} />
+              {destination.id === 'account' && hasTopPortrait ? (
+                <ProfilePortrait
+                  photoUrl={accountPortrait.photoUrl}
+                  avatar={accountPortrait.avatar}
+                  initials={accountPortrait.initials}
+                  size={22}
+                />
+              ) : (
+                <Icon name={destination.icon} />
+              )}
               <span>{t(destination.label)}</span>
             </a>
           ))}

@@ -28,6 +28,7 @@ import { StudyLessonView } from './components/StudyLessonView';
 import { PracticeLessonView } from './components/PracticeLessonView';
 import { preloadLessonStages } from './components/study/PhrasesInActionPlayer';
 import { PragmaticPrototypeBar } from './components/PragmaticPrototypeBar';
+import { GUIDE_BUTTON_LABEL, LessonWalkthroughTour } from './components/LessonWalkthroughTour';
 import { AlertIcon, GlyphSvg } from './components/Icons';
 import LessonModeSwitch, { lessonModeLabel } from '../LessonModeSwitch';
 import PathArtwork from '../PathArtwork';
@@ -94,6 +95,7 @@ function SocialFluencyLesson({
   );
   const [error, setError] = useState<string | null>(null);
   const [reloadNonce, setReloadNonce] = useState(0);
+  const [tourNonce, setTourNonce] = useState(0);
   const contentsDetailsRef = useRef<HTMLDetailsElement | null>(null);
 
   useEffect(() => {
@@ -260,38 +262,67 @@ function SocialFluencyLesson({
           </a>
         </nav>
 
-        {mode === 'study' && (
-          <details ref={contentsDetailsRef} className="ip-contents">
-            <summary aria-label={ui.inThisLesson} title={ui.inThisLesson}>
-              <span>{ui.inThisLesson}</span>
-              <GlyphSvg name="chevron" size={16} className="ip-contents-chevron" />
-              <GlyphSvg name="list" size={20} className="sfv5-phone-contents" />
-            </summary>
-            <nav aria-label={ui.inThisLesson}>
-              <button
-                type="button"
-                onClick={() => scrollToStudySection('study-00', 'study-intro')}
-              >
-                00
-                <span>
-                  {resolveText(lesson.sectionZero.title, supportLang) ||
-                    ui.startSectionTitle}
-                </span>
-              </button>
-              {lesson.sections.map((sec) => (
+        <div className="ip-mode-bar-actions">
+          <button
+            type="button"
+            className="lwt-trigger-btn"
+            onClick={() => {
+              if (contentsDetailsRef.current) contentsDetailsRef.current.open = false;
+              setTourNonce((n) => n + 1);
+            }}
+            aria-label={GUIDE_BUTTON_LABEL[supportLang]}
+            title={GUIDE_BUTTON_LABEL[supportLang]}
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.2" />
+              <polygon points="15.8 8.2 13.7 13.7 8.2 15.8 10.3 10.3 15.8 8.2" />
+            </svg>
+            <span className="lwt-trigger-btn-label">{GUIDE_BUTTON_LABEL[supportLang]}</span>
+          </button>
+
+          {mode === 'study' && (
+            <details ref={contentsDetailsRef} className="ip-contents">
+              <summary aria-label={ui.inThisLesson} title={ui.inThisLesson}>
+                <span>{ui.inThisLesson}</span>
+                <GlyphSvg name="chevron" size={16} className="ip-contents-chevron" />
+                <GlyphSvg name="list" size={20} className="sfv5-phone-contents" />
+              </summary>
+              <nav aria-label={ui.inThisLesson}>
                 <button
-                  key={sec.id}
                   type="button"
-                  onClick={() => scrollToStudySection(`study-${sec.id}`, sec.id)}
+                  onClick={() => scrollToStudySection('study-00', 'study-intro')}
                 >
-                  {sec.number}
-                  <span>{resolveText(sec.shortTitle, supportLang)}</span>
+                  00
+                  <span>
+                    {resolveText(lesson.sectionZero.title, supportLang) ||
+                      ui.startSectionTitle}
+                  </span>
                 </button>
-              ))}
-            </nav>
-          </details>
-        )}
+                {lesson.sections.map((sec) => (
+                  <button
+                    key={sec.id}
+                    type="button"
+                    onClick={() => scrollToStudySection(`study-${sec.id}`, sec.id)}
+                  >
+                    {sec.number}
+                    <span>{resolveText(sec.shortTitle, supportLang)}</span>
+                  </button>
+                ))}
+              </nav>
+            </details>
+          )}
+        </div>
       </div>
+
+      <LessonWalkthroughTour
+        lessonNumber={lesson.lessonNumber}
+        mode={mode}
+        lang={supportLang}
+        triggerNonce={tourNonce}
+        onGoToPractice={() => {
+          window.location.hash = lessonPracticeHref(lesson.lessonNumber);
+        }}
+      />
 
       {mode === 'study' ? (
         <StudyLessonView

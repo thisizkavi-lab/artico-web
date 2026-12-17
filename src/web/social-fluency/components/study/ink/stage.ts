@@ -1564,3 +1564,74 @@ export function paint(
   paintScreenPaperGrain(g, w, h);
   return { left: headL / w * 100, right: headR / w * 100, top: safe / h * 100 };
 }
+
+/**
+ * Renders a single partner actor framed in a warm medium-close-up portrait
+ * inside their actual TED-Ed scene room backdrop for the Practice Rehearsal Studio.
+ * Works across all 289 staged scenes and supports live lip-sync visemes & split-screen framing.
+ */
+export function paintRehearsalPartner(
+  g: Pen,
+  art: Art,
+  w: number,
+  h: number,
+  stagingId: StagingId,
+  partnerWho: string,
+  beat: Beat,
+  speaking: boolean,
+  viseme: string,
+  boil = 0,
+  split = false,
+): void {
+  const spec = STAGINGS[stagingId];
+  g.save();
+  g.imageSmoothingEnabled = true;
+  g.imageSmoothingQuality = 'high';
+
+  // 1. Paint room backdrop (cover-fit with subtle close-up parallax zoom)
+  const roomKey = spec?.atlases?.[0];
+  const plate = roomKey ? art[roomKey] : undefined;
+  if (plate && plate.naturalWidth > 0 && plate.naturalHeight > 0) {
+    const scale = Math.max(w / plate.naturalWidth, h / plate.naturalHeight) * (split ? 1.12 : 1.08);
+    const dw = plate.naturalWidth * scale;
+    const dh = plate.naturalHeight * scale;
+    const dx = (w - dw) * 0.5;
+    const dy = (h - dh) * 0.38;
+    g.drawImage(plate, dx, dy, dw, dh);
+    // Soft atmospheric separation so foreground character reads effortlessly
+    g.fillStyle = 'rgba(250, 247, 240, 0.12)';
+    g.fillRect(0, 0, w, h);
+  } else {
+    g.fillStyle = '#e6e3d8';
+    g.fillRect(0, 0, w, h);
+  }
+
+  // 2. Match partner name to cast slot (left / mid / right)
+  const cast = spec?.cast ?? [];
+  const norm = partnerWho.trim().toLowerCase();
+  const alias = norm === 'maya' ? 'asha' : norm;
+  let slotIdx = cast.findIndex((c) => c.toLowerCase() === norm || c.toLowerCase() === alias);
+  if (slotIdx < 0) slotIdx = 0;
+
+  let pose = beat.left;
+  let look = beat.eyesL;
+  if (cast.length === 3 && slotIdx === 1 && beat.mid) {
+    pose = beat.mid;
+    look = beat.eyesM ?? 'normal';
+  } else if (slotIdx === cast.length - 1 && cast.length >= 2) {
+    pose = beat.right;
+    look = beat.eyesR;
+  }
+
+  // 3. Draw character centered in waist/chest-up medium portrait (consistent crown top across all cast)
+  if (pose && art) {
+    const charH = Math.min(h * (split ? 1.44 : 1.56), w * (split ? 2.25 : 1.42));
+    const crownY = h * (split ? 0.13 : 0.10);
+    const footY = crownY + charH;
+    actor(g, art, pose, w * 0.5, footY, charH, look, speaking ? viseme : 'sil', speaking ? boil : 0);
+  }
+
+  // 4. Subtle matte cold-press paper grain
+  paintScreenPaperGrain(g, w, h);
+  g.restore();
+}

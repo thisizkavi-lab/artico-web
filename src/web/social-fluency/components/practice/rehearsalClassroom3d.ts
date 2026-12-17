@@ -25,12 +25,18 @@ import {
   type BonePoseSnapshot,
   type RocketboxActor,
 } from '../study/stage3d/rocketboxRuntime';
-import { CLASSMATES, type ClassmateId, type ClassroomMood } from './rehearsalCast';
+import {
+  CLASSMATES,
+  classifyTurnTone,
+  type ClassmateId,
+  type ClassroomMood,
+} from './rehearsalCast';
 
 export interface RehearsalFrameInput {
   speaking: boolean;
   spokenText: string;
   turnIndex: number;
+  totalTurns?: number;
   tAudio: number;
   audioDuration: number;
   track?: Track;
@@ -364,6 +370,11 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
       const lid = new THREE.Mesh(new THREE.CylinderGeometry(0.040, 0.038, 0.014, 16), makeMat(0xf7f5f0, 0.50));
       lid.position.set(-0.42, DESK_TOP_Y + 0.118, 0.34);
       g.add(lid);
+      // Transit pass card beside takeaway cup
+      const pass = makeRoundedBox(0.085, 0.004, 0.054, makeMat(0x3a6a9c, 0.45));
+      pass.position.set(-0.52, DESK_TOP_Y + 0.002, 0.42);
+      pass.rotation.y = 0.28;
+      g.add(pass);
     } else if (kind === 'clinic') {
       const glass = new THREE.Mesh(
         new THREE.CylinderGeometry(0.032, 0.027, 0.095, 16),
@@ -371,6 +382,47 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
       );
       glass.position.set(-0.42, DESK_TOP_Y + 0.048, 0.34);
       g.add(glass);
+      // Sleek clinic clipboard beside water glass
+      const clipBoard = makeRoundedBox(0.16, 0.008, 0.22, makeMat(0x4b6377, 0.72));
+      clipBoard.position.set(-0.54, DESK_TOP_Y + 0.004, 0.36);
+      clipBoard.rotation.y = 0.22;
+      g.add(clipBoard);
+      const clipSheet = makeRoundedBox(0.135, 0.004, 0.185, makeMat(0xf9f8f4, 0.94));
+      clipSheet.position.set(-0.54, DESK_TOP_Y + 0.009, 0.365);
+      clipSheet.rotation.y = 0.22;
+      g.add(clipSheet);
+    } else if (kind === 'campus') {
+      // Stacked university textbooks + highlighter on desk left
+      const bookA = makeRoundedBox(0.19, 0.024, 0.24, makeMat(0x43607e, 0.80));
+      bookA.position.set(-0.45, DESK_TOP_Y + 0.012, 0.34);
+      bookA.rotation.y = 0.18;
+      g.add(bookA);
+      const bookB = makeRoundedBox(0.17, 0.020, 0.21, makeMat(0xc07a52, 0.82));
+      bookB.position.set(-0.44, DESK_TOP_Y + 0.034, 0.33);
+      bookB.rotation.y = 0.30;
+      g.add(bookB);
+      const highlighter = new THREE.Mesh(new THREE.CylinderGeometry(0.007, 0.007, 0.12, 10), makeMat(0xf0c954, 0.50));
+      highlighter.rotation.set(Math.PI / 2, 0, -0.35);
+      highlighter.position.set(-0.34, DESK_TOP_Y + 0.007, 0.39);
+      g.add(highlighter);
+    } else if (kind === 'remote') {
+      // Sleek upright smartphone on wooden dock for phone & video-call rehearsal scenes
+      const dock = makeRoundedBox(0.072, 0.020, 0.056, oakDarkMat);
+      dock.position.set(-0.42, DESK_TOP_Y + 0.010, 0.35);
+      dock.rotation.y = 0.36;
+      g.add(dock);
+      const phoneBody = makeRoundedBox(0.068, 0.132, 0.009, makeMat(0x232b36, 0.35, 0.45));
+      phoneBody.position.set(-0.42, DESK_TOP_Y + 0.076, 0.345);
+      phoneBody.rotation.set(-0.20, 0.36, 0);
+      g.add(phoneBody);
+      const screen = new THREE.Mesh(
+        new THREE.PlaneGeometry(0.058, 0.116),
+        new THREE.MeshStandardMaterial({ color: 0xe7f0fb, emissive: 0xbfd4f4, emissiveIntensity: 0.42, roughness: 0.2 })
+      );
+      screen.position.set(-0.418, DESK_TOP_Y + 0.077, 0.351);
+      screen.rotation.set(-0.20, 0.36, 0);
+      g.add(screen);
+      g.add(makeMug(0xeae4da, -0.54, 0.30));
     } else {
       g.add(makeMug(0xd9e1d8, -0.42, 0.34));
     }
@@ -380,22 +432,17 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
   };
 
   const moods: Record<ClassroomMood, MoodRig> = {
-    home: { keyColor: 0xfff2df, keyIntensity: 1.95, fillColor: 0xdde9fa, fillIntensity: 0.72, bgColor: 0xe6dccb, windowTint: 0xffe9c4, props: makeProps('home') },
-    cafe: { keyColor: 0xffebd0, keyIntensity: 2.02, fillColor: 0xe4e8f4, fillIntensity: 0.68, bgColor: 0xe9dbc8, windowTint: 0xffe2b5, props: makeProps('cafe') },
-    office: { keyColor: 0xfff7ec, keyIntensity: 1.92, fillColor: 0xd8e8fa, fillIntensity: 0.78, bgColor: 0xe3e0d8, windowTint: 0xfff2dc, props: makeProps('office') },
-    dining: { keyColor: 0xffe5c2, keyIntensity: 1.98, fillColor: 0xdfe4f2, fillIntensity: 0.66, bgColor: 0xe6d6c3, windowTint: 0xffd9a3, props: makeProps('dining') },
-    transit: { keyColor: 0xfff6e8, keyIntensity: 1.95, fillColor: 0xd6e8fb, fillIntensity: 0.74, bgColor: 0xe2dfd7, windowTint: 0xfff0d6, props: makeProps('transit') },
-    clinic: { keyColor: 0xfff9f0, keyIntensity: 1.88, fillColor: 0xd9eef7, fillIntensity: 0.80, bgColor: 0xe4e6e3, windowTint: 0xf6f9fc, props: makeProps('clinic') },
+    home: { keyColor: 0xfff2df, keyIntensity: 2.02, fillColor: 0xeef3fc, fillIntensity: 0.90, bgColor: 0xe6dccb, windowTint: 0xffe9c4, props: makeProps('home') },
+    cafe: { keyColor: 0xffebd0, keyIntensity: 2.08, fillColor: 0xf0eff8, fillIntensity: 0.88, bgColor: 0xe9dbc8, windowTint: 0xffe2b5, props: makeProps('cafe') },
+    office: { keyColor: 0xfff7ec, keyIntensity: 2.00, fillColor: 0xe6effc, fillIntensity: 0.94, bgColor: 0xe3e0d8, windowTint: 0xfff2dc, props: makeProps('office') },
+    dining: { keyColor: 0xffe5c2, keyIntensity: 2.04, fillColor: 0xebeef8, fillIntensity: 0.86, bgColor: 0xe6d6c3, windowTint: 0xffd9a3, props: makeProps('dining') },
+    transit: { keyColor: 0xfff6e8, keyIntensity: 2.02, fillColor: 0xe6f0fc, fillIntensity: 0.92, bgColor: 0xe2dfd7, windowTint: 0xfff0d6, props: makeProps('transit') },
+    clinic: { keyColor: 0xfff9f0, keyIntensity: 1.98, fillColor: 0xe6f4fb, fillIntensity: 0.96, bgColor: 0xe4e6e3, windowTint: 0xf6f9fc, props: makeProps('clinic') },
+    campus: { keyColor: 0xfff4e2, keyIntensity: 2.04, fillColor: 0xebf1fc, fillIntensity: 0.92, bgColor: 0xe7dfd0, windowTint: 0xffecd0, props: makeProps('campus') },
+    remote: { keyColor: 0xfff6ea, keyIntensity: 2.02, fillColor: 0xe7f0fc, fillIntensity: 0.94, bgColor: 0xe4dfd6, windowTint: 0xfff1dc, props: makeProps('remote') },
   };
 
   return { keyLight, fillLight, hemiLight, windowGlowMat, moods };
-}
-
-function isGreetingTurn(text: string, turnIndex: number): boolean {
-  if (turnIndex > 1) return false;
-  return /\b(morning|good morning|afternoon|evening|hi\b|hey\b|hello|how'?s it going|how are you|good to see|nice to meet|long time)\b/i.test(
-    text
-  );
 }
 
 export class RehearsalClassroomController {
@@ -411,6 +458,7 @@ export class RehearsalClassroomController {
   private activeActor: RocketboxActor | null = null;
   private activeSeatedPose: BonePoseSnapshot[] | null = null;
   private actorCache = new Map<ClassmateId, { actor: RocketboxActor; seatedPose: BonePoseSnapshot[] }>();
+  private loadingPromises = new Map<ClassmateId, Promise<{ actor: RocketboxActor; seatedPose: BonePoseSnapshot[] } | null>>();
   private loadingId: ClassmateId | null = null;
   private disposed = false;
 
@@ -505,17 +553,20 @@ export class RehearsalClassroomController {
     this.camera.updateProjectionMatrix();
   }
 
-  public async setClassmate(id: ClassmateId): Promise<void> {
-    if (this.activeId === id && this.activeActor) return;
-    this.loadingId = id;
+  private async loadAndCacheClassmate(
+    id: ClassmateId
+  ): Promise<{ actor: RocketboxActor; seatedPose: BonePoseSnapshot[] } | null> {
+    const existing = this.actorCache.get(id);
+    if (existing) return existing;
+    const inflight = this.loadingPromises.get(id);
+    if (inflight) return inflight;
 
-    let entry = this.actorCache.get(id);
-    if (!entry) {
+    const req = (async () => {
       const meta = CLASSMATES[id] ?? CLASSMATES.Male_Adult_04;
       const actor = await loadRocketboxActor(meta.id, meta.gender);
       if (this.disposed) {
         actor.dispose();
-        return;
+        return null;
       }
       // Sample the cleanest hands-clasped-at-table seated pose from `sit_table_idle` once,
       // then snapshot it so raw 30fps optical-mocap micro-jitter never causes body shaking!
@@ -527,19 +578,44 @@ export class RehearsalClassroomController {
 
       const seatedPose = actor.capturePoseSnapshot();
 
-      // Gently level seated eye height across male & female cast while keeping hands cleanly above desk
+      // Gently level seated eye height across all 25 male & female avatars while keeping hands cleanly above desk
       const leftEye = actor.bones.get(boneKey('Bip01 LEye')) ?? actor.bones.get(boneKey('Bip01 Head'));
       if (leftEye) {
         const wp = new THREE.Vector3();
         leftEye.getWorldPosition(wp);
-        const yOffset = THREE.MathUtils.clamp(SEATED_EYE_TARGET_Y - wp.y, -0.035, 0.04);
+        const yOffset = THREE.MathUtils.clamp(SEATED_EYE_TARGET_Y - wp.y, -0.038, 0.045);
         actor.root.position.y = yOffset;
       }
-      entry = { actor, seatedPose };
+      const entry = { actor, seatedPose };
       this.actorCache.set(id, entry);
-    }
+      return entry;
+    })().finally(() => {
+      this.loadingPromises.delete(id);
+    });
 
-    if (this.disposed || this.loadingId !== id) return;
+    this.loadingPromises.set(id, req);
+    return req;
+  }
+
+  public hasClassmate(id: ClassmateId): boolean {
+    return this.actorCache.has(id);
+  }
+
+  /** Preload other cast members in the active scene so role swaps & 3-person scenes swap in 0ms. */
+  public preloadClassmates(ids: ClassmateId[]): void {
+    for (const id of ids) {
+      if (!this.actorCache.has(id) && !this.loadingPromises.has(id)) {
+        void this.loadAndCacheClassmate(id).catch(() => {});
+      }
+    }
+  }
+
+  public async setClassmate(id: ClassmateId): Promise<void> {
+    if (this.activeId === id && this.activeActor) return;
+    this.loadingId = id;
+
+    const entry = await this.loadAndCacheClassmate(id);
+    if (!entry || this.disposed || this.loadingId !== id) return;
     if (this.activeActor) {
       this.actorContainer.remove(this.activeActor.root);
     }
@@ -588,13 +664,14 @@ export class RehearsalClassroomController {
       }
       this.wasSpeaking = input.speaking;
 
+      const tone = classifyTurnTone(input.spokenText, input.turnIndex, input.totalTurns ?? 4);
       const targetSpeak = input.speaking ? 1 : 0;
-      const isGreeting =
+      const isFriendlyLift =
         input.speaking &&
         !input.reducedMotion &&
-        isGreetingTurn(input.spokenText, input.turnIndex) &&
+        (tone === 'greeting' || tone === 'farewell') &&
         this.speakClockSec < 1.65;
-      const targetGreet = isGreeting ? 1 : 0;
+      const targetGreet = isFriendlyLift ? 1 : 0;
 
       const motionScale = input.reducedMotion ? 0.2 : 1.0;
       const kBlend = input.reducedMotion ? 1 : 1 - Math.exp(-4.8 * dt);
@@ -606,26 +683,35 @@ export class RehearsalClassroomController {
 
       const t = this.elapsedSec;
       const ts = this.speakClockSec;
-      const isQuestion = input.speaking && input.spokenText.includes('?');
 
-      // Ultra-smooth C-infinity human breathing (0.23 Hz chest rise) + warm forward lean when speaking
+      // Ultra-smooth C-infinity human breathing (0.23 Hz chest rise) + tone-aware forward lean
       const breath = Math.sin(t * 1.45) * 0.008 * motionScale;
-      const goalLean = (0.036 * this.speakBlend + breath) * motionScale;
+      const leanAmount = tone === 'empathy' || tone === 'apology' ? 0.048 : tone === 'enthusiastic' ? 0.042 : 0.034;
+      const goalLean = (leanAmount * this.speakBlend + breath) * motionScale;
       this.curLean = THREE.MathUtils.lerp(this.curLean, goalLean, kJoint);
       applyActorSpaceBoneRotation(actor, 'Bip01 Spine1', AXIS_PITCH, breath * 0.55);
       applyActorSpaceBoneRotation(actor, 'Bip01 Spine2', AXIS_PITCH, this.curLean);
 
       // 3) True eye-level head orientation directly toward the learner (rock-steady, zero shake!)
-      this.eyeTargetPos.set(this.camera.position.x, this.camera.position.y + 0.07, this.camera.position.z);
+      this.eyeTargetPos.set(this.camera.position.x, this.camera.position.y + 0.04, this.camera.position.z);
       aimActorHeadAtTarget(actor, this.eyeTargetPos, 0.40, 1.0);
 
-      // Smoothly damped conversational head nods & gentle friendly tilt
-      const speakNod = Math.sin(ts * 2.4 + 0.2) * 0.032 + (isQuestion ? -0.020 : 0.0);
+      // Smoothly damped conversational head nods & pragmatic social tilts
+      const nodAmp = tone === 'enthusiastic' ? 0.042 : tone === 'hesitant' ? 0.022 : 0.032;
+      const pitchBias = tone === 'question' ? -0.022 : tone === 'apology' ? 0.024 : 0.0;
+      const speakNod = Math.sin(ts * 2.4 + 0.2) * nodAmp + pitchBias;
       const listenNod = Math.pow(Math.max(0, Math.sin(t * 1.05)), 10) * 0.026;
       const goalHeadPitch = (speakNod * this.speakBlend + listenNod * (1 - this.speakBlend)) * motionScale;
-      const goalHeadYaw = Math.sin(ts * 1.15 + input.turnIndex) * 0.032 * this.speakBlend * motionScale;
-      const goalHeadRoll =
-        (isQuestion ? 0.044 : Math.sin(ts * 0.95 + 0.7) * 0.024) * this.speakBlend * motionScale;
+      const goalHeadYaw = Math.sin(ts * 1.15 + input.turnIndex) * 0.030 * this.speakBlend * motionScale;
+      const toneRoll =
+        tone === 'question'
+          ? 0.046
+          : tone === 'apology' || tone === 'empathy'
+            ? -0.048
+            : tone === 'hesitant'
+              ? 0.040
+              : Math.sin(ts * 0.95 + 0.7) * 0.022;
+      const goalHeadRoll = toneRoll * this.speakBlend * motionScale;
 
       this.curHeadPitch = THREE.MathUtils.lerp(this.curHeadPitch, goalHeadPitch, kHead);
       this.curHeadYaw = THREE.MathUtils.lerp(this.curHeadYaw, goalHeadYaw, kHead);
@@ -641,20 +727,21 @@ export class RehearsalClassroomController {
       // 5) Calm, graceful, critically-damped seated tabletop hand gestures (zero flicker, zero snapping!)
       const talkBlend = this.speakBlend * (1 - this.greetBlend) * motionScale;
       const greet = this.greetBlend * motionScale;
+      const gestureEnergy = tone === 'enthusiastic' ? 1.18 : tone === 'apology' || tone === 'empathy' ? 0.78 : 1.0;
 
       const phraseWaveR = 0.5 + 0.5 * Math.sin(ts * 1.75 - 0.5);
       const phraseWaveL = 0.5 + 0.5 * Math.sin(ts * 1.35 + 1.4);
-      const gentleGreetSway = Math.sin(ts * 3.2) * 0.09 * greet;
+      const gentleGreetSway = Math.sin(ts * 3.0) * 0.08 * greet;
 
       const goalRUpperPitch = -0.22 * greet;
       const goalRUpperRoll = -0.14 * greet;
-      const goalRForearmPitch = -(0.09 + phraseWaveR * 0.14) * talkBlend - 0.34 * greet;
-      const goalRForearmYaw = -(0.05 + phraseWaveR * 0.07) * talkBlend;
+      const goalRForearmPitch = -(0.09 + phraseWaveR * 0.14) * gestureEnergy * talkBlend - 0.34 * greet;
+      const goalRForearmYaw = -(0.05 + phraseWaveR * 0.07) * gestureEnergy * talkBlend;
       const goalRForearmRoll = gentleGreetSway * 0.55;
-      const goalRHandRoll = -(0.04 + phraseWaveR * 0.05) * talkBlend + gentleGreetSway;
+      const goalRHandRoll = -(0.04 + phraseWaveR * 0.05) * gestureEnergy * talkBlend + gentleGreetSway;
 
-      const goalLForearmPitch = -(0.05 + phraseWaveL * 0.10) * this.speakBlend * motionScale;
-      const goalLForearmYaw = (0.04 + phraseWaveL * 0.06) * this.speakBlend * motionScale;
+      const goalLForearmPitch = -(0.05 + phraseWaveL * 0.10) * gestureEnergy * this.speakBlend * motionScale;
+      const goalLForearmYaw = (0.04 + phraseWaveL * 0.06) * gestureEnergy * this.speakBlend * motionScale;
 
       this.curRUpperPitch = THREE.MathUtils.lerp(this.curRUpperPitch, goalRUpperPitch, kJoint);
       this.curRUpperRoll = THREE.MathUtils.lerp(this.curRUpperRoll, goalRUpperRoll, kJoint);
@@ -674,7 +761,28 @@ export class RehearsalClassroomController {
       applyActorSpaceBoneRotation(actor, 'Bip01 L Forearm', AXIS_PITCH, this.curLForearmPitch);
       applyActorSpaceBoneRotation(actor, 'Bip01 L Forearm', AXIS_YAW, this.curLForearmYaw);
 
-      // 6) Full 15-Oculus-viseme + ARKit facial animation synced to our Gemini TTS audio
+      // 6) Pragmatic tone-aware facial acting + 15-viseme lip-sync
+      const speakWarmth =
+        tone === 'enthusiastic'
+          ? 0.58
+          : tone === 'greeting' || tone === 'farewell'
+            ? 0.52
+            : tone === 'apology'
+              ? 0.22
+              : tone === 'empathy'
+                ? 0.28
+                : tone === 'hesitant'
+                  ? 0.34
+                  : 0.45;
+      const empathyAmt = input.speaking ? (tone === 'empathy' ? 0.55 : tone === 'apology' ? 0.45 : 0) : 0;
+      const browAmt = input.speaking
+        ? tone === 'question' || tone === 'enthusiastic'
+          ? 0.28
+          : tone === 'hesitant'
+            ? 0.22
+            : 0.16
+        : 0.05;
+
       updateRocketboxFace(
         actor,
         {
@@ -684,8 +792,9 @@ export class RehearsalClassroomController {
           audioDuration: input.audioDuration,
           track: input.track,
           elapsed: this.elapsedSec,
-          warmth: input.speaking ? 0.44 : 0.54,
-          browExpressive: input.speaking ? 0.24 : 0.05,
+          warmth: input.speaking ? speakWarmth : 0.54,
+          browExpressive: browAmt,
+          empathy: empathyAmt,
           reducedMotion: input.reducedMotion,
         },
         dt

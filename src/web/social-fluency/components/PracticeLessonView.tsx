@@ -8,6 +8,7 @@ import { PhrasePickerGrid } from './practice/PhrasePickerGrid';
 import { PracticeFocusSession } from './practice/PracticeFocusSession';
 import { SceneRehearsalStudio } from './practice/SceneRehearsalStudio';
 import { ScenarioCheckQuiz } from './practice/ScenarioCheckQuiz';
+import { isTextMessageScene } from './study/stage3d/sceneMedium';
 import './practice/practice-clean.css';
 
 export interface PracticeLessonViewProps {
@@ -84,6 +85,7 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
           (block): block is Extract<typeof block, { kind: 'conversation' }> =>
             block.kind === 'conversation' &&
             block.mode === 'spoken' &&
+            !isTextMessageScene(block.id) &&
             block.turns.length > 0
         ),
     [lesson]
@@ -319,6 +321,7 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
           />
           {spokenScenes.length > 0 && (
             <SceneRehearsalStudio
+              key={lesson.lessonNumber}
               lessonNumber={lesson.lessonNumber}
               scenes={spokenScenes}
               lang={lang}

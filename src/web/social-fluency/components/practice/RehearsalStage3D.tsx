@@ -1,10 +1,41 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import type { ConversationCardBlock, ConversationTurn, SupportLang } from '../../types/course';
 import { resolveText } from '../../lib/i18n';
+import { isFreeInkBlock, isProtectedMode } from '../../../account/accessPolicy.js';
 import type { Track } from '../study/ink/direction';
 import { preloadTiming } from '../study/ink/InkStage';
-import { assignSceneClassmates, detectClassroomMood } from './rehearsalCast';
+import {
+  CLASSMATES,
+  assignSceneClassmates,
+  detectClassroomMood,
+  type ClassmateId,
+  type ClassroomMood,
+} from './rehearsalCast';
 import { RehearsalClassroomController } from './rehearsalClassroom3d';
+
+const VALID_MOODS = new Set<ClassroomMood>([
+  'home',
+  'cafe',
+  'office',
+  'transit',
+  'dining',
+  'clinic',
+  'campus',
+  'remote',
+]);
+
+function readPreviewOverrides(): { avatar?: ClassmateId; mood?: ClassroomMood } {
+  if (typeof window === 'undefined') return {};
+  const qStr = window.location.hash.includes('?')
+    ? window.location.hash.slice(window.location.hash.indexOf('?'))
+    : window.location.search;
+  const params = new URLSearchParams(qStr);
+  const rawAvatar = params.get('rb_avatar');
+  const rawMood = params.get('rb_mood');
+  const avatar = rawAvatar && rawAvatar in CLASSMATES ? (rawAvatar as ClassmateId) : undefined;
+  const mood = rawMood && VALID_MOODS.has(rawMood as ClassroomMood) ? (rawMood as ClassroomMood) : undefined;
+  return { avatar, mood };
+}
 
 export interface RehearsalStage3DProps {
   scene: ConversationCardBlock;
@@ -36,6 +67,7 @@ const RehearsalStage3D: React.FC<RehearsalStage3DProps> = ({
     speaking,
     spokenText: partner.spokenText || '',
     turnIndex,
+    totalTurns: scene.turns.length,
     turnId,
     split,
   });
@@ -44,13 +76,16 @@ const RehearsalStage3D: React.FC<RehearsalStage3DProps> = ({
     speaking,
     spokenText: partner.spokenText || '',
     turnIndex,
+    totalTurns: scene.turns.length,
     turnId,
     split,
   };
 
   const castMap = useMemo(() => assignSceneClassmates(scene), [scene]);
-  const classmateId = castMap[partner.who] ?? 'Male_Adult_04';
-  const mood = useMemo(() => detectClassroomMood(scene), [scene]);
+  const sceneClassmateIds = useMemo(() => Array.from(new Set(Object.values(castMap))), [castMap]);
+  const overrides = readPreviewOverrides();
+  const classmateId = overrides.avatar ?? castMap[partner.who] ?? 'Male_Adult_04';
+  const mood = useMemo(() => overrides.mood ?? detectClassroomMood(scene), [overrides.mood, scene]);
 
   const [ready, setReady] = useState(false);
   const [webglFailed, setWebglFailed] = useState(false);
@@ -65,15 +100,22 @@ const RehearsalStage3D: React.FC<RehearsalStage3DProps> = ({
     };
   }, [stageCanvasRef]);
 
-  // Preload optional forced-aligned phoneme track for Lesson 1 & staged scenes
+  // Preload optional forced-aligned phoneme track where publicly available (avoids 404 noise on gated chapters)
   useEffect(() => {
     let alive = true;
     timingsRef.current = {};
-    void preloadTiming(scene.id).then((pack) => {
-      if (alive && pack?.turns) {
-        timingsRef.current = pack.turns;
-      }
-    });
+    if (isProtectedMode() && !isFreeInkBlock(scene.id)) {
+      return () => {
+        alive = false;
+      };
+    }
+    void preloadTiming(scene.id)
+      .then((pack) => {
+        if (alive && pack?.turns) {
+          timingsRef.current = pack.turns;
+        }
+      })
+      .catch(() => {});
     return () => {
       alive = false;
     };
@@ -127,6 +169,7 @@ const RehearsalStage3D: React.FC<RehearsalStage3DProps> = ({
         speaking: cur.speaking,
         spokenText: cur.spokenText,
         turnIndex: cur.turnIndex,
+        totalTurns: cur.totalTurns,
         tAudio,
         audioDuration,
         track,
@@ -159,16 +202,22 @@ const RehearsalStage3D: React.FC<RehearsalStage3DProps> = ({
     }
   }, [split]);
 
-  // Load & swap sculpted Pixar classmate GLB (cached in memory after first load!)
+  // Load active Rocketbox full classmate & warm up the rest of the scene's cast for 0ms swaps
   useEffect(() => {
     const ctrl = controllerRef.current;
     if (!ctrl) return;
     let alive = true;
-    setReady(false);
+    if (!ctrl.hasClassmate(classmateId)) {
+      setReady(false);
+    }
     void ctrl
       .setClassmate(classmateId)
       .then(() => {
-        if (alive) setReady(true);
+        if (alive) {
+          setReady(true);
+          const others = sceneClassmateIds.filter((id) => id !== classmateId);
+          if (others.length > 0) ctrl.preloadClassmates(others);
+        }
       })
       .catch(() => {
         if (alive) setWebglFailed(true);
@@ -176,7 +225,7 @@ const RehearsalStage3D: React.FC<RehearsalStage3DProps> = ({
     return () => {
       alive = false;
     };
-  }, [classmateId]);
+  }, [classmateId, sceneClassmateIds]);
 
   return (
     <figure

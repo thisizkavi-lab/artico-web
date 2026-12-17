@@ -7,6 +7,7 @@ import {
   recordedClip,
   socialRecordingGroup,
 } from '../../../recordedCourseAudio';
+import { speakerGender } from './rehearsalCast';
 import './scene-rehearsal.css';
 
 const LazyRehearsalStage3D = React.lazy(() => import('./RehearsalStage3D'));
@@ -194,12 +195,38 @@ const COPY_BY_LANG: Partial<Record<SupportLang, typeof COPY_EN>> = {
 const SCENE_UI: Record<SupportLang, {
   choose: string; scene: string; partial: string; text: string;
   more: string; wait: string; read: string; first: string; reply: string;
+  firstWith: (partner: string) => string; replyTo: (partner: string) => string;
 }> = {
-  en: { choose: 'Choose a scene', scene: 'Scene', partial: 'Some lines are text only', text: 'Text only', more: 'Continue', wait: 'Loading audio…', read: 'Read', first: 'Start the conversation.', reply: 'Listen, then say your part.' },
-  ja: { choose: '場面を選ぶ', scene: '場面', partial: '一部のセリフは文字のみ', text: '文字のみ', more: '次へ', wait: '音声を読み込み中…', read: '読む', first: 'あなたから話しかけましょう。', reply: '相手のセリフを聞いて、自分の番に話しましょう。' },
-  ne: { choose: 'दृश्य छान्नुहोस्', scene: 'दृश्य', partial: 'केही वाक्यमा अडियो छैन', text: 'अडियो छैन', more: 'अगाडि बढ्नुहोस्', wait: 'अडियो लोड हुँदै छ…', read: 'पढ्नुहोस्', first: 'कुरा सुरु गर्नुहोस्।', reply: 'सुन्नुहोस् र आफ्नो पालोमा बोल्नुहोस्।' },
-  zh: { choose: '选择场景', scene: '场景', partial: '部分台词只有文字', text: '仅文字', more: '继续', wait: '正在加载音频…', read: '阅读', first: '请先开口。', reply: '听对方说完，轮到你时开口。' },
-  ko: { choose: '장면 선택', scene: '장면', partial: '일부 대사는 글로만 제공돼요', text: '텍스트만', more: '계속', wait: '오디오 불러오는 중…', read: '읽기', first: '먼저 대화를 시작하세요.', reply: '상대의 말을 듣고 내 차례에 말해 보세요.' },
+  en: {
+    choose: 'Choose a scene', scene: 'Scene', partial: 'Some lines are text only', text: 'Text only',
+    more: 'Continue', wait: 'Loading audio…', read: 'Read', first: 'Start the conversation.', reply: 'Listen, then say your part.',
+    firstWith: (p) => `You go first with ${p}.`,
+    replyTo: (p) => `Listen to ${p}, then say your part.`,
+  },
+  ja: {
+    choose: '場面を選ぶ', scene: '場面', partial: '一部のセリフは文字のみ', text: '文字のみ',
+    more: '次へ', wait: '音声を読み込み中…', read: '読む', first: 'あなたから話しかけましょう。', reply: '相手のセリフを聞いて、自分の番に話しましょう。',
+    firstWith: (p) => `あなたから ${p} に話しかけましょう。`,
+    replyTo: (p) => `${p} のセリフを聞いて、自分の番に話しましょう。`,
+  },
+  ne: {
+    choose: 'दृश्य छान्नुहोस्', scene: 'दृश्य', partial: 'केही वाक्यमा अडियो छैन', text: 'अडियो छैन',
+    more: 'अगाडि बढ्नुहोस्', wait: 'अडियो लोड हुँदै छ…', read: 'पढ्नुहोस्', first: 'कुरा सुरु गर्नुहोस्।', reply: 'सुन्नुहोस् र आफ्नो पालोमा बोल्नुहोस्।',
+    firstWith: (p) => `पहिले ${p} सँग कुरा सुरु गर्नुहोस्।`,
+    replyTo: (p) => `${p} को कुरा सुन्नुहोस्, अनि आफ्नो पालोमा बोल्नुहोस्।`,
+  },
+  zh: {
+    choose: '选择场景', scene: '场景', partial: '部分台词只有文字', text: '仅文字',
+    more: '继续', wait: '正在加载音频…', read: '阅读', first: '请先开口。', reply: '听对方说完，轮到你时开口。',
+    firstWith: (p) => `你先向 ${p} 开口。`,
+    replyTo: (p) => `先听 ${p} 说，轮到你时开口。`,
+  },
+  ko: {
+    choose: '장면 선택', scene: '장면', partial: '일부 대사는 글로만 제공돼요', text: '텍스트만',
+    more: '계속', wait: '오디오 불러오는 중…', read: '읽기', first: '먼저 대화를 시작하세요.', reply: '상대의 말을 듣고 내 차례에 말해 보세요.',
+    firstWith: (p) => `먼저 ${p}에게 말을 걸어 보세요.`,
+    replyTo: (p) => `${p}의 말을 듣고 내 차례에 말해 보세요.`,
+  },
 };
 
 const COMPLETE_UI: Record<SupportLang, { mark: string; marked: string; ready: string; again: string; badge: string }> = {
@@ -258,23 +285,40 @@ function distinctCast(scene: ConversationCardBlock): ConversationTurn[] {
   return scene.turns.filter((turn, idx, arr) => arr.findIndex((t) => t.who === turn.who) === idx);
 }
 
+const CUE_STOPWORDS = new Set([
+  'that', 'what', 'about', 'this', 'just', 'would', 'could', 'really', 'your',
+  'some', 'have', 'there', 'they', 'were', 'going', 'will', 'been', 'from',
+  'with', 'here', 'them', 'then', 'than', 'when', 'where', 'which', 'their',
+  'should', 'into', 'very', 'more', 'much', 'also', 'well', 'okay', 'yeah',
+]);
+
 function cueWordsForTurn(turn: ConversationTurn): string[] {
   if (CURATED_CUES[turn.id]) return CURATED_CUES[turn.id]!;
   const words = turn.en.match(/[A-Za-z]+(?:['’][A-Za-z]+)*/g) ?? [];
-  const meat = words.filter(
-    (w) =>
-      w.length > 3 &&
-      !/^(that|what|about|this|just|would|could|really|your|some|have|there|they|were|going|will|been|from|with)$/i.test(w)
-  );
-  const pool = meat.length ? meat : words;
-  if (words.length <= 2) return [(words[0]?.charAt(0) || '') + '…'];
-  return Array.from(new Set([pool[0]!, ...(words.length > 5 ? [pool[pool.length - 1]!] : [])]));
+  if (!words.length) return ['…'];
+  if (words.length <= 2) return [words.join(' ')];
+
+  const seenLower = new Set<string>();
+  const uniqueContent: string[] = [];
+  for (const w of words) {
+    const lower = w.toLowerCase();
+    if (w.length > 3 && !CUE_STOPWORDS.has(lower) && !seenLower.has(lower)) {
+      seenLower.add(lower);
+      uniqueContent.push(w);
+    }
+  }
+  const pool = uniqueContent.length ? uniqueContent : words;
+  if (pool.length === 1) return [pool[0]!];
+  if (words.length <= 6) return [pool[0]!, pool[pool.length - 1]!];
+  const mid = pool[Math.floor(pool.length / 2)]!;
+  return Array.from(new Set([pool[0]!, mid, pool[pool.length - 1]!]));
 }
 
 function shortSceneTitle(scene: ConversationCardBlock, lang: SupportLang): string {
   const full = resolveText(scene.title, lang);
   if (lang !== 'en') return full;
-  return (full.split(': ').pop() || full)
+  const trimmed = full.includes(': ') ? full.split(': ').slice(1).join(': ') : full;
+  return trimmed
     .replace(/^Morning in the Apartment Elevator$/, 'Apartment elevator')
     .replace(/^Running Into Emma at the Cafe$/, 'Meeting Emma at the café');
 }
@@ -353,7 +397,7 @@ function RoleAvatar({ person }: { person: ConversationTurn }) {
   const fill = palette[
     norm === 'sakura' ? 0 : norm === 'neighbor' ? 1 : norm === 'emma' ? 2 : norm === 'sam' ? 3 : norm === 'raju' ? 4 : norm === 'maya' ? 5 : hash % palette.length
   ]!;
-  const isFem = ['sakura', 'emma', 'maya', 'jisoo', 'hannah', 'sabina', 'momo', 'mei', 'sara'].includes(norm);
+  const isFem = speakerGender(person.who) === 'female';
   return (
     <svg className="sr-role-avatar" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">
       <circle cx="12" cy="12" r="12" fill={fill} opacity=".22" />
@@ -1015,6 +1059,7 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
 
   useEffect(() => {
     let alive = true;
+    setAudioReady(false);
     void loadRecordingGroup(groupKey).then(() => {
       if (alive) setAudioReady(true);
     });
@@ -1229,7 +1274,8 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
       }
       const gen = playGenRef.current;
       setAudioFailed(false);
-      el.crossOrigin = 'anonymous';
+      // Same-origin protected `/api/artico/media/...` endpoints require the HttpOnly session cookie!
+      el.crossOrigin = url.startsWith('/api/') ? 'use-credentials' : 'anonymous';
       el.src = url;
       const onErr = () => {
         if (playGenRef.current === gen) {
@@ -1646,8 +1692,8 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
                         ? copy.startFirst
                         : copy.startSecond
                       : roleIdx === 0
-                        ? sceneCopy.first
-                        : sceneCopy.reply}
+                        ? sceneCopy.firstWith(partnerTurn.who)
+                        : sceneCopy.replyTo(partnerTurn.who)}
                     {sceneAudioStatus(activeScene) && (
                       <span className="sr-availability"> · {sceneAudioStatus(activeScene)}</span>
                     )}

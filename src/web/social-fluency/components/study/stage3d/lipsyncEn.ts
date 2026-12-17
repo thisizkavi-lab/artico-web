@@ -219,7 +219,63 @@ const PAUSE_DURATIONS: Record<string, number> = {
   ';': 2.2,
   ':': 2.0,
   '-': 0.9,
+  '—': 2.0,
+  '–': 1.6,
+  '…': 2.5,
 };
+
+const DIGIT_WORDS: Record<string, string> = {
+  '0': 'zero',
+  '1': 'one',
+  '2': 'two',
+  '3': 'three',
+  '4': 'four',
+  '5': 'five',
+  '6': 'six',
+  '7': 'seven',
+  '8': 'eight',
+  '9': 'nine',
+};
+
+const TEEN_WORDS: Record<string, string> = {
+  '10': 'ten',
+  '11': 'eleven',
+  '12': 'twelve',
+  '13': 'thirteen',
+  '14': 'fourteen',
+  '15': 'fifteen',
+  '16': 'sixteen',
+  '17': 'seventeen',
+  '18': 'eighteen',
+  '19': 'nineteen',
+};
+
+const TENS_WORDS: Record<string, string> = {
+  '2': 'twenty',
+  '3': 'thirty',
+  '4': 'forty',
+  '5': 'fifty',
+  '6': 'sixty',
+  '7': 'seventy',
+  '8': 'eighty',
+  '9': 'ninety',
+};
+
+function expandSpokenNumbers(text: string): string {
+  return text
+    .replace(/\$(\d{1,2})\b/g, '$1 dollars')
+    .replace(/\b(\d{1,2}):(\d{2})\b/g, (_, h: string, m: string) =>
+      m === '00' ? h : `${h} ${m.startsWith('0') ? `oh ${m[1]}` : m}`
+    )
+    .replace(/\b(\d{1,2})\b/g, (raw) => {
+      if (TEEN_WORDS[raw]) return TEEN_WORDS[raw]!;
+      if (raw.length === 1) return DIGIT_WORDS[raw] ?? raw;
+      const tens = TENS_WORDS[raw[0]!];
+      const ones = raw[1] === '0' ? '' : ` ${DIGIT_WORDS[raw[1]!] ?? ''}`;
+      return tens ? `${tens}${ones}` : raw;
+    })
+    .replace(/\d/g, (d) => ` ${DIGIT_WORDS[d] ?? ''} `);
+}
 
 const VALID_SET = new Set<string>(OCULUS_VISEME_KEYS);
 
@@ -275,7 +331,8 @@ export interface VisemeTimeline {
 
 export function buildVisemeTimeline(rawText: string): VisemeTimeline {
   const rules = getCompiledRules();
-  const clean = rawText
+  const clean = expandSpokenNumbers(rawText)
+    .replace(/\.\.\./g, '…')
     .replace(/["“”‘’_*#()]/g, '')
     .replace(/\s+/g, ' ')
     .trim();

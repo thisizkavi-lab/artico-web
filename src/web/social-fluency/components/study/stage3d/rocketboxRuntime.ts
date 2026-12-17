@@ -676,8 +676,9 @@ export interface FacePerformanceInput {
   audioDuration: number;
   track?: Track;
   elapsed: number;
-  warmth?: number; // 0..1 smile warmth (default 0.35)
-  browExpressive?: number; // 0..1 eyebrow lift (default 0.25)
+  warmth?: number; // 0..1 smile warmth (default 0.36)
+  browExpressive?: number; // 0..1 eyebrow lift (default 0.24)
+  empathy?: number; // 0..1 gentle compassionate inner-brow softness for apologies/empathy
   reducedMotion?: boolean;
   seedOffset?: number;
 }
@@ -712,6 +713,7 @@ export function updateRocketboxFace(
     elapsed,
     warmth = 0.36,
     browExpressive = 0.24,
+    empathy = 0,
     reducedMotion = false,
     seedOffset = 0,
   } = input;
@@ -763,15 +765,16 @@ export function updateRocketboxFace(
       blink = Math.sin(((blinkCycle - 3.71) / 0.13) * Math.PI) * 0.82;
     }
   }
-  dampMorph(actor, 'AK_09_EyeBlinkLeft', blink, 40, dt);
-  dampMorph(actor, 'AK_10_EyeBlinkRight', blink, 40, dt);
+  const lidValue = Math.max(0.05, blink);
+  dampMorph(actor, 'AK_09_EyeBlinkLeft', lidValue, 40, dt);
+  dampMorph(actor, 'AK_10_EyeBlinkRight', lidValue, 40, dt);
   dampMorph(actor, 'AK_21_EyeWideLeft', 0, 12, dt);
   dampMorph(actor, 'AK_22_EyeWideRight', 0, 12, dt);
-  // Subtle upward iris centering counters Rocketbox's slight downward rest gaze so eye contact feels locked-in
+  // Gentle upward iris centering without pushing eyes wide/upturned across all 25 avatars
   dampMorph(actor, 'AK_11_EyeLookDownLeft', 0, 14, dt);
   dampMorph(actor, 'AK_12_EyeLookDownRight', 0, 14, dt);
-  dampMorph(actor, 'AK_17_EyeLookUpLeft', 0.14, 10, dt);
-  dampMorph(actor, 'AK_18_EyeLookUpRight', 0.14, 10, dt);
+  dampMorph(actor, 'AK_17_EyeLookUpLeft', 0.05, 10, dt);
+  dampMorph(actor, 'AK_18_EyeLookUpRight', 0.05, 10, dt);
 
   // 3) Clear, subtle, genuine warm smile (uses AK + SR + HB smile blendshapes for unmistakable friendly warmth)
   const openDamp = Math.max(0.28, 1 - jawTarget * 1.55);
@@ -787,10 +790,10 @@ export function updateRocketboxFace(
   dampMorph(actor, 'AK_29_MouthDimpleRight', smile * 0.30, 6, dt);
   dampMorph(actor, 'AK_07_CheekSquintLeft', smile * 0.36, 6, dt);
   dampMorph(actor, 'AK_08_CheekSquintRight', smile * 0.36, 6, dt);
-  dampMorph(actor, 'AK_19_EyeSquintLeft', smile * 0.14, 6, dt);
-  dampMorph(actor, 'AK_20_EyeSquintRight', smile * 0.14, 6, dt);
+  dampMorph(actor, 'AK_19_EyeSquintLeft', smile * 0.18, 6, dt);
+  dampMorph(actor, 'AK_20_EyeSquintRight', smile * 0.18, 6, dt);
 
-  // 4) Relaxed natural eyebrows (gentle lift only on conversational emphasis / questions, never surprised)
+  // 4) Relaxed natural eyebrows (gentle lift on questions/emphasis; soft compassionate inner brow on apologies/empathy)
   const isQuestion = speaking && spokenText.includes('?');
   const phraseBeat = reducedMotion
     ? 0
@@ -800,7 +803,9 @@ export function updateRocketboxFace(
   const browUp = speaking
     ? Math.min(0.22, (isQuestion ? 0.13 : 0.015) + browExpressive * 0.10 + phraseBeat)
     : Math.min(0.03, phraseBeat);
-  dampMorph(actor, 'AK_03_BrowInnerUp', browUp * 0.75, 7, dt);
-  dampMorph(actor, 'AK_04_BrowOuterUpLeft', browUp * 0.65, 7, dt);
-  dampMorph(actor, 'AK_05_BrowOuterUpRight', browUp * 0.65, 7, dt);
+  const innerBrow = Math.min(0.28, browUp * 0.75 + empathy * 0.20);
+  const outerBrow = Math.max(0, browUp * 0.65 * (1 - empathy * 0.55));
+  dampMorph(actor, 'AK_03_BrowInnerUp', innerBrow, 7, dt);
+  dampMorph(actor, 'AK_04_BrowOuterUpLeft', outerBrow, 7, dt);
+  dampMorph(actor, 'AK_05_BrowOuterUpRight', outerBrow, 7, dt);
 }

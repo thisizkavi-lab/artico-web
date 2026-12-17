@@ -372,9 +372,9 @@ function RoleAvatar({ person }: { person: ConversationTurn }) {
 
 /**
  * Live 3D Language-Institute Classroom Rehearsal Stage (lazy-loaded Three.js WebGL).
- * Renders one of the 4 sculpted Pixar-style half-body classmates facing directly
- * at the learner across a warm sunlit classroom study desk with synchronized
- * lip-sync, expressive hand gestures, and attentive listening reactions.
+ * Renders a lifelike Rocketbox classmate seated in a wooden classroom chair behind
+ * a warm oak study table with an open textbook, synchronized lip-sync, and seated
+ * hand gestures.
  */
 function RehearsalPartnerStage(props: {
   scene: ConversationCardBlock;

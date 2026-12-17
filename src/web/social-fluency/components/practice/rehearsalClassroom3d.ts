@@ -1,13 +1,14 @@
 /**
  * Real-time Three.js 3D Language-Institute Classroom & Microsoft Rocketbox Animation Engine
- * for Artico's Rehearsal Studio (Step 1 Prototype).
+ * for Artico's Rehearsal Studio.
  *
- * - Preserves the warm, sunlit language-school study desk & cozy classroom background with
- *   subtle per-scene contextual cues (`cafe`, `office`, `dining`, `transit`, `clinic`, `home`).
- * - Loads Kavi's curated Microsoft Rocketbox (`lod=full`, 175 blendshapes, MIT) lifelike
- *   human classmates with memory caching so role swaps are instant.
- * - Drives natural human body & hand gestures via Rocketbox's shared mocap clips
- *   (`wave`, `talk`, `listen`, `idle_breathe`) with smooth crossfades.
+ * - Seats Kavi's curated Microsoft Rocketbox (`lod=full`, 175 blendshapes, MIT) classmates
+ *   in a wooden classroom chair at a warm oak study table with an open Artico English
+ *   textbook, pen, notebook, and subtle per-scene contextual props (`cafe`, `office`,
+ *   `dining`, `transit`, `clinic`, `home`).
+ * - Uses layered seated mocap (`sit_table_idle` lower-body seated base + upper-body
+ *   `sit_table_idle`, `talk`, and `wave` gestures) so the classmate stays comfortably
+ *   seated at the table while gesturing naturally.
  * - Synchronizes all 15 Oculus visemes (`AA_VI_*`) + ARKit jaw/lips/smile/brows/blinks (`AK_*`)
  *   to Artico's recorded Gemini TTS audio + forced-aligned timings.
  */
@@ -15,6 +16,7 @@ import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import type { Track } from '../study/ink/direction';
 import {
+  boneKey,
   loadRocketboxActor,
   updateRocketboxFace,
   type RocketboxActor,
@@ -41,8 +43,8 @@ interface MoodRig {
   props: THREE.Group;
 }
 
-const EYE_TARGET_Y = 1.38;
-const DESK_TOP_Y = 0.86;
+const SEATED_EYE_TARGET_Y = 1.26;
+const DESK_TOP_Y = 0.735;
 
 function makeMat(color: number, roughness = 0.82, metalness = 0.0): THREE.MeshStandardMaterial {
   return new THREE.MeshStandardMaterial({ color, roughness, metalness });
@@ -96,28 +98,29 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
 
   const wallMat = makeMat(0xefe6d7, 0.94);
   const wainscotMat = makeMat(0xcfa980, 0.80);
-  const oakMat = makeMat(0xb98a5b, 0.68);
-  const oakDarkMat = makeMat(0x8c623d, 0.74);
+  const oakMat = makeMat(0xc19263, 0.66);
+  const oakEdgeMat = makeMat(0xa5764a, 0.70);
+  const oakDarkMat = makeMat(0x8a613c, 0.74);
   const frameMat = makeMat(0xded3c1, 0.82);
 
-  // Back wall + wainscot + chair rail
-  const backWall = new THREE.Mesh(new THREE.PlaneGeometry(5.6, 3.6), wallMat);
-  backWall.position.set(0, 1.65, -1.24);
+  // Back wall + wainscot + chair rail (proportioned to seated classroom eye level)
+  const backWall = new THREE.Mesh(new THREE.PlaneGeometry(5.8, 3.6), wallMat);
+  backWall.position.set(0, 1.55, -1.28);
   backWall.receiveShadow = true;
   room.add(backWall);
 
-  const wainscot = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.96, 0.04), wainscotMat);
-  wainscot.position.set(0, 0.48, -1.22);
+  const wainscot = new THREE.Mesh(new THREE.BoxGeometry(5.8, 0.84, 0.04), wainscotMat);
+  wainscot.position.set(0, 0.42, -1.26);
   wainscot.receiveShadow = true;
   room.add(wainscot);
 
-  const rail = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.045, 0.065), oakMat);
-  rail.position.set(0, 0.96, -1.21);
+  const rail = new THREE.Mesh(new THREE.BoxGeometry(5.8, 0.045, 0.065), oakMat);
+  rail.position.set(0, 0.84, -1.25);
   room.add(rail);
 
   // Sunlit classroom window on viewer-left
   const winGroup = new THREE.Group();
-  winGroup.position.set(-1.02, 1.54, -1.20);
+  winGroup.position.set(-1.08, 1.38, -1.24);
   const windowGlowMat = new THREE.MeshStandardMaterial({
     color: 0xfff8ea,
     emissive: 0xffe9c4,
@@ -141,7 +144,7 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
 
   // Oak bookshelf with textbooks & potted plant
   const shelfGroup = new THREE.Group();
-  shelfGroup.position.set(-0.58, 1.00, -1.10);
+  shelfGroup.position.set(-0.62, 0.86, -1.14);
   for (const sy of [0.22, 0.54]) {
     const plank = makeRoundedBox(0.56, 0.026, 0.18, oakMat);
     plank.position.set(0, sy, 0);
@@ -185,7 +188,7 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
 
   // Classroom cork pinboard on viewer-right
   const boardGroup = new THREE.Group();
-  boardGroup.position.set(0.68, 1.50, -1.20);
+  boardGroup.position.set(0.72, 1.36, -1.24);
   boardGroup.add(makeRoundedBox(0.68, 0.50, 0.032, oakMat));
   const cork = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.44, 0.024), makeMat(0xc59f75, 0.92));
   cork.position.z = 0.008;
@@ -208,41 +211,93 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
   });
   room.add(boardGroup);
 
-  // Warm oak study desk positioned cleanly in foreground with generous 36cm arm clearance
-  const desk = makeRoundedBox(2.4, 0.050, 0.64, oakMat);
-  desk.position.set(0, DESK_TOP_Y - 0.025, 0.58);
+  // Warm wooden classroom chair behind the seated classmate (visible backrest cues seated posture)
+  const chair = new THREE.Group();
+  chair.position.set(0, 0, -0.16);
+  const chairSeat = makeRoundedBox(0.46, 0.036, 0.42, oakEdgeMat);
+  chairSeat.position.set(0, 0.44, 0.06);
+  chair.add(chairSeat);
+  for (const px of [-0.21, 0.21]) {
+    const post = makeRoundedBox(0.034, 0.56, 0.034, oakDarkMat);
+    post.position.set(px, 0.70, -0.12);
+    post.rotation.x = -0.06;
+    chair.add(post);
+  }
+  const topRail = makeRoundedBox(0.46, 0.072, 0.030, oakDarkMat);
+  topRail.position.set(0, 0.94, -0.138);
+  chair.add(topRail);
+  const midRail = makeRoundedBox(0.42, 0.042, 0.024, oakDarkMat);
+  midRail.position.set(0, 0.72, -0.122);
+  chair.add(midRail);
+  for (const sx of [-0.11, 0, 0.11]) {
+    const slat = makeRoundedBox(0.038, 0.24, 0.018, oakEdgeMat);
+    slat.position.set(sx, 0.83, -0.13);
+    chair.add(slat);
+  }
+  room.add(chair);
+
+  // Shared warm oak classroom study table directly in front of the seated classmate
+  const desk = makeRoundedBox(2.3, 0.044, 0.74, oakMat);
+  desk.position.set(0, DESK_TOP_Y - 0.022, 0.49);
   room.add(desk);
 
-  const deskApron = makeRoundedBox(2.3, 0.44, 0.56, oakDarkMat);
-  deskApron.position.set(0, DESK_TOP_Y - 0.27, 0.58);
+  const deskEdge = makeRoundedBox(2.3, 0.044, 0.018, oakEdgeMat);
+  deskEdge.position.set(0, DESK_TOP_Y - 0.022, 0.125);
+  room.add(deskEdge);
+
+  const deskApron = makeRoundedBox(2.16, 0.075, 0.62, oakDarkMat);
+  deskApron.position.set(0, DESK_TOP_Y - 0.082, 0.49);
   room.add(deskApron);
 
-  // Open Artico English textbook + pen (viewer-right foreground)
+  // Hero open Artico English textbook + highlighter accent + pen right on the table in front of them
   const textbook = new THREE.Group();
-  textbook.position.set(0.32, DESK_TOP_Y, 0.48);
-  textbook.rotation.y = -0.18;
-  const cover = makeRoundedBox(0.26, 0.010, 0.19, makeMat(0x2e4a6d, 0.80));
-  cover.position.y = 0.005;
+  textbook.position.set(0.18, DESK_TOP_Y, 0.36);
+  textbook.rotation.y = -0.14;
+  const cover = makeRoundedBox(0.36, 0.012, 0.25, makeMat(0x27456c, 0.78));
+  cover.position.y = 0.006;
   textbook.add(cover);
-  const pageL = makeRoundedBox(0.118, 0.011, 0.175, makeMat(0xf8f3e8, 0.92));
-  pageL.position.set(-0.062, 0.014, 0);
-  pageL.rotation.z = 0.03;
+  const spine = makeRoundedBox(0.016, 0.014, 0.252, makeMat(0x1d3454, 0.82));
+  spine.position.y = 0.008;
+  textbook.add(spine);
+  const pageL = makeRoundedBox(0.164, 0.013, 0.232, makeMat(0xfaf5eb, 0.92));
+  pageL.position.set(-0.086, 0.016, 0);
+  pageL.rotation.z = 0.032;
   textbook.add(pageL);
-  const pageR = makeRoundedBox(0.118, 0.011, 0.175, makeMat(0xf5efe2, 0.92));
-  pageR.position.set(0.062, 0.014, 0);
-  pageR.rotation.z = -0.03;
+  const pageR = makeRoundedBox(0.164, 0.013, 0.232, makeMat(0xf7f1e4, 0.92));
+  pageR.position.set(0.086, 0.016, 0);
+  pageR.rotation.z = -0.032;
   textbook.add(pageR);
-  const inkMat = makeMat(0x7c8694, 0.95);
-  for (let i = 0; i < 4; i++) {
-    const line = new THREE.Mesh(new THREE.BoxGeometry(0.085, 0.0015, 0.006), inkMat);
-    line.position.set(-0.062, 0.021, -0.045 + i * 0.028);
-    textbook.add(line);
+  const inkMat = makeMat(0x6e7b8b, 0.95);
+  const highlightMat = makeMat(0xf3cf72, 0.86);
+  for (let i = 0; i < 6; i++) {
+    const lineL = new THREE.Mesh(new THREE.BoxGeometry(0.118 - (i % 2) * 0.018, 0.0016, 0.0065), inkMat);
+    lineL.position.set(-0.086, 0.0235, -0.072 + i * 0.027);
+    textbook.add(lineL);
+    const lineR = new THREE.Mesh(new THREE.BoxGeometry(0.112 - ((i + 1) % 2) * 0.020, 0.0016, 0.0065), i === 2 ? highlightMat : inkMat);
+    lineR.position.set(0.086, 0.0235, -0.072 + i * 0.027);
+    textbook.add(lineR);
   }
-  const pen = new THREE.Mesh(new THREE.CylinderGeometry(0.0045, 0.0045, 0.135, 10), makeMat(0x3a4d62, 0.48, 0.15));
-  pen.rotation.set(Math.PI / 2, 0, 0.32);
-  pen.position.set(0.16, 0.006, 0.02);
+  const bookmark = new THREE.Mesh(new THREE.BoxGeometry(0.012, 0.002, 0.09), makeMat(0xc95f4a, 0.8));
+  bookmark.position.set(0.004, 0.023, 0.095);
+  bookmark.rotation.y = 0.14;
+  textbook.add(bookmark);
+  const pen = new THREE.Mesh(new THREE.CylinderGeometry(0.0052, 0.0052, 0.155, 10), makeMat(0x2c425c, 0.42, 0.18));
+  pen.rotation.set(Math.PI / 2, 0, 0.28);
+  pen.position.set(0.215, 0.006, 0.02);
   textbook.add(pen);
   room.add(textbook);
+
+  // Second compact study notebook near the front-left of the table for a shared-desk classroom feel
+  const notebook = new THREE.Group();
+  notebook.position.set(-0.24, DESK_TOP_Y, 0.45);
+  notebook.rotation.y = 0.20;
+  const nbCover = makeRoundedBox(0.16, 0.010, 0.21, makeMat(0x527162, 0.84));
+  nbCover.position.y = 0.005;
+  notebook.add(nbCover);
+  const nbPage = makeRoundedBox(0.146, 0.006, 0.196, makeMat(0xf8f4ec, 0.94));
+  nbPage.position.y = 0.011;
+  notebook.add(nbPage);
+  room.add(notebook);
 
   // Subtle contextual props on viewer-left of desk
   const makeMug = (bodyColor: number, x: number, z: number): THREE.Group => {
@@ -265,14 +320,14 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
   const makeProps = (kind: ClassroomMood): THREE.Group => {
     const g = new THREE.Group();
     if (kind === 'cafe') {
-      g.add(makeMug(0xf4ece0, -0.32, 0.44));
+      g.add(makeMug(0xf4ece0, -0.42, 0.34));
       const card = makeRoundedBox(0.09, 0.11, 0.008, makeMat(0xd4b68c, 0.85));
-      card.position.set(-0.43, DESK_TOP_Y + 0.052, 0.39);
+      card.position.set(-0.52, DESK_TOP_Y + 0.052, 0.29);
       card.rotation.set(-0.18, 0.38, 0);
       g.add(card);
     } else if (kind === 'office') {
       const lap = new THREE.Group();
-      lap.position.set(-0.37, DESK_TOP_Y, 0.43);
+      lap.position.set(-0.46, DESK_TOP_Y, 0.33);
       lap.rotation.y = 0.44;
       const base = makeRoundedBox(0.24, 0.009, 0.17, makeMat(0xc8ced6, 0.36, 0.55));
       base.position.y = 0.0045;
@@ -284,31 +339,31 @@ function buildClassroomEnvironment(scene: THREE.Scene): {
       g.add(lap);
     } else if (kind === 'dining') {
       const saucer = new THREE.Mesh(new THREE.CylinderGeometry(0.058, 0.044, 0.010, 18), makeMat(0xf4efe7, 0.40));
-      saucer.position.set(-0.33, DESK_TOP_Y + 0.005, 0.44);
+      saucer.position.set(-0.42, DESK_TOP_Y + 0.005, 0.34);
       g.add(saucer);
-      const cup = makeMug(0xc97b58, -0.33, 0.44);
+      const cup = makeMug(0xc97b58, -0.42, 0.34);
       cup.scale.set(0.86, 0.72, 0.86);
       cup.position.y = DESK_TOP_Y + 0.008;
       g.add(cup);
     } else if (kind === 'transit') {
       const cup = new THREE.Mesh(new THREE.CylinderGeometry(0.037, 0.028, 0.112, 16), makeMat(0xf4efe8, 0.80));
-      cup.position.set(-0.33, DESK_TOP_Y + 0.056, 0.44);
+      cup.position.set(-0.42, DESK_TOP_Y + 0.056, 0.34);
       g.add(cup);
       const sleeve = new THREE.Mesh(new THREE.CylinderGeometry(0.036, 0.033, 0.042, 16), makeMat(0xbc9163, 0.88));
-      sleeve.position.set(-0.33, DESK_TOP_Y + 0.052, 0.44);
+      sleeve.position.set(-0.42, DESK_TOP_Y + 0.052, 0.34);
       g.add(sleeve);
       const lid = new THREE.Mesh(new THREE.CylinderGeometry(0.040, 0.038, 0.014, 16), makeMat(0xf7f5f0, 0.50));
-      lid.position.set(-0.33, DESK_TOP_Y + 0.118, 0.44);
+      lid.position.set(-0.42, DESK_TOP_Y + 0.118, 0.34);
       g.add(lid);
     } else if (kind === 'clinic') {
       const glass = new THREE.Mesh(
         new THREE.CylinderGeometry(0.032, 0.027, 0.095, 16),
         new THREE.MeshStandardMaterial({ color: 0xd9eef5, roughness: 0.18, transparent: true, opacity: 0.72 })
       );
-      glass.position.set(-0.32, DESK_TOP_Y + 0.048, 0.44);
+      glass.position.set(-0.42, DESK_TOP_Y + 0.048, 0.34);
       g.add(glass);
     } else {
-      g.add(makeMug(0xd9e1d8, -0.33, 0.44));
+      g.add(makeMug(0xd9e1d8, -0.42, 0.34));
     }
     g.visible = false;
     room.add(g);
@@ -376,9 +431,9 @@ export class RehearsalClassroomController {
     this.scene.environment = this.envRT.texture;
     this.scene.environmentIntensity = 0.64;
 
-    this.camera = new THREE.PerspectiveCamera(33, 16 / 10, 0.1, 18);
-    this.camera.position.set(0, 1.37, 1.32);
-    this.camera.lookAt(0, 1.22, 0.04);
+    this.camera = new THREE.PerspectiveCamera(36, 16 / 10, 0.1, 18);
+    this.camera.position.set(0.05, 1.30, 1.62);
+    this.camera.lookAt(0, 0.99, 0.12);
 
     this.envRig = buildClassroomEnvironment(this.scene);
     this.scene.add(this.actorContainer);
@@ -405,19 +460,19 @@ export class RehearsalClassroomController {
     const aspect = w / h;
     this.camera.aspect = aspect;
 
-    // Flattering chest-up video-call framing: expressive face & hand gestures clear above study desk!
+    // Classroom study-table framing: shows seated classmate, chair backrest, oak table, open book & mug clearly!
     if (isNarrowSplit || aspect < 1.15) {
-      this.camera.fov = 36;
-      this.camera.position.set(0, 1.36, 1.48);
-      this.camera.lookAt(0, 1.20, 0.05);
+      this.camera.fov = 40;
+      this.camera.position.set(0.03, 1.32, 1.80);
+      this.camera.lookAt(0, 0.99, 0.12);
     } else if (aspect < 1.42) {
-      this.camera.fov = 34;
-      this.camera.position.set(0, 1.37, 1.38);
-      this.camera.lookAt(0, 1.21, 0.05);
+      this.camera.fov = 38;
+      this.camera.position.set(0.04, 1.31, 1.68);
+      this.camera.lookAt(0, 0.99, 0.12);
     } else {
-      this.camera.fov = 33;
-      this.camera.position.set(0, 1.37, 1.30);
-      this.camera.lookAt(0, 1.22, 0.05);
+      this.camera.fov = 36;
+      this.camera.position.set(0.05, 1.30, 1.62);
+      this.camera.lookAt(0, 0.99, 0.12);
     }
     this.camera.updateProjectionMatrix();
   }
@@ -434,10 +489,21 @@ export class RehearsalClassroomController {
         actor.dispose();
         return;
       }
-      // Align eyes across every male & female Rocketbox model to the exact same flattering height!
-      actor.root.position.set(0, EYE_TARGET_Y - actor.eyeHeight, -0.06);
-      actor.crossfadeTo('listen', 0, true, 1.2);
+      // Seat classmate cleanly in the wooden classroom chair behind the oak study table
+      actor.root.position.set(0, 0, -0.06);
+      actor.root.rotation.y = 0.05;
+      actor.crossfadeSeatedUpper('sit_table_idle', 0, true, 1.2);
       actor.update(0.016);
+      actor.root.updateMatrixWorld(true);
+
+      // Gently level seated eye height across male & female cast without lifting hands below table top
+      const leftEye = actor.bones.get(boneKey('Bip01 LEye')) ?? actor.bones.get(boneKey('Bip01 Head'));
+      if (leftEye) {
+        const wp = new THREE.Vector3();
+        leftEye.getWorldPosition(wp);
+        const yOffset = THREE.MathUtils.clamp(SEATED_EYE_TARGET_Y - wp.y, -0.045, 0.035);
+        actor.root.position.y = yOffset;
+      }
       this.actorCache.set(id, actor);
     }
 
@@ -461,26 +527,31 @@ export class RehearsalClassroomController {
 
     const actor = this.activeActor;
     if (actor) {
-      // 1) Mocap body & hand gesture state machine
+      // 1) Layered seated mocap: lower body stays seated in chair; upper body transitions naturally
       const greetWave =
         input.speaking &&
         !input.reducedMotion &&
         isGreetingTurn(input.spokenText, input.turnIndex) &&
         input.tAudio < 2.25;
 
-      const desiredClip = input.reducedMotion
-        ? 'idle_breathe'
+      const desiredUpper = input.reducedMotion
+        ? 'sit_table_idle'
         : greetWave
           ? 'wave'
           : input.speaking
             ? 'talk'
-            : 'listen';
+            : 'sit_table_idle';
 
-      const modeKey = `${this.activeId}:${desiredClip}:${input.speaking ? input.turnIndex : 'idle'}`;
+      const modeKey = `${this.activeId}:seated:${desiredUpper}:${input.speaking ? input.turnIndex : 'idle'}`;
       if (modeKey !== this.lastModeKey) {
         this.lastModeKey = modeKey;
-        const offset = desiredClip === 'talk' ? ((input.turnIndex * 4.7) % 18) : desiredClip === 'listen' ? 1.5 : 0;
-        actor.crossfadeTo(desiredClip, 0.32, desiredClip !== 'wave', desiredClip === 'wave' ? 0 : offset);
+        const offset =
+          desiredUpper === 'talk'
+            ? ((input.turnIndex * 4.7) % 18)
+            : desiredUpper === 'sit_table_idle'
+              ? 1.2
+              : 0;
+        actor.crossfadeSeatedUpper(desiredUpper, 0.34, desiredUpper !== 'wave', desiredUpper === 'wave' ? 0 : offset);
       }
 
       actor.update(input.reducedMotion ? dt * 0.25 : dt);

@@ -2,9 +2,9 @@
  * Shared Three.js runtime for Microsoft Rocketbox avatars (`lod=full`, 175 blendshapes, MIT)
  * converted via `ch-bas/rocketbox-threejs` (`v0.1.4`, MIT).
  *
- * Powers both:
- *  - Step 1: Rehearsal Studio peer-practice classroom (`rehearsalClassroom3d.ts`)
- *  - Step 2: Chapter 01 interactive 3D environments (`rocketboxScenes.ts`)
+ * Powers Artico's Rehearsal Studio classroom (`rehearsalClassroom3d.ts`) with
+ * layered seated mocap (lower-body seated base + upper-body gestures) and
+ * audio-synced 15-viseme + ARKit facial acting.
  */
 import * as THREE from 'three';
 import { GLTFLoader, type GLTF } from 'three/examples/jsm/loaders/GLTFLoader.js';
@@ -59,6 +59,12 @@ export interface RocketboxActor {
   headHeight: number;
   eyeHeight: number;
   crossfadeTo: (clipName: string, fadeSec?: number, loop?: boolean, startTime?: number) => void;
+  /**
+   * Layered seated playback: locks hips/legs to `sit_table_idle` while smoothly
+   * crossfading ONLY upper-body tracks (`sit_table_idle`, `talk`, `listen`, `wave`)
+   * so the classmate stays comfortably seated at the study table while gesturing.
+   */
+  crossfadeSeatedUpper: (clipName: string, fadeSec?: number, loop?: boolean, startTime?: number) => void;
   setMorph: (name: string, value: number) => void;
   update: (dt: number) => void;
   dispose: () => void;
@@ -123,10 +129,34 @@ const PELVIS_KEY = boneKey('Bip01 Pelvis');
  * Strip prerecorded mocap jaw/lip/tongue/eye bone tracks so our audio-synced
  * 15-viseme + ARKit facial blendshapes and natural gaze stay 100% crisp and uncontested.
  */
+/**
+ * Strip prerecorded mocap jaw/lip/tongue/eye bone tracks so our audio-synced
+ * 15-viseme + ARKit facial blendshapes and natural gaze stay 100% crisp and uncontested.
+ */
 function isProceduralFaceBoneKey(key: string): boolean {
   return /\b(mjaw|jaw|lupperlip|rupperlip|upperlip|lmouthbottom|rmouthbottom|mouthbottom|mtongue|tongue|leye|reye)\b/.test(
     key
   );
+}
+
+/**
+ * Identifies upper-body bones (mid/upper spine, neck, head, shoulders, arms, hands, fingers)
+ * for layered seated animation so lower body stays planted in `sit_table_idle` while upper body
+ * gestures (`talk`, `listen`, `wave`, `sit_table_idle`) crossfade cleanly.
+ */
+function isUpperBodyBoneKey(key: string): boolean {
+  return /\b(spine1|spine2|spine3|neck|head|clavicle|upperarm|forearm|hand|finger|thumb|index|middle|ring|pinky)\b/.test(
+    key
+  );
+}
+
+function splitClipByUpperBody(source: THREE.AnimationClip, wantUpper: boolean, suffix: string): THREE.AnimationClip {
+  const tracks = source.tracks.filter((t) => {
+    const parsed = THREE.PropertyBinding.parseTrackName(t.name);
+    const key = boneKey(parsed.nodeName);
+    return isUpperBodyBoneKey(key) === wantUpper;
+  });
+  return new THREE.AnimationClip(`${source.name}${suffix}`, source.duration, tracks, source.blendMode);
 }
 
 /**
@@ -272,11 +302,30 @@ export async function loadRocketboxActor(
   const actions = new Map<string, THREE.AnimationAction>();
 
   for (const raw of rawClips) {
-    // Strip horizontal root drift for walks and gestures so world-space staging stays exact
-    const inPlace = ['walk', 'stroll', 'walk_start', 'walk_stop', 'talk', 'listen', 'wave', 'idle', 'idle_breathe', 'idle_look_around', 'work_table', 'drink'].includes(raw.name);
+    // Strip horizontal root drift for walks, seated idles, and gestures so world-space staging stays exact
+    const inPlace = [
+      'walk',
+      'stroll',
+      'walk_start',
+      'walk_stop',
+      'talk',
+      'listen',
+      'wave',
+      'idle',
+      'idle_breathe',
+      'idle_look_around',
+      'sit_table_idle',
+      'sit_chair_idle',
+      'work_table',
+      'drink',
+    ].includes(raw.name);
     const bound = bindClipToAvatar(raw, bones, pelvisUpAxis, inPlace);
     clips.set(raw.name, bound);
   }
+
+  let seatedLowerAction: THREE.AnimationAction | null = null;
+  let activeUpperKey: string | null = null;
+  const upperActions = new Map<string, THREE.AnimationAction>();
 
   const actor: RocketboxActor = {
     avatarId,
@@ -340,6 +389,68 @@ export async function loadRocketboxActor(
         next.play();
       }
       actor.activeClip = resolvedName;
+    },
+
+    crossfadeSeatedUpper(clipName: string, fadeSec = 0.35, loop = true, startTime?: number) {
+      // 1) Keep lower-body seated base (`sit_table_idle` hips/legs) running continuously
+      if (!seatedLowerAction) {
+        const sitSource = clips.get('sit_table_idle') ?? clips.get('sit_chair_idle');
+        if (sitSource) {
+          const lowerClip = splitClipByUpperBody(sitSource, false, '__lower');
+          seatedLowerAction = mixer.clipAction(lowerClip);
+          seatedLowerAction.enabled = true;
+          seatedLowerAction.setLoop(THREE.LoopRepeat, Infinity);
+          seatedLowerAction.setEffectiveWeight(1);
+          seatedLowerAction.play();
+        }
+      } else if (!seatedLowerAction.isRunning()) {
+        seatedLowerAction.enabled = true;
+        seatedLowerAction.setEffectiveWeight(1);
+        seatedLowerAction.play();
+      }
+
+      // Stop any full-body actions that might conflict with layered seated playback
+      for (const a of actions.values()) a.stop();
+      actor.activeClip = null;
+
+      // 2) Crossfade upper-body gesture clip cleanly above the seated base
+      const upperSource =
+        clips.get(clipName) ?? clips.get('sit_table_idle') ?? clips.get('sit_chair_idle') ?? clips.get('idle_breathe');
+      if (!upperSource) return;
+      const resolvedKey = upperSource.name;
+      if (activeUpperKey === resolvedKey && startTime === undefined) return;
+
+      let next = upperActions.get(resolvedKey);
+      if (!next) {
+        const upperClip = splitClipByUpperBody(upperSource, true, '__upper');
+        next = mixer.clipAction(upperClip);
+        upperActions.set(resolvedKey, next);
+      }
+
+      const prev = activeUpperKey ? upperActions.get(activeUpperKey) : undefined;
+      next.enabled = true;
+      next.setLoop(loop ? THREE.LoopRepeat : THREE.LoopOnce, loop ? Infinity : 1);
+      next.clampWhenFinished = !loop;
+
+      if (startTime !== undefined) {
+        next.reset();
+        next.time = startTime % Math.max(0.1, upperSource.duration);
+      } else if (!next.isRunning()) {
+        next.reset();
+      }
+
+      if (prev && prev !== next && fadeSec > 0) {
+        next.setEffectiveWeight(1);
+        next.play();
+        prev.crossFadeTo(next, fadeSec, false);
+      } else {
+        for (const [k, a] of upperActions.entries()) {
+          if (k !== resolvedKey) a.stop();
+        }
+        next.setEffectiveWeight(1);
+        next.play();
+      }
+      activeUpperKey = resolvedKey;
     },
 
     update(dt: number) {

@@ -11,6 +11,7 @@ import { getUnifiedWritingSets } from './data/refUnifiedBank.js'
 import { IeltsVisual } from '../ieltsVisuals.jsx'
 import {
   IconAlertCircle,
+  IconArrowDown,
   IconArrowLeft,
   IconArrowRight,
   IconBarChart,
@@ -189,6 +190,7 @@ const CHART_COMPONENTS = {
 }
 
 function WritingStudyView({ kind, lesson }) {
+  const sampleRef = useRef(null)
   const [step, setStep] = useState(0)
   const [formal, setFormal] = useState(false)
   const isLetter = kind === 'letter'
@@ -199,6 +201,12 @@ function WritingStudyView({ kind, lesson }) {
       <div className="lesson-intro">
         <h2>{lesson.title}</h2>
         <p>{lesson.intro}</p>
+        <button type="button" className="text-link part-mobile-jump" onClick={() => {
+          sampleRef.current?.focus({ preventScroll: true })
+          sampleRef.current?.scrollIntoView({ block: 'start' })
+        }}>
+          Go to the model response <IconArrowDown size={16} />
+        </button>
       </div>
 
       <div className="spread writing-layout">
@@ -240,7 +248,7 @@ function WritingStudyView({ kind, lesson }) {
           )}
         </div>
 
-        <div className="writing-sample">
+        <div className="writing-sample" tabIndex={-1} ref={sampleRef}>
           <h3>{lesson.sample}</h3>
           {isLetter && (
             <p className="writing-greeting">{formal ? 'Dear Sir or Madam,' : 'Hi Anna,'}</p>

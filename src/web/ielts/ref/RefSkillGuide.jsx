@@ -9,7 +9,6 @@ import {
   getOrientationKey,
   getSkillMeta,
   REF_ORIENTATION,
-  REF_PART_INTROS,
 } from './data/refGuideData.js'
 import {
   getUnifiedListeningSets,
@@ -17,7 +16,6 @@ import {
   getUnifiedSpeakingSets,
   getUnifiedWritingSets,
 } from './data/refUnifiedBank.js'
-import { useRefAudioClip } from './RefAudioPlayer.jsx'
 import {
   refMocksHubHref,
   refPartIntroHref,
@@ -32,9 +30,7 @@ import {
   IconCheck,
   IconChevronDown,
   IconChevronRight,
-  IconPause,
   IconPenLine,
-  IconVolume2,
   SKILL_ICON_MAP,
 } from './RefIcons.jsx'
 
@@ -58,7 +54,7 @@ export function RefTrackSwitch({ isGt, onChange }) {
   )
 }
 
-export function RefModeSwitch({ skill, practice, part, track }) {
+export function RefModeSwitch({ skill, practice, part, track, studyIntro = false }) {
   return (
     <nav className="switch modes" aria-label="Learning mode">
       {['study', 'practice'].map((mode) => {
@@ -66,7 +62,7 @@ export function RefModeSwitch({ skill, practice, part, track }) {
         const IconComp = isStudy ? IconBookOpen : IconPenLine
         const href = part
           ? isStudy
-            ? refPartStudyHref(skill, part, track)
+            ? (studyIntro ? refPartIntroHref : refPartStudyHref)(skill, part, track)
             : refPartPracticeHref(skill, part, track)
           : refSkillHref(skill, mode, { track })
         const current = isStudy ? !practice : practice
@@ -99,21 +95,6 @@ function SkillOrientationBlock({ skill, isGt }) {
         <p>{details[4]}</p>
       </details>
     </section>
-  )
-}
-
-function PreviewAudioButton({ range }) {
-  const [audioId, fromLine, toLine] = range
-  const clip = useRefAudioClip(audioId)
-  return (
-    <button
-      type="button"
-      className="text-link"
-      onClick={() => (clip.playing ? clip.stop() : clip.segment(fromLine, toLine))}
-    >
-      {clip.playing ? <IconPause size={17} /> : <IconVolume2 size={17} />}
-      {clip.playing ? 'Pause' : 'Listen to the example'}
-    </button>
   )
 }
 
@@ -192,95 +173,6 @@ export function RefSkillEntrance({ skill, practice, track }) {
   )
 }
 
-export function RefPartIntro({ skill, part, track }) {
-  const isGt = track === 'gt'
-  const meta = getSkillMeta(skill, isGt)
-  const [selectedIdx, setSelectedIdx] = useState(0)
-  const [openHint, setOpenHint] = useState(false)
-
-  useEffect(() => {
-    setSelectedIdx(0)
-    setOpenHint(false)
-  }, [skill, part, isGt])
-
-  const introBank = REF_PART_INTROS[getOrientationKey(skill, isGt)] || REF_PART_INTROS[skill]
-  const entry = introBank?.[part - 1] || REF_PART_INTROS[skill]?.[part - 1]
-  if (!meta || !entry) return null
-
-  const [lead, examples] = entry
-  const safeIdx = Math.min(selectedIdx, examples.length - 1)
-  const [typeName, heading, prompt, quote, answer, explanation, audioRange] = examples[safeIdx]
-  const partTitle = meta.parts[part - 1]?.[0] || `${meta.unit} ${part}`
-
-  return (
-    <section className={`primer ${skill}`}>
-      <div className="primer-intro">
-        <div className="eyebrow">
-          {meta.name} · {meta.unit} {part}
-        </div>
-        <h1>{partTitle}</h1>
-        <p>{lead}</p>
-      </div>
-
-      <div className="primer-body">
-        <div>
-          <h3>
-            {skill === 'listening' || skill === 'reading'
-              ? 'Question types you may see'
-              : 'What to prepare for'}
-          </h3>
-          <nav aria-label="Preview a question type">
-            {examples.map(([label], idx) => (
-              <button
-                key={label}
-                type="button"
-                aria-pressed={idx === safeIdx}
-                onClick={() => {
-                  setSelectedIdx(idx)
-                  setOpenHint(false)
-                }}
-              >
-                {label}
-                <IconChevronRight size={18} />
-              </button>
-            ))}
-          </nav>
-          {skill === 'reading' && (
-            <small>
-              Question types can appear in any {meta.unit.toLowerCase()}. This is one possible sequence.
-            </small>
-          )}
-        </div>
-
-        <article key={typeName}>
-          <h3>{heading}</h3>
-          <p>{prompt}</p>
-          <blockquote>{quote}</blockquote>
-          {audioRange && <PreviewAudioButton range={audioRange} />}
-          <details
-            open={openHint}
-            onToggle={(e) => setOpenHint(e.currentTarget.open)}
-          >
-            <summary>How to think about it</summary>
-            <strong>{answer}</strong>
-            <p>{explanation}</p>
-          </details>
-        </article>
-      </div>
-
-      <nav className="lesson-foot">
-        <a className="text-link" href={refSkillHref(skill, 'study', { track })}>
-          All {meta.name.toLowerCase()}
-        </a>
-        <a className="primary" href={refPartStudyHref(skill, part, track)}>
-          {skill === 'speaking' ? 'Enter the room' : 'See the worked example'}{' '}
-          <IconArrowRight size={17} />
-        </a>
-      </nav>
-    </section>
-  )
-}
-
 export function RefLessonNav({ skill, mode, part, track, isIntro }) {
   const isGt = track === 'gt'
   const meta = getSkillMeta(skill, isGt)
@@ -351,13 +243,13 @@ export function RefLessonNav({ skill, mode, part, track, isIntro }) {
         )}
       </div>
 
-      {!isIntro && (
+      {practice && (
         <a href={refPartIntroHref(skill, part, track)} className="intro-link">
           Intro<span>duction</span>
         </a>
       )}
 
-      <RefModeSwitch skill={skill} practice={practice} part={part} track={track} />
+      <RefModeSwitch skill={skill} practice={practice} part={part} track={track} studyIntro={isIntro} />
     </div>
   )
 }

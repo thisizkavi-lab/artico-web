@@ -2,7 +2,7 @@ import React, { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'rea
 import { resolveIeltsAudioUrl } from '../ieltsAudio.js'
 import { answerOnly, exampleForTurn, formatStudioTime, isTurnSpeaking, speakerSide, speakingTurns, turnAtTime } from '../speakingStudio.js'
 
-const Stage = lazy(() => import('../../social-fluency/components/study/stage3d/Stage3DWorld'))
+const Stage = lazy(() => import('../../social-fluency/components/study/little-prince/LittlePrinceStage'))
 const SHOTS = [['auto', 'Auto'], ['wide', 'Wide'], ['examiner', 'Examiner'], ['candidate', 'Candidate'], ['over-examiner', 'Over examiner'], ['over-candidate', 'Over candidate'], ['desk', 'Desk']]
 
 class StudioBoundary extends React.Component {
@@ -24,7 +24,7 @@ function Room({ turn, active, shot, clock, prepPhase, comparison = false, coachi
   const roomRef = useRef(null)
   const [mount, setMount] = useState(false)
   const [ready, setReady] = useState(false)
-  const [timeout, setTimeoutState] = useState(() => typeof window !== 'undefined' && typeof window.WebGL2RenderingContext === 'undefined')
+  const [timeout, setTimeoutState] = useState(false)
   const side = speakerSide(turn?.speaker)
   const person = comparison && turn?.speaker === 'Candidate B' ? 'Candidate B' : comparison ? 'Candidate A' : coaching ? 'Speaker' : 'Candidate'
   const examiner = coaching ? 'Coach' : 'Examiner'
@@ -34,7 +34,7 @@ function Room({ turn, active, shot, clock, prepPhase, comparison = false, coachi
   const castKey = person
   useEffect(() => {
     const el = roomRef.current
-    if (!el || typeof window.WebGL2RenderingContext === 'undefined') { setTimeoutState(true); return }
+    if (!el) return
     if (typeof IntersectionObserver === 'undefined') { setMount(true); return }
     const observer = new IntersectionObserver(entries => {
       if (entries.some(e => e.isIntersecting)) { setMount(true); observer.disconnect() }
@@ -47,7 +47,7 @@ function Room({ turn, active, shot, clock, prepPhase, comparison = false, coachi
     const timer = window.setTimeout(() => setTimeoutState(true), 18000)
     return () => window.clearTimeout(timer)
   }, [mount, ready, castKey])
-  useEffect(() => { setReady(false); setTimeoutState(typeof window.WebGL2RenderingContext === 'undefined') }, [castKey])
+  useEffect(() => { setReady(false); setTimeoutState(false) }, [castKey])
   const left = [{ key: 'examiner', who: examiner, avatar: 'sara', side: 'left', speakerIndex: 0, isCurrentSpeaker: !!turn && side === 'left', pose: active && side === 'left' ? 'speaking' : 'idle' }]
   const right = [{ key: 'candidate', who: person, avatar: person === 'Candidate B' ? 'leo' : 'dan', side: 'right', speakerIndex: 1, isCurrentSpeaker: (Boolean(turn) && side === 'right') || prepPhase === 'preparing', pose: prepPhase === 'preparing' ? 'thinking' : active && side === 'right' ? 'speaking' : 'idle' }]
   return <div ref={roomRef} className="ie3-room" data-ready={ready} data-shot={cameraView}>

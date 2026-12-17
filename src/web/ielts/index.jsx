@@ -4,7 +4,7 @@
  * Delivers the calm pure-white Artico IELTS learning sequence:
  * - Home entrance (Academic / General Training switch, Everything about IELTS, 4 skill tiles, Mock tests)
  * - Everything about IELTS (4-chapter exploration space + band average calculator, no Study/Practice switch)
- * - Skill Entrance -> Part Introduction -> Worked Example -> Practice Set -> Review -> Next Part Intro
+ * - Skill Entrance → Part Study with worked example → Practice Set → Review
  * - Real-time Three.js 3D Speaking Studio (Study observed interview + Practice/Mock candidate's seat)
  * - 17-step Interactive Guided Test + 4-section Timed Simulated Test
  * - Browser-local Notebook drawer with audio excerpt replay
@@ -46,9 +46,9 @@ import { RefOverviewView } from './ref/RefOverviewView.jsx'
 import {
   RefLessonFoot,
   RefLessonNav,
-  RefPartIntro,
   RefSkillEntrance,
 } from './ref/RefSkillGuide.jsx'
+import RefPartStudy from './ref/RefPartStudy.jsx'
 import { RefListeningView } from './ref/RefListeningView.jsx'
 import { RefReadingView } from './ref/RefReadingView.jsx'
 import { RefWritingView } from './ref/RefWritingView.jsx'
@@ -564,7 +564,7 @@ export default function IeltsCourseV2({ route }) {
         )
       }
 
-      // Part Introduction, Worked Example, or Practice Set
+      // Older intro and worked-example bookmarks share one Study page.
       const isPractice = route.view === 'practice'
       const isIntro = !isPractice && route.tab === 'intro'
       const isShortDrill = isPractice && route.tab === 'short'
@@ -579,24 +579,21 @@ export default function IeltsCourseV2({ route }) {
             track={track}
             isIntro={isIntro}
           />
-          {isIntro ? (
-            <RefPartIntro skill={area} part={clampedPart} track={track} />
+          {!isPractice ? (
+            <RefPartStudy key={`${area}-${clampedPart}-${track}`} skill={area} part={clampedPart}
+              track={track} isIntro={isIntro} Body={SkillBody} />
+          ) : (area === 'listening' || area === 'reading') && !isShortDrill ? (
+            <RefPracticePaperPage skill={area} part={clampedPart} track={track} />
           ) : (
-            <>
-              {isPractice && (area === 'listening' || area === 'reading') && !isShortDrill ? (
-                <RefPracticePaperPage skill={area} part={clampedPart} track={track} />
-              ) : (
-                <SkillBody part={clampedPart} practice={isPractice} track={track} />
-              )}
-              <RefLessonFoot
-                skill={area}
-                mode={isPractice ? 'practice' : 'study'}
-                part={clampedPart}
-                track={track}
-                isShortDrill={isShortDrill}
-              />
-            </>
+            <SkillBody part={clampedPart} practice track={track} />
           )}
+          <RefLessonFoot
+            skill={area}
+            mode={isPractice ? 'practice' : 'study'}
+            part={clampedPart}
+            track={track}
+            isShortDrill={isShortDrill}
+          />
         </>
       )
     }

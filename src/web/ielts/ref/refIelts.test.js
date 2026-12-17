@@ -239,3 +239,43 @@ test('zero em dashes or en dashes in all new reference IELTS JS/JSX files', () =
     }
   }
 })
+
+test('part Study bookmarks open the real example without leaving the page', async t => {
+  const { createServer } = await import('vite')
+  const { createElement } = await import('react')
+  const { renderToStaticMarkup } = await import('react-dom/server')
+  const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
+  t.after(() => vite.close())
+  const { default: IeltsCourse } = await vite.ssrLoadModule('/src/web/IeltsCourse.jsx')
+  const render = href => renderToStaticMarkup(createElement(IeltsCourse, { route: parseRoute(href) }))
+
+  for (const [skill, example] of [
+    ['listening', /Booking a pottery class/],
+    ['reading', /reading-reason/],
+    ['writing', /writing-sample/],
+    ['speaking', /There’s a little park just behind my flat/],
+  ]) {
+    for (const href of [refPartIntroHref(skill, 1), refPartStudyHref(skill, 1)]) {
+      const html = render(href)
+      assert.ok(html.includes('data-study-part="' + skill + '"'), href)
+      assert.match(html, /Worked example/, href)
+      assert.match(html, example, href)
+      assert.doesNotMatch(html, /See the worked example|class="intro-link"/, href)
+    }
+  }
+
+  const listen = render(refPartIntroHref('listening', 1))
+  assert.match(listen, /aria-label="Question format"/)
+  assert.match(listen, /aria-label="Listening skill"/)
+  assert.match(listen, /not a question format/)
+  assert.doesNotMatch(listen, /class="intro-link"/)
+
+  const intro = render(refPartIntroHref('speaking', 1))
+  assert.match(intro, /Open speaking room/)
+  assert.doesNotMatch(intro, /Compare example answers/)
+  assert.match(render(refPartStudyHref('speaking', 1)), /Compare example answers/)
+
+  const practice = render(refPartPracticeHref('listening', 1))
+  assert.doesNotMatch(practice, /data-study-part=/)
+  assert.match(practice, /class="intro-link"/)
+})

@@ -327,7 +327,7 @@ function ListeningWorksheet({
         />
       )}
 
-      {clip.id === 'booking' && (
+      {practice && clip.id === 'booking' && (
         <div className="listen-types" role="group" aria-label="Question type">
           <button type="button" aria-pressed={!compare} onClick={() => changeTask(false)}>
             Form completion
@@ -452,6 +452,28 @@ function ListeningWorksheet({
   )
 }
 
+function BookingQuestionFormats({ compare, switchTask }) {
+  return (
+    <div className="booking-formats">
+      <div className="listen-types" role="group" aria-label="Question format">
+        <button type="button" aria-pressed={!compare} onClick={() => switchTask(false)}>
+          Form completion
+        </button>
+        <button type="button" aria-pressed={compare} onClick={() => switchTask(true)}>
+          Multiple choice
+        </button>
+      </div>
+      <p className="listen-study-rule">
+        {compare ? (
+          <><strong>Choose an option.</strong> Match the reason you hear, even if the option uses different words.</>
+        ) : (
+          <><strong>Fill each gap.</strong> A name or number is a detail to listen for, not a question format. Notice how the caller spells Hayes.</>
+        )}
+      </p>
+    </div>
+  )
+}
+
 function PrepListenCard({ part, clip }) {
   const hints = [
     '',
@@ -530,7 +552,11 @@ export function RefListeningView({ part, practice = false, track = 'academic' })
       const botDelta = noteEl.getBoundingClientRect().bottom - window.innerHeight + 16
       const shift = Math.min(topDelta, botDelta)
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      if (shift > 0) window.scrollBy({ top: shift, behavior: reduced ? 'instant' : 'smooth' })
+      if (shift > 0) {
+        const scroller = !practice && root.closest('.aw-viewport')
+        if (scroller) scroller.scrollBy({ top: shift, behavior: reduced ? 'instant' : 'smooth' })
+        else window.scrollBy({ top: shift, behavior: reduced ? 'instant' : 'smooth' })
+      }
     })
   }
 
@@ -596,6 +622,7 @@ export function RefListeningView({ part, practice = false, track = 'academic' })
         <p>{subtitle}</p>
       </div>
 
+      {!practice && audioId === 'booking' && <BookingQuestionFormats compare={compare} switchTask={switchTask} />}
       <RefAudioBar clip={clip} />
 
       <div

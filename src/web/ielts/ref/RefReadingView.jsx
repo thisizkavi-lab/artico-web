@@ -181,6 +181,10 @@ export function RefReadingView({ part, practice = false, track = 'academic' }) {
               ? 'Read each claim carefully. Is it supported, contradicted or left open by the notice?'
               : intro}
         </p>
+        {!practice && <button type="button" className="text-link part-mobile-jump"
+          onClick={() => focusCenter(panelRef.current)}>
+          Go to the question <IconArrowDown size={16} />
+        </button>}
       </header>
 
       <div className="reading-layout spread" data-verdict={verdict}>

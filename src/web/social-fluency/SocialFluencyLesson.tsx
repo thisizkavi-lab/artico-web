@@ -26,6 +26,7 @@ import { stopSpeech } from './lib/speech';
 import { markPracticed, markVisited, setLastLesson } from './lib/store';
 import { StudyLessonView } from './components/StudyLessonView';
 import { PracticeLessonView } from './components/PracticeLessonView';
+import { preloadLessonStages } from './components/study/PhrasesInActionPlayer';
 import { PragmaticPrototypeBar } from './components/PragmaticPrototypeBar';
 import { AlertIcon, GlyphSvg } from './components/Icons';
 import LessonModeSwitch, { lessonModeLabel } from '../LessonModeSwitch';
@@ -125,12 +126,17 @@ function SocialFluencyLesson({
     setLoading(!cached);
     setError(null);
 
+    if (cached && mode === 'study') {
+      preloadLessonStages(cached);
+    }
+
     void fetchLesson(lessonNumber)
       .then((data) => {
         if (cancelled) return;
         setActiveLesson(data);
         setLoading(false);
         setLastLesson(data.lessonNumber);
+        if (mode === 'study') preloadLessonStages(data);
       })
       .catch((err: unknown) => {
         if (cancelled) return;

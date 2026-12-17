@@ -4,6 +4,7 @@ import { LanguageSelector, useLanguage } from './Language'
 import { Component, lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Button, Icon } from './components'
 import ProfileDialog, { Account, ProfilePortrait, usePreferences } from './ProfileDialog'
+import OnboardingModal from './OnboardingModal'
 import FloatingClock from './floating-clock/FloatingClock'
 import { ORIENTATION_RESPONSE_KEY } from './orientationProfile'
 import { effectiveProfileAvatar } from './profileIdentity'
@@ -133,7 +134,7 @@ class LearningBoundary extends Component {
 export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const { Home, Courses, Progress, PracticeLibrary, Saved } = screens
   const { t, language, activeLanguage } = useLanguage()
-  const { enabled: accountsEnabled, canStudySocial, canStudyApplication } = useAccount()
+  const { enabled: accountsEnabled, canStudySocial, canStudyApplication, notice: accountNotice } = useAccount()
   const mainRef = useRef(null)
   const pendingScroll = useRef(null)
   const vocabularyPositions = useRef({})
@@ -524,6 +525,9 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       {modal && (
         <ProfileDialog preferences={preferences} storageAvailable={storageAvailable} orientationAnswers={orientationAnswers}
           onClose={() => setModal(false)} />
+      )}
+      {!isArticoIOS && !preferences.onboardingDone && !accountNotice && (
+        <OnboardingModal preferences={preferences} />
       )}
     </div>
   )

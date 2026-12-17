@@ -3,6 +3,8 @@ import type { Stage3DWorldProps } from '../stage3d/Stage3DWorld';
 import Toon2DCompareStage, { type CompareViewMode } from '../toon2d/Toon2DCompareStage';
 import Toon2DStage from '../toon2d/Toon2DStage';
 import { resolveInkStaging } from '../ink/direction';
+import InkStage, { preloadTiming } from '../ink/InkStage';
+import { preloadStagingArt } from '../ink/stage';
 import LittlePrinceStage from './LittlePrinceStage';
 import StudioShotPackStage from './StudioShotPackStage';
 
@@ -10,8 +12,16 @@ interface StudioRegistry {
   scenes?: Record<string, unknown>;
 }
 
-const InkStage = React.lazy(() => import('../ink/InkStage'));
 type StageOverride = 'compare' | 'rm2d' | 'ted2d' | 'toon2d' | 'legacy' | 'drawn' | 'drawn-seated' | null;
+
+export function preloadInkStageBlock(blockId: string): void {
+  const override = readStageOverride();
+  if (override !== 'drawn' && override !== 'drawn-seated') return;
+  const stagingId = resolveInkStaging(blockId, override);
+  if (!stagingId) return;
+  preloadStagingArt(stagingId);
+  void preloadTiming(blockId).catch(() => {});
+}
 
 const REGISTRY_URL = `${import.meta.env?.BASE_URL ?? '/'}little-prince-studio/index.json`;
 let cachedRegistryPromise: Promise<Set<string>> | null = null;
@@ -64,8 +74,13 @@ export const HybridLittlePrinceStage: React.FC<Stage3DWorldProps> = (props) => {
     };
   }, []);
 
+  const inkStaging = (override === 'drawn' || override === 'drawn-seated')
+    ? resolveInkStaging(blockId, override)
+    : null;
+
   useEffect(() => {
     if (
+      inkStaging ||
       override === 'compare' ||
       override === 'rm2d' ||
       override === 'ted2d' ||
@@ -85,11 +100,8 @@ export const HybridLittlePrinceStage: React.FC<Stage3DWorldProps> = (props) => {
     return () => {
       cancelled = true;
     };
-  }, [blockId, override]);
+  }, [blockId, override, inkStaging]);
 
-  const inkStaging = (override === 'drawn' || override === 'drawn-seated')
-    ? resolveInkStaging(blockId, override)
-    : null;
   if (inkStaging) {
     return (
       <InkStage

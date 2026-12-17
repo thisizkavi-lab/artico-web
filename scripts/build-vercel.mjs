@@ -82,9 +82,10 @@ const ALLOWED_PUBLIC_DIRS = [
   'assets/illustrations',
   'assets/landing',
   'assets/vocabulary',
-  // Level Zero free audio
+  // Level Zero free audio & first-time onboarding voice previews
   'audio/alphabet',
   'audio/ipa-words-ga',
+  'audio/onboarding',
   'audio/segments',
   'audio/tongue-twisters',
   // Shared ambient beds (subtle background noise, no speech)

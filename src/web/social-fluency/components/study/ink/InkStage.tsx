@@ -5,7 +5,7 @@ import type { ActorScreenAnchor3D, Stage3DWorldProps } from '../stage3d/Stage3DW
 import LittlePrinceStage from '../little-prince/LittlePrinceStage';
 import StudioShotPackStage from '../little-prince/StudioShotPackStage';
 import { evaluateStaging, mouthAt, STAGINGS, type StagingId, type Track } from './direction';
-import { loadArtForStaging, paint } from './stage';
+import { getCachedArtForStaging, loadArtForStaging, paint } from './stage';
 import { isFreeInkBlock, isProtectedMode } from '../../../../account/accessPolicy.js';
 
 type Props = Stage3DWorldProps & {
@@ -14,10 +14,11 @@ type Props = Stage3DWorldProps & {
 };
 type Pack = { turns: Record<string, Track> };
 
-async function timing(blockId: string, signal: AbortSignal): Promise<Pack> {
+const timingCache = new Map<string, Promise<Pack>>();
+
+async function fetchTimingRaw(blockId: string): Promise<Pack> {
   if (isProtectedMode() && !isFreeInkBlock(blockId)) {
     const gated = await fetch(`/api/artico/content/ink-timing/${encodeURIComponent(blockId)}`, {
-      signal,
       credentials: 'same-origin',
     });
     if (gated.ok) return gated.json();
@@ -26,15 +27,26 @@ async function timing(blockId: string, signal: AbortSignal): Promise<Pack> {
   const prefix = import.meta.env?.BASE_URL ?? '/';
   if (isPragmaticProtoEnabled()) {
     const protoUrl = `${prefix}ink-stage/timings-proto/${blockId}.json?v=pass2`;
-    const protoRes = await fetch(protoUrl, { signal });
+    const protoRes = await fetch(protoUrl);
     if (protoRes.ok) return protoRes.json();
   }
   const localUrl = `${prefix}ink-stage/timings/${blockId}.json`;
-  const primary = await fetch(localUrl, { signal });
+  const primary = await fetch(localUrl);
   if (primary.ok) return primary.json();
-  const studioFallback = await fetch(`${prefix}little-prince-studio/${blockId}/shotpack.json`, { signal });
+  const studioFallback = await fetch(`${prefix}little-prince-studio/${blockId}/shotpack.json`);
   if (!studioFallback.ok) throw new Error('Missing timing for ' + blockId);
   return studioFallback.json();
+}
+
+export function preloadTiming(blockId: string): Promise<Pack> {
+  const cached = timingCache.get(blockId);
+  if (cached) return cached;
+  const req = fetchTimingRaw(blockId).catch((err) => {
+    timingCache.delete(blockId);
+    throw err;
+  });
+  timingCache.set(blockId, req);
+  return req;
 }
 
 export default function InkStage(props: Props) {
@@ -44,7 +56,9 @@ export default function InkStage(props: Props) {
   const latest = useRef(props);
   const canvas = useRef<HTMLCanvasElement>(null);
   const refresh = useRef<() => void>(() => {});
-  const [state, setState] = useState<'loading' | 'ready' | 'fallback'>('loading');
+  const [state, setState] = useState<'loading' | 'ready' | 'fallback'>(() =>
+    getCachedArtForStaging(stagingId) ? 'ready' : 'loading'
+  );
 
   useEffect(() => {
     latest.current = props;
@@ -74,7 +88,20 @@ export default function InkStage(props: Props) {
       refresh.current();
     });
 
-    Promise.all([loadArtForStaging(stagingId), timing(blockId, controller.signal)]).then(([art, pack]) => {
+    // Start timing fetch in parallel, but paint the resting scene IMMEDIATELY once art decodes!
+    let pack: Pack = { turns: {} };
+    void preloadTiming(blockId)
+      .then((loaded) => {
+        if (controller.signal.aborted) return;
+        pack = loaded;
+        exposure = '';
+        refresh.current();
+      })
+      .catch(() => {
+        /* resting frame and fallback visemes remain usable even without timing JSON */
+      });
+
+    const mountWithArt = (art: Awaited<ReturnType<typeof loadArtForStaging>>) => {
       if (controller.signal.aborted) return;
       function draw() {
         frame = 0;
@@ -167,9 +194,18 @@ export default function InkStage(props: Props) {
       measure();
       setState('ready');
       onReadyChange?.(true);
-    }).catch(() => {
-      if (!controller.signal.aborted) setState('fallback');
-    });
+    };
+
+    const syncArt = getCachedArtForStaging(stagingId);
+    if (syncArt) {
+      mountWithArt(syncArt);
+    } else {
+      loadArtForStaging(stagingId)
+        .then(mountWithArt)
+        .catch(() => {
+          if (!controller.signal.aborted) setState('fallback');
+        });
+    }
     return () => {
       controller.abort();
       cancelAnimationFrame(frame);

@@ -1398,6 +1398,9 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
       onEnd: () => {
         setPlayingLineId((prev) => (prev === lineId ? null : prev));
       },
+      onError: () => {
+        setPlayingLineId((prev) => (prev === lineId ? null : prev));
+      },
     });
   };
 
@@ -1518,10 +1521,16 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
                                       )}
                                     </span>
                                     <span
-                                      className="ar-spatial-speaker"
+                                      className={`ar-spatial-speaker${isLinePlaying ? ' is-animating' : ''}`}
                                       aria-hidden="true"
                                     >
-                                      <GlyphSvg name="speaker" size={14} />
+                                      {isLinePlaying ? (
+                                        <span className="ar-sound-wave">
+                                          <i /><i /><i />
+                                        </span>
+                                      ) : (
+                                        <GlyphSvg name="speaker" size={14} />
+                                      )}
                                     </span>
                                   </button>
                                 </div>
@@ -1640,8 +1649,14 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
                     {line.en}
                   </span>
                   {lineTag && <span className="ar-imsg-tag">{lineTag}</span>}
-                  <span className="ar-imsg-speaker" aria-hidden="true">
-                    <GlyphSvg name="speaker" size={14} />
+                  <span className={`ar-imsg-speaker${isLinePlaying ? ' is-animating' : ''}`} aria-hidden="true">
+                    {isLinePlaying ? (
+                      <span className="ar-sound-wave">
+                        <i /><i /><i />
+                      </span>
+                    ) : (
+                      <GlyphSvg name="speaker" size={14} />
+                    )}
                   </span>
                 </button>
                 {lineMeaning && (

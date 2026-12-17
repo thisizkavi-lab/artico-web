@@ -1,4 +1,5 @@
 import { useCallback, useSyncExternalStore } from 'react';
+import { learnerStorage } from './account/learnerStorage.js';
 
 export type VoiceGender = 'female' | 'male';
 
@@ -38,7 +39,7 @@ export function getLearnerVoiceGender(): VoiceGender {
   if (typeof window === 'undefined') return 'female';
   if (sessionVoice) return sessionVoice;
   try {
-    const raw = window.localStorage.getItem(PREFS_STORAGE_KEY);
+    const raw = learnerStorage(window.localStorage).getItem(PREFS_STORAGE_KEY);
     if (!raw) return 'female';
     const parsed = JSON.parse(raw) as { voiceGender?: unknown };
     return isVoiceGender(parsed?.voiceGender) ? parsed.voiceGender : 'female';
@@ -51,10 +52,11 @@ export function setLearnerVoiceGender(gender: VoiceGender): void {
   if (typeof window === 'undefined' || !isVoiceGender(gender)) return;
   let persistent = false;
   try {
-    const raw = window.localStorage.getItem(PREFS_STORAGE_KEY);
+    const store = learnerStorage(window.localStorage);
+    const raw = store.getItem(PREFS_STORAGE_KEY);
     const prev = raw ? (JSON.parse(raw) as Record<string, unknown>) : {};
     if (prev.voiceGender === gender && !sessionVoice) return;
-    window.localStorage.setItem(
+    store.setItem(
       PREFS_STORAGE_KEY,
       JSON.stringify({ ...prev, voiceGender: gender })
     );

@@ -14,7 +14,7 @@ import './profile-dialog.css'
 const key = 'artico.preferences.v1'
 const themes = { paper: 'Paper', mist: 'Mist', sage: 'Sage', ink: 'Ink', sand: 'Sand', lilac: 'Lilac' }
 const voices = { female: 'Female', male: 'Male' }
-const defaultSettings = { name: '', avatar: '', handle: '', learningRole: '', theme: 'paper', reduceMotion: false, voiceGender: 'female' }
+const defaultSettings = { name: '', avatar: '', handle: '', learningRole: '', theme: 'paper', reduceMotion: false, voiceGender: 'female', onboardingDone: false }
 
 function readPreferences() {
   try {
@@ -27,6 +27,7 @@ function readPreferences() {
       learningRole: normalizeLearningRole(saved?.learningRole),
       reduceMotion: saved?.reduceMotion === true,
       voiceGender: getLearnerVoiceGender(),
+      onboardingDone: saved?.onboardingDone === true,
     }
   } catch {
     return defaultSettings

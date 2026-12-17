@@ -1,0 +1,430 @@
+.ob-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1250;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(16, 22, 34, 0.48);
+  backdrop-filter: blur(5px);
+  animation: obFadeIn 0.2s ease-out;
+}
+
+@keyframes obFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.ob-card {
+  width: min(500px, 100%);
+  max-height: min(92vh, 720px);
+  overflow-y: auto;
+  border-radius: 22px;
+  background: var(--ui-sheet, #ffffff);
+  color: var(--ui-copy, #141c2f);
+  border: 1px solid var(--ui-rule, rgba(20, 28, 47, 0.12));
+  box-shadow: 0 24px 64px rgba(15, 22, 38, 0.24);
+  padding: 26px 26px 24px;
+  transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease;
+}
+
+.ob-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.ob-wordmark {
+  font-size: 20px;
+}
+
+.ob-progress {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ob-seg {
+  width: 24px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--ui-rule, rgba(20, 28, 47, 0.14));
+  transition: background-color 0.2s ease, width 0.2s ease;
+}
+
+.ob-seg.is-done {
+  background: #2f855a;
+}
+
+.ob-seg.is-current {
+  width: 34px;
+  background: var(--ui-link, #2350c4);
+}
+
+.ob-body h2 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ui-copy, #141c2f);
+}
+
+.ob-sub {
+  margin: 0 0 18px;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--ui-muted, #5d677b);
+}
+
+/* Step 1: Language Cards */
+.ob-lang-grid {
+  display: grid;
+  gap: 9px;
+}
+
+.ob-lang-btn {
+  appearance: none;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 15px;
+  border-radius: 14px;
+  border: 1.5px solid var(--ui-rule, rgba(20, 28, 47, 0.12));
+  background: var(--ui-raised, #faf8f4);
+  color: var(--ui-copy, #141c2f);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.14s ease, background-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.ob-lang-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--ui-link, #2350c4);
+}
+
+.ob-lang-btn.is-selected {
+  border-color: var(--ui-link, #2350c4);
+  background: var(--ui-selected, #edf3ff);
+  box-shadow: 0 4px 14px rgba(35, 80, 196, 0.12);
+}
+
+.ob-lang-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ob-lang-copy strong {
+  font-size: 15.5px;
+  font-weight: 650;
+}
+
+.ob-lang-copy small {
+  font-size: 12.5px;
+  color: var(--ui-muted, #5d677b);
+}
+
+.ob-check {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.5px solid var(--ui-rule, rgba(20, 28, 47, 0.2));
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #ffffff;
+}
+
+.ob-lang-btn.is-selected .ob-check {
+  background: var(--ui-link, #2350c4);
+  border-color: var(--ui-link, #2350c4);
+}
+
+/* Step 2: Voice Cards */
+.ob-voice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ob-voice-card {
+  appearance: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 18px 14px 16px;
+  border-radius: 16px;
+  border: 1.5px solid var(--ui-rule, rgba(20, 28, 47, 0.13));
+  background: var(--ui-raised, #faf8f4);
+  color: var(--ui-copy, #141c2f);
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ob-voice-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--ui-link, #2350c4);
+}
+
+.ob-voice-card.is-selected {
+  border-color: var(--ui-link, #2350c4);
+  background: var(--ui-selected, #edf3ff);
+  box-shadow: 0 6px 18px rgba(35, 80, 196, 0.14);
+}
+
+.ob-voice-avatar {
+  display: grid;
+  place-items: center;
+}
+
+.ob-voice-title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.ob-voice-sub {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--ui-muted, #5d677b);
+  min-height: 32px;
+}
+
+.ob-voice-pill {
+  margin-top: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 650;
+  background: var(--ui-sheet, #ffffff);
+  color: var(--ui-link, #2350c4);
+  border: 1px solid var(--ui-rule, rgba(35, 80, 196, 0.22));
+}
+
+.ob-voice-pill.is-playing {
+  background: var(--ui-link, #2350c4);
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.ob-wave {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  width: 14px;
+  height: 14px;
+  justify-content: center;
+}
+
+.ob-wave i {
+  display: block;
+  width: 2.2px;
+  height: 12px;
+  border-radius: 99px;
+  background: currentColor;
+  transform-origin: center bottom;
+  animation: obWavePulse 0.72s ease-in-out infinite;
+}
+
+.ob-wave i:nth-child(2) { animation-delay: 0.16s; }
+.ob-wave i:nth-child(3) { animation-delay: 0.32s; }
+
+@keyframes obWavePulse {
+  0%, 100% { transform: scaleY(0.32); opacity: 0.72; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+
+/* Step 3: Theme Cards */
+.ob-theme-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ob-theme-card {
+  appearance: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 9px;
+  border-radius: 14px;
+  border: 1.5px solid var(--ui-rule, rgba(20, 28, 47, 0.13));
+  background: var(--ui-raised, #faf8f4);
+  color: var(--ui-copy, #141c2f);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.ob-theme-card:hover {
+  transform: translateY(-1.5px);
+  border-color: var(--ui-link, #2350c4);
+}
+
+.ob-theme-card.is-selected {
+  border-color: var(--ui-link, #2350c4);
+  box-shadow: 0 0 0 2px rgba(35, 80, 196, 0.18);
+}
+
+.ob-theme-preview {
+  display: block;
+  width: 100%;
+  height: 58px;
+  padding: 8px;
+  border-radius: 9px;
+  border: 1px solid rgba(20, 28, 47, 0.08);
+}
+
+.ob-theme-mini-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  height: 100%;
+  padding: 7px 8px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.ob-theme-mini-sheet i {
+  display: block;
+  height: 4px;
+  border-radius: 99px;
+}
+
+.ob-theme-mini-sheet b {
+  display: block;
+  width: 24px;
+  height: 6px;
+  border-radius: 99px;
+  margin-top: auto;
+}
+
+.ob-theme-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 0 2px;
+  font-size: 12.5px;
+}
+
+.ob-theme-foot strong {
+  font-weight: 620;
+}
+
+/* Step 4: All Set */
+.ob-done-body {
+  text-align: center;
+}
+
+.ob-done-badge {
+  width: 54px;
+  height: 54px;
+  margin: 4px auto 14px;
+  border-radius: 50%;
+  background: #e6f6ed;
+  color: #1f7a4c;
+  display: grid;
+  place-items: center;
+}
+
+.ob-summary {
+  margin: 0 0 18px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--ui-raised, #faf8f4);
+  border: 1px solid var(--ui-rule, rgba(20, 28, 47, 0.1));
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  text-align: left;
+}
+
+.ob-summary dt {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ui-muted, #5d677b);
+  margin-bottom: 2px;
+}
+
+.ob-summary dd {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--ui-copy, #141c2f);
+}
+
+/* Footer Actions */
+.ob-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.ob-primary {
+  appearance: none;
+  min-height: 44px;
+  padding: 0 22px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--ui-link, #2350c4);
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: opacity 0.14s ease, transform 0.12s ease;
+}
+
+.ob-primary:hover:not(:disabled) {
+  opacity: 0.94;
+  transform: translateY(-1px);
+}
+
+.ob-primary:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.ob-secondary {
+  appearance: none;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--ui-rule, rgba(20, 28, 47, 0.16));
+  background: transparent;
+  color: var(--ui-copy, #141c2f);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ob-secondary:hover {
+  background: var(--ui-raised, rgba(20, 28, 47, 0.04));
+}
+
+@media (max-width: 520px) {
+  .ob-card {
+    padding: 20px 18px 18px;
+    border-radius: 18px;
+  }
+  .ob-voice-grid {
+    grid-template-columns: 1fr;
+  }
+  .ob-theme-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ob-summary {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}

@@ -47,9 +47,30 @@ const MissingStage = ({ onLoadError }: Stage3DWorldProps) => {
   useEffect(() => { onLoadError?.(); }, [onLoadError]);
   return null;
 };
+const loadHybridStage = () => import('./little-prince/HybridLittlePrinceStage');
 const LazyLittlePrinceStage = React.lazy(() =>
-  import('./little-prince/HybridLittlePrinceStage').catch(() => ({ default: MissingStage }))
+  loadHybridStage().catch(() => ({ default: MissingStage }))
 );
+
+export function preloadLessonStages(lesson?: LessonData): void {
+  if (!lesson?.sections?.length) return;
+  const blockIds: string[] = [];
+  for (const sec of lesson.sections) {
+    for (const blk of sec.blocks || []) {
+      if (blk.kind === 'conversation' && blk.mode !== 'email-thread' && !isTextMessageScene(blk.id)) {
+        blockIds.push(blk.id);
+      }
+    }
+  }
+  if (!blockIds.length) return;
+  void loadHybridStage()
+    .then((mod) => {
+      for (const id of blockIds.slice(0, 3)) {
+        mod.preloadInkStageBlock?.(id);
+      }
+    })
+    .catch(() => {});
+}
 
 export interface PhrasesInActionPlayerProps {
   block: ConversationCardBlock;
@@ -179,7 +200,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   const syncBarRef = useRef<HTMLSpanElement>(null);
   const playButtonRef = useRef<HTMLButtonElement>(null);
   const ringRef = useRef<SVGCircleElement>(null);
-  const [mount3DStage, setMount3DStage] = useState(false);
+  const [mount3DStage, setMount3DStage] = useState(() => !isTextMessageScene(block.id) && exampleIndex < 2);
   const [stageReady, setStageReady] = useState(false);
   const [stageUnavailable, setStageUnavailable] = useState(false);
   const handleStageReady = useCallback((ready: boolean) => {
@@ -240,35 +261,26 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   useEffect(() => {
     const scene = sceneWorldRef.current;
     if (textMessage || !scene) return;
-    if (typeof IntersectionObserver === 'undefined') {
+    // Mount the first two spoken conversations immediately so they paint without any scroll/timer delay.
+    if (typeof IntersectionObserver === 'undefined' || (typeof exampleIndex === 'number' && exampleIndex < 2)) {
       setMount3DStage(true);
       return;
     }
 
-    // Skip scenes that pass straight through the preload zone on a long scroll.
-    // The transcript and playback stay available throughout preparation.
-    let timer: number | undefined;
-    const prepareStage = () => {
-      if (isRecordedSpeechStarting()) {
-        timer = window.setTimeout(prepareStage, 80);
-        return;
-      }
-      observer.disconnect();
-      setMount3DStage(true);
-    };
     const observer = new IntersectionObserver(([entry]) => {
-      window.clearTimeout(timer);
-      if (entry?.isIntersecting) timer = window.setTimeout(prepareStage, 80);
+      if (entry?.isIntersecting) {
+        observer.disconnect();
+        setMount3DStage(true);
+      }
     }, {
       root: scene.closest('main'),
-      rootMargin: isArticoIOS ? '480px 0px' : '900px 0px',
+      rootMargin: isArticoIOS ? '600px 0px' : '1600px 0px',
     });
     observer.observe(scene);
     return () => {
       observer.disconnect();
-      window.clearTimeout(timer);
     };
-  }, [block.id, textMessage]);
+  }, [block.id, textMessage, exampleIndex]);
 
   const playSessionRef = useRef<number>(0);
   const advanceTimerRef = useRef<number | null>(null);

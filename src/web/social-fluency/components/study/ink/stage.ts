@@ -3,16 +3,60 @@ import { STAGINGS, type Beat, type CallSurface, type Room, type SplitCallConfig,
 
 const base = import.meta.env?.BASE_URL ?? '/';
 
-async function decodeFiles(files: readonly string[]): Promise<Art> {
-  return Object.fromEntries(await Promise.all(files.map(async name => {
+const decodedImageCache = new Map<string, Promise<HTMLImageElement>>();
+const syncImageCache = new Map<string, HTMLImageElement>();
+
+function loadDecodedImage(name: string): Promise<HTMLImageElement> {
+  const cached = decodedImageCache.get(name);
+  if (cached) return cached;
+  const promise = (async () => {
     const img = new Image();
+    img.decoding = 'async';
+    try {
+      (img as HTMLImageElement & { fetchPriority?: string }).fetchPriority = 'high';
+    } catch { /* unsupported browser */ }
     img.src = base + 'ink-stage/' + name + '.webp';
     await img.decode();
+    syncImageCache.set(name, img);
+    return img;
+  })().catch((err) => {
+    decodedImageCache.delete(name);
+    throw err;
+  });
+  decodedImageCache.set(name, promise);
+  return promise;
+}
+
+async function decodeFiles(files: readonly string[]): Promise<Art> {
+  return Object.fromEntries(await Promise.all(files.map(async (name) => {
+    const img = await loadDecodedImage(name);
     return [name, img] as const;
   })));
 }
 
+export function getCachedArtForStaging(stagingId: StagingId): Art | null {
+  const files = STAGINGS[stagingId]?.atlases;
+  if (!files) return null;
+  const out: Art = {};
+  for (const name of files) {
+    const img = syncImageCache.get(name);
+    if (!img) return null;
+    out[name] = img;
+  }
+  return out;
+}
+
+export function preloadStagingArt(stagingId: StagingId): void {
+  const files = STAGINGS[stagingId]?.atlases;
+  if (!files) return;
+  for (const name of files) {
+    void loadDecodedImage(name).catch(() => {});
+  }
+}
+
 export async function loadArtForStaging(stagingId: StagingId): Promise<Art> {
+  const sync = getCachedArtForStaging(stagingId);
+  if (sync) return sync;
   return decodeFiles(STAGINGS[stagingId].atlases);
 }
 

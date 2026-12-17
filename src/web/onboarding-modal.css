@@ -362,6 +362,96 @@
   color: var(--ui-copy, #141c2f);
 }
 
+/* Recommended Orientation Handoff Card on Step 4 */
+.ob-orientation-next {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 15px;
+  text-align: left;
+  background: color-mix(in srgb, var(--ui-link, #2350c4) 6%, var(--ui-raised, #faf8f4));
+  border: 1px solid color-mix(in srgb, var(--ui-link, #2350c4) 22%, var(--ui-rule, rgba(20, 28, 47, 0.12)));
+}
+
+.ob-orientation-next .ah-desk-art {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  background: #e4f1e9;
+}
+
+.ob-orientation-next .ah-desk-art svg {
+  width: 30px;
+  height: 30px;
+  display: block;
+}
+
+.ob-orientation-copy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ob-orientation-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--ui-link, #2350c4);
+}
+
+.ob-orientation-copy strong {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ui-copy, #141c2f);
+}
+
+.ob-orientation-copy p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  line-height: 1.48;
+  color: var(--ui-muted, #5d677b);
+}
+
+.ob-skip-home {
+  appearance: none;
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ui-muted, #5d677b);
+  font-size: 13px;
+  font-weight: 560;
+  cursor: pointer;
+  transition: color 0.14s ease, background-color 0.14s ease;
+}
+
+.ob-skip-home:hover {
+  color: var(--ui-copy, #141c2f);
+  background: var(--ui-raised, rgba(20, 28, 47, 0.04));
+}
+
+.aw-app[data-theme="ink"] .ob-done-badge {
+  background: rgba(52, 168, 108, 0.18);
+  color: #7ee0ab;
+}
+
+.aw-app[data-theme="ink"] .ob-orientation-next {
+  background: rgba(107, 156, 255, 0.10);
+  border-color: rgba(107, 156, 255, 0.28);
+}
+
+.aw-app[data-theme="ink"] .ob-orientation-next .ah-desk-art {
+  background: #374f48;
+}
+
 /* Footer Actions */
 .ob-actions {
   display: flex;

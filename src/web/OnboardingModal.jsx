@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLanguage } from './Language'
 import { PersonAvatar } from './social-fluency/components/PersonAvatar'
+import HomeDeskArtwork from './HomeDeskArtwork'
 import Glyph from './Glyph'
 import './onboarding-modal.css'
 
@@ -44,6 +45,11 @@ const COPY = {
     summaryLang: 'Language',
     summaryVoice: 'Primary voice',
     summaryTheme: 'Theme',
+    nextStepLabel: 'Recommended first step',
+    orientationTitle: 'Start with Orientation',
+    orientationSub: 'Take a 2-minute tour of how artico works and find your best starting point.',
+    startOrientation: 'Start Orientation',
+    exploreHome: 'Or explore Home first',
     back: 'Back',
     next: 'Continue',
     finish: 'Start learning',
@@ -68,6 +74,11 @@ const COPY = {
     summaryLang: '解説言語',
     summaryVoice: 'メイン音声',
     summaryTheme: 'テーマ',
+    nextStepLabel: 'はじめての方におすすめ',
+    orientationTitle: 'まずはオリエンテーションから',
+    orientationSub: 'artico の進め方と、あなたに合ったスタート地点を2分で確認しましょう。',
+    startOrientation: 'オリエンテーションをはじめる',
+    exploreHome: 'またはホームを先に見る',
     back: '戻る',
     next: '次へ',
     finish: '学習をはじめる',
@@ -92,6 +103,11 @@ const COPY = {
     summaryLang: 'भाषा',
     summaryVoice: 'मुख्य आवाज',
     summaryTheme: 'थिम',
+    nextStepLabel: 'पहिलोपटकको लागि सिफारिस',
+    orientationTitle: 'ओरिएन्टेसनबाट सुरु गर्नुहोस्',
+    orientationSub: 'artico कसरी काम गर्छ र तपाईंको सही सुरुवात कहाँबाट गर्ने २ मिनेटमा बुझ्नुहोस्।',
+    startOrientation: 'ओरिएन्टेसन सुरु गर्नुहोस्',
+    exploreHome: 'वा पहिले होम हेर्नुहोस्',
     back: 'पछाडि',
     next: 'अगाडि बढ्नुहोस्',
     finish: 'सिक्न सुरु गर्नुहोस्',
@@ -116,6 +132,11 @@ const COPY = {
     summaryLang: '讲解语言',
     summaryVoice: '主讲声音',
     summaryTheme: '界面主题',
+    nextStepLabel: '新用户推荐第一步',
+    orientationTitle: '从入门导览开始',
+    orientationSub: '花 2 分钟了解 artico 的学习方式，并找到最适合你的起点。',
+    startOrientation: '开始入门导览',
+    exploreHome: '或先逛逛主页',
     back: '上一步',
     next: '继续',
     finish: '开始学习',
@@ -140,6 +161,11 @@ const COPY = {
     summaryLang: '설명 언어',
     summaryVoice: '기본 음성',
     summaryTheme: '테마',
+    nextStepLabel: '첫 방문 추천 단계',
+    orientationTitle: '오리엔테이션부터 시작해요',
+    orientationSub: 'artico 학습 방식과 나에게 맞는 시작 지점을 2분 만에 살펴보세요.',
+    startOrientation: '오리엔테이션 시작하기',
+    exploreHome: '또는 홈 먼저 둘러보기',
     back: '이전',
     next: '계속하기',
     finish: '학습 시작하기',
@@ -159,7 +185,12 @@ const VoiceWaveIcon = ({ playing }) =>
     </svg>
   )
 
-export default function OnboardingModal({ preferences }) {
+export default function OnboardingModal({
+  preferences,
+  suggestOrientation = false,
+  alreadyOnOrientation = false,
+  onComplete,
+}) {
   const { activeLanguage, setLanguage, setSupportLanguage } = useLanguage()
   const [step, setStep] = useState(1) // 1=language, 2=voice, 3=theme, 4=all set
   const [chosenLang, setChosenLang] = useState(null) // null until user picks in step 1 (shows English prompt neutrally first)
@@ -219,12 +250,13 @@ export default function OnboardingModal({ preferences }) {
     setStep(nextStep)
   }
 
-  const finish = () => {
+  const finish = (startOrientation = false) => {
     stopPreview()
     if (!chosenLang) {
       setLanguage('en')
     }
     preferences.change({ voiceGender: chosenVoice, onboardingDone: true })
+    onComplete?.({ startOrientation })
   }
 
   const currentLangMeta = LANGUAGE_CHOICES.find((l) => l.id === (chosenLang || activeLanguage)) ?? LANGUAGE_CHOICES[0]
@@ -403,14 +435,37 @@ export default function OnboardingModal({ preferences }) {
                 <dd>{copy.themes[preferences.theme] || preferences.theme}</dd>
               </div>
             </dl>
+            {suggestOrientation && (
+              <div className="ob-orientation-next">
+                <HomeDeskArtwork kind="orientation" />
+                <div className="ob-orientation-copy">
+                  <span className="ob-orientation-eyebrow">{copy.nextStepLabel}</span>
+                  <strong>{copy.orientationTitle}</strong>
+                  <p>{copy.orientationSub}</p>
+                </div>
+              </div>
+            )}
             <div className="ob-actions">
               <button type="button" className="ob-secondary" onClick={() => goStep(3)}>
                 ← {copy.back}
               </button>
-              <button type="button" className="ob-primary" onClick={finish}>
-                {copy.finish} →
+              <button
+                type="button"
+                className="ob-primary"
+                onClick={() => finish(suggestOrientation)}
+              >
+                {suggestOrientation ? copy.startOrientation : copy.finish} →
               </button>
             </div>
+            {suggestOrientation && !alreadyOnOrientation && (
+              <button
+                type="button"
+                className="ob-skip-home"
+                onClick={() => finish(false)}
+              >
+                {copy.exploreHome}
+              </button>
+            )}
           </div>
         )}
       </div>

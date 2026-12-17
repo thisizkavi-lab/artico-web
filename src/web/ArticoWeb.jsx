@@ -152,6 +152,11 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const [learning, update] = useState(readLearning)
   const [storageAvailable, setStorageAvailable] = useState(true)
   const [modal, setModal] = useState(false)
+  const [onboardingPreview, setOnboardingPreview] = useState(() =>
+    typeof window !== 'undefined' &&
+    Boolean(window.location?.search) &&
+    new URLSearchParams(window.location.search).get('onboarding') === '1'
+  )
   const preferences = usePreferences()
   const accountPortrait = resolveAccountPortrait({
     avatar: preferences.avatar,
@@ -553,8 +558,29 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
         <ProfileDialog preferences={preferences} storageAvailable={storageAvailable} orientationAnswers={orientationAnswers}
           onClose={() => setModal(false)} />
       )}
-      {!isArticoIOS && !preferences.onboardingDone && !accountNotice && (
-        <OnboardingModal preferences={preferences} />
+      {!isArticoIOS && (!preferences.onboardingDone || onboardingPreview) && !accountNotice && (
+        <OnboardingModal
+          preferences={preferences}
+          suggestOrientation={
+            !orientationAnswers &&
+            !['lesson', 'vocabulary', 'application', 'other-half'].includes(route.page) &&
+            !(route.page === 'foundation' && route.id !== 'orientation')
+          }
+          alreadyOnOrientation={route.page === 'foundation' && route.id === 'orientation'}
+          onComplete={({ startOrientation }) => {
+            setOnboardingPreview(false)
+            if (typeof window !== 'undefined' && window.location?.href) {
+              const url = new URL(window.location.href)
+              if (url.searchParams.has('onboarding')) {
+                url.searchParams.delete('onboarding')
+                window.history.replaceState(null, '', url.toString())
+              }
+            }
+            if (startOrientation && !(route.page === 'foundation' && route.id === 'orientation')) {
+              window.location.hash = '#/foundation/orientation/study'
+            }
+          }}
+        />
       )}
     </div>
   )

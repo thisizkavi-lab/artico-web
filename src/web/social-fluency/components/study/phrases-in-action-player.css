@@ -9,10 +9,10 @@
   display: flex;
   flex-direction: column;
   gap: 0 !important;
-  background: #ffffff !important;
-  border: 1px solid var(--ar-study-line, #dce5f0) !important;
+  background: var(--ui-sheet, var(--surface, #ffffff)) !important;
+  border: 1px solid var(--ui-rule, var(--ar-study-line, #dce5f0)) !important;
   border-radius: 20px !important;
-  box-shadow: 0 6px 22px rgba(20, 34, 56, 0.05) !important;
+  box-shadow: 0 6px 22px color-mix(in srgb, var(--ui-copy, #142238) 6%, transparent) !important;
   padding: 0 !important;
   overflow: hidden !important;
   outline: none;
@@ -52,8 +52,8 @@
   margin: 0 !important;
   padding: 18px 22px 15px !important;
   border: 0 !important;
-  border-bottom: 1px solid rgba(30, 45, 64, 0.07) !important;
-  background: #ffffff !important;
+  border-bottom: 1px solid var(--ui-rule, rgba(30, 45, 64, 0.07)) !important;
+  background: var(--ui-sheet, var(--surface, #ffffff)) !important;
 }
 
 .pia-header-copy {
@@ -654,11 +654,11 @@
 .pia-clean-note {
   margin: 0;
   padding: 12px 22px 15px;
-  border-top: 1px solid rgba(30, 45, 64, 0.07);
-  background: #ffffff;
+  border-top: 1px solid var(--ui-rule, rgba(30, 45, 64, 0.07));
+  background: var(--ui-sheet, var(--surface, #ffffff));
   font-size: 13px;
   line-height: 1.55;
-  color: #5b6b7f;
+  color: var(--ui-muted, var(--muted, #5b6b7f));
 }
 
 /* ==========================================================================
@@ -761,12 +761,12 @@
 .ip-page .ar-page .pia-message-thread .pia-dialogue-turn {
   width:fit-content;max-width:85%;min-height:0;
   grid-template-columns:minmax(0,1fr) 18px;gap:3px 10px;
-  padding:12px 15px;border:1px solid #dce3e6!important;
-  border-radius:14px!important;background:#fff!important;
-  color:#1b2a3d;
+  padding:12px 15px;border:1px solid var(--ui-rule, #dce3e6)!important;
+  border-radius:14px!important;background:var(--ui-sheet, #fff)!important;
+  color:var(--ui-copy, #1b2a3d);
 }
 .pia-message-thread .pia-dialogue-turn[data-side=right] {
-  align-self:flex-end;background:#e7efff!important;border-bottom-right-radius:4px!important;
+  align-self:flex-end;background:var(--ui-selected, #e7efff)!important;border-bottom-right-radius:4px!important;
 }
 .pia-message-thread .pia-dialogue-turn[data-side=left] {
   align-self:flex-start;border-bottom-left-radius:4px!important;

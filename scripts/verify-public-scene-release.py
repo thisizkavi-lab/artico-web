@@ -22,7 +22,7 @@ def assert_caption(scene, turn):
     caption.wait_for()
     assert caption.get_attribute('id')=='line-'+turn['id']
     assert normal(caption.locator('.pia-caption-english').inner_text())==normal(turn['en'])
-    assert normal(caption.locator('.pia-caption-speaker').inner_text())==normal(turn['who'])
+    assert normal(caption.locator('.pia-caption-speaker').text_content() or '')==normal(turn['who'])
 
 def assert_painted_ink(scene, scene_id):
     stage=scene.locator(f'.pia-stage3d-mount.is-ready[data-ink-staging="{scene_id}"]')

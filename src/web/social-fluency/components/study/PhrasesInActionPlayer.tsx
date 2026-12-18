@@ -814,7 +814,6 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   );
 
   const captionId = `pia-caption-${block.id}`;
-  const captionDescription = `${captionId}-en${activeTurnMeaning ? ` ${captionId}-meaning` : ''}`;
   const renderTranscript = (messages = false) => (
     <div className={`pia-dialogue${messages ? ' pia-message-thread' : ''}`}
       aria-label={messages ? messagesLabel : undefined}>
@@ -999,20 +998,25 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
       {activeTurn && (
         <div className="pia-caption-dock">
+          {isSpeechActive && (
+            <span
+              ref={syncBarRef}
+              className="pia-caption-progress"
+              style={{ transform: 'scaleX(0.04)' }}
+              aria-hidden="true"
+            />
+          )}
           <button
             id={`line-${activeTurn.id}`}
             type="button"
             className={`pia-cinema-caption${isSpeechActive ? ' is-speaking-now' : ''}${highlightedLineId === activeTurn.id ? ' is-focused-line' : ''}`}
             data-speaker-side={activeTurn.side}
-            aria-labelledby={`${captionId}-replay ${captionId}-speaker`}
-            aria-describedby={captionDescription}
+            aria-labelledby={`${captionId}-speaker ${captionId}-en`}
+            aria-describedby={activeTurnMeaning ? `${captionId}-meaning` : undefined}
             {...warm(activeTurn.id, activeTurn.spokenText)}
             onClick={handleReplayCurrentLine}
           >
             <span className="pia-caption-speaker" id={`${captionId}-speaker`} lang="en">{activeTurn.who}</span>
-            <span className="pia-caption-replay" id={`${captionId}-replay`} lang={lang}>
-              <ReplayLineSvg /><span className="pia-caption-replay-copy">{replayLabel}</span>
-            </span>
             <span className="pia-caption-english" id={`${captionId}-en`} lang="en">
               {bubbleSentences.map((sentence, index) => (
                 <React.Fragment key={index}>
@@ -1028,12 +1032,21 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
                 {activeTurnMeaning}
               </span>
             )}
-            {isSpeechActive && (
-              <span ref={syncBarRef} className="pia-caption-progress"
-                style={{ transform: 'scaleX(0.04)' }} aria-hidden="true" />
-            )}
           </button>
-          {lineStepper}
+          <div className="pia-caption-controls">
+            <button
+              type="button"
+              className="pia-caption-replay"
+              id={`${captionId}-replay`}
+              lang={lang}
+              {...warm(activeTurn.id, activeTurn.spokenText)}
+              onClick={handleReplayCurrentLine}
+            >
+              <ReplayLineSvg />
+              <span className="pia-caption-replay-copy">{replayLabel}</span>
+            </button>
+            {lineStepper}
+          </div>
         </div>
       )}
 

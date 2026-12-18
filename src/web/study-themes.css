@@ -660,8 +660,12 @@
   color: var(--ui-muted) !important;
 }
 .aw-app.is-english-pilot .sfv5-page .ar-spatial-title { color: var(--ui-copy) !important; }
+.aw-app.is-english-pilot .sfv5-page .ar-page .ar-v3-conversation.pia-player,
 .aw-app.is-english-pilot .sfv5-page .ar-page .pia-clean-header {
   background: var(--ui-sheet) !important;
+  border-color: var(--ui-rule) !important;
+}
+.aw-app.is-english-pilot .sfv5-page .ar-page .pia-clean-header {
   border-bottom-color: var(--ui-rule) !important;
 }
 @media (max-width: 600px) {

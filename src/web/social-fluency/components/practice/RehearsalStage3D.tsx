@@ -100,11 +100,16 @@ const RehearsalStage3D: React.FC<RehearsalStage3DProps> = ({
     };
   }, [stageCanvasRef]);
 
-  // Preload optional forced-aligned phoneme track where publicly available (avoids 404 noise on gated chapters)
+  // Preload optional forced-aligned phoneme track where accessible (avoids 401/404 noise for guests on gated chapters)
   useEffect(() => {
     let alive = true;
     timingsRef.current = {};
-    if (isProtectedMode() && !isFreeInkBlock(scene.id)) {
+    if (
+      isProtectedMode() &&
+      !isFreeInkBlock(scene.id) &&
+      typeof document !== 'undefined' &&
+      document.documentElement?.dataset?.articoSocialAccess !== 'open'
+    ) {
       return () => {
         alive = false;
       };

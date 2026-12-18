@@ -9,6 +9,7 @@ import {
   setOAuthCookie,
   setSessionCookie,
 } from './_lib/session.js'
+import { buildProxyResponse } from './_lib/proxy.js'
 
 function getEnv() {
   const supabaseUrl = (process.env.ARTICO_SUPABASE_URL || '').replace(/\/$/, '')
@@ -316,15 +317,7 @@ async function handleRequest(request) {
         headers: buildEdgeHeaders(env, session.access_token),
         redirect: 'manual',
       })
-      const resHeaders = new Headers(cookieHeaders)
-      for (const h of ['content-type', 'content-length', 'cache-control', 'location', 'x-content-type-options']) {
-        const val = upstream.headers.get(h)
-        if (val) resHeaders.set(h, val)
-      }
-      if (upstream.status >= 300 && upstream.status < 400 && resHeaders.has('location')) {
-        return new Response(null, { status: upstream.status, headers: resHeaders })
-      }
-      return new Response(upstream.body, { status: upstream.status, headers: resHeaders })
+      return buildProxyResponse(upstream, cookieHeaders, request.headers.get('range'))
     }
 
     return jsonResponse(404, { error: 'not_found' }, cookieHeaders)

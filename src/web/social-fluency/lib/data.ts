@@ -79,7 +79,10 @@ async function fetchJsonWithRetry<T>(
     }
 
     try {
-      const res = await fetch(url, attempt > 0 ? { cache: 'reload' } : undefined);
+      const init: RequestInit = {};
+      if (url.startsWith('/api/')) init.credentials = 'same-origin';
+      if (attempt > 0) init.cache = 'reload';
+      const res = await fetch(url, Object.keys(init).length > 0 ? init : undefined);
       if (!res.ok) {
         throw new Error(`Could not load ${label} (HTTP ${res.status})`);
       }

@@ -10,6 +10,14 @@ import {
   setSessionCookie,
 } from './_lib/session.js'
 import { buildProxyResponse } from './_lib/proxy.js'
+import {
+  buildGoogleAuthorizeUrl,
+  canUseDirectGoogleOAuth,
+  createOAuthNoncePair,
+  createOAuthState,
+  exchangeGoogleCodeForSupabaseSession,
+  verifyOAuthState,
+} from './_lib/googleOAuth.js'
 
 function getEnv() {
   const supabaseUrl = (process.env.ARTICO_SUPABASE_URL || '').replace(/\/$/, '')
@@ -17,12 +25,18 @@ function getEnv() {
   const internalSecret = process.env.ARTICO_INTERNAL_SECRET || ''
   const sessionSecret = process.env.ARTICO_SESSION_SECRET || ''
   const stripeKey = process.env.STRIPE_SECRET_KEY || ''
+  const googleClientId = (process.env.GOOGLE_OAUTH_CLIENT_ID || '').trim()
+  const googleClientSecret = (process.env.GOOGLE_OAUTH_CLIENT_SECRET || '').trim()
+  const googleAllowedOrigins = (process.env.GOOGLE_OAUTH_ALLOWED_ORIGINS || '').trim()
   return {
     ARTICO_SUPABASE_URL: supabaseUrl,
     ARTICO_SUPABASE_PUBLISHABLE_KEY: publishableKey,
     ARTICO_INTERNAL_SECRET: internalSecret,
     ARTICO_SESSION_SECRET: sessionSecret,
     STRIPE_SECRET_KEY: stripeKey,
+    GOOGLE_OAUTH_CLIENT_ID: googleClientId,
+    GOOGLE_OAUTH_CLIENT_SECRET: googleClientSecret,
+    GOOGLE_OAUTH_ALLOWED_ORIGINS: googleAllowedOrigins,
     EDGE_BASE: `${supabaseUrl}/functions/v1/artico-api`,
   }
 }
@@ -85,15 +99,41 @@ async function handleRequest(request) {
     if (method === 'GET' && subpath === '/health') {
       const upstream = await fetch(`${env.EDGE_BASE}/health`, { headers: buildEdgeHeaders(env, null) })
       const data = await upstream.json().catch(() => ({ ok: false }))
-      return jsonResponse(upstream.status, { ...data, bff: true })
+      return jsonResponse(upstream.status, {
+        ...data,
+        bff: true,
+        googleDirectOAuth: canUseDirectGoogleOAuth(env, origin),
+        googleDirectConfigured: Boolean(env.GOOGLE_OAUTH_CLIENT_ID && env.GOOGLE_OAUTH_CLIENT_SECRET),
+      })
     }
 
-    // 2. Start Google OAuth (PKCE S256 in stateless encrypted cookie)
+    // 2. Start Google OAuth (Direct Google OAuth -> Supabase id_token when configured, hiding supabase.co!)
     if (method === 'POST' && subpath === '/auth/google') {
       const body = await request.json().catch(() => ({}))
       const returnTo = sanitizeReturnHash(body?.returnTo, '#/home')
       const { verifier, challenge } = createPkcePair()
       const redirectTo = `${origin}/api/artico/auth/callback`
+      const headers = new Headers()
+
+      if (canUseDirectGoogleOAuth(env, origin)) {
+        const state = createOAuthState()
+        const { rawNonce, hashedNonce } = createOAuthNoncePair()
+        setOAuthCookie(
+          headers,
+          { mode: 'google_direct', state, verifier, rawNonce, redirectUri: redirectTo, returnTo },
+          env.ARTICO_SESSION_SECRET,
+          secure,
+        )
+        const googleUrl = buildGoogleAuthorizeUrl({
+          clientId: env.GOOGLE_OAUTH_CLIENT_ID,
+          redirectUri: redirectTo,
+          state,
+          hashedNonce,
+          codeChallenge: challenge,
+        })
+        return jsonResponse(200, { url: googleUrl }, headers)
+      }
+
       const authUrl = new URL(`${env.ARTICO_SUPABASE_URL}/auth/v1/authorize`)
       authUrl.searchParams.set('provider', 'google')
       authUrl.searchParams.set('redirect_to', redirectTo)
@@ -101,8 +141,7 @@ async function handleRequest(request) {
       authUrl.searchParams.set('code_challenge_method', 's256')
       authUrl.searchParams.set('prompt', 'select_account')
 
-      const headers = new Headers()
-      setOAuthCookie(headers, { verifier, returnTo }, env.ARTICO_SESSION_SECRET, secure)
+      setOAuthCookie(headers, { mode: 'supabase_pkce', verifier, returnTo }, env.ARTICO_SESSION_SECRET, secure)
       return jsonResponse(200, { url: authUrl.toString() }, headers)
     }
 
@@ -112,6 +151,7 @@ async function handleRequest(request) {
       const returnTo = sanitizeReturnHash(flow?.returnTo, '#/home')
       const code = url.searchParams.get('code')
       const errParam = url.searchParams.get('error')
+      const stateParam = url.searchParams.get('state')
       const headers = new Headers()
       clearOAuthCookie(headers, secure)
 
@@ -119,21 +159,47 @@ async function handleRequest(request) {
       if (!errParam && code && flow?.verifier) {
         outcome = 'error'
         try {
-          const tokenRes = await fetch(`${env.ARTICO_SUPABASE_URL}/auth/v1/token?grant_type=pkce`, {
-            method: 'POST',
-            headers: {
-              apikey: env.ARTICO_SUPABASE_PUBLISHABLE_KEY,
-              'Content-Type': 'application/json',
-            },
-            body: JSON.stringify({ auth_code: code, code_verifier: flow.verifier }),
-          })
-          const tokenData = await tokenRes.json().catch(() => null)
-          if (tokenRes.ok && tokenData?.access_token) {
-            setSessionCookie(headers, tokenData, env.ARTICO_SESSION_SECRET, secure)
-            outcome = 'success'
+          if (flow.mode === 'google_direct') {
+            if (
+              verifyOAuthState(flow.state, stateParam) &&
+              typeof flow.rawNonce === 'string' &&
+              typeof flow.redirectUri === 'string' &&
+              env.GOOGLE_OAUTH_CLIENT_ID &&
+              env.GOOGLE_OAUTH_CLIENT_SECRET
+            ) {
+              const result = await exchangeGoogleCodeForSupabaseSession({
+                code,
+                redirectUri: flow.redirectUri,
+                codeVerifier: flow.verifier,
+                rawNonce: flow.rawNonce,
+                env,
+              })
+              if (result.ok && result.session?.access_token) {
+                setSessionCookie(headers, result.session, env.ARTICO_SESSION_SECRET, secure)
+                outcome = 'success'
+              } else {
+                console.error('[artico-bff] Direct Google OAuth exchange failed:', result.reason)
+              }
+            } else {
+              console.error('[artico-bff] Direct Google OAuth state or flow check failed')
+            }
+          } else {
+            const tokenRes = await fetch(`${env.ARTICO_SUPABASE_URL}/auth/v1/token?grant_type=pkce`, {
+              method: 'POST',
+              headers: {
+                apikey: env.ARTICO_SUPABASE_PUBLISHABLE_KEY,
+                'Content-Type': 'application/json',
+              },
+              body: JSON.stringify({ auth_code: code, code_verifier: flow.verifier }),
+            })
+            const tokenData = await tokenRes.json().catch(() => null)
+            if (tokenRes.ok && tokenData?.access_token) {
+              setSessionCookie(headers, tokenData, env.ARTICO_SESSION_SECRET, secure)
+              outcome = 'success'
+            }
           }
         } catch (err) {
-          console.error('[artico-bff] OAuth PKCE exchange failed:', err instanceof Error ? err.message : err)
+          console.error('[artico-bff] OAuth exchange failed:', err instanceof Error ? err.message : err)
         }
       } else if (errParam && errParam !== 'access_denied') {
         outcome = 'error'

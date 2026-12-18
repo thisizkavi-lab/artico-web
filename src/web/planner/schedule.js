@@ -122,12 +122,32 @@ export function recordRecall(id, rating, day = dayKey()) {
   } catch { return null }
 }
 export function duePhrases(reviews, practice, saved, day = dayKey()) {
-  // A phrase explicitly saved or rated before scheduling was introduced
-  // has no known rehearsal date. Offer it now, without inferring mastery.
-  const ids = new Set([...Object.keys(reviews), ...saved, ...practice.savedPhraseIds, ...Object.keys(practice.phraseRatings)])
-  return [...ids].filter(id => validPhrase(id) && (!reviews[id] || reviews[id].due <= day))
-    .sort((a,b) => (reviews[a]?.due ?? day).localeCompare(reviews[b]?.due ?? day)
-      || Number(practice.phraseRatings[b] === 'needs-work') - Number(practice.phraseRatings[a] === 'needs-work'))
+  const memoryCards = practice?.memoryCards ?? {}
+  // A phrase explicitly saved, selected, or rated enters spaced repetition.
+  // If an FSRS card exists in `practice.memoryCards`, its FSRS due date is authoritative.
+  const ids = new Set([
+    ...Object.keys(memoryCards),
+    ...Object.keys(reviews ?? {}),
+    ...(saved ?? []),
+    ...(practice?.savedPhraseIds ?? []),
+    ...Object.keys(practice?.phraseRatings ?? {}),
+  ])
+  const dueDateFor = (id) => memoryCards[id]?.due ?? reviews?.[id]?.due ?? null
+  return [...ids]
+    .filter((id) => {
+      if (!validPhrase(id)) return false
+      const due = dueDateFor(id)
+      return !due || due <= day
+    })
+    .sort((a, b) => {
+      const aDue = dueDateFor(a) ?? day
+      const bDue = dueDateFor(b) ?? day
+      return (
+        aDue.localeCompare(bDue) ||
+        Number(practice?.phraseRatings?.[b] === 'needs-work') -
+          Number(practice?.phraseRatings?.[a] === 'needs-work')
+      )
+    })
 }
 
 export function eventDates({ key, time, minutes }) {

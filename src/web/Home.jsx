@@ -7,6 +7,7 @@ import { isArticoIOS } from './iosCourseHost'
 import { useLearnerStore } from './social-fluency/lib/store'
 import { resumePath } from './social-fluency/lib/resume.js'
 import { asDate, duePhrases, endOfPlan, PLAN_KEY, readPlan, readReviews } from './planner/schedule'
+import { summarizeMemory } from './planner/fsrs'
 import { words } from './planner/words'
 import { lessonTitle, prettyDate, spanTime } from './planner/shared'
 import { activityKey, currentHomePlan, homeCopy, homeStudyAction, previouslyOpened, vocabularyHref } from './homeOverview'
@@ -65,7 +66,7 @@ function DeskLink({ href, icon, art, title, detail, count, primary = false }) {
   </a>
 }
 
-function Today({ today, action, nextReview, plan, planOverview, assessment, lang, copy, t, w }) {
+function Today({ today, action, nextReview, memorySummary, plan, planOverview, assessment, lang, copy, t, w }) {
   const { upcoming, lesson, isToday } = planOverview ?? {}
   const planTime = upcoming
     ? [isToday ? w.day : prettyDate(upcoming.key, lang), upcoming.time, spanTime(upcoming.minutes, w)].join(' · ')
@@ -80,12 +81,20 @@ function Today({ today, action, nextReview, plan, planOverview, assessment, lang
   const assessmentDetail = assessment
     ? `${localizedTrack(assessment.trackId, lang).name} · ${prettyDate(assessment.date, lang)}`
     : assessmentCopy.homeSubtitle
+  const reviewEstMin = action.kind === 'review' ? Math.max(1, Math.round((action.count * 35) / 60)) : 0
+  const reviewLessonHint = memorySummary?.dueLessons?.[0]
+    ? lessonTitle(memorySummary.dueLessons[0], lang)
+    : null
+  const reviewDetail = action.kind === 'review'
+    ? [reviewLessonHint, `~${reviewEstMin} ${w.minutes}`].filter(Boolean).join(' · ') || w.due
+    : w.due
+  const nextCountSuffix = memorySummary?.nextDueCount > 0 ? ` · ${memorySummary.nextDueCount}` : ''
   return <section className="ah-today" aria-labelledby="ah-today-title" data-study-next={action.kind}>
     <div className="ah-today-head">
       <h2 id="ah-today-title">{w.day}</h2><time dateTime={today}>{todayDate}</time>
     </div>
     {action.kind === 'review'
-      ? <DeskLink primary href={action.href} icon="repeat" title={w.reviewNow} detail={w.due} count={action.count} />
+      ? <DeskLink primary href={action.href} icon="repeat" title={w.reviewNow} detail={reviewDetail} count={action.count} />
       : <DeskLink primary href={action.href} icon={action.kind === 'practice' ? 'headphones' : 'book'}
           title={action.kind === 'plan' ? copy.plannedLesson : action.kind === 'practice' ? copy.sayOne : copy.wordRound}
           detail={detail} />}
@@ -94,7 +103,7 @@ function Today({ today, action, nextReview, plan, planOverview, assessment, lang
     <DeskLink href="#/self-assessment" icon="reflect"
       title={assessmentCopy.pageTitle} detail={assessmentDetail} />
     {action.kind !== 'review' && nextReview && <p className="ah-next-review">
-      <Glyph name="check" size={15} />{w.later} <time dateTime={nextReview}>{prettyDate(nextReview, lang)}</time>
+      <Glyph name="check" size={15} />{w.later} <time dateTime={nextReview}>{prettyDate(nextReview, lang)}</time>{nextCountSuffix}
     </p>}
   </section>
 }
@@ -138,7 +147,11 @@ export default function Home({ learning = emptyLearning, name = '' }) {
   useEffect(() => saveGreetingDay(visit), [visit])
   const reviews = readReviews()
   const due = duePhrases(reviews, practice, learning.saved, today)
-  const nextReview = due.length ? null : Object.values(reviews).map(record => record.due).sort()[0]
+  const memorySummary = summarizeMemory(practice.memoryCards ?? {}, today)
+  const legacyNext = Object.values(reviews).map(record => record.due).sort()[0] ?? null
+  const nextReview = due.length
+    ? null
+    : [memorySummary.nextDueDay, legacyNext].filter(Boolean).sort()[0] ?? null
   const plan = readPlan(learning.responses?.[PLAN_KEY])
   const planOverview = currentHomePlan(plan, today)
   const assessment = parseSelfAssessment(learning.responses?.[SELF_ASSESSMENT_KEY])
@@ -174,7 +187,7 @@ export default function Home({ learning = emptyLearning, name = '' }) {
           </div>
           <span className="ah-art" aria-hidden="true"><PathArtwork animated name={card.art} /></span>
         </a>
-        <Today action={todayAction} {...{ today, nextReview, plan, planOverview, assessment, lang, copy, t, w }} />
+        <Today action={todayAction} {...{ today, nextReview, memorySummary, plan, planOverview, assessment, lang, copy, t, w }} />
       </div>
       <div className="ah-shelf">
         {showTools && <section aria-labelledby="ah-tools-title">

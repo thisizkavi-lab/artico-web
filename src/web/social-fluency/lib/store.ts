@@ -2,6 +2,19 @@ import { useMemo, useSyncExternalStore } from 'react';
 import { TOTAL_LESSONS, type PhraseRating, type SupportLang } from '../types/course';
 import { isSupportLang } from './i18n';
 import { learnerStorage } from '../../account/learnerStorage';
+import {
+  computePaceProfile,
+  createEnrolledCard,
+  fsrsRatingToLegacy,
+  isSchedulablePhraseId,
+  legacyRatingToFsrs,
+  lessonNumberFromPhraseId,
+  localDayKey,
+  reviewFsrsCard,
+  sanitizeFsrsCards,
+  type FsrsCard,
+  type FsrsRating,
+} from '../../planner/fsrs';
 
 export const STORAGE_KEY = 'artico-web-en:v5';
 const LEGACY_V3_STORAGE_KEY = 'artico-web-en:v3';
@@ -15,6 +28,7 @@ export interface LearnerStoreState {
   savedPhraseIds: string[];
   phraseRatings: Record<string, PhraseRating>;
   practiceSelectedByLesson: Record<number, string[]>;
+  memoryCards: Record<string, FsrsCard>;
 }
 
 export interface LearnerStoreActions {
@@ -31,6 +45,14 @@ export interface LearnerStoreActions {
   getPracticeSelected: (lessonNumber: number, starterIds?: string[]) => string[];
   setPracticeSelected: (lessonNumber: number, phraseIds: string[]) => void;
   setLessonSelectedIds: (lessonNumber: number, phraseIds: string[]) => void;
+  enrollMemoryPhrases: (phraseIds: string[], lessonNumber: number, today?: string) => void;
+  recordMemoryReview: (
+    phraseId: string,
+    rating: FsrsRating,
+    lessonNumber?: number,
+    today?: string
+  ) => FsrsCard | null;
+  removeMemoryPhrase: (phraseId: string) => void;
 }
 
 export type LearnerStoreHook = LearnerStoreState &
@@ -48,6 +70,7 @@ const DEFAULT_STATE: LearnerStoreState = {
   savedPhraseIds: [],
   phraseRatings: {},
   practiceSelectedByLesson: {},
+  memoryCards: {},
 };
 
 function sanitizeLessonNumbers(raw: unknown): number[] {
@@ -143,6 +166,7 @@ export function loadLearnerState(): LearnerStoreState {
       savedPhraseIds: sanitizeStringArray(parsed.savedPhraseIds),
       phraseRatings: sanitizeRatings(parsed.phraseRatings),
       practiceSelectedByLesson: sanitizeSelectedByLesson(parsed.practiceSelectedByLesson),
+      memoryCards: sanitizeFsrsCards(parsed.memoryCards),
     };
   } catch {
     return DEFAULT_STATE;
@@ -248,13 +272,103 @@ export function setPhraseRating(phraseId: string, rating: PhraseRating | null): 
     });
     return;
   }
-  if (currentState.phraseRatings[phraseId] === rating) return;
+  const lesson = lessonNumberFromPhraseId(phraseId);
+  const nextRatings = {
+    ...currentState.phraseRatings,
+    [phraseId]: rating,
+  };
+  let nextMemory = currentState.memoryCards;
+  if (lesson) {
+    const today = localDayKey();
+    const pace = computePaceProfile(currentState.memoryCards);
+    const updatedCard = reviewFsrsCard(
+      currentState.memoryCards[phraseId],
+      phraseId,
+      lesson,
+      legacyRatingToFsrs(rating),
+      today,
+      pace.multiplier
+    );
+    nextMemory = {
+      ...currentState.memoryCards,
+      [phraseId]: updatedCard,
+    };
+  }
+  if (
+    currentState.phraseRatings[phraseId] === rating &&
+    nextMemory === currentState.memoryCards
+  ) {
+    return;
+  }
+  persistAndNotify({
+    ...currentState,
+    phraseRatings: nextRatings,
+    memoryCards: nextMemory,
+  });
+}
+
+export function enrollMemoryPhrases(
+  phraseIds: string[],
+  lessonNumber: number,
+  today: string = localDayKey()
+): void {
+  if (!Array.isArray(phraseIds) || phraseIds.length === 0) return;
+  let changed = false;
+  const nextMemory = { ...currentState.memoryCards };
+  for (const id of phraseIds) {
+    if (!isSchedulablePhraseId(id)) continue;
+    if (nextMemory[id]) continue;
+    const derivedLesson = lessonNumberFromPhraseId(id) ?? lessonNumber;
+    if (!derivedLesson) continue;
+    nextMemory[id] = createEnrolledCard(id, derivedLesson, today);
+    changed = true;
+  }
+  if (!changed) return;
+  persistAndNotify({
+    ...currentState,
+    memoryCards: nextMemory,
+  });
+}
+
+export function recordMemoryReview(
+  phraseId: string,
+  rating: FsrsRating,
+  lessonNumber?: number,
+  today: string = localDayKey()
+): FsrsCard | null {
+  if (!isSchedulablePhraseId(phraseId)) return null;
+  const lesson = lessonNumber ?? lessonNumberFromPhraseId(phraseId);
+  if (!lesson) return null;
+  const pace = computePaceProfile(currentState.memoryCards);
+  const updated = reviewFsrsCard(
+    currentState.memoryCards[phraseId],
+    phraseId,
+    lesson,
+    rating,
+    today,
+    pace.multiplier
+  );
   persistAndNotify({
     ...currentState,
     phraseRatings: {
       ...currentState.phraseRatings,
-      [phraseId]: rating,
+      [phraseId]: fsrsRatingToLegacy(rating),
     },
+    memoryCards: {
+      ...currentState.memoryCards,
+      [phraseId]: updated,
+    },
+  });
+  return updated;
+}
+
+export function removeMemoryPhrase(phraseId: string): void {
+  if (!phraseId || !(phraseId in currentState.memoryCards)) return;
+  const nextMemory = { ...currentState.memoryCards };
+  delete nextMemory[phraseId];
+  persistAndNotify({
+    ...currentState,
+    memoryCards: nextMemory,
   });
 }
 
@@ -264,9 +378,20 @@ export function toggleSavedPhrase(phraseId: string): void {
   const savedPhraseIds = exists
     ? currentState.savedPhraseIds.filter((id) => id !== phraseId)
     : [...currentState.savedPhraseIds, phraseId];
+  let nextMemory = currentState.memoryCards;
+  if (!exists && isSchedulablePhraseId(phraseId) && !currentState.memoryCards[phraseId]) {
+    const lesson = lessonNumberFromPhraseId(phraseId);
+    if (lesson) {
+      nextMemory = {
+        ...currentState.memoryCards,
+        [phraseId]: createEnrolledCard(phraseId, lesson, localDayKey()),
+      };
+    }
+  }
   persistAndNotify({
     ...currentState,
     savedPhraseIds,
+    memoryCards: nextMemory,
   });
 }
 
@@ -294,6 +419,9 @@ const STATIC_ACTIONS = {
   toggleSavedPhrase,
   setPracticeSelected,
   setLessonSelectedIds: setPracticeSelected,
+  enrollMemoryPhrases,
+  recordMemoryReview,
+  removeMemoryPhrase,
 };
 
 export function useLearnerStore(): LearnerStoreHook {

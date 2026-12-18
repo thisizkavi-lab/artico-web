@@ -19,6 +19,9 @@ import { lessonTitle, prettyDate, Rationale, RouteList, scenarios, spanTime } fr
 import PlanEditor from './planner/PlanEditor'
 import Week from './planner/Week'
 import Recall from './planner/Recall'
+import { MemoryForecastCard } from './planner/MemoryForecastCard'
+import { MemoryFocusReview } from './planner/MemoryFocusReview'
+import { prioritizeDueCards, shiftDayKey, summarizeMemory } from './planner/fsrs'
 import './progress.css'
 
 function Reflection({learning,update,plan,today,w,lang}) {
@@ -53,7 +56,10 @@ function Dashboard({learning,update,plan,save,edit,w,lang,today,review}) {
   const practice = useLearnerStore()
   const reviews = readReviews()
   const due = duePhrases(reviews,practice,learning.saved,today)
-  const next = Object.values(reviews).map(r=>r.due).sort()[0]
+  const memoryCards = practice.memoryCards ?? {}
+  const memorySummary = summarizeMemory(memoryCards, today)
+  const legacyNext = Object.values(reviews).map(r=>r.due).sort()[0] ?? null
+  const next = [memorySummary.nextDueDay, legacyNext].filter(Boolean).sort()[0] ?? null
   const {topics,events} = estimate(plan,today)
   const slot = slotOn(plan,today)
   const expired = endOfPlan(plan)<today
@@ -66,6 +72,16 @@ function Dashboard({learning,update,plan,save,edit,w,lang,today,review}) {
     if (done[id]) delete done[id]
     else done[id] = today
     save({...plan,done})
+  }
+  const startFocusReview = (previewTomorrow = false) => {
+    const day = previewTomorrow ? shiftDayKey(today, 1) : today
+    const fsrsIds = prioritizeDueCards(memoryCards, day, {
+      maxCount: Math.max(10, recall || 10),
+      includeUpcoming: previewTomorrow,
+    }).map(c => c.id)
+    const merged = [...new Set([...fsrsIds, ...(previewTomorrow ? [] : due)])].slice(0, Math.max(10, recall || 10))
+    if (!merged.length) return
+    review({ ids: merged, reviewDay: day, previewMode: previewTomorrow })
   }
   return <>
     <header className="pl-header">
@@ -90,7 +106,7 @@ function Dashboard({learning,update,plan,save,edit,w,lang,today,review}) {
         <div><strong>{w.due} · {due.length}</strong>
           {!due.length && <p>{next ? w.later + ' · ' + prettyDate(next,lang) : w.reviewHint}</p>}
         </div>
-        {due.length>0 && <button className="pl-primary" onClick={()=>review({ids:due.slice(0,recall)})}>{w.reviewNow}<Glyph name="arrow"/></button>}
+        {due.length>0 && <button className="pl-primary" onClick={()=>startFocusReview(false)}>{w.reviewNow}<Glyph name="arrow"/></button>}
       </div>
       {lesson ? <div className="pl-task">
         <div><small>Social Fluency · {pad(lesson)}</small><h3>{title}</h3>
@@ -105,6 +121,15 @@ function Dashboard({learning,update,plan,save,edit,w,lang,today,review}) {
         {w.recall}<Glyph name="arrow" size={16}/>
       </button>
     </article>
+    <div style={{ marginTop: '18px' }}>
+      <MemoryForecastCard
+        cards={memoryCards}
+        today={today}
+        lang={lang}
+        onStartReview={due.length > 0 ? () => startFocusReview(false) : undefined}
+        onPreviewTomorrow={memorySummary.enrolledCount > 0 ? () => startFocusReview(true) : undefined}
+      />
+    </div>
     {!expired && <Week {...{plan,today,lang,w,save}}/>}
     <RouteList {...{plan,w,lang}} undo={changeDone}/>
     <Reflection key={plan.target} {...{learning,update,plan,w,today,lang}}/>
@@ -112,20 +137,33 @@ function Dashboard({learning,update,plan,save,edit,w,lang,today,review}) {
   </>
 }
 
-function HomeReview({learning, today, lang, t, w}) {
+function HomeReview({learning, today, lang, t}) {
   const practice = useLearnerStore()
   // Keep the queue stable while rating a phrase changes its next due date.
-  const [ids] = useState(() => duePhrases(readReviews(), practice, learning.saved, today).slice(0, 10))
+  const [ids] = useState(() => {
+    const fsrsDue = prioritizeDueCards(practice.memoryCards ?? {}, today, { maxCount: 10 }).map(c => c.id)
+    const legacyDue = duePhrases(readReviews(), practice, learning.saved, today)
+    return [...new Set([...fsrsDue, ...legacyDue])].slice(0, 10)
+  })
   const finish = () => { window.location.hash = '/home' }
   return <div className="pl-page" lang={lang}>
-    {ids.length ? <Recall {...{ids,today,lang,t,finish}} w={{ ...w, back: t('Home'), plan: t('Home') }} />
-      : <a className="pl-link" href="#/home"><Glyph name="back"/>{t('Home')}</a>}
+    {ids.length ? (
+      <MemoryFocusReview
+        phraseIds={ids}
+        reviewDay={today}
+        lang={lang}
+        onClose={finish}
+      />
+    ) : (
+      <a className="pl-link" href="#/home"><Glyph name="back"/>{t('Home')}</a>
+    )}
   </div>
 }
 
 export default function Progress({learning,update,reviewDue}) {
   const {language,activeLanguage:lang,t} = useLanguage()
   const w = words(lang)
+  const practice = useLearnerStore()
   const [today,setToday] = useState(dayKey)
   const [editing,setEditing] = useState(false)
   const [round,setRound] = useState(null)
@@ -146,15 +184,51 @@ export default function Progress({learning,update,reviewDue}) {
   const course = savedApplicationCourse(learning.last,{language,t})
   const resume = chapter ? lessonTitle(chapter,lang) : course?.title ||
     (foundation && (language==='ja'?foundation.ja:t(foundation.en)))
+  const memoryCards = practice.memoryCards ?? {}
+  const memorySummary = summarizeMemory(memoryCards, today)
   function top() { document.getElementById('aw-content')?.scrollTo({top:0,behavior:'instant'}) }
   function save(next) {
     update(current=>({...current,responses:{...current.responses,[PLAN_KEY]:JSON.stringify(next)}}))
   }
+  function launchLooseMemoryReview(previewTomorrow = false) {
+    const day = previewTomorrow ? shiftDayKey(today, 1) : today
+    const ids = prioritizeDueCards(memoryCards, day, {
+      maxCount: 10,
+      includeUpcoming: previewTomorrow,
+    }).map(c => c.id)
+    if (!ids.length) return
+    setRound({ ids, reviewDay: day, previewMode: previewTomorrow })
+    top()
+  }
   return <div className="pl-page" lang={lang}>
-    {round ? <Recall {...{...round,w,t,lang,today}} finish={()=>{setRound(null);top()}}/>
-      : editing || !plan ? <PlanEditor initial={plan || initialPlan({routine,calendar,target:goal},today)}
+    {round ? (
+      round.ids?.length ? (
+        <MemoryFocusReview
+          phraseIds={round.ids}
+          reviewDay={round.reviewDay || today}
+          previewMode={Boolean(round.previewMode)}
+          lang={lang}
+          onClose={()=>{setRound(null);top()}}
+        />
+      ) : (
+        <Recall {...{...round,w,t,lang,today}} finish={()=>{setRound(null);top()}}/>
+      )
+    ) : editing || !plan ? <>
+        {!editing && memorySummary.enrolledCount > 0 && (
+          <div style={{ marginBottom: '22px' }}>
+            <MemoryForecastCard
+              cards={memoryCards}
+              today={today}
+              lang={lang}
+              onStartReview={memorySummary.dueTodayCount > 0 ? () => launchLooseMemoryReview(false) : undefined}
+              onPreviewTomorrow={() => launchLooseMemoryReview(true)}
+            />
+          </div>
+        )}
+        <PlanEditor initial={plan || initialPlan({routine,calendar,target:goal},today)}
           save={p=>{save(p);setEditing(false);top()}} onCancel={plan ? ()=>{setEditing(false);top()} : null}
           {...{w,lang,today}}/>
+      </>
       : <Dashboard {...{learning,update,plan,save,w,lang,today}} edit={()=>{setEditing(true);top()}}
           review={data=>{setRound(data);top()}}/>}
     {!round && <div className="pl-links">

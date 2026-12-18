@@ -358,26 +358,7 @@ Deno.serve(async (req: Request) => {
       });
     }
 
-    // 2. Temporary provisioning upload signer (auto-disabled once PROVISION_UPLOAD_SECRET is deleted)
-    if (method === "POST" && route === "/_provision/sign-upload") {
-      const provSecret = cfg.PROVISION_UPLOAD_SECRET;
-      const hdr = req.headers.get("x-artico-provision-secret") || "";
-      if (!provSecret || !hdr || !timingSafeEqual(hdr, provSecret)) {
-        return json(404, { error: "not_found" });
-      }
-      const body = await req.json();
-      const paths: string[] = Array.isArray(body?.paths) ? body.paths.slice(0, 60) : [];
-      const results: Array<{ path: string; signedUrl: string; token: string }> = [];
-      for (const p of paths) {
-        if (typeof p !== "string" || !/^[a-zA-Z0-9._/-]{1,240}$/.test(p) || p.includes("..")) continue;
-        const { data, error } = await admin.storage.from(PRIVATE_BUCKET).createSignedUploadUrl(p, { upsert: true });
-        if (error || !data) return json(500, { error: "sign_failed", path: p, detail: error?.message });
-        results.push({ path: p, signedUrl: data.signedUrl, token: data.token });
-      }
-      return json(200, { uploads: results });
-    }
-
-    // 3. Stripe Webhook (direct from Stripe to Supabase Edge Function — bypasses Vercel SSO!)
+    // 2. Stripe Webhook (direct from Stripe to Supabase Edge Function — bypasses Vercel SSO!)
     if (method === "POST" && route === "/stripe/webhook") {
       const rawBody = await req.text();
       const sig = req.headers.get("stripe-signature") || "";

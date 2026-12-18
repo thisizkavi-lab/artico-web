@@ -9,11 +9,12 @@
   max-height: var(--fc-max-h, calc(100dvh - 16px));
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 17px;
+  border-radius: 11px;
   background: var(--surface);
   color: var(--ink);
-  box-shadow: 0 3px 6px color-mix(in srgb, var(--ink) 6%, transparent), 0 11px 32px color-mix(in srgb, var(--ink) 9%, transparent);
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--ink) 6%, transparent), 0 10px 26px color-mix(in srgb, var(--ink) 9%, transparent);
   font-family: inherit;
+  transition: box-shadow .18s ease, border-radius .18s ease;
 }
 .fc-widget[data-clock-dragging] { user-select: none; }
 .fc-widget :is(button, input) { font: inherit; }
@@ -28,18 +29,18 @@
 }
 .fc-strip {
   display: flex;
-  gap: 4px;
+  gap: 5px;
   align-items: center;
   justify-content: space-between;
   flex: 0 0 auto;
   min-width: 0;
   width: 100%;
-  padding: 3px 4px 3px 2px;
+  padding: 4px;
 }
 .fc-strip-actions {
   display: flex;
   align-items: center;
-  gap: 0;
+  gap: 2px;
   margin-inline-start: 4px;
   flex: none;
 }
@@ -48,12 +49,13 @@
   place-items: center;
   flex: none;
   width: 32px;
-  height: 34px;
+  height: 32px;
   border: 0;
-  border-radius: 9px;
+  border-radius: 7px;
   padding: 0;
   background: transparent;
   color: var(--muted);
+  transition: background-color .15s ease, color .15s ease;
 }
 .fc-widget .fc-icon-btn:hover, .fc-widget .fc-icon-btn[aria-expanded="true"],
 .fc-widget .fc-icon-btn[aria-pressed="true"],
@@ -85,10 +87,11 @@
 .fc-digital {
   display: inline-block;
   white-space: nowrap;
-  font-size: 16px;
+  padding-inline: 2px;
+  font-size: 15.5px;
   font-weight: 680;
   line-height: 1.1;
-  letter-spacing: -.035em;
+  letter-spacing: -.03em;
   font-variant-numeric: tabular-nums;
 }
 .fc-analogue, .fc-analogue svg {
@@ -103,23 +106,26 @@
 .fc-analogue .fc-hour { stroke: var(--ink); stroke-width: 2.4; }
 .fc-analogue .fc-minute { stroke: var(--brand); stroke-width: 1.85; }
 .fc-analogue .fc-pin { fill: var(--ink); }
-.fc-widget:has(.fc-timer-panel) { width: min(278px, var(--fc-max-w, calc(100vw - 16px))); }
+.fc-widget:has(.fc-timer-panel) {
+  width: min(278px, var(--fc-max-w, calc(100vw - 16px)));
+  border-radius: 14px;
+}
 .fc-is-folded {
-  border-radius: 999px;
-  box-shadow: 0 4px 18px color-mix(in srgb, var(--ink) 12%, transparent);
+  border-radius: 12px;
+  box-shadow: 0 3px 14px color-mix(in srgb, var(--ink) 11%, transparent);
 }
 .fc-dot-row { display: flex; gap: 1px; align-items: center; }
 .fc-widget .fc-dot {
   width: 44px;
   height: 44px;
-  border-radius: 999px;
+  border-radius: 11px;
 }
 .fc-dot-glyph {
   display: grid;
   place-items: center;
-  width: 31px;
-  height: 31px;
-  border-radius: 999px;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
   background: var(--surface-strong);
   color: var(--ink);
 }

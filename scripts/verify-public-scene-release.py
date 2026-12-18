@@ -37,7 +37,11 @@ with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.environ.get('ARTICO_VERIFY_CHROMIUM'),args=['--enable-webgl','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'])
     for width,height in [(1280,900),(390,844)]:
         page=browser.new_page(viewport={'width':width,'height':height},is_mobile=width<500,has_touch=width<500)
-        page.add_init_script("localStorage.setItem('artico.explanation-language.v1','en');")
+        page.add_init_script(
+            "localStorage.setItem('artico.explanation-language.v1','en');"
+            "localStorage.setItem('artico.preferences.v1',JSON.stringify({onboardingDone:true}));"
+            "localStorage.setItem('artico.sf.tour.v1',JSON.stringify({studyDone:true,practiceDone:true}));"
+        )
         errors=[];failed=[]
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.on('response',lambda r:failed.append((r.status,r.url)) if r.status>=400 and r.url.startswith(base) else None)

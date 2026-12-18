@@ -11,10 +11,14 @@ import { ScenarioCheckQuiz } from './practice/ScenarioCheckQuiz';
 import { isTextMessageScene } from './study/stage3d/sceneMedium';
 import './practice/practice-clean.css';
 
+export type PracticeFocusStage = 'picker' | 'rehearsal' | 'quiz';
+
 export interface PracticeLessonViewProps {
   lesson: LessonData;
   lang: SupportLang;
   initialLineId?: string | null;
+  focusStage?: PracticeFocusStage;
+  onSessionActiveChange?: (active: boolean) => void;
   onPracticed?: (lessonNumber: number) => void;
   onSyncSave?: (item: { id: string; en: string; ja: string; chapter: string }) => void;
 }
@@ -62,6 +66,8 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
   lesson,
   lang,
   initialLineId,
+  focusStage,
+  onSessionActiveChange,
   onPracticed,
   onSyncSave,
 }) => {
@@ -278,9 +284,19 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
     [lang, lesson.lessonNumber, onSyncSave, phraseById, toggleSavedPhrase]
   );
 
+  const isShadowing = sessionActive && sessionItems.length > 0;
+
+  useEffect(() => {
+    onSessionActiveChange?.(isShadowing);
+  }, [isShadowing, onSessionActiveChange]);
+
+  const showPicker = !focusStage || focusStage === 'picker';
+  const showRehearsal = (!focusStage || focusStage === 'rehearsal') && spokenScenes.length > 0;
+  const showQuiz = !focusStage || focusStage === 'quiz';
+
   return (
     <div id="ip-practice-start" className="ip-practice-content prac-clean-root">
-      {sessionActive && sessionItems.length > 0 ? (
+      {isShadowing && showPicker ? (
         <PracticeFocusSession
           key={`${lesson.lessonNumber}-${sessionRunKey}`}
           lessonNumber={lesson.lessonNumber}
@@ -306,20 +322,22 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
         />
       ) : (
         <>
-          <PhrasePickerGrid
-            lessonNumber={lesson.lessonNumber}
-            lang={lang}
-            sections={lesson.sections}
-            phrases={phrases}
-            selectedIds={selectedIds}
-            phraseRatings={phraseRatings}
-            onTogglePhrase={handleTogglePhrase}
-            onSelectAll={handleSelectAll}
-            onSelectCoreStarters={handleSelectCoreStarters}
-            onClearSelection={handleClearSelection}
-            onStartSession={handleStartSession}
-          />
-          {spokenScenes.length > 0 && (
+          {showPicker && (
+            <PhrasePickerGrid
+              lessonNumber={lesson.lessonNumber}
+              lang={lang}
+              sections={lesson.sections}
+              phrases={phrases}
+              selectedIds={selectedIds}
+              phraseRatings={phraseRatings}
+              onTogglePhrase={handleTogglePhrase}
+              onSelectAll={handleSelectAll}
+              onSelectCoreStarters={handleSelectCoreStarters}
+              onClearSelection={handleClearSelection}
+              onStartSession={handleStartSession}
+            />
+          )}
+          {showRehearsal && (
             <SceneRehearsalStudio
               key={lesson.lessonNumber}
               lessonNumber={lesson.lessonNumber}
@@ -328,12 +346,14 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
               onComplete={handlePracticed}
             />
           )}
-          <ScenarioCheckQuiz
-            questions={lesson.situationalQuestions}
-            lang={lang}
-            lessonNumber={lesson.lessonNumber}
-            onPracticed={handlePracticed}
-          />
+          {showQuiz && (
+            <ScenarioCheckQuiz
+              questions={lesson.situationalQuestions}
+              lang={lang}
+              lessonNumber={lesson.lessonNumber}
+              onPracticed={handlePracticed}
+            />
+          )}
         </>
       )}
     </div>

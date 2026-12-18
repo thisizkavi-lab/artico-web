@@ -29,7 +29,12 @@ import { PracticeLessonView } from './components/PracticeLessonView';
 import { preloadLessonStages } from './components/study/PhrasesInActionPlayer';
 import { PragmaticPrototypeBar } from './components/PragmaticPrototypeBar';
 import { GUIDE_BUTTON_LABEL, LessonWalkthroughTour } from './components/LessonWalkthroughTour';
-import { readGuideModePreference } from '../ProfileDialog';
+import {
+  FOCUS_UI_COPY,
+  FocusIconSvg,
+  FocusModeTheater,
+} from './components/FocusModeTheater';
+import { readFocusModePreference, readGuideModePreference } from '../ProfileDialog';
 import { AlertIcon, GlyphSvg } from './components/Icons';
 import LessonModeSwitch, { lessonModeLabel } from '../LessonModeSwitch';
 import PathArtwork from '../PathArtwork';
@@ -74,6 +79,39 @@ const BACK_TO_SOCIAL: Record<SupportLang, [string, string]> = {
   ko: ['코스로 돌아가기', '일상 회화'],
 };
 
+const FOCUS_HANDOFF_KEY = 'artico.focus.handoff.v1';
+
+function writeFocusHandoff(lessonNumber: number): void {
+  try {
+    window.sessionStorage?.setItem(
+      FOCUS_HANDOFF_KEY,
+      JSON.stringify({ lessonNumber, ts: Date.now() })
+    );
+  } catch {
+    // Ignore storage restriction in private windows
+  }
+}
+
+function peekFocusHandoff(lessonNumber: number): boolean {
+  try {
+    const raw = window.sessionStorage?.getItem(FOCUS_HANDOFF_KEY);
+    if (!raw) return false;
+    const parsed = JSON.parse(raw) as { lessonNumber?: number; ts?: number };
+    if (parsed.lessonNumber !== lessonNumber) return false;
+    return typeof parsed.ts === 'number' && Date.now() - parsed.ts < 15_000;
+  } catch {
+    return false;
+  }
+}
+
+function clearFocusHandoff(): void {
+  try {
+    window.sessionStorage?.removeItem(FOCUS_HANDOFF_KEY);
+  } catch {
+    // Ignore storage restriction
+  }
+}
+
 function SocialFluencyLesson({
   route,
   save,
@@ -98,22 +136,37 @@ function SocialFluencyLesson({
   const [reloadNonce, setReloadNonce] = useState(0);
   const [tourNonce, setTourNonce] = useState(0);
   const [guideMode, setGuideMode] = useState<boolean>(() => readGuideModePreference());
+  const [focusModePref, setFocusModePref] = useState<boolean>(() => readFocusModePreference());
+  const [focusOpen, setFocusOpen] = useState<boolean>(
+    () => readFocusModePreference() || peekFocusHandoff(lessonNumber)
+  );
+  const handoffAppliedRef = useRef<boolean>(false);
   const contentsDetailsRef = useRef<HTMLDetailsElement | null>(null);
 
   useEffect(() => {
-    const syncGuide = (ev: Event) => {
-      const detail = (ev as CustomEvent<{ guideMode?: boolean }>).detail;
+    const syncPrefs = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ guideMode?: boolean; focusMode?: boolean }>).detail;
       if (detail && typeof detail.guideMode === 'boolean') {
         setGuideMode(detail.guideMode);
       } else {
         setGuideMode(readGuideModePreference());
       }
+      if (detail && typeof detail.focusMode === 'boolean') {
+        setFocusModePref(detail.focusMode);
+        setFocusOpen(detail.focusMode);
+      } else {
+        const nextFocus = readFocusModePreference();
+        setFocusModePref((prev) => {
+          if (prev !== nextFocus) setFocusOpen(nextFocus);
+          return nextFocus;
+        });
+      }
     };
-    window.addEventListener('artico:preferences-change', syncGuide);
-    window.addEventListener('storage', syncGuide);
+    window.addEventListener('artico:preferences-change', syncPrefs);
+    window.addEventListener('storage', syncPrefs);
     return () => {
-      window.removeEventListener('artico:preferences-change', syncGuide);
-      window.removeEventListener('storage', syncGuide);
+      window.removeEventListener('artico:preferences-change', syncPrefs);
+      window.removeEventListener('storage', syncPrefs);
     };
   }, []);
 
@@ -124,6 +177,13 @@ function SocialFluencyLesson({
     }
     if (contentsDetailsRef.current) {
       contentsDetailsRef.current.open = false;
+    }
+    if (handoffAppliedRef.current || peekFocusHandoff(lessonNumber)) {
+      handoffAppliedRef.current = true;
+      clearFocusHandoff();
+      setFocusOpen(true);
+    } else {
+      setFocusOpen(readFocusModePreference());
     }
     return () => {
       stopSpeech();
@@ -237,6 +297,7 @@ function SocialFluencyLesson({
 
   const lesson = activeLesson;
   const showGuide = lesson.lessonNumber === 1 || guideMode;
+  const focusCopy = FOCUS_UI_COPY[supportLang] ?? FOCUS_UI_COPY.en;
   const prevTitle = lesson.prevLesson && socialChapterTitle(lesson.prevLesson.lessonNumber, supportLang);
   const nextTitle = lesson.nextLesson
     ? socialChapterTitle(lesson.nextLesson.lessonNumber, supportLang)
@@ -247,7 +308,11 @@ function SocialFluencyLesson({
     : `#/lesson/${VOCABULARY_CHAPTER_ID}/study`;
 
   return (
-    <div className="ip-page sfv5-page" lang={supportLang} key={`lesson-${lesson.lessonNumber}-${reloadNonce}`}>
+    <div
+      className={`ip-page sfv5-page${focusOpen ? ' is-focus-dimmed' : ''}`}
+      lang={supportLang}
+      key={`lesson-${lesson.lessonNumber}-${reloadNonce}`}
+    >
       <PragmaticPrototypeBar
         lessonNumber={lesson.lessonNumber}
         onModeChanged={() => setReloadNonce((n) => n + 1)}
@@ -283,6 +348,22 @@ function SocialFluencyLesson({
         </nav>
 
         <div className="ip-mode-bar-actions">
+          <button
+            type="button"
+            className={`fm-trigger-btn${focusOpen ? ' is-active' : ''}`}
+            aria-pressed={focusOpen}
+            aria-label={focusCopy.focusButtonTitle}
+            title={focusCopy.focusButtonTitle}
+            onClick={() => {
+              if (contentsDetailsRef.current) contentsDetailsRef.current.open = false;
+              stopSpeech();
+              setFocusOpen((v) => !v);
+            }}
+          >
+            <FocusIconSvg size={15} />
+            <span className="fm-trigger-btn-label">{focusCopy.focusButton}</span>
+          </button>
+
           {showGuide && (
             <button
               type="button"
@@ -336,7 +417,7 @@ function SocialFluencyLesson({
         </div>
       </div>
 
-      {showGuide && (
+      {showGuide && !focusOpen && (
         <LessonWalkthroughTour
           lessonNumber={lesson.lessonNumber}
           mode={mode}
@@ -348,7 +429,31 @@ function SocialFluencyLesson({
         />
       )}
 
-      {mode === 'study' ? (
+      {focusOpen ? (
+        <FocusModeTheater
+          lesson={lesson}
+          mode={mode}
+          lang={supportLang}
+          focusedLineId={lineId}
+          onExit={(lastSectionId) => {
+            handoffAppliedRef.current = false;
+            setFocusOpen(false);
+            if (lastSectionId && mode === 'study') {
+              window.requestAnimationFrame(() => {
+                const target = document.getElementById(lastSectionId);
+                target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              });
+            }
+          }}
+          onGoToPracticeInFocus={() => {
+            writeFocusHandoff(lesson.lessonNumber);
+            window.location.hash = lessonPracticeHref(lesson.lessonNumber);
+          }}
+          onVisited={markVisited}
+          onPracticed={markPracticed}
+          onSyncSave={save}
+        />
+      ) : mode === 'study' ? (
         <StudyLessonView
           key={`study-${lesson.lessonNumber}`}
           lesson={lesson}

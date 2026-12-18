@@ -2594,7 +2594,37 @@
         "ne": "डाक्टर ठ्याक्कै in-network मा छन् कि छैनन् भनेर सोध्दा तपाईं सुरक्षित रहनुहुन्छ। किनकि नेटवर्कबाहिरको क्लिनिकले पनि कार्ड 'accept' गर्छौँ त भन्छ, तर पछि महँगो बिल पठाउन सक्छ।",
         "zh": "明确确认医生是不是“in-network”才最稳妥。就算诊所在网络外，前台也可能会说“可以收这张卡（accept）”，之后再按高得多的网络外标准收费。",
         "ko": "비제휴 병원도 카드 접수(accept)는 가능하다고 답할 수 있어서 그것만 묻는 건 위험해요. 담당 의사가 확실히 \"in-network\"인지 콕 집어 확인하는 표현이 가장 안전해요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Saying \"accept\" is a classic billing trap—an out-of-network clinic can still take your card and stick you with a huge bill. Adding \"at the front counter\" also makes it sound like you're asking about a payment method at a store.",
+          "ja": "\"accept\"（受け付ける）という聞き方は要注意です。ネットワーク外のクリニックでもカード自体は受け付けて高額請求になることがあり、\"at the front counter\" もお店の会計のような不自然な響きになります。",
+          "ko": "\"accept\"라고만 물으면 네트워크 밖 병원도 카드는 받는다고 해 놓고 나중에 큰 청구서를 보낼 수 있어요. \"at the front counter\"도 가게 결제 방식을 묻는 것처럼 어색하게 들려요.",
+          "ne": "\"accept\" मात्रै सोध्दा झुक्याउने खतरा हुन्छ—आउट-अफ-नेटवर्क क्लिनिकले पनि तपाईंको कार्ड लिएर पछि ठूलो बिल पठाउन सक्छ। \"at the front counter\" भन्दा पसलमा पैसा तिरेको जस्तो अस्वाभाविक सुनिन्छ।",
+          "zh": "只问 \"accept\" 很容易踩坑——很多非网络内诊所也会收你的保险卡，但事后会寄来高额账单；加上 \"at the front counter\" 听起来更像在商店问付款方式。"
+        },
+        {
+          "en": "Too blunt and unrealistic—even in-network visits usually come with a copay or deductible, so asking if it's \"for free\" misses the real question of network coverage.",
+          "ja": "少し直球すぎますし、ネットワーク内でも自己負担（copayやdeductible）がかかるのが普通です。\"for free\" と聞くと保険の仕組みを誤解しているように聞こえてしまいます。",
+          "ko": "너무 직설적이고 현실과 맞지 않아요. 네트워크 내 진료라도 보통 본인부담금(copay)이나 공제액이 발생해서 \"for free\"라고 물으면 핵심인 네트워크 여부를 확인하지 못해요.",
+          "ne": "यो अलि सीधा र अव्यावहारिक सुनिन्छ—\"in-network\" हुँदा पनि प्रायः \"copay\" वा \"deductible\" लाग्छ, त्यसैले \"for free\" सोध्दा नेटवर्क कभरेज पक्का हुँदैन।",
+          "zh": "这样问太直接也不太符合实际——就算是网络内医生，通常也要付挂号自付额或免赔额，问 \"for free\" 反而没确认到是否属于网络内。"
+        },
+        {
+          "en": "Warm, polite, and airtight—naming both the specific doctor and \"in-network with Aetna\" gets you a clear answer before you lock in the visit.",
+          "ja": "丁寧で自然なうえに確実です。担当医の名前と \"in-network with Aetna\" をはっきり伝えることで、予約前に安心して確認できます。",
+          "ko": "정중하고 자연스러우면서도 정확해요. 담당 의사 이름과 \"in-network with Aetna\"를 함께 짚어 주면 예약 전에 확실한 답을 들을 수 있어요.",
+          "ne": "नम्र, स्वाभाविक र पक्का तरिका हो—डाक्टरको नाम र \"in-network with Aetna\" दुवै स्पष्ट सोध्दा अपोइन्टमेन्ट बुक गर्नुअघि नै ढुक्क हुन सकिन्छ।",
+          "zh": "礼貌、自然又稳妥——明确说出医生姓名和 \"in-network with Aetna\"，就能在预约前拿到准确答复，避免踩坑。"
+        },
+        {
+          "en": "Sounds weirdly skeptical, almost like you're quizzing the receptionist—knowing the insurer's name tells you nothing about whether Dr. Patel is in-network.",
+          "ja": "受付の人を試しているような不自然な聞き方になってしまいます。保険会社を知っているかどうかと、ネットワーク内かどうかは別問題です。",
+          "ko": "접수 직원을 떠보는 듯 어색하고 퉁명스럽게 들려요. 보험사 이름을 안다고 해서 Dr. Patel이 네트워크 내 의사인지 알 수 있는 건 아니에요.",
+          "ne": "यो रिसेप्सनिस्टलाई जाँच लिएको जस्तो अस्वाभाविक र व्यङ्ग्यात्मक सुनिन्छ—बीमा कम्पनीको नाम थाहा हुँदैमा डा. पटेल \"in-network\" छन् भन्ने हुँदैन।",
+          "zh": "听起来怪怪的，像在反问或考前台——对方听过这家保险公司，并不代表 Dr. Patel 在你的医保网络内。"
+        }
+      ]
     },
     {
       "id": "l69-q2",
@@ -2618,7 +2648,37 @@
         "ne": "आफ्नो अहिल्यैको समस्या (ear infection) खुलाएर 'sick-visit openings' माग्नुभयो भने क्लिनिकले बिरामीका लागि छुट्याएको त्यही हप्ताभित्रको खाली समय दिन्छ।",
         "zh": "直接说出你当下的症状（“ear infection”），并明确询问“sick-visit openings”，诊所才会为你放出当周预留的临时看诊档期。",
         "ko": "구체적인 증상(ear infection)을 밝히면서 \"sick-visit openings\"를 물어봐야 병원이 따로 비워 둔 이번 주 진료 자리를 잡을 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Spot-on—it picks up on the scheduler's cue, names your active symptom, and uses the exact term \"sick-visit openings\" to unlock same-week slots.",
+          "ja": "完璧な返し方です。相手のヒントを拾って具体的な症状を伝え、\"sick-visit openings\" という病院側の表現を使うことで今週の空き枠を引き出せます。",
+          "ko": "아주 자연스러워요. 직원이 준 힌트를 잘 받아 증상을 말하고, 병원에서 쓰는 표현인 \"sick-visit openings\"로 이번 주 빈자리를 깔끔하게 끌어냈어요.",
+          "ne": "एकदम सही जवाफ—तपाईंले स्टाफको सङ्केत समातेर आफ्नो समस्या बताउनुभयो र \"sick-visit openings\" भन्ने सही शब्द प्रयोग गर्दा यही हप्ताको समय पाउन सजिलो हुन्छ।",
+          "zh": "非常到位——顺着对方的话说出具体症状，并用诊所常用的 \"sick-visit openings\"，立刻就能约到本周的看病号。"
+        },
+        {
+          "en": "Misses the scheduler's helpful hint (\"unless it's a sick visit\") and leaves you suffering for a month when you could be seen right away.",
+          "ja": "受付がせっかく出してくれた \"unless it's a sick visit\" というヒントを見逃しています。痛いのに来月まで待つことになってしまいます。",
+          "ko": "직원이 \"unless it's a sick visit\"라고 친절히 길을 열어 줬는데 그 신호를 놓쳤어요. 귀가 아픈데 굳이 다음 달까지 기다릴 필요가 없어요.",
+          "ne": "तपाईंले स्टाफले दिएको \"unless it's a sick visit\" भन्ने उपयोगी सङ्केत छुटाउनुभयो—कान दुखिरहँदा एक महिना कुर्नु पर्दैनथ्यो।",
+          "zh": "没接住对方给的提示（\"unless it's a sick visit\"），明明可以尽快看病，却白白忍着耳痛等一个月。"
+        },
+        {
+          "en": "Sounds demanding (\"Give me...\") and mixes up visit types—clinics won't book a routine physical for an acute ear infection.",
+          "ja": "\"Give me...\" は命令口調でキツく響きますし、定期健診（physical）と体調不良の受診を混同してしまっています。",
+          "ko": "\"Give me...\"는 명령하는 것처럼 딱딱하게 들리고, 정기 검진(physical)과 급성 증상 진료의 구분도 잘못 짚었어요.",
+          "ne": "\"Give me...\" भन्दा आदेश दिएजस्तो रूखो सुनिन्छ, अनि नियमित जाँच (physical) र आकस्मिक बिरामी जाँच एउटै कुरा होइनन्।",
+          "zh": "\"Give me...\" 语气太生硬，像在命令人；而且把常规体检（physical）和急性看病混为一谈了。"
+        },
+        {
+          "en": "Grammar and phrasing feel awkward (\"I am wanting\", \"sick opening\"), and ending with \"right now\" comes off pushy toward the front desk.",
+          "ja": "\"I am wanting\" や \"sick opening\" は英語として不自然で、\"right now\" も受付に対して急かしすぎる印象を与えてしまいます。",
+          "ko": "\"I am wanting\"이나 \"sick opening\"은 부자연스러운 표현이고, \"right now\"까지 붙이면 데스크에 재촉하는 인상을 줄 수 있어요.",
+          "ne": "\"I am wanting\" र \"sick opening\" को बनावट अस्वाभाविक सुनिन्छ, अनि \"right now\" भन्दा रिसेप्सनिस्टलाई दबाब दिएजस्तो देखिन्छ।",
+          "zh": "\"I am wanting\" 和 \"sick opening\" 都不地道，加上 \"right now\" 听起来很急躁、不够礼貌。"
+        }
+      ]
     },
     {
       "id": "l69-q3",
@@ -2642,7 +2702,37 @@
         "ne": "इन्स्योरेन्स कम्पनीको नाम र प्लानको प्रकार (Blue Cross PPO) दुवै बताएर member ID अहिल्यै छ भनिदिनुभयो भने डेस्कले तुरुन्तै कभरेज चेक गर्न सक्छ।",
         "zh": "同时报出保险公司名称和计划类型（“Blue Cross PPO”），再主动说明手边有“member ID”，前台当场就能帮你核验承保范围。",
         "ko": "보험사 이름과 플랜 종류(Blue Cross PPO)를 함께 말하고 \"member ID\"를 바로 불러 줄 수 있다고 덧붙이면 접수처에서 즉시 보험을 조회할 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Comes off flippant and unhelpful—the desk can't verify your benefits or estimate copays without knowing your exact insurer and plan type.",
+          "ja": "ふざけているように聞こえてしまい不親切です。保険会社とプランの種類がわからないと、受付は補償内容を確認できません。",
+          "ko": "장난치는 것처럼 무성의하게 들려요. 보험사와 플랜 종류를 알려 주지 않으면 데스크에서 보장 내용을 확인할 수 없어요.",
+          "ne": "यो हल्का र असहयोगी सुनिन्छ—बीमा कम्पनी र प्लानको प्रकार नबताई रिसेप्सनिस्टले तपाईंको कभरेज जाँच्नै सक्दैनन्।",
+          "zh": "听起来有点敷衍又不配合——不说明保险公司和计划类型，前台根本没法帮你查医保覆盖。"
+        },
+        {
+          "en": "Skips half of what they asked (PPO vs. HMO) and pushes back against giving the member ID they genuinely need to look up your plan.",
+          "ja": "聞かれた PPO か HMO かに答えておらず、確認に本当に必要な会員番号（member ID）も拒んでしまっています。",
+          "ko": "직원이 꼭 물은 PPO/HMO 여부를 빠뜨렸고, 보험 조회에 실제로 필요한 회원 번호(member ID)까지 거절해 버렸어요.",
+          "ne": "यसमा PPO हो कि HMO भन्ने मुख्य प्रश्नको उत्तर नै छुटेको छ, अनि कभरेज हेर्न चाहिने \"member ID\" दिन पनि अस्वीकार गरिएको छ।",
+          "zh": "漏掉了对方专门问的 PPO 还是 HMO，而且拒绝提供查医保必须用到的会员号（member ID），反而耽误沟通。"
+        },
+        {
+          "en": "Doesn't answer their question at all—plus, a PPO plan rarely needs a referral, and a specialist's desk isn't the office that issues one anyway.",
+          "ja": "相手の質問とまったく噛み合っていません。それに PPO なら通常は紹介状不要ですし、紹介状を出すのは専門医の受付ではありません。",
+          "ko": "질문과 전혀 맞지 않는 대답이에요. 게다가 PPO 플랜은 보통 의뢰서가 필요 없고, 의뢰서를 발급하는 곳도 피부과 데스크가 아니에요.",
+          "ne": "यसले रिसेप्सनिस्टको प्रश्नको जवाफ नै दिँदैन—त्यसमाथि PPO प्लानमा प्रायः \"referral\" चाहिँदैन र विशेषज्ञ क्लिनिकले त्यो दिने पनि होइन।",
+          "zh": "完全答非所问——而且 PPO 计划通常不需要转诊单，就算需要，也不是由皮肤科前台来开。"
+        },
+        {
+          "en": "Crisp, natural, and helpful—it answers both parts of their question immediately and signals you're ready to read off your member ID.",
+          "ja": "簡潔でとても自然です。聞かれた2点にすぐ答えつつ、会員番号もいつでも読み上げられることをスマートに伝えられています。",
+          "ko": "간결하고 아주 자연스러워요. 질문 두 가지에 바로 답하면서 회원 번호도 바로 불러 줄 준비가 됐다는 걸 매끄럽게 알려 줘요.",
+          "ne": "छोटो, स्वाभाविक र सहयोगी जवाफ—यसले दुवै प्रश्नको तुरुन्त उत्तर दिन्छ र तपाईं कार्डबाट \"member ID\" भन्न तयार हुनुहुन्छ भन्ने सङ्केत गर्छ।",
+          "zh": "干脆利落又贴心——一次性答全了保险公司和计划类型，还主动表明随时可以报出会员号。"
+        }
+      ]
     },
     {
       "id": "l69-q4",
@@ -2666,7 +2756,37 @@
         "ne": "'out-of-pocket cost' सँगै 'haven't met my deductible yet' बिलिङ स्टाफले प्रयोग गर्ने ठ्याक्कै वाक्यांश भएकाले उनीहरूले तपाईंको प्लानअनुसार लाग्ने दर चेक गरेर भनिदिन सक्छन्।",
         "zh": "把“out-of-pocket cost”（实际自付费用）和“haven't met my deductible yet”（年度免赔额还没凑满）放在一起问，正是诊所计费人员核查费用时最常用的标准说法。",
         "ko": "본인부담 비용(out-of-pocket cost)과 \"haven't met my deductible yet\"을 함께 말해 주면 수납 담당자가 제휴 수가 기준 예상 진료비를 정확히 안내해 줄 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Sounds confrontational and blames the clinic for something your insurance plan—not the doctor's office—actually sets.",
+          "ja": "責めるような口調に聞こえますし、免責金額（deductible）を決めているのはクリニックではなく保険会社なので、話が噛み合いません。",
+          "ko": "따지는 듯한 어조로 들릴 수 있어요. 게다가 공제액(deductible)은 병원이 아니라 보험사가 정하는 거라 질문 자체가 엇나가요.",
+          "ne": "यो झगडालु जस्तो सुनिन्छ, अनि \"deductible\" क्लिनिकले नभई तपाईंको बीमा कम्पनीले तोक्ने कुरा हो, त्यसैले यसले सही अनुमान दिँदैन।",
+          "zh": "语气听起来像在质问，而且免赔额是由你的保险计划定的，不是诊所定价，容易让对方陷入防御。"
+        },
+        {
+          "en": "Calm, clear, and spot-on—billing staff immediately recognize \"out-of-pocket cost\" and \"haven't met my deductible yet\" and can quote your contracted rate.",
+          "ja": "落ち着いていて的確です。\"out-of-pocket cost\" と \"haven't met my deductible yet\" は受付がすぐ料金を調べられる定番フレーズです。",
+          "ko": "차분하고 정확해요. \"out-of-pocket cost\"와 \"haven't met my deductible yet\"는 병원 수납 직원이 바로 예상 비용을 안내할 수 있는 정확한 표현이에요.",
+          "ne": "शान्त, स्पष्ट र व्यावहारिक छ—\"out-of-pocket cost\" र \"haven't met my deductible yet\" भन्दा बिलिङ स्टाफले तुरुन्तै अनुमानित खर्च बताउन सक्छन्।",
+          "zh": "语气平和又专业——\"out-of-pocket cost\" 和 \"haven't met my deductible yet\" 是账单人员最熟悉的标准表达，方便对方给出估算价。"
+        },
+        {
+          "en": "Asks the clinic to do something impossible—only your insurer tracks your deductible, so this sounds like a misunderstanding of how coverage works.",
+          "ja": "クリニックには免責金額を取り消す権限がないため、保険の仕組みを誤解しているように聞こえてしまいます。",
+          "ko": "병원은 공제액을 없애 줄 수 없어요. 공제액은 보험사가 관리하는 부분이라 보험 구조를 오해한 것처럼 들려요.",
+          "ne": "क्लिनिकले तपाईंको \"deductible\" रद्द गर्न सक्दैन—त्यो बीमा कम्पनीको नियम हो, त्यसैले यस्तो सोध्दा बीमाको प्रक्रिया नबुझेको जस्तो सुनिन्छ।",
+          "zh": "诊所根本无权取消你的免赔额，那是保险公司计算的额度，这么问会显得不太了解医保规则。"
+        },
+        {
+          "en": "Asks for the uninsured self-pay rate instead of your in-network deductible rate, which can give you the wrong estimate and hide that you have insurance.",
+          "ja": "無保険（自費診療）の料金を聞いてしまっています。保険加入者の契約料金（contracted rate）とは金額が異なることが多いです。",
+          "ko": "보험이 없을 때의 비급여 금액을 묻는 표현이에요. 보험 네트워크 계약 수가와 달라서 엉뚱한 금액을 안내받을 수 있어요.",
+          "ne": "यसले बीमा नभएको मान्छेले तिर्ने शुल्क सोधेको जस्तो हुन्छ, जसले गर्दा तपाईंको बीमाको सहुलियत दरभन्दा फरक र गलत अनुमान आउन सक्छ।",
+          "zh": "这相当于在问无保险自费价，而不是网络内协议价，不仅容易得到不准的报价，还会让对方误以为你没保险。"
+        }
+      ]
     },
     {
       "id": "l69-q5",
@@ -2690,7 +2810,307 @@
         "ne": "ठ्याक्कै बार र समय खुलाएर समय सार्न (reschedule) माग्नुस् अनि २४ घण्टाभन्दा अगाडि नै फोन गरेको कुरा बताउनुस्। त्यसो गर्दा कुरा पनि शिष्ट सुनिन्छ र जरिवाना पनि लाग्दैन।",
         "zh": "先报清要改约的具体日期和时间，再顺带说明自己提前了 24 小时以上（“more than 24 hours ahead”）通知，礼貌干脆，也能免去违约取消费。",
         "ko": "정확한 예약 요일과 시간을 말하며 일정 변경(reschedule)을 요청하고, \"more than 24 hours ahead\"라고 미리 밝히면 예의 바르면서도 위약금 없이 일정을 옮길 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Abrupt and defensive—leading with \"don't charge my card\" creates tension right away, and it cancels instead of moving the visit.",
+          "ja": "ぶっきらぼうで身構えた印象を与えます。いきなり \"don't charge my card\" と言うと角が立ちますし、日程変更ではなくキャンセルに聞こえます。",
+          "ko": "너무 퉁명스럽고 방어적이에요. 다짜고짜 \"don't charge my card\"라고 하면 분위기가 경직되고, 일정 변경이 아니라 취소 통보처럼 들려요.",
+          "ne": "यो अलि रूखो र आक्रामक सुनिन्छ—सुरुमै \"don't charge my card\" भन्दा माहोल असहज हुन्छ, अनि यसमा समय सार्ने कुरा पनि छैन।",
+          "zh": "语气太冲、防备心太重，一上来就说 \"don't charge my card\" 容易把气氛搞僵，而且听起来像直接取消而不是改期。"
+        },
+        {
+          "en": "Sounds stiff and bossy, like commanding a computer system—it doesn't soften the request, ask to reschedule, or check the cancellation window.",
+          "ja": "システムに命令しているような事務的でキツい表現です。変更の希望もキャンセル料の確認も抜けてしまっています。",
+          "ko": "사람에게 말하기엔 너무 딱딱하고 명령조예요. 일정을 옮기고 싶다는 말도, 취소 수수료 확인도 빠져 있어요.",
+          "ne": "कम्प्युटरलाई आदेश दिएजस्तो रूखो र यान्त्रिक सुनिन्छ—न यसमा विनम्रता छ, न अर्को मिति सार्ने र शुल्क नलाग्ने कुरा स्पष्ट छ।",
+          "zh": "听起来像在命令电脑系统，过于生硬，既没说明要改期，也没礼貌确认取消费规定。"
+        },
+        {
+          "en": "Friendly, specific, and smart—naming the exact slot and casually confirming you're over 24 hours out keeps everything smooth and fee-free.",
+          "ja": "丁寧でわかりやすく、とてもスマートです。日時をはっきり伝えたうえで「24時間以上前なので無料ですよね」とさりげなく確認できています。",
+          "ko": "친절하고 명확하면서도 센스 있어요. 기존 예약 시간을 정확히 말하고 24시간 전이라 수수료가 없는지 부드럽게 확인해 매끄럽게 마무리해요.",
+          "ne": "मिलनसार, स्पष्ट र चतुर तरिका हो—सही दिन र समय बताउँदै २४ घण्टाभन्दा अगाडि खबर गरेको कुरा नम्रतापूर्वक पुष्टि गर्दा कुनै शुल्क नलागी काम बन्छ।",
+          "zh": "友好、清晰又周到——说清原预约时间，并顺带温和确认提前超过24小时不收费，沟通既顺畅又能避免纠纷。"
+        },
+        {
+          "en": "Sounds like you're asking permission to be a no-show rather than rescheduling ahead of time, which is the quickest way to trigger a late fee.",
+          "ja": "事前変更ではなく「無断欠席してもタダですか？」と聞いているように響き、かえってキャンセル料の対象になりやすい言い方です。",
+          "ko": "미리 일정을 바꾸려는 게 아니라 그냥 안 가도 돈을 안 내도 되냐고 묻는 것처럼 들려 오히려 노쇼 수수료를 부르기 쉬워요.",
+          "ne": "यो समय सार्नेभन्दा पनि \"नआइकन शुल्क नतिर्न मिल्छ?\" भनेर सोधेजस्तो सुनिन्छ, जुन सुन्दा उल्टै जरिवाना लाग्ने जोखिम हुन्छ।",
+          "zh": "听起来像在问“我能不能爽约还不交钱”，而不是提前改期，反而最容易触碰违约收费条款。"
+        }
+      ]
+    },
+    {
+      "id": "l69-q6",
+      "prompt": {
+        "en": "You just moved to a new neighborhood and found a nearby family clinic that's in-network with your plan. You've never been there before, and the receptionist picks up: \"Oak Street Family Medicine, how can I help you?\" What do you ask first?",
+        "ja": "新しい街に引っ越し、自分の保険が使える近所のファミリークリニックを見つけました。これまで一度も受診したことがありません。受付が電話に出て \"Oak Street Family Medicine, how can I help you?\" と言いました。最初にどう聞きますか？",
+        "ko": "새 동네로 이사 와서 본인 보험 네트워크에 포함되는 가까운 가정의학과 클리닉을 찾았어요. 한 번도 가 본 적 없는 곳인데, 데스크 직원이 전화를 받으며 \"Oak Street Family Medicine, how can I help you?\"라고 말해요. 가장 먼저 뭐라고 물어볼까요?",
+        "ne": "तपाईं भर्खरै नयाँ टोलमा सर्नुभएको छ र तपाईंको बीमा चल्ने नजिकैको फ्यामिली क्लिनिक भेट्नुभएको छ। तपाईं त्यहाँ पहिले कहिल्यै जानुभएको छैन। रिसेप्सनिस्टले फोन उठाएर \"Oak Street Family Medicine, how can I help you?\" भन्छन्। सुरुमा के सोध्नुहुन्छ?",
+        "zh": "你刚搬到新社区，找到一家离家近、而且在医保网络内的家庭诊所。你以前从未去过那里，前台接起电话说：\"Oak Street Family Medicine, how can I help you?\" 你第一句该怎么问？"
+      },
+      "options": [
+        "What's your next available opening next week?",
+        "Are you currently accepting new patients?",
+        "Can I just walk in today and sign up?",
+        "May I become a new customer at your clinic?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Leading with \"Are you currently accepting new patients?\" is the standard, polite way to find out if a clinic's doctors have room on their roster before discussing dates.",
+        "ja": "最初に \"Are you currently accepting new patients?\" と聞くのが、日程の話に入る前に新規受付をしているか確認する最も自然で定番の言い方です。",
+        "ko": "날짜를 잡기 전에 먼저 \"Are you currently accepting new patients?\"라고 묻는 것이 신규 환자를 받는지 확인하는 가장 자연스럽고 표준적인 표현이에요.",
+        "ne": "मिति वा समयको कुरा गर्नुअघि क्लिनिकमा नयाँ बिरामी लिइरहेको छ कि छैन भनेर सोध्ने सबैभन्दा स्वाभाविक र प्रचलित तरिका \"Are you currently accepting new patients?\" हो।",
+        "zh": "在聊具体时间之前，先问 \"Are you currently accepting new patients?\" 是美国诊所最标准、自然的开场问法，能立刻确认他们是否还收新病人。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Jumps straight to picking a time before checking if the clinic even takes first-time patients—this line fits much better once you're already an established patient.",
+          "ja": "新規患者を受け入れているか確認する前に、いきなり来週の空き枠を聞いています。これはすでにかかりつけの人が予約を取り直すときの表現です。",
+          "ko": "신규 환자를 받는지 확인도 하기 전에 바로 다음 주 빈 시간을 묻고 있어요. 이미 다니던 병원에서 예약을 잡을 때 더 어울리는 표현이에요.",
+          "ne": "नयाँ बिरामी लिन्छन् कि लिँदैनन् भन्ने थाहा नपाई सिधै अर्को हप्ताको समय सोधियो—यो वाक्य पहिले नै दर्ता भइसकेका बिरामीका लागि बढी सुहाउँछ।",
+          "zh": "还没确认诊所是否接收新病人就直接问下周空档，步骤跳太快了——这句话更适合老病人改约或复诊时说。"
+        },
+        {
+          "en": "Natural, polite, and exact—\"accepting new patients\" is the standard phrase clinic staff expect from first-time callers.",
+          "ja": "自然で丁寧、そして的確です。\"accepting new patients\" は初診の問い合わせで受付が一番聞き慣れている表現です。",
+          "ko": "자연스럽고 정중하면서 정확해요. \"accepting new patients\"는 처음 전화한 환자에게 병원 데스크가 가장 익숙하게 듣는 표현이에요.",
+          "ne": "स्वाभाविक, नम्र र सटीक छ—पहिलो पटक फोन गर्ने बिरामीबाट क्लिनिकका स्टाफले अपेक्षा गर्ने मानक अभिव्यक्ति यही हो।",
+          "zh": "自然、礼貌又地道——\"accepting new patients\" 是诊所前台最常听到的标准表达，一听就明白你的需求。"
+        },
+        {
+          "en": "Assumes you can just drop in unannounced—most primary care clinics require checking roster availability and scheduling ahead rather than walk-in sign-ups.",
+          "ja": "予約なしで飛び込み登録できる前提になっています。一般のかかりつけクリニックは事前確認と予約が必要なのが普通です。",
+          "ko": "예약 없이 바로 방문해 등록할 수 있다고 전제하는 말이에요. 대부분의 가정의학과 클리닉은 신규 환자 가능 여부를 먼저 확인하고 예약해야 해요.",
+          "ne": "यसले सिधै गएर दर्ता हुन मिल्छ भन्ने ठान्छ—तर धेरैजसो फ्यामिली क्लिनिकमा पहिले फोन गरेर नयाँ बिरामीको कोटा र समय लिनुपर्छ।",
+          "zh": "这默认可以直接上门登记——但美国大多数家庭诊所都需要先确认是否接收新病人并提前预约，不能直接 walk in 注册。"
+        },
+        {
+          "en": "Sounds stiff and off-register—medical offices refer to \"patients,\" not \"customers,\" and \"May I become...\" feels overly formal for a quick phone call.",
+          "ja": "硬くて場違いな表現です。病院では \"customers\" ではなく \"patients\" を使い、\"May I become...\" も電話のやり取りにはかしこまりすぎです。",
+          "ko": "어투가 딱딱하고 상황에 맞지 않아요. 병원에서는 \"customers\"가 아니라 \"patients\"라고 하며, \"May I become...\"도 전화 통화엔 지나치게 격식적이에요.",
+          "ne": "यो अलि औपचारिक र असुहाउँदो सुनिन्छ—क्लिनिकमा \"customers\" होइन \"patients\" भनिन्छ, अनि \"May I become...\" फोनमा अलि बढी किताबी सुनिन्छ।",
+          "zh": "语气偏生硬且用词不对——诊所说的是 \"patients\"（病人）而不是 \"customers\"（顾客），\"May I become...\" 打电话时也显得太书面。"
+        }
+      ]
+    },
+    {
+      "id": "l69-q7",
+      "prompt": {
+        "en": "You're feeling completely healthy, and your insurance covers one preventive wellness visit per year. After confirming your plan is in-network, the receptionist asks: \"Great — what kind of visit are we setting up today?\" What do you say?",
+        "ja": "体調はまったく問題ありませんが、保険で年1回の予防健診がカバーされています。保険がネットワーク内だと確認できたあと、受付が \"Great — what kind of visit are we setting up today?\" と聞いてきました。何と言いますか？",
+        "ko": "어디 아픈 곳은 없지만 보험에서 연 1회 예방 건강검진을 보장해 줘요. 보험이 네트워크 내인지 확인한 뒤 데스크 직원이 \"Great — what kind of visit are we setting up today?\"라고 물어요. 뭐라고 답할까요?",
+        "ne": "तपाईं पूरै स्वस्थ हुनुहुन्छ र तपाईंको बीमाले वर्षमा एक पटक निःशुल्क नियमित स्वास्थ्य जाँच कभर गर्छ। तपाईंको प्लान \"in-network\" रहेको पक्का भएपछि रिसेप्सनिस्टले सोध्छन्: \"Great — what kind of visit are we setting up today?\" तपाईं के भन्नुहुन्छ?",
+        "zh": "你身体完全健康，只是保险每年包含一次免费预防性体检。确认你的医保在网络内之后，前台问你：\"Great — what kind of visit are we setting up today?\" 你该怎么说？"
+      },
+      "options": [
+        "I'd be a new patient - I have Blue Cross PPO.",
+        "Do you have a same-day sick visit open today?",
+        "I want to book a general body check today.",
+        "I'd like to schedule an annual checkup."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"I'd like to schedule an annual checkup.\" is polite, idiomatic, and signals the desk to book and code your visit as routine preventive care rather than a sick visit.",
+        "ja": "\"I'd like to schedule an annual checkup.\" は丁寧で自然な表現で、体調不良の受診ではなく毎年の予防健診として予約・処理してもらうための合図になります。",
+        "ko": "\"I'd like to schedule an annual checkup.\"는 정중하고 자연스러운 표현으로, 아파서 오는 진료가 아니라 정기 예방 검진으로 정확히 예약하고 청구 분류되도록 도와줘요.",
+        "ne": "\"I'd like to schedule an annual checkup.\" नम्र र स्वाभाविक छ—यसले रिसेप्सनिस्टलाई यो बिरामी जाँच नभई नियमित वार्षिक स्वास्थ्य परीक्षण हो भनेर सही रूपमा बुक गर्न सजिलो बनाउँछ।",
+        "zh": "\"I'd like to schedule an annual checkup.\" 礼貌又地道，能明确告诉前台这是常规预防性年检，而不是生病看诊，避免账单分类出错。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Wrong timing—you've already confirmed your insurance is in-network, so repeating your plan info dodges the receptionist's question about what kind of visit you need.",
+          "ja": "タイミングがずれています。保険の確認はもう終わっているのにプラン情報を繰り返してしまい、「どんな受診か」という質問に答えられていません。",
+          "ko": "타이밍이 어긋났어요. 이미 보험이 네트워크 내인지 확인했는데 플랜 정보를 또 말하면 '어떤 진료인지' 묻는 질문에 답하지 못하게 돼요.",
+          "ne": "समय मिलेन—तपाईंको बीमा \"in-network\" हो भन्ने पहिले नै पक्का भइसकेको छ, त्यसैले प्लानको विवरण दोहोर्‍याउँदा कुन किसिमको जाँच हो भन्ने प्रश्नको उत्तर छुट्छ।",
+          "zh": "时机不对——你们已经确认过医保在网络内了，再重复保险计划不仅多余，还没回答对方问的“想约哪种就诊”。"
+        },
+        {
+          "en": "Mixes up visit types—asking for a \"sick visit\" when you're healthy can get your appointment coded and billed as a problem visit instead of covered preventive care.",
+          "ja": "受診の種類を混同しています。健康なのに \"sick visit\" で予約してしまうと、無料の予防健診ではなく通常の診察として請求される恐れがあります。",
+          "ko": "진료 유형을 헷갈렸어요. 건강한데 \"sick visit\"으로 잡으면 무료 예방 검진이 아니라 일반 증상 진료로 청구될 수 있어요.",
+          "ne": "यसमा जाँचको प्रकार मिसियो—तपाईं स्वस्थ हुँदाहुँदै \"sick visit\" माग्नुभयो भने निःशुल्क नियमित जाँचको सट्टा बिरामी जाँचको बिल आउन सक्छ।",
+          "zh": "混淆了就诊类型——明明没生病却要约 \"sick visit\"，诊所可能会按看病问诊来计费，白白失去免费的年度预防体检福利。"
+        },
+        {
+          "en": "Sounds translated rather than idiomatic—\"general body check\" isn't standard U.S. clinic phrasing, and \"I want to...\" feels slightly blunter than \"I'd like to...\".",
+          "ja": "直訳っぽく不自然です。\"general body check\" はアメリカの病院ではあまり使われない言い方で、\"I want to...\" も \"I'd like to...\" より少し直接的です。",
+          "ko": "직역한 듯 부자연스러워요. 미국 병원에서는 \"general body check\"라고 잘 하지 않고, \"I want to...\"도 \"I'd like to...\"보다 살짝 무뚝뚝하게 들려요.",
+          "ne": "यो अनुवाद गरेजस्तो अस्वाभाविक सुनिन्छ—अमेरिकी क्लिनिकमा \"general body check\" भनिँदैन, र \"I want to...\" भन्दा \"I'd like to...\" धेरै नम्र सुनिन्छ।",
+          "zh": "听起来有点像中式直译——美国诊所通常不说 \"general body check\"，而且 \"I want to...\" 的语气也不如 \"I'd like to...\" 柔和礼貌。"
+        },
+        {
+          "en": "Clean, polite, and exact—\"annual checkup\" is the everyday U.S. clinic phrase for a yearly preventive exam.",
+          "ja": "すっきり丁寧で的確です。\"annual checkup\" はアメリカの病院で毎年の定期健診を指す定番表現です。",
+          "ko": "깔끔하고 정중하면서 정확해요. \"annual checkup\"은 미국 병원에서 연례 정기 검진을 뜻하는 가장 자연스러운 표현이에요.",
+          "ne": "स्पष्ट, नम्र र सटीक छ—वार्षिक नियमित स्वास्थ्य जाँचका लागि अमेरिकी क्लिनिकमा बोलिने स्वाभाविक अभिव्यक्ति \"annual checkup\" नै हो।",
+          "zh": "简洁、礼貌又准确——\"annual checkup\" 就是美国诊所里最地道的“年度常规体检”说法。"
+        }
+      ]
+    },
+    {
+      "id": "l69-q8",
+      "prompt": {
+        "en": "You just started a new job with a new health plan, and you're calling an allergy specialist's office for the first time. You aren't sure whether your plan requires permission from your regular doctor before you can be seen. Before picking a date, what do you ask the receptionist?",
+        "ja": "転職して新しい健康保険に切り替わり、初めてアレルギー専門医のクリニックに電話をしています。受診前にかかりつけ医の許可が必要かどうか分かりません。日程を選ぶ前に、受付へどう聞きますか？",
+        "ko": "새 직장으로 옮기며 건강보험이 바뀌었고, 알레르기 전문의 병원에 처음 전화를 걸었어요. 진료를 받기 전에 주치의 허가가 필요한 플랜인지 잘 모르겠어요. 날짜를 잡기 전에 데스크 직원에게 뭐라고 물어볼까요?",
+        "ne": "तपाईंले नयाँ जागिरसँगै नयाँ स्वास्थ्य बीमा पाउनुभएको छ र पहिलो पटक एलर्जी विशेषज्ञको क्लिनिकमा फोन गर्दै हुनुहुन्छ। त्यहाँ देखाउनुअघि आफ्नो नियमित डाक्टरको अनुमति चाहिन्छ कि चाहिँदैन भन्ने तपाईंलाई थाहा छैन। मिति छान्नुअघि रिसेप्सनिस्टलाई के सोध्नुहुन्छ?",
+        "zh": "你刚换了新工作，也换了新的医保计划，正第一次打电话给过敏专科诊所。你不确定你的计划是不是必须先经过家庭医生同意才能看专科。选日期前，你该怎么问前台？"
+      },
+      "options": [
+        "Do I need a referral, or can I book directly?",
+        "Roughly what would my out-of-pocket cost be if I haven't met my deductible yet?",
+        "Should I bring a recommendation letter from my regular doctor?",
+        "Can I skip my primary doctor and just walk in tomorrow?"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "\"Do I need a referral, or can I book directly?\" uses exact clinic terminology and gives the receptionist a simple either-or question they can answer on the spot.",
+        "ja": "\"Do I need a referral, or can I book directly?\" は病院の専門用語を的確に使っており、受付がすぐ「要る・要らない」で答えられる聞き方です。",
+        "ko": "\"Do I need a referral, or can I book directly?\"는 병원에서 쓰는 정확한 용어로 물어봐서 데스크 직원이 바로 명확하게 답해 줄 수 있어요.",
+        "ne": "\"Do I need a referral, or can I book directly?\" ले क्लिनिकको सही शब्दावली प्रयोग गर्छ र रिसेप्सनिस्टलाई तुरुन्तै स्पष्ट जवाफ दिन सजिलो बनाउँछ।",
+        "zh": "\"Do I need a referral, or can I book directly?\" 用词精准，给前台一个清晰的是非选择题，对方马上就能告诉你该怎么约。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Natural, concise, and exact—pairing \"referral\" with \"book directly\" immediately tells the desk you're checking PPO vs. HMO booking rules.",
+          "ja": "自然で簡潔、しかも的確です。\"referral\" と \"book directly\" を並べることで、紹介状が必要かすぐ確認できます。",
+          "ko": "자연스럽고 간결하면서 정확해요. \"referral\"과 \"book directly\"를 함께 물으면 바로 예약 가능한지 여부를 깔끔하게 확인할 수 있어요.",
+          "ne": "स्वाभाविक, छोटो र सटीक छ—\"referral\" र \"book directly\" सँगै सोध्दा तपाईंले प्लानको नियम बुझ्न खोज्नुभएको तुरुन्त स्पष्ट हुन्छ।",
+          "zh": "自然、简洁又精准——把 \"referral\" 和 \"book directly\" 放在一起问，前台立刻明白你在确认是否要先走家庭医生转诊。"
+        },
+        {
+          "en": "Great billing question for later in the call, but right now it misses your main goal of checking whether you can even book without going through your primary doctor.",
+          "ja": "費用の確認自体は大切ですが、今は「かかりつけ医を通さず直接予約できるか」を知りたい場面なので、話の焦点がずれています。",
+          "ko": "나중에 비용을 확인할 땐 좋은 질문이지만, 지금은 주치의를 거치지 않고 바로 예약할 수 있는지부터 확인해야 하는 타이밍이에요.",
+          "ne": "खर्च सोध्नु पछि उपयोगी हुन्छ, तर अहिलेको मुख्य कुरा नियमित डाक्टरको अनुमतिबिना सीधै बुक गर्न मिल्छ कि मिल्दैन भनेर जान्नु हो।",
+          "zh": "这是后面问费用时的好问题，但眼下你最先要确认的是能不能直接预约，这样问偏离了当前重点。"
+        },
+        {
+          "en": "Wrong vocabulary—\"recommendation letter\" is for jobs or school admissions, whereas U.S. clinics call it a \"referral\" and usually transmit it directly between offices.",
+          "ja": "語彙の選択がずれています。\"recommendation letter\" は就職や進学の推薦状で、医療では \"referral\" と言い、通常は病院同士で直接やり取りします。",
+          "ko": "단어 선택이 어색해요. \"recommendation letter\"는 취업이나 입학용 추천서이고, 병원에서는 \"referral\"이라고 하며 보통 병원 간에 직접 전달해요.",
+          "ne": "यहाँ शब्द चयन गलत भयो—\"recommendation letter\" जागिर वा पढाइका लागि हुन्छ; अस्पतालमा \"referral\" भनिन्छ र प्रायः क्लिनिकबाट सीधै पठाइन्छ।",
+          "zh": "用词不对——\"recommendation letter\" 是求职或升学用的推荐信，看病要说 \"referral\"，而且一般由诊所直接转给专科，不用自己拿着纸质信。"
+        },
+        {
+          "en": "Comes across pushy and overly casual—\"just walk in\" treats a specialist's office like an urgent care instead of politely asking about booking rules.",
+          "ja": "少し強引で雑な印象になります。\"just walk in\" と言うと、予約制の専門医に飛び込みで行こうとしているように聞こえてしまいます。",
+          "ko": "다소 무례하고 성급하게 들려요. \"just walk in\"이라고 하면 예약제 전문 병원에 그냥 불쑥 찾아가겠다는 느낌을 줄 수 있어요.",
+          "ne": "यो अलि दबाबपूर्ण र हेलचेक्र्याइँ गरेजस्तो सुनिन्छ—\"just walk in\" भन्दा विशेषज्ञ क्लिनिकको नियम नबुझी सीधै पस्न खोजेजस्तो देखिन्छ।",
+          "zh": "听起来太随意甚至有点强硬——专科诊所大多需要预约，\"just walk in\" 会让人觉得你想直接闯门看病，而不是礼貌询问预约规则。"
+        }
+      ]
+    },
+    {
+      "id": "l69-q9",
+      "prompt": {
+        "en": "You're booking a hands-on knee exam with a busy orthopedist, and the scheduler says: \"The earliest opening I have is three weeks out — should I book that for you?\" You want to lock in that date as a backup while hoping to get seen sooner if someone cancels. What do you say?",
+        "ja": "人気の整形外科医で直接触診してもらう膝の診察を予約しようとしていますが、受付に \"The earliest opening I have is three weeks out — should I book that for you?\" と言われました。念のためその枠は確保しつつ、キャンセルが出たら早めに診てもらいたい場合、どう返しますか？",
+        "ko": "인기 많은 정형외과 전문의에게 직접 진찰받는 무릎 검진을 예약하려는데, 직원이 \"The earliest opening I have is three weeks out — should I book that for you?\"라고 말해요. 일단 그 날짜를 예비로 잡아 두되, 취소 자리가 나면 더 빨리 보고 싶을 때 뭐라고 말할까요?",
+        "ne": "तपाईं व्यस्त हाडजोर्नी विशेषज्ञकहाँ घुँडाको प्रत्यक्ष जाँच बुक गर्दै हुनुहुन्छ। स्टाफले भन्छन्: \"The earliest opening I have is three weeks out — should I book that for you?\" तपाईं त्यो मिति ब्याकअपका रूपमा पक्का गर्न चाहनुहुन्छ, तर कोही क्यान्सिल भए अझ छिटो देखाउन पाए हुन्थ्यो भन्ने सोच्नुभएको छ। के भन्नुहुन्छ?",
+        "zh": "你正在约一位很抢手的骨科医生做面对面的膝盖触诊，预约员说：\"The earliest opening I have is three weeks out — should I book that for you?\" 你想先锁定这个日期保底，同时希望有人退号时能提前看诊。你该怎么回复？"
+      },
+      "options": [
+        "Yes please, and let me know if an earlier telehealth slot opens up.",
+        "No thanks, I'll just wait until someone cancels an earlier slot.",
+        "Sounds good! Could you also put me on the waitlist?",
+        "Okay, can you call me every morning to check for cancellations?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"Sounds good! Could you also put me on the waitlist?\" locks in your backup slot warmly and taps into the clinic's cancellation list without sounding demanding.",
+        "ja": "\"Sounds good! Could you also put me on the waitlist?\" なら、3週間後の枠を気持ちよく確保しつつ、キャンセル待ちにも自然に入れてもらえます。",
+        "ko": "\"Sounds good! Could you also put me on the waitlist?\"라고 하면 3주 뒤 예약을 기분 좋게 확보하면서 취소 대기자 명단에도 부담 없이 올릴 수 있어요.",
+        "ne": "\"Sounds good! Could you also put me on the waitlist?\" भन्दा तीन हप्तापछिको मिति सुरक्षित हुन्छ र कोही क्यान्सिल भए छिटो पालो पाउने \"waitlist\" मा पनि नम्रतापूर्वक नाम टिपाउन सकिन्छ।",
+        "zh": "\"Sounds good! Could you also put me on the waitlist?\" 既爽快保住了三周后的保底号，又礼貌加入了诊所的候补名单，完全不会显得催促。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Great line for a remote follow-up, but it misses the cue that you're booking a hands-on knee exam that has to be done in person, not over telehealth.",
+          "ja": "オンライン診療で済む相談なら良い表現ですが、今回は直接触診が必要な膝の診察なので、telehealth を頼むのは状況に合いません。",
+          "ko": "비대면 상담이라면 좋은 표현이지만, 직접 만져 보고 진찰해야 하는 무릎 진료라 telehealth를 요청하면 상황에 맞지 않아요.",
+          "ne": "अनलाइन परामर्शका लागि यो वाक्य राम्रो हो, तर घुँडाको प्रत्यक्ष जाँच \"telehealth\" बाट सम्भव नहुने भएकाले यो परिस्थितिमा मिल्दैन।",
+          "zh": "这句话适合远程复诊，但你约的是需要医生当面检查的膝盖触诊，要求 telehealth（线上问诊）并不符合实际情况。"
+        },
+        {
+          "en": "Turns down your guaranteed backup slot completely—if no one cancels early, you'll end up waiting even longer than three weeks.",
+          "ja": "せっかくの3週間後の確実な予約を断ってしまっています。キャンセルが出なければ、さらに待つことになりかねません。",
+          "ko": "확실한 3주 뒤 예비 예약마저 거절해 버렸어요. 취소 자리가 안 나오면 오히려 더 오래 기다리게 돼요.",
+          "ne": "यसो गर्दा तीन हप्तापछिको पक्का समय पनि गुम्छ—यदि कसैले क्यान्सिल गरेन भने झन् धेरै समय कुर्नुपर्ने हुन्छ।",
+          "zh": "这等于放弃了三周后的保底名额——万一没人取消，你最后只会等得更久。"
+        },
+        {
+          "en": "Upbeat, polite, and practical—it secures your backup appointment and uses the exact phrase \"put me on the waitlist\" to catch earlier cancellations.",
+          "ja": "前向きで丁寧、しかも実用的です。予備の予約を押さえつつ、\"put me on the waitlist\" の一言で早い空き枠も狙えます。",
+          "ko": "밝고 정중하면서도 실용적이에요. 기본 예약을 잡아 두고 \"put me on the waitlist\"라는 정확한 표현으로 더 빠른 취소 자리도 노릴 수 있어요.",
+          "ne": "सकारात्मक, नम्र र व्यावहारिक छ—यसले तीन हप्तापछिको समय पक्का गर्छ र छिटो खाली भए खबर पाउन \"put me on the waitlist\" भन्ने सही अभिव्यक्ति प्रयोग गर्छ।",
+          "zh": "积极、礼貌又实用——先保住预约，再用诊所最熟悉的标准说法 \"put me on the waitlist\" 盯住更早的退号。"
+        },
+        {
+          "en": "Sounds pushy and impractical—asking staff to phone you every morning puts an awkward daily chore on them when clinics already run a standard waitlist.",
+          "ja": "強引で非現実的に聞こえます。通常のキャンセル待ちシステムがあるのに、毎朝電話してほしいと頼むのは受付に無理を強いる印象です。",
+          "ko": "다소 무리하고 부담스럽게 들려요. 병원에 이미 대기자 명단 시스템이 있는데 매일 아침 전화해 달라고 부탁하면 직원에게 과한 요구가 돼요.",
+          "ne": "यो अलि दबाबपूर्ण र अव्यावहारिक सुनिन्छ—क्लिनिकमा पहिले नै \"waitlist\" को व्यवस्था हुँदाहुँदै स्टाफलाई हरेक बिहान फोन गर्न लगाउनु असहज हुन्छ।",
+          "zh": "听起来既催人又不现实——诊所本来就有候补名单，让工作人员每天早上打电话帮你查会显得很冒昧。"
+        }
+      ]
+    },
+    {
+      "id": "l69-q10",
+      "prompt": {
+        "en": "You're on an HMO plan, and a skin clinic told you they need official authorization from your regular doctor before they can see you. You call your regular doctor's front desk. How do you make this request?",
+        "ja": "あなたは HMO プランに加入していて、皮膚科クリニックから「診察前にかかりつけ医からの正式な承認が必要」と言われました。かかりつけ医の受付に電話をかけました。どうお願いしますか？",
+        "ko": "HMO 플랜을 쓰고 있는데, 피부과 병원에서 진료를 보려면 먼저 주치의의 공식 승인이 필요하다고 안내했어요. 원래 다니는 주치의 병원 데스크에 전화를 걸었는데, 어떻게 요청하면 좋을까요?",
+        "ne": "तपाईं HMO प्लानमा हुनुहुन्छ, र एउटा छाला क्लिनिकले तपाईंलाई जाँच्नुअघि तपाईंको नियमित डाक्टरको आधिकारिक स्वीकृति चाहिन्छ भन्यो। तपाईंले आफ्नो नियमित डाक्टरको रिसेप्सनमा फोन गर्नुभयो। यो अनुरोध कसरी गर्नुहुन्छ?",
+        "zh": "你用的是 HMO 医保计划，一家皮肤科诊所告诉你，必须先拿到你家庭医生的正式授权才能为你看诊。你打电话给家庭医生诊所的前台，该怎么提出这个请求？"
+      },
+      "options": [
+        "I have my insurance card right here if you need my member ID.",
+        "Could my primary care doctor send a referral over to dermatology?",
+        "Give me a permission slip for the skin doctor by this afternoon.",
+        "Can I book my dermatology exam directly with your front desk today?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Could my primary care doctor send a referral over to dermatology?\" is polite, natural, and uses the exact terms your regular clinic's desk needs to start the referral right away.",
+        "ja": "\"Could my primary care doctor send a referral over to dermatology?\" は丁寧で自然な頼み方で、かかりつけの受付がすぐ紹介状の手続きに入れる表現です。",
+        "ko": "\"Could my primary care doctor send a referral over to dermatology?\"는 정중하고 자연스러워, 주치의 병원 데스크가 바로 피부과 의뢰서 절차를 진행할 수 있게 해 줘요.",
+        "ne": "\"Could my primary care doctor send a referral over to dermatology?\" नम्र र स्वाभाविक छ—यसले तपाईंको नियमित क्लिनिकलाई तुरुन्तै छाला रोग विभागमा \"referral\" पठाउने प्रक्रिया सुरु गर्न स्पष्ट निर्देशन दिन्छ।",
+        "zh": "\"Could my primary care doctor send a referral over to dermatology?\" 礼貌、地道，直接说清了要家庭医生把转诊单发给皮肤科，前台马上就能帮你办。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Misses the moment—your regular doctor's office already has your insurance on file, and this doesn't even mention that you need a referral sent to dermatology.",
+          "ja": "場面に合っていません。かかりつけのクリニックにはすでに保険情報が登録されていますし、皮膚科への紹介状をお願いしたい肝心の用件が抜けています。",
+          "ko": "상황에 맞지 않아요. 원래 다니던 주치의 병원에는 이미 보험 정보가 등록돼 있고, 정작 필요한 피부과 의뢰서 요청도 빠져 있어요.",
+          "ne": "यो प्रसङ्गसँग मिलेन—तपाईंको नियमित क्लिनिकमा बीमाको विवरण पहिले नै हुन्छ, अनि यसमा छाला रोग क्लिनिकमा \"referral\" पठाउने मुख्य अनुरोध नै छुटेको छ।",
+          "zh": "答非所问——你的家庭医生诊所本来就有你的保险资料，而且这句话完全没提你需要把转诊单发给皮肤科。"
+        },
+        {
+          "en": "Polite, idiomatic, and clear—using \"primary care doctor\" and \"send a referral over to dermatology\" sounds completely natural to any U.S. clinic desk.",
+          "ja": "丁寧で自然、そして明確です。\"primary care doctor\" と \"send a referral over to dermatology\" はアメリカの受付でそのまま通じる定番表現です。",
+          "ko": "정중하고 자연스러우면서 명확해요. \"primary care doctor\"와 \"send a referral over to dermatology\"는 미국 병원 데스크에서 아주 자연스럽게 통하는 표현이에요.",
+          "ne": "नम्र, स्वाभाविक र स्पष्ट छ—\"primary care doctor\" र \"send a referral over to dermatology\" अमेरिकी क्लिनिकमा एकदम स्वाभाविक रूपमा प्रयोग हुने अभिव्यक्ति हो।",
+          "zh": "礼貌、地道又清楚——\"primary care doctor\" 和 \"send a referral over to dermatology\" 都是美国诊所最自然的日常说法。"
+        },
+        {
+          "en": "Too demanding and off-vocabulary—\"Give me...\" sounds abrupt, \"permission slip\" belongs to school trips rather than healthcare, and demanding it \"by this afternoon\" feels pushy.",
+          "ja": "命令口調で語彙も不自然です。\"Give me...\" はきつく、\"permission slip\" は学校の遠足の許可証のような表現で、\"by this afternoon\" と急かすのも高圧的に響きます。",
+          "ko": "명령조에 단어도 어색해요. \"Give me...\"는 퉁명스럽고, \"permission slip\"은 학교 체험학습 허가서 같은 느낌이며 \"by this afternoon\"까지 붙이면 재촉하는 인상을 줘요.",
+          "ne": "यो अलि आदेशात्मक र गलत शब्द प्रयोग भएको वाक्य हो—\"Give me...\" रूखो सुनिन्छ, \"permission slip\" विद्यालयको चिठीजस्तो सुनिन्छ, र \"by this afternoon\" भन्दा दबाब दिएजस्तो हुन्छ।",
+          "zh": "语气太强硬而且用词不对——\"Give me...\" 显得生硬，\"permission slip\" 像是学校郊游的家长同意书，催着 \"by this afternoon\" 也太冒昧。"
+        },
+        {
+          "en": "Mixes up which office does what—your primary care desk sends the referral, while the separate dermatology clinic is the one that books your skin exam.",
+          "ja": "窓口の役割を取り違えています。かかりつけ医の受付は紹介状を送るだけで、皮膚科の診察予約は皮膚科クリニック側で取るのが基本です。",
+          "ko": "어느 병원이 무엇을 하는지 헷갈렸어요. 주치의 데스크는 의뢰서를 보내 주는 곳이고, 피부과 진료 예약은 피부과 병원에서 따로 잡아야 해요.",
+          "ne": "कुन क्लिनिकले के काम गर्छ भन्ने कुरा मिसियो—तपाईंको नियमित डाक्टरको अफिसले \"referral\" मात्र पठाउँछ, जाँचको अपोइन्टमेन्ट भने छाला रोग क्लिनिकमै बुक गर्नुपर्छ।",
+          "zh": "把两家诊所的职责搞混了——家庭医生前台只负责发转诊单，具体的皮肤科看诊时间需要找皮肤科诊所来约。"
+        }
+      ]
     }
   ],
   "prevLesson": {

@@ -2704,7 +2704,37 @@
         "ne": "महिनाको नामै ('July eighth') भन्नुभयो भने MM/DD र DD/MM ढाँचामा झुक्किने डर हुँदैन, अनि पूरा SSN नसुनाई अन्तिम चार अङ्क मात्र दिँदा तपाईंको गोपनीयता पनि सुरक्षित रहन्छ।",
         "zh": "开口直接报英文月份名（“July eighth”）能避免月和日顺序听混，社安号按要求只报最后4位也更保护隐私。",
         "ko": "월을 \"July\"처럼 이름으로 또박또박 말해야 '월/일'(미국식)과 '일/월' 순서가 헷갈리지 않아요. 또 사회보장번호 전체를 부르지 않고 뒤 네 자리만 말해야 개인정보를 안전하게 지킬 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Saying \"eighth of seven\" sounds unnatural in US English and causes month/day confusion, and reading all nine SSN digits aloud at a desk creates an unnecessary privacy risk.",
+          "ja": "\"eighth of seven\" はアメリカ英語では不自然で月日の取り違えを招きますし、SSNの全9桁を口頭で伝えるのはプライバシー面でも危険です。",
+          "ko": "\"eighth of seven\"은 미국 영어에서 부자연스럽고 월/일 혼동을 부르며, SSN 아홉 자리를 전부 소리 내어 말하는 것도 개인정보 유출 위험이 커요.",
+          "ne": "\"eighth of seven\" भन्नु अमेरिकी अंग्रेजीमा अस्वाभाविक सुनिन्छ र महिना–गतेमा अलमल गराउँछ; साथै SSN का सबै ९ अंक चर्को स्वरमा भन्नु गोपनीयताका हिसाबले पनि सुरक्षित हुँदैन।",
+          "zh": "\"eighth of seven\" 在美式英语里很别扭，容易让人搞混月和日；而且在办公桌前直接念出 SSN 全部九位数字也有很大的隐私风险。"
+        },
+        {
+          "en": "Saying the month name aloud (\"July eighth, ninety-nine\") prevents MM/DD mix-ups, and giving only the last four digits naturally matches US verification etiquette while keeping your SSN private.",
+          "ja": "月名を声に出して \"July eighth, ninety-nine\" と言えば月日の誤解を防げますし、下4桁だけを伝えるのがアメリカの本人確認では自然で安全です。",
+          "ko": "\"July eighth, ninety-nine\"처럼 월 이름을 직접 말하면 날짜 순서 혼동을 막을 수 있고, 끝 네 자리만 알려 주는 게 미국 본인 확인 절차에도 딱 맞고 안전해요.",
+          "ne": "महिनाको नाम स्पष्ट बोलेर \"July eighth, ninety-nine\" भन्दा मिति क्रमको अलमल हुँदैन, र अन्तिम चार अंक मात्र दिनु अमेरिकी प्रक्रियाअनुसार स्वाभाविक र सुरक्षित हुन्छ।",
+          "zh": "直接念出月份名 \"July eighth, ninety-nine\" 可以避免月日顺序误会，只报 SSN 后四位既符合美国核验习惯，又能保护个人隐私。"
+        },
+        {
+          "en": "Reading \"08/07/99\" in DD/MM order sounds like August 7 in the US, and saying you don't know what \"last four\" means stalls a routine identity check.",
+          "ja": "\"08/07/99\" の順で言うとアメリカでは8月7日と誤解されますし、\"last four\" の意味が分からないと返すだけでは確認手続きが止まってしまいます。",
+          "ko": "\"08/07/99\"을 일/월 순서로 읽으면 미국에서는 8월 7일로 오해하기 쉽고, \"last four\"가 뭔지 모른다고만 하면 간단한 본인 확인이 멈춰 버려요.",
+          "ne": "\"08/07/99\" भनेर दिन–महिना क्रममा पढ्दा अमेरिकामा अगस्ट ७ बुझिन्छ, र \"last four\" को अर्थ थाहा छैन भन्नाले सामान्य पहिचान जाँचमै अवरोध आउँछ।",
+          "zh": "按日/月顺序念 \"08/07/99\" 在美国会被听成 8 月 7 日，而说不知道 \"last four\" 是什么会让常规的身份核对卡壳。"
+        },
+        {
+          "en": "Giving just a season (\"summer ninety-nine\") won't verify an official HR record, and it completely leaves out the last four digits of your Social Security number.",
+          "ja": "\"summer ninety-nine\" のような大まかな言い方ではHRの公式確認になりませんし、求められたSSNの下4桁にも答えられていません。",
+          "ko": "\"summer ninety-nine\"처럼 계절만 말해서는 HR 공식 본인 확인이 안 되고, 요청받은 사회보장번호 끝 네 자리도 완전히 빠져 있어요.",
+          "ne": "\"summer ninety-nine\" जस्तो मौसम मात्र बताउँदा HR को आधिकारिक अभिलेख प्रमाणित हुँदैन, र तपाईंले SSN को अन्तिम चार अंक पनि पूरै छुटाउनुभएको छ।",
+          "zh": "只说 \"summer ninety-nine\" 这样模糊的季节无法完成 HR 正式核验，而且完全漏掉了对方要的社安号后四位。"
+        }
+      ]
     },
     {
       "id": "l72-q2",
@@ -2728,7 +2758,37 @@
         "ne": "REAL ID का लागि DMV काउन्टरमा मोबाइलको PDF मानिँदैन। त्यसैले घरभाडा सम्झौता (lease) र बत्तीको बिलजस्ता दुइटा प्रिन्ट गरिएका आधिकारिक कागजपत्र लैजानै पर्छ।",
         "zh": "DMV 办理 REAL ID 不认手机上的 PDF，必须出示2份印有现住址的纸质官方文件，签字租房合同加电费单正是标准组合。",
         "ko": "DMV 창구에서는 \"REAL ID\"용 거주 증명 서류로 휴대폰 PDF 화면을 받지 않아요. 서명된 임대차 계약서와 공과금 고지서처럼 현재 주소가 적힌 공식 서류 두 가지를 꼭 인쇄해서 챙겨야 해요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "DMV counters generally reject phone PDFs for REAL ID residency verification, so showing documents on your screen will usually get your application turned away.",
+          "ja": "REAL ID の居住証明ではスマホ画面のPDFは受け付けてもらえないことが多く、紙で持参しないと手続きを断られてしまいます。",
+          "ko": "REAL ID 거주 증명은 DMV 창구에서 휴대폰 PDF를 받아 주지 않는 경우가 많아, 화면만 보여 주면 접수가 거절되기 쉬워요.",
+          "ne": "REAL ID को ठेगाना प्रमाणका लागि DMV काउन्टरले फोनको PDF प्रायः अस्वीकार गर्छ, त्यसैले स्क्रिन देखाउँदा तपाईंको काम रोकिन सक्छ।",
+          "zh": "办理 REAL ID 的居住证明时，DMV 柜台通常不接受手机上的 PDF，只给对方看屏幕很可能会被直接退回。"
+        },
+        {
+          "en": "Reciting your address from memory doesn't count as legal proof—the clerk has to inspect and scan two printed official documents showing your current street address.",
+          "ja": "住所を口頭で暗唱しても公式な証明にはなりません。現住所が印刷された公的書類を2点、窓口で確認・スキャンしてもらう必要があります。",
+          "ko": "주소를 외워서 말로만 알려 주는 건 공식 증빙이 안 돼요. 직원이 현재 주소가 인쇄된 종이 서류 두 가지를 직접 확인하고 스캔해야 해요.",
+          "ne": "ठेगाना मुखले सुनाउँदा कानुनी प्रमाण मानिँदैन—कर्मचारीले तपाईंको हालको ठेगाना छापिएको दुईवटा कागजी प्रमाण हेरेर स्क्यान गर्नुपर्छ।",
+          "zh": "光靠口头背出地址不算有效证明，工作人员必须核对并扫描两份印有你当前住址的纸质正式文件。"
+        },
+        {
+          "en": "Naming two accepted printed documents—a signed lease and a recent utility bill—shows you came prepared and keeps your REAL ID verification moving smoothly.",
+          "ja": "署名済みの賃貸契約書と直近の電気代請求書という定番の紙書類2点をはっきり伝えられるので、REAL ID の確認がスムーズに進みます。",
+          "ko": "서명된 임대차 계약서와 지난달 전기요금 고지서처럼 인정되는 종이 서류 두 가지를 딱 짚어 말하면 준비된 인상을 주고 REAL ID 확인도 매끄럽게 넘어가요.",
+          "ne": "हस्ताक्षरित घरभाडा सम्झौता र अघिल्लो महिनाको बिजुली बिलजस्ता मान्य कागजी प्रमाणको नाम स्पष्ट बताउँदा तपाईंको REAL ID जाँच छिटो र सहज रूपमा अघि बढ्छ।",
+          "zh": "直接说明带了签字的租房合同和上个月的电费账单这两份合规纸质文件，既显得准备充分，也能让 REAL ID 审核顺利推进。"
+        },
+        {
+          "en": "A gym membership card isn't an accepted residency document, and without your current street address printed on it, the clerk can't use it for REAL ID.",
+          "ja": "ジムの会員証は公的な居住証明にならず、しかも現住所の記載がないため、REAL ID の審査書類としては使えません。",
+          "ko": "헬스장 회원 카드는 공식 거주 증빙 서류가 아닌 데다 현재 주소도 적혀 있지 않아 REAL ID 심사에는 쓸 수 없어요.",
+          "ne": "जिमको सदस्यता कार्ड आधिकारिक ठेगाना प्रमाण होइन, र त्यसमा हालको ठेगाना पनि नछापिएको हुँदा कर्मचारीले REAL ID का लागि स्वीकार गर्न सक्दैनन्।",
+          "zh": "健身房会员卡不属于官方居住证明，上面又没有印当前住址，工作人员根本无法用来办理 REAL ID。"
+        }
+      ]
     },
     {
       "id": "l72-q3",
@@ -2752,7 +2812,37 @@
         "ne": "गाडी नचलाउने बासिन्दाका लागि DMV ले जारी गर्ने फोटो आइडीलाई नै ठ्याक्कै 'non-driver state ID' भनिन्छ।",
         "zh": "“Non-driver state ID”正是 DMV 给不开车居民签发的官方身份证名称，直接这样说窗口人员一听就明白。",
         "ko": "운전을 하지 않는 거주자가 DMV에서 발급받는 사진 부착 공식 신분증의 정확한 명칭이 \"non-driver state ID\"예요. 아직 운전을 안 한다고 덧붙이며 신청하면 창구에서 바로 처리해 줘요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "\"Non-driver state ID\" is the exact official term clerks look for, and opening with \"I don't drive yet\" clearly frames your request in natural spoken English.",
+          "ja": "\"non-driver state ID\" は窓口でそのまま通じる正式名称で、\"I don't drive yet\" と添えることで目的がとても自然に伝わります。",
+          "ko": "\"non-driver state ID\"가 창구에서 바로 통하는 정확한 공식 명칭이고, \"I don't drive yet\"으로 운을 떼면 원하는 바가 아주 자연스럽게 전달돼요.",
+          "ne": "\"non-driver state ID\" नै DMV कर्मचारीले बुझ्ने ठ्याक्कै आधिकारिक नाम हो, र \"I don't drive yet\" बाट सुरु गर्दा तपाईंको उद्देश्य स्वाभाविक र स्पष्ट रूपमा बुझिन्छ।",
+          "zh": "\"non-driver state ID\" 是柜台最认的官方说法，前面加上 \"I don't drive yet\" 既自然又一下子把诉求讲清楚了。"
+        },
+        {
+          "en": "Leading with \"Give me...\" sounds pushy, and asking for a driver's license without taking a test confuses the clerk when you actually want a non-driver ID.",
+          "ja": "\"Give me...\" はぶっきらぼうで押しつけがましく響きますし、試験なしで運転免許証を求めると本来の希望と食い違って窓口を混乱させます。",
+          "ko": "\"Give me...\"는 지나치게 직설적이고 무례하게 들릴 수 있고, 시험 없이 운전면허증을 달라고 하면 원래 원하는 비운전자 신분증과 달라 직원이 혼란스러워해요.",
+          "ne": "\"Give me...\" बाट सुरु गर्दा रूखो र आदेश दिएजस्तो सुनिन्छ, अनि परीक्षाबिना ड्राइभिङ लाइसेन्स माग्दा कर्मचारी झन् अलमलमा पर्छन्।",
+          "zh": "一开口就说 \"Give me...\" 显得很生硬冲人，而且要免考的驾照和你想办的非驾照州身份证根本不是一回事，只会让工作人员一头雾水。"
+        },
+        {
+          "en": "Calling it a \"fake car card\" sounds alarming at a government counter and completely misses the real name of the official photo ID you're applying for.",
+          "ja": "公的窓口で \"fake car card\" などと言うと不審に思われかねませんし、申請したい正式な写真付きIDの名称も伝わりません。",
+          "ko": "관공서 창구에서 \"fake car card\"라고 말하면 괜히 수상하게 들릴 수 있고, 신청하려는 공식 사진 신분증 명칭도 전혀 전달되지 않아요.",
+          "ne": "सरकारी काउन्टरमा \"fake car card\" जस्तो शब्द प्रयोग गर्दा शंकास्पद सुनिन्छ र तपाईंले लिन खोजेको आधिकारिक फोटो ID को सही नाम पनि खुल्दैन।",
+          "zh": "在政府柜台说 \"fake car card\" 听起来很让人警觉，也完全没说出你想办的正规带照片身份证名称。"
+        },
+        {
+          "en": "DMVs don't stamp or convert passports into licenses—they issue a separate non-driver state ID card after verifying your documents.",
+          "ja": "DMVはパスポートにスタンプを押して免許に変えることはできません。書類確認のうえで別の州IDカードを新規発行する手続きになります。",
+          "ko": "DMV는 여권에 도장을 찍어 면허증으로 바꿔 주지 않아요. 서류를 확인한 뒤 별도의 비운전자 주 신분증 카드를 발급해 줘요.",
+          "ne": "DMV ले पासपोर्टमा छाप हानेर लाइसेन्स बनाउँदैन—कागजात जाँचेर छुट्टै नन-ड्राइभर स्टेट ID कार्ड जारी गर्छ।",
+          "zh": "DMV 不会在护照上盖章把它变成驾照，而是核验材料后另外核发一张非驾照州身份证。"
+        }
+      ]
     },
     {
       "id": "l72-q4",
@@ -2776,7 +2866,37 @@
         "ne": "प्रिन्ट हुनुअघि नै राम्ररी 'before we finalize this' र 'there's a small typo' भनिदिनुभयो भने दुई सेकेन्डमै स्क्रिनमा सच्याउन मिल्छ, पछि कार्ड बिग्रिने झन्झट हुँदैन।",
         "zh": "用客气又果断的“before we finalize this”和“there's a small typo”及时叫停，几秒钟就能在屏幕上改对，避免制卡出错后再跑一趟。",
         "ko": "인쇄되기 전에 \"before we finalize this\"라고 말하며 오타를 정중하고 빠르게 짚어 주면 그 자리에서 바로 수정할 수 있어요. 출력된 뒤에 고치려면 다시 방문해야 하니 꼭 화면에서 확인하세요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Waiting until a misprinted card arrives forces another DMV trip and extra hassle, when catching it on screen takes just seconds to fix.",
+          "ja": "誤字のまま発行されてから苦情を言うのでは再訪や再発行の手間が増えてしまいます。画面確認の段階なら数秒で直してもらえます。",
+          "ko": "잘못 인쇄된 카드가 도착한 뒤에 항의하면 DMV를 또 방문해야 해서 훨씬 번거로워요. 화면 확인 단계에서 바로 말하면 몇 초 만에 고칠 수 있어요.",
+          "ne": "गलत नाम छापिएर कार्ड आएपछि मात्र गुनासो गर्न कुर्दा फेरि DMV धाउनुपर्ने झन्झट बढ्छ, जबकि स्क्रिनमै सच्याउन केही सेकेन्ड मात्र लाग्छ।",
+          "zh": "等印错的实体卡寄到了再去投诉，只会白白多跑一趟 DMV、徒增麻烦，而在屏幕上当场修改只要几秒钟。"
+        },
+        {
+          "en": "Blaming the clerk with \"You typed my name badly!\" sounds sharp and accusatory—a calm heads-up gets the typo fixed faster without making the counter tense.",
+          "ja": "\"You typed my name badly!\" と相手を責める言い方は角が立ち、窓口の空気を悪くしてしまいます。落ち着いて丁寧に知らせるほうがずっと早く直してもらえます。",
+          "ko": "\"You typed my name badly!\"처럼 직원을 탓하는 말투는 날카롭고 공격적으로 들려요. 차분하고 정중하게 알려 주는 편이 훨씬 빠르고 부드럽게 해결돼요.",
+          "ne": "\"You typed my name badly!\" भनेर कर्मचारीलाई दोष दिँदा रूखो र झगडालु सुनिन्छ—शान्त र विनम्र भएर बताउँदा वातावरण नबिगारी छिटो सच्याइन्छ।",
+          "zh": "用 \"You typed my name badly!\" 直接指责工作人员太冲了，容易把气氛搞僵；平和礼貌地提醒反而能更快改好。"
+        },
+        {
+          "en": "Even one extra letter on a government ID can trigger mismatches at airports, banks, and HR checks, so typos should always be corrected before printing.",
+          "ja": "公的IDの名前が1文字違うだけでも空港・銀行・HR確認でトラブルの原因になるため、印刷前に必ず直してもらうべきです。",
+          "ko": "공식 신분증은 철자 하나만 달라도 공항, 은행, HR 서류 확인에서 문제가 생길 수 있으니 인쇄 전에 꼭 고쳐 달라고 해야 해요.",
+          "ne": "सरकारी ID मा एउटा अक्षर मात्रै फरक पर्दा पनि विमानस्थल, बैंक र HR जाँचमा समस्या आउन सक्छ, त्यसैले छापिनुअघि नै सच्याउनु जरुरी हुन्छ।",
+          "zh": "官方证件上哪怕多出一个字母，以后在机场、银行或 HR 核验时都可能出问题，所以印制前一定要立刻更正。"
+        },
+        {
+          "en": "Softening with \"Sorry, before we finalize this\" and pointing directly to \"line two\" stops the print politely and helps the clerk fix it in seconds.",
+          "ja": "\"Sorry, before we finalize this\" と丁寧に止めつつ \"line two\" と場所まで伝えられるので、相手の気分を害さず数秒で修正してもらえます。",
+          "ko": "\"Sorry, before we finalize this\"로 부드럽게 멈춘 뒤 \"line two\"까지 정확히 짚어 주면 직원이 기분 상하지 않고 몇 초 만에 바로 수정해 줘요.",
+          "ne": "\"Sorry, before we finalize this\" भनेर विनम्रतापूर्वक रोक्दै ठ्याक्कै \"line two\" देखाउँदा कर्मचारीले सहजै केही सेकेन्डमै त्रुटि सच्याइदिन्छन्।",
+          "zh": "先用 \"Sorry, before we finalize this\" 礼貌叫停，再直接指出 \"line two\" 的小拼写错误，既不得罪人又能让对方几秒钟改好。"
+        }
+      ]
     },
     {
       "id": "l72-q5",
@@ -2800,7 +2920,307 @@
         "ne": "प्लास्टिक कार्ड हुलाकबाट आइपुगुन्जेल यही 'paper temporary license' ले आजैदेखि गाडी चलाउन मिल्छ कि मिल्दैन भनेर पक्का गर्नुभयो भने बाटोमा ढुक्क भएर चलाउन पाउनुहुन्छ।",
         "zh": "直接问清这张“paper temporary license”能不能立刻用来开车，等寄卡期间心里更有底。",
         "ko": "\"paper temporary license\"로 지금 바로 운전해도 괜찮은지 확인해 두면, 실물 카드가 우편으로 올 때까지 안심하고 운전할 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "You can't turn a temporary paper printout into a REAL ID yourself—laminating or altering official DMV paper can actually make it invalid.",
+          "ja": "紙の仮免許証を自分でラミネートして REAL ID にすることはできません。勝手に加工するとかえって無効になるおそれがあります。",
+          "ko": "종이 임시 면허증을 직접 코팅해서 REAL ID로 만들 수는 없어요. 오히려 공식 DMV 서류를 임의로 코팅하거나 손대면 무효가 될 수 있어요.",
+          "ne": "अस्थायी कागजी लाइसेन्सलाई आफैँ ल्यामिनेट गरेर REAL ID बनाउन मिल्दैन—DMV को कागजातमा आफैँ परिवर्तन गर्दा त्यो अमान्यसमेत हुन सक्छ।",
+          "zh": "纸质临时驾照不能自己塑封成 REAL ID，私自塑封或改动 DMV 官方纸件甚至可能导致它失效。"
+        },
+        {
+          "en": "Asking if you should leave your car at the DMV sounds overly literal and flustered—it's much clearer to confirm directly whether the paper lets you drive today.",
+          "ja": "DMVに車を3週間置くべきかと聞くのは大げさで話が逸れてしまいます。今日から運転できるかをまっすぐ確認するほうがずっと明確です。",
+          "ko": "DMV에 차를 3주 동안 두고 가야 하냐고 묻는 건 지나치게 당황한 것처럼 들려요. 종이 임시 면허증으로 오늘 바로 운전해도 되는지 직접 확인하는 게 훨씬 깔끔해요.",
+          "ne": "कार तीन हप्ता DMV मै छोड्ने हो र भनेर सोध्दा अलि आत्तिएजस्तो वा विषय बाहिर गएजस्तो सुनिन्छ—आजै चलाउन मिल्छ कि मिल्दैन भनेर सीधा सोध्नु नै स्पष्ट हुन्छ।",
+          "zh": "问要不要把车停在 DMV 三周听起来太较真又有点慌乱，直接确认这张纸质临时驾照能不能马上开车上路才最清楚。"
+        },
+        {
+          "en": "Confirming directly whether the \"paper temporary license\" works for driving right away is calm, clear, and gives you peace of mind before heading to your car.",
+          "ja": "\"paper temporary license\" で今すぐ運転できるか落ち着いて確認できるので、安心してそのまま運転して帰れます。",
+          "ko": "\"paper temporary license\"로 지금 바로 운전할 수 있는지 차분하고 분명하게 확인하면, 안심하고 차로 이동할 수 있어요.",
+          "ne": "\"paper temporary license\" बाट तुरुन्तै गाडी चलाउन मिल्छ कि भनेर सीधा र शान्त रूपमा सोध्दा तपाईं ढुक्क भएर गाडी लिएर घर फर्कन सक्नुहुन्छ।",
+          "zh": "直接、自然地确认 \"paper temporary license\" 是否马上可以合法开车，问得清楚又得体，开车回家心里也踏实。"
+        },
+        {
+          "en": "Asking why they didn't print plastic sounds frustrated over routine DMV policy, since most offices mail physical cards from a central facility.",
+          "ja": "その場でプラスチックカードを出さない理由を問い詰める言い方は不満げに響きます。多くの州では後日郵送が通常の運用です。",
+          "ko": "왜 지금 바로 플라스틱 카드를 안 뽑아 주냐고 묻는 건 일반 DMV 절차에 불만을 따지는 것처럼 들려요. 대부분 본부에서 제작해 우편으로 보내는 게 기본 방식이에요.",
+          "ne": "अहिले नै प्लास्टिक कार्ड किन नछापेको भनेर सोध्दा सामान्य DMV नियमप्रति झर्को मानेजस्तो सुनिन्छ, किनकि धेरैजसो कार्यालयले कार्ड पछि हुलाकबाटै पठाउँछन्।",
+          "zh": "质问对方为什么不当场印实体卡听起来像在发牢骚，因为大多数 DMV 都是统一制卡后邮寄，这是常规流程。"
+        }
+      ]
+    },
+    {
+      "id": "l72-q6",
+      "prompt": {
+        "en": "At the DMV counter, the clerk is about to ring up the $35 application fee for your state ID. You're on a tight budget and heard eligible residents don't always have to pay. What do you say?",
+        "ja": "DMVの窓口で、係員が州IDの申請手数料35ドルを精算しようとしています。出費を抑えたくて、条件を満たせば免除になる場合があると聞いたことがあります。何と言いますか？",
+        "ko": "DMV 창구에서 직원이 주 신분증 신청 수수료 35달러를 결제하려 하고 있어요. 예산이 빠듯한데 조건에 맞으면 수수료를 내지 않아도 된다는 이야기를 들었어요. 뭐라고 말할까요?",
+        "ne": "DMV काउन्टरमा कर्मचारीले तपाईंको स्टेट ID को ३५ डलर आवेदन शुल्क काट्नै लागेका छन्। तपाईंको बजेट सीमित छ र योग्य बासिन्दाले सधैँ शुल्क तिर्नु नपर्ने कुरा सुन्नुभएको छ। तपाईं के भन्नुहुन्छ?",
+        "zh": "在 DMV 柜台，工作人员正准备收你 35 美元的州身份证申请费。你预算紧张，听说符合条件的居民有时可以免交这笔费用。这时你怎么说？"
+      },
+      "options": [
+        "Could I check if I qualify for a fee waiver on this?",
+        "Do I need to take the written test to transfer my license?",
+        "Yes, 10:30. I don't drive yet, so I'm applying for a non-driver state ID.",
+        "Could you just skip the fee for me? Thirty-five dollars feels steep."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Asking \"Could I check if I qualify for a fee waiver on this?\" is polite, uses the exact administrative term, and lets the clerk review official eligibility before charging you.",
+        "ja": "\"Could I check if I qualify for a fee waiver on this?\" は公的手続きの正式な表現を使って丁寧に確認できるため、会計前に窓口で対象かどうかをスムーズに調べてもらえます。",
+        "ko": "\"Could I check if I qualify for a fee waiver on this?\"라고 물으면 정중하면서도 정확한 행정 용어를 쓰는 거라, 직원이 결제 전에 공식 면제 대상인지 매끄럽게 확인해 줘요.",
+        "ne": "\"Could I check if I qualify for a fee waiver on this?\" भन्दा विनम्र र आधिकारिक भाषा प्रयोग हुन्छ, जसले गर्दा शुल्क काट्नुअघि नै कर्मचारीले तपाईं छुटका लागि योग्य हुनुहुन्छ कि भनेर जाँचिदिन सक्छन्।",
+        "zh": "用 \"Could I check if I qualify for a fee waiver on this?\" 既礼貌又准确用到了官方术语，能让工作人员在收款前顺畅帮你核查是否符合减免资格。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Polite, low-pressure, and exact—\"qualify for a fee waiver\" is the standard DMV phrasing that prompts the clerk to check official eligibility right away.",
+          "ja": "丁寧で角が立たず、\"qualify for a fee waiver\" というDMVの正確な表現を使えているので、その場で対象条件をすぐ確認してもらえます。",
+          "ko": "정중하고 부담 없는 데다 \"qualify for a fee waiver\"가 정확한 DMV 표현이라 직원이 바로 자격 여부를 조회해 줄 수 있어요.",
+          "ne": "विनम्र, सहज र ठ्याक्कै मिल्ने अभिव्यक्ति हो—\"qualify for a fee waiver\" DMV मा चल्ने आधिकारिक वाक्यांश भएकाले कर्मचारीले तुरुन्तै योग्यता जाँचिदिन्छन्।",
+          "zh": "礼貌又准确，\"qualify for a fee waiver\" 正是 DMV 的标准说法，能让柜员马上帮你查询是否符合减免条件。"
+        },
+        {
+          "en": "This asks about a written exam for transferring a driver's license, which is a completely different topic when you're trying to check fee eligibility for a state ID.",
+          "ja": "これは免許の切り替え時に筆記試験が必要か聞くフレーズで、州IDの手数料免除を確認したい今の場面とは話が噛み合いません。",
+          "ko": "이 표현은 면허 이전 시 필기시험 여부를 묻는 말이라, 주 신분증 수수료 면제를 확인하려는 지금 상황과는 주제가 완전히 어긋나요.",
+          "ne": "यो त लाइसेन्स ट्रान्सफर गर्दा लिखित परीक्षा दिनुपर्छ कि भनेर सोध्ने वाक्य हो—स्टेट ID को शुल्क छुटबारे सोध्नुपर्ने बेलामा यो विषय नै मिल्दैन।",
+          "zh": "这句问的是换驾照要不要考笔试，而你现在想确认的是州身份证的费用减免，完全答非所问。"
+        },
+        {
+          "en": "That's your opening check-in line when your ticket number is called, not how you ask about fee relief right as the clerk is ringing up payment.",
+          "ja": "これは窓口に呼ばれた最初に用件を伝えるチェックイン用のフレーズで、会計直前に手数料免除を確認する場面にはタイミングが合いません。",
+          "ko": "이건 번호가 불렸을 때 처음 용건을 밝히는 체크인용 표현이라, 결제를 앞둔 시점에 수수료 면제를 확인하는 상황과는 타이밍이 맞지 않아요.",
+          "ne": "यो त पालो आउँदा सुरुमा आफ्नो काम बताउने वाक्य हो—शुल्क तिर्ने बेलामा छुटबारे सोध्ने सही समय र सन्दर्भ यो होइन।",
+          "zh": "这是刚叫到号时说明来意的开场白，工作人员都准备收款了再说这句，时机和重点都错位了。"
+        },
+        {
+          "en": "Asking the clerk to \"skip the fee\" makes it sound like a personal favor or bargaining—government fees require checking official waiver eligibility instead.",
+          "ja": "\"skip the fee\" と頼むと個人的な値引き交渉のように響いてしまいます。公的手数料は裁量ではなく、正式な免除対象かどうかを確認するのが基本です。",
+          "ko": "\"skip the fee\"라고 하면 개인적인 부탁이나 흥정처럼 들려요. 관공서 수수료는 직원 재량이 아니라 공식 면제 자격 여부를 확인해야 해요.",
+          "ne": "\"skip the fee\" भन्दा व्यक्तिगत छूट मागेजस्तो वा मोलमोलाइ गरेजस्तो सुनिन्छ—सरकारी शुल्कमा कर्मचारीको मनपरी चल्दैन, आधिकारिक योग्यता जाँच्नुपर्छ।",
+          "zh": "让对方 \"skip the fee\" 听起来像在讨价还价、求个人通融；政府收费不能随便免，只能礼貌确认自己是否符合官方减免资格。"
+        }
+      ]
+    },
+    {
+      "id": "l72-q7",
+      "prompt": {
+        "en": "At the DMV photo counter, the camera flashes right as you blink. The clerk turns back toward the monitor to save the picture, and you want to see it in case you need a retake. What do you say?",
+        "ja": "DMVの写真撮影カウンターで、ちょうどまばたきした瞬間にフラッシュが光りました。係員が画像を保存しようとモニターに向き直ったところで、撮り直しが必要か確認したいとき、何と言いますか？",
+        "ko": "DMV 사진 촬영대에서 눈을 깜빡이는 순간 카메라 플래시가 터졌어요. 직원이 사진을 저장하려고 모니터 쪽으로 돌아서는데, 다시 찍어야 할지 확인하고 싶어요. 뭐라고 말할까요?",
+        "ne": "DMV को फोटो काउन्टरमा तपाईंले आँखा झिम्क्याएकै बेला क्यामेराको फ्ल्यास बल्यो। कर्मचारी फोटो सेभ गर्न मनिटरतिर फर्कँदै छन्, र फेरि खिच्नुपर्छ कि भनेर तपाईं त्यो फोटो हेर्न चाहनुहुन्छ। तपाईं के भन्नुहुन्छ?",
+        "zh": "在 DMV 拍照柜台，相机正好在你眨眼的瞬间闪光了。工作人员转身准备在电脑上保存照片，你想先看一眼决定要不要重拍。这时你怎么说？"
+      },
+      "options": [
+        "Yes, 10:30 appointment - I'm upgrading to a REAL ID driver's license today.",
+        "Show me the screen right now so I can approve that picture.",
+        "Does this paper temporary license work for driving right away?",
+        "Any chance I can peek at how that photo came out?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "\"Any chance I can peek at how that photo came out?\" uses a warm, casual opener that makes busy clerks happy to turn the screen around and offer a quick retake if needed.",
+        "ja": "\"Any chance I can peek at how that photo came out?\" のように軽やかで丁寧な聞き方をすると、忙しい係員でも快く画面を見せてくれて、必要なら撮り直してもらいやすくなります。",
+        "ko": "\"Any chance I can peek at how that photo came out?\"처럼 부드럽고 가볍게 부탁하면 바쁜 직원도 기분 좋게 화면을 보여 주고 필요하면 다시 찍어 주려 해요.",
+        "ne": "\"Any chance I can peek at how that photo came out?\" जस्तो नरम र सहज तरिकाले सोध्दा व्यस्त कर्मचारी पनि खुसीसाथ स्क्रिन देखाउन र आवश्यक परे फोटो फेरि खिच्न राजी हुन्छन्।",
+        "zh": "\"Any chance I can peek at how that photo came out?\" 语气轻松礼貌，不会让忙碌的工作人员觉得被催促，对方通常很乐意把屏幕转给你看，需要的话也会帮你重拍。"
+      },
+      "optionExplanations": [
+        {
+          "en": "That's your check-in line when you first step up to the window, not how you ask to inspect your photo right after the camera flashes.",
+          "ja": "これは最初に窓口へ呼ばれたときのチェックイン用のひと言で、写真撮影の直後に写りを確認したい場面には合いません。",
+          "ko": "이건 창구에 처음 다가갔을 때 예약과 용건을 밝히는 체크인 표현이라, 사진 찍은 직후 결과물을 확인하고 싶을 때와는 상황이 달라요.",
+          "ne": "यो त सुरुमा काउन्टरमा पुग्दा आफ्नो अपोइन्टमेन्ट र काम बताउने वाक्य हो—फोटो खिचिसकेपछि कस्तो आयो भनेर हेर्न माग्ने बेलाको होइन।",
+          "zh": "这是刚到窗口报到时说明预约和来意的开场白，并不适合刚拍完照想看照片效果的时刻。"
+        },
+        {
+          "en": "Telling a clerk to \"show me the screen right now\" so you can \"approve\" it sounds bossy and puts them on the defensive when a light ask works much better.",
+          "ja": "「今すぐ画面を見せて」と命令口調で \"approve\" などと言うと高圧的に響き、相手の反発を招きます。軽くお願いするほうがずっと効果的です。",
+          "ko": "\"Show me the screen right now\"에 \"approve\"까지 쓰면 너무 지시적이고 까다롭게 들려 직원이 방어적으로 나올 수 있어요. 가볍게 부탁하는 편이 훨씬 잘 통해요.",
+          "ne": "\"Show me the screen right now\" र \"approve\" जस्तो भाषा प्रयोग गर्दा आदेश दिएजस्तो र रूखो सुनिन्छ, जसले कर्मचारीलाई असहज बनाउँछ।",
+          "zh": "让对方 \"show me the screen right now\" 来给你 \"approve\"，语气太像下命令，很容易让工作人员产生抵触情绪；轻松客气地问效果好得多。"
+        },
+        {
+          "en": "Wrong stage of the visit—you're still at the photo step and haven't finished the application or received a temporary paper license yet.",
+          "ja": "手続きの段階がずれています。今はまだ写真撮影の途中で、紙の仮免許証を受け取る場面ではありません。",
+          "ko": "방문 단계가 어긋나요. 아직 사진 촬영 중이라 신청을 마치지도 않았고 종이 임시 면허증을 받은 상태도 아니에요.",
+          "ne": "प्रक्रियाको चरण नै मिलेन—तपाईं अझै फोटो खिच्ने चरणमै हुनुहुन्छ र अस्थायी कागजी लाइसेन्स पाइसक्नुभएको छैन।",
+          "zh": "流程阶段完全不对——你还在拍照这一步，根本还没办完拿到纸质临时驾照。"
+        },
+        {
+          "en": "Friendly, natural, and disarming—\"Any chance I can peek at...\" frames checking the photo as a small, polite favor rather than a demand.",
+          "ja": "自然で感じがよく、\"Any chance I can peek at...\" と柔らかく頼むことで、要求ではなくちょっとしたお願いとして快く応じてもらいやすくなります。",
+          "ko": "친근하고 자연스러워요. \"Any chance I can peek at...\"라고 하면 요구가 아니라 가벼운 부탁처럼 들려서 직원이 훨씬 편하게 응해 줘요.",
+          "ne": "आत्मीय र स्वाभाविक छ—\"Any chance I can peek at...\" भन्दा आदेश नभई सानो विनम्र अनुरोधजस्तो सुनिन्छ, जसले गर्दा कर्मचारी सहजै मान्छन्।",
+          "zh": "自然又亲切，用 \"Any chance I can peek at...\" 把看照片变成一个轻松的小请求，而不是生硬的要求，对方会很愿意配合。"
+        }
+      ]
+    },
+    {
+      "id": "l72-q8",
+      "prompt": {
+        "en": "At onboarding for an on-campus F-1 student job, the HR coordinator asks: 'Did you bring your passport and visa paperwork for verification?' You have your passport, printed entry record, and university-signed student form ready in your folder. What do you say?",
+        "ja": "F-1学生の学内アルバイトのオンボーディングで、HR担当者に「確認用にパスポートとビザ関連の書類はお持ちですか？」と聞かれました。フォルダにはパスポート、入国記録の印刷物、大学の署名入り在学書類がそろっています。何と言いますか？",
+        "ko": "F-1 유학생 교내 아르바이트 온보딩에서 HR 담당자가 \"확인용 여권과 비자 서류 챙겨 오셨나요?\"라고 물었어요. 폴더에는 여권, 입국 기록 출력본, 학교 서명이 들어간 학생 서류가 준비되어 있어요. 뭐라고 말할까요?",
+        "ne": "क्याम्पसभित्रको F-1 विद्यार्थी जागिरको अनबोर्डिङमा HR समन्वयकले सोध्छन्: \"प्रमाणिकरणका लागि तपाईंले पासपोर्ट र भिसा कागजात ल्याउनुभएको छ?\" तपाईंको फोल्डरमा पासपोर्ट, प्रवेश रेकर्डको प्रिन्टआउट र विश्वविद्यालयले हस्ताक्षर गरेको विद्यार्थी फारम तयार छ। तपाईं के भन्नुहुन्छ?",
+        "zh": "在 F-1 学生校内兼职的入职手续上，HR 协调员问你：“今天带了用于核验的护照和签证材料吗？”你的文件夹里已经备好了护照、入境记录打印件和学校签字的学生表格。这时你怎么说？"
+      },
+      "options": [
+        "Here's my signed lease and electric bill as proof of residency.",
+        "Here's my passport, my I-94 printout, and my signed I-20.",
+        "I'm on STEM OPT - here's my EAD card.",
+        "Everything is somewhere in this folder—just pull out whatever you need."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Naming each visa document aloud—\"my passport, my I-94 printout, and my signed I-20\"—shows you're organized and helps the HR coordinator verify your F-1 eligibility quickly.",
+        "ja": "\"my passport, my I-94 printout, and my signed I-20\" のように書類を一つずつ口に出して渡すと、準備が整っていることが伝わり、HR担当者のF-1確認もスムーズに進みます。",
+        "ko": "\"my passport, my I-94 printout, and my signed I-20\"처럼 서류를 하나씩 짚어 건네면 준비된 인상을 주고 HR 담당자도 F-1 자격을 빠르게 확인할 수 있어요.",
+        "ne": "\"my passport, my I-94 printout, and my signed I-20\" भन्दै प्रत्येक कागजातको नाम स्पष्ट बताउँदा तपाईं व्यवस्थित देखिनुहुन्छ र HR लाई तपाईंको F-1 योग्यता छिट्टै प्रमाणित गर्न सजिलो हुन्छ।",
+        "zh": "把每份文件逐一报出来——\"my passport, my I-94 printout, and my signed I-20\"——显得条理清晰，也能帮 HR 迅速完成你的 F-1 身份核验。"
+      },
+      "optionExplanations": [
+        {
+          "en": "A lease and electric bill prove your street address at the DMV for REAL ID—they don't verify international student visa status for HR onboarding.",
+          "ja": "賃貸契約書と電気代請求書はDMVで現住所を証明するための書類で、HRのオンボーディングに必要なビザ・就労資格の確認には使えません。",
+          "ko": "임대차 계약서와 전기요금 고지서는 DMV에서 REAL ID 거주 증명을 할 때 내는 서류이지, HR 온보딩에서 유학생 비자 자격을 확인하는 서류가 아니에요.",
+          "ne": "घरभाडा सम्झौता र बिजुली बिल DMV मा ठेगाना प्रमाणित गर्न चाहिन्छन्—HR मा अन्तर्राष्ट्रिय विद्यार्थीको भिसा र काम गर्ने अनुमति प्रमाणित गर्न ती चल्दैनन्।",
+          "zh": "租房合同和电费账单是去 DMV 办 REAL ID 时用来证明住址的，不能用于 HR 入职时的学生签证核验。"
+        },
+        {
+          "en": "Clear, organized, and exact—naming your passport, I-94 printout, and signed I-20 as you hand them over lets the coordinator check off every F-1 requirement right away.",
+          "ja": "明快で段取りがよく、パスポート・I-94の印刷物・署名済みI-20を順に伝えながら渡せるので、担当者がF-1の必要書類をすぐ照合できます。",
+          "ko": "분명하고 정돈된 표현이에요. 여권, I-94 출력본, 서명된 I-20를 건네며 차례로 말해 주면 담당자가 F-1 요건을 바로 체크할 수 있어요.",
+          "ne": "स्पष्ट, व्यवस्थित र ठ्याक्कै मिल्दो उत्तर हो—पासपोर्ट, I-94 प्रिन्टआउट र हस्ताक्षरित I-20 को नाम लिँदै बुझाउँदा कर्मचारीले सबै F-1 विवरण तुरुन्तै मिलाउन सक्छन्।",
+          "zh": "清楚利落、条理分明，递交时顺口报出护照、I-94 打印件和签字版 I-20，能让对方马上逐项核对 F-1 要求。"
+        },
+        {
+          "en": "STEM OPT and an EAD card belong to post-graduation work authorization, not an on-campus F-1 student presenting an I-94 printout and signed I-20.",
+          "ja": "STEM OPT と EAD カードは卒業後の就労許可に関する書類で、学内アルバイトで I-94 と署名済み I-20 を提出するF-1学生の場面とは異なります。",
+          "ko": "STEM OPT와 EAD 카드는 졸업 후 취업 허가에 해당하므로, 교내 근무를 위해 I-94와 서명된 I-20를 제출하는 F-1 재학생 상황과는 맞지 않아요.",
+          "ne": "STEM OPT र EAD कार्ड स्नातकपछिको काम गर्ने अनुमतिका लागि हुन्छन्—क्याम्पसभित्र काम गर्ने F-1 विद्यार्थीले I-94 र हस्ताक्षरित I-20 बुझाउने अवस्थासँग यो मिल्दैन।",
+          "zh": "STEM OPT 和 EAD 工卡适用于毕业后的工作许可，和在校 F-1 学生提交 I-94 与签字版 I-20 的场景对不上。"
+        },
+        {
+          "en": "Handing over an unsorted folder and telling HR to \"pull out whatever you need\" sounds disorganized and puts extra work on the coordinator.",
+          "ja": "整理していないフォルダを丸ごと渡して「必要なものを探して」と言うと準備不足に見え、担当者に余計な手間をかけてしまいます。",
+          "ko": "정리되지 않은 폴더를 통째로 건네며 필요한 걸 알아서 꺼내 쓰라고 하면 준비가 덜 된 인상을 주고 담당자에게 번거로움만 줘요.",
+          "ne": "अव्यवस्थित फोल्डर थमाएर \"जुन चाहिन्छ आफैँ निकाल्नुहोस्\" भन्नु तयारी नपुगेको जस्तो देखिन्छ र HR कर्मचारीलाई अनावश्यक झन्झट थप्छ।",
+          "zh": "把一叠没理清的文件直接推过去让对方 \"pull out whatever you need\"，显得准备不充分，还平白增加了 HR 的工作量。"
+        }
+      ]
+    },
+    {
+      "id": "l72-q9",
+      "prompt": {
+        "en": "During new-hire onboarding, the HR specialist is setting up both your payroll tax forms and your office badge. Your passport says Jihoon, but everyone at work calls you Leo. How do you clarify both cleanly?",
+        "ja": "入社オリエンテーションで、HR担当者が給与・税務書類と社員証の両方を登録しようとしています。パスポート上の名前は Jihoon ですが、職場ではみんなから Leo と呼ばれています。両方すっきり伝えるにはどう言いますか？",
+        "ko": "신입 사원 온보딩 중 HR 담당자가 급여 세무 서류와 사원증을 함께 등록하고 있어요. 여권상 이름은 Jihoon이지만 직장에서는 다들 Leo라고 불러요. 두 가지를 깔끔하게 어떻게 설명할까요?",
+        "ne": "नयाँ कर्मचारी अनबोर्डिङका क्रममा HR विशेषज्ञले तपाईंको तलब–कर फारम र अफिस ब्याज दुवै बनाउँदै छन्। पासपोर्टमा तपाईंको नाम Jihoon छ, तर अफिसमा सबैले तपाईंलाई Leo भनेर बोलाउँछन्। दुवै कुरा स्पष्ट रूपमा कसरी बुझाउनुहुन्छ?",
+        "zh": "在新员工入职手续中，HR 专员正在同时为你建立薪资税务档案和办公工牌。你护照上的名字是 Jihoon，但大家在公司都叫你 Leo。怎样才能把两者都交代清楚？"
+      },
+      "options": [
+        "Just put Leo on my tax forms and badge so nobody gets confused by Jihoon.",
+        "Got it - we'll use your legal name on tax forms and Leo on your badge.",
+        "My legal name on my passport is Jihoon, and I go by Leo.",
+        "Sorry, there's a small typo in my name on line two."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "\"My legal name on my passport is Jihoon, and I go by Leo.\" cleanly separates your official name for tax/visa filings from the everyday name you use on your badge.",
+        "ja": "\"My legal name on my passport is Jihoon, and I go by Leo.\" と言えば、税務・公式書類に使う戸籍上の名前と、職場のバッジなどで普段使う呼び名をすっきり分けて伝えられます。",
+        "ko": "\"My legal name on my passport is Jihoon, and I go by Leo.\"라고 말하면 세무 서류에 쓸 법적 이름과 사원증에 쓸 일상 이름을 깔끔하게 구분해서 전달할 수 있어요.",
+        "ne": "\"My legal name on my passport is Jihoon, and I go by Leo.\" भन्नाले कर तथा आधिकारिक कागजातमा चाहिने कानुनी नाम र अफिस ब्याजमा चल्ने बोलाउने नाम एकदमै स्पष्ट रूपमा छुट्टिन्छ।",
+        "zh": "\"My legal name on my passport is Jihoon, and I go by Leo.\" 非常利落，把报税等官方文件要用的法定姓名和日常工牌用的称呼区分得清清楚楚。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Payroll tax forms must match your legal passport name letter for letter—asking HR to put your preferred name on tax filings can cause serious compliance problems.",
+          "ja": "給与・税務書類はパスポートの正式名称と一字一句一致させる必要があるため、税務書類まで通称で登録してほしいと頼むのはNGです。",
+          "ko": "급여와 세무 서류는 여권의 법적 이름과 철자 하나까지 정확히 일치해야 하므로, 세무 서류까지 선호 이름으로 넣어 달라고 하면 큰 문제가 생길 수 있어요.",
+          "ne": "तलब र करसम्बन्धी फारममा पासपोर्टकै कानुनी नाम अक्षर–अक्षर मिल्नुपर्छ—कर फारममा समेत बोलाउने नाम राखिदिन भन्नु कानुनी रूपमा समस्या निम्त्याउने कुरा हो।",
+          "zh": "薪资和税务表格必须与护照上的法定姓名逐字一致，让 HR 把常用名填进税表会引发严重的合规问题。"
+        },
+        {
+          "en": "Wrong speaker role—that's the HR specialist's confirmation line back to you (\"we'll use your legal name...\"), not what you say to introduce your own names.",
+          "ja": "話し手が逆です。\"we'll use your legal name...\" はHR担当者が確認して返すセリフであって、新入社員であるあなたが自分の名前を説明する言葉ではありません。",
+          "ko": "화자 역할이 바뀌었어요. \"we'll use your legal name...\"은 HR 담당자가 확인하며 해 주는 대답이지, 본인이 이름을 소개할 때 하는 말이 아니에요.",
+          "ne": "यहाँ बोल्ने व्यक्तिको भूमिका उल्टो भयो—\"we'll use your legal name...\" त HR कर्मचारीले तपाईंलाई पुष्टि गरेर दिने जवाफ हो, तपाईंले आफ्नो नाम बताउने वाक्य होइन।",
+          "zh": "说话人角色反了——\"we'll use your legal name...\" 是 HR 工作人员向你确认时的回复，而不是你自己说明姓名时说的话。"
+        },
+        {
+          "en": "Crisp, natural, and idiomatic—\"legal name on my passport\" and \"I go by...\" are the exact phrases US workplaces expect when setting up records and badges.",
+          "ja": "簡潔で自然な英語です。\"legal name on my passport\" と \"I go by...\" はアメリカの職場で公式登録と普段の呼び名を分けるときの定番表現です。",
+          "ko": "간결하고 자연스러운 원어민 표현이에요. \"legal name on my passport\"와 \"I go by...\"는 미국 직장에서 공식 기록과 사원증 이름을 나눌 때 딱 기대하는 표현이에요.",
+          "ne": "छोटो, स्वाभाविक र ठ्याक्कै मिल्दो छ—अमेरिकी कार्यस्थलमा कागजात र ब्याज बनाउँदा \"legal name on my passport\" र \"I go by...\" नै सबैभन्दा चलेको अभिव्यक्ति हो।",
+          "zh": "地道又利落，\"legal name on my passport\" 和 \"I go by...\" 正是美国职场在区分正式档案姓名和日常称呼时最常用的表达。"
+        },
+        {
+          "en": "Nobody mistyped your name—this line is for catching a spelling error on a screen, not clarifying a legal name versus a preferred name.",
+          "ja": "誰もスペルミスをしているわけではありません。これは画面上の誤字を指摘するときの表現で、本名と通称の違いを伝える場面には合いません。",
+          "ko": "누군가 이름을 오타 낸 상황이 아니에요. 이 표현은 화면의 철자 오류를 잡을 때 쓰는 말이지, 법적 이름과 평소 쓰는 이름을 구분해 설명할 때 쓰는 말이 아니에요.",
+          "ne": "कसैले तपाईंको नाम गलत टाइप गरेको होइन—यो वाक्य स्क्रिनमा हिज्जे गल्ती भेटिँदा बोल्ने हो, कानुनी नाम र बोलाउने नाम प्रस्ट्याउँदा होइन।",
+          "zh": "这里并不是有人把你名字打错了——这句用于发现屏幕上的拼写错误，而不是用来解释法定姓名和常用名的区别。"
+        }
+      ]
+    },
+    {
+      "id": "l72-q10",
+      "prompt": {
+        "en": "At the HR compliance desk, the specialist picks up your passport and signed visa papers to make digital copies for your employee file. You're nervous about parting with them and want to confirm you'll leave with everything in hand today. What do you ask?",
+        "ja": "HRのコンプライアンス窓口で、担当者が従業員ファイル用のデータを作成するため、あなたのパスポートと署名済みビザ書類を手に取りました。手放すのが少し不安で、今日そのまま全部返してもらえるか確認したいとき、どう聞きますか？",
+        "ko": "HR 컴플라이언스 데스크에서 담당자가 직원 파일용 디지털 사본을 만들려고 여권과 서명된 비자 서류를 집어 들었어요. 원본을 맡기고 갈까 봐 조금 불안해서 오늘 다 손에 들고 나갈 수 있는지 확인하고 싶어요. 뭐라고 물어볼까요?",
+        "ne": "HR कम्प्लायन्स डेस्कमा कर्मचारीले तपाईंको अभिलेखका लागि डिजिटल प्रतिलिपि बनाउन तपाईंको पासपोर्ट र हस्ताक्षरित भिसा कागजात उठाउँछन्। ती कागजात छोड्नुपर्ला कि भनेर तपाईंलाई अलि चिन्ता लाग्छ र आजै सबै हातमा फिर्ता पाइन्छ भनेर पक्का गर्न चाहनुहुन्छ। तपाईं के सोध्नुहुन्छ?",
+        "zh": "在 HR 合规柜台，专员拿起你的护照和签字版签证材料，准备为员工档案留存电子副本。你有点担心弄丢或被扣留，想确认今天能不能全部当场拿走。这时你怎么问？"
+      },
+      "options": [
+        "Roughly how many weeks until the physical card arrives in the mail?",
+        "Do I get my original documents right back after you scan them?",
+        "Feel free to hold onto my passport and originals until payroll is done.",
+        "You're not planning to keep my passport in your files, are you?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Do I get my original documents right back after you scan them?\" checks calmly and directly that HR is only keeping digital scans and handing your signed originals back on the spot.",
+        "ja": "\"Do I get my original documents right back after you scan them?\" と落ち着いて聞けば、HRがコピーだけ控え、パスポートや署名済み原本はその場で返してもらえることをスマートに確認できます。",
+        "ko": "\"Do I get my original documents right back after you scan them?\"이라고 차분하고 분명하게 물으면, HR이 스캔본만 보관하고 원본은 그 자리에서 돌려준다는 걸 매끄럽게 확인할 수 있어요.",
+        "ne": "\"Do I get my original documents right back after you scan them?\" भनेर शान्त र स्पष्ट रूपमा सोध्दा HR ले स्क्यान मात्र राख्ने र तपाईंको पासपोर्ट तथा मूल कागजात तुरुन्तै फिर्ता दिने कुरा सहजै पक्का हुन्छ।",
+        "zh": "\"Do I get my original documents right back after you scan them?\" 问得平和又直接，能稳妥确认 HR 只留存扫描件、会当场把原件还给你。"
+      },
+      "optionExplanations": [
+        {
+          "en": "That's a DMV question about waiting for a new plastic card in the mail—not asking HR about getting your own passport and visa papers returned right away.",
+          "ja": "これはDMVで新しいプラスチックカードが郵送されるまでの期間を聞く質問で、HRに自分のパスポートや原本をすぐ返してもらえるか確認する場面とは違います。",
+          "ko": "이건 DMV에서 새 플라스틱 카드가 우편으로 언제 오는지 묻는 질문이라, HR에서 내 여권과 비자 원본을 바로 돌려주는지 확인하는 상황과는 달라요.",
+          "ne": "यो त DMV बाट नयाँ प्लास्टिक कार्ड हुलाकमा कहिले आइपुग्छ भनेर सोध्ने प्रश्न हो—HR ले स्क्यान गरेपछि तपाईंको पासपोर्ट र कागजात तुरुन्तै फिर्ता दिन्छ कि भनेर सोध्ने बेलाको होइन।",
+          "zh": "这句是在 DMV 问新实体卡要寄几周，而不是问 HR 扫描完会不会马上把你的护照和签证原件还给你。"
+        },
+        {
+          "en": "Calm, polite, and crystal clear—asking if you get your \"original documents right back\" confirms standard scanning procedure without sounding anxious or distrustful.",
+          "ja": "落ち着いていて丁寧、かつ意図がはっきりしています。\"original documents right back\" と聞けば、相手を疑う印象を与えずに通常のスキャン返却手順を確認できます。",
+          "ko": "차분하고 정중하면서도 뜻이 아주 분명해요. \"original documents right back\"이라고 물으면 불안해하거나 의심하는 느낌 없이 기본 스캔 절차를 깔끔하게 확인할 수 있어요.",
+          "ne": "शान्त, विनम्र र एकदमै स्पष्ट छ—\"original documents right back\" भनेर सोध्दा शंका वा असहजता नदेखाइकनै सामान्य स्क्यान प्रक्रिया पक्का गर्न सकिन्छ।",
+          "zh": "平和、礼貌又清楚，用 \"original documents right back\" 既确认了常规的扫描即还流程，又不会显得焦虑或多疑。"
+        },
+        {
+          "en": "Never offer to leave your passport or signed immigration originals behind—offices only need scans on file, and you should always keep originals with you.",
+          "ja": "パスポートや署名済みの入国・ビザ原本を預けっぱなしにするのは禁物です。会社が保管するのはスキャンデータだけで、原本は必ず手元に戻してもらうべきです。",
+          "ko": "여권이나 서명된 비자 원본을 맡겨 두겠다고 제안하면 절대 안 돼요. 회사는 스캔본만 보관하면 되고, 원본은 항상 본인이 직접 챙겨야 해요.",
+          "ne": "आफ्नो पासपोर्ट वा हस्ताक्षरित मूल भिसा कागजात कहिल्यै अफिसमा छोड्न नदिनुहोस्—कार्यालयलाई स्क्यान मात्र चाहिन्छ र मूल कागजात सधैँ आफैँसँग राख्नुपर्छ।",
+          "zh": "千万不要主动提出把护照或签字签证原件留在公司——单位只需要留存扫描件，原件一定要始终随身带走。"
+        },
+        {
+          "en": "Phrasing it as \"You're not planning to..., are you?\" sounds suspicious and accusatory, turning a routine verification check into an awkward moment.",
+          "ja": "\"You're not planning to..., are you?\" という聞き方は相手を疑って問い詰めるニュアンスが出てしまい、普通の確認作業が気まずい空気になります。",
+          "ko": "\"You're not planning to..., are you?\"라고 말하면 상대를 의심하고 따지는 뉘앙스가 강해져서, 평범한 서류 확인이 어색한 분위기로 흘러가요.",
+          "ne": "\"You're not planning to..., are you?\" भनेर सोध्दा कर्मचारीमाथि शंका र आरोप लगाएजस्तो सुनिन्छ, जसले सामान्य जाँचलाई नै असहज बनाउँछ।",
+          "zh": "用 \"You're not planning to..., are you?\" 来问带着明显的怀疑和质问语气，会把例行核验搞得很尴尬。"
+        }
+      ]
     }
   ],
   "prevLesson": {

@@ -2649,7 +2649,37 @@
         "ne": "सामान्य हातखुट्टा मर्केको केस अस्पतालको महँगो ER भन्दा Urgent Care मै देखाउनुपर्छ। अनि सुरुमै 'Do you guys do X-rays here at Urgent Care?' भनेर सोध्दा एक्स-रे नहुने रहेछ भने व्यर्थै कुर्नुपर्दैन।",
         "zh": "普通扭伤去 Urgent Care 就能看，不用花冤枉钱跑大医院急诊；登记前先问一句 “Do you guys do X-rays here at Urgent Care?”，能立刻确认现场能不能拍片，避免白等。",
         "ko": "가벼운 염좌는 진료비가 비싼 응급실보다 어전트 케어가 맞고, 접수할 때 \"Do you guys do X-rays here at Urgent Care?\"처럼 바로 물어보면 불필요하게 기다리는 시간을 줄일 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "This overreacts to a swollen wrist with no red-flag symptoms — ambulances and the ER are for true emergencies, and this doesn't even ask whether the clinic has X-rays.",
+          "ja": "命に関わらない手首の腫れに対して大げさすぎます。救急車やERは緊急時向けですし、レントゲン対応かどうかの確認にもなっていません。",
+          "ko": "생명에 지장이 없는 손목 부종에 과한 반응이에요. 구급차와 응급실은 위급 상황용이고, 엑스레이가 되는지 묻지도 못해요.",
+          "ne": "यो साधारण सुन्निएको नाडीका लागि अलि बढी आत्तिएको जस्तो सुनिन्छ — एम्बुलेन्स र \"ER\" गम्भीर आपत्कालका लागि हो, अनि यसले एक्स-रे हुन्छ कि हुँदैन भन्ने कुरा पनि सोध्दैन।",
+          "zh": "手腕肿痛但没有危险症状时这样问太夸张了——救护车和急诊室是留给真正急症的，而且这话也没问诊所能不能拍片。"
+        },
+        {
+          "en": "Asking for surgery at a walk-in front desk doesn't match the setting — Urgent Care handles X-rays, splints, and minor injuries, not surgical procedures.",
+          "ja": "予約不要クリニックの受付で手術を頼むのは場違いです。アージェントケアはレントゲンや固定など軽症処置が中心で、手術は行いません。",
+          "ko": "워크인 클리닉 접수처에서 수술을 묻는 건 상황에 맞지 않아요. 어전트 케어는 엑스레이나 부목 같은 가벼운 처치를 하는 곳이지 수술을 하는 곳이 아니에요.",
+          "ne": "\"Urgent Care\" को रिसेप्सनमै शल्यक्रिया सोध्नु परिस्थितिअनुसार मिल्दैन — यहाँ एक्स-रे, पट्टी र सामान्य उपचार हुन्छ, शल्यक्रिया हुँदैन।",
+          "zh": "在免预约诊所前台问能不能做手术不符合场景——紧急护理诊所只处理拍片、固定等轻伤，不做外科手术。"
+        },
+        {
+          "en": "\"Give me...\" sounds pushy, and asking for an inpatient hospital bed makes no sense at an outpatient clinic for a minor wrist sprain.",
+          "ja": "「Give me...」は命令口調でぶっきらぼうに聞こえますし、軽い捻挫で外来クリニックに入院ベッドを求めるのも現実的ではありません。",
+          "ko": "\"Give me...\"는 다소 명령조로 들리고, 가벼운 손목 염좌로 외래 클리닉에서 입원 병상을 요구하는 것도 어색해요.",
+          "ne": "\"Give me...\" भन्दा अलि रूखो आदेश दिएजस्तो सुनिन्छ, अनि सामान्य नाडी मर्केकोमा \"Urgent Care\" मा अस्पतालको बेड माग्नु व्यावहारिक हुँदैन।",
+          "zh": "\"Give me...\"听起来生硬又像命令，而且手腕扭伤去门诊诊所要住院病床完全不合常理。"
+        },
+        {
+          "en": "Casual, friendly, and straight to the point — \"Do you guys...\" sounds natural at a US front desk and confirms X-ray availability before you wait.",
+          "ja": "自然で親しみやすく、要点がすぐ伝わります。「Do you guys...?」はアメリカの受付でもよく使われる表現で、待つ前にレントゲンの有無を確認できます。",
+          "ko": "자연스럽고 친근하면서도 핵심이 바로 전달돼요. \"Do you guys...?\"는 미국 접수처에서 편하게 쓰는 말투라 기다리기 전에 엑스레이 여부를 깔끔하게 확인할 수 있어요.",
+          "ne": "सहज, मिलनसार र सिधा कुरा राख्ने तरिका हो — \"Do you guys...\" अमेरिकी क्लिनिकको डेस्कमा एकदम स्वाभाविक सुनिन्छ र पर्खनुअघि नै एक्स-रे सुविधा पक्का गर्छ।",
+          "zh": "自然、友善又直切重点——\"Do you guys...\"在美式诊所前台非常地道，能在排队前先确认有没有拍片服务。"
+        }
+      ]
     },
     {
       "id": "l71-q2",
@@ -2673,7 +2703,37 @@
         "ne": "'bottom left molar' र 'sensitive to cold water' भनेर ठ्याक्कै ठाउँ र लक्षण बताइदिँदा स्टाफले त्यहाँ बिस्तारै काम गर्छन् अनि डेन्टिस्टलाई पनि जाँच्न सजिलो हुन्छ।",
         "zh": "准确说出 “bottom left molar”（左下后槽牙）和 “sensitive to cold water”（对冷水敏感），洁牙师操作时就知道放轻手劲，也能转告牙医重点检查。",
         "ko": "아픈 위치와 찬물에 시린 증상을 \"bottom left molar has been sensitive to cold water\"처럼 구체적으로 말해 주면, 치위생사가 그 부위를 조심해서 다루고 의사 선생님도 바로 확인해 줄 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Clear, natural, and specific — \"Actually yeah\" eases smoothly into the issue, and naming \"bottom left molar\" plus \"cold water\" tells the hygienist exactly where to be gentle.",
+          "ja": "明確で自然な返し方です。「Actually yeah」と軽く切り出し、「bottom left molar」と「cold water」を具体的に伝えることで、歯科衛生士がどこを気をつけるべきかすぐ分かります。",
+          "ko": "명확하고 자연스러운 답변이에요. \"Actually yeah\"로 부드럽게 운을 떼고 \"bottom left molar\"와 \"cold water\"를 콕 짚어 주면 치위생사가 어느 부위를 조심해야 할지 바로 알 수 있어요.",
+          "ne": "स्पष्ट, स्वाभाविक र ठ्याक्कै समस्या देखाउने जवाफ हो — \"Actually yeah\" ले सहज रूपमा कुरा सुरु गर्छ, अनि \"bottom left molar\" र \"cold water\" तोकिदिँदा कर्मचारीले ठ्याक्कै कहाँ ध्यान दिनुपर्छ भन्ने बुझ्छन्।",
+          "zh": "清晰、自然又具体——用\"Actually yeah\"顺畅带出问题，点明\"bottom left molar\"和\"cold water\"，洗牙师立刻知道哪里要轻一点。"
+        },
+        {
+          "en": "This sounds like a word-for-word translation rather than natural English — dental staff immediately understand \"bottom left molar\" and \"sensitive to cold water.\"",
+          "ja": "直訳っぽくて不自然な英語に聞こえます。歯科スタッフには「bottom left molar」と「sensitive to cold water」のほうがずっと正確に伝わります。",
+          "ko": "직역한 듯 부자연스러운 영어 표현이에요. 치과에서는 \"bottom left molar\"와 \"sensitive to cold water\"처럼 말해야 훨씬 정확하게 전달돼요.",
+          "ne": "यो प्राकृतिक अंग्रेजीभन्दा शब्द-शब्द उल्था गरेजस्तो सुनिन्छ — दन्तकर्मीलाई \"bottom left molar\" र \"sensitive to cold water\" भन्दा तुरुन्तै र प्रस्ट बुझिन्छ।",
+          "zh": "这听起来像逐字硬译，不够地道——直接说\"bottom left molar\"和\"sensitive to cold water\"，牙科人员一听就懂。"
+        },
+        {
+          "en": "Contradicting yourself and hiding the symptom backfires — saying \"everything is fine\" keeps the hygienist from flagging that tooth for the dentist to check.",
+          "ja": "「問題ない」と言いつつ冷たい水を避けてほしいのは矛盾しています。症状を隠してしまうと、歯科医師に診てもらうきっかけを逃してしまいます。",
+          "ko": "괜찮다고 하면서 몰래 찬물을 피해 달라고 하면 앞뒤가 맞지 않아요. 증상을 숨기면 치과의사가 그 치아를 따로 확인해 줄 기회를 놓치게 돼요.",
+          "ne": "आफैँ \"everything is fine\" भनेर फेरि चिसो पानी नहाल्न भन्नु विरोधाभासी हुन्छ — समस्या लुकाउँदा डाक्टरले त्यो दाँत जाँच्न छुटाउन सक्छन्।",
+          "zh": "嘴上说没事却让人偷偷避开冷水，前后矛盾——隐瞒症状会让洗牙师以为一切正常，反而漏掉让牙医检查的机会。"
+        },
+        {
+          "en": "This jumbles dental terms (\"cavity\", \"crown\", \"jaw\") and tries to self-diagnose instead of simply describing the cold sensitivity you actually feel.",
+          "ja": "「cavity」「crown」「jaw」といった歯科用語が混ざって意味が通りません。自己診断するより、冷たい水でしみるという症状をそのまま伝えるのが一番です。",
+          "ko": "\"cavity\", \"crown\", \"jaw\" 같은 치과 용어가 뒤섞여 뜻이 어색해요. 스스로 진단하기보다 실제로 느끼는 시린 증상을 그대로 말하는 게 훨씬 좋아요.",
+          "ne": "यसमा \"cavity\", \"crown\" र \"jaw\" जस्ता शब्दहरू अलमलिएर मिसिएका छन् — आफैँ रोग तोक्नुभन्दा चिसो पानीले सिरिङ्ग हुने लक्षण सिधै बताउनु राम्रो हुन्छ।",
+          "zh": "把\"cavity\"\"crown\"\"jaw\"几个牙科词混在一起，意思不通；比起自己乱下诊断，直接描述遇冷敏感的感受要清楚得多。"
+        }
+      ]
     },
     {
       "id": "l71-q3",
@@ -2697,7 +2757,37 @@
         "ne": "'still feeling that a bit' भनेर त्यही बेला नडराई र नम्र तरिकाले भन्दा डेन्टिस्टले काम रोकेर औषधि लाग्न समय दिन्छन् वा अझै थपिदिन्छन्।",
         "zh": "礼貌又直接地说出 “still feeling that a bit” 并请求再等 1 分钟（“give the numbing another minute”），牙医就会立刻停手观察或帮你补麻药。",
         "ko": "느낌이 남아 있을 때 \"still feeling that a bit\"처럼 정중하게 바로 알려 주면, 치과 의사가 시술을 잠시 멈추거나 마취를 추가로 진행할 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "This sounds panicked and accusatory — local numbing simply takes longer or needs a top-up for some people, so blaming the dentist creates unnecessary tension.",
+          "ja": "パニック気味で相手を責める言い方に聞こえます。麻酔の効き方には個人差があり追加が必要なこともあるので、責めると場が気まずくなります。",
+          "ko": "당황해서 의사를 탓하는 말투로 들려요. 국소 마취는 사람마다 시간이 더 걸리거나 추가가 필요할 수 있어서, 이렇게 말하면 분위기만 굳어져요.",
+          "ne": "यो आत्तिएको र डाक्टरलाई दोष लगाएको जस्तो सुनिन्छ — कसै-कसैलाई सुन्न बनाउने औषधिले काम गर्न अलि बढी समय वा थप मात्रा चाहिन्छ, त्यसैले दोष दिँदा अनावश्यक तनाव बढ्छ।",
+          "zh": "听起来既慌张又像在指责医生——局麻本来就因人而异，有时需要多等一会儿或补打，怪医生只会让气氛变僵。"
+        },
+        {
+          "en": "Stiff and textbook-like, and it defeats the whole reason you raised your hand — dentists want immediate feedback so they can keep you comfortable.",
+          "ja": "硬くて不自然な表現ですし、せっかく手を挙げた意味がありません。歯科医師は痛みを我慢せず、すぐ知らせてほしいと思っています。",
+          "ko": "딱딱한 교과서 문장 같고, 힘들다고 손을 든 취지와도 어긋나요. 치과의사는 참지 말고 바로 알려 주길 바라요.",
+          "ne": "यो किताबी र कृत्रिम सुनिन्छ, अनि हात उठाउनुको अर्थ नै रहँदैन — दुखाइ सहेर बस्नुको साटो तुरुन्तै जानकारी दिएको डाक्टरहरूले नै मन पराउँछन्।",
+          "zh": "语气生硬像背课文，也违背了举手示意的初衷——牙医希望你马上反馈，这样才能让你舒舒服服地完成治疗。"
+        },
+        {
+          "en": "Calm, polite, and collaborative — softening with \"Sorry\" and \"a bit\" while asking for \"another minute\" lets the dentist pause or add numbing smoothly.",
+          "ja": "落ち着いていて丁寧、しかも協力的です。「Sorry」や「a bit」で角を立てず、「another minute」と頼むことで、歯科医師もすぐ一時停止や追加麻酔に対応できます。",
+          "ko": "차분하고 공손하면서도 협조적인 표현이에요. \"Sorry\"와 \"a bit\"으로 부드럽게 말하면서 \"another minute\"를 요청하면 치과의사가 바로 멈추거나 마취를 보강해 줘요.",
+          "ne": "शान्त, नम्र र सहकार्यपूर्ण तरिका हो — \"Sorry\" र \"a bit\" ले कुरा नरम बनाउँछ, अनि \"another minute\" माग्दा डाक्टरले सजिलै रोकेर थप औषधि दिन सक्छन्।",
+          "zh": "冷静、礼貌又配合——用\"Sorry\"和\"a bit\"缓和语气，再请医生多等\"another minute\"，医生就能顺畅暂停或补麻药。"
+        },
+        {
+          "en": "This jumps straight to general anesthesia, which isn't how routine fillings work mid-procedure — a short pause or extra local numbing is the normal fix.",
+          "ja": "いきなり全身麻酔を求めることになってしまいますが、通常の虫歯治療の途中では一般的ではありません。少し待つか局所麻酔を足すのが通常の対応です。",
+          "ko": "일반 충치 치료 도중에 갑자기 전신마취를 요청하는 셈이라 현실적이지 않아요. 보통은 잠깐 기다리거나 국소 마취를 조금 더하는 식으로 해결해요.",
+          "ne": "यसले सिधै पूर्ण रूपमा बेहोस पार्न माग्छ, जुन सामान्य दाँत भर्ने क्रममा गरिँदैन — एकछिन पर्खनु वा अलि थप सुन्न बनाउने औषधि दिनु नै सामान्य उपाय हो।",
+          "zh": "这相当于突然要求全麻，常规补牙做到一半根本不会这样处理——正常做法是停一下等麻药起效或补打局麻。"
+        }
+      ]
     },
     {
       "id": "l71-q4",
@@ -2721,7 +2811,37 @@
         "ne": "अहिले के भइरहेको छ ('work stress and trouble sleeping') र तपाईं के खोजिरहनुभएको छ ('practical tools') भनेर छोटोमा भनिदिँदा थेरापिस्ट तपाईंलाई मिल्छन् कि मिल्दैनन् भनेर बुझ्न सजिलो हुन्छ।",
         "zh": "初筛时间只有 15 分钟，用 “work stress and trouble sleeping” 点出近况，再补一句想要 “practical tools”，最方便双方快速判断合不合拍。",
         "ko": "직장 스트레스와 수면 문제 같은 현재 고민에 \"looking for practical tools\"처럼 원하는 방향을 짧게 덧붙이면, 상담사와 잘 맞는지 훨씬 빠르게 확인할 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Sounds flip or demanding and misunderstands the call's purpose — a 15-minute intro call is a quick mutual fit check, not an instant personality analysis.",
+          "ja": "少しからかうような無茶な注文に聞こえます。15分の初回コールは性格診断ではなく、お互いの相性を確認するための短い時間です。",
+          "ko": "다소 장난스럽거나 무리한 요구처럼 들려요. 15분 사전 통화는 즉석 성격 분석이 아니라 서로 잘 맞는지 가볍게 확인하는 자리예요.",
+          "ne": "यो अलि जिस्केको वा अव्यावहारिक माग जस्तो सुनिन्छ — १५ मिनेटको परिचयात्मक कल तुरुन्तै व्यक्तित्व विश्लेषण गर्न होइन, दुवै पक्षबीच मिल्ती हुन्छ कि हुँदैन भनेर जाँच्न हो।",
+          "zh": "听起来像在调侃或提无理要求——15分钟初聊是双方看合不合适，不是让人当场给你做性格剖析。"
+        },
+        {
+          "en": "Crisp, grounded, and easy to build on — naming what's going on (\"work stress and trouble sleeping\") plus what you want (\"practical tools\") helps the therapist confirm fit right away.",
+          "ja": "簡潔で具体的、相手も答えやすい伝え方です。今の悩み（「work stress and trouble sleeping」）と求める方向性（「practical tools」）を添えると、セラピストも相性を判断しやすくなります。",
+          "ko": "간결하고 구체적이라 대화가 잘 이어져요. 현재 고민(\"work stress and trouble sleeping\")과 원하는 방향(\"practical tools\")을 함께 말하면 상담사가 적합 여부를 바로 판단할 수 있어요.",
+          "ne": "छोटो, स्पष्ट र कुरा अघि बढाउन सजिलो जवाफ हो — अहिलेको समस्या (\"work stress and trouble sleeping\") सँगै आफूले खोजेको सहयोग (\"practical tools\") बताउँदा थेरापिस्टले मिल्ती छ कि छैन भनेर तुरुन्तै भन्न सक्छन्।",
+          "zh": "简练、实在又方便对方接话——点出当前困扰（\"work stress and trouble sleeping\"）和想要的帮助（\"practical tools\"），咨询师马上就能判断自己是否适合你。"
+        },
+        {
+          "en": "Wrong timing and ignores the therapist's question — billing and superbills come later in the call, and you can't get a superbill before having paid sessions.",
+          "ja": "タイミング違いで、相手の質問にも答えていません。スーパービルは費用の話をする段階で聞くもので、まだセッションを受けていないうちは発行できません。",
+          "ko": "타이밍이 어긋나고 상담사의 질문도 빗나갔어요. 슈퍼빌은 비용을 확인할 때 묻는 내용이고, 유료 상담을 받기 전에는 발급받을 수도 없어요.",
+          "ne": "यो गलत समय हो र थेरापिस्टको प्रश्नको जवाफ पनि होइन — \"superbill\" को कुरा पछि शुल्क सोध्दा आउँछ, अनि शुल्क तिरेर सेसन नलिई त्यो पाइँदैन।",
+          "zh": "时机不对，也没回答咨询师的问题——报销单（superbill）要到聊费用时再问，而且还没付费咨询是不可能先拿到单据的。"
+        },
+        {
+          "en": "Too vague and slightly sarcastic — it gives the therapist no concrete theme to see whether their style matches what you're dealing with.",
+          "ja": "漠然としすぎていて、少し皮肉っぽくも聞こえます。具体的なテーマが見えないため、セラピスト側も自分の専門と合うか判断できません。",
+          "ko": "너무 막연하고 약간 비꼬는 느낌도 들어요. 구체적인 주제가 없어서 상담사가 자신의 방식과 잘 맞는지 가늠하기 어려워요.",
+          "ne": "यो धेरै अस्पष्ट र अलि व्यङ्ग्यात्मक सुनिन्छ — ठोस विषय नखुलाउँदा थेरापिस्टले आफ्नो शैली तपाईंको आवश्यकतासँग मिल्छ कि मिल्दैन भनेर बुझ्न सक्दैनन्।",
+          "zh": "太笼统，还带点调侃意味——没有给出具体困扰，咨询师根本没法判断自己的专长是否匹配你的需求。"
+        }
+      ]
     },
     {
       "id": "l71-q5",
@@ -2745,7 +2865,307 @@
         "ne": "धेरै निजी थेरापिस्ट इन्सुरेन्सको नेटवर्कभित्र पर्दैनन्, तर उनीहरूले मासिक 'superbill' दिन्छन्। त्यही बिल अपलोड गरेर तपाईंले आफ्नो इन्सुरेन्सबाट खर्चको केही भाग फिर्ता पाउन सक्नुहुन्छ।",
         "zh": "不少私人执业咨询师虽不在医保网内（out-of-network），但能按月开 “superbill”（报销明细单），让你拿去向保险公司申请部分报销。",
         "ko": "개인 개업 상담사는 보험 비제휴인 경우가 많지만, 매달 \"superbill\"을 발급해 주면 보험사에 제출해 상담료의 일부를 돌려받을 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Sounds blunt and unrealistic — if affordability is a concern, asking about insurance coverage or sliding-scale spots is the respectful way to bring it up.",
+          "ja": "単刀直入すぎて現実味に欠けます。費用が気になるときは、保険対応やスライディングスケール枠の有無を丁寧に聞くのが適切です。",
+          "ko": "너무 직설적이고 현실적이지 않게 들려요. 비용이 부담된다면 보험 적용 여부나 슬라이딩 스케일 자리를 정중하게 묻는 게 맞아요.",
+          "ne": "यो अलि रूखो र अव्यावहारिक सुनिन्छ — खर्चको चिन्ता छ भने बिमा वा \"sliding scale\" सिटबारे शिष्ट तरिकाले सोध्नु उचित हुन्छ।",
+          "zh": "这样问太唐突也不现实——如果担心费用，礼貌地询问保险覆盖或浮动收费名额才是恰当做法。"
+        },
+        {
+          "en": "Uses awkward, non-idiomatic phrasing (\"hospital copay machine\") and assumes a hospital setup instead of asking how a private therapist handles billing.",
+          "ja": "「hospital copay machine」は不自然な表現ですし、個人開業のセラピストに対して病院の会計システムを前提にしてしまっています。",
+          "ko": "\"hospital copay machine\"은 어색한 표현이고, 개인 상담사에게 병원 수납 시스템을 전제로 묻는 것도 상황에 맞지 않아요.",
+          "ne": "\"hospital copay machine\" भन्ने वाक्यांश स्वाभाविक अंग्रेजी होइन, अनि निजी थेरापिस्टको बिलिङ प्रक्रिया सोध्नुको साटो अस्पतालजस्तो प्रणाली अनुमान गर्छ।",
+          "zh": "\"hospital copay machine\"既不地道，又把私人咨询师当成了医院收费窗口，没有问到真正的结算方式。"
+        },
+        {
+          "en": "Sounds frustrated and puts the therapist on the defensive rather than getting the clear billing answer you need.",
+          "ja": "不満をぶつけているように聞こえ、相手を身構えさせてしまいます。知りたい料金・保険の仕組みをシンプルに聞くほうがずっとスムーズです。",
+          "ko": "불만을 토로하는 것처럼 들려서 상담사를 방어적으로 만들 수 있어요. 필요한 결제·보험 정보를 깔끔하게 묻는 편이 훨씬 좋아요.",
+          "ne": "यो निराश भएर गुनासो गरेजस्तो सुनिन्छ र थेरापिस्टलाई असहज बनाउँछ — यस्तो बहस गर्नुभन्दा सिधै बिमा र बिलिङबारे स्पष्ट सोध्नु उपयोगी हुन्छ।",
+          "zh": "听起来带着抱怨，容易让咨询师产生防备心，反而得不到你想知道的具体报销信息。"
+        },
+        {
+          "en": "Clear, polite, and uses the exact US therapy billing terms (\"in-network\", \"superbill\", \"out-of-network reimbursement\"), so the therapist can give you a straight answer right away.",
+          "ja": "丁寧で分かりやすく、「in-network」「superbill」「out-of-network reimbursement」というアメリカの正確な用語を使えているため、相手もすぐ明確に答えられます。",
+          "ko": "명확하고 정중하며 \"in-network\", \"superbill\", \"out-of-network reimbursement\" 같은 정확한 미국 상담 결제 용어를 써서 바로 분명한 답을 들을 수 있어요.",
+          "ne": "स्पष्ट, शिष्ट र अमेरिकामा थेरापी बिलिङका ठ्याक्कै शब्दहरू (\"in-network\", \"superbill\", \"out-of-network reimbursement\") प्रयोग गरेको हुनाले थेरापिस्टले तुरुन्तै सिधा जवाफ दिन सक्छन्।",
+          "zh": "清楚、得体，还准确用上了美式心理咨询的结算术语（\"in-network\"、\"superbill\"、\"out-of-network reimbursement\"），对方一听就能直接答复。"
+        }
+      ]
+    },
+    {
+      "id": "l71-q6",
+      "prompt": {
+        "en": "You tripped on the sidewalk and scraped your knee badly enough to have a doctor clean it, so you walk into a busy neighborhood Urgent Care without an online spot. The lobby is packed, and you want to see whether it's worth staying or trying another branch nearby. What do you ask at the front desk?",
+        "ja": "歩道で転んで膝を大きくすりむき、医師に処置してもらうため予約なしで近所のアージェントケアに入りました。待合室はかなり混んでいて、ここで待つべきか近くの別店舗へ行くべきか判断したいです。受付で何と聞きますか？",
+        "ko": "인도에서 넘어져 무릎이 꽤 깊게 까져 의사의 소독 처치를 받으려고 온라인 예약 없이 동네 어전트 케어에 들어갔어요. 대기실이 꽉 차 있어서 여기서 기다릴지 근처 다른 지점에 갈지 판단하고 싶어요. 접수처에서 뭐라고 물어볼까요?",
+        "ne": "फुटपाथमा लडेर घुँडा अलि गहिरो गरी छिलिएकाले डाक्टरलाई सफा गराउन तपाईं अनलाइन समय नबुकिकनै नजिकको व्यस्त \"Urgent Care\" मा पुग्नुभयो। प्रतीक्षा कक्ष खचाखच छ, र यहीँ पर्खनु ठीक हुन्छ कि नजिकको अर्को शाखामा जाने भनेर बुझ्न चाहनुहुन्छ। रिसेप्सनमा के सोध्नुहुन्छ?",
+        "zh": "你在人行道上绊倒，膝盖擦伤得比较厉害，想让医生处理一下，于是没在网上预约就直接走进了家附近一家很忙的紧急护理诊所。大厅坐得满满当当，你想先打听一下值不值得等，还是换附近另一家分店。你在前台怎么问？"
+      },
+      "options": [
+        "Walking in. Do you guys do X-rays here?",
+        "Roughly how long is the walk-in wait right now?",
+        "Are you in-network with Blue Cross for Urgent Care?",
+        "Can you guarantee a doctor will see me within ten minutes?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Asking \"Roughly how long is the walk-in wait right now?\" gives the front desk room to share an honest estimate so you can decide whether to stay or try a nearby clinic.",
+        "ja": "「Roughly how long is the walk-in wait right now?」と聞けば、受付も無理なく目安時間を教えてくれるため、ここで待つか別のクリニックに行くか判断しやすくなります。",
+        "ko": "\"Roughly how long is the walk-in wait right now?\"라고 물으면 접수 직원이 부담 없이 대략적인 대기 시간을 알려 줄 수 있어, 여기서 기다릴지 다른 지점에 갈지 쉽게 결정할 수 있어요.",
+        "ne": "\"Roughly how long is the walk-in wait right now?\" भनेर सोध्दा रिसेप्सनले दबाबबिनै अनुमानित समय बताइदिन्छ, जसले यहीँ पर्खने कि अर्को क्लिनिक जाने भनेर निर्णय गर्न सजिलो बनाउँछ।",
+        "zh": "用\"Roughly how long is the walk-in wait right now?\"询问，既不给前台压力，又能拿到大概的排队时间，方便决定留在这里还是换一家诊所。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Great phrase when you need imaging, but right now you're trying to gauge how backed up the waiting room is before deciding whether to stay.",
+          "ja": "レントゲンの有無を確認したいときにはぴったりですが、今回は待合室の混み具合を知ってここで待つべきか判断したい場面なので論点がずれています。",
+          "ko": "엑스레이 가능 여부를 확인할 때는 좋은 표현이지만, 지금은 대기실이 얼마나 밀려 있는지 파악하려는 상황이라 핵심이 빗나가요.",
+          "ne": "एक्स-रे सुविधा छ कि छैन बुझ्न यो राम्रो प्रश्न हो, तर अहिले तपाईंको मुख्य चासो प्रतीक्षा समय कति छ भन्ने थाहा पाउनु हो।",
+          "zh": "想确认能不能拍片时这句话很实用，但你现在要先打听排队久不久再决定留不留，问偏了重点。"
+        },
+        {
+          "en": "Friendly, natural, and practical — \"Roughly how long...\" invites an honest estimate without pressuring the receptionist for an exact minute.",
+          "ja": "自然で聞きやすく実用的です。「Roughly how long...」と柔らかく聞くことで、受付もプレッシャーを感じずに目安時間を答えやすくなります。",
+          "ko": "친근하고 자연스러우면서도 실용적이에요. \"Roughly how long...\"으로 부드럽게 물으면 직원이 정확한 분 단위 약속에 부담을 느끼지 않고 솔직한 예상 시간을 알려 줘요.",
+          "ne": "सहज, नम्र र व्यावहारिक प्रश्न हो — \"Roughly how long...\" भन्दा रिसेप्सनलाई ठ्याक्कै मिनेट तोक्ने दबाब पर्दैन र इमानदार अनुमान भनिदिन्छन्।",
+          "zh": "自然、客气又实用——用\"Roughly how long...\"留出余地，前台不用保证精确到分钟，反而更愿意给你靠谱的预估时间。"
+        },
+        {
+          "en": "Useful for checking insurance coverage, not line length — it won't tell you whether you're looking at a 15-minute wait or a two-hour wait.",
+          "ja": "保険が適用されるかの確認には役立ちますが、待ち時間の長さまでは分かりません。今知りたいのは混み具合なので別の質問が必要です。",
+          "ko": "보험 적용 여부를 확인할 때 쓰는 질문이지, 대기 시간이 얼마나 긴지는 알 수 없어요. 지금은 15분 기다릴지 두 시간 기다릴지가 핵심이에요.",
+          "ne": "यो बिमा कभरेज जाँच्नका लागि उपयोगी छ, तर पालो आउन कति बेर लाग्छ भन्ने बताउँदैन। अहिले तपाईंले भीड र समय बुझ्न खोज्दै हुनुहुन्छ।",
+          "zh": "这句用来确认医保是否覆盖很合适，但问不出排队要等多久——你现在最想知道的是得等一刻钟还是两小时。"
+        },
+        {
+          "en": "Sounds pushy and unrealistic — walk-in clinics triage patients by urgency, so front-desk staff can't guarantee an exact wait time.",
+          "ja": "少し高圧的で現実的ではありません。ウォークインクリニックは症状の緊急度で順番が変わるため、受付が正確な時間を保証することはできません。",
+          "ko": "다소 다그치는 느낌이고 현실적이지 않아요. 워크인 클리닉은 증상의 시급함에 따라 순서가 달라질 수 있어 직원이 정확한 시간을 보장할 수 없어요.",
+          "ne": "यो अलि दबाब दिने र अव्यावहारिक सुनिन्छ — \"walk-in\" क्लिनिकमा समस्याको गम्भीरताअनुसार पालो तय हुने भएकाले रिसेप्सनले ठ्याक्कै समय ग्यारेन्टी गर्न सक्दैन।",
+          "zh": "听起来有点咄咄逼人也不现实——免预约诊所会按轻重缓急分诊，前台不可能向你保证十分钟内一定看上医生。"
+        }
+      ]
+    },
+    {
+      "id": "l71-q7",
+      "prompt": {
+        "en": "At a family dinner, your uncle suddenly turns pale, clutches the front of his shirt over his heart, and struggles to catch his breath. Your cousin wonders if you should stop by Urgent Care first, so you call the 24-hour nurse line while grabbing the car keys. What do you tell the nurse?",
+        "ja": "家族の夕食中、叔父が急に顔色を失い、心臓のあたりのシャツをぎゅっと押さえて息苦しそうにしています。いとこが「先にアージェントケアに寄る？」と迷っているので、車の鍵をつかみながら24時間対応の看護師相談窓口に電話しました。看護師に何と言いますか？",
+        "ko": "가족 저녁 식사 도중 삼촌이 갑자기 얼굴이 창백해지더니 가슴 쪽 셔츠를 움켜쥐고 숨을 가쁘게 몰아쉬어요. 사촌이 어전트 케어에 먼저 들를지 망설이자, 당신은 차 키를 챙기면서 24시간 간호사 상담 전화로 연락했어요. 간호사에게 뭐라고 말할까요?",
+        "ne": "परिवारको रातिको खानाका बेला तपाईंको काकाको अनुहार अचानक फुस्रो हुन्छ, उहाँ मुटुमाथिको सर्ट च्याप्प समात्नुहुन्छ र सास तान्न गाह्रो मान्नुहुन्छ। भाइले पहिले \"Urgent Care\" तिर जाऊँ कि भन्दै गर्दा तपाईं गाडीको चाबी समाउँदै २४ घण्टे नर्स लाइनमा फोन गर्नुहुन्छ। नर्सलाई के भन्नुहुन्छ?",
+        "zh": "家庭聚餐时，你的叔叔突然脸色发白，捂住胸口心脏位置，喘不上气。表弟还在犹豫要不要先去紧急护理诊所，你抓起车钥匙的同时打通了24小时护士咨询热线。你会怎么对护士说？"
+      },
+      "options": [
+        "He feels a little tight near his heart, so we'll try Urgent Care first.",
+        "Roughly how long is the walk-in wait right now?",
+        "He's having chest pressure and trouble breathing - we're heading straight to the ER.",
+        "Could we book a regular appointment with his doctor tomorrow morning?"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Chest pressure and trouble breathing are true emergency red flags — stating the symptoms clearly and heading straight to the ER avoids dangerous delays at Urgent Care.",
+        "ja": "胸の圧迫感と呼吸苦は本当に緊急度の高い危険サインです。症状をはっきり伝えてそのままERへ向かうことで、アージェントケアで時間をロスする危険を避けられます。",
+        "ko": "가슴 압박감과 호흡 곤란은 즉시 응급실로 가야 하는 명백한 위험 신호예요. 증상을 분명히 밝히고 곧장 응급실로 향한다고 말해야 어전트 케어에서 소중한 시간을 허비하지 않아요.",
+        "ne": "छातीमा दबाब र सास फेर्न गाह्रो हुनु साँच्चैको गम्भीर आपत्कालका संकेत हुन् — लक्षण स्पष्ट बताएर सिधै \"ER\" जाँदै छौँ भन्दा \"Urgent Care\" मा खतरनाक ढिलाइ हुनबाट जोगिन्छ।",
+        "zh": "胸口压迫感和呼吸困难是真正的急症危险信号——把症状说清楚并直接去急诊室，能避免在紧急护理诊所耽误宝贵时间。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Dangerously downplays red-flag symptoms — Urgent Care isn't equipped for possible heart or breathing emergencies, and stopping there wastes critical time.",
+          "ja": "危険なサインを軽く見すぎています。アージェントケアは心臓や呼吸の緊急処置には対応していないため、先に寄ると大切な時間を失ってしまいます。",
+          "ko": "위험 신호를 지나치게 가볍게 표현하고 있어요. 어전트 케어는 심장이나 호흡 응급 처치 시설이 없어 거기를 먼저 들르면 골든타임을 놓칠 수 있어요.",
+          "ne": "यसले गम्भीर लक्षणलाई एकदम हल्का रूपमा देखाउँछ — मुटु वा सासको आपत्कालका लागि \"Urgent Care\" मा पर्याप्त सुविधा हुँदैन र त्यहाँ रोकिँदा अमूल्य समय खेर जान्छ।",
+          "zh": "把危险信号说得太轻描淡写了——紧急护理诊所没有抢救心脏或呼吸急症的条件，先绕去那里会耽误关键救治时间。"
+        },
+        {
+          "en": "Wrong urgency and wrong setting — checking a walk-in queue treats a potential life-threatening emergency like a routine clinic drop-in.",
+          "ja": "緊急度も場面もまったく合っていません。命に関わるかもしれない状況で、通常のウォークイン待ち時間を確認している場合ではありません。",
+          "ko": "상황의 시급성과 장소가 전혀 맞지 않아요. 생명이 위태로울 수 있는 응급 상황에서 일반 워크인 대기 시간을 묻는 건 위험해요.",
+          "ne": "परिस्थिति र गम्भीरता दुवै मिल्दैन — ज्यानकै जोखिम हुन सक्ने बेला साधारण क्लिनिकको पालो कति लामो छ भनेर सोध्नु गलत हो।",
+          "zh": "紧急程度和场合都完全不对——遇到可能危及生命的急症，绝不是打听免预约排队时长的时候。"
+        },
+        {
+          "en": "Clear, urgent, and decisive — naming both red-flag symptoms (\"chest pressure\" and \"trouble breathing\") and confirming you're going straight to the ER gets immediate guidance.",
+          "ja": "明確で切迫感が伝わり、判断も的確です。「chest pressure」「trouble breathing」という重要な症状と、ERへ直行することをはっきり伝えられるため、看護師もすぐ適切に案内できます。",
+          "ko": "명확하고 긴박함이 잘 전달되며 판단도 정확해요. \"chest pressure\"와 \"trouble breathing\"이라는 핵심 위험 증상을 짚고 곧장 응급실로 간다고 말하면 간호사도 즉시 알맞은 안내를 해 줄 수 있어요.",
+          "ne": "स्पष्ट, तत्काल र निर्णायक भनाइ हो — दुवै खतरनाक लक्षण (\"chest pressure\" र \"trouble breathing\") बताएर सिधै \"ER\" जाँदै छौँ भन्दा नर्सले तुरुन्तै सही निर्देशन दिन सक्छन्।",
+          "zh": "清晰、紧迫又果断——直接点明\"chest pressure\"和\"trouble breathing\"两大危险信号，并说明正赶往急诊室，护士立刻就能给出最及时的指引。"
+        },
+        {
+          "en": "Waiting until tomorrow morning is unsafe here — chest pressure and shortness of breath need immediate emergency evaluation, not a next-day clinic visit.",
+          "ja": "翌朝まで待つのは非常に危険です。胸の圧迫感や息苦しさは、翌日の通常診察ではなく今すぐ救急外来で診てもらうべき症状です。",
+          "ko": "내일 아침까지 기다리는 건 매우 위험해요. 가슴 압박감과 호흡 곤란은 다음 날 외래 예약이 아니라 지금 당장 응급 평가를 받아야 하는 증상이에요.",
+          "ne": "भोलि बिहानसम्म पर्खनु निकै असुरक्षित हुन्छ — छातीको दबाब र सास फेर्न गाह्रो हुँदा भोलिको नियमित जाँच होइन, अहिल्यै आकस्मिक उपचार चाहिन्छ।",
+          "zh": "等到明天早上非常危险——胸闷压迫加上呼吸困难必须立刻做急诊评估，绝不能拖到第二天看普通门诊。"
+        }
+      ]
+    },
+    {
+      "id": "l71-q8",
+      "prompt": {
+        "en": "After your dental exam, the dentist mentions a small spot of decay on a back tooth and says they'll confirm with X-rays. Because dental plans cap yearly payouts, you want to know your out-of-pocket share before agreeing to any filling. What do you ask?",
+        "ja": "歯科検診のあと、歯科医師から「奥歯に小さな虫歯の兆候があるのでレントゲンで確認しましょう」と言われました。歯科保険には年間上限があるため、詰め物治療を決める前に自己負担額を知っておきたいです。何と聞きますか？",
+        "ko": "치과 검진 후 의사가 어금니 쪽에 작은 충치 흔적이 보여 엑스레이로 확인해 보자고 해요. 치과 보험은 연간 보장 한도가 정해져 있어서, 치료를 결정하기 전에 본인 부담금이 얼마일지 먼저 알고 싶어요. 뭐라고 물어볼까요?",
+        "ne": "दाँत जाँचपछि डाक्टरले पछाडिको दाँतमा सानो किराले खाएको दाग देखिएको र एक्स-रेबाट पक्का गर्ने बताउँछन्। दन्त बिमाको वार्षिक सीमा हुने भएकाले दाँत भर्ने सहमति दिनुअघि आफ्नो खल्तीबाट कति पर्छ भन्ने जान्न चाहनुहुन्छ। तपाईं के सोध्नुहुन्छ?",
+        "zh": "牙科检查后，牙医说你一颗后牙好像有点小蛀斑，打算拍片确认。因为牙科险有年度赔付上限，你想在同意补牙前先弄清自己要掏多少钱。你会怎么问？"
+      },
+      "options": [
+        "If it's a cavity, could you check how much my dental insurance covers?",
+        "Hi, I'd like to book a six-month cleaning and exam.",
+        "Are you in-network, or do you provide a superbill?",
+        "Just fix it now and send me whatever the bill ends up being."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Dental plans cap yearly payouts, so asking the office to check your coverage before scheduling a filling protects you from surprise bills.",
+        "ja": "歯科保険には年間の給付上限があるため、治療を予約する前に保険の適用額を確認してもらうことで、想定外の高額請求を防げます。",
+        "ko": "치과 보험은 연간 보장 한도가 정해져 있어서, 충치 치료를 잡기 전에 보장 금액을 미리 확인해 달라고 해야 예상치 못한 비용 폭탄을 피할 수 있어요.",
+        "ne": "दन्त बिमामा वार्षिक खर्च सीमा हुने भएकाले दाँत भर्नुअघि नै बिमाले कति बेहोर्छ भनेर सोध्दा पछि अचानक ठुलो बिल आउने समस्या टर्छ।",
+        "zh": "牙科保险通常有年度报销上限，预约补牙前先请诊所核对医保能报多少，能避免事后收到意想不到的高额账单。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Polite, natural, and proactive — framing it with \"If it's a cavity...\" lets the staff run your dental plan and share a cost estimate before you commit.",
+          "ja": "丁寧で自然、しかも抜かりない聞き方です。「If it's a cavity...」と仮定で切り出すことで、治療を決める前にスタッフが保険適用額と見積もりを出してくれます。",
+          "ko": "정중하고 자연스러우면서도 꼼꼼한 질문이에요. \"If it's a cavity...\"로 조건을 달아 물으면 치료를 확정하기 전에 직원이 보험 적용액과 예상 비용을 확인해 줘요.",
+          "ne": "नम्र, स्वाभाविक र सजग तरिका हो — \"If it's a cavity...\" भनेर सोध्दा उपचार पक्का गर्नुअघि नै कर्मचारीले बिमा जाँचेर खर्चको अनुमान बताइदिन्छन्।",
+          "zh": "礼貌、自然又有提前意识——用\"If it's a cavity...\"先做假设，工作人员就能在你答应治疗前查清报销比例并给出费用预估。"
+        },
+        {
+          "en": "Wrong moment — that's an opening line for scheduling a routine checkup, not asking about filling coverage when you're already finishing an exam.",
+          "ja": "場面が合いません。それは定期健診とクリーニングを予約するときの定番フレーズで、すでに診察が終わるタイミングで治療費の保険適用を聞く言葉ではありません。",
+          "ko": "시점이 맞지 않아요. 그 표현은 정기 스케일링과 검진을 예약할 때 쓰는 말이지, 이미 검진을 마친 자리에서 치료비 보장을 묻는 말이 아니에요.",
+          "ne": "यो गलत समय हो — यो नियमित सफाइ र जाँच बुक गर्दा बोल्ने वाक्य हो, जाँच सकिएपछि दाँत भर्ने बिमाबारे सोध्ने कुरा होइन।",
+          "zh": "时机不对——那是打电话预约半年一次洗牙检查时的开场白，而不是已经做完检查后用来问补牙报销的。"
+        },
+        {
+          "en": "Mixes up therapy billing with dental billing — \"superbill\" is typical for out-of-network therapy, whereas dental clinics verify your coverage directly and give an estimate.",
+          "ja": "セラピーの精算用語と混同しています。「superbill」は主に保険外のセラピーで使われる言葉で、歯科では通常クリニック側が直接保険を確認して見積もりを出します。",
+          "ko": "심리상담 결제 용어와 헷갈린 표현이에요. \"superbill\"은 주로 보험 외 심리상담에서 쓰이고, 치과에서는 보통 병원이 직접 보험을 조회해 예상 비용을 알려 줘요.",
+          "ne": "यसमा थेरापी र दन्त क्लिनिकको बिलिङ शब्द मिसिएको छ — \"superbill\" प्रायः \"out-of-network\" थेरापीमा चल्छ, तर दन्त क्लिनिकले सिधै तपाईंको बिमा जाँचेर अनुमान दिन्छन्।",
+          "zh": "把心理咨询的结算方式和牙科搞混了——\"superbill\"常见于网络外心理咨询，而牙科诊所一般会直接查你的牙科险并出报价单。"
+        },
+        {
+          "en": "Agreeing blindly ignores yearly dental limits and risks a steep bill — clinics expect patients to ask for a cost breakdown before moving ahead.",
+          "ja": "金額を確認せずに任せてしまうと、年間の保険上限を超えて高額請求になる恐れがあります。治療前に見積もりを聞くのは歯科ではごく普通のことです。",
+          "ko": "비용을 확인하지 않고 무조건 진행하면 연간 보험 한도를 넘어 큰 금액이 나올 수 있어요. 치과에서도 시술 전에 예상 비용을 묻는 걸 당연하게 여겨요.",
+          "ne": "खर्च नबुझी सिधै उपचार गर्न भन्दा वार्षिक बिमा सीमा नाघेर ठुलो बिल आउने जोखिम हुन्छ — उपचारअघि अनुमान माग्नु क्लिनिकहरूमा एकदम सामान्य कुरा हो।",
+          "zh": "不问价格就盲目答应，很容易超出年度牙科险额度而收到高额账单——诊所本来也习惯患者在治疗前先要费用预估。"
+        }
+      ]
+    },
+    {
+      "id": "l71-q9",
+      "prompt": {
+        "en": "You've been browsing an online directory and found a therapist whose background matches what you're looking for. Before paying for a full first session, you send a short inquiry message to ask for a brief get-to-know-you chat. What do you write?",
+        "ja": "オンラインの検索サイトで、自分のニーズに合いそうな経歴のセラピストを見つけました。有料の初回セッションを申し込む前に、まず短く話して相性を確かめたいと思い、問い合わせメッセージを送ります。何と書きますか？",
+        "ko": "온라인 디렉터리에서 내가 찾는 분야와 잘 맞는 경력의 상담사를 찾았어요. 비용을 내고 정식 첫 상담을 예약하기 전에, 잠깐 이야기 나누며 잘 맞는지 확인해 보고 싶어서 짧은 문의 메시지를 보내려 해요. 뭐라고 쓸까요?",
+        "ne": "अनलाइन निर्देशिका हेर्दा तपाईंले आफ्नो आवश्यकतासँग मिल्ने अनुभव भएका एक थेरापिस्ट भेट्नुभयो। पूरा शुल्क तिरेर पहिलो सेसन बुक गर्नुअघि एकछिन चिनजान र मिल्ती जाँच्ने छोटो कुराकानीका लागि सन्देश पठाउँदै हुनुहुन्छ। के लेख्नुहुन्छ?",
+        "zh": "你在网上目录里找到了一位背景很符合你需求的心理咨询师。在花钱预约完整的首次面谈之前，你想先发条简短的咨询信息，问问能不能先简短聊一下互相了解一下。你会怎么写？"
+      },
+      "options": [
+        "What does a typical session with you look like?",
+        "Can we do a free full therapy session first so I can test you out?",
+        "I'd like to explain my entire life story by email before deciding.",
+        "Do you offer a 15-minute intro call to see if we're a good fit?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Asking for a \"15-minute intro call to see if we're a good fit\" uses the exact everyday wording therapists expect before booking a full paid intake session.",
+        "ja": "「15-minute intro call」と「good fit」は、有料の初回セッションを予約する前にセラピストへ相談するとき、アメリカで最も自然に通じる定番表現です。",
+        "ko": "\"15-minute intro call\"과 \"good fit\"은 유료 첫 상담을 잡기 전에 상담사에게 가볍게 문의할 때 미국에서 가장 자연스럽게 통하는 핵심 표현이에요.",
+        "ne": "\"15-minute intro call\" र \"good fit\" भन्ने शब्दावली पूर्ण शुल्कको सेसन बुक गर्नुअघि थेरापिस्टहरूसँग कुरा गर्दा अमेरिकामा एकदम सामान्य र अपेक्षित मानिन्छ।",
+        "zh": "问对方有没有\"15-minute intro call to see if we're a good fit\"，用的正是预约正式付费初诊前最地道、咨询师一听就懂的说法。"
+      },
+      "optionExplanations": [
+        {
+          "en": "A helpful question once you're actually on the call, but it skips asking whether they even offer a short consultation before you book a paid session.",
+          "ja": "実際に話す段階では良い質問ですが、まず短い初回相談の枠があるかどうかを聞くステップを飛ばしてしまっています。",
+          "ko": "실제로 통화가 연결된 뒤에는 좋은 질문이지만, 유료 예약을 하기 전에 짧은 사전 통화가 가능한지 묻는 단계를 건너뛰었어요.",
+          "ne": "कुराकानी सुरु भइसकेपछि यो राम्रो प्रश्न हो, तर शुल्क तिर्ने सेसनअघि छोटो परिचयात्मक कल हुन्छ कि हुँदैन भन्ने मुख्य कुरा नै छुटेको छ।",
+          "zh": "真正聊起来时这是个好问题，但它跳过了先问对方愿不愿意安排简短初聊这一步。"
+        },
+        {
+          "en": "Sounds blunt (\"test you out\") and asks for a full unpaid appointment — private therapists normally offer a quick consult call, not a free full session.",
+          "ja": "「test you out」は相手を試すような失礼な響きがありますし、通常のフルセッションを無料で求めるのも非常識に映ります。短い相談コールを頼むのがマナーです。",
+          "ko": "\"test you out\"은 상대를 시험해 보겠다는 듯 무례하게 들리고, 정식 상담 1회를 무료로 요구하는 것도 부담스러워요. 보통은 짧은 사전 통화를 요청하는 게 예의예요.",
+          "ne": "\"test you out\" भन्दा रूखो सुनिन्छ र पूरा सेसन नै निःशुल्क माग्नु अव्यावहारिक हुन्छ — निजी थेरापिस्टहरूले पूरा निःशुल्क सेसन होइन, छोटो परिचयात्मक कल दिन्छन्।",
+          "zh": "\"test you out\"听起来生硬又不客气，而且要求免费做一整个正式咨询也不合理——私人咨询师通常只提供简短初聊，不提供免费完整面谈。"
+        },
+        {
+          "en": "Overshares sensitive personal history in a first inquiry — therapists prefer a brief scheduling note and a quick call rather than a long email life story.",
+          "ja": "初回メールでプライベートな経歴をすべて書くのは重すぎます。セラピスト側も長文メールより、まずは簡潔な連絡から短い通話で話すことを好みます。",
+          "ko": "첫 문의부터 민감한 개인사를 이메일로 길게 보내는 건 부담스러워요. 상담사들도 장문의 사연보다는 간단히 문의하고 짧은 통화로 이야기 나누는 걸 선호해요.",
+          "ne": "पहिलो सन्देशमै जीवनभरको संवेदनशील कथा इमेलमा लेख्नु अलि धेरै हुन्छ — थेरापिस्टहरूले लामो इमेलभन्दा छोटो सन्देश पठाएर संक्षिप्त कल गर्नु रुचाउँछन्।",
+          "zh": "第一次联系就在邮件里倾倒全部隐私经历太沉重了——咨询师更习惯简短发信约个短电话，而不是读长篇自述。"
+        },
+        {
+          "en": "Warm, concise, and idiomatic — \"15-minute intro call\" and \"good fit\" are the exact terms US therapists use, making it easy for them to reply with times.",
+          "ja": "温かみがあり簡潔で、表現も完璧です。「15-minute intro call」と「good fit」はアメリカのセラピストがよく使う自然な言葉なので、相手もすぐ空き時間を返信しやすくなります。",
+          "ko": "따뜻하고 간결하며 아주 자연스러워요. \"15-minute intro call\"과 \"good fit\"은 미국 상담사들이 실제로 쓰는 표현이라 바로 가능한 시간을 회신받기 좋아요.",
+          "ne": "न्यानो, छोटो र एकदम स्वाभाविक छ — \"15-minute intro call\" र \"good fit\" अमेरिकी थेरापिस्टहरूले नै प्रयोग गर्ने शब्द भएकाले उनीहरूलाई समय मिलाएर जवाफ दिन सजिलो हुन्छ।",
+          "zh": "友善、简明又地道——\"15-minute intro call\"和\"good fit\"正是美国咨询师常用的说法，对方一看就能顺手把可约时间发给你。"
+        }
+      ]
+    },
+    {
+      "id": "l71-q10",
+      "prompt": {
+        "en": "You really click with a therapist on your brief consult call, and they mention they're out-of-network with a standard fee that stretches your monthly budget. You'd still love to work with them if they set aside any income-adjusted openings at a lower rate. What do you ask?",
+        "ja": "短い初回相談コールでとても相性の良さそうなセラピストに出会いましたが、保険適用外で通常料金が毎月の予算には少し厳しいと言われました。収入に応じた減額枠に空きがあればぜひお願いしたいと思っています。何と聞きますか？",
+        "ko": "짧은 사전 통화에서 정말 잘 맞는 상담사를 만났는데, 보험 네트워크 외(out-of-network)라 기본 상담료가 월 예산에 조금 부담돼요. 소득에 맞춰 요금을 낮춰 주는 자리가 남아 있다면 꼭 함께하고 싶어요. 뭐라고 물어볼까요?",
+        "ne": "छोटो परामर्श कलमै एक थेरापिस्टसँग तपाईंको एकदम राम्रो तालमेल मिल्छ, तर उनी \"out-of-network\" रहेको र सामान्य शुल्क तपाईंको मासिक बजेटभन्दा अलि महँगो पर्ने बताउँछन्। आम्दानीअनुसार कम शुल्क लाग्ने कुनै सिट खाली भए उहाँसँगै काम गर्न चाहनुहुन्छ। तपाईं के सोध्नुहुन्छ?",
+        "zh": "你在简短的初聊电话里和一位咨询师特别投缘，但对方表示自己不在医保网络内，标准收费对你每月预算来说有点吃紧。如果对方留有按收入减免的低价名额，你还是很想和他们合作。你会怎么问？"
+      },
+      "options": [
+        "Are you in-network, or do you provide a superbill?",
+        "Do you have any sliding scale spots open right now?",
+        "Do you offer a 15-minute intro call to see if we're a good fit?",
+        "Your fee is a bit steep - could you give me a discount?"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Asking \"Do you have any sliding scale spots open right now?\" is the respectful, standard way to ask about reduced-fee openings without making the conversation awkward.",
+        "ja": "「Do you have any sliding scale spots open right now?」は、気まずさを生まずに収入に応じた割引枠の空きを丁寧に尋ねられる定番フレーズです。",
+        "ko": "\"Do you have any sliding scale spots open right now?\"는 분위기를 어색하게 만들지 않으면서 소득별 차등 요금 자리가 있는지 정중하게 묻는 표준 표현이에요.",
+        "ne": "\"Do you have any sliding scale spots open right now?\" भन्नु कुराकानी असहज नबनाई कम शुल्क भएका सिटबारे सोध्ने शिष्ट र प्रचलित तरिका हो।",
+        "zh": "问\"Do you have any sliding scale spots open right now?\"，是询问有没有减免收费名额最得体、最常用的说法，完全不会让双方觉得尴尬。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Misses what the therapist just told you — they already said they're out-of-network, and this doesn't ask whether they offer lower-fee spots.",
+          "ja": "相手の話を聞き逃したように聞こえます。すでに保険外（out-of-network）だと伝えられているうえ、割引枠があるかどうかの確認にもなっていません。",
+          "ko": "상담사가 방금 한 말을 놓친 것처럼 들려요. 이미 네트워크 외(out-of-network)라고 말했는데 다시 묻는 셈이고, 할인 자리 여부도 묻지 못해요.",
+          "ne": "यसमा थेरापिस्टले भर्खरै भनेको कुरा छुटेजस्तो देखिन्छ — उनले पहिले नै \"out-of-network\" हुँ भनिसके, अनि यसले कम शुल्कको सिटबारे सोध्दैन।",
+          "zh": "好像没听清对方刚说的话——对方已经说明自己不在保险网络内了，而且这句也没问到有没有低价名额。"
+        },
+        {
+          "en": "Polite, clear, and completely normal in US therapy — using \"sliding scale spots\" keeps the money conversation comfortable and professional for both sides.",
+          "ja": "丁寧で明確、アメリカのセラピーではごく自然な質問です。「sliding scale spots」という言葉を使うことで、費用の話も気まずくならずプロフェッショナルに進められます。",
+          "ko": "정중하고 분명하며 미국 상담 업계에서 아주 자연스러운 질문이에요. \"sliding scale spots\"라는 표현을 쓰면 비용 이야기도 서로 편하고 전문적으로 나눌 수 있어요.",
+          "ne": "शिष्ट, स्पष्ट र अमेरिकी थेरापीमा एकदम सामान्य प्रश्न हो — \"sliding scale spots\" प्रयोग गर्दा पैसाको कुरा दुवै पक्षका लागि सहज र व्यावसायिक रहन्छ।",
+          "zh": "礼貌、清楚，在美式心理咨询里再常见不过——用\"sliding scale spots\"来问，谈费用时双方都体面又自在。"
+        },
+        {
+          "en": "Wrong timing — you're already on the consult call right now, so asking to schedule an intro call doesn't make sense.",
+          "ja": "タイミングが完全にずれています。まさに今その初回相談コール中なのに、これから初回コールをできるか聞いてしまっています。",
+          "ko": "타이밍이 어긋났어요. 바로 지금 그 사전 통화를 하고 있는 중인데, 사전 통화를 제공하냐고 묻는 건 어색해요.",
+          "ne": "यो समय नै मिल्दैन — तपाईं अहिले नै परिचयात्मक कलमा कुरा गरिरहनुभएको छ, त्यसैले फेरि \"intro call\" माग्नुको अर्थ रहँदैन।",
+          "zh": "时机完全不对——你现在正打着初聊电话呢，再问对方提不提供初聊电话就说不通了。"
+        },
+        {
+          "en": "Sounds like haggling at a store rather than asking about clinical fee policies — \"sliding scale spots\" is much more respectful and idiomatic.",
+          "ja": "お店で値引き交渉をしているような響きになってしまいます。専門職への聞き方としては「sliding scale spots」を使うほうがずっと丁寧で自然です。",
+          "ko": "가게에서 가격을 흥정하는 느낌으로 들려요. 전문 상담 비용을 문의할 때는 \"sliding scale spots\"라고 표현하는 편이 훨씬 정중하고 자연스러워요.",
+          "ne": "यो पसलमा मोलमोलाइ गरेजस्तो सुनिन्छ — थेरापी शुल्कको नीति सोध्दा \"sliding scale spots\" भन्नु धेरै शिष्ट र स्वाभाविक हुन्छ।",
+          "zh": "听起来像在商店讨价还价，而不是在问咨询收费政策——用\"sliding scale spots\"会礼貌和地道得多。"
+        }
+      ]
     }
   ],
   "prevLesson": {

@@ -3142,7 +3142,37 @@
         "ne": "'Speak to a representative' वा 'Customer service agent' जस्ता छोटा, चल्तीका कमान्ड सुन्नेबित्तिकै भ्वाइस बोटले तपाईंलाई तुरुन्तै लाइभ एजेन्टतिर जोडिदिन्छ।",
         "zh": "直接说“Speak to a representative”或“Customer service agent”这种简短标准的指令，语音机器人立刻就能识别并帮你转人工，讲一大段经过反而容易卡住。",
         "ko": "\"Speak to a representative\", \"Customer service agent\"처럼 짧고 표준적인 키워드를 말해야 음성 봇이 바로 상담원에게 연결해 줘요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Short, standard trigger phrases like \"Speak to a representative\" are recognized right away by automated voice menus and route you straight to a live agent.",
+          "ja": "\"Speak to a representative\" のような短い定型フレーズは自動音声システムがすぐ認識でき、オペレーターへスムーズにつないでもらえます。",
+          "ko": "\"Speak to a representative\"처럼 짧고 표준적인 명령어는 자동 응답 시스템이 바로 인식해서 상담원으로 곧장 연결해 줘요.",
+          "ne": "\"Speak to a representative\" जस्तो छोटो र चल्तीको वाक्यांश अटोमेटेड सिस्टमले तुरुन्तै बुझ्छ र तपाईंलाई सिधै मान्छे एजेन्टसँग जोडिदिन्छ।",
+          "zh": "像 \"Speak to a representative\" 这样简短标准的触发词，语音机器人能立刻识别，直接帮你转接人工客服。"
+        },
+        {
+          "en": "Automated bots only scan for brief keywords, so telling a long story usually confuses the system and loops you right back to the menu.",
+          "ja": "自動音声ボットは短いキーワードしか拾えないため、長い経緯を話すと認識できず、メニューの最初に戻されがちです。",
+          "ko": "자동 응답 봇은 짧은 핵심 단어만 인식하기 때문에 길게 사연을 말하면 이해하지 못하고 메뉴 처음으로 되돌아가기 쉬워요.",
+          "ne": "अटोमेटेड बोटले छोटो किवर्ड मात्र चिन्छ, त्यसैले लामो कथा सुनाउँदा सिस्टम अल्मलिन्छ र फेरि सुरुकै मेनुमा फर्कन्छ।",
+          "zh": "自动语音系统只抓取简短的关键词，讲一大段前因后果反而会让它听不懂，最后又把你绕回主菜单。"
+        },
+        {
+          "en": "Venting at a voice bot doesn't match any routing command, so it either throws an error prompt or keeps you stuck on the line longer.",
+          "ja": "自動音声にイライラをぶつけても転送コマンドとして認識されず、エラー案内が流れたり余計に時間がかかったりします。",
+          "ko": "자동 응답에 짜증을 내도 연결 명령어로 인식되지 않아서 오류 안내가 나오거나 통화가 더 길어질 뿐이에요.",
+          "ne": "भ्वाइस बोटसँग झर्किँदा कुनै पनि राउटिङ कमान्ड मिल्दैन, जसले गर्दा इरर आउँछ वा कल अझै लम्बिन सक्छ।",
+          "zh": "对语音机器人发牢骚并不属于任何转接指令，只会触发错误提示，让你在语音菜单里卡更久。"
+        },
+        {
+          "en": "Besides sounding grammatically unnatural, this skips the standard menu keywords—stick to crisp commands like \"Speak to a representative\" or \"Customer service agent.\"",
+          "ja": "英語として不自然なうえ、システムが反応する定番キーワードも入っていません。\"Speak to a representative\" のような定型フレーズを使いましょう。",
+          "ko": "영어 표현이 어색할 뿐만 아니라 시스템이 알아듣는 표준 키워드도 빠져 있어요. \"Speak to a representative\" 같은 간결한 명령어를 써야 해요.",
+          "ne": "यो अङ्ग्रेजी व्याकरणका हिसाबले पनि अस्वाभाविक सुनिन्छ र बोटले चिन्ने मानक शब्द पनि छैन—त्यसैले \"Speak to a representative\" जस्तो छोटो कमान्ड प्रयोग गर्नुहोस्।",
+          "zh": "这句话不仅英语表达不自然，也避开了系统识别的标准关键词，还是用 \"Speak to a representative\" 或 \"Customer service agent\" 最稳妥。"
+        }
+      ]
     },
     {
       "id": "l73-q2",
@@ -3166,7 +3196,37 @@
         "ne": "फोनमा अङ्ग्रेजी बोल्दा नेपालीमा 'म ... हुँ' भनेजस्तो 'I am [Name]' नभनी 'Hi, this is [Name]' बाट परिचय दिइन्छ। त्यसपछि कलको कारण र रिफरेन्स नम्बर जोडिदिँदा कुरा एकैचोटि प्रस्ट हुन्छ।",
         "zh": "英语打电话介绍自己都用“Hi, this is [Name]”，不会照搬中文“我是……”说成“I am [Name]”。顺手把来意和查询编号一起报上，对方也更好接手处理。",
         "ko": "영어 전화에서는 I am [Name] 대신 \"Hi, this is [Name]\"으로 자신을 소개해요. 이어서 용건과 접수 번호를 함께 말하면 확인이 훨씬 빨라요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Saying \"I am [Name]\" sounds stiff on the phone, and jumping straight to \"tell me order 4092\" comes off as abrupt and demanding.",
+          "ja": "電話で \"I am\" を使うと不自然に硬く響きますし、\"tell me order 4092\" と急に命令口調になるとぶっきらぼうな印象を与えてしまいます。",
+          "ko": "전화에서 \"I am\"이라고 하면 어색하고 딱딱하게 들려요. 거기에 \"tell me order 4092\"라고 바로 요구하면 너무 퉁명스럽게 느껴져요.",
+          "ne": "फोनमा \"I am [नाम]\" भन्दा अलि असहज सुनिन्छ, र सिधै \"tell me order 4092\" भन्नु चाहिँ अलि कडा र अशिष्ट जस्तो लाग्छ।",
+          "zh": "打电话时说 \"I am...\" 显得生硬，而且直接说 \"tell me order 4092\" 像在发号施令，语气太冲了。"
+        },
+        {
+          "en": "Dropping key words (\"My name Maya\") and asking \"where is box 4092?\" sounds clipped and unnatural—open politely with \"this is\" and \"calling to check on.\"",
+          "ja": "\"My name Maya\" と語が抜けていて不自然なうえ、\"where is box 4092?\" もぶっきらぼうです。\"this is\" と \"calling to check on\" で丁寧に切り出しましょう。",
+          "ko": "\"My name Maya\"는 문장이 덜 갖춰져 어색하고 \"where is box 4092?\"도 너무 직설적이에요. \"this is\"와 \"calling to check on\"으로 부드럽게 시작해 보세요.",
+          "ne": "\"My name Maya\" मा शब्द छुटेको छ र \"where is box 4092?\" पनि अस्वाभाविक र रुखो सुनिन्छ—\"this is\" र \"calling to check on\" बाट विनम्र रूपमा सुरु गर्नुहोस्।",
+          "zh": "\"My name Maya\" 漏了动词显得很不自然，问 \"where is box 4092?\" 也太生硬，用 \"this is\" 加上 \"calling to check on\" 会礼貌地道得多。"
+        },
+        {
+          "en": "Leading with \"Hi, this is [Name]\" and immediately sharing your reason and reference number is the natural, helpful way English speakers open a call.",
+          "ja": "\"Hi, this is [名前]\" で自然に名乗り、続けて用件と注文番号をすぐ伝えることで、相手もスムーズに対応できます。",
+          "ko": "\"Hi, this is [이름]\"으로 자연스럽게 자신을 밝히고, 바로 용건과 주문 번호까지 알려 주면 상대방도 훨씬 수월하게 응대할 수 있어요.",
+          "ne": "\"Hi, this is [नाम]\" बाट सुरु गरेर तुरुन्तै कल गर्नुको कारण र रेफरेन्स नम्बर दिनु अङ्ग्रेजीमा फोन सुरु गर्ने सबैभन्दा स्वाभाविक र सहयोगी तरिका हो।",
+          "zh": "先用 \"Hi, this is...\" 自然自报家门，再紧跟着说明来意和订单号，既地道又能帮对方立刻进入状态。"
+        },
+        {
+          "en": "\"Here is...\" and \"speaking to your phone\" are literal-translation traps that sound awkward in English—use \"Hi, this is [Name]\" instead.",
+          "ja": "\"Here is...\" や \"speaking to your phone\" は直訳調で不自然な英語になってしまいます。電話ではシンプルに \"Hi, this is [名前]\" を使いましょう。",
+          "ko": "\"Here is...\"나 \"speaking to your phone\"은 직역투라 영어에서는 아주 어색하게 들려요. 전화에서는 간단히 \"Hi, this is [이름]\"이라고 하면 돼요.",
+          "ne": "\"Here is...\" र \"speaking to your phone\" शाब्दिक अनुवाद जस्तो भएर अङ्ग्रेजीमा अनौठो सुनिन्छ—त्यसको सट्टा \"Hi, this is [नाम]\" प्रयोग गर्नुहोस्।",
+          "zh": "\"Here is...\" 和 \"speaking to your phone\" 都是典型的直译腔，听起来很别扭，英语打电话介绍自己直接说 \"Hi, this is...\" 就行。"
+        }
+      ]
     },
     {
       "id": "l73-q3",
@@ -3190,7 +3250,37 @@
         "ne": "'N as in Nancy' भनेर अक्षर पक्का गर्दा र पूरै थरको स्पेलिङ प्रस्ट सुनाउँदा आवाज अस्पष्ट भए पनि कुनै गल्ती हुँदैन।",
         "zh": "先用常见词把易混字母确认清楚（“N as in Nancy”），再顺着把整个姓氏逐个拼完，对方就不用靠猜来录入了。",
         "ko": "\"N as in Nancy\"로 기준이 되는 이름을 먼저 확인해 준 뒤 전체 철자를 또렷하게 불러 주면, 상대가 추측하지 않고 정확히 받아 적을 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "\"The nose letter N\" isn't a standard phonetic cue and sounds confusing over crackly audio—stick to clear \"[Letter] as in [Word]\" phrasing.",
+          "ja": "\"the nose letter N\" は一般的な伝え方ではなく、ノイズのある通話ではかえって混乱させてしまいます。定番の \"N as in Nancy\" を使いましょう。",
+          "ko": "\"the nose letter N\"은 잘 쓰지 않는 표현이라 통화 음질이 안 좋을 때 오히려 헷갈리게 해요. \"N as in Nancy\"처럼 표준적인 방식을 쓰세요.",
+          "ne": "\"The nose letter N\" प्रचलित फोनेटिक तरिका होइन र अस्पष्ट अडियोमा यसले झन् अलमल गराउँछ—स्पष्ट रूपमा \"N as in Nancy\" भन्नु नै ठीक हुन्छ।",
+          "zh": "\"the nose letter N\" 不是英语常用的拼读提示，在信号不好时反而更让人一头雾水，用标准的 \"N as in Nancy\" 最清楚。"
+        },
+        {
+          "en": "Echoing the agent's anchor word (\"N as in Nancy\") and spelling the full name cleanly removes all guesswork on fuzzy phone audio.",
+          "ja": "相手が出した例（\"N as in Nancy\"）をそのまま確認し、続けて名前全体をゆっくりつづることで聞き間違いを確実に防げます。",
+          "ko": "상담원이 제시한 예시(\"N as in Nancy\")를 그대로 확인해 주고 이름 전체를 또박또박 불러 주면 음질이 흐려도 오해가 전혀 없어요.",
+          "ne": "एजेन्टले भनेकै शब्द (\"N as in Nancy\") दोहोर्याएर पूरा नाम स्पष्टसँग स्पेलिङ गर्दा अस्पष्ट फोन अडियोमा कुनै शङ्का बाँकी रहँदैन।",
+          "zh": "直接顺着客服给的参照词确认（\"N as in Nancy\"），再把全名清晰拼一遍，能彻底消除通话杂音带来的误解。"
+        },
+        {
+          "en": "Typing louder doesn't solve fuzzy audio, and \"Just...\" sounds impatient—give a clear anchor word so the agent can hear the difference between M and N.",
+          "ja": "「大きく入力して」では音の聞き取りにくさは解決しませんし、\"Just...\" も苛立った印象になります。分かりやすい単語を添えて伝えましょう。",
+          "ko": "키보드를 세게 친다고 음질이 나아지진 않고, \"Just...\"라는 말투도 짜증스럽게 들려요. M과 N이 확실히 구분되는 예시 단어를 말해 주세요.",
+          "ne": "ठूलो आवाजमा टाइप गर्दा अस्पष्ट अडियोको समस्या समाधान हुँदैन, र \"Just...\" भन्दा झर्केको जस्तो सुनिन्छ—स्पष्ट उदाहरण शब्द दिएर M र N छुट्याइदिनुहोस्।",
+          "zh": "“打大声点”解决不了通话不清的问题，而且 \"Just...\" 听起来很不耐烦，直接给出清楚的参照词才能帮对方区分 M 和 N。"
+        },
+        {
+          "en": "Saying \"the other one\" sounds curt, and it still leaves the rest of your last name unspelled on a fuzzy line.",
+          "ja": "\"the other one\" だけだと少しそっけなく聞こえますし、ノイズのある通話では名字の残りのつづりも確認できないままになってしまいます。",
+          "ko": "\"the other one\"이라고만 하면 조금 퉁명스럽게 들리고, 음질이 흐린 상태에서 성의 나머지 철자도 확인되지 않아요.",
+          "ne": "\"The other one\" भन्दा अलि रुखो सुनिन्छ, र अस्पष्ट लाइनमा तपाईंको थरका बाँकी अक्षरहरू पनि स्पष्ट नहुन सक्छन्।",
+          "zh": "只说 \"the other one\" 显得有点敷衍生硬，而且在信号不好的时候，对方还是没法确认你姓氏后面的拼写。"
+        }
+      ]
     },
     {
       "id": "l73-q4",
@@ -3214,7 +3304,37 @@
         "ne": "फोनमा 'You're breaking up a little' भनेको आवाज काटिएर आइरहेको छ भन्नु हो। कसैलाई दोष नदिई नेटवर्कको समस्या बताउने र कुरा दोहोर्‍याउन लगाउने यो एकदम चलनचल्तीको तरिका हो।",
         "zh": "“You're breaking up a little”是日常提醒对方信号卡顿的常用说法，客气又不带指责语气，再补一句请对方把刚才那句再说一遍，沟通就能马上接上。",
         "ko": "\"You're breaking up a little\"은 상대를 탓하지 않으면서 통화가 끊긴다고 부드럽게 알리는 일상 표현이에요. 한국어 '목소리가 좀 끊겨요'와 똑같은 느낌으로 쓰면 돼요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Blaming the receptionist's phone and telling them to \"speak louder!\" sounds rude—and shouting doesn't fix a choppy cell connection anyway.",
+          "ja": "相手の電話のせいにしたり \"speak louder!\" と命令したりすると失礼に響きますし、電波の途切れは声を大きくしても直りません。",
+          "ko": "상대방 전화기 탓을 하며 \"speak louder!\"라고 소리치는 건 무례하게 들려요. 게다가 신호가 끊기는 건 목소리를 키워도 해결되지 않아요.",
+          "ne": "अरूको फोन बिग्रिएको दोष लगाउँदै \"speak louder!\" भन्नु अशिष्ट सुनिन्छ—र सिग्नल काटिएको बेला ठूलो स्वरले बोलेर पनि समस्या समाधान हुँदैन।",
+          "zh": "指责对方电话坏了还命令对方“大声点”非常失礼，而且信号断断续续时，光靠提高音量也解决不了问题。"
+        },
+        {
+          "en": "\"What did your mouth say?\" sounds strange and confrontational in English—never bring up someone's \"mouth\" when you just missed a word on a call.",
+          "ja": "\"What did your mouth say?\" は英語として不自然で喧嘩腰にも聞こえます。聞き取れなかっただけなら、素直に電波や音声の問題として伝えましょう。",
+          "ko": "\"What did your mouth say?\"는 영어에서 아주 어색하고 시비 거는 것처럼 들려요. 통화 중 말을 놓쳤을 때 쓰는 표현이 전혀 아니에요.",
+          "ne": "\"What did your mouth say?\" अङ्ग्रेजीमा अनौठो र झगडालु जस्तो सुनिन्छ—फोनमा कुरा नबुझिएको बेला कसैको \"mouth\" बारे बोल्नु हुँदैन।",
+          "zh": "\"What did your mouth say?\" 在英语里既怪异又带挑衅意味，没听清对方说话时千万别这么表达。"
+        },
+        {
+          "en": "Abruptly announcing you're hanging up ends the call without getting your appointment time and leaves the receptionist confused.",
+          "ja": "いきなり「切ります」と告げるだけでは予約時間も確認できず、受付の相手を戸惑わせてしまいます。",
+          "ko": "갑자기 전화를 끊겠다고 해 버리면 예약 시간도 확인하지 못한 채 끝나 버리고, 상대방도 당황하게 돼요.",
+          "ne": "एक्कासि फोन काट्दै छु भन्दा अपोइन्टमेन्टको समय पनि थाहा हुँदैन र रिसेप्सनिस्ट पनि अलमलमा पर्छन्।",
+          "zh": "突然宣布挂电话不仅没确认到预约时间，还会让前台人员一头雾水，显得很不礼貌。"
+        },
+        {
+          "en": "\"You're breaking up a little\" is the friendly, everyday phrase for choppy reception, and asking to repeat the last part keeps the call smooth.",
+          "ja": "\"you're breaking up a little\" は音声が途切れていることを柔らかく伝える定番表現で、最後の部分だけ聞き直すのもとても自然です。",
+          "ko": "\"you're breaking up a little\"은 통화가 끊길 때 상대를 탓하지 않고 부드럽게 알리는 일상 표현이에요. 마지막 부분만 다시 말해 달라고 부탁하는 것도 깔끔해요.",
+          "ne": "\"You're breaking up a little\" आवाज काटिँदा प्रयोग हुने मित्रवत् र स्वाभाविक भनाइ हो, र अन्तिम भाग दोहोर्याउन आग्रह गर्दा कुराकानी सहजै अघि बढ्छ।",
+          "zh": "\"You're breaking up a little\" 是英语里提示对方信号卡顿的地道礼貌说法，顺势请对方重复最后一句非常自然。"
+        }
+      ]
     },
     {
       "id": "l73-q5",
@@ -3238,7 +3358,307 @@
         "ne": "आफ्नो नाम, कलको छोटो कारण अनि अन्त्यमा कलब्याक नम्बर दुईचोटि बिस्तारै भनिदिनु नै प्रस्ट र छरितो भ्वाइसमेलको सबैभन्दा राम्रो तरिका हो।",
         "zh": "高效语音留言的标准结构就是三样：报姓名、用一句话讲清来意，再把回拨号码放慢念两遍，方便对方直接记下回拨。",
         "ko": "이름과 짧은 용건을 먼저 말하고, 마지막에 콜백 번호를 천천히 두 번 말해 주는 게 깔끔한 음성 메시지의 정석이에요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "This hits every voicemail essential: your full name with \"this is\", a crisp reason for calling, and your callback number repeated slowly twice at the end.",
+          "ja": "\"this is\" でのフルネーム、簡潔な用件、そして折り返し番号を最後に2回繰り返すという、理想的な留守電の要素がすべてそろっています。",
+          "ko": "\"this is\"로 성함을 밝히고, 용건을 간결하게 전한 뒤, 마지막에 회신 번호를 두 번 또박또박 반복해 주는 완벽한 음성 메시지예요.",
+          "ne": "यसमा राम्रो भ्वाइसमेलका सबै मुख्य कुरा छन्: \"this is\" सहित पूरा नाम, कल गर्नुको छोटो कारण, र अन्त्यमा दुई पटक स्पष्टसँग दोहोर्याइएको कलब्याक नम्बर।",
+          "zh": "这条留言把高效语音信箱的要点全做到了：用 \"this is\" 报全名、简明说清事由，并在结尾把回电号码清晰重复两遍。"
+        },
+        {
+          "en": "Skipping your last name, why you're calling, and your phone number forces busy clinic staff to hunt through records just to figure out who you are.",
+          "ja": "名字・用件・電話番号がすべて抜けているため、忙しいクリニックのスタッフが誰からの連絡か調べ直す羽目になってしまいます。",
+          "ko": "성, 용건, 전화번호가 모두 빠져 있어서 바쁜 병원 직원이 누구인지 기록을 뒤져야 하는 번거로움이 생겨요.",
+          "ne": "थर, कल गर्नुको कारण र फोन नम्बर नदिँदा व्यस्त क्लिनिकका कर्मचारीलाई तपाईं को हुनुहुन्छ भनेर रेकर्ड खोज्दै बस्नुपर्ने झन्झट हुन्छ।",
+          "zh": "既没留姓氏、也没说来意和回电号码，会让忙碌的诊所工作人员不得不翻记录去查你是谁。"
+        },
+        {
+          "en": "Starting with stiff \"I am\" and launching into a long story drags out the voicemail—keep messages short and save details for the live callback.",
+          "ja": "電話では硬い \"I am\" から入り、長い話を始めようとしているのがNGです。留守電は20秒ほどに絞り、詳細は折り返し時に話しましょう。",
+          "ko": "딱딱한 \"I am\"으로 시작해 긴 이야기를 늘어놓으면 음성 메시지가 너무 길어져요. 핵심만 짧게 남기고 자세한 내용은 통화가 연결된 뒤 말하세요.",
+          "ne": "अस्वाभाविक \"I am\" बाट सुरु गरेर लामो कथा सुनाउन थाल्दा भ्वाइसमेल अनावश्यक लामो हुन्छ—सन्देश छोटो राख्नुहोस् र विस्तृत कुरा कलब्याकमा गर्नुहोस्।",
+          "zh": "开头用 \"I am\" 本就生硬，还要在语音信箱里讲一长串故事更让人抓不住重点——留言越简洁越好，细节留到回电再聊。"
+        },
+        {
+          "en": "Barking out a number with \"fast\" and no name or context sounds bossy, and rushing through digits once without pauses makes them hard to jot down.",
+          "ja": "名前も用件も言わず \"fast\" と急かすのは上から目線に響きますし、番号を区切らず1回だけ言うと聞き取ってメモしにくくなります。",
+          "ko": "이름도 용건도 없이 \"fast\"라고 재촉하면 무례하게 들려요. 게다가 번호를 끊지 않고 한 번만 빨리 말하면 받아 적기도 어려워요.",
+          "ne": "नाम र कारण नबताई \"fast\" भन्दै आदेश दिनु रुखो सुनिन्छ, र नम्बर एकैचोटि छिटो भन्दा टिप्न पनि गाह्रो हुन्छ।",
+          "zh": "不报姓名和事由还催着对方 \"fast\"，听起来既粗鲁又像在命令人，号码一口气念一遍也很难记下来。"
+        }
+      ]
+    },
+    {
+      "id": "l73-q6",
+      "prompt": {
+        "en": "After twenty minutes on the phone with your bank's support team, the agent says: \"Mind if I place you on hold for a moment while I finish processing this refund?\" You don't mind waiting briefly, and you also want a case tracking number in case you need to follow up later. What's the smoothest way to reply?",
+        "ja": "銀行のサポート窓口と20分ほど話したあと、担当者から「返金手続きを完了するあいだ、少々保留にしてもよろしいでしょうか？」と言われました。少し待つのは構いませんが、あとで問い合わせが必要になったときのために受付番号ももらっておきたいです。最もスマートな返答はどれでしょう？",
+        "ko": "은행 고객센터와 20분쯤 통화한 뒤 상담원이 \"환불 처리를 마무리하는 동안 잠시만 대기해 주시겠어요?\"라고 물어요. 잠깐 기다리는 건 괜찮지만, 나중에 다시 문의해야 할 때를 대비해 접수 번호도 받아 두고 싶어요. 가장 자연스러운 대답은 무엇일까요?",
+        "ne": "बैंकको सपोर्ट टिमसँग बीस मिनेट कुरा गरेपछि एजेन्टले भन्छन्: \"Mind if I place you on hold for a moment while I finish processing this refund?\" तपाईंलाई एकछिन होल्डमा बस्न कुनै समस्या छैन, तर पछि फलोअप गर्नुपरेको खण्डमा केस ट्र्याकिङ नम्बर पनि लिन चाहनुहुन्छ। सबैभन्दा सहज जवाफ कुन हो?",
+        "zh": "和银行客服通了二十分钟电话后，对方说：“我这边完成一下退款操作，方便让您稍等片刻（保留通话）吗？”你不介意等一会儿，但也想留个工单编号，方便万一后续要跟进。最自然得体的回复是哪一句？"
+      },
+      "options": [
+        "Could I request a callback instead?",
+        "Yeah, take your time!",
+        "Sure, and could I get a reference number before we hang up?",
+        "Okay, I will hold, and you must send me written proof right away."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Agreeing warmly (\"Sure\") and asking for a reference number before hanging up protects your progress without making the agent feel pressured.",
+        "ja": "\"Sure\" と快く応じつつ、電話を切る前に受付番号（reference number）をお願いしておけば、相手にプレッシャーを与えずにやり取りの記録を残せます。",
+        "ko": "\"Sure\"라고 흔쾌히 응하면서 통화를 끊기 전에 접수 번호(reference number)를 부탁해 두면, 상담원에게 부담을 주지 않으면서도 나중에 다시 설명해야 하는 수고를 덜 수 있어요.",
+        "ne": "\"Sure\" भनेर सहज रूपमा होल्डमा बस्न राजी हुँदै फोन राख्नुअघि रेफरेन्स नम्बर माग्दा एजेन्टलाई दबाब पनि पर्दैन र तपाईंको कामको रेकर्ड पनि सुरक्षित रहन्छ।",
+        "zh": "先爽快答应（\"Sure\"），再顺口在挂电话前要一个编号（reference number），既不给客服施压，又能留好凭证，免得下次重头再讲。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Great when you can't wait through a long hold, but here you're fine waiting a moment and specifically want a tracking number before the call ends.",
+          "ja": "長時間待てないときに折り返しを頼む便利な表現ですが、今回は少し待てる状況ですし、肝心の受付番号をお願いできていません。",
+          "ko": "오래 기다리기 어려울 때 콜백을 요청하는 좋은 표현이지만, 지금은 잠깐 기다릴 수 있는 상황이고 정작 필요한 접수 번호 요청도 빠져 있어요.",
+          "ne": "लामो होल्डमा बस्न नसक्ने बेला यो वाक्य राम्रो हुन्छ, तर यहाँ तपाईं एकछिन पर्खन तयार हुनुहुन्छ र मुख्य रूपमा ट्र्याकिङ नम्बर लिन चाहनुहुन्छ।",
+          "zh": "这句话适合没时间久等、想让对方回电的时候用；但这里你并不介意等一会儿，而且漏掉了想要编号的核心需求。"
+        },
+        {
+          "en": "Polite and relaxed for agreeing to a short hold, but it leaves out your request for a reference number before hanging up.",
+          "ja": "保留に快く応じる自然で優しいフレーズですが、あとで使える受付番号をもらうお願いが抜けてしまっています。",
+          "ko": "잠시 기다리겠다고 부드럽게 답하는 자연스러운 표현이지만, 통화가 끝나기 전에 접수 번호를 받아 두려는 요청이 빠져 있어요.",
+          "ne": "छोटो होल्डमा बस्न राजी हुन यो विनम्र र स्वाभाविक छ, तर यसमा फोन राख्नुअघि रेफरेन्स नम्बर माग्ने कुरा छुटेको छ।",
+          "zh": "这句用来答应稍等非常友好自然，但它没有顺便向对方要后续跟进用的编号。"
+        },
+        {
+          "en": "Casual, polite, and practical—it says yes to the brief hold and plants a friendly reminder to give you a reference number before the call wraps up.",
+          "ja": "丁寧で実用的なひと言です。少し待つことを快諾しつつ、通話が終わる前に受付番号をもらいたいとスマートに伝えられます。",
+          "ko": "친절하면서도 실용적이에요. 잠시 대기를 수락하면서 통화가 끝나기 전에 접수 번호를 달라고 자연스럽게 미리 요청할 수 있어요.",
+          "ne": "विनम्र, सहज र व्यावहारिक—यसले छोटो होल्डमा बस्न स्वीकार गर्छ र कल सकिनुअघि रेफरेन्स नम्बर दिन मित्रवत् रूपमा सम्झाइदिन्छ।",
+          "zh": "礼貌又实用——既痛快答应稍等，又提前友好提醒对方在挂断前把查询编号给你。"
+        },
+        {
+          "en": "\"You must\" sounds pushy and distrustful, and demanding written proof immediately adds friction when a simple reference number does the job.",
+          "ja": "\"you must\" は命令的で相手を疑っているように響きます。すぐ書面の証拠を迫るより、受付番号を尋ねるほうがずっと円滑です。",
+          "ko": "\"you must\"는 강압적이고 상대를 의심하는 듯한 느낌을 줘요. 접수 번호 하나면 충분한 상황에서 당장 서면 증거를 요구하면 괜한 마찰이 생겨요.",
+          "ne": "\"You must\" भन्दा अलि जबर्जस्ती र अविश्वास गरेको जस्तो सुनिन्छ, अनि साधारण रेफरेन्स नम्बरले पुग्ने ठाउँमा तुरुन्तै लिखित प्रमाण माग्दा अनावश्यक तनाव बढ्छ।",
+          "zh": "\"you must\" 听起来咄咄逼人、像不信任对方，明明一个查询编号就能解决的事，硬要立刻发书面证明反而容易惹对方反感。"
+        }
+      ]
+    },
+    {
+      "id": "l73-q7",
+      "prompt": {
+        "en": "Your phone rings from an unknown local number. You answer with \"Hello?\" and an unfamiliar voice says, \"Hi, is Maya available?\" You are Maya, but you want to politely find out who is on the line before confirming your name. What should you say?",
+        "ja": "見知らぬ市外局番から着信がありました。\"Hello?\" と出ると、聞き覚えのない声で \"Hi, is Maya available?\" と聞かれます。あなたがマヤ本人ですが、名乗る前にまず相手が誰なのか丁寧に確かめたいです。何と言えばよいでしょう？",
+        "ko": "모르는 지역 번호로 전화가 왔어요. \"Hello?\" 하고 받으니 낯선 목소리가 \"안녕하세요, 마야 씨 계신가요?\"라고 물어요. 본인이 마야지만, 이름을 확인해 주기 전에 먼저 누가 전화했는지 정중하게 알고 싶어요. 뭐라고 말할까요?",
+        "ne": "नचिनेको लोकल नम्बरबाट फोन आउँछ। तपाईंले \"Hello?\" भनेर उठाउनुहुन्छ, र नचिनेको आवाजले सोध्छ, \"Hi, is Maya available?\" तपाईं नै माया हुनुहुन्छ, तर आफ्नो नाम पुष्टि गर्नुअघि फोन गर्ने व्यक्ति को हुन् भनेर विनम्र रूपमा जान्न चाहनुहुन्छ। तपाईंले के भन्नुपर्छ?",
+        "zh": "一个陌生的本地号码打来电话。你接起说了声 \"Hello?\"，对面一个陌生的声音问：“你好，请问 Maya 在吗？”你就是 Maya，但你想在确认自己身份之前，先礼貌问清楚对方是谁。你应该怎么说？"
+      },
+      "options": [
+        "Hello, this is Maya speaking.",
+        "Sorry, who's calling?",
+        "Who are you and why did you dial me?",
+        "Please state your full name and purpose first."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Sorry, who's calling?\" is the polite, everyday phone line for screening an unfamiliar caller without sounding guarded or giving away extra info.",
+        "ja": "\"Sorry, who's calling?\" は、警戒心をむき出しにせず、自分の情報を先に出さずに相手を尋ねられる丁寧で自然な定番フレーズです。",
+        "ko": "\"Sorry, who's calling?\"은 경계하는 티를 내지 않고도, 내 정보를 먼저 주지 않은 채 상대가 누구인지 정중하게 확인할 수 있는 일상 표현이에요.",
+        "ne": "\"Sorry, who's calling?\" नचिनेको कलर को हुन् भनेर नरुखो भई र आफ्नो अतिरिक्त जानकारी नदिई सोध्ने विनम्र तथा स्वाभाविक फोन वाक्यांश हो।",
+        "zh": "\"Sorry, who's calling?\" 是英语里礼貌询问陌生来电者身份的日常标准说法，既不显得戒备过头，又不用先泄露个人信息。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Natural when you're ready to confirm your name, but here it immediately identifies you before finding out who is on the line.",
+          "ja": "自分が本人だと名乗ってよいときには自然ですが、今回はまず相手が誰かを確認したい場面なので、先に個人情報を渡してしまいます。",
+          "ko": "본인임을 바로 밝혀도 될 때는 자연스럽지만, 지금은 먼저 상대가 누구인지 확인하고 싶은 상황이라 내 이름을 너무 빨리 확인해 주게 돼요.",
+          "ne": "आफ्नो नाम पुष्टि गर्न तयार हुँदा यो स्वाभाविक हुन्छ, तर यहाँ तपाईं पहिले फोन गर्ने व्यक्ति को हुन् भनेर बुझ्न चाहनुहुन्छ।",
+          "zh": "如果你愿意直接确认身份，这句话很自然；但这里你想先弄清对方是谁，这样一说就直接自报家门了。"
+        },
+        {
+          "en": "Softening \"who's calling?\" with \"Sorry\" keeps your tone warm and courteous while still letting you screen an unknown caller cleanly.",
+          "ja": "\"Sorry\" をひと言添えて \"who's calling?\" と聞くことで、丁寧で柔らかなトーンを保ちつつ相手をスマートに確認できます。",
+          "ko": "\"who's calling?\" 앞에 \"Sorry\"를 붙여 부드럽게 말하면, 예의를 지키면서도 낯선 발신자가 누구인지 깔끔하게 확인할 수 있어요.",
+          "ne": "\"Who's calling?\" को अगाडि \"Sorry\" थप्दा स्वर विनम्र र नरम रहन्छ, अनि नचिनेको कलर को हुन् भनेर सहजै थाहा पाउन सकिन्छ।",
+          "zh": "用 \"Sorry\" 柔化 \"who's calling?\"，既礼貌温和，又能干脆利落地先确认陌生来电的身份。"
+        },
+        {
+          "en": "Sounds blunt and defensive—if it turns out to be your doctor's office or a delivery driver, that sharp tone gets the call off on the wrong foot.",
+          "ja": "詰問するようなきつい響きになります。もし病院や配達員からの電話だった場合、最初から気まずい空気になってしまいます。",
+          "ko": "너무 직설적이고 날 선 말투예요. 만약 병원이나 배송 기사님의 전화였다면 통화 시작부터 분위기가 어색해질 수 있어요.",
+          "ne": "यो अलि रुखो र आक्रामक सुनिन्छ—यदि त्यो फोन डाक्टरको क्लिनिक वा डेलिभरी ड्राइभरको रहेछ भने कुराकानी सुरुमै असहज बन्न सक्छ।",
+          "zh": "语气太冲、太具防御性——万一对方是诊所或快递员，一上来这么质问会让整通电话都很尴尬。"
+        },
+        {
+          "en": "Way too stiff and bureaucratic—it sounds like a security checkpoint rather than an everyday phone call.",
+          "ja": "「氏名と用件を述べてください」のように堅苦しすぎて、日常の電話ではなく警備の受付のように聞こえてしまいます。",
+          "ko": "일상 전화라기보다 보안 검색대처럼 지나치게 딱딱하고 사무적으로 들려요.",
+          "ne": "यो अत्यन्तै कडा र औपचारिक सुनिन्छ—दैनिक फोन कलभन्दा सुरक्षा जाँच चौकीमा सोधपुछ गरे जस्तो लाग्छ।",
+          "zh": "太生硬官僚了，听起来像安检盘查，完全不像正常的日常通话。"
+        }
+      ]
+    },
+    {
+      "id": "l73-q8",
+      "prompt": {
+        "en": "Your coworker calls to go over next week's schedule while you're chopping vegetables with messy hands. You want to switch to hands-free audio so you can keep cooking. What's the polite way to let them know before tapping the button?",
+        "ja": "料理中で手が汚れているときに、同僚から来週のスケジュール確認の電話がかかってきました。料理を続けられるようにハンズフリー通話へ切り替えたいです。ボタンを押す前に、どう断るのが丁寧でしょう？",
+        "ko": "요리하느라 손이 지저분한 상태에서 동료가 다음 주 일정을 확인하려고 전화를 걸었어요. 계속 요리하면서 통화할 수 있게 핸즈프리로 바꾸고 싶은데요. 버튼을 누르기 전에 어떻게 정중하게 미리 알려 줄까요?",
+        "ne": "तरकारी काट्दा हात फोहोर भएको बेला सहकर्मीले अर्को हप्ताको तालिकाबारे कुरा गर्न फोन गर्छन्। तपाईं खाना पकाउँदै कुरा गर्न ह्यान्ड्स-फ्री अडियोमा स्विच गर्न चाहनुहुन्छ। बटन थिच्नुअघि उनीहरूलाई जानकारी दिने विनम्र तरिका कुन हो?",
+        "zh": "你正切着菜、手上沾满食材时，同事打来电话核对下周日程。你想切成免提，好一边继续做饭一边聊。按下免提键之前，怎么礼貌地提前打声招呼？"
+      },
+      "options": [
+        "Hey, is now a bad time, or can you talk for a minute?",
+        "Totally fine, thanks for the heads-up!",
+        "I have turned on the loudspeaker function of my device now.",
+        "I'm going to put you on speaker - is that okay?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Always give a quick heads-up before turning on speakerphone—\"I'm going to put you on speaker - is that okay?\" is casual, considerate, and invites consent.",
+        "ja": "スピーカー通話に切り替える前にひと言断るのがマナーです。\"I'm going to put you on speaker - is that okay?\" なら自然で気配りも伝わります。",
+        "ko": "스피커폰을 켜기 전에 미리 알려 주는 게 통화 예절이에요. \"I'm going to put you on speaker - is that okay?\"는 자연스럽게 배려하면서 동의를 구하는 표현이에요.",
+        "ne": "स्पिकरफोन अन गर्नुअघि सानो पूर्वसूचना दिनु शिष्टाचार हो—\"I'm going to put you on speaker - is that okay?\" सहज, विनम्र र अनुमति माग्ने सही तरिका हो।",
+        "zh": "开免提前先打声招呼是基本礼仪，\"I'm going to put you on speaker - is that okay?\" 既自然又体贴，还能先征得对方同意。"
+      },
+      "optionExplanations": [
+        {
+          "en": "That's the opener you use when you call someone to check if they're free—here your coworker called you, and you need to warn them about speakerphone.",
+          "ja": "自分から電話をかけて「今大丈夫？」と確認するときのフレーズです。今回は相手からかかってきていて、スピーカー切替の断りが必要な場面です。",
+          "ko": "내가 먼저 전화를 걸어 상대가 통화 가능한지 물을 때 쓰는 표현이에요. 지금은 동료가 먼저 전화를 건 상황이고, 스피커폰 전환을 알려야 해요.",
+          "ne": "यो त तपाईंले अरूलाई फोन गर्दा उनीहरू फुर्सदमा छन् कि छैनन् भनेर सोध्ने वाक्य हो—यहाँ सहकर्मीले तपाईंलाई फोन गरेका हुन् र स्पिकरबारे जानकारी दिनुपर्ने हो।",
+          "zh": "这句是你主动打给别人时用来确认对方方不方便的开场白；这里明明是同事打给你，你需要告知的是要开免提。"
+        },
+        {
+          "en": "This is the reply you give after the other person tells you they're putting you on speaker—not the heads-up you give yourself.",
+          "ja": "相手から「スピーカーにしていい？」と言われたあとに返す側のフレーズで、自分から切り替える前のひと言ではありません。",
+          "ko": "상대방이 스피커폰으로 바꾼다고 알려 줬을 때 답하는 표현이지, 내가 먼저 알릴 때 쓰는 말이 아니에요.",
+          "ne": "यो अरू कसैले तपाईंलाई स्पिकरमा राख्दै छु भनेर जानकारी दिएपछि दिने जवाफ हो—तपाईं आफैंले पहिले दिने सूचना होइन।",
+          "zh": "这是对方告诉你“我要开免提了”之后你的回应，而不是你自己开免提前给对方的提示。"
+        },
+        {
+          "en": "Sounds stiff and robotic (\"loudspeaker function of my device\"), and announcing it after the fact skips asking whether they're okay with it.",
+          "ja": "\"loudspeaker function of my device\" は機械的で硬すぎますし、すでに切り替えたあとに事後報告する形では配慮に欠けます。",
+          "ko": "\"loudspeaker function of my device\"는 기계 설명서처럼 딱딱하고, 이미 켰다고 통보해 버려서 상대에게 괜찮은지 묻는 배려도 빠져 있어요.",
+          "ne": "\"Loudspeaker function of my device\" अत्यन्तै कृत्रिम र रोबोटिक सुनिन्छ, र पहिले नै अन गरिसकेको भन्नुमा सहमति माग्ने शिष्टाचार छुटेको छ।",
+          "zh": "\"loudspeaker function of my device\" 听起来像说明书一样生硬，而且直接事后通知，跳过了征求对方同意的礼貌步骤。"
+        },
+        {
+          "en": "Natural, warm, and considerate—it warns your coworker before audio changes and checks that they're comfortable being on speaker.",
+          "ja": "自然で思いやりのある言い方です。音声が変わる前に知らせつつ、スピーカーでも大丈夫かきちんと確認できます。",
+          "ko": "자연스럽고 배려가 느껴져요. 통화 음질이 달라지기 전에 미리 알리고, 스피커폰이어도 괜찮은지 확인해 주는 딱 좋은 표현이에요.",
+          "ne": "स्वाभाविक, मित्रवत् र विचारशील—यसले अडियो बदलिनुअघि सहकर्मीलाई जानकारी दिन्छ र स्पिकरमा राख्न ठीक छ कि छैन भनेर सोध्छ।",
+          "zh": "自然又贴心，在声音变样前先提醒同事一声，并确认对方不介意开免提。"
+        }
+      ]
+    },
+    {
+      "id": "l73-q9",
+      "prompt": {
+        "en": "After waiting fifteen minutes on hold, you finally reach an airline agent to rebook a delayed flight. You're walking into a parking garage where your cell bars are starting to flicker, and you want the agent to be able to reach you directly if the line drops so you don't end up back in the queue. What's the smartest thing to share right away?",
+        "ja": "15分ほど保留で待った末、ようやく航空会社の担当者につながって遅延便の振り替えを相談できます。ただ、立体駐車場に入るところで電波が怪しくなってきました。もし通話が切れても並び直さずに済むよう、最初に伝えておくと賢いひと言はどれでしょう？",
+        "ko": "15분 넘게 대기한 끝에 지연된 항공편을 재예약하려고 항공사 상담원과 드디어 연결되었어요. 그런데 주차장으로 들어가면서 휴대폰 신호가 흔들리기 시작해요. 혹시 통화가 끊겨도 다시 줄 서지 않고 상담원이 바로 연락할 수 있게 미리 전해 두면 가장 똑똑한 말은 무엇일까요?",
+        "ne": "पन्ध्र मिनेट होल्डमा पर्खेपछि ढिलो भएको उडान रिबुक गर्न बल्ल एयरलाइन एजेन्टसँग कुरा जोडिन्छ। तपाईं पार्किङ ग्यारेजभित्र पस्दै हुनुहुन्छ जहाँ मोबाइलको सिग्नल झिलिमिली हुन थालेको छ, र लाइन काटियो भने फेरि लामो लाइनमा नपरी एजेन्टले सिधै फोन गर्न सकून् भन्ने चाहनुहुन्छ। सुरुमै के भन्नु सबैभन्दा बुद्धिमानी हुन्छ?",
+        "zh": "等了十五分钟保留音乐后，你终于接通航空公司客服，准备改签延误的航班。这时你正走进地下车库，手机信号开始闪烁，你想万一断线客服能直接回拨给你，免得重新排队。一开口最聪明的做法是先说哪句？"
+      },
+      "options": [
+        "If we get cut off, my callback number is 312-555-0192.",
+        "You cut out for a second - my signal is weak here.",
+        "I can't talk now, but I'll call you right back.",
+        "If the connection terminates, please dial me again immediately."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Sharing your callback number early with \"If we get cut off...\" is a pro phone habit—it lets the agent call you right back instead of making you wait on hold all over again.",
+        "ja": "\"If we get cut off...\" と最初に折り返し番号を共有しておけば、途中で切れても担当者からすぐかけ直してもらえて、待ち直しを防げます。",
+        "ko": "\"If we get cut off...\"로 회신 번호를 미리 알려 두는 건 정말 실용적인 통화 습관이에요. 중간에 끊겨도 다시 대기하지 않고 바로 연락을 받을 수 있어요.",
+        "ne": "\"If we get cut off...\" भनेर सुरुमै आफ्नो कलब्याक नम्बर दिनु निकै समझदारीपूर्ण बानी हो—यसले कल काटिए पनि फेरि होल्डमा नबसी एजेन्टलाई सिधै कलब्याक गर्न सजिलो बनाउँछ।",
+        "zh": "提前用 \"If we get cut off...\" 报出回电号码非常老练，万一真掉线，客服能直接打回来，不用你重新排队等保留音乐。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Clear, calm, and proactive—giving your number up front saves you from starting at the back of the support queue if the garage kills your signal.",
+          "ja": "落ち着いていて先回りしたスマートなひと言です。最初に番号を伝えておけば、電波が切れても一から並び直さずに済みます。",
+          "ko": "차분하고 센스 있게 미리 대비하는 말이에요. 번호를 먼저 알려 두면 주차장에서 신호가 끊겨도 처음부터 다시 기다릴 필요가 없어요.",
+          "ne": "स्पष्ट, शान्त र दूरदर्शी—सुरुमै आफ्नो नम्बर दिँदा ग्यारेजमा सिग्नल गए पनि फेरि सपोर्ट लाइनको पछाडिबाट सुरु गर्नुपर्दैन।",
+          "zh": "清晰、从容又有前瞻性，提前报出号码就能避免一进车库断线后从头排队。"
+        },
+        {
+          "en": "Helpful right after you miss a word over choppy audio, but it doesn't give the agent your number to call back if the call actually disconnects.",
+          "ja": "音声が一瞬途切れたときに伝える表現としては自然ですが、本当に切れてしまったときの折り返し番号を共有できていません。",
+          "ko": "소리가 잠깐 끊겼을 때 상황을 알리는 말로는 좋지만, 정작 통화가 완전히 끊겼을 때 연락받을 번호를 알려 주지 못해요.",
+          "ne": "अस्पष्ट अडियोमा कुनै शब्द छुट्दा यो भन्नु उपयोगी हुन्छ, तर कल साँच्चै काटियो भने फर्केर कल गर्ने नम्बर यसमा दिइएको छैन।",
+          "zh": "这句适合刚漏听一两句话时解释信号差，但并没有把回电号码留给客服，真断线了对方还是联系不上你。"
+        },
+        {
+          "en": "Hanging up to call back later throws away the live agent you waited fifteen minutes for and sends you straight back to the end of the phone queue.",
+          "ja": "自分から切ってかけ直すと、せっかく15分待ってつながった担当者を手放し、また長い待ち列の最後尾に戻ってしまいます。",
+          "ko": "지금 끊고 다시 걸겠다고 하면 15분이나 기다려 연결된 상담원을 놓치고 다시 대기 줄 맨 뒤로 돌아가게 돼요.",
+          "ne": "अहिले फोन राखेर पछि कल गर्छु भन्दा पन्ध्र मिनेट पर्खेर बल्ल पाएको लाइभ एजेन्ट गुम्छ र तपाईं फेरि लाइनको पुछारमा पुग्नुहुन्छ।",
+          "zh": "主动挂掉再打回去，等于白白放弃了等了十五分钟才接通的人工客服，还得重新排到队尾。"
+        },
+        {
+          "en": "\"If the connection terminates\" sounds overly formal and stiff, and \"immediately\" sounds pushy—plus you didn't even give them your callback number.",
+          "ja": "\"connection terminates\" は硬すぎて不自然ですし、\"immediately\" も強圧的に響きます。しかも肝心の折り返し番号を伝えていません。",
+          "ko": "\"If the connection terminates\"는 지나치게 딱딱하고, \"immediately\"도 재촉하는 느낌을 줘요. 게다가 정작 회신 번호도 알려 주지 않았어요.",
+          "ne": "\"If the connection terminates\" अत्यन्तै औपचारिक र कृत्रिम सुनिन्छ अनि \"immediately\" अलि आदेशात्मक लाग्छ—त्यसमाथि तपाईंले आफ्नो कलब्याक नम्बर नै दिनुभएन।",
+          "zh": "\"If the connection terminates\" 过于书面生硬，\"immediately\" 也像在催促发号施令，而且你压根没把号码报给对方。"
+        }
+      ]
+    },
+    {
+      "id": "l73-q10",
+      "prompt": {
+        "en": "You called your bank's official support line yourself to unlock your account. The agent says, \"I just texted a six-digit security code to your phone—go ahead and read it back when it arrives.\" The text shows 841906. What is the clearest way to reply?",
+        "ja": "口座のロック解除のため、自分で銀行の公式サポート窓口に電話をかけました。担当者から「携帯に6桁の認証コードをSMSで送りました。届いたら読み上げてください」と言われ、「841906」と届きます。最も分かりやすい伝え方はどれでしょう？",
+        "ko": "계좌 잠금을 풀기 위해 은행 공식 고객센터에 직접 전화를 걸었어요. 상담원이 \"방금 휴대폰으로 6자리 보안 코드를 문자로 보내 드렸어요. 도착하면 불러 주세요\"라고 하고, 문자에 841906이 왔어요. 가장 명확하게 답하는 방법은 무엇일까요?",
+        "ne": "आफ्नो खाता अनलक गर्न तपाईंले आफैं बैंकको आधिकारिक सपोर्ट नम्बरमा फोन गर्नुभएको छ। एजेन्टले भन्छन्, \"I just texted a six-digit security code to your phone—go ahead and read it back when it arrives.\" मेसेजमा 841906 आउँछ। जवाफ दिने सबैभन्दा स्पष्ट तरिका कुन हो?",
+        "zh": "为了解锁账户，你自己拨打了银行的官方客服电话。客服说：“我刚往你手机发了一条六位安全验证码，收到后念给我听就行。”短信显示 841906。最清楚自然的回复是哪一句？"
+      },
+      "options": [
+        "Sure, the last four digits are 0-1-9-2.",
+        "Got the verification code - it's 8-4-1, 9-0-6.",
+        "Yes, it says eight hundred forty-one thousand, nine hundred six.",
+        "Yep, I just received your text message on my phone."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Confirming you got the text and reading the code in clean three-digit groups (\"8-4-1, 9-0-6\") makes it effortless for the agent to type accurately on the first try.",
+        "ja": "届いたことを伝えてから、\"8-4-1, 9-0-6\" のように3桁ずつ区切って数字で読み上げると、担当者も一度で正確に入力できます。",
+        "ko": "문자를 받았다고 알린 뒤 \"8-4-1, 9-0-6\"처럼 세 자리씩 끊어서 숫자로 불러 주면 상담원이 한 번에 정확하게 입력할 수 있어요.",
+        "ne": "कोड आएको जानकारी दिएर \"8-4-1, 9-0-6\" जस्तो तीन-तीन अङ्कको स्पष्ट समूहमा पढेर सुनाउँदा एजेन्टले पहिलो पटकमै ठीकसँग टाइप गर्न सक्छन्।",
+        "zh": "先确认收到，再把六位数按三个一组清晰念出来（\"8-4-1, 9-0-6\"），客服一次就能准确输入，不容易听错。"
+      },
+      "optionExplanations": [
+        {
+          "en": "This answers a request for the last four digits of a card or account, not the six-digit text code the agent just sent you.",
+          "ja": "これはカードや口座の下4桁を聞かれたときの返答で、今送られてきた6桁の認証コードには答えていません。",
+          "ko": "이건 카드나 계좌 뒤 네 자리를 물었을 때 하는 대답이라 방금 받은 6자리 문자 인증 코드와는 맞지 않아요.",
+          "ne": "यो त कार्ड वा खाताको अन्तिम चार अङ्क सोध्दा दिने जवाफ हो, एजेन्टले भर्खरै पठाएको छ अङ्कको टेक्स्ट कोडको होइन।",
+          "zh": "这是回答银行卡或账号后四位时的说法，和客服刚发来的六位短信验证码对不上。"
+        },
+        {
+          "en": "Natural, crisp, and error-proof—grouping a six-digit code into two threes (\"8-4-1, 9-0-6\") is the standard way English speakers read codes aloud.",
+          "ja": "自然で聞き間違いのない伝え方です。6桁のコードは3桁ずつ（\"8-4-1, 9-0-6\"）区切って読むのが英語での定番です。",
+          "ko": "자연스럽고 오타 걱정이 없는 방식이에요. 6자리 코드는 세 자리씩 끊어(\"8-4-1, 9-0-6\") 읽는 게 영어에서 가장 표준적인 방법이에요.",
+          "ne": "स्वाभाविक, स्पष्ट र गल्ती नहुने तरिका—छ अङ्कको कोडलाई तीन-तीन अङ्कमा (\"8-4-1, 9-0-6\") बाँडेर पढ्नु अङ्ग्रेजीमा मानक अभ्यास हो।",
+          "zh": "既自然又不易出错，把六位验证码拆成两组三位数字来念（\"8-4-1, 9-0-6\"）是英语母语者报数字的标准习惯。"
+        },
+        {
+          "en": "Reading a security code as one huge number forces the agent to mentally translate words into digits, which almost always causes mishears or pauses.",
+          "ja": "認証コードを「84万1906」のように大きな数として読むと、相手が頭の中で数字に変換し直さなければならず、入力ミスや聞き直しの原因になります。",
+          "ko": "보안 코드를 '84만 1,906'처럼 큰 수로 읽으면 상담원이 머릿속으로 다시 숫자로 바꿔 적어야 해서 오입력이나 되묻기가 생기기 쉬워요.",
+          "ne": "सुरक्षा कोडलाई एउटै ठूलो सङ्ख्या जसरी पढ्दा एजेन्टले मनमनै अङ्कमा बदल्नुपर्ने हुन्छ, जसले गर्दा गलत सुनिने वा अलमलिने सम्भावना बढ्छ।",
+          "zh": "把验证码当成几十万的大数字来念，会让客服在脑子里二次转换，非常容易听错或卡壳。"
+        },
+        {
+          "en": "Confirms the message arrived, but leaves out the actual code—so you're making the agent ask you a second time for the digits.",
+          "ja": "メッセージが届いたことしか伝えていないため、肝心のコードが抜けていて、担当者にもう一度聞き直させてしまいます。",
+          "ko": "문자가 왔다는 말만 하고 정작 코드 번호를 불러 주지 않아서 상담원이 다시 한 번 물어보게 만들어요.",
+          "ne": "यसले मेसेज आयो मात्र भन्छ तर मुख्य कोड नै छुटाउँछ—त्यसैले एजेन्टले अङ्कको लागि दोस्रो पटक सोध्नुपर्ने हुन्छ।",
+          "zh": "只确认了短信收到，却没把验证码念出来，等于让客服白白再追问你一遍。"
+        }
+      ]
     }
   ],
   "prevLesson": {

@@ -2650,7 +2650,37 @@
         "ne": "सुरुमै ठ्याक्कै सडकको एड्रेस, युनिट वा तल्ला नम्बर अनि क्रस स्ट्रिट भनिहाल्नुस्, यसले गर्दा तपाईंसँग कुरा हुँदाहुँदै डिस्प्याचरले तुरुन्त एम्बुलेन्स पठाउन सक्छन्।",
         "zh": "开口先把准确的街道地址、楼层或房号以及交叉街道报清楚，调度员就能在你继续说明情况的同时立刻派出救护车。",
         "ko": "통화를 이어 가는 동안 접수 요원이 구급차를 바로 출동시킬 수 있도록, 항상 정확한 도로명 주소와 호수·층수, 교차 도로(\"cross street\")부터 먼저 알려 줘야 해요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Spot on—leading with your exact street address, unit, city, and cross street lets the dispatcher send an ambulance right away, even if your call drops seconds later.",
+          "ja": "ぴったりです。番地・部屋番号・市名・交差する通りを最初に伝えることで、万が一すぐ通話が切れても救急車を確実に出動させられます。",
+          "ko": "완벽해요. 정확한 도로명 주소와 호수, 도시, 교차로를 맨 먼저 말하면 몇 초 뒤 통화가 끊겨도 구급차를 바로 출동시킬 수 있어요.",
+          "ne": "एकदम सही—सुरुमै ठ्याक्कै सडक ठेगाना, अपार्टमेन्ट नम्बर, सहर र क्रस स्ट्रिट भनिदिँदा केही सेकेन्डमै कल काटिए पनि डिस्प्याचरले तुरुन्तै एम्बुलेन्स पठाउन सक्छन्।",
+          "zh": "非常到位——一开口就报出精确门牌号、房间号、城市和交叉路口，哪怕几秒后通话中断，接线员也能立刻派出救护车。"
+        },
+        {
+          "en": "Starts with background storytelling instead of your location, burning critical seconds before the dispatcher can even roll an ambulance.",
+          "ja": "場所ではなく経緯の説明から始めてしまっています。救急車を出動させる前に貴重な数秒を失ってしまいます。",
+          "ko": "위치 대신 앞뒤 사정부터 설명하고 있어요. 구급차를 출동시키기도 전에 소중한 몇 초를 허비하게 돼요.",
+          "ne": "आफ्नो ठेगाना भन्नुको साटो अगाडिको कथा सुनाउन थाल्दा एम्बुलेन्स पठाउनुअगाडि नै अमूल्य सेकेन्डहरू खेर जान्छन्।",
+          "zh": "一上来就讲前因后果而不是报地址，会白白耽误宝贵的几秒钟，导致接线员没法立刻派车。"
+        },
+        {
+          "en": "Relying on phone tracking is risky—cell location can be slow or off by blocks indoors and won't tell responders which unit or floor you're in.",
+          "ja": "スマホの位置情報頼みは危険です。屋内では誤差が出やすく、何階の何号室かまでは救急隊に伝わりません。",
+          "ko": "휴대폰 위치 추적에 의존하는 건 위험해요. 실내에서는 오차가 크거나 느릴 수 있고, 몇 층 몇 호인지도 알 수 없거든요.",
+          "ne": "फोनको लोकेसनमा मात्र भर पर्नु जोखिमपूर्ण हुन्छ—भवनभित्र लोकेसन ढिलो वा गलत देखिन सक्छ, अनि कुन तला वा कोठा हो भन्ने पनि खुल्दैन।",
+          "zh": "指望手机定位太冒险了——室内信号定位往往慢半拍甚至有偏差，也无法告诉急救人员你在几楼几室。"
+        },
+        {
+          "en": "Sharing your name and feelings first ignores the dispatcher's direct question; always lock in the address before anything else so help starts moving.",
+          "ja": "オペレーターの質問に答えず名前や気持ちから入ってしまっています。まず住所を確定させて、一刻も早く救助を動かすのが最優先です。",
+          "ko": "상담원의 직접적인 질문을 건너뛰고 이름과 감정부터 말하고 있어요. 구조가 바로 출발하도록 무엇보다 주소부터 먼저 알려야 해요.",
+          "ne": "डिस्प्याचरको सीधा प्रश्न छोडेर आफ्नो नाम र डर सुनाउन थालिएको छ; सहयोग तुरुन्त हिँडोस् भन्नका लागि अरू कुराभन्दा पहिले ठेगाना नै निश्चित गर्नुहोस्।",
+          "zh": "先报姓名和心情并没有回答接线员最紧迫的问题；必须先把地址锁定，让救援立刻出发。"
+        }
+      ]
     },
     {
       "id": "l77-q2",
@@ -2674,7 +2704,37 @@
         "ne": "चोकमा भेटिने दुइटा सडकको नाम र सजिलै चिनिने ल्यान्डमार्क ('Chase Bank') भनिदिनुभयो भने डिस्प्याचरको म्यापमा बाहिरको लोकेसन तुरुन्तै ठ्याक्कै देखिन्छ।",
         "zh": "在户外看不清门牌时，报出 2 条相交街道加上显眼地标（如“Chase Bank”），调度员就能立刻在地图上精准定位。",
         "ko": "건물 번호를 알 수 없는 야외에서는 만나는 두 도로 이름과 눈에 띄는 랜드마크(\"Chase Bank\")를 함께 말해 주면, 관제 지도에서 정확한 위치를 바로 특정할 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Way too vague—almost every downtown block has tall buildings, so the dispatcher has no usable spot to send paramedics.",
+          "ja": "あいまいすぎます。ダウンタウンならどこにでも高いビルがあるので、オペレーターは地図上で場所を特定できません。",
+          "ko": "너무 막연해요. 시내에는 어느 블록에나 높은 건물이 있어서 상담원이 지도에서 위치를 특정할 수 없어요.",
+          "ne": "यो एकदमै अस्पष्ट भयो—डाउनटाउनको हरेकजसो ब्लकमा अग्ला भवन हुन्छन्, त्यसैले डिस्प्याचरले नक्सामा ठ्याक्कै ठाउँ पत्ता लगाउन सक्दैनन्।",
+          "zh": "太笼统了——市中心几乎每个街区都有高楼，接线员根本没法在地图上定位。"
+        },
+        {
+          "en": "Shuts down instead of giving helpful clues; outdoors without a building number, cross streets and a visible business name work just as well.",
+          "ja": "番地が分からないからと諦めてしまっています。屋外では交差する通り名と目立つ店の名前を伝えれば十分に特定できます。",
+          "ko": "건물 번호를 모른다고 포기해 버리는 표현이에요. 야외에서는 교차로 이름과 눈에 띄는 가게나 은행 이름만 말해도 충분히 찾을 수 있어요.",
+          "ne": "उपयोगी जानकारी दिनुको साटो हार मानेजस्तो सुनिन्छ; घर नम्बर नदेखिने बाहिरको ठाउँमा क्रस स्ट्रिट र चिनिने पसल वा बैंकको नाम नै पर्याप्त हुन्छ।",
+          "zh": "因为没看到门牌号就直接放弃了；在户外只要说出交叉路口和显眼的商家名称，同样能精准定位。"
+        },
+        {
+          "en": "GPS pings bounce off tall downtown buildings and can place you on the wrong street, so dispatchers still need spoken cross streets and landmarks.",
+          "ja": "高層ビル街ではGPSの位置がずれて別の通りに表示されることも多いので、口頭で交差点と目印を伝える必要があります。",
+          "ko": "고층 건물 사이에서는 GPS 신호가 튀어 다른 도로로 뜰 수 있어서, 상담원은 말로 듣는 교차로와 랜드마크가 꼭 필요해요.",
+          "ne": "अग्ला भवनहरूबीच मोबाइलको GPS सिग्नल भड्किएर अर्कै सडक देखिन सक्छ, त्यसैले मुखले क्रस स्ट्रिट र ल्यान्डमार्क भन्नैपर्छ।",
+          "zh": "市中心高楼林立，手机GPS定位很容易漂移到隔壁街道，接线员仍然需要你口头报出路口和地标。"
+        },
+        {
+          "en": "Crystal clear—combining the exact corner, cross streets, and a bold landmark (\"Chase Bank\") puts paramedics right on your spot.",
+          "ja": "とても分かりやすいです。正確な角と交差点に加え、\"Chase Bank\" のような目立つ目印を添えることで、救急隊が迷わず到着できます。",
+          "ko": "정말 명확해요. 정확한 모퉁이와 교차로에 눈에 띄는 랜드마크(\"Chase Bank\")까지 더해 주면 구급대원이 바로 찾아올 수 있어요.",
+          "ne": "एकदम स्पष्ट—ठ्याक्कै कुना, दुईवटा सडकको चोक र प्रस्ट देखिने ल्यान्डमार्क (\"Chase Bank\") सँगै भनिदिँदा प्यारामेडिक्स सीधै तपाईं भएको ठाउँमा पुग्न सक्छन्।",
+          "zh": "清晰精准——把具体街角、交叉路口和显眼地标（\"Chase Bank\"）结合起来，急救人员一眼就能锁定位置。"
+        }
+      ]
     },
     {
       "id": "l77-q3",
@@ -2698,7 +2758,37 @@
         "ne": "तपाईं फोनमै बसिरहेको र अर्को मान्छे बजर थिचेर वा ताल्चा खोलेर मेन ढोका खोलिदिँदै छ भन्ने पक्का गरिदिनुस्। यसो गर्दा प्यारामेडिक आइपुग्नासाथ एक सेकेन्ड पनि ढिला हुँदैन।",
         "zh": "明确告知对方你在线不挂断，同时安排人去开大门或按门禁开锁，急救人员一到楼下就能直接进门，一点时间不耽误。",
         "ko": "전화를 끊지 않고 있겠다고 답하면서, 함께 있는 사람이 현관문을 열어 주고 있다고 알리면 구급대원이 도착하자마자 지체 없이 들어올 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Breaks the golden 911 rule—hanging up cuts off live medical coaching and updates; stay on the line until the dispatcher tells you to disconnect.",
+          "ja": "911の鉄則に反します。電話を切ると応急処置の指示や状況確認ができなくなるため、オペレーターが良いと言うまで切らないでください。",
+          "ko": "911의 핵심 원칙에 어긋나요. 전화를 끊으면 실시간 응급 처치 안내가 끊기므로, 상담원이 끊어도 된다고 할 때까지 통화를 유지해야 해요.",
+          "ne": "यसले 911 को मुख्य नियम तोड्छ—फोन राख्दा लाइभ मेडिकल सल्लाह र जानकारी टुट्छ; डिस्प्याचरले नभन्दासम्म लाइनमै बसिरहनुपर्छ।",
+          "zh": "违背了拨打911的铁律——挂断电话会中断实时急救指导，一定要等接线员说可以挂了再挂。"
+        },
+        {
+          "en": "Natural and reassuring—confirms you're staying on the call while making sure the door is already being opened so paramedics lose zero time.",
+          "ja": "自然で安心感のある返答です。通話を続けることを伝えつつ、入り口を解錠していることも共有できるので、救急隊がすぐ入れます。",
+          "ko": "자연스럽고 든든한 답이에요. 통화를 유지하겠다고 안심시키면서 현관문을 열어 두고 있다고 알려 줘서 구급대원이 지체 없이 들어올 수 있어요.",
+          "ne": "स्वाभाविक र भरपर्दो जवाफ—तपाईं फोनमै बसिरहनुभएको छ भन्ने पक्का गर्दै ढोका पनि खुल्दै छ भनेर जानकारी दिँदा प्यारामेडिक्स एक पल पनि अड्किँदैनन्।",
+          "zh": "自然又让人安心——既确认自己不会挂电话，又说明大门正在打开，确保急救人员一到就能立刻进门。"
+        },
+        {
+          "en": "Forcing a locked door wastes precious minutes and can even require waiting for fire crews with tools when someone inside can simply open it.",
+          "ja": "鍵のかかったドアをこじ開けるには貴重な時間がかかり、専用工具を持つ消防隊を待つことになる場合もあります。中で開けられるならすぐ開けましょう。",
+          "ko": "잠긴 문을 부수려면 귀중한 시간이 지체되고, 장비를 갖춘 소방대를 기다려야 할 수도 있어요. 안에서 열 수 있다면 미리 열어 두는 게 맞아요.",
+          "ne": "ताला लागेको ढोका फोड्न अमूल्य समय खेर जान्छ र कहिलेकाहीँ उपकरणसहित दमकल टोली कुर्नुपर्ने हुन सक्छ, जब कि भित्रैबाट सजिलै ढोका खोल्न सकिन्छ।",
+          "zh": "强行破门不仅耽误宝贵的抢救时间，有时还得等带工具的消防队到场；有人在里面能开门就一定要提前打开。"
+        },
+        {
+          "en": "Combative and based on a myth—the ambulance is already rolling while the dispatcher asks questions to prep the crew and clear obstacles at the door.",
+          "ja": "攻撃的で誤解に基づいた返答です。救急車はすでに現場へ向かっており、オペレーターの質問は到着後すぐ救助に入れるよう準備するためのものです。",
+          "ko": "공격적이고 오해에서 나온 말이에요. 상담원이 질문하는 동안에도 구급차는 이미 출동 중이며, 현장 도착 즉시 조치할 수 있게 돕는 질문들이에요.",
+          "ne": "यो रिसाहा र गलत बुझाइमा आधारित छ—डिस्प्याचरले प्रश्न सोधिरहँदा एम्बुलेन्स बाटोमै गुडिरहेको हुन्छ, र यी प्रश्नहरू टोलीलाई तयार पार्न तथा ढोकाको अवरोध हटाउन सोधिएका हुन्।",
+          "zh": "语气冲动且有误解——接线员提问时救护车已经在路上了，这些问题是为了让急救团队提前准备并扫清进门障碍。"
+        }
+      ]
     },
     {
       "id": "l77-q4",
@@ -2722,7 +2812,37 @@
         "ne": "ज्यान वा सम्पत्तिको तुरुन्त खतरा नभएको बेला 311 वा लोकल non-emergency line मा कल गर्नुस्, यसो गर्दा सिटीको टिमले बाटो सफा गर्छ अनि 911 को लाइन साँच्चिकै इमर्जेन्सीका लागि खाली रहन्छ।",
         "zh": "没有即时的人身或财产危险时，拨打 311 或当地非紧急热线就能通知市政人员来清理，同时把 911 留给真正的紧急求救。",
         "ko": "인명이나 재산에 당장 위험이 없는 도로 장애물은 311이나 지역 비응급 신고 번호(\"non-emergency line\")로 신고해야 해요. 그래야 시 정비팀이 처리하는 동안 진짜 응급 환자를 위한 911 회선을 비워 둘 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Ties up emergency lines and sirens for a street hazard where nobody is hurt—save 911 for immediate threats to life or property.",
+          "ja": "けが人もいない道路の障害物で911回線や緊急車両を塞いでしまいます。911は命や財産に差し迫った危険があるときのために空けておきましょう。",
+          "ko": "다친 사람도 없는 도로 장애물 때문에 911 회선과 긴급 차량을 묶어 두게 돼요. 911은 생명이나 재산에 즉각적인 위협이 있을 때만 써야 해요.",
+          "ne": "कसैलाई चोट नलागेको सडक अवरोधका लागि 911 लाइन र आपत्कालीन गाडी व्यस्त पार्नु गलत हो—911 ज्यान वा सम्पत्तिमा तत्काल खतरा हुँदामात्र प्रयोग गर्नुपर्छ।",
+          "zh": "没人受伤的道路障碍不该占用911急救专线和警力，911要留给危及生命或财产的紧急情况。"
+        },
+        {
+          "en": "Doing nothing leaves half a lane blocked, which can easily cause a crash—especially after dark—when a quick 311 call gets city crews out.",
+          "ja": "放置すると車線が半分塞がったままになり、特に暗くなってから事故の原因になります。311に一本連絡すれば市の作業班が安全に片付けてくれます。",
+          "ko": "그냥 두면 차선 절반이 막힌 채로 남아 특히 어두워진 뒤 사고로 이어질 수 있어요. 311에 간단히 신고하면 시 작업반이 안전하게 치워 줘요.",
+          "ne": "बेवास्ता गरेर छोड्दा आधा लेन थुनिरहन्छ र विशेषगरी राति दुर्घटना हुन सक्छ, जबकि 311 मा छिट्टै खबर गरे सहरको टोली आएर सुरक्षित रूपमा हटाइदिन्छ।",
+          "zh": "置之不理会让半条车道持续受阻，天黑后很容易引发车祸；打个311就能让市政人员来安全清理。"
+        },
+        {
+          "en": "Calm, specific, and tailored for 311 or the non-emergency line—naming the street and confirming nobody's hurt sends the right city crew without clogging 911.",
+          "ja": "落ち着いていて的確な311（非緊急窓口）向けの伝え方です。通り名と「けが人はいない」ことをはっきり伝えることで、911を圧迫せず市の作業班につなげられます。",
+          "ko": "차분하고 정확해서 311이나 비긴급 회선에 딱 맞아요. 도로명과 다친 사람이 없다는 사실을 분명히 알려 주면 911을 방해하지 않고 시 작업반이 출동해요.",
+          "ne": "शान्त, स्पष्ट र 311 वा नन-इमर्जेन्सी लाइनका लागि ठ्याक्कै मिल्ने सुरुवात—सडकको नाम र कसैलाई चोट नलागेको कुरा स्पष्ट गर्दा 911 नरोकीकन सहरको टोली पठाइन्छ।",
+          "zh": "冷静清晰，非常适合拨打311或非紧急热线——说清路名并确认没人受伤，既能让市政团队来处理，又不占用911资源。"
+        },
+        {
+          "en": "Still occupies a 911 operator just to ask a question; when nobody's hurt and there are no live power lines, go straight to 311 or the local non-emergency number.",
+          "ja": "質問するだけでも911のオペレーターを1人塞いでしまいます。けが人も切れた電線もないなら、最初から311や非緊急番号にかけましょう。",
+          "ko": "질문만 하려고 해도 911 상담원 한 명의 회선을 차지하게 돼요. 다친 사람도 없고 전선도 끊어지지 않았다면 바로 311이나 지역 비긴급 번호로 거세요.",
+          "ne": "प्रश्न सोध्न मात्र पनि 911 अपरेटरको लाइन व्यस्त हुन्छ; कसैलाई चोट नलागेको र बिजुलीको तार नखसेको बेला सीधै 311 वा स्थानीय नन-इमर्जेन्सी नम्बरमा फोन गर्नुहोस्।",
+          "zh": "哪怕只是打电话问一句，也会占线影响真正求救的人；既然没人受伤也没断电线，直接打311或本地非紧急号码就行。"
+        }
+      ]
     },
     {
       "id": "l77-q5",
@@ -2746,7 +2866,307 @@
         "ne": "Watch को अर्थ खराब मौसम आउने सम्भावना छ र तयार बस्नुस् भन्ने हो, तर Warning को अर्थ खतरा देखिइसक्यो भन्ने हुन्छ। त्यसैले तुरुन्त झ्यालबाट पर सरेर बेसमेन्ट वा झ्याल नभएको भित्री कोठामा जानुस्।",
         "zh": "“Watch”表示可能出现极端天气、需要保持警惕；升级为“Warning”说明危险已经出现或逼近，必须立刻远离窗户，躲进地下室或室内无窗房间。",
         "ko": "기상 알림에서 Watch는 악천후 가능성이 있어 주시하며 대비하는 주의보 단계지만, Warning은 이미 위험이 확인된 경보 단계예요. 즉시 창문에서 떨어져 지하나 건물 안쪽 공간으로 대피해야 해요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Has the two alerts completely backwards—a Watch means severe weather is possible, while a Warning means active danger right now, so walking outside is unsafe.",
+          "ja": "2つの意味が完全に逆です。\"Watch\" は発生の可能性がある状態、\"Warning\" は今まさに危険が迫っている警報なので、外を歩くのは危険です。",
+          "ko": "두 용어를 완전히 반대로 알고 있어요. \"Watch\"는 발생 가능성(주의보), \"Warning\"은 지금 당장 위험이 닥친 상태(경보)라서 밖에 나가는 건 매우 위험해요.",
+          "ne": "यहाँ दुवै शब्दको अर्थ ठ्याक्कै उल्टो बुझिएको छ—\"Watch\" को अर्थ आँधी आउन सक्ने सम्भावना हो भने \"Warning\" को अर्थ अहिले नै सक्रिय खतरा छ भन्ने हो, त्यसैले बाहिर हिँड्नु असुरक्षित हुन्छ।",
+          "zh": "把两个词的意思完全弄反了——\"Watch\" 是可能发生恶劣天气的预警，\"Warning\" 则是危险已经迫在眉睫的警报，出门散步非常危险。"
+        },
+        {
+          "en": "Strong winds and debris can shatter glass in seconds during a Tornado Warning, so standing by a window to film puts everyone in danger.",
+          "ja": "竜巻警報（Tornado Warning）では飛来物で窓ガラスが一瞬で割れる恐れがあります。窓際で撮影するのはとても危険です。",
+          "ko": "토네이도 경보 중에는 강풍과 날아오는 파편에 유리창이 순식간에 깨질 수 있어요. 창가에서 촬영하는 건 모두를 위험에 빠뜨리는 행동이에요.",
+          "ne": "\"Tornado Warning\" को बेला हुरी र उडेर आउने वस्तुले केही सेकेन्डमै सिसाको झ्याल फुटाउन सक्छ, त्यसैले झ्यालनजिकै उभिएर भिडियो खिच्नु सबैका लागि खतरनाक हुन्छ।",
+          "zh": "龙卷风警报期间，强风和飞溅杂物几秒内就可能震碎玻璃，站在窗边拍视频会把大家置于危险之中。"
+        },
+        {
+          "en": "Treats an immediate life-safety alert like a routine weather forecast—a Warning means take shelter right now, not tomorrow.",
+          "ja": "命に関わる緊急警報を普通の天気予報のように扱ってしまっています。\"Warning\" は明日まで待つのではなく、今すぐ避難すべきサインです。",
+          "ko": "생명이 걸린 긴급 경보를 평범한 일기예보처럼 넘기고 있어요. \"Warning\"은 내일까지 기다리는 게 아니라 지금 당장 대피하라는 뜻이에요.",
+          "ne": "तत्काल ज्यान जोगाउनुपर्ने अलर्टलाई सामान्य मौसम पूर्वानुमानजस्तै हलुका लिइएको छ—\"Warning\" आउँदा भोलि कुर्ने होइन, तुरुन्त सुरक्षित ठाउँमा जानुपर्छ।",
+          "zh": "把关乎生命安全的紧急警报当成了普通天气预报——收到 \"Warning\" 必须立刻避险，绝不能等到明天。"
+        },
+        {
+          "en": "Spot on—calls out the urgent upgrade cleanly and gets everyone moving away from glass toward a basement or interior room right away.",
+          "ja": "的確です。\"Warning\" への引き上げをすぐ共有し、窓から離れて地下室や内側の部屋へ移動するよう全員を素早く動かせています。",
+          "ko": "정확해요. \"Warning\"으로 격상된 상황을 바로 알리고, 모두가 유리창에서 떨어져 지하실이나 창문 없는 안쪽 방으로 즉시 움직이게 해요.",
+          "ne": "एकदम ठीक—चेतावनी \"Warning\" मा उक्लिएको कुरा छिट्टै जानकारी गराउँछ र सबैलाई झ्यालबाट टाढा भित्री कोठा वा बेसमेन्टतिर तुरुन्त सार्न मद्दत गर्छ।",
+          "zh": "非常准确——立刻点明警报已经升级，并迅速提醒大家远离窗户，转移到地下室或无窗的内室。"
+        }
+      ]
+    },
+    {
+      "id": "l77-q6",
+      "prompt": {
+        "en": "At a dinner gathering at your apartment, your friend accidentally eats a dish with peanuts. Her lips start swelling fast and she's wheezing, though she's still awake and taking breaths. You've already given 911 your address, and the dispatcher says: 'Ambulance is on the way. Tell me what's happening right now.' What do you say next?",
+        "ja": "自宅アパートでの食事会で、友人が誤ってピーナッツ入りの料理を食べてしまいました。唇がみるみる腫れて息がゼーゼーしていますが、まだ目は開いていて息はできています。911に住所はすでに伝え、オペレーターが \"Ambulance is on the way. Tell me what's happening right now.\" と言いました。次にどう伝えますか？",
+        "ko": "아파트 저녁 모임에서 친구가 실수로 땅콩이 든 음식을 먹었어요. 입술이 빠르게 붓고 숨소리가 거칠어졌지만, 아직 깨어 있고 숨은 쉬고 있어요. 이미 911에 주소를 알려 주었고, 상담원이 \"Ambulance is on the way. Tell me what's happening right now.\"라고 말해요. 다음으로 뭐라고 말할까요?",
+        "ne": "तपाईंको अपार्टमेन्टमा भएको डिनर भेलामा एक जना साथीले झुक्किएर बदाम भएको परिकार खाइन्। उनको ओठ छिट्टै सुन्निन थाल्यो र सास फेर्दा घ्यारघ्यार आवाज आइरहेको छ, तर उनी अझै जागा छिन् र सास फेरिरहेकी छिन्। तपाईंले 911 लाई ठेगाना दिइसक्नुभयो, र डिस्प्याचरले \"Ambulance is on the way. Tell me what's happening right now.\" भन्नुहुन्छ। अब के भन्नुहुन्छ?",
+        "zh": "在你公寓的晚餐聚会上，朋友不小心吃了含花生的菜。她的嘴唇迅速肿起来，呼吸伴有喘鸣，但人还清醒、也在呼吸。你已经把地址告诉911，接线员说：\"Ambulance is on the way. Tell me what's happening right now.\" 接下来你该怎么说？"
+      },
+      "options": [
+        "I think someone forgot to label the peanut sauce on the table, and she always gets sick from nuts.",
+        "She's conscious and breathing, having a severe allergic reaction.",
+        "My roommate is buzzing the front door open right now.",
+        "She looks really bad right now, please tell the ambulance to drive as fast as they can!"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Once 911 has your address, lead with consciousness, breathing status, and the core emergency so paramedics know how to prep on the way.",
+        "ja": "911に住所を伝えた直後は、「意識があるか・呼吸しているか」と一番重要な症状を先に伝えると、救急隊が向かう途中で的確な準備ができます。",
+        "ko": "911에 주소를 알린 다음에는 의식과 호흡 여부, 그리고 핵심 응급 상황을 먼저 말해야 구급대원이 이동 중에 필요한 처치를 준비할 수 있어요.",
+        "ne": "911 लाई ठेगाना दिइसकेपछि बिरामी होसमा छ कि छैन, सास फेरिरहेको छ कि छैन र मुख्य समस्या के हो भन्ने कुरा सुरुमै बताउनुहोस् ताकि प्यारामेडिक्स बाटोमै तयार हुन सकून्।",
+        "zh": "给911报完地址后，接下来要第一时间说明伤者是否清醒、有无呼吸以及核心急症，方便急救人员在路上提前做好准备。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Rambles into kitchen backstory instead of answering the medical check—the dispatcher needs her current condition first, not who forgot to label the sauce.",
+          "ja": "容体ではなく料理の経緯を長々と話してしまっています。オペレーターが最初に知りたいのは、ソースの件ではなく今の彼女の体の状態です。",
+          "ko": "환자 상태 대신 음식 경위부터 장황하게 말하고 있어요. 상담원에게 지금 필요한 건 소스 얘기가 아니라 현재 상태예요.",
+          "ne": "स्वास्थ्य अवस्था बताउनुको साटो भान्साको पृष्ठभूमि कथा सुनाउन थालिएको छ—सस कसले लेबल गरेन भन्ने होइन, डिस्प्याचरलाई पहिले उनको अहिलेको अवस्था चाहिन्छ।",
+          "zh": "扯远去讲厨房的前因后果，没有回答急救核查——接线员最先需要知道的是她此刻的身体状况，而不是谁忘了贴标签。"
+        },
+        {
+          "en": "Hits the top two 911 triage checks (\"conscious and breathing\") right up front and names the exact medical emergency clearly.",
+          "ja": "911で最優先される2つの確認項目（\"conscious and breathing\"＝意識と呼吸）を最初に押さえ、緊急症状もはっきり伝えられています。",
+          "ko": "911에서 가장 먼저 확인하는 핵심 두 가지(\"conscious and breathing\": 의식과 호흡)를 맨 앞에 두고, 응급 증상까지 정확하게 전했어요.",
+          "ne": "911 को सबैभन्दा महत्त्वपूर्ण दुई जाँच (\"conscious and breathing\") सुरुमै प्रस्ट पार्छ र ठ्याक्कै कुन स्वास्थ्य आपत्काल हो भन्ने पनि स्पष्ट बताउँछ।",
+          "zh": "一开口就说清911最看重的两项分诊信息（\"conscious and breathing\"：有意识、有呼吸），并准确点明了严重过敏反应。"
+        },
+        {
+          "en": "Great phrase for later in the call, but jumping to door access now skips the urgent medical status the dispatcher just asked for.",
+          "ja": "通話の後半でドアの解錠を聞かれたときには良い表現ですが、今オペレーターが求めている「容体」の質問を飛ばしてしまっています。",
+          "ko": "통화 후반에 출입문 개방 여부를 물을 때 쓰면 좋은 표현이지만, 지금은 상담원이 방금 물은 응급 환자 상태를 건너뛰어 버렸어요.",
+          "ne": "कलको पछिल्लो चरणमा ढोका खोल्ने कुरा गर्दा यो वाक्य राम्रो हुन्छ, तर अहिले डिस्प्याचरले सोधेको तत्काल स्वास्थ्य अवस्थाको जवाफ यसले दिँदैन।",
+          "zh": "这句话适合后面接线员问到开门问题时说，但现在抢答开门反而漏掉了对方刚问的紧急病情。"
+        },
+        {
+          "en": "Natural panic talk, yet it gives zero triage details—saying \"she looks really bad\" doesn't tell responders whether she's awake, breathing, or having an allergic reaction.",
+          "ja": "焦ったときに出がちな言い方ですが、医療情報がゼロです。「すごく悪そう」だけでは意識や呼吸の有無もアレルギー反応も伝わりません。",
+          "ko": "당황하면 자연스럽게 나올 수 있는 말이지만 응급 판단 정보가 전혀 없어요. 상태가 안 좋다는 말만으로는 의식·호흡 여부나 알레르기 반응인지 알 수 없거든요.",
+          "ne": "आत्तिएको बेला स्वाभाविक रूपमा आउने भनाइ भए पनि यसमा कुनै मेडिकल विवरण छैन—\"she looks really bad\" भन्दा उनी होसमा छिन् कि, सास फेरिरहेकी छिन् कि वा एलर्जी भएको हो भन्ने केही खुल्दैन।",
+          "zh": "慌乱时很常见的话，但没有任何有效医疗信息——只说“看起来很糟”无法让急救人员判断她是否清醒、能否呼吸或是不是过敏。"
+        }
+      ]
+    },
+    {
+      "id": "l77-q7",
+      "prompt": {
+        "en": "Your elderly neighbor, who only speaks Spanish, just slipped on the apartment stairs. You dial 911 and give the address, and now the dispatcher needs detailed answers about his pain and medications straight from him. How do you ask for language help on the call?",
+        "ja": "スペイン語しか話さない高齢の隣人が、アパートの階段で足を滑らせてしまいました。あなたは911に電話して住所を伝えましたが、オペレーターは痛みや服用中の薬について本人から詳しく聞く必要があります。通話中に言語サポートを頼むにはどう言いますか？",
+        "ko": "스페인어만 할 줄 아는 연세 드신 이웃이 아파트 계단에서 미끄러졌어요. 911에 전화해 주소를 알려 주었고, 이제 상담원이 통증 부위와 복용 중인 약에 대해 이웃에게 직접 자세히 물어야 하는 상황이에요. 통화 중에 언어 도움을 요청하려면 어떻게 말할까요?",
+        "ne": "स्पेनिश मात्र बोल्ने तपाईंका वृद्ध छिमेकी अपार्टमेन्टको भर्याङमा चिप्लिएर लड्नुभयो। तपाईंले 911 मा फोन गरेर ठेगाना दिनुभयो, र अब डिस्प्याचरलाई उहाँको दुखाइ र खाइरहेको औषधिबारे सीधै उहाँबाटै विस्तृत जानकारी चाहिएको छ। कलमै भाषा सहयोग माग्न के भन्नुहुन्छ?",
+        "zh": "你那位只会说西班牙语的年长邻居刚在公寓楼梯上滑倒了。你拨打911报了地址，现在接线员需要直接向他详细了解疼痛部位和用药情况。你要怎么在电话里请求语言协助？"
+      },
+      "options": [
+        "Hold on, let me hang up and call his daughter to translate for us.",
+        "Sorry, he only speaks Spanish, so could you just send a Spanish-speaking paramedic instead?",
+        "I'm staying on the line - we're unlocking the front door now.",
+        "Could we get a Spanish interpreter on the line?"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "911 centers connect live phone interpreters in over 200 languages within seconds, so ask directly without hanging up.",
+        "ja": "911センターは200以上の言語の電話通訳を数秒でつなげるので、電話を切らずにそのまま通訳をお願いしましょう。",
+        "ko": "911 센터는 몇 초 안에 200개 이상의 언어 실시간 전화 통역을 연결해 주므로, 전화를 끊지 말고 바로 요청하면 돼요.",
+        "ne": "911 केन्द्रहरूले केही सेकेन्डमै २०० भन्दा बढी भाषाका लाइभ फोन दोभासे जोड्न सक्छन्, त्यसैले फोन नराखी सीधै अनुरोध गर्नुहोस्।",
+        "zh": "911中心能在几秒内接入200多种语言的实时电话口译，所以千万别挂电话，直接提出需求就行。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Never hang up on 911 to track down a family member—you lose the active emergency line when 911 can add a live interpreter in seconds.",
+          "ja": "家族を探そうとして911を切ってはいけません。せっかくつながった緊急回線を失ってしまいますし、911側で数秒あればプロの通訳をつなげます。",
+          "ko": "가족을 찾겠다고 911 전화를 끊으면 절대 안 돼요. 연결된 긴급 회선을 잃게 되고, 911에서 몇 초면 전문 통역사를 바로 연결해 줄 수 있거든요.",
+          "ne": "परिवारको सदस्य खोज्न 911 को फोन कहिल्यै नकाट्नुहोस्—911 ले नै केही सेकेन्डमा लाइभ दोभासे जोड्न सक्ने बेला चालु आपत्कालीन लाइन गुम्छ।",
+          "zh": "千万不要为了找家人而挂断911——这样会断开正在进行的急救通话，其实911几秒内就能直接接入专业口译员。"
+        },
+        {
+          "en": "Sounds polite, but waiting for a bilingual crew to arrive delays critical medical triage now, and the nearest ambulance may not have one.",
+          "ja": "丁寧な言い方ですが、スペイン語が話せる隊員の到着を待つと今の応急確認が遅れますし、最寄りの救急車にいるとも限りません。",
+          "ko": "정중하게 들리지만 스페인어가 가능한 구급대원이 오길 기다리면 당장 필요한 응급 문진이 늦어지고, 가장 가까운 구급차에 없을 수도 있어요.",
+          "ne": "विनम्र सुनिए पनि स्पेनिश बोल्ने टोली कुर्दा अहिले नै चाहिने महत्त्वपूर्ण मेडिकल सोधपुछ ढिलो हुन्छ, अनि नजिकैको एम्बुलेन्समा त्यस्ता कर्मचारी नहुन पनि सक्छन्।",
+          "zh": "听起来很客气，但等会说西班牙语的急救员赶到会耽误当下的病情排查，而且最近的救护车也未必有双语人员。"
+        },
+        {
+          "en": "Useful when the dispatcher asks about building access, but here it ignores the language gap so your neighbor still can't answer medical questions.",
+          "ja": "建物の入り口について聞かれたときなら役立ちますが、ここでは言葉の壁を解決できず、隣人が症状を答えられないままになってしまいます。",
+          "ko": "출입문 개방을 물을 때 쓰면 좋은 문장이지만, 지금 상황의 언어 장벽을 해결하지 못해 이웃이 증상을 설명할 수 없게 돼요.",
+          "ne": "डिस्प्याचरले भवनभित्र छिर्ने बाटोबारे सोध्दा यो वाक्य काम लाग्छ, तर यहाँ भाषाको समस्या नसुल्झिएकाले तपाईंको छिमेकीले मेडिकल प्रश्नको जवाफ दिनै सक्दैनन्।",
+          "zh": "这句话适合回答进门通道的问题，但放在这里完全没解决语言障碍，邻居依然没法回答医疗问题。"
+        },
+        {
+          "en": "Short, direct, and the exact request dispatchers expect—they can conference in a live Spanish interpreter almost immediately.",
+          "ja": "短く的確で、オペレーターがすぐ動ける表現です。これだけでリアルタイムのスペイン語通訳をほぼ即座につないでもらえます。",
+          "ko": "짧고 명확해서 상담원이 바로 처리할 수 있는 표현이에요. 거의 즉시 실시간 스페인어 통역사를 통화에 연결해 줘요.",
+          "ne": "छोटो, सीधा र डिस्प्याचरले बुझ्ने ठ्याक्कै अनुरोध—यति भन्नासाथ उनीहरूले तुरुन्तै लाइभ स्पेनिश दोभासेलाई कलमा जोड्न सक्छन्।",
+          "zh": "简短直接，正是接线员最熟悉的表达——他们几乎立刻就能把实时西班牙语口译员接入三方通话。"
+        }
+      ]
+    },
+    {
+      "id": "l77-q8",
+      "prompt": {
+        "en": "You and a friend are packing up for an outdoor barbecue when the sky turns dark gray. Your phone buzzes with an alert saying severe thunderstorms are possible over the next few hours, though nothing dangerous has hit yet. Your friend looks up and asks: 'Sky looks super dark - did we get a weather alert?' What's the most accurate response?",
+        "ja": "友人と屋外バーベキューの準備をしていると、空が暗い灰色になってきました。スマホに「今後数時間で激しい雷雨が発生する可能性がある」という通知が届きましたが、まだ危険な天候は始まっていません。友人が空を見上げて \"Sky looks super dark - did we get a weather alert?\" と聞きました。最も的確な返答はどれですか？",
+        "ko": "친구와 야외 바비큐를 준비하던 중 하늘이 어두운 회색으로 변했어요. 휴대폰에 앞으로 몇 시간 안에 강한 뇌우가 발생할 가능성이 있다는 알림이 울렸지만, 아직 위험한 날씨가 닥친 건 아니에요. 친구가 하늘을 올려다보며 \"Sky looks super dark - did we get a weather alert?\"라고 물어요. 가장 정확한 대답은 무엇일까요?",
+        "ne": "तपाईं र एक साथी बाहिर बार्बिक्युको तयारी गर्दै हुनुहुन्छ, त्यत्तिकैमा आकाश गाढा खैरो हुन्छ। तपाईंको फोनमा आगामी केही घण्टामा कडा मेघगर्जनसहितको आँधी आउन सक्ने सम्भावना छ भन्ने अलर्ट बज्छ, तर अहिलेसम्म कुनै खतरा सुरु भएको छैन। साथीले माथि हेर्दै \"Sky looks super dark - did we get a weather alert?\" सोध्छन्। सबैभन्दा सही जवाफ कुन हो?",
+        "zh": "你和朋友正收拾东西准备户外烧烤，天空突然变成深灰色。你的手机响起通知，说未来几小时可能出现强雷暴，但目前危险还没到来。朋友抬头问你：\"Sky looks super dark - did we get a weather alert?\" 最准确的回答是哪一句？"
+      },
+      "options": [
+        "It's a Severe Thunderstorm Watch right now - let's watch the radar.",
+        "Wait, it upgraded to a Warning - let's move away from the windows!",
+        "No big deal, that alert just means the rough weather is clearing up soon.",
+        "That means we have to evacuate the neighborhood right now, grab your bag!"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "A Watch means conditions are right for severe weather to form—stay alert and monitor the radar rather than panicking or brushing it off.",
+        "ja": "\"Watch\" は激しい悪天候が発生しやすい状態（注意報）という意味です。慌てすぎず、かといって油断もせず、レーダーを見て備えましょう。",
+        "ko": "\"Watch\"는 악천후가 발생할 가능성이 높다는 뜻(주의보)이에요. 지나치게 당황하거나 가볍게 넘기지 말고 레이더를 보며 대비해야 해요.",
+        "ne": "\"Watch\" को अर्थ कडा मौसम बन्ने अनुकूल अवस्था छ भन्ने हो—नआत्तिई अनि बेवास्ता पनि नगरी सचेत रहनुहोस् र रडार हेर्दै बस्नुहोस्।",
+        "zh": "\"Watch\" 表示具备形成恶劣天气的条件，但尚未袭来——不要过度恐慌，也别掉以轻心，保持警惕并随时查看雷达。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Nails both the alert level (\"Watch\" = possible soon) and the right next step—keeping an eye on the radar so you're ready if it upgrades.",
+          "ja": "警報レベル（\"Watch\"＝これから発生の可能性あり）と次の行動（レーダーを確認する）の両方を的確に押さえた自然な返答です。",
+          "ko": "경보 단계(\"Watch\" = 발생 가능성 있음)와 다음 행동(레이더 확인)을 모두 정확히 짚은 자연스러운 답이에요.",
+          "ne": "अलर्टको स्तर (\"Watch\" = चाँडै हुन सक्ने सम्भावना) र अर्को सही कदम (रडारमा नजर राख्ने) दुवै ठ्याक्कै मिलाएको स्वाभाविक जवाफ हो।",
+          "zh": "既准确说出了级别（\"Watch\" 表示可能发生），又给出了恰当的下一步动作——紧盯雷达，万一升级就能立刻应对。"
+        },
+        {
+          "en": "Right line for an active Warning, but overreacts here—nothing has upgraded yet, and \"possible over the next few hours\" is a Watch.",
+          "ja": "実際に \"Warning\"（警報）が出たときの表現なので、ここでは過剰反応になります。「数時間以内に発生の可能性」はまだ \"Watch\" の段階です。",
+          "ko": "실제 \"Warning\"(경보)이 발령됐을 때 쓰는 표현이라 여기서는 과잉 대응이에요. 아직 격상되지 않았고, 몇 시간 내 발생 가능성은 \"Watch\" 단계예요.",
+          "ne": "सक्रिय \"Warning\" को बेला यो वाक्य सही हुन्छ, तर यहाँ अलि बढी प्रतिक्रिया भयो—अलर्ट अझै अपग्रेड भएको छैन र \"आगामी केही घण्टामा सम्भावना\" भनेको \"Watch\" मात्र हो।",
+          "zh": "这句话适用于已经升级为 \"Warning\"（警报）的时候，但目前只是未来几小时可能发生，仍属于 \"Watch\"，这样说有点反应过度。"
+        },
+        {
+          "en": "Misreads the alert completely—a Watch isn't an all-clear; it's a heads-up to stay alert and be ready to move indoors.",
+          "ja": "アラートの意味を完全に取り違えています。\"Watch\" は安全宣言ではなく、これから荒れる可能性があるので屋内に入る準備をしておく合図です。",
+          "ko": "알림을 완전히 잘못 해석했어요. \"Watch\"는 날씨가 갠다는 신호가 아니라, 경계하면서 실내로 들어갈 준비를 하라는 예고예요.",
+          "ne": "अलर्टको अर्थ नै उल्टो बुझियो—\"Watch\" भनेको मौसम सफा हुँदैछ भन्ने होइन, बरु सतर्क रहन र भित्र सर्न तयार हुने पूर्वसूचना हो।",
+          "zh": "完全误读了警报——\"Watch\" 绝不是天气好转的信号，而是提醒大家保持警觉、随时准备转移到室内。"
+        },
+        {
+          "en": "Confuses a weather Watch with a mandatory evacuation order, sparking unnecessary panic when you simply need to monitor conditions.",
+          "ja": "気象注意報（Watch）と避難命令（evacuation）を混同しています。まずは状況を監視すればよい場面で、不必要なパニックを招いてしまいます。",
+          "ko": "기상 주의보(\"Watch\")와 강제 대피령을 혼동하고 있어요. 상황을 지켜보면 되는 단계에서 불필요한 공포를 불러일으킬 수 있어요.",
+          "ne": "मौसमको \"Watch\" लाई अनिवार्य खाली गर्ने आदेश (evacuation) सँग मिसाइएको छ—अवस्था नियाल्नुपर्ने बेलामा अनावश्यक त्रास फैलाउँछ।",
+          "zh": "把天气预警和强制疏散令混为一谈了，明明只需要密切关注动向，这样说会引发不必要的恐慌。"
+        }
+      ]
+    },
+    {
+      "id": "l77-q9",
+      "prompt": {
+        "en": "You're riding in the passenger seat during a heavy downpour when an emergency alert for rapid local flooding buzzes on your phone. Ahead, dark rainwater covers a dip in the road, and your friend driving says, 'It doesn't look that deep—I'll just drive across slowly.' What do you say right away?",
+        "ja": "激しい土砂降りの中、友人の車の助手席に乗っていると、スマホに局地的な急激な浸水の緊急警報が届きました。前方のくぼんだ道路には暗い雨水が溜まっており、運転している友人が「そんなに深くなさそうだし、ゆっくり渡っちゃうよ」と言います。とっさに何と言いますか？",
+        "ko": "폭우가 쏟아지는 가운데 친구 차 조수석에 타고 있는데, 휴대폰에 지역 돌발 홍수 긴급 경보가 울렸어요. 앞쪽 도로의 움푹 팬 구간에 어두운 빗물이 가득 고여 있는데, 운전하는 친구가 \"별로 안 깊어 보이네, 천천히 건너갈게.\"라고 말해요. 바로 뭐라고 말해야 할까요?",
+        "ne": "भारी वर्षामा साथीको गाडीको अगाडिको सिटमा बसिरहँदा तपाईंको फोनमा आकस्मिक स्थानीय बाढीको आपत्कालीन अलर्ट बज्छ। अगाडि सडकको होचो भागमा कालो वर्षाको पानी जमेको छ, र गाडी चलाइरहेका साथीले \"त्यति गहिरो देखिँदैन, म बिस्तारै पार गर्छु\" भन्छन्। तपाईं तुरुन्तै के भन्नुहुन्छ?",
+        "zh": "倾盆大雨中，你坐在朋友车的副驾驶座上，手机突然响起局部突发性洪水的紧急警报。前方道路低洼处积满了浑浊的雨水，开车的朋友说：“看着不算深，我慢慢开过去吧。”你该立刻说什么？"
+      },
+      "options": [
+        "Just drive through slowly with the hazard lights on so we make it across.",
+        "I believe there is a weather advisory, so perhaps we should choose another route.",
+        "There's a flash flood warning - don't drive through that standing water!",
+        "Let's call 311 first to check whether the city closed this street yet."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Even six inches of moving water can stall a car or sweep it away—speak up fast and warn the driver not to enter flooded roads.",
+        "ja": "わずか15センチほど流れる水でも車がエンストしたり流されたりする危険があります。迷わずはっきり声を上げて、冠水した道に入らないよう止めましょう。",
+        "ko": "불과 15cm 정도의 흐르는 물도 차를 멈추게 하거나 휩쓸어 갈 수 있어요. 주저하지 말고 바로 목소리를 높여 침수 구간에 들어가지 못하게 막아야 해요.",
+        "ne": "छ इन्च मात्र बग्ने पानीले पनि गाडी बन्द गराउन वा बगाउन सक्छ—तुरुन्तै खुलेर बोल्नुहोस् र चालकलाई पानी जमेको बाटोमा गाडी नलैजान रोक्नुहोस्।",
+        "zh": "哪怕只有十几厘米深的流动积水都可能让车熄火甚至被冲走——一定要立刻果断出声，阻止司机驶入积水路段。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Dangerous misconception—driving slowly with hazard lights won't stop deep or moving water from stalling the engine or carrying the car away.",
+          "ja": "危険な思い込みです。ハザードランプをつけてゆっくり進んでも、深い水や流れのある水ではエンストや水没を防げません。",
+          "ko": "위험한 착각이에요. 비상등을 켜고 천천히 가더라도 깊거나 흐르는 물 앞에서는 시동이 꺼지거나 차가 떠내려가는 걸 막을 수 없어요.",
+          "ne": "खतरनाक गलत धारणा—हजार्ड लाइट बालेर बिस्तारै चलाउँदैमा गहिरो वा बग्ने पानीले इन्जिन बन्द गर्न वा गाडी बगाउन रोक्दैन।",
+          "zh": "非常危险的误区——打着双闪慢慢开并不能防止深水或水流导致发动机熄火，甚至可能连人带车被冲走。"
+        },
+        {
+          "en": "Way too stiff and polite for a split-second hazard—soft textbook phrasing won't stop a driver who's already rolling toward floodwater.",
+          "ja": "一瞬の判断が求められる危険な場面にしては堅苦しく遠回しすぎます。教科書調のやわらかい言い方では、冠水区間へ進もうとする運転手を止められません。",
+          "ko": "일촉즉발의 위험 상황에서 지나치게 딱딱하고 완곡해요. 교과서처럼 돌려 말하면 이미 침수 도로로 진입하려는 운전자를 멈춰 세울 수 없어요.",
+          "ne": "तुरुन्त निर्णय लिनुपर्ने खतरनाक पलका लागि यो निकै औपचारिक र किताबी भयो—यस्तो नरम भाषाले पानीतिर गाडी बढाइरहेको चालकलाई रोक्न सक्दैन।",
+          "zh": "面对分秒必争的险情，这种教科书式的客套话太生硬、太委婉了，根本拦不住已经准备往前开的司机。"
+        },
+        {
+          "en": "Direct, urgent, and crystal clear—names the exact alert and stops the driver before the car enters hidden floodwater.",
+          "ja": "直接的で緊迫感があり、とても明確です。警報の種類をはっきり伝え、車が見えない深みの水に入る前にしっかり止められます。",
+          "ko": "직접적이고 긴박감이 분명해요. 정확한 경보 이름을 말하며 차가 위험한 고인 물에 들어가기 전에 확실히 멈춰 세울 수 있어요.",
+          "ne": "सीधा, जरुरी र एकदम प्रस्ट—ठ्याक्कै अलर्टको नाम लिएर गाडी गहिरो पानीमा पस्नुअघि नै चालकलाई रोक्छ।",
+          "zh": "直接、紧迫又明确——点明突发性洪水警报，赶在车子开进深浅难测的积水前果断拦住司机。"
+        },
+        {
+          "en": "Wrong time to call a city info line—you can't sit on hold with 311 while rolling straight into floodwater; turn around right away.",
+          "ja": "市の案内窓口に電話している場合ではありません。311の保留を待つ間に浸水路へ入ってしまいます。まず今すぐ引き返しましょう。",
+          "ko": "시 민원 전화에 물어볼 때가 아니에요. 침수된 도로로 향하는 상황에서 311 연결을 기다릴 수는 없으니 바로 차를 돌려야 해요.",
+          "ne": "सहरको जानकारी लाइनमा फोन गर्ने बेला यो होइन—पानी जमेको बाटोतिर बढिरहँदा 311 मा होल्डमा बसेर कुर्न मिल्दैन; तुरुन्तै गाडी फर्काउनुपर्छ।",
+          "zh": "眼下可不是打市政热线的时候——车子都快开进积水里了，哪能等311接通？必须立刻掉头避开。"
+        }
+      ]
+    },
+    {
+      "id": "l77-q10",
+      "prompt": {
+        "en": "Smoke from a fast-moving wildfire is drifting into your neighborhood, and your phone just blared an official order for everyone on your street to leave immediately. Your roommate is sitting on the couch wearing headphones and hasn't seen the alert. What do you say to get them moving?",
+        "ja": "勢いの強い山火事の煙が近所まで流れてきており、あなたのスマホに「この通りの住民は直ちに立ち退くように」という公式命令のアラートが鳴り響きました。ルームメイトはヘッドホンをしてソファに座っていて通知に気づいていません。すぐ動いてもらうためにどう声をかけますか？",
+        "ko": "빠르게 번지는 산불 연기가 동네로 밀려오고 있고, 휴대폰에서 이 거리 주민 모두 즉시 떠나라는 공식 명령 경보가 크게 울렸어요. 룸메이트는 헤드폰을 끼고 소파에 앉아 있어서 알림을 보지 못했어요. 바로 움직이게 하려면 뭐라고 말할까요?",
+        "ne": "तीव्र गतिमा फैलिएको डढेलोको धुवाँ तपाईंको टोलतिर आइरहेको छ, र तपाईंको फोनमा तपाईंको सडकका सबै बासिन्दालाई तुरुन्तै क्षेत्र छोड्न आधिकारिक आदेशको अलर्ट बज्यो। तपाईंका रूममेट हेडफोन लगाएर सोफामा बसिरहेका छन् र अलर्ट देखेका छैनन्। उनलाई तुरुन्तै उठाएर हिँडाउन के भन्नुहुन्छ?",
+        "zh": "快速蔓延的山火浓烟正飘进你们小区，你的手机刚响起刺耳的官方警报，命令整条街的居民立刻撤离。你的室友戴着耳机坐在沙发上，完全没看到通知。你怎么说才能让他立刻动起来？"
+      },
+      "options": [
+        "They ordered an evacuation for our block - let's grab our bags.",
+        "It's a Tornado Warning! Let's grab our shoes and head to the basement.",
+        "Let's just close the blinds, stay inside, and wait until the smoke clears.",
+        "Excuse me, I think the city issued a departure recommendation whenever we are ready."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "When authorities issue an evacuation order, state it clearly and move to leave right away instead of sheltering indoors or waiting.",
+        "ja": "自治体から避難命令が出たときは、屋内にとどまったり様子を見たりせず、はっきり伝えてすぐ出発する行動に移りましょう。",
+        "ko": "당국에서 대피령을 내렸을 때는 실내에 머물거나 기다리지 말고, 상황을 분명히 알린 뒤 바로 떠날 준비를 해야 해요.",
+        "ne": "अधिकारीहरूले खाली गर्ने आदेश (evacuation order) जारी गर्दा घरभित्रै बस्ने वा कुर्ने होइन, स्पष्ट रूपमा भनेर तुरुन्तै निस्कन सुरु गर्नुपर्छ।",
+        "zh": "一旦官方下达疏散令，不要留在室内观望，要清楚传达并立刻动身撤离。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Clear, urgent, and action-focused—tells your roommate exactly what's happening and kicks off leaving immediately.",
+          "ja": "明確で緊迫感があり、すぐ行動につながる言い方です。何が起きているかを端的に伝え、即座に避難の準備へ動かせます。",
+          "ko": "명확하고 긴박하면서도 행동으로 바로 이어지는 표현이에요. 무슨 상황인지 정확히 알리고 룸메이트가 즉시 짐을 챙겨 떠나게 해요.",
+          "ne": "स्पष्ट, जरुरी र सिधै कदम चाल्न लगाउने वाक्य—रूममेटलाई ठ्याक्कै के भइरहेको छ भन्ने बताउँछ र तुरुन्तै निस्कन थाल्न प्रेरित गर्छ।",
+          "zh": "清晰、紧迫且直指行动——一句话说明情况，立刻带动室友拿包撤离。"
+        },
+        {
+          "en": "Great line for a tornado, but completely wrong here—heading to a basement during a wildfire evacuation order could trap you inside.",
+          "ja": "竜巻のときには適切な表現ですが、山火事の避難命令では完全に逆効果です。地下室に入ると逃げ遅れて閉じ込められる危険があります。",
+          "ko": "토네이도 상황에서는 맞는 말이지만, 산불 대피령에서는 완전히 잘못된 대처예요. 지하실로 내려가면 안에 갇힐 위험이 있어요.",
+          "ne": "टोर्नेडोको बेला यो वाक्य उत्कृष्ट हुन्छ, तर डढेलोको इभ्याकुएसन आदेशमा यो पूर्ण रूपमा गलत हो—बेसमेन्टमा जाँदा भित्रै थुनिने खतरा हुन्छ।",
+          "zh": "这句话适合龙卷风警报，但面对山火疏散令完全用错了——躲进地下室反而可能把你们困在里面。"
+        },
+        {
+          "en": "Confuses \"shelter in place\" with a mandatory evacuation—staying indoors when officials tell your block to leave puts you in serious danger.",
+          "ja": "「屋内退避（shelter in place）」と「強制避難（evacuation）」を混同しています。地域に避難命令が出ているのに家にとどまるのは非常に危険です。",
+          "ko": "실내 대피(\"shelter in place\")와 강제 대피령을 혼동하고 있어요. 당국이 즉시 떠나라고 지시했는데 집에 남아 있는 건 매우 위험해요.",
+          "ne": "यहाँ \"shelter in place\" (घरभित्रै सुरक्षित बस्ने) र अनिवार्य इभ्याकुएसनबीच अलमल भएको छ—अधिकारीहरूले तुरुन्त निस्कन भनेको बेला भित्रै बस्नु गम्भीर खतरा हो।",
+          "zh": "把“就地避险”和“强制疏散”搞混了——官方已经要求所在街区立刻撤离，再待在屋里会非常危险。"
+        },
+        {
+          "en": "Way too stiff and casual (\"departure recommendation whenever we are ready\")—softens an urgent order so your roommate may not realize you need to leave now.",
+          "ja": "\"departure recommendation whenever we are ready\" は堅苦しいうえに急ぎの感じが伝わらず、今すぐ逃げなければならない緊急命令だと相手に認識されにくいです。",
+          "ko": "너무 딱딱한 데다 \"whenever we are ready\"처럼 여유롭게 말해 긴급 명령의 심각성을 흐려 놓아요. 룸메이트가 지금 당장 나가야 한다는 걸 못 알아챌 수 있어요.",
+          "ne": "यो निकै किताबी र ढिलोपन देखाउने शैली (\"departure recommendation whenever we are ready\") भयो—जरुरी आदेशलाई हलुका बनाइदिँदा रूममेटले अहिले नै निस्कनुपर्छ भन्ने नबुझ्न सक्छन्।",
+          "zh": "既生硬又显得太随意（\"departure recommendation whenever we are ready\"），把紧急命令说轻了，室友可能意识不到必须立刻撤离。"
+        }
+      ]
     }
   ],
   "prevLesson": {

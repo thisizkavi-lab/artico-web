@@ -2324,7 +2324,37 @@
         "ne": "सामान साट्ने नभई सिधै फिर्ता मात्र गर्ने हो भने \"Just doing a return today, thanks\" भन्नुस्। यो न त रुखो सुनिन्छ न त धेरै किताबी, काउन्टरमा दिनहुँ बोलिने ठिक्कको तरिका यही हो।",
         "zh": "直接说 \"Just doing a return today, thanks\" 最合适，语气平和，也清楚表明你今天只退不换。其他选项要么像在催债或机器播报，要么答非所问。",
         "ko": "교환이 아니라 환불만 원할 때는 \"Just doing a return today, thanks\"처럼 차분하고 간단하게 말하면 돼요. 명령조로 돈을 돌려달라고 하거나 거래를 집행한다는 식으로 말하면 일상 회화에서는 지나치게 무례하거나 딱딱하게 들려요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Too blunt and demanding—barking \"Give me back... now\" turns a routine, friendly return into a tense moment at the register.",
+          "ja": "「Give me back... now」と命令口調になってしまい、せっかく笑顔で迎えてくれたレジ係にかなりキツく響きます。普通の返品なのに気まずい空気になりがちです。",
+          "ko": "\"Give me back... now\"처럼 명령조로 말하면 너무 무례하게 들려요. 친절하게 인사한 직원 앞에서 분위기를 순식간에 어색하게 만들 수 있어요.",
+          "ne": "\"Give me back... now\" भन्दा एकदमै रुखो र आदेश दिएजस्तो सुनिन्छ। सामान्य रिटर्नको बेलामा यस्तो कडा भाषा प्रयोग गर्दा काउन्टरको माहोल असहज बन्न सक्छ।",
+          "zh": "语气太冲、像在命令人——说 \"Give me back... now\" 会把一次原本轻松正常的退货搞得很紧张。"
+        },
+        {
+          "en": "Sounds robotic and overly formal, like banking software or a legal notice rather than how real people talk at a store counter.",
+          "ja": "「executing a refund transaction」はシステムログや契約書のように硬すぎて、お店のレジで使う会話としてはかなり不自然です。",
+          "ko": "\"executing a refund transaction\"은 시스템 문구나 공문서처럼 너무 딱딱해요. 실제 매장 계산대에서 쓰는 자연스러운 구어체와는 거리가 멀어요.",
+          "ne": "\"executing a refund transaction\" कुनै बैंकको सफ्टवेयर वा औपचारिक कागजको भाषाजस्तो यान्त्रिक सुनिन्छ। पसलको काउन्टरमा सामान्य कुराकानी गर्दा यस्तो भनिँदैन।",
+          "zh": "听起来太生硬机械，像系统提示或正式公文，不像平时在收银台跟店员聊天的自然口语。"
+        },
+        {
+          "en": "Friendly, relaxed, and right to the point—it directly answers the cashier's question and keeps the interaction warm with \"thanks.\"",
+          "ja": "気さくで自然、しかも簡潔です。店員さんの質問にまっすぐ答えつつ、最後の \"thanks\" で感じのいい印象を保てます。",
+          "ko": "친근하고 깔끔하게 핵심만 전하는 표현이에요. 직원의 질문에 정확히 답하면서도 끝에 \"thanks\"를 붙여 부드러운 분위기를 유지해 줘요.",
+          "ne": "यो एकदमै स्वाभाविक, सरल र मिजासिलो जवाफ हो। यसले क्यासियरको प्रश्नको सिधा उत्तर दिन्छ र अन्त्यको \"thanks\" ले कुराकानीलाई झनै विनम्र बनाउँछ।",
+          "zh": "轻松自然又干脆——直接回答了收银员的问题，结尾加一句 \"thanks\" 也让整个交流显得很友善。"
+        },
+        {
+          "en": "Mixes two unrelated scripts—an answer about why you're returning it and a QR drop-off check—before the cashier has even asked either one.",
+          "ja": "返品理由の説明とQR返品の梱包確認という別の場面のフレーズが混ざっていて、レジ係の質問とかみ合っていません。",
+          "ko": "반품 이유를 답하는 말과 QR 택배 반품 때 쓰는 말이 뒤섞여 있어요. 게다가 직원은 아직 그런 걸 묻지도 않아서 동문서답처럼 들려요.",
+          "ne": "यसमा दुईवटा नमिल्ने कुरा मिसिएका छन्—सामान किन फिर्ता गरेको भन्ने जवाफ र QR ड्रप-अफको बक्ससम्बन्धी कुरा, जुन क्यासियरले सोधेकै छैनन्।",
+          "zh": "把两个不相干的场景混在了一起——一个在解释退货原因，一个在问二维码退货要不要纸箱，而且收银员根本还没问这些。"
+        }
+      ]
     },
     {
       "id": "l51-q2",
@@ -2348,7 +2378,37 @@
         "ne": "सामानमा केही खराबी छैन र साइज मात्र नमिलेको हो भनेर सिधा भनिदिनुस्। स्टाफले यो प्रश्न तपाईंलाई दोष दिन होइन, सामान फेरि बेच्न राख्ने कि बिग्रेको भनेर छुट्ट्याउने भन्ने थाहा पाउन मात्र सोधेका हुन्।",
         "zh": "店员问这句只是为了确认商品有没有破损、能不能直接重新上架。如实告诉对方商品本身没问题、只是不合身就行，完全不需要愧疚道歉，更不能因为尺码不合适就标成瑕疵品。",
         "ko": "직원이 이렇게 묻는 건 제품에 하자가 있는지, 매대에 다시 진열해도 되는지 확인하려는 거예요. 파손이나 불량이 아니라 단순히 핏이 안 맞을 때는 \"Nothing wrong with it, it just didn't fit right\"이라고 편하게 알려 주면 돼요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Casual, clear, and helpful—it reassures the clerk the jacket isn't damaged so they know it can go right back on the sales floor.",
+          "ja": "さらっと自然で、店員さんにとっても助かる一言です。不良品ではないと明確に伝わるので、そのまま売り場に戻せるかすぐ判断してもらえます。",
+          "ko": "자연스럽고 깔끔한 대답이에요. 옷 자체에 하자가 없다는 걸 분명히 알려 줘서 직원이 매장에 다시 진열해도 되는지 바로 판단할 수 있게 도와줘요.",
+          "ne": "यो स्पष्ट, स्वाभाविक र सहयोगी जवाफ हो। यसले ज्याकेटमा कुनै खराबी नभएको प्रस्ट पार्छ, जसले गर्दा कर्मचारीले यसलाई फेरि बिक्रीमा राख्न मिल्छ कि मिल्दैन भनेर तुरुन्त थाहा पाउँछन्।",
+          "zh": "自然坦率又很体贴——明确告诉店员衣服本身没问题，方便他们直接重新上架。"
+        },
+        {
+          "en": "Way too apologetic and defensive—cashiers ask this routinely just to sort inventory, not to judge or scold you for making a return.",
+          "ja": "必要以上に恐縮しすぎています。店員さんは返品を責めているわけではなく、在庫に戻せるかどうか確認する決まり文句として聞いているだけです。",
+          "ko": "너무 과하게 사과하며 방어적으로 반응하는 느낌이에요. 직원은 반품을 탓하려는 게 아니라 재고 처리 기준을 확인하려고 늘 묻는 질문이거든요.",
+          "ne": "यहाँ अनावश्यक रूपमा धेरै माफी मागेजस्तो र डराएजस्तो सुनिन्छ। कर्मचारीले तपाईंलाई दोष दिन होइन, सामान ठिक छ कि छैन भनेर छुट्याउन मात्र यो प्रश्न सोधेका हुन्।",
+          "zh": "显得太紧张、太小心翼翼了——店员问这句话只是例行确认商品能不能二次上架，并不是在责怪你退货。"
+        },
+        {
+          "en": "Misuses \"defective\"—a personal fit issue isn't a product flaw, and marking a good jacket defective pulls sellable stock off the rack unnecessarily.",
+          "ja": "サイズが合わないのは不良品（\"defective\"）ではありません。問題のない商品を不良扱いにしてしまうと、お店の手間を増やしてしまいます。",
+          "ko": "\"defective\"(불량품)라는 표현이 잘못 쓰였어요. 체형에 안 맞는 건 제품 하자가 아닌데, 멀쩡한 옷을 불량 처리하게 만들면 매장에도 혼선을 주게 돼요.",
+          "ne": "यहाँ \"defective\" (बिग्रिएको) शब्दको गलत प्रयोग भएको छ। साइज नमिलेको कुरालाई सामानको खराबी भनिँदैन; यसो भन्दा राम्रो सामान अनावश्यक रूपमा बिग्रिएको सूचीमा पर्न सक्छ।",
+          "zh": "这里用错 \"defective\"（残次品）了——尺码不合不是质量问题，把好好的衣服标成次品会给店里添麻烦。"
+        },
+        {
+          "en": "Dodges the clerk's question completely—that line is for checking a return deadline upfront, not explaining why you're bringing the jacket back.",
+          "ja": "店員さんの質問に答えておらず、話がかみ合いません。それは返品期限内か最初に確認するときのフレーズです。",
+          "ko": "직원의 질문에 전혀 답하지 않고 다른 얘기를 꺼낸 셈이에요. 이 표현은 반품 기한이 지났는지 처음에 확인할 때 쓰는 말이에요.",
+          "ne": "यसले कर्मचारीको प्रश्नको उत्तर नै दिँदैन। यो वाक्य त रिटर्न गर्ने समयसीमा बाँकी छ कि छैन भनेर सुरुमै सोध्न प्रयोग हुन्छ, सामान किन फिर्ता गरेको बताउन होइन।",
+          "zh": "完全答非所问——这句话是用来一开始确认还在不在退货期内的，而不是回答店员关于商品状况的问题。"
+        }
+      ]
     },
     {
       "id": "l51-q3",
@@ -2372,7 +2432,37 @@
         "ne": "उही सामानको अर्को साइज त्यही मूल्यमा तुरुन्तै साट्नुपर्दा \"even exchange\" माग्नुस्। यसो भन्दा क्यासियरले कार्ड रिफन्डको लामो प्रक्रियामा नगई सिधै साइज साटिदिन्छन्।",
         "zh": "提到 \"even exchange\"，收银员一听就明白你要把同款商品按原成交价直接换尺码，不用先退款再重新刷卡，省去等退款到账的麻烦。",
         "ko": "\"even exchange\"라고 하면 같은 가격의 동일 상품을 다른 사이즈로 바로 교환하고 싶다는 뜻이 정확히 전달돼요. 환불 후 재결제하는 번거로움 없이 계산대에서 한 번에 처리할 수 있어요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Wrong setting—a \"drop-off receipt\" is what you ask for when leaving an online return parcel at a shipping counter, not when swapping sizes in a store.",
+          "ja": "場面が違います。\"drop-off receipt\" は配送カウンターにネット通販の返品荷物を預けるときの控えであり、店頭でのサイズ交換には使いません。",
+          "ko": "상황이 맞지 않아요. \"drop-off receipt\"는 온라인 반품 택배를 카운터에 맡길 때 받는 접수증이지, 오프라인 매장에서 사이즈를 교환할 때 쓰는 말이 아니에요.",
+          "ne": "यो गलत सन्दर्भको वाक्य हो। \"drop-off receipt\" अनलाइन अर्डरको प्याकेज कुरियर काउन्टरमा बुझाउँदा मागिन्छ, पसलमा लुगाको साइज साट्दा होइन।",
+          "zh": "用错场合了——\"drop-off receipt\" 是在快递柜台寄回网购退货时要的寄件回执，不是在门店换尺码时说的。"
+        },
+        {
+          "en": "Mixes up two different refund concepts—store credit is issued right away, while 3–5 business days applies to card refunds—and you actually want a direct size swap anyway.",
+          "ja": "2つの仕組みが混同されています。ストアクレジットは即時発行で、数営業日かかるのはカード返金の話ですし、そもそも今回はサイズ交換が目当てです。",
+          "ko": "두 가지 개념이 뒤섞였어요. 스토어 크레딧은 바로 지급되고, 며칠씩 걸리는 건 카드 환불 얘기예요. 게다가 지금은 적립금이 아니라 바로 사이즈를 바꾸려는 상황이에요.",
+          "ne": "यसमा दुई फरक कुरा मिसिएका छन्—स्टोर क्रेडिट तुरुन्तै पाइन्छ र तीन कार्यदिनको कुरा कार्ड रिफन्डमा लागू हुन्छ। अनि यहाँ तपाईंलाई क्रेडिट होइन, सिधै साइज साट्नु छ।",
+          "zh": "把两个概念混在一起了——店内抵用金是当场给的，3到5个工作日是退回银行卡的时间，而且你本来是想直接换尺码。"
+        },
+        {
+          "en": "Sounds stiff and non-idiomatic—nobody talks about \"banking delay\" at a clothing register when there's a much simpler retail term for it.",
+          "ja": "「without banking delay」は直訳っぽくて硬く、洋服のレジでネイティブが使う自然な言い回しではありません。",
+          "ko": "\"without banking delay\"는 직역한 것처럼 부자연스럽고 딱딱해요. 옷 가게 계산대에서는 훨씬 간단하고 익숙한 매장 표현을 써요.",
+          "ne": "\"without banking delay\" अलि अप्ठ्यारो र अनौठो सुनिन्छ। लुगा पसलको काउन्टरमा सिधा साइज साट्न यति घुमाउरो भाषा बोलिँदैन।",
+          "zh": "听起来生硬又不地道——在服装店收银台没人会说 \"without banking delay\"，英语里有现成又顺口的说法。"
+        },
+        {
+          "en": "Spot-on retail English—\"even exchange\" immediately tells the cashier it's the exact same item at the same price, so they can swap it on the spot.",
+          "ja": "まさに現地のお店でよく使う表現です。\"even exchange\" と言うだけで、同額の同じ商品のサイズ交換だとレジ係に一発で伝わります。",
+          "ko": "실제 매장에서 딱 쓰는 자연스러운 표현이에요. \"even exchange\"라고 하면 같은 상품, 같은 가격으로 바로 사이즈만 바꾼다는 뜻이 직원에게 단번에 전해져요.",
+          "ne": "पसलमा प्रयोग हुने यो एकदमै सटिक र स्वाभाविक अंग्रेजी हो। \"even exchange\" भन्दा क्यासियरले उही सामान र उही मूल्यको साइज तुरुन्त साट्ने हो भनेर एकैचोटि बुझ्छन्।",
+          "zh": "非常地道的购物用语——说 \"even exchange\" 店员一听就知道是同款同价直接换码，不用走退款流程。"
+        }
+      ]
     },
     {
       "id": "l51-q4",
@@ -2396,7 +2486,37 @@
         "ne": "बक्सबिनै QR कोडबाट सामान फिर्ता गर्दा फोन देखाउँदै \"no box needed, right?\" भनेर एकचोटि पक्का गरिदिनुस्। अनलाइन रिटर्नमा यो सबैभन्दा धेरै चल्ने र छोटो तरिका हो।",
         "zh": "出示手机上的二维码，再顺便确认一句 \"no box needed, right?\"，就是免箱扫码寄退的标准开场，干脆明了。",
         "ko": "박스 없이 접수하는 QR 반품일 때는 휴대폰 화면을 보여 주면서 \"no box needed, right?\"라고 한 번 더 확인하는 흐름이 가장 많이 쓰여요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Wrong counter—shipping clerks at UPS only scan and pack your return; they don't handle product damage reports for the store you bought from.",
+          "ja": "伝える相手が違います。配送カウンターのスタッフは荷物の受付と梱包をするだけで、商品の破損対応をするわけではありません。",
+          "ko": "말할 대상이 잘못됐어요. UPS 카운터 직원은 반품 택배를 스캔하고 접수할 뿐, 상품 불량이나 파손 처리를 담당하지 않아요.",
+          "ne": "यो कुरा यहाँ भन्नु मिल्दैन। UPS का कर्मचारीले सामान स्क्यान गरेर पठाउने काम मात्र गर्छन्, सामान बिग्रिएको गुनासो उनीहरूले हेर्दैनन्।",
+          "zh": "说错对象了——UPS 柜台人员只负责扫码收件和打包，不处理商品破损等售后问题。"
+        },
+        {
+          "en": "Smooth, natural, and practical—it directly answers the clerk's question and casually confirms the box-free drop-off rule in one quick line.",
+          "ja": "質問にきちんと答えつつ、「箱は不要ですよね？」と軽く確認までできる、とても自然で手慣れた言い方です。",
+          "ko": "직원의 질문에 바로 답하면서 박스가 필요 없는지까지 자연스럽게 확인하는 아주 깔끔한 표현이에요.",
+          "ne": "यो एकदमै छरितो र स्वाभाविक जवाफ हो। यसले कर्मचारीको प्रश्नको सिधा उत्तर दिन्छ र बक्स चाहिँदैन नि भनेर पनि सहजै पक्का गर्छ।",
+          "zh": "自然流畅又很实用——既直接回答了店员的问题，又顺口确认了不用自己装箱的规定。"
+        },
+        {
+          "en": "Wrong speaker and wrong topic—that's something a store cashier tells you about refund timing, not how you answer a shipping clerk asking about your label.",
+          "ja": "立場も話題もずれています。それはお店のレジ係が返金先を案内するときのセリフであって、配送カウンターの質問への答えではありません。",
+          "ko": "말하는 입장도 주제도 어긋나요. 이건 매장 직원이 환불 방식을 안내할 때 하는 말이지, 택배 카운터에서 라벨 여부를 묻는 질문에 할 답이 아니에요.",
+          "ne": "यो बोल्ने मान्छे र विषय दुवै मिल्दैन। यो त पसलको क्यासियरले तपाईंलाई पैसा फिर्ता हुने तरिका बताउँदा भन्ने कुरा हो, कुरियर काउन्टरमा दिने जवाफ होइन।",
+          "zh": "角色和话题都不对——这通常是门店收银员向你说明退款方式时说的话，而不是在快递柜台回答扫码还是贴单的问题。"
+        },
+        {
+          "en": "Wrong situation—that's for asking for store credit at a retail register; at a package drop-off counter, the clerk just needs your QR code or shipping label.",
+          "ja": "店頭レジでレシートなしの返品をするときのセリフです。配送カウンターでは購入証明ではなく、QRコードか発送ラベルの有無を聞かれています。",
+          "ko": "이건 매장에서 영수증 없는 선물을 반품할 때 쓰는 말이에요. 택배 접수 카운터에서는 QR 코드나 운송장 라벨이 있는지만 알려 주면 돼요.",
+          "ne": "यो पसलको काउन्टरमा रसिद नभएको उपहार साट्दा भन्ने कुरा हो। प्याकेज ड्रप-अफ काउन्टरमा कर्मचारीलाई तपाईंको QR कोड वा सिपिङ लेबल मात्र चाहिन्छ।",
+          "zh": "用错场景了——这是在实体店收银台无小票退礼物时说的；快递柜台只需要知道你是扫二维码还是已经贴好面单。"
+        }
+      ]
     },
     {
       "id": "l51-q5",
@@ -2420,7 +2540,307 @@
         "ne": "हिँड्नुअघि \"could I grab a drop-off receipt?\" भनेर प्रिन्टेड स्लिप माग्नुस्। प्याकेज बाटोमा ढिला भयो वा हरायो भने यही ट्र्याकिङ रसिदले तपाईंको रिफन्ड जोगाउँछ।",
         "zh": "礼貌问一句 \"could I grab a drop-off receipt?\"，就能拿到带物流单号的纸质扫描凭证；万一包裹在运输途中延误或丢失，这张单据就是你申请退款的保障。",
         "ko": "\"could I grab a drop-off receipt?\"라고 요청하면 배송 지연이나 분실에 대비해 운송장 번호가 찍힌 영수증을 챙길 수 있어요. 반품 환불이 완료될 때까지 꼭 보관해 두세요."
-      }
+      },
+      "optionExplanations": [
+        {
+          "en": "Wrong place and wrong question—the shipping clerk doesn't track the retailer's return deadline, and asking this won't get you proof of drop-off.",
+          "ja": "聞く相手も内容も違います。配送スタッフはお店の返品期限までは把握していませんし、預けた証明をもらう依頼にもなっていません。",
+          "ko": "장소도 질문 내용도 맞지 않아요. 택배 직원은 쇼핑몰의 반품 기한을 알 수 없고, 이 말로는 접수 증빙을 달라는 뜻도 전해지지 않아요.",
+          "ne": "यहाँ ठाउँ र प्रश्न दुवै मिलेन। कुरियर काउन्टरका कर्मचारीलाई पसलको रिटर्न समयसीमा थाहा हुँदैन, र यसले प्याकेज बुझाएको प्रमाण पनि दिँदैन।",
+          "zh": "问错地方也问错重点了——快递柜台不管商家的退货期限，而且这样问也拿不到寄件凭证。"
+        },
+        {
+          "en": "Shipping counters only forward your parcel back to the seller—they can't process refunds or issue store credit themselves.",
+          "ja": "配送カウンターは荷物を発送元へ送るだけで、返金やストアクレジットの発行はできません。",
+          "ko": "택배 카운터는 물건을 판매처로 보내 주는 곳일 뿐, 직접 환불을 해 주거나 스토어 크레딧을 발급해 주지 않아요.",
+          "ne": "कुरियर काउन्टरले तपाईंको प्याकेज विक्रेताकहाँ पठाउने काम मात्र गर्छ; उनीहरूले आफैँ रिफन्ड वा स्टोर क्रेडिट दिन सक्दैनन्।",
+          "zh": "快递柜台只负责把包裹寄回给商家，本身没法办理退款或发放店内抵用金。"
+        },
+        {
+          "en": "Polite, clear, and savvy—it lets the clerk know the box is ready to scan right away and secures a printed tracking receipt in case the parcel gets delayed.",
+          "ja": "丁寧かつ要領のいい一言です。梱包とラベル貼りが済んでいると伝えつつ、追跡用の控え（\"drop-off receipt\"）もしっかりお願いできます。",
+          "ko": "정중하면서도 아주 실용적인 표현이에요. 박스가 바로 스캔할 수 있게 준비됐다고 알려 주면서, 혹시 모를 배송 지연에 대비해 접수 영수증까지 자연스럽게 챙길 수 있어요.",
+          "ne": "यो विनम्र, स्पष्ट र चलाख तरिका हो। यसले बक्स स्क्यान गर्न तयार छ भनेर जनाउँछ र प्याकेज ढिला वा हराएमा प्रमाणका लागि प्रिन्ट गरिएको ड्रप-अफ रसिद पनि माग्छ।",
+          "zh": "礼貌又利落——先说明箱子已经封好贴好单可以直接扫，再顺手要张寄件回执，万一包裹延误也有凭证。"
+        },
+        {
+          "en": "Sounds abrupt (\"Give me\") and oddly literal (\"paper proof of box scanning\")—native speakers simply ask for a \"drop-off receipt.\"",
+          "ja": "「Give me」と命令調できつく響くうえ、「paper proof of box scanning」も不自然な直訳です。英語ではシンプルに \"drop-off receipt\" と言います。",
+          "ko": "\"Give me\"로 시작해 명령조처럼 들리고, \"paper proof of box scanning\"도 어색한 직역이에요. 실제 영어에서는 간단히 \"drop-off receipt\"라고 해요.",
+          "ne": "\"Give me\" भन्दा आदेश दिएजस्तो रुखो सुनिन्छ, अनि \"paper proof of box scanning\" पनि अस्वाभाविक अनुवादजस्तो लाग्छ। सहज अंग्रेजीमा यसलाई \"drop-off receipt\" भनिन्छ।",
+          "zh": "既显得生硬（\"Give me\" 像命令），措辞又太直译（\"paper proof of box scanning\"），地道说法直接用 \"drop-off receipt\" 就行。"
+        }
+      ]
+    },
+    {
+      "id": "l51-q6",
+      "prompt": {
+        "en": "You bought a hoodie nearly a month ago and never wore it outside. You walk up to the customer service desk with the bag and receipt, unsure if it's already too late to bring it back. What do you ask the clerk first?",
+        "ja": "1か月近く前に買ったパーカーを外で一度も着ないまま、袋とレシートを持ってサービスカウンターに来ました。もう返品期限を過ぎていないか不安です。まず店員さんにどう聞きますか？",
+        "ko": "거의 한 달 전에 산 후드티를 밖에서 한 번도 입지 않았어요. 쇼핑백과 영수증을 들고 고객 서비스 데스크에 왔는데, 이미 반품하기엔 늦었을지 걱정돼요. 직원에게 먼저 뭐라고 물어볼까요?",
+        "ne": "तपाईंले झन्डै एक महिनाअघि किनेको हुडी एकपटक पनि बाहिर लगाउनुभएको छैन। अब झोला र रसिद बोकेर कस्टमर सर्भिस डेस्कमा पुग्नुभयो, तर फिर्ता गर्न ढिला भइसक्यो कि भन्ने शंका छ। कर्मचारीलाई सुरुमा के सोध्नुहुन्छ?",
+        "zh": "你快一个月前买了一件卫衣，一次都没穿出门。你拎着袋子拿着小票走到客服台，不太确定现在退货是不是已经太晚了。你会先怎么问店员？"
+      },
+      "options": [
+        "Can I do an even exchange for a medium?",
+        "Am I still within the return window?",
+        "Has my returning deadline already finished?",
+        "The zipper was already broken when I opened it."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Am I still within the return window?\" is the everyday retail phrase for checking whether your return deadline hasn't passed yet.",
+        "ja": "\"Am I still within the return window?\" は、まだ返品期限内かどうかをスマートに確認するときの定番表現です。",
+        "ko": "\"Am I still within the return window?\"는 아직 반품 가능 기간 안에 있는지 확인할 때 가장 자연스럽게 쓰는 매장 표현이에요.",
+        "ne": "\"Am I still within the return window?\" फिर्ता गर्ने समयसीमा अझै बाँकी छ कि छैन भनेर सोध्ने पसलको स्वाभाविक र प्रचलित अंग्रेजी हो।",
+        "zh": "\"Am I still within the return window?\" 是确认自己还在不在退货期限内最地道、最常用的问法。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Wrong goal—you're trying to check if you're still eligible to return the hoodie, not asking to swap it for another size.",
+          "ja": "目的が違います。今回は別のサイズに交換したいのではなく、まだ返品できる期間内かを確認したい場面です。",
+          "ko": "목적이 달라요. 지금은 다른 사이즈로 교환하려는 게 아니라, 아직 반품이 가능한 기간인지 먼저 확인해야 하는 상황이에요.",
+          "ne": "यहाँ तपाईंको उद्देश्य फरक छ—तपाईं अर्को साइज साट्न होइन, हुडी फिर्ता गर्न मिल्ने समय बाँकी छ कि छैन भनेर बुझ्न खोज्दै हुनुहुन्छ।",
+          "zh": "目的不对——你现在是想确认还能不能退货，而不是要换一个尺码。"
+        },
+        {
+          "en": "Concise and completely natural—\"return window\" is the standard phrase store staff expect when you're checking a deadline.",
+          "ja": "簡潔でとても自然な表現です。返品期限を確かめるときは \"return window\" を使うと店員さんにも一発で伝わります。",
+          "ko": "간결하고 정말 자연스러워요. 반품 기한을 물어볼 때 \"return window\"라고 하면 매장 직원도 바로 알아들어요.",
+          "ne": "छोटो, सटिक र एकदमै स्वाभाविक छ—समयसीमा बुझ्न \"return window\" भन्दा स्टोरका कर्मचारीले तुरुन्तै बुझ्छन्।",
+          "zh": "简短又地道——\"return window\" 就是店员最常听、也最容易秒懂的“退货期限”说法。"
+        },
+        {
+          "en": "Sounds translated and clunky—native speakers don't say a \"returning deadline\" has \"finished\"; they ask if they're \"within the return window.\"",
+          "ja": "直訳っぽく不自然に響きます。英語で \"returning deadline\" が \"finished\" とは言わず、\"within the return window\" を使うのが自然です。",
+          "ko": "직역한 것처럼 다소 어색해요. 영어에서는 \"returning deadline\"이 \"finished\"됐다고 하지 않고 \"within the return window\"라고 물어요.",
+          "ne": "यो अलि अनुवाद गरेजस्तो र अप्ठ्यारो सुनिन्छ। स्वाभाविक अंग्रेजीमा \"returning deadline\" \"finished\" भयो भनिँदैन, बरु \"within the return window\" सोधिन्छ।",
+          "zh": "听起来有点中式直译——英语里一般不说 \"returning deadline finished\"，更自然的说法是 \"within the return window\"。"
+        },
+        {
+          "en": "Misleading here—there's nothing defective about the hoodie, and this doesn't answer whether you're still on time to return it.",
+          "ja": "事実と違いますし、期限の確認にもなっていません。不良品の報告をする場面ではないので、話がずれてしまいます。",
+          "ko": "상황과 맞지 않아요. 후드티에 하자가 있는 것도 아니고, 아직 반품 기한이 남았는지 확인하는 질문도 아니에요.",
+          "ne": "यो यहाँ मिल्दैन—हुडी बिग्रिएको छैन, र यसले रिटर्न गर्ने समय बाँकी छ कि छैन भन्ने तपाईंको मुख्य प्रश्न पनि सोध्दैन।",
+          "zh": "这和实际情况不符——卫衣并没有坏，而且这句话也没帮你确认还在不在退货期内。"
+        }
+      ]
+    },
+    {
+      "id": "l51-q7",
+      "prompt": {
+        "en": "You ordered a glass food container online, and as soon as you unboxed it at home, you saw a split running right across the top cover. At the store's return counter, the clerk asks, \"Was anything wrong with it, or did you just change your mind?\" How do you reply?",
+        "ja": "ネットで買ったガラスの保存容器を家で開けたところ、上ぶたにひびが入っていました。店舗の返品カウンターで店員さんに「商品に問題がありましたか？それとも気が変わりましたか？」と聞かれたら、どう答えますか？",
+        "ko": "온라인으로 주문한 유리 밀폐용기를 집에서 열어 보니 윗부분 덮개에 금이 가 있었어요. 매장 반품 카운터에서 직원이 \"Was anything wrong with it, or did you just change your mind?\"라고 물으면 어떻게 답할까요?",
+        "ne": "तपाईंले अनलाइनबाट अर्डर गरेको सिसाको फुड कन्टेनर घरमा खोल्नासाथ त्यसको माथिल्लो बिर्को चर्किएको देख्नुभयो। स्टोरको रिटर्न काउन्टरमा कर्मचारीले सोधे, \"Was anything wrong with it, or did you just change your mind?\" अब तपाईं कसरी जवाफ दिनुहुन्छ?",
+        "zh": "你在网上买了一个玻璃保鲜盒，回家刚拆开就发现顶部的盖子裂开了一条缝。在门店退货柜台，店员问你：“是商品有什么问题，还是只是改变主意了？”你会怎么回答？"
+      },
+      "options": [
+        "Nothing wrong with it, it just didn't fit right.",
+        "I have the emailed receipt right here.",
+        "The product arrived in defective condition upon opening.",
+        "Actually, I opened the box and the lid was cracked."
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "en": "Saying \"Actually, I opened the box and the lid was cracked\" reports the damage calmly and clearly so the clerk knows to tag it as defective instead of restocking it.",
+        "ja": "\"Actually, I opened the box and the lid was cracked.\" と落ち着いて事実を伝えれば、店員さんも再販せず不良品として適切に処理できます。",
+        "ko": "\"Actually, I opened the box and the lid was cracked.\"처럼 차분하고 명확하게 말하면, 직원이 재진열하지 않고 파손 상품으로 정확히 처리할 수 있어요.",
+        "ne": "\"Actually, I opened the box and the lid was cracked.\" भन्दा सामानमा भएको क्षति शान्त र स्पष्ट रूपमा बताउन सकिन्छ, जसले गर्दा कर्मचारीले यसलाई फेरि बिक्रीमा नराखी बिग्रिएको सूचीमा छुट्याउँछन्।",
+        "zh": "说 \"Actually, I opened the box and the lid was cracked.\" 既礼貌平和又把问题说清楚了，方便店员直接按破损件处理，不会误放回货架。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Inaccurate and risky—telling the clerk nothing is wrong could send a cracked container straight back onto the shelf for the next shopper.",
+          "ja": "事実と逆になってしまいます。「問題ない」と言うと、ひびの入った容器がそのまま売り場に戻されてしまう恐れがあります。",
+          "ko": "사실과 달라요. 문제가 없다고 말하면 금이 간 용기가 그대로 매장에 다시 진열될 수 있어요.",
+          "ne": "यो गलत जानकारी हो—केही खराबी छैन भन्नुभयो भने चर्किएको कन्टेनर फेरि बिक्रीको सेल्फमा पर्न सक्छ।",
+          "zh": "跟事实相反——说商品没问题，可能会导致这个裂了盖子的盒子被重新上架卖给下一个人。"
+        },
+        {
+          "en": "Misses the clerk's cue—they specifically asked whether the item is damaged so they can process it properly before looking at your receipt.",
+          "ja": "店員さんの質問を聞き流した形になります。まずは破損品かどうかを答えてから、レシートを出す流れが自然です。",
+          "ko": "직원의 질문을 놓친 대답이에요. 영수증을 보여 주기 전에 상품에 이상이 있는지부터 답해 줘야 흐름이 자연스러워요.",
+          "ne": "यसले कर्मचारीको प्रश्नको सिधा उत्तर दिँदैन। रसिद हेर्नुअघि सामानमा खराबी छ कि छैन भनेर उनीहरूले जान्न चाहेका हुन्।",
+          "zh": "没接住店员的问题——人家先问的是商品有没有损坏，答完这个问题再出示电子小票才顺畅。"
+        },
+        {
+          "en": "Too stiff and written—it sounds like an insurance claim or email form rather than relaxed everyday conversation at a store counter.",
+          "ja": "「in defective condition upon opening」は書き言葉っぽく硬すぎて、レジでの気軽な会話というよりクレーム申請書のように聞こえます。",
+          "ko": "너무 딱딱한 문어체예요. 매장 카운터에서 나누는 자연스러운 대화보다는 고객센터 서면 접수 문구처럼 들려요.",
+          "ne": "यो धेरै औपचारिक र किताबी सुनिन्छ। पसलको काउन्टरमा गरिने सहज कुराकानीभन्दा कुनै निवेदन वा इमेलको भाषाजस्तो लाग्छ।",
+          "zh": "书面语太重，听起来像售后申诉表格或客服邮件，不像在柜台面对面说话那么自然。"
+        },
+        {
+          "en": "Matter-of-fact and natural—opening with \"Actually\" gently flags the issue without sounding annoyed or accusatory.",
+          "ja": "感情的にならず、事実をわかりやすく伝えられる自然な言い方です。冒頭の \"Actually\" で角を立てずに破損を知らせられます。",
+          "ko": "담백하고 자연스러워요. \"Actually\"로 부드럽게 말을 꺼내서 화내거나 따지는 느낌 없이 파손 사실을 깔끔하게 전달해요.",
+          "ne": "स्पष्ट र एकदमै स्वाभाविक छ—सुरुमा \"Actually\" राख्दा रिसाएजस्तो वा दोष लगाएजस्तो नसुनिई समस्या सजिलै भन्न सकिन्छ।",
+          "zh": "平和客观又自然——用 \"Actually\" 开头能委婉带出问题，听起来完全不带指责语气。"
+        }
+      ]
+    },
+    {
+      "id": "l51-q8",
+      "prompt": {
+        "en": "Your aunt gave you a scarf for your birthday with the tags still on, though she forgot to tuck a gift slip inside the bag. At the register, the cashier asks, \"Do you have the receipt or the card you paid with?\" What do you say?",
+        "ja": "叔母から誕生日にもらったスカーフにはタグがついたままですが、ギフトレシートが入っていませんでした。レジで「レシートか、お支払いに使ったカードはお持ちですか？」と聞かれたら、どう答えますか？",
+        "ko": "이모가 생일 선물로 주신 스카프에 택은 그대로 붙어 있는데, 선물용 영수증이 빠져 있었어요. 계산대에서 직원이 \"Do you have the receipt or the card you paid with?\"라고 물으면 뭐라고 말할까요?",
+        "ne": "तपाईंकी फुपूले जन्मदिनमा दिनुभएको स्कार्फमा ट्याग अझै छ, तर उहाँले झोलाभित्र गिफ्ट स्लिप राख्न बिर्सनुभएछ। काउन्टरमा क्यासियरले सोधे, \"Do you have the receipt or the card you paid with?\" तपाईं के भन्नुहुन्छ?",
+        "zh": "姑姑送了你一条生日围巾，吊牌还在，但她忘了把礼品小票放进袋子里。在收银台，店员问：“您有购物小票或当时付款的银行卡吗？”你会怎么说？"
+      },
+      "options": [
+        "It was a gift without a receipt - can I do store credit?",
+        "Awesome, back on the original card works great. Thank you!",
+        "I don't have proof of purchase, so just give me cash back.",
+        "Am I still within the return window?"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Explaining it was a gift and politely asking \"can I do store credit?\" shows you know how no-receipt returns usually work and makes things easy for the cashier.",
+        "ja": "レシートのないプレゼントだと素直に伝え、「ストアクレジットにできますか？」と丁寧に聞くと、店のルールをわかっている印象になり手続きもスムーズです。",
+        "ko": "영수증이 없는 선물이라고 솔직히 말하면서 \"can I do store credit?\"이라고 정중히 물으면, 매장 규정을 잘 이해하고 있다는 인상을 주며 처리도 수월해져요.",
+        "ne": "रसिद नभएको उपहार हो भनेर प्रस्ट भन्नु र विनम्रतापूर्वक \"can I do store credit?\" सोध्नुले तपाईंलाई पसलको नियम थाहा छ भन्ने देखाउँछ र क्यासियरलाई पनि काम गर्न सजिलो हुन्छ।",
+        "zh": "直接说明是没有小票的礼物，再礼貌询问能不能换 \"store credit\"，既显得懂行，也能让收银员好办很多。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Clear, polite, and realistic—asking for store credit is the standard move when you don't have proof of purchase for a gift.",
+          "ja": "わかりやすくて丁寧、しかも現実的です。レシートなしのギフト返品ではストアクレジットをお願いするのが一番スマートな進め方です。",
+          "ko": "명확하고 정중하면서 현실적인 요청이에요. 영수증 없는 선물을 반품할 때 스토어 크레딧을 문의하는 게 가장 자연스러운 대응이에요.",
+          "ne": "स्पष्ट, विनम्र र व्यावहारिक छ—उपहारको रसिद नभएको बेला स्टोर क्रेडिट माग्नु नै सबैभन्दा सही तरिका हो।",
+          "zh": "清楚、礼貌又现实——没有小票退礼物时，主动问能不能退成店内抵用金是最稳妥的做法。"
+        },
+        {
+          "en": "Doesn't fit the situation—hearing \"card\" might tempt you to say this, but you didn't buy the scarf yourself and have neither the receipt nor the original card.",
+          "ja": "状況とかみ合っていません。「card」という言葉に反応して選びたくなりますが、自分で買ったわけではないので元のカードには返金できません。",
+          "ko": "상황과 맞지 않아요. 직원이 \"card\"라고 해서 무심코 고르기 쉽지만, 직접 산 게 아니라서 원래 결제 카드로 환불받을 수 없어요.",
+          "ne": "यो परिस्थितिमा मिल्दैन—क्यासियरले \"card\" भनेको सुनेर यो भन्न मन लाग्न सक्छ, तर यो तपाईंले आफैँ किनेको होइन र तपाईंसँग मूल कार्ड वा रसिद छैन।",
+          "zh": "不符合现状——听到 \"card\" 可能会下意识想这么接，但这不是你自己买的，既没有小票也没有原付款卡。"
+        },
+        {
+          "en": "Too pushy and unrealistic—demanding cash without a receipt puts the cashier in an awkward spot since most stores only offer store credit.",
+          "ja": "強引すぎて現実的ではありません。レシートなしで現金返金を迫ると、ルール上対応できないレジ係を困らせてしまいます。",
+          "ko": "너무 강압적이고 현실성도 떨어져요. 영수증 없이 현금 환불을 요구하면 대부분 스토어 크레딧만 가능한 매장 규정상 직원을 곤란하게 만들어요.",
+          "ne": "यो अलि हठी र अव्यावहारिक सुनिन्छ। रसिदबिना सिधै नगद माग्दा क्यासियरलाई असहज हुन्छ, किनभने धेरैजसो पसलले स्टोर क्रेडिट मात्र दिन्छन्।",
+          "zh": "语气太强硬也不现实——没小票还要求直接退现金，会让只能按店规给抵用金的收银员很为难。"
+        },
+        {
+          "en": "Dodges the cashier's question—they need to know whether you have a receipt or payment card first, and without either, they can't even check the purchase date.",
+          "ja": "レジ係の質問に答えていません。そもそもレシートや購入履歴がなければ、返品期限内かどうかも確認できません。",
+          "ko": "직원의 질문에 답하지 않고 빗겨간 말이에요. 영수증이나 결제 카드가 없으면 애초에 구매 날짜나 반품 기한도 확인할 수 없어요.",
+          "ne": "यसले क्यासियरको प्रश्नलाई टारेजस्तो देखिन्छ। पहिले रसिद वा कार्ड छ कि छैन भन्नुपर्छ; ती नभई किनेको मिति पनि जाँच्न मिल्दैन।",
+          "zh": "避开了收银员的问题——没有小票或付款卡，店员根本没法查购买日期，更谈不上核对退货期。"
+        }
+      ]
+    },
+    {
+      "id": "l51-q9",
+      "prompt": {
+        "en": "You're returning a desk lamp and a pair of headphones from two different online orders at a drop-off counter. Neither item is in a shipping box, and each order has its own mobile scan code. How do you hand them over so the clerk doesn't mix them up?",
+        "ja": "別々のネット注文で買ったデスクライトとヘッドホンを、配送カウンターに返品しに来ました。どちらも箱なしで、スマホには注文ごとのコードが2つあります。店員さんが取り違えないように、どう渡しますか？",
+        "ko": "서로 다른 온라인 주문으로 산 스탠드와 헤드폰을 반품 접수 카운터에 맡기려 해요. 둘 다 박스 없이 가져왔고, 휴대폰에 주문별 스캔 코드가 따로 있어요. 직원이 헷갈리지 않게 어떻게 건네며 말할까요?",
+        "ne": "तपाईं दुई फरक अनलाइन अर्डरका डेस्क ल्याम्प र हेडफोन फिर्ता गर्न ड्रप-अफ काउन्टरमा पुग्नुभएको छ। दुवै सामान बक्सबिना छन् र प्रत्येक अर्डरको मोबाइलमा छुट्टाछुट्टै स्क्यान कोड छ। कर्मचारीले नझुक्किऊन् भनेर कसरी दिनुहुन्छ?",
+        "zh": "你在退货寄件柜台要退两笔不同网购订单里的台灯和耳机。两样东西都没装箱，手机里各有一个对应的扫码码。递给店员时怎么说才不容易弄混？"
+      },
+      "options": [
+        "Hey! Just dropping off an Amazon return - here's my QR code.",
+        "This one's already taped and labeled, could I grab a drop-off receipt?",
+        "I have two separate QR codes - this item goes with this first code.",
+        "Please connect these two products to their different phone barcodes carefully."
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Pairing each item out loud with \"this item goes with this first code\" prevents label mix-ups, which can otherwise stall or cancel your online refund.",
+        "ja": "「this item goes with this first code」と1つずつ声に出して組み合わせを伝えると、ラベルの取り違えによる返金トラブルを防げます。",
+        "ko": "\"this item goes with this first code\"처럼 물건과 코드를 하나씩 짝지어 말해 주면 라벨이 뒤바뀌어 환불이 지연되는 사고를 막을 수 있어요.",
+        "ne": "\"this item goes with this first code\" भनेर प्रत्येक सामान र कोड स्पष्ट छुट्ट्याइदिँदा लेबल साटिने गल्ती हुँदैन र अनलाइन रिफन्ड पनि अड्किँदैन।",
+        "zh": "当面说清 \"this item goes with this first code\" 一一对应，可以避免店员贴错面单，防止后续退款延误或出问题。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Makes it sound like a single return with one code—handing over two items with that line can easily cause the clerk to pair them wrong.",
+          "ja": "返品が1つだけのように聞こえてしまいます。2つの別注文をそのまま渡すと、コードと商品が入れ違ってしまうリスクがあります。",
+          "ko": "반품이 하나뿐인 것처럼 들려요. 주문이 두 개인데 이렇게 말하고 건네면 직원이 코드와 물건을 잘못 짝지을 위험이 커요.",
+          "ne": "यसले एउटै मात्र रिटर्न र एउटै कोड भएजस्तो जनाउँछ। दुईवटा सामान दिँदा यसो भन्नुभयो भने कर्मचारी झुक्किन सक्छन्।",
+          "zh": "听起来像只有一单退货和一个二维码——其实有两笔不同订单，这样说很容易让店员扫混。"
+        },
+        {
+          "en": "Doesn't match what you're holding—neither item is boxed, taped, or pre-labeled yet, so the clerk needs to scan each mobile code first.",
+          "ja": "荷物の状態と合っていません。どちらもまだ箱詰めもラベル貼りもしていないので、まずは2つのコードを正しくスキャンしてもらう必要があります。",
+          "ko": "지금 가져온 물건 상태와 맞지 않아요. 둘 다 포장도 라벨도 안 붙은 상태라 먼저 각각의 모바일 코드를 스캔해야 해요.",
+          "ne": "यो तपाईंको सामानको अवस्थासँग मिल्दैन—दुवै सामानमा न त टेप लगाइएको छ न लेबल नै; पहिले दुवै मोबाइल कोड स्क्यान गर्नुपर्छ।",
+          "zh": "和手里的东西对不上——两件商品都没装箱、没封口、没贴单，需要先分别扫手机上的码。"
+        },
+        {
+          "en": "Super clear and organized—flagging two separate codes right away and matching them one by one makes the clerk's job effortless.",
+          "ja": "とても明確で親切な伝え方です。最初にコードが2つあると知らせて1つずつ対応づければ、店員さんも迷わず処理できます。",
+          "ko": "아주 명확하고 체계적이에요. 코드가 두 개라고 먼저 알려 주고 하나씩 짝을 짚어 주면 직원도 실수 없이 편하게 처리할 수 있어요.",
+          "ne": "एकदमै स्पष्ट र व्यवस्थित तरिका हो—सुरुमै दुईवटा छुट्टाछुट्टै कोड छन् भनेर एक-एक गरी मिलाइदिँदा कर्मचारीलाई काम गर्न सजिलो हुन्छ।",
+          "zh": "条理清晰又省心——一上来先提醒有两个单独的码，再一件件指明对应关系，店员处理起来一目了然。"
+        },
+        {
+          "en": "Wordy and a little bossy—\"connect these products\" sounds clunky, and telling the clerk to do it \"carefully\" can come across like you expect them to mess up.",
+          "ja": "言い回しがぎこちないうえ、最後に \"carefully\" をつけると「間違えないでくださいね」と少し上から目線に聞こえることがあります。",
+          "ko": "표현이 어색하고 살짝 잔소리처럼 들려요. \"connect these products\"도 부자연스럽고, \"carefully\"를 붙이면 직원을 못 믿는 듯한 인상을 줄 수 있어요.",
+          "ne": "यो अलि लामो र आदेश दिएजस्तो सुनिन्छ। \"connect these products\" अनौठो लाग्छ, अनि \"carefully\" भन्दा कर्मचारीले गल्ती गर्लान् कि भनेर शंका गरेजस्तो सुनिन सक्छ।",
+          "zh": "既啰嗦又有点指手画脚——\"connect these products\" 很生硬，再加个 \"carefully\" 听起来像在担心店员会搞砸。"
+        }
+      ]
+    },
+    {
+      "id": "l51-q10",
+      "prompt": {
+        "en": "You packed an online return into a cardboard box at home, but you ran out of packing tape and don't own a printer—you only have the PDF return label on your phone. At the shipping counter, how do you ask the clerk for help with both?",
+        "ja": "ネット通販の返品を家で段ボールに詰めましたが、ガムテープが切れてしまい、自宅にプリンターもありません。スマホにはPDFの発送ラベルだけ入っています。配送カウンターで両方お願いするとき、どう聞きますか？",
+        "ko": "집에서 온라인 반품 물건을 종이 박스에 담았는데 테이프가 다 떨어졌고 프린터도 없어서 휴대폰에 PDF 반품 라벨만 저장해 왔어요. 택배 카운터에서 두 가지 다 도움을 요청할 때 뭐라고 말할까요?",
+        "ne": "तपाईंले घरमै अनलाइन रिटर्न सामान कार्टुन बक्समा राख्नुभयो, तर प्याकिङ टेप सकियो र घरमा प्रिन्टर पनि छैन—मोबाइलमा PDF रिटर्न लेबल मात्र छ। सिपिङ काउन्टरमा कर्मचारीसँग यी दुवै कामका लागि कसरी मद्दत माग्नुहुन्छ?",
+        "zh": "你在家把网购退货装进了纸箱，但封箱胶带刚好用完了，家里也没有打印机——手机里只有 PDF 退货面单。到了快递柜台，你会怎么请店员两件事一起帮忙？"
+      },
+      "options": [
+        "I've got the QR code. No shipping box needed, right?",
+        "Do you mind taping this box shut? Also, can I email you the shipping label to print here?",
+        "Tape this package and make a paper copy of my PDF file.",
+        "Sure, I can tape that up. Send the label to our store email and I'll print it right out."
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "\"Do you mind taping this box shut?\" politely asks for a quick favor, and offering to email the shipping label is the standard way to print a PDF label at a shipping store.",
+        "ja": "\"Do you mind taping this box shut?\" で丁寧に封をお願いし、続けてメール送信して印刷できるか聞くのが、配送ショップでのスマートな頼み方です。",
+        "ko": "\"Do you mind taping this box shut?\"으로 정중하게 테이핑을 부탁하고, 라벨을 이메일로 보내 인쇄할 수 있는지 이어서 묻는 게 택배 매장에서 가장 자연스러운 표현이에요.",
+        "ne": "\"Do you mind taping this box shut?\" ले विनम्रतापूर्वक बक्स टाल्न अनुरोध गर्छ, र सिपिङ लेबल इमेल गरेर प्रिन्ट गर्न मिल्छ कि भनेर सोध्नु सिपिङ काउन्टरमा प्रचलित सहज तरिका हो।",
+        "zh": "用 \"Do you mind taping this box shut?\" 礼貌请对方帮忙封箱，再顺便问能不能把面单发邮箱在这里打印，这是快递店最自然、最常见的沟通方式。"
+      },
+      "optionExplanations": [
+        {
+          "en": "Wrong return type—you're holding an unsealed box and a PDF shipping label to print, not a box-free QR code drop-off.",
+          "ja": "返品のタイプが違います。今回は箱不要のQRコード返品ではなく、封をしていない箱と印刷が必要なPDFラベルを持っています。",
+          "ko": "반품 방식이 달라요. 지금은 박스 없이 보내는 QR 코드 반품이 아니라, 테이핑이 필요한 박스와 인쇄할 PDF 라벨을 가져온 상황이에요.",
+          "ne": "यो फरक किसिमको रिटर्नका लागि हो—तपाईंसँग बक्स नचाहिने QR कोड होइन, टाल्न बाँकी बक्स र प्रिन्ट गर्नुपर्ने PDF लेबल छ।",
+          "zh": "退货方式对不上——你手里拿的是还没封口的纸箱和需要打印的 PDF 面单，不是免装箱的二维码退货。"
+        },
+        {
+          "en": "Warm, polite, and practical—\"Do you mind...\" softens the favor, and asking to email the label is exactly how counter printing works.",
+          "ja": "丁寧で感じがよく、実用的です。\"Do you mind...?\" でお願いを柔らかくしつつ、メール送付で印刷できるか的確に確認できています。",
+          "ko": "예의 바르고 실용적인 표현이에요. \"Do you mind...\"로 부탁을 부드럽게 꺼내고, 이메일로 라벨을 보내 출력하는 매장 절차까지 자연스럽게 묻고 있어요.",
+          "ne": "मिजासिलो, विनम्र र व्यावहारिक छ—\"Do you mind...\" ले अनुरोधलाई नरम बनाउँछ, र लेबल इमेल गरेर प्रिन्ट गर्न सोध्नु काउन्टरको सामान्य प्रक्रिया हो।",
+          "zh": "客气又高效——\"Do you mind...\" 让请求听起来很礼貌，问能不能发邮箱打印面单也完全符合快递店的常规流程。"
+        },
+        {
+          "en": "Blunt and clunky—opening with a command (\"Tape this\") feels pushy, and \"make a paper copy of my PDF file\" sounds stiff compared to printing a shipping label.",
+          "ja": "命令調の \"Tape this\" がきつく響きますし、\"make a paper copy of my PDF file\" も不自然な言い回しです。素直に \"shipping label\" と \"print\" を使う方が自然です。",
+          "ko": "명령조(\"Tape this\")로 시작해 무례하게 들리고, \"make a paper copy of my PDF file\"도 부자연스러워요. 그냥 \"shipping label\"을 \"print\"한다고 말하는 게 훨씬 자연스러워요.",
+          "ne": "यो अलि रुखो र अप्ठ्यारो सुनिन्छ—\"Tape this\" भनेर आदेश दिएजस्तो लाग्छ, र \"make a paper copy of my PDF file\" भन्नुभन्दा सिधै सिपिङ लेबल प्रिन्ट गर्ने कुरा गर्नु स्वाभाविक हुन्छ।",
+          "zh": "既生硬又拗口——用 \"Tape this\" 命令式开头很不礼貌，\"make a paper copy of my PDF file\" 也不如直接说打印面单自然。"
+        },
+        {
+          "en": "Wrong speaker role—that's what the shipping clerk says to you when agreeing to help, not how you make the request as the customer.",
+          "ja": "立場が逆です。これは依頼を引き受ける配送スタッフがあなたに返すセリフであって、お客さん側から頼む言葉ではありません。",
+          "ko": "말하는 역할이 거꾸로 됐어요. 이건 부탁을 수락한 택배 직원이 손님에게 해 주는 말이지, 손님이 요청할 때 쓰는 표현이 아니에요.",
+          "ne": "यहाँ बोल्ने मान्छेको भूमिका उल्टो भयो—यो त तपाईंलाई मद्दत गर्न राजी हुँदा काउन्टरका कर्मचारीले भन्ने जवाफ हो, ग्राहकले अनुरोध गर्दा भन्ने वाक्य होइन।",
+          "zh": "角色搞反了——这是快递柜台店员答应帮你时对你说的话，而不是顾客提请求时该说的。"
+        }
+      ]
     }
   ],
   "prevLesson": {

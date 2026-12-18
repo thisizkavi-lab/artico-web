@@ -28,7 +28,49 @@ import './profile-dialog.css'
 const key = 'artico.preferences.v1'
 const themes = { paper: 'Paper', mist: 'Mist', sage: 'Sage', ink: 'Ink', sand: 'Sand', lilac: 'Lilac' }
 const voices = { female: 'Female', male: 'Male' }
-const defaultSettings = { name: '', avatar: '', customPhoto: '', handle: '', learningRole: '', theme: 'paper', reduceMotion: false, voiceGender: 'female', onboardingDone: false }
+const defaultSettings = { name: '', avatar: '', customPhoto: '', handle: '', learningRole: '', theme: 'paper', reduceMotion: false, guideMode: false, voiceGender: 'female', onboardingDone: false }
+
+const ACCOUNT_UI_COPY = {
+  en: {
+    signIn: 'Sign in',
+    signOut: 'Sign out',
+    guideMode: 'Guide mode',
+    guideModeHint: 'Show the Guide button on Chapters 02–145',
+  },
+  ja: {
+    signIn: 'サインイン',
+    signOut: 'ログアウト',
+    guideMode: 'ガイドモード',
+    guideModeHint: '第2章以降でもガイドボタンを表示',
+  },
+  ne: {
+    signIn: 'साइन इन',
+    signOut: 'साइन आउट',
+    guideMode: 'गाइड मोड',
+    guideModeHint: 'अध्याय ०२–१४५ मा पनि गाइड बटन देखाउनुहोस्',
+  },
+  zh: {
+    signIn: '登录',
+    signOut: '退出登录',
+    guideMode: '引导模式',
+    guideModeHint: '在第 2–145 章中也显示引导按钮',
+  },
+  ko: {
+    signIn: '로그인',
+    signOut: '로그아웃',
+    guideMode: '가이드 모드',
+    guideModeHint: '2~145장에서도 가이드 버튼 표시',
+  },
+}
+
+export function readGuideModePreference() {
+  try {
+    const saved = JSON.parse(learnerStorage(window.localStorage).getItem(key))
+    return saved?.guideMode === true
+  } catch {
+    return false
+  }
+}
 
 const PHOTO_UI_COPY = {
   en: {
@@ -125,6 +167,7 @@ function readPreferences() {
       handle: normalizeHandle(saved?.handle) ?? '',
       learningRole: normalizeLearningRole(saved?.learningRole),
       reduceMotion: saved?.reduceMotion === true,
+      guideMode: saved?.guideMode === true,
       voiceGender: getLearnerVoiceGender(),
       onboardingDone: saved?.onboardingDone === true,
     }
@@ -255,9 +298,11 @@ function LearningProfilePicker({ value, suggestion, onChange, roleLabel }) {
   </div>
 }
 
-function Profile({ preferences, orientationAnswers }) {
+function Profile({ preferences, orientationAnswers, onClose }) {
   const { t, activeLanguage } = useLanguage()
-  const { user } = useAccount()
+  const { enabled: accountsEnabled, user, accountBadge, openSignInModal, signOut, busy } = useAccount()
+  const accountCopy = ACCOUNT_UI_COPY[activeLanguage] || ACCOUNT_UI_COPY.en
+  const badgeTag = accountBadge === 'admin' || accountBadge === 'beta' ? accountBadge : null
   const { name, handle, avatar, customPhoto = '', learningRole = '', change } = preferences
   const [draft, setDraft] = useState(null)
   const [invalid, setInvalid] = useState(false)
@@ -361,15 +406,22 @@ function Profile({ preferences, orientationAnswers }) {
   return (
     <section className="ap-account" aria-label={t('Your profile')}>
       <div className="ap-name">
-        {draft ? (
-          <ProfilePortrait photoUrl={shownPortrait.photoUrl} avatar={shownPortrait.avatar} initials={shownPortrait.initials} />
-        ) : (
-          <button className="ap-avatar-opener" ref={avatarButton} type="button" aria-label={t('Change avatar')}
-            onClick={() => startEditing('avatar')}>
+        <div className="ap-avatar-col">
+          {draft ? (
             <ProfilePortrait photoUrl={shownPortrait.photoUrl} avatar={shownPortrait.avatar} initials={shownPortrait.initials} />
-            <span className="ap-avatar-pencil"><Pencil /></span>
-          </button>
-        )}
+          ) : (
+            <button className="ap-avatar-opener" ref={avatarButton} type="button" aria-label={t('Change avatar')}
+              onClick={() => startEditing('avatar')}>
+              <ProfilePortrait photoUrl={shownPortrait.photoUrl} avatar={shownPortrait.avatar} initials={shownPortrait.initials} />
+              <span className="ap-avatar-pencil"><Pencil /></span>
+            </button>
+          )}
+          {badgeTag && (
+            <span className={`ap-role-tag is-${badgeTag}`} lang="en">
+              {badgeTag}
+            </span>
+          )}
+        </div>
         <div className="ap-name-copy" id={inputId + '-name'}>
           <h2>{shownName || t('Guest')}</h2>
           {shownHandle && <p className="ap-handle" dir="ltr">@{shownHandle}</p>}
@@ -381,6 +433,32 @@ function Profile({ preferences, orientationAnswers }) {
           <span>{t('Edit profile')}</span><span aria-hidden="true">{t('Edit')}</span>
         </button>}
       </div>
+      {accountsEnabled && !draft && (
+        <div className="ap-account-session">
+          {user ? (
+            <button
+              type="button"
+              className="ap-session-btn is-signout"
+              disabled={busy}
+              onClick={() => signOut()}
+            >
+              {accountCopy.signOut}
+            </button>
+          ) : (
+            <button
+              type="button"
+              className="ap-session-btn is-signin"
+              disabled={busy}
+              onClick={() => {
+                onClose?.()
+                openSignInModal(window.location.hash || '#/home', { showTour: false })
+              }}
+            >
+              {accountCopy.signIn}
+            </button>
+          )}
+        </div>
+      )}
       {draft && (
         <form className="ap-name-form" onSubmit={submit} onKeyDown={event => {
           if (event.key !== 'Escape' || event.nativeEvent.isComposing || event.keyCode === 229) return
@@ -483,8 +561,9 @@ function Profile({ preferences, orientationAnswers }) {
   )
 }
 
-function Preferences({ theme, reduceMotion, voiceGender = 'female', change }) {
-  const { t } = useLanguage()
+function Preferences({ theme, reduceMotion, guideMode = false, voiceGender = 'female', change }) {
+  const { t, activeLanguage } = useLanguage()
+  const accountCopy = ACCOUNT_UI_COPY[activeLanguage] || ACCOUNT_UI_COPY.en
   return (
     <>
       <LanguageSelector profile />
@@ -513,6 +592,14 @@ function Preferences({ theme, reduceMotion, voiceGender = 'female', change }) {
           ))}
         </div>
       </fieldset>
+      <button className="ap-motion ap-guide-switch" type="button" role="switch" aria-checked={guideMode}
+        onClick={() => change({ guideMode: !guideMode })}>
+        <div className="ap-switch-copy">
+          <strong>{accountCopy.guideMode}</strong>
+          <small>{accountCopy.guideModeHint}</small>
+        </div>
+        <span aria-hidden="true" />
+      </button>
       <button className="ap-motion" type="button" role="switch" aria-checked={reduceMotion}
         onClick={() => change({ reduceMotion: !reduceMotion })}>
         {t('Reduce motion')}<span aria-hidden="true" />
@@ -523,7 +610,6 @@ function Preferences({ theme, reduceMotion, voiceGender = 'female', change }) {
 
 function AccountPanel({ preferences, onClose, storageAvailable, orientationAnswers }) {
   const { t } = useLanguage()
-  const { enabled: accountsEnabled, user, canStudySocial, canStudyApplication, socialFluencyStatus, openSignInModal, signOut, busy } = useAccount()
   return (
     <div className="ap-panel">
       <header>
@@ -534,43 +620,7 @@ function AccountPanel({ preferences, onClose, storageAvailable, orientationAnswe
           </svg>
         </button>}
       </header>
-      <Profile preferences={preferences} orientationAnswers={orientationAnswers} />
-      {accountsEnabled && (
-        <section className="ac-gate-card" style={{ marginTop: 12, padding: 14 }} aria-label="Account session">
-          {user ? (
-            <>
-              <div style={{ display: 'grid', gap: 3 }}>
-                <strong style={{ fontSize: 14 }}>{user.name || user.email}</strong>
-                {user.email && <small className="ac-sandbox">{user.email}</small>}
-                <small className="ac-sandbox">
-                  {canStudySocial
-                    ? (socialFluencyStatus === 'beta' ? 'Social Fluency · Approved beta access' : 'Social Fluency · Unlocked')
-                    : 'Social Fluency · Free Chapter 01 (locked beyond Ch. 01)'}
-                  {canStudyApplication ? ' · Application Layer unlocked' : ''}
-                </small>
-              </div>
-              <button type="button" className="ac-secondary-btn" disabled={busy} onClick={() => signOut()}>
-                Sign out
-              </button>
-            </>
-          ) : (
-            <>
-              <small className="ac-sandbox">Browsing as a guest. Sign in to save progress across devices or unlock full courses.</small>
-              <button
-                type="button"
-                className="ac-primary-btn"
-                disabled={busy}
-                onClick={() => {
-                  onClose?.()
-                  openSignInModal(window.location.hash || '#/home', { showTour: false })
-                }}
-              >
-                Sign in
-              </button>
-            </>
-          )}
-        </section>
-      )}
+      <Profile preferences={preferences} orientationAnswers={orientationAnswers} onClose={onClose} />
       {storageAvailable === false && <small role="status">{t('Storage is unavailable. Progress may be lost when you close this tab.')}</small>}
       <Preferences {...preferences} />
       {!isArticoIOS && <FloatingClockSettings />}

@@ -215,40 +215,80 @@ def master_wav_to_mp3(in_wav: Path, out_mp3: Path) -> float:
                 p.unlink()
 
 
-def process_lesson(repo_root: Path, lesson_num: int, auth: GCloudAuth, model: str, workers: int) -> None:
-    lesson_path = repo_root / f"public/social-fluency/lessons/lesson-{lesson_num}.json"
+def build_global_existing_map(audio_root: Path) -> dict[tuple[str, str], list]:
+    """Scan all lesson-001..145 indexes for existing dual-voice clips on disk."""
+    existing: dict[tuple[str, str], list] = {}
+    index_dir = audio_root / "index"
+    for p in sorted(index_dir.glob("lesson-*.json")):
+        try:
+            idx = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for k, entry in (idx.get("clips") or {}).items():
+            if not isinstance(entry, list) or len(entry) < 3:
+                continue
+            t, asset, sec = entry[0], entry[1], entry[2]
+            if not isinstance(t, str) or not isinstance(asset, str):
+                continue
+            if k.endswith("__female") and (t, "female") not in existing:
+                if (audio_root / asset).exists():
+                    existing[(t, "female")] = entry
+            elif k.endswith("__male") and (t, "male") not in existing:
+                if (audio_root / asset).exists():
+                    existing[(t, "male")] = entry
+    return existing
+
+
+def process_lessons(
+    repo_root: Path,
+    lesson_nums: list[int],
+    auth: GCloudAuth,
+    model: str,
+    workers: int,
+    dry_run: bool = False,
+) -> None:
     audio_root = repo_root / "public/audio/artico-course/v1"
-    index_path = audio_root / f"index/lesson-{lesson_num:03d}.json"
+    existing_by_text = build_global_existing_map(audio_root)
 
-    lesson = json.loads(lesson_path.read_text(encoding="utf-8"))
-    idx = json.loads(index_path.read_text(encoding="utf-8"))
-    clips: dict[str, list] = idx.setdefault("clips", {})
-
-    # Build lookup of existing exact (transcript, gender) clips to avoid re-synthesizing identical lines
-    existing_by_text: dict[tuple[str, str], list] = {}
-    for k, entry in clips.items():
-        if not isinstance(entry, list) or len(entry) < 3:
-            continue
-        t, asset, sec = entry[0], entry[1], entry[2]
-        if not (audio_root / asset).exists():
-            continue
-        if k.endswith("__female"):
-            existing_by_text[(t, "female")] = entry
-        elif k.endswith("__male"):
-            existing_by_text[(t, "male")] = entry
-
-    jobs: list[tuple[str, str, str]] = []  # (text, gender, voice)
+    # Load all target lessons and gather unique missing (text, gender, voice) jobs
+    lessons_data: dict[int, tuple[dict, Path, dict]] = {}
+    jobs: list[tuple[str, str, str]] = []
     seen_jobs: set[tuple[str, str]] = set()
+    on_disk_reused = 0
+    total_option_slots = 0
 
-    questions = lesson.get("situationalQuestions") or []
-    for q in questions:
-        for opt in q.get("options") or []:
-            for gender, voice in (("female", FEMALE_VOICE), ("male", MALE_VOICE)):
-                if (opt, gender) not in existing_by_text and (opt, gender) not in seen_jobs:
-                    seen_jobs.add((opt, gender))
-                    jobs.append((opt, gender, voice))
+    for lesson_num in lesson_nums:
+        lesson_path = repo_root / f"public/social-fluency/lessons/lesson-{lesson_num}.json"
+        index_path = audio_root / f"index/lesson-{lesson_num:03d}.json"
+        lesson = json.loads(lesson_path.read_text(encoding="utf-8"))
+        idx = json.loads(index_path.read_text(encoding="utf-8"))
+        lessons_data[lesson_num] = (lesson, index_path, idx)
 
-    print(f"Lesson {lesson_num}: {len(questions)} questions, {len(jobs)} new dual-voice option clips to synthesize (model={model})...", flush=True)
+        for q in lesson.get("situationalQuestions") or []:
+            for opt in q.get("options") or []:
+                total_option_slots += 1
+                for gender, voice in (("female", FEMALE_VOICE), ("male", MALE_VOICE)):
+                    if (opt, gender) in existing_by_text:
+                        continue
+                    rel = deterministic_clip_rel(voice, opt)
+                    out_mp3 = audio_root / rel
+                    if out_mp3.exists() and out_mp3.stat().st_size > 1100:
+                        dur = probe_duration(out_mp3)
+                        existing_by_text[(opt, gender)] = [opt, rel, dur]
+                        on_disk_reused += 1
+                        continue
+                    if (opt, gender) not in seen_jobs:
+                        seen_jobs.add((opt, gender))
+                        jobs.append((opt, gender, voice))
+
+    print(
+        f"Batch lessons {lesson_nums[0]}..{lesson_nums[-1]} ({len(lesson_nums)} chapters): "
+        f"{total_option_slots} option slots, {on_disk_reused} reused from disk cache, "
+        f"{len(jobs)} new clips to synthesize (model={model}, workers={workers}).",
+        flush=True,
+    )
+    if dry_run:
+        return
 
     results: dict[tuple[str, str], list] = dict(existing_by_text)
 
@@ -266,58 +306,91 @@ def process_lesson(repo_root: Path, lesson_num: int, auth: GCloudAuth, model: st
         return (text, gender), [text, rel, dur]
 
     if jobs:
+        t0 = time.time()
         done = 0
+        failed: list[tuple[tuple[str, str, str], str]] = []
         with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
-            futs = [ex.submit(run_one, j) for j in jobs]
-            for fut in concurrent.futures.as_completed(futs):
-                k, entry = fut.result()
-                results[k] = entry
+            fut_map = {ex.submit(run_one, j): j for j in jobs}
+            for fut in concurrent.futures.as_completed(fut_map):
+                job = fut_map[fut]
+                try:
+                    k, entry = fut.result()
+                    results[k] = entry
+                except Exception as exc:
+                    failed.append((job, str(exc)))
                 done += 1
-                if done % 10 == 0 or done == len(jobs):
-                    print(f"  [{done}/{len(jobs)}] synthesized & mastered", flush=True)
+                if done % 50 == 0 or done == len(jobs):
+                    elapsed = max(0.1, time.time() - t0)
+                    rate = done / elapsed
+                    eta_s = int((len(jobs) - done) / max(rate, 0.01))
+                    print(
+                        f"  [{done}/{len(jobs)}] synthesized & mastered "
+                        f"({rate:.2f} clips/s, ETA ~{eta_s // 60}m{eta_s % 60:02d}s, failed={len(failed)})",
+                        flush=True,
+                    )
+        if failed:
+            sample = "; ".join(f"{j[1]}:{j[0][:40]} -> {err[:120]}" for j, err in failed[:5])
+            raise RuntimeError(f"{len(failed)} clips failed to synthesize. First errors: {sample}")
 
-    # Wire every quiz option (opt0..opt3) + canonical quiz-<qid> for correctIndex
-    for q in questions:
-        qid = q["id"]
-        correct_idx = q["correctIndex"]
-        for i, opt in enumerate(q["options"]):
-            f_entry = results[(opt, "female")]
-            m_entry = results[(opt, "male")]
-            opt_key = f"quiz-{qid}-opt{i}"
-            clips[opt_key] = f_entry
-            clips[f"{opt_key}__female"] = f_entry
-            clips[f"{opt_key}__male"] = m_entry
-            if i == correct_idx:
-                base_key = f"quiz-{qid}"
-                clips[base_key] = f_entry
-                clips[f"{base_key}__female"] = f_entry
-                clips[f"{base_key}__male"] = m_entry
+    # Atomically update every target lesson index & verify 0 missing MP3s
+    for lesson_num in lesson_nums:
+        lesson, index_path, idx = lessons_data[lesson_num]
+        clips: dict[str, list] = idx.setdefault("clips", {})
+        questions = lesson.get("situationalQuestions") or []
+        for q in questions:
+            qid = q["id"]
+            correct_idx = q["correctIndex"]
+            for i, opt in enumerate(q["options"]):
+                f_entry = results[(opt, "female")]
+                m_entry = results[(opt, "male")]
+                opt_key = f"quiz-{qid}-opt{i}"
+                clips[opt_key] = [opt, f_entry[1], f_entry[2]]
+                clips[f"{opt_key}__female"] = [opt, f_entry[1], f_entry[2]]
+                clips[f"{opt_key}__male"] = [opt, m_entry[1], m_entry[2]]
+                if i == correct_idx:
+                    base_key = f"quiz-{qid}"
+                    clips[base_key] = [opt, f_entry[1], f_entry[2]]
+                    clips[f"{base_key}__female"] = [opt, f_entry[1], f_entry[2]]
+                    clips[f"{base_key}__male"] = [opt, m_entry[1], m_entry[2]]
 
-    # Verify zero missing MP3s
-    missing = 0
-    for k, entry in clips.items():
-        if isinstance(entry, list) and len(entry) >= 2 and not (audio_root / entry[1]).exists():
-            missing += 1
-    if missing:
-        raise RuntimeError(f"Lesson {lesson_num}: {missing} missing MP3 files!")
+        missing = sum(
+            1 for entry in clips.values()
+            if isinstance(entry, list) and len(entry) >= 2 and not (audio_root / entry[1]).exists()
+        )
+        if missing:
+            raise RuntimeError(f"Lesson {lesson_num}: {missing} missing MP3 files!")
 
-    tmp_idx = Path(str(index_path) + ".tmp")
-    tmp_idx.write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    os.replace(tmp_idx, index_path)
-    print(f"Lesson {lesson_num}: wrote {index_path} cleanly ({len(questions) * 4} options × 2 voices verified, 0 missing).", flush=True)
+        tmp_idx = Path(str(index_path) + ".tmp")
+        tmp_idx.write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        os.replace(tmp_idx, index_path)
+
+    print(
+        f"DONE: updated {len(lesson_nums)} lesson indexes cleanly ({total_option_slots} option slots × 2 voices verified, 0 missing).",
+        flush=True,
+    )
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--lesson", type=int, required=True)
+    ap.add_argument("--lesson", type=int, default=None)
+    ap.add_argument("--from", dest="from_lesson", type=int, default=None)
+    ap.add_argument("--to", dest="to_lesson", type=int, default=None)
     ap.add_argument("--model", default="gemini-3.8-flash-tts")
-    ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--workers", type=int, default=12)
     ap.add_argument("--project", default=None)
+    ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
+
+    if args.lesson is not None:
+        lesson_nums = [args.lesson]
+    elif args.from_lesson is not None and args.to_lesson is not None:
+        lesson_nums = list(range(args.from_lesson, args.to_lesson + 1))
+    else:
+        ap.error("Specify either --lesson N or --from START --to END")
 
     repo_root = Path(__file__).resolve().parent.parent
     auth = GCloudAuth(args.project)
-    process_lesson(repo_root, args.lesson, auth, args.model, args.workers)
+    process_lessons(repo_root, lesson_nums, auth, args.model, args.workers, dry_run=args.dry_run)
 
 
 if __name__ == "__main__":

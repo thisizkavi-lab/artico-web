@@ -29,6 +29,7 @@ import { PracticeLessonView } from './components/PracticeLessonView';
 import { preloadLessonStages } from './components/study/PhrasesInActionPlayer';
 import { PragmaticPrototypeBar } from './components/PragmaticPrototypeBar';
 import { GUIDE_BUTTON_LABEL, LessonWalkthroughTour } from './components/LessonWalkthroughTour';
+import { readGuideModePreference } from '../ProfileDialog';
 import { AlertIcon, GlyphSvg } from './components/Icons';
 import LessonModeSwitch, { lessonModeLabel } from '../LessonModeSwitch';
 import PathArtwork from '../PathArtwork';
@@ -96,7 +97,25 @@ function SocialFluencyLesson({
   const [error, setError] = useState<string | null>(null);
   const [reloadNonce, setReloadNonce] = useState(0);
   const [tourNonce, setTourNonce] = useState(0);
+  const [guideMode, setGuideMode] = useState<boolean>(() => readGuideModePreference());
   const contentsDetailsRef = useRef<HTMLDetailsElement | null>(null);
+
+  useEffect(() => {
+    const syncGuide = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ guideMode?: boolean }>).detail;
+      if (detail && typeof detail.guideMode === 'boolean') {
+        setGuideMode(detail.guideMode);
+      } else {
+        setGuideMode(readGuideModePreference());
+      }
+    };
+    window.addEventListener('artico:preferences-change', syncGuide);
+    window.addEventListener('storage', syncGuide);
+    return () => {
+      window.removeEventListener('artico:preferences-change', syncGuide);
+      window.removeEventListener('storage', syncGuide);
+    };
+  }, []);
 
   useEffect(() => {
     stopSpeech();
@@ -217,6 +236,7 @@ function SocialFluencyLesson({
   }
 
   const lesson = activeLesson;
+  const showGuide = lesson.lessonNumber === 1 || guideMode;
   const prevTitle = lesson.prevLesson && socialChapterTitle(lesson.prevLesson.lessonNumber, supportLang);
   const nextTitle = lesson.nextLesson
     ? socialChapterTitle(lesson.nextLesson.lessonNumber, supportLang)
@@ -263,22 +283,24 @@ function SocialFluencyLesson({
         </nav>
 
         <div className="ip-mode-bar-actions">
-          <button
-            type="button"
-            className="lwt-trigger-btn"
-            onClick={() => {
-              if (contentsDetailsRef.current) contentsDetailsRef.current.open = false;
-              setTourNonce((n) => n + 1);
-            }}
-            aria-label={GUIDE_BUTTON_LABEL[supportLang]}
-            title={GUIDE_BUTTON_LABEL[supportLang]}
-          >
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="9.2" />
-              <polygon points="15.8 8.2 13.7 13.7 8.2 15.8 10.3 10.3 15.8 8.2" />
-            </svg>
-            <span className="lwt-trigger-btn-label">{GUIDE_BUTTON_LABEL[supportLang]}</span>
-          </button>
+          {showGuide && (
+            <button
+              type="button"
+              className="lwt-trigger-btn"
+              onClick={() => {
+                if (contentsDetailsRef.current) contentsDetailsRef.current.open = false;
+                setTourNonce((n) => n + 1);
+              }}
+              aria-label={GUIDE_BUTTON_LABEL[supportLang]}
+              title={GUIDE_BUTTON_LABEL[supportLang]}
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.2" />
+                <polygon points="15.8 8.2 13.7 13.7 8.2 15.8 10.3 10.3 15.8 8.2" />
+              </svg>
+              <span className="lwt-trigger-btn-label">{GUIDE_BUTTON_LABEL[supportLang]}</span>
+            </button>
+          )}
 
           {mode === 'study' && (
             <details ref={contentsDetailsRef} className="ip-contents">
@@ -314,15 +336,17 @@ function SocialFluencyLesson({
         </div>
       </div>
 
-      <LessonWalkthroughTour
-        lessonNumber={lesson.lessonNumber}
-        mode={mode}
-        lang={supportLang}
-        triggerNonce={tourNonce}
-        onGoToPractice={() => {
-          window.location.hash = lessonPracticeHref(lesson.lessonNumber);
-        }}
-      />
+      {showGuide && (
+        <LessonWalkthroughTour
+          lessonNumber={lesson.lessonNumber}
+          mode={mode}
+          lang={supportLang}
+          triggerNonce={tourNonce}
+          onGoToPractice={() => {
+            window.location.hash = lessonPracticeHref(lesson.lessonNumber);
+          }}
+        />
+      )}
 
       {mode === 'study' ? (
         <StudyLessonView

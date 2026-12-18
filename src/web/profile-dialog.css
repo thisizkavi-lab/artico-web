@@ -86,6 +86,75 @@
 }
 .ap-avatar-pencil svg { width: 13px; height: 13px; }
 .ap-avatar-opener:hover .ap-avatar-pencil { background: var(--brand); color: var(--on-brand, #fff); }
+.ap-avatar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.ap-role-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 9.5px;
+  font-weight: 660;
+  line-height: 1.45;
+  letter-spacing: 0.045em;
+  text-transform: lowercase;
+  user-select: none;
+}
+.ap-role-tag.is-admin {
+  background: color-mix(in srgb, var(--brand) 11%, var(--surface));
+  color: var(--path-link);
+  border: 1px solid color-mix(in srgb, var(--brand) 22%, transparent);
+}
+.ap-role-tag.is-beta {
+  background: color-mix(in srgb, var(--ui-good, #1e6e4a) 11%, var(--surface));
+  color: var(--ui-good, #1e6e4a);
+  border: 1px solid color-mix(in srgb, var(--ui-good, #1e6e4a) 22%, transparent);
+}
+.ap-account-session {
+  margin-top: 13px;
+  padding-top: 11px;
+  border-top: 1px solid var(--path-hairline);
+  display: flex;
+  justify-content: flex-end;
+}
+.ap-settings .ap-session-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 620;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, opacity 160ms ease;
+}
+.ap-settings .ap-session-btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.ap-settings .ap-session-btn.is-signout {
+  background: var(--surface);
+  color: var(--muted);
+  border: 1px solid var(--path-hairline);
+}
+.ap-settings .ap-session-btn.is-signout:hover:not(:disabled) {
+  color: var(--ink);
+  border-color: color-mix(in srgb, var(--ink) 22%, transparent);
+}
+.ap-settings .ap-session-btn.is-signin {
+  background: var(--brand);
+  color: var(--on-brand, #ffffff);
+  border: 1px solid transparent;
+}
+.ap-settings .ap-session-btn.is-signin:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
 .ap-name-copy { min-width: 0; }
 .ap-account-label {
   display: block;
@@ -337,6 +406,10 @@
 .ap-sample i:first-child { width: 46%; height: 7px; opacity: 1; margin-bottom: 4px; }
 .ap-sample i:last-child { width: 68%; }
 .ap-settings .ap-motion { padding: 20px 0 2px; border-top: 1px solid var(--path-hairline); text-align: left; }
+.ap-settings .ap-motion.ap-guide-switch + .ap-motion { padding-top: 16px; }
+.ap-switch-copy { display: grid; gap: 2px; min-width: 0; }
+.ap-switch-copy strong { font-weight: 700; font-size: 17px; color: var(--ink); line-height: 1.25; }
+.ap-switch-copy small { font-size: 12.5px; font-weight: 500; color: var(--muted); line-height: 1.35; }
 .ap-settings button.ap-motion { border-radius: 0; }
 .ap-motion span { border-radius: 25px; width: 46px; padding: 3px; background: #838c99; flex: none; }
 .ap-motion span::after {

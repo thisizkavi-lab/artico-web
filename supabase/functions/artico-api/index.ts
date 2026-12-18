@@ -485,6 +485,14 @@ Deno.serve(async (req: Request) => {
         socialFluencyStatus = "unpaid";
       }
 
+      const isAdmin =
+        user.app_metadata?.role === "admin" ||
+        ents.some((e) => e.source === "admin_grant");
+      const isBeta =
+        !isAdmin &&
+        ents.some((e) => e.source === "beta_invite" || e.source === "beta_grant");
+      const badge = isAdmin ? "admin" : isBeta ? "beta" : null;
+
       return json(200, {
         user: {
           id: user.id,
@@ -492,7 +500,9 @@ Deno.serve(async (req: Request) => {
           name: profileRes.data?.display_name || user.user_metadata?.full_name || user.user_metadata?.name || "",
           avatar: profileRes.data?.avatar_url || user.user_metadata?.avatar_url || user.user_metadata?.picture || "",
           provider: profileRes.data?.auth_method || user.app_metadata?.provider || "email",
+          badge,
         },
+        accountBadge: badge,
         entitlements: ents.map((e) => e.course_id),
         socialFluencyStatus,
         applicationStatus: appEnt ? "beta" : "locked",
@@ -552,6 +562,16 @@ Deno.serve(async (req: Request) => {
       });
       if (error) return json(500, { error: "progress_save_failed" });
       return json(200, { ok: true, updatedAt: nowIso });
+    }
+
+    // 6b. Admin-Authorized Cache Reset
+    if (method === "POST" && route === "/admin/clear-cache") {
+      if (!isAdminAuthorized(req, cfg)) return json(403, { error: "admin_unauthorized" });
+      inkTimingsCache = null;
+      offsetCache.clear();
+      packUrlCache.clear();
+      configCache = null;
+      return json(200, { ok: true });
     }
 
     // 7. Single-Use Instagram Beta Invites (No upfront email!)

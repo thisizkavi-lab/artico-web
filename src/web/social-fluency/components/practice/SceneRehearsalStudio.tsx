@@ -1513,20 +1513,25 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
                     data-id={sc.id}
                     {...radioProps(idx, sc.id === activeScene.id, scenes.length, (i) => handleSelectScene(scenes[i]!.id))}
                   >
-                    <span>
-                      <b>
-                        {idx + 1} · {resolveText(sc.title, lang)}
-                      </b>
-                      {completions.has(`${lessonNumber}:${sc.id}`) && (
-                        <span className="sr-scene-complete">
-                          <StudioIcon kind="check" />
-                          {completeCopy.badge}
+                    <span className="sr-scene-card">
+                      <span className="sr-scene-idx" aria-hidden="true">
+                        {idx + 1}
+                      </span>
+                      <span className="sr-scene-copy">
+                        <span className="sr-scene-top">
+                          <b>{resolveText(sc.title, lang)}</b>
+                          {completions.has(`${lessonNumber}:${sc.id}`) && (
+                            <span className="sr-scene-complete">
+                              <StudioIcon kind="check" />
+                              {completeCopy.badge}
+                            </span>
+                          )}
                         </span>
-                      )}
-                      <small>
-                        <span lang="en">{distinctCast(sc).map((t) => t.who).join(' · ')}</span>
-                        {status ? ` · ${status}` : ''}
-                      </small>
+                        <small>
+                          <span lang="en">{distinctCast(sc).map((t) => t.who).join(' · ')}</span>
+                          {status ? ` · ${status}` : ''}
+                        </small>
+                      </span>
                     </span>
                   </button>
                 );

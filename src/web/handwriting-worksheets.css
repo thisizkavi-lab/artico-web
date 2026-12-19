@@ -14,7 +14,10 @@
   border-radius: 17px; color: var(--ink); font-size: 31px; font-weight: 700; letter-spacing: -.025em;
 }
 .hw-overview-main { flex: 1; min-width: 0; }
+.hw-overview-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
 .hw-overview-main .ip-primary { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; }
+.hw-overview-download { display: inline-flex; align-items: center; gap: 7px; min-height: 38px; font-size: 13px; color: var(--muted); text-decoration: none; }
+.hw-overview-download:hover { color: var(--ip-blue); text-decoration: underline; text-underline-offset: 3px; }
 .hw-alternates { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; margin-top: 14px; color: var(--muted); font-size: 13px; }
 .hw-alternates a { color: var(--ip-blue); text-decoration: underline; text-underline-offset: 3px; }
 .hw-letters { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 7px; }
@@ -22,12 +25,12 @@
 .hw-letter-choice:hover:not(.is-selected) { border-color: var(--ip-blue); background: var(--surface-strong); }
 .hw-letter-choice.is-selected { border-color: var(--forest); background: var(--forest); color: white; }
 .hw-selected { display: grid; grid-template-columns: minmax(160px, .78fr) minmax(0, 1.4fr); gap: 20px; margin-top: 18px; padding: 18px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); }
-.hw-selected-preview { display: flex; flex-direction: column; justify-content: center; text-align: center; min-width: 0; background: var(--paper); border-radius: 12px; padding: 16px 11px; }
+.hw-selected-preview { display: flex; flex-direction: column; justify-content: center; text-align: center; min-width: 0; background: var(--paper); color: var(--ink); border-radius: 12px; padding: 16px 11px; }
 .hw-selected-preview > span { color: var(--muted); font-size: 13px; font-weight: 600; }
 .hw-selected-preview small { color: var(--muted); font-size: 12px; line-height: 1.5; }
 .hw-visual { display: block; width: 100%; max-width: 200px; height: auto; margin: 13px auto; }
 .hw-selected-documents { display: flex; flex-direction: column; justify-content: center; gap: 12px; min-width: 0; }
-.hw-document { min-width: 0; border: 1px solid var(--line); border-radius: 12px; padding: 15px; background: white; }
+.hw-document { min-width: 0; border: 1px solid var(--line); border-radius: 12px; padding: 15px; background: var(--paper); }
 .hw-document-copy { display: flex; flex-direction: column; gap: 5px; }
 .hw-document-copy strong { font-size: 15px; font-weight: 650; }
 .hw-document-copy span { color: var(--muted); font-size: 12px; line-height: 1.6; }
@@ -35,10 +38,13 @@
 .hw-document-actions a { display: inline-flex; align-items: center; gap: 7px; min-height: 35px; font-size: 13px; text-decoration: none; }
 .hw-open { color: var(--ip-blue); font-weight: 650; }
 .hw-download { color: var(--muted); }
-.hw-document-actions a:hover, .hw-book-links a:hover, .hw-zip-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.hw-document-actions a:hover, .hw-book-open:hover, .hw-zip-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 .hw-book-links { display: flex; gap: 12px; flex-wrap: wrap; }
-.hw-book-links a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; border: 1px solid var(--line); border-radius: 10px; padding: 9px 13px; background: var(--surface); color: var(--ip-blue); font-size: 13px; }
-.hw-zip-link { display: inline-flex; margin-top: 14px; color: var(--ip-blue); font-size: 13px; }
+.hw-book-item { display: inline-flex; align-items: stretch; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); overflow: hidden; }
+.hw-book-open { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 13px; color: var(--ip-blue); font-size: 13px; text-decoration: none; }
+.hw-book-save { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; padding: 0 11px; border-left: 1px solid var(--line); color: var(--muted); text-decoration: none; }
+.hw-book-save:hover { background: var(--surface-strong); color: var(--ip-blue); }
+.hw-zip-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 14px; color: var(--ip-blue); font-size: 13px; text-decoration: none; }
 .hw-print-note { font-size: 12px; color: var(--muted); line-height: 1.6; margin: 0 0 22px; }
 @media (max-width: 740px) {
   .hw-letters { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 7px; }

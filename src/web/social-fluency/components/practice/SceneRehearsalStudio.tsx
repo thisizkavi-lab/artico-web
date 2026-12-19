@@ -1009,6 +1009,106 @@ function useRehearsalRecorder(
   return { arm, phase, failure, file, video: isVideo, player: playerRef, start, end, elapsed, finish, clear, gate: applyGate, unlock };
 }
 
+const LISTEN_FIRST_UI: Record<
+  SupportLang,
+  {
+    toggle: string;
+    partnerHidden: string;
+    showPartner: string;
+    hidePartner: string;
+    slowAudio: string;
+  }
+> = {
+  en: {
+    toggle: 'Listen first (hide partner text)',
+    partnerHidden: 'Listen first, then reveal if needed.',
+    showPartner: 'Show transcript',
+    hidePartner: 'Hide transcript',
+    slowAudio: 'Audio is taking a moment to load…',
+  },
+  ja: {
+    toggle: '音声だけで聞く（相手の文字を隠す）',
+    partnerHidden: 'まずは音声だけで聞いてみましょう。',
+    showPartner: '相手のセリフを見る',
+    hidePartner: '相手のセリフを隠す',
+    slowAudio: '音声の読み込みに少し時間がかかっています…',
+  },
+  ne: {
+    toggle: 'पहिले सुन्नुहोस् (साथीको पाठ लुकाउनुहोस्)',
+    partnerHidden: 'पहिले सुन्नुहोस्, आवश्यक परे पाठ खोल्नुहोस्।',
+    showPartner: 'वाक्य हेर्नुहोस्',
+    hidePartner: 'वाक्य लुकाउनुहोस्',
+    slowAudio: 'अडियो लोड हुन अलिक समय लाग्दै छ…',
+  },
+  zh: {
+    toggle: '先听后看（隐藏对方文字）',
+    partnerHidden: '先听懂对方说的话，需要时再显示文字。',
+    showPartner: '显示对方台词',
+    hidePartner: '隐藏对方台词',
+    slowAudio: '音频加载稍慢…',
+  },
+  ko: {
+    toggle: '먼저 듣기 (상대 대사 숨기기)',
+    partnerHidden: '먼저 소리만 듣고 필요하면 대사를 확인하세요.',
+    showPartner: '상대 대사 보기',
+    hidePartner: '상대 대사 숨기기',
+    slowAudio: '오디오를 불러오는 데 시간이 걸리고 있어요…',
+  },
+};
+
+interface RehearsalDraft {
+  sceneId: string;
+  roleIdx: number;
+  hintLevel: HintLevel;
+  hidePartnerText: boolean;
+  turnIdx: number;
+}
+
+function rehearsalDraftKey(lessonNumber: number): string {
+  return `artico.rehearsal.session.v1.${lessonNumber}`;
+}
+
+function readRehearsalDraft(lessonNumber: number, scenes: ConversationCardBlock[]): RehearsalDraft | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    const raw = window.sessionStorage.getItem(rehearsalDraftKey(lessonNumber));
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<RehearsalDraft>;
+    const sc = scenes.find((s) => s.id === parsed.sceneId);
+    if (!sc) return null;
+    if (
+      typeof parsed.turnIdx !== 'number' ||
+      !Number.isInteger(parsed.turnIdx) ||
+      parsed.turnIdx < 0 ||
+      parsed.turnIdx >= sc.turns.length
+    ) {
+      return null;
+    }
+    const hintLevel: HintLevel =
+      parsed.hintLevel === 'cue' || parsed.hintLevel === 'none' ? parsed.hintLevel : 'full';
+    return {
+      sceneId: sc.id,
+      roleIdx: typeof parsed.roleIdx === 'number' && parsed.roleIdx >= 0 ? parsed.roleIdx : 1,
+      hintLevel,
+      hidePartnerText: parsed.hidePartnerText === true,
+      turnIdx: parsed.turnIdx,
+    };
+  } catch {
+    return null;
+  }
+}
+
+function writeRehearsalDraft(lessonNumber: number, draft: RehearsalDraft | null): void {
+  if (typeof window === 'undefined') return;
+  try {
+    const k = rehearsalDraftKey(lessonNumber);
+    if (!draft) window.sessionStorage.removeItem(k);
+    else window.sessionStorage.setItem(k, JSON.stringify(draft));
+  } catch {
+    // ignore storage errors
+  }
+}
+
 export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
   lessonNumber,
   scenes,
@@ -1021,25 +1121,32 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
   const studioCopy = STUDIO_UI[lang] ?? STUDIO_UI.en;
   const recCopy = RECORD_UI[lang] ?? RECORD_UI.en;
   const camCopy = CAMERA_UI[lang] ?? CAMERA_UI.en;
+  const listenCopy = LISTEN_FIRST_UI[lang] ?? LISTEN_FIRST_UI.en;
 
+  const [savedDraft] = useState<RehearsalDraft | null>(() => readRehearsalDraft(lessonNumber, scenes));
   const [studioOpen, setStudioOpen] = useState(false);
   const [expanded, setExpanded] = useState(() => {
+    if (savedDraft) return true;
     if (typeof window === 'undefined') return false;
     return new URLSearchParams(window.location.hash.split('?')[1] || '').get('rehearsal') === '1';
   });
   const [sceneId, setSceneId] = useState<string>(() => {
+    if (savedDraft) return savedDraft.sceneId;
     if (typeof window === 'undefined') return scenes[0]?.id ?? '';
     return new URLSearchParams(window.location.hash.split('?')[1] || '').get('scene') || (scenes[0]?.id ?? '');
   });
   const [completions, setCompletions] = useState<Set<string>>(readCompletions);
   const [audioReady, setAudioReady] = useState(false);
-  const [roleIdx, setRoleIdx] = useState(1);
-  const [hintLevel, setHintLevel] = useState<HintLevel>('full');
-  const [phase, setPhase] = useState<RehearsalPhase>('setup');
-  const [turnIdx, setTurnIdx] = useState(0);
+  const [roleIdx, setRoleIdx] = useState(() => savedDraft?.roleIdx ?? 1);
+  const [hintLevel, setHintLevel] = useState<HintLevel>(() => savedDraft?.hintLevel ?? 'full');
+  const [hidePartnerText, setHidePartnerText] = useState<boolean>(() => savedDraft?.hidePartnerText ?? false);
+  const [phase, setPhase] = useState<RehearsalPhase>(() => (savedDraft ? 'active' : 'setup'));
+  const [turnIdx, setTurnIdx] = useState(() => savedDraft?.turnIdx ?? 0);
   const [peeking, setPeeking] = useState(false);
   const [playing, setPlaying] = useState(false);
+  const [audioStalled, setAudioStalled] = useState(false);
   const [audioFailed, setAudioFailed] = useState(false);
+  const stallTimerRef = useRef<number | null>(null);
 
   const rootRef = useRef<HTMLElement | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -1119,7 +1226,23 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
   const formatLabel = (isRecording || hasTake ? recorder.video : splitActive) ? recCopy.video : recCopy.audio;
   const clockStr = `${Math.floor(recorder.elapsed / 60)}:${String(recorder.elapsed % 60).padStart(2, '0')}`;
   const micLive = phase === 'active' && isMyTurn && !playing;
-  const showLineText = !isMyTurn || hintLevel === 'full' || peeking;
+  const partnerHiddenNow = !isMyTurn && hidePartnerText && currentHasAudio && !peeking;
+  const showLineText = (!isMyTurn && !partnerHiddenNow) || (isMyTurn && (hintLevel === 'full' || peeking));
+
+  // Persist active rehearsal turn so brief detours (Vocabulary / Home) return right to the same turn
+  useEffect(() => {
+    if (expanded && phase === 'active' && turnIdx > 0 && turnIdx < activeScene.turns.length) {
+      writeRehearsalDraft(lessonNumber, {
+        sceneId: activeScene.id,
+        roleIdx,
+        hintLevel,
+        hidePartnerText,
+        turnIdx,
+      });
+    } else if (phase !== 'active' || !expanded) {
+      writeRehearsalDraft(lessonNumber, null);
+    }
+  }, [activeScene.id, activeScene.turns.length, expanded, hidePartnerText, hintLevel, lessonNumber, phase, roleIdx, turnIdx]);
 
   const closeMenu = (el: HTMLDetailsElement | null) => {
     if (!el) return;
@@ -1127,16 +1250,27 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
     el.querySelector('summary')?.focus({ preventScroll: true });
   };
 
+  const clearStallTimer = useCallback(() => {
+    if (stallTimerRef.current !== null) {
+      window.clearTimeout(stallTimerRef.current);
+      stallTimerRef.current = null;
+    }
+    setAudioStalled(false);
+  }, []);
+
   const stopAudio = useCallback(() => {
     ++playGenRef.current;
+    clearStallTimer();
     const el = audioRef.current;
     if (el) {
       el.onended = null;
       el.onerror = null;
+      el.onplaying = null;
+      el.ontimeupdate = null;
       el.pause();
     }
     setPlaying(false);
-  }, []);
+  }, [clearStallTimer]);
 
   useEffect(() => () => stopAudio(), [stopAudio]);
 
@@ -1274,6 +1408,7 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
       }
       const gen = playGenRef.current;
       setAudioFailed(false);
+      clearStallTimer();
       // Same-origin protected `/api/artico/media/...` endpoints require the HttpOnly session cookie!
       el.crossOrigin = url.startsWith('/api/') ? 'use-credentials' : 'anonymous';
       el.src = url;
@@ -1283,6 +1418,11 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
           setAudioFailed(true);
         }
       };
+      const markFlowing = () => {
+        if (playGenRef.current === gen) clearStallTimer();
+      };
+      el.onplaying = markFlowing;
+      el.ontimeupdate = markFlowing;
       el.onended = () => {
         if (playGenRef.current === gen) {
           stopAudio();
@@ -1293,9 +1433,14 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
       };
       el.onerror = onErr;
       setPlaying(true);
+      stallTimerRef.current = window.setTimeout(() => {
+        if (playGenRef.current === gen) {
+          setAudioStalled(true);
+        }
+      }, 3500);
       void el.play().catch(onErr);
     },
-    [activeScene.turns, advanceToTurn, cast, clipUrlByTurnId, recorder, stopAudio]
+    [activeScene.turns, advanceToTurn, cast, clearStallTimer, clipUrlByTurnId, recorder, stopAudio]
   );
   playTurnAudioRef.current = playTurnAudio;
 
@@ -1685,6 +1830,17 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
                     </button>
                   ))}
                 </div>
+                <label className="sr-listen-first-toggle">
+                  <input
+                    type="checkbox"
+                    checked={hidePartnerText}
+                    onChange={(e) => {
+                      setHidePartnerText(e.target.checked);
+                      setPeeking(false);
+                    }}
+                  />
+                  <span>{listenCopy.toggle}</span>
+                </label>
               </fieldset>
             </details>
 
@@ -1734,6 +1890,8 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
                     <p className="sr-line" lang="en">
                       {currentTurn.en.replace(/'/g, '’')}
                     </p>
+                  ) : !isMyTurn ? (
+                    <p className="sr-silent">{listenCopy.partnerHidden}</p>
                   ) : hintLevel === 'cue' ? (
                     <ul className="sr-cues" lang="en">
                       {cueWordsForTurn(currentTurn).map((word) => (
@@ -1799,6 +1957,30 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
 
                 {!isMyTurn && currentHasAudio && (
                   <>
+                    <div className="sr-tools">
+                      {hidePartnerText && (
+                        <button
+                          type="button"
+                          className="sr-low"
+                          aria-expanded={peeking}
+                          onClick={() => setPeeking((v) => !v)}
+                        >
+                          {peeking ? listenCopy.hidePartner : listenCopy.showPartner}
+                        </button>
+                      )}
+                      {(!playing || audioStalled) && (
+                        <button
+                          type="button"
+                          className="sr-low"
+                          onClick={() => {
+                            stopAudio();
+                            advanceToTurn(turnIdx + 1, roleIdx, true);
+                          }}
+                        >
+                          {copy.skip}
+                        </button>
+                      )}
+                    </div>
                     <button
                       ref={primaryBtnRef}
                       type="button"
@@ -1808,16 +1990,13 @@ export const SceneRehearsalStudio: React.FC<SceneRehearsalStudioProps> = ({
                       <StudioIcon kind={playing ? 'stop' : 'audio'} />
                       {playing ? copy.stop : copy.replay}
                     </button>
-                    {!playing && (
-                      <button
-                        type="button"
-                        className="sr-low"
-                        onClick={() => advanceToTurn(turnIdx + 1, roleIdx, true)}
-                      >
-                        {copy.skip}
-                      </button>
-                    )}
                   </>
+                )}
+
+                {audioStalled && playing && (
+                  <p className="sr-error" role="status">
+                    {listenCopy.slowAudio}
+                  </p>
                 )}
 
                 {audioFailed && (

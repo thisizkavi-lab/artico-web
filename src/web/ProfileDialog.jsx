@@ -34,8 +34,8 @@ const ACCOUNT_UI_COPY = {
   en: {
     signIn: 'Sign in',
     signOut: 'Sign out',
-    focusMode: 'Focus mode',
-    focusModeHint: 'Study one card at a time with a blurred backdrop',
+    focusMode: 'Open lessons in focus mode',
+    focusModeHint: 'Start lessons one card at a time by default (exit anytime for a single session)',
     guideMode: 'Guide mode',
     guideModeHint: 'Show the Guide button on Chapters 02–145',
     sceneNuance: 'Scene nuance',
@@ -44,8 +44,8 @@ const ACCOUNT_UI_COPY = {
   ja: {
     signIn: 'サインイン',
     signOut: 'ログアウト',
-    focusMode: 'フォーカスモード',
-    focusModeHint: '周囲をぼかして1枚ずつ集中して学習',
+    focusMode: '常にフォーカスモードで開く',
+    focusModeHint: 'レッスンを1枚ずつ集中表示で開きます（いつでも一時終了できます）',
     guideMode: 'ガイドモード',
     guideModeHint: '第2章以降でもガイドボタンを表示',
     sceneNuance: 'シーンのニュアンス解説',
@@ -54,8 +54,8 @@ const ACCOUNT_UI_COPY = {
   ne: {
     signIn: 'साइन इन',
     signOut: 'साइन आउट',
-    focusMode: 'फोकस मोड',
-    focusModeHint: 'वरिपरि धमिलो पारेर एकपटकमा एउटा कार्ड पढ्नुहोस्',
+    focusMode: 'सधैँ फोकस मोडमा खोल्नुहोस्',
+    focusModeHint: 'पाठहरू स्वतः फोकस मोडमा खुल्छन् (कुनै पनि बेला यो सत्रको लागि बन्द गर्न मिल्छ)',
     guideMode: 'गाइड मोड',
     guideModeHint: 'अध्याय ०२–१४५ मा पनि गाइड बटन देखाउनुहोस्',
     sceneNuance: 'संवादको भावार्थ',
@@ -64,8 +64,8 @@ const ACCOUNT_UI_COPY = {
   zh: {
     signIn: '登录',
     signOut: '退出登录',
-    focusMode: '专注模式',
-    focusModeHint: '虚化周围界面，逐张卡片沉浸学习',
+    focusMode: '默认以专注模式打开课程',
+    focusModeHint: '打开课程时自动逐张呈现（可随时退出本次专注）',
     guideMode: '引导模式',
     guideModeHint: '在第 2–145 章中也显示引导按钮',
     sceneNuance: '对话语气解读',
@@ -74,8 +74,8 @@ const ACCOUNT_UI_COPY = {
   ko: {
     signIn: '로그인',
     signOut: '로그아웃',
-    focusMode: '집중 모드',
-    focusModeHint: '주변을 흐리게 하고 한 번에 한 카드씩 학습',
+    focusMode: '항상 집중 모드로 열기',
+    focusModeHint: '레슨을 기본으로 한 카드씩 엽니다 (언제든 이번 세션만 종료 가능)',
     guideMode: '가이드 모드',
     guideModeHint: '2~145장에서도 가이드 버튼 표시',
     sceneNuance: '대화 뉘앙스 해설',
@@ -700,12 +700,8 @@ function AccountPanel({ preferences, onClose, storageAvailable, orientationAnswe
       {!isArticoIOS && <FloatingClockSettings />}
       {!preferences.persistent && <small role="status">{t('Settings are saved for this visit only.')}</small>}
       <div className="ap-shortcuts">
-        <a href="#/foundation/orientation/study" onClick={onClose}>
-          <Glyph name="book" /><span>{t('How artico works')}</span><Glyph name="chevronRight" />
-        </a>
-        <a href="https://artico-connect.discourse.group/c/fina-a-learning-partner/5"
-          target="_blank" rel="noopener noreferrer">
-          <Icon name="user" /><span>{t('Practice with other learners')}</span><Glyph name="arrow" />
+        <a href="#/connect" onClick={onClose}>
+          <Icon name="discuss" /><span>{t('Discussion with other learners')}</span><Glyph name="chevronRight" />
         </a>
       </div>
     </div>

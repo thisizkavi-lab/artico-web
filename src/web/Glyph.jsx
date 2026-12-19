@@ -55,6 +55,12 @@ export default function Glyph({ name, size = 20 }) {
       <path d="m8.5 12 2.2 2.2L15.5 9.4M8.5 17h7" />
     </>,
     save: <path d="M6 3h12v18l-6-4-6 4Z" />,
+    download: (
+      <>
+        <path d="M12 4v11m0 0-4-4m4 4 4-4" />
+        <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+      </>
+    ),
   }
   return (
     <svg

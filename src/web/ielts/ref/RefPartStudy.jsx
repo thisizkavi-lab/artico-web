@@ -22,57 +22,93 @@ function ExampleRecording({ range: [audioId, first, last] }) {
   )
 }
 
-function PartExamples({ examples, skill, part, unit, title, main = false, action }) {
-  const [selection, setSelection] = useState(0)
-  const panel = useId()
-  const labelId = useId()
-  const [label, heading, prompt, quote, answer, explanation, audioRange] = examples[selection]
-  const booking = skill === 'listening' && part === 1
-  const item = (choice, index) => (
-    <button key={choice} type="button" aria-pressed={index === selection} aria-controls={panel}
-      onClick={() => setSelection(index)}>{choice}</button>
+function ExampleCard({ example, main }) {
+  const [label, heading, prompt, quote, answer, explanation, audioRange, meta] = example
+  return (
+    <article className="part-example-card" aria-label={label}>
+      <div className="part-example-source">
+        <span className="part-example-tag">{label}</span>
+        <h3>{heading}</h3>
+        {meta?.rule && <p className="part-example-rule">{meta.rule}</p>}
+        <p className="part-example-prompt">{prompt}</p>
+        {audioRange && <ExampleRecording range={audioRange} />}
+        <blockquote>{quote}</blockquote>
+      </div>
+      <div className="part-example-reason">
+        <p className="eyebrow">{main ? 'Why it works' : 'Answer and reason'}</p>
+        <strong>{answer}</strong>
+        <p>{explanation}</p>
+        {meta?.trap && (
+          <div className="part-example-trap">
+            <p className="eyebrow">Common trap</p>
+            <p>{meta.trap}</p>
+          </div>
+        )}
+      </div>
+    </article>
   )
+}
+
+function PartExamples({ examples, skill, part, unit, title, main = false, action }) {
+  const labelId = useId()
+  const formatItems = examples.filter((item) => item[7]?.group !== 'skill')
+  const skillItems = examples.filter((item) => item[7]?.group === 'skill')
+  const hasListeningSplit = skill === 'listening' && formatItems.length > 0 && skillItems.length > 0
+  const sections = hasListeningSplit
+    ? [
+        {
+          id: 'formats',
+          heading: 'Question formats',
+          note: `Common question types introduced in Part ${part}.`,
+          items: formatItems,
+        },
+        {
+          id: 'skill',
+          heading: 'Listening skill',
+          note: `A core habit that helps across Part ${part}.`,
+          items: skillItems,
+        },
+      ]
+    : [{ id: 'all', heading: null, note: null, items: examples }]
+
+  const sectionTitle = main
+    ? title
+    : skill === 'writing'
+      ? 'Task types'
+      : hasListeningSplit
+        ? 'Question formats and skills'
+        : 'Question formats'
 
   return (
     <section className={'part-short-examples' + (main ? ' is-main-example' : '')} aria-labelledby={labelId}>
       <header>
         <div className="part-example-title">
-          <h2 id={labelId}>{title}</h2>
+          <h2 id={labelId}>{sectionTitle}</h2>
           {action}
         </div>
-        {!main && <p>{booking
-          ? 'Revisit a detail from the recording.'
+        {!main && <p>{skill === 'listening'
+          ? `Understand each format, hear a real example and spot the common trap in Part ${part}.`
           : skill === 'reading'
-            ? `These question types can appear in any ${unit.toLowerCase()}.`
-            : 'Compare another way to approach the task.'}</p>}
+            ? `Understand each format, see how the evidence works and avoid common traps. Formats can appear in any ${unit.toLowerCase()}.`
+            : `Understand each task type, study a focused example and avoid common traps.`}</p>}
       </header>
-      <div className="part-example-picker">
-        {booking ? <>
-          <div role="group" aria-label="Question formats"><span>Question formats</span>
-            {item(examples[0][0], 0)}{item(examples[2][0], 2)}
+      <div className="part-example-groups">
+        {sections.map((group) => (
+          <div key={group.id} className="part-example-group" aria-label={group.heading || undefined}>
+            {group.heading && (
+              <div className="part-example-group-head">
+                <h3>{group.heading}</h3>
+                {group.note && <p>{group.note}</p>}
+              </div>
+            )}
+            <div className="part-example-stack">
+              {group.items.map((example) => (
+                <ExampleCard key={example[0]} example={example} main={main} />
+              ))}
+            </div>
           </div>
-          <div role="group" aria-label="Listening skill"><span>Listening skill</span>
-            {item(examples[1][0], 1)}
-          </div>
-        </> : (
-          <div role="group" aria-label="Choose an example">
-            {examples.map(([choice], index) => item(choice, index))}
-          </div>
-        )}
+        ))}
       </div>
-      <article className="part-example-card" id={panel} aria-label={label}>
-        <div className="part-example-source">
-          <h3>{heading}</h3>
-          <p className="part-example-prompt">{prompt}</p>
-          {audioRange && <ExampleRecording key={selection} range={audioRange} />}
-          <blockquote>{quote}</blockquote>
-        </div>
-        <div className="part-example-reason">
-          <p className="eyebrow">{main ? 'Why it works' : 'Answer and reason'}</p>
-          <strong>{answer}</strong>
-          <p>{explanation}</p>
-        </div>
-      </article>
     </section>
   )
 }

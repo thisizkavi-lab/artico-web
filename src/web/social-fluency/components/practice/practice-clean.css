@@ -944,7 +944,98 @@
 .prac-quiz-feedback-head {
   display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.prac-quiz-next-btn.is-inline {
+  min-height: 36px;
+  padding: 0 16px !important;
+  font-size: 13.5px;
+}
+
+.prac-quiz-title-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.prac-quiz-mode-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ui-action, #2d5be3) 12%, var(--ui-sheet, #ffffff));
+  color: var(--ui-link, #2350c4);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.prac-quiz-finish-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.prac-quiz-perfect-note {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ui-muted, #5b6b7f);
+}
+
+.prac-quiz-retry-btn {
+  min-height: 42px;
+  padding: 0 18px !important;
+  border-radius: 999px !important;
+  font-size: 14px;
+}
+
+.prac-hidden-sel-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  flex-wrap: wrap;
+  padding: 9px 14px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--ui-action, #2d5be3) 6%, var(--ui-sheet, #ffffff));
+  border: 1px solid color-mix(in srgb, var(--ui-action, #2d5be3) 18%, var(--ui-rule, #dce5f0));
+  font-size: 13px;
+  color: var(--ui-muted, #4f6277);
+}
+
+.prac-hidden-sel-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.prac-hidden-sel-actions button,
+.ip-page .prac-hidden-sel-actions button {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--ui-rule, #dce5f0);
+  background: var(--ui-sheet, #ffffff);
+  color: var(--ui-link, #2350c4);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.prac-hidden-sel-actions button:hover,
+.ip-page .prac-hidden-sel-actions button:hover {
+  background: var(--ui-selected, #eaf0fc);
+}
+
+.prac-complete-breakdown {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  color: var(--ui-muted, #5b6b7f);
 }
 
 .prac-quiz-verdict {

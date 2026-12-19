@@ -25,6 +25,7 @@ import {
   useLearnerVoiceGender,
   type VoiceGender,
 } from '../../../voicePreference';
+import { adaptTextForVoice } from '../../../voiceGenderText';
 import { groupForSocialRecording, recordedClip } from '../../../recordedCourseAudio';
 import { PersonAvatar } from '../PersonAvatar';
 import { SpotArtwork } from '../SpotArtwork';
@@ -1473,10 +1474,15 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
                           {turn.lines.map((line, lIdx) => {
                             const isLinePlaying = playingLineId === line.id;
                             const isTarget = highlightedLineId === line.id;
-                            const lineMeaning =
+                            const displayEn = adaptTextForVoice(line.id, turn.voiceGender, line.en);
+                            const spokenForVoice = adaptTextForVoice(line.id, turn.voiceGender, line.spokenText);
+                            const rawMeaning =
                               lang !== 'en' && line.meaning
                                 ? resolveText(line.meaning, lang).trim()
                                 : '';
+                            const lineMeaning = rawMeaning
+                              ? adaptTextForVoice(line.id, turn.voiceGender, rawMeaning)
+                              : '';
 
                             return (
                               <div
@@ -1499,12 +1505,12 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
                                     } ${lIdx === 0 ? 'is-primary' : 'is-alt'}${
                                       isLinePlaying ? ' is-playing' : ''
                                     }${isTarget ? ' is-focused-line' : ''}`}
-                                    {...warm(line.id, line.spokenText, turn.voiceGender)}
-                                    aria-label={`${ui.listen}: ${line.en}`}
+                                    {...warm(line.id, spokenForVoice, turn.voiceGender)}
+                                    aria-label={`${ui.listen}: ${displayEn}`}
                                     onClick={() =>
                                       playSingleClusterLine(
                                         line.id,
-                                        line.spokenText,
+                                        spokenForVoice,
                                         turn.speakerIdx,
                                         turn.voiceGender
                                       )
@@ -1512,7 +1518,7 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
                                   >
                                     <span className="ar-spatial-copy">
                                       <span lang="en" className="ar-spatial-text">
-                                        {line.en}
+                                        {displayEn}
                                       </span>
                                       {lineMeaning && (
                                         <span className="ar-spatial-meaning">
@@ -1625,10 +1631,15 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
           ) => {
             const isLinePlaying = playingLineId === line.id;
             const isTarget = highlightedLineId === line.id;
-            const lineMeaning =
+            const displayEn = adaptTextForVoice(line.id, voiceGender, line.en);
+            const spokenForVoice = adaptTextForVoice(line.id, voiceGender, line.spokenText);
+            const rawMeaning =
               lang !== 'en' && line.meaning
                 ? resolveText(line.meaning, lang).trim()
                 : '';
+            const lineMeaning = rawMeaning
+              ? adaptTextForVoice(line.id, voiceGender, rawMeaning)
+              : '';
             const lineTag = line.tag ? resolveText(line.tag, lang).trim() : '';
 
             return (
@@ -1639,14 +1650,14 @@ export const PhraseClustersCard: React.FC<PhraseClustersProps> = ({
                   className={`ar-imsg-pill ${tone}${
                     isLinePlaying ? ' is-playing' : ''
                   }${isTarget ? ' is-focused-line' : ''}`}
-                  {...warm(line.id, line.spokenText, voiceGender)}
-                  aria-label={`${ui.listen}: ${line.en}`}
+                  {...warm(line.id, spokenForVoice, voiceGender)}
+                  aria-label={`${ui.listen}: ${displayEn}`}
                   onClick={() =>
-                    playSingleClusterLine(line.id, line.spokenText, speakerIdx, voiceGender)
+                    playSingleClusterLine(line.id, spokenForVoice, speakerIdx, voiceGender)
                   }
                 >
                   <span lang="en" className="ar-imsg-text">
-                    {line.en}
+                    {displayEn}
                   </span>
                   {lineTag && <span className="ar-imsg-tag">{lineTag}</span>}
                   <span className={`ar-imsg-speaker${isLinePlaying ? ' is-animating' : ''}`} aria-hidden="true">
@@ -1821,7 +1832,12 @@ export const VocabCardsCard: React.FC<VocabCardsProps> = ({
     if (!item.example) return;
     const key = `ex:${item.id}`;
     setActiveAudioKey(key);
-    speak(item.exampleSpokenText || item.example, {
+    const spokenExample = adaptTextForVoice(
+      `${item.id}-example`,
+      voiceGender,
+      item.exampleSpokenText || item.example
+    );
+    speak(spokenExample, {
       recordingId: `${item.id}-example`,
       voiceGender,
       onEnd: () => {
@@ -1874,28 +1890,36 @@ export const VocabCardsCard: React.FC<VocabCardsProps> = ({
           </div>
         </button>
 
-        {item.example && (
-          <button
-            type="button"
-            className={`ar-vocab-example-btn${isSpeakingEx ? ' is-playing' : ''}`}
-            {...warm(item.id + '-example', item.exampleSpokenText || item.example, voiceGender)}
-            onClick={() => playExample(item)}
-            aria-label={`${ui.hearSentenceLabel}: ${item.example}`}
-          >
-            <span lang="en" className="ar-vocab-word-example">
-              &ldquo;
-              {renderUnderlinedExample(
-                item.example,
-                item.exampleUnderline,
-                item.en
-              )}
-              &rdquo;
-            </span>
-            <span className="ar-vocab-example-speaker" aria-hidden="true">
-              <GlyphSvg name="speaker" size={14} />
-            </span>
-          </button>
-        )}
+        {item.example && (() => {
+          const exDisplay = adaptTextForVoice(`${item.id}-example`, voiceGender, item.example);
+          const exSpoken = adaptTextForVoice(
+            `${item.id}-example`,
+            voiceGender,
+            item.exampleSpokenText || item.example
+          );
+          return (
+            <button
+              type="button"
+              className={`ar-vocab-example-btn${isSpeakingEx ? ' is-playing' : ''}`}
+              {...warm(item.id + '-example', exSpoken, voiceGender)}
+              onClick={() => playExample(item)}
+              aria-label={`${ui.hearSentenceLabel}: ${exDisplay}`}
+            >
+              <span lang="en" className="ar-vocab-word-example">
+                &ldquo;
+                {renderUnderlinedExample(
+                  exDisplay,
+                  item.exampleUnderline,
+                  item.en
+                )}
+                &rdquo;
+              </span>
+              <span className="ar-vocab-example-speaker" aria-hidden="true">
+                <GlyphSvg name="speaker" size={14} />
+              </span>
+            </button>
+          );
+        })()}
       </article>
     );
   };

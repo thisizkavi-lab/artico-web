@@ -182,6 +182,8 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', ac
   else if (route.page === 'courses' && ['/courses?social', '/courses?foundation'].includes(route.path))
     items = [learn, { label:t(route.path === '/courses?social' ? 'Social Fluency' : 'Level Zero') }]
   else if (route.page === 'account') items = [{label:t('Account')}]
+  else if (route.page === 'connect')
+    items = [{ label:t('Home'), href:'#/home' }, { label:t('Artico Connect') }]
   else if (route.page === 'self-assessment')
     items = [{ label:t('Home'), href:'#/home' }, { label:selfAssessmentCopy(activeLanguage).pageTitle }]
   else if (route.page === 'saved' || route.page === 'progress')

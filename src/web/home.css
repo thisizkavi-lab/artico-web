@@ -73,6 +73,8 @@
 }
 .ah-home .path-heading h1 { overflow-wrap: anywhere; }
 .ah-dashboard { display: grid; align-items: stretch; gap: clamp(13px, 2.5cqi, 24px); }
+.ah-memory-band { width: 100%; min-width: 0; }
+.ah-memory-band .mfc-card { border-radius: var(--path-radius); box-shadow: var(--path-shadow); }
 .ah-home .ah-feature {
   display: grid; grid-template-columns: minmax(0, 1fr) clamp(68px, 26%, 148px);
   align-items: center; gap: clamp(8px, 2cqi, 20px);
@@ -241,9 +243,11 @@
 .ah-desk-art svg { display: block; width: 32px; height: auto; }
 .ah-desk-art[data-desk-art=orientation] { --ah-art-paper: #dfefe3; }
 .ah-desk-art[data-desk-art=saved] { --ah-art-paper: #ede7f9; }
+.ah-desk-art[data-desk-art=connect] { --ah-art-paper: #f7ece0; }
 .aw-app[data-theme=ink] .ah-desk-art { --ah-art-paper: #435d7e; }
 .aw-app[data-theme=ink] .ah-desk-art[data-desk-art=orientation] { --ah-art-paper: #46635c; }
 .aw-app[data-theme=ink] .ah-desk-art[data-desk-art=saved] { --ah-art-paper: #534c70; }
+.aw-app[data-theme=ink] .ah-desk-art[data-desk-art=connect] { --ah-art-paper: #5c4e43; }
 
 /* Post-Level-Zero conditional prompt on Learn */
 .ah-complete-prompt {

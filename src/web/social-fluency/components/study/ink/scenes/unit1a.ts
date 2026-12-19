@@ -45,36 +45,36 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
     blockId: 'l1-conv-2',
     room: 'cafe',
     cast: ['emma', 'sakura'],
-    atlases: ['ted-cafe', 'ted-pair', 'ted-emma', 'ted-sakura', 'ted-sakura-extra'],
+    atlases: ['ted-cafe', 'ted-pair', 'ted-emma', 'ted-sakura', 'ted-sakura-extra', 'ted-sakura-coffee'],
     turns: {
       1: {
         shot: 'wide',
-        base: ['pocket', 'listen'],
+        base: ['pocket', 'sakura_stand_coffee_hold'],
         posesL: [[0, .28, 'wave'], [.28, .62, 'pass'], [1.52, INF, 'ask']],
-        posesR: [[0, .36, 'queue'], [.36, .86, 'turn']],
+        posesR: [[0, .36, 'queue'], [.36, INF, 'sakura_stand_coffee_hold']],
         eyesR: [[.28, .36, 'left'], [.36, .46, 'blink'], [1.57, 1.72, 'blink']],
         eyesL: [[.64, .77, 'blink']],
       },
       2: {
         shot: 'closeup',
-        base: ['pocket', 'listen'],
-        posesR: [[.46, 1.18, 'warm'], [2.95, INF, 'soften']],
+        base: ['pocket', 'sakura_stand_coffee_hold'],
+        posesR: [[.42, 1.45, 'sakura_stand_coffee_show']],
         posesL: [[2.42, 3.30, 'lean']],
         eyesL: [[1.63, 1.78, 'blink'], [2.65, 3.04, 'down']],
         eyesR: [[2.10, 2.23, 'blink']],
       },
       3: {
         shot: 'near',
-        base: ['pocket', 'listen'],
+        base: ['pocket', 'sakura_stand_coffee_hold'],
         posesL: [[1.64, 2.20, 'busy'], [2.62, INF, 'ask']],
         eyesR: [[.89, 1.03, 'blink'], [2.40, 2.54, 'blink']],
         eyesL: [[1.29, 1.64, 'down']],
       },
       4: {
         shot: 'two',
-        base: ['pocket', 'listen'],
+        base: ['pocket', 'sakura_stand_coffee_hold'],
         posesL: [[2.74, INF, 'lean']],
-        posesR: [[2.85, 3.45, 'warm']],
+        posesR: [[.55, 2.45, 'sakura_stand_coffee_show']],
         eyesR: [[1.31, 2.11, 'right'], [2.29, 2.43, 'blink']],
         eyesL: [[1.78, 2.20, 'down'], [2.63, 2.77, 'blink']],
       },
@@ -892,13 +892,13 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
   },
   // Wave 1 Unit I — 9 new zero-shortcut scenes (Park 2p/3p, Rainy Lobby, Café line, Party, Hallway, Breakroom).
 
-  // L02-1: Before the Neighborhood Run Club — Park track (Maya left, Raju right, standing).
+  // L02-1: Before the Neighborhood Run Club — Crowded park track (Maya left, Raju right, standing).
   'l2-conv-1': {
     id: 'l2-conv-1',
     blockId: 'l2-conv-1',
     room: 'park',
     cast: ['maya', 'raju'],
-    atlases: ['ted-park', 'ted-asha-stand', 'ted-raju-stand'],
+    atlases: ['ted-park-runclub', 'ted-asha-stand', 'ted-raju-stand'],
     turns: {
       1: {
         shot: 'wide',
@@ -939,7 +939,7 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
     blockId: 'l2-conv-2',
     room: 'park',
     cast: ['sam', 'raju', 'maya'],
-    atlases: ['ted-park', 'ted-sam-stand', 'ted-raju-stand', 'ted-asha-stand'],
+    atlases: ['ted-park-runclub', 'ted-sam-stand', 'ted-raju-stand', 'ted-asha-stand'],
     turns: {
       1: {
         shot: 'wide',

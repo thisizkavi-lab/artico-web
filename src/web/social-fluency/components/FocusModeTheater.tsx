@@ -33,8 +33,11 @@ export const FOCUS_UI_COPY: Record<
     focusButton: string;
     focusButtonTitle: string;
     exitFocus: string;
+    exitFocusTitle: string;
     previous: string;
     next: string;
+    prevSection: string;
+    nextSection: string;
     studyLabel: string;
     practiceLabel: string;
     jumpToCard: string;
@@ -54,8 +57,11 @@ export const FOCUS_UI_COPY: Record<
     focusButton: 'Focus',
     focusButtonTitle: 'Focus mode — study one card at a time',
     exitFocus: 'Exit focus',
+    exitFocusTitle: 'Exit focus for this session (Esc)',
     previous: 'Previous',
     next: 'Next',
+    prevSection: 'Previous section',
+    nextSection: 'Next section',
     studyLabel: 'Study',
     practiceLabel: 'Practice',
     jumpToCard: 'Jump to card',
@@ -75,8 +81,11 @@ export const FOCUS_UI_COPY: Record<
     focusButton: '集中',
     focusButtonTitle: 'フォーカスモード — 1枚ずつ集中して学習',
     exitFocus: '集中を終了',
+    exitFocusTitle: '今回の集中モードを終了 (Esc)',
     previous: '前へ',
     next: '次へ',
+    prevSection: '前のセクション',
+    nextSection: '次のセクション',
     studyLabel: '学習',
     practiceLabel: '練習',
     jumpToCard: 'カードを選ぶ',
@@ -96,8 +105,11 @@ export const FOCUS_UI_COPY: Record<
     focusButton: 'फोकस',
     focusButtonTitle: 'फोकस मोड — एकपटकमा एउटा कार्डमा केन्द्रित',
     exitFocus: 'फोकस बन्द',
+    exitFocusTitle: 'यो सत्रको फोकस बन्द गर्नुहोस् (Esc)',
     previous: 'अघिल्लो',
     next: 'अर्को',
+    prevSection: 'अघिल्लो खण्ड',
+    nextSection: 'अर्को खण्ड',
     studyLabel: 'अध्ययन',
     practiceLabel: 'अभ्यास',
     jumpToCard: 'कार्ड छान्नुहोस्',
@@ -117,8 +129,11 @@ export const FOCUS_UI_COPY: Record<
     focusButton: '专注',
     focusButtonTitle: '专注模式 — 逐张卡片沉浸学习',
     exitFocus: '退出专注',
+    exitFocusTitle: '退出本次专注模式 (Esc)',
     previous: '上一张',
     next: '下一张',
+    prevSection: '上一部分',
+    nextSection: '下一部分',
     studyLabel: '学习',
     practiceLabel: '练习',
     jumpToCard: '跳转卡片',
@@ -138,8 +153,11 @@ export const FOCUS_UI_COPY: Record<
     focusButton: '집중',
     focusButtonTitle: '집중 모드 — 한 번에 한 카드씩 학습',
     exitFocus: '집중 종료',
+    exitFocusTitle: '이번 세션 집중 모드 종료 (Esc)',
     previous: '이전',
     next: '다음',
+    prevSection: '이전 섹션',
+    nextSection: '다음 섹션',
     studyLabel: '학습',
     practiceLabel: '연습',
     jumpToCard: '카드로 이동',
@@ -344,10 +362,19 @@ export const FocusModeTheater: React.FC<FocusModeTheaterProps> = ({
 
   const handleExit = useCallback(() => {
     stopSpeech();
-    const targetSection =
-      mode === 'study' && currentStudySlide ? currentStudySlide.sectionId : undefined;
+    let targetSection: string | undefined;
+    if (mode === 'study' && currentStudySlide) {
+      targetSection = currentStudySlide.sectionId;
+    } else if (mode === 'practice' && currentPracticeStage) {
+      targetSection =
+        currentPracticeStage.id === 'quiz'
+          ? 'ip-situations'
+          : currentPracticeStage.id === 'rehearsal'
+            ? 'scene-rehearsal'
+            : 'practice-entry-heading';
+    }
     onExit(targetSection);
-  }, [currentStudySlide, mode, onExit]);
+  }, [currentPracticeStage, currentStudySlide, mode, onExit]);
 
   // Keyboard navigation: Esc exits, ArrowLeft / ArrowRight steps slides
   useEffect(() => {
@@ -587,7 +614,7 @@ export const FocusModeTheater: React.FC<FocusModeTheaterProps> = ({
               className="fm-exit-btn"
               onClick={handleExit}
               aria-label={copy.exitFocus}
-              title={`${copy.exitFocus} (Esc)`}
+              title={copy.exitFocusTitle}
             >
               <svg
                 width="14"
@@ -606,9 +633,11 @@ export const FocusModeTheater: React.FC<FocusModeTheaterProps> = ({
           </div>
         </div>
 
-        <div className="fm-progress-track" aria-hidden="true">
-          <div className="fm-progress-fill" style={{ width: `${progressPct}%` }} />
-        </div>
+        {mode === 'study' && (
+          <div className="fm-progress-track" aria-hidden="true">
+            <div className="fm-progress-fill" style={{ width: `${progressPct}%` }} />
+          </div>
+        )}
       </header>
 
       {/* Center elevated card stage */}
@@ -840,7 +869,7 @@ export const FocusModeTheater: React.FC<FocusModeTheaterProps> = ({
                   strokeLinejoin="round"
                 />
               </svg>
-              <span>{copy.previous}</span>
+              <span>{copy.prevSection}</span>
             </button>
 
             <span className="fm-practice-step-indicator">
@@ -853,7 +882,7 @@ export const FocusModeTheater: React.FC<FocusModeTheaterProps> = ({
               disabled={practiceStageIdx >= practiceStages.length - 1}
               onClick={() => goToPracticeStage(practiceStageIdx + 1)}
             >
-              <span>{copy.next}</span>
+              <span>{copy.nextSection}</span>
               <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                 <path
                   d="M6 3.5 10.5 8 6 12.5"

@@ -743,3 +743,60 @@
   color: var(--ui-link) !important;
 }
 .aw-app.is-english-pilot .ie2-ref .audio-frame input[type=range] { background: var(--ui-sheet); }
+
+/* Foundation Tongue Twisters & video card contrast across all 6 themes (especially Ink dark mode). */
+.aw-app.is-english-pilot .rf-page .youtube-player-launch {
+  background: var(--ui-raised);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .rf-page .youtube-player-launch-title {
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .rf-page .youtube-player-caption a {
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .rf-page.rf-tongue-lesson .ip-lesson-heading .ip-heading-title h1,
+.aw-app.is-english-pilot .rf-page.rf-tongue-lesson .tt-study .tt-library > h2,
+.aw-app.is-english-pilot .rf-page.rf-tongue-lesson .tt-study .tt-copy p strong,
+.aw-app.is-english-pilot .rf-page .tt-study .tt-reader-phrase,
+.aw-app.is-english-pilot .rf-page .tt-practice-gallery .tt-practice-name,
+.aw-app.is-english-pilot .rf-page .tt-practice-gallery .tt-practice-verse {
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .rf-page.rf-tongue-lesson .ip-lesson-heading > p:not(.ip-kicker),
+.aw-app.is-english-pilot .rf-page.rf-tongue-lesson .tt-study .tt-level-heading h3,
+.aw-app.is-english-pilot .rf-page.rf-tongue-lesson .tt-study .tt-level-heading > span,
+.aw-app.is-english-pilot .rf-page.rf-tongue-lesson .tt-study .tt-copy p,
+.aw-app.is-english-pilot .rf-page.rf-tongue-lesson .tt-study .tt-reader-notice-label,
+.aw-app.is-english-pilot .rf-page.rf-tongue-lesson .tt-study .tt-reader-notice p,
+.aw-app.is-english-pilot .rf-page .tt-study .tt-reader-number,
+.aw-app.is-english-pilot .rf-page .tt-study .tt-reader-target,
+.aw-app.is-english-pilot .rf-page .tt-study .tt-reader-audio-actions .tt-reader-control,
+.aw-app.is-english-pilot .rf-page .tt-practice-topline {
+  color: var(--ui-muted);
+}
+.aw-app.is-english-pilot .rf-page .tt-study .tt-level-heading,
+.aw-app.is-english-pilot .rf-page .tt-study .tt-reader-entry {
+  border-color: var(--ui-rule);
+}
+.aw-app.is-english-pilot .rf-page .tt-study .tt-reader-rule {
+  background: var(--ui-rule);
+}
+.aw-app.is-english-pilot .rf-page .tt-study .tt-reader-audio-actions .tt-reader-control:hover:not(:disabled) {
+  background: var(--ui-raised);
+  color: var(--ui-copy);
+}
+.aw-app.is-english-pilot .rf-page .tt-study .tt-reader-audio-actions .tt-reader-control.is-active {
+  background: var(--ui-selected);
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .rf-page .tt-study .tt-reader-notice {
+  background: color-mix(in srgb, var(--ui-warn-bg) 52%, var(--ui-canvas));
+  border-color: color-mix(in srgb, var(--ui-warn) 24%, var(--ui-rule));
+}
+.aw-app.is-english-pilot .rf-page .tt-practice-gallery .tt-transport-main button:not(.theory-audio-play),
+.aw-app.is-english-pilot .rf-page .tt-practice-gallery .tt-twister-switcher button:not(.tt-switcher-next) {
+  background: var(--ui-sheet);
+  border-color: var(--ui-rule);
+  color: var(--ui-copy);
+}

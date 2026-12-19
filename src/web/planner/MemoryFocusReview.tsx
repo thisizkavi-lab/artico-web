@@ -24,6 +24,8 @@ import {
   resolvePhraseSpotVisual,
 } from '../social-fluency/components/practice/practiceVisuals';
 import { useLearnerStore } from '../social-fluency/lib/store';
+import { useLearnerVoiceGender } from '../voicePreference';
+import { adaptTextForVoice } from '../voiceGenderText';
 import { recordRecall } from './schedule';
 import {
   cardRetrievability,
@@ -38,6 +40,7 @@ import {
   type FsrsRating,
 } from './fsrs';
 import { MemoryForecastCard, MEMORY_FORECAST_COPY } from './MemoryForecastCard';
+import { LanguageSelector } from '../Language';
 import './memory-focus-review.css';
 
 export interface MemoryFocusReviewProps {
@@ -91,7 +94,7 @@ const REVIEW_COPY: Record<
     exit: 'Exit review',
     promptInstruction: 'Say the natural English expression aloud from memory, then check.',
     showAnswer: 'Show answer',
-    hintButton: 'First word hint',
+    hintButton: 'Hint',
     listen: 'Listen',
     stop: 'Stop',
     slow: '0.8×',
@@ -99,12 +102,12 @@ const REVIEW_COPY: Record<
     stopRecording: 'Stop rec',
     playMyVoice: 'My voice',
     typicalReply: 'Natural reply',
-    howDidItFeel: 'How easily did you recall it?',
+    howDidItFeel: 'How did it feel to say?',
     ratings: {
-      1: { label: 'Again', sub: 'Missed' },
-      2: { label: 'Hard', sub: 'Effortful' },
-      3: { label: 'Good', sub: 'Recalled' },
-      4: { label: 'Easy', sub: 'Automatic' },
+      1: { label: 'Needs practice', sub: 'Review soon' },
+      2: { label: 'Getting closer', sub: 'Keep building' },
+      3: { label: 'Getting closer', sub: 'Steady pace' },
+      4: { label: 'Easy to say', sub: 'Feels natural' },
     },
     newConsolidation: 'Day-1 consolidation',
     recallWindow: (d, pct) =>
@@ -127,7 +130,7 @@ const REVIEW_COPY: Record<
     exit: '終了',
     promptInstruction: 'まず記憶を頼りに英語で声に出してから、答えを確認しましょう。',
     showAnswer: '答えを見る',
-    hintButton: '最初の単語ヒント',
+    hintButton: 'ヒント',
     listen: '聞く',
     stop: '停止',
     slow: '0.8倍',
@@ -135,12 +138,12 @@ const REVIEW_COPY: Record<
     stopRecording: '録音停止',
     playMyVoice: '自分の声',
     typicalReply: '自然な返答例',
-    howDidItFeel: 'どのくらい自然に思い出せましたか？',
+    howDidItFeel: '声に出してみてどうでしたか？',
     ratings: {
-      1: { label: 'もう一度', sub: '出なかった' },
-      2: { label: '少し迷った', sub: '時間がかかった' },
-      3: { label: '思い出せた', sub: 'ちょうど良い' },
-      4: { label: '瞬時に出た', sub: '自動的' },
+      1: { label: 'まだ難しい', sub: '早めに復習' },
+      2: { label: 'もう少し', sub: '定着させる' },
+      3: { label: 'もう少し', sub: 'いいペース' },
+      4: { label: '言える！', sub: '自然に出た' },
     },
     newConsolidation: '初回定着チェック',
     recallWindow: (d, pct) =>
@@ -163,7 +166,7 @@ const REVIEW_COPY: Record<
     exit: 'बन्द गर्नुहोस्',
     promptInstruction: 'पहिले सम्झेर अङ्ग्रेजीमा स्वरले बोल्नुहोस्, अनि उत्तर हेर्नुहोस्।',
     showAnswer: 'उत्तर हेर्नुहोस्',
-    hintButton: 'पहिलो शब्द सङ्केत',
+    hintButton: 'सङ्केत',
     listen: 'सुन्नुहोस्',
     stop: 'रोक्नुहोस्',
     slow: '0.8×',
@@ -171,12 +174,12 @@ const REVIEW_COPY: Record<
     stopRecording: 'रोक्नुहोस्',
     playMyVoice: 'मेरो आवाज',
     typicalReply: 'स्वाभाविक जवाफ',
-    howDidItFeel: 'कति सहजै सम्झनुभयो?',
+    howDidItFeel: 'भन्न कस्तो लाग्यो?',
     ratings: {
-      1: { label: 'फेरि', sub: 'बिर्सें' },
-      2: { label: 'गाह्रो', sub: 'समय लाग्यो' },
-      3: { label: 'राम्रो', sub: 'सम्झें' },
-      4: { label: 'सजिलो', sub: 'तुरुन्त आयो' },
+      1: { label: 'अझै अभ्यास चाहिन्छ', sub: 'फेरि छिट्टै' },
+      2: { label: 'बानी पर्दैछ', sub: 'स्थिर गति' },
+      3: { label: 'बानी पर्दैछ', sub: 'राम्रो सुधार' },
+      4: { label: 'सजिलै भन्न सक्छु', sub: 'स्वाभाविक भयो' },
     },
     newConsolidation: 'पहिलो दिनको अभ्यास',
     recallWindow: (d, pct) =>
@@ -199,7 +202,7 @@ const REVIEW_COPY: Record<
     exit: '退出复习',
     promptInstruction: '先凭记忆大声说出自然的英语表达，再核对答案。',
     showAnswer: '查看答案',
-    hintButton: '首词提示',
+    hintButton: '提示',
     listen: '收听',
     stop: '停止',
     slow: '0.8×',
@@ -207,12 +210,12 @@ const REVIEW_COPY: Record<
     stopRecording: '停止录音',
     playMyVoice: '我的声音',
     typicalReply: '常见回应',
-    howDidItFeel: '这次回忆有多轻松？',
+    howDidItFeel: '说起来感觉怎么样？',
     ratings: {
-      1: { label: '重来', sub: '没想起来' },
-      2: { label: '困难', sub: '比较费力' },
-      3: { label: '良好', sub: '顺利想起' },
-      4: { label: '轻松', sub: '脱口而出' },
+      1: { label: '还要多练', sub: '尽快巩固' },
+      2: { label: '快熟悉了', sub: '稳步加深' },
+      3: { label: '快熟悉了', sub: '节奏刚好' },
+      4: { label: '很顺口！', sub: '自然脱口而出' },
     },
     newConsolidation: '首日巩固回忆',
     recallWindow: (d, pct) =>
@@ -235,7 +238,7 @@ const REVIEW_COPY: Record<
     exit: '종료',
     promptInstruction: '먼저 기억으로 영어를 소리 내어 말한 뒤 정답을 확인해 보세요.',
     showAnswer: '정답 보기',
-    hintButton: '첫 단어 힌트',
+    hintButton: '힌트',
     listen: '듣기',
     stop: '정지',
     slow: '0.8×',
@@ -243,12 +246,12 @@ const REVIEW_COPY: Record<
     stopRecording: '녹음 정지',
     playMyVoice: '내 목소리',
     typicalReply: '자연스러운 대답',
-    howDidItFeel: '얼마나 자연스럽게 떠올랐나요?',
+    howDidItFeel: '말해 보니 어땠나요?',
     ratings: {
-      1: { label: '다시', sub: '기억 안 남' },
-      2: { label: '어려움', sub: '고민됨' },
-      3: { label: '좋음', sub: '잘 떠올림' },
-      4: { label: '쉬움', sub: '즉시 나옴' },
+      1: { label: '더 연습할래요', sub: '곧 다시 복습' },
+      2: { label: '익숙해지는 중', sub: '꾸준히 익히기' },
+      3: { label: '익숙해지는 중', sub: '좋은 속도' },
+      4: { label: '편하게 말해요!', sub: '자연스러워요' },
     },
     newConsolidation: '첫날 정착 복습',
     recallWindow: (d, pct) =>
@@ -276,33 +279,77 @@ function redactTargetPhrase(cue: string, target: string): string {
     .trim();
 }
 
+const SHORT_GLUE = new Set(['a', 'an', 'the', 'to', 'of', 'in', 'on', 'at', 'i', 'it', 'is', 'be', 'do', 'so', 'or', 'my', 'me', 'up']);
+
+function maskWord(token: string): string {
+  const lead = token.match(/^[^A-Za-z0-9']+/)?.[0] ?? '';
+  const trail = token.match(/[^A-Za-z0-9']+$/)?.[0] ?? '';
+  return `${lead}___${trail}`;
+}
+
+function buildScaffoldHint(target: string): string {
+  const words = target.trim().split(/\s+/).filter(Boolean);
+  if (words.length === 0) return '';
+  if (words.length === 1) {
+    const w = words[0]!;
+    const trail = w.match(/[^A-Za-z0-9']+$/)?.[0] ?? '';
+    const core = trail ? w.slice(0, -trail.length) : w;
+    const keep = Math.max(2, Math.ceil(core.length * 0.4));
+    return `${core.slice(0, keep)}___${trail}`;
+  }
+  if (words.length === 2) {
+    return `${words[0]} ${maskWord(words[1]!)}`;
+  }
+  if (words.length <= 4) {
+    return words.map((w, i) => (i === 0 || i === words.length - 1 ? w : maskWord(w))).join(' ');
+  }
+  // 5+ words: show start word, a meaningful middle anchor word, and ending word
+  const midTarget = Math.floor(words.length / 2);
+  let midIdx = midTarget;
+  const cleanWord = (w: string) => w.toLowerCase().replace(/[^a-z']/g, '');
+  if (SHORT_GLUE.has(cleanWord(words[midIdx]!))) {
+    const candidates = [midTarget - 1, midTarget + 1, midTarget - 2, midTarget + 2].filter(
+      (i) => i > 0 && i < words.length - 1
+    );
+    const better = candidates.find((i) => !SHORT_GLUE.has(cleanWord(words[i]!)));
+    if (better !== undefined) midIdx = better;
+  }
+  return words
+    .map((w, i) => (i === 0 || i === midIdx || i === words.length - 1 ? w : maskWord(w)))
+    .join(' ');
+}
+
 function buildCuePrompt(
   phrase: PracticePhraseItem,
-  lang: SupportLang
+  lang: SupportLang,
+  revealed: boolean,
+  voiceGender: 'female' | 'male'
 ): { primary: string; secondary: string | null; firstWordHint: string } {
-  const target = phrase.practiceKind === 'vocab' ? phrase.vocabWord || phrase.en : phrase.en;
-  const words = target.trim().split(/\s+/);
-  const firstWordHint =
-    words.length > 1 ? `${words[0]} …` : `${target.slice(0, Math.min(2, target.length))}…`;
+  const target =
+    phrase.practiceKind === 'vocab'
+      ? phrase.vocabWord || phrase.en
+      : adaptTextForVoice(phrase.id, voiceGender, phrase.en);
+  const firstWordHint = buildScaffoldHint(target);
 
   const localizedMeaning = phrase.meaning?.[lang]?.trim() || '';
   const localizedCue = phrase.contextCue?.[lang]?.trim() || phrase.contextCue?.en?.trim() || '';
+  const safeCue = revealed ? localizedCue : redactTargetPhrase(localizedCue, target);
 
   if (lang !== 'en' && localizedMeaning && localizedMeaning.toLowerCase() !== target.toLowerCase()) {
     return {
       primary: localizedMeaning,
-      secondary: localizedCue ? redactTargetPhrase(localizedCue, target) : null,
+      secondary: safeCue || null,
       firstWordHint,
     };
   }
 
-  // English-only mode: avoid leaking the target phrase verbatim
+  // English-only mode: avoid leaking the target phrase verbatim before reveal
   const safeMeaningEn =
     phrase.meaning?.en &&
     phrase.meaning.en.trim().toLowerCase() !== target.trim().toLowerCase()
       ? phrase.meaning.en.trim()
       : '';
-  const safeCueEn = redactTargetPhrase(localizedCue, target);
+  const safeCueEn = safeCue;
 
   if (safeMeaningEn) {
     const rest =
@@ -334,6 +381,7 @@ export const MemoryFocusReview: React.FC<MemoryFocusReviewProps> = ({
   const copy = REVIEW_COPY[lang] ?? REVIEW_COPY.en;
   const forecastCopy = MEMORY_FORECAST_COPY[lang] ?? MEMORY_FORECAST_COPY.en;
   const { memoryCards, recordMemoryReview } = useLearnerStore();
+  const [learnerVoiceGender] = useLearnerVoiceGender();
 
   // Freeze queue at session start so updating a card's due date never shifts mid-session indices
   const [queue] = useState<string[]>(() => [...phraseIds]);
@@ -400,10 +448,11 @@ export const MemoryFocusReview: React.FC<MemoryFocusReviewProps> = ({
       return fetched;
     };
 
-    void loadRecordingGroup(socialRecordingGroup(currentChapter));
-
-    void loadLesson(currentChapter)
-      .then((lessonData) => {
+    void Promise.all([
+      loadRecordingGroup(socialRecordingGroup(currentChapter)),
+      loadLesson(currentChapter),
+    ])
+      .then(([, lessonData]) => {
         if (cancelled) return;
         const found = lessonData.practicePhrases.find((p) => p.id === currentId) ?? null;
         if (!found) {
@@ -444,10 +493,10 @@ export const MemoryFocusReview: React.FC<MemoryFocusReviewProps> = ({
     };
   }, [currentId, currentChapter, index, queue, retryNonce]);
 
-  const targetSpoken = phrase ? practiceRecordingText(phrase) : '';
+  const targetSpoken = phrase ? practiceRecordingText(phrase, learnerVoiceGender) : '';
 
   const player = useMemo(
-    () => createPracticePlayback(`mfr-${phrase?.id ?? 'none'}`, targetSpoken, setAudio),
+    () => createPracticePlayback(`practice-${phrase?.id ?? 'none'}`, targetSpoken, setAudio),
     [phrase?.id, targetSpoken]
   );
   const recorder = useMemo(() => createPracticeVoice(player.stop, setVoice), [player]);
@@ -548,11 +597,8 @@ export const MemoryFocusReview: React.FC<MemoryFocusReviewProps> = ({
           handleRate(1);
         } else if (e.key === '2') {
           e.preventDefault();
-          handleRate(2);
-        } else if (e.key === '3') {
-          e.preventDefault();
           handleRate(3);
-        } else if (e.key === '4') {
+        } else if (e.key === '3') {
           e.preventDefault();
           handleRate(4);
         }
@@ -577,7 +623,7 @@ export const MemoryFocusReview: React.FC<MemoryFocusReviewProps> = ({
     lang
   )}`;
 
-  const promptInfo = phrase ? buildCuePrompt(phrase, lang) : null;
+  const promptInfo = phrase ? buildCuePrompt(phrase, lang, revealed, learnerVoiceGender) : null;
   const spotVisual = phrase
     ? resolvePhraseSpotVisual(phrase, index, currentChapter, new Set<SpotSceneKey>())
     : null;
@@ -617,6 +663,7 @@ export const MemoryFocusReview: React.FC<MemoryFocusReviewProps> = ({
           </div>
 
           <div className="mfr-topbar-right">
+            <LanguageSelector />
             {!isComplete && (
               <span className="mfr-counter" aria-live="polite">
                 {index + 1} / {queue.length}
@@ -782,7 +829,9 @@ export const MemoryFocusReview: React.FC<MemoryFocusReviewProps> = ({
                 <div className="mfr-revealed">
                   <div className="mfr-answer-box">
                     <h2 className="mfr-answer-en" lang="en">
-                      {phrase.practiceKind === 'vocab' ? phrase.vocabWord || phrase.en : phrase.en}
+                      {phrase.practiceKind === 'vocab'
+                        ? phrase.vocabWord || phrase.en
+                        : adaptTextForVoice(phrase.id, learnerVoiceGender, phrase.en)}
                     </h2>
                     {phrase.coupledReply?.en && (
                       <p className="mfr-coupled-reply">
@@ -815,9 +864,10 @@ export const MemoryFocusReview: React.FC<MemoryFocusReviewProps> = ({
                       type="button"
                       className={`mfr-audio-btn${slowMode ? ' is-active' : ''}`}
                       aria-pressed={slowMode}
+                      aria-label={slowMode ? 'Speed 0.8x' : 'Speed 1x'}
                       onClick={() => setSlowMode((v) => !v)}
                     >
-                      {copy.slow}
+                      {slowMode ? copy.slow : '1×'}
                     </button>
 
                     <button
@@ -844,7 +894,13 @@ export const MemoryFocusReview: React.FC<MemoryFocusReviewProps> = ({
                   <div className="mfr-rating-section">
                     <p className="mfr-rating-prompt">{copy.howDidItFeel}</p>
                     <div className="mfr-rating-grid" role="group" aria-label={copy.howDidItFeel}>
-                      {([1, 2, 3, 4] as FsrsRating[]).map((r) => {
+                      {(
+                        [
+                          { rating: 1 as FsrsRating, keyNum: 1, tone: 'needs-work' },
+                          { rating: 3 as FsrsRating, keyNum: 2, tone: 'practicing' },
+                          { rating: 4 as FsrsRating, keyNum: 3, tone: 'comfortable' },
+                        ] as const
+                      ).map(({ rating: r, keyNum, tone }) => {
                         const preview = ratingPreviews?.[r];
                         const intervalLabel = preview
                           ? formatIntervalDays(preview.intervalDays, lang)
@@ -853,12 +909,13 @@ export const MemoryFocusReview: React.FC<MemoryFocusReviewProps> = ({
                           <button
                             key={r}
                             type="button"
-                            className={`mfr-rate-btn is-rate-${r}`}
+                            className={`mfr-rate-btn is-rate-${r} is-tone-${tone}`}
                             onClick={() => handleRate(r)}
                           >
                             <span className="mfr-rate-top">
-                              <kbd className="mfr-rate-key" aria-hidden="true">{r}</kbd>
+                              <span className={`mfr-rate-dot is-${tone}`} aria-hidden="true" />
                               <strong>{copy.ratings[r].label}</strong>
+                              <kbd className="mfr-rate-key" aria-hidden="true">{keyNum}</kbd>
                             </span>
                             <span className="mfr-rate-interval">{intervalLabel}</span>
                           </button>

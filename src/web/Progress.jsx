@@ -235,7 +235,7 @@ export default function Progress({learning,update,reviewDue}) {
       {learning.last && !isGuidePath(learning.last) && resume && <a className="aw-progress-resume" href={'#'+resumePath(learning.last)}>
         <Glyph name="play"/>{resume}<Glyph name="chevronRight"/></a>}
       <a href="#/saved"><Glyph name="save"/>{t('Saved phrases')} · {learning.saved.length}<Glyph name="chevronRight"/></a>
-      <a href="#/foundation/orientation/practice"><Glyph name="book"/>{w.self}<Glyph name="chevronRight"/></a>
+      <a href="#/self-assessment"><Glyph name="book"/>{w.self}<Glyph name="chevronRight"/></a>
     </div>}
   </div>
 }

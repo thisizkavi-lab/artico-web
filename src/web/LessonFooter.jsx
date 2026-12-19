@@ -18,7 +18,7 @@ const SPARK_OFFSETS = [
   ['18px', '22px', '#22a56b', '100ms'],
 ]
 
-export default function LessonFooter({ route, practice, practicePath, completion }) {
+export default function LessonFooter({ route, practice, practicePath, completion, hidePracticeCta = false }) {
   const { t, language, activeLanguage } = useLanguage()
   const navigation = getLessonNavigation(route, { continueToSocial: isArticoIOS })
   const [celebrating, setCelebrating] = useState(false)
@@ -46,7 +46,19 @@ export default function LessonFooter({ route, practice, practicePath, completion
 
   function handleMarkDone() {
     if (!completion || celebrating) return
-    playCompletionChime()
+    if (completion.replaceNext) {
+      if (prefersReducedMotion()) {
+        completion.onComplete?.()
+        return
+      }
+      setCelebrating(true)
+      redirectTimer.current = window.setTimeout(() => {
+        setCelebrating(false)
+        completion.onComplete?.()
+      }, 420)
+      return
+    }
+    playCompletionChime(completion.tier)
     setCelebrating(true)
     completion.onComplete?.()
     if (completion.redirectTo && typeof window !== 'undefined') {
@@ -59,7 +71,7 @@ export default function LessonFooter({ route, practice, practicePath, completion
 
   return (
     <footer className="ln-footer">
-      {!practice && (
+      {!practice && !hidePracticeCta && (
         <div className="ip-study-end">
           <div>
             <h2>{t('Give it a try.')}</h2>
@@ -73,12 +85,16 @@ export default function LessonFooter({ route, practice, practicePath, completion
       <nav className="ln-navigation" aria-label={t('Lesson navigation')}>
         {['previous', 'next'].map((direction) => {
           const path = navigation[direction]
-          if (!path) {
+          const useCompletionButton =
+            direction === 'next' &&
+            Boolean(completion) &&
+            (!path || completion.isBoundary || (completion.replaceNext && !completion.done))
+          if (!path || useCompletionButton) {
             if (!completion || direction !== 'next') return null
-            const showCompletedState = completion.done && !celebrating
+            const showLegacyCompletedRow = completion.done && !celebrating && !completion.replaceNext
             return (
               <div key="complete" className="ln-completion">
-                {showCompletedState ? (
+                {showLegacyCompletedRow ? (
                   <div className="ln-completion-finished">
                     <span className="ln-done-status" role="status">
                       <span className="ln-done-check is-static" aria-hidden="true">
@@ -114,19 +130,28 @@ export default function LessonFooter({ route, practice, practicePath, completion
                           ))}
                         </span>
                       )}
-                      <svg className="ln-done-check" viewBox="0 0 20 20" width="17" height="17" fill="none">
+                      <svg className="ln-done-check" viewBox="0 0 24 24" width="20" height="20" fill="none">
+                        <circle
+                          className="ln-done-seal-ring"
+                          cx="12"
+                          cy="12"
+                          r="8.8"
+                          stroke="currentColor"
+                          strokeWidth="1.6"
+                          strokeLinecap="round"
+                        />
                         <path
                           className="ln-done-check-path"
-                          d="M4.5 10.5L8.2 14.2L15.6 6.4"
+                          d="M8.4 12.4 L10.9 14.8 L15.8 9.6"
                           stroke="currentColor"
-                          strokeWidth="2.4"
+                          strokeWidth="2.05"
                           strokeLinecap="round"
                           strokeLinejoin="round"
                         />
                       </svg>
                     </span>
-                    <span className="ln-done-text" role={celebrating ? 'status' : undefined}>
-                      {celebrating ? completion.celebratingLabel : completion.label}
+                    <span className="ln-done-text">
+                      {completion.label}
                     </span>
                   </button>
                 )}
@@ -137,7 +162,7 @@ export default function LessonFooter({ route, practice, practicePath, completion
           const back = direction === 'previous'
           const label = back
             ? path.startsWith('/courses') ? 'Back to course' : 'Previous'
-            : 'Next'
+            : completion?.done ? `${completion.completedLabel} · Next` : 'Next'
           return (
             <a key={direction} href={`#${path}`} rel={back ? 'prev' : 'next'}
               aria-label={t(back ? 'Previous: {title}' : 'Next: {title}', { title })}>

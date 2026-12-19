@@ -110,14 +110,14 @@ export function isSchedulablePhraseId(id: unknown): id is string {
 
 export function legacyRatingToFsrs(rating: LegacyPhraseRating): FsrsRating {
   if (rating === 'needs-work') return 1;
-  if (rating === 'practicing') return 2;
-  return 3;
+  if (rating === 'practicing') return 3;
+  return 4;
 }
 
 export function fsrsRatingToLegacy(rating: FsrsRating): LegacyPhraseRating {
   if (rating === 1) return 'needs-work';
-  if (rating === 2) return 'practicing';
-  return 'comfortable';
+  if (rating === 4) return 'comfortable';
+  return 'practicing';
 }
 
 function clamp(val: number, min: number, max: number): number {

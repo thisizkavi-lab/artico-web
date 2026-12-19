@@ -3,22 +3,23 @@
    Zero gamification. Calm, theme-native across Paper, Mist, Sage, Ink, Sand, Lilac.
    ========================================================================== */
 
-/* ---- 7-Day Memory Forecast Card (Progress, Ch. 01 Prototype, Summary) ---- */
+/* ---- Minimal 7-Day Memory Review Card (Home, Progress, Summary) ---- */
 
 .mfc-card {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  padding: clamp(18px, 2.6vw, 24px);
-  border-radius: 20px;
+  gap: 20px;
+  padding: clamp(22px, 2.8vw, 28px) clamp(20px, 2.8vw, 28px);
+  border-radius: var(--path-radius, 20px);
   background: var(--ui-sheet, var(--surface, #ffffff));
   border: 1px solid var(--ui-rule, var(--path-hairline, #dce5f0));
   color: var(--ui-copy, var(--ink, #141c2f));
-  box-shadow: 0 2px 10px color-mix(in srgb, var(--ui-copy, #141c2f) 4%, transparent);
+  box-shadow: var(--path-shadow, 0 2px 10px color-mix(in srgb, var(--ui-copy, #141c2f) 4%, transparent));
 }
 
 .mfc-card.is-compact {
-  padding: 16px;
+  gap: 14px;
+  padding: 16px 18px;
   border-radius: 16px;
   background: var(--ui-raised, #f4f6fa);
   box-shadow: none;
@@ -28,63 +29,33 @@
 
 .mfc-head {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
-  gap: 14px;
+  gap: 14px 20px;
   flex-wrap: wrap;
 }
 
 .mfc-head-copy {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
   min-width: 0;
-  flex: 1 1 220px;
+  flex: 1 1 200px;
 }
 
-.mfc-title-row {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-.mfc-title-row h3 {
+.mfc-head-copy h3 {
   margin: 0;
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 680;
   letter-spacing: -0.015em;
   color: var(--ui-copy, var(--ink, #141c2f));
 }
 
-.mfc-sub {
+.mfc-status {
   margin: 0;
-  font-size: 13.5px;
-  line-height: 1.5;
+  font-size: 14px;
+  line-height: 1.45;
   color: var(--ui-muted, var(--muted, #5b6b7f));
-}
-
-.mfc-pace-pill {
-  display: inline-flex;
-  align-items: center;
-  padding: 3px 9px;
-  border-radius: 999px;
-  font-size: 11.5px;
-  font-weight: 660;
-  background: var(--ui-selected, var(--surface-strong, #eaf0fc));
-  color: var(--ui-link, var(--brand, #2350c4));
-  white-space: nowrap;
-}
-
-.mfc-pace-pill.is-fast,
-.mfc-pace-pill.is-steady {
-  background: var(--ui-good-bg, #e6f4ee);
-  color: var(--ui-good, #1d6952);
-}
-
-.mfc-pace-pill.is-reinforcing {
-  background: var(--ui-warn-bg, #fdf4df);
-  color: var(--ui-warn, #795313);
 }
 
 .mfc-actions {
@@ -102,12 +73,12 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  min-height: 38px;
+  min-height: 36px;
   padding: 0 15px;
   border-radius: 999px;
   font: inherit;
   font-size: 13.5px;
-  font-weight: 640;
+  font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
   transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
@@ -140,58 +111,37 @@
 
 .mfc-card button.mfc-btn-secondary,
 .mfc-ch01-strip button.mfc-btn-secondary {
-  border: 1px solid var(--ui-rule, var(--path-hairline, #dce5f0));
-  background: var(--ui-sheet, var(--surface, #ffffff));
+  min-height: 40px;
+  padding: 0 18px;
+  border: 1px solid color-mix(in srgb, var(--ui-action, var(--brand, #2350c4)) 24%, var(--ui-rule, #dce5f0));
+  background: color-mix(in srgb, var(--ui-action, var(--brand, #2350c4)) 9%, var(--ui-sheet, #ffffff));
   color: var(--ui-link, var(--brand, #2350c4));
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--ui-action, var(--brand, #2350c4)) 10%, transparent);
+  transition:
+    transform 180ms cubic-bezier(0.22, 1.35, 0.36, 1),
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    box-shadow 180ms ease;
+}
+
+.mfc-btn-arrow {
+  flex: none;
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .mfc-card button.mfc-btn-secondary:hover,
 .mfc-ch01-strip button.mfc-btn-secondary:hover {
-  background: var(--ui-selected, var(--surface-strong, #eaf0fc));
-  border-color: var(--ui-outline, color-mix(in srgb, var(--ui-link, #2350c4) 36%, transparent));
+  transform: translateY(-1.5px);
+  background: var(--ui-action, var(--brand, #2350c4));
+  border-color: transparent;
+  color: var(--ui-on-action, #ffffff);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--ui-action, var(--brand, #2350c4)) 28%, transparent);
 }
 
-.mfc-empty {
-  margin: 0;
-  font-size: 13.5px;
-  line-height: 1.55;
-  color: var(--ui-muted, var(--muted, #5b6b7f));
-}
-
-.mfc-stats {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
-}
-
-.mfc-stat {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  padding: 10px 12px;
-  border-radius: 12px;
-  background: var(--ui-raised, #f4f6fa);
-  border: 1px solid color-mix(in srgb, var(--ui-rule, #dce5f0) 70%, transparent);
-}
-
-.mfc-card.is-compact .mfc-stat {
-  background: var(--ui-sheet, #ffffff);
-}
-
-.mfc-stat span {
-  font-size: 11.5px;
-  color: var(--ui-muted, var(--muted, #5b6b7f));
-}
-
-.mfc-stat strong {
-  font-size: 18px;
-  font-weight: 720;
-  font-variant-numeric: tabular-nums;
-  color: var(--ui-copy, var(--ink, #141c2f));
-}
-
-.mfc-stat strong.is-accent {
-  color: var(--ui-link, var(--brand, #2350c4));
+.mfc-card button.mfc-btn-secondary:hover .mfc-btn-arrow,
+.mfc-ch01-strip button.mfc-btn-secondary:hover .mfc-btn-arrow {
+  transform: translateX(3px);
 }
 
 .mfc-bars {
@@ -199,24 +149,23 @@
   grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 8px;
   align-items: end;
-  padding-top: 4px;
+  padding-top: 18px;
+  border-top: 1px solid color-mix(in srgb, var(--ui-rule, #dce5f0) 65%, transparent);
 }
 
 .mfc-day {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 5px;
+  gap: 8px;
 }
 
 .mfc-day-count {
+  min-height: 16px;
   font-size: 12px;
   font-weight: 650;
+  line-height: 16px;
   font-variant-numeric: tabular-nums;
-  color: var(--ui-muted, var(--muted, #5b6b7f));
-}
-
-.mfc-day.has-due .mfc-day-count {
   color: var(--ui-copy, var(--ink, #141c2f));
 }
 
@@ -224,51 +173,45 @@
   color: var(--ui-link, var(--brand, #2350c4));
 }
 
-.mfc-bar-track {
-  width: 100%;
-  max-width: 34px;
-  height: 52px;
-  border-radius: 9px;
-  background: var(--ui-track, var(--path-track, #eef1f6));
+.mfc-stem-slot {
   display: flex;
   align-items: flex-end;
-  overflow: hidden;
-  padding: 3px;
-  box-sizing: border-box;
+  justify-content: center;
+  height: 52px;
 }
 
-.mfc-bar-fill {
-  width: 100%;
-  border-radius: 6px;
-  background: color-mix(in srgb, var(--ui-rule, #dce5f0) 90%, transparent);
-  transition: height 240ms cubic-bezier(0.22, 1, 0.36, 1);
+.mfc-stem {
+  display: block;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ui-muted, #94a3b8) 28%, transparent);
+  transition: height 240ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease;
 }
 
-.mfc-day.has-due .mfc-bar-fill {
-  background: color-mix(in srgb, var(--ui-action, var(--brand, #2350c4)) 62%, var(--ui-selected, #eaf0fc));
+.mfc-stem.is-active {
+  width: 10px;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--ui-action, var(--brand, #2350c4)) 82%, var(--ui-selected, #eaf0fc)),
+    color-mix(in srgb, var(--ui-action, var(--brand, #2350c4)) 58%, var(--ui-selected, #eaf0fc))
+  );
 }
 
-.mfc-day.is-today.has-due .mfc-bar-fill {
+.mfc-day.is-today .mfc-stem.is-active {
   background: var(--ui-action, var(--brand, #2350c4));
 }
 
 .mfc-day-label {
-  font-size: 11.5px;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 520;
   color: var(--ui-muted, var(--muted, #5b6b7f));
   white-space: nowrap;
 }
 
 .mfc-day.is-today .mfc-day-label {
   color: var(--ui-copy, var(--ink, #141c2f));
-  font-weight: 700;
-}
-
-.mfc-pace-note {
-  margin: 0;
-  font-size: 12.5px;
-  line-height: 1.5;
-  color: var(--ui-muted, var(--muted, #5b6b7f));
+  font-weight: 660;
 }
 
 /* ---- Chapter 01 Memory Review Prototype Strip inside Practice ---- */
@@ -568,12 +511,16 @@
 
 .mfr-hint-chip {
   margin: 0;
-  padding: 5px 14px;
-  border-radius: 999px;
+  padding: 8px 16px;
+  border-radius: 14px;
   background: var(--ui-selected, #eaf0fc);
   color: var(--ui-link, #2350c4);
   font-size: 15px;
-  font-weight: 660;
+  font-weight: 640;
+  line-height: 1.5;
+  text-align: center;
+  max-width: 100%;
+  letter-spacing: 0.01em;
 }
 
 .mfr-pre-actions {
@@ -738,9 +685,19 @@
 
 .mfr-rating-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
 }
+
+.mfr-rate-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  flex: none;
+}
+.mfr-rate-dot.is-needs-work { background: #c2553c; }
+.mfr-rate-dot.is-practicing { background: #2c64d8; }
+.mfr-rate-dot.is-comfortable { background: #1d8a5a; }
 
 .mfr-rate-btn {
   appearance: none;
@@ -902,7 +859,7 @@
   }
 
   .mfr-rating-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
   }
 
   .mfr-rate-key {

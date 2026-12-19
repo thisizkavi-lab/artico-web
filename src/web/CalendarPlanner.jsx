@@ -100,7 +100,7 @@ export default function CalendarPlanner({ learning, update, plan }) {
       </div>
       <div className="aw-calendar-plan-hint">
         <span>{l.minutes}: <strong>{effectivePlan.minutes} min</strong></span>
-        <a href="#/foundation/how-it-works/practice">{l.plan} →</a>
+        <a href="#/progress">{l.plan} →</a>
       </div>
       {mismatch && <p className="aw-calendar-hint">
         {l.mismatch.replace('{goal}', String(plan.days)).replace('{actual}', String(count))}

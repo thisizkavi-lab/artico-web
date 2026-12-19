@@ -13,6 +13,8 @@ import { createPracticeVoice, emptyVoice } from '../../lib/practiceVoice';
 import {
   createPracticePlayback, idle, practiceRecordingText, preparePracticeRecording,
 } from '../../lib/practicePlayback';
+import { useLearnerVoiceGender } from '../../../voicePreference';
+import { adaptTextForVoice } from '../../../voiceGenderText';
 import {
   buildPracticeVocabSceneMap,
   PracticeItemArtwork,
@@ -135,6 +137,7 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
   onPracticed,
 }) => {
   const ui = useLessonWording(lang);
+  const [learnerVoiceGender] = useLearnerVoiceGender();
   const safeInitialIndex =
     initialIndex >= 0 && initialIndex < sessionItems.length ? initialIndex : 0;
 
@@ -191,9 +194,9 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
   const targetText = item
     ? isVocabItem
       ? item.vocabWord || item.en
-      : item.en
+      : adaptTextForVoice(item.id, learnerVoiceGender, item.en)
     : '';
-  const targetSpoken = item ? practiceRecordingText(item) : '';
+  const targetSpoken = item ? practiceRecordingText(item, learnerVoiceGender) : '';
 
   const player = useMemo(
     () => createPracticePlayback(`practice-${item?.id}`, targetSpoken, setAudio),
@@ -346,16 +349,63 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
   }
 
   if (completed) {
+    let comfortableCount = 0;
+    let practicingCount = 0;
+    let hardCount = 0;
+    for (const entry of sessionItems) {
+      const r = phraseRatings[entry.id];
+      if (r === 'comfortable') comfortableCount += 1;
+      else if (r === 'practicing') practicingCount += 1;
+      else if (r === 'needs-work') hardCount += 1;
+    }
+    const allComfortable =
+      sessionItems.length > 0 && comfortableCount === sessionItems.length;
+    const summaryHeading =
+      lang === 'ja'
+        ? allComfortable
+          ? 'すべて言えるようになりました！'
+          : '練習おつかれさまでした'
+        : lang === 'ne'
+          ? allComfortable
+            ? 'सबै सहज भयो!'
+            : 'अभ्यास पूरा भयो'
+          : lang === 'zh'
+            ? allComfortable
+              ? '全部都掌握了！'
+              : '本轮练习完成'
+            : lang === 'ko'
+              ? allComfortable
+                ? '모두 편하게 말할 수 있어요!'
+                : '연습을 마쳤어요'
+              : allComfortable
+                ? 'All phrases comfortable!'
+                : 'Session complete';
+    const practicedLabel =
+      lang === 'ja'
+        ? `${sessionItems.length}件を練習`
+        : lang === 'ne'
+          ? `${sessionItems.length} वाक्यांश अभ्यास गरियो`
+          : lang === 'zh'
+            ? `已练习 ${sessionItems.length} 条表达`
+            : lang === 'ko'
+              ? `${sessionItems.length}개 표현 연습`
+              : `Practiced ${sessionItems.length} ${sessionItems.length === 1 ? 'phrase' : 'phrases'}`;
+    const breakdownParts: string[] = [];
+    if (comfortableCount > 0) breakdownParts.push(`${ui.comfortable}: ${comfortableCount}`);
+    if (practicingCount > 0) breakdownParts.push(`${ui.practicing}: ${practicingCount}`);
+    if (hardCount > 0) breakdownParts.push(`${ui.needsWork}: ${hardCount}`);
+
     return (
       <div className="ip-session">
         <section className="ip-complete" aria-labelledby="ip-complete-heading">
           <div className="ip-complete-icon" aria-hidden="true">
             <CompleteBadgeSvg />
           </div>
-          <h2 id="ip-complete-heading">{ui.comfortable}</h2>
-          <p>
-            {sessionItems.length} {ui.expressionsLabel}
-          </p>
+          <h2 id="ip-complete-heading">{summaryHeading}</h2>
+          <p>{practicedLabel}</p>
+          {breakdownParts.length > 0 && (
+            <p className="prac-complete-breakdown">{breakdownParts.join(' · ')}</p>
+          )}
 
           <div className="ip-complete-actions">
             <button

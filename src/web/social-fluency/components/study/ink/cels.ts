@@ -14,7 +14,7 @@ function cachedPath(d: string): Path2D {
   return p;
 }
 export type Atlas =
-  | 'ted-pair' | 'ted-emma' | 'ted-emma-box' | 'ted-sakura' | 'ted-sakura-extra'
+  | 'ted-pair' | 'ted-emma' | 'ted-emma-box' | 'ted-sakura' | 'ted-sakura-extra' | 'ted-sakura-coffee'
   | 'ted-sakura-seat' | 'ted-emma-seat' | 'ted-jisoo' | 'ted-wei'
   | 'ted-sam-seat' | 'ted-raju-seat' | 'ted-hannah-seat' | 'ted-kenji-seat'
   | 'ted-hannah-stand' | 'ted-kenji-stand' | 'ted-raju-stand' | 'ted-sam-stand'
@@ -68,6 +68,9 @@ export const cels: Record<Pose, Cel> = {
   hesitate: { atlas:'ted-sakura-extra', box:[414,630,526,118,701], lips:[527.5,222.3,24,-.10], eyes:[500.9,191.7,534.9,190.5], skin:'#f6c9a3' },
   soften:   { atlas:'ted-sakura-extra', box:[668,922,820,118,701], lips:[817.1,218.3,24,-.05], eyes:[797.7,189.2,831.3,189.2], skin:'#f7caa6' },
   sheepish: { atlas:'ted-sakura-extra', box:[970,1258,1113,118,701], lips:[1116.7,216.9,28,-.12], eyes:[1091.5,188.9,1124.9,188.9], skin:'#f6cba9' },
+  // Standing Sakura holding a takeaway coffee cup (ted-sakura-coffee, l1-conv-2)
+  sakura_stand_coffee_hold: { atlas:'ted-sakura-coffee', box:[252,430,330,117,701],  lips:[330.0,219.5,26,-.08],  eyes:[310.0,189.0,343.5,190.0],   skin:'#fbcea7' },
+  sakura_stand_coffee_show: { atlas:'ted-sakura-coffee', box:[918,1131,1028,117,701], lips:[1026.5,219.5,27,-.08], eyes:[1008.0,189.0,1041.5,189.0], skin:'#f9cda7' },
 
   // Seated Sakura (ted-sakura-seat, unified chair scale top=125, sole=701)
   think:        { atlas:'ted-sakura-seat', box:[95,364,228,125,701],   lips:[188,258,22,.04],       eyes:[169.3,235.3,204.0,234.6], skin:'#fbcdac' },

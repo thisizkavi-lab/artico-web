@@ -672,3 +672,7 @@
 @media (prefers-reduced-motion: no-preference) {
   .rf-alphabet button { transition: color 100ms ease-out, background-color 100ms ease-out; }
 }
+
+.ip-mode-bar.is-guide-only {
+  justify-content: flex-end;
+}

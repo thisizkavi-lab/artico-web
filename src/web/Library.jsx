@@ -15,6 +15,8 @@ import {
 } from './social-fluency/catalog'
 import { chapterLabels, socialChapterTitle, socialPartAliases, socialPartLabel, socialUnitTitle, topicLabels, unitLabels } from './social-fluency/navigationLabels'
 import SocialMap from './social-fluency/SocialMap'
+import { useLearnerStore } from './social-fluency/lib/store'
+import { dayKey } from './planner/schedule'
 import { useAccount } from './account/AccountContext'
 import { isFreeSocialChapter } from './account/accessPolicy'
 import { CourseLock } from './CourseAccessGate'
@@ -45,17 +47,91 @@ const GUIDE_HINT = {
   ne: 'बोल्ने शैली, बोलीचालीका शब्द र सन्दर्भले अर्थ कसरी बदल्छन् बुझ्नुहोस्।',
 }
 
-function CourseLesson({ href, number, iconName, title, active = false, recommended = false, locked = false }) {
+const SOCIAL_SEARCH_SESSION_KEY = 'artico.social.search.v1'
+
+function readSessionSearch() {
+  if (typeof window === 'undefined') return ''
+  try {
+    return window.sessionStorage.getItem(SOCIAL_SEARCH_SESSION_KEY) ?? ''
+  } catch {
+    return ''
+  }
+}
+
+function writeSessionSearch(val) {
+  if (typeof window === 'undefined') return
+  try {
+    if (val) window.sessionStorage.setItem(SOCIAL_SEARCH_SESSION_KEY, val)
+    else window.sessionStorage.removeItem(SOCIAL_SEARCH_SESSION_KEY)
+  } catch {
+    // ignore
+  }
+}
+
+function englishStem(word) {
+  let w = word.toLowerCase().replace(/[^a-z]/g, '')
+  if (w.length < 5) return w
+  for (const suffix of ['ification', 'ization', 'ation', 'ition', 'ment', 'ness', 'ings', 'ing', 'ied', 'ies', 'ize', 'ise', 'ous', 'ive', 'al', 'ed', 'es', 'ly', 's']) {
+    if (w.endsWith(suffix) && w.length - suffix.length >= 4) {
+      w = w.slice(0, -suffix.length)
+      break
+    }
+  }
+  return w
+}
+
+function matchesSmartQuery(searchableText, rawQuery) {
+  if (!rawQuery) return false
+  if (searchableText.includes(rawQuery)) return true
+  const tokens = rawQuery.split(/\s+/).filter(Boolean)
+  if (tokens.length === 0) return false
+  const haystackWords = searchableText.split(/[^a-z0-9\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af\u0900-\u097f]+/).filter(Boolean)
+  return tokens.every((tok) => {
+    if (searchableText.includes(tok)) return true
+    const stem = englishStem(tok)
+    if (stem.length < 4) return false
+    return haystackWords.some((word) => word.startsWith(stem) || englishStem(word) === stem)
+  })
+}
+
+function CourseLesson({
+  href,
+  number,
+  iconName,
+  title,
+  snippet = '',
+  active = false,
+  recommended = false,
+  completed = false,
+  practiced = false,
+  dueCount = 0,
+  locked = false,
+}) {
   const { language, t } = useLanguage()
   return (
-    <a className={'rl-vertical-lesson' + (active ? ' is-current' : '') + (locked ? ' is-locked' : '')} href={href}
+    <a className={'rl-vertical-lesson' + (active ? ' is-current' : '') + (locked ? ' is-locked' : '') + (completed ? ' is-completed' : '')} href={href}
       aria-current={active ? 'location' : undefined}>
-      <span className="rl-vertical-lesson-number">{number}</span>
+      <span className="rl-vertical-lesson-number">
+        {completed && !locked ? (
+          <svg viewBox="0 0 18 18" width="15" height="15" fill="none" aria-label={t('Completed')}>
+            <path d="M4 9.5 7.4 12.8 14 5.8" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        ) : number}
+      </span>
       {iconName && <CurriculumIcon name={iconName} size={19} />}
       <span className="rl-vertical-lesson-title">
         {title}
         {recommended && <small className="rl-lesson-recommended">{language === 'ja' ? 'おすすめ' : t('Recommended')}</small>}
+        {snippet && <small className="rl-lesson-snippet">{snippet}</small>}
       </span>
+      {!locked && dueCount > 0 && (
+        <span className="rl-lesson-due-pill" title={t('Due for review')}>
+          {dueCount}
+        </span>
+      )}
+      {!locked && !completed && practiced && dueCount === 0 && (
+        <span className="rl-lesson-practiced-dot" aria-hidden="true" title={t('In progress')} />
+      )}
       {locked ? <CourseLock /> : <span className="rl-vertical-arrow" aria-hidden="true" />}
     </a>
   )
@@ -87,18 +163,32 @@ function CourseMap({ learning, course, onBrowseSocial }) {
   const initialUnitIdx = socialUnits.findIndex((unit) =>
     currentLessonNum && currentLessonNum >= unit.lessonStart && currentLessonNum <= unit.lessonEnd,
   )
+  const { completedLessons, practicedLessons, memoryCards } = useLearnerStore()
+  const completedSet = new Set(completedLessons ?? [])
+  const practicedSet = new Set(practicedLessons ?? [])
+  const todayStr = dayKey(new Date())
+  const dueCountByLesson = {}
+  for (const card of Object.values(memoryCards ?? {})) {
+    if (card && typeof card.lessonNumber === 'number' && typeof card.dueDay === 'string' && card.dueDay <= todayStr) {
+      dueCountByLesson[card.lessonNumber] = (dueCountByLesson[card.lessonNumber] ?? 0) + 1
+    }
+  }
+
   const resolvedInitialUnit = initialUnitIdx >= 0 ? initialUnitIdx : 0
   const [selectedUnit, setSelectedUnit] = useState(socialUnits[resolvedInitialUnit]?.roman ?? 'I')
-  const [search, setSearch] = useState('')
+  const [search, setSearch] = useState(() => (social ? readSessionSearch() : ''))
   useEffect(() => {
     if (social) onBrowseSocial?.()
   }, [social, onBrowseSocial])
+  useEffect(() => {
+    if (social) writeSessionSearch(search)
+  }, [social, search])
   const query = search.trim().toLowerCase()
   const chapterNumberQuery = /^\d+$/.test(query) ? Number(query) : null
   const vocabularyTitle = t('Vocabulary')
   const vocabularyMatches = Boolean(query) && (
     chapterNumberQuery === Number(VOCABULARY_CHAPTER_ID) ||
-    ['vocabulary', '語彙', vocabularyTitle].some(label => label.toLowerCase().includes(query))
+    ['vocabulary', '語彙', vocabularyTitle].some(label => matchesSmartQuery(label.toLowerCase(), query))
   )
 
   const visibleUnits = query ? socialUnits.map((unit) => {
@@ -109,7 +199,7 @@ function CourseMap({ learning, course, onBrowseSocial }) {
       ...Object.values(unit.localizedTitle ?? {}),
       ...Object.values(unitLabels[unit.roman] ?? {}),
     ].filter(Boolean).join(' ').toLowerCase()
-    const unitMatches = Boolean(query) && unitSearchable.includes(query)
+    const unitMatches = Boolean(query) && matchesSmartQuery(unitSearchable, query)
 
     const subunits = unit.subunits.map((subunit) => {
       const subSearchable = [
@@ -119,7 +209,7 @@ function CourseMap({ learning, course, onBrowseSocial }) {
         ...Object.values(subunit.localizedTitle ?? {}),
         ...Object.values(topicLabels[`${unit.roman}.${subunit.letter}`] ?? {}),
       ].filter(Boolean).join(' ').toLowerCase()
-      const subMatches = Boolean(query) && subSearchable.includes(query)
+      const subMatches = Boolean(query) && matchesSmartQuery(subSearchable, query)
 
       const lessons = subunit.lessons.filter((lesson) => {
         if (chapterNumberQuery !== null) return lesson.lessonNumber === chapterNumberQuery
@@ -132,7 +222,7 @@ function CourseMap({ learning, course, onBrowseSocial }) {
           ...(typeof lesson.goal === 'string' ? [lesson.goal] : Object.values(lesson.goal ?? {})),
           ...Object.values(chapterLabels[lesson.lessonNumber] ?? {}),
         ].filter(Boolean).join(' ').toLowerCase()
-        return searchable.includes(query)
+        return matchesSmartQuery(searchable, query)
       })
 
       return { ...subunit, lessons }
@@ -143,17 +233,35 @@ function CourseMap({ learning, course, onBrowseSocial }) {
 
   const socialLang = activeLanguage || language
   const showOtherHalf = !isArticoIOS && (!query || Object.values(OTHER_HALF_LABEL).some(text =>
-    text.toLowerCase().includes(query)) || (GUIDE_HINT[socialLang] ?? GUIDE_HINT.en).toLowerCase().includes(query))
+    matchesSmartQuery(text.toLowerCase(), query)) || matchesSmartQuery((GUIDE_HINT[socialLang] ?? GUIDE_HINT.en).toLowerCase(), query))
 
-  function lessonRows(lessons) {
-    return lessons.map(lesson => (
-      <CourseLesson key={lesson.id}
-        href={'#/lesson/' + lesson.id + '/study'}
-        number={lesson.id}
-        title={socialChapterTitle(lesson.lessonNumber, socialLang)}
-        active={lesson.lessonNumber === currentLessonNum}
-        locked={accountsEnabled && !canStudySocial && !isFreeSocialChapter(lesson.lessonNumber)} />
-    ))
+  function lessonRows(lessons, showSnippet = false) {
+    return lessons.map(lesson => {
+      const displayTitle = socialChapterTitle(lesson.lessonNumber, socialLang)
+      let snippet = ''
+      if (showSnippet) {
+        const localizedGoal = typeof lesson.goal === 'string'
+          ? lesson.goal
+          : (lesson.goal?.[socialLang] ?? lesson.goal?.en ?? '')
+        if (localizedGoal) {
+          snippet = localizedGoal.length > 88 ? `${localizedGoal.slice(0, 85).trimEnd()}…` : localizedGoal
+        } else if (lesson.title && lesson.title.toLowerCase() !== displayTitle.toLowerCase()) {
+          snippet = lesson.title
+        }
+      }
+      return (
+        <CourseLesson key={lesson.id}
+          href={'#/lesson/' + lesson.id + '/study'}
+          number={lesson.id}
+          title={displayTitle}
+          snippet={snippet}
+          active={lesson.lessonNumber === currentLessonNum}
+          completed={completedSet.has(lesson.lessonNumber)}
+          practiced={practicedSet.has(lesson.lessonNumber)}
+          dueCount={dueCountByLesson[lesson.lessonNumber] ?? 0}
+          locked={accountsEnabled && !canStudySocial && !isFreeSocialChapter(lesson.lessonNumber)} />
+      )
+    })
   }
 
   return (
@@ -199,7 +307,7 @@ function CourseMap({ learning, course, onBrowseSocial }) {
                 {visibleUnits.map(unit => (
                   <section key={unit.roman}>
                     <h2><span>{socialPartLabel(unit.roman, socialLang)}</span> {socialUnitTitle(unit.roman, socialLang)}</h2>
-                    {lessonRows(unit.subunits.flatMap(group => group.lessons))}
+                    {lessonRows(unit.subunits.flatMap(group => group.lessons), true)}
                   </section>
                 ))}
                 {!visibleUnits.length && !vocabularyMatches && !showOtherHalf && (

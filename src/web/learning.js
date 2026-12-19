@@ -571,6 +571,7 @@ export function parseRoute(hash) {
   }
   if (page === 'account') return { path: '/account', page: 'account' }
   if (page === 'home') return { path: '/home', page: 'home' }
+  if (page === 'connect') return { path: '/connect', page: 'connect' }
   if (page === 'self-assessment') return { path: '/self-assessment', page: 'self-assessment' }
   if (['courses', 'practice', 'progress', 'saved'].includes(page)) return { path, page }
   if (
@@ -628,7 +629,7 @@ function isResumePath(path) {
   if (validView.test(path)) return true
   if (path.length > 300 || !/^\/(lesson\/146\/study|application\/(interviews|tests|ideas|reading|writing|academic|presentations)\/)/.test(path)) return false
   const route = parseRoute('#' + path)
-  return route.path === path && (route.page === 'vocabulary' ||
+  return route.path === path && ((route.page === 'vocabulary' && Boolean(route.topic)) ||
     (route.page === 'application' && !!(route.lesson || route.task || route.text || route.unit || route.set || route.form ||
     (route.section && route.section !== 'home') || (route.area && route.area !== 'home'))))
 }

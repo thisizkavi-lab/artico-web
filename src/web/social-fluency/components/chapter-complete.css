@@ -1,0 +1,787 @@
+/* ==========================================================================
+   Chapter Complete Celebration Overlay + Editorial Mark-Complete Controls
+   Flicker-free page blur, bespoke hand-drawn Artico ink-seal animation,
+   editorial paper-confetti flutter, and tactile ink-stamp footer controls.
+   ========================================================================== */
+
+/* ---- Flicker-free background blur decoupled from the confetti & modal layer ---- */
+
+.aw-app[data-celebration-open='true'] > :not(.ccm-backdrop) {
+  filter: blur(10px) saturate(0.94);
+  transform: scale(0.996);
+  transition:
+    filter 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ---- Practice Footer Completion Card (Serene Editorial Stationery) ---- */
+
+.sf-complete-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 26px;
+  flex-wrap: wrap;
+  padding: clamp(20px, 2.8vw, 26px) clamp(20px, 3vw, 28px);
+  border-radius: 20px;
+  border: 1px solid var(--ui-rule, var(--path-hairline, #dce5f0));
+  background: var(--ui-sheet, var(--surface, #ffffff));
+  box-shadow: 0 2px 12px color-mix(in srgb, var(--ui-copy, #141c2f) 4%, transparent);
+  margin-bottom: 18px;
+}
+
+.sf-complete-bar.is-completed {
+  border-color: color-mix(in srgb, #227a56 26%, var(--ui-rule, #dce5f0));
+  background: color-mix(in srgb, #227a56 3.5%, var(--ui-sheet, #ffffff));
+}
+
+.aw-app[data-theme='ink'] .sf-complete-bar.is-completed {
+  border-color: color-mix(in srgb, #52b788 28%, var(--ui-rule, #2c3747));
+  background: color-mix(in srgb, #52b788 6%, var(--ui-sheet, #191d22));
+}
+
+.sf-complete-copy {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+.sf-complete-copy h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 4px;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: clamp(21px, 2.2vw, 24px);
+  font-weight: 520;
+  letter-spacing: -0.015em;
+  color: var(--ui-copy, var(--ink, #141c2f));
+}
+
+.sf-complete-copy p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ui-muted, var(--muted, #5b6b7f));
+}
+
+.sf-complete-check-badge {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1.5px solid color-mix(in srgb, #227a56 42%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, #227a56 12%, var(--ui-sheet, #ffffff));
+  color: #1d7350;
+  cursor: pointer;
+  flex: none;
+  transition: transform 160ms cubic-bezier(0.22, 1.35, 0.36, 1), background-color 150ms ease, border-color 150ms ease;
+}
+
+.sf-complete-check-badge:hover {
+  transform: scale(1.08);
+  background: #227a56;
+  border-color: #227a56;
+  color: #ffffff;
+}
+
+.aw-app[data-theme='ink'] .sf-complete-check-badge {
+  background: color-mix(in srgb, #52b788 18%, var(--ui-sheet, #191d22));
+  color: #7ee2b8;
+  border-color: color-mix(in srgb, #52b788 45%, transparent);
+}
+
+/* ---- Theme-Harmonized Rounded-Rectangle "Mark as complete" Controls (Study + Practice) ---- */
+
+.ip-page button.sf-complete-btn,
+.sf-complete-btn,
+.ip-page .ln-navigation button.sf-nav-complete-btn,
+.sf-nav-complete-btn {
+  position: relative;
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  min-height: 50px;
+  padding: 0 26px 0 20px;
+  border: 1px solid var(--ui-rule, var(--path-hairline, #dce5f0));
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--ui-sheet, var(--surface, #ffffff)) 74%, var(--ui-canvas, var(--paper, #f8f5ef)));
+  color: var(--ui-copy, var(--ink, #141c2f));
+  font: inherit;
+  font-size: 15px;
+  font-weight: 560;
+  letter-spacing: -0.005em;
+  line-height: 1.25;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--ui-copy, var(--ink, #141c2f)) 4%, transparent);
+  transition:
+    transform 200ms cubic-bezier(0.22, 1.35, 0.36, 1),
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.ip-page .ln-navigation button.sf-nav-complete-btn,
+.sf-nav-complete-btn {
+  justify-self: end;
+  align-self: center;
+}
+
+.ip-page button.sf-complete-btn:hover,
+.sf-complete-btn:hover,
+.ip-page .ln-navigation button.sf-nav-complete-btn:hover,
+.sf-nav-complete-btn:hover {
+  filter: none;
+  transform: translateY(-1px);
+  background: var(--ui-sheet, var(--surface, #ffffff));
+  border-color: var(--ui-outline, color-mix(in srgb, var(--ui-copy, var(--ink)) 22%, var(--ui-rule, #dce5f0)));
+  color: var(--ui-copy, var(--ink, #141c2f));
+  box-shadow: var(--path-shadow, 0 4px 14px color-mix(in srgb, var(--ui-copy, var(--ink)) 7%, transparent));
+}
+
+.ip-page button.sf-complete-btn:active,
+.sf-complete-btn:active,
+.ip-page .ln-navigation button.sf-nav-complete-btn:active,
+.sf-nav-complete-btn:active {
+  transform: scale(0.98);
+}
+
+.ip-page button.sf-complete-btn:focus-visible,
+.sf-complete-btn:focus-visible,
+.ip-page .ln-navigation button.sf-nav-complete-btn:focus-visible,
+.sf-nav-complete-btn:focus-visible {
+  outline: 2.5px solid var(--ui-action, var(--brand, #2d5be3));
+  outline-offset: 3px;
+}
+
+.ip-page button.sf-complete-btn.is-stamping,
+.sf-complete-btn.is-stamping,
+.ip-page .ln-navigation button.sf-nav-complete-btn.is-stamping,
+.sf-nav-complete-btn.is-stamping {
+  filter: none;
+  background: var(--ui-sheet, var(--surface, #ffffff));
+  border-color: color-mix(in srgb, var(--ui-good, #1d6952) 50%, var(--ui-rule, #dce5f0));
+  color: var(--ui-good, #1d6952);
+  transform: scale(1.015);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--ui-good, #1d6952) 14%, transparent);
+}
+
+.sf-stamp-seal {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ui-muted, var(--muted, #66716b));
+  flex: none;
+  transition:
+    background-color 220ms ease,
+    color 220ms ease,
+    transform 240ms cubic-bezier(0.22, 1.35, 0.36, 1);
+}
+
+/* Override .ln-navigation svg { color: var(--ip-blue) } cleanly */
+.ln-navigation .sf-nav-complete-btn svg,
+.sf-complete-btn svg {
+  color: currentColor;
+  overflow: visible;
+}
+
+.sf-complete-btn:hover .sf-stamp-seal,
+.sf-nav-complete-btn:hover .sf-stamp-seal {
+  background: transparent;
+  color: var(--ui-good, #1d6952);
+}
+
+.sf-complete-btn.is-stamping .sf-stamp-seal,
+.sf-nav-complete-btn.is-stamping .sf-stamp-seal {
+  background: #1e7a56;
+  color: #ffffff;
+  transform: scale(1.12);
+}
+
+.aw-app[data-theme='ink'] .sf-complete-btn.is-stamping .sf-stamp-seal,
+.aw-app[data-theme='ink'] .sf-nav-complete-btn.is-stamping .sf-stamp-seal {
+  background: #2b8a64;
+  color: #ffffff;
+}
+
+.sf-stamp-ring {
+  stroke-dasharray: 56;
+  stroke-dashoffset: 13;
+  transition: stroke-dashoffset 320ms cubic-bezier(0.22, 1, 0.36, 1), opacity 180ms ease;
+}
+
+.sf-complete-btn:hover .sf-stamp-ring,
+.sf-nav-complete-btn:hover .sf-stamp-ring,
+.sf-complete-btn.is-stamping .sf-stamp-ring,
+.sf-nav-complete-btn.is-stamping .sf-stamp-ring {
+  stroke-dashoffset: 0;
+}
+
+.sf-complete-btn.is-stamping .sf-stamp-ring,
+.sf-nav-complete-btn.is-stamping .sf-stamp-ring {
+  opacity: 0;
+}
+
+.sf-stamp-check {
+  stroke-dasharray: 22;
+  stroke-dashoffset: 0;
+  opacity: 0.82;
+  transition: transform 240ms cubic-bezier(0.22, 1.35, 0.36, 1), opacity 180ms ease;
+  transform-origin: center;
+}
+
+.sf-complete-btn:hover .sf-stamp-check,
+.sf-nav-complete-btn:hover .sf-stamp-check {
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+.sf-complete-btn.is-stamping .sf-stamp-check,
+.sf-nav-complete-btn.is-stamping .sf-stamp-check {
+  opacity: 1;
+  animation: sf-stamp-draw 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sf-stamp-pulse {
+  position: absolute;
+  inset: -4px;
+  border-radius: 999px;
+  border: 1.5px solid var(--ui-good, #1e7a56);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sf-complete-btn.is-stamping .sf-stamp-pulse,
+.sf-nav-complete-btn.is-stamping .sf-stamp-pulse {
+  animation: sf-stamp-ripple 520ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.sf-complete-label {
+  white-space: nowrap;
+}
+
+/* ---- Intermediary Celebration Modal (Creamy Blur + Bespoke Ink Seal) ---- */
+
+.ccm-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 40%, rgba(15, 23, 42, 0.22), rgba(15, 23, 42, 0.42));
+  isolation: isolate;
+  animation: ccm-fade-in 180ms ease-out both;
+}
+
+.aw-app[data-theme='ink'] .ccm-backdrop {
+  background: radial-gradient(circle at 50% 40%, rgba(4, 8, 16, 0.38), rgba(4, 8, 16, 0.62));
+}
+
+.ccm-shower {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+  perspective: 700px;
+}
+
+.ccm-drop {
+  position: absolute;
+  top: -22px;
+  background: var(--dc);
+  opacity: 0;
+  animation: ccm-fall var(--dt) cubic-bezier(0.22, 0.58, 0.34, 1) var(--dd) forwards;
+}
+
+.ccm-drop.is-ribbon {
+  width: 11px;
+  height: 4.5px;
+  border-radius: 999px;
+}
+
+.ccm-drop.is-petal {
+  width: 9px;
+  height: 11px;
+  border-radius: 75% 18% 75% 18%;
+}
+
+.ccm-drop.is-star {
+  width: 10px;
+  height: 10px;
+  clip-path: polygon(50% 0%, 64% 36%, 100% 50%, 64% 64%, 50% 100%, 36% 64%, 0% 50%, 36% 36%);
+}
+
+.ccm-drop.is-dot {
+  width: 6.5px;
+  height: 6.5px;
+  border-radius: 999px;
+}
+
+.ccm-card {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: min(100%, 428px);
+  padding: clamp(32px, 4.6vw, 42px) clamp(28px, 4.5vw, 40px) clamp(28px, 4vw, 34px);
+  border-radius: 28px;
+  background: var(--ui-sheet, var(--surface, #ffffff));
+  border: 1px solid color-mix(in srgb, var(--ui-rule, #dce5f0) 85%, transparent);
+  box-shadow:
+    0 28px 72px rgba(15, 23, 42, 0.22),
+    0 2px 10px rgba(15, 23, 42, 0.06);
+  color: var(--ui-copy, var(--ink, #141c2f));
+  overflow: visible;
+  backface-visibility: hidden;
+  animation: ccm-card-pop 280ms cubic-bezier(0.2, 1.05, 0.34, 1) both;
+}
+
+.ccm-card.is-tier-part,
+.ccm-card.is-tier-course {
+  width: min(100%, 444px);
+}
+
+.ccm-card.is-tier-graduation {
+  width: min(100%, 460px);
+  border-color: color-mix(in srgb, #d4941e 38%, var(--ui-rule, #dce5f0));
+  box-shadow:
+    0 30px 76px rgba(15, 23, 42, 0.26),
+    0 0 0 3px color-mix(in srgb, #e5a632 14%, transparent);
+}
+
+.ccm-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ui-muted, var(--muted, #64748b));
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.ccm-close:hover {
+  background: var(--ui-raised, var(--surface-strong, #eef2f8));
+  color: var(--ui-copy, var(--ink, #141c2f));
+}
+
+.ccm-confetti {
+  position: absolute;
+  left: 50%;
+  top: 82px;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 2;
+  perspective: 500px;
+}
+
+.ccm-piece {
+  position: absolute;
+  background: var(--cc);
+  opacity: 0;
+  transform: translate(0, 0) scale(0.4);
+  animation: ccm-burst 1250ms cubic-bezier(0.14, 0.84, 0.3, 1) var(--cd) forwards;
+}
+
+.ccm-piece.is-ribbon {
+  width: 11px;
+  height: 4px;
+  border-radius: 999px;
+}
+
+.ccm-piece.is-petal {
+  width: 8px;
+  height: 10px;
+  border-radius: 75% 18% 75% 18%;
+}
+
+.ccm-piece.is-star {
+  width: 9.5px;
+  height: 9.5px;
+  clip-path: polygon(50% 0%, 64% 36%, 100% 50%, 64% 64%, 50% 100%, 36% 64%, 0% 50%, 36% 36%);
+}
+
+.ccm-piece.is-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+}
+
+/* ---- Bespoke Artico Hand-Drawn Ink Seal Emblem ---- */
+
+.ccm-seal {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 96px;
+  height: 96px;
+  margin-bottom: 12px;
+  color: #1f7a55;
+}
+
+.ccm-seal.is-tier-part,
+.ccm-seal.is-tier-course {
+  color: #2552cc;
+}
+
+.ccm-seal.is-tier-graduation {
+  width: 104px;
+  height: 104px;
+  color: #c28416;
+}
+
+.aw-app[data-theme='ink'] .ccm-seal.is-tier-chapter { color: #6ee7b7; }
+.aw-app[data-theme='ink'] .ccm-seal.is-tier-part,
+.aw-app[data-theme='ink'] .ccm-seal.is-tier-course { color: #8ab4ff; }
+.aw-app[data-theme='ink'] .ccm-seal.is-tier-graduation { color: #f6c760; }
+
+.ccm-seal-wash {
+  position: absolute;
+  width: 66px;
+  height: 66px;
+  border-radius: 54% 46% 52% 48% / 48% 54% 46% 52%;
+  background: radial-gradient(circle at 38% 34%, color-mix(in srgb, currentColor 18%, transparent), color-mix(in srgb, currentColor 6%, transparent) 72%, transparent);
+  animation: ccm-wash-bloom 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ccm-seal-ripple {
+  position: absolute;
+  width: 62px;
+  height: 62px;
+  border-radius: 999px;
+  border: 1.25px solid color-mix(in srgb, currentColor 36%, transparent);
+  animation: ccm-ring-pulse 880ms 120ms cubic-bezier(0.18, 0.9, 0.32, 1) both;
+}
+
+.ccm-seal-ripple.is-outer {
+  width: 72px;
+  height: 72px;
+  border-color: color-mix(in srgb, currentColor 22%, transparent);
+  animation: ccm-ring-pulse 1120ms 240ms cubic-bezier(0.18, 0.9, 0.32, 1) both;
+}
+
+.ccm-seal-svg {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.ccm-seal-ring-path {
+  stroke-dasharray: 196;
+  stroke-dashoffset: 196;
+  animation: ccm-ink-draw 520ms 40ms cubic-bezier(0.24, 0.95, 0.34, 1) forwards;
+}
+
+.ccm-seal-inner-ring {
+  opacity: 0;
+  transform-origin: center;
+  animation: ccm-inner-fade 420ms 260ms ease-out forwards;
+}
+
+.ccm-check-path {
+  stroke-dasharray: 42;
+  stroke-dashoffset: 42;
+  animation: ccm-ink-draw 340ms 240ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.ccm-motif-stroke {
+  stroke-dasharray: 90;
+  stroke-dashoffset: 90;
+  animation: ccm-ink-draw 420ms 240ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.ccm-motif-stroke.is-d2 { animation-delay: 340ms; }
+.ccm-motif-stroke.is-d3 { animation-delay: 420ms; }
+
+.ccm-motif-star {
+  transform-origin: 56px 56px;
+  opacity: 0;
+  animation: ccm-star-bloom 440ms 240ms cubic-bezier(0.2, 1.35, 0.36, 1) forwards;
+}
+
+.ccm-motif-dot {
+  transform-origin: 56px 56px;
+  opacity: 0;
+  animation: ccm-star-bloom 300ms 380ms ease-out forwards;
+}
+
+.ccm-laurel-stem {
+  stroke-dasharray: 64;
+  stroke-dashoffset: 64;
+  animation: ccm-ink-draw 480ms 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.ccm-laurel-leaf {
+  fill: color-mix(in srgb, currentColor 14%, transparent);
+  opacity: 0;
+  transform-origin: center;
+  animation: ccm-leaf-pop 340ms cubic-bezier(0.2, 1.25, 0.36, 1) forwards;
+}
+
+.ccm-laurel-leaf.is-l3 { animation-delay: 300ms; }
+.ccm-laurel-leaf.is-l1 { animation-delay: 380ms; }
+.ccm-laurel-leaf.is-l2 { animation-delay: 460ms; }
+
+.ccm-spark {
+  opacity: 0;
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: ccm-spark-twinkle 620ms cubic-bezier(0.2, 1.3, 0.36, 1) forwards;
+}
+
+.ccm-spark.is-s1 { animation-delay: 340ms; }
+.ccm-spark.is-s2 { animation-delay: 430ms; }
+.ccm-spark.is-s3 { animation-delay: 490ms; }
+.ccm-spark.is-s4 { animation-delay: 540ms; }
+
+/* ---- Editorial Typography & Actions ---- */
+
+.ccm-card .ccm-kicker {
+  margin: 0 0 8px;
+  font-size: 12.5px;
+  font-weight: 560;
+  letter-spacing: 0.02em;
+  color: var(--ui-muted, var(--muted, #5b6b7f));
+  text-align: center;
+}
+
+.ccm-card .ccm-heading {
+  margin: 0 0 10px;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: clamp(30px, 4vw, 36px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.14;
+  color: var(--ui-copy, var(--ink, #141c2f));
+  text-align: center;
+}
+
+.ccm-card .ccm-body {
+  margin: 0 0 28px;
+  max-width: 30ch;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ui-muted, var(--muted, #5b6b7f));
+  text-align: center;
+}
+
+.ccm-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.ccm-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: var(--ui-action, var(--brand, #2350c4));
+  color: var(--ui-on-action, #ffffff);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 4px 16px color-mix(in srgb, var(--ui-action, var(--brand, #2350c4)) 24%, transparent);
+  transition: transform 140ms ease, filter 140ms ease;
+}
+
+.ccm-btn-primary svg {
+  flex: none;
+}
+
+.ccm-btn-primary:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+}
+
+.ccm-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.ccm-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 6px;
+  border-radius: 8px;
+  color: var(--ui-muted, var(--muted, #5b6b7f));
+  font-size: 13.5px;
+  font-weight: 520;
+  text-decoration: none;
+  transition: color 140ms ease;
+}
+
+.ccm-link:hover {
+  color: var(--ui-copy, var(--ink, #141c2f));
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ccm-link-dot {
+  color: color-mix(in srgb, var(--ui-muted, #64748b) 45%, transparent);
+  user-select: none;
+}
+
+/* ---- Keyframes ---- */
+
+@keyframes sf-stamp-draw {
+  0% { stroke-dashoffset: 22; }
+  100% { stroke-dashoffset: 0; }
+}
+
+@keyframes sf-stamp-ripple {
+  0% { opacity: 0.65; transform: scale(0.85); }
+  100% { opacity: 0; transform: scale(1.7); }
+}
+
+@keyframes ccm-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes ccm-card-pop {
+  from { opacity: 0.92; transform: translateY(14px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes ccm-wash-bloom {
+  0% { opacity: 0; transform: scale(0.55) rotate(-12deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+@keyframes ccm-ink-draw {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes ccm-inner-fade {
+  from { opacity: 0; transform: scale(0.88); }
+  to { opacity: 0.38; transform: scale(1); }
+}
+
+@keyframes ccm-star-bloom {
+  0% { opacity: 0; transform: scale(0.45) rotate(-20deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+@keyframes ccm-leaf-pop {
+  0% { opacity: 0; transform: scale(0.5); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes ccm-spark-twinkle {
+  0% { opacity: 0; transform: scale(0.2) rotate(-25deg); }
+  65% { opacity: 0.9; transform: scale(1.12) rotate(5deg); }
+  100% { opacity: 0.72; transform: scale(1) rotate(0deg); }
+}
+
+@keyframes ccm-ring-pulse {
+  0% { opacity: 0.8; transform: scale(0.84); }
+  100% { opacity: 0; transform: scale(1.62); }
+}
+
+@keyframes ccm-burst {
+  0% {
+    opacity: 0.95;
+    transform: translate3d(0, 0, 0) rotate(0deg) rotateX(0deg) scale(0.45);
+  }
+  56% {
+    opacity: 0.95;
+    transform: translate3d(var(--cx), var(--cy), 0) rotate(var(--cr)) rotateX(var(--crx)) scale(var(--cs));
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(calc(var(--cx) * 1.16), calc(var(--cy) + 74px), 0) rotate(calc(var(--cr) * 1.55)) rotateX(calc(var(--crx) * 1.8)) scale(0.68);
+  }
+}
+
+@keyframes ccm-fall {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) rotate(0deg) rotateY(0deg) scale(var(--ds));
+  }
+  12% {
+    opacity: 0.92;
+  }
+  84% {
+    opacity: 0.88;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--dx), 104vh, 0) rotate(var(--dr)) rotateY(var(--df)) scale(var(--ds));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aw-app[data-celebration-open='true'] > :not(.ccm-backdrop) { transition: none; transform: none; }
+  .ccm-backdrop, .ccm-card, .ccm-seal-wash, .ccm-seal-ripple, .ccm-spark, .ccm-motif-star, .ccm-motif-dot, .ccm-laurel-leaf { animation: none; opacity: 1; }
+  .ccm-seal-ring-path, .ccm-check-path, .ccm-motif-stroke, .ccm-laurel-stem { animation: none; stroke-dashoffset: 0; }
+  .ccm-seal-ripple, .ccm-confetti, .ccm-shower { display: none; }
+}
+
+.aw-app[data-motion='reduced'][data-celebration-open='true'] > :not(.ccm-backdrop) {
+  transition: none;
+  transform: none;
+}
+
+.aw-app[data-motion='reduced'] .ccm-backdrop,
+.aw-app[data-motion='reduced'] .ccm-card,
+.aw-app[data-motion='reduced'] .ccm-seal-wash,
+.aw-app[data-motion='reduced'] .ccm-spark,
+.aw-app[data-motion='reduced'] .ccm-motif-star,
+.aw-app[data-motion='reduced'] .ccm-motif-dot,
+.aw-app[data-motion='reduced'] .ccm-laurel-leaf {
+  animation: none;
+  opacity: 1;
+}
+
+.aw-app[data-motion='reduced'] .ccm-seal-ring-path,
+.aw-app[data-motion='reduced'] .ccm-check-path,
+.aw-app[data-motion='reduced'] .ccm-motif-stroke,
+.aw-app[data-motion='reduced'] .ccm-laurel-stem {
+  animation: none;
+  stroke-dashoffset: 0;
+}
+
+.aw-app[data-motion='reduced'] .ccm-seal-ripple,
+.aw-app[data-motion='reduced'] .ccm-confetti,
+.aw-app[data-motion='reduced'] .ccm-shower {
+  display: none;
+}

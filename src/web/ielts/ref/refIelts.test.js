@@ -266,8 +266,11 @@ test('part Study bookmarks open the real example without leaving the page', asyn
 
   const listen = render(refPartIntroHref('listening', 1))
   assert.match(listen, /aria-label="Question format"/)
+  assert.match(listen, /aria-label="Question formats"/)
   assert.match(listen, /aria-label="Listening skill"/)
-  assert.match(listen, /not a question format/)
+  assert.match(listen, /Form completion/)
+  assert.match(listen, /Multiple choice/)
+  assert.match(listen, /Spelling and numbers/)
   assert.doesNotMatch(listen, /class="intro-link"/)
 
   const intro = render(refPartIntroHref('speaking', 1))

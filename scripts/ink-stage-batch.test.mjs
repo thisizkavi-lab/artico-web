@@ -31,10 +31,10 @@ function readWebpDimensions(filePath) {
 test('drawn-stage atlases and neural MMS_FA timing tracks exist and match local audio recordings', () => {
   const expectedAtlases = [
     'ted-lift', 'ted-cafe', 'ted-nook', 'ted-office', 'ted-seminar', 'ted-ramen', 'ted-street',
-    'ted-park', 'ted-lobby', 'ted-breakroom', 'ted-hallway', 'ted-party', 'ted-grocery',
+    'ted-park', 'ted-park-runclub', 'ted-lobby', 'ted-breakroom', 'ted-hallway', 'ted-party', 'ted-grocery',
     'ted-apartment', 'ted-kitchen', 'ted-diner', 'ted-gym', 'ted-venue',
     'ted-store', 'ted-clinic', 'ted-transit', 'ted-salon', 'ted-desk-lobby', 'ted-campus', 'ted-bookstore', 'ted-patio',
-    'ted-pair', 'ted-emma', 'ted-emma-box', 'ted-sakura', 'ted-sakura-extra',
+    'ted-pair', 'ted-emma', 'ted-emma-box', 'ted-sakura', 'ted-sakura-extra', 'ted-sakura-coffee',
     'ted-sakura-seat', 'ted-emma-seat', 'ted-jisoo', 'ted-wei',
     'ted-sam-seat', 'ted-raju-seat', 'ted-hannah-seat', 'ted-kenji-seat',
     'ted-hannah-stand', 'ted-kenji-stand', 'ted-raju-stand', 'ted-sam-stand',

@@ -12,14 +12,17 @@ const icons = {
 }
 export const asset = (file) => `${import.meta.env.BASE_URL}assets/figma/${file}`
 export function Icon({ name, className = '' }) {
-  if (['user','progress','home','book'].includes(name)) return (
+  if (['user','progress','home','book','discuss'].includes(name)) return (
     <svg className={`aw-icon ${className}`} width="24" height="24" viewBox="0 0 24 24"
       fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       {name === 'home' ? (
         <path d="m3 10 8-7a1.6 1.6 0 0 1 2 0l8 7v9.5a1.5 1.5 0 0 1-1.5 1.5H15v-8H9v8H4.5A1.5 1.5 0 0 1 3 19.5Z" />
       ) : name === 'book' ? (
         <path d="M12 6c-3-2.5-7-2.4-10-1v14c3-1.4 7-1.5 10 1 3-2.5 7-2.4 10-1V5c-3-1.4-7-1.5-10 1Zm0 0v14" />
-      ) : name === 'user' ? <>
+      ) : name === 'discuss' ? <>
+        <path d="M4.5 7.5A2.5 2.5 0 0 1 7 5h8a2.5 2.5 0 0 1 2.5 2.5v4.5A2.5 2.5 0 0 1 15 14.5H9.6L6.3 17v-2.5H7a2.5 2.5 0 0 1-2.5-2.5v-4.5Z" />
+        <path d="M17.5 10.2h.5a2 2 0 0 1 2 2v3.3a2 2 0 0 1-2 2h-.3V19.8l-2.6-2.3H12" />
+      </> : name === 'user' ? <>
         <circle cx="12" cy="12" r="9" />
         <circle cx="12" cy="9" r="2.7" />
         <path d="M6.8 19.2v-1.1a5.2 5.2 0 0 1 10.4 0v1.1" />

@@ -57,11 +57,11 @@
 .vpr .prac-phrase-tile{position:relative;min-width:0;contain:layout style}
 .vpr .prac-phrase-tile:has(input:focus-visible){outline:2px solid var(--vpr-link);outline-offset:2px}
 .vpr .prac-tile-media{
-  height:120px; padding:8px 11px; background:var(--vpr-media);
+  height:auto; aspect-ratio:152/96; padding:8px; background:var(--vpr-media);
   border-bottom-color:var(--vpr-rule);
 }
 .vpr .prac-phrase-tile.is-selected .prac-tile-media{background:var(--vpr-selected)}
-.vpr .prac-phrase-tile.is-type-only .prac-tile-media{height:34px;background:transparent;border-bottom:0}
+.vpr .prac-phrase-tile.is-type-only .prac-tile-media{height:34px;aspect-ratio:auto;padding:8px 11px;background:transparent;border-bottom:0}
 .vpr .prac-tile-body{min-height:57px;padding:8px 10px 9px 13px}
 .vpr .prac-tile-phrase{overflow-wrap:anywhere}
 .vpr .prac-tile-phrase::selection{background:var(--vpr-selected)}
@@ -84,9 +84,19 @@
 }
 .vpr :is(.prac-art-wrap,.vpr-recall-art) .vlt-visual{
   width:100%;height:100%;min-width:0;display:grid;place-items:center;overflow:hidden;
-  border:0;background:none;color:var(--vpr-muted);flex:none;
+  border:0;border-radius:var(--vocab-frame-radius,8px);background:none;color:var(--vpr-muted);flex:none;
+}
+.vpr :is(.prac-art-wrap,.vpr-recall-art) .vv-stage{
+  display:grid;place-items:center;width:100%;height:100%;background:transparent;
+}
+.vpr :is(.prac-art-wrap,.vpr-recall-art) .vv-stage>svg{
+  width:100%;height:100%;max-width:100%;max-height:none;display:block;
 }
 .vpr .vlt-visual img{width:100%;height:100%;object-fit:contain;max-height:100%;max-width:100%}
+.vpr :is(.prac-art-wrap,.vpr-recall-art) .vlt-visual>img.vlt-png:not(.vlt-library-png){object-fit:cover}
+.vpr :is(.prac-art-wrap,.vpr-recall-art) .vlt-visual>img.vlt-library-png{padding:6%}
+.vpr .prac-focus-artwork.vpr-recall-art{width:min(100%,260px);height:auto;aspect-ratio:152/96}
+.vpr .vpr-recall[data-home-art] .prac-focus-artwork.vpr-recall-art{aspect-ratio:auto}
 .vpr .vpr-flag{
   width:min(80%,130px);height:100%;max-height:88px;object-fit:contain;
   /* Keep white fields visible without putting a rectangle around pennants. */
@@ -140,15 +150,16 @@
   .vpr .prac-picker-card{padding:14px 12px;gap:14px;border-radius:16px}
   .vpr .prac-visual-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
   .vpr .prac-phrase-tile{border-radius:11px}
-  .vpr .prac-tile-media{height:89px;padding:5px}
+  .vpr .prac-tile-media{height:auto;aspect-ratio:152/96;padding:6px}
+  .vpr .prac-phrase-tile.is-type-only .prac-tile-media{height:34px;aspect-ratio:auto;padding:5px 8px}
   .vpr .prac-tile-body{padding:5px 4px 6px 7px;gap:3px}
   .vpr .prac-tile-phrase{font-size:13px;line-height:1.3}
   .vpr .prac-tile-audio{width:34px;height:38px;min-width:34px;min-height:38px}
   .vpr .prac-tile-check{width:20px;height:20px;right:6px;top:6px}
   .vpr .prac-start-btn{padding-inline:12px!important;font-size:13px}
   .vpr .prac-focus-card{padding:13px 12px 16px!important;gap:10px}
-  .vpr .prac-focus-artwork{height:114px;margin:0}
-  .vpr .prac-focus-artwork svg{max-height:114px}
+  .vpr .prac-focus-artwork.vpr-recall-art{width:min(100%,220px);height:auto;aspect-ratio:152/96;margin:0}
+  .vpr .prac-focus-artwork.vpr-recall-art .vv-stage>svg{max-height:none}
   .vpr .prac-rate-pill{padding:4px 8px;min-height:38px;font-size:12px}
   .vpr .prac-rating-bar{gap:6px;justify-content:center}
   .vpr .vpr-group-filter{min-height:39px}

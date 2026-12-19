@@ -1405,7 +1405,7 @@ export function paint(
     : street
       ? art['ted-street']!
       : park
-        ? art['ted-park']!
+        ? (art['ted-park-runclub'] ?? art['ted-park']!)
         : lobby
           ? art['ted-lobby']!
           : breakroom
@@ -1946,12 +1946,24 @@ export function paint(
       ? Math.min(w * (narrow ? .24 : .205), size * (lift ? .215 : soloSeated ? .25 : .235))
       : Math.min(w * (soloSeated ? .255 : .218), size * (lift ? .235 : soloSeated ? .285 : .25));
 
+  const cafeCounterService =
+    room === 'cafe' &&
+    (beat.right.startsWith('staff_stand_') || beat.right.startsWith('agent_stand_'));
+
   let lx = stageCenter - half;
   let rx = stageCenter + half;
   const ly = baseY;
   let ry = baseY;
   const lh = size * (lift ? 1.0 : openStandingPlate ? 0.95 : 0.98);
   let rh = size * (lift ? 0.91 : soloSeated ? 0.81 : openStandingPlate ? 0.98 : 0.92);
+  if (cafeCounterService) {
+    // Customer stands on the open floor left of the espresso bar; Barista/Manager stands behind the counter on the right,
+    // locked cleanly to the physical counter scale & floor line so they never bob or peek under the counter at any zoom.
+    lx = Math.max(w * 0.22, Math.min(w * 0.46, backX + bgDrawW * 0.425));
+    rx = Math.max(w * 0.58, Math.min(w * 0.84, backX + bgDrawW * 0.742));
+    ry = backY + bgDrawH * 0.865;
+    rh = bgDrawH * 0.575;
+  }
   if (soloSeated && !wide) {
     ry -= size * .045;
     rh = size * .83;
@@ -1973,7 +1985,9 @@ export function paint(
 
   if (ly <= h - 6) {
     groundAnchor(g, lx, ly - 2, size * .17);
-    groundAnchor(g, rx - (soloSeated ? size * .04 : 0), ry - 2, size * (soloSeated ? .26 : .155));
+    if (!cafeCounterService) {
+      groundAnchor(g, rx - (soloSeated ? size * .04 : 0), ry - 2, size * (soloSeated ? .26 : .155));
+    }
     if (soloSeated) groundAnchor(g, tableX, ly - 1, size * .15);
   }
 
@@ -1981,7 +1995,29 @@ export function paint(
   const boilR = boil === 0 ? 0 : ((boil + 1) % 3);
 
   const headL = actor(g, art, beat.left, lx, ly, lh, beat.eyesL, mouthL, boilL);
-  const headR = actor(g, art, beat.right, rx, ry, rh, beat.eyesR, mouthR, boilR);
+  let headR: number;
+  if (cafeCounterService && plate) {
+    // Clip the Barista/Manager cleanly at the counter tabletop so zero shoe pixels ever peek below the counter at any zoom,
+    // then paint the illustrated espresso counter top lip cleanly over their waist.
+    g.save();
+    g.beginPath();
+    g.rect(0, 0, w, backY + bgDrawH * 0.605);
+    g.clip();
+    headR = actor(g, art, beat.right, rx, ry, rh, beat.eyesR, mouthR, boilR);
+    g.restore();
+    const sx = plate.width * 0.516;
+    const sy = plate.height * 0.580;
+    const sw = plate.width * 0.372;
+    const sh = plate.height * 0.305;
+    g.drawImage(
+      plate,
+      sx, sy, sw, sh,
+      backX + bgDrawW * 0.516, backY + bgDrawH * 0.580,
+      bgDrawW * 0.372, bgDrawH * 0.305,
+    );
+  } else {
+    headR = actor(g, art, beat.right, rx, ry, rh, beat.eyesR, mouthR, boilR);
+  }
   // In l9-conv-1 grocery aisle ONLY (never l49-conv-1!), paint the Shopper's dropped knit glove on the floor during T1..T2!
   if (market && beat.left.startsWith('jisoo_') && beat.left !== 'jisoo_stand_r_point_glove' && beat.right !== 'shopper_stand_thank') {
     paintDroppedKnitGlove(g, stageCenter + half * 0.28, baseY - 2, size / 440);

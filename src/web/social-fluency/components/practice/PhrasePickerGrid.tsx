@@ -9,7 +9,8 @@ import type {
 import { useLessonWording } from '../../lib/socialWording';
 import { speak } from '../../lib/speech';
 import { useSpeechIntent } from '../../lib/useSpeechIntent';
-import { resolveRoleVoiceGender } from '../../../voicePreference';
+import { resolveRoleVoiceGender, useLearnerVoiceGender } from '../../../voicePreference';
+import { adaptTextForVoice } from '../../../voiceGenderText';
 import { practiceRecordingText, preparePracticeRecording } from '../../lib/practicePlayback';
 import {
   buildPracticeVocabSceneMap,
@@ -47,6 +48,41 @@ const SHORT_SEARCH_PLACEHOLDER: Record<SupportLang, string> = {
   ne: 'खोज्नुहोस्...',
   zh: '搜索表达...',
   ko: '표현 검색...',
+};
+
+const HIDDEN_SELECTION_COPY: Record<
+  SupportLang,
+  {
+    summary: (visible: number, hidden: number) => string;
+    keepVisible: string;
+    showAllSelected: string;
+  }
+> = {
+  en: {
+    summary: (v, h) => `${v} shown · +${h} more selected in other tabs`,
+    keepVisible: 'Keep visible only',
+    showAllSelected: 'View all',
+  },
+  ja: {
+    summary: (v, h) => `表示中 ${v}件 · 他のタブで +${h}件選択中`,
+    keepVisible: '表示中だけにする',
+    showAllSelected: 'すべて表示',
+  },
+  ne: {
+    summary: (v, h) => `${v} देखाइएको · अन्य ट्याबमा +${h} छानिएका`,
+    keepVisible: 'देखिएका मात्र राख्नुहोस्',
+    showAllSelected: 'सबै हेर्नुहोस्',
+  },
+  zh: {
+    summary: (v, h) => `当前显示 ${v} 条 · 其他分组另有 ${h} 条已选`,
+    keepVisible: '仅保留当前显示',
+    showAllSelected: '查看全部',
+  },
+  ko: {
+    summary: (v, h) => `${v}개 표시 중 · 다른 탭에서 +${h}개 선택됨`,
+    keepVisible: '표시된 것만 유지',
+    showAllSelected: '전체 보기',
+  },
 };
 
 function ratingDotClass(rating: PhraseRating): string {
@@ -124,6 +160,7 @@ export const PhrasePickerGrid: React.FC<PhrasePickerGridProps> = ({
   onStartSession,
 }) => {
   const ui = useLessonWording(lang);
+  const [learnerVoiceGender] = useLearnerVoiceGender();
   const warm = useSpeechIntent();
   const [scope, setScope] = useState<ScopeFilter>('essential');
   const [searchQuery, setSearchQuery] = useState('');
@@ -221,6 +258,13 @@ export const PhrasePickerGrid: React.FC<PhrasePickerGridProps> = ({
     }
   };
 
+  const visibleSelectedIds = useMemo(
+    () => filteredPhrases.filter((item) => selectedSet.has(item.id)).map((item) => item.id),
+    [filteredPhrases, selectedSet]
+  );
+  const hiddenSelectedCount = Math.max(0, selectedIds.length - visibleSelectedIds.length);
+  const hiddenCopy = HIDDEN_SELECTION_COPY[lang] ?? HIDDEN_SELECTION_COPY.en;
+
   const handleSelectVisible = () => {
     if (scope === 'essential' && !searchQuery.trim()) {
       onSelectCoreStarters();
@@ -232,6 +276,10 @@ export const PhrasePickerGrid: React.FC<PhrasePickerGridProps> = ({
     }
     const ordered = phrases.filter((p) => merged.has(p.id)).map((p) => p.id);
     onSelectAll(ordered);
+  };
+
+  const handleKeepVisibleOnly = () => {
+    onSelectAll(visibleSelectedIds);
   };
 
   return (
@@ -371,6 +419,28 @@ export const PhrasePickerGrid: React.FC<PhrasePickerGridProps> = ({
         </div>
       </div>
 
+      {hiddenSelectedCount > 0 && (
+        <div className="prac-hidden-sel-bar" role="status">
+          <span>{hiddenCopy.summary(visibleSelectedIds.length, hiddenSelectedCount)}</span>
+          <div className="prac-hidden-sel-actions">
+            {visibleSelectedIds.length > 0 && (
+              <button type="button" onClick={handleKeepVisibleOnly}>
+                {hiddenCopy.keepVisible}
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => {
+                setSearchQuery('');
+                setScope('all');
+              }}
+            >
+              {hiddenCopy.showAllSelected}
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* Clean Visual Card Grid: Picture + Phrase Only (Zero Redundant Study Explanations) */}
       {filteredPhrases.length === 0 ? (
         <div className="ip-empty prac-empty">
@@ -392,8 +462,10 @@ export const PhrasePickerGrid: React.FC<PhrasePickerGridProps> = ({
             const isSelected = selectedSet.has(item.id);
             const rating = phraseRatings[item.id];
             const isVocabItem = item.practiceKind === 'vocab';
-            const primaryText = isVocabItem ? item.vocabWord || item.en : item.en;
-            const audioText = practiceRecordingText(item);
+            const primaryText = isVocabItem
+              ? item.vocabWord || item.en
+              : adaptTextForVoice(item.id, learnerVoiceGender, item.en);
+            const audioText = practiceRecordingText(item, learnerVoiceGender);
             const audioLabel = isVocabItem ? ui.hearWordLabel : ui.listen;
             const spotInfo = spotVisualById.get(item.id) ?? {
               scene: item.scene ?? 'hello-wave',

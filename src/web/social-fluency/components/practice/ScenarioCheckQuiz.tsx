@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import type { SituationalQuestion, SupportLang } from '../../types/course';
 import { quizPlace, rememberQuiz } from '../../lib/resume.js';
 import { resolveText } from '../../lib/i18n';
@@ -30,7 +30,11 @@ interface FeedbackCopy {
   bestReplyLabel: (letter: string) => string;
   inspectHint: string;
   listenOption: (letter: string) => string;
+  nextQuestionBtn: string;
   finishBtn: string;
+  reviewMissedBtn: (n: number) => string;
+  reviewingMissedTag: string;
+  allRightNote: string;
 }
 
 const FEEDBACK_COPY: Record<SupportLang, FeedbackCopy> = {
@@ -42,7 +46,11 @@ const FEEDBACK_COPY: Record<SupportLang, FeedbackCopy> = {
     bestReplyLabel: (l) => `Why ${l} works best`,
     inspectHint: 'Tap any other option to see why it fits or feels off, or tap the speaker to hear it.',
     listenOption: (l) => `Listen to option ${l}`,
+    nextQuestionBtn: 'Next question',
     finishBtn: 'See score',
+    reviewMissedBtn: (n) => `Review missed (${n})`,
+    reviewingMissedTag: 'Missed review',
+    allRightNote: 'Every situation handled naturally.',
   },
   ja: {
     correctBadge: '自然です',
@@ -52,7 +60,11 @@ const FEEDBACK_COPY: Record<SupportLang, FeedbackCopy> = {
     bestReplyLabel: (l) => `${l} がいちばん自然な理由`,
     inspectHint: '他の選択肢をタップすると理由を確認できます。スピーカーで音声も聞き比べられます。',
     listenOption: (l) => `選択肢 ${l} を聞く`,
+    nextQuestionBtn: '次の問題',
     finishBtn: '結果を見る',
+    reviewMissedBtn: (n) => `間違えた問題を復習 (${n})`,
+    reviewingMissedTag: '復習モード',
+    allRightNote: 'すべての場面を自然に選べました。',
   },
   ne: {
     correctBadge: 'स्वाभाविक जवाफ',
@@ -62,7 +74,11 @@ const FEEDBACK_COPY: Record<SupportLang, FeedbackCopy> = {
     bestReplyLabel: (l) => `${l} किन सबैभन्दा राम्रो छ`,
     inspectHint: 'अरू विकल्प किन मिल्दैनन् हेर्न तिनमा ट्याप गर्नुहोस्, वा स्पिकर थिचेर सुन्नुहोस्।',
     listenOption: (l) => `विकल्प ${l} सुन्नुहोस्`,
+    nextQuestionBtn: 'अर्को प्रश्न',
     finishBtn: 'नतिजा हेर्नुहोस्',
+    reviewMissedBtn: (n) => `नमिलेका दोहोर्‍याउनुहोस् (${n})`,
+    reviewingMissedTag: 'नमिलेका प्रश्न',
+    allRightNote: 'सबै परिस्थिति स्वाभाविक रूपमा मिलाउनुभयो।',
   },
   zh: {
     correctBadge: '很自然',
@@ -72,7 +88,11 @@ const FEEDBACK_COPY: Record<SupportLang, FeedbackCopy> = {
     bestReplyLabel: (l) => `为什么 ${l} 最自然`,
     inspectHint: '点击其他选项可查看原因，点右侧小喇叭还能对比发音。',
     listenOption: (l) => `听选项 ${l}`,
+    nextQuestionBtn: '下一题',
     finishBtn: '查看得分',
+    reviewMissedBtn: (n) => `复习错题 (${n})`,
+    reviewingMissedTag: '错题复习',
+    allRightNote: '每个场景都选得非常自然。',
   },
   ko: {
     correctBadge: '자연스러워요',
@@ -82,7 +102,11 @@ const FEEDBACK_COPY: Record<SupportLang, FeedbackCopy> = {
     bestReplyLabel: (l) => `${l}가 가장 자연스러운 이유`,
     inspectHint: '다른 보기를 눌러 이유를 확인하거나 스피커 버튼으로 발음을 비교해 보세요.',
     listenOption: (l) => `보기 ${l} 듣기`,
+    nextQuestionBtn: '다음 문제',
     finishBtn: '결과 보기',
+    reviewMissedBtn: (n) => `틀린 문제 복습 (${n})`,
+    reviewingMissedTag: '오답 복습',
+    allRightNote: '모든 상황을 자연스럽게 답했어요.',
   },
 };
 
@@ -182,12 +206,17 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
   const ui = useLessonWording(lang);
   const fb = FEEDBACK_COPY[lang] ?? FEEDBACK_COPY.en;
   const [place] = useState(() => quizPlace(lessonNumber, questions));
+  const [reviewQueue, setReviewQueue] = useState<number[] | null>(null);
   const [currentIndex, setCurrentIndex] = useState<number>(place?.currentIndex ?? 0);
   const [answersByIdx, setAnswersByIdx] = useState<Record<number, number>>(place?.answers ?? {});
   const [inspectedByIdx, setInspectedByIdx] = useState<Record<number, number>>({});
   const [playingOptIdx, setPlayingOptIdx] = useState<number | null>(null);
   const [finished, setFinished] = useState(false);
   const [, setAudioRev] = useState(0);
+  const feedbackRef = useRef<HTMLDivElement | null>(null);
+
+  const activeIndices = reviewQueue ?? questions.map((_, idx) => idx);
+  const currentQuestionIndex = activeIndices[currentIndex] ?? activeIndices[0] ?? 0;
 
   const recordingGroup = socialRecordingGroup(lessonNumber);
 
@@ -202,23 +231,25 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
   }, [recordingGroup]);
 
   useEffect(() => {
-    rememberQuiz(lessonNumber, questions, currentIndex, answersByIdx, finished);
-  }, [lessonNumber, questions, currentIndex, answersByIdx, finished]);
+    if (!reviewQueue) {
+      rememberQuiz(lessonNumber, questions, currentIndex, answersByIdx, finished);
+    }
+  }, [lessonNumber, questions, currentIndex, answersByIdx, finished, reviewQueue]);
 
   useEffect(() => {
     setPlayingOptIdx(null);
     return () => {
       stopSpeech();
     };
-  }, [currentIndex, finished]);
+  }, [currentIndex, finished, reviewQueue]);
 
   if (questions.length === 0) {
     return null;
   }
 
-  const currentQuestion = questions[currentIndex] ?? questions[0]!;
+  const currentQuestion = questions[currentQuestionIndex] ?? questions[0]!;
   const selectedOption =
-    answersByIdx[currentIndex] !== undefined ? answersByIdx[currentIndex]! : null;
+    answersByIdx[currentQuestionIndex] !== undefined ? answersByIdx[currentQuestionIndex]! : null;
   const isRevealed = selectedOption !== null;
   const isSelectedCorrect = isRevealed && selectedOption === currentQuestion.correctIndex;
   const hasOptionExplanations =
@@ -228,7 +259,7 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
   // Which option's note is currently inspected in the feedback card (defaults to the learner's pick)
   const inspectedOption =
     isRevealed
-      ? inspectedByIdx[currentIndex] ?? selectedOption
+      ? inspectedByIdx[currentQuestionIndex] ?? selectedOption
       : null;
 
   const voiceGender = resolveRoleVoiceGender('you');
@@ -237,14 +268,19 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
   );
   const allOptionsHaveAudio = optionRecordingIds.every(Boolean);
 
-  const correctCount = Object.entries(answersByIdx).reduce((sum, [qIdxStr, chosen]) => {
-    const q = questions[Number(qIdxStr)];
-    return q && q.correctIndex === chosen ? sum + 1 : sum;
+  const correctCount = activeIndices.reduce((sum, qIdx) => {
+    const q = questions[qIdx];
+    return q && answersByIdx[qIdx] === q.correctIndex ? sum + 1 : sum;
   }, 0);
+
+  const missedIndices = activeIndices.filter((qIdx) => {
+    const q = questions[qIdx];
+    return q && answersByIdx[qIdx] !== q.correctIndex;
+  });
 
   const promptEn = resolveText(currentQuestion.prompt, 'en');
   const promptText = resolveText(currentQuestion.prompt, lang);
-  const visual = resolveQuizPromptVisual(promptEn, currentIndex, lessonNumber);
+  const visual = resolveQuizPromptVisual(promptEn, currentQuestionIndex, lessonNumber);
 
   const playOption = (optionIndex: number) => {
     const text = currentQuestion.options[optionIndex];
@@ -268,22 +304,25 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
 
   const handleOptionMainClick = (optionIndex: number) => {
     if (!isRevealed) {
-      setAnswersByIdx((prev) => ({ ...prev, [currentIndex]: optionIndex }));
-      setInspectedByIdx((prev) => ({ ...prev, [currentIndex]: optionIndex }));
+      setAnswersByIdx((prev) => ({ ...prev, [currentQuestionIndex]: optionIndex }));
+      setInspectedByIdx((prev) => ({ ...prev, [currentQuestionIndex]: optionIndex }));
       // Auto-play the natural right reply so the learner hears the target phrasing immediately
       playOption(currentQuestion.correctIndex);
+      window.requestAnimationFrame(() => {
+        feedbackRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
       return;
     }
     // After revealing, tapping any other option lets the learner inspect why it fits or feels off
     if (hasOptionExplanations) {
-      setInspectedByIdx((prev) => ({ ...prev, [currentIndex]: optionIndex }));
+      setInspectedByIdx((prev) => ({ ...prev, [currentQuestionIndex]: optionIndex }));
     }
   };
 
   const handleNext = () => {
     stopSpeech();
     setPlayingOptIdx(null);
-    if (currentIndex + 1 < questions.length) {
+    if (currentIndex + 1 < activeIndices.length) {
       setCurrentIndex((prev) => prev + 1);
     } else {
       setFinished(true);
@@ -291,9 +330,29 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
     }
   };
 
+  const handleReviewMissed = () => {
+    if (missedIndices.length === 0) return;
+    stopSpeech();
+    setPlayingOptIdx(null);
+    setReviewQueue(missedIndices);
+    setCurrentIndex(0);
+    setAnswersByIdx((prev) => {
+      const next = { ...prev };
+      for (const idx of missedIndices) delete next[idx];
+      return next;
+    });
+    setInspectedByIdx((prev) => {
+      const next = { ...prev };
+      for (const idx of missedIndices) delete next[idx];
+      return next;
+    });
+    setFinished(false);
+  };
+
   const handleRestart = () => {
     stopSpeech();
     setPlayingOptIdx(null);
+    setReviewQueue(null);
     setCurrentIndex(0);
     setAnswersByIdx({});
     setInspectedByIdx({});
@@ -330,30 +389,37 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
     >
       {/* Clean Header: Title on Left, Segmented Step Dots + Counter on Right */}
       <div className="prac-quiz-head">
-        <h2 id="sq-quiz-heading">{ui.testYourselfHeading}</h2>
+        <div className="prac-quiz-title-wrap">
+          <h2 id="sq-quiz-heading">{ui.testYourselfHeading}</h2>
+          {reviewQueue && !finished && (
+            <span className="prac-quiz-mode-pill">{fb.reviewingMissedTag}</span>
+          )}
+        </div>
 
         {!finished && (
           <div className="prac-quiz-meta">
             <div className="prac-quiz-dots" role="tablist" aria-label="Situation steps">
-              {questions.map((q, idx) => {
-                const ans = answersByIdx[idx];
+              {activeIndices.map((qIdx, stepIdx) => {
+                const q = questions[qIdx]!;
+                const ans = answersByIdx[qIdx];
                 const isAnswered = ans !== undefined;
                 const isRight = isAnswered && ans === q.correctIndex;
-                const isCurrent = idx === currentIndex;
-                const canJump = isAnswered || idx <= Object.keys(answersByIdx).length;
+                const isCurrent = stepIdx === currentIndex;
+                const answeredInActive = activeIndices.filter((i) => answersByIdx[i] !== undefined).length;
+                const canJump = isAnswered || stepIdx <= answeredInActive;
                 return (
                   <button
-                    key={q.id || idx}
+                    key={q.id || qIdx}
                     type="button"
                     disabled={!canJump}
-                    aria-label={`Situation ${idx + 1}`}
+                    aria-label={`Situation ${stepIdx + 1}`}
                     aria-current={isCurrent ? 'step' : undefined}
                     className={`prac-quiz-dot${isCurrent ? ' is-current' : ''}${
                       isAnswered ? (isRight ? ' is-right' : ' is-wrong') : ''
                     }`}
                     onClick={() => {
                       stopSpeech();
-                      setCurrentIndex(idx);
+                      setCurrentIndex(stepIdx);
                     }}
                   />
                 );
@@ -361,7 +427,7 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
             </div>
 
             <span className="prac-quiz-count">
-              {currentIndex + 1} / {questions.length}
+              {currentIndex + 1} / {activeIndices.length}
             </span>
           </div>
         )}
@@ -373,15 +439,29 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
             <FinishedCheckSvg />
           </div>
           <strong className="prac-quiz-score">
-            {correctCount} / {questions.length}
+            {correctCount} / {activeIndices.length}
           </strong>
-          <button
-            type="button"
-            className="ip-primary prac-quiz-next-btn"
-            onClick={handleRestart}
-          >
-            {ui.resetQuiz}
-          </button>
+          {missedIndices.length === 0 && (
+            <p className="prac-quiz-perfect-note">{fb.allRightNote}</p>
+          )}
+          <div className="prac-quiz-finish-actions">
+            {missedIndices.length > 0 && (
+              <button
+                type="button"
+                className="ip-primary prac-quiz-next-btn"
+                onClick={handleReviewMissed}
+              >
+                {fb.reviewMissedBtn(missedIndices.length)}
+              </button>
+            )}
+            <button
+              type="button"
+              className={missedIndices.length > 0 ? 'ip-secondary prac-quiz-retry-btn' : 'ip-primary prac-quiz-next-btn'}
+              onClick={handleRestart}
+            >
+              {ui.resetQuiz}
+            </button>
+          </div>
         </div>
       ) : (
         <>
@@ -472,9 +552,10 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
             })}
           </div>
 
-          {/* Clear "Why right / Why wrong" Explanation Card */}
-          {isRevealed && (generalExplanation || bestOptionExplanation || inspectedWrongExplanation) && (
+          {/* Clear "Why right / Why wrong" Explanation Card with Immediate Next-Question Action */}
+          {isRevealed && (generalExplanation || bestOptionExplanation || inspectedWrongExplanation) ? (
             <div
+              ref={feedbackRef}
               className={`prac-quiz-feedback ${
                 isSelectedCorrect && !inspectedWrongExplanation ? 'is-correct' : 'is-review'
               }`}
@@ -486,6 +567,15 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
                   {isSelectedCorrect ? <OptionCheckSvg /> : <OptionCrossSvg />}
                   <span>{isSelectedCorrect ? fb.correctBadge : fb.wrongBadge}</span>
                 </span>
+
+                <button
+                  type="button"
+                  className="ip-primary prac-quiz-next-btn is-inline"
+                  onClick={handleNext}
+                >
+                  <span>{currentIndex + 1 < activeIndices.length ? fb.nextQuestionBtn : fb.finishBtn}</span>
+                  <span aria-hidden="true">→</span>
+                </button>
               </div>
 
               {inspectedWrongExplanation && inspectedLetter && (
@@ -512,9 +602,7 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
                 <p className="prac-quiz-inspect-hint">{fb.inspectHint}</p>
               )}
             </div>
-          )}
-
-          {isRevealed && (
+          ) : isRevealed ? (
             <div className="prac-quiz-footer">
               {!allOptionsHaveAudio && !optionRecordingIds[currentQuestion.correctIndex] && (
                 <button
@@ -532,11 +620,11 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
                 className="ip-primary prac-quiz-next-btn"
                 onClick={handleNext}
               >
-                <span>{currentIndex + 1 < questions.length ? ui.nextCard : fb.finishBtn}</span>
+                <span>{currentIndex + 1 < activeIndices.length ? fb.nextQuestionBtn : fb.finishBtn}</span>
                 <span aria-hidden="true">→</span>
               </button>
             </div>
-          )}
+          ) : null}
         </>
       )}
     </section>

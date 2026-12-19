@@ -69,13 +69,14 @@ function WritingGuides({ letter }) {
           stroke={i === 0 || i === 3 ? '#96a39f' : '#b4c2bf'}
           strokeWidth="1.2" strokeDasharray={i === 1 || i === 2 ? '2 4' : undefined}/>
       )}
-      <text x="48" y="68" fontSize="66" textAnchor="middle" fontFamily="sans-serif" fill="#253c38">{letter}</text>
-      <text x="118" y="68" fontSize="44" textAnchor="middle" fontFamily="sans-serif" fill="#253c38">{letter.toLowerCase()}</text>
+      <text x="48" y="68" fontSize="66" textAnchor="middle" fontFamily="sans-serif" fill="currentColor">{letter}</text>
+      <text x="118" y="68" fontSize="44" textAnchor="middle" fontFamily="sans-serif" fill="currentColor">{letter.toLowerCase()}</text>
     </svg>
   )
 }
 
 function PdfActions({ kind, letter, title, detail, l }) {
+  const filename = worksheetName(kind, letter)
   const url = pdfUrl(kind, letter)
   return (
     <article className="hw-document">
@@ -87,8 +88,8 @@ function PdfActions({ kind, letter, title, detail, l }) {
         <a className="hw-open" href={url} target="_blank" rel="noopener noreferrer">
           <Glyph name="book" size={17} /> {l.open}
         </a>
-        <a className="hw-download" href={url} download>
-          <Glyph name="save" size={16} /> {l.download}
+        <a className="hw-download" href={url} download={filename}>
+          <Glyph name="download" size={16} /> {l.download}
         </a>
       </div>
     </article>
@@ -114,9 +115,14 @@ export default function HandwritingWorksheets() {
           <div className="hw-overview-main">
             <h3 id="hw-overview-heading">{l.overview}</h3>
             <p>{l.overviewDescription}</p>
-            <a className="ip-primary" href={pdfUrl('overview')} target="_blank" rel="noopener noreferrer">
-              {l.openOverview}<Glyph name="arrow" size={17}/>
-            </a>
+            <div className="hw-overview-actions">
+              <a className="ip-primary" href={pdfUrl('overview')} target="_blank" rel="noopener noreferrer">
+                {l.openOverview}<Glyph name="arrow" size={17}/>
+              </a>
+              <a className="hw-overview-download" href={pdfUrl('overview')} download={worksheetName('overview')}>
+                <Glyph name="download" size={16}/> {l.download}
+              </a>
+            </div>
             <div className="hw-alternates">
               <a href={pdfUrl('upper')} target="_blank" rel="noopener noreferrer">{l.upper}</a>
               <span aria-hidden="true">·</span>
@@ -157,11 +163,30 @@ export default function HandwritingWorksheets() {
         <h3 id="hw-books-heading">{l.books}</h3>
         <p className="hw-section-hint">{l.booksDescription}</p>
         <div className="hw-book-links">
-          <a href={pdfUrl('complete')} target="_blank" rel="noopener noreferrer">{l.full}<Glyph name="arrow" size={17}/></a>
-          <a href={pdfUrl('tracing-book')} target="_blank" rel="noopener noreferrer">{l.tracing}<Glyph name="arrow" size={17}/></a>
-          <a href={pdfUrl('word-book')} target="_blank" rel="noopener noreferrer">{l.wordBook}<Glyph name="arrow" size={17}/></a>
+          {[
+            { kind: 'complete', label: l.full },
+            { kind: 'tracing-book', label: l.tracing },
+            { kind: 'word-book', label: l.wordBook },
+          ].map(({ kind, label }) => (
+            <div className="hw-book-item" key={kind}>
+              <a className="hw-book-open" href={pdfUrl(kind)} target="_blank" rel="noopener noreferrer">
+                {label}<Glyph name="arrow" size={17}/>
+              </a>
+              <a
+                className="hw-book-save"
+                href={pdfUrl(kind)}
+                download={worksheetName(kind)}
+                aria-label={`${l.download}: ${label}`}
+                title={l.download}
+              >
+                <Glyph name="download" size={16}/>
+              </a>
+            </div>
+          ))}
         </div>
-        <a className="hw-zip-link" href={pdfUrl('zip')} download>{l.zip}</a>
+        <a className="hw-zip-link" href={pdfUrl('zip')} download={worksheetName('zip')}>
+          <Glyph name="download" size={16}/> {l.zip}
+        </a>
       </section>
 
       <p className="hw-print-note">{l.printNote}</p>

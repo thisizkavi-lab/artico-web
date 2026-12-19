@@ -1,4 +1,4 @@
-import { lazy, useMemo } from 'react'
+import { lazy, useMemo, useState } from 'react'
 import organized from './vocabularyOrganized.json'
 import { useLanguage } from './Language'
 import { UI_STRINGS } from './social-fluency/lib/i18n'
@@ -16,6 +16,7 @@ import { vocabularyEditorialNote, vocabularyStudyGloss, vocabularyStudyGroupTitl
 import { timeStudyDuration, timeStudyNote, timeStudySceneNote } from './vocabularyTimeSupport'
 import { vocabularyOpinionNote } from './vocabularyOpinionSupport'
 import { vocabularyStudyAction, vocabularyStudyActionGloss, vocabularyStudyNote, vocabularyStudyObject, vocabularyStudyObjectCovers } from './vocabularyStudyGrouping'
+import { vocabularySpokenUsage } from './vocabularySpokenUsage'
 import './vocabulary-topic.css'
 import './vocabulary-study-cards.css'
 
@@ -184,8 +185,44 @@ export function VocabularyTermVisual({term,topic,practice,japanese,still}) {
 }
 
 
+const FLIP_COPY = {
+  en: { eyebrow: 'In conversation', flipToBack: 'Show spoken example', flipToFront: 'Back to word card' },
+  ja: { eyebrow: '話し言葉で', flipToBack: '会話での使い方を見る', flipToFront: '単語カードに戻る' },
+  ne: { eyebrow: 'बोलचालमा', flipToBack: 'बोलचालको उदाहरण हेर्नुहोस्', flipToFront: 'शब्द कार्डमा फर्कनुहोस्' },
+  zh: { eyebrow: '日常口语', flipToBack: '查看口语用法', flipToFront: '返回单词卡片' },
+  ko: { eyebrow: '일상 회화', flipToBack: '회화 예문 보기', flipToFront: '단어 카드로 돌아가기' },
+}
+
+function FlipGlyph() {
+  return (
+    <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M4.5 9.5a5.5 5.5 0 0 1 9.6-3.6L16 7.8" />
+      <path d="M16 4v3.8h-3.8" />
+      <path d="M15.5 10.5a5.5 5.5 0 0 1-9.6 3.6L4 12.2" />
+      <path d="M4 16v-3.8h3.8" />
+    </svg>
+  )
+}
+
+function SpokenHighlight({ sentence, highlight }) {
+  if (!highlight) return sentence
+  const escaped = highlight.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  const match = sentence.match(new RegExp(`(${escaped})`, 'i'))
+  if (!match || match.index == null) return sentence
+  const start = match.index
+  const end = start + match[0].length
+  return (
+    <>
+      {sentence.slice(0, start)}
+      <mark className="vsc-spoken-mark">{sentence.slice(start, end)}</mark>
+      {sentence.slice(end)}
+    </>
+  )
+}
+
 function VocabCard({ entry, topic, lang, override }) {
   const [term,sourceNote]=entry
+  const [flipped,setFlipped]=useState(false)
   const localizedNote=(topic===3 ? timeStudySceneNote(term,lang) || timeStudyNote(term,lang) : topic===6 ? vocabularyOpinionNote(term,lang) : null) || vocabularyEditorialNote(term,topic,lang)
   const note=localizedNote || (lang==='en' ? vocabularyStudyNote(sourceNote) : null)
   const action=vocabularyStudyAction(topic,term)
@@ -193,16 +230,76 @@ function VocabCard({ entry, topic, lang, override }) {
   const hasArt=action||visual
   const ja=lang==='ja'
   const actionGloss=action?vocabularyStudyActionGloss(term,lang):null
-  return <article className={'vlt-card vsc-card '+(hasArt?'vlt-image-card':'vlt-text-card')} data-study-term={term}>
-    {action ? <VocabularyActionCardArt term={term} topic={topic}/>
-      : visual && <span className="vlt-visual"><Visual visual={visual} japanese={ja}/></span>}
-    <div className="vlt-card-copy">
-      <strong className="vlt-term" lang="en">{term}</strong>
-      {actionGloss?<span className="vlt-meaning" lang={lang}>{actionGloss}</span>
-        : <Gloss term={term} topic={topic} lang={lang} override={override} element="span"/>}
-      {note && <span className="vlt-source-note" lang={localizedNote?lang:'en'}>{note}</span>}
+  const usage=vocabularySpokenUsage(topic,term)
+
+  if (!usage) {
+    return <article className={'vlt-card vsc-card '+(hasArt?'vlt-image-card':'vlt-text-card')} data-study-term={term}>
+      {action ? <VocabularyActionCardArt term={term} topic={topic}/>
+        : visual && <span className="vlt-visual"><Visual visual={visual} japanese={ja}/></span>}
+      <div className="vlt-card-copy">
+        <strong className="vlt-term" lang="en">{term}</strong>
+        {actionGloss?<span className="vlt-meaning" lang={lang}>{actionGloss}</span>
+          : <Gloss term={term} topic={topic} lang={lang} override={override} element="span"/>}
+        {note && <span className="vlt-source-note" lang={localizedNote?lang:'en'}>{note}</span>}
+      </div>
+      <StudyAudio term={term} topic={topic} lang={lang}/>
+    </article>
+  }
+
+  const flipCopy = FLIP_COPY[lang] || FLIP_COPY.en
+  const translation = lang !== 'en' ? usage[lang] : null
+  const handleToggle = (event) => {
+    if (event.target instanceof Element && event.target.closest('button, a')) return
+    setFlipped((value) => !value)
+  }
+  const handleKeyDown = (event) => {
+    if (event.target !== event.currentTarget) return
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault()
+      setFlipped((value) => !value)
+    }
+  }
+
+  return <article
+    className={'vlt-card vsc-card vsc-flippable '+(hasArt?'vlt-image-card':'vlt-text-card')+(flipped?' is-flipped':'')}
+    data-study-term={term}
+    role="button"
+    tabIndex={0}
+    aria-pressed={flipped}
+    aria-label={`${term} · ${flipped ? flipCopy.flipToFront : flipCopy.flipToBack}`}
+    onClick={handleToggle}
+    onKeyDown={handleKeyDown}
+  >
+    <div className="vsc-flip-inner">
+      <div className="vsc-face vsc-face-front" aria-hidden={flipped || undefined}>
+        {action ? <VocabularyActionCardArt term={term} topic={topic}/>
+          : visual && <span className="vlt-visual"><Visual visual={visual} japanese={ja}/></span>}
+        <div className="vlt-card-copy">
+          <strong className="vlt-term" lang="en">{term}</strong>
+          {actionGloss?<span className="vlt-meaning" lang={lang}>{actionGloss}</span>
+            : <Gloss term={term} topic={topic} lang={lang} override={override} element="span"/>}
+          {note && <span className="vlt-source-note" lang={localizedNote?lang:'en'}>{note}</span>}
+        </div>
+        <span className="vsc-flip-hint" aria-hidden="true"><FlipGlyph /></span>
+        <StudyAudio term={term} topic={topic} lang={lang}/>
+      </div>
+      <div className="vsc-face vsc-face-back" aria-hidden={!flipped || undefined}>
+        <div className="vsc-back-head">
+          <span className="vsc-back-eyebrow">{flipCopy.eyebrow}</span>
+          <span className="vsc-back-return" aria-hidden="true"><FlipGlyph /></span>
+        </div>
+        <div className="vsc-back-body">
+          <p className="vsc-spoken-line" lang="en">
+            “<SpokenHighlight sentence={usage.spoken} highlight={usage.highlight} />”
+          </p>
+          {translation && <p className="vsc-spoken-translation" lang={lang}>{translation}</p>}
+        </div>
+        <div className="vsc-back-foot">
+          {usage.cue && <span className="vsc-spoken-cue" lang="en">{usage.cue}</span>}
+        </div>
+        <StudyAudio term={term} topic={topic} lang={lang}/>
+      </div>
     </div>
-    <StudyAudio term={term} topic={topic} lang={lang}/>
   </article>
 }
 

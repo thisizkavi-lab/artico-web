@@ -10,7 +10,7 @@ const padChapter = (num) => (num < 10 ? String(num).padStart(2, '0') : String(nu
 
 const TONGUE_BUTTON_COPY = {
   en: {
-    label: 'Mark as done',
+    label: 'Mark as complete',
     completedLabel: 'Completed',
     celebratingLabel: 'Level Zero complete!',
     backToLearnLabel: 'Go to Learn',
@@ -38,7 +38,7 @@ const TONGUE_BUTTON_COPY = {
     nextKicker: 'Level Zero',
   },
   ne: {
-    label: 'सकियो भनेर चिन्ह लगाउनुहोस्',
+    label: 'पूरा भएको चिन्ह लगाउनुहोस्',
     completedLabel: 'पूरा भयो',
     celebratingLabel: 'Level Zero पूरा भयो!',
     backToLearnLabel: 'कोर्समा जानुहोस्',

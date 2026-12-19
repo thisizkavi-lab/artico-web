@@ -91,6 +91,8 @@ const ALLOWED_PUBLIC_DIRS = [
   'audio/onboarding',
   'audio/segments',
   'audio/tongue-twisters',
+  // Level Zero free printable A4 handwriting worksheets (58 PDFs + ZIP collection)
+  'worksheets',
   // Shared ambient beds (subtle background noise, no speech)
   'audio/artico-course/v1/ambience',
   // Rehearsal Studio & 3D Prototype avatars (MIT Microsoft Rocketbox full + shared mocap clips)
@@ -213,11 +215,25 @@ const MUST_EXIST = [
   'models/rehearsal/clara.glb',
   'models/rehearsal/ken.glb',
   'models/rehearsal/liam.glb',
+  'worksheets/00_Alphabet_A-Z_Uppercase_and_Lowercase.pdf',
+  'worksheets/Letter_A_Trace.pdf',
+  'worksheets/Words_A_Write.pdf',
+  'worksheets/Artico_Complete_Handwriting_Workbook.pdf',
+  'worksheets/Artico_Handwriting_PDF_Collection.zip',
 ]
 for (const rel of MUST_EXIST) {
   if (!fs.existsSync(path.join(DIST_DIR, rel))) {
     throw new Error(`Security check failed: expected free file missing from dist/${rel}`)
   }
+}
+
+// Verify all 58 printable A4 handwriting PDFs are present in dist/worksheets/
+const worksheetFiles = fs.existsSync(path.join(DIST_DIR, 'worksheets'))
+  ? fs.readdirSync(path.join(DIST_DIR, 'worksheets'))
+  : []
+const worksheetPdfCount = worksheetFiles.filter((fn) => fn.endsWith('.pdf')).length
+if (worksheetPdfCount !== 58) {
+  throw new Error(`Expected 58 printable handwriting PDFs in dist/worksheets/, found ${worksheetPdfCount}`)
 }
 
 const MUST_NOT_EXIST = [

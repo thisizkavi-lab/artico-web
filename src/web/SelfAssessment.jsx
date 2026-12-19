@@ -13,9 +13,48 @@ import {
   saveSelfAssessment,
   selfAssessmentCopy,
 } from './selfAssessmentModel'
+import { learnerStorage } from './account/learnerStorage'
 import './self-assessment.css'
 
 const LETTERS = ['A', 'B', 'C', 'D']
+const DRAFT_KEY = 'artico.selfAssessment.draft.v1'
+
+function readSavedDraft(questionCount) {
+  if (typeof window === 'undefined') return null
+  try {
+    const raw = learnerStorage(window.localStorage).getItem(DRAFT_KEY)
+    if (!raw) return null
+    const parsed = JSON.parse(raw)
+    if (!parsed || typeof parsed !== 'object' || !parsed.answers || typeof parsed.answers !== 'object') return null
+    const step = Number.isInteger(parsed.step) && parsed.step >= 0 && parsed.step < questionCount ? parsed.step : 0
+    return { step, answers: parsed.answers }
+  } catch {
+    return null
+  }
+}
+
+function writeSavedDraft(step, answers) {
+  if (typeof window === 'undefined') return
+  try {
+    const hasAnswers = answers && Object.keys(answers).length > 0
+    if (!hasAnswers) {
+      learnerStorage(window.localStorage).removeItem(DRAFT_KEY)
+    } else {
+      learnerStorage(window.localStorage).setItem(DRAFT_KEY, JSON.stringify({ step, answers }))
+    }
+  } catch {
+    // ignore storage quota errors
+  }
+}
+
+function clearSavedDraft() {
+  if (typeof window === 'undefined') return
+  try {
+    learnerStorage(window.localStorage).removeItem(DRAFT_KEY)
+  } catch {
+    // ignore
+  }
+}
 
 export default function SelfAssessment({ learning, update }) {
   const { activeLanguage: lang } = useLanguage()
@@ -24,9 +63,10 @@ export default function SelfAssessment({ learning, update }) {
   const savedRaw = learning?.responses?.[SELF_ASSESSMENT_KEY]
   const saved = parseSelfAssessment(savedRaw)
 
+  const [initialDraft] = useState(() => readSavedDraft(questions.length))
   const [retaking, setRetaking] = useState(false)
-  const [step, setStep] = useState(0)
-  const [draft, setDraft] = useState(() => saved?.answers ?? {})
+  const [step, setStep] = useState(() => (!saved && initialDraft ? initialDraft.step : 0))
+  const [draft, setDraft] = useState(() => (!saved && initialDraft ? initialDraft.answers : saved?.answers ?? {}))
   const cardRef = useRef(null)
 
   const showingResult = Boolean(saved && !retaking)
@@ -34,6 +74,12 @@ export default function SelfAssessment({ learning, update }) {
   const selectedOption = current ? draft[current.id] : null
   const isLast = step === questions.length - 1
   const result = showingResult ? evaluateSelfAssessment(saved.answers, lang) : null
+
+  useEffect(() => {
+    if (!showingResult) {
+      writeSavedDraft(step, draft)
+    }
+  }, [step, draft, showingResult])
 
   useEffect(() => {
     cardRef.current?.focus({ preventScroll: true })
@@ -59,6 +105,7 @@ export default function SelfAssessment({ learning, update }) {
           [SELF_ASSESSMENT_KEY]: serialized,
         },
       }))
+      clearSavedDraft()
       setRetaking(false)
     }
   }

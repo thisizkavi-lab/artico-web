@@ -18,7 +18,7 @@ import { isFreeSocialChapter, isFreeVocabularyTopic, requiredCourseForRoute } fr
 import CourseAccessGate from './CourseAccessGate'
 import { vocabularyTopicTitle } from './vocabularyTopicTitles'
 import {
-  loadApplication, loadFoundation, loadHome, loadLibrary, loadOtherHalf,
+  loadApplication, loadConnect, loadFoundation, loadHome, loadLibrary, loadOtherHalf,
   loadProgress, loadSelfAssessment, loadSocialFluency, loadVocabulary,
 } from './screenLoaders'
 import { selfAssessmentCopy } from './selfAssessmentModel'
@@ -31,6 +31,7 @@ import { isArticoIOS, nativeNavigation } from './iosCourseHost'
 // directory when opening a vocabulary lesson directly.
 const webScreens = import.meta.env.MODE === 'ios' ? null : {
   Home: lazy(loadHome),
+  Connect: lazy(loadConnect),
   Courses: lazy(() => loadLibrary().then(mod => ({ default: mod.Courses }))),
   Progress: lazy(loadProgress),
   SelfAssessment: lazy(loadSelfAssessment),
@@ -134,7 +135,7 @@ class LearningBoundary extends Component {
 }
 
 export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
-  const { Home, Courses, Progress, SelfAssessment, PracticeLibrary, Saved } = screens
+  const { Home, Connect = webScreens?.Connect, Courses, Progress, SelfAssessment, PracticeLibrary, Saved } = screens
   const { t, language, activeLanguage } = useLanguage()
   const { enabled: accountsEnabled, user, canStudySocial, canStudyApplication, notice: accountNotice } = useAccount()
   const mainRef = useRef(null)
@@ -176,6 +177,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const previousBookmarks = useRef(learning.saved)
   const scrollTimer = useRef(null)
   const prevRoutePathRef = useRef(route.path)
+  const prevRouteRef = useRef(route)
   learningRef.current = learning
   const notify = (message) => setToast(message)
   const save = useCallback((item) =>
@@ -226,9 +228,11 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       return routeLocked ? withScroll : visit(withScroll, route.path)
     })
     const viewport = mainRef.current
+    const prevRoute = prevRouteRef.current
     const prevBase = prevRoutePathRef.current.split('?')[0]
     const nextBase = route.path.split('?')[0]
     prevRoutePathRef.current = route.path
+    prevRouteRef.current = route
     if (route.page === 'lesson' && route.line) return undefined
     if (
       route.id === 'writing' &&
@@ -237,14 +241,35 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     ) {
       return undefined
     }
-    const target = route.page === 'vocabulary'
-      ? vocabularyPositions.current[route.path] ?? 0
-      : learningRef.current.positions[route.path] ?? 0
+    const switchedBetweenLessons =
+      prevRoute !== route &&
+      ['lesson', 'foundation'].includes(prevRoute?.page) &&
+      ['lesson', 'foundation'].includes(route.page) &&
+      (prevRoute.id !== route.id || prevRoute.page !== route.page || prevRoute.view !== route.view)
+    if (
+      switchedBetweenLessons &&
+      typeof document !== 'undefined' &&
+      document.activeElement instanceof HTMLElement &&
+      viewport?.contains(document.activeElement)
+    ) {
+      document.activeElement.blur()
+    }
+    const target = switchedBetweenLessons
+      ? 0
+      : route.page === 'vocabulary'
+        ? vocabularyPositions.current[route.path] ?? 0
+        : learningRef.current.positions[route.path] ?? 0
+    if (switchedBetweenLessons) {
+      update((previous) => {
+        if (!previous.positions[route.path]) return previous
+        return { ...previous, positions: { ...previous.positions, [route.path]: 0 } }
+      })
+    }
     let restoring = true
     const observer = new ResizeObserver(() => {
       if (!restoring) return
       viewport.scrollTop = target
-      if (Math.abs(viewport.scrollTop - target) < 1) stopRestoring()
+      if (target > 0 && Math.abs(viewport.scrollTop - target) < 1) stopRestoring()
     })
     const stopRestoring = () => {
       restoring = false
@@ -255,7 +280,16 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       viewport.removeEventListener('keydown', stopRestoring)
     }
     viewport.scrollTop = target
-    if (Math.abs(viewport.scrollTop - target) >= 1) {
+    const shouldKeepResettingAsyncTop = switchedBetweenLessons && target === 0
+    let topResetTimer = null
+    if (shouldKeepResettingAsyncTop) {
+      observer.observe(contentRef.current)
+      viewport.addEventListener('wheel', stopRestoring, { passive: true })
+      viewport.addEventListener('touchstart', stopRestoring, { passive: true })
+      viewport.addEventListener('pointerdown', stopRestoring, { passive: true })
+      viewport.addEventListener('keydown', stopRestoring)
+      topResetTimer = window.setTimeout(stopRestoring, 900)
+    } else if (Math.abs(viewport.scrollTop - target) >= 1) {
       observer.observe(contentRef.current)
       viewport.addEventListener('wheel', stopRestoring, { passive: true })
       viewport.addEventListener('touchstart', stopRestoring, { passive: true })
@@ -264,7 +298,10 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       })
       viewport.addEventListener('keydown', stopRestoring)
     } else stopRestoring()
-    return stopRestoring
+    return () => {
+      if (topResetTimer) window.clearTimeout(topResetTimer)
+      stopRestoring()
+    }
   }, [route.path, prepareRoute])
   useEffect(() => {
     if (route.page === 'application') {
@@ -292,7 +329,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       return
     }
     const foundation = foundationSteps.find((step) => step.id === route.id)
-    const pageName = { home: 'Home', account: 'Account', courses: 'Learn', practice: 'Practice', progress: 'Your progress', saved: 'Saved phrases' }[route.page]
+    const pageName = { home: 'Home', account: 'Account', connect: 'Artico Connect', courses: 'Learn', practice: 'Practice', progress: 'Your progress', saved: 'Saved phrases' }[route.page]
     const chapterTitle = route.page === 'lesson' ? socialChapterTitle(route.id, activeLanguage) : null
     const foundationTitle = foundation && (language === 'ja' ? foundation.ja : t(foundation.en))
     document.title = `${chapterTitle ?? foundationTitle ?? t(pageName ?? 'Courses')} · artico`
@@ -319,7 +356,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     )
   }
   const guide = route.page === 'foundation' && ['orientation', 'how-it-works'].includes(route.id)
-  const activeNav = guide || ['home', 'progress', 'self-assessment', 'saved'].includes(route.page)
+  const activeNav = guide || ['home', 'connect', 'progress', 'self-assessment', 'saved'].includes(route.page)
     ? 'home'
     : route.page === 'account' ? 'account' : 'courses'
   // The phone tab owns settings at narrow widths. Close an open desktop
@@ -387,6 +424,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     )
   else if (route.page === 'practice') screen = <PracticeLibrary learning={learning} />
   else if (route.page === 'progress') screen = <Progress key={route.path} learning={learning} update={update} reviewDue={route.path === '/progress?review'} />
+  else if (route.page === 'connect' && Connect) screen = <Connect />
   else if (route.page === 'self-assessment') screen = <SelfAssessment learning={learning} update={update} />
   else if (route.page === 'saved')
     screen = <Saved learning={learning} save={save} notify={notify} />

@@ -24,6 +24,7 @@ export interface LearnerStoreState {
   supportLang: SupportLang;
   visitedLessons: number[];
   practicedLessons: number[];
+  completedLessons: number[];
   lastLesson: number | null;
   savedPhraseIds: string[];
   phraseRatings: Record<string, PhraseRating>;
@@ -37,6 +38,7 @@ export interface LearnerStoreActions {
   markLessonVisited: (lessonNumber: number) => void;
   markPracticed: (lessonNumber: number) => void;
   markLessonPracticed: (lessonNumber: number) => void;
+  markCompleted: (lessonNumber: number) => void;
   setLastLesson: (lessonNumber: number) => void;
   setPhraseRating: (phraseId: string, rating: PhraseRating | null) => void;
   ratePhrase: (phraseId: string, rating: PhraseRating | null) => void;
@@ -66,6 +68,7 @@ const DEFAULT_STATE: LearnerStoreState = {
   supportLang: 'en',
   visitedLessons: [],
   practicedLessons: [],
+  completedLessons: [],
   lastLesson: null,
   savedPhraseIds: [],
   phraseRatings: {},
@@ -162,6 +165,7 @@ export function loadLearnerState(): LearnerStoreState {
       supportLang,
       visitedLessons: sanitizeLessonNumbers(parsed.visitedLessons),
       practicedLessons: sanitizeLessonNumbers(parsed.practicedLessons),
+      completedLessons: sanitizeLessonNumbers(parsed.completedLessons),
       lastLesson,
       savedPhraseIds: sanitizeStringArray(parsed.savedPhraseIds),
       phraseRatings: sanitizeRatings(parsed.phraseRatings),
@@ -247,6 +251,33 @@ export function markPracticed(lessonNumber: number): void {
     ...currentState,
     visitedLessons,
     practicedLessons,
+    lastLesson: lessonNumber,
+  });
+}
+
+export function markCompleted(lessonNumber: number): void {
+  if (!Number.isInteger(lessonNumber) || lessonNumber < 1 || lessonNumber > TOTAL_LESSONS) return;
+  const hasCompleted = currentState.completedLessons.includes(lessonNumber);
+  const hasPracticed = currentState.practicedLessons.includes(lessonNumber);
+  const hasVisited = currentState.visitedLessons.includes(lessonNumber);
+  const sameLast = currentState.lastLesson === lessonNumber;
+  if (hasCompleted && hasPracticed && hasVisited && sameLast) return;
+
+  const completedLessons = hasCompleted
+    ? currentState.completedLessons
+    : [...currentState.completedLessons, lessonNumber].sort((a, b) => a - b);
+  const practicedLessons = hasPracticed
+    ? currentState.practicedLessons
+    : [...currentState.practicedLessons, lessonNumber].sort((a, b) => a - b);
+  const visitedLessons = hasVisited
+    ? currentState.visitedLessons
+    : [...currentState.visitedLessons, lessonNumber].sort((a, b) => a - b);
+
+  persistAndNotify({
+    ...currentState,
+    visitedLessons,
+    practicedLessons,
+    completedLessons,
     lastLesson: lessonNumber,
   });
 }
@@ -413,6 +444,7 @@ const STATIC_ACTIONS = {
   markLessonVisited: markVisited,
   markPracticed,
   markLessonPracticed: markPracticed,
+  markCompleted,
   setLastLesson,
   setPhraseRating,
   ratePhrase: setPhraseRating,

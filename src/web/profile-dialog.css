@@ -10,8 +10,17 @@
 .ap-settings button { border: 0; background: transparent; padding: 0; }
 .ap-settings :is(a,button,input):focus-visible,
 .ap-settings label:has(input[type=radio]:focus-visible) { outline: 2px solid var(--brand); outline-offset: 3px; }
-.ap-panel { padding: 26px; display: grid; gap: 24px; font-size: 16px; }
+.ap-panel { padding: 0 26px 26px; display: grid; gap: 24px; font-size: 16px; }
 .ap-panel > * { min-width: 0; }
+.ap-panel > header {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  margin: 0 -26px;
+  padding: 20px 26px 14px;
+  background: var(--surface);
+  border-bottom: 1px solid color-mix(in srgb, var(--path-hairline) 75%, transparent);
+}
 .ap-panel > header, .ap-motion, .ap-shortcuts a {
   display: flex; align-items: center; gap: 14px;
 }
@@ -488,7 +497,6 @@
   background: var(--surface);
 }
 .ap-panel > header h1 { margin: 0; font-size: 26px; font-weight: 760; letter-spacing: -.03em; }
-.ap-shortcuts a:last-child svg:last-child { transform: rotate(-45deg); }
 .ap-settings.ap-page {
   margin: clamp(18px,4vh,38px) auto; width: min(590px,calc(100% - 2 * var(--path-pad)));
   max-height: none; box-shadow: var(--path-shadow); border: 1px solid var(--path-hairline);

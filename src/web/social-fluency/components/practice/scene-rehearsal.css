@@ -672,6 +672,26 @@
   gap: 6px;
 }
 
+.sr-listen-first-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 8px 6px 2px;
+  border-top: 1px solid var(--sr-rule);
+  font-size: 13px;
+  color: var(--sr-ink);
+  cursor: pointer;
+}
+
+.sr-listen-first-toggle input {
+  accent-color: var(--sr-blue);
+  width: 15px;
+  height: 15px;
+  flex: none;
+  cursor: pointer;
+}
+
 /* Subtle header & secondary controls */
 .sr-header[data-open="true"] {
   flex-wrap: nowrap;

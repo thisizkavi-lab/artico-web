@@ -3,14 +3,6 @@ import type { LessonData, PracticePhraseItem, SupportLang } from '../types/cours
 import { rememberPractice } from '../lib/resume.js';
 import { stopSpeech } from '../lib/speech';
 import { recordRecall } from '../../planner/schedule';
-import {
-  localDayKey,
-  prioritizeDueCards,
-  shiftDayKey,
-  summarizeMemory,
-} from '../../planner/fsrs';
-import { MemoryForecastCard } from '../../planner/MemoryForecastCard';
-import { MemoryFocusReview } from '../../planner/MemoryFocusReview';
 import { useLearnerStore } from '../lib/store';
 import { PhrasePickerGrid } from './practice/PhrasePickerGrid';
 import { PracticeFocusSession } from './practice/PracticeFocusSession';
@@ -82,7 +74,6 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
   const {
     phraseRatings,
     practiceSelectedByLesson,
-    memoryCards,
     setPhraseRating,
     toggleSavedPhrase,
     isPhraseSaved,
@@ -156,11 +147,6 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
     initialSession.startIndex
   );
   const [sessionRunKey, setSessionRunKey] = useState<number>(0);
-  const [memoryReviewState, setMemoryReviewState] = useState<{
-    phraseIds: string[];
-    reviewDay: string;
-    previewMode: boolean;
-  } | null>(null);
   const lastRouteKeyRef = useRef<string>(
     `${lesson.lessonNumber}:${initialLineId ?? ''}`
   );
@@ -310,53 +296,9 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
   const showPicker = !focusStage || focusStage === 'picker';
   const showRehearsal = (!focusStage || focusStage === 'rehearsal') && spokenScenes.length > 0;
   const showQuiz = !focusStage || focusStage === 'quiz';
-  const isCh01Prototype = lesson.lessonNumber === 1;
-  const todayKey = localDayKey();
-  const ch01MemorySummary = useMemo(
-    () => (isCh01Prototype ? summarizeMemory(memoryCards, todayKey, 1) : null),
-    [isCh01Prototype, memoryCards, todayKey]
-  );
-
-  const openCh01MemoryReview = useCallback(
-    (previewTomorrow: boolean) => {
-      stopSpeech();
-      // If learner has not enrolled any Ch. 01 phrase yet, enroll their current manual selection first
-      const currentEnrolled = Object.values(memoryCards).filter((c) => c.lesson === 1);
-      if (currentEnrolled.length === 0 && selectedIds.length > 0) {
-        enrollMemoryPhrases(selectedIds, 1, todayKey);
-      }
-      const reviewDay = previewTomorrow ? shiftDayKey(todayKey, 1) : todayKey;
-      const prioritized = prioritizeDueCards(memoryCards, reviewDay, {
-        lessonFilter: 1,
-        maxCount: 10,
-        includeUpcoming: previewTomorrow,
-      }).map((c) => c.id);
-      const ids =
-        prioritized.length > 0
-          ? prioritized
-          : selectedIds.slice(0, 10);
-      if (ids.length === 0) return;
-      setMemoryReviewState({
-        phraseIds: ids,
-        reviewDay,
-        previewMode: previewTomorrow,
-      });
-    },
-    [enrollMemoryPhrases, memoryCards, selectedIds, todayKey]
-  );
 
   return (
     <div id="ip-practice-start" className="ip-practice-content prac-clean-root">
-      {memoryReviewState && (
-        <MemoryFocusReview
-          phraseIds={memoryReviewState.phraseIds}
-          reviewDay={memoryReviewState.reviewDay}
-          previewMode={memoryReviewState.previewMode}
-          lessonNumber={lesson.lessonNumber}
-          lang={lang}
-          onClose={() => setMemoryReviewState(null)}
-        />
-      )}
       {isShadowing && showPicker ? (
         <PracticeFocusSession
           key={`${lesson.lessonNumber}-${sessionRunKey}`}
@@ -384,56 +326,19 @@ export const PracticeLessonView: React.FC<PracticeLessonViewProps> = ({
       ) : (
         <>
           {showPicker && (
-            <>
-              <PhrasePickerGrid
-                lessonNumber={lesson.lessonNumber}
-                lang={lang}
-                sections={lesson.sections}
-                phrases={phrases}
-                selectedIds={selectedIds}
-                phraseRatings={phraseRatings}
-                onTogglePhrase={handleTogglePhrase}
-                onSelectAll={handleSelectAll}
-                onSelectCoreStarters={handleSelectCoreStarters}
-                onClearSelection={handleClearSelection}
-                onStartSession={handleStartSession}
-              />
-              {isCh01Prototype && ch01MemorySummary && (
-                <div className="mfc-ch01-strip">
-                  <MemoryForecastCard
-                    cards={memoryCards}
-                    today={todayKey}
-                    lang={lang}
-                    lessonFilter={1}
-                    onStartReview={
-                      ch01MemorySummary.dueTodayCount > 0
-                        ? () => openCh01MemoryReview(false)
-                        : undefined
-                    }
-                    onPreviewTomorrow={() => openCh01MemoryReview(true)}
-                  />
-                  {ch01MemorySummary.enrolledCount === 0 && selectedIds.length > 0 && (
-                    <div className="mfc-actions">
-                      <button
-                        type="button"
-                        className="mfc-btn-secondary"
-                        onClick={() => openCh01MemoryReview(true)}
-                      >
-                        {lang === 'ja'
-                          ? `選択中の ${selectedIds.length} フレーズで翌日フォーカス復習をプレビュー`
-                          : lang === 'ne'
-                            ? `छानिएका ${selectedIds.length} वाक्यांशको फोकस रिभ्यु हेर्नुहोस्`
-                            : lang === 'zh'
-                              ? `用已选的 ${selectedIds.length} 条表达预览专注复习`
-                              : lang === 'ko'
-                                ? `선택한 ${selectedIds.length}개 표현으로 집중 복습 미리보기`
-                                : `Enroll ${selectedIds.length} selected & preview Focus Review`}
-                      </button>
-                    </div>
-                  )}
-                </div>
-              )}
-            </>
+            <PhrasePickerGrid
+              lessonNumber={lesson.lessonNumber}
+              lang={lang}
+              sections={lesson.sections}
+              phrases={phrases}
+              selectedIds={selectedIds}
+              phraseRatings={phraseRatings}
+              onTogglePhrase={handleTogglePhrase}
+              onSelectAll={handleSelectAll}
+              onSelectCoreStarters={handleSelectCoreStarters}
+              onClearSelection={handleClearSelection}
+              onStartSession={handleStartSession}
+            />
           )}
           {showRehearsal && (
             <SceneRehearsalStudio

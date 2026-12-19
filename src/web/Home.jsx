@@ -7,7 +7,9 @@ import { isArticoIOS } from './iosCourseHost'
 import { useLearnerStore } from './social-fluency/lib/store'
 import { resumePath } from './social-fluency/lib/resume.js'
 import { asDate, duePhrases, endOfPlan, PLAN_KEY, readPlan, readReviews } from './planner/schedule'
-import { summarizeMemory } from './planner/fsrs'
+import { prioritizeDueCards, shiftDayKey, summarizeMemory } from './planner/fsrs'
+import { MemoryForecastCard } from './planner/MemoryForecastCard'
+import { MemoryFocusReview } from './planner/MemoryFocusReview'
 import { words } from './planner/words'
 import { lessonTitle, prettyDate, spanTime } from './planner/shared'
 import { activityKey, currentHomePlan, homeCopy, homeStudyAction, previouslyOpened, vocabularyHref } from './homeOverview'
@@ -126,6 +128,7 @@ export default function Home({ learning = emptyLearning, name = '' }) {
   const copy = homeCopy(lang)
   const practice = useLearnerStore()
   const [clock, setClock] = useState(readGreetingClock)
+  const [memoryReview, setMemoryReview] = useState(null)
   const { day: today, period, visit } = clock
   useEffect(() => {
     const tick = () => {
@@ -172,8 +175,31 @@ export default function Home({ learning = emptyLearning, name = '' }) {
   // the resume card, don't give the learner a second link to that same screen.
   const showVocabulary = card.href !== vocabularyHref && todayAction.href !== vocabularyHref
   const showTools = !firstVisit || showVocabulary || learning.saved.length > 0
+  const openMemoryReview = (previewTomorrow) => {
+    const cards = practice.memoryCards ?? {}
+    const reviewDay = previewTomorrow ? shiftDayKey(today, 1) : today
+    const prioritized = prioritizeDueCards(cards, reviewDay, {
+      maxCount: 12,
+      includeUpcoming: previewTomorrow,
+    }).map(c => c.id)
+    if (prioritized.length === 0) return
+    setMemoryReview({
+      phraseIds: prioritized,
+      reviewDay,
+      previewMode: previewTomorrow,
+    })
+  }
   return (
     <div className="aw-page aw-library-page ah-page ah-home" lang={lang}>
+      {memoryReview && (
+        <MemoryFocusReview
+          phraseIds={memoryReview.phraseIds}
+          reviewDay={memoryReview.reviewDay}
+          previewMode={memoryReview.previewMode}
+          lang={lang}
+          onClose={() => setMemoryReview(null)}
+        />
+      )}
       <header className="path-heading"><h1>
         {greeting.before}{greeting.name && <bdi dir="auto">{greeting.name}</bdi>}{greeting.after}
       </h1></header>
@@ -189,6 +215,15 @@ export default function Home({ learning = emptyLearning, name = '' }) {
         </a>
         <Today action={todayAction} {...{ today, nextReview, memorySummary, plan, planOverview, assessment, lang, copy, t, w }} />
       </div>
+      <div className="ah-memory-band">
+        <MemoryForecastCard
+          cards={practice.memoryCards ?? {}}
+          today={today}
+          lang={lang}
+          onStartReview={memorySummary.dueTodayCount > 0 ? () => openMemoryReview(false) : undefined}
+          onPreviewTomorrow={memorySummary.enrolledCount > 0 ? () => openMemoryReview(true) : undefined}
+        />
+      </div>
       <div className="ah-shelf">
         {showTools && <section aria-labelledby="ah-tools-title">
           <div className="ah-section-head"><h2 id="ah-tools-title">{copy.toolkit}</h2></div>
@@ -198,6 +233,8 @@ export default function Home({ learning = emptyLearning, name = '' }) {
             {showVocabulary && <DeskLink href={vocabularyHref} art="words" title={t('Vocabulary')} detail={copy.topics} />}
             {learning.saved.length > 0 && <DeskLink href="#/saved" art="saved"
               title={t('Saved phrases')} count={learning.saved.length} />}
+            {!isArticoIOS && <DeskLink href="#/connect" art="connect"
+              title={t('Artico Connect')} detail={t('Discussion with other learners')} />}
           </div>
         </section>}
         <Explore copy={copy} t={t} />

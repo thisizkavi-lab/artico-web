@@ -1385,13 +1385,9 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
             {actors.map((actor) => {
               const isCurrent = activeTurn?.who === actor.who;
               const anchor = actorAnchors[actor.key];
-              const x = anchor && (actors.length > 1
-                ? (side
-                    ? Math.max(46, Math.min(88, anchor.footXPct))
-                    : Math.min(54, Math.max(12, anchor.footXPct)))
-                : (side
-                    ? Math.max(63, Math.min(85, anchor.footXPct + 1.8))
-                    : Math.min(37, Math.max(15, anchor.footXPct - 1.8))));
+              const x = anchor
+                ? Math.max(12, Math.min(88, anchor.footXPct))
+                : undefined;
               return (
                 <button
                   key={actor.key}

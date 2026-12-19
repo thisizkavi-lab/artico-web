@@ -1,11 +1,19 @@
 import type { PracticePhraseItem } from '../types/course';
-import { resolveRoleVoiceGender } from '../../voicePreference';
+import { resolveRoleVoiceGender, type VoiceGender } from '../../voicePreference';
+import { adaptTextForVoice } from '../../voiceGenderText';
 import { prepareRecordedSpeech, speak, type SpeakOptions } from './speech';
 
-export function practiceRecordingText(item: PracticePhraseItem): string {
+export function practiceRecordingText(
+  item: PracticePhraseItem,
+  voiceGender: VoiceGender = resolveRoleVoiceGender('you')
+): string {
+  const raw =
+    item.practiceKind === 'vocab'
+      ? item.vocabWordSpoken || item.vocabWord || item.spokenText
+      : item.spokenText;
   return item.practiceKind === 'vocab'
-    ? item.vocabWordSpoken || item.vocabWord || item.spokenText
-    : item.spokenText;
+    ? raw
+    : adaptTextForVoice(item.id, voiceGender, raw);
 }
 
 export function preparePracticeRecording(item?: PracticePhraseItem) {
@@ -13,7 +21,7 @@ export function preparePracticeRecording(item?: PracticePhraseItem) {
   const voiceGender = resolveRoleVoiceGender('you');
   const release = prepareRecordedSpeech(
     `practice-${item.id}`,
-    practiceRecordingText(item),
+    practiceRecordingText(item, voiceGender),
     voiceGender
   );
   // React cleans up the previous card's effect before starting the next one.

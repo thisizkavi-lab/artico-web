@@ -627,7 +627,57 @@
   border-radius: 11px; background: var(--paper); color: var(--muted);
 }
 .rl-vertical-lesson .curriculum-icon { flex: 0 0 20px; color: var(--muted); }
-.rl-vertical-lesson-title { flex: 1; min-width: 0; font-size: 16px; font-weight: 570; line-height: 1.4; overflow-wrap: anywhere; }
+.rl-vertical-lesson-title {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+  font-size: 16px;
+  font-weight: 570;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.rl-vertical-lesson-main {
+  display: block;
+}
+.rl-lesson-snippet {
+  display: block;
+  font-size: 13px;
+  font-weight: 430;
+  line-height: 1.42;
+  color: var(--muted);
+}
+.rl-vertical-lesson.is-completed .rl-vertical-lesson-number {
+  background: color-mix(in srgb, #1f7a55 13%, var(--surface));
+  color: #1a6d4b;
+}
+.aw-app[data-theme='ink'] .rl-vertical-lesson.is-completed .rl-vertical-lesson-number {
+  background: color-mix(in srgb, #6ee7b7 18%, var(--surface));
+  color: #6ee7b7;
+}
+.rl-lesson-due-pill {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--brand) 12%, var(--surface));
+  color: var(--path-link);
+  font-size: 11.5px;
+  font-weight: 660;
+  font-variant-numeric: tabular-nums;
+}
+.rl-lesson-practiced-dot {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--brand) 52%, transparent);
+}
 .aw-app a.rl-vertical-lesson:is(:hover,:focus-visible) { filter: none; color: var(--path-link); background: var(--paper); }
 .rl-vertical-lesson.is-current { color: var(--brand); background: var(--surface-strong); }
 .rl-vertical-lesson.is-current .rl-vertical-lesson-title { font-weight: 700; }

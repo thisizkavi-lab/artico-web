@@ -4,6 +4,7 @@ export const loadSocialFluency = () => import('./social-fluency/SocialFluencyLes
 export const loadFoundation = () => import('./Foundation')
 export const loadLibrary = () => import('./Library')
 export const loadHome = () => import('./Home')
+export const loadConnect = () => import('./ArticoConnect')
 export const loadProgress = () => import('./Progress')
 export const loadSelfAssessment = () => import('./SelfAssessment')
 export const loadApplication = () => import('./Application')

@@ -23,7 +23,17 @@ import { isSupportLang, resolveText } from './lib/i18n';
 import { useLessonWording, SocialWordingProvider } from './lib/socialWording';
 import { directoryHref, lessonPracticeHref, lessonStudyHref } from './lib/route';
 import { stopSpeech } from './lib/speech';
-import { markPracticed, markVisited, setLastLesson } from './lib/store';
+import {
+  enrollMemoryPhrases,
+  markCompleted,
+  markPracticed,
+  markVisited,
+  setLastLesson,
+  useLearnerStore,
+} from './lib/store';
+import { playCompletionChime } from '../completionFeedback';
+import { ChapterCompleteModal } from './components/ChapterCompleteModal';
+import { buildSocialMilestonePayload } from '../milestoneCatalog';
 import { StudyLessonView } from './components/StudyLessonView';
 import { PracticeLessonView } from './components/PracticeLessonView';
 import { preloadLessonStageHint, preloadLessonStages } from './components/study/PhrasesInActionPlayer';
@@ -77,6 +87,71 @@ const BACK_TO_SOCIAL: Record<SupportLang, [string, string]> = {
   ne: ['कोर्समा फर्कनुहोस्', 'दैनिक कुराकानी'],
   zh: ['返回课程', '日常会话'],
   ko: ['코스로 돌아가기', '일상 회화'],
+};
+
+const COMPLETE_UI_COPY: Record<
+  SupportLang,
+  {
+    markComplete: string;
+    completed: string;
+    finishHeading: string;
+    finishSub: string;
+    completedSub: string;
+    finishAndContinue: string;
+    completedNext: string;
+    continueNext: string;
+  }
+> = {
+  en: {
+    markComplete: 'Mark as complete',
+    completed: 'Chapter completed',
+    finishHeading: 'Finished this chapter?',
+    finishSub: 'Mark it complete to celebrate and keep these phrases in your review schedule on Home.',
+    completedSub: 'You have completed this chapter. Ready for the next one?',
+    finishAndContinue: 'Finish chapter',
+    completedNext: 'Completed · Next lesson',
+    continueNext: 'Continue',
+  },
+  ja: {
+    markComplete: '完了にする',
+    completed: 'チャプター完了',
+    finishHeading: 'このチャプターは終わりましたか？',
+    finishSub: '完了にすると、学んだ表現がホームの記憶スケジュールに反映されて次へ進めます。',
+    completedSub: 'このチャプターは完了しています。次のレッスンへ進みましょう。',
+    finishAndContinue: 'チャプターを完了',
+    completedNext: '完了済み · 次のレッスン',
+    continueNext: '次へ進む',
+  },
+  ne: {
+    markComplete: 'पूरा भएको चिन्ह लगाउनुहोस्',
+    completed: 'अध्याय पूरा भयो',
+    finishHeading: 'यो अध्याय सकियो?',
+    finishSub: 'पूरा भएको चिन्ह लगाउनुहोस् र होमको स्मरण तालिकामा यी वाक्यांश सुरक्षित गर्नुहोस्।',
+    completedSub: 'तपाईंले यो अध्याय पूरा गरिसक्नुभयो। अर्को पाठमा जान तयार हुनुहुन्छ?',
+    finishAndContinue: 'अध्याय पूरा गर्नुहोस्',
+    completedNext: 'पूरा भयो · अर्को पाठ',
+    continueNext: 'अर्को पाठ',
+  },
+  zh: {
+    markComplete: '标记为完成',
+    completed: '本课已完成',
+    finishHeading: '完成本课了吗？',
+    finishSub: '标记完成后即可庆祝进展，并将本课表达加入主页的记忆复习计划。',
+    completedSub: '你已完成这一课，准备好继续下一课了吗？',
+    finishAndContinue: '完成本课',
+    completedNext: '已完成 · 下一课',
+    continueNext: '继续下一课',
+  },
+  ko: {
+    markComplete: '완료로 표시',
+    completed: '챕터 완료됨',
+    finishHeading: '이 챕터를 마치셨나요?',
+    finishSub: '완료로 표시하면 완주를 축하하고 홈의 기억 예보에 표현을 등록해 드려요.',
+    completedSub: '이미 완료한 챕터예요. 다음 레슨으로 이어가 볼까요?',
+    finishAndContinue: '챕터 완료하기',
+    completedNext: '완료됨 · 다음 레슨',
+    continueNext: '계속하기',
+  },
 };
 
 const FOCUS_HANDOFF_KEY = 'artico.focus.handoff.v1';
@@ -135,6 +210,10 @@ function SocialFluencyLesson({
   const [error, setError] = useState<string | null>(null);
   const [reloadNonce, setReloadNonce] = useState(0);
   const [tourNonce, setTourNonce] = useState(0);
+  const [completeModalOpen, setCompleteModalOpen] = useState(false);
+  const [stampingComplete, setStampingComplete] = useState(false);
+  const stampTimerRef = useRef<number | null>(null);
+  const { completedLessons, practiceSelectedByLesson } = useLearnerStore();
   const [guideMode, setGuideMode] = useState<boolean>(() => readGuideModePreference());
   const [focusModePref, setFocusModePref] = useState<boolean>(() => readFocusModePreference());
   const [focusOpen, setFocusOpen] = useState<boolean>(
@@ -252,6 +331,21 @@ function SocialFluencyLesson({
     []
   );
 
+  useEffect(() => {
+    setCompleteModalOpen(false);
+    setStampingComplete(false);
+    if (stampTimerRef.current !== null) {
+      window.clearTimeout(stampTimerRef.current);
+      stampTimerRef.current = null;
+    }
+    return () => {
+      if (stampTimerRef.current !== null) {
+        window.clearTimeout(stampTimerRef.current);
+        stampTimerRef.current = null;
+      }
+    };
+  }, [lessonNumber]);
+
   const lessonReady =
     activeLesson !== null && activeLesson.lessonNumber === lessonNumber;
 
@@ -301,6 +395,9 @@ function SocialFluencyLesson({
   const lesson = activeLesson;
   const showGuide = lesson.lessonNumber === 1 || guideMode;
   const focusCopy = FOCUS_UI_COPY[supportLang] ?? FOCUS_UI_COPY.en;
+  const completeCopy = COMPLETE_UI_COPY[supportLang] ?? COMPLETE_UI_COPY.en;
+  const isChapterCompleted = completedLessons.includes(lesson.lessonNumber);
+  const currentTitle = socialChapterTitle(lesson.lessonNumber, supportLang);
   const prevTitle = lesson.prevLesson && socialChapterTitle(lesson.prevLesson.lessonNumber, supportLang);
   const nextTitle = lesson.nextLesson
     ? socialChapterTitle(lesson.nextLesson.lessonNumber, supportLang)
@@ -309,6 +406,66 @@ function SocialFluencyLesson({
   const nextHref = lesson.nextLesson
     ? lessonHref(lesson.nextLesson.lessonNumber)
     : `#/lesson/${VOCABULARY_CHAPTER_ID}/study`;
+  const nextStudyHref = lesson.nextLesson
+    ? lessonStudyHref(lesson.nextLesson.lessonNumber)
+    : `#/lesson/${VOCABULARY_CHAPTER_ID}/study`;
+  const nextDisplayLabel = lesson.nextLesson
+    ? `${t('Lesson {id}', { id: lesson.nextLesson.lessonNumber })} · ${nextTitle}`
+    : `${t('Chapter {id}', { id: VOCABULARY_CHAPTER_ID })} · ${nextTitle}`;
+  const milestonePayload = buildSocialMilestonePayload({
+    lessonNumber: lesson.lessonNumber,
+    chapterTitle: currentTitle,
+    nextDisplayLabel,
+    nextStudyHref,
+    lang: supportLang,
+  });
+
+  const openMilestoneNow = () => {
+    stopSpeech();
+    playCompletionChime(milestonePayload.tier);
+    markCompleted(lesson.lessonNumber);
+    const storedSelection = practiceSelectedByLesson[lesson.lessonNumber];
+    const seedIds =
+      storedSelection && storedSelection.length > 0
+        ? storedSelection
+        : lesson.practicePhrases
+            .filter((p) => p.isCoreStarter)
+            .map((p) => p.id)
+            .slice(0, 12);
+    if (seedIds.length > 0) {
+      enrollMemoryPhrases(seedIds, lesson.lessonNumber);
+    }
+    setStampingComplete(false);
+    setCompleteModalOpen(true);
+  };
+
+  const handleMarkChapterComplete = () => {
+    if (isChapterCompleted) {
+      openMilestoneNow();
+      return;
+    }
+    if (stampingComplete) return;
+    stopSpeech();
+    playCompletionChime(milestonePayload.tier);
+    setStampingComplete(true);
+    stampTimerRef.current = window.setTimeout(() => {
+      stampTimerRef.current = null;
+      markCompleted(lesson.lessonNumber);
+      const storedSelection = practiceSelectedByLesson[lesson.lessonNumber];
+      const seedIds =
+        storedSelection && storedSelection.length > 0
+          ? storedSelection
+          : lesson.practicePhrases
+              .filter((p) => p.isCoreStarter)
+              .map((p) => p.id)
+              .slice(0, 12);
+      if (seedIds.length > 0) {
+        enrollMemoryPhrases(seedIds, lesson.lessonNumber);
+      }
+      setStampingComplete(false);
+      setCompleteModalOpen(true);
+    }, 420);
+  };
 
   return (
     <div
@@ -441,7 +598,7 @@ function SocialFluencyLesson({
           onExit={(lastSectionId) => {
             handoffAppliedRef.current = false;
             setFocusOpen(false);
-            if (lastSectionId && mode === 'study') {
+            if (lastSectionId) {
               window.requestAnimationFrame(() => {
                 const target = document.getElementById(lastSectionId);
                 target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -475,8 +632,16 @@ function SocialFluencyLesson({
         />
       )}
 
+      {completeModalOpen && (
+        <ChapterCompleteModal
+          payload={milestonePayload}
+          lang={supportLang}
+          onClose={() => setCompleteModalOpen(false)}
+        />
+      )}
+
       <footer className="ln-footer">
-        {mode === 'study' && (
+        {mode === 'study' ? (
           <div className="ip-study-end">
             <div>
               <h2>{ui.tryOutLoudHeading}</h2>
@@ -488,6 +653,48 @@ function SocialFluencyLesson({
             >
               {ui.goToPractice} →
             </a>
+          </div>
+        ) : (
+          <div className={`sf-complete-bar${isChapterCompleted ? ' is-completed' : ''}`}>
+            <div className="sf-complete-copy">
+              <h2>
+                {isChapterCompleted && (
+                  <button
+                    type="button"
+                    className="sf-complete-check-badge"
+                    onClick={handleMarkChapterComplete}
+                    aria-label={completeCopy.completed}
+                  >
+                    <svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true">
+                      <path d="M4.5 10.5L8.2 14.2L15.6 6.4" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </button>
+                )}
+                <span>{isChapterCompleted ? completeCopy.completed : completeCopy.finishHeading}</span>
+              </h2>
+              <p>{isChapterCompleted ? completeCopy.completedSub : completeCopy.finishSub}</p>
+            </div>
+            {isChapterCompleted ? (
+              <a className="ip-primary" href={nextStudyHref}>
+                {completeCopy.continueNext} →
+              </a>
+            ) : (
+              <button
+                type="button"
+                className={`sf-complete-btn${stampingComplete ? ' is-stamping' : ''}`}
+                onClick={handleMarkChapterComplete}
+                disabled={stampingComplete}
+              >
+                <span className="sf-stamp-seal" aria-hidden="true">
+                  <span className="sf-stamp-pulse" />
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                    <circle className="sf-stamp-ring" cx="12" cy="12" r="8.8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+                    <path className="sf-stamp-check" d="M8.4 12.4 L10.9 14.8 L15.8 9.6" stroke="currentColor" strokeWidth="2.05" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </span>
+                <span>{completeCopy.markComplete}</span>
+              </button>
+            )}
           </div>
         )}
 
@@ -515,26 +722,27 @@ function SocialFluencyLesson({
             </a>
           )}
 
-          {lesson.nextLesson ? (
-            <a
-              href={lessonStudyHref(lesson.nextLesson.lessonNumber)}
-              rel="next"
+          {mode === 'study' && !isChapterCompleted ? (
+            <button
+              type="button"
+              className={`sf-nav-complete-btn${stampingComplete ? ' is-stamping' : ''}`}
+              onClick={handleMarkChapterComplete}
+              disabled={stampingComplete}
             >
-              <span>
-                <span>{ui.nextLesson}</span>
-                <strong lang={supportLang}>
-                  {t('Lesson {id}', { id: lesson.nextLesson.lessonNumber })} · {nextTitle}
-                </strong>
+              <span className="sf-stamp-seal" aria-hidden="true">
+                <span className="sf-stamp-pulse" />
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                  <circle className="sf-stamp-ring" cx="12" cy="12" r="8.8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+                  <path className="sf-stamp-check" d="M8.4 12.4 L10.9 14.8 L15.8 9.6" stroke="currentColor" strokeWidth="2.05" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
               </span>
-              <GlyphSvg name="chevron-right" size={18} />
-            </a>
+              <span className="sf-complete-label">{completeCopy.markComplete}</span>
+            </button>
           ) : (
-            <a href={`#/lesson/${VOCABULARY_CHAPTER_ID}/study`} rel="next">
+            <a href={nextStudyHref} rel="next">
               <span>
-                <span>{ui.nextLesson}</span>
-                <strong>
-                  {t('Chapter {id}', { id: VOCABULARY_CHAPTER_ID })} · {nextTitle}
-                </strong>
+                <span>{isChapterCompleted ? completeCopy.completedNext : ui.nextLesson}</span>
+                <strong lang={supportLang}>{nextDisplayLabel}</strong>
               </span>
               <GlyphSvg name="chevron-right" size={18} />
             </a>

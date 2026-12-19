@@ -33,8 +33,15 @@ function Saved() {
     <path d="m21 13 1.5 4.3 4.4 1.4-4.4 1.5-1.5 4.4-1.4-4.4-4.4-1.5 4.4-1.4Z" fill={paper} strokeWidth="1.15" />
   </>
 }
+function Connect() {
+  return <>
+    <path d="M15 16h16a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3h-2.5v4.5l-5-4.5H15a3 3 0 0 1-3-3V19a3 3 0 0 1 3-3Z" fill={mint} />
+    <path d="M8.5 8h16a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3h-7.8l-5.2 4.5v-4.5H8.5a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3Z" fill={paper} />
+    <path d="M11 13.8h11M11 17.6h7.2" />
+  </>
+}
 
-const artwork = { orientation: Compass, words: Words, saved: Saved }
+const artwork = { orientation: Compass, words: Words, saved: Saved, connect: Connect }
 
 export default function HomeDeskArtwork({ kind }) {
   const Art = artwork[kind]

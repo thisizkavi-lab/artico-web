@@ -3,13 +3,20 @@ import { RichText, SourceContent } from './ContentBlocks'
 import { useLanguage } from './Language'
 import { useFoundationLanguage } from './useFoundationLanguage'
 import studyMessages from '../course/locales/foundationStudy'
-import { Fragment, useRef, useState } from 'react'
+import { Fragment, useEffect, useRef, useState } from 'react'
 import { foundationReading, twisterGuidance } from '../course/foundations-en'
 import { alphabet, tongueGroups, allTwisters } from '../data'
 import { getFoundationNavigation } from './pathway'
 import { markTongueTwistersDone, TONGUE_TWISTERS_DONE_KEY } from './learning'
 import { isArticoIOS } from './iosCourseHost'
-import { LEVEL_ZERO_COMPLETED_ROUTE, tongueCompletionCopy } from './levelZeroCompletion'
+import { LEVEL_ZERO_COMPLETED_ROUTE, readSocialStoreSnapshot, tongueCompletionCopy } from './levelZeroCompletion'
+import {
+  buildFoundationMilestonePayload,
+  markFoundationLessonDone,
+  readFoundationDoneIds,
+} from './milestoneCatalog'
+import { playCompletionChime } from './completionFeedback'
+import { ChapterCompleteModal } from './social-fluency/components/ChapterCompleteModal'
 import { TheoryAudioSample, YouTubeLessonPlayer } from './FoundationContent'
 import { AlphabetSongPlayer } from './AlphabetSongPlayer'
 import { Glyph } from './LessonExperience'
@@ -36,54 +43,71 @@ const scrollTo = (id) =>
 export function FoundationShell({ route, title, subtitle, sections = [], children, practicePath, completion }) {
   const { t, language } = useFoundationLanguage()
   const navigation = getFoundationNavigation(route.id)
-  const practice = route.view !== 'study'
+  const isOrientationGuide = ['orientation', 'how-it-works'].includes(route.id)
+  const practice = !isOrientationGuide && route.view !== 'study'
   const contents = useRef(null)
   return (
-    <div className={`ip-page rf-page${['orientation', 'how-it-works'].includes(route.id) ? ' rf-orientation-lesson' : route.id === 'letters' ? ' rf-alphabet-lesson' : route.id === 'tongue-intro' ? ' rf-tongue-lesson' : ''}`} lang={language}>
+    <div className={`ip-page rf-page${isOrientationGuide ? ' rf-orientation-lesson' : route.id === 'letters' ? ' rf-alphabet-lesson' : route.id === 'tongue-intro' ? ' rf-tongue-lesson' : ''}`} lang={language}>
       <header className="ip-lesson-heading">
         <p className="ip-kicker">
-          {t(navigation.stage.title)} <span>/</span>{' '}
-          {t('LESSON {id}', { id: String(navigation.index + 1).padStart(2, '0') })}
+          {isOrientationGuide ? (
+            t(navigation.stage.title)
+          ) : (
+            <>
+              {t(navigation.stage.title)} <span>/</span>{' '}
+              {t('LESSON {id}', { id: String(navigation.index + 1).padStart(2, '0') })}
+            </>
+          )}
         </p>
         <div className="ip-heading-title"><CurriculumIcon name={foundationIcon(route.id)} size={30} /><h1>{title}</h1></div>
         <p>{subtitle}</p>
       </header>
-      <div className="ip-mode-bar">
-        <nav className="ip-mode-switch" aria-label={t("Lesson mode")}>
-          <a href={`#/foundation/${route.id}/study`} aria-current={!practice ? 'page' : undefined}>
-            <Glyph name="book" size={18} /> {t("Study")} </a>
-          <a
-            href={`#${practicePath ?? `/foundation/${route.id}/practice`}`}
-            aria-current={practice ? 'page' : undefined}
-          >
-            <Glyph name="headphones" size={18} /> {t("Practice")} </a>
-        </nav>
-        {!practice && sections.length > 0 ? (
-          <details className="ip-contents" ref={contents}>
-            <summary> {t("In this lesson")} <Glyph name="chevron" size={16} />
-            </summary>
-            <nav aria-label={t("Lesson contents")}>
-              {sections.map((section, i) => (
-                <button
-                  type="button"
-                  key={section.id}
-                  onClick={() => {
-                    contents.current.open = false
-                    scrollTo(section.id)
-                  }}
-                >
-                  {String(i + 1).padStart(2, '0')}
-                  <span>{section.title}</span>
-                </button>
-              ))}
+      {(!isOrientationGuide || sections.length > 0) && (
+        <div className={`ip-mode-bar${isOrientationGuide ? ' is-guide-only' : ''}`}>
+          {!isOrientationGuide && (
+            <nav className="ip-mode-switch" aria-label={t("Lesson mode")}>
+              <a href={`#/foundation/${route.id}/study`} aria-current={!practice ? 'page' : undefined}>
+                <Glyph name="book" size={18} /> {t("Study")} </a>
+              <a
+                href={`#${practicePath ?? `/foundation/${route.id}/practice`}`}
+                aria-current={practice ? 'page' : undefined}
+              >
+                <Glyph name="headphones" size={18} /> {t("Practice")} </a>
             </nav>
-          </details>
-        ) : route.id === 'tongue-intro' && practice ? null : (
-          <span className="ip-mode-detail">{t(navigation.stage.title)}</span>
-        )}
-      </div>
+          )}
+          {!practice && sections.length > 0 ? (
+            <details className="ip-contents" ref={contents}>
+              <summary> {t("In this lesson")} <Glyph name="chevron" size={16} />
+              </summary>
+              <nav aria-label={t("Lesson contents")}>
+                {sections.map((section, i) => (
+                  <button
+                    type="button"
+                    key={section.id}
+                    onClick={() => {
+                      contents.current.open = false
+                      scrollTo(section.id)
+                    }}
+                  >
+                    {String(i + 1).padStart(2, '0')}
+                    <span>{section.title}</span>
+                  </button>
+                ))}
+              </nav>
+            </details>
+          ) : route.id === 'tongue-intro' && practice ? null : !isOrientationGuide ? (
+            <span className="ip-mode-detail">{t(navigation.stage.title)}</span>
+          ) : null}
+        </div>
+      )}
       {children}
-      <LessonFooter route={route} practice={practice} practicePath={practicePath} completion={completion} />
+      <LessonFooter
+        route={route}
+        practice={practice}
+        practicePath={practicePath}
+        completion={completion}
+        hidePracticeCta={isOrientationGuide}
+      />
     </div>
   )
 }
@@ -407,26 +431,72 @@ export default function Foundation({ route, learning, update }) {
   const { t, language } = useFoundationLanguage()
   const model = foundationModel(route.id, language, t)
   const copy = tongueCompletionCopy(language)
-  const completion = route.id === 'tongue-intro' && !isArticoIOS ? {
-    ...copy,
-    done: learning.responses[TONGUE_TWISTERS_DONE_KEY] === '1',
-    redirectTo: `#${LEVEL_ZERO_COMPLETED_ROUTE}`,
-    onComplete: () => update(markTongueTwistersDone),
-  } : null
+  const isOrientationGuide = ['orientation', 'how-it-works'].includes(route.id)
+  const [doneIds, setDoneIds] = useState(readFoundationDoneIds)
+  const [milestoneOpen, setMilestoneOpen] = useState(false)
+
+  useEffect(() => {
+    setMilestoneOpen(false)
+  }, [route.id])
+
+  const isDone =
+    route.id === 'tongue-intro'
+      ? learning.responses[TONGUE_TWISTERS_DONE_KEY] === '1'
+      : doneIds.includes(route.id)
+
+  const hasMilestone = route.id !== 'orientation'
+
+  const milestonePayload = !isArticoIOS && hasMilestone
+    ? buildFoundationMilestonePayload({
+        id: route.id,
+        learning,
+        socialStore: readSocialStoreSnapshot(),
+        lang: language,
+      })
+    : null
+
+  const completion = !isArticoIOS && milestonePayload
+    ? {
+        ...copy,
+        done: isDone,
+        tier: milestonePayload.tier,
+        replaceNext: true,
+        isBoundary: route.id === 'how-it-works' || route.id === 'tongue-intro',
+        onComplete: () => {
+          playCompletionChime(milestonePayload.tier)
+          if (route.id === 'tongue-intro') {
+            update(markTongueTwistersDone)
+          } else {
+            setDoneIds(markFoundationLessonDone(route.id))
+          }
+          setMilestoneOpen(true)
+        },
+      }
+    : null
+
   return (
-    <FoundationShell
-      route={route}
-      title={model.title}
-      subtitle={model.subtitle}
-      sections={model.sections}
-      completion={completion}
-    >
-      {route.view === 'study' ? (
-        route.id === 'tongue-intro' ? <TongueTwisterStudy /> :
-          route.id === 'letters' ? <AlphabetLessonStudy model={model} /> : <Reading model={model} />
-      ) : (
-        <FoundationPractice id={route.id} learning={learning} update={update} initialTwister={route.legacyTwister} />
+    <>
+      <FoundationShell
+        route={route}
+        title={model.title}
+        subtitle={model.subtitle}
+        sections={model.sections}
+        completion={completion}
+      >
+        {isOrientationGuide || route.view === 'study' ? (
+          route.id === 'tongue-intro' ? <TongueTwisterStudy /> :
+            route.id === 'letters' ? <AlphabetLessonStudy model={model} /> : <Reading model={model} />
+        ) : (
+          <FoundationPractice id={route.id} learning={learning} update={update} initialTwister={route.legacyTwister} />
+        )}
+      </FoundationShell>
+      {milestoneOpen && milestonePayload && (
+        <ChapterCompleteModal
+          payload={milestonePayload}
+          lang={language}
+          onClose={() => setMilestoneOpen(false)}
+        />
       )}
-    </FoundationShell>
+    </>
   )
 }

@@ -26,7 +26,7 @@ import { stopSpeech } from './lib/speech';
 import { markPracticed, markVisited, setLastLesson } from './lib/store';
 import { StudyLessonView } from './components/StudyLessonView';
 import { PracticeLessonView } from './components/PracticeLessonView';
-import { preloadLessonStages } from './components/study/PhrasesInActionPlayer';
+import { preloadLessonStageHint, preloadLessonStages } from './components/study/PhrasesInActionPlayer';
 import { PragmaticPrototypeBar } from './components/PragmaticPrototypeBar';
 import { GUIDE_BUTTON_LABEL, LessonWalkthroughTour } from './components/LessonWalkthroughTour';
 import {
@@ -174,6 +174,9 @@ function SocialFluencyLesson({
     stopSpeech();
     if (lessonNumber >= 1 && lessonNumber <= TOTAL_SOCIAL_LESSONS) {
       void loadRecordingGroup(socialRecordingGroup(lessonNumber));
+      if (mode === 'study') {
+        preloadLessonStageHint(lessonNumber);
+      }
     }
     if (contentsDetailsRef.current) {
       contentsDetailsRef.current.open = false;

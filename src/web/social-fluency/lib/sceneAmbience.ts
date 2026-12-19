@@ -39,6 +39,14 @@ function getAudioContext(): AudioContext | null {
   }
 }
 
+/**
+ * Shared singleton Web Audio context used by both continuous scene ambience
+ * and the seamless stitched conversation engine so both run on one hardware clock.
+ */
+export function getSharedSceneAudioContext(): AudioContext | null {
+  return getAudioContext();
+}
+
 export function getSceneAmbienceEnabled(): boolean {
   if (typeof window === 'undefined') return true;
   try {

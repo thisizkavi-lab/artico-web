@@ -1,7 +1,18 @@
 import type { Look, Pose } from './direction';
 
-export type Art = Record<string, HTMLImageElement>;
+export type ArtImage = HTMLImageElement | ImageBitmap;
+export type Art = Record<string, ArtImage>;
 type Pen = CanvasRenderingContext2D;
+
+const pathCache = new Map<string, Path2D>();
+function cachedPath(d: string): Path2D {
+  let p = pathCache.get(d);
+  if (!p) {
+    p = new Path2D(d);
+    pathCache.set(d, p);
+  }
+  return p;
+}
 export type Atlas =
   | 'ted-pair' | 'ted-emma' | 'ted-sakura' | 'ted-sakura-extra'
   | 'ted-sakura-seat' | 'ted-emma-seat' | 'ted-jisoo' | 'ted-wei'
@@ -473,7 +484,7 @@ function face(g: Pen, cel: Cel, look: Look, viseme: string) {
         g.lineWidth = 2.0;
         g.lineCap = 'round';
         g.strokeStyle = ink;
-        g.stroke(new Path2D(glasses ? 'M-4.3 .5 Q0 2.4 4.3 0' : 'M-5.2 .6 Q0 2.8 5.2 0'));
+        g.stroke(cachedPath(glasses ? 'M-4.3 .5 Q0 2.4 4.3 0' : 'M-5.2 .6 Q0 2.8 5.2 0'));
       } else {
         const dxMax = glasses ? 1.9 : 2.5;
         const dyMax = glasses ? 1.7 : 2.3;
@@ -511,13 +522,13 @@ function face(g: Pen, cel: Cel, look: Look, viseme: string) {
   const mouthPatchH = cel.beard ? 7.8 : cel === cels.jisoo_bag_bump ? 14.5 : 11;
   patch(g, 0, .6, cel.beard ? 28 : 32.5, mouthPatchH, skin, 1);
   const [outline, teeth, tongue] = mouths[viseme] ?? mouths.DD!;
-  const pen = new Path2D(outline);
+  const pen = cachedPath(outline);
   g.fillStyle = '#572520';
   g.fill(pen);
   g.save();
   g.clip(pen);
-  if (teeth) { g.fillStyle = '#faf2e3'; g.fill(new Path2D(teeth)); }
-  if (tongue) { g.fillStyle = '#d47c6e'; g.fill(new Path2D(tongue)); }
+  if (teeth) { g.fillStyle = '#faf2e3'; g.fill(cachedPath(teeth)); }
+  if (tongue) { g.fillStyle = '#d47c6e'; g.fill(cachedPath(tongue)); }
   g.restore();
   g.lineJoin = 'round';
   g.lineWidth = 1.65;

@@ -130,3 +130,14 @@ export function recordedSceneAmbienceUrl(group: string, sceneId: string): string
   const ambienceId = recordedSceneAmbienceId(group, sceneId);
   return ambienceId ? `${base}ambience/${ambienceId}.mp3` : null;
 }
+
+/**
+ * Returns the one-shot binary scene-audio bundle endpoint for protected Vercel
+ * lessons so all turns of a conversation download in a single entitlement check.
+ * Returns null for public/static groups where clips load directly from the CDN.
+ */
+export function recordedSceneBundleUrl(group: string, sceneId: string): string | null {
+  if (!isProtectedMode() || isPublicAudioGroup(group)) return null;
+  if (!/^lesson-\d{3}$/.test(group) || !/^l\d+-conv-\d+$/.test(sceneId)) return null;
+  return `/api/artico/media/scene/${encodeURIComponent(group)}/${encodeURIComponent(sceneId)}`;
+}

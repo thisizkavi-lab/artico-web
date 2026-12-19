@@ -29,6 +29,15 @@ import {
   useSceneAmbienceEnabled,
 } from '../../lib/sceneAmbience';
 import {
+  getSeamlessMasterPosition,
+  getSeamlessTurnStartSec,
+  playSeamlessScene,
+  playSeamlessSingleTurn,
+  preloadSeamlessScene,
+  stopSeamlessScene,
+  type SeamlessTurnSpec,
+} from '../../lib/seamlessSceneAudio';
+import {
   groupForSocialRecording,
   loadRecordingGroup,
   recordedSceneAmbienceUrl,
@@ -56,6 +65,20 @@ const LazyLittlePrinceStage = React.lazy(() =>
   loadHybridStage().catch(() => ({ default: MissingStage }))
 );
 
+/**
+ * Warm the InkStage chunk (and optionally Scene 1's public WebP art) in parallel
+ * with lesson JSON fetching so the first scene paints with near-zero waterfall.
+ */
+export function preloadLessonStageHint(lessonNumber: number): void {
+  if (!Number.isInteger(lessonNumber) || lessonNumber < 1) return;
+  const firstBlockId = `l${lessonNumber}-conv-1`;
+  void loadHybridStage()
+    .then((mod) => {
+      void mod.preloadInkStageBlock?.(firstBlockId, 'high');
+    })
+    .catch(() => {});
+}
+
 export function preloadLessonStages(lesson?: LessonData): void {
   if (!lesson?.sections?.length) return;
   const blockIds: string[] = [];
@@ -68,9 +91,14 @@ export function preloadLessonStages(lesson?: LessonData): void {
   }
   if (!blockIds.length) return;
   void loadHybridStage()
-    .then((mod) => {
-      for (const id of blockIds.slice(0, 3)) {
-        mod.preloadInkStageBlock?.(id);
+    .then(async (mod) => {
+      const [first, ...rest] = blockIds.slice(0, 3);
+      if (first) {
+        await mod.preloadInkStageBlock?.(first, 'high');
+      }
+      // Load Scene 2 & 3 at low priority AFTER Scene 1 finishes so Scene 1 never shares bandwidth.
+      for (const id of rest) {
+        void mod.preloadInkStageBlock?.(id, 'low');
       }
     })
     .catch(() => {});
@@ -302,13 +330,42 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     }
   }, [ambienceUrl, ambienceEnabled]);
 
-  // Load only each conversation's opening line with the lesson. As soon as
-  // playback starts, its slot can be used to buffer the next speaker.
+  const { leftActors, rightActors } = useMemo(() => conversationStageActors(turns), [turns]);
+  const seamlessTurns = useMemo<SeamlessTurnSpec[]>(() => {
+    const leftSet = new Set(leftActors.map((a) => a.who));
+    const rightSet = new Set(rightActors.map((a) => a.who));
+    return turns.map((t) => ({
+      id: t.id,
+      spokenText: t.spokenText,
+      side: leftSet.has(t.who) ? 'left' : rightSet.has(t.who) ? 'right' : 'center',
+    }));
+  }, [turns, leftActors, rightActors]);
+
+  const sentenceBoundariesByTurn = useMemo(
+    () =>
+      turns.map((turn) => {
+        const sentences = splitSentencesForBubble(turn.en ?? '');
+        const weights = sentences.map((s) => Math.max(4, s.length));
+        const total = weights.reduce((sum, weight) => sum + weight, 0) || 1;
+        let cumulative = 0;
+        return weights.slice(0, -1).map((weight) => (cumulative += weight) / total);
+      }),
+    [turns]
+  );
+
+  // Quietly prefetch the entire scene's audio bundle (1 request on Vercel, parallel CDN on static)
+  // once the stage mounts so Play starts seamlessly with zero per-turn gaps.
+  useEffect(() => {
+    if (textMessage || !recordingGroup || !mount3DStage) return;
+    preloadSeamlessScene(block.id, recordingGroup, seamlessTurns);
+  }, [block.id, recordingGroup, seamlessTurns, textMessage, mount3DStage]);
+
+  // Keep single-clip warming only for text-message threads (spoken scenes use the seamless bundle).
   const [warmTurnIdx, setWarmTurnIdx] = useState(initialLineIndex);
   const warmTurn = turns[warmTurnIdx] ?? turns[0];
   useEffect(() => {
-    if (warmTurn) return prepareRecordedSpeech(warmTurn.id, warmTurn.spokenText);
-  }, [warmTurn?.id, warmTurn?.spokenText]);
+    if (textMessage && warmTurn) return prepareRecordedSpeech(warmTurn.id, warmTurn.spokenText);
+  }, [textMessage, warmTurn?.id, warmTurn?.spokenText]);
 
   useEffect(() => {
     const scene = sceneWorldRef.current;
@@ -340,6 +397,8 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   const rafRef = useRef<number | null>(null);
   const progressRef = useRef<number>(0);
   const resumeAtRef = useRef<number>(0);
+  const resumeMasterSecRef = useRef<number>(0);
+  const lastSentenceRef = useRef<number>(0);
 
   // Only these two small indicators change on audio ticks. Keeping the clock
   // out of React state avoids reconciling actors, text and controls every frame.
@@ -355,6 +414,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
 
   const resetTurn = useCallback(() => {
     liveTurnRef.current = 0;
+    lastSentenceRef.current = 0;
     setSentenceIndex(0);
   }, []);
 
@@ -394,6 +454,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     return () => {
       playSessionRef.current += 1;
       clearTimers();
+      stopSeamlessScene();
       stopSpeech();
       stopSceneAmbience();
     };
@@ -403,6 +464,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   useEffect(() => {
     playSessionRef.current += 1;
     clearTimers();
+    stopSeamlessScene();
     stopSpeech();
     stopSceneAmbience();
     setIsSpeechActive(false);
@@ -412,6 +474,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     setCurrentTurnIdx(0);
     setWarmTurnIdx(0);
     resumeAtRef.current = 0;
+    resumeMasterSecRef.current = 0;
     paintRing(0);
   }, [block.id, turns.length, clearTimers, paintRing, resetTurn]);
 
@@ -424,8 +487,6 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       setWarmTurnIdx(matchIdx);
     }
   }, [highlightedLineId, turns]);
-
-  const { leftActors, rightActors } = useMemo(() => conversationStageActors(turns), [turns]);
 
   /**
    * The progress controls follow the audio clock after playback begins.
@@ -492,11 +553,31 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     [turnRanges, turns, paintRing]
   );
 
+  const applyTurnProgressVisual = useCallback(
+    (turnIdx: number, turnFrac: number) => {
+      const clamped = Math.min(1, Math.max(0, turnFrac));
+      liveTurnRef.current = clamped;
+      const bar = syncBarRef.current;
+      if (bar) bar.style.transform = `scaleX(${Math.max(0.04, clamped)})`;
+      const boundaries = sentenceBoundariesByTurn[turnIdx];
+      if (boundaries && boundaries.length) {
+        let next = 0;
+        while (next < boundaries.length && clamped > boundaries[next]!) next++;
+        if (next !== lastSentenceRef.current) {
+          lastSentenceRef.current = next;
+          setSentenceIndex(next);
+        }
+      }
+    },
+    [sentenceBoundariesByTurn]
+  );
+
   const speakSingleTurn = useCallback(
     (turnIdx: number) => {
       playSessionRef.current += 1;
       const token = playSessionRef.current;
       clearTimers();
+      stopSeamlessScene();
       stopSpeech();
       stopSceneAmbience();
       setIsSpeechActive(false);
@@ -512,26 +593,62 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
         setIsSpeechActive(false);
         resetTurn();
       };
-      speak(turn.spokenText, {
-        analyse: !textMessage,
-        recordingId: turn.id,
-        speakerIndex: turn.speakerIndex,
-        onStart: () => {
-          if (playSessionRef.current !== token) return;
-          setIsSpeechActive(true);
-          setWarmTurnIdx((turnIdx + 1) % turns.length);
-          startLiveSyncLoop(turnIdx, token, false);
-        },
-        onEnd: finish,
-        onError: () => {
-          if (playSessionRef.current !== token) return;
-          setAudioUnavailable(true);
-          finish();
-        },
-        onCancel: finish,
-      });
+
+      const runFallback = () => {
+        if (playSessionRef.current !== token) return;
+        speak(turn.spokenText, {
+          analyse: !textMessage,
+          recordingId: turn.id,
+          speakerIndex: turn.speakerIndex,
+          onStart: () => {
+            if (playSessionRef.current !== token) return;
+            setIsSpeechActive(true);
+            setWarmTurnIdx((turnIdx + 1) % turns.length);
+            startLiveSyncLoop(turnIdx, token, false);
+          },
+          onEnd: finish,
+          onError: () => {
+            if (playSessionRef.current !== token) return;
+            setAudioUnavailable(true);
+            finish();
+          },
+          onCancel: finish,
+        });
+      };
+
+      if (!textMessage && recordingGroup) {
+        void playSeamlessSingleTurn(block.id, recordingGroup, seamlessTurns, turnIdx, {
+          onSpeakingChange: (speaking) => {
+            if (playSessionRef.current !== token) return;
+            setIsSpeechActive(speaking);
+          },
+          onProgress: (_masterSec, _totalSec, idx, turnFrac) => {
+            if (playSessionRef.current !== token) return;
+            applyTurnProgressVisual(idx, turnFrac);
+          },
+          onComplete: finish,
+          onCancel: finish,
+        }).then((started) => {
+          if (!started && playSessionRef.current === token) {
+            runFallback();
+          }
+        });
+        return;
+      }
+
+      runFallback();
     },
-    [turns, clearTimers, startLiveSyncLoop, textMessage, resetTurn]
+    [
+      turns,
+      clearTimers,
+      startLiveSyncLoop,
+      textMessage,
+      resetTurn,
+      recordingGroup,
+      block.id,
+      seamlessTurns,
+      applyTurnProgressVisual,
+    ]
   );
 
   // Auto-play conversation from startIdx with sound-locked ring & turn advancement
@@ -628,23 +745,133 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     [turns, turnRanges, clearTimers, startLiveSyncLoop, textMessage, resetTurn, paintRing]
   );
 
+  // Seamless continuous conversation playback: stitches all turns into one Web Audio
+  // take with natural turn-taking cadence and shared room glue; falls back cleanly to runFromTurn.
+  const startSeamlessConversation = useCallback(
+    (startIdx: number, resumeMasterSec: number, fallbackResumeAt: number) => {
+      if (textMessage || !recordingGroup) {
+        runFromTurn(startIdx, fallbackResumeAt);
+        return;
+      }
+
+      clearTimers();
+      stopSeamlessScene();
+      stopSpeech();
+      setIsSpeechActive(false);
+      resetTurn();
+
+      const sessionToken = playSessionRef.current + 1;
+      playSessionRef.current = sessionToken;
+
+      const startRange = turnRanges[startIdx];
+      const baseProgress = startRange ? Math.max(0.01, startRange.start) : 0.01;
+      if (startIdx === 0 || progressRef.current >= 0.98) {
+        paintRing(baseProgress);
+      }
+
+      setCurrentTurnIdx(startIdx);
+      setStatus('playing');
+      setAudioUnavailable(false);
+      if (ambienceUrlRef.current) {
+        startSceneAmbience(ambienceUrlRef.current);
+      }
+
+      const initialOffset =
+        resumeMasterSec > 0
+          ? resumeMasterSec
+          : startIdx > 0
+            ? getSeamlessTurnStartSec(block.id, recordingGroup, seamlessTurns, startIdx)
+            : 0;
+
+      void playSeamlessScene(block.id, recordingGroup, seamlessTurns, initialOffset, {
+        onTurnChange: (idx) => {
+          if (playSessionRef.current !== sessionToken) return;
+          lastSentenceRef.current = 0;
+          setSentenceIndex(0);
+          setCurrentTurnIdx(idx);
+        },
+        onSpeakingChange: (speaking) => {
+          if (playSessionRef.current !== sessionToken) return;
+          setIsSpeechActive(speaking);
+        },
+        onProgress: (masterSec, totalSec, turnIdx, turnFrac) => {
+          if (playSessionRef.current !== sessionToken) return;
+          applyTurnProgressVisual(turnIdx, turnFrac);
+          if (totalSec > 0.05) {
+            paintRing(Math.min(1, Math.max(0.01, masterSec / totalSec)));
+          }
+        },
+        onComplete: () => {
+          if (playSessionRef.current !== sessionToken) return;
+          clearTimers();
+          stopSceneAmbience();
+          setIsSpeechActive(false);
+          resetTurn();
+          resumeMasterSecRef.current = 0;
+          resumeAtRef.current = 0;
+          paintRing(1);
+          setStatus('completed');
+          if (typeof window !== 'undefined') {
+            finishResetTimerRef.current = window.setTimeout(() => {
+              finishResetTimerRef.current = null;
+              paintRing(0);
+            }, 340);
+          }
+        },
+        onCancel: () => {
+          if (playSessionRef.current !== sessionToken) return;
+          clearTimers();
+          stopSceneAmbience();
+          setStatus('paused');
+          setIsSpeechActive(false);
+          resetTurn();
+        },
+      }, startIdx).then((started) => {
+        if (!started && playSessionRef.current === sessionToken) {
+          runFromTurn(startIdx, fallbackResumeAt);
+        }
+      });
+    },
+    [
+      textMessage,
+      recordingGroup,
+      runFromTurn,
+      clearTimers,
+      resetTurn,
+      turnRanges,
+      paintRing,
+      block.id,
+      seamlessTurns,
+      applyTurnProgressVisual,
+    ]
+  );
+
   const pausePlayback = useCallback(() => {
-    const turn = turns[currentTurnIdx];
-    if (advanceTimerRef.current !== null && currentTurnIdx + 1 < turns.length) {
-      setCurrentTurnIdx(currentTurnIdx + 1);
+    const seamlessPos = !textMessage && recordingGroup
+      ? getSeamlessMasterPosition(block.id, recordingGroup, seamlessTurns)
+      : 0;
+    if (seamlessPos > 0) {
+      resumeMasterSecRef.current = seamlessPos;
       resumeAtRef.current = 0;
     } else {
-      resumeAtRef.current = turn ? recordedSpeechPosition(turn.id) : 0;
-      setWarmTurnIdx(currentTurnIdx);
+      const turn = turns[currentTurnIdx];
+      if (advanceTimerRef.current !== null && currentTurnIdx + 1 < turns.length) {
+        setCurrentTurnIdx(currentTurnIdx + 1);
+        resumeAtRef.current = 0;
+      } else {
+        resumeAtRef.current = turn ? recordedSpeechPosition(turn.id) : 0;
+        setWarmTurnIdx(currentTurnIdx);
+      }
     }
     playSessionRef.current += 1;
     clearTimers();
+    stopSeamlessScene();
     stopSpeech();
     stopSceneAmbience();
     setIsSpeechActive(false);
     resetTurn();
     setStatus('paused');
-  }, [clearTimers, currentTurnIdx, turns, resetTurn]);
+  }, [clearTimers, currentTurnIdx, turns, resetTurn, textMessage, recordingGroup, block.id, seamlessTurns]);
 
   const handleTogglePlay = useCallback(() => {
     if (status === 'playing') {
@@ -653,30 +880,49 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     }
     if (status === 'paused') {
       const resumeAt = resumeAtRef.current;
+      const resumeMaster = resumeMasterSecRef.current;
       resumeAtRef.current = 0;
-      runFromTurn(currentTurnIdx, resumeAt);
+      resumeMasterSecRef.current = 0;
+      startSeamlessConversation(currentTurnIdx, resumeMaster, resumeAt);
       return;
     }
     setAudioUnavailable(false);
+    resumeMasterSecRef.current = 0;
+    resumeAtRef.current = 0;
     paintRing(0.01);
-    runFromTurn(0);
-  }, [status, pausePlayback, currentTurnIdx, runFromTurn, paintRing]);
+    startSeamlessConversation(0, 0, 0);
+  }, [status, pausePlayback, currentTurnIdx, startSeamlessConversation, paintRing]);
 
   const handleStepToTurn = useCallback(
     (targetIdx: number) => {
       if (targetIdx < 0 || targetIdx >= turns.length) return;
       playSessionRef.current += 1;
       clearTimers();
+      stopSeamlessScene();
       stopSpeech();
       stopSceneAmbience();
       resumeAtRef.current = 0;
+      resumeMasterSecRef.current =
+        !textMessage && recordingGroup
+          ? getSeamlessTurnStartSec(block.id, recordingGroup, seamlessTurns, targetIdx)
+          : 0;
       setCurrentTurnIdx(targetIdx);
       const nextProgress = turnRanges[targetIdx]?.start ?? 0;
       paintRing(nextProgress);
       setStatus('paused');
       speakSingleTurn(targetIdx);
     },
-    [turns.length, clearTimers, turnRanges, speakSingleTurn, paintRing]
+    [
+      turns.length,
+      clearTimers,
+      turnRanges,
+      speakSingleTurn,
+      paintRing,
+      textMessage,
+      recordingGroup,
+      block.id,
+      seamlessTurns,
+    ]
   );
 
   const handleReplayCurrentLine = useCallback(() => {

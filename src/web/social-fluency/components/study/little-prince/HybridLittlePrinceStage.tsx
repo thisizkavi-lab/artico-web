@@ -1,12 +1,15 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { Suspense, useCallback, useEffect, useState } from 'react';
 import type { Stage3DWorldProps } from '../stage3d/Stage3DWorld';
-import Toon2DCompareStage, { type CompareViewMode } from '../toon2d/Toon2DCompareStage';
-import Toon2DStage from '../toon2d/Toon2DStage';
+import type { CompareViewMode } from '../toon2d/Toon2DCompareStage';
 import { resolveInkStaging } from '../ink/direction';
 import InkStage, { preloadTiming } from '../ink/InkStage';
 import { preloadStagingArt } from '../ink/stage';
-import LittlePrinceStage from './LittlePrinceStage';
-import StudioShotPackStage from './StudioShotPackStage';
+
+// Lazy-load legacy & comparison stages so standard InkStage lessons never parse dead fallback bundles.
+const LazyToon2DCompareStage = React.lazy(() => import('../toon2d/Toon2DCompareStage'));
+const LazyToon2DStage = React.lazy(() => import('../toon2d/Toon2DStage'));
+const LazyLittlePrinceStage = React.lazy(() => import('./LittlePrinceStage'));
+const LazyStudioShotPackStage = React.lazy(() => import('./StudioShotPackStage'));
 
 interface StudioRegistry {
   scenes?: Record<string, unknown>;
@@ -14,13 +17,13 @@ interface StudioRegistry {
 
 type StageOverride = 'compare' | 'rm2d' | 'ted2d' | 'toon2d' | 'legacy' | 'drawn' | 'drawn-seated' | null;
 
-export function preloadInkStageBlock(blockId: string): void {
+export function preloadInkStageBlock(blockId: string, priority: 'high' | 'low' = 'high'): Promise<void> {
   const override = readStageOverride();
-  if (override !== 'drawn' && override !== 'drawn-seated') return;
+  if (override !== 'drawn' && override !== 'drawn-seated') return Promise.resolve();
   const stagingId = resolveInkStaging(blockId, override);
-  if (!stagingId) return;
-  preloadStagingArt(stagingId);
+  if (!stagingId) return Promise.resolve();
   void preloadTiming(blockId).catch(() => {});
+  return preloadStagingArt(stagingId, priority);
 }
 
 const REGISTRY_URL = `${import.meta.env?.BASE_URL ?? '/'}little-prince-studio/index.json`;
@@ -115,18 +118,34 @@ export const HybridLittlePrinceStage: React.FC<Stage3DWorldProps> = (props) => {
   if (override === 'compare' || override === 'rm2d' || override === 'ted2d') {
     const initialMode: CompareViewMode =
       override === 'rm2d' ? 'rick-morty' : override === 'ted2d' ? 'ted-spolitak' : 'split';
-    return <Toon2DCompareStage {...props} initialMode={initialMode} />;
+    return (
+      <Suspense fallback={null}>
+        <LazyToon2DCompareStage {...props} initialMode={initialMode} />
+      </Suspense>
+    );
   }
   if (override === 'toon2d') {
-    return <Toon2DStage {...props} />;
+    return (
+      <Suspense fallback={null}>
+        <LazyToon2DStage {...props} />
+      </Suspense>
+    );
   }
   if (mode === 'pending') {
     return null;
   }
   if (mode === 'studio' && unavailableShotPack !== blockId) {
-    return <StudioShotPackStage {...props} onLoadError={onShotPackError} />;
+    return (
+      <Suspense fallback={null}>
+        <LazyStudioShotPackStage {...props} onLoadError={onShotPackError} />
+      </Suspense>
+    );
   }
-  return <LittlePrinceStage {...props} />;
+  return (
+    <Suspense fallback={null}>
+      <LazyLittlePrinceStage {...props} />
+    </Suspense>
+  );
 };
 
 export default HybridLittlePrinceStage;

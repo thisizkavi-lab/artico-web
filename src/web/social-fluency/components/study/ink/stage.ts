@@ -1,22 +1,83 @@
-import { actor, type Art } from './cels';
-import { STAGINGS, type Beat, type CallSurface, type Room, type SplitCallConfig, type SplitPanelConfig, type StagingId } from './direction';
+import { actor, type Art, type ArtImage } from './cels';
+import { STAGINGS, type Beat, type CallSurface, type Room, type Shot, type SplitCallConfig, type SplitPanelConfig, type StagingId } from './direction';
 
 const base = import.meta.env?.BASE_URL ?? '/';
+const ASSET_REV = '2';
 
-const decodedImageCache = new Map<string, Promise<HTMLImageElement>>();
-const syncImageCache = new Map<string, HTMLImageElement>();
+export interface CameraState {
+  /** Continuous multi-plane depth [0=wide .. 0.25=two .. 0.55=near .. 1=closeup]. */
+  zoomT: number;
+  /** Continuous speaker pan [-1=right .. 0=center .. +1=left]. */
+  pan: number;
+}
 
-function loadDecodedImage(name: string): Promise<HTMLImageElement> {
-  const cached = decodedImageCache.get(name);
-  if (cached) return cached;
-  const promise = (async () => {
+export function shotToZoomT(shot: Shot): number {
+  return shot === 'closeup' ? 1 : shot === 'near' ? 0.55 : shot === 'two' ? 0.25 : 0;
+}
+
+const decodedImageCache = new Map<string, Promise<ArtImage>>();
+const syncImageCache = new Map<string, ArtImage>();
+
+function preferredMaxSpriteHeight(): number {
+  if (typeof window === 'undefined') return 1536;
+  const dpr = window.devicePixelRatio || 1;
+  const cores = typeof navigator !== 'undefined' ? (navigator.hardwareConcurrency || 8) : 8;
+  // Cap decoded character sheet height to match device display & CPU budget:
+  // 768p on 1x/low-core laptops (-75% VRAM/RAM), 1024p on mid-DPI, 1152p on 2x Retina (-44% RAM, still 1.5x supersampled).
+  if (cores <= 4 || dpr <= 1.15) return 768;
+  if (dpr <= 1.65) return 1024;
+  return 1152;
+}
+
+function loadFallbackHtmlImage(url: string, priority: 'high' | 'low'): Promise<HTMLImageElement> {
+  return (async () => {
     const img = new Image();
     img.decoding = 'async';
     try {
-      (img as HTMLImageElement & { fetchPriority?: string }).fetchPriority = 'high';
+      (img as HTMLImageElement & { fetchPriority?: string }).fetchPriority = priority;
     } catch { /* unsupported browser */ }
-    img.src = base + 'ink-stage/' + name + '.webp';
+    img.src = url;
     await img.decode();
+    return img;
+  })();
+}
+
+function loadDecodedImage(name: string, priority: 'high' | 'low' = 'high'): Promise<ArtImage> {
+  const cached = decodedImageCache.get(name);
+  if (cached) return cached;
+  const url = `${base}ink-stage/${name}.webp?v=${ASSET_REV}`;
+  const promise = (async (): Promise<ArtImage> => {
+    if (typeof fetch === 'function' && typeof createImageBitmap === 'function') {
+      try {
+        const init: RequestInit & { priority?: string } = {};
+        init.priority = priority;
+        const res = await fetch(url, init);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const blob = await res.blob();
+        const raw = await createImageBitmap(blob);
+        const maxH = preferredMaxSpriteHeight();
+        // Downsample oversized 2x source atlases & room plates off the main thread once
+        // to match the device's display DPR & CPU core budget (-44% to -75% RAM/VRAM).
+        if (raw.height > maxH) {
+          try {
+            const resized = await createImageBitmap(raw, {
+              resizeHeight: maxH,
+              resizeQuality: 'high',
+            });
+            raw.close();
+            syncImageCache.set(name, resized);
+            return resized;
+          } catch {
+            // Browser lacks resizeHeight option — keep raw GPU-ready ImageBitmap.
+          }
+        }
+        syncImageCache.set(name, raw);
+        return raw;
+      } catch {
+        /* fallback cleanly to HTMLImageElement decode */
+      }
+    }
+    const img = await loadFallbackHtmlImage(url, priority);
     syncImageCache.set(name, img);
     return img;
   })().catch((err) => {
@@ -27,9 +88,9 @@ function loadDecodedImage(name: string): Promise<HTMLImageElement> {
   return promise;
 }
 
-async function decodeFiles(files: readonly string[]): Promise<Art> {
+async function decodeFiles(files: readonly string[], priority: 'high' | 'low' = 'high'): Promise<Art> {
   return Object.fromEntries(await Promise.all(files.map(async (name) => {
-    const img = await loadDecodedImage(name);
+    const img = await loadDecodedImage(name, priority);
     return [name, img] as const;
   })));
 }
@@ -46,18 +107,40 @@ export function getCachedArtForStaging(stagingId: StagingId): Art | null {
   return out;
 }
 
-export function preloadStagingArt(stagingId: StagingId): void {
-  const files = STAGINGS[stagingId]?.atlases;
-  if (!files) return;
-  for (const name of files) {
-    void loadDecodedImage(name).catch(() => {});
-  }
+export function getCachedBackdropForStaging(stagingId: StagingId): ArtImage | null {
+  const first = STAGINGS[stagingId]?.atlases?.[0];
+  if (!first) return null;
+  return syncImageCache.get(first) ?? null;
 }
 
-export async function loadArtForStaging(stagingId: StagingId): Promise<Art> {
+export function loadBackdropForStaging(
+  stagingId: StagingId,
+  priority: 'high' | 'low' = 'high',
+): Promise<ArtImage | null> {
+  const first = STAGINGS[stagingId]?.atlases?.[0];
+  if (!first) return Promise.resolve(null);
+  const cached = syncImageCache.get(first);
+  if (cached) return Promise.resolve(cached);
+  return loadDecodedImage(first, priority).catch(() => null);
+}
+
+export function preloadStagingArt(stagingId: StagingId, priority: 'high' | 'low' = 'high'): Promise<void> {
+  const files = STAGINGS[stagingId]?.atlases;
+  if (!files || files.length === 0) return Promise.resolve();
+  // Prioritize the compact room backdrop first so progressive first paint happens in <50ms.
+  const [backdrop, ...rest] = files;
+  const jobs: Promise<unknown>[] = [];
+  if (backdrop) jobs.push(loadDecodedImage(backdrop, priority).catch(() => {}));
+  for (const name of rest) {
+    jobs.push(loadDecodedImage(name, priority).catch(() => {}));
+  }
+  return Promise.all(jobs).then(() => {});
+}
+
+export async function loadArtForStaging(stagingId: StagingId, priority: 'high' | 'low' = 'high'): Promise<Art> {
   const sync = getCachedArtForStaging(stagingId);
   if (sync) return sync;
-  return decodeFiles(STAGINGS[stagingId].atlases);
+  return decodeFiles(STAGINGS[stagingId].atlases, priority);
 }
 
 export async function loadArt(room: Room): Promise<Art> {
@@ -114,10 +197,10 @@ export async function loadArt(room: Room): Promise<Art> {
 
 type Pen = CanvasRenderingContext2D;
 
-// Resolution-independent crop helper for 768p-authored coordinates on 2x (1536p) Retina prop sheets.
+// Resolution-independent crop helper for 768p-authored coordinates on Retina prop sheets.
 function drawProp768(
   g: Pen,
-  sheet: HTMLImageElement,
+  sheet: ArtImage,
   sx: number,
   sy: number,
   sw: number,
@@ -129,6 +212,84 @@ function drawProp768(
 ) {
   const r = sheet.height / 768;
   g.drawImage(sheet, sx * r, sy * r, sw * r, sh * r, dx, dy, dw, dh);
+}
+
+// Per-context offscreen backdrop cache so 24fps lip-sync never rescales the full room plate every frame.
+interface PlateCacheEntry {
+  canvas: HTMLCanvasElement;
+  ctx: CanvasRenderingContext2D;
+  key: string;
+  plate: ArtImage;
+}
+const plateCaches = new WeakMap<Pen, PlateCacheEntry>();
+
+function drawCachedRoomPlate(
+  g: Pen,
+  plate: ArtImage,
+  backX: number,
+  backY: number,
+  bgDrawW: number,
+  bgDrawH: number,
+  w: number,
+  h: number,
+  room: Room,
+  applyMoodTint = false,
+): void {
+  if (typeof document === 'undefined' || !g.canvas) {
+    g.drawImage(plate, backX, backY, bgDrawW, bgDrawH);
+    if (applyMoodTint) tintPaperMood(g, w, h, room);
+    return;
+  }
+  const pxW = g.canvas.width || Math.round(w);
+  const pxH = g.canvas.height || Math.round(h);
+  const key = `${pxW}x${pxH}|${Math.round(backX * 2)}|${Math.round(backY * 2)}|${Math.round(bgDrawW * 2)}|${Math.round(bgDrawH * 2)}|${room}|${applyMoodTint ? 1 : 0}`;
+  let entry = plateCaches.get(g);
+  if (entry && entry.plate === plate && entry.key === key) {
+    g.drawImage(entry.canvas, 0, 0, w, h);
+    return;
+  }
+  if (!entry) {
+    const off = document.createElement('canvas');
+    const offCtx = off.getContext('2d', { alpha: false });
+    if (!offCtx) {
+      g.drawImage(plate, backX, backY, bgDrawW, bgDrawH);
+      if (applyMoodTint) tintPaperMood(g, w, h, room);
+      return;
+    }
+    entry = { canvas: off, ctx: offCtx, key: '', plate };
+    plateCaches.set(g, entry);
+  }
+  if (entry.canvas.width !== pxW || entry.canvas.height !== pxH) {
+    entry.canvas.width = pxW;
+    entry.canvas.height = pxH;
+  }
+  const oc = entry.ctx;
+  oc.setTransform(pxW / w, 0, 0, pxH / h, 0, 0);
+  oc.imageSmoothingEnabled = true;
+  oc.imageSmoothingQuality = 'high';
+  oc.drawImage(plate, backX, backY, bgDrawW, bgDrawH);
+  if (applyMoodTint) tintPaperMood(oc, w, h, room);
+  entry.key = key;
+  entry.plate = plate;
+  g.drawImage(entry.canvas, 0, 0, w, h);
+}
+
+/** Instant progressive room-plate preview while character atlases finish decoding. */
+export function paintBackdropPreview(
+  g: Pen,
+  plate: ArtImage,
+  w: number,
+  h: number,
+  room: Room,
+): void {
+  if (!plate || plate.width <= 0 || plate.height <= 0 || w <= 0 || h <= 0) return;
+  const cover = Math.max(w / plate.width, h / plate.height);
+  const dw = plate.width * cover;
+  const dh = plate.height * cover;
+  const dx = (w - dw) * 0.5;
+  const dy = (h - dh) * 0.5;
+  drawCachedRoomPlate(g, plate, dx, dy, dw, dh, w, h, room, true);
+  paintScreenPaperGrain(g, w, h);
 }
 
 // Cached 1:1 screen-space cold-press paper grain tile so paper tooth never scales or blurs on camera cuts.
@@ -198,21 +359,29 @@ function groundAnchor(g: Pen, x: number, y: number, width: number) {
   g.restore();
 }
 
+const steamPaths: readonly string[] = [
+  'M-2 -4 C5 -14 -9 -20 -2 -30',
+  'M0 -7 C-6 -18 6 -22 -1 -33',
+  'M2 -11 C-5 -24 4 -26 0 -38',
+  'M0 -16 Q5 -24 -1 -35',
+];
+const steamPathCache: Array<Path2D | null> = [null, null, null, null];
+
 function steam(g: Pen, x: number, y: number, scale: number, step: number) {
-  const shapes = [
-    'M-2 -4 C5 -14 -9 -20 -2 -30',
-    'M0 -7 C-6 -18 6 -22 -1 -33',
-    'M2 -11 C-5 -24 4 -26 0 -38',
-    'M0 -16 Q5 -24 -1 -35',
-  ];
+  const idx = ((step % 4) + 4) % 4;
+  let path = steamPathCache[idx];
+  if (!path && typeof Path2D !== 'undefined') {
+    path = new Path2D(steamPaths[idx]!);
+    steamPathCache[idx] = path;
+  }
   g.save();
   g.translate(x, y);
   g.scale(scale, scale);
   g.lineWidth = 1.8;
   g.lineCap = 'round';
   g.strokeStyle = '#5a504b';
-  g.globalAlpha = [.28, .38, .24, .14][step % 4]!;
-  g.stroke(new Path2D(shapes[step % 4]!));
+  g.globalAlpha = [.28, .38, .24, .14][idx]!;
+  if (path) g.stroke(path);
   g.restore();
 }
 
@@ -741,6 +910,7 @@ export function paint(
   mouthM = 'sil',
   splitCall?: SplitCallConfig,
   turnNum = 1,
+  cam?: CameraState,
 ): { left: number; mid?: number; right: number; top: number } {
   const lift = room === 'lift';
   const street = room === 'street' || room === 'street_evening';
@@ -790,6 +960,9 @@ export function paint(
   const wide = beat.shot === 'wide';
   const near = beat.shot === 'near';
   const closeup = beat.shot === 'closeup';
+  const zt = cam ? Math.max(0, Math.min(1, cam.zoomT)) : shotToZoomT(beat.shot);
+  const panSign = cam ? Math.max(-1, Math.min(1, cam.pan)) : (leftSpeaking ? 1 : -1);
+  const panStrength = cam ? Math.max(0, (zt - 0.55) / 0.45) : (closeup ? 1 : 0);
 
   const safe = caption === null
     ? h * (wide ? .185 : .145)
@@ -805,7 +978,7 @@ export function paint(
   if (splitCallRoom) {
     const isVideo = room === 'video_split';
     const narrow = w < 560;
-    const resolveBg = (cfg: SplitPanelConfig | undefined, sideIdx: 0 | 1): { name: string; img: HTMLImageElement } => {
+    const resolveBg = (cfg: SplitPanelConfig | undefined, sideIdx: 0 | 1): { name: string; img: ArtImage } => {
       const requested = cfg?.bg;
       if (requested && art[requested]) return { name: requested, img: art[requested]! };
       const order = sideIdx === 0
@@ -895,7 +1068,7 @@ export function paint(
 
     const drawHalf = (
       sideIdx: 0 | 1,
-      bgInfo: { name: string; img: HTMLImageElement },
+      bgInfo: { name: string; img: ArtImage },
       cfg: SplitPanelConfig | undefined,
       pose: Beat['left'],
       eyes: Beat['eyesL'],
@@ -1111,8 +1284,8 @@ export function paint(
   if (bothSeated) {
     const narrow = w < 560;
     const wideSeatH = Math.min(full * 0.98, w * (narrow ? 0.66 : 0.85));
-    const actorZoom = wide ? 1.0 : closeup ? 1.44 : near ? 1.24 : 1.10;
-    const bgParallax = wide ? 1.0 : closeup ? 1.12 : near ? 1.06 : 1.025;
+    const actorZoom = cam ? 1.0 + zt * 0.44 : (wide ? 1.0 : closeup ? 1.44 : near ? 1.24 : 1.10);
+    const bgParallax = cam ? 1.0 + zt * 0.12 : (wide ? 1.0 : closeup ? 1.12 : near ? 1.06 : 1.025);
 
     const seatH = Math.min(wideSeatH * actorZoom, w * (narrow ? (closeup ? 0.88 : 0.76) : (closeup ? 1.22 : 1.02)));
     const baseY = wide
@@ -1131,10 +1304,9 @@ export function paint(
     // Anchor background ground line subtly behind the foreground actors so planes separate naturally
     const bgAnchorY = wide ? baseY : ground + (baseY - ground) * (closeup ? 0.18 : 0.25);
     const backY = Math.min(0, Math.max(h - bgDrawH, bgAnchorY - bgDrawH * horizonFrac));
-    const speakerPan = closeup && !narrow ? (leftSpeaking ? w * 0.025 : -w * 0.025) : 0;
+    const speakerPan = !narrow ? panSign * panStrength * w * 0.025 : 0;
     const backX = (w - bgDrawW) * .5 + speakerPan * 0.35;
-    g.drawImage(plate, backX, backY, bgDrawW, bgDrawH);
-    tintPaperMood(g, w, h, room);
+    drawCachedRoomPlate(g, plate, backX, backY, bgDrawW, bgDrawH, w, h, room, true);
 
     const lh = seatH * (room === 'lunch' ? 0.99 : wideWorkTable || room === 'dinner' || room === 'coffee' || room === 'diner' || room === 'apartment_table' || room === 'patio_table' ? 1.0 : 0.98);
     const rh = seatH * (room === 'iced' ? 1.02 : wideWorkTable || room === 'dinner' || room === 'coffee' || room === 'diner' || room === 'apartment_table' || room === 'patio_table' ? 1.0 : room === 'grocery' ? 0.99 : 0.97);
@@ -1182,8 +1354,8 @@ export function paint(
   if (deskMixed) {
     const narrow = w < 560;
     const wideSize = Math.min(full, w * (narrow ? 0.78 : 0.96));
-    const actorZoom = wide ? 1.0 : closeup ? 1.44 : near ? 1.24 : 1.10;
-    const bgParallax = wide ? 1.0 : closeup ? 1.12 : near ? 1.06 : 1.025;
+    const actorZoom = cam ? 1.0 + zt * 0.44 : (wide ? 1.0 : closeup ? 1.44 : near ? 1.24 : 1.10);
+    const bgParallax = cam ? 1.0 + zt * 0.12 : (wide ? 1.0 : closeup ? 1.12 : near ? 1.06 : 1.025);
     const size = Math.min(wideSize * actorZoom, w * (narrow ? (closeup ? 0.96 : 0.88) : (closeup ? 1.24 : 1.06)));
     const baseY = wide
       ? Math.min(ground, safe + size)
@@ -1198,9 +1370,9 @@ export function paint(
     const bgDrawH = plate.height * bgScale;
     const bgAnchorY = wide ? baseY : ground + (baseY - ground) * (closeup ? 0.18 : 0.25);
     const backY = Math.min(0, Math.max(h - bgDrawH, bgAnchorY - bgDrawH * horizonFrac));
-    const speakerPan = closeup && !narrow ? (leftSpeaking ? w * 0.024 : -w * 0.024) : 0;
+    const speakerPan = !narrow ? panSign * panStrength * w * 0.024 : 0;
     const backX = (w - bgDrawW) * .5 + speakerPan * 0.35;
-    g.drawImage(plate, backX, backY, bgDrawW, bgDrawH);
+    drawCachedRoomPlate(g, plate, backX, backY, bgDrawW, bgDrawH, w, h, room, false);
 
     // Authentic asymmetric eye height: seated Hannah ~0.82x vs full-height standing Kenji ~1.00x!
     const lh = size * 0.82;
@@ -1235,8 +1407,8 @@ export function paint(
   if (deskRightMixed) {
     const narrow = w < 560;
     const wideSize = Math.min(full, w * (narrow ? 0.78 : 0.96));
-    const actorZoom = wide ? 1.0 : closeup ? 1.44 : near ? 1.24 : 1.10;
-    const bgParallax = wide ? 1.0 : closeup ? 1.12 : near ? 1.06 : 1.025;
+    const actorZoom = cam ? 1.0 + zt * 0.44 : (wide ? 1.0 : closeup ? 1.44 : near ? 1.24 : 1.10);
+    const bgParallax = cam ? 1.0 + zt * 0.12 : (wide ? 1.0 : closeup ? 1.12 : near ? 1.06 : 1.025);
     const size = Math.min(wideSize * actorZoom, w * (narrow ? (closeup ? 0.96 : 0.88) : (closeup ? 1.24 : 1.06)));
     const baseY = wide
       ? Math.min(ground, safe + size)
@@ -1251,9 +1423,9 @@ export function paint(
     const bgDrawH = plate.height * bgScale;
     const bgAnchorY = wide ? baseY : ground + (baseY - ground) * (closeup ? 0.18 : 0.25);
     const backY = Math.min(0, Math.max(h - bgDrawH, bgAnchorY - bgDrawH * horizonFrac));
-    const speakerPan = closeup && !narrow ? (leftSpeaking ? w * 0.024 : -w * 0.024) : 0;
+    const speakerPan = !narrow ? panSign * panStrength * w * 0.024 : 0;
     const backX = (w - bgDrawW) * .5 + speakerPan * 0.35;
-    g.drawImage(plate, backX, backY, bgDrawW, bgDrawH);
+    drawCachedRoomPlate(g, plate, backX, backY, bgDrawW, bgDrawH, w, h, room, false);
 
     // Authentic asymmetric eye height: standing Jake ~1.00x on left vs seated Rohan ~0.82x on right!
     const lh = size * 1.00;
@@ -1299,8 +1471,8 @@ export function paint(
   if (cafeMixed) {
     const narrow = w < 560;
     const wideSize = Math.min(full, w * (narrow ? 0.78 : 0.96));
-    const actorZoom = wide ? 1.0 : closeup ? 1.44 : near ? 1.24 : 1.10;
-    const bgParallax = wide ? 1.0 : closeup ? 1.12 : near ? 1.06 : 1.025;
+    const actorZoom = cam ? 1.0 + zt * 0.44 : (wide ? 1.0 : closeup ? 1.44 : near ? 1.24 : 1.10);
+    const bgParallax = cam ? 1.0 + zt * 0.12 : (wide ? 1.0 : closeup ? 1.12 : near ? 1.06 : 1.025);
     const size = Math.min(wideSize * actorZoom, w * (narrow ? (closeup ? 0.96 : 0.88) : (closeup ? 1.24 : 1.06)));
     const baseY = wide
       ? Math.min(ground, safe + size)
@@ -1315,9 +1487,9 @@ export function paint(
     const bgDrawH = plate.height * bgScale;
     const bgAnchorY = wide ? baseY : ground + (baseY - ground) * (closeup ? 0.18 : 0.25);
     const backY = Math.min(0, Math.max(h - bgDrawH, bgAnchorY - bgDrawH * horizonFrac));
-    const speakerPan = closeup && !narrow ? (leftSpeaking ? w * 0.024 : -w * 0.024) : 0;
+    const speakerPan = !narrow ? panSign * panStrength * w * 0.024 : 0;
     const backX = (w - bgDrawW) * .5 + speakerPan * 0.35;
-    g.drawImage(plate, backX, backY, bgDrawW, bgDrawH);
+    drawCachedRoomPlate(g, plate, backX, backY, bgDrawW, bgDrawH, w, h, room, false);
 
     // Authentic asymmetric eye height: seated Maya ~0.82x vs full-height standing Wei ~0.99x!
     const lh = size * 0.82;
@@ -1370,8 +1542,8 @@ export function paint(
     const hasTable = bistroServerL || bistroServerR;
     const narrow = w < 560;
     const wideSize = Math.min(full, w * (narrow ? 0.78 : 0.96));
-    const actorZoom = wide ? 1.0 : closeup ? 1.44 : near ? 1.24 : 1.10;
-    const bgParallax = wide ? 1.0 : closeup ? 1.12 : near ? 1.06 : 1.025;
+    const actorZoom = cam ? 1.0 + zt * 0.44 : (wide ? 1.0 : closeup ? 1.44 : near ? 1.24 : 1.10);
+    const bgParallax = cam ? 1.0 + zt * 0.12 : (wide ? 1.0 : closeup ? 1.12 : near ? 1.06 : 1.025);
     const size = Math.min(wideSize * actorZoom, w * (narrow ? (closeup ? 0.96 : 0.88) : (closeup ? 1.24 : 1.06)));
     const baseY = wide
       ? Math.min(ground, safe + size)
@@ -1386,9 +1558,9 @@ export function paint(
     const bgDrawH = plate.height * bgScale;
     const bgAnchorY = wide ? baseY : ground + (baseY - ground) * (closeup ? 0.18 : 0.25);
     const backY = Math.min(0, Math.max(h - bgDrawH, bgAnchorY - bgDrawH * horizonFrac));
-    const speakerPan = closeup && !narrow ? (leftSpeaking ? w * 0.024 : -w * 0.024) : 0;
+    const speakerPan = !narrow ? panSign * panStrength * w * 0.024 : 0;
     const backX = (w - bgDrawW) * .5 + speakerPan * 0.35;
-    g.drawImage(plate, backX, backY, bgDrawW, bgDrawH);
+    drawCachedRoomPlate(g, plate, backX, backY, bgDrawW, bgDrawH, w, h, room, false);
 
     const lh = size * (standingLeft ? 0.99 : 0.82);
     const rh = size * (standingLeft ? 0.82 : 0.99);
@@ -1448,14 +1620,16 @@ export function paint(
   const hasMid = Boolean(beat.mid);
   const narrow = w < 560;
   const wideSize = Math.min(full, w * (hasMid ? (narrow ? 0.78 : 0.94) : 1.02));
-  const actorZoom = wide
-    ? 1.0
-    : closeup
-      ? (hasMid ? 1.38 : 1.54)
-      : near
-        ? (hasMid ? 1.18 : 1.28)
-        : (hasMid ? 1.07 : 1.11);
-  const bgParallax = wide ? 1.0 : closeup ? 1.13 : near ? 1.07 : 1.03;
+  const actorZoom = cam
+    ? 1.0 + zt * (hasMid ? 0.38 : 0.54)
+    : wide
+      ? 1.0
+      : closeup
+        ? (hasMid ? 1.38 : 1.54)
+        : near
+          ? (hasMid ? 1.18 : 1.28)
+          : (hasMid ? 1.07 : 1.11);
+  const bgParallax = cam ? 1.0 + zt * 0.13 : (wide ? 1.0 : closeup ? 1.13 : near ? 1.07 : 1.03);
 
   const size = Math.min(
     wideSize * actorZoom,
@@ -1472,11 +1646,13 @@ export function paint(
   const bgDrawH = plate.height * bgScale;
   const bgAnchorY = (safe + wideSize) + (baseY - (safe + wideSize)) * (closeup ? 0.16 : 0.25);
   const backY = Math.min(0, Math.max(h - bgDrawH, bgAnchorY - bgDrawH * horizonFrac));
-  const speakerPan = closeup && !narrow && !hasMid ? (leftSpeaking ? w * 0.028 : -w * 0.028) : 0;
+  const speakerPan = !narrow && !hasMid ? panSign * panStrength * w * 0.028 : 0;
   const backX = (w - bgDrawW) * .5 + speakerPan * 0.35;
-  g.drawImage(plate, backX, backY, bgDrawW, bgDrawH);
-  if (room === 'lobby_rain') paintLobbyDoorRain(g, backX, backY, bgDrawW, bgDrawH, step);
-  tintPaperMood(g, w, h, room);
+  drawCachedRoomPlate(g, plate, backX, backY, bgDrawW, bgDrawH, w, h, room, room !== 'lobby_rain');
+  if (room === 'lobby_rain') {
+    paintLobbyDoorRain(g, backX, backY, bgDrawW, bgDrawH, step);
+    tintPaperMood(g, w, h, room);
+  }
   if (lift && beat.liftArriving) paintLiftArrivalGlow(g, backX, backY, bgDrawW, bgDrawH);
   if (room === 'cafe' || soloSeated) steam(g, backX + (1095 / 1672) * bgDrawW, backY + (412 / 941) * bgDrawH, 1.35 * (bgDrawH / 941), step);
   if (breakroom) steam(g, backX + 0.064 * bgDrawW, backY + 0.56 * bgDrawH, 1.05 * (bgDrawH / 941), step);
@@ -1591,10 +1767,12 @@ export function paintRehearsalPartner(
   // 1. Paint room backdrop (cover-fit with subtle close-up parallax zoom)
   const roomKey = spec?.atlases?.[0];
   const plate = roomKey ? art[roomKey] : undefined;
-  if (plate && plate.naturalWidth > 0 && plate.naturalHeight > 0) {
-    const scale = Math.max(w / plate.naturalWidth, h / plate.naturalHeight) * (split ? 1.12 : 1.08);
-    const dw = plate.naturalWidth * scale;
-    const dh = plate.naturalHeight * scale;
+  const plateW = plate ? ('naturalWidth' in plate ? plate.naturalWidth : plate.width) : 0;
+  const plateH = plate ? ('naturalHeight' in plate ? plate.naturalHeight : plate.height) : 0;
+  if (plate && plateW > 0 && plateH > 0) {
+    const scale = Math.max(w / plateW, h / plateH) * (split ? 1.12 : 1.08);
+    const dw = plateW * scale;
+    const dh = plateH * scale;
     const dx = (w - dw) * 0.5;
     const dy = (h - dh) * 0.38;
     g.drawImage(plate, dx, dy, dw, dh);

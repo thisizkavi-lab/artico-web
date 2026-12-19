@@ -126,12 +126,24 @@ export interface DecodedClipEnvelope {
   voiceEndSec: number;
 }
 
+export interface ExternalSpeechClock {
+  getSync: (includeEnergy: boolean) => LiveSpeechSyncSnapshot | null;
+  stop: () => void;
+  getPosition: (recordingId: string) => number;
+}
+
 let profiles: SpeakerProfile[] = [];
 let activeToken = 0;
 let activeTimer: number | null = null;
 let activeAudio: HTMLAudioElement | null = null;
 let activeAudioUrl: string | undefined;
 let activeAudioPlaying = false;
+let externalSpeechClock: ExternalSpeechClock | null = null;
+let stoppingExternalClock = false;
+
+export function registerExternalSpeechClock(clock: ExternalSpeechClock | null): void {
+  externalSpeechClock = clock;
+}
 const decodedEnvelopes = new Map<string, DecodedClipEnvelope>();
 const pendingEnvelopeUrls = new Set<string>();
 const MAX_ENVELOPES = 40;
@@ -240,6 +252,89 @@ function sampleAnalyserEnergy(): number | null {
   }
 }
 
+function computeDecodedEnvelope(audioBuf: AudioBuffer): DecodedClipEnvelope {
+  const sr = audioBuf.sampleRate || 22050;
+  const pcm = audioBuf.getChannelData(0);
+  const binHz = 48;
+  const hop = Math.max(64, Math.floor(sr / binHz));
+  const n = Math.max(1, Math.floor(pcm.length / hop));
+  const rms = new Float32Array(n);
+  const zcr = new Float32Array(n);
+  const voicedList: number[] = [];
+
+  for (let i = 0; i < n; i++) {
+    const start = i * hop;
+    const end = start + hop;
+    let sumSq = 0;
+    let crossings = 0;
+    let prevNeg = pcm[start]! < 0;
+    for (let j = start; j < end; j++) {
+      const s = pcm[j]!;
+      sumSq += s * s;
+      const neg = s < 0;
+      if (neg !== prevNeg) {
+        crossings++;
+        prevNeg = neg;
+      }
+    }
+    const r = Math.sqrt(sumSq / hop);
+    rms[i] = r;
+    if (r > 0.008) voicedList.push(r);
+    const zcRate = crossings / hop;
+    zcr[i] = Math.max(0, Math.min(1, (zcRate - 0.09) / 0.28));
+  }
+
+  voicedList.sort((a, b) => a - b);
+  const p92 =
+    voicedList.length > 4
+      ? voicedList[Math.min(voicedList.length - 1, Math.floor(voicedList.length * 0.92))]!
+      : 0.08;
+  const gate = Math.max(0.007, p92 * 0.08);
+  const denom = Math.max(0.02, p92 - gate);
+
+  const norm = new Float32Array(n);
+  let firstActive = -1;
+  let lastActive = -1;
+  for (let i = 0; i < n; i++) {
+    const v = Math.max(0, Math.min(1, (rms[i]! - gate) / denom));
+    norm[i] = v;
+    if (v > 0.085) {
+      if (firstActive < 0) firstActive = i;
+      lastActive = i;
+    }
+  }
+
+  const valley = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    let nearPeak = 0.12;
+    const k0 = Math.max(0, i - 4);
+    const k1 = Math.min(n - 1, i + 4);
+    for (let k = k0; k <= k1; k++) {
+      if (norm[k]! > nearPeak) nearPeak = norm[k]!;
+    }
+    valley[i] = norm[i]! / nearPeak;
+  }
+
+  return {
+    norm,
+    zcr,
+    valley,
+    binHz,
+    voiceStartSec: firstActive >= 0 ? firstActive / binHz : 0,
+    voiceEndSec: lastActive >= 0 ? (lastActive + 1) / binHz : n / binHz,
+  };
+}
+
+/** Reuse an already-decoded Web Audio buffer for lip-sync without fetching the MP3 a second time. */
+export function registerDecodedEnvelopeFromBuffer(url: string, audioBuf: AudioBuffer): void {
+  if (!url || decodedEnvelopes.has(url)) return;
+  if (decodedEnvelopes.size >= MAX_ENVELOPES) {
+    const oldest = decodedEnvelopes.keys().next().value;
+    if (oldest) decodedEnvelopes.delete(oldest);
+  }
+  decodedEnvelopes.set(url, computeDecodedEnvelope(audioBuf));
+}
+
 export function ensureDecodedEnvelope(url: string): void {
   if (
     !url ||
@@ -264,80 +359,7 @@ export function ensureDecodedEnvelope(url: string): void {
       return ctx.decodeAudioData(buf);
     })
     .then((audioBuf) => {
-      const sr = audioBuf.sampleRate || 22050;
-      const pcm = audioBuf.getChannelData(0);
-      const binHz = 48;
-      const hop = Math.max(64, Math.floor(sr / binHz));
-      const n = Math.max(1, Math.floor(pcm.length / hop));
-      const rms = new Float32Array(n);
-      const zcr = new Float32Array(n);
-      const voicedList: number[] = [];
-
-      for (let i = 0; i < n; i++) {
-        const start = i * hop;
-        const end = start + hop;
-        let sumSq = 0;
-        let crossings = 0;
-        let prevNeg = pcm[start]! < 0;
-        for (let j = start; j < end; j++) {
-          const s = pcm[j]!;
-          sumSq += s * s;
-          const neg = s < 0;
-          if (neg !== prevNeg) {
-            crossings++;
-            prevNeg = neg;
-          }
-        }
-        const r = Math.sqrt(sumSq / hop);
-        rms[i] = r;
-        if (r > 0.008) voicedList.push(r);
-        const zcRate = crossings / hop;
-        zcr[i] = Math.max(0, Math.min(1, (zcRate - 0.09) / 0.28));
-      }
-
-      voicedList.sort((a, b) => a - b);
-      const p92 =
-        voicedList.length > 4
-          ? voicedList[Math.min(voicedList.length - 1, Math.floor(voicedList.length * 0.92))]!
-          : 0.08;
-      const gate = Math.max(0.007, p92 * 0.08);
-      const denom = Math.max(0.02, p92 - gate);
-
-      const norm = new Float32Array(n);
-      let firstActive = -1;
-      let lastActive = -1;
-      for (let i = 0; i < n; i++) {
-        const v = Math.max(0, Math.min(1, (rms[i]! - gate) / denom));
-        norm[i] = v;
-        if (v > 0.085) {
-          if (firstActive < 0) firstActive = i;
-          lastActive = i;
-        }
-      }
-
-      const valley = new Float32Array(n);
-      for (let i = 0; i < n; i++) {
-        let nearPeak = 0.12;
-        const k0 = Math.max(0, i - 4);
-        const k1 = Math.min(n - 1, i + 4);
-        for (let k = k0; k <= k1; k++) {
-          if (norm[k]! > nearPeak) nearPeak = norm[k]!;
-        }
-        valley[i] = norm[i]! / nearPeak;
-      }
-
-      if (decodedEnvelopes.size >= MAX_ENVELOPES) {
-        const oldest = decodedEnvelopes.keys().next().value;
-        if (oldest) decodedEnvelopes.delete(oldest);
-      }
-      decodedEnvelopes.set(url, {
-        norm,
-        zcr,
-        valley,
-        binHz,
-        voiceStartSec: firstActive >= 0 ? firstActive / binHz : 0,
-        voiceEndSec: lastActive >= 0 ? (lastActive + 1) / binHz : n / binHz,
-      });
+      registerDecodedEnvelopeFromBuffer(url, audioBuf);
     })
     .catch(() => {})
     .finally(() => {
@@ -393,6 +415,10 @@ export function sampleDecodedEnvelopeAt(
  * requestAnimationFrame loops (both Stage3DWorld lip-sync and PhrasesInActionPlayer).
  */
 export function getLiveSpeechSync(includeEnergy = true): LiveSpeechSyncSnapshot {
+  if (externalSpeechClock !== null) {
+    const ext = externalSpeechClock.getSync(includeEnergy);
+    if (ext) return ext;
+  }
   if (activeAudio !== null) {
     const dur = activeAudio.duration;
     const cur = activeAudio.currentTime;
@@ -546,6 +572,14 @@ function detachRecording(audio: HTMLAudioElement): void {
 }
 
 function clearPendingAsync(): void {
+  if (externalSpeechClock !== null && !stoppingExternalClock) {
+    stoppingExternalClock = true;
+    try {
+      externalSpeechClock.stop();
+    } finally {
+      stoppingExternalClock = false;
+    }
+  }
   if (activeTimer !== null && typeof window !== 'undefined') {
     window.clearTimeout(activeTimer);
     activeTimer = null;
@@ -783,6 +817,10 @@ function playRecording(url: string, token: number, opts: SpeakOptions, retry = t
 }
 
 export function recordedSpeechPosition(recordingId: string): number {
+  if (externalSpeechClock !== null) {
+    const extPos = externalSpeechClock.getPosition(recordingId);
+    if (extPos > 0) return extPos;
+  }
   return activeRecordingId === recordingId ? activeAudio?.currentTime ?? 0 : 0;
 }
 

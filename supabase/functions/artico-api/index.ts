@@ -18,6 +18,18 @@ let configCache: { map: Record<string, string>; until: number } | null = null;
 let inkTimingsCache: { data: Record<string, unknown>; until: number } | null = null;
 const offsetCache = new Map<string, { data: Record<string, [number, number]>; until: number }>();
 const packUrlCache = new Map<string, { url: string; until: number }>();
+const audioIndexCache = new Map<
+  string,
+  {
+    data: {
+      schema?: number;
+      complete?: boolean;
+      clips?: Record<string, [string, string, number]>;
+      scenes?: Record<string, { lines?: string[]; [k: string]: unknown }>;
+    };
+    until: number;
+  }
+>();
 
 async function getConfig(): Promise<Record<string, string>> {
   const now = Date.now();
@@ -326,6 +338,21 @@ async function getPackOffsets(group: string): Promise<Record<string, [number, nu
   return data;
 }
 
+async function getAudioIndex(group: string) {
+  const now = Date.now();
+  const cached = audioIndexCache.get(group);
+  if (cached && cached.until > now) return cached.data;
+  const data = await downloadPrivateJson<{
+    schema?: number;
+    complete?: boolean;
+    clips?: Record<string, [string, string, number]>;
+    scenes?: Record<string, { lines?: string[]; [k: string]: unknown }>;
+  }>(`audio/index/${group}.json`);
+  if (!data) return null;
+  audioIndexCache.set(group, { data, until: now + 600_000 });
+  return data;
+}
+
 Deno.serve(async (req: Request) => {
   try {
     const url = new URL(req.url);
@@ -551,6 +578,7 @@ Deno.serve(async (req: Request) => {
       inkTimingsCache = null;
       offsetCache.clear();
       packUrlCache.clear();
+      audioIndexCache.clear();
       configCache = null;
       return json(200, { ok: true });
     }
@@ -857,7 +885,7 @@ Deno.serve(async (req: Request) => {
       if (audioIdxMatch) {
         const group = audioIdxMatch[1];
         if (!hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
-        const idx = await downloadPrivateJson(`audio/index/${group}.json`);
+        const idx = await getAudioIndex(group);
         if (!idx) return json(404, { error: "index_not_found" });
         return json(200, idx);
       }
@@ -882,6 +910,75 @@ Deno.serve(async (req: Request) => {
       const user = await requireUser(req);
       if (!user) return json(401, { error: "sign_in_required" });
       const ents = await getActiveEntitlements(user.id);
+
+      // One-shot packed scene bundle: fetches all turns of a conversation in a single
+      // entitlement-checked binary response ([u32be headerLen][UTF-8 JSON header][raw MP3 slices])
+      // so the Web Audio seamless scene player stitches turns with zero per-turn network hops.
+      const sceneMatch = /^\/media\/scene\/(lesson-\d{3})\/(l\d+-conv-\d+)$/.exec(route);
+      if (sceneMatch) {
+        if (!hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
+        const [, group, sceneId] = sceneMatch;
+        const [idx, offsets, packUrl] = await Promise.all([
+          getAudioIndex(group),
+          getPackOffsets(group),
+          getPackSignedUrl(group),
+        ]);
+        const lines = idx?.scenes?.[sceneId]?.lines;
+        if (!idx?.clips || !Array.isArray(lines) || lines.length === 0 || !offsets || !packUrl) {
+          return json(404, { error: "scene_not_found" });
+        }
+        const entries: Array<{ id: string; asset: string; seconds: number; span: [number, number] }> = [];
+        for (const turnId of lines) {
+          const clip = idx.clips[turnId];
+          if (!Array.isArray(clip)) continue;
+          const [, asset, seconds] = clip;
+          const span = typeof asset === "string" ? offsets[asset] : undefined;
+          if (!span) continue;
+          entries.push({ id: turnId, asset, seconds: Number(seconds) || 0, span });
+        }
+        if (entries.length === 0) return json(404, { error: "scene_clips_not_found" });
+
+        const slices = await Promise.all(
+          entries.map(async (item) => {
+            const [offset, length] = item.span;
+            const rangeRes = await fetch(packUrl, {
+              headers: { Range: `bytes=${offset}-${offset + length - 1}` },
+            });
+            if (!rangeRes.ok && rangeRes.status !== 206) {
+              throw Object.assign(new Error("storage_read_failed"), { status: 502 });
+            }
+            return new Uint8Array(await rangeRes.arrayBuffer());
+          }),
+        );
+
+        const headerMeta = {
+          turns: entries.map((item, i) => ({
+            id: item.id,
+            asset: item.asset,
+            seconds: item.seconds,
+            byteLength: slices[i]!.byteLength,
+          })),
+        };
+        const headerBytes = new TextEncoder().encode(JSON.stringify(headerMeta));
+        const totalAudioBytes = slices.reduce((sum, s) => sum + s.byteLength, 0);
+        const out = new Uint8Array(4 + headerBytes.byteLength + totalAudioBytes);
+        new DataView(out.buffer).setUint32(0, headerBytes.byteLength, false);
+        out.set(headerBytes, 4);
+        let cursor = 4 + headerBytes.byteLength;
+        for (const s of slices) {
+          out.set(s, cursor);
+          cursor += s.byteLength;
+        }
+        return new Response(out, {
+          status: 200,
+          headers: {
+            "Content-Type": "application/octet-stream",
+            "Content-Length": String(out.byteLength),
+            "Cache-Control": "private, max-age=3600",
+            "X-Content-Type-Options": "nosniff",
+          },
+        });
+      }
 
       // Byte-range stream for packed Social Fluency & Vocabulary MP3s
       const clipMatch = /^\/media\/clip\/((?:lesson-\d{3}|vocab-\d{2}))\/clips\/([a-f0-9]{2})\/([a-f0-9]{24}-[a-f0-9]{12}\.mp3)$/.exec(route);

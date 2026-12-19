@@ -773,7 +773,45 @@
                 "ne": "मलाई पनि काम लगाऊ न, के काटिदिऊँ, के चलाइदिऊँ?",
                 "zh": "快给我派点活，有什么需要切或者搅的？",
                 "ko": "나도 뭐 좀 시켜 줘! 뭘 썰거나 저으면 돼?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Put me to work",
+                  "color": "blue",
+                  "note": {
+                    "en": "Playful, eager way to volunteer to help out instead of just standing around.",
+                    "ja": "「何でも手伝うから使って！」と、気さくにやる気を見せる楽しい言い方です。",
+                    "ne": "बसेर हेर्नुभन्दा 'मलाई काम लगाऊ न' भनी रमाइलो र उत्साही ढंगले मद्दत प्रस्ताव गर्ने तरिका हो।",
+                    "zh": "俏皮又积极地主动请缨，意思是“别客气，尽管使唤我”。",
+                    "ko": "'나한테 일 좀 시켜 줘!'라며 유쾌하고 적극적으로 돕겠다고 나서는 표현이에요."
+                  },
+                  "example": "I arrived early, so put me to work setting tables!",
+                  "exampleMeaning": {
+                    "ja": "早く着いたから、テーブルセッティングでも何でも手伝わせて！",
+                    "ne": "म छिट्टै आइपुगेँ, त्यसैले टेबल मिलाउन मलाई काम लगाऊ न!",
+                    "zh": "我来得早，安排我去摆桌子吧！",
+                    "ko": "일찍 도착했으니까 테이블 세팅이라도 나한테 시켜 줘!"
+                  }
+                },
+                {
+                  "phrase": "chop or stir",
+                  "color": "amber",
+                  "note": {
+                    "en": "Two quick kitchen verbs showing you are happy to tackle basic prep tasks.",
+                    "ja": "「切ったり混ぜたり」と、下ごしらえの基本作業ならお任せあれという気軽な表現です。",
+                    "ne": "काट्ने वा चलाउने जस्ता भान्साका साधारण तयारी काममा सघाउन तयार छु भन्ने जनाउँछ।",
+                    "zh": "列举“切菜还是搅拌”这类基础活儿，表示自己什么小忙都能帮。",
+                    "ko": "재료 썰기나 젓기처럼 기본적인 요리 보조는 뭐든 할 수 있다는 가벼운 말이에요."
+                  },
+                  "example": "Just hand me an apron and let me chop or stir.",
+                  "exampleMeaning": {
+                    "ja": "エプロンを貸してくれれば、切ったり混ぜたり何でもやるよ。",
+                    "ne": "मलाई एप्रोन मात्र देऊ अनि काट्न वा चलाउन देऊ।",
+                    "zh": "给我条围裙就行，切菜还是搅拌我都行。",
+                    "ko": "앞치마만 하나 주면 썰기든 젓기든 내가 할게."
+                  }
+                }
+              ]
             },
             {
               "id": "l29-c1-t2",
@@ -793,7 +831,63 @@
                 "ne": "धन्यवाद! त्यो भेडे खुर्सानी काटिदिन सक्छौ भने सिंक छेउको चपिङ बोर्ड लेऊ न।",
                 "zh": "谢谢！能帮忙把那些彩椒切了吗？菜板就在水槽旁边。",
                 "ko": "고마워요! 저 파프리카 좀 썰어 주실 수 있으면 싱크대 옆에 있는 도마 쓰시면 돼요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "If you can",
+                  "color": "blue",
+                  "note": {
+                    "en": "Gentle opener for asking someone to handle a task without sounding demanding.",
+                    "ja": "「もしできたら〜してもらえると助かる」と、やわらかくお願いを切り出す表現です。",
+                    "ne": "'तिमीले सक्छौ भने' भन्दै नरम र विनम्र तरिकाले काम अह्राउने सुरुवात हो।",
+                    "zh": "温和地开启请求，相当于“如果方便的话你能……”。",
+                    "ko": "부담을 주지 않고 '혹시 가능하면 ~해 줄 수 있어?'라고 부드럽게 부탁할 때 써요."
+                  },
+                  "example": "If you can pick up milk, I'll make pancakes.",
+                  "exampleMeaning": {
+                    "ja": "もし牛乳を買ってきてくれたら、パンケーキを作るよ。",
+                    "ne": "तिमीले दूध ल्याइदिन सक्छौ भने म प्यानकेक बनाउँछु।",
+                    "zh": "你要是能顺便买盒牛奶，我就做煎饼。",
+                    "ko": "우유 좀 사 올 수 있으면 내가 팬케이크 구워 줄게."
+                  }
+                },
+                {
+                  "phrase": "grab the cutting board",
+                  "color": "amber",
+                  "note": {
+                    "en": "Casual kitchen instruction using grab to mean pick up the chopping board.",
+                    "ja": "「まな板を取ってね」と、料理中の気さくな指示にぴったりのフレーズです。",
+                    "ne": "चपिङ बोर्ड लिनुहोस् भन्नको लागि भान्सामा प्रयोग हुने सहज निर्देशन हो।",
+                    "zh": "厨房里很随口的说法，意思就是“拿一下砧板”。",
+                    "ko": "요리할 때 가볍게 '도마 좀 집어 와'라고 말할 때 딱 맞는 표현이에요."
+                  },
+                  "example": "Please grab the cutting board before slicing the watermelon.",
+                  "exampleMeaning": {
+                    "ja": "スイカを切る前にまな板を取ってきてね。",
+                    "ne": "खरबुजा काट्नुअघि कृपया कटिङ बोर्ड लिनुहोस्।",
+                    "zh": "切西瓜前请先把砧板拿过来。",
+                    "ko": "수박 자르기 전에 도마부터 챙겨 와."
+                  }
+                },
+                {
+                  "phrase": "by the sink",
+                  "color": "mint",
+                  "note": {
+                    "en": "Points quickly to an exact spot right next to the kitchen basin.",
+                    "ja": "「シンクのそばに」と、物の場所をひとことでわかりやすく教える表現です。",
+                    "ne": "भान्साको सिङ्कको ठ्याक्कै छेउमा रहेको ठाउँलाई छिट्टै देखाउँछ।",
+                    "zh": "干脆明了地指明东西就在水池旁边。",
+                    "ko": "싱크대 바로 옆이라는 위치를 한마디로 알기 쉽게 짚어 주는 표현이에요."
+                  },
+                  "example": "I left the dish soap right by the sink.",
+                  "exampleMeaning": {
+                    "ja": "食器用洗剤はちょうどシンクの横に置いてあるよ。",
+                    "ne": "मैले भाँडा माझ्ने साबुन सिङ्ककै छेउमा राखेकी छु।",
+                    "zh": "洗洁精我就放在水池旁边了。",
+                    "ko": "주방 세제는 바로 싱크대 옆에 뒀어."
+                  }
+                }
+              ]
             },
             {
               "id": "l29-c1-t3",
@@ -812,7 +906,63 @@
                 "ne": "यो खुर्सानी कति सानो काटूँ, ठिक्कको टुक्रा कि एकदम मसिनो?",
                 "zh": "这些要切多小，切一口大小的块，还是切得特别碎？",
                 "ko": "이거 얼마나 작게 썰까? 한입 크기로 할까, 아니면 아주 잘게 다질까?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "How small do you want",
+                  "color": "blue",
+                  "note": {
+                    "en": "Practical cooking question checking the exact preferred size before cutting.",
+                    "ja": "「どのくらいの小ささに切るのがいい？」と相手の好みを確かめる実用的な聞き方です。",
+                    "ne": "काट्नुअघि कति सानो आकारमा काट्ने हो भनी सोध्ने व्यावहारिक प्रश्न हो।",
+                    "zh": "下刀前先确认对方想要的切菜大小，非常实用。",
+                    "ko": "재료를 썰기 전에 원하는 크기가 어느 정도인지 실용적으로 확인하는 질문이에요."
+                  },
+                  "example": "How small do you want the apples cut for pie?",
+                  "exampleMeaning": {
+                    "ja": "パイ用のリンゴ、どのくらい小さく切ればいい？",
+                    "ne": "पाईको लागि स्याउ कति सानो पारेर काटौँ?",
+                    "zh": "做派用的苹果你想切得多小？",
+                    "ko": "파이에 넣을 사과는 얼마나 작게 썰어 줄까?"
+                  }
+                },
+                {
+                  "phrase": "bite-sized",
+                  "color": "amber",
+                  "note": {
+                    "en": "Describes food pieces cut just small enough to eat easily in one bite.",
+                    "ja": "「ひと口大の」という意味で、レシピや料理の会話でとてもよく使われます。",
+                    "ne": "एक गाँसमै सजिलै खान मिल्ने सानो आकारको टुक्रालाई जनाउँछ।",
+                    "zh": "指切成“一口大小”，在菜谱和厨房聊天里特别常用。",
+                    "ko": "'한입 크기의'라는 뜻으로, 요리나 레시피 대화에서 아주 자주 쓰여요."
+                  },
+                  "example": "Cut the melon into bite-sized pieces for the picnic.",
+                  "exampleMeaning": {
+                    "ja": "ピクニック用にメロンをひと口大に切っておこう。",
+                    "ne": "पिकनिकको लागि खरबुजालाई एक-एक गाँस मिल्ने टुक्रामा काट।",
+                    "zh": "把甜瓜切成一口大小的块，野餐时带去。",
+                    "ko": "피크닉 갈 때 먹기 좋게 멜론을 한입 크기로 자르자."
+                  }
+                },
+                {
+                  "phrase": "super fine",
+                  "color": "mint",
+                  "note": {
+                    "en": "Means chopped or ground into very tiny, almost powdery pieces.",
+                    "ja": "「みじん切りみたいにすごく細かく」という意味のわかりやすい口語表現です。",
+                    "ne": "अत्यन्तै मसिनो वा धुलो जस्तै सानो पारिएको भन्ने सहज बोलीचालीको अर्थ दिन्छ।",
+                    "zh": "表示切得或磨得“特别细碎”，口语感十足。",
+                    "ko": "다진 것처럼 '엄청 잘게, 아주 곱게'라는 뜻의 쉬운 구어 표현이에요."
+                  },
+                  "example": "Grind the coffee beans super fine for espresso.",
+                  "exampleMeaning": {
+                    "ja": "エスプレッソ用にコーヒー豆を極細挽きにしてね。",
+                    "ne": "एस्प्रेसोको लागि कफीको गेडा एकदमै मसिनो गरी पिस्नुहोस्।",
+                    "zh": "做浓缩咖啡要把咖啡豆磨得特别细。",
+                    "ko": "에스프레소용이니까 원두를 아주 곱게 갈아 줘."
+                  }
+                }
+              ]
             },
             {
               "id": "l29-c1-t4",
@@ -832,7 +982,63 @@
                 "ne": "एक-एक गाँस मिल्ने साइजको भए ठीक छ! प्याज नरम हुनेबित्तिकै सिधै प्यानमा जान्छ।",
                 "zh": "切成一口大小就行！等洋葱炒软了就直接下锅。",
                 "ko": "한입 크기로 썰면 딱 좋아요! 양파가 숨이 죽으면 바로 프라이팬에 넣을 거예요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Bite-sized is great!",
+                  "color": "blue",
+                  "note": {
+                    "en": "Warm, decisive reply confirming the chosen option works well.",
+                    "ja": "「ひと口大でバッチリ！」と迷わず答えて相手を安心させる返事です。",
+                    "ne": "छानिएको विकल्प एकदमै ठीक छ भनी खुशीसाथ पक्का गर्ने स्पष्ट उत्तर हो।",
+                    "zh": "爽快肯定对方的建议，表示“切成一口大小就挺好”。",
+                    "ko": "'한입 크기가 딱 좋아!'라며 선택한 방법이 마음에 든다고 시원하게 답하는 말이에요."
+                  },
+                  "example": "Bite-sized is great for sharing snacks at a party.",
+                  "exampleMeaning": {
+                    "ja": "パーティーでみんなとつまむなら、ひと口サイズがちょうどいいよね。",
+                    "ne": "पार्टीमा बाँडेर खानको लागि सानो टुक्रा नै गज्जब हुन्छ।",
+                    "zh": "派对上大家分着吃的话，一口大小正合适。",
+                    "ko": "파티에서 다 같이 나눠 먹기엔 한입 크기가 딱 좋지."
+                  }
+                },
+                {
+                  "phrase": "go right in",
+                  "color": "amber",
+                  "note": {
+                    "en": "Natural kitchen phrasing meaning they will be added straight into the pan next.",
+                    "ja": "「そのまま直接お鍋・フライパンに入るよ」と次の手順をテンポよく伝えます。",
+                    "ne": "अर्को चरणमा सिधै भाँडामा हालिनेछ भनी छरितो तरिकाले बुझाउने भान्साको बोली हो।",
+                    "zh": "厨房里常说的“直接放进去就行”，听起来很利落。",
+                    "ko": "다음 순서로 바로 팬에 들어갈 거라고 요리 흐름을 경쾌하게 알려 줘요."
+                  },
+                  "example": "These fresh berries can go right in the fruit salad.",
+                  "exampleMeaning": {
+                    "ja": "この新鮮なベリーはそのままフルーツサラダに入れちゃっていいよ。",
+                    "ne": "यी ताजा बेरीहरू सिधै फ्रुट सलादमा हाल्न सकिन्छ।",
+                    "zh": "这些新鲜浆果可以直接倒进水果沙拉里。",
+                    "ko": "이 신선한 베리들은 바로 과일 샐러드에 넣으면 돼."
+                  }
+                },
+                {
+                  "phrase": "once the onions soften",
+                  "color": "mint",
+                  "note": {
+                    "en": "Classic cooking timing cue using once to mean right as soon as they turn tender.",
+                    "ja": "onceを使い、「玉ねぎがしんなりしたらすぐ」と調理のタイミングを伝えています。",
+                    "ne": "प्याज गल्न वा नरम हुन थालेपछि भन्ने खाना पकाउने सही समय जनाउने संकेत हो।",
+                    "zh": "用 once 给出烹饪时机提示，意思是“等洋葱一炒软就……”。",
+                    "ko": "once를 써서 '양파가 부드럽게 익자마자'라는 요리 타이밍을 자연스럽게 알려 줘요."
+                  },
+                  "example": "Add the curry paste once the onions soften.",
+                  "exampleMeaning": {
+                    "ja": "玉ねぎが柔らかくなったらカレーペーストを加えてね。",
+                    "ne": "प्याज नरम भएपछि करी पेस्ट हाल्नुहोस्।",
+                    "zh": "等洋葱炒软了就把咖喱酱加进去。",
+                    "ko": "양파가 숨이 죽으면 커리 페이스트를 넣어 줘."
+                  }
+                }
+              ]
             }
           ]
         }
@@ -1188,7 +1394,63 @@
                 "ne": "आहा, कस्तो मिठो बास्ना आको! यो सस यति छिटो कसरी बनाउँछौ तिमी?",
                 "zh": "这也太香了吧！这酱你怎么做得这么快？",
                 "ko": "냄새 진짜 좋다! 이 소스 어떻게 이렇게 빨리 만들어?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Smells incredible!",
+                  "color": "blue",
+                  "note": {
+                    "en": "Short, enthusiastic compliment dropping the subject when walking into great food aromas.",
+                    "ja": "おいしそうな香りに思わず「すごくいい匂い！」と漏れる自然な感嘆フレーズです。",
+                    "ne": "मिठो खानाको बास्ना आउँदा कर्ता नराखी स्वाभाविक रूपमा निस्कने प्रशंसा हो।",
+                    "zh": "省略主语的真诚感叹，一闻到香味就脱口而出“太香了”。",
+                    "ko": "맛있는 냄새가 날 때 주어를 생략하고 '냄새 끝내준다!'라며 감탄하는 말이에요."
+                  },
+                  "example": "Fresh bread coming out of the oven smells incredible!",
+                  "exampleMeaning": {
+                    "ja": "オーブンから出たばかりの焼きたてパンって最高にいい香りだよね！",
+                    "ne": "ओभनबाट भर्खरै निस्किएको ताजा रोटीको बास्ना गज्जबको आउँछ!",
+                    "zh": "刚从烤箱出炉的新鲜面包闻起来太香了！",
+                    "ko": "오븐에서 갓 나온 빵 냄새 진짜 끝내준다!"
+                  }
+                },
+                {
+                  "phrase": "How do you make",
+                  "color": "amber",
+                  "note": {
+                    "en": "Friendly way to ask someone for their cooking method or quick recipe.",
+                    "ja": "「どうやって作るの？」と相手の料理のコツを気軽に尋ねる定番表現です。",
+                    "ne": "'तिमी यो कसरी बनाउँछौ?' भनी कसैको पकाउने तरिका वा रेसिपी सोध्ने मैत्रीपूर्ण प्रश्न हो।",
+                    "zh": "亲切讨教对方做菜方法或秘诀的常用问法。",
+                    "ko": "'이거 어떻게 만드는 거야?'라며 상대의 요리 비법을 가볍게 물어보는 표현이에요."
+                  },
+                  "example": "How do you make your iced coffee taste so smooth?",
+                  "exampleMeaning": {
+                    "ja": "どうやってアイスコーヒーをそんなにまろやかに作ってるの？",
+                    "ne": "तिम्रो आइस कफी यति स्वादिलो र नरम कसरी बनाउँछौ?",
+                    "zh": "你的冰咖啡怎么做得这么顺滑好喝？",
+                    "ko": "아이스 커피를 어떻게 이렇게 부드럽게 만들어?"
+                  }
+                },
+                {
+                  "phrase": "so fast",
+                  "color": "mint",
+                  "note": {
+                    "en": "Simple, impressed emphasis highlighting how quickly something gets done.",
+                    "ja": "「こんなに早く！」と手際のよさに感心した気持ちを表すシンプルな強調表現です。",
+                    "ne": "कुनै काम यति छिटो सकिएकोमा प्रभावित भएको भाव देखाउने सरल जोड हो।",
+                    "zh": "感叹对方动作麻利，“这么快”就搞定了。",
+                    "ko": "일이 생각보다 엄청 빨리 끝난 데 대한 놀라움과 감탄을 간단히 덧붙여요."
+                  },
+                  "example": "I can't believe you finished packing your suitcase so fast!",
+                  "exampleMeaning": {
+                    "ja": "スーツケースの荷造りをこんなに早く終わらせたなんて信じられない！",
+                    "ne": "तिमीले यति छिटो सुटकेस प्याक गरिसक्यौ भन्ने मलाई पत्यारै लागेन!",
+                    "zh": "真不敢相信你这么快就把行李箱收拾好了！",
+                    "ko": "여행 가방을 이렇게 빨리 다 쌌다니 믿기지 않네!"
+                  }
+                }
+              ]
             },
             {
               "id": "l29-c2-t2",
@@ -1209,7 +1471,63 @@
                 "ne": "म त प्यानमा प्याज र लसुन भुट्छु, अनि गोलभेडा हालेर मधुरो आँचमा पकाउँछु।",
                 "zh": "我就是拿平底锅炒香洋葱和大蒜，再把番茄放进去慢炖。",
                 "ko": "그냥 프라이팬에 양파랑 마늘 볶다가 토마토 넣고 뭉근하게 끓이기만 해요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "I just saute",
+                  "color": "blue",
+                  "note": {
+                    "en": "Uses just to make a quick pan-frying step sound effortless and approachable.",
+                    "ja": "justを添えることで「さっと炒めるだけだよ」と簡単さをアピールする言い方です。",
+                    "ne": "'just' प्रयोग गरी हल्का भुट्ने वा साँध्ने काम एकदमै सजिलो छ भन्ने भाव देखाउँछ।",
+                    "zh": "用 just 显得很轻松，表示“只要稍微翻炒一下就行”。",
+                    "ko": "just를 넣어 '그냥 살짝 볶기만 하면 돼'라며 아주 간단한 과정처럼 들리게 해요."
+                  },
+                  "example": "For a quick breakfast, I just saute spinach with eggs.",
+                  "exampleMeaning": {
+                    "ja": "手早く朝ごはんを作るときは、ほうれん草と卵をさっと炒めるだけだよ。",
+                    "ne": "छिटो बिहानको खाजाको लागि म पालुङ्गो र अण्डा हल्का भुट्छु मात्र।",
+                    "zh": "想要快手早餐的话，我就拿菠菜炒个鸡蛋。",
+                    "ko": "간단하게 아침 먹을 땐 그냥 시금치랑 달걀만 살짝 볶아 먹어."
+                  }
+                },
+                {
+                  "phrase": "in the skillet",
+                  "color": "amber",
+                  "note": {
+                    "en": "Everyday American term for cooking inside a flat frying pan.",
+                    "ja": "深めのフライパン（スキレット）を使って調理することを表す自然な表現です。",
+                    "ne": "सपाट फ्राइङ प्यानमा पकाउनुलाई जनाउने दैनिक अमेरिकी शब्द प्रयोग हो।",
+                    "zh": "美式日常用语，指用平底煎锅来烹饪。",
+                    "ko": "프라이팬에 요리한다는 뜻으로 미국 일상 회화에서 흔히 쓰는 말이에요."
+                  },
+                  "example": "Toast the tortillas lightly in the skillet before serving.",
+                  "exampleMeaning": {
+                    "ja": "出す前にトルティーヤをフライパンで軽く焼いてね。",
+                    "ne": "पस्कनुअघि टर्टियालाई फ्राइङ प्यानमा हल्का सेक्नुहोस्।",
+                    "zh": "上桌前把玉米饼放平底锅里稍微烤一下。",
+                    "ko": "내기 전에 또띠아를 프라이팬에 살짝 구워."
+                  }
+                },
+                {
+                  "phrase": "let the tomatoes simmer",
+                  "color": "mint",
+                  "note": {
+                    "en": "Cooking phrase for letting sauce bubble gently on low heat to build flavor.",
+                    "ja": "弱火でコトコト煮込んで味をなじませる、料理に欠かせない表現です。",
+                    "ne": "स्वाद बसाउन सानो आँचमा गोलभेँडालाई बिस्तारै उम्लिन दिनु भन्ने पकाउने वाक्यांश हो।",
+                    "zh": "指小火慢炖番茄，让汤汁慢慢煮出浓郁味道。",
+                    "ko": "약한 불에서 토마토를 뭉근하게 끓여 깊은 맛을 낸다는 요리 표현이에요."
+                  },
+                  "example": "Cover the pot and let the tomatoes simmer for ten minutes.",
+                  "exampleMeaning": {
+                    "ja": "鍋に蓋をして、トマトを10分ほどコトコト煮込んでね。",
+                    "ne": "भाँडो छोपेर गोलभेँडालाई दश मिनेट बिस्तारै पाक्न दिनुहोस्।",
+                    "zh": "盖上锅盖，让番茄小火慢炖十分钟。",
+                    "ko": "냄비 뚜껑 덮고 토마토를 10분 정도 뭉근하게 끓여."
+                  }
+                }
+              ]
             },
             {
               "id": "l29-c2-t3",
@@ -1228,7 +1546,63 @@
                 "ne": "लसुन चाहिँ कति हाल्छौ, एक ठुलो चम्चा जति?",
                 "zh": "你放了多少蒜，大概1大勺吗？",
                 "ko": "마늘은 얼마나 넣어? 한 큰술 정도?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "How much",
+                  "color": "blue",
+                  "note": {
+                    "en": "Essential question starter for checking the quantity of any uncountable ingredient.",
+                    "ja": "数えられない食材や時間などの「どのくらいの量？」を聞く基本フレーズです。",
+                    "ne": "गन्न नसकिने सामग्री वा समयको परिमाण सोध्न प्रयोग हुने आधारभूत सुरुवात हो।",
+                    "zh": "询问不可数食材或时间“多少”的基础提问词。",
+                    "ko": "셀 수 없는 재료나 시간 등의 '얼마나 많이'를 물을 때 쓰는 기본 표현이에요."
+                  },
+                  "example": "How much time do we need for the airport?",
+                  "exampleMeaning": {
+                    "ja": "空港まではどのくらい時間を見ておけばいいかな？",
+                    "ne": "हामीलाई विमानस्थलको लागि कति समय चाहिन्छ?",
+                    "zh": "去机场我们需要留出多少时间？",
+                    "ko": "공항 가는 데 시간 얼마나 잡아야 해?"
+                  }
+                },
+                {
+                  "phrase": "do you put in",
+                  "color": "amber",
+                  "note": {
+                    "en": "Everyday cooking verb phrase asking what amount goes into a dish.",
+                    "ja": "料理や飲み物に「どのくらい入れるの？」と気軽に聞くときの自然な表現です。",
+                    "ne": "परिकार वा पेय पदार्थमा कति मिसाउने हो भनी सोध्ने सहज पकाउने वाक्यांश हो।",
+                    "zh": "问对方做菜时往里面加多少东西的口语说法。",
+                    "ko": "요리나 음료에 재료를 얼마나 넣는지 편하게 물을 때 쓰는 표현이에요."
+                  },
+                  "example": "What spices do you put in your homemade chili?",
+                  "exampleMeaning": {
+                    "ja": "手作りのチリコンカンにはどんなスパイスを入れてるの？",
+                    "ne": "तिमीले घरमै बनाउने चिलीमा के-के मसला हाल्छौ?",
+                    "zh": "你自制的辣肉酱里都放什么香料？",
+                    "ko": "직접 만든 칠리에는 무슨 향신료 넣어?"
+                  }
+                },
+                {
+                  "phrase": "like a tablespoon?",
+                  "color": "mint",
+                  "note": {
+                    "en": "Uses like casually to throw out a rough guess and make checking easy.",
+                    "ja": "likeを「〜くらい？」とざっくりした目安を出すために使う、会話らしい添え方です。",
+                    "ne": "'जति एक ठूलो चम्चा?' भन्दै अन्दाज लगाएर सोध्न प्रयोग गरिने अनौपचारिक तरिका हो।",
+                    "zh": "用 like 随口猜个大概的量，方便对方点头确认。",
+                    "ko": "like를 써서 '한 큰술 정도?'라며 대략적인 짐작을 가볍게 던져 보는 말투예요."
+                  },
+                  "example": "How much honey should I add, like a tablespoon?",
+                  "exampleMeaning": {
+                    "ja": "ハチミツはどのくらい入れればいい？大さじ1くらい？",
+                    "ne": "मह कति हालूँ, एक ठूलो चम्चा जति?",
+                    "zh": "我该加多少蜂蜜，大概一汤匙吗？",
+                    "ko": "꿀은 얼마나 넣을까, 한 큰술 정도?"
+                  }
+                }
+              ]
             },
             {
               "id": "l29-c2-t4",
@@ -1247,7 +1621,63 @@
                 "ne": "हाहा, कम्तीमा त्यति त चाहिन्छ! म त प्रायः अन्दाजमै हाल्छु। लसुन जति हाले नि धेरै हुँदैन नि।",
                 "zh": "哈哈，至少那么多！我一般全靠目测，反正大蒜这东西永远不嫌多。",
                 "ko": "하하, 최소한 그 정도는 들어가죠! 보통은 눈대중으로 넣는데, 마늘은 많으면 많을수록 좋으니까요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "at least!",
+                  "color": "blue",
+                  "note": {
+                    "en": "Playful reply meaning that is only the minimum, I usually go even further.",
+                    "ja": "「少なくともそれくらいはね！」と、もっとたくさん入れることを笑いながら伝える表現です。",
+                    "ne": "'कम्तीमा त्यति त पक्कै' भन्दै त्योभन्दा पनि बढी राख्ने गरेको रमाइलो ढंगले बताउने उत्तर हो।",
+                    "zh": "笑着说“至少得那么多”，暗示实际放得只会更多。",
+                    "ko": "'최소한 그 정도는 넣지!'라며 실제로는 더 많이 넣는다는 걸 웃으며 말하는 반응이에요."
+                  },
+                  "example": "We'll need ten chairs, at least, for the meeting.",
+                  "exampleMeaning": {
+                    "ja": "会議には少なくとも椅子が10脚は必要になるよ。",
+                    "ne": "बैठकको लागि हामीलाई कम्तीमा दशवटा कुर्सी चाहिन्छ।",
+                    "zh": "开会我们至少需要十把椅子。",
+                    "ko": "회의하려면 의자가 최소한 열 개는 필요할 거야."
+                  }
+                },
+                {
+                  "phrase": "just eyeball it",
+                  "color": "amber",
+                  "note": {
+                    "en": "Fun idiom meaning to estimate the amount by sight instead of measuring.",
+                    "ja": "計量スプーンなどは使わず「目分量で適当にやる」という意味の楽しいイディオムです。",
+                    "ne": "नापजोख नगरी आँखाले हेरेरै अन्दाज लगाउनुलाई जनाउने रमाइलो मुहावरा हो।",
+                    "zh": "地道有趣的习语，意思是不拿工具量，“凭眼力目测大概”。",
+                    "ko": "계량하지 않고 '그냥 눈대중으로 대충 가늠하다'라는 재미있는 관용 표현이에요."
+                  },
+                  "example": "Don't worry about measuring the flour, just eyeball it.",
+                  "exampleMeaning": {
+                    "ja": "小麦粉をきっちり量らなくていいよ、目分量で大丈夫。",
+                    "ne": "पिठो नाप्ने चिन्ता नगर, आँखाले हेरेरै अन्दाजमा हाल।",
+                    "zh": "别纠结称面粉了，大概目测一下就行。",
+                    "ko": "밀가루 무게 재려고 애쓰지 말고 그냥 눈대중으로 넣어."
+                  }
+                },
+                {
+                  "phrase": "You can never have too much",
+                  "color": "mint",
+                  "note": {
+                    "en": "Cheerful hyperbole meaning more of this good thing is always welcome.",
+                    "ja": "「〜はいくらあっても困らないよね」と、大好きなものを強調する明るい決まり文句です。",
+                    "ne": "कुनै मन पर्ने कुरा जति धेरै भए पनि कम नहुने भनी रमाइलोसँग जोड दिने वाक्य हो।",
+                    "zh": "轻松夸张的说法，表示“这种好东西多多益善，永远不嫌多”。",
+                    "ko": "좋아하는 건 '아무리 많아도 지나치지 않지'라며 유쾌하게 강조하는 말이에요."
+                  },
+                  "example": "You can never have too much sunscreen at the beach.",
+                  "exampleMeaning": {
+                    "ja": "ビーチでは日焼け止めはいくらあっても困らないよね。",
+                    "ne": "समुद्री किनारमा सनस्क्रिन जति धेरै भए पनि कम हुँदैन।",
+                    "zh": "去海滩防晒霜永远不嫌多。",
+                    "ko": "해변에서는 선크림은 아무리 많아도 모자라지 않지."
+                  }
+                }
+              ]
             }
           ]
         }

@@ -509,7 +509,63 @@
                 "ne": "है, आज तिमी अलि अर्कै देखिएका छौ नि। मैले केही गरें कि, कि तिमी यत्तिकै तनावमा छौ?",
                 "zh": "喂，你今天看着状态不太对啊。是我哪儿惹到你了，还是你纯粹压力太大？",
                 "ko": "저기, 오늘 기분이 좀 안 좋아 보여요. 혹시 제가 뭘 잘못했나요, 아니면 그냥 스트레스 받아서 그래요?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "you seem a little off today",
+                  "color": "blue",
+                  "note": {
+                    "en": "Gentle, caring way to notice someone is quieter or sadder than usual.",
+                    "ja": "「今日ちょっと元気なさそう」と押しつけがましくなく気遣う表現です。",
+                    "ne": "आज अलि फरक वा थकित देखिनुभएको छ भनी मायालु ढङ्गले सोध्छ।",
+                    "zh": "温柔体贴地表达你注意到对方今天状态不太对。",
+                    "ko": "상대가 평소보다 기운이 없거나 예민해 보일 때 조심스레 챙기는 말이에요."
+                  },
+                  "example": "Hey, you seem a little off today, did you get enough sleep?",
+                  "exampleMeaning": {
+                    "ja": "ねえ、今日ちょっと元気なさそうだけど、ちゃんと寝られた？",
+                    "ne": "ए, आज अलि नियाउरो देखिनुभएको छ नि, राम्ररी सुत्नुभयो?",
+                    "zh": "嘿，你今天状态好像不太好，昨晚睡够了吗？",
+                    "ko": "저기, 오늘 좀 컨디션이 안 좋아 보이는데 잠은 잘 잤어요?"
+                  }
+                },
+                {
+                  "phrase": "Did I do something",
+                  "color": "amber",
+                  "note": {
+                    "en": "Shows openness and care by checking if you accidentally upset them.",
+                    "ja": "「私、何かしちゃったかな」と相手を責めずに確認する誠実な一言です。",
+                    "ne": "मैले अन्जानमा केही गल्ती गरेँ कि भनेर खुलेर सोध्ने सद्भावपूर्ण प्रश्न हो।",
+                    "zh": "坦诚地问一句是不是自己无意中惹对方不开心了。",
+                    "ko": "혹시 내가 서운하게 한 게 있는지 조심스럽게 먼저 확인하는 배려예요."
+                  },
+                  "example": "You look quiet at dinner, did I do something wrong?",
+                  "exampleMeaning": {
+                    "ja": "夕食のとき静かだけど、私何か悪いことしたかな？",
+                    "ne": "खाना खाँदा चुप लाग्नुभएको छ, मैले केही गल्ती गरेँ कि?",
+                    "zh": "吃饭时你一直没怎么说话，是我做错什么了吗？",
+                    "ko": "저녁 내내 말이 없네, 내가 뭐 잘못한 거 있어요?"
+                  }
+                },
+                {
+                  "phrase": "or are you just stressed",
+                  "color": "mint",
+                  "note": {
+                    "en": "Gives an easy out so they can share outside pressure comfortably.",
+                    "ja": "「それともただ忙しいだけ？」と答えやすい逃げ道を作ってあげます。",
+                    "ne": "कुनै तनावले मात्र हो कि भनेर सहज विकल्प दिन्छ।",
+                    "zh": "给对方留一个轻松的台阶，方便说明只是外面的压力大。",
+                    "ko": "외부 일로 스트레스받는 건지 편하게 털어놓을 수 있게 여지를 줘요."
+                  },
+                  "example": "Are you mad at me, or are you just stressed about finals?",
+                  "exampleMeaning": {
+                    "ja": "私に怒ってるの、それとも期末試験のストレスが溜まってるだけ？",
+                    "ne": "मसँग रिसाउनुभएको हो कि फाइनल परीक्षाको तनावले मात्र हो?",
+                    "zh": "你是在生我的气，还是单纯被期末考试压得喘不过气？",
+                    "ko": "나한테 화난 거예요, 아니면 그냥 기말고사 때문에 스트레스받는 거예요?"
+                  }
+                }
+              ]
             },
             {
               "id": "l22-c1-t2",
@@ -528,7 +584,45 @@
                 "ne": "तिमीले गर्दा हुँदै होइन, साँच्चै! आज दिनभरि अलि धेरै नै धपेडी भयो।",
                 "zh": "真不是因为你，我保证，就是今天事儿太多了。",
                 "ko": "너 때문 절대 아니야, 진짜로. 그냥 오늘 하루가 너무 벅찼어."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Not you at all, I promise",
+                  "color": "blue",
+                  "note": {
+                    "en": "Warmly reassures your friend right away so they stop blaming themselves.",
+                    "ja": "「あなたのせいじゃないよ、本当に」とすぐ相手の不安を取り除きます。",
+                    "ne": "तपाईंको गल्ती पटक्कै होइन भनेर तुरुन्तै ढुक्क बनाउने वाक्य हो।",
+                    "zh": "马上温柔安抚对方，让他别往自己身上揽责任。",
+                    "ko": "상대 탓이 전혀 아니라고 곧바로 따뜻하게 안심시켜 줘요."
+                  },
+                  "example": "It's not you at all, I promise, I just have a migraine.",
+                  "exampleMeaning": {
+                    "ja": "本当にあなたのせいじゃないよ、ただ片頭痛がひどいだけなんだ。",
+                    "ne": "तपाईंको कारणले पटक्कै होइन, मलाई त बस टाउको दुखेको मात्र हो।",
+                    "zh": "真不是你的原因，我只是有点偏头痛而已。",
+                    "ko": "정말 너 때문 아니야, 그냥 편두통이 좀 와서 그래."
+                  }
+                },
+                {
+                  "phrase": "today was just a lot",
+                  "color": "amber",
+                  "note": {
+                    "en": "Natural, low-energy way to say a day felt overwhelming or exhausting.",
+                    "ja": "「今日はいろいろ大変だった」と余計な説明なしで疲れを伝える表現です。",
+                    "ne": "आजको दिन निकै भारी र थकाउने खालको थियो भनेर छोटकरीमा बताउँछ।",
+                    "zh": "很地道的口语，用最省力的话表达今天实在太累、事情太多了。",
+                    "ko": "구구절절 설명하지 않고 오늘 하루가 유독 벅차고 힘들었다고 표현해요."
+                  },
+                  "example": "Sorry I'm quiet during dinner, today was just a lot.",
+                  "exampleMeaning": {
+                    "ja": "夕飯のとき静かでごめんね、今日はちょっと大変すぎて。",
+                    "ne": "खाना खाँदा चुप लागेकोमा माफ गर्नुस्, आजको दिन अलि भारी नै भयो।",
+                    "zh": "抱歉晚饭时没怎么说话，今天真是够呛。",
+                    "ko": "저녁 먹으면서 말이 없어서 미안해, 오늘 하루가 좀 많이 버거웠어."
+                  }
+                }
+              ]
             },
             {
               "id": "l22-c1-t3",
@@ -547,7 +641,45 @@
                 "ne": "बुझ्छु नि। कुरा गर्ने मन छ कि आज बेलुका यत्तिकै चिल गर्ने?",
                 "zh": "完全懂你。今晚是想聊聊，还是就安静待着？",
                 "ko": "완전 이해해. 얘기 좀 할래, 아니면 오늘 저녁은 그냥 쉴래?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Totally get it",
+                  "color": "blue",
+                  "note": {
+                    "en": "Casual, empathetic phrase showing you completely understand without needing details.",
+                    "ja": "「わかるよ、その気持ち」と細かい説明を求めずに共感する一言です。",
+                    "ne": "विस्तारमा नसोधेरै पूरा कुरा बुझेँ भनेर सहानुभूति जनाउँछ।",
+                    "zh": "轻松又体谅的回应，表示不用多说，你完全懂他的感受。",
+                    "ko": "자세한 사정을 캐묻지 않고도 완전 이해한다며 공감해 주는 말이에요."
+                  },
+                  "example": "You want to skip the noisy party? Totally get it.",
+                  "exampleMeaning": {
+                    "ja": "騒がしいパーティーはやめときたいの？すごくわかるよ。",
+                    "ne": "हल्लाखल्ला भएको पार्टीमा जान मन छैन? म पूरा बुझ्छु।",
+                    "zh": "不想去太吵的派对？完全理解。",
+                    "ko": "시끄러운 파티 빠지고 싶다고? 완전 이해해요."
+                  }
+                },
+                {
+                  "phrase": "Want to talk, or just chill",
+                  "color": "amber",
+                  "note": {
+                    "en": "Offers both venting and quiet company, letting your friend choose comfortably.",
+                    "ja": "話すか黙ってくつろぐか、相手の気分に委ねる優しい選択肢です。",
+                    "ne": "मनको कुरा पोख्ने कि चुपचाप आराम गर्ने भनेर साथीलाई छनोट दिन्छ।",
+                    "zh": "既愿意倾听也愿意安静陪伴，让朋友自己选舒服的方式。",
+                    "ko": "이야기를 들어줄 수도, 그냥 조용히 쉴 수도 있게 상대에게 선택권을 줘요."
+                  },
+                  "example": "Long flight? Want to talk, or just chill with some tea?",
+                  "exampleMeaning": {
+                    "ja": "フライト長かったね。話したい？それともお茶でも飲んでゆっくりする？",
+                    "ne": "लामो उडान थियो? कुरा गर्न मन छ कि चिया खाँदै आराम गर्ने?",
+                    "zh": "坐那么久飞机累了吧？想聊会儿天，还是喝杯茶歇着？",
+                    "ko": "비행 길었죠? 얘기할래요, 아니면 차 마시면서 그냥 쉴래요?"
+                  }
+                }
+              ]
             },
             {
               "id": "l22-c1-t4",
@@ -567,7 +699,63 @@
                 "ne": "साँच्चै भन्नुपर्दा, म त पूरै थकित छु। पहिला एक घण्टा जति अलिकति आराम गरूँ कि?",
                 "zh": "说实话，我整个人都被掏空了。介意我先花一个小时缓一缓吗？",
                 "ko": "솔직히 기운이 하나도 없어요. 먼저 한 시간 정도만 쉬면서 머리 좀 식히고 와도 될까요?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "I'm just drained",
+                  "color": "blue",
+                  "note": {
+                    "en": "Vividly expresses deep mental or physical tiredness without sounding dramatic.",
+                    "ja": "エネルギーがすっからかんでヘトヘトな状態をリアルに伝える言い方です。",
+                    "ne": "शारीरिक वा मानसिक रूपमा पूरै थाकेको अवस्था सहज ढङ्गले व्यक्त गर्छ।",
+                    "zh": "生动表达身心都被掏空、累瘫了的感觉，但语气很自然。",
+                    "ko": "유난 떨지 않으면서도 기력이 완전히 방전된 상태를 생생하게 전해요."
+                  },
+                  "example": "Let's skip the gym tonight, I'm just drained from moving boxes.",
+                  "exampleMeaning": {
+                    "ja": "今夜はジム休もう、荷物の運搬でもうクタクタなんだ。",
+                    "ne": "आज राति जिम नजाऔँ, सामान सार्दा म पूरै थाकिसकेँ।",
+                    "zh": "今晚别去健身房了，搬箱子把我累垮了。",
+                    "ko": "오늘 밤엔 헬스장 쉬자, 짐 나르느라 기력이 다 빠졌어."
+                  }
+                },
+                {
+                  "phrase": "Mind if I take an hour",
+                  "color": "amber",
+                  "note": {
+                    "en": "Polite, warm way to ask a roommate or partner for personal time.",
+                    "ja": "同居人やパートナーに「1時間ひとりになっていい？」と優しく断る表現です。",
+                    "ne": "सँगै बस्ने साथीसँग एक घण्टाको व्यक्तिगत समय माग्ने विनम्र तरिका हो।",
+                    "zh": "礼貌又温和地向室友或伴侣请求一点独处时间。",
+                    "ko": "룸메이트나 가족에게 혼자만의 시간을 부드럽게 양해 구하는 표현이에요."
+                  },
+                  "example": "Mind if I take an hour to nap before we cook dinner?",
+                  "exampleMeaning": {
+                    "ja": "夕飯を作る前に、1時間ほど昼寝してもいいかな？",
+                    "ne": "खाना पकाउनुअघि म एक घण्टा सुत्दा फरक पर्छ कि?",
+                    "zh": "做晚饭前我先眯一个小时，你介意吗？",
+                    "ko": "저녁 만들기 전에 한 시간만 낮잠 자도 될까요?"
+                  }
+                },
+                {
+                  "phrase": "to decompress first",
+                  "color": "mint",
+                  "note": {
+                    "en": "Means unwinding and shedding stress before jumping back into social time.",
+                    "ja": "人と話す前にまず一息ついて、溜まったストレスを抜くイメージです。",
+                    "ne": "कुराकानी गर्नुअघि तनाव कम गरेर मन शान्त पार्ने अर्थ दिन्छ।",
+                    "zh": "指在重新社交前先放松解压，把紧绷的神经松下来。",
+                    "ko": "대화하기 전에 먼저 긴장을 풀고 쌓인 스트레스를 가라앉힌다는 뜻이에요."
+                  },
+                  "example": "I always walk by the river to decompress first after work.",
+                  "exampleMeaning": {
+                    "ja": "仕事のあとは、まず川沿いを歩いて頭をほぐすようにしてるんだ。",
+                    "ne": "म कामपछि सधैँ तनाव कम गर्न पहिले खोला किनारमा हिँड्ने गर्छु।",
+                    "zh": "下班后我总是先去河边走走，放松一下。",
+                    "ko": "퇴근하면 항상 강변을 걸으면서 먼저 마음을 가라앉혀요."
+                  }
+                }
+              ]
             }
           ]
         }
@@ -965,7 +1153,45 @@
                 "ne": "अनि, अघि झर्केर बोलेकोमा सरी ल। स्ट्रेसमा थिएँ अनि रिस तिमीमाथि पोखेँ।",
                 "zh": "哎，对不起，刚才冲你发脾气了。我压力太大，把气撒你身上了。",
                 "ko": "아까 욱해서 쏘아붙인 거 미안해. 스트레스받아서 너한테 화풀이했어."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "sorry I snapped earlier",
+                  "color": "blue",
+                  "note": {
+                    "en": "Directly owns up to speaking sharply in frustration without making excuses.",
+                    "ja": "さっきキツい言い方をしたことを言い訳せずに素直に謝るフレーズです。",
+                    "ne": "अघिको झोँकमा रूखो बोलेकोमा बहाना नबनाई सिधै माफी माग्छ।",
+                    "zh": "坦坦荡荡地为刚才一时急躁冲对方发火道歉，不找借口。",
+                    "ko": "아까 짜증 내며 날카롭게 말한 것을 변명 없이 솔직하게 사과해요."
+                  },
+                  "example": "Hey, sorry I snapped earlier when the printer jammed.",
+                  "exampleMeaning": {
+                    "ja": "さっきプリンターが詰まったとき、ついキツく当たってごめんね。",
+                    "ne": "अघि प्रिन्टर अड्किँदा झर्किएर बोलेकोमा माफ गर्नुस् है।",
+                    "zh": "刚才打印机卡纸时我语气太冲了，真不好意思。",
+                    "ko": "아까 프린터 걸렸을 때 괜히 짜증 내서 미안해요."
+                  }
+                },
+                {
+                  "phrase": "took it out on you",
+                  "color": "amber",
+                  "note": {
+                    "en": "Honest phrase admitting you aimed unrelated stress at the wrong person.",
+                    "ja": "「別のストレスをあなたに八つ当たりしてしまった」と誠実に認める表現です。",
+                    "ne": "अरू नै कुराको रिस तपाईंमाथि पोखेँ भनी इमानदारीपूर्वक स्वीकार गर्छ।",
+                    "zh": "坦诚承认自己把别处的压力发泄到了无辜的人身上。",
+                    "ko": "다른 일로 받은 스트레스를 괜히 상대에게 화풀이했다고 솔직히 인정해요."
+                  },
+                  "example": "I had a rough morning and accidentally took it out on you.",
+                  "exampleMeaning": {
+                    "ja": "朝が大変で、うっかりあなたに八つ当たりしちゃった。",
+                    "ne": "बिहानै तनाव भयो अनि अन्जानमा तपाईंमाथि रिस पोखेँ।",
+                    "zh": "我早上一团糟，不小心冲你发脾气了。",
+                    "ko": "아침부터 힘든 일이 있어서 나도 모르게 너한테 화풀이했어."
+                  }
+                }
+              ]
             },
             {
               "id": "l22-c2-t2",
@@ -984,7 +1210,45 @@
                 "ne": "त्यति भनिदिएकोमा थ्याङ्क्स है, हाम्रो बीचमा सब ठिक छ।",
                 "zh": "谢谢你专门说这一句，咱们完全没事。",
                 "ko": "그렇게 말해 줘서 고마워. 나 진짜 괜찮아."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Appreciate you saying that",
+                  "color": "blue",
+                  "note": {
+                    "en": "Warm, grounded way to accept an apology and value their honesty.",
+                    "ja": "「そう言ってくれてありがとう」と相手の誠実さを温かく受け止めます。",
+                    "ne": "त्यसरी भनिदिनुभएकोमा कदर गर्छु भन्दै माफीलाई न्यानोपनसाथ स्वीकार गर्छ।",
+                    "zh": "温暖又大方地接受道歉，感谢对方愿意坦诚沟通。",
+                    "ko": "먼저 솔직하게 말해줘서 고맙다며 사과를 따뜻하게 받아들이는 말이에요."
+                  },
+                  "example": "Thanks for being honest about the delay, appreciate you saying that.",
+                  "exampleMeaning": {
+                    "ja": "遅れた理由を正直に話してくれてありがとう、そう言ってもらえて嬉しいよ。",
+                    "ne": "ढिलो भएको कारण साँचो भनिदिनुभएकोमा धन्यवाद, कदर गर्छु।",
+                    "zh": "谢谢你坦白说明晚点的原因，你这么说我很暖心。",
+                    "ko": "늦은 이유 솔직하게 말해줘서 고마워요, 그렇게 말해주니 좋네요."
+                  }
+                },
+                {
+                  "phrase": "we're totally good",
+                  "color": "amber",
+                  "note": {
+                    "en": "Friendly reassurance that zero hard feelings remain between the two of you.",
+                    "ja": "「全然気にしてないよ、もう大丈夫」とわだかまりを消す一言です。",
+                    "ne": "हामीबीच कुनै मनमुटाव बाँकी छैन भनेर साथीलाई ढुक्क बनाउँछ।",
+                    "zh": "友好地安慰对方，说明自己完全没往心里去，翻篇了。",
+                    "ko": "서운한 감정 전혀 남지 않았으니 걱정 말라고 편하게 안심시켜 줘요."
+                  },
+                  "example": "Don't worry about spilling juice on the rug, we're totally good.",
+                  "exampleMeaning": {
+                    "ja": "ラグにジュースをこぼしたくらい気にしないで、全然大丈夫だから。",
+                    "ne": "गलैँचामा जुस पोखियो भनेर चिन्ता नलिनुस्, केही फरक पर्दैन।",
+                    "zh": "别在意把果汁洒在地毯上了，真没事儿。",
+                    "ko": "러그에 주스 좀 쏟은 거 신경 쓰지 마세요, 전혀 괜찮아요."
+                  }
+                }
+              ]
             },
             {
               "id": "l22-c2-t3",
@@ -1003,7 +1267,45 @@
                 "ne": "सायद हामीबीच कुरा अलिकति बाझिएछ। मैले त सरसफाइ आज राति होला भन्ठानेको, अनि शनिबार गर्दा हुन्छ?",
                 "zh": "我觉得咱俩可能理解岔了。我以为是今晚打扫，那周六行吗？",
                 "ko": "우리가 서로 엇갈리게 이해한 것 같아요. 저는 청소가 오늘 밤인 줄 알았는데, 그럼 토요일은 어때요?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "we got our wires crossed",
+                  "color": "blue",
+                  "note": {
+                    "en": "Friendly idiom for a harmless mix-up where two people understood different things.",
+                    "ja": "お互いにちょっとした勘違いや連絡の行き違いがあったときの定番表現です。",
+                    "ne": "दुई जनाबीच कुरा बुझाइमा सानो गडबडी वा अलमल भयो भन्ने रमाइलो मुहावरा हो।",
+                    "zh": "地道习语，轻松形容两个人沟通没对上点，各自理解岔了。",
+                    "ko": "서로 의사소통이 살짝 엇갈려서 오해가 생겼다는 뜻의 자연스러운 관용구예요."
+                  },
+                  "example": "Oops, we got our wires crossed about which cafe to meet at.",
+                  "exampleMeaning": {
+                    "ja": "あちゃー、どのカフェで待ち合わせるか行き違いになっちゃったね。",
+                    "ne": "ओहो, कुन कफी पसलमा भेट्ने भन्ने कुरामा हाम्रो बुझाइ नै फरक परेछ।",
+                    "zh": "哎呀，咱们约在哪个咖啡馆见面好像搞岔了。",
+                    "ko": "어머, 어느 카페에서 만날지 우리가 서로 엇갈리게 이해했네요."
+                  }
+                },
+                {
+                  "phrase": "does Saturday work",
+                  "color": "amber",
+                  "note": {
+                    "en": "Smooth, practical way to propose a new day after clearing up confusion.",
+                    "ja": "行き違いを整理したあと、「土曜日はどう？」と前向きに調整する言い方です。",
+                    "ne": "अलमल हटेपछि सहज तरिकाले शनिबारको दिन मिल्छ कि भनेर सोध्छ।",
+                    "zh": "理清误会后，顺理成章地提出新的时间建议。",
+                    "ko": "오해를 푼 뒤 깔끔하게 다음 일정을 조율할 때 쓰는 실용적인 표현이에요."
+                  },
+                  "example": "My train gets in late Friday, so does Saturday work for brunch?",
+                  "exampleMeaning": {
+                    "ja": "金曜は電車が遅く着くから、ブランチは土曜日でも大丈夫？",
+                    "ne": "मेरो रेल शुक्रबार राति मात्र आइपुग्छ, त्यसैले ब्रन्चको लागि शनिबार मिल्छ?",
+                    "zh": "我周五火车到得晚，周六一起吃早午餐行吗？",
+                    "ko": "금요일엔 기차가 늦게 도착하는데, 토요일 브런치는 괜찮아요?"
+                  }
+                }
+              ]
             },
             {
               "id": "l22-c2-t4",
@@ -1022,7 +1324,45 @@
                 "ne": "केही छैन, कुरा क्लियर भएको राम्रो भयो! शनिबार नै मिल्छ।",
                 "zh": "真没事，说开了就好！周六打扫没问题。",
                 "ko": "완전 괜찮아, 오해 풀려서 다행이야! 토요일에 하자."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "No worries at all",
+                  "color": "blue",
+                  "note": {
+                    "en": "Relaxed, generous phrase brushing off a small mistake so nobody feels awkward.",
+                    "ja": "「全然気にしないで」と相手の気まずさをさらっと消す優しい一言です。",
+                    "ne": "कत्ति पनि चिन्ता नलिनुस् भन्दै सानो गल्तीलाई सहजै माफ गरिदिन्छ।",
+                    "zh": "随和又大度的话，把小误会轻轻带过，不让对方觉得尴尬。",
+                    "ko": "상대가 미안해하거나 어색해하지 않도록 대수롭지 않게 넘겨주는 표현이에요."
+                  },
+                  "example": "You forgot the extra napkins? No worries at all!",
+                  "exampleMeaning": {
+                    "ja": "ナプキンを余分にもらい忘れたの？全然気にしないで！",
+                    "ne": "थप न्यापकिन ल्याउन बिर्सिनुभयो? कत्ति पनि चिन्ता नगर्नुस्!",
+                    "zh": "忘了多拿纸巾？完全没关系！",
+                    "ko": "여분 냅킨 까먹었어요? 전혀 신경 쓰지 마세요!"
+                  }
+                },
+                {
+                  "phrase": "glad we cleared that up",
+                  "color": "amber",
+                  "note": {
+                    "en": "Positive closer celebrating that the misunderstanding is completely solved now.",
+                    "ja": "「スッキリ解決できてよかった」と明るく締めくくるフレーズです。",
+                    "ne": "भ्रम हटेकोमा खुसी छौँ भन्दै सकारात्मक रूपमा कुरा टुङ्ग्याउँछ।",
+                    "zh": "积极收尾，表示很高兴把误会彻底解释清楚了。",
+                    "ko": "오해가 말끔히 풀려서 다행이라며 기분 좋게 마무리하는 말이에요."
+                  },
+                  "example": "Oh, you meant the downtown branch! Glad we cleared that up.",
+                  "exampleMeaning": {
+                    "ja": "ああ、街中の支店のことだったんだね！確認できてよかった。",
+                    "ne": "ए, तपाईंले बजारको शाखा पो भन्नुभएको! कुरा प्रस्ट भएर राम्रो भयो।",
+                    "zh": "哦，你说的是市中心那家店呀！幸好说清楚了。",
+                    "ko": "아, 시내 지점 말씀하신 거군요! 확실히 정리해서 다행이에요."
+                  }
+                }
+              ]
             }
           ]
         }

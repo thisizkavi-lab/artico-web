@@ -8,9 +8,8 @@ import React, {
 } from 'react';
 import type {
   ConversationCardBlock,
-  ConversationTurn,
   LessonData,
-  NuanceTone,
+  NuanceBreakdownItem,
   SupportLang,
 } from '../../types/course';
 import { resolveText } from '../../lib/i18n';
@@ -131,119 +130,95 @@ const NUANCE_BUTTON_COPY: Record<
     label: string;
     showTitle: string;
     hideTitle: string;
-    minimizeTitle: string;
-    dblClickHint: string;
-    tones: Record<NuanceTone, string>;
+    closeTitle: string;
   }
 > = {
   en: {
     label: 'Nuance',
-    showTitle: 'Show nuance card',
-    hideTitle: 'Minimize nuance card',
-    minimizeTitle: 'Minimize nuance card',
-    dblClickHint: 'Double-click to hide',
-    tones: {
-      softener: 'Softener',
-      warmth: 'Warmth',
-      casual: 'Casual English',
-      flow: 'Social Flow',
-    },
+    showTitle: 'Show nuance breakdown',
+    hideTitle: 'Close nuance breakdown',
+    closeTitle: 'Close',
   },
   ja: {
     label: 'ニュアンス',
-    showTitle: 'ニュアンスカードを開く',
-    hideTitle: 'ニュアンスカードを最小化',
-    minimizeTitle: 'ニュアンスカードを最小化',
-    dblClickHint: 'ダブルクリックで閉じる',
-    tones: {
-      softener: 'クッション表現',
-      warmth: 'あたたかい反応',
-      casual: 'ネイティブ感覚',
-      flow: '会話のコツ',
-    },
+    showTitle: 'ニュアンス解説を見る',
+    hideTitle: 'ニュアンス解説を閉じる',
+    closeTitle: '閉じる',
   },
   ne: {
     label: 'भावार्थ',
-    showTitle: 'भावार्थ कार्ड देखाउनुहोस्',
-    hideTitle: 'भावार्थ कार्ड सानो पार्नुहोस्',
-    minimizeTitle: 'भावार्थ कार्ड सानो पार्नुहोस्',
-    dblClickHint: 'लुकाउन दुईपटक क्लिक गर्नुहोस्',
-    tones: {
-      softener: 'नरम शैली',
-      warmth: 'न्यानो प्रतिक्रिया',
-      casual: 'स्वाभाविक बोली',
-      flow: 'कुराकानीको कला',
-    },
+    showTitle: 'भावार्थ व्याख्या हेर्नुहोस्',
+    hideTitle: 'भावार्थ व्याख्या बन्द गर्नुहोस्',
+    closeTitle: 'बन्द गर्नुहोस्',
   },
   zh: {
     label: '语气解读',
-    showTitle: '展开语气卡片',
-    hideTitle: '收起语气卡片',
-    minimizeTitle: '收起语气卡片',
-    dblClickHint: '双击收起',
-    tones: {
-      softener: '缓冲语气',
-      warmth: '热情回应',
-      casual: '地道口语',
-      flow: '聊天技巧',
-    },
+    showTitle: '查看整句语气解读',
+    hideTitle: '关闭语气解读',
+    closeTitle: '关闭',
   },
   ko: {
     label: '뉘앙스',
-    showTitle: '뉘앙스 카드 열기',
-    hideTitle: '뉘앙스 카드 접기',
-    minimizeTitle: '뉘앙스 카드 접기',
-    dblClickHint: '더블클릭으로 닫기',
-    tones: {
-      softener: '부드러운 표현',
-      warmth: '따뜻한 반응',
-      casual: '자연스러운 구어',
-      flow: '대화 흐름',
-    },
+    showTitle: '문장 뉘앙스 보기',
+    hideTitle: '뉘앙스 닫기',
+    closeTitle: '닫기',
   },
 };
 
-function resolveNuanceTone(turn: ConversationTurn | undefined): NuanceTone {
-  if (!turn) return 'softener';
-  if (turn.nuanceTone) return turn.nuanceTone;
-  const enNote = (turn.nuance?.en ?? '').toLowerCase();
-  if (/casual|slang|everyday|instead of|short for|spot/.test(enNote)) return 'casual';
-  if (/warm|enthusiasm|upbeat|awkward|hard feelings|friendly|happy/.test(enNote)) return 'warmth';
-  if (/option|choice|pressure|easier|move|follow-up|question/.test(enNote)) return 'flow';
-  return 'softener';
-}
+function renderNuanceColorCodedSentence(
+  sentence: string,
+  items: readonly NuanceBreakdownItem[],
+  hoveredIdx: number | null,
+  onHoverChange?: (idx: number | null) => void
+): React.ReactNode {
+  if (!sentence || items.length === 0) return sentence;
+  const indexed = items
+    .map((item, idx) => ({ idx, phrase: item.phrase.trim(), color: item.color }))
+    .filter((entry) => entry.phrase.length > 0);
+  if (indexed.length === 0) return sentence;
 
-function renderNuanceHighlights(text: string): React.ReactNode {
-  if (!text || !text.includes('**')) {
-    return text;
+  // Match longest phrases first so overlapping tokens resolve cleanly
+  const sorted = [...indexed].sort((a, b) => b.phrase.length - a.phrase.length);
+  const pattern = new RegExp(`(${sorted.map((s) => escapeRegExp(s.phrase)).join('|')})`, 'gi');
+  const parts = sentence.split(pattern);
+  if (parts.length <= 1) return sentence;
+
+  const lookup = new Map<string, { idx: number; color: NuanceBreakdownItem['color'] }>();
+  for (const entry of indexed) {
+    lookup.set(entry.phrase.toLowerCase(), { idx: entry.idx, color: entry.color });
   }
-  const parts = text.split(/(\*\*(?:(?!\*\*).)+\*\*)/g);
-  if (parts.length <= 1) return text;
-  return parts.map((part, idx) => {
+
+  return parts.map((part, i) => {
     if (!part) return null;
-    if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
-      return (
-        <mark key={idx} className="pia-nuance-mark">
-          {part.slice(2, -2)}
-        </mark>
-      );
-    }
-    return <React.Fragment key={idx}>{part}</React.Fragment>;
+    const hit = lookup.get(part.toLowerCase());
+    if (!hit) return <React.Fragment key={i}>{part}</React.Fragment>;
+    const isHovered = hoveredIdx === hit.idx;
+    const isDimmed = hoveredIdx !== null && hoveredIdx !== hit.idx;
+    return (
+      <span
+        key={i}
+        className={`pia-nuance-span is-tone-${hit.color}${isHovered ? ' is-spotlight' : ''}${isDimmed ? ' is-softened' : ''}`}
+        onMouseEnter={() => onHoverChange?.(hit.idx)}
+        onMouseLeave={() => onHoverChange?.(null)}
+      >
+        {part}
+      </span>
+    );
   });
 }
 
-const MinimizeMinusSvg: React.FC = () => (
+const CloseCrossSvg: React.FC = () => (
   <svg
     width="13"
     height="13"
     viewBox="0 0 16 16"
     fill="none"
     stroke="currentColor"
-    strokeWidth="2"
+    strokeWidth="1.9"
     strokeLinecap="round"
     aria-hidden="true"
   >
-    <path d="M3.5 8h9" />
+    <path d="m4 4 8 8M12 4l-8 8" />
   </svg>
 );
 
@@ -1097,20 +1072,44 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       ? resolveText(activeTurn.meaning, lang)
       : '';
   const hasSceneNuance = useMemo(
-    () => turns.some((t) => Boolean(t.nuance && resolveText(t.nuance, lang).trim())),
+    () =>
+      turns.some(
+        (t) =>
+          Boolean(t.nuanceItems && t.nuanceItems.length > 0) ||
+          Boolean(t.nuance && resolveText(t.nuance, lang).trim())
+      ),
     [turns, lang]
   );
   const activeTurnNuance = activeTurn?.nuance
     ? resolveText(activeTurn.nuance, lang).trim()
     : '';
-  const activeNuanceTone = useMemo(
-    () => resolveNuanceTone(activeTurn),
-    [activeTurn]
+  const activeTurnNuanceItems = useMemo(
+    () =>
+      (activeTurn?.nuanceItems ?? [])
+        .map((item) => ({
+          phrase: item.phrase,
+          color: item.color,
+          text: resolveText(item.note, lang).trim(),
+          example: item.example?.trim() ?? '',
+          exampleMeaning:
+            lang !== 'en' && item.exampleMeaning
+              ? resolveText(item.exampleMeaning, lang).trim()
+              : '',
+        }))
+        .filter((item) => item.phrase && item.text),
+    [activeTurn, lang]
   );
-  const [nuanceOpen, setNuanceOpen] = useState<boolean>(() => readSceneNuancePreference());
+  const hasActiveNuance =
+    activeTurnNuanceItems.length > 0 || Boolean(activeTurnNuance);
+  const [nuanceOpen, setNuanceOpen] = useState<boolean>(false);
+  const [hoveredNuanceIdx, setHoveredNuanceIdx] = useState<number | null>(null);
   const nuanceBtnRef = useRef<HTMLButtonElement>(null);
 
-  const handleMinimizeNuance = useCallback(() => {
+  useEffect(() => {
+    setHoveredNuanceIdx(null);
+  }, [activeTurn?.id, nuanceOpen]);
+
+  const handleCloseNuance = useCallback(() => {
     setNuanceOpen(false);
   }, []);
 
@@ -1122,9 +1121,9 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     const syncNuance = (ev: Event) => {
       const detail = (ev as CustomEvent<{ sceneNuance?: boolean }>).detail;
       if (detail && typeof detail.sceneNuance === 'boolean') {
-        setNuanceOpen(detail.sceneNuance);
-      } else {
-        setNuanceOpen(readSceneNuancePreference());
+        if (!detail.sceneNuance) setNuanceOpen(false);
+      } else if (!readSceneNuancePreference()) {
+        setNuanceOpen(false);
       }
     };
     window.addEventListener('artico:preferences-change', syncNuance);
@@ -1249,8 +1248,6 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       aria-label={messages ? messagesLabel : undefined}>
       {turns.map((turn, index) => {
         const current = turn === activeTurn;
-        const turnNuance =
-          nuanceOpen && turn.nuance ? resolveText(turn.nuance, lang).trim() : '';
         return (
           <button key={turn.id} type="button" className="pia-dialogue-turn"
             {...warm(turn.id, turn.spokenText)}
@@ -1260,16 +1257,6 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
             <span className="pia-dialogue-speaker" lang="en">{turn.who}</span>
             <span className="pia-bubble-lines">
               <span lang="en">{current ? renderSubtleHighlights(turn.en, turn.highlights) : turn.en}</span>
-              {turnNuance && (
-                <span
-                  className="pia-transcript-nuance"
-                  data-nuance-tone={resolveNuanceTone(turn)}
-                  lang={lang}
-                >
-                  <span className="pia-transcript-nuance-dot" aria-hidden="true" />
-                  <span>{renderNuanceHighlights(turnNuance)}</span>
-                </span>
-              )}
             </span>
             <PlayOrSpeakerSvg />
           </button>
@@ -1441,65 +1428,76 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       {activeTurn && (
         <div
           className="pia-caption-dock"
-          data-nuance-open={nuanceOpen && Boolean(activeTurnNuance) ? 'true' : undefined}
-          data-nuance-tone={hasSceneNuance ? activeNuanceTone : undefined}
+          data-nuance-open={nuanceOpen && hasActiveNuance ? 'true' : undefined}
         >
-          {nuanceOpen && activeTurnNuance && (
+          {nuanceOpen && hasActiveNuance && (
             <aside
               key={activeTurn.id}
               id={`${captionId}-nuance-card`}
               className="pia-nuance-popup"
-              data-nuance-tone={activeNuanceTone}
               role="region"
-              aria-label={`${nuanceCopy.label}: ${nuanceCopy.tones[activeNuanceTone]}`}
+              aria-label={nuanceCopy.label}
               aria-live="polite"
               tabIndex={0}
               lang={lang}
-              title={nuanceCopy.dblClickHint}
               onMouseDown={(e) => {
                 if (e.detail >= 2) e.preventDefault();
               }}
-              onDoubleClick={handleMinimizeNuance}
+              onDoubleClick={handleCloseNuance}
               onKeyDown={(e) => {
                 if (e.key === 'Escape') {
                   e.stopPropagation();
-                  handleMinimizeNuance();
+                  handleCloseNuance();
                   nuanceBtnRef.current?.focus();
                 }
               }}
             >
-              <div className="pia-nuance-popup-head">
-                <span className="pia-nuance-badge">
-                  <span className="pia-nuance-badge-dot" aria-hidden="true" />
-                  <span>{nuanceCopy.tones[activeNuanceTone]}</span>
-                </span>
-                <div className="pia-nuance-popup-actions">
-                  {turns.length > 1 && (
-                    <span className="pia-nuance-turn-chip" aria-hidden="true">
-                      {currentTurnIdx + 1}/{turns.length}
-                    </span>
-                  )}
-                  <button
-                    type="button"
-                    className="pia-nuance-minimize"
-                    aria-label={nuanceCopy.minimizeTitle}
-                    title={nuanceCopy.minimizeTitle}
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      handleMinimizeNuance();
-                    }}
-                    onDoubleClick={(e) => e.stopPropagation()}
-                  >
-                    <MinimizeMinusSvg />
-                  </button>
-                </div>
-              </div>
-              <p className="pia-nuance-popup-text">
-                {renderNuanceHighlights(activeTurnNuance)}
-              </p>
-              <div className="pia-nuance-popup-foot" aria-hidden="true">
-                <span className="pia-nuance-dbl-hint">{nuanceCopy.dblClickHint}</span>
-              </div>
+              <button
+                type="button"
+                className="pia-nuance-close"
+                aria-label={nuanceCopy.closeTitle}
+                title={nuanceCopy.closeTitle}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  handleCloseNuance();
+                }}
+                onDoubleClick={(e) => e.stopPropagation()}
+              >
+                <CloseCrossSvg />
+              </button>
+
+              {activeTurnNuanceItems.length > 0 ? (
+                <ul className="pia-nuance-list">
+                  {activeTurnNuanceItems.map((item, idx) => (
+                    <li
+                      key={`${activeTurn.id}-${idx}`}
+                      className={`pia-nuance-item is-tone-${item.color}${hoveredNuanceIdx === idx ? ' is-hovered' : ''}`}
+                      onMouseEnter={() => setHoveredNuanceIdx(idx)}
+                      onMouseLeave={() => setHoveredNuanceIdx(null)}
+                    >
+                      <span className="pia-nuance-chip" lang="en">
+                        {item.phrase}
+                      </span>
+                      <p className="pia-nuance-item-note">{item.text}</p>
+                      {item.example && (
+                        <p className="pia-nuance-item-example">
+                          <span className="pia-nuance-ex-arrow" aria-hidden="true">→</span>
+                          <span className="pia-nuance-ex-en" lang="en">{item.example}</span>
+                          {item.exampleMeaning && (
+                            <span className="pia-nuance-ex-sub" lang={lang}>
+                              {item.exampleMeaning}
+                            </span>
+                          )}
+                        </p>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="pia-nuance-popup-text">
+                  {renderRichInline(activeTurnNuance)}
+                </p>
+              )}
             </aside>
           )}
           {isSpeechActive && (
@@ -1526,7 +1524,14 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
                 <React.Fragment key={index}>
                   {index > 0 && ' '}
                   <span className={index === activeSentenceIdx ? 'is-current-sentence' : undefined}>
-                    {renderSubtleHighlights(sentence, activeTurn.highlights)}
+                    {nuanceOpen && activeTurn.nuanceItems?.length
+                      ? renderNuanceColorCodedSentence(
+                          sentence,
+                          activeTurn.nuanceItems,
+                          hoveredNuanceIdx,
+                          setHoveredNuanceIdx
+                        )
+                      : renderSubtleHighlights(sentence, activeTurn.highlights)}
                   </span>
                 </React.Fragment>
               ))}
@@ -1558,16 +1563,13 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
                 lang={lang}
                 aria-pressed={nuanceOpen}
                 aria-expanded={nuanceOpen}
-                aria-controls={nuanceOpen && activeTurnNuance ? `${captionId}-nuance-card` : undefined}
+                aria-controls={nuanceOpen && hasActiveNuance ? `${captionId}-nuance-card` : undefined}
                 aria-label={nuanceOpen ? nuanceCopy.hideTitle : nuanceCopy.showTitle}
                 title={nuanceOpen ? nuanceCopy.hideTitle : nuanceCopy.showTitle}
                 onClick={handleToggleNuance}
               >
                 <NuanceSparkSvg size={14} />
                 <span className="pia-caption-nuance-copy">{nuanceCopy.label}</span>
-                {nuanceOpen && activeTurnNuance && (
-                  <span className="pia-nuance-btn-dot" aria-hidden="true" />
-                )}
               </button>
             )}
             {lineStepper}

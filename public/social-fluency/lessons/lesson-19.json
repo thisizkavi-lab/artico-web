@@ -798,7 +798,45 @@
                 "ne": "तिम्रो दाजुभाइ दिदीबहिनी कोही छन्?",
                 "zh": "你有兄弟姐妹吗？",
                 "ko": "형제자매 있어?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Do you have any",
+                  "color": "blue",
+                  "note": {
+                    "en": "Friendly, open-ended starter for getting to know someone's family or background.",
+                    "ja": "初対面や雑談で「〜はいますか？」と気軽に相手のことを尋ねる切り出し方です。",
+                    "ne": "चिनजानको कुराकानीमा 'तपाईंसँग ... छ?' भनेर सहजै सोध्ने तरिका हो।",
+                    "zh": "闲聊认识新朋友时常用，用轻松开放的问法了解对方情况。",
+                    "ko": "가볍게 서로를 알아가는 대화에서 상대방에 대해 편하게 묻는 시작 표현입니다."
+                  },
+                  "example": "Do you have any pets at your apartment?",
+                  "exampleMeaning": {
+                    "ja": "アパートで何かペットは飼っていますか？",
+                    "ne": "के तपाईंको अपार्टमेन्टमा कुनै घरपालुवा जनावर छन्?",
+                    "zh": "你在公寓里养宠物了吗？",
+                    "ko": "아파트에서 반려동물 키우는 거 있어요?"
+                  }
+                },
+                {
+                  "phrase": "brothers or sisters",
+                  "color": "amber",
+                  "note": {
+                    "en": "Warm, everyday wording that feels much more natural in speech than siblings.",
+                    "ja": "「siblings」よりも普段の会話では温かみがあり、ずっと自然に使われます。",
+                    "ne": "औपचारिक शब्दभन्दा बोलीचालीमा 'दाजुभाइ वा दिदीबहिनी' भन्नु धेरै स्वाभाविक सुनिन्छ।",
+                    "zh": "在日常口语中，说“兄弟姐妹”比用书面词更亲切自然。",
+                    "ko": "딱딱한 단어 대신 일상 대화에서 훨씬 더 따뜻하고 자연스럽게 쓰는 말입니다."
+                  },
+                  "example": "Do your brothers or sisters live nearby too?",
+                  "exampleMeaning": {
+                    "ja": "ご兄弟や姉妹もこの近くに住んでいるんですか？",
+                    "ne": "के तपाईंका दाजुभाइ वा दिदीबहिनीहरू पनि नजिकै बस्नुहुन्छ?",
+                    "zh": "你的兄弟姐妹也住在这附近吗？",
+                    "ko": "형제자매분들도 다 근처에 사시나요?"
+                  }
+                }
+              ]
             },
             {
               "id": "l19-c1-t2",
@@ -818,7 +856,45 @@
                 "ne": "अँ, हामी तीन जना छौँ, म जेठो हो! अनि तिम्रो परिवार चाहिँ ठूलो छ?",
                 "zh": "有啊，家里三个孩子，我是老大！你呢，家里人多吗？",
                 "ko": "응, 나 셋 중 첫째야! 너는 가족이 많은 편이야?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "I'm the oldest of three",
+                  "color": "blue",
+                  "note": {
+                    "en": "Neat, natural phrase sharing both your birth order and total sibling count.",
+                    "ja": "「3人きょうだいの一番上」と順番と人数をひとことで伝える便利な言い方です。",
+                    "ne": "तीन जनामध्ये सबैभन्दा जेठो हुँ भनेर जन्मक्रम र सङ्ख्या एकैचोटि बताउने तरिका हो।",
+                    "zh": "一句话同时交代清楚家里有几个孩子以及自己的排行。",
+                    "ko": "셋 중 첫째라고 형제 수와 서열을 한 번에 깔끔하게 말하는 표현입니다."
+                  },
+                  "example": "I'm the oldest of three, so I always babysat.",
+                  "exampleMeaning": {
+                    "ja": "3人きょうだいの一番上だったから、いつも下の子の面倒を見てたよ。",
+                    "ne": "म तीन जनामध्ये जेठो भएकाले सधैं भाइबहिनी हेर्नुपर्थ्यो।",
+                    "zh": "我是老大，家里一共三个孩子，所以我以前老得看弟弟妹妹。",
+                    "ko": "제가 셋 중 첫째라서 늘 동생들을 돌봤어요."
+                  }
+                },
+                {
+                  "phrase": "Do you have a big family?",
+                  "color": "amber",
+                  "note": {
+                    "en": "Returns the question warmly to keep the get-to-know-you conversation balanced.",
+                    "ja": "自分の話をしたあと、相手にも同じテーマを返して会話を弾ませます。",
+                    "ne": "आफ्नो कुरा भनिसकेपछि कुराकानी अगाडि बढाउन उही विषयमा न्यानो प्रश्न फर्काइन्छ।",
+                    "zh": "介绍完自己后把话题自然抛回给对方，让聊天有来有往。",
+                    "ko": "내 이야기를 한 뒤 상대에게도 질문을 건네 대화가 자연스럽게 이어지게 합니다."
+                  },
+                  "example": "Holidays must be lively! Do you have a big family?",
+                  "exampleMeaning": {
+                    "ja": "連休はにぎやかだろうね！大家族なんですか？",
+                    "ne": "चाडपर्व रमाइलो हुँदो हो! के तपाईंको परिवार ठूलो छ?",
+                    "zh": "过节一定很热闹吧！你家里人很多吗？",
+                    "ko": "명절에는 엄청 북적이겠네요! 대가족이신가요?"
+                  }
+                }
+              ]
             },
             {
               "id": "l19-c1-t3",
@@ -838,7 +914,63 @@
                 "ne": "अहँ, म त एक्लो सन्तान हो! अनि तिमीहरू राम्रै मिल्छौ?",
                 "zh": "没有，我是独生子女！你们平时感情挺好吧？",
                 "ko": "아니, 나 외동이야! 너희 꽤 친한 편이야?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "I'm an only child!",
+                  "color": "blue",
+                  "note": {
+                    "en": "Everyday way to say you grew up with no brothers or sisters.",
+                    "ja": "「一人っ子なんです」と自分の家族構成を明るく伝える定番フレーズです。",
+                    "ne": "दाजुभाइ वा दिदीबहिनी नभएको 'एक्लै सन्तान हुँ' भनेर सहजै बताउने वाक्यांश हो।",
+                    "zh": "表达“我是独生子女”的标准日常口语说法。",
+                    "ko": "형제자매 없이 자란 외동이라는 뜻의 가장 흔한 일상 표현입니다."
+                  },
+                  "example": "I'm an only child, so my house was always quiet.",
+                  "exampleMeaning": {
+                    "ja": "一人っ子だったから、家はいつも静かだったよ。",
+                    "ne": "म एक्लै सन्तान भएकाले मेरो घर सधैं शान्त हुन्थ्यो।",
+                    "zh": "我是独生子女，所以家里以前总是很安静。",
+                    "ko": "저는 외동이라서 집이 늘 조용했어요."
+                  }
+                },
+                {
+                  "phrase": "Are you guys",
+                  "color": "amber",
+                  "note": {
+                    "en": "Casual, friendly plural pronoun for addressing or asking about a close group.",
+                    "ja": "男女を問わず「あなたたち・みんな」と親しみを込めてまとめる口語表現です。",
+                    "ne": "समूह वा परिवारका सदस्यलाई अनौपचारिक र आत्मीय रूपमा सम्बोधन गर्ने तरिका हो।",
+                    "zh": "在口语里用来亲切地指代“你们几个”，不论男女都适用。",
+                    "ko": "성별에 상관없이 여러 명을 친근하게 묶어 가리킬 때 쓰는 구어체입니다."
+                  },
+                  "example": "Are you guys ready to order breakfast yet?",
+                  "exampleMeaning": {
+                    "ja": "みんな、朝ごはんの注文はもう決まった？",
+                    "ne": "तपाईंहरू बिहानको खाजा अर्डर गर्न तयार हुनुभयो?",
+                    "zh": "你们几个准备好点早饭了吗？",
+                    "ko": "여러분, 아침 식사 주문할 준비되셨나요?"
+                  }
+                },
+                {
+                  "phrase": "pretty close",
+                  "color": "mint",
+                  "note": {
+                    "en": "Warm way to ask whether family members or friends share a strong bond.",
+                    "ja": "家族や仲間同士の仲が良いかどうかを、重くならずに聞く優しい言い方です。",
+                    "ne": "परिवार वा साथीहरूबीचको सम्बन्ध कत्तिको नजिक र आत्मीय छ भनेर सोध्ने तरिका हो।",
+                    "zh": "自然地询问关系是不是很亲近，语气轻松友好。",
+                    "ko": "서로 사이가 돈독하고 가까운지 부담 없이 물어보는 따뜻한 표현입니다."
+                  },
+                  "example": "My college roommates and I are still pretty close.",
+                  "exampleMeaning": {
+                    "ja": "大学のルームメイトとは今でもけっこう仲が良いんだ。",
+                    "ne": "कलेजका मेरा रुममेट र म अझै पनि निकै नजिक छौं।",
+                    "zh": "我和大学室友现在关系依然挺好的。",
+                    "ko": "대학 시절 룸메이트들이랑 지금도 꽤 친하게 지내요."
+                  }
+                }
+              ]
             },
             {
               "id": "l19-c1-t4",
@@ -857,7 +989,45 @@
                 "ne": "अँ, हामी एकदमै मिल्छौँ, दिनदिनैजसो कुरा हुन्छ।",
                 "zh": "对，我们特别亲，几乎天天聊天。",
                 "ko": "응, 엄청 친해. 거의 매일 연락해."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "we're super close",
+                  "color": "blue",
+                  "note": {
+                    "en": "Enthusiastic, warm phrase showing a tight, supportive bond with someone.",
+                    "ja": "「すごく仲がいいんだ」と親密さを元気よく、温かく伝える言い方です。",
+                    "ne": "हामीबीच एकदमै गहिरो र न्यानो सम्बन्ध छ भनेर खुसीसाथ बताउने तरिका हो।",
+                    "zh": "用热情口吻说明彼此关系非常铁、特别亲密。",
+                    "ko": "서로 엄청나게 가깝고 돈독한 사이라는 걸 반갑게 전하는 표현입니다."
+                  },
+                  "example": "My neighbors and I are super close and share meals.",
+                  "exampleMeaning": {
+                    "ja": "ご近所さんとはすごく仲が良くて、よく料理を分け合うんだ。",
+                    "ne": "मेरा छिमेकी र म एकदमै नजिक छौं र खाना बाँडेर खान्छौं।",
+                    "zh": "我和邻居关系特别好，经常一起分享饭菜。",
+                    "ko": "이웃들이랑 엄청 친해서 음식도 자주 나눠 먹어요."
+                  }
+                },
+                {
+                  "phrase": "we talk almost every day",
+                  "color": "amber",
+                  "note": {
+                    "en": "Adds a concrete, relatable detail that shows how close the relationship really is.",
+                    "ja": "「ほぼ毎日話すよ」と具体的な行動を添えて仲の良さを実感させます。",
+                    "ne": "'हामी झन्डै हरेक दिन कुरा गर्छौं' भन्ने व्यावहारिक उदाहरणले आत्मीयता देखाउँछ।",
+                    "zh": "用“几乎每天都聊天”这个具体细节，把关系好表现得更真实。",
+                    "ko": "거의 매일 연락한다는 구체적인 일상을 덧붙여 친밀함을 실감 나게 합니다."
+                  },
+                  "example": "Even across time zones, we talk almost every day.",
+                  "exampleMeaning": {
+                    "ja": "時差があっても、私たちはほぼ毎日話しているよ。",
+                    "ne": "समय क्षेत्र फरक भए पनि हामी झन्डै हरेक दिन कुरा गर्छौं।",
+                    "zh": "就算有时差，我们几乎每天都通话聊天。",
+                    "ko": "시차가 있어도 우리는 거의 매일 통화해요."
+                  }
+                }
+              ]
             }
           ]
         }
@@ -1203,7 +1373,45 @@
                 "ne": "तिमी एक्लै बस्छौ कि रुममेटहरूसँग?",
                 "zh": "你是自己住，还是跟室友合租？",
                 "ko": "혼자 살아, 아니면 룸메이트 있어?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "live solo",
+                  "color": "blue",
+                  "note": {
+                    "en": "Casual, upbeat way to ask whether someone lives alone in their apartment.",
+                    "ja": "「一人暮らし？」を少しこなれた明るい響きで聞く現代的な表現です。",
+                    "ne": "एक्लै बस्नुहुन्छ कि भनेर सोध्ने आधुनिक र सहज बोलीचालीको शैली हो।",
+                    "zh": "用来问对方是不是一个人独居，语气轻松带点现代感。",
+                    "ko": "혼자 자취하는지 가볍고 경쾌한 어감으로 묻는 현대적인 표현입니다."
+                  },
+                  "example": "I liked having roommates, but now I live solo.",
+                  "exampleMeaning": {
+                    "ja": "ルームシェアも楽しかったけど、今は一人暮らしをしているよ。",
+                    "ne": "मलाई रुममेटसँग बस्न मन पर्थ्यो, तर अहिले म एक्लै बस्छु।",
+                    "zh": "以前我也喜欢和室友住，不过现在我自己一个人住。",
+                    "ko": "예전엔 룸메이트랑 사는 게 좋았는데 지금은 혼자 살아요."
+                  }
+                },
+                {
+                  "phrase": "or do you have roommates?",
+                  "color": "amber",
+                  "note": {
+                    "en": "Offers the common alternative neutrally so either answer feels totally normal.",
+                    "ja": "「それともシェアしてる？」と両方の選択肢をフラットに並べる聞き方です。",
+                    "ne": "दुवै अवस्था सामान्य मानिने गरी अर्को विकल्प सहज रूपमा प्रस्तुत गरिन्छ।",
+                    "zh": "自然地给出另一种常见居住方式，让对方怎么回答都很自在。",
+                    "ko": "혼자 살든 같이 살든 다 자연스럽다는 듯 다른 선택지를 편하게 묻습니다."
+                  },
+                  "example": "Did you rent a studio, or do you have roommates?",
+                  "exampleMeaning": {
+                    "ja": "ワンルームを借りたんですか、それともルームメイトがいますか？",
+                    "ne": "तपाईंले स्टुडियो भाडामा लिनुभयो कि रुममेटहरू छन्?",
+                    "zh": "你是租了单身公寓，还是和室友合租？",
+                    "ko": "원룸을 얻으셨나요, 아니면 룸메이트가 있나요?"
+                  }
+                }
+              ]
             },
             {
               "id": "l19-c2-t2",
@@ -1222,7 +1430,63 @@
                 "ne": "दुई जना रुममेट छन्। यतातिर त उनीहरू नै मेरो आफ्नै परिवार जस्ता भएका छन्।",
                 "zh": "两个室友。在这边，他们基本上就是我自己的家人了。",
                 "ko": "룸메이트 둘이랑 같이 살아요. 여기서는 거의 제가 선택한 가족이나 다름없어요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "They're basically",
+                  "color": "blue",
+                  "note": {
+                    "en": "Warm softener meaning something feels completely true in practice, if not literally.",
+                    "ja": "「実質〜みたいなものだよ」と親しみや実感を込めて例える口語表現です。",
+                    "ne": "शब्दशः नभए पनि व्यवहारमा उस्तै हो भनेर बुझाउने सहज वाक्यांश हो।",
+                    "zh": "意思是“简直就是、差不多算”，用来自然地做比喻。",
+                    "ko": "말 그대로는 아니어도 실질적으로는 정말 그렇다는 뜻의 자연스러운 말입니다."
+                  },
+                  "example": "My coworkers are basically my lunch club every day.",
+                  "exampleMeaning": {
+                    "ja": "職場の同僚は実質、毎日のランチ仲間みたいなものだよ。",
+                    "ne": "मेरा सहकर्मीहरू त हरेक दिनका खाजा साथी जस्तै भइसके।",
+                    "zh": "我的同事们简直就是我每天的饭搭子俱乐部。",
+                    "ko": "회사 동료들이 사실상 매일 함께하는 점심 모임 멤버예요."
+                  }
+                },
+                {
+                  "phrase": "chosen family",
+                  "color": "amber",
+                  "note": {
+                    "en": "Heartfelt term for close friends who care for and support you like family.",
+                    "ja": "血縁を超えて家族のように支え合う大切な仲間を指す温かい言葉です。",
+                    "ne": "रगतको नाता नभए पनि परिवार जस्तै साथ दिने नजिकका साथीहरूलाई भनिने आत्मीय शब्द हो।",
+                    "zh": "温暖真诚的表达，指像家人一样相互扶持的挚友。",
+                    "ko": "피를 나누진 않았지만 가족처럼 서로를 아끼고 의지하는 소중한 사람들을 뜻합니다."
+                  },
+                  "example": "After moving abroad, my soccer team became my chosen family.",
+                  "exampleMeaning": {
+                    "ja": "海外に引っ越してから、サッカーチームが第二の家族みたいになったよ。",
+                    "ne": "विदेश सरेपछि मेरो फुटबल टोली मेरो चुनिएको परिवार बन्यो।",
+                    "zh": "搬到国外之后，我的足球队就像我选择的家人一样。",
+                    "ko": "해외로 이사 온 뒤에는 축구팀이 제 가족 같은 존재가 됐어요."
+                  }
+                },
+                {
+                  "phrase": "out here",
+                  "color": "mint",
+                  "note": {
+                    "en": "Refers casually to the city where you live now, away from your hometown.",
+                    "ja": "実家や地元から離れた「今住んでいるこの街では」を表す日常表現です。",
+                    "ne": "आफ्नो गृहनगरबाट टाढा अहिले बसिरहेको ठाउँलाई जनाउने अनौपचारिक वाक्यांश हो।",
+                    "zh": "指远离家乡、目前生活的这座城市或这片地方。",
+                    "ko": "고향에서 떨어져 나와 지금 지내고 있는 이곳을 가리키는 일상 표현입니다."
+                  },
+                  "example": "Rent is pricey out here, but the parks are great.",
+                  "exampleMeaning": {
+                    "ja": "こっちは家賃が高いけど、公園がすごくいいんだよね。",
+                    "ne": "यतातिर कोठाभाडा महँगो छ, तर पार्कहरू राम्रा छन्।",
+                    "zh": "这边房租虽然贵，不过公园环境特别棒。",
+                    "ko": "여기는 월세가 비싸긴 한데 공원이 정말 좋아요."
+                  }
+                }
+              ]
             },
             {
               "id": "l19-c2-t3",
@@ -1241,7 +1505,45 @@
                 "ne": "त्यो त कति राम्रो। तिम्रो आमाबुबा अझै उतै घरतिरै हुनुहुन्छ?",
                 "zh": "那真不错。你爸妈还在老家吗？",
                 "ko": "그거 참 좋네요. 부모님은 아직 고향에 계세요?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "That's really nice.",
+                  "color": "blue",
+                  "note": {
+                    "en": "Genuine, warm reaction appreciating what someone shared before moving to a new question.",
+                    "ja": "相手の話に「それすごく素敵だね」と素直に共感してから次の質問へ移ります。",
+                    "ne": "अरूको कुरा सुनेर साँच्चै राम्रो लाग्यो भनी सहानुभूति जनाउने न्यानो प्रतिक्रिया हो।",
+                    "zh": "真诚地对刚才的话表示赞叹和认可，再顺势引出下一个问题。",
+                    "ko": "상대가 나눈 이야기에 진심으로 따뜻하게 공감한 뒤 다음 질문을 건넵니다."
+                  },
+                  "example": "You cook together every Sunday? That's really nice.",
+                  "exampleMeaning": {
+                    "ja": "毎週日曜にみんなで料理するの？それすごく素敵だね。",
+                    "ne": "तपाईंहरू हरेक आइतबार सँगै पकाउनुहुन्छ? त्यो त साँच्चै राम्रो हो।",
+                    "zh": "你们每周日都一起做饭吗？那真不错。",
+                    "ko": "매주 일요일마다 같이 요리해 먹는다고요? 정말 보기 좋네요."
+                  }
+                },
+                {
+                  "phrase": "still back home",
+                  "color": "amber",
+                  "note": {
+                    "en": "Gentle, everyday way to ask if someone's parents live in their hometown.",
+                    "ja": "「今も地元・実家に住んでいるの？」と柔らかく尋ねる親しみやすい言い方です。",
+                    "ne": "आमाबुबा अझै जन्मघर वा पुर्ख्यौली ठाउँमै हुनुहुन्छ कि भनेर सोध्ने नम्र तरिका हो।",
+                    "zh": "温和地询问对方父母是否依然住在老家。",
+                    "ko": "부모님이 여전히 고향이나 본가에 계시는지 부드럽게 묻는 말입니다."
+                  },
+                  "example": "My grandparents are still back home in the countryside.",
+                  "exampleMeaning": {
+                    "ja": "祖父母は今も田舎の地元に住んでいます。",
+                    "ne": "मेरा हजुरबुबा हजुरआमा अझै गाउँकै घरमा हुनुहुन्छ।",
+                    "zh": "我的爷爷奶奶依然住在乡下老家。",
+                    "ko": "조부모님은 아직도 시골 고향 집에 계세요."
+                  }
+                }
+              ]
             },
             {
               "id": "l19-c2-t4",
@@ -1260,7 +1562,63 @@
                 "ne": "ममी हुनुहुन्छ। बुबासँग चाहिँ साँच्चै भन्नुपर्दा अलिकति जटिल छ, त्यही भएर खासै कुरा हुँदैन।",
                 "zh": "我妈还在。我爸的话，说实话情况有点复杂，所以我们不太联系。",
                 "ko": "엄마는 거기 계세요. 아빠랑은 솔직히 좀 복잡해서 연락을 잘 안 해요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "With my dad, honestly,",
+                  "color": "blue",
+                  "note": {
+                    "en": "Signals gently that you are about to share a candid, slightly personal detail.",
+                    "ja": "「父に関しては正直なところ…」と少し個人的な本音を切り出す合図です。",
+                    "ne": "अलि व्यक्तिगत र साँचो कुरा भन्न लाग्दा नम्रतापूर्वक विषय मोड्ने तरिका हो।",
+                    "zh": "轻声铺垫一下，表示接下来要坦诚聊点比较私人的情况。",
+                    "ko": "조금 개인적이고 솔직한 속내를 털어놓기 전에 조심스럽게 운을 떼는 말입니다."
+                  },
+                  "example": "With my job, honestly, I'm ready for a change.",
+                  "exampleMeaning": {
+                    "ja": "仕事に関しては正直、そろそろ環境を変えたいんだ。",
+                    "ne": "मेरो कामको कुरा गर्दा, साँच्चै भन्नुपर्दा म अब परिवर्तन चाहन्छु।",
+                    "zh": "说实话，关于我的工作，我是时候换个环境了。",
+                    "ko": "직장 문제에 관해서는 솔직히 이제 변화를 주고 싶어요."
+                  }
+                },
+                {
+                  "phrase": "it's a little complicated",
+                  "color": "amber",
+                  "note": {
+                    "en": "Tactful, widely understood phrase for delicate situations without oversharing details.",
+                    "ja": "深い事情までは語らず「ちょっと複雑でね」と角を立てずに伝える定番表現です。",
+                    "ne": "सबै विवरण नखोलीकन संवेदनशील वा जटिल स्थिति बुझाउने शिष्ट वाक्यांश हो।",
+                    "zh": "委婉又得体地表示事情有点复杂，不必把细节全都说出来。",
+                    "ko": "세세한 사정을 다 말하지 않고도 미묘하고 복잡한 상황임을 완곡하게 전합니다."
+                  },
+                  "example": "Our travel plans are a little complicated this summer.",
+                  "exampleMeaning": {
+                    "ja": "この夏の旅行の予定はちょっとややこしいことになっているんだ。",
+                    "ne": "यो गर्मीमा हाम्रो यात्राको योजना अलि जटिल बनेको छ।",
+                    "zh": "我们今年夏天的旅行计划有点复杂。",
+                    "ko": "올여름 여행 계획이 조금 복잡하게 얽혀 있어요."
+                  }
+                },
+                {
+                  "phrase": "so we don't talk much",
+                  "color": "mint",
+                  "note": {
+                    "en": "States a personal boundary calmly in plain, low-drama everyday language.",
+                    "ja": "「だからあまり連絡を取っていない」と感情的にならず落ち着いて伝える言い方です。",
+                    "ne": "साधारण र शान्त भाषामा व्यक्तिगत दूरी वा सीमा स्पष्ट पार्ने तरिका हो।",
+                    "zh": "用平静朴实的语气说出彼此联系不多的现状，不显得尴尬。",
+                    "ko": "감정을 과장하지 않고 담담하고 편안한 말투로 거리를 두고 있음을 밝힙니다."
+                  },
+                  "example": "He moved far away, so we don't talk much anymore.",
+                  "exampleMeaning": {
+                    "ja": "彼が遠くへ引っ越したから、もうあまり話さなくなったんだ。",
+                    "ne": "ऊ धेरै टाढा सरेको छ, त्यसैले अब हाम्रो खासै कुराकानी हुँदैन।",
+                    "zh": "他搬到很远的地方去了，所以我们现在不太常联系了。",
+                    "ko": "그 친구가 멀리 이사 가서 요즘은 연락을 자주 안 해요."
+                  }
+                }
+              ]
             },
             {
               "id": "l19-c2-t5",
@@ -1273,7 +1631,63 @@
                 "Totally get that",
                 "Family stuff can be tough"
               ],
-              "avatar": "ben"
+              "avatar": "ben",
+              "nuanceItems": [
+                {
+                  "phrase": "Totally get that.",
+                  "color": "blue",
+                  "note": {
+                    "en": "Warm, supportive reply showing you understand completely without prying for details.",
+                    "ja": "詮索せずに「すごくよくわかるよ」と優しく受け止める共感のフレーズです。",
+                    "ne": "थप प्रश्न नगरी 'म त्यो पूरै बुझ्छु' भनेर न्यानो सहानुभूति देखाउने उत्तर हो।",
+                    "zh": "温暖地表示“完全理解”，不去追问隐私，让对方感到很舒服。",
+                    "ko": "더 캐묻지 않고 그 마음을 충분히 이해한다며 따뜻하게 공감해 주는 말입니다."
+                  },
+                  "example": "You need a quiet night in? Totally get that.",
+                  "exampleMeaning": {
+                    "ja": "今夜は家で静かに過ごしたい？すごくよくわかるよ。",
+                    "ne": "आज घरमै शान्तसँग बस्न मन छ? म पूरै बुझ्छु।",
+                    "zh": "想在家里安静待一晚？我完全理解。",
+                    "ko": "오늘은 집에서 조용히 쉬고 싶다고요? 완전 이해해요."
+                  }
+                },
+                {
+                  "phrase": "Family stuff can be tough.",
+                  "color": "amber",
+                  "note": {
+                    "en": "Validates someone's feelings gently using broad, non-judgmental phrasing.",
+                    "ja": "「家族のことって難しいよね」と相手の気持ちを否定せずそっと肯定します。",
+                    "ne": "कसैको भावनालाई सम्मान गर्दै 'पारिवारिक कुराहरू कहिलेकाहीँ कठिन हुन्छन्' भनी सान्त्वना दिन्छ।",
+                    "zh": "用宽容不评判的口吻肯定对方的感受，安慰得很有分寸。",
+                    "ko": "가족 문제는 힘들 수 있다며 판단 없이 상대의 감정을 부드럽게 다독여 줍니다."
+                  },
+                  "example": "Moving to a new city can be tough at first.",
+                  "exampleMeaning": {
+                    "ja": "新しい街への引っ越しは、最初は大変だったりするよね。",
+                    "ne": "नयाँ सहरमा सर्न सुरुमा अलि गाह्रो हुन सक्छ।",
+                    "zh": "刚搬到一个新城市，一开始确实会有点不容易。",
+                    "ko": "새로운 도시로 이사 오면 처음에는 힘들 수 있어요."
+                  }
+                },
+                {
+                  "phrase": "Glad you have",
+                  "color": "mint",
+                  "note": {
+                    "en": "Shifts smoothly to an encouraging positive note so the chat feels warm.",
+                    "ja": "「〜がいてよかったね」と前向きな話題へ優しく着地させる締めくくりです。",
+                    "ne": "कुराकानीलाई न्यानो र सकारात्मक मोडमा टुङ्ग्याउन प्रयोग हुने आत्मीय वाक्यांश हो।",
+                    "zh": "自然地把话题转向积极暖心的一面，让对话气氛重新明朗起来。",
+                    "ko": "대화가 무거워지지 않게 긍정적이고 따뜻한 면을 짚어 주며 마무리합니다."
+                  },
+                  "example": "Glad you have a sunny balcony to relax on.",
+                  "exampleMeaning": {
+                    "ja": "くつろげる日当たりのいいベランダがあってよかったね。",
+                    "ne": "तपाईंसँग आराम गर्न घाम लाग्ने बार्दली रहेछ, खुशी लाग्यो।",
+                    "zh": "真高兴你有个阳光充足的阳台可以放松。",
+                    "ko": "쉴 수 있는 햇살 좋은 발코니가 있어서 다행이네요."
+                  }
+                }
+              ]
             }
           ]
         }

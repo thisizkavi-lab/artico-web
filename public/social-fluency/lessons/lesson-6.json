@@ -484,14 +484,62 @@
                 "zh": "你平时看恐怖片吗？刚上映了一部新的。",
                 "ko": "혹시 공포 영화 좋아해요? 새로 나온 게 있더라고요."
               },
-              "nuance": {
-                "en": "Adding **\"at all\"** at the end gently tests the water — Sam isn't assuming Minho loves horror, so it gives him an easy out if he's not interested.",
-                "ja": "文末の **at all** は「少しでも興味ある？」と探りを入れるクッションです。相手が乗り気じゃなくても気まずくならずに断れるよう、さりげなく圧を下げています。",
-                "ne": "वाक्यको अन्त्यमा **\"at all\"** थप्दा हल्का सोधपुछको भाव आउँछ — स्यामले मिन्होलाई जबरजस्ती नगरी \"अलिअलि भए पनि मन पर्छ?\" भनेर सजिलै नाइँ भन्न मिल्ने ठाउँ राखेका छन्।",
-                "zh": "句尾加上 **\"at all\"** 就像随口探个口风——Sam 没预设对方一定喜欢，这样 Minho 就算不想看也能轻松拒绝，不会尴尬。",
-                "ko": "문장 끝에 **\"at all\"**을 붙이면 가볍게 떠보는 느낌이 돼요. 상대가 별로여도 부담 없이 거절할 수 있게 자연스럽게 여유를 주는 표현이에요."
-              },
-              "nuanceTone": "softener"
+              "nuanceItems": [
+                {
+                  "phrase": "Are you into",
+                  "color": "blue",
+                  "note": {
+                    "en": "Casual way to ask if someone likes something.",
+                    "ja": "「〜って好き？」と気軽に聞くときの表現。",
+                    "ne": "कसैलाई कुनै कुरा मन पर्छ कि भनेर अनौपचारिक रूपमा सोध्ने तरिका।",
+                    "zh": "轻松随意地问对方喜不喜欢某样东西的说法。",
+                    "ko": "상대에게 뭔가를 좋아하는지 가볍게 물어보는 표현."
+                  },
+                  "example": "Are you into hiking?",
+                  "exampleMeaning": {
+                    "ja": "ハイキングって好き？",
+                    "ne": "तपाईंलाई हाइकिङ मन पर्छ?",
+                    "zh": "你喜欢徒步吗？",
+                    "ko": "등산 좋아해요?"
+                  }
+                },
+                {
+                  "phrase": "at all",
+                  "color": "amber",
+                  "note": {
+                    "en": "Softens a yes/no question so it feels easy to say no.",
+                    "ja": "「少しでも〜？」と圧を下げて、断りやすくするひと言。",
+                    "ne": "प्रश्नलाई नरम बनाउँछ ताकि होइन भन्न पनि सहज लागोस्।",
+                    "zh": "用来柔化是非问句的语气，让对方更容易说不。",
+                    "ko": "질문의 부담을 낮춰서 상대가 편하게 거절할 수 있게 해주는 말."
+                  },
+                  "example": "Do you cook at all?",
+                  "exampleMeaning": {
+                    "ja": "料理って少しでもする？",
+                    "ne": "तपाईं अलिअलि खाना पकाउनुहुन्छ?",
+                    "zh": "你平时多少会做点饭吗？",
+                    "ko": "혹시 요리 조금이라도 해요?"
+                  }
+                },
+                {
+                  "phrase": "a new one out",
+                  "color": "mint",
+                  "note": {
+                    "en": "Means a movie, song, or book was just released.",
+                    "ja": "映画や曲、本が「新しく出たよ」と伝える自然な言い方。",
+                    "ne": "कुनै फिल्म, गीत वा किताब भर्खरै सार्वजनिक भएको जनाउने स्वाभाविक तरिका।",
+                    "zh": "表示电影、歌曲或书刚推出的自然说法。",
+                    "ko": "영화나 노래, 책이 새로 나왔다고 자연스럽게 알리는 표현."
+                  },
+                  "example": "Her new album is out.",
+                  "exampleMeaning": {
+                    "ja": "彼女の新アルバムが出たよ。",
+                    "ne": "उनको नयाँ एल्बम आएको छ।",
+                    "zh": "她的新专辑出来了。",
+                    "ko": "그녀의 새 앨범이 나왔어."
+                  }
+                }
+              ]
             },
             {
               "id": "l6-c1-t2",
@@ -512,14 +560,62 @@
                 "zh": "说实话，我对恐怖片不太感冒，真不太是我的菜。",
                 "ko": "솔직히 공포물은 별로 안 즐겨요. 제 취향은 아닌 것 같아요."
               },
-              "nuance": {
-                "en": "Saying \"I hate horror\" can feel blunt when a coworker suggests a plan. **\"Not huge on…\"** and **\"not really my thing\"** turn down the genre warmly without rejecting the person.",
-                "ja": "同僚の提案に「ホラーは嫌い」だと少し強く聞こえますよね。**not huge on** と **not really my thing** を重ねることで、「誘いはうれしいけどジャンルだけ合わない」と柔らかく伝えられます。",
-                "ne": "सहकर्मीले योजना सुनाउँदा सिधै \"मन पर्दैन\" भन्दा अलि रूखो सुनिन सक्छ। **\"not huge on\"** र **\"not really my thing\"** ले मान्छेलाई होइन, केवल त्यो जनरा मात्र आफ्नो रोजाइ होइन भनेर मीठो तरिकाले बताउँछ।",
-                "zh": "同事提议看电影时，直接说“我讨厌恐怖片”会有点生硬。用 **\"not huge on\"** 和 **\"not really my thing\"** 婉转表达，听起来只是不太感冒这个类型，完全不伤气氛。",
-                "ko": "동료의 제안에 \"공포 영화 싫어요\"라고 하면 딱딱해 보일 수 있어요. **\"not huge on\"**과 **\"not really my thing\"**을 쓰면 제안 자체가 아니라 장르만 취향이 아니라고 부드럽게 말할 수 있어요."
-              },
-              "nuanceTone": "softener"
+              "nuanceItems": [
+                {
+                  "phrase": "Honestly,",
+                  "color": "blue",
+                  "note": {
+                    "en": "Warm opener before giving a candid answer or declining.",
+                    "ja": "本音を言ったり断ったりする前に「正直ね」と柔らかく前置きする表現。",
+                    "ne": "साँचो कुरा भन्नु वा अस्वीकार गर्नुअघि नरम रूपमा सुरुवात गर्ने शब्द।",
+                    "zh": "在说出真实想法或婉拒前，用来温和开场的表达。",
+                    "ko": "솔직한 대답이나 거절을 하기 전에 부드럽게 운을 떼는 말."
+                  },
+                  "example": "Honestly, I'm pretty tired tonight.",
+                  "exampleMeaning": {
+                    "ja": "正直、今夜はちょっと疲れてて。",
+                    "ne": "साँच्चै भन्नुपर्दा, आज राति म निकै थाकेको छु।",
+                    "zh": "说实话，我今晚挺累的。",
+                    "ko": "솔직히 오늘 밤은 좀 피곤하네."
+                  }
+                },
+                {
+                  "phrase": "not huge on",
+                  "color": "amber",
+                  "note": {
+                    "en": "Polite way to say you do not love something without sounding harsh.",
+                    "ja": "「嫌い」と強く言わずに「あまり得意じゃなくて」と伝える言い方。",
+                    "ne": "कठोर नसुनिने गरी मलाई खासै मन पर्दैन भनेर विनम्रतापूर्वक भन्ने तरिका।",
+                    "zh": "不显得生硬地委婉表达不太喜欢的说法。",
+                    "ko": "싫다는 느낌을 세게 주지 않고 별로 즐기지 않는다고 완곡하게 말하는 표현."
+                  },
+                  "example": "I'm not huge on super sweet desserts.",
+                  "exampleMeaning": {
+                    "ja": "すごく甘いデザートはあまり得意じゃなくて。",
+                    "ne": "मलाई एकदमै गुलियो मिठाइ खासै मन पर्दैन।",
+                    "zh": "我不太爱吃太甜的甜点。",
+                    "ko": "아주 단 디저트는 별로 안 좋아해요."
+                  }
+                },
+                {
+                  "phrase": "not really my thing",
+                  "color": "mint",
+                  "note": {
+                    "en": "Makes it about personal taste so passing stays friendly.",
+                    "ja": "「自分の好みとは少し違って」と角を立てずに断る定番フレーズ。",
+                    "ne": "व्यक्तिगत रुचिको कुरा बनाएर मित्रवत तरिकाले अस्वीकार गर्ने सहज वाक्यांश।",
+                    "zh": "把原因归于个人口味，从而友好委婉地拒绝的常用说法。",
+                    "ko": "개인 취향 문제로 돌려서 기분 상하지 않게 거절하는 단골 표현."
+                  },
+                  "example": "Loud clubs aren't really my thing.",
+                  "exampleMeaning": {
+                    "ja": "にぎやかなクラブはあまり合わなくて。",
+                    "ne": "हल्लाखल्ला हुने क्लबहरू मेरो रोजाइमा खासै पर्दैनन्।",
+                    "zh": "吵闹的夜店不太合我的胃口。",
+                    "ko": "시끄러운 클럽은 제 스타일이 아니에요."
+                  }
+                }
+              ]
             },
             {
               "id": "l6-c1-t3",
@@ -539,14 +635,44 @@
                 "zh": "完全理解！那改看喜剧还是科幻片？",
                 "ko": "아, 충분히 이해해요! 대신 코미디랑 SF 중에 뭐가 좋아요?"
               },
-              "nuance": {
-                "en": "**\"Totally fair!\"** instantly clears any awkwardness after a \"no\" — it signals \"zero hard feelings\" and immediately keeps the plan moving with two easy options.",
-                "ja": "**Totally fair!** は相手の断りを「全然アリだよ、わかる！」と気持ちよく受け止めるひと言。気まずさを一瞬で消して、すぐ次の2択へつなげています。",
-                "ne": "**\"Totally fair!\"** ले अर्को मान्छेले नाइँ भन्दाको अप्ठ्यारोपन तुरुन्तै हटाउँछ — \"कुनै समस्या छैन\" भन्ने सन्देश दिएर तुरुन्तै अर्को दुई विकल्पतिर कुरा अगाडि बढाउँछ।",
-                "zh": "**\"Totally fair!\"** 在别人婉拒后特别好用——立刻传递出“完全理解、一点不介意”的轻松感，再顺手抛出两个新选项继续聊。",
-                "ko": "**\"Totally fair!\"**는 상대가 거절했을 때 어색함을 바로 풀어 주는 말이에요. \"충분히 그럴 수 있지!\"라고 받아준 뒤 곧바로 두 가지 대안을 제시해 흐름을 살려요."
-              },
-              "nuanceTone": "warmth"
+              "nuanceItems": [
+                {
+                  "phrase": "Totally fair!",
+                  "color": "mint",
+                  "note": {
+                    "en": "Friendly way to accept a no and clear any awkwardness right away.",
+                    "ja": "相手の断りを「全然わかるよ！」と気持ちよく受け止めるひと言。",
+                    "ne": "अर्काको अस्वीकारलाई सहजै स्वीकार गरेर असहजता हटाउने मित्रवत भनाइ।",
+                    "zh": "友好地接受对方拒绝并立刻化解尴尬的表达。",
+                    "ko": "상대의 거절을 쿨하게 받아주며 어색함을 바로 풀어주는 말."
+                  },
+                  "example": "Totally fair! Let's try another day.",
+                  "exampleMeaning": {
+                    "ja": "全然アリ！また別の日にしよう。",
+                    "ne": "बिल्कुल ठीक छ! अर्को दिन गरौंला नि।",
+                    "zh": "完全理解！我们改天再约吧。",
+                    "ko": "충분히 이해해! 다른 날에 하자."
+                  }
+                },
+                {
+                  "phrase": "Comedy or sci-fi instead?",
+                  "color": "blue",
+                  "note": {
+                    "en": "Use \"A or B instead?\" to pivot smoothly to two fresh options.",
+                    "ja": "A or B instead? で気まずくならず次の2択へ切り替えられる。",
+                    "ne": "असहज नबनी दुई नयाँ विकल्पमा सहजै मोडिन \"A or B instead?\" प्रयोग गरिन्छ।",
+                    "zh": "用“A or B instead?”可以自然顺滑地切换到两个新选项。",
+                    "ko": "\"A or B instead?\"를 쓰면 어색함 없이 새로운 두 가지 선택지로 자연스럽게 넘어가요."
+                  },
+                  "example": "Tea or juice instead?",
+                  "exampleMeaning": {
+                    "ja": "代わりに紅茶かジュースにする？",
+                    "ne": "बरु चिया कि जुस लिनुहुन्छ?",
+                    "zh": "那改喝茶还是果汁？",
+                    "ko": "대신 차나 주스로 할래요?"
+                  }
+                }
+              ]
             },
             {
               "id": "l6-c1-t4",
@@ -566,14 +692,44 @@
                 "zh": "我超迷科幻片，那是我最爱的类型！",
                 "ko": "저 SF 진짜 좋아해요. 제일 좋아하는 장르예요!"
               },
-              "nuance": {
-                "en": "Right after turning down horror, Minho brings the energy straight back up with **\"really into\"** — matching a soft \"no\" with genuine enthusiasm keeps choosing together fun.",
-                "ja": "さっきホラーを断った直後だからこそ、**really into** でぐっと熱量を上げています。「苦手なものは柔らかく、好きなものは嬉しそうに」すると予定決めが楽しくなります。",
-                "ne": "अघि हरर अस्वीकार गरेपछि मिन्होले **\"really into\"** भनेर तुरुन्तै उत्साह फर्काएका छन् — हल्का नाइँपछि मन परेको कुरामा खुसी देखाउँदा सँगै योजना बनाउन रमाइलो लाग्छ।",
-                "zh": "刚婉拒完恐怖片，Minho 马上用 **\"really into\"** 把气氛拉热——先温和说“不”，再热情接住喜欢的话题，一起挑电影就会很愉快。",
-                "ko": "방금 공포물을 거절한 직후라 **\"really into\"**로 분위기를 확 끌어올렸어요. 부드러운 거절 뒤에 진심 어린 호응을 더하면 함께 고르는 과정이 훨씬 즐거워져요."
-              },
-              "nuanceTone": "warmth"
+              "nuanceItems": [
+                {
+                  "phrase": "really into",
+                  "color": "mint",
+                  "note": {
+                    "en": "Enthusiastic way to say you genuinely love a hobby, food, or topic.",
+                    "ja": "趣味や食べ物に「すごくハマってる・大好き！」と伝える表現。",
+                    "ne": "कुनै सोख, खाना वा विषय साँच्चै मन पर्छ भनेर उत्साहका साथ भन्ने तरिका।",
+                    "zh": "热情表达自己非常喜欢某个爱好、食物或话题的说法。",
+                    "ko": "취미나 음식 등에 푹 빠져 있고 정말 좋아한다고 신나게 말하는 표현."
+                  },
+                  "example": "I'm really into photography lately.",
+                  "exampleMeaning": {
+                    "ja": "最近カメラにすごくハマってるんだ。",
+                    "ne": "आजकल मलाई फोटोग्राफीमा निकै रुचि लागेको छ।",
+                    "zh": "我最近特别迷上摄影了。",
+                    "ko": "요즘 사진 찍는 거에 푹 빠졌어."
+                  }
+                },
+                {
+                  "phrase": "my favorite genre",
+                  "color": "blue",
+                  "note": {
+                    "en": "Quick add-on (\"it's my favorite...\") to show real excitement.",
+                    "ja": "「いちばん好きな〜なんだ」と一言足すと、うれしさがしっかり伝わる。",
+                    "ne": "साँच्चिकैको उत्साह देखाउन छोटकरीमा \"मेरो मनपर्ने...\" थप्ने तरिका।",
+                    "zh": "顺带加上“它是我最喜欢的”来传达真实的热情。",
+                    "ko": "\"내가 제일 좋아하는 ~야\"라고 한마디 덧붙여 진심 어린 반가움을 전해요."
+                  },
+                  "example": "It's my favorite spot in town.",
+                  "exampleMeaning": {
+                    "ja": "この街でいちばん好きな場所なんだ。",
+                    "ne": "यो सहरमा मेरो सबैभन्दा मनपर्ने ठाउँ यही हो।",
+                    "zh": "这是我城里最喜欢的地方。",
+                    "ko": "이 동네에서 내가 제일 좋아하는 곳이야."
+                  }
+                }
+              ]
             }
           ]
         }
@@ -1012,14 +1168,44 @@
                 "zh": "今天午饭你想吃泰国菜还是三明治？",
                 "ko": "오늘 점심으로 태국 음식이랑 샌드위치 중에 뭐 먹을래요?"
               },
-              "nuance": {
-                "en": "Offering two clear choices (**\"A or B?\"**) is way easier for a coworker than an open \"What do you want to eat?\" — it takes the decision pressure right off.",
-                "ja": "「何食べたい？」とゼロから聞くより、**「AかBどっち？」**と2択にするほうが相手もずっと答えやすくなります。英語のランチ誘いでよく使われる気配りです。",
-                "ne": "\"के खाने?\" भनेर खुला प्रश्न सोध्नुभन्दा दुईवटा स्पष्ट विकल्प (**\"A or B?\"**) दिँदा सहकर्मीलाई रोज्न धेरै सजिलो हुन्छ र निर्णयको दबाब कम हुन्छ।",
-                "zh": "比起泛泛地问“中午吃什么？”，直接给两个具体选项（**\"A or B?\"**）会帮同事省去很多纠结，是日常约饭很体贴的问法。",
-                "ko": "\"점심 뭐 먹을래요?\"라고 막연하게 묻기보다 두 가지 선택지(**\"A or B?\"**)를 주면 상대가 훨씬 편하게 고를 수 있어요."
-              },
-              "nuanceTone": "flow"
+              "nuanceItems": [
+                {
+                  "phrase": "Thai or sandwiches",
+                  "color": "blue",
+                  "note": {
+                    "en": "Offering two concrete choices makes deciding much easier than an open question.",
+                    "ja": "「何がいい？」より具体的な2択にすると、相手もずっと選びやすい。",
+                    "ne": "खुला प्रश्नभन्दा दुई स्पष्ट विकल्प दिँदा निर्णय गर्न धेरै सजिलो हुन्छ।",
+                    "zh": "给出两个具体选择比开放式提问更容易让人做决定。",
+                    "ko": "막연한 질문보다 구체적인 두 가지 선택지를 주면 상대가 결정하기 훨씬 쉬워요."
+                  },
+                  "example": "Should we walk or take the bus?",
+                  "exampleMeaning": {
+                    "ja": "歩いて行く？それともバスにする？",
+                    "ne": "हामी हिँडेर जाने कि बस चढ्ने?",
+                    "zh": "我们走着去还是坐公交？",
+                    "ko": "걸어갈까, 아니면 버스 탈까?"
+                  }
+                },
+                {
+                  "phrase": "for lunch today?",
+                  "color": "amber",
+                  "note": {
+                    "en": "Ties a question to a specific plan (\"for dinner\", \"for the weekend\").",
+                    "ja": "for lunch や for dinner を添えると誘いがすっきり伝わる。",
+                    "ne": "प्रश्नलाई कुनै निश्चित योजना (जस्तै खाना वा सप्ताहान्त) सँग जोड्न प्रयोग हुन्छ।",
+                    "zh": "把问题和具体安排（比如晚饭或周末）自然地连在一起。",
+                    "ko": "질문을 저녁이나 주말 같은 구체적인 일정과 깔끔하게 연결해 주는 표현."
+                  },
+                  "example": "What are you thinking for dinner tonight?",
+                  "exampleMeaning": {
+                    "ja": "今夜の夕飯どうする？",
+                    "ne": "आज बेलुकाको खानामा के खाने सोच्दै हुनुहुन्छ?",
+                    "zh": "今晚晚饭你打算吃点啥？",
+                    "ko": "오늘 저녁 뭐 먹을 생각이에요?"
+                  }
+                }
+              ]
             },
             {
               "id": "l6-c2-t2",
@@ -1039,14 +1225,44 @@
                 "zh": "我有点偏向吃泰国菜！他家的面特别好吃。",
                 "ko": "저는 태국 음식 쪽이 좀 더 끌려요! 거기 면 요리가 진짜 맛있거든요."
               },
-              "nuance": {
-                "en": "**\"Kind of leaning toward…\"** says what you'd love while leaving room for the other person to chime in — much more collaborative than \"Let's eat Thai.\"",
-                "ja": "**kind of leaning toward** は「どちらかというと〜な気分」という柔らかい表現。「タイ料理にしよう」と決めつけず、相手の意見も聞ける余白を残しています。",
-                "ne": "**\"Kind of leaning toward…\"** ले आफ्नो इच्छा प्रष्ट पार्छ तर अर्को मान्छेलाई पनि राय राख्ने ठाउँ छोड्छ — सिधै \"थाई नै खाऊँ\" भन्नुभन्दा यो बढी मिलनसार सुनिन्छ।",
-                "zh": "**\"Kind of leaning toward…\"** 表达了你的偏好，又给对方留了商量的余地——比直接拍板说“我们吃泰国菜吧”听起来随和得多。",
-                "ko": "**\"Kind of leaning toward…\"**은 내 취향을 분명히 말하면서도 상대 의견에 열려 있다는 뉘앙스를 줘요. \"태국 음식 먹어요\"보다 훨씬 유연하게 들려요."
-              },
-              "nuanceTone": "softener"
+              "nuanceItems": [
+                {
+                  "phrase": "kind of leaning toward",
+                  "color": "amber",
+                  "note": {
+                    "en": "Shares your preference gently while leaving room for the other person.",
+                    "ja": "「どちらかというと〜かな」と控えめに希望を出し、相手の意見も聞ける表現。",
+                    "ne": "अर्को व्यक्तिको विचारको लागि पनि ठाउँ छोड्दै आफ्नो रोजाइ नम्रतापूर्वक राख्ने तरिका।",
+                    "zh": "温和表达自己的倾向，同时给对方留出发表意见的空间。",
+                    "ko": "상대의 의견도 존중하면서 내 선호를 부드럽게 꺼내는 표현."
+                  },
+                  "example": "I'm kind of leaning toward the blue jacket.",
+                  "exampleMeaning": {
+                    "ja": "どちらかというと青いジャケットがいいかな。",
+                    "ne": "मलाई अलि नीलो ज्याकेटतिर मन गइरहेको छ।",
+                    "zh": "我有点偏向那件蓝色夹克。",
+                    "ko": "난 파란색 재킷 쪽으로 마음이 좀 기울어."
+                  }
+                },
+                {
+                  "phrase": "Their noodles are delicious.",
+                  "color": "mint",
+                  "note": {
+                    "en": "One quick reason makes any suggestion feel warm and convincing.",
+                    "ja": "「あそこの〜がおいしいんだよ」と短い理由を添えると相手も乗りやすい。",
+                    "ne": "एउटा सानो कारण थप्दा कुनै पनि सुझाव आत्मीय र विश्वसनीय बन्छ।",
+                    "zh": "顺便附上一句简短理由，能让任何提议听起来更亲切更有说服力。",
+                    "ko": "짧은 이유를 하나 덧붙이면 어떤 제안도 따뜻하고 설득력 있게 들려요."
+                  },
+                  "example": "Their iced lattes are amazing.",
+                  "exampleMeaning": {
+                    "ja": "あそこのアイスラテ最高なんだよ。",
+                    "ne": "त्यहाँको आइस लाते त गजबको हुन्छ।",
+                    "zh": "他们家的冰拿铁超赞。",
+                    "ko": "거기 아이스 라떼 진짜 맛있어."
+                  }
+                }
+              ]
             },
             {
               "id": "l6-c2-t3",
@@ -1068,14 +1284,62 @@
                 "zh": "那我们就去那家泰国菜馆吧！坐室内还是露天座？你有偏好吗？",
                 "ko": "그럼 그 태국 음식점으로 가요! 실내랑 테라스 중에 어디가 좋아요? 딱히 상관없어요?"
               },
-              "nuance": {
-                "en": "Casual English loves **\"Let's do [place]\"** and **\"spot\"** (instead of \"restaurant\"). Adding **\"Do you care?\"** here isn't rude at all — in a friendly tone, it simply means \"Do you have a preference?\"",
-                "ja": "カジュアルな英語ではレストランを **spot** と呼び、**Let's do 〜** で軽やかに決めます。最後の **Do you care?** も冷たい意味ではなく、親しい間柄での「どっちか希望ある？」です。",
-                "ne": "दैनिक अङ्ग्रेजीमा रेस्टुरेन्टलाई **\"spot\"** र निर्णय गर्दा **\"Let's do...\"** भन्ने चलन छ। यहाँ **\"Do you care?\"** रूखो होइन — मिलनसार स्वरमा यसको अर्थ \"तपाईंको खास रोजाइ छ?\" भन्ने हो।",
-                "zh": "日常口语里常把小馆子叫 **\"spot\"**，用 **\"Let's do...\"** 爽快敲定。结尾的 **\"Do you care?\"** 在友好语气下完全不冲，就是“你有偏好吗？”的意思。",
-                "ko": "일상 영어에선 식당을 **\"spot\"**이라 부르고 **\"Let's do...\"**로 가볍게 결정해요. 끝의 **\"Do you care?\"**도 무례한 뜻이 아니라 친근한 톤으로 \"선호하는 자리 있어요?\"라는 뜻이에요."
-              },
-              "nuanceTone": "casual"
+              "nuanceItems": [
+                {
+                  "phrase": "Let's do the Thai spot",
+                  "color": "blue",
+                  "note": {
+                    "en": "\"Let's do [place/time]\" casually locks in a plan, and \"spot\" means a go-to place.",
+                    "ja": "Let's do 〜 で軽やかに予定を決め、spot で行きつけのお店をカジュアルに指す。",
+                    "ne": "\"Let's do [ठाउँ/समय]\" ले योजना सहजै पक्का गर्छ र \"spot\" ले मनपर्ने ठाउँ जनाउँछ।",
+                    "zh": "用“Let's do 某地或某时间”轻松敲定计划，spot 指常去的好地方。",
+                    "ko": "\"Let's do ~\"로 가볍게 약속을 정하고, \"spot\"으로 자주 가는 장소를 친근하게 가리켜요."
+                  },
+                  "example": "Let's do that coffee spot at noon.",
+                  "exampleMeaning": {
+                    "ja": "お昼にあのカフェにしよう。",
+                    "ne": "दिउँसो १२ बजे त्यो कफी पसलमा जाऔं न।",
+                    "zh": "我们中午去那家咖啡店吧。",
+                    "ko": "점심때 그 카페로 가자."
+                  }
+                },
+                {
+                  "phrase": "Inside or patio?",
+                  "color": "mint",
+                  "note": {
+                    "en": "Short \"A or B?\" question for fast, breezy everyday choices.",
+                    "ja": "フルの文にせず短い2択でパッと聞く、テンポのいいネイティブ感覚。",
+                    "ne": "दैनिक छनोटहरू छिटो र सहज रूपमा सोध्न प्रयोग हुने छोटो \"A कि B?\" प्रश्न।",
+                    "zh": "日常做决定时用来快速利落询问的简短二选一问句。",
+                    "ko": "일상적인 선택을 빠르고 경쾌하게 물어보는 짧은 \"A 아니면 B?\" 질문."
+                  },
+                  "example": "Hot or iced?",
+                  "exampleMeaning": {
+                    "ja": "ホットにする？アイスにする？",
+                    "ne": "तातो कि चिसो?",
+                    "zh": "热的还是冰的？",
+                    "ko": "따뜻한 거, 아니면 아이스?"
+                  }
+                },
+                {
+                  "phrase": "Do you care?",
+                  "color": "amber",
+                  "note": {
+                    "en": "In a warm tone, simply means \"Do you have a preference?\"",
+                    "ja": "優しいトーンで言えば冷たくなく、「どっちか希望ある？」という気軽な確認。",
+                    "ne": "न्यानो स्वरमा बोल्दा यसको अर्थ \"तपाईंको कुनै खास रोजाइ छ?\" भन्ने मात्र हुन्छ।",
+                    "zh": "用温和的语气说出来，意思就是“你有偏好的吗？”",
+                    "ko": "다정한 말투로 쓰면 차갑지 않고 \"혹시 원하는 쪽 있어?\"라는 가벼운 확인이에요."
+                  },
+                  "example": "Window or aisle, do you care?",
+                  "exampleMeaning": {
+                    "ja": "窓側と通路側、希望ある？",
+                    "ne": "झ्यालतिर कि छेउतिर, तपाईंलाई कुन ठीक लाग्छ?",
+                    "zh": "靠窗还是靠过道，你介意选哪个吗？",
+                    "ko": "창가 자리랑 복도 자리 중에 선호하는 거 있어?"
+                  }
+                }
+              ]
             },
             {
               "id": "l6-c2-t4",
@@ -1095,14 +1359,44 @@
                 "zh": "我哪个都行！你选吧。",
                 "ko": "저는 둘 다 좋아요! 그쪽이 고르세요."
               },
-              "nuance": {
-                "en": "**\"Either works for me!\"** sounds upbeat and genuinely happy with both choices — warmer than a flat \"I don't care,\" and **\"You pick\"** hands the choice over cleanly so they don't bounce back and forth.",
-                "ja": "**Either works for me!** は「どっちでも大歓迎！」という明るいニュアンス。\"I don't care\" よりずっと温かく、**You pick** を添えることで「どうぞ決めて！」と気持ちよく譲れます。",
-                "ne": "**\"Either works for me!\"** ले दुवै विकल्पमा साँच्चै खुसी छु भन्ने सकारात्मक भाव दिन्छ — रूखो \"I don't care\" भन्दा यो धेरै न्यानो सुनिन्छ, अनि **\"You pick\"** ले निर्णय सजिलै टुङ्ग्याउँछ।",
-                "zh": "**\"Either works for me!\"** 听起来爽快又真诚，比冷淡的“I don't care”温暖多了；补一句 **\"You pick\"** 让对方安心拍板，不用来回客气。",
-                "ko": "**\"Either works for me!\"**는 둘 다 정말 괜찮다는 밝은 느낌을 줘요. 무뚝뚝한 \"I don't care\"보다 훨씬 따뜻하고, **\"You pick\"**을 덧붙여 깔끔하게 선택을 맡겼어요."
-              },
-              "nuanceTone": "warmth"
+              "nuanceItems": [
+                {
+                  "phrase": "Either works for me!",
+                  "color": "mint",
+                  "note": {
+                    "en": "Upbeat way to say you are genuinely happy with both choices.",
+                    "ja": "「どっちでも大歓迎！」と明るく伝える表現。I don't care よりずっと温かい。",
+                    "ne": "दुवै विकल्पमा आफू साँच्चै खुसी छु भनेर उत्साहित हुँदै भन्ने तरिका।",
+                    "zh": "积极愉快地表示两个选择自己都很满意的说法。",
+                    "ko": "두 가지 선택지 모두 진심으로 좋다고 밝게 답하는 표현."
+                  },
+                  "example": "Tuesday or Wednesday? Either works for me!",
+                  "exampleMeaning": {
+                    "ja": "火曜でも水曜でも、どっちでも大丈夫！",
+                    "ne": "मंगलबार कि बुधबार? मलाई दुवै ठीक छ!",
+                    "zh": "周二还是周三？我哪天都可以！",
+                    "ko": "화요일이나 수요일? 난 둘 다 좋아!"
+                  }
+                },
+                {
+                  "phrase": "You pick.",
+                  "color": "blue",
+                  "note": {
+                    "en": "Cleanly hands the final choice over so you do not keep bouncing back and forth.",
+                    "ja": "「どうぞ決めて！」と気持ちよく譲って、迷いのラリーを終わらせるひと言。",
+                    "ne": "अल्मलिनुको सट्टा सहजै अन्तिम निर्णय अर्कालाई सुम्पिने छोटो वाक्यांश।",
+                    "zh": "干脆利落地把最终决定权交给对方，省得来回推让。",
+                    "ko": "서로 미루지 않도록 최종 결정을 상쾌하게 상대에게 넘기는 한마디."
+                  },
+                  "example": "Both movies look fun, you pick.",
+                  "exampleMeaning": {
+                    "ja": "どっちの映画もおもしろそう、決めていいよ。",
+                    "ne": "दुवै फिल्म रमाइलो देखिन्छन्, तपाईं नै छान्नुहोस्।",
+                    "zh": "两部电影看着都挺有意思，你来挑吧。",
+                    "ko": "두 영화 다 재밌어 보이네, 네가 골라."
+                  }
+                }
+              ]
             }
           ]
         }

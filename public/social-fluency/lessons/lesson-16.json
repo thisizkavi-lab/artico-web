@@ -801,7 +801,63 @@
                 "ne": "हजुर प्रायजसो कुन कुन बार अफिस आउनुहुन्छ?",
                 "zh": "你平时一般周几来公司？",
                 "ko": "보통 무슨 요일에 출근하세요?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "What days",
+                  "color": "blue",
+                  "note": {
+                    "en": "Asks which days of the week someone regularly does something in their routine.",
+                    "ja": "毎週どの曜日にそれをするか、いつもの予定を気軽に聞く表現です。",
+                    "ne": "हप्ताका कुन दिनमा नियमित रूपमा काम गरिन्छ भनेर सोध्ने स्वाभाविक तरिका हो।",
+                    "zh": "用来轻松询问对方每周固定在哪几天做某件事。",
+                    "ko": "매주 어떤 요일에 보통 그 일을 하는지 편하게 묻는 표현입니다."
+                  },
+                  "example": "What days do you go to the gym?",
+                  "exampleMeaning": {
+                    "ja": "普段どの曜日にジムに行っていますか？",
+                    "ne": "तपाईं कुन दिनहरूमा जिम जानुहुन्छ?",
+                    "zh": "你平时哪几天去健身房？",
+                    "ko": "보통 무슨 요일에 헬스장에 가나요?"
+                  }
+                },
+                {
+                  "phrase": "are you usually",
+                  "color": "amber",
+                  "note": {
+                    "en": "Checks someone's normal habit gently, leaving room for occasional exceptions.",
+                    "ja": "例外もある前提で、普段のパターンを柔らかく確認したいときに使います。",
+                    "ne": "कहिलेकाहीँ फरक पर्न सक्छ भन्ने बुझ्दै सामान्य बानी सोध्न प्रयोग हुन्छ।",
+                    "zh": "礼貌地确认对方平时的习惯安排，同时也留有灵活余地。",
+                    "ko": "예외가 있을 수 있음을 염두에 두고 평소 일정을 부드럽게 묻는 말입니다."
+                  },
+                  "example": "Are you usually home around dinner time?",
+                  "exampleMeaning": {
+                    "ja": "夕飯どきは普段お家にいますか？",
+                    "ne": "के तपाईं प्रायः बेलुकाको खाना खाने बेला घरमै हुनुहुन्छ?",
+                    "zh": "你晚饭时间平时一般在家吗？",
+                    "ko": "저녁 시간쯤에는 보통 집에 있나요?"
+                  }
+                },
+                {
+                  "phrase": "in the office",
+                  "color": "mint",
+                  "note": {
+                    "en": "Natural everyday phrase for working at your workplace instead of remotely.",
+                    "ja": "在宅ではなく実際に職場に出社している状態を表す定番フレーズです。",
+                    "ne": "घरबाट होइन कि कार्यालयमै गएर काम गरिरहेको जनाउने सामान्य वाक्यांश हो।",
+                    "zh": "表示在公司办公室现场上班，而不是居家办公的自然说法。",
+                    "ko": "재택이 아니라 실제로 사무실에 출근해 있다는 뜻의 일상적인 표현입니다."
+                  },
+                  "example": "She is in the office every Friday morning.",
+                  "exampleMeaning": {
+                    "ja": "彼女は毎週金曜の午前中は出社しています。",
+                    "ne": "उनी हरेक शुक्रबार बिहान अफिसमै हुन्छिन्।",
+                    "zh": "她每周五上午都在办公室上班。",
+                    "ko": "그녀는 매주 금요일 오전마다 사무실에 출근합니다."
+                  }
+                }
+              ]
             },
             {
               "id": "l16-c1-t2",
@@ -820,7 +876,63 @@
                 "ne": "सोमबार र बुधबार! मङ्गलबार र बिहीबार चाहिँ म घरबाटै काम गर्छु।",
                 "zh": "周一和周三！周二、周四我在家办公。",
                 "ko": "월요일이랑 수요일에 나가요! 화요일, 목요일에는 재택근무해요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Mondays and Wednesdays!",
+                  "color": "blue",
+                  "note": {
+                    "en": "Adding an s to weekday names shows a recurring weekly routine, not once.",
+                    "ja": "曜日を複数形にすることで、一回限りではなく毎週繰り返す予定を表します。",
+                    "ne": "बारको नाम बहुवचनमा राख्दा एक पटक मात्र नभई हरेक हप्ताको तालिका बुझाउँछ।",
+                    "zh": "把星期几变成复数形式，表示每周都会重复的固定安排。",
+                    "ko": "요일 뒤에 s를 붙이면 한 번이 아니라 매주 반복되는 일정을 뜻합니다."
+                  },
+                  "example": "I take piano lessons on Saturdays and Sundays.",
+                  "exampleMeaning": {
+                    "ja": "毎週土日にピアノのレッスンを受けています。",
+                    "ne": "म हरेक शनिबार र आइतबार पियानो कक्षा लिन्छु।",
+                    "zh": "我每周六和周日都上钢琴课。",
+                    "ko": "저는 매주 토요일과 일요일에 피아노 레슨을 받습니다."
+                  }
+                },
+                {
+                  "phrase": "On Tuesdays and Thursdays,",
+                  "color": "amber",
+                  "note": {
+                    "en": "Opens the second sentence cleanly to contrast the rest of your weekly schedule.",
+                    "ja": "対比する別の曜日を文頭に出して、週のスケジュールをわかりやすく整理します。",
+                    "ne": "बाँकी दिनको तालिका तुलना गरेर स्पष्ट पार्न वाक्यको सुरुमा राखिन्छ।",
+                    "zh": "放在句首用来自然引出对比，让一周的安排听起来更清晰。",
+                    "ko": "문장 앞에 두어 다른 요일들과 대비되는 일정을 깔끔하게 정리해 줍니다."
+                  },
+                  "example": "On Mondays and Fridays, we walk the dog early.",
+                  "exampleMeaning": {
+                    "ja": "月曜と金曜は早朝に犬の散歩をします。",
+                    "ne": "सोमबार र शुक्रबार हामी कुकुरलाई बिहानै डुलाउन लैजान्छौं।",
+                    "zh": "每周一和周五，我们都会早早遛狗。",
+                    "ko": "월요일과 금요일에는 일찍 강아지 산책을 시켜요."
+                  }
+                },
+                {
+                  "phrase": "work from home",
+                  "color": "mint",
+                  "note": {
+                    "en": "Standard conversational way to say you do your job remotely from your house.",
+                    "ja": "リモートワークや在宅勤務を指す、会話で一番よく使われる自然な表現です。",
+                    "ne": "कार्यालय नगई घरबाटै काम गर्ने कुरालाई भनिने सबैभन्दा स्वाभाविक बोलीचालीको रूप हो।",
+                    "zh": "指居家办公最常见、最地道的日常口语说法。",
+                    "ko": "집에서 재택근무를 한다는 뜻으로 가장 흔히 쓰는 자연스러운 표현입니다."
+                  },
+                  "example": "I work from home whenever it snows heavily.",
+                  "exampleMeaning": {
+                    "ja": "大雪が降るときはいつも在宅勤務にします。",
+                    "ne": "धेरै हिउँ पर्दा म सधैं घरबाटै काम गर्छु।",
+                    "zh": "只要下大雪，我就会在家办公。",
+                    "ko": "눈이 많이 오는 날에는 언제든 재택근무를 해요."
+                  }
+                }
+              ]
             },
             {
               "id": "l16-c1-t3",
@@ -840,7 +952,63 @@
                 "ne": "बुझेँ। ए पख त, आज कति तारिख हो? मेरो क्यालेन्डर इन्भाइटमा त टिम लन्च मे ६ मा देखाइराखेको छ।",
                 "zh": "明白。等等，今天几号来着？我日历邀请上写着团队聚餐是5月6号。",
                 "ko": "알겠어요. 잠깐만요, 오늘 며칠이죠? 제 캘린더 초대장에는 팀 점심이 5월 6일로 되어 있는데."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Got it.",
+                  "color": "blue",
+                  "note": {
+                    "en": "Quick, warm acknowledgment showing you understood and are ready to move on.",
+                    "ja": "「わかった」「了解」と軽く受け止めて次の話題へ移る定番の相づちです。",
+                    "ne": "बुझें भनेर छिटो र सहज तरिकाले जवाफ दिने स्वाभाविक वाक्यांश हो।",
+                    "zh": "表示“明白了、收到”的简短回应，语气轻松友好。",
+                    "ko": "상대의 말을 잘 이해했다는 뜻의 가볍고 친근한 맞장구입니다."
+                  },
+                  "example": "Got it, I will bring extra snacks tomorrow.",
+                  "exampleMeaning": {
+                    "ja": "了解です、明日おやつを多めに持っていきますね。",
+                    "ne": "बुझें, म भोलि थप खाजा लिएर आउँछु।",
+                    "zh": "明白了，我明天会多带点零食。",
+                    "ko": "알겠어요, 내일 간식을 좀 더 챙겨 갈게요."
+                  }
+                },
+                {
+                  "phrase": "what's today's date?",
+                  "color": "amber",
+                  "note": {
+                    "en": "Natural way to ask for the calendar number rather than the weekday.",
+                    "ja": "曜日ではなく「今日が何日か」を聞きたいときに使う自然な言い方です。",
+                    "ne": "बार होइन कि आज कति गते वा कुन तारिख हो भनेर सोध्ने स्वाभाविक तरिका हो।",
+                    "zh": "用来询问今天是几月几号的自然口语，区别于问星期几。",
+                    "ko": "요일이 아니라 오늘이 몇 월 며칠인지 날짜를 물어볼 때 쓰는 말입니다."
+                  },
+                  "example": "Hey, what's today's date? My passport expires soon.",
+                  "exampleMeaning": {
+                    "ja": "ねえ、今日って何日だっけ？パスポートの期限がもうすぐなんだ。",
+                    "ne": "ए, आज कुन तारिख हो? मेरो पासपोर्टको म्याद छिट्टै सकिँदैछ।",
+                    "zh": "哎，今天几号来着？我的护照快到期了。",
+                    "ko": "있잖아, 오늘 며칠이지? 내 여권이 곧 만료되거든."
+                  }
+                },
+                {
+                  "phrase": "My calendar invite says",
+                  "color": "mint",
+                  "note": {
+                    "en": "Cites your schedule gently to double check details without sounding confrontational.",
+                    "ja": "相手を責めずに自分の予定表を根拠にして確認する、柔らかい言い方です。",
+                    "ne": "अरूलाई दोष नदिई आफ्नो पात्रोको जानकारी देखाएर कुरा पक्का गर्ने नम्र तरिका हो।",
+                    "zh": "引用日程通知来核对信息，语气礼貌客观，不会显得生硬。",
+                    "ko": "상대를 탓하지 않고 내 일정표 내용을 근거로 부드럽게 재확인하는 말입니다."
+                  },
+                  "example": "My calendar invite says the flight leaves at noon.",
+                  "exampleMeaning": {
+                    "ja": "私の予定表ではフライトは正午発になっています。",
+                    "ne": "मेरो क्यालेन्डर निम्तोमा उडान दिउँसो १२ बजे छ भनिएको छ।",
+                    "zh": "我的日程邀请上写着航班中午十二点起飞。",
+                    "ko": "내 캘린더 일정에는 비행기가 정오에 출발한다고 되어 있어요."
+                  }
+                }
+              ]
             },
             {
               "id": "l16-c1-t4",
@@ -860,7 +1028,63 @@
                 "ne": "आज मे ५ हो, त्यसैले हो नि — भोलि नै हो। हामी यो हर दोस्रो बुधबार गर्छौँ।",
                 "zh": "今天5月5号，没错，就是明天。咱们隔周的周三都有这个。",
                 "ko": "오늘이 5월 5일이니까 맞아요, 내일이네요. 저희 격주 수요일마다 하거든요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "so yep",
+                  "color": "blue",
+                  "note": {
+                    "en": "Casual, friendly confirmation connecting what you just said to the final answer.",
+                    "ja": "前の言葉を受けて「だから、うん、その通り」と気さくに認める言い方です。",
+                    "ne": "अघिल्लो कुरा जोड्दै अनौपचारिक रूपमा 'त्यसैले हो' भनेर पक्का गर्ने तरिका हो।",
+                    "zh": "承接前面的话，用轻松口吻给出肯定的确认。",
+                    "ko": "앞의 내용을 이어받아 가볍고 친근하게 맞다고 확인해 주는 말입니다."
+                  },
+                  "example": "The train is here, so yep, let's hurry.",
+                  "exampleMeaning": {
+                    "ja": "電車が来たから、そうそう、急ごう。",
+                    "ne": "रेल आइपुग्यो, त्यसैले हो, छिटो गरौं।",
+                    "zh": "火车来了，没错，我们赶紧走吧。",
+                    "ko": "기차가 왔으니 응, 서둘러 타자."
+                  }
+                },
+                {
+                  "phrase": "that's tomorrow",
+                  "color": "amber",
+                  "note": {
+                    "en": "Locks in the timing clearly so both people are completely on the same page.",
+                    "ja": "予定がまさに明日であることをはっきり確認して、認識のズレを防ぎます。",
+                    "ne": "योजना भोलि नै हो भनेर स्पष्ट पार्न र अन्योल हटाउन प्रयोग गरिन्छ।",
+                    "zh": "清楚点明时间就是明天，确保双方理解完全一致。",
+                    "ko": "그 일정이 바로 내일이라는 점을 분명히 짚어 착오를 없애 줍니다."
+                  },
+                  "example": "Pack your bags tonight because that's tomorrow.",
+                  "exampleMeaning": {
+                    "ja": "明日が本番だから、今夜のうちに荷造りしてね。",
+                    "ne": "त्यो भोलि नै हो, त्यसैले आज राति नै झोला तयार पार।",
+                    "zh": "那就是明天的事了，今晚把行李收拾好吧。",
+                    "ko": "바로 내일이니까 오늘 밤에 짐을 싸 두세요."
+                  }
+                },
+                {
+                  "phrase": "every other Wednesday",
+                  "color": "mint",
+                  "note": {
+                    "en": "Means once every two weeks, skipping one Wednesday between each occurrence.",
+                    "ja": "「毎週」ではなく「隔週の水曜日（1週おき）」を表す便利な表現です。",
+                    "ne": "हरेक हप्ता होइन कि एक हप्ता बिराएर बुधबार हुने कुरा जनाउँछ।",
+                    "zh": "意思是“每隔一个周三”，也就是每两周一次。",
+                    "ko": "매주가 아니라 한 주 건너 한 번씩, 즉 격주 수요일마다라는 뜻입니다."
+                  },
+                  "example": "We clean out the fridge every other Sunday.",
+                  "exampleMeaning": {
+                    "ja": "私たちは隔週の日曜日に冷蔵庫を掃除します。",
+                    "ne": "हामी एक हप्ता बिराएर आइतबार फ्रिज सफा गर्छौं।",
+                    "zh": "我们每隔一个周日清理一次冰箱。",
+                    "ko": "우리는 격주 일요일마다 냉장고를 청소해요."
+                  }
+                }
+              ]
             }
           ]
         }
@@ -1304,7 +1528,63 @@
                 "ne": "हिजो राति कस्तो रमाइलो भयो है! अर्को शुक्रबार डिनर जाऔँ न।",
                 "zh": "昨晚玩得太开心了！下周五咱们一起吃顿晚饭吧。",
                 "ko": "어젯밤 정말 재밌었어요! 다음 금요일에 저녁 같이 먹어요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Last night was so fun!",
+                  "color": "blue",
+                  "note": {
+                    "en": "Warm opener showing you genuinely enjoyed hanging out before suggesting new plans.",
+                    "ja": "「昨夜は本当に楽しかった」と素直に伝えて、次の誘いにつなげる挨拶です。",
+                    "ne": "नयाँ योजना बनाउनुअघि अघिल्लो भेट साँच्चै रमाइलो भयो भनेर न्यानो सुरुवात गर्ने तरिका हो।",
+                    "zh": "热情地表达昨晚玩得很开心，为接下来约下次见面做好铺垫。",
+                    "ko": "다음 약속을 제안하기 전에 어젯밤이 정말 즐거웠다고 따뜻하게 여는 말입니다."
+                  },
+                  "example": "Last night was so fun! Thanks for hosting us.",
+                  "exampleMeaning": {
+                    "ja": "昨夜はすごく楽しかったです！招いてくれてありがとう。",
+                    "ne": "हिजो राति धेरै रमाइलो भयो! हामीलाई निम्तो दिनुभएकोमा धन्यवाद।",
+                    "zh": "昨晚太开心了！谢谢你招待我们。",
+                    "ko": "어젯밤 정말 재밌었어요! 초대해 줘서 고마워요."
+                  }
+                },
+                {
+                  "phrase": "Let's do dinner",
+                  "color": "amber",
+                  "note": {
+                    "en": "Upbeat, casual way to suggest getting a meal together without sounding formal.",
+                    "ja": "堅苦しくなく「一緒に晩ごはん食べようよ」と気軽に誘うフレーズです。",
+                    "ne": "औपचारिक नबनी 'सँगै बेलुकाको खाना खाऔं' भनेर सहजै प्रस्ताव गर्ने तरिका हो।",
+                    "zh": "用轻松热情的口吻提议一起吃顿晚饭，不会显得太正式。",
+                    "ko": "격식 없이 가볍고 반갑게 저녁 같이 먹자고 제안하는 표현입니다."
+                  },
+                  "example": "Let's do dinner sometime after your trip.",
+                  "exampleMeaning": {
+                    "ja": "旅行から戻ったら、またいつか一緒に晩ごはん食べよう。",
+                    "ne": "तपाईंको यात्रा सकिएपछि कुनै दिन सँगै बेलुकाको खाना खाऔंला।",
+                    "zh": "等你旅行回来，我们找时间一起吃顿晚饭吧。",
+                    "ko": "여행 다녀온 후에 언제 한번 저녁 같이 먹어요."
+                  }
+                },
+                {
+                  "phrase": "next Friday",
+                  "color": "mint",
+                  "note": {
+                    "en": "Points to an upcoming Friday, though speakers often double check which week.",
+                    "ja": "今度の金曜か翌週の金曜か、人によって解釈が分かれやすい表現です。",
+                    "ne": "आउँदै गरेको शुक्रबार वा अर्को हप्ताको शुक्रबार बुझाउने भएकाले कहिलेकाहीँ स्पष्ट पार्नुपर्छ।",
+                    "zh": "指即将到来的或下周的周五，日常中常需要再确认一下具体是哪周。",
+                    "ko": "다가오는 금요일이나 다음 주 금요일을 가리키며 종종 어느 주인지 다시 확인하곤 합니다."
+                  },
+                  "example": "Our neighborhood street market opens next Friday.",
+                  "exampleMeaning": {
+                    "ja": "近所のストリートマーケットが次の金曜に始まります。",
+                    "ne": "हाम्रो टोलको सडक बजार अर्को शुक्रबार खुल्दैछ।",
+                    "zh": "我们社区的街头市集下周五开放。",
+                    "ko": "우리 동네 거리 시장이 다음 금요일에 열려요."
+                  }
+                }
+              ]
             },
             {
               "id": "l16-c2-t2",
@@ -1323,7 +1603,63 @@
                 "ne": "पख है, तिमीले यो आउने शुक्रबार भनेको कि त्यसपछिको शुक्रबार?",
                 "zh": "等等，你说的是这周五，还是下周五？",
                 "ko": "잠깐만요, 이번 주 금요일 말씀이세요, 다음 주 금요일이에요?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Wait, do you mean",
+                  "color": "blue",
+                  "note": {
+                    "en": "Friendly pause that lets you clarify an ambiguous detail before locking in plans.",
+                    "ja": "「ちょっと待って、〜のこと？」と曖昧な点を優しく確認するときの前置きです。",
+                    "ne": "योजना पक्का गर्नुअघि अस्पष्ट कुरा स्पष्ट पार्न नम्रतापूर्वक रोकिने तरिका हो।",
+                    "zh": "礼貌地停下来确认细节，避免因为理解不同而搞错。",
+                    "ko": "약속을 확정하기 전에 헷갈리는 부분을 부드럽게 짚고 넘어가는 말입니다."
+                  },
+                  "example": "Wait, do you mean the downtown cafe or this one?",
+                  "exampleMeaning": {
+                    "ja": "ちょっと待って、それって街中のカフェのこと、それともここ？",
+                    "ne": "पख्नुस् त, तपाईंले सहरको क्याफे भन्नुभएको हो कि यहीँको?",
+                    "zh": "等等，你是指市中心那家咖啡馆，还是这家？",
+                    "ko": "잠깐, 시내에 있는 카페를 말하는 거예요, 아니면 여기예요?"
+                  }
+                },
+                {
+                  "phrase": "this Friday",
+                  "color": "amber",
+                  "note": {
+                    "en": "Usually points to the Friday coming up soonest within the current week.",
+                    "ja": "たいてい「今週の金曜日（一番近い金曜）」をはっきり指す言い方です。",
+                    "ne": "सामान्यतया यही हप्ता आउँदै गरेको सबैभन्दा नजिकको शुक्रबारलाई जनाउँछ।",
+                    "zh": "通常明确指本周即将到来的这个周五。",
+                    "ko": "보통 이번 주에 가장 먼저 다가오는 이번 금요일을 뜻합니다."
+                  },
+                  "example": "Are you free for brunch this Friday?",
+                  "exampleMeaning": {
+                    "ja": "今週の金曜日にブランチでもどうですか？",
+                    "ne": "के तपाईं यो शुक्रबार बिहानको खाजाको लागि फुर्सदमा हुनुहुन्छ?",
+                    "zh": "这个周五你有空一起吃早午餐吗？",
+                    "ko": "이번 주 금요일에 브런치 먹을 시간 되세요?"
+                  }
+                },
+                {
+                  "phrase": "or next Friday?",
+                  "color": "mint",
+                  "note": {
+                    "en": "Contrasts the following week's Friday right away to avoid a calendar mix-up.",
+                    "ja": "「それとも来週の金曜？」と並べて聞くことで予定の食い違いを防ぎます。",
+                    "ne": "योजना नझुक्कियोस् भनेर त्यसपछिको हप्ताको शुक्रबारसँग तुलना गरेर सोधिन्छ।",
+                    "zh": "把两周的周五并列对比来问，能有效避免日期误会。",
+                    "ko": "그다음 주 금요일을 바로 나란히 물어봐서 날짜 착오를 막아 줍니다."
+                  },
+                  "example": "Does the sale end this Friday or next Friday?",
+                  "exampleMeaning": {
+                    "ja": "セールは今週の金曜までですか、それとも来週の金曜までですか？",
+                    "ne": "सेल यो शुक्रबार सकिन्छ कि अर्को शुक्रबार?",
+                    "zh": "促销活动是这周五结束还是下周五结束？",
+                    "ko": "세일이 이번 주 금요일에 끝나나요, 다음 주 금요일에 끝나나요?"
+                  }
+                }
+              ]
             },
             {
               "id": "l16-c2-t3",
@@ -1342,7 +1678,63 @@
                 "ne": "ए, सरी! यही आउने शुक्रबार, १२ तारिख हो।",
                 "zh": "哦，抱歉！就是这周五，12号。",
                 "ko": "아, 죄송해요! 이번 주 금요일, 12일이에요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Oh, sorry!",
+                  "color": "blue",
+                  "note": {
+                    "en": "Lighthearted apology when you realize your wording made the date unclear.",
+                    "ja": "自分の言い方が紛らわしかったと気づいたときの軽い謝り方です。",
+                    "ne": "आफ्नो कुराले समय अलि अस्पष्ट भयो भनेर महसुस हुँदा भनिने सहज माफी हो।",
+                    "zh": "意识到自己刚才没说清楚时，用轻松自然的语气道个歉。",
+                    "ko": "내가 날짜를 조금 헷갈리게 말했다는 걸 깨달았을 때 가볍게 하는 사과입니다."
+                  },
+                  "example": "Oh, sorry! I meant the morning train, not evening.",
+                  "exampleMeaning": {
+                    "ja": "あ、ごめん！夜じゃなくて朝の電車のつもりだったんだ。",
+                    "ne": "ओहो, माफ गर्नुस्! मैले बेलुकाको होइन, बिहानको रेल भन्न खोजेको थिएँ।",
+                    "zh": "啊，不好意思！我说的是早上的火车，不是晚上的。",
+                    "ko": "아, 미안해요! 저녁 기차가 아니라 아침 기차를 말한 거였어요."
+                  }
+                },
+                {
+                  "phrase": "This coming Friday",
+                  "color": "amber",
+                  "note": {
+                    "en": "Crystal-clear phrase removing any doubt that you mean the very next Friday.",
+                    "ja": "「今度来る一番近い金曜日」を一切誤解なく伝えるはっきりした表現です。",
+                    "ne": "अब लगत्तै आउने शुक्रबार नै हो भनेर कुनै शङ्का नराखी स्पष्ट पार्ने वाक्यांश हो।",
+                    "zh": "非常明确的说法，毫无歧义地指紧接着要来的这个周五。",
+                    "ko": "가장 곧 다가오는 금요일이라는 걸 오해의 여지 없이 확실하게 전해 줍니다."
+                  },
+                  "example": "This coming Friday is my little sister's graduation.",
+                  "exampleMeaning": {
+                    "ja": "今度の金曜日は妹の卒業式なんです。",
+                    "ne": "यो आउने शुक्रबार मेरी बहिनीको दीक्षान्त समारोह छ।",
+                    "zh": "这个即将到来的周五是我妹妹的毕业典礼。",
+                    "ko": "바로 이번 주 금요일이 여동생 졸업식이에요."
+                  }
+                },
+                {
+                  "phrase": "the twelfth",
+                  "color": "mint",
+                  "note": {
+                    "en": "Adding the date number makes the plan completely unambiguous for both people.",
+                    "ja": "日付の数字を添えることで、お互いのカレンダーの認識を確実に合わせます。",
+                    "ne": "गते वा तारिखको सङ्ख्या थप्दा दुवै जनालाई मितिबारे कुनै भ्रम रहँदैन।",
+                    "zh": "顺便说出具体日期数字，让双方彻底确认同一天。",
+                    "ko": "날짜 숫자까지 함께 말해 주면 서로 일정이 엇갈릴 일이 전혀 없어집니다."
+                  },
+                  "example": "Let's plan our beach picnic for Saturday, the twelfth.",
+                  "exampleMeaning": {
+                    "ja": "ビーチでのピクニックは12日の土曜日に計画しよう。",
+                    "ne": "१२ तारिख शनिबारको लागि समुद्र किनारमा पिकनिकको योजना बनाऔं।",
+                    "zh": "我们把海滩野餐定在十二号周六吧。",
+                    "ko": "12일 토요일에 해변 피크닉을 계획해 보자."
+                  }
+                }
+              ]
             },
             {
               "id": "l16-c2-t4",
@@ -1362,7 +1754,63 @@
                 "ne": "ए, म त लामो बिदामा बाहिर हुन्छु, तर मेरो बुधबार चाहिँ पूरै खाली छ है।",
                 "zh": "啊，小长假我不在，不过我周三全天都有空。",
                 "ko": "아, 연휴 때 어디 좀 나가 있어서요. 대신 수요일은 시간 완전 비어요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "I'm away for",
+                  "color": "blue",
+                  "note": {
+                    "en": "Polite, natural way to explain you will be out of town on those dates.",
+                    "ja": "その期間は旅行や用事で地元を離れていることを自然に伝える表現です。",
+                    "ne": "त्यस समयमा सहरबाहिर वा घरबाट टाढा हुनेछु भनेर नम्रतापूर्वक बताउने तरिका हो।",
+                    "zh": "自然又礼貌地说明自己那段时间不在本地，出门了。",
+                    "ko": "그 기간에는 집을 비우고 다른 곳에 가 있을 거라고 자연스럽게 알리는 말입니다."
+                  },
+                  "example": "I'm away for my cousin's wedding next month.",
+                  "exampleMeaning": {
+                    "ja": "来月は従兄弟の結婚式で遠方に出かけています。",
+                    "ne": "अर्को महिना म दाजुको बिहेको लागि बाहिर जाँदैछु।",
+                    "zh": "下个月我要去参加表哥的婚礼，不在家。",
+                    "ko": "다음 달에는 사촌 결혼식 때문에 다른 곳에 가 있을 거예요."
+                  }
+                },
+                {
+                  "phrase": "the long weekend",
+                  "color": "amber",
+                  "note": {
+                    "en": "Refers to a three-day or four-day break created by a holiday next to a weekend.",
+                    "ja": "週末に祝日がくっついた3連休や4連休のことを指す定番の言い方です。",
+                    "ne": "सप्ताहान्तसँग सार्वजनिक बिदा जोडिएर बन्ने तीन वा चार दिनको लामो बिदालाई जनाउँछ।",
+                    "zh": "指周末连着法定假日组成的三四天小长假。",
+                    "ko": "주말에 공휴일이 이어진 사흘이나 나흘간의 연휴를 뜻하는 일상 표현입니다."
+                  },
+                  "example": "Everyone is driving up north for the long weekend.",
+                  "exampleMeaning": {
+                    "ja": "みんな連休を使って北の方へドライブに行っています。",
+                    "ne": "लामो बिदाको लागि सबै जना उत्तरतिर घुम्न गइरहेका छन्।",
+                    "zh": "大家都趁着小长假开车去北边玩了。",
+                    "ko": "다들 연휴를 맞아 북쪽으로 드라이브를 가고 있어요."
+                  }
+                },
+                {
+                  "phrase": "my Wednesday is wide open",
+                  "color": "mint",
+                  "note": {
+                    "en": "Friendly, welcoming way to say you have zero plans and plenty of free time.",
+                    "ja": "予定がまったくなく丸一日空いていることを前向きに伝える表現です。",
+                    "ne": "त्यस दिन कुनै काम नभएको र पूरा समय खाली रहेको देखाउने रमाइलो तरिका हो।",
+                    "zh": "友好热情地表示自己周三完全没有安排，时间非常充裕。",
+                    "ko": "수요일에는 약속이 하나도 없이 시간이 아주 넉넉하다는 뜻의 반가운 표현입니다."
+                  },
+                  "example": "My Sunday is wide open for a bike ride.",
+                  "exampleMeaning": {
+                    "ja": "日曜日は一日中空いているから、サイクリングに行けるよ。",
+                    "ne": "साइकल चलाउन जान मेरो आइतबार पूरै खाली छ।",
+                    "zh": "我周日一整天都空着，可以去骑车。",
+                    "ko": "일요일은 시간이 텅 비어 있어서 자전거 타러 가기 좋아요."
+                  }
+                }
+              ]
             }
           ]
         }

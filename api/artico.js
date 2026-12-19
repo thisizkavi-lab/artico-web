@@ -10,6 +10,7 @@ import {
   setSessionCookie,
 } from './_lib/session.js'
 import { buildProxyResponse } from './_lib/proxy.js'
+import { applyLessonNuanceOverlay } from './_lib/nuanceOverlay.js'
 import {
   buildGoogleAuthorizeUrl,
   canUseDirectGoogleOAuth,
@@ -383,6 +384,14 @@ async function handleRequest(request) {
         headers: buildEdgeHeaders(env, session.access_token),
         redirect: 'manual',
       })
+      const sfLessonMatch = /^\/content\/sf\/lesson\/(\d{1,3})$/.exec(subpath)
+      if (sfLessonMatch && upstream.status === 200) {
+        const lesson = await upstream.json().catch(() => null)
+        if (lesson) {
+          applyLessonNuanceOverlay(lesson, Number(sfLessonMatch[1]))
+          return jsonResponse(200, lesson, cookieHeaders)
+        }
+      }
       return buildProxyResponse(upstream, cookieHeaders, request.headers.get('range'))
     }
 

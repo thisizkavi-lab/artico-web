@@ -215,7 +215,20 @@ export interface PhraseClustersBlock {
   note?: LText;
 }
 
-export type NuanceTone = 'softener' | 'warmth' | 'casual' | 'flow';
+export type NuanceHighlightColor = 'blue' | 'amber' | 'mint';
+
+export interface NuanceBreakdownItem {
+  /** Exact substring in the English dialogue line to color-code */
+  phrase: string;
+  /** Soft pastel highlight color connecting the sentence phrase to this explanation */
+  color: NuanceHighlightColor;
+  /** Short, natural explanation of meaning and tone (no em-dashes) */
+  note: LText;
+  /** Transferable everyday English example in a different situation */
+  example?: string;
+  /** Optional localized translation of the transferable example */
+  exampleMeaning?: LText;
+}
 
 export interface ConversationTurn {
   id: string;
@@ -229,8 +242,8 @@ export interface ConversationTurn {
   meaning?: LText;
   /** Optional warm friend-voice annotation explaining why the speaker phrased this line that way */
   nuance?: LText;
-  /** Semantic color-coding tone for the floating nuance pop-up card */
-  nuanceTone?: NuanceTone;
+  /** Whole-sentence color-coded phrase breakdown shown in the floating Nuance card */
+  nuanceItems?: NuanceBreakdownItem[];
 }
 
 export interface EmailMessageItem {

@@ -729,7 +729,45 @@
                 "ne": "हेल्लो, कसलाई लिन आउनुभएको नि?",
                 "zh": "你好，请问你接谁啊？",
                 "ko": "안녕하세요, 누구 태우러 오셨어요?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "who are you",
+                  "color": "blue",
+                  "note": {
+                    "en": "Direct, polite way to check who someone is expecting without sounding suspicious.",
+                    "ja": "相手が誰を待っているのか、失礼にならずストレートに確認する聞き方です。",
+                    "ne": "शंका नगरीकन 'तपाईं कसलाई खोज्दै हुनुहुन्छ?' भनी सिधै सोध्ने तरिका हो।",
+                    "zh": "直接又礼貌地核对对方要找谁，不会显得生硬或怀疑。",
+                    "ko": "상대가 누구를 기다리는지 무례하지 않게 바로 확인하는 질문입니다."
+                  },
+                  "example": "Who are you meeting for lunch downtown today?",
+                  "exampleMeaning": {
+                    "ja": "今日はダウンタウンで誰とランチする予定ですか？",
+                    "ne": "आज बजारमा दिउँसोको खाना खान तपाईं कसलाई भेट्दै हुनुहुन्छ?",
+                    "zh": "你今天在市中心和谁一起吃午饭？",
+                    "ko": "오늘 시내에서 점심 먹으러 누구 만나기로 했어요?"
+                  }
+                },
+                {
+                  "phrase": "picking up",
+                  "color": "amber",
+                  "note": {
+                    "en": "Everyday verb phrase for collecting a person, food order, or package.",
+                    "ja": "人を迎えに行くときも、注文した品を受け取るときも使える万能な表現です。",
+                    "ne": "मान्छे लिन वा अर्डर गरेको सामान बुझ्न जाँदा प्रयोग हुने दैनिक वाक्यांश हो।",
+                    "zh": "日常高频短语，既可以指接人，也可以指去取餐或取快递。",
+                    "ko": "사람을 데리러 가거나 주문한 물건, 음식을 찾으러 갈 때 두루 씁니다."
+                  },
+                  "example": "I'm picking up our Thai takeout on my way home.",
+                  "exampleMeaning": {
+                    "ja": "帰り道にタイ料理のテイクアウトを受け取って帰るね。",
+                    "ne": "म घर फर्कने बाटोमा हाम्रो थाई खाना लिएर आउँछु।",
+                    "zh": "我回家路上顺便去取我们点的泰国菜外卖。",
+                    "ko": "집에 가는 길에 포장 주문한 태국 음식 찾아갈게."
+                  }
+                }
+              ]
             },
             {
               "id": "l62-c1-t2",
@@ -746,7 +784,45 @@
                 "ne": "मोमोलाई लिन आएको, मार्केट स्ट्रिट जाने हो।",
                 "zh": "接Momo的，去Market Street。",
                 "ko": "모모 님 태우러 왔고 마켓 스트리트 갑니다."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Picking up",
+                  "color": "blue",
+                  "note": {
+                    "en": "Dropping 'I'm' at the start sounds crisp, efficient, and completely natural in quick checks.",
+                    "ja": "文頭の I'm を省くことで、さっと確認を済ませる手際のいい響きになります。",
+                    "ne": "वाक्यको सुरुमा 'I'm' छोड्दा छिटो र स्वाभाविक उत्तर सुनिन्छ।",
+                    "zh": "省略开头的 I'm，在快速确认信息时显得干脆利落又自然。",
+                    "ko": "앞의 'I'm'을 생략해 빠르게 확인할 때 간결하고 자연스럽게 들립니다."
+                  },
+                  "example": "Picking up coffee for the team before our morning meeting.",
+                  "exampleMeaning": {
+                    "ja": "朝の会議の前にみんなの分のコーヒーを買っていきます。",
+                    "ne": "बिहानीको बैठकअघि टोलीका लागि कफी लिएर आउँदैछु।",
+                    "zh": "早会前顺便去给团队买咖啡。",
+                    "ko": "아침 회의 전에 팀원들 커피 사 가는 길이에요."
+                  }
+                },
+                {
+                  "phrase": "heading to",
+                  "color": "amber",
+                  "note": {
+                    "en": "Warm, casual way to state your destination instead of the stiffer 'going to'.",
+                    "ja": "going to よりも口語的で、「〜に向かっている」と自然に行き先を伝えられます。",
+                    "ne": "कुनै ठाउँतिर जाँदैछु भन्न 'going to' भन्दा अझ स्वाभाविक र बोलिचालीको तरिका हो।",
+                    "zh": "比 going to 更有生活气息，自然地说明正前往的目的地。",
+                    "ko": "'going to'보다 구어체 느낌이 살아 있어 목적지를 자연스럽게 말할 때 씁니다."
+                  },
+                  "example": "We're heading to the farmers market this Saturday morning.",
+                  "exampleMeaning": {
+                    "ja": "今週の土曜日の朝はファーマーズマーケットに行く予定です。",
+                    "ne": "यो शनिबार बिहान हामी फार्मर्स मार्केट जाँदैछौं।",
+                    "zh": "这周六早上我们要去农夫市集。",
+                    "ko": "이번 주 토요일 아침에는 파머스 마켓에 갈 거예요."
+                  }
+                }
+              ]
             },
             {
               "id": "l62-c1-t3",
@@ -766,7 +842,63 @@
                 "ne": "हो, म नै हो, अनि गाडीको नम्बर पनि मिल्यो। डिकी खोलिदिन मिल्छ?",
                 "zh": "对，是我，车牌也对得上。麻烦开一下后备箱好吗？",
                 "ko": "네, 저 맞고 번호판도 일치하네요. 혹시 트렁크 좀 열어주실 수 있나요?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "that's me",
+                  "color": "blue",
+                  "note": {
+                    "en": "Quick, friendly way to confirm someone has the right person or name.",
+                    "ja": "自分の名前や予約を呼ばれたときに「はい、私です」と軽やかに応じる表現です。",
+                    "ne": "कसैले आफ्नो नाम वा पहिचान पक्का गर्दा 'हो, म नै हुँ' भनी उत्तर दिने तरिका हो।",
+                    "zh": "别人核对姓名或身份时，轻松自然地确认“对，就是我”。",
+                    "ko": "누가 내 이름이나 순서를 불렀을 때 '네, 저예요' 하고 가볍게 답하는 말입니다."
+                  },
+                  "example": "Table for Sara? Yep, that's me!",
+                  "exampleMeaning": {
+                    "ja": "サラ様のお席ですか？はい、私です！",
+                    "ne": "साराको टेबल? अँ, म नै हुँ!",
+                    "zh": "莎拉订的桌吗？对，是我！",
+                    "ko": "사라 씨 자리 맞나요? 네, 저예요!"
+                  }
+                },
+                {
+                  "phrase": "Do you mind",
+                  "color": "amber",
+                  "note": {
+                    "en": "Polite, relaxed softener used before asking someone for a small favor.",
+                    "ja": "ちょっとしたお願いをする前に「よかったら〜してもらえますか？」と和らげる表現です。",
+                    "ne": "सानो सहयोग माग्नुअघि विनम्र र सहज तरिकाले सोध्ने सुरुवात हो।",
+                    "zh": "请别人帮个小忙前的礼貌缓冲语，听起来既客气又不生分。",
+                    "ko": "작은 부탁을 하기 전에 '혹시 ~해 주실 수 있나요?'라며 부드럽게 여는 말입니다."
+                  },
+                  "example": "Do you mind turning down the kitchen radio a bit?",
+                  "exampleMeaning": {
+                    "ja": "キッチンのラジオの音、少し下げてもらってもいいですか？",
+                    "ne": "भान्साको रेडियोको आवाज अलि कम गरिदिनुहुन्छ कि?",
+                    "zh": "能麻烦把厨房的收音机声音调小一点吗？",
+                    "ko": "주방 라디오 소리 좀 줄여 주실래요?"
+                  }
+                },
+                {
+                  "phrase": "popping the trunk",
+                  "color": "mint",
+                  "note": {
+                    "en": "Everyday phrase for releasing or opening the back cargo door of a car.",
+                    "ja": "車のトランクを運転席のボタンなどでパカッと開けてもらうときの自然な言い方です。",
+                    "ne": "गाडीको पछाडिको डिकी खोल्न लगाउँदा बोलिने सामान्य अनौपचारिक वाक्यांश हो।",
+                    "zh": "日常口语中指按下开关或打开汽车后备箱。",
+                    "ko": "차량 트렁크 문을 열어 달라고 할 때 쓰는 아주 자연스러운 일상 표현입니다."
+                  },
+                  "example": "Thanks for popping the trunk for these grocery bags!",
+                  "exampleMeaning": {
+                    "ja": "この買い物袋を入れるのにトランクを開けてくれてありがとう！",
+                    "ne": "यी किनमेलका झोला राख्न डिकी खोलिदिनुभएकोमा धन्यवाद!",
+                    "zh": "谢谢你把后备箱打开放这些购物袋！",
+                    "ko": "장바구니 넣을 수 있게 트렁크 열어 줘서 고마워요!"
+                  }
+                }
+              ]
             },
             {
               "id": "l62-c1-t4",
@@ -783,7 +915,45 @@
                 "ne": "डिक्की खोलिदिएँ! तयार भएपछि आरामले भित्र बस्नुस्।",
                 "zh": "后备箱开了！您放好随时上车就行。",
                 "ko": "트렁크 열었어요! 준비되시면 편하게 타세요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Hop right in",
+                  "color": "blue",
+                  "note": {
+                    "en": "Warm, welcoming invitation telling someone to climb in comfortably without hesitation.",
+                    "ja": "「さあどうぞ乗って！」と相手を気持ちよく迎え入れるフレンドリーな一言です。",
+                    "ne": "नहिचकिचाई सजिलै भित्र आउनुहोस् भनी न्यानो स्वागत गर्ने तरिका हो।",
+                    "zh": "热情又随和的招呼，请对方不用客气赶紧进来或上车。",
+                    "ko": "망설이지 말고 편하게 얼른 들어오거나 타라고 반갑게 권하는 말입니다."
+                  },
+                  "example": "The hot tub is warm, so hop right in!",
+                  "exampleMeaning": {
+                    "ja": "ジャグジーも温まっているから、遠慮なくすぐ入ってね！",
+                    "ne": "तातो पानी तयार छ, ल तुरुन्तै भित्र पस्नुहोस्!",
+                    "zh": "热水浴缸已经热好了，赶紧进来泡吧！",
+                    "ko": "스파 물 따뜻하니까 어서 편하게 들어오세요!"
+                  }
+                },
+                {
+                  "phrase": "whenever you're ready",
+                  "color": "amber",
+                  "note": {
+                    "en": "Friendly reassurance that there is zero rush and they can take their time.",
+                    "ja": "「急がなくて大丈夫、準備ができたらでいいよ」と相手を気遣う優しい表現です。",
+                    "ne": "हतार नगरी आफ्नो अनुकूल समयमा तयार हुँदा हुन्छ भनी आश्वस्त पार्ने वाक्यांश हो।",
+                    "zh": "贴心地安慰对方不用着急，等准备好了再说。",
+                    "ko": "전혀 서두를 필요 없으니 준비되는 대로 편하게 하라고 배려하는 말입니다."
+                  },
+                  "example": "We can start the video call whenever you're ready.",
+                  "exampleMeaning": {
+                    "ja": "あなたの準備ができたら、いつでもビデオ通話を始められますよ。",
+                    "ne": "तपाईं तयार हुनेबित्तिकै हामी भिडियो कल सुरु गर्न सक्छौं।",
+                    "zh": "你什么时候准备好了，我们就可以开始视频通话。",
+                    "ko": "준비되시면 언제든 화상 통화 시작해요."
+                  }
+                }
+              ]
             }
           ]
         }
@@ -1271,7 +1441,63 @@
                 "ne": "अब मार्केट स्ट्रिट आउन लाग्यो है। अगाडितिर कता झार्दा सजिलो होला?",
                 "zh": "马上到Market Street了。前面停哪儿下车方便？",
                 "ko": "이제 마켓 스트리트 다 왔어요. 앞쪽에 내려드리기 좋은 곳 있을까요?"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Coming up on",
+                  "color": "blue",
+                  "note": {
+                    "en": "Signals that you are just moments away from reaching a place or milestone.",
+                    "ja": "目的地や節目のタイミングに「もうすぐ差し掛かる」と伝える自然な言い方です。",
+                    "ne": "कुनै ठाउँ वा खास समय नजिकै आइपुग्न लाग्यो भनी जनाउने वाक्यांश हो।",
+                    "zh": "表示马上就要到达某个地点或迎来某个重要节点。",
+                    "ko": "목적지나 특정 시점에 곧 다다를 때 '이제 곧 ~에 가까워졌다'고 말합니다."
+                  },
+                  "example": "We're coming up on our fifth year living here.",
+                  "exampleMeaning": {
+                    "ja": "ここに住み始めて、もうすぐ5年目になります。",
+                    "ne": "हामी यहाँ बस्न थालेको अब पाँच वर्ष पुग्न लाग्यो।",
+                    "zh": "我们住在这里马上就要满五年了。",
+                    "ko": "여기에 산 지도 이제 곧 5년째가 되어 가네요."
+                  }
+                },
+                {
+                  "phrase": "Anywhere up ahead",
+                  "color": "amber",
+                  "note": {
+                    "en": "Casual way to ask about a spot slightly further forward in your direction.",
+                    "ja": "「この少し先のあたりでどこか」と進行方向の前方をざっくり指す言い方です。",
+                    "ne": "अगाडिपट्टि कतै उपयुक्त ठाउँ छ कि भनी अनौपचारिक रूपमा सोध्ने तरिका हो।",
+                    "zh": "随意地询问前面不远处有没有合适的地方。",
+                    "ko": "진행 방향 바로 앞쪽 어딘가를 가리키며 가볍게 묻는 표현입니다."
+                  },
+                  "example": "Is there a quiet bench anywhere up ahead?",
+                  "exampleMeaning": {
+                    "ja": "この先にどこか静かなベンチはありますか？",
+                    "ne": "के अगाडिपट्टि कतै शान्त बेन्च छ?",
+                    "zh": "前面不远处有安静的长椅吗？",
+                    "ko": "조금 앞쪽에 조용히 앉을 만한 벤치가 있나요?"
+                  }
+                },
+                {
+                  "phrase": "good to drop you",
+                  "color": "mint",
+                  "note": {
+                    "en": "Friendly shorthand asking if a location works well for letting someone out.",
+                    "ja": "「ここで降ろしていい？」を気さくに尋ねる、車での定番の省略表現です。",
+                    "ne": "गाडीबाट झार्नको लागि यो ठाउँ ठीक छ कि भनी सोध्ने छोटो र मिजासिलो तरिका हो।",
+                    "zh": "亲切简短地询问在某个地方让对方下车是否方便。",
+                    "ko": "여기서 내려 드리면 괜찮은지 편하게 묻는 실용적인 줄임 표현입니다."
+                  },
+                  "example": "Is the library entrance good to drop you off?",
+                  "exampleMeaning": {
+                    "ja": "図書館の入り口あたりで降ろしても大丈夫？",
+                    "ne": "पुस्तकालयको प्रवेशद्वारमा झार्दा ठीक हुन्छ?",
+                    "zh": "在图书馆门口让你下车方便吗？",
+                    "ko": "도서관 입구 쪽에 내려 주면 괜찮을까요?"
+                  }
+                }
+              ]
             },
             {
               "id": "l62-c2-t2",
@@ -1290,7 +1516,63 @@
                 "ne": "जेब्रा क्रस कट्नेबित्तिकै ठ्याक्कै यही दाहिनेपट्टि रोकिदिनुस् न।",
                 "zh": "过了斑马线右边这儿就行，挺好。",
                 "ko": "횡단보도 지나자마자 바로 여기 오른쪽에 세워주시면 딱 좋아요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Right after",
+                  "color": "blue",
+                  "note": {
+                    "en": "Pinpoints an exact spot or moment immediately following a familiar landmark.",
+                    "ja": "目印の「すぐ後・すぐ先」とピンポイントで場所やタイミングを指定できます。",
+                    "ne": "कुनै चिनारी वा घटनाको तुरुन्तै पछि भनेर ठ्याक्कै ठाउँ वा समय तोक्छ।",
+                    "zh": "精准指出就在某个标志或时间点紧接着的后面。",
+                    "ko": "익숙한 지점이나 일정 바로 뒤라는 정확한 위치나 때를 짚어 줍니다."
+                  },
+                  "example": "Our favorite noodle shop is right after the bank.",
+                  "exampleMeaning": {
+                    "ja": "お気に入りのラーメン屋さんは銀行のすぐ先にあります。",
+                    "ne": "हाम्रो मनपर्ने चाउमिन पसल बैंकको ठ्याक्कै पछाडि छ।",
+                    "zh": "我们最爱的那家面馆就在过了银行紧挨着的位置。",
+                    "ko": "우리가 좋아하는 국수집은 은행 바로 지나서 있어요."
+                  }
+                },
+                {
+                  "phrase": "is perfect",
+                  "color": "amber",
+                  "note": {
+                    "en": "Warm, enthusiastic way to let someone know their suggestion works great.",
+                    "ja": "相手の提案に対して「そこ最高・それでバッチリです」と気持ちよく答える表現です。",
+                    "ne": "अरूको सुझाव एकदमै उपयुक्त छ भनी खुसीसाथ सहमति जनाउने तरिका हो।",
+                    "zh": "热情地表示对方的提议或地点“再合适不过了”。",
+                    "ko": "상대의 제안이나 선택이 딱 좋다고 기분 좋게 동의하는 말입니다."
+                  },
+                  "example": "Two o'clock tomorrow afternoon is perfect for me.",
+                  "exampleMeaning": {
+                    "ja": "明日の午後2時、私にとってバッチリの時間です。",
+                    "ne": "भोलि दिउँसो दुई बजेको समय मेरो लागि एकदमै उपयुक्त छ।",
+                    "zh": "明天下午两点对我来说再合适不过了。",
+                    "ko": "내일 오후 두 시가 저한테는 딱 좋아요."
+                  }
+                },
+                {
+                  "phrase": "here on the right",
+                  "color": "mint",
+                  "note": {
+                    "en": "Guides someone's attention smoothly to the exact side closest to you.",
+                    "ja": "「こちらの右側」と自分の位置を基準にしてわかりやすく方向を示します。",
+                    "ne": "आफ्नो नजिकको दाहिनेपट्टि देखाउँदै सहजै बाटो वा ठाउँ चिनाउँछ।",
+                    "zh": "结合自身位置，顺畅地引导对方看靠右边的具体位置。",
+                    "ko": "내가 있는 쪽 기준으로 '여기 오른쪽'이라며 시선을 자연스럽게 안내합니다."
+                  },
+                  "example": "You can set those heavy boxes here on the right.",
+                  "exampleMeaning": {
+                    "ja": "その重い箱は、こちらの右側に置いてもらえますよ。",
+                    "ne": "तपाईंले ती गह्रौं बाकसहरू यहाँ दाहिनेपट्टि राख्न सक्नुहुन्छ।",
+                    "zh": "你可以把那些重箱子放在右边这里。",
+                    "ko": "그 무거운 상자들은 여기 오른쪽에 내려놓으시면 돼요."
+                  }
+                }
+              ]
             },
             {
               "id": "l62-c2-t3",
@@ -1309,7 +1591,63 @@
                 "ne": "ल बुझेँ, यहीं छेउमा रोक्छु नि। ढोका खोल्दा साइकल आइरहेको छ कि हेर्नुहोला है।",
                 "zh": "好嘞，就靠这儿停。开门小心后面的自行车啊。",
                 "ko": "네, 바로 여기 댈게요. 문 여실 때 자전거 조심하세요."
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Got it",
+                  "color": "blue",
+                  "note": {
+                    "en": "Crisp, friendly acknowledgment showing you heard and understood clearly.",
+                    "ja": "「了解しました」「わかりました」を軽くスマートに伝える日常の定番フレーズです。",
+                    "ne": "कुरा स्पष्ट बुझें भनी छिटो र सहज रूपमा जनाउने दैनिक उत्तर हो।",
+                    "zh": "干脆友好的回应，表示自己已经听清并明白了对方的意思。",
+                    "ko": "상대의 말을 확실히 알아들었다는 뜻의 간결하고 친근한 대답입니다."
+                  },
+                  "example": "Got it, I'll send those slides before lunch.",
+                  "exampleMeaning": {
+                    "ja": "了解、ランチの前にそのスライドを送っておくね。",
+                    "ne": "बुझें, म दिउँसोको खानाअघि नै ती स्लाइडहरू पठाउँछु।",
+                    "zh": "收到，我午饭前把那些幻灯片发过去。",
+                    "ko": "알겠어요, 점심 전에 그 슬라이드 보내 드릴게요."
+                  }
+                },
+                {
+                  "phrase": "pulling right up",
+                  "color": "amber",
+                  "note": {
+                    "en": "Means easing a vehicle close to the curb or entrance right away.",
+                    "ja": "車の「すぐそこまで寄せる・横付けする」という動きを生き生きと伝えます。",
+                    "ne": "गाडीलाई ठ्याक्कै छेउमा वा प्रवेशद्वारनजिकै ल्याएर रोक्न लागेको जनाउँछ।",
+                    "zh": "指把车稳稳开到路边或门口紧挨着停下来。",
+                    "ko": "차를 인도나 입구 바로 앞까지 바짝 대고 있다는 뜻입니다."
+                  },
+                  "example": "I'm pulling right up to the front gate now.",
+                  "exampleMeaning": {
+                    "ja": "今、正面ゲートのすぐ前まで車を寄せているところです。",
+                    "ne": "म अहिले मुख्य गेटको ठ्याक्कै अगाडि गाडी रोक्दै छु।",
+                    "zh": "我现在正把车停到大门口这儿。",
+                    "ko": "지금 정문 바로 앞으로 차를 대고 있어요."
+                  }
+                },
+                {
+                  "phrase": "Watch for bikes",
+                  "color": "mint",
+                  "note": {
+                    "en": "Caring, practical heads-up telling someone to stay alert for something nearby.",
+                    "ja": "「自転車に気をつけてね」と相手を思いやって注意を促す自然な声かけです。",
+                    "ne": "वरपरको खतराबाट सचेत रहन मायालु र व्यावहारिक सुझाव दिने तरिका हो।",
+                    "zh": "出于关心提醒对方留神周围的自行车，实用又自然。",
+                    "ko": "상대를 배려해서 주변의 자전거를 조심하라고 건네는 실용적인 주의 말입니다."
+                  },
+                  "example": "Watch for icy steps when you walk outside.",
+                  "exampleMeaning": {
+                    "ja": "外に出るとき、階段が凍っていないか気をつけてね。",
+                    "ne": "बाहिर निस्कँदा सिँढीमा बरफ जमेको छ कि ध्यान दिनुहोला।",
+                    "zh": "出去的时候当心台阶上结冰。",
+                    "ko": "밖에 나갈 때 계단 빙판길 조심하세요."
+                  }
+                }
+              ]
             },
             {
               "id": "l62-c2-t4",
@@ -1328,7 +1666,63 @@
                 "ne": "हस्, हेर्छु नि। पुऱ्याइदिनुभएकोमा धेरै धन्यवाद, सुरक्षित चलाउनुहोला!",
                 "zh": "好嘞。谢谢您啦，开车注意安全！",
                 "ko": "네, 조심할게요. 태워주셔서 정말 감사하고 안전 운전하세요!"
-              }
+              },
+              "nuanceItems": [
+                {
+                  "phrase": "Will do.",
+                  "color": "blue",
+                  "note": {
+                    "en": "Snappy, cheerful promise meaning 'sure thing, I'll make sure to do that.'",
+                    "ja": "「わかった、そうするね！」と明るく軽やかに請け合うときの定番表現です。",
+                    "ne": "'हुन्छ, पक्का गर्छु!' भनी रमाइलो र छिटो वाचा गर्ने तरिका हो।",
+                    "zh": "干脆又愉快的答应，意思是“好的，我会的”。",
+                    "ko": "'네, 그럴게요!'라고 경쾌하고 믿음직하게 답하는 일상 표현입니다."
+                  },
+                  "example": "Text me when you get home safely! Will do.",
+                  "exampleMeaning": {
+                    "ja": "無事に家に着いたら連絡してね！了解、そうするよ。",
+                    "ne": "सकुशल घर पुगेपछि मेसेज गर है! हुन्छ, पक्का गर्छु।",
+                    "zh": "安全到家后给我发消息！好的，没问题。",
+                    "ko": "집에 잘 들어가면 문자 해! 응, 그럴게."
+                  }
+                },
+                {
+                  "phrase": "Thanks so much for",
+                  "color": "amber",
+                  "note": {
+                    "en": "Warm, genuine opener to thank someone specifically for what they did.",
+                    "ja": "「本当にありがとう」と感謝の理由を具体的に添える温かい言い回しです。",
+                    "ne": "कसैले गरेको खास सहयोगको लागि हार्दिक धन्यवाद दिने न्यानो तरिका हो।",
+                    "zh": "真诚又温暖地针对对方做的某件事表达感谢。",
+                    "ko": "상대가 해 준 구체적인 일에 대해 진심 어린 고마움을 전하는 말입니다."
+                  },
+                  "example": "Thanks so much for watering my plants this week.",
+                  "exampleMeaning": {
+                    "ja": "今週、植物に水やりをしてくれて本当にありがとう。",
+                    "ne": "यो हप्ता मेरा बोटबिरुवामा पानी हालिदिनुभएकोमा धेरै धन्यवाद।",
+                    "zh": "非常感谢你这周帮我给植物浇水。",
+                    "ko": "이번 주에 내 화분에 물 줘서 정말 고마워."
+                  }
+                },
+                {
+                  "phrase": "drive safe",
+                  "color": "mint",
+                  "note": {
+                    "en": "Casual, caring goodbye wishing someone a smooth and safe trip.",
+                    "ja": "別れ際に「気をつけて運転してね」と思いやる、ネイティブらしい挨拶です。",
+                    "ne": "बिदा हुने बेला सुरक्षित यात्राको कामना गर्ने आत्मीय बिदाइ शब्द हो।",
+                    "zh": "告别时常说的暖心叮嘱，祝对方一路开车平安。",
+                    "ko": "헤어질 때 안전하게 운전해서 가라고 따뜻하게 건네는 인사입니다."
+                  },
+                  "example": "Great seeing you tonight, and drive safe!",
+                  "exampleMeaning": {
+                    "ja": "今夜は会えてうれしかったよ、運転気をつけてね！",
+                    "ne": "आज साँझ भेट्दा खुसी लाग्यो, सुरक्षित भएर गाडी चलाउनुहोला!",
+                    "zh": "今晚见到你真开心，开车注意安全！",
+                    "ko": "오늘 밤 반가웠어요, 안전 운전하세요!"
+                  }
+                }
+              ]
             }
           ]
         }

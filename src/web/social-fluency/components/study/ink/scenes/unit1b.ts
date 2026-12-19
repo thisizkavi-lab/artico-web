@@ -297,9 +297,9 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
       },
       4: {
         shot: 'two',
-        base: ['jisoo_stand_r_listen', 'emma_stand_l_wave'],
+        base: ['jisoo_stand_r_listen', 'emma_stand_l_ask'],
         posesL: [[1.62, INF, 'jisoo_stand_r_warm']],
-        posesR: [[1.62, INF, 'emma_stand_l_ask']],
+        posesR: [[1.62, INF, 'emma_stand_l_wave']],
         eyesL: [[1.21, 1.34, 'blink']],
         eyesR: [[0.47, 0.99, 'left'], [2.14, 2.27, 'blink']],
       },
@@ -329,14 +329,14 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
       3: {
         shot: 'closeup',
         base: ['jisoo_stand_r_listen', 'emma_stand_l_lean'],
-        posesR: [[2.48, INF, 'emma_stand_l_wave']],
+        posesR: [[2.48, INF, 'emma_stand_l_ask']],
         eyesL: [[1.85, 1.98, 'blink']],
         eyesR: [[0.57, 1.09, 'left'], [3.3, 3.43, 'blink']],
       },
       4: {
         shot: 'two',
         base: ['jisoo_stand_r_warm', 'emma_stand_l_pocket'],
-        posesR: [[1.56, INF, 'emma_stand_l_wave']],
+        posesR: [[1.56, INF, 'emma_stand_l_lean']],
         eyesL: [[0.61, 1.13, 'right'], [1.21, 1.34, 'blink']],
         eyesR: [[2.02, 2.15, 'blink']],
       },
@@ -651,13 +651,12 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
       2: {
         shot: 'two',
         base: ['sam_stand_r_listen', 'kenji_stand_mug'],
-        posesR: [[2.02, INF, 'kenji_stand_think']],
         eyesL: [[1.5, 1.63, 'blink']],
         eyesR: [[0.47, 0.99, 'left'], [2.7, 2.83, 'blink']],
       },
       3: {
         shot: 'closeup',
-        base: ['sam_stand_r_gesture', 'kenji_stand_listen'],
+        base: ['sam_stand_r_gesture', 'kenji_stand_mug'],
         eyesL: [[1.11, 1.57, 'right'], [1.65, 1.78, 'blink']],
         eyesR: [[2.4, 2.53, 'blink']],
       },
@@ -690,7 +689,7 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
       },
       3: {
         shot: 'two',
-        base: ['hannah_stand_hip', 'kenji_stand_listen'],
+        base: ['hannah_stand_hip', 'kenji_stand_mug'],
         posesL: [[2.01, INF, 'hannah_stand_warm']],
         eyesL: [[0.49, 1.01, 'right'], [1.49, 1.62, 'blink']],
         eyesR: [[2.68, 2.81, 'blink']],
@@ -745,6 +744,8 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
     room: 'apartment',
     cast: ['jake', 'sabina'],
     atlases: ['ted-apartment', 'ted-jake-stand', 'ted-sabina-stand'],
+    mood: 'evening',
+    props: ['wall_thermostat'],
     turns: {
       1: {
         shot: 'wide',
@@ -887,7 +888,7 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
     blockId: 'l28-conv-2',
     room: 'apartment_table',
     cast: ['minho', 'sam'],
-    atlases: ['ted-apartment', 'ted-props', 'ted-minho-seat', 'ted-sam-seat'],
+    atlases: ['ted-apartment', 'ted-props', 'ted-minho-seat', 'ted-sam-seat', 'ted-minho-stand', 'ted-sam-stand'],
     turns: {
       1: {
         shot: 'wide',
@@ -912,9 +913,9 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
       },
       4: {
         shot: 'near',
-        base: ['minho_seat_r_listen', 'sam_seat_left_reassure'],
-        posesL: [[2.16, INF, 'minho_seat_r_warm']],
-        posesR: [[2.16, INF, 'sam_seat_left_ask']],
+        base: ['minho_stand_r_easy', 'sam_stand_warm'],
+        posesL: [[2.16, INF, 'minho_stand_r_enthuse']],
+        posesR: [[2.16, INF, 'sam_stand_ask']],
         eyesL: [[1.61, 1.74, 'blink']],
         eyesR: [[0.51, 1.03, 'left'], [2.87, 3.0, 'blink']],
       },
@@ -936,8 +937,8 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
       },
       2: {
         shot: 'two',
-        base: ['jake_stand_r_listen', 'momo_stand_tired'],
-        posesR: [[1.61, INF, 'momo_stand_ask']],
+        base: ['jake_stand_r_listen', 'momo_stand_ask'],
+        posesR: [[1.61, INF, 'momo_stand_warm']],
         eyesL: [[1.21, 1.34, 'blink']],
         eyesR: [[0.49, 1.01, 'left'], [2.13, 2.26, 'blink']],
       },
@@ -951,7 +952,7 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
       4: {
         shot: 'two',
         base: ['jake_stand_r_listen', 'momo_stand_warm'],
-        posesR: [[2.05, INF, 'momo_stand_tired']],
+        posesR: [[2.05, INF, 'momo_stand_ask']],
         eyesL: [[1.53, 1.66, 'blink']],
         eyesR: [[0.53, 1.05, 'left'], [2.71, 2.84, 'blink']],
       },
@@ -1099,9 +1100,9 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
       },
       4: {
         shot: 'two',
-        base: ['jisoo_stand_r_listen', 'emma_stand_l_wave'],
+        base: ['jisoo_stand_r_listen', 'emma_stand_l_ask'],
         posesL: [[1.6, INF, 'jisoo_stand_r_warm']],
-        posesR: [[1.6, INF, 'emma_stand_l_ask']],
+        posesR: [[1.6, INF, 'emma_stand_l_lean']],
         eyesL: [[1.2, 1.33, 'blink']],
         eyesR: [[0.49, 1.01, 'left'], [2.11, 2.24, 'blink']],
       },
@@ -1187,7 +1188,7 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
     blockId: 'l32-conv-2',
     room: 'diner',
     cast: ['sam', 'mei'],
-    atlases: ['ted-diner', 'ted-props', 'ted-sam-seat', 'ted-mei-seat'],
+    atlases: ['ted-diner', 'ted-props', 'ted-sam-seat', 'ted-sam-stand', 'ted-mei-seat'],
     turns: {
       1: {
         shot: 'wide',
@@ -1205,14 +1206,14 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
       3: {
         shot: 'two',
         base: ['sam_seat_realize', 'mei_seat_listen'],
-        posesL: [[1.83, INF, 'sam_seat_reassure']],
+        posesL: [[1.83, INF, 'sam_stand_r_warm']],
         eyesL: [[0.53, 1.05, 'right'], [1.37, 1.5, 'blink']],
         eyesR: [[2.41, 2.54, 'blink']],
       },
       4: {
         shot: 'near',
-        base: ['sam_seat_listen', 'mei_seat_warm'],
-        posesL: [[1.55, INF, 'sam_seat_reassure']],
+        base: ['sam_stand_r_listen', 'mei_seat_warm'],
+        posesL: [[1.55, INF, 'sam_stand_r_warm']],
         posesR: [[1.55, INF, 'mei_seat_clarify']],
         eyesL: [[1.16, 1.29, 'blink']],
         eyesR: [[0.47, 0.99, 'left'], [2.05, 2.18, 'blink']],
@@ -1301,13 +1302,14 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
     room: 'desk',
     cast: ['sakura', 'emma'],
     atlases: ['ted-office', 'ted-work-props', 'ted-sakura-seat', 'ted-emma', 'ted-pair'],
+    props: ['desk_tissue_box'],
     turns: {
       1: {
         shot: 'wide',
         base: ['sakura_seat_r_think', 'emma_stand_l_pocket'],
-        posesL: [[1.73, INF, 'sakura_seat_r_rest']],
-        posesR: [[1.73, INF, 'emma_stand_l_ask']],
-        eyesL: [[1.48, 1.61, 'blink']],
+        posesL: [[1.45, INF, 'sakura_seat_r_rest']],
+        posesR: [[0.85, INF, 'emma_stand_l_ask']],
+        eyesL: [[0.2, 0.9, 'down'], [1.48, 1.61, 'blink']],
         eyesR: [[2.05, 2.18, 'blink']],
       },
       2: {
@@ -1637,7 +1639,7 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
     turns: {
       1: {
         shot: 'wide',
-        base: ['sam_stand_r_listen', 'minho_stand_not_huge'],
+        base: ['sam_stand_r_listen', 'minho_stand_easy'],
         posesR: [[1.8, INF, 'minho_stand_enthuse']],
         eyesL: [[1.4, 1.53, 'blink']],
         eyesR: [[0.67, 1.19, 'left'], [2.32, 2.45, 'blink']],
@@ -1682,8 +1684,8 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
       },
       2: {
         shot: 'two',
-        base: ['sam_stand_r_listen', 'momo_stand_tired'],
-        posesR: [[2.31, INF, 'momo_stand_ask']],
+        base: ['sam_stand_r_listen', 'momo_stand_ask'],
+        posesR: [[2.31, INF, 'momo_stand_warm']],
         eyesL: [[1.75, 1.88, 'blink']],
         eyesR: [[0.65, 1.17, 'left'], [3.03, 3.16, 'blink']],
       },
@@ -1698,7 +1700,7 @@ export const UNIT1B_STAGINGS: Record<string, StagingSpec> = {
         shot: 'near',
         base: ['sam_stand_r_listen', 'momo_stand_warm'],
         posesL: [[1.73, INF, 'sam_stand_r_warm']],
-        posesR: [[1.73, INF, 'momo_stand_tired']],
+        posesR: [[1.73, INF, 'momo_stand_ask']],
         eyesL: [[1.33, 1.46, 'blink']],
         eyesR: [[0.61, 1.13, 'left'], [2.25, 2.38, 'blink']],
       },

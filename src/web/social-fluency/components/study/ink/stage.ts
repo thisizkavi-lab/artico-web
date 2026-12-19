@@ -1148,8 +1148,103 @@ export function paint(
         paintCallForegroundDesk(g, art, surface, px, py, panelW, panelH, sideIdx, isSpeakingSide, voiceMoving, step);
         if (surface === 'none') {
           const badgeX = sideIdx === 0 ? px + 10 : px + panelW - 44;
-          paintSignalBadge(g, badgeX, py + 10, Boolean(cfg?.weakSignal), step);
+          const isWeakNow = cfg?.weakSignalTurns
+            ? cfg.weakSignalTurns.includes(turnNum)
+            : Boolean(cfg?.weakSignal);
+          paintSignalBadge(g, badgeX, py + 10, isWeakNow, step);
         }
+        // l59-conv-1: kitchen sink leak water drips (T1-T3) -> silver shut-off valve turn + slowed single drop (T4)
+        if (cfg?.sinkLeak) {
+          const bx = px + panelW - 42;
+          const by = py + 10;
+          g.save();
+          g.fillStyle = 'rgba(248, 241, 228, 0.94)';
+          g.strokeStyle = '#2d2825';
+          g.lineWidth = 1.3;
+          g.beginPath();
+          g.roundRect(bx, by, 32, 26, 6);
+          g.fill();
+          g.stroke();
+          if (turnNum <= 3) {
+            // Active falling blue water drips
+            g.fillStyle = '#5c93b8';
+            const dyOff = (step % 2) * 2.5;
+            for (const [dx, dy] of [[10, 8], [16, 14], [22, 9]] as const) {
+              g.beginPath();
+              g.arc(bx + dx, by + dy + dyOff, 2.3, 0, Math.PI * 2);
+              g.fill();
+            }
+            g.fillRect(bx + 7, by + 20, 18, 2.4);
+          } else {
+            // T4: clockwise silver shut-off valve + tiny green slowed-down check
+            g.strokeStyle = '#4e5860';
+            g.lineWidth = 2.0;
+            g.beginPath();
+            g.arc(bx + 16, by + 13, 6.5, 0, Math.PI * 2);
+            g.moveTo(bx + 10, by + 13);
+            g.lineTo(bx + 22, by + 13);
+            g.stroke();
+            g.fillStyle = '#5d8c66';
+            g.beginPath();
+            g.arc(bx + 26, by + 7, 3.2, 0, Math.PI * 2);
+            g.fill();
+          }
+          g.restore();
+        }
+      }
+
+      // l83-conv-2: Zoom chat resume attachment pill (T1) -> compact 1-page resume card (T2) -> referral confirmation (T4)
+      if (isVideo && cfg?.resumeUpload) {
+        g.save();
+        if (sideIdx === 1 && turnNum === 1) {
+          const cx0 = px + panelW - 58;
+          const cy0 = py + panelH - 28;
+          g.fillStyle = 'rgba(248, 241, 228, 0.95)';
+          g.strokeStyle = '#2d2825';
+          g.lineWidth = 1.3;
+          g.beginPath();
+          g.roundRect(cx0, cy0, 48, 19, 5);
+          g.fill();
+          g.stroke();
+          g.fillStyle = '#c86f58';
+          g.fillRect(cx0 + 6, cy0 + 5, 7, 9);
+          g.fillStyle = '#46413d';
+          g.fillRect(cx0 + 16, cy0 + 7, 24, 2.5);
+          g.fillRect(cx0 + 16, cy0 + 11.5, 16, 2);
+        } else if (sideIdx === 0 && turnNum === 2) {
+          const cx0 = px + 10;
+          const cy0 = py + panelH - 52;
+          g.fillStyle = 'rgba(250, 245, 234, 0.96)';
+          g.strokeStyle = '#2d2825';
+          g.lineWidth = 1.4;
+          g.beginPath();
+          g.roundRect(cx0, cy0, 38, 44, 5);
+          g.fill();
+          g.stroke();
+          g.fillStyle = '#5d8c66';
+          g.fillRect(cx0 + 6, cy0 + 7, 16, 3.5);
+          g.fillStyle = '#8b837b';
+          for (let r = 0; r < 4; r++) {
+            g.fillRect(cx0 + 6, cy0 + 15 + r * 6, r % 2 === 0 ? 26 : 20, 2.5);
+          }
+        } else if (sideIdx === 0 && turnNum >= 4) {
+          const cx0 = px + 10;
+          const cy0 = py + panelH - 28;
+          g.fillStyle = 'rgba(248, 241, 228, 0.95)';
+          g.strokeStyle = '#5d8c66';
+          g.lineWidth = 1.4;
+          g.beginPath();
+          g.roundRect(cx0, cy0, 36, 19, 5);
+          g.fill();
+          g.stroke();
+          g.fillStyle = '#5d8c66';
+          g.beginPath();
+          g.arc(cx0 + 11, cy0 + 9.5, 4.5, 0, Math.PI * 2);
+          g.fill();
+          g.fillStyle = '#46413d';
+          g.fillRect(cx0 + 19, cy0 + 8, 11, 3);
+        }
+        g.restore();
       }
 
       // Gentle editorial focus contrast: listening half softens slightly so the active speaker shines
@@ -1220,6 +1315,65 @@ export function paint(
 
     const headL = drawHalf(0, leftBgInfo, leftPanelCfg, beat.left, beat.eyesL, mouthL, boilL, 'rgba(220, 230, 238, 0.14)');
     const headR = drawHalf(1, rightBgInfo, rightPanelCfg, beat.right, beat.eyesR, mouthR, boilR, 'rgba(248, 238, 222, 0.10)');
+
+    // l95-conv-1: Live Zoom screen share (mobile layout wireframe card docked bottom-center) + T4 chat-link toast!
+    if (isVideo && splitCall?.screenShareFromTurn !== undefined && turnNum >= splitCall.screenShareFromTurn) {
+      g.save();
+      const sw = narrow ? 62 : 76;
+      const sh = narrow ? 88 : 106;
+      const sx = w * 0.5 - sw * 0.5;
+      const sy = topPad + panelH - sh - 8;
+      // Green "Sharing" pill in top center window bar
+      g.fillStyle = '#588661';
+      g.strokeStyle = '#2d2825';
+      g.lineWidth = 1.1;
+      g.beginPath();
+      g.roundRect(w * 0.5 + 24, outerPad + topBarH * 0.18, narrow ? 38 : 48, topBarH * 0.54, 5);
+      g.fill();
+      g.stroke();
+      // Hand-inked mobile app layout wireframe card docked cleanly without blocking faces
+      g.fillStyle = '#363230';
+      g.strokeStyle = '#2d2825';
+      g.lineWidth = 1.6;
+      g.beginPath();
+      g.roundRect(sx, sy, sw, sh, 9);
+      g.fill();
+      g.stroke();
+      g.fillStyle = '#faf5ea';
+      g.beginPath();
+      g.roundRect(sx + 4, sy + 6, sw - 8, sh - 12, 6);
+      g.fill();
+      // Wireframe hero header + cards + CTA bar
+      g.fillStyle = '#6d9276';
+      g.beginPath();
+      g.roundRect(sx + 8, sy + 12, sw - 16, sh * 0.24, 4);
+      g.fill();
+      g.fillStyle = '#dce5ea';
+      g.beginPath();
+      g.roundRect(sx + 8, sy + 12 + sh * 0.29, (sw - 20) * 0.5, sh * 0.22, 3);
+      g.roundRect(sx + 12 + (sw - 20) * 0.5, sy + 12 + sh * 0.29, (sw - 20) * 0.5, sh * 0.22, 3);
+      g.fill();
+      g.fillStyle = '#c8735b';
+      g.beginPath();
+      g.roundRect(sx + 12, sy + sh - 22, sw - 24, 10, 4);
+      g.fill();
+
+      if (turnNum >= 4) {
+        // Bottom-right chat link drop pill ("I'll drop the link in the chat")
+        const lx0 = w - outerPad - (narrow ? 46 : 56);
+        const ly0 = topPad + panelH - 26;
+        g.fillStyle = 'rgba(250, 245, 234, 0.96)';
+        g.strokeStyle = '#588661';
+        g.lineWidth = 1.4;
+        g.beginPath();
+        g.roundRect(lx0, ly0, narrow ? 38 : 48, 18, 5);
+        g.fill();
+        g.stroke();
+        g.fillStyle = '#588661';
+        g.fillRect(lx0 + 7, ly0 + 7.5, narrow ? 24 : 34, 3);
+      }
+      g.restore();
+    }
 
     if (!isVideo) {
       // Crisp outer editorial frame + hand-inked center split line + real classic telephone handset medallion
@@ -1329,8 +1483,10 @@ export function paint(
     drawCachedRoomPlate(g, plate, backX, backY, bgDrawW, bgDrawH, w, h, room, true);
     paintSceneMoodOverlay(g, w, h, sceneMood);
 
-    const lh = seatH * (room === 'lunch' ? 0.99 : wideWorkTable || room === 'dinner' || room === 'coffee' || room === 'diner' || room === 'apartment_table' || room === 'patio_table' ? 1.0 : 0.98);
-    const rh = seatH * (room === 'iced' ? 1.02 : wideWorkTable || room === 'dinner' || room === 'coffee' || room === 'diner' || room === 'apartment_table' || room === 'patio_table' ? 1.0 : room === 'grocery' ? 0.99 : 0.97);
+    const leftStanding = beat.left.includes('_stand_');
+    const rightStanding = beat.right.includes('_stand_');
+    const lh = seatH * (leftStanding ? 1.15 : room === 'lunch' ? 0.99 : wideWorkTable || room === 'dinner' || room === 'coffee' || room === 'diner' || room === 'apartment_table' || room === 'patio_table' ? 1.0 : 0.98);
+    const rh = seatH * (rightStanding ? 1.15 : room === 'iced' ? 1.02 : wideWorkTable || room === 'dinner' || room === 'coffee' || room === 'diner' || room === 'apartment_table' || room === 'patio_table' ? 1.0 : room === 'grocery' ? 0.99 : 0.97);
 
     const maxHalf = Math.max(seatH * 0.24, w * 0.5 - seatH * (closeup ? 0.19 : 0.24));
     const desiredHalf = wideWorkTable
@@ -1429,12 +1585,27 @@ export function paint(
 
     const boilL = boil === 0 ? 0 : boil;
     const boilR = boil === 0 ? 0 : ((boil + 1) % 3);
+    const deskPropCtx: ScenePropContext = {
+      g, w, h, backX, backY, bgDrawW, bgDrawH,
+      lx, ly: baseY, lh, rx, ry: baseY, rh, center, baseY, size, tableX: deskX,
+      step, turnNum, leftSpeaking, narrow,
+    };
+    paintBackgroundSceneProps(sceneProps, deskPropCtx);
     const headL = actor(g, art, beat.left, lx, baseY, lh, beat.eyesL, mouthL, boilL);
     paintOfficeWorkstationDesk(g, art, deskX, baseY + size * 0.01, lh, step);
+    const deskH = lh * 0.52;
+    const deskW = deskH * (399 / 304);
+    paintTabletopSceneProps(sceneProps, {
+      ...deskPropCtx,
+      tableX: deskX,
+      tableTopY: baseY + size * 0.01 - deskH * 0.55,
+      tableW: deskW,
+    });
     const headR = actor(g, art, beat.right, rx, baseY, rh, beat.eyesR, mouthR, boilR);
     if (beat.right === 'kenji_stand_mug') {
       steam(g, rx - rh * 0.02, baseY - rh * 0.57, rh / 620, (step + 2) % 4);
     }
+    paintForegroundSceneProps(sceneProps, deskPropCtx);
     paintScreenPaperGrain(g, w, h);
     void leftSpeaking;
     return { left: headL / w * 100, right: headR / w * 100, top: safe / h * 100 };
@@ -1482,6 +1653,12 @@ export function paint(
 
     const boilL = boil === 0 ? 0 : boil;
     const boilR = boil === 0 ? 0 : ((boil + 1) % 3);
+    const deskRPropCtx: ScenePropContext = {
+      g, w, h, backX, backY, bgDrawW, bgDrawH,
+      lx, ly: baseY, lh, rx, ry: baseY, rh, center, baseY, size, tableX: deskX,
+      step, turnNum, leftSpeaking, narrow,
+    };
+    paintBackgroundSceneProps(sceneProps, deskRPropCtx);
     const headR = actor(g, art, beat.right, rx, baseY, rh, beat.eyesR, mouthR, boilR);
     // Flip the workstation desk horizontally so its laptop faces seated Rohan on the right!
     g.save();
@@ -1498,7 +1675,16 @@ export function paint(
       const cupY = baseY + size * 0.01 - rh * 0.39;
       drawProp768(g, art['ted-props']!, 1069, 269, 74, 143, cupX - iw * 0.5, cupY - ih, iw, ih);
     }
+    const deskRH = rh * 0.52;
+    const deskRW = deskRH * (399 / 304);
+    paintTabletopSceneProps(sceneProps, {
+      ...deskRPropCtx,
+      tableX: deskX,
+      tableTopY: baseY + size * 0.01 - deskRH * 0.55,
+      tableW: deskRW,
+    });
     const headL = actor(g, art, beat.left, lx, baseY, lh, beat.eyesL, mouthL, boilL);
+    paintForegroundSceneProps(sceneProps, deskRPropCtx);
     paintScreenPaperGrain(g, w, h);
     void leftSpeaking;
     return { left: headL / w * 100, right: headR / w * 100, top: safe / h * 100 };
@@ -1529,27 +1715,32 @@ export function paint(
     drawCachedRoomPlate(g, plate, backX, backY, bgDrawW, bgDrawH, w, h, room, false);
     paintSceneMoodOverlay(g, w, h, sceneMood);
 
-    // Authentic asymmetric eye height: seated Maya ~0.82x vs full-height standing Wei ~0.99x!
+    // Authentic asymmetric eye height: seated Maya ~0.82x vs standing Wei ~0.99x (or ~0.82x once Wei sits down in T3-T4!).
+    const rightSeated =
+      beat.right === 'wei_listen' ||
+      beat.right === 'wei_wraps' ||
+      beat.right === 'wei_good_news' ||
+      beat.right === 'wei_appreciate';
     const lh = size * 0.82;
-    const rh = size * 0.99;
+    const rh = size * (rightSeated ? 0.82 : 0.99);
     const maxHalf = Math.max(size * 0.25, w * 0.5 - size * (closeup ? 0.17 : 0.22));
-    const half = Math.min(size * (wide ? 0.42 : closeup ? 0.34 : near ? 0.38 : 0.40), maxHalf);
+    const half = Math.min(size * (wide ? (rightSeated ? 0.44 : 0.42) : closeup ? 0.34 : near ? 0.38 : 0.40), maxHalf);
     const center = w * 0.5 + speakerPan;
     const lx = center - half;
     const rx = center + half;
-    const tableX = center - size * 0.04;
+    const tableX = center - size * (rightSeated ? 0.02 : 0.04);
 
     const propCtx: ScenePropContext = {
       g, w, h, backX, backY, bgDrawW, bgDrawH,
       lx, ly: baseY, lh, rx, ry: baseY, rh, center, baseY, size, tableX,
-      step, turnNum, leftSpeaking, narrow,
+      step, turnNum, leftSpeaking, narrow, rightSeated,
     };
     paintBackgroundSceneProps(sceneProps, propCtx);
 
     if (baseY <= h - 6) {
       groundAnchor(g, lx + lh * 0.02, baseY - 2, lh * 0.26);
       groundAnchor(g, tableX, baseY + size * 0.008, size * 0.16);
-      groundAnchor(g, rx, baseY - 2, size * 0.16);
+      groundAnchor(g, rx - (rightSeated ? rh * 0.02 : 0), baseY - 2, rightSeated ? rh * 0.26 : size * 0.16);
     }
 
     const boilL = boil === 0 ? 0 : boil;
@@ -1791,8 +1982,8 @@ export function paint(
 
   const headL = actor(g, art, beat.left, lx, ly, lh, beat.eyesL, mouthL, boilL);
   const headR = actor(g, art, beat.right, rx, ry, rh, beat.eyesR, mouthR, boilR);
-  // In l9-conv-1 grocery aisle, paint the Shopper's dropped knit glove on the aisle floor during T1..T2 before Jisoo picks it up!
-  if (market && beat.left !== 'jisoo_stand_r_point_glove' && beat.right !== 'shopper_stand_thank') {
+  // In l9-conv-1 grocery aisle ONLY (never l49-conv-1!), paint the Shopper's dropped knit glove on the floor during T1..T2!
+  if (market && beat.left.startsWith('jisoo_') && beat.left !== 'jisoo_stand_r_point_glove' && beat.right !== 'shopper_stand_thank') {
     paintDroppedKnitGlove(g, stageCenter + half * 0.28, baseY - 2, size / 440);
   }
   if (beat.right === 'kenji_stand_mug') {

@@ -120,6 +120,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     room: 'campus',
     cast: ['hannah', 'kenji'],
     atlases: ['ted-campus', 'ted-hannah-stand', 'ted-kenji-stand'],
+    props: ['campus_notes_bench'],
     turns: {
       1: {
         shot: 'wide',
@@ -156,31 +157,31 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     blockId: 'l81-conv-1',
     room: 'campus',
     cast: ['prof. ortiz', 'sabina'],
-    atlases: ['ted-campus', 'ted-pair', 'ted-sabina-stand'],
+    atlases: ['ted-campus', 'ted-agent-stand', 'ted-sabina-stand'],
     turns: {
       1: {
         shot: 'wide',
-        base: ['wait', 'sabina_stand_clarify'],
+        base: ['agent_stand_r_listen', 'sabina_stand_clarify'],
         eyesL: [[1.11, 1.24, 'blink']],
         eyesR: [[0.55, 1.07, 'left'], [1.88, 2.01, 'blink']],
       },
       2: {
         shot: 'two',
-        base: ['explain', 'sabina_stand_listen'],
+        base: ['agent_stand_r_direct', 'sabina_stand_listen'],
         eyesL: [[0.57, 1.09, 'right'], [1.24, 1.37, 'blink']],
         eyesR: [[2.11, 2.24, 'blink']],
       },
       3: {
         shot: 'closeup',
-        base: ['wait', 'sabina_stand_ask'],
+        base: ['agent_stand_r_listen', 'sabina_stand_ask'],
         posesR: [[2.82, INF, 'sabina_stand_warm']],
         eyesL: [[2.08, 2.21, 'blink']],
         eyesR: [[0.53, 1.05, 'left'], [3.77, 3.9, 'blink']],
       },
       4: {
         shot: 'near',
-        base: ['wait', 'sabina_stand_listen'],
-        posesL: [[2.17, INF, 'explain']],
+        base: ['agent_stand_r_check', 'sabina_stand_listen'],
+        posesL: [[2.17, INF, 'agent_stand_r_warm']],
         posesR: [[2.17, INF, 'sabina_stand_warm']],
         eyesL: [[0.65, 1.17, 'right'], [1.65, 1.78, 'blink']],
         eyesR: [[2.84, 2.97, 'blink']],
@@ -344,7 +345,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     room: 'video_split',
     cast: ['hannah', 'minho'],
     atlases: ['ted-call-office', 'ted-call-home', 'ted-hannah-stand', 'ted-minho-stand'],
-    splitCall: { left: { bg: 'ted-call-office' }, right: { bg: 'ted-call-home' } },
+    splitCall: { left: { bg: 'ted-call-office', resumeUpload: true }, right: { bg: 'ted-call-home', resumeUpload: true } },
     turns: {
       1: {
         shot: 'near',
@@ -356,7 +357,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
       2: {
         shot: 'closeup',
         base: ['hannah_stand_ask', 'minho_stand_listen'],
-        eyesL: [[0.63, 1.15, 'right'], [1.26, 1.39, 'blink']],
+        eyesL: [[0.15, 0.85, 'down'], [1.26, 1.39, 'blink']],
         eyesR: [[2.1, 2.23, 'blink']],
       },
       3: {
@@ -754,31 +755,31 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     blockId: 'l89-conv-1',
     room: 'office_stand',
     cast: ['lead', 'sakura'],
-    atlases: ['ted-office', 'ted-pair', 'ted-sakura', 'ted-sakura-extra'],
+    atlases: ['ted-office', 'ted-agent-stand', 'ted-sakura', 'ted-sakura-extra'],
     turns: {
       1: {
         shot: 'wide',
-        base: ['wait', 'hesitate'],
+        base: ['agent_stand_r_listen', 'hesitate'],
         posesR: [[2.26, INF, 'soften']],
         eyesL: [[1.68, 1.81, 'blink']],
         eyesR: [[0.53, 1.05, 'left'], [3.0, 3.13, 'blink']],
       },
       2: {
         shot: 'two',
-        base: ['explain', 'listen'],
+        base: ['agent_stand_r_direct', 'listen'],
         eyesL: [[0.55, 1.07, 'right'], [1.49, 1.62, 'blink']],
         eyesR: [[2.6, 2.73, 'blink']],
       },
       3: {
         shot: 'closeup',
-        base: ['wait', 'soften'],
+        base: ['agent_stand_r_listen', 'soften'],
         posesR: [[2.01, INF, 'warm']],
         eyesL: [[1.53, 1.66, 'blink']],
         eyesR: [[0.61, 1.13, 'left'], [2.62, 2.75, 'blink']],
       },
       4: {
         shot: 'near',
-        base: ['wait', 'listen'],
+        base: ['agent_stand_r_warm', 'listen'],
         eyesL: [[1.05, 1.18, 'blink']],
         eyesR: [[1.75, 1.88, 'blink']],
       },
@@ -789,32 +790,32 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     blockId: 'l89-conv-2',
     room: 'office_stand',
     cast: ['lead', 'sakura'],
-    atlases: ['ted-office', 'ted-pair', 'ted-sakura', 'ted-sakura-extra'],
+    atlases: ['ted-office', 'ted-agent-stand', 'ted-sakura', 'ted-sakura-extra'],
     turns: {
       1: {
         shot: 'wide',
-        base: ['wait', 'hesitate'],
+        base: ['agent_stand_r_listen', 'hesitate'],
         posesR: [[2.1, INF, 'soften']],
         eyesL: [[1.58, 1.71, 'blink']],
         eyesR: [[0.57, 1.09, 'left'], [2.76, 2.89, 'blink']],
       },
       2: {
         shot: 'closeup',
-        base: ['explain', 'listen'],
+        base: ['agent_stand_r_direct', 'listen'],
         eyesL: [[0.53, 1.05, 'right'], [1.22, 1.35, 'blink']],
         eyesR: [[2.1, 2.23, 'blink']],
       },
       3: {
         shot: 'near',
-        base: ['wait', 'soften'],
+        base: ['agent_stand_r_listen', 'soften'],
         posesR: [[2.29, INF, 'warm']],
         eyesL: [[1.69, 1.82, 'blink']],
         eyesR: [[0.49, 1.01, 'left'], [3.06, 3.19, 'blink']],
       },
       4: {
         shot: 'two',
-        base: ['wait', 'listen'],
-        posesL: [[1.66, INF, 'explain']],
+        base: ['agent_stand_r_check', 'listen'],
+        posesL: [[1.66, INF, 'agent_stand_r_warm']],
         posesR: [[1.66, INF, 'warm']],
         eyesL: [[0.47, 0.99, 'right'], [1.24, 1.37, 'blink']],
         eyesR: [[2.21, 2.34, 'blink']],
@@ -826,31 +827,31 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     blockId: 'l90-conv-1',
     room: 'desk_right',
     cast: ['manager', 'raju'],
-    atlases: ['ted-office', 'ted-work-props', 'ted-pair', 'ted-raju-seat'],
+    atlases: ['ted-office', 'ted-work-props', 'ted-agent-stand', 'ted-raju-seat'],
     turns: {
       1: {
         shot: 'wide',
-        base: ['explain', 'raju_seat_listen'],
+        base: ['agent_stand_r_direct', 'raju_seat_listen'],
         eyesL: [[0.53, 1.05, 'right'], [1.3, 1.43, 'blink']],
         eyesR: [[2.25, 2.38, 'blink']],
       },
       2: {
         shot: 'closeup',
-        base: ['wait', 'raju_seat_search'],
+        base: ['agent_stand_r_listen', 'raju_seat_search'],
         posesR: [[2.58, INF, 'raju_seat_snap']],
         eyesL: [[1.95, 2.08, 'blink']],
         eyesR: [[0.67, 1.19, 'left'], [3.4, 3.53, 'blink']],
       },
       3: {
         shot: 'near',
-        base: ['explain', 'raju_seat_listen'],
-        posesL: [[1.88, INF, 'wait']],
+        base: ['agent_stand_r_check', 'raju_seat_listen'],
+        posesL: [[1.88, INF, 'agent_stand_r_warm']],
         eyesL: [[0.51, 1.03, 'right'], [1.41, 1.54, 'blink']],
         eyesR: [[2.49, 2.62, 'blink']],
       },
       4: {
         shot: 'two',
-        base: ['wait', 'raju_seat_explain'],
+        base: ['agent_stand_r_listen', 'raju_seat_explain'],
         posesR: [[1.98, INF, 'raju_seat_search']],
         eyesL: [[1.49, 1.62, 'blink']],
         eyesR: [[0.55, 1.07, 'left'], [2.6, 2.73, 'blink']],
@@ -877,7 +878,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
         base: ['luke_stand_r_listen', 'kenji_stand_think'],
         posesR: [[1.57, INF, 'kenji_stand_explain']],
         eyesL: [[1.19, 1.32, 'blink']],
-        eyesR: [[0.53, 1.05, 'left'], [2.06, 2.19, 'blink']],
+        eyesR: [[0.53, 1.35, 'down'], [2.06, 2.19, 'blink']],
       },
       3: {
         shot: 'near',
@@ -888,11 +889,10 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
       },
       4: {
         shot: 'two',
-        base: ['luke_stand_r_listen', 'kenji_stand_listen'],
+        base: ['luke_stand_r_listen', 'kenji_stand_explain'],
         posesL: [[2.02, INF, 'luke_stand_r_warm']],
-        posesR: [[2.02, INF, 'kenji_stand_think']],
         eyesL: [[1.56, 1.69, 'blink']],
-        eyesR: [[0.71, 1.23, 'left'], [2.6, 2.73, 'blink']],
+        eyesR: [[0.71, 1.23, 'down'], [2.6, 2.73, 'blink']],
       },
     },
   },
@@ -939,6 +939,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     room: 'desk_right',
     cast: ['jake', 'sabina'],
     atlases: ['ted-office', 'ted-work-props', 'ted-jake-stand', 'ted-sabina-seat'],
+    props: ['desk_laptop_perms'],
     turns: {
       1: {
         shot: 'wide',
@@ -951,7 +952,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
         base: ['jake_stand_r_listen', 'sabina_seat_ask'],
         posesR: [[1.77, INF, 'sabina_seat_suggest']],
         eyesL: [[1.31, 1.44, 'blink']],
-        eyesR: [[0.47, 0.99, 'left'], [2.35, 2.48, 'blink']],
+        eyesR: [[0.47, 1.25, 'down'], [2.35, 2.48, 'blink']],
       },
       3: {
         shot: 'near',
@@ -1027,7 +1028,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
       3: {
         shot: 'closeup',
         base: ['lean', 'wei_stand_listen'],
-        posesL: [[1.84, INF, 'wave']],
+        posesL: [[1.84, INF, 'ask']],
         eyesL: [[0.57, 1.09, 'right'], [1.39, 1.52, 'blink']],
         eyesR: [[2.41, 2.54, 'blink']],
       },
@@ -1064,14 +1065,14 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
       3: {
         shot: 'closeup',
         base: ['lean', 'wei_listen'],
-        posesL: [[1.79, INF, 'wave']],
+        posesL: [[1.79, INF, 'ask']],
         eyesL: [[0.59, 1.11, 'right'], [1.37, 1.5, 'blink']],
         eyesR: [[2.33, 2.46, 'blink']],
       },
       4: {
         shot: 'near',
         base: ['pocket', 'wei_appreciate'],
-        posesL: [[1.81, INF, 'wave']],
+        posesL: [[1.81, INF, 'lean']],
         posesR: [[1.81, INF, 'wei_wraps']],
         eyesL: [[1.36, 1.49, 'blink']],
         eyesR: [[0.51, 1.03, 'left'], [2.39, 2.52, 'blink']],
@@ -1084,7 +1085,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     room: 'video_split',
     cast: ['product lead', 'momo'],
     atlases: ['ted-call-office', 'ted-call-home', 'ted-agent-stand', 'ted-momo-stand'],
-    splitCall: { left: { bg: 'ted-call-office' }, right: { bg: 'ted-call-home', mutedTurn: 1 } },
+    splitCall: { left: { bg: 'ted-call-office' }, right: { bg: 'ted-call-home', mutedTurn: 1 }, screenShareFromTurn: 2 },
     turns: {
       1: {
         shot: 'near',
@@ -1195,7 +1196,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     room: 'office_stand',
     cast: ['rohan', 'client lead'],
     atlases: ['ted-office', 'ted-rohan-stand', 'ted-pair'],
-    props: ['q2_slides_screen'],
+    props: ['q2_qa_slides_screen'],
     turns: {
       1: {
         shot: 'wide',
@@ -1255,7 +1256,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
       },
       4: {
         shot: 'two',
-        base: ['jisoo_listen', 'emma_stand_l_wave'],
+        base: ['jisoo_listen', 'emma_stand_l_lean'],
         posesR: [[2.3, INF, 'emma_stand_l_ask']],
         eyesL: [[1.72, 1.85, 'blink']],
         eyesR: [[0.55, 1.07, 'left'], [3.05, 3.18, 'blink']],
@@ -1286,15 +1287,15 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
       3: {
         shot: 'near',
         base: ['lean', 'jisoo_seat_l_listen'],
-        posesL: [[2.18, INF, 'wave']],
+        posesL: [[2.18, INF, 'ask']],
         eyesL: [[0.57, 1.09, 'right'], [1.64, 1.77, 'blink']],
         eyesR: [[2.87, 3.0, 'blink']],
       },
       4: {
         shot: 'two',
         base: ['pocket', 'jisoo_seat_l_listen'],
-        posesL: [[2.04, INF, 'wave']],
-        posesR: [[2.04, INF, 'jisoo_seat_l_apologize']],
+        posesL: [[2.04, INF, 'ask']],
+        posesR: [[2.04, INF, 'jisoo_seat_l_yield']],
         eyesL: [[1.56, 1.69, 'blink']],
         eyesR: [[0.63, 1.15, 'left'], [2.66, 2.79, 'blink']],
       },
@@ -1306,11 +1307,12 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     room: 'desk_right',
     cast: ['mei', 'manager'],
     atlases: ['ted-office', 'ted-work-props', 'ted-mei-stand', 'ted-senior-seat'],
+    props: ['desk_laptop_calendar'],
     turns: {
       1: {
         shot: 'wide',
         base: ['mei_stand_r_wrap_up', 'senior_seat_listen'],
-        posesL: [[2.68, INF, 'mei_stand_r_wave']],
+        posesL: [[2.68, INF, 'mei_stand_r_head_out']],
         eyesL: [[0.65, 1.17, 'right'], [2.02, 2.15, 'blink']],
         eyesR: [[3.54, 3.67, 'blink']],
       },
@@ -1319,7 +1321,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
         base: ['mei_stand_r_listen', 'senior_seat_ask'],
         posesR: [[1.75, INF, 'senior_seat_explain']],
         eyesL: [[1.3, 1.43, 'blink']],
-        eyesR: [[0.47, 0.99, 'left'], [2.33, 2.46, 'blink']],
+        eyesR: [[0.47, 1.35, 'down'], [2.33, 2.46, 'blink']],
       },
       3: {
         shot: 'closeup',
@@ -1531,6 +1533,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     room: 'office',
     cast: ['client', 'raju'],
     atlases: ['ted-office', 'ted-work-props', 'ted-senior-seat', 'ted-raju-seat'],
+    props: ['office_laptop_invoice'],
     turns: {
       1: {
         shot: 'wide',
@@ -1550,7 +1553,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
         shot: 'near',
         base: ['senior_seat_r_explain', 'raju_seat_listen'],
         posesL: [[1.83, INF, 'senior_seat_r_warm']],
-        eyesL: [[0.57, 1.09, 'right'], [1.39, 1.52, 'blink']],
+        eyesL: [[0.57, 1.25, 'down'], [1.39, 1.52, 'blink']],
         eyesR: [[2.39, 2.52, 'blink']],
       },
       4: {

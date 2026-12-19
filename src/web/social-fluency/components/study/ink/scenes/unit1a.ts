@@ -579,23 +579,20 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
       },
       2: {
         shot: 'near',
-        base: ['hannah_seat_listen', 'kenji_stand_explain'],
-        posesR: [[0, 1.25, 'kenji_stand_mug'], [1.25, 3.05, 'kenji_stand_explain'], [3.05, INF, 'kenji_stand_mug']],
+        base: ['hannah_seat_listen', 'kenji_stand_mug'],
         eyesR: [[1.35, 1.48, 'blink'], [2.85, 2.98, 'blink']],
         eyesL: [[1.12, 1.25, 'blink']],
       },
       3: {
         shot: 'closeup',
-        base: ['hannah_seat_reassure', 'kenji_stand_listen'],
+        base: ['hannah_seat_reassure', 'kenji_stand_mug'],
         posesL: [[0, 3.65, 'hannah_seat_story'], [3.65, INF, 'hannah_seat_reassure']],
-        posesR: [[0, 4.35, 'kenji_stand_mug'], [4.35, INF, 'kenji_stand_think']],
         eyesL: [[1.62, 1.75, 'blink'], [3.85, 4.30, 'down'], [5.15, 5.28, 'blink']],
         eyesR: [[1.40, 1.53, 'blink'], [3.40, 3.53, 'blink']],
       },
       4: {
         shot: 'two',
         base: ['hannah_seat_reassure', 'kenji_stand_mug'],
-        posesR: [[0, 1.85, 'kenji_stand_mug'], [1.85, INF, 'kenji_stand_explain']],
         posesL: [[0, 1.25, 'hannah_seat_listen'], [1.25, INF, 'hannah_seat_reassure']],
         eyesR: [[1.15, 1.28, 'blink']],
         eyesL: [[1.05, 1.18, 'blink']],
@@ -1283,23 +1280,21 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
     turns: {
       1: {
         shot: 'wide',
-        base: ['sabina_stand_r_clarify', 'jake_stand_explain'],
-        posesR: [[0, .35, 'jake_stand_iced_coffee'], [.35, INF, 'jake_stand_explain']],
+        base: ['sabina_stand_r_clarify', 'jake_stand_iced_coffee'],
         posesL: [[1.65, INF, 'sabina_stand_r_clarify']],
         eyesR: [[1.45, 1.58, 'blink']],
         eyesL: [[1.15, 1.28, 'blink']],
       },
       2: {
         shot: 'closeup',
-        base: ['sabina_stand_r_ask', 'jake_stand_listen'],
+        base: ['sabina_stand_r_ask', 'jake_stand_iced_coffee'],
         posesL: [[0, 2.05, 'sabina_stand_r_clarify'], [2.05, INF, 'sabina_stand_r_ask']],
         eyesL: [[1.55, 1.68, 'blink'], [3.35, 3.48, 'blink']],
         eyesR: [[1.25, 1.38, 'blink']],
       },
       3: {
         shot: 'near',
-        base: ['sabina_stand_r_listen', 'jake_stand_explain'],
-        posesR: [[0, 3.85, 'jake_stand_explain'], [3.85, INF, 'jake_stand_iced_coffee']],
+        base: ['sabina_stand_r_listen', 'jake_stand_iced_coffee'],
         posesL: [[4.10, INF, 'sabina_stand_r_warm']],
         eyesR: [[1.65, 1.78, 'blink'], [3.65, 3.78, 'blink']],
         eyesL: [[1.35, 1.48, 'blink'], [3.95, 4.08, 'blink']],
@@ -1360,7 +1355,7 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
     blockId: 'l5-conv-1',
     room: 'cafe_mixed',
     cast: ['maya', 'wei'],
-    atlases: ['ted-nook', 'ted-asha-seat', 'ted-wei-stand', 'ted-props'],
+    atlases: ['ted-nook', 'ted-asha-seat', 'ted-wei-stand', 'ted-wei', 'ted-props'],
     props: ['cafe_chairs_outlet'],
     turns: {
       1: {
@@ -1379,14 +1374,14 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
       },
       3: {
         shot: 'near',
-        base: ['asha_seat_r_listen', 'wei_stand_ask'],
-        posesR: [[0, 1.65, 'wei_stand_listen'], [1.65, INF, 'wei_stand_ask']],
-        eyesR: [[1.35, 1.48, 'blink'], [2.95, 3.08, 'blink']],
+        base: ['asha_seat_r_listen', 'wei_good_news'],
+        posesR: [[0, 1.45, 'wei_listen'], [1.45, INF, 'wei_good_news']],
+        eyesR: [[1.35, 1.48, 'blink'], [1.65, 2.25, 'down'], [2.95, 3.08, 'blink']],
         eyesL: [[1.12, 1.25, 'blink']],
       },
       4: {
         shot: 'two',
-        base: ['asha_seat_r_warm', 'wei_stand_listen'],
+        base: ['asha_seat_r_warm', 'wei_appreciate'],
         eyesL: [[.95, 1.08, 'blink']],
         eyesR: [[.75, .88, 'blink']],
       },
@@ -1399,7 +1394,7 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
     blockId: 'l5-conv-2',
     room: 'lobby',
     cast: ['emma', 'wei'],
-    atlases: ['ted-lobby', 'ted-emma', 'ted-wei-stand'],
+    atlases: ['ted-lobby', 'ted-emma', 'ted-emma-box', 'ted-wei-stand'],
     turns: {
       1: {
         shot: 'wide',
@@ -1417,14 +1412,14 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
       },
       3: {
         shot: 'near',
-        base: ['ask', 'wei_stand_boxes_thanks'],
+        base: ['emma_stand_box_hold', 'wei_stand_boxes_thanks'],
+        posesL: [[0, 1.45, 'emma_stand_box_hold'], [1.45, INF, 'emma_stand_box_door']],
         eyesL: [[1.48, 1.61, 'blink'], [3.15, 3.28, 'blink']],
         eyesR: [[1.15, 1.28, 'blink']],
       },
       4: {
         shot: 'two',
-        base: ['lean', 'wei_stand_boxes_thanks'],
-        posesL: [[0, 1.35, 'pocket'], [1.35, INF, 'lean']],
+        base: ['emma_stand_box_door', 'wei_stand_boxes_thanks'],
         eyesR: [[1.25, 1.38, 'blink']],
         eyesL: [[1.02, 1.15, 'blink']],
       },
@@ -1441,16 +1436,15 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
     turns: {
       1: {
         shot: 'wide',
-        base: ['jake_stand_r_watch', 'sabina_stand_listen'],
-        posesL: [[0, 1.90, 'jake_stand_r_watch'], [1.90, INF, 'jake_stand_r_explain']],
-        eyesL: [[.35, 1.15, 'down'], [1.45, 1.58, 'blink']],
+        base: ['jake_stand_r_explain', 'sabina_stand_listen'],
+        eyesL: [[1.45, 1.58, 'blink']],
         eyesR: [[1.15, 1.28, 'blink']],
       },
       2: {
         shot: 'closeup',
         base: ['jake_stand_r_listen', 'sabina_stand_clarify'],
         posesR: [[0, 2.15, 'sabina_stand_ask'], [2.15, INF, 'sabina_stand_clarify']],
-        eyesR: [[1.55, 1.68, 'blink'], [3.55, 3.68, 'blink']],
+        eyesR: [[0.10, 0.85, 'down'], [1.55, 1.68, 'blink'], [3.55, 3.68, 'blink']],
         eyesL: [[1.28, 1.41, 'blink']],
       },
       3: {

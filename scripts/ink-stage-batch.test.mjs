@@ -34,7 +34,7 @@ test('drawn-stage atlases and neural MMS_FA timing tracks exist and match local 
     'ted-park', 'ted-lobby', 'ted-breakroom', 'ted-hallway', 'ted-party', 'ted-grocery',
     'ted-apartment', 'ted-kitchen', 'ted-diner', 'ted-gym', 'ted-venue',
     'ted-store', 'ted-clinic', 'ted-transit', 'ted-salon', 'ted-desk-lobby', 'ted-campus', 'ted-bookstore', 'ted-patio',
-    'ted-pair', 'ted-emma', 'ted-sakura', 'ted-sakura-extra',
+    'ted-pair', 'ted-emma', 'ted-emma-box', 'ted-sakura', 'ted-sakura-extra',
     'ted-sakura-seat', 'ted-emma-seat', 'ted-jisoo', 'ted-wei',
     'ted-sam-seat', 'ted-raju-seat', 'ted-hannah-seat', 'ted-kenji-seat',
     'ted-hannah-stand', 'ted-kenji-stand', 'ted-raju-stand', 'ted-sam-stand',
@@ -274,11 +274,22 @@ test('drawn-stage routing, cast uniqueness, cel coordinates, exposure sheets, an
     assert.equal(dir.evaluateStaging('l145-conv-2', 3, 1.2).left, 'sam_seat_realize');
     assert.equal(dir.evaluateStaging('l145-conv-2', 3, 3.8).left, 'sam_seat_reassure');
 
-    // Verify key visual-continuity fixes (chairs+outlet, seated clinic ankle, WFH video call, library review, lime paint wall)
+    // Verify key visual-continuity & turn-by-turn handoff fixes across Units I-V
     assert.ok(dir.STAGINGS['l5-conv-1'].props?.includes('cafe_chairs_outlet'), 'l5-conv-1 must render reserved chair, open end chair, and wall outlet');
+    assert.equal(dir.evaluateStaging('l5-conv-1', 1, 0.5).right, 'wei_stand_ask', 'l5-conv-1 T1 Wei stands asking for open chair');
+    assert.equal(dir.evaluateStaging('l5-conv-1', 3, 2.0).right, 'wei_good_news', 'l5-conv-1 T3 Wei sits down in open end chair');
+    assert.equal(dir.evaluateStaging('l5-conv-1', 4, 0.5).right, 'wei_appreciate', 'l5-conv-1 T4 Wei remains seated with charger plugged in');
+    assert.equal(dir.evaluateStaging('l5-conv-2', 1, 0.5).right, 'wei_stand_boxes_hold', 'l5-conv-2 T1 Wei holds 2 stacked boxes');
+    assert.equal(dir.evaluateStaging('l5-conv-2', 3, 0.5).left, 'emma_stand_box_hold', 'l5-conv-2 T3 Emma holds top cardboard box');
+    assert.equal(dir.evaluateStaging('l5-conv-2', 3, 2.0).left, 'emma_stand_box_door', 'l5-conv-2 T3b Emma cradles box and offers to get the door');
+    assert.equal(dir.evaluateStaging('l5-conv-2', 4, 0.5).left, 'emma_stand_box_door', 'l5-conv-2 T4 Emma keeps holding top box');
     assert.equal(dir.STAGINGS['l16-conv-1'].room, 'video_split', 'l16-conv-1 WFH call must use video_split');
+    assert.ok(!dir.STAGINGS['l61-conv-2'].atlases.includes('ted-shopper-stand'), 'l61-conv-2 subway rider must not carry supermarket basket/glove');
     assert.equal(dir.STAGINGS['l70-conv-1'].room, 'clinic_mixed', 'l70-conv-1 twisted ankle patient must be seated in clinic_mixed');
+    assert.deepEqual(dir.STAGINGS['l73-conv-2'].splitCall?.right.weakSignalTurns, [1, 2], 'l73-conv-2 weak signal clears on T3-T4');
     assert.equal(dir.STAGINGS['l80-conv-2'].room, 'campus_seat', 'l80-conv-2 library study review must use campus_seat');
+    assert.equal(dir.STAGINGS['l95-conv-1'].splitCall?.screenShareFromTurn, 2, 'l95-conv-1 Zoom screen share starts on T2');
+    assert.ok(dir.STAGINGS['l96-conv-2'].props?.includes('q2_qa_slides_screen'), 'l96-conv-2 Q&A must switch back from Overview to Q4 Retention on T3');
     assert.ok(dir.STAGINGS['l143-conv-2'].props?.includes('neon_lime_wall_patch'), 'l143-conv-2 must render neon lime paint wall patch');
 
     // 5. Exercise 24fps sampling + full canvas paint() across all stagings on desktop & mobile viewports.

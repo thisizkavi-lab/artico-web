@@ -14,7 +14,7 @@ function cachedPath(d: string): Path2D {
   return p;
 }
 export type Atlas =
-  | 'ted-pair' | 'ted-emma' | 'ted-sakura' | 'ted-sakura-extra'
+  | 'ted-pair' | 'ted-emma' | 'ted-emma-box' | 'ted-sakura' | 'ted-sakura-extra'
   | 'ted-sakura-seat' | 'ted-emma-seat' | 'ted-jisoo' | 'ted-wei'
   | 'ted-sam-seat' | 'ted-raju-seat' | 'ted-hannah-seat' | 'ted-kenji-seat'
   | 'ted-hannah-stand' | 'ted-kenji-stand' | 'ted-raju-stand' | 'ted-sam-stand'
@@ -53,6 +53,9 @@ export const cels: Record<Pose, Cel> = {
   lean:     { atlas:'ted-emma', box:[430,634,545,99,706],  lips:[573.6,199.0,28,.14],   eyes:[569.5,167.7,599.2,171.2], skin:'#f9cbac' },
   ask:      { atlas:'ted-emma', box:[722,1008,835,99,706], lips:[845.9,194.8,28,.12],   eyes:[837.9,164.2,867.3,164.2], skin:'#f9ccac' },
   busy:     { atlas:'ted-emma', box:[1024,1234,1134,99,706], lips:[1145.9,195.3,28,.12], skin:'#f9cbaa' },
+  // Standing Emma holding Wei's top cardboard delivery box (ted-emma-box, l5-conv-2 T3-T4)
+  emma_stand_box_hold: { atlas:'ted-emma-box', box:[222,458,324,99,706],  lips:[336.5,197.0,28,.12], eyes:[327.0,166.0,357.5,166.0], skin:'#fbcdab' },
+  emma_stand_box_door: { atlas:'ted-emma-box', box:[828,1133,960,99,706], lips:[972.5,197.0,28,.12], eyes:[963.0,166.0,993.5,166.0], skin:'#fbceac' },
 
   // Standing Sakura (ted-sakura + ted-sakura-extra)
   stride:   { atlas:'ted-sakura', box:[120,366,235,117,693],  lips:[230.5,222.3,23,-.04], eyes:[210.0,191.7,242.6,192.1], skin:'#f7c9a6' },

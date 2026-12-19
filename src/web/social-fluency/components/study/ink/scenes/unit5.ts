@@ -180,9 +180,8 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       },
       4: {
         shot: 'two',
-        base: ['luke_stand_r_listen', 'wei_stand_listen'],
-        posesL: [[2.0, INF, 'luke_stand_r_warm']],
-        posesR: [[2.0, INF, 'wei_stand_ask']],
+        base: ['luke_stand_r_listen', 'wei_stand_ask'],
+        posesL: [[2.0, INF, 'luke_stand_r_ask']],
         eyesL: [[1.51, 1.64, 'blink']],
         eyesR: [[0.57, 1.09, 'left'], [2.64, 2.77, 'blink']],
       },
@@ -345,12 +344,13 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'diner',
     cast: ['jake', 'rohan'],
     atlases: ['ted-diner', 'ted-props', 'ted-jake-seat', 'ted-rohan-seat'],
+    props: ['diner_email_phone'],
     turns: {
       1: {
         shot: 'wide',
         base: ['jake_seat_r_ask', 'rohan_seat_listen'],
         posesL: [[2.41, INF, 'jake_seat_r_explain']],
-        eyesL: [[0.55, 1.07, 'right'], [1.8, 1.93, 'blink']],
+        eyesL: [[0.45, 1.25, 'down'], [1.8, 1.93, 'blink']],
         eyesR: [[3.2, 3.33, 'blink']],
       },
       2: {
@@ -438,7 +438,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       3: {
         shot: 'near',
         base: ['lean', 'jisoo_stand_listen'],
-        posesL: [[2.14, INF, 'wave']],
+        posesL: [[2.14, INF, 'ask']],
         eyesL: [[0.63, 1.15, 'right'], [1.62, 1.75, 'blink']],
         eyesR: [[2.8, 2.93, 'blink']],
       },
@@ -499,7 +499,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       1: {
         shot: 'wide',
         base: ['mei_stand_r_wrap_up', 'sam_stand_listen'],
-        posesL: [[2.22, INF, 'mei_stand_r_wave']],
+        posesL: [[2.22, INF, 'mei_stand_r_head_out']],
         eyesL: [[0.67, 1.19, 'right'], [1.7, 1.83, 'blink']],
         eyesR: [[2.9, 3.03, 'blink']],
       },
@@ -511,7 +511,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       },
       3: {
         shot: 'closeup',
-        base: ['mei_stand_r_wave', 'sam_stand_listen'],
+        base: ['mei_stand_r_wrap_up', 'sam_stand_listen'],
         posesL: [[2.49, INF, 'mei_stand_r_head_out']],
         eyesL: [[0.57, 1.09, 'right'], [1.86, 1.99, 'blink']],
         eyesR: [[3.31, 3.44, 'blink']],
@@ -606,12 +606,13 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'iced',
     cast: ['hannah', 'asha'],
     atlases: ['ted-nook', 'ted-props', 'ted-hannah-seat', 'ted-asha-seat'],
+    props: ['cafe_music_notes'],
     turns: {
       1: {
         shot: 'wide',
         base: ['hannah_seat_ask', 'asha_seat_listen'],
         posesL: [[2.8, INF, 'hannah_seat_story']],
-        eyesL: [[0.77, 1.29, 'right'], [2.14, 2.27, 'blink']],
+        eyesL: [[0.25, 1.05, 'up'], [2.14, 2.27, 'blink']],
         eyesR: [[3.66, 3.79, 'blink']],
       },
       2: {
@@ -647,7 +648,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     turns: {
       1: {
         shot: 'wide',
-        base: ['ask', 'listen'],
+        base: ['ask', 'sheepish'],
         eyesL: [[0.59, 1.09, 'right'], [1.17, 1.3, 'blink']],
         eyesR: [[1.96, 2.09, 'blink']],
       },
@@ -661,14 +662,14 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       3: {
         shot: 'near',
         base: ['lean', 'listen'],
-        posesL: [[2.54, INF, 'wave']],
+        posesL: [[2.54, INF, 'ask']],
         eyesL: [[1.05, 1.57, 'right'], [2.03, 2.16, 'blink']],
         eyesR: [[3.2, 3.33, 'blink']],
       },
       4: {
         shot: 'two',
         base: ['pocket', 'warm'],
-        posesL: [[2.73, INF, 'wave']],
+        posesL: [[2.73, INF, 'lean']],
         posesR: [[2.73, INF, 'hesitate']],
         eyesL: [[2.07, 2.2, 'blink']],
         eyesR: [[0.71, 1.23, 'left'], [3.58, 3.71, 'blink']],
@@ -700,14 +701,14 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       3: {
         shot: 'near',
         base: ['lean', 'listen'],
-        posesL: [[2.58, INF, 'wave']],
+        posesL: [[2.58, INF, 'ask']],
         eyesL: [[1.11, 1.63, 'right'], [2.08, 2.21, 'blink']],
         eyesR: [[3.22, 3.35, 'blink']],
       },
       4: {
         shot: 'two',
         base: ['pocket', 'warm'],
-        posesL: [[2.3, INF, 'wave']],
+        posesL: [[2.3, INF, 'lean']],
         posesR: [[2.3, INF, 'hesitate']],
         eyesL: [[1.75, 1.88, 'blink']],
         eyesR: [[0.65, 1.17, 'left'], [3.01, 3.14, 'blink']],
@@ -931,8 +932,8 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       },
       4: {
         shot: 'near',
-        base: ['wei_stand_r_listen', 'emma_stand_l_wave'],
-        posesR: [[2.23, INF, 'emma_stand_l_ask']],
+        base: ['wei_stand_r_listen', 'emma_stand_l_busy'],
+        posesR: [[2.23, INF, 'emma_stand_l_wave']],
         eyesL: [[1.68, 1.81, 'blink']],
         eyesR: [[0.59, 1.11, 'left'], [2.93, 3.06, 'blink']],
       },
@@ -1134,6 +1135,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'diner',
     cast: ['jake', 'rohan'],
     atlases: ['ted-diner', 'ted-props', 'ted-jake-seat', 'ted-rohan-seat'],
+    props: ['diner_refill_glasses'],
     turns: {
       1: {
         shot: 'wide',
@@ -1151,6 +1153,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       3: {
         shot: 'closeup',
         base: ['jake_seat_r_explain', 'rohan_seat_listen'],
+        posesL: [[1.45, INF, 'jake_seat_r_ask']],
         eyesL: [[0.61, 1.13, 'right'], [1.21, 1.34, 'blink']],
         eyesR: [[2.0, 2.13, 'blink']],
       },
@@ -1170,6 +1173,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'office',
     cast: ['emma', 'jisoo'],
     atlases: ['ted-office', 'ted-work-props', 'ted-emma-seat', 'ted-jisoo'],
+    props: ['office_laptop_slide4'],
     turns: {
       1: {
         shot: 'wide',
@@ -1180,7 +1184,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       2: {
         shot: 'closeup',
         base: ['emma_seat_ask', 'jisoo_seat_l_listen'],
-        eyesL: [[0.65, 1.17, 'right'], [2.01, 2.14, 'blink']],
+        eyesL: [[0.45, 1.25, 'down'], [2.01, 2.14, 'blink']],
         eyesR: [[3.53, 3.66, 'blink']],
       },
       3: {
@@ -1193,9 +1197,9 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       4: {
         shot: 'two',
         base: ['emma_seat_listen', 'jisoo_seat_l_listen'],
-        posesL: [[2.04, INF, 'emma_seat_ask']],
-        eyesL: [[0.63, 1.15, 'right'], [1.55, 1.68, 'blink']],
-        eyesR: [[2.66, 2.79, 'blink']],
+        posesL: [[1.55, INF, 'emma_seat_ask']],
+        eyesL: [[1.45, 2.15, 'down'], [2.45, 2.58, 'blink']],
+        eyesR: [[1.65, 2.35, 'down'], [2.66, 2.79, 'blink']],
       },
     },
   },
@@ -1344,9 +1348,9 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       },
       4: {
         shot: 'near',
-        base: ['sam_stand_r_listen', 'asha_stand_warm'],
+        base: ['sam_stand_r_listen', 'asha_stand_ask'],
         posesL: [[1.82, INF, 'sam_stand_r_warm']],
-        posesR: [[1.82, INF, 'asha_stand_ask']],
+        posesR: [[1.82, INF, 'asha_stand_warm']],
         eyesL: [[1.41, 1.54, 'blink']],
         eyesR: [[0.67, 1.19, 'left'], [2.34, 2.47, 'blink']],
       },
@@ -1370,7 +1374,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       2: {
         shot: 'closeup',
         base: ['hannah_stand_listen', 'asha_stand_ask'],
-        posesR: [[1.7, INF, 'asha_stand_warm']],
+        posesR: [[1.7, INF, 'asha_stand_listen']],
         eyesL: [[1.28, 1.41, 'blink']],
         eyesR: [[0.53, 1.05, 'left'], [2.23, 2.36, 'blink']],
       },
@@ -1383,7 +1387,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       },
       4: {
         shot: 'two',
-        base: ['hannah_stand_listen', 'asha_stand_warm'],
+        base: ['hannah_stand_listen', 'asha_stand_listen'],
         posesL: [[2.53, INF, 'hannah_stand_warm']],
         posesR: [[2.53, INF, 'asha_stand_ask']],
         eyesL: [[1.92, 2.05, 'blink']],
@@ -1416,14 +1420,14 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
       3: {
         shot: 'near',
         base: ['lean', 'listen'],
-        posesL: [[2.47, INF, 'wave']],
+        posesL: [[2.47, INF, 'ask']],
         eyesL: [[0.61, 1.13, 'right'], [1.85, 1.98, 'blink']],
         eyesR: [[3.26, 3.39, 'blink']],
       },
       4: {
         shot: 'two',
         base: ['pocket', 'warm'],
-        posesL: [[2.03, INF, 'wave']],
+        posesL: [[2.03, INF, 'lean']],
         posesR: [[2.03, INF, 'hesitate']],
         eyesL: [[1.54, 1.67, 'blink']],
         eyesR: [[0.59, 1.11, 'left'], [2.67, 2.8, 'blink']],

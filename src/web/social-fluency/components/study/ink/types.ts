@@ -85,6 +85,7 @@ export type Pose =
   // Bilateral flipX counterparts for legacy 1-sided sheets
   | 'senior_stand_wait' | 'senior_stand_explain'
   | 'emma_stand_l_wave' | 'emma_stand_l_pocket' | 'emma_stand_l_lean' | 'emma_stand_l_ask' | 'emma_stand_l_busy'
+  | 'emma_stand_box_hold' | 'emma_stand_box_door'
   | 'sakura_stand_r_stride' | 'sakura_stand_r_land' | 'sakura_stand_r_queue' | 'sakura_stand_r_listen'
   | 'sakura_stand_r_warm' | 'sakura_stand_r_hesitate' | 'sakura_stand_r_soften' | 'sakura_stand_r_sheepish'
   | 'sakura_seat_r_think' | 'sakura_seat_r_notice' | 'sakura_seat_r_rest' | 'sakura_seat_r_cup'
@@ -158,12 +159,16 @@ export interface SplitPanelConfig {
   surface?: CallSurface;
   dusk?: boolean;
   weakSignal?: boolean;
+  weakSignalTurns?: readonly number[];
   mutedTurn?: number;
+  sinkLeak?: boolean;
+  resumeUpload?: boolean;
 }
 
 export interface SplitCallConfig {
   left: SplitPanelConfig;
   right: SplitPanelConfig;
+  screenShareFromTurn?: number;
 }
 
 export type SceneMood = 'evening' | 'storm' | 'cinema';
@@ -183,9 +188,19 @@ export type ScenePropTag =
   | 'overhead_bin'
   // Wall displays, paint patches, counters & desks
   | 'q2_slides_screen'
+  | 'q2_qa_slides_screen'
   | 'neon_lime_wall_patch'
+  | 'lobby_door_ajar'
+  | 'wall_thermostat'
+  | 'hall_laundry_door'
+  | 'desk_tissue_box'
+  | 'cafe_music_notes'
+  | 'campus_notes_bench'
   | 'exam_turnin_desk'
   | 'pickup_counter_pos'
+  | 'cafe_refund_counter'
+  | 'gas_register_counter'
+  | 'hotel_checkin_counter'
   | 'bowl_counter'
   | 'takeout_counter'
   | 'kitchen_compost_counter'
@@ -208,7 +223,7 @@ export type ScenePropTag =
   | 'clinic_insurance_counter'
   | 'dmv_docs_counter'
   | 'movein_keys_counter'
-  // Tabletop hero overrides & shared table props
+  // Tabletop hero overrides, laptop overlays & shared table props
   | 'table_hot_tea'
   | 'table_bistro_steak'
   | 'table_bistro_check'
@@ -219,6 +234,12 @@ export type ScenePropTag =
   | 'table_blue_book_rubric'
   | 'table_streaming_tablet'
   | 'table_phone_center'
+  | 'diner_email_phone'
+  | 'diner_refill_glasses'
+  | 'desk_laptop_perms'
+  | 'desk_laptop_calendar'
+  | 'office_laptop_invoice'
+  | 'office_laptop_slide4'
   // Grounded bags, luggage, boxes, snacks, umbrellas & held story props
   | 'moving_boxes_stack'
   | 'moving_boxes_router'

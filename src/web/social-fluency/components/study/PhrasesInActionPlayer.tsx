@@ -8,7 +8,9 @@ import React, {
 } from 'react';
 import type {
   ConversationCardBlock,
+  ConversationTurn,
   LessonData,
+  NuanceTone,
   SupportLang,
 } from '../../types/course';
 import { resolveText } from '../../lib/i18n';
@@ -52,7 +54,6 @@ import { isTextMessageScene } from './stage3d/sceneMedium';
 import { conversationStageActors } from './conversationStageActors';
 import {
   readSceneNuancePreference,
-  writeSceneNuancePreference,
 } from '../../../ProfileDialog';
 
 // Keep the dialogue and audio controls usable even if the stage chunk fails.
@@ -126,34 +127,125 @@ const captionLabels = {
 
 const NUANCE_BUTTON_COPY: Record<
   SupportLang,
-  { label: string; showTitle: string; hideTitle: string }
+  {
+    label: string;
+    showTitle: string;
+    hideTitle: string;
+    minimizeTitle: string;
+    dblClickHint: string;
+    tones: Record<NuanceTone, string>;
+  }
 > = {
   en: {
     label: 'Nuance',
-    showTitle: 'Show friendly nuance notes',
-    hideTitle: 'Hide nuance notes',
+    showTitle: 'Show nuance card',
+    hideTitle: 'Minimize nuance card',
+    minimizeTitle: 'Minimize nuance card',
+    dblClickHint: 'Double-click to hide',
+    tones: {
+      softener: 'Softener',
+      warmth: 'Warmth',
+      casual: 'Casual English',
+      flow: 'Social Flow',
+    },
   },
   ja: {
     label: 'ニュアンス',
-    showTitle: 'ニュアンス解説を表示',
-    hideTitle: 'ニュアンス解説を隠す',
+    showTitle: 'ニュアンスカードを開く',
+    hideTitle: 'ニュアンスカードを最小化',
+    minimizeTitle: 'ニュアンスカードを最小化',
+    dblClickHint: 'ダブルクリックで閉じる',
+    tones: {
+      softener: 'クッション表現',
+      warmth: 'あたたかい反応',
+      casual: 'ネイティブ感覚',
+      flow: '会話のコツ',
+    },
   },
   ne: {
     label: 'भावार्थ',
-    showTitle: 'भावार्थ टिपोट देखाउनुहोस्',
-    hideTitle: 'भावार्थ टिपोट लुकाउनुहोस्',
+    showTitle: 'भावार्थ कार्ड देखाउनुहोस्',
+    hideTitle: 'भावार्थ कार्ड सानो पार्नुहोस्',
+    minimizeTitle: 'भावार्थ कार्ड सानो पार्नुहोस्',
+    dblClickHint: 'लुकाउन दुईपटक क्लिक गर्नुहोस्',
+    tones: {
+      softener: 'नरम शैली',
+      warmth: 'न्यानो प्रतिक्रिया',
+      casual: 'स्वाभाविक बोली',
+      flow: 'कुराकानीको कला',
+    },
   },
   zh: {
     label: '语气解读',
-    showTitle: '显示地道语气解读',
-    hideTitle: '隐藏语气解读',
+    showTitle: '展开语气卡片',
+    hideTitle: '收起语气卡片',
+    minimizeTitle: '收起语气卡片',
+    dblClickHint: '双击收起',
+    tones: {
+      softener: '缓冲语气',
+      warmth: '热情回应',
+      casual: '地道口语',
+      flow: '聊天技巧',
+    },
   },
   ko: {
     label: '뉘앙스',
-    showTitle: '뉘앙스 해설 보기',
-    hideTitle: '뉘앙스 해설 숨기기',
+    showTitle: '뉘앙스 카드 열기',
+    hideTitle: '뉘앙스 카드 접기',
+    minimizeTitle: '뉘앙스 카드 접기',
+    dblClickHint: '더블클릭으로 닫기',
+    tones: {
+      softener: '부드러운 표현',
+      warmth: '따뜻한 반응',
+      casual: '자연스러운 구어',
+      flow: '대화 흐름',
+    },
   },
 };
+
+function resolveNuanceTone(turn: ConversationTurn | undefined): NuanceTone {
+  if (!turn) return 'softener';
+  if (turn.nuanceTone) return turn.nuanceTone;
+  const enNote = (turn.nuance?.en ?? '').toLowerCase();
+  if (/casual|slang|everyday|instead of|short for|spot/.test(enNote)) return 'casual';
+  if (/warm|enthusiasm|upbeat|awkward|hard feelings|friendly|happy/.test(enNote)) return 'warmth';
+  if (/option|choice|pressure|easier|move|follow-up|question/.test(enNote)) return 'flow';
+  return 'softener';
+}
+
+function renderNuanceHighlights(text: string): React.ReactNode {
+  if (!text || !text.includes('**')) {
+    return text;
+  }
+  const parts = text.split(/(\*\*(?:(?!\*\*).)+\*\*)/g);
+  if (parts.length <= 1) return text;
+  return parts.map((part, idx) => {
+    if (!part) return null;
+    if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
+      return (
+        <mark key={idx} className="pia-nuance-mark">
+          {part.slice(2, -2)}
+        </mark>
+      );
+    }
+    return <React.Fragment key={idx}>{part}</React.Fragment>;
+  });
+}
+
+const MinimizeMinusSvg: React.FC = () => (
+  <svg
+    width="13"
+    height="13"
+    viewBox="0 0 16 16"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    aria-hidden="true"
+  >
+    <path d="M3.5 8h9" />
+  </svg>
+);
 
 const NuanceSparkSvg: React.FC<{ size?: number }> = ({ size = 14 }) => (
   <svg
@@ -1011,7 +1103,20 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   const activeTurnNuance = activeTurn?.nuance
     ? resolveText(activeTurn.nuance, lang).trim()
     : '';
+  const activeNuanceTone = useMemo(
+    () => resolveNuanceTone(activeTurn),
+    [activeTurn]
+  );
   const [nuanceOpen, setNuanceOpen] = useState<boolean>(() => readSceneNuancePreference());
+  const nuanceBtnRef = useRef<HTMLButtonElement>(null);
+
+  const handleMinimizeNuance = useCallback(() => {
+    setNuanceOpen(false);
+  }, []);
+
+  const handleToggleNuance = useCallback(() => {
+    setNuanceOpen((prev) => !prev);
+  }, []);
 
   useEffect(() => {
     const syncNuance = (ev: Event) => {
@@ -1156,8 +1261,13 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
             <span className="pia-bubble-lines">
               <span lang="en">{current ? renderSubtleHighlights(turn.en, turn.highlights) : turn.en}</span>
               {turnNuance && (
-                <span className="pia-transcript-nuance" lang={lang}>
-                  {renderRichInline(turnNuance)}
+                <span
+                  className="pia-transcript-nuance"
+                  data-nuance-tone={resolveNuanceTone(turn)}
+                  lang={lang}
+                >
+                  <span className="pia-transcript-nuance-dot" aria-hidden="true" />
+                  <span>{renderNuanceHighlights(turnNuance)}</span>
                 </span>
               )}
             </span>
@@ -1329,7 +1439,69 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       </div>
 
       {activeTurn && (
-        <div className="pia-caption-dock">
+        <div
+          className="pia-caption-dock"
+          data-nuance-open={nuanceOpen && Boolean(activeTurnNuance) ? 'true' : undefined}
+          data-nuance-tone={hasSceneNuance ? activeNuanceTone : undefined}
+        >
+          {nuanceOpen && activeTurnNuance && (
+            <aside
+              key={activeTurn.id}
+              id={`${captionId}-nuance-card`}
+              className="pia-nuance-popup"
+              data-nuance-tone={activeNuanceTone}
+              role="region"
+              aria-label={`${nuanceCopy.label}: ${nuanceCopy.tones[activeNuanceTone]}`}
+              aria-live="polite"
+              tabIndex={0}
+              lang={lang}
+              title={nuanceCopy.dblClickHint}
+              onMouseDown={(e) => {
+                if (e.detail >= 2) e.preventDefault();
+              }}
+              onDoubleClick={handleMinimizeNuance}
+              onKeyDown={(e) => {
+                if (e.key === 'Escape') {
+                  e.stopPropagation();
+                  handleMinimizeNuance();
+                  nuanceBtnRef.current?.focus();
+                }
+              }}
+            >
+              <div className="pia-nuance-popup-head">
+                <span className="pia-nuance-badge">
+                  <span className="pia-nuance-badge-dot" aria-hidden="true" />
+                  <span>{nuanceCopy.tones[activeNuanceTone]}</span>
+                </span>
+                <div className="pia-nuance-popup-actions">
+                  {turns.length > 1 && (
+                    <span className="pia-nuance-turn-chip" aria-hidden="true">
+                      {currentTurnIdx + 1}/{turns.length}
+                    </span>
+                  )}
+                  <button
+                    type="button"
+                    className="pia-nuance-minimize"
+                    aria-label={nuanceCopy.minimizeTitle}
+                    title={nuanceCopy.minimizeTitle}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      handleMinimizeNuance();
+                    }}
+                    onDoubleClick={(e) => e.stopPropagation()}
+                  >
+                    <MinimizeMinusSvg />
+                  </button>
+                </div>
+              </div>
+              <p className="pia-nuance-popup-text">
+                {renderNuanceHighlights(activeTurnNuance)}
+              </p>
+              <div className="pia-nuance-popup-foot" aria-hidden="true">
+                <span className="pia-nuance-dbl-hint">{nuanceCopy.dblClickHint}</span>
+              </div>
+            </aside>
+          )}
           {isSpeechActive && (
             <span
               ref={syncBarRef}
@@ -1379,40 +1551,27 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
             </button>
             {hasSceneNuance && (
               <button
+                ref={nuanceBtnRef}
                 type="button"
                 className={`pia-caption-replay pia-caption-nuance-btn${nuanceOpen ? ' is-active' : ''}`}
                 id={`${captionId}-nuance`}
                 lang={lang}
                 aria-pressed={nuanceOpen}
+                aria-expanded={nuanceOpen}
+                aria-controls={nuanceOpen && activeTurnNuance ? `${captionId}-nuance-card` : undefined}
                 aria-label={nuanceOpen ? nuanceCopy.hideTitle : nuanceCopy.showTitle}
                 title={nuanceOpen ? nuanceCopy.hideTitle : nuanceCopy.showTitle}
-                onClick={() => {
-                  const next = !nuanceOpen;
-                  setNuanceOpen(next);
-                  writeSceneNuancePreference(next);
-                }}
+                onClick={handleToggleNuance}
               >
                 <NuanceSparkSvg size={14} />
                 <span className="pia-caption-nuance-copy">{nuanceCopy.label}</span>
+                {nuanceOpen && activeTurnNuance && (
+                  <span className="pia-nuance-btn-dot" aria-hidden="true" />
+                )}
               </button>
             )}
             {lineStepper}
           </div>
-          {nuanceOpen && activeTurnNuance && (
-            <aside
-              key={activeTurn.id}
-              className="pia-nuance-whisper"
-              aria-live="polite"
-              lang={lang}
-            >
-              <span className="pia-nuance-whisper-icon" aria-hidden="true">
-                <NuanceSparkSvg size={14} />
-              </span>
-              <p className="pia-nuance-whisper-text">
-                {renderRichInline(activeTurnNuance)}
-              </p>
-            </aside>
-          )}
         </div>
       )}
 

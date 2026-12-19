@@ -215,6 +215,8 @@ export interface PhraseClustersBlock {
   note?: LText;
 }
 
+export type NuanceTone = 'softener' | 'warmth' | 'casual' | 'flow';
+
 export interface ConversationTurn {
   id: string;
   who: string;
@@ -227,6 +229,8 @@ export interface ConversationTurn {
   meaning?: LText;
   /** Optional warm friend-voice annotation explaining why the speaker phrased this line that way */
   nuance?: LText;
+  /** Semantic color-coding tone for the floating nuance pop-up card */
+  nuanceTone?: NuanceTone;
 }
 
 export interface EmailMessageItem {
